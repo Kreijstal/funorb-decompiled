@@ -593,7 +593,7 @@ abstract class MovingTunnelEntity extends TunnelEntity {
           var2 = new RgbSprite(param0.getFileByName(-75, "final_frame.jpg", ""), (java.awt.Component) ((Object) fb.field_b));
           var3 = var2.field_u;
           var4 = var2.field_w;
-          mk.b(param1 ^ 198);
+          AlternateNameLoginCredentials.pushRasterState(param1 ^ 198);
           if (param1 != 70) {
             MovingTunnelEntity.clearStaticReferences(-74);
           }

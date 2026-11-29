@@ -37,11 +37,11 @@ final class DisplayMode {
             d.field_d = param5;
             IndexedSpriteState.field_k = param6;
             InteractiveWidget.field_M = param12;
-            ac.field_b = param11;
+            OverlayStateSupport.field_b = param11;
             mc.field_a = param9;
             wm.field_db = param0;
             af.field_ab = param1;
-            nd.field_s = param10;
+            WeightedCacheEntry.field_s = param10;
             qa.field_c = param3;
             if (null != IndexedSpriteState.field_k.field_n) {
               try {

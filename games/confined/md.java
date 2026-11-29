@@ -17,7 +17,7 @@ final class md {
         KeyboardInput.field_f = -1;
     }
 
-    final static void b(int param0) {
+    final static void handleHighscoreResponsePacket(int param0) {
         int var8_int = 0;
         String[][] dupTemp$0 = null;
         long[][] dupTemp$1 = null;
@@ -406,7 +406,7 @@ final class md {
         field_b = null;
     }
 
-    final static bn c(int param0) {
+    final static AccountTextValue c(int param0) {
         if (param0 < 6) {
           md.clearStaticReferences((byte) 101);
         }
@@ -415,10 +415,10 @@ final class md {
           var1.indexOf('@') >= 0) {
           var1 = "";
         }
-        return new bn(mc.a(16), HomingProjectile.l(50));
+        return new AccountTextValue(mc.a(16), HomingProjectile.l(50));
     }
 
-    final static void a(byte param0) {
+    final static void handleProgressRecordResponse(byte param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;

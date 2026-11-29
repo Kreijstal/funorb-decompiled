@@ -43,7 +43,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   return;
                 }
               }
-              ac.field_a = true;
+              OverlayStateSupport.field_a = true;
             }
             return;
           }
@@ -105,7 +105,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             this.field_e = true;
             System.out.println("error_game_" + param0);
             try {
-              JavaScriptBridge.callWithoutArguments(89, "loggedout", ii.b(param1));
+              JavaScriptBridge.callWithoutArguments(89, "loggedout", EmailLoginCredentials.getActiveApplet(param1));
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
@@ -225,7 +225,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           IsaacRandom.field_f = true;
           on.field_e = true;
           AccountRequestState.field_f = true;
-          ac.field_a = false;
+          OverlayStateSupport.field_a = false;
           kj.field_a = ri.correctedCurrentTimeMillis(-3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -462,7 +462,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (vl.a((CharSequence) ((Object) var4), -182) &&
-                        !(10 <= cc.parseDecimalInt(true, (CharSequence) ((Object) var4)))) {
+                        !(10 <= MatchStatisticsRequest.parseDecimalInt(true, (CharSequence) ((Object) var4)))) {
                         this.showErrorPage("wrongjava", false);
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -731,7 +731,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 field_d = (String) null;
               }
               DefaultTextWidgetRenderer.field_c = 0;
-              kc.field_k = ii.b(false);
+              kc.field_k = EmailLoginCredentials.getActiveApplet(false);
               dupTemp$0 = new PlatformTaskDispatcher(param5, param6, param4, true);
               ki.field_d = dupTemp$0;
               hh.field_c = dupTemp$0;
@@ -841,7 +841,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!mc.a(param2, param4, param3, (byte) 119)) {
+          if (!mc.decodeSpriteSheetFromArchive(param2, param4, param3, (byte) 119)) {
             stackIn_2_0 = null;
             return (CoverageBitmapFont) (stackIn_2_0);
           }

@@ -98,12 +98,12 @@ final class WingPod extends MovingTunnelEntity {
     }
 
     final static void a(byte param0, boolean param1) {
-        ac.a(false);
+        OverlayStateSupport.resetOverlayState(false);
         TunnelMesh.field_J = null;
         if (param0 != -6) {
           WingPod.clearDeclaredStaticReferences(95);
         }
-        oj.field_B = 0;
+        StrongCacheEntry.field_B = 0;
         DelayedServerPacket.field_u = hk.field_f;
         KeyboardInput.field_f = 0;
         StandardContentDialog.field_tb = 3001;
@@ -231,7 +231,7 @@ final class WingPod extends MovingTunnelEntity {
             cb.field_b = BufferedRandomAccessFile.a(11739, new CharSequence[]{(CharSequence) ((Object) cb.field_b), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) f.field_a)});
           }
           ki.field_c.closeDialog(10);
-          bn.c(param0 + 31574);
+          AccountTextValue.showProgressNotice(param0 + 31574);
         }
     }
 

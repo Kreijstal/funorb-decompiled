@@ -16,7 +16,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           field_ob = (AudioOutput) null;
         }
         if (kc.field_o) {
-          KeyboardInput.field_a = EmailFormatValidator.a(320, true, param1, oj.field_B);
+          KeyboardInput.field_a = EmailFormatValidator.a(320, true, param1, StrongCacheEntry.field_B);
         } else {
           if (bj.field_m) {
             ji.field_e = qh.a(param1, (byte) 108);
@@ -185,8 +185,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         field_mb = null;
     }
 
-    final static IndexedSprite o(int param0) {
-        IndexedSprite var1 = new IndexedSprite(kb.field_a, em.field_e, DualLinkNode.field_p[0], ij.field_r[0], InteractiveWidget.field_I[0], TextLineMetrics.field_f[0], rj.field_f[0], AchievementUnlockEvent.field_p);
+    final static IndexedSprite buildFirstDecodedIndexedSprite(int param0) {
+        IndexedSprite var1 = new IndexedSprite(kb.field_a, LoginCredentials.field_e, DualLinkNode.field_p[0], ij.field_r[0], InteractiveWidget.field_I[0], TextLineMetrics.field_f[0], rj.field_f[0], AchievementUnlockEvent.field_p);
         StageDirector.clearIndexedSpriteDecodeBuffers(false);
         if (param0 >= 20) {
           return var1;

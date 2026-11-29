@@ -34,9 +34,9 @@ final class fg extends eh {
             SingleChildWidgetContainer.field_I = new int[param1 * 2];
           }
           var3 = -12 % ((param2 - 28) / 35);
-          if (null == em.field_b ||
-            !(em.field_b.length >= param1)) {
-            em.field_b = new int[2 * param1];
+          if (null == LoginCredentials.field_b ||
+            !(LoginCredentials.field_b.length >= param1)) {
+            LoginCredentials.field_b = new int[2 * param1];
           }
           if (oc.field_m == null ||
             !(oc.field_m.length >= param1)) {
@@ -62,9 +62,9 @@ final class fg extends eh {
               SingleChildWidgetContainer.field_I = new int[param1 * 2];
             }
             var3 = -12 % ((param2 - 28) / 35);
-            if (null == em.field_b ||
-              !(em.field_b.length >= param1)) {
-              em.field_b = new int[2 * param1];
+            if (null == LoginCredentials.field_b ||
+              !(LoginCredentials.field_b.length >= param1)) {
+              LoginCredentials.field_b = new int[2 * param1];
             }
             if (oc.field_m == null) {
               oc.field_m = new int[2 * param1];
@@ -114,9 +114,9 @@ final class fg extends eh {
             if (SingleChildWidgetContainer.field_I == null) {
               SingleChildWidgetContainer.field_I = new int[param1 * 2];
               var3 = -12 % ((param2 - 28) / 35);
-              if (null == em.field_b ||
-                !(em.field_b.length >= param1)) {
-                em.field_b = new int[2 * param1];
+              if (null == LoginCredentials.field_b ||
+                !(LoginCredentials.field_b.length >= param1)) {
+                LoginCredentials.field_b = new int[2 * param1];
               }
               if (oc.field_m == null) {
                 oc.field_m = new int[2 * param1];
@@ -165,9 +165,9 @@ final class fg extends eh {
             } else {
               if (SingleChildWidgetContainer.field_I.length >= param1) {
                 var3 = -12 % ((param2 - 28) / 35);
-                if (null == em.field_b ||
-                  !(em.field_b.length >= param1)) {
-                  em.field_b = new int[2 * param1];
+                if (null == LoginCredentials.field_b ||
+                  !(LoginCredentials.field_b.length >= param1)) {
+                  LoginCredentials.field_b = new int[2 * param1];
                 }
                 if (oc.field_m == null) {
                   oc.field_m = new int[2 * param1];
@@ -216,9 +216,9 @@ final class fg extends eh {
               } else {
                 SingleChildWidgetContainer.field_I = new int[param1 * 2];
                 var3 = -12 % ((param2 - 28) / 35);
-                if (null == em.field_b ||
-                  !(em.field_b.length >= param1)) {
-                  em.field_b = new int[2 * param1];
+                if (null == LoginCredentials.field_b ||
+                  !(LoginCredentials.field_b.length >= param1)) {
+                  LoginCredentials.field_b = new int[2 * param1];
                 }
                 if (oc.field_m == null) {
                   oc.field_m = new int[2 * param1];

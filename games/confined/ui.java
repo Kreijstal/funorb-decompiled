@@ -30,11 +30,11 @@ final class ui {
         if (param0 == 10) {
           var15 = "(" + ProxyAuthenticationRequiredException.field_c + " " + AsyncUrlDownload.field_c + " " + qm.field_y + ") " + Confined.field_F;
           var1 = var15;
-          if (0 >= ai.field_i) {
+          if (0 >= EncodedNameLoginCredentials.field_i) {
             return var1;
           }
           var1Lifetime3 = var15 + ":";
-          for (var2 = 0; ai.field_i > var2; var2++) {
+          for (var2 = 0; EncodedNameLoginCredentials.field_i > var2; var2++) {
             var16 = var1Lifetime3 + ' ';
             var3 = 255 & e.field_c.payload[var2];
             var4 = var3 >> 4;
@@ -57,11 +57,11 @@ final class ui {
         field_b = (String) null;
         var9 = "(" + ProxyAuthenticationRequiredException.field_c + " " + AsyncUrlDownload.field_c + " " + qm.field_y + ") " + Confined.field_F;
         var1Lifetime1 = var9;
-        if (0 >= ai.field_i) {
+        if (0 >= EncodedNameLoginCredentials.field_i) {
           return var1Lifetime1;
         }
         var1Lifetime2 = var9 + ":";
-        for (var2Lifetime1 = 0; ai.field_i > var2Lifetime1; var2Lifetime1++) {
+        for (var2Lifetime1 = 0; EncodedNameLoginCredentials.field_i > var2Lifetime1; var2Lifetime1++) {
           var13 = var1Lifetime2 + ' ';
           var3Lifetime1 = 255 & e.field_c.payload[var2Lifetime1];
           var4Lifetime1 = var3Lifetime1 >> 4;

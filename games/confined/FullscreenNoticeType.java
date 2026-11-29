@@ -17,14 +17,14 @@ final class FullscreenNoticeType {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!mc.a(param2, param0, param1, (byte) 119)) {
+          if (!mc.decodeSpriteSheetFromArchive(param2, param0, param1, (byte) 119)) {
             stackIn_2_0 = null;
             return (RgbSprite) (stackIn_2_0);
           }
           if (param3) {
             field_b = (kc) null;
           }
-          stackIn_6_0 = jk.buildFirstDecodedRgbSprite(255);
+          stackIn_6_0 = QuickChatPhraseArchive.buildFirstDecodedRgbSprite(255);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

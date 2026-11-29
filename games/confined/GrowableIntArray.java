@@ -107,7 +107,7 @@ final class GrowableIntArray {
             }
             var14Lifetime2 = stackIn_17_0;
             var15 = param3 * var64[var13] + param7 * var63[var13] + param2 * var62[var13] >> 8;
-            stackIn_19_0 = oj.field_D;
+            stackIn_19_0 = StrongCacheEntry.field_D;
             if (0 <= var15) {
               stackIn_20_1 = var15;
             } else {

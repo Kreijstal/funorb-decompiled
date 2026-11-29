@@ -470,7 +470,7 @@ final class PlayerShip extends MovingTunnelEntity {
           if (mc.field_e[99]) {
             var5++;
           }
-          if (mk.field_l) {
+          if (AlternateNameLoginCredentials.field_l) {
             var5 = -var5;
           }
           boolean decompiledFrameRemainder2 = true;
@@ -1063,7 +1063,7 @@ final class PlayerShip extends MovingTunnelEntity {
             boolean decompiledFrameCompleted3 = true;
             var11_ref = stackIn_340_0;
             if (null != var11_ref) {
-              this.a(this.field_bb, (TunnelEntity) (var11_ref), 0.2, this.field_jb, ac.field_c, -115);
+              this.a(this.field_bb, (TunnelEntity) (var11_ref), 0.2, this.field_jb, OverlayStateSupport.field_c, -115);
               var12 = 0;
               while (var12 < 5) {
                 var13 = this.field_Nb[var12];
@@ -1125,7 +1125,7 @@ final class PlayerShip extends MovingTunnelEntity {
                     var18 = 0;
                     break;
                   }
-                  this.a(false, var3, var18 * 3, ac.field_c);
+                  this.a(false, var3, var18 * 3, OverlayStateSupport.field_c);
                   this.field_Ab[var18].a(ud.field_o, var11, this.field_bb[2 + var18 * 3], var14, var16, ProgressMessageDialog.field_sb, rn.field_c, this.field_bb[var18 * 3], false, this.field_bb[1 + 3 * var18]);
                   this.field_Ab[var18].field_Q.field_m = this.field_Q * 96 >> 3;
                   this.field_A.field_b.addLast((IntrusiveNode) (this.field_Ab[var18]), (byte) -64);

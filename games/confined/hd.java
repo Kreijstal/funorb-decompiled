@@ -88,9 +88,9 @@ final class hd {
     final static int a(int param0) {
         if (param0 <= 38) {
           field_a = (String) null;
-          return oj.field_A;
+          return StrongCacheEntry.field_A;
         }
-        return oj.field_A;
+        return StrongCacheEntry.field_A;
     }
 
     static {

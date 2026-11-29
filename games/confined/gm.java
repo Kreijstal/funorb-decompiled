@@ -93,18 +93,18 @@ final class gm extends AcceleratingProjectile {
           this.drawInTunnel((PrimaryNodeDeque) null, 0.183731807417079, -74, (TunnelCamera) null, (DynamicLight) null);
           if (null != this.field_eb) {
             this.field_eb.f((byte) -125);
-            fl.a(this.a(-2384, bn.field_b, 1.5, 0.002, 0.5), 4);
+            fl.a(this.a(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
             return;
           }
-          fl.a(this.a(-2384, bn.field_b, 1.5, 0.002, 0.5), 4);
+          fl.a(this.a(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
           return;
         }
         if (null == this.field_eb) {
-          fl.a(this.a(-2384, bn.field_b, 1.5, 0.002, 0.5), 4);
+          fl.a(this.a(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
           return;
         }
         this.field_eb.f((byte) -125);
-        fl.a(this.a(-2384, bn.field_b, 1.5, 0.002, 0.5), 4);
+        fl.a(this.a(-2384, AccountTextValue.field_b, 1.5, 0.002, 0.5), 4);
     }
 
     gm(GameSession param0, PlayerShip param1) {

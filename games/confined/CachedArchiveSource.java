@@ -516,12 +516,12 @@ final class CachedArchiveSource extends ArchiveProvider {
             dn.field_d = id.a(2401, ki.field_d, 640, 0, 0, 480);
           } else {
             dn.field_d = gg.field_m.enterFullscreen(20742);
-            jk.a(2, false);
+            QuickChatPhraseArchive.notifyBrowserOfResize(2, false);
           }
           if (dn.field_d == null) {
             var2 = 3;
           } else {
-            ac.attachCanvasInputListeners(dn.field_d, (byte) -79);
+            OverlayStateSupport.attachCanvasInputListeners(dn.field_d, (byte) -79);
             var2 = 2;
           }
         }

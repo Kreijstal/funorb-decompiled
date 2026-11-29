@@ -257,7 +257,7 @@ class UiWidget extends IntrusiveNode {
                 CachedArchiveSource.a(1088164, 70, (byte) 50, 212, 112, 70);
                 pn.field_a.drawParagraph(LightningArc.field_ib, 220, 60, 340, 40, 4243584, -1, 0, 0, 20);
                 CachedArchiveSource.a(10110754, 120, (byte) 110, 232, 176, 120);
-                pn.field_a.drawParagraph(oj.field_z, 240, 110, 320, 40, 4243584, -1, 0, 0, 20);
+                pn.field_a.drawParagraph(StrongCacheEntry.field_z, 240, 110, 320, 40, 4243584, -1, 0, 0, 20);
                 CachedArchiveSource.a(11038741, 136, (byte) 107, 144, 144, 204);
                 CachedArchiveSource.a(11038741, 204, (byte) 52, 212, 144, 204);
                 CachedArchiveSource.a(11038741, 204, (byte) 87, 212, 212, 170);
@@ -300,7 +300,7 @@ class UiWidget extends IntrusiveNode {
             kc.a(false, 259, 13, 76);
             pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{ek.field_k}, rf.field_b, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{DropTargetWidgetContainer.field_L}, MovingTunnelEntity.field_J, 1177), 132, 123, 412, 60, 4243584, -1, 3, 1, 20);
-            pn.field_a.drawParagraph(nd.field_u, 152, 188, 412, 60, 4243584, -1, 3, 1, 20);
+            pn.field_a.drawParagraph(WeightedCacheEntry.field_u, 152, 188, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{cf.field_db}, kn.field_a, 1177), 132, 253, 412, 60, 4243584, -1, 3, 1, 20);
           }
           if (param1 > -120) {
@@ -313,7 +313,7 @@ class UiWidget extends IntrusiveNode {
             kc.a(false, 64, 12, 76);
             kc.a(false, 129, 5, 96);
             kc.a(false, 194, 17, 76);
-            lb.a(259, 100, 128, 96, 0.2, ri.field_c);
+            QuickChatPhraseDefinition.drawRotatingModelPreview(259, 100, 128, 96, 0.2, ri.field_c);
             pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{HighscoresRequest.field_x}, mm.field_fb, 1177), 132, 58, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{kc.field_r}, AsyncUrlDownload.field_f, 1177), 152, 123, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(rd.field_Ib, 132, 188, 412, 60, 4243584, -1, 3, 1, 20);
@@ -326,7 +326,7 @@ class UiWidget extends IntrusiveNode {
             kc.a(false, 64, 2, 96);
             kc.a(false, 129, 8, 76);
             kc.a(false, 194, 16, 96);
-            lb.a(259, 42, 128, 76, 0.2, DiskArchiveRequest.field_A);
+            QuickChatPhraseDefinition.drawRotatingModelPreview(259, 42, 128, 76, 0.2, DiskArchiveRequest.field_A);
             pn.field_a.drawParagraph(b.substituteIndexedPlaceholders(new String[]{r.field_b}, qm.field_A, 1177), 152, 58, 412, 60, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(SocketArchiveNetworkClient.field_q, 132, 123, 412, 40, 4243584, -1, 3, 1, 20);
             pn.field_a.drawParagraph(DisplayNameSelectionPanel.field_S, 152, 168, 412, 80, 4243584, -1, 3, 1, 20);

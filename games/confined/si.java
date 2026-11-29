@@ -45,7 +45,7 @@ final class si {
             for (var7 = 0; var7 < var4; var7++) {
               var11[var7] = AchievementUnlockEvent.field_p[EmailValidationError.bitwiseAnd(255, (int) var22[var7])];
             }
-            var1[var2] = new RgbSprite(kb.field_a, em.field_e, DualLinkNode.field_p[var2], ij.field_r[var2], InteractiveWidget.field_I[var2], TextLineMetrics.field_f[var2], var23);
+            var1[var2] = new RgbSprite(kb.field_a, LoginCredentials.field_e, DualLinkNode.field_p[var2], ij.field_r[var2], InteractiveWidget.field_I[var2], TextLineMetrics.field_f[var2], var23);
           } else {
             var16 = un.field_i[var2];
             var12 = var16;
@@ -57,7 +57,7 @@ final class si {
             for (var8 = 0; var4 > var8; var8++) {
               var7_ref_int__[var8] = nl.bitwiseOr(EmailValidationError.bitwiseAnd((int) var16[var8], 255) << 24, AchievementUnlockEvent.field_p[EmailValidationError.bitwiseAnd((int) var22[var8], 255)]);
             }
-            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(kb.field_a, em.field_e, DualLinkNode.field_p[var2], ij.field_r[var2], InteractiveWidget.field_I[var2], TextLineMetrics.field_f[var2], var18));
+            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(kb.field_a, LoginCredentials.field_e, DualLinkNode.field_p[var2], ij.field_r[var2], InteractiveWidget.field_I[var2], TextLineMetrics.field_f[var2], var18));
           }
         }
         StageDirector.clearIndexedSpriteDecodeBuffers(false);

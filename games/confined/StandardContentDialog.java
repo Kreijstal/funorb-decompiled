@@ -29,7 +29,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         try {
           if (param1 != null &&
             param1.length() >= gb.field_d) {
-            if (param1.length() > oj.field_x) {
+            if (param1.length() > StrongCacheEntry.field_x) {
               return true;
             }
             if (param0 < 58) {

@@ -6,7 +6,7 @@ final class wc extends id {
     private int field_ec;
     private gk field_Fb;
     private int field_Sb;
-    static jk field_Ub;
+    static QuickChatPhraseArchive field_Ub;
     private boolean field_Rb;
     static RgbSprite[] field_nc;
     static int field_Ob;

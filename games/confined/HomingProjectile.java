@@ -112,7 +112,7 @@ abstract class HomingProjectile extends MovingTunnelEntity {
           if (param2 > -122) {
             field_S = (String) null;
           }
-          if (mc.a(param3, param1, param0, (byte) 119)) {
+          if (mc.decodeSpriteSheetFromArchive(param3, param1, param0, (byte) 119)) {
             stackIn_6_0 = ArchiveSourceManager.a(-122);
             return stackIn_6_0;
           }

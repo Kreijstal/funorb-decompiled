@@ -278,7 +278,7 @@ final class NanoFrameTimer extends FrameTimer {
             uc.field_ab[1] = 2;
             ByteArrayPoolSupport.field_c[2] = LightningArc.field_mb;
             ByteArrayPoolSupport.field_c[5] = "";
-            ByteArrayPoolSupport.field_c[4] = em.field_c;
+            ByteArrayPoolSupport.field_c[4] = LoginCredentials.field_c;
             ByteArrayPoolSupport.field_c[3] = PcmOutputWorker.field_i;
             uc.field_ab[0] = 5;
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {

@@ -12,7 +12,7 @@ final class fi {
           fb.field_a = a.a("", -6728);
           fb.field_a.a(false, param1 + 64187);
           IntrusiveNode.a(param0, param1 ^ 122, param4, param3);
-          jk.a((byte) -81);
+          QuickChatPhraseArchive.initializeAccountDialogs((byte) -81);
           RichTextWidget.field_S = ml.field_a;
           ModalDialog.field_Q = ml.field_a;
           if (param1 != 0) {

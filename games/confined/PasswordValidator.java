@@ -156,7 +156,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_10_0;
           }
           if (wc.isRepeatedCharacterString(var5, -81)) {
-            stackIn_13_0 = mk.field_m;
+            stackIn_13_0 = AlternateNameLoginCredentials.field_m;
             return stackIn_13_0;
           }
           if (this.containsEmailComponent(param0, (byte) 124)) {

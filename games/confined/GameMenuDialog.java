@@ -269,13 +269,13 @@ final class GameMenuDialog {
         if (al.field_d != 1) {
           if (null == this.field_f &&
             !CachedArchiveSource.a(true)) {
-            this.field_f = om.a(0, 1, 3, 10, (byte) -30);
+            this.field_f = om.getOrRequestHighscores(0, 1, 3, 10, (byte) -30);
           }
           var2 = this.field_f;
         } else {
           if (null == this.field_d &&
             !CachedArchiveSource.a(true)) {
-            this.field_d = om.a(1, 1, 3, 10, (byte) -30);
+            this.field_d = om.getOrRequestHighscores(1, 1, 3, 10, (byte) -30);
           }
           var2 = this.field_d;
         }
@@ -373,7 +373,7 @@ final class GameMenuDialog {
           if (gk.field_r == 13 &&
             this.field_a) {
             this.playActivationSound((byte) -128);
-            ac.a(false);
+            OverlayStateSupport.resetOverlayState(false);
             return;
           }
           this.field_p.handleVerticalNavigation(-1);
@@ -898,7 +898,7 @@ final class GameMenuDialog {
                 }
               } else {
                 var8 = pn.field_a.stringWidth(qa.field_e);
-                var10 = pn.field_a.stringWidth(cc.field_p);
+                var10 = pn.field_a.stringWidth(MatchStatisticsRequest.field_p);
                 var9 = pn.field_a.stringWidth(DiskCacheWorker.field_k);
                 if (var10 > var8) {
                   var8 = var10;
@@ -930,7 +930,7 @@ final class GameMenuDialog {
                   if (6 != var3.field_d) {
                     throw new IllegalStateException();
                   }
-                  if (mk.field_l) {
+                  if (AlternateNameLoginCredentials.field_l) {
                     stackIn_43_0 = al.field_a;
                   } else {
                     stackIn_43_0 = di.field_c;
@@ -1178,8 +1178,8 @@ final class GameMenuDialog {
         }
         if (6 == var3 && (this.field_p.isPreviousOptionRequested((byte) 14) ||
           this.field_p.isNextOptionRequested((byte) 36))) {
-          stackIn_36_0 = !(mk.field_l);
-          mk.field_l = stackIn_36_0;
+          stackIn_36_0 = !(AlternateNameLoginCredentials.field_l);
+          AlternateNameLoginCredentials.field_l = stackIn_36_0;
           this.playActivationSound((byte) -126);
         }
         if (var3 == 7) {
@@ -1389,12 +1389,12 @@ final class GameMenuDialog {
           this.field_p.isActivationRequested((byte) 55)) {
           this.playActivationSound((byte) -125);
           qh.c(4);
-          DialogMessagePane.openQuitPage(false, ii.b(false));
+          DialogMessagePane.openQuitPage(false, EmailLoginCredentials.getActiveApplet(false));
         }
         if (var3 == 14 &&
           this.field_p.isActivationRequested((byte) 55)) {
           this.playActivationSound((byte) -127);
-          ac.a(false);
+          OverlayStateSupport.resetOverlayState(false);
           return true;
         }
         if (param0 != 0) {

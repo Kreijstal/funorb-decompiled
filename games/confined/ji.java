@@ -51,7 +51,7 @@ final class ji {
               dc.d(107);
               return;
             }
-            var5 = ai.field_i - var10.position;
+            var5 = EncodedNameLoginCredentials.field_i - var10.position;
             var12 = var4_ref_ca.field_p;
             var11 = var12;
             var6 = var11;

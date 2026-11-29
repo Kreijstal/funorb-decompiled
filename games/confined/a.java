@@ -42,10 +42,10 @@ final class a {
     final static void a(int param0) {
         if (!DisplayMode.field_g) {
           if (TextFieldValidator.field_f == null) {
-            TextFieldValidator.field_f = ij.a(param0 ^ -108, 4);
+            TextFieldValidator.field_f = ij.queueProgressMarkerRequest(param0 ^ -108, 4);
           }
           if (TextFieldValidator.field_f.field_o) {
-            oj.field_B = oj.field_B & ~TextFieldValidator.field_f.field_s;
+            StrongCacheEntry.field_B = StrongCacheEntry.field_B & ~TextFieldValidator.field_f.field_s;
             NetworkGameClient.field_o = NetworkGameClient.field_o | TextFieldValidator.field_f.field_s;
             TextFieldValidator.field_f = null;
             DisplayMode.field_g = true;
@@ -69,8 +69,8 @@ final class a {
         RuntimeException decompiledCaughtException = null;
         try {
           var4_int = 83 % ((param3 + 25) / 50);
-          if (mc.a(param2, param1, param0, (byte) 119)) {
-            return FullscreenStatusDialog.o(85);
+          if (mc.decodeSpriteSheetFromArchive(param2, param1, param0, (byte) 119)) {
+            return FullscreenStatusDialog.buildFirstDecodedIndexedSprite(85);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

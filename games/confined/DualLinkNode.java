@@ -32,7 +32,7 @@ class DualLinkNode extends IntrusiveNode {
           if (param0 != -5744) {
             field_p = (int[]) null;
           }
-          if (mc.a(param2, param1, param3, (byte) 119)) {
+          if (mc.decodeSpriteSheetFromArchive(param2, param1, param3, (byte) 119)) {
             return si.a((byte) -9);
           }
           return null;

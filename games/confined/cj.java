@@ -38,7 +38,7 @@ final class cj implements WidgetRenderer {
             var6 = (ResourceArchive) null;
             cj.a(-84, -90, (ResourceArchive) null, -34, (ResourceArchive) null);
           }
-          if (!mc.a(param0, param1, param4, (byte) 119)) {
+          if (!mc.decodeSpriteSheetFromArchive(param0, param1, param4, (byte) 119)) {
             return null;
           }
           stackIn_6_0 = FrameTimer.a(2563, param2.getFile((byte) -2, param1, param0));

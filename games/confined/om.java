@@ -24,7 +24,7 @@ final class om extends IntrusiveNode {
         field_o = null;
     }
 
-    final static HighscoresRequest a(int param0, int param1, int param2, int param3, byte param4) {
+    final static HighscoresRequest getOrRequestHighscores(int param0, int param1, int param2, int param3, byte param4) {
         Object var5;
         HighscoresRequest var5_ref;
         int var6;
@@ -71,10 +71,10 @@ final class om extends IntrusiveNode {
     final static void b(boolean param0) {
         if (!param0) {
           field_s = (ArchiveNetworkClient) null;
-          gb.setAppletStartupMarker((byte) -94, ii.b(false));
+          gb.setAppletStartupMarker((byte) -94, EmailLoginCredentials.getActiveApplet(false));
           return;
         }
-        gb.setAppletStartupMarker((byte) -94, ii.b(false));
+        gb.setAppletStartupMarker((byte) -94, EmailLoginCredentials.getActiveApplet(false));
     }
 
     private om() throws Throwable {

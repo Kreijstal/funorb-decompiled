@@ -263,7 +263,7 @@ abstract class DampedProjectile extends MovingTunnelEntity {
     }
 
     final static void a(byte param0, int param1) {
-        em.field_a = 20 * param1 / 50;
+        LoginCredentials.field_a = 20 * param1 / 50;
         if (param0 == -35) {
           ProgressMarkerRequest.field_u = 4 * param1 / 50;
           return;

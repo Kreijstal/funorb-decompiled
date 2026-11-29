@@ -41,7 +41,7 @@ final class ll {
             stackIn_9_0 = SoundCache.field_g;
             return stackIn_9_0;
           }
-          var3 = ij.a(0, '.', param1);
+          var3 = ij.splitOnCharacter(0, '.', param1);
           if (var3.length < 2) {
             stackIn_12_0 = DefaultTextWidgetRenderer.field_q;
             return stackIn_12_0;

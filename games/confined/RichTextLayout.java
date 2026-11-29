@@ -1057,7 +1057,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime108 = wm.a("instructions_BossMeter", (byte) 28);
           if (var2Lifetime108 != null) {
-            oj.field_z = EmailValidationError.a(0, var2Lifetime108);
+            StrongCacheEntry.field_z = EmailValidationError.a(0, var2Lifetime108);
           }
           var2Lifetime109 = wm.a("instructions_ReadyEnergyMeter", (byte) 88);
           if (var2Lifetime109 != null) {
@@ -1097,7 +1097,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime118 = wm.a("instructions_WingPods", (byte) 123);
           if (var2Lifetime118 != null) {
-            nd.field_u = EmailValidationError.a(0, var2Lifetime118);
+            WeightedCacheEntry.field_u = EmailValidationError.a(0, var2Lifetime118);
           }
           var2Lifetime119 = wm.a("instructions_NuclearMissiles", (byte) 60);
           if (null != var2Lifetime119) {
@@ -1221,7 +1221,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime149 = wm.a("swapUpDownColon", (byte) 94);
           if (null != var2Lifetime149) {
-            cc.field_p = EmailValidationError.a(0, var2Lifetime149);
+            MatchStatisticsRequest.field_p = EmailValidationError.a(0, var2Lifetime149);
           }
           var2Lifetime150 = wm.a("devQuoteMiniboss", (byte) 119);
           if (var2Lifetime150 != null) {
@@ -1245,7 +1245,7 @@ final class RichTextLayout extends TextLayout {
           }
           var2Lifetime155 = wm.a("spreadFire", (byte) 58);
           if (null != var2Lifetime155) {
-            ii.field_i = EmailValidationError.a(0, var2Lifetime155);
+            EmailLoginCredentials.field_i = EmailValidationError.a(0, var2Lifetime155);
           }
           var2Lifetime156 = wm.a("youAlreadyHaveSpreadFire", (byte) 31);
           if (null != var2Lifetime156) {

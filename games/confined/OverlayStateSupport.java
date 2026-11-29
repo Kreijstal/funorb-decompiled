@@ -1,21 +1,21 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ac {
+final class OverlayStateSupport {
     static double[] field_c;
     static volatile boolean field_a;
     static int field_b;
 
-    public static void a(byte param0) {
+    public static void clearOverlaySupportStatics(byte param0) {
         if (param0 != -54) {
-          ac.a(false);
+          OverlayStateSupport.resetOverlayState(false);
           field_c = null;
           return;
         }
         field_c = null;
     }
 
-    final static void a(boolean param0) {
+    final static void resetOverlayState(boolean param0) {
         kc.field_o = false;
         KeyboardInput.field_a = null;
         bj.field_m = param0 ? true : false;
@@ -35,7 +35,7 @@ final class ac {
         String stackIn_9_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          ii.attachKeyboardListeners((java.awt.Component) ((Object) param0), 30);
+          EmailLoginCredentials.attachKeyboardListeners((java.awt.Component) ((Object) param0), 30);
           if (param1 >= -72) {
             return;
           }

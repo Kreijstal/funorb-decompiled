@@ -108,13 +108,13 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         }
     }
 
-    final static em a(int param0, String param1, String param2, boolean param3) {
+    final static LoginCredentials createLoginCredentialsFromText(int param0, String param1, String param2, boolean param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
         CharSequence var7 = null;
-        em stackIn_5_0 = null;
-        em stackIn_7_0 = null;
+        LoginCredentials stackIn_5_0 = null;
+        LoginCredentials stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -131,10 +131,10 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
             var6 = param1;
           }
           if (param0 == 12831) {
-            stackIn_7_0 = g.a(-26547, var4_long, param3, (String) (var6), param2);
+            stackIn_7_0 = g.createLoginCredentials(-26547, var4_long, param3, (String) (var6), param2);
             return stackIn_7_0;
           }
-          stackIn_5_0 = (em) null;
+          stackIn_5_0 = (LoginCredentials) null;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -166,7 +166,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         var3 = (ModalDialog) (var2.startFromTail((byte) 120));
         if (param0 != -110) {
           var5 = (String) null;
-          ModalDialogHost.a(64, (String) null, (String) null, false);
+          ModalDialogHost.createLoginCredentialsFromText(64, (String) null, (String) null, false);
         }
         while (var3 != null) {
           if (var3.field_H) {

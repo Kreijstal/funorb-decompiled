@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class em {
+abstract class LoginCredentials {
     static int field_e;
     static int[] field_b;
     static String field_c;
@@ -32,9 +32,9 @@ abstract class em {
         field_f = null;
     }
 
-    abstract si b(byte param0);
+    abstract si getLoginMethod(byte param0);
 
-    abstract void a(PacketBuffer param0, byte param1);
+    abstract void writeCredentials(PacketBuffer param0, byte param1);
 
     static {
         field_c = "to return to the normal view.";

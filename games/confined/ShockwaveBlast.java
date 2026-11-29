@@ -16,7 +16,7 @@ final class ShockwaveBlast extends ka {
             return false;
           }
           if (null == mg.field_a) {
-            mg.field_a = IndexedSpriteState.field_k.requestDirectSocket(nd.field_s, -90, af.field_ab);
+            mg.field_a = IndexedSpriteState.field_k.requestDirectSocket(WeightedCacheEntry.field_s, -90, af.field_ab);
           }
           if (mg.field_a.status == 0) {
             return false;

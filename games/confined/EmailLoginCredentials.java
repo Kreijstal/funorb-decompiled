@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ii extends em {
+final class EmailLoginCredentials extends LoginCredentials {
     private String field_j;
     static String field_i;
     private String field_h;
@@ -20,7 +20,7 @@ final class ii extends em {
         }
     }
 
-    final void a(PacketBuffer param0, byte param1) {
+    final void writeCredentials(PacketBuffer param0, byte param1) {
         if (param1 <= 47) {
           return;
         }
@@ -32,7 +32,7 @@ final class ii extends em {
         }
     }
 
-    final static java.applet.Applet b(boolean param0) {
+    final static java.applet.Applet getActiveApplet(boolean param0) {
         if (null != kc.field_d) {
           return kc.field_d;
         }
@@ -42,20 +42,20 @@ final class ii extends em {
         return (java.applet.Applet) ((Object) rj.field_e);
     }
 
-    final si b(byte param0) {
+    final si getLoginMethod(byte param0) {
         int var2 = 111 % ((51 - param0) / 57);
         return IntrusiveNodeHashTable.field_a;
     }
 
-    public static void a(boolean param0) {
+    public static void clearEmailLoginStatics(boolean param0) {
         field_g = null;
         field_i = null;
         if (param0) {
-          ii.b(false);
+          EmailLoginCredentials.getActiveApplet(false);
         }
     }
 
-    final static void c(byte param0) {
+    final static void advanceHudMessageAnimations(byte param0) {
         int var1_int = 0;
         int var6 = 0;
         int stackIn_11_0 = 0;
@@ -100,7 +100,7 @@ final class ii extends em {
         }
     }
 
-    ii(String param0, String param1) {
+    EmailLoginCredentials(String param0, String param1) {
         try {
           this.field_h = param0;
           this.field_j = param1;

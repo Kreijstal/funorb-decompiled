@@ -1,17 +1,17 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cc extends IntrusiveNode {
+final class MatchStatisticsRequest extends IntrusiveNode {
     private int field_n;
     private int field_o;
     static String field_p;
     static int field_m;
 
-    final static void b(int param0) {
+    final static void handleMatchStatisticsResponse(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        cc var3 = null;
+        MatchStatisticsRequest var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -34,10 +34,10 @@ final class cc extends IntrusiveNode {
           var13 = e.field_c;
           var15 = var13;
           var2 = var15.readUnsignedByte(32);
-          var3 = (cc) (uc.field_bb.beginForward(77));
+          var3 = (MatchStatisticsRequest) (uc.field_bb.beginForward(77));
           while (var3 != null) {
             if (var2 != var3.field_o) {
-              var3 = (cc) (uc.field_bb.nextForward(param0 ^ 2123));
+              var3 = (MatchStatisticsRequest) (uc.field_bb.nextForward(param0 ^ 2123));
               continue;
             }
             break;
@@ -49,9 +49,9 @@ final class cc extends IntrusiveNode {
           var4 = var15.readUnsignedByte(32);
           if (param0 != var4) {
             var5 = var3.field_n;
-            em.field_f[0] = ConfirmedEmailAvailabilityValidator.field_m;
+            LoginCredentials.field_f[0] = ConfirmedEmailAvailabilityValidator.field_m;
             for (var6_int = 1; var6_int < var4; var6_int++) {
-              em.field_f[var6_int] = var13.readString(true);
+              LoginCredentials.field_f[var6_int] = var13.readString(true);
             }
             fg.a(var5, var4, (byte) -63);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
@@ -62,7 +62,7 @@ final class cc extends IntrusiveNode {
                 PowerUpPickup.a(eh.field_R, AccountNameAvailabilityValidator.field_h, var6_intLifetime1, PlayerShip.field_gb, (byte) 74, ll.field_d);
               }
             }
-            ArchiveLoadStep.a(var5, (byte) 117);
+            ArchiveLoadStep.sortMatchStatisticRows(var5, (byte) 117);
             var6 = new String[2][var5];
             var19 = new int[2][4 * var5];
             var8 = mc.field_c;
@@ -70,13 +70,13 @@ final class cc extends IntrusiveNode {
             var10 = 0;
             while (var9 < var8) {
               var11 = ContentTransitionDialog.field_rb[var9];
-              var6[0][var10] = em.field_f[var11];
+              var6[0][var10] = LoginCredentials.field_f[var11];
               var19[0][4 * var10] = AchievementUnlockEvent.field_n[var11];
               var19[0][4 * var10 + 1] = SingleChildWidgetContainer.field_I[var11];
-              var19[0][4 * var10 + 2] = em.field_b[var11];
+              var19[0][4 * var10 + 2] = LoginCredentials.field_b[var11];
               var19[0][4 * var10 + 3] = oc.field_m[var11];
-              if (im.a(em.field_f[var11], -110) &&
-                em.field_b[var11] + SingleChildWidgetContainer.field_I[var11] + oc.field_m[var11] == 0) {
+              if (im.a(LoginCredentials.field_f[var11], -110) &&
+                LoginCredentials.field_b[var11] + SingleChildWidgetContainer.field_I[var11] + oc.field_m[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -88,13 +88,13 @@ final class cc extends IntrusiveNode {
             var10Lifetime1 = var14;
             while (var9Lifetime1 < var8) {
               var11Lifetime1 = ContentTransitionDialog.field_rb[var5 + var9Lifetime1];
-              var6[1][var14] = em.field_f[var11Lifetime1];
+              var6[1][var14] = LoginCredentials.field_f[var11Lifetime1];
               var19[1][4 * var14] = AchievementUnlockEvent.field_n[var11Lifetime1];
               var19[1][var14 * 4 + 1] = SingleChildWidgetContainer.field_I[var11Lifetime1];
-              var19[1][2 + 4 * var14] = em.field_b[var11Lifetime1];
+              var19[1][2 + 4 * var14] = LoginCredentials.field_b[var11Lifetime1];
               var19[1][4 * var14 + 3] = oc.field_m[var11Lifetime1];
-              if (im.a(em.field_f[var11Lifetime1], param0 ^ 44) &&
-                em.field_b[var11Lifetime1] + SingleChildWidgetContainer.field_I[var11Lifetime1] + oc.field_m[var11Lifetime1] == 0) {
+              if (im.a(LoginCredentials.field_f[var11Lifetime1], param0 ^ 44) &&
+                LoginCredentials.field_b[var11Lifetime1] + SingleChildWidgetContainer.field_I[var11Lifetime1] + oc.field_m[var11Lifetime1] == 0) {
                 var6[1][var14] = null;
                 var14--;
               }
@@ -122,21 +122,21 @@ final class cc extends IntrusiveNode {
 
     final static boolean a(byte param0) {
         if (param0 <= 79) {
-          cc.b(true);
+          MatchStatisticsRequest.clearMatchStatisticsStatics(true);
         }
         return null == dn.field_d ? on.field_e : true;
     }
 
-    final static int a(boolean param0, byte param1, int param2, int param3) {
+    final static int pollAccountDialogAction(boolean param0, byte param1, int param2, int param3) {
         if (param1 >= -109) {
           field_p = (String) null;
         }
         return oc.b(1);
     }
 
-    public static void b(boolean param0) {
+    public static void clearMatchStatisticsStatics(boolean param0) {
         if (!param0) {
-          cc.openCachedArchiveById(-115, 67);
+          MatchStatisticsRequest.openCachedArchiveById(-115, 67);
         }
         field_p = null;
     }
@@ -168,7 +168,7 @@ final class cc extends IntrusiveNode {
         }
     }
 
-    private cc() throws Throwable {
+    private MatchStatisticsRequest() throws Throwable {
         throw new Error();
     }
 

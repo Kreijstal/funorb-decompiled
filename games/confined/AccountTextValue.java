@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bn {
+final class AccountTextValue {
     static PcmSample field_b;
     private boolean field_a;
     static String field_d;
@@ -70,7 +70,7 @@ final class bn {
         field_b = null;
     }
 
-    final static void c(int param0) {
+    final static void showProgressNotice(int param0) {
         TunnelCamera.field_Z.closeAllDialogs((byte) 127);
         if (ui.field_c == null) {
           ui.field_c = new ProgressDialog(TunnelCamera.field_Z, cb.field_b);
@@ -78,24 +78,24 @@ final class bn {
         TunnelCamera.field_Z.showDialog(ui.field_c, param0);
     }
 
-    final boolean b(int param0) {
+    final boolean shouldSendInDetailsCheck(int param0) {
         if (param0 != 0) {
           short[] var3 = (short[]) null;
-          bn.readPackedShortArray(69, (CipherPacketBuffer) null, (short[]) null, 72);
+          AccountTextValue.readPackedShortArray(69, (CipherPacketBuffer) null, (short[]) null, 72);
         }
         return this.field_a;
     }
 
-    final String a(int param0) {
+    final String getText(int param0) {
         int var2 = -76 / ((param0 + 20) / 48);
         return this.field_c;
     }
 
-    bn(String param0) {
+    AccountTextValue(String param0) {
         this(param0, false);
     }
 
-    bn(String param0, boolean param1) {
+    AccountTextValue(String param0, boolean param1) {
         boolean stackIn_6_1 = false;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;

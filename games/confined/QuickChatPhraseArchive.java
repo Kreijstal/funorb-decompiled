@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jk {
+final class QuickChatPhraseArchive {
     static MeshData[] field_c;
     private WeightedObjectCache field_d;
     private ResourceArchive field_a;
     private ResourceArchive field_b;
 
-    final static void a(int param0, boolean param1) {
+    final static void notifyBrowserOfResize(int param0, boolean param1) {
         try {
           Throwable decompiledCaughtException = null;
           Throwable var2 = null;
           try {
-            JavaScriptBridge.callWithArguments((byte) 53, "resizing", ii.b(param1), new Object[]{new Integer(param0)});
+            JavaScriptBridge.callWithArguments((byte) 53, "resizing", EmailLoginCredentials.getActiveApplet(param1), new Object[]{new Integer(param0)});
           } catch (java.lang.Throwable decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = decompiledCaughtException;
@@ -254,9 +254,9 @@ final class jk {
         return;
     }
 
-    final lb b(int param0, int param1) {
+    final QuickChatPhraseDefinition getPhrase(int param0, int param1) {
         byte[] var4 = null;
-        lb var3 = (lb) (this.field_d.get(param0 ^ param0, (long)param1));
+        QuickChatPhraseDefinition var3 = (QuickChatPhraseDefinition) (this.field_d.get(param0 ^ param0, (long)param1));
         if (var3 != null) {
           return var3;
         }
@@ -265,25 +265,25 @@ final class jk {
         } else {
           var4 = this.field_b.getFile((byte) -2, 1, 32767 & param1);
         }
-        var3 = new lb();
+        var3 = new QuickChatPhraseDefinition();
         if (var4 != null) {
-          var3.a(-119, new PacketBuffer(var4));
+          var3.decodePhraseDefinition(-119, new PacketBuffer(var4));
         }
         if (param1 >= 32768) {
-          var3.f(0);
+          var3.markExtendedPhraseLinks(0);
         }
         this.field_d.put((byte) -2, (long)param1, var3);
         return var3;
     }
 
-    final static void a(byte param0) {
+    final static void initializeAccountDialogs(byte param0) {
         KeyboardInput.field_d = DisplayMode.a(4314);
         TunnelCamera.field_Z = new ModalDialogHost();
         if (param0 <= -29) {
           GrowableIntArray.a(-106, true, true);
           return;
         }
-        jk.clearStaticReferences(54);
+        QuickChatPhraseArchive.clearStaticReferences(54);
         GrowableIntArray.a(-106, true, true);
     }
 
@@ -308,7 +308,7 @@ final class jk {
           var3[var4_int] = AchievementUnlockEvent.field_p[EmailValidationError.bitwiseAnd(255, (int) var2[var4_int])];
         }
         if (param0 == 255) {
-          var4 = new RgbSprite(kb.field_a, em.field_e, DualLinkNode.field_p[0], ij.field_r[0], InteractiveWidget.field_I[0], TextLineMetrics.field_f[0], var3);
+          var4 = new RgbSprite(kb.field_a, LoginCredentials.field_e, DualLinkNode.field_p[0], ij.field_r[0], InteractiveWidget.field_I[0], TextLineMetrics.field_f[0], var3);
           StageDirector.clearIndexedSpriteDecodeBuffers(false);
           return var4;
         }
@@ -322,7 +322,7 @@ final class jk {
         field_c = null;
     }
 
-    private jk() throws Throwable {
+    private QuickChatPhraseArchive() throws Throwable {
         throw new Error();
     }
 

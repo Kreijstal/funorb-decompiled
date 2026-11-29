@@ -4,7 +4,7 @@
 class PacketBuffer extends IntrusiveNode {
     int position;
     byte[] payload;
-    static em field_o;
+    static LoginCredentials field_o;
 
     public static void clearBufferStatics(int param0) {
         if (param0 != -4) {
@@ -74,7 +74,7 @@ class PacketBuffer extends IntrusiveNode {
         }
     }
 
-    final static void i(byte param0) {
+    final static void handleContactListUpdate(byte param0) {
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
         int stackIn_11_0 = 0;
@@ -651,7 +651,7 @@ class PacketBuffer extends IntrusiveNode {
           this.position = this.position + 1;
           this.payload[fieldTemp$0] = (byte)param1;
           if (param0 < 85) {
-            field_o = (em) null;
+            field_o = (LoginCredentials) null;
           }
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "kg.Q(" + param0 + ',' + param1 + ')');
@@ -978,7 +978,7 @@ class PacketBuffer extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            field_o = (em) null;
+            field_o = (LoginCredentials) null;
           }
           fieldTemp$1 = this.position;
           this.position = this.position + 1;
@@ -1032,7 +1032,7 @@ class PacketBuffer extends IntrusiveNode {
 
     final static void c(boolean param0) {
         try {
-          ac.a(param0);
+          OverlayStateSupport.resetOverlayState(param0);
           vl.field_b = true;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "kg.A(" + param0 + ')');

@@ -49,7 +49,7 @@ final class kj {
           if (param3) {
             kj.clearStaticReferences(13);
           }
-          if (mc.a(param2, param1, param0, (byte) 119)) {
+          if (mc.decodeSpriteSheetFromArchive(param2, param1, param0, (byte) 119)) {
             return Confined.createDecodedIndexedSprites((byte) 118);
           }
           return null;

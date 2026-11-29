@@ -140,7 +140,7 @@ final class pe extends IntrusiveNode {
         throw new Error();
     }
 
-    final static boolean a(int[] param0, int param1) {
+    final static boolean pollIncomingGamePacket(int[] param0, int param1) {
         int var5_int = 0;
         int var6 = 0;
         int stackIn_18_0 = 0;
@@ -169,9 +169,9 @@ final class pe extends IntrusiveNode {
             if (var4_ref_hc != null &&
               var4_ref_hc.field_r < var2_long) {
               var4_ref_hc.unlink(true);
-              ai.field_i = var4_ref_hc.field_q.length;
+              EncodedNameLoginCredentials.field_i = var4_ref_hc.field_q.length;
               e.field_c.position = 0;
-              for (var5_int = 0; var5_int < ai.field_i; var5_int++) {
+              for (var5_int = 0; var5_int < EncodedNameLoginCredentials.field_i; var5_int++) {
                 e.field_c.payload[var5_int] = var4_ref_hc.field_q[var5_int];
               }
               ProxyAuthenticationRequiredException.field_c = AsyncUrlDownload.field_c;
@@ -203,7 +203,7 @@ final class pe extends IntrusiveNode {
               }
               GuestPlayConfirmationForm.field_S = e.field_c.readCipheredByte(-1);
               e.field_c.position = 0;
-              ai.field_i = param0[GuestPlayConfirmationForm.field_S];
+              EncodedNameLoginCredentials.field_i = param0[GuestPlayConfirmationForm.field_S];
             }
             if (!jc.a(-111)) {
               return false;
@@ -223,8 +223,8 @@ final class pe extends IntrusiveNode {
                 var4 = 0;
               }
             }
-            var5 = new DelayedServerPacket((long)var4 + var2_long, GuestPlayConfirmationForm.field_S, new byte[ai.field_i]);
-            for (var6 = 0; var6 < ai.field_i; var6++) {
+            var5 = new DelayedServerPacket((long)var4 + var2_long, GuestPlayConfirmationForm.field_S, new byte[EncodedNameLoginCredentials.field_i]);
+            for (var6 = 0; var6 < EncodedNameLoginCredentials.field_i; var6++) {
               var5.field_q[var6] = e.field_c.payload[var6];
             }
             qh.field_w.addLast((IntrusiveNode) (var5), (byte) -93);

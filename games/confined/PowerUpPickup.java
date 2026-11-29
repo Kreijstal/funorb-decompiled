@@ -241,7 +241,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
           ka.field_P = param3;
         }
         SingleChildWidgetContainer.field_I[mc.field_c] = param1;
-        em.field_b[mc.field_c] = param0;
+        LoginCredentials.field_b[mc.field_c] = param0;
         oc.field_m[mc.field_c] = param5;
         int var6 = param0 + (param1 + param5);
         int var7 = 0 != var6 ? 1000 * param1 / var6 : 0;
@@ -327,7 +327,7 @@ final class PowerUpPickup extends MovingTunnelEntity {
                 this.a(SectorCacheStore.field_e, -88);
               } else {
                 param1.field_Eb = true;
-                kc.a(ii.field_i, (TunnelEntity) (this), 125, param1.field_Rb);
+                kc.a(EmailLoginCredentials.field_i, (TunnelEntity) (this), 125, param1.field_Rb);
                 param1.field_Rb = false;
                 this.d(10797);
               }

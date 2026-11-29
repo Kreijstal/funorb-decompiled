@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class nd extends DualLinkNode {
+abstract class WeightedCacheEntry extends DualLinkNode {
     static int field_s;
     static String field_u;
     int field_t;
@@ -13,7 +13,7 @@ abstract class nd extends DualLinkNode {
         }
     }
 
-    abstract boolean f(byte param0);
+    abstract boolean isSoftReference(byte param0);
 
     final static boolean isSupportedCp1252KeyCharacter(char param0, byte param1) {
         int var3 = 0;
@@ -26,7 +26,7 @@ abstract class nd extends DualLinkNode {
         var5 = Confined.field_J ? 1 : 0;
         try {
           if (param1 != -18) {
-            nd.clearStaticReferences(-35);
+            WeightedCacheEntry.clearStaticReferences(-35);
           }
           if ((param0 <= 0 ||
             param0 >= 128) &&
@@ -53,7 +53,7 @@ abstract class nd extends DualLinkNode {
         }
     }
 
-    final static void e(byte param0) {
+    final static void buildSmallerRockModels(byte param0) {
         int var1_int = 0;
         int var2 = 0;
         MeshData[] dupTemp$0 = null;
@@ -84,9 +84,9 @@ abstract class nd extends DualLinkNode {
         }
     }
 
-    abstract Object d(int param0);
+    abstract Object getValue(int param0);
 
-    nd(int param0) {
+    WeightedCacheEntry(int param0) {
         this.field_t = param0;
     }
 

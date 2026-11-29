@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mk extends ai {
+final class AlternateNameLoginCredentials extends EncodedNameLoginCredentials {
     static char[] field_n;
     static String field_k;
     static boolean field_l;
     static String field_m;
     static boolean field_o;
 
-    mk(long param0, String param1) {
+    AlternateNameLoginCredentials(long param0, String param1) {
         super(param0, param1);
     }
 
-    final static void a(String param0, boolean param1, float param2, int param3) {
+    final static void showLoadingProgressDialog(String param0, boolean param1, float param2, int param3) {
         try {
           if (ui.field_c == null) {
             ui.field_c = new ProgressDialog(TunnelCamera.field_Z, cb.field_b);
@@ -21,7 +21,7 @@ final class mk extends ai {
           ui.field_c.setProgress(-67, param1, param2, param0);
           SoftwareRasterizer.clearRaster();
           if (param3 > -34) {
-            mk.b(41);
+            AlternateNameLoginCredentials.pushRasterState(41);
           }
           ProjectileRay.a((byte) 35, true);
         } catch (RuntimeException runtimeException) {
@@ -41,12 +41,12 @@ final class mk extends ai {
         field_k = null;
     }
 
-    final si b(byte param0) {
+    final si getLoginMethod(byte param0) {
         int var2 = 114 % ((param0 - 51) / 57);
         return BufferedSocket.field_c;
     }
 
-    final static void b(int param0) {
+    final static void pushRasterState(int param0) {
         ud var1 = null;
         ud var1Lifetime1;
         if (param0 == 128) {

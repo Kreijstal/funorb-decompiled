@@ -219,7 +219,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     public SocketArchiveNetworkClient() {
     }
 
-    final static void a(byte param0, int param1, IntArrayReadRequest param2) {
+    final static void writeIntArrayReadRequest(byte param0, int param1, IntArrayReadRequest param2) {
         CipherPacketBuffer var3 = null;
         try {
           var3 = CursorNodeHashTable.field_a;

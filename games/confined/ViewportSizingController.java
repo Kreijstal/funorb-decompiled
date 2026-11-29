@@ -164,7 +164,7 @@ final class ViewportSizingController {
         this.field_o = wm.field_ab;
         this.field_p = im.field_b;
         this.field_e.resizeViewport(this.field_a, this.field_k, param0 ^ 21837);
-        ac.field_a = false;
+        OverlayStateSupport.field_a = false;
         if (param0 != 20742) {
           this.field_a = 67;
         }

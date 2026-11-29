@@ -42,7 +42,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void h(int param0) {
+    final static void handleBytePayloadResponse(int param0) {
         RuntimeException var1 = null;
         int var2 = 0;
         pe var3_ref_pe = null;
@@ -115,7 +115,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static int a(bn param0, bn param1, byte param2) {
+    final static int pollAccountDetailsValidation(AccountTextValue param0, AccountTextValue param1, byte param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;
@@ -130,7 +130,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             DropTargetWidgetContainer.clearStaticReferences((byte) 110);
           }
           var4 = (String) null;
-          stackIn_3_0 = ai.a(0, (String) null, param0, false, 0, 126, param1);
+          stackIn_3_0 = EncodedNameLoginCredentials.pollAccountRequest(0, (String) null, param0, false, 0, 126, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

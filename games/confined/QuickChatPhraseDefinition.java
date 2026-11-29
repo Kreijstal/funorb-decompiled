@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lb extends DualLinkNode {
+final class QuickChatPhraseDefinition extends DualLinkNode {
     private String[] field_w;
     int[] field_s;
     private int[][] field_t;
     static int[] field_u;
     private int[] field_v;
 
-    final void a(int param0, PacketBuffer param1) {
+    final void decodePhraseDefinition(int param0, PacketBuffer param1) {
         int var3_int = 0;
         int var4 = 0;
         int var5 = 0;
@@ -25,7 +25,7 @@ final class lb extends DualLinkNode {
             if (var4 == 0) {
               return;
             }
-            this.a(0, param1, var4);
+            this.decodePhraseField(0, param1, var4);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -41,7 +41,7 @@ final class lb extends DualLinkNode {
         }
     }
 
-    private final void a(int param0, PacketBuffer param1, int param2) {
+    private final void decodePhraseField(int param0, PacketBuffer param1, int param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_22_0 = null;
@@ -57,7 +57,7 @@ final class lb extends DualLinkNode {
         var9 = Confined.field_J ? 1 : 0;
         try {
           if (param0 != 0) {
-            lb.roundUpPowerOfTwo(-24, 127);
+            QuickChatPhraseDefinition.roundUpPowerOfTwo(-24, 127);
           }
           if (1 != param2) {
             if (param2 == 2) {
@@ -88,7 +88,7 @@ final class lb extends DualLinkNode {
               }
             }
           } else {
-            this.field_w = ij.a(0, '<', param1.readString(true));
+            this.field_w = ij.splitOnCharacter(0, '<', param1.readString(true));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -105,7 +105,7 @@ final class lb extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, double param4, MeshData param5) {
+    final static void drawRotatingModelPreview(int param0, int param1, int param2, int param3, double param4, MeshData param5) {
         TriangleRasterizer.setProjectionCenter(param3 + 24, param0 + 24);
         int var7_int = (int)(Math.cos((double)(HighscoresRequest.field_r & 511) * 0.03681553890925539) * 65536.0);
         int var8 = (int)(65536.0 * Math.sin(0.03681553890925539 * (double)(511 & HighscoresRequest.field_r)));
@@ -133,7 +133,7 @@ final class lb extends DualLinkNode {
         }
     }
 
-    final String e(byte param0) {
+    final String getPhraseDisplayText(byte param0) {
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
         int var3 = 0;
@@ -160,13 +160,13 @@ final class lb extends DualLinkNode {
         param1 = param1 | param1 >>> 4;
         param1 = param1 | param1 >>> 8;
         if (param0 != 675001474) {
-          lb.roundUpPowerOfTwo(-62, -60);
+          QuickChatPhraseDefinition.roundUpPowerOfTwo(-62, -60);
         }
         param1 = param1 | param1 >>> 16;
         return param1 + 1;
     }
 
-    final void f(int param0) {
+    final void markExtendedPhraseLinks(int param0) {
         int var2 = 0;
         int var3 = Confined.field_J ? 1 : 0;
         if (null != this.field_s) {
@@ -175,11 +175,11 @@ final class lb extends DualLinkNode {
           }
         }
         if (param0 != 0) {
-          lb.clearDeclaredStaticReferences(93);
+          QuickChatPhraseDefinition.clearDeclaredStaticReferences(93);
         }
     }
 
-    lb() {
+    QuickChatPhraseDefinition() {
     }
 
     final static void clearStaticReferences(int param0) {

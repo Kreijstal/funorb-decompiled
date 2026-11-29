@@ -37,7 +37,7 @@ final class ml {
           try {
             try {
               var3 = (String) (JavaScriptBridge.callWithoutArguments(122, "getcookies", param2));
-              var4 = ij.a(param1 ^ 79, ';', var3);
+              var4 = ij.splitOnCharacter(param1 ^ 79, ';', var3);
               if (param1 != 79) {
                 stackIn_3_0 = (String) null;
                 return stackIn_3_0;

@@ -40,7 +40,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         if (param0 < 101) {
           return true;
         }
-        return sg.isAppletStartupMarkerSet((byte) -111, ii.b(false));
+        return sg.isAppletStartupMarkerSet((byte) -111, EmailLoginCredentials.getActiveApplet(false));
     }
 
     TextFieldValidator(EditableTextField param0) {

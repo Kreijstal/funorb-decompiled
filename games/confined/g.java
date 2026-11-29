@@ -5,11 +5,11 @@ final class g extends IntrusiveNode {
     static int field_n;
     static int field_m;
 
-    final static em a(int param0, long param1, boolean param2, String param3, String param4) {
+    final static LoginCredentials createLoginCredentials(int param0, long param1, boolean param2, String param3, String param4) {
         RuntimeException var6 = null;
-        mk stackIn_6_0 = null;
-        ii stackIn_8_0 = null;
-        ai stackIn_12_0 = null;
+        AlternateNameLoginCredentials stackIn_6_0 = null;
+        EmailLoginCredentials stackIn_8_0 = null;
+        EncodedNameLoginCredentials stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -19,18 +19,18 @@ final class g extends IntrusiveNode {
         try {
           if (param1 == 0L &&
             param3 != null) {
-            stackIn_8_0 = new ii(param3, param4);
-            return (em) ((Object) stackIn_8_0);
+            stackIn_8_0 = new EmailLoginCredentials(param3, param4);
+            return (LoginCredentials) ((Object) stackIn_8_0);
           }
           if (param2) {
-            stackIn_6_0 = new mk(param1, param4);
-            return (em) ((Object) stackIn_6_0);
+            stackIn_6_0 = new AlternateNameLoginCredentials(param1, param4);
+            return (LoginCredentials) ((Object) stackIn_6_0);
           }
           if (param0 != -26547) {
             field_n = 56;
           }
-          stackIn_12_0 = new ai(param1, param4);
-          return (em) ((Object) stackIn_12_0);
+          stackIn_12_0 = new EncodedNameLoginCredentials(param1, param4);
+          return (LoginCredentials) ((Object) stackIn_12_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;

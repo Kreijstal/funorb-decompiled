@@ -35,7 +35,7 @@ public final class Confined extends NetworkGameClient {
           ri.clearStaticReferences((byte) 28);
           ih.a(-172274096);
           f.a(-12435);
-          ac.a((byte) -54);
+          OverlayStateSupport.clearOverlaySupportStatics((byte) -54);
           km.clearStaticReferences(11645);
           ng.clearStaticReferences((byte) -87);
           hh.clearStaticReferences((byte) -99);
@@ -118,7 +118,7 @@ public final class Confined extends NetworkGameClient {
           GuestPlayConfirmationForm.resetStaticState((byte) 126);
           LoginPanel.releaseDeclaredStaticReferences(param0 - 191);
           DisplayNameSelectionPanel.clearStaticReferences(false);
-          bn.clearStaticReferences((byte) 127);
+          AccountTextValue.clearStaticReferences((byte) 127);
           kc.clearStaticReferences((byte) 110);
           hd.a(true);
           ij.b(-94);
@@ -158,7 +158,7 @@ public final class Confined extends NetworkGameClient {
           qd.clearStaticReferences((byte) -115);
           cg.clearStaticReferences(0);
           si.resetStaticState(false);
-          em.clearStaticReferences((byte) -64);
+          LoginCredentials.clearStaticReferences((byte) -64);
           mh.clearStaticReferences(param0 - 16993);
           a.a(false);
           wb.b(-8854);
@@ -209,9 +209,9 @@ public final class Confined extends NetworkGameClient {
           DequeWidgetContainer.clearDeclaredStaticReferences(52);
           se.clearStaticReferences((byte) -122);
           rn.clearStaticReferences((byte) 123);
-          lb.clearDeclaredStaticReferences(122);
+          QuickChatPhraseDefinition.clearDeclaredStaticReferences(122);
           wg.clearStaticReferences((byte) -48);
-          jk.clearStaticReferences(-108);
+          QuickChatPhraseArchive.clearStaticReferences(-108);
           WeightedObjectCache.clearStaticReferences(param0 - 182);
           of.clearStaticReferences((byte) 99);
           HuffmanDecoder.clearStaticReferences(true);
@@ -253,8 +253,8 @@ public final class Confined extends NetworkGameClient {
           e.clearStaticReferences(64);
           IntrusiveNodeHashTable.clearStaticReferences(param0 - 245);
           IntrusiveDeque.clearStaticReferences((byte) 108);
-          nd.clearStaticReferences(30661);
-          oj.resetStaticState(20);
+          WeightedCacheEntry.clearStaticReferences(30661);
+          StrongCacheEntry.resetStaticState(20);
           ProxySocketConnector.clearStaticReferences(param0 ^ -211);
           qk.clearStaticReferences(param0 - 81);
           IntrusiveNodeHashTableIterator.clearStaticReferences((byte) -91);
@@ -269,8 +269,8 @@ public final class Confined extends NetworkGameClient {
           cj.clearStaticReferences((byte) -107);
           AlphaWidgetContainer.clearStaticReferences((byte) -86);
           fg.clearStaticReferences(param0 ^ 11084);
-          cc.b(true);
-          ArchiveLoadStep.a((byte) -114);
+          MatchStatisticsRequest.clearMatchStatisticsStatics(true);
+          ArchiveLoadStep.clearLoadStepStatisticsScratch((byte) -114);
           ProgressMarkerRequest.a((byte) -3);
           sf.clearStaticReferences(92);
           AccountRequestState.releaseStatics(-340);
@@ -280,9 +280,9 @@ public final class Confined extends NetworkGameClient {
           DelayedServerPacket.clearStaticReferences(true);
           DialogMessagePane.releaseDeclaredStaticReferences(97);
           al.clearStaticReferences((byte) 73);
-          ai.a(-12875);
-          mk.resetStaticState(89);
-          ii.a(false);
+          EncodedNameLoginCredentials.clearEncodedNameLoginStatics(-12875);
+          AlternateNameLoginCredentials.resetStaticState(89);
+          EmailLoginCredentials.clearEmailLoginStatics(false);
           IntArrayReadRequest.clearStaticReferences(-1635);
           om.clearStaticReferences((byte) -50);
           FullscreenNoticeType.b((byte) -102);
@@ -395,7 +395,7 @@ public final class Confined extends NetworkGameClient {
               } while (var3 == 0);
             }
             while (true) {
-              if (pe.a(StripedProgressWidget.field_M, -69)) {
+              if (pe.pollIncomingGamePacket(StripedProgressWidget.field_M, -69)) {
                 this.dispatchCommonPacket(112);
                 if (var3 == 0) {
                   continue;
@@ -848,7 +848,7 @@ public final class Confined extends NetworkGameClient {
             IsaacRandom.field_d = MeshData.load(ka.field_N, "", "player/ship");
             var2_double = 0.3 / (double)IsaacRandom.field_d.scaleToRadius(153);
             GameMenuDialog.scaleArrayInPlace((byte) -100, var2_double, AlphaWidgetContainer.field_J);
-            GameMenuDialog.scaleArrayInPlace((byte) -92, var2_double, ac.field_c);
+            GameMenuDialog.scaleArrayInPlace((byte) -92, var2_double, OverlayStateSupport.field_c);
             GameMenuDialog.scaleArrayInPlace((byte) -86, var2_double, FrameTimer.field_b);
             di.field_d = MeshData.load(ka.field_N, "", "player/wingpod");
             var2_doubleLifetime2 = 0.1 / (double)di.field_d.scaleToRadius(51);
@@ -865,7 +865,7 @@ public final class Confined extends NetworkGameClient {
                 return;
               }
             }
-            nd.e((byte) 18);
+            WeightedCacheEntry.buildSmallerRockModels((byte) 18);
             SingleChildWidgetContainer.g(param0 ^ 4351);
             return;
           }
@@ -886,40 +886,40 @@ public final class Confined extends NetworkGameClient {
             ri.field_c.scaleToRadius(25);
             DiskArchiveRequest.field_A = MeshData.load(ka.field_N, "", "mines/cluster");
             DiskArchiveRequest.field_A.scaleToRadius(25);
-            jk.field_c[0] = MeshData.load(ka.field_N, "", "aliens/flying-saucer");
-            jk.field_c[1] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-2");
-            jk.field_c[2] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-3");
-            jk.field_c[3] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-4");
-            jk.field_c[4] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-armed");
-            jk.field_c[5] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-armed-2");
-            jk.field_c[6] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-armed-3");
-            jk.field_c[7] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-armed-4");
-            jk.field_c[8] = MeshData.load(ka.field_N, "", "aliens/electrocuter");
-            jk.field_c[9] = MeshData.load(ka.field_N, "", "aliens/swarmer");
-            jk.field_c[10] = MeshData.load(ka.field_N, "", "aliens/swarmer-2");
-            jk.field_c[11] = MeshData.load(ka.field_N, "", "aliens/swarmer-3");
-            jk.field_c[12] = MeshData.load(ka.field_N, "", "aliens/swarmer-4");
-            var2_doubleLifetime1 = 0.5 / (double)jk.field_c[0].scaleToRadius(256);
+            QuickChatPhraseArchive.field_c[0] = MeshData.load(ka.field_N, "", "aliens/flying-saucer");
+            QuickChatPhraseArchive.field_c[1] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-2");
+            QuickChatPhraseArchive.field_c[2] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-3");
+            QuickChatPhraseArchive.field_c[3] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-4");
+            QuickChatPhraseArchive.field_c[4] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-armed");
+            QuickChatPhraseArchive.field_c[5] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-armed-2");
+            QuickChatPhraseArchive.field_c[6] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-armed-3");
+            QuickChatPhraseArchive.field_c[7] = MeshData.load(ka.field_N, "", "aliens/flying-saucer-armed-4");
+            QuickChatPhraseArchive.field_c[8] = MeshData.load(ka.field_N, "", "aliens/electrocuter");
+            QuickChatPhraseArchive.field_c[9] = MeshData.load(ka.field_N, "", "aliens/swarmer");
+            QuickChatPhraseArchive.field_c[10] = MeshData.load(ka.field_N, "", "aliens/swarmer-2");
+            QuickChatPhraseArchive.field_c[11] = MeshData.load(ka.field_N, "", "aliens/swarmer-3");
+            QuickChatPhraseArchive.field_c[12] = MeshData.load(ka.field_N, "", "aliens/swarmer-4");
+            var2_doubleLifetime1 = 0.5 / (double)QuickChatPhraseArchive.field_c[0].scaleToRadius(256);
             GameMenuDialog.scaleArrayInPlace((byte) -97, var2_doubleLifetime1, mc.field_b);
-            jk.field_c[1].scaleToRadius(256);
-            jk.field_c[2].scaleToRadius(256);
-            jk.field_c[3].scaleToRadius(256);
-            var2_doubleLifetime1Lifetime1 = 0.5 / (double)jk.field_c[4].scaleToRadius(256);
+            QuickChatPhraseArchive.field_c[1].scaleToRadius(256);
+            QuickChatPhraseArchive.field_c[2].scaleToRadius(256);
+            QuickChatPhraseArchive.field_c[3].scaleToRadius(256);
+            var2_doubleLifetime1Lifetime1 = 0.5 / (double)QuickChatPhraseArchive.field_c[4].scaleToRadius(256);
             GameMenuDialog.scaleArrayInPlace((byte) -90, var2_doubleLifetime1Lifetime1, DisplayMode.field_a[4]);
-            var2_doubleLifetime1Lifetime2 = 0.5 / (double)jk.field_c[5].scaleToRadius(256);
+            var2_doubleLifetime1Lifetime2 = 0.5 / (double)QuickChatPhraseArchive.field_c[5].scaleToRadius(256);
             GameMenuDialog.scaleArrayInPlace((byte) -120, var2_doubleLifetime1Lifetime2, DisplayMode.field_a[5]);
-            var2_doubleLifetime1Lifetime3 = 0.5 / (double)jk.field_c[6].scaleToRadius(256);
+            var2_doubleLifetime1Lifetime3 = 0.5 / (double)QuickChatPhraseArchive.field_c[6].scaleToRadius(256);
             GameMenuDialog.scaleArrayInPlace((byte) -82, var2_doubleLifetime1Lifetime3, DisplayMode.field_a[6]);
-            var2_doubleLifetime1Lifetime4 = 0.5 / (double)jk.field_c[7].scaleToRadius(256);
+            var2_doubleLifetime1Lifetime4 = 0.5 / (double)QuickChatPhraseArchive.field_c[7].scaleToRadius(256);
             GameMenuDialog.scaleArrayInPlace((byte) -82, var2_doubleLifetime1Lifetime4, DisplayMode.field_a[7]);
-            jk.field_c[8].scaleToRadius(204);
-            var2_doubleLifetime1Lifetime5 = 0.3 / (double)jk.field_c[9].scaleToRadius(153);
+            QuickChatPhraseArchive.field_c[8].scaleToRadius(204);
+            var2_doubleLifetime1Lifetime5 = 0.3 / (double)QuickChatPhraseArchive.field_c[9].scaleToRadius(153);
             GameMenuDialog.scaleArrayInPlace((byte) -92, var2_doubleLifetime1Lifetime5, DisplayMode.field_a[9]);
-            var2_doubleLifetime1Lifetime6 = 0.3 / (double)jk.field_c[10].scaleToRadius(153);
+            var2_doubleLifetime1Lifetime6 = 0.3 / (double)QuickChatPhraseArchive.field_c[10].scaleToRadius(153);
             GameMenuDialog.scaleArrayInPlace((byte) -113, var2_doubleLifetime1Lifetime6, DisplayMode.field_a[10]);
-            var2_doubleLifetime1Lifetime7 = 0.3 / (double)jk.field_c[11].scaleToRadius(153);
+            var2_doubleLifetime1Lifetime7 = 0.3 / (double)QuickChatPhraseArchive.field_c[11].scaleToRadius(153);
             GameMenuDialog.scaleArrayInPlace((byte) -120, var2_doubleLifetime1Lifetime7, DisplayMode.field_a[11]);
-            var2_doubleLifetime1Lifetime8 = 0.3 / (double)jk.field_c[12].scaleToRadius(153);
+            var2_doubleLifetime1Lifetime8 = 0.3 / (double)QuickChatPhraseArchive.field_c[12].scaleToRadius(153);
             GameMenuDialog.scaleArrayInPlace((byte) -125, var2_doubleLifetime1Lifetime8, DisplayMode.field_a[12]);
             var4Lifetime1 = 0;
             boolean decompiledNaturalLoopExit0 = false;
@@ -929,7 +929,7 @@ public final class Confined extends NetworkGameClient {
               stackIn_18_0 = stackOut_17_0;
               if (var7 == 0) {
                 if (stackIn_18_0) {
-                  jk.field_c[var4Lifetime1].rotateY180();
+                  QuickChatPhraseArchive.field_c[var4Lifetime1].rotateY180();
                   var5_ref_double__ = DisplayMode.field_a[var4Lifetime1];
                   if (var5_ref_double__ != null) {
                     var6 = 0;
@@ -1074,16 +1074,16 @@ public final class Confined extends NetworkGameClient {
             } while (var7 == 0);
             var3 = 0;
             while (6 > var3) {
-              rc.field_b[var3] = oj.field_C.getFileIdByName(0, Integer.toString(var3), -126);
+              rc.field_b[var3] = StrongCacheEntry.field_C.getFileIdByName(0, Integer.toString(var3), -126);
               var3++;
               if (var7 != 0) {
                 return;
               }
             }
             ih.field_d.field_k = 0;
-            PowerUpPickup.field_W = new CachedTextureProvider(oj.field_C, ih.field_d, 6, 128);
+            PowerUpPickup.field_W = new CachedTextureProvider(StrongCacheEntry.field_C, ih.field_d, 6, 128);
             ih.field_d = null;
-            oj.field_C = null;
+            StrongCacheEntry.field_C = null;
             TriangleRasterizer.setTextureProvider(PowerUpPickup.field_W);
             SingleChildWidgetContainer.g(-4258);
             return;
@@ -1167,7 +1167,7 @@ public final class Confined extends NetworkGameClient {
             un.field_h = SynthesizedSoundEffect.loadByName(jd.field_b, "", "cluster-missile-ambient").toPcmSample();
             TunnelEntity.field_x = SynthesizedSoundEffect.loadByName(jd.field_b, "", "nuclear-missile-ambient").toPcmSample();
             SpriteGeometry.field_y = SynthesizedSoundEffect.loadByName(jd.field_b, "", "cluster-shell-ambient").toPcmSample();
-            bn.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "concussion-homing-missile-explode").toPcmSample();
+            AccountTextValue.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "concussion-homing-missile-explode").toPcmSample();
             StripedProgressWidget.field_J = SynthesizedSoundEffect.loadByName(jd.field_b, "", "cluster-missile-explode").toPcmSample();
             kj.field_b = SynthesizedSoundEffect.loadByName(jd.field_b, "", "cluster-shell-explode").toPcmSample();
             DefaultTextWidgetRenderer.field_n = SynthesizedSoundEffect.loadByName(jd.field_b, "", "nuclear-missile-explode").toPcmSample();
@@ -1266,7 +1266,7 @@ public final class Confined extends NetworkGameClient {
               StageDirector.clearIndexedSpriteDecodeBuffers(false);
               break;
             }
-            var1[var2] = new IndexedSprite(kb.field_a, em.field_e, DualLinkNode.field_p[var2], ij.field_r[var2], InteractiveWidget.field_I[var2], TextLineMetrics.field_f[var2], rj.field_f[var2], AchievementUnlockEvent.field_p);
+            var1[var2] = new IndexedSprite(kb.field_a, LoginCredentials.field_e, DualLinkNode.field_p[var2], ij.field_r[var2], InteractiveWidget.field_I[var2], TextLineMetrics.field_f[var2], rj.field_f[var2], AchievementUnlockEvent.field_p);
             var2++;
           } while (var3 == 0);
           stackIn_12_0 = var1;
@@ -1442,7 +1442,7 @@ public final class Confined extends NetworkGameClient {
             }
             if (2 == var2_intLifetime1) {
               qh.c(4);
-              DialogMessagePane.openQuitPage(param0, ii.b(param0));
+              DialogMessagePane.openQuitPage(param0, EmailLoginCredentials.getActiveApplet(param0));
             }
             return;
           }
@@ -1482,7 +1482,7 @@ public final class Confined extends NetworkGameClient {
             null == HighscoresRequest.field_v.field_K &&
             !of.field_a &&
             da.field_e == null &&
-            !cc.a((byte) 91)) {
+            !MatchStatisticsRequest.a((byte) 91)) {
             da.field_e = ProxySocketConnector.a(true, (byte) 55);
           }
           boolean decompiledFrameCompleted0 = true;
@@ -1611,7 +1611,7 @@ public final class Confined extends NetworkGameClient {
             DelayedServerPacket.field_u = null;
           }
           boolean decompiledFrameRemainder0 = true;
-          ii.c((byte) 74);
+          EmailLoginCredentials.advanceHudMessageAnimations((byte) 74);
           HighscoresRequest.field_v.tickGameSession(0);
           wg.field_b = true;
           id.field_rb = 63 & id.field_rb + 1;

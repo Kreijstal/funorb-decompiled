@@ -96,7 +96,7 @@ abstract class BitmapFont extends DualLinkNode {
                 }
               } else {
                 var4 = (CharSequence) ((Object) param0.substring(6));
-                field_F = cc.parseDecimalInt(true, var4);
+                field_F = MatchStatisticsRequest.parseDecimalInt(true, var4);
               }
             } else {
               field_O = field_M;
@@ -167,7 +167,7 @@ abstract class BitmapFont extends DualLinkNode {
                               } else {
                                 try {
                                   var13 = (CharSequence) ((Object) var9_ref_String.substring(4));
-                                  var10 = cc.parseDecimalInt(true, var13);
+                                  var10 = MatchStatisticsRequest.parseDecimalInt(true, var13);
                                   var11_ref_ld = this.field_t[var10];
                                   if (this.field_A == null) {
                                     stackIn_27_0 = var11_ref_ld.field_a;
@@ -296,7 +296,7 @@ abstract class BitmapFont extends DualLinkNode {
                               if (!(!var8.startsWith("img="))) {
                                 try {
                                   var10 = (CharSequence) ((Object) var8.substring(4));
-                                  var9_int = cc.parseDecimalInt(true, var10);
+                                  var9_int = MatchStatisticsRequest.parseDecimalInt(true, var10);
                                   var4 = var4 + this.field_t[var9_int].field_i;
                                   var3 = 0;
                                 } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -713,7 +713,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 if (var15.startsWith("img=")) {
                                   try {
                                     var18 = (CharSequence) ((Object) var15.substring(4));
-                                    var16_int = cc.parseDecimalInt(true, var18);
+                                    var16_int = MatchStatisticsRequest.parseDecimalInt(true, var18);
                                     var4 = var4 + this.field_t[var16_int].field_i;
                                     var10 = 0;
                                   } catch (java.lang.Exception decompiledCaughtParameter0) {

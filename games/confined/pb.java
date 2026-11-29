@@ -119,19 +119,19 @@ final class pb {
         var4 = Confined.field_J ? 1 : 0;
         try {
           TriangleRasterizer.useRasterClip();
-          oj.field_D = new int[260];
+          StrongCacheEntry.field_D = new int[260];
           DiskCacheWorker.field_h = 11;
           for (var1_int = 0; 256 > var1_int; var1_int++) {
             var2 = 15.0;
-            oj.field_D[var1_int] = (int)(255.0 * Math.pow((double)((float)var1_int / 256.0f), var2));
+            StrongCacheEntry.field_D[var1_int] = (int)(255.0 * Math.pow((double)((float)var1_int / 256.0f), var2));
           }
           if (param0 < 122) {
             field_a = (String) null;
           }
           var5 = 256;
           var1_intLifetime1 = var5;
-          while (oj.field_D.length > var5) {
-            oj.field_D[var5] = 255;
+          while (StrongCacheEntry.field_D.length > var5) {
+            StrongCacheEntry.field_D[var5] = 255;
             var5++;
           }
           return;

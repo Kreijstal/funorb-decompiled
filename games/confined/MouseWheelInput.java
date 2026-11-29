@@ -194,7 +194,7 @@ abstract class MouseWheelInput {
                   var24Lifetime1Lifetime1 = param6.field_H[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param6.field_N[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param6.field_Q[var23Lifetime2];
-                  lb.field_u[var23Lifetime2] = var9 + (var18 * var26Lifetime1Lifetime1 + var12 * var24Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var15 >> 16);
+                  QuickChatPhraseDefinition.field_u[var23Lifetime2] = var9 + (var18 * var26Lifetime1Lifetime1 + var12 * var24Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var15 >> 16);
                   oh.field_a[var23Lifetime2] = var10 + (var26Lifetime1Lifetime1 * var19 + (var24Lifetime1Lifetime1 * var13 + var16 * var25Lifetime1Lifetime1) >> 16);
                   TextFieldValidator.field_g[var23Lifetime2] = var11 + (var24Lifetime1Lifetime1 * var14 - (-(var17 * var25Lifetime1Lifetime1) - var26Lifetime1Lifetime1 * var20) >> 16);
                   var24Lifetime1Lifetime1 = param6.field_c[var23Lifetime2];

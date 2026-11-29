@@ -230,7 +230,7 @@ final class TunnelMesh {
           pa.field_e = new boolean[wc.field_hc];
           var17.position = -(8 * wc.field_hc) + param1.length - 7;
           kb.field_a = var17.readUnsignedShort((byte) 25);
-          em.field_e = var17.readUnsignedShort((byte) 25);
+          LoginCredentials.field_e = var17.readUnsignedShort((byte) 25);
           var3 = 1 + (255 & var17.readUnsignedByte(32));
           for (var4 = 0; wc.field_hc > var4; var4++) {
             DualLinkNode.field_p[var4] = var16.readUnsignedShort((byte) 25);
@@ -562,7 +562,7 @@ final class TunnelMesh {
     }
 
     final static void pushAndIntersectRasterClip(int param0, int param1, int param2, int param3, int param4) {
-        mk.b(128);
+        AlternateNameLoginCredentials.pushRasterState(128);
         SoftwareRasterizer.intersectClip(param0, param3, param1, param2);
         if (param4 != 14907) {
           CharSequence var6 = (CharSequence) null;

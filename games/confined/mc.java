@@ -8,7 +8,7 @@ final class mc {
     static boolean[] field_e;
     static double[] field_b;
 
-    final static boolean a(int param0, int param1, ResourceArchive param2, byte param3) {
+    final static boolean decodeSpriteSheetFromArchive(int param0, int param1, ResourceArchive param2, byte param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         ResourceArchive var5 = null;
@@ -25,7 +25,7 @@ final class mc {
           }
           if (param3 != 119) {
             var5 = (ResourceArchive) null;
-            mc.a(68, 108, (ResourceArchive) null, (byte) -5);
+            mc.decodeSpriteSheetFromArchive(68, 108, (ResourceArchive) null, (byte) -5);
           }
           TunnelMesh.decodeIndexedSpriteGroup(false, var6);
           return true;

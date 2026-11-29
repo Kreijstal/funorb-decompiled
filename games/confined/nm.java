@@ -86,7 +86,7 @@ final class nm extends gk {
           if (param0 != -96) {
             field_z = -30;
           }
-          ArchiveLoadingProgress.field_h = mk.field_n[ic.field_b];
+          ArchiveLoadingProgress.field_h = AlternateNameLoginCredentials.field_n[ic.field_b];
           ic.field_b = 127 & 1 + ic.field_b;
           stackIn_7_0 = true;
         }

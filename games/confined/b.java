@@ -216,7 +216,7 @@ final class b implements WidgetRenderer {
                 continue;
               }
               var5++;
-              var8 = cc.parseDecimalInt(true, (CharSequence) ((Object) var7_ref_String));
+              var8 = MatchStatisticsRequest.parseDecimalInt(true, (CharSequence) ((Object) var7_ref_String));
               var4 = var4 + (args[var8].length() - (-var6_int + var5));
               continue;
             }
@@ -249,7 +249,7 @@ final class b implements WidgetRenderer {
               continue;
             }
             var5Lifetime1++;
-            var10 = cc.parseDecimalInt(true, (CharSequence) ((Object) var9));
+            var10 = MatchStatisticsRequest.parseDecimalInt(true, (CharSequence) ((Object) var9));
             discarded$0 = var6.append(param1.substring(var7, var8Lifetime1));
             discarded$1 = var6.append(args[var10]);
             var7 = var5Lifetime1;

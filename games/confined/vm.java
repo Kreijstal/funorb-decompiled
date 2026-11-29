@@ -24,7 +24,7 @@ final class vm extends HomingProjectile {
 
     final static void a(RgbSprite param0, int param1) {
         try {
-          mk.b(128);
+          AlternateNameLoginCredentials.pushRasterState(128);
           if (param1 != -8409) {
             vm.a(72, false);
           }
@@ -200,16 +200,16 @@ final class vm extends HomingProjectile {
         Exception var6 = null;
         int var7 = 0;
         CipherPacketBuffer var8 = null;
-        lb var9 = null;
+        QuickChatPhraseDefinition var9 = null;
         var7 = Confined.field_J ? 1 : 0;
         var8 = e.field_c;
         var3 = var8.readUnsignedByte(32);
         stackIn_3_0 = ((128 & var3) != 0);
         im.field_c = stackIn_3_0;
-        cc.field_m = var3 & 127;
+        MatchStatisticsRequest.field_m = var3 & 127;
         AccountRequestState.field_h = var8.readUnsignedByte(32);
         ArchiveRequest.field_x = var8.readLong((byte) -68);
-        if (cc.field_m == 2) {
+        if (MatchStatisticsRequest.field_m == 2) {
           HighscoreGroup.field_e = var8.readUnsignedShort((byte) 25);
           qd.field_d = var8.readUnsignedMedium(-112);
         } else {
@@ -224,16 +224,16 @@ final class vm extends HomingProjectile {
         } else {
           ej.field_d = CipherPacketBuffer.field_v;
         }
-        if (cc.field_m == 1 ||
-          4 == cc.field_m) {
+        if (MatchStatisticsRequest.field_m == 1 ||
+          4 == MatchStatisticsRequest.field_m) {
           var8.readUnsignedShort((byte) 25);
           var8.readString(true);
         }
         if (param1) {
           var5 = var8.readUnsignedShort((byte) 25);
           try {
-            var9 = wc.field_Ub.b(1, var5);
-            NanoFrameTimer.field_j = var9.e((byte) -114);
+            var9 = wc.field_Ub.getPhrase(1, var5);
+            NanoFrameTimer.field_j = var9.getPhraseDisplayText((byte) -114);
             if (!ej.field_d.equals(ConfirmedEmailAvailabilityValidator.field_m)) {
               stackIn_22_0 = var9.field_s;
             } else {

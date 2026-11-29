@@ -53,7 +53,7 @@ final class CursorNodeHashTable {
             IntrusiveNode.field_e = 11;
           }
         }
-        mk.field_o = true;
+        AlternateNameLoginCredentials.field_o = true;
     }
 
     final IntrusiveNode next(int param0) {

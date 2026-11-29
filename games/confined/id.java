@@ -141,7 +141,7 @@ abstract class id extends MovingTunnelEntity {
         int var9Lifetime1;
         var10 = Confined.field_J ? 1 : 0;
         try {
-          var7_int = jk.alignLengthToEightBytes((byte) 125, param6);
+          var7_int = QuickChatPhraseArchive.alignLengthToEightBytes((byte) 125, param6);
           if (on.field_d == null) {
             on.field_d = new java.security.SecureRandom();
           }

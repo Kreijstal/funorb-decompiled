@@ -57,13 +57,13 @@ final class DynamicLight extends IntrusiveNode {
             if (si.field_g == lk.field_d) {
               if (param0) {
                 var10 = (String) null;
-                PacketBuffer.field_o = g.a(-26547, DequeCursor.field_d, false, (String) null, param2);
+                PacketBuffer.field_o = g.createLoginCredentials(-26547, DequeCursor.field_d, false, (String) null, param2);
               } else {
-                PacketBuffer.field_o = ModalDialogHost.a(12831, param4, param2, false);
+                PacketBuffer.field_o = ModalDialogHost.createLoginCredentialsFromText(12831, param4, param2, false);
               }
               CursorNodeHashTable.field_a.position = 0;
               CursorNodeHashTable.field_a.writeByte(93, 14);
-              CursorNodeHashTable.field_a.writeByte(90, PacketBuffer.field_o.b((byte) -42).field_c);
+              CursorNodeHashTable.field_a.writeByte(90, PacketBuffer.field_o.getLoginMethod((byte) -42).field_c);
               tb.a(-1, 111);
               lk.field_d = ModalDialog.field_U;
             }
@@ -75,7 +75,7 @@ final class DynamicLight extends IntrusiveNode {
               } else {
                 lk.field_d = DequeWidgetContainer.field_J;
                 Confined.field_F = var6_int;
-                ai.field_i = -1;
+                EncodedNameLoginCredentials.field_i = -1;
               }
               e.field_c.position = 0;
             }
@@ -97,7 +97,7 @@ final class DynamicLight extends IntrusiveNode {
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
                   lk.field_d = DequeWidgetContainer.field_J;
-                  ai.field_i = -1;
+                  EncodedNameLoginCredentials.field_i = -1;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -109,7 +109,7 @@ final class DynamicLight extends IntrusiveNode {
               }
               if (decompiledFrameRemainder0) {
                 lk.field_d = BoundedRandomAccessFile.field_a;
-                ai.field_i = -1;
+                EncodedNameLoginCredentials.field_i = -1;
               }
             }
             if (BoundedRandomAccessFile.field_a == lk.field_d &&
@@ -146,28 +146,28 @@ final class DynamicLight extends IntrusiveNode {
               dc.field_J = hh.a(0, var11);
               field_q = e.field_c.readUnsignedByte(32);
               lk.field_d = wd.field_f;
-              if (PacketBuffer.field_o.b((byte) -113) != IntrusiveNodeHashTable.field_a) {
-                if (PacketBuffer.field_o.b((byte) 126) == DefaultTextWidgetRenderer.field_e) {
-                  CachedArchiveSource.field_n.rememberLoginMethod(ii.b(false), (byte) 49);
+              if (PacketBuffer.field_o.getLoginMethod((byte) -113) != IntrusiveNodeHashTable.field_a) {
+                if (PacketBuffer.field_o.getLoginMethod((byte) 126) == DefaultTextWidgetRenderer.field_e) {
+                  CachedArchiveSource.field_n.rememberLoginMethod(EmailLoginCredentials.getActiveApplet(false), (byte) 49);
                 }
               } else {
-                RegistrationAgreementPane.field_T.rememberLoginMethod(ii.b(false), (byte) 49);
+                RegistrationAgreementPane.field_T.rememberLoginMethod(EmailLoginCredentials.getActiveApplet(false), (byte) 49);
               }
               sg.field_y = false;
               if (var6 != null) {
-                ConfirmedEmailAvailabilityValidator.writeAppletSettingsCookie(var6, ii.b(false), -1);
+                ConfirmedEmailAvailabilityValidator.writeAppletSettingsCookie(var6, EmailLoginCredentials.getActiveApplet(false), -1);
               }
               if (sg.field_x <= 0 &&
                 !EditableTextField.field_W) {
                 try {
-                  JavaScriptBridge.callWithoutArguments(93, "unzap", ii.b(false));
+                  JavaScriptBridge.callWithoutArguments(93, "unzap", EmailLoginCredentials.getActiveApplet(false));
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments((byte) 53, "zap", ii.b(false), new Object[]{hd.decodeBase37DisplayName(DequeCursor.field_d, (byte) 62)});
+                  JavaScriptBridge.callWithArguments((byte) 53, "zap", EmailLoginCredentials.getActiveApplet(false), new Object[]{hd.decodeBase37DisplayName(DequeCursor.field_d, (byte) 62)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
@@ -212,9 +212,9 @@ final class DynamicLight extends IntrusiveNode {
                 stackIn_95_0 = 3;
                 return stackIn_95_0;
               }
-              var6_intLifetime2 = nd.field_s;
-              nd.field_s = ac.field_b;
-              ac.field_b = var6_intLifetime2;
+              var6_intLifetime2 = WeightedCacheEntry.field_s;
+              WeightedCacheEntry.field_s = OverlayStateSupport.field_b;
+              OverlayStateSupport.field_b = var6_intLifetime2;
               sg.field_y = true;
             }
             stackIn_98_0 = -1;

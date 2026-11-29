@@ -124,7 +124,7 @@ final class of {
             var17 = var4_ref_rm;
             var17Lifetime2 = var4_ref_rm;
             var4_ref_rm.b(27915);
-            jk.updateStartupLogoMeshRotation(var3, 91);
+            QuickChatPhraseArchive.updateStartupLogoMeshRotation(var3, 91);
             var5 = var4_ref_rm.field_I + var4_ref_rm.field_O >> 1;
             var6 = var4_ref_rm.field_L + var4_ref_rm.field_e >> 1;
             var7 = var4_ref_rm.field_t + var4_ref_rm.field_s >> 1;
@@ -172,7 +172,7 @@ final class of {
             }
             var21[var16] = -2147483648;
             var17Lifetime1 = Confined.field_K[var16];
-            jk.updateStartupLogoMeshRotation(var16, -128);
+            QuickChatPhraseArchive.updateStartupLogoMeshRotation(var16, -128);
             for (var18 = 0; 3 > var18; var18++) {
               ProgressMarkerRequest.field_m[var18] = ProgressMarkerRequest.field_m[var18] + AccountServiceResult.field_b[var15][var18];
             }

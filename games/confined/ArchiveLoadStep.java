@@ -9,14 +9,14 @@ final class ArchiveLoadStep {
     String field_c;
     int field_f;
 
-    public static void a(byte param0) {
+    public static void clearLoadStepStatisticsScratch(byte param0) {
         field_d = null;
         if (param0 >= -59) {
-          ArchiveLoadStep.a(38, (byte) 118);
+          ArchiveLoadStep.sortMatchStatisticRows(38, (byte) 118);
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void sortMatchStatisticRows(int param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

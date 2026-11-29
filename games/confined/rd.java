@@ -133,7 +133,7 @@ final class rd extends id {
               var15 = 320 + (int)Math.floor(var9 + 0.5);
               var16 = 188 + (int)Math.floor(0.5 + var11);
               TriangleRasterizer.setProjectionCenter(var15, var16);
-              var19 = (SoftwareModelMesh) (jk.field_c[this.field_Sb].createModel(96, 455, 0, 0, 256));
+              var19 = (SoftwareModelMesh) (QuickChatPhraseArchive.field_c[this.field_Sb].createModel(96, 455, 0, 0, 256));
               jc.field_f[2] = (int)(8192.0 * this.field_C);
               var19.projectAndDrawWithTransforms(CachedArchiveSource.field_A, jc.field_f);
               TriangleRasterizer.centerProjection();
@@ -201,9 +201,9 @@ final class rd extends id {
     }
 
     final static int a(String param0, int param1, int param2, String param3, boolean param4, String param5, int param6) {
-        bn var7 = null;
+        AccountTextValue var7 = null;
         RuntimeException var7_ref = null;
-        bn var8 = null;
+        AccountTextValue var8 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -214,12 +214,12 @@ final class rd extends id {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var7 = new bn(param0);
-          var8 = new bn(param3);
+          var7 = new AccountTextValue(param0);
+          var8 = new AccountTextValue(param3);
           if (param2 != 28406) {
             field_Jb = (String) null;
           }
-          stackIn_3_0 = ai.a(param1, param5, var8, param4, param6, 125, var7);
+          stackIn_3_0 = EncodedNameLoginCredentials.pollAccountRequest(param1, param5, var8, param4, param6, 125, var7);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -709,7 +709,7 @@ final class rd extends id {
           if (this.field_N) {
             return;
           }
-          this.a(this.field_ob, jk.field_c[this.field_Sb], 27902, this.field_Eb, 512, param4, param1, param3, param0);
+          this.a(this.field_ob, QuickChatPhraseArchive.field_c[this.field_Sb], 27902, this.field_Eb, 512, param4, param1, param3, param0);
           if (param2 >= -5) {
             var28 = (DynamicLight) null;
             this.drawInTunnel((PrimaryNodeDeque) null, 0.8438752622488864, -63, (TunnelCamera) null, (DynamicLight) null);

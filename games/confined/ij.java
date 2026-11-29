@@ -24,11 +24,11 @@ final class ij extends IntrusiveNode {
         field_p = null;
         field_t = null;
         if (param0 > -29) {
-          ij.a(95, -34);
+          ij.queueProgressMarkerRequest(95, -34);
         }
     }
 
-    final static String[] a(int param0, char param1, String param2) {
+    final static String[] splitOnCharacter(int param0, char param1, String param2) {
         int var7 = 0;
         int incrementValue$1 = 0;
         int var3_int = 0;
@@ -76,7 +76,7 @@ final class ij extends IntrusiveNode {
         }
     }
 
-    final static ProgressMarkerRequest a(int param0, int param1) {
+    final static ProgressMarkerRequest queueProgressMarkerRequest(int param0, int param1) {
         if (param0 >= -34) {
           return (ProgressMarkerRequest) null;
         }

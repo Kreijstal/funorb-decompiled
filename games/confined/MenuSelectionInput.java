@@ -92,7 +92,7 @@ final class MenuSelectionInput {
           this.field_c = ValidationStatusWidget.field_X;
           this.field_f = ValidationStatusWidget.field_X;
           this.field_a = ValidationStatusWidget.field_X;
-          this.field_g = em.field_a;
+          this.field_g = LoginCredentials.field_a;
           this.field_e = true;
           if (this.field_a == 0) {
             if (0 == ValidationStatusWidget.field_X &&

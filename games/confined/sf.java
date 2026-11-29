@@ -36,7 +36,7 @@ final class sf extends IntrusiveNode {
         var2 = 96 % ((param1 + 16) / 47);
         ej.field_b = false;
         if (!CachedArchiveSource.a(true)) {
-          if (oj.field_B != 0) {
+          if (StrongCacheEntry.field_B != 0) {
             kc.field_o = true;
           }
           if (InteractiveWidget.field_K) {
@@ -46,16 +46,16 @@ final class sf extends IntrusiveNode {
           ByteStorage.field_e = false;
           FullscreenStatusDialog.a(-87, param0);
         } else {
-          if (oj.field_B != 0) {
+          if (StrongCacheEntry.field_B != 0) {
             ByteStorage.field_e = true;
             stackIn_13_0 = false;
             stackIn_13_1 = param0;
-            stackIn_14_2 = (oj.field_B == 0) ? false : true;
+            stackIn_14_2 = (StrongCacheEntry.field_B == 0) ? false : true;
             stackIn_17_3 = (null == TunnelMesh.field_J) ? false : true;
             hh.field_d = ih.a(stackIn_13_0, stackIn_13_1, stackIn_14_2, stackIn_17_3, (byte) 120);
           } else {
             if (TunnelMesh.field_J == null) {
-              if (oj.field_B != 0) {
+              if (StrongCacheEntry.field_B != 0) {
                 kc.field_o = true;
               }
               if (InteractiveWidget.field_K) {
@@ -68,7 +68,7 @@ final class sf extends IntrusiveNode {
               ByteStorage.field_e = true;
               stackIn_21_0 = false;
               stackIn_21_1 = param0;
-              stackIn_22_2 = (oj.field_B == 0) ? false : true;
+              stackIn_22_2 = (StrongCacheEntry.field_B == 0) ? false : true;
               stackIn_25_3 = (null == TunnelMesh.field_J) ? false : true;
               hh.field_d = ih.a(stackIn_21_0, stackIn_21_1, stackIn_22_2, stackIn_25_3, (byte) 120);
             }

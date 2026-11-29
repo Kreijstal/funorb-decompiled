@@ -15,7 +15,7 @@ final class wg {
         if (param0 != -62) {
           return (java.awt.Container) null;
         }
-        return (java.awt.Container) ((Object) ii.b(false));
+        return (java.awt.Container) ((Object) EmailLoginCredentials.getActiveApplet(false));
     }
 
     public static void clearStaticReferences(byte param0) {

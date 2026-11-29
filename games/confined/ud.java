@@ -34,7 +34,7 @@ final class ud extends IntrusiveNode {
           }
           var5 = (IntArrayReadRequest) (ByteArrayPoolSupport.field_b.beginForward(param1 ^ 96));
           while (var5 != null) {
-            SocketArchiveNetworkClient.a((byte) -115, param0, var5);
+            SocketArchiveNetworkClient.writeIntArrayReadRequest((byte) -115, param0, var5);
             var5 = (IntArrayReadRequest) (ByteArrayPoolSupport.field_b.nextForward(2123));
           }
           if (param1 == 118) {

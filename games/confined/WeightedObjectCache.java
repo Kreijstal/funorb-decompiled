@@ -15,7 +15,7 @@ final class WeightedObjectCache {
     private IntrusiveDeque field_b;
     static boolean field_h;
 
-    private final void removeEntry(int param0, nd param1) {
+    private final void removeEntry(int param0, WeightedCacheEntry param1) {
         try {
           if (param1 != null) {
             param1.unlink(true);
@@ -227,16 +227,16 @@ final class WeightedObjectCache {
     }
 
     private final void removeByKey(int param0, long param1) {
-        nd var5 = null;
+        WeightedCacheEntry var5 = null;
         Object var4 = null;
-        nd var5Lifetime1;
+        WeightedCacheEntry var5Lifetime1;
         if (param0 < -76) {
-          var5 = (nd) (this.field_f.get(1, param1));
+          var5 = (WeightedCacheEntry) (this.field_f.get(1, param1));
           this.removeEntry(83, var5);
           return;
         }
         this.removeByKey(64, 29L);
-        var5Lifetime1 = (nd) (this.field_f.get(1, param1));
+        var5Lifetime1 = (WeightedCacheEntry) (this.field_f.get(1, param1));
         this.removeEntry(83, var5Lifetime1);
     }
 
@@ -245,8 +245,8 @@ final class WeightedObjectCache {
     }
 
     private final void putWeighted(int param0, long param1, Object param2, int param3) {
-        nd var6 = null;
-        oj var6_ref = null;
+        WeightedCacheEntry var6 = null;
+        StrongCacheEntry var6_ref = null;
         int var7 = Confined.field_J ? 1 : 0;
         try {
           if (this.field_c < param0) {
@@ -255,42 +255,42 @@ final class WeightedObjectCache {
           this.removeByKey(-110, param1);
           this.field_i = this.field_i - param0;
           while (this.field_i < 0) {
-            var6 = (nd) (this.field_b.removeFirst(-29870));
+            var6 = (WeightedCacheEntry) (this.field_b.removeFirst(-29870));
             this.removeEntry(param3 ^ -96, var6);
           }
-          var6_ref = new oj(param2, param0);
+          var6_ref = new StrongCacheEntry(param2, param0);
           this.field_f.put(var6_ref, param1, ~param3);
           this.field_b.addLast(var6_ref, 18425);
-          ((nd) ((Object) var6_ref)).field_r = (long)param3;
+          ((WeightedCacheEntry) ((Object) var6_ref)).field_r = (long)param3;
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "ag.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
     final Object get(int param0, long param1) {
-        nd var7 = (nd) (this.field_f.get(1, param1));
+        WeightedCacheEntry var7 = (WeightedCacheEntry) (this.field_f.get(1, param1));
         if (param0 != 0) {
           return (Object) null;
         }
         if (var7 == null) {
           return null;
         }
-        Object var5 = var7.d(param0 - 4);
+        Object var5 = var7.getValue(param0 - 4);
         if (var5 == null) {
           var7.unlink(true);
           var7.unlinkSecondary(true);
           this.field_i = this.field_i + var7.field_t;
           return null;
         }
-        if (!var7.f((byte) -102)) {
+        if (!var7.isSoftReference((byte) -102)) {
           this.field_b.addLast(var7, 18425);
           var7.field_r = 0L;
           return var5;
         }
-        oj var6 = new oj(var5, var7.field_t);
+        StrongCacheEntry var6 = new StrongCacheEntry(var5, var7.field_t);
         this.field_f.put(var6, var7.field_i, param0 - 1);
         this.field_b.addLast(var6, param0 + 18425);
-        ((nd) ((Object) var6)).field_r = 0L;
+        ((WeightedCacheEntry) ((Object) var6)).field_r = 0L;
         var7.unlink(true);
         var7.unlinkSecondary(true);
         return var5;

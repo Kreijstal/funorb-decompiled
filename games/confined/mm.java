@@ -244,7 +244,7 @@ final class mm extends AcceleratingProjectile {
         int var21_int = 0;
         RuntimeException var21 = null;
         try {
-          ai.a(param12, new ji(param3), param15, param9, param5, param17, param8, param0, new ji(param2), param20, param16, param13, -78, new ji(param4), param18, param1, param10, param14, param7, param11, param19);
+          EncodedNameLoginCredentials.configureAccountDialogTheme(param12, new ji(param3), param15, param9, param5, param17, param8, param0, new ji(param2), param20, param16, param13, -78, new ji(param4), param18, param1, param10, param14, param7, param11, param19);
           var21_int = -122 % ((param6 + 54) / 39);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

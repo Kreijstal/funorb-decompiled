@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ai extends em {
+class EncodedNameLoginCredentials extends LoginCredentials {
     private String field_j;
     private long field_h;
     static String field_g;
     static int field_i;
 
-    final void a(PacketBuffer param0, byte param1) {
+    final void writeCredentials(PacketBuffer param0, byte param1) {
         try {
           param0.writeLong(this.field_h, (byte) -96);
           if (param1 < 47) {
@@ -19,7 +19,7 @@ class ai extends em {
         }
     }
 
-    ai(long param0, String param1) {
+    EncodedNameLoginCredentials(long param0, String param1) {
         try {
           this.field_h = param0;
           this.field_j = param1;
@@ -28,12 +28,12 @@ class ai extends em {
         }
     }
 
-    si b(byte param0) {
+    si getLoginMethod(byte param0) {
         int var2 = -9 % ((51 - param0) / 57);
         return DefaultTextWidgetRenderer.field_e;
     }
 
-    final static int a(int param0, String param1, bn param2, boolean param3, int param4, int param5, bn param6) {
+    final static int pollAccountRequest(int param0, String param1, AccountTextValue param2, boolean param3, int param4, int param5, AccountTextValue param6) {
         int var12 = 0;
         int stackIn_5_0 = 0;
         PacketBuffer stackIn_16_0 = null;
@@ -74,10 +74,10 @@ class ai extends em {
         int var9Lifetime3;
         var13 = Confined.field_J ? 1 : 0;
         try {
-          var14 = param6.a(-120);
+          var14 = param6.getText(-120);
           var11_ref_String = var14;
           var11_ref_StringLifetime1 = var14;
-          var8 = param2.a(-75);
+          var8 = param2.getText(-75);
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
           if (null == kl.field_G &&
@@ -93,14 +93,14 @@ class ai extends em {
               ByteStorage.field_c.writeInt(-106, AgeValidator.field_h.nextInt());
               ByteStorage.field_c.writeInt(-103, AgeValidator.field_h.nextInt());
               stackIn_16_0 = ByteStorage.field_c;
-              if (!param6.b(0)) {
+              if (!param6.shouldSendInDetailsCheck(0)) {
                 stackIn_17_1 = "";
               } else {
                 stackIn_17_1 = var14;
               }
               ((PacketBuffer) (Object) stackIn_16_0).writePrefixedString(stackIn_17_1, (byte) 112);
               stackIn_19_0 = ByteStorage.field_c;
-              if (!param2.b(0)) {
+              if (!param2.shouldSendInDetailsCheck(0)) {
                 stackIn_20_1 = "";
               } else {
                 stackIn_20_1 = var8;
@@ -129,7 +129,7 @@ class ai extends em {
               CursorNodeHashTable.field_a.writeByte(101, 18);
               CursorNodeHashTable.field_a.position = CursorNodeHashTable.field_a.position + 2;
               var10 = CursorNodeHashTable.field_a.position;
-              var11_ref_StringLifetime4 = pa.readSavedAppletSettings(ii.b(false), 59);
+              var11_ref_StringLifetime4 = pa.readSavedAppletSettings(EmailLoginCredentials.getActiveApplet(false), 59);
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
@@ -150,15 +150,15 @@ class ai extends em {
               TextLayout.field_g = new String[var9Lifetime1 - 100];
             } else {
               if (248 == var9Lifetime1) {
-                gb.setAppletStartupMarker((byte) -94, ii.b(false));
-                PasswordValidator.field_k = oj.field_y;
+                gb.setAppletStartupMarker((byte) -94, EmailLoginCredentials.getActiveApplet(false));
+                PasswordValidator.field_k = StrongCacheEntry.field_y;
                 dc.d(115);
                 sg.field_y = false;
                 stackIn_29_0 = var9Lifetime1;
                 return stackIn_29_0;
               }
               if (99 == var9Lifetime1) {
-                ProgressDialog.a(lb.c(-30316), (byte) 16);
+                ProgressDialog.a(QuickChatPhraseDefinition.c(-30316), (byte) 16);
                 IntArrayReadRequest.field_o = new Boolean(DraggableWidgetContainer.a((byte) -73, e.field_c));
                 e.field_c.position = 0;
               } else {
@@ -190,7 +190,7 @@ class ai extends em {
             if (Confined.field_F == 255) {
               var9_ref_String = e.field_c.readNullableString((byte) 102);
               if (var9_ref_String != null) {
-                ConfirmedEmailAvailabilityValidator.writeAppletSettingsCookie(var9_ref_String, ii.b(false), -1);
+                ConfirmedEmailAvailabilityValidator.writeAppletSettingsCookie(var9_ref_String, EmailLoginCredentials.getActiveApplet(false), -1);
               }
             } else {
               PasswordValidator.field_k = e.field_c.readString(true);
@@ -215,10 +215,10 @@ class ai extends em {
               stackIn_63_0 = 249;
               return stackIn_63_0;
             }
-            var9Lifetime3 = nd.field_s;
-            nd.field_s = ac.field_b;
+            var9Lifetime3 = WeightedCacheEntry.field_s;
+            WeightedCacheEntry.field_s = OverlayStateSupport.field_b;
             sg.field_y = true;
-            ac.field_b = var9Lifetime3;
+            OverlayStateSupport.field_b = var9Lifetime3;
           }
           stackIn_65_0 = -1;
           return stackIn_65_0;
@@ -248,7 +248,7 @@ class ai extends em {
         }
     }
 
-    final static void a(BitmapFont param0, ji param1, int param2, int param3, int param4, int param5, int param6, int param7, ji param8, int param9, int param10, int param11, int param12, ji param13, int param14, int param15, int param16, BitmapFont param17, int param18, int param19, int param20) {
+    final static void configureAccountDialogTheme(BitmapFont param0, ji param1, int param2, int param3, int param4, int param5, int param6, int param7, ji param8, int param9, int param10, int param11, int param12, ji param13, int param14, int param15, int param16, BitmapFont param17, int param18, int param19, int param20) {
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -310,10 +310,10 @@ class ai extends em {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearEncodedNameLoginStatics(int param0) {
         if (param0 != -12875) {
           BitmapFont var2 = (BitmapFont) null;
-          ai.a((BitmapFont) null, (ji) null, -92, 60, -114, 84, 108, 23, (ji) null, 15, -93, 33, 98, (ji) null, 19, 105, -6, (BitmapFont) null, -59, -38, -101);
+          EncodedNameLoginCredentials.configureAccountDialogTheme((BitmapFont) null, (ji) null, -92, 60, -114, 84, 108, 23, (ji) null, 15, -93, 33, 98, (ji) null, 19, 105, -6, (BitmapFont) null, -59, -38, -101);
         }
         field_g = null;
     }

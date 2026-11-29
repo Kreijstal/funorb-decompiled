@@ -382,15 +382,15 @@ final class ProxySocketConnector extends SocketConnector {
         if (param0) {
           var12.addOption((byte) -78, new GameMenuOption(14, NetworkArchiveRequest.field_C, pn.field_a));
           if (!param0) {
-            var12.addOption((byte) -116, new GameMenuOption(2, mk.field_k, pn.field_a));
+            var12.addOption((byte) -116, new GameMenuOption(2, AlternateNameLoginCredentials.field_k, pn.field_a));
             var12.addOption((byte) -53, new GameMenuOption(3, ea.field_e, pn.field_a));
             var12.addOption((byte) -80, new GameMenuOption(4, StandardContentDialog.field_ub, pn.field_a));
           } else {
             if (!of.field_a &&
               null == HighscoresRequest.field_v.field_K) {
-              var12.addOption((byte) -71, new GameMenuOption(2, mk.field_k, pn.field_a));
+              var12.addOption((byte) -71, new GameMenuOption(2, AlternateNameLoginCredentials.field_k, pn.field_a));
               var15 = new GameMenuOption(5, qa.field_e, pn.field_a);
-              var16 = new GameMenuOption(6, cc.field_p, pn.field_a);
+              var16 = new GameMenuOption(6, MatchStatisticsRequest.field_p, pn.field_a);
               var5 = var15.field_f;
               if (var16.field_f > var5) {
                 var5 = var16.field_f;
@@ -438,7 +438,7 @@ final class ProxySocketConnector extends SocketConnector {
         } else {
           var12.addOption((byte) -63, new GameMenuOption(1, qj.field_d, pn.field_a));
           if (!param0) {
-            var12.addOption((byte) -116, new GameMenuOption(2, mk.field_k, pn.field_a));
+            var12.addOption((byte) -116, new GameMenuOption(2, AlternateNameLoginCredentials.field_k, pn.field_a));
             var12.addOption((byte) -53, new GameMenuOption(3, ea.field_e, pn.field_a));
             var12.addOption((byte) -80, new GameMenuOption(4, StandardContentDialog.field_ub, pn.field_a));
             var31 = new GameMenuOption(7, AwtRasterBuffer.field_h, pn.field_a);
@@ -529,9 +529,9 @@ final class ProxySocketConnector extends SocketConnector {
               }
             } else {
               if (null == HighscoresRequest.field_v.field_K) {
-                var12.addOption((byte) -71, new GameMenuOption(2, mk.field_k, pn.field_a));
+                var12.addOption((byte) -71, new GameMenuOption(2, AlternateNameLoginCredentials.field_k, pn.field_a));
                 var26 = new GameMenuOption(5, qa.field_e, pn.field_a);
-                var27 = new GameMenuOption(6, cc.field_p, pn.field_a);
+                var27 = new GameMenuOption(6, MatchStatisticsRequest.field_p, pn.field_a);
                 var5 = var26.field_f;
                 if (var27.field_f > var5) {
                   var5 = var27.field_f;

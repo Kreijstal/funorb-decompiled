@@ -27,7 +27,7 @@ class IntrusiveNode {
         TunnelMesh.field_J = null;
         DebouncedFieldValidator.field_c = new PrimaryNodeDeque();
         NetworkGameClient.field_o = 0;
-        oj.field_B = 0;
+        StrongCacheEntry.field_B = 0;
     }
 
     final static void a(ResourceArchive param0, int param1, ResourceArchive param2, ResourceArchive param3) {
@@ -52,7 +52,7 @@ class IntrusiveNode {
           wc.field_nc = nm.a(param3, "frame_top", 1, "commonui");
           fi.field_d = nm.a(param3, "frame_bottom", 1, "commonui");
           ValidationStatusWidget.field_Z = ProgressMessageDialog.a(false, "jagex_logo_grey", "commonui", param3);
-          em.field_d = nm.a(param3, "button", 1, "commonui");
+          LoginCredentials.field_d = nm.a(param3, "button", 1, "commonui");
           gg.field_q = ua.a("commonui", -563, param3, "validation");
           fa.field_Q = (BitmapFont) ((Object) ej.a("arezzo12", param3, param2, "commonui", 0));
           gm.field_cb = (BitmapFont) ((Object) ej.a("arezzo14", param3, param2, "commonui", 0));
@@ -84,7 +84,7 @@ class IntrusiveNode {
             }
           }
           var10Lifetime1 = var5.field_w;
-          mk.b(128);
+          AlternateNameLoginCredentials.pushRasterState(128);
           var5.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_g, SoftwareRasterizer.field_l);
           var16 = new RgbSprite(var10Lifetime1, var10Lifetime1);
@@ -98,7 +98,7 @@ class IntrusiveNode {
           var13.bindAsRenderTarget();
           var5.drawOpaque(-var10Lifetime1, 0);
           StripedProgressWidget.b(false);
-          em.field_d = new RgbSprite[]{var16, var13, var12};
+          LoginCredentials.field_d = new RgbSprite[]{var16, var13, var12};
         } catch (RuntimeException runtimeException) {
           throw TextLineMetrics.a((Throwable) ((Object) runtimeException), "rk.AD(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

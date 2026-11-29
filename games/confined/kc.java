@@ -51,32 +51,32 @@ final class kc {
           var4 = DiskArchiveRequest.a(-128, param1) ? 1 : 0;
           var5 = new rm();
           var5.field_b = (short)param1.readBits(16, 0);
-          var5.field_x = bn.readPackedShortArray(param0 ^ 30035, param1, var5.field_x, 16);
-          var5.field_v = bn.readPackedShortArray(0, param1, var5.field_v, 16);
-          var5.field_F = bn.readPackedShortArray(0, param1, var5.field_F, 16);
+          var5.field_x = AccountTextValue.readPackedShortArray(param0 ^ 30035, param1, var5.field_x, 16);
+          var5.field_v = AccountTextValue.readPackedShortArray(0, param1, var5.field_v, 16);
+          var5.field_F = AccountTextValue.readPackedShortArray(0, param1, var5.field_F, 16);
           var5.field_w = (short)param1.readBits(16, 0);
-          var5.field_z = bn.readPackedShortArray(0, param1, var5.field_z, 16);
-          var5.field_m = bn.readPackedShortArray(param0 - 30035, param1, var5.field_m, 16);
-          var5.field_J = bn.readPackedShortArray(0, param1, var5.field_J, 16);
+          var5.field_z = AccountTextValue.readPackedShortArray(0, param1, var5.field_z, 16);
+          var5.field_m = AccountTextValue.readPackedShortArray(param0 - 30035, param1, var5.field_m, 16);
+          var5.field_J = AccountTextValue.readPackedShortArray(0, param1, var5.field_J, 16);
           if (var3 != 0) {
             var5.field_g = (short)param1.readBits(16, 0);
-            var5.field_E = bn.readPackedShortArray(0, param1, var5.field_E, 16);
-            var5.field_y = bn.readPackedShortArray(param0 ^ 30035, param1, var5.field_y, 16);
-            var5.field_r = bn.readPackedShortArray(0, param1, var5.field_r, 16);
-            var5.field_j = bn.readPackedShortArray(0, param1, var5.field_j, 16);
-            var5.field_l = bn.readPackedShortArray(0, param1, var5.field_l, 16);
-            var5.field_o = bn.readPackedShortArray(0, param1, var5.field_o, 16);
+            var5.field_E = AccountTextValue.readPackedShortArray(0, param1, var5.field_E, 16);
+            var5.field_y = AccountTextValue.readPackedShortArray(param0 ^ 30035, param1, var5.field_y, 16);
+            var5.field_r = AccountTextValue.readPackedShortArray(0, param1, var5.field_r, 16);
+            var5.field_j = AccountTextValue.readPackedShortArray(0, param1, var5.field_j, 16);
+            var5.field_l = AccountTextValue.readPackedShortArray(0, param1, var5.field_l, 16);
+            var5.field_o = AccountTextValue.readPackedShortArray(0, param1, var5.field_o, 16);
           }
           if (var4 != 0) {
             param1.readBits(16, 0);
-            var5.field_h = bn.readPackedShortArray(0, param1, var5.field_h, 16);
-            var5.field_u = bn.readPackedShortArray(param0 ^ 30035, param1, var5.field_u, 16);
-            var5.field_k = bn.readPackedShortArray(0, param1, var5.field_k, 16);
-            var5.field_G = bn.readPackedShortArray(0, param1, var5.field_G, 16);
-            var5.field_C = bn.readPackedShortArray(0, param1, var5.field_C, 16);
+            var5.field_h = AccountTextValue.readPackedShortArray(0, param1, var5.field_h, 16);
+            var5.field_u = AccountTextValue.readPackedShortArray(param0 ^ 30035, param1, var5.field_u, 16);
+            var5.field_k = AccountTextValue.readPackedShortArray(0, param1, var5.field_k, 16);
+            var5.field_G = AccountTextValue.readPackedShortArray(0, param1, var5.field_G, 16);
+            var5.field_C = AccountTextValue.readPackedShortArray(0, param1, var5.field_C, 16);
           }
           if (DiskArchiveRequest.a(-127, param1)) {
-            var5.field_a = bn.readPackedShortArray(param0 - 30035, param1, var5.field_a, 16);
+            var5.field_a = AccountTextValue.readPackedShortArray(param0 - 30035, param1, var5.field_a, 16);
           }
           if (param0 != 30035) {
             stackIn_13_0 = (rm) null;
@@ -163,7 +163,7 @@ final class kc {
           }
           var5[4] = (RgbSprite) ((Object) var18);
           var4.b(4, -90).a(true, 0).a(-1, var5);
-          var4.b(5, -97).a(-1, em.a(0, 0, 65793, (byte) 2, 0)).a(true, 0).a(1918, -1);
+          var4.b(5, -97).a(-1, LoginCredentials.a(0, 0, 65793, (byte) 2, 0)).a(true, 0).a(1918, -1);
           this.field_h = (WidgetRenderer) ((Object) var4);
           var6 = new qh(var4, true);
           var6.field_p = 0;

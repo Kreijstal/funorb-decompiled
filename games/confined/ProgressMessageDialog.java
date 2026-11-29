@@ -185,7 +185,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                 var6.addActionButton(0, NetworkArchiveRequest.field_y, 9);
               } else {
                 if (param1 == 9) {
-                  var6.addListenerButton(ai.field_g, (WidgetEventListener) (this), param2);
+                  var6.addListenerButton(EncodedNameLoginCredentials.field_g, (WidgetEventListener) (this), param2);
                 }
               }
             }
@@ -235,7 +235,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             return;
           }
           if (!this.field_yb) {
-            li.a(ii.b(false), 109, "tochangedisplayname.ws");
+            li.a(EmailLoginCredentials.getActiveApplet(false), 109, "tochangedisplayname.ws");
             return;
           }
           DefaultTextWidgetRenderer.a((byte) -119, 3);

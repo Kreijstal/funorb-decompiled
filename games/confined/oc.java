@@ -155,7 +155,7 @@ final class oc {
         this.field_f = ej.field_d;
         this.field_g = im.field_c;
         this.field_c = NanoFrameTimer.field_j;
-        this.field_a = cc.field_m;
+        this.field_a = MatchStatisticsRequest.field_m;
         this.field_d = HighscoreGroup.field_e;
         this.field_k = AccountRequestState.field_h;
     }
