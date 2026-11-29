@@ -207,7 +207,7 @@ final class ChecksummedPayloadRequest extends IntrusiveNode {
                 ChecksummedPayloadRequest.addClientSampleStream((PcmSampleStream) null, false);
               }
               if (param3 >= 0L) {
-                var7Lifetime4 = var10 + "; Expires=" + ColorCacheRow.formatCookieExpiryDate(param3 * 1000L + km.correctedCurrentTimeMillis(-1), -2) + "; Max-Age=" + param3;
+                var7Lifetime4 = var10 + "; Expires=" + ColorCacheRow.formatCookieExpiryDate(param3 * 1000L + ClientClock.correctedCurrentTimeMillis(-1), -2) + "; Max-Age=" + param3;
               } else {
                 var7Lifetime4 = var10 + "; Discard;";
               }
@@ -248,11 +248,11 @@ final class ChecksummedPayloadRequest extends IntrusiveNode {
         }
     }
 
-    final static k findQuickChatParameterType(int param0, int param1) {
+    final static QuickChatParameterKind findQuickChatParameterType(int param0, int param1) {
         int var3 = 0;
         int var4 = Torquing.field_u;
-        k[] var5 = MouseWheelInput.c(0);
-        k[] var2 = var5;
+        QuickChatParameterKind[] var5 = MouseWheelInput.c(0);
+        QuickChatParameterKind[] var2 = var5;
         for (var3 = 0; var5.length > var3; var3++) {
           if (~var5[var3].field_g == ~param1) {
             return var5[var3];
@@ -284,7 +284,7 @@ final class ChecksummedPayloadRequest extends IntrusiveNode {
         try {
           try {
             var4 = param0.getGraphics();
-            mk.field_b.drawImage(86, param2, param1, var4);
+            ClientRasterState.field_b.drawImage(86, param2, param1, var4);
             var4.dispose();
             var5 = -27 / ((69 - param3) / 50);
           } catch (java.lang.Exception decompiledCaughtParameter0) {

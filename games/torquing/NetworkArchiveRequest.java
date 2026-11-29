@@ -44,7 +44,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     final static int d(byte param0) {
         if (param0 != -97) {
           String var2 = (String) null;
-          NetworkArchiveRequest.a((String) null, -50);
+          NetworkArchiveRequest.findIgnoredContactByName((String) null, -50);
           return FootballSkinMesh.field_S;
         }
         return FootballSkinMesh.field_S;
@@ -70,7 +70,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         throw new RuntimeException();
     }
 
-    final static ContactRosterEntry a(String param0, int param1) {
+    final static ContactRosterEntry findIgnoredContactByName(String param0, int param1) {
         String var2 = null;
         ContactRosterEntry var3 = null;
         String var4 = null;
@@ -145,7 +145,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     NetworkArchiveRequest() {
     }
 
-    final static boolean a(PacketBuffer param0, int param1) {
+    final static boolean readBooleanByte(PacketBuffer param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -162,7 +162,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           var3 = stackIn_3_0;
           if (param1 != 28066) {
             var4 = (PacketBuffer) null;
-            NetworkArchiveRequest.a((PacketBuffer) null, -59);
+            NetworkArchiveRequest.readBooleanByte((PacketBuffer) null, -59);
           }
           stackIn_6_0 = var3;
           return stackIn_6_0 != 0;

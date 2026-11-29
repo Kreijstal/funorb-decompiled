@@ -255,7 +255,7 @@ final class VorbisFloor {
         var2 = this.field_e.length;
         System.arraycopy(this.field_e, 0, field_d, 0, var2);
         var3 = field_i[this.field_j - 1];
-        var4 = ke.bitLength(var3 - 1, (byte) -90);
+        var4 = RankingMetricSupport.bitLength(var3 - 1, (byte) -90);
         field_a[0] = VorbisSample.readBits(var4);
         field_a[1] = VorbisSample.readBits(var4);
         var5 = 2;

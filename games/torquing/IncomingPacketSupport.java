@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class IncomingPacketSupport extends qf {
+class IncomingPacketSupport extends GameServiceRequestQueue {
     static AccountConnectionPhase field_b;
     static WidgetTheme field_c;
 

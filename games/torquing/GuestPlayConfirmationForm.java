@@ -109,7 +109,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
             (param1 < 160 ||
             param1 > 255)) {
             if (param1 != 0) {
-              var6 = ef.field_c;
+              var6 = Cp1252ExtensionTable.field_c;
               var2 = var6;
               for (var3 = 0; var3 < var6.length; var3++) {
                 var4 = var6[var3];
@@ -129,13 +129,13 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
     }
 
     final static void a(boolean param0, int param1, String param2, String param3) {
-        eo.field_a = param3;
+        MembershipTextResources.field_a = param3;
         MenuScreenState.field_g = param2;
         if (param1 != -78) {
           return;
         }
         try {
-          MenuTransitionSupport.showWaitingDialog(ii.field_m, (byte) -79, param0);
+          MenuTransitionSupport.showWaitingDialog(LongArrayPoolEntry.field_m, (byte) -79, param0);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "fm.F(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

@@ -186,7 +186,7 @@ final class LevelRun {
             }
             var5_int = this.field_G & 63;
             if (var4 > 0 && (!(var4 <= LevelWorldIndex.field_a[var5_int]) ||
-              hg.field_d[var5_int] == 0)) {
+              TorquingTextResources.field_d[var5_int] == 0)) {
               this.awardAchievement(4, (byte) 118, 251);
             }
             if (0 == var5_int) {
@@ -785,7 +785,7 @@ final class LevelRun {
                   var4.field_n[1][9] > this.field_U) {
                   IsaacCipher.field_l = new HighscoreSubmission(11, 65524, this.field_M, this.field_o, this.field_l, this.field_j, new int[]{this.field_U});
                 } else {
-                  IsaacCipher.field_l = RadialSelectorWidget.a(true, this.field_j, this.field_M, 11, this.field_o, 3, this.field_l, new int[]{this.field_U}, 65524);
+                  IsaacCipher.field_l = RadialSelectorWidget.queueHighscoreSubmission(true, this.field_j, this.field_M, 11, this.field_o, 3, this.field_l, new int[]{this.field_U}, 65524);
                   IterableNodeHashTable.field_c = null;
                 }
                 decompiledFrameRemainder0 = false;
@@ -1118,7 +1118,7 @@ final class LevelRun {
         var23 = null;
         var21 = Torquing.field_u;
         try {
-          if (!jb.a(110) &&
+          if (!ContactImpulseSolver.a(110) &&
             !this.field_J) {
             NanoFrameTimer.replaceActiveMusicPlayer(ResourceArchive.field_k[this.field_q], false, 124);
           }
@@ -1270,7 +1270,7 @@ final class LevelRun {
             this.completeLevelRun(62);
             IterableNodeHashTable.field_c = null;
             if (!UnderlinedTextRenderer.isGuestSession((byte) 117)) {
-              IsaacCipher.field_l = RadialSelectorWidget.a(true, this.field_j, this.field_M, 11, this.field_o, 3, this.field_l, new int[]{this.field_U}, 65524);
+              IsaacCipher.field_l = RadialSelectorWidget.queueHighscoreSubmission(true, this.field_j, this.field_M, 11, this.field_o, 3, this.field_l, new int[]{this.field_U}, 65524);
             }
             this.field_l = this.field_l - this.field_U;
             this.field_U = 0;
@@ -1579,7 +1579,7 @@ final class LevelRun {
               var9 = ((LevelObject) (var9)).field_t;
             }
           }
-          if (jb.field_d == 10 &&
+          if (ContactImpulseSolver.field_d == 10 &&
             !ResourceArchive.field_k[10].isLinked(17)) {
             NanoFrameTimer.replaceActiveMusicPlayer(ResourceArchive.field_k[this.field_q], false, 127);
             return;
@@ -1671,7 +1671,7 @@ final class LevelRun {
             }
             this.field_T = var6.toString();
           }
-          this.field_d = ol.field_f[param1];
+          this.field_d = ContactCandidateSupport.field_f[param1];
           this.field_q = 1 + LevelWorldIndex.field_a[param1];
           this.field_P = new PlayerBall();
           this.initializeLevelRun(104);

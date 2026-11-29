@@ -211,7 +211,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_I = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
         this.field_F = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
-        this.field_J = new InteractiveWidget(bq.field_a, (WidgetEventListener) null);
+        this.field_J = new InteractiveWidget(AccountAndAchievementLabels.field_a, (WidgetEventListener) null);
         this.field_N = new InteractiveWidget(RichTextLayout.field_k, (WidgetEventListener) null);
         this.field_E.field_n = HighscoreRetrySupport.field_d;
         this.field_K.field_n = BufferedRandomAccessFile.field_c;
@@ -219,7 +219,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_B.field_n = IndexedSpriteFactory.field_a;
         this.field_L.field_n = ShadowMaskContribution.field_j;
         this.field_I.field_n = IsaacPacketBuffer.field_p;
-        this.field_F.field_n = l.field_b;
+        this.field_F.field_n = ArchiveContainerSupport.field_b;
         this.field_E.setFieldValidator(new AccountNameAvailabilityValidator(this.field_E), 112);
         this.field_K.setFieldValidator(new EmailFormatValidator(this.field_K), 99);
         this.field_G.setFieldValidator(new ConfirmedEmailAvailabilityValidator(this.field_G, this.field_K), 110);
@@ -238,13 +238,13 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         PasswordFieldRenderer dupTemp$1 = new PasswordFieldRenderer(10000536);
         this.field_L.renderer = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_B.renderer = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(-94), this.getLinkCloseMarkup(-128)}, 0, km.field_a);
+        String var2 = LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(-94), this.getLinkCloseMarkup(-128)}, 0, ClientClock.field_a);
         int var3 = 20;
         var3 = var3 + this.addLabeledField((byte) 106, ClippedEllipseRasterizer.field_b, 170, (UiWidget) (this.field_K), var3);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(this.field_G, var3, (byte) -63, BrickPatternTextureOperation.field_E, 170, "", 20) + 5);
         var3 = var3 + this.addLabeledField((byte) 115, ColorGradientTextureOperation.field_v, 170, (UiWidget) (this.field_B), var3);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(ug.field_a, var3, 170, this.field_L, ValidationStatusWidget.field_K, true) + 5);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(de.field_b, var3, 170, this.field_E, ConfirmedEmailAvailabilityValidator.field_l, true));
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(FullscreenExitSupport.field_a, var3, 170, this.field_L, ValidationStatusWidget.field_K, true) + 5);
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(IntroAndMenuResources.field_b, var3, 170, this.field_E, ConfirmedEmailAvailabilityValidator.field_l, true));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(170, DualLinkNode.field_m, var3, this.field_I, 3);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.width, 25, this.field_F, true, -120 + this.width, 5, ProgressDialog.field_R, 11579568, AccountConnectionPhase.field_a);
         this.addChild(var4, -6938);
@@ -429,12 +429,12 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         if (param0 != 20) {
           field_D = (ViewportSizingController) null;
           if (LevelCompletionUpdate.field_q.isComplete(param0 ^ 496)) {
-            return eo.field_a;
+            return MembershipTextResources.field_a;
           }
           return MenuBackdropState.field_b;
         }
         if (LevelCompletionUpdate.field_q.isComplete(param0 ^ 496)) {
-          return eo.field_a;
+          return MembershipTextResources.field_a;
         }
         return MenuBackdropState.field_b;
     }

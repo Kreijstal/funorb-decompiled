@@ -16,20 +16,20 @@ final class DelayedPcmStream extends PcmStream {
         int var3 = 0;
         int var4 = 0;
         try {
-          var2 = new Sprite(param1.getFileByName(-116, "", "final_frame.jpg"), (java.awt.Component) ((Object) k.field_d));
+          var2 = new Sprite(param1.getFileByName(-116, "", "final_frame.jpg"), (java.awt.Component) ((Object) QuickChatParameterKind.field_d));
           var3 = var2.field_s;
           var4 = var2.field_t;
           EmailValidationError.pushRasterState((byte) -56);
           LogoIntroResources.field_a = new Sprite(var3, var4 * 3 / 4);
           LogoIntroResources.field_a.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          de.field_a = new Sprite(var3, -LogoIntroResources.field_a.field_t + var4);
-          de.field_a.bindAsRenderTarget();
+          IntroAndMenuResources.field_a = new Sprite(var3, -LogoIntroResources.field_a.field_t + var4);
+          IntroAndMenuResources.field_a.bindAsRenderTarget();
           if (param0 != 66) {
             field_o = (BitmapFont) null;
           }
           var2.drawOpaque(0, -LogoIntroResources.field_a.field_t);
-          de.field_a.field_r = LogoIntroResources.field_a.field_t;
+          IntroAndMenuResources.field_a.field_r = LogoIntroResources.field_a.field_t;
           RasterStateSupport.popRasterState(126);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "kl.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

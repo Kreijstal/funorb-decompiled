@@ -38,7 +38,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             ((InteractiveWidget) (this.field_C)).field_x) &&
             this.field_l == 1) {
             var5_int = NoisePermutationEntry.field_t - this.field_K - param3;
-            var6 = k.field_e + (-this.field_G - param2);
+            var6 = QuickChatParameterKind.field_e + (-this.field_G - param2);
             if (this.x != var5_int ||
               this.y != var6) {
               this.y = var6;

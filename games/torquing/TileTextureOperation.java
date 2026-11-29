@@ -189,7 +189,7 @@ final class TileTextureOperation extends TextureOperation {
             stackIn_4_0 = StartupLogoRenderer.field_c;
             return stackIn_4_0;
           }
-          var3 = ji.b(21169);
+          var3 = ClientPresentationSupport.getLoginFormOptions(21169);
           var4 = 0;
           while (true) {
             if (var3.length <= var4) {

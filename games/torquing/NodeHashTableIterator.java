@@ -35,7 +35,7 @@ final class NodeHashTableIterator implements Iterator {
         try {
           if (SpriteSheetLoader.field_a == -1 &&
             ConfirmedEmailAvailabilityValidator.field_n == -1) {
-            ConfirmedEmailAvailabilityValidator.field_n = k.field_e;
+            ConfirmedEmailAvailabilityValidator.field_n = QuickChatParameterKind.field_e;
             SpriteSheetLoader.field_a = NoisePermutationEntry.field_t;
           }
           boolean decompiledFrameRemainder0 = true;

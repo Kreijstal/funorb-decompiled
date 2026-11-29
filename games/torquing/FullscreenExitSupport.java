@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ug {
+final class FullscreenExitSupport {
     static String field_a;
     static int field_b;
 
@@ -12,7 +12,7 @@ final class ug {
         field_a = null;
     }
 
-    final static void a(int param0) {
+    final static void restoreCanvasAfterFullscreen(int param0) {
         if (TranslucentSpriteLayer.field_i == null) {
           return;
         }
@@ -23,11 +23,11 @@ final class ug {
           AccountRegistrationPanel.field_D.restoreWindowedSize(false);
         }
         if (param0 < -93) {
-          k.field_d.requestFocus();
+          QuickChatParameterKind.field_d.requestFocus();
           return;
         }
         field_b = -39;
-        k.field_d.requestFocus();
+        QuickChatParameterKind.field_d.requestFocus();
     }
 
     static {

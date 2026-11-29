@@ -24,7 +24,7 @@ final class ChatMessage {
             this.field_d > 0) {
             return 2;
           }
-          if (~this.field_g == ~ke.field_b) {
+          if (~this.field_g == ~RankingMetricSupport.field_b) {
             return 1;
           }
           if (AchievementRequirements.field_b != 2) {
@@ -39,7 +39,7 @@ final class ChatMessage {
           return 2;
         }
         if (2 != this.field_f) {
-          if (~this.field_g == ~ke.field_b) {
+          if (~this.field_g == ~RankingMetricSupport.field_b) {
             return 1;
           }
           if (AchievementRequirements.field_b != 2) {
@@ -53,7 +53,7 @@ final class ChatMessage {
         if (this.field_d > 0) {
           return 2;
         }
-        if (~this.field_g == ~ke.field_b) {
+        if (~this.field_g == ~RankingMetricSupport.field_b) {
           return 1;
         }
         if (AchievementRequirements.field_b != 2) {

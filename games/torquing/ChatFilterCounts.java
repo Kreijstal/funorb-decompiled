@@ -1,24 +1,24 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oc {
+final class ChatFilterCounts {
     static int[] field_b;
     static String[] field_a;
 
     final static int a(boolean param0) {
         if (param0) {
-          oc.clearStaticReferences(true);
+          ChatFilterCounts.clearStaticReferences(true);
         }
         return ShapeLineRasterizer.field_d;
     }
 
     final static void a(byte param0) {
         if (param0 != 105) {
-          oc.a((byte) -39);
+          ChatFilterCounts.a((byte) -39);
         }
     }
 
-    final static void a(byte param0, int param1, int param2, byte[] param3, int param4, int param5, int param6, int param7, int param8, byte[] param9) {
+    final static void blitNonzeroMaskBytes(byte param0, int param1, int param2, byte[] param3, int param4, int param5, int param6, int param7, int param8, byte[] param9) {
         int incrementValue$2 = 0;
         int incrementValue$3 = 0;
         int incrementValue$4 = 0;
@@ -49,7 +49,7 @@ final class oc {
           var11 = -param4;
           if (param1 != 0) {
             var14 = (byte[]) null;
-            oc.a((byte) 85, -27, -103, (byte[]) null, -92, 65, 54, -2, 85, (byte[]) null);
+            ChatFilterCounts.blitNonzeroMaskBytes((byte) 85, -27, -103, (byte[]) null, -92, 65, 54, -2, 85, (byte[]) null);
           }
           while (var11 < 0) {
             for (var12 = var10_int; 0 > var12; var12++) {

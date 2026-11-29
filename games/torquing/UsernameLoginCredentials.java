@@ -42,9 +42,9 @@ class UsernameLoginCredentials extends LoginCredentials {
     LoginCredentialKind getCredentialKind(boolean param0) {
         if (param0) {
           field_d = (String) null;
-          return hg.field_f;
+          return TorquingTextResources.field_f;
         }
-        return hg.field_f;
+        return TorquingTextResources.field_f;
     }
 
     static {

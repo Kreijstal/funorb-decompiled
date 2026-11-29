@@ -104,7 +104,7 @@ final class ViewportSizingController {
     }
 
     final static void showAccountRetryMessage(int param0) {
-        GuestPlayConfirmationForm.a(true, -78, MenuBackdropState.field_d, ol.field_a);
+        GuestPlayConfirmationForm.a(true, -78, MenuBackdropState.field_d, ContactCandidateSupport.field_a);
         if (param0 >= -51) {
           return;
         }
@@ -151,7 +151,7 @@ final class ViewportSizingController {
           if (var6 == null) {
             ProxySocketConnector.field_j = 2;
           } else {
-            if (!ip.isDecimalInteger((byte) -42, (CharSequence) ((Object) var6))) {
+            if (!AppletContextSupport.isDecimalInteger((byte) -42, (CharSequence) ((Object) var6))) {
               ProxySocketConnector.field_j = 2;
             } else {
               ProxySocketConnector.field_j = ToneCurveTextureOperation.a((byte) -84, (CharSequence) ((Object) var6));
@@ -187,11 +187,11 @@ final class ViewportSizingController {
     }
 
     final static void openRegistrationPanel(int param0) {
-        ib.field_b = new AccountRegistrationPanel();
+        AccountDialogResources.field_b = new AccountRegistrationPanel();
         if (param0 != 11) {
           return;
         }
-        MandelbrotTextureOperation.field_x.replaceContent(ib.field_b, 33);
+        MandelbrotTextureOperation.field_x.replaceContent(AccountDialogResources.field_b, 33);
     }
 
     private final void applyAdaptiveSize(boolean param0) {

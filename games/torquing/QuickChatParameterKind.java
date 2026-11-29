@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class k {
+final class QuickChatParameterKind {
     int field_g;
     int field_a;
     static int field_e;
@@ -20,7 +20,7 @@ final class k {
         return ConstantColorTextureOperation.field_w;
     }
 
-    final static void a(int param0, int param1) {
+    final static void drawMenuGradientBackground(int param0, int param1) {
         int var2 = 0;
         int var3 = 0;
         if (param1 != 1) {
@@ -61,7 +61,7 @@ final class k {
         field_f = null;
     }
 
-    k(int param0, int param1, int param2, int param3) {
+    QuickChatParameterKind(int param0, int param1, int param2, int param3) {
         this.field_g = param0;
         this.field_a = param3;
     }

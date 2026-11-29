@@ -6,7 +6,7 @@ final class LevelCompletionUpdate extends IntrusiveNode {
     int field_s;
     int field_o;
     int field_m;
-    static k field_r;
+    static QuickChatParameterKind field_r;
     static EmailAvailabilityRequest field_q;
     static int field_p;
     int field_n;
@@ -24,12 +24,12 @@ final class LevelCompletionUpdate extends IntrusiveNode {
 
     final static void detachMouseInput(int param0, java.awt.Component param1) {
         try {
-          param1.removeMouseListener(ef.field_b);
-          param1.removeMouseMotionListener(ef.field_b);
-          param1.removeFocusListener(ef.field_b);
+          param1.removeMouseListener(Cp1252ExtensionTable.field_b);
+          param1.removeMouseMotionListener(Cp1252ExtensionTable.field_b);
+          param1.removeFocusListener(Cp1252ExtensionTable.field_b);
           SliderScaleRenderer.field_f = 0;
           if (param0 > -53) {
-            field_r = (k) null;
+            field_r = (QuickChatParameterKind) null;
           }
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "qk.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -61,7 +61,7 @@ final class LevelCompletionUpdate extends IntrusiveNode {
 
     static {
         field_p = 100;
-        field_r = new k(11, 0, 1, 2);
+        field_r = new QuickChatParameterKind(11, 0, 1, 2);
         field_l = new String[]{"Move back to the previous menu level.", "Return to the top level of the menu.", "Auto-respond to the last thing in your chat window.", "Open the Quick Chat menu.", "Repeat the last thing you said.", "Close the Quick Chat menu."};
     }
 }

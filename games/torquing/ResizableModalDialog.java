@@ -110,8 +110,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           var8Lifetime1++;
         }
         ArchiveLoadStage.field_h.draw(param1 + this.width - 90, 10 + param0);
-        hg.a(false, param1 + 5, this.width - 10, 35 + param0, FullscreenNoticeType.field_b);
-        hg.a(false, param1, this.width, -22 + (param0 + this.height), ArchiveLoadProgress.field_i);
+        TorquingTextResources.drawHorizontalThreeSlice(false, param1 + 5, this.width - 10, 35 + param0, FullscreenNoticeType.field_b);
+        TorquingTextResources.drawHorizontalThreeSlice(false, param1, this.width, -22 + (param0 + this.height), ArchiveLoadProgress.field_i);
         var5Lifetime2 = 169;
         var4Lifetime2 = this.height - 79;
         var6Lifetime2 = 127;

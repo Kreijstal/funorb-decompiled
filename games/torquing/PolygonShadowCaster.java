@@ -179,7 +179,7 @@ final class PolygonShadowCaster extends IntrusiveNode implements ShadowCasterSha
         if (param0 >= -5) {
           PolygonShadowCaster.clearStaticReferences(16);
         }
-        stackIn_6_0 = (CrossedWaveMaskTextureOperation.field_E != null) && (ef.field_a.isLoginOrSessionPhase(109));
+        stackIn_6_0 = (CrossedWaveMaskTextureOperation.field_E != null) && (Cp1252ExtensionTable.field_a.isLoginOrSessionPhase(109));
         return stackIn_6_0;
     }
 

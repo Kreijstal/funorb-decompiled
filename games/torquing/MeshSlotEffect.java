@@ -23,10 +23,10 @@ final class MeshSlotEffect {
         int var7 = 0;
         var7 = Torquing.field_u;
         try {
-          if (ef.field_a != InheritedWidgetStyle.field_cb) {
+          if (Cp1252ExtensionTable.field_a != InheritedWidgetStyle.field_cb) {
             return false;
           }
-          var2_long = km.correctedCurrentTimeMillis(-1);
+          var2_long = ClientClock.correctedCurrentTimeMillis(-1);
           if (param1 != 21) {
             return false;
           }

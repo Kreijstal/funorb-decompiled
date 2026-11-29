@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class km {
+final class ClientClock {
     static String field_a;
 
     final static void resetAccountFlowState(int param0) {
@@ -20,7 +20,7 @@ final class km {
         RankingRequestQueue.field_a = MonochromeRowCache.field_h;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void resendLevelProgressRequests(byte param0, int param1) {
         int var3 = 0;
         int var4 = 0;
         LevelCompletionUpdate var5 = null;
@@ -31,14 +31,14 @@ final class km {
         try {
           var5 = (LevelCompletionUpdate) (ToneCurveTextureOperation.field_z.beginBackward(0));
           while (var5 != null) {
-            ii.sendLevelCompletionUpdate(32, param1, var5);
+            LongArrayPoolEntry.sendLevelCompletionUpdate(32, param1, var5);
             var5 = (LevelCompletionUpdate) (ToneCurveTextureOperation.field_z.nextBackward(-24059));
           }
           var3 = -31 % ((-90 - param0) / 35);
-          var6 = (IntArrayReadRequest) (to.field_s.beginBackward(0));
+          var6 = (IntArrayReadRequest) (LevelProgressRequestState.field_s.beginBackward(0));
           while (var6 != null) {
-            RadialSelectorWidget.a(var6, (byte) 125, param1);
-            var6 = (IntArrayReadRequest) (to.field_s.nextBackward(-24059));
+            RadialSelectorWidget.sendLevelProgressQuery(var6, (byte) 125, param1);
+            var6 = (IntArrayReadRequest) (LevelProgressRequestState.field_s.nextBackward(-24059));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

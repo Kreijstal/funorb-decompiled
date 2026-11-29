@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class qf {
+class GameServiceRequestQueue {
     static IntrusiveDeque field_a;
     private static String field_z;
 
     public static void clearStaticReferences(boolean param0) {
         if (!param0) {
-          qf.clearStaticReferences(false);
+          GameServiceRequestQueue.clearStaticReferences(false);
           field_a = null;
           return;
         }

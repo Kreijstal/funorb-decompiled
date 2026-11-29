@@ -4,7 +4,7 @@
 final class ShapeRasterState {
     static int field_g;
     static int field_d;
-    static k field_f;
+    static QuickChatParameterKind field_f;
     static IndexedSprite[] field_c;
     static double[] field_h;
     static int[][] field_a;
@@ -27,10 +27,10 @@ final class ShapeRasterState {
     final static void b(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
-        if (ef.field_b != null) {
-          var1 = ef.field_b;
+        if (Cp1252ExtensionTable.field_b != null) {
+          var1 = Cp1252ExtensionTable.field_b;
           synchronized (var1) {
-            ef.field_b = null;
+            Cp1252ExtensionTable.field_b = null;
           }
         }
         if (param0 != 1) {
@@ -62,7 +62,7 @@ final class ShapeRasterState {
               var6 = MenuScreen.measureMenuText(true, -90, NormalMapTextureOperation.field_z[var3_int]);
               var4 = var4 + WidgetContainer.field_z;
               var7 = -(var6 >> 1) + CrossedWaveMaskTextureOperation.field_A;
-              if (l.containsPointInRectangle((ModalDialogHost.field_D << 1) + TextLineMetrics.field_d, param2, param0 + 6821, param1, (AccountFlowState.field_b << 1) + var6, var7 - AccountFlowState.field_b, var4)) {
+              if (ArchiveContainerSupport.containsPointInRectangle((ModalDialogHost.field_D << 1) + TextLineMetrics.field_d, param2, param0 + 6821, param1, (AccountFlowState.field_b << 1) + var6, var7 - AccountFlowState.field_b, var4)) {
                 stackIn_9_0 = var5;
                 return stackIn_9_0;
               }
@@ -97,6 +97,6 @@ final class ShapeRasterState {
     static {
         field_h = new double[3];
         field_i = "Close";
-        field_f = new k(15, 0, 1, 0);
+        field_f = new QuickChatParameterKind(15, 0, 1, 0);
     }
 }

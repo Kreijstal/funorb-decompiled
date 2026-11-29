@@ -18,16 +18,16 @@ final class LoginRequestBuilder {
         try {
           TextureSampleOperation.field_s[0] = AudioService.field_d.nextInt();
           TextureSampleOperation.field_s[1] = AudioService.field_d.nextInt();
-          jb.field_c.position = 0;
+          ContactImpulseSolver.field_c.position = 0;
           TextureSampleOperation.field_s[2] = (int)(PasswordValidator.field_l >> 32);
           TextureSampleOperation.field_s[3] = (int)PasswordValidator.field_l;
-          jb.field_c.writeInt((byte) 60, TextureSampleOperation.field_s[0]);
-          jb.field_c.writeInt((byte) 60, TextureSampleOperation.field_s[1]);
-          jb.field_c.writeInt((byte) 60, TextureSampleOperation.field_s[2]);
-          jb.field_c.writeInt((byte) 60, TextureSampleOperation.field_s[3]);
-          ClientException.a(jb.field_c, 24);
-          jb.field_c.writeShort(param1, 103);
-          param0.writeToLoginBuffer(jb.field_c, (byte) -71);
+          ContactImpulseSolver.field_c.writeInt((byte) 60, TextureSampleOperation.field_s[0]);
+          ContactImpulseSolver.field_c.writeInt((byte) 60, TextureSampleOperation.field_s[1]);
+          ContactImpulseSolver.field_c.writeInt((byte) 60, TextureSampleOperation.field_s[2]);
+          ContactImpulseSolver.field_c.writeInt((byte) 60, TextureSampleOperation.field_s[3]);
+          ClientException.a(ContactImpulseSolver.field_c, 24);
+          ContactImpulseSolver.field_c.writeShort(param1, 103);
+          param0.writeToLoginBuffer(ContactImpulseSolver.field_c, (byte) -71);
           OutgoingPacketState.field_d.position = 0;
           if (param2) {
             OutgoingPacketState.field_d.writeByte(90, 18);
@@ -55,7 +55,7 @@ final class LoginRequestBuilder {
             var6 = var6 | 16;
           }
           OutgoingPacketState.field_d.writeByte(90, var6);
-          var7 = RichTextWidget.readSavedAppletSettings(-124, ip.getCurrentApplet(9));
+          var7 = RichTextWidget.readSavedAppletSettings(-124, AppletContextSupport.getCurrentApplet(9));
           if (var7 == null) {
             var7 = "";
           }
@@ -63,7 +63,7 @@ final class LoginRequestBuilder {
           if (null != NormalMapTextureOperation.field_u) {
             OutgoingPacketState.field_d.writePrefixedString(NormalMapTextureOperation.field_u, (byte) -72);
           }
-          CheckboxWidget.a(jb.field_c, FullscreenOverlayInput.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
+          CheckboxWidget.a(ContactImpulseSolver.field_c, FullscreenOverlayInput.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
           OutgoingPacketState.field_d.backpatchShortLength(OutgoingPacketState.field_d.position - var5_int, 400369768);
           DropTargetWidgetContainer.flushOutgoingClientPackets((byte) -95, -1);
           return;
@@ -82,7 +82,7 @@ final class LoginRequestBuilder {
     }
 
     final static void a(byte param0) {
-        ContactRosterEntry.setAppletStartupMarker(ip.getCurrentApplet(9), (byte) -50);
+        ContactRosterEntry.setAppletStartupMarker(AppletContextSupport.getCurrentApplet(9), (byte) -50);
         if (param0 != 57) {
           LoginRequestBuilder.a((byte) -1);
         }

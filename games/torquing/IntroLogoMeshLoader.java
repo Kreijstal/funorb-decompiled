@@ -26,7 +26,7 @@ final class IntroLogoMeshLoader {
           var11.beginBitAccess((byte) -100);
           FrameTimer.field_d = LoginPanel.a((byte) -59, var11);
           MenuSelectionInput.field_a = new VertexMesh[var3];
-          eo.field_d = new int[var3][];
+          MembershipTextResources.field_d = new int[var3][];
           for (var4 = 0; var4 < var3; var4++) {
             MenuSelectionInput.field_a[var4] = MenuScreen.decodePackedVertexMesh(255, var9);
           }
@@ -42,7 +42,7 @@ final class IntroLogoMeshLoader {
             var5.a(1, 6, 6, 6, (byte) -123);
             var5.computeBounds(32767);
             var6 = new int[]{var5.field_g + var5.field_A >> 1, var5.field_H + var5.field_x >> 1, var5.field_p + var5.field_e >> 1};
-            eo.field_d[var10] = var6;
+            MembershipTextResources.field_d[var10] = var6;
             var5.translate(-var6[2], (byte) -6, -var6[0], -var6[1]);
             var10++;
           }
@@ -67,7 +67,7 @@ final class IntroLogoMeshLoader {
         }
         try {
           ToneCurveTextureOperation.field_z.addFirst((byte) 54, param2);
-          ii.sendLevelCompletionUpdate(32, param1, param2);
+          LongArrayPoolEntry.sendLevelCompletionUpdate(32, param1, param2);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "le.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

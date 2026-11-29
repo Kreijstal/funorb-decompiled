@@ -364,7 +364,7 @@ class EditableTextField extends InteractiveWidget {
           this.field_I = param2;
           this.setText(true, param0, true);
           this.field_J = true;
-          this.field_H = km.correctedCurrentTimeMillis(-1);
+          this.field_H = ClientClock.correctedCurrentTimeMillis(-1);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "tk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -411,7 +411,7 @@ class EditableTextField extends InteractiveWidget {
           if (this.field_l == 1) {
             if (this.renderer instanceof TextWidgetRenderer) {
               var7 = (TextWidgetRenderer) ((Object) this.renderer);
-              var6 = var7.findTextOffsetAtScreenPosition(k.field_e, -1, (UiWidget) (this), NoisePermutationEntry.field_t, param2, param3);
+              var6 = var7.findTextOffsetAtScreenPosition(QuickChatParameterKind.field_e, -1, (UiWidget) (this), NoisePermutationEntry.field_t, param2, param3);
               if (var6 != -1) {
                 if (this.field_F &&
                   this.field_D > var6 &&
@@ -421,7 +421,7 @@ class EditableTextField extends InteractiveWidget {
                 this.field_G = var6;
               }
             }
-            this.field_H = km.correctedCurrentTimeMillis(-1);
+            this.field_H = ClientClock.correctedCurrentTimeMillis(-1);
           }
           int var5_int = -127 / ((-28 - param0) / 43);
         } catch (RuntimeException runtimeException) {
@@ -442,7 +442,7 @@ class EditableTextField extends InteractiveWidget {
         int var5_int = 0;
         RuntimeException var5 = null;
         try {
-          this.field_H = km.correctedCurrentTimeMillis(-1);
+          this.field_H = ClientClock.correctedCurrentTimeMillis(-1);
           if (param2 == 60) {
             return false;
           }
@@ -599,7 +599,7 @@ class EditableTextField extends InteractiveWidget {
             if (this.field_G != this.field_C) {
               var9.paintSelection(param3, this.field_G, this.field_C, -1419356520, param2, (UiWidget) (this));
             }
-            var6 = km.correctedCurrentTimeMillis(-1);
+            var6 = ClientClock.correctedCurrentTimeMillis(-1);
             if ((-this.field_H + var6) % 1000L < 500L) {
               var9.paintCaret(param3, (UiWidget) (this), this.field_G, false, param2);
             }
@@ -631,7 +631,7 @@ class EditableTextField extends InteractiveWidget {
         try {
           if (super.pointerPressed(param0, param1, param2, param3, param4, param5, (byte) 70) &&
             this.renderer instanceof TextWidgetRenderer) {
-            var8_int = ((TextWidgetRenderer) ((Object) this.renderer)).findTextOffsetAtScreenPosition(k.field_e, -1, (UiWidget) (this), NoisePermutationEntry.field_t, param2, param1);
+            var8_int = ((TextWidgetRenderer) ((Object) this.renderer)).findTextOffsetAtScreenPosition(QuickChatParameterKind.field_e, -1, (UiWidget) (this), NoisePermutationEntry.field_t, param2, param1);
             stackIn_5_1 = -94;
             if (var8_int != -1) {
               stackIn_6_2 = var8_int;
@@ -639,7 +639,7 @@ class EditableTextField extends InteractiveWidget {
               stackIn_6_2 = 0;
             }
             this.moveCaret((byte) stackIn_5_1, stackIn_6_2);
-            var8_long = km.correctedCurrentTimeMillis(-1);
+            var8_long = ClientClock.correctedCurrentTimeMillis(-1);
             stackIn_9_1 = !(-this.field_E + var8_long >= 250L);
             this.field_F = stackIn_9_1;
             if (this.field_F) {

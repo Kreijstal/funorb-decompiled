@@ -19,7 +19,7 @@ abstract class PacketReceiveState {
         if (null == CrossedWaveMaskTextureOperation.field_E) {
           return false;
         }
-        if (ef.field_a != InheritedWidgetStyle.field_cb) {
+        if (Cp1252ExtensionTable.field_a != InheritedWidgetStyle.field_cb) {
           return false;
         }
         return true;

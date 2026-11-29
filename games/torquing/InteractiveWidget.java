@@ -185,11 +185,11 @@ class InteractiveWidget extends UiWidget {
           int var5_int = 5 % ((param0 + 28) / 43);
           if (this.field_l != 0 &&
             this.field_l != MouseInputHandler.field_d) {
-            if (this.containsPointer(k.field_e, NoisePermutationEntry.field_t, param3, param2, 119) &&
+            if (this.containsPointer(QuickChatParameterKind.field_e, NoisePermutationEntry.field_t, param3, param2, 119) &&
               MouseInputHandler.field_d == 0) {
-              this.activateFromInput(this.field_l, -param2 + k.field_e, -1, NoisePermutationEntry.field_t - param3);
+              this.activateFromInput(this.field_l, -param2 + QuickChatParameterKind.field_e, -1, NoisePermutationEntry.field_t - param3);
             }
-            this.pointerReleased(param2, param3, NoisePermutationEntry.field_t, (byte) 120, param1, k.field_e);
+            this.pointerReleased(param2, param3, NoisePermutationEntry.field_t, (byte) 120, param1, QuickChatParameterKind.field_e);
           }
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "lg.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');

@@ -211,7 +211,7 @@ final class BufferedSocket implements Runnable {
     }
 
     final static void c(int param0) {
-        if (hj.field_b) {
+        if (IntroAnimationState.field_b) {
           return;
         }
         AccountNameCharacterRules.field_e = VertexMesh.field_l.field_r;
@@ -236,7 +236,7 @@ final class BufferedSocket implements Runnable {
         ResourceArchive.field_j.field_r = 0;
         ResourceArchive.field_j.field_w = ResourceArchive.field_j.field_s;
         ResourceArchive.field_j.field_u = ResourceArchive.field_j.field_t;
-        ArchiveClientState.field_e = -jb.field_b.field_c + 640;
+        ArchiveClientState.field_e = -ContactImpulseSolver.field_b.field_c + 640;
         var2.field_v = 0;
         FullscreenFocusCanvas.field_a = ArchiveClientState.field_e / 30;
     }
@@ -262,7 +262,7 @@ final class BufferedSocket implements Runnable {
                 var2_int = param0 - ScaledVectorShape.field_d.position;
               }
               CrossedWaveMaskTextureOperation.field_E.readFully(var2_int, ScaledVectorShape.field_d.position, ScaledVectorShape.field_d.payload, (byte) -74);
-              RichTextWidget.field_C = km.correctedCurrentTimeMillis(~param1);
+              RichTextWidget.field_C = ClientClock.correctedCurrentTimeMillis(~param1);
               ScaledVectorShape.field_d.position = ScaledVectorShape.field_d.position + var2_int;
               if (param0 > ScaledVectorShape.field_d.position) {
                 return false;

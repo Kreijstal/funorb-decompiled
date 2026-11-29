@@ -5,7 +5,7 @@ final class AccountIdentifierState {
     static String field_e;
     static ColorCacheRow field_b;
     private boolean field_f;
-    static k field_d;
+    static QuickChatParameterKind field_d;
     private String field_c;
     static int field_g;
     static int field_a;
@@ -99,6 +99,6 @@ final class AccountIdentifierState {
     static {
         field_e = "Fullscreen mode";
         field_b = new ColorCacheRow(0, 0);
-        field_d = new k(10, 2, 2, 0);
+        field_d = new QuickChatParameterKind(10, 2, 2, 0);
     }
 }

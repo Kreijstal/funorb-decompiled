@@ -54,9 +54,9 @@ final class RankingRequest extends IntrusiveNode {
             var4 = var3;
             var4 = var3;
           }
-          if (null != jb.field_e &&
-            !jb.field_e.equals(param1.getParameter("session"))) {
-            var4 = jb.field_e;
+          if (null != ContactImpulseSolver.field_e &&
+            !ContactImpulseSolver.field_e.equals(param1.getParameter("session"))) {
+            var4 = ContactImpulseSolver.field_e;
           }
           stackIn_10_0 = ArchiveConnectionSupport.rewriteAppletUrlContext(-1, (String) (var4), param0, 47, (String) (var3));
           return stackIn_10_0;

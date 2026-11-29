@@ -95,11 +95,11 @@ final class HslAdjustTextureOperation extends TextureOperation {
           if (param0 != 269) {
             HslAdjustTextureOperation.pollLobbySocketConnection(-117, true);
           }
-          long dupTemp$0 = km.correctedCurrentTimeMillis(-1);
+          long dupTemp$0 = ClientClock.correctedCurrentTimeMillis(-1);
           ScaledLine.field_k = dupTemp$0;
           RichTextWidget.field_C = dupTemp$0;
           if (1 != NineSliceSpriteSupport.field_b.status) {
-            ef.field_a = AlternateUsernameLoginCredentials.field_i;
+            Cp1252ExtensionTable.field_a = AlternateUsernameLoginCredentials.field_i;
           } else {
             try {
               CrossedWaveMaskTextureOperation.field_E = new BufferedSocket((java.net.Socket) (NineSliceSpriteSupport.field_b.result), ConstantMonochromeTextureOperation.field_t);
@@ -107,14 +107,14 @@ final class HslAdjustTextureOperation extends TextureOperation {
               var4 = ScaledVectorShape.field_d;
               var5 = var4;
               var5.position = 0;
-              ef.field_a = TextHotspotBounds.field_o;
+              Cp1252ExtensionTable.field_a = TextHotspotBounds.field_o;
               UrlRequest.field_d = !param1 ? -1 : -2;
               IntrusiveNodeHashTable.field_f = !param1 ? -1 : -2;
               ProceduralTextureArchive.field_h = !param1 ? -1 : -2;
               IntrusiveNode.writeUpdateHandshakeHeader(PlayerBall.field_j, 107, MonochromeRowCache.field_i, OutgoingPacketState.field_d, SocketConnector.field_d);
               DropTargetWidgetContainer.flushOutgoingClientPackets((byte) -95, -1);
             } catch (IOException iOException) {
-              ef.field_a = AlternateUsernameLoginCredentials.field_i;
+              Cp1252ExtensionTable.field_a = AlternateUsernameLoginCredentials.field_i;
             }
           }
           NineSliceSpriteSupport.field_b = null;
@@ -151,7 +151,7 @@ final class HslAdjustTextureOperation extends TextureOperation {
           NameSuggestionsPanel.field_E = NameSuggestionsPanel.field_E + 65536;
           while (65536 <= SliderScaleRenderer.multiplyFixed16(NameSuggestionsPanel.field_E, (byte) -18, CachedTextureProvider.field_k)) {
             NameSuggestionsPanel.field_E = NameSuggestionsPanel.field_E - CachedTextureProvider.field_k;
-            ke.field_c = ke.field_c + 1;
+            RankingMetricSupport.field_c = RankingMetricSupport.field_c + 1;
           }
           var2_int = -1;
           if (ScrollingCircleRenderer.field_d != null) {
@@ -220,8 +220,8 @@ final class HslAdjustTextureOperation extends TextureOperation {
             }
             if (var4 == 0 &&
               CachedTextureProvider.field_j < RangeRemapTextureOperation.field_t &&
-              k.field_e > var3 &&
-              var3 + StandardContentDialog.field_db.field_t > k.field_e) {
+              QuickChatParameterKind.field_e > var3 &&
+              var3 + StandardContentDialog.field_db.field_t > QuickChatParameterKind.field_e) {
               if (269 - StandardContentDialog.field_db.field_s < NoisePermutationEntry.field_t &&
                 NoisePermutationEntry.field_t < 269) {
                 RangeRemapTextureOperation.field_t = CachedTextureProvider.field_j;
@@ -235,7 +235,7 @@ final class HslAdjustTextureOperation extends TextureOperation {
           if (!param1) {
             return 0;
           }
-          WavePatternTextureOperation.field_s.updatePointerSelection(true, NoisePermutationEntry.findMembershipButtonAtPoint(NoisePermutationEntry.field_t, false, k.field_e), NoisePermutationEntry.findMembershipButtonAtPoint(NormalMapTextureOperation.field_s, false, IntrusiveDequeCursor.field_c));
+          WavePatternTextureOperation.field_s.updatePointerSelection(true, NoisePermutationEntry.findMembershipButtonAtPoint(NoisePermutationEntry.field_t, false, QuickChatParameterKind.field_e), NoisePermutationEntry.findMembershipButtonAtPoint(NormalMapTextureOperation.field_s, false, IntrusiveDequeCursor.field_c));
           if (WavePatternTextureOperation.field_s.isClickOrConfirmRequested((byte) -60)) {
             if (WavePatternTextureOperation.field_s.field_g == 0) {
               stackIn_63_0 = 3;

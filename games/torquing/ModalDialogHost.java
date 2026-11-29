@@ -136,7 +136,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final static void a(byte param0, int param1) {
         int var2 = -73 % ((33 - param0) / 38);
-        oe.addScrollingCircleCluster(true, param1, false);
+        FrameTimingSupport.addScrollingCircleCluster(true, param1, false);
     }
 
     final UiWidget getFocusedChild(boolean param0) {

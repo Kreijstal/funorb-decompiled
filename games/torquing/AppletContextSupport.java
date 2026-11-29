@@ -1,9 +1,9 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ip {
+final class AppletContextSupport {
     static FullscreenNoticeType field_b;
-    static k field_a;
+    static QuickChatParameterKind field_a;
     static String field_c;
     static String field_d;
 
@@ -18,7 +18,7 @@ final class ip {
         try {
           if (param0 >= -28) {
             var3 = (PcmSampleStream) null;
-            ip.addSampleStreamIfDistinct(false, (PcmSampleStream) null);
+            AppletContextSupport.addSampleStreamIfDistinct(false, (PcmSampleStream) null);
           }
           stackIn_3_0 = PasswordValidator.canParseIntInRadix(true, 10, param1, -98);
           return stackIn_3_0;
@@ -39,8 +39,8 @@ final class ip {
     final static AchievementStateRequest queueAchievementStateRequest(int param0, int param1) {
         int var2 = -59 / ((-69 - param1) / 43);
         AchievementStateRequest var3 = new AchievementStateRequest();
-        to.field_q.addFirst((byte) 54, var3);
-        hj.a(false, param0);
+        LevelProgressRequestState.field_q.addFirst((byte) 54, var3);
+        IntroAnimationState.sendAchievementStateRequest(false, param0);
         return var3;
     }
 
@@ -57,7 +57,7 @@ final class ip {
           return AlternateUsernameLoginCredentials.field_g;
         }
         if (param0 != 9) {
-          field_a = (k) null;
+          field_a = (QuickChatParameterKind) null;
           return (java.applet.Applet) ((Object) CrossedWaveMaskTextureOperation.field_B);
         }
         return (java.applet.Applet) ((Object) CrossedWaveMaskTextureOperation.field_B);
@@ -123,7 +123,7 @@ final class ip {
           var4_int = param0.getGroupIdByName(-1, param2);
           var5 = param0.getFileIdByName(param3, -101, var4_int);
           if (param1 >= -105) {
-            field_a = (k) null;
+            field_a = (QuickChatParameterKind) null;
           }
           stackIn_3_0 = AlphaWidgetContainer.loadIndexedSpriteFramesById(param0, -25960, var5, var4_int);
           return stackIn_3_0;
@@ -155,7 +155,7 @@ final class ip {
 
     static {
         field_b = new FullscreenNoticeType();
-        field_a = new k(14, 0, 4, 1);
+        field_a = new QuickChatParameterKind(14, 0, 4, 1);
         field_d = "Retry";
     }
 }

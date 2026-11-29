@@ -38,7 +38,7 @@ final class ClampTextureOperation extends TextureOperation {
     final static void g(byte param0) {
         FullscreenStatusDialog.field_R = false;
         ArchiveSource.field_a = null;
-        ib.field_c = null;
+        AccountDialogResources.field_c = null;
         CubicCurveRasterizer.field_b = null;
         if (param0 != -68) {
           ResourceArchive var2 = (ResourceArchive) null;

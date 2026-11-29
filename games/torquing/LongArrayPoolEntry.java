@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class ii extends IntrusiveNode {
+final class LongArrayPoolEntry extends IntrusiveNode {
     static String[] field_j;
     static boolean field_n;
     static String field_m;
@@ -46,7 +46,7 @@ final class ii extends IntrusiveNode {
         var4 = Torquing.field_u;
         try {
           if (param2 != -19) {
-            ii.clearStaticReferences(125);
+            LongArrayPoolEntry.clearStaticReferences(125);
           }
           if (10 > HashNoiseTextureOperation.field_x) {
             var3_int = 0;
@@ -64,7 +64,7 @@ final class ii extends IntrusiveNode {
             return;
           }
           if (CachedTextureProvider.field_i != 0) {
-            ji.drawStartupProgressFrame((byte) -99, param0);
+            ClientPresentationSupport.drawStartupProgressFrame((byte) -99, param0);
             return;
           }
           IntrusiveDequeCursor.a(true, false, param1);
@@ -90,7 +90,7 @@ final class ii extends IntrusiveNode {
         field_j = null;
         if (param0 != -28455) {
           LevelCompletionUpdate var2 = (LevelCompletionUpdate) null;
-          ii.sendLevelCompletionUpdate(-84, 11, (LevelCompletionUpdate) null);
+          LongArrayPoolEntry.sendLevelCompletionUpdate(-84, 11, (LevelCompletionUpdate) null);
         }
     }
 
@@ -203,44 +203,44 @@ final class ii extends IntrusiveNode {
         if (param5 != 2124) {
           field_k = -109;
           if (param4 < RasterBuffer.field_e) {
-            ji.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
+            ClientPresentationSupport.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
             return;
           }
           if (param1 > VoronoiTextureOperation.field_z) {
-            ji.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
+            ClientPresentationSupport.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
             return;
           }
           if (Bzip2State.field_q > param0) {
-            ji.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
+            ClientPresentationSupport.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
             return;
           }
           if (param2 <= LevelCompletionUpdate.field_p) {
             ContactLookupSupport.fillUnclippedBorderedRectangle(param2, (byte) 54, param0, param7, param1, param3, param4, param6);
             return;
           }
-          ji.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
+          ClientPresentationSupport.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
           return;
         }
         if (param4 < RasterBuffer.field_e) {
-          ji.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
+          ClientPresentationSupport.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
           return;
         }
         if (param1 > VoronoiTextureOperation.field_z) {
-          ji.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
+          ClientPresentationSupport.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
           return;
         }
         if (Bzip2State.field_q > param0) {
-          ji.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
+          ClientPresentationSupport.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
           return;
         }
         if (param2 <= LevelCompletionUpdate.field_p) {
           ContactLookupSupport.fillUnclippedBorderedRectangle(param2, (byte) 54, param0, param7, param1, param3, param4, param6);
           return;
         }
-        ji.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
+        ClientPresentationSupport.fillClippedBorderedRectangle(param4, param6, param1, param2, param7, 105, param0, param3);
     }
 
-    ii() {
+    LongArrayPoolEntry() {
     }
 
     static {

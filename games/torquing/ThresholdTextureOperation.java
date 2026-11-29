@@ -192,7 +192,7 @@ final class ThresholdTextureOperation extends TextureOperation {
               if (param2) {
                 stackIn_26_0 = AccountNameAvailabilityValidator.field_o[var12];
               } else {
-                stackIn_26_0 = ji.field_a[var12];
+                stackIn_26_0 = ClientPresentationSupport.field_a[var12];
               }
               var13 = stackIn_26_0;
               if (var13 <= var7_int) {

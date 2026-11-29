@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class to extends DualLinkNode {
+class LevelProgressRequestState extends DualLinkNode {
     static IntrusiveDeque field_s;
     static String field_r;
     static IntrusiveDeque field_q;
@@ -18,7 +18,7 @@ class to extends DualLinkNode {
           try {
             try {
               if (param1 > -17) {
-                to.a(82);
+                LevelProgressRequestState.clearLevelProgressReferences(82);
               }
               var2 = new java.net.URL(param0.getCodeBase(), "quit.ws");
               param0.getAppletContext().showDocument(RankingRequest.applyAppletSessionSettingsToUrl(var2, param0, (byte) -95), "_top");
@@ -48,17 +48,17 @@ class to extends DualLinkNode {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearLevelProgressReferences(int param0) {
         field_r = null;
         field_q = null;
         field_s = null;
         if (param0 != 29830) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          to.openQuitPage((java.applet.Applet) null, -15);
+          LevelProgressRequestState.openQuitPage((java.applet.Applet) null, -15);
         }
     }
 
-    to() {
+    LevelProgressRequestState() {
     }
 
     static {

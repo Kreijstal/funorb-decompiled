@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ji {
+final class ClientPresentationSupport {
     static int[] field_a;
 
     final static void drawWrappedPointerTooltip(boolean param0, BitmapFont param1, int param2, String param3, int param4, int param5) {
@@ -29,7 +29,7 @@ final class ji {
           var7 = param1.field_t + param1.field_x;
           if (param0) {
             var14 = (MeshGeometry) null;
-            ji.a((MeshGeometry) null, 115);
+            ClientPresentationSupport.appendHiddenMeshFace((MeshGeometry) null, 115);
           }
           var8 = 1;
           if (param4 < var6_int) {
@@ -80,14 +80,14 @@ final class ji {
         }
     }
 
-    final static LoginMethod[] b(int param0) {
+    final static LoginMethod[] getLoginFormOptions(int param0) {
         if (param0 != 21169) {
-          ji.fillClippedBorderedRectangle(62, 89, 53, 27, -116, 49, 64, -111);
+          ClientPresentationSupport.fillClippedBorderedRectangle(62, 89, 53, 27, -116, 49, 64, -111);
         }
         return new LoginMethod[]{RangeRemapTextureOperation.field_u, IntArrayReadRequest.field_l, StartupLogoRenderer.field_c};
     }
 
-    final static void a(MeshGeometry param0, int param1) {
+    final static void appendHiddenMeshFace(MeshGeometry param0, int param1) {
         int var2_int = 0;
         int[] var28 = null;
         int[] var18 = null;
@@ -226,7 +226,7 @@ final class ji {
         RuntimeException var2 = null;
         try {
           if (11 == CachedTextureProvider.field_i) {
-            oc.a((byte) 105);
+            ChatFilterCounts.a((byte) 105);
           }
           SocketJs5Transport.a(DraggableWidgetContainer.field_E, (byte) -98, MenuScreen.field_g, OutlinedBitmapFontFactory.field_b);
           ChecksummedPayloadRequest.drawRasterToCanvas(param1, 0, 0, 122);

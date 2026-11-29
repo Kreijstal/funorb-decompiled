@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class de {
+abstract class IntroAndMenuResources {
     static String field_b;
     static int[] field_c;
     static int[] field_d;

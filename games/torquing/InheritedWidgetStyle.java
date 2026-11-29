@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class InheritedWidgetStyle extends to {
+class InheritedWidgetStyle extends LevelProgressRequestState {
     private int field_u;
     private BitmapFont field_x;
     private boolean field_z;

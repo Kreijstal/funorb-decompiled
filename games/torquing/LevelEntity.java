@@ -62,7 +62,7 @@ abstract class LevelEntity {
           if (!param3) {
             return;
           }
-          var4 = ke.field_c % ThresholdTextureOperation.field_t.field_s * 2;
+          var4 = RankingMetricSupport.field_c % ThresholdTextureOperation.field_t.field_s * 2;
           if (ThresholdTextureOperation.field_t.field_s <= var4) {
             var4 = -var4 + ThresholdTextureOperation.field_t.field_s + ThresholdTextureOperation.field_t.field_s;
           }
@@ -81,7 +81,7 @@ abstract class LevelEntity {
         if (!param3) {
           return;
         }
-        var4Lifetime1 = ke.field_c % ThresholdTextureOperation.field_t.field_s * 2;
+        var4Lifetime1 = RankingMetricSupport.field_c % ThresholdTextureOperation.field_t.field_s * 2;
         if (ThresholdTextureOperation.field_t.field_s <= var4Lifetime1) {
           var4Lifetime1 = -var4Lifetime1 + ThresholdTextureOperation.field_t.field_s + ThresholdTextureOperation.field_t.field_s;
         }

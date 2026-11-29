@@ -221,13 +221,13 @@ final class RandomLineTextureOperation extends TextureOperation {
             if (this.field_B <= 0) {
               stackIn_8_0 = this.field_y;
             } else {
-              stackIn_8_0 = this.field_y - (-RadialSelectorWidget.a(this.field_B, (byte) 121, var6) + var4);
+              stackIn_8_0 = this.field_y - (-RadialSelectorWidget.nextBoundedRandomInt(this.field_B, (byte) 121, var6) + var4);
             }
             var8 = stackIn_8_0;
             var8 = (4087 & var8) >> 4;
-            var9 = RadialSelectorWidget.a(AccountValidationSupport.field_c, (byte) 123, var6);
-            var10 = RadialSelectorWidget.a(MatchingFieldValidator.field_o, (byte) 127, var6);
-            var11 = (this.field_u * de.field_d[var8] >> 12) + var9;
+            var9 = RadialSelectorWidget.nextBoundedRandomInt(AccountValidationSupport.field_c, (byte) 123, var6);
+            var10 = RadialSelectorWidget.nextBoundedRandomInt(MatchingFieldValidator.field_o, (byte) 127, var6);
+            var11 = (this.field_u * IntroAndMenuResources.field_d[var8] >> 12) + var9;
             var12 = var10 + (this.field_u * SingleChildWidgetContainer.field_x[var8] >> 12);
             var13 = var12 - var10;
             var14 = var11 - var9;
@@ -262,7 +262,7 @@ final class RandomLineTextureOperation extends TextureOperation {
               var18 = -var10 + var12;
               var19 = -var17Lifetime2 / 2;
               var20 = 2048 / var17Lifetime2;
-              var21 = 1024 - (RadialSelectorWidget.a(4096, (byte) 124, var6) >> 2);
+              var21 = 1024 - (RadialSelectorWidget.nextBoundedRandomInt(4096, (byte) 124, var6) >> 2);
               if (var18 < 0) {
                 var18 = -var18;
               }

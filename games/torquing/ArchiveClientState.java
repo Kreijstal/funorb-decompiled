@@ -15,7 +15,7 @@ final class ArchiveClientState {
         if (null != NodeHashTableIterator.field_a) {
           return;
         }
-        Js5Transport.field_n = new String[]{CrossedWaveMaskTextureOperation.field_x, to.field_r, PolarDisplacementTextureOperation.field_u, bq.field_b, InheritedWidgetStyle.field_gb, ScrollingCircleRenderer.field_b, TextureMetadata.field_f, MeshFaceNormal.field_e};
+        Js5Transport.field_n = new String[]{CrossedWaveMaskTextureOperation.field_x, LevelProgressRequestState.field_r, PolarDisplacementTextureOperation.field_u, AccountAndAchievementLabels.field_b, InheritedWidgetStyle.field_gb, ScrollingCircleRenderer.field_b, TextureMetadata.field_f, MeshFaceNormal.field_e};
         if (param0 < -21) {
           NodeHashTableIterator.field_a = new String[]{DialWidgetRenderer.field_b, ColorGradientTextureOperation.field_t, AccountIdentifierState.field_e, HighscorePlayerNameEntry.field_a, TriangleContactSupport.field_j};
           GrowableIntArray.field_d[2] = DelayedIncomingPacket.field_m;
@@ -23,7 +23,7 @@ final class ArchiveClientState {
           GrowableIntArray.field_d[1] = DelayedPacketQueue.field_a;
           MandelbrotTextureOperation.field_u[0] = HighscoreTableRequest.field_l.toUpperCase();
           MandelbrotTextureOperation.field_u[4] = RichTextLayout.field_j.toUpperCase();
-          MandelbrotTextureOperation.field_u[10] = l.field_a;
+          MandelbrotTextureOperation.field_u[10] = ArchiveContainerSupport.field_a;
           MandelbrotTextureOperation.field_u[13] = TextureOperation.field_o;
           MandelbrotTextureOperation.field_u[2] = IntHashTable.field_e;
           MandelbrotTextureOperation.field_u[6] = MeshVertexCapacitySupport.field_b.toUpperCase();
@@ -46,7 +46,7 @@ final class ArchiveClientState {
           ConstantColorTextureOperation.field_t[1] = FullscreenNoticeType.field_c;
           ConstantColorTextureOperation.field_t[0] = SpriteSampleTextureOperation.field_t;
           ShapeLineRasterizer.field_a = ShapeLineRasterizer.field_a.toUpperCase();
-          ip.field_d = ip.field_d.toUpperCase();
+          AppletContextSupport.field_d = AppletContextSupport.field_d.toUpperCase();
           MenuAndRankingLayout.field_b = MenuAndRankingLayout.field_b.toUpperCase();
           ValidatedTextField.field_P = ValidatedTextField.field_P.toUpperCase();
           WeightedLruCache.field_c = WeightedLruCache.field_c.toUpperCase();
@@ -55,7 +55,7 @@ final class ArchiveClientState {
           DialogMessagePane.field_E = DialogMessagePane.field_E.toUpperCase();
           ShapeRasterState.field_i = ShapeRasterState.field_i.toUpperCase();
           ShadowMaskContribution.field_l = ShadowMaskContribution.field_l.toUpperCase();
-          ol.field_b = ol.field_b.toUpperCase();
+          ContactCandidateSupport.field_b = ContactCandidateSupport.field_b.toUpperCase();
           return;
         }
         field_c = (Js5Transport) null;
@@ -65,7 +65,7 @@ final class ArchiveClientState {
         GrowableIntArray.field_d[1] = DelayedPacketQueue.field_a;
         MandelbrotTextureOperation.field_u[0] = HighscoreTableRequest.field_l.toUpperCase();
         MandelbrotTextureOperation.field_u[4] = RichTextLayout.field_j.toUpperCase();
-        MandelbrotTextureOperation.field_u[10] = l.field_a;
+        MandelbrotTextureOperation.field_u[10] = ArchiveContainerSupport.field_a;
         MandelbrotTextureOperation.field_u[13] = TextureOperation.field_o;
         MandelbrotTextureOperation.field_u[2] = IntHashTable.field_e;
         MandelbrotTextureOperation.field_u[6] = MeshVertexCapacitySupport.field_b.toUpperCase();
@@ -88,7 +88,7 @@ final class ArchiveClientState {
         ConstantColorTextureOperation.field_t[1] = FullscreenNoticeType.field_c;
         ConstantColorTextureOperation.field_t[0] = SpriteSampleTextureOperation.field_t;
         ShapeLineRasterizer.field_a = ShapeLineRasterizer.field_a.toUpperCase();
-        ip.field_d = ip.field_d.toUpperCase();
+        AppletContextSupport.field_d = AppletContextSupport.field_d.toUpperCase();
         MenuAndRankingLayout.field_b = MenuAndRankingLayout.field_b.toUpperCase();
         ValidatedTextField.field_P = ValidatedTextField.field_P.toUpperCase();
         WeightedLruCache.field_c = WeightedLruCache.field_c.toUpperCase();
@@ -97,7 +97,7 @@ final class ArchiveClientState {
         DialogMessagePane.field_E = DialogMessagePane.field_E.toUpperCase();
         ShapeRasterState.field_i = ShapeRasterState.field_i.toUpperCase();
         ShadowMaskContribution.field_l = ShadowMaskContribution.field_l.toUpperCase();
-        ol.field_b = ol.field_b.toUpperCase();
+        ContactCandidateSupport.field_b = ContactCandidateSupport.field_b.toUpperCase();
     }
 
     final static int computeCrc32(int param0, byte[] param1, int param2, int param3) {
@@ -158,7 +158,7 @@ final class ArchiveClientState {
           try {
             var3 = "";
             if (param1 != null) {
-              var3 = ii.formatCompactExceptionTrace(param1, param2 ^ -9958);
+              var3 = LongArrayPoolEntry.formatCompactExceptionTrace(param1, param2 ^ -9958);
             }
             if (param0 != null) {
               if (param1 != null) {

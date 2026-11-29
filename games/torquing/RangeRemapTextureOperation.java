@@ -145,7 +145,7 @@ final class RangeRemapTextureOperation extends TextureOperation {
         }
         if (var2 >= 128 &&
           var2 < 160) {
-          var3 = ef.field_c[var2 - 128];
+          var3 = Cp1252ExtensionTable.field_c[var2 - 128];
           if (var3 == 0) {
             var3 = 63;
           }

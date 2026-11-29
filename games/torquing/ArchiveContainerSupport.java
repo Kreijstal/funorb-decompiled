@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class l {
+final class ArchiveContainerSupport {
     static String field_b;
     static String field_c;
     static String field_a;
     static byte[][][] field_d;
 
-    final static void a(int param0, AchievementProgressUpdate param1, int param2) {
+    final static void sendAchievementProgressUpdate(int param0, AchievementProgressUpdate param1, int param2) {
         IsaacPacketBuffer var5 = null;
         int var4 = 0;
         try {

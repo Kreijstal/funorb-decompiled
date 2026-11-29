@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eo {
-    static k field_b;
+final class MembershipTextResources {
+    static QuickChatParameterKind field_b;
     static String field_e;
     static String field_a;
     static int[][] field_d;
@@ -18,7 +18,7 @@ final class eo {
           field_a = null;
           return;
         }
-        eo.clearStaticReferences(20);
+        MembershipTextResources.clearStaticReferences(20);
         field_d = (int[][]) null;
         field_e = null;
         field_a = null;
@@ -27,7 +27,7 @@ final class eo {
     static {
         field_z = "eo.A(";
         field_e = "The account name you use to access RuneScape and other Jagex.com games";
-        field_b = new k(6, 0, 4, 2);
+        field_b = new QuickChatParameterKind(6, 0, 4, 2);
         field_c = "FULL ACCESS";
     }
 }

@@ -11,7 +11,7 @@ final class MenuScreenInitializer {
           CheckboxWidget.field_C[6] = 404;
           MenuScreenState.field_f[6] = new MenuScreen(param0, 6);
           ThemedButtonRenderer.field_q[9] = new int[]{18, 19, 17, 12};
-          de.field_c[9] = 40;
+          IntroAndMenuResources.field_c[9] = 40;
           ArchiveClientState.field_a[9][0] = (MenuLayer) ((Object) new FramedPanelLayer(27, 52, 574, 402));
           MenuScreenState.field_f[9] = new MenuScreen(param0, 9);
           ThemedButtonRenderer.field_q[3] = new int[]{8, 9, 20};

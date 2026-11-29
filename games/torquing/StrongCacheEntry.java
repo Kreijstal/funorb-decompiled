@@ -65,7 +65,7 @@ final class StrongCacheEntry extends CacheEntry {
             }
             MenuAndRankingLayout.ensureRankingScratchCapacity(var5, 3328, var4);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
-              ke.readPackedRankingMetrics(225225318, var14);
+              RankingMetricSupport.readPackedRankingMetrics(225225318, var14);
               if (var6_intLifetime1 == 0) {
                 MandelbrotTextureOperation.a(CrossGradientTextureOperation.field_w, StandardContentDialog.field_bb, false, RasterStateStack.field_c, MatchingFieldValidator.field_p, var6_intLifetime1);
               } else {

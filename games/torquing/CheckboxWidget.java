@@ -109,7 +109,7 @@ final class CheckboxWidget extends InteractiveWidget {
           CheckboxWidget.a((PacketBuffer) null, (java.math.BigInteger) null, (PacketBuffer) null, (java.math.BigInteger) null, -34);
         }
         if (ImageProducerRasterBuffer.field_i == 3) {
-          de.field_c[4] = de.field_c[4] - 5;
+          IntroAndMenuResources.field_c[4] = IntroAndMenuResources.field_c[4] - 5;
         }
     }
 

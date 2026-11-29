@@ -10,7 +10,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     static int[] field_p;
     static java.awt.Frame field_q;
 
-    public static void c(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_p = null;
         if (param0 > -111) {
           String var2 = (String) null;
@@ -77,18 +77,18 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     final void invalidateCheckedName(int param0) {
         this.checkedName = null;
         if (param0 >= -38) {
-          AccountNameAvailabilityValidator.a((byte) 36, 103);
+          AccountNameAvailabilityValidator.setStartupLocaleText((byte) 36, 103);
         }
     }
 
-    final static void a(byte param0, int param1) {
-        ip.field_c = Level.field_d[param1];
+    final static void setStartupLocaleText(byte param0, int param1) {
+        AppletContextSupport.field_c = Level.field_d[param1];
         if (param0 != 52) {
           String var3 = (String) null;
           AccountNameAvailabilityValidator.formatArchiveLoadingProgress((String) null, (ResourceArchive) null, (String) null, (byte) -45);
         }
         Torquing.field_w = GameConnectionSetup.field_a[param1];
-        DelegatingCanvas.field_b = oc.field_a[param1];
+        DelegatingCanvas.field_b = ChatFilterCounts.field_a[param1];
     }
 
     AccountNameAvailabilityValidator(EditableTextField param0) {
@@ -143,7 +143,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void f(int param0) {
+    final static void readHighscoreTableResponse(int param0) {
         int var8_int = 0;
         String[][] dupTemp$0 = null;
         long[][] dupTemp$1 = null;

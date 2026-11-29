@@ -136,7 +136,7 @@ final class VoronoiTextureOperation extends TextureOperation {
                 } else {
                   stackIn_17_2 = 26;
                 }
-                ip.addSampleStreamIfDistinct(stackIn_16_0, PcmSampleStream.createForPlaybackRate(stackIn_16_1[stackIn_17_2], var8, var7_int));
+                AppletContextSupport.addSampleStreamIfDistinct(stackIn_16_0, PcmSampleStream.createForPlaybackRate(stackIn_16_1[stackIn_17_2], var8, var7_int));
               }
               if (0.0 == param0 &&
                 var8 > 150) {
@@ -420,7 +420,7 @@ final class VoronoiTextureOperation extends TextureOperation {
         this.field_B = new short[512];
         if (this.field_s > 0) {
           for (var3 = 0; var3 < 512; var3++) {
-            this.field_B[var3] = (short)RadialSelectorWidget.a(this.field_s, (byte) 120, var5);
+            this.field_B[var3] = (short)RadialSelectorWidget.nextBoundedRandomInt(this.field_s, (byte) 120, var5);
           }
         }
     }

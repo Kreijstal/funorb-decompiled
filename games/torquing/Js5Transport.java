@@ -5,7 +5,7 @@ abstract class Js5Transport {
     static String[] field_n;
     DualNodeDeque field_a;
     DualNodeDeque field_h;
-    static k field_p;
+    static QuickChatParameterKind field_p;
     static int field_i;
     static String field_e;
     DualNodeDeque field_m;
@@ -115,6 +115,6 @@ abstract class Js5Transport {
     static {
         field_e = "Open in popup window";
         field_i = 20;
-        field_p = new k(4, 1, 1, 1);
+        field_p = new QuickChatParameterKind(4, 1, 1, 1);
     }
 }

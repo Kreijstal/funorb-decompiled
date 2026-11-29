@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ValidatedTextField extends EditableTextField implements FieldValidatorProvider {
-    static k field_L;
+    static QuickChatParameterKind field_L;
     private FieldValidator field_N;
     static String field_Q;
     static String field_M;
@@ -39,7 +39,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (this.field_n == null) {
           return null;
         }
-        HighscoreTableRequest.setPointerCoordinates(k.field_e, (byte) 113, -this.field_O + (this.width + NoisePermutationEntry.field_t));
+        HighscoreTableRequest.setPointerCoordinates(QuickChatParameterKind.field_e, (byte) 113, -this.field_O + (this.width + NoisePermutationEntry.field_t));
         if (param0 == 0) {
           return this.field_n;
         }
@@ -95,7 +95,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     }
 
     static {
-        field_L = new k(8, 0, 4, 1);
+        field_L = new QuickChatParameterKind(8, 0, 4, 1);
         field_Q = "to return to the normal view.";
         field_M = "Next";
         field_P = "Exit fullscreen mode";

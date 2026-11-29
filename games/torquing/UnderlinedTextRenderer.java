@@ -134,7 +134,7 @@ final class UnderlinedTextRenderer implements WidgetRenderer {
     }
 
     final static void releaseShadowMaskRows(byte param0, long[] param1) {
-        ii var2 = null;
+        LongArrayPoolEntry var2 = null;
         RuntimeException var2_ref = null;
         String var3 = null;
         RuntimeException stackIn_9_0 = null;
@@ -143,9 +143,9 @@ final class UnderlinedTextRenderer implements WidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (TiledSpriteTextureOperation.field_z < 1024) {
-            var2 = (ii) (EmailValidationError.field_a.removeLast((byte) 98));
+            var2 = (LongArrayPoolEntry) (EmailValidationError.field_a.removeLast((byte) 98));
             if (var2 == null) {
-              var2 = new ii();
+              var2 = new LongArrayPoolEntry();
             }
             var2.field_l = param1;
             DiagonalTileMaskTextureOperation.field_s.addFirst((byte) 54, var2);

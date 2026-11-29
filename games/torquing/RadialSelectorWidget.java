@@ -44,7 +44,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         }
     }
 
-    final static void a(IntArrayReadRequest param0, byte param1, int param2) {
+    final static void sendLevelProgressQuery(IntArrayReadRequest param0, byte param1, int param2) {
         IsaacPacketBuffer var3 = null;
         try {
           var3 = OutgoingPacketState.field_d;
@@ -52,7 +52,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           var3.writeByte(90, 2);
           if (param1 <= 117) {
             Random var4 = (Random) null;
-            RadialSelectorWidget.a(82, (byte) 63, (Random) null);
+            RadialSelectorWidget.nextBoundedRandomInt(82, (byte) 63, (Random) null);
           }
           var3.writeByte(90, 0);
           var3.writeByte(90, param0.field_m);
@@ -151,7 +151,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         }
     }
 
-    final static HighscoreSubmission a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, int param8) {
+    final static HighscoreSubmission queueHighscoreSubmission(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, int param8) {
         HighscoreSubmission var9 = null;
         RuntimeException var9_ref = null;
         HighscoreSubmission stackIn_2_0 = null;
@@ -188,7 +188,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         throw new Error();
     }
 
-    final static int a(int param0, byte param1, Random param2) {
+    final static int nextBoundedRandomInt(int param0, byte param1, Random param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -209,7 +209,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           }
           if (param1 < 119) {
             var5 = (IntArrayReadRequest) null;
-            RadialSelectorWidget.a((IntArrayReadRequest) null, (byte) -75, 70);
+            RadialSelectorWidget.sendLevelProgressQuery((IntArrayReadRequest) null, (byte) -75, 70);
           }
           var3_int = -(int)(4294967296L % (long)param0) + -2147483648;
           do {

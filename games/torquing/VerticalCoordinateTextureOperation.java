@@ -97,10 +97,10 @@ final class VerticalCoordinateTextureOperation extends TextureOperation {
           var8Lifetime1 = IncomingPacketSupport.sampleFixedPointSine((byte) 127, var6Lifetime1) >> 8;
           var9Lifetime1 = SocketConnector.sampleFixedPointCosine(2048, var6Lifetime1) >> 8;
           if (NoisePermutationEntry.field_t != -1 &&
-            -1 != k.field_e) {
+            -1 != QuickChatParameterKind.field_e) {
             var9Lifetime1 = -128;
             var7Lifetime1 = -320 + NoisePermutationEntry.field_t;
-            var8Lifetime1 = -k.field_e + 240;
+            var8Lifetime1 = -QuickChatParameterKind.field_e + 240;
           }
           var10 = 256.0 / Math.sqrt((double)(var9Lifetime1 * var9Lifetime1 + (var8Lifetime1 * var8Lifetime1 + var7Lifetime1 * var7Lifetime1)));
           var9Lifetime1 = (int)((double)var9Lifetime1 * var10);
@@ -127,7 +127,7 @@ final class VerticalCoordinateTextureOperation extends TextureOperation {
             var17 = MenuSelectionInput.field_a[var16];
             EmailFormatValidator.a(-127, var16);
             for (var18 = 0; 3 > var18; var18++) {
-              HslAdjustTextureOperation.field_B[var18] = HslAdjustTextureOperation.field_B[var18] + eo.field_d[var15][var18];
+              HslAdjustTextureOperation.field_B[var18] = HslAdjustTextureOperation.field_B[var18] + MembershipTextResources.field_d[var15][var18];
             }
             IntHashTable.projectMeshAndBucketFaces(var17, (byte) -77, false, TextureSampleOperation.field_t, HslAdjustTextureOperation.field_B, true, false);
             RandomBlockTextureOperation.drawLitMeshFaces(var7Lifetime1, var14, var17, var9Lifetime1, (byte) 126, var13Lifetime1, var12Lifetime1, var8Lifetime1);

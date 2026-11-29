@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ef {
+final class Cp1252ExtensionTable {
     static int[] field_d;
     static MouseInputHandler field_b;
     static AccountConnectionPhase field_a;

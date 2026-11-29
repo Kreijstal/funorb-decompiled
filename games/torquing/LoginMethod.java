@@ -249,11 +249,11 @@ final class LoginMethod {
           if (HighscoreRetrySupport.field_c == Model.field_o &&
             param1.equals(MenuBackdropState.field_b)) {
             Model.field_o = MonochromeRowCache.field_h;
-            stackIn_8_0 = qi.field_d;
+            stackIn_8_0 = PointerAndAccountState.field_d;
             return stackIn_8_0;
           }
           Model.field_o = ByteArrayPoolSupport.field_b;
-          qi.field_d = null;
+          PointerAndAccountState.field_d = null;
           MenuBackdropState.field_b = param1;
           stackIn_10_0 = null;
           return (AccountServiceResult) (stackIn_10_0);

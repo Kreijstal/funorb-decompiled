@@ -26,10 +26,10 @@ abstract class MouseWheelInput {
         int var4Lifetime1;
         int var5Lifetime1;
         if (!param0) {
-          if (ji.field_a[param1] > ji.field_a[param3]) {
+          if (ClientPresentationSupport.field_a[param1] > ClientPresentationSupport.field_a[param3]) {
             return true;
           }
-          if (ji.field_a[param1] < ji.field_a[param3]) {
+          if (ClientPresentationSupport.field_a[param1] < ClientPresentationSupport.field_a[param3]) {
             return false;
           }
           if (AccountNameAvailabilityValidator.field_o[param3] < AccountNameAvailabilityValidator.field_o[param1]) {
@@ -58,10 +58,10 @@ abstract class MouseWheelInput {
         if (AccountNameAvailabilityValidator.field_o[param3] > AccountNameAvailabilityValidator.field_o[param1]) {
           return false;
         }
-        if (ji.field_a[param1] > ji.field_a[param3]) {
+        if (ClientPresentationSupport.field_a[param1] > ClientPresentationSupport.field_a[param3]) {
           return true;
         }
-        if (ji.field_a[param1] < ji.field_a[param3]) {
+        if (ClientPresentationSupport.field_a[param1] < ClientPresentationSupport.field_a[param3]) {
           return false;
         }
         var4Lifetime1 = NameSuggestionsPanel.field_F[param3] + MenuScreenState.field_d[param3] + NormalMapTextureOperation.field_y[param3];
@@ -91,12 +91,12 @@ abstract class MouseWheelInput {
         field_c = null;
     }
 
-    final static k[] c(int param0) {
+    final static QuickChatParameterKind[] c(int param0) {
         if (param0 == 0) {
-          return new k[]{SocketJs5Transport.field_t, NanoFrameTimer.field_k, LevelFileLoadState.field_a, Js5Transport.field_p, eo.field_b, ActiveSampleStreamNode.field_k, ValidatedTextField.field_L, DiskArchiveRequest.field_z, AccountIdentifierState.field_d, LevelCompletionUpdate.field_r, HighscoreRetrySupport.field_a, AccountFlowState.field_a, ip.field_a, ShapeRasterState.field_f};
+          return new QuickChatParameterKind[]{SocketJs5Transport.field_t, NanoFrameTimer.field_k, LevelFileLoadState.field_a, Js5Transport.field_p, MembershipTextResources.field_b, ActiveSampleStreamNode.field_k, ValidatedTextField.field_L, DiskArchiveRequest.field_z, AccountIdentifierState.field_d, LevelCompletionUpdate.field_r, HighscoreRetrySupport.field_a, AccountFlowState.field_a, AppletContextSupport.field_a, ShapeRasterState.field_f};
         }
         field_d = -64;
-        return new k[]{SocketJs5Transport.field_t, NanoFrameTimer.field_k, LevelFileLoadState.field_a, Js5Transport.field_p, eo.field_b, ActiveSampleStreamNode.field_k, ValidatedTextField.field_L, DiskArchiveRequest.field_z, AccountIdentifierState.field_d, LevelCompletionUpdate.field_r, HighscoreRetrySupport.field_a, AccountFlowState.field_a, ip.field_a, ShapeRasterState.field_f};
+        return new QuickChatParameterKind[]{SocketJs5Transport.field_t, NanoFrameTimer.field_k, LevelFileLoadState.field_a, Js5Transport.field_p, MembershipTextResources.field_b, ActiveSampleStreamNode.field_k, ValidatedTextField.field_L, DiskArchiveRequest.field_z, AccountIdentifierState.field_d, LevelCompletionUpdate.field_r, HighscoreRetrySupport.field_a, AccountFlowState.field_a, AppletContextSupport.field_a, ShapeRasterState.field_f};
     }
 
     abstract void attach(byte param0, java.awt.Component param1);

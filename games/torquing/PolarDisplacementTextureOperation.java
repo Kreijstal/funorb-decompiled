@@ -60,7 +60,7 @@ final class PolarDisplacementTextureOperation extends TextureOperation {
           for (var6 = 0; var6 < AccountValidationSupport.field_c; var6++) {
             var7 = 255 & var25[var6] >> 4;
             var8 = var26[var6] * this.field_t >> 12;
-            var9 = de.field_d[var7] * var8 >> 12;
+            var9 = IntroAndMenuResources.field_d[var7] * var8 >> 12;
             var10 = var8 * SingleChildWidgetContainer.field_x[var7] >> 12;
             var11 = var6 + (var9 >> 12) & SingleChildWidgetContainer.field_A;
             var12 = NameSuggestionsPanel.field_I & (var10 >> 12) + param1;
@@ -152,7 +152,7 @@ final class PolarDisplacementTextureOperation extends TextureOperation {
           for (var9 = 0; var9 < AccountValidationSupport.field_c; var9++) {
             var10 = (1048214 & var30[var9] * 255) >> 12;
             var11 = var31[var9] * this.field_t >> 12;
-            var12 = de.field_d[var10] * var11 >> 12;
+            var12 = IntroAndMenuResources.field_d[var10] * var11 >> 12;
             var13 = SingleChildWidgetContainer.field_x[var10] * var11 >> 12;
             var14 = SingleChildWidgetContainer.field_A & (var12 >> 12) + var9;
             var15 = NameSuggestionsPanel.field_I & param1 + (var13 >> 12);

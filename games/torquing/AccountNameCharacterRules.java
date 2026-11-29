@@ -53,7 +53,7 @@ final class AccountNameCharacterRules {
             AccountNameCharacterRules.pollLoadingDialogInput((byte) 101);
           }
           if (ResizableModalDialog.l(169)) {
-            InheritedWidgetStyle.field_G.processPointerInput(true, FrameTimer.field_e, oe.field_a, false);
+            InheritedWidgetStyle.field_G.processPointerInput(true, FrameTimer.field_e, FrameTimingSupport.field_a, false);
             InheritedWidgetStyle.field_G.advanceDialogs((byte) -107);
             while (NanoFrameTimer.pollKeyEvent((byte) -13)) {
               InheritedWidgetStyle.field_G.processKeyInput(UsernameLoginCredentials.field_f, 24454, ViewportSizingController.field_t);
@@ -62,7 +62,7 @@ final class AccountNameCharacterRules {
           }
           if (TranslucentSpriteLayer.field_i != null &&
             TranslucentSpriteLayer.field_i.focusLost) {
-            ug.a(-116);
+            FullscreenExitSupport.restoreCanvasAfterFullscreen(-116);
             InheritedWidgetStyle.field_G.showDialog(new FullscreenStatusDialog(InheritedWidgetStyle.field_G, MeshFaceNormal.field_b), (byte) 100);
           }
           return;

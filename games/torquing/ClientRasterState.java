@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mk {
+final class ClientRasterState {
     static Sprite field_a;
     static int[] field_c;
     static RasterBuffer field_b;
 
-    final static boolean a(byte param0) {
+    final static boolean shouldPollDisconnectedDialog(byte param0) {
         if (param0 != 38) {
-          mk.a(true);
+          ClientRasterState.buildDisconnectedGameHelpText(true);
           if (10 > CachedTextureProvider.field_i) {
             return false;
           }
@@ -26,19 +26,19 @@ final class mk {
         return false;
     }
 
-    final static void a(boolean param0) {
+    final static void buildDisconnectedGameHelpText(boolean param0) {
         WidgetVisualStyle.field_j = MeshVertexNormal.field_b + LogoIntroResources.field_b + TriangleShadowMask.field_f + LogoIntroResources.field_b + ByteArrayPoolStorage.field_a;
         if (!param0) {
           field_b = (RasterBuffer) null;
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_c = null;
         field_a = null;
         field_b = null;
         if (param0 < 73) {
-          mk.a((byte) -45);
+          ClientRasterState.shouldPollDisconnectedDialog((byte) -45);
         }
     }
 

@@ -3,7 +3,7 @@
  */
 abstract class FrameTimer {
     static GameKeyHandler field_b;
-    static jb[] field_d;
+    static ContactImpulseSolver[] field_d;
     static String field_c;
     static int field_a;
     static int field_e;

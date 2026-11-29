@@ -13,9 +13,9 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
           if (null != CrossedWaveMaskTextureOperation.field_E && (param1 < 0 ||
-            InheritedWidgetStyle.field_cb == ef.field_a)) {
+            InheritedWidgetStyle.field_cb == Cp1252ExtensionTable.field_a)) {
             if (OutgoingPacketState.field_d.position == 0 &&
-              km.correctedCurrentTimeMillis(-1) > 10000L + ScaledLine.field_k) {
+              ClientClock.correctedCurrentTimeMillis(-1) > 10000L + ScaledLine.field_k) {
               OutgoingPacketState.field_d.writeCipheredOpcode(-44, param1);
             }
             if (param0 > -48) {
@@ -24,7 +24,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             if (OutgoingPacketState.field_d.position > 0) {
               try {
                 CrossedWaveMaskTextureOperation.field_E.enqueueWrite(0, OutgoingPacketState.field_d.payload, (byte) 47, OutgoingPacketState.field_d.position);
-                ScaledLine.field_k = km.correctedCurrentTimeMillis(-1);
+                ScaledLine.field_k = ClientClock.correctedCurrentTimeMillis(-1);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
@@ -113,7 +113,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void resendPendingGameServiceRequests(boolean param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         ChecksummedPayloadRequest var4 = null;
@@ -126,13 +126,13 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             DropTargetWidgetContainer.isReflectionCheckReady((byte) -33);
           }
           while (var4 != null) {
-            l.sendChecksummedPayload(var4, param1, 1);
+            ArchiveContainerSupport.sendChecksummedPayload(var4, param1, 1);
             var4 = (ChecksummedPayloadRequest) (IntHashTable.field_f.nextBackward(-24059));
           }
-          var2 = qf.field_a.beginBackward(0);
+          var2 = GameServiceRequestQueue.field_a.beginBackward(0);
           while (var2 != null) {
             TiledSpriteTextureOperation.b(0, param1);
-            var2 = qf.field_a.nextBackward(-24059);
+            var2 = GameServiceRequestQueue.field_a.nextBackward(-24059);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -4,7 +4,7 @@
 import java.io.*;
 
 final class SocketJs5Transport extends Js5Transport {
-    static k field_t;
+    static QuickChatParameterKind field_t;
     static String field_s;
     static volatile int field_u;
     private BufferedSocket field_q;
@@ -99,7 +99,7 @@ final class SocketJs5Transport extends Js5Transport {
           var16 = Torquing.field_u;
           try {
             if (null != this.field_q) {
-              var2_long = km.correctedCurrentTimeMillis(-1);
+              var2_long = ClientClock.correctedCurrentTimeMillis(-1);
               var4 = (int)(-this.field_o + var2_long);
               if (200 < var4) {
                 var4 = 200;
@@ -491,7 +491,7 @@ final class SocketJs5Transport extends Js5Transport {
               }
             }
             this.field_l = 0;
-            this.field_o = km.correctedCurrentTimeMillis(-1);
+            this.field_o = ClientClock.correctedCurrentTimeMillis(-1);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter3) {
             decompiledCaughtException = decompiledCaughtParameter3;
@@ -561,7 +561,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "error_js5io");
                 if (null != var2) {
-                  ib.field_a = SecondaryNodeDeque.a(var2, false);
+                  AccountDialogResources.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "error_js5connect_full");
                 if (var2 != null) {
@@ -1591,7 +1591,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "logging_in");
                 if (var2 != null) {
-                  ii.field_m = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_m = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect");
                 if (var2 != null) {
@@ -1794,7 +1794,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create");
                 if (var2 != null) {
-                  bq.field_a = SecondaryNodeDeque.a(var2, false);
+                  AccountAndAchievementLabels.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_pleasechooseapassword");
                 if (null != var2) {
@@ -1838,51 +1838,51 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,0");
                 if (var2 != null) {
-                  ii.field_j[0] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[0] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,1");
                 if (var2 != null) {
-                  ii.field_j[1] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[1] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,2");
                 if (null != var2) {
-                  ii.field_j[2] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[2] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,3");
                 if (var2 != null) {
-                  ii.field_j[3] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[3] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,4");
                 if (var2 != null) {
-                  ii.field_j[4] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[4] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,5");
                 if (null != var2) {
-                  ii.field_j[5] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[5] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,6");
                 if (null != var2) {
-                  ii.field_j[6] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[6] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,7");
                 if (null != var2) {
-                  ii.field_j[7] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[7] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,8");
                 if (null != var2) {
-                  ii.field_j[8] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[8] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,9");
                 if (null != var2) {
-                  ii.field_j[9] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[9] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,10");
                 if (null != var2) {
-                  ii.field_j[10] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[10] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "monthnames,11");
                 if (null != var2) {
-                  ii.field_j[11] = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_j[11] = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_welcome");
                 if (var2 != null) {
@@ -1966,7 +1966,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_agreeterms");
                 if (null != var2) {
-                  km.field_a = SecondaryNodeDeque.a(var2, false);
+                  ClientClock.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_u13terms");
                 if (var2 != null) {
@@ -1986,7 +1986,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "login_username_tooltip");
                 if (null != var2) {
-                  eo.field_e = SecondaryNodeDeque.a(var2, false);
+                  MembershipTextResources.field_e = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "login_password_tooltip");
                 if (null != var2) {
@@ -2026,7 +2026,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_displayname_hint");
                 if (var2 != null) {
-                  de.field_b = SecondaryNodeDeque.a(var2, false);
+                  IntroAndMenuResources.field_b = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_password_tooltip");
                 if (var2 != null) {
@@ -2034,7 +2034,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_password_hint");
                 if (null != var2) {
-                  ug.field_a = SecondaryNodeDeque.a(var2, false);
+                  FullscreenExitSupport.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_password_confirm_tooltip");
                 if (var2 != null) {
@@ -2054,7 +2054,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_optin_news_tooltip");
                 if (var2 != null) {
-                  l.field_b = SecondaryNodeDeque.a(var2, false);
+                  ArchiveContainerSupport.field_b = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "create_u13_email_tooltip");
                 if (var2 != null) {
@@ -2270,7 +2270,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_fonts");
                 if (null != var2) {
-                  ol.field_e = SecondaryNodeDeque.a(var2, false);
+                  ContactCandidateSupport.field_e = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "waitingfor_soundeffects");
                 if (var2 != null) {
@@ -2314,7 +2314,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_fonts");
                 if (null != var2) {
-                  l.field_c = SecondaryNodeDeque.a(var2, false);
+                  ArchiveContainerSupport.field_c = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "loading_soundeffects");
                 if (var2 != null) {
@@ -2350,7 +2350,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unpacking_graphics");
                 if (var2 != null) {
-                  k.field_h = SecondaryNodeDeque.a(var2, false);
+                  QuickChatParameterKind.field_h = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unpacking_models");
                 if (var2 != null) {
@@ -2716,7 +2716,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "membersworld_cannotplayreason");
                 if (null != var2) {
-                  ol.field_d = SecondaryNodeDeque.a(var2, false);
+                  ContactCandidateSupport.field_d = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "unreachedlevel_createtip");
                 if (null != var2) {
@@ -3116,7 +3116,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_retry");
                 if (var2 != null) {
-                  ip.field_d = SecondaryNodeDeque.a(var2, false);
+                  AppletContextSupport.field_d = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "reconnect_resume");
                 if (var2 != null) {
@@ -3172,7 +3172,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_accept_countdown_pl");
                 if (var2 != null) {
-                  k.field_f = SecondaryNodeDeque.a(var2, false);
+                  QuickChatParameterKind.field_f = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_nonmember");
                 if (var2 != null) {
@@ -3184,11 +3184,11 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_button_members");
                 if (null != var2) {
-                  ol.field_b = SecondaryNodeDeque.a(var2, false);
+                  ContactCandidateSupport.field_b = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_unavailable");
                 if (null != var2) {
-                  hj.field_a = SecondaryNodeDeque.a(var2, false);
+                  IntroAnimationState.field_a = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "fs_unavailable_try_signed_applet");
                 if (var2 != null) {
@@ -3224,7 +3224,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mb_full_access_1");
                 if (var2 != null) {
-                  eo.field_c = SecondaryNodeDeque.a(var2, false);
+                  MembershipTextResources.field_c = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mb_full_access_2");
                 if (var2 != null) {
@@ -3244,7 +3244,7 @@ final class SocketJs5Transport extends Js5Transport {
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "mb_exclusive_2");
                 if (null != var2) {
-                  ii.field_o = SecondaryNodeDeque.a(var2, false);
+                  LongArrayPoolEntry.field_o = SecondaryNodeDeque.a(var2, false);
                 }
                 var2 = StatefulWidgetRenderer.loadLoginResourceGroupBytes((byte) -33, "me_extra_benefits");
                 if (null != var2) {
@@ -3811,7 +3811,7 @@ final class SocketJs5Transport extends Js5Transport {
         field_u = 0;
         field_s = "TORQUING";
         field_r = 0;
-        field_t = new k(0, 2, 2, 1);
+        field_t = new QuickChatParameterKind(0, 2, 2, 1);
     }
 
     private static int compareLongs(long left, long right) {

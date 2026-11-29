@@ -117,15 +117,15 @@ final class ProxySocketConnector extends SocketConnector {
     final static void c(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
-        var1 = ef.field_b;
+        var1 = Cp1252ExtensionTable.field_b;
         synchronized (var1) {
           if (param0 != 24417) {
             field_i = (int[]) null;
           }
           MouseInputHandler.field_d = SliderScaleRenderer.field_f;
           FootballSkinMesh.field_S = FootballSkinMesh.field_S + 1;
-          NoisePermutationEntry.field_t = qi.field_b;
-          k.field_e = SliderScaleRenderer.field_b;
+          NoisePermutationEntry.field_t = PointerAndAccountState.field_b;
+          QuickChatParameterKind.field_e = SliderScaleRenderer.field_b;
           LoginMethod.field_a = NoisePermutationEntry.field_x;
           NoisePermutationEntry.field_x = false;
           DualLinkNode.field_o = PlayerBall.field_l;
@@ -149,7 +149,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
         Sprite[] var3 = new Sprite[9];
         Sprite[] var2 = var3;
-        var3[4] = hj.createSolidSquareSprite((byte) -89, param1, 64);
+        var3[4] = IntroAnimationState.createSolidSquareSprite((byte) -89, param1, 64);
         return var2;
     }
 

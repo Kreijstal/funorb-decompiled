@@ -9,7 +9,7 @@ final class LoginCredentialKind {
         if (param0 < 106) {
           return;
         }
-        km.resetAccountFlowState(117);
+        ClientClock.resetAccountFlowState(117);
         LocalizedTextFormatter.field_a = true;
         LruNodeCache.field_f = true;
         DialogHostState.field_a.closeAllDialogs(21);

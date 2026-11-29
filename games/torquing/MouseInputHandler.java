@@ -17,7 +17,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != ef.field_b) {
+          if (null != Cp1252ExtensionTable.field_b) {
             FootballSkinMesh.field_S = 0;
             SliderScaleRenderer.field_f = 0;
             NoisePermutationEntry.field_x = true;
@@ -55,11 +55,11 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null == ef.field_b) {
+          if (null == Cp1252ExtensionTable.field_b) {
             return;
           }
           FootballSkinMesh.field_S = 0;
-          qi.field_b = param0.getX();
+          PointerAndAccountState.field_b = param0.getX();
           SliderScaleRenderer.field_b = param0.getY();
           NoisePermutationEntry.field_x = true;
           return;
@@ -109,11 +109,11 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ef.field_b != null) {
+          if (Cp1252ExtensionTable.field_b != null) {
             FootballSkinMesh.field_S = 0;
             SocketJs5Transport.field_u = param0.getX();
             PolygonShadowCaster.field_r = param0.getY();
-            km.correctedCurrentTimeMillis(-1);
+            ClientClock.correctedCurrentTimeMillis(-1);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               PlayerBall.field_l = 1;
               SliderScaleRenderer.field_f = 1;
@@ -212,9 +212,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
-          if (ef.field_b != null) {
+          if (Cp1252ExtensionTable.field_b != null) {
             FootballSkinMesh.field_S = 0;
-            qi.field_b = -1;
+            PointerAndAccountState.field_b = -1;
             SliderScaleRenderer.field_b = -1;
             NoisePermutationEntry.field_x = true;
           }
@@ -225,9 +225,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void mouseDragged(java.awt.event.MouseEvent param0) {
         try {
-          if (ef.field_b != null) {
+          if (Cp1252ExtensionTable.field_b != null) {
             FootballSkinMesh.field_S = 0;
-            qi.field_b = param0.getX();
+            PointerAndAccountState.field_b = param0.getX();
             SliderScaleRenderer.field_b = param0.getY();
             NoisePermutationEntry.field_x = true;
           }
@@ -243,11 +243,11 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ef.field_b == null) {
+          if (Cp1252ExtensionTable.field_b == null) {
             return;
           }
           FootballSkinMesh.field_S = 0;
-          qi.field_b = param0.getX();
+          PointerAndAccountState.field_b = param0.getX();
           SliderScaleRenderer.field_b = param0.getY();
           NoisePermutationEntry.field_x = true;
           return;
@@ -267,7 +267,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
-          if (null != ef.field_b) {
+          if (null != Cp1252ExtensionTable.field_b) {
             SliderScaleRenderer.field_f = 0;
           }
         } catch (RuntimeException runtimeException) {

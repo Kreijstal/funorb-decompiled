@@ -328,7 +328,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         RuntimeException decompiledCaughtException = null;
         try {
           if (!this.field_Y) {
-            MouseInputHandler.a(0, "tochangedisplayname.ws", ip.getCurrentApplet(9));
+            MouseInputHandler.a(0, "tochangedisplayname.ws", AppletContextSupport.getCurrentApplet(9));
           } else {
             TextureSampleOperation.b(128, 3);
             this.closeDialog(true);

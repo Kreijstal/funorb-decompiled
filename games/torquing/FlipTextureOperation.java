@@ -18,7 +18,7 @@ final class FlipTextureOperation extends TextureOperation {
         try {
           TriangleRasterizer.useRasterClip();
           LoginRequestBuilder.field_c = new int[260];
-          oe.field_b = 11;
+          FrameTimingSupport.field_b = 11;
           var2 = 90 % ((param0 + 4) / 60);
           for (var1_int = 0; var1_int < 256; var1_int++) {
             var3 = 15.0;
@@ -152,9 +152,9 @@ final class FlipTextureOperation extends TextureOperation {
         if (param0 != 0) {
           return;
         }
-        ug.a(param0 ^ -105);
-        if (k.field_d != null) {
-          SpriteSheetDecoder.a(-93, k.field_d);
+        FullscreenExitSupport.restoreCanvasAfterFullscreen(param0 ^ -105);
+        if (QuickChatParameterKind.field_d != null) {
+          SpriteSheetDecoder.a(-93, QuickChatParameterKind.field_d);
         }
         CombineTextureOperation.a(true);
         ShapeRasterState.b(param0 ^ 1);

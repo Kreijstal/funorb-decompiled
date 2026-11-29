@@ -124,46 +124,46 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             stackIn_5_0 = -1;
             return stackIn_5_0;
           }
-          if (ef.field_a == TextHotspotBounds.field_o) {
+          if (Cp1252ExtensionTable.field_a == TextHotspotBounds.field_o) {
             FootballSkinMesh.field_T = null;
             OutgoingPacketState.field_d.position = 0;
             if (param1 != null) {
               var9 = 0;
-              jb.field_c.position = 0;
+              ContactImpulseSolver.field_c.position = 0;
               if (param5) {
                 var9 = var9 | 1;
               }
-              jb.field_c.writeInt((byte) 60, AudioService.field_d.nextInt());
-              jb.field_c.writeInt((byte) 60, AudioService.field_d.nextInt());
-              jb.field_c.writePrefixedString(var15, (byte) -72);
-              jb.field_c.writePrefixedString(var8, (byte) -72);
+              ContactImpulseSolver.field_c.writeInt((byte) 60, AudioService.field_d.nextInt());
+              ContactImpulseSolver.field_c.writeInt((byte) 60, AudioService.field_d.nextInt());
+              ContactImpulseSolver.field_c.writePrefixedString(var15, (byte) -72);
+              ContactImpulseSolver.field_c.writePrefixedString(var8, (byte) -72);
               var17 = (CharSequence) ((Object) param1);
-              jb.field_c.writePrefixedString(AppletHostSupport.a(var17, 109), (byte) -72);
-              jb.field_c.writeShort(param6, 109);
-              jb.field_c.writeByte(90, param4);
-              jb.field_c.writeByte(90, var9);
+              ContactImpulseSolver.field_c.writePrefixedString(AppletHostSupport.a(var17, 109), (byte) -72);
+              ContactImpulseSolver.field_c.writeShort(param6, 109);
+              ContactImpulseSolver.field_c.writeByte(90, param4);
+              ContactImpulseSolver.field_c.writeByte(90, var9);
               OutgoingPacketState.field_d.writeByte(90, 18);
               OutgoingPacketState.field_d.position = OutgoingPacketState.field_d.position + 2;
               var10 = OutgoingPacketState.field_d.position;
-              var11_ref_String = RichTextWidget.readSavedAppletSettings(-108, ip.getCurrentApplet(9));
+              var11_ref_String = RichTextWidget.readSavedAppletSettings(-108, AppletContextSupport.getCurrentApplet(9));
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
               OutgoingPacketState.field_d.writeString((byte) 4, var11_ref_String);
-              CheckboxWidget.a(jb.field_c, FullscreenOverlayInput.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
+              CheckboxWidget.a(ContactImpulseSolver.field_c, FullscreenOverlayInput.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
               OutgoingPacketState.field_d.backpatchShortLength(-var10 + OutgoingPacketState.field_d.position, param2 + 400395746);
             } else {
-              jb.field_c.position = 0;
-              jb.field_c.writeInt((byte) 60, AudioService.field_d.nextInt());
-              jb.field_c.writeInt((byte) 60, AudioService.field_d.nextInt());
-              stackIn_11_0 = jb.field_c;
+              ContactImpulseSolver.field_c.position = 0;
+              ContactImpulseSolver.field_c.writeInt((byte) 60, AudioService.field_d.nextInt());
+              ContactImpulseSolver.field_c.writeInt((byte) 60, AudioService.field_d.nextInt());
+              stackIn_11_0 = ContactImpulseSolver.field_c;
               if (!param3.shouldSubmitForValidation((byte) 104)) {
                 stackIn_12_1 = "";
               } else {
                 stackIn_12_1 = var15;
               }
               ((PacketBuffer) (Object) stackIn_11_0).writePrefixedString(stackIn_12_1, (byte) -72);
-              stackIn_14_0 = jb.field_c;
+              stackIn_14_0 = ContactImpulseSolver.field_c;
               if (param0.shouldSubmitForValidation((byte) -113)) {
                 stackIn_15_1 = var8;
               } else {
@@ -173,27 +173,27 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               OutgoingPacketState.field_d.writeByte(90, 16);
               OutgoingPacketState.field_d.position = OutgoingPacketState.field_d.position + 1;
               var9 = OutgoingPacketState.field_d.position;
-              CheckboxWidget.a(jb.field_c, FullscreenOverlayInput.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
+              CheckboxWidget.a(ContactImpulseSolver.field_c, FullscreenOverlayInput.field_a, OutgoingPacketState.field_d, RgbSpriteFrameLoader.field_b, -4);
               OutgoingPacketState.field_d.backpatchByteLength((byte) 48, -var9 + OutgoingPacketState.field_d.position);
             }
             DropTargetWidgetContainer.flushOutgoingClientPackets((byte) -118, -1);
-            ef.field_a = IntrusiveNode.field_c;
+            Cp1252ExtensionTable.field_a = IntrusiveNode.field_c;
           }
           if (param2 != -25978) {
             var14 = (AccountIdentifierState) null;
             LabeledWidgetContainer.pollAccountCreationOrValidation((AccountIdentifierState) null, (String) null, 121, (AccountIdentifierState) null, -99, true, 19);
           }
-          if (IntrusiveNode.field_c == ef.field_a &&
+          if (IntrusiveNode.field_c == Cp1252ExtensionTable.field_a &&
             BufferedSocket.a(1, param2 + 25978)) {
             var9Lifetime1 = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
             ScaledVectorShape.field_d.position = 0;
             if (100 <= var9Lifetime1 &&
               var9Lifetime1 <= 105) {
               Model.field_n = new String[var9Lifetime1 - 100];
-              ef.field_a = ColorToGrayscaleTextureOperation.field_s;
+              Cp1252ExtensionTable.field_a = ColorToGrayscaleTextureOperation.field_s;
             } else {
               if (248 == var9Lifetime1) {
-                ContactRosterEntry.setAppletStartupMarker(ip.getCurrentApplet(9), (byte) 25);
+                ContactRosterEntry.setAppletStartupMarker(AppletContextSupport.getCurrentApplet(9), (byte) 25);
                 ColorToGrayscaleTextureOperation.field_u = TextureSampleOperation.field_u;
                 TrackerModuleArchiveAccess.closeAccountSocket(true);
                 TrackerModule.field_J = false;
@@ -201,17 +201,17 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 return stackIn_36_0;
               }
               if (var9Lifetime1 == 99) {
-                BufferedSocket.a(ol.b(-92), param2 ^ -25978);
-                FootballSkinMesh.field_T = new Boolean(NetworkArchiveRequest.a(ScaledVectorShape.field_d, 28066));
+                BufferedSocket.a(ContactCandidateSupport.b(-92), param2 ^ -25978);
+                FootballSkinMesh.field_T = new Boolean(NetworkArchiveRequest.readBooleanByte(ScaledVectorShape.field_d, 28066));
                 ScaledVectorShape.field_d.position = 0;
               } else {
                 AchievementUnlockState.field_e = var9Lifetime1;
-                ef.field_a = IncomingPacketSupport.field_b;
+                Cp1252ExtensionTable.field_a = IncomingPacketSupport.field_b;
                 PacketReceiveState.field_a = -1;
               }
             }
           }
-          if (ColorToGrayscaleTextureOperation.field_s == ef.field_a) {
+          if (ColorToGrayscaleTextureOperation.field_s == Cp1252ExtensionTable.field_a) {
             var9Lifetime2 = 2;
             if (BufferedSocket.a(var9Lifetime2, 0)) {
               var10Lifetime1 = ScaledVectorShape.field_d.readUnsignedShort(7088);
@@ -228,14 +228,14 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               }
             }
           }
-          if (ef.field_a == IncomingPacketSupport.field_b &&
+          if (Cp1252ExtensionTable.field_a == IncomingPacketSupport.field_b &&
             IncomingPacketSupport.isIncomingPayloadReady(param2 + 25980)) {
             if (AchievementUnlockState.field_e != 255) {
               ColorToGrayscaleTextureOperation.field_u = ScaledVectorShape.field_d.readString((byte) 124);
             } else {
               var9_ref_String = ScaledVectorShape.field_d.readNullableString(19);
               if (var9_ref_String != null) {
-                ColorRowCache.writeAppletSettingsCookie((byte) 73, var9_ref_String, ip.getCurrentApplet(9));
+                ColorRowCache.writeAppletSettingsCookie((byte) 73, var9_ref_String, AppletContextSupport.getCurrentApplet(9));
               }
             }
             TrackerModuleArchiveAccess.closeAccountSocket(true);

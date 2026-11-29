@@ -322,7 +322,7 @@ final class ColorGradientTextureOperation extends TextureOperation {
               var2.writeInt((byte) 60, TextFieldValidator.field_g);
               EmailAvailabilityRequest.field_a.enqueueWrite(0, var2.payload, (byte) 64, 13);
               ArchiveConnectionProgress.field_c = ArchiveConnectionProgress.field_c + 1;
-              SpriteSampleTextureOperation.field_v = 30000L + km.correctedCurrentTimeMillis(-1);
+              SpriteSampleTextureOperation.field_v = 30000L + ClientClock.correctedCurrentTimeMillis(-1);
             }
             if (ArchiveConnectionProgress.field_c == 3) {
               if (0 < EmailAvailabilityRequest.field_a.availableBytes(-126)) {
@@ -333,7 +333,7 @@ final class ColorGradientTextureOperation extends TextureOperation {
                 }
                 ArchiveConnectionProgress.field_c = ArchiveConnectionProgress.field_c + 1;
               } else {
-                if (km.correctedCurrentTimeMillis(-1) > SpriteSampleTextureOperation.field_v) {
+                if (ClientClock.correctedCurrentTimeMillis(-1) > SpriteSampleTextureOperation.field_v) {
                   stackIn_25_0 = ArchiveConnectionSupport.recordArchiveConnectionFailure(-2, (byte) -64);
                   return stackIn_25_0;
                 }

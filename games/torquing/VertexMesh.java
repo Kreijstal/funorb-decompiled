@@ -102,7 +102,7 @@ final class VertexMesh {
 
     final static String d(byte param0) {
         if (RankingRequestQueue.field_a == ByteArrayPoolSupport.field_b) {
-          return ol.field_a;
+          return ContactCandidateSupport.field_a;
         }
         if (!LevelCompletionUpdate.field_q.isComplete(484)) {
           return LevelCompletionUpdate.field_q.getEmailAddress((byte) -96);
@@ -113,7 +113,7 @@ final class VertexMesh {
         if (param0 >= -58) {
           return (String) null;
         }
-        return eo.field_a;
+        return MembershipTextResources.field_a;
     }
 
     final void translate(int dz, byte obfuscationGuard, int dx, int dy) {

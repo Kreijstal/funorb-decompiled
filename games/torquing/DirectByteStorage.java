@@ -35,13 +35,13 @@ final class DirectByteStorage extends ByteStorage {
         try {
           var4 = (AchievementProgressUpdate) (LevelObject.field_p.beginBackward(param1 + 0));
           while (var4 != null) {
-            l.a(param0, var4, param1 + 1);
+            ArchiveContainerSupport.sendAchievementProgressUpdate(param0, var4, param1 + 1);
             var4 = (AchievementProgressUpdate) (LevelObject.field_p.nextBackward(param1 - 24059));
           }
-          var2 = to.field_q.beginBackward(param1);
+          var2 = LevelProgressRequestState.field_q.beginBackward(param1);
           while (var2 != null) {
-            hj.a(false, param0);
-            var2 = to.field_q.nextBackward(-24059);
+            IntroAnimationState.sendAchievementStateRequest(false, param0);
+            var2 = LevelProgressRequestState.field_q.nextBackward(-24059);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

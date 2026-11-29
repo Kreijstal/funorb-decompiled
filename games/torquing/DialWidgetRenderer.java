@@ -78,7 +78,7 @@ final class DialWidgetRenderer implements WidgetRenderer {
         }
     }
 
-    final static void a(byte param0) {
+    final static void readContactRosterUpdate(byte param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int stackIn_14_0 = 0;
@@ -117,14 +117,14 @@ final class DialWidgetRenderer implements WidgetRenderer {
             if (var3_int != 0) {
               var1.readString((byte) 120);
             }
-            var5 = NetworkArchiveRequest.a(var4_ref_String, 0);
+            var5 = NetworkArchiveRequest.findIgnoredContactByName(var4_ref_String, 0);
             var6 = var1.readString((byte) 116);
             var7 = AccountNameNormalizer.normalizeAccountName((CharSequence) ((Object) var4_ref_String), 121);
             if (null == var7) {
               var7 = var4_ref_String;
             }
             if (var5 == null) {
-              var5 = NetworkArchiveRequest.a(var6, 0);
+              var5 = NetworkArchiveRequest.findIgnoredContactByName(var6, 0);
               if (null != var5) {
                 RotationQuaternion.field_c.put(var5, (long)var7.hashCode(), 0);
               }

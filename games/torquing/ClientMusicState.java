@@ -143,7 +143,7 @@ final class ClientMusicState {
             for (var7 = 0; var6 > var7; var7++) {
               var9[var7] = ((PacketBuffer) ((Object) var5)).readInt((byte) -65);
             }
-            var14 = (AchievementStateRequest) (to.field_q.beginBackward(0));
+            var14 = (AchievementStateRequest) (LevelProgressRequestState.field_q.beginBackward(0));
             if (var14 == null) {
               TrackerModuleArchiveAccess.closeAccountSocket(true);
               return;
@@ -159,7 +159,7 @@ final class ClientMusicState {
               ArchiveClientState.reportClientError("A1: " + ArchiveSource.a(-1), (Throwable) null, param0 - 37870);
               TrackerModuleArchiveAccess.closeAccountSocket(true);
             } else {
-              var15 = (AchievementStateRequest) (to.field_q.beginBackward(param0 - 27912));
+              var15 = (AchievementStateRequest) (LevelProgressRequestState.field_q.beginBackward(param0 - 27912));
               if (var15 == null) {
                 TrackerModuleArchiveAccess.closeAccountSocket(true);
                 return;

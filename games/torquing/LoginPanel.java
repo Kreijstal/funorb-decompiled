@@ -132,7 +132,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           if (this.field_D != null) {
             this.field_D.renderer = (WidgetRenderer) ((Object) var6);
           }
-          this.field_C.field_n = eo.field_e;
+          this.field_C.field_n = MembershipTextResources.field_e;
           if (this.field_D != null) {
             this.field_D.field_n = MatchingFieldValidator.field_q;
           }
@@ -152,7 +152,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.y = this.y + (5 + var7.textHeight(this.field_N, this.width - 40, var7.field_x));
           }
           var8 = GrowableIntArray.field_c;
-          var9 = TileTextureOperation.readRememberedLoginMethod(false, ip.getCurrentApplet(9));
+          var9 = TileTextureOperation.readRememberedLoginMethod(false, AppletContextSupport.getCurrentApplet(9));
           if (var9 != RangeRemapTextureOperation.field_u) {
             if (IntArrayReadRequest.field_l == var9) {
               var8 = ProxySocketConnector.field_g;
@@ -375,18 +375,18 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         super.drawWidget(param0, (byte) -98, param2, param3);
     }
 
-    final static jb[] a(byte param0, IsaacPacketBuffer param1) {
+    final static ContactImpulseSolver[] a(byte param0, IsaacPacketBuffer param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
         int var4_int = 0;
-        jb[] var4 = null;
+        ContactImpulseSolver[] var4 = null;
         int var6_int = 0;
-        jb var6 = null;
+        ContactImpulseSolver var6 = null;
         int var7 = 0;
         Object stackIn_3_0 = null;
-        jb[] stackIn_11_0 = null;
+        ContactImpulseSolver[] stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -396,14 +396,14 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           var2_int = param1.readBits(8, -80);
           if (var2_int > 0) {
             stackIn_3_0 = null;
-            return (jb[]) (stackIn_3_0);
+            return (ContactImpulseSolver[]) (stackIn_3_0);
           }
           var4_int = -80 / ((-20 - param0) / 36);
           var3 = param1.readBits(12, -73);
-          var4 = new jb[var3];
+          var4 = new ContactImpulseSolver[var3];
           for (var5 = 0; var5 < var3; var5++) {
             if (IsaacPacketBuffer.readBooleanBit(param1, -103)) {
-              var6 = new jb();
+              var6 = new ContactImpulseSolver();
               param1.readBits(24, -59);
               param1.readBits(24, 55);
               var6.field_a = param1.readBits(24, -85);

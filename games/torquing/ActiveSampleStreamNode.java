@@ -3,7 +3,7 @@
  */
 final class ActiveSampleStreamNode extends IntrusiveNode {
     static int field_l;
-    static k field_k;
+    static QuickChatParameterKind field_k;
     PcmSampleStream field_j;
     static double field_m;
 
@@ -63,10 +63,10 @@ final class ActiveSampleStreamNode extends IntrusiveNode {
 
     final static boolean hasAppletStartupMarker(int param0) {
         if (param0 <= 115) {
-          field_k = (k) null;
-          return ActiveSampleStreamNode.isAppletStartupMarkerSet(2126, ip.getCurrentApplet(9));
+          field_k = (QuickChatParameterKind) null;
+          return ActiveSampleStreamNode.isAppletStartupMarkerSet(2126, AppletContextSupport.getCurrentApplet(9));
         }
-        return ActiveSampleStreamNode.isAppletStartupMarkerSet(2126, ip.getCurrentApplet(9));
+        return ActiveSampleStreamNode.isAppletStartupMarkerSet(2126, AppletContextSupport.getCurrentApplet(9));
     }
 
     private final static boolean isAppletStartupMarkerSet(int param0, java.applet.Applet param1) {
@@ -137,6 +137,6 @@ final class ActiveSampleStreamNode extends IntrusiveNode {
     }
 
     static {
-        field_k = new k(7, 0, 1, 1);
+        field_k = new QuickChatParameterKind(7, 0, 1, 1);
     }
 }

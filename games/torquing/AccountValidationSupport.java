@@ -11,8 +11,8 @@ final class AccountValidationSupport {
 
     final static void updateNameSuggestionPanels(int param0, String[] param1) {
         try {
-          if (ib.field_b != null) {
-            ib.field_b.field_M.setNameSuggestions(param1, -121);
+          if (AccountDialogResources.field_b != null) {
+            AccountDialogResources.field_b.field_M.setNameSuggestions(param1, -121);
           }
           if (UnderlinedTextRenderer.field_g != null) {
             UnderlinedTextRenderer.field_g.field_I.setNameSuggestions(param1, -123);

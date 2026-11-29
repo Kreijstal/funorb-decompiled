@@ -234,7 +234,7 @@ final class ResourceArchive {
             var9 = MonochromeCacheRow.extractBytes(false, this.field_f[param2], (byte) 37);
           }
           try {
-            var36 = l.decompressArchiveContainer(param0 - 2700, var9);
+            var36 = ArchiveContainerSupport.decompressArchiveContainer(param0 - 2700, var9);
             var27 = var36;
             var23 = var27;
             var43 = var23;

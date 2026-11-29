@@ -89,7 +89,7 @@ final class MenuScreen {
         var22 = Torquing.field_u;
         var5 = this.getOptionLeft(param2, 1);
         var6 = var5 + this.getOptionRight((byte) -125, param2) >> 1;
-        var7 = de.field_c[this.field_h];
+        var7 = IntroAndMenuResources.field_c[this.field_h];
         var8 = ThemedButtonRenderer.field_q[this.field_h][param2];
         var23 = MandelbrotTextureOperation.field_u[var8];
         var9 = var23;
@@ -128,11 +128,11 @@ final class MenuScreen {
             }
             var16 = stackIn_60_0;
             var17 = StandardContentDialog.field_ab[var13];
-            var18 = hg.field_d[SliderScaleRenderer.field_j];
+            var18 = TorquingTextResources.field_d[SliderScaleRenderer.field_j];
             if (var16 > var13) {
               stackIn_63_0 = var17;
             } else {
-              stackIn_63_0 = hg.field_d[AchievementStateRequest.field_k];
+              stackIn_63_0 = TorquingTextResources.field_d[AchievementStateRequest.field_k];
             }
             var19 = stackIn_63_0;
             param1 = 157;
@@ -157,9 +157,9 @@ final class MenuScreen {
                   var21 != var18 &&
                   var21 <= var19 &&
                   NoisePermutationEntry.field_t >= -3 + var20 &&
-                  k.field_e >= (-2 + param1) &&
+                  QuickChatParameterKind.field_e >= (-2 + param1) &&
                   NoisePermutationEntry.field_t < (FullscreenStatusDialog.field_N.charWidth((char)(49 + var21)) + (var20 + 3)) &&
-                  k.field_e < (24 + FullscreenStatusDialog.field_N.field_t + (param1 + 6))) {
+                  QuickChatParameterKind.field_e < (24 + FullscreenStatusDialog.field_N.field_t + (param1 + 6))) {
                   this.drawHighlightedRoundedPanel(15000804, -3 + var20, 11184810, 82, 8 + (FullscreenStatusDialog.field_N.field_t + 24), 6 + FullscreenStatusDialog.field_N.charWidth((char)(var21 + 49)), 1052688, param1 - 2);
                 } else if (~var21 != ~var18 &&
                   var21 <= var19) {
@@ -215,8 +215,8 @@ final class MenuScreen {
               if (this.field_a.field_k &&
                 param0 &&
                 NoisePermutationEntry.field_t >= var13 &&
-                param1 <= k.field_e &&
-                k.field_e < (var14 + param1) &&
+                param1 <= QuickChatParameterKind.field_e &&
+                QuickChatParameterKind.field_e < (var14 + param1) &&
                 NoisePermutationEntry.field_t < (MatchingFieldValidator.field_m.stringWidth(GrowableIntArray.field_d[var15]) + var13)) {
                 var16 = 9;
               }
@@ -294,9 +294,9 @@ final class MenuScreen {
               if (!this.field_a.field_k ||
                 var14 < var16 ||
                 !(NoisePermutationEntry.field_t >= (var15 - 3)) ||
-                !((-3 + param1) <= k.field_e) ||
+                !((-3 + param1) <= QuickChatParameterKind.field_e) ||
                 !(NoisePermutationEntry.field_t < (var15 + var17_ref_t.field_s + 3)) ||
-                !(3 + (var17_ref_t.field_u + param1) > k.field_e)) {
+                !(3 + (var17_ref_t.field_u + param1) > QuickChatParameterKind.field_e)) {
                 if (var14 >= var16) {
                   this.drawHighlightedRoundedPanel(14211288, var15 - 3, 8947848, 111, var17_ref_t.field_u + 6, 6 + var17_ref_t.field_s, 8947848, -3 + param1);
                   ArchiveLoadStage.field_b[var16 + 8].draw(var15, param1);
@@ -360,7 +360,7 @@ final class MenuScreen {
         if (ThemedButtonRenderer.field_x[this.field_h]) {
           return EmailValidationError.field_b[this.field_h];
         }
-        return CheckboxWidget.field_C[this.field_h] + de.field_c[this.field_h] * param1;
+        return CheckboxWidget.field_C[this.field_h] + IntroAndMenuResources.field_c[this.field_h] * param1;
     }
 
     private final int findOptionAt(int param0, int param1, int param2) {
@@ -406,7 +406,7 @@ final class MenuScreen {
         var4 = EmailValidationError.field_b[this.field_h];
         var5 = EmailAvailabilityRequest.field_e[this.field_h];
         var6 = CheckboxWidget.field_C[this.field_h];
-        var7 = de.field_c[this.field_h];
+        var7 = IntroAndMenuResources.field_c[this.field_h];
         if (this.field_h != 2) {
           if (this.field_h == 3 &&
             116 <= param0 &&
@@ -691,7 +691,7 @@ final class MenuScreen {
           discarded$0 = this.getOptionRight((byte) -37, -11);
         }
         if (ThemedButtonRenderer.field_x[this.field_h]) {
-          return CheckboxWidget.field_C[this.field_h] + de.field_c[this.field_h] * param0;
+          return CheckboxWidget.field_C[this.field_h] + IntroAndMenuResources.field_c[this.field_h] * param0;
         }
         return EmailValidationError.field_b[this.field_h];
     }
@@ -714,7 +714,7 @@ final class MenuScreen {
           var3 = 2;
         }
         if (this.field_h != 11) {
-          this.field_a.initializeSelection(this.findOptionAt(NoisePermutationEntry.field_t, 126, k.field_e), (byte) 83, param1, var3);
+          this.field_a.initializeSelection(this.findOptionAt(NoisePermutationEntry.field_t, 126, QuickChatParameterKind.field_e), (byte) 83, param1, var3);
         }
         this.field_i = 0;
         this.field_e = -1;
@@ -772,7 +772,7 @@ final class MenuScreen {
         var5 = SoftwareRasterizer.field_d;
         var6 = new Sprite(160, 120);
         var6.bindAsRenderTarget();
-        var7 = ol.field_f[param1];
+        var7 = ContactCandidateSupport.field_f[param1];
         var8 = ResizableModalDialog.field_L.initializeLevelScene(-58, var7);
         var9_ref_kh__ = MouseWheelInput.field_c;
         var10 = 0;
@@ -931,7 +931,7 @@ final class MenuScreen {
               if (stackIn_39_0 <= stackIn_39_1 &&
                 NormalMapTextureOperation.field_s < (ArchiveLoadStage.field_b[var5].field_s + var4) &&
                 var5 != LevelWorldIndex.field_a[SliderScaleRenderer.field_j]) {
-                SliderScaleRenderer.field_j = mk.field_c[var5];
+                SliderScaleRenderer.field_j = ClientRasterState.field_c[var5];
                 break;
               }
               var4 = var4 + (ArchiveLoadStage.field_b[var5].field_s + 10);
@@ -946,7 +946,7 @@ final class MenuScreen {
           }
           if (stackIn_39_0 <= stackIn_39_1 &&
             AchievementStateRequest.field_k != LevelWorldIndex.field_a.length) {
-            stackIn_43_0 = hg.field_d[AchievementStateRequest.field_k];
+            stackIn_43_0 = TorquingTextResources.field_d[AchievementStateRequest.field_k];
           } else {
             stackIn_43_0 = var5;
           }
@@ -965,7 +965,7 @@ final class MenuScreen {
               }
               if (stackIn_55_0 >= stackIn_55_1 &&
                 NormalMapTextureOperation.field_s < var7 + FullscreenStatusDialog.field_N.charWidth((char)(var8 + 49)) + 3) {
-                SliderScaleRenderer.field_j = SliderScaleRenderer.field_j + (-hg.field_d[SliderScaleRenderer.field_j] + var8);
+                SliderScaleRenderer.field_j = SliderScaleRenderer.field_j + (-TorquingTextResources.field_d[SliderScaleRenderer.field_j] + var8);
                 break;
               }
               var7 += 40;
@@ -981,7 +981,7 @@ final class MenuScreen {
           this.field_j = NormalMapTextureOperation.field_s;
           this.field_b = IntrusiveDequeCursor.field_c;
         }
-        this.field_a.updatePointerSelection(true, this.findOptionAt(NoisePermutationEntry.field_t, 88, k.field_e), this.findOptionAt(NormalMapTextureOperation.field_s, 126, IntrusiveDequeCursor.field_c));
+        this.field_a.updatePointerSelection(true, this.findOptionAt(NoisePermutationEntry.field_t, 88, QuickChatParameterKind.field_e), this.findOptionAt(NormalMapTextureOperation.field_s, 126, IntrusiveDequeCursor.field_c));
         if (param0 != 60) {
           return;
         }
@@ -1118,8 +1118,8 @@ final class MenuScreen {
               this.field_a.field_k) {
               boolean decompiledFrameCompleted1 = true;
               var3 = -1;
-              if (69 <= k.field_e &&
-                (ArchiveLoadStage.field_b[0].field_u + 75) > k.field_e) {
+              if (69 <= QuickChatParameterKind.field_e &&
+                (ArchiveLoadStage.field_b[0].field_u + 75) > QuickChatParameterKind.field_e) {
                 var4 = 168;
                 var5 = 0;
                 while (var5 < 8) {
@@ -1140,11 +1140,11 @@ final class MenuScreen {
               }
               if (decompiledFrameCompleted1) {
                 stackIn_71_0 = -156;
-                stackIn_71_1 = ~k.field_e;
+                stackIn_71_1 = ~QuickChatParameterKind.field_e;
               }
               boolean decompiledFrameCompleted0 = true;
               if (stackIn_71_0 >= stackIn_71_1 &&
-                6 + (FullscreenStatusDialog.field_N.field_t + 157 + FullscreenStatusDialog.field_N.field_x) > k.field_e) {
+                6 + (FullscreenStatusDialog.field_N.field_t + 157 + FullscreenStatusDialog.field_N.field_x) > QuickChatParameterKind.field_e) {
                 var4 = LevelWorldIndex.field_a[SliderScaleRenderer.field_j];
                 var5 = StandardContentDialog.field_ab[var4];
                 var6 = 168;
@@ -1233,7 +1233,7 @@ final class MenuScreen {
         var5 = stackIn_5_0;
         var6 = 0;
         var7 = -1;
-        var8 = k.field_b.length;
+        var8 = QuickChatParameterKind.field_b.length;
         var9 = 0;
         var10 = 0;
         boolean decompiledNaturalLoopExit1 = false;
@@ -1267,7 +1267,7 @@ final class MenuScreen {
         var3 = 4 + (320 - (40 * var11 >> 1));
         var12 = 0;
         boolean decompiledNaturalLoopExit0 = false;
-        while (!(decompiledNaturalLoopExit0 = (!(var12 < k.field_b.length)))) {
+        while (!(decompiledNaturalLoopExit0 = (!(var12 < QuickChatParameterKind.field_b.length)))) {
           var13 = ViewportSizingController.field_q[var12];
           stackOut_23_0 = HighscoreSubmission.isAchievementUnlocked(false, var13);
           stackIn_56_0 = stackOut_23_0 ? 1 : 0;
@@ -1291,8 +1291,8 @@ final class MenuScreen {
               if (decompiledFrameRemainder0) {
                 if (var3 <= NoisePermutationEntry.field_t &&
                   NoisePermutationEntry.field_t <= (var3 + 32) &&
-                  k.field_e >= var4 &&
-                  k.field_e <= 32 + var4) {
+                  QuickChatParameterKind.field_e >= var4 &&
+                  QuickChatParameterKind.field_e <= 32 + var4) {
                   SoftwareRasterizer.drawRoundedRectangleOutline(-2 + var3, var4 - 2, 36, 36, 6, 8421504);
                   var7 = var13;
                 }
@@ -1346,7 +1346,7 @@ final class MenuScreen {
             return;
           }
         }
-        FullscreenStatusDialog.field_Q.drawCentred(k.field_b[var7], 320, 202, 0, -1);
+        FullscreenStatusDialog.field_Q.drawCentred(QuickChatParameterKind.field_b[var7], 320, 202, 0, -1);
         stackIn_68_0 = ((var5 & 1 << var7) == 0) ? 0 : 1;
         var12Lifetime1 = stackIn_68_0;
         var13Lifetime1 = 3 * MeshVertexNormal.field_c.field_x / 2;
@@ -1393,7 +1393,7 @@ final class MenuScreen {
           var15 = WeightedLruCache.field_f;
         }
         CubicCurveRasterizer.field_c.drawParagraph(var15, 65, var14 - 3, 184, 1000, 0, -1, 0, 0, (3 + MeshVertexNormal.field_c.field_x * 3) / 2);
-        var17 = Integer.toString(100 * ef.field_d[var7]);
+        var17 = Integer.toString(100 * Cp1252ExtensionTable.field_d[var7]);
         if (var16 != 0) {
           var17 = MenuLayer.field_b;
         }
@@ -1410,7 +1410,7 @@ final class MenuScreen {
           }
         }
         var18 = 0;
-        while (!(ef.field_d[var7] <= var18)) {
+        while (!(Cp1252ExtensionTable.field_d[var7] <= var18)) {
           Model.field_r.draw(var3Lifetime1, var14 + 1);
           var3Lifetime1 = var3Lifetime1 + Model.field_r.field_s / 3;
           var18++;
@@ -1462,7 +1462,7 @@ final class MenuScreen {
             return false;
           }
           if (2 == param1) {
-            if (hg.field_b.length - 1 != ClippedEllipseRasterizer.field_e) {
+            if (TorquingTextResources.field_b.length - 1 != ClippedEllipseRasterizer.field_e) {
               return true;
             }
             return false;
@@ -1956,7 +1956,7 @@ final class MenuScreen {
                       }
                       var8 = stackIn_114_0;
                       if (var8 > var7_int) {
-                        SliderScaleRenderer.field_j = mk.field_c[var7_int + 1];
+                        SliderScaleRenderer.field_j = ClientRasterState.field_c[var7_int + 1];
                       }
                     }
                     if (!this.field_a.isLeftPressed((byte) 76)) {
@@ -1964,7 +1964,7 @@ final class MenuScreen {
                     }
                     var7_int = LevelWorldIndex.field_a[SliderScaleRenderer.field_j];
                     if (var7_int > 0) {
-                      SliderScaleRenderer.field_j = mk.field_c[-1 + var7_int];
+                      SliderScaleRenderer.field_j = ClientRasterState.field_c[-1 + var7_int];
                     }
                     if (var11 == 0) {
                       break regionExit2;
@@ -1991,10 +1991,10 @@ final class MenuScreen {
                       stackIn_125_0 = LevelWorldIndex.field_a[AchievementStateRequest.field_k];
                     }
                     var8Lifetime2 = stackIn_125_0;
-                    var9 = hg.field_d[SliderScaleRenderer.field_j];
+                    var9 = TorquingTextResources.field_d[SliderScaleRenderer.field_j];
                     if (var8Lifetime2 <= var7_int &&
                       LevelWorldIndex.field_a.length != AchievementStateRequest.field_k) {
-                      stackIn_129_0 = hg.field_d[AchievementStateRequest.field_k];
+                      stackIn_129_0 = TorquingTextResources.field_d[AchievementStateRequest.field_k];
                     } else {
                       stackIn_129_0 = -1 + StandardContentDialog.field_ab[var7_int];
                     }
@@ -2006,7 +2006,7 @@ final class MenuScreen {
                   if (!this.field_a.isLeftPressed((byte) 68)) {
                     break regionExit1;
                   }
-                  var7_int = hg.field_d[SliderScaleRenderer.field_j];
+                  var7_int = TorquingTextResources.field_d[SliderScaleRenderer.field_j];
                   if (var7_int > 0) {
                     SliderScaleRenderer.field_j = SliderScaleRenderer.field_j - 1;
                   }
@@ -2128,7 +2128,7 @@ final class MenuScreen {
                   }
                 }
                 DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
-                ug.a(-105);
+                FullscreenExitSupport.restoreCanvasAfterFullscreen(-105);
                 if (var11 == 0) {
                   break regionExit2;
                 }
@@ -2166,9 +2166,9 @@ final class MenuScreen {
                 }
                 DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
                 if (TranslucentSpriteLayer.field_i != null) {
-                  ug.a(-124);
+                  FullscreenExitSupport.restoreCanvasAfterFullscreen(-124);
                 }
-                to.openQuitPage(ip.getCurrentApplet(9), -46);
+                LevelProgressRequestState.openQuitPage(AppletContextSupport.getCurrentApplet(9), -46);
                 if (var11 == 0) {
                   break regionExit2;
                 }
@@ -2200,13 +2200,13 @@ final class MenuScreen {
                   !param3) {
                   break regionExit2;
                 }
-                if (hg.field_b.length <= ClippedEllipseRasterizer.field_e + 1) {
+                if (TorquingTextResources.field_b.length <= ClippedEllipseRasterizer.field_e + 1) {
                   break regionExit1;
                 }
                 ClippedEllipseRasterizer.field_e = ClippedEllipseRasterizer.field_e + 1;
                 RichTextLayout.field_m = RichTextLayout.field_m - 298;
                 DisplayNameSelectionPanel.playGameSound(100, DisplayNameSelectionPanel.field_F[23]);
-                if (~(-1 + hg.field_b.length) != ~ClippedEllipseRasterizer.field_e) {
+                if (~(-1 + TorquingTextResources.field_b.length) != ~ClippedEllipseRasterizer.field_e) {
                   break regionExit2;
                 }
                 if (param1) {
@@ -2249,7 +2249,7 @@ final class MenuScreen {
                   !param3) {
                   break regionExit1;
                 }
-                SelectiveColorScaleTextureOperation.openSubscriptionPage(true, ip.getCurrentApplet(9));
+                SelectiveColorScaleTextureOperation.openSubscriptionPage(true, AppletContextSupport.getCurrentApplet(9));
                 if (var11 == 0) {
                   break regionExit2;
                 }
@@ -2410,7 +2410,7 @@ final class MenuScreen {
 
     private final int getOptionRight(byte param0, int param1) {
         if (ThemedButtonRenderer.field_x[this.field_h]) {
-          return CheckboxWidget.field_C[this.field_h] + de.field_c[this.field_h] * (1 + param1);
+          return CheckboxWidget.field_C[this.field_h] + IntroAndMenuResources.field_c[this.field_h] * (1 + param1);
         }
         if (param0 >= -118) {
           this.field_h = -8;
@@ -2491,7 +2491,7 @@ final class MenuScreen {
         if (FramedPanelLayer.a(-22426, 0)) {
           StripedProgressWidget.field_F = 6;
         }
-        k.a(StripedProgressWidget.field_F, 1);
+        QuickChatParameterKind.drawMenuGradientBackground(StripedProgressWidget.field_F, 1);
         ScrollingCircleRenderer.drawScrollingCircleClusters(StripedProgressWidget.field_F, true);
         var9 = ArchiveClientState.field_a[this.field_h];
         var2_ref_af__ = var9;
@@ -2537,7 +2537,7 @@ final class MenuScreen {
             var6_int = stackIn_26_0;
             var7 = 0;
             while (true) {
-              if (!(var7 < k.field_b.length)) {
+              if (!(var7 < QuickChatParameterKind.field_b.length)) {
                 stackIn_35_0 = CubicCurveRasterizer.field_c;
                 stackIn_36_1 = (0 != FixedPointTrigSupport.field_b.field_s);
                 stackIn_38_2 = 100;
@@ -2564,10 +2564,10 @@ final class MenuScreen {
             SoftwareRasterizer.setClip(47, 120, 583, 418);
             var3 = 120 - var2;
             var4Lifetime2 = 0;
-            while (var4Lifetime2 < hg.field_b.length) {
-              var5_ref_uf = hg.field_b[var4Lifetime2];
+            while (var4Lifetime2 < TorquingTextResources.field_b.length) {
+              var5_ref_uf = TorquingTextResources.field_b[var4Lifetime2];
               var5_ref_uf.drawPanel(47, -116, var3);
-              MeshVertexNormal.field_c.drawRightAligned(var4Lifetime2 + 1 + "/" + hg.field_b.length, 573, var3 + (var5_ref_uf.field_k - 3), 8421504, -1);
+              MeshVertexNormal.field_c.drawRightAligned(var4Lifetime2 + 1 + "/" + TorquingTextResources.field_b.length, 573, var3 + (var5_ref_uf.field_k - 3), 8421504, -1);
               var3 = var3 + var5_ref_uf.field_k;
               var4Lifetime2++;
               if (var8 != 0) {
@@ -2588,9 +2588,9 @@ final class MenuScreen {
               SoftwareRasterizer.resetClip();
             } else {
               if (this.field_h == 9) {
-                var14 = ol.field_f[SliderScaleRenderer.field_j];
+                var14 = ContactCandidateSupport.field_f[SliderScaleRenderer.field_j];
                 if (TriangleShadowMask.field_l == null) {
-                  TriangleShadowMask.field_l = new TooltipPanel[hg.field_d.length];
+                  TriangleShadowMask.field_l = new TooltipPanel[TorquingTextResources.field_d.length];
                 }
                 dupTemp$0 = new TooltipPanel(CubicCurveRasterizer.field_c, 0, 359, 166, (IndexedSprite) null, 0, 0);
                 TriangleShadowMask.field_l[SliderScaleRenderer.field_j] = dupTemp$0;
@@ -2702,13 +2702,13 @@ final class MenuScreen {
           if (var4Lifetime1 < var3) {
             stackIn_118_0 = StandardContentDialog.field_ab[var4Lifetime1];
           } else {
-            stackIn_118_0 = hg.field_d[AchievementStateRequest.field_k];
+            stackIn_118_0 = TorquingTextResources.field_d[AchievementStateRequest.field_k];
           }
           var5Lifetime1 = stackIn_118_0;
           var6 = null;
           if (10 > var2Lifetime2 &&
             var3 < var2Lifetime2) {
-            var15 = ol.field_d;
+            var15 = ContactCandidateSupport.field_d;
             var6 = var15;
             if (UnderlinedTextRenderer.isGuestSession((byte) 46)) {
               var6 = var15 + " " + IsaacCipher.field_i;
@@ -2729,7 +2729,7 @@ final class MenuScreen {
             }
           }
           if (var6 != null) {
-            ji.drawWrappedPointerTooltip(false, DirectionalLightingTextureOperation.field_s, 0, (String) (var6), 250, 16777120);
+            ClientPresentationSupport.drawWrappedPointerTooltip(false, DirectionalLightingTextureOperation.field_s, 0, (String) (var6), 250, 16777120);
           }
         }
         return;
@@ -2778,10 +2778,10 @@ final class MenuScreen {
               }
               if (decompiledFrameRemainder1) {
                 if ((UsernameLoginCredentials.field_f == 105) &&
-                  (decompiledFrameRemainder1 = !(hg.field_b.length <= (ClippedEllipseRasterizer.field_e + 1)))) {
+                  (decompiledFrameRemainder1 = !(TorquingTextResources.field_b.length <= (ClippedEllipseRasterizer.field_e + 1)))) {
                   RichTextLayout.field_m = RichTextLayout.field_m - 298;
                   ClippedEllipseRasterizer.field_e = ClippedEllipseRasterizer.field_e + 1;
-                  decompiledFrameRemainder1 = (hg.field_b.length - 1 == ClippedEllipseRasterizer.field_e);
+                  decompiledFrameRemainder1 = (TorquingTextResources.field_b.length - 1 == ClippedEllipseRasterizer.field_e);
                   if ((decompiledFrameRemainder1) &&
                     (decompiledFrameRemainder1 = (this.field_a.field_g == 2))) {
                     this.field_a.field_g = 1;
@@ -2791,7 +2791,7 @@ final class MenuScreen {
                 if (decompiledFrameRemainder1) {
                   if ((102 != UsernameLoginCredentials.field_f) &&
                     (decompiledFrameRemainder1 = (103 == UsernameLoginCredentials.field_f))) {
-                    var2 = -ClippedEllipseRasterizer.field_e + (-1 + hg.field_b.length);
+                    var2 = -ClippedEllipseRasterizer.field_e + (-1 + TorquingTextResources.field_b.length);
                     ClippedEllipseRasterizer.field_e = ClippedEllipseRasterizer.field_e + var2;
                     RichTextLayout.field_m = RichTextLayout.field_m - var2 * 298;
                     if (this.field_a.field_g == 2) {

@@ -189,7 +189,7 @@ final class CombineTextureOperation extends TextureOperation {
     }
 
     final static long[] acquireShadowMaskRows(int param0) {
-        ii var2 = null;
+        LongArrayPoolEntry var2 = null;
         long[] var3 = null;
         int var4 = 0;
         int incrementValue$0 = 0;
@@ -204,7 +204,7 @@ final class CombineTextureOperation extends TextureOperation {
         int var1 = 108 % ((-51 - param0) / 63);
         if (TiledSpriteTextureOperation.field_z > 0) {
           TiledSpriteTextureOperation.field_z = TiledSpriteTextureOperation.field_z - 1;
-          var2 = (ii) (DiagonalTileMaskTextureOperation.field_s.removeLast((byte) 106));
+          var2 = (LongArrayPoolEntry) (DiagonalTileMaskTextureOperation.field_s.removeLast((byte) 106));
           EmailValidationError.field_a.addFirst((byte) 54, var2);
           var3 = var2.field_l;
           var2.field_l = null;
@@ -879,7 +879,7 @@ final class CombineTextureOperation extends TextureOperation {
         try {
           for (var8_int = 0; var8_int < FramedPanelLayer.field_i; var8_int++) {
             TranslucentSpriteLayer.field_f[var8_int] = new double[3];
-            field_t[var8_int] = hj.computeContactForceResponse(param2, TranslucentSpriteLayer.field_f[var8_int], 0, FixedPointTrigSupport.field_a[var8_int], param4, param3, SpriteBase.field_f[var8_int], param0, param1, var8_int);
+            field_t[var8_int] = IntroAnimationState.computeContactForceResponse(param2, TranslucentSpriteLayer.field_f[var8_int], 0, FixedPointTrigSupport.field_a[var8_int], param4, param3, SpriteBase.field_f[var8_int], param0, param1, var8_int);
             var9_double = Math.sqrt(VectorMath3D.dotProduct3(FixedPointTrigSupport.field_a[var8_int], 0, FixedPointTrigSupport.field_a[var8_int], 0));
             if (0.0 != var9_double) {
               dupTemp$3 = FixedPointTrigSupport.field_a[var8_int];

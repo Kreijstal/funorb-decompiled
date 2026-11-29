@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class TrackerModuleArchiveAccess extends qf {
+class TrackerModuleArchiveAccess extends GameServiceRequestQueue {
     static String field_b;
 
     TrackerModuleArchiveAccess() {

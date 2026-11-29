@@ -71,9 +71,9 @@ final class NormalMapTextureOperation extends TextureOperation {
         }
     }
 
-    public static void g(byte param0) {
+    public static void clearNormalMapStatics(byte param0) {
         if (param0 < 86) {
-          NormalMapTextureOperation.b(104);
+          NormalMapTextureOperation.readLevelProgressResponse(104);
         }
         field_t = null;
         field_u = null;
@@ -145,7 +145,7 @@ final class NormalMapTextureOperation extends TextureOperation {
         return var22;
     }
 
-    final static void b(int param0) {
+    final static void readLevelProgressResponse(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -169,7 +169,7 @@ final class NormalMapTextureOperation extends TextureOperation {
           var2 = var10.readUnsignedByte((byte) -101);
           var3 = var10.readUnsignedByte((byte) -101);
           if (var2 == 0) {
-            var4_ref_h = (IntArrayReadRequest) (to.field_s.beginBackward(0));
+            var4_ref_h = (IntArrayReadRequest) (LevelProgressRequestState.field_s.beginBackward(0));
             if (var4_ref_h == null) {
               TrackerModuleArchiveAccess.closeAccountSocket(true);
               return;
@@ -324,7 +324,7 @@ final class NormalMapTextureOperation extends TextureOperation {
           var12_int = 256 - param4;
           var13 = -param3;
           if (param7 != 29) {
-            NormalMapTextureOperation.g((byte) -10);
+            NormalMapTextureOperation.clearNormalMapStatics((byte) -10);
           }
           while (var13 < 0) {
             for (var14 = -param10; var14 < 0; var14++) {

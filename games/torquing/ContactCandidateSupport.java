@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ol {
+final class ContactCandidateSupport {
     static String field_d;
     static int[] field_c;
     static String field_e;
@@ -15,7 +15,7 @@ final class ol {
           String var4 = null;
           String var5 = null;
           try {
-            jb.field_e = param0;
+            ContactImpulseSolver.field_e = param0;
             try {
               var3 = param2.getParameter("cookieprefix");
               var4 = param2.getParameter("cookiehost");
@@ -37,7 +37,7 @@ final class ol {
         }
     }
 
-    final static void a(double[] param0, byte param1) {
+    final static void addContactCandidate(double[] param0, byte param1) {
         int var3 = 0;
         int stackIn_16_0 = 0;
         RuntimeException stackIn_46_0 = null;
@@ -106,7 +106,7 @@ final class ol {
             DirectionalLightingTextureOperation.field_y[FramedPanelLayer.field_i] = var2_int != 0;
             if (param1 < 25) {
               var8 = (double[]) null;
-              ol.a((double[]) null, (byte) 52);
+              ContactCandidateSupport.addContactCandidate((double[]) null, (byte) 52);
             }
             FramedPanelLayer.field_i = FramedPanelLayer.field_i + 1;
             return;

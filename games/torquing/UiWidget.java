@@ -77,7 +77,7 @@ class UiWidget extends IntrusiveNode {
           if (param0) {
             if (0 != AccountIdentifierState.field_g &&
               var5_int != 0) {
-              this.handleWheel(AccountIdentifierState.field_g, param3, param2, NoisePermutationEntry.field_t, this, param1, k.field_e);
+              this.handleWheel(AccountIdentifierState.field_g, param3, param2, NoisePermutationEntry.field_t, this, param1, QuickChatParameterKind.field_e);
             }
             if (0 != DualLinkNode.field_o) {
               if (!this.pointerPressed(DualLinkNode.field_o, param1, param2, IntrusiveDequeCursor.field_c, NormalMapTextureOperation.field_s, this, (byte) 73)) {
@@ -93,7 +93,7 @@ class UiWidget extends IntrusiveNode {
             }
             if ((MouseInputHandler.field_d == 0) &&
               (WidgetVisualStyle.field_b != 0)) {
-              this.pointerReleased(param2, param1, NoisePermutationEntry.field_t, (byte) 111, this, k.field_e);
+              this.pointerReleased(param2, param1, NoisePermutationEntry.field_t, (byte) 111, this, QuickChatParameterKind.field_e);
               var6 = AppletHostSupport.field_d;
               if (var6 != null) {
                 if (var6.listener instanceof WidgetDropListener) {
@@ -272,7 +272,7 @@ class UiWidget extends IntrusiveNode {
             stackIn_58_0 = -1;
           }
           if (stackIn_58_0 != ~var15Lifetime1) {
-            jb.a(param7, param6, param8, param3, param5, 25152);
+            ContactImpulseSolver.solveContactImpulses(param7, param6, param8, param3, param5, 25152);
           } else {
             param8[1] = param7[4];
             if (!param6) {
@@ -368,7 +368,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           var6 = -42 % ((param0 + 28) / 43);
-          var5_int = this.containsPointer(k.field_e, NoisePermutationEntry.field_t, param3, param2, 72) ? 1 : 0;
+          var5_int = this.containsPointer(QuickChatParameterKind.field_e, NoisePermutationEntry.field_t, param3, param2, 72) ? 1 : 0;
           stackIn_4_0 = (this.field_s) ? 0 : 1;
           if (stackIn_4_0 == var5_int) {
             this.field_s = var5_int != 0;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MenuBackdropState extends qf {
+final class MenuBackdropState extends GameServiceRequestQueue {
     static IntrusiveNodeHashTable field_e;
     static String field_d;
     static String field_b;

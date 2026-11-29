@@ -75,7 +75,7 @@ class SpriteSampleTextureOperation extends TextureOperation {
 
     final static String getStartupLoadingStatus(int param0) {
         if (2 > HashNoiseTextureOperation.field_x) {
-          return ip.field_c;
+          return AppletContextSupport.field_c;
         }
         if (null != UnderlinedTextRenderer.field_f) {
           if (!UnderlinedTextRenderer.field_f.ensureIndexLoaded(-12749)) {
@@ -93,10 +93,10 @@ class SpriteSampleTextureOperation extends TextureOperation {
           field_t = (String) null;
         }
         if (!CrossGradientTextureOperation.field_v.ensureIndexLoaded(-12749)) {
-          return ol.field_e;
+          return ContactCandidateSupport.field_e;
         }
         if (!CrossGradientTextureOperation.field_v.tryLoadGroupByName(true, "commonui")) {
-          return l.field_c + " - " + CrossGradientTextureOperation.field_v.getGroupLoadPercentByName((byte) 50, "commonui") + "%";
+          return ArchiveContainerSupport.field_c + " - " + CrossGradientTextureOperation.field_v.getGroupLoadPercentByName((byte) 50, "commonui") + "%";
         }
         if (!DottedFocusRenderer.field_a.ensureIndexLoaded(-12749)) {
           return AccountValidationSupport.field_d;

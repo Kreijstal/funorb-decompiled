@@ -3,7 +3,7 @@
  */
 final class LevelFileLoadState {
     static String field_b;
-    static k field_a;
+    static QuickChatParameterKind field_a;
     static int field_c;
     static ArchiveFileKeyRequest field_d;
 
@@ -48,6 +48,6 @@ final class LevelFileLoadState {
 
     static {
         field_b = "Names cannot start or end with space or underscore";
-        field_a = new k(2, 4, 4, 0);
+        field_a = new QuickChatParameterKind(2, 4, 4, 0);
     }
 }

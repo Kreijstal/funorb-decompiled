@@ -153,7 +153,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           return;
         }
         if (var7 == 0) {
-          ef.drawClippedShapeHorizontalLine(param3, param1, param2, param0, 115);
+          Cp1252ExtensionTable.drawClippedShapeHorizontalLine(param3, param1, param2, param0, 115);
           return;
         }
         var12 = (var7 << 12) / var6;

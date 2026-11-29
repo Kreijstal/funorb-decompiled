@@ -13,7 +13,7 @@ final class HashNoiseTextureOperation extends TextureOperation {
         if (param0 <= 108) {
           HashNoiseTextureOperation.g((byte) 51);
         }
-        return ii.field_k;
+        return LongArrayPoolEntry.field_k;
     }
 
     final static int e(int param0, int param1, int param2) {

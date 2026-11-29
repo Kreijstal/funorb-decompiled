@@ -92,10 +92,10 @@ abstract class TextureOperation extends IntrusiveNode {
           TextureOperation.clearStaticReferences((byte) 72);
           return;
         }
-        hj.field_b = true;
+        IntroAnimationState.field_b = true;
         SelectiveColorScaleTextureOperation.field_w = null;
-        jb.field_b = null;
-        hj.field_c = null;
+        ContactImpulseSolver.field_b = null;
+        IntroAnimationState.field_c = null;
         VertexMesh.field_l = null;
         AchievementStateRequest.field_l = null;
         ResourceArchive.field_j = null;

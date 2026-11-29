@@ -77,7 +77,7 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
         if (param0 != -76) {
           return -86L;
         }
-        return km.correctedCurrentTimeMillis(-1) - RichTextWidget.field_C;
+        return ClientClock.correctedCurrentTimeMillis(-1) - RichTextWidget.field_C;
     }
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
@@ -410,7 +410,7 @@ final class TiledSpriteTextureOperation extends SpriteSampleTextureOperation {
             ModalDialogHost.a(0, MeshVertexNormal.field_c.field_x, var41, (byte) -58);
           }
           var1Lifetime3[var1Lifetime3.length - 1].justifyPanelContents(0);
-          hg.field_b = var1Lifetime3;
+          TorquingTextResources.field_b = var1Lifetime3;
           SoftwareRasterizer.setRasterBuffer(var45, var6, var7);
           TriangleRasterizer.useRasterClip();
           return;

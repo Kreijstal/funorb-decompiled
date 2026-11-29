@@ -15,12 +15,12 @@ final class MenuTransitionSupport {
         MenuScreen var5 = null;
         var3 = Torquing.field_u;
         try {
-          hj.field_c.drawOpaque(0, 0);
+          IntroAnimationState.field_c.drawOpaque(0, 0);
           if (SocketJs5Transport.field_r >= 35) {
             if (SocketJs5Transport.field_r >= 70) {
               SingleChildWidgetContainer.field_B.drawTranslucentSprite(false, 0, 0);
               ResourceArchive.field_j.draw(UnderlinedTextRenderer.field_a - ResourceArchive.field_j.field_s / 2, -(ResourceArchive.field_j.field_t / 2) + ToneCurveTextureOperation.field_v);
-              jb.field_b.drawFramedPanel((byte) 81, 0, ArchiveClientState.field_e);
+              ContactImpulseSolver.field_b.drawFramedPanel((byte) 81, 0, ArchiveClientState.field_e);
               AchievementStateRequest.field_l.drawOpaque(0, ArchiveClientState.field_e);
               var5 = MenuScreenState.field_f[0];
               for (var2 = 0; var2 < var5.field_a.field_i; var2++) {

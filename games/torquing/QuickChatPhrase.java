@@ -31,7 +31,7 @@ final class QuickChatPhrase extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        k var7 = null;
+        QuickChatParameterKind var7 = null;
         int var9 = 0;
         var9 = Torquing.field_u;
         try {

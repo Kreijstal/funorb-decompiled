@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hj {
+final class IntroAnimationState {
     static IndexedSprite field_c;
     static String field_a;
     static boolean field_b;
@@ -14,7 +14,7 @@ final class hj {
         field_c = null;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void sendAchievementStateRequest(boolean param0, int param1) {
         IsaacPacketBuffer var2 = OutgoingPacketState.field_d;
         var2.writeCipheredOpcode(-40, param1);
         if (param0) {
@@ -33,7 +33,7 @@ final class hj {
           var6.field_y[var4] = param1;
         }
         if (param0 >= -85) {
-          hj.clearStaticReferences((byte) -13);
+          IntroAnimationState.clearStaticReferences((byte) -13);
         }
         return var3;
     }

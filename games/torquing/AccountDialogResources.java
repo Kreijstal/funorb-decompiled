@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class ib {
+abstract class AccountDialogResources {
     static String field_a;
     static String[] field_c;
     static AccountRegistrationPanel field_b;
@@ -14,7 +14,7 @@ abstract class ib {
           field_a = null;
           return;
         }
-        ib.clearStaticReferences(54);
+        AccountDialogResources.clearStaticReferences(54);
         field_c = null;
         field_b = null;
         field_a = null;

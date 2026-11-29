@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qi {
+final class PointerAndAccountState {
     static AccountConnectionPhase field_a;
     static String[] field_e;
     static boolean field_c;
@@ -17,7 +17,7 @@ final class qi {
         }
     }
 
-    final static short[] a(int param0, short[] param1, byte param2) {
+    final static short[] copyShortPrefix(int param0, short[] param1, byte param2) {
         short[] var3 = null;
         RuntimeException var3_ref = null;
         short[] var4 = null;

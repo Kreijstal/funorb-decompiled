@@ -154,7 +154,7 @@ class RichTextWidget extends InteractiveWidget {
           this.field_F = null;
           if (this.field_s) {
             var6 = -this.x - param3 + NoisePermutationEntry.field_t;
-            var7 = k.field_e + (-param2 - this.y);
+            var7 = QuickChatParameterKind.field_e + (-param2 - this.y);
             this.field_F = this.findHotspotAt(var6, false, var7);
           }
         } catch (RuntimeException runtimeException) {

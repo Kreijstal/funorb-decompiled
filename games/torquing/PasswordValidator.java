@@ -206,7 +206,7 @@ final class PasswordValidator extends TextFieldValidator {
           var10 = ScaledVectorShape.field_d;
           var2 = var10.readUnsignedByte((byte) -101);
           if (var2 == 0) {
-            var9 = (TriangleContactSupport) (qf.field_a.beginBackward(0));
+            var9 = (TriangleContactSupport) (GameServiceRequestQueue.field_a.beginBackward(0));
             if (var9 == null) {
               TrackerModuleArchiveAccess.closeAccountSocket(true);
               return;

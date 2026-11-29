@@ -6,7 +6,7 @@ final class NanoFrameTimer extends FrameTimer {
     private long field_g;
     private long[] field_f;
     private int field_l;
-    static k field_k;
+    static QuickChatParameterKind field_k;
     private long field_i;
     private int field_j;
     private long field_h;
@@ -107,7 +107,7 @@ final class NanoFrameTimer extends FrameTimer {
           if (IntrusiveNode.field_g == WhirlpoolHasher.field_d) {
             return false;
           }
-          UsernameLoginCredentials.field_f = ol.field_c[IntrusiveNode.field_g];
+          UsernameLoginCredentials.field_f = ContactCandidateSupport.field_c[IntrusiveNode.field_g];
           ViewportSizingController.field_t = LoginPanel.field_H[IntrusiveNode.field_g];
           IntrusiveNode.field_g = 127 & 1 + IntrusiveNode.field_g;
           stackIn_8_0 = true;
@@ -222,6 +222,6 @@ final class NanoFrameTimer extends FrameTimer {
     }
 
     static {
-        field_k = new k(1, 2, 2, 0);
+        field_k = new QuickChatParameterKind(1, 2, 2, 0);
     }
 }

@@ -5,7 +5,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     SectorCacheStore field_x;
     int field_B;
     byte[] field_A;
-    static k field_z;
+    static QuickChatParameterKind field_z;
     static int field_y;
 
     public static void clearStaticReferences(int param0) {
@@ -60,6 +60,6 @@ final class DiskArchiveRequest extends ArchiveRequest {
     }
 
     static {
-        field_z = new k(9, 0, 4, 1);
+        field_z = new QuickChatParameterKind(9, 0, 4, 1);
     }
 }

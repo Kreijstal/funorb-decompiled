@@ -66,17 +66,17 @@ final class ByteArrayPoolSupport {
               GrayscaleTintTextureOperation.field_t[CacheEntry.field_s] = null;
               return var2_ref_byte__;
             }
-            if (null == l.field_d) {
+            if (null == ArchiveContainerSupport.field_d) {
               return new byte[param1];
             }
             for (var2 = 0; ThemedButtonRenderer.field_r.length > var2; var2++) {
               if (ThemedButtonRenderer.field_r[var2] == param1 &&
-                ke.field_a[var2] > 0) {
-                dupTemp$21 = ke.field_a[var2] - 1;
-                arrayValue$22 = l.field_d[var2];
-                ke.field_a[var2] = dupTemp$21;
+                RankingMetricSupport.field_a[var2] > 0) {
+                dupTemp$21 = RankingMetricSupport.field_a[var2] - 1;
+                arrayValue$22 = ArchiveContainerSupport.field_d[var2];
+                RankingMetricSupport.field_a[var2] = dupTemp$21;
                 var3 = arrayValue$22[dupTemp$21];
-                l.field_d[var2][ke.field_a[var2]] = null;
+                ArchiveContainerSupport.field_d[var2][RankingMetricSupport.field_a[var2]] = null;
                 return var3;
               }
             }
@@ -105,17 +105,17 @@ final class ByteArrayPoolSupport {
             GrayscaleTintTextureOperation.field_t[CacheEntry.field_s] = null;
             return var2_ref_byte__Lifetime7;
           }
-          if (null == l.field_d) {
+          if (null == ArchiveContainerSupport.field_d) {
             return new byte[param1];
           }
           for (var2Lifetime4 = 0; ThemedButtonRenderer.field_r.length > var2Lifetime4; var2Lifetime4++) {
             if (ThemedButtonRenderer.field_r[var2Lifetime4] == param1 &&
-              ke.field_a[var2Lifetime4] > 0) {
-              dupTemp$16 = ke.field_a[var2Lifetime4] - 1;
-              arrayValue$17 = l.field_d[var2Lifetime4];
-              ke.field_a[var2Lifetime4] = dupTemp$16;
+              RankingMetricSupport.field_a[var2Lifetime4] > 0) {
+              dupTemp$16 = RankingMetricSupport.field_a[var2Lifetime4] - 1;
+              arrayValue$17 = ArchiveContainerSupport.field_d[var2Lifetime4];
+              RankingMetricSupport.field_a[var2Lifetime4] = dupTemp$16;
               var3Lifetime4 = arrayValue$17[dupTemp$16];
-              l.field_d[var2Lifetime4][ke.field_a[var2Lifetime4]] = null;
+              ArchiveContainerSupport.field_d[var2Lifetime4][RankingMetricSupport.field_a[var2Lifetime4]] = null;
               return var3Lifetime4;
             }
           }
@@ -131,17 +131,17 @@ final class ByteArrayPoolSupport {
         }
         if (5000 != param1) {
           if (param1 != 30000) {
-            if (null == l.field_d) {
+            if (null == ArchiveContainerSupport.field_d) {
               return new byte[param1];
             }
             for (var2Lifetime1 = 0; ThemedButtonRenderer.field_r.length > var2Lifetime1; var2Lifetime1++) {
               if (ThemedButtonRenderer.field_r[var2Lifetime1] == param1 &&
-                ke.field_a[var2Lifetime1] > 0) {
-                dupTemp$3 = ke.field_a[var2Lifetime1] - 1;
-                arrayValue$4 = l.field_d[var2Lifetime1];
-                ke.field_a[var2Lifetime1] = dupTemp$3;
+                RankingMetricSupport.field_a[var2Lifetime1] > 0) {
+                dupTemp$3 = RankingMetricSupport.field_a[var2Lifetime1] - 1;
+                arrayValue$4 = ArchiveContainerSupport.field_d[var2Lifetime1];
+                RankingMetricSupport.field_a[var2Lifetime1] = dupTemp$3;
                 var3Lifetime1 = arrayValue$4[dupTemp$3];
-                l.field_d[var2Lifetime1][ke.field_a[var2Lifetime1]] = null;
+                ArchiveContainerSupport.field_d[var2Lifetime1][RankingMetricSupport.field_a[var2Lifetime1]] = null;
                 return var3Lifetime1;
               }
             }
@@ -154,17 +154,17 @@ final class ByteArrayPoolSupport {
             GrayscaleTintTextureOperation.field_t[CacheEntry.field_s] = null;
             return var2_ref_byte__Lifetime2;
           }
-          if (null == l.field_d) {
+          if (null == ArchiveContainerSupport.field_d) {
             return new byte[param1];
           }
           for (var2Lifetime1Lifetime1 = 0; ThemedButtonRenderer.field_r.length > var2Lifetime1Lifetime1; var2Lifetime1Lifetime1++) {
             if (ThemedButtonRenderer.field_r[var2Lifetime1Lifetime1] == param1 &&
-              ke.field_a[var2Lifetime1Lifetime1] > 0) {
-              dupTemp$6 = ke.field_a[var2Lifetime1Lifetime1] - 1;
-              arrayValue$7 = l.field_d[var2Lifetime1Lifetime1];
-              ke.field_a[var2Lifetime1Lifetime1] = dupTemp$6;
+              RankingMetricSupport.field_a[var2Lifetime1Lifetime1] > 0) {
+              dupTemp$6 = RankingMetricSupport.field_a[var2Lifetime1Lifetime1] - 1;
+              arrayValue$7 = ArchiveContainerSupport.field_d[var2Lifetime1Lifetime1];
+              RankingMetricSupport.field_a[var2Lifetime1Lifetime1] = dupTemp$6;
               var3Lifetime1Lifetime1 = arrayValue$7[dupTemp$6];
-              l.field_d[var2Lifetime1Lifetime1][ke.field_a[var2Lifetime1Lifetime1]] = null;
+              ArchiveContainerSupport.field_d[var2Lifetime1Lifetime1][RankingMetricSupport.field_a[var2Lifetime1Lifetime1]] = null;
               return var3Lifetime1Lifetime1;
             }
           }
@@ -178,17 +178,17 @@ final class ByteArrayPoolSupport {
           return var2_ref_byte__Lifetime3;
         }
         if (param1 != 30000) {
-          if (null == l.field_d) {
+          if (null == ArchiveContainerSupport.field_d) {
             return new byte[param1];
           }
           for (var2Lifetime2 = 0; ThemedButtonRenderer.field_r.length > var2Lifetime2; var2Lifetime2++) {
             if (ThemedButtonRenderer.field_r[var2Lifetime2] == param1 &&
-              ke.field_a[var2Lifetime2] > 0) {
-              dupTemp$8 = ke.field_a[var2Lifetime2] - 1;
-              arrayValue$9 = l.field_d[var2Lifetime2];
-              ke.field_a[var2Lifetime2] = dupTemp$8;
+              RankingMetricSupport.field_a[var2Lifetime2] > 0) {
+              dupTemp$8 = RankingMetricSupport.field_a[var2Lifetime2] - 1;
+              arrayValue$9 = ArchiveContainerSupport.field_d[var2Lifetime2];
+              RankingMetricSupport.field_a[var2Lifetime2] = dupTemp$8;
               var3Lifetime2 = arrayValue$9[dupTemp$8];
-              l.field_d[var2Lifetime2][ke.field_a[var2Lifetime2]] = null;
+              ArchiveContainerSupport.field_d[var2Lifetime2][RankingMetricSupport.field_a[var2Lifetime2]] = null;
               return var3Lifetime2;
             }
           }
@@ -201,15 +201,15 @@ final class ByteArrayPoolSupport {
           GrayscaleTintTextureOperation.field_t[CacheEntry.field_s] = null;
           return var2_ref_byte__Lifetime4;
         }
-        if (null != l.field_d) {
+        if (null != ArchiveContainerSupport.field_d) {
           for (var2Lifetime3 = 0; ThemedButtonRenderer.field_r.length > var2Lifetime3; var2Lifetime3++) {
             if (ThemedButtonRenderer.field_r[var2Lifetime3] == param1 &&
-              ke.field_a[var2Lifetime3] > 0) {
-              dupTemp$10 = ke.field_a[var2Lifetime3] - 1;
-              arrayValue$11 = l.field_d[var2Lifetime3];
-              ke.field_a[var2Lifetime3] = dupTemp$10;
+              RankingMetricSupport.field_a[var2Lifetime3] > 0) {
+              dupTemp$10 = RankingMetricSupport.field_a[var2Lifetime3] - 1;
+              arrayValue$11 = ArchiveContainerSupport.field_d[var2Lifetime3];
+              RankingMetricSupport.field_a[var2Lifetime3] = dupTemp$10;
               var3Lifetime3 = arrayValue$11[dupTemp$10];
-              l.field_d[var2Lifetime3][ke.field_a[var2Lifetime3]] = null;
+              ArchiveContainerSupport.field_d[var2Lifetime3][RankingMetricSupport.field_a[var2Lifetime3]] = null;
               return var3Lifetime3;
             }
           }

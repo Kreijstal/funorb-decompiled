@@ -157,7 +157,7 @@ final class ArchiveLoadProgress {
         int var13Lifetime1;
         var19 = Torquing.field_u;
         try {
-          var5_int = ke.bitLength(3 * (param2 - param1), (byte) -121);
+          var5_int = RankingMetricSupport.bitLength(3 * (param2 - param1), (byte) -121);
           var6 = param1 * 3;
           var7 = -10 + var5_int;
           LevelWorldIndex.clearMeshFaceBucketCounts(0);
@@ -347,7 +347,7 @@ final class ArchiveLoadProgress {
             RankingRequestQueue.field_a = ByteArrayPoolSupport.field_b;
             SpriteBase.field_i = param3;
             ThemedButtonRenderer.field_u = param6;
-            ol.field_a = param5;
+            ContactCandidateSupport.field_a = param5;
             ShapeLineRasterizer.field_d = param2;
             MenuBackdropState.field_d = param1;
             FullscreenOverlayInput.field_b = null;

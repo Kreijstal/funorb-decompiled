@@ -109,10 +109,10 @@ final class ColorToGrayscaleTextureOperation extends TextureOperation {
     final static void a(byte param0, boolean param1) {
         AccountIdentifierState.field_a = 0;
         NameSuggestionsPanel.field_E = 0;
-        ke.field_c = 0;
+        RankingMetricSupport.field_c = 0;
         RangeRemapTextureOperation.field_t = CachedTextureProvider.field_j;
         WavePatternTextureOperation.field_s = new MenuSelectionInput(2);
-        WavePatternTextureOperation.field_s.initializeSelection(NoisePermutationEntry.findMembershipButtonAtPoint(NoisePermutationEntry.field_t, false, k.field_e), (byte) 75, param1, -1);
+        WavePatternTextureOperation.field_s.initializeSelection(NoisePermutationEntry.findMembershipButtonAtPoint(NoisePermutationEntry.field_t, false, QuickChatParameterKind.field_e), (byte) 75, param1, -1);
         int var2 = 38 % ((-34 - param0) / 60);
     }
 

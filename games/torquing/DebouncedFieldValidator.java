@@ -14,7 +14,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           if (this.hasMissingInput(true)) {
             return null;
           }
-          if (350L + this.field_e <= km.correctedCurrentTimeMillis(-1)) {
+          if (350L + this.field_e <= ClientClock.correctedCurrentTimeMillis(-1)) {
             return this.evaluateValidationMessage(0);
           }
           return null;
@@ -22,7 +22,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(true)) {
           return null;
         }
-        if (350L + this.field_e <= km.correctedCurrentTimeMillis(-1)) {
+        if (350L + this.field_e <= ClientClock.correctedCurrentTimeMillis(-1)) {
           return this.evaluateValidationMessage(0);
         }
         return null;
@@ -36,10 +36,10 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     public final void recordInputChange(boolean param0) {
         if (!param0) {
           DebouncedFieldValidator.clearDeclaredStaticReferences((byte) 82);
-          this.field_e = km.correctedCurrentTimeMillis(-1);
+          this.field_e = ClientClock.correctedCurrentTimeMillis(-1);
           return;
         }
-        this.field_e = km.correctedCurrentTimeMillis(-1);
+        this.field_e = ClientClock.correctedCurrentTimeMillis(-1);
     }
 
     abstract String evaluateValidationMessage(int param0);
@@ -50,7 +50,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(true)) {
           return IsaacPacketBuffer.field_r;
         }
-        if (this.field_e + 350L > km.correctedCurrentTimeMillis(-1)) {
+        if (this.field_e + 350L > ClientClock.correctedCurrentTimeMillis(-1)) {
           return IntrusiveNode.field_a;
         }
         if (param0 < -74) {

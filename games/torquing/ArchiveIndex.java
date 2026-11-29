@@ -198,7 +198,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = Torquing.field_u;
         try {
-          var17 = new PacketBuffer(l.decompressArchiveContainer(0, param1));
+          var17 = new PacketBuffer(ArchiveContainerSupport.decompressArchiveContainer(0, param1));
           var4 = var17.readUnsignedByte((byte) -101);
           if (var4 >= 5 &&
             var4 <= 7) {

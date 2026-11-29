@@ -179,7 +179,7 @@ final class ToneCurveTextureOperation extends TextureOperation {
             var24 = this.field_s[var3 - 1];
             var35 = this.field_s[var3];
             var7 = (var4 - var24[0] << 12) / (var35[0] - var24[0]);
-            var8 = 4096 - de.field_d[(var7 & 8167) >> 5] >> 1;
+            var8 = 4096 - IntroAndMenuResources.field_d[(var7 & 8167) >> 5] >> 1;
             var9 = -var8 + 4096;
             var10 = var24[1] * var9 + var8 * var35[1] >> 12;
             if (var10 <= -32768) {

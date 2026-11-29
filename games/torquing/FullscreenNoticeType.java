@@ -21,8 +21,8 @@ final class FullscreenNoticeType {
     }
 
     final static boolean a(int param0) {
-        hg.field_c = true;
-        DualLinkNode.field_k = 15000L + km.correctedCurrentTimeMillis(-1);
+        TorquingTextResources.field_c = true;
+        DualLinkNode.field_k = 15000L + ClientClock.correctedCurrentTimeMillis(-1);
         if (param0 == 64) {
           return CachedTextureProvider.field_i == 11 ? true : false;
         }

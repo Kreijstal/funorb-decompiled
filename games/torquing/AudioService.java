@@ -34,7 +34,7 @@ final class AudioService implements Runnable {
               }
               ValidationStatusIcon.sleepMillis(1976, 10L);
               var5 = (Object) null;
-              oe.postAwtWakeupEvent(this.field_b, 0, (Object) null);
+              FrameTimingSupport.postAwtWakeupEvent(this.field_b, 0, (Object) null);
             }
             decompiledRegionSelector0 = 0;
           } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -77,13 +77,13 @@ final class AudioService implements Runnable {
     }
 
     final static void attachMouseAndFocusListeners(java.awt.Component param0, boolean param1) {
-        param0.addMouseListener(ef.field_b);
-        param0.addMouseMotionListener(ef.field_b);
+        param0.addMouseListener(Cp1252ExtensionTable.field_b);
+        param0.addMouseMotionListener(Cp1252ExtensionTable.field_b);
         if (!param1) {
           return;
         }
         try {
-          param0.addFocusListener(ef.field_b);
+          param0.addFocusListener(Cp1252ExtensionTable.field_b);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "sa.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

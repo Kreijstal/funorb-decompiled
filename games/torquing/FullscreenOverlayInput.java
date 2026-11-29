@@ -39,7 +39,7 @@ abstract class FullscreenOverlayInput {
             }
             var2 = 1;
           }
-          DottedFocusRenderer.field_g.updatePointerSelection(true, ShapeRasterState.findOverlayOptionAt(16452, NoisePermutationEntry.field_t, k.field_e), ShapeRasterState.findOverlayOptionAt(16452, NormalMapTextureOperation.field_s, IntrusiveDequeCursor.field_c));
+          DottedFocusRenderer.field_g.updatePointerSelection(true, ShapeRasterState.findOverlayOptionAt(16452, NoisePermutationEntry.field_t, QuickChatParameterKind.field_e), ShapeRasterState.findOverlayOptionAt(16452, NormalMapTextureOperation.field_s, IntrusiveDequeCursor.field_c));
           if (DottedFocusRenderer.field_g.isClickOrConfirmRequested((byte) -60)) {
             var1_int = 1;
           }
@@ -60,7 +60,7 @@ abstract class FullscreenOverlayInput {
           }
           if (0 == var3 &&
             TileTextureOperation.field_x == 2) {
-            var4 = km.correctedCurrentTimeMillis(-1) - DialogHostState.field_c;
+            var4 = ClientClock.correctedCurrentTimeMillis(-1) - DialogHostState.field_c;
             var6 = (int)((10999L - var4) / 1000L);
             if (var6 <= 0) {
               ColorCacheRow.a(5, true, (byte) -115);

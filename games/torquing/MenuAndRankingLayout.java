@@ -31,9 +31,9 @@ final class MenuAndRankingLayout {
           !(NameSuggestionsPanel.field_F.length >= param2)) {
           NameSuggestionsPanel.field_F = new int[param2 * 2];
         }
-        if (ji.field_a == null ||
-          !(param2 <= ji.field_a.length)) {
-          ji.field_a = new int[param2 * 2];
+        if (ClientPresentationSupport.field_a == null ||
+          !(param2 <= ClientPresentationSupport.field_a.length)) {
+          ClientPresentationSupport.field_a = new int[param2 * 2];
         }
         if (AppletHostSupport.field_g == null ||
           !(param2 + param0 <= AppletHostSupport.field_g.length)) {
@@ -131,7 +131,7 @@ final class MenuAndRankingLayout {
             return;
           }
           if (TileTextureOperation.field_x == 2) {
-            var3_long = km.correctedCurrentTimeMillis(-1) - DialogHostState.field_c;
+            var3_long = ClientClock.correctedCurrentTimeMillis(-1) - DialogHostState.field_c;
             var2 = (int)((10999L - var3_long) / 1000L);
             if (var2 < 0) {
               var2 = 0;
@@ -166,18 +166,18 @@ final class MenuAndRankingLayout {
                 }
                 var6 = stackIn_24_0;
               }
-              if (ArchiveSource.field_a.length <= ib.field_c.length) {
-                stackIn_28_0 = ib.field_c.length;
+              if (ArchiveSource.field_a.length <= AccountDialogResources.field_c.length) {
+                stackIn_28_0 = AccountDialogResources.field_c.length;
               } else {
                 stackIn_28_0 = ArchiveSource.field_a.length;
               }
               var8 = stackIn_28_0;
               if (var3 >= 7 + var7 &&
                 var7 + (7 + var8) > var3) {
-                if (-7 + (var3 - var7) >= ib.field_c.length) {
+                if (-7 + (var3 - var7) >= AccountDialogResources.field_c.length) {
                   stackIn_33_0 = "";
                 } else {
-                  stackIn_33_0 = ib.field_c[var3 + (-7 - var7)];
+                  stackIn_33_0 = AccountDialogResources.field_c[var3 + (-7 - var7)];
                 }
                 var6 = stackIn_33_0;
               }

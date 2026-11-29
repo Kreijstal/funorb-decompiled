@@ -177,8 +177,8 @@ final class LevelObject extends LevelEntity {
         IntArrayReadRequest var4 = new IntArrayReadRequest();
         var4.field_k = new int[param2];
         var4.field_m = param1;
-        to.field_s.addFirst((byte) 54, var4);
-        RadialSelectorWidget.a(var4, (byte) 119, param0);
+        LevelProgressRequestState.field_s.addFirst((byte) 54, var4);
+        RadialSelectorWidget.sendLevelProgressQuery(var4, (byte) 119, param0);
         return var4;
     }
 

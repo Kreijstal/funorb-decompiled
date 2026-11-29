@@ -33,23 +33,23 @@ final class HighscoreSubmission extends IntrusiveNode {
         var5 = Torquing.field_u;
         try {
           for (var2_int = 0; var2_int < 3; var2_int++) {
-            oc.field_b[var2_int] = 0;
+            ChatFilterCounts.field_b[var2_int] = 0;
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < DottedFocusRenderer.field_b; var2_intLifetime1++) {
             if (ChatMessage.field_j[var2_intLifetime1].field_f == param1.field_f) {
               dupTemp$3 = ChatMessage.field_j[var2_intLifetime1].getFilterCategory((byte) -72);
-              oc.field_b[dupTemp$3] = oc.field_b[dupTemp$3] + 1;
+              ChatFilterCounts.field_b[dupTemp$3] = ChatFilterCounts.field_b[dupTemp$3] + 1;
             }
           }
           dupTemp$0 = param1.getFilterCategory((byte) -72);
-          oc.field_b[dupTemp$0] = oc.field_b[dupTemp$0] + 1;
+          ChatFilterCounts.field_b[dupTemp$0] = ChatFilterCounts.field_b[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; DottedFocusRenderer.field_b > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (~param1.field_f == ~ChatMessage.field_j[var3].field_f) {
               var4 = ChatMessage.field_j[var3].getFilterCategory((byte) -72);
-              if (DelayedPcmStream.field_r < oc.field_b[var4]) {
-                oc.field_b[var4] = oc.field_b[var4] - 1;
+              if (DelayedPcmStream.field_r < ChatFilterCounts.field_b[var4]) {
+                ChatFilterCounts.field_b[var4] = ChatFilterCounts.field_b[var4] - 1;
                 decompiledFrameRemainder0 = false;
               }
             }
@@ -147,7 +147,7 @@ final class HighscoreSubmission extends IntrusiveNode {
           if (param1 != 99) {
             field_s = (String) null;
           }
-          l.a(param2, param0, 1);
+          ArchiveContainerSupport.sendAchievementProgressUpdate(param2, param0, 1);
         } catch (RuntimeException runtimeException) {
           throw RichTextWidget.wrapThrowable((Throwable) ((Object) runtimeException), "wc.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

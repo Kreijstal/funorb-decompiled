@@ -70,7 +70,7 @@ final class BrickPatternTextureOperation extends TextureOperation {
         for (var5 = 0; var5 < this.field_w; var5++) {
           if (var5 > 0) {
             var6 = this.field_F;
-            var7 = (RadialSelectorWidget.a(4096, (byte) 127, var11) - 2048) * this.field_D >> 12;
+            var7 = (RadialSelectorWidget.nextBoundedRandomInt(4096, (byte) 127, var11) - 2048) * this.field_D >> 12;
             var6 = var6 + (var4 * var7 >> 12);
             this.field_v[var5] = var6 + this.field_v[var5 - 1];
           }
@@ -78,14 +78,14 @@ final class BrickPatternTextureOperation extends TextureOperation {
           for (var6Lifetime1 = 0; var6Lifetime1 < this.field_s; var6Lifetime1++) {
             if (var6Lifetime1 > 0) {
               var7Lifetime1 = this.field_y;
-              var8 = (-2048 + RadialSelectorWidget.a(4096, (byte) 127, var11)) * this.field_C >> 12;
+              var8 = (-2048 + RadialSelectorWidget.nextBoundedRandomInt(4096, (byte) 127, var11)) * this.field_C >> 12;
               var7Lifetime1 = var7Lifetime1 + (var3 * var8 >> 12);
               this.field_z[var5][var6Lifetime1] = var7Lifetime1 + this.field_z[var5][-1 + var6Lifetime1];
             }
             stackIn_14_0 = this.field_H[var5];
             stackIn_14_1 = var6Lifetime1;
             if (this.field_x > 0) {
-              stackIn_15_2 = -RadialSelectorWidget.a(this.field_x, (byte) 121, var10) + 4096;
+              stackIn_15_2 = -RadialSelectorWidget.nextBoundedRandomInt(this.field_x, (byte) 121, var10) + 4096;
             } else {
               stackIn_15_2 = 4096;
             }

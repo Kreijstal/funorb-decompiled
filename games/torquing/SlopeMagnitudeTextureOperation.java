@@ -28,14 +28,14 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
               param0 <= 105) {
               var4 = param1;
               AccountValidationSupport.updateNameSuggestionPanels(123, var4);
-              qi.field_d = IndexedSpriteLayer.createAccountSuggestionsResult(0, param1);
+              PointerAndAccountState.field_d = IndexedSpriteLayer.createAccountSuggestionsResult(0, param1);
             } else {
-              qi.field_d = ArchiveConnectionSupport.createAccountErrorResult(param0, param3, -1);
+              PointerAndAccountState.field_d = ArchiveConnectionSupport.createAccountErrorResult(param0, param3, -1);
             }
           } else {
             stackIn_4_0 = 74;
             stackIn_5_1 = !(ShapeLineRasterizer.field_d >= 13);
-            qi.field_d = MeshDataBase.createAccountSuccessResult(stackIn_4_0, stackIn_5_1);
+            PointerAndAccountState.field_d = MeshDataBase.createAccountSuccessResult(stackIn_4_0, stackIn_5_1);
             var6 = (String[]) null;
             AccountValidationSupport.updateNameSuggestionPanels(102, (String[]) null);
           }
@@ -158,7 +158,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             ContactRosterEntry.field_mb.ensureIndexLoaded(-12749) &&
             ContactRosterEntry.field_mb.tryLoadGroupByName(true, "benefits")) {
             RasterBuffer.field_f = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "headline", 86);
-            mk.field_a = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "blurbpane", param0 ^ -88);
+            ClientRasterState.field_a = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "blurbpane", param0 ^ -88);
             CrossedWaveMaskTextureOperation.field_s = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "button", 89);
             UnderlinedTextRenderer.field_e = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "signup_text", 113);
             AccountRegistrationPanel.field_H = ProgressMessageDialog.a(ContactLookupSupport.field_a, "benefits", "menu_text", 111);
@@ -179,15 +179,15 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             var12 = new Sprite(195, 221);
             var6 = var12.field_s / 2;
             var12.bindAsRenderTarget();
-            TrackerModule.field_O.drawCentred(LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{Level.field_u}, 0, eo.field_c), var6, 40, 16777215, -1);
+            TrackerModule.field_O.drawCentred(LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{Level.field_u}, 0, MembershipTextResources.field_c), var6, 40, 16777215, -1);
             DelayedPcmStream.field_o.drawCentred(LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{Level.field_u}, 0, ProceduralTextureGraph.field_r), var6, 60, 16777215, -1);
             TrackerModule.field_O.drawCentred(LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{PerlinNoiseTextureOperation.field_y}, 0, IndexedSpriteLayer.field_c), var6, 110, 16777215, -1);
             DelayedPcmStream.field_o.drawCentred(LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{PerlinNoiseTextureOperation.field_y}, 0, TiledSpriteTextureOperation.field_B), var6, 130, 16777215, -1);
             TrackerModule.field_O.drawCentred(SliderScaleRenderer.field_a, var6, 180, 16777215, -1);
-            DelayedPcmStream.field_o.drawCentred(ii.field_o, var6, 200, 16777215, -1);
+            DelayedPcmStream.field_o.drawCentred(LongArrayPoolEntry.field_o, var6, 200, 16777215, -1);
             MandelbrotTextureOperation.expandSpriteOutline(0, false, var12, var12.field_t, var12.field_s, 1, 0, 3);
-            mk.field_a.bindAsRenderTarget();
-            var12.draw(18 - mk.field_a.field_v, -mk.field_a.field_r + 241);
+            ClientRasterState.field_a.bindAsRenderTarget();
+            var12.draw(18 - ClientRasterState.field_a.field_v, -ClientRasterState.field_a.field_r + 241);
             for (var7 = 0; ScrollingCircleCluster.field_k.length > var7; var7++) {
               ModalDialogHost.field_H[var7].bindAsRenderTarget();
               DelayedPcmStream.field_o.drawParagraph(ScrollingCircleCluster.field_k[var7], 3, 3, ModalDialogHost.field_H[var7].field_s - 6, ModalDialogHost.field_H[var7].field_t - 6, AchievementUnlockState.field_c, -1, 1, 1, DelayedPcmStream.field_o.field_t + DelayedPcmStream.field_o.field_x);
@@ -319,8 +319,8 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
           if (RasterBuffer.field_f != null) {
             RasterBuffer.field_f.draw(0, 0);
           }
-          if (null != mk.field_a) {
-            mk.field_a.draw(0, 0);
+          if (null != ClientRasterState.field_a) {
+            ClientRasterState.field_a.draw(0, 0);
           }
           DropTargetWidgetContainer.field_D.draw(0, 0);
           if (MouseWheelInput.field_b != null) {
@@ -335,7 +335,7 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             }
             var1.draw(0, 0);
             stackIn_52_0 = -109;
-            stackIn_52_1 = ke.field_c;
+            stackIn_52_1 = RankingMetricSupport.field_c;
             if (WavePatternTextureOperation.field_s.field_g != 0) {
               stackIn_53_2 = 3;
             } else {
@@ -375,9 +375,9 @@ final class SlopeMagnitudeTextureOperation extends TextureOperation {
             var1_int = 357 - StandardContentDialog.field_db.field_u / 2;
             StandardContentDialog.field_db.draw(269 - StandardContentDialog.field_db.field_w, var1_int);
             QuickChatPhrase.field_w.draw(586, var1_int);
-            if (k.field_e > var1_int &&
-              k.field_e < StandardContentDialog.field_db.field_t + var1_int) {
-              var2Lifetime5 = (MeshVertexCapacitySupport.sampleSine2048(-118, ke.field_c << 4) * 40 >> 16) + 40;
+            if (QuickChatParameterKind.field_e > var1_int &&
+              QuickChatParameterKind.field_e < StandardContentDialog.field_db.field_t + var1_int) {
+              var2Lifetime5 = (MeshVertexCapacitySupport.sampleSine2048(-118, RankingMetricSupport.field_c << 4) * 40 >> 16) + 40;
               if (0 < var2Lifetime5) {
                 if (NoisePermutationEntry.field_t > -StandardContentDialog.field_db.field_s + 269 &&
                   NoisePermutationEntry.field_t < 269) {

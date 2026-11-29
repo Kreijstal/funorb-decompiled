@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ke {
+final class RankingMetricSupport {
     static int[] field_a;
     static int field_c;
     static long field_b;

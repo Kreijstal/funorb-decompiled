@@ -40,7 +40,7 @@ final class Model extends IntrusiveNode {
             if (null != var5.field_D) {
               var5.field_D = LevelFileLoadState.copyBytePrefix(var3Lifetime1, (byte) 127, var5.field_D);
             }
-            var5.field_m = qi.a(var3Lifetime1, var5.field_m, (byte) 60);
+            var5.field_m = PointerAndAccountState.copyShortPrefix(var3Lifetime1, var5.field_m, (byte) 60);
             var4 = model.field_q;
             if (null != var4.field_u) {
               var4.field_u = ProgressMessageDialog.a(-6058, var4.field_u, 255, var3Lifetime1);
@@ -50,9 +50,9 @@ final class Model extends IntrusiveNode {
             var5.field_u.length > var5.field_k) {
             var3Lifetime2 = var5.field_k;
             var5.field_s = LevelFileLoadState.copyBytePrefix(var3Lifetime2, (byte) 23, var5.field_s);
-            var5.field_u = qi.a(var3Lifetime2, var5.field_u, (byte) 60);
-            var5.field_n = qi.a(var3Lifetime2, var5.field_n, (byte) 60);
-            var5.field_x = qi.a(var3Lifetime2, var5.field_x, (byte) 60);
+            var5.field_u = PointerAndAccountState.copyShortPrefix(var3Lifetime2, var5.field_u, (byte) 60);
+            var5.field_n = PointerAndAccountState.copyShortPrefix(var3Lifetime2, var5.field_n, (byte) 60);
+            var5.field_x = PointerAndAccountState.copyShortPrefix(var3Lifetime2, var5.field_x, (byte) 60);
           }
           if (obfuscationGuard < -55) {
             return;

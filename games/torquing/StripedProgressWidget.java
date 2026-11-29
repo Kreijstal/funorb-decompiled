@@ -310,7 +310,7 @@ final class StripedProgressWidget extends UiWidget {
 
     final static void a(byte param0) {
         String var2 = (String) null;
-        TextLayout.a((String) null, -32082, ol.field_a);
+        TextLayout.a((String) null, -32082, ContactCandidateSupport.field_a);
         if (param0 >= -45) {
           field_D = (String) null;
         }

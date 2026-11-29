@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class hg {
+final class TorquingTextResources {
     static Random field_e;
     static int[] field_d;
     static int field_a;
@@ -11,7 +11,7 @@ final class hg {
     static boolean field_c;
     static LoginCredentialKind field_f;
 
-    final static void a(byte param0, ResourceArchive param1) {
+    final static void loadLocalizedGameText(byte param0, ResourceArchive param1) {
         RuntimeException stackIn_354_0 = null;
         StringBuilder stackIn_354_1 = null;
         String stackIn_355_2 = null;
@@ -178,71 +178,71 @@ final class hg {
           }
           var2Lifetime14 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -84, "achievement_names,0");
           if (var2Lifetime14 != null) {
-            k.field_b[0] = SecondaryNodeDeque.a(var2Lifetime14, false);
+            QuickChatParameterKind.field_b[0] = SecondaryNodeDeque.a(var2Lifetime14, false);
           }
           var2Lifetime15 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 113, "achievement_names,1");
           if (var2Lifetime15 != null) {
-            k.field_b[1] = SecondaryNodeDeque.a(var2Lifetime15, false);
+            QuickChatParameterKind.field_b[1] = SecondaryNodeDeque.a(var2Lifetime15, false);
           }
           var2Lifetime16 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -61, "achievement_names,2");
           if (null != var2Lifetime16) {
-            k.field_b[2] = SecondaryNodeDeque.a(var2Lifetime16, false);
+            QuickChatParameterKind.field_b[2] = SecondaryNodeDeque.a(var2Lifetime16, false);
           }
           var2Lifetime17 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 108, "achievement_names,3");
           if (var2Lifetime17 != null) {
-            k.field_b[3] = SecondaryNodeDeque.a(var2Lifetime17, false);
+            QuickChatParameterKind.field_b[3] = SecondaryNodeDeque.a(var2Lifetime17, false);
           }
           var2Lifetime18 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -61, "achievement_names,4");
           if (null != var2Lifetime18) {
-            k.field_b[4] = SecondaryNodeDeque.a(var2Lifetime18, false);
+            QuickChatParameterKind.field_b[4] = SecondaryNodeDeque.a(var2Lifetime18, false);
           }
           var2Lifetime19 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 112, "achievement_names,5");
           if (null != var2Lifetime19) {
-            k.field_b[5] = SecondaryNodeDeque.a(var2Lifetime19, false);
+            QuickChatParameterKind.field_b[5] = SecondaryNodeDeque.a(var2Lifetime19, false);
           }
           var2Lifetime20 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -69, "achievement_names,6");
           if (var2Lifetime20 != null) {
-            k.field_b[6] = SecondaryNodeDeque.a(var2Lifetime20, false);
+            QuickChatParameterKind.field_b[6] = SecondaryNodeDeque.a(var2Lifetime20, false);
           }
           var2Lifetime21 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -50, "achievement_names,7");
           if (null != var2Lifetime21) {
-            k.field_b[7] = SecondaryNodeDeque.a(var2Lifetime21, false);
+            QuickChatParameterKind.field_b[7] = SecondaryNodeDeque.a(var2Lifetime21, false);
           }
           var2Lifetime22 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -49, "achievement_names,8");
           if (var2Lifetime22 != null) {
-            k.field_b[8] = SecondaryNodeDeque.a(var2Lifetime22, false);
+            QuickChatParameterKind.field_b[8] = SecondaryNodeDeque.a(var2Lifetime22, false);
           }
           var2Lifetime23 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 104, "achievement_names,9");
           if (var2Lifetime23 != null) {
-            k.field_b[9] = SecondaryNodeDeque.a(var2Lifetime23, false);
+            QuickChatParameterKind.field_b[9] = SecondaryNodeDeque.a(var2Lifetime23, false);
           }
           var2Lifetime24 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -97, "achievement_names,10");
           if (null != var2Lifetime24) {
-            k.field_b[10] = SecondaryNodeDeque.a(var2Lifetime24, false);
+            QuickChatParameterKind.field_b[10] = SecondaryNodeDeque.a(var2Lifetime24, false);
           }
           var2Lifetime25 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -120, "achievement_names,11");
           if (null != var2Lifetime25) {
-            k.field_b[11] = SecondaryNodeDeque.a(var2Lifetime25, false);
+            QuickChatParameterKind.field_b[11] = SecondaryNodeDeque.a(var2Lifetime25, false);
           }
           var2Lifetime26 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 106, "achievement_names,12");
           if (null != var2Lifetime26) {
-            k.field_b[12] = SecondaryNodeDeque.a(var2Lifetime26, false);
+            QuickChatParameterKind.field_b[12] = SecondaryNodeDeque.a(var2Lifetime26, false);
           }
           var2Lifetime27 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -60, "achievement_names,13");
           if (var2Lifetime27 != null) {
-            k.field_b[13] = SecondaryNodeDeque.a(var2Lifetime27, false);
+            QuickChatParameterKind.field_b[13] = SecondaryNodeDeque.a(var2Lifetime27, false);
           }
           var2Lifetime28 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -104, "achievement_names,14");
           if (var2Lifetime28 != null) {
-            k.field_b[14] = SecondaryNodeDeque.a(var2Lifetime28, false);
+            QuickChatParameterKind.field_b[14] = SecondaryNodeDeque.a(var2Lifetime28, false);
           }
           var2Lifetime29 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -22, "achievement_names,15");
           if (null != var2Lifetime29) {
-            k.field_b[15] = SecondaryNodeDeque.a(var2Lifetime29, false);
+            QuickChatParameterKind.field_b[15] = SecondaryNodeDeque.a(var2Lifetime29, false);
           }
           var2Lifetime30 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -73, "achievement_names,16");
           if (var2Lifetime30 != null) {
-            k.field_b[16] = SecondaryNodeDeque.a(var2Lifetime30, false);
+            QuickChatParameterKind.field_b[16] = SecondaryNodeDeque.a(var2Lifetime30, false);
           }
           var2Lifetime31 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -62, "achievement_criteria,0");
           if (var2Lifetime31 != null) {
@@ -455,7 +455,7 @@ final class hg {
           }
           var2Lifetime83 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -124, "graphicscolonspace");
           if (var2Lifetime83 != null) {
-            l.field_a = SecondaryNodeDeque.a(var2Lifetime83, false);
+            ArchiveContainerSupport.field_a = SecondaryNodeDeque.a(var2Lifetime83, false);
           }
           var2Lifetime84 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -67, "nursery_slopes");
           if (var2Lifetime84 != null) {
@@ -463,7 +463,7 @@ final class hg {
           }
           var2Lifetime85 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 122, "squared_away");
           if (null != var2Lifetime85) {
-            to.field_r = SecondaryNodeDeque.a(var2Lifetime85, false);
+            LevelProgressRequestState.field_r = SecondaryNodeDeque.a(var2Lifetime85, false);
           }
           var2Lifetime86 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 117, "next_steps");
           if (null != var2Lifetime86) {
@@ -471,7 +471,7 @@ final class hg {
           }
           var2Lifetime87 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) 121, "straight_and_narrow");
           if (null != var2Lifetime87) {
-            bq.field_b = SecondaryNodeDeque.a(var2Lifetime87, false);
+            AccountAndAchievementLabels.field_b = SecondaryNodeDeque.a(var2Lifetime87, false);
           }
           var2Lifetime88 = AccountIdentifierState.loadAccountResourceGroupBytes((byte) -122, "bombing_along");
           if (var2Lifetime88 != null) {
@@ -537,7 +537,7 @@ final class hg {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         field_b = null;
         field_f = null;
         field_e = null;
@@ -551,7 +551,7 @@ final class hg {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2, int param3, Sprite[] param4) {
+    final static void drawHorizontalThreeSlice(boolean param0, int param1, int param2, int param3, Sprite[] param4) {
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;

@@ -20,7 +20,7 @@ final class AccountConnectionPhase {
         if (param0 <= 98) {
           return true;
         }
-        if (qi.field_a == this) {
+        if (PointerAndAccountState.field_a == this) {
           return true;
         }
         if (QuickChatPhrase.field_t == this) {

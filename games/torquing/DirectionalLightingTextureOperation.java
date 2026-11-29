@@ -57,7 +57,7 @@ final class DirectionalLightingTextureOperation extends TextureOperation {
           if (var15 > 255) {
             var15 = 255;
           }
-          var16 = 255 & k.field_c[((1 + var15) * var15 >> 1) + var14];
+          var16 = 255 & QuickChatParameterKind.field_c[((1 + var15) * var15 >> 1) + var14];
           var5 = var16 * var12 >> 8;
           var4 = var16 * var13 >> 8;
           var6 = 4096 * var16 >> 8;

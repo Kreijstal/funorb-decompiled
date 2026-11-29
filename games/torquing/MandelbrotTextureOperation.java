@@ -137,7 +137,7 @@ final class MandelbrotTextureOperation extends TextureOperation {
         NameSuggestionsPanel.field_F[PlayerBall.field_o] = param3;
         int var6 = param1 + param4 + param3;
         int var7 = var6 != 0 ? 1000 * param1 / var6 : 0;
-        ji.field_a[PlayerBall.field_o] = var7;
+        ClientPresentationSupport.field_a[PlayerBall.field_o] = var7;
         if (param2) {
           field_s = 26;
         }

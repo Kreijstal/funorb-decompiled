@@ -60,7 +60,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           this.showAccountCreationResult(true, (AccountServiceResult) null, (byte) 100);
           return super.advanceDialogAnimation(-7);
         }
-        AccountServiceResult var2 = ji.pollAccountCreationResult(false);
+        AccountServiceResult var2 = ClientPresentationSupport.pollAccountCreationResult(false);
         if (var2 == null) {
           if (param0 == -7) {
             return super.advanceDialogAnimation(-7);

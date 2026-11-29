@@ -80,7 +80,7 @@ final class DialogHostState {
                 param1 = TextureMetadata.field_a;
               }
               param0 = 2;
-              TextureMetadata.field_k.setAccountAndClearPassword(-78, eo.field_a);
+              TextureMetadata.field_k.setAccountAndClearPassword(-78, MembershipTextResources.field_a);
             }
             var3_int = 1;
             if (param0 == 10) {

@@ -103,9 +103,9 @@ public final class Torquing extends NetworkGameClient {
           AchievementUnlockEvent.clearStaticReferences(-36);
           IntrusiveDeque.clearStaticReferences(79);
           LogoIntroResources.clearStaticReferences(-11784);
-          ol.clearStaticReferences((byte) -51);
+          ContactCandidateSupport.clearStaticReferences((byte) -51);
           GameKeyHandler.clearStaticReferences(-51);
-          ke.clearStaticReferences(-18242);
+          RankingMetricSupport.clearStaticReferences(-18242);
           DitheredSpriteRenderer.clearStaticReferences();
           FullscreenOverlayInput.clearStaticReferences(param0 - 10);
           MenuTransitionSupport.resetStaticState(param0 - 4);
@@ -115,16 +115,16 @@ public final class Torquing extends NetworkGameClient {
           SoftwareRasterizer.clearStaticReferences();
           ResourceArchive.clearStaticReferences(param0 + 99);
           BitmapFont.clearStaticReferences();
-          l.clearStaticReferences((byte) 88);
-          qi.clearStaticReferences(104);
+          ArchiveContainerSupport.clearStaticReferences((byte) 88);
+          PointerAndAccountState.clearStaticReferences(104);
           PacketBuffer.clearBufferStatics((byte) 59);
-          km.clearStaticReferences((byte) -123);
+          ClientClock.clearStaticReferences((byte) -123);
           RankingRequestWriter.clearStaticReferences(16720);
           SpriteSheetDecoder.a((byte) 81);
           MeshTextureMappingSupport.clearStaticReferences((byte) -62);
           LocalizedTextFormatter.clearStaticReferences(-61);
           AccountFlowState.clearStaticReferences(1);
-          bq.clearStaticReferences((byte) 74);
+          AccountAndAchievementLabels.clearStaticReferences((byte) 74);
           ChatMessage.clearStaticReferences(2);
           ClientMusicState.clearStaticReferences(false);
           LevelPhysicsIntegrator.clearStaticReferences((byte) -77);
@@ -143,7 +143,7 @@ public final class Torquing extends NetworkGameClient {
           TooltipPanel.clearStaticReferences(3);
           LevelRun.clearLevelRunGlobals(-3);
           ScrollingCircleRenderer.clearStaticReferences(param0 ^ 56);
-          hj.clearStaticReferences((byte) 114);
+          IntroAnimationState.clearStaticReferences((byte) 114);
           Js5Transport.clearStaticReferences((byte) -77);
           DiskCacheWorker.a(param0 ^ 6);
           ArchiveSourceManager.clearStaticReferences(21384);
@@ -157,7 +157,7 @@ public final class Torquing extends NetworkGameClient {
           VolumeScaledPcmStream.clearStaticReferences(160);
           IndexedSpriteFactory.a(0);
           MenuSelectionInput.clearStaticReferences(-98);
-          to.a(param0 ^ 29826);
+          LevelProgressRequestState.clearLevelProgressReferences(param0 ^ 29826);
           NineSliceSprite.a(false);
           HighscoreRetrySupport.clearStaticReferences(18945);
           SceneMeshBatch.clearStaticReferences();
@@ -167,7 +167,7 @@ public final class Torquing extends NetworkGameClient {
           TriangleShadowMask.clearStaticReferences(false);
           MenuAndRankingLayout.clearStaticReferences((byte) 60);
           ShapeLineRasterizer.clearStaticReferences(20269);
-          eo.clearStaticReferences(6);
+          MembershipTextResources.clearStaticReferences(6);
           DialogHostState.clearStaticReferences(false);
           AccountDialogInput.clearStaticReferences(-127);
           PlayerBall.clearStaticReferences((byte) -97);
@@ -176,7 +176,7 @@ public final class Torquing extends NetworkGameClient {
           ArchiveIndex.resetStaticState(76);
           GzipDecompressor.resetStaticState((byte) -12);
           ArchiveSource.a((byte) 75);
-          hg.a(false);
+          TorquingTextResources.clearStaticReferences(false);
           AccountIdentifierState.clearStaticReferences(102);
           RankingRequestQueue.clearStaticReferences(-113);
           MenuScreenState.clearStaticReferences((byte) -125);
@@ -201,11 +201,11 @@ public final class Torquing extends NetworkGameClient {
           MembershipPriceTable.clearStaticReferences((byte) 120);
           SpriteBase.resetStaticState(param0 ^ -64);
           MenuLayer.clearDeclaredStaticReferences(23394);
-          de.clearStaticReferences((byte) 113);
+          IntroAndMenuResources.clearStaticReferences((byte) 113);
           TranslucentSpriteLayer.clearStaticReferences(12949);
           MeshSlotEffect.clearStaticReferences((byte) -64);
           ScrollingCircleCluster.clearStaticReferences((byte) 59);
-          ji.clearStaticReferences(param0 - 101);
+          ClientPresentationSupport.clearStaticReferences(param0 - 101);
           ProceduralTextureArchive.clearStaticReferences((byte) -98);
           LruNodeCache.clearStaticReferences(1);
           TextureMetadata.clearStaticReferences(-13524);
@@ -229,10 +229,10 @@ public final class Torquing extends NetworkGameClient {
           ArchiveRequest.releaseDeclaredStaticReferences(param0 + 252);
           AccountNameCharacterRules.resetStaticState(376);
           FullscreenStatusDialog.clearDeclaredStaticReferences(50);
-          ip.clearStaticReferences(108);
+          AppletContextSupport.clearStaticReferences(108);
           DefaultTextWidgetRenderer.clearStaticReferences(4252);
           ArchiveConnectionSupport.clearStaticReferences(47);
-          jb.a((byte) -124);
+          ContactImpulseSolver.clearStaticReferences((byte) -124);
           VertexMesh.clearStaticReferences((byte) -81);
           CubicCurveRasterizer.clearStaticReferences((byte) 39);
           LevelFileLoadState.clearStaticReferences((byte) 65);
@@ -251,7 +251,7 @@ public final class Torquing extends NetworkGameClient {
           ReflectionCheckRequest.clearStaticReferences(0);
           DelayedPcmStream.clearStaticReferences(-125);
           ByteArrayPoolSupport.a(-62);
-          oc.clearStaticReferences(false);
+          ChatFilterCounts.clearStaticReferences(false);
           CheckboxRenderer.clearStaticReferences(param0 ^ 5);
           DialWidgetRenderer.clearStaticReferences((byte) -21);
           SliderScaleRenderer.clearStaticReferences((byte) 116);
@@ -269,19 +269,19 @@ public final class Torquing extends NetworkGameClient {
           WeightedLruCache.clearStaticReferences((byte) 20);
           FixedPointTrigSupport.clearStaticReferences(-1674);
           HuffmanDecoder.clearStaticReferences(param0 + 4508);
-          ef.clearStaticReferences(param0 - 1);
+          Cp1252ExtensionTable.clearStaticReferences(param0 - 1);
           OutlinedBitmapFontFactory.clearStaticReferences((byte) -12);
           SocketConnector.clearStaticReferences(23116);
           ProxyAuthenticationRequiredException.clearStaticReferences((byte) -102);
           NanoFrameTimer.clearDeclaredStaticReferences(0);
-          mk.a(115);
+          ClientRasterState.clearStaticReferences(115);
           ContactLookupSupport.clearStaticReferences(param0 ^ 35);
           ShadowTexture.clearStaticReferences();
           LevelWorldIndex.clearStaticReferences(-126);
           FloatingLevelText.clearStaticReferences(31238);
           SceneTriangleRenderer.clearStaticReferences();
           SphericalShadowCaster.clearStaticReferences();
-          ug.clearStaticReferences(false);
+          FullscreenExitSupport.clearStaticReferences(false);
           LabeledWidgetContainer.clearStaticReferences(0);
           ValidatedTextField.resetStaticState((byte) 121);
           ContentTransitionDialog.clearDeclaredStaticReferences(0);
@@ -329,9 +329,9 @@ public final class Torquing extends NetworkGameClient {
           RangeRemapTextureOperation.clearDeclaredStaticReferences((byte) 21);
           MandelbrotTextureOperation.clearStaticReferences(-799778388);
           DirectionalLightingTextureOperation.d(param0 - 132);
-          NormalMapTextureOperation.g((byte) 115);
+          NormalMapTextureOperation.clearNormalMapStatics((byte) 115);
           PerlinNoiseTextureOperation.clearDeclaredStaticReferences((byte) -102);
-          ib.clearStaticReferences(-22719);
+          AccountDialogResources.clearStaticReferences(-22719);
           SlopeMagnitudeTextureOperation.g((byte) 109);
           CrossedWaveMaskTextureOperation.b(95);
           RandomLineTextureOperation.clearStaticReferences(127);
@@ -339,7 +339,7 @@ public final class Torquing extends NetworkGameClient {
           DirectByteStorage.clearDeclaredStaticReferences(-101);
           GrowableIntArray.clearStaticReferences(-1);
           DropTargetWidgetContainer.resetStaticState(-97);
-          k.clearStaticReferences(param0 + 98);
+          QuickChatParameterKind.clearStaticReferences(param0 + 98);
           IterableNodeHashTable.clearStaticReferences((byte) 93);
           SecondaryNodeDeque.clearStaticReferences(-83);
           CacheEntry.releaseDeclaredStaticReferences(param0 ^ -99);
@@ -347,7 +347,7 @@ public final class Torquing extends NetworkGameClient {
           ProxySocketConnector.clearStaticReferences(false);
           AppletHostSupport.clearStaticReferences(0);
           GameConnectionSetup.clearStaticReferences((byte) -28);
-          qf.clearStaticReferences(true);
+          GameServiceRequestQueue.clearStaticReferences(true);
           TrackerModuleArchiveAccess.clearStaticReferences((byte) -45);
           OutgoingPacketState.clearStaticReferences(-117);
           MenuBackdropState.clearStaticReferences(160);
@@ -372,7 +372,7 @@ public final class Torquing extends NetworkGameClient {
           IntArrayReadRequest.clearStaticReferences(13809);
           LevelCompletionUpdate.clearStaticReferences((byte) 109);
           ShadowMaskContribution.clearStaticReferences((byte) -128);
-          ii.clearStaticReferences(param0 ^ -28451);
+          LongArrayPoolEntry.clearStaticReferences(param0 ^ -28451);
           EmailAvailabilityRequest.clearStaticReferences(-108);
           AccountConnectionPhase.clearStaticReferences((byte) -55);
           DelayedIncomingPacket.clearStaticReferences((byte) 64);
@@ -390,7 +390,7 @@ public final class Torquing extends NetworkGameClient {
           WidgetVisualStyle.clearStaticReferences((byte) 123);
           PolygonShadowCaster.clearStaticReferences(106);
           ActiveSampleStreamNode.clearStaticReferences(5);
-          AccountNameAvailabilityValidator.c((byte) -124);
+          AccountNameAvailabilityValidator.clearStaticReferences((byte) -124);
           PasswordValidator.f(-99);
           EmailFormatValidator.clearDeclaredStaticReferences(0);
           ConfirmedEmailAvailabilityValidator.clearStaticReferences((byte) 17);
@@ -439,7 +439,7 @@ public final class Torquing extends NetworkGameClient {
             IntroLogoMeshLoader.queueLevelCompletionUpdate((byte) 126, 5, var5);
             var5 = (LevelCompletionUpdate) (ArchiveSourceManager.field_l.nextBackward(-24059));
           }
-          MeshSlotEffect.field_c = ip.queueAchievementStateRequest(4, -127);
+          MeshSlotEffect.field_c = AppletContextSupport.queueAchievementStateRequest(4, -127);
           DottedFocusRenderer.field_f = LevelObject.queueIntArrayRead(5, 0, 1, 0);
           if (StripePatternTextureOperation.field_w > 0) {
             CombineTextureOperation.field_s = false;
@@ -459,8 +459,8 @@ public final class Torquing extends NetworkGameClient {
         try {
           this.initializeClientServices(11, 11, false, param0 + 477, 9, 15, 10, 0);
           AudioOutput.configureAudio(22050, true, 10);
-          ShapeRasterState.field_b = AudioOutput.createOutput(ArchiveRequest.field_u, (java.awt.Component) ((Object) k.field_d), 0, 22050);
-          ResourceArchive.field_c = AudioOutput.createOutput(ArchiveRequest.field_u, (java.awt.Component) ((Object) k.field_d), 1, 1024);
+          ShapeRasterState.field_b = AudioOutput.createOutput(ArchiveRequest.field_u, (java.awt.Component) ((Object) QuickChatParameterKind.field_d), 0, 22050);
+          ResourceArchive.field_c = AudioOutput.createOutput(ArchiveRequest.field_u, (java.awt.Component) ((Object) QuickChatParameterKind.field_d), 1, 1024);
           var2 = new PcmStreamMixer();
           ResourceArchive.field_c.setRootStream(var2);
           var3 = new PcmStreamMixer();
@@ -482,7 +482,7 @@ public final class Torquing extends NetworkGameClient {
 
     private final void drawWorldProgressScreen(int param0, int param1) {
         try {
-          k.a(param1, 1);
+          QuickChatParameterKind.drawMenuGradientBackground(param1, 1);
           ScrollingCircleRenderer.drawScrollingCircleClusters(param1, true);
           StandardContentDialog.field_cb.drawFramedPanel((byte) -51, 0, 0);
           NormalMapTextureOperation.field_t[param1].drawWithAlpha(0, 0, 76);
@@ -634,7 +634,7 @@ public final class Torquing extends NetworkGameClient {
                   return false;
                 }
                 if (!ArchiveLoadStage.field_d.tryLoadGroupByName(true, "kartika13")) {
-                  IsaacPacketBuffer.setStartupProgress(2.0f, 117, MenuScreenInitializer.formatArchiveGroupLoadingProgress(17, ol.field_e, "kartika13", l.field_c, ArchiveLoadStage.field_d));
+                  IsaacPacketBuffer.setStartupProgress(2.0f, 117, MenuScreenInitializer.formatArchiveGroupLoadingProgress(17, ContactCandidateSupport.field_e, "kartika13", ArchiveContainerSupport.field_c, ArchiveLoadStage.field_d));
                   return false;
                 }
                 if (UsernameLoginCredentials.field_b.ensureIndexLoaded(-12749) &&
@@ -690,7 +690,7 @@ public final class Torquing extends NetworkGameClient {
                         IsaacPacketBuffer.setStartupProgress(20.0f, 5, AccountNameAvailabilityValidator.formatArchiveLoadingProgress(ArchiveConnectionSupport.field_a, NameSuggestionsPanel.field_D, ByteArrayPoolStorage.field_c, (byte) 113));
                         return false;
                       }
-                      IsaacPacketBuffer.setStartupProgress(19.0f, 28, MenuScreenInitializer.formatArchiveGroupLoadingProgress(param1 + 119, ol.field_e, "", l.field_c, TooltipPanel.field_l));
+                      IsaacPacketBuffer.setStartupProgress(19.0f, 28, MenuScreenInitializer.formatArchiveGroupLoadingProgress(param1 + 119, ContactCandidateSupport.field_e, "", ArchiveContainerSupport.field_c, TooltipPanel.field_l));
                       return false;
                     }
                     IsaacPacketBuffer.setStartupProgress(10.0f, -99, MenuScreenInitializer.formatArchiveGroupLoadingProgress(17, ArchiveSourceManager.field_i, "", MenuSelectionInput.field_d, RandomBlockTextureOperation.field_v));
@@ -699,7 +699,7 @@ public final class Torquing extends NetworkGameClient {
                   IsaacPacketBuffer.setStartupProgress(3.0f, -102, MenuScreenInitializer.formatArchiveGroupLoadingProgress(17, ArchiveLoadProgress.field_g, "", DottedFocusRenderer.field_c, MembershipPriceTable.field_a));
                   return false;
                 }
-                IsaacPacketBuffer.setStartupProgress(2.0f, -80, MenuScreenInitializer.formatArchiveGroupLoadingProgress(17, ol.field_e, "kartika13", l.field_c, ArchiveLoadStage.field_d));
+                IsaacPacketBuffer.setStartupProgress(2.0f, -80, MenuScreenInitializer.formatArchiveGroupLoadingProgress(17, ContactCandidateSupport.field_e, "kartika13", ArchiveContainerSupport.field_c, ArchiveLoadStage.field_d));
                 return false;
               }
               IsaacPacketBuffer.setStartupProgress(1.0f, 84, MenuScreenInitializer.formatArchiveGroupLoadingProgress(17, ArchiveSourceManager.field_i, "basic", MenuSelectionInput.field_d, ArchiveLoadStage.field_d));
@@ -752,7 +752,7 @@ public final class Torquing extends NetworkGameClient {
               MouseWheelInput.field_c[23] = UnderlinedTextRenderer.loadModelByName(MembershipPriceTable.field_a, "", "powerups/skin_atom", (byte) -123);
               MouseWheelInput.field_c[24] = UnderlinedTextRenderer.loadModelByName(MembershipPriceTable.field_a, "", "powerups/skin_orb", (byte) -124);
               MeshScalingSupport.scaleMeshToRadius(MouseWheelInput.field_c[24].field_l, (byte) 13, 31);
-              ji.a(MouseWheelInput.field_c[24].field_l, -1);
+              ClientPresentationSupport.appendHiddenMeshFace(MouseWheelInput.field_c[24].field_l, -1);
               LruNodeCache.resetFrameTimingHistory(6639);
               return false;
             }
@@ -767,7 +767,7 @@ public final class Torquing extends NetworkGameClient {
               MouseWheelInput.field_c[22] = new Model(var31);
               MouseWheelInput.field_c[23] = new Model(var31);
               MouseWheelInput.field_c[24] = new Model(var31);
-              ji.a(MouseWheelInput.field_c[24].field_l, -1);
+              ClientPresentationSupport.appendHiddenMeshFace(MouseWheelInput.field_c[24].field_l, -1);
             }
             if (null == MouseWheelInput.field_c[3]) {
               MouseWheelInput.field_c[3] = UnderlinedTextRenderer.loadModelByName(MembershipPriceTable.field_a, "", "obstacles/childs_play_block", (byte) -120);
@@ -821,7 +821,7 @@ public final class Torquing extends NetworkGameClient {
             return false;
           }
           if (ArchiveLoadStage.field_d != null) {
-            IsaacPacketBuffer.setStartupProgress(32.0f, -66, k.field_h);
+            IsaacPacketBuffer.setStartupProgress(32.0f, -66, QuickChatParameterKind.field_h);
             this.renderFrame((byte) 73);
             VolumeScaledPcmStream.field_o = ProgressMessageDialog.a(ArchiveLoadStage.field_d, "basic", "unachieved", 112);
             LoginPanel.field_J = ProgressMessageDialog.a(ArchiveLoadStage.field_d, "basic", "locked", param1 + 207);
@@ -835,7 +835,7 @@ public final class Torquing extends NetworkGameClient {
               MouseWheelInput.a(ProgressMessageDialog.a(RandomBlockTextureOperation.field_v, "", "mb_logo", 96), false);
               var34 = ProgressMessageDialog.a(RandomBlockTextureOperation.field_v, "", "mb_price_bg", 97);
               TextLineMetrics.a(var34, 10, 24, 96, 118, 37, 6, false, -2000);
-              mk.field_b.setAsRasterTarget(-101);
+              ClientRasterState.field_b.setAsRasterTarget(-101);
             }
             ArchiveLoadStage.field_d = null;
             LruNodeCache.resetFrameTimingHistory(6639);
@@ -847,18 +847,18 @@ public final class Torquing extends NetworkGameClient {
             Model.field_r.bindAsRenderTarget();
             MeshVertexNormal.field_i.drawScaledAveraged(0, 0, var3_int, var3_int);
             MeshVertexNormal.field_i = null;
-            mk.field_b.setAsRasterTarget(param1 + 4);
+            ClientRasterState.field_b.setAsRasterTarget(param1 + 4);
             ShapeRasterTextureOperation.field_t = SectorCacheStore.a("frame", -1, "", RandomBlockTextureOperation.field_v);
             DiskArchiveRequest.a(16777215, SectorCacheStore.a("frame2col", -1, "", RandomBlockTextureOperation.field_v), SectorCacheStore.a("frame2alpha", -1, "", RandomBlockTextureOperation.field_v), param1 ^ -98);
-            var35 = ip.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -123, "", "intro_components");
-            var42 = ip.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -109, "", "intro_components_shadows");
+            var35 = AppletContextSupport.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -123, "", "intro_components");
+            var42 = AppletContextSupport.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -109, "", "intro_components_shadows");
             var43 = var35[1];
             var7_ref_sm = var35[3];
             var8_ref_ia = new FramedPanelLayer(18, 142, 404, 320);
             StandardContentDialog.field_cb = var8_ref_ia;
-            MeshDataBase.field_e = ip.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -115, "", "world_text");
-            GameKeyHandler.field_a = ip.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -109, "", "world_img");
-            MenuScreen.field_d = ip.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, param1 - 17, "", "world_img_shadow");
+            MeshDataBase.field_e = AppletContextSupport.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -115, "", "world_text");
+            GameKeyHandler.field_a = AppletContextSupport.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -109, "", "world_img");
+            MenuScreen.field_d = AppletContextSupport.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, param1 - 17, "", "world_img_shadow");
             ArchiveLoadStage.field_b = new Sprite[32];
             var9_ref_int__ = new int[]{16777215, 14211288, 15000804, 10526880};
             for (var10 = 0; var10 < 8; var10++) {
@@ -896,9 +896,9 @@ public final class Torquing extends NetworkGameClient {
                 var38.trimTransparentBorders();
               }
             }
-            mk.field_b.setAsRasterTarget(param1 ^ 11);
-            ReflectionCheckRequest.field_m = ip.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -114, "", "world_title");
-            NormalMapTextureOperation.field_t = ip.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, param1 ^ 23, "", "world_title_shadows");
+            ClientRasterState.field_b.setAsRasterTarget(param1 ^ 11);
+            ReflectionCheckRequest.field_m = AppletContextSupport.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -114, "", "world_title");
+            NormalMapTextureOperation.field_t = AppletContextSupport.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, param1 ^ 23, "", "world_title_shadows");
             AlternateUsernameLoginCredentials.field_k = DelegatingCanvas.a("getready", 31094, RandomBlockTextureOperation.field_v, "");
             SceneMeshBatch.field_e = SectorCacheStore.a("sprite_textures", param1 ^ 101, "", RandomBlockTextureOperation.field_v);
             SceneMeshBatch.field_a = SectorCacheStore.a("auras", -1, "", RandomBlockTextureOperation.field_v);
@@ -907,13 +907,13 @@ public final class Torquing extends NetworkGameClient {
               var41 = var40[var11_int];
               var41.normalizeCanvas();
             }
-            hj.field_c = var43;
+            IntroAnimationState.field_c = var43;
             VertexMesh.field_l = var35[2].toRgbSprite();
             AlphaWidgetContainer.field_F = new TranslucentSpriteLayer(var42[2], 0, 0, 76);
             SelectiveColorScaleTextureOperation.field_w = var35[4].toRgbSprite();
             ResourceArchive.field_j = var35[0].toRgbSprite();
             SingleChildWidgetContainer.field_B = new TranslucentSpriteLayer(var42[0], 0, 0, 76);
-            jb.field_b = var8_ref_ia;
+            ContactImpulseSolver.field_b = var8_ref_ia;
             AchievementStateRequest.field_l = var7_ref_sm;
             DiagonalTileMaskTextureOperation.field_w = ProgressMessageDialog.a(RandomBlockTextureOperation.field_v, "", "dashboard", 106);
             VolumeScaledPcmStream.field_n = ProgressMessageDialog.a(RandomBlockTextureOperation.field_v, "", "shieldIcon", 105);
@@ -954,13 +954,13 @@ public final class Torquing extends NetworkGameClient {
             ArchiveClientState.field_a[10] = new MenuLayer[]{(MenuLayer) ((Object) StandardContentDialog.field_cb), (MenuLayer) ((Object) new TranslucentSpriteLayer(var42[0], 0, 0, 76)), LevelRun.createIndexedSpriteLayer(var35[0], param1 + 41), (MenuLayer) ((Object) new TranslucentSpriteLayer(MenuScreen.field_d[1], 0, 0, 76)), LevelRun.createIndexedSpriteLayer(GameKeyHandler.field_a[1], 108)};
             ArchiveClientState.field_a[11] = new MenuLayer[]{(MenuLayer) ((Object) new FramedPanelLayer(11, 11, 618, 122)), (MenuLayer) ((Object) new FramedPanelLayer(11, 139, 209, 330)), (MenuLayer) ((Object) new FramedPanelLayer(226, 139, 403, 242))};
             MeshTextureMappingSupport.field_a = SectorCacheStore.a("menu_items_recol", -1, "", RandomBlockTextureOperation.field_v);
-            ValidationStatusWidget.field_L = ip.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, param1 ^ 31, "", "death_text");
+            ValidationStatusWidget.field_L = AppletContextSupport.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, param1 ^ 31, "", "death_text");
             ShapeRasterState.field_c = new IndexedSprite[3];
             ShapeRasterState.field_c[1] = DelegatingCanvas.a("death_time", 31094, RandomBlockTextureOperation.field_v, "");
             ShapeRasterState.field_c[0] = MenuScreenState.copyIndexedSpriteWithOffset(-173, FullscreenStatusDialog.bitwiseXor((int) param1, 101), GameKeyHandler.field_a[2], 43);
             ShapeRasterState.field_c[2] = MenuScreenState.copyIndexedSpriteWithOffset(-194, -1, GameKeyHandler.field_a[6], -34);
             DelayedPcmStream.field_p = ProgressMessageDialog.a(RandomBlockTextureOperation.field_v, "", "scrolled_instructions_keys", param1 + 186);
-            AccountRequestState.field_a = ip.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -116, "", "mb_screenshots");
+            AccountRequestState.field_a = AppletContextSupport.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -116, "", "mb_screenshots");
             TriangleRasterizer.setTextureProvider(new CachedTextureProvider(NameSuggestionsPanel.field_D, NoisePermutationEntry.field_q, RandomBlockTextureOperation.field_v, 6, false));
             AchievementUnlockEvent.field_n = SectorCacheStore.a("achievements_lrg", param1 + 101, "", RandomBlockTextureOperation.field_v);
             var46 = ProgressMessageDialog.a(RandomBlockTextureOperation.field_v, "", "glass", 89);
@@ -1111,13 +1111,13 @@ public final class Torquing extends NetworkGameClient {
               }
             }
             LevelWorldIndex.field_a = new int[var9];
-            hg.field_d = new int[var9];
-            mk.field_c = new int[StandardContentDialog.field_ab.length];
+            TorquingTextResources.field_d = new int[var9];
+            ClientRasterState.field_c = new int[StandardContentDialog.field_ab.length];
             var11_intLifetime1Lifetime1 = 0;
             for (var8Lifetime3 = 0; StandardContentDialog.field_ab.length > var8Lifetime3; var8Lifetime3++) {
-              mk.field_c[var8Lifetime3] = var11_intLifetime1Lifetime1;
+              ClientRasterState.field_c[var8Lifetime3] = var11_intLifetime1Lifetime1;
               for (var12_intLifetime1 = 0; var12_intLifetime1 < StandardContentDialog.field_ab[var8Lifetime3]; var12_intLifetime1++) {
-                hg.field_d[var11_intLifetime1Lifetime1] = var12_intLifetime1;
+                TorquingTextResources.field_d[var11_intLifetime1Lifetime1] = var12_intLifetime1;
                 incrementValue$1 = var11_intLifetime1Lifetime1;
                 var11_intLifetime1Lifetime1++;
                 LevelWorldIndex.field_a[incrementValue$1] = var8Lifetime3;
@@ -1189,14 +1189,14 @@ public final class Torquing extends NetworkGameClient {
                 discarded$4 = var13_ref.append((char) var16);
               }
             }
-            hg.field_d = new int[var10Lifetime1];
+            TorquingTextResources.field_d = new int[var10Lifetime1];
             LevelWorldIndex.field_a = new int[var10Lifetime1];
-            mk.field_c = new int[StandardContentDialog.field_ab.length];
+            ClientRasterState.field_c = new int[StandardContentDialog.field_ab.length];
             var15Lifetime1Lifetime1 = 0;
             for (var9Lifetime1Lifetime2 = 0; StandardContentDialog.field_ab.length > var9Lifetime1Lifetime2; var9Lifetime1Lifetime2++) {
-              mk.field_c[var9Lifetime1Lifetime2] = var15Lifetime1Lifetime1;
+              ClientRasterState.field_c[var9Lifetime1Lifetime2] = var15Lifetime1Lifetime1;
               for (var16Lifetime1 = 0; var16Lifetime1 < StandardContentDialog.field_ab[var9Lifetime1Lifetime2]; var16Lifetime1++) {
-                hg.field_d[var15Lifetime1Lifetime1] = var16Lifetime1;
+                TorquingTextResources.field_d[var15Lifetime1Lifetime1] = var16Lifetime1;
                 incrementValue$3 = var15Lifetime1Lifetime1;
                 var15Lifetime1Lifetime1++;
                 LevelWorldIndex.field_a[incrementValue$3] = var9Lifetime1Lifetime2;
@@ -1218,16 +1218,16 @@ public final class Torquing extends NetworkGameClient {
                 var4_ref = var4_ref.field_m;
                 continue;
               }
-              IsaacPacketBuffer.setStartupProgress((float)(var3_intLifetime2 * 60 / hg.field_d.length + 40), 51, StripedProgressWidget.field_D + " - " + 100 * var3_intLifetime2 / hg.field_d.length + "%");
+              IsaacPacketBuffer.setStartupProgress((float)(var3_intLifetime2 * 60 / TorquingTextResources.field_d.length + 40), 51, StripedProgressWidget.field_D + " - " + 100 * var3_intLifetime2 / TorquingTextResources.field_d.length + "%");
               return false;
             }
-            ol.field_f = new Level[var3_intLifetime2];
+            ContactCandidateSupport.field_f = new Level[var3_intLifetime2];
             var3_intLifetime2 = 0;
             var4_refLifetime1 = DirectByteStorage.field_d;
             while (var4_refLifetime1 != null) {
               incrementValue$5 = var3_intLifetime2;
               var3_intLifetime2++;
-              ol.field_f[incrementValue$5] = var4_refLifetime1;
+              ContactCandidateSupport.field_f[incrementValue$5] = var4_refLifetime1;
               var4_refLifetime1 = var4_refLifetime1.field_m;
             }
             if (TriangleRasterizer.field_a[0] == 0) {
@@ -1247,7 +1247,7 @@ public final class Torquing extends NetworkGameClient {
             LruNodeCache.resetFrameTimingHistory(6639);
             return false;
           }
-          if (null == hg.field_b) {
+          if (null == TorquingTextResources.field_b) {
             TiledSpriteTextureOperation.d(param1 ^ 1339942777);
             DelayedPcmStream.field_p = null;
             LruNodeCache.resetFrameTimingHistory(param1 + 6741);
@@ -1296,7 +1296,7 @@ public final class Torquing extends NetworkGameClient {
         int var13 = 0;
         var13 = field_u;
         try {
-          var2_long = km.correctedCurrentTimeMillis(-1);
+          var2_long = ClientClock.correctedCurrentTimeMillis(-1);
           PacketReceiveState.field_b = PacketReceiveState.field_b + 1;
           RotationQuaternion.tickQueuedNotifications(0);
           var4 = 0;
@@ -1561,7 +1561,7 @@ public final class Torquing extends NetworkGameClient {
             }
           } else {
             TextureOperation.a(75);
-            if (hj.field_b) {
+            if (IntroAnimationState.field_b) {
               SpriteBase.field_h = -1;
             }
           }
@@ -1569,7 +1569,7 @@ public final class Torquing extends NetworkGameClient {
             this.drawWorldProgressScreen(-99, 74);
           }
           if (SpriteBase.field_h != 0) {
-            if (-var2_long + km.correctedCurrentTimeMillis(param0 ^ 107) >= 2L) {
+            if (-var2_long + ClientClock.correctedCurrentTimeMillis(param0 ^ 107) >= 2L) {
               return;
             }
             LruNodeCache.resetFrameTimingHistory(param0 + 6747);
@@ -1623,7 +1623,7 @@ public final class Torquing extends NetworkGameClient {
         RuntimeException var2 = null;
         var4 = field_u;
         try {
-          oe.setTargetFrameRate(50, (byte) 44);
+          FrameTimingSupport.setTargetFrameRate(50, (byte) 44);
           IndexedSpriteFactory.a(50, (byte) 80);
           TextHotspotBounds.a(50, -128);
           BufferedSocket.c(-101);
@@ -1665,7 +1665,7 @@ public final class Torquing extends NetworkGameClient {
           if (null != TranslucentSpriteLayer.field_i) {
             stackIn_5_0 = TranslucentSpriteLayer.field_i;
           } else {
-            stackIn_5_0 = k.field_d;
+            stackIn_5_0 = QuickChatParameterKind.field_d;
           }
           var2 = stackIn_5_0;
           if (DisplayMode.a(-1)) {
@@ -1683,11 +1683,11 @@ public final class Torquing extends NetworkGameClient {
               stackIn_12_0 = stackIn_9_0;
               stackIn_12_1 = true;
             }
-            ii.drawStartupScreen((java.awt.Canvas) (stackIn_12_0), stackIn_12_1, (byte) -19);
+            LongArrayPoolEntry.drawStartupScreen((java.awt.Canvas) (stackIn_12_0), stackIn_12_1, (byte) -19);
             return;
           }
           if (!CombineTextureOperation.field_s) {
-            ji.drawStartupProgressFrame((byte) -99, (java.awt.Canvas) (var2));
+            ClientPresentationSupport.drawStartupProgressFrame((byte) -99, (java.awt.Canvas) (var2));
             return;
           }
           if (null == MeshSlotEffect.field_c &&
@@ -1715,8 +1715,8 @@ public final class Torquing extends NetworkGameClient {
                   var4 = var5 / 2 - 32;
                 }
                 AchievementUnlockEvent.field_n[var3_ref_tj.field_k].drawQuarterSize(8, var4);
-                MatchingFieldValidator.field_m.drawString(k.field_b[var3_ref_tj.field_k], 48, var4 + MatchingFieldValidator.field_m.field_x, 0, -1);
-                FullscreenStatusDialog.field_N.drawString(k.field_b[var3_ref_tj.field_k], 48, var4 + MatchingFieldValidator.field_m.field_x, 16777215, -1);
+                MatchingFieldValidator.field_m.drawString(QuickChatParameterKind.field_b[var3_ref_tj.field_k], 48, var4 + MatchingFieldValidator.field_m.field_x, 0, -1);
+                FullscreenStatusDialog.field_N.drawString(QuickChatParameterKind.field_b[var3_ref_tj.field_k], 48, var4 + MatchingFieldValidator.field_m.field_x, 16777215, -1);
               }
             }
             if (param0 != 73) {
@@ -1741,7 +1741,7 @@ public final class Torquing extends NetworkGameClient {
             return;
           }
           IsaacPacketBuffer.setStartupProgress(100.0f, 11, AccountValidationSupport.field_d);
-          ji.drawStartupProgressFrame((byte) -99, (java.awt.Canvas) (var2));
+          ClientPresentationSupport.drawStartupProgressFrame((byte) -99, (java.awt.Canvas) (var2));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1757,7 +1757,7 @@ public final class Torquing extends NetworkGameClient {
         Level var4 = null;
         try {
           var3_int = LevelWorldIndex.field_a[param0];
-          k.a(var3_int, 1);
+          QuickChatParameterKind.drawMenuGradientBackground(var3_int, 1);
           ScrollingCircleRenderer.drawScrollingCircleClusters(var3_int, true);
           StandardContentDialog.field_cb.drawFramedPanel((byte) 90, 0, 0);
           NormalMapTextureOperation.field_t[var3_int].drawWithAlpha(0, 0, 76);
@@ -1777,7 +1777,7 @@ public final class Torquing extends NetworkGameClient {
             var4.field_e = dupTemp$0;
             var5 = dupTemp$0;
             var5.addFlexibleVerticalSpace((byte) -59, 30);
-            var5.appendCenteredText(false, LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + var3_int), Integer.toString(hg.field_d[param0] + 1)}, 0, HighscorePlayerNameEntry.field_b));
+            var5.appendCenteredText(false, LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + var3_int), Integer.toString(TorquingTextResources.field_d[param0] + 1)}, 0, HighscorePlayerNameEntry.field_b));
             var5.addFlexibleVerticalSpace((byte) -50, 40);
             this.populateLevelDescription(0, var4, var5);
             var5.addVerticalSpace(30, AlternateUsernameLoginCredentials.field_k.field_d, 111);
@@ -1816,7 +1816,7 @@ public final class Torquing extends NetworkGameClient {
           ShapeRasterState.field_b.serviceOutput();
           if (TranslucentSpriteLayer.field_i != null &&
             TranslucentSpriteLayer.field_i.focusLost) {
-            ug.a(-95);
+            FullscreenExitSupport.restoreCanvasAfterFullscreen(-95);
             ShapeRasterTextureOperation.b(-23658);
           }
           stackIn_9_1 = 23;
@@ -1847,7 +1847,7 @@ public final class Torquing extends NetworkGameClient {
                             PacketReceiveState.field_b = 0;
                           }
                         } else {
-                          ug.a(-114);
+                          FullscreenExitSupport.restoreCanvasAfterFullscreen(-114);
                         }
                       } else {
                         ColorGradientTextureOperation.a(true, MatchingFieldValidator.field_m.field_x, (Sprite[]) null, 0, FullscreenStatusDialog.field_Q, 0, (Sprite[]) null, 3, 320, 0, MatchingFieldValidator.field_m.field_x * 3 / 2, 240);
@@ -1867,10 +1867,10 @@ public final class Torquing extends NetworkGameClient {
                       if (var3 == 1 ||
                         var3 == 2) {
                         if (TranslucentSpriteLayer.field_i != null) {
-                          ug.a(-113);
+                          FullscreenExitSupport.restoreCanvasAfterFullscreen(-113);
                         }
                         if (var3 == 2) {
-                          to.openQuitPage(ip.getCurrentApplet(param0 + 39), -97);
+                          LevelProgressRequestState.openQuitPage(AppletContextSupport.getCurrentApplet(param0 + 39), -97);
                         }
                       }
                     }
@@ -2001,7 +2001,7 @@ public final class Torquing extends NetworkGameClient {
             this.dispatchCommonPacket((byte) -117);
           }
           DropTargetWidgetContainer.flushOutgoingClientPackets((byte) -115, 0);
-          if (mk.a((byte) 38)) {
+          if (ClientRasterState.shouldPollDisconnectedDialog((byte) 38)) {
             var3Lifetime2 = this.reconnectAndResendRequests(118);
             if (var3Lifetime2 == 2 && (SpriteBase.field_h != -1 ||
               NineSliceSprite.field_c != -1)) {
@@ -2022,7 +2022,7 @@ public final class Torquing extends NetworkGameClient {
           return;
         }
         try {
-          k.a(param1, 1);
+          QuickChatParameterKind.drawMenuGradientBackground(param1, 1);
           ScrollingCircleRenderer.drawScrollingCircleClusters(param1, true);
           StandardContentDialog.field_cb.drawFramedPanel((byte) -40, 0, 0);
           NormalMapTextureOperation.field_t[param1].drawWithAlpha(0, 0, 76);
@@ -2049,7 +2049,7 @@ public final class Torquing extends NetworkGameClient {
             field_x = 119;
           }
           if (0 == SpriteBase.field_h) {
-            k.a(0, 1);
+            QuickChatParameterKind.drawMenuGradientBackground(0, 1);
             ScrollingCircleRenderer.drawScrollingCircleClusters(0, true);
             MenuTransitionSupport.drawTitleMenuTransition((byte) -118);
             return;
@@ -2116,7 +2116,7 @@ public final class Torquing extends NetworkGameClient {
               FixedPointTrigSupport.field_b.renderLevelRun(false);
             }
             if (GzipDecompressor.field_b > var2_int) {
-              mk.field_b.setAsRasterTarget(-86);
+              ClientRasterState.field_b.setAsRasterTarget(-86);
               DitheredSpriteRenderer.drawRgbSpriteWithDither(var2_int, AccountRequestState.field_b, 0, 0, DitheredSpriteRenderer.field_a);
             }
           }
@@ -2137,7 +2137,7 @@ public final class Torquing extends NetworkGameClient {
             ShapeRasterState.field_b.dispose();
           }
           if (TranslucentSpriteLayer.field_i != null) {
-            ug.a(-120);
+            FullscreenExitSupport.restoreCanvasAfterFullscreen(-120);
           }
           int var2_int = -39 % ((param0 - 75) / 50);
           FlipTextureOperation.b(0);
@@ -2246,7 +2246,7 @@ public final class Torquing extends NetworkGameClient {
         var8 = field_u;
         try {
           DirectionalLightingTextureOperation.field_s = VoronoiTextureOperation.a(UsernameLoginCredentials.field_b, ArchiveLoadStage.field_d, "kartika13", "", 255);
-          var9 = ip.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -119, "", "smallfont");
+          var9 = AppletContextSupport.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -119, "", "smallfont");
           var20 = TooltipPanel.field_l.getFileByName(param0 - 116, "smallfont", "");
           FullscreenStatusDialog.field_N = CheckboxWidget.buildIndexedGlyphFont(var9, 256, var20);
           MatchingFieldValidator.field_m = PasswordFieldRenderer.buildTrimmedAlphaBitmapFont(var9, -1, var20);
@@ -2282,7 +2282,7 @@ public final class Torquing extends NetworkGameClient {
           FullscreenStatusDialog.field_Q.field_O[10][5] = 6710886;
           FullscreenStatusDialog.field_Q.field_O[10][4] = 4473924;
           FullscreenStatusDialog.field_Q.field_O[10][1] = 16750848;
-          var5 = ip.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -121, "", "minifont");
+          var5 = AppletContextSupport.loadIndexedSpritesByName(RandomBlockTextureOperation.field_v, -121, "", "minifont");
           var21 = TooltipPanel.field_l.getFileByName(-114, "minifont", "");
           MeshVertexNormal.field_c = CheckboxWidget.buildIndexedGlyphFont(var5, 256, var21);
           CubicCurveRasterizer.field_c = OutlinedBitmapFontFactory.buildOutlinedBitmapFont(1579032, new int[]{4473924, 8421504}, var21, true, var5);
@@ -2316,7 +2316,7 @@ public final class Torquing extends NetworkGameClient {
         }
         try {
           if (null != RandomLineTextureOperation.field_z) {
-            hg.a((byte) -77, RandomLineTextureOperation.field_z);
+            TorquingTextResources.loadLocalizedGameText((byte) -77, RandomLineTextureOperation.field_z);
             RandomLineTextureOperation.field_z = null;
             LruNodeCache.resetFrameTimingHistory(6639);
           }

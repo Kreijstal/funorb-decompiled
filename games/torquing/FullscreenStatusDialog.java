@@ -42,7 +42,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 var3 = ThresholdTextureOperation.field_v;
               }
             } else {
-              if (param1 == ip.field_b) {
+              if (param1 == AppletContextSupport.field_b) {
                 var3 = AccountServiceResult.field_c;
                 this.height = this.height + 30;
               }
@@ -135,7 +135,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           }
           for (var5Lifetime1 = 0; var5Lifetime1 < 255; var5Lifetime1++) {
             var6 = -var5Lifetime1 + 255;
-            var7 = RadialSelectorWidget.a(var6, (byte) 124, var4);
+            var7 = RadialSelectorWidget.nextBoundedRandomInt(var6, (byte) 124, var4);
             var8 = var11[var7];
             var3[var7] = var11[var6];
             var3[511 - var5Lifetime1] = (byte) var8;

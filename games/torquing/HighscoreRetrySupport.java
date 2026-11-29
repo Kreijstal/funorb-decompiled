@@ -4,7 +4,7 @@
 final class HighscoreRetrySupport {
     private static int[] field_b;
     static AccountRequestState field_c;
-    static k field_a;
+    static QuickChatParameterKind field_a;
     static String field_d;
 
     final static long reverseLongBits(long param0, int param1) {
@@ -22,7 +22,7 @@ final class HighscoreRetrySupport {
           param0 = (~var3 & param0) << 1 | (var3 & param0) >>> 1;
           return param0;
         }
-        field_a = (k) null;
+        field_a = (QuickChatParameterKind) null;
         param0 = (~var3 & param0) << 4 | (var3 & param0) >>> 4;
         var3 = var3 >>> 2 ^ var3;
         param0 = (param0 & var3) >>> 2 | (~var3 & param0) << 2;
@@ -93,6 +93,6 @@ final class HighscoreRetrySupport {
         }
         field_c = new AccountRequestState();
         field_d = "Enter the name you'd prefer. This is the name displayed to other players.";
-        field_a = new k(12, 0, 1, 0);
+        field_a = new QuickChatParameterKind(12, 0, 1, 0);
     }
 }

@@ -49,7 +49,7 @@ final class IntHashTable {
                 return stackIn_9_0;
               }
             }
-            if (ef.field_a == TextHotspotBounds.field_o) {
+            if (Cp1252ExtensionTable.field_a == TextHotspotBounds.field_o) {
               if (!param3) {
                 LevelEntity.field_i = AgeValidator.createCredentialsFromLoginInput(param1, param0, 130, false);
               }
@@ -61,30 +61,30 @@ final class IntHashTable {
               OutgoingPacketState.field_d.writeByte(90, 14);
               OutgoingPacketState.field_d.writeByte(90, LevelEntity.field_i.getCredentialKind(false).field_a);
               DropTargetWidgetContainer.flushOutgoingClientPackets((byte) -122, -1);
-              ef.field_a = StrongCacheEntry.field_v;
+              Cp1252ExtensionTable.field_a = StrongCacheEntry.field_v;
             }
-            if (StrongCacheEntry.field_v == ef.field_a &&
+            if (StrongCacheEntry.field_v == Cp1252ExtensionTable.field_a &&
               BufferedSocket.a(1, 0)) {
               var6_intLifetime1 = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
               if (0 != var6_intLifetime1) {
                 PacketReceiveState.field_a = -1;
-                ef.field_a = DialWidgetRenderer.field_e;
+                Cp1252ExtensionTable.field_a = DialWidgetRenderer.field_e;
                 AchievementUnlockState.field_e = var6_intLifetime1;
               }
               if (0 == var6_intLifetime1 ||
                 var9 != 0) {
-                ef.field_a = ContentTransitionDialog.field_U;
+                Cp1252ExtensionTable.field_a = ContentTransitionDialog.field_U;
               }
               ScaledVectorShape.field_d.position = 0;
             }
-            if (ContentTransitionDialog.field_U == ef.field_a &&
+            if (ContentTransitionDialog.field_U == Cp1252ExtensionTable.field_a &&
               BufferedSocket.a(8, 0)) {
               PasswordValidator.field_l = ScaledVectorShape.field_d.readLong(48);
               ScaledVectorShape.field_d.position = 0;
               LoginRequestBuilder.buildLoginRequest(LevelEntity.field_i, param5, param3, 19, param4);
-              ef.field_a = qi.field_a;
+              Cp1252ExtensionTable.field_a = PointerAndAccountState.field_a;
             }
-            if (ef.field_a == qi.field_a &&
+            if (Cp1252ExtensionTable.field_a == PointerAndAccountState.field_a &&
               BufferedSocket.a(1, 0)) {
               var6_intLifetime2 = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
               AchievementUnlockState.field_e = var6_intLifetime2;
@@ -98,18 +98,18 @@ final class IntHashTable {
                   stackIn_51_0 = var6_intLifetime2;
                   return stackIn_51_0;
                 }
-                ef.field_a = DialWidgetRenderer.field_e;
+                Cp1252ExtensionTable.field_a = DialWidgetRenderer.field_e;
                 PacketReceiveState.field_a = -1;
                 if (var9 != 0) {
-                  ef.field_a = QuickChatPhrase.field_t;
+                  Cp1252ExtensionTable.field_a = QuickChatPhrase.field_t;
                   PacketReceiveState.field_a = -1;
                 }
               } else {
-                ef.field_a = QuickChatPhrase.field_t;
+                Cp1252ExtensionTable.field_a = QuickChatPhrase.field_t;
                 PacketReceiveState.field_a = -1;
               }
             }
-            if (QuickChatPhrase.field_t == ef.field_a &&
+            if (QuickChatPhrase.field_t == Cp1252ExtensionTable.field_a &&
               IncomingPacketSupport.isIncomingPayloadReady(2)) {
               ShapeRasterState.field_e = ScaledVectorShape.field_d.readLong(param2 + 44);
               MarkerSliderWidget.field_E = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
@@ -124,8 +124,8 @@ final class IntHashTable {
                 stackIn_71_0 = (0 != (4 & var7));
                 PacketBuffer.field_l = stackIn_71_0;
                 stackIn_75_0 = ((var7 & 8) != 0);
-                qi.field_c = stackIn_75_0;
-                if (!qi.field_c) {
+                PointerAndAccountState.field_c = stackIn_75_0;
+                if (!PointerAndAccountState.field_c) {
                 }
               }
               boolean decompiledFrameCompleted0 = true;
@@ -149,27 +149,27 @@ final class IntHashTable {
                 IntrusiveDequeCursor.field_e = ScaledVectorShape.field_d.readString((byte) 126);
                 AchievementUnlockEvent.field_j = AccountNameNormalizer.normalizeAccountName((CharSequence) ((Object) IntrusiveDequeCursor.field_e), param2 + 82);
                 MeshDataBase.field_c = ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
-                ef.field_a = InheritedWidgetStyle.field_cb;
+                Cp1252ExtensionTable.field_a = InheritedWidgetStyle.field_cb;
               }
               if (LevelEntity.field_i.getCredentialKind(false) != ResizableModalDialog.field_J) {
-                if (LevelEntity.field_i.getCredentialKind(false) == hg.field_f) {
-                  IntArrayReadRequest.field_l.rememberLoginMethod(ip.getCurrentApplet(param2 ^ 18), false);
+                if (LevelEntity.field_i.getCredentialKind(false) == TorquingTextResources.field_f) {
+                  IntArrayReadRequest.field_l.rememberLoginMethod(AppletContextSupport.getCurrentApplet(param2 ^ 18), false);
                   if (var9 != 0) {
-                    RangeRemapTextureOperation.field_u.rememberLoginMethod(ip.getCurrentApplet(param2 - 18), false);
+                    RangeRemapTextureOperation.field_u.rememberLoginMethod(AppletContextSupport.getCurrentApplet(param2 - 18), false);
                   }
                 }
               } else {
-                RangeRemapTextureOperation.field_u.rememberLoginMethod(ip.getCurrentApplet(param2 - 18), false);
+                RangeRemapTextureOperation.field_u.rememberLoginMethod(AppletContextSupport.getCurrentApplet(param2 - 18), false);
               }
               TrackerModule.field_J = false;
               if (null != var6) {
-                ColorRowCache.writeAppletSettingsCookie((byte) -75, var6, ip.getCurrentApplet(9));
+                ColorRowCache.writeAppletSettingsCookie((byte) -75, var6, AppletContextSupport.getCurrentApplet(9));
               }
               regionExit1: {
                 if (!(StripePatternTextureOperation.field_w <= 0) ||
                   PacketBuffer.field_l) {
                   try {
-                    JavaScriptBridge.callWithArguments(ip.getCurrentApplet(param2 - 18), new Object[]{TextLineMetrics.decodeBase37DisplayName((byte) -87, ShapeRasterState.field_e)}, 28989, "zap");
+                    JavaScriptBridge.callWithArguments(AppletContextSupport.getCurrentApplet(param2 - 18), new Object[]{TextLineMetrics.decodeBase37DisplayName((byte) -87, ShapeRasterState.field_e)}, 28989, "zap");
                     decompiledRegionSelector0 = 0;
                   } catch (java.lang.Throwable decompiledCaughtParameter0) {
                     decompiledCaughtException = decompiledCaughtParameter0;
@@ -185,7 +185,7 @@ final class IntHashTable {
                   }
                 }
                 try {
-                  JavaScriptBridge.callWithoutArguments(ip.getCurrentApplet(9), (byte) -85, "unzap");
+                  JavaScriptBridge.callWithoutArguments(AppletContextSupport.getCurrentApplet(9), (byte) -85, "unzap");
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
@@ -207,7 +207,7 @@ final class IntHashTable {
               stackIn_118_0 = AchievementUnlockState.field_e;
               return stackIn_118_0;
             }
-            if (DialWidgetRenderer.field_e == ef.field_a &&
+            if (DialWidgetRenderer.field_e == Cp1252ExtensionTable.field_a &&
               IncomingPacketSupport.isIncomingPayloadReady(2)) {
               TrackerModuleArchiveAccess.closeAccountSocket(true);
               if (7 == AchievementUnlockState.field_e &&
@@ -407,8 +407,8 @@ final class IntHashTable {
           var21 = -param3[0] + param4[0];
           var22 = param4[1] - param3[1];
           var23 = -param3[2] + param4[2];
-          var9 = var23 * param3[5] + (var21 * param3[3] + param3[4] * var22) >> -oe.field_b + 16;
-          var10 = param3[8] * var23 + (param3[7] * var22 + param3[6] * var21) >> -oe.field_b + 16;
+          var9 = var23 * param3[5] + (var21 * param3[3] + param3[4] * var22) >> -FrameTimingSupport.field_b + 16;
+          var10 = param3[8] * var23 + (param3[7] * var22 + param3[6] * var21) >> -FrameTimingSupport.field_b + 16;
           var11 = param3[9] * var21 - (-(var22 * param3[10]) - var23 * param3[11]) >> 16;
           if (param1 != -77) {
             IntHashTable.a(96);
@@ -421,8 +421,8 @@ final class IntHashTable {
               var24 = param0.vertexX[var23];
               var25 = param0.vertexY[var23];
               var26 = param0.vertexZ[var23];
-              var27 = var9 + (var15 * var25 + var12 * var24 + var26 * var18 >> 16 - oe.field_b);
-              var28 = var10 + (var25 * var16 + (var24 * var13 + var19 * var26) >> 16 - oe.field_b);
+              var27 = var9 + (var15 * var25 + var12 * var24 + var26 * var18 >> 16 - FrameTimingSupport.field_b);
+              var28 = var10 + (var25 * var16 + (var24 * var13 + var19 * var26) >> 16 - FrameTimingSupport.field_b);
               var29 = (var26 * var20 + var25 * var17 + var14 * var24 >> 16) + var11;
               stackIn_62_0 = var29;
               stackIn_62_1 = 50;
@@ -456,8 +456,8 @@ final class IntHashTable {
                 LevelPhysicsIntegrator.field_b[var23] = -2147483648;
               }
               if (param6) {
-                MeshTextureMappingSupport.field_c[var23] = var27 >> oe.field_b;
-                MeshScalingSupport.field_a[var23] = var28 >> oe.field_b;
+                MeshTextureMappingSupport.field_c[var23] = var27 >> FrameTimingSupport.field_b;
+                MeshScalingSupport.field_a[var23] = var28 >> FrameTimingSupport.field_b;
                 ShadowMaskContribution.field_k[var23] = var29;
               }
               var23++;
@@ -708,9 +708,9 @@ final class IntHashTable {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
         try {
-          km.resetAccountFlowState(30);
+          ClientClock.resetAccountFlowState(30);
           DialogHostState.field_a.closeAllDialogs(63);
-          TextureMetadata.field_k = new LoginPanel(eo.field_a, (String) null, LocalizedTextFormatter.field_a, param0, param2);
+          TextureMetadata.field_k = new LoginPanel(MembershipTextResources.field_a, (String) null, LocalizedTextFormatter.field_a, param0, param2);
           if (param3 != 4805) {
             IntHashTable.projectMeshAndBucketFaces((VertexMesh) null, (byte) 25, false, (int[]) null, (int[]) null, false, true);
           }

@@ -65,7 +65,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         Throwable decompiledCaughtException = null;
         try {
           try {
-            var9 = k.field_d.getGraphics();
+            var9 = QuickChatParameterKind.field_d.getGraphics();
             if (IntHashTable.field_d == null) {
               IntHashTable.field_d = new java.awt.Font("Helvetica", 1, 13);
             }
@@ -78,7 +78,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
             }
             try {
               if (VertexMesh.field_u == null) {
-                VertexMesh.field_u = k.field_d.createImage(304, 34);
+                VertexMesh.field_u = QuickChatParameterKind.field_d.createImage(304, 34);
               }
               var10 = VertexMesh.field_u.getGraphics();
               var10.setColor(param1);
@@ -117,7 +117,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
             var5 = (Exception) (Object) decompiledCaughtException;
-            k.field_d.repaint();
+            QuickChatParameterKind.field_d.repaint();
             return;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter2) {

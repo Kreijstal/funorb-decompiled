@@ -68,7 +68,7 @@ final class ColorCacheRow extends IntrusiveNode {
               NormalMapTextureOperation.field_z[var5] = MeshVertexNormal.field_e[var5];
             }
             NormalMapTextureOperation.field_z[-3 + var4] = "";
-            NormalMapTextureOperation.field_z[-2 + var4] = ol.field_b;
+            NormalMapTextureOperation.field_z[-2 + var4] = ContactCandidateSupport.field_b;
             ProgressMessageDialog.field_Z[var4 - 2] = 0;
             IndexedSpriteLayer.field_e[0] = 4;
             NormalMapTextureOperation.field_z[var4 - 1] = ShapeRasterState.field_i;
@@ -95,7 +95,7 @@ final class ColorCacheRow extends IntrusiveNode {
               if (!ArchiveRequest.field_u.privilegedTasksEnabled) {
                 var3_int = ThemedButtonRenderer.wrapTextToBalancedLines(MeshVertexNormal.field_e, ArchiveSourceManager.field_e, field_j, 115, ScaledLine.field_h);
               } else {
-                var3_int = ThemedButtonRenderer.wrapTextToBalancedLines(MeshVertexNormal.field_e, ArchiveSourceManager.field_e, field_j, 84, hj.field_a);
+                var3_int = ThemedButtonRenderer.wrapTextToBalancedLines(MeshVertexNormal.field_e, ArchiveSourceManager.field_e, field_j, 84, IntroAnimationState.field_a);
               }
               var4 = 2 + var3_int;
               NormalMapTextureOperation.field_z = new String[var4];
@@ -165,9 +165,9 @@ final class ColorCacheRow extends IntrusiveNode {
             }
             ArchiveIndex.field_k = new String[var4];
             ArrayBlockSupport.copyObjectRange(MeshVertexNormal.field_e, 0, ArchiveIndex.field_k, 0, var4);
-            ib.field_c = new String[-1 - var4 + var3_int];
-            ArrayBlockSupport.copyObjectRange(MeshVertexNormal.field_e, var4 + 1, ib.field_c, 0, -1 + var3_int - var4);
-            var3_int = ThemedButtonRenderer.wrapTextToBalancedLines(MeshVertexNormal.field_e, ArchiveSourceManager.field_e, field_j, 122, LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, k.field_f));
+            AccountDialogResources.field_c = new String[-1 - var4 + var3_int];
+            ArrayBlockSupport.copyObjectRange(MeshVertexNormal.field_e, var4 + 1, AccountDialogResources.field_c, 0, -1 + var3_int - var4);
+            var3_int = ThemedButtonRenderer.wrapTextToBalancedLines(MeshVertexNormal.field_e, ArchiveSourceManager.field_e, field_j, 122, LocalizedTextFormatter.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, 0, QuickChatParameterKind.field_f));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(MeshVertexNormal.field_e[var5])) {
@@ -189,8 +189,8 @@ final class ColorCacheRow extends IntrusiveNode {
               stackIn_30_0 = ArchiveIndex.field_k.length;
             }
             var5 = stackIn_30_0;
-            if (ib.field_c.length >= ArchiveSource.field_a.length) {
-              stackIn_33_0 = ib.field_c.length;
+            if (AccountDialogResources.field_c.length >= ArchiveSource.field_a.length) {
+              stackIn_33_0 = AccountDialogResources.field_c.length;
             } else {
               stackIn_33_0 = ArchiveSource.field_a.length;
             }
@@ -234,7 +234,7 @@ final class ColorCacheRow extends IntrusiveNode {
               }
               stackIn_46_0[stackIn_46_1] = stackIn_47_2;
             }
-            DialogHostState.field_c = km.correctedCurrentTimeMillis(-1);
+            DialogHostState.field_c = ClientClock.correctedCurrentTimeMillis(-1);
           }
           DottedFocusRenderer.field_g.field_i = IndexedSpriteLayer.field_e.length;
           var3_intLifetime1 = 0;
@@ -258,7 +258,7 @@ final class ColorCacheRow extends IntrusiveNode {
                 var3_intLifetime1 = var7Lifetime1;
               }
             }
-            var4_ref_String__Lifetime1 = ib.field_c;
+            var4_ref_String__Lifetime1 = AccountDialogResources.field_c;
             for (var5Lifetime2Lifetime1 = 0; var4_ref_String__Lifetime1.length > var5Lifetime2Lifetime1; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
               var7Lifetime1Lifetime1 = MenuScreen.measureMenuText(false, -86, var12);
@@ -269,17 +269,17 @@ final class ColorCacheRow extends IntrusiveNode {
           }
           RankingRequestQueue.field_b = CrossedWaveMaskTextureOperation.field_A + var3_intLifetime1 - (var3_intLifetime1 >> 1);
           WidgetVisualStyle.field_a = -(var3_intLifetime1 >> 1) + CrossedWaveMaskTextureOperation.field_A;
-          ii.field_k = (WidgetContainer.field_z + ModalDialogHost.field_D << 1) * DottedFocusRenderer.field_g.field_i;
+          LongArrayPoolEntry.field_k = (WidgetContainer.field_z + ModalDialogHost.field_D << 1) * DottedFocusRenderer.field_g.field_i;
           for (var4Lifetime2 = 0; NormalMapTextureOperation.field_z.length > var4Lifetime2; var4Lifetime2++) {
-            stackIn_116_0 = ii.field_k;
+            stackIn_116_0 = LongArrayPoolEntry.field_k;
             if (0 <= ProgressMessageDialog.field_Z[var4Lifetime2]) {
               stackIn_117_1 = TextLineMetrics.field_d;
             } else {
               stackIn_117_1 = EmailValidationError.field_e;
             }
-            ii.field_k = stackIn_116_0 + stackIn_117_1;
+            LongArrayPoolEntry.field_k = stackIn_116_0 + stackIn_117_1;
           }
-          ClippedEllipseRasterizer.field_d = RankingRequestWriter.field_b - (ii.field_k >> 1);
+          ClippedEllipseRasterizer.field_d = RankingRequestWriter.field_b - (LongArrayPoolEntry.field_k >> 1);
           DottedFocusRenderer.field_e = new int[NormalMapTextureOperation.field_z.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = ClippedEllipseRasterizer.field_d;
@@ -301,7 +301,7 @@ final class ColorCacheRow extends IntrusiveNode {
             var4Lifetime3++;
           }
           if (TileTextureOperation.field_x != 2) {
-            DottedFocusRenderer.field_g.initializeSelection(ShapeRasterState.findOverlayOptionAt(16452, NoisePermutationEntry.field_t, k.field_e), (byte) 52, param1, 0);
+            DottedFocusRenderer.field_g.initializeSelection(ShapeRasterState.findOverlayOptionAt(16452, NoisePermutationEntry.field_t, QuickChatParameterKind.field_e), (byte) 52, param1, 0);
           } else {
             DottedFocusRenderer.field_g.initializeSelection(-1, (byte) 123, param1, -1);
           }

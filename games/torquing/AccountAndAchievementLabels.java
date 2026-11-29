@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bq {
+final class AccountAndAchievementLabels {
     static String field_b;
     static String field_a;
     private static String field_z;
@@ -10,7 +10,7 @@ final class bq {
         field_a = null;
         field_b = null;
         if (param0 != 74) {
-          bq.clearStaticReferences((byte) 90);
+          AccountAndAchievementLabels.clearStaticReferences((byte) 90);
         }
     }
 

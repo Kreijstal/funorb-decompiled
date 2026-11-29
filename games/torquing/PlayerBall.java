@@ -255,7 +255,7 @@ final class PlayerBall extends LevelEntity {
             }
             if (var14 > 0 &&
               var15 > 0) {
-              oc.a((byte) 0, 0, var12 + var19.field_c * var13, var19.field_l, var15, -var14 + var9.field_c, -var14 + var19.field_c, var14, var11 * var9.field_c + var10, var9.field_l);
+              ChatFilterCounts.blitNonzeroMaskBytes((byte) 0, 0, var12 + var19.field_c * var13, var19.field_l, var15, -var14 + var9.field_c, -var14 + var19.field_c, var14, var11 * var9.field_c + var10, var9.field_l);
             }
           }
           stackIn_52_0 = var19;

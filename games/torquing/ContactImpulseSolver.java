@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jb {
+final class ContactImpulseSolver {
     int field_a;
     static PacketBuffer field_c;
     static String field_e;
@@ -14,7 +14,7 @@ final class jb {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 < 28) {
-            jb.a((double[]) null, true, (double[]) null, -1.3623750460198865, 0.7041108610855004, 54);
+            ContactImpulseSolver.solveContactImpulses((double[]) null, true, (double[]) null, -1.3623750460198865, 0.7041108610855004, 54);
           }
           stackIn_10_0 = (ClientMusicState.field_c != null) && (ClientMusicState.field_c.isLinked(17));
           return stackIn_10_0;
@@ -25,7 +25,7 @@ final class jb {
         }
     }
 
-    final static void a(double[] param0, boolean param1, double[] param2, double param3, double param4, int param5) {
+    final static void solveContactImpulses(double[] param0, boolean param1, double[] param2, double param3, double param4, int param5) {
         int stackIn_16_0 = 0;
         int stackIn_48_0 = 0;
         double stackIn_66_0 = 0.0;
@@ -56,7 +56,7 @@ final class jb {
         var17 = Torquing.field_u;
         try {
           if (param5 != 25152) {
-            jb.a((double[]) null, true, (double[]) null, -0.33512462018887446, -0.5906299405943304, -46);
+            ContactImpulseSolver.solveContactImpulses((double[]) null, true, (double[]) null, -0.33512462018887446, -0.5906299405943304, -46);
           }
           var8 = param2;
           var9 = param2;
@@ -196,7 +196,7 @@ final class jb {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -230,7 +230,7 @@ final class jb {
         try {
           var4_int = param1.getGroupIdByName(-1, param3);
           if (param0 != 0) {
-            jb.loadRgbOrArgbSpriteFramesByName(-44, (ResourceArchive) null, (String) null, (String) null);
+            ContactImpulseSolver.loadRgbOrArgbSpriteFramesByName(-44, (ResourceArchive) null, (String) null, (String) null);
           }
           var5 = param1.getFileIdByName(param2, -110, var4_int);
           stackIn_4_0 = RgbSpriteFrameLoader.loadRgbOrArgbSpriteFramesById(105, var4_int, param1, var5);

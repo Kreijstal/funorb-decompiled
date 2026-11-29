@@ -239,7 +239,7 @@ final class RichTextLayout extends TextLayout {
     final static void a(byte param0, String param1) {
         try {
           SlopeMagnitudeTextureOperation.a(param1, 390);
-          MenuTransitionSupport.showWaitingDialog(ii.field_m, (byte) -79, false);
+          MenuTransitionSupport.showWaitingDialog(LongArrayPoolEntry.field_m, (byte) -79, false);
           if (param0 != -21) {
             field_k = (String) null;
           }

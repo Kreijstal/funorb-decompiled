@@ -151,10 +151,10 @@ final class Level {
                 var26[4] = dupTemp$3;
                 var25_ref_double__[4] = dupTemp$3;
                 if (var25_ref_double__[3] <= param0 + 1.0) {
-                  ol.a(var25_ref_double__, (byte) 89);
+                  ContactCandidateSupport.addContactCandidate(var25_ref_double__, (byte) 89);
                 }
                 if (var26[3] <= 1.0 + param0) {
-                  ol.a(var26, (byte) 95);
+                  ContactCandidateSupport.addContactCandidate(var26, (byte) 95);
                 }
               } else {
                 if (-2147483648 != this.field_w) {
@@ -173,10 +173,10 @@ final class Level {
                     var25_ref_double__ = var23_ref_double__;
                     var25_ref_double__[4] = 0.1;
                     if (param0 + 1.0 >= var67[3]) {
-                      ol.a(var67, (byte) 65);
+                      ContactCandidateSupport.addContactCandidate(var67, (byte) 65);
                     }
                     if (1.0 + param0 >= var68[3]) {
-                      ol.a(var68, (byte) 37);
+                      ContactCandidateSupport.addContactCandidate(var68, (byte) 37);
                     }
                   }
                   if (var22 > 0 &&
@@ -194,10 +194,10 @@ final class Level {
                     var25_ref_double__ = var23_ref_double__Lifetime1;
                     var25_ref_double__[4] = 0.1;
                     if (1.0 + param0 >= var69[3]) {
-                      ol.a(var69, (byte) 51);
+                      ContactCandidateSupport.addContactCandidate(var69, (byte) 51);
                     }
                     if (1.0 + param0 >= var70[3]) {
-                      ol.a(var70, (byte) 108);
+                      ContactCandidateSupport.addContactCandidate(var70, (byte) 108);
                     }
                   }
                   if (var21_int < this.field_r - 1 &&
@@ -215,10 +215,10 @@ final class Level {
                     var25_ref_double__ = var23_ref_double__Lifetime2;
                     var25_ref_double__[4] = 0.1;
                     if (var71[3] <= 1.0 + param0) {
-                      ol.a(var71, (byte) 82);
+                      ContactCandidateSupport.addContactCandidate(var71, (byte) 82);
                     }
                     if (var72[3] <= 1.0 + param0) {
-                      ol.a(var72, (byte) 93);
+                      ContactCandidateSupport.addContactCandidate(var72, (byte) 93);
                     }
                   }
                   if (-1 + this.field_v > var22 &&
@@ -236,10 +236,10 @@ final class Level {
                     var24_ref_double__Lifetime3[4] = 0.1;
                     var25_ref_double__[4] = 0.1;
                     if (1.0 + param0 >= var73[3]) {
-                      ol.a(var73, (byte) 92);
+                      ContactCandidateSupport.addContactCandidate(var73, (byte) 92);
                     }
                     if (param0 + 1.0 >= var74[3]) {
-                      ol.a(var74, (byte) 118);
+                      ContactCandidateSupport.addContactCandidate(var74, (byte) 118);
                     }
                   }
                 }
@@ -281,7 +281,7 @@ final class Level {
                     var45[4] = 0.1;
                     var81[5] = param3;
                     if (var81[3] <= 1.0 + param0) {
-                      ol.a(var81, (byte) 101);
+                      ContactCandidateSupport.addContactCandidate(var81, (byte) 101);
                     }
                   }
                   var41 = ColorCacheRow.field_n[var57.field_r];
@@ -312,7 +312,7 @@ final class Level {
                       var44[1] = param1[1];
                       var82[5] = param3;
                       var44[2] = var42 * var82[11] + (double)(var41[1] + var40);
-                      ol.a(var82, (byte) 103);
+                      ContactCandidateSupport.addContactCandidate(var82, (byte) 103);
                     }
                   }
                 }
@@ -366,12 +366,12 @@ final class Level {
           return false;
         }
         if (0 < this.field_a.size(false)) {
-          var2 = km.correctedCurrentTimeMillis(-1);
+          var2 = ClientClock.correctedCurrentTimeMillis(-1);
           var4 = (ShadowCasterShape) ((Object) this.field_a.beginBackward(0));
           while (var4 != null) {
             this.field_g.addTerrainShadowCaster(var4);
             ((IntrusiveNode) ((Object) var4)).unlink(0);
-            if (50L >= -var2 + km.correctedCurrentTimeMillis(-1)) {
+            if (50L >= -var2 + ClientClock.correctedCurrentTimeMillis(-1)) {
               var4 = (ShadowCasterShape) ((Object) this.field_a.nextBackward(-24059));
               continue;
             }
@@ -379,7 +379,7 @@ final class Level {
           }
           return false;
         }
-        var2Lifetime1 = km.correctedCurrentTimeMillis(-1);
+        var2Lifetime1 = ClientClock.correctedCurrentTimeMillis(-1);
         if (this.field_k == null) {
           this.field_k = this.field_g.copyTriangleOverrides(0);
         }
@@ -404,7 +404,7 @@ final class Level {
             if (5 > var4_int) {
               continue;
             }
-            if (50L >= km.correctedCurrentTimeMillis(param0 - 2) - var2Lifetime1) {
+            if (50L >= ClientClock.correctedCurrentTimeMillis(param0 - 2) - var2Lifetime1) {
               continue;
             }
             return false;
@@ -595,7 +595,7 @@ final class Level {
           var15 = (var10 >> 3) + ((15 & var8) << 9) + (var9 << 3);
           var16 = (var11 >> 4) + (var10 << 2 & 28);
           var17 = var12 + (960 & var11 << 6);
-          this.field_q[var3Lifetime2] = l.a(var13, var16, var17, (byte) 83, var15, var14);
+          this.field_q[var3Lifetime2] = ArchiveContainerSupport.a(var13, var16, var17, (byte) 83, var15, var14);
           if (var16 != 7 &&
             var16 != 0 &&
             var16 != 3 && (var16 < 25 ||

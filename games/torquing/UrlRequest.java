@@ -73,7 +73,7 @@ final class UrlRequest implements Runnable {
         if (param0 != 60) {
           return;
         }
-        qi.field_c = false;
+        PointerAndAccountState.field_c = false;
         ScaledVectorShape.field_d.readUnsignedByte((byte) -101);
     }
 

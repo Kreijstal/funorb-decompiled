@@ -17,7 +17,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
               GuestPlayConfirmationForm.isSupportedCp1252KeyCharacter((byte) 32, (char) var2_int)) {
               var3 = 127 & 1 + IsaacCipher.field_d;
               if (IntrusiveNode.field_g != var3) {
-                ol.field_c[IsaacCipher.field_d] = -1;
+                ContactCandidateSupport.field_c[IsaacCipher.field_d] = -1;
                 LoginPanel.field_H[IsaacCipher.field_d] = (char)var2_int;
                 IsaacCipher.field_d = var3;
               }
@@ -100,7 +100,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           if (0 <= var2_int) {
             var3 = IsaacCipher.field_d + 1 & 127;
             if (IntrusiveNode.field_g != var3) {
-              ol.field_c[IsaacCipher.field_d] = var2_int;
+              ContactCandidateSupport.field_c[IsaacCipher.field_d] = var2_int;
               LoginPanel.field_H[IsaacCipher.field_d] = (char)0;
               IsaacCipher.field_d = var3;
             }

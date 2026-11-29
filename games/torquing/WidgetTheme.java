@@ -246,14 +246,14 @@ final class WidgetTheme {
               var13 = var9 / var8;
               var12 = var8 + (-1 + var13 + var9 % var8) / var13 * 2;
             }
-            if (null == qi.field_e) {
-              qi.field_e = new String[16];
+            if (null == PointerAndAccountState.field_e) {
+              PointerAndAccountState.field_e = new String[16];
             }
-            var11Lifetime1 = this.field_j.wrapText(param3, new int[]{var12}, qi.field_e);
+            var11Lifetime1 = this.field_j.wrapText(param3, new int[]{var12}, PointerAndAccountState.field_e);
             var9 = 0;
             var10 = var10 + (var11Lifetime1 - 1) * var7;
             for (var13Lifetime2 = 0; var11Lifetime1 > var13Lifetime2; var13Lifetime2++) {
-              var14 = this.field_j.stringWidth(qi.field_e[var13Lifetime2]);
+              var14 = this.field_j.stringWidth(PointerAndAccountState.field_e[var13Lifetime2]);
               if (var9 < var14) {
                 var9 = var14;
               }
