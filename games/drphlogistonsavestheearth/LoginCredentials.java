@@ -127,7 +127,7 @@ abstract class LoginCredentials {
             LoginCredentials.sampleFixedPointSine(-18, (byte) 118);
           }
           if (!param1) {
-            stackIn_6_0 = uj.field_i.stringWidth(param0);
+            stackIn_6_0 = PendingPayloadRequest.field_i.stringWidth(param0);
             return stackIn_6_0;
           }
           stackIn_4_0 = GameplayPresentationSupport.field_a.stringWidth(param0);

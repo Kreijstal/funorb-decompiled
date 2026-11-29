@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rk {
+final class ButtonSpriteResources {
     static RgbSprite field_e;
     static String field_f;
     static RgbSprite[] field_d;
@@ -23,7 +23,7 @@ final class rk {
           field_b = null;
           return;
         }
-        rk.clearStaticReferences((byte) -12);
+        ButtonSpriteResources.clearStaticReferences((byte) -12);
         field_d = null;
         field_a = null;
         field_e = null;

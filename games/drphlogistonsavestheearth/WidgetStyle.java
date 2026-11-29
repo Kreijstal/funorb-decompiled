@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class WidgetStyle extends of {
+class WidgetStyle extends ConnectionTimingSupport {
     private String field_z;
     private boolean field_ab;
     private int field_L;
@@ -190,7 +190,7 @@ class WidgetStyle extends of {
         field_K = null;
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean checkStartupReadinessFlag(boolean param0) {
         if (!param0) {
           field_M = (IndexedSprite[][]) null;
           return true;

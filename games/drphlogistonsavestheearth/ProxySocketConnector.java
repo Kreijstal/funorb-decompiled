@@ -223,7 +223,7 @@ final class ProxySocketConnector extends SocketConnector {
             return true;
           }
           if (param0 != 0) {
-            var6 = we.field_a;
+            var6 = StartupProgressState.field_a;
             var2 = var6;
             for (var3 = 0; var3 < var6.length; var3++) {
               var4 = var6[var3];
@@ -261,7 +261,7 @@ final class ProxySocketConnector extends SocketConnector {
           }
           var5 = (HighscoreTableRequest) (AchievementSubmission.field_i.beginForward(-11151));
           while (var5 != null) {
-            mh.a(param0, (byte) 52, var5);
+            LevelArchiveSupport.writeHighscoreTableRequestPacket(param0, (byte) 52, var5);
             var5 = (HighscoreTableRequest) (AchievementSubmission.field_i.nextForward(0));
           }
           return;
@@ -272,11 +272,11 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static void a(byte param0) {
+    final static void requestGuestLoginWithProgressDialog(byte param0) {
         if (param0 >= -17) {
           ProxySocketConnector.clearDeclaredStaticReferences(-43);
         }
-        LoginMethod.a((byte) -124);
+        LoginMethod.showConnectionProgressDialog((byte) -124);
         TooltipAndWidgetTheme.setPendingDialogAction(4, 11649);
     }
 

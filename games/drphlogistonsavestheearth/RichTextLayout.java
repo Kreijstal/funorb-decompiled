@@ -31,7 +31,7 @@ final class RichTextLayout extends TextLayout {
               var3_int = 1;
               IndexedSpriteLoader.field_a = false;
             }
-            StartupProgressPainter.drawStartupProgressBar(var3_int != 0, GzipDecompressor.getAssetLoadingProgress(true), KeyboardListenerRemoval.b((byte) -81), 2, BufferedSocket.field_g);
+            StartupProgressPainter.drawStartupProgressBar(var3_int != 0, GzipDecompressor.getAssetLoadingProgress(true), KeyboardListenerRemoval.getStartupLoadingMessage((byte) -81), 2, BufferedSocket.field_g);
           } else {
             if (!StartupPresentation.hasStartupLogoFinished((byte) -81)) {
               SoftwareRasterizer.clearRaster();

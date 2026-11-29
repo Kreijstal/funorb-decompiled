@@ -13,9 +13,9 @@ abstract class AwtRasterBuffer {
     static IndexedSprite field_c;
     int field_g;
 
-    final static boolean b(int param0) {
+    final static boolean canSubmitLoginWithoutBothFields(int param0) {
         if (param0 != -1) {
-          AwtRasterBuffer.a((byte) 110);
+          AwtRasterBuffer.clearArchiveSupportResources((byte) 110);
           return AppletSessionSupport.field_a;
         }
         return AppletSessionSupport.field_a;
@@ -34,14 +34,14 @@ abstract class AwtRasterBuffer {
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           var3_int = param2.field_tb - param0.field_tb;
-          if (param2.field_qb != rc.field_e) {
+          if (param2.field_qb != RankingAndProgressState.field_e) {
             if (null == param2.field_qb) {
               var3_int += 200;
             }
           } else {
             var3_int -= 200;
           }
-          if (param0.field_qb == rc.field_e) {
+          if (param0.field_qb == RankingAndProgressState.field_e) {
             var3_int += 200;
           } else {
             if (null == param0.field_qb) {
@@ -88,19 +88,19 @@ abstract class AwtRasterBuffer {
             }
             var7 = null;
             if (null != MouseWheelInput.field_e.field_d) {
-              uj.field_h = new BufferedRandomAccessFile(MouseWheelInput.field_e.field_d, 5200, 0);
+              PendingPayloadRequest.field_h = new BufferedRandomAccessFile(MouseWheelInput.field_e.field_d, 5200, 0);
               MouseWheelInput.field_e.field_d = null;
-              var6 = new SectorCacheStore(255, uj.field_h, new BufferedRandomAccessFile(MouseWheelInput.field_e.field_b, 12000, 0), 2097152);
+              var6 = new SectorCacheStore(255, PendingPayloadRequest.field_h, new BufferedRandomAccessFile(MouseWheelInput.field_e.field_b, 12000, 0), 2097152);
             }
-            if (uj.field_h != null) {
-              if (rc.field_d == null) {
-                rc.field_d = new BufferedRandomAccessFile[MouseWheelInput.field_e.field_c.length];
+            if (PendingPayloadRequest.field_h != null) {
+              if (RankingAndProgressState.field_d == null) {
+                RankingAndProgressState.field_d = new BufferedRandomAccessFile[MouseWheelInput.field_e.field_c.length];
               }
-              if (null == rc.field_d[param1]) {
-                rc.field_d[param1] = new BufferedRandomAccessFile(MouseWheelInput.field_e.field_c[param1], 12000, 0);
+              if (null == RankingAndProgressState.field_d[param1]) {
+                RankingAndProgressState.field_d[param1] = new BufferedRandomAccessFile(MouseWheelInput.field_e.field_c[param1], 12000, 0);
                 MouseWheelInput.field_e.field_c[param1] = null;
               }
-              var7 = new SectorCacheStore(param1, uj.field_h, rc.field_d[param1], 2097152);
+              var7 = new SectorCacheStore(param1, PendingPayloadRequest.field_h, RankingAndProgressState.field_d[param1], 2097152);
             }
             var8 = DisplayMode.field_a.getOrCreateArchiveSource(param1, param2, (SectorCacheStore) (var6), (SectorCacheStore) (var7), (byte) 75);
             if (param3) {
@@ -120,7 +120,7 @@ abstract class AwtRasterBuffer {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearArchiveSupportResources(byte param0) {
         if (param0 == -33) {
           field_b = null;
           field_c = null;
@@ -141,7 +141,7 @@ abstract class AwtRasterBuffer {
           SoftwareRasterizer.setRasterBuffer(this.field_e, this.field_f, this.field_g);
           return;
         }
-        AwtRasterBuffer.a((byte) -78);
+        AwtRasterBuffer.clearArchiveSupportResources((byte) -78);
         SoftwareRasterizer.setRasterBuffer(this.field_e, this.field_f, this.field_g);
     }
 
@@ -167,14 +167,14 @@ abstract class AwtRasterBuffer {
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           var3_int = param2.field_tb - param0.field_tb;
-          if (param2.field_qb != rc.field_e) {
+          if (param2.field_qb != RankingAndProgressState.field_e) {
             if (null == param2.field_qb) {
               var3_int += 200;
             }
           } else {
             var3_int -= 200;
           }
-          if (param0.field_qb == rc.field_e) {
+          if (param0.field_qb == RankingAndProgressState.field_e) {
             var3_int += 200;
           } else {
             if (null == param0.field_qb) {

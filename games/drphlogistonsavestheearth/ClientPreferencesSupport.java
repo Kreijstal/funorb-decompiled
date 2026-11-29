@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ob {
+final class ClientPreferencesSupport {
     static String[] field_e;
     static String field_d;
     static int field_a;
@@ -20,7 +20,7 @@ final class ob {
         field_f = null;
     }
 
-    final static RgbSprite[] a(int param0, int param1, ResourceArchive param2, int param3) {
+    final static RgbSprite[] loadRgbOrArgbSpriteFramesById(int param0, int param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
         Object stackIn_4_0 = null;
         RgbSprite[] stackIn_6_0 = null;
@@ -76,7 +76,7 @@ final class ob {
             try {
               if (param0 <= 73) {
                 var9 = (java.applet.Applet) null;
-                ob.readSavedAppletSettings((byte) -24, (java.applet.Applet) null);
+                ClientPreferencesSupport.readSavedAppletSettings((byte) -24, (java.applet.Applet) null);
               }
               var10 = param1.getParameter("cookieprefix");
               var3 = var10 + "settings";

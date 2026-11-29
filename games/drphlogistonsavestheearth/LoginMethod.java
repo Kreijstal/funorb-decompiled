@@ -65,7 +65,7 @@ final class LoginMethod {
         }
     }
 
-    final static void a(byte param0) {
+    final static void showConnectionProgressDialog(byte param0) {
         PcmResampler.field_c.closeAllDialogs(300);
         if (null == ClientDisplaySupport.field_g) {
           ClientDisplaySupport.field_g = new ProgressDialog(PcmResampler.field_c, SpriteGeometry.field_u);

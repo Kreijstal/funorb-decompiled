@@ -293,39 +293,39 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime26 = NodeHashTableIterator.readNamedGameTextBytes("LEVEL_SELECT_DESC,0", param1 ^ 128);
           if (var2Lifetime26 != null) {
-            le.field_a[0] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -116, var2Lifetime26);
+            GameLoginPacketSupport.field_a[0] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -116, var2Lifetime26);
           }
           var2Lifetime27 = NodeHashTableIterator.readNamedGameTextBytes("LEVEL_SELECT_DESC,1", 124);
           if (null != var2Lifetime27) {
-            le.field_a[1] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -123, var2Lifetime27);
+            GameLoginPacketSupport.field_a[1] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -123, var2Lifetime27);
           }
           var2Lifetime28 = NodeHashTableIterator.readNamedGameTextBytes("LEVEL_SELECT_DESC,2", param1 - 130);
           if (null != var2Lifetime28) {
-            le.field_a[2] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 110, var2Lifetime28);
+            GameLoginPacketSupport.field_a[2] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 110, var2Lifetime28);
           }
           var2Lifetime29 = NodeHashTableIterator.readNamedGameTextBytes("LEVEL_SELECT_DESC,3", 122);
           if (null != var2Lifetime29) {
-            le.field_a[3] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -109, var2Lifetime29);
+            GameLoginPacketSupport.field_a[3] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -109, var2Lifetime29);
           }
           var2Lifetime30 = NodeHashTableIterator.readNamedGameTextBytes("LEVEL_SELECT_DESC,4", 125);
           if (var2Lifetime30 != null) {
-            le.field_a[4] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -108, var2Lifetime30);
+            GameLoginPacketSupport.field_a[4] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -108, var2Lifetime30);
           }
           var2Lifetime31 = NodeHashTableIterator.readNamedGameTextBytes("LEVEL_SELECT_DESC,5", param1 - 133);
           if (null != var2Lifetime31) {
-            le.field_a[5] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 108, var2Lifetime31);
+            GameLoginPacketSupport.field_a[5] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) 108, var2Lifetime31);
           }
           var2Lifetime32 = NodeHashTableIterator.readNamedGameTextBytes("LEVEL_SELECT_DESC,6", param1 ^ 128);
           if (null != var2Lifetime32) {
-            le.field_a[6] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -3, var2Lifetime32);
+            GameLoginPacketSupport.field_a[6] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -3, var2Lifetime32);
           }
           var2Lifetime33 = NodeHashTableIterator.readNamedGameTextBytes("LEVEL_SELECT_DESC,7", 127);
           if (null != var2Lifetime33) {
-            le.field_a[7] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -106, var2Lifetime33);
+            GameLoginPacketSupport.field_a[7] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -106, var2Lifetime33);
           }
           var2Lifetime34 = NodeHashTableIterator.readNamedGameTextBytes("LEVEL_SELECT_DESC,8", param1 - 129);
           if (var2Lifetime34 != null) {
-            le.field_a[8] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -96, var2Lifetime34);
+            GameLoginPacketSupport.field_a[8] = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -96, var2Lifetime34);
           }
           var2Lifetime35 = NodeHashTableIterator.readNamedGameTextBytes("HELP_TEXT,0", 122);
           if (null != var2Lifetime35) {
@@ -492,11 +492,11 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime75 = NodeHashTableIterator.readNamedGameTextBytes("BLANK", 124);
           if (null != var2Lifetime75) {
-            rk.field_f = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -21, var2Lifetime75);
+            ButtonSpriteResources.field_f = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -21, var2Lifetime75);
           }
           var2Lifetime76 = NodeHashTableIterator.readNamedGameTextBytes("FASTEST", 123);
           if (null != var2Lifetime76) {
-            we.field_h = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -107, var2Lifetime76);
+            StartupProgressState.field_h = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -107, var2Lifetime76);
           }
           var2Lifetime77 = NodeHashTableIterator.readNamedGameTextBytes("MEDIUM", 126);
           if (var2Lifetime77 != null) {
@@ -712,7 +712,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime130 = NodeHashTableIterator.readNamedGameTextBytes("INVITE_LOGIN_ALT_CLICK", 126);
           if (var2Lifetime130 != null) {
-            gd.field_e = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -115, var2Lifetime130);
+            MembershipBenefitsState.field_e = BeveledTextFieldPainter.decodeCp1252Bytes((byte) -115, var2Lifetime130);
           }
           var2Lifetime131 = NodeHashTableIterator.readNamedGameTextBytes("keycode_gun", param1 ^ 130);
           if (null != var2Lifetime131) {
@@ -728,7 +728,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           }
           var2Lifetime134 = NodeHashTableIterator.readNamedGameTextBytes("keycode_missile", 122);
           if (var2Lifetime134 != null) {
-            lf.field_c = var2Lifetime134[0] & 255;
+            Base37TextSupport.field_c = var2Lifetime134[0] & 255;
           }
           var2Lifetime135 = NodeHashTableIterator.readNamedGameTextBytes("keycode_alternate_megacannon", 122);
           if (null != var2Lifetime135) {
@@ -815,7 +815,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public final void paint(java.awt.Graphics param0) {
     }
 
-    public static void a(int param0) {
+    public static void clearGameCanvasResources(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ji {
+final class KeyboardAndHudState {
     static int[] field_e;
     static KeyboardInput field_c;
     static RgbSprite field_b;
@@ -60,7 +60,7 @@ final class ji {
             return stackIn_12_0;
           }
           if (param0 != 23436) {
-            ji.sampleSine(52, 1.1461485280701165);
+            KeyboardAndHudState.sampleSine(52, 1.1461485280701165);
           }
           throw new IllegalArgumentException();
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

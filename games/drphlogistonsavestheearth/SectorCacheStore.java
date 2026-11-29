@@ -13,7 +13,7 @@ final class SectorCacheStore {
     static RgbSprite field_b;
     static String field_h;
 
-    public static void a(int param0) {
+    public static void clearLogoAndActorResources(int param0) {
         field_f = null;
         if (param0 != 0) {
           String var2 = (String) null;
@@ -99,7 +99,7 @@ final class SectorCacheStore {
         }
         SocketArchiveNetworkClient.popRasterState((byte) -106);
         if (150 <= HighscoreTableRequest.field_n) {
-          ji.field_b.drawWithOpacity(var3 + 15, var4 + 10, var5);
+          KeyboardAndHudState.field_b.drawWithOpacity(var3 + 15, var4 + 10, var5);
         } else {
           ClientConnectionPhase.field_f.drawHalfSize(var3, var4);
         }

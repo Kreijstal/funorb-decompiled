@@ -34,7 +34,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param1);
-          if (!d.isValidDisplayName(-18254, var4)) {
+          if (!DisplayNameValidation.isValidDisplayName(-18254, var4)) {
             stackIn_2_0 = LoginCredentials.field_b;
             return stackIn_2_0;
           }

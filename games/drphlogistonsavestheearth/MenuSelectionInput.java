@@ -339,16 +339,16 @@ final class MenuSelectionInput {
         this.field_h = 0;
         this.field_j = 0;
         this.field_c = 0;
-        if (mh.field_f != 0) {
+        if (LevelArchiveSupport.field_f != 0) {
           this.field_d = ClientConnectionPhase.field_c;
-          this.field_j = mh.field_f;
-          this.field_c = mh.field_f;
+          this.field_j = LevelArchiveSupport.field_f;
+          this.field_c = LevelArchiveSupport.field_f;
           this.field_g = true;
           this.field_f = param2;
-          this.field_a = mh.field_f;
+          this.field_a = LevelArchiveSupport.field_f;
         }
         if (this.field_a == 0) {
-          if (mh.field_f == 0) {
+          if (LevelArchiveSupport.field_f == 0) {
             if (LoginPacketMethod.field_a != 0) {
               if (this.field_a == param0) {
                 if (!this.field_g &&
@@ -394,7 +394,7 @@ final class MenuSelectionInput {
           return;
         }
         if (0 == LoginPacketMethod.field_a) {
-          if (mh.field_f == 0) {
+          if (LevelArchiveSupport.field_f == 0) {
             if (LoginPacketMethod.field_a != 0) {
               if (this.field_a == param0) {
                 if (!this.field_g &&
@@ -441,7 +441,7 @@ final class MenuSelectionInput {
         }
         if (this.field_d > 0) {
           this.field_d = this.field_d - 1;
-          if (mh.field_f == 0 &&
+          if (LevelArchiveSupport.field_f == 0 &&
             LoginPacketMethod.field_a == 0) {
             this.field_a = 0;
           }
@@ -468,7 +468,7 @@ final class MenuSelectionInput {
         this.field_d = ClientSocketSupport.field_e;
         this.field_j = this.field_a;
         this.field_d = this.field_d - 1;
-        if (mh.field_f != 0) {
+        if (LevelArchiveSupport.field_f != 0) {
           if (this.field_a != param0) {
             return;
           }

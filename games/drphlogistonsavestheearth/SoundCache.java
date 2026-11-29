@@ -99,15 +99,15 @@ final class SoundCache {
           }
           RasterProjectionViewport.syncViewportToRasterClip();
           RankingQuery.field_m = 11;
-          fc.field_b = new int[260];
+          LogoSpecularTable.field_b = new int[260];
           for (var1_int = 0; 256 > var1_int; var1_int++) {
             var2 = 15.0;
-            fc.field_b[var1_int] = (int)(Math.pow((double)((float)var1_int / 256.0f), var2) * 255.0);
+            LogoSpecularTable.field_b[var1_int] = (int)(Math.pow((double)((float)var1_int / 256.0f), var2) * 255.0);
           }
           var5 = 256;
           var1_intLifetime1 = var5;
-          while (var5 < fc.field_b.length) {
-            fc.field_b[var5] = 255;
+          while (var5 < LogoSpecularTable.field_b.length) {
+            LogoSpecularTable.field_b[var5] = 255;
             var5++;
           }
           return;

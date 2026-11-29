@@ -48,7 +48,7 @@ final class AccountLoginSupport {
         try {
           var3 = (GameProgressUpdate) (AlphaWidgetContainer.field_M.beginForward(param0 ^ -11163));
           while (var3 != null) {
-            rc.queueAndSendProgressUpdate(5, var3, -11659);
+            RankingAndProgressState.queueAndSendProgressUpdate(5, var3, -11659);
             var3 = (GameProgressUpdate) (AlphaWidgetContainer.field_M.nextForward(0));
           }
           EmailValidationError.field_c = ParticleTrail.queueProgressLoadRequest(0, 5, 1, true);

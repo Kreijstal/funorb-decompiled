@@ -8,7 +8,7 @@ final class ActCompletionArtwork {
     static GameAppletShell field_e;
     static int[] field_a;
 
-    public static void a(boolean param0) {
+    public static void clearActArtworkReferences(boolean param0) {
         field_a = null;
         field_b = null;
         field_d = null;

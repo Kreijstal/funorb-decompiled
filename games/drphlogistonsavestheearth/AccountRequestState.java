@@ -39,9 +39,9 @@ final class AccountRequestState {
         RuntimeException var1 = null;
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var1_int = of.field_w[param0];
-          for (var2 = 1; of.field_w.length > var2; var2++) {
-            var3 = of.field_w[var2];
+          var1_int = ConnectionTimingSupport.field_w[param0];
+          for (var2 = 1; ConnectionTimingSupport.field_w.length > var2; var2++) {
+            var3 = ConnectionTimingSupport.field_w[var2];
             ArrayBlockSupport.copyIntRange(Cp1252TextSupport.field_c, var2 << 4, Cp1252TextSupport.field_c, var1_int, var3);
             var1_int = var1_int + var3;
           }

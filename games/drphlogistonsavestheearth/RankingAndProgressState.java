@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rc {
+final class RankingAndProgressState {
     static BufferedRandomAccessFile[] field_d;
     static String field_b;
     static int[] field_i;
@@ -16,16 +16,16 @@ final class rc {
         try {
           if (param2 != -11659) {
             GameProgressUpdate var4 = (GameProgressUpdate) null;
-            rc.queueAndSendProgressUpdate(-11, (GameProgressUpdate) null, 100);
+            RankingAndProgressState.queueAndSendProgressUpdate(-11, (GameProgressUpdate) null, 100);
           }
           LevelProjectile.field_A.addLast(param1, 255);
-          fc.writeProgressUpdatePacket(-121, param1, param0);
+          LogoSpecularTable.writeProgressUpdatePacket(-121, param1, param0);
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "rc.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
-    public static void a(int param0) {
+    public static void clearRankingAndProgressReferences(int param0) {
         field_c = null;
         field_i = null;
         if (param0 == 2) {
@@ -38,7 +38,7 @@ final class rc {
           return;
         }
         GameProgressUpdate var2 = (GameProgressUpdate) null;
-        rc.queueAndSendProgressUpdate(-111, (GameProgressUpdate) null, 118);
+        RankingAndProgressState.queueAndSendProgressUpdate(-111, (GameProgressUpdate) null, 118);
         field_b = null;
         field_e = null;
         field_f = null;

@@ -12,7 +12,7 @@ final class GameplayPresentationSupport {
     static IndexedSprite field_e;
     static IndexedSprite field_g;
 
-    final static void b(int param0) {
+    final static void openGuestLoginDialog(int param0) {
         if (!LevelProjectile.field_G) {
           throw new IllegalStateException();
         }

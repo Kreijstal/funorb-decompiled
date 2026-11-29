@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gd {
+final class MembershipBenefitsState {
     static String[] field_d;
     static String field_e;
     static int field_a;

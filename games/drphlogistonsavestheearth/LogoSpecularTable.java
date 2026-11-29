@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fc {
+final class LogoSpecularTable {
     static int[] field_b;
     static int field_a;
 
@@ -34,7 +34,7 @@ final class fc {
             var5 = 0;
             if (param1 != -44) {
               var12 = (GameProgressUpdate) null;
-              fc.writeProgressUpdatePacket(92, (GameProgressUpdate) null, 82);
+              LogoSpecularTable.writeProgressUpdatePacket(92, (GameProgressUpdate) null, 82);
             }
             var6 = 0;
             var7 = param2.length();
@@ -106,7 +106,7 @@ final class fc {
           var5.writeInt(param1.field_h, (byte) 122);
           var5.writeInt(param1.field_p, (byte) -2);
           if (param0 > -1) {
-            fc.clearStaticReferences(113);
+            LogoSpecularTable.clearStaticReferences(113);
           }
           var5.writeInt(param1.field_q, (byte) -117);
           var5.writeInt(param1.field_k, (byte) 104);

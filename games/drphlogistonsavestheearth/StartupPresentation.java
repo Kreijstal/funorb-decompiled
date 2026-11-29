@@ -25,7 +25,7 @@ final class StartupPresentation {
         }
     }
 
-    final static void b(byte param0) {
+    final static void buildStartupLogoGlow(byte param0) {
         RuntimeException runtimeException = null;
         RgbSprite var1 = null;
         RgbSprite var2 = null;
@@ -100,7 +100,7 @@ final class StartupPresentation {
               var2_int = 1;
             }
           }
-          InterfaceThemeAndRosterSupport.configureMenuThemeFromSprites(ScriptFontResources.field_b, ScriptFontResources.field_b.field_E, param0, 240, (byte) -38, EmailFormatValidator.field_q.field_E, 18, StatefulWidgetStyle.field_z, var2_int, ee.field_c, EmailFormatValidator.field_q.field_E, 320, 2, 8, EmailFormatValidator.field_q, 30);
+          InterfaceThemeAndRosterSupport.configureMenuThemeFromSprites(ScriptFontResources.field_b, ScriptFontResources.field_b.field_E, param0, 240, (byte) -38, EmailFormatValidator.field_q.field_E, 18, StatefulWidgetStyle.field_z, var2_int, RasterHighlightSupport.field_c, EmailFormatValidator.field_q.field_E, 320, 2, 8, EmailFormatValidator.field_q, 30);
           if (param1 >= -117) {
             StartupPresentation.projectMeshAndBucketFaces(false, (int[]) null, true, (int[]) null, true, (MutableModelMesh) null, -15);
           }
@@ -270,7 +270,7 @@ final class StartupPresentation {
                   var24Lifetime1Lifetime1 = param5.field_p[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param5.field_c[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param5.field_i[var23Lifetime2];
-                  ji.field_e[var23Lifetime2] = (var26Lifetime1Lifetime1 * var18 + var24Lifetime1Lifetime1 * var12 + var15 * var25Lifetime1Lifetime1 >> 16) + var9;
+                  KeyboardAndHudState.field_e[var23Lifetime2] = (var26Lifetime1Lifetime1 * var18 + var24Lifetime1Lifetime1 * var12 + var15 * var25Lifetime1Lifetime1 >> 16) + var9;
                   AchievementSubmission.field_k[var23Lifetime2] = (var13 * var24Lifetime1Lifetime1 + (var25Lifetime1Lifetime1 * var16 + var26Lifetime1Lifetime1 * var19) >> 16) + var10;
                   ParticleTrail.field_b[var23Lifetime2] = (var20 * var26Lifetime1Lifetime1 + var17 * var25Lifetime1Lifetime1 + var24Lifetime1Lifetime1 * var14 >> 16) + var11;
                   var23Lifetime2++;
@@ -373,7 +373,7 @@ final class StartupPresentation {
         SocialContact.field_ob[16] = LoginPacketMethod.field_g;
         SocialContact.field_ob[11] = SocketConnector.field_a;
         SocialContact.field_ob[18] = EmailValidationError.field_d;
-        SocialContact.field_ob[6] = rk.field_c;
+        SocialContact.field_ob[6] = ButtonSpriteResources.field_c;
         SocialContact.field_ob[17] = DualLinkNode.field_q;
         SocialContact.field_ob[3] = FullscreenFocusCanvas.field_d;
         SocialContact.field_ob[10] = ClientOverlayState.field_d;
@@ -384,34 +384,34 @@ final class StartupPresentation {
         SocialContact.field_ob[4] = IndexedSpriteFrameLoader.field_c;
         SocialContact.field_ob[9] = DequeCursor.field_k;
         SocialContact.field_ob[14] = RegistrationAgreementPane.field_P;
-        SocialContact.field_ob[5] = rk.field_c;
+        SocialContact.field_ob[5] = ButtonSpriteResources.field_c;
         SocialContact.field_ob[12] = DraggableWidgetContainer.field_W;
         if (param0 < 69) {
           return;
         }
         try {
           SocialContact.field_ob[15] = MutableModelMesh.field_f;
-          SocialContact.field_ob[33] = rk.field_f;
+          SocialContact.field_ob[33] = ButtonSpriteResources.field_f;
           SocialContact.field_ob[21] = EmailFormatValidator.field_r[1];
           SocialContact.field_ob[22] = EmailFormatValidator.field_r[2];
-          SocialContact.field_ob[29] = rk.field_f;
-          SocialContact.field_ob[30] = rk.field_f;
+          SocialContact.field_ob[29] = ButtonSpriteResources.field_f;
+          SocialContact.field_ob[30] = ButtonSpriteResources.field_f;
           SocialContact.field_ob[37] = EmailFormatValidator.field_r[2];
-          SocialContact.field_ob[34] = rk.field_f;
-          SocialContact.field_ob[28] = rk.field_f;
+          SocialContact.field_ob[34] = ButtonSpriteResources.field_f;
+          SocialContact.field_ob[28] = ButtonSpriteResources.field_f;
           SocialContact.field_ob[20] = EmailFormatValidator.field_r[0];
-          SocialContact.field_ob[26] = rk.field_f;
+          SocialContact.field_ob[26] = ButtonSpriteResources.field_f;
           SocialContact.field_ob[23] = RichTextLayout.field_n;
-          SocialContact.field_ob[32] = rk.field_f;
+          SocialContact.field_ob[32] = ButtonSpriteResources.field_f;
           SocialContact.field_ob[35] = EmailFormatValidator.field_r[0];
-          SocialContact.field_ob[31] = rk.field_f;
+          SocialContact.field_ob[31] = ButtonSpriteResources.field_f;
           CommonInterfaceResources.field_c = new String[3];
           SocialContact.field_ob[24] = LoginPacketMethod.field_g;
           SocialContact.field_ob[36] = EmailFormatValidator.field_r[1];
-          SocialContact.field_ob[27] = rk.field_f;
+          SocialContact.field_ob[27] = ButtonSpriteResources.field_f;
           CommonInterfaceResources.field_c[1] = SectorCacheStore.field_h;
           CommonInterfaceResources.field_c[2] = AccountRegistrationPanel.field_U;
-          CommonInterfaceResources.field_c[0] = we.field_h;
+          CommonInterfaceResources.field_c[0] = StartupProgressState.field_h;
           field_d = new String[3];
           field_d[0] = BeveledTextFieldPainter.field_t;
           field_d[2] = CheckboxPainter.field_m;

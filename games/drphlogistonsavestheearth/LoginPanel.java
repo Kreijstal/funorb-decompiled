@@ -47,7 +47,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    public static void j(int param0) {
+    public static void clearLoginPanelReferences(int param0) {
         field_Q = null;
         if (param0 != -11179) {
           LoginPanel.updateMembershipSlidesWithIntGuard(75, false);
@@ -56,7 +56,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     }
 
     private final void submitLogin(byte param0) {
-        if (AwtRasterBuffer.b(-1) ||
+        if (AwtRasterBuffer.canSubmitLoginWithoutBothFields(-1) ||
           !(0 >= this.field_L.field_p.length()) &&
           !(this.field_M.field_p.length() <= 0)) {
           AccountFormSupport.submitLoginFields(param0 ^ 32, this.field_L.field_p, this.field_M.field_p);
@@ -106,7 +106,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           RuntimeException var4_ref = null;
           try {
             if (param3 != 9) {
-              LoginPanel.a((byte) 5);
+              LoginPanel.applyOverlaySpacingGuard((byte) 5);
             }
             if (PlatformTaskDispatcher.field_r.startsWith("win") &&
               AccountServiceResult.openHttpUrlOnWindows(param0, 0)) {
@@ -195,7 +195,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           this.field_L = (EditableTextField) ((Object) new ValidatedTextField(param0, (WidgetEventListener) (this), 100));
           this.field_M = (EditableTextField) ((Object) new ValidatedTextField("", (WidgetEventListener) (this), 20));
           if (!this.field_T) {
-            this.field_S = new InteractiveWidget(rc.field_b, (WidgetEventListener) null);
+            this.field_S = new InteractiveWidget(RankingAndProgressState.field_b, (WidgetEventListener) null);
             stackIn_18_1 = null;
             stackIn_18_2 = null;
             if (!this.field_U) {
@@ -248,7 +248,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var8 = IndexedSpriteFrameLoader.field_b;
           var9 = SecondaryNodeDeque.readRememberedLoginMethod(AppletAccess.getActiveApplet(-117), (byte) -87);
           if (var9 == Cp1252TextSupport.field_d) {
-            var8 = rc.field_c;
+            var8 = RankingAndProgressState.field_c;
           } else {
             if (var9 == ProxySocketConnector.field_q) {
               var8 = NineSliceFrame.field_b;
@@ -405,7 +405,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static void a(byte param0) {
+    final static void applyOverlaySpacingGuard(byte param0) {
         if (param0 != -43) {
           field_R = -56;
         }
@@ -479,7 +479,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (ByteArrayPoolSupport.field_c != null) {
             var4 = 357 - ByteArrayPoolSupport.field_c.field_C / 2;
             var5 = 0;
-            if (mh.field_f != 0 &&
+            if (LevelArchiveSupport.field_f != 0 &&
               var4 < RegistrationAgreementPane.field_R &&
               RegistrationAgreementPane.field_R < var4 + ByteArrayPoolSupport.field_c.field_w) {
               if (FullscreenStatusDialog.field_gb > -ByteArrayPoolSupport.field_c.field_y + 269 &&
@@ -497,8 +497,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
             if (var5 == 0 &&
               StrongCacheEntry.field_F < InterfaceThemeAndRosterSupport.field_b &&
-              ob.field_g > var4 &&
-              ob.field_g < var4 + ByteArrayPoolSupport.field_c.field_w) {
+              ClientPreferencesSupport.field_g > var4 &&
+              ClientPreferencesSupport.field_g < var4 + ByteArrayPoolSupport.field_c.field_w) {
               if (-ByteArrayPoolSupport.field_c.field_y + 269 < ParticleTrail.field_c &&
                 ParticleTrail.field_c < 269) {
                 InterfaceThemeAndRosterSupport.field_b = StrongCacheEntry.field_F;
@@ -510,7 +510,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
           }
           if (param1) {
-            ArchiveRequest.field_w.updatePointerSelection(0, DelegatingCanvas.findMembershipButtonAtPoint(ob.field_g, -13412, ParticleTrail.field_c), DelegatingCanvas.findMembershipButtonAtPoint(RegistrationAgreementPane.field_R, -13412, FullscreenStatusDialog.field_gb));
+            ArchiveRequest.field_w.updatePointerSelection(0, DelegatingCanvas.findMembershipButtonAtPoint(ClientPreferencesSupport.field_g, -13412, ParticleTrail.field_c), DelegatingCanvas.findMembershipButtonAtPoint(RegistrationAgreementPane.field_R, -13412, FullscreenStatusDialog.field_gb));
             if (ArchiveRequest.field_w.isClickOrConfirmRequested((byte) -82)) {
               if (ArchiveRequest.field_w.field_f == 0) {
                 stackIn_62_0 = 3;
@@ -638,7 +638,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (ByteArrayPoolSupport.field_c != null) {
             var4 = 357 - ByteArrayPoolSupport.field_c.field_C / 2;
             var5 = 0;
-            if (mh.field_f != 0 &&
+            if (LevelArchiveSupport.field_f != 0 &&
               var4 < RegistrationAgreementPane.field_R &&
               RegistrationAgreementPane.field_R < var4 + ByteArrayPoolSupport.field_c.field_w) {
               if (FullscreenStatusDialog.field_gb > -ByteArrayPoolSupport.field_c.field_y + 269 &&
@@ -656,8 +656,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
             if (var5 == 0 &&
               StrongCacheEntry.field_F < InterfaceThemeAndRosterSupport.field_b &&
-              ob.field_g > var4 &&
-              ob.field_g < var4 + ByteArrayPoolSupport.field_c.field_w) {
+              ClientPreferencesSupport.field_g > var4 &&
+              ClientPreferencesSupport.field_g < var4 + ByteArrayPoolSupport.field_c.field_w) {
               if (-ByteArrayPoolSupport.field_c.field_y + 269 < ParticleTrail.field_c &&
                 ParticleTrail.field_c < 269) {
                 InterfaceThemeAndRosterSupport.field_b = StrongCacheEntry.field_F;
@@ -669,7 +669,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
           }
           if (param1) {
-            ArchiveRequest.field_w.updatePointerSelection(0, DelegatingCanvas.findMembershipButtonAtPoint(ob.field_g, -13412, ParticleTrail.field_c), DelegatingCanvas.findMembershipButtonAtPoint(RegistrationAgreementPane.field_R, -13412, FullscreenStatusDialog.field_gb));
+            ArchiveRequest.field_w.updatePointerSelection(0, DelegatingCanvas.findMembershipButtonAtPoint(ClientPreferencesSupport.field_g, -13412, ParticleTrail.field_c), DelegatingCanvas.findMembershipButtonAtPoint(RegistrationAgreementPane.field_R, -13412, FullscreenStatusDialog.field_gb));
             if (ArchiveRequest.field_w.isClickOrConfirmRequested((byte) -82)) {
               if (ArchiveRequest.field_w.field_f == 0) {
                 stackIn_62_0 = 3;

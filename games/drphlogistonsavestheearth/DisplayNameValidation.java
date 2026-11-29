@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class d {
+final class DisplayNameValidation {
     static int[] field_d;
     static java.math.BigInteger field_a;
     static int field_b;
@@ -12,7 +12,7 @@ final class d {
         field_d = null;
         field_a = null;
         if (param0 < 32) {
-          d.clearStaticReferences((byte) 105);
+          DisplayNameValidation.clearStaticReferences((byte) 105);
         }
     }
 
@@ -27,7 +27,7 @@ final class d {
         try {
           if (param0 != -18254) {
             var3 = (CharSequence) null;
-            d.isValidDisplayName(23, (CharSequence) null);
+            DisplayNameValidation.isValidDisplayName(23, (CharSequence) null);
           }
           stackIn_3_0 = DisplayNameSupport.hasValidDisplayNameCharacters(param1, false, 0);
           return stackIn_3_0;

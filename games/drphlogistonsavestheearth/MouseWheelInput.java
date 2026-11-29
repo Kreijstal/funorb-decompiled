@@ -100,19 +100,19 @@ abstract class MouseWheelInput {
               EmailDomainValidator.field_d.shutdown((byte) 104);
             }
             var1_int = 35 / ((param0 + 45) / 48);
-            if (null != uj.field_h) {
+            if (null != PendingPayloadRequest.field_h) {
               try {
-                uj.field_h.close(-126);
+                PendingPayloadRequest.field_h.close(-126);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
               }
             }
-            if (rc.field_d != null) {
-              for (var2 = 0; rc.field_d.length > var2; var2++) {
-                if (rc.field_d[var2] != null) {
+            if (RankingAndProgressState.field_d != null) {
+              for (var2 = 0; RankingAndProgressState.field_d.length > var2; var2++) {
+                if (RankingAndProgressState.field_d[var2] != null) {
                   try {
-                    rc.field_d[var2].close(-104);
+                    RankingAndProgressState.field_d[var2].close(-104);
                   } catch (java.io.IOException decompiledCaughtParameter1) {
                     decompiledCaughtException = decompiledCaughtParameter1;
                     var3 = (IOException) (Object) decompiledCaughtException;

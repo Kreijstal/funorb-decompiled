@@ -48,7 +48,7 @@ class DualLinkNode extends IntrusiveNode {
         this.secondaryPrevious = null;
     }
 
-    public static void d(int param0) {
+    public static void clearSharedWidgetResources(int param0) {
         field_s = null;
         field_o = null;
         if (param0 != -24338) {

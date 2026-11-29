@@ -60,7 +60,7 @@ final class TrackedSoundEffect extends IntrusiveNode {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = lf.decodeBase37DisplayName(ub.encodeBase37AccountName(122, param1), (byte) -98);
+          var2 = Base37TextSupport.decodeBase37DisplayName(AccountNameEncoding.encodeBase37AccountName(122, param1), (byte) -98);
           if (var2 == null) {
             var2 = "";
           }
@@ -106,7 +106,7 @@ final class TrackedSoundEffect extends IntrusiveNode {
             var13 = param3;
             var14 = param7;
             var15 = (16711422 & var17[var11]) >> 1;
-            var10[var11] = (rk.bitwiseAnd(33423494, var13) >> 9) + (rk.bitwiseAnd(33423360, var12) >> 1) - (-rk.bitwiseAnd(255, var14 >> 17) - var15);
+            var10[var11] = (ButtonSpriteResources.bitwiseAnd(33423494, var13) >> 9) + (ButtonSpriteResources.bitwiseAnd(33423360, var12) >> 1) - (-ButtonSpriteResources.bitwiseAnd(255, var14 >> 17) - var15);
             param1++;
             param8 = param8 + param0;
             param3 = param3 + param5;

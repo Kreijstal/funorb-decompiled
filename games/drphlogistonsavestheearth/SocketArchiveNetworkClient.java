@@ -31,7 +31,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           }
           var4_int = param1.getGroupIdByName(param0, (byte) -83);
           var5 = param1.getFileIdByName((byte) -99, param3, var4_int);
-          stackIn_3_0 = TextValidationStatus.a(param1, var4_int, -114, var5);
+          stackIn_3_0 = TextValidationStatus.loadRgbSpriteFramesById(param1, var4_int, -114, var5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

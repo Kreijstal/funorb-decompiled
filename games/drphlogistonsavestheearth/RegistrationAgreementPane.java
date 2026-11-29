@@ -80,8 +80,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var4 = new DefaultTextWidgetRenderer(DualLinkNode.field_i, 0, 0, 0, 0, 16777215, -1, 3, 0, DualLinkNode.field_i.field_x, -1, 2147483647, true);
           this.field_Q = new RichTextWidget(var7, var4);
           this.field_Q.field_v = "";
-          this.field_Q.setHotspotTooltip(we.field_d, 0, 124);
-          this.field_Q.setHotspotTooltip(we.field_d, 1, 115);
+          this.field_Q.setHotspotTooltip(StartupProgressState.field_d, 0, 124);
+          this.field_Q.setHotspotTooltip(StartupProgressState.field_d, 1, 115);
           this.field_Q.field_u = (WidgetEventListener) (this);
           this.field_Q.field_w = -40 + this.field_w;
           this.field_Q.setTextBounds(0, -40 + this.field_w, 26, var3);

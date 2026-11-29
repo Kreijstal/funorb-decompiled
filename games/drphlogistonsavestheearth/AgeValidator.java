@@ -63,7 +63,7 @@ final class AgeValidator extends TextFieldValidator {
         try {
           if (ClientException.field_c == -1 &&
             Bzip2State.field_B == -1) {
-            Bzip2State.field_B = ob.field_g;
+            Bzip2State.field_B = ClientPreferencesSupport.field_g;
             ClientException.field_c = ParticleTrail.field_c;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -191,7 +191,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param1);
-          if (!ContentTransitionDialog.a(var4, param0 - 640)) {
+          if (!ContentTransitionDialog.isDecimalInteger(var4, param0 - 640)) {
             stackIn_2_0 = LoginCredentials.field_b;
             return stackIn_2_0;
           }

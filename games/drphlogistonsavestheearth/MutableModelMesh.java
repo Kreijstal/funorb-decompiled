@@ -94,7 +94,7 @@ final class MutableModelMesh {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_a == TextLineMetrics.field_c[var4].field_a) {
               var5 = TextLineMetrics.field_c[var4].getChatMessagePriority((byte) -79);
-              if (TickMarkSliderPainter.field_e[var5] > ee.field_a) {
+              if (TickMarkSliderPainter.field_e[var5] > RasterHighlightSupport.field_a) {
                 TickMarkSliderPainter.field_e[var5] = TickMarkSliderPainter.field_e[var5] - 1;
                 decompiledFrameRemainder0 = false;
               }

@@ -16,7 +16,7 @@ abstract class SpriteGeometry extends DualLinkNode {
 
     abstract void drawRotatedAboutNearest(int param0, int param1, int param2, int param3, int param4, int param5);
 
-    public static void g(int param0) {
+    public static void clearLevelAndLoginSupportReferences(int param0) {
         if (param0 < -44) {
           field_x = null;
           field_E = null;
@@ -100,7 +100,7 @@ abstract class SpriteGeometry extends DualLinkNode {
                 var1 != 8) {
                 break;
               }
-              ByteArrayPoolSupport.switchMusicTrack(param0 + 8371, true, le.field_e);
+              ByteArrayPoolSupport.switchMusicTrack(param0 + 8371, true, GameLoginPacketSupport.field_e);
               if (LoginMethod.field_a.levelNumber >= 3) {
                 if (GuestSessionSupport.isGuestSession(param0 ^ -8372)) {
                   LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
@@ -124,7 +124,7 @@ abstract class SpriteGeometry extends DualLinkNode {
               LoginMethod.field_a.resetLevelSession(86);
               return;
             case 6:
-              ByteArrayPoolSupport.switchMusicTrack(param0 + 8371, true, le.field_e);
+              ByteArrayPoolSupport.switchMusicTrack(param0 + 8371, true, GameLoginPacketSupport.field_e);
               break;
             case 5:
               ByteArrayPoolSupport.switchMusicTrack(-1, true, ActorParticleTrail.field_l);
@@ -285,7 +285,7 @@ abstract class SpriteGeometry extends DualLinkNode {
                 var1 != 8) {
                 break;
               }
-              ByteArrayPoolSupport.switchMusicTrack(param0 + 8371, true, le.field_e);
+              ByteArrayPoolSupport.switchMusicTrack(param0 + 8371, true, GameLoginPacketSupport.field_e);
               if (LoginMethod.field_a.levelNumber >= 3) {
                 if (GuestSessionSupport.isGuestSession(param0 ^ -8372)) {
                   LoginMethod.field_a.returnToMenuWithRunResults((byte) 69);
@@ -309,7 +309,7 @@ abstract class SpriteGeometry extends DualLinkNode {
               LoginMethod.field_a.resetLevelSession(86);
               return;
             case 6:
-              ByteArrayPoolSupport.switchMusicTrack(param0 + 8371, true, le.field_e);
+              ByteArrayPoolSupport.switchMusicTrack(param0 + 8371, true, GameLoginPacketSupport.field_e);
               break;
             case 5:
               ByteArrayPoolSupport.switchMusicTrack(-1, true, ActorParticleTrail.field_l);

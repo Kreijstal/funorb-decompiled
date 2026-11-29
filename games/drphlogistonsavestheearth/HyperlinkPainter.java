@@ -11,7 +11,7 @@ final class HyperlinkPainter implements WidgetRenderer {
     private int field_d;
     static IndexedSprite field_h;
 
-    final static void a(int param0) {
+    final static void handleProgressLoadOrUpdateReply(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -46,7 +46,7 @@ final class HyperlinkPainter implements WidgetRenderer {
               var5 = var11.length << 2;
             }
             for (var7 = 0; var7 < var5; var7++) {
-              var6[var7 >> 2] = var6[var7 >> 2] + (var9.readUnsignedByte(31760) << (rk.bitwiseAnd(var7, 3) << 8));
+              var6[var7 >> 2] = var6[var7 >> 2] + (var9.readUnsignedByte(31760) << (ButtonSpriteResources.bitwiseAnd(var7, 3) << 8));
             }
             var4.field_i = true;
             var4.unlink(param0 + 14939);

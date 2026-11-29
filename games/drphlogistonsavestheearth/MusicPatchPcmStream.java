@@ -451,7 +451,7 @@ final class MusicPatchPcmStream extends PcmStream {
           MusicPatchPcmStream.readCurrentDisplayName(115);
         }
         if (ClientDisplaySupport.field_b == 10 ||
-          !WidgetStyle.a(true)) {
+          !WidgetStyle.checkStartupReadinessFlag(true)) {
           NodeHashTableIterator.openFreshAccountDialog(true);
           ClientDisplaySupport.field_b = 11;
         }

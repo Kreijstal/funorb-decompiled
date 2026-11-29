@@ -242,7 +242,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
     }
 
-    final static boolean a(CharSequence param0, int param1) {
+    final static boolean isDecimalInteger(CharSequence param0, int param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         boolean stackIn_3_0 = false;
@@ -253,9 +253,9 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         try {
           if (param1 != 7552) {
             var3 = (CharSequence) null;
-            ContentTransitionDialog.a((CharSequence) null, 52);
+            ContentTransitionDialog.isDecimalInteger((CharSequence) null, 52);
           }
-          stackIn_3_0 = fc.canParseIntInRadix(true, -44, param0, 10);
+          stackIn_3_0 = LogoSpecularTable.canParseIntInRadix(true, -44, param0, 10);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

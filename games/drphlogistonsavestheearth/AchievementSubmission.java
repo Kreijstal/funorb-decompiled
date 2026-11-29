@@ -12,7 +12,7 @@ final class AchievementSubmission extends IntrusiveNode {
     int field_n;
     int field_o;
 
-    public static void a(byte param0) {
+    public static void clearAchievementSubmissionReferences(byte param0) {
         field_k = null;
         if (param0 <= 9) {
           AchievementSubmission.isAccountNameSeparator('3', 12);

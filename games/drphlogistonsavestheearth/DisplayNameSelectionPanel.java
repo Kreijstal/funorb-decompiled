@@ -49,7 +49,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (!this.canSubmitDisplayName(737797090)) {
           return;
         }
-        DropTargetWidgetContainer.a(1, this.field_M.field_p);
+        DropTargetWidgetContainer.openAccountDialogWithSelectedText(1, this.field_M.field_p);
     }
 
     final void updatePointer(UiWidget param0, int param1, int param2, byte param3) {
@@ -133,10 +133,10 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           var8Lifetime1 = SecondaryNodeDeque.sampleFixedPointSine(-20870, var6Lifetime1) >> 8;
           var9Lifetime1 = LoginCredentials.sampleFixedPointSine(var6Lifetime1, (byte) 74) >> 8;
           if (ParticleTrail.field_c != -1 &&
-            ob.field_g != -1) {
+            ClientPreferencesSupport.field_g != -1) {
             var7Lifetime1 = ParticleTrail.field_c - 320;
             var9Lifetime1 = -128;
-            var8Lifetime1 = 240 - ob.field_g;
+            var8Lifetime1 = 240 - ClientPreferencesSupport.field_g;
           }
           var10 = 256.0 / Math.sqrt((double)(var9Lifetime1 * var9Lifetime1 + (var7Lifetime1 * var7Lifetime1 + var8Lifetime1 * var8Lifetime1)));
           var8Lifetime1 = (int)((double)var8Lifetime1 * var10);
@@ -163,7 +163,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
               PendingReflectionCheck.field_u[var18] = PendingReflectionCheck.field_u[var18] + FullscreenFocusCanvas.field_b[var15][var18];
             }
             StartupPresentation.projectMeshAndBucketFaces(true, PendingReflectionCheck.field_u, false, ArchiveProvider.field_e, false, var17, -45);
-            EmailLoginCredentials.a(var8Lifetime1, var13Lifetime1, var14, var7Lifetime1, var9Lifetime1, var12Lifetime1, (byte) -81, var17);
+            EmailLoginCredentials.drawLitMeshFaces(var8Lifetime1, var13Lifetime1, var14, var7Lifetime1, var9Lifetime1, var12Lifetime1, (byte) -81, var17);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -445,7 +445,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         return false;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void configureMembershipSlideTiming(byte param0, int param1) {
         if (param0 <= 108) {
           DisplayNameSelectionPanel.resetStaticState(110);
         }

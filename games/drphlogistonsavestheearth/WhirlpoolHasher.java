@@ -62,7 +62,7 @@ final class WhirlpoolHasher {
                 this.field_g = 0;
                 this.field_b = 0;
               }
-              this.field_k[this.field_g] = (byte)rk.bitwiseAnd(255, var8 << 8 - var7);
+              this.field_k[this.field_g] = (byte)ButtonSpriteResources.bitwiseAnd(255, var8 << 8 - var7);
               this.field_b = this.field_b + var7;
               param2 = param2 - 8L;
               var5_int++;
@@ -90,7 +90,7 @@ final class WhirlpoolHasher {
               this.field_g = 0;
               this.field_b = 0;
             }
-            this.field_k[this.field_g] = (byte)rk.bitwiseAnd(var8Lifetime1 << 8 - var7, 255);
+            this.field_k[this.field_g] = (byte)ButtonSpriteResources.bitwiseAnd(var8Lifetime1 << 8 - var7, 255);
             this.field_b = this.field_b + (int)param2;
           }
           return;
@@ -181,7 +181,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          this.field_k[this.field_g] = (byte)GameAppletShell.intOr((int) this.field_k[this.field_g], 128 >>> rk.bitwiseAnd(7, this.field_b));
+          this.field_k[this.field_g] = (byte)GameAppletShell.intOr((int) this.field_k[this.field_g], 128 >>> ButtonSpriteResources.bitwiseAnd(7, this.field_b));
           this.field_g = this.field_g + 1;
           if (param1 > -94) {
             return;
@@ -250,7 +250,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearClientConnectionReferences(int param0) {
         field_e = null;
         if (param0 != 0) {
           WhirlpoolHasher.getSaveResultsLoginPrompt(false, true, -15, true);
@@ -395,7 +395,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_i[var3Lifetime1] = GuestPlayConfirmationForm.bitwiseXor(this.field_i[var3Lifetime1], AccountRequestState.field_c[var4][rk.bitwiseAnd((int)(this.field_q[rk.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5), 255)]);
+              this.field_i[var3Lifetime1] = GuestPlayConfirmationForm.bitwiseXor(this.field_i[var3Lifetime1], AccountRequestState.field_c[var4][ButtonSpriteResources.bitwiseAnd((int)(this.field_q[ButtonSpriteResources.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5), 255)]);
               var5 -= 8;
               var4++;
             }
@@ -410,7 +410,7 @@ final class WhirlpoolHasher {
             var4Lifetime1 = var8;
             var5Lifetime1 = 56;
             while (var8 < 8) {
-              this.field_i[var3Lifetime1Lifetime2] = GuestPlayConfirmationForm.bitwiseXor(this.field_i[var3Lifetime1Lifetime2], AccountRequestState.field_c[var8][rk.bitwiseAnd(255, (int)(this.field_h[rk.bitwiseAnd(7, var3Lifetime1Lifetime2 - var8)] >>> var5Lifetime1))]);
+              this.field_i[var3Lifetime1Lifetime2] = GuestPlayConfirmationForm.bitwiseXor(this.field_i[var3Lifetime1Lifetime2], AccountRequestState.field_c[var8][ButtonSpriteResources.bitwiseAnd(255, (int)(this.field_h[ButtonSpriteResources.bitwiseAnd(7, var3Lifetime1Lifetime2 - var8)] >>> var5Lifetime1))]);
               var5Lifetime1 -= 8;
               var8++;
             }

@@ -311,7 +311,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         if (param0 == 10) {
           GameplayPresentationSupport.field_h[5] = MenuLabelResources.field_a;
           GameplayPresentationSupport.field_h[6] = Cp1252TextSupport.field_e;
-          GameplayPresentationSupport.field_h[3] = of.field_x;
+          GameplayPresentationSupport.field_h[3] = ConnectionTimingSupport.field_x;
           GameplayPresentationSupport.field_h[7] = MultiplierPickupSprites.field_a[0];
           return;
         }

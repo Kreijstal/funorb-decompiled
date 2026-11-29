@@ -117,7 +117,7 @@ final class ChatMessage {
         } else {
           this.field_e = null;
         }
-        this.field_d = ob.field_a;
+        this.field_d = ClientPreferencesSupport.field_a;
     }
 
     final int getChatMessagePriority(byte param0) {
@@ -134,7 +134,7 @@ final class ChatMessage {
             return 1;
           }
           var2 = 19 / ((param0 + 29) / 38);
-          if (of.field_v != 2) {
+          if (ConnectionTimingSupport.field_v != 2) {
             return 0;
           }
           if (!SectorCacheStore.hasFriendWithName(this.field_b, (byte) -119)) {
@@ -146,7 +146,7 @@ final class ChatMessage {
           return 1;
         }
         var2Lifetime1 = 19 / ((param0 + 29) / 38);
-        if (of.field_v != 2) {
+        if (ConnectionTimingSupport.field_v != 2) {
           return 0;
         }
         if (!SectorCacheStore.hasFriendWithName(this.field_b, (byte) -119)) {

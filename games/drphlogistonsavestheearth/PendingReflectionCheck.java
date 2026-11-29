@@ -301,7 +301,7 @@ final class PendingReflectionCheck extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0) {
+    final static void clearLoginOptionFromPacket(byte param0) {
         DisplayMode.field_i = false;
         int var1 = 51 % ((-60 - param0) / 37);
         LabeledWidgetContainer.field_N.readUnsignedByte(31760);

@@ -62,7 +62,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
             MarkerSliderWidget.field_O = AppletSessionSupport.field_b;
           } else {
             try {
-              uj.field_j = new BufferedSocket((java.net.Socket) (CachedArchiveSource.field_q.result), DraggableWidgetContainer.field_I);
+              PendingPayloadRequest.field_j = new BufferedSocket((java.net.Socket) (CachedArchiveSource.field_q.result), DraggableWidgetContainer.field_I);
               var4 = LabeledWidgetContainer.field_N;
               var5 = var4;
               WhirlpoolHasher.field_p.position = 0;

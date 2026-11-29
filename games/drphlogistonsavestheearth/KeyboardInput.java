@@ -7,7 +7,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
 
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
-          if (ji.field_c != null) {
+          if (KeyboardAndHudState.field_c != null) {
             ValidationStatusIcon.field_O = -1;
           }
         } catch (RuntimeException runtimeException) {
@@ -19,13 +19,13 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         int var2_int = 0;
         int var3 = 0;
         try {
-          if (null != ji.field_c) {
+          if (null != KeyboardAndHudState.field_c) {
             var2_int = param0.getKeyChar();
             if (var2_int != 0 &&
               65535 != var2_int &&
               ProxySocketConnector.isSupportedCp1252KeyCharacter((char) var2_int, 8192)) {
               var3 = 1 + DirectByteStorage.field_j & 127;
-              if (var3 != rc.field_g) {
+              if (var3 != RankingAndProgressState.field_g) {
                 QuickChatPhraseRepository.field_f[DirectByteStorage.field_j] = -1;
                 AwtRasterBuffer.field_a[DirectByteStorage.field_j] = (char)var2_int;
                 DirectByteStorage.field_j = var3;
@@ -57,14 +57,14 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         int var3 = 0;
         int var3Lifetime1;
         try {
-          if (null == ji.field_c) {
+          if (null == KeyboardAndHudState.field_c) {
             return;
           }
           ClientInputAndLoginState.field_c = 0;
           var2_int = param0.getKeyCode();
           if (var2_int >= 0 &&
-            d.field_d.length > var2_int) {
-            var2_int = d.field_d[var2_int];
+            DisplayNameValidation.field_d.length > var2_int) {
+            var2_int = DisplayNameValidation.field_d[var2_int];
             if ((var2_int & 128) != 0) {
               var2_int = -1;
             }
@@ -81,7 +81,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
           }
           if (var2_int >= 0) {
             var3 = 127 & DirectByteStorage.field_j + 1;
-            if (rc.field_g != var3) {
+            if (RankingAndProgressState.field_g != var3) {
               QuickChatPhraseRepository.field_f[DirectByteStorage.field_j] = var2_int;
               AwtRasterBuffer.field_a[DirectByteStorage.field_j] = (char)0;
               DirectByteStorage.field_j = var3;
@@ -126,12 +126,12 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != ji.field_c) {
+          if (null != KeyboardAndHudState.field_c) {
             ClientInputAndLoginState.field_c = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              d.field_d.length > var2_int) {
-              var2_int = d.field_d[var2_int] & -129;
+              DisplayNameValidation.field_d.length > var2_int) {
+              var2_int = DisplayNameValidation.field_d[var2_int] & -129;
             } else {
               var2_int = -1;
             }

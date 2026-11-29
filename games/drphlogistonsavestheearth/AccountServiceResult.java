@@ -73,7 +73,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static void a(byte param0) {
+    final static void openGuestAccountScreen(byte param0) {
         if (!LevelProjectile.field_G) {
           throw new IllegalStateException();
         }

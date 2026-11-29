@@ -460,7 +460,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_K.field_v = ProgressPacketAndFixedPointSupport.field_c;
         this.field_P.field_v = TickMarkSliderPainter.field_i;
         this.field_J.field_v = PasswordValidator.field_r;
-        this.field_S.field_v = md.field_b;
+        this.field_S.field_v = MembershipTextResources.field_b;
         this.field_ab.field_v = StatefulWidgetStyle.field_u;
         this.field_Q.field_v = ValidationStatusWidget.field_K;
         this.field_T.field_v = DebouncedFieldValidator.field_g;
@@ -487,7 +487,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + this.addLabeledField(170, this.field_P, BufferedRandomAccessFile.field_c, 16777215, var3);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(IsaacRandom.field_a, 170, this.field_J, (byte) -103, var3, "", 20) + 5);
         var3 = var3 + this.addLabeledField(170, this.field_S, IntHashTable.field_a, 16777215, var3);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, this.field_ab, SoundCache.field_a, 170, (byte) -105, ob.field_d) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, this.field_ab, SoundCache.field_a, 170, (byte) -105, ClientPreferencesSupport.field_d) + 5);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(var3, this.field_K, SocketConnector.field_h, 170, (byte) -83, TextValidationStatus.field_b) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(this.field_Q, var3, (byte) -77, 170, MusicPatchEnvelope.field_c);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_w, 25, this.field_T, true, -120 + this.field_w, 5, LoginCredentials.field_d, 11579568, GameAppletShell.field_d);
@@ -496,8 +496,8 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(DualLinkNode.field_i, 0, 0, 0, 0, 16777215, -1, 0, 0, DualLinkNode.field_i.field_x, -1, 2147483647, true);
         this.field_Z = new RichTextWidget(var2, var5);
         this.field_Z.field_v = "";
-        this.field_Z.setHotspotTooltip(we.field_d, 0, -64);
-        this.field_Z.setHotspotTooltip(we.field_d, 1, -73);
+        this.field_Z.setHotspotTooltip(StartupProgressState.field_d, 0, -64);
+        this.field_Z.setHotspotTooltip(StartupProgressState.field_d, 1, -73);
         this.field_Z.field_u = (WidgetEventListener) (this);
         this.field_Z.setTextBounds(0, this.field_w - 90, 46, var3);
         var3 = var3 + (this.field_Z.field_k + 15);

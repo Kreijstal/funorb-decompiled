@@ -438,7 +438,7 @@ final class MidiPcmStream extends PcmStream {
           ScriptFontResources.field_a = new NineSliceFrame(param2);
           ArchiveSourceManager.field_h = param0;
           AchievementArtwork.field_d = param1;
-          GameProgressUpdate.d(-1321745375);
+          GameProgressUpdate.drawAccountNoticeFrameAndRows(-1321745375);
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ug.KA(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -806,45 +806,45 @@ final class MidiPcmStream extends PcmStream {
           var5Lifetime1Lifetime3 = (param0 & 32675) >> 8;
           var6Lifetime1Lifetime2 = (8325095 & param0) >> 16;
           if (var5Lifetime1Lifetime3 == 0) {
-            this.field_t[var4Lifetime1Lifetime3] = rk.bitwiseAnd(this.field_t[var4Lifetime1Lifetime3], -2080769) + (var6Lifetime1Lifetime2 << 14);
+            this.field_t[var4Lifetime1Lifetime3] = ButtonSpriteResources.bitwiseAnd(this.field_t[var4Lifetime1Lifetime3], -2080769) + (var6Lifetime1Lifetime2 << 14);
           }
           if (var5Lifetime1Lifetime3 == 32) {
-            this.field_t[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + rk.bitwiseAnd(-16257, this.field_t[var4Lifetime1Lifetime3]);
+            this.field_t[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + ButtonSpriteResources.bitwiseAnd(-16257, this.field_t[var4Lifetime1Lifetime3]);
           }
           if (var5Lifetime1Lifetime3 == 1) {
-            this.field_q[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + rk.bitwiseAnd(this.field_q[var4Lifetime1Lifetime3], -16257);
+            this.field_q[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + ButtonSpriteResources.bitwiseAnd(this.field_q[var4Lifetime1Lifetime3], -16257);
           }
           if (var5Lifetime1Lifetime3 == 33) {
-            this.field_q[var4Lifetime1Lifetime3] = rk.bitwiseAnd(-128, this.field_q[var4Lifetime1Lifetime3]) + var6Lifetime1Lifetime2;
+            this.field_q[var4Lifetime1Lifetime3] = ButtonSpriteResources.bitwiseAnd(-128, this.field_q[var4Lifetime1Lifetime3]) + var6Lifetime1Lifetime2;
           }
           if (var5Lifetime1Lifetime3 == 5) {
-            this.field_D[var4Lifetime1Lifetime3] = rk.bitwiseAnd(this.field_D[var4Lifetime1Lifetime3], -16257) + (var6Lifetime1Lifetime2 << 7);
+            this.field_D[var4Lifetime1Lifetime3] = ButtonSpriteResources.bitwiseAnd(this.field_D[var4Lifetime1Lifetime3], -16257) + (var6Lifetime1Lifetime2 << 7);
           }
           if (var5Lifetime1Lifetime3 == 37) {
-            this.field_D[var4Lifetime1Lifetime3] = rk.bitwiseAnd(this.field_D[var4Lifetime1Lifetime3], -128) + var6Lifetime1Lifetime2;
+            this.field_D[var4Lifetime1Lifetime3] = ButtonSpriteResources.bitwiseAnd(this.field_D[var4Lifetime1Lifetime3], -128) + var6Lifetime1Lifetime2;
           }
           if (7 == var5Lifetime1Lifetime3) {
-            this.field_u[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + rk.bitwiseAnd(this.field_u[var4Lifetime1Lifetime3], -16257);
+            this.field_u[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + ButtonSpriteResources.bitwiseAnd(this.field_u[var4Lifetime1Lifetime3], -16257);
           }
           if (var5Lifetime1Lifetime3 == 39) {
-            this.field_u[var4Lifetime1Lifetime3] = rk.bitwiseAnd(this.field_u[var4Lifetime1Lifetime3], -128) + var6Lifetime1Lifetime2;
+            this.field_u[var4Lifetime1Lifetime3] = ButtonSpriteResources.bitwiseAnd(this.field_u[var4Lifetime1Lifetime3], -128) + var6Lifetime1Lifetime2;
           }
           if (var5Lifetime1Lifetime3 == 10) {
-            this.field_y[var4Lifetime1Lifetime3] = rk.bitwiseAnd(-16257, this.field_y[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
+            this.field_y[var4Lifetime1Lifetime3] = ButtonSpriteResources.bitwiseAnd(-16257, this.field_y[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
           }
           if (var5Lifetime1Lifetime3 == 42) {
-            this.field_y[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + rk.bitwiseAnd(this.field_y[var4Lifetime1Lifetime3], -128);
+            this.field_y[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + ButtonSpriteResources.bitwiseAnd(this.field_y[var4Lifetime1Lifetime3], -128);
           }
           if (var5Lifetime1Lifetime3 == 11) {
-            this.field_o[var4Lifetime1Lifetime3] = rk.bitwiseAnd(-16257, this.field_o[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
+            this.field_o[var4Lifetime1Lifetime3] = ButtonSpriteResources.bitwiseAnd(-16257, this.field_o[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
           }
           if (var5Lifetime1Lifetime3 == 43) {
-            this.field_o[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + rk.bitwiseAnd(-128, this.field_o[var4Lifetime1Lifetime3]);
+            this.field_o[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + ButtonSpriteResources.bitwiseAnd(-128, this.field_o[var4Lifetime1Lifetime3]);
           }
           switch (var5Lifetime1Lifetime3) {
             case 64:
               if (var6Lifetime1Lifetime2 < 64) {
-                this.field_C[var4Lifetime1Lifetime3] = rk.bitwiseAnd(this.field_C[var4Lifetime1Lifetime3], -2);
+                this.field_C[var4Lifetime1Lifetime3] = ButtonSpriteResources.bitwiseAnd(this.field_C[var4Lifetime1Lifetime3], -2);
                 if (var8 != 0) {
                   this.field_C[var4Lifetime1Lifetime3] = GameAppletShell.intOr(this.field_C[var4Lifetime1Lifetime3], 1);
                 }
@@ -855,7 +855,7 @@ final class MidiPcmStream extends PcmStream {
             case 65:
               if (var6Lifetime1Lifetime2 < 64) {
                 this.releaseUnheldPortamentoNotes(var4Lifetime1Lifetime3, -16596);
-                this.field_C[var4Lifetime1Lifetime3] = rk.bitwiseAnd(this.field_C[var4Lifetime1Lifetime3], -3);
+                this.field_C[var4Lifetime1Lifetime3] = ButtonSpriteResources.bitwiseAnd(this.field_C[var4Lifetime1Lifetime3], -3);
                 if (var8 != 0) {
                   this.field_C[var4Lifetime1Lifetime3] = GameAppletShell.intOr(this.field_C[var4Lifetime1Lifetime3], 2);
                 }
@@ -864,16 +864,16 @@ final class MidiPcmStream extends PcmStream {
               }
               break;
             case 99:
-              this.field_n[var4Lifetime1Lifetime3] = rk.bitwiseAnd(127, this.field_n[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
+              this.field_n[var4Lifetime1Lifetime3] = ButtonSpriteResources.bitwiseAnd(127, this.field_n[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
               break;
             case 98:
-              this.field_n[var4Lifetime1Lifetime3] = rk.bitwiseAnd(16256, this.field_n[var4Lifetime1Lifetime3]) + var6Lifetime1Lifetime2;
+              this.field_n[var4Lifetime1Lifetime3] = ButtonSpriteResources.bitwiseAnd(16256, this.field_n[var4Lifetime1Lifetime3]) + var6Lifetime1Lifetime2;
               break;
             case 101:
-              this.field_n[var4Lifetime1Lifetime3] = rk.bitwiseAnd(this.field_n[var4Lifetime1Lifetime3], 127) + 16384 + (var6Lifetime1Lifetime2 << 7);
+              this.field_n[var4Lifetime1Lifetime3] = ButtonSpriteResources.bitwiseAnd(this.field_n[var4Lifetime1Lifetime3], 127) + 16384 + (var6Lifetime1Lifetime2 << 7);
               break;
             case 100:
-              this.field_n[var4Lifetime1Lifetime3] = rk.bitwiseAnd(16256, this.field_n[var4Lifetime1Lifetime3]) + (16384 + var6Lifetime1Lifetime2);
+              this.field_n[var4Lifetime1Lifetime3] = ButtonSpriteResources.bitwiseAnd(16256, this.field_n[var4Lifetime1Lifetime3]) + (16384 + var6Lifetime1Lifetime2);
               break;
             case 120:
               this.stopAllVoices(var4Lifetime1Lifetime3, (byte) 6);
@@ -887,31 +887,31 @@ final class MidiPcmStream extends PcmStream {
             case 6:
               var7 = this.field_n[var4Lifetime1Lifetime3];
               if (16384 == var7) {
-                this.field_z[var4Lifetime1Lifetime3] = rk.bitwiseAnd(this.field_z[var4Lifetime1Lifetime3], -16257) + (var6Lifetime1Lifetime2 << 7);
+                this.field_z[var4Lifetime1Lifetime3] = ButtonSpriteResources.bitwiseAnd(this.field_z[var4Lifetime1Lifetime3], -16257) + (var6Lifetime1Lifetime2 << 7);
               }
               break;
             case 38:
               var7Lifetime1 = this.field_n[var4Lifetime1Lifetime3];
               if (var7Lifetime1 == 16384) {
-                this.field_z[var4Lifetime1Lifetime3] = rk.bitwiseAnd(-128, this.field_z[var4Lifetime1Lifetime3]) + var6Lifetime1Lifetime2;
+                this.field_z[var4Lifetime1Lifetime3] = ButtonSpriteResources.bitwiseAnd(-128, this.field_z[var4Lifetime1Lifetime3]) + var6Lifetime1Lifetime2;
               }
               break;
             case 16:
-              this.field_E[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + rk.bitwiseAnd(this.field_E[var4Lifetime1Lifetime3], -16257);
+              this.field_E[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + ButtonSpriteResources.bitwiseAnd(this.field_E[var4Lifetime1Lifetime3], -16257);
               break;
             case 48:
-              this.field_E[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + rk.bitwiseAnd(-128, this.field_E[var4Lifetime1Lifetime3]);
+              this.field_E[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + ButtonSpriteResources.bitwiseAnd(-128, this.field_E[var4Lifetime1Lifetime3]);
               break;
             case 81:
               if (64 <= var6Lifetime1Lifetime2) {
                 this.field_C[var4Lifetime1Lifetime3] = GameAppletShell.intOr(this.field_C[var4Lifetime1Lifetime3], 4);
                 if (var8 != 0) {
                   this.resetChannelRetriggerPhases(var4Lifetime1Lifetime3, 6798);
-                  this.field_C[var4Lifetime1Lifetime3] = rk.bitwiseAnd(this.field_C[var4Lifetime1Lifetime3], -5);
+                  this.field_C[var4Lifetime1Lifetime3] = ButtonSpriteResources.bitwiseAnd(this.field_C[var4Lifetime1Lifetime3], -5);
                 }
               } else {
                 this.resetChannelRetriggerPhases(var4Lifetime1Lifetime3, 6798);
-                this.field_C[var4Lifetime1Lifetime3] = rk.bitwiseAnd(this.field_C[var4Lifetime1Lifetime3], -5);
+                this.field_C[var4Lifetime1Lifetime3] = ButtonSpriteResources.bitwiseAnd(this.field_C[var4Lifetime1Lifetime3], -5);
               }
               break;
             case 17:
@@ -1062,7 +1062,7 @@ final class MidiPcmStream extends PcmStream {
         var5 = 0;
         var3 = var5;
         while (var5 < 16) {
-          this.field_t[var5] = rk.bitwiseAnd(this.field_F[var5], -128);
+          this.field_t[var5] = ButtonSpriteResources.bitwiseAnd(this.field_F[var5], -128);
           var5++;
           if (var4 == 0) {
             continue;
@@ -1088,7 +1088,7 @@ final class MidiPcmStream extends PcmStream {
 
     private final void setDefaultProgram(int param0, int param1, int param2) {
         this.field_F[param0] = param2;
-        this.field_t[param0] = rk.bitwiseAnd(-128, param2);
+        this.field_t[param0] = ButtonSpriteResources.bitwiseAnd(-128, param2);
         this.setProgram(param2, 0, param0);
         if (param1 != 26818) {
           this.field_J = 40L;

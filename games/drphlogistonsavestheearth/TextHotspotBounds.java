@@ -36,7 +36,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         field_h = null;
     }
 
-    final static RgbSprite a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static RgbSprite loadFirstRgbSpriteById(int param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
         ResourceArchive var5 = null;
         RgbSprite stackIn_6_0 = null;
@@ -47,7 +47,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         try {
           if (param3 != 16711680) {
             var5 = (ResourceArchive) null;
-            TextHotspotBounds.a(-100, (ResourceArchive) null, -21, -59);
+            TextHotspotBounds.loadFirstRgbSpriteById(-100, (ResourceArchive) null, -21, -59);
           }
           if (!DisplayMode.decodeSpriteSheetFromArchive(param2, param1, param0, (byte) -98)) {
             return null;
@@ -68,7 +68,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4, int param5) {
+    final static void recolorGreenPixelsInRegion(int param0, int param1, int param2, int param3, byte param4, int param5) {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;

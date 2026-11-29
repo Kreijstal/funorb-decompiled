@@ -122,7 +122,7 @@ final class IntrusiveDeque {
         return var2;
     }
 
-    final static void a(int param0, int param1, boolean param2, int param3) {
+    final static void setClientOverlayColors(int param0, int param1, boolean param2, int param3) {
         DequeWidgetContainer.field_E = param1;
         if (param2) {
           field_a = (String) null;
@@ -197,7 +197,7 @@ final class IntrusiveDeque {
             var10 = new int[var3];
             var22 = var10;
             for (var6 = 0; var6 < var3; var6++) {
-              var10[var6] = MouseInput.field_a[rk.bitwiseAnd(255, (int) var21[var6])];
+              var10[var6] = MouseInput.field_a[ButtonSpriteResources.bitwiseAnd(255, (int) var21[var6])];
             }
             var1[var2] = new RgbSprite(ClientInterfaceState.field_b, RegistrationAgreementPane.field_K, ArchiveIndex.field_i[var2], EmailValidationError.field_b[var2], LevelProjectile.field_o[var2], RichTextWidget.field_J[var2], var22);
           } else {
@@ -209,7 +209,7 @@ final class IntrusiveDeque {
             var13 = var17;
             var6_ref_int__ = var13;
             for (var7 = 0; var3 > var7; var7++) {
-              var6_ref_int__[var7] = GameAppletShell.intOr(rk.bitwiseAnd(255, (int) var15[var7]) << 24, MouseInput.field_a[rk.bitwiseAnd((int) var21[var7], 255)]);
+              var6_ref_int__[var7] = GameAppletShell.intOr(ButtonSpriteResources.bitwiseAnd(255, (int) var15[var7]) << 24, MouseInput.field_a[ButtonSpriteResources.bitwiseAnd((int) var21[var7], 255)]);
             }
             var1[var2] = (RgbSprite) ((Object) new ArgbSprite(ClientInterfaceState.field_b, RegistrationAgreementPane.field_K, ArchiveIndex.field_i[var2], EmailValidationError.field_b[var2], LevelProjectile.field_o[var2], RichTextWidget.field_J[var2], var17));
           }

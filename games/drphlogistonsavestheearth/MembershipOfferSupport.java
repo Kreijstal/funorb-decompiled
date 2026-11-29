@@ -20,7 +20,7 @@ final class MembershipOfferSupport {
         var8 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
           if (param1 != 2) {
-            MembershipOfferSupport.a(123);
+            MembershipOfferSupport.openActCompletionPage(123);
           }
           DebouncedFieldValidator.field_f = param0.getParameter("overxgames");
           if (null == DebouncedFieldValidator.field_f) {
@@ -32,10 +32,10 @@ final class MembershipOfferSupport {
           }
           var6 = param0.getParameter("currency");
           if (var6 != null &&
-            ContentTransitionDialog.a((CharSequence) ((Object) var6), 7552)) {
-            gd.field_a = ActCompletionArtwork.parseDecimalInteger(10, (CharSequence) ((Object) var6));
+            ContentTransitionDialog.isDecimalInteger((CharSequence) ((Object) var6), 7552)) {
+            MembershipBenefitsState.field_a = ActCompletionArtwork.parseDecimalInteger(10, (CharSequence) ((Object) var6));
           } else {
-            gd.field_a = 2;
+            MembershipBenefitsState.field_a = 2;
           }
           TextLayout.field_d = param3;
           DequeCursor.field_e = param5;
@@ -66,7 +66,7 @@ final class MembershipOfferSupport {
         }
     }
 
-    final static void a(int param0) {
+    final static void openActCompletionPage(int param0) {
         if (param0 != 34) {
           return;
         }
@@ -79,7 +79,7 @@ final class MembershipOfferSupport {
         field_c = null;
         field_b = null;
         if (param0 != 34) {
-          MembershipOfferSupport.a(84);
+          MembershipOfferSupport.openActCompletionPage(84);
         }
     }
 

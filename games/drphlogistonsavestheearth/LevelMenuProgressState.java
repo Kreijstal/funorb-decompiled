@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qh {
+final class LevelMenuProgressState {
     static int field_b;
     static int[] field_a;
     private static String field_z;
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 1) {
-          qh.clearStaticReferences(13);
+          LevelMenuProgressState.clearStaticReferences(13);
           field_a = null;
           return;
         }

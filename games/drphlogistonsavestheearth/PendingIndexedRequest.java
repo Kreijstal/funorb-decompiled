@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jl extends IntrusiveNode {
+final class PendingIndexedRequest extends IntrusiveNode {
     static String field_i;
     int field_j;
     static ResourceLoadingProgress field_k;
@@ -89,13 +89,13 @@ final class jl extends IntrusiveNode {
           field_h = null;
           return;
         }
-        jl.getDiscardResultsPromptSuffix(false, true, false, false);
+        PendingIndexedRequest.getDiscardResultsPromptSuffix(false, true, false, false);
         field_k = null;
         field_i = null;
         field_h = null;
     }
 
-    private jl() throws Throwable {
+    private PendingIndexedRequest() throws Throwable {
         throw new Error();
     }
 

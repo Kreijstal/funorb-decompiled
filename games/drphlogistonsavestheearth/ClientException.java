@@ -10,7 +10,7 @@ final class ClientException extends RuntimeException {
     static int field_c;
     Throwable cause;
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4, RgbSprite param5, int param6, int param7, int param8) {
+    final static void configureMembershipBenefitsLayout(int param0, int param1, byte param2, int param3, int param4, RgbSprite param5, int param6, int param7, int param8) {
         try {
           if (param2 > -91) {
             field_e = (RgbSprite[]) null;

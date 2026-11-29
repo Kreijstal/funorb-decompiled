@@ -86,7 +86,7 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
             WhirlpoolHasher.field_f = ProxyAuthenticationRequiredException.loadRgbSpriteByName("benefits", ArchiveContainerDecoder.field_a, "menu_text", true);
             DualLinkNode.field_r = ProxyAuthenticationRequiredException.loadRgbSpriteByName("benefits", ArchiveContainerDecoder.field_a, "button_frame", true);
             ByteArrayPoolSupport.field_c = ProxyAuthenticationRequiredException.loadRgbSpriteByName("benefits", ArchiveContainerDecoder.field_a, "arrow", true);
-            md.field_a = (BitmapFont) ((Object) ProgressQuery.loadBinaryBitmapFontByName(ResourceLoadingProgress.field_g, ArchiveContainerDecoder.field_a, "benefits", 125, "large_font"));
+            MembershipTextResources.field_a = (BitmapFont) ((Object) ProgressQuery.loadBinaryBitmapFontByName(ResourceLoadingProgress.field_g, ArchiveContainerDecoder.field_a, "benefits", 125, "large_font"));
             ByteArrayPoolSupport.field_f = (BitmapFont) ((Object) ProgressQuery.loadBinaryBitmapFontByName(ResourceLoadingProgress.field_g, ArchiveContainerDecoder.field_a, "benefits", 64, "small_font"));
             var28 = SoftwareRasterizer.field_l;
             var2 = SoftwareRasterizer.field_k;
@@ -95,30 +95,30 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
             var11 = new RgbSprite(ByteArrayPoolSupport.field_c.field_y + 4, 4 + ByteArrayPoolSupport.field_c.field_w);
             var11.bindAsRenderTarget();
             ByteArrayPoolSupport.field_c.drawGrayModulated(2, 2, DequeCursor.field_e);
-            Cp1252TextSupport.a(var11.field_y, 2, 0, var11.field_w, 1, 0, 0, var11);
+            Cp1252TextSupport.expandSpriteOutline(var11.field_y, 2, 0, var11.field_w, 1, 0, 0, var11);
             ByteArrayPoolSupport.field_c = var11;
             ArchiveRequest.field_x = ByteArrayPoolSupport.field_c.copyMirroredHorizontally();
             var12 = new RgbSprite(195, 221);
             var6 = var12.field_y / 2;
             var12.bindAsRenderTarget();
-            md.field_a.drawCentred(AccountCredentialValue.substituteIndexedPlaceholders(5044, MutableModelMesh.field_g, new String[]{DebouncedFieldValidator.field_f}), var6, 40, 16777215, -1);
+            MembershipTextResources.field_a.drawCentred(AccountCredentialValue.substituteIndexedPlaceholders(5044, MutableModelMesh.field_g, new String[]{DebouncedFieldValidator.field_f}), var6, 40, 16777215, -1);
             ByteArrayPoolSupport.field_f.drawCentred(AccountCredentialValue.substituteIndexedPlaceholders(5044, RasterStateSnapshot.field_p, new String[]{DebouncedFieldValidator.field_f}), var6, 60, 16777215, -1);
-            md.field_a.drawCentred(AccountCredentialValue.substituteIndexedPlaceholders(param0 ^ -14537, NineSliceFrame.field_a, new String[]{DisplayMode.field_d}), var6, 110, 16777215, -1);
+            MembershipTextResources.field_a.drawCentred(AccountCredentialValue.substituteIndexedPlaceholders(param0 ^ -14537, NineSliceFrame.field_a, new String[]{DisplayMode.field_d}), var6, 110, 16777215, -1);
             ByteArrayPoolSupport.field_f.drawCentred(AccountCredentialValue.substituteIndexedPlaceholders(param0 ^ -14537, IsaacRandom.field_g, new String[]{DisplayMode.field_d}), var6, 130, 16777215, -1);
-            md.field_a.drawCentred(PendingReflectionCheck.field_k, var6, 180, 16777215, -1);
+            MembershipTextResources.field_a.drawCentred(PendingReflectionCheck.field_k, var6, 180, 16777215, -1);
             ByteArrayPoolSupport.field_f.drawCentred(AppletAccess.field_c, var6, 200, 16777215, -1);
-            Cp1252TextSupport.a(var12.field_y, 3, 0, var12.field_w, 1, 0, 0, var12);
+            Cp1252TextSupport.expandSpriteOutline(var12.field_y, 3, 0, var12.field_w, 1, 0, 0, var12);
             StartupProgressPainter.field_d.bindAsRenderTarget();
             var12.draw(18 - StartupProgressPainter.field_d.field_D, -StartupProgressPainter.field_d.field_v + 241);
             for (var7 = 0; var7 < EmailAddressValidator.field_b.length; var7++) {
               ByteStorage.field_c[var7].bindAsRenderTarget();
               ByteArrayPoolSupport.field_f.drawParagraph(EmailAddressValidator.field_b[var7], 3, 3, -6 + ByteStorage.field_c[var7].field_y, ByteStorage.field_c[var7].field_w - 6, DequeCursor.field_e, -1, 1, 1, ByteArrayPoolSupport.field_f.field_x + ByteArrayPoolSupport.field_f.field_S);
-              Cp1252TextSupport.a(ByteStorage.field_c[var7].field_y, 3, 0, ByteStorage.field_c[var7].field_w, 1, 0, 0, ByteStorage.field_c[var7]);
+              Cp1252TextSupport.expandSpriteOutline(ByteStorage.field_c[var7].field_y, 3, 0, ByteStorage.field_c[var7].field_w, 1, 0, 0, ByteStorage.field_c[var7]);
             }
             EmailAddressValidator.field_b = null;
             GameMenuLayout.field_c = ClientSocketSupport.field_d.copy();
             GameMenuLayout.field_c.bindAsRenderTarget();
-            TextHotspotBounds.a(2 * SoftwareRasterizer.field_c / 3, SoftwareRasterizer.field_k, 0, 64, (byte) 104, 0);
+            TextHotspotBounds.recolorGreenPixelsInRegion(2 * SoftwareRasterizer.field_c / 3, SoftwareRasterizer.field_k, 0, 64, (byte) 104, 0);
             SoftwareRasterizer.setRasterBuffer(var28, var2, var3);
             SoftwareRasterizer.restoreClip(AlienBackgroundArtwork.field_d);
             StatefulWidgetStyle.field_A = (GouraudRasterizer.field_b.field_y - DualLinkNode.field_r.field_y) / 2 + 434;
@@ -131,14 +131,14 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
             return;
           }
           if (InteractiveWidget.field_z != null &&
-            md.field_a != null) {
+            MembershipTextResources.field_a != null) {
             var29 = SoftwareRasterizer.field_l;
             var2Lifetime1 = SoftwareRasterizer.field_k;
             var3Lifetime1 = SoftwareRasterizer.field_c;
             SoftwareRasterizer.saveClip(AlienBackgroundArtwork.field_d);
-            var14 = AccountCredentialValue.substituteIndexedPlaceholders(5044, PunctuationKeyMappings.field_d, new String[]{ProxySocketConnector.field_p[gd.field_a]});
-            var5 = md.field_a.maxLineWidth(var14, ResizableModalDialog.field_db);
-            var6Lifetime1 = md.field_a.textHeight(var14, ResizableModalDialog.field_db, md.field_a.field_S + md.field_a.field_x);
+            var14 = AccountCredentialValue.substituteIndexedPlaceholders(5044, PunctuationKeyMappings.field_d, new String[]{ProxySocketConnector.field_p[MembershipBenefitsState.field_a]});
+            var5 = MembershipTextResources.field_a.maxLineWidth(var14, ResizableModalDialog.field_db);
+            var6Lifetime1 = MembershipTextResources.field_a.textHeight(var14, ResizableModalDialog.field_db, MembershipTextResources.field_a.field_S + MembershipTextResources.field_a.field_x);
             var7Lifetime1 = (ResizableModalDialog.field_db - var5) / 2 + KeyboardInput.field_a;
             var5 += 6;
             var7Lifetime1 -= 3;
@@ -184,8 +184,8 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
             InteractiveWidget.field_z.normalizeCanvas();
             var9 = new RgbSprite(InteractiveWidget.field_z.field_z, InteractiveWidget.field_z.field_C);
             var9.bindAsRenderTarget();
-            md.field_a.drawParagraph(var14, KeyboardInput.field_a, TitleScreenResources.field_e, ResizableModalDialog.field_db, ClientDisplaySupport.field_d, 16777215, -1, 1, 1, md.field_a.field_x + md.field_a.field_S);
-            Cp1252TextSupport.a(var9.field_z, 3, 0, var9.field_C, 1, 0, 0, var9);
+            MembershipTextResources.field_a.drawParagraph(var14, KeyboardInput.field_a, TitleScreenResources.field_e, ResizableModalDialog.field_db, ClientDisplaySupport.field_d, 16777215, -1, 1, 1, MembershipTextResources.field_a.field_x + MembershipTextResources.field_a.field_S);
+            Cp1252TextSupport.expandSpriteOutline(var9.field_z, 3, 0, var9.field_C, 1, 0, 0, var9);
             InteractiveWidget.field_z.bindAsRenderTarget();
             var9.draw(0, 0);
             RichTextWidget.field_L = new RgbSprite(640, 480);
@@ -206,11 +206,11 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
             var3Lifetime2 = SoftwareRasterizer.field_c;
             SoftwareRasterizer.saveClip(AlienBackgroundArtwork.field_d);
             var16 = new RgbSprite(412, 43);
-            var17 = AccountCredentialValue.substituteIndexedPlaceholders(5044, jl.field_i, new String[]{ArchiveSourceManager.field_b});
+            var17 = AccountCredentialValue.substituteIndexedPlaceholders(5044, PendingIndexedRequest.field_i, new String[]{ArchiveSourceManager.field_b});
             ArchiveSourceManager.field_b = null;
             var16.bindAsRenderTarget();
             ByteArrayPoolSupport.field_f.drawParagraph(var17, 3, 3, -6 + var16.field_y, var16.field_w - 6, 16777215, -1, 0, 1, ByteArrayPoolSupport.field_f.field_S + ByteArrayPoolSupport.field_f.field_x);
-            Cp1252TextSupport.a(var16.field_y, 3, 0, var16.field_w, 1, 0, 0, var16);
+            Cp1252TextSupport.expandSpriteOutline(var16.field_y, 3, 0, var16.field_w, 1, 0, 0, var16);
             InteractiveWidget.field_D.bindAsRenderTarget();
             var16.draw(-InteractiveWidget.field_D.field_D + 199, -InteractiveWidget.field_D.field_v + 83);
             SoftwareRasterizer.setRasterBuffer(var30, var2Lifetime2, var3Lifetime2);
@@ -228,7 +228,7 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
             var7Lifetime2 = var6Lifetime2 - (-QuickChatParameterType.field_e.field_z - 20);
             InteractiveWidget.field_D.bindAsRenderTarget();
             ByteArrayPoolSupport.field_f.drawString(StartupMeshMaterial.field_b, -InteractiveWidget.field_D.field_D + var7Lifetime2, ByteArrayPoolSupport.field_f.field_S + (ByteArrayPoolSupport.field_f.field_x - InteractiveWidget.field_D.field_v + 155), 16777215, -1);
-            Cp1252TextSupport.a(var4, 3, 0, 50, 1, -InteractiveWidget.field_D.field_v + 155, var7Lifetime2 + (-InteractiveWidget.field_D.field_D - 4), InteractiveWidget.field_D);
+            Cp1252TextSupport.expandSpriteOutline(var4, 3, 0, 50, 1, -InteractiveWidget.field_D.field_v + 155, var7Lifetime2 + (-InteractiveWidget.field_D.field_D - 4), InteractiveWidget.field_D);
             var8Lifetime1 = -((-ByteArrayPoolSupport.field_f.field_S - ByteArrayPoolSupport.field_f.field_x + (QuickChatParameterType.field_e.field_C - 3)) / 2) - InteractiveWidget.field_D.field_v + 155;
             QuickChatParameterType.field_e.draw(var6Lifetime2 - InteractiveWidget.field_D.field_D, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var31, var2Lifetime3, var3Lifetime3);
@@ -283,7 +283,7 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
             GouraudRasterizer.field_b.draw(434, 390);
             WhirlpoolHasher.field_f.draw(0, 0);
             if (ArchiveRequest.field_w.field_f == 1) {
-              TextHotspotBounds.a(7 * GouraudRasterizer.field_b.field_w / 12, -4 + GouraudRasterizer.field_b.field_y, 392, 64, (byte) -73, 436);
+              TextHotspotBounds.recolorGreenPixelsInRegion(7 * GouraudRasterizer.field_b.field_w / 12, -4 + GouraudRasterizer.field_b.field_y, 392, 64, (byte) -73, 436);
             }
             stackIn_67_0 = (1 == ArchiveRequest.field_w.field_f);
             OutgoingClientTraffic.drawMembershipButtonHighlight(stackIn_67_0, AccountRegistrationPanel.field_N, StatefulWidgetStyle.field_A, true);
@@ -292,8 +292,8 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
             var1_int = -(ByteArrayPoolSupport.field_c.field_C / 2) + 357;
             ByteArrayPoolSupport.field_c.draw(-ByteArrayPoolSupport.field_c.field_z + 269, var1_int);
             ArchiveRequest.field_x.draw(586, var1_int);
-            if (ob.field_g > var1_int &&
-              var1_int + ByteArrayPoolSupport.field_c.field_w > ob.field_g) {
+            if (ClientPreferencesSupport.field_g > var1_int &&
+              var1_int + ByteArrayPoolSupport.field_c.field_w > ClientPreferencesSupport.field_g) {
               var2Lifetime5 = 40 + (ModalDialogHost.sampleFixedPointSine(0, ModalDialogHost.field_L << 4) * 40 >> 16);
               if (var2Lifetime5 <= 0) {
                 ArchiveProvider.drawMembershipScreenshotPreview(139);
@@ -353,7 +353,7 @@ final class HighscoreSubmissionRequest extends IntrusiveNode {
         var5.field_h = param0;
         var5.field_m = param4;
         AchievementSubmission.field_i.addLast(var5, 255);
-        mh.a(param2, (byte) -79, var5);
+        LevelArchiveSupport.writeHighscoreTableRequestPacket(param2, (byte) -79, var5);
         return var5;
     }
 

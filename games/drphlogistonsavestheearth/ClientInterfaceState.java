@@ -14,12 +14,12 @@ final class ClientInterfaceState {
         if (param0 != -19495) {
           return;
         }
-        if (null == ji.field_c) {
+        if (null == KeyboardAndHudState.field_c) {
           return;
         }
-        var1 = ji.field_c;
+        var1 = KeyboardAndHudState.field_c;
         synchronized (var1) {
-          ji.field_c = null;
+          KeyboardAndHudState.field_c = null;
         }
     }
 

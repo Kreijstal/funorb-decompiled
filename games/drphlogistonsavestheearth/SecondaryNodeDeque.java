@@ -30,7 +30,7 @@ final class SecondaryNodeDeque implements Iterable {
         return (Iterator) ((Object) new SecondaryNodeDequeIterator(this));
     }
 
-    public static void a(boolean param0) {
+    public static void clearConnectionErrorText(boolean param0) {
         field_a = null;
         if (!param0) {
           java.applet.Applet var2 = (java.applet.Applet) null;
@@ -105,7 +105,7 @@ final class SecondaryNodeDeque implements Iterable {
         RuntimeException decompiledCaughtException = null;
         var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var2 = le.getCookieValue(param0, "jagex-last-login-method", 43);
+          var2 = GameLoginPacketSupport.getCookieValue(param0, "jagex-last-login-method", 43);
           if (param1 >= -25) {
             SecondaryNodeDeque.sampleFixedPointSine(-9, -29);
           }

@@ -72,7 +72,7 @@ final class AccountCredentialValue {
     }
 
     final static void setInterfaceCenter(int param0, int param1, byte param2) {
-        ji.field_f = param1;
+        KeyboardAndHudState.field_f = param1;
         QuickChatParameterType.field_f = param0;
         int var3 = -90 % ((param2 - 7) / 57);
     }
@@ -136,7 +136,7 @@ final class AccountCredentialValue {
                 break;
               }
               var7_ref_String = param1.substring(var6_int + 2, var5);
-              if (!ContentTransitionDialog.a((CharSequence) ((Object) var7_ref_String), 7552)) {
+              if (!ContentTransitionDialog.isDecimalInteger((CharSequence) ((Object) var7_ref_String), 7552)) {
                 continue;
               }
               if (var5 >= var3_int) {
@@ -169,7 +169,7 @@ final class AccountCredentialValue {
               break;
             }
             var9 = param1.substring(2 + var8Lifetime1, var5Lifetime1);
-            if (!ContentTransitionDialog.a((CharSequence) ((Object) var9), 7552)) {
+            if (!ContentTransitionDialog.isDecimalInteger((CharSequence) ((Object) var9), 7552)) {
               continue;
             }
             if (var3_int <= var5Lifetime1) {
@@ -204,7 +204,7 @@ final class AccountCredentialValue {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isGuestOrProgressReady(int param0) {
         boolean stackIn_9_0 = false;
         if (param0 != -27365) {
           field_f = (String) null;

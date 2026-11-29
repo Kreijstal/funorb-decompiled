@@ -301,7 +301,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           }
           var8 = param2.getCredentialText(120);
           var11_ref_String = var8;
-          if (uj.field_j == null &&
+          if (PendingPayloadRequest.field_j == null &&
             !RasterStateSnapshot.pollClientSocketConnection(true, false)) {
             stackIn_6_0 = -1;
             return stackIn_6_0;
@@ -327,12 +327,12 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               WhirlpoolHasher.field_p.writeByte(18, (byte) -101);
               WhirlpoolHasher.field_p.position = WhirlpoolHasher.field_p.position + 2;
               var10 = WhirlpoolHasher.field_p.position;
-              var11_ref_StringLifetime1 = ob.readSavedAppletSettings((byte) 97, AppletAccess.getActiveApplet(param4 + 67));
+              var11_ref_StringLifetime1 = ClientPreferencesSupport.readSavedAppletSettings((byte) 97, AppletAccess.getActiveApplet(param4 + 67));
               if (var11_ref_StringLifetime1 == null) {
                 var11_ref_StringLifetime1 = "";
               }
               WhirlpoolHasher.field_p.writeString(var11_ref_StringLifetime1, -1);
-              ClientPacketSupport.writeEncryptedPayload(WhirlpoolHasher.field_p, MusicPatchPcmStream.field_n, AccountCredentialValue.field_b, d.field_a, 0);
+              ClientPacketSupport.writeEncryptedPayload(WhirlpoolHasher.field_p, MusicPatchPcmStream.field_n, AccountCredentialValue.field_b, DisplayNameValidation.field_a, 0);
               WhirlpoolHasher.field_p.backpatchShortLength(-2, -var10 + WhirlpoolHasher.field_p.position);
             } else {
               MusicPatchPcmStream.field_n.position = 0;
@@ -357,7 +357,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               WhirlpoolHasher.field_p.writeByte(16, (byte) -102);
               WhirlpoolHasher.field_p.position = WhirlpoolHasher.field_p.position + 1;
               var9 = WhirlpoolHasher.field_p.position;
-              ClientPacketSupport.writeEncryptedPayload(WhirlpoolHasher.field_p, MusicPatchPcmStream.field_n, AccountCredentialValue.field_b, d.field_a, 0);
+              ClientPacketSupport.writeEncryptedPayload(WhirlpoolHasher.field_p, MusicPatchPcmStream.field_n, AccountCredentialValue.field_b, DisplayNameValidation.field_a, 0);
               WhirlpoolHasher.field_p.backpatchByteLength(WhirlpoolHasher.field_p.position - var9, (byte) 87);
             }
             OutgoingClientTraffic.flushOutgoingClientPackets(-1, param4 + 14656);
@@ -423,10 +423,10 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             stackIn_53_0 = StartupProgressPainter.field_b;
             return stackIn_53_0;
           }
-          if (uj.field_j == null) {
+          if (PendingPayloadRequest.field_j == null) {
             if (ClientInputAndLoginState.field_b) {
-              if (30000L >= of.a((byte) 122)) {
-                MusicPatchNode.field_p = lf.field_f;
+              if (30000L >= ConnectionTimingSupport.getConnectionIdleMillis((byte) 122)) {
+                MusicPatchNode.field_p = Base37TextSupport.field_f;
               } else {
                 MusicPatchNode.field_p = SecondaryNodeDeque.field_a;
               }

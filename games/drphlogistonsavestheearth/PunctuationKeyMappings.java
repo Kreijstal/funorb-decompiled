@@ -8,19 +8,19 @@ final class PunctuationKeyMappings {
     static IndexedSprite[] field_c;
 
     final static void initializePunctuationKeyMappings(int param0) {
-        d.field_d[93] = 43;
-        d.field_d[91] = 42;
-        d.field_d[59] = 57;
-        d.field_d[92] = 74;
-        d.field_d[45] = 26;
+        DisplayNameValidation.field_d[93] = 43;
+        DisplayNameValidation.field_d[91] = 42;
+        DisplayNameValidation.field_d[59] = 57;
+        DisplayNameValidation.field_d[92] = 74;
+        DisplayNameValidation.field_d[45] = 26;
         if (param0 == -12747) {
-          d.field_d[47] = 73;
-          d.field_d[222] = 58;
-          d.field_d[520] = 59;
-          d.field_d[192] = 28;
-          d.field_d[44] = 71;
-          d.field_d[61] = 27;
-          d.field_d[46] = 72;
+          DisplayNameValidation.field_d[47] = 73;
+          DisplayNameValidation.field_d[222] = 58;
+          DisplayNameValidation.field_d[520] = 59;
+          DisplayNameValidation.field_d[192] = 28;
+          DisplayNameValidation.field_d[44] = 71;
+          DisplayNameValidation.field_d[61] = 27;
+          DisplayNameValidation.field_d[46] = 72;
           return;
         }
     }

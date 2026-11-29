@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lf {
+final class Base37TextSupport {
     static IndexedSprite[][] field_e;
     static String field_f;
     static String field_d;

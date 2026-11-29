@@ -14,8 +14,8 @@ final class OutgoingClientTraffic {
     final static void attachKeyboardListeners(int param0, java.awt.Component param1) {
         try {
           param1.setFocusTraversalKeysEnabled(false);
-          param1.addKeyListener(ji.field_c);
-          param1.addFocusListener(ji.field_c);
+          param1.addKeyListener(KeyboardAndHudState.field_c);
+          param1.addFocusListener(KeyboardAndHudState.field_c);
           if (param0 >= -18) {
             field_f = (IndexedSprite) null;
           }
@@ -49,7 +49,7 @@ final class OutgoingClientTraffic {
               var4 = DualLinkNode.field_r.field_y - 40;
             }
           }
-          ee.drawAdditiveSpriteHighlightBand(80, 0, param1, param2, -99, 0, 30, var4, DualLinkNode.field_r);
+          RasterHighlightSupport.drawAdditiveSpriteHighlightBand(80, 0, param1, param2, -99, 0, 30, var4, DualLinkNode.field_r);
         }
         if (!param3) {
           OutgoingClientTraffic.flushOutgoingClientPackets(-67, -81);
@@ -60,7 +60,7 @@ final class OutgoingClientTraffic {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
-          if (null != uj.field_j && (param0 < 0 ||
+          if (null != PendingPayloadRequest.field_j && (param0 < 0 ||
             MarkerSliderWidget.field_O == SectorCacheStore.field_d)) {
             if (param1 != 14656) {
               field_b = (QuickChatParameterType) null;
@@ -71,7 +71,7 @@ final class OutgoingClientTraffic {
             }
             if (WhirlpoolHasher.field_p.position > 0) {
               try {
-                uj.field_j.queueWrite(WhirlpoolHasher.field_p.position, -30537, WhirlpoolHasher.field_p.payload, 0);
+                PendingPayloadRequest.field_j.queueWrite(WhirlpoolHasher.field_p.position, -30537, WhirlpoolHasher.field_p.payload, 0);
                 ParticleTrail.field_e = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

@@ -611,7 +611,7 @@ final class ClientLookupTables {
         return (byte) var2Lifetime4;
     }
 
-    final static BinaryBitmapFont a(int param0, int param1, ResourceArchive param2, ResourceArchive param3, int param4) {
+    final static BinaryBitmapFont loadBinaryBitmapFontById(int param0, int param1, ResourceArchive param2, ResourceArchive param3, int param4) {
         RuntimeException var5 = null;
         BinaryBitmapFont stackIn_5_0 = null;
         BinaryBitmapFont stackIn_7_0 = null;

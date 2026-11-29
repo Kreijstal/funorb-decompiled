@@ -207,7 +207,7 @@ final class LevelProjectile {
                 } else {
                   var14 = var14 - 0.05;
                 }
-                this.field_c = var6 * ji.sampleSine(65535, var14);
+                this.field_c = var6 * KeyboardAndHudState.sampleSine(65535, var14);
                 this.field_z = DequeWidgetContainer.sampleCosine(var14, 32768) * var6;
                 this.field_j[0].advanceAndEmitTrailParticle((int)this.field_m + this.field_u, 7, 6291456, 120, 1, (int)this.field_i + this.field_q);
                 this.field_j[1].advanceAndEmitTrailParticle(this.field_u + (int)this.field_m + 2, 7, 48, -120, 1, (int)this.field_i + this.field_q);

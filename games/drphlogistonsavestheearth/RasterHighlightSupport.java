@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ee {
+final class RasterHighlightSupport {
     static RgbSprite[] field_c;
     static int field_a;
     static volatile int field_d;

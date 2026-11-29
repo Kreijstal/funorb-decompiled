@@ -24,7 +24,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var3 = null;
-          if (rk.field_b != param1) {
+          if (ButtonSpriteResources.field_b != param1) {
             if (param1 == ResourceLoadingStep.field_a) {
               var3 = RichTextLayout.field_f;
               this.field_k = this.field_k + 10;
@@ -39,7 +39,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               }
             }
           } else {
-            var3 = of.field_u;
+            var3 = ConnectionTimingSupport.field_u;
           }
           var4 = new UiWidget((String) (var3), (WidgetEventListener) null);
           var4.field_w = this.field_w;
@@ -147,7 +147,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               if (!param4) {
                 stackIn_24_0 = GameResourceArchive.field_c[var12];
               } else {
-                stackIn_24_0 = rc.field_i[var12];
+                stackIn_24_0 = RankingAndProgressState.field_i[var12];
               }
               var13 = stackIn_24_0;
               if (var7_int < var13) {

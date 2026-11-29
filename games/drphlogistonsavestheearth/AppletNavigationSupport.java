@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ti {
+final class AppletNavigationSupport {
     static int field_a;
 
     final static void updateBrowserNavigationLinks(byte param0, java.applet.Applet param1) {
@@ -18,7 +18,7 @@ final class ti {
           try {
             if (param0 != -101) {
               var4 = (BitPacketBuffer) null;
-              ti.readBooleanBit((BitPacketBuffer) null, false);
+              AppletNavigationSupport.readBooleanBit((BitPacketBuffer) null, false);
             }
             try {
               var5 = param1.getCodeBase();
@@ -60,7 +60,7 @@ final class ti {
         InterfaceThemeAndRosterSupport.field_b = StrongCacheEntry.field_F;
         ModalDialogHost.field_L = 0;
         ArchiveRequest.field_w = new MenuSelectionInput(2);
-        ArchiveRequest.field_w.initializeSelection(-1, DelegatingCanvas.findMembershipButtonAtPoint(ob.field_g, -13412, ParticleTrail.field_c), param0, -76);
+        ArchiveRequest.field_w.initializeSelection(-1, DelegatingCanvas.findMembershipButtonAtPoint(ClientPreferencesSupport.field_g, -13412, ParticleTrail.field_c), param0, -76);
     }
 
     final static boolean readBooleanBit(BitPacketBuffer param0, boolean param1) {

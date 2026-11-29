@@ -113,7 +113,7 @@ class RichTextWidget extends InteractiveWidget {
           }
           if (this.field_n) {
             var5_int = ParticleTrail.field_c - param1 - this.field_o;
-            var6 = -this.field_m + (ob.field_g - param2);
+            var6 = -this.field_m + (ClientPreferencesSupport.field_g - param2);
             this.field_P = this.findHotspotAt(var6, var5_int, (byte) 122);
           }
         } catch (RuntimeException runtimeException) {
@@ -143,7 +143,7 @@ class RichTextWidget extends InteractiveWidget {
         this.rebuildHotspotBounds(param3 - 16466);
     }
 
-    final static void a(int param0, int[] param1, int param2, int param3, int param4) {
+    final static void fillHalfBlendSpan(int param0, int[] param1, int param2, int param3, int param4) {
         int[] var5 = null;
         int var6 = 0;
         int var7 = 0;
@@ -168,7 +168,7 @@ class RichTextWidget extends InteractiveWidget {
             var5 = var9;
             var6 = param0;
             var7 = param2;
-            var9[var6] = (rk.bitwiseAnd(var9[var6], 16711422) >> 1) + var7;
+            var9[var6] = (ButtonSpriteResources.bitwiseAnd(var9[var6], 16711422) >> 1) + var7;
             param0++;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

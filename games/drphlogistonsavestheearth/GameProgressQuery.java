@@ -50,7 +50,7 @@ final class GameProgressQuery extends IntrusiveNode {
           int var9Lifetime1;
           var10 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
           try {
-            if (uj.field_j == null &&
+            if (PendingPayloadRequest.field_j == null &&
               !RasterStateSnapshot.pollClientSocketConnection(true, param2)) {
               stackIn_4_0 = -1;
               return stackIn_4_0;
@@ -85,7 +85,7 @@ final class GameProgressQuery extends IntrusiveNode {
               NameSuggestionsPanel.pollIncomingBytes(8, 5929)) {
               StartupPresentation.field_c = LabeledWidgetContainer.field_N.readLong((byte) -53);
               LabeledWidgetContainer.field_N.position = 0;
-              le.writeGameLoginPacket(AlphaWidgetContainer.field_H, param5, param0, param2, 16);
+              GameLoginPacketSupport.writeGameLoginPacket(AlphaWidgetContainer.field_H, param5, param0, param2, 16);
               MarkerSliderWidget.field_O = ResourceLoadingStep.field_c;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -169,7 +169,7 @@ final class GameProgressQuery extends IntrusiveNode {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(AppletAccess.getActiveApplet(-128), -11455, new Object[]{lf.decodeBase37DisplayName(GameMenuPage.field_b, (byte) 105)}, "zap");
+                  JavaScriptBridge.callWithArguments(AppletAccess.getActiveApplet(-128), -11455, new Object[]{Base37TextSupport.decodeBase37DisplayName(GameMenuPage.field_b, (byte) 105)}, "zap");
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var9_ref_Throwable = decompiledCaughtException;
@@ -203,12 +203,12 @@ final class GameProgressQuery extends IntrusiveNode {
               stackIn_85_0 = StartupProgressPainter.field_b;
               return stackIn_85_0;
             }
-            if (null == uj.field_j) {
+            if (null == PendingPayloadRequest.field_j) {
               if (ClientInputAndLoginState.field_b) {
-                if (30000L < of.a((byte) -96)) {
+                if (30000L < ConnectionTimingSupport.getConnectionIdleMillis((byte) -96)) {
                   MusicPatchNode.field_p = SecondaryNodeDeque.field_a;
                 } else {
-                  MusicPatchNode.field_p = lf.field_f;
+                  MusicPatchNode.field_p = Base37TextSupport.field_f;
                 }
                 ClientInputAndLoginState.field_b = false;
                 stackIn_96_0 = 3;

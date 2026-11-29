@@ -18,16 +18,16 @@ final class IsaacRandom {
     static int[] field_i;
     static int field_c;
 
-    final static void c(int param0) {
+    final static void handlePendingPayloadReply(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        jl var4_ref_jl = null;
+        PendingIndexedRequest var4_ref_jl = null;
         Object var5 = null;
         int var6 = 0;
-        uj var8 = null;
+        PendingPayloadRequest var8 = null;
         BitPacketBuffer var9 = null;
         byte[] var13 = null;
         var6 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
@@ -36,7 +36,7 @@ final class IsaacRandom {
           var9 = LabeledWidgetContainer.field_N;
           var2 = var9.readUnsignedByte(param0 ^ 31764);
           if (var2 == 0) {
-            var8 = (uj) (md.field_e.beginForward(param0 ^ -11147));
+            var8 = (PendingPayloadRequest) (MembershipTextResources.field_e.beginForward(param0 ^ -11147));
             if (var8 == null) {
               ClientSocketSupport.closeClientSocket((byte) 126);
               return;
@@ -57,10 +57,10 @@ final class IsaacRandom {
           } else {
             if (var2 == 1) {
               var3 = var9.readInt(51);
-              var4_ref_jl = (jl) (DrPhlogistonSavesTheEarth.field_F.beginForward(-11151));
+              var4_ref_jl = (PendingIndexedRequest) (DrPhlogistonSavesTheEarth.field_F.beginForward(-11151));
               while (var4_ref_jl != null) {
                 if (~var3 != ~var4_ref_jl.field_j) {
-                  var4_ref_jl = (jl) (DrPhlogistonSavesTheEarth.field_F.nextForward(param0 - 4));
+                  var4_ref_jl = (PendingIndexedRequest) (DrPhlogistonSavesTheEarth.field_F.nextForward(param0 - 4));
                   continue;
                 }
                 break;
@@ -100,7 +100,7 @@ final class IsaacRandom {
         byte[] var2 = AccountCredentialValue.field_e[0];
         int[] var3 = new int[var1];
         for (var4_int = 0; var1 > var4_int; var4_int++) {
-          var3[var4_int] = MouseInput.field_a[rk.bitwiseAnd((int) var2[var4_int], 255)];
+          var3[var4_int] = MouseInput.field_a[ButtonSpriteResources.bitwiseAnd((int) var2[var4_int], 255)];
         }
         RgbSprite var4 = new RgbSprite(ClientInterfaceState.field_b, RegistrationAgreementPane.field_K, ArchiveIndex.field_i[0], EmailValidationError.field_b[0], LevelProjectile.field_o[0], RichTextWidget.field_J[0], var3);
         Bzip2State.clearDecodedSpriteWorkspace((byte) -21);
@@ -137,10 +137,10 @@ final class IsaacRandom {
             }
           }
           this.field_k = this.field_k + this.field_e[255 & 128 + var2];
-          dupTemp$1 = this.field_l + (this.field_e[rk.bitwiseAnd(1020, var3) >> 2] + this.field_k);
+          dupTemp$1 = this.field_l + (this.field_e[ButtonSpriteResources.bitwiseAnd(1020, var3) >> 2] + this.field_k);
           var4 = dupTemp$1;
           this.field_e[var2] = dupTemp$1;
-          dupTemp$2 = this.field_e[rk.bitwiseAnd(var4 >> 8 >> 2, 255)] + var3;
+          dupTemp$2 = this.field_e[ButtonSpriteResources.bitwiseAnd(var4 >> 8 >> 2, 255)] + var3;
           this.field_l = dupTemp$2;
           this.field_m[var2] = dupTemp$2;
         }

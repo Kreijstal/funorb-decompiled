@@ -14,7 +14,7 @@ final class GzipDecompressor {
         if (SocketConnector.field_f < 2) {
           return 0;
         }
-        if (ob.field_c == 0) {
+        if (ClientPreferencesSupport.field_c == 0) {
           if (!AccountCreationResultPanel.field_Jb.ensureIndexLoaded(0)) {
             return 20;
           }
@@ -70,14 +70,14 @@ final class GzipDecompressor {
         return 100;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void allocateRankingRowBuffers(int param0, int param1, int param2) {
         if (null == MutableModelMesh.field_t ||
           !(MutableModelMesh.field_t.length >= param0)) {
           MutableModelMesh.field_t = new int[2 * param0];
         }
-        if (null == rc.field_i ||
-          !(rc.field_i.length >= param0)) {
-          rc.field_i = new int[param0 * 2];
+        if (null == RankingAndProgressState.field_i ||
+          !(RankingAndProgressState.field_i.length >= param0)) {
+          RankingAndProgressState.field_i = new int[param0 * 2];
         }
         if (param1 < 48) {
           GzipDecompressor.getAssetLoadingProgress(true);
@@ -159,7 +159,7 @@ final class GzipDecompressor {
           }
           BoundedRandomAccessFile.field_f = -2147483648;
           AlienBackgroundArtwork.field_c = 2147483647;
-          mh.field_b = -2147483648;
+          LevelArchiveSupport.field_b = -2147483648;
           BranchingArcEffect.field_b = 0;
           MusicPatchNode.field_B = 2147483647;
           return;
@@ -219,7 +219,7 @@ final class GzipDecompressor {
               ScriptFontResources.field_c.length >= param0) {
               BoundedRandomAccessFile.field_f = -2147483648;
               AlienBackgroundArtwork.field_c = 2147483647;
-              mh.field_b = -2147483648;
+              LevelArchiveSupport.field_b = -2147483648;
               BranchingArcEffect.field_b = 0;
               MusicPatchNode.field_B = 2147483647;
               return;
@@ -229,7 +229,7 @@ final class GzipDecompressor {
         }
         BoundedRandomAccessFile.field_f = -2147483648;
         AlienBackgroundArtwork.field_c = 2147483647;
-        mh.field_b = -2147483648;
+        LevelArchiveSupport.field_b = -2147483648;
         BranchingArcEffect.field_b = 0;
         MusicPatchNode.field_B = 2147483647;
     }

@@ -120,7 +120,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (param0 >= 47) {
             return null;
           }
-          MatchingFieldValidator.d((byte) -95);
+          MatchingFieldValidator.clearMenuAndContactResources((byte) -95);
           stackIn_15_0 = null;
           return (String) (stackIn_15_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -137,7 +137,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    public static void d(byte param0) {
+    public static void clearMenuAndContactResources(byte param0) {
         field_s = null;
         field_x = null;
         if (param0 == -95) {

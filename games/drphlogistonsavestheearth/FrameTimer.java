@@ -51,8 +51,8 @@ abstract class FrameTimer {
           var3 = param1.readBits(12, (byte) -123);
           var4 = new StartupMeshMaterial[var3];
           for (var5 = 0; var5 < var3; var5++) {
-            if (!ti.readBooleanBit(param1, false)) {
-              var6 = param1.readBits(jl.measureIntegerBitLength(109, var5 - 1), (byte) 53);
+            if (!AppletNavigationSupport.readBooleanBit(param1, false)) {
+              var6 = param1.readBits(PendingIndexedRequest.measureIntegerBitLength(109, var5 - 1), (byte) 53);
               var4[var5] = var4[var6];
             } else {
               var6_ref_ej = new StartupMeshMaterial();

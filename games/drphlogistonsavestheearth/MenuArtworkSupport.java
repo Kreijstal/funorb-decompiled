@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jj {
+final class MenuArtworkSupport {
     static RgbSprite field_c;
     static int field_b;
     static IndexedSprite[] field_a;
@@ -25,7 +25,7 @@ final class jj {
         return DisplayMode.field_a.loadMasterIndex(64);
     }
 
-    final static int c(int param0) {
+    final static int getOverlayMenuHeight(int param0) {
         if (param0 != 32059) {
           field_b = -26;
           return HyperlinkPainter.field_e - SocialContact.field_rb;

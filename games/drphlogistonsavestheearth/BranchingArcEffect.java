@@ -85,7 +85,7 @@ final class BranchingArcEffect {
           if (param4 < 22) {
             this.drawArcBranch(50, 43, false, -8, (byte) 104, -89, -59, -100, -0.605813202968837);
           }
-          var11 = (int)((double)param7 * ji.sampleSine(65535, param8)) + param1;
+          var11 = (int)((double)param7 * KeyboardAndHudState.sampleSine(65535, param8)) + param1;
           var12 = param6 + (int)(DequeWidgetContainer.sampleCosine(param8, 32768) * (double)param7);
           var13 = ActorParticleTrail.nextBoundedRandomInt((int)(2.0 * this.field_k), 4, this.field_r);
           var14 = 126 * param7 / this.field_c + 60;

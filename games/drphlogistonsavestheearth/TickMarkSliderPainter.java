@@ -108,18 +108,18 @@ final class TickMarkSliderPainter implements WidgetRenderer {
           }
           var4 = var14.readUnsignedByte(31760);
           if (var4 != 0) {
-            gd.field_d[0] = SecondaryNodeDequeIterator.field_d;
+            MembershipBenefitsState.field_d[0] = SecondaryNodeDequeIterator.field_d;
             var5 = var3.field_n;
             for (var6_int = 1; var6_int < var4; var6_int++) {
-              gd.field_d[var6_int] = var14.readString((byte) -101);
+              MembershipBenefitsState.field_d[var6_int] = var14.readString((byte) -101);
             }
-            GzipDecompressor.a(var4, 83, var5);
+            GzipDecompressor.allocateRankingRowBuffers(var4, 83, var5);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               ValidatedTextField.readPackedRankingRow(var14, (byte) 104);
               if (var6_intLifetime1 != 0) {
-                QuickChatPhrase.appendRankingSample(DisplayNameSelectionPanel.field_K, (byte) -62, LevelSession.field_e, var6_intLifetime1, d.field_b, GuestSessionSupport.field_d);
+                QuickChatPhrase.appendRankingSample(DisplayNameSelectionPanel.field_K, (byte) -62, LevelSession.field_e, var6_intLifetime1, DisplayNameValidation.field_b, GuestSessionSupport.field_d);
               } else {
-                QuickChatPhrase.appendRankingSample(DisplayNameSelectionPanel.field_K, (byte) -128, LevelSession.field_e, var6_intLifetime1, d.field_b, GuestSessionSupport.field_d);
+                QuickChatPhrase.appendRankingSample(DisplayNameSelectionPanel.field_K, (byte) -128, LevelSession.field_e, var6_intLifetime1, DisplayNameValidation.field_b, GuestSessionSupport.field_d);
               }
             }
             LevelDefinition.prepareSortedRankingRows(-91, var5);
@@ -130,12 +130,12 @@ final class TickMarkSliderPainter implements WidgetRenderer {
             var10 = 0;
             while (var8 > var9) {
               var11 = ProgressPacketAndFixedPointSupport.field_a[var9];
-              var6[0][var10] = gd.field_d[var11];
-              var18[0][4 * var10] = rc.field_i[var11];
+              var6[0][var10] = MembershipBenefitsState.field_d[var11];
+              var18[0][4 * var10] = RankingAndProgressState.field_i[var11];
               var18[0][var10 * 4 + 1] = AsyncUrlDownload.field_h[var11];
               var18[0][4 * var10 + 2] = CommonInterfaceResources.field_a[var11];
               var18[0][var10 * 4 + 3] = OutgoingClientTraffic.field_d[var11];
-              if (IsaacRandom.matchesLocalDisplayName(6, gd.field_d[var11]) &&
+              if (IsaacRandom.matchesLocalDisplayName(6, MembershipBenefitsState.field_d[var11]) &&
                 0 == OutgoingClientTraffic.field_d[var11] + (CommonInterfaceResources.field_a[var11] + AsyncUrlDownload.field_h[var11])) {
                 var6[0][var10] = null;
                 var10--;
@@ -148,12 +148,12 @@ final class TickMarkSliderPainter implements WidgetRenderer {
             var10Lifetime1 = var13;
             while (var9Lifetime1 < var8) {
               var11Lifetime1 = ProgressPacketAndFixedPointSupport.field_a[var9Lifetime1 + var5];
-              var6[1][var13] = gd.field_d[var11Lifetime1];
-              var18[1][4 * var13] = rc.field_i[var11Lifetime1];
+              var6[1][var13] = MembershipBenefitsState.field_d[var11Lifetime1];
+              var18[1][4 * var13] = RankingAndProgressState.field_i[var11Lifetime1];
               var18[1][1 + var13 * 4] = AsyncUrlDownload.field_h[var11Lifetime1];
               var18[1][var13 * 4 + 2] = CommonInterfaceResources.field_a[var11Lifetime1];
               var18[1][3 + var13 * 4] = OutgoingClientTraffic.field_d[var11Lifetime1];
-              if (IsaacRandom.matchesLocalDisplayName(6, gd.field_d[var11Lifetime1]) &&
+              if (IsaacRandom.matchesLocalDisplayName(6, MembershipBenefitsState.field_d[var11Lifetime1]) &&
                 0 == OutgoingClientTraffic.field_d[var11Lifetime1] + CommonInterfaceResources.field_a[var11Lifetime1] + AsyncUrlDownload.field_h[var11Lifetime1]) {
                 var6[1][var13] = null;
                 var13--;

@@ -51,9 +51,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         java.awt.Insets var6 = null;
         try {
           var2_long = InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
-          var4 = TitleScreenResources.field_g[lf.field_a];
-          TitleScreenResources.field_g[lf.field_a] = var2_long;
-          lf.field_a = 31 & lf.field_a + 1;
+          var4 = TitleScreenResources.field_g[Base37TextSupport.field_a];
+          TitleScreenResources.field_g[Base37TextSupport.field_a] = var2_long;
+          Base37TextSupport.field_a = 31 & Base37TextSupport.field_a + 1;
           if (var4 != 0L &&
             var2_long > var4) {
             var6_int = (int)(-var4 + var2_long);
@@ -62,11 +62,11 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (param0 != 31180) {
             field_d = (String) null;
           }
-          fieldTemp$1 = qh.field_b;
-          qh.field_b = qh.field_b + 1;
+          fieldTemp$1 = LevelMenuProgressState.field_b;
+          LevelMenuProgressState.field_b = LevelMenuProgressState.field_b + 1;
           if (fieldTemp$1 > 50) {
             IndexedSpriteLoader.field_a = true;
-            qh.field_b = qh.field_b - 50;
+            LevelMenuProgressState.field_b = LevelMenuProgressState.field_b - 50;
             DiskCacheWorker.field_g.setSize(ChatMessage.field_h, ByteStorage.field_a);
             DiskCacheWorker.field_g.setVisible(true);
             if (ClientConnectionPhase.field_a != null &&
@@ -147,7 +147,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (ContentTransitionDialog.a((CharSequence) ((Object) var4), 7552) &&
+                      if (ContentTransitionDialog.isDecimalInteger((CharSequence) ((Object) var4), 7552) &&
                         !(ActCompletionArtwork.parseDecimalInteger(10, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage(-51, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
@@ -220,12 +220,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    jj.field_b = BufferedSocket.field_e.waitAndCountTicks(ProgressMessageDialog.field_vb, 1);
+                    MenuArtworkSupport.field_b = BufferedSocket.field_e.waitAndCountTicks(ProgressMessageDialog.field_vb, 1);
                     stackIn_100_0 = 0;
                   }
                   var3 = stackIn_100_0;
                   do {
-                    if (!(var3 < jj.field_b)) {
+                    if (!(var3 < MenuArtworkSupport.field_b)) {
                       this.renderAppletFrame(31180);
                       GuestSessionSupport.postAwtWakeupEvent(ResourceLoadingProgress.field_d, 1, DiskCacheWorker.field_g);
                       break;
@@ -451,8 +451,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             field_k = 123;
           }
           var5_int = 0;
-          while (of.field_w.length > var5_int) {
-            param4 = of.field_w[var5_int];
+          while (ConnectionTimingSupport.field_w.length > var5_int) {
+            param4 = ConnectionTimingSupport.field_w[var5_int];
             if (var7 != 0) {
               return;
             }
@@ -511,14 +511,14 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         int var2Lifetime1;
         var4 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
         try {
-          var1_ref = ji.field_c;
+          var1_ref = KeyboardAndHudState.field_c;
           synchronized (var1_ref) {
             if (param0 != -81) {
               return;
             }
             boolean decompiledFrameCompleted0 = true;
             boolean decompiledFrameRemainder0 = true;
-            rc.field_g = HighscoreTableRequest.field_l;
+            RankingAndProgressState.field_g = HighscoreTableRequest.field_l;
             ClientInputAndLoginState.field_c = ClientInputAndLoginState.field_c + 1;
             if (ValidationStatusIcon.field_O < 0) {
               var2 = 0;

@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class of extends DualLinkNode {
+class ConnectionTimingSupport extends DualLinkNode {
     static IndexedSprite field_x;
     static int[] field_w;
     static int field_v;
     static String field_u;
 
-    final static long a(byte param0) {
+    final static long getConnectionIdleMillis(byte param0) {
         int var1 = -95 / ((param0 - 75) / 32);
         return -StandardContentDialog.field_rb + InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
     }
 
-    of() {
+    ConnectionTimingSupport() {
     }
 
     public static void clearDeclaredStaticReferences(int param0) {
@@ -20,7 +20,7 @@ class of extends DualLinkNode {
         field_x = null;
         field_u = null;
         if (param0 != 1024) {
-          of.clearDeclaredStaticReferences(47);
+          ConnectionTimingSupport.clearDeclaredStaticReferences(47);
         }
     }
 

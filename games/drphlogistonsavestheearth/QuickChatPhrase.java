@@ -16,12 +16,12 @@ final class QuickChatPhrase extends DualLinkNode {
     final static void appendRankingSample(int param0, byte param1, int param2, int param3, int param4, int param5) {
         MutableModelMesh.field_t[BranchingArcEffect.field_b] = param3;
         ProgressPacketAndFixedPointSupport.field_a[BranchingArcEffect.field_b] = BranchingArcEffect.field_b;
-        rc.field_i[BranchingArcEffect.field_b] = param2;
+        RankingAndProgressState.field_i[BranchingArcEffect.field_b] = param2;
         if (!(param2 >= MusicPatchNode.field_B)) {
           AlienBackgroundArtwork.field_c = param2;
         }
         if (param2 > BoundedRandomAccessFile.field_f) {
-          mh.field_b = param2;
+          LevelArchiveSupport.field_b = param2;
         }
         AsyncUrlDownload.field_h[BranchingArcEffect.field_b] = param0;
         CommonInterfaceResources.field_a[BranchingArcEffect.field_b] = param4;
@@ -32,8 +32,8 @@ final class QuickChatPhrase extends DualLinkNode {
         }
         int var7 = 0 == var6 ? 0 : 1000 * param0 / var6;
         GameResourceArchive.field_c[BranchingArcEffect.field_b] = var7;
-        if (!(var7 <= mh.field_b)) {
-          mh.field_b = var7;
+        if (!(var7 <= LevelArchiveSupport.field_b)) {
+          LevelArchiveSupport.field_b = var7;
         }
         BranchingArcEffect.field_b = BranchingArcEffect.field_b + 1;
         if (var7 < AlienBackgroundArtwork.field_c) {

@@ -52,18 +52,18 @@ final class FullscreenNoticeType {
           LoginPacketMethod.field_a = ProgressDialog.field_mb;
           ClientFrameQueues.field_e = ClientFrameQueues.field_e + 1;
           ParticleTrail.field_c = ConfirmedEmailAvailabilityValidator.field_q;
-          ob.field_g = BeveledTextFieldPainter.field_u;
+          ClientPreferencesSupport.field_g = BeveledTextFieldPainter.field_u;
           var2 = -96 / ((27 - param0) / 56);
           ArchiveSourceManager.field_o = UsernameLoginCredentials.field_j;
           UsernameLoginCredentials.field_j = false;
-          mh.field_f = GameProgressQuery.field_h;
-          FullscreenStatusDialog.field_gb = ee.field_d;
+          LevelArchiveSupport.field_f = GameProgressQuery.field_h;
+          FullscreenStatusDialog.field_gb = RasterHighlightSupport.field_d;
           RegistrationAgreementPane.field_R = AchievementNotification.field_j;
           GameProgressQuery.field_h = 0;
         }
     }
 
-    final static void a(NineSliceFrame param0, int param1, int param2, int param3) {
+    final static void configurePopupMenuFrame(NineSliceFrame param0, int param1, int param2, int param3) {
         ArchiveSourceManager.field_h = param2;
         ScriptFontResources.field_a = param0;
         if (param1 != 0) {

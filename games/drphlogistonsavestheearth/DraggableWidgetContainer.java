@@ -220,7 +220,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             ((InteractiveWidget) (this.field_z)).field_E) &&
             this.field_y == 1) {
             var5_int = -param1 + (-this.field_L + ParticleTrail.field_c);
-            var6 = ob.field_g - this.field_U - param2;
+            var6 = ClientPreferencesSupport.field_g - this.field_U - param2;
             if (var5_int != this.field_o ||
               this.field_m != var6) {
               this.field_m = var6;

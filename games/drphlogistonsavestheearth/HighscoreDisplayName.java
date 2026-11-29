@@ -10,7 +10,7 @@ final class HighscoreDisplayName {
     static char field_g;
     String field_a;
 
-    public static void a(boolean param0) {
+    public static void clearRankingAndSpriteCaches(boolean param0) {
         field_c = (byte[][]) null;
         if (param0) {
           field_f = null;

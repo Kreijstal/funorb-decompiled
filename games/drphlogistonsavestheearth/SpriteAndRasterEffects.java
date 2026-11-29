@@ -74,9 +74,9 @@ final class SpriteAndRasterEffects {
           }
           for (var26 = var19; var26 < var21; var26 = var26 + var17) {
             var28 = param0 + (int)(var24 * DequeWidgetContainer.sampleCosine(var15 + var26, 32768));
-            var29 = param1 + (int)(var24 * ji.sampleSine(65535, var15 + var26));
+            var29 = param1 + (int)(var24 * KeyboardAndHudState.sampleSine(65535, var15 + var26));
             var30 = param0 + (int)(var24 * DequeWidgetContainer.sampleCosine(var15 + var26 + var17, 32768));
-            var31 = param1 + (int)(var24 * ji.sampleSine(65535, var15 + var26 + var17));
+            var31 = param1 + (int)(var24 * KeyboardAndHudState.sampleSine(65535, var15 + var26 + var17));
             SoftwareRasterizer.drawLineAlphaExcludingEnd(var28, var29, var30, var31, param5, 64 - 8 * var23);
           }
         }
@@ -842,7 +842,7 @@ final class SpriteAndRasterEffects {
         for (var7 = param1; var7 < SoftwareRasterizer.field_c; var7++) {
           var8 = param1 - var7;
           var9 = 10.0 * (double)var8 / (double)(SoftwareRasterizer.field_c - param1);
-          var11 = param1 + var8 + (int)(var9 * ji.sampleSine(65535, ((double)var7 - param2) / 2.5));
+          var11 = param1 + var8 + (int)(var9 * KeyboardAndHudState.sampleSine(65535, ((double)var7 - param2) / 2.5));
           var12 = var11 * SoftwareRasterizer.field_k;
           var13 = (var7 + 1) * SoftwareRasterizer.field_k;
           while (var6 < var13) {

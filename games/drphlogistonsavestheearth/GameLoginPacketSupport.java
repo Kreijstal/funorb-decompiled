@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class le {
+final class GameLoginPacketSupport {
     static RgbSprite field_d;
     static MusicTrack field_e;
     static String[] field_a;
@@ -30,7 +30,7 @@ final class le {
         }
         if (128 <= var2 &&
           var2 < 160) {
-          var3 = we.field_a[-128 + var2];
+          var3 = StartupProgressState.field_a[-128 + var2];
           if (0 == var3) {
             var3 = 63;
           }
@@ -85,7 +85,7 @@ final class le {
             var6 = var6 | 16;
           }
           WhirlpoolHasher.field_p.writeByte(var6, (byte) -107);
-          var7 = ob.readSavedAppletSettings((byte) 117, AppletAccess.getActiveApplet(-109));
+          var7 = ClientPreferencesSupport.readSavedAppletSettings((byte) 117, AppletAccess.getActiveApplet(-109));
           if (var7 == null) {
             var7 = "";
           }
@@ -93,7 +93,7 @@ final class le {
           if (GameplayPresentationSupport.field_i != null) {
             WhirlpoolHasher.field_p.writePrefixedString(-23805, GameplayPresentationSupport.field_i);
           }
-          ClientPacketSupport.writeEncryptedPayload(WhirlpoolHasher.field_p, MusicPatchPcmStream.field_n, AccountCredentialValue.field_b, d.field_a, 0);
+          ClientPacketSupport.writeEncryptedPayload(WhirlpoolHasher.field_p, MusicPatchPcmStream.field_n, AccountCredentialValue.field_b, DisplayNameValidation.field_a, 0);
           WhirlpoolHasher.field_p.backpatchShortLength(-2, WhirlpoolHasher.field_p.position - var5_int);
           if (param4 != 16) {
             return;

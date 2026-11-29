@@ -41,10 +41,10 @@ final class SecondaryNodeDequeIterator implements Iterator {
         int var4Lifetime1;
         int var5Lifetime1;
         if (param3) {
-          if (rc.field_i[param1] > rc.field_i[param2]) {
+          if (RankingAndProgressState.field_i[param1] > RankingAndProgressState.field_i[param2]) {
             return true;
           }
-          if (rc.field_i[param1] < rc.field_i[param2]) {
+          if (RankingAndProgressState.field_i[param1] < RankingAndProgressState.field_i[param2]) {
             return false;
           }
           if (GameResourceArchive.field_c[param1] > GameResourceArchive.field_c[param2]) {
@@ -72,10 +72,10 @@ final class SecondaryNodeDequeIterator implements Iterator {
         if (GameResourceArchive.field_c[param1] < GameResourceArchive.field_c[param2]) {
           return false;
         }
-        if (rc.field_i[param1] > rc.field_i[param2]) {
+        if (RankingAndProgressState.field_i[param1] > RankingAndProgressState.field_i[param2]) {
           return true;
         }
-        if (rc.field_i[param2] > rc.field_i[param1]) {
+        if (RankingAndProgressState.field_i[param2] > RankingAndProgressState.field_i[param1]) {
           return false;
         }
         var4Lifetime1 = OutgoingClientTraffic.field_d[param2] + AsyncUrlDownload.field_h[param2] + CommonInterfaceResources.field_a[param2];
@@ -95,7 +95,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return true;
     }
 
-    public static void a(int param0) {
+    public static void clearLocalDisplayNameReferences(int param0) {
         if (param0 > 70) {
           field_d = null;
           field_c = null;

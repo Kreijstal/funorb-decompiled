@@ -39,7 +39,7 @@ abstract class ByteStorage {
 
     abstract void setBytes(byte[] param0, byte param1);
 
-    final static boolean b(byte param0) {
+    final static boolean isValidatingAccountName(byte param0) {
         if (param0 < -92) {
           return SocialContact.field_ub == PendingReflectionCheck.field_h ? true : false;
         }

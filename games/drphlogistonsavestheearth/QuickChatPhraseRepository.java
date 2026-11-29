@@ -74,9 +74,9 @@ final class QuickChatPhraseRepository {
     final static int getLogoTimingOffset(int param0) {
         if (param0 != -1) {
           field_h = (java.awt.Image) null;
-          return ub.field_b;
+          return AccountNameEncoding.field_b;
         }
-        return ub.field_b;
+        return AccountNameEncoding.field_b;
     }
 
     private QuickChatPhraseRepository() throws Throwable {

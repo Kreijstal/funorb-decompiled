@@ -117,7 +117,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             if (param1 <= 6) {
               MouseInput.pushRasterState(true);
             }
-            ti.updateBrowserNavigationLinks((byte) -101, param0);
+            AppletNavigationSupport.updateBrowserNavigationLinks((byte) -101, param0);
           } catch (RuntimeException runtimeException) {
             throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "aj.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
@@ -278,7 +278,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         try {
           if (null != DequeWidgetContainer.field_G) {
             ClientFrameQueues.field_e = 0;
-            ee.field_d = param0.getX();
+            RasterHighlightSupport.field_d = param0.getX();
             AchievementNotification.field_j = param0.getY();
             InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false);
             if (javax.swing.SwingUtilities.isRightMouseButton(param0)) {

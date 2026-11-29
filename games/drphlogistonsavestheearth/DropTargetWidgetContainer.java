@@ -102,9 +102,9 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(int param0, String param1) {
+    final static void openAccountDialogWithSelectedText(int param0, String param1) {
         try {
-          DropTargetWidgetContainer.b((byte) 71, param1);
+          DropTargetWidgetContainer.setOptionalLoginText((byte) 71, param1);
           CheckboxWidget.showAccountDialog(LevelSession.field_Y, false, (byte) 92);
           if (param0 != 1) {
             DropTargetWidgetContainer.clearDeclaredStaticReferences(-66);
@@ -172,7 +172,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           NodeHashTableIterator.field_g = param2;
           ClientOverlayState.field_e = true;
           if (NodeHashTableIterator.field_g == 0) {
-            var3_int = BalancedTextWrapper.wrapBalancedText(WeightedReferenceCache.field_h, ProgressQuery.field_j, DequeWidgetContainer.field_A, uj.field_i, param0 + 14025);
+            var3_int = BalancedTextWrapper.wrapBalancedText(WeightedReferenceCache.field_h, ProgressQuery.field_j, DequeWidgetContainer.field_A, PendingPayloadRequest.field_i, param0 + 14025);
             var4 = 3 + var3_int;
             DialPainter.field_a = new int[var4];
             AppletSessionSupport.field_f = new String[var4];
@@ -191,7 +191,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             DialPainter.field_a[-1 + var4] = 1;
             TextLineMetrics.field_g[1] = 5;
           } else if (NodeHashTableIterator.field_g == 1) {
-            var3_int = BalancedTextWrapper.wrapBalancedText(WeightedReferenceCache.field_h, ProgressQuery.field_j, DequeWidgetContainer.field_A, uj.field_i, param0 ^ 14027);
+            var3_int = BalancedTextWrapper.wrapBalancedText(WeightedReferenceCache.field_h, ProgressQuery.field_j, DequeWidgetContainer.field_A, PendingPayloadRequest.field_i, param0 ^ 14027);
             var4 = var3_int + 2;
             DialPainter.field_a = new int[var4];
             AppletSessionSupport.field_f = new String[var4];
@@ -209,9 +209,9 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           } else if (2 != NodeHashTableIterator.field_g) {
             if (NodeHashTableIterator.field_g == 3) {
               if (ResourceLoadingProgress.field_d.privilegedTasksEnabled) {
-                var3_int = BalancedTextWrapper.wrapBalancedText(WeightedReferenceCache.field_h, rc.field_h, DequeWidgetContainer.field_A, uj.field_i, 14074);
+                var3_int = BalancedTextWrapper.wrapBalancedText(WeightedReferenceCache.field_h, RankingAndProgressState.field_h, DequeWidgetContainer.field_A, PendingPayloadRequest.field_i, 14074);
               } else {
-                var3_int = BalancedTextWrapper.wrapBalancedText(WeightedReferenceCache.field_h, of.field_u, DequeWidgetContainer.field_A, uj.field_i, 14074);
+                var3_int = BalancedTextWrapper.wrapBalancedText(WeightedReferenceCache.field_h, ConnectionTimingSupport.field_u, DequeWidgetContainer.field_A, PendingPayloadRequest.field_i, 14074);
               }
               var4 = var3_int + 2;
               AppletSessionSupport.field_f = new String[var4];
@@ -228,7 +228,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               DialPainter.field_a[-1 + var4] = 0;
               TextLineMetrics.field_g[0] = 5;
             } else if (4 == NodeHashTableIterator.field_g) {
-              var3_int = BalancedTextWrapper.wrapBalancedText(WeightedReferenceCache.field_h, RichTextLayout.field_f, DequeWidgetContainer.field_A, uj.field_i, 14074);
+              var3_int = BalancedTextWrapper.wrapBalancedText(WeightedReferenceCache.field_h, RichTextLayout.field_f, DequeWidgetContainer.field_A, PendingPayloadRequest.field_i, 14074);
               var4 = var3_int + 2;
               AppletSessionSupport.field_f = new String[var4];
               DialPainter.field_a = new int[var4];
@@ -247,7 +247,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               if (NodeHashTableIterator.field_g != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = BalancedTextWrapper.wrapBalancedText(WeightedReferenceCache.field_h, CachedArchiveSource.field_z, DequeWidgetContainer.field_A, uj.field_i, 14074);
+              var3_int = BalancedTextWrapper.wrapBalancedText(WeightedReferenceCache.field_h, CachedArchiveSource.field_z, DequeWidgetContainer.field_A, PendingPayloadRequest.field_i, 14074);
               var4 = var3_int + 3;
               DialPainter.field_a = new int[var4];
               AppletSessionSupport.field_f = new String[var4];
@@ -267,7 +267,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               TextLineMetrics.field_g[1] = 5;
             }
           } else {
-            var3_int = BalancedTextWrapper.wrapBalancedText(WeightedReferenceCache.field_h, AccountCredentialValue.substituteIndexedPlaceholders(5044, LevelDefinition.field_b, new String[]{"<br><%0><br>"}), DequeWidgetContainer.field_A, uj.field_i, param0 + 14025);
+            var3_int = BalancedTextWrapper.wrapBalancedText(WeightedReferenceCache.field_h, AccountCredentialValue.substituteIndexedPlaceholders(5044, LevelDefinition.field_b, new String[]{"<br><%0><br>"}), DequeWidgetContainer.field_A, PendingPayloadRequest.field_i, param0 + 14025);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(DequeWidgetContainer.field_A[var5])) {
@@ -284,7 +284,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             ViewportSizingController.field_h = new String[var3_int + (-var4 - 1)];
             ArrayBlockSupport.copyObjectRange(DequeWidgetContainer.field_A, var4 + 1, ViewportSizingController.field_h, 0, var3_int - var4 - 1);
             var4 = -1;
-            var3_int = BalancedTextWrapper.wrapBalancedText(WeightedReferenceCache.field_h, AccountCredentialValue.substituteIndexedPlaceholders(5044, AlphaWidgetContainer.field_I, new String[]{"<br><%0><br>"}), DequeWidgetContainer.field_A, uj.field_i, 14074);
+            var3_int = BalancedTextWrapper.wrapBalancedText(WeightedReferenceCache.field_h, AccountCredentialValue.substituteIndexedPlaceholders(5044, AlphaWidgetContainer.field_I, new String[]{"<br><%0><br>"}), DequeWidgetContainer.field_A, PendingPayloadRequest.field_i, 14074);
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(DequeWidgetContainer.field_A[var5])) {
                 continue;
@@ -383,8 +383,8 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               }
             }
           }
-          GameAppletShell.field_k = -(var3_intLifetime1 >> 1) + var3_intLifetime1 + ji.field_f;
-          SingleChildWidgetContainer.field_B = ji.field_f - (var3_intLifetime1 >> 1);
+          GameAppletShell.field_k = -(var3_intLifetime1 >> 1) + var3_intLifetime1 + KeyboardAndHudState.field_f;
+          SingleChildWidgetContainer.field_B = KeyboardAndHudState.field_f - (var3_intLifetime1 >> 1);
           EmailValidationError.field_e = ViewportSizingController.field_k.field_e * (MusicPatch.field_h + LoginPanel.field_N << 1);
           for (var4Lifetime2 = 0; var4Lifetime2 < AppletSessionSupport.field_f.length; var4Lifetime2++) {
             stackIn_113_0 = EmailValidationError.field_e;
@@ -406,7 +406,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             var6Lifetime1 = DialPainter.field_a[var4Lifetime3];
             if (var6Lifetime1 >= 0) {
               var7Lifetime2 = LoginCredentials.measureMenuTextWidth(AppletSessionSupport.field_f[var4Lifetime3], true, true);
-              var8Lifetime1 = -(var7Lifetime2 >> 1) + ji.field_f;
+              var8Lifetime1 = -(var7Lifetime2 >> 1) + KeyboardAndHudState.field_f;
               var5Lifetime3 = var5Lifetime3 + MusicPatch.field_h;
               GameplayPresentationSupport.field_f[var4Lifetime3] = new int[4];
               GameplayPresentationSupport.field_f[var4Lifetime3][0] = -SecondaryNodeDeque.field_d + var8Lifetime1;
@@ -422,7 +422,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           if (NodeHashTableIterator.field_g == 2) {
             ViewportSizingController.field_k.initializeSelection(-1, -1, param1, 49);
           } else {
-            ViewportSizingController.field_k.initializeSelection(0, ValidatedTextField.findOverlayActionAtPointer(ob.field_g, (byte) -112, ParticleTrail.field_c), param1, 63);
+            ViewportSizingController.field_k.initializeSelection(0, ValidatedTextField.findOverlayActionAtPointer(ClientPreferencesSupport.field_g, (byte) -112, ParticleTrail.field_c), param1, 63);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -504,7 +504,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    private final static void b(byte param0, String param1) {
+    private final static void setOptionalLoginText(byte param0, String param1) {
         try {
           int var2_int = -65 % ((-30 - param0) / 62);
           GameplayPresentationSupport.field_i = param1;

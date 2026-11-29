@@ -29,7 +29,7 @@ final class GameResourceArchive {
         AccountCredentialValue.drawDialogLayers((byte) -123, param1);
     }
 
-    final static int a(boolean param0) {
+    final static int getOverlayMenuWidth(boolean param0) {
         if (param0) {
           field_a = (AccountServiceResult) null;
           return ActorParticleTrail.field_a;

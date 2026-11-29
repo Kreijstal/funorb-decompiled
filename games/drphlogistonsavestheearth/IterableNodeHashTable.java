@@ -124,7 +124,7 @@ final class IterableNodeHashTable implements Iterable {
           if (param0 != 86) {
             IterableNodeHashTable.clearStaticReferences(-82);
           }
-          jj.field_b = 0;
+          MenuArtworkSupport.field_b = 0;
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "tc.C(" + param0 + ')');
         }

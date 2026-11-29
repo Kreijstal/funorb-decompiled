@@ -41,7 +41,7 @@ final class SocialContact extends WidgetStyle {
             return true;
           }
           WeightedReferenceCache.field_j = param0;
-          jj.field_d = null;
+          MenuArtworkSupport.field_d = null;
           HighscoreSubmissionRequest.field_q = param4;
           DequeCursor.field_i = param1;
           ValidationIndicatorPainter.field_d = param5;
@@ -94,10 +94,10 @@ final class SocialContact extends WidgetStyle {
           var1 = "";
         }
         if (param0 <= -11) {
-          return new AccountCredentialValue(IntrusiveDeque.getCurrentLoginIdentifier(-52), ByteStorage.b((byte) -94));
+          return new AccountCredentialValue(IntrusiveDeque.getCurrentLoginIdentifier(-52), ByteStorage.isValidatingAccountName((byte) -94));
         }
         SocialContact.reverseLowBits(-53, 13, (byte) 24);
-        return new AccountCredentialValue(IntrusiveDeque.getCurrentLoginIdentifier(-52), ByteStorage.b((byte) -94));
+        return new AccountCredentialValue(IntrusiveDeque.getCurrentLoginIdentifier(-52), ByteStorage.isValidatingAccountName((byte) -94));
     }
 
     static long bitwiseAnd(long param0, long param1) {
@@ -121,7 +121,7 @@ final class SocialContact extends WidgetStyle {
               JavaScriptBridge.evaluate(true, "document.cookie=\"" + var5 + "\"", param0);
             } catch (Throwable throwable) {
             }
-            ti.updateBrowserNavigationLinks((byte) -101, param0);
+            AppletNavigationSupport.updateBrowserNavigationLinks((byte) -101, param0);
           } catch (RuntimeException runtimeException) {
             throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "hg.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }

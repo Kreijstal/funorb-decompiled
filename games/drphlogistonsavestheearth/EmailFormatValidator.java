@@ -26,7 +26,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.getValidationStatus(8192, param1) == LoginCredentials.field_b) {
-            stackIn_2_0 = lf.field_d;
+            stackIn_2_0 = Base37TextSupport.field_d;
             return stackIn_2_0;
           }
           if (param0 < 47) {

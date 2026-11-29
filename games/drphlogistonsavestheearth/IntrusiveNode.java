@@ -21,11 +21,11 @@ class IntrusiveNode {
         return true;
     }
 
-    final static void a(PcmSampleStream param0, int param1) {
+    final static void detachSoundEffectStream(PcmSampleStream param0, int param1) {
         try {
           if (param1 != 3408) {
             PcmSampleStream var3 = (PcmSampleStream) null;
-            IntrusiveNode.a((PcmSampleStream) null, -47);
+            IntrusiveNode.detachSoundEffectStream((PcmSampleStream) null, -47);
           }
           StartupMeshMaterial.field_a.removeChildStream(param0);
         } catch (RuntimeException runtimeException) {

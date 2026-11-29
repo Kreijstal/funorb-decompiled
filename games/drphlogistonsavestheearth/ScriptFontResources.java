@@ -6,7 +6,7 @@ final class ScriptFontResources {
     static NineSliceFrame field_a;
     static boolean[] field_c;
 
-    final static void a(String param0, boolean param1) {
+    final static void handleCountryListResponse(String param0, boolean param1) {
         try {
           if (!param1) {
             field_a = (NineSliceFrame) null;

@@ -87,10 +87,10 @@ final class CommonInterfaceResources {
         int var9Lifetime1;
         int var11Lifetime1;
         try {
-          ob.field_f = SocketArchiveNetworkClient.loadRgbSpriteFramesByName("commonui", param1, -125, "frame_top");
+          ClientPreferencesSupport.field_f = SocketArchiveNetworkClient.loadRgbSpriteFramesByName("commonui", param1, -125, "frame_top");
           ProgressQuery.field_i = SocketArchiveNetworkClient.loadRgbSpriteFramesByName("commonui", param1, -115, "frame_bottom");
           ParticleTrail.field_l = ProxyAuthenticationRequiredException.loadRgbSpriteByName("commonui", param1, "jagex_logo_grey", true);
-          rk.field_d = SocketArchiveNetworkClient.loadRgbSpriteFramesByName("commonui", param1, -120, "button");
+          ButtonSpriteResources.field_d = SocketArchiveNetworkClient.loadRgbSpriteFramesByName("commonui", param1, -120, "button");
           MutableModelMesh.field_n = GameplayHudResources.loadRgbSpriteFramesByName("validation", "commonui", 0, param1);
           LoginCredentials.field_d = (BitmapFont) ((Object) ValidatedTextField.loadNamedBitmapFont(param2, "arezzo12", "commonui", param1, 126));
           DualLinkNode.field_i = (BitmapFont) ((Object) ValidatedTextField.loadNamedBitmapFont(param2, "arezzo14", "commonui", param1, -100));
@@ -100,8 +100,8 @@ final class CommonInterfaceResources {
           var5 = IndexedSpriteFrameLoader.loadIndexedSpriteFramesByName("screen_options", (byte) 113, param1, "commonui");
           ClientResourceFactories.field_d = new IndexedSprite[4];
           AccountRequestState.field_b = new IndexedSprite[4];
-          gd.field_b = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{ClientResourceFactories.field_d, AccountRequestState.field_b, gd.field_b};
+          MembershipBenefitsState.field_b = new IndexedSprite[4];
+          var6 = new IndexedSprite[][]{ClientResourceFactories.field_d, AccountRequestState.field_b, MembershipBenefitsState.field_b};
           var20 = new int[4][];
           var17 = var20;
           var7 = var17;
@@ -136,7 +136,7 @@ final class CommonInterfaceResources {
           var13.bindAsRenderTarget();
           var18.drawOpaque(-var9Lifetime1, 0);
           SocketArchiveNetworkClient.popRasterState((byte) -73);
-          rk.field_d = new RgbSprite[]{var16, var13, var12};
+          ButtonSpriteResources.field_d = new RgbSprite[]{var16, var13, var12};
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "kk.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

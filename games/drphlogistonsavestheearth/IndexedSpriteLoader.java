@@ -10,7 +10,7 @@ final class IndexedSpriteLoader {
         field_b = null;
     }
 
-    final static boolean a(int param0) {
+    final static boolean refreshLoginScreenState(int param0) {
         if (param0 != -875) {
           field_a = true;
           return ClientConnectionPhase.isLoginScreenActive((byte) -103);

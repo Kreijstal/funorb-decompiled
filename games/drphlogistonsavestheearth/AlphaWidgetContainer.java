@@ -102,9 +102,9 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         TickMarkSliderPainter.field_j = var9.readLong((byte) -53);
         if (EditableTextField.field_J == 2) {
           DialogMessagePane.field_K = var9.readUnsignedShort(-788751192);
-          ob.field_a = var9.readUnsignedMedium(-1);
+          ClientPreferencesSupport.field_a = var9.readUnsignedMedium(-1);
         } else {
-          ob.field_a = 0;
+          ClientPreferencesSupport.field_a = 0;
           DialogMessagePane.field_K = 0;
         }
         stackIn_9_0 = (var9.readUnsignedByte(31760) != 1) ? 0 : 1;

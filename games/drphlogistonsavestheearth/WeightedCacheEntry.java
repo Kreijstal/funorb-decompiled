@@ -51,7 +51,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
               SpriteGeometry.field_u = MaskedTextFieldPainter.joinText(0, new CharSequence[]{(CharSequence) ((Object) SpriteGeometry.field_u), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) TickMarkSliderPainter.field_b)});
             }
             WeightedReferenceCache.field_a.closeDialog(true);
-            LoginMethod.a((byte) -124);
+            LoginMethod.showConnectionProgressDialog((byte) -124);
           }
           if (!param0) {
             field_x = (int[]) null;
@@ -142,8 +142,8 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                       } else {
                         stackIn_32_0 = var15 << -var7;
                       }
-                      var16 = -stackIn_32_0 + (of.field_w.length - 1);
-                      var17 = of.field_w[var16];
+                      var16 = -stackIn_32_0 + (ConnectionTimingSupport.field_w.length - 1);
+                      var17 = ConnectionTimingSupport.field_w[var16];
                       while (true) {
                         if (var17 >> 4 != 0) {
                           var16--;
@@ -153,14 +153,14 @@ abstract class WeightedCacheEntry extends DualLinkNode {
                             System.err.println("Out of range!");
                             break;
                           }
-                          var17 = of.field_w[var16];
+                          var17 = ConnectionTimingSupport.field_w[var16];
                           continue;
                         }
                         stackIn_43_0Lifetime1 = var16 << 4;
                         stackIn_43_1Lifetime1 = -var17;
                         var18 = stackIn_43_0Lifetime1 - stackIn_43_1Lifetime1;
                         Cp1252TextSupport.field_c[var18] = var8;
-                        of.field_w[var16] = 1 + var17;
+                        ConnectionTimingSupport.field_w[var16] = 1 + var17;
                         if (param3.field_G > 0 &&
                           param3.field_O != null) {
                           dupTemp$0 = param3.field_O[var8];
@@ -232,18 +232,18 @@ abstract class WeightedCacheEntry extends DualLinkNode {
           if (255 != param0) {
             if (param0 >= 100 &&
               param0 <= 105) {
-              jj.field_d = QuickChatParameterType.createAccountSuggestionsResult((byte) 3, param3);
+              MenuArtworkSupport.field_d = QuickChatParameterType.createAccountSuggestionsResult((byte) 3, param3);
               if (var5 == 0) {
                 return;
               }
             }
-            jj.field_d = WidgetStyleLayer.createAccountErrorResult(param0, 4, param1);
+            MenuArtworkSupport.field_d = WidgetStyleLayer.createAccountErrorResult(param0, 4, param1);
             if (var5 == 0) {
               return;
             }
           }
           stackIn_23_0 = !(13 <= StrongCacheEntry.field_z);
-          jj.field_d = RankingQuery.createAccountSuccessResult(stackIn_23_0, 77);
+          MenuArtworkSupport.field_d = RankingQuery.createAccountSuccessResult(stackIn_23_0, 77);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

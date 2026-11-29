@@ -241,14 +241,14 @@ final class InterfaceThemeAndRosterSupport {
           }
           if (var2 != param0) {
             if (var2 == 2) {
-              if (1 == of.field_v) {
-                of.field_v = 2;
+              if (1 == ConnectionTimingSupport.field_v) {
+                ConnectionTimingSupport.field_v = 2;
               }
               return;
             }
             if (var2 == 3) {
-              if (of.field_v == 2) {
-                of.field_v = 1;
+              if (ConnectionTimingSupport.field_v == 2) {
+                ConnectionTimingSupport.field_v = 1;
               }
               return;
             }
@@ -257,9 +257,9 @@ final class InterfaceThemeAndRosterSupport {
               ClientSocketSupport.closeClientSocket((byte) 126);
               return;
             }
-            of.field_v = 1;
+            ConnectionTimingSupport.field_v = 1;
             var3 = var1.readString((byte) -101);
-            rc.field_e = ((String) (var3)).intern();
+            RankingAndProgressState.field_e = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(31760);
             LabeledWidgetContainer.unpackChatFilterSettings(var4, 57);
             return;

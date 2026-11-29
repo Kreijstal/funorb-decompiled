@@ -60,7 +60,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           if (this.field_M != param3) {
             if (param3 != this.field_L) {
               if (param3 == this.field_J) {
-                ProxySocketConnector.a((byte) -123);
+                ProxySocketConnector.requestGuestLoginWithProgressDialog((byte) -123);
               }
             } else {
               IsaacRandom.showAccountCreationForm(false);

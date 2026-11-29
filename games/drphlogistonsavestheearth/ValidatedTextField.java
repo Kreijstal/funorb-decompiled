@@ -59,7 +59,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             }
             var2 = 1;
           }
-          ViewportSizingController.field_k.updatePointerSelection(0, ValidatedTextField.findOverlayActionAtPointer(ob.field_g, (byte) -112, ParticleTrail.field_c), ValidatedTextField.findOverlayActionAtPointer(RegistrationAgreementPane.field_R, (byte) -112, FullscreenStatusDialog.field_gb));
+          ViewportSizingController.field_k.updatePointerSelection(0, ValidatedTextField.findOverlayActionAtPointer(ClientPreferencesSupport.field_g, (byte) -112, ParticleTrail.field_c), ValidatedTextField.findOverlayActionAtPointer(RegistrationAgreementPane.field_R, (byte) -112, FullscreenStatusDialog.field_gb));
           if (ViewportSizingController.field_k.isClickOrConfirmRequested((byte) -82)) {
             var1_int = 1;
           }
@@ -188,7 +188,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             } else {
               var6 = LoginCredentials.measureMenuTextWidth(AppletSessionSupport.field_f[var3_int], true, true);
               var4 = var4 + MusicPatch.field_h;
-              var7 = -(var6 >> 1) + ji.field_f;
+              var7 = -(var6 >> 1) + KeyboardAndHudState.field_f;
               if (AgeValidator.containsPointInRectangle((SecondaryNodeDeque.field_d << 1) + var6, (byte) -108, EmailFormatValidator.field_p + (LoginPanel.field_N << 1), var4, var7 - SecondaryNodeDeque.field_d, param0, param2)) {
                 stackIn_7_0 = var5;
                 return stackIn_7_0;
@@ -220,7 +220,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         TextHotspotBounds.field_q = DequeWidgetContainer.field_D;
-        return jj.field_d;
+        return MenuArtworkSupport.field_d;
     }
 
     final static void readPackedRankingRow(PacketBuffer param0, byte param1) {
@@ -231,11 +231,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           DisplayNameSelectionPanel.field_K = param0.readUnsignedShort(-788751192) << 5;
           var2_int = param0.readUnsignedByte(31760);
           DisplayNameSelectionPanel.field_K = DisplayNameSelectionPanel.field_K + (var2_int >> 3);
-          d.field_b = (7 & var2_int) << 18;
-          d.field_b = d.field_b + (param0.readUnsignedShort(-788751192) << 2);
+          DisplayNameValidation.field_b = (7 & var2_int) << 18;
+          DisplayNameValidation.field_b = DisplayNameValidation.field_b + (param0.readUnsignedShort(-788751192) << 2);
           var2_intLifetime1 = param0.readUnsignedByte(31760);
           GuestSessionSupport.field_d = (63 & var2_intLifetime1) << 15;
-          d.field_b = d.field_b + (var2_intLifetime1 >> 6);
+          DisplayNameValidation.field_b = DisplayNameValidation.field_b + (var2_intLifetime1 >> 6);
           GuestSessionSupport.field_d = GuestSessionSupport.field_d + (param0.readUnsignedByte(31760) << 7);
           var2_intLifetime2 = param0.readUnsignedByte(31760);
           GuestSessionSupport.field_d = GuestSessionSupport.field_d + (var2_intLifetime2 >> 1);
@@ -438,7 +438,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (this.field_v == null) {
           return null;
         }
-        GuestSessionSupport.setTooltipAnchor(26500, ob.field_g, this.field_w - this.field_I + ParticleTrail.field_c);
+        GuestSessionSupport.setTooltipAnchor(26500, ClientPreferencesSupport.field_g, this.field_w - this.field_I + ParticleTrail.field_c);
         if (param0 >= -39) {
           String var3 = (String) null;
           ValidatedTextField.submitAccountCredentials(false, (String) null, (String) null, (byte) 23);

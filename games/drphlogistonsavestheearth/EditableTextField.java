@@ -376,7 +376,7 @@ class EditableTextField extends InteractiveWidget {
           if (this.field_y == 1) {
             if (this.field_l instanceof TextWidgetRenderer) {
               var7 = (TextWidgetRenderer) ((Object) this.field_l);
-              var6 = var7.findTextOffsetAtScreenPosition((UiWidget) (this), param1, param2, ob.field_g, 3, ParticleTrail.field_c);
+              var6 = var7.findTextOffsetAtScreenPosition((UiWidget) (this), param1, param2, ClientPreferencesSupport.field_g, 3, ParticleTrail.field_c);
               if (var6 != -1) {
                 if (this.field_M &&
                   this.field_T > var6 &&
@@ -431,7 +431,7 @@ class EditableTextField extends InteractiveWidget {
         try {
           if (super.pointerPressed(param0, param1, param2, (byte) 115, param4, param5, param6) &&
             this.field_l instanceof TextWidgetRenderer) {
-            var8_int = ((TextWidgetRenderer) ((Object) this.field_l)).findTextOffsetAtScreenPosition((UiWidget) (this), param5, param6, ob.field_g, 3, ParticleTrail.field_c);
+            var8_int = ((TextWidgetRenderer) ((Object) this.field_l)).findTextOffsetAtScreenPosition((UiWidget) (this), param5, param6, ClientPreferencesSupport.field_g, 3, ParticleTrail.field_c);
             if (var8_int != -1) {
               stackIn_5_1 = var8_int;
             } else {

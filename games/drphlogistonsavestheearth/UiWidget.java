@@ -161,7 +161,7 @@ class UiWidget extends IntrusiveNode {
           if (param0 != 103) {
             field_x = (String) null;
           }
-          var5 = of.field_w;
+          var5 = ConnectionTimingSupport.field_w;
           var1 = var5;
           var2 = 0;
           var3 = var5.length;
@@ -282,7 +282,7 @@ class UiWidget extends IntrusiveNode {
         var5 = this.isFocused(true) ? 1 : 0;
         if (!param2) {
           if (var5 != 0 &&
-            mh.field_f != 0) {
+            LevelArchiveSupport.field_f != 0) {
             this.blur((byte) 61);
           }
           ClientPacketSupport.field_a = LoginPacketMethod.field_a;
@@ -290,10 +290,10 @@ class UiWidget extends IntrusiveNode {
           return param2;
         }
         if (ProgressMessageDialog.field_sb == 0) {
-          if (0 == mh.field_f) {
+          if (0 == LevelArchiveSupport.field_f) {
             if (LoginPacketMethod.field_a == 0 &&
               ClientPacketSupport.field_a != 0) {
-              this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
+              this.pointerReleased(param0, param1, ClientPreferencesSupport.field_g, this, ParticleTrail.field_c, false);
               var8 = GuestSessionSupport.field_b;
               if (var8 != null) {
                 if (var8.field_u instanceof WidgetDropListener) {
@@ -303,7 +303,7 @@ class UiWidget extends IntrusiveNode {
               }
               if (var7 != 0 &&
                 var5 != 0 &&
-                mh.field_f != 0) {
+                LevelArchiveSupport.field_f != 0) {
                 this.blur((byte) 61);
               }
             }
@@ -312,7 +312,7 @@ class UiWidget extends IntrusiveNode {
             return param2;
           }
           regionExit1: {
-            if (this.pointerPressed(RegistrationAgreementPane.field_R, this, mh.field_f, (byte) 115, FullscreenStatusDialog.field_gb, param0, param1)) {
+            if (this.pointerPressed(RegistrationAgreementPane.field_R, this, LevelArchiveSupport.field_f, (byte) 115, FullscreenStatusDialog.field_gb, param0, param1)) {
               param2 = false;
               if (var7 == 0) {
                 break regionExit1;
@@ -322,7 +322,7 @@ class UiWidget extends IntrusiveNode {
               this.blur((byte) 117);
               if (LoginPacketMethod.field_a == 0 &&
                 ClientPacketSupport.field_a != 0) {
-                this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
+                this.pointerReleased(param0, param1, ClientPreferencesSupport.field_g, this, ParticleTrail.field_c, false);
                 var9 = GuestSessionSupport.field_b;
                 if (var9 != null) {
                   if (var9.field_u instanceof WidgetDropListener) {
@@ -331,7 +331,7 @@ class UiWidget extends IntrusiveNode {
                   GuestSessionSupport.field_b = null;
                 }
                 if (var7 != 0 &&
-                  mh.field_f != 0) {
+                  LevelArchiveSupport.field_f != 0) {
                   this.blur((byte) 61);
                 }
               }
@@ -350,7 +350,7 @@ class UiWidget extends IntrusiveNode {
             AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
             return param2;
           }
-          this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
+          this.pointerReleased(param0, param1, ClientPreferencesSupport.field_g, this, ParticleTrail.field_c, false);
           var10 = GuestSessionSupport.field_b;
           if (var10 != null) {
             if (var10.field_u instanceof WidgetDropListener) {
@@ -360,7 +360,7 @@ class UiWidget extends IntrusiveNode {
           }
           if (var7 != 0 &&
             var5 != 0 &&
-            mh.field_f != 0) {
+            LevelArchiveSupport.field_f != 0) {
             this.blur((byte) 61);
           }
           ClientPacketSupport.field_a = LoginPacketMethod.field_a;
@@ -368,11 +368,11 @@ class UiWidget extends IntrusiveNode {
           return param2;
         }
         if (var5 != 0) {
-          this.handleWheel(ParticleTrail.field_c, ob.field_g, (byte) 89, ProgressMessageDialog.field_sb, this, param1, param0);
-          if (0 == mh.field_f) {
+          this.handleWheel(ParticleTrail.field_c, ClientPreferencesSupport.field_g, (byte) 89, ProgressMessageDialog.field_sb, this, param1, param0);
+          if (0 == LevelArchiveSupport.field_f) {
             if (LoginPacketMethod.field_a == 0 &&
               ClientPacketSupport.field_a != 0) {
-              this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
+              this.pointerReleased(param0, param1, ClientPreferencesSupport.field_g, this, ParticleTrail.field_c, false);
               var15 = GuestSessionSupport.field_b;
               var6 = var15;
               if (var15 != null) {
@@ -382,7 +382,7 @@ class UiWidget extends IntrusiveNode {
                 GuestSessionSupport.field_b = null;
               }
               if (var7 != 0 &&
-                mh.field_f != 0) {
+                LevelArchiveSupport.field_f != 0) {
                 this.blur((byte) 61);
               }
             }
@@ -391,7 +391,7 @@ class UiWidget extends IntrusiveNode {
             return param2;
           }
           regionExit2: {
-            if (this.pointerPressed(RegistrationAgreementPane.field_R, this, mh.field_f, (byte) 115, FullscreenStatusDialog.field_gb, param0, param1)) {
+            if (this.pointerPressed(RegistrationAgreementPane.field_R, this, LevelArchiveSupport.field_f, (byte) 115, FullscreenStatusDialog.field_gb, param0, param1)) {
               param2 = false;
               if (var7 == 0) {
                 break regionExit2;
@@ -400,7 +400,7 @@ class UiWidget extends IntrusiveNode {
             this.blur((byte) 117);
             if (LoginPacketMethod.field_a == 0 &&
               ClientPacketSupport.field_a != 0) {
-              this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
+              this.pointerReleased(param0, param1, ClientPreferencesSupport.field_g, this, ParticleTrail.field_c, false);
               var16 = GuestSessionSupport.field_b;
               var6Lifetime1 = var16;
               if (var16 != null) {
@@ -410,7 +410,7 @@ class UiWidget extends IntrusiveNode {
                 GuestSessionSupport.field_b = null;
               }
               if (var7 != 0 &&
-                mh.field_f != 0) {
+                LevelArchiveSupport.field_f != 0) {
                 this.blur((byte) 61);
               }
             }
@@ -428,7 +428,7 @@ class UiWidget extends IntrusiveNode {
             AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
             return param2;
           }
-          this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
+          this.pointerReleased(param0, param1, ClientPreferencesSupport.field_g, this, ParticleTrail.field_c, false);
           var17 = GuestSessionSupport.field_b;
           var6Lifetime2 = var17;
           if (var17 != null) {
@@ -438,17 +438,17 @@ class UiWidget extends IntrusiveNode {
             GuestSessionSupport.field_b = null;
           }
           if (var7 != 0 &&
-            mh.field_f != 0) {
+            LevelArchiveSupport.field_f != 0) {
             this.blur((byte) 61);
           }
           ClientPacketSupport.field_a = LoginPacketMethod.field_a;
           AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
           return param2;
         }
-        if (0 == mh.field_f) {
+        if (0 == LevelArchiveSupport.field_f) {
           if (LoginPacketMethod.field_a == 0 &&
             ClientPacketSupport.field_a != 0) {
-            this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
+            this.pointerReleased(param0, param1, ClientPreferencesSupport.field_g, this, ParticleTrail.field_c, false);
             var11 = GuestSessionSupport.field_b;
             if (var11 != null) {
               if (var11.field_u instanceof WidgetDropListener) {
@@ -458,7 +458,7 @@ class UiWidget extends IntrusiveNode {
             }
             if (var7 != 0 &&
               var5 != 0 &&
-              mh.field_f != 0) {
+              LevelArchiveSupport.field_f != 0) {
               this.blur((byte) 61);
             }
           }
@@ -466,7 +466,7 @@ class UiWidget extends IntrusiveNode {
           AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
           return param2;
         }
-        if (this.pointerPressed(RegistrationAgreementPane.field_R, this, mh.field_f, (byte) 115, FullscreenStatusDialog.field_gb, param0, param1)) {
+        if (this.pointerPressed(RegistrationAgreementPane.field_R, this, LevelArchiveSupport.field_f, (byte) 115, FullscreenStatusDialog.field_gb, param0, param1)) {
           param2 = false;
           if (var7 == 0) {
             if (LoginPacketMethod.field_a != 0) {
@@ -479,7 +479,7 @@ class UiWidget extends IntrusiveNode {
               AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
               return param2;
             }
-            this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
+            this.pointerReleased(param0, param1, ClientPreferencesSupport.field_g, this, ParticleTrail.field_c, false);
             var14 = GuestSessionSupport.field_b;
             if (var14 != null) {
               if (var14.field_u instanceof WidgetDropListener) {
@@ -489,7 +489,7 @@ class UiWidget extends IntrusiveNode {
             }
             if (var7 != 0 &&
               var5 != 0 &&
-              mh.field_f != 0) {
+              LevelArchiveSupport.field_f != 0) {
               this.blur((byte) 61);
             }
             ClientPacketSupport.field_a = LoginPacketMethod.field_a;
@@ -507,7 +507,7 @@ class UiWidget extends IntrusiveNode {
           AgeValidator.updateTooltipState(this.getTooltipText(param3 ^ -125), param3 ^ param3);
           return param2;
         }
-        this.pointerReleased(param0, param1, ob.field_g, this, ParticleTrail.field_c, false);
+        this.pointerReleased(param0, param1, ClientPreferencesSupport.field_g, this, ParticleTrail.field_c, false);
         var12 = GuestSessionSupport.field_b;
         if (var12 != null) {
           if (var12.field_u instanceof WidgetDropListener) {
@@ -517,7 +517,7 @@ class UiWidget extends IntrusiveNode {
         }
         if (var7 != 0 &&
           var5 != 0 &&
-          mh.field_f != 0) {
+          LevelArchiveSupport.field_f != 0) {
           this.blur((byte) 61);
         }
         ClientPacketSupport.field_a = LoginPacketMethod.field_a;
@@ -660,7 +660,7 @@ class UiWidget extends IntrusiveNode {
         return !this.field_n ? null : this.field_v;
     }
 
-    final static void b(byte param0) {
+    final static void queueReadyReflectionCheckReplies(byte param0) {
         int fieldTemp$0 = 0;
         int stackIn_5_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -857,7 +857,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          var5_int = this.containsPointer(param2, param1, false, ParticleTrail.field_c, ob.field_g) ? 1 : 0;
+          var5_int = this.containsPointer(param2, param1, false, ParticleTrail.field_c, ClientPreferencesSupport.field_g) ? 1 : 0;
           if (param3 > -127) {
             var6 = (String) null;
             UiWidget.rejectNumericDomainSuffix((byte) -123, (String) null);

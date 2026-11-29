@@ -222,7 +222,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             field_N = (BitPacketBuffer) null;
           }
           if (ClientDisplaySupport.field_b == 11) {
-            LoginPanel.a((byte) -43);
+            LoginPanel.applyOverlaySpacingGuard((byte) -43);
           }
           ValidationStatusIcon.drawLoadingProgressDialog((byte) 32, ClientInterfaceState.field_d, DequeCursor.field_d, EditableTextField.field_S);
           DrPhlogistonSavesTheEarth.drawRasterToCanvas(0, -118, param1, 0);

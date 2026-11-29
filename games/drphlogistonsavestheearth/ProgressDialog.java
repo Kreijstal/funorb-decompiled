@@ -142,7 +142,7 @@ final class ProgressDialog extends ResizableModalDialog {
             stackIn_41_0 = var6;
             stackIn_42_1 = !(var4 < 0);
             var7Lifetime1 = LoginCredentials.measureMenuTextWidth(stackIn_41_0, stackIn_42_1, true);
-            var8Lifetime1 = -(var7Lifetime1 >> 1) + ji.field_f;
+            var8Lifetime1 = -(var7Lifetime1 >> 1) + KeyboardAndHudState.field_f;
             if (var4 >= 0) {
               if (ViewportSizingController.field_k.field_f != var4) {
                 stackIn_47_0 = ArchiveProvider.field_c;
@@ -160,7 +160,7 @@ final class ProgressDialog extends ResizableModalDialog {
               GameplayPresentationSupport.field_a.drawString(var6, var8Lifetime1, var1_int + ActorParticleTrail.field_g, var5, -1);
               var1_int = var1_int + (LoginPanel.field_N + MusicPatch.field_h + EmailFormatValidator.field_p);
             } else {
-              uj.field_i.drawString(var6, var8Lifetime1, AlienBackgroundArtwork.field_a + var1_int, var5, -1);
+              PendingPayloadRequest.field_i.drawString(var6, var8Lifetime1, AlienBackgroundArtwork.field_a + var1_int, var5, -1);
               var1_int = var1_int + StartupPresentation.field_g;
             }
           }

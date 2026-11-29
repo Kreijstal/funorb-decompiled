@@ -97,7 +97,7 @@ final class StartupProgressPainter {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearStartupProgressAssets(byte param0) {
         if (param0 < -88) {
           field_d = null;
           field_c = null;

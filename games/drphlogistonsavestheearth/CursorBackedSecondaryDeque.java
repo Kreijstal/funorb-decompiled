@@ -70,7 +70,7 @@ final class CursorBackedSecondaryDeque {
               var9 = stackIn_15_0;
               var2 = var2 + SpriteGeometry.field_F;
               if (var9 != null) {
-                var9.drawFrame((EmailDomainValidator.field_b << 1) + DisplayNameSupport.field_a, var8 - gd.field_c, var7 + (gd.field_c << 1), var2, param0 + 7453);
+                var9.drawFrame((EmailDomainValidator.field_b << 1) + DisplayNameSupport.field_a, var8 - MembershipBenefitsState.field_c, var7 + (MembershipBenefitsState.field_c << 1), var2, param0 + 7453);
               }
               var2 = var2 + EmailDomainValidator.field_b;
             }

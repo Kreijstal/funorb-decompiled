@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class md {
+final class MembershipTextResources {
     static int field_d;
     static RgbSprite field_f;
     static IntrusiveDeque field_e;

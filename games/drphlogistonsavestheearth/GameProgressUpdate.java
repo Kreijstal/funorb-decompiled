@@ -14,7 +14,7 @@ final class GameProgressUpdate extends IntrusiveNode {
     static String field_o;
     int field_j;
 
-    final static void d(int param0) {
+    final static void drawAccountNoticeFrameAndRows(int param0) {
         int var1 = 0;
         int var2 = 0;
         int var1Lifetime1;

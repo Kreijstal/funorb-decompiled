@@ -84,7 +84,7 @@ final class ClientDisplaySupport {
         field_a = null;
     }
 
-    final static void a(byte param0) {
+    final static void discardProgressQueryReply(byte param0) {
         ProgressQuery var1 = (ProgressQuery) (StrongCacheEntry.field_C.beginForward(-11151));
         if (var1 == null) {
           ClientSocketSupport.closeClientSocket((byte) 126);

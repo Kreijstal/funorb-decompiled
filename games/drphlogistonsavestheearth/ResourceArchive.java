@@ -199,7 +199,7 @@ final class ResourceArchive {
             param3[1] != 0 ||
             0 != param3[2] ||
             param3[3] != 0)) {
-            var35 = ji.extractBytes(23436, this.field_h[param2], true);
+            var35 = KeyboardAndHudState.extractBytes(23436, this.field_h[param2], true);
             var25 = var35;
             var9 = var25;
             var26 = new PacketBuffer(var35);
@@ -207,7 +207,7 @@ final class ResourceArchive {
             decompiledFrameRemainder0 = false;
           }
           else {
-            var9 = ji.extractBytes(23436, this.field_h[param2], false);
+            var9 = KeyboardAndHudState.extractBytes(23436, this.field_h[param2], false);
           }
           try {
             var36 = ArchiveContainerDecoder.decompressArchiveContainer(1, var9);
@@ -411,7 +411,7 @@ final class ResourceArchive {
             throw new RuntimeException("");
           }
           if (null != this.field_a[param3][param0]) {
-            var7 = ji.extractBytes(param1 ^ -28020, this.field_a[param3][param0], false);
+            var7 = KeyboardAndHudState.extractBytes(param1 ^ -28020, this.field_a[param3][param0], false);
             var5 = var7;
             if (var7 == null) {
               throw new RuntimeException("");
@@ -957,7 +957,7 @@ final class ResourceArchive {
             }
             if (InteractiveWidget.field_C == 1) {
               if (IterableNodeHashTable.field_e.status == 2) {
-                stackIn_12_0 = uj.a((byte) 85, -1);
+                stackIn_12_0 = PendingPayloadRequest.recordArchiveConnectionFailure((byte) 85, -1);
                 return stackIn_12_0;
               }
               if (IterableNodeHashTable.field_e.status == 1) {
@@ -978,13 +978,13 @@ final class ResourceArchive {
               if (0 < GameplayHudResources.field_a.availableBytes((byte) 41)) {
                 var1_int = GameplayHudResources.field_a.readSingleByte(-125);
                 if (var1_int != 0) {
-                  stackIn_27_0 = uj.a((byte) 85, var1_int);
+                  stackIn_27_0 = PendingPayloadRequest.recordArchiveConnectionFailure((byte) 85, var1_int);
                   return stackIn_27_0;
                 }
                 InteractiveWidget.field_C = InteractiveWidget.field_C + 1;
               } else {
                 if (BoundedRandomAccessFile.field_a < InterfaceThemeAndRosterSupport.correctedCurrentTimeMillis(false)) {
-                  stackIn_24_0 = uj.a((byte) 85, -2);
+                  stackIn_24_0 = PendingPayloadRequest.recordArchiveConnectionFailure((byte) 85, -2);
                   return stackIn_24_0;
                 }
               }
@@ -1005,7 +1005,7 @@ final class ResourceArchive {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return uj.a((byte) 85, -3);
+            return PendingPayloadRequest.recordArchiveConnectionFailure((byte) 85, -3);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

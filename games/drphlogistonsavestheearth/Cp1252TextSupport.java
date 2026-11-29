@@ -40,7 +40,7 @@ final class Cp1252TextSupport {
             if (var7 != 0) {
               if (var7 >= 128 &&
                 var7 < 160) {
-                var8 = we.field_a[-128 + var7];
+                var8 = StartupProgressState.field_a[-128 + var7];
                 if (var8 == 0) {
                   var8 = 63;
                 }
@@ -68,7 +68,7 @@ final class Cp1252TextSupport {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, RgbSprite param7) {
+    final static void expandSpriteOutline(int param0, int param1, int param2, int param3, int param4, int param5, int param6, RgbSprite param7) {
         int var16 = 0;
         int var17 = 0;
         RuntimeException stackIn_42_0 = null;

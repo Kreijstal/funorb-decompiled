@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uj extends IntrusiveNode {
+final class PendingPayloadRequest extends IntrusiveNode {
     static BitmapFont field_i;
     static BufferedRandomAccessFile field_h;
     static BufferedSocket field_j;
@@ -76,7 +76,7 @@ final class uj extends IntrusiveNode {
         }
     }
 
-    final static int a(byte param0, int param1) {
+    final static int recordArchiveConnectionFailure(byte param0, int param1) {
         int var2;
         int var3;
         var3 = DrPhlogistonSavesTheEarth.field_D ? 1 : 0;
@@ -113,7 +113,7 @@ final class uj extends IntrusiveNode {
         return -1;
     }
 
-    private uj() throws Throwable {
+    private PendingPayloadRequest() throws Throwable {
         throw new Error();
     }
 

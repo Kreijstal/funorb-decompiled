@@ -250,7 +250,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean shouldContinueStartup(boolean param0) {
         boolean stackIn_8_0 = false;
         boolean stackIn_11_0 = false;
         if (param0) {
@@ -262,7 +262,7 @@ final class ArchiveIndex {
           ProgressPacketAndFixedPointSupport.isClientAndArchiveStartupReady(13)) {
           if (DequeCursor.field_a > 0) {
             stackIn_8_0 = !param0;
-            decompiledFrameRemainder0 = !(!WidgetStyle.a(stackIn_8_0));
+            decompiledFrameRemainder0 = !(!WidgetStyle.checkStartupReadinessFlag(stackIn_8_0));
           }
           if (decompiledFrameRemainder0) {
             stackIn_11_0 = false;

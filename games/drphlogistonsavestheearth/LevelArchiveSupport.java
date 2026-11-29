@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mh {
+final class LevelArchiveSupport {
     static ResourceArchive field_a;
     static int field_b;
     static IndexedSprite[] field_g;
@@ -10,7 +10,7 @@ final class mh {
     static int field_d;
     static RgbSprite field_c;
 
-    final static void a(int param0, byte param1, HighscoreTableRequest param2) {
+    final static void writeHighscoreTableRequestPacket(int param0, byte param1, HighscoreTableRequest param2) {
         BitPacketBuffer var3 = null;
         try {
           int var4 = -117 % ((-28 - param1) / 32);

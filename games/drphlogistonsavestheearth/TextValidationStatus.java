@@ -9,7 +9,7 @@ final class TextValidationStatus {
     static int[] field_c;
     static int[] field_e;
 
-    public static void a(int param0) {
+    public static void clearValidationAndRenderingResources(int param0) {
         field_e = null;
         field_a = null;
         field_f = null;
@@ -18,7 +18,7 @@ final class TextValidationStatus {
         field_c = null;
         if (param0 <= 66) {
           ResourceArchive var2 = (ResourceArchive) null;
-          TextValidationStatus.a((ResourceArchive) null, -113, 38, -65);
+          TextValidationStatus.loadRgbSpriteFramesById((ResourceArchive) null, -113, 38, -65);
         }
     }
 
@@ -26,7 +26,7 @@ final class TextValidationStatus {
         throw new IllegalStateException();
     }
 
-    final static RgbSprite[] a(ResourceArchive param0, int param1, int param2, int param3) {
+    final static RgbSprite[] loadRgbSpriteFramesById(ResourceArchive param0, int param1, int param2, int param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -34,7 +34,7 @@ final class TextValidationStatus {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 > -15) {
-            TextValidationStatus.a(-113);
+            TextValidationStatus.clearValidationAndRenderingResources(-113);
           }
           if (DisplayMode.decodeSpriteSheetFromArchive(param3, param0, param1, (byte) -98)) {
             return StripedProgressWidget.buildDecodedRgbSpriteFrames(true);

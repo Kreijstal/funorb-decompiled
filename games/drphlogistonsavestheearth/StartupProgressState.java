@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class we {
+final class StartupProgressState {
     static IndexedSprite field_g;
     static IndexedSprite[] field_c;
     static int[] field_e;

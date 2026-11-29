@@ -281,15 +281,15 @@ final class ClientFrameQueues {
         Throwable var3 = null;
         boolean stackIn_5_0 = false;
         Throwable decompiledCaughtException = null;
-        var1_ref = ji.field_c;
+        var1_ref = KeyboardAndHudState.field_c;
         synchronized (var1_ref) {
-          if (HighscoreTableRequest.field_l == rc.field_g) {
+          if (HighscoreTableRequest.field_l == RankingAndProgressState.field_g) {
             return false;
           }
           var2 = 96 / ((param0 + 57) / 37);
-          AchievementArtwork.field_c = QuickChatPhraseRepository.field_f[rc.field_g];
-          HighscoreDisplayName.field_g = AwtRasterBuffer.field_a[rc.field_g];
-          rc.field_g = rc.field_g + 1 & 127;
+          AchievementArtwork.field_c = QuickChatPhraseRepository.field_f[RankingAndProgressState.field_g];
+          HighscoreDisplayName.field_g = AwtRasterBuffer.field_a[RankingAndProgressState.field_g];
+          RankingAndProgressState.field_g = RankingAndProgressState.field_g + 1 & 127;
           stackIn_5_0 = true;
         }
         return stackIn_5_0;

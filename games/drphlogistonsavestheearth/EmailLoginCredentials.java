@@ -69,7 +69,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, byte param6, MutableModelMesh param7) {
+    final static void drawLitMeshFaces(int param0, int param1, int param2, int param3, int param4, int param5, byte param6, MutableModelMesh param7) {
         int stackIn_17_0 = 0;
         int[] stackIn_19_0 = null;
         int stackIn_20_1 = 0;
@@ -164,7 +164,7 @@ final class EmailLoginCredentials extends LoginCredentials {
             }
             var14Lifetime2 = stackIn_17_0;
             var15 = param2 * var63[var13] + param5 * var62[var13] + var61[var13] * param1 >> 8;
-            stackIn_19_0 = fc.field_b;
+            stackIn_19_0 = LogoSpecularTable.field_b;
             if (var15 >= 0) {
               stackIn_20_1 = var15;
             } else {

@@ -76,9 +76,9 @@ final class ClientSocketSupport {
     }
 
     final static void closeClientSocket(byte param0) {
-        if (uj.field_j != null) {
-          uj.field_j.close(50);
-          uj.field_j = null;
+        if (PendingPayloadRequest.field_j != null) {
+          PendingPayloadRequest.field_j.close(50);
+          PendingPayloadRequest.field_j = null;
         }
         if (param0 != 126) {
           ClientSocketSupport.getSupportedLoginMethods((byte) 72);

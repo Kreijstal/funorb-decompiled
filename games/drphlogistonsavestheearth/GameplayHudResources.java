@@ -15,13 +15,13 @@ final class GameplayHudResources {
           var3 = var2.field_y;
           var4 = var2.field_w;
           MouseInput.pushRasterState(true);
-          ji.field_b = new RgbSprite(var3, 3 * var4 / 4);
-          ji.field_b.bindAsRenderTarget();
+          KeyboardAndHudState.field_b = new RgbSprite(var3, 3 * var4 / 4);
+          KeyboardAndHudState.field_b.bindAsRenderTarget();
           var2.drawOpaque(param0, 0);
-          HighscoreTableRequest.field_s = new RgbSprite(var3, -ji.field_b.field_w + var4);
+          HighscoreTableRequest.field_s = new RgbSprite(var3, -KeyboardAndHudState.field_b.field_w + var4);
           HighscoreTableRequest.field_s.bindAsRenderTarget();
-          var2.drawOpaque(0, -ji.field_b.field_w);
-          HighscoreTableRequest.field_s.field_v = ji.field_b.field_w;
+          var2.drawOpaque(0, -KeyboardAndHudState.field_b.field_w);
+          HighscoreTableRequest.field_s.field_v = KeyboardAndHudState.field_b.field_w;
           SocketArchiveNetworkClient.popRasterState((byte) -99);
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ea.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -56,7 +56,7 @@ final class GameplayHudResources {
           }
           var4_int = param3.getGroupIdByName(param1, (byte) -115);
           var5 = param3.getFileIdByName((byte) -63, param0, var4_int);
-          stackIn_3_0 = ob.a(var5, -13339, param3, var4_int);
+          stackIn_3_0 = ClientPreferencesSupport.loadRgbOrArgbSpriteFramesById(var5, -13339, param3, var4_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

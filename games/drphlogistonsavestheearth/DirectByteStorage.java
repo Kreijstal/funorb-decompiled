@@ -52,7 +52,7 @@ final class DirectByteStorage extends ByteStorage {
           var2 = param1.getParameter("username");
           if (var2 != null) {
             var4 = (CharSequence) ((Object) var2);
-            if (ub.encodeBase37AccountName(50, var4) != 0L) {
+            if (AccountNameEncoding.encodeBase37AccountName(50, var4) != 0L) {
               var3 = 28 / ((-30 - param0) / 57);
               return;
             }
@@ -218,7 +218,7 @@ final class DirectByteStorage extends ByteStorage {
                     } else {
                       var18 = SoftwareRasterizer.field_l[var8];
                       var19 = var16 * (16711935 & var18) + var15 * (var17 & 16711935) >> 8 & 16711935;
-                      SoftwareRasterizer.field_l[var8] = (rk.bitwiseAnd(rk.bitwiseAnd(65280, var18) * var16 + var15 * rk.bitwiseAnd(65280, var17), 16711720) >> 8) + var19;
+                      SoftwareRasterizer.field_l[var8] = (ButtonSpriteResources.bitwiseAnd(ButtonSpriteResources.bitwiseAnd(65280, var18) * var16 + var15 * ButtonSpriteResources.bitwiseAnd(65280, var17), 16711720) >> 8) + var19;
                     }
                   }
                   var8++;

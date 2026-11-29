@@ -134,41 +134,41 @@ final class MarkerSliderWidget extends InteractiveWidget {
           if (var2_int > 0) {
             throw new IllegalStateException("" + var2_int);
           }
-          var3 = ti.readBooleanBit(param0, false) ? 1 : 0;
-          var4 = ti.readBooleanBit(param0, false) ? 1 : 0;
+          var3 = AppletNavigationSupport.readBooleanBit(param0, false) ? 1 : 0;
+          var4 = AppletNavigationSupport.readBooleanBit(param0, false) ? 1 : 0;
           var5 = new MutableModelMesh();
           var5.field_q = (short)param0.readBits(16, (byte) -99);
-          var5.field_J = uj.readPackedShortArray(param0, (byte) 45, 16, var5.field_J);
-          var5.field_w = uj.readPackedShortArray(param0, (byte) -122, 16, var5.field_w);
-          var5.field_P = uj.readPackedShortArray(param0, (byte) -112, 16, var5.field_P);
+          var5.field_J = PendingPayloadRequest.readPackedShortArray(param0, (byte) 45, 16, var5.field_J);
+          var5.field_w = PendingPayloadRequest.readPackedShortArray(param0, (byte) -122, 16, var5.field_w);
+          var5.field_P = PendingPayloadRequest.readPackedShortArray(param0, (byte) -112, 16, var5.field_P);
           var5.field_m = (short)param0.readBits(16, (byte) 78);
-          var5.field_h = uj.readPackedShortArray(param0, (byte) 39, 16, var5.field_h);
-          var5.field_a = uj.readPackedShortArray(param0, (byte) 70, 16, var5.field_a);
-          var5.field_K = uj.readPackedShortArray(param0, (byte) 71, 16, var5.field_K);
+          var5.field_h = PendingPayloadRequest.readPackedShortArray(param0, (byte) 39, 16, var5.field_h);
+          var5.field_a = PendingPayloadRequest.readPackedShortArray(param0, (byte) 70, 16, var5.field_a);
+          var5.field_K = PendingPayloadRequest.readPackedShortArray(param0, (byte) 71, 16, var5.field_K);
           if (param1 < 91) {
             MarkerSliderWidget.clearStaticReferences((byte) -124);
           }
           if (var3 != 0) {
             var5.field_H = (short)param0.readBits(16, (byte) -112);
-            var5.field_k = uj.readPackedShortArray(param0, (byte) 108, 16, var5.field_k);
-            var5.field_B = uj.readPackedShortArray(param0, (byte) -110, 16, var5.field_B);
-            var5.field_E = uj.readPackedShortArray(param0, (byte) 24, 16, var5.field_E);
-            var5.field_A = uj.readPackedShortArray(param0, (byte) 103, 16, var5.field_A);
-            var5.field_l = uj.readPackedShortArray(param0, (byte) -107, 16, var5.field_l);
-            var5.field_e = uj.readPackedShortArray(param0, (byte) -100, 16, var5.field_e);
+            var5.field_k = PendingPayloadRequest.readPackedShortArray(param0, (byte) 108, 16, var5.field_k);
+            var5.field_B = PendingPayloadRequest.readPackedShortArray(param0, (byte) -110, 16, var5.field_B);
+            var5.field_E = PendingPayloadRequest.readPackedShortArray(param0, (byte) 24, 16, var5.field_E);
+            var5.field_A = PendingPayloadRequest.readPackedShortArray(param0, (byte) 103, 16, var5.field_A);
+            var5.field_l = PendingPayloadRequest.readPackedShortArray(param0, (byte) -107, 16, var5.field_l);
+            var5.field_e = PendingPayloadRequest.readPackedShortArray(param0, (byte) -100, 16, var5.field_e);
           }
           if (var4 != 0) {
             param0.readBits(16, (byte) 82);
-            var5.field_z = uj.readPackedShortArray(param0, (byte) 44, 16, var5.field_z);
-            var5.field_v = uj.readPackedShortArray(param0, (byte) -116, 16, var5.field_v);
-            var5.field_R = uj.readPackedShortArray(param0, (byte) 63, 16, var5.field_R);
-            var5.field_D = uj.readPackedShortArray(param0, (byte) -113, 16, var5.field_D);
-            var5.field_L = uj.readPackedShortArray(param0, (byte) 60, 16, var5.field_L);
+            var5.field_z = PendingPayloadRequest.readPackedShortArray(param0, (byte) 44, 16, var5.field_z);
+            var5.field_v = PendingPayloadRequest.readPackedShortArray(param0, (byte) -116, 16, var5.field_v);
+            var5.field_R = PendingPayloadRequest.readPackedShortArray(param0, (byte) 63, 16, var5.field_R);
+            var5.field_D = PendingPayloadRequest.readPackedShortArray(param0, (byte) -113, 16, var5.field_D);
+            var5.field_L = PendingPayloadRequest.readPackedShortArray(param0, (byte) 60, 16, var5.field_L);
           }
-          if (ti.readBooleanBit(param0, false)) {
-            var5.field_M = uj.readPackedShortArray(param0, (byte) 13, 16, var5.field_M);
+          if (AppletNavigationSupport.readBooleanBit(param0, false)) {
+            var5.field_M = PendingPayloadRequest.readPackedShortArray(param0, (byte) 13, 16, var5.field_M);
           }
-          if (ti.readBooleanBit(param0, false)) {
+          if (AppletNavigationSupport.readBooleanBit(param0, false)) {
             var5.field_O = GameProgressUpdate.readPackedByteArray((byte) 65, 16, param0, var5.field_O);
             var6 = 0;
             for (var7 = 0; var7 < var5.field_O.length; var7++) {

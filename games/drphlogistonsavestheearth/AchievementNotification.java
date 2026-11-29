@@ -13,7 +13,7 @@ final class AchievementNotification extends IntrusiveNode {
         }
     }
 
-    final static void e(int param0) {
+    final static void applyMouseYResetGuard(int param0) {
         if (param0 < 90) {
           field_j = -14;
         }
@@ -26,7 +26,7 @@ final class AchievementNotification extends IntrusiveNode {
     final static void configureOverlayFontsAndLayout(int param0, BitmapFont param1, byte param2, BitmapFont param3) {
         try {
           WeightedReferenceCache.field_h = param0;
-          uj.field_i = param3;
+          PendingPayloadRequest.field_i = param3;
           GameplayPresentationSupport.field_a = param1;
           if (param2 <= 104) {
             field_i = (String[]) null;

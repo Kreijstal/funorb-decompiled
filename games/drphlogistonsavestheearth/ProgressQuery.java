@@ -99,7 +99,7 @@ final class ProgressQuery extends IntrusiveNode {
           var5_int = param1.getGroupIdByName(param2, (byte) -114);
           var6 = -24 % ((param3 + 39) / 54);
           var7 = param1.getFileIdByName((byte) -105, param4, var5_int);
-          stackIn_1_0 = ClientLookupTables.a(var5_int, var7, param1, param0, 15619);
+          stackIn_1_0 = ClientLookupTables.loadBinaryBitmapFontById(var5_int, var7, param1, param0, 15619);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

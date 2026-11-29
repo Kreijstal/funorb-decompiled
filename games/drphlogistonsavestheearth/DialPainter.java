@@ -24,7 +24,7 @@ final class DialPainter implements WidgetRenderer {
         field_a = null;
     }
 
-    final static void a(int param0) {
+    final static void updateOverlayDialogs(int param0) {
         RuntimeException var1 = null;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;

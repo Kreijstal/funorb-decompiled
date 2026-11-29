@@ -54,8 +54,8 @@ final class SecondaryNodeHashTable {
           ImageProducerRasterBuffer.setOverlayFontMetrics(param14, param1, param15, param20, param8);
           AccountCredentialValue.setInterfaceCenter(param0, param4, (byte) 103);
           InterfaceThemeAndRosterSupport.configureOverlayLayout(param16, 2, param9, param17, param11, param18);
-          FullscreenNoticeType.a(param2, 0, param13, param10);
-          IntrusiveDeque.a(param19, param6, param14, param3);
+          FullscreenNoticeType.configurePopupMenuFrame(param2, 0, param13, param10);
+          IntrusiveDeque.setClientOverlayColors(param19, param6, param14, param3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

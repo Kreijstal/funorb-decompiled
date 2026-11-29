@@ -9,15 +9,15 @@ final class KeyboardListenerRemoval {
 
     final static void detachKeyboardListeners(int param0, java.awt.Component param1) {
         try {
-          param1.removeKeyListener(ji.field_c);
-          param1.removeFocusListener(ji.field_c);
+          param1.removeKeyListener(KeyboardAndHudState.field_c);
+          param1.removeFocusListener(KeyboardAndHudState.field_c);
           ValidationStatusIcon.field_O = param0;
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "tb.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static String b(byte param0) {
+    final static String getStartupLoadingMessage(byte param0) {
         if (SocketConnector.field_f < 2) {
           return AccountCredentialValue.field_c;
         }

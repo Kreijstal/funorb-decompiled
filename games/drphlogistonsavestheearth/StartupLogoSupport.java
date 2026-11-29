@@ -104,7 +104,7 @@ final class StartupLogoSupport {
           UiWidget.loadStartupLogoMeshes(param3, false);
           GameplayHudResources.loadStartupFinalFrameSlices(0, param3);
           SoundCache.initializeLogoRasterization(false);
-          StartupPresentation.b((byte) 104);
+          StartupPresentation.buildStartupLogoGlow((byte) 104);
           HighscoreTableRequest.field_n = -DeferredGamePacket.field_i + 0;
         } catch (RuntimeException runtimeException) {
           throw TextButtonPainter.wrapClientException((Throwable) ((Object) runtimeException), "ui.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
