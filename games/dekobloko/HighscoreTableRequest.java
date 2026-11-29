@@ -26,7 +26,7 @@ final class HighscoreTableRequest extends HashNode {
         int integerLocal9;
         integerLocal5 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         integerLocal1 = 0;
-        integerLocal2 = MixedSupport046.integerState0250;
+        integerLocal2 = StartupLogoAndNoticeState.integerState0250;
         if (integerLocal2 < 5) {
           integerLocal1 = 8192 * (integerLocal2 * integerLocal2) / 1100;
           if (integerArgument1 != 8192) {

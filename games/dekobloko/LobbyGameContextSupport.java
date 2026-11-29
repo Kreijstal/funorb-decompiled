@@ -9,7 +9,7 @@ final class LobbyGameContextSupport extends HashNode {
     static int integerState0271;
     static SceneWidget sceneWidgetState0047;
     static int integerState0272;
-    static NetworkSupport002 networkSupport002State0002;
+    static WidgetThemeAndTooltipRenderer networkSupport002State0002;
     static int integerState0273;
 
     private LobbyGameContextSupport() throws Throwable {

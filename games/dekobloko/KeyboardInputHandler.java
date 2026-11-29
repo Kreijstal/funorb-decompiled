@@ -247,7 +247,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         if (BirthDateInput.booleanState0198) {
           MultiplayerRankingTable.uiComponentPart012State0001.showConnectionFailure(4210752);
         } else {
-          integerLocal1 = GameDomainSupport001.integerState0052;
+          integerLocal1 = LobbyAssetsAndLogoEffects.integerState0052;
           if (0 < integerLocal1) {
             if (integerLocal1 == 1) {
               MixedSupport029.stringState0148 = AccountNameState.stringState0005;

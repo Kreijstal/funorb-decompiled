@@ -38,13 +38,13 @@ final class MixedSupport039 {
           for (integerLocal1 = 0; integerLocal1 < AccountDialogAndChatSupport.integerArrayState0199.length; integerLocal1++) {
             integerLocal4 = AccountDialogAndChatSupport.integerArrayState0199[integerLocal1] >> 8 & 255;
             integerLocal5 = 255 & AccountDialogAndChatSupport.integerArrayState0199[integerLocal1] >> 24;
-            integerLocal6 = (2048 * integerLocal4 >> 8) + (GameDomainSupport001.integerState0053 * (1 + integerLocal5) >> 6);
+            integerLocal6 = (2048 * integerLocal4 >> 8) + (LobbyAssetsAndLogoEffects.integerState0053 * (1 + integerLocal5) >> 6);
             integerLocal7 = AccountDialogAndChatSupport.integerArrayState0199[integerLocal1] >> 16 & 255;
             integerLocal8 = 255 & AccountDialogAndChatSupport.integerArrayState0199[integerLocal1];
             integerLocal9 = GameMenuPanel.lookupFixedPointSine(2047, integerLocal6) >> 6;
-            integerLocal10 = MixedSupport051.computeInteger0603(integerLocal6, (byte) -122) >> 6;
+            integerLocal10 = MixedSupport051.getFixedPointSine(integerLocal6, (byte) -122) >> 6;
             integerLocal11 = GameMenuPanel.lookupFixedPointSine(2047, integerLocal8 + integerLocal6) >> 6;
-            integerLocal12 = MixedSupport051.computeInteger0603(integerLocal6 + integerLocal8, (byte) -122) >> 6;
+            integerLocal12 = MixedSupport051.getFixedPointSine(integerLocal6 + integerLocal8, (byte) -122) >> 6;
             integerArrayLocal13 = new int[]{integerLocal2 + integerArgument4, integerArgument1 + integerLocal3, integerLocal9 + integerArgument4, integerArgument1 + integerLocal10, integerArgument4 + integerLocal11, integerLocal12 + integerArgument1};
             if (256 == integerArgument2) {
               PolygonScanlineRasterizer.fillPolygonAlpha(integerArrayLocal13, 16777215, integerLocal7);

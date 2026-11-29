@@ -447,7 +447,7 @@ final class MixedSupport081 {
                   NodeDequeCursor.booleanArrayState0009 = new boolean[MixedSupport063.integerState0336];
                   SceneWidgetNode.byteArrayState0012 = new byte[MixedSupport063.integerState0336];
                 }
-                MixedSupport046.booleanState0052 = false;
+                StartupLogoAndNoticeState.booleanState0052 = false;
                 LobbyRoomRow.booleanState0207 = false;
                 for (integerLocal2 = 0; integerLocal63 > integerLocal2; integerLocal2++) {
                   NodeDequeCursor.booleanArrayState0009[integerLocal2] = false;
@@ -511,7 +511,7 @@ final class MixedSupport081 {
                 }
                 objectLocal80 = null;
                 if (integerLocal71 != 0) {
-                  objectLocal80 = MixedSupport046.stringState0198;
+                  objectLocal80 = StartupLogoAndNoticeState.stringState0198;
                   objectLocal81 = objectLocal80;
                   objectLocal84 = objectLocal81;
                   objectLocal81 = objectLocal84;
@@ -568,7 +568,7 @@ final class MixedSupport081 {
                   !LobbyRoomRow.booleanState0207) {
                   objectLocal81 = null;
                   integerLocal83 = 0;
-                  if (MixedSupport046.booleanState0052) {
+                  if (StartupLogoAndNoticeState.booleanState0052) {
                     objectLocal81 = "</col>" + PlayerNamePrompt.stringState0215 + "<col=A00000>";
                     objectLocal94 = objectLocal81;
                     objectLocal81 = objectLocal94;

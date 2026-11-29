@@ -68,7 +68,7 @@ final class MixedSupport051 {
         }
     }
 
-    final static int computeInteger0603(int integerArgument1, byte byteArgument2) {
+    final static int getFixedPointSine(int integerArgument1, byte byteArgument2) {
         if (byteArgument2 != -122) {
           stringState0214 = (String) null;
           return RasterViewport.integerArrayState0195[integerArgument1 & 2047];

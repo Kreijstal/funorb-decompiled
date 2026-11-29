@@ -62,7 +62,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
             pcmStreamMixerState0001 = (PcmStreamMixer) null;
           }
           RichTextWidget.nodeDequeState0027 = sceneWidgetArgument3.nodeDequeState0034;
-          MixedSupport021.performAction0325(true);
+          ContactListState.resetContactLists(true);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "dg.A(" + integerArgument1 + ',' + (sceneWidgetArgument2 != null ? "{...}" : "null") + ',' + (sceneWidgetArgument3 != null ? "{...}" : "null") + ')');
         }
@@ -105,7 +105,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         if (integerArgument1 >= -34) {
           return false;
         }
-        return MixedSupport109.isAppletStartupMarkerSet(DraggableWidgetContainer.computeApplet1485(25144), (byte) -78);
+        return MixedSupport109.isAppletStartupMarkerSet(DraggableWidgetContainer.getActiveApplet(25144), (byte) -78);
     }
 
     SecondaryNodeDequeIterator(IterableNodeCollection iterableNodeCollectionArgument1) {

@@ -3,7 +3,7 @@
  */
 abstract class ArchiveProvider {
     static String stringState0381;
-    static MixedSupport132 mixedSupport132State0008;
+    static GameConnectionStage mixedSupport132State0008;
     static boolean booleanState0126;
     static int integerState0553;
     static boolean booleanState0127;
@@ -31,13 +31,13 @@ abstract class ArchiveProvider {
     abstract int getGroupRequestProgressPercent(int integerArgument1, int integerArgument2);
 
     final static void performAction1164(int integerArgument1) {
-        GameDomainSupport001.integerState0053 = GameDomainSupport001.integerState0053 + 1;
+        LobbyAssetsAndLogoEffects.integerState0053 = LobbyAssetsAndLogoEffects.integerState0053 + 1;
         if (integerArgument1 != 0) {
           return;
         }
         LoginCredentials.integerState0348 = LoginCredentials.integerState0348 + 1;
-        if (GameDomainSupport001.integerState0053 >= 131072) {
-          GameDomainSupport001.integerState0053 = 0;
+        if (LobbyAssetsAndLogoEffects.integerState0053 >= 131072) {
+          LobbyAssetsAndLogoEffects.integerState0053 = 0;
           if (LoginCredentials.integerState0348 <= 255) {
             return;
           }
@@ -92,7 +92,7 @@ abstract class ArchiveProvider {
           }
           hashNodeLocal1 = PcmPlayerService.nodeDequeState0028.beginBackward((byte) 109);
           while (hashNodeLocal1 != null) {
-            MixedSupport050.performAction0597(integerArgument2, 47);
+            ChatHistorySupport.performAction0597(integerArgument2, 47);
             hashNodeLocal1 = PcmPlayerService.nodeDequeState0028.nextBackward(true);
           }
           return;
@@ -105,7 +105,7 @@ abstract class ArchiveProvider {
 
     static {
         stringState0381 = "That name is not available";
-        mixedSupport132State0008 = new MixedSupport132();
+        mixedSupport132State0008 = new GameConnectionStage();
         byteArrayArrayState0006 = new byte[1000][];
         stringState0382 = "ESC - cancel private message";
         integerState0555 = -1;

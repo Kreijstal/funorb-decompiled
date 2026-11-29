@@ -117,7 +117,7 @@ final class CheckboxWidget extends InteractiveComponent {
         if (integerArgument1 != 480) {
           return true;
         }
-        return 250 < MixedSupport046.integerState0250 ? true : false;
+        return 250 < StartupLogoAndNoticeState.integerState0250 ? true : false;
     }
 
     static {

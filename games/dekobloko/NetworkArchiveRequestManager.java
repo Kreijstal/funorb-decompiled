@@ -210,7 +210,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
           stringLocal35 = stringLocal24;
           stringLocal36 = stringLocal24;
           if (null == GameSession.bufferedSocketState0002 &&
-            !GrowableIntArray.computeBoolean1025(false, -75)) {
+            !GrowableIntArray.pollGameSocketConnection(false, -75)) {
             stackIntegerLocal2 = -1;
             return stackIntegerLocal2;
           }
@@ -260,7 +260,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               SocketFactory.cipherPacketBufferState0002.writeByte(true, 18);
               SocketFactory.cipherPacketBufferState0002.position = SocketFactory.cipherPacketBufferState0002.position + 2;
               integerLocal27 = SocketFactory.cipherPacketBufferState0002.position;
-              stringLocal37 = DefaultTextWidgetRenderer.readSavedAppletSettings(DraggableWidgetContainer.computeApplet1485(25144), (byte) 121);
+              stringLocal37 = DefaultTextWidgetRenderer.readSavedAppletSettings(DraggableWidgetContainer.getActiveApplet(25144), (byte) 121);
               if (stringLocal37 == null) {
                 stringLocal37 = "";
               }
@@ -281,7 +281,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               StandardContentDialog.stringArrayState0030 = new String[-100 + integerLocal39];
             } else {
               if (integerLocal39 == 248) {
-                LoginCredentials.setAppletStartupMarker(DraggableWidgetContainer.computeApplet1485(25144), 0);
+                LoginCredentials.setAppletStartupMarker(DraggableWidgetContainer.getActiveApplet(25144), 0);
                 EditableTextField.stringState0483 = LobbyPlayerRow.stringState0533;
                 NodeHashTable.performAction1498(89);
                 VerticalScrollbar.booleanState0083 = false;
@@ -321,7 +321,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
             if (255 == HashNode.integerState0070) {
               stringLocal26 = LabeledWidgetContainer.cipherPacketBufferState0001.readNullableString(-16829);
               if (stringLocal26 != null) {
-                DefaultTextWidgetRenderer.writeAppletSettingsCookie(stringLocal26, false, DraggableWidgetContainer.computeApplet1485(25144));
+                DefaultTextWidgetRenderer.writeAppletSettingsCookie(stringLocal26, false, DraggableWidgetContainer.getActiveApplet(25144));
               }
             } else {
               EditableTextField.stringState0483 = LabeledWidgetContainer.cipherPacketBufferState0001.readNullTerminatedString((byte) -38);

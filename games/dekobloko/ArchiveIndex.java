@@ -354,7 +354,7 @@ final class ArchiveIndex {
             if (byteArrayArgument3.length != 64) {
               throw new RuntimeException();
             }
-            this.byteArrayState0001 = MixedSupport132.whirlpoolDigest(0, byteArrayArgument1, 0, byteArrayArgument1.length);
+            this.byteArrayState0001 = GameConnectionStage.whirlpoolDigest(0, byteArrayArgument1, 0, byteArrayArgument1.length);
             for (integerLocal1 = 0; integerLocal1 < 64; integerLocal1++) {
               if (byteArrayArgument3[integerLocal1] != this.byteArrayState0001[integerLocal1]) {
                 throw new RuntimeException();

@@ -347,7 +347,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
                   if (stackSceneWidgetPart014Local6.nodeDequeState0034 == null) {
                     sceneWidgetPart014Local21.sceneWidgetState0147 = new SceneWidget(0L, AbstractSprite.sceneWidgetState0040);
                     sceneWidgetPart014Local21.addChild(sceneWidgetPart014Local21.sceneWidgetState0147, -16834);
-                    sceneWidgetPart014Local21.sceneWidgetState0149 = new SceneWidget(0L, MixedSupport036.sceneWidgetState0027);
+                    sceneWidgetPart014Local21.sceneWidgetState0149 = new SceneWidget(0L, ClientPlatformUtilities.sceneWidgetState0027);
                     sceneWidgetPart014Local21.addChild(sceneWidgetPart014Local21.sceneWidgetState0149, -16834);
                     sceneWidgetPart014Local21.sceneWidgetState0148 = new SceneWidget(0L, AbstractSprite.sceneWidgetState0040);
                     sceneWidgetPart014Local21.addChild(sceneWidgetPart014Local21.sceneWidgetState0148, -16834);

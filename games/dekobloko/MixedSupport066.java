@@ -65,10 +65,10 @@ final class MixedSupport066 {
     final static void performAction0828(byte byteArgument1) {
         if (byteArgument1 != -36) {
           asyncTaskState0004 = (AsyncTask) null;
-          LoginCredentials.setAppletStartupMarker(DraggableWidgetContainer.computeApplet1485(25144), 0);
+          LoginCredentials.setAppletStartupMarker(DraggableWidgetContainer.getActiveApplet(25144), 0);
           return;
         }
-        LoginCredentials.setAppletStartupMarker(DraggableWidgetContainer.computeApplet1485(25144), 0);
+        LoginCredentials.setAppletStartupMarker(DraggableWidgetContainer.getActiveApplet(25144), 0);
     }
 
     static {

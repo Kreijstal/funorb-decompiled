@@ -298,7 +298,7 @@ class UiComponent extends HashNode {
         StartupArchiveLoadQueue.integerState0099 = integerArgument5;
         MixedSupport039.integerState0233 = integerArgument3;
         ModalDialog.platformServiceState0001 = platformServiceArgument7;
-        MixedSupport050.integerState0265 = integerArgument1;
+        ChatHistorySupport.integerState0265 = integerArgument1;
         MenuBackgroundState.integerState0278 = integerArgument9;
         MixedSupport098.stringState0416 = stringArgument6;
         DisplayNameSelectionPanel.integerState0122 = integerArgument4;
@@ -428,7 +428,7 @@ class UiComponent extends HashNode {
           }
           stringLocal4 = RichTextLayout.computeString0397(true);
           if (stringLocal4 != null) {
-            DelayedInboundPacket.networkSupport002State0001.performAction0180(stringLocal4, byteArgument3 + 71, ClientException.integerState0142, AccountFieldStatusIndicator.integerState0573);
+            DelayedInboundPacket.networkSupport002State0001.drawTooltip(stringLocal4, byteArgument3 + 71, ClientException.integerState0142, AccountFieldStatusIndicator.integerState0573);
           }
           return;
         }
@@ -443,7 +443,7 @@ class UiComponent extends HashNode {
         }
         stringLocal5 = RichTextLayout.computeString0397(true);
         if (stringLocal5 != null) {
-          DelayedInboundPacket.networkSupport002State0001.performAction0180(stringLocal5, byteArgument3 + 71, ClientException.integerState0142, AccountFieldStatusIndicator.integerState0573);
+          DelayedInboundPacket.networkSupport002State0001.drawTooltip(stringLocal5, byteArgument3 + 71, ClientException.integerState0142, AccountFieldStatusIndicator.integerState0573);
         }
     }
 

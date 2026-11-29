@@ -226,7 +226,7 @@ final class WidgetStateStyle {
           integerLocal25 = DekoBlokoClient.obfuscationControl ? 1 : 0;
           try {
             if (GameSession.bufferedSocketState0002 == null &&
-              !GrowableIntArray.computeBoolean1025(booleanArgument6, byteArgument4 - 129)) {
+              !GrowableIntArray.pollGameSocketConnection(booleanArgument6, byteArgument4 - 129)) {
               stackIntegerLocal1 = -1;
               return stackIntegerLocal1;
             }
@@ -264,10 +264,10 @@ final class WidgetStateStyle {
               Sprite.longState0027 = LabeledWidgetContainer.cipherPacketBufferState0001.readLong((byte) -108);
               LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
               PlayerNameAvailabilityValidator.buildLoginRequest(booleanArgument6, LobbyContactRow.mixedSupport043State0001, integerArgument5, (byte) 127, booleanArgument2);
-              StandardContentDialog.mixedSupport132State0009 = MixedSupport087.mixedSupport132State0007;
+              StandardContentDialog.mixedSupport132State0009 = MusicTrackPlayback.mixedSupport132State0007;
             }
             boolean frameRemainderLocal31 = true;
-            if (StandardContentDialog.mixedSupport132State0009 == MixedSupport087.mixedSupport132State0007 &&
+            if (StandardContentDialog.mixedSupport132State0009 == MusicTrackPlayback.mixedSupport132State0007 &&
               MixedSupport098.computeBoolean1219(25973, 1)) {
               integerLocal28 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -46);
               MixedSupport139.stringState0594 = null;
@@ -297,12 +297,12 @@ final class WidgetStateStyle {
               GameAssets.longState0046 = LabeledWidgetContainer.cipherPacketBufferState0001.readLong((byte) -108);
               HuffmanCodec.stringState0288 = stringArgument3;
               PasswordValidator.integerState0776 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -76);
-              MixedSupport021.integerState0123 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -113);
+              ContactListState.integerState0123 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -113);
               Framebuffer.integerState0192 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedShort(3);
               stringLocal20 = LabeledWidgetContainer.cipherPacketBufferState0001.readNullableString(-16829);
               integerLocal22 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -93);
               if ((integerLocal22 & 1) != 0) {
-                MarkerSliderPainter.performAction1368((byte) 64);
+                MarkerSliderPainter.storeClientRandomSeed((byte) 64);
               }
               if (!booleanArgument6) {
                 stackBooleanLocal4 = (0 != (8 & integerLocal22));
@@ -330,30 +330,30 @@ final class WidgetStateStyle {
               AppletSessionCookie.stringState0372 = LabeledWidgetContainer.cipherPacketBufferState0001.readNullTerminatedString((byte) -38);
               charSequenceLocal27 = (CharSequence) ((Object) AppletSessionCookie.stringState0372);
               MixedSupport051.stringState0212 = ComponentContainer.normalizeAccountName(charSequenceLocal27, (byte) 2);
-              GameDomainSupport001.integerState0052 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -49);
+              LobbyAssetsAndLogoEffects.integerState0052 = LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -49);
               StandardContentDialog.mixedSupport132State0009 = SoftwareFramebuffer.mixedSupport132State0012;
               if (LobbyContactRow.mixedSupport043State0001.getLoginCredentialKind(18) != StartupArchiveLoadStep.mixedSupport048State0002) {
                 if (LobbyContactRow.mixedSupport043State0001.getLoginCredentialKind(18) == MusicTrack.mixedSupport048State0003) {
-                  RenderingSupport003.mixedSupport061State0002.rememberLoginMethod(-117, DraggableWidgetContainer.computeApplet1485(25144));
+                  RenderingSupport003.mixedSupport061State0002.rememberLoginMethod(-117, DraggableWidgetContainer.getActiveApplet(25144));
                 }
               } else {
-                MixedSupport005.mixedSupport061State0001.rememberLoginMethod(-69, DraggableWidgetContainer.computeApplet1485(byteArgument4 ^ 25103));
+                MixedSupport005.mixedSupport061State0001.rememberLoginMethod(-69, DraggableWidgetContainer.getActiveApplet(byteArgument4 ^ 25103));
               }
               VerticalScrollbar.booleanState0083 = false;
               if (stringLocal20 != null) {
-                DefaultTextWidgetRenderer.writeAppletSettingsCookie(stringLocal20, false, DraggableWidgetContainer.computeApplet1485(25144));
+                DefaultTextWidgetRenderer.writeAppletSettingsCookie(stringLocal20, false, DraggableWidgetContainer.getActiveApplet(25144));
               }
               if (Framebuffer.integerState0192 <= 0 &&
                 !LinkWidgetPainter.booleanState0132) {
                 try {
-                  JavaScriptBridge.callWithoutArguments(true, "unzap", DraggableWidgetContainer.computeApplet1485(25144));
+                  JavaScriptBridge.callWithoutArguments(true, "unzap", DraggableWidgetContainer.getActiveApplet(25144));
                 } catch (java.lang.Throwable caughtParameterLocal32) {
                   caughtExceptionLocal18 = caughtParameterLocal32;
                   throwableLocal24 = caughtExceptionLocal18;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments("zap", -14541, DraggableWidgetContainer.computeApplet1485(25144), new Object[]{TextLayout.decodeBase37DisplayName(0, GameAssets.longState0046)});
+                  JavaScriptBridge.callWithArguments("zap", -14541, DraggableWidgetContainer.getActiveApplet(25144), new Object[]{TextLayout.decodeBase37DisplayName(0, GameAssets.longState0046)});
                 } catch (java.lang.Throwable caughtParameterLocal33) {
                   caughtExceptionLocal18 = caughtParameterLocal33;
                   throwableLocal24 = caughtExceptionLocal18;

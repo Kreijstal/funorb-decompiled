@@ -55,7 +55,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         this.uiComponentPart021State0007.callbackContract004State0006 = (WidgetRenderer) ((Object) cachedMixedSupport024Local2);
         this.uiComponentPart021State0003.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport024(10000536));
         this.uiComponentPart009State0001.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport121());
-        MixedSupport050 cachedMixedSupport050Local3 = new MixedSupport050(10000536);
+        ChatHistorySupport cachedMixedSupport050Local3 = new ChatHistorySupport(10000536);
         this.uiComponentPart021State0006.callbackContract004State0006 = (WidgetRenderer) ((Object) cachedMixedSupport050Local3);
         this.uiComponentPart021State0005.callbackContract004State0006 = (WidgetRenderer) ((Object) cachedMixedSupport050Local3);
         String stringLocal4 = NodeHashTableIterator.substituteIndexedPlaceholders(102, QuickChatPhrase.stringState0347, new String[]{this.getLinkOpenMarkup((byte) 63), this.getLinkCloseMarkup((byte) 29)});

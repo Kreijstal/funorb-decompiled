@@ -36,7 +36,7 @@ final class DirectByteStorage extends ByteStorage {
         int integerLocal16;
         int integerLocal17;
         try {
-          NetworkSupport002.rgbSpriteArrayState0003 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument1, "commonui", "frame_top");
+          WidgetThemeAndTooltipRenderer.rgbSpriteArrayState0003 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument1, "commonui", "frame_top");
           ValidationStatusIcon.rgbSpriteArrayState0013 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument1, "commonui", "frame_bottom");
           PlayerNameAvailabilityValidator.rgbSpriteState0025 = DropTargetWidgetContainer.loadNamedRgbSprite(resourceArchiveArgument1, "jagex_logo_grey", "commonui", 8192);
           MixedSupport110.rgbSpriteArrayState0024 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument1, "commonui", "button");

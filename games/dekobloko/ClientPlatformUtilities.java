@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class MixedSupport036 {
+final class ClientPlatformUtilities {
     static SceneWidget sceneWidgetState0027;
     static int[] integerArrayState0044;
     static SceneWidget sceneWidgetState0028;
@@ -24,7 +24,7 @@ final class MixedSupport036 {
         integerArgument1 += 23;
         if (byteArgument2 != 5) {
           String stringLocal1 = (String) null;
-          MixedSupport036.openHttpUrlOnWindows((byte) 7, (String) null);
+          ClientPlatformUtilities.openHttpUrlOnWindows((byte) 7, (String) null);
         }
         MixedSupport042.performAction0537(12 + integerArgument1, 256, 16777215, GameplayControls.stringArrayState0056[2], 4 + integerArgument4, DraggableWidgetContainer.renderingSupport009State0005);
         StandardContentDialog.rgbSpriteArrayState0021[3].draw(122 + integerArgument4, integerArgument1);
@@ -65,7 +65,7 @@ final class MixedSupport036 {
         integerArrayState0045 = null;
     }
 
-    final static RgbSprite[] computeRgbSpriteArray0506(int integerArgument1, RgbSprite rgbSpriteArgument2, int integerArgument3) {
+    final static RgbSprite[] splitHorizontalSpriteStrip(int integerArgument1, RgbSprite rgbSpriteArgument2, int integerArgument3) {
         int integerLocal1 = 0;
         RgbSprite cachedRgbSpriteLocal2 = null;
         int integerLocal3 = 0;
@@ -180,7 +180,7 @@ final class MixedSupport036 {
         }
     }
 
-    final static void performAction0503(byte byteArgument1) {
+    final static void closeArchiveAndCacheServices(byte byteArgument1) {
         try {
           int integerLocal1 = 0;
           IOException iOException = null;

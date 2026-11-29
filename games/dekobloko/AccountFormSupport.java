@@ -37,7 +37,7 @@ final class AccountFormSupport {
           if (stringArgument2.length() == 0) {
             return true;
           }
-          if (MixedSupport087.containsTextOrReverse(false, stringArgument2, stringArgument3)) {
+          if (MusicTrackPlayback.containsTextOrReverse(false, stringArgument2, stringArgument3)) {
             return false;
           }
           if (RememberedLoginMethod.containsNameOrReverseIgnoringUnderscores(stringArgument3, stringArgument2, (byte) -117)) {

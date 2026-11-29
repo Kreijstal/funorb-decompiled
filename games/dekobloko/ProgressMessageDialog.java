@@ -40,10 +40,10 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
 
     final static int computeInteger0592(int integerArgument1, int integerArgument2, int integerArgument3) {
         if (integerArgument2 != integerArgument3) {
-          return MixedSupport036.integerArrayState0045[integerArgument3];
+          return ClientPlatformUtilities.integerArrayState0045[integerArgument3];
         }
         if (!MixedSupport079.isLeapYear(integerArgument1, (byte) -96)) {
-          return MixedSupport036.integerArrayState0045[integerArgument3];
+          return ClientPlatformUtilities.integerArrayState0045[integerArgument3];
         }
         return 29;
     }
@@ -211,7 +211,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             this.booleanState0062 = true;
           }
           if (!this.booleanState0063) {
-            AppletPageNavigation.openAppletRelativePage("tochangedisplayname.ws", byteArgument1 ^ -79, DraggableWidgetContainer.computeApplet1485(byteArgument1 ^ 25211));
+            AppletPageNavigation.openAppletRelativePage("tochangedisplayname.ws", byteArgument1 ^ -79, DraggableWidgetContainer.getActiveApplet(byteArgument1 ^ 25211));
             return;
           }
           MouseWheelInput.performAction0670(3, (byte) -124);

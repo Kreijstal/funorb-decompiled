@@ -185,7 +185,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               GzipDecompressor.integerState0436 = integerArgument5;
               AccountValidationRequest.gameAppletState0001 = this;
               LobbyContactRow.integerState0919 = integerArgument7;
-              MixedSupport122.appletState0002 = DraggableWidgetContainer.computeApplet1485(25144);
+              MixedSupport122.appletState0002 = DraggableWidgetContainer.getActiveApplet(25144);
               cachedPlatformServiceLocal1 = new PlatformService(integerArgument2, stringArgument1, integerArgument3, booleanArgument4);
               GzipDecompressor.platformServiceState0003 = cachedPlatformServiceLocal1;
               MixedSupport088.platformServiceState0004 = cachedPlatformServiceLocal1;
@@ -304,7 +304,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             GameDomainSupport004.canvasState0001.setSize(LabeledWidgetContainer.integerState0133, EmailLoginCredentials.integerState0548);
             GameDomainSupport004.canvasState0001.setVisible(true);
             boolean sharedTailLocal8 = (null != LobbyPanelTransitions.frameState0001 &&
-              NetworkSupport009.frameState0002 == null);
+              ArchiveHandshakeAndRasterSupport.frameState0002 == null);
             if (!sharedTailLocal8) {
               GameDomainSupport004.canvasState0001.setLocation(IconLabelWidget.integerState0648, BirthDateTextFields.integerState0592);
               sharedTailLocal8 = (DekoBlokoClient.obfuscationControl);
@@ -339,8 +339,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           }
           boolean frameRemainderLocal7 = true;
           integerLocal1 = 123 / ((byteArgument1 - 18) / 39);
-          if (null != NetworkSupport009.frameState0002) {
-            objectLocal2 = NetworkSupport009.frameState0002;
+          if (null != ArchiveHandshakeAndRasterSupport.frameState0002) {
+            objectLocal2 = ArchiveHandshakeAndRasterSupport.frameState0002;
             frameRemainderLocal7 = (integerLocal4 != 0);
           }
           if (frameRemainderLocal7) {
@@ -486,7 +486,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             this.booleanState0071 = true;
             System.out.println("error_game_" + stringArgument2);
             try {
-              JavaScriptBridge.callWithoutArguments(booleanArgument1, "loggedout", DraggableWidgetContainer.computeApplet1485(25144));
+              JavaScriptBridge.callWithoutArguments(booleanArgument1, "loggedout", DraggableWidgetContainer.getActiveApplet(25144));
             } catch (java.lang.Throwable caughtParameterLocal8) {
               caughtExceptionLocal4 = caughtParameterLocal8;
               throwableLocal5 = caughtExceptionLocal4;
@@ -686,7 +686,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 NodeHashTable.recordMaximumHeapMegabytes(1);
                 this.performAction0680((byte) 125);
-                CachedArchiveSource.framebufferState0001 = ArchiveRequestManager.computeFramebuffer0466(EmailLoginCredentials.integerState0548, (byte) 120, LabeledWidgetContainer.integerState0133, (java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
+                CachedArchiveSource.framebufferState0001 = ArchiveRequestManager.createComponentFramebuffer(EmailLoginCredentials.integerState0548, (byte) 120, LabeledWidgetContainer.integerState0133, (java.awt.Component) ((Object) GameDomainSupport004.canvasState0001));
                 this.initializeGame(false);
                 NodeHashTableIterator.mixedSupport059State0001 = MixedSupport031.computeMixedSupport0590417((byte) 63);
                 do {

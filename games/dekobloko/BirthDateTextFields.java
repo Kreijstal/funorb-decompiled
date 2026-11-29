@@ -329,7 +329,7 @@ final class BirthDateTextFields extends BirthDateInput {
         return true;
     }
 
-    final static SocketFactory computeSocketFactory1275(String stringArgument1, int integerArgument2, int integerArgument3) {
+    final static SocketFactory createProxySocketConnector(String stringArgument1, int integerArgument2, int integerArgument3) {
         ProxySocketFactory proxySocketFactoryLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         ProxySocketFactory stackProxySocketFactoryLocal3 = null;
@@ -384,7 +384,7 @@ final class BirthDateTextFields extends BirthDateInput {
           for (integerLocal4 = 0; integerLocal4 < 8; integerLocal4++) {
             integerArrayLocal1[integerLocal4] = 0;
           }
-          MixedSupport087.startMusicTrack(ComponentContainer.gameSessionState0002.getGameMusicVariant(booleanArgument3), LevelProgressStateRequest.musicTrackArrayArrayState0001[0][0], true);
+          MusicTrackPlayback.startMusicTrack(ComponentContainer.gameSessionState0002.getGameMusicVariant(booleanArgument3), LevelProgressStateRequest.musicTrackArrayArrayState0001[0][0], true);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "pn.V(" + booleanArgument1 + ',' + booleanArgument2 + ',' + booleanArgument3 + ')');
         }

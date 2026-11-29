@@ -282,7 +282,7 @@ final class GameplayControls {
           integerLocal27 = PopupActionMenu.integerArrayState0049[9] >> 8;
           integerLocal8 = PopupActionMenu.integerArrayState0049[10] >> 8;
           integerLocal28 = PopupActionMenu.integerArrayState0049[11] >> 8;
-          integerLocal29 = MixedSupport046.integerState0250 << 4;
+          integerLocal29 = StartupLogoAndNoticeState.integerState0250 << 4;
           integerLocal30 = 0;
           integerLocal31 = MenuSelectionInput.lookupFixedPointSine(integerLocal29, -58) >> 8;
           integerLocal32 = MixedSupport128.computeInteger1634(integerLocal29, 112) >> 8;

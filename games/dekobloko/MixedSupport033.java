@@ -292,7 +292,7 @@ final class MixedSupport033 extends HashNode {
         }
     }
 
-    final static void performAction0499(int integerArgument1) {
+    final static void layoutAndDrawLobbyInterface(int integerArgument1) {
         LinkWidgetPainter.performAction1203((byte) -100);
         ByteArrayPoolSupport.performAction1665(ComponentContainer.integerState0377, MixedSupport139.integerState0855, AlphaWidgetContainer.rgbSpriteArrayState0010[0].integerState0254, GameApplet.integerState0292, SecondaryNodeHashTable.integerState0540, integerArgument1 ^ -110);
         if (integerArgument1 != 18) {

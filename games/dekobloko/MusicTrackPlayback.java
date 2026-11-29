@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport087 {
-    static MixedSupport132 mixedSupport132State0007;
+final class MusicTrackPlayback {
+    static GameConnectionStage mixedSupport132State0007;
     static String stringState0369;
     static SceneWidget sceneWidgetState0091;
 
@@ -15,7 +15,7 @@ final class MixedSupport087 {
         Throwable caughtExceptionLocal6 = null;
         try {
           if (!booleanArgument3) {
-            mixedSupport132State0007 = (MixedSupport132) null;
+            mixedSupport132State0007 = (GameConnectionStage) null;
           }
           objectLocal1 = SceneWidgetNode.pcmPlayerState0002;
           synchronized (objectLocal1) {
@@ -52,7 +52,7 @@ final class MixedSupport087 {
         stringState0369 = null;
         sceneWidgetState0091 = null;
         if (integerArgument1 != 14925) {
-          MixedSupport087.clearStaticReferences(-43);
+          MusicTrackPlayback.clearStaticReferences(-43);
         }
     }
 
@@ -69,7 +69,7 @@ final class MixedSupport087 {
         try {
           stringLocal1 = AppletSessionCookie.reverseString(stringArgument2, -1);
           if (booleanArgument1) {
-            mixedSupport132State0007 = (MixedSupport132) null;
+            mixedSupport132State0007 = (GameConnectionStage) null;
           }
           if (stringArgument3.indexOf(stringArgument2) == -1 &&
             -1 == stringArgument3.indexOf(stringLocal1)) {
@@ -98,7 +98,7 @@ final class MixedSupport087 {
     }
 
     static {
-        mixedSupport132State0007 = new MixedSupport132();
+        mixedSupport132State0007 = new GameConnectionStage();
         stringState0369 = "Please remove <%0> from your friend list first.";
     }
 }

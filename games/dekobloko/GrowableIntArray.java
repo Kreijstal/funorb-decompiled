@@ -12,7 +12,7 @@ final class GrowableIntArray {
     static int[] integerArrayState0152;
     private int integerState0500;
 
-    final static boolean computeBoolean1025(boolean booleanArgument1, int integerArgument2) {
+    final static boolean pollGameSocketConnection(boolean booleanArgument1, int integerArgument2) {
         try {
           long cachedLongLocal1 = 0L;
           int integerLocal2 = 0;
@@ -39,7 +39,7 @@ final class GrowableIntArray {
               StandardContentDialog.mixedSupport132State0009 = DebouncedFieldValidator.mixedSupport132State0001;
               stackIntegerLocal5 = (!booleanArgument1) ? -1 : -2;
               GuestPlayConfirmationForm.integerState0438 = stackIntegerLocal5;
-              GameDomainSupport001.integerState0051 = stackIntegerLocal5;
+              LobbyAssetsAndLogoEffects.integerState0051 = stackIntegerLocal5;
               ComponentContainer.integerState0378 = stackIntegerLocal5;
               cipherPacketBufferLocal3.position = 0;
               MixedSupport049.performAction0587(GameTextResources.integerState0356, MixedSupport073.integerState0415, 17, SocketFactory.cipherPacketBufferState0002, BufferedSocket.integerState0662);
@@ -107,7 +107,7 @@ final class GrowableIntArray {
             if (!mixedSupport056Argument2.booleanState0070) {
               if (0 == mixedSupport056Argument2.integerState0291 &&
                 mixedSupport056Argument2.integerState0286 == 0) {
-                stringLocal11 = NodeHashTableIterator.substituteIndexedPlaceholders(90, NetworkSupport009.stringState0388, new String[]{(String) (objectLocal6)});
+                stringLocal11 = NodeHashTableIterator.substituteIndexedPlaceholders(90, ArchiveHandshakeAndRasterSupport.stringState0388, new String[]{(String) (objectLocal6)});
               } else {
                 stringLocal11 = NodeHashTableIterator.substituteIndexedPlaceholders(110, CacheWorkQueue.stringState0266, new String[]{(String) (objectLocal6)});
               }
@@ -236,7 +236,7 @@ final class GrowableIntArray {
         throw new Error();
     }
 
-    final static int computeInteger1026(boolean booleanArgument1, int integerArgument2, byte byteArgument3, int integerArgument4, int integerArgument5) {
+    final static int computeMusicVariantCode(boolean booleanArgument1, int integerArgument2, byte byteArgument3, int integerArgument4, int integerArgument5) {
         int integerLocal1 = 256 + integerArgument2 * (-integerArgument5 + integerArgument4);
         if (booleanArgument1) {
           integerLocal1 += 64;

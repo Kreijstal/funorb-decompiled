@@ -41,7 +41,7 @@ final class MixedSupport098 {
             sceneWidgetState0096 = (SceneWidget) null;
           }
           if (integerLocal3 == 0) {
-            mixedSupport053Local9 = (LobbyGameContextSupport) (NetworkSupport002.nodeDequeState0002.beginBackward((byte) 80));
+            mixedSupport053Local9 = (LobbyGameContextSupport) (WidgetThemeAndTooltipRenderer.nodeDequeState0002.beginBackward((byte) 80));
             if (mixedSupport053Local9 == null) {
               NodeHashTable.performAction1498(67);
               return;

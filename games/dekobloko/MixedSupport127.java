@@ -100,7 +100,7 @@ final class MixedSupport127 {
                   for (integerLocal18 = 0; integerLocal18 < integerArrayLocal26.length; integerLocal18 += 2) {
                     integerLocal19 = integerArrayLocal26[integerLocal18];
                     if (integerLocal19 == -1) {
-                      MixedSupport046.booleanState0052 = true;
+                      StartupLogoAndNoticeState.booleanState0052 = true;
                     } else {
                       if (integerLocal19 < integerArgument3) {
                         NodeDequeCursor.booleanArrayState0009[integerLocal19] = true;

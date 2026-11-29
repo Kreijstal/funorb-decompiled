@@ -13,14 +13,14 @@ class HashNode {
     static String[] stringArrayState0002;
     static int integerState0069;
     long key;
-    static MixedSupport132 mixedSupport132State0002;
+    static GameConnectionStage mixedSupport132State0002;
     static int integerState0070;
 
     final boolean isLinked(byte byteArgument1) {
         if (byteArgument1 > 34) {
           return this.next != null ? true : false;
         }
-        mixedSupport132State0002 = (MixedSupport132) null;
+        mixedSupport132State0002 = (GameConnectionStage) null;
         if (this.next == null) {
           return false;
         }
@@ -39,7 +39,7 @@ class HashNode {
           objectLocal1 = (MultiplayerSessionState) (ScorePopup.nodeDequeState0030.beginBackward((byte) -114));
           do {
             if (objectLocal1 == null) {
-              objectLocal1 = NetworkSupport002.nodeDequeState0002.beginBackward((byte) 99);
+              objectLocal1 = WidgetThemeAndTooltipRenderer.nodeDequeState0002.beginBackward((byte) 99);
               break;
             }
             SceneWidget.performAction1765(124, integerArgument1, (MultiplayerSessionState) (objectLocal1));
@@ -50,7 +50,7 @@ class HashNode {
               return;
             }
             ArchiveIndex.performAction0044(-1, integerArgument1);
-            objectLocal1 = NetworkSupport002.nodeDequeState0002.nextBackward(true);
+            objectLocal1 = WidgetThemeAndTooltipRenderer.nodeDequeState0002.nextBackward(true);
             if (integerLocal2 != 0) {
               return;
             }
@@ -198,6 +198,6 @@ class HashNode {
         integerState0069 = 0;
         stringState0051 = "You can ask to join this game";
         integerState0070 = -1;
-        mixedSupport132State0002 = new MixedSupport132();
+        mixedSupport132State0002 = new GameConnectionStage();
     }
 }

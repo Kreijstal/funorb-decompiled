@@ -25,7 +25,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           integerLocal1 = this.uiComponentPart032State0001.getDayOfMonth(-22079);
           integerLocal3 = this.uiComponentPart032State0001.getZeroBasedMonth(false);
           integerLocal4 = this.uiComponentPart032State0001.getYear((byte) 48);
-          integerLocal5 = ThemeTips.computeInteger0821(-110);
+          integerLocal5 = ThemeTips.getCurrentCalendarYear(-110);
           if (integerLocal4 < 1890) {
             stackValidationStatusLocal6 = ReturnedShapeUpdate.validationStatusState0005;
             return stackValidationStatusLocal6;
@@ -63,12 +63,12 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         try {
           if (byteArgument1 <= 2) {
             resourceArchiveLocal6 = (ResourceArchive) null;
-            BirthDateValidator.performAction1354((ResourceArchive) null, (ResourceArchive) null, -5);
+            BirthDateValidator.setMembershipResourceArchives((ResourceArchive) null, (ResourceArchive) null, -5);
           }
           integerLocal1 = this.uiComponentPart032State0001.getDayOfMonth(-22079);
           integerLocal3 = this.uiComponentPart032State0001.getZeroBasedMonth(false);
           integerLocal4 = this.uiComponentPart032State0001.getYear((byte) 48);
-          integerLocal5 = ThemeTips.computeInteger0821(-125);
+          integerLocal5 = ThemeTips.getCurrentCalendarYear(-125);
           if (integerLocal4 >= 1890 &&
             integerLocal4 <= integerLocal5 - 3) {
             if (MixedSupport133.isValidDayOfMonth(integerLocal4, integerLocal3, integerLocal1, (byte) 52)) {
@@ -227,7 +227,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         return this.uiComponentPart032State0001.hasMissingDateFields(111);
     }
 
-    final static void performAction1354(ResourceArchive resourceArchiveArgument1, ResourceArchive resourceArchiveArgument2, int integerArgument3) {
+    final static void setMembershipResourceArchives(ResourceArchive resourceArchiveArgument1, ResourceArchive resourceArchiveArgument2, int integerArgument3) {
         try {
           GameBoardSet.resourceArchiveState0004 = resourceArchiveArgument2;
           if (integerArgument3 >= -46) {

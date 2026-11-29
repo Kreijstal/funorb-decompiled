@@ -72,7 +72,7 @@ final class ReturnedShapeUpdate extends HashNode {
         }
     }
 
-    final static boolean computeBoolean1756(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final static boolean handleChatKeyboardInput(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         int integerLocal1;
         int integerLocal2;
         int stackIntegerLocal3 = 0;

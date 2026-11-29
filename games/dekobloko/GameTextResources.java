@@ -3,7 +3,7 @@
  */
 final class GameTextResources {
     static String stringState0298;
-    static MixedSupport132 mixedSupport132State0003;
+    static GameConnectionStage mixedSupport132State0003;
     static int integerState0356;
     static String stringState0299;
     static String stringState0300;
@@ -64,7 +64,7 @@ final class GameTextResources {
 
     static {
         stringState0298 = "Data server full or too many connections from your address. Please try again in a few minutes.";
-        mixedSupport132State0003 = new MixedSupport132();
+        mixedSupport132State0003 = new GameConnectionStage();
         stringState0300 = "Your request to join has been declined.";
         integerArrayState0120 = new int[8192];
         stringState0301 = "You can get other special items by popping two or more shapes in one go.";

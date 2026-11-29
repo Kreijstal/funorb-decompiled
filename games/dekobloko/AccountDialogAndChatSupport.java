@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AccountDialogAndChatSupport {
-    static MixedSupport132 mixedSupport132State0010;
+    static GameConnectionStage mixedSupport132State0010;
     static int integerState0681;
     static String stringState0462;
     static byte[] byteArrayState0026;
@@ -309,7 +309,7 @@ final class AccountDialogAndChatSupport {
     }
 
     static {
-        mixedSupport132State0010 = new MixedSupport132();
+        mixedSupport132State0010 = new GameConnectionStage();
         stringState0464 = "Open in popup window";
         integerArrayState0199 = new int[]{287440998, 288563797, 288572484, 287467144, 289703987, 288594261, 288602999, 288612215, 573767765, 574894916, 572679765, 574920994, 573819955, 572718933};
         integerState0684 = 0;

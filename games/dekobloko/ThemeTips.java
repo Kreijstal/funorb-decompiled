@@ -15,7 +15,7 @@ final class ThemeTips {
         return longArgument1 | longArgument2;
     }
 
-    final static int computeInteger0821(int integerArgument1) {
+    final static int getCurrentCalendarYear(int integerArgument1) {
         int integerLocal1 = -122 / ((integerArgument1 + 40) / 55);
         return new Date().getYear() + 1900;
     }

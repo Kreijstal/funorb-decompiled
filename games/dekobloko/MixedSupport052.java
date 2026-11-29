@@ -28,13 +28,13 @@ final class MixedSupport052 {
         try {
           SoftwareRaster.drawRectangleOutline(243, 197, 369, 143, 16777215);
           SoftwareRaster.fillRectangle(244, 198, 367, 141, 0);
-          if (null == MixedSupport021.rgbSpriteArrayState0008) {
+          if (null == ContactListState.rgbSpriteArrayState0008) {
             if (null != MixedSupport013.bitmapFontState0007) {
               MixedSupport013.bitmapFontState0007.drawParagraph(SoftwareFramebuffer.stringState0616, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
-          rgbSpriteLocal9 = MixedSupport021.rgbSpriteArrayState0008[KeyboardEventState.integerState0930];
+          rgbSpriteLocal9 = ContactListState.rgbSpriteArrayState0008[KeyboardEventState.integerState0930];
           rgbSpriteLocal10 = rgbSpriteLocal9;
           rgbSpriteLocal12 = rgbSpriteLocal9;
           if (rgbSpriteLocal9 != null) {
@@ -46,7 +46,7 @@ final class MixedSupport052 {
           }
           integerLocal3 = -96 / ((integerArgument1 + 79) / 41);
           if (QuickChatCategory.integerState0019 < DelegatingCanvas.integerState0147) {
-            rgbSpriteLocal13 = MixedSupport021.rgbSpriteArrayState0008[HashNode.integerState0068];
+            rgbSpriteLocal13 = ContactListState.rgbSpriteArrayState0008[HashNode.integerState0068];
             if (rgbSpriteLocal13 != null) {
               integerLocal4 = (rgbSpriteLocal13.integerState0254 + 60) * QuickChatCategory.integerState0019 / DelegatingCanvas.integerState0147;
               integerLocal6 = -30 + integerLocal4;
@@ -61,8 +61,8 @@ final class MixedSupport052 {
             objectLocal5 = null;
             integerLocal8 = 0;
             integerLocal14 = integerLocal8;
-            while (integerLocal8 < MixedSupport021.rgbSpriteArrayState0008.length) {
-              rgbSpriteLocal11 = MixedSupport021.rgbSpriteArrayState0008[integerLocal8];
+            while (integerLocal8 < ContactListState.rgbSpriteArrayState0008.length) {
+              rgbSpriteLocal11 = ContactListState.rgbSpriteArrayState0008[integerLocal8];
               if (rgbSpriteLocal11 != null && (365 != rgbSpriteLocal11.integerState0254 ||
                 rgbSpriteLocal11.integerState0260 != 139)) {
                 if (objectLocal5 != null) {

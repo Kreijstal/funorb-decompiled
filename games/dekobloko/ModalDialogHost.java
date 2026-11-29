@@ -139,9 +139,9 @@ final class ModalDialogHost extends ComponentDecorator {
           ContextualClientException.performAction0763((byte) 126, ByteArrayPoolSupport.stringState0562);
           WidgetStateStyle.booleanState0181 = false;
         }
-        if (MixedSupport050.booleanState0064) {
+        if (ChatHistorySupport.booleanState0064) {
           SocketFactory.cipherPacketBufferState0002.writeCipheredByte(58, -4);
-          MixedSupport050.booleanState0064 = false;
+          ChatHistorySupport.booleanState0064 = false;
         }
         if (BufferedFile.booleanState0120) {
           SocketFactory.cipherPacketBufferState0002.writeCipheredByte(10, -4);

@@ -13,11 +13,11 @@ abstract class SocketFactory {
     static String stringState0615;
 
     final static void performAction1792(byte byteArgument1) {
-        if (MixedSupport046.booleanState0053) {
-          GameDomainSupport001.performAction0097(true);
+        if (StartupLogoAndNoticeState.booleanState0053) {
+          LobbyAssetsAndLogoEffects.clearChatOverlays(true);
           VerticalScrollbar.performAction0778(74);
-          MixedSupport021.performAction0325(true);
-          MixedSupport046.booleanState0053 = false;
+          ContactListState.resetContactLists(true);
+          StartupLogoAndNoticeState.booleanState0053 = false;
           if (byteArgument1 <= 46) {
             SocketFactory.computeInteger1794(true);
             return;

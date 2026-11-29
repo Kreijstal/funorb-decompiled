@@ -19,7 +19,7 @@ final class ReturnedShape {
     static int integerState0696;
     static int integerState0697;
 
-    final static ClientException[] computeClientExceptionArray1431(int integerArgument1, CipherPacketBuffer cipherPacketBufferArgument2) {
+    final static ClientException[] decodeStartupLogoMaterials(int integerArgument1, CipherPacketBuffer cipherPacketBufferArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         RuntimeException runtimeExceptionLocal3 = null;
@@ -116,7 +116,7 @@ final class ReturnedShape {
         stringState0473 = null;
         if (booleanArgument1) {
           CipherPacketBuffer cipherPacketBufferLocal1 = (CipherPacketBuffer) null;
-          ReturnedShape.computeClientExceptionArray1431(88, (CipherPacketBuffer) null);
+          ReturnedShape.decodeStartupLogoMaterials(88, (CipherPacketBuffer) null);
         }
         mixedSupport106State0009 = null;
     }

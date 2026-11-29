@@ -35,7 +35,7 @@ final class AppletPageNavigation {
             try {
               uRLLocal1 = new java.net.URL(appletArgument3.getCodeBase(), stringArgument1);
               uRLLocal1 = AppletNavigationContext.applySessionOverridesToUrl(uRLLocal1, -1, appletArgument3);
-              NetworkSupport002.openExternalUrl((byte) 92, uRLLocal1.toString(), true, appletArgument3);
+              WidgetThemeAndTooltipRenderer.openExternalUrl((byte) 92, uRLLocal1.toString(), true, appletArgument3);
             } catch (java.lang.Exception caughtParameterLocal11) {
               caughtExceptionLocal8 = caughtParameterLocal11;
               exceptionLocal9 = (Exception) (Object) caughtExceptionLocal8;

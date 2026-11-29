@@ -332,7 +332,7 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
         RuntimeException caughtExceptionLocal5 = null;
         try {
           if (MixedSupport052.integerState0269 == 11) {
-            GameDomainSupport001.performAction0092((byte) -22);
+            LobbyAssetsAndLogoEffects.performAction0092((byte) -22);
           }
           ReturnedShape.performAction1432(12, AccountRegistrationPanel.booleanState0185, TileSpriteRenderer.floatState0002, LoginPanel.stringState0227);
           BirthDateChatEnableForm.performAction1045(1, 0, 0, canvasArgument2);
@@ -386,8 +386,8 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
         this.uiComponentPart021State0001 = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer mixedSupport001Local1 = new DefaultTextWidgetRenderer(InterfaceSpriteThemeBuilder.bitmapFontState0006, 0, 0, 0, 0, 16777215, -1, 3, 0, MenuBackgroundState.bitmapFontState0015.integerState0518, -1, 2147483647, true);
         UiComponent uiComponentLocal2 = new UiComponent(stringState0102, mixedSupport001Local1, (WidgetEventListener) null);
-        this.interactiveComponentState0002 = new InteractiveComponent(MixedSupport050.stringState0208, (WidgetEventListener) null);
-        this.interactiveComponentState0001 = new InteractiveComponent(MixedSupport036.stringState0167, (WidgetEventListener) null);
+        this.interactiveComponentState0002 = new InteractiveComponent(ChatHistorySupport.stringState0208, (WidgetEventListener) null);
+        this.interactiveComponentState0001 = new InteractiveComponent(ClientPlatformUtilities.stringState0167, (WidgetEventListener) null);
         this.uiComponentPart021State0001.stringState0080 = RichTextLayout.stringState0136;
         this.uiComponentPart021State0001.setFieldValidator(new PlayerNameAvailabilityValidator(this.uiComponentPart021State0001), -5362);
         this.interactiveComponentState0002.booleanState0035 = false;

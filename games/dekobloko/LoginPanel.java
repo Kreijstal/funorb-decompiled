@@ -83,7 +83,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
             }
           }
           this.uiComponentPart028State0001.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport024(10000536));
-          this.uiComponentPart028State0002.callbackContract004State0006 = (WidgetRenderer) ((Object) new MixedSupport050(10000536));
+          this.uiComponentPart028State0002.callbackContract004State0006 = (WidgetRenderer) ((Object) new ChatHistorySupport(10000536));
           mixedSupport041Local17 = new FramedButtonPainter();
           this.interactiveComponentState0005.callbackContract004State0006 = (WidgetRenderer) ((Object) mixedSupport041Local17);
           if (this.interactiveComponentState0003 != null) {
@@ -112,7 +112,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
             this.integerState0104 = this.integerState0104 + (5 + bitmapFontLocal19.textHeight(this.stringState0225, this.integerState0107 - 40, bitmapFontLocal19.integerState0518));
           }
           stringLocal20 = StrongObjectCacheEntry.stringState0548;
-          mixedSupport061Local21 = ContextualClientException.readRememberedLoginMethod(DraggableWidgetContainer.computeApplet1485(25144), -10314);
+          mixedSupport061Local21 = ContextualClientException.readRememberedLoginMethod(DraggableWidgetContainer.getActiveApplet(25144), -10314);
           if (mixedSupport061Local21 != MixedSupport005.mixedSupport061State0001) {
             if (mixedSupport061Local21 == RenderingSupport003.mixedSupport061State0002) {
               stringLocal20 = PlayerMenuAndTooltipSupport.stringState0514;
@@ -216,7 +216,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
         }
     }
 
-    final static byte[] computeByteArray0623(byte byteArgument1, byte[] byteArrayArgument2, int integerArgument3, CipherPacketBuffer cipherPacketBufferArgument4) {
+    final static byte[] readPackedByteArray(byte byteArgument1, byte[] byteArrayArgument2, int integerArgument3, CipherPacketBuffer cipherPacketBufferArgument4) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;

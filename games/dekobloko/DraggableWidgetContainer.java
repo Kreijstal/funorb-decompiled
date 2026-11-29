@@ -23,7 +23,7 @@ final class DraggableWidgetContainer extends ComponentDecorator {
           sceneWidgetState0109 = null;
           return;
         }
-        DraggableWidgetContainer.computeBoolean1486(-102);
+        DraggableWidgetContainer.isGameProgressReady(-102);
         stringState0497 = null;
         stringState0496 = null;
         renderingSupport009State0005 = null;
@@ -70,9 +70,9 @@ final class DraggableWidgetContainer extends ComponentDecorator {
         }
     }
 
-    final static java.applet.Applet computeApplet1485(int integerArgument1) {
+    final static java.applet.Applet getActiveApplet(int integerArgument1) {
         if (integerArgument1 != 25144) {
-          DraggableWidgetContainer.computeBoolean1486(-107);
+          DraggableWidgetContainer.isGameProgressReady(-107);
           if (GameTextResources.appletState0001 != null) {
             return GameTextResources.appletState0001;
           }
@@ -84,9 +84,9 @@ final class DraggableWidgetContainer extends ComponentDecorator {
         return (java.applet.Applet) ((Object) AccountValidationRequest.gameAppletState0001);
     }
 
-    final static boolean computeBoolean1486(int integerArgument1) {
+    final static boolean isGameProgressReady(int integerArgument1) {
         if (integerArgument1 != -1) {
-          DraggableWidgetContainer.computeBoolean1486(107);
+          DraggableWidgetContainer.isGameProgressReady(107);
           if (!VerticalScrollPane.booleanState0123) {
             return StandardContentDialog.isOfflineMode(integerArgument1 - 30145) ? true : false;
           }
@@ -185,7 +185,7 @@ final class DraggableWidgetContainer extends ComponentDecorator {
         }
     }
 
-    final static void performAction1483(ResourceArchive resourceArchiveArgument1, ResourceArchive resourceArchiveArgument2, byte byteArgument3, boolean booleanArgument4, ResourceArchive resourceArchiveArgument5) {
+    final static void initializeAccountInterface(ResourceArchive resourceArchiveArgument1, ResourceArchive resourceArchiveArgument2, byte byteArgument3, boolean booleanArgument4, ResourceArchive resourceArchiveArgument5) {
         try {
           ThemeTips.mixedSupport119State0001 = MusicTrack.createAccountValidationRequest(0, "");
           ThemeTips.mixedSupport119State0001.completeValidation(-21, false);
@@ -194,7 +194,7 @@ final class DraggableWidgetContainer extends ComponentDecorator {
           GameAssets.mixedSupport004State0004 = MixedSupport127.mixedSupport004State0005;
           if (byteArgument3 != 76) {
             ResourceArchive resourceArchiveLocal1 = (ResourceArchive) null;
-            DraggableWidgetContainer.performAction1483((ResourceArchive) null, (ResourceArchive) null, (byte) -98, true, (ResourceArchive) null);
+            DraggableWidgetContainer.initializeAccountInterface((ResourceArchive) null, (ResourceArchive) null, (byte) -98, true, (ResourceArchive) null);
           }
           ModalDialogHost.mixedSupport004State0001 = MixedSupport127.mixedSupport004State0005;
         } catch (RuntimeException runtimeException) {

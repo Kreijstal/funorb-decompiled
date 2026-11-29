@@ -276,7 +276,7 @@ final class PlayerNamePrompt extends SceneWidget {
         return true;
     }
 
-    final static void performAction0615(byte[] byteArrayArgument1, int integerArgument2, IndexedSprite[] indexedSpriteArrayArgument3, ResourceArchive resourceArchiveArgument4, String[] stringArrayArgument5, int integerArgument6, int integerArgument7, ResourceArchive resourceArchiveArgument8, String[][] stringArrayArrayArgument9, RgbSprite[][] rgbSpriteArrayArrayArgument10, boolean booleanArgument11, int[] integerArrayArgument12, RgbSprite[][] rgbSpriteArrayArrayArgument13, byte[] byteArrayArgument14, String[][] stringArrayArrayArgument15, ResourceArchive resourceArchiveArgument16, int integerArgument17, String[] stringArrayArgument18, int[] integerArrayArgument19, String[] stringArrayArgument20) {
+    final static void initializeSharedLobbyInterface(byte[] byteArrayArgument1, int integerArgument2, IndexedSprite[] indexedSpriteArrayArgument3, ResourceArchive resourceArchiveArgument4, String[] stringArrayArgument5, int integerArgument6, int integerArgument7, ResourceArchive resourceArchiveArgument8, String[][] stringArrayArrayArgument9, RgbSprite[][] rgbSpriteArrayArrayArgument10, boolean booleanArgument11, int[] integerArrayArgument12, RgbSprite[][] rgbSpriteArrayArrayArgument13, byte[] byteArrayArgument14, String[][] stringArrayArrayArgument15, ResourceArchive resourceArchiveArgument16, int integerArgument17, String[] stringArrayArgument18, int[] integerArrayArgument19, String[] stringArrayArgument20) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;
@@ -311,16 +311,16 @@ final class PlayerNamePrompt extends SceneWidget {
         RuntimeException caughtExceptionLocal32 = null;
         RuntimeException runtimeExceptionLocal33 = null;
         try {
-          GameDomainSupport001.performAction0096(false, resourceArchiveArgument16, indexedSpriteArrayArgument3, integerArrayArgument12, resourceArchiveArgument8);
+          LobbyAssetsAndLogoEffects.loadLobbyInterfaceSprites(false, resourceArchiveArgument16, indexedSpriteArrayArgument3, integerArrayArgument12, resourceArchiveArgument8);
           WeightedObjectCache.performAction0928(resourceArchiveArgument16, 32373);
           BirthDateChatEnableForm.performAction1046(integerArgument7, stringArrayArgument20, byteArrayArgument1, resourceArchiveArgument16, -8894, stringArrayArrayArgument9, rgbSpriteArrayArrayArgument10, integerArgument2, stringArrayArrayArgument15, stringArrayArgument18, stringArrayArgument5, rgbSpriteArrayArrayArgument13, integerArgument17, byteArrayArgument14, integerArrayArgument19);
           if (integerArgument6 != 3) {
             PlayerNamePrompt.discardDeclaredStaticReferences(-36);
           }
-          StrongObjectCacheEntry.performAction1619(46, resourceArchiveArgument16, booleanArgument11, resourceArchiveArgument4);
+          StrongObjectCacheEntry.initializeLobbyChatInterface(46, resourceArchiveArgument16, booleanArgument11, resourceArchiveArgument4);
           RenderingSupport003.performAction0568((byte) 123);
           LobbyPlayerRow.performAction1612((byte) -27);
-          MixedSupport033.performAction0499(18);
+          MixedSupport033.layoutAndDrawLobbyInterface(18);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal34) {
           caughtExceptionLocal32 = caughtParameterLocal34;

@@ -9,7 +9,7 @@ final class MixedSupport070 implements WidgetRenderer {
     static String stringState0314;
     static int integerState0396;
     private int integerState0397;
-    static MixedSupport132 mixedSupport132State0004;
+    static GameConnectionStage mixedSupport132State0004;
     private int integerState0398;
     private int integerState0399;
     private int integerState0400;
@@ -38,7 +38,7 @@ final class MixedSupport070 implements WidgetRenderer {
           }
           return BufferedSocket.stringArrayState0036[integerLocal1];
         }
-        mixedSupport132State0004 = (MixedSupport132) null;
+        mixedSupport132State0004 = (GameConnectionStage) null;
         integerLocal2 = 0;
         if (booleanArgument3) {
           integerLocal2 += 4;
@@ -170,6 +170,6 @@ final class MixedSupport070 implements WidgetRenderer {
     static {
         stringState0314 = "Hide chat";
         stringState0315 = "<%0>: ";
-        mixedSupport132State0004 = new MixedSupport132();
+        mixedSupport132State0004 = new GameConnectionStage();
     }
 }

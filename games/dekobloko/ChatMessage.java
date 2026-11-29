@@ -91,7 +91,7 @@ final class ChatMessage {
 
     ChatMessage(boolean booleanArgument1) {
         this.integerState0291 = Bzip2State.integerState0873;
-        this.longState0021 = MixedSupport036.longState0015;
+        this.longState0021 = ClientPlatformUtilities.longState0015;
         this.stringState0244 = QuickChatParameterKind.stringState0456;
         this.stringState0243 = ArchiveIndex.stringState0012;
         this.integerState0286 = ChatHistoryState.integerState0318;

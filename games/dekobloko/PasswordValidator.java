@@ -63,7 +63,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackStringLocal15 = MixedSupport027.stringState0130;
             return stackStringLocal15;
           }
-          if (MixedSupport087.containsTextOrReverse(false, stringLocal5, stringLocal3)) {
+          if (MusicTrackPlayback.containsTextOrReverse(false, stringLocal5, stringLocal3)) {
             stackStringLocal11 = AccountDialogAndChatSupport.stringState0463;
             return stackStringLocal11;
           }

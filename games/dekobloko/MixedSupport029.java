@@ -72,11 +72,11 @@ final class MixedSupport029 {
         }
         try {
           LoginProgressSupport.loadStartupLogoAudio((byte) -51, resourceArchiveArgument1);
-          StartupArchiveLoadStep.performAction1210(resourceArchiveArgument1, -2);
-          QuickChatCategoryArchive.performAction0471((byte) -113, resourceArchiveArgument1);
-          ClientThemeSetup.performAction0141(-120);
-          GameDomainSupport001.performAction0095(true);
-          MixedSupport046.integerState0250 = 0 - GameAssets.integerState0747;
+          StartupArchiveLoadStep.loadStartupLogoMeshesAndMaterials(resourceArchiveArgument1, -2);
+          QuickChatCategoryArchive.loadStartupLogoFinalFrame((byte) -113, resourceArchiveArgument1);
+          ClientThemeSetup.initializeLogoGammaTable(-120);
+          LobbyAssetsAndLogoEffects.buildStartupLogoGlowSprite(true);
+          StartupLogoAndNoticeState.integerState0250 = 0 - GameAssets.integerState0747;
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ed.A(" + (resourceArchiveArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + (pcmStreamMixerArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ')');
         }

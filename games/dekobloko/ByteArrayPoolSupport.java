@@ -109,11 +109,11 @@ final class ByteArrayPoolSupport {
           return (byte[]) null;
         }
         if (integerArgument2 == 30000 &&
-          MixedSupport021.integerState0124 > 0) {
-          integerLocal3 = MixedSupport021.integerState0124 - 1;
-          MixedSupport021.integerState0124 = MixedSupport021.integerState0124 - 1;
+          ContactListState.integerState0124 > 0) {
+          integerLocal3 = ContactListState.integerState0124 - 1;
+          ContactListState.integerState0124 = ContactListState.integerState0124 - 1;
           byteArrayLocal10 = ProgressMessageDialog.byteArrayArrayState0002[integerLocal3];
-          ProgressMessageDialog.byteArrayArrayState0002[MixedSupport021.integerState0124] = null;
+          ProgressMessageDialog.byteArrayArrayState0002[ContactListState.integerState0124] = null;
           return byteArrayLocal10;
         }
         if (null != LoginCredentials.byteArrayArrayArrayState0001) {

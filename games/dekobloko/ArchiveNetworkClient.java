@@ -58,7 +58,7 @@ abstract class ArchiveNetworkClient {
             return stackStringLocal5;
           }
           if (WhirlpoolHasher.computeBoolean1345(stringArgument1, 3)) {
-            stackStringLocal6 = NodeHashTableIterator.substituteIndexedPlaceholders(116, MixedSupport087.stringState0369, new String[]{stringArgument1});
+            stackStringLocal6 = NodeHashTableIterator.substituteIndexedPlaceholders(116, MusicTrackPlayback.stringState0369, new String[]{stringArgument1});
             return stackStringLocal6;
           }
           cipherPacketBufferLocal15 = SocketFactory.cipherPacketBufferState0002;

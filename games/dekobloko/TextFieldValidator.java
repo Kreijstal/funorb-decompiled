@@ -58,9 +58,9 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
         if (byteArgument1 <= 123) {
           TextFieldValidator.performAction1828(74);
-          return (java.awt.Container) ((Object) DraggableWidgetContainer.computeApplet1485(25144));
+          return (java.awt.Container) ((Object) DraggableWidgetContainer.getActiveApplet(25144));
         }
-        return (java.awt.Container) ((Object) DraggableWidgetContainer.computeApplet1485(25144));
+        return (java.awt.Container) ((Object) DraggableWidgetContainer.getActiveApplet(25144));
     }
 
     public final void onTextSubmitted(int integerArgument1, EditableTextField uiComponentPart028Argument2) {

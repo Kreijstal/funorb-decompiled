@@ -182,7 +182,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
                 integerLocal30 = mixedSupport138Argument7.integerArrayState0240[integerLocal28];
                 integerLocal31 = mixedSupport138Argument7.integerArrayState0246[integerLocal28];
                 GameMenuOption.integerArrayState0035[integerLocal28] = integerLocal14 + (integerLocal20 * integerLocal30 + (integerLocal29 * integerLocal17 + integerLocal31 * integerLocal23) >> 16);
-                MixedSupport036.integerArrayState0044[integerLocal28] = integerLocal15 + (integerLocal30 * integerLocal21 + integerLocal29 * integerLocal18 + integerLocal24 * integerLocal31 >> 16);
+                ClientPlatformUtilities.integerArrayState0044[integerLocal28] = integerLocal15 + (integerLocal30 * integerLocal21 + integerLocal29 * integerLocal18 + integerLocal24 * integerLocal31 >> 16);
                 LoginCredentials.integerArrayState0116[integerLocal28] = integerLocal16 + (integerLocal22 * integerLocal30 + (integerLocal29 * integerLocal19 + integerLocal25 * integerLocal31) >> 16);
                 integerLocal29 = mixedSupport138Argument7.integerArrayState0241[integerLocal28];
                 integerLocal30 = mixedSupport138Argument7.integerArrayState0245[integerLocal28];
@@ -195,7 +195,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
                 integerLocal31 = mixedSupport138Argument7.integerArrayState0243[integerLocal28];
                 GameMenuPanel.integerArrayState0122[integerLocal28] = integerLocal14 + (integerLocal23 * integerLocal31 + (integerLocal17 * integerLocal29 + integerLocal30 * integerLocal20) >> 16);
                 MarkerSliderWidget.integerArrayState0013[integerLocal28] = integerLocal15 + (integerLocal24 * integerLocal31 + integerLocal18 * integerLocal29 + integerLocal30 * integerLocal21 >> 16);
-                MixedSupport021.integerArrayState0029[integerLocal28] = integerLocal16 + (integerLocal31 * integerLocal25 + integerLocal22 * integerLocal30 + integerLocal19 * integerLocal29 >> 16);
+                ContactListState.integerArrayState0029[integerLocal28] = integerLocal16 + (integerLocal31 * integerLocal25 + integerLocal22 * integerLocal30 + integerLocal19 * integerLocal29 >> 16);
                 integerLocal28++;
                 if (integerLocal35 != 0) {
                   return;

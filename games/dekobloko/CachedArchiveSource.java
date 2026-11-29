@@ -271,7 +271,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               if (this.resourceSupport001State0002.byteArrayArrayState0001 != null &&
                 null != this.resourceSupport001State0002.byteArrayArrayState0001[integerArgument2]) {
                 byteArrayLocal16 = this.resourceSupport001State0002.byteArrayArrayState0001[integerArgument2];
-                byteArrayLocal15 = MixedSupport132.whirlpoolDigest(0, byteArrayLocal4, 0, byteArrayLocal14.length - 2);
+                byteArrayLocal15 = GameConnectionStage.whirlpoolDigest(0, byteArrayLocal4, 0, byteArrayLocal14.length - 2);
                 for (integerLocal9 = 0; 64 > integerLocal9; integerLocal9++) {
                   if (~byteArrayLocal15[integerLocal9] != ~byteArrayLocal16[integerLocal9]) {
                     throw new RuntimeException();
@@ -321,7 +321,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             if (this.resourceSupport001State0002.byteArrayArrayState0001 != null &&
               null != this.resourceSupport001State0002.byteArrayArrayState0001[integerArgument2]) {
               byteArrayLocal17 = this.resourceSupport001State0002.byteArrayArrayState0001[integerArgument2];
-              byteArrayLocal18 = MixedSupport132.whirlpoolDigest(0, byteArrayLocal4, 0, -2 + byteArrayLocal14.length);
+              byteArrayLocal18 = GameConnectionStage.whirlpoolDigest(0, byteArrayLocal4, 0, -2 + byteArrayLocal14.length);
               integerLocal11 = 0;
               integerLocal9 = integerLocal11;
               while (integerLocal11 < 64) {

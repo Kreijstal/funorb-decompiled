@@ -105,15 +105,15 @@ final class DialWidgetPainter implements WidgetRenderer {
 
     final static int computeInteger0068(int integerArgument1, int integerArgument2) {
         int integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        MixedSupport021.asyncTaskState0001 = null;
+        ContactListState.asyncTaskState0001 = null;
         LobbyGameContextSupport.integerState0273 = integerArgument1;
         EditableTextField.bufferedSocketState0003 = null;
         int integerLocal2 = StartupArchiveLoadQueue.integerState0099;
-        StartupArchiveLoadQueue.integerState0099 = MixedSupport050.integerState0265;
+        StartupArchiveLoadQueue.integerState0099 = ChatHistorySupport.integerState0265;
         if (51 == integerArgument2) {
           AccountValidationRequest.networkSupport003State0003.integerState0131 = 2;
           AccountValidationRequest.networkSupport003State0003.integerState0132 = AccountValidationRequest.networkSupport003State0003.integerState0132 + 1;
-          MixedSupport050.integerState0265 = integerLocal2;
+          ChatHistorySupport.integerState0265 = integerLocal2;
           if (AccountValidationRequest.networkSupport003State0003.integerState0132 < 2) {
             if (2 > AccountValidationRequest.networkSupport003State0003.integerState0132) {
               if (AccountValidationRequest.networkSupport003State0003.integerState0132 < 4) {
@@ -149,7 +149,7 @@ final class DialWidgetPainter implements WidgetRenderer {
         if (integerArgument2 == 50) {
           AccountValidationRequest.networkSupport003State0003.integerState0131 = 5;
           AccountValidationRequest.networkSupport003State0003.integerState0132 = AccountValidationRequest.networkSupport003State0003.integerState0132 + 1;
-          MixedSupport050.integerState0265 = integerLocal2;
+          ChatHistorySupport.integerState0265 = integerLocal2;
           if (AccountValidationRequest.networkSupport003State0003.integerState0132 >= 2) {
             if (51 != integerArgument2) {
               if (2 <= AccountValidationRequest.networkSupport003State0003.integerState0132 &&
@@ -174,7 +174,7 @@ final class DialWidgetPainter implements WidgetRenderer {
         }
         AccountValidationRequest.networkSupport003State0003.integerState0131 = 1;
         AccountValidationRequest.networkSupport003State0003.integerState0132 = AccountValidationRequest.networkSupport003State0003.integerState0132 + 1;
-        MixedSupport050.integerState0265 = integerLocal2;
+        ChatHistorySupport.integerState0265 = integerLocal2;
         if (AccountValidationRequest.networkSupport003State0003.integerState0132 >= 2) {
           if (51 != integerArgument2) {
             if (2 <= AccountValidationRequest.networkSupport003State0003.integerState0132 &&

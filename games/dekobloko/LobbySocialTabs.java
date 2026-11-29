@@ -13,22 +13,22 @@ final class LobbySocialTabs {
     static String stringState0032;
 
     final static int hitTestMembershipBenefitsButton(int integerArgument1, int integerArgument2, byte byteArgument3) {
-        if (NetworkSupport002.rgbSpriteState0008 == null) {
+        if (WidgetThemeAndTooltipRenderer.rgbSpriteState0008 == null) {
           return -1;
         }
         if (MixedSupport025.integerState0151 <= integerArgument1 &&
-          NetworkSupport002.rgbSpriteState0008.integerState0258 + MixedSupport025.integerState0151 > integerArgument1 &&
+          WidgetThemeAndTooltipRenderer.rgbSpriteState0008.integerState0258 + MixedSupport025.integerState0151 > integerArgument1 &&
           MenuSelectionInput.integerState0751 <= integerArgument2 &&
-          integerArgument2 < MenuSelectionInput.integerState0751 + NetworkSupport002.rgbSpriteState0008.integerState0255) {
+          integerArgument2 < MenuSelectionInput.integerState0751 + WidgetThemeAndTooltipRenderer.rgbSpriteState0008.integerState0255) {
           return 0;
         }
         if (byteArgument3 != 7) {
           LobbySocialTabs.drawMembershipBenefitsButton(32, 49, false, -4);
         }
         if (MenuSelectionInput.integerState0753 <= integerArgument1 &&
-          NetworkSupport002.rgbSpriteState0008.integerState0258 + MenuSelectionInput.integerState0753 > integerArgument1 &&
+          WidgetThemeAndTooltipRenderer.rgbSpriteState0008.integerState0258 + MenuSelectionInput.integerState0753 > integerArgument1 &&
           integerArgument2 >= SecondaryNodeDequeIterator.integerState0138 &&
-          NetworkSupport002.rgbSpriteState0008.integerState0255 + SecondaryNodeDequeIterator.integerState0138 > integerArgument2) {
+          WidgetThemeAndTooltipRenderer.rgbSpriteState0008.integerState0255 + SecondaryNodeDequeIterator.integerState0138 > integerArgument2) {
           return 1;
         }
         return -1;
@@ -36,20 +36,20 @@ final class LobbySocialTabs {
 
     final static void drawMembershipBenefitsButton(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4) {
         int integerLocal1;
-        NetworkSupport002.rgbSpriteState0008.draw(integerArgument1, integerArgument2);
+        WidgetThemeAndTooltipRenderer.rgbSpriteState0008.draw(integerArgument1, integerArgument2);
         if (booleanArgument3) {
-          integerLocal1 = AccountDialogAndChatSupport.integerState0682 % NetworkSupport002.rgbSpriteState0008.integerState0258 * 2;
-          if (NetworkSupport002.rgbSpriteState0008.integerState0258 <= integerLocal1) {
-            integerLocal1 = NetworkSupport002.rgbSpriteState0008.integerState0258 - (integerLocal1 - NetworkSupport002.rgbSpriteState0008.integerState0258);
+          integerLocal1 = AccountDialogAndChatSupport.integerState0682 % WidgetThemeAndTooltipRenderer.rgbSpriteState0008.integerState0258 * 2;
+          if (WidgetThemeAndTooltipRenderer.rgbSpriteState0008.integerState0258 <= integerLocal1) {
+            integerLocal1 = WidgetThemeAndTooltipRenderer.rgbSpriteState0008.integerState0258 - (integerLocal1 - WidgetThemeAndTooltipRenderer.rgbSpriteState0008.integerState0258);
           }
           if (integerLocal1 < 10) {
             integerLocal1 = 10;
           } else {
-            if (integerLocal1 > -40 + NetworkSupport002.rgbSpriteState0008.integerState0258) {
-              integerLocal1 = NetworkSupport002.rgbSpriteState0008.integerState0258 - 40;
+            if (integerLocal1 > -40 + WidgetThemeAndTooltipRenderer.rgbSpriteState0008.integerState0258) {
+              integerLocal1 = WidgetThemeAndTooltipRenderer.rgbSpriteState0008.integerState0258 - 40;
             }
           }
-          GameAssets.performAction1495(0, 80, 25547, integerArgument1, 30, 0, integerLocal1, NetworkSupport002.rgbSpriteState0008, integerArgument2);
+          GameAssets.performAction1495(0, 80, 25547, integerArgument1, 30, 0, integerLocal1, WidgetThemeAndTooltipRenderer.rgbSpriteState0008, integerArgument2);
         }
         if (integerArgument4 != 40) {
           LobbySocialTabs.drawMembershipBenefitsButton(43, 33, true, -46);

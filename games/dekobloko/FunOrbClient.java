@@ -110,33 +110,33 @@ abstract class FunOrbClient extends GameApplet {
                 MixedSupport134.booleanState0194 = true;
                 MixedSupport052.integerState0269 = 10;
               } else {
-                DualNode.performAction0131(DraggableWidgetContainer.computeApplet1485(25144), (byte) -57);
+                DualNode.performAction0131(DraggableWidgetContainer.getActiveApplet(25144), (byte) -57);
               }
             }
             if (integerLocal7 == 5) {
-              TextHotspotBounds.openQuitPage((byte) -17, DraggableWidgetContainer.computeApplet1485(25144));
+              TextHotspotBounds.openQuitPage((byte) -17, DraggableWidgetContainer.getActiveApplet(25144));
             }
             if (integerLocal7 == 6 &&
               RichTextWidget.booleanState0152) {
               MixedSupport052.integerState0269 = 10;
             }
             if (integerLocal7 == 7) {
-              AchievementSubmission.openServerListPage((byte) 96, DraggableWidgetContainer.computeApplet1485(25144));
+              AchievementSubmission.openServerListPage((byte) 96, DraggableWidgetContainer.getActiveApplet(25144));
             }
             if (8 == integerLocal7) {
-              DualNode.performAction0131(DraggableWidgetContainer.computeApplet1485(25144), (byte) -57);
+              DualNode.performAction0131(DraggableWidgetContainer.getActiveApplet(25144), (byte) -57);
             }
             if (9 == integerLocal7) {
-              HashNode.openSupportPage(-114, DraggableWidgetContainer.computeApplet1485(25144));
+              HashNode.openSupportPage(-114, DraggableWidgetContainer.getActiveApplet(25144));
             }
             if (10 == integerLocal7) {
               SocketFactory.cipherPacketBufferState0002.writeCipheredByte(17, -4);
             }
             if (integerLocal7 == 11) {
-              LobbyContactRow.reloadAppletPage(DraggableWidgetContainer.computeApplet1485(25144), 30307);
+              LobbyContactRow.reloadAppletPage(DraggableWidgetContainer.getActiveApplet(25144), 30307);
             }
             if (integerLocal7 == 12) {
-              AppletPageNavigation.openAppletRelativePage(ReturnedShapeUpdate.computeString1760(-30185), -88, DraggableWidgetContainer.computeApplet1485(25144));
+              AppletPageNavigation.openAppletRelativePage(ReturnedShapeUpdate.computeString1760(-30185), -88, DraggableWidgetContainer.getActiveApplet(25144));
             }
             if (13 == integerLocal7) {
               try {
@@ -194,7 +194,7 @@ abstract class FunOrbClient extends GameApplet {
         RuntimeException runtimeExceptionLocal3 = null;
         try {
           stringLocal1 = MusicTrack.computeString1662(integerArgument1 ^ -12040);
-          AppletSessionCookie.writeAppletSessionCookie(DraggableWidgetContainer.computeApplet1485(25144), -1, stringLocal1);
+          AppletSessionCookie.writeAppletSessionCookie(DraggableWidgetContainer.getActiveApplet(25144), -1, stringLocal1);
           if (integerArgument1 != 0) {
             this.dispatchCommonPacket((byte) 100);
           }
@@ -224,7 +224,7 @@ abstract class FunOrbClient extends GameApplet {
           } else {
             if (ContentTransitionDialog.integerState0091 >= 10) {
               if (!CheckboxWidget.hasStartupLogoIntroElapsed(480)) {
-                StrongObjectCacheEntry.performAction1624((byte) -70);
+                StrongObjectCacheEntry.advanceStartupLogoTick((byte) -70);
                 return;
               }
               if (MixedSupport052.integerState0269 == 0) {
@@ -420,7 +420,7 @@ abstract class FunOrbClient extends GameApplet {
             VerticalScrollPane.performAction1132((byte) 112);
             RichTextWidget.booleanState0152 = false;
             LoginPanel.stringState0227 = SoftwareFramebuffer.stringState0616;
-            DraggableWidgetContainer.performAction1483(MenuSelectionInput.resourceArchiveState0021, StandardContentDialog.resourceArchiveState0016, (byte) 76, UiComponent.booleanState0017, PcmPlayerService.resourceArchiveState0020);
+            DraggableWidgetContainer.initializeAccountInterface(MenuSelectionInput.resourceArchiveState0021, StandardContentDialog.resourceArchiveState0016, (byte) 76, UiComponent.booleanState0017, PcmPlayerService.resourceArchiveState0020);
             if (RenderingSupport003.booleanState0054 ||
               null != AchievementPopupEntry.stringState0584) {
               stackIntegerLocal2 = (RenderingSupport003.booleanState0054) ? 0 : 1;
@@ -917,7 +917,7 @@ abstract class FunOrbClient extends GameApplet {
           integerLocal7 = QuickChatPhraseArchive.integerState0759 - 1;
           byteArrayLocal8 = new byte[integerLocal7];
           LabeledWidgetContainer.cipherPacketBufferState0001.readCipheredBytes(-67, byteArrayLocal8, integerLocal7, 0);
-          NetworkSupport002.openExternalUrl((byte) 84, MarkerSliderPainter.computeString1370(byteArrayLocal8, 2), integerLocal6 != 0, DraggableWidgetContainer.computeApplet1485(25144));
+          WidgetThemeAndTooltipRenderer.openExternalUrl((byte) 84, MarkerSliderPainter.decodeCp1252Bytes(byteArrayLocal8, 2), integerLocal6 != 0, DraggableWidgetContainer.getActiveApplet(25144));
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
           caughtExceptionLocal4 = caughtParameterLocal9;

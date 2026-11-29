@@ -50,8 +50,8 @@ final class StartupArchiveLoadStep {
             stringLocal2 = NodeHashTableIterator.substituteIndexedPlaceholders(85, stringArrayState0028[1], new String[]{Integer.toString(DropTargetWidgetContainer.integerState0319 + 1), Integer.toString(8)});
           }
         }
-        MixedSupport042.performAction0537(integerLocal1 + 454, 256, 16777215, stringLocal2, -(1023 & GameDomainSupport001.integerState0053) - 382, SceneWidget.renderingSupport009State0007);
-        MixedSupport042.performAction0537(integerLocal1 + 454, 256, 16777215, stringLocal2, -(GameDomainSupport001.integerState0053 & 1023) + 642, SceneWidget.renderingSupport009State0007);
+        MixedSupport042.performAction0537(integerLocal1 + 454, 256, 16777215, stringLocal2, -(1023 & LobbyAssetsAndLogoEffects.integerState0053) - 382, SceneWidget.renderingSupport009State0007);
+        MixedSupport042.performAction0537(integerLocal1 + 454, 256, 16777215, stringLocal2, -(LobbyAssetsAndLogoEffects.integerState0053 & 1023) + 642, SceneWidget.renderingSupport009State0007);
     }
 
     final static void performAction1209(int integerArgument1) {
@@ -116,7 +116,7 @@ final class StartupArchiveLoadStep {
             RichTextLayout.rgbSpriteState0015 = DropTargetWidgetContainer.loadNamedRgbSprite(CachedArchiveSource.resourceArchiveState0011, "button", "benefits", 8192);
             NetworkArchiveRequest.rgbSpriteState0043 = DropTargetWidgetContainer.loadNamedRgbSprite(CachedArchiveSource.resourceArchiveState0011, "signup_text", "benefits", 8192);
             GzipDecompressor.rgbSpriteState0031 = DropTargetWidgetContainer.loadNamedRgbSprite(CachedArchiveSource.resourceArchiveState0011, "menu_text", "benefits", 8192);
-            NetworkSupport002.rgbSpriteState0008 = DropTargetWidgetContainer.loadNamedRgbSprite(CachedArchiveSource.resourceArchiveState0011, "button_frame", "benefits", integerArgument1 ^ 8582);
+            WidgetThemeAndTooltipRenderer.rgbSpriteState0008 = DropTargetWidgetContainer.loadNamedRgbSprite(CachedArchiveSource.resourceArchiveState0011, "button_frame", "benefits", integerArgument1 ^ 8582);
             RenderingSupport003.rgbSpriteState0017 = DropTargetWidgetContainer.loadNamedRgbSprite(CachedArchiveSource.resourceArchiveState0011, "arrow", "benefits", 8192);
             AppletPageNavigation.bitmapFontState0002 = (BitmapFont) ((Object) AccountValidationResult.loadBitmapFontByName("large_font", GameBoardSet.resourceArchiveState0004, CachedArchiveSource.resourceArchiveState0011, (byte) 114, "benefits"));
             MixedSupport013.bitmapFontState0007 = (BitmapFont) ((Object) AccountValidationResult.loadBitmapFontByName("small_font", GameBoardSet.resourceArchiveState0004, CachedArchiveSource.resourceArchiveState0011, (byte) 112, "benefits"));
@@ -154,10 +154,10 @@ final class StartupArchiveLoadStep {
             SoftwareRaster.setRasterBuffer(integerArrayLocal28, integerLocal13, integerLocal14);
             SoftwareRaster.restoreClip(LoginPanel.integerArrayState0055);
             CachedArchiveSource.resourceArchiveState0011 = null;
-            MenuSelectionInput.integerState0753 = 434 + (-NetworkSupport002.rgbSpriteState0008.integerState0258 + RichTextLayout.rgbSpriteState0015.integerState0258) / 2;
-            MixedSupport025.integerState0151 = (RichTextLayout.rgbSpriteState0015.integerState0258 - NetworkSupport002.rgbSpriteState0008.integerState0258) / 2 + 231;
-            SecondaryNodeDequeIterator.integerState0138 = 390 + (-NetworkSupport002.rgbSpriteState0008.integerState0255 + RichTextLayout.rgbSpriteState0015.integerState0255) / 2;
-            MenuSelectionInput.integerState0751 = 390 + (-NetworkSupport002.rgbSpriteState0008.integerState0255 + RichTextLayout.rgbSpriteState0015.integerState0255) / 2;
+            MenuSelectionInput.integerState0753 = 434 + (-WidgetThemeAndTooltipRenderer.rgbSpriteState0008.integerState0258 + RichTextLayout.rgbSpriteState0015.integerState0258) / 2;
+            MixedSupport025.integerState0151 = (RichTextLayout.rgbSpriteState0015.integerState0258 - WidgetThemeAndTooltipRenderer.rgbSpriteState0008.integerState0258) / 2 + 231;
+            SecondaryNodeDequeIterator.integerState0138 = 390 + (-WidgetThemeAndTooltipRenderer.rgbSpriteState0008.integerState0255 + RichTextLayout.rgbSpriteState0015.integerState0255) / 2;
+            MenuSelectionInput.integerState0751 = 390 + (-WidgetThemeAndTooltipRenderer.rgbSpriteState0008.integerState0255 + RichTextLayout.rgbSpriteState0015.integerState0255) / 2;
           }
           if (PlayerBoardUpdateQueue.rgbSpriteState0030 == null) {
             return;
@@ -281,7 +281,7 @@ final class StartupArchiveLoadStep {
             SceneWidget.rgbSpriteState0068.draw(0, 0);
           }
           if (RichTextLayout.rgbSpriteState0015 != null &&
-            null != NetworkSupport002.rgbSpriteState0008) {
+            null != WidgetThemeAndTooltipRenderer.rgbSpriteState0008) {
             RichTextLayout.rgbSpriteState0015.draw(231, 390);
             rgbSpriteLocal10 = NetworkArchiveRequest.rgbSpriteState0043;
             if (MixedSupport109.mixedSupport116State0003.integerState0754 == 0) {
@@ -294,7 +294,7 @@ final class StartupArchiveLoadStep {
             } else {
               stackIntegerLocal2 = 3;
             }
-            integerLocal35 = (MixedSupport051.computeInteger0603(stackIntegerLocal1 << stackIntegerLocal2, (byte) -122) * 40 >> 16) + 40;
+            integerLocal35 = (MixedSupport051.getFixedPointSine(stackIntegerLocal1 << stackIntegerLocal2, (byte) -122) * 40 >> 16) + 40;
             if (integerLocal35 > 0) {
               RichTextLayout.rgbSpriteState0015.drawAdditive(230, 389, integerLocal35);
               RichTextLayout.rgbSpriteState0015.drawAdditive(232, 389, integerLocal35);
@@ -311,7 +311,7 @@ final class StartupArchiveLoadStep {
             LobbySocialTabs.drawMembershipBenefitsButton(stackIntegerLocal3, stackIntegerLocal4, stackBooleanLocal5, 40);
           }
           if (null != RichTextLayout.rgbSpriteState0015 &&
-            NetworkSupport002.rgbSpriteState0008 != null) {
+            WidgetThemeAndTooltipRenderer.rgbSpriteState0008 != null) {
             RichTextLayout.rgbSpriteState0015.draw(434, 390);
             GzipDecompressor.rgbSpriteState0031.draw(0, 0);
             if (MixedSupport109.mixedSupport116State0003.integerState0754 == 1) {
@@ -328,7 +328,7 @@ final class StartupArchiveLoadStep {
             MixedSupport073.rgbSpriteState0028.draw(586, integerLocal11);
             if (integerLocal11 < MixedSupport101.integerState0590 &&
               integerLocal11 + RenderingSupport003.rgbSpriteState0017.integerState0255 > MixedSupport101.integerState0590) {
-              integerLocal36 = (40 * MixedSupport051.computeInteger0603(AccountDialogAndChatSupport.integerState0682 << 4, (byte) -122) >> 16) + 40;
+              integerLocal36 = (40 * MixedSupport051.getFixedPointSine(AccountDialogAndChatSupport.integerState0682 << 4, (byte) -122) >> 16) + 40;
               if (0 < integerLocal36) {
                 if (HashNode.integerState0069 > 269 - RenderingSupport003.rgbSpriteState0017.integerState0258 &&
                   HashNode.integerState0069 < 269) {
@@ -362,7 +362,7 @@ final class StartupArchiveLoadStep {
         }
     }
 
-    final static void performAction1210(ResourceArchive resourceArchiveArgument1, int integerArgument2) {
+    final static void loadStartupLogoMeshesAndMaterials(ResourceArchive resourceArchiveArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         VertexMesh mixedSupport138Local3 = null;
@@ -383,11 +383,11 @@ final class StartupArchiveLoadStep {
           cipherPacketBufferLocal8 = cipherPacketBufferLocal6;
           integerLocal1 = cipherPacketBufferLocal8.readUnsignedByte((byte) -124);
           cipherPacketBufferLocal8.beginBitAccess((byte) -108);
-          MixedSupport073.clientExceptionArrayState0001 = ReturnedShape.computeClientExceptionArray1431(122, cipherPacketBufferLocal8);
+          MixedSupport073.clientExceptionArrayState0001 = ReturnedShape.decodeStartupLogoMaterials(122, cipherPacketBufferLocal8);
           NameSuggestionsPanel.integerArrayArrayState0006 = new int[integerLocal1][];
           ContextualClientException.mixedSupport138ArrayState0001 = new VertexMesh[integerLocal1];
           for (integerLocal2 = 0; integerLocal2 < integerLocal1; integerLocal2++) {
-            ContextualClientException.mixedSupport138ArrayState0001[integerLocal2] = MixedSupport133.computeMixedSupport1381681(-128, cipherPacketBufferLocal6);
+            ContextualClientException.mixedSupport138ArrayState0001[integerLocal2] = MixedSupport133.decodePackedLogoMesh(-128, cipherPacketBufferLocal6);
           }
           cipherPacketBufferLocal8.endBitAccess((byte) -124);
           if (integerArgument2 >= -1) {

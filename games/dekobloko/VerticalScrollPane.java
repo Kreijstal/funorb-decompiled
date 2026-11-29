@@ -208,7 +208,7 @@ final class VerticalScrollPane extends SceneWidget {
                 ContentTransitionDialog.performAction0184((String) null, (String) null, MixedSupport145.stringState0608, (byte) 90, 2, 0);
                 stringLocal14 = (String) null;
                 stringLocal13 = (String) null;
-                ContentTransitionDialog.performAction0184((String) null, (String) null, MixedSupport132.stringState0571, (byte) 69, 2, 0);
+                ContentTransitionDialog.performAction0184((String) null, (String) null, GameConnectionStage.stringState0571, (byte) 69, 2, 0);
                 BufferedSocket.performAction1371((byte) 94);
               } else {
                 integerLocal5 = TextHotspotBounds.integerState0585;
@@ -253,7 +253,7 @@ final class VerticalScrollPane extends SceneWidget {
           stringLocal29 = stringLocal17;
           if (TextHotspotBounds.integerState0585 == 2) {
             charSequenceLocal21 = (CharSequence) ((Object) MixedSupport029.stringState0149);
-            stringLocal19 = NodeHashTableIterator.substituteIndexedPlaceholders(94, NetworkSupport009.stringState0388, new String[]{StrongObjectCacheEntry.computeString1621(charSequenceLocal21, true)});
+            stringLocal19 = NodeHashTableIterator.substituteIndexedPlaceholders(94, ArchiveHandshakeAndRasterSupport.stringState0388, new String[]{StrongObjectCacheEntry.computeString1621(charSequenceLocal21, true)});
             stringLocal7 = NodeHashTableIterator.substituteIndexedPlaceholders(108, CacheWorkQueue.stringState0266, new String[]{stringLocal15});
             integerLocal8 = LevelProgressUpdate.bitmapFontState0013.stringWidth(stringLocal19);
             integerLocal9 = LevelProgressUpdate.bitmapFontState0013.stringWidth(stringLocal7);

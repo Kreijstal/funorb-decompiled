@@ -4,7 +4,7 @@
 import java.io.*;
 
 abstract class DebouncedFieldValidator implements FieldValidator {
-    static MixedSupport132 mixedSupport132State0001;
+    static GameConnectionStage mixedSupport132State0001;
     static String stringState0038;
     private long longState0001;
     static PacketBuffer packetBufferState0001;
@@ -27,7 +27,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         RuntimeException caughtExceptionLocal6 = null;
         try {
           if (integerArgument2 != -2147483648) {
-            mixedSupport132State0001 = (MixedSupport132) null;
+            mixedSupport132State0001 = (GameConnectionStage) null;
           }
           stackBooleanLocal2 = resourceArchiveArgument1.tryLoadAllGroups(false);
           return stackBooleanLocal2;
@@ -334,6 +334,6 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     static {
         stringState0038 = "Players";
-        mixedSupport132State0001 = new MixedSupport132();
+        mixedSupport132State0001 = new GameConnectionStage();
     }
 }

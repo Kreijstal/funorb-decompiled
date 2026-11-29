@@ -19,7 +19,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException caughtExceptionLocal7 = null;
         try {
           if (this.getValidationStatus(stringArgument1, (byte) -40) == ReturnedShapeUpdate.validationStatusState0005) {
-            stackStringLocal2 = MixedSupport132.stringState0570;
+            stackStringLocal2 = GameConnectionStage.stringState0570;
             return stackStringLocal2;
           }
           if (byteArgument2 == -11) {

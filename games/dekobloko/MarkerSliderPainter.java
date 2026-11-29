@@ -14,7 +14,7 @@ final class MarkerSliderPainter implements WidgetRenderer {
     static RgbSprite rgbSpriteState0046;
     private int integerState0660;
 
-    final static void performAction1368(byte byteArgument1) {
+    final static void storeClientRandomSeed(byte byteArgument1) {
         try {
           Exception exceptionLocal1 = null;
           Throwable caughtExceptionLocal2 = null;
@@ -78,7 +78,7 @@ final class MarkerSliderPainter implements WidgetRenderer {
         renderingSupport007Local7.integerState0368 = 500;
         renderingSupport007Local7.integerState0374 = 70;
         renderingSupport007Local7.integerState0375 = 76;
-        renderingSupport007Local7.initializeMenuSelection(MixedSupport036.integerState0222, booleanArgument2, -129);
+        renderingSupport007Local7.initializeMenuSelection(ClientPlatformUtilities.integerState0222, booleanArgument2, -129);
         if (integerArgument1 <= -3) {
           return renderingSupport007Local7;
         }
@@ -148,7 +148,7 @@ final class MarkerSliderPainter implements WidgetRenderer {
         stringState0453 = null;
     }
 
-    final static String computeString1370(byte[] byteArrayArgument1, int integerArgument2) {
+    final static String decodeCp1252Bytes(byte[] byteArrayArgument1, int integerArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         String stackStringLocal2 = null;
         RuntimeException stackRuntimeExceptionLocal3 = null;

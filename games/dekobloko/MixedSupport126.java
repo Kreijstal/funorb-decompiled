@@ -24,7 +24,7 @@ final class MixedSupport126 {
         integerLocal6 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           integerLocal1 = 0;
-          integerLocal2 = MixedSupport036.integerState0221;
+          integerLocal2 = ClientPlatformUtilities.integerState0221;
           while (EditableTextField.stringArrayState0039.length > integerLocal1) {
             integerLocal3 = MixedSupport066.integerArrayState0119[integerLocal1];
             if (integerLocal3 >= 0) {

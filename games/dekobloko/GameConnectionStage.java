@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport132 {
+final class GameConnectionStage {
     static String stringState0570;
     static int integerState0821;
     static String stringState0571;
@@ -57,7 +57,7 @@ final class MixedSupport132 {
         }
     }
 
-    final static int computeInteger1674(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final static int multiplyFixedPoint16(int integerArgument1, int integerArgument2, int integerArgument3) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -71,11 +71,11 @@ final class MixedSupport132 {
         return 84;
     }
 
-    final boolean computeBoolean1676(int integerArgument1) {
+    final boolean isActiveGameConnectionPhase(int integerArgument1) {
         if (integerArgument1 != 22277) {
           return false;
         }
-        if (this == MixedSupport087.mixedSupport132State0007) {
+        if (this == MusicTrackPlayback.mixedSupport132State0007) {
           return true;
         }
         if (this == ArchiveProvider.mixedSupport132State0008) {

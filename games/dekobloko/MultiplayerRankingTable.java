@@ -147,7 +147,7 @@ final class MultiplayerRankingTable extends HashNode {
             if (sceneWidgetPart012Local26.nodeDequeState0034 == null) {
               sceneWidgetPart012Local26.sceneWidgetState0122 = new SceneWidget(0L, AbstractSprite.sceneWidgetState0040);
               sceneWidgetPart012Local26.addChild(sceneWidgetPart012Local26.sceneWidgetState0122, -16834);
-              sceneWidgetPart012Local26.sceneWidgetState0121 = new SceneWidget(0L, MixedSupport036.sceneWidgetState0027);
+              sceneWidgetPart012Local26.sceneWidgetState0121 = new SceneWidget(0L, ClientPlatformUtilities.sceneWidgetState0027);
               if (ChatHistoryAndReportState.booleanState0133) {
                 sceneWidgetPart012Local26.addChild(sceneWidgetPart012Local26.sceneWidgetState0121, -16834);
               }
@@ -230,7 +230,7 @@ final class MultiplayerRankingTable extends HashNode {
               } else {
                 if (sceneWidgetPart012Local26.booleanState0189) {
                   sceneWidgetPart012Local26.sceneWidgetState0122.stringState0598 = NodeHashTableIterator.substituteIndexedPlaceholders(116, PlayerBoardUpdateQueue.stringState0325, new String[]{stringLocal34});
-                  sceneWidgetPart012Local26.sceneWidgetState0120.stringState0598 = MixedSupport036.stringState0167;
+                  sceneWidgetPart012Local26.sceneWidgetState0120.stringState0598 = ClientPlatformUtilities.stringState0167;
                 } else {
                   if (!sceneWidgetPart012Local26.booleanState0187) {
                     sceneWidgetPart012Local26.sceneWidgetState0124.stringState0598 = DefaultTextWidgetRenderer.stringState0003;
@@ -336,7 +336,7 @@ final class MultiplayerRankingTable extends HashNode {
                         }
                       }
                     } else {
-                      objectLocal55 = NodeHashTableIterator.substituteIndexedPlaceholders(90, MixedSupport046.stringState0195, new String[]{null, Integer.toString(integerLocal18)});
+                      objectLocal55 = NodeHashTableIterator.substituteIndexedPlaceholders(90, StartupLogoAndNoticeState.stringState0195, new String[]{null, Integer.toString(integerLocal18)});
                     }
                   } else {
                     integerLocal41 = -sceneWidgetPart012Local26.integerState0784 + integerLocal19;
@@ -533,7 +533,7 @@ final class MultiplayerRankingTable extends HashNode {
         int integerLocal23;
         integerLocal21 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          integerLocal10 = MixedSupport036.integerState0221;
+          integerLocal10 = ClientPlatformUtilities.integerState0221;
           integerLocal12 = 0;
           if (StatefulWidgetPainter.integerState0054 == 2) {
             longLocal13 = MixedSupport062.correctedCurrentTimeMillis(4) - MixedSupport024.longState0007;

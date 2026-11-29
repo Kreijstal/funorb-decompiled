@@ -10,10 +10,10 @@ final class ClientThemeSetup {
     static String stringState0048;
     static String stringState0049;
 
-    final static NetworkSupport002 getSharedUiTheme(boolean booleanArgument1) {
+    final static WidgetThemeAndTooltipRenderer getSharedUiTheme(boolean booleanArgument1) {
         if (LobbyGameContextSupport.networkSupport002State0002 == null) {
-          LobbyGameContextSupport.networkSupport002State0002 = new NetworkSupport002();
-          LobbyGameContextSupport.networkSupport002State0002.performAction0179(13421772, MenuBackgroundState.bitmapFontState0015);
+          LobbyGameContextSupport.networkSupport002State0002 = new WidgetThemeAndTooltipRenderer();
+          LobbyGameContextSupport.networkSupport002State0002.initializeWidgetTheme(13421772, MenuBackgroundState.bitmapFontState0015);
           LobbyGameContextSupport.networkSupport002State0002.integerState0086 = 14;
           LobbyGameContextSupport.networkSupport002State0002.bitmapFontState0008 = InterfaceSpriteThemeBuilder.bitmapFontState0006;
           LobbyGameContextSupport.networkSupport002State0002.integerState0081 = 0;
@@ -39,7 +39,7 @@ final class ClientThemeSetup {
         int integerLocal1 = -115 / ((byteArgument1 + 42) / 57);
     }
 
-    final static void performAction0141(int integerArgument1) {
+    final static void initializeLogoGammaTable(int integerArgument1) {
         int integerLocal1 = 0;
         double doubleLocal2 = 0.0;
         int integerLocal3 = 0;
@@ -52,7 +52,7 @@ final class ClientThemeSetup {
           RasterViewport.syncRasterClip();
           LobbyPanelRenderer.integerArrayState0023 = new int[260];
           if (integerArgument1 > -113) {
-            ClientThemeSetup.performAction0141(-59);
+            ClientThemeSetup.initializeLogoGammaTable(-59);
           }
           QuickChatPhrase.integerState0503 = 11;
           for (integerLocal1 = 0; 256 > integerLocal1; integerLocal1++) {

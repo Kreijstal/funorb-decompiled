@@ -67,7 +67,7 @@ final class AccountValidationRequest {
         }
         boolean frameRemainderLocal2 = true;
         if (ContentTransitionDialog.integerState0091 >= 20 &&
-          ResizableModalDialog.computeBoolean1556((byte) 124) && (!(GameDomainSupport001.integerState0052 > 0) ||
+          ResizableModalDialog.computeBoolean1556((byte) 124) && (!(LobbyAssetsAndLogoEffects.integerState0052 > 0) ||
           FunOrbClient.computeBoolean0115((byte) 31))) {
           stackBooleanLocal1 = false;
           frameRemainderLocal2 = false;

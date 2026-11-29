@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MixedSupport079 {
-    static MixedSupport132 mixedSupport132State0006;
+    static GameConnectionStage mixedSupport132State0006;
 
     final static void performAction1002(boolean booleanArgument1, int integerArgument2, int integerArgument3) {
         int integerLocal1;
@@ -89,7 +89,7 @@ final class MixedSupport079 {
         if (byteArgument2 <= -12) {
           return true;
         }
-        mixedSupport132State0006 = (MixedSupport132) null;
+        mixedSupport132State0006 = (GameConnectionStage) null;
         return true;
     }
 
@@ -226,7 +226,7 @@ final class MixedSupport079 {
     public static void clearStaticReferences(int integerArgument1) {
         mixedSupport132State0006 = null;
         if (integerArgument1 < 29) {
-          mixedSupport132State0006 = (MixedSupport132) null;
+          mixedSupport132State0006 = (GameConnectionStage) null;
         }
     }
 
@@ -235,10 +235,10 @@ final class MixedSupport079 {
           return;
         }
         MixedSupport033.drawLobbyPanelsAndChat(2, booleanArgument2);
-        MixedSupport036.performAction0507(integerArgument1 + 6, booleanArgument2);
+        ClientPlatformUtilities.performAction0507(integerArgument1 + 6, booleanArgument2);
     }
 
     static {
-        mixedSupport132State0006 = new MixedSupport132();
+        mixedSupport132State0006 = new GameConnectionStage();
     }
 }

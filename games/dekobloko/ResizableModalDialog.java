@@ -207,7 +207,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           integerLocal22++;
         }
         PlayerNameAvailabilityValidator.rgbSpriteState0025.draw(-90 + (integerArgument3 + this.integerState0107), 10 + integerArgument2);
-        IntrusiveNodeHashTable.performAction1110(NetworkSupport002.rgbSpriteArrayState0003, -10 + this.integerState0107, integerArgument2 + 35, -1, 5 + integerArgument3);
+        IntrusiveNodeHashTable.performAction1110(WidgetThemeAndTooltipRenderer.rgbSpriteArrayState0003, -10 + this.integerState0107, integerArgument2 + 35, -1, 5 + integerArgument3);
         IntrusiveNodeHashTable.performAction1110(ValidationStatusIcon.rgbSpriteArrayState0013, this.integerState0107, integerArgument2 + (this.integerState0108 - 22), -1, integerArgument3);
         integerLocal15 = this.integerState0108 - 79;
         integerLocal17 = 169;

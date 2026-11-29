@@ -6,7 +6,7 @@ final class MixedSupport133 {
     static String stringState0573;
     static String stringState0574;
 
-    final static void performAction1677(byte byteArgument1) {
+    final static void clearActiveGameSessions(byte byteArgument1) {
         ComponentContainer.gameSessionState0002 = null;
         int integerLocal1 = -59 / ((-91 - byteArgument1) / 32);
         UiComponent.gameSessionState0001 = null;
@@ -196,7 +196,7 @@ final class MixedSupport133 {
         return false;
     }
 
-    final static VertexMesh computeMixedSupport1381681(int integerArgument1, CipherPacketBuffer cipherPacketBufferArgument2) {
+    final static VertexMesh decodePackedLogoMesh(int integerArgument1, CipherPacketBuffer cipherPacketBufferArgument2) {
         int integerLocal1 = 0;
         VertexMesh stackMixedSupport138Local2 = null;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -220,7 +220,7 @@ final class MixedSupport133 {
           integerLocal9 = MouseInput.computeBoolean1804(cipherPacketBufferArgument2, (byte) -127) ? 1 : 0;
           if (integerArgument1 != -128) {
             cipherPacketBufferLocal14 = (CipherPacketBuffer) null;
-            MixedSupport133.computeMixedSupport1381681(36, (CipherPacketBuffer) null);
+            MixedSupport133.decodePackedLogoMesh(36, (CipherPacketBuffer) null);
           }
           integerLocal10 = MouseInput.computeBoolean1804(cipherPacketBufferArgument2, (byte) -112) ? 1 : 0;
           mixedSupport138Local11 = new VertexMesh();
@@ -253,7 +253,7 @@ final class MixedSupport133 {
             mixedSupport138Local11.shortArrayState0012 = MixedSupport134.computeShortArray1684(cipherPacketBufferArgument2, true, mixedSupport138Local11.shortArrayState0012, 16);
           }
           if (MouseInput.computeBoolean1804(cipherPacketBufferArgument2, (byte) -115)) {
-            mixedSupport138Local11.byteArrayState0033 = LoginPanel.computeByteArray0623((byte) 5, mixedSupport138Local11.byteArrayState0033, 16, cipherPacketBufferArgument2);
+            mixedSupport138Local11.byteArrayState0033 = LoginPanel.readPackedByteArray((byte) 5, mixedSupport138Local11.byteArrayState0033, 16, cipherPacketBufferArgument2);
             integerLocal12 = 0;
             for (integerLocal1 = 0; mixedSupport138Local11.byteArrayState0033.length > integerLocal1; integerLocal1++) {
               if (integerLocal12 < (mixedSupport138Local11.byteArrayState0033[integerLocal1] & 255)) {

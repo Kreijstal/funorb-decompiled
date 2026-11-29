@@ -9,7 +9,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
     static ResourceArchive resourceArchiveState0016;
     static RgbSprite[] rgbSpriteArrayState0021;
     static String stringState0424;
-    static MixedSupport132 mixedSupport132State0009;
+    static GameConnectionStage mixedSupport132State0009;
     static boolean booleanState0134;
     static String stringState0425;
     static String stringState0426;
@@ -68,7 +68,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
           }
           MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
-          MixedSupport121.sceneWidgetState0117.integerState0893 = MixedSupport036.sceneWidgetState0028.integerState0893;
+          MixedSupport121.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
           if (DelayedInboundPacket.integerState0064 > 0) {
             VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
           }
@@ -95,7 +95,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
               }
               MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
-              MixedSupport121.sceneWidgetState0117.integerState0893 = MixedSupport036.sceneWidgetState0028.integerState0893;
+              MixedSupport121.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
               if (DelayedInboundPacket.integerState0064 > 0) {
                 VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
               }
@@ -119,7 +119,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
               }
               MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
-              MixedSupport121.sceneWidgetState0117.integerState0893 = MixedSupport036.sceneWidgetState0028.integerState0893;
+              MixedSupport121.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
               if (DelayedInboundPacket.integerState0064 > 0) {
                 VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
               }
@@ -157,7 +157,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
                   QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
                 }
                 MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
-                MixedSupport121.sceneWidgetState0117.integerState0893 = MixedSupport036.sceneWidgetState0028.integerState0893;
+                MixedSupport121.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
                 if (DelayedInboundPacket.integerState0064 > 0) {
                   VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
                 }
@@ -191,7 +191,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
               QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
             }
             MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
-            MixedSupport121.sceneWidgetState0117.integerState0893 = MixedSupport036.sceneWidgetState0028.integerState0893;
+            MixedSupport121.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
             if (DelayedInboundPacket.integerState0064 > 0) {
               VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
             }
@@ -214,7 +214,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             if (integerArgument8 > ~GuestPlayConfirmationForm.integerState0437) {
               QuickChatParameterKind.performAction1386(booleanArgument5, integerArgument10, booleanArgument6, (byte) -8);
               MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
-              MixedSupport121.sceneWidgetState0117.integerState0893 = MixedSupport036.sceneWidgetState0028.integerState0893;
+              MixedSupport121.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
               if (DelayedInboundPacket.integerState0064 > 0) {
                 VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
               }
@@ -233,7 +233,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
               }
             } else {
               MixedSupport121.sceneWidgetState0117.integerState0916 = 1;
-              MixedSupport121.sceneWidgetState0117.integerState0893 = MixedSupport036.sceneWidgetState0028.integerState0893;
+              MixedSupport121.sceneWidgetState0117.integerState0893 = ClientPlatformUtilities.sceneWidgetState0028.integerState0893;
               if (DelayedInboundPacket.integerState0064 > 0) {
                 VertexMesh.performAction1722(integerArgument10, booleanArgument5, booleanArgument6, 48);
               }

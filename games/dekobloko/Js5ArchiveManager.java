@@ -76,7 +76,7 @@ final class Js5ArchiveManager {
         if (byteArrayLocal4.length != 65) {
           throw new RuntimeException();
         }
-        byteArrayLocal11 = MixedSupport132.whirlpoolDigest(0, packetBufferLocal7.payload, 5, packetBufferLocal7.position - (byteArrayLocal10.length + 5));
+        byteArrayLocal11 = GameConnectionStage.whirlpoolDigest(0, packetBufferLocal7.payload, 5, packetBufferLocal7.position - (byteArrayLocal10.length + 5));
         for (integerLocal1 = 0; integerLocal1 < 64; integerLocal1++) {
           if (byteArrayLocal11[integerLocal1] != byteArrayLocal4[integerLocal1 + 1]) {
             throw new RuntimeException();

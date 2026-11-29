@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class NetworkSupport002 {
+final class WidgetThemeAndTooltipRenderer {
     int integerState0081;
     static RgbSprite rgbSpriteState0008;
     int integerState0082;
@@ -47,7 +47,7 @@ final class NetworkSupport002 {
           Throwable caughtExceptionLocal8 = null;
           try {
             if (PlatformService.stringState0171.startsWith("win") &&
-              MixedSupport036.openHttpUrlOnWindows((byte) -19, stringArgument2)) {
+              ClientPlatformUtilities.openHttpUrlOnWindows((byte) -19, stringArgument2)) {
               return;
             }
             try {
@@ -88,7 +88,7 @@ final class NetworkSupport002 {
         }
     }
 
-    final void performAction0179(int integerArgument1, BitmapFont bitmapFontArgument2) {
+    final void initializeWidgetTheme(int integerArgument1, BitmapFont bitmapFontArgument2) {
         DefaultTextWidgetRenderer mixedSupport001Local1 = null;
         StatefulWidgetPainter mixedSupport009Local2 = null;
         RgbSprite[] rgbSpriteArrayLocal3 = null;
@@ -184,7 +184,7 @@ final class NetworkSupport002 {
         }
     }
 
-    private final void performAction0178(int integerArgument1, String stringArgument2, int integerArgument3, int integerArgument4) {
+    private final void drawSingleLineTooltip(int integerArgument1, String stringArgument2, int integerArgument3, int integerArgument4) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;
@@ -231,7 +231,7 @@ final class NetworkSupport002 {
         SoftwareRaster.drawLine(integerArgument3, integerArgument2, integerArgument1, integerArgument6, integerArgument4);
     }
 
-    private final void performAction0177(int integerArgument1, int integerArgument2, String stringArgument3, int integerArgument4) {
+    private final void drawWrappedTooltip(int integerArgument1, int integerArgument2, String stringArgument3, int integerArgument4) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;
@@ -313,11 +313,11 @@ final class NetworkSupport002 {
         }
     }
 
-    public NetworkSupport002() {
+    public WidgetThemeAndTooltipRenderer() {
         this.booleanState0012 = true;
     }
 
-    final void performAction0180(String stringArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final void drawTooltip(String stringArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         RuntimeException runtimeExceptionLocal1 = null;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -325,9 +325,9 @@ final class NetworkSupport002 {
         RuntimeException caughtExceptionLocal5 = null;
         try {
           if (!this.booleanState0012) {
-            this.performAction0178(integerArgument2 ^ -55, stringArgument1, integerArgument4, integerArgument3);
+            this.drawSingleLineTooltip(integerArgument2 ^ -55, stringArgument1, integerArgument4, integerArgument3);
           } else {
-            this.performAction0177(integerArgument4, 16521, stringArgument1, integerArgument3);
+            this.drawWrappedTooltip(integerArgument4, 16521, stringArgument1, integerArgument3);
           }
           if (integerArgument2 == -1) {
             return;

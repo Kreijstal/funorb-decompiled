@@ -26,11 +26,11 @@ final class ArchiveRequestManager extends ArchiveRequest {
         stringState0156 = null;
         if (!booleanArgument1) {
           java.awt.Component componentLocal1 = (java.awt.Component) null;
-          ArchiveRequestManager.computeFramebuffer0466(-15, (byte) 51, -90, (java.awt.Component) null);
+          ArchiveRequestManager.createComponentFramebuffer(-15, (byte) 51, -90, (java.awt.Component) null);
         }
     }
 
-    final static Framebuffer computeFramebuffer0466(int integerArgument1, byte byteArgument2, int integerArgument3, java.awt.Component componentArgument4) {
+    final static Framebuffer createComponentFramebuffer(int integerArgument1, byte byteArgument2, int integerArgument3, java.awt.Component componentArgument4) {
         try {
           Class classLocal1 = null;
           Throwable throwableLocal2 = null;

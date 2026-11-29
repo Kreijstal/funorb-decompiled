@@ -115,8 +115,8 @@ abstract class ObjectCacheEntry extends DualNode {
               for (integerLocal1 = 0; integerLocal1 < QuickChatPhraseArchive.integerState0759; integerLocal1++) {
                 LabeledWidgetContainer.cipherPacketBufferState0001.payload[integerLocal1] = renderingSupport001Local9.byteArrayState0003[integerLocal1];
               }
-              GuestPlayConfirmationForm.integerState0438 = GameDomainSupport001.integerState0051;
-              GameDomainSupport001.integerState0051 = ComponentContainer.integerState0378;
+              GuestPlayConfirmationForm.integerState0438 = LobbyAssetsAndLogoEffects.integerState0051;
+              LobbyAssetsAndLogoEffects.integerState0051 = ComponentContainer.integerState0378;
               ComponentContainer.integerState0378 = HashNode.integerState0070;
               HashNode.integerState0070 = renderingSupport001Local9.integerState0063;
               return true;
@@ -139,8 +139,8 @@ abstract class ObjectCacheEntry extends DualNode {
               return false;
             }
             if (MixedSupport126.integerState0792 == 0) {
-              GuestPlayConfirmationForm.integerState0438 = GameDomainSupport001.integerState0051;
-              GameDomainSupport001.integerState0051 = ComponentContainer.integerState0378;
+              GuestPlayConfirmationForm.integerState0438 = LobbyAssetsAndLogoEffects.integerState0051;
+              LobbyAssetsAndLogoEffects.integerState0051 = ComponentContainer.integerState0378;
               ComponentContainer.integerState0378 = HashNode.integerState0070;
               HashNode.integerState0070 = CheckboxWidget.integerState0150;
               CheckboxWidget.integerState0150 = -1;

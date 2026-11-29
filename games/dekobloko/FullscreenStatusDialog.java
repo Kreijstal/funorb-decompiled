@@ -340,7 +340,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         renderingSupport007Local8.integerState0368 = 500;
         renderingSupport007Local8.integerState0374 = 70;
         renderingSupport007Local8.integerState0375 = 76;
-        renderingSupport007Local8.initializeMenuSelection(MixedSupport036.integerState0222, booleanArgument2, -129);
+        renderingSupport007Local8.initializeMenuSelection(ClientPlatformUtilities.integerState0222, booleanArgument2, -129);
         int integerLocal12 = -87 % ((19 - byteArgument1) / 60);
         return renderingSupport007Local8;
     }
@@ -348,8 +348,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     final static void performAction0697(byte byteArgument1, RgbSprite[] rgbSpriteArrayArgument2) {
         try {
           int integerLocal1 = -81 / ((-23 - byteArgument1) / 37);
-          MixedSupport021.rgbSpriteArrayState0008 = rgbSpriteArrayArgument2;
-          if (MixedSupport021.rgbSpriteArrayState0008 != null &&
+          ContactListState.rgbSpriteArrayState0008 = rgbSpriteArrayArgument2;
+          if (ContactListState.rgbSpriteArrayState0008 != null &&
             rgbSpriteArrayArgument2.length < 3) {
             throw new IllegalArgumentException("");
           }
@@ -366,7 +366,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         if (AccountValidationRequest.networkSupport003State0003.pollNetwork((byte) -56)) {
           return 0;
         }
-        return NetworkSupport009.computeInteger1184(0);
+        return ArchiveHandshakeAndRasterSupport.pollArchiveSocketHandshake(0);
     }
 
     FullscreenStatusDialog(ModalDialogHost uiComponentPart016Argument1, FullscreenNoticeType mixedSupport080Argument2) {
@@ -390,9 +390,9 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 objectLocal1 = TextFieldValidator.stringState0634;
               }
             } else {
-              if (MixedSupport046.mixedSupport080State0001 == mixedSupport080Argument2) {
+              if (StartupLogoAndNoticeState.mixedSupport080State0001 == mixedSupport080Argument2) {
                 this.integerState0108 = this.integerState0108 + 30;
-                objectLocal1 = MixedSupport046.stringState0197;
+                objectLocal1 = StartupLogoAndNoticeState.stringState0197;
               }
             }
           } else {

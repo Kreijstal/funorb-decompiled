@@ -282,7 +282,7 @@ final class QuickChatCategoryArchive {
         }
     }
 
-    final static void performAction0471(byte byteArgument1, ResourceArchive resourceArchiveArgument2) {
+    final static void loadStartupLogoFinalFrame(byte byteArgument1, ResourceArchive resourceArchiveArgument2) {
         RuntimeException runtimeException = null;
         RgbSprite rgbSpriteLocal2 = null;
         int integerLocal3 = 0;

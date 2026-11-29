@@ -66,7 +66,7 @@ abstract class ArchiveRequest extends DualNode {
             integerLocal10 = TextHotspotBounds.integerState0585;
             integerLocal11 = 0;
             if (integerLocal10 == 2) {
-              stringLocal8 = NodeHashTableIterator.substituteIndexedPlaceholders(81, NetworkSupport009.stringState0388, new String[]{MixedSupport029.stringState0149});
+              stringLocal8 = NodeHashTableIterator.substituteIndexedPlaceholders(81, ArchiveHandshakeAndRasterSupport.stringState0388, new String[]{MixedSupport029.stringState0149});
               stringLocal12 = NodeHashTableIterator.substituteIndexedPlaceholders(125, CacheWorkQueue.stringState0266, new String[]{stringLocal6});
               integerLocal11 = -485 + ContextualClientException.sceneWidgetState0057.integerState0896 + AccountCreationResultPanel.sceneWidgetState0150.integerState0896 - (-LevelProgressUpdate.bitmapFontState0013.stringWidth(stringLocal12) + LevelProgressUpdate.bitmapFontState0013.stringWidth(stringLocal8));
               if (0 > integerLocal11) {

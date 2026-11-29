@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport050 extends MixedSupport024 {
+final class ChatHistorySupport extends MixedSupport024 {
     static String stringState0208;
     static int integerState0265;
     static boolean booleanState0064;
 
-    final static void performAction0596(int integerArgument1, int integerArgument2) {
+    final static void initializeChatHistory(int integerArgument1, int integerArgument2) {
         FullscreenCanvas.integerArrayState0198 = new int[3];
         ComponentContainer.integerState0376 = integerArgument2;
         ChatHistoryAndReportState.mixedSupport056ArrayState0001 = new ChatMessage[integerArgument2 * 15];
@@ -18,11 +18,11 @@ final class MixedSupport050 extends MixedSupport024 {
         ChatHistoryState.integerState0317 = 0;
     }
 
-    private MixedSupport050(BitmapFont bitmapFontArgument1, int integerArgument2) {
+    private ChatHistorySupport(BitmapFont bitmapFontArgument1, int integerArgument2) {
         super(bitmapFontArgument1, integerArgument2);
     }
 
-    MixedSupport050(int integerArgument1) {
+    ChatHistorySupport(int integerArgument1) {
         this(MenuBackgroundState.bitmapFontState0015, integerArgument1);
     }
 

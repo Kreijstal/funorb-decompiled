@@ -5,8 +5,8 @@ import java.util.*;
 
 final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.ImageProducer, java.awt.image.ImageObserver {
     private java.awt.image.ColorModel colorModelState0001;
-    static MixedSupport132 mixedSupport132State0011;
-    static MixedSupport132 mixedSupport132State0012;
+    static GameConnectionStage mixedSupport132State0011;
+    static GameConnectionStage mixedSupport132State0012;
     private java.awt.image.ImageConsumer imageConsumerState0001;
     static String stringState0616;
     static BitmapFont bitmapFontState0021;
@@ -147,27 +147,27 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (integerArgument2 > integerArgument12) {
           if (integerArgument9 > integerArgument2) {
-            NetworkSupport009.performAction1182(integerArgument4, integerArgument8, integerArgument14, integerArgument2, integerArgument5, integerArgument15, integerArgument16, (byte) -105, integerArgument10, integerArgument11, integerArgument3, integerArgument12, SoftwareRaster.integerArrayState0063, integerArgument7, integerArgument9, integerArgument6, integerArgument1);
+            ArchiveHandshakeAndRasterSupport.performAction1182(integerArgument4, integerArgument8, integerArgument14, integerArgument2, integerArgument5, integerArgument15, integerArgument16, (byte) -105, integerArgument10, integerArgument11, integerArgument3, integerArgument12, SoftwareRaster.integerArrayState0063, integerArgument7, integerArgument9, integerArgument6, integerArgument1);
           } else {
             if (integerArgument9 > integerArgument12) {
-              NetworkSupport009.performAction1182(integerArgument10, integerArgument7, integerArgument14, integerArgument9, integerArgument15, integerArgument5, integerArgument11, (byte) -101, integerArgument4, integerArgument16, integerArgument3, integerArgument12, SoftwareRaster.integerArrayState0063, integerArgument8, integerArgument2, integerArgument6, integerArgument1);
+              ArchiveHandshakeAndRasterSupport.performAction1182(integerArgument10, integerArgument7, integerArgument14, integerArgument9, integerArgument15, integerArgument5, integerArgument11, (byte) -101, integerArgument4, integerArgument16, integerArgument3, integerArgument12, SoftwareRaster.integerArrayState0063, integerArgument8, integerArgument2, integerArgument6, integerArgument1);
             } else {
-              NetworkSupport009.performAction1182(integerArgument10, integerArgument1, integerArgument11, integerArgument12, integerArgument3, integerArgument5, integerArgument14, (byte) -120, integerArgument6, integerArgument16, integerArgument15, integerArgument9, SoftwareRaster.integerArrayState0063, integerArgument8, integerArgument2, integerArgument4, integerArgument7);
+              ArchiveHandshakeAndRasterSupport.performAction1182(integerArgument10, integerArgument1, integerArgument11, integerArgument12, integerArgument3, integerArgument5, integerArgument14, (byte) -120, integerArgument6, integerArgument16, integerArgument15, integerArgument9, SoftwareRaster.integerArrayState0063, integerArgument8, integerArgument2, integerArgument4, integerArgument7);
             }
           }
         } else {
           if (integerArgument12 < integerArgument9) {
-            NetworkSupport009.performAction1182(integerArgument4, integerArgument1, integerArgument16, integerArgument12, integerArgument3, integerArgument15, integerArgument14, (byte) -52, integerArgument6, integerArgument11, integerArgument5, integerArgument2, SoftwareRaster.integerArrayState0063, integerArgument7, integerArgument9, integerArgument10, integerArgument8);
+            ArchiveHandshakeAndRasterSupport.performAction1182(integerArgument4, integerArgument1, integerArgument16, integerArgument12, integerArgument3, integerArgument15, integerArgument14, (byte) -52, integerArgument6, integerArgument11, integerArgument5, integerArgument2, SoftwareRaster.integerArrayState0063, integerArgument7, integerArgument9, integerArgument10, integerArgument8);
           } else {
             if (integerArgument9 > integerArgument2) {
-              NetworkSupport009.performAction1182(integerArgument6, integerArgument7, integerArgument16, integerArgument9, integerArgument15, integerArgument3, integerArgument11, (byte) -95, integerArgument4, integerArgument14, integerArgument5, integerArgument2, SoftwareRaster.integerArrayState0063, integerArgument1, integerArgument12, integerArgument10, integerArgument8);
+              ArchiveHandshakeAndRasterSupport.performAction1182(integerArgument6, integerArgument7, integerArgument16, integerArgument9, integerArgument15, integerArgument3, integerArgument11, (byte) -95, integerArgument4, integerArgument14, integerArgument5, integerArgument2, SoftwareRaster.integerArrayState0063, integerArgument1, integerArgument12, integerArgument10, integerArgument8);
             } else {
-              NetworkSupport009.performAction1182(integerArgument6, integerArgument8, integerArgument11, integerArgument2, integerArgument5, integerArgument3, integerArgument16, (byte) -39, integerArgument10, integerArgument14, integerArgument15, integerArgument9, SoftwareRaster.integerArrayState0063, integerArgument1, integerArgument12, integerArgument4, integerArgument7);
+              ArchiveHandshakeAndRasterSupport.performAction1182(integerArgument6, integerArgument8, integerArgument11, integerArgument2, integerArgument5, integerArgument3, integerArgument16, (byte) -39, integerArgument10, integerArgument14, integerArgument15, integerArgument9, SoftwareRaster.integerArrayState0063, integerArgument1, integerArgument12, integerArgument4, integerArgument7);
             }
           }
         }
         if (!booleanArgument13) {
-          mixedSupport132State0011 = (MixedSupport132) null;
+          mixedSupport132State0011 = (GameConnectionStage) null;
         }
     }
 
@@ -205,7 +205,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
           objectLocal1 = MixedSupport033.keyboardInputHandlerState0001;
           synchronized (objectLocal1) {
             if (integerArgument1 != 19012) {
-              mixedSupport132State0011 = (MixedSupport132) null;
+              mixedSupport132State0011 = (GameConnectionStage) null;
             }
             ArchiveRequest.integerState0746 = RichTextLayout.integerState0160;
             LobbyLabelsAndMode.integerState0569 = LobbyLabelsAndMode.integerState0569 + 1;
@@ -277,9 +277,9 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
     }
 
     static {
-        mixedSupport132State0011 = new MixedSupport132();
+        mixedSupport132State0011 = new GameConnectionStage();
         stringState0616 = "Loading...";
-        mixedSupport132State0012 = new MixedSupport132();
+        mixedSupport132State0012 = new GameConnectionStage();
         rawPcmStreamArrayState0003 = new RawPcmStream[8];
         stringState0618 = "Account created successfully!";
     }

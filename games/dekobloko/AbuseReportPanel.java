@@ -449,7 +449,7 @@ final class AbuseReportPanel extends SceneWidget {
             this.sceneWidgetState0085.integerState0910 = 16764006;
             this.sceneWidgetState0084.addChild(this.sceneWidgetState0085, -16834);
             this.sceneWidgetState0085.stringState0599 = "|";
-            if (!(MixedSupport021.integerState0123 < 5) ||
+            if (!(ContactListState.integerState0123 < 5) ||
               !(PasswordValidator.integerState0776 < 2)) {
               regionExit1: {
                 stackObjectLocal16 = this;
@@ -457,7 +457,7 @@ final class AbuseReportPanel extends SceneWidget {
                 stackSceneWidgetPart003Local18 = null;
                 stackLongLocal19 = 0L;
                 stackSceneWidgetPart003Local20 = (LabeledCheckboxWidget) (sceneWidgetPart003Argument10);
-                if (MixedSupport021.integerState0123 < 7) {
+                if (ContactListState.integerState0123 < 7) {
                   stackObjectLocal44 = this;
                   stackSceneWidgetPart003Local45 = null;
                   stackSceneWidgetPart003Local46 = null;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport021 {
+final class ContactListState {
     static RgbSprite[] rgbSpriteArrayState0008;
     static SceneWidget sceneWidgetState0015;
     static int integerState0123;
@@ -21,11 +21,11 @@ final class MixedSupport021 {
           rgbSpriteArrayState0008 = null;
           return;
         }
-        MixedSupport021.performAction0325(false);
+        ContactListState.resetContactLists(false);
         rgbSpriteArrayState0008 = null;
     }
 
-    final static void performAction0325(boolean booleanArgument1) {
+    final static void resetContactLists(boolean booleanArgument1) {
         DualNode dualNodeLocal1 = null;
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         DualNode dualNodeLocal3;
@@ -36,7 +36,7 @@ final class MixedSupport021 {
           RichTextWidget.nodeDequeState0027.clear(111);
           CipherPacketBuffer.nodeDequeState0033.clear(117);
           if (!booleanArgument1) {
-            MixedSupport021.performAction0325(true);
+            ContactListState.resetContactLists(true);
           }
           dualNodeLocal1 = MixedSupport081.secondaryNodeHashTableState0003.first(-9443);
           while (dualNodeLocal1 != null) {

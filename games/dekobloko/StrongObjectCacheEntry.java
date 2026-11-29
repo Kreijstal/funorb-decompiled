@@ -52,39 +52,39 @@ final class StrongObjectCacheEntry extends ObjectCacheEntry {
         return this.objectState0005;
     }
 
-    final static void performAction1624(byte byteArgument1) {
+    final static void advanceStartupLogoTick(byte byteArgument1) {
         ResourceArchive resourceArchiveLocal1 = null;
         ResourceArchive resourceArchiveLocal2;
         ResourceArchive resourceArchiveLocal3;
-        if (MixedSupport046.integerState0250 == 0 - GameAssets.integerState0747) {
-          MixedSupport046.integerState0250 = MixedSupport046.integerState0250 + 1;
+        if (StartupLogoAndNoticeState.integerState0250 == 0 - GameAssets.integerState0747) {
+          StartupLogoAndNoticeState.integerState0250 = StartupLogoAndNoticeState.integerState0250 + 1;
           if (byteArgument1 == -70) {
             return;
           }
           resourceArchiveLocal1 = (ResourceArchive) null;
-          StrongObjectCacheEntry.performAction1619(-119, (ResourceArchive) null, false, (ResourceArchive) null);
+          StrongObjectCacheEntry.initializeLobbyChatInterface(-119, (ResourceArchive) null, false, (ResourceArchive) null);
           return;
         }
-        if (MixedSupport046.integerState0250 != -GameAssets.integerState0747 + 250) {
-          MixedSupport046.integerState0250 = MixedSupport046.integerState0250 + 1;
+        if (StartupLogoAndNoticeState.integerState0250 != -GameAssets.integerState0747 + 250) {
+          StartupLogoAndNoticeState.integerState0250 = StartupLogoAndNoticeState.integerState0250 + 1;
           if (byteArgument1 == -70) {
             return;
           }
           resourceArchiveLocal2 = (ResourceArchive) null;
-          StrongObjectCacheEntry.performAction1619(-119, (ResourceArchive) null, false, (ResourceArchive) null);
+          StrongObjectCacheEntry.initializeLobbyChatInterface(-119, (ResourceArchive) null, false, (ResourceArchive) null);
           return;
         }
-        MixedSupport046.integerState0250 = MixedSupport046.integerState0250 + 1;
+        StartupLogoAndNoticeState.integerState0250 = StartupLogoAndNoticeState.integerState0250 + 1;
         if (byteArgument1 == -70) {
           return;
         }
         resourceArchiveLocal3 = (ResourceArchive) null;
-        StrongObjectCacheEntry.performAction1619(-119, (ResourceArchive) null, false, (ResourceArchive) null);
+        StrongObjectCacheEntry.initializeLobbyChatInterface(-119, (ResourceArchive) null, false, (ResourceArchive) null);
     }
 
-    final static void performAction1619(int integerArgument1, ResourceArchive resourceArchiveArgument2, boolean booleanArgument3, ResourceArchive resourceArchiveArgument4) {
+    final static void initializeLobbyChatInterface(int integerArgument1, ResourceArchive resourceArchiveArgument2, boolean booleanArgument3, ResourceArchive resourceArchiveArgument4) {
         try {
-          MatchingFieldValidator.performAction1426(MixedSupport036.sceneWidgetState0028, NameSuggestionsPanel.sceneWidgetState0019, sceneWidgetState0125, NodeDequeCursor.sceneWidgetState0104, HighscorePlayerNameEntry.sceneWidgetState0110, booleanArgument3, QuickChatAndWidgetSupport.sceneWidgetState0146, ProxyAuthenticationRequiredException.sceneWidgetState0017, TextLineMetrics.renderingSupport009State0004, AsyncUrlDownload.sceneWidgetState0094, (byte) 103, MixedSupport123.sceneWidgetPart006State0002);
+          MatchingFieldValidator.performAction1426(ClientPlatformUtilities.sceneWidgetState0028, NameSuggestionsPanel.sceneWidgetState0019, sceneWidgetState0125, NodeDequeCursor.sceneWidgetState0104, HighscorePlayerNameEntry.sceneWidgetState0110, booleanArgument3, QuickChatAndWidgetSupport.sceneWidgetState0146, ProxyAuthenticationRequiredException.sceneWidgetState0017, TextLineMetrics.renderingSupport009State0004, AsyncUrlDownload.sceneWidgetState0094, (byte) 103, MixedSupport123.sceneWidgetPart006State0002);
           AlphaWidgetContainer.rgbSpriteArrayState0010 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "chatfilter");
           HighscorePlayerNameEntry.stringArrayState0044[2] = MixedSupport081.stringState0341;
           HighscorePlayerNameEntry.stringArrayState0044[0] = MarkerSliderPainter.stringState0452;

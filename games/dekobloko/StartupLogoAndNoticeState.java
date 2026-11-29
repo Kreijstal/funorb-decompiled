@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MixedSupport046 {
+final class StartupLogoAndNoticeState {
     static String stringState0195;
     static boolean booleanState0052;
     static String stringState0196;
@@ -12,9 +12,9 @@ final class MixedSupport046 {
     static String stringState0198;
     static boolean booleanState0053;
 
-    final static boolean computeBoolean0566(int integerArgument1, int integerArgument2, int integerArgument3, byte byteArgument4) {
+    final static boolean handleChatKeyboardInput(int integerArgument1, int integerArgument2, int integerArgument3, byte byteArgument4) {
         int integerLocal1 = -42 / ((-5 - byteArgument4) / 35);
-        return ReturnedShapeUpdate.computeBoolean1756(-89, integerArgument3, integerArgument2, integerArgument1);
+        return ReturnedShapeUpdate.handleChatKeyboardInput(-89, integerArgument3, integerArgument2, integerArgument1);
     }
 
     final static String formatLocalizedOrdinal(boolean booleanArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
@@ -27,7 +27,7 @@ final class MixedSupport046 {
           throw new IllegalArgumentException("Can only get ordinal for positive numbers");
         }
         if (booleanArgument1) {
-          MixedSupport046.formatLocalizedOrdinal(false, 12, -120, -73);
+          StartupLogoAndNoticeState.formatLocalizedOrdinal(false, 12, -120, -73);
           if (integerArgument2 == 0) {
             integerLocal1 = integerArgument4 % 100;
             if (integerLocal1 >= 11 &&
@@ -133,7 +133,7 @@ final class MixedSupport046 {
           stringState0195 = null;
           return;
         }
-        MixedSupport046.computeBoolean0566(90, -20, -14, (byte) 115);
+        StartupLogoAndNoticeState.handleChatKeyboardInput(90, -20, -14, (byte) 115);
         stringState0197 = null;
         rgbSpriteArrayState0015 = null;
         stringState0198 = null;

@@ -64,13 +64,13 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
         integerLocal14 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           ProxySocketFactory.integerState0732 = ProxySocketFactory.integerState0732 + 65536;
-          while (MixedSupport132.computeInteger1674(DelegatingCanvas.integerState0148, ProxySocketFactory.integerState0732, integerArgument1 + 11469) >= 65536) {
+          while (GameConnectionStage.multiplyFixedPoint16(DelegatingCanvas.integerState0148, ProxySocketFactory.integerState0732, integerArgument1 + 11469) >= 65536) {
             ProxySocketFactory.integerState0732 = ProxySocketFactory.integerState0732 - DelegatingCanvas.integerState0148;
             AccountDialogAndChatSupport.integerState0682 = AccountDialogAndChatSupport.integerState0682 + 1;
           }
           integerLocal10 = -1;
-          if (null != MixedSupport021.rgbSpriteArrayState0008) {
-            integerLocal10 = MixedSupport021.rgbSpriteArrayState0008.length;
+          if (null != ContactListState.rgbSpriteArrayState0008) {
+            integerLocal10 = ContactListState.rgbSpriteArrayState0008.length;
           } else {
             if (ObjectCacheEntry.rgbSpriteArrayState0031 != null) {
               integerLocal10 = ObjectCacheEntry.rgbSpriteArrayState0031.length;
@@ -80,14 +80,14 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
             boolean frameRemainderLocal15 = true;
             if (QuickChatCategory.integerState0019 < DelegatingCanvas.integerState0146) {
               QuickChatCategory.integerState0019 = QuickChatCategory.integerState0019 + 1;
-              if (DelegatingCanvas.integerState0147 < QuickChatCategory.integerState0019 && (null == MixedSupport021.rgbSpriteArrayState0008 ||
-                MixedSupport021.rgbSpriteArrayState0008[KeyboardEventState.integerState0930] == null)) {
+              if (DelegatingCanvas.integerState0147 < QuickChatCategory.integerState0019 && (null == ContactListState.rgbSpriteArrayState0008 ||
+                ContactListState.rgbSpriteArrayState0008[KeyboardEventState.integerState0930] == null)) {
                 QuickChatCategory.integerState0019 = QuickChatCategory.integerState0019 - 1;
                 frameRemainderLocal15 = false;
               }
               else {
                 if (QuickChatCategory.integerState0019 >= DelegatingCanvas.integerState0146 &&
-                  MixedSupport021.rgbSpriteArrayState0008[(1 + KeyboardEventState.integerState0930) % integerLocal10] == null) {
+                  ContactListState.rgbSpriteArrayState0008[(1 + KeyboardEventState.integerState0930) % integerLocal10] == null) {
                   QuickChatCategory.integerState0019 = QuickChatCategory.integerState0019 - 1;
                 }
               }

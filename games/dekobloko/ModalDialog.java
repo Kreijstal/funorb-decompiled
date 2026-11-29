@@ -196,7 +196,7 @@ abstract class ModalDialog extends ComponentContainer {
               if (StatefulWidgetPainter.integerState0054 != 5) {
                 throw new IllegalArgumentException();
               }
-              integerLocal15 = PasswordValidator.wrapBalancedText(MixedSupport046.stringState0197, 76, LobbyLabelsAndMode.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
+              integerLocal15 = PasswordValidator.wrapBalancedText(StartupLogoAndNoticeState.stringState0197, 76, LobbyLabelsAndMode.integerState0568, VertexMesh.stringArrayState0053, EditableTextField.bitmapFontState0019);
               integerLocal17 = 3 + integerLocal15;
               EditableTextField.stringArrayState0039 = new String[integerLocal17];
               MixedSupport066.integerArrayState0119 = new int[integerLocal17];
@@ -346,10 +346,10 @@ abstract class ModalDialog extends ComponentContainer {
             }
             QuickChatMenu.integerState0330 = stackIntegerLocal12 + stackIntegerLocal13;
           }
-          MixedSupport036.integerState0221 = MultiplayerRankingResponses.integerState0819 - (QuickChatMenu.integerState0330 >> 1);
+          ClientPlatformUtilities.integerState0221 = MultiplayerRankingResponses.integerState0819 - (QuickChatMenu.integerState0330 >> 1);
           LobbyPlayerRow.integerArrayArrayState0020 = new int[EditableTextField.stringArrayState0039.length][];
           integerLocal36 = 0;
-          integerLocal30 = MixedSupport036.integerState0221;
+          integerLocal30 = ClientPlatformUtilities.integerState0221;
           while (EditableTextField.stringArrayState0039.length > integerLocal36) {
             integerLocal31 = MixedSupport066.integerArrayState0119[integerLocal36];
             if (integerLocal31 >= 0) {

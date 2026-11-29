@@ -95,7 +95,7 @@ final class BufferedSocket implements Runnable {
         String stringLocal7;
         String stringLocal8;
         integerLocal5 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        stringLocal6 = "(" + GuestPlayConfirmationForm.integerState0438 + " " + GameDomainSupport001.integerState0051 + " " + ComponentContainer.integerState0378 + ") " + HashNode.integerState0070;
+        stringLocal6 = "(" + GuestPlayConfirmationForm.integerState0438 + " " + LobbyAssetsAndLogoEffects.integerState0051 + " " + ComponentContainer.integerState0378 + ") " + HashNode.integerState0070;
         stringLocal2 = stringLocal6;
         if (byteArgument1 < 14) {
           return (String) null;

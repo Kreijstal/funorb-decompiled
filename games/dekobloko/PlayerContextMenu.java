@@ -519,7 +519,7 @@ final class PlayerContextMenu {
               this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(118, DisplayNameSelectionPanel.stringState0100, new String[]{stringLocal10}), 5, byteArgument2 ^ 102);
             }
             if (integerLocal8 != 0) {
-              this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(116, NetworkSupport009.stringState0387, new String[]{stringLocal10}), 7, -12);
+              this.sceneWidgetPart002State0002.addTextAction(NodeHashTableIterator.substituteIndexedPlaceholders(116, ArchiveHandshakeAndRasterSupport.stringState0387, new String[]{stringLocal10}), 7, -12);
               return;
             }
           }

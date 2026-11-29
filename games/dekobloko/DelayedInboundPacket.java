@@ -6,7 +6,7 @@ import java.util.*;
 final class DelayedInboundPacket extends HashNode {
     static SceneWidget sceneWidgetState0004;
     byte[] byteArrayState0003;
-    static NetworkSupport002 networkSupport002State0001;
+    static WidgetThemeAndTooltipRenderer networkSupport002State0001;
     static Random randomState0001;
     int integerState0063;
     long longState0004;
