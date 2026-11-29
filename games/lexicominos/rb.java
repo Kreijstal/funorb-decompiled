@@ -12,7 +12,7 @@ final class rb {
         try {
           ArchiveLoadStep.setLoginIdentifier((byte) 68, param1);
           int var2_int = -34 / ((-25 - param0) / 58);
-          m.a(DualLinkNode.field_o, -127, false);
+          LoginMethod.showAccountLoginDialog(DualLinkNode.field_o, -127, false);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "rb.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -159,7 +159,7 @@ final class rb {
     }
 
     final static void a(boolean param0) {
-        cg var1 = (cg) (DualLinkNode.field_n.beginForward(true));
+        PendingControlRequest var1 = (PendingControlRequest) (DualLinkNode.field_n.beginForward(true));
         if (var1 == null) {
           ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-120);
           return;

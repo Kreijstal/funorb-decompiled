@@ -31,7 +31,7 @@ final class sc {
             }
             if (param0 == 10) {
               var4 = 0;
-              SocketArchiveNetworkClient.g(-94);
+              SocketArchiveNetworkClient.showEmailLoginForm(-94);
             }
             if (var4 != 0) {
               if (SectorCacheStore.field_g) {

@@ -227,7 +227,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             } else {
               if (param2.statusCode == 5) {
                 var5.addActionButton(StripedProgressWidget.field_B, 11, 120);
-                var5.addActionButton(jd.field_d, 17, 125);
+                var5.addActionButton(AppletCanvasSupport.field_d, 17, 125);
               } else {
                 var5.addActionButton(EmailLoginCredentials.field_e, -1, 114);
               }
@@ -332,7 +332,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-95);
             return;
           }
-          uj.a("LR1: " + StandardContentDialog.h(-93), (Throwable) null, 1);
+          HyperlinkWidgetPainter.reportClientError("LR1: " + StandardContentDialog.h(-93), (Throwable) null, 1);
           ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-42);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -348,7 +348,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, FullscreenFocusCanvas.field_c, m.field_b, false, false);
+        super(param0, FullscreenFocusCanvas.field_c, LoginMethod.field_b, false, false);
         try {
           this.field_rb = param1;
         } catch (RuntimeException runtimeException) {
@@ -403,7 +403,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(int param0, int param1, int param2, int param3, InteractiveWidget param4) {
         if (this.field_qb) {
-          jd.a(false, true, 37);
+          AppletCanvasSupport.showLoginPanel(false, true, 37);
           return;
         }
         try {

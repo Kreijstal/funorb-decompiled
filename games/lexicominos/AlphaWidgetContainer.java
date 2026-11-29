@@ -10,11 +10,11 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
 
     final static void a(byte param0) {
         if (IntrusiveDequeCursor.field_g == 10) {
-          sb.a(-128);
+          ClientConnectionSetup.beginReconnectFlow(-128);
           IntrusiveDequeCursor.field_g = 11;
         } else {
-          if (!DualLinkNode.d(true)) {
-            sb.a(-128);
+          if (!DualLinkNode.isClientViewAllowed(true)) {
+            ClientConnectionSetup.beginReconnectFlow(-128);
             IntrusiveDequeCursor.field_g = 11;
           }
         }

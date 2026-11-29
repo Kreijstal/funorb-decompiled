@@ -51,7 +51,7 @@ final class ClientCanvasRenderer {
           if (PacketBuffer.field_i >= 10) {
             if (SliderWidgetPainter.hasStartupLogoIntroElapsed(23440)) {
               if (IntrusiveDequeCursor.field_g != 0) {
-                uj.a(param0 - 126, param2);
+                HyperlinkWidgetPainter.drawLoadingFrame(param0 - 126, param2);
               } else {
                 tg.a(param1, false, param0 + 49);
                 lj.drawRasterToCanvas(0, param2, 0, (byte) -128);
@@ -67,7 +67,7 @@ final class ClientCanvasRenderer {
               SectorCacheStore.field_b = false;
               var3_int = 1;
             }
-            hd.drawStartupProgressBar(ImageProducerRasterBuffer.a((byte) 92), (byte) -90, DefaultTextWidgetRenderer.a((byte) 94), var3_int != 0, te.field_E);
+            StartupProgressRenderer.drawStartupProgressBar(ImageProducerRasterBuffer.a((byte) 92), (byte) -90, DefaultTextWidgetRenderer.a((byte) 94), var3_int != 0, te.field_E);
           }
           if (param0 == 57) {
             return;
@@ -123,7 +123,7 @@ final class ClientCanvasRenderer {
           if (PacketBuffer.field_i >= 10) {
             if (SliderWidgetPainter.hasStartupLogoIntroElapsed(23440)) {
               if (IntrusiveDequeCursor.field_g != 0) {
-                uj.a(param0 - 126, param2);
+                HyperlinkWidgetPainter.drawLoadingFrame(param0 - 126, param2);
               } else {
                 tg.a(param1, false, param0 + 49);
                 lj.drawRasterToCanvas(0, param2, 0, (byte) -128);
@@ -139,7 +139,7 @@ final class ClientCanvasRenderer {
               SectorCacheStore.field_b = false;
               var3_int = 1;
             }
-            hd.drawStartupProgressBar(ImageProducerRasterBuffer.a((byte) 92), (byte) -90, DefaultTextWidgetRenderer.a((byte) 94), var3_int != 0, te.field_E);
+            StartupProgressRenderer.drawStartupProgressBar(ImageProducerRasterBuffer.a((byte) 92), (byte) -90, DefaultTextWidgetRenderer.a((byte) 94), var3_int != 0, te.field_E);
           }
           if (param0 == 57) {
             return;

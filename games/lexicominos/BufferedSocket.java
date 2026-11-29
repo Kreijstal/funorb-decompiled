@@ -465,7 +465,7 @@ final class BufferedSocket implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter4;
             var1_ref = (Exception) (Object) decompiledCaughtException;
             var7 = (String) null;
-            uj.a((String) null, (Throwable) ((Object) var1_ref), 1);
+            HyperlinkWidgetPainter.reportClientError((String) null, (Throwable) ((Object) var1_ref), 1);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

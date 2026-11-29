@@ -2,9 +2,9 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class cf extends DualLinkNode {
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAccountNameSeparator(char param0, byte param1) {
         if (param1 != 78) {
-          cf.c(5);
+          cf.getPendingAccountPagePath(5);
           if (160 == param0) {
             return true;
           }
@@ -34,19 +34,19 @@ class cf extends DualLinkNode {
         return true;
     }
 
-    final static void a(WordBoard param0, byte param1) {
+    final static void dropUnsupportedBoardTiles(WordBoard param0, byte param1) {
         try {
           NodeHashTableIterator.calculateAndApplyTileDropOffsets(param0.field_w, 0, param0.field_F);
           if (param1 != 50) {
             WordBoard var3 = (WordBoard) null;
-            cf.a((WordBoard) null, (byte) -22);
+            cf.dropUnsupportedBoardTiles((WordBoard) null, (byte) -22);
           }
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "cf.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final static String c(int param0) {
+    final static String getPendingAccountPagePath(int param0) {
         if (param0 != 32) {
           return (String) null;
         }

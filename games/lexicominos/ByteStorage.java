@@ -160,7 +160,7 @@ abstract class ByteStorage {
             field_c = true;
           }
           if (param0 == 255) {
-            stackIn_11_0 = !(cg.field_l >= 13);
+            stackIn_11_0 = !(PendingControlRequest.field_l >= 13);
             ValidationStatusWidget.field_T = PendingIntArrayQuery.createAccountSuccessResult(stackIn_11_0, param1 ^ -6168);
           } else {
             if (param0 >= 100 &&

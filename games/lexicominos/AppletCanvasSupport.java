@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jd {
+final class AppletCanvasSupport {
     static String field_b;
     static String field_d;
     static int field_c;
@@ -15,7 +15,7 @@ final class jd {
         }
     }
 
-    final static void a(java.awt.Canvas param0, int param1) {
+    final static void detachCanvasInputListeners(java.awt.Canvas param0, int param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -46,7 +46,7 @@ final class jd {
         }
     }
 
-    final static void a(boolean param0, boolean param1, int param2) {
+    final static void showLoginPanel(boolean param0, boolean param1, int param2) {
         String var4 = null;
         String var4Lifetime1;
         if (param2 == 37) {
@@ -54,12 +54,12 @@ final class jd {
           rb.a((String) null, param1, param0, 14635);
           return;
         }
-        jd.resetStaticState((byte) 55);
+        AppletCanvasSupport.resetStaticState((byte) 55);
         var4Lifetime1 = (String) null;
         rb.a((String) null, param1, param0, 14635);
     }
 
-    final static java.awt.Container a(int param0) {
+    final static java.awt.Container getClientContainer(int param0) {
         int var1 = 68 / ((-25 - param0) / 41);
         if (ProxyAuthenticationRequiredException.field_d != null) {
           return (java.awt.Container) ((Object) ProxyAuthenticationRequiredException.field_d);

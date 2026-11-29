@@ -391,16 +391,16 @@ final class GameMenuController {
               if (this.field_c.isActivationRequested(0)) {
                 if (this.field_d >= 8 &&
                   11 >= this.field_d) {
-                  this.field_k.a((byte) -51, param1, 0, 0);
+                  this.field_k.startMenuTransition((byte) -51, param1, 0, 0);
                 } else {
-                  this.field_k.a((byte) -73, param1, this.field_g, vg.field_d[this.field_g].field_g);
+                  this.field_k.startMenuTransition((byte) -73, param1, this.field_g, vg.field_d[this.field_g].field_g);
                 }
               }
             } else {
               if (var4_int != 14) {
                 if (5 == var4_int) {
                   if (this.field_c.isActivationRequested(0)) {
-                    this.field_k.a((byte) 98, param1, 1, 0);
+                    this.field_k.startMenuTransition((byte) 98, param1, 1, 0);
                   }
                 } else {
                   if (16 != var4_int) {
@@ -410,7 +410,7 @@ final class GameMenuController {
                           if (this.field_d != 13) {
                             if (this.field_d > 8 &&
                               11 >= this.field_d) {
-                              this.field_k.a((byte) -44, param1, -1 + this.field_d, 14);
+                              this.field_k.startMenuTransition((byte) -44, param1, -1 + this.field_d, 14);
                               var4_int = -1;
                               for (var5 = 0; var5 < qc.field_a[this.field_d - 1].length; var5++) {
                                 if (17 == qc.field_a[-1 + this.field_d][var5]) {
@@ -428,10 +428,10 @@ final class GameMenuController {
                               var8.field_c.initializeSelection(0, param1, var8.findMenuOptionAt(bk.field_b, ResourceArchive.field_e, 640), var4_int);
                             }
                           } else {
-                            this.field_k.a((byte) 120, param1, 12, this.field_g);
+                            this.field_k.startMenuTransition((byte) 120, param1, 12, this.field_g);
                           }
                         } else {
-                          this.field_k.a((byte) 121, param1, 3, this.field_g);
+                          this.field_k.startMenuTransition((byte) 121, param1, 3, this.field_g);
                         }
                       }
                     } else {
@@ -439,14 +439,14 @@ final class GameMenuController {
                         if (var4_int != 6) {
                           if (var4_int == 19) {
                             if (this.field_c.isActivationRequested(0)) {
-                              this.field_k.a((byte) 116, param1, this.field_g, 14);
+                              this.field_k.startMenuTransition((byte) 116, param1, this.field_g, 14);
                             }
                           } else {
                             if (var4_int != 20) {
                               if (var4_int != 8) {
                                 if (var4_int == 15) {
                                   if (this.field_c.isActivationRequested(0)) {
-                                    this.field_k.a((byte) -85, param1, 5, this.field_d);
+                                    this.field_k.startMenuTransition((byte) -85, param1, 5, this.field_d);
                                   }
                                 } else {
                                   if (12 != var4_int) {
@@ -490,7 +490,7 @@ final class GameMenuController {
                                               if (var4_int != 3) {
                                                 if (var4_int == 18) {
                                                   if (this.field_c.isActivationRequested(0)) {
-                                                    this.field_k.a((byte) 83, param1, 8, 14);
+                                                    this.field_k.startMenuTransition((byte) 83, param1, 8, 14);
                                                   }
                                                 } else {
                                                   if (var4_int != 21) {
@@ -583,7 +583,7 @@ final class GameMenuController {
                                               var4_int = param1 ? 1 : 0;
                                               DiskCacheWorker.a(3 * KeyboardInputHandler.field_a.field_E >> 1, 4, 320, jh.field_b, 12, KeyboardInputHandler.field_a, 4, (byte) -33, GameMusicSelector.field_c, var4_int != 0, 1 + KeyboardInputHandler.field_a.field_E, 240);
                                             } else {
-                                              af.a(-85);
+                                              FullscreenExitController.exitFullscreen(-85);
                                             }
                                           }
                                         }
@@ -601,17 +601,17 @@ final class GameMenuController {
                                           } else {
                                             stackIn_192_3 = 7;
                                           }
-                                          ((Lexicominos) (Object) stackIn_191_0).a((byte) stackIn_191_1, stackIn_191_2, stackIn_192_3, 0);
+                                          ((Lexicominos) (Object) stackIn_191_0).startMenuTransition((byte) stackIn_191_1, stackIn_191_2, stackIn_192_3, 0);
                                         } else {
                                           stackIn_187_0 = ((MouseWheelInput.field_a | IntHashTable.field_c.field_J) != 0) ? 6 : 0;
                                           var4_int = stackIn_187_0;
-                                          this.field_k.a((byte) -47, param1, var4_int, var4_int);
+                                          this.field_k.startMenuTransition((byte) -47, param1, var4_int, var4_int);
                                         }
                                       }
                                     }
                                   } else {
                                     if (this.field_c.isActivationRequested(0)) {
-                                      this.field_k.a((byte) -74, param1, -2, -2);
+                                      this.field_k.startMenuTransition((byte) -74, param1, -2, -2);
                                     }
                                   }
                                 }
@@ -619,21 +619,21 @@ final class GameMenuController {
                                 if (this.field_c.isActivationRequested(0)) {
                                   if (this.field_d != 2 &&
                                     this.field_d != 14) {
-                                    this.field_k.a((byte) -126, param1, 3, this.field_d);
+                                    this.field_k.startMenuTransition((byte) -126, param1, 3, this.field_d);
                                   } else {
-                                    this.field_k.a((byte) 76, param1, 12, this.field_d);
+                                    this.field_k.startMenuTransition((byte) 76, param1, 12, this.field_d);
                                   }
                                 }
                               }
                             } else {
                               if (this.field_c.isActivationRequested(0)) {
-                                this.field_k.a((byte) -54, param1, 0, 0);
+                                this.field_k.startMenuTransition((byte) -54, param1, 0, 0);
                               }
                             }
                           }
                         } else {
                           if (this.field_c.isActivationRequested(0)) {
-                            this.field_k.a((byte) -83, param1, -1, 2);
+                            this.field_k.startMenuTransition((byte) -83, param1, -1, 2);
                           }
                         }
                       } else {
@@ -654,12 +654,12 @@ final class GameMenuController {
                   } else {
                     if (this.field_c.isActivationRequested(0)) {
                       if (3 == this.field_d) {
-                        this.field_k.a((byte) -47, param1, 4, this.field_g);
+                        this.field_k.startMenuTransition((byte) -47, param1, 4, this.field_g);
                       } else {
                         if (this.field_d != 12) {
                           if (this.field_d >= 8 &&
                             this.field_d < 11) {
-                            this.field_k.a((byte) 115, param1, 1 + this.field_d, 14);
+                            this.field_k.startMenuTransition((byte) 115, param1, 1 + this.field_d, 14);
                             var4_int = -1;
                             for (var5 = 0; qc.field_a[1 + this.field_d].length > var5; var5++) {
                               if (16 == qc.field_a[1 + this.field_d][var5]) {
@@ -677,7 +677,7 @@ final class GameMenuController {
                             var7.field_c.initializeSelection(0, param1, var7.findMenuOptionAt(bk.field_b, ResourceArchive.field_e, 640), var4_int);
                           }
                         } else {
-                          this.field_k.a((byte) 119, param1, 13, this.field_g);
+                          this.field_k.startMenuTransition((byte) 119, param1, 13, this.field_g);
                         }
                       }
                     }
@@ -685,7 +685,7 @@ final class GameMenuController {
                 }
               } else {
                 if (this.field_c.isActivationRequested(0)) {
-                  this.field_k.a((byte) 118, param1, 0, 0);
+                  this.field_k.startMenuTransition((byte) 118, param1, 0, 0);
                 }
               }
             }
@@ -708,7 +708,7 @@ final class GameMenuController {
               if (!TextLayout.field_a) {
                 if (IntHashTable.field_c != null &&
                   !IntHashTable.field_c.isBoardRoundFinished((byte) 94)) {
-                  this.field_k.a((byte) -105, param1, -1, 2);
+                  this.field_k.startMenuTransition((byte) -105, param1, -1, 2);
                 } else {
                   DraggableWidgetContainer.field_N = null;
                   if (PendingAchievementSubmission.field_i >= 2 &&
@@ -717,11 +717,11 @@ final class GameMenuController {
                   }
                   AccountRequestState.field_d = null;
                   IntHashTable.field_c = new WordBoard(this.field_k, id.field_w[StartupLogoRenderer.field_b], new Random());
-                  this.field_k.a((byte) 126, param1, -1, 2);
+                  this.field_k.startMenuTransition((byte) 126, param1, -1, 2);
                   AccountRequestState.a(960000, IntHashTable.field_c.field_I, -128);
                 }
               } else {
-                this.field_k.a((byte) 127, param1, 8, 14);
+                this.field_k.startMenuTransition((byte) 127, param1, 8, 14);
               }
             }
           }
@@ -875,8 +875,8 @@ final class GameMenuController {
               var11 != 14 &&
               !param0) {
               if (param0) {
-                var13 = DefaultTextWidgetRenderer.field_s[sb.field_e[var10][var9]];
-                var14 = DefaultTextWidgetRenderer.field_b[sb.field_e[var10][var9]];
+                var13 = DefaultTextWidgetRenderer.field_s[ClientConnectionSetup.field_e[var10][var9]];
+                var14 = DefaultTextWidgetRenderer.field_b[ClientConnectionSetup.field_e[var10][var9]];
                 var9++;
               } else {
                 var13 = DefaultTextWidgetRenderer.field_s[var11];
@@ -1522,7 +1522,7 @@ final class GameMenuController {
                     stackIn_63_4 = stackIn_59_4;
                     stackIn_63_5 = true;
                   }
-                  var2_intLifetime1 = stackIn_63_0 + ((BinaryBitmapFont) (Object) stackIn_63_1).drawParagraph(ac.a(stackIn_63_2 != 0, stackIn_63_3, stackIn_63_4 != 0, stackIn_63_5), 40, -KeyboardInputHandler.field_a.field_E + var2_intLifetime1, 254, 1000, 0, -1, 1, 0, var3) * var3;
+                  var2_intLifetime1 = stackIn_63_0 + ((BinaryBitmapFont) (Object) stackIn_63_1).drawParagraph(HorizontalFrameRenderer.getAlternateClickHint(stackIn_63_2 != 0, stackIn_63_3, stackIn_63_4 != 0, stackIn_63_5), 40, -KeyboardInputHandler.field_a.field_E + var2_intLifetime1, 254, 1000, 0, -1, 1, 0, var3) * var3;
                   var2_intLifetime1 = var2_intLifetime1 + gg.field_a[0].field_x;
                   stackIn_66_0 = var2_intLifetime1;
                   stackIn_66_1 = var3;
@@ -1995,10 +1995,10 @@ final class GameMenuController {
               continue;
             }
             if (2 == this.field_d) {
-              this.field_k.a((byte) 117, false, -1, 2);
+              this.field_k.startMenuTransition((byte) 117, false, -1, 2);
               continue;
             }
-            this.field_k.a((byte) 114, false, this.field_g, vg.field_d[this.field_g].field_g);
+            this.field_k.startMenuTransition((byte) 114, false, this.field_g, vg.field_d[this.field_g].field_g);
             if (8 > this.field_d) {
               continue;
             }
@@ -2027,7 +2027,7 @@ final class GameMenuController {
             }
             if (this.field_b >= 250 &&
               this.field_d < 11) {
-              this.field_k.a((byte) 104, false, 1 + this.field_d, 14);
+              this.field_k.startMenuTransition((byte) 104, false, 1 + this.field_d, 14);
               return;
             }
           }

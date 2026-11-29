@@ -280,7 +280,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
-        m var9 = null;
+        LoginMethod var9 = null;
         LabeledWidgetContainer var12 = null;
         LabeledWidgetContainer var13 = null;
         try {
@@ -299,7 +299,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           this.field_B = (EditableTextField) ((Object) new ValidatedTextField("", (WidgetEventListener) (this), 20));
           if (this.field_J) {
             this.field_N = new InteractiveWidget(SliderWidgetPainter.field_j, (WidgetEventListener) null);
-            this.field_E = new InteractiveWidget(jd.field_d, (WidgetEventListener) null);
+            this.field_E = new InteractiveWidget(AppletCanvasSupport.field_d, (WidgetEventListener) null);
             this.field_G.field_D = false;
           } else {
             this.field_N = new InteractiveWidget(BufferedRandomAccessFile.field_i, (WidgetEventListener) null);
@@ -335,10 +335,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           if (!this.field_J) {
             if (!this.field_D) {
-              this.field_E.field_i = (WidgetRenderer) ((Object) new uj());
+              this.field_E.field_i = (WidgetRenderer) ((Object) new HyperlinkWidgetPainter());
             } else {
               this.field_E.field_q = il.field_a;
-              this.field_E.field_i = (WidgetRenderer) ((Object) new uj());
+              this.field_E.field_i = (WidgetRenderer) ((Object) new HyperlinkWidgetPainter());
             }
           } else {
             this.field_E.field_q = ig.field_d;

@@ -103,7 +103,7 @@ class WidgetStyleProperties extends cf {
           if (ResourceArchive.containsNonAsciiAlphanumeric(param1, (byte) 50)) {
             return false;
           }
-          if (hd.a(param1, 17)) {
+          if (StartupProgressRenderer.hasUniformCharacters(param1, 17)) {
             return false;
           }
           if (ByteArrayPoolSupport.a((byte) 107, param1)) {

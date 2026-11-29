@@ -82,12 +82,12 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static void f(int param0) {
+    final static void finishDialogTransitions(int param0) {
         if (CachedArchiveSource.field_A != null) {
           CachedArchiveSource.field_A.snapAndPruneDialogs(false);
         }
         if (param0 != -28390) {
-          SocketArchiveNetworkClient.g(-118);
+          SocketArchiveNetworkClient.showEmailLoginForm(-118);
         }
         if (StandardContentDialog.field_fb != null) {
           StandardContentDialog.field_fb.freezeNormalProgressAnimation(param0 + 4239142);
@@ -357,9 +357,9 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    public static void e(byte param0) {
+    public static void clearMenuSupportArrays(byte param0) {
         if (param0 != -15) {
-          SocketArchiveNetworkClient.g(49);
+          SocketArchiveNetworkClient.showEmailLoginForm(49);
         }
         field_q = null;
         field_s = null;
@@ -402,18 +402,18 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static void g(int param0) {
+    final static void showEmailLoginForm(int param0) {
         if (null != jj.field_a) {
           jj.field_a.closeDialog(true);
         }
-        hd.field_a = new DisplayNameSelectionPanel();
-        di.field_x.replaceContent(122, hd.field_a);
+        StartupProgressRenderer.field_a = new DisplayNameSelectionPanel();
+        di.field_x.replaceContent(122, StartupProgressRenderer.field_a);
         if (param0 >= -15) {
           field_q = (int[]) null;
         }
     }
 
-    final static void a(Lexicominos param0, int param1) {
+    final static void configureOnlineMenus(Lexicominos param0, int param1) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -426,9 +426,9 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           qc.field_a[1] = new int[]{21, 2};
           vg.field_d[1] = new GameMenuController(param0, 1);
           if (param1 < 108) {
-            SocketArchiveNetworkClient.e((byte) 68);
+            SocketArchiveNetworkClient.clearMenuSupportArrays((byte) 68);
           }
-          if (0 < jd.field_c &&
+          if (0 < AppletCanvasSupport.field_c &&
             TriangleMesh.isPlatformFullscreenAvailable(jh.field_a, -104)) {
             qc.field_a[2] = new int[]{6, 4, 7, 10, 8, 11};
             qc.field_c[2] = -(43 * qc.field_a[2].length / 2) + 225;

@@ -35,7 +35,7 @@ final class HighScoreTable extends IntrusiveNode {
             decompiledFrameRemainder0 = (PendingHighScoreSubmission.field_p == null);
           }
           if (decompiledFrameRemainder0) {
-            if (!af.field_b) {
+            if (!FullscreenExitController.field_b) {
               if (CachedArchiveSource.field_m >= dj.field_b) {
                 stackIn_16_0 = (dj.field_b + DefaultTextWidgetRenderer.field_j > CachedArchiveSource.field_m) ? 1 : 0;
               } else {
@@ -48,7 +48,7 @@ final class HighScoreTable extends IntrusiveNode {
             if (param1 == null) {
               CachedArchiveSource.field_m = 0;
             } else {
-              if (af.field_b) {
+              if (FullscreenExitController.field_b) {
                 CachedArchiveSource.field_m = dj.field_b;
               } else {
                 if (var2_int == 0) {
@@ -61,14 +61,14 @@ final class HighScoreTable extends IntrusiveNode {
             WordTileAnimation.field_r = Base37LoginCredentials.field_e;
             if (param1 == null) {
               if (var2_int != 0) {
-                af.field_b = true;
+                FullscreenExitController.field_b = true;
               }
             } else {
-              af.field_b = false;
+              FullscreenExitController.field_b = false;
             }
             WeightedLruCache.field_g = ProxySocketConnector.field_e;
           }
-          if (!af.field_b &&
+          if (!FullscreenExitController.field_b &&
             dj.field_b > CachedArchiveSource.field_m &&
             ob.field_c) {
             CachedArchiveSource.field_m = 0;
@@ -77,9 +77,9 @@ final class HighScoreTable extends IntrusiveNode {
           }
           PendingHighScoreSubmission.field_p = param1;
           Base37LoginCredentials.field_e = -1;
-          if (af.field_b &&
+          if (FullscreenExitController.field_b &&
             CachedArchiveSource.field_m == v.field_u) {
-            af.field_b = false;
+            FullscreenExitController.field_b = false;
             CachedArchiveSource.field_m = 0;
           }
           ProxySocketConnector.field_e = -1;

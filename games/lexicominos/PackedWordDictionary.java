@@ -82,7 +82,7 @@ final class PackedWordDictionary {
         if (param0 <= 72) {
           PackedWordDictionary.buildFirstDecodedRgbSprite((byte) -10);
         }
-        if (af.field_b) {
+        if (FullscreenExitController.field_b) {
           return null;
         }
         if (dj.field_b > CachedArchiveSource.field_m) {
@@ -425,7 +425,7 @@ final class PackedWordDictionary {
 
     final static void drawLetterTile(int param0, WordBoardDictionary param1, int param2, RgbSprite param3, char param4, int param5, int param6) {
         try {
-          cg.a(param1.field_f, param3, param2, param5, (byte) -72, param1.field_b, param6, param4);
+          PendingControlRequest.drawTileWithCenteredLetter(param1.field_f, param3, param2, param5, (byte) -72, param1.field_b, param6, param4);
           if (param0 <= 3) {
             RgbSprite var8 = (RgbSprite) null;
             PackedWordDictionary.drawLetterTile(121, (WordBoardDictionary) null, 17, (RgbSprite) null, 'ﾍ', 59, 10);

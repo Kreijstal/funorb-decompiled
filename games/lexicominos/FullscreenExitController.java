@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class af {
+final class FullscreenExitController {
     static boolean field_b;
     static java.awt.Font field_a;
 
@@ -12,13 +12,13 @@ final class af {
         field_a = null;
     }
 
-    final static void a(int param0) {
+    final static void exitFullscreen(int param0) {
         if (null == LitMeshRenderer.field_b) {
           return;
         }
         if (param0 >= -50) {
           field_b = false;
-          jd.a(LitMeshRenderer.field_b, 160);
+          AppletCanvasSupport.detachCanvasInputListeners(LitMeshRenderer.field_b, 160);
           LitMeshRenderer.field_b.exitFullscreen(false, jh.field_a);
           LitMeshRenderer.field_b = null;
           if (null != MouseInputHandler.field_a) {
@@ -29,7 +29,7 @@ final class af {
           CachedArchiveSource.field_y.requestFocus();
           return;
         }
-        jd.a(LitMeshRenderer.field_b, 160);
+        AppletCanvasSupport.detachCanvasInputListeners(LitMeshRenderer.field_b, 160);
         LitMeshRenderer.field_b.exitFullscreen(false, jh.field_a);
         LitMeshRenderer.field_b = null;
         if (null == MouseInputHandler.field_a) {

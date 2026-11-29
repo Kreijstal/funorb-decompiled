@@ -107,7 +107,7 @@ final class StartupLogoRenderer {
           var5Lifetime1 = RadialSelectorWidget.field_M[11] >> 8;
           var6Lifetime1 = PendingIntArrayQuery.field_k << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = m.sampleFixedPointSine(var6Lifetime1, (byte) 30) >> 8;
+          var8Lifetime1 = LoginMethod.sampleFixedPointSine(var6Lifetime1, (byte) 30) >> 8;
           var9Lifetime1 = DequeWidgetContainer.a(-95, var6Lifetime1) >> 8;
           if (-1 != bk.field_b &&
             ResourceArchive.field_e != -1) {
@@ -137,7 +137,7 @@ final class StartupLogoRenderer {
             var17 = RadialSelectorWidget.field_J[var16];
             AccountCreationResultPanel.b(var16, -114);
             for (var18 = 0; var18 < 3; var18++) {
-              WordBoardDictionary.field_l[var18] = WordBoardDictionary.field_l[var18] + uj.field_f[var15][var18];
+              WordBoardDictionary.field_l[var18] = WordBoardDictionary.field_l[var18] + HyperlinkWidgetPainter.field_f[var15][var18];
             }
             MouseInputHandler.a(WordBoardDictionary.field_l, true, RadialSelectorWidget.field_M, false, false, var17, (byte) -58);
             LitMeshRenderer.drawLitMeshFaces(var13Lifetime1, var7Lifetime1, var8Lifetime1, var12Lifetime1, var14, var9Lifetime1, (byte) -116, var17);

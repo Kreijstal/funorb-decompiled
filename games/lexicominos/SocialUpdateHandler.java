@@ -117,7 +117,7 @@ final class SocialUpdateHandler {
               wh.a(var4, (byte) 63);
               return;
             }
-            uj.a("F1: " + StandardContentDialog.h(-124), (Throwable) null, param0 ^ 14);
+            HyperlinkWidgetPainter.reportClientError("F1: " + StandardContentDialog.h(-124), (Throwable) null, param0 ^ 14);
             ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-45);
             if (param0 != 15) {
               SocialUpdateHandler.clearSocialSupportReferences(35);

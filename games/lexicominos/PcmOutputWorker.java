@@ -38,7 +38,7 @@ final class PcmOutputWorker implements Runnable {
           }
           LocalizedGameTextLoader.field_d = param0;
           Lexicominos.field_H = param3;
-          cg.field_l = param2;
+          PendingControlRequest.field_l = param2;
           PendingGameSubmission.field_k = param5;
           bk.field_c = DualLinkNode.field_i;
           ValidationStatusWidget.field_T = null;
@@ -157,7 +157,7 @@ final class PcmOutputWorker implements Runnable {
           }
         } catch (Exception exception) {
           String var5 = (String) null;
-          uj.a((String) null, (Throwable) ((Object) exception), 1);
+          HyperlinkWidgetPainter.reportClientError((String) null, (Throwable) ((Object) exception), 1);
         } finally {
           this.field_c = false;
         }

@@ -119,7 +119,7 @@ final class ArchiveSourceManager {
             return;
           }
           if (1 != var2) {
-            uj.a("A1: " + StandardContentDialog.h(-100), (Throwable) null, 1);
+            HyperlinkWidgetPainter.reportClientError("A1: " + StandardContentDialog.h(-100), (Throwable) null, 1);
             ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-46);
             return;
           }

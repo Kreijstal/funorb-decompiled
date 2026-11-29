@@ -35,14 +35,14 @@ final class ProxyAuthenticationRequiredException extends IOException {
           var2_int = 0;
           var3 = param0.length();
           while (var2_int < var3) {
-            if (cf.a(param0.charAt(var2_int), (byte) 78)) {
+            if (cf.isAccountNameSeparator(param0.charAt(var2_int), (byte) 78)) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var3 > var2_int) {
-            if (cf.a(param0.charAt(var3 - 1), (byte) 78)) {
+            if (cf.isAccountNameSeparator(param0.charAt(var3 - 1), (byte) 78)) {
               var3--;
               continue;
             }

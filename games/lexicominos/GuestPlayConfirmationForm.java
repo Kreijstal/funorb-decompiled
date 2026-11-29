@@ -5,7 +5,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     private InteractiveWidget field_E;
     private InteractiveWidget field_C;
     static String field_H;
-    static m field_B;
+    static LoginMethod field_B;
     static String field_D;
     private InteractiveWidget field_G;
 
@@ -133,7 +133,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
 
     static {
         field_H = "CRC mismatch - unable to get a valid download. Please check any firewall/antivirus/filtering software.";
-        field_B = new m("usename");
+        field_B = new LoginMethod("usename");
         field_D = "Name is available";
     }
 }

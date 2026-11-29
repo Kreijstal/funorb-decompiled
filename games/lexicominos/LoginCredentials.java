@@ -72,7 +72,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "error_js5io");
                 if (var2 != null) {
-                  jd.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  AppletCanvasSupport.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "error_js5connect_full");
                 if (null != var2) {
@@ -1151,7 +1151,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "quittowebsite");
                 if (var2 != null) {
-                  jd.field_d = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  AppletCanvasSupport.field_d = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "connectionrestored");
                 if (null != var2) {
@@ -1319,7 +1319,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "creatingyouraccount");
                 if (null != var2) {
-                  m.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  LoginMethod.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_youmustaccept");
                 if (var2 != null) {
@@ -1607,7 +1607,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "create_alert_nameleadingspace");
                 if (var2 != null) {
-                  ac.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  HorizontalFrameRenderer.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "create_alert_doublespace");
                 if (var2 != null) {
@@ -1871,7 +1871,7 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "unpacking_music");
                 if (var2 != null) {
-                  pl.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  OfflineStartupSupport.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "unpacking_levels");
                 if (null != var2) {
@@ -2673,11 +2673,11 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "fs_accept_aftercancel");
                 if (var2 != null) {
-                  sb.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  ClientConnectionSetup.field_b = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "fs_accept_countdown_sing");
                 if (var2 != null) {
-                  pl.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  OfflineStartupSupport.field_a = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "fs_accept_countdown_pl");
                 if (null != var2) {
@@ -2917,31 +2917,31 @@ abstract class LoginCredentials {
                 }
                 var2 = StandardContentDialog.a(33, "mustlogin4,1");
                 if (null != var2) {
-                  sb.field_c[1] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  ClientConnectionSetup.field_c[1] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "mustlogin4,2");
                 if (null != var2) {
-                  sb.field_c[2] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  ClientConnectionSetup.field_c[2] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "mustlogin4,3");
                 if (var2 != null) {
-                  sb.field_c[3] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  ClientConnectionSetup.field_c[3] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "mustlogin4,4");
                 if (null != var2) {
-                  sb.field_c[4] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  ClientConnectionSetup.field_c[4] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "mustlogin4,5");
                 if (var2 != null) {
-                  sb.field_c[5] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  ClientConnectionSetup.field_c[5] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "mustlogin4,6");
                 if (var2 != null) {
-                  sb.field_c[6] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  ClientConnectionSetup.field_c[6] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "mustlogin4,7");
                 if (var2 != null) {
-                  sb.field_c[7] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
+                  ClientConnectionSetup.field_c[7] = AccountTextSupport.decodeCp1252Bytes((byte) -55, var2);
                 }
                 var2 = StandardContentDialog.a(33, "mustlogin_notloggedin");
                 if (var2 != null) {
@@ -3072,18 +3072,18 @@ abstract class LoginCredentials {
 
     abstract void writeCredentials(PacketBuffer param0, int param1);
 
-    final static m readRememberedLoginMethod(byte param0, java.applet.Applet param1) {
+    final static LoginMethod readRememberedLoginMethod(byte param0, java.applet.Applet param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
-        m[] var3 = null;
+        LoginMethod[] var3 = null;
         int var4 = 0;
-        m var5 = null;
+        LoginMethod var5 = null;
         int var6 = 0;
-        m stackIn_3_0 = null;
+        LoginMethod stackIn_3_0 = null;
         boolean stackIn_7_0 = false;
-        m stackIn_11_0 = null;
+        LoginMethod stackIn_11_0 = null;
         int stackIn_14_0 = 0;
-        m stackIn_18_0 = null;
+        LoginMethod stackIn_18_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -3101,7 +3101,7 @@ abstract class LoginCredentials {
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var3.length <= var4))) {
             var5 = var3[var4];
-            stackOut_6_0 = var5.a(84, var2);
+            stackOut_6_0 = var5.matchesLoginMethod(84, var2);
             stackIn_14_0 = stackOut_6_0 ? 1 : 0;
             stackIn_7_0 = stackOut_6_0;
             if (var6 == 0) {

@@ -185,11 +185,11 @@ class InteractiveWidget extends UiWidget {
         DequeWidgetContainer.field_z = DraggableWidgetContainer.a((byte) 115);
         CachedArchiveSource.field_A = new ModalDialogHost();
         if (param0 == 1) {
-          jd.a(true, true, 37);
+          AppletCanvasSupport.showLoginPanel(true, true, 37);
           return;
         }
         InteractiveWidget.h(-103);
-        jd.a(true, true, 37);
+        AppletCanvasSupport.showLoginPanel(true, true, 37);
     }
 
     final static int g(int param0) {

@@ -777,7 +777,7 @@ final class MidiPcmStream extends PcmStream {
           var2 = var28.readUnsignedByte(true);
           if (var2 != 0) {
             if (var2 != 1) {
-              uj.a("HS1: " + StandardContentDialog.h(param0 - 117), (Throwable) null, 1);
+              HyperlinkWidgetPainter.reportClientError("HS1: " + StandardContentDialog.h(param0 - 117), (Throwable) null, 1);
               ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-70);
               if (var26 == 0) {
                 return;

@@ -247,23 +247,23 @@ final class MusicPatchPcmStream extends PcmStream {
         field_q = null;
     }
 
-    final static void c(boolean param0) {
+    final static void finishClientDialogTransitions(boolean param0) {
         if (!param0) {
           return;
         }
-        SocketArchiveNetworkClient.f(-28390);
+        SocketArchiveNetworkClient.finishDialogTransitions(-28390);
     }
 
-    final static void a(byte param0) {
+    final static void pollGameModalInput(byte param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         var2 = Lexicominos.field_L ? 1 : 0;
         try {
-          if (!cg.a(75)) {
+          if (!PendingControlRequest.hasActiveGameModal(75)) {
             if (null != LitMeshRenderer.field_b &&
               LitMeshRenderer.field_b.focusLost) {
-              af.a(-98);
+              FullscreenExitController.exitFullscreen(-98);
               LoginPanel.field_L.showDialog(-14579, new FullscreenStatusDialog(LoginPanel.field_L, qg.field_a));
             }
             return;

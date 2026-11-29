@@ -28,7 +28,7 @@ final class ViewportSizingController {
         if (LitMeshRenderer.field_b != null) {
           return;
         }
-        if (jd.field_c <= 0) {
+        if (AppletCanvasSupport.field_c <= 0) {
           this.field_r = false;
         }
         if (this.field_r) {
@@ -190,7 +190,7 @@ final class ViewportSizingController {
         if (param0 != 0) {
           return true;
         }
-        stackIn_6_0 = (AlphaWidgetContainer.field_C >= this.field_p) && (jd.field_c > 0);
+        stackIn_6_0 = (AlphaWidgetContainer.field_C >= this.field_p) && (AppletCanvasSupport.field_c > 0);
         return stackIn_6_0;
     }
 

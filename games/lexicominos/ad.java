@@ -21,9 +21,9 @@ final class ad {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        int var3 = m.sampleFixedPointSine(param1, (byte) -89);
+        int var3 = LoginMethod.sampleFixedPointSine(param1, (byte) -89);
         int var4 = DequeWidgetContainer.a(-117, param1);
-        int var5 = m.sampleFixedPointSine(param2, (byte) -125);
+        int var5 = LoginMethod.sampleFixedPointSine(param2, (byte) -125);
         int var6 = DequeWidgetContainer.a(-60, param2);
         if (!param0) {
           var7 = (int)((long)var5 * (long)var3 >> 16);

@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ac {
+final class HorizontalFrameRenderer {
     static String field_a;
 
-    final static void a(boolean param0, int param1, RgbSprite[] param2, int param3, int param4) {
+    final static void drawHorizontalThreeSlice(boolean param0, int param1, RgbSprite[] param2, int param3, int param4) {
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -53,14 +53,14 @@ final class ac {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearFrameSupportText(int param0) {
         field_a = null;
         if (param0 != 4) {
-          ac.a(true, 32, true, true);
+          HorizontalFrameRenderer.getAlternateClickHint(true, 32, true, true);
         }
     }
 
-    final static String a(boolean param0, int param1, boolean param2, boolean param3) {
+    final static String getAlternateClickHint(boolean param0, int param1, boolean param2, boolean param3) {
         int var4 = 0;
         int var4Lifetime1;
         if (param1 >= -46) {

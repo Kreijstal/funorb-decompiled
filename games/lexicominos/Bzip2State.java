@@ -40,9 +40,9 @@ final class Bzip2State {
     static int[] field_G;
     static String field_d;
 
-    final static m[] b(byte param0) {
+    final static LoginMethod[] b(byte param0) {
         int var1 = -103 / ((10 - param0) / 62);
-        return new m[]{NameSuggestionsPanel.field_J, GuestPlayConfirmationForm.field_B, IntHashTable.field_b};
+        return new LoginMethod[]{NameSuggestionsPanel.field_J, GuestPlayConfirmationForm.field_B, IntHashTable.field_b};
     }
 
     public static void clearStaticReferences(byte param0) {

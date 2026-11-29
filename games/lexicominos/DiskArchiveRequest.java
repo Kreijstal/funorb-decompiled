@@ -67,12 +67,12 @@ final class DiskArchiveRequest extends ArchiveRequest {
             var4 = ProxyAuthenticationRequiredException.a(param0, (byte) -48);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!cf.a(var4.charAt(0), (byte) 78) &&
-                !cf.a(var4.charAt(-1 + var4.length()), (byte) 78)) {
+              if (!cf.isAccountNameSeparator(var4.charAt(0), (byte) 78) &&
+                !cf.isAccountNameSeparator(var4.charAt(-1 + var4.length()), (byte) 78)) {
                 var5 = 0;
                 for (var6 = 0; param0.length() > var6; var6++) {
                   var7 = param0.charAt(var6);
-                  if (!cf.a((char) var7, (byte) 78)) {
+                  if (!cf.isAccountNameSeparator((char) var7, (byte) 78)) {
                     var5 = 0;
                   } else {
                     var5++;
@@ -86,10 +86,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 if (var5 <= 0) {
                   return null;
                 }
-                stackIn_36_0 = ac.field_a;
+                stackIn_36_0 = HorizontalFrameRenderer.field_a;
                 return stackIn_36_0;
               }
-              stackIn_21_0 = ac.field_a;
+              stackIn_21_0 = HorizontalFrameRenderer.field_a;
               return stackIn_21_0;
             }
             stackIn_16_0 = wh.field_a;

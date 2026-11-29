@@ -11,8 +11,8 @@ class DualLinkNode extends IntrusiveNode {
     static String field_o;
     static AccountRequestState field_i;
 
-    final static void c(boolean param0) {
-        af.a(-56);
+    final static void closeClientServices(boolean param0) {
+        FullscreenExitController.exitFullscreen(-56);
         if (param0) {
           field_i = (AccountRequestState) null;
           if (null == CachedArchiveSource.field_y) {
@@ -28,7 +28,7 @@ class DualLinkNode extends IntrusiveNode {
             ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
             return;
           }
-          jd.a(CachedArchiveSource.field_y, 160);
+          AppletCanvasSupport.detachCanvasInputListeners(CachedArchiveSource.field_y, 160);
           StartupLogoRenderer.clearKeyboardInputHandler(-124);
           SocialContactEntry.clearMouseInputHandler(249);
           PendingGameSubmission.closeArchiveAndCacheServices(-45);
@@ -42,7 +42,7 @@ class DualLinkNode extends IntrusiveNode {
           return;
         }
         if (null != CachedArchiveSource.field_y) {
-          jd.a(CachedArchiveSource.field_y, 160);
+          AppletCanvasSupport.detachCanvasInputListeners(CachedArchiveSource.field_y, 160);
           StartupLogoRenderer.clearKeyboardInputHandler(-124);
           SocialContactEntry.clearMouseInputHandler(249);
           PendingGameSubmission.closeArchiveAndCacheServices(-45);
@@ -67,7 +67,7 @@ class DualLinkNode extends IntrusiveNode {
         ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-60);
     }
 
-    final static boolean a(byte param0) {
+    final static boolean shouldSendAccountName(byte param0) {
         if (param0 == 81) {
           return MouseWheelInput.field_c == field_i ? true : false;
         }
@@ -101,7 +101,7 @@ class DualLinkNode extends IntrusiveNode {
           }
           if (param1 != 15232) {
             var5 = (bd) null;
-            DualLinkNode.a(23, (int[]) null, (bd) null);
+            DualLinkNode.decodePackedWordRectangle(23, (int[]) null, (bd) null);
           }
           param2.setVisible(false);
           param2.dispose();
@@ -133,7 +133,7 @@ class DualLinkNode extends IntrusiveNode {
         field_n = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, boolean param4) {
+    final static void pushIntersectedClip(int param0, int param1, int param2, int param3, boolean param4) {
         if (!param4) {
           SoundCache.pushRasterState((byte) -128);
           SoftwareRasterizer.intersectClip(param2, param1, param0, param3);
@@ -162,7 +162,7 @@ class DualLinkNode extends IntrusiveNode {
     protected DualLinkNode() {
     }
 
-    final static int a(int param0, int param1) {
+    final static int handleAccountServiceConnectionFailure(int param0, int param1) {
         int var2;
         int var3;
         var3 = Lexicominos.field_L ? 1 : 0;
@@ -215,7 +215,7 @@ class DualLinkNode extends IntrusiveNode {
         return 1;
     }
 
-    final static void a(int param0, int[] param1, bd param2) {
+    final static void decodePackedWordRectangle(int param0, int[] param1, bd param2) {
         int var3_int = 0;
         try {
           var3_int = param2.field_h;
@@ -231,7 +231,7 @@ class DualLinkNode extends IntrusiveNode {
         }
     }
 
-    final static boolean d(boolean param0) {
+    final static boolean isClientViewAllowed(boolean param0) {
         if (!param0) {
           field_i = (AccountRequestState) null;
           return true;

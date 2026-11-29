@@ -28,7 +28,7 @@ final class StatefulSpriteWidgetStyle extends DefaultTextWidgetRenderer {
             stackIn_3_0 = (UiWidget) (param3);
           }
           var10 = (InteractiveWidget) (stackIn_3_0);
-          DualLinkNode.a(param3.field_t + (param1 + param3.field_j), param3.field_o + param0, param3.field_t + param1, param3.field_v + (param3.field_o + param0), false);
+          DualLinkNode.pushIntersectedClip(param3.field_t + (param1 + param3.field_j), param3.field_o + param0, param3.field_t + param1, param3.field_v + (param3.field_o + param0), false);
           if (var10 != null) {
             param2 = param2 & var10.field_D;
           }
@@ -207,7 +207,7 @@ final class StatefulSpriteWidgetStyle extends DefaultTextWidgetRenderer {
         boolean decompiledFrameRemainder0 = true;
         if (PacketBuffer.field_i >= 20 &&
           FallingLetterPiece.isMainUiReady(126) && (!(BufferedRandomAccessFile.field_l > 0) ||
-          DualLinkNode.d(true))) {
+          DualLinkNode.isClientViewAllowed(true))) {
           stackIn_9_0 = false;
           decompiledFrameRemainder0 = false;
         }

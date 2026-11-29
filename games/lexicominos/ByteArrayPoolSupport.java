@@ -81,8 +81,8 @@ final class ByteArrayPoolSupport {
           PendingIntArrayQuery.field_l > 0) {
           fieldTemp$3 = PendingIntArrayQuery.field_l - 1;
           PendingIntArrayQuery.field_l = PendingIntArrayQuery.field_l - 1;
-          var2_ref_byte__ = m.field_a[fieldTemp$3];
-          m.field_a[PendingIntArrayQuery.field_l] = null;
+          var2_ref_byte__ = LoginMethod.field_a[fieldTemp$3];
+          LoginMethod.field_a[PendingIntArrayQuery.field_l] = null;
           return var2_ref_byte__;
         }
         if (param1 == 5000 &&

@@ -50,7 +50,7 @@ final class MusicPatchNode extends IntrusiveNode {
         try {
           MeshRasterState.b();
           GrowableIntArray.field_e = new int[260];
-          sb.field_d = 11;
+          ClientConnectionSetup.field_d = 11;
           for (var1_int = 0; var1_int < 256; var1_int++) {
             var2 = 15.0;
             GrowableIntArray.field_e[var1_int] = (int)(Math.pow((double)((float)var1_int / 256.0f), var2) * 255.0);
@@ -75,7 +75,7 @@ final class MusicPatchNode extends IntrusiveNode {
     final static void resetTooltipState(byte param0) {
         CachedArchiveSource.field_m = 0;
         PendingHighScoreSubmission.field_p = null;
-        af.field_b = false;
+        FullscreenExitController.field_b = false;
         WordTileAnimation.field_r = -1;
         if (param0 != -52) {
           field_n = (RgbSprite) null;

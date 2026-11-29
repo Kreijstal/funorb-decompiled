@@ -279,7 +279,7 @@ abstract class MouseWheelInput {
         if (Character.isISOControl(param1)) {
           return false;
         }
-        if (jd.isAsciiLetterOrDigit((byte) -16, param1)) {
+        if (AppletCanvasSupport.isAsciiLetterOrDigit((byte) -16, param1)) {
           return true;
         }
         if (param1 != 45 &&

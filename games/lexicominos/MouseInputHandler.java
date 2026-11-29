@@ -504,8 +504,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           var21Lifetime1 = param0[0] - param2[0];
           var22Lifetime1 = -param2[1] + param0[1];
           var23Lifetime1 = -param2[2] + param0[2];
-          var9 = var23Lifetime1 * param2[5] + (param2[4] * var22Lifetime1 + var21Lifetime1 * param2[3]) >> 16 - sb.field_d;
-          var10 = var22Lifetime1 * param2[7] + var21Lifetime1 * param2[6] + param2[8] * var23Lifetime1 >> 16 - sb.field_d;
+          var9 = var23Lifetime1 * param2[5] + (param2[4] * var22Lifetime1 + var21Lifetime1 * param2[3]) >> 16 - ClientConnectionSetup.field_d;
+          var10 = var22Lifetime1 * param2[7] + var21Lifetime1 * param2[6] + param2[8] * var23Lifetime1 >> 16 - ClientConnectionSetup.field_d;
           var11 = var21Lifetime1 * param2[9] - (-(var22Lifetime1 * param2[10]) - var23Lifetime1 * param2[11]) >> 16;
           var21Lifetime2 = MeshRasterState.field_g;
           var22Lifetime2 = MeshRasterState.field_a;
@@ -516,8 +516,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               var24Lifetime1 = param5.field_h[var23Lifetime2];
               var25Lifetime1 = param5.field_I[var23Lifetime2];
               var26Lifetime1 = param5.field_g[var23Lifetime2];
-              var27Lifetime1 = (var12 * var24Lifetime1 + var25Lifetime1 * var15 + var26Lifetime1 * var18 >> -sb.field_d + 16) + var9;
-              var28Lifetime1 = (var19 * var26Lifetime1 + (var13 * var24Lifetime1 + var16 * var25Lifetime1) >> -sb.field_d + 16) + var10;
+              var27Lifetime1 = (var12 * var24Lifetime1 + var25Lifetime1 * var15 + var26Lifetime1 * var18 >> -ClientConnectionSetup.field_d + 16) + var9;
+              var28Lifetime1 = (var19 * var26Lifetime1 + (var13 * var24Lifetime1 + var16 * var25Lifetime1) >> -ClientConnectionSetup.field_d + 16) + var10;
               var29Lifetime1 = var11 + (var17 * var25Lifetime1 + (var24Lifetime1 * var14 + var20 * var26Lifetime1) >> 16);
               stackIn_60_0 = 50;
               stackIn_60_1 = var29Lifetime1;
@@ -543,8 +543,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                   ChatPacketDecoder.field_a[var23Lifetime2] = -2147483648;
                 }
                 if (param3) {
-                  pd.field_l[var23Lifetime2] = var27Lifetime1 >> sb.field_d;
-                  ValidatedTextField.field_U[var23Lifetime2] = var28Lifetime1 >> sb.field_d;
+                  pd.field_l[var23Lifetime2] = var27Lifetime1 >> ClientConnectionSetup.field_d;
+                  ValidatedTextField.field_U[var23Lifetime2] = var28Lifetime1 >> ClientConnectionSetup.field_d;
                   EmailFormatValidator.field_n[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;
@@ -567,7 +567,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                   var24Lifetime1Lifetime1 = param5.field_y[var23Lifetime2];
                   var25Lifetime1Lifetime1 = param5.field_i[var23Lifetime2];
                   var26Lifetime1Lifetime1 = param5.field_p[var23Lifetime2];
-                  pl.field_c[var23Lifetime2] = (var24Lifetime1Lifetime1 * var12 + var25Lifetime1Lifetime1 * var15 + var18 * var26Lifetime1Lifetime1 >> 16) + var9;
+                  OfflineStartupSupport.field_c[var23Lifetime2] = (var24Lifetime1Lifetime1 * var12 + var25Lifetime1Lifetime1 * var15 + var18 * var26Lifetime1Lifetime1 >> 16) + var9;
                   bd.field_k[var23Lifetime2] = var10 + (var24Lifetime1Lifetime1 * var13 + var25Lifetime1Lifetime1 * var16 + var19 * var26Lifetime1Lifetime1 >> 16);
                   AsyncUrlDownload.field_j[var23Lifetime2] = (var17 * var25Lifetime1Lifetime1 + var14 * var24Lifetime1Lifetime1 + var26Lifetime1Lifetime1 * var20 >> 16) + var11;
                   var24Lifetime1Lifetime1 = param5.field_o[var23Lifetime2];

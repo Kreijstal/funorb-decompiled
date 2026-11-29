@@ -92,7 +92,7 @@ final class PendingAchievementSubmission extends IntrusiveNode {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (jd.isAsciiLetterOrDigit((byte) -16, param1)) {
+          if (AppletCanvasSupport.isAsciiLetterOrDigit((byte) -16, param1)) {
             return true;
           }
           var7 = NamedFontLoader.field_a;

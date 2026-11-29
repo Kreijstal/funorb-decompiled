@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hd {
+final class StartupProgressRenderer {
     static DisplayNameSelectionPanel field_a;
 
-    public static void a(int param0) {
+    public static void clearStartupProgressPanel(int param0) {
         if (param0 > -100) {
           java.awt.Color var2 = (java.awt.Color) null;
-          hd.drawStartupProgressBar(-104, (byte) 63, (String) null, true, (java.awt.Color) null);
+          StartupProgressRenderer.drawStartupProgressBar(-104, (byte) 63, (String) null, true, (java.awt.Color) null);
         }
         field_a = null;
     }
 
-    final static void a(int[] param0, int param1, int param2, int param3, int param4, int param5, int[] param6, int param7, int param8, int param9) {
+    final static void drawScaledTextureColumn(int[] param0, int param1, int param2, int param3, int param4, int param5, int[] param6, int param7, int param8, int param9) {
         int var10_int = 0;
         int var11 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -70,8 +70,8 @@ final class hd {
         try {
           try {
             var9 = CachedArchiveSource.field_y.getGraphics();
-            if (null == af.field_a) {
-              af.field_a = new java.awt.Font("Helvetica", 1, 13);
+            if (null == FullscreenExitController.field_a) {
+              FullscreenExitController.field_a = new java.awt.Font("Helvetica", 1, 13);
             }
             if (param3) {
               var9.setColor(java.awt.Color.black);
@@ -91,7 +91,7 @@ final class hd {
               var10.setColor(java.awt.Color.black);
               var10.drawRect(1, 1, 301, 31);
               var10.fillRect(2 + 3 * param0, 2, 300 - param0 * 3, 30);
-              var10.setFont(af.field_a);
+              var10.setFont(FullscreenExitController.field_a);
               if (param1 != -90) {
                 field_a = (DisplayNameSelectionPanel) null;
               }
@@ -109,12 +109,12 @@ final class hd {
               var9.setColor(java.awt.Color.black);
               var9.drawRect(1 + var7, 1 + var8, 301, 31);
               var9.fillRect(param0 * 3 + 2 + var7, var8 + 2, 300 - 3 * param0, 30);
-              var9.setFont(af.field_a);
+              var9.setFont(FullscreenExitController.field_a);
               var9.setColor(java.awt.Color.white);
               var9.drawString(param2, (-(param2.length() * 6) + 304) / 2 + var7, 22 + var8);
             }
             if (null != TileDropGraphBuilder.field_c) {
-              var9.setFont(af.field_a);
+              var9.setFont(FullscreenExitController.field_a);
               var9.setColor(java.awt.Color.white);
               var9.drawString(TileDropGraphBuilder.field_c, AccountCreationResultPanel.field_sb / 2 - 6 * TileDropGraphBuilder.field_c.length() / 2, bk.field_d / 2 - 26);
             }
@@ -144,7 +144,7 @@ final class hd {
         }
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean hasUniformCharacters(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -158,7 +158,7 @@ final class hd {
           var2_int = param0.charAt(0);
           var3 = 1;
           if (param1 != 17) {
-            hd.a(89);
+            StartupProgressRenderer.clearStartupProgressPanel(89);
           }
           while (var3 < param0.length()) {
             if (param0.charAt(var3) != var2_int) {

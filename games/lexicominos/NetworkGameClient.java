@@ -23,8 +23,8 @@ abstract class NetworkGameClient extends GameAppletShell {
         var10.dispose();
         this.setBackground(java.awt.Color.black);
         DebouncedFieldValidator.field_e = this.field_u;
-        jh.a(14221, DebouncedFieldValidator.field_e);
-        sb.a(this.field_v, jh.field_a, this.field_q, 0, param2, param7, DebouncedFieldValidator.field_e, this.field_s, param4, this.field_D, this.field_B, 5000, this.field_r, this.field_x);
+        jh.selectLocalizedLoadingMessages(14221, DebouncedFieldValidator.field_e);
+        ClientConnectionSetup.initializeGameConnectionState(this.field_v, jh.field_a, this.field_q, 0, param2, param7, DebouncedFieldValidator.field_e, this.field_s, param4, this.field_D, this.field_B, 5000, this.field_r, this.field_x);
         ProgressDialog.a(this.field_D, this.field_s, DebouncedFieldValidator.field_e, jh.field_a, this.field_r, (byte) -92, param7, this.field_q, this.field_B);
         ValidationStatusWidget.g(false);
         NanoFrameTimer.field_c = bl.createMouseWheelInput(115);
@@ -46,21 +46,21 @@ abstract class NetworkGameClient extends GameAppletShell {
         gg.writeAppletSessionCookie(true, RichTextLayout.c(-14047), var2);
     }
 
-    private final void j(int param0) {
+    private final void enableGameRequestResponses(int param0) {
         TileDropComponent.field_o[4] = true;
         if (param0 >= -25) {
-          this.l(-103);
+          this.enableControlAcknowledgments(-103);
         }
     }
 
-    private final void i(int param0) {
+    private final void enableHighScoreResponses(int param0) {
         TileDropComponent.field_o[2] = true;
         if (param0 != -1) {
           this.field_r = -84;
         }
     }
 
-    private final void a(int param0, boolean param1) {
+    private final void enableCommonPacketTypes(int param0, boolean param1) {
         TileDropComponent.field_o[17] = true;
         TileDropComponent.field_o[0] = true;
         TileDropComponent.field_o[18] = true;
@@ -145,7 +145,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         var5 = Lexicominos.field_L ? 1 : 0;
         if (null != MouseInputHandler.field_a) {
           if (LitMeshRenderer.field_b == null) {
-            var6 = jd.a(-88);
+            var6 = AppletCanvasSupport.getClientContainer(-88);
             var4 = var6.getSize();
             MouseInputHandler.field_a.setRequestedSize(var4.height, (byte) -65, var4.width);
           }
@@ -155,7 +155,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         WeightedLruCache.snapshotPointerInput((byte) -21);
         if (!StatefulSpriteWidgetStyle.shouldContinueClientStartup(param1 ^ 24920) &&
           IntrusiveDequeCursor.field_g != 11) {
-          MusicPatchPcmStream.a((byte) 22);
+          MusicPatchPcmStream.pollGameModalInput((byte) 22);
         }
         if (null != NanoFrameTimer.field_c) {
           FloatingScoreLabel.field_l = NanoFrameTimer.field_c.pollRotation(82);
@@ -227,7 +227,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                     }
                   }
                 } else {
-                  sc.a(256, (byte) -114, jd.field_b);
+                  sc.a(256, (byte) -114, AppletCanvasSupport.field_b);
                 }
               }
               MusicPatchPcmStream.field_o = true;
@@ -346,7 +346,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (!param0 &&
           EditableTextField.field_O) {
-          jd.a(CachedArchiveSource.field_y, 160);
+          AppletCanvasSupport.detachCanvasInputListeners(CachedArchiveSource.field_y, 160);
           this.f(param1 ^ -468);
           FallingLetterPiece.attachCanvasInputListeners(CachedArchiveSource.field_y, (byte) 105);
         }
@@ -439,7 +439,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             decompiledCaughtException = decompiledCaughtParameter0;
             var6_ref = (Exception) (Object) decompiledCaughtException;
             var10 = (String) null;
-            uj.a((String) null, (Throwable) ((Object) var6_ref), 1);
+            HyperlinkWidgetPainter.reportClientError((String) null, (Throwable) ((Object) var6_ref), 1);
             this.showErrorPage("crash", 92);
           }
           return;
@@ -507,19 +507,19 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
     }
 
-    final void a(boolean param0, boolean param1, boolean param2, byte param3, boolean param4) {
-        this.a(3, false);
+    final void configureEnabledPacketTypes(boolean param0, boolean param1, boolean param2, byte param3, boolean param4) {
+        this.enableCommonPacketTypes(3, false);
         if (param0) {
-          this.l(-74);
+          this.enableControlAcknowledgments(-74);
         }
         if (param2) {
-          this.i(-1);
+          this.enableHighScoreResponses(-1);
         }
         if (param4) {
-          this.j(-67);
+          this.enableGameRequestResponses(-67);
         }
         if (param1) {
-          this.d((byte) -47);
+          this.enableAuxiliaryRequestResponses((byte) -47);
         }
         int var6 = -104 % ((param3 - 77) / 34);
     }
@@ -617,7 +617,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             rf.reloadAppletPage(20104, RichTextLayout.c(-14047));
           }
           if (12 == var4) {
-            pd.a(cf.c(32), -120, RichTextLayout.c(param1 - 14047));
+            pd.a(cf.getPendingAccountPagePath(32), -120, RichTextLayout.c(param1 - 14047));
           }
           if (13 == var4) {
             try {
@@ -638,7 +638,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var5 = (Exception) (Object) decompiledCaughtException;
-              uj.a("S1", (Throwable) ((Object) var5), 1);
+              HyperlinkWidgetPainter.reportClientError("S1", (Throwable) ((Object) var5), 1);
               var10 = (String) null;
               ArchiveProvider.a((String) null, (byte) 118);
               MatchingFieldValidator.field_m = null;
@@ -661,7 +661,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
     }
 
-    private final void l(int param0) {
+    private final void enableControlAcknowledgments(int param0) {
         TileDropComponent.field_o[1] = true;
         int var2 = 65 % ((62 - param0) / 33);
     }
@@ -713,14 +713,14 @@ abstract class NetworkGameClient extends GameAppletShell {
                                 return;
                               }
                               if (var2 == 17) {
-                                this.k(126);
+                                this.handleOpenUrlPacket(126);
                                 return;
                               }
                               if (var2 == 18) {
                                 NodeHashTableIterator.handleLoginCapabilityReset((byte) -117);
                                 return;
                               }
-                              uj.a("MGS1: " + StandardContentDialog.h(param0 ^ 6689), (Throwable) null, 1);
+                              HyperlinkWidgetPainter.reportClientError("MGS1: " + StandardContentDialog.h(param0 ^ 6689), (Throwable) null, 1);
                               ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-118);
                               return;
                             }
@@ -745,12 +745,12 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           return;
         }
-        uj.a("MGS2: " + StandardContentDialog.h(param0 + 6632), (Throwable) null, param0 + 6722);
+        HyperlinkWidgetPainter.reportClientError("MGS2: " + StandardContentDialog.h(param0 + 6632), (Throwable) null, param0 + 6722);
         ProxyAuthenticationRequiredException.closeBufferedSocketWithIntGuard(-79);
         return;
     }
 
-    private final void k(int param0) {
+    private final void handleOpenUrlPacket(int param0) {
         int var4 = 0;
         byte[] var5 = null;
         int var2 = ig.field_a.readUnsignedByte(true);
@@ -759,12 +759,12 @@ abstract class NetworkGameClient extends GameAppletShell {
           var4 = -1 + EmailLoginCredentials.field_c;
           var5 = new byte[var4];
           ig.field_a.readCipheredBytes(var4, 0, 55, var5);
-          m.a(var3 != 0, true, AccountTextSupport.decodeCp1252Bytes((byte) -55, var5), RichTextLayout.c(-14047));
+          LoginMethod.openExternalUrl(var3 != 0, true, AccountTextSupport.decodeCp1252Bytes((byte) -55, var5), RichTextLayout.c(-14047));
           return;
         }
     }
 
-    private final void d(byte param0) {
+    private final void enableAuxiliaryRequestResponses(byte param0) {
         if (param0 != -47) {
           return;
         }

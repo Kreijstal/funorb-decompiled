@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class uj implements WidgetRenderer {
+final class HyperlinkWidgetPainter implements WidgetRenderer {
     static IndexedSprite[] field_a;
     private int field_b;
     static int[][] field_f;
@@ -11,7 +11,7 @@ final class uj implements WidgetRenderer {
     private BitmapFont field_d;
     private int field_e;
 
-    public static void a(boolean param0) {
+    public static void clearHyperlinkSupportReferences(boolean param0) {
         if (param0) {
           field_a = null;
           field_c = null;
@@ -19,13 +19,13 @@ final class uj implements WidgetRenderer {
           return;
         }
         java.awt.Canvas var2 = (java.awt.Canvas) null;
-        uj.a(-66, (java.awt.Canvas) null);
+        HyperlinkWidgetPainter.drawLoadingFrame(-66, (java.awt.Canvas) null);
         field_a = null;
         field_c = null;
         field_f = (int[][]) null;
     }
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void drawLoadingFrame(int param0, java.awt.Canvas param1) {
         try {
           int var2_int = 25 % ((param0 - 3) / 42);
           if (11 == IntrusiveDequeCursor.field_g) {
@@ -38,7 +38,7 @@ final class uj implements WidgetRenderer {
         }
     }
 
-    final static void a(String param0, Throwable param1, int param2) {
+    final static void reportClientError(String param0, Throwable param1, int param2) {
         try {
           PlatformTaskDispatcher stackIn_12_0;
           int stackIn_12_1;
@@ -177,13 +177,13 @@ final class uj implements WidgetRenderer {
         }
     }
 
-    public uj() {
+    public HyperlinkWidgetPainter() {
         this.field_b = 1;
         this.field_d = ResizableModalDialog.field_Q;
         this.field_e = 1;
     }
 
-    uj(BitmapFont param0, int param1, int param2) {
+    HyperlinkWidgetPainter(BitmapFont param0, int param1, int param2) {
         try {
           this.field_b = param1;
           this.field_e = param2;

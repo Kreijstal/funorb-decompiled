@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class sb {
+final class ClientConnectionSetup {
     private static long[] field_a;
     static String field_b;
     static String[] field_c;
@@ -11,7 +11,7 @@ final class sb {
     static int[][] field_e;
     static int field_d;
 
-    final static void a(int param0) {
+    final static void beginReconnectFlow(int param0) {
         MusicPatch.resetAccountFlow(-6399);
         DualLinkNode.field_k = true;
         SectorCacheStore.field_g = true;
@@ -19,7 +19,7 @@ final class sb {
         if (param0 >= -121) {
           return;
         }
-        m.a(eh.field_c, -121, false);
+        LoginMethod.showAccountLoginDialog(eh.field_c, -121, false);
     }
 
     public static void resetStaticState(int param0) {
@@ -32,7 +32,7 @@ final class sb {
         field_c = null;
     }
 
-    final static void a(long param0, PlatformTaskDispatcher param1, int param2, int param3, boolean param4, int param5, int param6, int param7, int param8, int param9, String param10, int param11, int param12, boolean param13) {
+    final static void initializeGameConnectionState(long param0, PlatformTaskDispatcher param1, int param2, int param3, boolean param4, int param5, int param6, int param7, int param8, int param9, String param10, int param11, int param12, boolean param13) {
         try {
           RuntimeException stackIn_15_0 = null;
           StringBuilder stackIn_15_1 = null;
@@ -66,7 +66,7 @@ final class sb {
               }
             }
             if (param3 != 0) {
-              sb.resetStaticState(-85);
+              ClientConnectionSetup.resetStaticState(-85);
             }
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {

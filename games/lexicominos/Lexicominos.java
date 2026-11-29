@@ -15,7 +15,7 @@ public final class Lexicominos extends NetworkGameClient {
     private int field_J;
     public static boolean field_L;
 
-    private final boolean a(byte param0, boolean param1) {
+    private final boolean loadGameResources(byte param0, boolean param1) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         RgbSprite dupTemp$2 = null;
@@ -114,7 +114,7 @@ public final class Lexicominos extends NetworkGameClient {
                                 if (!param1) {
                                   return false;
                                 }
-                                MusicPatchPcmStream.c(true);
+                                MusicPatchPcmStream.finishClientDialogTransitions(true);
                                 WhirlpoolHasher.field_m[0] = VorbisSample.loadByName(GrowableIntArray.field_a, "", "turnover_page").decodeAllToPcm();
                                 WhirlpoolHasher.field_m[1] = VorbisSample.loadByName(GrowableIntArray.field_a, "", "drop_book").decodeAllToPcm();
                                 WhirlpoolHasher.field_m[4] = VorbisSample.loadByName(GrowableIntArray.field_a, "", "x2").decodeAllToPcm();
@@ -163,7 +163,7 @@ public final class Lexicominos extends NetworkGameClient {
             return false;
           }
           if (SecondaryNodeDequeIterator.field_b != null) {
-            ModalDialog.a(16, pl.field_b, 91.0f);
+            ModalDialog.a(16, OfflineStartupSupport.field_b, 91.0f);
             this.renderClientFrame(param0 + 18466);
             SocialContactEntry.field_gb = null;
             GrowableIntArray.field_a = null;
@@ -234,7 +234,7 @@ public final class Lexicominos extends NetworkGameClient {
                 if (var3_int >= 15) {
                   BitPacketBuffer.field_r = 0;
                   SpriteGeometry.field_v = 90;
-                  cg.field_j = -1;
+                  PendingControlRequest.field_j = -1;
                   ImageProducerRasterBuffer.field_j = -2;
                   break;
                 }
@@ -430,7 +430,7 @@ public final class Lexicominos extends NetworkGameClient {
             stackIn_159_0 = var7_int;
             stackIn_159_1 = WordBoard.field_e.length;
             if (stackIn_159_0 < stackIn_159_1) {
-              WordBoard.field_e[var7_int] = this.a(-128, LoginCredentialsFactory.field_d[var7_int]);
+              WordBoard.field_e[var7_int] = this.buildPaddedSpriteOutline(-128, LoginCredentialsFactory.field_d[var7_int]);
               StripedProgressWidget.field_A[var7_int] = WordBoard.field_e[var7_int].copy();
               var8_ref_int__ = StripedProgressWidget.field_A[var7_int].field_y;
               stackIn_170_0 = var8_ref_int__;
@@ -448,7 +448,7 @@ public final class Lexicominos extends NetworkGameClient {
                 continue;
               }
             } else {
-              DebouncedFieldValidator.field_b = this.a(param0 ^ -62, ArchiveIndex.field_u);
+              DebouncedFieldValidator.field_b = this.buildPaddedSpriteOutline(param0 ^ -62, ArchiveIndex.field_u);
               fl.field_c = DebouncedFieldValidator.field_b.copy();
               stackIn_170_0 = fl.field_c.field_y;
             }
@@ -582,12 +582,12 @@ public final class Lexicominos extends NetworkGameClient {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setOverlayCenter(int param0, int param1, int param2) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
         try {
           if (param1 <= 57) {
-            Lexicominos.o(111);
+            Lexicominos.clearAppletSupportReferences(111);
           }
           CrossfadingMidiPcmStream.field_D = param0;
           TileDropComponent.field_p = param2;
@@ -599,7 +599,7 @@ public final class Lexicominos extends NetworkGameClient {
         }
     }
 
-    private final void a(int param0, RgbSprite param1, RgbSprite param2, int param3) {
+    private final void renderBoardAndMenuLayers(int param0, RgbSprite param1, RgbSprite param2, int param3) {
         RuntimeException runtimeException = null;
         int[] var5 = null;
         int var6 = 0;
@@ -659,7 +659,7 @@ public final class Lexicominos extends NetworkGameClient {
         }
     }
 
-    private final void a(int param0, int[] param1, int param2, int param3, int[] param4, int param5, int[] param6, byte param7, int[] param8) {
+    private final void composeProjectedLayers(int param0, int[] param1, int param2, int param3, int[] param4, int param5, int[] param6, byte param7, int[] param8) {
         int stackIn_102_0 = 0;
         RuntimeException stackIn_109_0 = null;
         StringBuilder stackIn_109_1 = null;
@@ -915,7 +915,7 @@ public final class Lexicominos extends NetworkGameClient {
         RuntimeException var2 = null;
         var3 = field_L ? 1 : 0;
         try {
-          Lexicominos.o(2);
+          Lexicominos.clearAppletSupportReferences(2);
           LitMeshRenderer.clearStaticReferences(param0 ^ -43);
           bl.resetStaticState((byte) 111);
           PackedWordDictionary.clearDictionarySupportReferences((byte) -100);
@@ -943,7 +943,7 @@ public final class Lexicominos extends NetworkGameClient {
           ah.clearStaticReferences((byte) -95);
           il.clearStaticReferences(0);
           ChatMessage.resetStaticState(true);
-          af.clearStaticReferences(param0 ^ 25);
+          FullscreenExitController.clearStaticReferences(param0 ^ 25);
           hi.clearStaticReferences(5);
           ig.clearStaticReferences(-71);
           FrameTimer.a(255);
@@ -1011,7 +1011,7 @@ public final class Lexicominos extends NetworkGameClient {
           IndexedSpriteState.clearStaticReferences((byte) 70);
           ByteArrayPoolSupport.a(87);
           IsaacRandom.clearStaticReferences((byte) -81);
-          SocketArchiveNetworkClient.e((byte) -15);
+          SocketArchiveNetworkClient.clearMenuSupportArrays((byte) -15);
           DualLinkDeque.clearStaticReferences((byte) -127);
           NetworkArchiveRequest.clearStaticReferences((byte) -63);
           SectorCacheStore.resetStaticState(param0 ^ 72);
@@ -1065,10 +1065,10 @@ public final class Lexicominos extends NetworkGameClient {
           ProxyAuthenticationRequiredException.clearStaticReferences((byte) -18);
           NanoFrameTimer.clearStaticReferences(true);
           ImageProducerRasterBuffer.clearStaticReferences((byte) -126);
-          jd.resetStaticState((byte) -118);
+          AppletCanvasSupport.resetStaticState((byte) -118);
           DisplayMode.clearStaticReferences((byte) -128);
           WordTileAnimation.clearWordAnimationSupportReferences((byte) -53);
-          ac.a(param0 - 75);
+          HorizontalFrameRenderer.clearFrameSupportText(param0 - 75);
           WhirlpoolHasher.clearStaticReferences(0);
           MusicPatch.clearMusicPatchSupportReferences(false);
           MusicPatchEnvelope.clearStaticReferences(870040769);
@@ -1083,11 +1083,11 @@ public final class Lexicominos extends NetworkGameClient {
           ValidationStatusWidget.a((byte) 81);
           te.clearStaticReferences((byte) -122);
           TextFieldValidator.clearStaticReferences(0);
-          pl.clearStaticReferences(0);
+          OfflineStartupSupport.clearStaticReferences(0);
           RegistrationAgreementPane.clearStaticReferences(300);
           RadialSelectorWidget.clearDeclaredStaticReferences(-126);
           AudioFilter.clearStaticReferences();
-          hd.a(-115);
+          StartupProgressRenderer.clearStartupProgressPanel(-115);
           RichTextLayout.resetStaticState(param0 - 159);
           GrowableIntArray.clearStaticReferences(-116);
           DraggableWidgetContainer.clearStaticReferences(225);
@@ -1097,15 +1097,15 @@ public final class Lexicominos extends NetworkGameClient {
           WeightedCacheEntry.clearStaticReferences(-119);
           StrongCacheEntry.releaseDeclaredStaticReferences(-8601);
           ProxySocketConnector.clearDeclaredStaticReferences(-123);
-          sb.resetStaticState(16478);
+          ClientConnectionSetup.resetStaticState(16478);
           NodeHashTableIterator.clearIteratorSupportString(param0 ^ -30299);
           SecondaryNodeDequeIterator.clearStaticReferences(true);
           HighScoreTable.clearStaticReferences((byte) 5);
           PendingHighScoreSubmission.clearStaticReferences((byte) 88);
           d.clearStaticReferences(false);
-          cg.clearStaticReferences((byte) -119);
+          PendingControlRequest.clearStaticReferences((byte) -119);
           v.clearStaticReferences(-13714);
-          uj.a(true);
+          HyperlinkWidgetPainter.clearHyperlinkSupportReferences(true);
           id.clearStaticReferences((byte) 96);
           di.clearStaticReferences(false);
           AlphaWidgetContainer.clearStaticReferences(0);
@@ -1120,7 +1120,7 @@ public final class Lexicominos extends NetworkGameClient {
           c.clearStaticReferences(117);
           DialogMessagePane.clearStaticReferences(-16531);
           PieceAxisMotion.clearMotionSupportReference(3);
-          m.clearStaticReferences(1000);
+          LoginMethod.clearStaticReferences(1000);
           Base37LoginCredentials.clearStaticReferences(false);
           AlternateBase37LoginCredentials.clearDeclaredStaticReferences(false);
           EmailLoginCredentials.clearEmailLoginSupportStrings(true);
@@ -1154,7 +1154,7 @@ public final class Lexicominos extends NetworkGameClient {
         }
     }
 
-    private final void g(byte param0) {
+    private final void initializeLoadedGame(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
@@ -1189,7 +1189,7 @@ public final class Lexicominos extends NetworkGameClient {
           CrossfadingMidiPcmStream.field_n.field_A.setInitialChannelProgram(128, true, 9);
           CrossfadingMidiPcmStream.field_n.field_s.setInitialChannelProgram(128, true, 9);
           LocalizedGameTextLoader.field_b.setRootStream(CrossfadingMidiPcmStream.field_n);
-          this.a(false, param0, true, (byte) 18, false);
+          this.configureEnabledPacketTypes(false, param0, true, (byte) 18, false);
           BoundedRandomAccessFile.field_b = 0;
           MatchingFieldValidator.field_n = 10640990;
           SecondaryNodeDequeIterator.field_c = 3941155;
@@ -1198,7 +1198,7 @@ public final class Lexicominos extends NetworkGameClient {
         }
     }
 
-    private final boolean p(int param0) {
+    private final boolean canRenderGameView(int param0) {
         RuntimeException var2 = null;
         boolean stackIn_10_0 = false;
         RuntimeException decompiledCaughtException = null;
@@ -1215,7 +1215,7 @@ public final class Lexicominos extends NetworkGameClient {
         }
     }
 
-    private final void c(boolean param0) {
+    private final void processGameConnection(boolean param0) {
         RuntimeException runtimeException = null;
         PendingAchievementSubmission var2 = null;
         int var2_int = 0;
@@ -1261,7 +1261,7 @@ public final class Lexicominos extends NetworkGameClient {
         }
     }
 
-    private final void h(byte param0) {
+    private final void openGameResourceArchives(byte param0) {
         boolean discarded$1 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -1278,7 +1278,7 @@ public final class Lexicominos extends NetworkGameClient {
           ClientCanvasRenderer.field_a = WordBoardDictionary.openStartupResourceArchive(false, 6);
           SecondaryNodeDequeIterator.field_b = WordBoardDictionary.openStartupResourceArchive(false, 7);
           if (param0 <= 77) {
-            discarded$1 = this.p(71);
+            discarded$1 = this.canRenderGameView(71);
           }
           SocialContactEntry.field_gb = WordBoardDictionary.openStartupResourceArchive(false, 8);
           DualLinkDeque.field_e = WordBoardDictionary.openStartupResourceArchive(false, 9);
@@ -1296,14 +1296,14 @@ public final class Lexicominos extends NetworkGameClient {
         RuntimeException var2 = null;
         try {
           if (param0 != 40) {
-            discarded$1 = this.p(56);
+            discarded$1 = this.canRenderGameView(56);
           }
           LocalizedGameTextLoader.field_b.dispose();
           DefaultTextWidgetRenderer.field_h.dispose();
           if (LitMeshRenderer.field_b != null) {
-            af.a(-65);
+            FullscreenExitController.exitFullscreen(-65);
           }
-          DualLinkNode.c(false);
+          DualLinkNode.closeClientServices(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1352,11 +1352,11 @@ public final class Lexicominos extends NetworkGameClient {
             return;
           }
           if (!WordBoardDictionary.field_g) {
-            uj.a(106, (java.awt.Canvas) (var2));
+            HyperlinkWidgetPainter.drawLoadingFrame(106, (java.awt.Canvas) (var2));
             return;
           }
-          if (!this.p(param0 - 18380)) {
-            uj.a(-101, (java.awt.Canvas) (var2));
+          if (!this.canRenderGameView(param0 - 18380)) {
+            HyperlinkWidgetPainter.drawLoadingFrame(-101, (java.awt.Canvas) (var2));
             return;
           }
           if (ImageProducerRasterBuffer.field_j != -2 &&
@@ -1375,66 +1375,66 @@ public final class Lexicominos extends NetworkGameClient {
           if (ImageProducerRasterBuffer.field_j != -2 &&
             BitPacketBuffer.field_r != -2) {
             if (~ImageProducerRasterBuffer.field_j == ~BitPacketBuffer.field_r) {
-              this.a(param0 + 3730, ValidatedTextField.field_S, LabeledWidgetContainer.field_O, ImageProducerRasterBuffer.field_j);
-              this.a(LabeledWidgetContainer.field_O.field_y, ValidatedTextField.field_S.field_y, false);
+              this.renderBoardAndMenuLayers(param0 + 3730, ValidatedTextField.field_S, LabeledWidgetContainer.field_O, ImageProducerRasterBuffer.field_j);
+              this.drawProjectedLayers(LabeledWidgetContainer.field_O.field_y, ValidatedTextField.field_S.field_y, false);
               decompiledFrameRemainder0 = (var4 != 0);
             }
             if (decompiledFrameRemainder0) {
-              boolean decompiledSharedTail0 = !(cg.field_j > 0);
+              boolean decompiledSharedTail0 = !(PendingControlRequest.field_j > 0);
               if (!decompiledSharedTail0) {
-                this.a(param0 ^ 4498, ValidatedTextField.field_S, LabeledWidgetContainer.field_O, ImageProducerRasterBuffer.field_j);
-                this.a(22110, v.field_z, NameSuggestionsPanel.field_C, BitPacketBuffer.field_r);
+                this.renderBoardAndMenuLayers(param0 ^ 4498, ValidatedTextField.field_S, LabeledWidgetContainer.field_O, ImageProducerRasterBuffer.field_j);
+                this.renderBoardAndMenuLayers(22110, v.field_z, NameSuggestionsPanel.field_C, BitPacketBuffer.field_r);
                 decompiledSharedTail0 = (var4 != 0);
               }
               if (decompiledSharedTail0) {
-                this.a(22110, ValidatedTextField.field_S, LabeledWidgetContainer.field_O, BitPacketBuffer.field_r);
-                this.a(22110, v.field_z, NameSuggestionsPanel.field_C, ImageProducerRasterBuffer.field_j);
+                this.renderBoardAndMenuLayers(22110, ValidatedTextField.field_S, LabeledWidgetContainer.field_O, BitPacketBuffer.field_r);
+                this.renderBoardAndMenuLayers(22110, v.field_z, NameSuggestionsPanel.field_C, ImageProducerRasterBuffer.field_j);
               }
               if (SpriteGeometry.field_v == 0) {
-                this.a(LabeledWidgetContainer.field_O.field_y, ValidatedTextField.field_S.field_y, false);
+                this.drawProjectedLayers(LabeledWidgetContainer.field_O.field_y, ValidatedTextField.field_S.field_y, false);
                 decompiledFrameRemainder0 = (var4 != 0);
               }
               if (decompiledFrameRemainder0) {
                 if (SpriteGeometry.field_v != 40) {
-                  this.a(LabeledWidgetContainer.field_O.field_y, v.field_z.field_y, false);
-                  this.a(SpriteGeometry.field_v, NameSuggestionsPanel.field_C, (byte) 34, ValidatedTextField.field_S);
+                  this.drawProjectedLayers(LabeledWidgetContainer.field_O.field_y, v.field_z.field_y, false);
+                  this.drawProjectedMenuTransition(SpriteGeometry.field_v, NameSuggestionsPanel.field_C, (byte) 34, ValidatedTextField.field_S);
                   if (var4 != 0) {
-                    this.a(NameSuggestionsPanel.field_C.field_y, v.field_z.field_y, false);
-                    this.a(22110, v.field_z, LabeledWidgetContainer.field_O, 0);
+                    this.drawProjectedLayers(NameSuggestionsPanel.field_C.field_y, v.field_z.field_y, false);
+                    this.renderBoardAndMenuLayers(22110, v.field_z, LabeledWidgetContainer.field_O, 0);
                     if (SpriteGeometry.field_v > 40) {
                       stackIn_64_0 = 40;
                     } else {
                       stackIn_64_0 = SpriteGeometry.field_v;
                     }
                     var3 = stackIn_64_0;
-                    this.a(-102, GzipDecompressor.field_f[var3], v.field_z, c.field_i[var3], GameAppletShell.field_l[var3]);
+                    this.drawProjectedBoardSurface(-102, GzipDecompressor.field_f[var3], v.field_z, c.field_i[var3], GameAppletShell.field_l[var3]);
                     ib.field_a[var3].draw(0, 0);
                   }
                 } else {
-                  this.a(NameSuggestionsPanel.field_C.field_y, v.field_z.field_y, false);
+                  this.drawProjectedLayers(NameSuggestionsPanel.field_C.field_y, v.field_z.field_y, false);
                   if (var4 != 0) {
-                    this.a(22110, v.field_z, LabeledWidgetContainer.field_O, 0);
+                    this.renderBoardAndMenuLayers(22110, v.field_z, LabeledWidgetContainer.field_O, 0);
                     if (SpriteGeometry.field_v > 40) {
                       stackIn_64_0 = 40;
                     } else {
                       stackIn_64_0 = SpriteGeometry.field_v;
                     }
                     var3 = stackIn_64_0;
-                    this.a(-102, GzipDecompressor.field_f[var3], v.field_z, c.field_i[var3], GameAppletShell.field_l[var3]);
+                    this.drawProjectedBoardSurface(-102, GzipDecompressor.field_f[var3], v.field_z, c.field_i[var3], GameAppletShell.field_l[var3]);
                     ib.field_a[var3].draw(0, 0);
                   }
                 }
               }
             }
           } else {
-            this.a(22110, v.field_z, LabeledWidgetContainer.field_O, 0);
+            this.renderBoardAndMenuLayers(22110, v.field_z, LabeledWidgetContainer.field_O, 0);
             if (SpriteGeometry.field_v > 40) {
               stackIn_64_0 = 40;
             } else {
               stackIn_64_0 = SpriteGeometry.field_v;
             }
             var3 = stackIn_64_0;
-            this.a(-102, GzipDecompressor.field_f[var3], v.field_z, c.field_i[var3], GameAppletShell.field_l[var3]);
+            this.drawProjectedBoardSurface(-102, GzipDecompressor.field_f[var3], v.field_z, c.field_i[var3], GameAppletShell.field_l[var3]);
             ib.field_a[var3].draw(0, 0);
           }
           if (2 <= PendingAchievementSubmission.field_i) {
@@ -1444,7 +1444,7 @@ public final class Lexicominos extends NetworkGameClient {
             SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_f, SoftwareRasterizer.field_a);
             StartupLogoRenderer.configurePopupFrame(GameAppletShell.field_o, 10, (byte) -105, 10);
           }
-          if (je.field_a != 0) {
+          if (SessionFadeState.field_a != 0) {
             var3Lifetime1 = SpriteGeometry.field_v << 3;
             if (var3Lifetime1 > 0) {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_f, SoftwareRasterizer.field_a, 0, var3Lifetime1);
@@ -1472,7 +1472,7 @@ public final class Lexicominos extends NetworkGameClient {
         }
     }
 
-    private final void a(int[] param0, int[] param1, boolean param2) {
+    private final void drawProjectedLayers(int[] param0, int[] param1, boolean param2) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -1481,7 +1481,7 @@ public final class Lexicominos extends NetworkGameClient {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          this.a(0, param1, 0, 0, SoftwareRasterizer.field_b, 0, GameAppletShell.field_b, (byte) 121, param0);
+          this.composeProjectedLayers(0, param1, 0, 0, SoftwareRasterizer.field_b, 0, GameAppletShell.field_b, (byte) 121, param0);
           if (param2) {
             field_I = (RgbSprite) null;
           }
@@ -1533,13 +1533,13 @@ public final class Lexicominos extends NetworkGameClient {
           DefaultTextWidgetRenderer.field_h.serviceOutput();
           if (null != LitMeshRenderer.field_b &&
             LitMeshRenderer.field_b.focusLost) {
-            af.a(-53);
+            FullscreenExitController.exitFullscreen(-53);
             LocalizedGameTextLoader.showGameOverlayIfEnabled(4);
           }
           stackIn_12_1 = (null != LitMeshRenderer.field_b);
           this.serviceFramework(stackIn_12_1, -1);
           if (ne.field_e) {
-            this.h((byte) 121);
+            this.openGameResourceArchives((byte) 121);
             ne.field_e = false;
           }
           if (StatefulSpriteWidgetStyle.shouldContinueClientStartup(-24921)) {
@@ -1547,7 +1547,7 @@ public final class Lexicominos extends NetworkGameClient {
             if (StatefulSpriteWidgetStyle.shouldContinueClientStartup(-24921)) {
               if (FallingLetterPiece.isMainUiReady(89) &&
                 !WordBoardDictionary.field_g) {
-                discarded$0 = this.a((byte) -86, false);
+                discarded$0 = this.loadGameResources((byte) -86, false);
               }
               return;
             }
@@ -1555,15 +1555,15 @@ public final class Lexicominos extends NetworkGameClient {
           boolean decompiledFrameRemainder0 = true;
           var2_int = 0;
           if (WordBoardDictionary.field_g) {
-            if (!this.p(0)) {
+            if (!this.canRenderGameView(0)) {
               if (DialogMessagePane.field_D != null &&
                 DialogMessagePane.field_D.field_h) {
                 this.field_K = true;
                 sc.field_g = sc.field_g | DialogMessagePane.field_D.field_i;
                 MouseWheelInput.field_a = MouseWheelInput.field_a & ~DialogMessagePane.field_D.field_i;
                 DialogMessagePane.field_D = null;
-                MusicPatchPcmStream.c(!param0);
-                SocketArchiveNetworkClient.a(this, 117);
+                MusicPatchPcmStream.finishClientDialogTransitions(!param0);
+                SocketArchiveNetworkClient.configureOnlineMenus(this, 117);
                 decompiledFrameRemainder0 = (ImageProducerRasterBuffer.field_j == 7);
                 if ((decompiledFrameRemainder0) &&
                   (decompiledFrameRemainder0 = (MouseWheelInput.field_a == 0))) {
@@ -1580,7 +1580,7 @@ public final class Lexicominos extends NetworkGameClient {
             }
             if (decompiledFrameRemainder0) {
               if (FullscreenFocusCanvas.a(-17977)) {
-                if (je.field_a != 0) {
+                if (SessionFadeState.field_a != 0) {
                   var2_int = 1;
                   decompiledFrameRemainder0 = (var4 != 0);
                 }
@@ -1595,7 +1595,7 @@ public final class Lexicominos extends NetworkGameClient {
                         break;
                       }
                     case 2:
-                      af.a(-61);
+                      FullscreenExitController.exitFullscreen(-61);
                       if (var4 == 0) {
                         break;
                       }
@@ -1621,7 +1621,7 @@ public final class Lexicominos extends NetworkGameClient {
                   if ((decompiledSharedTail0) && (1 == var3 ||
                     var3 == 2)) {
                     if (LitMeshRenderer.field_b != null) {
-                      af.a(-108);
+                      FullscreenExitController.exitFullscreen(-108);
                     }
                     if (var3 == 2) {
                       BufferedSocket.openQuitPage(0, RichTextLayout.c(-14047));
@@ -1630,9 +1630,9 @@ public final class Lexicominos extends NetworkGameClient {
                   if (var4 != 0) {
                     var2_int = 1;
                     NamedFontLoader.processAccountDialogInput(FloatingScoreLabel.field_l, true);
-                    if (this.a((byte) -86, true)) {
-                      MusicPatchPcmStream.c(!param0);
-                      this.g((byte) -83);
+                    if (this.loadGameResources((byte) -86, true)) {
+                      MusicPatchPcmStream.finishClientDialogTransitions(!param0);
+                      this.initializeLoadedGame((byte) -83);
                       SectorCacheStore.b(5);
                       WordBoardDictionary.field_g = true;
                     }
@@ -1641,9 +1641,9 @@ public final class Lexicominos extends NetworkGameClient {
                   var2_int = 1;
                   if (var4 != 0) {
                     NamedFontLoader.processAccountDialogInput(FloatingScoreLabel.field_l, true);
-                    if (this.a((byte) -86, true)) {
-                      MusicPatchPcmStream.c(!param0);
-                      this.g((byte) -83);
+                    if (this.loadGameResources((byte) -86, true)) {
+                      MusicPatchPcmStream.finishClientDialogTransitions(!param0);
+                      this.initializeLoadedGame((byte) -83);
                       SectorCacheStore.b(5);
                       WordBoardDictionary.field_g = true;
                     }
@@ -1653,42 +1653,42 @@ public final class Lexicominos extends NetworkGameClient {
             }
           } else {
             NamedFontLoader.processAccountDialogInput(FloatingScoreLabel.field_l, true);
-            if (this.a((byte) -86, true)) {
-              MusicPatchPcmStream.c(!param0);
-              this.g((byte) -83);
+            if (this.loadGameResources((byte) -86, true)) {
+              MusicPatchPcmStream.finishClientDialogTransitions(!param0);
+              this.initializeLoadedGame((byte) -83);
               SectorCacheStore.b(5);
               WordBoardDictionary.field_g = true;
             }
           }
           regionExit1: {
             if (var2_int != 0) {
-              if (je.field_a != 0) {
-                if (je.field_a == 1) {
+              if (SessionFadeState.field_a != 0) {
+                if (SessionFadeState.field_a == 1) {
                   fieldTemp$1 = SpriteGeometry.field_v + 1;
                   SpriteGeometry.field_v = SpriteGeometry.field_v + 1;
                   if (fieldTemp$1 != 32) {
                     break regionExit1;
                   }
                   if (FullscreenFocusCanvas.a(-17977)) {
-                    pl.a((byte) -85);
+                    OfflineStartupSupport.completeOfflineLoginTransition((byte) -85);
                     if (var4 != 0) {
                       TileFallConstraint.finishOfflineStartup(14891);
                     }
                   } else {
                     TileFallConstraint.finishOfflineStartup(14891);
                   }
-                  je.field_a = 2;
+                  SessionFadeState.field_a = 2;
                   if (var4 == 0) {
                     break regionExit1;
                   }
                 }
-                if (2 != je.field_a) {
+                if (2 != SessionFadeState.field_a) {
                   fieldTemp$2 = SpriteGeometry.field_v - 1;
                   SpriteGeometry.field_v = SpriteGeometry.field_v - 1;
                   if (fieldTemp$2 != 0) {
                     break regionExit1;
                   }
-                  je.field_a = 0;
+                  SessionFadeState.field_a = 0;
                   if (var4 == 0) {
                     break regionExit1;
                   }
@@ -1716,7 +1716,7 @@ public final class Lexicominos extends NetworkGameClient {
                   ImageProducerRasterBuffer.field_j = 0;
                   DiskCacheWorker.a(3 * KeyboardInputHandler.field_a.field_E >> 1, 4, 320, jh.field_b, 12, KeyboardInputHandler.field_a, 4, (byte) 86, GameMusicSelector.field_c, false, 1 + KeyboardInputHandler.field_a.field_E, 240);
                 }
-                je.field_a = 3;
+                SessionFadeState.field_a = 3;
                 BitPacketBuffer.field_r = ImageProducerRasterBuffer.field_j;
                 if (var4 == 0) {
                   break regionExit1;
@@ -1739,7 +1739,7 @@ public final class Lexicominos extends NetworkGameClient {
                     if (PendingAchievementSubmission.field_i >= 2) {
                       ob.resizeBuilderWithPadding(0, sk.field_a, (byte) 22, ' ');
                     }
-                    this.a((byte) -77, false, 2, -1);
+                    this.startMenuTransition((byte) -77, false, 2, -1);
                     if (var4 == 0) {
                       continue;
                     }
@@ -1834,7 +1834,7 @@ public final class Lexicominos extends NetworkGameClient {
                 }
                 break regionExit1;
               }
-              SpriteGeometry.field_v = SpriteGeometry.field_v + cg.field_j;
+              SpriteGeometry.field_v = SpriteGeometry.field_v + PendingControlRequest.field_j;
               if (ImageProducerRasterBuffer.field_j >= 0 &&
                 vg.field_d[ImageProducerRasterBuffer.field_j].field_m != null) {
                 vg.field_d[ImageProducerRasterBuffer.field_j].field_m.advanceScoreDisplayAndBoardEffects(2);
@@ -1843,7 +1843,7 @@ public final class Lexicominos extends NetworkGameClient {
                 IntHashTable.field_c != null) {
                 IntHashTable.field_c.advanceScoreDisplayAndBoardEffects(2);
               }
-              if ((SpriteGeometry.field_v - 20) * cg.field_j >= 20) {
+              if ((SpriteGeometry.field_v - 20) * PendingControlRequest.field_j >= 20) {
                 if (BitPacketBuffer.field_r == -2) {
                   if (SpriteGeometry.field_v != 40) {
                     break regionExit1;
@@ -1870,7 +1870,7 @@ public final class Lexicominos extends NetworkGameClient {
               }
             }
           }
-          this.c(param0);
+          this.processGameConnection(param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1879,7 +1879,7 @@ public final class Lexicominos extends NetworkGameClient {
         }
     }
 
-    private final void a(int param0, int[] param1, RgbSprite param2, int[] param3, int[] param4) {
+    private final void drawProjectedBoardSurface(int param0, int[] param1, RgbSprite param2, int[] param3, int[] param4) {
         int stackIn_21_0 = 0;
         int stackIn_21_1 = 0;
         RuntimeException stackIn_27_0 = null;
@@ -1966,7 +1966,7 @@ public final class Lexicominos extends NetworkGameClient {
                     var28 = var28 + SoftwareRasterizer.field_f * var29;
                     var25 = var25 - var29;
                   }
-                  hd.a(param2.field_y, var28, var26, var25, 0, SoftwareRasterizer.field_f, SoftwareRasterizer.field_b, var18 >> 20, 311, var27);
+                  StartupProgressRenderer.drawScaledTextureColumn(param2.field_y, var28, var26, var25, 0, SoftwareRasterizer.field_f, SoftwareRasterizer.field_b, var18 >> 20, 311, var27);
                   var18 = var18 + var19;
                   var20 = var20 + var21;
                   var22 = var22 + var23;
@@ -2015,7 +2015,7 @@ public final class Lexicominos extends NetworkGameClient {
         }
     }
 
-    private final RgbSprite a(int param0, RgbSprite param1) {
+    private final RgbSprite buildPaddedSpriteOutline(int param0, RgbSprite param1) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int stackIn_3_0 = 0;
@@ -2140,7 +2140,7 @@ public final class Lexicominos extends NetworkGameClient {
         }
     }
 
-    public static void o(int param0) {
+    public static void clearAppletSupportReferences(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -2158,7 +2158,7 @@ public final class Lexicominos extends NetworkGameClient {
         }
     }
 
-    final void a(byte param0, boolean param1, int param2, int param3) {
+    final void startMenuTransition(byte param0, boolean param1, int param2, int param3) {
         boolean stackIn_17_0 = false;
         int stackIn_42_0 = 0;
         BinaryBitmapFont stackIn_42_1 = null;
@@ -2193,14 +2193,14 @@ public final class Lexicominos extends NetworkGameClient {
             vg.field_d[param2].field_g = param3;
           }
           if (SoundCache.field_b[BitPacketBuffer.field_r + 2] > SoundCache.field_b[2 + ImageProducerRasterBuffer.field_j]) {
-            cg.field_j = 1;
+            PendingControlRequest.field_j = 1;
             SpriteGeometry.field_v = 0;
             if (var8 != 0) {
-              cg.field_j = -1;
+              PendingControlRequest.field_j = -1;
               SpriteGeometry.field_v = 40;
             }
           } else {
-            cg.field_j = -1;
+            PendingControlRequest.field_j = -1;
             SpriteGeometry.field_v = 40;
           }
           boolean decompiledFrameCompleted0 = true;
@@ -2262,7 +2262,7 @@ public final class Lexicominos extends NetworkGameClient {
               stackIn_50_6 = -95;
               stackIn_51_7 = (MouseWheelInput.field_a != 0);
               stackIn_55_8 = (0 != IntHashTable.field_c.field_J);
-              stackIn_50_0[stackIn_50_1] = stackIn_50_2 + (stackIn_50_3 + ((BinaryBitmapFont) (Object) stackIn_50_4).lineCount(ac.a(stackIn_50_5, stackIn_50_6, stackIn_51_7, stackIn_55_8), 254) * var7);
+              stackIn_50_0[stackIn_50_1] = stackIn_50_2 + (stackIn_50_3 + ((BinaryBitmapFont) (Object) stackIn_50_4).lineCount(HorizontalFrameRenderer.getAlternateClickHint(stackIn_50_5, stackIn_50_6, stackIn_51_7, stackIn_55_8), 254) * var7);
             }
           }
           if (decompiledFrameCompleted0) {
@@ -2279,7 +2279,7 @@ public final class Lexicominos extends NetworkGameClient {
         }
     }
 
-    final static void a(int param0, cg param1, int param2) {
+    final static void writePendingControlRequest(int param0, PendingControlRequest param1, int param2) {
         RuntimeException runtimeException = null;
         BitPacketBuffer var3 = null;
         RuntimeException stackIn_8_0 = null;
@@ -2309,7 +2309,7 @@ public final class Lexicominos extends NetworkGameClient {
         }
     }
 
-    private final void a(int param0, RgbSprite param1, byte param2, RgbSprite param3) {
+    private final void drawProjectedMenuTransition(int param0, RgbSprite param1, byte param2, RgbSprite param3) {
         int stackIn_6_0 = 0;
         int stackIn_6_1 = 0;
         RuntimeException stackIn_28_0 = null;
@@ -2405,7 +2405,7 @@ public final class Lexicominos extends NetworkGameClient {
                   var24 = var24 - var28;
                   var25 = var25 + var26 * var28;
                 }
-                hd.a(var15.field_y, var27, var25, var24, 0, SoftwareRasterizer.field_f, SoftwareRasterizer.field_b, var17 >> 20, 311, var26);
+                StartupProgressRenderer.drawScaledTextureColumn(var15.field_y, var27, var25, var24, 0, SoftwareRasterizer.field_f, SoftwareRasterizer.field_b, var17 >> 20, 311, var26);
                 var18 = var18 + var19;
                 var17 = var17 + var22;
                 var20 = var20 + var21;

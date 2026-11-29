@@ -168,7 +168,7 @@ final class WordBoard {
         var3 = (bd) (this.field_y.beginForward(true));
         var4 = 77 % ((param0 - 52) / 55);
         while (var3 != null) {
-          DualLinkNode.a(12, var11, var3);
+          DualLinkNode.decodePackedWordRectangle(12, var11, var3);
           var5 = var11[2] * var11[3];
           var6 = ib.field_g[var5] * this.field_l;
           this.field_a = this.field_a - (var6 << 5);
@@ -518,7 +518,7 @@ final class WordBoard {
                 var9_array = new int[4];
                 var15 = (bd) (this.field_y.beginForward(true));
                 while (var15 != null) {
-                  DualLinkNode.a(12, var14, var15);
+                  DualLinkNode.decodePackedWordRectangle(12, var14, var15);
                   stackIn_173_0 = var14[2] + var14[1] - 1;
                   stackIn_173_1 = var6Lifetime2;
                   if (stackIn_173_0 > stackIn_173_1) {
@@ -733,7 +733,7 @@ final class WordBoard {
                   if (AccountRequestState.a((byte) -112)) {
                     stackIn_218_0 = ((MouseWheelInput.field_a | this.field_J) == 0) ? 0 : 6;
                     var5 = stackIn_218_0;
-                    this.field_u.a((byte) 88, false, var5, var5);
+                    this.field_u.startMenuTransition((byte) 88, false, var5, var5);
                   } else {
                     stackIn_213_0 = this.field_u;
                     stackIn_213_1 = 83;
@@ -743,7 +743,7 @@ final class WordBoard {
                     } else {
                       stackIn_214_3 = 1;
                     }
-                    ((Lexicominos) (Object) stackIn_213_0).a((byte) stackIn_213_1, stackIn_213_2, stackIn_214_3, 0);
+                    ((Lexicominos) (Object) stackIn_213_0).startMenuTransition((byte) stackIn_213_1, stackIn_213_2, stackIn_214_3, 0);
                   }
                 }
               }
@@ -938,7 +938,7 @@ final class WordBoard {
         var3 = 0;
         var4 = (bd) (this.field_y.beginForward(true));
         while (var4 != null) {
-          DualLinkNode.a(12, var18, var4);
+          DualLinkNode.decodePackedWordRectangle(12, var18, var4);
           var5_ref_StringBuilder = new StringBuilder(var18[3] * var18[2]);
           var6 = var18[0];
           var7 = var18[1];
@@ -991,7 +991,7 @@ final class WordBoard {
         }
         var4Lifetime1 = (bd) (this.field_y.beginForward(true));
         while (var4Lifetime1 != null) {
-          DualLinkNode.a(param0 - 19064, var18, var4Lifetime1);
+          DualLinkNode.decodePackedWordRectangle(param0 - 19064, var18, var4Lifetime1);
           var5 = 1 + var18[0];
           for (var6Lifetime1 = var18[0] - (var18[3] - 1); var6Lifetime1 < var5; var6Lifetime1++) {
             var7Lifetime1 = var18[1] + var18[2];
@@ -1001,7 +1001,7 @@ final class WordBoard {
           }
           var4Lifetime1 = (bd) (this.field_y.nextForward(2));
         }
-        cf.a(this, (byte) 50);
+        cf.dropUnsupportedBoardTiles(this, (byte) 50);
         return;
     }
 
@@ -1137,7 +1137,7 @@ final class WordBoard {
           var19 = new int[4];
           var11 = (bd) (this.field_y.beginForward(true));
           while (var11 != null) {
-            DualLinkNode.a(12, var19, var11);
+            DualLinkNode.decodePackedWordRectangle(12, var19, var11);
             this.drawMatchedWordFrame(var19, 371);
             var11 = (bd) (this.field_y.nextForward(2));
           }

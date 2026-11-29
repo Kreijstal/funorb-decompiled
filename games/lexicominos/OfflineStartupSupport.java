@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pl {
+final class OfflineStartupSupport {
     static int[] field_c;
     static String field_a;
     static String field_b;
@@ -18,7 +18,7 @@ final class pl {
         field_b = null;
     }
 
-    final static void a(byte param0) {
+    final static void completeOfflineLoginTransition(byte param0) {
         if (!qg.field_d) {
           throw new IllegalStateException();
         }

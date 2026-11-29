@@ -109,7 +109,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8_ref = decompiledCaughtException;
-              uj.a((String) null, var8_ref, 1);
+              HyperlinkWidgetPainter.reportClientError((String) null, var8_ref, 1);
               this.showErrorPage("crash", 82);
             }
             if (param4 < 3) {
@@ -708,7 +708,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              uj.a((String) null, (Throwable) (var1), 1);
+              HyperlinkWidgetPainter.reportClientError((String) null, (Throwable) (var1), 1);
               this.showErrorPage("crash", 89);
             }
             this.shutdownApplet(true, -23646);

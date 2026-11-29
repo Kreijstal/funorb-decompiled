@@ -36,7 +36,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         fb.field_g = param2;
         RichTextLayout.field_o = param1;
         SocialContactEntry.field_fb = param4;
-        sb.field_f = param3;
+        ClientConnectionSetup.field_f = param3;
         if (param0 != -5094) {
           field_D = (PendingAchievementQuery) null;
         }

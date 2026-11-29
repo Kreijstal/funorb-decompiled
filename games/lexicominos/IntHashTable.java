@@ -3,14 +3,14 @@
  */
 final class IntHashTable {
     private int[] field_a;
-    static m field_b;
+    static LoginMethod field_b;
     static String field_d;
     static WordBoard field_c;
 
     final static char decodeCp1252Byte(byte param0, byte param1) {
         int var3 = 0;
         if (param1 != 26) {
-          field_b = (m) null;
+          field_b = (LoginMethod) null;
         }
         int var2 = 255 & param0;
         if (0 == var2) {
@@ -163,7 +163,7 @@ final class IntHashTable {
     }
 
     static {
-        field_b = new m("");
+        field_b = new LoginMethod("");
         field_d = "Unfortunately we are unable to create an account for you at this time.";
     }
 }

@@ -82,9 +82,9 @@ final class EmailLoginCredentials extends LoginCredentials {
     final static int getAccountAgeYears(boolean param0) {
         if (!param0) {
           field_c = -69;
-          return cg.field_l;
+          return PendingControlRequest.field_l;
         }
-        return cg.field_l;
+        return PendingControlRequest.field_l;
     }
 
     final static void sortIntegerNodeValues(byte param0, IntrusiveDeque param1) {

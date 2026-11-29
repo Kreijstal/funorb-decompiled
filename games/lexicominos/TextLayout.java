@@ -172,7 +172,7 @@ abstract class TextLayout {
               MusicPatchEnvelope.field_f = ig.field_a.readLong((byte) -110);
               PendingAchievementSubmission.field_i = ig.field_a.readUnsignedByte(true);
               ig.field_a.readUnsignedByte(true);
-              jd.field_c = ig.field_a.readUnsignedShort(param1 - 1698573631);
+              AppletCanvasSupport.field_c = ig.field_a.readUnsignedShort(param1 - 1698573631);
               var6 = ig.field_a.readNullableString((byte) -90);
               var7 = ig.field_a.readUnsignedByte(true);
               if ((1 & var7) != 0) {
@@ -212,7 +212,7 @@ abstract class TextLayout {
               if (var6 != null) {
                 MouseWheelInput.writeAppletSettingsCookie(var6, -11971, RichTextLayout.c(-14047));
               }
-              if (0 >= jd.field_c &&
+              if (0 >= AppletCanvasSupport.field_c &&
                 !jl.field_c) {
                 try {
                   JavaScriptBridge.callWithoutArguments(true, RichTextLayout.c(-14047), "unzap");
@@ -222,13 +222,13 @@ abstract class TextLayout {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(RichTextLayout.c(-14047), 22347, "zap", new Object[]{jd.decodeBase37DisplayName(MusicPatchEnvelope.field_f, param1 + 62)});
+                  JavaScriptBridge.callWithArguments(RichTextLayout.c(-14047), 22347, "zap", new Object[]{AppletCanvasSupport.decodeBase37DisplayName(MusicPatchEnvelope.field_f, param1 + 62)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               }
-              if (jd.field_c > 0) {
+              if (AppletCanvasSupport.field_c > 0) {
                 MidiPcmStream.field_F = true;
               }
               SpriteGeometry.field_q.setCipherSeed(DropTargetWidgetContainer.field_F, param1 ^ -48);

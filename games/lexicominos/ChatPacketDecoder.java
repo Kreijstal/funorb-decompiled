@@ -18,7 +18,7 @@ final class ChatPacketDecoder {
           0 <= var1.indexOf('@')) {
           var1 = "";
         }
-        return new AccountRequestValue(ClientStateMarker.getCurrentAccountIdentifier(false), DualLinkNode.a((byte) 81));
+        return new AccountRequestValue(ClientStateMarker.getCurrentAccountIdentifier(false), DualLinkNode.shouldSendAccountName((byte) 81));
     }
 
     final static PendingAchievementSubmission queueAchievementSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
@@ -97,7 +97,7 @@ final class ChatPacketDecoder {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          uj.a("CC1", (Throwable) ((Object) var6), 1);
+          HyperlinkWidgetPainter.reportClientError("CC1", (Throwable) ((Object) var6), 1);
           PackedWordDictionary.field_d = null;
           oe.field_b = null;
           return new ChatMessage(param1);

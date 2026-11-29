@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class m {
+final class LoginMethod {
     private String field_c;
     static byte[][] field_a;
     static String field_b;
@@ -23,7 +23,7 @@ final class m {
         return param0 >= 2048 ? v.field_w[4096 - param0] : v.field_w[param0];
     }
 
-    final boolean a(int param0, String param1) {
+    final boolean matchesLoginMethod(int param0, String param1) {
         RuntimeException var3 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -50,7 +50,7 @@ final class m {
         }
     }
 
-    final static void a(String param0, int param1, boolean param2) {
+    final static void showAccountLoginDialog(String param0, int param1, boolean param2) {
         try {
           AccountRequestValue.field_d = true;
           StatefulSpriteWidgetStyle.field_w = param2 ? true : false;
@@ -77,7 +77,7 @@ final class m {
         }
     }
 
-    final static void a(boolean param0, boolean param1, String param2, java.applet.Applet param3) {
+    final static void openExternalUrl(boolean param0, boolean param1, String param2, java.applet.Applet param3) {
         try {
           java.net.MalformedURLException var4 = null;
           RuntimeException var4_ref = null;
@@ -101,7 +101,7 @@ final class m {
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              uj.a("MGR1: " + param2, (Throwable) null, 1);
+              HyperlinkWidgetPainter.reportClientError("MGR1: " + param2, (Throwable) null, 1);
               return;
             }
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -129,7 +129,7 @@ final class m {
         }
     }
 
-    m(String param0) {
+    LoginMethod(String param0) {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cg extends IntrusiveNode {
+final class PendingControlRequest extends IntrusiveNode {
     static String[] field_i;
     int field_h;
     static int field_l;
     static int field_j;
     int field_k;
 
-    final static void a(BinaryBitmapFont param0, RgbSprite param1, int param2, int param3, byte param4, int param5, int param6, char param7) {
+    final static void drawTileWithCenteredLetter(BinaryBitmapFont param0, RgbSprite param1, int param2, int param3, byte param4, int param5, int param6, char param7) {
         try {
           param1.draw(param6, param3);
           int var8_int = 118 % ((param4 - 3) / 50);
@@ -18,7 +18,7 @@ final class cg extends IntrusiveNode {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean hasActiveGameModal(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 <= 39) {
           return true;
@@ -32,7 +32,7 @@ final class cg extends IntrusiveNode {
         int var1 = 84 % ((16 - param0) / 36);
     }
 
-    final static int a(String[] args, BitmapFont param1, byte param2, String param3, int param4) {
+    final static int wrapBalancedText(String[] args, BitmapFont param1, byte param2, String param3, int param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -128,7 +128,7 @@ final class cg extends IntrusiveNode {
         }
     }
 
-    private cg() throws Throwable {
+    private PendingControlRequest() throws Throwable {
         throw new Error();
     }
 

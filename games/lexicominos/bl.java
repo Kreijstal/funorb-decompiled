@@ -70,7 +70,7 @@ class bl {
         int var3;
         var3 = Lexicominos.field_L ? 1 : 0;
         if (param1 == 2) {
-          if (jd.field_c <= 0) {
+          if (AppletCanvasSupport.field_c <= 0) {
             if (AccountRequestState.a((byte) -116)) {
               var2 = 0;
             } else {
@@ -92,7 +92,7 @@ class bl {
           }
         } else {
           field_a = (String) null;
-          if (jd.field_c <= 0) {
+          if (AppletCanvasSupport.field_c <= 0) {
             if (AccountRequestState.a((byte) -116)) {
               var2 = 0;
             } else {

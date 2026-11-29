@@ -6,17 +6,17 @@ final class DirectByteStorage extends ByteStorage {
 
     final static void a(byte param0, int param1) {
         int var2_int = 0;
-        cg var3 = null;
+        PendingControlRequest var3 = null;
         int var4 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var4 = Lexicominos.field_L ? 1 : 0;
         try {
           var2_int = -95 % ((25 - param0) / 50);
-          var3 = (cg) (DualLinkNode.field_n.beginForward(true));
+          var3 = (PendingControlRequest) (DualLinkNode.field_n.beginForward(true));
           while (var3 != null) {
-            Lexicominos.a(-17800, var3, param1);
-            var3 = (cg) (DualLinkNode.field_n.nextForward(2));
+            Lexicominos.writePendingControlRequest(-17800, var3, param1);
+            var3 = (PendingControlRequest) (DualLinkNode.field_n.nextForward(2));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

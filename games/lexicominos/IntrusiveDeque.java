@@ -11,7 +11,7 @@ final class IntrusiveDeque {
           DequeWidgetContainer.field_x = param0;
           fb.field_m = param1;
           pb.field_i = param3;
-          Lexicominos.a(SoftwareRasterizer.field_f / 2, 67, SoftwareRasterizer.field_a / 2);
+          Lexicominos.setOverlayCenter(SoftwareRasterizer.field_f / 2, 67, SoftwareRasterizer.field_a / 2);
           DialogMessagePane.a(-5094, param1.field_t, param1.field_t + param1.field_G, param3.field_t, param3.field_G + param3.field_t);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "ng.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

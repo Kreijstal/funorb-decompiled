@@ -17,7 +17,7 @@ final class jh {
         field_b = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void selectLocalizedLoadingMessages(int param0, int param1) {
         WidgetStyleProperties.field_w = ArchiveIndex.field_p[param1];
         if (param0 != 14221) {
           return;

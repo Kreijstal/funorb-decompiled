@@ -70,7 +70,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var5 = new DialogMessagePane(this, this.field_jb, param2);
           if (param1 == 5) {
             var5.addActionButton(StripedProgressWidget.field_B, 11, 122);
-            var5.addActionButton(jd.field_d, 17, -62);
+            var5.addActionButton(AppletCanvasSupport.field_d, 17, -62);
           } else {
             if (param1 != 256) {
               stackIn_11_0 = var5;

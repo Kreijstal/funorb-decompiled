@@ -57,7 +57,7 @@ final class AccountServiceResult {
           }
           MouseWheelInput.field_c = c.field_o;
           if (param1 == 255) {
-            stackIn_7_0 = !(cg.field_l >= 13);
+            stackIn_7_0 = !(PendingControlRequest.field_l >= 13);
             WidgetStateStyle.field_k = PendingIntArrayQuery.createAccountSuccessResult(stackIn_7_0, 102);
             var7 = (String[]) null;
             BitPacketBuffer.updateOptionLists((byte) 83, (String[]) null);

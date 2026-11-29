@@ -41,8 +41,8 @@ final class qk {
           var3 = var10.readUnsignedByte(true);
           var4 = var10.readInt((byte) 19);
           var5 = -48 % ((-21 - param0) / 59);
-          if (var4 >= 0 && (jd.field_a == 0 ||
-            !(jd.field_a < var4))) {
+          if (var4 >= 0 && (AppletCanvasSupport.field_a == 0 ||
+            !(AppletCanvasSupport.field_a < var4))) {
             if (var3 == 0) {
               var13 = new byte[var4];
               var11 = var13;
@@ -52,8 +52,8 @@ final class qk {
               return stackIn_7_0;
             }
             var6 = var10.readInt((byte) 19);
-            if (var6 >= 0 && (jd.field_a == 0 ||
-              !(jd.field_a < var6))) {
+            if (var6 >= 0 && (AppletCanvasSupport.field_a == 0 ||
+              !(AppletCanvasSupport.field_a < var6))) {
               var14 = new byte[var6];
               var12 = var14;
               var7 = var12;

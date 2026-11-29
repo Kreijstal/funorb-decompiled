@@ -72,7 +72,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_12_0 = StartupLogoRenderer.field_d;
             return stackIn_12_0;
           }
-          if (hd.a(var5, 17)) {
+          if (StartupProgressRenderer.hasUniformCharacters(var5, 17)) {
             stackIn_16_0 = ArchiveLoadingProgress.field_b;
             return stackIn_16_0;
           }

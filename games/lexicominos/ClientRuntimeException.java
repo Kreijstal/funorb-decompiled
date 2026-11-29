@@ -40,7 +40,7 @@ final class ClientRuntimeException extends RuntimeException {
           var3 = var10.readUnsignedByte(true);
           var10.beginBitAccess(10);
           ResourceArchive.field_d = ValidatedTextField.a(var10, -121);
-          uj.field_f = new int[var3][];
+          HyperlinkWidgetPainter.field_f = new int[var3][];
           RadialSelectorWidget.field_J = new TriangleMesh[var3];
           for (var4 = 0; var4 < var3; var4++) {
             RadialSelectorWidget.field_J[var4] = FrameTimer.a(var8, ClientStateMarker.bitwiseXor(param0, -114));
@@ -53,7 +53,7 @@ final class ClientRuntimeException extends RuntimeException {
             var5.scaleVertices(6, 6, (byte) 52, 1, 6);
             var5.ensureVertexBounds((byte) -50);
             var6 = new int[]{var5.field_v + var5.field_m >> 1, var5.field_M + var5.field_G >> 1, var5.field_F + var5.field_O >> 1};
-            uj.field_f[var9] = var6;
+            HyperlinkWidgetPainter.field_f[var9] = var6;
             var5.translateVertices(-var6[2], -var6[1], false, -var6[0]);
             var9++;
           }

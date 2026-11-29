@@ -92,7 +92,7 @@ abstract class AwtRasterBuffer {
         if (param3 != -11902) {
           field_d = (String) null;
         }
-        return sb.field_c[var4];
+        return ClientConnectionSetup.field_c[var4];
     }
 
     abstract void drawImage(int param0, java.awt.Graphics param1, byte param2, int param3);

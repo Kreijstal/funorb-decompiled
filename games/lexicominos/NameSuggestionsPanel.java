@@ -5,7 +5,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
     private String[] field_D;
     private NameSuggestionListener field_L;
     private InteractiveWidget[] field_G;
-    static m field_J;
+    static LoginMethod field_J;
     static volatile int field_I;
     static String field_K;
     static String[] field_F;
@@ -39,7 +39,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        uj var4 = null;
+        HyperlinkWidgetPainter var4 = null;
         int var6 = 0;
         var6 = Lexicominos.field_L ? 1 : 0;
         try {
@@ -52,9 +52,9 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               this.field_D[var4_int] = AccountRegistrationPanel.a((CharSequence) ((Object) param0[var4_int]), (byte) -126).replace(' ', ' ');
             }
             if (param1) {
-              field_J = (m) null;
+              field_J = (LoginMethod) null;
             }
-            var4 = new uj(ResizableModalDialog.field_Q, 0, 1);
+            var4 = new HyperlinkWidgetPainter(ResizableModalDialog.field_Q, 0, 1);
             this.field_G = new InteractiveWidget[1 + var3_int];
             for (var5 = 0; var3_int > var5; var5++) {
               this.field_G[var5] = new InteractiveWidget(this.field_D[var5], (WidgetEventListener) (this));
@@ -193,12 +193,12 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             if (var4.length() < 1) {
               return false;
             }
-            if (!cf.a(var4.charAt(0), (byte) 78) &&
-              !cf.a(var4.charAt(-1 + var4.length()), (byte) 78)) {
+            if (!cf.isAccountNameSeparator(var4.charAt(0), (byte) 78) &&
+              !cf.isAccountNameSeparator(var4.charAt(-1 + var4.length()), (byte) 78)) {
               var5 = 0;
               for (var6 = 0; var6 < param0.length(); var6++) {
                 var7 = param0.charAt(var6);
-                if (!cf.a((char) var7, (byte) 78)) {
+                if (!cf.isAccountNameSeparator((char) var7, (byte) 78)) {
                   var5 = 0;
                 } else {
                   var5++;
@@ -251,7 +251,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
 
     static {
         field_I = 0;
-        field_J = new m("email");
+        field_J = new LoginMethod("email");
         field_K = "Create";
         field_F = new String[]{"Waiting for text", "Warte auf Text", "En attente du texte", "Aguardando textos", "Op tekst wachten", "Esperando a texto"};
         field_C = new RgbSprite(311, 450);

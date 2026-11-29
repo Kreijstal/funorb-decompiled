@@ -111,7 +111,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_M.setFieldValidator(new AgeValidator(this.field_M), (byte) 23);
         this.field_I.field_D = false;
         this.field_I.field_i = (WidgetRenderer) ((Object) new v());
-        this.field_P.field_i = (WidgetRenderer) ((Object) new uj());
+        this.field_P.field_i = (WidgetRenderer) ((Object) new HyperlinkWidgetPainter());
         this.field_E.field_i = (WidgetRenderer) ((Object) new id(10000536));
         id dupTemp$0 = new id(10000536);
         this.field_K.field_i = (WidgetRenderer) ((Object) dupTemp$0);
@@ -291,7 +291,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_9_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = jd.decodeBase37DisplayName(PcmOutputWorker.encodeNameBase37((byte) -58, param0), 37);
+          var2 = AppletCanvasSupport.decodeBase37DisplayName(PcmOutputWorker.encodeNameBase37((byte) -58, param0), 37);
           if (var2 == null) {
             var2 = "";
           }

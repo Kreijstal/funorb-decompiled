@@ -128,7 +128,7 @@ final class AgeValidator extends TextFieldValidator {
         try {
           AwtRasterBuffer.field_d = param0;
           rf.field_b = param2;
-          m.a(DualLinkNode.field_o, -118, param3);
+          LoginMethod.showAccountLoginDialog(DualLinkNode.field_o, -118, param3);
           int var4_int = -15 % ((param1 - 43) / 40);
         } catch (RuntimeException runtimeException) {
           throw ValidationStatusIcon.wrapClientException((Throwable) ((Object) runtimeException), "uf.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
