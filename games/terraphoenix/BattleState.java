@@ -3949,7 +3949,7 @@ final class BattleState {
             var9 = -240 + var7 - 32;
             var9 += 224;
             AdminCheatOverlay.field_f.field_g.a(var9, 4, var8, -22899, AdminCheatOverlay.field_f);
-            FullscreenFocusCanvas.a(AdminCheatOverlay.field_f.field_g, -31661);
+            FullscreenFocusCanvas.queueBattleIndicator(AdminCheatOverlay.field_f.field_g, -31661);
           }
           boolean decompiledFrameRemainder0 = true;
           boolean decompiledFrameCompleted5 = true;
@@ -4129,7 +4129,7 @@ final class BattleState {
               }
             }
             if (decompiledFrameCompleted6) {
-              AlphaWidgetContainer.h((byte) -108);
+              AlphaWidgetContainer.sortBattleIndicatorsByScreenDistance((byte) -108);
               stackIn_187_0 = param0 ? 1 : 0;
             }
             if (stackIn_187_0 != 1) {
@@ -4674,7 +4674,7 @@ final class BattleState {
                     }
                   }
                 }
-                if (25 > nd.field_k) {
+                if (25 > HighscoreQuery.field_k) {
                   if (AsyncUrlDownload.field_e[42]) {
                     ((BattleUnit) (var9_refLifetime1)).field_nb.field_g = ((BattleUnit) (var9_refLifetime1)).field_nb.field_g - 1;
                     if (((BattleUnit) (var9_refLifetime1)).field_nb.field_g == 17) {
@@ -4686,7 +4686,7 @@ final class BattleState {
                     if (11 == ((BattleUnit) (var9_refLifetime1)).field_nb.field_g) {
                       ((BattleUnit) (var9_refLifetime1)).field_nb.field_g = 10;
                     }
-                    nd.field_k = 25;
+                    HighscoreQuery.field_k = 25;
                     if (((BattleUnit) (var9_refLifetime1)).field_nb.field_g <= -1) {
                       ((BattleUnit) (var9_refLifetime1)).field_nb.field_g = 18;
                     }
@@ -4705,7 +4705,7 @@ final class BattleState {
                     if (((BattleUnit) (var9_refLifetime1)).field_nb.field_g >= 19) {
                       ((BattleUnit) (var9_refLifetime1)).field_nb.field_g = 0;
                     }
-                    nd.field_k = 25;
+                    HighscoreQuery.field_k = 25;
                   }
                 }
                 decompiledFrameRemainder2 = !(!AsyncUrlDownload.field_e[73]);
@@ -4812,8 +4812,8 @@ final class BattleState {
               }
               var9 = 24 * FrameTimer.field_f.lineCount(this.field_K, var8);
               SoftwareRasterizer.fillRectangle(320 - var8 / 2 - 10, 237 - (var9 / 2 - 122), var8 + 20, 8 + var9, 8388608);
-              AlphaWidgetContainer.a(SingleChildWidgetContainer.field_G, 6 + var9 + 8, 116 + (-(var9 / 2) + 240), 20 + var8 + 6, (byte) -115, -13 + (-(var8 / 2) + 320));
-              Bzip2State.a(116, 24, var8 + (-(var8 / 2) + 320), this.field_K, -(var8 / 2) + 320, 50 + (240 - var9 + 105), 16777215);
+              AlphaWidgetContainer.drawNineSliceFrame(SingleChildWidgetContainer.field_G, 6 + var9 + 8, 116 + (-(var9 / 2) + 240), 20 + var8 + 6, (byte) -115, -13 + (-(var8 / 2) + 320));
+              Bzip2State.drawWrappedSquadLabel(116, 24, var8 + (-(var8 / 2) + 320), this.field_K, -(var8 / 2) + 320, 50 + (240 - var9 + 105), 16777215);
               this.field_K = null;
             }
             decompiledFrameRemainder0 = (null != this.field_K);
@@ -4847,7 +4847,7 @@ final class BattleState {
             stackIn_753_2 = 209 + (-(var9 / 2) + 50);
           }
           if (decompiledFrameRemainder0) {
-            AlphaWidgetContainer.a(stackIn_753_0, stackIn_753_1, stackIn_753_2, var8 + 26, (byte) 103, -3 + (310 - var8 / 2));
+            AlphaWidgetContainer.drawNineSliceFrame(stackIn_753_0, stackIn_753_1, stackIn_753_2, var8 + 26, (byte) 103, -3 + (310 - var8 / 2));
             FrameTimer.field_f.drawParagraph(this.field_K, -(var8 / 2) + 320, 24 + (240 - var9 / 2), var8, var9, 16777215, 0, 1, 0, FrameTimer.field_f.field_s);
             AccountRequestState.field_f.drawCentred(SingleChildWidgetContainer.field_B, 320, 24 + (var9 / 2 + 240), 16777215, -1);
           }

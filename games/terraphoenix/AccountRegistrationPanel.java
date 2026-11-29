@@ -305,16 +305,16 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         try {
           if (param3 != 0) {
             if (1 == param3) {
-              TextLayout.a((byte) -29, "privacy.ws");
+              TextLayout.selectLegalDocument((byte) -29, "privacy.ws");
             } else {
               if (2 != param3) {
                 var5_int = -53 / ((-10 - param0) / 40);
                 return;
               }
-              TextLayout.a((byte) -29, "conduct.ws");
+              TextLayout.selectLegalDocument((byte) -29, "conduct.ws");
             }
           } else {
-            TextLayout.a((byte) -29, "terms.ws");
+            TextLayout.selectLegalDocument((byte) -29, "terms.ws");
           }
           var5_intLifetime1 = -53 / ((-10 - param0) / 40);
           return;

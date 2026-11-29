@@ -66,7 +66,7 @@ final class bb {
               var4 = var4 + DelegatingCanvas.field_b;
             } else {
               var6 = bb.measureSelectedFontTextWidthWithIntGuard(87, true, rb.field_d[var3_int]);
-              var7 = -(var6 >> 1) + nd.field_r;
+              var7 = -(var6 >> 1) + HighscoreQuery.field_r;
               var4 = var4 + FullscreenStatusDialog.field_ab;
               if (WidgetContainer.a(var7 - se.field_j, var4, param2, (byte) 76, param1, var6 + (se.field_j << 1), (dc.field_b << 1) + lm.field_d)) {
                 stackIn_7_0 = var5;
@@ -100,7 +100,7 @@ final class bb {
         try {
           IntrusiveNode.field_e = BitPacketBuffer.getTicksPerSecond((byte) -127) * param2 / 1000;
           StartupMesh.decodeStartupLogoAudio((byte) 51, param0);
-          IsaacCipher.a(-28664, param0);
+          IsaacCipher.loadStartupLogoMeshesAndMaterials(-28664, param0);
           if (param1 >= -60) {
             bb.a(2);
           }

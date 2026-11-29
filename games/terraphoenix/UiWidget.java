@@ -653,7 +653,7 @@ class UiWidget extends IntrusiveNode {
         if (var5 == null) {
           return;
         }
-        FrameTimer.field_c.b(lb.field_b, var5, ea.field_m, 4473924);
+        FrameTimer.field_c.drawTooltip(lb.field_b, var5, ea.field_m, 4473924);
     }
 
     final static void c(byte param0) {

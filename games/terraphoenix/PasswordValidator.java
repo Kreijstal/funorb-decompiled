@@ -39,15 +39,15 @@ final class PasswordValidator extends TextFieldValidator {
         var19 = Terraphoenix.field_V;
         try {
           if (param5 >= 0 &&
-            ob.field_h > param0) {
+            RasterViewport.field_h > param0) {
             if (0 > param2 &&
               0 > param7 &&
               param8 < 0) {
               return;
             }
-            if (param2 >= ob.field_i &&
-              ob.field_i <= param7 &&
-              ob.field_i <= param8) {
+            if (param2 >= RasterViewport.field_i &&
+              RasterViewport.field_i <= param7 &&
+              RasterViewport.field_i <= param8) {
               return;
             }
             var14 = param5 - param0;
@@ -109,19 +109,19 @@ final class PasswordValidator extends TextFieldValidator {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var16Lifetime2 = ob.field_d[param0];
+                var16Lifetime2 = RasterViewport.field_d[param0];
                 while (param1 > param0) {
                   var17 = var9_int >> 16;
-                  if (var17 < ob.field_i) {
+                  if (var17 < RasterViewport.field_i) {
                     var18 = (var10 >> 16) - (var9_int >> 16);
                     if (var18 == 0) {
                       if (var17 >= 0 &&
-                        var17 < ob.field_i) {
+                        var17 < RasterViewport.field_i) {
                         ResearchScreen.fillHalfBlendSpan(var17 + var16Lifetime2, var18, 15169, param6, param4);
                       }
                     } else {
-                      if (ob.field_i <= var18 + var17) {
-                        var18 = -var17 + ob.field_i - 1;
+                      if (RasterViewport.field_i <= var18 + var17) {
+                        var18 = -var17 + RasterViewport.field_i - 1;
                       }
                       if (var17 >= 0) {
                         ResearchScreen.fillHalfBlendSpan(var16Lifetime2 + var17, var18, 15169, param6, param4);
@@ -131,7 +131,7 @@ final class PasswordValidator extends TextFieldValidator {
                     }
                   }
                   param0++;
-                  if (ob.field_h <= param0) {
+                  if (RasterViewport.field_h <= param0) {
                     return;
                   }
                   var16Lifetime2 = var16Lifetime2 + SoftwareRasterizer.field_k;
@@ -163,19 +163,19 @@ final class PasswordValidator extends TextFieldValidator {
               var9_int = var9_int + var11 * param0;
               param0 = 0;
             }
-            var15Lifetime1 = ob.field_d[param0];
+            var15Lifetime1 = RasterViewport.field_d[param0];
             while (param0 < param5) {
               var16Lifetime1 = var9_int >> 16;
-              if (var16Lifetime1 < ob.field_i) {
+              if (var16Lifetime1 < RasterViewport.field_i) {
                 var17Lifetime1 = -(var9_int >> 16) + (var10 >> 16);
                 if (0 == var17Lifetime1) {
                   if (var16Lifetime1 >= 0 &&
-                    var16Lifetime1 < ob.field_i) {
+                    var16Lifetime1 < RasterViewport.field_i) {
                     ResearchScreen.fillHalfBlendSpan(var16Lifetime1 + var15Lifetime1, var17Lifetime1, 15169, param6, param4);
                   }
                 } else {
-                  if (var16Lifetime1 + var17Lifetime1 >= ob.field_i) {
-                    var17Lifetime1 = -var16Lifetime1 + (ob.field_i - 1);
+                  if (var16Lifetime1 + var17Lifetime1 >= RasterViewport.field_i) {
+                    var17Lifetime1 = -var16Lifetime1 + (RasterViewport.field_i - 1);
                   }
                   if (var16Lifetime1 < 0) {
                     ResearchScreen.fillHalfBlendSpan(var15Lifetime1, var16Lifetime1 + var17Lifetime1, 15169, param6, param4);
@@ -185,7 +185,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
               }
               param0++;
-              if (ob.field_h <= param0) {
+              if (RasterViewport.field_h <= param0) {
                 return;
               }
               var15Lifetime1 = var15Lifetime1 + SoftwareRasterizer.field_k;

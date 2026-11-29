@@ -7,7 +7,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     static String[] field_d;
     static int field_a;
 
-    final static void d(int param0) {
+    final static void drawStartupLogoMeshes(int param0) {
         int var15 = 0;
         int var17_int = 0;
         int var18 = 0;
@@ -105,7 +105,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
             for (var18 = 0; 3 > var18; var18++) {
               TextLayout.field_a[var18] = TextLayout.field_a[var18] + DualLinkNode.field_j[var15][var18];
             }
-            nd.a(var17, true, ik.field_c, 37, false, TextLayout.field_a, false);
+            HighscoreQuery.projectMeshAndBucketFaces(var17, true, ik.field_c, 37, false, TextLayout.field_a, false);
             lm.a(var17, var13Lifetime1, var7Lifetime1, var12Lifetime1, var9Lifetime1, 0, var8Lifetime1, var14);
           }
           return;
@@ -149,7 +149,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         return this.evaluateValidationStatus(0);
     }
 
-    final static int a(String param0, BitmapFont param1, int param2, String[] param3, int param4) {
+    final static int wrapNoticeText(String param0, BitmapFont param1, int param2, String[] param3, int param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -186,7 +186,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           }
           if (param2 != -3) {
             var14 = (String[]) null;
-            DebouncedFieldValidator.a((String) null, (BitmapFont) null, 80, (String[]) null, 47);
+            DebouncedFieldValidator.wrapNoticeText((String) null, (BitmapFont) null, 80, (String[]) null, 47);
           }
           var6 = (-1 + var5_int + param4) / param4;
           param4 = var5_int / var6;
@@ -247,7 +247,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearTimingSupportStatics(int param0) {
         if (param0 != 8191) {
           DebouncedFieldValidator.a(true, false);
         }

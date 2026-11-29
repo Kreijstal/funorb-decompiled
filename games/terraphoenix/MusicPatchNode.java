@@ -134,7 +134,7 @@ final class MusicPatchNode extends IntrusiveNode {
             stackIn_39_0 = 87;
             stackIn_40_1 = !(var4 < 0);
             var7Lifetime1 = bb.measureSelectedFontTextWidthWithIntGuard(stackIn_39_0, stackIn_40_1, var6);
-            var8Lifetime1 = -(var7Lifetime1 >> 1) + nd.field_r;
+            var8Lifetime1 = -(var7Lifetime1 >> 1) + HighscoreQuery.field_r;
             if (var4 >= 0) {
               if (var4 == ai.field_i.field_h) {
                 stackIn_45_0 = sa.field_c;
@@ -152,7 +152,7 @@ final class MusicPatchNode extends IntrusiveNode {
               SoundCache.field_h.drawString(var6, var8Lifetime1, DebouncedFieldValidator.field_a + var1_int, var5, -1);
               var1_int = var1_int + DelegatingCanvas.field_b;
             } else {
-              WeightedObjectCache.field_a.drawString(var6, var8Lifetime1, var1_int + fh.field_a, var5, -1);
+              WeightedObjectCache.field_a.drawString(var6, var8Lifetime1, var1_int + TooltipTheme.field_a, var5, -1);
               var1_int = var1_int + (FullscreenStatusDialog.field_ab + dc.field_b + lm.field_d);
             }
           }

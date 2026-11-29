@@ -819,9 +819,9 @@ final class ResearchScreen {
           ResearchScreen.fillHalfBlendSpan(-64, -120, 87, (int[]) null, 24);
         }
         IntrusiveNodeHashTable.a(1, StandardContentDialog.field_ib);
-        ob.b();
+        RasterViewport.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
-        DebouncedFieldValidator.d(-2766);
+        DebouncedFieldValidator.drawStartupLogoMeshes(-2766);
         if (256 > var5) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_k, SoftwareRasterizer.field_j, 0, 256 - var5);
         }

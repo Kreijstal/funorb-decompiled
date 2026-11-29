@@ -88,7 +88,7 @@ final class vf {
     final static void a(String param0, int param1) {
         try {
           BitPacketBuffer.setLoginRequestToken(121, param0);
-          ta.a(fh.field_x, false, 10);
+          ta.a(TooltipTheme.field_x, false, 10);
           if (param1 < 7) {
             field_a = 60;
           }

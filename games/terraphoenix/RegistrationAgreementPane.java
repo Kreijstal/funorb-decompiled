@@ -68,14 +68,14 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         try {
           var5_int = -51 / ((param0 + 10) / 40);
           if (param3 == 0) {
-            TextLayout.a((byte) -29, "terms.ws");
+            TextLayout.selectLegalDocument((byte) -29, "terms.ws");
           } else {
             if (1 != param3) {
               if (param3 == 2) {
-                TextLayout.a((byte) -29, "conduct.ws");
+                TextLayout.selectLegalDocument((byte) -29, "conduct.ws");
               }
             } else {
-              TextLayout.a((byte) -29, "privacy.ws");
+              TextLayout.selectLegalDocument((byte) -29, "privacy.ws");
             }
           }
           return;

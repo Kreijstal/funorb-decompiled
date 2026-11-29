@@ -8,7 +8,7 @@ abstract class FrameTimer {
     static IntrusiveDeque field_d;
     static IntrusiveDeque field_g;
     static String field_b;
-    static fh field_c;
+    static TooltipTheme field_c;
     static BinaryBitmapFont field_f;
     static ec field_a;
 
@@ -98,14 +98,14 @@ abstract class FrameTimer {
         int var4 = Terraphoenix.field_V;
         Sprite var1 = new Sprite(540, 140);
         IntrusiveNodeHashTable.a(1, var1);
-        ob.b();
+        RasterViewport.syncViewportToRasterClip();
         SoftwareRasterizer.clearRaster();
         if (!param0) {
           return;
         }
         try {
           kf.field_f = 0;
-          DebouncedFieldValidator.d(-2766);
+          DebouncedFieldValidator.drawStartupLogoMeshes(-2766);
           var2 = var1.copy();
           for (var3 = 0; var3 < 15; var3++) {
             var2.drawSilhouette(-2, -2, 16777215);

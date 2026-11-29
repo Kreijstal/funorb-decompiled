@@ -98,7 +98,7 @@ final class AdminCheatOverlay {
           sj.a(65280, 20, param2, 608, 14, 32, MusicPatch.field_h[6], 0);
         } else {
           if (var5 == 1) {
-            FrameTimer.field_f.drawCentred(nd.field_o[0], 320, 468, 13881286, -1);
+            FrameTimer.field_f.drawCentred(HighscoreQuery.field_o[0], 320, 468, 13881286, -1);
             param2 = 76;
             param0 = 320;
             param0 += 42;
@@ -107,14 +107,14 @@ final class AdminCheatOverlay {
             param2 += 9;
             for (var5 = 1; var5 <= 14; var5++) {
               if (var5 >= 10) {
-                AccountRequestState.field_f.drawString("<col=fcfe7f>" + var5 + ".</col> " + nd.field_o[var5].toUpperCase(), param0, param2, 16777215, 0);
+                AccountRequestState.field_f.drawString("<col=fcfe7f>" + var5 + ".</col> " + HighscoreQuery.field_o[var5].toUpperCase(), param0, param2, 16777215, 0);
               } else {
-                AccountRequestState.field_f.drawString("<col=fcfe7f>0" + var5 + ".</col> " + nd.field_o[var5].toUpperCase(), param0, param2, 16777215, 0);
+                AccountRequestState.field_f.drawString("<col=fcfe7f>0" + var5 + ".</col> " + HighscoreQuery.field_o[var5].toUpperCase(), param0, param2, 16777215, 0);
               }
               param2 += 16;
             }
             param2 += 30;
-            sj.a(65280, 20, param2, 592, 14, 48, nd.field_o[15], 0);
+            sj.a(65280, 20, param2, 592, 14, 48, HighscoreQuery.field_o[15], 0);
           } else {
             if (2 != var5) {
               if (var5 == 3) {

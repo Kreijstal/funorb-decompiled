@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nd extends IntrusiveNode {
+final class HighscoreQuery extends IntrusiveNode {
     String[][] field_p;
     static int field_k;
     boolean field_m;
@@ -27,7 +27,7 @@ final class nd extends IntrusiveNode {
         }
     }
 
-    final static void a(StartupMesh param0, boolean param1, int[] param2, int param3, boolean param4, int[] param5, boolean param6) {
+    final static void projectMeshAndBucketFaces(StartupMesh param0, boolean param1, int[] param2, int param3, boolean param4, int[] param5, boolean param6) {
         int stackIn_62_0 = 0;
         int stackIn_62_1 = 0;
         int stackIn_71_0 = 0;
@@ -92,7 +92,7 @@ final class nd extends IntrusiveNode {
           var24 = param2[6] >> 2;
           var25 = param2[7] >> 2;
           if (param3 <= 34) {
-            nd.c((byte) -54);
+            HighscoreQuery.initializeClientDialogRoot((byte) -54);
           }
           var26 = param2[8] >> 2;
           var27 = param2[9] >> 2;
@@ -113,8 +113,8 @@ final class nd extends IntrusiveNode {
           var9 = var22Lifetime1 * param2[4] + param2[3] * var21Lifetime1 + param2[5] * var23Lifetime1 >> -NumericNameCredentials.field_l + 16;
           var11 = param2[10] * var22Lifetime1 + (param2[9] * var21Lifetime1 + var23Lifetime1 * param2[11]) >> 16;
           var10 = var22Lifetime1 * param2[7] + var21Lifetime1 * param2[6] + var23Lifetime1 * param2[8] >> 16 - NumericNameCredentials.field_l;
-          var21Lifetime2 = ob.field_b;
-          var22Lifetime2 = ob.field_c;
+          var21Lifetime2 = RasterViewport.field_b;
+          var22Lifetime2 = RasterViewport.field_c;
           var23Lifetime2 = 0;
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
@@ -238,7 +238,7 @@ final class nd extends IntrusiveNode {
             stackIn_71_1 = param4 ? 1 : 0;
             break;
           }
-          TextLayout.a(stackIn_71_0, stackIn_71_1 != 0, param0, var7_int, (byte) 124);
+          TextLayout.bucketVisibleMeshFacesByDepth(stackIn_71_0, stackIn_71_1 != 0, param0, var7_int, (byte) 124);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -266,7 +266,7 @@ final class nd extends IntrusiveNode {
         }
     }
 
-    final static void c(byte param0) {
+    final static void initializeClientDialogRoot(byte param0) {
         FrameTimer.field_c = je.a(param0 ^ -16);
         AlphaWidgetContainer.field_I = new ModalDialogHost();
         if (param0 != -11) {
@@ -279,7 +279,7 @@ final class nd extends IntrusiveNode {
         }
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAsciiLetter(char param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_16_0 = false;
         RuntimeException decompiledCaughtException = null;
@@ -299,7 +299,7 @@ final class nd extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
+    final static void showLoginFormWithSavedName(int param0) {
         String var1 = null;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -325,7 +325,7 @@ final class nd extends IntrusiveNode {
         }
     }
 
-    nd() {
+    HighscoreQuery() {
     }
 
     static {

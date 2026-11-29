@@ -1070,67 +1070,67 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 97, "instructions1,0");
                 if (var2 != null) {
-                  nd.field_o[0] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreQuery.field_o[0] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 98, "instructions1,1");
                 if (var2 != null) {
-                  nd.field_o[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreQuery.field_o[1] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 100, "instructions1,2");
                 if (var2 != null) {
-                  nd.field_o[2] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreQuery.field_o[2] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 94, "instructions1,3");
                 if (var2 != null) {
-                  nd.field_o[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreQuery.field_o[3] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 100, "instructions1,4");
                 if (var2 != null) {
-                  nd.field_o[4] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreQuery.field_o[4] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 109, "instructions1,5");
                 if (null != var2) {
-                  nd.field_o[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreQuery.field_o[5] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 83, "instructions1,6");
                 if (null != var2) {
-                  nd.field_o[6] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreQuery.field_o[6] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 115, "instructions1,7");
                 if (null != var2) {
-                  nd.field_o[7] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreQuery.field_o[7] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 98, "instructions1,8");
                 if (var2 != null) {
-                  nd.field_o[8] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreQuery.field_o[8] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 90, "instructions1,9");
                 if (var2 != null) {
-                  nd.field_o[9] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreQuery.field_o[9] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 119, "instructions1,10");
                 if (null != var2) {
-                  nd.field_o[10] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreQuery.field_o[10] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 108, "instructions1,11");
                 if (null != var2) {
-                  nd.field_o[11] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreQuery.field_o[11] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 75, "instructions1,12");
                 if (null != var2) {
-                  nd.field_o[12] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreQuery.field_o[12] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 99, "instructions1,13");
                 if (null != var2) {
-                  nd.field_o[13] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreQuery.field_o[13] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 111, "instructions1,14");
                 if (var2 != null) {
-                  nd.field_o[14] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreQuery.field_o[14] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 102, "instructions1,15");
                 if (var2 != null) {
-                  nd.field_o[15] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreQuery.field_o[15] = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 94, "instructions2,0");
                 if (var2 != null) {
@@ -1470,7 +1470,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 118, "_5000pts");
                 if (null != var2) {
-                  fh.field_l = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 96, var2);
+                  TooltipTheme.field_l = BrowserCookieSupport.decodeCp1252Bytes(param0 ^ 96, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 94, "_6000pts");
                 if (null != var2) {
@@ -2212,7 +2212,7 @@ final class bl {
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 72, "exitequip");
                 if (var2 != null) {
-                  nd.field_h = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  HighscoreQuery.field_h = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntrusiveNodeHashTable.a((byte) 122, "decgren");
                 if (var2 != null) {

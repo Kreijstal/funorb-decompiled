@@ -35,7 +35,7 @@ abstract class TextLayout {
         }
     }
 
-    final static int a(char param0, CharSequence param1, int param2) {
+    final static int countCharacterOccurrences(char param0, CharSequence param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -49,7 +49,7 @@ abstract class TextLayout {
         var6 = Terraphoenix.field_V;
         try {
           if (param2 < 117) {
-            TextLayout.a((byte) 70, (String) null);
+            TextLayout.selectLegalDocument((byte) 70, (String) null);
           }
           var3_int = 0;
           var4 = param1.length();
@@ -289,7 +289,7 @@ abstract class TextLayout {
         }
     }
 
-    final static void a(byte param0, String param1) {
+    final static void selectLegalDocument(byte param0, String param1) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -299,7 +299,7 @@ abstract class TextLayout {
           fg.field_e = param1;
           bm.a(12, (byte) 1);
           if (param0 != -29) {
-            TextLayout.a((byte) 95, (String) null);
+            TextLayout.selectLegalDocument((byte) 95, (String) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -316,7 +316,7 @@ abstract class TextLayout {
         }
     }
 
-    final static void a(int param0) {
+    final static void openEmptyLoginForm(int param0) {
         try {
           SecondaryNodeQueue.showLoginForm((byte) -93, (String) null, "");
           if (param0 != 1) {
@@ -394,7 +394,7 @@ abstract class TextLayout {
         }
     }
 
-    final static void a(int param0, boolean param1, StartupMesh param2, int param3, byte param4) {
+    final static void bucketVisibleMeshFacesByDepth(int param0, boolean param1, StartupMesh param2, int param3, byte param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_11_0 = false;
         int stackIn_24_0 = 0;

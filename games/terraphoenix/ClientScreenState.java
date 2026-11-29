@@ -68,7 +68,7 @@ final class ClientScreenState extends IntrusiveNode {
         if (var1 == null) {
           var1 = new aa();
         }
-        var1.a(SoftwareRasterizer.field_b, SoftwareRasterizer.field_i, SoftwareRasterizer.field_f, SoftwareRasterizer.field_k, SoftwareRasterizer.field_d, SoftwareRasterizer.field_c, 83, SoftwareRasterizer.field_j);
+        var1.captureRasterState(SoftwareRasterizer.field_b, SoftwareRasterizer.field_i, SoftwareRasterizer.field_f, SoftwareRasterizer.field_k, SoftwareRasterizer.field_d, SoftwareRasterizer.field_c, 83, SoftwareRasterizer.field_j);
         SquadEquipmentScreen.field_i.addFirst(var1, -16611);
     }
 
@@ -123,7 +123,7 @@ final class ClientScreenState extends IntrusiveNode {
           var3_int = -105 % ((72 - param0) / 48);
           pe.field_e = param2;
           if (0 == pe.field_e) {
-            var4 = DebouncedFieldValidator.a(DelegatingCanvas.field_d, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
+            var4 = DebouncedFieldValidator.wrapNoticeText(DelegatingCanvas.field_d, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
             var5 = var4 + 3;
             rb.field_d = new String[var5];
             f.field_a = new int[var5];
@@ -142,7 +142,7 @@ final class ClientScreenState extends IntrusiveNode {
             f.field_a[var5 - 1] = 1;
             ViewportSizingController.field_l[1] = 5;
           } else if (pe.field_e == 1) {
-            var4 = DebouncedFieldValidator.a(DelegatingCanvas.field_d, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
+            var4 = DebouncedFieldValidator.wrapNoticeText(DelegatingCanvas.field_d, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
             var5 = 2 + var4;
             f.field_a = new int[var5];
             rb.field_d = new String[var5];
@@ -160,9 +160,9 @@ final class ClientScreenState extends IntrusiveNode {
           } else if (2 != pe.field_e) {
             if (3 == pe.field_e) {
               if (DirectByteStorage.field_l.privilegedTasksEnabled) {
-                var4 = DebouncedFieldValidator.a(SecondaryNodeDeque.field_d, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
+                var4 = DebouncedFieldValidator.wrapNoticeText(SecondaryNodeDeque.field_d, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
               } else {
-                var4 = DebouncedFieldValidator.a(ra.field_h, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
+                var4 = DebouncedFieldValidator.wrapNoticeText(ra.field_h, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
               }
               var5 = 2 + var4;
               rb.field_d = new String[var5];
@@ -179,7 +179,7 @@ final class ClientScreenState extends IntrusiveNode {
               f.field_a[var5 - 1] = 0;
               ViewportSizingController.field_l[0] = 5;
             } else if (pe.field_e == 4) {
-              var4 = DebouncedFieldValidator.a(CachedArchiveSource.field_i, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
+              var4 = DebouncedFieldValidator.wrapNoticeText(CachedArchiveSource.field_i, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
               var5 = var4 + 2;
               f.field_a = new int[var5];
               rb.field_d = new String[var5];
@@ -198,7 +198,7 @@ final class ClientScreenState extends IntrusiveNode {
               if (5 != pe.field_e) {
                 throw new IllegalArgumentException();
               }
-              var4 = DebouncedFieldValidator.a(va.field_a, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
+              var4 = DebouncedFieldValidator.wrapNoticeText(va.field_a, SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
               var5 = 3 + var4;
               rb.field_d = new String[var5];
               f.field_a = new int[var5];
@@ -218,7 +218,7 @@ final class ClientScreenState extends IntrusiveNode {
               ViewportSizingController.field_l[1] = 5;
             }
           } else {
-            var4 = DebouncedFieldValidator.a(MessageKeys.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, -1, DropTargetWidgetContainer.field_H), SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
+            var4 = DebouncedFieldValidator.wrapNoticeText(MessageKeys.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, -1, DropTargetWidgetContainer.field_H), SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
             var5 = -1;
             for (var6 = 0; var4 > var6; var6++) {
               if (!"<%0>".equals(ModalDialog.field_F[var6])) {
@@ -234,7 +234,7 @@ final class ClientScreenState extends IntrusiveNode {
             ArrayBlockSupport.copyObjectRange(ModalDialog.field_F, 0, AccountNameAvailabilityValidator.field_r, 0, var5);
             kj.field_c = new String[-1 + (var4 - var5)];
             ArrayBlockSupport.copyObjectRange(ModalDialog.field_F, 1 + var5, kj.field_c, 0, -1 + var4 - var5);
-            var4 = DebouncedFieldValidator.a(MessageKeys.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, -1, GameLoginFlow.field_b), SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
+            var4 = DebouncedFieldValidator.wrapNoticeText(MessageKeys.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, -1, GameLoginFlow.field_b), SoundCache.field_h, -3, ModalDialog.field_F, ResearchScreen.field_c);
             var5 = -1;
             for (var6 = 0; var4 > var6; var6++) {
               if (!"<%0>".equals(ModalDialog.field_F[var6])) {
@@ -334,8 +334,8 @@ final class ClientScreenState extends IntrusiveNode {
               }
             }
           }
-          vi.field_o = nd.field_r - (var4Lifetime1 >> 1);
-          ProxySocketConnector.field_g = -(var4Lifetime1 >> 1) + (var4Lifetime1 + nd.field_r);
+          vi.field_o = HighscoreQuery.field_r - (var4Lifetime1 >> 1);
+          ProxySocketConnector.field_g = -(var4Lifetime1 >> 1) + (var4Lifetime1 + HighscoreQuery.field_r);
           BufferedRandomAccessFile.field_e = (dc.field_b + FullscreenStatusDialog.field_ab << 1) * ai.field_i.field_g;
           for (var5Lifetime2 = 0; var5Lifetime2 < rb.field_d.length; var5Lifetime2++) {
             stackIn_112_0 = BufferedRandomAccessFile.field_e;
@@ -354,7 +354,7 @@ final class ClientScreenState extends IntrusiveNode {
             var7Lifetime1 = f.field_a[var5Lifetime3];
             if (var7Lifetime1 >= 0) {
               var8Lifetime2 = bb.measureSelectedFontTextWidthWithIntGuard(87, true, rb.field_d[var5Lifetime3]);
-              var9Lifetime1 = -(var8Lifetime2 >> 1) + nd.field_r;
+              var9Lifetime1 = -(var8Lifetime2 >> 1) + HighscoreQuery.field_r;
               var6Lifetime3 = var6Lifetime3 + FullscreenStatusDialog.field_ab;
               BrowserCookieSupport.field_d[var5Lifetime3] = new int[4];
               BrowserCookieSupport.field_d[var5Lifetime3][0] = -se.field_j + var9Lifetime1;

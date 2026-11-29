@@ -13,7 +13,7 @@ final class dj {
         if (param0 != -28186) {
           dj.resetStaticState(86);
         }
-        ArchiveRequest.field_B[bk.d(23196)].a(0, 0, 102);
+        ArchiveRequest.field_B[bk.getSelectedVisibleMenuIndex(23196)].a(0, 0, 102);
     }
 
     final static Sprite[] c(int param0) {

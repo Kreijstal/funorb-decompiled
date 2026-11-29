@@ -123,7 +123,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void a(byte param0, nd param1, int param2) {
+    final static void a(byte param0, HighscoreQuery param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = TextFieldValidator.field_l;
@@ -456,7 +456,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         k var5 = null;
         UiWidget var6 = null;
         int var7 = 0;
-        nd var8 = null;
+        HighscoreQuery var8 = null;
         k var9 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
@@ -485,8 +485,8 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             var4 = (UiWidget) (var9.c(112));
           }
           if (param1 < 77) {
-            var8 = (nd) null;
-            WidgetContainer.a((byte) 71, (nd) null, 117);
+            var8 = (HighscoreQuery) null;
+            WidgetContainer.a((byte) 71, (HighscoreQuery) null, 117);
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

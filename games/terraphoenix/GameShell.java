@@ -16,9 +16,9 @@ abstract class GameShell extends GameApplet {
     String field_w;
     static int field_C;
     private int field_z;
-    static nd field_y;
+    static HighscoreQuery field_y;
 
-    private final static boolean a(byte param0, Archive param1) {
+    private final static boolean tryLoadStartupArchiveGroups(byte param0, Archive param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         boolean stackIn_1_0 = false;
@@ -60,7 +60,7 @@ abstract class GameShell extends GameApplet {
 
     public static void clearStaticReferences(int param0) {
         if (param0 >= -110) {
-          field_y = (nd) null;
+          field_y = (HighscoreQuery) null;
         }
         field_u = null;
         field_p = null;
@@ -166,7 +166,7 @@ abstract class GameShell extends GameApplet {
         TextLayout.field_d = param3;
         ik.field_b = param0;
         this.initializePacketLengths((byte) -95);
-        bk.b(93);
+        bk.resetGameFeatureFlags(93);
     }
 
     private final int processAccountUiActions(boolean param0, boolean param1, int param2) {
@@ -324,14 +324,14 @@ abstract class GameShell extends GameApplet {
         var5 = Terraphoenix.field_V;
         if (null != ab.field_b) {
           if (a.field_b == null) {
-            var6 = FullscreenFocusCanvas.b(113);
+            var6 = FullscreenFocusCanvas.getWindowedCanvasContainer(113);
             var4 = var6.getSize();
             ab.field_b.setRequestedSize((byte) 63, var4.width, var4.height);
           }
           ab.field_b.updateViewport((byte) 92);
         }
         SecondaryNodeDeque.b(1);
-        GrowableIntArray.b(43);
+        GrowableIntArray.snapshotPointerInput(43);
         if (!NodeHashTableIterator.b(-107) &&
           q.field_Jb != 11) {
           vk.a(-8177);
@@ -462,7 +462,7 @@ abstract class GameShell extends GameApplet {
         }
         if (LoginPanel.field_H == 3 &&
           NetworkArchiveRequest.areStartupUiAssetsReady(PasswordValidator.field_q, ResearchScreen.field_g, false, bi.field_d) &&
-          GameShell.a((byte) 103, ResearchScreen.field_g)) {
+          GameShell.tryLoadStartupArchiveGroups((byte) 103, ResearchScreen.field_g)) {
           IntrusiveDeque.e(-119);
           DropTargetWidgetContainer.clearStaticReferences(-7958);
           TutorialController.field_e = TextHotspotBounds.field_k;
@@ -538,7 +538,7 @@ abstract class GameShell extends GameApplet {
     private final void enablePacketTwo(int param0) {
         WhirlpoolHasher.field_c[2] = true;
         if (param0 != 8560) {
-          field_y = (nd) null;
+          field_y = (HighscoreQuery) null;
         }
     }
 
@@ -754,7 +754,7 @@ abstract class GameShell extends GameApplet {
         LevelMap.field_j[13] = -1;
         LevelMap.field_j[8] = -2;
         if (param0 >= -78) {
-          field_y = (nd) null;
+          field_y = (HighscoreQuery) null;
         }
         LevelMap.field_j[18] = 1;
         LevelMap.field_j[12] = -1;

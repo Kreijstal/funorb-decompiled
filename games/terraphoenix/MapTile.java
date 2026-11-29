@@ -1541,15 +1541,15 @@ final class MapTile {
         var42 = Terraphoenix.field_V;
         try {
           if (param10 >= 0 &&
-            ob.field_h > param12) {
+            RasterViewport.field_h > param12) {
             if (param16 < 0 &&
               0 > param5 &&
               0 > param7) {
               return;
             }
-            if (ob.field_i <= param16 &&
-              param5 >= ob.field_i &&
-              param7 >= ob.field_i) {
+            if (RasterViewport.field_i <= param16 &&
+              param5 >= RasterViewport.field_i &&
+              param7 >= RasterViewport.field_i) {
               return;
             }
             if (!param0) {
@@ -1686,17 +1686,17 @@ final class MapTile {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var36Lifetime2 = ob.field_d[param12];
+                var36Lifetime2 = RasterViewport.field_d[param12];
                 while (param4 > param12) {
                   var37 = var17_int >> 16;
-                  if (ob.field_i > var37) {
+                  if (RasterViewport.field_i > var37) {
                     var38 = -(var17_int >> 16) + (var18 >> 16);
                     if (var38 != 0) {
                       var39 = (var22 - var21) / var38;
                       var40 = (var26 - var25) / var38;
                       var41 = (var30 - var29) / var38;
-                      if (var37 + var38 >= ob.field_i) {
-                        var38 = -1 + (-var37 + ob.field_i);
+                      if (var37 + var38 >= RasterViewport.field_i) {
+                        var38 = -1 + (-var37 + RasterViewport.field_i);
                       }
                       if (var37 < 0) {
                         fl.a(var38 + var37, param3, var41, 6, var25 - var37 * var40, -(var37 * var39) + var21, -(var41 * var37) + var29, var40, var36Lifetime2, var39);
@@ -1705,13 +1705,13 @@ final class MapTile {
                       }
                     } else {
                       if (var37 >= 0 &&
-                        var37 < ob.field_i) {
+                        var37 < RasterViewport.field_i) {
                         fl.a(var38, param3, 0, 6, var25, var21, var29, 0, var37 + var36Lifetime2, 0);
                       }
                     }
                   }
                   param12++;
-                  if (param12 >= ob.field_h) {
+                  if (param12 >= RasterViewport.field_h) {
                     return;
                   }
                   var18 = var18 + var20;
@@ -1773,22 +1773,22 @@ final class MapTile {
               var26 = var26 + param12 * var28;
               param12 = 0;
             }
-            var35Lifetime1 = ob.field_d[param12];
+            var35Lifetime1 = RasterViewport.field_d[param12];
             while (param10 > param12) {
               var36Lifetime1 = var17_int >> 16;
-              if (ob.field_i > var36Lifetime1) {
+              if (RasterViewport.field_i > var36Lifetime1) {
                 var37Lifetime1 = -(var17_int >> 16) + (var18 >> 16);
                 if (0 == var37Lifetime1) {
                   if (var36Lifetime1 >= 0 &&
-                    var36Lifetime1 < ob.field_i) {
+                    var36Lifetime1 < RasterViewport.field_i) {
                     fl.a(var37Lifetime1, param3, 0, 6, var25, var21, var29, 0, var36Lifetime1 + var35Lifetime1, 0);
                   }
                 } else {
                   var38Lifetime1 = (-var21 + var22) / var37Lifetime1;
                   var39Lifetime1 = (-var25 + var26) / var37Lifetime1;
                   var40Lifetime1 = (var30 - var29) / var37Lifetime1;
-                  if (ob.field_i <= var36Lifetime1 + var37Lifetime1) {
-                    var37Lifetime1 = -1 - var36Lifetime1 + ob.field_i;
+                  if (RasterViewport.field_i <= var36Lifetime1 + var37Lifetime1) {
+                    var37Lifetime1 = -1 - var36Lifetime1 + RasterViewport.field_i;
                   }
                   if (var36Lifetime1 < 0) {
                     fl.a(var36Lifetime1 + var37Lifetime1, param3, var40Lifetime1, 6, -(var39Lifetime1 * var36Lifetime1) + var25, var21 - var38Lifetime1 * var36Lifetime1, var29 - var40Lifetime1 * var36Lifetime1, var39Lifetime1, var35Lifetime1, var38Lifetime1);
@@ -1798,7 +1798,7 @@ final class MapTile {
                 }
               }
               param12++;
-              if (ob.field_h <= param12) {
+              if (RasterViewport.field_h <= param12) {
                 return;
               }
               var17_int = var17_int + var19;

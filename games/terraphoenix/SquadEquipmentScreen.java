@@ -710,7 +710,7 @@ final class SquadEquipmentScreen {
           }
           if (null != param1.field_nb[param1.field_qb]) {
             PcmPlayerPump.field_g[param1.field_nb[param1.field_qb].field_d].draw(10, -this.field_f + 9 + var4);
-            Bzip2State.a(120, 24, -this.field_f + 630, param1.field_nb[param1.field_qb].getRecruitNameWithRank(1), -this.field_f + 362, 88, 65280);
+            Bzip2State.drawWrappedSquadLabel(120, 24, -this.field_f + 630, param1.field_nb[param1.field_qb].getRecruitNameWithRank(1), -this.field_f + 362, 88, 65280);
             if (param1.field_nb[param1.field_qb].field_b != null) {
               var16 = cc.field_i[param1.field_nb[param1.field_qb].field_b.field_g];
               var9_ref_ci = var16;

@@ -43,7 +43,7 @@ final class Bzip2State {
         field_s = null;
     }
 
-    final static int a(int param0, int param1, int param2, String param3, int param4, int param5, int param6) {
+    final static int drawWrappedSquadLabel(int param0, int param1, int param2, String param3, int param4, int param5, int param6) {
         RuntimeException var7 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -79,7 +79,7 @@ final class Bzip2State {
         ValidatedTextField.field_cb = param1;
     }
 
-    final static void a(int param0, int[] param1, int param2, int param3, int param4, int param5, int[] param6, int param7, int param8, int param9, int param10, boolean param11, int param12) {
+    final static void blitWithGreyscaleTint(int param0, int[] param1, int param2, int param3, int param4, int param5, int[] param6, int param7, int param8, int param9, int param10, boolean param11, int param12) {
         int incrementValue$2 = 0;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
@@ -120,7 +120,7 @@ final class Bzip2State {
           }
           if (!param11) {
             var16 = (int[]) null;
-            Bzip2State.a(-123, (int[]) null, -30, -85, -53, -125, (int[]) null, 41, 37, -119, -27, true, -85);
+            Bzip2State.blitWithGreyscaleTint(-123, (int[]) null, -30, -85, -53, -125, (int[]) null, 41, 37, -119, -27, true, -85);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

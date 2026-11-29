@@ -9,7 +9,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
     static String field_w;
     private Object field_t;
 
-    final static boolean a(CharSequence param0, int param1) {
+    final static boolean canParseDecimalInt(CharSequence param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -95,7 +95,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         }
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, int param4) {
+    final static Sprite[] createSolidColorSpriteArray(int param0, int param1, int param2, int param3, int param4) {
         Sprite[] var6 = new Sprite[9];
         Sprite[] var5 = var6;
         Sprite dupTemp$0 = LoginCredentials.createSolidSquareSprite(param3, param1, 126);
@@ -111,7 +111,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         if (param2 != 0) {
           var6[4] = LoginCredentials.createSolidSquareSprite(64, param2, 118);
           if (param0 < 61) {
-            StrongCacheEntry.a(-105, 79, -25, -58, -88);
+            StrongCacheEntry.createSolidColorSpriteArray(-105, 79, -25, -58, -88);
             return var5;
           }
           return var5;
@@ -119,7 +119,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         if (param0 >= 61) {
           return var5;
         }
-        StrongCacheEntry.a(-105, 79, -25, -58, -88);
+        StrongCacheEntry.createSolidColorSpriteArray(-105, 79, -25, -58, -88);
         return var5;
     }
 

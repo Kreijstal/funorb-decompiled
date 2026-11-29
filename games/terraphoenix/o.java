@@ -20,7 +20,7 @@ final class o {
     final static void b(int param0, byte param1) {
         int var3 = 0;
         fb var4 = null;
-        nd var5 = null;
+        HighscoreQuery var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Terraphoenix.field_V;
@@ -33,10 +33,10 @@ final class o {
           if (param1 >= -38) {
             o.b(48, (byte) 24);
           }
-          var5 = (nd) (BattleUnit.field_Q.beginBackward(9272));
+          var5 = (HighscoreQuery) (BattleUnit.field_Q.beginBackward(9272));
           while (var5 != null) {
             WidgetContainer.a((byte) 15, var5, param0);
-            var5 = (nd) (BattleUnit.field_Q.nextBackward((byte) -119));
+            var5 = (HighscoreQuery) (BattleUnit.field_Q.nextBackward((byte) -119));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

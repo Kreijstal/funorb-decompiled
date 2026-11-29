@@ -51,7 +51,7 @@ final class WidgetStyleLayer {
         RuntimeException var6_ref = null;
         int var7 = 0;
         try {
-          AlphaWidgetContainer.a(this.field_b, param1.height, param0 + param1.y, param1.width, (byte) 18, param1.x + param2);
+          AlphaWidgetContainer.drawNineSliceFrame(this.field_b, param1.height, param0 + param1.y, param1.width, (byte) 18, param1.x + param2);
           if (null != this.field_c) {
             var6_int = this.field_g + param1.x + param2;
             if (1 == param4.field_h) {

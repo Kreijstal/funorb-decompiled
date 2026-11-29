@@ -1919,7 +1919,7 @@ final class BattleUnit {
             stackIn_15_1 = var6_int;
             stackIn_16_2 = (this.field_s) ? 5 : 3;
             ((se) (Object) stackIn_15_0).a(stackIn_15_1, stackIn_16_2, var5, -22899, this);
-            FullscreenFocusCanvas.a(this.field_g, -31661);
+            FullscreenFocusCanvas.queueBattleIndicator(this.field_g, -31661);
           }
           if (!this.field_k &&
             1 == this.field_C &&
@@ -2014,7 +2014,7 @@ final class BattleUnit {
             }
             if (!this.field_k &&
               this.field_C == 1) {
-              GrowableIntArray.a(144 * this.field_E + var4, (Sprite) (var6), var2 - ((Sprite) (var6)).field_r / 2, var3, 0);
+              GrowableIntArray.writeUnitSilhouetteDepthMask(144 * this.field_E + var4, (Sprite) (var6), var2 - ((Sprite) (var6)).field_r / 2, var3, 0);
               if (var10 != 0) {
                 ve.a((Sprite) (var6), -5353, -this.field_G + 144 * this.field_E + var4, this.field_L + (var3 + this.field_G), -(((Sprite) (var6)).field_r / 2) + (var2 + this.field_hb));
               }
@@ -2042,7 +2042,7 @@ final class BattleUnit {
               stackIn_96_2 = 4;
             }
             ((se) (Object) stackIn_93_0).a(stackIn_93_1, stackIn_96_2, var8, -22899, this);
-            FullscreenFocusCanvas.a(this.field_g, -31661);
+            FullscreenFocusCanvas.queueBattleIndicator(this.field_g, -31661);
             if (var10 == 0) {
               return;
             }
@@ -2078,7 +2078,7 @@ final class BattleUnit {
           if (this.field_t == 9) {
             this.field_g.field_b = 12;
           }
-          FullscreenFocusCanvas.a(this.field_g, -31661);
+          FullscreenFocusCanvas.queueBattleIndicator(this.field_g, -31661);
           return;
         }
     }
@@ -2137,7 +2137,7 @@ final class BattleUnit {
             if (param2 != 25317) {
               return;
             }
-            Bzip2State.a(var11, param3.pixels, var8, 0, var6_int, var10, SoftwareRasterizer.field_i, 0, 0, param0, var9, true, var7);
+            Bzip2State.blitWithGreyscaleTint(var11, param3.pixels, var8, 0, var6_int, var10, SoftwareRasterizer.field_i, 0, 0, param0, var9, true, var7);
             return;
           }
           return;

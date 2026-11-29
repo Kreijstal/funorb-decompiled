@@ -4,7 +4,7 @@
 final class bk {
     static Sprite[] field_a;
 
-    final static void a(int param0, int param1, int param2, int param3, Sprite[] param4, int param5) {
+    final static void drawTintedHorizontalThreeSlice(int param0, int param1, int param2, int param3, Sprite[] param4, int param5) {
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -50,7 +50,7 @@ final class bk {
         }
     }
 
-    final static int d(int param0) {
+    final static int getSelectedVisibleMenuIndex(int param0) {
         int var2 = 0;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -82,14 +82,14 @@ final class bk {
         }
     }
 
-    final static void b(int param0) {
+    final static void resetGameFeatureFlags(int param0) {
         Terraphoenix.field_O = 0;
         if (param0 <= 9) {
           field_a = (Sprite[]) null;
         }
     }
 
-    final static boolean c(int param0) {
+    final static boolean isOfflineInterfaceActive(int param0) {
         if (param0 != -25704) {
           return true;
         }
@@ -187,7 +187,7 @@ final class bk {
 
     final static int sampleFixedPointSine(byte param0, int param1) {
         if (param0 != 92) {
-          bk.c(62);
+          bk.isOfflineInterfaceActive(62);
         }
         param1 = param1 & 8191;
         if (param1 < 4096) {

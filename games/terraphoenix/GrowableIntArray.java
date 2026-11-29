@@ -103,7 +103,7 @@ final class GrowableIntArray {
             try {
               if (param1 != 100) {
                 var3 = (Sprite) null;
-                GrowableIntArray.a(-76, (Sprite) null, -49, -91, 0);
+                GrowableIntArray.writeUnitSilhouetteDepthMask(-76, (Sprite) null, -49, -91, 0);
               }
               var2 = new java.net.URL(param0.getCodeBase(), "quit.ws");
               param0.getAppletContext().showDocument(bb.a((byte) 112, var2, param0), "_top");
@@ -132,7 +132,7 @@ final class GrowableIntArray {
         }
     }
 
-    final static void a(int param0, Sprite param1, int param2, int param3, int param4) {
+    final static void writeUnitSilhouetteDepthMask(int param0, Sprite param1, int param2, int param3, int param4) {
         int var16 = 0;
         int incrementValue$2 = 0;
         int incrementValue$3 = 0;
@@ -320,7 +320,7 @@ final class GrowableIntArray {
         }
     }
 
-    final static void b(int param0) {
+    final static void snapshotPointerInput(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         var1 = a.mouseHandler;
@@ -341,7 +341,7 @@ final class GrowableIntArray {
         }
     }
 
-    final static int a(int param0) {
+    final static int getStartupLoadingPercent(int param0) {
         if (LoginPanel.field_H < 2) {
           return 0;
         }
@@ -420,7 +420,7 @@ final class GrowableIntArray {
         return var3;
     }
 
-    final static StartupMesh a(int param0, BitPacketBuffer param1) {
+    final static StartupMesh decodeLogoMesh(int param0, BitPacketBuffer param1) {
         int var7 = 0;
         StartupMesh stackIn_24_0 = null;
         RuntimeException stackIn_27_0 = null;
@@ -447,35 +447,35 @@ final class GrowableIntArray {
           var4 = DiskArchiveRequest.a(param1, (byte) 98) ? 1 : 0;
           var5 = new StartupMesh();
           var5.field_m = (short)param1.readBits(false, 16);
-          var5.field_D = dc.a(-25076, var5.field_D, 16, param1);
-          var5.field_B = dc.a(param0 ^ -19153, var5.field_B, 16, param1);
-          var5.field_L = dc.a(-25076, var5.field_L, 16, param1);
+          var5.field_D = dc.readPackedShortArray(-25076, var5.field_D, 16, param1);
+          var5.field_B = dc.readPackedShortArray(param0 ^ -19153, var5.field_B, 16, param1);
+          var5.field_L = dc.readPackedShortArray(-25076, var5.field_L, 16, param1);
           var5.field_l = (short)param1.readBits(false, 16);
-          var5.field_E = dc.a(-25076, var5.field_E, 16, param1);
-          var5.field_n = dc.a(-25076, var5.field_n, 16, param1);
-          var5.field_p = dc.a(-25076, var5.field_p, 16, param1);
+          var5.field_E = dc.readPackedShortArray(-25076, var5.field_E, 16, param1);
+          var5.field_n = dc.readPackedShortArray(-25076, var5.field_n, 16, param1);
+          var5.field_p = dc.readPackedShortArray(-25076, var5.field_p, 16, param1);
           if (var3 != 0) {
             var5.field_o = (short)param1.readBits(false, 16);
-            var5.field_j = dc.a(param0 ^ -19153, var5.field_j, 16, param1);
-            var5.field_P = dc.a(-25076, var5.field_P, 16, param1);
-            var5.field_u = dc.a(-25076, var5.field_u, 16, param1);
-            var5.field_C = dc.a(param0 ^ -19153, var5.field_C, 16, param1);
-            var5.field_k = dc.a(param0 ^ -19153, var5.field_k, 16, param1);
-            var5.field_g = dc.a(-25076, var5.field_g, 16, param1);
+            var5.field_j = dc.readPackedShortArray(param0 ^ -19153, var5.field_j, 16, param1);
+            var5.field_P = dc.readPackedShortArray(-25076, var5.field_P, 16, param1);
+            var5.field_u = dc.readPackedShortArray(-25076, var5.field_u, 16, param1);
+            var5.field_C = dc.readPackedShortArray(param0 ^ -19153, var5.field_C, 16, param1);
+            var5.field_k = dc.readPackedShortArray(param0 ^ -19153, var5.field_k, 16, param1);
+            var5.field_g = dc.readPackedShortArray(-25076, var5.field_g, 16, param1);
           }
           if (var4 != 0) {
             param1.readBits(false, 16);
-            var5.field_F = dc.a(-25076, var5.field_F, 16, param1);
-            var5.field_s = dc.a(-25076, var5.field_s, 16, param1);
-            var5.field_A = dc.a(-25076, var5.field_A, 16, param1);
-            var5.field_y = dc.a(param0 - 36119, var5.field_y, 16, param1);
-            var5.field_J = dc.a(-25076, var5.field_J, 16, param1);
+            var5.field_F = dc.readPackedShortArray(-25076, var5.field_F, 16, param1);
+            var5.field_s = dc.readPackedShortArray(-25076, var5.field_s, 16, param1);
+            var5.field_A = dc.readPackedShortArray(-25076, var5.field_A, 16, param1);
+            var5.field_y = dc.readPackedShortArray(param0 - 36119, var5.field_y, 16, param1);
+            var5.field_J = dc.readPackedShortArray(-25076, var5.field_J, 16, param1);
           }
           if (DiskArchiveRequest.a(param1, (byte) 98)) {
-            var5.field_x = dc.a(param0 ^ -19153, var5.field_x, 16, param1);
+            var5.field_x = dc.readPackedShortArray(param0 ^ -19153, var5.field_x, 16, param1);
           }
           if (DiskArchiveRequest.a(param1, (byte) 98)) {
-            var5.field_f = ig.a(16, 125, param1, var5.field_f);
+            var5.field_f = ig.readPackedByteArray(16, 125, param1, var5.field_f);
             var6 = 0;
             for (var7 = 0; var7 < var5.field_f.length; var7++) {
               if ((255 & var5.field_f[var7]) > var6) {

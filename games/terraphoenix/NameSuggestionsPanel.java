@@ -35,7 +35,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             NameSuggestionsPanel.a((byte) 119, (java.awt.Canvas) null);
           }
           BattleProjectile.loadCommonInterfaceAssets(param3, param2, param0, param4 - 2018);
-          nd.c((byte) -11);
+          HighscoreQuery.initializeClientDialogRoot((byte) -11);
           IsaacCipher.field_f = AccountRequestState.field_a;
           pe.field_a = AccountRequestState.field_a;
         } catch (RuntimeException runtimeException) {
@@ -268,7 +268,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
           }
           for (var2_int = 0; param0.length() > var2_int; var2_int++) {
             var3 = param0.charAt(var2_int);
-            if (!nd.a((char) var3, 127) &&
+            if (!HighscoreQuery.isAsciiLetter((char) var3, 127) &&
               !WidgetContainer.isAsciiDigit((byte) 41, (char) var3)) {
               return true;
             }

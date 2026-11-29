@@ -70,9 +70,9 @@ final class SecondaryNodeQueue {
         return null;
     }
 
-    final static Sprite[] a(byte param0, int param1, int param2, int param3) {
+    final static Sprite[] createSolidFrameSprites(byte param0, int param1, int param2, int param3) {
         int var4 = -125 / ((param0 + 29) / 46);
-        return StrongCacheEntry.a(80, param3, param1, 1, param2);
+        return StrongCacheEntry.createSolidColorSpriteArray(80, param3, param1, 1, param2);
     }
 
     final void addLast(int param0, DualLinkNode param1) {

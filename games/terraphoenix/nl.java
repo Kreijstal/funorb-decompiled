@@ -100,7 +100,7 @@ final class nl {
     final static void a(int param0) {
         SoftwareRasterizer.fillRectangleAlpha(0, 74, 640, 406, 0, 192);
         if (param0 >= 72) {
-          ArchiveRequest.field_B[bk.d(23196)].a(0, 0, 102);
+          ArchiveRequest.field_B[bk.getSelectedVisibleMenuIndex(23196)].a(0, 0, 102);
           SoftwareRasterizer.drawRectangleOutline(0, 74, 640, 406, 16777215);
           aa.field_j.draw(120, 76);
           if (DisplayMode.field_j >= 120 &&
@@ -179,7 +179,7 @@ final class nl {
           return;
         }
         nl.a(105);
-        ArchiveRequest.field_B[bk.d(23196)].a(0, 0, 102);
+        ArchiveRequest.field_B[bk.getSelectedVisibleMenuIndex(23196)].a(0, 0, 102);
         SoftwareRasterizer.drawRectangleOutline(0, 74, 640, 406, 16777215);
         aa.field_j.draw(120, 76);
         if (DisplayMode.field_j < 120) {

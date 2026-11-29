@@ -15,13 +15,13 @@ final class IsaacCipher {
     private int field_c;
     private int[] field_i;
 
-    public static void a(boolean param0) {
+    public static void clearLogoSupportStatics(boolean param0) {
         field_f = null;
         field_h = null;
         field_k = null;
         if (!param0) {
           Archive var2 = (Archive) null;
-          IsaacCipher.a(-54, (Archive) null);
+          IsaacCipher.loadStartupLogoMeshesAndMaterials(-54, (Archive) null);
         }
         field_g = null;
         field_j = null;
@@ -209,7 +209,7 @@ final class IsaacCipher {
         return this.field_i[fieldTemp$0];
     }
 
-    final static void a(int param0, Archive param1) {
+    final static void loadStartupLogoMeshesAndMaterials(int param0, Archive param1) {
         int var3 = 0;
         int var4 = 0;
         StartupMesh var5 = null;
@@ -230,14 +230,14 @@ final class IsaacCipher {
           var10 = var8;
           var3 = var10.readUnsignedByte(-16384);
           var10.beginBitAccess(-1694261224);
-          WeightedObjectCache.field_l = ig.a(-25831, var10);
+          WeightedObjectCache.field_l = ig.readLogoMaterials(-25831, var10);
           cm.field_b = new StartupMesh[var3];
           DualLinkNode.field_j = new int[var3][];
           if (param0 != -28664) {
             return;
           }
           for (var4 = 0; var3 > var4; var4++) {
-            cm.field_b[var4] = GrowableIntArray.a(11043, var8);
+            cm.field_b[var4] = GrowableIntArray.decodeLogoMesh(11043, var8);
           }
           var10.endBitAccess(8);
           var9 = 0;

@@ -62,7 +62,7 @@ final class IntHashTable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param1) {
-            stackIn_4_0 = fh.field_d.getFileByName("", param0, -21653);
+            stackIn_4_0 = TooltipTheme.field_d.getFileByName("", param0, -21653);
             return stackIn_4_0;
           }
           stackIn_2_0 = (byte[]) null;

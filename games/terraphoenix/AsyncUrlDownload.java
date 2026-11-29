@@ -29,7 +29,7 @@ final class AsyncUrlDownload implements Runnable {
     }
 
     final static void b(int param0) {
-        fh.field_g = false;
+        TooltipTheme.field_g = false;
         if (param0 >= -22) {
           return;
         }

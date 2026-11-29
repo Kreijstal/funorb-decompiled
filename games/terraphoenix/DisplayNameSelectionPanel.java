@@ -31,7 +31,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.field_O == param0) {
-            TextLayout.a(1);
+            TextLayout.openEmptyLoginForm(1);
           } else {
             if (param0 == this.field_K) {
               this.submitDisplayName(50);

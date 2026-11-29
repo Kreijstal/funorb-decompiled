@@ -30,7 +30,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             field_n = (String) null;
           }
           var4 = (CharSequence) ((Object) param0);
-          if (!StrongCacheEntry.a(var4, 112)) {
+          if (!StrongCacheEntry.canParseDecimalInt(var4, 112)) {
             stackIn_5_0 = FullscreenNoticeType.field_d;
             return stackIn_5_0;
           }

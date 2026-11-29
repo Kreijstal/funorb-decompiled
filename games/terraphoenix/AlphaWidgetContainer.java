@@ -106,7 +106,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void h(byte param0) {
+    final static void sortBattleIndicatorsByScreenDistance(byte param0) {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
@@ -137,7 +137,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(Sprite[] param0, int param1, int param2, int param3, byte param4, int param5) {
+    final static void drawNineSliceFrame(Sprite[] param0, int param1, int param2, int param3, byte param4, int param5) {
         int var22 = 0;
         int stackIn_10_0 = 0;
         int stackIn_13_0 = 0;

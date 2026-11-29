@@ -15,7 +15,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final void a(PlatformTaskDispatcher param0, int param1) {
+    final void disposeFullscreenFrame(PlatformTaskDispatcher param0, int param1) {
         try {
           if (param1 != 4) {
             java.awt.Frame var4 = (java.awt.Frame) null;
@@ -27,7 +27,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
     }
 
-    final static void a(se param0, int param1) {
+    final static void queueBattleIndicator(se param0, int param1) {
         try {
           p.field_a[RichTextLayout.field_t] = param0;
           RichTextLayout.field_t = RichTextLayout.field_t + 1;
@@ -47,7 +47,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
     }
 
-    final static java.awt.Container b(int param0) {
+    final static java.awt.Container getWindowedCanvasContainer(int param0) {
         if (param0 <= 112) {
           java.awt.Frame var2 = (java.awt.Frame) null;
           FullscreenFocusCanvas.exitFullscreenAndDisposeFrame((PlatformTaskDispatcher) null, 73, (java.awt.Frame) null);

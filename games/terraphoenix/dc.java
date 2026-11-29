@@ -26,7 +26,7 @@ final class dc {
         field_e = null;
     }
 
-    final static short[] a(int param0, short[] param1, int param2, BitPacketBuffer param3) {
+    final static short[] readPackedShortArray(int param0, short[] param1, int param2, BitPacketBuffer param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;

@@ -864,7 +864,7 @@ final class BattleProjectile {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        nd var5 = null;
+        HighscoreQuery var5 = null;
         long var5_long = 0L;
         int var6 = 0;
         int var7 = 0;
@@ -898,10 +898,10 @@ final class BattleProjectile {
           var2 = var28.readUnsignedByte(-16384);
           if (var2 == 0) {
             var4 = var28.readUnsignedShort(-25578);
-            var5 = (nd) (BattleUnit.field_Q.beginBackward(9272));
+            var5 = (HighscoreQuery) (BattleUnit.field_Q.beginBackward(9272));
             while (var5 != null) {
               if (var5.field_s != var4) {
-                var5 = (nd) (BattleUnit.field_Q.nextBackward((byte) -119));
+                var5 = (HighscoreQuery) (BattleUnit.field_Q.nextBackward((byte) -119));
                 continue;
               }
               break;

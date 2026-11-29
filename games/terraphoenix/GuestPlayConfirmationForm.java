@@ -29,7 +29,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         int var1_intLifetime1;
         var4 = Terraphoenix.field_V;
         try {
-          ob.b();
+          RasterViewport.syncViewportToRasterClip();
           me.field_m = new int[260];
           NumericNameCredentials.field_l = 11;
           for (var1_int = 0; var1_int < 256; var1_int++) {
@@ -82,7 +82,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
               }
             }
           } else {
-            TextLayout.a(1);
+            TextLayout.openEmptyLoginForm(1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

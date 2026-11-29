@@ -25,7 +25,7 @@ final class aa extends IntrusiveNode {
         field_k = null;
     }
 
-    final void a(int param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final void captureRasterState(int param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_h = param3;
           this.field_o = param0;
@@ -40,16 +40,16 @@ final class aa extends IntrusiveNode {
         }
     }
 
-    final static nd a(int param0, int param1, int param2, int param3, int param4) {
+    final static HighscoreQuery getOrRequestHighscores(int param0, int param1, int param2, int param3, int param4) {
         int var6 = Terraphoenix.field_V;
-        nd var5 = (nd) (BattleUnit.field_Q.beginBackward(9272));
+        HighscoreQuery var5 = (HighscoreQuery) (BattleUnit.field_Q.beginBackward(9272));
         while (var5 != null) {
           if (~param2 == ~var5.field_s) {
             return var5;
           }
-          var5 = (nd) (BattleUnit.field_Q.nextBackward((byte) -119));
+          var5 = (HighscoreQuery) (BattleUnit.field_Q.nextBackward((byte) -119));
         }
-        var5 = new nd();
+        var5 = new HighscoreQuery();
         var5.field_j = param1;
         var5.field_s = param2;
         var5.field_n = param4;
@@ -58,7 +58,7 @@ final class aa extends IntrusiveNode {
           WidgetContainer.a((byte) 15, var5, param3);
           return var5;
         }
-        aa.a(2, 40, -127, -46, 80);
+        aa.getOrRequestHighscores(2, 40, -127, -46, 80);
         WidgetContainer.a((byte) 15, var5, param3);
         return var5;
     }

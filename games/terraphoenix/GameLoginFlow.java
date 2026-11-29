@@ -25,7 +25,7 @@ final class GameLoginFlow {
         int var3;
         var3 = Terraphoenix.field_V;
         if (me.field_o <= 0) {
-          var2 = (bk.c(-25704)) ? 0 : 1;
+          var2 = (bk.isOfflineInterfaceActive(-25704)) ? 0 : 1;
         } else {
           if (null == ab.field_b) {
             a.field_b = MouseWheelInput.a(480, 640, 0, 0, (byte) 112, DirectByteStorage.field_l);
@@ -161,8 +161,8 @@ final class GameLoginFlow {
                 stackIn_45_0 = ((4 & var7) != 0);
                 ProgressMessageDialog.field_gb = stackIn_45_0;
                 stackIn_48_0 = (0 != (8 & var7));
-                fh.field_g = stackIn_48_0;
-                if (!fh.field_g) {
+                TooltipTheme.field_g = stackIn_48_0;
+                if (!TooltipTheme.field_g) {
                 }
               }
               if (StatefulWidgetStyle.field_x) {

@@ -176,7 +176,7 @@ final class RandomAccessCacheFile {
           if (decompiledFrameRemainder0) {
             if (!ArchiveProvider.field_c) {
               if (MusicPatch.field_l <= SquadMemberProfile.field_j) {
-                stackIn_18_0 = (MusicPatch.field_l + fh.field_h > SquadMemberProfile.field_j) ? 1 : 0;
+                stackIn_18_0 = (MusicPatch.field_l + TooltipTheme.field_h > SquadMemberProfile.field_j) ? 1 : 0;
               } else {
                 stackIn_18_0 = 0;
               }

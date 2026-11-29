@@ -8,7 +8,7 @@ final class ig {
     static BufferedSocket field_e;
     static String field_d;
 
-    final static dj[] a(int param0, BitPacketBuffer param1) {
+    final static dj[] readLogoMaterials(int param0, BitPacketBuffer param1) {
         int var5 = 0;
         int var2_int = 0;
         int var3 = 0;
@@ -69,7 +69,7 @@ final class ig {
         }
     }
 
-    final static byte[] a(int param0, int param1, BitPacketBuffer param2, byte[] param3) {
+    final static byte[] readPackedByteArray(int param0, int param1, BitPacketBuffer param2, byte[] param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -141,7 +141,7 @@ final class ig {
           try {
             if (param1 != 12) {
               var3 = (BitPacketBuffer) null;
-              ig.a(47, (BitPacketBuffer) null);
+              ig.readLogoMaterials(47, (BitPacketBuffer) null);
             }
             JavaScriptBridge.callWithArguments(dg.a(false), "resizing", new Object[]{new Integer(param0)}, 10056);
           } catch (java.lang.Throwable decompiledCaughtParameter0) {
@@ -172,7 +172,7 @@ final class ig {
         try {
           if (param1 != 0) {
             var6 = (BitPacketBuffer) null;
-            ig.a(-76, (BitPacketBuffer) null);
+            ig.readLogoMaterials(-76, (BitPacketBuffer) null);
           }
           var4_int = param0.getGroupIdByName(-1, param3);
           var5 = param0.getFileIdByName(-104, var4_int, param2);

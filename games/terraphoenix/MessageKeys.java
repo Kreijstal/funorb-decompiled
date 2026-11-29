@@ -15,7 +15,7 @@ final class MessageKeys {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 2) {
-            stackIn_4_0 = ob.field_a[2047 & param1];
+            stackIn_4_0 = RasterViewport.field_a[2047 & param1];
             return stackIn_4_0;
           }
           stackIn_2_0 = 77;
@@ -202,7 +202,7 @@ final class MessageKeys {
                 this.var3 = 0;
             }
             void loadLoginLobbyAndChatText() throws java.lang.RuntimeException {
-                fh.field_d = param1;
+                TooltipTheme.field_d = param1;
                 var2 = IntHashTable.a("loginm3", false);
                 if (var2 != null) {
                   WeightedObjectCache.field_f = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
@@ -1255,7 +1255,7 @@ final class MessageKeys {
                 }
                 var2 = IntHashTable.a("logging_in", false);
                 if (var2 != null) {
-                  fh.field_x = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
+                  TooltipTheme.field_x = BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
                 var2 = IntHashTable.a("reconnect", false);
                 if (var2 != null) {
@@ -3186,7 +3186,7 @@ final class MessageKeys {
                 if (null != var2) {
                   BrowserCookieSupport.decodeCp1252Bytes(0, var2);
                 }
-                fh.field_d = null;
+                TooltipTheme.field_d = null;
             }
             void run() {
                 var3 = Terraphoenix.field_V;

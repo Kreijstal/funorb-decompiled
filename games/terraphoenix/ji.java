@@ -107,7 +107,7 @@ final class ji extends IntrusiveNode {
           try {
             LevelEditor.field_j = new BitPacketBuffer(param9);
             TextFieldValidator.field_l = new BitPacketBuffer(param8);
-            nd.field_i = param13;
+            HighscoreQuery.field_i = param13;
             DelegatingCanvas.field_c = param1;
             MidiNoteMask.field_i = param2;
             StatefulWidgetStyle.field_x = param3;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ob {
+final class RasterViewport {
     static int field_c;
     static int field_b;
     private static int[] field_f;
@@ -12,11 +12,11 @@ final class ob {
     static int[] field_d;
     static int[] field_a;
 
-    final static void b() {
-        ob.a(SoftwareRasterizer.field_b, SoftwareRasterizer.field_d, SoftwareRasterizer.field_f, SoftwareRasterizer.field_c);
+    final static void syncViewportToRasterClip() {
+        RasterViewport.setViewportBounds(SoftwareRasterizer.field_b, SoftwareRasterizer.field_d, SoftwareRasterizer.field_f, SoftwareRasterizer.field_c);
     }
 
-    private final static void c() {
+    private final static void updateViewportCenter() {
         field_b = field_i / 2;
         field_c = field_h / 2;
     }
@@ -29,11 +29,11 @@ final class ob {
         field_e = null;
     }
 
-    private final static void a(int param0, int param1, int param2, int param3) {
+    private final static void setViewportBounds(int param0, int param1, int param2, int param3) {
         int var5 = 0;
         field_i = param2 - param0;
         field_h = param3 - param1;
-        ob.c();
+        RasterViewport.updateViewportCenter();
         if (field_d.length < field_h) {
           field_d = new int[MusicPatchPcmStream.roundUpPowerOfTwo(field_h, 17603)];
         }

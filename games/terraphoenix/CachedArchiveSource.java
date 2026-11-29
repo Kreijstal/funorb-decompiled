@@ -40,7 +40,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     }
 
     final static void a(int param0, int param1, int param2) {
-        nd.field_r = param0;
+        HighscoreQuery.field_r = param0;
         DiskArchiveRequest.field_E = param2;
         if (param1 != 21361) {
           field_u = 0.05953700668806378;

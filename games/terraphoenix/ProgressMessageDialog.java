@@ -245,7 +245,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           }
           return;
         }
-        nd.a(25);
+        HighscoreQuery.showLoginFormWithSavedName(25);
         if (param0 == -126) {
           return;
         }

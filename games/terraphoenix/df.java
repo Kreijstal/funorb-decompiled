@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class df extends InteractiveWidget {
-    static fh field_K;
+    static TooltipTheme field_K;
     static String field_M;
     static String field_L;
 
