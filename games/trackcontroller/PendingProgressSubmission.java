@@ -18,7 +18,7 @@ final class PendingProgressSubmission extends IntrusiveNode {
         var4.field_i = param2;
         var4.field_m = new int[param3];
         GrowableIntArray.field_e.addLast((byte) -93, var4);
-        gj.a(2, var4, param0);
+        LevelCatalog.writeProgressQueryPacket(2, var4, param0);
         if (param1 != -1) {
           field_i = (String) null;
         }
@@ -135,7 +135,7 @@ final class PendingProgressSubmission extends IntrusiveNode {
             }
             var1[var2] = new Sprite(ab.field_a, CrossfadingMidiPcmStream.field_p, ka.field_f[var2], vb.field_a[var2], PendingAchievementSubmission.field_p[var2], AccountNameValidationResult.field_f[var2], var21);
           } else {
-            var22 = fk.field_d[var2];
+            var22 = InterfaceFontAndSpriteResources.field_d[var2];
             var16 = new int[var3];
             var13 = var16;
             var6 = var13;

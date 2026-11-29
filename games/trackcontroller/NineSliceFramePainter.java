@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cl {
+final class NineSliceFramePainter {
     static int field_a;
 
-    final static void a(Archive param0, byte param1) {
+    final static void loadStartupFinalFrameSlices(Archive param0, byte param1) {
         Sprite var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -29,7 +29,7 @@ final class cl {
         }
     }
 
-    final static void a(Sprite[] param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void drawNineSliceFrame(Sprite[] param0, int param1, int param2, int param3, int param4, int param5) {
         int var21 = 0;
         int stackIn_11_0 = 0;
         int stackIn_14_0 = 0;
@@ -192,7 +192,7 @@ final class cl {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendPendingBytePairRequests(int param0, int param1) {
         int var3 = 0;
         Sprite[] var4 = null;
         PendingBytePairRequest var5 = null;
@@ -202,7 +202,7 @@ final class cl {
         try {
           if (param0 != 7) {
             var4 = (Sprite[]) null;
-            cl.a((Sprite[]) null, -82, 53, -34, 34, -30);
+            NineSliceFramePainter.drawNineSliceFrame((Sprite[]) null, -82, 53, -34, 34, -30);
           }
           var5 = (PendingBytePairRequest) (PendingByteArrayWrite.field_m.first(param0 - 5));
           while (var5 != null) {
@@ -236,7 +236,7 @@ final class cl {
           }
           if (param0 != 1) {
             var7 = (Sprite[]) null;
-            cl.a((Sprite[]) null, 92, 80, -112, -104, -128);
+            NineSliceFramePainter.drawNineSliceFrame((Sprite[]) null, 92, 80, -112, -104, -128);
           }
           var4_int = ~var4_int;
           stackIn_7_0 = var4_int;

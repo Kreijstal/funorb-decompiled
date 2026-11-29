@@ -195,7 +195,7 @@ final class ie {
         }
     }
 
-    final static void a(byte param0) {
+    final static void requestGuestPlay(byte param0) {
         if (param0 != 93) {
           field_a = (String) null;
           ProxySocketConnector.b(4, (byte) -42);

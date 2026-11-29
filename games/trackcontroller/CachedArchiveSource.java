@@ -101,7 +101,7 @@ final class CachedArchiveSource extends ArchiveSource {
         if (param0 != 77) {
           CachedArchiveSource.b((byte) -108);
         }
-        return (java.applet.Applet) ((Object) f.field_c);
+        return (java.applet.Applet) ((Object) AppletEventSupport.field_c);
     }
 
     final byte[] takeGroupData(int param0, int param1) {

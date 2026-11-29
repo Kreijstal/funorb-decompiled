@@ -63,7 +63,7 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final int appendCrc32(int param0, boolean param1) {
-        int var3 = cl.computeCrc32(1, this.position, param0, this.payload);
+        int var3 = NineSliceFramePainter.computeCrc32(1, this.position, param0, this.payload);
         this.writeInt(param1, var3);
         return var3;
     }
@@ -416,8 +416,8 @@ class PacketBuffer extends IntrusiveNode {
         if (param0 > -105) {
           PacketBuffer.a((byte) -126, -44, 61);
         }
-        if (null != ii.field_s) {
-          return (java.awt.Container) ((Object) ii.field_s);
+        if (null != TrackTileSprites.field_s) {
+          return (java.awt.Container) ((Object) TrackTileSprites.field_s);
         }
         return (java.awt.Container) ((Object) CachedArchiveSource.b((byte) 77));
     }
@@ -504,7 +504,7 @@ class PacketBuffer extends IntrusiveNode {
         if (param0) {
           field_i = 73;
         }
-        int var2 = cl.computeCrc32(1, this.position, 0, this.payload);
+        int var2 = NineSliceFramePainter.computeCrc32(1, this.position, 0, this.payload);
         int var3 = this.readInt((byte) 113);
         if (var3 == var2) {
           return true;
@@ -619,12 +619,12 @@ class PacketBuffer extends IntrusiveNode {
         var19 = TrackController.field_F ? 1 : 0;
         try {
           ByteArrayPoolSupport.field_a = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
-          var1_int = ef.field_a.length;
+          var1_int = StartupLogoModels.field_a.length;
           var21 = new int[var1_int];
           var20 = var21;
           var2 = var20;
           for (var3 = 0; var1_int > var3; var3++) {
-            var4_ref_pf = ef.field_a[var3];
+            var4_ref_pf = StartupLogoModels.field_a[var3];
             var4_ref_pf.ensureMeshBounds(14702);
             MouseWheelInput.a((byte) -103, var3);
             var5 = var4_ref_pf.field_i + var4_ref_pf.field_u >> 1;
@@ -641,14 +641,14 @@ class PacketBuffer extends IntrusiveNode {
           var3Lifetime1 = ByteArrayPoolSupport.field_a[9] >> 8;
           var4 = ByteArrayPoolSupport.field_a[10] >> 8;
           var5Lifetime1 = ByteArrayPoolSupport.field_a[11] >> 8;
-          var6Lifetime1 = fb.field_a << 4;
+          var6Lifetime1 = StartupProgressPainter.field_a << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = TextLineMetrics.sampleFixedPointSine(var6Lifetime1, (byte) -47) >> 8;
           var9Lifetime1 = ValidationStatusWidget.a(2048, var6Lifetime1) >> 8;
           if (kf.mouseX != -1 &&
-            -1 != fg.mouseY) {
+            -1 != MouseYAndWeekdayNames.mouseY) {
             var9Lifetime1 = -128;
-            var8Lifetime1 = -fg.mouseY + 240;
+            var8Lifetime1 = -MouseYAndWeekdayNames.mouseY + 240;
             var7Lifetime1 = kf.mouseX - 320;
           }
           var10 = 256.0 / Math.sqrt((double)(var7Lifetime1 * var7Lifetime1 + var8Lifetime1 * var8Lifetime1 + var9Lifetime1 * var9Lifetime1));
@@ -665,18 +665,18 @@ class PacketBuffer extends IntrusiveNode {
           var14 = (int)((double)var14 * var10Lifetime1);
           var12Lifetime1 = (int)((double)var12Lifetime1 * var10Lifetime1);
           var13Lifetime1 = (int)((double)var13Lifetime1 * var10Lifetime1);
-          for (var15 = 0; ef.field_a.length > var15; var15++) {
+          for (var15 = 0; StartupLogoModels.field_a.length > var15; var15++) {
             var16 = 0;
-            for (var17_int = 1; ef.field_a.length > var17_int; var17_int++) {
+            for (var17_int = 1; StartupLogoModels.field_a.length > var17_int; var17_int++) {
               if (var21[var16] < var21[var17_int]) {
                 var16 = var17_int;
               }
             }
             var2[var16] = -2147483648;
-            var17 = ef.field_a[var16];
+            var17 = StartupLogoModels.field_a[var16];
             MouseWheelInput.a((byte) -107, var16);
             for (var18 = 0; var18 < 3; var18++) {
-              GameServiceMode.field_a[var18] = GameServiceMode.field_a[var18] + kc.field_c[var15][var18];
+              GameServiceMode.field_a[var18] = GameServiceMode.field_a[var18] + AchievementResponsesAndAudioSettings.field_c[var15][var18];
             }
             oj.projectMeshAndQueueFaces(9, true, false, var17, GameServiceMode.field_a, ByteArrayPoolSupport.field_a, false);
             SpriteBackedWidgetStyle.a(var13Lifetime1, var7Lifetime1, (byte) 3, var9Lifetime1, var14, var8Lifetime1, var12Lifetime1, var17);

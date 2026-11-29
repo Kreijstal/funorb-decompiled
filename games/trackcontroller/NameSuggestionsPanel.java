@@ -111,22 +111,22 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements ButtonL
         var9 = TrackController.field_F ? 1 : 0;
         if (param4 <= param3) {
           if (param3 < param1) {
-            e.a(param7, param1, SoftwareRasterizer.pixels, param3, param2, param6, param5, param0 ^ -26362, param4);
+            TrackConnectionMasks.rasterizeHalfBlendTriangle(param7, param1, SoftwareRasterizer.pixels, param3, param2, param6, param5, param0 ^ -26362, param4);
           } else {
             if (param1 <= param4) {
-              e.a(param6, param3, SoftwareRasterizer.pixels, param4, param7, param2, param5, param0 ^ -26362, param1);
+              TrackConnectionMasks.rasterizeHalfBlendTriangle(param6, param3, SoftwareRasterizer.pixels, param4, param7, param2, param5, param0 ^ -26362, param1);
             } else {
-              e.a(param7, param3, SoftwareRasterizer.pixels, param1, param6, param2, param5, -26361, param4);
+              TrackConnectionMasks.rasterizeHalfBlendTriangle(param7, param3, SoftwareRasterizer.pixels, param1, param6, param2, param5, -26361, param4);
             }
           }
         } else {
           if (param4 < param1) {
-            e.a(param2, param1, SoftwareRasterizer.pixels, param4, param7, param6, param5, param0 ^ -26362, param3);
+            TrackConnectionMasks.rasterizeHalfBlendTriangle(param2, param1, SoftwareRasterizer.pixels, param4, param7, param6, param5, param0 ^ -26362, param3);
           } else {
             if (param1 <= param3) {
-              e.a(param6, param4, SoftwareRasterizer.pixels, param3, param2, param7, param5, -26361, param1);
+              TrackConnectionMasks.rasterizeHalfBlendTriangle(param6, param4, SoftwareRasterizer.pixels, param3, param2, param7, param5, -26361, param1);
             } else {
-              e.a(param2, param4, SoftwareRasterizer.pixels, param1, param6, param7, param5, -26361, param3);
+              TrackConnectionMasks.rasterizeHalfBlendTriangle(param2, param4, SoftwareRasterizer.pixels, param1, param6, param7, param5, -26361, param3);
             }
           }
         }

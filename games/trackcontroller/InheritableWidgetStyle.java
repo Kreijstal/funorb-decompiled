@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class InheritableWidgetStyle extends ii {
+class InheritableWidgetStyle extends TrackTileSprites {
     private boolean field_E;
     private int field_w;
     private boolean field_v;

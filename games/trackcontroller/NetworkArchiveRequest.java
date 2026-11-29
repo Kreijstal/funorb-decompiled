@@ -22,17 +22,17 @@ final class NetworkArchiveRequest extends AsyncRequest {
         int var8Lifetime1;
         int var8Lifetime2;
         var9 = TrackController.field_F ? 1 : 0;
-        if (0 > fb.field_a) {
+        if (0 > StartupProgressPainter.field_a) {
           return;
         }
         var3 = -135 + param0;
         var4 = param2 - 35;
         var5 = 256;
-        if (75 > fb.field_a) {
-          var5 = (fb.field_a << 8) / 75;
+        if (75 > StartupProgressPainter.field_a) {
+          var5 = (StartupProgressPainter.field_a << 8) / 75;
         }
-        if (fb.field_a > 200) {
-          var5 = (250 - fb.field_a << 8) / 50;
+        if (StartupProgressPainter.field_a > 200) {
+          var5 = (250 - StartupProgressPainter.field_a << 8) / 50;
         }
         SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) -35, PendingReflectionCheck.field_l);
         RasterProjectionViewport.syncViewportToRasterClip();
@@ -41,19 +41,19 @@ final class NetworkArchiveRequest extends AsyncRequest {
         if (256 > var5) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.stride, SoftwareRasterizer.field_k, 0, -var5 + 256);
           GameShell.restoreRasterState(119);
-          if (150 <= fb.field_a) {
+          if (150 <= StartupProgressPainter.field_a) {
             AsyncUrlDownload.field_d.drawTransparentWithOpacity(var3 + 15, 10 + var4, var5);
           } else {
             PendingReflectionCheck.field_l.drawHalfSize(var3, var4);
           }
         } else {
           GameShell.restoreRasterState(119);
-          if (150 <= fb.field_a) {
+          if (150 <= StartupProgressPainter.field_a) {
             AsyncUrlDownload.field_d.drawTransparentWithOpacity(var3 + 15, 10 + var4, var5);
-            var6 = fb.field_a - 125;
+            var6 = StartupProgressPainter.field_a - 125;
             var7 = 43 / ((param1 + 18) / 54);
             if (var6 <= 0) {
-              var6 = fb.field_a - 140;
+              var6 = StartupProgressPainter.field_a - 140;
               if (var6 > 0) {
                 var8 = 256;
                 if (var6 < 20) {
@@ -63,7 +63,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
               }
             } else {
               if (var6 >= 50) {
-                var6 = fb.field_a - 140;
+                var6 = StartupProgressPainter.field_a - 140;
                 if (var6 > 0) {
                   var8 = 256;
                   if (var6 < 20) {
@@ -75,7 +75,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
                 if (var6 < 20) {
                   var8 = 256 * var6 / 20;
                   MidiVoice.field_E.drawAdditiveWithIntensity(var3, var4, var8);
-                  var6 = fb.field_a - 140;
+                  var6 = StartupProgressPainter.field_a - 140;
                   if (var6 > 0) {
                     var8 = 256;
                     if (var6 < 20) {
@@ -86,7 +86,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
                 } else {
                   if (30 > var6) {
                     MidiVoice.field_E.drawAdditiveWithIntensity(var3, var4, 256);
-                    var6 = fb.field_a - 140;
+                    var6 = StartupProgressPainter.field_a - 140;
                     if (var6 > 0) {
                       var8 = 256;
                       if (var6 < 20) {
@@ -97,7 +97,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
                   } else {
                     var8 = (-(256 * var6) + 12800) / 20;
                     MidiVoice.field_E.drawAdditiveWithIntensity(var3, var4, var8);
-                    var6 = fb.field_a - 140;
+                    var6 = StartupProgressPainter.field_a - 140;
                     if (var6 > 0) {
                       var8 = 256;
                       if (var6 < 20) {
@@ -113,7 +113,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
           }
           PendingReflectionCheck.field_l.drawHalfSize(var3, var4);
         }
-        var6Lifetime1 = fb.field_a - 125;
+        var6Lifetime1 = StartupProgressPainter.field_a - 125;
         var7Lifetime1 = 43 / ((param1 + 18) / 54);
         if (var6Lifetime1 > 0 &&
           var6Lifetime1 < 50) {
@@ -129,7 +129,7 @@ final class NetworkArchiveRequest extends AsyncRequest {
             }
           }
         }
-        var6Lifetime2 = fb.field_a - 140;
+        var6Lifetime2 = StartupProgressPainter.field_a - 140;
         if (var6Lifetime2 > 0) {
           var8Lifetime2 = 256;
           if (var6Lifetime2 < 20) {

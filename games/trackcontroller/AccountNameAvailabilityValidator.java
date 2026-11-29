@@ -33,7 +33,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           var4 = (CharSequence) ((Object) param1);
           if (!pl.a(43, var4)) {
-            stackIn_3_0 = ef.field_b;
+            stackIn_3_0 = StartupLogoModels.field_b;
             return stackIn_3_0;
           }
           if (param0 > -106) {
@@ -54,7 +54,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (this.nameAvailable) {
             stackIn_18_0 = TrackController.field_G;
           } else {
-            stackIn_18_0 = ef.field_b;
+            stackIn_18_0 = StartupLogoModels.field_b;
           }
           return stackIn_18_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

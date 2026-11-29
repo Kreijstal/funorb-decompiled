@@ -39,7 +39,7 @@ final class DisplayMode {
               WeightedObjectCacheEntry.field_q = false;
               var3_int = 1;
             }
-            fb.drawStartupProgressBar(var3_int != 0, ie.getClientLoadingPercent(122), StripedProgressWidget.field_E, PendingByteArrayWrite.formatClientLoadingStatus((byte) 116), (byte) -103);
+            StartupProgressPainter.drawStartupProgressBar(var3_int != 0, ie.getClientLoadingPercent(122), StripedProgressWidget.field_E, PendingByteArrayWrite.formatClientLoadingStatus((byte) 116), (byte) -103);
           } else {
             if (!DefaultTextWidgetRenderer.a(false)) {
               SoftwareRasterizer.clearRaster();
@@ -94,7 +94,7 @@ final class DisplayMode {
               WeightedObjectCacheEntry.field_q = false;
               var3_int = 1;
             }
-            fb.drawStartupProgressBar(var3_int != 0, ie.getClientLoadingPercent(122), StripedProgressWidget.field_E, PendingByteArrayWrite.formatClientLoadingStatus((byte) 116), (byte) -103);
+            StartupProgressPainter.drawStartupProgressBar(var3_int != 0, ie.getClientLoadingPercent(122), StripedProgressWidget.field_E, PendingByteArrayWrite.formatClientLoadingStatus((byte) 116), (byte) -103);
           } else {
             if (!DefaultTextWidgetRenderer.a(false)) {
               SoftwareRasterizer.clearRaster();

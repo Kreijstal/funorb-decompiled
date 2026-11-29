@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ac {
+final class PasswordLengthRules {
     static String field_a;
     static String field_b;
     static int[] field_c;

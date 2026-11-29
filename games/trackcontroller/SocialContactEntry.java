@@ -134,10 +134,10 @@ final class SocialContactEntry extends InheritableWidgetStyle {
             stackIn_11_0 = stackOut_10_0;
             if (var20 == 0) {
               if (stackIn_11_0) {
-                var13 = qa.field_b[var10];
+                var13 = ProjectedVertexXCoordinates.field_b[var10];
                 var14 = PasswordValidator.field_r[var10];
-                var15 = -var13 + qa.field_b[var11];
-                var16 = -var13 + qa.field_b[var12];
+                var15 = -var13 + ProjectedVertexXCoordinates.field_b[var11];
+                var16 = -var13 + ProjectedVertexXCoordinates.field_b[var12];
                 var17 = -var14 + PasswordValidator.field_r[var11];
                 var18 = PasswordValidator.field_r[var12] - var14;
               }
@@ -273,7 +273,7 @@ final class SocialContactEntry extends InheritableWidgetStyle {
           var2 = new PacketBuffer(param1);
           var2.position = -2 + param1.length;
           StatefulWidgetTheme.field_o = var2.readUnsignedShort((byte) -46);
-          fk.field_d = new byte[StatefulWidgetTheme.field_o][];
+          InterfaceFontAndSpriteResources.field_d = new byte[StatefulWidgetTheme.field_o][];
           ka.field_f = new int[StatefulWidgetTheme.field_o];
           AccountNameValidationResult.field_f = new int[StatefulWidgetTheme.field_o];
           PendingAchievementSubmission.field_p = new int[StatefulWidgetTheme.field_o];
@@ -351,7 +351,7 @@ final class SocialContactEntry extends InheritableWidgetStyle {
               var8 = new byte[var7];
               SliderWidget.field_M[var4] = var8;
               var9 = new byte[var7];
-              fk.field_d[var4] = var9;
+              InterfaceFontAndSpriteResources.field_d[var4] = var9;
               var10 = 0;
               var11 = var2.readUnsignedByte(16383);
               if (var15 != 0) {

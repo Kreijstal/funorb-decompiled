@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kc {
+final class AchievementResponsesAndAudioSettings {
     static int[][] field_c;
     static int field_b;
     static String field_a;
@@ -141,7 +141,7 @@ final class kc {
                 var5Lifetime4 = var5Lifetime4 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               }
               if (param1 != 1263) {
-                kc.handleAchievementResponsePacket(-38);
+                AchievementResponsesAndAudioSettings.handleAchievementResponsePacket(-38);
               }
               JavaScriptBridge.evaluate(param0, "document.cookie=\"" + var5Lifetime4 + "\"", -24531);
             } catch (Throwable throwable) {

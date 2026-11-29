@@ -17,7 +17,7 @@ final class ta {
         field_b = null;
     }
 
-    final static void a(int param0, int param1, int[] param2, int param3, int param4) {
+    final static void drawHalfBlendedFlatSpan(int param0, int param1, int[] param2, int param3, int param4) {
         int[] var5 = null;
         RuntimeException var5_ref = null;
         int var6 = 0;

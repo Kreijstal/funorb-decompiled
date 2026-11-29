@@ -207,7 +207,7 @@ class EditableTextField extends ButtonWidget {
           if (!(this.field_y instanceof TextWidgetRenderer)) {
             return false;
           }
-          var8_int = ((TextWidgetRenderer) ((Object) this.field_y)).findTextOffsetAtScreenPosition(param6, kf.mouseX, 81, fg.mouseY, param5, (UiWidget) (this));
+          var8_int = ((TextWidgetRenderer) ((Object) this.field_y)).findTextOffsetAtScreenPosition(param6, kf.mouseX, 81, MouseYAndWeekdayNames.mouseY, param5, (UiWidget) (this));
           stackIn_6_1 = -19166;
           if (var8_int == -1) {
             stackIn_7_2 = 0;
@@ -562,7 +562,7 @@ class EditableTextField extends ButtonWidget {
           if (this.field_r == 1) {
             if (this.field_y instanceof TextWidgetRenderer) {
               var7 = (TextWidgetRenderer) ((Object) this.field_y);
-              var6 = var7.findTextOffsetAtScreenPosition(param0, kf.mouseX, 119, fg.mouseY, param1, (UiWidget) (this));
+              var6 = var7.findTextOffsetAtScreenPosition(param0, kf.mouseX, 119, MouseYAndWeekdayNames.mouseY, param1, (UiWidget) (this));
               if (var6 != -1) {
                 if (this.field_K &&
                   this.field_L > var6 &&

@@ -13,7 +13,7 @@ final class ia {
         }
     }
 
-    final static int b(boolean param0) {
+    final static int pollAccountDialogResult(boolean param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -67,7 +67,7 @@ final class ia {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2, int param3, MidiFile param4) {
+    final static void switchMidiScore(boolean param0, int param1, int param2, int param3, MidiFile param4) {
         try {
           SocketArchiveRequestConnection.field_n.switchTrack(!param0 ? true : false, param2, true, param3, param4, param1);
         } catch (RuntimeException runtimeException) {

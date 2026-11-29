@@ -109,7 +109,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var10 = var8.getTextOriginY((UiWidget) (this), param3 ^ -29188, param2) + (var8.getTextLayout((byte) 124, (UiWidget) (this)).getLayoutHeight(12323) >> 1);
         if (var6Lifetime1 != DiskArchiveRequest.field_x &&
           var6Lifetime1 != AsyncRequest.field_t) {
-          if (ef.field_b == var6Lifetime1) {
+          if (StartupLogoModels.field_b == var6Lifetime1) {
             var16 = TrackController.field_D[2];
             var16.drawAdditiveWithIntensity(var9, var10 - (var16.field_q >> 1), 256);
           } else if (TrackController.field_G == var6Lifetime1) {

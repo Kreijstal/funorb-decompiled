@@ -14,7 +14,7 @@ final class kf {
         }
     }
 
-    final static MidiInstrumentPatch a(int param0, Archive param1, int param2) {
+    final static MidiInstrumentPatch loadMusicPatch(int param0, Archive param1, int param2) {
         byte[] var3 = null;
         RuntimeException var3_ref = null;
         byte[] var4 = null;
@@ -32,7 +32,7 @@ final class kf {
             return (MidiInstrumentPatch) (stackIn_2_0);
           }
           if (param0 > -45) {
-            kf.a(false);
+            kf.configureClientKeyCodeTable(false);
           }
           stackIn_6_0 = new MidiInstrumentPatch(var4);
           return stackIn_6_0;
@@ -50,7 +50,7 @@ final class kf {
         }
     }
 
-    final static EmailValidationResult a(String param0, boolean param1) {
+    final static EmailValidationResult validateEmailDomainLabel(String param0, boolean param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
@@ -89,7 +89,7 @@ final class kf {
                 return stackIn_20_0;
               }
             } else {
-              if (-1 == ac.field_a.indexOf(var4)) {
+              if (-1 == PasswordLengthRules.field_a.indexOf(var4)) {
                 stackIn_24_0 = ByteStorage.field_e;
                 return stackIn_24_0;
               }
@@ -110,12 +110,12 @@ final class kf {
         }
     }
 
-    final static void a(int param0) {
-        r.f(-635);
+    final static void showProgressDialogAndSetAction(int param0) {
+        r.showProgressNotice(-635);
         ProxySocketConnector.b(param0, (byte) -42);
     }
 
-    final static void a(boolean param0) {
+    final static void configureClientKeyCodeTable(boolean param0) {
         pb.field_c[520] = 59;
         pb.field_c[222] = 58;
         pb.field_c[192] = 28;
@@ -131,7 +131,7 @@ final class kf {
           pb.field_c[46] = 72;
           return;
         }
-        kf.a(93);
+        kf.showProgressDialogAndSetAction(93);
         pb.field_c[61] = 27;
         pb.field_c[93] = 43;
         pb.field_c[44] = 71;

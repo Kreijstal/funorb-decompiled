@@ -44,7 +44,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
                 this.field_t = new int[var4_int][];
                 for (var5 = 0; var4_int > var5; var5++) {
                   var6 = param0.readUnsignedShort((byte) -79);
-                  var7 = dk.a(var6, (byte) 25);
+                  var7 = dk.findQuickChatParameterType(var6, (byte) 25);
                   if (var7 != null) {
                     this.field_p[var5] = var6;
                     array$0 = new int[var7.field_b];
@@ -168,11 +168,11 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           return;
         }
         try {
-          if (null == ib.field_e) {
-            ib.field_e = new ProgressDialog(AlphaWidgetContainer.field_E, AsyncRequest.field_r);
-            AlphaWidgetContainer.field_E.showDialog((byte) -97, ib.field_e);
+          if (null == GameScreenState.field_e) {
+            GameScreenState.field_e = new ProgressDialog(AlphaWidgetContainer.field_E, AsyncRequest.field_r);
+            AlphaWidgetContainer.field_E.showDialog((byte) -97, GameScreenState.field_e);
           }
-          ib.field_e.setProgress(param3, (byte) 88, param0, param2);
+          GameScreenState.field_e.setProgress(param3, (byte) 88, param0, param2);
           SoftwareRasterizer.clearRaster();
           DiskArchiveRequest.a(true, 66);
         } catch (RuntimeException runtimeException) {

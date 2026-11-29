@@ -21,7 +21,7 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
           if (param2 > -108) {
             SocketArchiveRequestConnection.a(79, (byte) -19);
           }
-          stackIn_3_0 = bd.registerSoundEffectStream(-31085, PcmSampleStream.createForPlaybackRate(param0, 100, param1));
+          stackIn_3_0 = QuickChatMenuResources.registerSoundEffectStream(-31085, PcmSampleStream.createForPlaybackRate(param0, 100, param1));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -169,15 +169,15 @@ final class SocketArchiveRequestConnection extends ArchiveRequestConnection {
                 HyperlinkRenderer.field_a.readUnsignedByte(16383);
                 HyperlinkRenderer.field_a.readInt((byte) 113);
                 SliderWidgetRenderer.field_d = HyperlinkRenderer.field_a.readUnsignedShort((byte) -118);
-                qa.field_a = new byte[SliderWidgetRenderer.field_d];
+                ProjectedVertexXCoordinates.field_a = new byte[SliderWidgetRenderer.field_d];
                 for (var8 = 0; SliderWidgetRenderer.field_d > var8; var8++) {
-                  qa.field_a[var8] = HyperlinkRenderer.field_a.readByte(-127);
+                  ProjectedVertexXCoordinates.field_a[var8] = HyperlinkRenderer.field_a.readByte(-127);
                 }
               }
               IntrusiveDequeCursor.field_a = HyperlinkRenderer.field_a.readString(0);
               var11 = (CharSequence) ((Object) IntrusiveDequeCursor.field_a);
               HighlightedTextWidgetRenderer.field_p = r.normalizeAccountName(var11, -11133);
-              si.field_d = HyperlinkRenderer.field_a.readUnsignedByte(16383);
+              IndexedSoundEffects.field_d = HyperlinkRenderer.field_a.readUnsignedByte(16383);
               SoundCache.field_a = ka.field_b;
               if (AccountNameAvailabilityValidator.field_o.getCredentialKind(false) != NameSuggestionsPanel.field_M) {
                 if (AccountNameAvailabilityValidator.field_o.getCredentialKind(false) == DisplayMode.field_a) {

@@ -8,7 +8,7 @@ abstract class we {
 
     final static void a(int param0, java.applet.Applet param1) {
         try {
-          kc.writeAppletSessionCookie(param1, param0 ^ 1263, "");
+          AchievementResponsesAndAudioSettings.writeAppletSessionCookie(param1, param0 ^ 1263, "");
           if (param0 != 0) {
             we.clearStaticReferences((byte) 108);
           }

@@ -48,10 +48,10 @@ final class WeightedObjectCache {
               var3 = var3 + param2;
             }
             GameApplet.printClientError((byte) 53, var3);
-            var7 = bb.a(var3, (byte) -82, "%3a", ":");
-            var8 = bb.a(var7, (byte) -82, "%40", "@");
-            var9 = bb.a(var8, (byte) -82, "%26", "&");
-            var10 = bb.a(var9, (byte) -82, "%23", "#");
+            var7 = AchievementIconResources.replaceSubstring(var3, (byte) -82, "%3a", ":");
+            var8 = AchievementIconResources.replaceSubstring(var7, (byte) -82, "%40", "@");
+            var9 = AchievementIconResources.replaceSubstring(var8, (byte) -82, "%26", "&");
+            var10 = AchievementIconResources.replaceSubstring(var9, (byte) -82, "%23", "#");
             if (param1 != 0) {
               return;
             }
@@ -64,10 +64,10 @@ final class WeightedObjectCache {
             stackIn_14_3 = null;
             stackIn_14_4 = qf.field_b.getCodeBase();
             stackIn_14_5 = new StringBuilder().append("clienterror.ws?c=").append(GameKeyHandler.field_a).append("&u=");
-            if (null != ac.field_b) {
+            if (null != PasswordLengthRules.field_b) {
               stackIn_15_2 = null;
               stackIn_15_3 = null;
-              stackIn_15_6 = ac.field_b;
+              stackIn_15_6 = PasswordLengthRules.field_b;
             } else {
               stackIn_15_2 = null;
               stackIn_15_3 = null;

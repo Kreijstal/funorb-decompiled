@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ii extends DualLinkNode {
+class TrackTileSprites extends DualLinkNode {
     static Sprite field_p;
     static int field_o;
     static int[] field_q;
     static Sprite[] tileSprites;
     static java.awt.Frame field_s;
 
-    final static int b(boolean param0) {
+    final static int getKeyboardIdleTicks(boolean param0) {
         if (param0) {
-          ii.serviceAudioAndPruneFinishedEffects((byte) 79);
+          TrackTileSprites.serviceAudioAndPruneFinishedEffects((byte) 79);
           return EmailValidationResult.field_b;
         }
         return EmailValidationResult.field_b;
@@ -25,7 +25,7 @@ class ii extends DualLinkNode {
         PcmSoundEffectVolumeEntry var1Lifetime1;
         var2 = TrackController.field_F ? 1 : 0;
         try {
-          sb.field_b.serviceOutput();
+          PrimaryAudioOutputState.field_b.serviceOutput();
           if (param0 > -57) {
             field_o = 87;
           }
@@ -78,7 +78,7 @@ class ii extends DualLinkNode {
         tileSprites = null;
     }
 
-    ii() {
+    TrackTileSprites() {
     }
 
     static {

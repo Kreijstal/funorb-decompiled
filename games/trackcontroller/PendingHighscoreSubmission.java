@@ -89,7 +89,7 @@ final class PendingHighscoreSubmission extends IntrusiveNode {
           }
           if (-1 == AccountNameValidationResult.field_c &&
             PendingProgressQuery.field_l == -1) {
-            PendingProgressQuery.field_l = fg.mouseY;
+            PendingProgressQuery.field_l = MouseYAndWeekdayNames.mouseY;
             AccountNameValidationResult.field_c = kf.mouseX;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -100,8 +100,8 @@ final class PendingHighscoreSubmission extends IntrusiveNode {
           }
           if (decompiledFrameRemainder0) {
             if (!MenuSelectionState.field_j) {
-              if (ModalDialogHost.field_H >= ib.field_d) {
-                stackIn_19_0 = (PendingReflectionCheck.field_r + ib.field_d > ModalDialogHost.field_H) ? 1 : 0;
+              if (ModalDialogHost.field_H >= GameScreenState.field_d) {
+                stackIn_19_0 = (PendingReflectionCheck.field_r + GameScreenState.field_d > ModalDialogHost.field_H) ? 1 : 0;
               } else {
                 stackIn_19_0 = 0;
               }
@@ -113,12 +113,12 @@ final class PendingHighscoreSubmission extends IntrusiveNode {
               ModalDialogHost.field_H = 0;
             } else {
               if (MenuSelectionState.field_j) {
-                ModalDialogHost.field_H = ib.field_d;
+                ModalDialogHost.field_H = GameScreenState.field_d;
               } else {
                 if (var2_int == 0) {
                   ModalDialogHost.field_H = 0;
                 } else {
-                  ModalDialogHost.field_H = ib.field_d;
+                  ModalDialogHost.field_H = GameScreenState.field_d;
                 }
               }
             }
@@ -134,7 +134,7 @@ final class PendingHighscoreSubmission extends IntrusiveNode {
           }
           ClientException.field_f = param1;
           if (!MenuSelectionState.field_j &&
-            ib.field_d > ModalDialogHost.field_H &&
+            GameScreenState.field_d > ModalDialogHost.field_H &&
             GameScreen.mouseMoved) {
             r.field_j = AccountNameValidationResult.field_c;
             ModalDialogHost.field_H = 0;
@@ -143,7 +143,7 @@ final class PendingHighscoreSubmission extends IntrusiveNode {
           PendingProgressQuery.field_l = -1;
           AccountNameValidationResult.field_c = -1;
           if (MenuSelectionState.field_j &&
-            ModalDialogHost.field_H == ib.field_f) {
+            ModalDialogHost.field_H == GameScreenState.field_f) {
             ModalDialogHost.field_H = 0;
             MenuSelectionState.field_j = false;
             return;

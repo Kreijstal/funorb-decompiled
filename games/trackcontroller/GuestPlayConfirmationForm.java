@@ -192,7 +192,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 this.var5 = 0;
             }
             void loadLoginLobbyAndChatText() throws java.lang.RuntimeException {
-                fk.field_e = param1;
+                InterfaceFontAndSpriteResources.field_e = param1;
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "loginm3");
                 if (var2 != null) {
                   PendingProgressQuery.field_j = ta.decodeCp1252Bytes(32200, var2);
@@ -227,7 +227,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "login_gameupdated");
                 if (null != var2) {
-                  ak.field_a = ta.decodeCp1252Bytes(32200, var2);
+                  CommonInterfaceAssets.field_a = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_unable");
                 if (var2 != null) {
@@ -823,7 +823,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "loading");
                 if (var2 != null) {
-                  gj.field_a = ta.decodeCp1252Bytes(32200, var2);
+                  LevelCatalog.field_a = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "offline");
                 if (var2 != null) {
@@ -1281,7 +1281,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "retry");
                 if (var2 != null) {
-                  ib.field_c = ta.decodeCp1252Bytes(32200, var2);
+                  GameScreenState.field_c = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "back");
                 if (null != var2) {
@@ -1441,7 +1441,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "openinpopupwindow");
                 if (var2 != null) {
-                  bb.field_a = ta.decodeCp1252Bytes(32200, var2);
+                  AchievementIconResources.field_a = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create");
                 if (var2 != null) {
@@ -1569,7 +1569,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_email_confirm");
                 if (null != var2) {
-                  kl.field_b = ta.decodeCp1252Bytes(32200, var2);
+                  EmailConfirmationResources.field_b = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_age");
                 if (null != var2) {
@@ -1625,7 +1625,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "login_username_email");
                 if (var2 != null) {
-                  ai.field_i = ta.decodeCp1252Bytes(32200, var2);
+                  FrameTimingAndBoardControlState.field_i = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "login_username");
                 if (null != var2) {
@@ -1673,7 +1673,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_displayname_tooltip");
                 if (null != var2) {
-                  ak.field_c = ta.decodeCp1252Bytes(32200, var2);
+                  CommonInterfaceAssets.field_c = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_displayname_hint");
                 if (null != var2) {
@@ -1745,7 +1745,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_alert_namechars");
                 if (null != var2) {
-                  gj.field_d = ta.decodeCp1252Bytes(32200, var2);
+                  LevelCatalog.field_d = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "create_alert_nameleadingspace");
                 if (var2 != null) {
@@ -1957,7 +1957,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "loading_graphics");
                 if (var2 != null) {
-                  gj.field_e = ta.decodeCp1252Bytes(32200, var2);
+                  LevelCatalog.field_e = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "loading_models");
                 if (null != var2) {
@@ -1969,7 +1969,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "loading_soundeffects");
                 if (null != var2) {
-                  ql.field_q = ta.decodeCp1252Bytes(32200, var2);
+                  DefaultFontHighlightedTextRenderer.field_q = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "loading_music");
                 if (null != var2) {
@@ -2049,7 +2049,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "music_colon");
                 if (var2 != null) {
-                  c.field_b = ta.decodeCp1252Bytes(32200, var2);
+                  AccountNameValidationFactory.field_b = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "fullscreen");
                 if (null != var2) {
@@ -2423,7 +2423,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "orbpoints");
                 if (null != var2) {
-                  kc.field_a = ta.decodeCp1252Bytes(32200, var2);
+                  AchievementResponsesAndAudioSettings.field_a = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "orbcoins");
                 if (var2 != null) {
@@ -2627,27 +2627,27 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "quickchat_shortcut_help,0");
                 if (var2 != null) {
-                  bd.field_a[0] = ta.decodeCp1252Bytes(32200, var2);
+                  QuickChatMenuResources.field_a[0] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "quickchat_shortcut_help,1");
                 if (var2 != null) {
-                  bd.field_a[1] = ta.decodeCp1252Bytes(32200, var2);
+                  QuickChatMenuResources.field_a[1] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "quickchat_shortcut_help,2");
                 if (null != var2) {
-                  bd.field_a[2] = ta.decodeCp1252Bytes(32200, var2);
+                  QuickChatMenuResources.field_a[2] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "quickchat_shortcut_help,3");
                 if (null != var2) {
-                  bd.field_a[3] = ta.decodeCp1252Bytes(32200, var2);
+                  QuickChatMenuResources.field_a[3] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "quickchat_shortcut_help,4");
                 if (var2 != null) {
-                  bd.field_a[4] = ta.decodeCp1252Bytes(32200, var2);
+                  QuickChatMenuResources.field_a[4] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "quickchat_shortcut_help,5");
                 if (var2 != null) {
-                  bd.field_a[5] = ta.decodeCp1252Bytes(32200, var2);
+                  QuickChatMenuResources.field_a[5] = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "quickchat_shortcut_keys,0");
                 if (var2 != null) {
@@ -2800,7 +2800,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "fs_accept_beforeaccept");
                 if (var2 != null) {
-                  lg.field_c = ta.decodeCp1252Bytes(32200, var2);
+                  LogoMaterialsAndBase37Alphabet.field_c = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "fs_button_accept");
                 if (var2 != null) {
@@ -2828,7 +2828,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "fs_nonmember");
                 if (var2 != null) {
-                  s.field_a = ta.decodeCp1252Bytes(32200, var2);
+                  FullscreenSubscriptionMessage.field_a = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "fs_button_close");
                 if (null != var2) {
@@ -2972,7 +2972,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "pleasewait_dotdotdot");
                 if (var2 != null) {
-                  f.field_d = ta.decodeCp1252Bytes(32200, var2);
+                  AppletEventSupport.field_d = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "serviceunavailable");
                 if (var2 != null) {
@@ -2992,7 +2992,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "DEFAULT_PLAYER_NAME");
                 if (var2 != null) {
-                  ib.field_b = ta.decodeCp1252Bytes(32200, var2);
+                  GameScreenState.field_b = ta.decodeCp1252Bytes(32200, var2);
                 }
                 var2 = TextLineMetrics.readLocalizedClientTextBytes(0, "mustlogin1");
                 if (var2 != null) {
@@ -3174,7 +3174,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
                 if (var2 != null) {
                   ta.decodeCp1252Bytes(32200, var2);
                 }
-                fk.field_e = null;
+                InterfaceFontAndSpriteResources.field_e = null;
             }
             void run() {
                 var4 = TrackController.field_F ? 1 : 0;
@@ -3357,7 +3357,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Bu
             if (this.field_C != param0) {
               return;
             }
-            kf.a(4);
+            kf.showProgressDialogAndSetAction(4);
             if (var7 == 0) {
               return;
             }

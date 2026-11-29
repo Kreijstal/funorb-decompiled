@@ -1,24 +1,24 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bb {
+final class AchievementIconResources {
     static String field_a;
     static Sprite[] field_b;
     private static String field_z;
 
-    public static void a(boolean param0) {
+    public static void clearAchievementIconReferences(boolean param0) {
         if (param0) {
           field_a = null;
           field_b = null;
           return;
         }
         String var2 = (String) null;
-        bb.a((String) null, (byte) 22, (String) null, (String) null);
+        AchievementIconResources.replaceSubstring((String) null, (byte) 22, (String) null, (String) null);
         field_a = null;
         field_b = null;
     }
 
-    final static String a(String param0, byte param1, String param2, String param3) {
+    final static String replaceSubstring(String param0, byte param1, String param2, String param3) {
         int var5 = TrackController.field_F ? 1 : 0;
         int var4 = param0.indexOf(param3);
         if (param1 != -82) {

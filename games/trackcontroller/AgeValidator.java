@@ -17,7 +17,7 @@ final class AgeValidator extends TextFieldValidator {
         try {
           var5 = (CharSequence) ((Object) param1);
           if (!AsyncUrlDownload.isDecimalInteger(false, var5)) {
-            stackIn_3_0 = ef.field_b;
+            stackIn_3_0 = StartupLogoModels.field_b;
             return stackIn_3_0;
           }
           if (param0 >= -106) {
@@ -30,7 +30,7 @@ final class AgeValidator extends TextFieldValidator {
             var3_int <= 130) {
             return TrackController.field_G;
           }
-          stackIn_10_0 = ef.field_b;
+          stackIn_10_0 = StartupLogoModels.field_b;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -59,7 +59,7 @@ final class AgeValidator extends TextFieldValidator {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.getValidationStatus(-117, param0) == ef.field_b) {
+          if (this.getValidationStatus(-117, param0) == StartupLogoModels.field_b) {
             stackIn_2_0 = MusicPatchPcmStream.field_m;
             return stackIn_2_0;
           }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fk {
+final class InterfaceFontAndSpriteResources {
     static byte[][] field_d;
     static Archive field_e;
     static BitmapFont field_a;

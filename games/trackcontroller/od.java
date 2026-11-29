@@ -7,8 +7,8 @@ final class od {
     static String field_b;
     static int[] field_c;
 
-    final static void a(byte param0, int param1) {
-        ia.b(false);
+    final static void pollAccountDialogInput(byte param0, int param1) {
+        ia.pollAccountDialogResult(false);
         if (param0 > -56) {
           field_a = (QuickChatPhraseCache) null;
         }

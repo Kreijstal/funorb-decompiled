@@ -683,7 +683,7 @@ final class Archive {
             stackIn_36_0 = var11_ref_RuntimeException;
             stackIn_36_1 = new StringBuilder();
             stackIn_37_2 = (param3 != null);
-            throw LevelGrid.toClientException((Throwable) ((Object) stackIn_36_0), ((StringBuilder) (Object) stackIn_36_1).append(stackIn_37_2).append(" ").append(param1).append(" ").append(var9.length).append(" ").append(ql.computeCrc32Prefix(0, var9, var9.length)).append(" ").append(ql.computeCrc32Prefix(param0 ^ 4, var9, -2 + var9.length)).append(" ").append(this.field_b.field_b[param1]).append(" ").append(this.field_b.field_p).toString());
+            throw LevelGrid.toClientException((Throwable) ((Object) stackIn_36_0), ((StringBuilder) (Object) stackIn_36_1).append(stackIn_37_2).append(" ").append(param1).append(" ").append(var9.length).append(" ").append(DefaultFontHighlightedTextRenderer.computeCrc32Prefix(0, var9, var9.length)).append(" ").append(DefaultFontHighlightedTextRenderer.computeCrc32Prefix(param0 ^ 4, var9, -2 + var9.length)).append(" ").append(this.field_b.field_b[param1]).append(" ").append(this.field_b.field_p).toString());
           }
           if (this.field_e) {
             this.field_d[param1] = null;

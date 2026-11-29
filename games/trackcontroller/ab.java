@@ -61,10 +61,10 @@ final class ab {
 
     final static LoginIdentifier a(boolean param0) {
         if (!param0) {
-          return new LoginIdentifier(GameApplet.c(6), r.b(true));
+          return new LoginIdentifier(GameApplet.c(6), r.shouldIncludeLoginIdentifier(true));
         }
         field_a = 107;
-        return new LoginIdentifier(GameApplet.c(6), r.b(!param0 ? true : false));
+        return new LoginIdentifier(GameApplet.c(6), r.shouldIncludeLoginIdentifier(!param0 ? true : false));
     }
 
     static {

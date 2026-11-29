@@ -712,7 +712,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         if (param0) {
           field_g = (String) null;
         }
-        return fb.field_a > 250 ? true : false;
+        return StartupProgressPainter.field_a > 250 ? true : false;
     }
 
     static {

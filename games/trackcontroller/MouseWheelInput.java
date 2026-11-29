@@ -35,7 +35,7 @@ abstract class MouseWheelInput {
         var2 = 0;
         if (param0 > -22) {
           MouseWheelInput.clearStaticReferences(109);
-          var3 = fb.field_a;
+          var3 = StartupProgressPainter.field_a;
           if (5 > var3) {
             var2 = var3 * (var3 * 8192) / 1100;
           } else {
@@ -99,7 +99,7 @@ abstract class MouseWheelInput {
           GameServiceMode.field_a = DelegatingCanvas.buildFixedPointRotationMatrix(var5 * var2, 0, var2 * var4);
           return;
         }
-        var3Lifetime1 = fb.field_a;
+        var3Lifetime1 = StartupProgressPainter.field_a;
         if (5 > var3Lifetime1) {
           var2 = var3Lifetime1 * (var3Lifetime1 * 8192) / 1100;
           var4Lifetime1 = 1;

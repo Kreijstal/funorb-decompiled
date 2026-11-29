@@ -28,7 +28,7 @@ final class o {
           IntrusiveDeque.field_c[13] = ValidationStatusIcon.field_K;
           IntrusiveDeque.field_c[4] = DraggableWidgetContainer.field_R;
           IntrusiveDeque.field_c[19] = IntrusiveNode.field_a;
-          IntrusiveDeque.field_c[3] = c.field_b;
+          IntrusiveDeque.field_c[3] = AccountNameValidationFactory.field_b;
           IntrusiveDeque.field_c[27] = ProxyAuthenticationRequiredException.field_a;
           IntrusiveDeque.field_c[10] = LoginCredentialKind.field_d;
           IntrusiveDeque.field_c[0] = SliderWidgetRenderer.field_h;
@@ -47,7 +47,7 @@ final class o {
         IntrusiveDeque.field_c[13] = ValidationStatusIcon.field_K;
         IntrusiveDeque.field_c[4] = DraggableWidgetContainer.field_R;
         IntrusiveDeque.field_c[19] = IntrusiveNode.field_a;
-        IntrusiveDeque.field_c[3] = c.field_b;
+        IntrusiveDeque.field_c[3] = AccountNameValidationFactory.field_b;
         IntrusiveDeque.field_c[27] = ProxyAuthenticationRequiredException.field_a;
         IntrusiveDeque.field_c[10] = LoginCredentialKind.field_d;
         IntrusiveDeque.field_c[0] = SliderWidgetRenderer.field_h;

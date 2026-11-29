@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gj {
+final class LevelCatalog {
     static int field_c;
     static LevelData[] levels;
     static String[] field_b;
@@ -9,14 +9,14 @@ final class gj {
     static String field_d;
     static String field_e;
 
-    final static int a(byte param0) {
+    final static int getPendingRegistrationAge(byte param0) {
         if (param0 >= -108) {
           return -112;
         }
         return SocketArchiveRequestConnection.field_o;
     }
 
-    final static void a(int param0, PendingProgressQuery param1, int param2) {
+    final static void writeProgressQueryPacket(int param0, PendingProgressQuery param1, int param2) {
         BitPacketBuffer var3 = null;
         try {
           var3 = LevelView.field_C;
@@ -88,11 +88,11 @@ final class gj {
         field_b = null;
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int positiveModulo(int param0, int param1, int param2) {
         int var3 = param2 >> 31 & -1 + param1;
         if (param0 != 2) {
           java.applet.Applet var4 = (java.applet.Applet) null;
-          gj.readRememberedLoginMethod(107, (java.applet.Applet) null);
+          LevelCatalog.readRememberedLoginMethod(107, (java.applet.Applet) null);
         }
         return var3 + (param2 + (param2 >>> 31)) % param1;
     }

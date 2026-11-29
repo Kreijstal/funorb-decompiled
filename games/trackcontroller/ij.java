@@ -199,11 +199,11 @@ final class ij implements WidgetRenderer {
         if (param0 > -83) {
           field_j = (GameServiceMode) null;
         }
-        if (224 > kc.field_b) {
-          var1 = kc.field_b % 32;
-          qd.a(false, 32 + kc.field_b - var1);
+        if (224 > AchievementResponsesAndAudioSettings.field_b) {
+          var1 = AchievementResponsesAndAudioSettings.field_b % 32;
+          qd.setMusicVolume(false, 32 + AchievementResponsesAndAudioSettings.field_b - var1);
         } else {
-          qd.a(false, 256);
+          qd.setMusicVolume(false, 256);
         }
     }
 
@@ -253,40 +253,40 @@ final class ij implements WidgetRenderer {
           TextFieldValidator.field_h = param1;
           MidiInstrumentPatch.field_i = true;
           if (TextFieldValidator.field_h == 0) {
-            var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, s.field_a, SingleChildWidgetContainer.field_C);
+            var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, FullscreenSubscriptionMessage.field_a, SingleChildWidgetContainer.field_C);
             var4 = var3_int + 3;
             LabeledWidgetContainer.field_I = new String[var4];
             mj.field_b = new int[var4];
             for (var5 = 0; var5 < var4; var5++) {
               mj.field_b[var5] = -1;
             }
-            ac.field_c = new int[2];
+            PasswordLengthRules.field_c = new int[2];
             for (var5 = 0; var3_int > var5; var5++) {
               LabeledWidgetContainer.field_I[var5] = SingleChildWidgetContainer.field_C[var5];
             }
             LabeledWidgetContainer.field_I[var4 - 3] = "";
             LabeledWidgetContainer.field_I[-2 + var4] = ma.field_a;
             mj.field_b[-2 + var4] = 0;
-            ac.field_c[0] = 4;
+            PasswordLengthRules.field_c[0] = 4;
             LabeledWidgetContainer.field_I[-1 + var4] = MovingBlock.field_k;
             mj.field_b[-1 + var4] = 1;
-            ac.field_c[1] = 5;
+            PasswordLengthRules.field_c[1] = 5;
           } else if (TextFieldValidator.field_h == 1) {
-            var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, s.field_a, SingleChildWidgetContainer.field_C);
+            var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, FullscreenSubscriptionMessage.field_a, SingleChildWidgetContainer.field_C);
             var4 = var3_int + 2;
             LabeledWidgetContainer.field_I = new String[var4];
             mj.field_b = new int[var4];
             for (var5 = 0; var5 < var4; var5++) {
               mj.field_b[var5] = -1;
             }
-            ac.field_c = new int[1];
+            PasswordLengthRules.field_c = new int[1];
             for (var5 = 0; var3_int > var5; var5++) {
               LabeledWidgetContainer.field_I[var5] = SingleChildWidgetContainer.field_C[var5];
             }
             LabeledWidgetContainer.field_I[-2 + var4] = "";
             LabeledWidgetContainer.field_I[var4 - 1] = MovingBlock.field_k;
             mj.field_b[-1 + var4] = 0;
-            ac.field_c[0] = 5;
+            PasswordLengthRules.field_c[0] = 5;
           } else if (TextFieldValidator.field_h != 2) {
             if (TextFieldValidator.field_h == 3) {
               if (!rg.field_c.privilegedTasksEnabled) {
@@ -300,14 +300,14 @@ final class ij implements WidgetRenderer {
               for (var5 = 0; var5 < var4; var5++) {
                 mj.field_b[var5] = -1;
               }
-              ac.field_c = new int[1];
+              PasswordLengthRules.field_c = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
                 LabeledWidgetContainer.field_I[var5] = SingleChildWidgetContainer.field_C[var5];
               }
               LabeledWidgetContainer.field_I[-2 + var4] = "";
               LabeledWidgetContainer.field_I[-1 + var4] = MovingBlock.field_k;
               mj.field_b[var4 - 1] = 0;
-              ac.field_c[0] = 5;
+              PasswordLengthRules.field_c[0] = 5;
             } else if (TextFieldValidator.field_h == 4) {
               var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, DraggableWidgetContainer.field_O, SingleChildWidgetContainer.field_C);
               var4 = 2 + var3_int;
@@ -316,14 +316,14 @@ final class ij implements WidgetRenderer {
               for (var5 = 0; var5 < var4; var5++) {
                 mj.field_b[var5] = -1;
               }
-              ac.field_c = new int[1];
+              PasswordLengthRules.field_c = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
                 LabeledWidgetContainer.field_I[var5] = SingleChildWidgetContainer.field_C[var5];
               }
               LabeledWidgetContainer.field_I[-2 + var4] = "";
               LabeledWidgetContainer.field_I[-1 + var4] = MovingBlock.field_k;
               mj.field_b[-1 + var4] = 0;
-              ac.field_c[0] = 5;
+              PasswordLengthRules.field_c[0] = 5;
             } else {
               if (TextFieldValidator.field_h != 5) {
                 throw new IllegalArgumentException();
@@ -335,17 +335,17 @@ final class ij implements WidgetRenderer {
               for (var5 = 0; var5 < var4; var5++) {
                 mj.field_b[var5] = -1;
               }
-              ac.field_c = new int[2];
+              PasswordLengthRules.field_c = new int[2];
               for (var5 = 0; var3_int > var5; var5++) {
                 LabeledWidgetContainer.field_I[var5] = SingleChildWidgetContainer.field_C[var5];
               }
               LabeledWidgetContainer.field_I[-3 + var4] = "";
               LabeledWidgetContainer.field_I[-2 + var4] = GameStringTable.field_i;
               mj.field_b[-2 + var4] = 0;
-              ac.field_c[0] = 3;
+              PasswordLengthRules.field_c[0] = 3;
               LabeledWidgetContainer.field_I[-1 + var4] = MovingBlock.field_k;
               mj.field_b[var4 - 1] = 1;
-              ac.field_c[1] = 5;
+              PasswordLengthRules.field_c[1] = 5;
             }
           } else {
             var3_int = MouseWheelInput.a((byte) -8, r.field_k, EmailLoginCredentials.field_f, PendingProgressSubmission.substituteIndexedPlaceholders((byte) -64, new String[]{"<br><%0><br>"}, DropTargetWidgetContainer.field_J), SingleChildWidgetContainer.field_C);
@@ -399,16 +399,16 @@ final class ij implements WidgetRenderer {
               mj.field_b[var8] = -1;
             }
             LabeledWidgetContainer.field_I[1] = ValidatedTextField.field_U;
-            ac.field_c = new int[2];
-            LabeledWidgetContainer.field_I[0] = lg.field_c;
+            PasswordLengthRules.field_c = new int[2];
+            LabeledWidgetContainer.field_I[0] = LogoMaterialsAndBase37Alphabet.field_c;
             mj.field_b[1] = 0;
-            ac.field_c[1] = 2;
+            PasswordLengthRules.field_c[1] = 2;
             mj.field_b[3] = 1;
             LabeledWidgetContainer.field_I[2] = DisplayMode.field_d;
             LabeledWidgetContainer.field_I[4] = MidiInstrumentEnvelope.field_d;
             LabeledWidgetContainer.field_I[3] = uk.field_e;
             LabeledWidgetContainer.field_I[5] = "";
-            ac.field_c[0] = 5;
+            PasswordLengthRules.field_c[0] = 5;
             for (var8Lifetime2 = 0; var8Lifetime2 < var5; var8Lifetime2++) {
               stackIn_32_0 = LabeledWidgetContainer.field_I;
               stackIn_32_1 = var8Lifetime2 + 6;
@@ -433,11 +433,11 @@ final class ij implements WidgetRenderer {
             }
             fe.field_N = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
           }
-          GzipDecompressor.field_f.field_i = ac.field_c.length;
+          GzipDecompressor.field_f.field_i = PasswordLengthRules.field_c.length;
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; var4Lifetime1 < LabeledWidgetContainer.field_I.length; var4Lifetime1++) {
             stackIn_88_0 = !(mj.field_b[var4Lifetime1] < 0);
-            var5Lifetime1 = ib.measureSelectedFontTextWidth(stackIn_88_0, 10, LabeledWidgetContainer.field_I[var4Lifetime1]);
+            var5Lifetime1 = GameScreenState.measureSelectedFontTextWidth(stackIn_88_0, 10, LabeledWidgetContainer.field_I[var4Lifetime1]);
             if (var3_intLifetime1 < var5Lifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
@@ -447,7 +447,7 @@ final class ij implements WidgetRenderer {
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var5Lifetime2 < var10.length; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
-              var7Lifetime1 = ib.measureSelectedFontTextWidth(false, 10, var11);
+              var7Lifetime1 = GameScreenState.measureSelectedFontTextWidth(false, 10, var11);
               if (var7Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var7Lifetime1;
               }
@@ -455,7 +455,7 @@ final class ij implements WidgetRenderer {
             var4_ref_String__Lifetime1 = DisplayNameSelectionPanel.field_J;
             for (var5Lifetime2Lifetime1 = 0; var4_ref_String__Lifetime1.length > var5Lifetime2Lifetime1; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
-              var7Lifetime1Lifetime1 = ib.measureSelectedFontTextWidth(false, 10, var12);
+              var7Lifetime1Lifetime1 = GameScreenState.measureSelectedFontTextWidth(false, 10, var12);
               if (var3_intLifetime1 < var7Lifetime1Lifetime1) {
                 var3_intLifetime1 = var7Lifetime1Lifetime1;
               }
@@ -485,7 +485,7 @@ final class ij implements WidgetRenderer {
             if (var6Lifetime1 < 0) {
               var5Lifetime3 = var5Lifetime3 + PendingProgressSubmission.field_l;
             } else {
-              var7Lifetime2 = ib.measureSelectedFontTextWidth(true, 10, LabeledWidgetContainer.field_I[var4Lifetime3]);
+              var7Lifetime2 = GameScreenState.measureSelectedFontTextWidth(true, 10, LabeledWidgetContainer.field_I[var4Lifetime3]);
               var8Lifetime1 = -(var7Lifetime2 >> 1) + GuestPlayConfirmationForm.field_F;
               var5Lifetime3 = var5Lifetime3 + NineSliceFrame.field_e;
               ud.field_a[var4Lifetime3] = new int[4];
@@ -500,7 +500,7 @@ final class ij implements WidgetRenderer {
           if (TextFieldValidator.field_h == 2) {
             GzipDecompressor.field_f.resetSelectionMode(-1, -1, param2, 113);
           } else {
-            GzipDecompressor.field_f.resetSelectionMode(0, GameScreen.findDialogOptionAt(fg.mouseY, 0, kf.mouseX), param2, 106);
+            GzipDecompressor.field_f.resetSelectionMode(0, GameScreen.findDialogOptionAt(MouseYAndWeekdayNames.mouseY, 0, kf.mouseX), param2, 106);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

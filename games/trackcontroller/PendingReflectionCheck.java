@@ -38,13 +38,13 @@ final class PendingReflectionCheck extends IntrusiveNode {
     }
 
     final static void advanceStartupLogoTick(int param0) {
-        if (-GzipDecompressor.field_c + 0 != fb.field_a &&
-          -GzipDecompressor.field_c + 250 == fb.field_a) {
+        if (-GzipDecompressor.field_c + 0 != StartupProgressPainter.field_a &&
+          -GzipDecompressor.field_c + 250 == StartupProgressPainter.field_a) {
         }
         if (param0 != 250) {
           return;
         }
-        fb.field_a = fb.field_a + 1;
+        StartupProgressPainter.field_a = StartupProgressPainter.field_a + 1;
     }
 
     final static AccountServiceResult pollAccountNameCheck(String param0, int param1) {

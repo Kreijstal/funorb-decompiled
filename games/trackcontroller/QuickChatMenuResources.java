@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bd {
+final class QuickChatMenuResources {
     static String[] field_a;
     static GzipDecompressor field_b;
 
@@ -42,7 +42,7 @@ final class bd {
         field_a = null;
         field_b = null;
         if (param0 <= 30) {
-          bd.clearStaticReferences(19);
+          QuickChatMenuResources.clearStaticReferences(19);
         }
     }
 

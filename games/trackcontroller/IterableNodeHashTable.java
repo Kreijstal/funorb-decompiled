@@ -33,7 +33,7 @@ final class IterableNodeHashTable implements Iterable {
         if (!DefaultTextWidgetRenderer.a(1)) {
           return true;
         }
-        if (0 >= si.field_d) {
+        if (0 >= IndexedSoundEffects.field_d) {
           return false;
         }
         if (!ij.alwaysTrue(1)) {

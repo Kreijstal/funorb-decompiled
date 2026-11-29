@@ -73,7 +73,7 @@ final class ArchiveLoadingStage {
         if (!(DraggableWidgetContainer.field_U <= param4)) {
           mj.field_d = param4;
         }
-        ii.field_q[IntHashTable.field_c] = param0;
+        TrackTileSprites.field_q[IntHashTable.field_c] = param0;
         qf.field_a[IntHashTable.field_c] = param2;
         SpriteBackedWidgetStyle.field_b[IntHashTable.field_c] = param3;
         int var6 = param3 + (param2 + param0);

@@ -41,7 +41,7 @@ final class IntHashTable {
           }
           for (var4 = 0; var4 < param0.length(); var4++) {
             if (!IntrusiveDequeCursor.isAllowedAccountNameCharacter(-16490, param0.charAt(var4))) {
-              stackIn_12_0 = gj.field_d;
+              stackIn_12_0 = LevelCatalog.field_d;
               return stackIn_12_0;
             }
           }
@@ -104,9 +104,9 @@ final class IntHashTable {
 
     final static void a(boolean param0, Archive param1, Archive param2, Archive param3, int param4) {
         try {
-          LabeledWidgetContainer.field_Q = c.createAccountNameValidationResult("", param4 + 59176);
+          LabeledWidgetContainer.field_Q = AccountNameValidationFactory.createAccountNameValidationResult("", param4 + 59176);
           LabeledWidgetContainer.field_Q.setValidationResponse(false, true);
-          ak.a(param3, param1, param2, 127);
+          CommonInterfaceAssets.loadCommonInterfaceAssets(param3, param1, param2, 127);
           jh.initializeAccountDialogHost(-128);
           IndexedSpriteState.field_h = DiskArchiveStore.field_f;
           if (param4 != -28484) {

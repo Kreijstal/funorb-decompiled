@@ -117,7 +117,7 @@ final class SliderWidgetRenderer implements WidgetRenderer {
               return stackIn_20_0;
             }
             var6 = var4[var5];
-            var7 = kf.a(var6, true);
+            var7 = kf.validateEmailDomainLabel(var6, true);
             if (var7 == null) {
               var5++;
               continue;

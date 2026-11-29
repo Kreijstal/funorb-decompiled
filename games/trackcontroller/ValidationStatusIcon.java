@@ -111,7 +111,7 @@ final class ValidationStatusIcon extends ButtonWidget {
           return;
         }
         if (AsyncRequest.field_t != var8) {
-          if (var8 == ef.field_b) {
+          if (var8 == StartupLogoModels.field_b) {
             var13 = TrackController.field_D[2];
             var13.drawAdditiveWithIntensity(-(var13.field_t >> 1) + var5, var6 - (var13.field_q >> 1), 256);
             return;

@@ -170,12 +170,12 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               this.field_O = new ButtonWidget(md.field_f, (WidgetEventListener) (this));
             }
           } else {
-            this.field_G = new ButtonWidget(ib.field_c, (WidgetEventListener) null);
+            this.field_G = new ButtonWidget(GameScreenState.field_c, (WidgetEventListener) null);
             this.field_J = new ButtonWidget(MeshMaterial.field_b, (WidgetEventListener) null);
             this.field_H.field_B = false;
           }
           this.field_H.field_y = (WidgetRenderer) ((Object) new HighlightedTextWidgetRenderer(10000536));
-          this.field_F.field_y = (WidgetRenderer) ((Object) new ql(10000536));
+          this.field_F.field_y = (WidgetRenderer) ((Object) new DefaultFontHighlightedTextRenderer(10000536));
           var6 = new SpriteBackedButtonRenderer();
           this.field_G.field_y = (WidgetRenderer) ((Object) var6);
           if (this.field_J != null) {
@@ -203,8 +203,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (this.field_M != null) {
             this.field_m = this.field_m + (var7.textHeight(this.field_M, -40 + this.field_x, var7.field_G) + 5);
           }
-          var8 = ai.field_i;
-          var9 = gj.readRememberedLoginMethod(100, CachedArchiveSource.b((byte) 77));
+          var8 = FrameTimingAndBoardControlState.field_i;
+          var9 = LevelCatalog.readRememberedLoginMethod(100, CachedArchiveSource.b((byte) 77));
           if (WidgetThemeAndTooltipStyle.field_o != var9) {
             if (SpriteBackedWidgetStyle.field_f == var9) {
               var8 = MidiPlayer.field_q;
@@ -357,7 +357,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               if (param0 == this.field_J) {
                 if (!this.field_L) {
                   if (!this.field_I) {
-                    ie.a((byte) 93);
+                    ie.requestGuestPlay((byte) 93);
                   } else {
                     ModalDialog.m(param4 ^ 1217388583);
                   }

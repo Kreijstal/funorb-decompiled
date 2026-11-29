@@ -31,7 +31,7 @@ final class pa {
           }
           var5 = (PendingProgressQuery) (GrowableIntArray.field_e.first(param1 ^ 42));
           while (var5 != null) {
-            gj.a(2, var5, param0);
+            LevelCatalog.writeProgressQueryPacket(2, var5, param0);
             var5 = (PendingProgressQuery) (GrowableIntArray.field_e.next(10));
           }
           return;

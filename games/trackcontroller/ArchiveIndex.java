@@ -249,7 +249,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_p = ql.computeCrc32Prefix(0, param0, param0.length);
+          this.field_p = DefaultFontHighlightedTextRenderer.computeCrc32Prefix(0, param0, param0.length);
           if (this.field_p != param1) {
             throw new RuntimeException();
           }

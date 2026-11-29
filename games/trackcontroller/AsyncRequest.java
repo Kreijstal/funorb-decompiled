@@ -41,9 +41,9 @@ abstract class AsyncRequest extends DualLinkNode {
         }
         if (SpriteState.field_u == null) {
           SpriteState.field_u = new int[2 * param0];
-          if (ii.field_q == null ||
-            !(ii.field_q.length >= param0)) {
-            ii.field_q = new int[2 * param0];
+          if (TrackTileSprites.field_q == null ||
+            !(TrackTileSprites.field_q.length >= param0)) {
+            TrackTileSprites.field_q = new int[2 * param0];
           }
           if (null == qf.field_a ||
             !(qf.field_a.length >= param0)) {
@@ -76,9 +76,9 @@ abstract class AsyncRequest extends DualLinkNode {
         } else {
           if (SpriteState.field_u.length < param0) {
             SpriteState.field_u = new int[2 * param0];
-            if (ii.field_q == null ||
-              !(ii.field_q.length >= param0)) {
-              ii.field_q = new int[2 * param0];
+            if (TrackTileSprites.field_q == null ||
+              !(TrackTileSprites.field_q.length >= param0)) {
+              TrackTileSprites.field_q = new int[2 * param0];
             }
             if (null == qf.field_a ||
               !(qf.field_a.length >= param0)) {
@@ -127,9 +127,9 @@ abstract class AsyncRequest extends DualLinkNode {
               }
             }
           } else {
-            if (ii.field_q == null ||
-              !(ii.field_q.length >= param0)) {
-              ii.field_q = new int[2 * param0];
+            if (TrackTileSprites.field_q == null ||
+              !(TrackTileSprites.field_q.length >= param0)) {
+              TrackTileSprites.field_q = new int[2 * param0];
             }
             if (null == qf.field_a) {
               qf.field_a = new int[param0 * 2];

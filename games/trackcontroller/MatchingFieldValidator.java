@@ -21,7 +21,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             var3 = ((FieldValidatorProvider) ((Object) this.field_o)).getFieldValidator((byte) -109);
             if (var3 != null &&
               var3.getValidationStatus((byte) -120) != TrackController.field_G) {
-              stackIn_6_0 = ef.field_b;
+              stackIn_6_0 = StartupLogoModels.field_b;
               return stackIn_6_0;
             }
           }
@@ -30,7 +30,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             this.getValidationStatus(124, (String) null);
           }
           if (!param1.equals(this.field_o.field_s)) {
-            stackIn_12_0 = ef.field_b;
+            stackIn_12_0 = StartupLogoModels.field_b;
           } else {
             stackIn_12_0 = TrackController.field_G;
           }

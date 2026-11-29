@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ql extends HighlightedTextWidgetRenderer {
+final class DefaultFontHighlightedTextRenderer extends HighlightedTextWidgetRenderer {
     static String field_q;
 
     final String resolveDisplayText(byte param0, UiWidget param1) {
@@ -36,7 +36,7 @@ final class ql extends HighlightedTextWidgetRenderer {
     public static void clearTextWidgetReferences(int param0) {
         if (param0 != 42) {
           byte[] var2 = (byte[]) null;
-          ql.computeCrc32Prefix(39, (byte[]) null, 29);
+          DefaultFontHighlightedTextRenderer.computeCrc32Prefix(39, (byte[]) null, 29);
           field_q = null;
           return;
         }
@@ -52,9 +52,9 @@ final class ql extends HighlightedTextWidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 0) {
-            ql.clearTextWidgetReferences(-93);
+            DefaultFontHighlightedTextRenderer.clearTextWidgetReferences(-93);
           }
-          stackIn_3_0 = cl.computeCrc32(1, param2, 0, param1);
+          stackIn_3_0 = NineSliceFramePainter.computeCrc32(1, param2, 0, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -70,11 +70,11 @@ final class ql extends HighlightedTextWidgetRenderer {
         }
     }
 
-    ql(int param0) {
+    DefaultFontHighlightedTextRenderer(int param0) {
         this(RankingResponseHandler.field_c, param0);
     }
 
-    private ql(BitmapFont param0, int param1) {
+    private DefaultFontHighlightedTextRenderer(BitmapFont param0, int param1) {
         super(param0, param1);
     }
 

@@ -26,7 +26,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         stackIn_5_0 = (0 != (128 & var3));
         ClientException.field_b = stackIn_5_0;
         NodeHashTable.field_h = var8.readUnsignedByte(16383);
-        lg.field_a = var8.readLong((byte) 84);
+        LogoMaterialsAndBase37Alphabet.field_a = var8.readLong((byte) 84);
         if (IndexedSpriteState.field_e == 2) {
           jb.field_d = var8.readUnsignedShort((byte) -124);
           ka.field_c = var8.readUnsignedMedium(8);
@@ -36,11 +36,11 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
         stackIn_11_0 = (var8.readUnsignedByte(16383) != 1) ? 0 : 1;
         var4 = stackIn_11_0;
-        ai.field_c = var8.readString(0);
+        FrameTimingAndBoardControlState.field_c = var8.readString(0);
         if (var4 != 0) {
           o.field_b = var8.readString(0);
         } else {
-          o.field_b = ai.field_c;
+          o.field_b = FrameTimingAndBoardControlState.field_c;
         }
         if (IndexedSpriteState.field_e == 1) {
           var8.readUnsignedShort((byte) -117);

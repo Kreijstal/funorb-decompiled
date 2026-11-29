@@ -79,7 +79,7 @@ final class NineSliceFrame {
     }
 
     final void drawFrame(int param0, int param1, int param2, byte param3, int param4) {
-        cl.a(this.field_a, param1, param0, param2, param4, 4);
+        NineSliceFramePainter.drawNineSliceFrame(this.field_a, param1, param0, param2, param4, 4);
         int var6 = -101 / ((-65 - param3) / 57);
     }
 

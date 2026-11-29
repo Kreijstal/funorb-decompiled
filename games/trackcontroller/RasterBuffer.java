@@ -63,7 +63,7 @@ abstract class RasterBuffer {
           var24 = null;
           var12 = TrackController.field_F ? 1 : 0;
           try {
-            var14 = (PendingReflectionCheck) (si.field_a.first(2));
+            var14 = (PendingReflectionCheck) (IndexedSoundEffects.field_a.first(2));
             var18 = var14;
             if (var18 == null) {
               return;

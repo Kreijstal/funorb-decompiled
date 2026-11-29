@@ -246,7 +246,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             ((ButtonWidget) (this.field_B)).field_B) &&
             1 == this.field_r) {
             var5_int = -this.field_K + (kf.mouseX - param1);
-            var6 = -param0 + (-this.field_I + fg.mouseY);
+            var6 = -param0 + (-this.field_I + MouseYAndWeekdayNames.mouseY);
             if ((this.field_p != var5_int ||
               this.field_m != var6)) {
               this.field_m = var6;

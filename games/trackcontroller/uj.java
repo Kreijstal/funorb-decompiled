@@ -18,7 +18,7 @@ final class uj {
             var1 = PcmSoundEffectVolumeEntry.getAccountDisplayName(-579139480);
           }
           if (0 == var1.length()) {
-            var1 = ib.field_b;
+            var1 = GameScreenState.field_b;
           }
           return var1;
         }
@@ -108,7 +108,7 @@ final class uj {
             }
             PackedTrackCellDirection.field_i = param13;
             FullscreenNoticeType.field_c = param10;
-            sb.field_a = param1;
+            PrimaryAudioOutputState.field_a = param1;
             if (null == ViewportSizingController.field_o.field_p) {
               return;
             }

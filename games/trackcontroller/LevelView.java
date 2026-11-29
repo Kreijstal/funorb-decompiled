@@ -31,7 +31,7 @@ final class LevelView extends LevelGrid {
           if (this.field_p != null) {
             this.field_x.addFirst(this.field_p, (byte) -78);
           }
-          var2 = he.field_e.nextInt() & 16777215;
+          var2 = MenuLevelViews.field_e.nextInt() & 16777215;
           this.field_A = this.tickCount + 8 + EmailLoginCredentials.countSetBits(var2, -1);
         }
         TrackAnimationParticle var4 = (TrackAnimationParticle) (this.field_x.first(2));
@@ -190,7 +190,7 @@ final class LevelView extends LevelGrid {
           this.field_u = var7_int;
           this.tileFlags[var7_int][var8] = ma.bitwiseXor(64, param1[var7_int][var8]);
           this.field_F = ud.a((byte) -56, this.tileFlags[var7_int][var8]);
-          this.field_s = e.a(this.tileFlags[var7_int][var8], -1932340400, this.field_F);
+          this.field_s = TrackConnectionMasks.resolveTrackConnectionMask(this.tileFlags[var7_int][var8], -1932340400, this.field_F);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -223,7 +223,7 @@ final class LevelView extends LevelGrid {
         if (param3 > -39) {
           this.drawAnimatedLevelView(false);
         }
-        int var8 = e.field_a[this.tileFlags[this.field_u][this.field_D]] & (param6 | param4 | param1);
+        int var8 = TrackConnectionMasks.field_a[this.tileFlags[this.field_u][this.field_D]] & (param6 | param4 | param1);
         var8 = this.selectTrackExitMask(var8, this.field_D, 16384, this.field_u);
         if (param4 == var8) {
           this.field_s = param2;
@@ -256,7 +256,7 @@ final class LevelView extends LevelGrid {
         for (var3 = 0; var2.length > var3; var3++) {
           var4 = var2[var3];
           for (var5 = 0; var4.length > var5; var5++) {
-            var4[var5] = (short)he.field_e.nextInt();
+            var4[var5] = (short)MenuLevelViews.field_e.nextInt();
           }
         }
     }

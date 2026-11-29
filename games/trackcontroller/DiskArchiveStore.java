@@ -34,7 +34,7 @@ final class DiskArchiveStore {
           jk.a(param20, -114, param12);
           MidiInstrumentEnvelope.configureSharedChoiceFrames(param8, param10, param17, -97, param13, param14);
           we.a(param19, 104, param15, param18);
-          he.a(param9, 0, param3, param6);
+          MenuLevelViews.setPopupMenuGeometry(param9, 0, param3, param6);
           if (param4) {
             var22 = (NineSliceFrame) null;
             DiskArchiveStore.a((BitmapFont) null, 9, -29, 58, false, 115, 108, (BitmapFont) null, 122, -19, (NineSliceFrame) null, -127, 114, -93, (NineSliceFrame) null, -79, 80, -6, (NineSliceFrame) null, 93, 114);
@@ -99,7 +99,7 @@ final class DiskArchiveStore {
                 var2_int = -HyperlinkRenderer.field_a.position + param0;
               }
               r.field_i.readFully(HyperlinkRenderer.field_a.payload, 0, var2_int, HyperlinkRenderer.field_a.position);
-              he.field_a = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
+              MenuLevelViews.field_a = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
               HyperlinkRenderer.field_a.position = HyperlinkRenderer.field_a.position + var2_int;
               if (HyperlinkRenderer.field_a.position < param0) {
                 return false;

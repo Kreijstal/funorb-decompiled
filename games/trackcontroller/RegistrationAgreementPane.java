@@ -72,8 +72,8 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var4 = new DefaultTextWidgetRenderer(RankingResponseHandler.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, RankingResponseHandler.field_c.field_G, -1, 2147483647, true);
           this.field_F = new RichTextWidget(var7, var4);
           this.field_F.field_n = "";
-          this.field_F.setHotspotTooltip((byte) 58, bb.field_a, 0);
-          this.field_F.setHotspotTooltip((byte) 80, bb.field_a, 1);
+          this.field_F.setHotspotTooltip((byte) 58, AchievementIconResources.field_a, 0);
+          this.field_F.setHotspotTooltip((byte) 80, AchievementIconResources.field_a, 1);
           this.field_F.field_l = (WidgetEventListener) (this);
           this.field_F.field_x = -40 + this.field_x;
           this.field_F.setTextBounds(var3, (byte) -44, this.field_x - 40, 26);
@@ -184,7 +184,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             return false;
           }
           var2_long = ChatHistoryUpdates.correctedCurrentTimeMillis(param1);
-          if (s.field_b != 0 &&
+          if (FullscreenSubscriptionMessage.field_b != 0 &&
             AccountRegistrationPanel.field_K < 0) {
             var4_ref_wa = (DelayedInboundPacket) (MeshMaterial.field_f.first(2));
             if (var4_ref_wa != null &&
@@ -215,7 +215,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             if (!ByteStorage.a(520)) {
               return false;
             }
-            if (s.field_b == 0) {
+            if (FullscreenSubscriptionMessage.field_b == 0) {
               o.field_a = TrackAnimationParticle.field_o;
               TrackAnimationParticle.field_o = DropTargetWidgetContainer.field_L;
               DropTargetWidgetContainer.field_L = uk.field_c;
@@ -223,7 +223,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
               AccountRegistrationPanel.field_K = -1;
               return true;
             }
-            var4 = s.field_b;
+            var4 = FullscreenSubscriptionMessage.field_b;
             if (0.0 != FullscreenStatusDialog.field_U) {
               var4 = (int)((double)var4 + ta.field_c.nextGaussian() * FullscreenStatusDialog.field_U);
               if (var4 < 0) {

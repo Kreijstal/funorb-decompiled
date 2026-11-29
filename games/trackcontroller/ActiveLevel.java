@@ -203,8 +203,8 @@ final class ActiveLevel extends LevelGrid {
         this.phase = param1;
         var7 = this.phase;
         if (var7 == 2) {
-          fe.a(false, Model.field_P[2], param0 ^ 503);
-          si.playIndexedSoundEffectWithIntGuard(-68, 3);
+          fe.playMidiScore(false, Model.field_P[2], param0 ^ 503);
+          IndexedSoundEffects.playIndexedSoundEffectWithIntGuard(-68, 3);
           var4 = this.field_X >> 1;
           var5 = this.level.field_v + var4;
           this.field_R = this.field_R + var5;
@@ -233,7 +233,7 @@ final class ActiveLevel extends LevelGrid {
             this.field_W = this.field_W + 1;
           }
           this.field_t = -this.field_Y;
-          if (this.level.levelIndex == gj.levels.length) {
+          if (this.level.levelIndex == LevelCatalog.levels.length) {
             this.showScoreSubmissionDialog(63);
           }
           if (Math.abs(this.score) > this.field_T) {
@@ -487,7 +487,7 @@ final class ActiveLevel extends LevelGrid {
         }
         if (0 != this.field_s) {
           AccountNameValidationResult.field_b[1].drawTransparent(466, var6);
-          cl.a(NameSuggestionsPanel.field_L, 457, 124, var6 + 71, 176, 4);
+          NineSliceFramePainter.drawNineSliceFrame(NameSuggestionsPanel.field_L, 457, 124, var6 + 71, 176, 4);
           var7Lifetime1 = this.field_s;
           var8Lifetime1 = EmailLoginCredentials.countSetBits(var7Lifetime1, -1);
           var9 = (-var3 + var2) / 300;
@@ -506,7 +506,7 @@ final class ActiveLevel extends LevelGrid {
                 var11 = var12;
               }
               if (var9 == 0) {
-                bb.field_b[var12].drawQuarterSize(467, 26 + var6 + 71 + 10);
+                AchievementIconResources.field_b[var12].drawQuarterSize(467, 26 + var6 + 71 + 10);
                 DisplayNameSelectionPanel.font.drawParagraph(DelayedInboundPacket.field_k[var12], 499, var6 + 71 + 36, 124, 1000, 4, -1, 0, 0, 25);
               }
               var9--;
@@ -516,8 +516,8 @@ final class ActiveLevel extends LevelGrid {
           if (var11 != -1) {
             var12Lifetime1 = (var2 - var3) % 300;
             var13 = var6 + (var12Lifetime1 * var12Lifetime1 >> 2);
-            cl.a(NameSuggestionsPanel.field_L, 457, 124, 71 + var13, 176, 4);
-            bb.field_b[var11].drawQuarterSize(467, 26 + (81 + var13));
+            NineSliceFramePainter.drawNineSliceFrame(NameSuggestionsPanel.field_L, 457, 124, 71 + var13, 176, 4);
+            AchievementIconResources.field_b[var11].drawQuarterSize(467, 26 + (81 + var13));
             DisplayNameSelectionPanel.font.drawParagraph(DelayedInboundPacket.field_k[var11], 499, 10 + (var13 + 71) + 26, 124, 1000, 4, -1, 0, 0, 25);
           }
           AccountNameValidationResult.field_b[2].drawTransparent(466, var6);
@@ -605,7 +605,7 @@ final class ActiveLevel extends LevelGrid {
         int var4;
         var4 = TrackController.field_F ? 1 : 0;
         ModalDialog.a(10, 0);
-        fe.a((param0 == 0), Model.field_P[param0], 256);
+        fe.playMidiScore((param0 == 0), Model.field_P[param0], 256);
         if (param1 <= 110) {
           this.setPhase(27, 2);
         }
@@ -726,7 +726,7 @@ final class ActiveLevel extends LevelGrid {
             26 + GameServiceMode.field_b.field_G > var4_int &&
             var3 < 156 &&
             var4_int >= 0) {
-            si.playIndexedSoundEffectWithIntGuard(-68, 5);
+            IndexedSoundEffects.playIndexedSoundEffectWithIntGuard(-68, 5);
             stackIn_20_0 = (!ProgressMessageDialog.s(29)) ? 12 : 13;
             EmailLoginCredentials.field_g = stackIn_20_0;
             return;
@@ -736,14 +736,14 @@ final class ActiveLevel extends LevelGrid {
             26 + GameServiceMode.field_b.field_G > var4_intLifetime1 &&
             156 > var3 &&
             var4_intLifetime1 >= 0) {
-            si.playIndexedSoundEffectWithIntGuard(-68, 5);
+            IndexedSoundEffects.playIndexedSoundEffectWithIntGuard(-68, 5);
             EmailLoginCredentials.field_g = -2;
             return;
           }
         }
         if (1 == SpriteState.field_p &&
           1 == this.phase) {
-          si.playIndexedSoundEffectWithIntGuard(-68, 5);
+          IndexedSoundEffects.playIndexedSoundEffectWithIntGuard(-68, 5);
           EmailLoginCredentials.field_g = -2;
           return;
         }
@@ -770,7 +770,7 @@ final class ActiveLevel extends LevelGrid {
         }
         if (this.field_N != this.field_l) {
           var6 = -this.field_l + this.field_N;
-          var7_int = -16 + gj.a(2, 32, 16 + var6);
+          var7_int = -16 + LevelCatalog.positiveModulo(2, 32, 16 + var6);
           stackIn_43_1 = 2;
           stackIn_43_2 = 32;
           if (var7_int <= 0) {
@@ -780,7 +780,7 @@ final class ActiveLevel extends LevelGrid {
             stackIn_44_0 = this;
             stackIn_44_3 = this.field_l + 1;
           }
-          this.field_l = gj.a(stackIn_43_1, stackIn_43_2, stackIn_44_3);
+          this.field_l = LevelCatalog.positiveModulo(stackIn_43_1, stackIn_43_2, stackIn_44_3);
         }
         var6Lifetime1 = 0;
         if (this.playerColumn != -2) {
@@ -801,7 +801,7 @@ final class ActiveLevel extends LevelGrid {
           var8 = stackIn_62_0 + stackIn_65_1;
           if (SecondaryNodeDeque.mouseButton != 0) {
             var9 = (kf.mouseX - 16) / 26;
-            var10 = (fg.mouseY - 48) / 26;
+            var10 = (MouseYAndWeekdayNames.mouseY - 48) / 26;
             if (var10 >= 0 &&
               var9 >= 0 &&
               16 > var10 &&
@@ -927,7 +927,7 @@ final class ActiveLevel extends LevelGrid {
             var12 = this.tileFlags[var10Lifetime4][var11] & 32640;
             if (this.tileFlags[var10Lifetime4][var11] != 0 &&
               var12 == 0) {
-              si.playIndexedSoundEffectWithIntGuard(-68, 6);
+              IndexedSoundEffects.playIndexedSoundEffectWithIntGuard(-68, 6);
               if (this.getLayoutTrackValueAt(this.tileFlags, var11, 21278, var10Lifetime4 - 1) == 0 &&
                 0 == this.getLayoutTrackValueAt(this.tileFlags, var11, 21278, var10Lifetime4 + 1) &&
                 this.getLayoutTrackValueAt(this.tileFlags, var11 - 1, 21278, var10Lifetime4) == 0 &&
@@ -1000,7 +1000,7 @@ final class ActiveLevel extends LevelGrid {
             this.field_z = true;
             stackIn_206_0Lifetime1 = -68;
             stackIn_206_1Lifetime1 = 8;
-            si.playIndexedSoundEffectWithIntGuard(stackIn_206_0Lifetime1, stackIn_206_1Lifetime1);
+            IndexedSoundEffects.playIndexedSoundEffectWithIntGuard(stackIn_206_0Lifetime1, stackIn_206_1Lifetime1);
           } else {
             if (SecondaryNodeDeque.mouseButton == 0) {
               this.field_x = -1;
@@ -1014,7 +1014,7 @@ final class ActiveLevel extends LevelGrid {
           if (stackIn_235_0) {
             this.movingBlocks.addLast((byte) -125, var7);
             this.markMovingBlockCells((byte) -91, var7);
-            si.playIndexedSoundEffectWithIntGuard(-68, 9);
+            IndexedSoundEffects.playIndexedSoundEffectWithIntGuard(-68, 9);
           } else {
             var5.addLast((byte) -113, var7);
           }
@@ -1097,7 +1097,7 @@ final class ActiveLevel extends LevelGrid {
               return;
             }
           }
-          cl.a(NameSuggestionsPanel.field_L, 58, 98, 376, 332, 4);
+          NineSliceFramePainter.drawNineSliceFrame(NameSuggestionsPanel.field_L, 58, 98, 376, 332, 4);
           DisplayNameSelectionPanel.font.drawParagraph(QuickChatPhraseCache.field_a, 73, -DisplayNameSelectionPanel.font.field_G + 386 + DisplayNameSelectionPanel.font.field_G, 302, 1000, 5, -1, 0, 0, 26);
           return;
         }
@@ -1128,7 +1128,7 @@ final class ActiveLevel extends LevelGrid {
           } else if (this.tileFlags[9][9] == 0) {
             if (param0 &&
               this.tickCount % 30 < 15) {
-              ii.tileSprites[50].drawTransparent(182 + this.field_a, this.field_f + 234);
+              TrackTileSprites.tileSprites[50].drawTransparent(182 + this.field_a, this.field_f + 234);
             }
             if (!param0) {
               var3Lifetime1 = TextLineMetrics.field_a;
@@ -1136,7 +1136,7 @@ final class ActiveLevel extends LevelGrid {
           } else if (0 == this.tileFlags[7][9]) {
             if (param0 &&
               15 > this.tickCount % 30) {
-              ii.tileSprites[50].drawTransparent(this.field_a + 182, 182 + this.field_f);
+              TrackTileSprites.tileSprites[50].drawTransparent(this.field_a + 182, 182 + this.field_f);
             }
             if (!param0) {
               var3Lifetime1 = jk.field_b;
@@ -1151,7 +1151,7 @@ final class ActiveLevel extends LevelGrid {
           }
         }
         if (var3Lifetime1 != null) {
-          cl.a(NameSuggestionsPanel.field_L, 110, 98, 376, 228, 4);
+          NineSliceFramePainter.drawNineSliceFrame(NameSuggestionsPanel.field_L, 110, 98, 376, 228, 4);
           DisplayNameSelectionPanel.font.drawParagraph((String) (var3Lifetime1), 125, -DisplayNameSelectionPanel.font.field_G + (DisplayNameSelectionPanel.font.field_G + 386), 198, 1000, 5, -1, 0, 0, 26);
         }
         if (this.level.levelIndex == 1 &&
@@ -1159,7 +1159,7 @@ final class ActiveLevel extends LevelGrid {
           if (TextHotspotBounds.field_i) {
             return;
           }
-          cl.a(NameSuggestionsPanel.field_L, 58, 72, 64, 332, 4);
+          NineSliceFramePainter.drawNineSliceFrame(NameSuggestionsPanel.field_L, 58, 72, 64, 332, 4);
           DisplayNameSelectionPanel.font.drawParagraph(uk.field_d, 73, -DisplayNameSelectionPanel.font.field_G + 74 + DisplayNameSelectionPanel.font.field_G, 302, 1000, 5, -1, 0, 0, 26);
         }
         return;
@@ -1223,7 +1223,7 @@ final class ActiveLevel extends LevelGrid {
           SavedRasterState.field_p = true;
           this.field_A.field_e = 0;
           this.field_z = false;
-          fe.a(true, Model.field_P[1], 256);
+          fe.playMidiScore(true, Model.field_P[1], 256);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "ri.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -1274,7 +1274,7 @@ final class ActiveLevel extends LevelGrid {
     }
 
     final void drawLevelScorePanel(boolean param0) {
-        cl.a(NameSuggestionsPanel.field_L, 457, 124, 10, 176, 4);
+        NineSliceFramePainter.drawNineSliceFrame(NameSuggestionsPanel.field_L, 457, 124, 10, 176, 4);
         DisplayNameSelectionPanel.font.drawString(AccountServiceResult.field_d, 471, 40, 5, -1);
         DisplayNameSelectionPanel.font.drawRightAligned(Integer.toString(this.field_T), 622, 40, 5, -1);
         DisplayNameSelectionPanel.font.drawString(GameServiceMode.field_e, 471, 66, 5, -1);
@@ -1346,7 +1346,7 @@ final class ActiveLevel extends LevelGrid {
           if (GameServiceMode.hasUniformCharacters(param1, false)) {
             return false;
           }
-          if (ac.hasInvalidPasswordLength(param1, -23797)) {
+          if (PasswordLengthRules.hasInvalidPasswordLength(param1, -23797)) {
             return false;
           }
           if (param2.length() == 0) {
@@ -1400,7 +1400,7 @@ final class ActiveLevel extends LevelGrid {
         int var3Lifetime1;
         int var3Lifetime2;
         var7 = TrackController.field_F ? 1 : 0;
-        cl.a(MidiVoice.field_m, 6, 436, 38, 436, 4);
+        NineSliceFramePainter.drawNineSliceFrame(MidiVoice.field_m, 6, 436, 38, 436, 4);
         UiWidget.field_z[0].drawTransparent(41, 1);
         if (null == this.field_u) {
           this.drawTutorialHints(true, param0 - 53447);
@@ -1408,25 +1408,25 @@ final class ActiveLevel extends LevelGrid {
           super.drawGrid(stackIn_7_1, 0, true);
           IndexedSpriteState.field_d.drawTransparent(0, 0);
           var2_int = kf.mouseX - 467;
-          var3 = fg.mouseY - 138;
+          var3 = MouseYAndWeekdayNames.mouseY - 138;
           if (var2_int >= 0) {
             if (26 + GameServiceMode.field_b.field_G > var3) {
               if (var2_int < 156) {
                 if (var3 >= 0) {
                   UiWidget.field_t.drawTransparent(0, 0);
                 } else {
-                  ai.field_a.drawTransparent(0, 0);
+                  FrameTimingAndBoardControlState.field_a.drawTransparent(0, 0);
                 }
               } else {
-                ai.field_a.drawTransparent(0, 0);
+                FrameTimingAndBoardControlState.field_a.drawTransparent(0, 0);
               }
             } else {
-              ai.field_a.drawTransparent(0, 0);
+              FrameTimingAndBoardControlState.field_a.drawTransparent(0, 0);
             }
           } else {
-            ai.field_a.drawTransparent(0, 0);
+            FrameTimingAndBoardControlState.field_a.drawTransparent(0, 0);
           }
-          var3 = fg.mouseY - 178;
+          var3 = MouseYAndWeekdayNames.mouseY - 178;
           if (var2_int >= 0) {
             if (var3 < GameServiceMode.field_b.field_G + 26) {
               if (var2_int < 156) {
@@ -1454,7 +1454,7 @@ final class ActiveLevel extends LevelGrid {
           var3 = 255 - var2_int;
           IndexedSpriteState.field_d.drawTransparent(0, -this.field_v + this.tickCount << 2);
           if (var3 > 0) {
-            ai.field_a.drawTransparentWithOpacity(0, 0, var3);
+            FrameTimingAndBoardControlState.field_a.drawTransparentWithOpacity(0, 0, var3);
             WhirlpoolDigest.field_o.drawTransparentWithOpacity(0, 0, var3);
           }
         }
@@ -1478,7 +1478,7 @@ final class ActiveLevel extends LevelGrid {
             var6 = stackIn_44_0 + stackIn_46_1;
             SocketArchiveRequestConnection.avatarSprites[var6][var5].drawTransparent(var3Lifetime1, var4);
           } else {
-            ii.tileSprites[-65 & var2.tileValue].drawTransparent(var3Lifetime1, var4);
+            TrackTileSprites.tileSprites[-65 & var2.tileValue].drawTransparent(var3Lifetime1, var4);
             if ((var2.tileValue & 64) != 0) {
               IntrusiveDequeCursor.drawTrackTile(var3Lifetime1, var2.tileValue, (byte) 91, var4);
             }
@@ -1489,11 +1489,11 @@ final class ActiveLevel extends LevelGrid {
           this.field_G != -1) {
           this.field_ab.drawTransparentWithOpacity(16 + this.field_x * 26, this.field_G * 26 + 48, 127);
           if (this.field_U != -1) {
-            ii.tileSprites[51].drawTransparentWithOpacity(16 + this.field_r * 26, 48 + this.field_U * 26, 127);
+            TrackTileSprites.tileSprites[51].drawTransparentWithOpacity(16 + this.field_r * 26, 48 + this.field_U * 26, 127);
           }
         }
         var2_ref = ButtonWidget.field_E;
-        if (this.level == gj.levels[gj.levels.length - 1]) {
+        if (this.level == LevelCatalog.levels[LevelCatalog.levels.length - 1]) {
           var2_ref = TrackController.field_C;
         }
         var3Lifetime2 = 0;
@@ -1501,20 +1501,20 @@ final class ActiveLevel extends LevelGrid {
           var3Lifetime2 = 1;
         }
         if (!this.field_F) {
-          cl.a(NameSuggestionsPanel.field_L, -(-156 + this.field_Y >> 1) - 10 + this.field_t, 72, this.field_C - 10, 20 + this.field_Y, param0 - 24657);
-          cl.a(DualLinkNode.field_l, this.field_t, 26, 26 + this.field_C, 156, 4);
+          NineSliceFramePainter.drawNineSliceFrame(NameSuggestionsPanel.field_L, -(-156 + this.field_Y >> 1) - 10 + this.field_t, 72, this.field_C - 10, 20 + this.field_Y, param0 - 24657);
+          NineSliceFramePainter.drawNineSliceFrame(DualLinkNode.field_l, this.field_t, 26, 26 + this.field_C, 156, 4);
           DisplayNameSelectionPanel.font.drawCentred(this.field_y, 78 + this.field_t, this.field_C + DisplayNameSelectionPanel.font.field_G, 5, -1);
           DisplayNameSelectionPanel.font.drawCentred(var2_ref, 78 + this.field_t, DisplayNameSelectionPanel.font.field_G + this.field_C + 24, var3Lifetime2, -1);
         } else {
-          cl.a(NameSuggestionsPanel.field_L, -(this.field_Y - 156 >> 1) + (this.field_t - 10), 98, -26 + (-10 + this.field_C), 20 + this.field_Y, 4);
-          cl.a(DualLinkNode.field_l, this.field_t, 26, 26 + this.field_C, 156, param0 - 24657);
+          NineSliceFramePainter.drawNineSliceFrame(NameSuggestionsPanel.field_L, -(this.field_Y - 156 >> 1) + (this.field_t - 10), 98, -26 + (-10 + this.field_C), 20 + this.field_Y, 4);
+          NineSliceFramePainter.drawNineSliceFrame(DualLinkNode.field_l, this.field_t, 26, 26 + this.field_C, 156, param0 - 24657);
           DisplayNameSelectionPanel.font.drawCentred(this.field_y, 78 + this.field_t, this.field_C + DisplayNameSelectionPanel.font.field_G - 26, 5, -1);
           DisplayNameSelectionPanel.font.drawCentred(this.field_L, this.field_t + 78, DisplayNameSelectionPanel.font.field_G + this.field_C, 5, -1);
           DisplayNameSelectionPanel.font.drawCentred(var2_ref, 78 + this.field_t, this.field_C + (26 + (DisplayNameSelectionPanel.font.field_G - 2)), var3Lifetime2, -1);
         }
         this.drawTutorialHints(false, -28786);
-        if (ak.field_b != -1) {
-          ModalDialogHost.a(-21173, LeaderboardPlayerName.field_c[ak.field_b]);
+        if (CommonInterfaceAssets.field_b != -1) {
+          ModalDialogHost.a(-21173, LeaderboardPlayerName.field_c[CommonInterfaceAssets.field_b]);
         }
     }
 
@@ -1531,11 +1531,11 @@ final class ActiveLevel extends LevelGrid {
             ModalDialog.a(10, 0);
             this.field_R = this.field_R + this.field_E;
             this.field_cb = this.field_cb - 1;
-            if (this.level.levelIndex >= gj.levels.length) {
+            if (this.level.levelIndex >= LevelCatalog.levels.length) {
               this.exitActiveLevel(0, 114);
               EmailLoginCredentials.field_g = 14;
             } else {
-              this.loadLevel(gj.levels[this.level.levelIndex], param0 ^ 120);
+              this.loadLevel(LevelCatalog.levels[this.level.levelIndex], param0 ^ 120);
             }
           }
         }
@@ -1773,35 +1773,35 @@ final class ActiveLevel extends LevelGrid {
         if (GameScreen.mouseMoved) {
           SavedRasterState.field_p = false;
         }
-        ak.field_b = -1;
+        CommonInterfaceAssets.field_b = -1;
         var2 = this.field_f;
         var3 = 0;
         var4_int = 48 % ((-64 - param0) / 42);
         while (this.floorKind.length > var3) {
           var5 = this.field_a;
           for (var6 = 0; this.floorKind[0].length > var6; var6++) {
-            if (NanoFrameTimer.a(var5, fg.mouseY, 10, 26, var2, kf.mouseX, 26)) {
+            if (NanoFrameTimer.a(var5, MouseYAndWeekdayNames.mouseY, 10, 26, var2, kf.mouseX, 26)) {
               if (this.floorKind[var3][var6] != 1) {
                 if (this.floorKind[var3][var6] != 2) {
                   if (this.floorKind[var3][var6] >= 3 &&
                     this.floorKind[var3][var6] <= 6) {
-                    ak.field_b = 2;
+                    CommonInterfaceAssets.field_b = 2;
                   } else {
                     var7 = -65 & this.tileFlags[var3][var6];
                     if (var7 >= 7 &&
                       var7 < 38) {
-                      ak.field_b = 3;
+                      CommonInterfaceAssets.field_b = 3;
                     } else {
                       if (var7 == 38) {
-                        ak.field_b = 4;
+                        CommonInterfaceAssets.field_b = 4;
                       }
                     }
                   }
                 } else {
-                  ak.field_b = 1;
+                  CommonInterfaceAssets.field_b = 1;
                 }
               } else {
-                ak.field_b = 0;
+                CommonInterfaceAssets.field_b = 0;
               }
             }
             var5 += 26;
@@ -1810,20 +1810,20 @@ final class ActiveLevel extends LevelGrid {
           var3++;
         }
         if (this.field_u == null) {
-          if (NanoFrameTimer.a(467, fg.mouseY, 10, 156, 229, kf.mouseX, 208)) {
-            ak.field_b = 5;
+          if (NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 229, kf.mouseX, 208)) {
+            CommonInterfaceAssets.field_b = 5;
           } else {
-            if (!NanoFrameTimer.a(ai.field_a.field_r, fg.mouseY, 10, ai.field_a.field_t, ai.field_a.field_o, kf.mouseX, ai.field_a.field_q)) {
-              if (NanoFrameTimer.a(WhirlpoolDigest.field_o.field_r, fg.mouseY, 10, WhirlpoolDigest.field_o.field_t, WhirlpoolDigest.field_o.field_o, kf.mouseX, WhirlpoolDigest.field_o.field_q)) {
-                ak.field_b = 7;
+            if (!NanoFrameTimer.a(FrameTimingAndBoardControlState.field_a.field_r, MouseYAndWeekdayNames.mouseY, 10, FrameTimingAndBoardControlState.field_a.field_t, FrameTimingAndBoardControlState.field_a.field_o, kf.mouseX, FrameTimingAndBoardControlState.field_a.field_q)) {
+              if (NanoFrameTimer.a(WhirlpoolDigest.field_o.field_r, MouseYAndWeekdayNames.mouseY, 10, WhirlpoolDigest.field_o.field_t, WhirlpoolDigest.field_o.field_o, kf.mouseX, WhirlpoolDigest.field_o.field_q)) {
+                CommonInterfaceAssets.field_b = 7;
               }
             } else {
-              ak.field_b = 6;
+              CommonInterfaceAssets.field_b = 6;
             }
           }
           if (this.level.levelIndex != 1) {
             if (3 == this.level.levelIndex &&
-              NanoFrameTimer.a(68, fg.mouseY, 10, 312, 386, kf.mouseX, 78)) {
+              NanoFrameTimer.a(68, MouseYAndWeekdayNames.mouseY, 10, 312, 386, kf.mouseX, 78)) {
               var3Lifetime1 = 1;
               if (this.playerRow == -2) {
                 var4 = (MovingBlock) (this.movingBlocks.first(2));
@@ -1839,38 +1839,38 @@ final class ActiveLevel extends LevelGrid {
                 var3Lifetime1 = 0;
               }
               if (var3Lifetime1 != 0) {
-                ak.field_b = 11;
+                CommonInterfaceAssets.field_b = 11;
               }
             }
           } else {
-            if (!NanoFrameTimer.a(68, fg.mouseY, 10, 312, 74, kf.mouseX, 52)) {
-              if (NanoFrameTimer.a(120, fg.mouseY, 10, 208, 386, kf.mouseX, 78)) {
-                ak.field_b = 11;
+            if (!NanoFrameTimer.a(68, MouseYAndWeekdayNames.mouseY, 10, 312, 74, kf.mouseX, 52)) {
+              if (NanoFrameTimer.a(120, MouseYAndWeekdayNames.mouseY, 10, 208, 386, kf.mouseX, 78)) {
+                CommonInterfaceAssets.field_b = 11;
               }
             } else {
-              ak.field_b = 11;
+              CommonInterfaceAssets.field_b = 11;
             }
           }
         }
-        if (!NanoFrameTimer.a(467, fg.mouseY, 10, 156, 20, kf.mouseX, 26)) {
-          if (!NanoFrameTimer.a(467, fg.mouseY, 10, 156, 46, kf.mouseX, 26)) {
-            if (NanoFrameTimer.a(467, fg.mouseY, 10, 156, 72, kf.mouseX, 26)) {
-              ak.field_b = 9;
+        if (!NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 20, kf.mouseX, 26)) {
+          if (!NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 46, kf.mouseX, 26)) {
+            if (NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 72, kf.mouseX, 26)) {
+              CommonInterfaceAssets.field_b = 9;
             }
           } else {
-            ak.field_b = 12;
+            CommonInterfaceAssets.field_b = 12;
           }
         } else {
-          ak.field_b = 8;
+          CommonInterfaceAssets.field_b = 8;
         }
-        if (NanoFrameTimer.a(467, fg.mouseY, 10, 156, 98, kf.mouseX, 26)) {
-          ak.field_b = 10;
+        if (NanoFrameTimer.a(467, MouseYAndWeekdayNames.mouseY, 10, 156, 98, kf.mouseX, 26)) {
+          CommonInterfaceAssets.field_b = 10;
         }
         if (SavedRasterState.field_p ||
           TextHotspotBounds.field_i) {
-          ak.field_b = -1;
+          CommonInterfaceAssets.field_b = -1;
         }
-        ProxySocketConnector.a(ak.field_b, (byte) 20);
+        ProxySocketConnector.a(CommonInterfaceAssets.field_b, (byte) 20);
     }
 
     final static void finishAccountRequest(int param0) {
@@ -1883,7 +1883,7 @@ final class ActiveLevel extends LevelGrid {
         AsyncRequest.field_r = null;
         RotarySelectorRenderer.field_k = false;
         if (!SavedRasterState.field_o) {
-          var1 = si.field_d;
+          var1 = IndexedSoundEffects.field_d;
           if (var1 > 0) {
             if (var1 == 1) {
               AsyncRequest.field_r = QuickChatPhraseDefinition.field_x;
@@ -1893,7 +1893,7 @@ final class ActiveLevel extends LevelGrid {
             AsyncRequest.field_r = TextHotspotBounds.concatenateText(116, new CharSequence[]{(CharSequence) ((Object) AsyncRequest.field_r), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) MouseInputHandler.field_e)});
           }
           kb.field_a.closeDialog(20252);
-          r.f(-635);
+          r.showProgressNotice(-635);
         } else {
           kb.field_a.showConnectionFailure(44);
         }

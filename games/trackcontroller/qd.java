@@ -7,10 +7,10 @@ final class qd {
     static String field_b;
     static String field_a;
 
-    final static void a(boolean param0, int param1) {
+    final static void setMusicVolume(boolean param0, int param1) {
         byte[] var3 = null;
         byte[] var3Lifetime1;
-        kc.field_b = param1;
+        AchievementResponsesAndAudioSettings.field_b = param1;
         if (null != DraggableWidgetContainer.field_P) {
           DraggableWidgetContainer.field_P.setMasterVolume(16384, param1);
         }
@@ -98,7 +98,7 @@ final class qd {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearAccountNoticeTextReferences(int param0) {
         field_b = null;
         field_a = null;
         field_c = null;

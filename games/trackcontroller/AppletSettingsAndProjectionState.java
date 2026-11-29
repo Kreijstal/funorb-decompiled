@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bg {
+final class AppletSettingsAndProjectionState {
     static int[] field_a;
 
     public static void clearStaticReferences(int param0) {

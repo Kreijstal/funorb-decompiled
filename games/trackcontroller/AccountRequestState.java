@@ -23,7 +23,7 @@ final class AccountRequestState {
             uj.field_c.initializeDefaultWidgetTheme(13421772, RankingResponseHandler.field_c);
             uj.field_c.field_m = 0;
             uj.field_c.field_p = 6;
-            uj.field_c.field_c = fk.field_a;
+            uj.field_c.field_c = InterfaceFontAndSpriteResources.field_a;
             uj.field_c.field_d = 5;
             uj.field_c.field_t = 2763306;
             uj.field_c.field_q = 4;
@@ -40,7 +40,7 @@ final class AccountRequestState {
         uj.field_c.initializeDefaultWidgetTheme(13421772, RankingResponseHandler.field_c);
         uj.field_c.field_m = 0;
         uj.field_c.field_p = 6;
-        uj.field_c.field_c = fk.field_a;
+        uj.field_c.field_c = InterfaceFontAndSpriteResources.field_a;
         uj.field_c.field_d = 5;
         uj.field_c.field_t = 2763306;
         uj.field_c.field_q = 4;

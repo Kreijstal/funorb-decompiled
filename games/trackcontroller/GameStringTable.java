@@ -98,7 +98,7 @@ final class GameStringTable extends IntrusiveNode {
         byte[] var2Lifetime81;
         var3 = TrackController.field_F ? 1 : 0;
         try {
-          si.field_b = param1;
+          IndexedSoundEffects.field_b = param1;
           var2 = DualLinkNode.readNamedGameTextBytes("game_name", -523);
           if (null != var2) {
             ta.decodeCp1252Bytes(32200, var2);
@@ -320,55 +320,55 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime54 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,0", -523);
           if (null != var2Lifetime54) {
-            gj.field_b[0] = ta.decodeCp1252Bytes(32200, var2Lifetime54);
+            LevelCatalog.field_b[0] = ta.decodeCp1252Bytes(32200, var2Lifetime54);
           }
           var2Lifetime55 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,1", -523);
           if (var2Lifetime55 != null) {
-            gj.field_b[1] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime55);
+            LevelCatalog.field_b[1] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime55);
           }
           var2Lifetime56 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,2", -523);
           if (null != var2Lifetime56) {
-            gj.field_b[2] = ta.decodeCp1252Bytes(32200, var2Lifetime56);
+            LevelCatalog.field_b[2] = ta.decodeCp1252Bytes(32200, var2Lifetime56);
           }
           var2Lifetime57 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,3", -523);
           if (null != var2Lifetime57) {
-            gj.field_b[3] = ta.decodeCp1252Bytes(32200, var2Lifetime57);
+            LevelCatalog.field_b[3] = ta.decodeCp1252Bytes(32200, var2Lifetime57);
           }
           var2Lifetime58 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,4", param0 - 526);
           if (var2Lifetime58 != null) {
-            gj.field_b[4] = ta.decodeCp1252Bytes(32200, var2Lifetime58);
+            LevelCatalog.field_b[4] = ta.decodeCp1252Bytes(32200, var2Lifetime58);
           }
           var2Lifetime59 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,5", -523);
           if (var2Lifetime59 != null) {
-            gj.field_b[5] = ta.decodeCp1252Bytes(32200, var2Lifetime59);
+            LevelCatalog.field_b[5] = ta.decodeCp1252Bytes(32200, var2Lifetime59);
           }
           var2Lifetime60 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,6", param0 - 526);
           if (null != var2Lifetime60) {
-            gj.field_b[6] = ta.decodeCp1252Bytes(32200, var2Lifetime60);
+            LevelCatalog.field_b[6] = ta.decodeCp1252Bytes(32200, var2Lifetime60);
           }
           var2Lifetime61 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,7", -523);
           if (var2Lifetime61 != null) {
-            gj.field_b[7] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime61);
+            LevelCatalog.field_b[7] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime61);
           }
           var2Lifetime62 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,8", -523);
           if (var2Lifetime62 != null) {
-            gj.field_b[8] = ta.decodeCp1252Bytes(32200, var2Lifetime62);
+            LevelCatalog.field_b[8] = ta.decodeCp1252Bytes(32200, var2Lifetime62);
           }
           var2Lifetime63 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,9", -523);
           if (var2Lifetime63 != null) {
-            gj.field_b[9] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime63);
+            LevelCatalog.field_b[9] = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime63);
           }
           var2Lifetime64 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,10", param0 - 526);
           if (var2Lifetime64 != null) {
-            gj.field_b[10] = ta.decodeCp1252Bytes(32200, var2Lifetime64);
+            LevelCatalog.field_b[10] = ta.decodeCp1252Bytes(32200, var2Lifetime64);
           }
           var2Lifetime65 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,11", param0 ^ -522);
           if (null != var2Lifetime65) {
-            gj.field_b[11] = ta.decodeCp1252Bytes(32200, var2Lifetime65);
+            LevelCatalog.field_b[11] = ta.decodeCp1252Bytes(32200, var2Lifetime65);
           }
           var2Lifetime66 = DualLinkNode.readNamedGameTextBytes("achievement_criteria,12", -523);
           if (var2Lifetime66 != null) {
-            gj.field_b[12] = ta.decodeCp1252Bytes(32200, var2Lifetime66);
+            LevelCatalog.field_b[12] = ta.decodeCp1252Bytes(32200, var2Lifetime66);
           }
           var2Lifetime67 = DualLinkNode.readNamedGameTextBytes("login_register", param0 ^ -522);
           if (null != var2Lifetime67) {
@@ -408,7 +408,7 @@ final class GameStringTable extends IntrusiveNode {
           }
           var2Lifetime76 = DualLinkNode.readNamedGameTextBytes("instructions1", -523);
           if (var2Lifetime76 != null) {
-            tf.field_b = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime76);
+            EmailAndRasterSupport.field_b = ta.decodeCp1252Bytes(param0 + 32197, var2Lifetime76);
           }
           var2Lifetime77 = DualLinkNode.readNamedGameTextBytes("instructions2", -523);
           if (null != var2Lifetime77) {
@@ -430,7 +430,7 @@ final class GameStringTable extends IntrusiveNode {
           if (var2Lifetime81 != null) {
             GameKeyHandler.field_f = ta.decodeCp1252Bytes(32200, var2Lifetime81);
           }
-          si.field_b = null;
+          IndexedSoundEffects.field_b = null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ai {
+final class FrameTimingAndBoardControlState {
     static int field_d;
     static int field_f;
     static long[] field_g;

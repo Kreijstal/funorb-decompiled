@@ -71,7 +71,7 @@ final class q {
           if (!param0) {
             field_j = (String) null;
           }
-          while (lg.c(-1)) {
+          while (LogoMaterialsAndBase37Alphabet.isPendingReflectionCheckReady(-1)) {
             var1.writeCipheredByte(8, 7);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
@@ -105,7 +105,7 @@ final class q {
           this.field_i = NetworkArchiveRequest.field_A;
         }
         this.field_l = ClientException.field_b;
-        this.field_g = lg.field_a;
+        this.field_g = LogoMaterialsAndBase37Alphabet.field_a;
         this.field_d = o.field_b;
         this.field_b = jb.field_d;
         this.field_f = ka.field_c;

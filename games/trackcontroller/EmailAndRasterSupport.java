@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tf {
+final class EmailAndRasterSupport {
     static String field_b;
     static int field_a;
 
@@ -151,7 +151,7 @@ final class tf {
     public static void clearStaticReferences(int param0) {
         field_b = null;
         if (param0 != -1) {
-          tf.clearStaticReferences(26);
+          EmailAndRasterSupport.clearStaticReferences(26);
         }
     }
 

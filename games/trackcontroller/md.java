@@ -40,7 +40,7 @@ final class md {
           LevelView.field_C.position = LevelView.field_C.position + 2;
           var5_int = LevelView.field_C.position;
           LevelView.field_C.writeInt(false, ContentTransitionDialog.field_Z);
-          LevelView.field_C.writeLong(sb.field_a, 2147483647);
+          LevelView.field_C.writeLong(PrimaryAudioOutputState.field_a, 2147483647);
           var6 = 0;
           if (PackedTrackCellDirection.field_i) {
             var6 = var6 | 1;
@@ -55,7 +55,7 @@ final class md {
             var6 = var6 | 16;
           }
           LevelView.field_C.writeByte(var6, (byte) -77);
-          var7 = bg.readSavedAppletSettings(CachedArchiveSource.b((byte) 77), -22004);
+          var7 = AppletSettingsAndProjectionState.readSavedAppletSettings(CachedArchiveSource.b((byte) 77), -22004);
           if (var7 == null) {
             var7 = "";
           }

@@ -1220,7 +1220,7 @@ final class MidiPlayer extends PcmStream {
             var9 = (int)var8.key;
             var12 = (MidiInstrumentPatch) (this.field_r.get(8434, (long)var9));
             if (var12 == null) {
-              var13 = kf.a(-97, param0, var9);
+              var13 = kf.loadMusicPatch(-97, param0, var9);
               if (var13 == null) {
                 var6_int = 0;
                 decompiledFrameRemainder0 = false;

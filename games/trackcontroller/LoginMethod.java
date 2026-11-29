@@ -152,7 +152,7 @@ final class LoginMethod {
                 var18.field_i[var5] = -5;
               }
             }
-            si.field_a.addLast((byte) -121, var18);
+            IndexedSoundEffects.field_a.addLast((byte) -121, var18);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter5) {
             decompiledCaughtException = decompiledCaughtParameter5;
@@ -249,7 +249,7 @@ final class LoginMethod {
               stackIn_40_0 = -1;
               return stackIn_40_0;
             }
-            SecondaryNodeDeque.field_d.attachSocket((byte) 121, ai.field_b, QuickChatPhraseDefinition.field_u);
+            SecondaryNodeDeque.field_d.attachSocket((byte) 121, FrameTimingAndBoardControlState.field_b, QuickChatPhraseDefinition.field_u);
             QuickChatPhraseDefinition.field_u = null;
             FullscreenStatusDialog.field_V = null;
             rf.field_c = 0;

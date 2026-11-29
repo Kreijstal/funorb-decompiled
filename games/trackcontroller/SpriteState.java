@@ -19,7 +19,7 @@ abstract class SpriteState extends DualLinkNode {
           SpriteState.f(-106);
         }
         if (!GameApplet.field_k && fe.field_L >= BufferedSocket.field_o &&
-          !(BufferedSocket.field_o + cl.field_a <= fe.field_L)) {
+          !(BufferedSocket.field_o + NineSliceFramePainter.field_a <= fe.field_L)) {
           return field_y;
         }
         return -1;

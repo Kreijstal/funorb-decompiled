@@ -88,7 +88,7 @@ final class PendingByteArrayWrite extends IntrusiveNode {
           return LabeledWidgetContainer.field_K;
         }
         if (!field_i.tryLoadGroupByName("commonui", (byte) -3)) {
-          return gj.field_e + " - " + field_i.getGroupLoadPercentByName("commonui", 0) + "%";
+          return LevelCatalog.field_e + " - " + field_i.getGroupLoadPercentByName("commonui", 0) + "%";
         }
         if (!MidiVoice.field_x.ensureIndexLoaded(-50)) {
           return IndexedSpriteState.field_f;
@@ -105,7 +105,7 @@ final class PendingByteArrayWrite extends IntrusiveNode {
         if (!SingleChildWidgetContainer.field_G.tryLoadAllGroups((byte) 48)) {
           return InheritableWidgetStyle.field_t + " - " + SingleChildWidgetContainer.field_G.getArchiveLoadPercent(true) + "%";
         }
-        return f.field_d;
+        return AppletEventSupport.field_d;
     }
 
     final static void padSpriteDimensionsToMultipleOfFour(Sprite param0, int param1) {

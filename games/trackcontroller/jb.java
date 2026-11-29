@@ -26,7 +26,7 @@ final class jb {
     final static void a(byte param0, boolean param1, MidiPlayer param2, int param3, java.awt.Component param4, int param5, PlatformTaskDispatcher param6, int param7) {
         try {
           AudioOutput.configureAudio(param7, param1, 10);
-          sb.field_b = AudioOutput.createOutput(param6, param4, 0, param3);
+          PrimaryAudioOutputState.field_b = AudioOutput.createOutput(param6, param4, 0, param3);
           SpriteState.field_x = AudioOutput.createOutput(param6, param4, 1, param5);
           ProxySocketConnector.field_e = new PcmStreamMixer();
           Archive.field_h = param5 * 1000 / param7;
@@ -35,8 +35,8 @@ final class jb {
           if (param0 >= -99) {
             field_d = -37;
           }
-          DraggableWidgetContainer.field_P.setMasterVolume(16384, kc.field_b);
-          sb.field_b.setRootStream(DraggableWidgetContainer.field_P);
+          DraggableWidgetContainer.field_P.setMasterVolume(16384, AchievementResponsesAndAudioSettings.field_b);
+          PrimaryAudioOutputState.field_b.setRootStream(DraggableWidgetContainer.field_P);
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "jb.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ')');
         }

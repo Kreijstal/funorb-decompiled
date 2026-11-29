@@ -30,7 +30,7 @@ final class ca {
           }
           if (LabeledWidgetContainer.field_Q.hasValidationResponse((byte) 86) &&
             !param0.equals(LabeledWidgetContainer.field_Q.getRequestedName((byte) 63))) {
-            LabeledWidgetContainer.field_Q = c.createAccountNameValidationResult(param0, 30692);
+            LabeledWidgetContainer.field_Q = AccountNameValidationFactory.createAccountNameValidationResult(param0, 30692);
           }
           stackIn_7_0 = LabeledWidgetContainer.field_Q;
           return stackIn_7_0;

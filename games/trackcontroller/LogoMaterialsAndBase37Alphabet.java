@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lg {
+final class LogoMaterialsAndBase37Alphabet {
     static char[] field_b;
     static long field_a;
     static MeshMaterial[] field_d;
     static String field_c;
 
-    final static boolean c(int param0) {
+    final static boolean isPendingReflectionCheckReady(int param0) {
         int var2 = 0;
         PendingReflectionCheck var1 = null;
         RuntimeException var1_ref = null;
@@ -16,13 +16,13 @@ final class lg {
         RuntimeException decompiledCaughtException = null;
         var3 = TrackController.field_F ? 1 : 0;
         try {
-          var4 = (PendingReflectionCheck) (si.field_a.first(2));
+          var4 = (PendingReflectionCheck) (IndexedSoundEffects.field_a.first(2));
           var1 = var4;
           if (var1 == null) {
             return false;
           }
           if (param0 != -1) {
-            lg.c(-128);
+            LogoMaterialsAndBase37Alphabet.isPendingReflectionCheckReady(-128);
           }
           for (var2 = 0; var2 < var1.field_n; var2++) {
             if (null != var4.field_j[var2] &&
@@ -48,7 +48,7 @@ final class lg {
           MouseWheelInput stackIn_3_0 = null;
           Throwable decompiledCaughtException = null;
           if (param0 < 54) {
-            lg.c(106);
+            LogoMaterialsAndBase37Alphabet.isPendingReflectionCheckReady(106);
           }
           try {
             stackIn_3_0 = (MouseWheelInput) (Class.forName("MouseWheelHandler").newInstance());

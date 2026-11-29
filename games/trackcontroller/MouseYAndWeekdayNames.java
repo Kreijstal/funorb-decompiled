@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fg {
+final class MouseYAndWeekdayNames {
     static String[] field_b;
     static int mouseY;
     private static String field_z;
@@ -9,7 +9,7 @@ final class fg {
     public static void clearStaticReferences(int param0) {
         field_b = null;
         if (param0 != -14138) {
-          fg.clearStaticReferences(89);
+          MouseYAndWeekdayNames.clearStaticReferences(89);
         }
     }
 

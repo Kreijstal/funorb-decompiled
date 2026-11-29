@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qa {
+final class ProjectedVertexXCoordinates {
     static byte[] field_a;
     static int[] field_b;
     private static String field_z;
@@ -9,7 +9,7 @@ final class qa {
     public static void clearStaticReferences(boolean param0) {
         field_a = null;
         if (!param0) {
-          qa.clearStaticReferences(true);
+          ProjectedVertexXCoordinates.clearStaticReferences(true);
           field_b = null;
           return;
         }

@@ -204,7 +204,7 @@ final class SoundCache {
 
     final static DefaultTextWidgetRenderer getDefaultTextRenderer(byte param0) {
         if (SingleChildWidgetContainer.field_D == null) {
-          SingleChildWidgetContainer.field_D = new DefaultTextWidgetRenderer(fk.field_a, 20, 0, 0, 0, 11579568, -1, 0, 0, fk.field_a.field_G, -1, 2147483647, true);
+          SingleChildWidgetContainer.field_D = new DefaultTextWidgetRenderer(InterfaceFontAndSpriteResources.field_a, 20, 0, 0, 0, 11579568, -1, 0, 0, InterfaceFontAndSpriteResources.field_a.field_G, -1, 2147483647, true);
         }
         if (param0 < 71) {
           return (DefaultTextWidgetRenderer) null;

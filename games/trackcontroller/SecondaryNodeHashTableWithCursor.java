@@ -12,7 +12,7 @@ final class SecondaryNodeHashTableWithCursor {
         if (param0 != -21676) {
           SecondaryNodeHashTableWithCursor.getGameSocketIdleMillis(-19);
         }
-        return -he.field_a + ChatHistoryUpdates.correctedCurrentTimeMillis(false);
+        return -MenuLevelViews.field_a + ChatHistoryUpdates.correctedCurrentTimeMillis(false);
     }
 
     final static void a(int param0, int param1) {

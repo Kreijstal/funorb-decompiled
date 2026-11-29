@@ -272,11 +272,11 @@ class ButtonWidget extends UiWidget {
             if (this.field_r == SecondaryNodeDeque.mouseButton) {
               return;
             }
-            if (this.containsPointer(param1, param0, kf.mouseX, false, fg.mouseY) &&
+            if (this.containsPointer(param1, param0, kf.mouseX, false, MouseYAndWeekdayNames.mouseY) &&
               0 == SecondaryNodeDeque.mouseButton) {
-              this.activate(-param0 + fg.mouseY, -param1 + kf.mouseX, 0, this.field_r);
+              this.activate(-param0 + MouseYAndWeekdayNames.mouseY, -param1 + kf.mouseX, 0, this.field_r);
             }
-            this.pointerReleased(param3, false, fg.mouseY, param0, kf.mouseX, param1);
+            this.pointerReleased(param3, false, MouseYAndWeekdayNames.mouseY, param0, kf.mouseX, param1);
           }
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "rh.EA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

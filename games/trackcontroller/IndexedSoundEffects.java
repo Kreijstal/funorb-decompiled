@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class si {
+final class IndexedSoundEffects {
     static IntrusiveDeque field_a;
     static int field_d;
     static Archive field_b;

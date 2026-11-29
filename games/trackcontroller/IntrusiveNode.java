@@ -89,8 +89,8 @@ class IntrusiveNode {
         if (param0) {
           field_a = (String) null;
         }
-        if (null != sb.field_b) {
-          sb.field_b.dispose();
+        if (null != PrimaryAudioOutputState.field_b) {
+          PrimaryAudioOutputState.field_b.dispose();
         }
         if (SpriteState.field_x != null) {
           SpriteState.field_x.dispose();

@@ -21,27 +21,27 @@ final class PcmOutputWorker implements Runnable {
 
     final static void a(byte param0, int param1) {
         ConfirmedEmailAvailabilityValidator.field_s = 3 & param1 >> 4;
-        he.field_d = param1 >> 2 & 3;
+        MenuLevelViews.field_d = param1 >> 2 & 3;
         if (param0 != 100) {
           field_c = (String[]) null;
           if (ConfirmedEmailAvailabilityValidator.field_s > 2) {
             ConfirmedEmailAvailabilityValidator.field_s = 2;
           }
           DraggableWidgetContainer.field_S = 3 & param1;
-          if (he.field_d <= 2) {
+          if (MenuLevelViews.field_d <= 2) {
             if (2 < DraggableWidgetContainer.field_S) {
               DraggableWidgetContainer.field_S = 2;
             }
             return;
           }
-          he.field_d = 2;
+          MenuLevelViews.field_d = 2;
         } else {
           if (ConfirmedEmailAvailabilityValidator.field_s > 2) {
             ConfirmedEmailAvailabilityValidator.field_s = 2;
           }
           DraggableWidgetContainer.field_S = 3 & param1;
-          if (he.field_d > 2) {
-            he.field_d = 2;
+          if (MenuLevelViews.field_d > 2) {
+            MenuLevelViews.field_d = 2;
           }
         }
         if (2 >= DraggableWidgetContainer.field_S) {
@@ -71,7 +71,7 @@ final class PcmOutputWorker implements Runnable {
                 }
               }
               MidiInstrumentNoteUsage.sleepMillis(10L, false);
-              f.postAwtWakeupEvent((Object) null, (byte) -127, this.field_d);
+              AppletEventSupport.postAwtWakeupEvent((Object) null, (byte) -127, this.field_d);
             }
             decompiledRegionSelector0 = 0;
           } catch (java.lang.Exception decompiledCaughtParameter0) {

@@ -53,11 +53,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_t.getValidationStatus(-116, param0) == ef.field_b) {
+          if (this.field_t.getValidationStatus(-116, param0) == StartupLogoModels.field_b) {
             stackIn_2_0 = this.field_t.getValidationMessage(param0, 426);
             return stackIn_2_0;
           }
-          if (this.getValidationStatus(-108, param0) == ef.field_b) {
+          if (this.getValidationStatus(-108, param0) == StartupLogoModels.field_b) {
             stackIn_5_0 = ResizableModalDialog.field_H;
             return stackIn_5_0;
           }
@@ -109,8 +109,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             stackIn_2_0 = (ud) null;
             return stackIn_2_0;
           }
-          if (this.field_t.getValidationStatus(-112, param1) == ef.field_b) {
-            stackIn_6_0 = ef.field_b;
+          if (this.field_t.getValidationStatus(-112, param1) == StartupLogoModels.field_b) {
+            stackIn_6_0 = StartupLogoModels.field_b;
             return stackIn_6_0;
           }
           if (!param1.equals(this.field_u)) {
@@ -125,7 +125,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (this.field_n) {
             stackIn_17_0 = TrackController.field_G;
           } else {
-            stackIn_17_0 = ef.field_b;
+            stackIn_17_0 = StartupLogoModels.field_b;
           }
           return stackIn_17_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

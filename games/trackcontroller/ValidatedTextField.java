@@ -46,7 +46,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         if (param2 != 95) {
           return 57;
         }
-        return ia.b(false);
+        return ia.pollAccountDialogResult(false);
     }
 
     final void notifyTextChanged(boolean param0) {
@@ -104,11 +104,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (param0 == 0) {
-          RichTextLayout.a(true, this.field_x - this.field_S + kf.mouseX, fg.mouseY);
+          RichTextLayout.a(true, this.field_x - this.field_S + kf.mouseX, MouseYAndWeekdayNames.mouseY);
           return this.field_n;
         }
         ValidatedTextField.a(34, 125, (byte) -88, true);
-        RichTextLayout.a(true, this.field_x - this.field_S + kf.mouseX, fg.mouseY);
+        RichTextLayout.a(true, this.field_x - this.field_S + kf.mouseX, MouseYAndWeekdayNames.mouseY);
         return this.field_n;
     }
 

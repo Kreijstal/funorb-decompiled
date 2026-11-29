@@ -350,7 +350,7 @@ final class IntrusiveDequeCursor {
         if (param2 != 91) {
           IntrusiveDequeCursor.isAllowedAccountNameCharacter(-77, '\037');
         }
-        ClientException.a(e.a(param1, -1932340400, var4), true, -257, param0, 0, var4, param3, param1);
+        ClientException.a(TrackConnectionMasks.resolveTrackConnectionMask(param1, -1932340400, var4), true, -257, param0, 0, var4, param3, param1);
     }
 
     final static String decodeBase37DisplayName(long param0, byte param1) {
@@ -383,7 +383,7 @@ final class IntrusiveDequeCursor {
         while (0L != param0) {
           var7 = param0;
           param0 = param0 / 37L;
-          var9 = lg.field_b[(int)(-(37L * param0) + var7)];
+          var9 = LogoMaterialsAndBase37Alphabet.field_b[(int)(-(37L * param0) + var7)];
           if (95 == var9) {
             var10 = -1 + var6.length();
             var6.setCharAt(var10, Character.toUpperCase(var6.charAt(var10)));

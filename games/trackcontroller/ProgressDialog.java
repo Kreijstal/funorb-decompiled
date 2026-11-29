@@ -54,17 +54,17 @@ final class ProgressDialog extends ResizableModalDialog {
         try {
           var6 = new LevelData(-1, "*gn0810a10110b101101908101101101b011090ho0p80980e80110160710a10110920890202q0r607607d01101101a0d10980620220202208990090090090008d0190h50i2022020270p280000000010002809202g0970620202804680000000010002g06q06207908602027059800000000100022086g02g070510f0280l680000000010002704101301902j020270598000000001000D10k9g02g020220202804680000000010008104v09701602202022079800000000100028062028019022020q40928000000001000270140560860gf020220769009009009000280150490710620202701101101101o01106g097067011092020280110110a101r01a01607i08101106h0f07d0110110c101101d0110110r101101d06000000000000000000000000000000000000000000000000mainMenu 0/0");
           dupTemp$3 = new LevelView(var6, 21, 48);
-          he.field_f[1] = dupTemp$3;
-          he.field_f[0] = dupTemp$3;
+          MenuLevelViews.field_f[1] = dupTemp$3;
+          MenuLevelViews.field_f[0] = dupTemp$3;
           var7 = new LevelData(-1, ModalDialogHost.field_E);
           dupTemp$4 = new LevelView(var7, 16, 48);
-          he.field_f[param0] = dupTemp$4;
-          he.field_f[12] = dupTemp$4;
+          MenuLevelViews.field_f[param0] = dupTemp$4;
+          MenuLevelViews.field_f[12] = dupTemp$4;
           var8 = new LevelData(-1, "*gn08o01o01101101101101o01101101a011090qt0oe80000000000000200000080g0b90202q03p80000000000000200000080h0me020qs0rf80000000000000200000080207l0p02g0b6800000000000002000000807016020220h98000000000000020000008080980f0gl0nf80000000000000200000080207e020gk0mf80000000000000200000080208f020he0228000000000000020000008070670e0220228000000000000020000008080980p02g0c68000000000000020000008070tu060q501O8000000000000020000008080sv0907r01101101101101101r01101101r06706000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000pauseMenu 0/0");
           dupTemp$5 = new LevelView(var8, 21, 48);
-          he.field_f[11] = dupTemp$5;
-          he.field_f[10] = dupTemp$5;
-          var2 = he.field_f;
+          MenuLevelViews.field_f[11] = dupTemp$5;
+          MenuLevelViews.field_f[10] = dupTemp$5;
+          var2 = MenuLevelViews.field_f;
           for (var3 = 0; var2.length > var3; var3++) {
             var4 = var2[var3];
             if (var4 != null) {
@@ -102,8 +102,8 @@ final class ProgressDialog extends ResizableModalDialog {
             return false;
           }
           if (param1 > 60) {
-            var4 = SpriteBackedWidgetStyle.field_b[param0] + (ii.field_q[param0] + qf.field_a[param0]);
-            var5 = SpriteBackedWidgetStyle.field_b[param2] + (qf.field_a[param2] + ii.field_q[param2]);
+            var4 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + qf.field_a[param0]);
+            var5 = SpriteBackedWidgetStyle.field_b[param2] + (qf.field_a[param2] + TrackTileSprites.field_q[param2]);
             if (var4 < var5) {
               return true;
             }
@@ -113,8 +113,8 @@ final class ProgressDialog extends ResizableModalDialog {
             return !(param2 <= param0);
           }
           ProgressDialog.s(-40);
-          var4Lifetime3 = SpriteBackedWidgetStyle.field_b[param0] + (ii.field_q[param0] + qf.field_a[param0]);
-          var5Lifetime3 = SpriteBackedWidgetStyle.field_b[param2] + (qf.field_a[param2] + ii.field_q[param2]);
+          var4Lifetime3 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + qf.field_a[param0]);
+          var5Lifetime3 = SpriteBackedWidgetStyle.field_b[param2] + (qf.field_a[param2] + TrackTileSprites.field_q[param2]);
           if (var4Lifetime3 < var5Lifetime3) {
             return true;
           }
@@ -136,8 +136,8 @@ final class ProgressDialog extends ResizableModalDialog {
           return false;
         }
         if (param1 > 60) {
-          var4Lifetime1 = SpriteBackedWidgetStyle.field_b[param0] + (ii.field_q[param0] + qf.field_a[param0]);
-          var5Lifetime1 = SpriteBackedWidgetStyle.field_b[param2] + (qf.field_a[param2] + ii.field_q[param2]);
+          var4Lifetime1 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + qf.field_a[param0]);
+          var5Lifetime1 = SpriteBackedWidgetStyle.field_b[param2] + (qf.field_a[param2] + TrackTileSprites.field_q[param2]);
           if (var4Lifetime1 < var5Lifetime1) {
             return true;
           }
@@ -147,8 +147,8 @@ final class ProgressDialog extends ResizableModalDialog {
           return !(param2 <= param0);
         }
         ProgressDialog.s(-40);
-        var4Lifetime2 = SpriteBackedWidgetStyle.field_b[param0] + (ii.field_q[param0] + qf.field_a[param0]);
-        var5Lifetime2 = SpriteBackedWidgetStyle.field_b[param2] + (qf.field_a[param2] + ii.field_q[param2]);
+        var4Lifetime2 = SpriteBackedWidgetStyle.field_b[param0] + (TrackTileSprites.field_q[param0] + qf.field_a[param0]);
+        var5Lifetime2 = SpriteBackedWidgetStyle.field_b[param2] + (qf.field_a[param2] + TrackTileSprites.field_q[param2]);
         if (var4Lifetime2 < var5Lifetime2) {
           return true;
         }
@@ -223,14 +223,14 @@ final class ProgressDialog extends ResizableModalDialog {
             }
             var2 = 1;
           }
-          GzipDecompressor.field_f.updateMenuSelection(-123, GameScreen.findDialogOptionAt(fg.mouseY, param0 ^ param0, kf.mouseX), GameScreen.findDialogOptionAt(ArchiveSourceManager.clickY, 0, ContentTransitionDialog.clickX));
+          GzipDecompressor.field_f.updateMenuSelection(-123, GameScreen.findDialogOptionAt(MouseYAndWeekdayNames.mouseY, param0 ^ param0, kf.mouseX), GameScreen.findDialogOptionAt(ArchiveSourceManager.clickY, 0, ContentTransitionDialog.clickX));
           if (GzipDecompressor.field_f.isMenuConfirmRequested(0)) {
             var1_int = 1;
           }
           var3 = 0;
           if (var1_int != 0 &&
             GzipDecompressor.field_f.field_e >= 0) {
-            var3 = ac.field_c[GzipDecompressor.field_f.field_e];
+            var3 = PasswordLengthRules.field_c[GzipDecompressor.field_f.field_e];
             if (var3 == 2) {
               WeightedObjectCacheEntry.clearSessionMenuState(-2532);
             } else if (var3 == 5) {

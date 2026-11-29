@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class e {
+final class TrackConnectionMasks {
     static int[] field_a;
 
     public static void clearStaticReferences(int param0) {
@@ -11,7 +11,7 @@ final class e {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static void rasterizeHalfBlendTriangle(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         RuntimeException stackIn_78_0 = null;
         StringBuilder stackIn_78_1 = null;
         String stackIn_79_2 = null;
@@ -44,7 +44,7 @@ final class e {
               return;
             }
             if (param7 != -26361) {
-              e.a(64, -25, 3);
+              TrackConnectionMasks.resolveTrackConnectionMask(64, -25, 3);
             }
             if (RasterProjectionViewport.field_g <= param0 &&
               param4 >= RasterProjectionViewport.field_g &&
@@ -118,16 +118,16 @@ final class e {
                     if (var18 == 0) {
                       if (var17 >= 0 &&
                         var17 < RasterProjectionViewport.field_g) {
-                        ta.a(param6, param7 ^ -19323, param2, var17 + var16Lifetime2, var18);
+                        ta.drawHalfBlendedFlatSpan(param6, param7 ^ -19323, param2, var17 + var16Lifetime2, var18);
                       }
                     } else {
                       if (RasterProjectionViewport.field_g <= var17 + var18) {
                         var18 = -1 - var17 + RasterProjectionViewport.field_g;
                       }
                       if (0 <= var17) {
-                        ta.a(param6, 11650, param2, var16Lifetime2 + var17, var18);
+                        ta.drawHalfBlendedFlatSpan(param6, 11650, param2, var16Lifetime2 + var17, var18);
                       } else {
-                        ta.a(param6, 11650, param2, var16Lifetime2, var17 + var18);
+                        ta.drawHalfBlendedFlatSpan(param6, 11650, param2, var16Lifetime2, var17 + var18);
                       }
                     }
                   }
@@ -171,14 +171,14 @@ final class e {
                     var17Lifetime1 = -1 + (RasterProjectionViewport.field_g - var16Lifetime1);
                   }
                   if (var16Lifetime1 >= 0) {
-                    ta.a(param6, 11650, param2, var16Lifetime1 + var15Lifetime1, var17Lifetime1);
+                    ta.drawHalfBlendedFlatSpan(param6, 11650, param2, var16Lifetime1 + var15Lifetime1, var17Lifetime1);
                   } else {
-                    ta.a(param6, 11650, param2, var15Lifetime1, var17Lifetime1 + var16Lifetime1);
+                    ta.drawHalfBlendedFlatSpan(param6, 11650, param2, var15Lifetime1, var17Lifetime1 + var16Lifetime1);
                   }
                 } else {
                   if (0 <= var16Lifetime1 &&
                     var16Lifetime1 < RasterProjectionViewport.field_g) {
-                    ta.a(param6, param7 + 38011, param2, var15Lifetime1 + var16Lifetime1, var17Lifetime1);
+                    ta.drawHalfBlendedFlatSpan(param6, param7 + 38011, param2, var15Lifetime1 + var16Lifetime1, var17Lifetime1);
                   }
                 }
               }
@@ -207,7 +207,7 @@ final class e {
         }
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int resolveTrackConnectionMask(int param0, int param1, int param2) {
         int var3;
         int var4;
         int stackIn_13_0 = 0;

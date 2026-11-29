@@ -39,7 +39,7 @@ abstract class LevelGrid {
             var8 = -65 & this.tileFlags[var5][var7];
             if (var8 >= 7 &&
               var8 < 38) {
-              ii.tileSprites[var8].drawTransparent(var6, var4);
+              TrackTileSprites.tileSprites[var8].drawTransparent(var6, var4);
               if ((this.tileFlags[var5][var7] & 64) != 0) {
                 IntrusiveDequeCursor.drawTrackTile(var6, var8, (byte) 91, var4);
               }
@@ -47,7 +47,7 @@ abstract class LevelGrid {
               if (var8 == 38) {
                 if (param0 &&
                   this.tickCount % 30 < 15) {
-                  ii.tileSprites[50].drawTransparent(var6, var4);
+                  TrackTileSprites.tileSprites[50].drawTransparent(var6, var4);
                 }
                 var9 = this.field_b / 3 % 4;
                 if (PasswordValidator.isResourceSelectionEnabled(0, param2) &&
@@ -183,22 +183,22 @@ abstract class LevelGrid {
               var5 != 2) {
               switch (var5) {
                 case 4:
-                  ii.tileSprites[ActiveLevel.field_H[this.field_m]].drawFlippedHorizontal(param0, param1);
+                  TrackTileSprites.tileSprites[ActiveLevel.field_H[this.field_m]].drawFlippedHorizontal(param0, param1);
                   break regionExit1;
                 case 3:
-                  ii.tileSprites[ActiveLevel.field_H[this.field_m]].drawTransparent(param0, param1);
+                  TrackTileSprites.tileSprites[ActiveLevel.field_H[this.field_m]].drawTransparent(param0, param1);
                   break regionExit1;
                 case 6:
-                  ii.tileSprites[QuickChatPhraseCache.field_c[this.field_m]].drawFlippedVertical(param0, param1);
+                  TrackTileSprites.tileSprites[QuickChatPhraseCache.field_c[this.field_m]].drawFlippedVertical(param0, param1);
                   break regionExit1;
                 default:
                   break regionExit1;
                 case 5:
-                  ii.tileSprites[QuickChatPhraseCache.field_c[this.field_m]].drawTransparent(param0, param1);
+                  TrackTileSprites.tileSprites[QuickChatPhraseCache.field_c[this.field_m]].drawTransparent(param0, param1);
                   break regionExit1;
               }
             }
-            ii.tileSprites[param3].drawTransparent(param0, param1);
+            TrackTileSprites.tileSprites[param3].drawTransparent(param0, param1);
           }
         }
         if (param2 != 0) {
@@ -252,14 +252,14 @@ abstract class LevelGrid {
         var10 = TrackController.field_F ? 1 : 0;
         var11 = NameSuggestionsPanel.field_L[4];
         var4 = var11;
-        cl.a(NameSuggestionsPanel.field_L, -10 + param0, 228, param2 - 10, 176, 4);
+        NineSliceFramePainter.drawNineSliceFrame(NameSuggestionsPanel.field_L, -10 + param0, 228, param2 - 10, 176, 4);
         if (param1 > 0) {
           return;
         }
         NameSuggestionsPanel.field_L[4] = var11;
         SoftwareRasterizer.saveClip(NameSuggestionsPanel.field_F);
         SoftwareRasterizer.intersectClip(param0, param2, param0 + 156, param2 + 208);
-        cl.a(NameSuggestionsPanel.field_L, param0 - 10, 228, -10 + param2, 176, 4);
+        NineSliceFramePainter.drawNineSliceFrame(NameSuggestionsPanel.field_L, param0 - 10, 228, -10 + param2, 176, 4);
         var5 = this.field_c + param2;
         for (var6 = 0; 8 > var6; var6++) {
           var7 = param0 + this.field_k;
@@ -267,7 +267,7 @@ abstract class LevelGrid {
             var9 = this.targetLayout[var6][var8];
             if (var9 >= 7 &&
               var9 < 38) {
-              ii.tileSprites[var9].drawTransparent(var7, var5);
+              TrackTileSprites.tileSprites[var9].drawTransparent(var7, var5);
             }
             var7 += 26;
           }

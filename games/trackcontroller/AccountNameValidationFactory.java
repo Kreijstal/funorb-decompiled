@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class c {
+final class AccountNameValidationFactory {
     static ud field_a;
     static String field_b;
 
@@ -39,7 +39,7 @@ final class c {
         field_a = null;
         if (param0 < 42) {
           String var2 = (String) null;
-          c.createAccountNameValidationResult((String) null, -27);
+          AccountNameValidationFactory.createAccountNameValidationResult((String) null, -27);
         }
     }
 

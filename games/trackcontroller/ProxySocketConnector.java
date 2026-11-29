@@ -122,7 +122,7 @@ final class ProxySocketConnector extends SocketConnector {
         if (param0 != SpriteState.field_y) {
           if (!GameApplet.field_k) {
             if (fe.field_L >= BufferedSocket.field_o) {
-              stackIn_9_0 = (fe.field_L < cl.field_a + BufferedSocket.field_o) ? 1 : 0;
+              stackIn_9_0 = (fe.field_L < NineSliceFramePainter.field_a + BufferedSocket.field_o) ? 1 : 0;
             } else {
               stackIn_9_0 = 0;
             }
@@ -144,7 +144,7 @@ final class ProxySocketConnector extends SocketConnector {
             fe.field_L = 0;
           }
           MidiVoice.field_z = kf.mouseX;
-          PendingReflectionCheck.field_o = fg.mouseY;
+          PendingReflectionCheck.field_o = MouseYAndWeekdayNames.mouseY;
           if (param0 == -1) {
             if (var2 != 0) {
               GameApplet.field_k = true;
@@ -161,7 +161,7 @@ final class ProxySocketConnector extends SocketConnector {
           fe.field_L < BufferedSocket.field_o &&
           GameScreen.mouseMoved) {
           fe.field_L = 0;
-          PendingReflectionCheck.field_o = fg.mouseY;
+          PendingReflectionCheck.field_o = MouseYAndWeekdayNames.mouseY;
           MidiVoice.field_z = kf.mouseX;
         }
         if (GameApplet.field_k &&

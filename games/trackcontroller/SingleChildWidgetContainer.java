@@ -202,12 +202,12 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           return;
         }
         try {
-          ak.a(param3, 4);
+          CommonInterfaceAssets.loadLogoJingle(param3, 4);
           fe.loadStartupLogoMeshesAndMaterials(30344, param3);
-          cl.a(param3, (byte) -123);
+          NineSliceFramePainter.loadStartupFinalFrameSlices(param3, (byte) -123);
           LevelData.a(false);
           RichTextLayout.d(param2 + 45);
-          fb.field_a = 0 - GzipDecompressor.field_c;
+          StartupProgressPainter.field_a = 0 - GzipDecompressor.field_c;
         } catch (RuntimeException runtimeException) {
           throw LevelGrid.toClientException((Throwable) ((Object) runtimeException), "ok.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

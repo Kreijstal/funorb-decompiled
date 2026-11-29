@@ -203,7 +203,7 @@ final class MovingBlock extends IntrusiveNode {
               LevelView.field_C.writeByte(18, (byte) -92);
               LevelView.field_C.position = LevelView.field_C.position + 2;
               var10 = LevelView.field_C.position;
-              var11_ref_StringLifetime4 = bg.readSavedAppletSettings(CachedArchiveSource.b((byte) 77), -22004);
+              var11_ref_StringLifetime4 = AppletSettingsAndProjectionState.readSavedAppletSettings(CachedArchiveSource.b((byte) 77), -22004);
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
@@ -221,7 +221,7 @@ final class MovingBlock extends IntrusiveNode {
             if (var9Lifetime1 >= 100 &&
               var9Lifetime1 <= 105) {
               ca.field_a = new String[var9Lifetime1 - 100];
-              SoundCache.field_a = kl.field_a;
+              SoundCache.field_a = EmailConfirmationResources.field_a;
             } else {
               if (var9Lifetime1 == 248) {
                 QuickChatPhraseDefinition.setAppletStartupMarker(209, CachedArchiveSource.b((byte) 77));
@@ -233,7 +233,7 @@ final class MovingBlock extends IntrusiveNode {
               }
               if (var9Lifetime1 == 99) {
                 DiskArchiveStore.a(TextLineMetrics.a(93), false);
-                SpriteBackedWidgetStyle.field_c = new Boolean(bg.readBooleanByte(HyperlinkRenderer.field_a, -2));
+                SpriteBackedWidgetStyle.field_c = new Boolean(AppletSettingsAndProjectionState.readBooleanByte(HyperlinkRenderer.field_a, -2));
                 HyperlinkRenderer.field_a.position = 0;
               } else {
                 uk.field_c = var9Lifetime1;
@@ -242,7 +242,7 @@ final class MovingBlock extends IntrusiveNode {
               }
             }
           }
-          if (kl.field_a == SoundCache.field_a) {
+          if (EmailConfirmationResources.field_a == SoundCache.field_a) {
             var9Lifetime2 = 2;
             if (DiskArchiveStore.a(var9Lifetime2, false)) {
               var10Lifetime1 = HyperlinkRenderer.field_a.readUnsignedShort((byte) -94);

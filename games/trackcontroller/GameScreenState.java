@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ib {
+final class GameScreenState {
     static int field_a;
     static ProgressDialog field_e;
     static String field_b;
@@ -78,7 +78,7 @@ final class ib {
               return;
             }
             var5 = (java.applet.Applet) null;
-            ib.openExternalUrl(true, (String) null, (java.applet.Applet) null, (byte) 53);
+            GameScreenState.openExternalUrl(true, (String) null, (java.applet.Applet) null, (byte) 53);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -122,7 +122,7 @@ final class ib {
         try {
           if (param0 != 10) {
             var6 = (String) null;
-            ib.measureSelectedFontTextWidth(false, -91, (String) null);
+            GameScreenState.measureSelectedFontTextWidth(false, -91, (String) null);
           }
           var4_int = param2.getGroupIdByName(true, param1);
           var5 = param2.getFileIdByName(param3, var4_int, param0 - 11);
@@ -162,7 +162,7 @@ final class ib {
           return;
         }
         String var2 = (String) null;
-        ib.measureSelectedFontTextWidth(false, 109, (String) null);
+        GameScreenState.measureSelectedFontTextWidth(false, 109, (String) null);
         field_b = null;
     }
 

@@ -32,19 +32,19 @@ final class kg {
         try {
           var4_int = -101 % ((param1 - 11) / 46);
           if (null != SocketArchiveRequestConnection.field_n) {
-            ia.a(param0, param2, 1048576, 1000000, param3);
+            ia.switchMidiScore(param0, param2, 1048576, 1000000, param3);
           }
           if (DraggableWidgetContainer.field_P == null) {
             return;
           }
-          var5 = sb.field_b;
+          var5 = PrimaryAudioOutputState.field_b;
           synchronized (var5) {
             DraggableWidgetContainer.field_P.setChannelGain(param2, (byte) -113, -1);
             if (param3 == GameShell.field_n) {
               return;
             }
             DraggableWidgetContainer.field_P.stopPlayback(11795);
-            sb.field_b.flushAndMarkDrainCheck();
+            PrimaryAudioOutputState.field_b.flushAndMarkDrainCheck();
             GameShell.field_n = param3;
             if (GameShell.field_n != null) {
               DraggableWidgetContainer.field_P.startMidiPlayback(GameShell.field_n, 14526, param0);

@@ -26,11 +26,11 @@ final class PasswordValidator extends TextFieldValidator {
           var3 = this.field_q.field_s.toLowerCase();
           var4 = param1.toLowerCase();
           if (0 == var4.length()) {
-            stackIn_2_0 = ef.field_b;
+            stackIn_2_0 = StartupLogoModels.field_b;
             return stackIn_2_0;
           }
           if (!ActiveLevel.passesPasswordRestrictions((byte) 56, var4, var3)) {
-            stackIn_5_0 = ef.field_b;
+            stackIn_5_0 = StartupLogoModels.field_b;
             return stackIn_5_0;
           }
           if (param0 > -106) {
@@ -41,7 +41,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_12_0 = TrackController.field_G;
             return stackIn_12_0;
           }
-          stackIn_10_0 = ef.field_b;
+          stackIn_10_0 = StartupLogoModels.field_b;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -248,7 +248,7 @@ final class PasswordValidator extends TextFieldValidator {
             return (String) (stackIn_4_0);
           }
           var5 = var4;
-          if (ac.hasInvalidPasswordLength(var5, -23797)) {
+          if (PasswordLengthRules.hasInvalidPasswordLength(var5, -23797)) {
             stackIn_8_0 = ClientException.field_c;
             return stackIn_8_0;
           }

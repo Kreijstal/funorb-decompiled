@@ -63,8 +63,8 @@ final class ByteArrayPoolSupport {
           if (GameScreenMenuLayout.field_c > 0) {
             fieldTemp$22 = GameScreenMenuLayout.field_c - 1;
             GameScreenMenuLayout.field_c = GameScreenMenuLayout.field_c - 1;
-            var2 = f.field_b[fieldTemp$22];
-            f.field_b[GameScreenMenuLayout.field_c] = null;
+            var2 = AppletEventSupport.field_b[fieldTemp$22];
+            AppletEventSupport.field_b[GameScreenMenuLayout.field_c] = null;
             return var2;
           }
           if (param0 != 5000) {
@@ -81,12 +81,12 @@ final class ByteArrayPoolSupport {
             }
             for (var2_int = 0; LabeledWidgetContainer.field_R.length > var2_int; var2_int++) {
               if (param0 == LabeledWidgetContainer.field_R[var2_int] &&
-                ai.field_e[var2_int] > 0) {
-                dupTemp$20 = ai.field_e[var2_int] - 1;
+                FrameTimingAndBoardControlState.field_e[var2_int] > 0) {
+                dupTemp$20 = FrameTimingAndBoardControlState.field_e[var2_int] - 1;
                 arrayValue$21 = MovingBlock.field_i[var2_int];
-                ai.field_e[var2_int] = dupTemp$20;
+                FrameTimingAndBoardControlState.field_e[var2_int] = dupTemp$20;
                 var3 = arrayValue$21[dupTemp$20];
-                MovingBlock.field_i[var2_int][ai.field_e[var2_int]] = null;
+                MovingBlock.field_i[var2_int][FrameTimingAndBoardControlState.field_e[var2_int]] = null;
                 return var3;
               }
             }
@@ -105,12 +105,12 @@ final class ByteArrayPoolSupport {
             }
             for (var2_intLifetime4 = 0; LabeledWidgetContainer.field_R.length > var2_intLifetime4; var2_intLifetime4++) {
               if (param0 == LabeledWidgetContainer.field_R[var2_intLifetime4] &&
-                ai.field_e[var2_intLifetime4] > 0) {
-                dupTemp$13 = ai.field_e[var2_intLifetime4] - 1;
+                FrameTimingAndBoardControlState.field_e[var2_intLifetime4] > 0) {
+                dupTemp$13 = FrameTimingAndBoardControlState.field_e[var2_intLifetime4] - 1;
                 arrayValue$14 = MovingBlock.field_i[var2_intLifetime4];
-                ai.field_e[var2_intLifetime4] = dupTemp$13;
+                FrameTimingAndBoardControlState.field_e[var2_intLifetime4] = dupTemp$13;
                 var3Lifetime4 = arrayValue$14[dupTemp$13];
-                MovingBlock.field_i[var2_intLifetime4][ai.field_e[var2_intLifetime4]] = null;
+                MovingBlock.field_i[var2_intLifetime4][FrameTimingAndBoardControlState.field_e[var2_intLifetime4]] = null;
                 return var3Lifetime4;
               }
             }
@@ -128,12 +128,12 @@ final class ByteArrayPoolSupport {
           }
           for (var2_intLifetime5 = 0; LabeledWidgetContainer.field_R.length > var2_intLifetime5; var2_intLifetime5++) {
             if (param0 == LabeledWidgetContainer.field_R[var2_intLifetime5] &&
-              ai.field_e[var2_intLifetime5] > 0) {
-              dupTemp$15 = ai.field_e[var2_intLifetime5] - 1;
+              FrameTimingAndBoardControlState.field_e[var2_intLifetime5] > 0) {
+              dupTemp$15 = FrameTimingAndBoardControlState.field_e[var2_intLifetime5] - 1;
               arrayValue$16 = MovingBlock.field_i[var2_intLifetime5];
-              ai.field_e[var2_intLifetime5] = dupTemp$15;
+              FrameTimingAndBoardControlState.field_e[var2_intLifetime5] = dupTemp$15;
               var3Lifetime5 = arrayValue$16[dupTemp$15];
-              MovingBlock.field_i[var2_intLifetime5][ai.field_e[var2_intLifetime5]] = null;
+              MovingBlock.field_i[var2_intLifetime5][FrameTimingAndBoardControlState.field_e[var2_intLifetime5]] = null;
               return var3Lifetime5;
             }
           }
@@ -146,12 +146,12 @@ final class ByteArrayPoolSupport {
             }
             for (var2_intLifetime1 = 0; LabeledWidgetContainer.field_R.length > var2_intLifetime1; var2_intLifetime1++) {
               if (param0 == LabeledWidgetContainer.field_R[var2_intLifetime1] &&
-                ai.field_e[var2_intLifetime1] > 0) {
-                dupTemp$8 = ai.field_e[var2_intLifetime1] - 1;
+                FrameTimingAndBoardControlState.field_e[var2_intLifetime1] > 0) {
+                dupTemp$8 = FrameTimingAndBoardControlState.field_e[var2_intLifetime1] - 1;
                 arrayValue$9 = MovingBlock.field_i[var2_intLifetime1];
-                ai.field_e[var2_intLifetime1] = dupTemp$8;
+                FrameTimingAndBoardControlState.field_e[var2_intLifetime1] = dupTemp$8;
                 var3Lifetime1 = arrayValue$9[dupTemp$8];
-                MovingBlock.field_i[var2_intLifetime1][ai.field_e[var2_intLifetime1]] = null;
+                MovingBlock.field_i[var2_intLifetime1][FrameTimingAndBoardControlState.field_e[var2_intLifetime1]] = null;
                 return var3Lifetime1;
               }
             }
@@ -169,12 +169,12 @@ final class ByteArrayPoolSupport {
           }
           for (var2_intLifetime1Lifetime1 = 0; LabeledWidgetContainer.field_R.length > var2_intLifetime1Lifetime1; var2_intLifetime1Lifetime1++) {
             if (param0 == LabeledWidgetContainer.field_R[var2_intLifetime1Lifetime1] &&
-              ai.field_e[var2_intLifetime1Lifetime1] > 0) {
-              dupTemp$11 = ai.field_e[var2_intLifetime1Lifetime1] - 1;
+              FrameTimingAndBoardControlState.field_e[var2_intLifetime1Lifetime1] > 0) {
+              dupTemp$11 = FrameTimingAndBoardControlState.field_e[var2_intLifetime1Lifetime1] - 1;
               arrayValue$12 = MovingBlock.field_i[var2_intLifetime1Lifetime1];
-              ai.field_e[var2_intLifetime1Lifetime1] = dupTemp$11;
+              FrameTimingAndBoardControlState.field_e[var2_intLifetime1Lifetime1] = dupTemp$11;
               var3Lifetime1Lifetime1 = arrayValue$12[dupTemp$11];
-              MovingBlock.field_i[var2_intLifetime1Lifetime1][ai.field_e[var2_intLifetime1Lifetime1]] = null;
+              MovingBlock.field_i[var2_intLifetime1Lifetime1][FrameTimingAndBoardControlState.field_e[var2_intLifetime1Lifetime1]] = null;
               return var3Lifetime1Lifetime1;
             }
           }
@@ -193,12 +193,12 @@ final class ByteArrayPoolSupport {
           }
           for (var2_intLifetime2 = 0; LabeledWidgetContainer.field_R.length > var2_intLifetime2; var2_intLifetime2++) {
             if (param0 == LabeledWidgetContainer.field_R[var2_intLifetime2] &&
-              ai.field_e[var2_intLifetime2] > 0) {
-              dupTemp$3 = ai.field_e[var2_intLifetime2] - 1;
+              FrameTimingAndBoardControlState.field_e[var2_intLifetime2] > 0) {
+              dupTemp$3 = FrameTimingAndBoardControlState.field_e[var2_intLifetime2] - 1;
               arrayValue$4 = MovingBlock.field_i[var2_intLifetime2];
-              ai.field_e[var2_intLifetime2] = dupTemp$3;
+              FrameTimingAndBoardControlState.field_e[var2_intLifetime2] = dupTemp$3;
               var3Lifetime2 = arrayValue$4[dupTemp$3];
-              MovingBlock.field_i[var2_intLifetime2][ai.field_e[var2_intLifetime2]] = null;
+              MovingBlock.field_i[var2_intLifetime2][FrameTimingAndBoardControlState.field_e[var2_intLifetime2]] = null;
               return var3Lifetime2;
             }
           }
@@ -216,12 +216,12 @@ final class ByteArrayPoolSupport {
         }
         for (var2_intLifetime3 = 0; LabeledWidgetContainer.field_R.length > var2_intLifetime3; var2_intLifetime3++) {
           if (param0 == LabeledWidgetContainer.field_R[var2_intLifetime3] &&
-            ai.field_e[var2_intLifetime3] > 0) {
-            dupTemp$6 = ai.field_e[var2_intLifetime3] - 1;
+            FrameTimingAndBoardControlState.field_e[var2_intLifetime3] > 0) {
+            dupTemp$6 = FrameTimingAndBoardControlState.field_e[var2_intLifetime3] - 1;
             arrayValue$7 = MovingBlock.field_i[var2_intLifetime3];
-            ai.field_e[var2_intLifetime3] = dupTemp$6;
+            FrameTimingAndBoardControlState.field_e[var2_intLifetime3] = dupTemp$6;
             var3Lifetime3 = arrayValue$7[dupTemp$6];
-            MovingBlock.field_i[var2_intLifetime3][ai.field_e[var2_intLifetime3]] = null;
+            MovingBlock.field_i[var2_intLifetime3][FrameTimingAndBoardControlState.field_e[var2_intLifetime3]] = null;
             return var3Lifetime3;
           }
         }
@@ -240,7 +240,7 @@ final class ByteArrayPoolSupport {
           }
           var4 = (GameStringTable) (LevelData.field_t.first(2));
           while (var4 != null) {
-            ef.a(var4, param1, param0 + 111);
+            StartupLogoModels.writeQueuedValuePacket(var4, param1, param0 + 111);
             var4 = (GameStringTable) (LevelData.field_t.next(param0 + 111));
           }
           return;

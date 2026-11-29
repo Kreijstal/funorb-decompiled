@@ -68,7 +68,7 @@ final class AlternateBase37LoginCredentials extends Base37LoginCredentials {
             AlternateBase37LoginCredentials.applySessionOverridesToUrl((java.applet.Applet) null, (java.net.URL) null, false);
           }
           kf.mouseX = BitPacketBuffer.liveMouseX;
-          fg.mouseY = ArchiveSource.liveMouseY;
+          MouseYAndWeekdayNames.mouseY = ArchiveSource.liveMouseY;
           GameScreen.mouseMoved = ConfirmedEmailAvailabilityValidator.inputPending;
           ConfirmedEmailAvailabilityValidator.inputPending = false;
           uk.clickButton = wf.pendingClick;

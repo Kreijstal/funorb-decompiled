@@ -100,7 +100,7 @@ final class oj {
                 if (stackIn_62_0 > stackIn_62_1) {
                   od.field_c[var23Lifetime2] = -2147483648;
                 } else {
-                  qa.field_b[var23Lifetime2] = var21Lifetime2 + var27Lifetime1 / var29Lifetime1;
+                  ProjectedVertexXCoordinates.field_b[var23Lifetime2] = var21Lifetime2 + var27Lifetime1 / var29Lifetime1;
                   PasswordValidator.field_r[var23Lifetime2] = var28Lifetime1 / var29Lifetime1 + var22Lifetime2;
                   if (var8 < var29Lifetime1) {
                     var8 = var29Lifetime1;
@@ -111,7 +111,7 @@ final class oj {
                   }
                 }
                 if (param6) {
-                  bg.field_a[var23Lifetime2] = var27Lifetime1 >> ArchiveSource.field_b;
+                  AppletSettingsAndProjectionState.field_a[var23Lifetime2] = var27Lifetime1 >> ArchiveSource.field_b;
                   pl.field_c[var23Lifetime2] = var28Lifetime1 >> ArchiveSource.field_b;
                   BitPacketBuffer.field_p[var23Lifetime2] = var29Lifetime1;
                 }
@@ -272,7 +272,7 @@ final class oj {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearFullscreenAndProxyReferences(byte param0) {
         try {
           field_c = null;
           field_a = null;

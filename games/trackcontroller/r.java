@@ -6,30 +6,30 @@ final class r extends IntrusiveNode {
     static BufferedSocket field_i;
     static int field_j;
 
-    public static void d(int param0) {
+    public static void clearCanvasInputReferences(int param0) {
         field_i = null;
         if (param0 != -1) {
-          r.f(84);
+          r.showProgressNotice(84);
         }
         field_k = null;
     }
 
-    final static void f(int param0) {
+    final static void showProgressNotice(int param0) {
         AlphaWidgetContainer.field_E.closeAllDialogs(24910);
         if (param0 != -635) {
           return;
         }
-        if (ib.field_e == null) {
-          ib.field_e = new ProgressDialog(AlphaWidgetContainer.field_E, AsyncRequest.field_r);
+        if (GameScreenState.field_e == null) {
+          GameScreenState.field_e = new ProgressDialog(AlphaWidgetContainer.field_E, AsyncRequest.field_r);
         }
-        AlphaWidgetContainer.field_E.showDialog((byte) -63, ib.field_e);
+        AlphaWidgetContainer.field_E.showDialog((byte) -63, GameScreenState.field_e);
     }
 
     private r() throws Throwable {
         throw new Error();
     }
 
-    final static boolean b(boolean param0) {
+    final static boolean shouldIncludeLoginIdentifier(boolean param0) {
         if (!param0) {
           r.getAudioBufferDurationMillis(-40);
         }
@@ -122,7 +122,7 @@ final class r extends IntrusiveNode {
         RuntimeException var2 = null;
         try {
           AccountNameValidationResult.detachKeyboardListeners((java.awt.Component) ((Object) param1), 103);
-          fb.detachMouseListeners(param0 + 32539, (java.awt.Component) ((Object) param1));
+          StartupProgressPainter.detachMouseListeners(param0 + 32539, (java.awt.Component) ((Object) param1));
           if (param0 != -32652) {
             field_i = (BufferedSocket) null;
           }

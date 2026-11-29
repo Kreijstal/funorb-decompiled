@@ -130,7 +130,7 @@ final class WhirlpoolDigest {
         }
         dupTemp$2 = ChatHistoryUpdates.correctedCurrentTimeMillis(false);
         GrowableIntArray.field_f = dupTemp$2;
-        he.field_a = dupTemp$2;
+        MenuLevelViews.field_a = dupTemp$2;
         if (IterableNodeHashTable.field_d.status != 1) {
         }
         SoundCache.field_a = PackedTrackCellDirection.field_m;
@@ -257,7 +257,7 @@ final class WhirlpoolDigest {
         var2 = 0;
         var3 = 0;
         while (8 > var2) {
-          this.field_h[var2] = ib.bitwiseXor(ib.bitwiseXor(ib.bitwiseXor(ib.bitwiseXor(UiWidget.bitwiseAnd(255L, (long)this.field_g[var3 + 4]) << 24, ib.bitwiseXor(UiWidget.bitwiseAnd((long)this.field_g[var3 + 3], 255L) << 32, ib.bitwiseXor(UiWidget.bitwiseAnd(280375465082880L, (long)this.field_g[var3 + 2] << 40), ib.bitwiseXor(UiWidget.bitwiseAnd((long)this.field_g[var3 + 1], 255L) << 48, (long)this.field_g[var3] << 56)))), UiWidget.bitwiseAnd((long)this.field_g[var3 + 5] << 16, 16711680L)), UiWidget.bitwiseAnd((long)this.field_g[var3 + 6], 255L) << 8), UiWidget.bitwiseAnd((long)this.field_g[7 + var3], 255L));
+          this.field_h[var2] = GameScreenState.bitwiseXor(GameScreenState.bitwiseXor(GameScreenState.bitwiseXor(GameScreenState.bitwiseXor(UiWidget.bitwiseAnd(255L, (long)this.field_g[var3 + 4]) << 24, GameScreenState.bitwiseXor(UiWidget.bitwiseAnd((long)this.field_g[var3 + 3], 255L) << 32, GameScreenState.bitwiseXor(UiWidget.bitwiseAnd(280375465082880L, (long)this.field_g[var3 + 2] << 40), GameScreenState.bitwiseXor(UiWidget.bitwiseAnd((long)this.field_g[var3 + 1], 255L) << 48, (long)this.field_g[var3] << 56)))), UiWidget.bitwiseAnd((long)this.field_g[var3 + 5] << 16, 16711680L)), UiWidget.bitwiseAnd((long)this.field_g[var3 + 6], 255L) << 8), UiWidget.bitwiseAnd((long)this.field_g[7 + var3], 255L));
           var3 += 8;
           var2++;
         }
@@ -265,7 +265,7 @@ final class WhirlpoolDigest {
           dupTemp$0 = this.field_k[var2Lifetime1];
           arrayValue$1 = this.field_h[var2Lifetime1];
           this.field_j[var2Lifetime1] = dupTemp$0;
-          this.field_m[var2Lifetime1] = ib.bitwiseXor(arrayValue$1, dupTemp$0);
+          this.field_m[var2Lifetime1] = GameScreenState.bitwiseXor(arrayValue$1, dupTemp$0);
         }
         for (var2Lifetime2 = 1; var2Lifetime2 <= 10; var2Lifetime2++) {
           for (var3Lifetime1 = 0; var3Lifetime1 < 8; var3Lifetime1++) {
@@ -273,7 +273,7 @@ final class WhirlpoolDigest {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_b[var3Lifetime1] = ib.bitwiseXor(this.field_b[var3Lifetime1], DiskArchiveRequest.field_B[var4][RandomAccessCacheFile.bitwiseAnd(255, (int)(this.field_j[RandomAccessCacheFile.bitwiseAnd(7, var3Lifetime1 - var4)] >>> var5))]);
+              this.field_b[var3Lifetime1] = GameScreenState.bitwiseXor(this.field_b[var3Lifetime1], DiskArchiveRequest.field_B[var4][RandomAccessCacheFile.bitwiseAnd(255, (int)(this.field_j[RandomAccessCacheFile.bitwiseAnd(7, var3Lifetime1 - var4)] >>> var5))]);
               var4++;
               var5 -= 8;
             }
@@ -281,14 +281,14 @@ final class WhirlpoolDigest {
           for (var3Lifetime1Lifetime1 = 0; 8 > var3Lifetime1Lifetime1; var3Lifetime1Lifetime1++) {
             this.field_j[var3Lifetime1Lifetime1] = this.field_b[var3Lifetime1Lifetime1];
           }
-          this.field_j[0] = ib.bitwiseXor(this.field_j[0], DiskArchiveRequest.field_D[var2Lifetime2]);
+          this.field_j[0] = GameScreenState.bitwiseXor(this.field_j[0], DiskArchiveRequest.field_D[var2Lifetime2]);
           for (var3Lifetime1Lifetime2 = 0; var3Lifetime1Lifetime2 < 8; var3Lifetime1Lifetime2++) {
             this.field_b[var3Lifetime1Lifetime2] = this.field_j[var3Lifetime1Lifetime2];
             var7 = 0;
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (8 > var7) {
-              this.field_b[var3Lifetime1Lifetime2] = ib.bitwiseXor(this.field_b[var3Lifetime1Lifetime2], DiskArchiveRequest.field_B[var7][RandomAccessCacheFile.bitwiseAnd((int)(this.field_m[RandomAccessCacheFile.bitwiseAnd(var3Lifetime1Lifetime2 - var7, 7)] >>> var5Lifetime1), 255)]);
+              this.field_b[var3Lifetime1Lifetime2] = GameScreenState.bitwiseXor(this.field_b[var3Lifetime1Lifetime2], DiskArchiveRequest.field_B[var7][RandomAccessCacheFile.bitwiseAnd((int)(this.field_m[RandomAccessCacheFile.bitwiseAnd(var3Lifetime1Lifetime2 - var7, 7)] >>> var5Lifetime1), 255)]);
               var5Lifetime1 -= 8;
               var7++;
             }
@@ -298,7 +298,7 @@ final class WhirlpoolDigest {
           }
         }
         for (var2Lifetime3 = 0; var2Lifetime3 < 8; var2Lifetime3++) {
-          this.field_k[var2Lifetime3] = ib.bitwiseXor(this.field_k[var2Lifetime3], ib.bitwiseXor(this.field_h[var2Lifetime3], this.field_m[var2Lifetime3]));
+          this.field_k[var2Lifetime3] = GameScreenState.bitwiseXor(this.field_k[var2Lifetime3], GameScreenState.bitwiseXor(this.field_h[var2Lifetime3], this.field_m[var2Lifetime3]));
         }
         if (param0 != -2) {
           this.field_i = 66;

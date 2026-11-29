@@ -16,10 +16,10 @@ final class dk {
         if (param0 == 9888) {
           return;
         }
-        dk.a(99, (byte) 15);
+        dk.findQuickChatParameterType(99, (byte) 15);
     }
 
-    final static QuickChatParameterType a(int param0, byte param1) {
+    final static QuickChatParameterType findQuickChatParameterType(int param0, byte param1) {
         QuickChatParameterType[] var2;
         int var3;
         int var4;

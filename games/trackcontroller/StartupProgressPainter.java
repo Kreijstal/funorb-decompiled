@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fb {
+final class StartupProgressPainter {
     static int field_a;
     static Archive field_b;
 
@@ -65,12 +65,12 @@ final class fb {
               var9.setColor(java.awt.Color.white);
               var9.drawString(param3, var7 + (304 - param3.length() * 6) / 2, 22 + var8);
             }
-            if (null == fk.field_c) {
+            if (null == InterfaceFontAndSpriteResources.field_c) {
               return;
             }
             var9.setFont(SpriteBackedButtonRenderer.field_s);
             var9.setColor(java.awt.Color.white);
-            var9.drawString(fk.field_c, AccountCreationResultPanel.field_pb / 2 - 6 * fk.field_c.length() / 2, wf.field_b / 2 - 26);
+            var9.drawString(InterfaceFontAndSpriteResources.field_c, AccountCreationResultPanel.field_pb / 2 - 6 * InterfaceFontAndSpriteResources.field_c.length() / 2, wf.field_b / 2 - 26);
             return;
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -104,7 +104,7 @@ final class fb {
           param1.removeMouseMotionListener(ConfirmedEmailAvailabilityValidator.mouseHandler);
           param1.removeFocusListener(ConfirmedEmailAvailabilityValidator.mouseHandler);
           if (param0 >= -99) {
-            fb.resetStaticState(-114);
+            StartupProgressPainter.resetStaticState(-114);
           }
           ContentTransitionDialog.liveMouseButton = 0;
         } catch (RuntimeException runtimeException) {

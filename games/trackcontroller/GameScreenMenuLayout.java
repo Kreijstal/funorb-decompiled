@@ -140,10 +140,10 @@ final class GameScreenMenuLayout {
           kf.field_c = param1.readUnsignedShort((byte) -126) << 5;
           var2_int = param1.readUnsignedByte(16383);
           kf.field_c = kf.field_c + (var2_int >> 3);
-          ai.field_d = 1835008 & var2_int << 18;
-          ai.field_d = ai.field_d + (param1.readUnsignedShort((byte) -97) << 2);
+          FrameTimingAndBoardControlState.field_d = 1835008 & var2_int << 18;
+          FrameTimingAndBoardControlState.field_d = FrameTimingAndBoardControlState.field_d + (param1.readUnsignedShort((byte) -97) << 2);
           var2_intLifetime1 = param1.readUnsignedByte(param0 ^ 16369);
-          ai.field_d = ai.field_d + (var2_intLifetime1 >> 6);
+          FrameTimingAndBoardControlState.field_d = FrameTimingAndBoardControlState.field_d + (var2_intLifetime1 >> 6);
           fe.field_Q = 2064384 & var2_intLifetime1 << 15;
           fe.field_Q = fe.field_Q + (param1.readUnsignedByte(16383) << 7);
           if (param0 != 14) {

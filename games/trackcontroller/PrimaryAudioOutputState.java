@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sb {
+final class PrimaryAudioOutputState {
     static AudioOutput field_b;
     static long field_a;
     private static String field_z;
@@ -9,7 +9,7 @@ final class sb {
     public static void clearStaticReferences(byte param0) {
         field_b = null;
         if (param0 <= 102) {
-          sb.clearStaticReferences((byte) 86);
+          PrimaryAudioOutputState.clearStaticReferences((byte) 86);
         }
     }
 

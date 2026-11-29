@@ -44,8 +44,8 @@ class UiWidget extends IntrusiveNode {
           var9 = new PacketBuffer(param1);
           var3 = var9.readUnsignedByte(16383);
           var4 = var9.readInt((byte) 113);
-          if (0 <= var4 && (he.field_b == 0 ||
-            !(var4 > he.field_b))) {
+          if (0 <= var4 && (MenuLevelViews.field_b == 0 ||
+            !(var4 > MenuLevelViews.field_b))) {
             if (param0 > -115) {
               stackIn_7_0 = (byte[]) null;
               return stackIn_7_0;
@@ -57,15 +57,15 @@ class UiWidget extends IntrusiveNode {
               return stackIn_10_0;
             }
             var5 = var9.readInt((byte) 113);
-            if (0 <= var5 && (he.field_b == 0 ||
-              !(he.field_b < var5))) {
+            if (0 <= var5 && (MenuLevelViews.field_b == 0 ||
+              !(MenuLevelViews.field_b < var5))) {
               var6 = new byte[var5];
               if (1 == var3) {
                 Bzip2Decompressor.decompress(var6, var5, param1, var4, 9);
               } else {
-                var7 = bd.field_b;
+                var7 = QuickChatMenuResources.field_b;
                 synchronized (var7) {
-                  bd.field_b.decompress((byte) 28, var6, var9);
+                  QuickChatMenuResources.field_b.decompress((byte) 28, var6, var9);
                 }
               }
               stackIn_24_0 = var6;
@@ -142,7 +142,7 @@ class UiWidget extends IntrusiveNode {
         if (param1) {
           if (NodeHashTableIterator.field_c != 0 &&
             var5 != 0) {
-            this.handleWheel(kf.mouseX, param3, NodeHashTableIterator.field_c, param0, fg.mouseY, this, (byte) 127);
+            this.handleWheel(kf.mouseX, param3, NodeHashTableIterator.field_c, param0, MouseYAndWeekdayNames.mouseY, this, (byte) 127);
           }
           if (uk.clickButton != 0) {
             if (!this.pointerPressed(this, ArchiveSourceManager.clickY, ContentTransitionDialog.clickX, uk.clickButton, 0, param0, param3)) {
@@ -155,7 +155,7 @@ class UiWidget extends IntrusiveNode {
           }
           if (0 == SecondaryNodeDeque.mouseButton &&
             EmailLoginCredentials.field_h != 0) {
-            this.pointerReleased(this, false, fg.mouseY, param3, kf.mouseX, param0);
+            this.pointerReleased(this, false, MouseYAndWeekdayNames.mouseY, param3, kf.mouseX, param0);
             var6 = rf.field_e;
             if (var6 != null) {
               if (var6.field_l instanceof WidgetDropListener) {
@@ -268,7 +268,7 @@ class UiWidget extends IntrusiveNode {
           if (param2 != -124) {
             return;
           }
-          var5_int = this.containsPointer(param1, param0, kf.mouseX, false, fg.mouseY) ? 1 : 0;
+          var5_int = this.containsPointer(param1, param0, kf.mouseX, false, MouseYAndWeekdayNames.mouseY) ? 1 : 0;
           if (var5_int != (this.field_q ? 1 : 0)) {
             stackIn_7_1 = (var5_int != 0);
             this.field_q = stackIn_7_1;

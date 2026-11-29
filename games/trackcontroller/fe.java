@@ -34,7 +34,7 @@ final class fe extends ButtonWidget {
         }
     }
 
-    final static void a(boolean param0, MidiFile param1, int param2) {
+    final static void playMidiScore(boolean param0, MidiFile param1, int param2) {
         try {
           kg.a(param0, (byte) 116, param2, param1);
         } catch (RuntimeException runtimeException) {
@@ -117,25 +117,25 @@ final class fe extends ButtonWidget {
           var11 = var9;
           var3 = var11.readUnsignedByte(param0 - 13961);
           var11.beginBitAccess((byte) 31);
-          lg.field_d = WeightedObjectCache.decodeLogoMaterialTable(12, var11);
+          LogoMaterialsAndBase37Alphabet.field_d = WeightedObjectCache.decodeLogoMaterialTable(12, var11);
           if (param0 != 30344) {
             var8 = (MidiFile) null;
-            fe.a(true, (MidiFile) null, -7);
+            fe.playMidiScore(true, (MidiFile) null, -7);
           }
-          ef.field_a = new Model[var3];
-          kc.field_c = new int[var3][];
+          StartupLogoModels.field_a = new Model[var3];
+          AchievementResponsesAndAudioSettings.field_c = new int[var3][];
           for (var4 = 0; var4 < var3; var4++) {
-            ef.field_a[var4] = GuestPlayConfirmationForm.decodePackedLogoMesh(var9, false);
+            StartupLogoModels.field_a[var4] = GuestPlayConfirmationForm.decodePackedLogoMesh(var9, false);
           }
           var11.endBitAccess((byte) -106);
           var10 = 0;
           var4Lifetime1 = var10;
           while (var10 < var3) {
-            var5 = ef.field_a[var10];
+            var5 = StartupLogoModels.field_a[var10];
             var5.scaleVertices(6, 1, (byte) 117, 6, 6);
             var5.ensureMeshBounds(param0 - 15642);
             var6 = new int[]{var5.field_u + var5.field_i >> 1, var5.field_p + var5.field_n >> 1, var5.field_k + var5.field_w >> 1};
-            kc.field_c[var10] = var6;
+            AchievementResponsesAndAudioSettings.field_c[var10] = var6;
             var5.translateVertices(-var6[2], (byte) 123, -var6[0], -var6[1]);
             var10++;
           }

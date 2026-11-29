@@ -8,17 +8,17 @@ final class p {
         if (param0 != 25) {
           field_a = (BitmapFont) null;
           if (null == AlphaWidgetContainer.field_E) {
-            if (null == ib.field_e) {
+            if (null == GameScreenState.field_e) {
               rf.a(true);
               return;
             }
-            ib.field_e.freezeNormalProgressAnimation((byte) 50);
+            GameScreenState.field_e.freezeNormalProgressAnimation((byte) 50);
             rf.a(true);
             return;
           }
           AlphaWidgetContainer.field_E.snapAndPruneDialogs(-113);
-          if (null != ib.field_e) {
-            ib.field_e.freezeNormalProgressAnimation((byte) 50);
+          if (null != GameScreenState.field_e) {
+            GameScreenState.field_e.freezeNormalProgressAnimation((byte) 50);
             rf.a(true);
             return;
           }
@@ -27,19 +27,19 @@ final class p {
         }
         if (null != AlphaWidgetContainer.field_E) {
           AlphaWidgetContainer.field_E.snapAndPruneDialogs(-113);
-          if (null == ib.field_e) {
+          if (null == GameScreenState.field_e) {
             rf.a(true);
             return;
           }
-          ib.field_e.freezeNormalProgressAnimation((byte) 50);
+          GameScreenState.field_e.freezeNormalProgressAnimation((byte) 50);
           rf.a(true);
           return;
         }
-        if (null == ib.field_e) {
+        if (null == GameScreenState.field_e) {
           rf.a(true);
           return;
         }
-        ib.field_e.freezeNormalProgressAnimation((byte) 50);
+        GameScreenState.field_e.freezeNormalProgressAnimation((byte) 50);
         rf.a(true);
     }
 

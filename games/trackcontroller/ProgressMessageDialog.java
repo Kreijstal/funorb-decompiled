@@ -42,11 +42,11 @@ class ProgressMessageDialog extends ContentTransitionDialog implements ButtonLis
               if (!this.field_hb) {
                 stackIn_16_2 = LevelData.field_p;
               } else {
-                stackIn_16_2 = ib.field_c;
+                stackIn_16_2 = GameScreenState.field_c;
               }
               ((DialogMessagePane) (Object) stackIn_15_0).addActionButton(stackIn_15_1, stackIn_16_2, -1);
             } else {
-              var6.addListenerButton(param2 ^ 4, (WidgetEventListener) (this), ib.field_c);
+              var6.addListenerButton(param2 ^ 4, (WidgetEventListener) (this), GameScreenState.field_c);
             }
           } else {
             var6.addActionButton(param2 - 17030, PendingProgressSubmission.field_r, 11);

@@ -256,7 +256,7 @@ final class RichTextLayout extends TextLayout {
           SecondaryNodeQueueWithCursor.pushSpriteRasterTarget((byte) 124, var1);
           RasterProjectionViewport.syncViewportToRasterClip();
           SoftwareRasterizer.clearRaster();
-          fb.field_a = 0;
+          StartupProgressPainter.field_a = 0;
           PacketBuffer.a((byte) -108);
           var2 = var1.copy();
           if (param0 <= 81) {

@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ef {
+final class StartupLogoModels {
     static Model[] field_a;
     static ud field_b;
 
-    final static void a(GameStringTable param0, int param1, int param2) {
+    final static void writeQueuedValuePacket(GameStringTable param0, int param1, int param2) {
         BitPacketBuffer var3 = LevelView.field_C;
         var3.writeCipheredByte(param1, 7);
         if (param2 != 10) {

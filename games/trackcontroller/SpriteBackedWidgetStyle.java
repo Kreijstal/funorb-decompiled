@@ -40,7 +40,7 @@ final class SpriteBackedWidgetStyle {
         RuntimeException var6_ref = null;
         int var7 = 0;
         try {
-          cl.a(this.field_i, param0 + param2.field_p, param2.field_u, param2.field_m + param1, param2.field_x, 4);
+          NineSliceFramePainter.drawNineSliceFrame(this.field_i, param0 + param2.field_p, param2.field_u, param2.field_m + param1, param2.field_x, 4);
           if (null != this.field_g) {
             var6_int = this.field_h + param0 + param2.field_p;
             if (1 == param4.field_f) {
@@ -263,21 +263,21 @@ final class SpriteBackedWidgetStyle {
               stackIn_32_0 = -1;
             }
             var20 = stackIn_32_0;
-            if (lg.field_d != null &&
+            if (LogoMaterialsAndBase37Alphabet.field_d != null &&
               null != param7.field_e &&
               param7.field_e.length > var14Lifetime1 &&
               param7.field_e[var14Lifetime1] != -1 &&
-              param7.field_e[var14Lifetime1] < lg.field_d.length) {
-              stackIn_39_0 = lg.field_d[param7.field_e[var14Lifetime1]];
+              param7.field_e[var14Lifetime1] < LogoMaterialsAndBase37Alphabet.field_d.length) {
+              stackIn_39_0 = LogoMaterialsAndBase37Alphabet.field_d[param7.field_e[var14Lifetime1]];
             } else {
               stackIn_39_0 = null;
             }
             var21 = stackIn_39_0;
-            var22 = qa.field_b[var15Lifetime1];
+            var22 = ProjectedVertexXCoordinates.field_b[var15Lifetime1];
             var23 = PasswordValidator.field_r[var15Lifetime1];
-            var24 = qa.field_b[var16];
+            var24 = ProjectedVertexXCoordinates.field_b[var16];
             var25 = PasswordValidator.field_r[var16];
-            var26 = qa.field_b[var17];
+            var26 = ProjectedVertexXCoordinates.field_b[var17];
             var27 = PasswordValidator.field_r[var17];
             if (var18 == var19 &&
               var20 == var19) {
@@ -434,7 +434,7 @@ final class SpriteBackedWidgetStyle {
             BufferedSocket.field_a[var2] = 0L;
           }
           for (var2Lifetime1 = 0; var2Lifetime1 < 32; var2Lifetime1++) {
-            ai.field_g[var2Lifetime1] = 0L;
+            FrameTimingAndBoardControlState.field_g[var2Lifetime1] = 0L;
           }
           DebouncedFieldValidator.field_f = 0;
         } catch (RuntimeException runtimeException) {

@@ -85,7 +85,7 @@ abstract class GameShell extends GameApplet {
                   GameScreenMenuLayout.handleProgressResponsePacket((byte) -53);
                 }
               } else {
-                kc.handleAchievementResponsePacket(-107);
+                AchievementResponsesAndAudioSettings.handleAchievementResponsePacket(-107);
               }
             }
           }
@@ -154,7 +154,7 @@ abstract class GameShell extends GameApplet {
             DualLinkNode.resendPendingByteArrayWrites(4, 6);
           }
           if (kb.field_f[6]) {
-            cl.a(7, 7);
+            NineSliceFramePainter.resendPendingBytePairRequests(7, 7);
           }
           if (kb.field_f[8]) {
             vb.a(-114);
@@ -172,7 +172,7 @@ abstract class GameShell extends GameApplet {
         int var4 = ConfirmedEmailAvailabilityValidator.field_o - 1;
         byte[] var5 = new byte[var4];
         HyperlinkRenderer.field_a.readCipheredBytes(var4, false, 0, var5);
-        ib.openExternalUrl(var3 != 0, ta.decodeCp1252Bytes(32200, var5), CachedArchiveSource.b((byte) 77), (byte) -25);
+        GameScreenState.openExternalUrl(var3 != 0, ta.decodeCp1252Bytes(32200, var5), CachedArchiveSource.b((byte) 77), (byte) -25);
     }
 
     final void configureGamePacketTypes(int param0, boolean param1, boolean param2, boolean param3, boolean param4) {
@@ -218,7 +218,7 @@ abstract class GameShell extends GameApplet {
 
     private final void readSessionCookieUpdate(int param0) {
         String var2 = PendingHighscoreSubmission.readSessionCookiePacketValue((byte) 107);
-        kc.writeAppletSessionCookie(CachedArchiveSource.b((byte) 77), 1263, var2);
+        AchievementResponsesAndAudioSettings.writeAppletSessionCookie(CachedArchiveSource.b((byte) 77), 1263, var2);
         if (param0 != 3) {
           this.initializeFramework(false, -56, 125, -69, 16, (byte) -87, 69, 98);
         }
@@ -255,7 +255,7 @@ abstract class GameShell extends GameApplet {
               if (0 == LoginPanel.field_N) {
                 discarded$1 = this.processAccountUiActions(true, false, false);
               } else {
-                od.a((byte) -105, NodeHashTableIterator.field_c);
+                od.pollAccountDialogInput((byte) -105, NodeHashTableIterator.field_c);
               }
             }
           }
@@ -376,7 +376,7 @@ abstract class GameShell extends GameApplet {
             stackIn_16_0 = this.field_B;
             stackIn_16_1 = GuestPlayConfirmationForm.getPendingRegistrationOptIn(-4409);
             stackIn_17_2 = (param0) ? false : true;
-            var5_intLifetime1 = GameServiceMode.pollAccountCreation(stackIn_16_0, stackIn_16_1, SliderWidget.getLoginPasswordText(stackIn_17_2), GameApplet.c(6), EmailFormatValidator.h(0), gj.a((byte) -119), 0);
+            var5_intLifetime1 = GameServiceMode.pollAccountCreation(stackIn_16_0, stackIn_16_1, SliderWidget.getLoginPasswordText(stackIn_17_2), GameApplet.c(6), EmailFormatValidator.h(0), LevelCatalog.getPendingRegistrationAge((byte) -119), 0);
             if (var5_intLifetime1 != -1) {
               AlphaWidgetContainer.a(TextHotspotBounds.field_t, ca.field_a, var5_intLifetime1, (byte) 113);
               TextHotspotBounds.field_t = null;
@@ -384,9 +384,9 @@ abstract class GameShell extends GameApplet {
             }
           }
           if (var4 == 3) {
-            if (-1 != gj.field_c &&
-              gj.field_c != 0) {
-              gj.field_c = -1;
+            if (-1 != LevelCatalog.field_c &&
+              LevelCatalog.field_c != 0) {
+              LevelCatalog.field_c = -1;
               jb.a(true);
             }
             if (!param1) {
@@ -441,11 +441,11 @@ abstract class GameShell extends GameApplet {
           }
           if (13 == var4) {
             try {
-              if (null == he.field_c) {
-                he.field_c = new AsyncUrlDownload(rg.field_c, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+              if (null == MenuLevelViews.field_c) {
+                MenuLevelViews.field_c = new AsyncUrlDownload(rg.field_c, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (he.field_c.pollDownloadCompletion((byte) 77)) {
-                var12 = he.field_c.getDownloadedResponse(-5);
+              if (MenuLevelViews.field_c.pollDownloadCompletion((byte) 77)) {
+                var12 = MenuLevelViews.field_c.getDownloadedResponse(-5);
                 if (var12 == null) {
                   var9 = (String) null;
                   LoginCredentials.onCountryListResponse((String) null, (byte) 110);
@@ -453,7 +453,7 @@ abstract class GameShell extends GameApplet {
                   var7 = ka.decodeCp1252String(0, -129, var12.payload, var12.position);
                   LoginCredentials.onCountryListResponse(var7, (byte) 92);
                 }
-                he.field_c = null;
+                MenuLevelViews.field_c = null;
               }
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -461,7 +461,7 @@ abstract class GameShell extends GameApplet {
               WeightedObjectCache.reportClientError((Throwable) ((Object) var5), 0, "S1");
               var10 = (String) null;
               LoginCredentials.onCountryListResponse((String) null, (byte) 42);
-              he.field_c = null;
+              MenuLevelViews.field_c = null;
             }
           }
           if (!param0) {
@@ -515,7 +515,7 @@ abstract class GameShell extends GameApplet {
         if (LoginPanel.field_N != 11) {
           return var2;
         }
-        if (gj.field_c != 0) {
+        if (LevelCatalog.field_c != 0) {
           return var2;
         }
         ActiveLevel.finishAccountRequest(-128);
@@ -581,34 +581,34 @@ abstract class GameShell extends GameApplet {
             ProgressDialog.field_eb = 15000L + ChatHistoryUpdates.correctedCurrentTimeMillis(false);
           }
         }
-        if (-1 == gj.field_c ||
-          0 == gj.field_c) {
-          stackIn_24_0 = (-1 != gj.field_c) ? 0 : 1;
+        if (-1 == LevelCatalog.field_c ||
+          0 == LevelCatalog.field_c) {
+          stackIn_24_0 = (-1 != LevelCatalog.field_c) ? 0 : 1;
           var4Lifetime1 = stackIn_24_0;
-          gj.field_c = ClientException.b((byte) 104);
+          LevelCatalog.field_c = ClientException.b((byte) 104);
           if (var4Lifetime1 != 0 &&
-            gj.field_c == 0 &&
+            LevelCatalog.field_c == 0 &&
             LoginPanel.field_N == 11 &&
             !IntrusiveNode.isGameSessionConnected(76)) {
             ActiveLevel.finishAccountRequest(-96);
           }
-          if (gj.field_c != -1 &&
-            gj.field_c != 0) {
+          if (LevelCatalog.field_c != -1 &&
+            LevelCatalog.field_c != 0) {
             ProgressDialog.field_eb = 15000L + ChatHistoryUpdates.correctedCurrentTimeMillis(false);
           }
         }
-        if (gj.field_c != -1 &&
-          gj.field_c != 0) {
+        if (LevelCatalog.field_c != -1 &&
+          LevelCatalog.field_c != 0) {
           if (AlphaWidgetContainer.field_I >= 10) {
             if (LoginPanel.field_N >= 10) {
               SecondaryNodeDequeIterator.a(-28717);
-              if (gj.field_c != 3) {
-                if (gj.field_c != 4) {
-                  if (2 != gj.field_c) {
-                    if (gj.field_c != 5) {
+              if (LevelCatalog.field_c != 3) {
+                if (LevelCatalog.field_c != 4) {
+                  if (2 != LevelCatalog.field_c) {
+                    if (LevelCatalog.field_c != 5) {
                       AccountNameAvailabilityValidator.a(-107, 256, RichTextWidget.field_J);
                     } else {
-                      AccountNameAvailabilityValidator.a(-91, 5, ak.field_a);
+                      AccountNameAvailabilityValidator.a(-91, 5, CommonInterfaceAssets.field_a);
                     }
                   } else {
                     AccountNameAvailabilityValidator.a(-71, 256, ResizableModalDialog.field_I);
@@ -622,12 +622,12 @@ abstract class GameShell extends GameApplet {
               PcmSoundEffectVolumeEntry.field_i = true;
             }
           } else {
-            if (3 != gj.field_c) {
-              if (gj.field_c == 4) {
+            if (3 != LevelCatalog.field_c) {
+              if (LevelCatalog.field_c == 4) {
                 this.showErrorPage("js5io", (byte) 100);
               } else {
-                if (2 != gj.field_c) {
-                  if (5 == gj.field_c) {
+                if (2 != LevelCatalog.field_c) {
+                  if (5 == LevelCatalog.field_c) {
                     this.showErrorPage("outofdate", (byte) 100);
                   } else {
                     this.showErrorPage("js5connect", (byte) 100);
@@ -641,18 +641,18 @@ abstract class GameShell extends GameApplet {
             }
           }
         }
-        if ((gj.field_c != -1 &&
-          0 != gj.field_c ||
+        if ((LevelCatalog.field_c != -1 &&
+          0 != LevelCatalog.field_c ||
           IntrusiveNode.isGameSessionConnected(124)) &&
           ProgressDialog.field_eb <= ChatHistoryUpdates.correctedCurrentTimeMillis(false)) {
           PcmSoundEffectVolumeEntry.field_i = false;
-          if (-1 != gj.field_c &&
-            gj.field_c != 0) {
-            gj.field_c = -1;
+          if (-1 != LevelCatalog.field_c &&
+            LevelCatalog.field_c != 0) {
+            LevelCatalog.field_c = -1;
             jb.a(true);
           }
         }
-        if (gj.field_c == 0 &&
+        if (LevelCatalog.field_c == 0 &&
           !IntrusiveNode.isGameSessionConnected(38)) {
           GrowableIntArray.field_i = false;
         }
@@ -662,12 +662,12 @@ abstract class GameShell extends GameApplet {
         }
         if (AlphaWidgetContainer.field_I == 1) {
           if (ModalDialog.field_F != 0) {
-            HuffmanTextDecoder.field_b = GameScreenMenuLayout.openGameResourceArchive(tf.field_a, (byte) -70);
+            HuffmanTextDecoder.field_b = GameScreenMenuLayout.openGameResourceArchive(EmailAndRasterSupport.field_a, (byte) -70);
           }
           PendingByteArrayWrite.field_i = WeightedObjectCacheEntry.createConfiguredArchive(MeshMaterial.field_c, 98, false, 1, true);
           MidiVoice.field_x = WeightedObjectCacheEntry.createConfiguredArchive(rf.field_b, 98, false, 1, true);
-          SingleChildWidgetContainer.field_G = WeightedObjectCacheEntry.createConfiguredArchive(fk.field_b, 98, false, 1, true);
-          fb.field_b = MidiVoice.field_x;
+          SingleChildWidgetContainer.field_G = WeightedObjectCacheEntry.createConfiguredArchive(InterfaceFontAndSpriteResources.field_b, 98, false, 1, true);
+          StartupProgressPainter.field_b = MidiVoice.field_x;
           RichTextWidget.field_L = PendingByteArrayWrite.field_i;
           AlphaWidgetContainer.field_I = 2;
         }
@@ -693,7 +693,7 @@ abstract class GameShell extends GameApplet {
           RasterBuffer.tryLoadAllArchiveGroups(-25, SingleChildWidgetContainer.field_G)) {
           AccountServiceResult.clearLoadingBarResources((byte) -98);
           LevelGrid.checkResetGuard((byte) -51);
-          SpriteBackedWidgetStyle.field_k = gj.field_a;
+          SpriteBackedWidgetStyle.field_k = LevelCatalog.field_a;
           BufferedSocket.field_d = false;
           IntHashTable.a(PackedTrackCellDirection.field_i, PendingByteArrayWrite.field_i, MidiVoice.field_x, SingleChildWidgetContainer.field_G, -28484);
           if (StripedProgressWidget.field_B ||
@@ -704,7 +704,7 @@ abstract class GameShell extends GameApplet {
             jb.a(stackIn_100_0, stackIn_101_1, stackIn_104_2, 0);
           }
           if (jb.field_a) {
-            kf.a(4);
+            kf.showProgressDialogAndSetAction(4);
           }
           if (null == MatchingFieldValidator.field_n) {
             MatchingFieldValidator.field_n = ResizableModalDialog.q(11782);
@@ -779,14 +779,14 @@ abstract class GameShell extends GameApplet {
         }
         uj.initializeGameConnectionState(this.field_t, this.field_w, this.field_p, param3, 5000, this.field_o, this.field_u, 5000, true, rg.field_c, param0, ModalDialog.field_F, this.field_q, this.field_r);
         FrameTimer.initializeArchiveServices(this.field_u, rg.field_c, ModalDialog.field_F, this.field_q, this.field_t, this.field_o, param3, 101, this.field_p);
-        kf.a(false);
-        WidgetThemeAndTooltipStyle.field_l = lg.createMouseWheelInput(124);
+        kf.configureClientKeyCodeTable(false);
+        WidgetThemeAndTooltipStyle.field_l = LogoMaterialsAndBase37Alphabet.createMouseWheelInput(124);
         DelegatingCanvas.attachCanvasInputListeners(true, QuickChatPhraseCache.field_f);
         rf.field_b = param4;
         MeshMaterial.field_c = param1;
-        fk.field_b = param6;
+        InterfaceFontAndSpriteResources.field_b = param6;
         SecondaryNodeDeque.field_b = param2;
-        tf.field_a = param7;
+        EmailAndRasterSupport.field_a = param7;
         this.initializePacketLengths(param5 - 9168);
         PendingAchievementQuery.clearClientFeatureFlags(-31574);
     }

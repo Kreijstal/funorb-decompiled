@@ -7,7 +7,7 @@ final class ud {
 
     final static int a(byte param0, int param1) {
         int var2 = 108 / ((param0 + 15) / 39);
-        if (0 != (e.field_a[param1] & 41)) {
+        if (0 != (TrackConnectionMasks.field_a[param1] & 41)) {
           return 512;
         }
         if (param1 != 15) {

@@ -7,8 +7,8 @@ final class ChatHistoryUpdates {
     static String field_a;
 
     final static String getHoveredTooltipText(int param0) {
-        if (!MenuSelectionState.field_j && ModalDialogHost.field_H >= ib.field_d &&
-          !(PendingReflectionCheck.field_r + ib.field_d <= ModalDialogHost.field_H)) {
+        if (!MenuSelectionState.field_j && ModalDialogHost.field_H >= GameScreenState.field_d &&
+          !(PendingReflectionCheck.field_r + GameScreenState.field_d <= ModalDialogHost.field_H)) {
           return ClientException.field_f;
         }
         if (param0 == 32) {
@@ -78,14 +78,14 @@ final class ChatHistoryUpdates {
         if (param0 <= 10) {
           ChatHistoryUpdates.lowerVolumeToPreviousStep(-17);
         }
-        if (kc.field_b <= 32) {
-          qd.a(false, 0);
+        if (AchievementResponsesAndAudioSettings.field_b <= 32) {
+          qd.setMusicVolume(false, 0);
         } else {
-          var1 = kc.field_b % 32;
+          var1 = AchievementResponsesAndAudioSettings.field_b % 32;
           if (var1 == 0) {
             var1 = 32;
           }
-          qd.a(false, kc.field_b - var1);
+          qd.setMusicVolume(false, AchievementResponsesAndAudioSettings.field_b - var1);
         }
     }
 

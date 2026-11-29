@@ -21,7 +21,7 @@ final class RankingResponseHandler {
             try {
               var3 = new java.net.URL(param1.getCodeBase(), param0);
               var3 = AlternateBase37LoginCredentials.applySessionOverridesToUrl(param1, var3, false);
-              ib.openExternalUrl(true, var3.toString(), param1, (byte) -25);
+              GameScreenState.openExternalUrl(true, var3.toString(), param1, (byte) -25);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3_ref = (Exception) (Object) decompiledCaughtException;
@@ -119,9 +119,9 @@ final class RankingResponseHandler {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               GameScreenMenuLayout.readPackedScoreRow(14, var15);
               if (var6_intLifetime1 == 0) {
-                ArchiveLoadingStage.appendRankingWorkspaceRow(kf.field_c, var6_intLifetime1, ai.field_d, fe.field_Q, LoginCredentialKind.field_a, -733);
+                ArchiveLoadingStage.appendRankingWorkspaceRow(kf.field_c, var6_intLifetime1, FrameTimingAndBoardControlState.field_d, fe.field_Q, LoginCredentialKind.field_a, -733);
               } else {
-                ArchiveLoadingStage.appendRankingWorkspaceRow(kf.field_c, var6_intLifetime1, ai.field_d, fe.field_Q, LoginCredentialKind.field_a, -733);
+                ArchiveLoadingStage.appendRankingWorkspaceRow(kf.field_c, var6_intLifetime1, FrameTimingAndBoardControlState.field_d, fe.field_Q, LoginCredentialKind.field_a, -733);
               }
             }
             SecondaryNodeHashTableWithCursor.a(0, var5);
@@ -134,11 +134,11 @@ final class RankingResponseHandler {
               var11 = ValidatedTextField.field_Y[var9];
               var6[0][var10] = Model.field_C[var11];
               var19[0][var10 * 4] = SpriteState.field_u[var11];
-              var19[0][1 + 4 * var10] = ii.field_q[var11];
+              var19[0][1 + 4 * var10] = TrackTileSprites.field_q[var11];
               var19[0][4 * var10 + 2] = qf.field_a[var11];
               var19[0][3 + var10 * 4] = SpriteBackedWidgetStyle.field_b[var11];
               if (TextLayout.matchesLocalDisplayName(false, Model.field_C[var11]) &&
-                qf.field_a[var11] + ii.field_q[var11] + SpriteBackedWidgetStyle.field_b[var11] == 0) {
+                qf.field_a[var11] + TrackTileSprites.field_q[var11] + SpriteBackedWidgetStyle.field_b[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -152,11 +152,11 @@ final class RankingResponseHandler {
               var11Lifetime1 = ValidatedTextField.field_Y[var9Lifetime1 + var5];
               var6[1][var14] = Model.field_C[var11Lifetime1];
               var19[1][4 * var14] = SpriteState.field_u[var11Lifetime1];
-              var19[1][var14 * 4 + 1] = ii.field_q[var11Lifetime1];
+              var19[1][var14 * 4 + 1] = TrackTileSprites.field_q[var11Lifetime1];
               var19[1][2 + var14 * 4] = qf.field_a[var11Lifetime1];
               var19[1][var14 * 4 + 3] = SpriteBackedWidgetStyle.field_b[var11Lifetime1];
               if (TextLayout.matchesLocalDisplayName(false, Model.field_C[var11Lifetime1]) &&
-                qf.field_a[var11Lifetime1] + ii.field_q[var11Lifetime1] + SpriteBackedWidgetStyle.field_b[var11Lifetime1] == 0) {
+                qf.field_a[var11Lifetime1] + TrackTileSprites.field_q[var11Lifetime1] + SpriteBackedWidgetStyle.field_b[var11Lifetime1] == 0) {
                 var6[1][var14] = null;
                 var14--;
               }

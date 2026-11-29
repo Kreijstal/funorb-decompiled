@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ak {
+final class CommonInterfaceAssets {
     static String field_a;
     static int field_b;
     static String field_c;
 
-    final static void a(Archive param0, int param1) {
+    final static void loadLogoJingle(Archive param0, int param1) {
         VorbisDecoder var2 = null;
         try {
           if (param1 != 4) {
@@ -28,7 +28,7 @@ final class ak {
         field_c = null;
     }
 
-    final static void a(Archive param0, Archive param1, Archive param2, int param3) {
+    final static void loadCommonInterfaceAssets(Archive param0, Archive param1, Archive param2, int param3) {
         Sprite var17 = null;
         IndexedSprite[] var5 = null;
         IndexedSprite[][] var6 = null;
@@ -47,12 +47,12 @@ final class ak {
         int var8Lifetime1;
         int var9Lifetime1;
         try {
-          FrameTimer.field_a = ib.loadNamedSpriteFrames(10, "commonui", param1, "frame_top");
-          kf.field_d = ib.loadNamedSpriteFrames(10, "commonui", param1, "frame_bottom");
+          FrameTimer.field_a = GameScreenState.loadNamedSpriteFrames(10, "commonui", param1, "frame_top");
+          kf.field_d = GameScreenState.loadNamedSpriteFrames(10, "commonui", param1, "frame_bottom");
           MusicPatchPcmStream.field_n = ab.a("commonui", -15383, "jagex_logo_grey", param1);
-          BufferedCacheFile.field_l = ib.loadNamedSpriteFrames(10, "commonui", param1, "button");
+          BufferedCacheFile.field_l = GameScreenState.loadNamedSpriteFrames(10, "commonui", param1, "button");
           TrackController.field_D = uj.loadNamedRgbSpriteFrames("validation", param1, (byte) -109, "commonui");
-          fk.field_a = (BitmapFont) ((Object) LoginIdentifier.loadPaletteBitmapFontByName(param2, "arezzo12", param1, "commonui", 1));
+          InterfaceFontAndSpriteResources.field_a = (BitmapFont) ((Object) LoginIdentifier.loadPaletteBitmapFontByName(param2, "arezzo12", param1, "commonui", 1));
           RankingResponseHandler.field_c = (BitmapFont) ((Object) LoginIdentifier.loadPaletteBitmapFontByName(param2, "arezzo14", param1, "commonui", 1));
           p.field_a = (BitmapFont) ((Object) LoginIdentifier.loadPaletteBitmapFontByName(param2, "arezzo14bold", param1, "commonui", 1));
           var17 = new Sprite(param0.getFileByName("button.gif", -1, ""), (java.awt.Component) ((Object) QuickChatPhraseCache.field_f));

@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class he {
+final class MenuLevelViews {
     static Random field_e;
     static int field_d;
     static int field_b;
@@ -11,7 +11,7 @@ final class he {
     static AsyncUrlDownload field_c;
     static LevelView[] field_f;
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void setPopupMenuGeometry(int param0, int param1, int param2, int param3) {
         AccountNameValidationResult.field_a = param3;
         if (param1 != 0) {
           field_d = -71;

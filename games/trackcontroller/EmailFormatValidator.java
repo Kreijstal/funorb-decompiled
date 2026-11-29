@@ -52,7 +52,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (var3_int != 0) {
             return TrackController.field_G;
           }
-          stackIn_9_0 = ef.field_b;
+          stackIn_9_0 = StartupLogoModels.field_b;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -88,7 +88,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (param1 != 426) {
             field_m = (GameServiceMode) null;
           }
-          if (this.getValidationStatus(-124, param0) != ef.field_b) {
+          if (this.getValidationStatus(-124, param0) != StartupLogoModels.field_b) {
             stackIn_6_0 = DiskArchiveStore.field_a;
             return stackIn_6_0;
           }

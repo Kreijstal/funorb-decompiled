@@ -107,7 +107,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     public final ud getValidationStatus(byte param0) {
         if (this.hasMissingInput(24685)) {
-          return c.field_a;
+          return AccountNameValidationFactory.field_a;
         }
         if (!(ChatHistoryUpdates.correctedCurrentTimeMillis(false) >= this.field_b + 350L)) {
           return DiskArchiveRequest.field_x;

@@ -40,7 +40,7 @@ final class MenuSelectionState {
     }
 
     final void updateSelectionFromPointer(int param0, int param1, int param2, boolean param3, int param4) {
-        int var6 = this.findMenuRowAt(param1, fg.mouseY, param4, -85, param0, param2, kf.mouseX);
+        int var6 = this.findMenuRowAt(param1, MouseYAndWeekdayNames.mouseY, param4, -85, param0, param2, kf.mouseX);
         int var7 = this.findMenuRowAt(param1, ArchiveSourceManager.clickY, param4, -85, param0, param2, ContentTransitionDialog.clickX);
         if (!param3) {
           this.updateMenuSelection(-126, var6, var7);
@@ -343,7 +343,7 @@ final class MenuSelectionState {
         } else {
           if (0 >= this.field_k) {
             this.field_m = this.field_l;
-            this.field_k = f.field_a;
+            this.field_k = AppletEventSupport.field_a;
           }
           this.field_k = this.field_k - 1;
           if (uk.clickButton == 0) {

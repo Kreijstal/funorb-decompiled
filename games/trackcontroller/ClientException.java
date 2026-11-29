@@ -101,7 +101,7 @@ final class ClientException extends RuntimeException {
             if (var4 == -2) {
               var6 = Integer.toString(var2);
             }
-            var7Lifetime1 = ib.measureSelectedFontTextWidth(!(var4 < 0), 10, var6);
+            var7Lifetime1 = GameScreenState.measureSelectedFontTextWidth(!(var4 < 0), 10, var6);
             var8Lifetime1 = GuestPlayConfirmationForm.field_F - (var7Lifetime1 >> 1);
             if (0 <= var4) {
               var1_int = var1_int + NineSliceFrame.field_e;
@@ -117,7 +117,7 @@ final class ClientException extends RuntimeException {
               var1_int = var1_int + AlternateBase37LoginCredentials.field_f;
             }
             if (0 > var4) {
-              r.field_k.drawString(var6, var8Lifetime1, ai.field_h + var1_int, var5, -1);
+              r.field_k.drawString(var6, var8Lifetime1, FrameTimingAndBoardControlState.field_h + var1_int, var5, -1);
               var1_int = var1_int + PendingProgressSubmission.field_l;
             } else {
               FullscreenNoticeType.field_b.drawString(var6, var8Lifetime1, dk.field_a + var1_int, var5, -1);
@@ -238,7 +238,7 @@ final class ClientException extends RuntimeException {
               }
             }
           }
-          var14 = gj.a(2, 104, var14);
+          var14 = LevelCatalog.positiveModulo(2, 104, var14);
           var8 = var8 + PendingReflectionCheck.field_s[var14];
           var9 = var9 - PendingReflectionCheck.field_t[var14];
         } else {
@@ -276,7 +276,7 @@ final class ClientException extends RuntimeException {
         if (param2 != -257) {
           field_c = (String) null;
         }
-        var13 = gj.a(2, 104, var13);
+        var13 = LevelCatalog.positiveModulo(2, 104, var13);
         SecondaryNodeQueueWithCursor.field_d[var13].drawTransparent(-(SecondaryNodeQueueWithCursor.field_d[var13].field_t / 2) + var8, -(SecondaryNodeQueueWithCursor.field_d[var13].field_q / 2) + var9);
         return new TrackAnimationParticle(var8, var9);
     }

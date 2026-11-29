@@ -226,7 +226,7 @@ class RichTextWidget extends ButtonWidget {
           this.field_N = null;
           if (this.field_q) {
             var5_int = kf.mouseX - (param1 + this.field_p);
-            var6 = -this.field_m + (fg.mouseY - param0);
+            var6 = -this.field_m + (MouseYAndWeekdayNames.mouseY - param0);
             this.field_N = this.findHotspotAt(var5_int, var6, param2 + 133);
           }
         } catch (RuntimeException runtimeException) {

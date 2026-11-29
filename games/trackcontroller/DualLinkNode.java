@@ -19,7 +19,7 @@ class DualLinkNode extends IntrusiveNode {
         try {
           var4 = (PendingByteArrayWrite) (DraggableWidgetContainer.field_H.first(2));
           while (var4 != null) {
-            kc.writeByteArrayRequestPacket(param1, (byte) 75, var4);
+            AchievementResponsesAndAudioSettings.writeByteArrayRequestPacket(param1, (byte) 75, var4);
             var4 = (PendingByteArrayWrite) (DraggableWidgetContainer.field_H.next(10));
           }
           if (param0 != 4) {
@@ -60,7 +60,7 @@ class DualLinkNode extends IntrusiveNode {
           if (param1 != -523) {
             field_i = -75;
           }
-          stackIn_3_0 = si.field_b.getFileByName("", param1 + 522, param0);
+          stackIn_3_0 = IndexedSoundEffects.field_b.getFileByName("", param1 + 522, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
