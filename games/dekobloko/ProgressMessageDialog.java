@@ -214,7 +214,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             AppletPageNavigation.openAppletRelativePage("tochangedisplayname.ws", byteArgument1 ^ -79, DraggableWidgetContainer.getActiveApplet(byteArgument1 ^ 25211));
             return;
           }
-          MouseWheelInput.performAction0670(3, (byte) -124);
+          MouseWheelInput.setPendingAccountDialogAction(3, (byte) -124);
           this.closeDialog(-9);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal6) {

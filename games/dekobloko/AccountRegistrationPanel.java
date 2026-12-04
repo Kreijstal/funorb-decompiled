@@ -142,7 +142,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
 
     final static void drawClientPanelsAndOverlays(byte byteArgument1, boolean booleanArgument2) {
         SocialPromptAndQuickChatSupport.drawLobbyPanelsAndTransitionOverlays(-1, booleanArgument2);
-        MouseWheelInput.performAction0671(-1, booleanArgument2);
+        MouseWheelInput.drawFloatingClientOverlays(-1, booleanArgument2);
         int integerLocal1 = 36 / ((-24 - byteArgument1) / 53);
     }
 
@@ -502,7 +502,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
           if (ModalDialog.integerState0073 <= 0) {
             return;
           }
-          LinkWidgetPainter.performAction1203((byte) -100);
+          LinkWidgetPainter.updateChatPanelSlideBounds((byte) -100);
           RichTextLayout.sceneWidgetState0021.updateWidgetTreeInput(false, booleanArgument2);
           if (StatefulWidgetPainter.uiComponentPart019State0001 != null) {
             if (RasterStateSnapshot.booleanState0221) {
@@ -633,7 +633,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void drawClientPanelsAndOverlaysWithIntegerArgument(int integerArgument1, boolean booleanArgument2) {
         SocialPromptAndQuickChatSupport.drawLobbyPanelsAndTransitionOverlays(-1, booleanArgument2);
-        MouseWheelInput.performAction0671(-1, booleanArgument2);
+        MouseWheelInput.drawFloatingClientOverlays(-1, booleanArgument2);
         int integerLocal1 = 36 / ((-24 - integerArgument1) / 53);
     }
 }

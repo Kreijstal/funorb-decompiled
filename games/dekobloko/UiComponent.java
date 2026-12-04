@@ -219,7 +219,7 @@ class UiComponent extends HashNode {
         this(stringArgument1, DelayedInboundPacket.networkSupport002State0001.callbackContract004State0005, callbackContract006Argument2);
     }
 
-    final static void performAction0208(int integerArgument1, byte byteArgument2, int integerArgument3, String stringArgument4, int integerArgument5, String stringArgument6) {
+    final static void sendChatOrQuickChatMessage(int integerArgument1, byte byteArgument2, int integerArgument3, String stringArgument4, int integerArgument5, String stringArgument6) {
         int integerLocal1 = 0;
         CipherPacketBuffer cipherPacketBufferLocal2 = null;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -627,7 +627,7 @@ class UiComponent extends HashNode {
     final boolean containsPointer(int integerArgument1, byte byteArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
         boolean stackBooleanLocal1 = false;
         if (byteArgument2 > -29) {
-          UiComponent.performAction0208(-81, (byte) -68, -126, (String) null, 93, (String) null);
+          UiComponent.sendChatOrQuickChatMessage(-81, (byte) -68, -126, (String) null, 93, (String) null);
           if (integerArgument1 < integerArgument5 + this.integerState0110) {
             return false;
           }
@@ -707,7 +707,7 @@ class UiComponent extends HashNode {
         integerLocal16 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (byteArgument1 != 72) {
-            UiComponent.performAction0208(80, (byte) -66, 85, (String) null, 114, (String) null);
+            UiComponent.sendChatOrQuickChatMessage(80, (byte) -66, 85, (String) null, 114, (String) null);
           }
           discarded$0 = stringBuilderArgument2.append(this.getClass().getName()).append("[0x").append(Integer.toHexString(this.hashCode())).append("] @").append(this.integerState0110).append(",").append(this.integerState0104).append(" ").append(this.integerState0107).append("x").append(this.integerState0108);
           if (this.stringState0078 != null) {

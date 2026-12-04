@@ -119,14 +119,14 @@ final class IconLabelWidget extends SceneWidget {
         this.setBoundsAndResetScroll(integerArgument5, 0, integerArgument4, integerArgument1, integerArgument3);
         this.layoutIconAndLabel(integerArgument6, 9328, integerArgument2);
         if (integerArgument7 != 500) {
-          IconLabelWidget.computeBoolean1339(84);
+          IconLabelWidget.hasActiveNamePrompt(84);
         }
     }
 
     public static void clearGameOptionDescriptions(int integerArgument1) {
         stringArrayArrayState0007 = (String[][]) null;
         if (integerArgument1 < 67) {
-          IconLabelWidget.computeBoolean1339(-21);
+          IconLabelWidget.hasActiveNamePrompt(-21);
         }
     }
 
@@ -154,7 +154,7 @@ final class IconLabelWidget extends SceneWidget {
         }
     }
 
-    final static boolean computeBoolean1339(int integerArgument1) {
+    final static boolean hasActiveNamePrompt(int integerArgument1) {
         int integerLocal1 = 63 % ((79 - integerArgument1) / 37);
         return null != PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001 ? true : false;
     }

@@ -19,12 +19,12 @@ final class StripedProgressWidget extends UiComponent {
         this(integerArgument1, integerArgument2, integerArgument3, integerArgument4, integerArgument5, integerArgument6, integerArgument7, (integerArgument6 & 16711422) >> 1, (integerArgument7 & 16711422) >> 1);
     }
 
-    final static void performAction1398(boolean booleanArgument1, int integerArgument2) {
+    final static void drawActiveNamePrompt(boolean booleanArgument1, int integerArgument2) {
         if (PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001 != null) {
           PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001.drawWidgetInFullRaster(1141039778, booleanArgument1);
         }
         if (integerArgument2 != 4028) {
-          StripedProgressWidget.performAction1398(false, 20);
+          StripedProgressWidget.drawActiveNamePrompt(false, 20);
         }
     }
 
@@ -183,7 +183,7 @@ final class StripedProgressWidget extends UiComponent {
         try {
           integerLocal6 = integerArgument3 + this.integerState0107;
           if (integerArgument1 != -2044) {
-            StripedProgressWidget.performAction1398(true, 38);
+            StripedProgressWidget.drawActiveNamePrompt(true, 38);
           }
           AbstractSprite.pushAndIntersectRasterClip(integerArgument2, 20763, integerLocal6 - this.rgbSpriteState0048.integerState0258, this.rgbSpriteState0048.integerState0258 + integerArgument3, this.integerState0108 + integerArgument2);
           for (integerLocal1 = integerArgument3 - this.integerState0679; integerLocal6 > integerLocal1; integerLocal1 = integerLocal1 + rgbSpriteArgument4.integerState0258) {

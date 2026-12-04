@@ -14,7 +14,7 @@ final class NineSliceSprite {
     final static GameMenuAndAccountSupport requestAccountUnlockMasks(int integerArgument1, byte byteArgument2) {
         GameMenuAndAccountSupport mixedSupport033Local1 = new GameMenuAndAccountSupport();
         PcmPlayerService.nodeDequeState0028.addFirst(mixedSupport033Local1, 2777);
-        ChatHistorySupport.performAction0597(integerArgument1, 65);
+        ChatHistorySupport.writeAccountUnlockMaskRequest(integerArgument1, 65);
         if (byteArgument2 <= -81) {
           return mixedSupport033Local1;
         }

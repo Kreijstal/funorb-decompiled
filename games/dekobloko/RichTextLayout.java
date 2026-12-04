@@ -411,7 +411,7 @@ final class RichTextLayout extends TextLayout {
           if (SceneWidget.mixedSupport099State0001 != null) {
             return true;
           }
-          if (IconLabelWidget.computeBoolean1339(-6)) {
+          if (IconLabelWidget.hasActiveNamePrompt(-6)) {
             return true;
           }
           if (ChatHistoryAndReportState.sceneWidgetPart007State0001 != null) {
@@ -425,7 +425,7 @@ final class RichTextLayout extends TextLayout {
         if (SceneWidget.mixedSupport099State0001 != null) {
           return true;
         }
-        if (IconLabelWidget.computeBoolean1339(-6)) {
+        if (IconLabelWidget.hasActiveNamePrompt(-6)) {
           return true;
         }
         if (ChatHistoryAndReportState.sceneWidgetPart007State0001 != null) {

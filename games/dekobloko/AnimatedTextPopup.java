@@ -491,7 +491,7 @@ final class AnimatedTextPopup extends HashNode {
         sceneWidgetState0056 = null;
     }
 
-    final static void performAction0749(byte byteArgument1) {
+    final static void submitStoredEmailLogin(byte byteArgument1) {
         ProxyAuthenticationRequiredException.startEmailLoginWithCredentials(byteArgument1 - 76, PasswordValidator.stringState0527, LobbyRoomRow.stringState0586, true);
         DisplayMode.booleanState0025 = true;
         if (byteArgument1 != -51) {

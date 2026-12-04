@@ -37,7 +37,7 @@ abstract class ArchiveRequest extends DualNode {
             objectLocal5 = LoginCredentialKind.stringState0204;
           }
           if (2 == TextHotspotBounds.integerState0585 &&
-            !ChatMessage.computeBoolean0666((byte) -53)) {
+            !ChatMessage.canQuickChatToSelectedPrivateRecipient((byte) -53)) {
             if (!WhirlpoolHasher.isFriendByName(TextLayout.stringState0081, 3)) {
               objectLocal5 = NodeHashTableIterator.substituteIndexedPlaceholders(96, DraggableWidgetContainer.stringState0496, new String[]{ChatAndAccountState.stringState0149});
               if (integerLocal14 != 0) {
@@ -126,7 +126,7 @@ abstract class ArchiveRequest extends DualNode {
                 if (AccountCreationResultPanel.sceneWidgetState0150.integerState0891 != 0 &&
                   integerLocal13 > AccountCreationResultPanel.sceneWidgetState0150.integerState0897 &&
                   !RasterStateSnapshot.booleanState0221) {
-                  AppletPageNavigation.performAction0061(-1045);
+                  AppletPageNavigation.openDefaultQuickChatMenu(-1045);
                 }
               }
             }

@@ -29,7 +29,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static void performAction0374(int integerArgument1) {
+    final static void handleAchievementServiceReply(int integerArgument1) {
         int integerLocal1 = 0;
         GameMenuAndAccountSupport cachedMixedSupport033Local2 = null;
         RuntimeException caughtExceptionLocal3 = null;
@@ -52,7 +52,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
           cipherPacketBufferLocal17 = LabeledWidgetContainer.cipherPacketBufferState0001;
           integerLocal5 = cipherPacketBufferLocal17.readUnsignedByte((byte) -36);
           if (integerLocal5 == 0) {
-            integerArrayLocal7 = MarkerSliderWidget.computeIntegerArray0082(56);
+            integerArrayLocal7 = MarkerSliderWidget.createEmptyOptionMaskArray(56);
             integerArrayLocal13 = integerArrayLocal7;
             integerArrayLocal9 = integerArrayLocal13;
             cipherPacketBufferLocal10 = cipherPacketBufferLocal17;
@@ -85,7 +85,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
                   NodeHashTable.closeGameSocket(115);
                   return;
                 }
-                mixedSupport033Local14.integerArrayState0042 = MarkerSliderWidget.computeIntegerArray0082(109);
+                mixedSupport033Local14.integerArrayState0042 = MarkerSliderWidget.createEmptyOptionMaskArray(109);
                 mixedSupport033Local14.booleanState0041 = true;
                 mixedSupport033Local14.unlink((byte) 119);
               } else {
@@ -126,7 +126,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         stringState0123 = "Some special items will sit in your bucket until you activate them. To activate one, pop a shape next to it.";
         stringState0124 = "Invite only";
         stringArrayState0007 = new String[]{"Move back to the previous menu level.", "Return to the top level of the menu.", "Auto-respond to the last thing in your chat window.", "Open the Quick Chat menu.", "Repeat the last thing you said.", "Close the Quick Chat menu."};
-        CachedArchiveSource.performAction0945((byte) 125, 50);
+        CachedArchiveSource.setScreenshotCarouselTiming((byte) 125, 50);
         stringState0125 = "Hide game chat";
     }
 }

@@ -84,7 +84,7 @@ abstract class MouseWheelInput {
 
     abstract void detachFromComponent(int integerArgument1, java.awt.Component componentArgument2);
 
-    final static void performAction0670(int integerArgument1, byte byteArgument2) {
+    final static void setPendingAccountDialogAction(int integerArgument1, byte byteArgument2) {
         if (byteArgument2 >= -101) {
           return;
         }
@@ -139,30 +139,30 @@ abstract class MouseWheelInput {
 
     abstract void attachToComponent(java.awt.Component componentArgument1, int integerArgument2);
 
-    final static void performAction0671(int integerArgument1, boolean booleanArgument2) {
+    final static void drawFloatingClientOverlays(int integerArgument1, boolean booleanArgument2) {
         if (null != PlayerMenuAndTooltipSupport.stringState0515) {
           IconLabelWidget.drawMouseTooltip(PlayerMenuAndTooltipSupport.stringState0515, -2);
         }
         if (SceneWidget.mixedSupport099State0001 != null) {
           SceneWidget.mixedSupport099State0001.drawPlayerContextMenu((byte) 39, booleanArgument2);
         }
-        StripedProgressWidget.performAction1398(booleanArgument2, 4028);
+        StripedProgressWidget.drawActiveNamePrompt(booleanArgument2, 4028);
         if (integerArgument1 != -1) {
           rawSoundState0009 = (RawSound) null;
           if (null != ChatHistoryAndReportState.sceneWidgetPart007State0001) {
             ChatHistoryAndReportState.sceneWidgetPart007State0001.drawWidgetInFullRaster(1141039778, booleanArgument2);
-            GuestPlayConfirmationForm.performAction0956(booleanArgument2, -123);
+            GuestPlayConfirmationForm.drawQuickChatHelpOverlay(booleanArgument2, -123);
             return;
           }
-          GuestPlayConfirmationForm.performAction0956(booleanArgument2, -123);
+          GuestPlayConfirmationForm.drawQuickChatHelpOverlay(booleanArgument2, -123);
           return;
         }
         if (null == ChatHistoryAndReportState.sceneWidgetPart007State0001) {
-          GuestPlayConfirmationForm.performAction0956(booleanArgument2, -123);
+          GuestPlayConfirmationForm.drawQuickChatHelpOverlay(booleanArgument2, -123);
           return;
         }
         ChatHistoryAndReportState.sceneWidgetPart007State0001.drawWidgetInFullRaster(1141039778, booleanArgument2);
-        GuestPlayConfirmationForm.performAction0956(booleanArgument2, -123);
+        GuestPlayConfirmationForm.drawQuickChatHelpOverlay(booleanArgument2, -123);
     }
 
     static {

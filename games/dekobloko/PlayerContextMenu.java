@@ -292,7 +292,7 @@ final class PlayerContextMenu {
           return true;
         }
         if (integerArgument1 == 20) {
-          AppletPageNavigation.performAction0061(-1045);
+          AppletPageNavigation.openDefaultQuickChatMenu(-1045);
           return true;
         }
         if (integerArgument1 != 19) {

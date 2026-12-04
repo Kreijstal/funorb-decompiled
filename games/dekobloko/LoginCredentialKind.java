@@ -9,7 +9,7 @@ final class LoginCredentialKind {
     static HighscoreSubmission mixedSupport072State0001;
     static String stringState0204;
 
-    final static void performAction0583(boolean booleanArgument1) {
+    final static void advanceToAccountLoginStage(boolean booleanArgument1) {
         if (StartupScreenshotAndLobbySupport.integerState0269 == 10) {
           Js5ArchiveManager.resetForAccountLoginPrompt(-5);
           StartupScreenshotAndLobbySupport.integerState0269 = 11;

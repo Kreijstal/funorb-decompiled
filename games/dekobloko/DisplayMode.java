@@ -31,7 +31,7 @@ final class DisplayMode {
           if (integerLocal1 != 0) {
             return false;
           }
-          AppletPageNavigation.performAction0061(-1045);
+          AppletPageNavigation.openDefaultQuickChatMenu(-1045);
           return true;
         }
         if (11 == KeyboardEventState.integerState0931) {
@@ -48,14 +48,14 @@ final class DisplayMode {
           }
           if (PopupLayoutAndChatInputSupport.tryAcquireChatSendSlot((byte) 70)) {
             String stringLocal2 = (String) null;
-            UiComponent.performAction0208(integerArgument2, (byte) -85, AlternateUsernameLoginCredentials.integerState0596, MultiplayerSessionState.stringState0164, AccountValidationResult.integerState0102, (String) null);
+            UiComponent.sendChatOrQuickChatMessage(integerArgument2, (byte) -85, AlternateUsernameLoginCredentials.integerState0596, MultiplayerSessionState.stringState0164, AccountValidationResult.integerState0102, (String) null);
           }
           return true;
         }
         return false;
     }
 
-    final static void performAction0341(boolean booleanArgument1, int integerArgument2) {
+    final static void showProgressConfirmationOrContinue(boolean booleanArgument1, int integerArgument2) {
         boolean stackBooleanLocal1 = false;
         boolean stackBooleanLocal2 = false;
         boolean stackBooleanLocal3 = false;
@@ -66,7 +66,7 @@ final class DisplayMode {
           stackBooleanLocal1 = true;
           stackBooleanLocal2 = !(DropTargetWidgetContainer.integerState0319 <= 0);
           stackBooleanLocal3 = (null != LoginCredentialKind.mixedSupport072State0001);
-          ChatHistoryAndReportState.renderingSupport007State0007 = PcmPlayerService.computeRenderingSupport0071410(stackBooleanLocal1, stackBooleanLocal2, stackBooleanLocal3, (byte) -61, booleanArgument1);
+          ChatHistoryAndReportState.renderingSupport007State0007 = PcmPlayerService.createProgressConfirmationMenu(stackBooleanLocal1, stackBooleanLocal2, stackBooleanLocal3, (byte) -61, booleanArgument1);
           return;
         }
         DebouncedFieldValidator.booleanState0006 = false;
@@ -125,7 +125,7 @@ final class DisplayMode {
         }
     }
 
-    final static void performAction0338(int integerArgument1) {
+    final static void pollAccountUnlockAndProgressState(int integerArgument1) {
         RuntimeException caughtExceptionLocal1 = null;
         int[] integerArrayLocal2 = null;
         int integerLocal3 = 0;
@@ -187,11 +187,11 @@ final class DisplayMode {
             }
           }
           if (integerArgument1 > -59) {
-            DisplayMode.performAction0341(true, 110);
+            DisplayMode.showProgressConfirmationOrContinue(true, 110);
           }
           if (VerticalScrollPane.booleanState0123 &&
             MarkerSliderPainter.booleanState0153) {
-            MenuEffectsAndRankingRequests.performAction0528((byte) -125);
+            MenuEffectsAndRankingRequests.settleLobbyAccountDialogs((byte) -125);
             return;
           }
           return;

@@ -435,13 +435,13 @@ abstract class ModalDialog extends ComponentContainer {
 
     abstract void drawDialogBackground(int integerArgument1, int integerArgument2, int integerArgument3);
 
-    final static void performAction0168(byte byteArgument1) {
+    final static void initializeRootInterfaceAndLoginDialog(byte byteArgument1) {
         DelayedInboundPacket.networkSupport002State0001 = ClientThemeSetup.getSharedUiTheme(true);
         if (byteArgument1 > -12) {
           characterArrayState0003 = (char[]) null;
         }
         RootInterfaceState.uiComponentPart016State0001 = new ModalDialogHost();
-        ArchiveNetworkClient.performAction0348(true, true, (byte) 66);
+        ArchiveNetworkClient.openLoginWithoutPrefill(true, true, (byte) 66);
     }
 
     public static void clearStaticReferences(int integerArgument1) {

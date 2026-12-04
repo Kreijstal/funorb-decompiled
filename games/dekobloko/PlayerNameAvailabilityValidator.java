@@ -77,7 +77,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
         this.stringState0290 = null;
     }
 
-    final static void performAction0825(int integerArgument1, boolean booleanArgument2) {
+    final static void requestMultiplayerEntry(int integerArgument1, boolean booleanArgument2) {
         if (integerArgument1 != 0) {
           String stringLocal1 = (String) null;
           PlayerNameAvailabilityValidator.replaceCharacter('_', (String) null, (String) null, -55);
@@ -130,7 +130,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
             this.booleanState0089 = mixedSupport016Local3.booleanState0014;
           }
           if (byteArgument2 != -11) {
-            PlayerNameAvailabilityValidator.performAction0825(109, false);
+            PlayerNameAvailabilityValidator.requestMultiplayerEntry(109, false);
           }
           if (this.booleanState0089) {
             stackStringLocal7 = ChatAndAccountState.stringState0147;

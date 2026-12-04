@@ -118,12 +118,12 @@ final class DropTargetWidgetContainer extends ComponentDecorator {
         }
     }
 
-    final static SceneWidget computeSceneWidget0706(int integerArgument1) {
+    final static SceneWidget getLobbyBrowsePlayerRows(int integerArgument1) {
         if (integerArgument1 != 8192) {
           DropTargetWidgetContainer.performAction0705(false);
-          return LoginCredentials.computeSceneWidget0795(false);
+          return LoginCredentials.getLobbyBrowsePlayerListContent(false);
         }
-        return LoginCredentials.computeSceneWidget0795(false);
+        return LoginCredentials.getLobbyBrowsePlayerListContent(false);
     }
 
     static {

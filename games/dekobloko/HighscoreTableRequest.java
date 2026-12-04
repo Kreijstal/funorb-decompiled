@@ -14,7 +14,7 @@ final class HighscoreTableRequest extends HashNode {
     static String stringState0302;
     static String stringState0303;
 
-    final static void performAction0842(int integerArgument1, int integerArgument2) {
+    final static void updateStartupLogoRotation(int integerArgument1, int integerArgument2) {
         int integerLocal1;
         int integerLocal2;
         int integerLocal3;

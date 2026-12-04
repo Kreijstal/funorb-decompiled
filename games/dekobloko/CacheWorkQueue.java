@@ -44,14 +44,14 @@ final class CacheWorkQueue implements Runnable {
         stringState0266 = null;
     }
 
-    final static void performAction0740(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4) {
+    final static void updateQuickChatPanels(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4) {
         LevelProgressUpdate.dismissQuickChatHelpIfRequested(booleanArgument3, 10891);
         if (integerArgument1 < -87) {
-          PopupActionMenu.performAction0559(integerArgument4, booleanArgument3, (byte) -126, integerArgument2);
+          PopupActionMenu.updateQuickChatMenuInput(integerArgument4, booleanArgument3, (byte) -126, integerArgument2);
           return;
         }
         stringState0266 = (String) null;
-        PopupActionMenu.performAction0559(integerArgument4, booleanArgument3, (byte) -126, integerArgument2);
+        PopupActionMenu.updateQuickChatMenuInput(integerArgument4, booleanArgument3, (byte) -126, integerArgument2);
     }
 
     public final void run() {
@@ -124,7 +124,7 @@ final class CacheWorkQueue implements Runnable {
     final static void logClientError(int integerArgument1, String stringArgument2) {
         System.out.println("Error: " + HashNode.replaceLiteralText(0, stringArgument2, "\n", "%0a"));
         if (integerArgument1 != 18239) {
-          CacheWorkQueue.performAction0740(56, -121, true, -33);
+          CacheWorkQueue.updateQuickChatPanels(56, -121, true, -33);
         }
     }
 

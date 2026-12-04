@@ -235,7 +235,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         return (int)(1000000000L / MultiplayerRankingResponses.longState0051);
     }
 
-    final static void performAction1090(int integerArgument1) {
+    final static void finishAccountRequestAndShowProgress(int integerArgument1) {
         int integerLocal1;
         int integerLocal2;
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;

@@ -108,7 +108,7 @@ final class PcmPlayerService implements Runnable {
         return ComponentContainer.sceneWidgetState0069 != null ? true : false;
     }
 
-    final static GameMenuPanel computeRenderingSupport0071410(boolean booleanArgument1, boolean booleanArgument2, boolean booleanArgument3, byte byteArgument4, boolean booleanArgument5) {
+    final static GameMenuPanel createProgressConfirmationMenu(boolean booleanArgument1, boolean booleanArgument2, boolean booleanArgument3, byte byteArgument4, boolean booleanArgument5) {
         GameMenuPanel stackRenderingSupport007Local1 = null;
         boolean stackBooleanLocal2 = false;
         GameMenuPanel stackRenderingSupport007Local3 = null;

@@ -235,7 +235,7 @@ final class SocialPromptAndQuickChatSupport {
           return;
         }
         GameMenuAndAccountSupport.drawLobbyPanelsAndChat(2, booleanArgument2);
-        ClientPlatformUtilities.performAction0507(integerArgument1 + 6, booleanArgument2);
+        ClientPlatformUtilities.drawLobbyAndQuickChatOverlays(integerArgument1 + 6, booleanArgument2);
     }
 
     static {

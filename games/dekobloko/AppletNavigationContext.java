@@ -74,7 +74,7 @@ final class AppletNavigationContext {
         if (integerArgument1 != -29550) {
           return;
         }
-        AlphaWidgetContainer.performAction0416((byte) 53);
+        AlphaWidgetContainer.advanceChatPanelSlide((byte) 53);
         CipherPacketBuffer.advanceLobbyTransitions(-4840);
     }
 

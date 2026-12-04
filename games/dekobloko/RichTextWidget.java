@@ -48,7 +48,7 @@ class RichTextWidget extends InteractiveComponent {
           return;
         }
         if (LoginPanel.booleanState0066) {
-          PlayerNameAvailabilityValidator.performAction0825(0, booleanArgument1);
+          PlayerNameAvailabilityValidator.requestMultiplayerEntry(0, booleanArgument1);
           LoginPanel.booleanState0066 = false;
           return;
         }
@@ -60,7 +60,7 @@ class RichTextWidget extends InteractiveComponent {
         }
         ComponentContainer.renderingSupport007State0006.resetMenuPointerSelection(-1, booleanArgument1);
         if (byteArgument2 >= -99) {
-          RichTextWidget.performAction1367(-32);
+          RichTextWidget.queueAccountDialogAction(-32);
         }
     }
 
@@ -243,8 +243,8 @@ class RichTextWidget extends InteractiveComponent {
         }
     }
 
-    final static void performAction1367(int integerArgument1) {
-        MouseWheelInput.performAction0670(integerArgument1, (byte) -104);
+    final static void queueAccountDialogAction(int integerArgument1) {
+        MouseWheelInput.setPendingAccountDialogAction(integerArgument1, (byte) -104);
     }
 
     final void activateFromInput(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {

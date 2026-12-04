@@ -68,7 +68,7 @@ final class AppletPageNavigation {
         }
     }
 
-    final static void performAction0061(int integerArgument1) {
+    final static void openDefaultQuickChatMenu(int integerArgument1) {
         TextHotspotBounds.integerState0585 = 0;
         if (integerArgument1 != -1045) {
           return;

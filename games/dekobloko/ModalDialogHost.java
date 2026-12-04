@@ -111,7 +111,7 @@ final class ModalDialogHost extends ComponentDecorator {
           AppletNavigationContext.advanceMenuScrollAndTransition(integerArgument2 - 26499);
         } else {
           if (AccountValidationResult.sceneWidgetPart013State0001 != null) {
-            stackIntegerLocal3 = (SceneWidgetNode.computeBoolean0916(AccountValidationResult.sceneWidgetPart013State0001.integerState0843, -8222)) ? 1 : 0;
+            stackIntegerLocal3 = (SceneWidgetNode.hasAtLeastTwoPlayers(AccountValidationResult.sceneWidgetPart013State0001.integerState0843, -8222)) ? 1 : 0;
           } else {
             stackIntegerLocal3 = 0;
           }

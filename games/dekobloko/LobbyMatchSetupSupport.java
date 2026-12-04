@@ -75,7 +75,7 @@ final class LobbyMatchSetupSupport {
           if (integerArgument1 != 0) {
             LobbyMatchSetupSupport.clearStaticReferences(-82);
           }
-          BirthDateValidator.performAction1350(MatchOptionsAndSpecialTileArt.integerState0778, integerArgument1 + 101);
+          BirthDateValidator.layoutSlidingLobbyRoomPanels(MatchOptionsAndSpecialTileArt.integerState0778, integerArgument1 + 101);
           if (AccountValidationResult.sceneWidgetPart013State0001 != null) {
             ComponentDecorator.sceneWidgetState0078.booleanState0212 = true;
             sceneWidgetLocal51 = MenuEffectsAndRankingRequests.sceneWidgetState0030;

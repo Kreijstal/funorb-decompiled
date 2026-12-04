@@ -11,7 +11,7 @@ final class ProgressDialog extends ResizableModalDialog {
     private boolean booleanState0158;
     static String stringState0461;
 
-    final static NodeDeque computeNodeDeque1388(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
+    final static NodeDeque createAnimatedTileRegionList(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
         NodeDeque nodeDequeLocal1 = new NodeDeque();
         AnimatedTileRegion animatedTileRegionLocal2 = new AnimatedTileRegion();
         animatedTileRegionLocal2.integerState0813 = 10000;

@@ -9,7 +9,7 @@ class SceneWidgetNode extends DualNode {
     static String stringState0319;
     static byte[] byteArrayState0012;
 
-    final static boolean computeBoolean0916(int integerArgument1, int integerArgument2) {
+    final static boolean hasAtLeastTwoPlayers(int integerArgument1, int integerArgument2) {
         if (integerArgument2 != -8222) {
           return false;
         }

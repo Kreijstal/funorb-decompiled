@@ -89,7 +89,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           } else {
             stackIntegerLocal3 = DelayedInboundPacket.integerState0064;
           }
-          BirthDateValidator.performAction1350(stackIntegerLocal3, 97);
+          BirthDateValidator.layoutSlidingLobbyRoomPanels(stackIntegerLocal3, 97);
           PcmResampler.mixedSupport006State0002.layoutLobbySocialTabs(-42 + IsaacRandom.sceneWidgetState0023.integerState0915, IsaacRandom.sceneWidgetState0023.integerState0896, 0, integerArgument2 + 117, 0);
           LoginPanel.sceneWidgetState0048.setBoundsAndResetScroll(AnimatedTextPopup.sceneWidgetState0056.integerState0896, integerArgument2 ^ -2, 0, ComponentContainer.integerState0377, 0);
           stackSceneWidgetLocal4 = ReflectionCheckRequest.sceneWidgetState0070;

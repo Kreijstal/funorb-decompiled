@@ -221,7 +221,7 @@ final class RegistrationAgreementPane extends ComponentContainer implements Text
           if (interactiveComponentArgument3 != this.interactiveComponentState0010) {
             return;
           }
-          AnimatedTextPopup.performAction0749((byte) -51);
+          AnimatedTextPopup.submitStoredEmailLogin((byte) -51);
           this.uiComponentPart033State0001.closeDialog(69);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal6) {

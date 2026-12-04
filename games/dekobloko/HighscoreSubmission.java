@@ -26,7 +26,7 @@ final class HighscoreSubmission extends HashNode {
         stringState0320 = null;
     }
 
-    final static void performAction0918(BitmapFont bitmapFontArgument1, byte byteArgument2, int integerArgument3, String stringArgument4, int integerArgument5, int integerArgument6) {
+    final static void drawOutlinedRightAlignedText(BitmapFont bitmapFontArgument1, byte byteArgument2, int integerArgument3, String stringArgument4, int integerArgument5, int integerArgument6) {
         int integerLocal1 = 0;
         if (byteArgument2 != -39) {
           return;

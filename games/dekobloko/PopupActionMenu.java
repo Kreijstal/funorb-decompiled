@@ -137,7 +137,7 @@ final class PopupActionMenu extends SceneWidget {
         }
     }
 
-    final static void performAction0559(int integerArgument1, boolean booleanArgument2, byte byteArgument3, int integerArgument4) {
+    final static void updateQuickChatMenuInput(int integerArgument1, boolean booleanArgument2, byte byteArgument3, int integerArgument4) {
         if (!AchievementsAndQuickChatState.booleanState0087) {
           return;
         }

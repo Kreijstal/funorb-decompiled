@@ -10,7 +10,7 @@ final class HuffmanCodec {
     private int[] integerArrayState0118;
     private byte[] byteArrayState0009;
 
-    final static void performAction0823(int integerArgument1, boolean booleanArgument2) {
+    final static void openFullscreenOrShowNotice(int integerArgument1, boolean booleanArgument2) {
         int integerLocal1;
         int integerLocal2;
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
@@ -90,7 +90,7 @@ final class HuffmanCodec {
             return stackIntegerLocal17;
           }
           if (byteArgument2 <= 86) {
-            HuffmanCodec.performAction0823(-83, true);
+            HuffmanCodec.openFullscreenOrShowNotice(-83, true);
           }
           integerArgument6 = integerArgument6 + integerArgument3;
           integerLocal25 = 0;

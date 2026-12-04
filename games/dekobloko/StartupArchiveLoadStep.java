@@ -25,7 +25,7 @@ final class StartupArchiveLoadStep {
         nodeDequeState0023 = null;
     }
 
-    final static void performAction1211(boolean booleanArgument1) {
+    final static void drawAccountProgressRibbon(boolean booleanArgument1) {
         int integerLocal1;
         String stringLocal2;
         int integerLocal3;
@@ -35,7 +35,7 @@ final class StartupArchiveLoadStep {
         SoftwareRaster.drawHorizontalLine(0, integerLocal1 + 435, 640, 0);
         SoftwareRaster.drawHorizontalLine(0, integerLocal1 + 462, 640, 0);
         if (!booleanArgument1) {
-          StartupArchiveLoadStep.performAction1211(true);
+          StartupArchiveLoadStep.drawAccountProgressRibbon(true);
         }
         if (DropTargetWidgetContainer.integerState0319 == 0) {
           stringLocal2 = stringArrayState0028[0];

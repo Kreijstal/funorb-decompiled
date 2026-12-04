@@ -190,7 +190,7 @@ final class DraggableWidgetContainer extends ComponentDecorator {
           ThemeTips.mixedSupport119State0001 = MusicTrack.createAccountValidationRequest(0, "");
           ThemeTips.mixedSupport119State0001.completeValidation(-21, false);
           DirectByteStorage.loadCommonInterfaceAssets(resourceArchiveArgument1, resourceArchiveArgument2, resourceArchiveArgument5, 0);
-          ModalDialog.performAction0168((byte) -121);
+          ModalDialog.initializeRootInterfaceAndLoginDialog((byte) -121);
           GameAssets.mixedSupport004State0004 = LobbyOptionAndOverlaySupport.mixedSupport004State0005;
           if (byteArgument3 != 76) {
             ResourceArchive resourceArchiveLocal1 = (ResourceArchive) null;

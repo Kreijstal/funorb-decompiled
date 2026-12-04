@@ -51,8 +51,8 @@ final class QuickChatMenu extends SceneWidget {
                 ChatVisibilityAndOptionSupport.setChatChannelVisibility(integerLocal3, integerArgument1, 1, (byte) 123);
               }
               stringLocal5 = (String) null;
-              UiComponent.performAction0208(integerArgument4, (byte) -85, TextHotspotBounds.integerState0585, ChatAndAccountState.stringState0149, integerLocal2, (String) null);
-              AccountDialogAndChatSupport.performAction1405(LoginCredentialPayload.longState0017, ChatAndAccountState.stringState0149, -94, TextHotspotBounds.integerState0585, integerLocal2);
+              UiComponent.sendChatOrQuickChatMessage(integerArgument4, (byte) -85, TextHotspotBounds.integerState0585, ChatAndAccountState.stringState0149, integerLocal2, (String) null);
+              AccountDialogAndChatSupport.rememberQuickChatReplyTarget(LoginCredentialPayload.longState0017, ChatAndAccountState.stringState0149, -94, TextHotspotBounds.integerState0585, integerLocal2);
               PlayerContextMenu.setQuickChatOverlayOpen(false);
               LocalPlayerAndMenuState.resetChatRateLimiter((byte) 11);
             } else {

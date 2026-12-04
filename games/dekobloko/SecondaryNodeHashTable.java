@@ -228,7 +228,7 @@ final class SecondaryNodeHashTable {
           }
           uiComponentPart033Local2 = new AccountCreationResultPanel(RootInterfaceState.uiComponentPart016State0001, uiComponentPart031Argument3);
           RootInterfaceState.uiComponentPart016State0001.showDialog((byte) -123, uiComponentPart033Local2);
-          if (!SecondaryNodeDequeIterator.computeBoolean0363(-40)) {
+          if (!SecondaryNodeDequeIterator.isAppletStartupMarkerPresent(-40)) {
             LobbyRoomRow.stringState0586 = stringArgument1;
             RichTextLayout.mixedSupport016State0001 = null;
             PasswordValidator.stringState0527 = stringArgument7;

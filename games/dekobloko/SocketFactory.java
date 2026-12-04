@@ -106,7 +106,7 @@ abstract class SocketFactory {
             AccountCreationResultPanel.mixedSupport116State0004.integerState0754 >= 0) {
             integerLocal3 = AlphaWidgetContainer.integerArrayState0039[AccountCreationResultPanel.mixedSupport116State0004.integerState0754];
             if (integerLocal3 == 2) {
-              InteractiveComponent.performAction0465(-1209);
+              InteractiveComponent.closeClientMessageDialog(-1209);
             }
           }
           stackIntegerLocal5 = integerLocal3;

@@ -115,7 +115,7 @@ final class QuickChatParameterKind {
             LobbyGameContextSupport.integerState0272 != MarkerSliderWidget.integerArrayState0014[0]) {
             LobbyGameContextSupport.integerState0272 = MarkerSliderWidget.integerArrayState0014[0];
           }
-          ArchiveIndex.performAction0047(Js5ArchiveManager.byteArrayState0017, integerArgument2, true, LobbyGameContextSupport.integerState0272, 0, true);
+          ArchiveIndex.sendLobbyGameConfiguration(Js5ArchiveManager.byteArrayState0017, integerArgument2, true, LobbyGameContextSupport.integerState0272, 0, true);
         }
         if (UiComponent.sceneWidgetState0009.integerState0891 != 0) {
           LobbyRoomRow.booleanState0202 = false;
@@ -152,7 +152,7 @@ final class QuickChatParameterKind {
           }
           if (DialWidget.integerState0034 != -1) {
             integerLocal1 = DialWidget.integerState0034;
-            MouseWheelInput.performAction0670(-1, (byte) -120);
+            MouseWheelInput.setPendingAccountDialogAction(-1, (byte) -120);
             stackIntegerLocal4 = integerLocal1;
             return stackIntegerLocal4;
           }

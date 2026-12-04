@@ -127,13 +127,13 @@ final class AchievementsAndQuickChatState {
           resourceArchiveArgument3.integerState0350 = 0;
           ReturnedShapeCache.mixedSupport032State0001 = new QuickChatCategoryArchive(integerLocal8, resourceArchiveArgument3, resourceArchiveArgument3);
           AccountCreationResultPanel.networkSupport012State0001 = new QuickChatPhraseArchive(integerLocal8, resourceArchiveArgument3, resourceArchiveArgument3, new EmailDomainLabelValidator());
-          mixedSupport003Local10 = NanoFrameTimer.computeMixedSupport0030383((byte) 124);
+          mixedSupport003Local10 = NanoFrameTimer.findRootQuickChatCategory((byte) 124);
           if (mixedSupport003Local10 == null) {
             throwableLocal15 = (Throwable) null;
             NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "QC2");
             return;
           }
-          EmailValidationError.performAction0769(mixedSupport003Local10, -1);
+          EmailValidationError.setQuickChatDefaultShortcut(mixedSupport003Local10, -1);
           bitmapFontLocal16 = (BitmapFont) null;
           ClientNoticeAndMenuFrameState.sceneWidgetState0031 = QuickChatAndWidgetSupport.createFramedLabel(2245737, 1513239, 0, 8947848, 5138823, 1127256, 65793, 65793, 4020342, 1513239, 65793, -24447, (BitmapFont) null);
           NodeDequeCursor.sceneWidgetState0103 = QuickChatAndWidgetSupport.createFramedLabel(0, 0, 16764006, 0, 0, 0, 0, 0, 0, 0, 0, -24447, bitmapFontArgument2);

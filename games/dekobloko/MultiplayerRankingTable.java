@@ -19,7 +19,7 @@ final class MultiplayerRankingTable extends HashNode {
     static ResourceArchive resourceArchiveState0003;
     int integerState0120;
 
-    final static void performAction0296(int integerArgument1, int integerArgument2, int integerArgument3, VerticalScrollPane sceneWidgetPart008Argument4, boolean booleanArgument5) {
+    final static void updateLobbyPlayerRows(int integerArgument1, int integerArgument2, int integerArgument3, VerticalScrollPane sceneWidgetPart008Argument4, boolean booleanArgument5) {
         int integerLocal1 = 0;
         VerticalScrollPane stackSceneWidgetPart008Local2;
         int stackIntegerLocal3;

@@ -98,7 +98,7 @@ final class LabeledWidgetContainer extends ComponentDecorator {
         return integerArgument1 | integerArgument2;
     }
 
-    final static void performAction0355(boolean booleanArgument1, int integerArgument2, String stringArgument3, int integerArgument4, boolean booleanArgument5) {
+    final static void configureClientDialogChoices(boolean booleanArgument1, int integerArgument2, String stringArgument3, int integerArgument4, boolean booleanArgument5) {
         String stackStringLocal1 = null;
         int stackIntegerLocal2 = 0;
         String stackStringLocal3 = null;

@@ -9,8 +9,8 @@ final class LobbyConnectionAndDisplaySupport {
     static String stringState0269;
     static int integerState0336;
 
-    final static void performAction0752(int integerArgument1) {
-        ContextualClientException.performAction0767(MatchOptionsAndSpecialTileArt.sceneWidgetState0119, StrongObjectCacheEntry.sceneWidgetState0125, AccountFormSupport.sceneWidgetState0038, -47, MusicTrack.sceneWidgetState0127);
+    final static void openInGameChatComposer(int integerArgument1) {
+        ContextualClientException.initializeChatComposer(MatchOptionsAndSpecialTileArt.sceneWidgetState0119, StrongObjectCacheEntry.sceneWidgetState0125, AccountFormSupport.sceneWidgetState0038, -47, MusicTrack.sceneWidgetState0127);
         if (integerArgument1 != 8225) {
           stringState0269 = (String) null;
         }
@@ -964,6 +964,6 @@ final class LobbyConnectionAndDisplaySupport {
 
     static {
         stringState0269 = "Not yet achieved";
-        integerArrayState0111 = MarkerSliderWidget.computeIntegerArray0082(26);
+        integerArrayState0111 = MarkerSliderWidget.createEmptyOptionMaskArray(26);
     }
 }

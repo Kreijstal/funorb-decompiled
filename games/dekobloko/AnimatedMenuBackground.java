@@ -18,7 +18,7 @@ final class AnimatedMenuBackground {
         EmailLoginCredentials.drawFadedMenuBackdropSprite(integerArgument3, -299374302, integerArgument1, integerArgument2);
         MenuEffectsAndRankingRequests.drawMenuRadialParticles(integerArgument2, integerArgument1, booleanArgument4, integerArgument3);
         if (ComponentContainer.renderingSupport007State0006 != null) {
-          StartupArchiveLoadStep.performAction1211(true);
+          StartupArchiveLoadStep.drawAccountProgressRibbon(true);
         }
     }
 

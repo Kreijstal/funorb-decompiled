@@ -463,7 +463,7 @@ final class BucketBoard {
               null != this.nodeDequeState0018) {
               if (integerArgument8 == 3 &&
                 null != this.nodeDequeState0018) {
-                integerLocal27 = AbstractSprite.computeInteger0581(integerLocal23, 27935);
+                integerLocal27 = AbstractSprite.calculateShapeBonusScore(integerLocal23, 27935);
                 integerLocal28 = integerLocal27;
                 LoginPanel.integerState0275 = LoginPanel.integerState0275 + integerLocal28;
                 TileSpriteAssets.integerState0220 = TileSpriteAssets.integerState0220 + integerLocal28;
@@ -472,7 +472,7 @@ final class BucketBoard {
               } else {
                 if (this.nodeDequeState0018 != null) {
                   integerLocal27 = AccountFieldStatusIndicator.computeInteger1205(integerLocal26, 65);
-                  integerLocal28 = AbstractSprite.computeInteger0581(integerLocal23 - integerLocal26, 27935);
+                  integerLocal28 = AbstractSprite.calculateShapeBonusScore(integerLocal23 - integerLocal26, 27935);
                   this.integerState0464 = this.integerState0464 + integerLocal27;
                   integerLocal29 = integerLocal27;
                   LoginPanel.integerState0275 = LoginPanel.integerState0275 + integerLocal29;
@@ -1011,7 +1011,7 @@ final class BucketBoard {
     final static boolean handleInGameDialogInput(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, boolean booleanArgument5, int integerArgument6, int integerArgument7) {
         int integerLocal1 = -122 / ((integerArgument2 + 36) / 55);
         if (RichTextLayout.hasBlockingInterfaceOverlay((byte) 69)) {
-          CacheWorkQueue.performAction0740(-93, integerArgument7, booleanArgument5, integerArgument6);
+          CacheWorkQueue.updateQuickChatPanels(-93, integerArgument7, booleanArgument5, integerArgument6);
           if (SceneWidget.mixedSupport099State0001 != null &&
             SceneWidget.mixedSupport099State0001.dispatchSelectedContextAction(booleanArgument5, integerArgument4, integerArgument1, 0, integerArgument6)) {
             booleanArgument5 = false;
@@ -1327,7 +1327,7 @@ final class BucketBoard {
                   AbstractSprite.integerState0257 = AbstractSprite.integerState0257 - 1;
                   this.nodeDequeState0018.addFirst(new ScorePopup(true, this.boardWidth * 128, -384 + integerLocal1 * 256, integerLocal17, LoginCredentials.integerArrayState0115, -2 + integerLocal16, 0, new String[]{NodeHashTableIterator.substituteIndexedPlaceholders(85, LinkWidgetPainter.stringState0395, new String[]{Integer.toString(integerLocal16)}), " = <b>", Integer.toString(integerLocal17)}), 2777);
                 }
-                integerLocal18 = CachedArchiveSource.computeInteger0952(32085, this.integerState0491);
+                integerLocal18 = CachedArchiveSource.calculateConsecutiveChainBonus(32085, this.integerState0491);
                 if (0 < integerLocal18) {
                   integerLocal2 = AbstractSprite.integerState0257;
                   AbstractSprite.integerState0257 = AbstractSprite.integerState0257 - 1;
@@ -1489,7 +1489,7 @@ final class BucketBoard {
             if (integerLocal17 > 0) {
               integerLocal14 = 1;
               if (null != this.nodeDequeState0018) {
-                integerLocal18 = AbstractSprite.computeInteger0581(integerLocal17, 27935);
+                integerLocal18 = AbstractSprite.calculateShapeBonusScore(integerLocal17, 27935);
                 integerLocal47 = integerLocal18;
                 LoginPanel.integerState0275 = LoginPanel.integerState0275 + integerLocal47;
                 TileSpriteAssets.integerState0220 = TileSpriteAssets.integerState0220 + integerLocal47;

@@ -74,7 +74,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         }
     }
 
-    final static void performAction1048(int integerArgument1) {
+    final static void layoutLobbyPanels(int integerArgument1) {
         GameplayControls.integerState0859 = SoftwareRaster.integerState0284;
         AccountCreationResultPanel.integerState0934 = SoftwareRaster.integerState0285;
         AccountFieldStatusIndicator.layoutSlidingLobbyColumns((byte) 115);

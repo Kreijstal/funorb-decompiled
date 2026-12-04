@@ -13,9 +13,9 @@ final class QuickChatCategory extends DualNode {
     char[] characterArrayState0002;
     static int integerState0019;
 
-    final static void performAction0042(byte byteArgument1) {
+    final static void resetGuideAnimation(byte byteArgument1) {
         if (byteArgument1 > -68) {
-          QuickChatCategory.performAction0042((byte) 55);
+          QuickChatCategory.resetGuideAnimation((byte) 55);
         }
         DiscardPromptAndLobbyOptions.integerState0396 = 0;
         TileSpriteRenderer.resetGuideBounceAnimation(true);

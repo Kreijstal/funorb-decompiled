@@ -12,7 +12,7 @@ final class ArchiveContainerDecoder {
     static int integerState0297;
     static SceneWidget sceneWidgetState0051;
 
-    final static int computeInteger0683(int integerArgument1) {
+    final static int getStartupAnimationDelay(int integerArgument1) {
         if (integerArgument1 != 1) {
           return -83;
         }

@@ -583,7 +583,7 @@ final class GameMenuPanel {
         rgbSpriteLocal2.draw(320 - rgbSpriteLocal2.integerState0254 / 2, -(integerLocal1 >> 2) + (50 - rgbSpriteLocal2.integerState0260 / 2));
         SoftwareRaster.fillRectangleAlpha(integerLocal1 + 4 + this.integerState0374, this.integerState0375 + 4, -8 + this.integerState0368, -8 + this.integerState0372, 0, 150);
         GameplayControls.drawNineSliceSprites(this.integerState0372, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, this.integerState0368, this.integerState0375, integerLocal1 + this.integerState0374);
-        HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 362, LobbyRoomRow.formatFourPageGuidePosition(this.integerState0367, 26135), 16777215, 560 + integerLocal1);
+        HighscoreSubmission.drawOutlinedRightAlignedText(SceneWidget.renderingSupport009State0007, (byte) -39, 362, LobbyRoomRow.formatFourPageGuidePosition(this.integerState0367, 26135), 16777215, 560 + integerLocal1);
         UsernameLoginCredentials.performAction1823(72, this.integerState0367, integerLocal1);
     }
 
@@ -645,8 +645,8 @@ final class GameMenuPanel {
             stackStringLocal7 = LobbyConnectionAndDisplaySupport.stringState0269;
           }
           UiTextAndColourSupport.drawOutlinedText(stackIntegerLocal4, stackIntegerLocal5, stackIntegerLocal6, stackStringLocal7, 80 + integerLocal8, SceneWidget.renderingSupport009State0007);
-          HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 271, VerticalScrollbar.stringState0275, 16777215, integerLocal8 + 500);
-          HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 289, QuickChatPhrase.stringState0346, 16777215, 500 + integerLocal8);
+          HighscoreSubmission.drawOutlinedRightAlignedText(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 271, VerticalScrollbar.stringState0275, 16777215, integerLocal8 + 500);
+          HighscoreSubmission.drawOutlinedRightAlignedText(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 289, QuickChatPhrase.stringState0346, 16777215, 500 + integerLocal8);
           if (integerLocal12 == 0) {
             UiTextAndColourSupport.drawOutlinedText(271, 256, 16769088, Integer.toString(LinkWidgetPainter.integerArrayState0178[integerLocal10]), integerLocal8 + 500, DraggableWidgetContainer.renderingSupport009State0005);
             for (integerLocal1 = 0; BirthDateInput.integerArrayState0238[integerLocal10] > integerLocal1; integerLocal1++) {
@@ -730,13 +730,13 @@ final class GameMenuPanel {
         integerLocal4 = DelayedInboundPacket.findSubmittedHighscoreRow((byte) 107, LoginCredentialKind.mixedSupport072State0001, ClientPlatformUtilities.integerState0222, this.mixedSupport068State0001);
         UiTextAndColourSupport.drawOutlinedText(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, integerLocal2 + 125, SceneWidget.renderingSupport009State0007);
         UiTextAndColourSupport.drawOutlinedText(105, 256, 16777215, DefaultTextWidgetRenderer.stringState0002, 333 + integerLocal2, SceneWidget.renderingSupport009State0007);
-        HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, PlayerMenuAndTooltipSupport.stringState0516, 16777215, 545 + integerLocal2);
+        HighscoreSubmission.drawOutlinedRightAlignedText(SceneWidget.renderingSupport009State0007, (byte) -39, 105, PlayerMenuAndTooltipSupport.stringState0516, 16777215, 545 + integerLocal2);
         if (byteArgument1 > -42) {
           return;
         }
         for (integerLocal1 = 0; integerLocal1 < 10; integerLocal1++) {
           integerLocal6 = 16777215;
-          HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 130 + 20 * integerLocal1, 1 + integerLocal1 + ".", integerLocal6, integerLocal2 + 115);
+          HighscoreSubmission.drawOutlinedRightAlignedText(SceneWidget.renderingSupport009State0007, (byte) -39, 130 + 20 * integerLocal1, 1 + integerLocal1 + ".", integerLocal6, integerLocal2 + 115);
         }
         objectLocal5 = CachedArchiveSource.stringState0326;
         integerLocal17 = 1;
@@ -756,9 +756,9 @@ final class GameMenuPanel {
                     integerLocal11 = 16777215;
                   }
                   UiTextAndColourSupport.drawOutlinedText(integerLocal10 * 20 + 130, 256, integerLocal11, stringArrayLocal7[integerLocal10], 125 + integerLocal2, DraggableWidgetContainer.renderingSupport009State0005);
-                  HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 130 + integerLocal10 * 20, NodeHashTableIterator.substituteIndexedPlaceholders(106, DiscardPromptAndLobbyOptions.stringState0315, new String[]{Integer.toString(integerLocal13 + 1)}), integerLocal11, 350 + integerLocal2);
+                  HighscoreSubmission.drawOutlinedRightAlignedText(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 130 + integerLocal10 * 20, NodeHashTableIterator.substituteIndexedPlaceholders(106, DiscardPromptAndLobbyOptions.stringState0315, new String[]{Integer.toString(integerLocal13 + 1)}), integerLocal11, 350 + integerLocal2);
                   UiTextAndColourSupport.drawOutlinedText(130 + integerLocal10 * 20, 256, integerLocal11, RegistrationAgreementPane.stringArrayState0021[integerLocal13], integerLocal2 + 350, DraggableWidgetContainer.renderingSupport009State0005);
-                  HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 20 * integerLocal10 + 130, Integer.toString(integerLocal14), integerLocal11, 545 + integerLocal2);
+                  HighscoreSubmission.drawOutlinedRightAlignedText(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 20 * integerLocal10 + 130, Integer.toString(integerLocal14), integerLocal11, 545 + integerLocal2);
                 }
               }
             } else {
@@ -771,9 +771,9 @@ final class GameMenuPanel {
               integerLocal8 = LoginCredentialKind.mixedSupport072State0001.integerArrayState0139[0];
               integerLocal9 = integerLocal8 % 8;
               integerLocal18 = integerLocal8 / 8;
-              HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 330, NodeHashTableIterator.substituteIndexedPlaceholders(81, DiscardPromptAndLobbyOptions.stringState0315, new String[]{Integer.toString(1 + integerLocal9)}), 16777215, integerLocal2 + 350);
+              HighscoreSubmission.drawOutlinedRightAlignedText(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 330, NodeHashTableIterator.substituteIndexedPlaceholders(81, DiscardPromptAndLobbyOptions.stringState0315, new String[]{Integer.toString(1 + integerLocal9)}), 16777215, integerLocal2 + 350);
               UiTextAndColourSupport.drawOutlinedText(330, 256, 16777215, RegistrationAgreementPane.stringArrayState0021[integerLocal9], 350 + integerLocal2, DraggableWidgetContainer.renderingSupport009State0005);
-              HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 330, Integer.toString(integerLocal18), 16777215, integerLocal2 + 545);
+              HighscoreSubmission.drawOutlinedRightAlignedText(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 330, Integer.toString(integerLocal18), 16777215, integerLocal2 + 545);
               integerLocal17 = 0;
             }
           } else {
@@ -805,7 +805,7 @@ final class GameMenuPanel {
         SoftwareRaster.fillRectangleAlpha(integerLocal1 + (4 + this.integerState0374), -8 + (this.integerState0372 + this.integerState0375), -8 + this.integerState0368, integerLocal3 + 142, 0, 150);
         GameplayControls.drawNineSliceSprites(integerLocal3 + 150, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, this.integerState0368, -13 + this.integerState0375 + this.integerState0372, integerLocal1 + this.integerState0374);
         ClientPlatformUtilities.performAction0505(this.integerState0372 + this.integerState0375, (byte) 5, this.booleanState0094, integerLocal1 + 185);
-        TextLineMetrics.performAction1104(this.integerState0370, integerLocal1 + 333, (byte) 74, this.integerState0372 + this.integerState0375, this.integerState0371);
+        TextLineMetrics.drawDidYouKnowGuideCard(this.integerState0370, integerLocal1 + 333, (byte) 74, this.integerState0372 + this.integerState0375, this.integerState0371);
     }
 
     final void updateMainMenu(int integerArgument1) {
@@ -875,15 +875,15 @@ final class GameMenuPanel {
         stackIntegerLocal5 = (AgeValidator.integerState0360 == 3) ? 488 : 490;
         integerLocal11 = stackIntegerLocal5;
         UiTextAndColourSupport.drawOutlinedText(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, 125 + integerLocal6, SceneWidget.renderingSupport009State0007);
-        HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, EmailDomainLabelValidator.stringState0190, 16777215, integerLocal8 + integerLocal6);
+        HighscoreSubmission.drawOutlinedRightAlignedText(SceneWidget.renderingSupport009State0007, (byte) -39, 105, EmailDomainLabelValidator.stringState0190, 16777215, integerLocal8 + integerLocal6);
         if (byteArgument1 != 45) {
           this.integerState0374 = -41;
         }
         boolean frameRemainderLocal21 = true;
-        HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, LobbyLabelsAndMode.stringState0391, 16777215, integerLocal6 + integerLocal9);
-        HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, LobbyGameContextSupport.stringState0221, 16777215, integerLocal10 + integerLocal6);
-        HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, AchievementPopupEntry.stringState0583, 16777215, integerLocal6 + integerLocal11);
-        HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, GameAssets.stringState0501, 16777215, 545 + integerLocal6);
+        HighscoreSubmission.drawOutlinedRightAlignedText(SceneWidget.renderingSupport009State0007, (byte) -39, 105, LobbyLabelsAndMode.stringState0391, 16777215, integerLocal6 + integerLocal9);
+        HighscoreSubmission.drawOutlinedRightAlignedText(SceneWidget.renderingSupport009State0007, (byte) -39, 105, LobbyGameContextSupport.stringState0221, 16777215, integerLocal10 + integerLocal6);
+        HighscoreSubmission.drawOutlinedRightAlignedText(SceneWidget.renderingSupport009State0007, (byte) -39, 105, AchievementPopupEntry.stringState0583, 16777215, integerLocal6 + integerLocal11);
+        HighscoreSubmission.drawOutlinedRightAlignedText(SceneWidget.renderingSupport009State0007, (byte) -39, 105, GameAssets.stringState0501, 16777215, 545 + integerLocal6);
         integerLocal12 = -1;
         objectLocal13 = BoundedRandomAccessFile.stringState0230;
         if (this.mixedSupport020State0001 != null) {
@@ -917,7 +917,7 @@ final class GameMenuPanel {
         }
         for (integerLocal1 = 0; 10 > integerLocal1; integerLocal1++) {
           integerLocal16 = 16777215;
-          HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 130 + integerLocal1 * 20, integerLocal1 + 1 + ".", integerLocal16, integerLocal6 + 115);
+          HighscoreSubmission.drawOutlinedRightAlignedText(SceneWidget.renderingSupport009State0007, (byte) -39, 130 + integerLocal1 * 20, integerLocal1 + 1 + ".", integerLocal16, integerLocal6 + 115);
         }
         if (objectLocal13 != null) {
           ChatAndAccountState.drawOutlinedCenteredText(16777215, 320 + integerLocal6, (String) (objectLocal13), 220, (byte) 75, SceneWidget.renderingSupport009State0007);
@@ -934,7 +934,7 @@ final class GameMenuPanel {
         if (0 < this.integerState0367) {
           this.integerState0367 = this.integerState0367 - 1;
           VerticalScrollPane.playMenuMoveSound(-65);
-          QuickChatCategory.performAction0042((byte) -76);
+          QuickChatCategory.resetGuideAnimation((byte) -76);
         }
     }
 
@@ -1556,11 +1556,11 @@ final class GameMenuPanel {
         integerLocal4 = -44 / ((63 - integerArgument1) / 44);
         integerLocal5 = DelayedInboundPacket.findSubmittedHighscoreRow((byte) 107, LoginCredentialKind.mixedSupport072State0001, ClientPlatformUtilities.integerState0222, this.mixedSupport068State0001);
         UiTextAndColourSupport.drawOutlinedText(105, 256, 16777215, ReturnedShapeUpdate.stringState0597, 125 + integerLocal2, SceneWidget.renderingSupport009State0007);
-        HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, IntrusiveNodeHashTable.stringState0362, 16777215, integerLocal2 + 400);
-        HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 105, PlayerMenuAndTooltipSupport.stringState0516, 16777215, 545 + integerLocal2);
+        HighscoreSubmission.drawOutlinedRightAlignedText(SceneWidget.renderingSupport009State0007, (byte) -39, 105, IntrusiveNodeHashTable.stringState0362, 16777215, integerLocal2 + 400);
+        HighscoreSubmission.drawOutlinedRightAlignedText(SceneWidget.renderingSupport009State0007, (byte) -39, 105, PlayerMenuAndTooltipSupport.stringState0516, 16777215, 545 + integerLocal2);
         for (integerLocal1 = 0; integerLocal1 < 10; integerLocal1++) {
           integerLocal7 = 16777215;
-          HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 130 + integerLocal1 * 20, 1 + integerLocal1 + ".", integerLocal7, integerLocal2 + 115);
+          HighscoreSubmission.drawOutlinedRightAlignedText(SceneWidget.renderingSupport009State0007, (byte) -39, 130 + integerLocal1 * 20, 1 + integerLocal1 + ".", integerLocal7, integerLocal2 + 115);
         }
         objectLocal6 = CachedArchiveSource.stringState0326;
         integerLocal18 = 1;
@@ -1580,8 +1580,8 @@ final class GameMenuPanel {
                   }
                   integerLocal15 = 1 + integerLocal13 % 256;
                   UiTextAndColourSupport.drawOutlinedText(130 + 20 * integerLocal11, 256, integerLocal12, stringArrayLocal8[integerLocal11], 125 + integerLocal2, DraggableWidgetContainer.renderingSupport009State0005);
-                  HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 20 * integerLocal11 + 130, Integer.toString(integerLocal15), integerLocal12, integerLocal2 + 400);
-                  HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, integerLocal11 * 20 + 130, Integer.toString(integerLocal14), integerLocal12, integerLocal2 + 545);
+                  HighscoreSubmission.drawOutlinedRightAlignedText(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 20 * integerLocal11 + 130, Integer.toString(integerLocal15), integerLocal12, integerLocal2 + 400);
+                  HighscoreSubmission.drawOutlinedRightAlignedText(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, integerLocal11 * 20 + 130, Integer.toString(integerLocal14), integerLocal12, integerLocal2 + 545);
                 }
               }
             } else {
@@ -1593,10 +1593,10 @@ final class GameMenuPanel {
               UiTextAndColourSupport.drawOutlinedText(330, 256, 16777215, AppletSessionCookie.stringState0372, integerLocal2 + 125, DraggableWidgetContainer.renderingSupport009State0005);
               integerLocal9 = LoginCredentialKind.mixedSupport072State0001.integerArrayState0139[0];
               integerLocal10 = integerLocal9 % 256 + 1;
-              HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 330, Integer.toString(integerLocal10), 16777215, 400 + integerLocal2);
+              HighscoreSubmission.drawOutlinedRightAlignedText(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 330, Integer.toString(integerLocal10), 16777215, 400 + integerLocal2);
               integerLocal19 = integerLocal9 >>> 8;
               integerLocal18 = 0;
-              HighscoreSubmission.performAction0918(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 330, Integer.toString(integerLocal19), 16777215, integerLocal2 + 545);
+              HighscoreSubmission.drawOutlinedRightAlignedText(DraggableWidgetContainer.renderingSupport009State0005, (byte) -39, 330, Integer.toString(integerLocal19), 16777215, integerLocal2 + 545);
             }
           } else {
             objectLocal6 = TextFieldValidator.stringState0633;
@@ -1937,11 +1937,11 @@ final class GameMenuPanel {
           stackIntegerLocal4 = (3 != AgeValidator.integerState0360) ? 490 : 488;
           integerLocal16 = stackIntegerLocal4;
           UiTextAndColourSupport.drawOutlinedText(integerArgument6, 256, integerArgument2, stringArgument8, 125 + integerArgument10, renderingSupport009Argument1);
-          HighscoreSubmission.performAction0918(renderingSupport009Argument1, (byte) -39, integerArgument6, Integer.toString(integerArgument9), integerArgument2, integerLocal13 + integerArgument10);
-          HighscoreSubmission.performAction0918(renderingSupport009Argument1, (byte) -39, integerArgument6, Integer.toString(integerLocal11), integerArgument2, integerLocal14 + integerArgument10);
-          HighscoreSubmission.performAction0918(renderingSupport009Argument1, (byte) -39, integerArgument6, integerArgument7 + "%", integerArgument2, integerLocal15 + integerArgument10);
-          HighscoreSubmission.performAction0918(renderingSupport009Argument1, (byte) -39, integerArgument6, integerArgument4 + "%", integerArgument2, integerArgument10 + integerLocal16);
-          HighscoreSubmission.performAction0918(renderingSupport009Argument1, (byte) -39, integerArgument6, integerArgument3 + "%", integerArgument2, integerArgument10 + 545);
+          HighscoreSubmission.drawOutlinedRightAlignedText(renderingSupport009Argument1, (byte) -39, integerArgument6, Integer.toString(integerArgument9), integerArgument2, integerLocal13 + integerArgument10);
+          HighscoreSubmission.drawOutlinedRightAlignedText(renderingSupport009Argument1, (byte) -39, integerArgument6, Integer.toString(integerLocal11), integerArgument2, integerLocal14 + integerArgument10);
+          HighscoreSubmission.drawOutlinedRightAlignedText(renderingSupport009Argument1, (byte) -39, integerArgument6, integerArgument7 + "%", integerArgument2, integerLocal15 + integerArgument10);
+          HighscoreSubmission.drawOutlinedRightAlignedText(renderingSupport009Argument1, (byte) -39, integerArgument6, integerArgument4 + "%", integerArgument2, integerArgument10 + integerLocal16);
+          HighscoreSubmission.drawOutlinedRightAlignedText(renderingSupport009Argument1, (byte) -39, integerArgument6, integerArgument3 + "%", integerArgument2, integerArgument10 + 545);
           if (integerArgument5 != -5328) {
             this.integerState0369 = 81;
           }
@@ -1970,7 +1970,7 @@ final class GameMenuPanel {
         if (this.integerState0367 < 3) {
           this.integerState0367 = this.integerState0367 + 1;
           VerticalScrollPane.playMenuMoveSound(120);
-          QuickChatCategory.performAction0042((byte) -87);
+          QuickChatCategory.resetGuideAnimation((byte) -87);
         }
         int integerLocal1 = 116 % ((integerArgument1 - 18) / 61);
     }
@@ -2090,7 +2090,7 @@ final class GameMenuPanel {
         if (integerLocal1 == 3 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           VerticalScrollPane.playMenuMoveSound(-80);
-          PlayerNameAvailabilityValidator.performAction0825(0, booleanArgument2);
+          PlayerNameAvailabilityValidator.requestMultiplayerEntry(0, booleanArgument2);
           return true;
         }
         if (integerLocal1 == 4 &&
@@ -2215,7 +2215,7 @@ final class GameMenuPanel {
         if (integerLocal1 == 8 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           if (MultiplayerRankingTable.fullscreenCanvasState0001 == null) {
-            HuffmanCodec.performAction0823(2, booleanArgument2);
+            HuffmanCodec.openFullscreenOrShowNotice(2, booleanArgument2);
           } else {
             WidgetStateStyle.performAction1548(false);
           }
@@ -2268,7 +2268,7 @@ final class GameMenuPanel {
           HighscoreTableRequests.booleanState0005 = false;
           ComponentContainer.renderingSupport007State0006 = GameMenuAndAccountSupport.buildGameMenu(false, false, 0, false, ComponentContainer.gameSessionState0002.booleanState0147, 32357, false, false);
           ModelDecodingAndLobbyLabels.clearActiveGameSessions((byte) -30);
-          DisplayMode.performAction0341(booleanArgument2, 95);
+          DisplayMode.showProgressConfirmationOrContinue(booleanArgument2, 95);
           VerticalScrollPane.playMenuMoveSound(126);
           return true;
         }

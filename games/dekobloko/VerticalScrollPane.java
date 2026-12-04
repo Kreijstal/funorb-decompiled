@@ -187,7 +187,7 @@ final class VerticalScrollPane extends SceneWidget {
           integerLocal2 = 0;
         }
         if (2 == TextHotspotBounds.integerState0585 &&
-          !ChatMessage.computeBoolean0666((byte) -53)) {
+          !ChatMessage.canQuickChatToSelectedPrivateRecipient((byte) -53)) {
           integerLocal2 = 0;
         }
         if (KeyboardEventState.integerState0931 == 84) {
@@ -219,7 +219,7 @@ final class VerticalScrollPane extends SceneWidget {
                 if (ReturnedShape.getChatChannelVisibility(0, integerLocal5) == 2) {
                   ChatVisibilityAndOptionSupport.setChatChannelVisibility(integerLocal5, integerArgument3, 1, (byte) 71);
                 }
-                UiComponent.performAction0208(integerArgument1, (byte) -85, TextHotspotBounds.integerState0585, ChatAndAccountState.stringState0149, -1, stringLocal4);
+                UiComponent.sendChatOrQuickChatMessage(integerArgument1, (byte) -85, TextHotspotBounds.integerState0585, ChatAndAccountState.stringState0149, -1, stringLocal4);
                 BufferedSocket.resetChatComposition((byte) 94);
               }
             }

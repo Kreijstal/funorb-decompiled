@@ -267,7 +267,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
         }
     }
 
-    final static LobbyContactRow computeSceneWidgetPart0141013(int integerArgument1, boolean booleanArgument2, byte byteArgument3) {
+    final static LobbyContactRow updateFriendRosterPanel(int integerArgument1, boolean booleanArgument2, byte byteArgument3) {
         VerticalScrollPane stackSceneWidgetPart008Local1;
         int stackIntegerLocal2;
         int stackIntegerLocal3;
@@ -494,7 +494,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
         RuntimeException caughtExceptionLocal7 = null;
         try {
           if (integerArgument4 != 21828) {
-            ComponentDecorator.computeSceneWidgetPart0141013(-121, true, (byte) -35);
+            ComponentDecorator.updateFriendRosterPanel(-121, true, (byte) -35);
           }
           if (PopupActionMenu.decodeArchivedSpriteSheet(integerArgument2, resourceArchiveArgument1, integerArgument3, 78)) {
             stackIndexedSpriteLocal3 = DefaultTextWidgetRenderer.takeFirstDecodedIndexedSprite(0);

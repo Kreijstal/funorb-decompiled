@@ -142,10 +142,10 @@ final class CipherPacketBuffer extends PacketBuffer {
           AccountFieldStatusIndicator.layoutSlidingLobbyColumns((byte) -89);
         }
         if (DelayedInboundPacket.integerState0064 > 0) {
-          BirthDateValidator.performAction1350(DelayedInboundPacket.integerState0064, 114);
+          BirthDateValidator.layoutSlidingLobbyRoomPanels(DelayedInboundPacket.integerState0064, 114);
         }
         if (!(MatchOptionsAndSpecialTileArt.integerState0778 <= 0)) {
-          BirthDateValidator.performAction1350(MatchOptionsAndSpecialTileArt.integerState0778, 112);
+          BirthDateValidator.layoutSlidingLobbyRoomPanels(MatchOptionsAndSpecialTileArt.integerState0778, 112);
         }
         if (integerArgument1 != -4840) {
           CipherPacketBuffer.resetStaticState((byte) 73);

@@ -594,7 +594,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
             objectLocal11 = cipherPacketBufferLocal8.readNullTerminatedString((byte) -38);
             GameMenuAndAccountSupport.stringState0159 = ((String) (objectLocal11)).intern();
             integerLocal13 = cipherPacketBufferLocal8.readUnsignedByte((byte) -125);
-            BufferedFile.performAction1112((byte) 12, integerLocal13);
+            BufferedFile.applyPackedChatVisibilitySettings((byte) 12, integerLocal13);
             return;
           }
           if (LobbyGameAndFriendState.secondaryNodeHashTableState0003 == null) {

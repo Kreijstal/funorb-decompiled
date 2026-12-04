@@ -21,7 +21,7 @@ final class LobbyPacketAndAccountSupport {
         rgbSpriteState0040 = null;
     }
 
-    final static void performAction1218(int integerArgument1) {
+    final static void readPendingServiceResponse(int integerArgument1) {
         RuntimeException caughtExceptionLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;

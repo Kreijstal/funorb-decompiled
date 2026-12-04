@@ -163,7 +163,7 @@ final class LobbyPlayerRow extends SceneWidget {
           ValidationStatusIcon.sceneWidgetState0035 = new SceneWidget(0L, (SceneWidget) null);
           ValidationStatusIcon.sceneWidgetState0035.addChild(DisplayMode.mixedSupport006State0001.sceneWidgetPart011State0001, -16834);
           ValidationStatusIcon.sceneWidgetState0035.addChild(IterableNodeCollection.sceneWidgetState0126, -16834);
-          BirthDateChatEnableForm.performAction1048(5);
+          BirthDateChatEnableForm.layoutLobbyPanels(5);
           return;
         }
         AppletPageNavigation.sceneWidgetState0003.addChild(DirectByteStorage.sceneWidgetState0034, -16834);
@@ -172,7 +172,7 @@ final class LobbyPlayerRow extends SceneWidget {
         ValidationStatusIcon.sceneWidgetState0035 = new SceneWidget(0L, (SceneWidget) null);
         ValidationStatusIcon.sceneWidgetState0035.addChild(DisplayMode.mixedSupport006State0001.sceneWidgetPart011State0001, -16834);
         ValidationStatusIcon.sceneWidgetState0035.addChild(IterableNodeCollection.sceneWidgetState0126, -16834);
-        BirthDateChatEnableForm.performAction1048(5);
+        BirthDateChatEnableForm.layoutLobbyPanels(5);
     }
 
     LobbyPlayerRow(String stringArgument1, String stringArgument2, long longArgument3) {

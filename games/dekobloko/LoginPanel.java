@@ -291,7 +291,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
 
     final String getAccountIdentifier(int integerArgument1) {
         if (integerArgument1 != 80) {
-          LoginPanel.performAction0630(false, false, -20);
+          LoginPanel.updateIgnoreListPanel(false, false, -20);
         }
         if (this.uiComponentPart028State0001.stringState0078 == null) {
           return "";
@@ -299,7 +299,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
         return this.uiComponentPart028State0001.stringState0078;
     }
 
-    final static void performAction0630(boolean booleanArgument1, boolean booleanArgument2, int integerArgument3) {
+    final static void updateIgnoreListPanel(boolean booleanArgument1, boolean booleanArgument2, int integerArgument3) {
         VerticalScrollPane stackSceneWidgetPart008Local1;
         int stackIntegerLocal2;
         int stackIntegerLocal3;
@@ -439,7 +439,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
         integerLocal5 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (integerArgument1 >= -5) {
-            LoginPanel.performAction0630(true, true, -20);
+            LoginPanel.updateIgnoreListPanel(true, true, -20);
           }
           if ((characterArgument2 <= 0 ||
             128 <= characterArgument2) &&
@@ -597,11 +597,11 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
         try {
           if (interactiveComponentArgument3 != this.interactiveComponentState0005) {
             if (interactiveComponentArgument3 == this.interactiveComponentState0004) {
-              LabeledCheckboxWidget.performAction0612(0);
+              LabeledCheckboxWidget.openRegistrationPanel(0);
             } else {
               if (interactiveComponentArgument3 == this.interactiveComponentState0003) {
                 if (this.booleanState0067) {
-                  RichTextWidget.performAction1367(17);
+                  RichTextWidget.queueAccountDialogAction(17);
                 } else {
                   if (this.booleanState0068) {
                     ResizableModalDialog.performAction1557((byte) -73);

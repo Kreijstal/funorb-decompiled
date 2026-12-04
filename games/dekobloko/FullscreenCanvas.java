@@ -70,7 +70,7 @@ final class FullscreenCanvas extends java.awt.Canvas implements java.awt.event.F
         QuickChatParameterKind.pollAccountFormInput((byte) 57);
     }
 
-    final static boolean computeBoolean1380(int integerArgument1) {
+    final static boolean canEnterFreeTextChat(int integerArgument1) {
         if (integerArgument1 != 2) {
           return false;
         }

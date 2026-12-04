@@ -43,7 +43,7 @@ final class ClientPlatformUtilities {
         }
     }
 
-    final static void performAction0507(int integerArgument1, boolean booleanArgument2) {
+    final static void drawLobbyAndQuickChatOverlays(int integerArgument1, boolean booleanArgument2) {
         if (RichTextLayout.hasBlockingInterfaceOverlay((byte) 80)) {
           booleanArgument2 = false;
         }

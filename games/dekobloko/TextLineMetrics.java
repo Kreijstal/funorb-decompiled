@@ -32,7 +32,7 @@ final class TextLineMetrics {
         return 0;
     }
 
-    final static void performAction1104(int integerArgument1, int integerArgument2, byte byteArgument3, int integerArgument4, int integerArgument5) {
+    final static void drawDidYouKnowGuideCard(int integerArgument1, int integerArgument2, byte byteArgument3, int integerArgument4, int integerArgument5) {
         UiTextAndColourSupport.drawOutlinedText(integerArgument4 + 20, 256, 16777215, PopupAndWidgetState.stringState0371, integerArgument2, SceneWidget.renderingSupport009State0007);
         DraggableWidgetContainer.renderingSupport009State0005.drawParagraph(LoginCredentials.tutorialTips[integerArgument1], integerArgument2, integerArgument4 + 24, 120, 200, 16777215, -1, 0, 0, 16);
         if (integerArgument1 == 0) {
@@ -113,9 +113,9 @@ final class TextLineMetrics {
         return -1 + this.characterXPositions.length;
     }
 
-    final static boolean computeBoolean1105(int integerArgument1) {
+    final static boolean pollMasterArchiveIndexReady(int integerArgument1) {
         if (integerArgument1 != 48) {
-          TextLineMetrics.performAction1104(-116, 95, (byte) -90, 127, 46);
+          TextLineMetrics.drawDidYouKnowGuideCard(-116, 95, (byte) -90, 127, 46);
           return ProxySocketFactory.js5ArchiveManagerState0001.pollMasterIndex(true);
         }
         return ProxySocketFactory.js5ArchiveManagerState0001.pollMasterIndex(true);

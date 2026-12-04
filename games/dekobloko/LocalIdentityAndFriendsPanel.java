@@ -62,7 +62,7 @@ final class LocalIdentityAndFriendsPanel {
         }
     }
 
-    final static void performAction0828(byte byteArgument1) {
+    final static void markAppletStartupPreference(byte byteArgument1) {
         if (byteArgument1 != -36) {
           asyncTaskState0004 = (AsyncTask) null;
           LoginCredentials.setAppletStartupMarker(DraggableWidgetContainer.getActiveApplet(25144), 0);

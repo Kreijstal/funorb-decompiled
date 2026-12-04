@@ -244,12 +244,12 @@ class EditableTextField extends InteractiveComponent {
         }
     }
 
-    final static void performAction1445(boolean booleanArgument1) {
+    final static void showProgressAndQueueOptionalGuestAction(boolean booleanArgument1) {
         QuickChatCategoryArchive.showClientProgressPanel(-1199770620);
         if (booleanArgument1) {
           return;
         }
-        MouseWheelInput.performAction0670(4, (byte) -104);
+        MouseWheelInput.setPendingAccountDialogAction(4, (byte) -104);
     }
 
     private final void insertTextAtCaret(String stringArgument1, boolean booleanArgument2) {
@@ -394,7 +394,7 @@ class EditableTextField extends InteractiveComponent {
         stringArrayState0040 = null;
         secureRandomState0001 = null;
         if (integerArgument1 != 81) {
-          EditableTextField.performAction1445(true);
+          EditableTextField.showProgressAndQueueOptionalGuestAction(true);
         }
     }
 

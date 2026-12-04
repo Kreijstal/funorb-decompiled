@@ -55,13 +55,13 @@ final class BirthDateTextFields extends BirthDateInput {
           if (0 != MenuSelectionInput.sceneWidgetState0111.integerState0891 &&
             !RasterStateSnapshot.booleanState0221) {
             if (PacketBuffer.booleanState0228) {
-              AppletPageNavigation.performAction0061(-1045);
+              AppletPageNavigation.openDefaultQuickChatMenu(-1045);
             } else {
               LoginCredentials.booleanState0085 = true;
             }
           }
           if (LoginCredentials.booleanState0085) {
-            ContextualClientException.performAction0764(20, integerArgument4, 113, integerArgument2, integerArgument8, integerArgument7, integerArgument7, stringArgument5, integerArgument1);
+            ContextualClientException.layoutChatCompositionPanel(20, integerArgument4, 113, integerArgument2, integerArgument8, integerArgument7, integerArgument7, stringArgument5, integerArgument1);
             AccountRegistrationPanel.sceneWidgetState0116.updateWidgetTreeInput(false, booleanArgument3);
             if (!booleanArgument3) {
               return;

@@ -83,7 +83,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           } else {
             AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
             GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
-            MultiplayerRankingTable.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
+            MultiplayerRankingTable.updateLobbyPlayerRows(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
           }
         } else {
           if (AccountCreationResultPanel.integerState0934 == SoftwareRaster.integerState0285 &&
@@ -110,7 +110,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
               } else {
                 AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
                 GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
-                MultiplayerRankingTable.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
+                MultiplayerRankingTable.updateLobbyPlayerRows(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
               }
             } else {
               PopupLayoutAndChatInputSupport.integerState0857 = RichTextLayout.integerState0162;
@@ -134,11 +134,11 @@ final class StandardContentDialog extends ContentTransitionDialog {
               } else {
                 AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
                 GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
-                MultiplayerRankingTable.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
+                MultiplayerRankingTable.updateLobbyPlayerRows(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
               }
             }
             DekoBlokoClient.updateLobbyRoomRows(integerArgument2, integerArgument3, booleanArgument1, integerArgument9, booleanArgument4, integerArgument10, (byte) -119);
-            MultiplayerRankingTable.performAction0296(integerArgument2, -17339, integerArgument10, ValidationStatus.sceneWidgetPart008State0006, booleanArgument1);
+            MultiplayerRankingTable.updateLobbyPlayerRows(integerArgument2, -17339, integerArgument10, ValidationStatus.sceneWidgetPart008State0006, booleanArgument1);
             ArrayWidgetContainer.integerState0552 = ArrayWidgetContainer.integerState0552 + 1;
             return;
           }
@@ -172,14 +172,14 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 } else {
                   AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
                   GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
-                  MultiplayerRankingTable.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
+                  MultiplayerRankingTable.updateLobbyPlayerRows(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
                 }
                 DekoBlokoClient.updateLobbyRoomRows(integerArgument2, integerArgument3, booleanArgument1, integerArgument9, booleanArgument4, integerArgument10, (byte) -119);
-                MultiplayerRankingTable.performAction0296(integerArgument2, -17339, integerArgument10, ValidationStatus.sceneWidgetPart008State0006, booleanArgument1);
+                MultiplayerRankingTable.updateLobbyPlayerRows(integerArgument2, -17339, integerArgument10, ValidationStatus.sceneWidgetPart008State0006, booleanArgument1);
                 ArrayWidgetContainer.integerState0552 = ArrayWidgetContainer.integerState0552 + 1;
                 return;
               }
-              BirthDateChatEnableForm.performAction1048(5);
+              BirthDateChatEnableForm.layoutLobbyPanels(5);
             } else {
               BirthDateInput.performAction1700(false, -2);
             }
@@ -206,7 +206,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             } else {
               AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
               GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
-              MultiplayerRankingTable.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
+              MultiplayerRankingTable.updateLobbyPlayerRows(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
             }
           } else {
             PopupLayoutAndChatInputSupport.integerState0857 = RichTextLayout.integerState0162;
@@ -229,7 +229,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
               } else {
                 AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
                 GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
-                MultiplayerRankingTable.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
+                MultiplayerRankingTable.updateLobbyPlayerRows(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
               }
             } else {
               MatchOptionsAndSpecialTileArt.sceneWidgetState0117.integerState0916 = 1;
@@ -243,7 +243,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
               if (!NanoFrameTimer.booleanState0028) {
                 AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
                 GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
-                MultiplayerRankingTable.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
+                MultiplayerRankingTable.updateLobbyPlayerRows(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
               } else {
                 if (AccountValidationResult.sceneWidgetPart013State0001.integerState0840 <= AccountValidationResult.sceneWidgetPart013State0001.integerState0843) {
                   AbstractSprite.sceneWidgetState0039.booleanState0212 = false;
@@ -252,14 +252,14 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 } else {
                   AbstractSprite.sceneWidgetState0039.booleanState0212 = true;
                   GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0089.stringState0598 = null;
-                  MultiplayerRankingTable.performAction0296(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
+                  MultiplayerRankingTable.updateLobbyPlayerRows(integerArgument2, -17339, integerArgument10, GameMenuOption.sceneWidgetPart008State0002, booleanArgument1);
                 }
               }
             }
           }
         }
         DekoBlokoClient.updateLobbyRoomRows(integerArgument2, integerArgument3, booleanArgument1, integerArgument9, booleanArgument4, integerArgument10, (byte) -119);
-        MultiplayerRankingTable.performAction0296(integerArgument2, -17339, integerArgument10, ValidationStatus.sceneWidgetPart008State0006, booleanArgument1);
+        MultiplayerRankingTable.updateLobbyPlayerRows(integerArgument2, -17339, integerArgument10, ValidationStatus.sceneWidgetPart008State0006, booleanArgument1);
         ArrayWidgetContainer.integerState0552 = ArrayWidgetContainer.integerState0552 + 1;
     }
 

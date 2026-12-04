@@ -91,7 +91,7 @@ final class UiTextAndColourSupport {
           SceneWidget.mixedSupport099State0001.addLobbyPlayerActions(true, 29072);
           SceneWidget.mixedSupport099State0001.addPlayerContactActions(0, (byte) -43, (int[]) null);
           if (integerArgument6 >= -53) {
-            UiTextAndColourSupport.computeInteger0533((byte) 105);
+            UiTextAndColourSupport.getTicksSinceKeyboardInput((byte) 105);
           }
           SceneWidget.mixedSupport099State0001.addReportPlayerAction(17);
           mixedSupport099Local1 = SceneWidget.mixedSupport099State0001;
@@ -148,7 +148,7 @@ final class UiTextAndColourSupport {
         }
     }
 
-    final static int computeInteger0533(byte byteArgument1) {
+    final static int getTicksSinceKeyboardInput(byte byteArgument1) {
         if (byteArgument1 != -108) {
           UiTextAndColourSupport.interpolateRgbAndScaleBrightness(29, -113, -26, -55, -110);
           return LobbyLabelsAndMode.integerState0569;

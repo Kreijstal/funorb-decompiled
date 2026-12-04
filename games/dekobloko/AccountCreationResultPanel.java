@@ -33,18 +33,18 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         AbuseReportPanel.booleanState0113 = false;
         int integerLocal1 = -22 % ((-14 - integerArgument1) / 35);
         BirthDateInput.booleanState0198 = false;
-        MouseWheelInput.performAction0670(-1, (byte) -122);
+        MouseWheelInput.setPendingAccountDialogAction(-1, (byte) -122);
         ModalDialogHost.mixedSupport004State0001 = LobbyOptionAndOverlaySupport.mixedSupport004State0005;
         GameAssets.mixedSupport004State0004 = LobbyOptionAndOverlaySupport.mixedSupport004State0005;
     }
 
     public final void onWidgetActivated(byte byteArgument1, int integerArgument2, InteractiveComponent interactiveComponentArgument3, int integerArgument4, int integerArgument5) {
         if (this.booleanState0226) {
-          ArchiveNetworkClient.performAction0348(false, true, (byte) 66);
+          ArchiveNetworkClient.openLoginWithoutPrefill(false, true, (byte) 66);
           return;
         }
         try {
-          AnimatedTextPopup.performAction0749((byte) -51);
+          AnimatedTextPopup.submitStoredEmailLogin((byte) -51);
           this.closeDialog(-128);
           if (byteArgument1 != 67) {
             mixedSupport116State0004 = (MenuSelectionInput) null;
@@ -62,7 +62,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         RuntimeException caughtExceptionLocal5 = null;
         RuntimeException runtimeExceptionLocal6 = null;
         try {
-          LabeledWidgetContainer.performAction0355(booleanArgument5, -5540, stringArgument6, integerArgument1, booleanArgument3);
+          LabeledWidgetContainer.configureClientDialogChoices(booleanArgument5, -5540, stringArgument6, integerArgument1, booleanArgument3);
           ClientStartupRouteState.integerState0224 = integerArgument4;
           CacheWorkQueue.booleanState0079 = !booleanArgument3;
           if (integerArgument2 >= -70) {
@@ -200,7 +200,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               stringLocal5 = mixedSupport016Argument2.stringState0075;
               if (mixedSupport016Argument2.integerState0101 == 248) {
                 if (!booleanArgument1) {
-                  LocalIdentityAndFriendsPanel.performAction0828((byte) -36);
+                  LocalIdentityAndFriendsPanel.markAppletStartupPreference((byte) -36);
                 }
                 this.booleanState0226 = true;
                 stringLocal5 = DualNodeDeque.stringState0007;

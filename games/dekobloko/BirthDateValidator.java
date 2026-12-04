@@ -153,7 +153,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         }
     }
 
-    final static void performAction1350(int integerArgument1, int integerArgument2) {
+    final static void layoutSlidingLobbyRoomPanels(int integerArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = (AccountCreationResultPanel.integerState0934 - 640) / 2;
@@ -212,7 +212,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           if (MultiplayerRankingTable.uiComponentPart012State0001 != null) {
             MultiplayerRankingTable.uiComponentPart012State0001.closeDialog(8);
           }
-          stringLocal1 = WhirlpoolHasher.computeString1341((byte) 103);
+          stringLocal1 = WhirlpoolHasher.getLoginPrefillIdentifier((byte) 103);
           LoginAndBoardViewState.uiComponentPart013State0001 = new LoginPanel(stringLocal1, (String) null, booleanArgument1, false, false);
           RootInterfaceState.uiComponentPart016State0001.showDialog((byte) -107, LabeledWidgetContainer.uiComponentPart023State0001);
           LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(LoginAndBoardViewState.uiComponentPart013State0001, (byte) 101);

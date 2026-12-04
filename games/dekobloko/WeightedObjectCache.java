@@ -25,7 +25,7 @@ final class WeightedObjectCache {
           return;
         }
         ResourceArchive resourceArchiveLocal6 = (ResourceArchive) null;
-        WeightedObjectCache.performAction0928((ResourceArchive) null, 118);
+        WeightedObjectCache.initializeSocialListPanels((ResourceArchive) null, 118);
         ObjectCacheEntry cachedMixedSupport140Local7 = (ObjectCacheEntry) (this.nodeHashTableState0002.get(longArgument2, (byte) -37));
         mixedSupport140Local4 = cachedMixedSupport140Local7;
         mixedSupport140Local5 = cachedMixedSupport140Local7;
@@ -103,7 +103,7 @@ final class WeightedObjectCache {
         this(integerArgument1, integerArgument1);
     }
 
-    final static void performAction0928(ResourceArchive resourceArchiveArgument1, int integerArgument2) {
+    final static void initializeSocialListPanels(ResourceArchive resourceArchiveArgument1, int integerArgument2) {
         SceneWidget sceneWidgetLocal1 = null;
         SceneWidget sceneWidgetLocal2 = null;
         SceneWidget sceneWidgetLocal3 = null;
@@ -144,7 +144,7 @@ final class WeightedObjectCache {
         integerArrayState0141 = null;
         if (byteArgument1 < 36) {
           ResourceArchive resourceArchiveLocal1 = (ResourceArchive) null;
-          WeightedObjectCache.performAction0928((ResourceArchive) null, 120);
+          WeightedObjectCache.initializeSocialListPanels((ResourceArchive) null, 120);
         }
     }
 

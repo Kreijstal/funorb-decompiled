@@ -365,14 +365,14 @@ final class CachedArchiveSource extends ArchiveProvider {
         return (ArchiveRequest) (objectLocal3);
     }
 
-    final static int computeInteger0952(int integerArgument1, int integerArgument2) {
+    final static int calculateConsecutiveChainBonus(int integerArgument1, int integerArgument2) {
         if (integerArgument1 != 32085) {
           CachedArchiveSource.clearStaticReferences(false);
         }
         return 500 * ((-1 + integerArgument2) * integerArgument2);
     }
 
-    final static void performAction0945(byte byteArgument1, int integerArgument2) {
+    final static void setScreenshotCarouselTiming(byte byteArgument1, int integerArgument2) {
         DelegatingCanvas.integerState0147 = integerArgument2 * 100 / 150;
         DelegatingCanvas.integerState0148 = (integerArgument2 << 16) / 150;
         DelegatingCanvas.integerState0146 = integerArgument2 * 400 / 150;

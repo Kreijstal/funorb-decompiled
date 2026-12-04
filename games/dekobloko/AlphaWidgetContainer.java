@@ -48,7 +48,7 @@ final class AlphaWidgetContainer extends ComponentDecorator {
           rgbSpriteLocal2.drawWithOpacity(integerArgument1 + this.integerState0110, integerArgument4 + this.integerState0104, this.integerState0187);
           return;
         }
-        AlphaWidgetContainer.performAction0416((byte) -51);
+        AlphaWidgetContainer.advanceChatPanelSlide((byte) -51);
         if (0 != integerArgument3) {
           return;
         }
@@ -86,7 +86,7 @@ final class AlphaWidgetContainer extends ComponentDecorator {
         this.integerState0187 = 256;
     }
 
-    final static void performAction0416(byte byteArgument1) {
+    final static void advanceChatPanelSlide(byte byteArgument1) {
         if (QuickChatCategory.integerState0017 != CachedArchiveSource.framebufferState0001.integerState0191) {
           GameSession.integerState0618 = GameSession.integerState0618 + (CachedArchiveSource.framebufferState0001.integerState0191 - QuickChatCategory.integerState0017);
           QuickChatCategory.integerState0017 = CachedArchiveSource.framebufferState0001.integerState0191;
@@ -94,7 +94,7 @@ final class AlphaWidgetContainer extends ComponentDecorator {
             ModalDialog.integerState0073 = ModalDialog.integerState0073 - 1;
           }
           if (!(ModalDialog.integerState0073 <= 0)) {
-            LinkWidgetPainter.performAction1203((byte) -100);
+            LinkWidgetPainter.updateChatPanelSlideBounds((byte) -100);
           }
           if (byteArgument1 < 51) {
             AlphaWidgetContainer.clearStaticReferences(-58);
@@ -106,7 +106,7 @@ final class AlphaWidgetContainer extends ComponentDecorator {
           ModalDialog.integerState0073 = ModalDialog.integerState0073 - 1;
         }
         if (!(ModalDialog.integerState0073 <= 0)) {
-          LinkWidgetPainter.performAction1203((byte) -100);
+          LinkWidgetPainter.updateChatPanelSlideBounds((byte) -100);
         }
         if (byteArgument1 >= 51) {
           return;

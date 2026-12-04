@@ -46,7 +46,7 @@ final class LoginCredentials {
 
     final boolean isAccountFieldIncluded(boolean booleanArgument1) {
         if (!booleanArgument1) {
-          LoginCredentials.performAction0788(-65);
+          LoginCredentials.dismissChatComposerForLoading(-65);
           return this.booleanState0084;
         }
         return this.booleanState0084;
@@ -58,7 +58,7 @@ final class LoginCredentials {
           return;
         }
         try {
-          MouseWheelInput.performAction0670(12, (byte) -111);
+          MouseWheelInput.setPendingAccountDialogAction(12, (byte) -111);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "jg.G(" + booleanArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ')');
         }
@@ -108,7 +108,7 @@ final class LoginCredentials {
         }
     }
 
-    final static SceneWidget computeSceneWidget0795(boolean booleanArgument1) {
+    final static SceneWidget getLobbyBrowsePlayerListContent(boolean booleanArgument1) {
         if (!booleanArgument1) {
           return AccountFormSupport.sceneWidgetPart008State0003.sceneWidgetState0090;
         }
@@ -167,7 +167,7 @@ final class LoginCredentials {
         this(stringArgument1, false);
     }
 
-    final static void performAction0788(int integerArgument1) {
+    final static void dismissChatComposerForLoading(int integerArgument1) {
         SoundCache.settleDialogsForLoading(3970);
         if (integerArgument1 >= -38) {
           integerArrayState0116 = (int[]) null;

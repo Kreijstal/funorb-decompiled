@@ -77,7 +77,7 @@ final class ArchiveIndex {
           }
           if (!booleanArgument3) {
             byteArrayLocal2 = (byte[]) null;
-            ArchiveIndex.performAction0047((byte[]) null, -41, true, 8, -58, true);
+            ArchiveIndex.sendLobbyGameConfiguration((byte[]) null, -41, true, 8, -58, true);
           }
           stackStringLocal4 = stringArgument4 + " - " + resourceArchiveArgument1.getArchiveLoadPercent((byte) -89) + "%";
           return stackStringLocal4;
@@ -107,7 +107,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static void performAction0047(byte[] byteArrayArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4, int integerArgument5, boolean booleanArgument6) {
+    final static void sendLobbyGameConfiguration(byte[] byteArrayArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4, int integerArgument5, boolean booleanArgument6) {
         CipherPacketBuffer cipherPacketBufferLocal1 = null;
         int integerLocal2 = 0;
         int integerLocal3 = 0;

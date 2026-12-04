@@ -329,7 +329,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
         }
     }
 
-    final static void performAction1203(byte byteArgument1) {
+    final static void updateChatPanelSlideBounds(byte byteArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = CheckboxWidget.integerState0149 * CheckboxWidget.integerState0149;
@@ -395,7 +395,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
             return (IndexedSprite[]) (stackObjectLocal2);
           }
           if (byteArgument2 != 37) {
-            LinkWidgetPainter.performAction1203((byte) 98);
+            LinkWidgetPainter.updateChatPanelSlideBounds((byte) 98);
           }
           stackIndexedSpriteArrayLocal3 = ChatAndSpriteSupport.buildDecodedIndexedSpriteFrames(-112);
           return stackIndexedSpriteArrayLocal3;

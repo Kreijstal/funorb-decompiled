@@ -148,7 +148,7 @@ final class RememberedLoginMethod {
         try {
           stringArgument2 = PlayerNameAvailabilityValidator.replaceCharacter('_', stringArgument2, "", -1);
           if (byteArgument3 > -101) {
-            RememberedLoginMethod.performAction0728(-68, -120);
+            RememberedLoginMethod.positionChatPanelAtVerticalOffset(-68, -120);
           }
           stringLocal1 = AppletSessionCookie.reverseString(stringArgument1, -1);
           stackBooleanLocal2 = (stringArgument2.indexOf(stringArgument1) != -1) || (-1 != stringArgument2.indexOf(stringLocal1));
@@ -173,7 +173,7 @@ final class RememberedLoginMethod {
         }
     }
 
-    final static void performAction0728(int integerArgument1, int integerArgument2) {
+    final static void positionChatPanelAtVerticalOffset(int integerArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         GameSession.integerState0618 = integerArgument1;

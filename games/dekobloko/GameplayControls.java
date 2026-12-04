@@ -10,7 +10,7 @@ final class GameplayControls {
     static String[] stringArrayState0056;
 
     final static void performAction1753(boolean booleanArgument1, int integerArgument2) {
-        ArchiveNetworkClient.performAction0348(booleanArgument1, false, (byte) 66);
+        ArchiveNetworkClient.openLoginWithoutPrefill(booleanArgument1, false, (byte) 66);
         if (integerArgument2 != 841566312) {
           integerState0859 = 7;
         }
@@ -267,7 +267,7 @@ final class GameplayControls {
           for (integerLocal6 = 0; integerLocal4 > integerLocal6; integerLocal6++) {
             mixedSupport138Local7 = ContextualClientException.mixedSupport138ArrayState0001[integerLocal6];
             mixedSupport138Local7.computeVertexBounds(integerArgument1 - 14200);
-            HighscoreTableRequest.performAction0842(8192, integerLocal6);
+            HighscoreTableRequest.updateStartupLogoRotation(8192, integerLocal6);
             integerLocal9 = mixedSupport138Local7.integerState0849 + mixedSupport138Local7.integerState0851 >> 1;
             integerLocal10 = mixedSupport138Local7.integerState0852 + mixedSupport138Local7.integerState0850 >> 1;
             integerLocal11 = mixedSupport138Local7.integerState0854 + mixedSupport138Local7.integerState0853 >> 1;
@@ -312,7 +312,7 @@ final class GameplayControls {
             }
             integerArrayLocal24[integerLocal20] = -2147483648;
             mixedSupport138Local21 = ContextualClientException.mixedSupport138ArrayState0001[integerLocal20];
-            HighscoreTableRequest.performAction0842(8192, integerLocal20);
+            HighscoreTableRequest.updateStartupLogoRotation(8192, integerLocal20);
             for (integerLocal3 = 0; 3 > integerLocal3; integerLocal3++) {
               PopupAndWidgetState.integerArrayState0171[integerLocal3] = PopupAndWidgetState.integerArrayState0171[integerLocal3] + NameSuggestionsPanel.integerArrayArrayState0006[integerLocal1][integerLocal3];
             }

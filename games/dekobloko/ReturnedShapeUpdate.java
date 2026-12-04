@@ -85,7 +85,7 @@ final class ReturnedShapeUpdate extends HashNode {
               KeyboardEventState.integerState0931 != 10 &&
               KeyboardEventState.integerState0931 != 11) {
               if (KeyboardEventState.integerState0931 == 80 &&
-                FullscreenCanvas.computeBoolean1380(2)) {
+                FullscreenCanvas.canEnterFreeTextChat(2)) {
                 LoginCredentials.booleanState0085 = true;
                 return true;
               }
@@ -93,7 +93,7 @@ final class ReturnedShapeUpdate extends HashNode {
             }
             return ConfirmedEmailAvailabilityValidator.computeBoolean1614(integerArgument2, 102, integerArgument4);
           }
-          if (!FullscreenCanvas.computeBoolean1380(2)) {
+          if (!FullscreenCanvas.canEnterFreeTextChat(2)) {
             return false;
           }
           stackIntegerLocal4 = (!VerticalScrollPane.computeBoolean1121(integerArgument3, 1, integerArgument4)) ? 0 : 1;
@@ -118,7 +118,7 @@ final class ReturnedShapeUpdate extends HashNode {
             if (KeyboardEventState.integerState0931 != 10 &&
               KeyboardEventState.integerState0931 != 11) {
               if (KeyboardEventState.integerState0931 == 80 &&
-                FullscreenCanvas.computeBoolean1380(2)) {
+                FullscreenCanvas.canEnterFreeTextChat(2)) {
                 LoginCredentials.booleanState0085 = true;
                 return true;
               }
@@ -126,7 +126,7 @@ final class ReturnedShapeUpdate extends HashNode {
             }
             return ConfirmedEmailAvailabilityValidator.computeBoolean1614(integerArgument2, 102, integerArgument4);
           }
-          if (!FullscreenCanvas.computeBoolean1380(2)) {
+          if (!FullscreenCanvas.canEnterFreeTextChat(2)) {
             return false;
           }
           stackIntegerLocal3 = (!VerticalScrollPane.computeBoolean1121(integerArgument3, 1, integerArgument4)) ? 0 : 1;

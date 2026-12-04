@@ -92,7 +92,7 @@ abstract class ArchiveProvider {
           }
           hashNodeLocal1 = PcmPlayerService.nodeDequeState0028.beginBackward((byte) 109);
           while (hashNodeLocal1 != null) {
-            ChatHistorySupport.performAction0597(integerArgument2, 47);
+            ChatHistorySupport.writeAccountUnlockMaskRequest(integerArgument2, 47);
             hashNodeLocal1 = PcmPlayerService.nodeDequeState0028.nextBackward(true);
           }
           return;

@@ -8,12 +8,12 @@ final class NodeDequeCursor {
     static SceneWidget sceneWidgetState0103;
     static SceneWidget sceneWidgetState0104;
 
-    final static SceneWidget computeSceneWidget1421(int integerArgument1) {
+    final static SceneWidget getLobbyGamePlayerRows(int integerArgument1) {
         if (integerArgument1 > -26) {
           NodeDequeCursor.reverseLowBits((byte) -21, 73, 124);
-          return NameSuggestionsPanel.computeSceneWidget0360(119);
+          return NameSuggestionsPanel.getActiveGamePlayerListContent(119);
         }
-        return NameSuggestionsPanel.computeSceneWidget0360(119);
+        return NameSuggestionsPanel.getActiveGamePlayerListContent(119);
     }
 
     final HashNode beginBackwardFrom(HashNode hashNodeArgument1, boolean booleanArgument2) {
@@ -217,7 +217,7 @@ final class NodeDequeCursor {
           this.hashNodeState0007 = hashNodeLocal1.next;
           return hashNodeLocal1;
         }
-        NodeDequeCursor.computeSceneWidget1421(-96);
+        NodeDequeCursor.getLobbyGamePlayerRows(-96);
         this.hashNodeState0007 = hashNodeLocal1.next;
         return hashNodeLocal1;
     }
@@ -285,7 +285,7 @@ final class NodeDequeCursor {
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (byteArgument1 != 16) {
-            NodeDequeCursor.computeSceneWidget1421(15);
+            NodeDequeCursor.getLobbyGamePlayerRows(15);
           }
           integerLocal1 = 0;
           while (0 < integerArgument2) {

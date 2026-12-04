@@ -59,7 +59,7 @@ final class NanoFrameTimer extends FrameTimer {
         stringState0127 = null;
         rgbSpriteArrayState0009 = null;
         if (integerArgument1 <= 65) {
-          NanoFrameTimer.computeMixedSupport0030383((byte) 101);
+          NanoFrameTimer.findRootQuickChatCategory((byte) 101);
         }
     }
 
@@ -74,7 +74,7 @@ final class NanoFrameTimer extends FrameTimer {
         return 0L;
     }
 
-    final static QuickChatCategory computeMixedSupport0030383(byte byteArgument1) {
+    final static QuickChatCategory findRootQuickChatCategory(byte byteArgument1) {
         int integerLocal1 = 0;
         QuickChatCategory mixedSupport003Local2 = null;
         int integerLocal3 = 0;

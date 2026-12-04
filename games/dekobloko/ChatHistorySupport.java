@@ -57,7 +57,7 @@ final class ChatHistorySupport extends FramedAccountTextStyle {
         }
     }
 
-    final static void performAction0597(int integerArgument1, int integerArgument2) {
+    final static void writeAccountUnlockMaskRequest(int integerArgument1, int integerArgument2) {
         CipherPacketBuffer cipherPacketBufferLocal1 = null;
         CipherPacketBuffer cipherPacketBufferLocal2;
         if (integerArgument2 > 35) {

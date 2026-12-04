@@ -25,7 +25,7 @@ final class NameSuggestionsPanel extends ComponentContainer implements WidgetAct
         try {
           integerLocal1 = 0;
           if (byteArgument1 != 67) {
-            NameSuggestionsPanel.computeRgbSpriteArray0358(123, -2, -15);
+            NameSuggestionsPanel.buildTwoColorDialogFrame(123, -2, -15);
           }
           while (integerLocal1 < this.stringArrayState0005.length) {
             if (this.interactiveComponentArrayState0001[integerLocal1] == interactiveComponentArgument3) {
@@ -124,12 +124,12 @@ final class NameSuggestionsPanel extends ComponentContainer implements WidgetAct
         stringState0114 = null;
     }
 
-    final static SceneWidget computeSceneWidget0360(int integerArgument1) {
+    final static SceneWidget getActiveGamePlayerListContent(int integerArgument1) {
         int integerLocal1 = -96 / ((45 - integerArgument1) / 63);
         return GameMenuOption.sceneWidgetPart008State0002.sceneWidgetState0090;
     }
 
-    final static RgbSprite[] computeRgbSpriteArray0358(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final static RgbSprite[] buildTwoColorDialogFrame(int integerArgument1, int integerArgument2, int integerArgument3) {
         if (integerArgument2 != 0) {
           NameSuggestionsPanel.clearStaticReferences(10);
         }
@@ -153,7 +153,7 @@ final class NameSuggestionsPanel extends ComponentContainer implements WidgetAct
           if (stringArrayArgument2 != null &&
             stringArrayArgument2.length != 0) {
             if (integerArgument1 != 32) {
-              NameSuggestionsPanel.computeRgbSpriteArray0358(-125, -89, -29);
+              NameSuggestionsPanel.buildTwoColorDialogFrame(-125, -89, -29);
             }
             integerLocal7 = stringArrayArgument2.length;
             this.stringArrayState0005 = new String[integerLocal7];

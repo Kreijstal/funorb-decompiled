@@ -117,7 +117,7 @@ final class AccountFormSupport {
         }
     }
 
-    final static void performAction0574(byte byteArgument1) {
+    final static void returnToAccountLoginView(byte byteArgument1) {
         if (!ClientTextAndPackedDataSupport.booleanState0194) {
           throw new IllegalStateException();
         }

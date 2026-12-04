@@ -136,11 +136,11 @@ final class QuickChatAndWidgetSupport {
         RuntimeException caughtExceptionLocal8 = null;
         try {
           sceneWidgetLocal1 = new SceneWidget(0L, (SceneWidget) null);
-          sceneWidgetLocal1.rgbSpriteArrayState0033 = NameSuggestionsPanel.computeRgbSpriteArray0358(integerArgument10, 0, integerArgument7);
-          sceneWidgetLocal1.rgbSpriteArrayState0035 = NameSuggestionsPanel.computeRgbSpriteArray0358(integerArgument4, 0, integerArgument2);
-          sceneWidgetLocal1.rgbSpriteArrayState0036 = NameSuggestionsPanel.computeRgbSpriteArray0358(integerArgument1, 0, integerArgument6);
-          sceneWidgetLocal1.rgbSpriteArrayState0032 = NameSuggestionsPanel.computeRgbSpriteArray0358(integerArgument5, integerArgument12 + 24447, integerArgument9);
-          sceneWidgetLocal1.rgbSpriteArrayState0034 = NameSuggestionsPanel.computeRgbSpriteArray0358(integerArgument11, 0, integerArgument8);
+          sceneWidgetLocal1.rgbSpriteArrayState0033 = NameSuggestionsPanel.buildTwoColorDialogFrame(integerArgument10, 0, integerArgument7);
+          sceneWidgetLocal1.rgbSpriteArrayState0035 = NameSuggestionsPanel.buildTwoColorDialogFrame(integerArgument4, 0, integerArgument2);
+          sceneWidgetLocal1.rgbSpriteArrayState0036 = NameSuggestionsPanel.buildTwoColorDialogFrame(integerArgument1, 0, integerArgument6);
+          sceneWidgetLocal1.rgbSpriteArrayState0032 = NameSuggestionsPanel.buildTwoColorDialogFrame(integerArgument5, integerArgument12 + 24447, integerArgument9);
+          sceneWidgetLocal1.rgbSpriteArrayState0034 = NameSuggestionsPanel.buildTwoColorDialogFrame(integerArgument11, 0, integerArgument8);
           sceneWidgetLocal1.integerState0910 = integerArgument3;
           if (integerArgument12 != -24447) {
             sceneWidgetLocal3 = (SceneWidget) null;

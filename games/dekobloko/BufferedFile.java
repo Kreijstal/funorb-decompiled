@@ -140,7 +140,7 @@ final class BufferedFile {
         try {
           try {
             if (integerArgument3 != 741) {
-              BufferedFile.performAction1112((byte) 18, 18);
+              BufferedFile.applyPackedChatVisibilitySettings((byte) 18, 18);
             }
             if (byteArrayArgument2.length < integerArgument1 + integerArgument4) {
               throw new ArrayIndexOutOfBoundsException(-byteArrayArgument2.length + (integerArgument1 + integerArgument4));
@@ -379,7 +379,7 @@ final class BufferedFile {
         }
     }
 
-    final static void performAction1112(byte byteArgument1, int integerArgument2) {
+    final static void applyPackedChatVisibilitySettings(byte byteArgument1, int integerArgument2) {
         if (byteArgument1 == 12) {
           BufferedSocket.integerState0667 = 3 & integerArgument2 >> 4;
           KeyboardEventState.integerState0932 = (13 & integerArgument2) >> 2;

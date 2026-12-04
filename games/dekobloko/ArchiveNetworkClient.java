@@ -200,7 +200,7 @@ abstract class ArchiveNetworkClient {
         return this.dualNodeDequeState0003.countWithOffset(0) + this.dualNodeDequeState0004.countWithOffset(0);
     }
 
-    final static void performAction0348(boolean booleanArgument1, boolean booleanArgument2, byte byteArgument3) {
+    final static void openLoginWithoutPrefill(boolean booleanArgument1, boolean booleanArgument2, byte byteArgument3) {
         String stringLocal1 = null;
         String stringLocal2;
         if (byteArgument3 == 66) {

@@ -101,7 +101,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return this.dualNodeState0006 != this.iterableNodeCollectionState0001.dualNodeState0009;
     }
 
-    final static boolean computeBoolean0363(int integerArgument1) {
+    final static boolean isAppletStartupMarkerPresent(int integerArgument1) {
         if (integerArgument1 >= -34) {
           return false;
         }

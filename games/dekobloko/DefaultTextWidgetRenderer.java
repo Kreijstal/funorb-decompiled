@@ -258,12 +258,12 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static void performAction0010(int integerArgument1, boolean booleanArgument2, boolean booleanArgument3) {
+    final static void handleSocialListInteractions(int integerArgument1, boolean booleanArgument2, boolean booleanArgument3) {
         PlayerContextMenu mixedSupport099Local1 = null;
         String stringLocal2 = null;
         int integerLocal3 = 0;
         int integerLocal4 = 0;
-        LobbyContactRow sceneWidgetPart014Local5 = ComponentDecorator.computeSceneWidgetPart0141013(integerArgument1, booleanArgument2, (byte) 99);
+        LobbyContactRow sceneWidgetPart014Local5 = ComponentDecorator.updateFriendRosterPanel(integerArgument1, booleanArgument2, (byte) 99);
         PlayerContextMenu mixedSupport099Local6;
         if (sceneWidgetPart014Local5 != null) {
           SceneWidget.mixedSupport099State0001.addLobbyPlayerActions(false, 29072);
@@ -275,7 +275,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           integerLocal4 = TextLineMetrics.integerState0535;
           mixedSupport099Local6.sceneWidgetPart002State0002.layoutPopupAtAnchor(integerLocal4, integerLocal3, 63, 0, 0);
         }
-        LoginPanel.performAction0630(booleanArgument3, booleanArgument2, integerArgument1);
+        LoginPanel.updateIgnoreListPanel(booleanArgument3, booleanArgument2, integerArgument1);
     }
 
     final static void writeAppletSettingsCookie(String stringArgument1, boolean booleanArgument2, java.applet.Applet appletArgument3) {

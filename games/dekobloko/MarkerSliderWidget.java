@@ -31,7 +31,7 @@ final class MarkerSliderWidget extends InteractiveComponent {
         return this.networkSupport006State0001.get(integerArgument2, 0);
     }
 
-    final static int[] computeIntegerArray0082(int integerArgument1) {
+    final static int[] createEmptyOptionMaskArray(int integerArgument1) {
         int integerLocal1 = 110 / ((-90 - integerArgument1) / 32);
         return new int[8];
     }

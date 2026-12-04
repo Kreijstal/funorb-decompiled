@@ -130,7 +130,7 @@ final class WhirlpoolHasher {
           integerLocal7 = 0;
           integerLocal9 = 7 & 8 - ((int)longArgument3 & 7);
           if (integerArgument1 != 255) {
-            WhirlpoolHasher.computeString1341((byte) 13);
+            WhirlpoolHasher.getLoginPrefillIdentifier((byte) 13);
           }
           integerLocal10 = 7 & this.integerState0649;
           longLocal12 = longArgument3;
@@ -292,7 +292,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static String computeString1341(byte byteArgument1) {
+    final static String getLoginPrefillIdentifier(byte byteArgument1) {
         String stringLocal1 = "";
         if (byteArgument1 < 85) {
           return (String) null;

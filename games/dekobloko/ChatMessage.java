@@ -40,7 +40,7 @@ final class ChatMessage {
         return 2;
     }
 
-    final static boolean computeBoolean0666(byte byteArgument1) {
+    final static boolean canQuickChatToSelectedPrivateRecipient(byte byteArgument1) {
         if (byteArgument1 != -53) {
           return false;
         }

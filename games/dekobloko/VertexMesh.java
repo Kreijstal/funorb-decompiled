@@ -167,7 +167,7 @@ final class VertexMesh {
         int integerLocal36;
         integerLocal29 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          BirthDateValidator.performAction1350(DelayedInboundPacket.integerState0064, 109);
+          BirthDateValidator.layoutSlidingLobbyRoomPanels(DelayedInboundPacket.integerState0064, 109);
           if (ValidationStatusIcon.sceneWidgetPart013State0002 != null) {
             MenuEffectsAndRankingRequests.sceneWidgetState0030.integerState0915 = 0;
             sceneWidgetLocal31 = MenuEffectsAndRankingRequests.sceneWidgetState0030;

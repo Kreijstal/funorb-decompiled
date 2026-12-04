@@ -96,7 +96,7 @@ abstract class AbstractSprite extends DualNode {
         }
     }
 
-    final static int computeInteger0581(int integerArgument1, int integerArgument2) {
+    final static int calculateShapeBonusScore(int integerArgument1, int integerArgument2) {
         if (integerArgument2 != 27935) {
           return 72;
         }
@@ -109,7 +109,7 @@ abstract class AbstractSprite extends DualNode {
           SoftwareRaster.intersectClip(integerArgument4, integerArgument1, integerArgument3, integerArgument5);
           return;
         }
-        AbstractSprite.computeInteger0581(119, 2);
+        AbstractSprite.calculateShapeBonusScore(119, 2);
         SoftwareRaster.intersectClip(integerArgument4, integerArgument1, integerArgument3, integerArgument5);
     }
 

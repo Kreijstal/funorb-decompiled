@@ -290,10 +290,10 @@ final class NodeHashTableIterator implements Iterator {
         int[] integerArrayLocal4;
         int integerLocal5;
         int integerLocal6;
-        integerArrayState0025 = MarkerSliderWidget.computeIntegerArray0082(-126);
-        integerArrayState0026 = MarkerSliderWidget.computeIntegerArray0082(80);
-        integerArrayState0027 = MarkerSliderWidget.computeIntegerArray0082(-125);
-        integerArrayState0028 = MarkerSliderWidget.computeIntegerArray0082(86);
+        integerArrayState0025 = MarkerSliderWidget.createEmptyOptionMaskArray(-126);
+        integerArrayState0026 = MarkerSliderWidget.createEmptyOptionMaskArray(80);
+        integerArrayState0027 = MarkerSliderWidget.createEmptyOptionMaskArray(-125);
+        integerArrayState0028 = MarkerSliderWidget.createEmptyOptionMaskArray(86);
         for (integerLocal1 = 0; integerLocal1 < 15; integerLocal1++) {
           integerArrayLocal2 = integerArrayState0025;
           integerLocal3 = integerLocal1;

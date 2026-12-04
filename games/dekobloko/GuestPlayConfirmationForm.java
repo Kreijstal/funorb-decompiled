@@ -193,13 +193,13 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
     final static void performAction0954(int integerArgument1) {
         if (integerArgument1 != 8927) {
           uiComponentPart029State0001 = (DraggableWidgetContainer) null;
-          MouseWheelInput.performAction0670(4, (byte) -111);
+          MouseWheelInput.setPendingAccountDialogAction(4, (byte) -111);
           return;
         }
-        MouseWheelInput.performAction0670(4, (byte) -111);
+        MouseWheelInput.setPendingAccountDialogAction(4, (byte) -111);
     }
 
-    final static void performAction0956(boolean booleanArgument1, int integerArgument2) {
+    final static void drawQuickChatHelpOverlay(boolean booleanArgument1, int integerArgument2) {
         if (integerArgument2 > -101) {
           return;
         }
@@ -243,10 +243,10 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
           } else {
             if (interactiveComponentArgument3 != this.interactiveComponentState0009) {
               if (this.interactiveComponentState0007 == interactiveComponentArgument3) {
-                EditableTextField.performAction1445(false);
+                EditableTextField.showProgressAndQueueOptionalGuestAction(false);
               }
             } else {
-              LabeledCheckboxWidget.performAction0612(0);
+              LabeledCheckboxWidget.openRegistrationPanel(0);
             }
           }
           if (byteArgument1 == 67) {

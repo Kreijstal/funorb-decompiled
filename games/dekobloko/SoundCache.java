@@ -48,10 +48,10 @@ final class SoundCache {
     final static void settleDialogsForLoading(int integerArgument1) {
         if (integerArgument1 != 3970) {
           stringState0430 = (String) null;
-          EmailValidationError.performAction0768((byte) 103);
+          EmailValidationError.closeChatComposerAndRestoreHeader((byte) 103);
           return;
         }
-        EmailValidationError.performAction0768((byte) 103);
+        EmailValidationError.closeChatComposerAndRestoreHeader((byte) 103);
     }
 
     final RawSound getSoundEffectByGroup(int integerArgument1, int integerArgument2, int integerArgument3) {

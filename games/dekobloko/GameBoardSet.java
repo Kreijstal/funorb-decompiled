@@ -82,8 +82,8 @@ final class GameBoardSet {
         }
     }
 
-    final static void performAction0400(int integerArgument1) {
-        LobbyConnectionAndDisplaySupport.performAction0752(8225);
+    final static void initializeInGameChatControls(int integerArgument1) {
+        LobbyConnectionAndDisplaySupport.openInGameChatComposer(8225);
         if (integerArgument1 != 58) {
           GameBoardSet.clearStaticReferences(-112);
         }

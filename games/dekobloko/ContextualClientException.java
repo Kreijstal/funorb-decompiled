@@ -13,7 +13,7 @@ final class ContextualClientException extends RuntimeException {
     static byte[] byteArrayState0008;
     static int integerState0340;
 
-    final static void performAction0764(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, String stringArgument8, int integerArgument9) {
+    final static void layoutChatCompositionPanel(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, String stringArgument8, int integerArgument9) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -118,7 +118,7 @@ final class ContextualClientException extends RuntimeException {
             stackMixedSupport061Local7 = GameApplet.mixedSupport061State0003;
             return stackMixedSupport061Local7;
           }
-          mixedSupport061ArrayLocal4 = IntHashTable.computeMixedSupport061Array1147((byte) 27);
+          mixedSupport061ArrayLocal4 = IntHashTable.getLoginMethodPreferences((byte) 27);
           if (integerArgument2 != -10314) {
             integerState0339 = -54;
           }
@@ -156,7 +156,7 @@ final class ContextualClientException extends RuntimeException {
         byteArrayState0008 = null;
     }
 
-    final static void performAction0767(SceneWidget sceneWidgetArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, int integerArgument4, SceneWidget sceneWidgetArgument5) {
+    final static void initializeChatComposer(SceneWidget sceneWidgetArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, int integerArgument4, SceneWidget sceneWidgetArgument5) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;

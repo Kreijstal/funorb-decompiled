@@ -79,7 +79,7 @@ final class EmailValidationError {
           return;
         }
         QuickChatCategory mixedSupport003Local1 = (QuickChatCategory) null;
-        EmailValidationError.performAction0769((QuickChatCategory) null, -72);
+        EmailValidationError.setQuickChatDefaultShortcut((QuickChatCategory) null, -72);
         rgbSpriteState0023 = null;
         stringState0272 = null;
         stringState0273 = null;
@@ -92,7 +92,7 @@ final class EmailValidationError {
         }
     }
 
-    final static void performAction0769(QuickChatCategory mixedSupport003Argument1, int integerArgument2) {
+    final static void setQuickChatDefaultShortcut(QuickChatCategory mixedSupport003Argument1, int integerArgument2) {
         try {
           mixedSupport003Argument1.integerArrayState0005 = new int[]{integerArgument2};
           mixedSupport003Argument1.characterArrayState0002 = new char[]{(char)63};
@@ -105,7 +105,7 @@ final class EmailValidationError {
         throw new IllegalStateException();
     }
 
-    final static void performAction0768(byte byteArgument1) {
+    final static void closeChatComposerAndRestoreHeader(byte byteArgument1) {
         MouseWheelInput.sceneWidgetState0050 = null;
         DelayedInboundPacket.sceneWidgetState0004 = null;
         LobbyRoomRow.sceneWidgetState0139 = null;

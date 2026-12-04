@@ -38,7 +38,7 @@ final class IntHashTable {
         }
     }
 
-    final static RememberedLoginMethod[] computeMixedSupport061Array1147(byte byteArgument1) {
+    final static RememberedLoginMethod[] getLoginMethodPreferences(byte byteArgument1) {
         if (byteArgument1 != 27) {
           IntHashTable.clearStaticReferences(false);
         }

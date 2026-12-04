@@ -60,10 +60,10 @@ final class MenuEffectsAndRankingRequests {
         }
     }
 
-    final static void performAction0528(byte byteArgument1) {
+    final static void settleLobbyAccountDialogs(byte byteArgument1) {
         LobbyListPane.settleAccountAndProgressDialogs((byte) -115);
         if (byteArgument1 > -122) {
-          MenuEffectsAndRankingRequests.performAction0526(-67);
+          MenuEffectsAndRankingRequests.processFullscreenDialogInput(-67);
         }
     }
 
@@ -111,7 +111,7 @@ final class MenuEffectsAndRankingRequests {
         sceneWidgetState0029 = null;
     }
 
-    final static void performAction0526(int integerArgument1) {
+    final static void processFullscreenDialogInput(int integerArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         RuntimeException caughtExceptionLocal3 = null;

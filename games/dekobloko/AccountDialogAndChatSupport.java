@@ -96,7 +96,7 @@ final class AccountDialogAndChatSupport {
         }
     }
 
-    final static void performAction1405(long longArgument1, String stringArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
+    final static void rememberQuickChatReplyTarget(long longArgument1, String stringArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
         try {
           MultiplayerSessionState.stringState0164 = stringArgument2;
           AlternateUsernameLoginCredentials.integerState0596 = integerArgument4;

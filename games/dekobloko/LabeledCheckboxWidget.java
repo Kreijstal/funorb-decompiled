@@ -24,7 +24,7 @@ final class LabeledCheckboxWidget extends SceneWidget {
         rawSoundArrayState0001 = null;
     }
 
-    final static void performAction0612(int integerArgument1) {
+    final static void openRegistrationPanel(int integerArgument1) {
         AccountTextUtilities.uiComponentPart031State0001 = new AccountRegistrationPanel();
         if (integerArgument1 != 0) {
           return;
@@ -65,7 +65,7 @@ final class LabeledCheckboxWidget extends SceneWidget {
         }
     }
 
-    final static int computeInteger0608(int integerArgument1, byte byteArgument2) {
+    final static int roundUpToByteBoundary(int integerArgument1, byte byteArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3;
@@ -76,7 +76,7 @@ final class LabeledCheckboxWidget extends SceneWidget {
           integerLocal1 = integerArgument1 + integerLocal2;
           return integerLocal1;
         }
-        LabeledCheckboxWidget.computeInteger0608(-69, (byte) 62);
+        LabeledCheckboxWidget.roundUpToByteBoundary(-69, (byte) 62);
         integerLocal3 = integerArgument1 + integerLocal2;
         return integerLocal3;
     }

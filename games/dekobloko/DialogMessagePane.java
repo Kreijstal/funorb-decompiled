@@ -31,7 +31,7 @@ final class DialogMessagePane extends ComponentContainer implements WidgetActiva
         }
     }
 
-    final static int computeInteger0369(int integerArgument1) {
+    final static int getAccountOverlayContentHeight(int integerArgument1) {
         if (integerArgument1 < 106) {
           DialogMessagePane.clearStaticReferences(false);
         }
@@ -170,7 +170,7 @@ final class DialogMessagePane extends ComponentContainer implements WidgetActiva
             }
             integerLocal2 = this.integerArrayState0033[integerLocal1];
             if (integerLocal2 != -1) {
-              MouseWheelInput.performAction0670(this.integerArrayState0033[integerLocal1], (byte) -109);
+              MouseWheelInput.setPendingAccountDialogAction(this.integerArrayState0033[integerLocal1], (byte) -109);
             } else {
               this.uiComponentPart012State0002.closeDialog(-123);
             }
