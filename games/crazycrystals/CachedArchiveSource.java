@@ -553,7 +553,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         }
     }
 
-    final static boolean a(int[] param0, int param1) {
+    final static boolean pollIncomingGamePacket(int[] param0, int param1) {
         int var5_int = 0;
         int var6 = 0;
         int stackIn_21_0 = 0;
@@ -587,7 +587,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               for (var5_int = 0; rk.field_b > var5_int; var5_int++) {
                 ConfirmedEmailAvailabilityValidator.field_n.payload[var5_int] = var4_ref_mo.field_g[var5_int];
               }
-              fl.field_m = PositionedTileEntity.field_n;
+              CheckboxRenderer.field_m = PositionedTileEntity.field_n;
               PositionedTileEntity.field_n = Bzip2State.field_u;
               Bzip2State.field_u = FullscreenNoticeType.field_b;
               FullscreenNoticeType.field_b = var4_ref_mo.field_j;
@@ -622,7 +622,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               return false;
             }
             if (IntrusiveDeque.field_d == 0) {
-              fl.field_m = PositionedTileEntity.field_n;
+              CheckboxRenderer.field_m = PositionedTileEntity.field_n;
               PositionedTileEntity.field_n = Bzip2State.field_u;
               Bzip2State.field_u = FullscreenNoticeType.field_b;
               FullscreenNoticeType.field_b = sm.field_i;

@@ -19,7 +19,7 @@ final class BombClearingBonus extends ScoreModifier {
         ModalDialog.f((byte) -49);
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String normalizeRegistrationPassword(int param0, CharSequence param1) {
         int var2_int = 0;
         char[] var3 = null;
         int var4 = 0;
@@ -79,9 +79,9 @@ final class BombClearingBonus extends ScoreModifier {
         }
     }
 
-    final static void a(byte param0, String param1) {
+    final static void startLoginWithDisplayName(byte param0, String param1) {
         try {
-          PacketBuffer.a(param1, 21815);
+          PacketBuffer.setLoginDisplayName(param1, 21815);
           FrameTimer.a(AccountNameAvailabilityValidator.field_i, false, -13);
           int var2_int = 119 % ((param0 - 6) / 49);
         } catch (RuntimeException runtimeException) {
@@ -89,7 +89,7 @@ final class BombClearingBonus extends ScoreModifier {
         }
     }
 
-    final static void c(byte param0) {
+    final static void showAccountEntryPanel(byte param0) {
         MouseWheelInput.field_d.replaceContent((UiWidget) (new GuestPlayConfirmationForm()), (byte) -50);
         if (param0 == 93) {
           return;
@@ -114,13 +114,13 @@ final class BombClearingBonus extends ScoreModifier {
           field_j = null;
           return;
         }
-        BombClearingBonus.c((byte) -100);
+        BombClearingBonus.showAccountEntryPanel((byte) -100);
         field_h = null;
         field_k = null;
         field_j = null;
     }
 
-    final static void a(int param0, int param1, hp param2) {
+    final static void queueAndWriteScoreSubmission(int param0, int param1, hp param2) {
         try {
           if (param1 <= 37) {
             field_h = (java.awt.Image) null;

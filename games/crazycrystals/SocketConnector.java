@@ -917,7 +917,7 @@ abstract class SocketConnector {
           }
           var2Lifetime149 = LevelProgressUpdate.loadRootArchiveFile("levelscomplete_proceeding_bonus", 1);
           if (null != var2Lifetime149) {
-            of.field_G = EncodedNameLoginCredentials.a((byte) -72, var2Lifetime149);
+            CheckboxWidget.field_G = EncodedNameLoginCredentials.a((byte) -72, var2Lifetime149);
           }
           var2Lifetime150 = LevelProgressUpdate.loadRootArchiveFile("bonuslevelscomplete", 1);
           if (var2Lifetime150 != null) {
@@ -1149,7 +1149,7 @@ abstract class SocketConnector {
           }
           var2Lifetime207 = LevelProgressUpdate.loadRootArchiveFile("bouncyball_information", 1);
           if (var2Lifetime207 != null) {
-            fl.field_f = EncodedNameLoginCredentials.a((byte) -76, var2Lifetime207);
+            CheckboxRenderer.field_f = EncodedNameLoginCredentials.a((byte) -76, var2Lifetime207);
           }
           var2Lifetime208 = LevelProgressUpdate.loadRootArchiveFile("player_name_single", 1);
           if (null != var2Lifetime208) {
@@ -1225,7 +1225,7 @@ abstract class SocketConnector {
           }
           var2Lifetime226 = LevelProgressUpdate.loadRootArchiveFile("stickyball_name", 1);
           if (null != var2Lifetime226) {
-            wd.field_h = EncodedNameLoginCredentials.a((byte) -74, var2Lifetime226);
+            ScrollArrowButton.field_h = EncodedNameLoginCredentials.a((byte) -74, var2Lifetime226);
           }
           var2Lifetime227 = LevelProgressUpdate.loadRootArchiveFile("stickyball_information", 1);
           if (var2Lifetime227 != null) {

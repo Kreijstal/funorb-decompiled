@@ -287,7 +287,7 @@ final class AsyncUrlDownload implements Runnable {
               SectorCacheStore.field_c.writePrefixedString(var14, (byte) -103);
               SectorCacheStore.field_c.writePrefixedString(var8, (byte) -99);
               var15 = (CharSequence) ((Object) param2);
-              SectorCacheStore.field_c.writePrefixedString(BombClearingBonus.a(48, var15), (byte) -120);
+              SectorCacheStore.field_c.writePrefixedString(BombClearingBonus.normalizeRegistrationPassword(48, var15), (byte) -120);
               SectorCacheStore.field_c.writeShort(-161478600, param3);
               SectorCacheStore.field_c.writeByte(true, param6);
               SectorCacheStore.field_c.writeByte(true, var9);
@@ -390,7 +390,7 @@ final class AsyncUrlDownload implements Runnable {
           }
           if (null == oi.field_c) {
             if (ec.field_g) {
-              if (30000L >= wd.d(-1322)) {
+              if (30000L >= ScrollArrowButton.getMillisSinceGameSocketRead(-1322)) {
                 MainMenu.field_j = MainMenu.field_k;
               } else {
                 MainMenu.field_j = MouseWheelInput.field_f;

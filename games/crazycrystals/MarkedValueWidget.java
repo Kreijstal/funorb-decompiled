@@ -16,7 +16,7 @@ final class MarkedValueWidget extends InteractiveWidget {
         if (param0 != -32056) {
           MarkedValueWidget.a(-128, true);
           if (mo.field_l <= 0) {
-            if (!rc.a(param0 ^ 32034)) {
+            if (!rc.isOfflinePlayActive(param0 ^ 32034)) {
               TextFieldValidator.a((byte) -64, param1, 1);
               return;
             }
@@ -33,7 +33,7 @@ final class MarkedValueWidget extends InteractiveWidget {
           return;
         }
         if (mo.field_l <= 0) {
-          if (!rc.a(param0 ^ 32034)) {
+          if (!rc.isOfflinePlayActive(param0 ^ 32034)) {
             TextFieldValidator.a((byte) -64, param1, 1);
             return;
           }

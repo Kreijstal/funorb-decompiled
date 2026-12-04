@@ -88,7 +88,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   if (!this.field_A) {
                     MidiPcmStream.f(-11142);
                   } else {
-                    BombClearingBonus.c((byte) 93);
+                    BombClearingBonus.showAccountEntryPanel((byte) 93);
                   }
                 }
               }
@@ -168,7 +168,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           uo.field_o = uo.field_o + 1;
         } else {
           fn.field_j = TextLineMetrics.field_c;
-          wd.field_j = df.field_c;
+          ScrollArrowButton.field_j = df.field_c;
           LoginMethodToken.field_g = field_I;
           ArchiveNetworkClient.field_l = AccountNameAvailabilityValidator.field_k;
         }
@@ -182,20 +182,20 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (FrameTimer.field_b[CrystalTile.field_o] >= uo.field_o) {
           if (var1 > 0 &&
             CrystalTile.field_o == 1) {
-            wd.a(-111, 65535, uo.field_o - 1, MusicPatch.field_h, var1, 70, 0);
+            ScrollArrowButton.a(-111, 65535, uo.field_o - 1, MusicPatch.field_h, var1, 70, 0);
             dupTemp$0 = new HighscoreCategoryMenu(var2, 8, MusicPatchEnvelope.field_h, 0, 70, true);
             var3 = dupTemp$0;
             MouseInputHandler.field_b = (FrontendMenu) ((Object) dupTemp$0);
           }
           if (0 < var1 &&
             4 == CrystalTile.field_o) {
-            wd.a(-77, 65534, -1 + uo.field_o, MusicPatch.field_h, var1, 25, 1);
+            ScrollArrowButton.a(-77, 65534, -1 + uo.field_o, MusicPatch.field_h, var1, 25, 1);
             dupTemp$1 = new HighscoreCategoryMenu(var2, 9, PlayerTileEntity.field_G, 1, 25, true);
             var3 = dupTemp$1;
             MouseInputHandler.field_b = (FrontendMenu) ((Object) dupTemp$1);
           }
         }
-        if (rc.a(-116) &&
+        if (rc.isOfflinePlayActive(-116) &&
           uo.field_o > 0 &&
           uo.field_o <= FrameTimer.field_b[CrystalTile.field_o]) {
           MouseInputHandler.field_b = (FrontendMenu) ((Object) new ResumeLoginMenu((HighscoreCategoryMenu) (var3), var2));

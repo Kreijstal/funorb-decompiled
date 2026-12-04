@@ -68,9 +68,9 @@ final class jj {
               tp.field_f.writeByte(true, 14);
               tp.field_f.writeByte(true, mk.field_c.getLoginRequestType(0).field_b);
               HighScoreTableRequest.flushGameConnectionOutput(-1, (byte) -48);
-              ScoreTallyRevealPhase.field_k = of.field_F;
+              ScoreTallyRevealPhase.field_k = CheckboxWidget.field_F;
             }
-            if (ScoreTallyRevealPhase.field_k == of.field_F &&
+            if (ScoreTallyRevealPhase.field_k == CheckboxWidget.field_F &&
               PlayerTileEntity.tryReadGameConnectionBytes(1, (byte) 50)) {
               var6_int = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               ConfirmedEmailAvailabilityValidator.field_n.position = 0;
@@ -151,7 +151,7 @@ final class jj {
               ArchiveProvider.field_b = fe.normalizeDisplayName(60136, var11);
               ProgressDialog.field_V = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               ScoreTallyRevealPhase.field_k = LevelCompleteEntrancePhase.field_h;
-              if (mk.field_c.getLoginRequestType(0) == of.field_C) {
+              if (mk.field_c.getLoginRequestType(0) == CheckboxWidget.field_C) {
                 gg.field_d.rememberLoginMethod(1, le.b((byte) -20));
               } else {
                 if (mk.field_c.getLoginRequestType(0) == uo.field_n) {
@@ -208,7 +208,7 @@ final class jj {
             }
             if (oi.field_c == null) {
               if (ec.field_g) {
-                if (30000L < wd.d(-1322)) {
+                if (30000L < ScrollArrowButton.getMillisSinceGameSocketRead(-1322)) {
                   MainMenu.field_j = MouseWheelInput.field_f;
                 } else {
                   MainMenu.field_j = MainMenu.field_k;

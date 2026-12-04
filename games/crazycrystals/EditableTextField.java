@@ -521,7 +521,7 @@ class EditableTextField extends InteractiveWidget {
           }
           if (MusicPatchNode.field_g != -1) {
             var1_int = MusicPatchNode.field_g;
-            rc.a(-25537, -1);
+            rc.setPendingAccountMenuAction(-25537, -1);
             stackIn_7_0 = var1_int;
             return stackIn_7_0;
           }

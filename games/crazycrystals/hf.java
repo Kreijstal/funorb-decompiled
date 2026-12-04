@@ -8,7 +8,7 @@ final class hf {
 
     final static void a(int param0) {
         RichTextWidget.a(param0 ^ 7);
-        rc.a(param0 - 25541, param0);
+        rc.setPendingAccountMenuAction(param0 - 25541, param0);
     }
 
     public static void clearStaticReferences(int param0) {

@@ -159,7 +159,7 @@ final class sm extends ResultScenePhase {
           jj.field_b = jj.field_b - (~jj.field_b >> 3);
           if (jj.field_b >= FloatingScoreLabel.field_l) {
             FloatingScoreLabel.field_a = (PuzzleTile[][]) null;
-            bd.a((byte) 35, true);
+            bd.advanceToNextLevel((byte) 35, true);
             kj.a((byte) 91);
             return null;
           }
@@ -170,7 +170,7 @@ final class sm extends ResultScenePhase {
 
     final ResultScenePhase fastForwardPhase(byte param0) {
         FloatingScoreLabel.field_a = (PuzzleTile[][]) null;
-        bd.a((byte) 35, false);
+        bd.advanceToNextLevel((byte) 35, false);
         kj.a((byte) 36);
         if (param0 == -90) {
           return null;

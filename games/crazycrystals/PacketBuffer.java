@@ -148,7 +148,7 @@ class PacketBuffer extends IntrusiveNode {
         return this.readUnsignedShort((byte) -7) - 49152;
     }
 
-    final static void a(String param0, int param1) {
+    final static void setLoginDisplayName(String param0, int param1) {
         try {
           if (param1 != 21815) {
             PacketBuffer.clearBufferSharedReferences((byte) 24);
@@ -458,7 +458,7 @@ class PacketBuffer extends IntrusiveNode {
     final int readUnsignedSmart(boolean param0) {
         if (param0) {
           String var3 = (String) null;
-          PacketBuffer.a((String) null, 16);
+          PacketBuffer.setLoginDisplayName((String) null, 16);
         }
         int var2 = 255 & this.payload[this.position];
         if (128 > var2) {

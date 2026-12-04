@@ -151,7 +151,7 @@ final class fe extends ResultScenePhase {
         TeleportTile.field_n = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(aq.field_t, 100, 0));
         IntrusiveDequeIterator.field_f = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(FallingTileEntity.field_w, 100, 0));
         for (var1_int = 0; var1_int < 4; var1_int++) {
-          il.field_h[var1_int] = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(TextHotspotBounds.field_i[var1_int], 100, 0));
+          ScoreTransferStep.field_h[var1_int] = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(TextHotspotBounds.field_i[var1_int], 100, 0));
         }
         if (param0 != 42806) {
           return;

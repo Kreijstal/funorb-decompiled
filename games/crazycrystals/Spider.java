@@ -597,7 +597,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
                   if (WidgetStateStyle.field_d == 0) {
                     ModalDialogHost.field_B = ModalDialogHost.field_B | 1 << var7_int;
                   }
-                  wd.field_j = wd.field_j + 1;
+                  ScrollArrowButton.field_j = ScrollArrowButton.field_j + 1;
                   fn.field_j = fn.field_j - ArchiveNetworkClient.field_l;
                 }
               }
@@ -622,7 +622,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
               return stackIn_23_0;
             }
             ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l + 1;
-            LoginMethodToken.field_g = LoginMethodToken.field_g + wd.field_j;
+            LoginMethodToken.field_g = LoginMethodToken.field_g + ScrollArrowButton.field_j;
             var7 = new ji(this.field_l, this.field_m * this.field_o, this.field_s * this.field_m);
             if (this.field_s == 0) {
               var9.field_l = (PuzzleTile) ((Object) new tn(var9.field_l, var7, this.field_o, 0));
@@ -691,7 +691,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           if (decompiledNaturalLoopExit0) {
             var6 = (SpiderWebTile) (var5);
             if (var6.field_r) {
-              LoginMethodToken.field_g = LoginMethodToken.field_g - wd.field_j;
+              LoginMethodToken.field_g = LoginMethodToken.field_g - ScrollArrowButton.field_j;
               ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
               var7 = var6.field_u;
               var8 = var6.field_v;

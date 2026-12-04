@@ -22,10 +22,10 @@ final class ScoreTallyCountPhase extends AnimatedScoreTallyPhase {
 
     final ResultScenePhase createPostTallyPhase(boolean param0) {
         if (!param0) {
-          return (ResultScenePhase) ((Object) new o(60, new il()));
+          return (ResultScenePhase) ((Object) new o(60, new ScoreTransferStep()));
         }
         this.createPostTallyPhase(true);
-        return (ResultScenePhase) ((Object) new o(60, new il()));
+        return (ResultScenePhase) ((Object) new o(60, new ScoreTransferStep()));
     }
 
     ScoreTallyCountPhase() {

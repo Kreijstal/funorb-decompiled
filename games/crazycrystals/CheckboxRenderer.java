@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fl implements WidgetRenderer {
+final class CheckboxRenderer implements WidgetRenderer {
     private int field_c;
     private int field_n;
     private BitmapFont field_p;
@@ -32,14 +32,14 @@ final class fl implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        of var11 = null;
+        CheckboxWidget var11 = null;
         try {
-          if (!(param3 instanceof of)) {
+          if (!(param3 instanceof CheckboxWidget)) {
             stackIn_3_0 = null;
           } else {
             stackIn_3_0 = (UiWidget) (param3);
           }
-          var11 = (of) (stackIn_3_0);
+          var11 = (CheckboxWidget) (stackIn_3_0);
           if (var11 != null) {
             param4 = param4 & var11.field_x;
           }
@@ -108,7 +108,7 @@ final class fl implements WidgetRenderer {
           }
           if (param0 < 36) {
             var5 = (String) null;
-            fl.formatArchiveLoadingStatus(-14, (String) null, (ResourceArchive) null, (String) null);
+            CheckboxRenderer.formatArchiveLoadingStatus(-14, (String) null, (ResourceArchive) null, (String) null);
           }
           stackIn_7_0 = param3 + " - " + param2.getArchiveLoadPercent(3492) + "%";
           return stackIn_7_0;
@@ -148,7 +148,7 @@ final class fl implements WidgetRenderer {
         }
     }
 
-    fl(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    CheckboxRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         this.field_k = 1;
         this.field_q = 1;
         try {

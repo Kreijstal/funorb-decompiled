@@ -116,9 +116,9 @@ final class KeyTile extends TileOverlay implements Cloneable {
         int var7;
         if (param1 == 24 &&
           param2 == 24) {
-          fl.field_i[this.field_o >> 1].drawGrayModulated(param4, -param2 + param5, PuzzleTile.field_g[this.field_p]);
+          CheckboxRenderer.field_i[this.field_o >> 1].drawGrayModulated(param4, -param2 + param5, PuzzleTile.field_g[this.field_p]);
         } else {
-          fl.field_i[this.field_o >> 1].drawGrayModulatedScaled(param4, -param2 + param5, param1 * 2, param2 * 3, PuzzleTile.field_g[this.field_p]);
+          CheckboxRenderer.field_i[this.field_o >> 1].drawGrayModulatedScaled(param4, -param2 + param5, param1 * 2, param2 * 3, PuzzleTile.field_g[this.field_p]);
         }
         var7 = 101 % ((74 - param0) / 41);
     }
@@ -163,7 +163,7 @@ final class KeyTile extends TileOverlay implements Cloneable {
             var6 = (byte[]) null;
             KeyTile.computeCrc32Prefix(103, (byte[]) null, -64);
           }
-          if (fl.field_i.length * 2 <= this.field_o) {
+          if (CheckboxRenderer.field_i.length * 2 <= this.field_o) {
             this.field_o = 0;
           }
           return;
@@ -257,10 +257,10 @@ final class KeyTile extends TileOverlay implements Cloneable {
               LoginMethodToken.field_g = LoginMethodToken.field_g + 400;
               fn.field_j = fn.field_j + 20;
               LoginMethodToken.field_g = LoginMethodToken.field_g + 20;
-              fn.field_j = fn.field_j - wd.field_j;
+              fn.field_j = fn.field_j - ScrollArrowButton.field_j;
               ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l + 1;
               ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
-              fn.field_j = fn.field_j + wd.field_j;
+              fn.field_j = fn.field_j + ScrollArrowButton.field_j;
               LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 40;
               fp.field_a = fp.field_a + 40;
               WeightedLruCache.field_a = WeightedLruCache.field_a + 20;

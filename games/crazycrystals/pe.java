@@ -82,9 +82,9 @@ final class pe extends IntrusiveNode {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               TextLayout.readPackedScoreRow(-31416, var14);
               if (var6_intLifetime1 != 0) {
-                AchievementSubmission.appendRankingEntry(SpriteGeometry.field_q, PasswordValidator.field_q, DialogMessagePane.field_I, var6_intLifetime1, true, of.field_D);
+                AchievementSubmission.appendRankingEntry(SpriteGeometry.field_q, PasswordValidator.field_q, DialogMessagePane.field_I, var6_intLifetime1, true, CheckboxWidget.field_D);
               } else {
-                AchievementSubmission.appendRankingEntry(SpriteGeometry.field_q, PasswordValidator.field_q, DialogMessagePane.field_I, var6_intLifetime1, true, of.field_D);
+                AchievementSubmission.appendRankingEntry(SpriteGeometry.field_q, PasswordValidator.field_q, DialogMessagePane.field_I, var6_intLifetime1, true, CheckboxWidget.field_D);
               }
             }
             FriendlyFirePenalty.sortAndLimitRankingRows(var5, 240);

@@ -134,7 +134,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           int var5_intLifetime1;
           int var5_intLifetime2;
           var8 = CrazyCrystals.field_B;
-          var4 = MenuOverlay.pollLobbySelection(param2, (byte) 63, of.field_H, SecondCrystalRevealStep.field_g);
+          var4 = MenuOverlay.pollLobbySelection(param2, (byte) 63, CheckboxWidget.field_H, SecondCrystalRevealStep.field_g);
           if (param1 != -94) {
             this.field_x = 76;
           }
@@ -483,9 +483,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           ConfirmedEmailAvailabilityValidator.d(3);
         }
         if (ok.field_g != null) {
-          of.field_H = ok.field_g.pollRotation(false);
+          CheckboxWidget.field_H = ok.field_g.pollRotation(false);
         }
-        if (of.a(param1 - 15000)) {
+        if (CheckboxWidget.a(param1 - 15000)) {
           var3 = sm.d((byte) 24) * 1200;
           if (this.field_q ||
             !(var3 >= Spider.e((byte) 125)) &&
@@ -649,7 +649,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (FirstCrystalCountStep.field_j == 11) {
           if (null != HighScoreTableRequest.field_f && (!HighScoreTableRequest.field_f.ensureIndexLoaded((byte) 102) ||
             !HighScoreTableRequest.field_f.tryLoadAllGroups(false))) {
-            td.a(0.0f, fl.formatArchiveLoadingStatus(127, ModelMesh.field_h, HighScoreTableRequest.field_f, ge.field_a), false);
+            td.a(0.0f, CheckboxRenderer.formatArchiveLoadingStatus(127, ModelMesh.field_h, HighScoreTableRequest.field_f, ge.field_a), false);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -679,7 +679,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           mm.a(DialogMessagePane.field_D, true);
         }
         if (uf.field_i[8]) {
-          rl.d(0);
+          rl.queueReflectionCheckReplies(0);
         }
     }
 
@@ -721,7 +721,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               vg.a((byte) -82);
             } else {
               if (hp.field_s != 0) {
-                pi.a(of.field_H, -109);
+                pi.a(CheckboxWidget.field_H, -109);
               } else {
                 discarded$21 = this.processAccountUiActions(false, (byte) -94, false);
               }

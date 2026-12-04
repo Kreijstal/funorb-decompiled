@@ -70,7 +70,7 @@ final class EarthTile extends bo implements Cloneable {
             this.onEntityEnteringTile(-12, (PositionedTileEntity) null, -116, -77, (byte) 28, -29, (PuzzleTile[][]) null);
           }
           LoginMethodToken.field_g = LoginMethodToken.field_g - 3;
-          wd.field_j = wd.field_j - 1;
+          ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;
           LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
           IntrusiveDequeIterator.field_f.accumulateSpatialSound(32, (param5 + param2) * 12, (param3 + param0) * 12, 60, (byte) -111);
           var9 = (PlayerTileEntity) (param1);

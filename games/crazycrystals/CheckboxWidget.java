@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class of extends InteractiveWidget {
+final class CheckboxWidget extends InteractiveWidget {
     static mk field_F;
     static int field_H;
     static wh field_C;
     static int field_D;
     static String field_G;
 
-    final static void e(byte param0) {
+    final static void returnFromOfflinePlayToLogin(byte param0) {
         if (!BoundedRandomAccessFile.field_c) {
           throw new IllegalStateException();
         }
         DialogMessagePane.field_z = true;
-        fl.a(false, 1);
+        CheckboxRenderer.a(false, 1);
         if (param0 >= -36) {
           field_C = (wh) null;
         }
@@ -28,7 +28,7 @@ final class of extends InteractiveWidget {
         super.activateFromInput(param0, param1, -106, param3);
     }
 
-    final static void a(ResourceArchive param0, int param1, ResourceArchive param2) {
+    final static void loadScoreTallySounds(ResourceArchive param0, int param1, ResourceArchive param2) {
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -87,7 +87,7 @@ final class of extends InteractiveWidget {
         }
     }
 
-    of(String param0, WidgetEventListener param1, boolean param2) {
+    CheckboxWidget(String param0, WidgetEventListener param1, boolean param2) {
         this(param0, param1);
         try {
           this.field_A = param2 ? true : false;
@@ -96,7 +96,7 @@ final class of extends InteractiveWidget {
         }
     }
 
-    private of(String param0, WidgetEventListener param1) {
+    private CheckboxWidget(String param0, WidgetEventListener param1) {
         this(param0, pi.field_j.field_p, param1);
         try {
           this.field_i = pi.field_j.field_i;
@@ -123,7 +123,7 @@ final class of extends InteractiveWidget {
         }
     }
 
-    private of(String param0, WidgetRenderer param1, WidgetEventListener param2) {
+    private CheckboxWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
           this.field_i = pi.field_j.field_i;

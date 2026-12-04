@@ -30,7 +30,7 @@ abstract class ResultScene {
                 CipherPacketBuffer var2 = ConfirmedEmailAvailabilityValidator.field_n;
                 var2.position = 0;
                 int stackIn_14_0 = (!param1) ? -1 : -2;
-                fl.field_m = stackIn_14_0;
+                CheckboxRenderer.field_m = stackIn_14_0;
                 PositionedTileEntity.field_n = stackIn_14_0;
                 Bzip2State.field_u = stackIn_14_0;
                 ScoreTallyRevealPhase.field_k = cf.field_a;

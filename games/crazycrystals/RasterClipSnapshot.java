@@ -24,7 +24,7 @@ final class RasterClipSnapshot {
         return var1;
     }
 
-    final static void b(byte param0) {
+    final static void showLoginFormInAccountDialog(byte param0) {
         if (!ne.field_d) {
           throw new IllegalStateException();
         }
@@ -44,7 +44,7 @@ final class RasterClipSnapshot {
     final void restoreClip(byte param0) {
         SoftwareRasterizer.setClip(this.field_c, this.field_g, this.field_f, this.field_b);
         if (param0 >= -2) {
-          RasterClipSnapshot.b((byte) -27);
+          RasterClipSnapshot.showLoginFormInAccountDialog((byte) -27);
         }
     }
 

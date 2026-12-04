@@ -331,7 +331,7 @@ final class LevelSelectionMenu extends FrontendMenu {
               var3_ref = var4_ref_String;
               var3_ref = var4_ref_String;
             }
-            if (rc.a(-106)) {
+            if (rc.isOfflinePlayActive(-106)) {
               var3_ref = var3_ref + "<br><br>" + var4_ref_String;
             }
             FriendlyFirePenalty.field_l.drawParagraph(var3_ref, 39, 130, 304, 320, var5, -1, 1, 1, 20);
@@ -435,7 +435,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         }
         if (this.field_m + 1 == this.field_b.field_c &&
           this.field_b.isClickOrConfirmRequested(true) &&
-          rc.a(-123)) {
+          rc.isOfflinePlayActive(-123)) {
           this.field_l = true;
           return true;
         }
@@ -732,7 +732,7 @@ final class LevelSelectionMenu extends FrontendMenu {
             StripedProgressWidget.field_x = StripedProgressWidget.field_x - 1;
           }
           if (0 == StripedProgressWidget.field_x) {
-            rl.a((byte) 26, this.field_r, this.field_e);
+            rl.startSelectedLevel((byte) 26, this.field_r, this.field_e);
           }
           return;
         }
@@ -752,7 +752,7 @@ final class LevelSelectionMenu extends FrontendMenu {
           }
           this.field_q = false;
           this.field_l = false;
-          if (!rc.a(-71)) {
+          if (!rc.isOfflinePlayActive(-71)) {
             this.rebuildLevelList(false);
           }
         }
@@ -761,7 +761,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         }
         this.field_n.decreaseBackgroundFade(-1);
         if (!this.field_b.isPointerHeld(-1)) {
-          this.field_j = this.field_j + 3 * of.field_H;
+          this.field_j = this.field_j + 3 * CheckboxWidget.field_H;
           this.clampLevelScroll(17832);
           while (ge.b(-35)) {
             if (WallTile.field_q == 80) {
@@ -770,7 +770,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                 if (0 <= this.field_e &&
                   this.canStartLevel(this.field_e, 32)) {
                   this.field_b.field_c = this.field_m;
-                } else if (rc.a(-69)) {
+                } else if (rc.isOfflinePlayActive(-69)) {
                   this.field_b.field_c = 1 + this.field_m;
                 } else {
                   this.field_b.field_c = 2 + this.field_m;
@@ -818,7 +818,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                   }
                 }
                 if (this.field_m + 1 == this.field_b.field_c &&
-                  !rc.a(-123)) {
+                  !rc.isOfflinePlayActive(-123)) {
                   continue;
                 }
                 break;
@@ -847,7 +847,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                   }
                 }
                 if (this.field_m + 1 == this.field_b.field_c &&
-                  !rc.a(-115)) {
+                  !rc.isOfflinePlayActive(-115)) {
                   continue;
                 }
                 break;
@@ -889,7 +889,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                   }
                 }
                 if (this.field_b.field_c == this.field_m + 1 &&
-                  !rc.a(-93)) {
+                  !rc.isOfflinePlayActive(-93)) {
                   continue;
                 }
                 if (this.isLevelRowHidden(this.field_b.field_c, -1)) {
@@ -929,7 +929,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                   }
                 }
                 if (this.field_b.field_c == 1 + this.field_m &&
-                  !rc.a(-46)) {
+                  !rc.isOfflinePlayActive(-46)) {
                   continue;
                 }
                 if (this.isLevelRowHidden(this.field_b.field_c, -1)) {
@@ -982,7 +982,7 @@ final class LevelSelectionMenu extends FrontendMenu {
               83 == WallTile.field_q) {
               this.field_b.field_i = false;
               if (this.field_m + 1 == this.field_b.field_c &&
-                rc.a(-52)) {
+                rc.isOfflinePlayActive(-52)) {
                 this.field_l = true;
                 return;
               }
@@ -1238,15 +1238,15 @@ final class LevelSelectionMenu extends FrontendMenu {
           }
           this.field_d[var3] = (MenuControl) ((Object) new an(-FriendlyFirePenalty.field_l.stringWidth(var12) + 410, this.getLevelRowY(var3, -15), var6 + var4, 0, (String) (var7Lifetime5)));
         }
-        if (rc.a(-98)) {
+        if (rc.isOfflinePlayActive(-98)) {
           this.field_d[this.field_m] = (MenuControl) ((Object) new TextMenuButton(380, 398, 240, TextMenuButton.field_m, 2));
           this.field_d[1 + this.field_m] = (MenuControl) ((Object) new TextMenuButton(380, 424, 240, AccountServiceResult.field_a, 2));
         } else {
           this.field_d[this.field_m] = (MenuControl) ((Object) new TextMenuButton(380, 424, 240, TextMenuButton.field_m, 2));
         }
         this.field_d[2 + this.field_m] = (MenuControl) ((Object) new TextMenuButton(380, 450, 240, ag.field_a, 2));
-        this.field_d[this.field_m + 3] = (MenuControl) ((Object) new wd(600, 200, 30, 30, param0));
-        this.field_d[4 + this.field_m] = (MenuControl) ((Object) new wd(600, 250, 30, 30, true));
+        this.field_d[this.field_m + 3] = (MenuControl) ((Object) new ScrollArrowButton(600, 200, 30, 30, param0));
+        this.field_d[4 + this.field_m] = (MenuControl) ((Object) new ScrollArrowButton(600, 250, 30, 30, true));
     }
 
     private final void drawLevelListItems(int param0, int param1, int param2) {

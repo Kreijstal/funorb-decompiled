@@ -30,7 +30,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             field_m = (int[]) null;
           }
           while (var5 != null) {
-            BufferedSocket.a(var5, param0, false);
+            BufferedSocket.writeHighScoreTableRequest(var5, param0, false);
             var5 = (HighScoreTableRequest) (hd.field_d.nextForward(false));
           }
           return;

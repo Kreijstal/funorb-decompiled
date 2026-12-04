@@ -64,7 +64,7 @@ final class PauseMenu extends MenuOverlay {
             return;
           }
           var8 = 26;
-          il.a(var8, param3, param1, var6, var7, false);
+          ScoreTransferStep.drawMenuButtonFrame(var8, param3, param1, var6, var7, false);
           stackIn_11_0 = (param3) ? 1 : 0;
           var9 = stackIn_11_0;
           if (param2 != 0) {

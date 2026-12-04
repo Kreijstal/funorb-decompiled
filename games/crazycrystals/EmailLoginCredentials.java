@@ -9,9 +9,9 @@ final class EmailLoginCredentials extends LoginCredentials {
     final wh getLoginRequestType(int param0) {
         if (param0 != 0) {
           this.field_j = (String) null;
-          return of.field_C;
+          return CheckboxWidget.field_C;
         }
-        return of.field_C;
+        return CheckboxWidget.field_C;
     }
 
     public static void clearStaticReferences(boolean param0) {
@@ -89,7 +89,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         var2 = CrazyCrystals.field_B;
         try {
           if (lo.field_b != null) {
-            BombClearingBonus.a(3, 43, lo.field_b);
+            BombClearingBonus.queueAndWriteScoreSubmission(3, 43, lo.field_b);
           }
           while (true) {
             var3 = (AchievementSubmission) (so.field_h.removeFirst(0));

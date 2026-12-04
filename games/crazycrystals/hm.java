@@ -22,7 +22,7 @@ final class hm {
     }
 
     final static void a(int param0) {
-        pi.field_j = rl.c(-9918);
+        pi.field_j = rl.getDefaultAccountWidgetStyle(-9918);
         if (param0 == -3121) {
           qe.field_g = new ModalDialogHost();
           LoginPanel.a(param0 ^ 3095, true, true);
@@ -34,7 +34,7 @@ final class hm {
         LoginPanel.a(param0 ^ 3095, true, true);
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int divideRoundingDown(int param0, int param1, int param2) {
         int var3 = 0;
         int var3Lifetime1;
         if (param1 >= 23) {

@@ -185,18 +185,18 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
     }
 
     final static int a(int param0, int param1, int param2) {
-        if (fl.field_a == null) {
+        if (CheckboxRenderer.field_a == null) {
           return -1;
         }
-        if (RadialSelectorWidget.field_F <= param2 && RadialSelectorWidget.field_F + fl.field_a.field_l > param2 && kb.field_a <= param1 &&
-          !(fl.field_a.field_u + kb.field_a <= param1)) {
+        if (RadialSelectorWidget.field_F <= param2 && RadialSelectorWidget.field_F + CheckboxRenderer.field_a.field_l > param2 && kb.field_a <= param1 &&
+          !(CheckboxRenderer.field_a.field_u + kb.field_a <= param1)) {
           return 0;
         }
         if (param0 != 0) {
           DequeWidgetContainer.clearDeclaredStaticReferences(124);
         }
-        if (CipherPacketBuffer.field_q <= param2 && CipherPacketBuffer.field_q + fl.field_a.field_l > param2 && param1 >= gf.field_a &&
-          !(gf.field_a + fl.field_a.field_u <= param1)) {
+        if (CipherPacketBuffer.field_q <= param2 && CipherPacketBuffer.field_q + CheckboxRenderer.field_a.field_l > param2 && param1 >= gf.field_a &&
+          !(gf.field_a + CheckboxRenderer.field_a.field_u <= param1)) {
           return 1;
         }
         return -1;

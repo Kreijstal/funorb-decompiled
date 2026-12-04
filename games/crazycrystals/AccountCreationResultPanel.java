@@ -75,7 +75,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           aa.field_a = new SpatialSoundEffect(var7);
           NameSuggestionsPanel.field_F = je.field_j;
           ValidationStatusIcon.field_F = WeightedLruCache.field_a;
-          fl.field_g = fp.field_a;
+          CheckboxRenderer.field_g = fp.field_a;
           int var2 = 110 % ((param0 - 27) / 50);
           sm.field_e = LevelProgressUpdate.field_h;
           ll.a(-84, true, true);

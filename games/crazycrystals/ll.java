@@ -73,7 +73,7 @@ final class ll {
           int var5Lifetime1;
           var9 = CrazyCrystals.field_B;
           try {
-            df.field_c = wd.field_j;
+            df.field_c = ScrollArrowButton.field_j;
             AccountNameAvailabilityValidator.field_k = ArchiveNetworkClient.field_l;
             if (param0 >= -80) {
               return;

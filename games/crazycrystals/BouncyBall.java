@@ -139,7 +139,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
                   fp.field_a = fp.field_a + 6;
                   WeightedLruCache.field_a = WeightedLruCache.field_a + 3;
                   je.field_j = je.field_j + 3;
-                  LoginMethodToken.field_g = LoginMethodToken.field_g + wd.field_j;
+                  LoginMethodToken.field_g = LoginMethodToken.field_g + ScrollArrowButton.field_j;
                   ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l + 1;
                   if (BoundedRandomAccessFile.field_e == 0) {
                     ProxyAuthenticationRequiredException.field_d = ProxyAuthenticationRequiredException.field_d | 1 << var7;
@@ -255,7 +255,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
               this.field_v = true;
               this.beginEntityMove(param2, param1, false, this.field_x, param3, this.field_G);
               LoginMethodToken.field_g = LoginMethodToken.field_g + ArchiveNetworkClient.field_l;
-              wd.field_j = wd.field_j + 1;
+              ScrollArrowButton.field_j = ScrollArrowButton.field_j + 1;
               return;
             }
             if (var5 instanceof TileOverlay) {
@@ -288,7 +288,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
             EditableTextField.field_B.accumulateSpatialSound(64, param3 * 12, 12 * param1, 60, (byte) -111);
           }
           LoginMethodToken.field_g = LoginMethodToken.field_g + ArchiveNetworkClient.field_l;
-          wd.field_j = wd.field_j + 1;
+          ScrollArrowButton.field_j = ScrollArrowButton.field_j + 1;
           this.field_v = true;
           this.beginEntityMove(param2, param1, false, this.field_x, param3, this.field_G);
           return;
@@ -416,7 +416,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           if (param0 != 23525) {
             BouncyBall.queueAchievementNotices(58);
           }
-          stackIn_3_0 = PacketBuffer.a(MembershipBenefitsMenu.field_e, param1, new BouncyBall(new FloorTile(-1), 0, 0), (byte) -83, fl.field_f);
+          stackIn_3_0 = PacketBuffer.a(MembershipBenefitsMenu.field_e, param1, new BouncyBall(new FloorTile(-1), 0, 0), (byte) -83, CheckboxRenderer.field_f);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -528,12 +528,12 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         }
         if (param2 == 24 &&
           param3 == 24) {
-          il.field_e.draw(param1, param4 - param3);
+          ScoreTransferStep.field_e.draw(param1, param4 - param3);
           if (param0) {
             this.getBallSprite((byte) 79).draw(param1, param4 - param3);
           }
         } else {
-          il.field_e.drawScaled(param1, param4 - param3, 2 * param2, param3 * 3);
+          ScoreTransferStep.field_e.drawScaled(param1, param4 - param3, 2 * param2, param3 * 3);
           if (param0) {
             this.getBallSprite((byte) 79).drawScaled(param1, param4 - param3, 2 * param2, 3 * param3);
           }
@@ -833,8 +833,8 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         IntrusiveDequeIterator.field_f.applySpatialMix((byte) -74);
         IntrusiveDequeIterator.field_f = null;
         for (var1_int = 0; var1_int < 4; var1_int++) {
-          il.field_h[var1_int].applySpatialMix((byte) -112);
-          il.field_h[var1_int] = null;
+          ScoreTransferStep.field_h[var1_int].applySpatialMix((byte) -112);
+          ScoreTransferStep.field_h[var1_int] = null;
         }
         if (param0 < 126) {
           return;

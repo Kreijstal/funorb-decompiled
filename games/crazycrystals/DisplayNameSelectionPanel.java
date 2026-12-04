@@ -18,7 +18,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (!this.canSubmitDisplayName((byte) -32)) {
           return;
         }
-        BombClearingBonus.a((byte) -65, this.field_G.field_o);
+        BombClearingBonus.startLoginWithDisplayName((byte) -65, this.field_G.field_o);
         if (param0 != -25) {
           this.field_G = (ValidatedTextField) null;
         }

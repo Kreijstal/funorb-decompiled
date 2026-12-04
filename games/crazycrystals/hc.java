@@ -12,12 +12,12 @@ final class hc {
           ModalDialog.field_D = null;
         }
         fn.field_j = TextLineMetrics.field_c;
-        wd.field_j = df.field_c;
+        ScrollArrowButton.field_j = df.field_c;
         ArchiveNetworkClient.field_l = AccountNameAvailabilityValidator.field_k;
         LoginMethodToken.field_g = LoginPanel.field_I;
         LevelProgressUpdate.field_h = sm.field_e;
         WeightedLruCache.field_a = ValidationStatusIcon.field_F;
-        fp.field_a = fl.field_g;
+        fp.field_a = CheckboxRenderer.field_g;
         je.field_j = NameSuggestionsPanel.field_F;
         ll.a(-94, param0, false);
         FrontendMenu.field_c = param1 ? true : false;

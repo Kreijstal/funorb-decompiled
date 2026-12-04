@@ -134,7 +134,7 @@ final class ResumeLoginMenu extends FrontendMenu {
         } else {
           this.field_e = false;
           this.field_h = false;
-          if (rc.a(-56)) {
+          if (rc.isOfflinePlayActive(-56)) {
             if (this.field_j < 20) {
               this.field_j = this.field_j + 1;
             }

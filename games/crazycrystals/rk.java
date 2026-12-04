@@ -57,7 +57,7 @@ final class rk {
           throw new IllegalStateException();
         }
         DialogMessagePane.field_z = true;
-        fl.a(true, param0 + 1);
+        CheckboxRenderer.a(true, param0 + 1);
         hp.field_s = param0;
     }
 

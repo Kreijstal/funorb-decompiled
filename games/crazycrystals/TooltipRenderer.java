@@ -121,7 +121,7 @@ final class TooltipRenderer {
           var7.field_i = 0;
           var7.setFrameSpritesForStates(Spider.createSolidPanelFrame(127, 8947848), 0);
           var7.createStateStyle((byte) 101, 1).setFrameSprites(44, Spider.createSolidPanelFrame(-90, 11184810)).setTextColor(2236962, -48);
-          this.field_i = (WidgetRenderer) ((Object) new fl(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          this.field_i = (WidgetRenderer) ((Object) new CheckboxRenderer(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new gk(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new MarkedValueWidgetRenderer(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StyledWidgetRenderer();

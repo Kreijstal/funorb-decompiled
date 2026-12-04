@@ -113,7 +113,7 @@ final class BallCountStep extends nf {
               throw new RuntimeException(var1_ref.getMessage());
             }
             if (!jc.field_b &&
-              !rc.a(-39)) {
+              !rc.isOfflinePlayActive(-39)) {
               if (null == InteractiveWidget.field_u) {
                 InteractiveWidget.field_u = new pp[5];
                 for (var1_int = 0; var1_int < 5; var1_int++) {
@@ -143,7 +143,7 @@ final class BallCountStep extends nf {
               }
             }
             if (!BouncyBall.field_y) {
-              if (rc.a(-63)) {
+              if (rc.isOfflinePlayActive(-63)) {
                 return;
               }
               if (null == NetworkGameClient.field_p) {

@@ -10,41 +10,41 @@ abstract class FallingTileEntity extends PositionedTileEntity {
     final static void a(int param0, int param1, boolean param2, int param3) {
         int var4;
         int var4Lifetime1;
-        fl.field_a.draw(param3, param0);
+        CheckboxRenderer.field_a.draw(param3, param0);
         if (param1 == -1) {
           if (!param2) {
             return;
           }
-          var4 = LevelLostEntrancePhase.field_g % fl.field_a.field_l * 2;
-          if (fl.field_a.field_l <= var4) {
-            var4 = fl.field_a.field_l - var4 + fl.field_a.field_l;
+          var4 = LevelLostEntrancePhase.field_g % CheckboxRenderer.field_a.field_l * 2;
+          if (CheckboxRenderer.field_a.field_l <= var4) {
+            var4 = CheckboxRenderer.field_a.field_l - var4 + CheckboxRenderer.field_a.field_l;
           }
           if (var4 < 10) {
             var4 = 10;
           } else {
-            if (var4 > -40 + fl.field_a.field_l) {
-              var4 = fl.field_a.field_l - 40;
+            if (var4 > -40 + CheckboxRenderer.field_a.field_l) {
+              var4 = CheckboxRenderer.field_a.field_l - 40;
             }
           }
-          RasterClipSnapshot.a(var4, param0, fl.field_a, param3, 480, 0, 30, 80, 0);
+          RasterClipSnapshot.a(var4, param0, CheckboxRenderer.field_a, param3, 480, 0, 30, 80, 0);
           return;
         }
         field_t = (String[]) null;
         if (!param2) {
           return;
         }
-        var4Lifetime1 = LevelLostEntrancePhase.field_g % fl.field_a.field_l * 2;
-        if (fl.field_a.field_l <= var4Lifetime1) {
-          var4Lifetime1 = fl.field_a.field_l - var4Lifetime1 + fl.field_a.field_l;
+        var4Lifetime1 = LevelLostEntrancePhase.field_g % CheckboxRenderer.field_a.field_l * 2;
+        if (CheckboxRenderer.field_a.field_l <= var4Lifetime1) {
+          var4Lifetime1 = CheckboxRenderer.field_a.field_l - var4Lifetime1 + CheckboxRenderer.field_a.field_l;
         }
         if (var4Lifetime1 < 10) {
           var4Lifetime1 = 10;
         } else {
-          if (var4Lifetime1 > -40 + fl.field_a.field_l) {
-            var4Lifetime1 = fl.field_a.field_l - 40;
+          if (var4Lifetime1 > -40 + CheckboxRenderer.field_a.field_l) {
+            var4Lifetime1 = CheckboxRenderer.field_a.field_l - 40;
           }
         }
-        RasterClipSnapshot.a(var4Lifetime1, param0, fl.field_a, param3, 480, 0, 30, 80, 0);
+        RasterClipSnapshot.a(var4Lifetime1, param0, CheckboxRenderer.field_a, param3, 480, 0, 30, 80, 0);
     }
 
     boolean continueAfterLandingImpact(PuzzleTile[][] param0, int param1, byte param2, int param3) {
@@ -122,7 +122,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
             fp.field_a = fp.field_a - 2;
             WeightedLruCache.field_a = WeightedLruCache.field_a - 1;
             LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
-            wd.field_j = wd.field_j - 1;
+            ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;
             if (var6 != 0) {
               return;
             }
@@ -370,7 +370,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
         RuntimeException decompiledCaughtException = null;
         try {
           LoginMethodToken.field_g = LoginMethodToken.field_g + ArchiveNetworkClient.field_l;
-          wd.field_j = wd.field_j + 1;
+          ScrollArrowButton.field_j = ScrollArrowButton.field_j + 1;
           WeightedLruCache.field_a = WeightedLruCache.field_a - 2;
           je.field_j = je.field_j - 2;
           fp.field_a = fp.field_a - 4;

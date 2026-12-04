@@ -12,7 +12,7 @@ abstract class rl extends TileScoreTallyStep {
     rl() {
     }
 
-    final static void d(int param0) {
+    final static void queueReflectionCheckReplies(int param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         CipherPacketBuffer var1 = null;
@@ -57,7 +57,7 @@ abstract class rl extends TileScoreTallyStep {
         int var1 = -1 % ((57 - param0) / 63);
     }
 
-    final static TooltipRenderer c(int param0) {
+    final static TooltipRenderer getDefaultAccountWidgetStyle(int param0) {
         if (null == PauseMenu.field_i) {
           PauseMenu.field_i = new TooltipRenderer();
           PauseMenu.field_i.initializeTooltipAndWidgetStyles(AsyncUrlDownload.field_h, false);
@@ -80,7 +80,7 @@ abstract class rl extends TileScoreTallyStep {
         return (TooltipRenderer) null;
     }
 
-    final static int c(byte param0) {
+    final static int getOverlayContentHeight(byte param0) {
         if (param0 < 58) {
           rl.releaseDeclaredStaticReferences(-15);
           return gp.field_a;
@@ -96,7 +96,7 @@ abstract class rl extends TileScoreTallyStep {
         return q.field_a[LaserBeamTile.field_n[param1]].field_e[0];
     }
 
-    final static void a(byte param0, int param1, int param2) {
+    final static void startSelectedLevel(byte param0, int param1, int param2) {
         int var3 = 0;
         InteractiveWidget.field_y = 0;
         lo.field_b = null;
@@ -109,7 +109,7 @@ abstract class rl extends TileScoreTallyStep {
         MusicPatch.field_h = param2;
         LoginMethodToken.field_g = 25;
         ArchiveNetworkClient.field_l = 10;
-        wd.field_j = 60;
+        ScrollArrowButton.field_j = 60;
         fn.field_j = 8;
         if (param0 == 26) {
           je.field_j = DisplayNameSelectionPanel.field_F;

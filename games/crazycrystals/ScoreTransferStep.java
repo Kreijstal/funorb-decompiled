@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class il extends ResultScenePhase {
+final class ScoreTransferStep extends ResultScenePhase {
     private int field_f;
     private RawPcmStream field_g;
     static RgbSprite field_e;
@@ -38,7 +38,7 @@ final class il extends ResultScenePhase {
         var4 = 0;
         var5_int = 0;
         if (param0 != -2) {
-          il.clearStaticReferences(true);
+          ScoreTransferStep.clearStaticReferences(true);
         }
         while (var5_int < pd.field_g.length) {
           var6 = 10;
@@ -87,7 +87,7 @@ final class il extends ResultScenePhase {
             }
           }
           pd.field_g[var5_int] = var7Lifetime2;
-          this.a((byte) -95, var5_int);
+          this.checkPlayerScoreAchievements((byte) -95, var5_int);
           var5_int++;
         }
         if (0 < var4) {
@@ -128,23 +128,23 @@ final class il extends ResultScenePhase {
         return (ResultScenePhase) ((Object) new o(60, new sm()));
     }
 
-    private final void a(byte param0, int param1) {
+    private final void checkPlayerScoreAchievements(byte param0, int param1) {
         int var3 = 0;
         int var3Lifetime1;
         if (uo.field_o <= FrameTimer.field_b[CrystalTile.field_o] &&
           !(CrystalTile.field_o < 1)) {
           var3 = q.field_a[LaserBeamTile.field_n[param1]].field_i;
           if (1000 <= var3) {
-            rc.recordAchievementUnlock(1, fn.field_j, LoginMethodToken.field_g, 247, wd.field_j, 8, ArchiveNetworkClient.field_l);
+            rc.recordAchievementUnlock(1, fn.field_j, LoginMethodToken.field_g, 247, ScrollArrowButton.field_j, 8, ArchiveNetworkClient.field_l);
           }
           if (5000 <= var3) {
-            rc.recordAchievementUnlock(1, fn.field_j, LoginMethodToken.field_g, 246, wd.field_j, 9, ArchiveNetworkClient.field_l);
+            rc.recordAchievementUnlock(1, fn.field_j, LoginMethodToken.field_g, 246, ScrollArrowButton.field_j, 9, ArchiveNetworkClient.field_l);
           }
           if (var3 >= 20000) {
-            rc.recordAchievementUnlock(1, fn.field_j, LoginMethodToken.field_g, 245, wd.field_j, 10, ArchiveNetworkClient.field_l);
+            rc.recordAchievementUnlock(1, fn.field_j, LoginMethodToken.field_g, 245, ScrollArrowButton.field_j, 10, ArchiveNetworkClient.field_l);
           }
           if (50000 <= var3) {
-            rc.recordAchievementUnlock(1, fn.field_j, LoginMethodToken.field_g, 244, wd.field_j, 11, ArchiveNetworkClient.field_l);
+            rc.recordAchievementUnlock(1, fn.field_j, LoginMethodToken.field_g, 244, ScrollArrowButton.field_j, 11, ArchiveNetworkClient.field_l);
           }
           BouncyBall.queueAchievementNotices(-10935);
         }
@@ -175,12 +175,12 @@ final class il extends ResultScenePhase {
         }
         int var2 = 0;
         if (param0 != -90) {
-          il.a(44, true, -68, -50, 65, false);
+          ScoreTransferStep.drawMenuButtonFrame(44, true, -68, -50, 65, false);
         }
         while (pd.field_g.length > var2) {
           dupTemp$0 = q.field_a[LaserBeamTile.field_n[var2]];
           dupTemp$0.field_i = dupTemp$0.field_i + pd.field_g[var2];
-          this.a((byte) -94, var2);
+          this.checkPlayerScoreAchievements((byte) -94, var2);
           var2++;
         }
         return (ResultScenePhase) ((Object) new sm());
@@ -194,12 +194,12 @@ final class il extends ResultScenePhase {
         field_e = null;
     }
 
-    il() {
+    ScoreTransferStep() {
         this.field_f = 0;
         this.field_g = null;
     }
 
-    final static void a(int param0, boolean param1, int param2, int param3, int param4, boolean param5) {
+    final static void drawMenuButtonFrame(int param0, boolean param1, int param2, int param3, int param4, boolean param5) {
         if (param5) {
           field_h = (SpatialSoundEffect[]) null;
         }

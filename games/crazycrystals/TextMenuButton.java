@@ -10,7 +10,7 @@ final class TextMenuButton extends MenuControl {
     int field_k;
 
     final void drawMenuControl(boolean param0, int param1, int param2) {
-        il.a(this.field_c, param0, this.field_d, this.field_a, this.field_b, false);
+        ScoreTransferStep.drawMenuButtonFrame(this.field_c, param0, this.field_d, this.field_a, this.field_b, false);
         int var4 = 0;
         if (param1 == 16777215) {
           var4 = 1;

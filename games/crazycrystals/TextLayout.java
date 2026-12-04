@@ -82,12 +82,12 @@ abstract class TextLayout {
           SpriteGeometry.field_q = SpriteGeometry.field_q + (var2_int >> 3);
           PasswordValidator.field_q = PasswordValidator.field_q + (param1.readUnsignedShort((byte) -7) << 2);
           var2_intLifetime1 = param1.readUnsignedByte(255);
-          of.field_D = 2064384 & var2_intLifetime1 << 15;
+          CheckboxWidget.field_D = 2064384 & var2_intLifetime1 << 15;
           PasswordValidator.field_q = PasswordValidator.field_q + (var2_intLifetime1 >> 6);
-          of.field_D = of.field_D + (param1.readUnsignedByte(255) << 7);
+          CheckboxWidget.field_D = CheckboxWidget.field_D + (param1.readUnsignedByte(255) << 7);
           var2_intLifetime2 = param1.readUnsignedByte(param0 ^ -31305);
           DialogMessagePane.field_I = var2_intLifetime2 << 16 & 65536;
-          of.field_D = of.field_D + (var2_intLifetime2 >> 1);
+          CheckboxWidget.field_D = CheckboxWidget.field_D + (var2_intLifetime2 >> 1);
           DialogMessagePane.field_I = DialogMessagePane.field_I + param1.readUnsignedShort((byte) -7);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "tb.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

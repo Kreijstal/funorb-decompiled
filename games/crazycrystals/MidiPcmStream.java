@@ -316,7 +316,7 @@ final class MidiPcmStream extends PcmStream {
         if (param0 != -11142) {
           MidiPcmStream.clearStickyBallDescription(18);
         }
-        rc.a(-25537, 4);
+        rc.setPendingAccountMenuAction(-25537, 4);
     }
 
     private final void advanceMidiEvents(int param0) {

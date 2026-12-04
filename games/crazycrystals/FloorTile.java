@@ -40,7 +40,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
     }
 
     final void playTileFootstepSound(int param0, int param1, int param2) {
-        il.field_h[this.field_o].accumulateSpatialSound(128, param2, param1, 60, (byte) -111);
+        ScoreTransferStep.field_h[this.field_o].accumulateSpatialSound(128, param2, param1, 60, (byte) -111);
         if (param0 != -29660) {
           PositionedTileEntity var5 = (PositionedTileEntity) null;
           this.canEntityMoveIntoTile(18, (PuzzleTile[][]) null, true, 111, -32, -11, (PositionedTileEntity) null, 78);
@@ -149,7 +149,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
     }
 
     final PuzzleTile receiveSpiderWebSpread(int param0, byte param1, int param2) {
-        wd.field_j = wd.field_j - 1;
+        ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;
         fn.field_j = fn.field_j + ArchiveNetworkClient.field_l;
         if (param1 == -110) {
           return new SpiderWebTile(param2, param0, (PuzzleTile) (this)).receiveSpiderWebSpread(param0, (byte) -110, param2);
@@ -171,8 +171,8 @@ final class FloorTile extends PuzzleTile implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
-          LoginMethodToken.field_g = LoginMethodToken.field_g - wd.field_j;
-          fn.field_j = fn.field_j + wd.field_j;
+          LoginMethodToken.field_g = LoginMethodToken.field_g - ScrollArrowButton.field_j;
+          fn.field_j = fn.field_j + ScrollArrowButton.field_j;
           ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
           if (param5 != -87) {
             field_l = (String) null;

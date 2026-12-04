@@ -10,7 +10,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private ValidatedTextField field_I;
     private ValidatedTextField field_z;
     private InteractiveWidget field_G;
-    private of field_F;
+    private CheckboxWidget field_F;
     NameSuggestionsPanel field_L;
     private ValidatedTextField field_A;
     private RichTextWidget field_H;
@@ -67,7 +67,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_I = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_z = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_F = new of("", (WidgetEventListener) null, var1 != 0);
+        this.field_F = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
         this.field_G = new InteractiveWidget(ok.field_i, (WidgetEventListener) null);
         this.field_E = new InteractiveWidget(ProfileDataRequest.field_i, (WidgetEventListener) null);
         this.field_N.field_t = BallRevealStep.field_k;
@@ -210,7 +210,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
 
     private final String getLinkOpenMarkup(byte param0) {
         if (param0 != -102) {
-          this.field_F = (of) null;
+          this.field_F = (CheckboxWidget) null;
           return "<u=2164A2><col=2164A2>";
         }
         return "<u=2164A2><col=2164A2>";
@@ -412,7 +412,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         try {
           var6_int = -47 / ((param0 - 83) / 36);
           if (this.field_E == param4) {
-            BombClearingBonus.c((byte) 93);
+            BombClearingBonus.showAccountEntryPanel((byte) 93);
             return;
           }
           if (this.field_G != param4) {
@@ -547,7 +547,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     public final void onNameSuggestionsRefreshRequested(int param0) {
         ((AccountNameAvailabilityValidator) (this.field_N.getFieldValidator(-101))).invalidateCheckedName(-31626);
         if (param0 != 20) {
-          this.field_F = (of) null;
+          this.field_F = (CheckboxWidget) null;
         }
     }
 

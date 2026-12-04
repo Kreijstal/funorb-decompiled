@@ -6,7 +6,7 @@ class bd extends DualLinkNode {
     static String field_l;
     static volatile long field_m;
 
-    final static void a(byte param0, boolean param1) {
+    final static void advanceToNextLevel(byte param0, boolean param1) {
         int var2;
         int var3;
         uo.field_o = uo.field_o + 1;
@@ -18,7 +18,7 @@ class bd extends DualLinkNode {
             var3 = FrameTimer.field_b[CrystalTile.field_o] + 1;
             if (var2 <= var3) {
               if (var2 > uo.field_o) {
-                fl.field_g = fp.field_a;
+                CheckboxRenderer.field_g = fp.field_a;
                 ValidationStatusIcon.field_F = WeightedLruCache.field_a;
                 sm.field_e = LevelProgressUpdate.field_h;
                 NameSuggestionsPanel.field_F = je.field_j;
@@ -38,7 +38,7 @@ class bd extends DualLinkNode {
           }
         }
         if (var2 > uo.field_o) {
-          fl.field_g = fp.field_a;
+          CheckboxRenderer.field_g = fp.field_a;
           ValidationStatusIcon.field_F = WeightedLruCache.field_a;
           sm.field_e = LevelProgressUpdate.field_h;
           NameSuggestionsPanel.field_F = je.field_j;
@@ -56,7 +56,7 @@ class bd extends DualLinkNode {
 
     public static void clearBombSharedResources(int param0) {
         if (param0 != 7279) {
-          bd.a(102, (byte) -53);
+          bd.measureIntegerBitLength(102, (byte) -53);
           field_n = null;
           field_l = null;
           return;
@@ -70,7 +70,7 @@ class bd extends DualLinkNode {
           EditableTextField.field_L = param0;
           ValidationStatusWidget.field_I[16] = TextMenuButton.field_j;
           if (param3 != 8) {
-            bd.a((byte) -64, false);
+            bd.advanceToNextLevel((byte) -64, false);
           }
           ValidationStatusWidget.field_I[17] = SpiderCountStep.field_j;
           cc.a(8438015, fe.field_g, (byte) -121, 2121856, ValidationStatusWidget.field_I, 192);
@@ -79,7 +79,7 @@ class bd extends DualLinkNode {
         }
     }
 
-    final static int a(int param0, byte param1) {
+    final static int measureIntegerBitLength(int param0, byte param1) {
         int var2;
         int var2Lifetime1;
         if (param0 == 0) {

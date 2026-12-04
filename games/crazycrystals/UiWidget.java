@@ -359,7 +359,7 @@ class UiWidget extends IntrusiveNode {
           this.updatePointer(this, -125, param0, param3);
           var5 = this.isFocused(-111) ? 1 : 0;
           if (param2) {
-            if (of.field_H != 0) {
+            if (CheckboxWidget.field_H != 0) {
               if (var5 == 0) {
                 if (WallTile.field_v == 0) {
                   if (gg.field_c == 0 &&
@@ -418,7 +418,7 @@ class UiWidget extends IntrusiveNode {
                 }
                 break regionExit1;
               }
-              this.handleWheel(1, IsaacRandom.field_h, this, ScoreModifierCountStep.field_i, param0, param3, of.field_H);
+              this.handleWheel(1, IsaacRandom.field_h, this, ScoreModifierCountStep.field_i, param0, param3, CheckboxWidget.field_H);
             }
             regionExit2: {
               if (WallTile.field_v != 0) {

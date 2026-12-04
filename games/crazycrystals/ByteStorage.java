@@ -463,7 +463,7 @@ abstract class ByteStorage {
                 var5Lifetime1 = AgeValidator.substituteIndexedPlaceholders(new String[]{"80C0FF", CipherPacketBuffer.field_t[1], CipherPacketBuffer.field_t[2]}, PlayerTileAnimation.field_e, 3);
               }
               if (uo.field_o == 59) {
-                var5Lifetime1 = AgeValidator.substituteIndexedPlaceholders(new String[]{"80C0FF", CipherPacketBuffer.field_t[2]}, of.field_G, 3);
+                var5Lifetime1 = AgeValidator.substituteIndexedPlaceholders(new String[]{"80C0FF", CipherPacketBuffer.field_t[2]}, CheckboxWidget.field_G, 3);
               }
               if (69 == uo.field_o) {
                 var5Lifetime1 = PasswordValidator.field_n;
@@ -2743,7 +2743,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("notyetachieved", 5236);
                 if (null != var2) {
-                  fl.field_l = EncodedNameLoginCredentials.a((byte) -119, var2);
+                  CheckboxRenderer.field_l = EncodedNameLoginCredentials.a((byte) -119, var2);
                 }
                 var2 = WhirlpoolHasher.a("achieved", 5236);
                 if (null != var2) {

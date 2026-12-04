@@ -97,10 +97,10 @@ final class SecondCrystalRevealStep extends um {
             return false;
           }
           if (!jc.field_b) {
-            return rc.a(-82) ? true : false;
+            return rc.isOfflinePlayActive(-82) ? true : false;
           }
           if (!BouncyBall.field_y) {
-            return rc.a(-82) ? true : false;
+            return rc.isOfflinePlayActive(-82) ? true : false;
           }
           return true;
         }
@@ -111,9 +111,9 @@ final class SecondCrystalRevealStep extends um {
           if (BouncyBall.field_y) {
             return true;
           }
-          return rc.a(-82) ? true : false;
+          return rc.isOfflinePlayActive(-82) ? true : false;
         }
-        if (rc.a(-82)) {
+        if (rc.isOfflinePlayActive(-82)) {
           return true;
         }
         return false;

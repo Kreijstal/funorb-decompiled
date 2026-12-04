@@ -157,7 +157,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             vo.a(31251, "tochangedisplayname.ws", le.b((byte) -20));
             return;
           }
-          rc.a(-25537, 3);
+          rc.setPendingAccountMenuAction(-25537, 3);
           this.closeDialog((byte) -65);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -236,7 +236,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_C = false;
         if (this.field_ib) {
-          RasterClipSnapshot.b((byte) -12);
+          RasterClipSnapshot.showLoginFormInAccountDialog((byte) -12);
         } else {
           if (this.field_db) {
             mo.a((byte) -103);

@@ -82,7 +82,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
           }
           this.field_f = false;
           this.field_o = false;
-          if (!rc.a(-98)) {
+          if (!rc.isOfflinePlayActive(-98)) {
             this.d(136);
           }
         }
@@ -98,7 +98,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
             this.a((byte) 118);
             return;
           }
-          if (!rc.a(-93)) {
+          if (!rc.isOfflinePlayActive(-93)) {
             if (WallTile.field_q == 96) {
               DisplayMode.field_c = (DisplayMode.field_c + 3 - 1) % 3;
               this.field_b.field_c = DisplayMode.field_c;
@@ -186,7 +186,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         }
         if (this.field_b.field_c == 3 &&
           this.field_b.isClickOrConfirmRequested(true) &&
-          rc.a(-59)) {
+          rc.isOfflinePlayActive(-59)) {
           this.field_f = true;
           return true;
         }
@@ -266,7 +266,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         int var6Lifetime1;
         var14 = CrazyCrystals.field_B;
         if (this.field_k == null &&
-          !rc.a(-56)) {
+          !rc.isOfflinePlayActive(-56)) {
           this.field_k = EmailValidationError.getOrRequestHighScoreTable(this.field_i, 125, 3, 10, 1);
         }
         this.field_g.drawMenuBackground(75);
@@ -397,7 +397,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         if (param0 != 136) {
           HighscoreCategoryMenu.clearStaticReferences((byte) -42);
         }
-        if (!rc.a(param0 ^ -163)) {
+        if (!rc.isOfflinePlayActive(param0 ^ -163)) {
           this.field_r = nl.field_g;
           var2 = FriendlyFirePenalty.field_l.stringWidth(EditableTextField.field_Q[0]);
           var3 = FriendlyFirePenalty.field_l.stringWidth(EditableTextField.field_Q[1]);

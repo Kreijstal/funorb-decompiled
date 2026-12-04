@@ -76,7 +76,7 @@ final class la {
             SecondCrystalCountStep.field_h = ArchiveRequest.loadNamedRgbSprite("button", DraggableWidgetContainer.field_H, 10, "benefits");
             EditableTextField.field_E = ArchiveRequest.loadNamedRgbSprite("signup_text", DraggableWidgetContainer.field_H, 10, "benefits");
             el.field_g = ArchiveRequest.loadNamedRgbSprite("menu_text", DraggableWidgetContainer.field_H, 10, "benefits");
-            fl.field_a = ArchiveRequest.loadNamedRgbSprite("button_frame", DraggableWidgetContainer.field_H, 10, "benefits");
+            CheckboxRenderer.field_a = ArchiveRequest.loadNamedRgbSprite("button_frame", DraggableWidgetContainer.field_H, 10, "benefits");
             DisplayNameSelectionPanel.field_H = ArchiveRequest.loadNamedRgbSprite("arrow", DraggableWidgetContainer.field_H, 10, "benefits");
             ra.field_c = (BitmapFont) ((Object) hp.a(MusicPatchPcmStream.field_m, 0, "large_font", DraggableWidgetContainer.field_H, "benefits"));
             SpiderRevealStep.field_k = (BitmapFont) ((Object) hp.a(MusicPatchPcmStream.field_m, 0, "small_font", DraggableWidgetContainer.field_H, "benefits"));
@@ -114,10 +114,10 @@ final class la {
             SoftwareRasterizer.setRasterBuffer(var28, var2, var3);
             SoftwareRasterizer.restoreClip(SpriteGeometry.field_m);
             DraggableWidgetContainer.field_H = null;
-            kb.field_a = (SecondCrystalCountStep.field_h.field_u - fl.field_a.field_u) / 2 + 390;
-            RadialSelectorWidget.field_F = 231 + (SecondCrystalCountStep.field_h.field_l - fl.field_a.field_l) / 2;
-            CipherPacketBuffer.field_q = 434 + (-fl.field_a.field_l + SecondCrystalCountStep.field_h.field_l) / 2;
-            gf.field_a = (-fl.field_a.field_u + SecondCrystalCountStep.field_h.field_u) / 2 + 390;
+            kb.field_a = (SecondCrystalCountStep.field_h.field_u - CheckboxRenderer.field_a.field_u) / 2 + 390;
+            RadialSelectorWidget.field_F = 231 + (SecondCrystalCountStep.field_h.field_l - CheckboxRenderer.field_a.field_l) / 2;
+            CipherPacketBuffer.field_q = 434 + (-CheckboxRenderer.field_a.field_l + SecondCrystalCountStep.field_h.field_l) / 2;
+            gf.field_a = (-CheckboxRenderer.field_a.field_u + SecondCrystalCountStep.field_h.field_u) / 2 + 390;
           }
           if (ArchiveRequest.field_o == null) {
             return;
@@ -241,7 +241,7 @@ final class la {
             em.field_m.draw(0, 0);
           }
           if (SecondCrystalCountStep.field_h != null &&
-            fl.field_a != null) {
+            CheckboxRenderer.field_a != null) {
             SecondCrystalCountStep.field_h.draw(231, 390);
             var1 = EditableTextField.field_E;
             if (AwtRasterBuffer.field_f.field_c == 0) {
@@ -274,7 +274,7 @@ final class la {
             FallingTileEntity.a(stackIn_56_0, stackIn_56_1, stackIn_57_2, RadialSelectorWidget.field_F);
           }
           if (null != SecondCrystalCountStep.field_h &&
-            null != fl.field_a) {
+            null != CheckboxRenderer.field_a) {
             SecondCrystalCountStep.field_h.draw(434, 390);
             el.field_g.draw(0, 0);
             if (1 == AwtRasterBuffer.field_f.field_c) {

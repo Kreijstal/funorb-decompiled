@@ -72,7 +72,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
                   ProxyAuthenticationRequiredException.field_c = 2;
                 }
               }
-              wd.field_j = wd.field_j + 1;
+              ScrollArrowButton.field_j = ScrollArrowButton.field_j + 1;
               LoginMethodToken.field_g = LoginMethodToken.field_g + ArchiveNetworkClient.field_l;
               fp.field_a = fp.field_a + 256;
               je.field_j = je.field_j + 128;
@@ -569,7 +569,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
                   fn.field_j = fn.field_j - 50;
                   LoginMethodToken.field_g = LoginMethodToken.field_g - 50;
                   LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
-                  wd.field_j = wd.field_j - 1;
+                  ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;
                   WeightedLruCache.field_a = WeightedLruCache.field_a - 1;
                   je.field_j = je.field_j - 1;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 1;
@@ -621,7 +621,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 23525) {
-            stackIn_4_0 = PacketBuffer.a(wd.field_h, param1, new StickyBall(new FloorTile(-1), 0, 0, 0, 0), (byte) -83, MidiPcmStream.field_N);
+            stackIn_4_0 = PacketBuffer.a(ScrollArrowButton.field_h, param1, new StickyBall(new FloorTile(-1), 0, 0, 0, 0), (byte) -83, MidiPcmStream.field_N);
             return stackIn_4_0;
           }
           stackIn_2_0 = (TileInspectionEntry) null;
@@ -780,7 +780,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
               return;
             }
             fn.field_j = fn.field_j - ArchiveNetworkClient.field_l;
-            wd.field_j = wd.field_j + 1;
+            ScrollArrowButton.field_j = ScrollArrowButton.field_j + 1;
             this.copyTileAttribution((byte) 104, param2[this.field_C + param1][param3 + this.field_t]);
             var5_intLifetime1 = -this.field_x;
             var6Lifetime1 = -this.field_y;

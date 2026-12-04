@@ -349,7 +349,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
           if (this.field_I == null) {
             LoginMethodToken.field_g = LoginMethodToken.field_g + 11;
             fn.field_j = fn.field_j + 11;
-            wd.field_j = wd.field_j - 1;
+            ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;
             LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 28;
             fp.field_a = fp.field_a + 28;
@@ -721,7 +721,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          wd.field_j = wd.field_j - 1;
+          ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;
           if (param4 != 17512) {
             stackIn_2_0 = (PuzzleTile) null;
             return stackIn_2_0;
@@ -729,7 +729,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
           fn.field_j = fn.field_j + ArchiveNetworkClient.field_l;
           this.field_A = param6;
           this.field_t = param3;
-          fn.field_j = fn.field_j + wd.field_j;
+          fn.field_j = fn.field_j + ScrollArrowButton.field_j;
           ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
           stackIn_4_0 = super.finishEntityMove(param0, param1, param2, param3, 17512, param5, param6);
           return stackIn_4_0;
@@ -782,7 +782,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
               return true;
             }
             if (0 <= var3_int &&
-              30000L >= wd.d(-1322)) {
+              30000L >= ScrollArrowButton.getMillisSinceGameSocketRead(-1322)) {
               return false;
             }
             jj.a(4);
@@ -850,7 +850,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         try {
           Bzip2State.field_z = param1;
           int var2_int = -64 / ((-73 - param0) / 44);
-          rc.a(-25537, 12);
+          rc.setPendingAccountMenuAction(-25537, 12);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "fq.PC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

@@ -178,7 +178,7 @@ final class GuestAccountMenu extends FrontendMenu {
           var9Lifetime1Lifetime1 = var9Lifetime1Lifetime1 + 20 * FriendlyFirePenalty.field_l.drawParagraph(var13, 50, -FriendlyFirePenalty.field_l.field_o + var9Lifetime1Lifetime1, 191, 1000, 8438015, -1, 2, 0, 20);
           stackIn_79_0 = FriendlyFirePenalty.field_l;
           if (var10Lifetime1 == 0) {
-            stackIn_80_1 = fl.field_l;
+            stackIn_80_1 = CheckboxRenderer.field_l;
           } else {
             stackIn_80_1 = IsaacRandom.field_j;
           }
@@ -210,7 +210,7 @@ final class GuestAccountMenu extends FrontendMenu {
         if ((var6 & 4096) != 0) {
           an.field_q.drawCentred(pp.field_i, 320, this.field_j, 8438015, -1);
         }
-        if (rc.a(param0 - 110)) {
+        if (rc.isOfflinePlayActive(param0 - 110)) {
           FriendlyFirePenalty.field_l.drawCentred(el.field_f, 320, this.field_e, 16760896, -1);
         }
         for (var10Lifetime2 = 0; var10Lifetime2 < this.field_d.length; var10Lifetime2++) {
@@ -239,7 +239,7 @@ final class GuestAccountMenu extends FrontendMenu {
     final boolean handleMenuAction(int param0) {
         if (this.field_b.field_c == 0 &&
           this.field_b.isClickOrConfirmRequested(true) &&
-          rc.a(-70)) {
+          rc.isOfflinePlayActive(-70)) {
           this.field_s = true;
           return true;
         }
@@ -302,7 +302,7 @@ final class GuestAccountMenu extends FrontendMenu {
         var2 += 65;
         this.field_h = var2;
         var2 += 145;
-        if (rc.a(-77)) {
+        if (rc.isOfflinePlayActive(-77)) {
           this.field_e = var2;
           var2 += 25;
         }
@@ -317,7 +317,7 @@ final class GuestAccountMenu extends FrontendMenu {
         this.field_l = -3 + var2;
         var2 += 10;
         var4 = var2;
-        if (rc.a(-121)) {
+        if (rc.isOfflinePlayActive(-121)) {
           var2 += 35;
         }
         var5 = var2;
@@ -348,7 +348,7 @@ final class GuestAccountMenu extends FrontendMenu {
           this.field_q = this.field_q - var8;
         }
         this.field_d = new MenuControl[3];
-        if (rc.a(-29)) {
+        if (rc.isOfflinePlayActive(-29)) {
           this.field_d[0] = (MenuControl) ((Object) new TextMenuButton(200, var4, 240, AccountServiceResult.field_a, 2));
         }
         if (null != this.field_t) {
@@ -401,7 +401,7 @@ final class GuestAccountMenu extends FrontendMenu {
             }
             this.field_k = false;
             this.field_s = false;
-            if (!rc.a(-46)) {
+            if (!rc.isOfflinePlayActive(-46)) {
               this.b(false);
               if (this.field_t != null) {
                 this.field_t.d(136);

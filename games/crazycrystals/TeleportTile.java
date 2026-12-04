@@ -115,7 +115,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
     }
 
     final static void e(byte param0) {
-        rc.a(-25537, 17);
+        rc.setPendingAccountMenuAction(-25537, 17);
         if (param0 != 125) {
           field_r = (String) null;
         }

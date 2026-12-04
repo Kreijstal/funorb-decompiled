@@ -94,7 +94,7 @@ final class MusicPatchNode extends IntrusiveNode {
     final static void e(int param0) {
         dj.field_t = false;
         ne.field_d = false;
-        rc.a(-25537, -1);
+        rc.setPendingAccountMenuAction(-25537, -1);
         lc.field_c = SocketConnector.field_e;
         sg.field_b = SocketConnector.field_e;
         if (param0 >= -116) {

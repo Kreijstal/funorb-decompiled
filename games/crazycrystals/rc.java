@@ -7,7 +7,7 @@ final class rc {
     static int[] field_b;
     static Vector field_a;
 
-    final static boolean a(int param0) {
+    final static boolean isOfflinePlayActive(int param0) {
         if (param0 > -20) {
           return true;
         }
@@ -19,7 +19,7 @@ final class rc {
           return;
         }
         AchievementSubmission var7 = new AchievementSubmission(param5, param3, param1, param2, param4, param6);
-        if (!rc.a(-126)) {
+        if (!rc.isOfflinePlayActive(-126)) {
           LoginMethodToken.submitAchievement(var7, 4, 0);
         } else {
           so.field_h.addLast(0, var7);
@@ -105,7 +105,7 @@ final class rc {
         return var10Lifetime1;
     }
 
-    final static void a(int param0, int param1) {
+    final static void setPendingAccountMenuAction(int param0, int param1) {
         MusicPatchNode.field_g = param1;
         if (param0 != -25537) {
           field_a = (Vector) null;
