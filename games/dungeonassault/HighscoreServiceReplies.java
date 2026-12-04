@@ -5,12 +5,12 @@ final class HighscoreServiceReplies {
     static int field_b;
     static int field_a;
 
-    final static String a(int param0, int param1) {
+    final static String getMenuChoiceLabel(int param0, int param1) {
         String stackIn_16_0 = null;
         String var2;
         String var3;
         if (param1 != 19435) {
-          HighscoreServiceReplies.a(65, -11);
+          HighscoreServiceReplies.getMenuChoiceLabel(65, -11);
         }
         var2 = DualLinkNode.field_m[param0];
         if (param0 == 10 && (g.field_Hb == 0 ||

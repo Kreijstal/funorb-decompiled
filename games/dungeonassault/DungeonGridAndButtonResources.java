@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fo {
+final class DungeonGridAndButtonResources {
     static int[] field_c;
     static ButtonSelectionGroup field_d;
     static int field_b;
@@ -25,19 +25,19 @@ final class fo {
         int var7 = DungeonAssault.field_K;
         RgbSprite[] var1 = new RgbSprite[CheckboxRenderer.field_d];
         for (var2 = param0; var2 < CheckboxRenderer.field_d; var2++) {
-          var3 = DialControlRenderer.field_k[var2] * jc.field_f[var2];
+          var3 = DialControlRenderer.field_k[var2] * DecodedSpriteMetrics.field_f[var2];
           var4 = ub.field_q[var2];
           var5 = new int[var3];
           for (var6 = 0; var6 < var3; var6++) {
             var5[var6] = uo.field_b[nb.bitwiseAnd(255, (int) var4[var6])];
           }
-          var1[var2] = new RgbSprite(FindDragonDialog.field_x, DualLinkHashTable.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], jc.field_f[var2], DialControlRenderer.field_k[var2], var5);
+          var1[var2] = new RgbSprite(FindDragonDialog.field_x, DualLinkHashTable.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], DecodedSpriteMetrics.field_f[var2], DialControlRenderer.field_k[var2], var5);
         }
         sb.a(500);
         return var1;
     }
 
-    final static void a(int param0, int param1) {
+    final static void connectAdjacentDungeonRegions(int param0, int param1) {
         int var2 = 0;
         int var3 = 0;
         if (param0 >= -124) {
@@ -54,7 +54,7 @@ final class fo {
         int var5 = ue.field_j[var3];
         if (var5 != var4) {
           SocialContactNode.field_Jb.setBit(param1, -116);
-          UiWidget.a(var5, (byte) -113, var4);
+          UiWidget.replaceDungeonRegionLabel(var5, (byte) -113, var4);
         }
     }
 

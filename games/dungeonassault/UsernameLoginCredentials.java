@@ -32,7 +32,7 @@ class UsernameLoginCredentials extends LoginCredentials {
         field_n = null;
     }
 
-    final static void a(byte param0) {
+    final static void checkStartupGuard(byte param0) {
         int var1 = -28 % ((param0 - 28) / 55);
     }
 

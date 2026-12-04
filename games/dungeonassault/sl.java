@@ -21,13 +21,13 @@ final class sl {
 
     final static void a(byte param0, java.applet.Applet param1) {
         try {
-          IntrusiveNode.field_c = ah.a(DungeonRoomDefinitions.field_c, 200, "", "roman20", StripedProgressWidget.field_I);
-          ChatMessage.field_b = ah.a(DungeonRoomDefinitions.field_c, 200, "", "roman12", StripedProgressWidget.field_I);
+          IntrusiveNode.field_c = ah.loadAlphaMaskFontByName(DungeonRoomDefinitions.field_c, 200, "", "roman20", StripedProgressWidget.field_I);
+          ChatMessage.field_b = ah.loadAlphaMaskFontByName(DungeonRoomDefinitions.field_c, 200, "", "roman12", StripedProgressWidget.field_I);
           f.field_a = InsetIconLabelRenderer.loadRgbSpriteByName(StripedProgressWidget.field_I, "basic", 11091, "unachieved");
           int var2_int = -24 % ((param0 + 15) / 54);
           PlayerDungeonProfile.field_o = InsetIconLabelRenderer.loadRgbSpriteByName(StripedProgressWidget.field_I, "basic", 11091, "orbcoin");
           nj.a(DungeonRoomDefinitions.field_c, StripedProgressWidget.field_I, -6332);
-          RoomConstructionOptionWidget.a(0, param1, (byte) -36, 0, SpriteFrameSkin.field_b, 16777215);
+          RoomConstructionOptionWidget.initializeMembershipOffer(0, param1, (byte) -36, 0, SpriteFrameSkin.field_b, 16777215);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "sl.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

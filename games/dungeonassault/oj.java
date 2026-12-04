@@ -6,7 +6,7 @@ final class oj {
     static boolean field_b;
     static String field_c;
 
-    final static int a(String param0, int param1, int[] param2, BitmapFont param3) {
+    final static int countWrappedTextLines(String param0, int param1, int[] param2, BitmapFont param3) {
         ArrayIndexOutOfBoundsException arrayIndexOutOfBoundsException = null;
         int var4_int = 0;
         RuntimeException var4 = null;

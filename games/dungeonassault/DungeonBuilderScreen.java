@@ -424,7 +424,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         this.field_q.drawTooltipTransition((byte) -61);
         boolean decompiledSharedTail0 = !(!gl.field_Lb);
         if (!decompiledSharedTail0) {
-          var5 = (int)((1.0 + Math.cos((double)((float)mo.field_a / 20.0f))) * 128.0);
+          var5 = (int)((1.0 + Math.cos((double)((float)RaidActionResult.field_a / 20.0f))) * 128.0);
           PackedBitSet.field_c.drawAdditive(205, 83, 256);
           PackedBitSet.field_c.drawAdditive(205, 83, var5);
           if (this.field_w.field_B) {
@@ -433,7 +433,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
           decompiledSharedTail0 = (var15 != 0);
         }
         if (decompiledSharedTail0) {
-          var5 = (int)(128.0 * (1.0 + Math.cos((double)((float)mo.field_a / 20.0f))));
+          var5 = (int)(128.0 * (1.0 + Math.cos((double)((float)RaidActionResult.field_a / 20.0f))));
           PackedBitSet.field_c.drawAdditive(-(LinearSliderRenderer.field_e.field_y >> 1) + 356, -(LinearSliderRenderer.field_e.field_v >> 1) + 267, 256);
           PackedBitSet.field_c.drawAdditive(356 - (LinearSliderRenderer.field_e.field_y >> 1), 267 - (LinearSliderRenderer.field_e.field_v >> 1), var5);
           if (this.field_w.field_B) {
@@ -722,7 +722,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         var4 = DungeonAssault.field_K;
         this.field_F = -1;
         if (ByteArrayPoolSupport.field_g &&
-          od.a((byte) -91)) {
+          FieldValidationState.a((byte) -91)) {
           return;
         }
         if (super.dispatchModalOrPointerInput()) {
@@ -1047,7 +1047,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         if ((decompiledFrameCompleted0) &&
           (this.field_v != null)) {
           this.field_D = (RoomConstructionOptionWidget[]) ((Object) this.field_v.clone());
-          ik.sortObjectsByParallelKeys(this.field_D, -111, var11);
+          CurrentRaidView.sortObjectsByParallelKeys(this.field_D, -111, var11);
         }
         if (param0 >= -42) {
           this.field_R = (ButtonSelectionGroup) null;
@@ -1124,7 +1124,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
           break;
         }
         if (stackIn_18_0 != 0) {
-          ArchiveLoadStep.a(0);
+          ArchiveLoadStep.updateTutorialPanelPositionAndButtons(0);
         }
         if (this.field_H != null) {
           this.field_H.advanceAnimation((byte) 109, 20);
@@ -1345,7 +1345,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         WhirlpoolHasher.field_a[2] = DisplayNameAvailabilityCheck.a(IntrusiveDeque.bitwiseXor(param0, 46), 0, 14, 14, 14);
         WhirlpoolHasher.field_a[3] = DisplayNameAvailabilityCheck.a(32, 14, 14, 14, 0);
         if (!gl.field_Lb) {
-          WhirlpoolHasher.field_a = DungeonBuilderScreen.a(ArchiveLoadQueue.a(WhirlpoolHasher.field_a, param0 - 14), 400);
+          WhirlpoolHasher.field_a = DungeonBuilderScreen.a(ArchiveLoadQueue.projectIsometricSpriteFrames(WhirlpoolHasher.field_a, param0 - 14), 400);
         }
         if (gl.field_Lb) {
           this.field_u = (DungeonViewport) ((Object) new OverheadDungeonViewport((DungeonRaidScreen) null, 350, 261));
@@ -1726,7 +1726,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         ke.a(-116, 0, 480, 0);
         ke.a(48, 180, 480, 0);
         ke.a(-93, 605, 480, 48);
-        jc.a(32, 452, 8, 1, 2, 1);
+        DecodedSpriteMetrics.a(32, 452, 8, 1, 2, 1);
         ke.a(-112, -MatchingFieldValidator.field_o.field_d + 640, 480, 0);
         AwtRasterBuffer.a(0, 640, 0, (byte) 53);
         AwtRasterBuffer.a(0, 640, 40, (byte) 91);
@@ -1749,7 +1749,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         jj.field_c = 0;
         DungeonRoomPreviewState.field_c = new DungeonTileState[49];
         t.field_a = -1;
-        ArchiveLoadStep.a((byte) 124);
+        ArchiveLoadStep.clearDungeonAnimationFrameCaches((byte) 124);
         this.initializeDungeonBuilderControls(18239);
         this.initializeDungeonBoardArtwork(14);
         this.field_H = null;

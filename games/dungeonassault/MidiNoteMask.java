@@ -110,12 +110,12 @@ final class MidiNoteMask extends IntrusiveNode {
           var5 = -123 / ((param2 - 13) / 43);
           if (var4 != null &&
             var4.length() >= 1) {
-            if (!jc.isAccountNameSeparator(var4.charAt(0), -119) &&
-              !jc.isAccountNameSeparator(var4.charAt(-1 + var4.length()), -59)) {
+            if (!DecodedSpriteMetrics.isAccountNameSeparator(var4.charAt(0), -119) &&
+              !DecodedSpriteMetrics.isAccountNameSeparator(var4.charAt(-1 + var4.length()), -59)) {
               var6 = 0;
               for (var7 = 0; var7 < param1.length(); var7++) {
                 var8 = param1.charAt(var7);
-                if (!jc.isAccountNameSeparator((char) var8, 68)) {
+                if (!DecodedSpriteMetrics.isAccountNameSeparator((char) var8, 68)) {
                   var6 = 0;
                 } else {
                   var6++;

@@ -4,7 +4,7 @@
 final class AccountRequestState {
     static String field_a;
 
-    final static void a(boolean param0, CrossfadingMidiPcmStream param1, int param2, int param3, java.awt.Component param4, int param5, int param6, PlatformTaskDispatcher param7) {
+    final static void initializeGameAudioOutputs(boolean param0, CrossfadingMidiPcmStream param1, int param2, int param3, java.awt.Component param4, int param5, int param6, PlatformTaskDispatcher param7) {
         try {
           AudioOutput.configureAudio(param2, param0, 10);
           int var8_int = 6 % ((-86 - param5) / 39);
@@ -51,10 +51,10 @@ final class AccountRequestState {
             AccountRequestState.clearStaticReferences(37);
           }
           if (DungeonRoomDefinitions.field_f) {
-            ik.field_e.releaseScreenResources();
+            CurrentRaidView.field_e.releaseScreenResources();
             DungeonRoomDefinitions.field_f = false;
             QuickChatPhraseDefinition.field_A = false;
-            ik.field_e = null;
+            CurrentRaidView.field_e = null;
           }
           if (IntrusiveNodeHashTable.field_a) {
             DualLinkNode.field_i = new IntrusiveDeque();

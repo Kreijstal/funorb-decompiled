@@ -89,7 +89,7 @@ final class TextTemplateVariables {
           return DualLinkNode.field_q;
         }
         if (23 == param1) {
-          return jc.field_c;
+          return DecodedSpriteMetrics.field_c;
         }
         if (param1 == 24) {
           return ConnectionStage.field_e;

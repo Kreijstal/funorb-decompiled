@@ -9,7 +9,7 @@ final class ke {
     static String[] field_c;
 
     final static void a(int param0, int param1, int param2, int param3) {
-        jc.a(param2, param1, param3, 0, 2, 0);
+        DecodedSpriteMetrics.a(param2, param1, param3, 0, 2, 0);
         int var4 = 14 / ((-45 - param0) / 48);
     }
 
@@ -37,7 +37,7 @@ final class ke {
         }
     }
 
-    final static MultiStateSpriteButton a(int param0, byte param1, RgbSprite param2, int param3) {
+    final static MultiStateSpriteButton createRaidActionSpriteButton(int param0, byte param1, RgbSprite param2, int param3) {
         RgbSprite var4 = null;
         RuntimeException var4_ref = null;
         RgbSprite var5 = null;

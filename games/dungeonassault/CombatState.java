@@ -41,7 +41,7 @@ final class CombatState {
     }
 
     private final void raiseNearbyMonsterDetection(int param0, int param1, int param2) {
-        mo discarded$0 = null;
+        RaidActionResult discarded$0 = null;
         int stackIn_5_0 = 0;
         int stackIn_10_0 = 0;
         int stackIn_13_0 = 0;
@@ -212,7 +212,7 @@ final class CombatState {
         }
     }
 
-    final mo resolveTargetRoomAction(byte param0, int param1) {
+    final RaidActionResult resolveTargetRoomAction(byte param0, int param1) {
         int stackIn_34_0 = 0;
         int stackIn_44_0 = 0;
         DungeonTileState var3;
@@ -254,23 +254,23 @@ final class CombatState {
           if (this.field_u.field_n.hasAbility(ob.field_hc, -67) &&
             var4.hasRoomModifier((byte) -68, 11)) {
             this.clearTargetRoomAndAdvance(false);
-            return new mo(66, 36864);
+            return new RaidActionResult(66, 36864);
           }
           if (this.rollOpposedSkillCheck(var9.field_q, (byte) 126, var5)) {
             this.clearTargetRoomAndAdvance(false);
-            return new mo(66, 36864);
+            return new RaidActionResult(66, 36864);
           }
           this.applyRoomEntryDetectionEffects(this.field_B, true, -12331);
           if (this.rollOpposedSkillCheck(var9.field_r, (byte) 126, this.field_u.field_f)) {
             this.clearTargetRoomAndAdvance(false);
-            return new mo(66, 20480);
+            return new RaidActionResult(66, 20480);
           }
           this.resolveFailedRoomAction(116);
           var7 = 0;
           if (0 != (this.field_u.field_o & 4)) {
-            return new mo(66, 2048 | var7);
+            return new RaidActionResult(66, 2048 | var7);
           }
-          return new mo(66, 0 | var7);
+          return new RaidActionResult(66, 0 | var7);
         }
         if (var9.field_h.field_g != 2) {
           if (var9.field_h.field_g != 3) {
@@ -279,19 +279,19 @@ final class CombatState {
           if (var4.hasRoomModifier((byte) -53, 10)) {
             if (this.rollOpposedSkillCheck(var9.field_r, (byte) 124, this.field_u.field_f)) {
               this.clearTargetRoomAndAdvance(false);
-              return new mo(66, 36864);
+              return new RaidActionResult(66, 36864);
             }
             this.applyRoomTriggerDetectionEffects(true, 116, this.field_B);
             this.resolveFailedRoomAction(27);
-            return new mo(66, 0);
+            return new RaidActionResult(66, 0);
           }
           if (this.rollOpposedSkillCheck(var9.field_q, (byte) 125, var5)) {
             this.clearTargetRoomAndAdvance(false);
-            return new mo(66, 36864);
+            return new RaidActionResult(66, 36864);
           }
           this.applyRoomEntryDetectionEffects(this.field_B, true, -12331);
           this.resolveFailedRoomAction(105);
-          return new mo(66, 0);
+          return new RaidActionResult(66, 0);
         }
         stackIn_34_0 = (!this.rollOpposedSkillCheck(var5, (byte) 126, var9.field_q)) ? 0 : 1;
         var7Lifetime1 = stackIn_34_0;
@@ -308,14 +308,14 @@ final class CombatState {
             this.clearTargetRoomAndAdvance(false);
             var8 = 4096;
           }
-          return new mo(66, var8);
+          return new RaidActionResult(66, var8);
         }
         if (var4.hasRoomModifier((byte) -44, 15) &&
           var7Lifetime1 == 0) {
           this.moveCurrentTileToTarget(-111);
           this.setCombatMode(false, 32);
           this.setCombatMode(false, 8);
-          return new mo(66, 0);
+          return new RaidActionResult(66, 0);
         }
         return this.resolveMonsterEncounter(var7Lifetime1 != 0, var9, param1, (byte) 98);
     }
@@ -440,7 +440,7 @@ final class CombatState {
               var4_int != 24 &&
               var4_int != 42 &&
               var4_int != 48) {
-              this.field_h[var4_int] = ArchiveLoadStep.a(param1, param2, false);
+              this.field_h[var4_int] = ArchiveLoadStep.decodeDungeonRoomState(param1, param2, false);
             }
           }
           this.readTileMask(this.field_p, param2, -23082);
@@ -448,7 +448,7 @@ final class CombatState {
           this.field_q = param2.readByte((byte) 2);
           this.field_B = param2.readByte((byte) 2);
           for (var4_intLifetime1 = 0; var4_intLifetime1 < 4; var4_intLifetime1++) {
-            this.field_A[var4_intLifetime1] = DirectByteStorage.a(var4_intLifetime1, -1, param2);
+            this.field_A[var4_intLifetime1] = DirectByteStorage.decodeRaiderState(var4_intLifetime1, -1, param2);
           }
           if (param0 < 57) {
             this.field_y = 110;
@@ -522,16 +522,16 @@ final class CombatState {
         return stackIn_22_0;
     }
 
-    private final mo resolveMonsterEncounter(boolean param0, DungeonTileState param1, int param2, byte param3) {
+    private final RaidActionResult resolveMonsterEncounter(boolean param0, DungeonTileState param1, int param2, byte param3) {
         int stackIn_4_0 = 0;
         int stackIn_19_0 = 0;
         int stackIn_21_0 = 0;
         int stackIn_22_1 = 0;
-        mo stackIn_30_0 = null;
+        RaidActionResult stackIn_30_0 = null;
         int stackIn_34_0 = 0;
         int stackIn_47_0 = 0;
         int stackIn_50_0 = 0;
-        mo stackIn_94_0 = null;
+        RaidActionResult stackIn_94_0 = null;
         RuntimeException stackIn_97_0 = null;
         StringBuilder stackIn_97_1 = null;
         String stackIn_98_2 = null;
@@ -601,7 +601,7 @@ final class CombatState {
           if (param1.field_h.hasRoomModifier((byte) -115, 7) &&
             var9 << 1 <= var11) {
             this.setRaidOutcome(param3 + 32670, 3);
-            stackIn_30_0 = new mo(66, 32768);
+            stackIn_30_0 = new RaidActionResult(66, 32768);
             return stackIn_30_0;
           }
           stackIn_34_0 = (!param0) ? 0 : 16384;
@@ -690,7 +690,7 @@ final class CombatState {
               if (var15 > 5) {
                 var15 = 5;
               }
-              return new mo(66, var14 | var15);
+              return new RaidActionResult(66, var14 | var15);
             }
             var14 = var14 | 2048;
             break;
@@ -698,7 +698,7 @@ final class CombatState {
           if (var15 > 5) {
             var15 = 5;
           }
-          stackIn_94_0 = new mo(66, var14 | var15);
+          stackIn_94_0 = new RaidActionResult(66, var14 | var15);
           return stackIn_94_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -782,7 +782,7 @@ final class CombatState {
         return;
     }
 
-    final mo resolveHoardGoldTheft(int param0, int param1, int param2, int param3, int param4) {
+    final RaidActionResult resolveHoardGoldTheft(int param0, int param1, int param2, int param3, int param4) {
         if (param2 != 18833) {
           this.field_t = 19;
         }
@@ -795,7 +795,7 @@ final class CombatState {
           var6.writeByte(6, 0);
           this.setRaidOutcome(32768, 1);
         }
-        return new mo(68, var6);
+        return new RaidActionResult(68, var6);
     }
 
     final void applyDragonFireToRaider(int param0, Raider param1) {
@@ -1108,7 +1108,7 @@ final class CombatState {
         }
     }
 
-    final mo resolveSingleRaiderRoomAction(int param0, int param1) {
+    final RaidActionResult resolveSingleRaiderRoomAction(int param0, int param1) {
         DungeonRoomType var4;
         int var5;
         int var6;
@@ -1139,15 +1139,15 @@ final class CombatState {
           if (this.field_u.field_n.hasAbility(ob.field_hc, 72) &&
             var4.hasRoomModifier((byte) -49, 11)) {
             this.clearTargetRoomAndAdvance(false);
-            return new mo(66, 36864);
+            return new RaidActionResult(66, 36864);
           }
           if (this.rollOpposedSkillCheck(this.field_u.field_f, (byte) 127, var5)) {
             this.clearTargetRoomAndAdvance(false);
-            return new mo(66, 36864);
+            return new RaidActionResult(66, 36864);
           }
           this.applyRoomEntryDetectionEffects(this.field_B, true, -12331);
           this.clearTargetRoomAndAdvance(false);
-          return new mo(66, 20480);
+          return new RaidActionResult(66, 20480);
         }
         if (var7.field_h.field_g == 2) {
           var6 = this.rollOpposedSkillCheck(var5, (byte) 126, var7.field_q) ? 1 : 0;
@@ -1162,19 +1162,19 @@ final class CombatState {
         if (!var4.hasRoomModifier((byte) -65, 10)) {
           if (this.rollOpposedSkillCheck(var7.field_q, (byte) 127, var5)) {
             this.clearTargetRoomAndAdvance(false);
-            return new mo(66, 36864);
+            return new RaidActionResult(66, 36864);
           }
           this.applyRoomEntryDetectionEffects(this.field_B, true, -12331);
           this.resolveFailedRoomAction(113);
-          return new mo(66, 0);
+          return new RaidActionResult(66, 0);
         }
         if (this.rollOpposedSkillCheck(var7.field_r, (byte) 124, this.field_u.field_f)) {
           this.clearTargetRoomAndAdvance(false);
-          return new mo(66, 36864);
+          return new RaidActionResult(66, 36864);
         }
         this.applyRoomTriggerDetectionEffects(true, 123, this.field_B);
         this.resolveFailedRoomAction(124);
-        return new mo(66, 0);
+        return new RaidActionResult(66, 0);
     }
 
     final void enterDungeonRoom(Raider param0, boolean param1, int param2) {
@@ -1327,7 +1327,7 @@ final class CombatState {
 
     final int[] getConnectedNeighborTiles(byte param0, int param1) {
         int var3 = -77 % ((param0 - 41) / 40);
-        return QuickChatPhraseDefinition.a(this.field_v, param1, (byte) 123);
+        return QuickChatPhraseDefinition.getConnectedNeighbourRooms(this.field_v, param1, (byte) 123);
     }
 
     private final void applyRoomFailureEffects(byte param0, int param1, boolean param2) {
@@ -1536,16 +1536,16 @@ final class CombatState {
         }
     }
 
-    private final mo resolveSingleRaiderMonsterEncounter(int param0, DungeonTileState param1, byte param2, boolean param3) {
+    private final RaidActionResult resolveSingleRaiderMonsterEncounter(int param0, DungeonTileState param1, byte param2, boolean param3) {
         int stackIn_4_0 = 0;
         int stackIn_18_0 = 0;
         int stackIn_20_0 = 0;
         int stackIn_21_1 = 0;
-        mo stackIn_30_0 = null;
+        RaidActionResult stackIn_30_0 = null;
         int stackIn_34_0 = 0;
         int stackIn_47_0 = 0;
         int stackIn_50_0 = 0;
-        mo stackIn_73_0 = null;
+        RaidActionResult stackIn_73_0 = null;
         RuntimeException stackIn_76_0 = null;
         StringBuilder stackIn_76_1 = null;
         String stackIn_77_2 = null;
@@ -1612,7 +1612,7 @@ final class CombatState {
           if (param1.field_h.hasRoomModifier((byte) -78, 7) &&
             var9 << 1 <= var11) {
             this.setRaidOutcome(32768, 3);
-            stackIn_30_0 = new mo(66, 32768);
+            stackIn_30_0 = new RaidActionResult(66, 32768);
             return stackIn_30_0;
           }
           stackIn_34_0 = (param3) ? 16384 : 0;
@@ -1679,7 +1679,7 @@ final class CombatState {
                 if (var15 > 5) {
                   var15 = 5;
                 }
-                stackIn_73_0 = new mo(66, var14 | var15);
+                stackIn_73_0 = new RaidActionResult(66, var14 | var15);
                 return stackIn_73_0;
               }
             }
@@ -1920,17 +1920,17 @@ final class CombatState {
         return EditableTextField.a((byte) 96, var6, param4, FullscreenFocusCanvas.a(this.field_s, (byte) -127, param0, param1), param2);
     }
 
-    final mo applyRaiderAbility(Raider param0, PacketBuffer param1, int param2) {
-        mo stackIn_9_0 = null;
-        mo stackIn_16_0 = null;
-        mo stackIn_21_0 = null;
-        mo stackIn_25_0 = null;
-        mo stackIn_30_0 = null;
-        mo stackIn_33_0 = null;
-        mo stackIn_37_0 = null;
-        mo stackIn_41_0 = null;
-        mo stackIn_54_0 = null;
-        mo stackIn_57_0 = null;
+    final RaidActionResult applyRaiderAbility(Raider param0, PacketBuffer param1, int param2) {
+        RaidActionResult stackIn_9_0 = null;
+        RaidActionResult stackIn_16_0 = null;
+        RaidActionResult stackIn_21_0 = null;
+        RaidActionResult stackIn_25_0 = null;
+        RaidActionResult stackIn_30_0 = null;
+        RaidActionResult stackIn_33_0 = null;
+        RaidActionResult stackIn_37_0 = null;
+        RaidActionResult stackIn_41_0 = null;
+        RaidActionResult stackIn_54_0 = null;
+        RaidActionResult stackIn_57_0 = null;
         RuntimeException stackIn_61_0 = null;
         StringBuilder stackIn_61_1 = null;
         String stackIn_62_2 = null;
@@ -1982,7 +1982,7 @@ final class CombatState {
             var13.writeByte(6, 2);
             var13.writeByte(6, param0.field_j);
             var13.writeByte(6, var12.field_j);
-            stackIn_9_0 = new mo(65, var13);
+            stackIn_9_0 = new RaidActionResult(65, var13);
             return stackIn_9_0;
           }
           if (ob.field_dc != var4_int &&
@@ -1998,7 +1998,7 @@ final class CombatState {
                 var18.writeByte(6, 2);
                 var18.writeByte(6, param0.field_j);
                 var18.writeByte(6, var17.field_j);
-                stackIn_25_0 = new mo(65, var18);
+                stackIn_25_0 = new RaidActionResult(65, var18);
                 return stackIn_25_0;
               }
               if (var4_int != ob.field_lc &&
@@ -2009,7 +2009,7 @@ final class CombatState {
                   var20 = new PacketBuffer(2);
                   var20.writeByte(6, 1);
                   var20.writeByte(6, param0.field_j);
-                  stackIn_33_0 = new mo(65, var20);
+                  stackIn_33_0 = new RaidActionResult(65, var20);
                   return stackIn_33_0;
                 }
                 if (var4_int == ob.field_Lb) {
@@ -2028,7 +2028,7 @@ final class CombatState {
                   var21.writeByte(6, this.getTilePassageFlags(var5, 30813));
                   this.field_h[var6].writeTileState(-12, true, var21);
                   var21.writeByte(6, this.getTilePassageFlags(var6, 30813));
-                  stackIn_37_0 = new mo(65, var21);
+                  stackIn_37_0 = new RaidActionResult(65, var21);
                   return stackIn_37_0;
                 }
                 if (var4_int == ob.field_Pb) {
@@ -2037,7 +2037,7 @@ final class CombatState {
                   var22 = new PacketBuffer(2);
                   var22.writeByte(6, 1);
                   var22.writeByte(6, param0.field_j);
-                  stackIn_41_0 = new mo(65, var22);
+                  stackIn_41_0 = new RaidActionResult(65, var22);
                   return stackIn_41_0;
                 }
                 if (var4_int != ob.field_fc &&
@@ -2055,7 +2055,7 @@ final class CombatState {
                   var25.writeByte(6, param0.field_j);
                   var25.writeByte(6, var5Lifetime2);
                   var25.writeByte(6, var6Lifetime1);
-                  stackIn_57_0 = new mo(65, var25);
+                  stackIn_57_0 = new RaidActionResult(65, var25);
                   return stackIn_57_0;
                 }
                 var23 = this.field_A[param1.readUnsignedByte(true)];
@@ -2069,7 +2069,7 @@ final class CombatState {
                       var26.writeByte(6, 2);
                       var26.writeByte(6, param0.field_j);
                       var26.writeByte(6, var23.field_j);
-                      return new mo(65, var26);
+                      return new RaidActionResult(65, var26);
                     }
                     var23.field_d = var23.field_d | 4;
                   } else {
@@ -2081,14 +2081,14 @@ final class CombatState {
                 var27.writeByte(6, 2);
                 var27.writeByte(6, param0.field_j);
                 var27.writeByte(6, var23.field_j);
-                stackIn_54_0 = new mo(65, var27);
+                stackIn_54_0 = new RaidActionResult(65, var27);
                 return stackIn_54_0;
               }
               this.clearTargetRoomAndAdvance(false);
               var19 = new PacketBuffer(2);
               var19.writeByte(6, 1);
               var19.writeByte(6, param0.field_j);
-              stackIn_30_0 = new mo(65, var19);
+              stackIn_30_0 = new RaidActionResult(65, var19);
               return stackIn_30_0;
             }
             var15 = this.field_A[param1.readUnsignedByte(true)];
@@ -2100,7 +2100,7 @@ final class CombatState {
             var16.writeByte(6, 2);
             var16.writeByte(6, param0.field_j);
             var16.writeByte(6, var15.field_j);
-            stackIn_21_0 = new mo(65, var16);
+            stackIn_21_0 = new RaidActionResult(65, var16);
             return stackIn_21_0;
           }
           var5Lifetime1 = param1.readUnsignedByte(true);
@@ -2118,7 +2118,7 @@ final class CombatState {
           var14.writeByte(6, var5Lifetime1);
           this.field_h[var5Lifetime1].writeTileState(-12, true, var14);
           var14.writeByte(6, this.getTilePassageFlags(var5Lifetime1, 30813));
-          stackIn_16_0 = new mo(65, var14);
+          stackIn_16_0 = new RaidActionResult(65, var14);
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

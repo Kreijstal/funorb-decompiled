@@ -73,7 +73,7 @@ final class pe extends IntrusiveNode {
         String stackIn_20_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!CachedSpriteReference.a(true, param1)) {
+          if (!CachedSpriteReference.isPermittedDisplayNameCharacter(true, param1)) {
             return false;
           }
           if (param0 == null) {
@@ -84,7 +84,7 @@ final class pe extends IntrusiveNode {
             return false;
           }
           var4 = -116 % ((param2 - 21) / 53);
-          if (!jc.isAccountNameSeparator(param1, -101)) {
+          if (!DecodedSpriteMetrics.isAccountNameSeparator(param1, -101)) {
             return true;
           }
           if (0 != var3_int) {

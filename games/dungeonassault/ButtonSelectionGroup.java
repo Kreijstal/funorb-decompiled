@@ -14,10 +14,10 @@ final class ButtonSelectionGroup extends IntrusiveNode {
         if (param0 == 80) {
           var2 = (ButtonGroupLink) (this.field_m.beginBackward(param0 ^ -24124));
           while (var2 != null) {
-            var2.field_m.field_p = mo.field_a;
-            var2.field_m.field_m = -256 + mo.field_a;
+            var2.field_m.field_p = RaidActionResult.field_a;
+            var2.field_m.field_m = -256 + RaidActionResult.field_a;
             if (var2.field_m.field_B) {
-              var2.field_m.field_L = mo.field_a;
+              var2.field_m.field_L = RaidActionResult.field_a;
             }
             var2.field_m.field_B = false;
             var2 = (ButtonGroupLink) (this.field_m.nextBackward(4));
@@ -47,16 +47,16 @@ final class ButtonSelectionGroup extends IntrusiveNode {
             this.field_l = (DungeonImageButton) null;
           }
           while (var3 != null) {
-            var3.field_m.field_m = mo.field_a - 256;
-            var3.field_m.field_p = mo.field_a;
+            var3.field_m.field_m = RaidActionResult.field_a - 256;
+            var3.field_m.field_p = RaidActionResult.field_a;
             if (var3.field_m != param0 &&
               var3.field_m.field_B) {
               var3.field_m.field_B = false;
-              var3.field_m.field_L = mo.field_a;
+              var3.field_m.field_L = RaidActionResult.field_a;
             }
             var3 = (ButtonGroupLink) (this.field_m.nextBackward(4));
           }
-          param0.field_C = mo.field_a;
+          param0.field_C = RaidActionResult.field_a;
           param0.field_B = true;
           this.field_l = param0;
           return;
@@ -156,11 +156,11 @@ final class ButtonSelectionGroup extends IntrusiveNode {
         try {
           var3 = (ButtonGroupLink) (this.field_m.beginBackward(-24172));
           while (var3 != null) {
-            var3.field_m.field_m = -256 + mo.field_a;
-            var3.field_m.field_p = mo.field_a;
+            var3.field_m.field_m = -256 + RaidActionResult.field_a;
+            var3.field_m.field_p = RaidActionResult.field_a;
             var3 = (ButtonGroupLink) (this.field_m.nextBackward(4));
           }
-          param1.field_L = mo.field_a;
+          param1.field_L = RaidActionResult.field_a;
           int var4 = 43 / ((param0 + 7) / 51);
           if (param1 == this.field_l) {
             this.field_l = null;

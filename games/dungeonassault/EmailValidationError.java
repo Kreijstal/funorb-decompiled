@@ -22,7 +22,7 @@ final class EmailValidationError {
               RaiderDefinition.field_f = mf.a(16744448, SecondaryNodeDequeIterator.field_l.field_x, 8, SecondaryNodeDequeIterator.field_l.field_q, (byte) -124);
               ArchiveLoadStep.field_l = SecondaryNodeDequeIterator.field_l;
             }
-            var1_int = 32 - mo.field_a % 50 << 3;
+            var1_int = 32 - RaidActionResult.field_a % 50 << 3;
             if (0 < var1_int) {
               RaiderDefinition.field_f.drawAdditive(SecondaryNodeDequeIterator.field_l.field_t, SecondaryNodeDequeIterator.field_l.field_i, var1_int);
             }
@@ -30,26 +30,26 @@ final class EmailValidationError {
           if (param0 != 0) {
             return;
           }
-          SecondaryNodeDeque.a(32, ArchiveRequest.field_w, ProgressDialog.field_kb, MenuScreen.field_w);
+          SecondaryNodeDeque.drawTutorialPanelBackdrop(32, ArchiveRequest.field_w, ProgressDialog.field_kb, MenuScreen.field_w);
           SoftwareRasterizer.saveClip(DungeonGridDimensions.field_a);
           SoftwareRasterizer.setClip(ArchiveRequest.field_w, MenuScreen.field_w, ArchiveRequest.field_w + 200, ProgressDialog.field_kb + MenuScreen.field_w + 3);
           if (-1 == FindDragonDialog.field_p) {
-            SocialContactNode.a(param0 ^ 5, DisplayNameSelectionPanel.field_L, MenuScreen.field_w, ArchiveRequest.field_w);
+            SocialContactNode.drawTutorialMessagePage(param0 ^ 5, DisplayNameSelectionPanel.field_L, MenuScreen.field_w, ArchiveRequest.field_w);
           } else {
             if (!ArchiveLoadStep.field_k) {
               var1_intLifetime1 = SoundEffectHandle.a((byte) 8, 0, -(20 + HighscoreServiceReplies.field_a));
               if (DisplayNameSelectionPanel.field_L == null) {
                 var1_intLifetime1 = 0;
               }
-              SocialContactNode.a(5, DialControlRenderer.field_l, var1_intLifetime1 + MenuScreen.field_w, ArchiveRequest.field_w);
-              SocialContactNode.a(param0 ^ 5, DisplayNameSelectionPanel.field_L, 20 + (MenuScreen.field_w + var1_intLifetime1 + HighscoreServiceReplies.field_a), ArchiveRequest.field_w);
+              SocialContactNode.drawTutorialMessagePage(5, DialControlRenderer.field_l, var1_intLifetime1 + MenuScreen.field_w, ArchiveRequest.field_w);
+              SocialContactNode.drawTutorialMessagePage(param0 ^ 5, DisplayNameSelectionPanel.field_L, 20 + (MenuScreen.field_w + var1_intLifetime1 + HighscoreServiceReplies.field_a), ArchiveRequest.field_w);
             } else {
               var1_intLifetime1 = SoundEffectHandle.a((byte) -37, -(20 + hc.field_b), 0);
               if (null == DisplayNameSelectionPanel.field_L) {
                 var1_intLifetime1 = 0;
               }
-              SocialContactNode.a(param0 ^ 5, DisplayNameSelectionPanel.field_L, var1_intLifetime1 + MenuScreen.field_w, ArchiveRequest.field_w);
-              SocialContactNode.a(5, DialControlRenderer.field_l, 20 + MenuScreen.field_w - (-var1_intLifetime1 - hc.field_b), ArchiveRequest.field_w);
+              SocialContactNode.drawTutorialMessagePage(param0 ^ 5, DisplayNameSelectionPanel.field_L, var1_intLifetime1 + MenuScreen.field_w, ArchiveRequest.field_w);
+              SocialContactNode.drawTutorialMessagePage(5, DialControlRenderer.field_l, 20 + MenuScreen.field_w - (-var1_intLifetime1 - hc.field_b), ArchiveRequest.field_w);
             }
           }
           SoftwareRasterizer.restoreClip(DungeonGridDimensions.field_a);
@@ -124,7 +124,7 @@ final class EmailValidationError {
         throw new IllegalStateException();
     }
 
-    final static int a(byte param0) {
+    final static int getEffectAudioBufferSize(byte param0) {
         if (param0 != -97) {
           field_c = -77;
           return DialogMessagePane.field_U;

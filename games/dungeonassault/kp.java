@@ -8,7 +8,7 @@ final class kp {
     static int field_e;
     static int[] field_a;
 
-    final static void a(int param0) {
+    final static void shutdownClientServices(int param0) {
         DungeonGridDimensions.exitFullscreen(930);
         if (null != AwtRasterBuffer.field_h) {
           VerticalScrollbar.detachCanvasInputListeners(AwtRasterBuffer.field_h, -32);

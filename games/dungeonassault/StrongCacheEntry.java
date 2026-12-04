@@ -8,7 +8,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
     static String field_F;
     static String field_I;
 
-    public static void e(byte param0) {
+    public static void clearStrongCacheEntryStatics(byte param0) {
         try {
           field_I = null;
           field_H = null;

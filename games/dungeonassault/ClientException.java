@@ -242,7 +242,7 @@ final class ClientException extends RuntimeException {
           if (null != VerticalScrollbar.field_E) {
             DungeonRoomType.field_B.writePrefixedString(2, VerticalScrollbar.field_E);
           }
-          MusicPatchEnvelope.a(DungeonRoomType.field_B, DungeonAssetInitialization.field_d, om.field_c, (byte) -114, ta.field_c);
+          MusicPatchEnvelope.a(DungeonRoomType.field_B, DungeonAssetInitialization.field_d, MembershipBenefitsResources.field_c, (byte) -114, ta.field_c);
           DungeonRoomType.field_B.backpatchShortLength(-var5_int + DungeonRoomType.field_B.position, 1);
           op.a(0, -1);
           return;

@@ -207,7 +207,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             }
             var3 = param0.substring(0, var2_int);
             var4 = param0.substring(var2_int + 1);
-            var5 = mo.validateEmailLocalPart(var3, param1);
+            var5 = RaidActionResult.validateEmailLocalPart(var3, param1);
             if (var5 == null) {
               stackIn_13_0 = ScrollableWidgetContainer.validateEmailDomain(-97, var4);
               return stackIn_13_0;

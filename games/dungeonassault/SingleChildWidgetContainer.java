@@ -268,7 +268,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         return this.getFocusedChild(1) != null ? true : false;
     }
 
-    final static void a(String param0, int[] param1, int param2, int param3, int param4, BitmapFont param5) {
+    final static void drawCenteredTexturedTitle(String param0, int[] param1, int param2, int param3, int param4, BitmapFont param5) {
         TexturedTitleSprite var6 = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -468,7 +468,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             regionExit1: {
               if (uj.nextBoundedRandomInt(param2, 37, 5) == 0 &&
                 DisplayNameAvailabilityCheck.field_g[var4].field_a == 0) {
-                var5 = QuickChatPhraseDefinition.a(IntegerListNode.field_o, var4, (byte) 121);
+                var5 = QuickChatPhraseDefinition.getConnectedNeighbourRooms(IntegerListNode.field_o, var4, (byte) 121);
                 var12 = var5;
                 var11 = var12;
                 var10 = var11;

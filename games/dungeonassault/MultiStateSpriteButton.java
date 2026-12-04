@@ -46,12 +46,12 @@ final class MultiStateSpriteButton extends DungeonWidget {
           this.field_A.draw(param0 + this.field_t, this.field_i + param2);
           return;
         }
-        int var4 = this != ProgressDialog.field_ob ? this.field_p : mo.field_a;
+        int var4 = this != ProgressDialog.field_ob ? this.field_p : RaidActionResult.field_a;
         int var5 = var4 - this.field_m >> 2;
         if (var5 > 64) {
           var5 = 64;
         }
-        int var6 = var5 + (this.field_p - mo.field_a);
+        int var6 = var5 + (this.field_p - RaidActionResult.field_a);
         if (this.field_G) {
           if (ProgressDialog.field_ob == this) {
             var7 = var5;
@@ -61,7 +61,7 @@ final class MultiStateSpriteButton extends DungeonWidget {
             var7 = var6;
             this.field_z.drawWithOpacity(param0 + this.field_t, param2 + this.field_i, 4 * var7);
           }
-          var8 = (int)((ProceduralTextureGenerator.sampleOctaveNoise2D(mo.field_a, 1, 0.015625) + 2.0) * (double)var7);
+          var8 = (int)((ProceduralTextureGenerator.sampleOctaveNoise2D(RaidActionResult.field_a, 1, 0.015625) + 2.0) * (double)var7);
           if (0 > var8) {
             var8 = 0;
           }
@@ -77,7 +77,7 @@ final class MultiStateSpriteButton extends DungeonWidget {
             var7Lifetime1 = var6;
             this.field_z.drawWithOpacity(param0 + this.field_t, param2 + this.field_i, 4 * var7Lifetime1);
           }
-          var8Lifetime1 = (int)((ProceduralTextureGenerator.sampleOctaveNoise2D(mo.field_a, 1, 0.015625) + 2.0) * (double)var7Lifetime1);
+          var8Lifetime1 = (int)((ProceduralTextureGenerator.sampleOctaveNoise2D(RaidActionResult.field_a, 1, 0.015625) + 2.0) * (double)var7Lifetime1);
           if (0 > var8Lifetime1) {
             var8Lifetime1 = 0;
           }
@@ -96,7 +96,7 @@ final class MultiStateSpriteButton extends DungeonWidget {
           var7Lifetime2 = var6;
           this.field_z.drawWithOpacity(param0 + this.field_t, param2 + this.field_i, 4 * var7Lifetime2);
         }
-        var8Lifetime2 = (int)((ProceduralTextureGenerator.sampleOctaveNoise2D(mo.field_a, 1, 0.015625) + 2.0) * (double)var7Lifetime2);
+        var8Lifetime2 = (int)((ProceduralTextureGenerator.sampleOctaveNoise2D(RaidActionResult.field_a, 1, 0.015625) + 2.0) * (double)var7Lifetime2);
         if (0 > var8Lifetime2) {
           var8Lifetime2 = 0;
         }

@@ -9,7 +9,7 @@ final class g extends WidgetTreeNode {
     static String field_Jb;
     static String field_Kb;
 
-    final static RgbSprite a(RgbSprite param0, byte param1) {
+    final static RgbSprite projectIsometricSprite(RgbSprite param0, byte param1) {
         int var3 = 0;
         int var4 = 0;
         RgbSprite stackIn_39_0 = null;
@@ -144,12 +144,12 @@ final class g extends WidgetTreeNode {
         field_Lb = null;
         if (param0 > -4) {
           java.awt.Canvas var2 = (java.awt.Canvas) null;
-          g.a((java.awt.Canvas) null, -103);
+          g.drawStartupLoadingScreen((java.awt.Canvas) null, -103);
         }
         field_Ib = null;
     }
 
-    final static void a(java.awt.Canvas param0, int param1) {
+    final static void drawStartupLoadingScreen(java.awt.Canvas param0, int param1) {
         try {
           if (11 == AccountNameAvailabilityValidator.field_n) {
             to.b(113);

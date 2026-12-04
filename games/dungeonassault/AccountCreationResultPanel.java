@@ -24,7 +24,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     final static void q(int param0) {
         ProgressMessageDialog.field_Hb = false;
-        mo.field_g = null;
+        RaidActionResult.field_g = null;
         DungeonFrameDrawing.field_a = null;
         if (param0 == 61270) {
           LoginRequestType.field_b = null;
@@ -216,7 +216,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(9, 6824, TextFieldValidator.field_i);
               }
             } else {
-              var5.addActionButton(7, 6824, mo.field_d);
+              var5.addActionButton(7, 6824, RaidActionResult.field_d);
             }
           } else {
             if (param0.field_f) {

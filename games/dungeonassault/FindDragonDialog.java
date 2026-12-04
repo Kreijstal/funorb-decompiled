@@ -47,7 +47,7 @@ final class FindDragonDialog extends DungeonModalDialog {
         if (this.field_u != null) {
           var9 = this.field_u.toString();
           var7 = var9;
-          if ((1 & mo.field_a / 25) == 0) {
+          if ((1 & RaidActionResult.field_a / 25) == 0) {
             var7 = var9 + "|";
           }
           var8 = this.field_u.length() <= 12 ? 16777215 : 16711680;
@@ -78,7 +78,7 @@ final class FindDragonDialog extends DungeonModalDialog {
         }
         if (85 == ProgressUpdateRequest.field_t) {
           if (this.field_u.length() > 0) {
-            am.resizeBuilderWithPadding(this.field_u, ' ', -1 + this.field_u.length(), false);
+            MenuFrameState.resizeBuilderWithPadding(this.field_u, ' ', -1 + this.field_u.length(), false);
           }
           if (!param0) {
             return;
@@ -122,7 +122,7 @@ final class FindDragonDialog extends DungeonModalDialog {
         int var2_int = 0;
         try {
           this.field_u = new StringBuilder(param0);
-          var2_int = 88 + 2 * jm.field_i.field_v + oj.a(LoginCredentials.field_k, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H;
+          var2_int = 88 + 2 * jm.field_i.field_v + oj.countWrappedTextLines(LoginCredentials.field_k, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H;
           this.centerDialogInGameArea(350, 0, var2_int);
           this.field_d = false;
           this.field_r = ValidationStatusWidget.a(this.field_k + 10 + (-10 + (this.field_a >> 1) - jm.field_i.field_y >> 1), this.field_i + (this.field_j - 16) - jm.field_i.field_v, IntrusiveNode.field_c, jm.field_i, -85, Raider.field_l);

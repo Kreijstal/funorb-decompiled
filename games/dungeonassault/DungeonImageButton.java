@@ -76,7 +76,7 @@ class DungeonImageButton extends DungeonWidget {
           return;
         }
         if (this.field_B) {
-          stackIn_6_0 = mo.field_a;
+          stackIn_6_0 = RaidActionResult.field_a;
         } else {
           stackIn_6_0 = this.field_L;
         }
@@ -85,7 +85,7 @@ class DungeonImageButton extends DungeonWidget {
         if (var7 > 64) {
           var7 = 64;
         }
-        var8 = var7 - mo.field_a + this.field_L;
+        var8 = var7 - RaidActionResult.field_a + this.field_L;
         if (this.field_B) {
           this.field_H.draw(var4, var5);
           if (this.field_B) {
@@ -95,7 +95,7 @@ class DungeonImageButton extends DungeonWidget {
             var9 = var8;
             this.field_H.drawWithOpacity(var4, var5, 4 * var9);
           }
-          var10 = (int)((double)var9 * (2.0 + ProceduralTextureGenerator.sampleOctaveNoise2D(mo.field_a, 1, 0.125)));
+          var10 = (int)((double)var9 * (2.0 + ProceduralTextureGenerator.sampleOctaveNoise2D(RaidActionResult.field_a, 1, 0.125)));
           if (var10 < 0) {
             var10 = 0;
           }
@@ -116,7 +116,7 @@ class DungeonImageButton extends DungeonWidget {
             var9Lifetime1 = var8;
             this.field_H.drawWithOpacity(var4, var5, 4 * var9Lifetime1);
           }
-          var10Lifetime1 = (int)((double)var9Lifetime1 * (2.0 + ProceduralTextureGenerator.sampleOctaveNoise2D(mo.field_a, 1, 0.125)));
+          var10Lifetime1 = (int)((double)var9Lifetime1 * (2.0 + ProceduralTextureGenerator.sampleOctaveNoise2D(RaidActionResult.field_a, 1, 0.125)));
           if (var10Lifetime1 < 0) {
             var10Lifetime1 = 0;
           }
@@ -131,14 +131,14 @@ class DungeonImageButton extends DungeonWidget {
         if (this != ProgressDialog.field_ob) {
           stackIn_32_0 = this.field_p;
         } else {
-          stackIn_32_0 = mo.field_a;
+          stackIn_32_0 = RaidActionResult.field_a;
         }
         var9Lifetime2 = stackIn_32_0;
         var7Lifetime1 = -this.field_m + var9Lifetime2 >> 2;
         if (var7Lifetime1 > 64) {
           var7Lifetime1 = 64;
         }
-        var8Lifetime1 = var7Lifetime1 + (-mo.field_a + this.field_p);
+        var8Lifetime1 = var7Lifetime1 + (-RaidActionResult.field_a + this.field_p);
         if (this == ProgressDialog.field_ob) {
           if (this != ProgressDialog.field_ob) {
             this.field_K.draw(var4, param2 + this.field_i);
@@ -148,7 +148,7 @@ class DungeonImageButton extends DungeonWidget {
             this.field_z.draw(var4, var5);
             var10Lifetime2 = var7Lifetime1;
           }
-          var11 = (int)((double)var10Lifetime2 * (ProceduralTextureGenerator.sampleOctaveNoise2D(mo.field_a, 1, 0.125) + 2.0));
+          var11 = (int)((double)var10Lifetime2 * (ProceduralTextureGenerator.sampleOctaveNoise2D(RaidActionResult.field_a, 1, 0.125) + 2.0));
           if (var11 < 0) {
             var11 = 0;
           }
@@ -177,7 +177,7 @@ class DungeonImageButton extends DungeonWidget {
           this.field_z.draw(var4, var5);
           var10Lifetime3 = var7Lifetime1;
         }
-        var11Lifetime1 = (int)((double)var10Lifetime3 * (ProceduralTextureGenerator.sampleOctaveNoise2D(mo.field_a, 1, 0.125) + 2.0));
+        var11Lifetime1 = (int)((double)var10Lifetime3 * (ProceduralTextureGenerator.sampleOctaveNoise2D(RaidActionResult.field_a, 1, 0.125) + 2.0));
         if (var11Lifetime1 < 0) {
           var11Lifetime1 = 0;
         }
@@ -236,10 +236,10 @@ class DungeonImageButton extends DungeonWidget {
           if (Bzip2State.field_z != -1) {
             return;
           }
-          if (null == ik.field_e) {
+          if (null == CurrentRaidView.field_e) {
             return;
           }
-          ik.field_e.f((byte) -127);
+          CurrentRaidView.field_e.refreshRaidMusic((byte) -127);
           return;
         }
         System.gc();
@@ -331,7 +331,7 @@ class DungeonImageButton extends DungeonWidget {
           super.handleWidgetClick(param0, (byte) -113, param2);
           if (this.field_B) {
             if (this.field_M == null) {
-              this.field_L = mo.field_a;
+              this.field_L = RaidActionResult.field_a;
               this.field_B = false;
               return;
             }
@@ -339,7 +339,7 @@ class DungeonImageButton extends DungeonWidget {
             return;
           }
           if (null == this.field_M) {
-            this.field_C = mo.field_a;
+            this.field_C = RaidActionResult.field_a;
             this.field_B = true;
             return;
           }
@@ -349,7 +349,7 @@ class DungeonImageButton extends DungeonWidget {
         super.handleWidgetClick(param0, (byte) -113, param2);
         if (this.field_B) {
           if (this.field_M == null) {
-            this.field_L = mo.field_a;
+            this.field_L = RaidActionResult.field_a;
             this.field_B = false;
             return;
           }
@@ -357,7 +357,7 @@ class DungeonImageButton extends DungeonWidget {
           return;
         }
         if (null == this.field_M) {
-          this.field_C = mo.field_a;
+          this.field_C = RaidActionResult.field_a;
           this.field_B = true;
           return;
         }

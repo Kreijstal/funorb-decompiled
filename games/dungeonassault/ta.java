@@ -92,7 +92,7 @@ final class ta {
           if (param0 != 12841) {
             field_c = (PacketBuffer) null;
           }
-          while (mo.b(-101)) {
+          while (RaidActionResult.isReflectionCheckReadyToReply(-101)) {
             var1.writeCipheredByte((byte) -102, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;

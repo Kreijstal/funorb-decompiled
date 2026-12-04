@@ -114,7 +114,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
             this.cacheHighlightedInstructionLabel(param1, -118);
           }
           this.field_v.drawAdditive(var10, var9, 64);
-          var12 = (int)((1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a)) * 128.0);
+          var12 = (int)((1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(RaidActionResult.field_a)) * 128.0);
           if (0 > var12) {
             var12 = 0;
           }
@@ -214,7 +214,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         var10 = DungeonAssault.field_K;
         super.renderScreen(param0);
         this.field_e.drawOpaque(0, 0);
-        am.field_a.draw(320 - am.field_a.field_E / 2, 48);
+        MenuFrameState.field_a.draw(320 - MenuFrameState.field_a.field_E / 2, 48);
         for (var2 = 0; var2 < -1 + ProgressMessageDialog.field_Jb.field_i; var2++) {
           if (MouseWheelInput.a(var2, (byte) -124)) {
             stackIn_9_1 = (var2 == ProgressMessageDialog.field_Jb.field_b) && (!ByteArrayPoolSupport.field_e);
@@ -243,12 +243,12 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         }
         SkinnedButtonRenderer.field_w.drawCentered(320, 25, 1699);
         if (this.field_A == null ||
-          this.field_A.field_f != ButtonGroupLink.field_j[mo.field_e]) {
-          this.field_A = new TexturedTitleSprite(IntrusiveNode.field_c, ButtonGroupLink.field_j[mo.field_e], MasteryOrbTheme.field_c);
+          this.field_A.field_f != ButtonGroupLink.field_j[RaidActionResult.field_e]) {
+          this.field_A = new TexturedTitleSprite(IntrusiveNode.field_c, ButtonGroupLink.field_j[RaidActionResult.field_e], MasteryOrbTheme.field_c);
         }
         this.field_A.drawAt(90, 32, 87);
-        this.drawWrappedInstructionText(87, 3740, 200, DungeonTooltip.field_a[mo.field_e], 446, 125);
-        ArchiveLoadQueue.a(552, DropTargetWidgetContainer.a(mo.field_e, 77), IntrusiveNode.field_c, 366, MasteryOrbTheme.field_c, 31139);
+        this.drawWrappedInstructionText(87, 3740, 200, DungeonTooltip.field_a[RaidActionResult.field_e], 446, 125);
+        ArchiveLoadQueue.drawRightAlignedTexturedTitle(552, DropTargetWidgetContainer.a(RaidActionResult.field_e, 77), IntrusiveNode.field_c, 366, MasteryOrbTheme.field_c, 31139);
         if (ByteArrayPoolSupport.field_e) {
           this.field_z.renderDialogBackgroundBuffer((byte) -64);
           var2Lifetime2 = ProgressMessageDialog.field_Jb.field_i - 1;
@@ -414,7 +414,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
             }
             ProgressMessageDialog.field_Jb.selectOption(var1Lifetime1, 3);
           }
-          if (6 == mo.field_e) {
+          if (6 == RaidActionResult.field_e) {
             if (98 == ProgressUpdateRequest.field_t) {
               var1Lifetime2 = ProgressMessageDialog.field_Jb.field_b;
               while (true) {
@@ -604,7 +604,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
             this.cacheHighlightedInstructionLabel(param1, -114);
           }
           this.field_v.drawAdditive(var10, var9, 64);
-          var12 = (int)(128.0 * (1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a)));
+          var12 = (int)(128.0 * (1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(RaidActionResult.field_a)));
           if (var12 < 0) {
             var12 = 0;
           }

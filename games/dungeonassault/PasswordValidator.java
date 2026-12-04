@@ -133,14 +133,14 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final od getValidationStatus(String param0, int param1) {
+    final FieldValidationState getValidationStatus(String param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         String var4 = null;
         String var5 = null;
-        od stackIn_3_0 = null;
-        od stackIn_7_0 = null;
-        od stackIn_11_0 = null;
+        FieldValidationState stackIn_3_0 = null;
+        FieldValidationState stackIn_7_0 = null;
+        FieldValidationState stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;

@@ -89,8 +89,8 @@ final class DualLinkHashTable {
     }
 
     final static void a(boolean param0, int param1) {
-        if (null != ik.field_e) {
-          ik.field_e.renderScreen(param0);
+        if (null != CurrentRaidView.field_e) {
+          CurrentRaidView.field_e.renderScreen(param0);
         }
         if (param1 != 1) {
           DualLinkHashTable.a((byte) 113);

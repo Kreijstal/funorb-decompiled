@@ -29,22 +29,22 @@ abstract class MouseWheelInput {
     final static boolean a(int param0, byte param1) {
         int var2 = ProgressMessageDialog.field_Fb[param0];
         if (var2 == 18) {
-          return 0 < mo.field_e ? true : false;
+          return 0 < RaidActionResult.field_e ? true : false;
         }
         if (var2 == 19) {
-          return mo.field_e < -1 + DungeonTooltip.field_a.length ? true : false;
+          return RaidActionResult.field_e < -1 + DungeonTooltip.field_a.length ? true : false;
         }
         if (var2 == 26) {
-          return mo.field_e == 6 ? true : false;
+          return RaidActionResult.field_e == 6 ? true : false;
         }
         if (25 == var2) {
-          return mo.field_e == 6 ? true : false;
+          return RaidActionResult.field_e == 6 ? true : false;
         }
         if (var2 == 24) {
-          return mo.field_e == 6 ? true : false;
+          return RaidActionResult.field_e == 6 ? true : false;
         }
         if (27 == var2) {
-          if (6 != mo.field_e) {
+          if (6 != RaidActionResult.field_e) {
             return false;
           }
           if (ByteArrayPoolSupport.field_e) {

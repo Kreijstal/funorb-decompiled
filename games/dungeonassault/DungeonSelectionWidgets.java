@@ -1,9 +1,9 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hi {
+final class DungeonSelectionWidgets {
     static DungeonImageButton field_a;
-    static fb field_b;
+    static WidgetTransitionPhase field_b;
     static VerticalScrollbar field_c;
 
     public static void clearStaticReferences(int param0) {
@@ -44,6 +44,6 @@ final class hi {
     }
 
     static {
-        field_b = new fb();
+        field_b = new WidgetTransitionPhase();
     }
 }

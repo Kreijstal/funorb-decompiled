@@ -71,7 +71,7 @@ final class IntrusiveDeque {
     }
 
     final static void a(int param0, int param1) {
-        mo.field_e = param1;
+        RaidActionResult.field_e = param1;
         if (ProgressMessageDialog.field_Jb.field_b < 0) {
           if (param0 != 20631) {
             field_b = 78;

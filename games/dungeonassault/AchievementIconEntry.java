@@ -80,18 +80,18 @@ final class AchievementIconEntry extends IntrusiveNode {
                                 }
                               } else {
                                 if (11 == var4) {
-                                  if (null != ik.field_e) {
+                                  if (null != CurrentRaidView.field_e) {
                                     AccountRequestState.a((byte) 37);
-                                    if (ik.field_e != null) {
-                                      ik.field_e.leaveRaidScreen(17158, param2);
+                                    if (CurrentRaidView.field_e != null) {
+                                      CurrentRaidView.field_e.leaveRaidScreen(17158, param2);
                                       DungeonRoomDefinitions.field_f = true;
                                     }
                                   }
                                 } else {
                                   if (var4 != 16) {
                                     if (var4 == 18) {
-                                      if (0 < mo.field_e) {
-                                        IntrusiveDeque.a(20631, -1 + mo.field_e);
+                                      if (0 < RaidActionResult.field_e) {
+                                        IntrusiveDeque.a(20631, -1 + RaidActionResult.field_e);
                                       }
                                     } else {
                                       if (var4 != 19) {
@@ -111,8 +111,8 @@ final class AchievementIconEntry extends IntrusiveNode {
                                                   if (28 == var4) {
                                                     stackIn_75_0 = !(gl.field_Lb);
                                                     gl.field_Lb = stackIn_75_0;
-                                                    if (null != ik.field_e) {
-                                                      ik.field_e.createRaidBoardView((byte) 113);
+                                                    if (null != CurrentRaidView.field_e) {
+                                                      CurrentRaidView.field_e.createRaidBoardView((byte) 113);
                                                     }
                                                   }
                                                 } else {
@@ -130,18 +130,18 @@ final class AchievementIconEntry extends IntrusiveNode {
                                           }
                                         }
                                       } else {
-                                        if (-1 + DungeonAssetInitialization.field_e.length > mo.field_e) {
-                                          IntrusiveDeque.a(20631, 1 + mo.field_e);
+                                        if (-1 + DungeonAssetInitialization.field_e.length > RaidActionResult.field_e) {
+                                          IntrusiveDeque.a(20631, 1 + RaidActionResult.field_e);
                                         }
                                       }
                                     }
                                   } else {
                                     if (mn.field_b == 10) {
                                       var9 = (String) null;
-                                      ik.a((String) null, 24, 9);
+                                      CurrentRaidView.a((String) null, 24, 9);
                                     } else {
                                       if (mn.field_b == 8) {
-                                        ik.a(RichTextWidget.field_Q, 95, mn.field_b);
+                                        CurrentRaidView.a(RichTextWidget.field_Q, 95, mn.field_b);
                                       }
                                     }
                                   }
@@ -184,9 +184,9 @@ final class AchievementIconEntry extends IntrusiveNode {
         int var1_int = 0;
         int var2 = DungeonAssault.field_K;
         try {
-          if (fb.field_d != null) {
-            for (var1_int = 0; var1_int < fb.field_d.length; var1_int++) {
-              fb.field_d[var1_int] = null;
+          if (WidgetTransitionPhase.field_d != null) {
+            for (var1_int = 0; var1_int < WidgetTransitionPhase.field_d.length; var1_int++) {
+              WidgetTransitionPhase.field_d[var1_int] = null;
             }
           }
           if (param0 != 0) {
@@ -221,9 +221,9 @@ final class AchievementIconEntry extends IntrusiveNode {
         var5 = DungeonAssault.field_K;
         try {
           ArchiveLoadStep.field_c = ArchiveLoadStep.field_c + 65536;
-          while (MouseInput.a(true, ArchiveLoadStep.field_c, am.field_d) >= 65536) {
-            jc.field_e = jc.field_e + 1;
-            ArchiveLoadStep.field_c = ArchiveLoadStep.field_c - am.field_d;
+          while (MouseInput.a(true, ArchiveLoadStep.field_c, MenuFrameState.field_d) >= 65536) {
+            DecodedSpriteMetrics.field_e = DecodedSpriteMetrics.field_e + 1;
+            ArchiveLoadStep.field_c = ArchiveLoadStep.field_c - MenuFrameState.field_d;
           }
           var2_int = -1;
           if (null != MusicPatchEnvelope.field_q) {
@@ -239,23 +239,23 @@ final class AchievementIconEntry extends IntrusiveNode {
           }
           if (-1 != var2_int) {
             boolean decompiledFrameRemainder0 = true;
-            if (am.field_c > WeightedCacheEntry.field_x) {
+            if (MenuFrameState.field_c > WeightedCacheEntry.field_x) {
               WeightedCacheEntry.field_x = WeightedCacheEntry.field_x + 1;
-              if (WeightedCacheEntry.field_x > am.field_g && (MusicPatchEnvelope.field_q == null ||
+              if (WeightedCacheEntry.field_x > MenuFrameState.field_g && (MusicPatchEnvelope.field_q == null ||
                 null == MusicPatchEnvelope.field_q[DisplayNameAvailabilityCheck.field_f])) {
                 WeightedCacheEntry.field_x = WeightedCacheEntry.field_x - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
-                if (WeightedCacheEntry.field_x >= am.field_c &&
+                if (WeightedCacheEntry.field_x >= MenuFrameState.field_c &&
                   null == MusicPatchEnvelope.field_q[(DisplayNameAvailabilityCheck.field_f + 1) % var2_int]) {
                   WeightedCacheEntry.field_x = WeightedCacheEntry.field_x - 1;
                 }
               }
             }
-            if (WeightedCacheEntry.field_x >= am.field_c) {
+            if (WeightedCacheEntry.field_x >= MenuFrameState.field_c) {
               DungeonTileState.field_n = DisplayNameAvailabilityCheck.field_f;
-              WeightedCacheEntry.field_x = WeightedCacheEntry.field_x - am.field_c;
+              WeightedCacheEntry.field_x = WeightedCacheEntry.field_x - MenuFrameState.field_c;
               if (SoundEffectVolumeSettings.field_a) {
                 DisplayNameAvailabilityCheck.field_f = DisplayNameAvailabilityCheck.field_f + 1;
                 if (DisplayNameAvailabilityCheck.field_f >= var2_int) {
@@ -268,7 +268,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                 }
               }
             }
-            if (am.field_g < WeightedCacheEntry.field_x) {
+            if (MenuFrameState.field_g < WeightedCacheEntry.field_x) {
               SoundEffectVolumeSettings.field_a = true;
             }
           }
@@ -280,28 +280,28 @@ final class AchievementIconEntry extends IntrusiveNode {
               field_k < var3 + DelegatingCanvas.field_c.field_v) {
               if (-DelegatingCanvas.field_c.field_y + 269 < SoundCache.field_c &&
                 SoundCache.field_c < 269) {
-                WeightedCacheEntry.field_x = am.field_c;
+                WeightedCacheEntry.field_x = MenuFrameState.field_c;
                 SoundEffectVolumeSettings.field_a = false;
                 var4 = 1;
               }
               if (586 < SoundCache.field_c &&
                 DelegatingCanvas.field_c.field_y + 586 > SoundCache.field_c) {
                 SoundEffectVolumeSettings.field_a = true;
-                WeightedCacheEntry.field_x = am.field_c;
+                WeightedCacheEntry.field_x = MenuFrameState.field_c;
                 var4 = 1;
               }
             }
             if (var4 == 0 &&
-              WeightedCacheEntry.field_x > am.field_g &&
+              WeightedCacheEntry.field_x > MenuFrameState.field_g &&
               SpriteAnimation.field_h > var3 &&
               DelegatingCanvas.field_c.field_v + var3 > SpriteAnimation.field_h) {
               if (RaiderSelectionWidget.field_S > 269 - DelegatingCanvas.field_c.field_y &&
                 269 > RaiderSelectionWidget.field_S) {
-                WeightedCacheEntry.field_x = am.field_g;
+                WeightedCacheEntry.field_x = MenuFrameState.field_g;
               }
               if (RaiderSelectionWidget.field_S > 586 &&
                 RaiderSelectionWidget.field_S < 586 + DelegatingCanvas.field_c.field_y) {
-                WeightedCacheEntry.field_x = am.field_g;
+                WeightedCacheEntry.field_x = MenuFrameState.field_g;
               }
             }
           }

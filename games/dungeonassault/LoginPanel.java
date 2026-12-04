@@ -171,7 +171,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           throw new IllegalStateException();
         }
         oj.field_b = true;
-        t.a(param0, 0);
+        t.requestLoginScreen(param0, 0);
         AccountNameAvailabilityValidator.field_n = 0;
     }
 

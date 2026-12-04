@@ -16,12 +16,12 @@ final class dm {
           return false;
         }
         if (!AsyncUrlDownload.field_l) {
-          return !SecondaryNodeDeque.a((byte) -125) ? true : false;
+          return !SecondaryNodeDeque.hasAuthenticatedGameSocket((byte) -125) ? true : false;
         }
         return false;
     }
 
-    final static String a(int param0) {
+    final static String getLoginStatusMessage(int param0) {
         String var1 = "";
         if (null != wo.field_e) {
           var1 = wo.field_e.getAccountIdentifier(-16);
@@ -31,7 +31,7 @@ final class dm {
         }
         int var2 = 28 % ((-38 - param0) / 38);
         if (0 == var1.length()) {
-          var1 = fb.field_a;
+          var1 = WidgetTransitionPhase.field_a;
         }
         return var1;
     }

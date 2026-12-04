@@ -10,7 +10,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
     private FieldValidator field_M;
     static String field_J;
 
-    public static void f(byte param0) {
+    public static void clearLocalizationLoaderStatics(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -168,7 +168,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("ticketing_oneunread", 79);
                 if (null != var2) {
-                  fb.field_g = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  WidgetTransitionPhase.field_g = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("ticketing_xunread", 127);
                 if (var2 != null) {
@@ -1107,7 +1107,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("toserverlist", 84);
                 if (var2 != null) {
-                  mo.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  RaidActionResult.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("tocustomersupport", param0 ^ -27135);
                 if (null != var2) {
@@ -1925,7 +1925,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("unpacking_music", param0 + 27149);
                 if (null != var2) {
-                  ik.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  CurrentRaidView.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("unpacking_levels", 46);
                 if (null != var2) {
@@ -2903,7 +2903,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("DEFAULT_PLAYER_NAME", 77);
                 if (var2 != null) {
-                  fb.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  WidgetTransitionPhase.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("mustlogin1", 122);
                 if (null != var2) {
@@ -3317,7 +3317,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         RuntimeException var5 = null;
         int var6 = 0;
         RgbSprite var7 = null;
-        od var8 = null;
+        FieldValidationState var8 = null;
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;

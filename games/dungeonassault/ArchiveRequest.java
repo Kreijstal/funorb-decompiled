@@ -118,9 +118,9 @@ abstract class ArchiveRequest extends DualLinkNode {
     final static void a(int param0, boolean param1, int param2, int param3, int param4) {
         int var5 = 117 / ((param3 - 57) / 40);
         if (param1) {
-          jc.a(param0, param2, param4, 1, 2, 1);
+          DecodedSpriteMetrics.a(param0, param2, param4, 1, 2, 1);
         } else {
-          jc.a(param0, param2, param4, 0, 2, 0);
+          DecodedSpriteMetrics.a(param0, param2, param4, 0, 2, 0);
         }
     }
 

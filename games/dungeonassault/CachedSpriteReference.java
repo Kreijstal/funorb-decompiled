@@ -40,7 +40,7 @@ final class CachedSpriteReference {
         }
     }
 
-    final static boolean a(boolean param0, char param1) {
+    final static boolean isPermittedDisplayNameCharacter(boolean param0, char param1) {
         char[] var2 = null;
         int var3 = 0;
         int var4 = 0;

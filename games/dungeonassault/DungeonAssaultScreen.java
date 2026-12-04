@@ -430,7 +430,7 @@ abstract class DungeonAssaultScreen {
           var7++;
         }
         var6 = 10000 + var11 * var11 + var7 * var7;
-        var17 = 160 + (int)(64.0 * (1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a)));
+        var17 = 160 + (int)(64.0 * (1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(RaidActionResult.field_a)));
         if (var17 > 256) {
           var17 = 256;
         }
@@ -563,7 +563,7 @@ abstract class DungeonAssaultScreen {
         }
         var2 = field_f - field_n;
         var3 = field_l - field_c;
-        var4 = MidiPcmStream.a(true, (var2 >> 12) * (var2 >> 12) + (var3 >> 12) * (var3 >> 12)) >> 6;
+        var4 = MidiPcmStream.approximateIntegerSquareRoot(true, (var2 >> 12) * (var2 >> 12) + (var3 >> 12) * (var3 >> 12)) >> 6;
         if (var4 < 0) {
           throw new RuntimeException();
         }
@@ -575,8 +575,8 @@ abstract class DungeonAssaultScreen {
           field_a = field_a * 14 >> 4;
           field_j = field_j * 14 >> 4;
         }
-        field_n = field_n + (int)(1048576.0 * ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a));
-        field_c = field_c + (int)(1048576.0 * ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a ^ 773223));
+        field_n = field_n + (int)(1048576.0 * ProceduralTextureGenerator.sampleOctaveNoise1D(RaidActionResult.field_a));
+        field_c = field_c + (int)(1048576.0 * ProceduralTextureGenerator.sampleOctaveNoise1D(RaidActionResult.field_a ^ 773223));
         field_n = field_n + field_a;
         field_c = field_c + field_j;
         if (this.field_b != null) {
@@ -871,7 +871,7 @@ abstract class DungeonAssaultScreen {
           var2++;
         }
         var1 = 10000 + var6 * var6 + var2 * var2;
-        var13 = 160 + (int)(64.0 * (1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a)));
+        var13 = 160 + (int)(64.0 * (1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(RaidActionResult.field_a)));
         if (var13 > 256) {
           var13 = 256;
         }

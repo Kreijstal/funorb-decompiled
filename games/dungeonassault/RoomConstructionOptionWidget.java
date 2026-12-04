@@ -166,7 +166,7 @@ final class RoomConstructionOptionWidget extends DungeonImageButton {
         }
     }
 
-    final static void a(int param0, java.applet.Applet param1, byte param2, int param3, String[] param4, int param5) {
+    final static void initializeMembershipOffer(int param0, java.applet.Applet param1, byte param2, int param3, String[] param4, int param5) {
         String var6 = null;
         int var8 = 0;
         RuntimeException stackIn_19_0 = null;
@@ -261,7 +261,7 @@ final class RoomConstructionOptionWidget extends DungeonImageButton {
             }
             return;
           }
-          SkinnedButtonRenderer.field_D.processPointerInput(am.field_e, (byte) 66, GrowableIntArray.field_d, true);
+          SkinnedButtonRenderer.field_D.processPointerInput(MenuFrameState.field_e, (byte) 66, GrowableIntArray.field_d, true);
           SkinnedButtonRenderer.field_D.advanceDialogs(true);
           while (ProxySocketConnector.b((byte) 47)) {
             SkinnedButtonRenderer.field_D.processKeyInput(param0 + 30335, ProgressUpdateRequest.field_t, ob.field_Yb);

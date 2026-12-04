@@ -85,32 +85,32 @@ class DualLinkNode extends IntrusiveNode {
     final static void initializeTutorialMessagePages(int param0) {
         ModalDialog.field_K = new TextTemplateVariables(InteractiveWidget.field_H);
         DungeonTutorialPages.field_b = new TutorialMessagePage[25][];
-        DungeonTutorialPages.field_b[0] = SoundCache.a(-27711, new String[][]{RichTextWidget.field_J, QuickChatPhraseDefinition.field_C});
-        DungeonTutorialPages.field_b[1] = SoundCache.a(-27711, new String[][]{rl.field_e, DiskArchiveRequest.field_J});
+        DungeonTutorialPages.field_b[0] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{RichTextWidget.field_J, QuickChatPhraseDefinition.field_C});
+        DungeonTutorialPages.field_b[1] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{rl.field_e, DiskArchiveRequest.field_J});
         int var1 = -50 % ((30 - param0) / 40);
-        DungeonTutorialPages.field_b[2] = SoundCache.a(-27711, new String[][]{DungeonBuilderScreen.field_J, ArchiveSourceManager.field_f, KeyboardInput.field_a, RaiderDefinition.field_y});
-        DungeonTutorialPages.field_b[3] = SoundCache.a(-27711, new String[][]{MultiStateSpriteButton.field_E, DungeonWidgetContainer.field_C});
-        DungeonTutorialPages.field_b[4] = SoundCache.a(-27711, new String[][]{WeightedLruCache.field_b, MusicPatchNode.field_q, PlayerDungeonProfile.field_d, DungeonTutorialPages.field_c});
-        DungeonTutorialPages.field_b[5] = SoundCache.a(-27711, new String[][]{ViewportSizingController.field_m, MusicPatchNode.field_q, ka.field_d});
-        DungeonTutorialPages.field_b[6] = SoundCache.a(-27711, new String[][]{rl.field_i, PlayerDungeonProfile.field_d, DungeonTutorialPages.field_c});
-        DungeonTutorialPages.field_b[7] = SoundCache.a(-27711, new String[][]{SocketArchiveNetworkClient.field_C, MusicPatchNode.field_F, MouseWheelInput.field_f, field_j});
-        DungeonTutorialPages.field_b[8] = SoundCache.a(-27711, new String[][]{ArchiveNetworkClient.field_t, ka.field_d});
-        DungeonTutorialPages.field_b[9] = SoundCache.a(-27711, new String[][]{SpriteAnimation.field_e, PcmOutputWorker.field_f});
-        DungeonTutorialPages.field_b[10] = SoundCache.a(-27711, new String[][]{RaiderSelectionWidget.field_O});
-        DungeonTutorialPages.field_b[11] = SoundCache.a(-27711, new String[][]{FullscreenFocusCanvas.field_j});
-        DungeonTutorialPages.field_b[12] = SoundCache.a(-27711, new String[][]{EditableTextField.field_S});
-        DungeonTutorialPages.field_b[13] = SoundCache.a(-27711, new String[][]{ProxyAuthenticationRequiredException.field_c});
-        DungeonTutorialPages.field_b[14] = SoundCache.a(-27711, new String[][]{ProxySocketConnector.field_j});
-        DungeonTutorialPages.field_b[15] = SoundCache.a(-27711, new String[][]{ArchiveProvider.field_e});
-        DungeonTutorialPages.field_b[16] = SoundCache.a(-27711, new String[][]{AsyncUrlDownload.field_m});
-        DungeonTutorialPages.field_b[17] = SoundCache.a(-27711, new String[][]{MidiPcmStream.field_M});
-        DungeonTutorialPages.field_b[18] = SoundCache.a(-27711, new String[][]{TriangleMesh.field_E, LabeledWidgetContainer.field_O});
-        DungeonTutorialPages.field_b[19] = SoundCache.a(-27711, new String[][]{TextLineMetrics.field_e, uo.field_g});
-        DungeonTutorialPages.field_b[20] = SoundCache.a(-27711, new String[][]{DefaultTextWidgetRenderer.field_n, fj.field_a, TextTemplateBinding.field_a});
-        DungeonTutorialPages.field_b[21] = SoundCache.a(-27711, new String[][]{rn.field_g});
-        DungeonTutorialPages.field_b[22] = SoundCache.a(-27711, new String[][]{GameAppletShell.field_e});
-        DungeonTutorialPages.field_b[23] = SoundCache.a(-27711, new String[][]{ArchiveRequest.field_A, RaidPartySelectionState.field_e, BufferedSocket.field_k, ByteStorage.field_b});
-        DungeonTutorialPages.field_b[24] = SoundCache.a(-27711, new String[][]{SocketArchiveNetworkClient.field_A});
+        DungeonTutorialPages.field_b[2] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{DungeonBuilderScreen.field_J, ArchiveSourceManager.field_f, KeyboardInput.field_a, RaiderDefinition.field_y});
+        DungeonTutorialPages.field_b[3] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{MultiStateSpriteButton.field_E, DungeonWidgetContainer.field_C});
+        DungeonTutorialPages.field_b[4] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{WeightedLruCache.field_b, MusicPatchNode.field_q, PlayerDungeonProfile.field_d, DungeonTutorialPages.field_c});
+        DungeonTutorialPages.field_b[5] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{ViewportSizingController.field_m, MusicPatchNode.field_q, ka.field_d});
+        DungeonTutorialPages.field_b[6] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{rl.field_i, PlayerDungeonProfile.field_d, DungeonTutorialPages.field_c});
+        DungeonTutorialPages.field_b[7] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{SocketArchiveNetworkClient.field_C, MusicPatchNode.field_F, MouseWheelInput.field_f, field_j});
+        DungeonTutorialPages.field_b[8] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{ArchiveNetworkClient.field_t, ka.field_d});
+        DungeonTutorialPages.field_b[9] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{SpriteAnimation.field_e, PcmOutputWorker.field_f});
+        DungeonTutorialPages.field_b[10] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{RaiderSelectionWidget.field_O});
+        DungeonTutorialPages.field_b[11] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{FullscreenFocusCanvas.field_j});
+        DungeonTutorialPages.field_b[12] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{EditableTextField.field_S});
+        DungeonTutorialPages.field_b[13] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{ProxyAuthenticationRequiredException.field_c});
+        DungeonTutorialPages.field_b[14] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{ProxySocketConnector.field_j});
+        DungeonTutorialPages.field_b[15] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{ArchiveProvider.field_e});
+        DungeonTutorialPages.field_b[16] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{AsyncUrlDownload.field_m});
+        DungeonTutorialPages.field_b[17] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{MidiPcmStream.field_M});
+        DungeonTutorialPages.field_b[18] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{TriangleMesh.field_E, LabeledWidgetContainer.field_O});
+        DungeonTutorialPages.field_b[19] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{TextLineMetrics.field_e, uo.field_g});
+        DungeonTutorialPages.field_b[20] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{DefaultTextWidgetRenderer.field_n, fj.field_a, TextTemplateBinding.field_a});
+        DungeonTutorialPages.field_b[21] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{rn.field_g});
+        DungeonTutorialPages.field_b[22] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{GameAppletShell.field_e});
+        DungeonTutorialPages.field_b[23] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{ArchiveRequest.field_A, RaidPartySelectionState.field_e, BufferedSocket.field_k, ByteStorage.field_b});
+        DungeonTutorialPages.field_b[24] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{SocketArchiveNetworkClient.field_A});
         if (!(DungeonAssetInitialization.field_c <= 25)) {
           DungeonAssetInitialization.field_c = 0;
         }
@@ -214,7 +214,7 @@ class DualLinkNode extends IntrusiveNode {
             return true;
           }
           var4_int = uj.nextBoundedRandomInt(param1, 37, param3.length);
-          stackIn_4_0 = mo.a(param2, param3[var4_int], param1, (byte) -74);
+          stackIn_4_0 = RaidActionResult.a(param2, param3[var4_int], param1, (byte) -74);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

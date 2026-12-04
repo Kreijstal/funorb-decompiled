@@ -357,18 +357,18 @@ final class HuffmanDecoder {
         try {
           DropTargetWidgetContainer.field_G = false;
           DeferredGamePacket.field_o = param0;
-          hi.field_c.setScrollbarRange(4973, -10 + DeferredGamePacket.field_o);
-          if (9 < hi.field_c.field_H) {
-            hi.field_c.field_H = 9;
+          DungeonSelectionWidgets.field_c.setScrollbarRange(4973, -10 + DeferredGamePacket.field_o);
+          if (9 < DungeonSelectionWidgets.field_c.field_H) {
+            DungeonSelectionWidgets.field_c.field_H = 9;
           }
-          if (fb.field_d == null) {
-            fb.field_d = new RenownRankingEntry[10];
+          if (WidgetTransitionPhase.field_d == null) {
+            WidgetTransitionPhase.field_d = new RenownRankingEntry[10];
           }
           if (param2 != 22) {
             return;
           }
-          if (hi.field_c.field_D > 9) {
-            hi.field_c.field_D = 9;
+          if (DungeonSelectionWidgets.field_c.field_D > 9) {
+            DungeonSelectionWidgets.field_c.field_D = 9;
           }
           if (!param3) {
             var5_int = 0;
@@ -376,12 +376,12 @@ final class HuffmanDecoder {
               var5_int = -param1 + KeyboardInput.field_f;
             }
             var6 = param4.length;
-            if (param4.length + param1 > fb.field_d.length + KeyboardInput.field_f) {
-              var6 = fb.field_d.length + (KeyboardInput.field_f - param1);
+            if (param4.length + param1 > WidgetTransitionPhase.field_d.length + KeyboardInput.field_f) {
+              var6 = WidgetTransitionPhase.field_d.length + (KeyboardInput.field_f - param1);
             }
             for (var7 = var5_int; var7 < var6; var7++) {
               param4[var7].field_b = var7 + param1;
-              fb.field_d[var7 + param1 - KeyboardInput.field_f] = param4[var7];
+              WidgetTransitionPhase.field_d[var7 + param1 - KeyboardInput.field_f] = param4[var7];
             }
             return;
           }
@@ -391,11 +391,11 @@ final class HuffmanDecoder {
           }
           KeyboardInput.field_f = param1;
           vd.field_a = param1;
-          hi.field_c.field_z = param1;
+          DungeonSelectionWidgets.field_c.field_z = param1;
           for (var6Lifetime1 = 0; param4.length > var6Lifetime1; var6Lifetime1++) {
             param4[var6Lifetime1].field_b = param1 + var6Lifetime1;
-            fb.field_d[var6Lifetime1] = param4[var6Lifetime1];
-            if (DungeonTutorialPages.haveSameNormalizedName(TextFieldValidator.field_j, fb.field_d[var6Lifetime1].field_i, param2 ^ -127)) {
+            WidgetTransitionPhase.field_d[var6Lifetime1] = param4[var6Lifetime1];
+            if (DungeonTutorialPages.haveSameNormalizedName(TextFieldValidator.field_j, WidgetTransitionPhase.field_d[var6Lifetime1].field_i, param2 ^ -127)) {
               MenuScreen.field_y = var6Lifetime1 + vd.field_a;
               var5_intLifetime1 = 1;
             }
@@ -441,18 +441,18 @@ final class HuffmanDecoder {
         try {
           DropTargetWidgetContainer.field_G = false;
           DeferredGamePacket.field_o = param0;
-          hi.field_c.setScrollbarRange(4973, -10 + DeferredGamePacket.field_o);
-          if (9 < hi.field_c.field_H) {
-            hi.field_c.field_H = 9;
+          DungeonSelectionWidgets.field_c.setScrollbarRange(4973, -10 + DeferredGamePacket.field_o);
+          if (9 < DungeonSelectionWidgets.field_c.field_H) {
+            DungeonSelectionWidgets.field_c.field_H = 9;
           }
-          if (fb.field_d == null) {
-            fb.field_d = new RenownRankingEntry[10];
+          if (WidgetTransitionPhase.field_d == null) {
+            WidgetTransitionPhase.field_d = new RenownRankingEntry[10];
           }
           if (param2 != 22) {
             return;
           }
-          if (hi.field_c.field_D > 9) {
-            hi.field_c.field_D = 9;
+          if (DungeonSelectionWidgets.field_c.field_D > 9) {
+            DungeonSelectionWidgets.field_c.field_D = 9;
           }
           if (!param3) {
             var5_int = 0;
@@ -460,12 +460,12 @@ final class HuffmanDecoder {
               var5_int = -param1 + KeyboardInput.field_f;
             }
             var6 = param4.length;
-            if (param4.length + param1 > fb.field_d.length + KeyboardInput.field_f) {
-              var6 = fb.field_d.length + (KeyboardInput.field_f - param1);
+            if (param4.length + param1 > WidgetTransitionPhase.field_d.length + KeyboardInput.field_f) {
+              var6 = WidgetTransitionPhase.field_d.length + (KeyboardInput.field_f - param1);
             }
             for (var7 = var5_int; var7 < var6; var7++) {
               param4[var7].field_b = var7 + param1;
-              fb.field_d[var7 + param1 - KeyboardInput.field_f] = param4[var7];
+              WidgetTransitionPhase.field_d[var7 + param1 - KeyboardInput.field_f] = param4[var7];
             }
             return;
           }
@@ -475,11 +475,11 @@ final class HuffmanDecoder {
           }
           KeyboardInput.field_f = param1;
           vd.field_a = param1;
-          hi.field_c.field_z = param1;
+          DungeonSelectionWidgets.field_c.field_z = param1;
           for (var6Lifetime1 = 0; param4.length > var6Lifetime1; var6Lifetime1++) {
             param4[var6Lifetime1].field_b = param1 + var6Lifetime1;
-            fb.field_d[var6Lifetime1] = param4[var6Lifetime1];
-            if (DungeonTutorialPages.haveSameNormalizedName(TextFieldValidator.field_j, fb.field_d[var6Lifetime1].field_i, param2 ^ -127)) {
+            WidgetTransitionPhase.field_d[var6Lifetime1] = param4[var6Lifetime1];
+            if (DungeonTutorialPages.haveSameNormalizedName(TextFieldValidator.field_j, WidgetTransitionPhase.field_d[var6Lifetime1].field_i, param2 ^ -127)) {
               MenuScreen.field_y = var6Lifetime1 + vd.field_a;
               var5_intLifetime1 = 1;
             }

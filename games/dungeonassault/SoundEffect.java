@@ -31,7 +31,7 @@ final class SoundEffect {
         if (!param0) {
           return;
         }
-        var4 = jc.field_e % MouseWheelInput.field_g.field_y * 2;
+        var4 = DecodedSpriteMetrics.field_e % MouseWheelInput.field_g.field_y * 2;
         if (var4 >= MouseWheelInput.field_g.field_y) {
           var4 = MouseWheelInput.field_g.field_y - (var4 - MouseWheelInput.field_g.field_y);
         }

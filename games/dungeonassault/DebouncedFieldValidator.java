@@ -31,21 +31,21 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         ArchiveLoadStep.field_c = 0;
         if (param0 >= 82) {
           DisplayNameAvailabilityCheck.field_f = 0;
-          WeightedCacheEntry.field_x = am.field_g;
-          jc.field_e = 0;
+          WeightedCacheEntry.field_x = MenuFrameState.field_g;
+          DecodedSpriteMetrics.field_e = 0;
           DungeonSoundEffectPlayback.field_i = new MenuSelectionInput(2);
           DungeonSoundEffectPlayback.field_i.initializeSelection(false, param1, -1, f.a(RaiderSelectionWidget.field_S, SpriteAnimation.field_h, 1));
           return;
         }
         field_d = (QuickChatParameterType) null;
         DisplayNameAvailabilityCheck.field_f = 0;
-        WeightedCacheEntry.field_x = am.field_g;
-        jc.field_e = 0;
+        WeightedCacheEntry.field_x = MenuFrameState.field_g;
+        DecodedSpriteMetrics.field_e = 0;
         DungeonSoundEffectPlayback.field_i = new MenuSelectionInput(2);
         DungeonSoundEffectPlayback.field_i.initializeSelection(false, param1, -1, f.a(RaiderSelectionWidget.field_S, SpriteAnimation.field_h, 1));
     }
 
-    public final od getValidationStatus(byte param0) {
+    public final FieldValidationState getValidationStatus(byte param0) {
         if (this.hasMissingInput(-51)) {
           return BufferedRandomAccessFile.field_g;
         }
@@ -90,19 +90,19 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0 < 34) {
           field_c = (RgbSprite) null;
           if (SoundEffectVolumeSettings.field_d >= 224) {
-            OverheadDungeonViewport.d(-93, 256);
+            OverheadDungeonViewport.setGlobalSoundEffectVolume(-93, 256);
             return;
           }
           var1 = SoundEffectVolumeSettings.field_d % 32;
-          OverheadDungeonViewport.d(-105, -var1 + (32 + SoundEffectVolumeSettings.field_d));
+          OverheadDungeonViewport.setGlobalSoundEffectVolume(-105, -var1 + (32 + SoundEffectVolumeSettings.field_d));
           return;
         }
         if (SoundEffectVolumeSettings.field_d >= 224) {
-          OverheadDungeonViewport.d(-93, 256);
+          OverheadDungeonViewport.setGlobalSoundEffectVolume(-93, 256);
           return;
         }
         var1Lifetime1 = SoundEffectVolumeSettings.field_d % 32;
-        OverheadDungeonViewport.d(-105, -var1Lifetime1 + (32 + SoundEffectVolumeSettings.field_d));
+        OverheadDungeonViewport.setGlobalSoundEffectVolume(-105, -var1Lifetime1 + (32 + SoundEffectVolumeSettings.field_d));
     }
 
     abstract String evaluateValidationMessage(int param0);
@@ -111,13 +111,13 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (!param0) {
           return (java.applet.Applet) null;
         }
-        if (null != rc.field_b) {
-          return rc.field_b;
+        if (null != HostedAppletResources.field_b) {
+          return HostedAppletResources.field_b;
         }
         return (java.applet.Applet) ((Object) RememberedLoginMethod.field_c);
     }
 
-    abstract od evaluateValidationStatus(boolean param0);
+    abstract FieldValidationState evaluateValidationStatus(boolean param0);
 
     static {
         field_a = new IntrusiveDeque();

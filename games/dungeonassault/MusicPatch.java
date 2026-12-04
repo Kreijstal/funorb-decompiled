@@ -255,7 +255,7 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    final static boolean a(ResourceArchive param0, int param1, int param2, int param3) {
+    final static boolean decodeSpriteSheetFromArchive(ResourceArchive param0, int param1, int param2, int param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         ResourceArchive var5 = null;
@@ -275,7 +275,7 @@ final class MusicPatch extends IntrusiveNode {
             return true;
           }
           var5 = (ResourceArchive) null;
-          MusicPatch.a((ResourceArchive) null, -46, 0, -57);
+          MusicPatch.decodeSpriteSheetFromArchive((ResourceArchive) null, -46, 0, -57);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -30,8 +30,8 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var2 = 241;
         field_v.drawCentred(LoginRequestType.field_a, 213, var2, 16777215, -1);
         var3 = DungeonProfileState.field_d.field_w;
-        if (null != fo.field_d.field_l) {
-          var3 = ((Integer) (fo.field_d.field_l.field_u)).intValue();
+        if (null != DungeonGridAndButtonResources.field_d.field_l) {
+          var3 = ((Integer) (DungeonGridAndButtonResources.field_d.field_l.field_u)).intValue();
         }
         regionExit1: {
           var11 = (int[]) null;
@@ -174,7 +174,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var5 = this.getOverviewMenuLabel(var4, 0);
         var6 = IntrusiveNode.field_c.stringWidth(var5);
         var7 = RichTextWidget.b(param1, 3, false);
-        var8 = RaidPartySelectionState.a(param1, 380, 3);
+        var8 = RaidPartySelectionState.getMenuChoiceWidth(param1, 380, 3);
         var9 = DungeonSoundEffectPlayback.getMenuOptionTop(3, (byte) 101, param1);
         var10 = -var6 + (var7 + var8) >> 1;
         if (!ke.a(97, var4)) {
@@ -205,7 +205,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
                 break regionExit1;
               }
             }
-            var12 = fo.field_c;
+            var12 = DungeonGridAndButtonResources.field_c;
           }
         }
         if (null == this.field_s[param1] ||
@@ -223,7 +223,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
             this.cacheHighlightedOverviewLabel(param1, (byte) -121);
           }
           ConfirmedEmailAvailabilityValidator.field_r.drawAdditive(var10, var9, 64);
-          var13 = (int)((1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a)) * 128.0);
+          var13 = (int)((1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(RaidActionResult.field_a)) * 128.0);
           if (var13 < 0) {
             var13 = 0;
           }
@@ -364,7 +364,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         int var7;
         var3 = TextLineMetrics.field_f[3][param1];
         var4 = RichTextWidget.b(param1, 3, false);
-        var5 = RaidPartySelectionState.a(param1, 380, 3);
+        var5 = RaidPartySelectionState.getMenuChoiceWidth(param1, 380, 3);
         if (param0 < 60) {
           this.processOverviewPointerInput((byte) -57);
         }
@@ -446,7 +446,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var2 = 241;
         this.resetScreenWidgets();
         var3 = 0;
-        fo.field_d = new ButtonSelectionGroup(true);
+        DungeonGridAndButtonResources.field_d = new ButtonSelectionGroup(true);
         SpriteAnimation.field_o = new ScrollableWidgetContainer(90, var2 + 7, 250, -var2 + 328);
         this.field_p.addFirst(SpriteAnimation.field_o, false);
         var16 = this.a(var3, -1, -111, true);
@@ -655,7 +655,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           }
           DungeonRoomType.field_B.writeCipheredByte((byte) -79, 73);
           DungeonRoomType.field_B.writeByte(6, param1);
-          hi.b(1);
+          DungeonSelectionWidgets.b(1);
           return;
         }
     }
@@ -826,7 +826,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var2 = var5;
         SoftwareRasterizer.saveClip(var7);
         SoftwareRasterizer.setClip(41, 48, 599, 416);
-        am.field_a.draw(-(am.field_a.field_E / 2) + 320, 48);
+        MenuFrameState.field_a.draw(-(MenuFrameState.field_a.field_E / 2) + 320, 48);
         SoftwareRasterizer.restoreClip(var7);
         NormalMappedRenderTargetStack.restoreRenderTarget();
         this.field_s = new TexturedTitleSprite[this.field_w.field_i];
@@ -891,9 +891,9 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var17 = new DungeonImageButton(var11, var13, var15, var12, var16, 0, param0);
         var17.field_u = new Integer(param1);
         SpriteAnimation.field_o.addChildWidget(var17, (byte) -49);
-        fo.field_d.addButtonToGroup(var17, (byte) -20);
+        DungeonGridAndButtonResources.field_d.addButtonToGroup(var17, (byte) -20);
         if (DungeonProfileState.field_d.field_w == param1) {
-          fo.field_d.selectButton(var17, -256);
+          DungeonGridAndButtonResources.field_d.selectButton(var17, -256);
         }
         return var17;
     }
@@ -938,7 +938,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var3 = 10;
         var4 = 88;
         DungeonTutorialPages.field_f.draw(40 + var3, var4 - 28);
-        SecondaryNodeDeque.a(32, 360, 220, 120);
+        SecondaryNodeDeque.drawTutorialPanelBackdrop(32, 360, 220, 120);
         SoftwareRasterizer.restoreClip(var11);
         SoftwareRasterizer.fillRectangleAlpha(80, 250, 256, 85, 1118481, 128);
         SoftwareRasterizer.drawRectangleOutlineAlpha(80, 250, 256, 85, 5592405, 128);
@@ -1127,7 +1127,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           }
           if (stackIn_7_0 &&
             param1 >= RichTextWidget.b(var4, 3, false) &&
-            RaidPartySelectionState.a(var4, param2 ^ -265, 3) > param1 &&
+            RaidPartySelectionState.getMenuChoiceWidth(var4, param2 ^ -265, 3) > param1 &&
             param0 >= var5 &&
             param0 < var5 + ImageProducerRasterBuffer.a(var4, 3, -100)) {
             return var4;

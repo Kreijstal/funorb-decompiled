@@ -122,7 +122,7 @@ final class op {
                 var11_ref_StringLifetime4 = "";
               }
               DungeonRoomType.field_B.writeString(var11_ref_StringLifetime4, (byte) -20);
-              MusicPatchEnvelope.a(DungeonRoomType.field_B, DungeonAssetInitialization.field_d, om.field_c, (byte) -120, ta.field_c);
+              MusicPatchEnvelope.a(DungeonRoomType.field_B, DungeonAssetInitialization.field_d, MembershipBenefitsResources.field_c, (byte) -120, ta.field_c);
               DungeonRoomType.field_B.backpatchShortLength(-var10 + DungeonRoomType.field_B.position, 1);
             } else {
               ta.field_c.position = 0;
@@ -147,7 +147,7 @@ final class op {
               DungeonRoomType.field_B.writeByte(6, 16);
               DungeonRoomType.field_B.position = DungeonRoomType.field_B.position + 1;
               var9 = DungeonRoomType.field_B.position;
-              MusicPatchEnvelope.a(DungeonRoomType.field_B, DungeonAssetInitialization.field_d, om.field_c, (byte) -116, ta.field_c);
+              MusicPatchEnvelope.a(DungeonRoomType.field_B, DungeonAssetInitialization.field_d, MembershipBenefitsResources.field_c, (byte) -116, ta.field_c);
               DungeonRoomType.field_B.backpatchByteLength(DungeonRoomType.field_B.position - var9, -1);
             }
             op.a(0, -1);

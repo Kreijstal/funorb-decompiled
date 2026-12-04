@@ -19,7 +19,7 @@ final class sb {
           MusicPatchPcmStream.field_t = null;
           uo.field_b = null;
           DialControlRenderer.field_k = null;
-          jc.field_f = null;
+          DecodedSpriteMetrics.field_f = null;
           RichTextLayout.field_g = null;
           ub.field_q = (byte[][]) null;
           return;
@@ -28,7 +28,7 @@ final class sb {
         MusicPatchPcmStream.field_t = null;
         uo.field_b = null;
         DialControlRenderer.field_k = null;
-        jc.field_f = null;
+        DecodedSpriteMetrics.field_f = null;
         RichTextLayout.field_g = null;
         ub.field_q = (byte[][]) null;
     }

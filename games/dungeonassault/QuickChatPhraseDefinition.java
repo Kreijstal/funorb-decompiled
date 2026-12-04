@@ -110,7 +110,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         }
     }
 
-    final static int[] a(PackedBitSet param0, int param1, byte param2) {
+    final static int[] getConnectedNeighbourRooms(PackedBitSet param0, int param1, byte param2) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;

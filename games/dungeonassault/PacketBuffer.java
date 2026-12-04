@@ -5,7 +5,7 @@ class PacketBuffer extends IntrusiveNode {
     int position;
     static String field_r;
     static String[] field_l;
-    static fb field_i;
+    static WidgetTransitionPhase field_i;
     static String field_q;
     static IndexedSprite[] field_j;
     static MultiStateSpriteButton field_n;
@@ -532,7 +532,7 @@ class PacketBuffer extends IntrusiveNode {
         IndexedSprite var1 = null;
         RuntimeException var1_ref = null;
         try {
-          var1 = new IndexedSprite(FindDragonDialog.field_x, DualLinkHashTable.field_i, MusicPatchPcmStream.field_t[0], RichTextLayout.field_g[0], jc.field_f[param0], DialControlRenderer.field_k[0], ub.field_q[0], uo.field_b);
+          var1 = new IndexedSprite(FindDragonDialog.field_x, DualLinkHashTable.field_i, MusicPatchPcmStream.field_t[0], RichTextLayout.field_g[0], DecodedSpriteMetrics.field_f[param0], DialControlRenderer.field_k[0], ub.field_q[0], uo.field_b);
           sb.a(500);
           stackIn_1_0 = var1;
           return stackIn_1_0;
@@ -1595,7 +1595,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("saurus_slink", false);
                 if (var2 != null) {
-                  fb.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
+                  WidgetTransitionPhase.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("mercenary_knight", false);
                 if (var2 != null) {
@@ -1631,7 +1631,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("orc_shaman", false);
                 if (null != var2) {
-                  ik.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  CurrentRaidView.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("cave_troll", false);
                 if (var2 != null) {
@@ -1921,7 +1921,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("desc_orc_shaman", false);
                 if (var2 != null) {
-                  ik.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  CurrentRaidView.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("desc_cave_troll", param1);
                 if (null != var2) {
@@ -2097,7 +2097,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("desc_spectre", param1);
                 if (var2 != null) {
-                  om.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  MembershipBenefitsResources.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("desc_banshee", false);
                 if (var2 != null) {
@@ -2161,7 +2161,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("tip_hidden_darts", false);
                 if (var2 != null) {
-                  fb.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  WidgetTransitionPhase.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("tip_whirling_blades", false);
                 if (null != var2) {
@@ -2655,27 +2655,27 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("titles_age_male,0", false);
                 if (null != var2) {
-                  od.field_b[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  FieldValidationState.field_b[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("titles_age_male,1", false);
                 if (null != var2) {
-                  od.field_b[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  FieldValidationState.field_b[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("titles_age_male,2", false);
                 if (null != var2) {
-                  od.field_b[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
+                  FieldValidationState.field_b[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("titles_age_male,3", false);
                 if (null != var2) {
-                  od.field_b[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  FieldValidationState.field_b[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("titles_age_male,4", param1);
                 if (var2 != null) {
-                  od.field_b[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  FieldValidationState.field_b[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("titles_age_male,5", false);
                 if (null != var2) {
-                  od.field_b[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  FieldValidationState.field_b[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("titles_age_female,0", false);
                 if (null != var2) {
@@ -3279,7 +3279,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_renown_lost", false);
                 if (var2 != null) {
-                  jc.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
+                  DecodedSpriteMetrics.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_spendable_renown", param1);
                 if (var2 != null) {
@@ -3407,7 +3407,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_raiders_died_x", false);
                 if (var2 != null) {
-                  od.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
+                  FieldValidationState.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_status_postcombat", param1);
                 if (null != var2) {
@@ -3427,7 +3427,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_charge_tooltip", false);
                 if (null != var2) {
-                  mo.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  RaidActionResult.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_disarm_trap_tooltip", false);
             }
@@ -3473,7 +3473,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_flee_minitip", false);
                 if (null != var2) {
-                  jc.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  DecodedSpriteMetrics.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_advance_minitip", param1);
                 if (null != var2) {
@@ -3557,7 +3557,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_raider_avoided_detection", param1);
                 if (var2 != null) {
-                  mo.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  RaidActionResult.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_raiders_flee_in_terror", false);
                 if (var2 != null) {
@@ -3685,7 +3685,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_activeraider", param1);
                 if (var2 != null) {
-                  od.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
+                  FieldValidationState.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_useskill", false);
                 if (var2 != null) {
@@ -3893,7 +3893,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_hint_revive", false);
                 if (var2 != null) {
-                  mo.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  RaidActionResult.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_hint_ability_glamour", false);
                 if (null != var2) {
@@ -4746,6 +4746,6 @@ class PacketBuffer extends IntrusiveNode {
 
     static {
         field_q = "Basilisk";
-        field_i = new fb();
+        field_i = new WidgetTransitionPhase();
     }
 }

@@ -8,7 +8,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     private EditableTextField field_h;
     static String field_k;
 
-    abstract od getValidationStatus(String param0, int param1);
+    abstract FieldValidationState getValidationStatus(String param0, int param1);
 
     final static EmailValidationError validateEmailDomainLabel(int param0, String param1) {
         int var3 = 0;
@@ -99,7 +99,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     abstract String getValidationMessage(byte param0, String param1);
 
-    final od evaluateValidationStatus(boolean param0) {
+    final FieldValidationState evaluateValidationStatus(boolean param0) {
         if (!param0) {
           return this.getValidationStatus(this.field_h.field_w, -92);
         }

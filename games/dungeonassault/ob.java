@@ -58,7 +58,7 @@ final class ob extends WidgetTreeNode {
         try {
           if (!param4) {
             var12 = (ResourceArchive) null;
-            ob.a((byte) -102, (ResourceArchive) null);
+            ob.loadStartupLogoFinalFrame((byte) -102, (ResourceArchive) null);
           }
           param1 = param1 + param0.field_w;
           param3 = param3 + param0.field_A;
@@ -180,7 +180,7 @@ final class ob extends WidgetTreeNode {
         }
     }
 
-    final static void a(byte param0, ResourceArchive param1) {
+    final static void loadStartupLogoFinalFrame(byte param0, ResourceArchive param1) {
         RgbSprite var2 = null;
         int var3 = 0;
         int var4 = 0;

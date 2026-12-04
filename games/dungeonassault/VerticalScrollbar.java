@@ -4,7 +4,7 @@
 final class VerticalScrollbar extends DungeonWidget {
     int field_H;
     private int field_F;
-    static od field_J;
+    static FieldValidationState field_J;
     int field_D;
     int field_C;
     int field_z;
@@ -227,7 +227,7 @@ final class VerticalScrollbar extends DungeonWidget {
     }
 
     static {
-        field_J = new od();
+        field_J = new FieldValidationState();
         field_G = "Giant Spider";
         field_B = "Sound: ";
     }

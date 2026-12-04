@@ -51,7 +51,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         }
     }
 
-    final static String a(boolean param0, int param1, CharSequence param2) {
+    final static String getDisplayNameFormatError(boolean param0, int param1, CharSequence param2) {
         int var6 = 0;
         String stackIn_3_0 = null;
         String stackIn_8_0 = null;
@@ -81,12 +81,12 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             var4 = jm.normalizeDisplayName((byte) 59, param2);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!jc.isAccountNameSeparator(var4.charAt(0), -128) &&
-                !jc.isAccountNameSeparator(var4.charAt(var4.length() - 1), -114)) {
+              if (!DecodedSpriteMetrics.isAccountNameSeparator(var4.charAt(0), -128) &&
+                !DecodedSpriteMetrics.isAccountNameSeparator(var4.charAt(var4.length() - 1), -114)) {
                 var5 = 0;
                 for (var6 = 0; param2.length() > var6; var6++) {
                   var7 = param2.charAt(var6);
-                  if (jc.isAccountNameSeparator((char) var7, 64)) {
+                  if (DecodedSpriteMetrics.isAccountNameSeparator((char) var7, 64)) {
                     var5++;
                   } else {
                     var5 = 0;

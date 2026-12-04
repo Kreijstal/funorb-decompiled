@@ -38,7 +38,7 @@ final class DirectByteStorage extends ByteStorage {
         return var4;
     }
 
-    final static Raider a(int param0, int param1, PacketBuffer param2) {
+    final static Raider decodeRaiderState(int param0, int param1, PacketBuffer param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         Raider var4 = null;

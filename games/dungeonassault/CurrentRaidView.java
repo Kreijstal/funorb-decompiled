@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ik {
+final class CurrentRaidView {
     static String field_c;
     static ConnectionStage field_b;
     static String field_a;
@@ -29,7 +29,7 @@ final class ik {
           field_e = null;
           return;
         }
-        ik.clearStaticReferences(75);
+        CurrentRaidView.clearStaticReferences(75);
         field_a = null;
         field_b = null;
         field_c = null;

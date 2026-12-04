@@ -73,7 +73,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           throw new IllegalStateException();
         }
         oj.field_b = true;
-        t.a(true, 0);
+        t.requestLoginScreen(true, 0);
         if (param0 > 71) {
           AccountNameAvailabilityValidator.field_n = 0;
           return;

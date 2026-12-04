@@ -197,11 +197,11 @@ final class mf {
                 HighscorePlayerNameRecord.a(false, param1, false);
                 ob.drawRasterToCanvas(0, -84, param2, 0);
               } else {
-                g.a(param2, 18131);
+                g.drawStartupLoadingScreen(param2, 18131);
               }
             } else {
               SoftwareRasterizer.clearRaster();
-              ah.a(false, 320, 240);
+              ah.drawAnimatedStartupLogo(false, 320, 240);
               ob.drawRasterToCanvas(0, -97, param2, 0);
             }
           } else {
@@ -210,7 +210,7 @@ final class mf {
               LinearSliderRenderer.field_d = false;
               var3_int = 1;
             }
-            BufferedRandomAccessFile.drawStartupProgressBar(AsyncUrlDownload.b(-3), jc.field_d, var3_int != 0, (byte) 105, RaiderDefinition.measureStartupAssetLoadPercent(-3));
+            BufferedRandomAccessFile.drawStartupProgressBar(AsyncUrlDownload.b(-3), DecodedSpriteMetrics.field_d, var3_int != 0, (byte) 105, RaiderDefinition.measureStartupAssetLoadPercent(-3));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

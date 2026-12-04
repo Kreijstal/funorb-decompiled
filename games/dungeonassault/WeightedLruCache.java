@@ -319,11 +319,11 @@ final class WeightedLruCache {
           var2 = var6;
           if (ProgressDialog.field_ob != var6) {
             if (null != ProgressDialog.field_ob) {
-              ProgressDialog.field_ob.field_p = mo.field_a;
+              ProgressDialog.field_ob.field_p = RaidActionResult.field_a;
             }
             ProgressDialog.field_ob = var6;
             if (ProgressDialog.field_ob != null) {
-              ProgressDialog.field_ob.field_m = mo.field_a;
+              ProgressDialog.field_ob.field_m = RaidActionResult.field_a;
             }
           }
           boolean decompiledFrameRemainder0 = true;

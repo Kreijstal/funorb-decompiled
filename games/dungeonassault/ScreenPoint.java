@@ -56,19 +56,19 @@ final class ScreenPoint {
             stackIn_19_1 = (null == TextTemplateBinding.field_b) ? false : true;
             stackIn_18_0.field_w = stackIn_19_1;
           } else {
-            if (null == fb.field_d[var1Lifetime2]) {
+            if (null == WidgetTransitionPhase.field_d[var1Lifetime2]) {
               var1Lifetime2 = 80 % ((-39 - param0) / 42);
               stackIn_23_0 = WeightedCacheEntry.field_w;
               stackIn_24_1 = (null == TextTemplateBinding.field_b) ? false : true;
               stackIn_23_0.field_w = stackIn_24_1;
             } else {
-              if (SpriteAnimation.matchesLocalDisplayName(true, fb.field_d[var1Lifetime2].field_i)) {
+              if (SpriteAnimation.matchesLocalDisplayName(true, WidgetTransitionPhase.field_d[var1Lifetime2].field_i)) {
                 var1Lifetime2 = 80 % ((-39 - param0) / 42);
                 stackIn_32_0 = WeightedCacheEntry.field_w;
                 stackIn_33_1 = (null == TextTemplateBinding.field_b) ? false : true;
                 stackIn_32_0.field_w = stackIn_33_1;
               } else {
-                TextTemplateBinding.field_b = fb.field_d[var1Lifetime2].field_i;
+                TextTemplateBinding.field_b = WidgetTransitionPhase.field_d[var1Lifetime2].field_i;
                 var1Lifetime2 = 80 % ((-39 - param0) / 42);
                 stackIn_28_0 = WeightedCacheEntry.field_w;
                 stackIn_29_1 = (null == TextTemplateBinding.field_b) ? false : true;
@@ -175,7 +175,7 @@ final class ScreenPoint {
           if (IntegerListNode.field_n != null) {
             IntegerListNode.field_n.closeDialog((byte) 56);
           }
-          var1 = dm.a(param0 + 121);
+          var1 = dm.getLoginStatusMessage(param0 + 121);
           wo.field_e = new LoginPanel(var1, (String) null, true, false, false);
           IndexedParticleEmitter.field_w.showDialog(ta.field_a, -1);
           ta.field_a.replaceContent(1, wo.field_e);

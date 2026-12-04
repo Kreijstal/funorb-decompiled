@@ -167,7 +167,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         pm.field_m = param3;
         GameSocketState.field_h = param4;
         this.initializePacketLengths((byte) 68);
-        UsernameLoginCredentials.a((byte) -110);
+        UsernameLoginCredentials.checkStartupGuard((byte) -110);
     }
 
     final int reconnectAndResendRequests(byte param0) {
@@ -373,11 +373,11 @@ abstract class NetworkGameClient extends GameAppletShell {
                                 return;
                               }
                               if (17 == var2) {
-                                this.d(-28859);
+                                this.handleOpenUrlPacket(-28859);
                                 return;
                               }
                               if (18 == var2) {
-                                rc.c(16777215);
+                                HostedAppletResources.c(16777215);
                                 return;
                               }
                               LogoMeshMaterial.reportClientError((Throwable) null, 1, "MGS1: " + ResizableModalDialog.l(192));
@@ -416,7 +416,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         AsyncUrlDownload.a(-48);
     }
 
-    private final void d(int param0) {
+    private final void handleOpenUrlPacket(int param0) {
         if (param0 != -28859) {
           this.reconnectAndResendRequests((byte) 39);
         }
@@ -458,15 +458,15 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (var4 == 1) {
             stackIn_7_0 = param0;
-            stackIn_7_1 = SectorCacheStore.a((byte) -120);
+            stackIn_7_1 = SectorCacheStore.getRememberedAccountIdentifier((byte) -120);
             stackIn_8_2 = (param0) ? false : true;
-            var5_int = TriangleMesh.pollAccountIdentifierValidation(stackIn_7_0, stackIn_7_1, om.a(stackIn_8_2));
+            var5_int = TriangleMesh.pollAccountIdentifierValidation(stackIn_7_0, stackIn_7_1, MembershipBenefitsResources.getAccountEmailIdentifier(stackIn_8_2));
             if (-1 != var5_int) {
               ri.handleAccountNameResponse(SocketArchiveNetworkClient.field_v, mf.field_c, var5_int, -15);
               mf.field_c = null;
               SocketArchiveNetworkClient.field_v = null;
             }
-            var11 = fb.a((byte) 92);
+            var11 = WidgetTransitionPhase.takeAccountEmailValidationResult((byte) 92);
             if (var11 != null) {
               ig.a(-99, var11.booleanValue());
             }
@@ -635,7 +635,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (ViewportSizingController.field_j != null) {
           CombatState.field_r = ViewportSizingController.field_j.pollRotation(6);
         }
-        if (SecondaryNodeDeque.a((byte) -120)) {
+        if (SecondaryNodeDeque.hasAuthenticatedGameSocket((byte) -120)) {
           var3 = 1200 * WeightedLruCache.getClientTicksPerSecond(1);
           if (this.field_v ||
             !(DungeonGridDimensions.getKeyboardIdleTicks((byte) 31) <= var3) &&
@@ -732,9 +732,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (hc.field_d != 0) {
             GuestPlayConfirmationForm.field_U = MidiNoteMask.a(MouseInput.field_a, (byte) 34);
           }
-          InstructionsScreen.field_u = RaidPartySelectionState.a(false, true, s.field_a, (byte) -31, 1);
-          GameAppletShell.field_b = RaidPartySelectionState.a(false, true, pm.field_m, (byte) -31, 1);
-          DungeonGridDimensions.field_b = RaidPartySelectionState.a(false, true, GameSocketState.field_h, (byte) -31, 1);
+          InstructionsScreen.field_u = RaidPartySelectionState.openStartupResourceArchive(false, true, s.field_a, (byte) -31, 1);
+          GameAppletShell.field_b = RaidPartySelectionState.openStartupResourceArchive(false, true, pm.field_m, (byte) -31, 1);
+          DungeonGridDimensions.field_b = RaidPartySelectionState.openStartupResourceArchive(false, true, GameSocketState.field_h, (byte) -31, 1);
           CheckboxRenderer.field_c = 2;
           DungeonRoomDefinitions.field_c = GameAppletShell.field_b;
           StripedProgressWidget.field_I = InstructionsScreen.field_u;
@@ -760,7 +760,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           DelegatingCanvas.areStartupUiAssetsReady(GameAppletShell.field_b, DungeonGridDimensions.field_b, (byte) 61, InstructionsScreen.field_u) &&
           ScaledAnimationFrameCache.tryLoadAllArchiveGroups(-43, DungeonGridDimensions.field_b)) {
           jm.a(false);
-          am.b(112);
+          MenuFrameState.b(112);
           IsometricDungeonViewport.field_e = RenownRankingsScreen.field_t;
           oj.field_b = false;
           RaiderDefinition.initializeGameUiAssets(param1 ^ -8099, InstructionsScreen.field_u, DungeonGridDimensions.field_b, ld.field_g, GameAppletShell.field_b);
@@ -776,8 +776,8 @@ abstract class NetworkGameClient extends GameAppletShell {
             DungeonAssetInitialization.a(4);
           }
           if (ArchiveSourceManager.field_c == null) {
-            ArchiveSourceManager.field_c = fb.getGlobalAudioMixer((byte) 127);
-            DualLinkHashTable.field_g = EmailValidationError.a((byte) -97);
+            ArchiveSourceManager.field_c = WidgetTransitionPhase.getGlobalAudioMixer((byte) 127);
+            DualLinkHashTable.field_g = EmailValidationError.getEffectAudioBufferSize((byte) -97);
           }
           ResourceArchive.initializeLogoAnimation((byte) -96, DungeonGridDimensions.field_b, ArchiveSourceManager.field_c, DualLinkHashTable.field_g);
           DungeonGridDimensions.field_b = null;

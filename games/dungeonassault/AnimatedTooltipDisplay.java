@@ -268,7 +268,7 @@ final class AnimatedTooltipDisplay {
         if (this.field_o < 0) {
           this.field_o = 0;
         }
-        if ((mo.field_a & 3) == 0) {
+        if ((RaidActionResult.field_a & 3) == 0) {
           if (this.field_o == 0) {
             fieldTemp$4 = this.field_p - 1;
             this.field_p = this.field_p - 1;

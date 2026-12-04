@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fb {
+final class WidgetTransitionPhase {
     static RenownRankingEntry[] field_d;
     static String field_b;
     static long field_c;
@@ -18,11 +18,11 @@ final class fb {
         return IntrusiveNodeHashTable.field_j;
     }
 
-    final static Boolean a(byte param0) {
+    final static Boolean takeAccountEmailValidationResult(byte param0) {
         Boolean var1 = fj.field_e;
         fj.field_e = null;
         if (param0 != 92) {
-          fb.getGlobalAudioMixer((byte) 42);
+          WidgetTransitionPhase.getGlobalAudioMixer((byte) 42);
           return var1;
         }
         return var1;

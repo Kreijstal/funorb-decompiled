@@ -158,22 +158,22 @@ final class DungeonAssetInitialization {
     final synchronized static long correctedCurrentTimeMillis(int param0) {
         long var1 = System.currentTimeMillis();
         if (var1 < IndexedSpriteState.field_f) {
-          fb.field_c = fb.field_c + (-var1 + IndexedSpriteState.field_f);
+          WidgetTransitionPhase.field_c = WidgetTransitionPhase.field_c + (-var1 + IndexedSpriteState.field_f);
           if (param0 == -2456) {
             IndexedSpriteState.field_f = var1;
-            return fb.field_c + var1;
+            return WidgetTransitionPhase.field_c + var1;
           }
           DungeonAssetInitialization.registerDungeonRoomTypes(-64);
           IndexedSpriteState.field_f = var1;
-          return fb.field_c + var1;
+          return WidgetTransitionPhase.field_c + var1;
         }
         if (param0 != -2456) {
           DungeonAssetInitialization.registerDungeonRoomTypes(-64);
           IndexedSpriteState.field_f = var1;
-          return fb.field_c + var1;
+          return WidgetTransitionPhase.field_c + var1;
         }
         IndexedSpriteState.field_f = var1;
-        return fb.field_c + var1;
+        return WidgetTransitionPhase.field_c + var1;
     }
 
     static {

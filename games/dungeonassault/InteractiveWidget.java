@@ -291,7 +291,7 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    public static void b(boolean param0) {
+    public static void clearInteractiveWidgetStatics(boolean param0) {
         field_D = null;
         if (!param0) {
           InteractiveWidget.g(50);

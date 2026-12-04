@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rc {
+final class HostedAppletResources {
     static java.applet.Applet field_b;
     private static SpriteFrameSkin field_a;
 

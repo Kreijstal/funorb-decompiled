@@ -12,7 +12,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_qb;
     private int field_tb;
     private AlphaWidgetContainer field_rb;
-    private fb field_kb;
+    private WidgetTransitionPhase field_kb;
     static QuickChatParameterType field_wb;
     static ScrollableWidgetContainer field_nb;
     static SpriteAnimation field_ib;
@@ -128,7 +128,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     }
 
     final void resizeCompleted(int param0) {
-        if (hi.field_b == this.field_kb) {
+        if (DungeonSelectionWidgets.field_b == this.field_kb) {
           return;
         }
         this.field_lb = 0;
@@ -150,8 +150,8 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             this.resizeDialog(12 + this.field_xb.field_x, this.field_vb, this.field_xb.field_s + this.field_tb + 12, 22284);
             this.field_lb = 0;
           } else {
-            if (hi.field_b != this.field_kb) {
-              this.field_kb = hi.field_b;
+            if (DungeonSelectionWidgets.field_b != this.field_kb) {
+              this.field_kb = DungeonSelectionWidgets.field_b;
               this.field_lb = 0;
             }
           }
@@ -201,7 +201,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           }
           return super.advanceDialogAnimation((byte) -90);
         }
-        if (this.field_kb == hi.field_b) {
+        if (this.field_kb == DungeonSelectionWidgets.field_b) {
           fieldTemp$0 = this.field_lb + 1;
           this.field_lb = this.field_lb + 1;
           if (fieldTemp$0 != this.field_jb) {

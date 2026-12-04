@@ -5,7 +5,7 @@ final class ub extends IntrusiveNode {
     static AudioOutput field_n;
     static byte[][] field_q;
     static String field_k;
-    static od field_s;
+    static FieldValidationState field_s;
     static String field_m;
     static int field_p;
     static TexturedTitleSprite field_i;
@@ -42,7 +42,7 @@ final class ub extends IntrusiveNode {
     static {
         field_k = "Play Tutorial";
         field_m = "<col=FF0000>Defence -2</col>";
-        field_s = new od();
+        field_s = new FieldValidationState();
         field_o = null;
         field_r = "To get the maximum benefit from the Dungeon Assault tutorial, we recommend that you <col=FFC080>log in or register</col> before starting.<br><br>You can continue without logging in, but you will need to repeat sections of the tutorial later before playing Dungeon Assault.";
         field_p = 0;

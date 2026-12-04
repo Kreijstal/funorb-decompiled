@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class om {
+final class MembershipBenefitsResources {
     static SpriteFrameSkin field_d;
     static int field_a;
     static SoundEffect field_b;
     static java.math.BigInteger field_c;
     static String field_e;
 
-    final static LoginIdentifier a(boolean param0) {
+    final static LoginIdentifier getAccountEmailIdentifier(boolean param0) {
         if (param0) {
           return new LoginIdentifier(DiskArchiveRequest.e((byte) 92), f.a((byte) -75));
         }
-        om.b(-113);
+        MembershipBenefitsResources.loadMembershipBenefitsArtwork(-113);
         return new LoginIdentifier(DiskArchiveRequest.e((byte) 92), f.a((byte) -75));
     }
 
@@ -83,7 +83,7 @@ final class om {
         field_d = null;
     }
 
-    final static boolean b(int param0) {
+    final static boolean loadMembershipBenefitsArtwork(int param0) {
         int var2 = 0;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -102,10 +102,10 @@ final class om {
           var1_int = -103 / ((param0 - 15) / 37);
           sh.field_a = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_logo");
           g.field_Gb = new RgbSprite[4];
-          g.field_Gb[0] = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_01.jpg", (byte) 71);
-          g.field_Gb[1] = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_02.jpg", (byte) 71);
-          g.field_Gb[2] = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_06.jpg", (byte) 71);
-          g.field_Gb[3] = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_05.jpg", (byte) 71);
+          g.field_Gb[0] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_01.jpg", (byte) 71);
+          g.field_Gb[1] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_02.jpg", (byte) 71);
+          g.field_Gb[2] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_06.jpg", (byte) 71);
+          g.field_Gb[3] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_05.jpg", (byte) 71);
           for (var2 = g.field_Gb.length - 1; var2 >= 0; var2--) {
             g.field_Gb[var2].makeTransparentPixelsOpaque();
           }

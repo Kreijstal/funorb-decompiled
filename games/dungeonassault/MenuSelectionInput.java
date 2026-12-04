@@ -316,12 +316,12 @@ final class MenuSelectionInput {
             if (var4 == -1) {
               throw new IllegalStateException();
             }
-            mo.field_g = new String[var4];
-            ArrayBlockSupport.copyObjectRange(DungeonRoomPreviewState.field_e, 0, mo.field_g, 0, var4);
+            RaidActionResult.field_g = new String[var4];
+            ArrayBlockSupport.copyObjectRange(DungeonRoomPreviewState.field_e, 0, RaidActionResult.field_g, 0, var4);
             LoginRequestType.field_b = new String[-1 - var4 + var3_int];
             ArrayBlockSupport.copyObjectRange(DungeonRoomPreviewState.field_e, var4 + 1, LoginRequestType.field_b, 0, -1 + var3_int - var4);
-            if (DungeonFrameDrawing.field_a.length < mo.field_g.length) {
-              stackIn_32_0 = mo.field_g.length;
+            if (DungeonFrameDrawing.field_a.length < RaidActionResult.field_g.length) {
+              stackIn_32_0 = RaidActionResult.field_g.length;
             } else {
               stackIn_32_0 = DungeonFrameDrawing.field_a.length;
             }
@@ -352,8 +352,8 @@ final class MenuSelectionInput {
             for (var8Lifetime2 = 0; var8Lifetime2 < var5; var8Lifetime2++) {
               stackIn_42_0 = DungeonRaidScreen.field_A;
               stackIn_42_1 = var8Lifetime2 + 6;
-              if (mo.field_g.length + (var8Lifetime2 - var5) >= 0) {
-                stackIn_43_2 = mo.field_g[mo.field_g.length + var8Lifetime2 - var5];
+              if (RaidActionResult.field_g.length + (var8Lifetime2 - var5) >= 0) {
+                stackIn_43_2 = RaidActionResult.field_g[RaidActionResult.field_g.length + var8Lifetime2 - var5];
               } else {
                 stackIn_43_2 = "";
               }

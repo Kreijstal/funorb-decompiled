@@ -7,7 +7,7 @@ final class IconLabelTooltip extends DungeonTooltip {
     static long[] field_g;
     private StatusEffectIndicator field_d;
 
-    public static void a(boolean param0) {
+    public static void clearSpriteLoadingStatics(boolean param0) {
         field_f = null;
         field_e = null;
         field_g = null;
@@ -67,7 +67,7 @@ final class IconLabelTooltip extends DungeonTooltip {
             stackIn_2_0 = (RgbSprite) null;
             return stackIn_2_0;
           }
-          if (MusicPatch.a(param1, 1, param2, param0)) {
+          if (MusicPatch.decodeSpriteSheetFromArchive(param1, 1, param2, param0)) {
             stackIn_7_0 = IsaacRandom.buildFirstDecodedOpaqueSprite((byte) 86);
             return stackIn_7_0;
           }

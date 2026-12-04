@@ -57,9 +57,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         if (QuickChatParameterType.field_d != null) {
           return null;
         }
-        if (rc.field_b != null &&
-          rc.field_b != this) {
-          return rc.field_b.getCodeBase();
+        if (HostedAppletResources.field_b != null &&
+          HostedAppletResources.field_b != this) {
+          return HostedAppletResources.field_b.getCodeBase();
         }
         return super.getCodeBase();
     }
@@ -224,8 +224,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               }
               if (decompiledFrameRemainder3) {
                 var1 = RememberedLoginMethod.field_c;
-                if (null != rc.field_b) {
-                  var1 = rc.field_b;
+                if (null != HostedAppletResources.field_b) {
+                  var1 = HostedAppletResources.field_b;
                 }
                 var2_ref = PlatformTaskDispatcher.field_g;
                 if (var2_ref != null) {
@@ -294,7 +294,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          rc.field_b = param0;
+          HostedAppletResources.field_b = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -400,9 +400,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_4_0 = null;
             return (java.applet.AppletContext) (stackIn_4_0);
           }
-          if (rc.field_b != null &&
-            rc.field_b != this) {
-            stackIn_12_0 = rc.field_b.getAppletContext();
+          if (HostedAppletResources.field_b != null &&
+            HostedAppletResources.field_b != this) {
+            stackIn_12_0 = HostedAppletResources.field_b.getAppletContext();
             return stackIn_12_0;
           }
           stackIn_14_0 = super.getAppletContext();
@@ -435,16 +435,16 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             if (QuickChatParameterType.field_d != null) {
               var2 = QuickChatParameterType.field_d;
               if (var4 != 0) {
-                if (rc.field_b != null) {
-                  var2 = rc.field_b;
+                if (HostedAppletResources.field_b != null) {
+                  var2 = HostedAppletResources.field_b;
                   var2 = RememberedLoginMethod.field_c;
                 } else {
                   var2 = RememberedLoginMethod.field_c;
                 }
               }
             } else {
-              if (rc.field_b != null) {
-                var2 = rc.field_b;
+              if (HostedAppletResources.field_b != null) {
+                var2 = HostedAppletResources.field_b;
                 if (var4 != 0) {
                   var2 = RememberedLoginMethod.field_c;
                 }
@@ -621,9 +621,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_2_0 = null;
             return (String) (stackIn_2_0);
           }
-          if (null != rc.field_b &&
-            rc.field_b != this) {
-            stackIn_8_0 = rc.field_b.getParameter(param0);
+          if (null != HostedAppletResources.field_b &&
+            HostedAppletResources.field_b != this) {
+            stackIn_8_0 = HostedAppletResources.field_b.getParameter(param0);
             return stackIn_8_0;
           }
           stackIn_10_0 = super.getParameter(param0);
@@ -713,8 +713,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             }
             DiskCacheWorker.field_c = true;
           }
-          if (null != rc.field_b) {
-            rc.field_b.destroy();
+          if (null != HostedAppletResources.field_b) {
+            HostedAppletResources.field_b.destroy();
           }
           try {
             this.prepareGameShutdown(true);
@@ -760,7 +760,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearGameShellStatics(boolean param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -791,9 +791,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             stackIn_4_0 = null;
             return (java.net.URL) (stackIn_4_0);
           }
-          if (null != rc.field_b &&
-            rc.field_b != this) {
-            stackIn_10_0 = rc.field_b.getDocumentBase();
+          if (null != HostedAppletResources.field_b &&
+            HostedAppletResources.field_b != this) {
+            stackIn_10_0 = HostedAppletResources.field_b.getDocumentBase();
             return stackIn_10_0;
           }
           stackIn_12_0 = super.getDocumentBase();

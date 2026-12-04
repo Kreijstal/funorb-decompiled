@@ -6,7 +6,7 @@ final class ah {
     static DraggableWidgetContainer field_b;
     static String[] field_c;
 
-    final static void a(boolean param0, int param1, int param2) {
+    final static void drawAnimatedStartupLogo(boolean param0, int param1, int param2) {
         int var3;
         int var4;
         int var5;
@@ -153,7 +153,7 @@ final class ah {
         }
     }
 
-    final static BinaryBitmapFont a(ResourceArchive param0, int param1, String param2, String param3, ResourceArchive param4) {
+    final static BinaryBitmapFont loadAlphaMaskFontByName(ResourceArchive param0, int param1, String param2, String param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -173,7 +173,7 @@ final class ah {
           var5_int = param4.getGroupIdByName(param3, 1000);
           if (param1 != 200) {
             var7 = (ResourceArchive) null;
-            ah.a((ResourceArchive) null, 14, (String) null, (String) null, (ResourceArchive) null);
+            ah.loadAlphaMaskFontByName((ResourceArchive) null, 14, (String) null, (String) null, (ResourceArchive) null);
           }
           var6 = param4.getFileIdByName(0, param2, var5_int);
           stackIn_3_0 = DefaultTextWidgetRenderer.loadAlphaMaskFontById(param0, param4, var5_int, (byte) 124, var6);
@@ -219,7 +219,7 @@ final class ah {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void buildAchievementNotificationSprite(boolean param0, int param1) {
         ri.field_g = PacketBuffer.field_j[param1].toRgbSprite();
         String var5 = FindDragonDialog.field_o[param1];
         int var3 = 40 + IntrusiveNode.field_c.stringWidth(var5);

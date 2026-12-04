@@ -183,7 +183,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
         }
     }
 
-    public static void c(byte param0) {
+    public static void clearDungeonMapRendererStatics(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
@@ -356,7 +356,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
                   if (var13Lifetime2 == 0) {
                     stackIn_111_0 = 0;
                   } else {
-                    stackIn_111_0 = this.c(var6, param0 ^ -87);
+                    stackIn_111_0 = this.getRoomDoorMask(var6, param0 ^ -87);
                   }
                   var15 = stackIn_111_0;
                   if (var12Lifetime2 == 1) {
@@ -462,7 +462,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
     public final void advanceTileAnimations(int param0) {
         try {
           if (param0 != -30876) {
-            OverheadDungeonViewport.d(27, 16);
+            OverheadDungeonViewport.setGlobalSoundEffectVolume(27, 16);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "sf.E(" + param0 + ')');
@@ -525,7 +525,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
             !param0) {
             return;
           }
-          var4_int = (int)(0.5 + Math.cos((double)((float)mo.field_a / 5.0f)) * 3.0);
+          var4_int = (int)(0.5 + Math.cos((double)((float)RaidActionResult.field_a / 5.0f)) * 3.0);
           var5 = this.field_j.buildRevealedTilePassageMask((byte) -128).intersectOverlappingWords((byte) -53, this.field_j.field_v);
           if (param1 != -1723) {
             return;
@@ -575,7 +575,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
                     decompiledFrameRemainder0 = false;
                   }
                   else {
-                    fo.field_a.draw((var6 - fo.field_a.field_y >> 1) + (-1 + var9), (-fo.field_a.field_v - 4 >> 1) - var4_int + var10);
+                    DungeonGridAndButtonResources.field_a.draw((var6 - DungeonGridAndButtonResources.field_a.field_y >> 1) + (-1 + var9), (-DungeonGridAndButtonResources.field_a.field_v - 4 >> 1) - var4_int + var10);
                   }
                 }
               }
@@ -629,7 +629,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
         }
     }
 
-    private final int c(int param0, int param1) {
+    private final int getRoomDoorMask(int param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
@@ -767,7 +767,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
         }
     }
 
-    final static void d(int param0, int param1) {
+    final static void setGlobalSoundEffectVolume(int param0, int param1) {
         RuntimeException runtimeException = null;
         SoundEffectHandle var2 = null;
         int var3 = 0;

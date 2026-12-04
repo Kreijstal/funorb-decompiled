@@ -48,7 +48,7 @@ final class ArchiveLoadQueue {
         return true;
     }
 
-    final static void a(int param0, String param1, BitmapFont param2, int param3, int[] param4, int param5) {
+    final static void drawRightAlignedTexturedTitle(int param0, String param1, BitmapFont param2, int param3, int[] param4, int param5) {
         TexturedTitleSprite var6 = null;
         if (param5 != 31139) {
           return;
@@ -74,7 +74,7 @@ final class ArchiveLoadQueue {
           this.field_j = (float)this.field_c * var4_float / (float)(this.field_e + 1);
           if (param0 != 12) {
             var5 = (int[]) null;
-            ArchiveLoadQueue.a(-109, (String) null, (BitmapFont) null, 89, (int[]) null, -3);
+            ArchiveLoadQueue.drawRightAlignedTexturedTitle(-109, (String) null, (BitmapFont) null, 89, (int[]) null, -3);
           }
           if (param1 != 0) {
             this.field_b = param2.field_f + " - " + param1 + "%";
@@ -116,7 +116,7 @@ final class ArchiveLoadQueue {
         DungeonFrameDrawing.a(66, 17);
     }
 
-    final static RgbSprite[] a(RgbSprite[] param0, int param1) {
+    final static RgbSprite[] projectIsometricSpriteFrames(RgbSprite[] param0, int param1) {
         int var3 = 0;
         RgbSprite[] var2 = null;
         RuntimeException var2_ref = null;
@@ -132,7 +132,7 @@ final class ArchiveLoadQueue {
           var5 = new RgbSprite[param0.length];
           var2 = var5;
           for (var3 = param1; param0.length > var3; var3++) {
-            var5[var3] = g.a(param0[var3], (byte) -105);
+            var5[var3] = g.projectIsometricSprite(param0[var3], (byte) -105);
           }
           stackIn_5_0 = var2;
           return stackIn_5_0;
@@ -210,7 +210,7 @@ final class ArchiveLoadQueue {
         try {
           if (param3) {
             int[] var8 = (int[]) null;
-            ArchiveLoadQueue.a(13, (String) null, (BitmapFont) null, -71, (int[]) null, -117);
+            ArchiveLoadQueue.drawRightAlignedTexturedTitle(13, (String) null, (BitmapFont) null, -71, (int[]) null, -117);
           }
           if (this.field_i.length <= this.field_e) {
             var10 = new ArchiveLoadStep[this.field_e * 2];
@@ -239,7 +239,7 @@ final class ArchiveLoadQueue {
           this.addArchiveLoadStep(param3, param0, param1, false, -1, param2);
           if (param4 >= -75) {
             RgbSprite[] var7 = (RgbSprite[]) null;
-            ArchiveLoadQueue.a((RgbSprite[]) null, 114);
+            ArchiveLoadQueue.projectIsometricSpriteFrames((RgbSprite[]) null, 114);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "wk.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');

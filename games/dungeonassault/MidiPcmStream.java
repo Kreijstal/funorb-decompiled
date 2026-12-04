@@ -103,7 +103,7 @@ final class MidiPcmStream extends PcmStream {
         try {
           this.startTrack(true, -16257, param0, param2);
           if (param1 != 20938) {
-            MidiPcmStream.a(false, 34, (CharSequence) null);
+            MidiPcmStream.getDisplayNameValidationError(false, 34, (CharSequence) null);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "ug.RA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
@@ -403,7 +403,7 @@ final class MidiPcmStream extends PcmStream {
     private final void setPitchWheel(boolean param0, int param1, int param2) {
         this.field_B[param2] = param1;
         if (param0) {
-          MidiPcmStream.a(false, 29);
+          MidiPcmStream.approximateIntegerSquareRoot(false, 29);
         }
     }
 
@@ -573,7 +573,7 @@ final class MidiPcmStream extends PcmStream {
         } while (var4 == 0);
     }
 
-    final static String a(boolean param0, int param1, CharSequence param2) {
+    final static String getDisplayNameValidationError(boolean param0, int param1, CharSequence param2) {
         String var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -590,7 +590,7 @@ final class MidiPcmStream extends PcmStream {
         boolean stackOut_6_0;
         var5 = DungeonAssault.field_K;
         try {
-          var3 = RegistrationAgreementPane.a(param0, -125, param2);
+          var3 = RegistrationAgreementPane.getDisplayNameFormatError(param0, -125, param2);
           if (var3 != null) {
             stackIn_3_0 = var3;
             return stackIn_3_0;
@@ -598,7 +598,7 @@ final class MidiPcmStream extends PcmStream {
           var4 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (!(var4 < param2.length())))) {
-            stackOut_6_0 = rp.a(param2.charAt(var4), (byte) -120);
+            stackOut_6_0 = rp.isAllowedAsciiDisplayNameCharacter(param2.charAt(var4), (byte) -120);
             stackIn_13_0 = stackOut_6_0 ? 1 : 0;
             stackIn_7_0 = stackOut_6_0;
             if (var5 == 0) {
@@ -740,7 +740,7 @@ final class MidiPcmStream extends PcmStream {
         field_y = null;
         field_M = null;
         if (param0 != 0) {
-          MidiPcmStream.a(true, -75);
+          MidiPcmStream.approximateIntegerSquareRoot(true, -75);
         }
         field_w = null;
     }
@@ -1215,7 +1215,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static int a(boolean param0, int param1) {
+    final static int approximateIntegerSquareRoot(boolean param0, int param1) {
         if (!param0) {
           return 34;
         }

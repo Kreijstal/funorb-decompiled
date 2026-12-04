@@ -6,7 +6,7 @@ final class FullscreenNoticeType {
     static int[] field_b;
     static String field_a;
 
-    final static boolean a(int param0, boolean param1, int param2, int param3) {
+    final static boolean rankingEntryPrecedes(int param0, boolean param1, int param2, int param3) {
         int var4;
         int var5;
         int var4Lifetime1;

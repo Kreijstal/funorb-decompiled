@@ -167,10 +167,10 @@ final class TriangleMesh {
           } else {
             var6.draw(245, 199);
           }
-          if (WeightedCacheEntry.field_x < am.field_g) {
+          if (WeightedCacheEntry.field_x < MenuFrameState.field_g) {
             var7Lifetime2 = MusicPatchEnvelope.field_q[DungeonTileState.field_n];
             if (var7Lifetime2 != null) {
-              var2_int = WeightedCacheEntry.field_x * (var7Lifetime2.field_E + 60) / am.field_g;
+              var2_int = WeightedCacheEntry.field_x * (var7Lifetime2.field_E + 60) / MenuFrameState.field_g;
               var3 = -30 + var2_int;
               if (!SoundEffectVolumeSettings.field_a) {
                 IndexedParticleEmitter.a((var7Lifetime2.field_E - var3) * 256 / 30, 65280, var3 * -256 / 30, 199, 245, var7Lifetime2);

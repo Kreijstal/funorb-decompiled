@@ -27,7 +27,7 @@ final class ua {
               var4 = 108 % ((param0 - 72) / 33);
               return true;
             }
-            if (rp.a(param2.charAt(var3_int), (byte) -107)) {
+            if (rp.isAllowedAsciiDisplayNameCharacter(param2.charAt(var3_int), (byte) -107)) {
               var3_int++;
               continue;
             }

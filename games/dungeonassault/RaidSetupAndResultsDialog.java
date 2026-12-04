@@ -408,40 +408,40 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         if (param0 == 37) {
           var6.drawOpaque(16, 16);
           DungeonAssaultScreen.drawInsetPanelShadow(23, 13, this.field_a - 46, -34 + this.field_i, 256, 32, 8, 128);
-          jc.a(-26 + this.field_i, 16, 14, 1, 2, 1);
-          jc.a(this.field_i - 26, this.field_a - 24, 14, 1, param0 ^ 39, 1);
+          DecodedSpriteMetrics.a(-26 + this.field_i, 16, 14, 1, 2, 1);
+          DecodedSpriteMetrics.a(this.field_i - 26, this.field_a - 24, 14, 1, param0 ^ 39, 1);
           vd.a(-16 + this.field_a, 2, -14561, 2, 8, 0);
           vd.a(this.field_a, 2, -14561, 2, 0, 6);
           vd.a(this.field_a, 2, param0 - 14598, 2, 0, 54);
           vd.a(-16 + this.field_a, 2, -14561, 2, 8, this.field_i - 16);
           vd.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
-          jc.a(40, 70, 14, 1, 2, 1);
-          jc.a(40, this.field_a - 78, 14, 1, 2, 1);
+          DecodedSpriteMetrics.a(40, 70, 14, 1, 2, 1);
+          DecodedSpriteMetrics.a(40, this.field_a - 78, 14, 1, 2, 1);
           ReflectionCheckRequest.field_m.draw(8, 21);
           ReflectionCheckRequest.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
           QuickChatParameterType.field_e.drawFlippedVertical(23, -38 + this.field_i);
           QuickChatParameterType.field_e.drawFlippedBothAxes(-39 + this.field_a, this.field_i - 38);
-          SingleChildWidgetContainer.a(AchievementSubmission.field_p, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (36 + IntrusiveNode.field_c.field_H >> 1) + 14, IntrusiveNode.field_c);
+          SingleChildWidgetContainer.drawCenteredTexturedTitle(AchievementSubmission.field_p, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (36 + IntrusiveNode.field_c.field_H >> 1) + 14, IntrusiveNode.field_c);
           NormalMappedRenderTargetStack.restoreRenderTarget();
           return;
         }
         this.drawRaidTreasureAndRiskSummary(-55, 119, -92, (byte) -82, -62);
         var6.drawOpaque(16, 16);
         DungeonAssaultScreen.drawInsetPanelShadow(23, 13, this.field_a - 46, -34 + this.field_i, 256, 32, 8, 128);
-        jc.a(-26 + this.field_i, 16, 14, 1, 2, 1);
-        jc.a(this.field_i - 26, this.field_a - 24, 14, 1, param0 ^ 39, 1);
+        DecodedSpriteMetrics.a(-26 + this.field_i, 16, 14, 1, 2, 1);
+        DecodedSpriteMetrics.a(this.field_i - 26, this.field_a - 24, 14, 1, param0 ^ 39, 1);
         vd.a(-16 + this.field_a, 2, -14561, 2, 8, 0);
         vd.a(this.field_a, 2, -14561, 2, 0, 6);
         vd.a(this.field_a, 2, param0 - 14598, 2, 0, 54);
         vd.a(-16 + this.field_a, 2, -14561, 2, 8, this.field_i - 16);
         vd.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
-        jc.a(40, 70, 14, 1, 2, 1);
-        jc.a(40, this.field_a - 78, 14, 1, 2, 1);
+        DecodedSpriteMetrics.a(40, 70, 14, 1, 2, 1);
+        DecodedSpriteMetrics.a(40, this.field_a - 78, 14, 1, 2, 1);
         ReflectionCheckRequest.field_m.draw(8, 21);
         ReflectionCheckRequest.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
         QuickChatParameterType.field_e.drawFlippedVertical(23, -38 + this.field_i);
         QuickChatParameterType.field_e.drawFlippedBothAxes(-39 + this.field_a, this.field_i - 38);
-        SingleChildWidgetContainer.a(AchievementSubmission.field_p, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (36 + IntrusiveNode.field_c.field_H >> 1) + 14, IntrusiveNode.field_c);
+        SingleChildWidgetContainer.drawCenteredTexturedTitle(AchievementSubmission.field_p, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (36 + IntrusiveNode.field_c.field_H >> 1) + 14, IntrusiveNode.field_c);
         NormalMappedRenderTargetStack.restoreRenderTarget();
     }
 
@@ -673,7 +673,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
                       this.d((byte) -88);
                       return;
                     }
-                    var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, od.field_c, 30496);
+                    var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, FieldValidationState.field_c, 30496);
                     var10 = var5;
                     var10 = var5;
                   } else {
@@ -748,7 +748,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
               return;
             }
             if (var4 > 1) {
-              var13 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, od.field_c, 30496);
+              var13 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, FieldValidationState.field_c, 30496);
               var16 = var13;
               var16 = var13;
               this.showRaidResultMessage(true, 16711680, LogoMeshMaterial.field_e + "<br><br>" + var13);
@@ -845,7 +845,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
               DungeonOverviewScreen.field_v.drawParagraph(SoundEffectVolumeSettings.field_b, 30 + param0, -DungeonOverviewScreen.field_v.field_H + var8, param2 - 60, 30, this.field_r, -1, 1, 1, DungeonOverviewScreen.field_v.field_H);
             } else {
               if (var6 < 0) {
-                DungeonOverviewScreen.field_v.drawRightAligned(jc.field_a, var7, var8, this.field_r, -1);
+                DungeonOverviewScreen.field_v.drawRightAligned(DecodedSpriteMetrics.field_a, var7, var8, this.field_r, -1);
                 DungeonOverviewScreen.field_v.drawString(DungeonRoomDefinitions.formatSignedTenths(-var6, (byte) -123), var7, var8, this.field_r, -1);
                 var8 = var8 + (2 + DungeonOverviewScreen.field_v.field_H);
               } else {

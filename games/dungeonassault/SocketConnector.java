@@ -18,14 +18,14 @@ abstract class SocketConnector {
         if (param0 == -27549) {
           return new java.net.Socket(this.field_a, this.field_f);
         }
-        SocketConnector.a(10, false);
+        SocketConnector.setMusicVolume(10, false);
         return new java.net.Socket(this.field_a, this.field_f);
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void setMusicVolume(int param0, boolean param1) {
         DelegatingCanvas.field_d = param0;
         if (param1) {
-          SocketConnector.a(-85, false);
+          SocketConnector.setMusicVolume(-85, false);
           if (null != ob.field_Xb) {
             ob.field_Xb.setMasterVolume(param0, 24509);
             if (FullscreenFocusCanvas.field_b != null) {
@@ -62,7 +62,7 @@ abstract class SocketConnector {
           field_c = null;
           return;
         }
-        SocketConnector.a(-95, true);
+        SocketConnector.setMusicVolume(-95, true);
         field_e = null;
         field_g = null;
         field_i = null;

@@ -31,9 +31,9 @@ class TextFieldRenderer extends DefaultTextWidgetRenderer {
     }
 
     final static void setScaledAnimationTiming(int param0, int param1) {
-        am.field_d = (param0 << 16) / param1;
-        am.field_g = 100 * param0 / 150;
-        am.field_c = param0 * 400 / 150;
+        MenuFrameState.field_d = (param0 << 16) / param1;
+        MenuFrameState.field_g = 100 * param0 / 150;
+        MenuFrameState.field_c = param0 * 400 / 150;
     }
 
     final static void a(byte param0, int param1, int[] param2) {

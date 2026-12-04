@@ -165,7 +165,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, byte param1, int param2) {
+    final static void replaceDungeonRegionLabel(int param0, byte param1, int param2) {
         RuntimeException runtimeException = null;
         int var3_int = 0;
         int var4 = 0;

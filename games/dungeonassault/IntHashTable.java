@@ -180,7 +180,7 @@ final class IntHashTable {
         AnimatedTooltipDisplay.field_v = sh.loadNumberedSoundEffects(-77, "da_ambience_drip", new int[]{110, 110, 110, 110, 140});
         RaiderTypeDefinitions.field_c = sh.loadNumberedSoundEffects(-95, "da_ambience_insect", new int[]{256, 256, 168});
         Bzip2State.field_q = sh.loadNumberedSoundEffects(param0 ^ -92, "da_door_open", new int[]{110, 100});
-        om.field_b = BufferedRandomAccessFile.loadNamedSoundEffect(false, 140, "da_ambience_burning_torches_loop_4000ms");
+        MembershipBenefitsResources.field_b = BufferedRandomAccessFile.loadNamedSoundEffect(false, 140, "da_ambience_burning_torches_loop_4000ms");
         TextTemplateBinding.field_f = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "da_ambience_running_water_loop_1000ms");
         MouseInput.field_f = BufferedRandomAccessFile.loadNamedSoundEffect(false, 51, "da_menu_fire");
         EmailFormatValidator.field_n = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "da_gold_stealing");

@@ -3,7 +3,7 @@
  */
 final class MusicPatchNode extends IntrusiveNode {
     int field_p;
-    static fb field_o;
+    static WidgetTransitionPhase field_o;
     int field_J;
     int field_E;
     int field_r;
@@ -160,7 +160,7 @@ final class MusicPatchNode extends IntrusiveNode {
 
     static {
         field_n = "FAILURE";
-        field_o = new fb();
+        field_o = new WidgetTransitionPhase();
         field_z = 50;
         field_q = new String[]{null, "Events in the dungeon are resolved by checking your raider's skills against those of the room. Raider <%attack> is matched against room <%defence>; <%defence> against <%attack>; <%dodge> against <%snare>; and <%sneak> against <%detect>. The chance of your raider winning depends on its skill level in relation to the room's."};
         field_B = new int[8192];

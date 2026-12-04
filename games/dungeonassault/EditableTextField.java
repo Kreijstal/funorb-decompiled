@@ -721,15 +721,15 @@ class EditableTextField extends InteractiveWidget {
           if (param0 != 22362) {
             EditableTextField.q(124);
           }
-          ConfirmedEmailAvailabilityValidator.field_o[0] = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "intro_01.jpg", (byte) 71);
-          ConfirmedEmailAvailabilityValidator.field_o[1] = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "intro_03.jpg", (byte) 71);
-          ConfirmedEmailAvailabilityValidator.field_o[2] = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "intro_02.jpg", (byte) 71);
-          ConfirmedEmailAvailabilityValidator.field_o[3] = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "intro_04.jpg", (byte) 71);
-          ConfirmedEmailAvailabilityValidator.field_o[4] = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "intro_05.jpg", (byte) 71);
+          ConfirmedEmailAvailabilityValidator.field_o[0] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "intro_01.jpg", (byte) 71);
+          ConfirmedEmailAvailabilityValidator.field_o[1] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "intro_03.jpg", (byte) 71);
+          ConfirmedEmailAvailabilityValidator.field_o[2] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "intro_02.jpg", (byte) 71);
+          ConfirmedEmailAvailabilityValidator.field_o[3] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "intro_04.jpg", (byte) 71);
+          ConfirmedEmailAvailabilityValidator.field_o[4] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "intro_05.jpg", (byte) 71);
           ConfirmedEmailAvailabilityValidator.field_o[5] = ConfirmedEmailAvailabilityValidator.field_o[4];
-          ConfirmedEmailAvailabilityValidator.field_o[6] = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "intro_06.jpg", (byte) 71);
-          ConfirmedEmailAvailabilityValidator.field_o[7] = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "intro_07.jpg", (byte) 71);
-          ConfirmedEmailAvailabilityValidator.field_o[8] = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "intro_08.jpg", (byte) 71);
+          ConfirmedEmailAvailabilityValidator.field_o[6] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "intro_06.jpg", (byte) 71);
+          ConfirmedEmailAvailabilityValidator.field_o[7] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "intro_07.jpg", (byte) 71);
+          ConfirmedEmailAvailabilityValidator.field_o[8] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "intro_08.jpg", (byte) 71);
           NormalMappedRenderTargetStack.saveRenderTarget();
           for (var1_int = 0; var1_int < ConfirmedEmailAvailabilityValidator.field_o.length; var1_int++) {
             ConfirmedEmailAvailabilityValidator.field_o[var1_int].bindAsRenderTarget();
@@ -737,7 +737,7 @@ class EditableTextField extends InteractiveWidget {
             SoftwareRasterizer.drawRectangleOutlineAlpha(1, 1, -2 + SoftwareRasterizer.field_i, -2 + SoftwareRasterizer.field_c, 0, 128);
           }
           NormalMappedRenderTargetStack.restoreRenderTarget();
-          sg.field_b = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "logo.jpg", (byte) 71);
+          sg.field_b = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "logo.jpg", (byte) 71);
           RaidSetupAndResultsDialog.field_B = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

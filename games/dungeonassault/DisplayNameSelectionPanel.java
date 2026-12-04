@@ -14,7 +14,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     private final boolean isFieldValid(FieldValidatorProvider param0, int param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        od var4 = null;
+        FieldValidationState var4 = null;
         int var5 = 0;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
@@ -403,7 +403,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             this.updatePointer(-18, 59, (UiWidget) null, false);
           }
           if (param0 == this.field_N) {
-            rc.b(param1 ^ 4);
+            HostedAppletResources.b(param1 ^ 4);
             return;
           }
           if (param0 != this.field_M) {

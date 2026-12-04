@@ -123,7 +123,7 @@ final class PcmOutputWorker implements Runnable {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void updateStartupLogoPieceTransform(int param0, int param1) {
         int var2;
         int var3;
         int var4;
@@ -217,11 +217,11 @@ final class PcmOutputWorker implements Runnable {
         }
     }
 
-    final static void a(SpriteFrameSkin param0, byte param1, int param2, int param3, int param4, SpriteFrameSkin param5) {
+    final static void configureMenuChoiceFrames(SpriteFrameSkin param0, byte param1, int param2, int param3, int param4, SpriteFrameSkin param5) {
         try {
           TextHotspotBounds.field_j = param4;
           InsetIconLabelRenderer.field_t = param3;
-          om.field_d = param5;
+          MembershipBenefitsResources.field_d = param5;
           DungeonImageButton.field_G = param0;
           RaiderDefinition.field_q = param2;
           if (param1 != -40) {

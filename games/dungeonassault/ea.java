@@ -5,7 +5,7 @@ final class ea {
     static String field_a;
     static String field_b;
 
-    final static ClientWidgetTheme b(int param0) {
+    final static ClientWidgetTheme getDefaultClientWidgetTheme(int param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (jm.field_h != null) {

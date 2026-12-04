@@ -222,7 +222,7 @@ final class ValidationStatusWidget extends RichTextWidget {
 
     final void drawWidget(int param0, int param1, int param2, int param3) {
         String var5;
-        od var6;
+        FieldValidationState var6;
         TextWidgetRenderer var8;
         int var9;
         int var10;
@@ -232,7 +232,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         RgbSprite var14;
         RgbSprite var15;
         RgbSprite var16;
-        od var6Lifetime1;
+        FieldValidationState var6Lifetime1;
         regionExit1: {
           regionExit2: {
             regionExit3: {
@@ -342,7 +342,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             return;
           }
           ModalDialog.field_P = new byte[CheckboxRenderer.field_d][];
-          jc.field_f = new int[CheckboxRenderer.field_d];
+          DecodedSpriteMetrics.field_f = new int[CheckboxRenderer.field_d];
           RichTextLayout.field_g = new int[CheckboxRenderer.field_d];
           var17.position = -7 + (param1.length - CheckboxRenderer.field_d * 8);
           FindDragonDialog.field_x = var17.readUnsignedShort(0);
@@ -355,7 +355,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             RichTextLayout.field_g[var4Lifetime1] = var17.readUnsignedShort(0);
           }
           for (var4Lifetime2 = 0; CheckboxRenderer.field_d > var4Lifetime2; var4Lifetime2++) {
-            jc.field_f[var4Lifetime2] = var17.readUnsignedShort(0);
+            DecodedSpriteMetrics.field_f[var4Lifetime2] = var17.readUnsignedShort(0);
           }
           for (var4Lifetime3 = 0; var4Lifetime3 < CheckboxRenderer.field_d; var4Lifetime3++) {
             DialControlRenderer.field_k[var4Lifetime3] = var17.readUnsignedShort(0);
@@ -370,7 +370,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
           var17.position = 0;
           for (var4Lifetime5 = 0; CheckboxRenderer.field_d > var4Lifetime5; var4Lifetime5++) {
-            var5 = jc.field_f[var4Lifetime5];
+            var5 = DecodedSpriteMetrics.field_f[var4Lifetime5];
             var6 = DialControlRenderer.field_k[var4Lifetime5];
             var7 = var5 * var6;
             var20 = new byte[var7];

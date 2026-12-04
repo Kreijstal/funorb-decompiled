@@ -11,7 +11,7 @@ final class rp {
     static String field_h;
     static int[] field_e;
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAllowedAsciiDisplayNameCharacter(char param0, byte param1) {
         if (Character.isISOControl(param0)) {
           return false;
         }

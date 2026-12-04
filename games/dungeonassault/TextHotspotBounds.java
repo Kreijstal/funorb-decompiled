@@ -92,7 +92,7 @@ final class TextHotspotBounds extends IntrusiveNode {
           for (var3 = 0; var3 < DungeonRaidScreen.field_A.length; var3++) {
             var4 = to.field_c[var3];
             if (var4 < 0) {
-              var5 = om.field_a;
+              var5 = MembershipBenefitsResources.field_a;
             } else {
               if (DungeonLocalizationResources.field_g.field_b == var4) {
                 var5 = AgeValidator.field_p;
@@ -103,8 +103,8 @@ final class TextHotspotBounds extends IntrusiveNode {
             var6 = DungeonRaidScreen.field_A[var3];
             if (2 == AccountNameAvailabilityValidator.field_t &&
               var2 == 1) {
-              if (DungeonFrameDrawing.field_a.length < mo.field_g.length) {
-                stackIn_19_0 = mo.field_g.length;
+              if (DungeonFrameDrawing.field_a.length < RaidActionResult.field_g.length) {
+                stackIn_19_0 = RaidActionResult.field_g.length;
               } else {
                 stackIn_19_0 = DungeonFrameDrawing.field_a.length;
               }
@@ -141,7 +141,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             var8Lifetime1 = -(var7Lifetime1 >> 1) + PasswordValidator.field_r;
             if (var4 >= 0) {
               if (DungeonLocalizationResources.field_g.field_b == var4) {
-                stackIn_46_0 = om.field_d;
+                stackIn_46_0 = MembershipBenefitsResources.field_d;
               } else {
                 stackIn_46_0 = DungeonImageButton.field_G;
               }

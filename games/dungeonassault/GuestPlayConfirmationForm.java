@@ -58,7 +58,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             this.handleKey((UiWidget) null, 'ﾀ', -77, (byte) 92);
           }
           if (this.field_Z == param0) {
-            rc.b(112);
+            HostedAppletResources.b(112);
             return;
           }
           if (this.field_V == param0) {

@@ -71,13 +71,13 @@ final class ig {
         int var1 = 0;
         if (param0 <= -25) {
           if (SoundEffectVolumeSettings.field_d <= 32) {
-            OverheadDungeonViewport.d(-110, 0);
+            OverheadDungeonViewport.setGlobalSoundEffectVolume(-110, 0);
           } else {
             var1 = SoundEffectVolumeSettings.field_d % 32;
             if (var1 == 0) {
               var1 = 32;
             }
-            OverheadDungeonViewport.d(62, -var1 + SoundEffectVolumeSettings.field_d);
+            OverheadDungeonViewport.setGlobalSoundEffectVolume(62, -var1 + SoundEffectVolumeSettings.field_d);
           }
           return;
         }

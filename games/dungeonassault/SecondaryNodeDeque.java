@@ -41,7 +41,7 @@ final class SecondaryNodeDeque implements Iterable {
         return (Iterator) ((Object) new SecondaryNodeDequeIterator(this));
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void drawTutorialPanelBackdrop(int param0, int param1, int param2, int param3) {
         int[] var11 = null;
         int[] var9 = null;
         int[] var8 = null;
@@ -106,7 +106,7 @@ final class SecondaryNodeDeque implements Iterable {
         return var2;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean hasAuthenticatedGameSocket(byte param0) {
         if (param0 >= -46) {
           field_g = -126;
           if (GameSocketState.field_c == null) {

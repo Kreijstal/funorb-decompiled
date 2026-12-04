@@ -35,7 +35,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
         }
     }
 
-    public static void d(int param0) {
+    public static void clearSocialListStatics(int param0) {
         try {
           field_w = null;
           int var1_int = 36 / ((-82 - param0) / 35);
@@ -83,7 +83,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
         try {
           this.field_t = param0;
           this.field_r = param1;
-          var4_int = 88 - (-(2 * jm.field_i.field_v) - oj.a(this.field_r, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H);
+          var4_int = 88 - (-(2 * jm.field_i.field_v) - oj.countWrappedTextLines(this.field_r, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H);
           this.centerDialogInGameArea(param2, 0, var4_int);
           this.field_d = false;
           this.field_o = ValidationStatusWidget.a(this.field_k + (-jm.field_i.field_y + this.field_a >> 1), this.field_i + (this.field_j - 24 - jm.field_i.field_v * 2), IntrusiveNode.field_c, jm.field_i, -81, mp.field_e);

@@ -147,10 +147,10 @@ final class DungeonMusicAndMenuResources {
     final static void increaseMusicVolumeStep(int param0) {
         int var1 = 0;
         if (DelegatingCanvas.field_d >= 224) {
-          SocketConnector.a(256, false);
+          SocketConnector.setMusicVolume(256, false);
         } else {
           var1 = DelegatingCanvas.field_d % 32;
-          SocketConnector.a(-var1 + (DelegatingCanvas.field_d + 32), false);
+          SocketConnector.setMusicVolume(-var1 + (DelegatingCanvas.field_d + 32), false);
         }
         if (param0 == 210041889) {
           return;

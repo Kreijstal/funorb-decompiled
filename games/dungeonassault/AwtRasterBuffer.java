@@ -7,7 +7,7 @@ abstract class AwtRasterBuffer {
     int[] field_g;
     int field_b;
     static java.awt.Canvas field_h;
-    static od field_d;
+    static FieldValidationState field_d;
     static String field_c;
     java.awt.Image field_a;
 
@@ -44,6 +44,6 @@ abstract class AwtRasterBuffer {
     static {
         field_e = "Dragons of Renown";
         field_c = "Raider snuck past guardian and disarmed it.";
-        field_d = new od();
+        field_d = new FieldValidationState();
     }
 }

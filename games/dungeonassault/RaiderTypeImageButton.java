@@ -196,7 +196,7 @@ final class RaiderTypeImageButton extends DungeonImageButton {
               }
             }
           }
-          NodeHashTableIterator.b((byte) -36);
+          NodeHashTableIterator.recalculateRaiderRecruitmentCost((byte) -36);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

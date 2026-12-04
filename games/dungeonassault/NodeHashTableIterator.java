@@ -42,7 +42,7 @@ final class NodeHashTableIterator implements Iterator {
         field_e = null;
     }
 
-    final static void b(byte param0) {
+    final static void recalculateRaiderRecruitmentCost(byte param0) {
         int var1_int = 0;
         int var2 = 0;
         MultiStateSpriteButton stackIn_16_0 = null;

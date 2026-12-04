@@ -36,7 +36,7 @@ final class DualLinkDeque {
           DungeonAssaultScreen.field_f = RaiderSelectionWidget.field_S << 16;
           var1 = -DungeonAssaultScreen.field_n + DungeonAssaultScreen.field_f;
           var2 = DungeonAssaultScreen.field_l - DungeonAssaultScreen.field_c;
-          var3 = MidiPcmStream.a(true, (var2 >> 12) * (var2 >> 12) + (var1 >> 12) * (var1 >> 12)) >> 6;
+          var3 = MidiPcmStream.approximateIntegerSquareRoot(true, (var2 >> 12) * (var2 >> 12) + (var1 >> 12) * (var1 >> 12)) >> 6;
           if (0 > var3) {
             throw new RuntimeException();
           }
@@ -48,16 +48,16 @@ final class DualLinkDeque {
             DungeonAssaultScreen.field_j = 14 * DungeonAssaultScreen.field_j >> 4;
             DungeonAssaultScreen.field_a = DungeonAssaultScreen.field_a * 14 >> 4;
           }
-          DungeonAssaultScreen.field_n = DungeonAssaultScreen.field_n + (int)(1048576.0 * ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a));
+          DungeonAssaultScreen.field_n = DungeonAssaultScreen.field_n + (int)(1048576.0 * ProceduralTextureGenerator.sampleOctaveNoise1D(RaidActionResult.field_a));
           var4 = 100 / ((param0 - 46) / 52);
-          DungeonAssaultScreen.field_c = DungeonAssaultScreen.field_c + (int)(ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a ^ 773223) * 1048576.0);
+          DungeonAssaultScreen.field_c = DungeonAssaultScreen.field_c + (int)(ProceduralTextureGenerator.sampleOctaveNoise1D(RaidActionResult.field_a ^ 773223) * 1048576.0);
           DungeonAssaultScreen.field_c = DungeonAssaultScreen.field_c + DungeonAssaultScreen.field_j;
           DungeonAssaultScreen.field_n = DungeonAssaultScreen.field_n + DungeonAssaultScreen.field_a;
           return;
         }
         var1Lifetime1 = -DungeonAssaultScreen.field_n + DungeonAssaultScreen.field_f;
         var2Lifetime1 = DungeonAssaultScreen.field_l - DungeonAssaultScreen.field_c;
-        var3Lifetime1 = MidiPcmStream.a(true, (var2Lifetime1 >> 12) * (var2Lifetime1 >> 12) + (var1Lifetime1 >> 12) * (var1Lifetime1 >> 12)) >> 6;
+        var3Lifetime1 = MidiPcmStream.approximateIntegerSquareRoot(true, (var2Lifetime1 >> 12) * (var2Lifetime1 >> 12) + (var1Lifetime1 >> 12) * (var1Lifetime1 >> 12)) >> 6;
         if (0 > var3Lifetime1) {
           throw new RuntimeException();
         }
@@ -69,9 +69,9 @@ final class DualLinkDeque {
           DungeonAssaultScreen.field_j = 14 * DungeonAssaultScreen.field_j >> 4;
           DungeonAssaultScreen.field_a = DungeonAssaultScreen.field_a * 14 >> 4;
         }
-        DungeonAssaultScreen.field_n = DungeonAssaultScreen.field_n + (int)(1048576.0 * ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a));
+        DungeonAssaultScreen.field_n = DungeonAssaultScreen.field_n + (int)(1048576.0 * ProceduralTextureGenerator.sampleOctaveNoise1D(RaidActionResult.field_a));
         var4Lifetime1 = 100 / ((param0 - 46) / 52);
-        DungeonAssaultScreen.field_c = DungeonAssaultScreen.field_c + (int)(ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a ^ 773223) * 1048576.0);
+        DungeonAssaultScreen.field_c = DungeonAssaultScreen.field_c + (int)(ProceduralTextureGenerator.sampleOctaveNoise1D(RaidActionResult.field_a ^ 773223) * 1048576.0);
         DungeonAssaultScreen.field_c = DungeonAssaultScreen.field_c + DungeonAssaultScreen.field_j;
         DungeonAssaultScreen.field_n = DungeonAssaultScreen.field_n + DungeonAssaultScreen.field_a;
     }

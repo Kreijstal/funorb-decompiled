@@ -343,7 +343,7 @@ final class AgeValidator extends TextFieldValidator {
             RaiderTypeDefinitions.field_b[6].field_G = var4Lifetime5;
             RaiderTypeDefinitions.field_b[6].field_F = var3_ref_StringLifetime5;
           }
-          var3_ref_StringLifetime6 = fb.field_b;
+          var3_ref_StringLifetime6 = WidgetTransitionPhase.field_b;
           var4Lifetime6 = NetworkGameClient.field_t;
           if (null != RaiderTypeDefinitions.field_b[7]) {
             RaiderTypeDefinitions.field_b[7].field_F = var3_ref_StringLifetime6;
@@ -397,8 +397,8 @@ final class AgeValidator extends TextFieldValidator {
             RaiderTypeDefinitions.field_b[15].field_F = var3_ref_StringLifetime14;
             RaiderTypeDefinitions.field_b[15].field_G = var4Lifetime14;
           }
-          var3_ref_StringLifetime15 = ik.field_d;
-          var4Lifetime15 = ik.field_c;
+          var3_ref_StringLifetime15 = CurrentRaidView.field_d;
+          var4Lifetime15 = CurrentRaidView.field_c;
           if (RaiderTypeDefinitions.field_b[16] != null) {
             RaiderTypeDefinitions.field_b[16].field_G = var4Lifetime15;
             RaiderTypeDefinitions.field_b[16].field_F = var3_ref_StringLifetime15;
@@ -612,7 +612,7 @@ final class AgeValidator extends TextFieldValidator {
           }
           var3_ref_StringLifetime46 = LogoMeshMaterial.field_a;
           var4Lifetime46 = PlainTextTooltip.field_i;
-          var5Lifetime12 = fb.field_e;
+          var5Lifetime12 = WidgetTransitionPhase.field_e;
           if (null != DungeonRoomDefinitions.field_i[12]) {
             DungeonRoomDefinitions.field_i[12].field_z = var3_ref_StringLifetime46;
             DungeonRoomDefinitions.field_i[12].field_t = var4Lifetime46;
@@ -731,7 +731,7 @@ final class AgeValidator extends TextFieldValidator {
             DungeonRoomDefinitions.field_i[26].field_o = var5Lifetime26;
           }
           var3_ref_StringLifetime61 = RaiderRecruitmentScreen.field_s;
-          var4Lifetime61 = om.field_e;
+          var4Lifetime61 = MembershipBenefitsResources.field_e;
           var5Lifetime27 = EmailFormatValidator.field_p;
           if (DungeonRoomDefinitions.field_i[27] != null) {
             DungeonRoomDefinitions.field_i[27].field_o = var5Lifetime27;
@@ -828,7 +828,7 @@ final class AgeValidator extends TextFieldValidator {
           ByteStorage.field_a[2] = StateStyledWidget.field_C;
           DiskCacheWorker.field_e = new String[254];
           for (var3 = 0; var3 < Bzip2State.field_p.length; var3++) {
-            DiskCacheWorker.field_e[var3 + PackedBitSet.field_a] = od.field_b[var3];
+            DiskCacheWorker.field_e[var3 + PackedBitSet.field_a] = FieldValidationState.field_b[var3];
             DiskCacheWorker.field_e[var3 + (DungeonWidget.field_l + PackedBitSet.field_a)] = FullscreenFocusCanvas.field_h[var3];
           }
           for (var3Lifetime1 = 0; Raider.field_m.length > var3Lifetime1; var3Lifetime1++) {
@@ -900,21 +900,21 @@ final class AgeValidator extends TextFieldValidator {
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, RgbSprite[] param7, int param8, int param9, RgbSprite[] param10, BitmapFont param11, BitmapFont param12, int param13, boolean param14) {
         try {
           RgbSprite[] var16 = (RgbSprite[]) null;
-          MusicPatchNode.configureAccountThemeFromSprites(param2, param8, param0, 87, param4, param10, om.field_a, param11, 0, field_p, param1, param5, (RgbSprite[]) null, param13, param6, param3, param7, 480, param12, LogoMeshMaterial.field_c, param9);
+          MusicPatchNode.configureAccountThemeFromSprites(param2, param8, param0, 87, param4, param10, MembershipBenefitsResources.field_a, param11, 0, field_p, param1, param5, (RgbSprite[]) null, param13, param6, param3, param7, 480, param12, LogoMeshMaterial.field_c, param9);
           PasswordFieldRenderer.a(param14, -31425);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "he.F(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ',' + param9 + ',' + (param10 != null ? "{...}" : "null") + ',' + (param11 != null ? "{...}" : "null") + ',' + (param12 != null ? "{...}" : "null") + ',' + param13 + ',' + param14 + ')');
         }
     }
 
-    final od getValidationStatus(String param0, int param1) {
+    final FieldValidationState getValidationStatus(String param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
         CharSequence var5 = null;
         CharSequence var6 = null;
-        od stackIn_3_0 = null;
-        od stackIn_8_0 = null;
+        FieldValidationState stackIn_3_0 = null;
+        FieldValidationState stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -1043,8 +1043,8 @@ final class AgeValidator extends TextFieldValidator {
             IndexedParticleEmitter.field_u = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "menu_text");
             MouseWheelInput.field_g = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "button_frame");
             DelegatingCanvas.field_c = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "arrow");
-            Bzip2State.field_e = (BitmapFont) ((Object) ah.a(ContentTransitionDialog.field_pb, 200, "large_font", "benefits", AccountCreationResultPanel.field_Qb));
-            TextLineMetrics.field_l = (BitmapFont) ((Object) ah.a(ContentTransitionDialog.field_pb, 200, "small_font", "benefits", AccountCreationResultPanel.field_Qb));
+            Bzip2State.field_e = (BitmapFont) ((Object) ah.loadAlphaMaskFontByName(ContentTransitionDialog.field_pb, 200, "large_font", "benefits", AccountCreationResultPanel.field_Qb));
+            TextLineMetrics.field_l = (BitmapFont) ((Object) ah.loadAlphaMaskFontByName(ContentTransitionDialog.field_pb, 200, "small_font", "benefits", AccountCreationResultPanel.field_Qb));
             var27 = SoftwareRasterizer.field_b;
             var2 = SoftwareRasterizer.field_i;
             var3 = SoftwareRasterizer.field_c;
@@ -1081,7 +1081,7 @@ final class AgeValidator extends TextFieldValidator {
             AccountCreationResultPanel.field_Qb = null;
             DungeonMusicAndMenuResources.field_f = 390 + (AsyncUrlDownload.field_i.field_v - MouseWheelInput.field_g.field_v) / 2;
             EditableTextField.field_T = 434 + (AsyncUrlDownload.field_i.field_y - MouseWheelInput.field_g.field_y) / 2;
-            fo.field_b = (AsyncUrlDownload.field_i.field_v - MouseWheelInput.field_g.field_v) / 2 + 390;
+            DungeonGridAndButtonResources.field_b = (AsyncUrlDownload.field_i.field_v - MouseWheelInput.field_g.field_v) / 2 + 390;
             ArchiveLoadQueue.field_h = (AsyncUrlDownload.field_i.field_y - MouseWheelInput.field_g.field_y) / 2 + 231;
           }
           if (ModalDialog.field_Q == null) {
@@ -1211,7 +1211,7 @@ final class AgeValidator extends TextFieldValidator {
               var2_ref_cn = IntrusiveNode.field_d;
             }
             var2_ref_cn.draw(0, 0);
-            stackIn_50_0 = jc.field_e;
+            stackIn_50_0 = DecodedSpriteMetrics.field_e;
             if (DungeonSoundEffectPlayback.field_i.field_b == 0) {
               stackIn_51_1 = 4;
             } else {
@@ -1229,7 +1229,7 @@ final class AgeValidator extends TextFieldValidator {
               var2_ref_cn.drawAdditive(-1, -1, var3Lifetime4);
             }
             stackIn_57_0 = (DungeonSoundEffectPlayback.field_i.field_b == 0);
-            SoundEffect.a(stackIn_57_0, ArchiveLoadQueue.field_h, 127, fo.field_b);
+            SoundEffect.a(stackIn_57_0, ArchiveLoadQueue.field_h, 127, DungeonGridAndButtonResources.field_b);
           }
           if (AsyncUrlDownload.field_i != null &&
             null != MouseWheelInput.field_g) {
@@ -1247,7 +1247,7 @@ final class AgeValidator extends TextFieldValidator {
             HighscoreLookupRequest.field_j.draw(586, var2Lifetime4);
             if (var2Lifetime4 < SpriteAnimation.field_h &&
               var2Lifetime4 + DelegatingCanvas.field_c.field_v > SpriteAnimation.field_h) {
-              var3Lifetime5 = 40 + (ChatMessage.a(jc.field_e << 4, (byte) 86) * 40 >> 16);
+              var3Lifetime5 = 40 + (ChatMessage.a(DecodedSpriteMetrics.field_e << 4, (byte) 86) * 40 >> 16);
               if (var3Lifetime5 <= 0) {
                 TriangleMesh.a(245);
                 DungeonTooltip.field_b[DisplayNameAvailabilityCheck.field_f].draw(269, 340);

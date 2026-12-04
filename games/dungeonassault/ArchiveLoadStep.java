@@ -43,7 +43,7 @@ final class ArchiveLoadStep {
         field_l = null;
     }
 
-    final static void c(byte param0) {
+    final static void loadMainMenuGraphicsAndFonts(byte param0) {
         RgbSprite var19 = null;
         RgbSprite var2 = null;
         RgbSprite var3 = null;
@@ -95,16 +95,16 @@ final class ArchiveLoadStep {
         int var14Lifetime2;
         int var14Lifetime3;
         try {
-          MusicPatch.field_l = ah.a(DungeonWidgetContainer.field_A, 200, "smallfont", "", RaiderSelectionWidget.field_Z);
-          DungeonOverviewScreen.field_v = ah.a(DungeonWidgetContainer.field_A, 200, "roman12bold", "", RaiderSelectionWidget.field_Z);
-          LogoMeshDecoder.field_c = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "main_center", (byte) 71);
+          MusicPatch.field_l = ah.loadAlphaMaskFontByName(DungeonWidgetContainer.field_A, 200, "smallfont", "", RaiderSelectionWidget.field_Z);
+          DungeonOverviewScreen.field_v = ah.loadAlphaMaskFontByName(DungeonWidgetContainer.field_A, 200, "roman12bold", "", RaiderSelectionWidget.field_Z);
+          LogoMeshDecoder.field_c = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "main_center", (byte) 71);
           dm.field_d = new RgbSprite[3];
           IterableNodeHashTable.field_f = new RgbSprite[3];
           for (var1_int = 0; var1_int < 3; var1_int++) {
-            dm.field_d[var1_int] = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "main_left_0" + (var1_int + 1), (byte) 71);
+            dm.field_d[var1_int] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "main_left_0" + (var1_int + 1), (byte) 71);
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 3; var1_intLifetime1++) {
-            IterableNodeHashTable.field_f[var1_intLifetime1] = rc.loadArchiveImageAsRgbSprite("", sb.field_a, "main_right_0" + (var1_intLifetime1 + 1), (byte) 71);
+            IterableNodeHashTable.field_f[var1_intLifetime1] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "main_right_0" + (var1_intLifetime1 + 1), (byte) 71);
           }
           ArchiveIndex.field_p = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "menu_block");
           MusicPatchEnvelope.field_j = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "menu_button");
@@ -113,7 +113,7 @@ final class ArchiveLoadStep {
           CipherPacketBuffer.field_w = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "menu_moss_1");
           oj.field_a = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "menu_moss_2");
           InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "menu_moss_bottom");
-          am.field_a = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "menu_chain_frame");
+          MenuFrameState.field_a = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "menu_chain_frame");
           SaveChangesDialog.field_x = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "menu_chain_ext");
           SaveChangesDialog.field_n = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "menu_chain_line");
           ContentTransitionDialog.field_Ab = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "menu_chain");
@@ -228,7 +228,7 @@ final class ArchiveLoadStep {
             var22Lifetime2 = var14_ref_cn;
             var14_ref_cn.field_A = 18;
           }
-          SavedRasterState.field_r = ArchiveLoadQueue.a(var11, 0);
+          SavedRasterState.field_r = ArchiveLoadQueue.projectIsometricSpriteFrames(var11, 0);
           var21 = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "room_monster");
           for (var13_intLifetime1 = 0; var13_intLifetime1 < 38; var13_intLifetime1++) {
             if (null != DungeonRoomDefinitions.field_i[var13_intLifetime1] &&
@@ -267,7 +267,7 @@ final class ArchiveLoadStep {
             ua.field_b[var13_intLifetime2] = new NormalMappedSprite(var22Lifetime1, var15_ref_cn);
           }
           NormalMappedRenderTargetStack.restoreRenderTarget();
-          jc.field_c = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_baeserker");
+          DecodedSpriteMetrics.field_c = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_baeserker");
           if (param0 > -21) {
             ArchiveLoadStep.createSolidSquareSprite(false, -71, -26);
           }
@@ -328,38 +328,38 @@ final class ArchiveLoadStep {
           RaiderSelectionWidget.field_T = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "menu_locked");
           n.field_e = pa.loadFirstIndexedSpriteByName((byte) -103, RaiderSelectionWidget.field_Z, "", "ingot");
           DualLinkHashTable.field_a = n.field_e.copyFlippedHorizontal();
-          fb.field_f = n.field_e.copy();
+          WidgetTransitionPhase.field_f = n.field_e.copy();
           for (var13_intLifetime3 = 0; var13_intLifetime3 < 2; var13_intLifetime3++) {
-            if ((1 & fb.field_f.field_g) != 0) {
-              fb.field_f.field_g = fb.field_f.field_g + 1;
+            if ((1 & WidgetTransitionPhase.field_f.field_g) != 0) {
+              WidgetTransitionPhase.field_f.field_g = WidgetTransitionPhase.field_f.field_g + 1;
             }
-            if ((fb.field_f.field_d & 1) != 0) {
-              fb.field_f.field_d = fb.field_f.field_d + 1;
+            if ((WidgetTransitionPhase.field_f.field_d & 1) != 0) {
+              WidgetTransitionPhase.field_f.field_d = WidgetTransitionPhase.field_f.field_d + 1;
             }
-            fb.field_f.field_g = fb.field_f.field_g / 2;
-            fb.field_f.field_d = fb.field_f.field_d / 2;
-            var14_ref_byte__ = new byte[fb.field_f.field_d * fb.field_f.field_g];
+            WidgetTransitionPhase.field_f.field_g = WidgetTransitionPhase.field_f.field_g / 2;
+            WidgetTransitionPhase.field_f.field_d = WidgetTransitionPhase.field_f.field_d / 2;
+            var14_ref_byte__ = new byte[WidgetTransitionPhase.field_f.field_d * WidgetTransitionPhase.field_f.field_g];
             var15Lifetime1 = 0;
-            for (var16 = 0; var16 < fb.field_f.field_e; var16++) {
-              for (var17 = 0; fb.field_f.field_h > var17; var17++) {
+            for (var16 = 0; var16 < WidgetTransitionPhase.field_f.field_e; var16++) {
+              for (var17 = 0; WidgetTransitionPhase.field_f.field_h > var17; var17++) {
                 incrementValue$0 = var15Lifetime1;
                 var15Lifetime1++;
-                var14_ref_byte__[(fb.field_f.field_b + var17 >> 1) + (var16 + fb.field_f.field_a >> 1) * fb.field_f.field_d] = fb.field_f.field_j[incrementValue$0];
+                var14_ref_byte__[(WidgetTransitionPhase.field_f.field_b + var17 >> 1) + (var16 + WidgetTransitionPhase.field_f.field_a >> 1) * WidgetTransitionPhase.field_f.field_d] = WidgetTransitionPhase.field_f.field_j[incrementValue$0];
               }
             }
-            fb.field_f.field_j = var14_ref_byte__;
-            fb.field_f.field_e = fb.field_f.field_g;
-            fb.field_f.field_h = fb.field_f.field_d;
-            fb.field_f.field_a = 0;
-            fb.field_f.field_b = 0;
+            WidgetTransitionPhase.field_f.field_j = var14_ref_byte__;
+            WidgetTransitionPhase.field_f.field_e = WidgetTransitionPhase.field_f.field_g;
+            WidgetTransitionPhase.field_f.field_h = WidgetTransitionPhase.field_f.field_d;
+            WidgetTransitionPhase.field_f.field_a = 0;
+            WidgetTransitionPhase.field_f.field_b = 0;
           }
-          ChatMessage.field_b.setInlineSprites(new IndexedSprite[]{fb.field_f, ModalDialog.a(10)}, new int[]{9, 10});
+          ChatMessage.field_b.setInlineSprites(new IndexedSprite[]{WidgetTransitionPhase.field_f, ModalDialog.a(10)}, new int[]{9, 10});
           ScaledAnimationFrameCache.field_i = HighscoreSubmission.a(2);
           PackedBitSet.field_h = ScaledAnimationFrameCache.field_i.copyMirroredHorizontally();
           SecondaryNodeDeque.field_a = DungeonWidget.a((byte) 127);
           LogoMeshMaterial.field_g = BoundedRandomAccessFile.a(true);
-          fo.field_a = wo.a(5, 1, 6, 5, 16744448);
-          BoundedRandomAccessFile.field_a = fo.field_a.copy();
+          DungeonGridAndButtonResources.field_a = wo.a(5, 1, 6, 5, 16744448);
+          BoundedRandomAccessFile.field_a = DungeonGridAndButtonResources.field_a.copy();
           BoundedRandomAccessFile.field_a.rotateClockwise();
           SavedRasterState.field_v = BoundedRandomAccessFile.field_a.copy();
           SavedRasterState.field_v.rotateClockwise();
@@ -425,7 +425,7 @@ final class ArchiveLoadStep {
             if (var1 != 1) {
               ub.field_o = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, AchievementIconEntry.field_j, 30496);
             } else {
-              ub.field_o = fb.field_g;
+              ub.field_o = WidgetTransitionPhase.field_g;
             }
             ub.field_o = QuickChatPhraseDefinition.joinCharSequences(new CharSequence[]{(CharSequence) ((Object) ub.field_o), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ArchiveProvider.field_b)}, (byte) 34);
           }
@@ -436,7 +436,7 @@ final class ArchiveLoadStep {
         }
     }
 
-    final static void a(int param0) {
+    final static void updateTutorialPanelPositionAndButtons(int param0) {
         int fieldTemp$0 = 0;
         int stackIn_8_0 = 0;
         int stackIn_11_0 = 0;
@@ -505,7 +505,7 @@ final class ArchiveLoadStep {
         stackIn_28_0.field_w = stackIn_29_1;
     }
 
-    final static void a(byte param0) {
+    final static void clearDungeonAnimationFrameCaches(byte param0) {
         DungeonRoomType[] stackIn_23_0 = null;
         RuntimeException decompiledCaughtException = null;
         DungeonRoomType[] var1 = null;
@@ -588,7 +588,7 @@ final class ArchiveLoadStep {
         return var3;
     }
 
-    final static DungeonTileState a(boolean param0, PacketBuffer param1, boolean param2) {
+    final static DungeonTileState decodeDungeonRoomState(boolean param0, PacketBuffer param1, boolean param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         DungeonTileState var4 = null;
@@ -604,7 +604,7 @@ final class ArchiveLoadStep {
         try {
           if (param2) {
             var5 = (PacketBuffer) null;
-            ArchiveLoadStep.a(false, (PacketBuffer) null, true);
+            ArchiveLoadStep.decodeDungeonRoomState(false, (PacketBuffer) null, true);
           }
           var3_int = param1.readUnsignedByte(true);
           var4 = new DungeonTileState(var3_int);

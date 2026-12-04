@@ -48,7 +48,7 @@ final class ConnectionStage {
         RuntimeException decompiledCaughtException = null;
         try {
           var5_int = -125 % ((param0 + 63) / 57);
-          if (MusicPatch.a(param2, 1, param1, param3)) {
+          if (MusicPatch.decodeSpriteSheetFromArchive(param2, 1, param1, param3)) {
             stackIn_4_0 = DungeonWidget.createBitmapFontFromDecodedSheet(param4.getFile(5, param1, param3), 18118);
             return stackIn_4_0;
           }

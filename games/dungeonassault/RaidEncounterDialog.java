@@ -5,7 +5,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
     static int field_E;
     DungeonRaidScreen field_w;
     private DungeonTileState field_F;
-    static od field_A;
+    static FieldValidationState field_A;
     private boolean field_s;
     private int field_H;
     private int field_r;
@@ -140,20 +140,20 @@ final class RaidEncounterDialog extends DungeonModalDialog {
           this.advanceDialogAnimation((byte) -26);
         }
         DungeonAssaultScreen.drawInsetPanelShadow(23, 13, this.field_a - 46, -34 + this.field_i, 256, 32, 8, 128);
-        jc.a(this.field_i - 26, 16, 14, 1, 2, 1);
-        jc.a(-26 + this.field_i, -24 + this.field_a, 14, 1, param0 - 35, 1);
+        DecodedSpriteMetrics.a(this.field_i - 26, 16, 14, 1, 2, 1);
+        DecodedSpriteMetrics.a(-26 + this.field_i, -24 + this.field_a, 14, 1, param0 - 35, 1);
         vd.a(-16 + this.field_a, 2, -14561, 2, 8, 0);
         vd.a(this.field_a, 2, param0 ^ -14534, 2, 0, 6);
         vd.a(this.field_a, 2, param0 - 14598, 2, 0, 54);
         vd.a(-16 + this.field_a, 2, -14561, 2, 8, -16 + this.field_i);
         vd.a(this.field_a, 2, param0 ^ -14534, 2, 0, -22 + this.field_i);
-        jc.a(40, 80, 14, 1, 2, 1);
-        jc.a(40, -88 + this.field_a, 14, 1, 2, 1);
+        DecodedSpriteMetrics.a(40, 80, 14, 1, 2, 1);
+        DecodedSpriteMetrics.a(40, -88 + this.field_a, 14, 1, 2, 1);
         ReflectionCheckRequest.field_m.draw(8, 21);
         ReflectionCheckRequest.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
         QuickChatParameterType.field_e.drawFlippedVertical(23, this.field_i - 38);
         QuickChatParameterType.field_e.drawFlippedBothAxes(-39 + this.field_a, -38 + this.field_i);
-        SingleChildWidgetContainer.a(ArchiveNetworkClient.field_q, RegistrationAgreementPane.field_M, this.field_a >> 1, param0 + 1917623580, 14 + (IntrusiveNode.field_c.field_H + 36 >> 1), IntrusiveNode.field_c);
+        SingleChildWidgetContainer.drawCenteredTexturedTitle(ArchiveNetworkClient.field_q, RegistrationAgreementPane.field_M, this.field_a >> 1, param0 + 1917623580, 14 + (IntrusiveNode.field_c.field_H + 36 >> 1), IntrusiveNode.field_c);
         NormalMappedRenderTargetStack.restoreRenderTarget();
     }
 
@@ -371,7 +371,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
 
     static {
         field_E = -1;
-        field_A = new od();
+        field_A = new FieldValidationState();
         field_v = "You are charging 1 Orb of Mastery!";
     }
 }

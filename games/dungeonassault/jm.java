@@ -186,14 +186,14 @@ final class jm {
           var2_int = 0;
           var3 = param1.length();
           while (var3 > var2_int) {
-            if (jc.isAccountNameSeparator(param1.charAt(var2_int), 48)) {
+            if (DecodedSpriteMetrics.isAccountNameSeparator(param1.charAt(var2_int), 48)) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var3 > var2_int) {
-            if (jc.isAccountNameSeparator(param1.charAt(-1 + var3), -119)) {
+            if (DecodedSpriteMetrics.isAccountNameSeparator(param1.charAt(-1 + var3), -119)) {
               var3--;
               continue;
             }
@@ -212,7 +212,7 @@ final class jm {
           }
           for (var6 = var2_int; var3 > var6; var6++) {
             var7 = param1.charAt(var6);
-            if (CachedSpriteReference.a(true, (char) var7)) {
+            if (CachedSpriteReference.isPermittedDisplayNameCharacter(true, (char) var7)) {
               var8 = AsyncUrlDownload.normalizeAccountNameCharacter((byte) -69, (char) var7);
               if (0 != var8) {
                 discarded$0 = var5.append((char) var8);
@@ -239,7 +239,7 @@ final class jm {
         }
     }
 
-    final static void a(int param0) {
+    final static void sendRaidTargetSearchQuery(int param0) {
         int var1 = 0;
         if (ScrollableWidgetContainer.c(true)) {
           return;

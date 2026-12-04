@@ -52,10 +52,10 @@ public final class DungeonAssault extends NetworkGameClient {
             if (!param0) {
               if (DiskArchiveRequest.field_G == null) {
                 if (mn.field_b == -1) {
-                  if (ik.field_e != null) {
-                    ik.field_e.updateScreen(true);
+                  if (CurrentRaidView.field_e != null) {
+                    CurrentRaidView.field_e.updateScreen(true);
                     while (ProxySocketConnector.b((byte) 47)) {
-                      ik.field_e.handleScreenKeyPress();
+                      CurrentRaidView.field_e.handleScreenKeyPress();
                     }
                   }
                 } else {
@@ -120,9 +120,9 @@ public final class DungeonAssault extends NetworkGameClient {
               }
             }
           }
-          if (ik.field_e != null &&
+          if (CurrentRaidView.field_e != null &&
             mn.field_b != -1) {
-            ik.field_e.updateRaidAmbientAudio(false, 251569954);
+            CurrentRaidView.field_e.updateRaidAmbientAudio(false, 251569954);
           }
           if (param1 != -69) {
             this.updateScreensAndTransitions(true, (byte) -64);
@@ -151,7 +151,7 @@ public final class DungeonAssault extends NetworkGameClient {
             var9.field_A[2] = new Raider(2, 18);
             var9.field_A[3] = new Raider(3, 19);
             var9.setCombatMode(false, 4);
-            ik.field_e = new DungeonRaidScreen(false, var9);
+            CurrentRaidView.field_e = new DungeonRaidScreen(false, var9);
             var5 = RegistrationAgreementPane.field_Q ? 1 : 0;
             stackIn_110_0 = (!FixedPointVector3.a(false)) ? 0 : 12;
             DungeonImageButton.switchDungeonScreen(stackIn_110_0, 0, -1, var5 != 0);
@@ -181,7 +181,7 @@ public final class DungeonAssault extends NetworkGameClient {
             var10.field_A[3] = new Raider(3, 2);
             var10.setCombatMode(false, 4);
             ProxySocketConnector.d(1);
-            ik.field_e = new DungeonRaidScreen(false, var10);
+            CurrentRaidView.field_e = new DungeonRaidScreen(false, var10);
             stackIn_127_0 = (!RegistrationAgreementPane.field_Q) ? 0 : 1;
             var4Lifetime1 = stackIn_127_0;
             stackIn_131_0 = (!FixedPointVector3.a(false)) ? 0 : 12;
@@ -290,10 +290,10 @@ public final class DungeonAssault extends NetworkGameClient {
           stackIn_44_1 = (RegistrationAgreementPane.field_R != null);
           this.serviceFramework(stackIn_44_1, (byte) -74);
           if (ld.field_i) {
-            SocialContactNode.h(78);
+            SocialContactNode.initializeStartupResourceArchives(78);
             ld.field_i = false;
           }
-          mo.field_a = mo.field_a + 1;
+          RaidActionResult.field_a = RaidActionResult.field_a + 1;
           if (DeferredGamePacket.a((byte) -123)) {
             this.updateLoginFlow((byte) 2);
             if (DeferredGamePacket.a((byte) 121)) {
@@ -313,7 +313,7 @@ public final class DungeonAssault extends NetworkGameClient {
                     if (~TextTemplateVariables.field_a == ~TextTemplateVariables.field_e) {
                       var2_int = TextLayout.d(4570);
                       if (var2_int == 1) {
-                        ik.a(RichTextWidget.field_Q, 53, 0);
+                        CurrentRaidView.a(RichTextWidget.field_Q, 53, 0);
                       }
                       this.updateScreensAndTransitions(true, (byte) -69);
                     } else {
@@ -351,7 +351,7 @@ public final class DungeonAssault extends NetworkGameClient {
                     } else {
                       if (4 == var2_int) {
                         AsyncUrlDownload.field_d = true;
-                        ik.a(FixedPointVector3.field_c, 86, 0);
+                        CurrentRaidView.a(FixedPointVector3.field_c, 86, 0);
                       }
                     }
                   }
@@ -441,7 +441,7 @@ public final class DungeonAssault extends NetworkGameClient {
                   Bzip2State.field_z != 3) {
                   continue scanLoop1;
                 }
-                hi.b(1);
+                DungeonSelectionWidgets.b(1);
                 continue scanLoop1;
               }
               if (56 != hc.field_c &&
@@ -466,11 +466,11 @@ public final class DungeonAssault extends NetworkGameClient {
                 if (hc.field_c == 62) {
                   AccountRequestState.a((byte) 9);
                   var21 = new CombatState(IntHashTable.field_c, true);
-                  if (null != ik.field_e &&
-                    ik.field_e.field_Y.field_f == var21.field_f) {
-                    ik.field_e = new DungeonRaidScreen(true, var21, ik.field_e);
+                  if (null != CurrentRaidView.field_e &&
+                    CurrentRaidView.field_e.field_Y.field_f == var21.field_f) {
+                    CurrentRaidView.field_e = new DungeonRaidScreen(true, var21, CurrentRaidView.field_e);
                   } else {
-                    ik.field_e = new DungeonRaidScreen(true, var21);
+                    CurrentRaidView.field_e = new DungeonRaidScreen(true, var21);
                   }
                   DungeonImageButton.switchDungeonScreen(Bzip2State.field_z, 0, -1, false);
                   AccountNameAvailabilityValidator.field_s = false;
@@ -479,8 +479,8 @@ public final class DungeonAssault extends NetworkGameClient {
                 }
                 if (hc.field_c != 72) {
                   if (QuickChatPhraseDefinition.field_A &&
-                    null != ik.field_e &&
-                    ik.field_e.handleRaidPacket(0)) {
+                    null != CurrentRaidView.field_e &&
+                    CurrentRaidView.field_e.handleRaidPacket(0)) {
                     continue scanLoop1;
                   }
                   this.dispatchCommonPacket(true);
@@ -490,7 +490,7 @@ public final class DungeonAssault extends NetworkGameClient {
                   AccountRequestState.a((byte) 14);
                   if (QuickChatPhraseDefinition.field_A) {
                     QuickChatPhraseDefinition.field_A = false;
-                    ik.field_e.leaveRaidScreen(17158, false);
+                    CurrentRaidView.field_e.leaveRaidScreen(17158, false);
                     DungeonRoomDefinitions.field_f = true;
                   }
                 }
@@ -566,13 +566,13 @@ public final class DungeonAssault extends NetworkGameClient {
           var3 = new CrossfadingMidiPcmStream();
           var3.field_A.setChannelProgram((byte) 7, 128, 9);
           var3.field_B.setChannelProgram((byte) -120, 128, 9);
-          AccountRequestState.a(true, var3, 22050, 22050, (java.awt.Component) ((Object) AwtRasterBuffer.field_h), -126, 2048, SavedRasterState.field_A);
+          AccountRequestState.initializeGameAudioOutputs(true, var3, 22050, 22050, (java.awt.Component) ((Object) AwtRasterBuffer.field_h), -126, 2048, SavedRasterState.field_A);
           RegistrationAgreementPane.a(1.600000023841858f, 0.9200000166893005f, -7788, 0.10000000149011612f, 25.0f);
           AgeValidator.field_p = 16711680;
           Bzip2State.field_l = 128;
           HighscoreServiceReplies.field_b = 4473924;
           CachedSpriteReference.field_a = 255;
-          om.field_a = 16777215;
+          MembershipBenefitsResources.field_a = 16777215;
           LogoMeshMaterial.field_c = 16776960;
           RadialSelectorWidget.f((byte) -4);
           DungeonAssetInitialization.registerDungeonRoomTypes(0);
@@ -631,12 +631,12 @@ public final class DungeonAssault extends NetworkGameClient {
           DungeonRoomDefinitions.clearStaticReferences(7);
           KeyboardInput.resetStaticState(-129);
           sb.clearStaticReferences((byte) -88);
-          fo.clearStaticReferences((byte) -73);
+          DungeonGridAndButtonResources.clearStaticReferences((byte) -73);
           t.clearStaticReferences(-11353);
           NormalMappedRenderTargetStack.clearStaticReferences();
           NetworkGameClient.clearStaticReferences(-1);
           ClientException.clearStaticReferences(-30719);
-          GameAppletShell.a(false);
+          GameAppletShell.clearGameShellStatics(false);
           AsyncUrlDownload.clearStaticReferences((byte) 50);
           MouseInput.clearStaticReferences(16);
           MouseWheelInput.clearStaticReferences((byte) -109);
@@ -667,13 +667,13 @@ public final class DungeonAssault extends NetworkGameClient {
           ViewportSizingController.clearViewportStaticReferences((byte) -122);
           DungeonRaidScreen.clearRaidScreenGlobals(10);
           PlayerDungeonProfile.clearStaticReferences((byte) 119);
-          hi.clearStaticReferences(-113);
+          DungeonSelectionWidgets.clearStaticReferences(-113);
           ea.clearStaticReferences(0);
           ke.clearStaticReferences(-123);
           n.clearStaticReferences(3554);
           Raider.clearStaticReferences((byte) 3);
           DungeonTileState.clearStaticReferences((byte) 106);
-          jc.clearStaticReferences(0);
+          DecodedSpriteMetrics.clearStaticReferences(0);
           ua.clearStaticReferences((byte) 103);
           IntrusiveNode.clearStaticReferences(-18880);
           DungeonRoomPreviewState.clearStaticReferences(-2418);
@@ -704,7 +704,7 @@ public final class DungeonAssault extends NetworkGameClient {
           uf.clearStaticReferences(0);
           DungeonProfileState.clearStaticReferences(-94);
           CombatState.clearCombatStateGlobals(126);
-          mo.clearStaticReferences(2);
+          RaidActionResult.clearStaticReferences(2);
           ChatHistory.clearStaticReferences(true);
           jg.clearStaticReferences((byte) -126);
           BufferedRandomAccessFile.clearStaticReferences((byte) 117);
@@ -776,14 +776,14 @@ public final class DungeonAssault extends NetworkGameClient {
           TriangleMesh.clearStaticReferences((byte) 75);
           jj.clearStaticReferences((byte) 80);
           rn.clearStaticReferences(64);
-          om.clearStaticReferences(63);
+          MembershipBenefitsResources.clearStaticReferences(63);
           mn.clearStaticReferences((byte) 94);
           jl.clearStaticReferences((byte) -113);
           li.resetStaticState(false);
           WidgetTreeNode.releaseDeclaredStaticReferences(-16218);
           DualLinkHashTable.clearStaticReferences((byte) -47);
           DelegatingCanvas.clearStaticReferences((byte) 20);
-          ik.clearStaticReferences(0);
+          CurrentRaidView.clearStaticReferences(0);
           IntHashTable.clearStaticReferences((byte) -114);
           ByteStorage.clearStaticReferences((byte) 23);
           Bzip2Decompressor.clearStaticReferences();
@@ -797,13 +797,13 @@ public final class DungeonAssault extends NetworkGameClient {
           LinearSliderRenderer.clearStaticReferences(-1);
           TextLayout.clearTextLayoutStatics((byte) -24);
           UiWidget.clearStaticReferences((byte) -123);
-          InteractiveWidget.b(!param0);
+          InteractiveWidget.clearInteractiveWidgetStatics(!param0);
           SingleChildWidgetContainer.clearDeclaredStaticReferences(6);
           ResizableModalDialog.releaseDeclaredStaticReferences((byte) -10);
           ModalDialog.clearStaticReferences(param0);
           DequeWidgetContainer.clearDeclaredStaticReferences((byte) -21);
           IntrusiveDequeCursor.clearSharedDefenceLabel((byte) 113);
-          am.clearStaticReferences(30111);
+          MenuFrameState.clearStaticReferences(30111);
           VorbisFloor.clearStaticReferences();
           vb.clearStaticReferences((byte) -69);
           QuickChatPhraseDefinition.clearQuickChatPhraseStatics((byte) 93);
@@ -818,7 +818,7 @@ public final class DungeonAssault extends NetworkGameClient {
           ImageProducerRasterBuffer.clearStaticReferences(false);
           MasteryOrbTheme.clearStaticReferences(16760896);
           DisplayMode.clearStaticReferences((byte) -35);
-          OverheadDungeonViewport.c((byte) 114);
+          OverheadDungeonViewport.clearDungeonMapRendererStatics((byte) 114);
           IsometricDungeonViewport.clearViewportStaticReferences(77);
           RaidSetupAndResultsDialog.clearStaticReferences((byte) -88);
           oj.clearStaticReferences((byte) -29);
@@ -841,7 +841,7 @@ public final class DungeonAssault extends NetworkGameClient {
           StripedProgressWidget.clearStaticReferences(false);
           NameSuggestionsPanel.releaseDeclaredStaticReferences((byte) -32);
           RichTextWidget.clearDeclaredStaticReferences((byte) -106);
-          ValidationStatusIcon.f((byte) 124);
+          ValidationStatusIcon.clearLocalizationLoaderStatics((byte) 124);
           ValidationStatusWidget.clearValidationStatusStatics((byte) -89);
           CheckboxWidget.clearDeclaredStaticReferences(4935);
           TextFieldValidator.clearTextFieldValidatorStatics((byte) 19);
@@ -866,9 +866,9 @@ public final class DungeonAssault extends NetworkGameClient {
           IterableNodeHashTable.clearStaticReferences(true);
           SecondaryNodeDeque.clearStaticReferences(20);
           WeightedCacheEntry.clearStaticReferences((byte) -28);
-          StrongCacheEntry.e((byte) -78);
+          StrongCacheEntry.clearStrongCacheEntryStatics((byte) -78);
           ProxySocketConnector.clearStaticReferences(64);
-          rc.clearStaticReferences((byte) -127);
+          HostedAppletResources.clearStaticReferences((byte) -127);
           rp.clearStaticReferences((byte) -68);
           g.clearRaiderArtworkStatics(-101);
           SoundEffectVolumeSettings.clearStaticReferences(13054);
@@ -906,7 +906,7 @@ public final class DungeonAssault extends NetworkGameClient {
           ScaledAnimationFrameCache.resetStaticState((byte) 63);
           TutorialMessagePage.clearStaticReferences(194);
           ButtonGroupLink.clearButtonGroupLinkStatics(-102);
-          SaveChangesDialog.d(-121);
+          SaveChangesDialog.clearSocialListStatics(-121);
           DungeonConfirmationDialog.clearConfirmationDialogReferences(88);
           FindDragonDialog.resetStaticState((byte) 58);
           GlowingOrbAnimation.clearStaticReferences((byte) 85);
@@ -919,7 +919,7 @@ public final class DungeonAssault extends NetworkGameClient {
           EmailLoginCredentials.clearStaticReferences((byte) -115);
           PlainTextTooltip.clearStaticReferences((byte) 29);
           TextTooltip.clearTextTooltipStatics(-21);
-          IconLabelTooltip.a(!param0);
+          IconLabelTooltip.clearSpriteLoadingStatics(!param0);
           RaiderDetailsTooltip.clearDeclaredStaticReferences(18677);
           RoomDetailsTooltip.clearDeclaredStaticReferences(76);
           RoomConstructionOptionWidget.resetStaticState((byte) -66);
@@ -943,9 +943,9 @@ public final class DungeonAssault extends NetworkGameClient {
           ConfirmedEmailAvailabilityValidator.clearStaticReferences((byte) 75);
           AgeValidator.clearAgeValidatorStatics((byte) 117);
           MatchingFieldValidator.clearDeclaredStaticReferences(-15818);
-          fb.clearStaticReferences(25);
+          WidgetTransitionPhase.clearStaticReferences(25);
           TextHotspotBounds.resetStaticState(116);
-          od.clearStaticReferences((byte) 106);
+          FieldValidationState.clearStaticReferences((byte) 106);
           DebouncedFieldValidator.clearStaticReferences(-1);
           EmailValidationError.resetStaticState(1781937827);
           this.field_p = null;
@@ -1035,11 +1035,11 @@ public final class DungeonAssault extends NetworkGameClient {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          VolumeAdjustedMusicTrack.a(96);
+          VolumeAdjustedMusicTrack.closeGameAudioOutputs(96);
           if (null != RegistrationAgreementPane.field_R) {
             DungeonGridDimensions.exitFullscreen(930);
           }
-          kp.a(1);
+          kp.shutdownClientServices(1);
           if (!param0) {
             field_G = (String) null;
           }
@@ -1080,7 +1080,7 @@ public final class DungeonAssault extends NetworkGameClient {
             return;
           }
           if (!ConnectionStage.field_h) {
-            g.a(var11, 18131);
+            g.drawStartupLoadingScreen(var11, 18131);
             return;
           }
           if (param0 != 38) {
@@ -1088,7 +1088,7 @@ public final class DungeonAssault extends NetworkGameClient {
           }
           if (!hc.b(1)) {
             SocketArchiveNetworkClient.setLoadingStatus(10, 100.0f, ProgressLookupRequest.field_m);
-            g.a(var11, param0 + 18093);
+            g.drawStartupLoadingScreen(var11, param0 + 18093);
             return;
           }
           li.field_k = li.field_k + 1;
@@ -1113,7 +1113,7 @@ public final class DungeonAssault extends NetworkGameClient {
             if (ue.b((byte) -112) &&
               !DungeonGridDimensions.a((byte) 109)) {
               SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c);
-              rc.a(-126);
+              HostedAppletResources.a(-126);
             }
           } else {
             if (RegistrationAgreementPane.field_R == null) {
@@ -1132,7 +1132,7 @@ public final class DungeonAssault extends NetworkGameClient {
           var3_ref = (IntegerListNode) (ProxyAuthenticationRequiredException.field_a.beginBackward(-24172));
           if (var3_ref != null) {
             if (null == sl.field_b) {
-              ah.a(true, var3_ref.field_j);
+              ah.buildAchievementNotificationSprite(true, var3_ref.field_j);
             }
             var4_intLifetime1 = 0;
             if (40 <= ke.field_e) {
@@ -1190,7 +1190,7 @@ public final class DungeonAssault extends NetworkGameClient {
           var4 = AccountNameAvailabilityValidator.field_m[ProgressLookupRequest.field_n / 5];
           var5 = jg.field_c[ProgressLookupRequest.field_n / 5];
           if (RaiderSelectionWidget.field_S != -1) {
-            var6 = (int)((3.0 + Math.cos((double)((float)mo.field_a / 20.0f))) * 64.0);
+            var6 = (int)((3.0 + Math.cos((double)((float)RaidActionResult.field_a / 20.0f))) * 64.0);
             var5.drawAdditive(RaiderSelectionWidget.field_S, SpriteAnimation.field_h, var6);
             var4.draw(RaiderSelectionWidget.field_S, SpriteAnimation.field_h);
           }

@@ -15,7 +15,7 @@ final class RaidPartySelectionState {
         QuickChatParameterType[] var5;
         var4 = DungeonAssault.field_K;
         if (param0 <= 75) {
-          RaidPartySelectionState.a(12, 55, 102);
+          RaidPartySelectionState.getMenuChoiceWidth(12, 55, 102);
         }
         var5 = QuickChatParameterType.listQuickChatParameterTypes(65280);
         var2 = var5;
@@ -27,7 +27,7 @@ final class RaidPartySelectionState {
         return null;
     }
 
-    final static ResourceArchive a(boolean param0, boolean param1, int param2, byte param3, int param4) {
+    final static ResourceArchive openStartupResourceArchive(boolean param0, boolean param1, int param2, byte param3, int param4) {
         if (param3 != -31) {
           field_e = (String[]) null;
         }
@@ -36,7 +36,7 @@ final class RaidPartySelectionState {
 
     public static void clearStaticReferences(boolean param0) {
         if (!param0) {
-          RaidPartySelectionState.a(-11, -87, -69);
+          RaidPartySelectionState.getMenuChoiceWidth(-11, -87, -69);
         }
         field_a = null;
         field_e = null;
@@ -45,10 +45,10 @@ final class RaidPartySelectionState {
         field_b = null;
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int getMenuChoiceWidth(int param0, int param1, int param2) {
         int var3 = TextLineMetrics.field_f[param2][param0];
         if (param1 != 380) {
-          RaidPartySelectionState.a(false, false, 41, (byte) -8, 52);
+          RaidPartySelectionState.openStartupResourceArchive(false, false, 41, (byte) -8, 52);
         }
         if (ke.a(param1 ^ 280, var3)) {
           return 380;

@@ -57,12 +57,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final od getValidationStatus(String param0, int param1) {
+    final FieldValidationState getValidationStatus(String param0, int param1) {
         FieldValidator var3 = null;
         int var3_int = 0;
         RuntimeException var3_ref = null;
-        od stackIn_5_0 = null;
-        od stackIn_9_0 = null;
+        FieldValidationState stackIn_5_0 = null;
+        FieldValidationState stackIn_9_0 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;

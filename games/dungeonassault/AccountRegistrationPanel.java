@@ -20,7 +20,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         if (param0 > -107) {
           field_P = (int[]) null;
         }
-        return om.isAppletStartupMarkerSet(DebouncedFieldValidator.c(true), 2);
+        return MembershipBenefitsResources.isAppletStartupMarkerSet(DebouncedFieldValidator.c(true), 2);
     }
 
     private final String getLinkCloseMarkup(byte param0) {
@@ -554,7 +554,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private final boolean isFieldReadyForRegistration(int param0, FieldValidatorProvider param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        od var4 = null;
+        FieldValidationState var4 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;

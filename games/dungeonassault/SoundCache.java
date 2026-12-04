@@ -365,7 +365,7 @@ final class SoundCache {
         }
     }
 
-    final static TutorialMessagePage[] a(int param0, String[][] param1) {
+    final static TutorialMessagePage[] buildTutorialMessagePages(int param0, String[][] param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

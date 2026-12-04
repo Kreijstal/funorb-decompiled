@@ -169,9 +169,9 @@ class RichTextWidget extends InteractiveWidget {
               DungeonRoomType.field_B.writeByte(6, 14);
               DungeonRoomType.field_B.writeByte(6, MatchingFieldValidator.field_n.getLoginRequestType(-110).field_c);
               op.a(0, -1);
-              VerticalScrollbar.field_A = ik.field_b;
+              VerticalScrollbar.field_A = CurrentRaidView.field_b;
             }
-            if (VerticalScrollbar.field_A == ik.field_b &&
+            if (VerticalScrollbar.field_A == CurrentRaidView.field_b &&
               DraggableWidgetContainer.a(-12929, 1)) {
               var6_int = IntHashTable.field_c.readUnsignedByte(true);
               if (var6_int != 0) {

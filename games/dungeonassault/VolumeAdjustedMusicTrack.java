@@ -10,7 +10,7 @@ final class VolumeAdjustedMusicTrack {
     MusicTrack field_b;
     int field_f;
 
-    final static void a(int param0) {
+    final static void closeGameAudioOutputs(int param0) {
         if (param0 != 96) {
           return;
         }
@@ -62,7 +62,7 @@ final class VolumeAdjustedMusicTrack {
             stackIn_4_0 = null;
             return (BinaryBitmapFont) (stackIn_4_0);
           }
-          var2 = new BinaryBitmapFont(param0, MusicPatchPcmStream.field_t, RichTextLayout.field_g, jc.field_f, DialControlRenderer.field_k, ub.field_q);
+          var2 = new BinaryBitmapFont(param0, MusicPatchPcmStream.field_t, RichTextLayout.field_g, DecodedSpriteMetrics.field_f, DialControlRenderer.field_k, ub.field_q);
           sb.a(500);
           stackIn_6_0 = var2;
           return stackIn_6_0;

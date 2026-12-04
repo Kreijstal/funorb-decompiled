@@ -138,11 +138,11 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
           stackIn_8_0 = (var3 != 0) ? 0 : 1;
           var3 = stackIn_8_0;
         }
-        SoftwareRasterizer.setClip(0, 0, 640, am.field_a.field_G + var2 - 12);
-        am.field_a.draw(-(am.field_a.field_E / 2) + 320, var2);
+        SoftwareRasterizer.setClip(0, 0, 640, MenuFrameState.field_a.field_G + var2 - 12);
+        MenuFrameState.field_a.draw(-(MenuFrameState.field_a.field_E / 2) + 320, var2);
         SoftwareRasterizer.resetClip();
         SaveChangesDialog.field_n.drawOpaque(321 - SaveChangesDialog.field_n.field_E / 2, 60 + var2);
-        SaveChangesDialog.field_x.draw(320 - SaveChangesDialog.field_x.field_E / 2, am.field_a.field_G + (var2 - 28));
+        SaveChangesDialog.field_x.draw(320 - SaveChangesDialog.field_x.field_E / 2, MenuFrameState.field_a.field_G + (var2 - 28));
         var4Lifetime1 = -51 / ((41 - param0) / 63);
         SoftwareRasterizer.fillRectangleAlpha(37 + this.field_k, 57 + this.field_j, 155, 158, 65793, 64);
         super.drawDialog(-64);
@@ -372,7 +372,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
             if (DungeonProfileState.field_d.field_a[var2] != null) {
               DungeonProfileState.field_d.field_a[var2].field_b.drawAnimation(60, var6 + 6, (byte) 102, var5 + 6, 60);
               DungeonAssaultScreen.drawRaiderStatusIndicators(72 + (var5 - 4), -4 + (var6 + 72), 3, DungeonProfileState.field_d.field_a[var2], 0);
-              var7 = (int)(64.0 * (ProceduralTextureGenerator.sampleOctaveNoise2D(mo.field_a, 10273 * var2, 0.015625) + 2.0));
+              var7 = (int)(64.0 * (ProceduralTextureGenerator.sampleOctaveNoise2D(RaidActionResult.field_a, 10273 * var2, 0.015625) + 2.0));
               if (var7 < 0) {
                 var7 = 0;
               }
@@ -441,7 +441,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
         if (param0 != 37) {
           return;
         }
-        SingleChildWidgetContainer.a(WidgetStyle.field_i, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (IntrusiveNode.field_c.field_H + 36 >> 1) + 7, IntrusiveNode.field_c);
+        SingleChildWidgetContainer.drawCenteredTexturedTitle(WidgetStyle.field_i, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (IntrusiveNode.field_c.field_H + 36 >> 1) + 7, IntrusiveNode.field_c);
         this.drawRaidPartySlotFrames((byte) -123);
         SoftwareRasterizer.fillRectangle(44, 64, 141, 53, 65793);
         rp.drawBeveledPanelBorder(4, 133, (byte) 108, 48, 45, DialogMessagePane.field_S, 68);

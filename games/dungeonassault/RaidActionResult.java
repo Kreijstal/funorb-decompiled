@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class mo {
+final class RaidActionResult {
     static int field_e;
     PacketBuffer field_c;
     static int field_a;
@@ -13,7 +13,7 @@ final class mo {
     static String field_f;
     static String field_d;
 
-    final static boolean b(int param0) {
+    final static boolean isReflectionCheckReadyToReply(int param0) {
         int var2 = 0;
         ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
@@ -197,7 +197,7 @@ final class mo {
         }
     }
 
-    mo(int param0, PacketBuffer param1) {
+    RaidActionResult(int param0, PacketBuffer param1) {
         try {
           this.field_c = param1;
         } catch (RuntimeException runtimeException) {
@@ -216,7 +216,7 @@ final class mo {
         field_d = null;
     }
 
-    mo(int param0, int param1) {
+    RaidActionResult(int param0, int param1) {
         this(param0, new PacketBuffer(2));
         this.field_c.writeShort(param1, -116);
     }

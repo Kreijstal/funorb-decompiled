@@ -153,7 +153,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
                 }
                 if (this.field_n[var2_int] > 256) {
                   this.field_n[var2_int] = 256;
-                  if ((3 & mo.field_a) == 0 &&
+                  if ((3 & RaidActionResult.field_a) == 0 &&
                     null != this.field_v[var2_int]) {
                     var3 = this.field_v[var2_int];
                     var4 = 0;
@@ -179,8 +179,8 @@ final class IsometricDungeonViewport implements DungeonViewport {
             boolean decompiledFrameRemainder0 = true;
             boolean decompiledFrameCompleted1 = true;
             if (stackIn_28_0 != 0 &&
-              this.field_s + 160 > mo.field_a) {
-              var2_int = mo.field_a - this.field_s;
+              this.field_s + 160 > RaidActionResult.field_a) {
+              var2_int = RaidActionResult.field_a - this.field_s;
               if (16 <= var2_int) {
                 if (var2_int >= 72) {
                   stackIn_39_0 = -(2 * var2_int) + 400;
@@ -546,7 +546,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
     public final void startRoomTransition(byte param0) {
         try {
           int var2_int = -126 / ((4 - param0) / 45);
-          this.field_s = mo.field_a;
+          this.field_s = RaidActionResult.field_a;
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "lj.H(" + param0 + ')');
         }
@@ -722,7 +722,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
               var6_int = (192 + ((var10Lifetime2 & 16711680) >> 18)) * var9Lifetime1 / 255;
               var7 = var9Lifetime1 * ((var10Lifetime2 >> 10 & 63) + 192) / 255;
               if (this.field_s != -1) {
-                var11Lifetime3 = mo.field_a - this.field_s;
+                var11Lifetime3 = RaidActionResult.field_a - this.field_s;
                 if (var11Lifetime3 < 200) {
                   if (var11Lifetime3 >= 16) {
                     if (72 > var11Lifetime3) {
@@ -1595,7 +1595,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
           } else {
             var3_int = 256;
           }
-          var3_int = (int)((double)var3_int + 48.0 * ProceduralTextureGenerator.sampleOctaveNoise2D(param1, mo.field_a, 0.03125));
+          var3_int = (int)((double)var3_int + 48.0 * ProceduralTextureGenerator.sampleOctaveNoise2D(param1, RaidActionResult.field_a, 0.03125));
           if (param0 > -1) {
             this.field_n = (int[]) null;
           }

@@ -144,7 +144,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
         }
         if (var12 != 0) {
           var10 = var10 + DungeonOverviewScreen.field_v.field_H;
-          DungeonOverviewScreen.field_v.drawCentred(od.field_a, param1 >> 1, var10, 16744448, -1);
+          DungeonOverviewScreen.field_v.drawCentred(FieldValidationState.field_a, param1 >> 1, var10, 16744448, -1);
           var10 = var10 + DungeonOverviewScreen.field_v.field_H;
         }
         if (this.field_k.field_s != -1) {
@@ -301,7 +301,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
           PlayerDungeonProfile.a(param16, param19, param20, 2);
           DungeonMusicAndMenuResources.a(param12, 25570, param9, param5, param15);
           PackedBitSet.setLayoutCenter((byte) -66, param3, param13);
-          PcmOutputWorker.a(param11, (byte) -40, param18, param1, param6, param0);
+          PcmOutputWorker.configureMenuChoiceFrames(param11, (byte) -40, param18, param1, param6, param0);
           if (param14 <= 108) {
             field_l = (String) null;
           }

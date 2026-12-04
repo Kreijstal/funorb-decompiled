@@ -11,7 +11,7 @@ final class SocialContactNode extends WidgetTreeNode {
     int field_Ib;
     static String[] field_Gb;
 
-    final static void a(int param0, TutorialMessagePage param1, int param2, int param3) {
+    final static void drawTutorialMessagePage(int param0, TutorialMessagePage param1, int param2, int param3) {
         int var7 = 0;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -63,7 +63,7 @@ final class SocialContactNode extends WidgetTreeNode {
         super(0L, (WidgetTreeNode) null);
     }
 
-    final static void h(int param0) {
+    final static void initializeStartupResourceArchives(int param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (PacketBuffer.field_k != null) {

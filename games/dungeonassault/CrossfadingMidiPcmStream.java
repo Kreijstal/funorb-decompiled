@@ -401,7 +401,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         }
     }
 
-    final void b(byte param0) {
+    final void stopMusicPlayback(byte param0) {
         if (null != this.field_o) {
           this.field_A.stopPlayback(param0 - 131);
         }
@@ -410,7 +410,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         }
         this.field_o = null;
         if (param0 != 52) {
-          this.b((byte) 51);
+          this.stopMusicPlayback((byte) 51);
         }
         this.field_x = null;
     }

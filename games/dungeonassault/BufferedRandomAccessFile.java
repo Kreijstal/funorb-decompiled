@@ -19,7 +19,7 @@ final class BufferedRandomAccessFile {
     private byte[] field_o;
     static java.lang.reflect.Method field_e;
     static String[] field_m;
-    static od field_g;
+    static FieldValidationState field_g;
 
     final void close(byte param0) throws IOException {
         this.flush((byte) -117);
@@ -124,7 +124,7 @@ final class BufferedRandomAccessFile {
               var10.fillRect(2 + param4 * 3, 2, 300 - param4 * 3, 30);
               var10.setFont(AccountCreationFlow.field_a);
               if (param3 != 105) {
-                field_g = (od) null;
+                field_g = (FieldValidationState) null;
               }
               var10.setColor(java.awt.Color.white);
               var10.drawString(param0, (304 - param0.length() * 6) / 2, 22);
@@ -634,6 +634,6 @@ final class BufferedRandomAccessFile {
         } catch (NoSuchMethodException noSuchMethodException) {
           field_h = null;
         }
-        field_g = new od();
+        field_g = new FieldValidationState();
     }
 }

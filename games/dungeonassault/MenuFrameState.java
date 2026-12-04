@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class am {
+final class MenuFrameState {
     static int field_e;
     static DungeonImageButton field_f;
     static int field_d;
@@ -13,7 +13,7 @@ final class am {
     final static void b(int param0) {
         if (param0 <= 34) {
           StringBuilder var2 = (StringBuilder) null;
-          am.resizeBuilderWithPadding((StringBuilder) null, 'ﾍ', -124, false);
+          MenuFrameState.resizeBuilderWithPadding((StringBuilder) null, 'ﾍ', -124, false);
         }
     }
 
@@ -21,7 +21,7 @@ final class am {
         field_a = null;
         field_f = null;
         if (param0 != 30111) {
-          am.b(93);
+          MenuFrameState.b(93);
           field_b = null;
           return;
         }

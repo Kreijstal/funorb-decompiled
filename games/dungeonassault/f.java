@@ -38,8 +38,8 @@ final class f {
         if (param2 == 1) {
           if (ArchiveLoadQueue.field_h <= param0 &&
             param0 < ArchiveLoadQueue.field_h + MouseWheelInput.field_g.field_y &&
-            param1 >= fo.field_b) {
-            if (fo.field_b + MouseWheelInput.field_g.field_v > param1) {
+            param1 >= DungeonGridAndButtonResources.field_b) {
+            if (DungeonGridAndButtonResources.field_b + MouseWheelInput.field_g.field_v > param1) {
               return 0;
             }
             if (param0 < EditableTextField.field_T) {
@@ -81,8 +81,8 @@ final class f {
             }
             return -1;
           }
-          if (param1 >= fo.field_b &&
-            fo.field_b + MouseWheelInput.field_g.field_v > param1) {
+          if (param1 >= DungeonGridAndButtonResources.field_b &&
+            DungeonGridAndButtonResources.field_b + MouseWheelInput.field_g.field_v > param1) {
             return 0;
           }
         }

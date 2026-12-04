@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jc {
+final class DecodedSpriteMetrics {
     static java.awt.Color field_d;
     static String field_b;
     static int[] field_f;

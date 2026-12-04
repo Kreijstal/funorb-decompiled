@@ -88,7 +88,7 @@ final class ResourceArchive {
         DefaultTextWidgetRenderer.field_b = WeightedLruCache.getClientTicksPerSecond(1) * param3 / 1000;
         DungeonRoomType.preloadStartupLogoAudio((byte) -125, param1);
         DungeonAssetInitialization.loadStartupLogoMeshesAndMaterials(31913, param1);
-        ob.a((byte) -53, param1);
+        ob.loadStartupLogoFinalFrame((byte) -53, param1);
         InteractiveWidget.initializeLogoSpecularLookup((byte) 65);
         DungeonStatAllocationDialog.buildStartupLogoGlow((byte) -117);
         if (param0 >= -67) {

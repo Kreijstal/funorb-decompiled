@@ -200,7 +200,7 @@ final class SectorCacheStore {
         }
     }
 
-    final static LoginIdentifier a(byte param0) {
+    final static LoginIdentifier getRememberedAccountIdentifier(byte param0) {
         String var1 = EmailLoginCredentials.c(param0 - 29335);
         if (var1 != null &&
           !(0 > var1.indexOf('@'))) {

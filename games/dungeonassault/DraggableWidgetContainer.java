@@ -224,8 +224,8 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if (param0 != 0) {
             field_F = (IntrusiveDeque) null;
           }
-          if (MusicPatch.a(param3, 1, param1, param2)) {
-            return fo.buildDecodedOpaqueSprites(0);
+          if (MusicPatch.decodeSpriteSheetFromArchive(param3, 1, param1, param2)) {
+            return DungeonGridAndButtonResources.buildDecodedOpaqueSprites(0);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -249,7 +249,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         if (param0 != 100) {
           return;
         }
-        jm.a(param0 ^ -17601);
+        jm.sendRaidTargetSearchQuery(param0 ^ -17601);
     }
 
     final static boolean a(int param0, int param1) {

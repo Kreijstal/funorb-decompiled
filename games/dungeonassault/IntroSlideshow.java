@@ -190,7 +190,7 @@ final class IntroSlideshow {
 
     final static void a(int param0, int param1, int param2, int param3) {
         LogoMeshMaterial.field_c = param2;
-        om.field_a = param0;
+        MembershipBenefitsResources.field_a = param0;
         AgeValidator.field_p = param3;
         if (param1 > -35) {
           field_v = (String) null;
