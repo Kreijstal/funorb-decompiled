@@ -140,7 +140,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             this.field_hb = (BitmapFont) null;
           }
           if (!this.field_ib) {
-            eea.a((byte) 127, "tochangedisplayname.ws", nia.d(-31768));
+            eea.a((byte) 127, "tochangedisplayname.ws", CreatureFeedingTutorialLesson.d(-31768));
             return;
           }
           ep.a(3, 8192);

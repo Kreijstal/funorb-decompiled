@@ -60,10 +60,10 @@ final class fa extends TileEffect {
           }
           stackIn_7_0 = MoveInfoPanel.field_e;
           stackIn_8_1 = (param0) && (!eda.field_j);
-          ((UiComponent) (Object) stackIn_7_0).a(stackIn_8_1, 7802);
+          ((UiComponent) (Object) stackIn_7_0).drawComponentTree(stackIn_8_1, 7802);
           stackIn_11_0 = FullHealSpecial.field_r;
           stackIn_12_1 = (param0) && (!eda.field_j);
-          ((UiComponent) (Object) stackIn_11_0).a(stackIn_12_1, 7802);
+          ((UiComponent) (Object) stackIn_11_0).drawComponentTree(stackIn_12_1, 7802);
         }
         if (ld.field_p > 0) {
           if (nda.field_l != null) {
@@ -71,10 +71,10 @@ final class fa extends TileEffect {
           }
           stackIn_36_0 = DisableMoveSlotEffect.field_i;
           stackIn_37_1 = (param0) && (!w.field_e);
-          ((UiComponent) (Object) stackIn_36_0).a(stackIn_37_1, 7802);
+          ((UiComponent) (Object) stackIn_36_0).drawComponentTree(stackIn_37_1, 7802);
           stackIn_40_0 = ho.field_g;
           stackIn_41_1 = (param0) && (!w.field_e);
-          ((UiComponent) (Object) stackIn_40_0).a(stackIn_41_1, 7802);
+          ((UiComponent) (Object) stackIn_40_0).drawComponentTree(stackIn_41_1, 7802);
         } else {
           if (0 < dja.field_m) {
             if (nda.field_l != null) {
@@ -82,10 +82,10 @@ final class fa extends TileEffect {
             }
             stackIn_21_0 = DisableMoveSlotEffect.field_i;
             stackIn_22_1 = (param0) && (!w.field_e);
-            ((UiComponent) (Object) stackIn_21_0).a(stackIn_22_1, 7802);
+            ((UiComponent) (Object) stackIn_21_0).drawComponentTree(stackIn_22_1, 7802);
             stackIn_25_0 = ho.field_g;
             stackIn_26_1 = (param0) && (!w.field_e);
-            ((UiComponent) (Object) stackIn_25_0).a(stackIn_26_1, 7802);
+            ((UiComponent) (Object) stackIn_25_0).drawComponentTree(stackIn_26_1, 7802);
             db.b(122);
             if (param1 == 26443) {
               return;

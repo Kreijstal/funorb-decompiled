@@ -40,7 +40,7 @@ abstract class IndexedSpriteState {
         lr.field_k[1] = BoundedRandomAccessFile.field_a;
         lr.field_k[7] = nha.field_b;
         lr.field_k[9] = ul.field_o;
-        lr.field_k[4] = wa.field_l;
+        lr.field_k[4] = WelcomeTutorialLesson.field_l;
         lr.field_k[20] = HomingMissileSpecial.field_q;
         lr.field_k[0] = dj.field_a;
     }

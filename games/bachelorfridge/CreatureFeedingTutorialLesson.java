@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nia extends lw {
+final class CreatureFeedingTutorialLesson extends TutorialLesson {
     static Sprite[] field_l;
     static AudioOutput field_m;
 
@@ -62,27 +62,27 @@ final class nia extends lw {
         return var2Lifetime1;
     }
 
-    final void a(int param0, byte param1) {
+    final void handleTutorialEvent(int param0, byte param1) {
         if (this.field_e == 0 &&
           param0 == 35) {
-          this.b(1);
-          this.c(100);
+          this.recordTutorialStep(1);
+          this.showTutorialTip(100);
           DateInputWidget.field_I = true;
         } else {
           if (param0 == 11) {
             if (0 == this.field_e) {
               return;
             }
-            this.b(param1 ^ 72);
-            this.b((byte) 112);
+            this.recordTutorialStep(param1 ^ 72);
+            this.hideTutorialTip((byte) 112);
             if (um.a(true) &&
-              this.c((byte) 95)) {
+              this.isLessonComplete((byte) 95)) {
               ShieldSpecial.b(param1 + 23548);
             }
           }
         }
         if (param1 != 73) {
-          nia.d(124);
+          CreatureFeedingTutorialLesson.d(124);
         }
     }
 
@@ -96,13 +96,13 @@ final class nia extends lw {
         return (java.applet.Applet) ((Object) DropTargetWidgetContainer.field_C);
     }
 
-    final void a(byte param0) {
+    final void drawTutorialHighlights(byte param0) {
         int var2 = (int)((1.0 - Math.cos((double)(4 * ResourceArchive.field_b) * 3.141592653589793 / 100.0)) * 256.0);
         if (this.field_e == 1) {
           vg.a(sia.field_j, 9280, 22997, 37000, var2 + 4096, 1760, var2 + 4096, sia.field_j.field_o << 3, sia.field_j.field_n << 3);
         }
         if (param0 < 103) {
-          this.a(8);
+          this.resetLessonProgress(8);
         }
     }
 
@@ -110,17 +110,17 @@ final class nia extends lw {
         field_l = null;
         field_m = null;
         if (param0) {
-          nia.a(-47, true);
+          CreatureFeedingTutorialLesson.a(-47, true);
         }
     }
 
-    nia() {
+    CreatureFeedingTutorialLesson() {
         super(true, new String[]{md.field_m, HomingMissileSpecial.field_p}, PizzaArenaTheme.field_j);
         this.field_c = new int[][]{new int[]{320, 400}, new int[]{320, 390}};
     }
 
-    final void a(int param0) {
-        this.c(109);
+    final void resetLessonProgress(int param0) {
+        this.showTutorialTip(109);
         int var2 = -103 / ((59 - param0) / 33);
     }
 
@@ -138,7 +138,7 @@ final class nia extends lw {
           var1_int = (SetFriendlyEffect.a(false, 16777088) - SetFriendlyEffect.a(false, 16711680)) / 50;
           var2 = (UiNode.a(-6, 16777088) - UiNode.a(-127, 16711680)) / 50;
           if (param0 < 16) {
-            nia.a(120, true);
+            CreatureFeedingTutorialLesson.a(120, true);
           }
           var3 = (lda.a(16777088, (byte) -36) - lda.a(16711680, (byte) -45)) / 50;
           for (var4 = 0; var4 < 50; var4++) {

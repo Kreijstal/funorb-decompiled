@@ -172,7 +172,7 @@ final class vla extends mv {
           if (!MoveOrder.field_k) {
             return;
           }
-          fo.field_a.a(19842, param3);
+          fo.field_a.updateComponentTreeInput(19842, param3);
           var4 = da.field_d.g(-16360) ? 1 : 0;
           if (lf.field_c != 0 &&
             var4 == 0) {
@@ -183,7 +183,7 @@ final class vla extends mv {
             da.field_d.a(param2, 30091, param1);
           }
           if (var4 != 0) {
-            fo.field_a.a(19842, param3);
+            fo.field_a.updateComponentTreeInput(19842, param3);
           }
           var5 = da.field_d.b(false) + da.field_d.field_D;
           if (var5 > 640) {
@@ -201,7 +201,7 @@ final class vla extends mv {
         if (!MoveOrder.field_k) {
           return;
         }
-        fo.field_a.a(19842, param3);
+        fo.field_a.updateComponentTreeInput(19842, param3);
         var4Lifetime1 = da.field_d.g(-16360) ? 1 : 0;
         if (lf.field_c != 0 &&
           var4Lifetime1 == 0) {
@@ -210,7 +210,7 @@ final class vla extends mv {
         }
         if (!param3) {
           if (var4Lifetime1 != 0) {
-            fo.field_a.a(19842, param3);
+            fo.field_a.updateComponentTreeInput(19842, param3);
             var5Lifetime1 = da.field_d.b(false) + da.field_d.field_D;
             if (var5Lifetime1 > 640) {
               FullHealAnimation.field_x = FullHealAnimation.field_x + 5;
@@ -225,7 +225,7 @@ final class vla extends mv {
         } else {
           da.field_d.a(param2, 30091, param1);
           if (var4Lifetime1 != 0) {
-            fo.field_a.a(19842, param3);
+            fo.field_a.updateComponentTreeInput(19842, param3);
           }
         }
         var5Lifetime2 = da.field_d.b(false) + da.field_d.field_D;

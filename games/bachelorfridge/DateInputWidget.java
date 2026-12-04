@@ -76,7 +76,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
             return;
           }
           if (var3 != 2) {
-            SpiltMilkEvent.a(1, "A1: " + nia.d((byte) -108), (Throwable) null);
+            SpiltMilkEvent.a(1, "A1: " + CreatureFeedingTutorialLesson.d((byte) -108), (Throwable) null);
             vc.a((byte) -115);
             return;
           }

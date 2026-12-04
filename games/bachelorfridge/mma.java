@@ -42,7 +42,7 @@ final class mma {
             }
             if (ColorRowCache.field_a == rga.field_c) {
               if (!param3) {
-                uaa.field_f = li.a(26130, false, param4, param1);
+                uaa.field_f = FridgeFoodTutorialLesson.a(26130, false, param4, param1);
               } else {
                 var10 = (String) null;
                 uaa.field_f = ov.a(DefaultWidgetRenderer.field_a, false, (String) null, param1, (byte) 94);
@@ -133,33 +133,33 @@ final class mma {
                   AirstrikeSpecial.field_q[var8] = BrickPatternOperator.field_m.readByte(true);
                 }
               }
-              cha.field_l = BrickPatternOperator.field_m.readString(-107);
-              var12 = (CharSequence) ((Object) cha.field_l);
+              CreatureViewerTutorialLesson.field_l = BrickPatternOperator.field_m.readString(-107);
+              var12 = (CharSequence) ((Object) CreatureViewerTutorialLesson.field_l);
               JaggrabDownloader.field_a = HomingMissileSpecial.a(0, var12);
               rja.field_o = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               ColorRowCache.field_a = Crc32Table.field_a;
               if (uaa.field_f.a((byte) -106) == bs.field_g) {
-                DiskCacheRequest.field_u.rememberLoginMethod(94, nia.d(-31768));
+                DiskCacheRequest.field_u.rememberLoginMethod(94, CreatureFeedingTutorialLesson.d(-31768));
               } else {
                 if (uaa.field_f.a((byte) -106) == DisableAnimation.field_x) {
-                  FlirtAnimation.field_x.rememberLoginMethod(103, nia.d(-31768));
+                  FlirtAnimation.field_x.rememberLoginMethod(103, CreatureFeedingTutorialLesson.d(-31768));
                 }
               }
               DiskCacheRequest.field_x = false;
               if (var11 != null) {
-                hp.writeAppletSettingsCookie(nia.d(-31768), var11, 3);
+                hp.writeAppletSettingsCookie(CreatureFeedingTutorialLesson.d(-31768), var11, 3);
               }
               if (ProxySocketConnector.field_f <= 0 &&
                 !FlirtAnimation.field_y) {
                 try {
-                  JavaScriptBridge.callWithoutArguments(nia.d(-31768), "unzap", (byte) 64);
+                  JavaScriptBridge.callWithoutArguments(CreatureFeedingTutorialLesson.d(-31768), "unzap", (byte) 64);
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(nia.d(-31768), "zap", new Object[]{FullHealAnimation.decodeBase37DisplayName(DefaultWidgetRenderer.field_a, 48)}, (byte) 73);
+                  JavaScriptBridge.callWithArguments(CreatureFeedingTutorialLesson.d(-31768), "zap", new Object[]{FullHealAnimation.decodeBase37DisplayName(DefaultWidgetRenderer.field_a, 48)}, (byte) 73);
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

@@ -263,7 +263,7 @@ final class WidgetRenderStyle {
         }
     }
 
-    final void drawStyledWidget(int param0, wd param1, UiWidget param2, int param3, int param4) {
+    final void drawStyledWidget(int param0, WidgetStyle param1, UiWidget param2, int param3, int param4) {
         BitmapFont stackIn_21_0 = null;
         String stackIn_21_1 = null;
         int stackIn_22_2 = 0;
@@ -379,7 +379,7 @@ final class WidgetRenderStyle {
         return this;
     }
 
-    final void applyStyleTo(wd param0, int param1, UiWidget param2, byte param3, WidgetRenderStyle param4, int param5) {
+    final void applyStyleTo(WidgetStyle param0, int param1, UiWidget param2, byte param3, WidgetRenderStyle param4, int param5) {
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;
@@ -533,10 +533,10 @@ final class WidgetRenderStyle {
         RuntimeException var2 = null;
         var3 = BachelorFridge.field_y;
         try {
-          var4 = (gea) (wd.field_t.beginForward((byte) 90));
+          var4 = (gea) (WidgetStyle.field_t.beginForward((byte) 90));
           while (var4 != null) {
             JaggrabDownloader.a(var4, 5, param0);
-            var4 = (gea) (wd.field_t.nextForward(0));
+            var4 = (gea) (WidgetStyle.field_t.nextForward(0));
           }
           if (param1 != -16482) {
             return;

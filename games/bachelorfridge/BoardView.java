@@ -70,26 +70,26 @@ final class BoardView {
         int var3_int = this.field_i.field_L >> 2;
         int var4 = this.field_v[this.field_i.field_L % 128 < 64 ? this.field_i.field_L % 128 : 127 - this.field_i.field_L % 128];
         int var5 = 255;
-        var3_int = lw.a(5, param1.field_c + 64, var4, -1 + param1.field_a, 128 + param1.field_c, 12175, var3_int, param1.field_a + 32, var5);
-        var3_int = lw.a(5, 128 + param1.field_c, var4, 32 + param1.field_a, param1.field_c + 64, 12175, var3_int, param1.field_a + 64, var5);
-        var3_int = lw.a(5, 64 + param1.field_c, var4, param1.field_a + 64, param1.field_c, 12175, var3_int, param1.field_a + 32, var5);
-        var3_int = lw.a(5, param1.field_c, var4, param1.field_a + 32, param1.field_c + 64, 12175, var3_int, param1.field_a, var5);
-        var3_int = lw.a(5, 64 + param1.field_c, var4, 1 + (-1 + param1.field_a), -1 + param1.field_c + 128, param0 - 13268, var3_int, param1.field_a + 32, var5);
+        var3_int = TutorialLesson.drawDashedLine(5, param1.field_c + 64, var4, -1 + param1.field_a, 128 + param1.field_c, 12175, var3_int, param1.field_a + 32, var5);
+        var3_int = TutorialLesson.drawDashedLine(5, 128 + param1.field_c, var4, 32 + param1.field_a, param1.field_c + 64, 12175, var3_int, param1.field_a + 64, var5);
+        var3_int = TutorialLesson.drawDashedLine(5, 64 + param1.field_c, var4, param1.field_a + 64, param1.field_c, 12175, var3_int, param1.field_a + 32, var5);
+        var3_int = TutorialLesson.drawDashedLine(5, param1.field_c, var4, param1.field_a + 32, param1.field_c + 64, 12175, var3_int, param1.field_a, var5);
+        var3_int = TutorialLesson.drawDashedLine(5, 64 + param1.field_c, var4, 1 + (-1 + param1.field_a), -1 + param1.field_c + 128, param0 - 13268, var3_int, param1.field_a + 32, var5);
         var3_int += 2;
-        var3_int = lw.a(5, -1 + (param1.field_c + 128), var4, param1.field_a + 32, param1.field_c + 64, 12175, var3_int, -1 + param1.field_a + 64, var5);
-        var3_int = lw.a(5, 64 + param1.field_c, var4, 64 + (param1.field_a - 1), 1 + param1.field_c, param0 ^ 19692, var3_int, param1.field_a + 32, var5);
+        var3_int = TutorialLesson.drawDashedLine(5, -1 + (param1.field_c + 128), var4, param1.field_a + 32, param1.field_c + 64, 12175, var3_int, -1 + param1.field_a + 64, var5);
+        var3_int = TutorialLesson.drawDashedLine(5, 64 + param1.field_c, var4, 64 + (param1.field_a - 1), 1 + param1.field_c, param0 ^ 19692, var3_int, param1.field_a + 32, var5);
         var3_int += 2;
-        var3_int = lw.a(5, param1.field_c + 1, var4, param1.field_a + 32, 64 + param1.field_c, 12175, var3_int, 1 + param1.field_a, var5);
-        var3_int = lw.a(5, 64 + param1.field_c, var4, -1 + param1.field_a + 2, -2 + (128 + param1.field_c), param0 ^ 19692, var3_int, 32 + param1.field_a, var5);
+        var3_int = TutorialLesson.drawDashedLine(5, param1.field_c + 1, var4, param1.field_a + 32, 64 + param1.field_c, 12175, var3_int, 1 + param1.field_a, var5);
+        var3_int = TutorialLesson.drawDashedLine(5, 64 + param1.field_c, var4, -1 + param1.field_a + 2, -2 + (128 + param1.field_c), param0 ^ 19692, var3_int, 32 + param1.field_a, var5);
         var3_int += 4;
-        var3_int = lw.a(5, 128 + param1.field_c - 2, var4, param1.field_a + 32, 64 + param1.field_c, 12175, var3_int, param1.field_a + 62, var5);
+        var3_int = TutorialLesson.drawDashedLine(5, 128 + param1.field_c - 2, var4, param1.field_a + 32, 64 + param1.field_c, 12175, var3_int, param1.field_a + 62, var5);
         if (param0 != 25443) {
           return;
         }
         try {
-          var3_int = lw.a(5, param1.field_c + 64, var4, -2 + (64 + param1.field_a), param1.field_c + 2, 12175, var3_int, 32 + param1.field_a, var5);
+          var3_int = TutorialLesson.drawDashedLine(5, param1.field_c + 64, var4, -2 + (64 + param1.field_a), param1.field_c + 2, 12175, var3_int, 32 + param1.field_a, var5);
           var3_int += 4;
-          var3_int = lw.a(5, param1.field_c + 2, var4, 32 + param1.field_a, 64 + param1.field_c, 12175, var3_int, 2 + param1.field_a, var5);
+          var3_int = TutorialLesson.drawDashedLine(5, param1.field_c + 2, var4, 32 + param1.field_a, 64 + param1.field_c, 12175, var3_int, 2 + param1.field_a, var5);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "jo.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -108,8 +108,8 @@ final class BoardView {
             stackIn_2_0 = (IntPoint) null;
             return stackIn_2_0;
           }
-          this.projectCreatureToScreen(-114, dp.field_l, param1);
-          stackIn_4_0 = dp.field_l;
+          this.projectCreatureToScreen(-114, ShoppingBagTutorialLesson.field_l, param1);
+          stackIn_4_0 = ShoppingBagTutorialLesson.field_l;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -942,8 +942,8 @@ final class BoardView {
         if (param0) {
           this.field_H = (Sprite) null;
         }
-        this.projectFixedPointToScreen(dp.field_l, param1, param2, -80);
-        return dp.field_l;
+        this.projectFixedPointToScreen(ShoppingBagTutorialLesson.field_l, param1, param2, -80);
+        return ShoppingBagTutorialLesson.field_l;
     }
 
     private final void projectFixedPointToScreen(IntPoint param0, int param1, int param2, int param3) {
@@ -1730,10 +1730,10 @@ final class BoardView {
           if (param0 != 2024848226) {
             this.field_w = (Sprite[]) null;
           }
-          var3_int = lw.a(5, 64 + param1.field_c, var4, -1 + param1.field_a, param1.field_c + 128, 12175, var3_int, param1.field_a + 32, var5);
-          var3_int = lw.a(5, 128 + param1.field_c, var4, param1.field_a + 32, 64 + param1.field_c, param0 - 2024836051, var3_int, param1.field_a + 64, var5);
-          var3_int = lw.a(5, param1.field_c + 64, var4, param1.field_a + 64, param1.field_c, param0 - 2024836051, var3_int, 32 + param1.field_a, var5);
-          var3_int = lw.a(5, param1.field_c, var4, param1.field_a + 32, param1.field_c + 64, 12175, var3_int, param1.field_a, var5);
+          var3_int = TutorialLesson.drawDashedLine(5, 64 + param1.field_c, var4, -1 + param1.field_a, param1.field_c + 128, 12175, var3_int, param1.field_a + 32, var5);
+          var3_int = TutorialLesson.drawDashedLine(5, 128 + param1.field_c, var4, param1.field_a + 32, 64 + param1.field_c, param0 - 2024836051, var3_int, param1.field_a + 64, var5);
+          var3_int = TutorialLesson.drawDashedLine(5, param1.field_c + 64, var4, param1.field_a + 64, param1.field_c, param0 - 2024836051, var3_int, 32 + param1.field_a, var5);
+          var3_int = TutorialLesson.drawDashedLine(5, param1.field_c, var4, param1.field_a + 32, param1.field_c + 64, 12175, var3_int, param1.field_a, var5);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -2553,8 +2553,8 @@ final class BoardView {
 
     final IntPoint getTileScreenPosition(int param0, byte param1, int param2) {
         int var4 = 9 % ((-31 - param1) / 58);
-        this.projectTileToScreen(dp.field_l, param0, -3613, param2);
-        return dp.field_l;
+        this.projectTileToScreen(ShoppingBagTutorialLesson.field_l, param0, -3613, param2);
+        return ShoppingBagTutorialLesson.field_l;
     }
 
     final void centerBoardOnTile(byte param0, int param1, int param2) {

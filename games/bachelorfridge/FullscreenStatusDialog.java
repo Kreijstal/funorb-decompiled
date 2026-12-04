@@ -40,28 +40,28 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (LoginPanel.field_G > DreamsAnimation.field_A) {
               DreamsAnimation.field_A = DreamsAnimation.field_A + 1;
               if (LoginPanel.field_E < DreamsAnimation.field_A && (oja.field_f == null ||
-                null == oja.field_f[ih.field_l])) {
+                null == oja.field_f[FirstBattleTutorialLesson.field_l])) {
                 DreamsAnimation.field_A = DreamsAnimation.field_A - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (DreamsAnimation.field_A >= LoginPanel.field_G &&
-                  oja.field_f[(ih.field_l + 1) % var2_int] == null) {
+                  oja.field_f[(FirstBattleTutorialLesson.field_l + 1) % var2_int] == null) {
                   DreamsAnimation.field_A = DreamsAnimation.field_A - 1;
                 }
               }
             }
             if (DreamsAnimation.field_A >= LoginPanel.field_G) {
-              vj.field_n = ih.field_l;
+              vj.field_n = FirstBattleTutorialLesson.field_l;
               if (!ResetSpecial.field_p) {
-                ih.field_l = ih.field_l - 1;
-                if (ih.field_l < 0) {
-                  ih.field_l = ih.field_l + var2_int;
+                FirstBattleTutorialLesson.field_l = FirstBattleTutorialLesson.field_l - 1;
+                if (FirstBattleTutorialLesson.field_l < 0) {
+                  FirstBattleTutorialLesson.field_l = FirstBattleTutorialLesson.field_l + var2_int;
                 }
               } else {
-                ih.field_l = ih.field_l + 1;
-                if (ih.field_l >= var2_int) {
-                  ih.field_l = ih.field_l - var2_int;
+                FirstBattleTutorialLesson.field_l = FirstBattleTutorialLesson.field_l + 1;
+                if (FirstBattleTutorialLesson.field_l >= var2_int) {
+                  FirstBattleTutorialLesson.field_l = FirstBattleTutorialLesson.field_l - var2_int;
                 }
               }
               DreamsAnimation.field_A = DreamsAnimation.field_A - LoginPanel.field_G;

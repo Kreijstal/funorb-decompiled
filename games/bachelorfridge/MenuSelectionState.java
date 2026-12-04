@@ -25,7 +25,7 @@ final class MenuSelectionState {
           if (ld.field_p > 0) {
             if (w.field_e) {
               SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
-              qw.field_b.a(param0, 7802);
+              qw.field_b.drawComponentTree(param0, 7802);
             }
             if (param1 < 67) {
               field_d = (String[]) null;
@@ -40,35 +40,35 @@ final class MenuSelectionState {
           }
           if (w.field_e) {
             SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
-            qw.field_b.a(param0, 7802);
+            qw.field_b.drawComponentTree(param0, 7802);
           }
         } else {
           if (!eda.field_j) {
             if (ld.field_p > 0) {
               if (w.field_e) {
                 SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
-                qw.field_b.a(param0, 7802);
+                qw.field_b.drawComponentTree(param0, 7802);
               }
             } else {
               if (dja.field_m > 0 &&
                 w.field_e) {
                 SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
-                qw.field_b.a(param0, 7802);
+                qw.field_b.drawComponentTree(param0, 7802);
               }
             }
           } else {
             SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
-            sb.field_n.a(param0, 7802);
+            sb.field_n.drawComponentTree(param0, 7802);
             if (ld.field_p > 0) {
               if (w.field_e) {
                 SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
-                qw.field_b.a(param0, 7802);
+                qw.field_b.drawComponentTree(param0, 7802);
               }
             } else {
               if (dja.field_m > 0) {
                 if (w.field_e) {
                   SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
-                  qw.field_b.a(param0, 7802);
+                  qw.field_b.drawComponentTree(param0, 7802);
                 }
                 if (param1 < 67) {
                   field_d = (String[]) null;

@@ -422,7 +422,7 @@ final class BattleScreen extends dfa {
           this.drawBattleStatusHud((byte) -63);
           SoftwareRasterizer.setClip(0, 0, 640, SoundCache.field_a.field_rb);
           if (this.field_eb) {
-            this.field_O.a(true, 7802);
+            this.field_O.drawComponentTree(true, 7802);
           }
           if (null != this.field_P &&
             this.field_J &&
@@ -715,7 +715,7 @@ final class BattleScreen extends dfa {
         try {
           this.field_z = mka.a(13558251, param0, 13558251, (byte) -128, jha.field_g, 13558251, 16777215, 13558251);
           this.field_z.field_db = BattleState.field_I;
-          this.field_z.field_eb = wd.field_w;
+          this.field_z.field_eb = WidgetStyle.field_w;
           this.field_z.field_A = RageSpecial.field_p;
           this.field_z.field_N = 1;
           this.field_z.field_B = 12;
@@ -2056,7 +2056,7 @@ final class BattleScreen extends dfa {
         IntPoint var5;
         var3 = BachelorFridge.field_y;
         if (this.field_n >= 0) {
-          this.field_C.a(19842, true);
+          this.field_C.updateComponentTreeInput(19842, true);
         }
         this.field_W.updateMovePanelWidgets(param0);
         if (this.field_P != null &&
@@ -2132,7 +2132,7 @@ final class BattleScreen extends dfa {
         }
         if (null != this.field_Y[0]) {
           if (this.field_eb) {
-            this.field_O.a(19842, true);
+            this.field_O.updateComponentTreeInput(19842, true);
           }
           if (this.field_eb &&
             this.field_O.field_R == 1) {

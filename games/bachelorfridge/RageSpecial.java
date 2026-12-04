@@ -131,21 +131,21 @@ final class RageSpecial extends SpecialOrder {
     }
 
     final static void c(byte param0) {
-        lw.field_k = new String[FlyEvent.field_v];
-        lw.field_k[7] = BuffVendorEvent.field_q;
-        lw.field_k[18] = FridgeInterface.field_r;
-        lw.field_k[6] = ProceduralTextureGraph.field_p;
-        lw.field_k[19] = HailSpecial.field_q;
-        lw.field_k[16] = PetAttackEvent.field_q;
-        lw.field_k[param0] = FloodAnimation.field_y;
-        lw.field_k[9] = bda.field_o;
-        lw.field_k[17] = GzipDecompressor.field_c;
-        lw.field_k[11] = RaiseSpecial.field_r;
-        lw.field_k[21] = us.field_d;
-        lw.field_k[20] = DisableSpecial.field_q;
-        lw.field_k[5] = CranberryEvent.field_r;
-        lw.field_k[4] = ByteStorage.field_a;
-        lw.field_k[15] = qc.field_e;
+        TutorialLesson.field_k = new String[FlyEvent.field_v];
+        TutorialLesson.field_k[7] = BuffVendorEvent.field_q;
+        TutorialLesson.field_k[18] = FridgeInterface.field_r;
+        TutorialLesson.field_k[6] = ProceduralTextureGraph.field_p;
+        TutorialLesson.field_k[19] = HailSpecial.field_q;
+        TutorialLesson.field_k[16] = PetAttackEvent.field_q;
+        TutorialLesson.field_k[param0] = FloodAnimation.field_y;
+        TutorialLesson.field_k[9] = ArenaIntroductionTutorialLesson.field_o;
+        TutorialLesson.field_k[17] = GzipDecompressor.field_c;
+        TutorialLesson.field_k[11] = RaiseSpecial.field_r;
+        TutorialLesson.field_k[21] = us.field_d;
+        TutorialLesson.field_k[20] = DisableSpecial.field_q;
+        TutorialLesson.field_k[5] = CranberryEvent.field_r;
+        TutorialLesson.field_k[4] = ByteStorage.field_a;
+        TutorialLesson.field_k[15] = qc.field_e;
     }
 
     static {

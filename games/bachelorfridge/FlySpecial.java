@@ -107,7 +107,7 @@ final class FlySpecial extends SpecialOrder {
           hba.c(7);
           TextureSampleOperator.d(param1 - 109);
           lg.c(8);
-          li.e(-117);
+          FridgeFoodTutorialLesson.e(-117);
           CreatureProfileDialog.buildAnimationNameLookup((byte) -43);
           ut.c(-22021);
           DualLinkDequeIterator.a((byte) 80);
@@ -120,7 +120,7 @@ final class FlySpecial extends SpecialOrder {
           var10 = var14;
           var5 = var10;
           var2Lifetime1 = var5;
-          WidgetTheme.a((byte) -104);
+          WidgetTheme.buildCaseInsensitiveNameIndex((byte) -104);
           MoveCreatureEffect.a(var14, (byte) 22);
           lg.a(-92);
           var15 = param0.getFileByName((byte) 123, "UnlockerTable.csv", "");

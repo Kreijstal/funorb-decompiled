@@ -33,7 +33,7 @@ final class dla extends bf {
         if (param0 != 0) {
           return;
         }
-        rt.a(sc.field_n, (String) null, param0 + 9);
+        rt.a(BattleResultsTutorialLesson.field_n, (String) null, param0 + 9);
     }
 
     public static void releaseStatics(int param0) {
@@ -66,11 +66,11 @@ final class dla extends bf {
         try {
           var5_int = 0;
           while (true) {
-            if (wa.field_m.length <= var5_int) {
+            if (WelcomeTutorialLesson.field_m.length <= var5_int) {
               var6 = -20 / ((8 - param2) / 33);
               return;
             }
-            param4 = wa.field_m[var5_int];
+            param4 = WelcomeTutorialLesson.field_m[var5_int];
             var6Lifetime1 = var5_int << 4;
             while (true) {
               incrementValue$0 = param4;

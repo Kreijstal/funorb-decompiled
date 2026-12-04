@@ -6,7 +6,7 @@ final class ofa extends UiComponent {
 
     final boolean a(boolean param0, byte param1) {
         int var3 = -74 / ((-55 - param1) / 48);
-        this.a(19842, true);
+        this.updateComponentTreeInput(19842, true);
         if (lf.field_c != 0) {
           if (this.field_R == 0) {
             return true;
@@ -73,23 +73,23 @@ final class ofa extends UiComponent {
             if (var15 > var11) {
               var11 = var15;
             }
-            var13.a(15, 31407, 65, 20, var10);
-            var14.a(15, 31407, 640, 90, var10);
-            var8.a(-1, var13);
+            var13.setBounds(15, 31407, 65, 20, var10);
+            var14.setBounds(15, 31407, 640, 90, var10);
+            var8.addChildComponent(-1, var13);
             var10 += 30;
-            var8.a(-1, var14);
+            var8.addChildComponent(-1, var14);
           }
           var10 += 15;
-          var17.a(24, 31407, var11 + 110, 0, 0);
-          this.a(var17.field_p + var10, 31407, var17.field_sb, 100, 100);
-          this.field_vb.a(15, 31407, 15, -20 + var17.field_sb, 5);
-          var8.a(-var17.field_p + this.field_p, 31407, this.field_sb, 0, var17.field_p);
-          var9.a(15, 31407, this.field_sb, 0, 20);
+          var17.setBounds(24, 31407, var11 + 110, 0, 0);
+          this.setBounds(var17.field_p + var10, 31407, var17.field_sb, 100, 100);
+          this.field_vb.setBounds(15, 31407, 15, -20 + var17.field_sb, 5);
+          var8.setBounds(-var17.field_p + this.field_p, 31407, this.field_sb, 0, var17.field_p);
+          var9.setBounds(15, 31407, this.field_sb, 0, 20);
           var8.field_eb = mu.a(11579568, 3, var8.field_p, 8421504, 2105376, (byte) 17);
-          var17.a(-1, this.field_vb);
-          var8.a(-1, var9);
-          this.a(-1, var17);
-          this.a(-1, var8);
+          var17.addChildComponent(-1, this.field_vb);
+          var8.addChildComponent(-1, var9);
+          this.addChildComponent(-1, var17);
+          this.addChildComponent(-1, var8);
           var10Lifetime1 = 240 - (this.field_p >> 1);
           this.field_kb = 320 - (this.field_sb >> 1);
           return;

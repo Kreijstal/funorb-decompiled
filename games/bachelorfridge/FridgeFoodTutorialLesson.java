@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class li extends lw {
+final class FridgeFoodTutorialLesson extends TutorialLesson {
     static cf field_l;
     static boolean field_m;
 
@@ -26,10 +26,10 @@ final class li extends lw {
         }
     }
 
-    final void a(int param0) {
+    final void resetLessonProgress(int param0) {
         hp.field_a = true;
         int var2 = 125 / ((59 - param0) / 33);
-        this.c(102);
+        this.showTutorialTip(102);
     }
 
     final static iga a(int param0, boolean param1, String param2, String param3) {
@@ -49,7 +49,7 @@ final class li extends lw {
           var4_long = 0L;
           if (param0 != 26130) {
             var7 = (String) null;
-            li.a(51, true, (String) null, (String) null);
+            FridgeFoodTutorialLesson.a(51, true, (String) null, (String) null);
           }
           var6 = null;
           if (param2.indexOf('@') != -1) {
@@ -80,7 +80,7 @@ final class li extends lw {
         }
     }
 
-    final void a(byte param0) {
+    final void drawTutorialHighlights(byte param0) {
         int var2 = (int)((-Math.cos((double)(ResourceArchive.field_b * 4) * 3.141592653589793 / 100.0) + 1.0) * 256.0);
         if (param0 > 103) {
           if (this.field_e == 0) {
@@ -99,21 +99,21 @@ final class li extends lw {
         field_l = null;
     }
 
-    li() {
+    FridgeFoodTutorialLesson() {
         super(true, new String[]{bga.field_h, WhirlpoolDigest.field_m}, AttackUpAllAnimation.field_w);
         this.field_c = new int[][]{new int[]{250, 195}, new int[]{320, 400}};
     }
 
-    final void a(int param0, byte param1) {
+    final void handleTutorialEvent(int param0, byte param1) {
         if (param0 == 9) {
           this.field_a = 2;
-          this.b(1);
-          this.c(param1 ^ 1);
+          this.recordTutorialStep(1);
+          this.showTutorialTip(param1 ^ 1);
         } else {
           if (param0 == 34 &&
             0 != this.field_e) {
-            this.b(1);
-            if (this.c((byte) 95)) {
+            this.recordTutorialStep(1);
+            if (this.isLessonComplete((byte) 95)) {
               ShieldSpecial.b(23621);
             }
           }

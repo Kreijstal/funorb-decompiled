@@ -128,8 +128,8 @@ final class pka implements WidgetRenderer {
         int var2 = -19 / ((9 - param0) / 54);
         if (param1) {
           iea.field_d = new IntrusiveDeque();
-          mg.field_m.field_a = mg.field_m.field_a - dea.field_n;
-          dea.field_n = 0;
+          mg.field_m.field_a = mg.field_m.field_a - ArenaBasicsTutorialLesson.field_n;
+          ArenaBasicsTutorialLesson.field_n = 0;
           gu.field_d = 0;
           StatusEffectInfo.a(true);
           lg.a(true, -3, true);

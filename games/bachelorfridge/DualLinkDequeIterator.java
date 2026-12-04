@@ -60,7 +60,7 @@ final class DualLinkDequeIterator implements Iterator {
           if (!MidiNoteMask.a(param4, param1, -30744, param2)) {
             return null;
           }
-          stackIn_7_0 = wa.a(param0 - 21359, param3.getFile(-38, param4, param1));
+          stackIn_7_0 = WelcomeTutorialLesson.a(param0 - 21359, param3.getFile(-38, param4, param1));
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

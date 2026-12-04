@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class lw {
+abstract class TutorialLesson {
     static ws field_g;
     int field_a;
     static String[] field_k;
@@ -14,19 +14,19 @@ abstract class lw {
     boolean field_i;
     static PcmSample[] field_f;
 
-    void a(int param0) {
+    void resetLessonProgress(int param0) {
         int var2 = 87 / ((59 - param0) / 33);
         this.field_e = 0;
     }
 
-    final void c(int param0) {
+    final void showTutorialTip(int param0) {
         ua.field_b = true;
         if (param0 <= 69) {
-          lw.a(-78, 62, 3, 125, -30, -74, -51, 3, 42);
+          TutorialLesson.drawDashedLine(-78, 62, 3, 125, -30, -74, -51, 3, 42);
         }
     }
 
-    final boolean c(byte param0) {
+    final boolean isLessonComplete(byte param0) {
         if (param0 != 95) {
           return true;
         }
@@ -36,7 +36,7 @@ abstract class lw {
         return rfa.countSetBits(false, this.field_e) == this.field_d ? true : false;
     }
 
-    abstract void a(int param0, byte param1);
+    abstract void handleTutorialEvent(int param0, byte param1);
 
     public static void releaseStatics(boolean param0) {
         field_g = null;
@@ -48,16 +48,16 @@ abstract class lw {
         }
     }
 
-    abstract void a(byte param0);
+    abstract void drawTutorialHighlights(byte param0);
 
-    final void b(byte param0) {
+    final void hideTutorialTip(byte param0) {
         if (param0 != 112) {
           this.field_a = 72;
         }
         ua.field_b = false;
     }
 
-    final void b(int param0) {
+    final void recordTutorialStep(int param0) {
         if (param0 != 1) {
           return;
         }
@@ -69,7 +69,7 @@ abstract class lw {
         BattleCreature.initializeTutorialPanels(false);
     }
 
-    final static int a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static int drawDashedLine(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int incrementValue$4 = 0;
         int incrementValue$5 = 0;
         int incrementValue$2 = 0;
@@ -185,7 +185,7 @@ abstract class lw {
         }
     }
 
-    lw(boolean param0, String[] param1, String param2) {
+    TutorialLesson(boolean param0, String[] param1, String param2) {
         this.field_a = 1;
         try {
           this.field_h = param1;

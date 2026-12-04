@@ -31,20 +31,20 @@ final class oa extends UiComponent {
         this.field_zb = 0;
         try {
           this.field_xb = new UiComponent(0L, param6, param4);
-          this.a(-1, this.field_xb);
+          this.addChildComponent(-1, this.field_xb);
           this.field_yb = new UiComponent(0L, param7);
           this.field_yb.field_gb = 16764006;
-          this.a(-1, this.field_yb);
+          this.addChildComponent(-1, this.field_yb);
           this.field_yb.name = "|";
           this.field_Ab = new StringBuilder(12);
-          var9_int = this.field_xb.e(-1);
-          this.field_xb.a(rg.field_h, 31407, var9_int, 5, 3);
-          this.field_yb.a(rg.field_h, 31407, var9_int, 5, 3 + rg.field_h);
+          var9_int = this.field_xb.measurePreferredWidth(-1);
+          this.field_xb.setBounds(rg.field_h, 31407, var9_int, 5, 3);
+          this.field_yb.setBounds(rg.field_h, 31407, var9_int, 5, 3 + rg.field_h);
           var10 = 5 + var9_int + 5;
           var11 = 6 + rg.field_h * 2;
           var12 = ResetAnimation.a(param2, var10, param0, -21264);
           var13 = nga.a(var11, param1, (byte) 99, param3);
-          this.a(var11, 31407, var10, var12, var13);
+          this.setBounds(var11, 31407, var10, var12, var13);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -87,7 +87,7 @@ final class oa extends UiComponent {
         int var4;
         var4 = BachelorFridge.field_y;
         var3 = -46 / ((param1 - 30) / 32);
-        this.a(19842, param0);
+        this.updateComponentTreeInput(19842, param0);
         if (!param0) {
           this.field_yb.field_Z = this.field_Ab.toString();
           if (!param0) {

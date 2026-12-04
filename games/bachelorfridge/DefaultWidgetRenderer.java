@@ -395,7 +395,7 @@ class DefaultWidgetRenderer implements WidgetRenderer, WidgetMetrics {
           }
           var12 = stackIn_6_0 + Math.min(stackIn_6_1, Math.min(stackIn_6_2, stackIn_7_3));
           ah.a(param2.width + (param4 + param2.x), (byte) 114, param2.y + param1, param2.x + param4, param2.y + (param1 + param2.height));
-          RemoveDefeatedCreatureEffect.field_i.a(var10, var10, var11, var12, this.field_p, 1);
+          RemoveDefeatedCreatureEffect.field_i.drawThemeLine(var10, var10, var11, var12, this.field_p, 1);
           db.b(82);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -657,7 +657,7 @@ class DefaultWidgetRenderer implements WidgetRenderer, WidgetMetrics {
                 stackIn_20_0 = var18.getXForTextOffset(var9, (byte) -99);
               }
               var15 = stackIn_20_0;
-              RemoveDefeatedCreatureEffect.field_i.a(this.field_f, var13.field_c + (param5.y + (param4 + this.field_j)) + param5.field_o, 27209, this.field_f >>> 24, var13.field_d, var15 - var14, this.getUnalignedTextOriginX((byte) -115, param5, param2, var14));
+              RemoveDefeatedCreatureEffect.field_i.fillThemeRectangleAlpha(this.field_f, var13.field_c + (param5.y + (param4 + this.field_j)) + param5.field_o, 27209, this.field_f >>> 24, var13.field_d, var15 - var14, this.getUnalignedTextOriginX((byte) -115, param5, param2, var14));
             }
             db.b(param1 + 17462);
             return;

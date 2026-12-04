@@ -667,7 +667,7 @@ class UiWidget extends IntrusiveNode {
         if (var5 == null) {
           return;
         }
-        RemoveDefeatedCreatureEffect.field_i.a((byte) -49, SuperSpeedEvent.field_s, IntrusiveDeque.field_b, var5);
+        RemoveDefeatedCreatureEffect.field_i.drawTooltip((byte) -49, SuperSpeedEvent.field_s, IntrusiveDeque.field_b, var5);
     }
 
     boolean acquireFocus(UiWidget param0, int param1) {

@@ -55,7 +55,7 @@ final class AccountServiceResult {
           }
           var3_int = pu.field_j.field_h.field_b;
           stackIn_6_0 = (var3_int == pu.field_j.field_n);
-          li.field_m = stackIn_6_0;
+          FridgeFoodTutorialLesson.field_m = stackIn_6_0;
           if (var3_int < 0) {
             stackIn_9_0 = null;
           } else {
@@ -88,7 +88,7 @@ final class AccountServiceResult {
             stackIn_28_1 = UiWidget.field_l;
           }
           hi.a(stackIn_27_0, stackIn_28_1);
-          if (li.field_m) {
+          if (FridgeFoodTutorialLesson.field_m) {
             pka.a(mu.field_d, false, (byte) 73);
           } else {
             pka.a(ByteStorage.field_h, false, (byte) 73);

@@ -111,7 +111,7 @@ final class via implements WidgetRenderer {
         try {
           var9 = cea.field_h.a(-22834, var5);
           EdgeDetectOperator.field_n = var9.d((byte) 117);
-          if (!qia.field_b.equals(cha.field_l)) {
+          if (!qia.field_b.equals(CreatureViewerTutorialLesson.field_l)) {
             stackIn_25_0 = var9.field_s;
           } else {
             stackIn_25_0 = null;

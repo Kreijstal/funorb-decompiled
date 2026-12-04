@@ -138,7 +138,7 @@ class AttackEvent extends CreatureEvent {
         if (param0 >= 84) {
           if (null != jea.field_c) {
             SoftwareRasterizer.darkenRectangle(SoftwareRasterizer.field_f, SoftwareRasterizer.field_j, -SoftwareRasterizer.field_f + SoftwareRasterizer.field_h, SoftwareRasterizer.field_k - SoftwareRasterizer.field_j);
-            jea.field_c.a(param1, 7802);
+            jea.field_c.drawComponentTree(param1, 7802);
           }
           return;
         }

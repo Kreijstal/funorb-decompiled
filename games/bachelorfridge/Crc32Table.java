@@ -11,7 +11,7 @@ final class Crc32Table {
         if (!AccountRequestState.field_a) {
           return;
         }
-        bf.field_h[CreatureType.field_n].a(param0, (byte) 73);
+        bf.field_h[CreatureType.field_n].handleTutorialEvent(param0, (byte) 73);
         int var2 = 56 / ((param1 - 49) / 47);
     }
 

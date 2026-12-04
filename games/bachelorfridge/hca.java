@@ -62,7 +62,7 @@ final class hca {
     }
 
     final void a(int param0) {
-        this.field_c.a(19842, true);
+        this.field_c.updateComponentTreeInput(19842, true);
         if (this.field_c.field_R == 1) {
           Crc32Table.a(34, (byte) -46);
         }

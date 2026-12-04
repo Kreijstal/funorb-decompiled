@@ -29,7 +29,7 @@ final class pna extends UiComponent {
           this.field_Gb[this.field_yb].field_A = this.field_Db;
           this.field_Gb[this.field_yb].field_qb = param1 ? true : false;
           this.field_Gb[this.field_yb].field_Y = 1;
-          this.a(-1, this.field_Gb[this.field_yb]);
+          this.addChildComponent(-1, this.field_Gb[this.field_yb]);
           this.field_Hb[this.field_yb] = param2;
           this.field_yb = this.field_yb + 1;
         } catch (RuntimeException runtimeException) {
@@ -194,18 +194,18 @@ final class pna extends UiComponent {
           fja.field_a = new UiComponent(0L, iia.field_m, bs.field_j);
           oca.field_n = new UiComponent(0L, vda.field_a, tv.field_m);
           qba.field_m = new sga(0L, new UiComponent(0L, (UiComponent) null), vg.field_k, MoveEventAnimation.field_y);
-          tv.field_o.a(-1, fja.field_a);
+          tv.field_o.addChildComponent(-1, fja.field_a);
           if (IntrusiveDeque.field_c) {
-            tv.field_o.a(-1, oca.field_n);
+            tv.field_o.addChildComponent(-1, oca.field_n);
           }
-          tv.field_o.a(-1, qba.field_m);
-          qba.field_m.field_wb.a(qs.field_m, 11);
+          tv.field_o.addChildComponent(-1, qba.field_m);
+          qba.field_m.field_wb.inheritComponentStyle(qs.field_m, 11);
           qba.field_m.field_wb.field_Y = 1;
           var23 = qba.field_m.field_wb;
           var24 = var23;
           var24.field_N = 1;
-          dea.field_m = new UiComponent(0L, qs.field_m);
-          dea.field_m.field_N = 1;
+          ArenaBasicsTutorialLesson.field_m = new UiComponent(0L, qs.field_m);
+          ArenaBasicsTutorialLesson.field_m.field_N = 1;
           mc.field_g = new UiComponent(0L, iw.field_a, pja.field_f.toUpperCase());
           BoardTile.field_f = new UiComponent(0L, p.field_o, vl.field_b.toUpperCase());
           nea.field_yb = new UiComponent(0L, SlowAllAnimation.field_v);
@@ -233,30 +233,30 @@ final class pna extends UiComponent {
           }
           BagpipeAnimation.field_y = new UiComponent(stackIn_8_2, stackIn_8_3, ((String) (Object) stackIn_9_4).toUpperCase());
           FullHealSpecial.field_r = new UiComponent(0L, (UiComponent) null);
-          FullHealSpecial.field_r.a(-1, BoardTile.field_f);
-          FullHealSpecial.field_r.a(-1, nea.field_yb);
-          nea.field_yb.a(-1, fl.field_m);
-          nea.field_yb.a(-1, nd.field_i);
-          nea.field_yb.a(-1, ScavengerSpecial.field_q);
+          FullHealSpecial.field_r.addChildComponent(-1, BoardTile.field_f);
+          FullHealSpecial.field_r.addChildComponent(-1, nea.field_yb);
+          nea.field_yb.addChildComponent(-1, fl.field_m);
+          nea.field_yb.addChildComponent(-1, nd.field_i);
+          nea.field_yb.addChildComponent(-1, ScavengerSpecial.field_q);
           if (IntrusiveDeque.field_c) {
-            nea.field_yb.a(-1, SplitSpecial.field_p);
+            nea.field_yb.addChildComponent(-1, SplitSpecial.field_p);
           }
-          nea.field_yb.a(-1, ModalDialog.field_F);
-          nea.field_yb.a(-1, TextLinkRegion.field_l);
-          nea.field_yb.a(-1, p.field_n);
+          nea.field_yb.addChildComponent(-1, ModalDialog.field_F);
+          nea.field_yb.addChildComponent(-1, TextLinkRegion.field_l);
+          nea.field_yb.addChildComponent(-1, p.field_n);
           if (IntrusiveDeque.field_c) {
-            FullHealSpecial.field_r.a(-1, ae.field_a);
+            FullHealSpecial.field_r.addChildComponent(-1, ae.field_a);
           }
-          FullHealSpecial.field_r.a(-1, BagpipeAnimation.field_y);
+          FullHealSpecial.field_r.addChildComponent(-1, BagpipeAnimation.field_y);
           RaiseSpecial.field_q = new UiComponent(0L, qs.field_m);
           RaiseSpecial.field_q.field_Y = 0;
           RaiseSpecial.field_q.field_N = 1;
           aja.field_l = new UiComponent(0L, sn.field_l, ne.field_m.toUpperCase());
           sb.field_n = new UiComponent(0L, BoundedRandomAccessFile.field_d);
-          sb.field_n.a(-1, RaiseSpecial.field_q);
-          sb.field_n.a(-1, aja.field_l);
+          sb.field_n.addChildComponent(-1, RaiseSpecial.field_q);
+          sb.field_n.addChildComponent(-1, aja.field_l);
           sr.field_b = new UiComponent(0L, vg.field_k);
-          sr.field_b.a(qs.field_m, 58);
+          sr.field_b.inheritComponentStyle(qs.field_m, 58);
           var16 = sr.field_b;
           sr.field_b.field_Y = 1;
           var16.field_N = 1;
@@ -266,12 +266,12 @@ final class pna extends UiComponent {
           FlirtEvent.field_t = new UiComponent(0L, iia.field_m, bs.field_j);
           ut.field_q = new UiComponent(0L, vda.field_a, tv.field_m);
           SnowEvent.field_q = new sga(0L, new UiComponent(0L, (UiComponent) null), vg.field_k, MoveEventAnimation.field_y);
-          ByteStorage.field_f.a(-1, StampedeSpecial.field_t);
-          ByteStorage.field_f.a(-1, FlirtEvent.field_t);
+          ByteStorage.field_f.addChildComponent(-1, StampedeSpecial.field_t);
+          ByteStorage.field_f.addChildComponent(-1, FlirtEvent.field_t);
           if (IntrusiveDeque.field_c) {
-            ByteStorage.field_f.a(-1, ut.field_q);
+            ByteStorage.field_f.addChildComponent(-1, ut.field_q);
           }
-          ByteStorage.field_f.a(-1, SnowEvent.field_q);
+          ByteStorage.field_f.addChildComponent(-1, SnowEvent.field_q);
           jj.field_wb = new UiComponent(0L, iw.field_a, ArmPetAttackEffect.field_i.toUpperCase());
           GzipDecompressor.field_a = new UiComponent(0L, p.field_o);
           ArchiveNetworkClient.field_i = new UiComponent(0L, SlowAllAnimation.field_v);
@@ -346,29 +346,29 @@ final class pna extends UiComponent {
           PlayerContextMenu.field_i = new UiComponent(0L, vo.field_b);
           PlaceCreatureEffect.field_j = new UiComponent(0L, vo.field_b);
           cw.field_yb = new UiComponent(0L, rea.field_g);
-          cw.field_yb.a(qs.field_m, 16);
+          cw.field_yb.inheritComponentStyle(qs.field_m, 16);
           var17 = cw.field_yb;
           cw.field_yb.field_Y = 1;
           var17.field_N = 1;
           ho.field_g = new UiComponent(0L, (UiComponent) null);
-          ho.field_g.a(-1, GzipDecompressor.field_a);
-          ho.field_g.a(-1, ArchiveNetworkClient.field_i);
-          ArchiveNetworkClient.field_i.a(-1, CreaturePoseEffect.field_j);
+          ho.field_g.addChildComponent(-1, GzipDecompressor.field_a);
+          ho.field_g.addChildComponent(-1, ArchiveNetworkClient.field_i);
+          ArchiveNetworkClient.field_i.addChildComponent(-1, CreaturePoseEffect.field_j);
           for (var18Lifetime2 = 0; var18Lifetime2 < 4 + param3; var18Lifetime2++) {
             if ((var18Lifetime2 != 1 ||
               !(qha.field_c.length < 2)) && (var18Lifetime2 != 3 ||
               !(bma.field_u <= 1))) {
-              ArchiveNetworkClient.field_i.a(-1, pka.field_b[var18Lifetime2]);
+              ArchiveNetworkClient.field_i.addChildComponent(-1, pka.field_b[var18Lifetime2]);
               for (var19 = 0; gd.field_n[var18Lifetime2].length > var19; var19++) {
                 if (null != gd.field_n[var18Lifetime2][var19]) {
-                  ArchiveNetworkClient.field_i.a(-1, gd.field_n[var18Lifetime2][var19]);
+                  ArchiveNetworkClient.field_i.addChildComponent(-1, gd.field_n[var18Lifetime2][var19]);
                 }
               }
             }
           }
-          ho.field_g.a(-1, PlayerContextMenu.field_i);
-          ho.field_g.a(-1, PlaceCreatureEffect.field_j);
-          ho.field_g.a(-1, cw.field_yb);
+          ho.field_g.addChildComponent(-1, PlayerContextMenu.field_i);
+          ho.field_g.addChildComponent(-1, PlaceCreatureEffect.field_j);
+          ho.field_g.addChildComponent(-1, cw.field_yb);
           FridgeInterface.field_f = new UiComponent(0L, mda.field_c, VerticalGradientOperator.field_l.toUpperCase());
           FloatingNotice.field_h = new UiComponent(0L, sn.field_l, HomingMissileEvent.field_t.toUpperCase());
           return;
@@ -482,7 +482,7 @@ final class pna extends UiComponent {
         if (this.field_yb == 0) {
           this.field_Gb[this.field_yb] = new gna(0L, (UiComponent) null, (UiComponent) null, this.field_Fb, (Sprite) null, hba.field_u);
           this.field_Gb[this.field_yb].field_Y = 1;
-          this.a(-1, this.field_Gb[this.field_yb]);
+          this.addChildComponent(-1, this.field_Gb[this.field_yb]);
           this.field_Hb[this.field_yb] = -1;
           this.field_yb = this.field_yb + 1;
         }
@@ -500,7 +500,7 @@ final class pna extends UiComponent {
           this.a(-23, true, -68, 36, -73);
         }
         var9 = nga.a(var7Lifetime1, param4, (byte) 119, param3);
-        this.a(var7Lifetime1, 31407, var6, var8Lifetime1, var9);
+        this.setBounds(var7Lifetime1, 31407, var6, var8Lifetime1, var9);
         for (var10 = 0; var10 < this.field_yb; var10++) {
           this.field_Gb[var10].a(var6 - 2 * this.field_Eb, this.field_xb, this.field_wb, this.field_Eb, this.field_vb, (byte) -123, var10 * this.field_wb + this.field_Bb);
         }
@@ -509,7 +509,7 @@ final class pna extends UiComponent {
     final int b(boolean param0, int param1) {
         int var3 = 0;
         int var4 = BachelorFridge.field_y;
-        this.a(19842, param0);
+        this.updateComponentTreeInput(19842, param0);
         if (!param0) {
           return -2;
         }
@@ -536,7 +536,7 @@ final class pna extends UiComponent {
           }
           this.field_Gb[this.field_yb].field_qb = true;
           this.field_Gb[this.field_yb].field_Y = 1;
-          this.a(-1, this.field_Gb[this.field_yb]);
+          this.addChildComponent(-1, this.field_Gb[this.field_yb]);
           this.field_Hb[this.field_yb] = param3;
           this.field_yb = this.field_yb + 1;
         } catch (RuntimeException runtimeException) {

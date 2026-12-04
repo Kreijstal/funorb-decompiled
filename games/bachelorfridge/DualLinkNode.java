@@ -89,7 +89,7 @@ class DualLinkNode extends IntrusiveNode {
         int var3 = BachelorFridge.field_y;
         DualLinkNode var1Lifetime1;
         try {
-          bda.field_l = 0;
+          ArenaIntroductionTutorialLesson.field_l = 0;
           StandardContentDialog.field_gb = null;
           SuperSpeedAnimation.field_v = 0;
           es.field_j.clear(71);

@@ -118,7 +118,7 @@ final class FridgeScreen {
         }
         var2.field_A = RageSpecial.field_p;
         var2.field_db = BattleState.field_I;
-        var2.field_eb = wd.field_w;
+        var2.field_eb = WidgetStyle.field_w;
         this.field_s = new UiComponent("shop", var2, 515, 8, 72, 70, "");
         this.field_a = new UiComponent("arena", var2, 43, 333, 90, 80, "");
     }
@@ -348,7 +348,7 @@ final class FridgeScreen {
               return;
             }
             var6 = var4_ref.field_h;
-            mi.field_l[0].field_e = cha.field_l;
+            mi.field_l[0].field_e = CreatureViewerTutorialLesson.field_l;
             mi.field_l[0].field_b = null;
             var7 = var4_ref.field_i;
             mi.field_l[0].field_c = false;
@@ -393,8 +393,8 @@ final class FridgeScreen {
                 var12++;
               }
               if (var21 != null &&
-                wb.a((byte) 52, var21)) {
-                var8[1][var13] = cha.field_l;
+                FridgeControlsTutorialLesson.a((byte) 52, var21)) {
+                var8[1][var13] = CreatureViewerTutorialLesson.field_l;
                 var9[1][var13] = null;
                 var35[1][var13] = var22;
                 var28.position = var24;
@@ -441,7 +441,7 @@ final class FridgeScreen {
             vc.a((byte) -99);
             return;
           }
-          SpiltMilkEvent.a(1, "HS1: " + nia.d((byte) -108), (Throwable) null);
+          SpiltMilkEvent.a(1, "HS1: " + CreatureFeedingTutorialLesson.d((byte) -108), (Throwable) null);
           vc.a((byte) -76);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -546,11 +546,11 @@ final class FridgeScreen {
     private final void updateFridgeNavigation(int param0) {
         int var3;
         var3 = BachelorFridge.field_y;
-        this.field_s.a(param0 ^ -19849, true);
+        this.field_s.updateComponentTreeInput(param0 ^ -19849, true);
         if (param0 != -11) {
           this.field_h = true;
         }
-        this.field_a.a(19842, true);
+        this.field_a.updateComponentTreeInput(19842, true);
         if (this.field_a.field_T) {
           if (AccountRequestState.field_a) {
             Crc32Table.a(6, (byte) -35);

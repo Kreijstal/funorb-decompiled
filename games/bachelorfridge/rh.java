@@ -115,7 +115,7 @@ final class rh {
             var8 = (IntrusiveDeque) null;
             rh.a(true, (IntrusiveDeque) null);
           }
-          SoundCache.field_a.a(19842, param2);
+          SoundCache.field_a.updateComponentTreeInput(19842, param2);
           if (ao.field_d != null) {
             if (AlphaWidgetContainer.field_I) {
               ao.field_d.processInput(param2, SoundCache.field_a.field_D, SoundCache.field_a.field_M, 6381);
@@ -131,7 +131,7 @@ final class rh {
               }
               var6 = AccountRequestState.a(var4_int, 26291);
               PasswordValidator.field_i[var4_int].field_v = ClientException.field_b[var6];
-              bda.field_m[var4_int].field_Z = qo.field_a[var6];
+              ArenaIntroductionTutorialLesson.field_m[var4_int].field_Z = qo.field_a[var6];
             }
           }
           if (FullscreenFocusCanvas.field_a.field_R != 0) {

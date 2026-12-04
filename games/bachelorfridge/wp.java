@@ -255,7 +255,7 @@ final class wp extends tga {
             }
             if (gd.field_n[0][2].field_E) {
               if (!ZombiesEvent.d(-117)) {
-                MusicPatchPcmStream.field_m = lga.substituteIndexedPlaceholders(true, new String[]{SnowAnimation.field_w.field_Jb}, wa.field_o);
+                MusicPatchPcmStream.field_m = lga.substituteIndexedPlaceholders(true, new String[]{SnowAnimation.field_w.field_Jb}, WelcomeTutorialLesson.field_o);
               } else {
                 MusicPatchPcmStream.field_m = qd.field_p;
               }

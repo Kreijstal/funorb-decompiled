@@ -231,8 +231,8 @@ final class TextLinkRegion extends IntrusiveNode {
             kka.field_h = null;
           }
           SoftwareRasterizer.saveClip(ie.field_b);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, dp.field_q, BuffVendorSpecial.field_q);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, dp.field_q, BuffVendorSpecial.field_q);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, ShoppingBagTutorialLesson.field_q, BuffVendorSpecial.field_q);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, ShoppingBagTutorialLesson.field_q, BuffVendorSpecial.field_q);
           if (null != lm.field_b) {
             lm.field_b.draw(0, 0);
           }
@@ -318,7 +318,7 @@ final class TextLinkRegion extends IntrusiveNode {
             }
           }
           va.a(127);
-          ActorAnimation.field_m[ih.field_l].draw(269, 340);
+          ActorAnimation.field_m[FirstBattleTutorialLesson.field_l].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

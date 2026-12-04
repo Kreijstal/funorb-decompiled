@@ -141,12 +141,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
         var14 = BachelorFridge.field_y;
         try {
           var6_int = param1 + 8 + (487 + param5 + 8);
-          DefaultWidgetRenderer.field_d.a(SoundCache.field_a.field_p - 6, 31407, -6 + var6_int, 3, 3);
+          DefaultWidgetRenderer.field_d.setBounds(SoundCache.field_a.field_p - 6, 31407, -6 + var6_int, 3, 3);
           var7 = DefaultWidgetRenderer.field_d.field_p - 5;
-          ResetAnimation.field_w.a(param3, 31407, 2 + param1 - (-485 - param5), 5, -param3 + var7);
-          HailAnimation.field_A.a(param3, 31407, -DisableSpecial.field_r.field_sb + (ResetAnimation.field_w.field_sb - param1), param1, 0);
+          ResetAnimation.field_w.setBounds(param3, 31407, 2 + param1 - (-485 - param5), 5, -param3 + var7);
+          HailAnimation.field_A.setBounds(param3, 31407, -DisableSpecial.field_r.field_sb + (ResetAnimation.field_w.field_sb - param1), param1, 0);
           var7 = var7 - (param3 + 2);
-          DisableSpecial.field_r.a(param3, 31407, DisableSpecial.field_r.field_sb, param1 + HailAnimation.field_A.field_sb, 0);
+          DisableSpecial.field_r.setBounds(param3, 31407, DisableSpecial.field_r.field_sb, param1 + HailAnimation.field_A.field_sb, 0);
           AccountRequestState.field_b.a((byte) -58, -5 + var7, 5, 5, param5 + 2 + 485 + param1, param5, 2);
           if (ao.field_d != null) {
             ao.field_d.setBounds(AccountRequestState.field_b.field_kb, AccountRequestState.field_b.field_p, (byte) 59, AccountRequestState.field_b.field_sb, AccountRequestState.field_b.field_rb);
@@ -162,12 +162,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
               var11++;
               var7Lifetime1 = -var13 + (3 + ((2 + (-6 + SoundCache.field_a.field_p)) * var11 / (ArchiveIndex.field_k + 1) - 2));
               if (var12 < 5) {
-                r.field_l[var12].a(var7Lifetime1, 31407, var8, var6_int, var13);
-                cb.field_o[var12].a(var7Lifetime1, 31407, var9 - param1, param1, 0);
-                PasswordValidator.field_i[var12].a(-param2 + var7Lifetime1 - param2, 31407, param0, var9, param2);
-                bda.field_m[var12].a(var7Lifetime1 + (-param2 - param2), 31407, var8 - param1 - var10, var10, param2);
+                r.field_l[var12].setBounds(var7Lifetime1, 31407, var8, var6_int, var13);
+                cb.field_o[var12].setBounds(var7Lifetime1, 31407, var9 - param1, param1, 0);
+                PasswordValidator.field_i[var12].setBounds(-param2 + var7Lifetime1 - param2, 31407, param0, var9, param2);
+                ArenaIntroductionTutorialLesson.field_m[var12].setBounds(var7Lifetime1 + (-param2 - param2), 31407, var8 - param1 - var10, var10, param2);
               } else {
-                FullscreenFocusCanvas.field_a.a(var7Lifetime1, 31407, var8, var6_int, var13);
+                FullscreenFocusCanvas.field_a.setBounds(var7Lifetime1, 31407, var8, var6_int, var13);
               }
             }
           }

@@ -98,7 +98,7 @@ final class SplitAnimation extends EventAnimation {
             return null;
           }
           if (var2_int == 2) {
-            stackIn_6_0 = ih.a(param0, param1 ^ -276);
+            stackIn_6_0 = FirstBattleTutorialLesson.a(param0, param1 ^ -276);
             return stackIn_6_0;
           }
           if (var2_int == 1) {

@@ -42,7 +42,7 @@ final class OhNoEvent extends SpecialEvent {
         DefaultWidgetRenderer.field_h = null;
         BuffVendorAnimation.field_C = null;
         PlayerContextMenu.field_h = null;
-        nia.field_l = null;
+        CreatureFeedingTutorialLesson.field_l = null;
         PacketBuffer.field_f = null;
         BattleState.field_I = null;
         rw.field_a = null;
@@ -50,7 +50,7 @@ final class OhNoEvent extends SpecialEvent {
           dj.field_c.field_s.field_k = null;
         }
         vj.field_m = null;
-        lw.field_b = null;
+        TutorialLesson.field_b = null;
         MatchingFieldValidator.field_k = null;
         ShieldAnimation.field_v = null;
         fe.field_j = null;
@@ -58,7 +58,7 @@ final class OhNoEvent extends SpecialEvent {
         ve.field_m = (Sprite[][]) null;
         bfa.field_b = null;
         StickyAnimation.field_x = null;
-        wd.field_w = null;
+        WidgetStyle.field_w = null;
         IncomingAnimation.field_v = null;
         MusicPatchEnvelope.field_m = null;
         GasCloudEvent.field_q = null;

@@ -255,7 +255,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "mu_chat_tips");
                 if (var2 != null) {
-                  dea.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ArenaBasicsTutorialLesson.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "mu_chat_game");
                 if (null != var2) {
@@ -747,7 +747,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "you_can_ask_to_join");
                 if (null != var2) {
-                  dp.field_m = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  ShoppingBagTutorialLesson.field_m = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "you_cannot_join_in_progress");
                 if (null != var2) {
@@ -875,7 +875,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "thisisrunescapeclan_notowner");
                 if (var2 != null) {
-                  wa.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  WelcomeTutorialLesson.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "runescapeclan");
                 if (var2 != null) {
@@ -1053,7 +1053,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "rule_0_1");
                 if (var2 != null) {
-                  bda.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ArenaIntroductionTutorialLesson.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "rule_0_2");
                 if (null != var2) {
@@ -1401,7 +1401,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "create");
                 if (null != var2) {
-                  dp.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ShoppingBagTutorialLesson.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "create_pleasechooseapassword");
                 if (null != var2) {
@@ -1825,7 +1825,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "removeignorefirst");
                 if (null != var2) {
-                  bda.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ArenaIntroductionTutorialLesson.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "removefriendfirst");
                 if (null != var2) {
@@ -2023,7 +2023,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "rankings");
                 if (null != var2) {
-                  wa.field_l = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  WelcomeTutorialLesson.field_l = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "achievements");
                 if (var2 != null) {
@@ -2674,15 +2674,15 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "members_expansion_benefits,0");
                 if (null != var2) {
-                  bda.field_n[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ArenaIntroductionTutorialLesson.field_n[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "members_expansion_benefits,1");
                 if (var2 != null) {
-                  bda.field_n[1] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  ArenaIntroductionTutorialLesson.field_n[1] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "members_expansion_benefits,2");
                 if (var2 != null) {
-                  bda.field_n[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ArenaIntroductionTutorialLesson.field_n[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "members_expansion_price_top");
                 if (null != var2) {
@@ -2782,7 +2782,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "fs_accept_countdown_pl");
                 if (var2 != null) {
-                  sc.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BattleResultsTutorialLesson.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "fs_nonmember");
                 if (null != var2) {

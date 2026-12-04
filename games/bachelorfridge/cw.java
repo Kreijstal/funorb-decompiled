@@ -237,21 +237,21 @@ final class cw extends UiComponent {
         try {
           this.field_Db = new UiComponent(0L, param1);
           this.field_vb = new UiComponent(0L, param2);
-          this.a(-1, this.field_Db);
-          this.a(-1, this.field_vb);
+          this.addChildComponent(-1, this.field_Db);
+          this.addChildComponent(-1, this.field_vb);
           this.field_wb = new UiComponent(0L, (UiComponent) null);
-          this.a(-1, this.field_wb);
+          this.addChildComponent(-1, this.field_wb);
           this.field_Ab = new UiComponent(0L, param3);
           this.field_xb = new UiComponent(0L, param3);
           this.field_xb.field_qb = true;
           var9 = this.field_Ab;
           var10 = var9;
           var10.field_qb = true;
-          this.field_wb.a(-1, this.field_Ab);
-          this.field_wb.a(-1, this.field_xb);
+          this.field_wb.addChildComponent(-1, this.field_Ab);
+          this.field_wb.addChildComponent(-1, this.field_xb);
           this.field_Bb = new UiComponent(0L, param4);
           this.field_Bb.field_ub = true;
-          this.field_wb.a(-1, this.field_Bb);
+          this.field_wb.addChildComponent(-1, this.field_Bb);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

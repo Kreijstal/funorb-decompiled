@@ -55,8 +55,8 @@ final class RageEvent extends SpecialEvent {
     }
 
     final static void e(int param0) {
-        fja.field_a.a(18, 31407, tv.field_o.field_sb - (IntrusiveDeque.field_c ? 2 + (rj.field_j + 2 + 40) : 0), 0, 0);
-        oca.field_n.a(18, param0 ^ 31407, rj.field_j + 42, tv.field_o.field_sb - (rj.field_j + 2 + 40), param0);
+        fja.field_a.setBounds(18, 31407, tv.field_o.field_sb - (IntrusiveDeque.field_c ? 2 + (rj.field_j + 2 + 40) : 0), 0, 0);
+        oca.field_n.setBounds(18, param0 ^ 31407, rj.field_j + 42, tv.field_o.field_sb - (rj.field_j + 2 + 40), param0);
         qba.field_m.a((byte) -58, tv.field_o.field_p - 20, 0, 20, tv.field_o.field_sb, rj.field_j, 2);
     }
 

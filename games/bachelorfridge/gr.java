@@ -63,7 +63,7 @@ final class gr {
           if (var2 != null) {
             EventEffect.a(SlowAllAnimation.field_w, param0 + 3, (String) (var2), 0, (String) null);
           } else {
-            var3 = cha.field_l;
+            var3 = CreatureViewerTutorialLesson.field_l;
             var3 = DisplacementOperator.a(-123, var3);
             var4 = "";
             var5 = "|";

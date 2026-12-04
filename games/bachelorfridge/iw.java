@@ -34,9 +34,9 @@ final class iw {
             !(param2 <= mba.field_a.length)) {
             mba.field_a = new int[param2 * 2];
           }
-          if (null == sc.field_o ||
-            !(sc.field_o.length >= param2)) {
-            sc.field_o = new int[2 * param2];
+          if (null == BattleResultsTutorialLesson.field_o ||
+            !(BattleResultsTutorialLesson.field_o.length >= param2)) {
+            BattleResultsTutorialLesson.field_o = new int[2 * param2];
           }
           if (ContentTransitionDialog.field_X == null) {
             ContentTransitionDialog.field_X = new int[2 * param2];
@@ -120,9 +120,9 @@ final class iw {
               !(param2 <= mba.field_a.length)) {
               mba.field_a = new int[param2 * 2];
             }
-            if (null == sc.field_o ||
-              !(sc.field_o.length >= param2)) {
-              sc.field_o = new int[2 * param2];
+            if (null == BattleResultsTutorialLesson.field_o ||
+              !(BattleResultsTutorialLesson.field_o.length >= param2)) {
+              BattleResultsTutorialLesson.field_o = new int[2 * param2];
             }
             if (ContentTransitionDialog.field_X == null) {
               ContentTransitionDialog.field_X = new int[2 * param2];
@@ -206,9 +206,9 @@ final class iw {
               !(param2 <= mba.field_a.length)) {
               mba.field_a = new int[param2 * 2];
             }
-            if (null == sc.field_o ||
-              !(sc.field_o.length >= param2)) {
-              sc.field_o = new int[2 * param2];
+            if (null == BattleResultsTutorialLesson.field_o ||
+              !(BattleResultsTutorialLesson.field_o.length >= param2)) {
+              BattleResultsTutorialLesson.field_o = new int[2 * param2];
             }
             if (ContentTransitionDialog.field_X == null) {
               ContentTransitionDialog.field_X = new int[2 * param2];

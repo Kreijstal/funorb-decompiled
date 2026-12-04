@@ -13,7 +13,7 @@ final class ReportAbusePanel extends WidgetContainer implements WidgetActionList
           if (param1 != 59) {
             field_G = (AccountRequestState) null;
           }
-          fo.field_a.a(param1 ^ -60, param0);
+          fo.field_a.addChildComponent(param1 ^ -60, param0);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "dka.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

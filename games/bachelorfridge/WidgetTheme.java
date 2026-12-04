@@ -22,34 +22,34 @@ final class WidgetTheme {
     int field_d;
     static String field_g;
 
-    final void a(BitmapFont param0, boolean param1) {
+    final void initializeWidgetStyles(BitmapFont param0, boolean param1) {
         DefaultWidgetRenderer var17 = null;
-        wd var4 = null;
+        WidgetStyle var4 = null;
         Sprite[] var5 = null;
         ArgbSprite var16 = null;
         ArgbSprite var18 = null;
         int var7_int = 0;
-        wd var6 = null;
-        wd var7 = null;
+        WidgetStyle var6 = null;
+        WidgetStyle var7 = null;
         via discarded$0 = null;
         bka discarded$1 = null;
-        wd var8 = null;
+        WidgetStyle var8 = null;
         Sprite[] var9 = null;
         Sprite[] var10 = null;
         Sprite dupTemp$2 = null;
-        wd var11 = null;
-        wd var12 = null;
+        WidgetStyle var11 = null;
+        WidgetStyle var12 = null;
         Sprite var13 = null;
-        wd var14 = null;
-        wd var19 = null;
+        WidgetStyle var14 = null;
+        WidgetStyle var19 = null;
         int var15 = BachelorFridge.field_y;
-        wd var14Lifetime1;
-        wd var14Lifetime2;
+        WidgetStyle var14Lifetime1;
+        WidgetStyle var14Lifetime2;
         try {
           var17 = new DefaultWidgetRenderer(param0, 2, 2, 2236962, 1, 1, 1, 2 + (param0.field_u + param0.field_B));
           this.field_i = (WidgetRenderer) ((Object) var17);
           var17.field_k = 16777215;
-          var4 = new wd();
+          var4 = new WidgetStyle();
           var17.copyStyleTo(-44, var4);
           var4.field_f = 11711154;
           var4.field_p = 15658734;
@@ -62,9 +62,9 @@ final class WidgetTheme {
           this.field_k = 3;
           this.field_n = -1;
           this.field_p = 3;
-          var4.a(0, (byte) 78).setTextColor(15658734, -25251).setBackgroundSprites(MovementAnimation.a(7829367, -95, 10066329, 8947848), (byte) -40);
-          var4.a(1, (byte) 78).setBackgroundSprites(MovementAnimation.a(13421772, -34, 10066329, 11184810), (byte) -40);
-          var4.a(3, (byte) 78).setBackgroundSprites(MovementAnimation.a(10066329, -32, 7829367, 8947848), (byte) -40).setHorizontalOffset((byte) -88, 1).setVerticalOffset((byte) 0, 1);
+          var4.createStateStyle(0, (byte) 78).setTextColor(15658734, -25251).setBackgroundSprites(MovementAnimation.a(7829367, -95, 10066329, 8947848), (byte) -40);
+          var4.createStateStyle(1, (byte) 78).setBackgroundSprites(MovementAnimation.a(13421772, -34, 10066329, 11184810), (byte) -40);
+          var4.createStateStyle(3, (byte) 78).setBackgroundSprites(MovementAnimation.a(10066329, -32, 7829367, 8947848), (byte) -40).setHorizontalOffset((byte) -88, 1).setVerticalOffset((byte) 0, 1);
           if (!param1) {
             this.field_i = (WidgetRenderer) null;
           }
@@ -75,22 +75,22 @@ final class WidgetTheme {
             var16.field_v[var7_int] = 1077952576;
           }
           var5[4] = (Sprite) ((Object) var18);
-          var4.a(4, (byte) 78).setResetBeforeApplying(true, -2147483648).setBackgroundSprites(var5, (byte) -40);
-          var4.a(5, (byte) 78).setBackgroundSprites(SocketConnector.a(0, 65793, 3, 0, 0), (byte) -40).setResetBeforeApplying(true, -2147483648).setTextColor(-1, -25251);
+          var4.createStateStyle(4, (byte) 78).setResetBeforeApplying(true, -2147483648).setBackgroundSprites(var5, (byte) -40);
+          var4.createStateStyle(5, (byte) 78).setBackgroundSprites(SocketConnector.a(0, 65793, 3, 0, 0), (byte) -40).setResetBeforeApplying(true, -2147483648).setTextColor(-1, -25251);
           this.field_r = (WidgetRenderer) ((Object) var4);
-          var6 = new wd(var4, true);
+          var6 = new WidgetStyle(var4, true);
           var6.field_m = 0;
-          var7 = new wd(var4, true);
+          var7 = new WidgetStyle(var4, true);
           var7.field_m = 0;
-          var7.a((byte) 95, BoundedRandomAccessFile.a(8947848, -16));
-          var7.a(1, (byte) 78).setBackgroundSprites(BoundedRandomAccessFile.a(11184810, -25), (byte) -40).setTextColor(2236962, -25251);
+          var7.setNineSliceSpritesForAllStates((byte) 95, BoundedRandomAccessFile.a(8947848, -16));
+          var7.createStateStyle(1, (byte) 78).setBackgroundSprites(BoundedRandomAccessFile.a(11184810, -25), (byte) -40).setTextColor(2236962, -25251);
           this.field_h = (WidgetRenderer) ((Object) new sea(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new via(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new bka(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
-          var8 = new wd();
+          var8 = new WidgetStyle();
           var17.copyStyleTo(-24, var8);
-          var8.a(0, (byte) 78).setBackgroundSprites(MovementAnimation.a(10066329, -99, 7829367, 15658734), (byte) -40).setTextColor(1118481, -25251).setTextShadowColor(127, -1);
-          var8.a(4, (byte) 78).setResetBeforeApplying(true, -2147483648).setBackgroundSprites(var5, (byte) -40);
+          var8.createStateStyle(0, (byte) 78).setBackgroundSprites(MovementAnimation.a(10066329, -99, 7829367, 15658734), (byte) -40).setTextColor(1118481, -25251).setTextShadowColor(127, -1);
+          var8.createStateStyle(4, (byte) 78).setResetBeforeApplying(true, -2147483648).setBackgroundSprites(var5, (byte) -40);
           this.field_s = (WidgetRenderer) ((Object) var8);
           var9 = new Sprite[9];
           var9[4] = new Sprite(2, 1);
@@ -99,29 +99,29 @@ final class WidgetTheme {
           dupTemp$2 = var9[4];
           dupTemp$2.field_v = new int[]{6710886, 7829367};
           var10[4].field_v = new int[]{6710886, 7829367};
-          var11 = new wd();
-          var12 = new wd();
-          var11.a(0, 69, var9);
-          var12.a(0, 115, var10);
+          var11 = new WidgetStyle();
+          var12 = new WidgetStyle();
+          var11.setStateNineSliceSprites(0, 69, var9);
+          var12.setStateNineSliceSprites(0, 115, var10);
           var13 = new Sprite(7, 4);
           var13.field_v = new int[]{8947848, 8947848, 8947848, 13421772, 8947848, 8947848, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772};
-          var14 = new wd(var4, true);
-          var14.a(var13.copy(), -110);
+          var14 = new WidgetStyle(var4, true);
+          var14.setSpriteForAllStates(var13.copy(), -110);
           var13.rotateClockwise();
-          var14Lifetime1 = new wd(var4, true);
-          var14Lifetime1.a(var13.copy(), -99);
+          var14Lifetime1 = new WidgetStyle(var4, true);
+          var14Lifetime1.setSpriteForAllStates(var13.copy(), -99);
           var13.rotateClockwise();
-          var14Lifetime2 = new wd(var4, true);
-          var14Lifetime2.a(var13.copy(), -84);
+          var14Lifetime2 = new WidgetStyle(var4, true);
+          var14Lifetime2.setSpriteForAllStates(var13.copy(), -84);
           var13.rotateClockwise();
-          var19 = new wd(var4, true);
-          var19.a(var13, -79);
+          var19 = new WidgetStyle(var4, true);
+          var19.setSpriteForAllStates(var13, -79);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "qh.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final static void a(byte param0) {
+    final static void buildCaseInsensitiveNameIndex(byte param0) {
         int var2 = 0;
         int var1_int = 0;
         int var3 = 0;
@@ -151,7 +151,7 @@ final class WidgetTheme {
         field_g = null;
     }
 
-    private final void a(int param0, String param1, int param2, int param3) {
+    private final void drawWrappedTooltip(int param0, String param1, int param2, int param3) {
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
         String stackIn_29_2 = null;
@@ -232,7 +232,7 @@ final class WidgetTheme {
         }
     }
 
-    private final void a(String param0, int param1, int param2, int param3) {
+    private final void drawSingleLineTooltip(String param0, int param1, int param2, int param3) {
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -273,14 +273,14 @@ final class WidgetTheme {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void fillThemeRectangleAlpha(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param2 != 27209) {
-          this.a(106, 96, 101, 90, 116, 89, -113);
+          this.fillThemeRectangleAlpha(106, 96, 101, 90, 116, 89, -113);
         }
         SoftwareRasterizer.fillRectangleAlpha(param6, param1, param5, param4, param0, param3);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawConnectorBrackets(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var10 = BachelorFridge.field_y;
         int var8 = param6 + param0;
         if (param1 > param3) {
@@ -311,7 +311,7 @@ final class WidgetTheme {
         }
     }
 
-    final static void c(byte param0) {
+    final static void clearSharedRasterBuffer(byte param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -321,7 +321,7 @@ final class WidgetTheme {
         RuntimeException var1_ref = null;
         var4 = BachelorFridge.field_y;
         try {
-          var5 = wa.field_m;
+          var5 = WelcomeTutorialLesson.field_m;
           var1 = var5;
           var2 = 0;
           var3 = var5.length;
@@ -346,14 +346,14 @@ final class WidgetTheme {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final void drawThemeLine(int param0, int param1, int param2, int param3, int param4, int param5) {
         SoftwareRasterizer.drawLine(param1, param2, param0, param3, param4);
         if (param5 != 1) {
           this.field_k = 72;
         }
     }
 
-    final void a(byte param0, int param1, int param2, String param3) {
+    final void drawTooltip(byte param0, int param1, int param2, String param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -364,9 +364,9 @@ final class WidgetTheme {
             this.field_m = (BitmapFont) null;
           }
           if (!this.field_b) {
-            this.a(param3, -96, param2, param1);
+            this.drawSingleLineTooltip(param3, -96, param2, param1);
           } else {
-            this.a(-24, param3, param1, param2);
+            this.drawWrappedTooltip(-24, param3, param1, param2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -383,7 +383,7 @@ final class WidgetTheme {
         }
     }
 
-    final static void b(byte param0) {
+    final static void snapshotPointerInput(byte param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         var1 = uc.field_m;
@@ -396,7 +396,7 @@ final class WidgetTheme {
           gja.field_j = false;
           lf.field_c = BevelOperator.field_l;
           if (param0 <= 103) {
-            WidgetTheme.a(94, -48, 114, -68, -92, -64, 34, 23);
+            WidgetTheme.drawConnectorBrackets(94, -48, 114, -68, -92, -64, 34, 23);
           }
           nfa.field_a = FishRainEvent.field_u;
           jc.field_r = dma.field_c;

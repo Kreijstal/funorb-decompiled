@@ -127,10 +127,10 @@ final class FishRainSpecial extends SpecialOrder {
             }
             FlySpecial.field_p[var2_int].draw(77 * var2_int + 36, 91);
           }
-          RasterBuffer.field_d.a(true, 7802);
+          RasterBuffer.field_d.drawComponentTree(true, 7802);
           jha.field_g.drawText(SnowEvent.field_t, 22, 146, 16370176, -1);
           WidgetWrapper.field_z.drawText(SnowEvent.field_t, 22, 146, 65793, -1);
-          if (mg.field_m.field_a >= dea.field_n) {
+          if (mg.field_m.field_a >= ArenaBasicsTutorialLesson.field_n) {
             fba.field_a.draw(48 + IntrusiveNode.field_a.field_kb, 4 + IntrusiveNode.field_a.field_rb);
             if (IntrusiveNode.field_a.field_T) {
               bn.field_h.draw(48 + IntrusiveNode.field_a.field_kb, IntrusiveNode.field_a.field_rb + 4);
@@ -150,7 +150,7 @@ final class FishRainSpecial extends SpecialOrder {
           }
           ((BinaryBitmapFont) (Object) stackIn_15_0).drawCentred(stackIn_15_1, stackIn_15_2, stackIn_15_3, stackIn_16_4, -1);
           WidgetWrapper.field_z.drawCentred(ow.field_n, 530, 446, 16204, -1);
-          ug.field_q.a(true, param1 + 7766);
+          ug.field_q.drawComponentTree(true, param1 + 7766);
           if (null != qg.field_b.children) {
             SoftwareRasterizer.setClip(ug.field_q.field_kb, ug.field_q.field_rb, ug.field_q.field_sb + ug.field_q.field_kb, ug.field_q.field_p + ug.field_q.field_rb);
             var2 = (kr) (qg.field_b.children.beginForward((byte) 90));
@@ -162,7 +162,7 @@ final class FishRainSpecial extends SpecialOrder {
             SoftwareRasterizer.resetClip();
           }
           jha.field_g.drawText(AgeValidator.field_g, 452, 306, 65793, -1);
-          var4 = lga.substituteIndexedPlaceholders(true, new String[]{ti.a((byte) -118, 2, (long)dea.field_n, SetMoveSlotCooldownEffect.field_k, true)}, vla.field_u);
+          var4 = lga.substituteIndexedPlaceholders(true, new String[]{ti.a((byte) -118, 2, (long)ArenaBasicsTutorialLesson.field_n, SetMoveSlotCooldownEffect.field_k, true)}, vla.field_u);
           jha.field_g.drawRightAligned(var4, 600, 306, 16699649, -1);
           WidgetWrapper.field_z.drawRightAligned(var4, 600, 306, 65793, -1);
           jha.field_g.drawText(GameMenuScreen.field_c, 452, 400, 65793, -1);

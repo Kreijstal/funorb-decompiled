@@ -379,21 +379,21 @@ final class gba extends UiComponent {
           this.field_vb = stackIn_4_1;
           this.field_Fb = new UiComponent(0L, param1);
           this.field_Eb = new UiComponent(0L, param2);
-          this.a(-1, this.field_Fb);
-          this.a(-1, this.field_Eb);
+          this.addChildComponent(-1, this.field_Fb);
+          this.addChildComponent(-1, this.field_Eb);
           this.field_zb = new UiComponent(0L, (UiComponent) null);
-          this.a(-1, this.field_zb);
+          this.addChildComponent(-1, this.field_zb);
           this.field_Cb = new UiComponent(0L, param3);
           this.field_Gb = new UiComponent(0L, param3);
           var10 = this.field_Cb;
           var11 = var10;
           this.field_Gb.field_qb = true;
           var11.field_qb = true;
-          this.field_zb.a(-1, this.field_Cb);
-          this.field_zb.a(-1, this.field_Gb);
+          this.field_zb.addChildComponent(-1, this.field_Cb);
+          this.field_zb.addChildComponent(-1, this.field_Gb);
           this.field_wb = new UiComponent(0L, param4);
           this.field_wb.field_ub = true;
-          this.field_zb.a(-1, this.field_wb);
+          this.field_zb.addChildComponent(-1, this.field_wb);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

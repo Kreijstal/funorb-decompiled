@@ -74,7 +74,7 @@ class UiComponent extends UiNode {
         this(ew.a((byte) 8, (CharSequence) ((Object) param0)), param1, param2, param3, param4, param5, param6);
     }
 
-    final void a(boolean param0, UiComponent param1, UiComponent param2, int param3) {
+    final void positionComponentBelow(boolean param0, UiComponent param1, UiComponent param2, int param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -114,7 +114,7 @@ class UiComponent extends UiNode {
         }
     }
 
-    final void a(int param0, UiComponent param1) {
+    final void addChildComponent(int param0, UiComponent param1) {
         try {
           if (param0 != -1) {
             this.field_Q = 109;
@@ -128,7 +128,7 @@ class UiComponent extends UiNode {
         }
     }
 
-    final void a(UiComponent param0, int param1) {
+    final void inheritComponentStyle(UiComponent param0, int param1) {
         boolean stackIn_81_1 = false;
         RuntimeException stackIn_99_0 = null;
         StringBuilder stackIn_99_1 = null;
@@ -278,7 +278,7 @@ class UiComponent extends UiNode {
         this(param0, param1, 0, 0, 0, 0, param2);
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void setBounds(int param0, int param1, int param2, int param3, int param4) {
         this.field_W = 0;
         this.field_I = 0;
         if (param1 != 31407) {
@@ -292,7 +292,7 @@ class UiComponent extends UiNode {
         this.field_rb = param4;
     }
 
-    final void a(int param0, int param1, boolean param2, int param3) {
+    final void layoutScrollableChildren(int param0, int param1, boolean param2, int param3) {
         int var5;
         int var6;
         int var7;
@@ -340,30 +340,30 @@ class UiComponent extends UiNode {
         this.field_hb = var8 - var7;
     }
 
-    final void a(boolean param0, int param1) {
-        this.a(false, false, 0, false, param1 ^ -2147475846, 0, SoftwareRasterizer.field_c, param0, SoftwareRasterizer.field_i, true, false);
+    final void drawComponentTree(boolean param0, int param1) {
+        this.drawComponent(false, false, 0, false, param1 ^ -2147475846, 0, SoftwareRasterizer.field_c, param0, SoftwareRasterizer.field_i, true, false);
         if (param1 != 7802) {
           this.field_jb = (BitmapFont) null;
         }
     }
 
-    final void a(int param0, boolean param1) {
+    final void updateComponentTreeInput(int param0, boolean param1) {
         if (param0 != 19842) {
-          this.b(68, -125);
+          this.measureContentWidth(68, -125);
         }
         mu.field_k = !param1 ? true : false;
         ProceduralTextureGraph.field_x = !param1 ? true : false;
-        this.a(true, 0, false, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c, 0);
+        this.updateComponentInput(true, 0, false, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c, 0);
     }
 
-    final int e(int param0) {
+    final int measurePreferredWidth(int param0) {
         if (param0 != -1) {
-          this.b(54, -31);
+          this.measureContentWidth(54, -31);
         }
-        return this.b(2147483647, param0 - 37);
+        return this.measureContentWidth(2147483647, param0 - 37);
     }
 
-    final void d(byte param0) {
+    final void markChildComponentsDirty(byte param0) {
         UiComponent var4 = null;
         int var3 = BachelorFridge.field_y;
         if (param0 < 115) {
@@ -373,13 +373,13 @@ class UiComponent extends UiNode {
           var4 = (UiComponent) (this.children.beginBackward(6));
           while (var4 != null) {
             var4.field_q = true;
-            var4.d((byte) 118);
+            var4.markChildComponentsDirty((byte) 118);
             var4 = (UiComponent) (this.children.nextBackward((byte) 116));
           }
         }
     }
 
-    private final void a(boolean param0, boolean param1, int param2, boolean param3, int param4, int param5, int param6, boolean param7, int param8, boolean param9, boolean param10) {
+    private final void drawComponent(boolean param0, boolean param1, int param2, boolean param3, int param4, int param5, int param6, boolean param7, int param8, boolean param9, boolean param10) {
         boolean stackIn_7_0 = false;
         int var12;
         int var13;
@@ -555,14 +555,14 @@ class UiComponent extends UiNode {
         if (null != this.children) {
           var23_ref = (UiComponent) (this.children.beginForward((byte) 90));
           while (var23_ref != null) {
-            var23_ref.a(param0, this.field_tb, var20 + this.field_M, param3, -2147483648, this.field_D + var19, this.field_p, param7, this.field_sb, param9, param10);
+            var23_ref.drawComponent(param0, this.field_tb, var20 + this.field_M, param3, -2147483648, this.field_D + var19, this.field_p, param7, this.field_sb, param9, param10);
             var23_ref = (UiComponent) (this.children.nextForward(0));
           }
         }
         SoftwareRasterizer.setClip(var12, var13, var14, var15);
     }
 
-    final int b(int param0, int param1) {
+    final int measureContentWidth(int param0, int param1) {
         UiComponent var5 = null;
         int var6 = 0;
         int var5_int = 0;
@@ -596,7 +596,7 @@ class UiComponent extends UiNode {
         return var3;
     }
 
-    private final void a(boolean param0, int param1, boolean param2, int param3, int param4, int param5) {
+    private final void updateComponentInput(boolean param0, int param1, boolean param2, int param3, int param4, int param5) {
         boolean stackIn_30_1 = false;
         boolean stackIn_38_1 = false;
         int var7;
@@ -676,7 +676,7 @@ class UiComponent extends UiNode {
         if (null != this.children) {
           var13 = (UiComponent) (this.children.beginBackward(6));
           while (var13 != null) {
-            var13.a(param0, this.field_D, false, this.field_sb, this.field_p, this.field_M);
+            var13.updateComponentInput(param0, this.field_D, false, this.field_sb, this.field_p, this.field_M);
             var13 = (UiComponent) (this.children.nextBackward((byte) 116));
           }
         }
@@ -757,7 +757,7 @@ class UiComponent extends UiNode {
           this.field_kb = param2;
           this.field_p = param5;
           this.key = param0;
-          this.a(param1, 56);
+          this.inheritComponentStyle(param1, 56);
           if (param6 != null) {
             this.field_Z = param6;
           }

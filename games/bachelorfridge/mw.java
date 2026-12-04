@@ -91,7 +91,7 @@ final class mw extends TileEffect {
     }
 
     final boolean b(int param0) {
-        nia.e((byte) 113);
+        CreatureFeedingTutorialLesson.e((byte) 113);
         if (Math.max(Math.min(Math.pow(0.5 + Math.sin((double)this.field_j / 20.0), 6.0), 1.0), 0.0) <= 0.1) {
           this.field_f = this.field_f + 1;
         } else {
@@ -170,7 +170,7 @@ final class mw extends TileEffect {
         super(param0, param1, param2);
         this.field_h = 0;
         try {
-          nia.e((byte) 17);
+          CreatureFeedingTutorialLesson.e((byte) 17);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "mw.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

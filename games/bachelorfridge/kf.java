@@ -14,28 +14,28 @@ final class kf {
         FullscreenFocusCanvas.field_b = SoftwareRasterizer.field_i;
         IncomingAnimation.f(199);
         ChangeHealthAndStatusEffect.field_j.a(0, -42 + MoveInfoPanel.field_e.field_p, 0, MoveInfoPanel.field_e.field_sb, (byte) 59);
-        dea.field_m.a(rg.field_h, 31407, SetMoveSlotCooldownEffect.field_m.field_sb, 0, 0);
+        ArenaBasicsTutorialLesson.field_m.setBounds(rg.field_h, 31407, SetMoveSlotCooldownEffect.field_m.field_sb, 0, 0);
         int var1 = 2 + rg.field_h;
-        tv.field_o.a(SetMoveSlotCooldownEffect.field_m.field_p - (IntrusiveDeque.field_c ? var1 : 0), 31407, SetMoveSlotCooldownEffect.field_m.field_sb, 0, IntrusiveDeque.field_c ? var1 : 0);
+        tv.field_o.setBounds(SetMoveSlotCooldownEffect.field_m.field_p - (IntrusiveDeque.field_c ? var1 : 0), 31407, SetMoveSlotCooldownEffect.field_m.field_sb, 0, IntrusiveDeque.field_c ? var1 : 0);
         RageEvent.e(0);
-        mc.field_g.a(40, 31407, MoveInfoPanel.field_e.field_sb, 0, -40 + MoveInfoPanel.field_e.field_p);
-        BoardTile.field_f.a(30, 31407, FullHealSpecial.field_r.field_sb, 0, 0);
-        nea.field_yb.a(FullHealSpecial.field_r.field_p - 72, param0 + 31413, FullHealSpecial.field_r.field_sb, 0, 30);
-        fl.field_m.a(30, 31407, 68, 5, 5);
+        mc.field_g.setBounds(40, 31407, MoveInfoPanel.field_e.field_sb, 0, -40 + MoveInfoPanel.field_e.field_p);
+        BoardTile.field_f.setBounds(30, 31407, FullHealSpecial.field_r.field_sb, 0, 0);
+        nea.field_yb.setBounds(FullHealSpecial.field_r.field_p - 72, param0 + 31413, FullHealSpecial.field_r.field_sb, 0, 30);
+        fl.field_m.setBounds(30, 31407, 68, 5, 5);
         if (param0 == -6) {
-          nd.field_i.a(30, param0 + 31413, 78, 75, 5);
-          ScavengerSpecial.field_q.a(30, param0 ^ -31403, 48, 155, 5);
-          SplitSpecial.field_p.a(30, 31407, 48, 205, 5);
+          nd.field_i.setBounds(30, param0 + 31413, 78, 75, 5);
+          ScavengerSpecial.field_q.setBounds(30, param0 ^ -31403, 48, 155, 5);
+          SplitSpecial.field_p.setBounds(30, 31407, 48, 205, 5);
           var2 = IntrusiveDeque.field_c ? 250 : 200;
-          ModalDialog.field_F.a(30, param0 + 31413, -var2 + 363, var2 + 5, 5);
-          TextLinkRegion.field_l.a(30, 31407, -370 + FullHealSpecial.field_r.field_sb - 5, 370, 5);
+          ModalDialog.field_F.setBounds(30, param0 + 31413, -var2 + 363, var2 + 5, 5);
+          TextLinkRegion.field_l.setBounds(30, 31407, -370 + FullHealSpecial.field_r.field_sb - 5, 370, 5);
           p.field_n.a((byte) -58, -10 + (nea.field_yb.field_p - 32), 5, 37, -5 + (nea.field_yb.field_sb - 5), rj.field_j, 2);
           var3 = (FullHealSpecial.field_r.field_sb + 2) / 2;
-          ae.field_a.a(40, 31407, -2 + var3, 0, -40 + FullHealSpecial.field_r.field_p);
+          ae.field_a.setBounds(40, 31407, -2 + var3, 0, -40 + FullHealSpecial.field_r.field_p);
           if (!IntrusiveDeque.field_c) {
             var3 = 0;
           }
-          BagpipeAnimation.field_y.a(40, 31407, -var3 + FullHealSpecial.field_r.field_sb, var3, FullHealSpecial.field_r.field_p - 40);
+          BagpipeAnimation.field_y.setBounds(40, 31407, -var3 + FullHealSpecial.field_r.field_sb, var3, FullHealSpecial.field_r.field_p - 40);
           return;
         }
     }

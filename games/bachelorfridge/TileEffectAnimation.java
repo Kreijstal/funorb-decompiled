@@ -76,7 +76,7 @@ final class TileEffectAnimation extends AnimationNode {
             var6 = var6 | 16;
           }
           StandardContentDialog.field_fb.writeByte(var6, 0);
-          var7 = pi.readSavedAppletSettings(11713, nia.d(param1 - 31768));
+          var7 = pi.readSavedAppletSettings(11713, CreatureFeedingTutorialLesson.d(param1 - 31768));
           if (var7 == null) {
             var7 = "";
           }
@@ -84,7 +84,7 @@ final class TileEffectAnimation extends AnimationNode {
           if (null != ij.field_m) {
             StandardContentDialog.field_fb.writePrefixedString(ij.field_m, 86);
           }
-          wd.a(SlowAllEvent.field_q, (byte) -126, StandardContentDialog.field_fb, ProxySocketConnector.field_g, SuperSpeedSpecial.field_p);
+          WidgetStyle.a(SlowAllEvent.field_q, (byte) -126, StandardContentDialog.field_fb, ProxySocketConnector.field_g, SuperSpeedSpecial.field_p);
           StandardContentDialog.field_fb.writeLengthShort((byte) -88, StandardContentDialog.field_fb.position - var5_int);
           ConfirmedEmailAvailabilityValidator.a(-1, 85);
           return;

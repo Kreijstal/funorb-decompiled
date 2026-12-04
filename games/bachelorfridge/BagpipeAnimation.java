@@ -242,7 +242,7 @@ final class BagpipeAnimation extends EventAnimation {
             }
           }
           bha.field_o = param3;
-          dp.field_q = param2;
+          ShoppingBagTutorialLesson.field_q = param2;
           BuffVendorSpecial.field_q = param0;
           ActorAnimation.field_m = new Sprite[param1.length];
           for (var7 = param4; param1.length > var7; var7++) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bda extends lw {
+final class ArenaIntroductionTutorialLesson extends TutorialLesson {
     static String field_o;
     static String[] field_n;
     static UiComponent[] field_m;
@@ -22,13 +22,13 @@ final class bda extends lw {
         field_m = null;
     }
 
-    final void a(int param0, byte param1) {
+    final void handleTutorialEvent(int param0, byte param1) {
         int var4;
         var4 = BachelorFridge.field_y;
         if (param0 != 34) {
           if (param0 == 19) {
-            this.b(1);
-            this.c(param1 ^ 17);
+            this.recordTutorialStep(1);
+            this.showTutorialTip(param1 ^ 17);
           } else {
             if (param0 == 18 &&
               this.field_e >= 1) {
@@ -37,29 +37,29 @@ final class bda extends lw {
           }
         } else {
           if (0 == this.field_e) {
-            this.b(1);
-            this.c(101);
+            this.recordTutorialStep(1);
+            this.showTutorialTip(101);
           }
           if (this.field_e == 1) {
             MartyrAnimation.field_x = true;
           }
           if (um.a(true) &&
-            this.c((byte) 95)) {
+            this.isLessonComplete((byte) 95)) {
             ShieldSpecial.b(23621);
           }
         }
         if (param1 == 73) {
           return;
         }
-        this.a(-88, (byte) -14);
+        this.handleTutorialEvent(-88, (byte) -14);
     }
 
-    final void a(int param0) {
+    final void resetLessonProgress(int param0) {
         int var2 = -102 % ((59 - param0) / 33);
-        this.c(98);
+        this.showTutorialTip(98);
     }
 
-    final void a(byte param0) {
+    final void drawTutorialHighlights(byte param0) {
         if (param0 < 103) {
           return;
         }
@@ -70,7 +70,7 @@ final class bda extends lw {
         vg.a(sia.field_j, 8640, 22997, 33000, var2 + 4096, 6480, 4096 + var2, sia.field_j.field_o << 3, sia.field_j.field_n << 3);
     }
 
-    bda() {
+    ArenaIntroductionTutorialLesson() {
         super(true, new String[]{DamagePopupAnimation.field_k, EmailFormatValidator.field_g}, au.field_a);
         this.field_c = new int[][]{new int[]{180, 160}, new int[]{180, 390}};
     }

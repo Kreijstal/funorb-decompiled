@@ -155,7 +155,7 @@ final class lga {
         try {
           da.field_d = param0;
           fo.field_a.children.clear(82);
-          fo.field_a.a(-1, da.field_d);
+          fo.field_a.addChildComponent(-1, da.field_d);
           MoveOrder.field_k = param1 ? true : false;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "lga.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -380,7 +380,7 @@ final class lga {
         if (null == kga.field_c) {
           return;
         }
-        wd.a((byte) 70, kga.field_c);
+        WidgetStyle.a((byte) 70, kga.field_c);
         kga.field_c.a(-6, DiveBomberEvent.field_r);
         kga.field_c = null;
         if (null != qt.field_l) {

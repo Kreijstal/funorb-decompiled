@@ -41,7 +41,7 @@ final class nv extends UiComponent {
           nv.releaseStatics(-20);
         }
         this.field_Fb = 2 * param4 + this.field_Gb;
-        this.a(this.field_Ib, 31407, this.field_Fb, param3, param2 - this.field_Ib);
+        this.setBounds(this.field_Ib, 31407, this.field_Fb, param3, param2 - this.field_Ib);
         if (param1 != this.field_zb) {
           this.field_zb = param1;
           this.b(this.field_Bb, false);
@@ -233,7 +233,7 @@ final class nv extends UiComponent {
               var14 = kga.field_a;
             }
             this.field_vb[var13] = new gna(0L, param2, (UiComponent) null, param3, (Sprite) (var14), param6[var13]);
-            this.a(-1, this.field_vb[var13]);
+            this.addChildComponent(-1, this.field_vb[var13]);
             var15 = var17.stringWidth(param6[var13]);
             if (var15 > this.field_Gb) {
               this.field_Gb = var15;

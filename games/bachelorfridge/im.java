@@ -28,7 +28,7 @@ final class im {
             AccountRequestState.field_c = param1;
           }
           mba.field_a[ut.field_l] = param5;
-          sc.field_o[ut.field_l] = param4;
+          BattleResultsTutorialLesson.field_o[ut.field_l] = param4;
           ContentTransitionDialog.field_X[ut.field_l] = param2;
           var6 = param4 + param5 + param2;
           if (var6 != 0) {
@@ -55,7 +55,7 @@ final class im {
           AccountRequestState.field_c = param1;
         }
         mba.field_a[ut.field_l] = param5;
-        sc.field_o[ut.field_l] = param4;
+        BattleResultsTutorialLesson.field_o[ut.field_l] = param4;
         ContentTransitionDialog.field_X[ut.field_l] = param2;
         var6Lifetime1 = param4 + param5 + param2;
         if (var6Lifetime1 != 0) {

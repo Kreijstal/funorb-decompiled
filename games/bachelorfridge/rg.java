@@ -52,10 +52,10 @@ final class rg extends IntrusiveNode {
           var3 = ProgressDialog.field_U.field_f;
           var4 = RaiseSpecial.field_q.field_jb.measureWrappedHeight(param0, 272, RaiseSpecial.field_q.field_B);
           var5 = 7 + (-110 + var3 / param1 - var4 / 2);
-          sb.field_n.a(var3 - 120 - var5 * 2, 31407, 320, (-320 + var2_int) / 2, var5);
+          sb.field_n.setBounds(var3 - 120 - var5 * 2, 31407, 320, (-320 + var2_int) / 2, var5);
           sb.field_n.field_eb = mu.a(11579568, 3, sb.field_n.field_p, 8421504, 2105376, (byte) 17);
-          RaiseSpecial.field_q.a(-24 + (sb.field_n.field_p - 20), 31407, -24 + (-24 + sb.field_n.field_sb), 24, 16);
-          aja.field_l.a(24, param1 ^ 31405, 80, 120, -24 + (-20 + sb.field_n.field_p));
+          RaiseSpecial.field_q.setBounds(-24 + (sb.field_n.field_p - 20), 31407, -24 + (-24 + sb.field_n.field_sb), 24, 16);
+          aja.field_l.setBounds(24, param1 ^ 31405, 80, 120, -24 + (-20 + sb.field_n.field_p));
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "rg.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

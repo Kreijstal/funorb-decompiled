@@ -203,7 +203,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
         var2 = BachelorFridge.field_y;
         try {
           BoardChangeBatch.field_l.serviceOutput();
-          nia.field_m.serviceOutput();
+          CreatureFeedingTutorialLesson.field_m.serviceOutput();
           rq.field_f = rq.field_f - 1;
           if (0 == rq.field_f) {
             rq.field_f = 200;

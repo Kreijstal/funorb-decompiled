@@ -47,7 +47,7 @@ final class ip extends TileEffect {
             stackIn_3_0 = CreatureProfileDialog.field_f;
             return stackIn_3_0;
           }
-          if (wb.a((byte) 52, param0)) {
+          if (FridgeControlsTutorialLesson.a((byte) 52, param0)) {
             stackIn_6_0 = cea.field_a;
             return stackIn_6_0;
           }
@@ -59,7 +59,7 @@ final class ip extends TileEffect {
             stackIn_12_0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, ByteStorage.field_d);
             return stackIn_12_0;
           }
-          if (100 <= bda.field_l) {
+          if (100 <= ArenaIntroductionTutorialLesson.field_l) {
             stackIn_15_0 = c.field_i;
             return stackIn_15_0;
           }

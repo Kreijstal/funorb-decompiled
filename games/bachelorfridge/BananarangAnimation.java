@@ -37,9 +37,9 @@ final class BananarangAnimation extends EventAnimation {
         ew.field_q = null;
         gg.field_a = null;
         gba.field_xb = null;
-        iq.field_l = null;
+        ArenaCombatTutorialLesson.field_l = null;
         PerlinNoiseOperator.field_y = null;
-        wd.field_w = null;
+        WidgetStyle.field_w = null;
         kja.field_e = null;
         SpriteTileOperator.field_r = null;
         vl.field_c = null;
@@ -48,7 +48,7 @@ final class BananarangAnimation extends EventAnimation {
           pja.field_b = null;
           ca.field_c = null;
           OneAnimation.field_E = null;
-          wa.field_n = null;
+          WelcomeTutorialLesson.field_n = null;
           kaa.field_l = null;
           jf.field_l = null;
           hh.field_b = null;
@@ -58,7 +58,7 @@ final class BananarangAnimation extends EventAnimation {
           AccountServiceResult.field_b = null;
           us.field_b = null;
           BattleState.field_I = null;
-          nia.field_l = null;
+          CreatureFeedingTutorialLesson.field_l = null;
           a.field_o = null;
           fba.field_a = null;
           RichTextLayout.field_g = null;
@@ -81,7 +81,7 @@ final class BananarangAnimation extends EventAnimation {
         pja.field_b = null;
         ca.field_c = null;
         OneAnimation.field_E = null;
-        wa.field_n = null;
+        WelcomeTutorialLesson.field_n = null;
         kaa.field_l = null;
         jf.field_l = null;
         hh.field_b = null;
@@ -91,7 +91,7 @@ final class BananarangAnimation extends EventAnimation {
         AccountServiceResult.field_b = null;
         us.field_b = null;
         BattleState.field_I = null;
-        nia.field_l = null;
+        CreatureFeedingTutorialLesson.field_l = null;
         a.field_o = null;
         fba.field_a = null;
         RichTextLayout.field_g = null;

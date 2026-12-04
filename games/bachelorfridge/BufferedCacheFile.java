@@ -20,7 +20,7 @@ final class BufferedCacheFile {
     final static void a(byte param0) {
         if (MoveOrder.field_k) {
           SoftwareRasterizer.darkenRectangle(SoftwareRasterizer.field_f, SoftwareRasterizer.field_j, SoftwareRasterizer.field_h - SoftwareRasterizer.field_f, -SoftwareRasterizer.field_j + SoftwareRasterizer.field_k);
-          fo.field_a.a(false, 7802);
+          fo.field_a.drawComponentTree(false, 7802);
         }
         if (param0 != -50) {
           field_d = (PlatformTaskDispatcher) null;

@@ -59,17 +59,17 @@ final class AirstrikeSpecial extends SpecialOrder {
             field_s = (int[]) null;
           }
           fa.field_k = new UiComponent(0L, dla.field_k);
-          ov.field_d.a(param0 ^ 12237, FullscreenFocusCanvas.field_d);
-          ov.field_d.a(-1, eda.field_k);
-          ov.field_d.a(-1, vl.field_d);
-          ov.field_d.a(param0 ^ 12237, rba.field_a);
-          ov.field_d.a(-1, fa.field_k);
-          rba.field_a.field_xb.field_wb.a(qs.field_m, 80);
+          ov.field_d.addChildComponent(param0 ^ 12237, FullscreenFocusCanvas.field_d);
+          ov.field_d.addChildComponent(-1, eda.field_k);
+          ov.field_d.addChildComponent(-1, vl.field_d);
+          ov.field_d.addChildComponent(param0 ^ 12237, rba.field_a);
+          ov.field_d.addChildComponent(-1, fa.field_k);
+          rba.field_a.field_xb.field_wb.inheritComponentStyle(qs.field_m, 80);
           rba.field_a.field_xb.field_wb.field_Y = 1;
           var5 = rba.field_a.field_xb.field_wb;
           var6 = var5;
           var6.field_N = 1;
-          RageAnimation.field_w.field_xb.field_wb.a(qs.field_m, 88);
+          RageAnimation.field_w.field_xb.field_wb.inheritComponentStyle(qs.field_m, 88);
           var3 = RageAnimation.field_w.field_xb.field_wb;
           RageAnimation.field_w.field_xb.field_wb.field_Y = 1;
           var3.field_N = 1;

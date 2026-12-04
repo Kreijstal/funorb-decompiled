@@ -121,10 +121,10 @@ final class IncomingAnimation extends EventAnimation {
           this.field_y = new ActorAnimation(this.screen, this.field_E.field_s, this.field_E.field_r);
           this.addChild(27799, this.field_y);
           this.field_l = 30;
-          this.field_w = lw.field_g;
+          this.field_w = TutorialLesson.field_g;
           return false;
         }
-        if (lw.field_g == this.field_w) {
+        if (TutorialLesson.field_g == this.field_w) {
           this.field_x.c(-26450);
           this.field_w = SplitAnimation.field_w;
           MusicPatchPcmStream.a(256, -1, 29);
@@ -232,7 +232,7 @@ final class IncomingAnimation extends EventAnimation {
             var2 = (-this.field_l + 75) * (-this.field_l + 75) * 400 / 5625;
             this.field_D.drawVerticalFlip(var6.field_c, var6.field_a - var2);
           } else {
-            if (lw.field_g == this.field_w) {
+            if (TutorialLesson.field_g == this.field_w) {
               var7 = this.screen.field_s.getTileScreenPosition(this.field_E.field_q, (byte) -126, this.field_E.field_t);
               var2 = this.field_l * 400 / 30;
               this.field_D.draw(var7.field_c, var7.field_a - (var2 + this.field_D.field_o) + 60);
@@ -245,8 +245,8 @@ final class IncomingAnimation extends EventAnimation {
         int var1 = (FullscreenFocusCanvas.field_b - 640) / 2;
         int var2 = FridgeInterface.field_b * FridgeInterface.field_b;
         int var3 = var2 - CrossedSineBandsOperator.field_q * CrossedSineBandsOperator.field_q;
-        MoveInfoPanel.field_e.a(-94 + (-120 + SoftwareRasterizer.field_c), param0 ^ 31336, 199, -(param0 * var3 / var2) + var1, 90);
-        FullHealSpecial.field_r.a(-4 + (SoftwareRasterizer.field_c - 120), 31407, 438, 438 * var3 / var2 + 202 + var1, 0);
+        MoveInfoPanel.field_e.setBounds(-94 + (-120 + SoftwareRasterizer.field_c), param0 ^ 31336, 199, -(param0 * var3 / var2) + var1, 90);
+        FullHealSpecial.field_r.setBounds(-4 + (SoftwareRasterizer.field_c - 120), 31407, 438, 438 * var3 / var2 + 202 + var1, 0);
     }
 
     static {

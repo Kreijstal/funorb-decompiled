@@ -156,7 +156,7 @@ final class FridgeInterface {
         int var2_intLifetime3;
         var4 = BachelorFridge.field_y;
         try {
-          FullscreenFocusCanvas.field_e.a(19842, true);
+          FullscreenFocusCanvas.field_e.updateComponentTreeInput(19842, true);
           if (!this.field_i &&
             FullscreenFocusCanvas.field_e.field_R == 1 &&
             FullscreenFocusCanvas.field_e.field_T &&
@@ -165,8 +165,8 @@ final class FridgeInterface {
           if (param0 > -31) {
             return;
           }
-          sn.field_m.a(19842, true);
-          BirthDateChatEnableForm.field_H.a(19842, true);
+          sn.field_m.updateComponentTreeInput(19842, true);
+          BirthDateChatEnableForm.field_H.updateComponentTreeInput(19842, true);
           if (this.field_d.field_c.field_k.field_a == 2) {
             if (sn.field_m.field_T &&
               AccountRequestState.field_a) {
@@ -358,8 +358,8 @@ final class FridgeInterface {
             this.field_c = false;
             this.field_l = -1;
           }
-          aq.field_b.a(19842, true);
-          cf.field_b.a(19842, true);
+          aq.field_b.updateComponentTreeInput(19842, true);
+          cf.field_b.updateComponentTreeInput(19842, true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -487,7 +487,7 @@ final class FridgeInterface {
         UiComponent discarded$1 = null;
         try {
           var2 = mka.a(13558251, 13558251, 13558251, (byte) -124, jha.field_g, 13558251, 16777215, 13558251);
-          var2.field_eb = wd.field_w;
+          var2.field_eb = WidgetStyle.field_w;
           var2.field_A = RageSpecial.field_p;
           var2.field_db = BattleState.field_I;
           if (param0) {
@@ -626,27 +626,27 @@ final class FridgeInterface {
           }
           iea.field_a.drawWithOpacity(param1 + 524, 420, 64);
           BattleState.field_u.draw(param1 + 540, 424);
-          dp.field_n[5].draw(524 + param1, 300);
+          ShoppingBagTutorialLesson.field_n[5].draw(524 + param1, 300);
           if (this.field_n <= 0) {
             if ((BirthDateChatEnableForm.field_H.field_T ||
               this.isPointerInsideCleanControl(true)) &&
               (this.field_d.field_c.field_k.field_a != 0 &&
               !this.field_i)) {
-              dp.field_n[0].draw(param1 + 524, 300);
+              ShoppingBagTutorialLesson.field_n[0].draw(param1 + 524, 300);
             } else {
-              dp.field_n[2].draw(param1 + 524, 300);
+              ShoppingBagTutorialLesson.field_n[2].draw(param1 + 524, 300);
             }
           } else {
             if (8 >= this.field_n) {
               if (this.field_n > 4) {
-                dp.field_n[4].draw(param1 + 524, 300);
+                ShoppingBagTutorialLesson.field_n[4].draw(param1 + 524, 300);
               } else {
                 if (this.field_n > 0) {
-                  dp.field_n[0].draw(524 + param1, 300);
+                  ShoppingBagTutorialLesson.field_n[0].draw(524 + param1, 300);
                 }
               }
             } else {
-              dp.field_n[3].draw(param1 + 524, 300);
+              ShoppingBagTutorialLesson.field_n[3].draw(param1 + 524, 300);
             }
           }
           this.field_d.field_c.drawFridgeScreen(-125, param1);

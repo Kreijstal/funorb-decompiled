@@ -203,7 +203,7 @@ final class CreatureSelectPanel {
               var3 = 0;
               while (true) {
                 if (var3 < 8) {
-                  this.field_a[var3].a(19842, true);
+                  this.field_a[var3].updateComponentTreeInput(19842, true);
                   stackIn_23_0 = 1;
                   stackIn_23_1 = this.field_a[var3].field_R;
                   if (var6 == 0) {
@@ -247,7 +247,7 @@ final class CreatureSelectPanel {
                       } else {
                         this.field_g.field_u = true;
                       }
-                      this.field_g.a(19842, true);
+                      this.field_g.updateComponentTreeInput(19842, true);
                       if (!this.field_d &&
                         this.field_g.field_R == 1 &&
                         0 < this.field_c &&
@@ -331,7 +331,7 @@ final class CreatureSelectPanel {
                 } else {
                   this.field_g.field_u = true;
                 }
-                this.field_g.a(19842, true);
+                this.field_g.updateComponentTreeInput(19842, true);
                 if (!this.field_d &&
                   this.field_g.field_R == 1 &&
                   0 < this.field_c &&
@@ -405,7 +405,7 @@ final class CreatureSelectPanel {
         if (this.field_c == 0) {
           this.field_g.field_u = false;
           if (var6 == 0) {
-            this.field_g.a(19842, true);
+            this.field_g.updateComponentTreeInput(19842, true);
             if (!this.field_d && this.field_g.field_R == 1 && (0 < this.field_c &&
               this.field_c <= this.field_f.field_h.field_k)) {
               var10Lifetime1 = new CreatureActor[this.field_c];
@@ -457,7 +457,7 @@ final class CreatureSelectPanel {
             return;
           }
           this.field_g.field_u = true;
-          this.field_g.a(19842, true);
+          this.field_g.updateComponentTreeInput(19842, true);
           if (!this.field_d && this.field_g.field_R == 1 && (0 < this.field_c &&
             this.field_c <= this.field_f.field_h.field_k)) {
             var10Lifetime1Lifetime1 = new CreatureActor[this.field_c];
@@ -501,7 +501,7 @@ final class CreatureSelectPanel {
         }
         if (MartyrAnimation.field_x) {
           this.field_g.field_u = true;
-          this.field_g.a(19842, true);
+          this.field_g.updateComponentTreeInput(19842, true);
           if (!this.field_d && this.field_g.field_R == 1 && (0 < this.field_c &&
             this.field_c <= this.field_f.field_h.field_k)) {
             var10Lifetime2 = new CreatureActor[this.field_c];
@@ -570,7 +570,7 @@ final class CreatureSelectPanel {
         if (var6 != 0) {
           this.field_g.field_u = true;
         }
-        this.field_g.a(19842, true);
+        this.field_g.updateComponentTreeInput(19842, true);
         if (this.field_d) {
           lf.field_c = 0;
           return;

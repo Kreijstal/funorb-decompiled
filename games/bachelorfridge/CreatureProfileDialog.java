@@ -119,7 +119,7 @@ final class CreatureProfileDialog {
         int var4Lifetime1;
         var5 = BachelorFridge.field_y;
         this.field_s.advanceAnimation(11);
-        this.field_u.a(19842, param0);
+        this.field_u.updateComponentTreeInput(19842, param0);
         if (this.field_u.field_R == 1 &&
           ClientException.field_a) {
           if (!this.hasValidMoveLoadout(true)) {
@@ -152,7 +152,7 @@ final class CreatureProfileDialog {
         for (var3 = 0; var2 > var3; var3++) {
           boolean decompiledFrameRemainder0 = true;
           boolean decompiledFrameCompleted0 = true;
-          bf.field_g[var3].a(19842, true);
+          bf.field_g[var3].updateComponentTreeInput(19842, true);
           if (bf.field_g[var3].field_T) {
             if (2 > var3 ||
               BananarangEvent.field_s.field_g.field_g[-2 + var3]) {
@@ -197,7 +197,7 @@ final class CreatureProfileDialog {
         var7 = 0;
         var3Lifetime1 = var7;
         while (var7 < SleepAnimation.field_w.length) {
-          SleepAnimation.field_w[var7].a(19842, true);
+          SleepAnimation.field_w[var7].updateComponentTreeInput(19842, true);
           if (SleepAnimation.field_w[var7].field_T) {
             this.field_t = var7;
             if (SleepAnimation.field_w[var7].field_R == 1) {
@@ -344,22 +344,22 @@ final class CreatureProfileDialog {
               var8_ref_oha = WhirlpoolDigest.field_e[IsaacRandom.field_f.field_b[BananarangEvent.field_s.field_g.field_m[var5]]];
               if (!(var8_ref_oha instanceof tv)) {
                 if (var8_ref_oha instanceof SpecialMoveDefinition) {
-                  nia.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_q >> 1) - 1 + var6_int, -(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_p >> 1) - 1 + var7, 14971949);
+                  CreatureFeedingTutorialLesson.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_q >> 1) - 1 + var6_int, -(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_p >> 1) - 1 + var7, 14971949);
                 } else {
                   if (var8_ref_oha instanceof a) {
                     if (var8_ref_oha.field_b == 3) {
-                      nia.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_q >> 1) + (-1 + var6_int), -(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_p >> 1) - 1 + var7, 16769792);
+                      CreatureFeedingTutorialLesson.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_q >> 1) + (-1 + var6_int), -(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_p >> 1) - 1 + var7, 16769792);
                     } else {
                       if (var8_ref_oha.field_b != 4) {
                         if (2 == var8_ref_oha.field_b) {
-                          nia.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_q >> 1) + (var6_int - 1), -1 + (var7 - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_p >> 1)), 15204352);
+                          CreatureFeedingTutorialLesson.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_q >> 1) + (var6_int - 1), -1 + (var7 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_p >> 1)), 15204352);
                         } else {
                           if (var8_ref_oha.field_b == 1) {
-                            nia.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_q >> 1) + var6_int - 1, -(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_p >> 1) + var7 - 1, 818659);
+                            CreatureFeedingTutorialLesson.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_q >> 1) + var6_int - 1, -(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_p >> 1) + var7 - 1, 818659);
                           }
                         }
                       } else {
-                        nia.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_q >> 1) - 1 + var6_int, -(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_p >> 1) + (var7 - 1), 51233);
+                        CreatureFeedingTutorialLesson.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_q >> 1) - 1 + var6_int, -(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_p >> 1) + (var7 - 1), 51233);
                       }
                     }
                   } else {
@@ -367,18 +367,18 @@ final class CreatureProfileDialog {
                       if (((BasicMoveDefinition) (var8_ref_oha)).field_p != 1 &&
                         ((BasicMoveDefinition) (var8_ref_oha)).field_p != 2) {
                         if (((BasicMoveDefinition) (var8_ref_oha)).field_p == 4) {
-                          nia.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-1 + var6_int - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_q >> 1), -(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_p >> 1) + (-1 + var7), 16769792);
+                          CreatureFeedingTutorialLesson.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-1 + var6_int - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_q >> 1), -(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_p >> 1) + (-1 + var7), 16769792);
                         } else {
-                          nia.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-1 + (var6_int - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_q >> 1)), var7 - (1 + (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_p >> 1)), 15204352);
+                          CreatureFeedingTutorialLesson.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-1 + (var6_int - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_q >> 1)), var7 - (1 + (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_p >> 1)), 15204352);
                         }
                         break regionExit1;
                       }
-                      nia.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_q >> 1) + (var6_int - 1), var7 - 1 - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_p >> 1), 818659);
+                      CreatureFeedingTutorialLesson.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_q >> 1) + (var6_int - 1), var7 - 1 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_p >> 1), 818659);
                     }
                   }
                 }
               } else {
-                nia.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_q >> 1) + (-1 + var6_int), var7 - 1 - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_p >> 1), 51233);
+                CreatureFeedingTutorialLesson.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_q >> 1) + (-1 + var6_int), var7 - 1 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var5].field_vb].field_b].field_p >> 1), 51233);
               }
             }
             CreatureType.drawMoveIcon(true, -15 + BuffVendorAnimation.field_A[var5][1], -15 + BuffVendorAnimation.field_A[var5][0], IsaacRandom.field_f.field_b[BananarangEvent.field_s.field_g.field_m[var5]], 78);
@@ -462,38 +462,38 @@ final class CreatureProfileDialog {
                       if (((BasicMoveDefinition) (var10)).field_p != 1 &&
                         ((BasicMoveDefinition) (var10)).field_p != 2) {
                         if (((BasicMoveDefinition) (var10)).field_p == 4) {
-                          nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(var4 - 1 - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1), -(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1) + var5 - 1, 16769792);
+                          CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(var4 - 1 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1), -(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1) + var5 - 1, 16769792);
                         } else {
-                          nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(-1 + (var4 - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1)), -1 + (var5 - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1)), 15204352);
+                          CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(-1 + (var4 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1)), -1 + (var5 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1)), 15204352);
                         }
                         decompiledFrameRemainder2 = false;
                       }
                       else {
-                        nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(-(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1) + var4 - 1, -1 + var5 - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1), 818659);
+                        CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1) + var4 - 1, -1 + var5 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1), 818659);
                       }
                     }
                   } else {
                     if (var10.field_b == 3) {
-                      nia.field_l[var10.field_b].drawGrayRampTinted(-(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1) + (var4 - 1), -1 + var5 - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1), 16769792);
+                      CreatureFeedingTutorialLesson.field_l[var10.field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1) + (var4 - 1), -1 + var5 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1), 16769792);
                     } else {
                       if (var10.field_b == 4) {
-                        nia.field_l[var10.field_b].drawGrayRampTinted(-1 + var4 - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1), var5 - (1 + (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1)), 51233);
+                        CreatureFeedingTutorialLesson.field_l[var10.field_b].drawGrayRampTinted(-1 + var4 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1), var5 - (1 + (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1)), 51233);
                       } else {
                         if (var10.field_b != 2) {
                           if (1 == var10.field_b) {
-                            nia.field_l[var10.field_b].drawGrayRampTinted(-1 + (var4 - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1)), var5 - (1 + (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1)), 818659);
+                            CreatureFeedingTutorialLesson.field_l[var10.field_b].drawGrayRampTinted(-1 + (var4 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1)), var5 - (1 + (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1)), 818659);
                           }
                         } else {
-                          nia.field_l[var10.field_b].drawGrayRampTinted(var4 - 1 - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1), -(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1) - 1 + var5, 15204352);
+                          CreatureFeedingTutorialLesson.field_l[var10.field_b].drawGrayRampTinted(var4 - 1 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1), -(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1) - 1 + var5, 15204352);
                         }
                       }
                     }
                   }
                 } else {
-                  nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(-1 + (var4 - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1)), -(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1) - 1 + var5, 14971949);
+                  CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(-1 + (var4 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1)), -(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1) - 1 + var5, 14971949);
                 }
               } else {
-                nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(-(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1) + var4 - 1, -(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1) + var5 - 1, 51233);
+                CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1) + var4 - 1, -(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1) + var5 - 1, 51233);
               }
               CreatureType.drawMoveIcon(true, bf.field_g[var3].field_rb, bf.field_g[var3].field_kb + 1, bf.field_g[var3].field_vb, 106);
             } else {
@@ -507,49 +507,49 @@ final class CreatureProfileDialog {
                 boolean decompiledFrameRemainder1 = true;
                 OneAnimation.field_E.drawRotated(0, var5, var4, -1049413117, 4096);
                 if (var7 instanceof tv) {
-                  nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(var4 - (1 + (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1)), -1 + (var5 - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1)), 51233);
+                  CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(var4 - (1 + (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1)), -1 + (var5 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1)), 51233);
                 } else {
                   if (!(var7 instanceof SpecialMoveDefinition)) {
                     if (var7 instanceof a) {
                       if (var9.field_b != 3) {
                         if (4 != var9.field_b) {
                           if (var9.field_b == 2) {
-                            nia.field_l[var9.field_b].drawGrayRampTinted(-(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1) - 1 + var4, -(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1) + var5 - 1, 15204352);
+                            CreatureFeedingTutorialLesson.field_l[var9.field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1) - 1 + var4, -(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1) + var5 - 1, 15204352);
                           } else {
                             if (var9.field_b == 1) {
-                              nia.field_l[var9.field_b].drawGrayRampTinted(-1 + (var4 - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1)), -(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1) + (var5 - 1), 818659);
+                              CreatureFeedingTutorialLesson.field_l[var9.field_b].drawGrayRampTinted(-1 + (var4 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1)), -(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1) + (var5 - 1), 818659);
                             }
                           }
                         } else {
-                          nia.field_l[var9.field_b].drawGrayRampTinted(-1 + var4 - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1), -1 + var5 - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1), 51233);
+                          CreatureFeedingTutorialLesson.field_l[var9.field_b].drawGrayRampTinted(-1 + var4 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1), -1 + var5 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1), 51233);
                         }
                       } else {
-                        nia.field_l[var9.field_b].drawGrayRampTinted(-(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1) + (var4 - 1), -(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1) + (var5 - 1), 16769792);
+                        CreatureFeedingTutorialLesson.field_l[var9.field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1) + (var4 - 1), -(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1) + (var5 - 1), 16769792);
                       }
                     } else {
                       if (var7 instanceof BasicMoveDefinition) {
                         if (((BasicMoveDefinition) (var9)).field_p != 1 &&
                           2 != ((BasicMoveDefinition) (var9)).field_p) {
                           if (((BasicMoveDefinition) (var9)).field_p == 4) {
-                            nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(-(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1) + (var4 - 1), var5 - 1 - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1), 16769792);
+                            CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1) + (var4 - 1), var5 - 1 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1), 16769792);
                           } else {
-                            nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(-(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1) + (var4 - 1), -(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1) + (var5 - 1), 15204352);
+                            CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1) + (var4 - 1), -(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1) + (var5 - 1), 15204352);
                           }
                           decompiledFrameRemainder1 = false;
                         }
                         else {
-                          nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(-(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1) - 1 + var4, var5 + (-1 - (nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1)), 818659);
+                          CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1) - 1 + var4, var5 + (-1 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1)), 818659);
                         }
                       }
                     }
                   } else {
-                    nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(-(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1) + var4 - 1, -(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1) + (var5 - 1), 14971949);
+                    CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_q >> 1) + var4 - 1, -(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_p >> 1) + (var5 - 1), 14971949);
                   }
                 }
                 CreatureType.drawMoveIcon(true, bf.field_g[var3].field_rb, 1 + bf.field_g[var3].field_kb, bf.field_g[var3].field_vb, 106);
                 RefreshingAnimation.field_v.rotateNearest(RefreshingAnimation.field_v.field_n << 3, RefreshingAnimation.field_v.field_o << 3, 16 * var4, var5 * 16, 0, 4096);
               } else {
-                hp.field_b[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].rotateNearest(nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_n << 3, nia.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_o << 3, 16 * var4, 16 * var5, 0, 4096);
+                hp.field_b[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].rotateNearest(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_n << 3, CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[bf.field_g[var3].field_vb].field_b].field_o << 3, 16 * var4, 16 * var5, 0, 4096);
               }
             }
             decompiledFrameRemainder0 = false;
@@ -720,7 +720,7 @@ final class CreatureProfileDialog {
           this.field_d = BananarangEvent.field_s.field_g.field_k;
           this.field_s = BananarangEvent.field_s.field_g.createCreatureModel((byte) -121);
           BananarangEvent.field_v = mka.a(13558251, 13558251, 13558251, (byte) -123, jha.field_g, 13558251, 16777215, 13558251);
-          BananarangEvent.field_v.field_eb = wd.field_w;
+          BananarangEvent.field_v.field_eb = WidgetStyle.field_w;
           BananarangEvent.field_v.field_A = RageSpecial.field_p;
           BananarangEvent.field_v.field_db = BattleState.field_I;
           BananarangEvent.field_v.field_N = 1;

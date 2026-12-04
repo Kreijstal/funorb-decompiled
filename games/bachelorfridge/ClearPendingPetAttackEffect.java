@@ -33,7 +33,7 @@ final class ClearPendingPetAttackEffect extends EventEffect {
           mn.field_l.a(-47);
         }
         if (!bf.field_h[CreatureType.field_n].field_i) {
-          ImageProducerRasterBuffer.field_h.field_c.a(19842, true);
+          ImageProducerRasterBuffer.field_h.field_c.updateComponentTreeInput(19842, true);
           if (ImageProducerRasterBuffer.field_h.field_c.field_R == 1) {
             ShieldSpecial.b(23621);
             if (CreatureType.field_n == 10) {

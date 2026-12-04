@@ -104,14 +104,14 @@ final class uaa extends TileEffect {
     }
 
     final static String d(byte param0) {
-        if (cha.field_l == null) {
+        if (CreatureViewerTutorialLesson.field_l == null) {
           return "";
         }
         if (param0 >= -24) {
           uaa.a(false);
-          return cha.field_l;
+          return CreatureViewerTutorialLesson.field_l;
         }
-        return cha.field_l;
+        return CreatureViewerTutorialLesson.field_l;
     }
 
     final void a(int param0, int param1, int param2) {

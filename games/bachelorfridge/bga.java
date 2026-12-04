@@ -44,7 +44,7 @@ final class bga extends IntrusiveNode {
 
     final static void a(int param0, boolean param1) {
         if (RefreshingSpecial.field_p != null) {
-          RefreshingSpecial.field_p.a(param1, param0 + 17884);
+          RefreshingSpecial.field_p.drawComponentTree(param1, param0 + 17884);
         }
         if (param0 != -10082) {
           field_f = (String) null;

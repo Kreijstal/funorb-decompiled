@@ -117,7 +117,7 @@ class BoardTile {
         if (param1 == 31) {
           if (CreatureActor.field_i) {
             SoftwareRasterizer.darkenRectangle(BitPacketBuffer.field_n.field_a.field_kb, BitPacketBuffer.field_n.field_a.field_rb, BitPacketBuffer.field_n.field_a.field_sb, BitPacketBuffer.field_n.field_a.field_p);
-            BitPacketBuffer.field_n.field_a.a(param0, 7802);
+            BitPacketBuffer.field_n.field_a.drawComponentTree(param0, 7802);
           }
           AlphaWidgetContainer.a(0, param0);
           return;
@@ -125,7 +125,7 @@ class BoardTile {
         BoardTile.renderInterfaceLayers(true, (byte) 28);
         if (CreatureActor.field_i) {
           SoftwareRasterizer.darkenRectangle(BitPacketBuffer.field_n.field_a.field_kb, BitPacketBuffer.field_n.field_a.field_rb, BitPacketBuffer.field_n.field_a.field_sb, BitPacketBuffer.field_n.field_a.field_p);
-          BitPacketBuffer.field_n.field_a.a(param0, 7802);
+          BitPacketBuffer.field_n.field_a.drawComponentTree(param0, 7802);
         }
         AlphaWidgetContainer.a(0, param0);
     }

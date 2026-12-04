@@ -206,12 +206,12 @@ final class DamageEffect extends EventEffect {
               StandardContentDialog.field_fb.writeByte(18, 0);
               StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 2;
               var10 = StandardContentDialog.field_fb.position;
-              var11_ref_String = pi.readSavedAppletSettings(11713, nia.d(-31768));
+              var11_ref_String = pi.readSavedAppletSettings(11713, CreatureFeedingTutorialLesson.d(-31768));
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
               StandardContentDialog.field_fb.writeString((byte) -50, var11_ref_String);
-              wd.a(SlowAllEvent.field_q, (byte) -67, StandardContentDialog.field_fb, ProxySocketConnector.field_g, SuperSpeedSpecial.field_p);
+              WidgetStyle.a(SlowAllEvent.field_q, (byte) -67, StandardContentDialog.field_fb, ProxySocketConnector.field_g, SuperSpeedSpecial.field_p);
               StandardContentDialog.field_fb.writeLengthShort((byte) -88, StandardContentDialog.field_fb.position - var10);
             } else {
               ProxySocketConnector.field_g.position = 0;
@@ -234,7 +234,7 @@ final class DamageEffect extends EventEffect {
               StandardContentDialog.field_fb.writeByte(16, param0 + 15);
               StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 1;
               var9 = StandardContentDialog.field_fb.position;
-              wd.a(SlowAllEvent.field_q, (byte) -89, StandardContentDialog.field_fb, ProxySocketConnector.field_g, SuperSpeedSpecial.field_p);
+              WidgetStyle.a(SlowAllEvent.field_q, (byte) -89, StandardContentDialog.field_fb, ProxySocketConnector.field_g, SuperSpeedSpecial.field_p);
               StandardContentDialog.field_fb.writeLengthByte((byte) -97, StandardContentDialog.field_fb.position - var9);
             }
             ConfirmedEmailAvailabilityValidator.a(-1, 116);
@@ -250,7 +250,7 @@ final class DamageEffect extends EventEffect {
               WidgetContainer.field_B = new String[var9Lifetime1 - 100];
             } else {
               if (var9Lifetime1 == 248) {
-                SauceOfFlameSpecial.setAppletStartupMarker(nia.d(-31768), (byte) 87);
+                SauceOfFlameSpecial.setAppletStartupMarker(CreatureFeedingTutorialLesson.d(-31768), (byte) 87);
                 vt.field_m = oja.field_e;
                 vc.a((byte) -77);
                 DiskCacheRequest.field_x = false;
@@ -292,7 +292,7 @@ final class DamageEffect extends EventEffect {
             } else {
               var9_ref_String = BrickPatternOperator.field_m.readNullableString((byte) 56);
               if (var9_ref_String != null) {
-                hp.writeAppletSettingsCookie(nia.d(param0 - 31753), var9_ref_String, 3);
+                hp.writeAppletSettingsCookie(CreatureFeedingTutorialLesson.d(param0 - 31753), var9_ref_String, 3);
               }
             }
             vc.a((byte) -121);
@@ -509,7 +509,7 @@ final class DamageEffect extends EventEffect {
         int var1 = FridgeInterface.field_b * FridgeInterface.field_b;
         int var2 = -(FishRainSpecial.field_t * FishRainSpecial.field_t) + var1;
         int var3 = BattleSessionController.field_f + (pda.field_p - BattleSessionController.field_f) * var2 / var1;
-        SoundCache.field_a.a(120, 31407, 640, ce.field_t, var3);
+        SoundCache.field_a.setBounds(120, 31407, 640, ce.field_t, var3);
         ActorAnimation.a(5, gba.field_Bb, 91, -24 + pda.field_p, lm.field_d, 0, 640);
     }
 

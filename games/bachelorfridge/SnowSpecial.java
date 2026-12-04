@@ -142,7 +142,7 @@ final class SnowSpecial extends SpecialOrder {
           if (var2 == 0) {
             if (HomingMissileSpecial.field_s == null) {
               HomingMissileSpecial.field_s = new DualLinkNodeHashTable(128);
-              bda.field_l = 0;
+              ArenaIntroductionTutorialLesson.field_l = 0;
             }
             stackIn_11_0 = (var1.readUnsignedByte(param0 + 16712046) != 1) ? 0 : 1;
             var3_int = stackIn_11_0;
@@ -169,8 +169,8 @@ final class SnowSpecial extends SpecialOrder {
             if (null == var6) {
               var6 = new nea();
               HomingMissileSpecial.field_s.a(var6, 91, (long)var8.hashCode());
-              fieldTemp$0 = bda.field_l;
-              bda.field_l = bda.field_l + 1;
+              fieldTemp$0 = ArenaIntroductionTutorialLesson.field_l;
+              ArenaIntroductionTutorialLesson.field_l = ArenaIntroductionTutorialLesson.field_l + 1;
               var6.field_wb = fieldTemp$0;
               HazmatAnimation.field_v.addLast(var6, true);
             }
@@ -193,7 +193,7 @@ final class SnowSpecial extends SpecialOrder {
               return;
             }
             if (var2 != 4) {
-              SpiltMilkEvent.a(1, "F1: " + nia.d((byte) -89), (Throwable) null);
+              SpiltMilkEvent.a(1, "F1: " + CreatureFeedingTutorialLesson.d((byte) -89), (Throwable) null);
               vc.a((byte) -122);
               return;
             }

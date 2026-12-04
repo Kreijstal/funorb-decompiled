@@ -160,7 +160,7 @@ abstract class ArchiveNetworkClient {
           var5_int = mda.bitLength((-param1 + param2) * 3, 16);
           var6 = param1 * 3;
           var7 = var5_int - 10;
-          WidgetTheme.c((byte) 89);
+          WidgetTheme.clearSharedRasterBuffer((byte) 89);
           if (param3.field_n > 0 &&
             param3.field_d != null) {
             ej.a(-11163);
@@ -193,14 +193,14 @@ abstract class ArchiveNetworkClient {
                     var14 = BattleResultsMenu.field_i[var11];
                     if (var14 != -2147483648) {
                       var15 = var12Lifetime1 - (-var13Lifetime1 + (-var14 + var6));
-                      stackIn_29_0 = -1 + wa.field_m.length;
+                      stackIn_29_0 = -1 + WelcomeTutorialLesson.field_m.length;
                       if (var7 >= 0) {
                         stackIn_30_1 = var15 >> var7;
                       } else {
                         stackIn_30_1 = var15 << -var7;
                       }
                       var16 = stackIn_29_0 - stackIn_30_1;
-                      var17 = wa.field_m[var16];
+                      var17 = WelcomeTutorialLesson.field_m[var16];
                       while (true) {
                         if (var17 >> 4 != 0) {
                           var16--;
@@ -209,13 +209,13 @@ abstract class ArchiveNetworkClient {
                             System.err.println("Out of range!");
                             break;
                           }
-                          var17 = wa.field_m[var16];
+                          var17 = WelcomeTutorialLesson.field_m[var16];
                           continue;
                         }
                         stackIn_41_0Lifetime1 = var17 + (var16 << 4);
                         var18 = stackIn_41_0Lifetime1;
                         PizzaPartySpecial.field_q[var18] = var8;
-                        wa.field_m[var16] = 1 + var17;
+                        WelcomeTutorialLesson.field_m[var16] = 1 + var17;
                         if (param3.field_n > 0 &&
                           param3.field_d != null) {
                           dupTemp$0 = param3.field_d[var8];

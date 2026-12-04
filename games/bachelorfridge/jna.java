@@ -21,7 +21,7 @@ final class jna extends IntrusiveNode {
           }
           if (CreatureSpriteRenderer.field_q) {
             NetworkArchiveRequest.a(param0, param6, param7, (byte) -115, param6, param4, param5, param1, 20);
-            IconButtonMenuScreen.field_h.a(19842, param3);
+            IconButtonMenuScreen.field_h.updateComponentTreeInput(19842, param3);
             if (param3) {
               if (BoardChangeAnimation.field_k.field_R != 0) {
                 CreatureSpriteRenderer.field_q = false;

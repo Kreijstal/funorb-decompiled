@@ -179,7 +179,7 @@ final class lr extends IntrusiveNode {
             if (var8 > 256) {
               var8 = 256;
             }
-            lw.field_b[1 + (var7 & 1)].drawWithOpacity(-32 + param1 + (var6.field_i >> 4), -32 + (-2 + (var6.field_q >> 4) + param5) - (var6.field_h >> 5), 256 - ((var6.field_o << 2) + (var6.field_o << 1)));
+            TutorialLesson.field_b[1 + (var7 & 1)].drawWithOpacity(-32 + param1 + (var6.field_i >> 4), -32 + (-2 + (var6.field_q >> 4) + param5) - (var6.field_h >> 5), 256 - ((var6.field_o << 2) + (var6.field_o << 1)));
             var6 = (lh) (param3.nextForward(0));
             var7++;
           }

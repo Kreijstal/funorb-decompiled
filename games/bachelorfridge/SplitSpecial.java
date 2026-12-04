@@ -97,14 +97,14 @@ final class SplitSpecial extends SpecialOrder {
               if (var19 == 0) {
                 if (stackIn_12_0.children == null) {
                   var7.field_Db = new UiComponent(0L, ClientException.field_c);
-                  var7.a(~param0, var7.field_Db);
+                  var7.addChildComponent(~param0, var7.field_Db);
                   var7.field_Eb = new UiComponent(0L, wv.field_l);
-                  var7.a(-1, var7.field_Eb);
+                  var7.addChildComponent(-1, var7.field_Eb);
                   var7.field_zb = new UiComponent(0L, ClientException.field_c);
-                  var7.a(-1, var7.field_zb);
+                  var7.addChildComponent(-1, var7.field_zb);
                   var7.field_Eb.field_N = 2;
                   var8 = 1;
-                  var7.d((byte) 121);
+                  var7.markChildComponentsDirty((byte) 121);
                 }
                 var7.field_sb = rba.field_a.field_wb.field_sb;
                 var9 = 0;
@@ -126,7 +126,7 @@ final class SplitSpecial extends SpecialOrder {
                   var7.field_zb.field_ab = var11;
                   var7.field_zb.field_v = TeleportAnimation.field_x;
                   var12 = 1;
-                  var7.field_zb.a(rg.field_h, 31407, 3 + TeleportAnimation.field_x.field_n, 0, var9);
+                  var7.field_zb.setBounds(rg.field_h, 31407, 3 + TeleportAnimation.field_x.field_n, 0, var9);
                 }
                 var7.field_Eb.field_gb = var10;
                 var7.field_Db.field_gb = var10;
@@ -149,7 +149,7 @@ final class SplitSpecial extends SpecialOrder {
                   stackIn_36_1 = var7.field_xb;
                 }
                 stackIn_35_0.field_Z = stackIn_36_1;
-                var7.field_Db.a(rg.field_h, param0 + 31407, var14, var13, var9);
+                var7.field_Db.setBounds(rg.field_h, param0 + 31407, var14, var13, var9);
                 stackIn_39_0 = var7.field_Eb;
                 if (null != var7.field_vb) {
                   stackIn_40_1 = var7.field_vb;
@@ -157,7 +157,7 @@ final class SplitSpecial extends SpecialOrder {
                   stackIn_40_1 = HomingMissileAnimation.field_y;
                 }
                 stackIn_39_0.field_Z = stackIn_40_1;
-                var7.field_Eb.a(rg.field_h, 31407, 80, var7.field_sb - 80, var9);
+                var7.field_Eb.setBounds(rg.field_h, 31407, 80, var7.field_sb - 80, var9);
                 stackIn_44_0 = (var7.field_Db.field_Z.equals(var7.field_xb)) ? 0 : 1;
                 var15 = stackIn_44_0;
                 var9 = var9 + rg.field_h;
@@ -165,7 +165,7 @@ final class SplitSpecial extends SpecialOrder {
                   var7.field_hb = var9 - var7.field_p;
                 }
                 if (var8 != 0) {
-                  rba.field_a.field_wb.a(false, var7, (UiComponent) (var6), 2);
+                  rba.field_a.field_wb.positionComponentBelow(false, var7, (UiComponent) (var6), 2);
                 }
                 var6 = var7;
                 if (null != var7.field_zb &&

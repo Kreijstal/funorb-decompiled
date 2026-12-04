@@ -90,8 +90,8 @@ final class iu extends AnimationNode {
           for (var8 = 0; qs.field_n > var8; var8++) {
             var15 = kw.field_k[var8];
             if (null != var15.field_h) {
-              AccountRequestState.field_b.field_vb.a(-1, var15.field_h);
-              var15.field_h.a(param3, 31407, var15.field_h.e(-1), param2, var7Lifetime1);
+              AccountRequestState.field_b.field_vb.addChildComponent(-1, var15.field_h);
+              var15.field_h.setBounds(param3, 31407, var15.field_h.measurePreferredWidth(-1), param2, var7Lifetime1);
               if (0 != var15.field_h.field_R) {
                 var4 = var15;
               }
@@ -128,8 +128,8 @@ final class iu extends AnimationNode {
         for (var8Lifetime1 = 0; qs.field_n > var8Lifetime1; var8Lifetime1++) {
           var16 = kw.field_k[var8Lifetime1];
           if (null != var16.field_h) {
-            AccountRequestState.field_b.field_vb.a(-1, var16.field_h);
-            var16.field_h.a(param3, 31407, var16.field_h.e(-1), param2, var7Lifetime2);
+            AccountRequestState.field_b.field_vb.addChildComponent(-1, var16.field_h);
+            var16.field_h.setBounds(param3, 31407, var16.field_h.measurePreferredWidth(-1), param2, var7Lifetime2);
             if (0 != var16.field_h.field_R) {
               var4 = var16;
             }
@@ -270,7 +270,7 @@ final class iu extends AnimationNode {
     }
 
     final static void d(int param0) {
-        mda.field_b.a(100 * FridgeCreature.field_q[BananarangAnimation.field_Q].field_d, 31407, 400, 105, 350);
+        mda.field_b.setBounds(100 * FridgeCreature.field_q[BananarangAnimation.field_Q].field_d, 31407, 400, 105, 350);
         if (param0 > 6) {
           RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
           RasterBuffer.field_d.a(0, 155, false, 19, 298, 20, 406);

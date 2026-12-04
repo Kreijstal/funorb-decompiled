@@ -75,12 +75,12 @@ final class FloodEvent extends SpecialEvent {
         RuntimeException var1 = null;
         var4 = BachelorFridge.field_y;
         try {
-          var1_int = wa.field_m[0];
+          var1_int = WelcomeTutorialLesson.field_m[0];
           if (param0 != -372) {
             field_q = false;
           }
-          for (var2 = 1; var2 < wa.field_m.length; var2++) {
-            var3 = wa.field_m[var2];
+          for (var2 = 1; var2 < WelcomeTutorialLesson.field_m.length; var2++) {
+            var3 = WelcomeTutorialLesson.field_m[var2];
             ArrayOperations.copy(PizzaPartySpecial.field_q, var2 << 4, PizzaPartySpecial.field_q, var1_int, var3);
             var1_int = var1_int + var3;
           }

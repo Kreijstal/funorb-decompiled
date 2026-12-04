@@ -30,7 +30,7 @@ final class hi {
               gfa.field_c = BattleUpdate.field_i;
             } else {
               while (BattleUpdate.field_i != gfa.field_c) {
-                var2 = wd.field_x[BattleUpdate.field_i];
+                var2 = WidgetStyle.field_x[BattleUpdate.field_i];
                 BattleUpdate.field_i = 1 + BattleUpdate.field_i & 127;
                 if (var2 < 0) {
                   InvincibleEvent.field_q[~var2] = false;

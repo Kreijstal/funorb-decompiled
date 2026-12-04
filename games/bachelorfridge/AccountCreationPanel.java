@@ -173,7 +173,7 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
         this.field_D = new ValidatedTextField("", (WidgetListener) null, 3);
         int var1 = 1;
         this.field_H = new dia("", (WidgetListener) null, var1 != 0);
-        this.field_L = new InteractiveWidget(dp.field_p, (WidgetListener) null);
+        this.field_L = new InteractiveWidget(ShoppingBagTutorialLesson.field_p, (WidgetListener) null);
         this.field_M = new InteractiveWidget(SuperSpeedAllAnimation.field_x, (WidgetListener) null);
         this.field_C.tooltip = FloodAnimation.field_z;
         this.field_I.tooltip = MoveEventAnimation.field_w;

@@ -82,11 +82,11 @@ final class hba extends AttackEvent {
           SauceOfFlameEvent.field_t = FullHealEvent.a("end_button", param1, "basic", (byte) 87);
           ShieldSpecial.field_s = FullHealEvent.a("end_button_held", param1, "basic", (byte) -122);
           hk.a("basic_frame", param1, -84, "basic");
-          wd.field_w = hk.a("button_frame", param1, 87, "basic");
+          WidgetStyle.field_w = hk.a("button_frame", param1, 87, "basic");
           RageSpecial.field_p = hk.a("button_frame_hover", param1, -115, "basic");
           BattleState.field_I = hk.a("button_frame_pressed", param1, 74, "basic");
           hh.field_b = pi.a(param1, -8845, "basic", "move_icons");
-          nia.field_l = pi.a(param1, -8845, "basic", "icon_frames");
+          CreatureFeedingTutorialLesson.field_l = pi.a(param1, -8845, "basic", "icon_frames");
           AlphaWidgetContainer.field_D = hh.field_b;
           fe.field_j = new Sprite(16, 16);
           fe.field_j.bindAsRenderTarget();
@@ -231,7 +231,7 @@ final class hba extends AttackEvent {
           mba.field_d = pi.a(param1, -8845, "basic", "toonsplosion");
           ed.field_f = pi.a(param1, -8845, "basic", "v_particles");
           iga.field_a = pi.a(param1, -8845, "basic", "p_particles");
-          lw.field_b = pi.a(param1, -8845, "basic", "goo_particles");
+          TutorialLesson.field_b = pi.a(param1, -8845, "basic", "goo_particles");
           NormalMapOperator.field_l = pi.a(param1, -8845, "basic", "heal_particles");
           MusicPatchEnvelope.field_m = FullHealEvent.a("swipe", param1, "basic", (byte) 78);
           OneSpecial.field_r = (Sprite) ((Object) ((ArgbSprite) (MusicPatchEnvelope.field_m)).copyArgb());

@@ -200,9 +200,9 @@ class GameMenuScreen {
         int var3 = 0;
         var3 = BachelorFridge.field_y;
         try {
-          RasterBuffer.field_d.a(param1 - 8260, true);
+          RasterBuffer.field_d.updateComponentTreeInput(param1 - 8260, true);
           RasterBuffer.field_d.a(vc.field_a * 32, false, 32, 105);
-          ug.field_q.a(19842, true);
+          ug.field_q.updateComponentTreeInput(19842, true);
           ug.field_q.a(vc.field_a * 32, false, 32, 121);
           var2 = (uu) (mda.field_b.children.beginForward((byte) 90));
           boolean decompiledNaturalLoopExit0 = false;
@@ -233,9 +233,9 @@ class GameMenuScreen {
             return;
           }
           regionExit1: {
-            IntrusiveNode.field_a.a(19842, true);
+            IntrusiveNode.field_a.updateComponentTreeInput(19842, true);
             if (IntrusiveNode.field_a.field_R == 1) {
-              if (!(dea.field_n <= mg.field_m.field_a) ||
+              if (!(ArenaBasicsTutorialLesson.field_n <= mg.field_m.field_a) ||
                 !(gu.field_d > 0) ||
                 !DisableEvent.c(false)) {
                 RasterBuffer.a(32, 7758);
@@ -265,9 +265,9 @@ class GameMenuScreen {
               if (!decompiledSharedTail0) {
                 gs.field_f.sendFoodPurchaseRequest(false, iea.field_d);
                 iea.field_d = new IntrusiveDeque();
-                mg.field_m.field_a = mg.field_m.field_a - dea.field_n;
+                mg.field_m.field_a = mg.field_m.field_a - ArenaBasicsTutorialLesson.field_n;
                 gu.field_d = 0;
-                dea.field_n = 0;
+                ArenaBasicsTutorialLesson.field_n = 0;
                 decompiledSharedTail0 = (var3 != 0);
               }
               if (decompiledSharedTail0) {
@@ -277,13 +277,13 @@ class GameMenuScreen {
               Crc32Table.a(33, (byte) 98);
             }
           }
-          CrossedSineBandsOperator.field_l.a(19842, true);
+          CrossedSineBandsOperator.field_l.updateComponentTreeInput(19842, true);
           if (CrossedSineBandsOperator.field_l.field_R == 1) {
             StatusEffectInfo.a(true);
             sia.field_h = true;
             lg.a(true, -3, true);
           }
-          EffectBatch.field_l.a(19842, true);
+          EffectBatch.field_l.updateComponentTreeInput(19842, true);
           if (1 == EffectBatch.field_l.field_R) {
             RasterBuffer.a(7, param1 ^ 29576);
             DreamsSpecial.field_p = DreamsSpecial.field_p - 1;
@@ -291,7 +291,7 @@ class GameMenuScreen {
               DreamsSpecial.field_p = 0;
             }
           }
-          hk.field_c.a(param1 - 8260, true);
+          hk.field_c.updateComponentTreeInput(param1 - 8260, true);
           if (hk.field_c.field_R == 1) {
             RasterBuffer.a(7, 7758);
             DreamsSpecial.field_p = DreamsSpecial.field_p + 1;
@@ -299,63 +299,63 @@ class GameMenuScreen {
               DreamsSpecial.field_p = gu.field_d - 1;
             }
           }
-          mg.field_l.a(param1 - 8260, true);
+          mg.field_l.updateComponentTreeInput(param1 - 8260, true);
           if (mg.field_l.field_R == 1) {
             Crc32Table.a(31, (byte) -127);
             RasterBuffer.a(31, 7758);
             BananarangAnimation.field_Q = 1;
             lf.a(param1 ^ 28154);
           }
-          qba.field_l.a(19842, true);
+          qba.field_l.updateComponentTreeInput(19842, true);
           if (qba.field_l.field_R == 1) {
             Crc32Table.a(31, (byte) -87);
             RasterBuffer.a(31, 7758);
             BananarangAnimation.field_Q = 2;
             lf.a(106);
           }
-          dt.field_b.a(19842, true);
+          dt.field_b.updateComponentTreeInput(19842, true);
           if (dt.field_b.field_R == 1) {
             Crc32Table.a(31, (byte) -10);
             RasterBuffer.a(31, param1 ^ 29576);
             BananarangAnimation.field_Q = 3;
             lf.a(82);
           }
-          ClamsEvent.field_u.a(19842, true);
+          ClamsEvent.field_u.updateComponentTreeInput(19842, true);
           if (ClamsEvent.field_u.field_R == 1) {
             Crc32Table.a(31, (byte) 105);
             RasterBuffer.a(31, 7758);
             BananarangAnimation.field_Q = 4;
             lf.a(97);
           }
-          sea.field_k.a(19842, true);
+          sea.field_k.updateComponentTreeInput(19842, true);
           if (sea.field_k.field_R == 1) {
             Crc32Table.a(31, (byte) -91);
             RasterBuffer.a(31, param1 ^ 29576);
             BananarangAnimation.field_Q = 5;
             lf.a(76);
           }
-          CreatureProfileDialog.field_h.a(param1 ^ 8260, true);
+          CreatureProfileDialog.field_h.updateComponentTreeInput(param1 ^ 8260, true);
           if (1 == CreatureProfileDialog.field_h.field_R) {
             Crc32Table.a(31, (byte) -62);
             RasterBuffer.a(31, 7758);
             BananarangAnimation.field_Q = 6;
             lf.a(114);
           }
-          StampedeSpecial.field_q.a(param1 ^ 8260, true);
+          StampedeSpecial.field_q.updateComponentTreeInput(param1 ^ 8260, true);
           if (StampedeSpecial.field_q.field_R == 1) {
             Crc32Table.a(31, (byte) -65);
             RasterBuffer.a(31, 7758);
             BananarangAnimation.field_Q = 7;
             lf.a(param1 ^ 28154);
           }
-          rfa.field_b.a(19842, true);
+          rfa.field_b.updateComponentTreeInput(19842, true);
           if (1 == rfa.field_b.field_R) {
             Crc32Table.a(31, (byte) 120);
             RasterBuffer.a(31, param1 ^ 29576);
             BananarangAnimation.field_Q = 8;
             lf.a(103);
           }
-          wa.e((byte) -87);
+          WelcomeTutorialLesson.e((byte) -87);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1310,7 +1310,7 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(param0 + 38)) {
                 break regionExit1;
               }
-              ArmPetAttackEffect.openQuitPage(nia.d(-31768), 124);
+              ArmPetAttackEffect.openQuitPage(CreatureFeedingTutorialLesson.d(-31768), 124);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -1687,7 +1687,7 @@ class GameMenuScreen {
             if (null != kga.field_c) {
               lga.c((byte) 119);
             }
-            rj.openSubscriptionPage(param0 - 38592, nia.d(-31768));
+            rj.openSubscriptionPage(param0 - 38592, CreatureFeedingTutorialLesson.d(-31768));
           }
           if (1 == var2) {
             lg.a(true, 0, false);
@@ -2168,7 +2168,7 @@ class GameMenuScreen {
         var2 = var2 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_j[4], var4, 40 + MidiNoteMask.field_g.field_u * var2, var3, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         pt.a(315, 3518976, 145, true, var2 * MidiNoteMask.field_g.field_u + 40 - MidiNoteMask.field_g.field_u / 2, 180, 5, (byte) 111, 350);
         var2++;
-        WidgetTheme.a(180, 270, -1271, 234, MidiNoteMask.field_g.field_u * (1 + var2) + 40, 350, 5, 3518976);
+        WidgetTheme.drawConnectorBrackets(180, 270, -1271, 234, MidiNoteMask.field_g.field_u * (1 + var2) + 40, 350, 5, 3518976);
         var2 = var2 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_j[5], var4, 40 + MidiNoteMask.field_g.field_u * var2, var3, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         var2++;
         pt.a(283, 3518976, 215, true, (var2 + 1) * MidiNoteMask.field_g.field_u + 40, 280, 5, (byte) 53, 350);
@@ -2182,10 +2182,10 @@ class GameMenuScreen {
           var5 = 0;
         }
         MidiNoteMask.field_g.drawParagraph(EventAnimation.field_j[3], 125, -((var5 + 11) * MidiNoteMask.field_g.field_u / param0) + 470, var3, 2 * MidiNoteMask.field_g.field_u, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
-        WidgetTheme.a(180, 198, -1271, 32, (-var5 + 3) * MidiNoteMask.field_g.field_u / 2 + 385, 120, 10, 3518976);
+        WidgetTheme.drawConnectorBrackets(180, 198, -1271, 32, (-var5 + 3) * MidiNoteMask.field_g.field_u / 2 + 385, 120, 10, 3518976);
         var3 = MidiNoteMask.field_g.stringWidth(EventAnimation.field_j[8]);
         MidiNoteMask.field_g.drawText(EventAnimation.field_j[8], 25, 470 - 3 * MidiNoteMask.field_g.field_u / 2, 3518976, -1);
-        WidgetTheme.a(362, 91, -1271, 45, 435, 68, 5, 3518976);
+        WidgetTheme.drawConnectorBrackets(362, 91, -1271, 45, 435, 68, 5, 3518976);
     }
 
     static {

@@ -42,7 +42,7 @@ final class ona extends UiComponent {
           }
           if (param0.charAt(0) == 34) {
             if (param0.charAt(var2_int - 1) != 34) {
-              stackIn_13_0 = cha.field_m;
+              stackIn_13_0 = CreatureViewerTutorialLesson.field_m;
               return stackIn_13_0;
             }
             var3 = 0;
@@ -54,7 +54,7 @@ final class ona extends UiComponent {
               } else {
                 if (var5 == 34 &&
                   var3 == 0) {
-                  stackIn_27_0 = cha.field_m;
+                  stackIn_27_0 = CreatureViewerTutorialLesson.field_m;
                   return stackIn_27_0;
                 }
                 var3 = 0;
@@ -77,13 +77,13 @@ final class ona extends UiComponent {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                stackIn_42_0 = cha.field_m;
+                stackIn_42_0 = CreatureViewerTutorialLesson.field_m;
                 return stackIn_42_0;
               }
             }
             if (decompiledFrameRemainder0) {
               if (-1 == CreaturePoseAnimation.field_l.indexOf(var5Lifetime1)) {
-                stackIn_46_0 = cha.field_m;
+                stackIn_46_0 = CreatureViewerTutorialLesson.field_m;
                 return stackIn_46_0;
               }
               var3Lifetime1 = 0;

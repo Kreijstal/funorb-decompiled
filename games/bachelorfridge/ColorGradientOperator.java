@@ -149,22 +149,22 @@ final class ColorGradientOperator extends TextureOperator {
         boolean stackIn_22_2 = false;
         IncomingAnimation.f(199);
         if (wk.field_a >= 0) {
-          dea.field_m.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(wk.field_a)}, RageSpecial.field_q);
+          ArenaBasicsTutorialLesson.field_m.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(wk.field_a)}, RageSpecial.field_q);
         } else {
-          dea.field_m.field_Z = null;
+          ArenaBasicsTutorialLesson.field_m.field_Z = null;
         }
         stackIn_9_0 = MoveInfoPanel.field_e;
         stackIn_9_1 = 19842;
         stackIn_10_2 = (param0) && (!param3) && (!eda.field_j) && (SnowAnimation.field_w == null) && (null == EffectBatch.field_n);
-        ((UiComponent) (Object) stackIn_9_0).a(stackIn_9_1, stackIn_10_2);
+        ((UiComponent) (Object) stackIn_9_0).updateComponentTreeInput(stackIn_9_1, stackIn_10_2);
         stackIn_16_0 = FullHealSpecial.field_r;
         stackIn_16_1 = 19842;
         stackIn_17_2 = (param0) && (!param3) && (!eda.field_j) && (SnowAnimation.field_w == null) && (EffectBatch.field_n == null);
-        ((UiComponent) (Object) stackIn_16_0).a(stackIn_16_1, stackIn_17_2);
+        ((UiComponent) (Object) stackIn_16_0).updateComponentTreeInput(stackIn_16_1, stackIn_17_2);
         stackIn_21_0 = sb.field_n;
         stackIn_21_1 = 19842;
         stackIn_22_2 = (param0) && (!param3) && (eda.field_j);
-        ((UiComponent) (Object) stackIn_21_0).a(stackIn_21_1, stackIn_22_2);
+        ((UiComponent) (Object) stackIn_21_0).updateComponentTreeInput(stackIn_21_1, stackIn_22_2);
         ChangeHealthAndStatusEffect.field_j.field_a.f(18632);
         if (mc.field_g.field_R != 0) {
           StickySpecial.field_p = true;

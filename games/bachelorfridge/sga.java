@@ -22,10 +22,10 @@ final class sga extends UiComponent {
         try {
           this.field_wb = new UiComponent(0L, param2);
           this.field_xb = new cw(0L, param3);
-          this.a(-1, this.field_wb);
-          this.a(-1, this.field_xb);
+          this.addChildComponent(-1, this.field_wb);
+          this.addChildComponent(-1, this.field_xb);
           this.field_vb = param1;
-          this.field_wb.a(-1, param1);
+          this.field_wb.addChildComponent(-1, param1);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "sga.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
@@ -152,47 +152,47 @@ final class sga extends UiComponent {
           this.a(69, -104, -15, false, false, true);
           if (param5) {
             var8 = 1;
-            this.field_vb.a(-24380, this.field_wb.field_p, var8 != 0, param1);
+            this.field_vb.layoutScrollableChildren(-24380, this.field_wb.field_p, var8 != 0, param1);
             this.a((byte) -89, param0, param2, false, param4);
             return var8 != 0;
           }
           if (!this.field_T) {
             var8Lifetime5 = 0;
-            this.field_vb.a(-24380, this.field_wb.field_p, var8Lifetime5 != 0, param1);
+            this.field_vb.layoutScrollableChildren(-24380, this.field_wb.field_p, var8Lifetime5 != 0, param1);
             this.a((byte) -89, param0, param2, false, param4);
             return var8Lifetime5 != 0;
           }
           if (!param6) {
             var8Lifetime6 = 1;
-            this.field_vb.a(-24380, this.field_wb.field_p, var8Lifetime6 != 0, param1);
+            this.field_vb.layoutScrollableChildren(-24380, this.field_wb.field_p, var8Lifetime6 != 0, param1);
             this.a((byte) -89, param0, param2, false, param4);
             return var8Lifetime6 != 0;
           }
           var8Lifetime7 = 0;
-          this.field_vb.a(-24380, this.field_wb.field_p, var8Lifetime7 != 0, param1);
+          this.field_vb.layoutScrollableChildren(-24380, this.field_wb.field_p, var8Lifetime7 != 0, param1);
           this.a((byte) -89, param0, param2, false, param4);
           return var8Lifetime7 != 0;
         }
         if (param5) {
           var8Lifetime1 = 1;
-          this.field_vb.a(-24380, this.field_wb.field_p, var8Lifetime1 != 0, param1);
+          this.field_vb.layoutScrollableChildren(-24380, this.field_wb.field_p, var8Lifetime1 != 0, param1);
           this.a((byte) -89, param0, param2, false, param4);
           return var8Lifetime1 != 0;
         }
         if (!this.field_T) {
           var8Lifetime2 = 0;
-          this.field_vb.a(-24380, this.field_wb.field_p, var8Lifetime2 != 0, param1);
+          this.field_vb.layoutScrollableChildren(-24380, this.field_wb.field_p, var8Lifetime2 != 0, param1);
           this.a((byte) -89, param0, param2, false, param4);
           return var8Lifetime2 != 0;
         }
         if (!param6) {
           var8Lifetime3 = 1;
-          this.field_vb.a(-24380, this.field_wb.field_p, var8Lifetime3 != 0, param1);
+          this.field_vb.layoutScrollableChildren(-24380, this.field_wb.field_p, var8Lifetime3 != 0, param1);
           this.a((byte) -89, param0, param2, false, param4);
           return var8Lifetime3 != 0;
         }
         var8Lifetime4 = 0;
-        this.field_vb.a(-24380, this.field_wb.field_p, var8Lifetime4 != 0, param1);
+        this.field_vb.layoutScrollableChildren(-24380, this.field_wb.field_p, var8Lifetime4 != 0, param1);
         this.a((byte) -89, param0, param2, false, param4);
         return var8Lifetime4 != 0;
     }

@@ -22,7 +22,7 @@ final class StripeOperator extends TextureOperator {
         }
         bga.a(param0 ^ 10043, param1);
         if (null != HslAdjustOperator.field_n) {
-          HslAdjustOperator.field_n.a(param1, 7802);
+          HslAdjustOperator.field_n.drawComponentTree(param1, 7802);
         }
         AttackEvent.a((byte) 88, param1);
     }

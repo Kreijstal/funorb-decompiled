@@ -135,7 +135,7 @@ final class TBomberAnimation extends EventAnimation {
             return stackIn_41_0;
           }
           if (var2_int == 13) {
-            stackIn_39_0 = wb.a(param1, -45);
+            stackIn_39_0 = FridgeControlsTutorialLesson.a(param1, -45);
             return stackIn_39_0;
           }
           if (14 == var2_int) {

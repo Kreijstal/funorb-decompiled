@@ -89,22 +89,22 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           }
           var9_int = 495;
           var10 = 5;
-          aja.field_p.a(param4, 31407, -10 + var9_int, 5, var10);
-          HailAnimation.field_A.a(param4, 31407, aja.field_p.field_sb - DisableSpecial.field_r.field_sb, 0, 0);
+          aja.field_p.setBounds(param4, 31407, -10 + var9_int, 5, var10);
+          HailAnimation.field_A.setBounds(param4, 31407, aja.field_p.field_sb - DisableSpecial.field_r.field_sb, 0, 0);
           var10 = var10 + (param4 + param0);
-          DisableSpecial.field_r.a(param4, 31407, DisableSpecial.field_r.field_sb, HailAnimation.field_A.field_sb, 0);
-          BoardChangeAnimation.field_k.a(param1, 31407, BoardChangeAnimation.field_k.e(-1), 5, var10);
-          var11 = ChangeCreatureStatOrHealthEffect.field_k.e(-1);
-          ChangeCreatureStatOrHealthEffect.field_k.a(param1, 31407, var11, -var11 + (var9_int - 5), var10);
+          DisableSpecial.field_r.setBounds(param4, 31407, DisableSpecial.field_r.field_sb, HailAnimation.field_A.field_sb, 0);
+          BoardChangeAnimation.field_k.setBounds(param1, 31407, BoardChangeAnimation.field_k.measurePreferredWidth(-1), 5, var10);
+          var11 = ChangeCreatureStatOrHealthEffect.field_k.measurePreferredWidth(-1);
+          ChangeCreatureStatOrHealthEffect.field_k.setBounds(param1, 31407, var11, -var11 + (var9_int - 5), var10);
           var12 = param1 + (var10 + 5);
-          qc.field_b.a(param8, 31407, var9_int, 0, 0);
-          tga.field_m.a(var12, 31407, var9_int, 0, param8);
+          qc.field_b.setBounds(param8, 31407, var9_int, 0, 0);
+          tga.field_m.setBounds(var12, 31407, var9_int, 0, param8);
           if (param3 > -114) {
             field_w = (String) null;
           }
           tga.field_m.field_eb = mu.a(11579568, 3, tga.field_m.field_p, 8421504, 2105376, (byte) 17);
           var12 = var12 + param8;
-          IconButtonMenuScreen.field_h.a(var12, 31407, var9_int, param2 - var9_int / 2, -(var12 / 2) + param6);
+          IconButtonMenuScreen.field_h.setBounds(var12, 31407, var9_int, param2 - var9_int / 2, -(var12 / 2) + param6);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "qfa.M(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
@@ -284,7 +284,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return;
           }
           if (var2 != 1) {
-            SpiltMilkEvent.a(1, "A1: " + nia.d((byte) -108), (Throwable) null);
+            SpiltMilkEvent.a(1, "A1: " + CreatureFeedingTutorialLesson.d((byte) -108), (Throwable) null);
             vc.a((byte) -115);
             return;
           }

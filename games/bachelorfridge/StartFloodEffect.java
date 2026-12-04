@@ -208,7 +208,7 @@ final class StartFloodEffect extends EventEffect {
             ArrayOperations.copy(ec.field_a, 0, GasCloudSpecial.field_p, 0, var4);
             wba.field_a = new String[var3_int - var4 - 1];
             ArrayOperations.copy(ec.field_a, var4 + 1, wba.field_a, 0, var3_int - var4 - 1);
-            var3_int = ut.a(ec.field_a, FullHealEvent.field_s, lga.substituteIndexedPlaceholders(true, new String[]{"<br><%0><br>"}, sc.field_l), CreaturePoseAnimation.field_o, -54);
+            var3_int = ut.a(ec.field_a, FullHealEvent.field_s, lga.substituteIndexedPlaceholders(true, new String[]{"<br><%0><br>"}, BattleResultsTutorialLesson.field_l), CreaturePoseAnimation.field_o, -54);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(ec.field_a[var5])) {
@@ -277,7 +277,7 @@ final class StartFloodEffect extends EventEffect {
             }
             LoginPanel.field_P = f.correctedCurrentTimeMillis((byte) 73);
           }
-          dp.field_o.field_e = mu.field_l.length;
+          ShoppingBagTutorialLesson.field_o.field_e = mu.field_l.length;
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; mj.field_h.length > var4Lifetime1; var4Lifetime1++) {
             stackIn_91_0 = !(fr.field_l[var4Lifetime1] < 0);
@@ -306,7 +306,7 @@ final class StartFloodEffect extends EventEffect {
             }
           }
           RaiseSpecial.field_p = mg.field_k - (var3_intLifetime1 >> 1);
-          EdgeDetectOperator.field_l = (um.field_d + cba.field_d << 1) * dp.field_o.field_e;
+          EdgeDetectOperator.field_l = (um.field_d + cba.field_d << 1) * ShoppingBagTutorialLesson.field_o.field_e;
           rj.field_i = var3_intLifetime1 + mg.field_k - (var3_intLifetime1 >> 1);
           for (var4Lifetime2 = 0; mj.field_h.length > var4Lifetime2; var4Lifetime2++) {
             stackIn_116_0 = EdgeDetectOperator.field_l;
@@ -339,9 +339,9 @@ final class StartFloodEffect extends EventEffect {
             var4Lifetime3++;
           }
           if (2 == BoardChangeAnimation.field_j) {
-            dp.field_o.initializeMenuSelection(param2, 46, -1, -1);
+            ShoppingBagTutorialLesson.field_o.initializeMenuSelection(param2, 46, -1, -1);
           } else {
-            dp.field_o.initializeMenuSelection(param2, 90, SetFriendlyEffect.a(CreatureProfileDialog.field_p, gd.field_m, param1 ^ -128), 0);
+            ShoppingBagTutorialLesson.field_o.initializeMenuSelection(param2, 90, SetFriendlyEffect.a(CreatureProfileDialog.field_p, gd.field_m, param1 ^ -128), 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -55,13 +55,13 @@ final class dna extends UiComponent {
             var9 = new UiComponent(0L, param1);
             var9.field_Z = param2[var8_int];
             this.field_xb[var8_int] = var9;
-            this.a(-1, var9);
+            this.addChildComponent(-1, var9);
           }
-          this.a(-1, this.field_vb);
+          this.addChildComponent(-1, this.field_vb);
           var11 = 0;
           var8_intLifetime1 = var11;
           while (param4.length > var11) {
-            this.field_vb.a(-1, param4[var11]);
+            this.field_vb.addChildComponent(-1, param4[var11]);
             var11++;
           }
           this.field_yb = param5;
@@ -103,11 +103,11 @@ final class dna extends UiComponent {
         int var2 = (FullscreenFocusCanvas.field_b - 640) / 2;
         int var3 = FridgeInterface.field_b * FridgeInterface.field_b;
         int var4 = var3 - param0 * param0;
-        DisableMoveSlotEffect.field_i.a(SoftwareRasterizer.field_c - 124 - 90, 31407, 199, -(199 * var4 / var3) + var2, 90);
+        DisableMoveSlotEffect.field_i.setBounds(SoftwareRasterizer.field_c - 124 - 90, 31407, 199, -(199 * var4 / var3) + var2, 90);
         if (param1) {
           dna.f((byte) 74);
         }
-        ho.field_g.a(-4 + SoftwareRasterizer.field_c - 120, 31407, 438, var4 * 438 / var3 + (var2 + 202), 0);
+        ho.field_g.setBounds(-4 + SoftwareRasterizer.field_c - 120, 31407, 438, var4 * 438 / var3 + (var2 + 202), 0);
     }
 
     final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
@@ -155,14 +155,14 @@ final class dna extends UiComponent {
           this.field_xb[var4].field_sb = var6 - var5;
           this.field_xb[var4].field_p = param2;
         }
-        this.field_vb.a(-param2 + this.field_p, 31407, this.field_sb, 0, param2);
+        this.field_vb.setBounds(-param2 + this.field_p, 31407, this.field_sb, 0, param2);
         var8 = 0;
         var4Lifetime1 = var8;
         if (param0) {
           return;
         }
         while (this.field_wb.length > var8) {
-          this.field_wb[var8].a(this.field_vb.field_p - param1 * 2, 31407, -(param1 * 2) + this.field_vb.field_sb, param1, param1);
+          this.field_wb[var8].setBounds(this.field_vb.field_p - param1 * 2, 31407, -(param1 * 2) + this.field_vb.field_sb, param1, param1);
           if (this.field_yb != var8) {
             dupTemp$0 = this.field_wb[var8];
             dupTemp$0.field_kb = dupTemp$0.field_kb + 10000;

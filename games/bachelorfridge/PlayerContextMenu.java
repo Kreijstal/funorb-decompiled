@@ -213,7 +213,7 @@ final class PlayerContextMenu {
     }
 
     final void drawPlayerContextMenu(byte param0, boolean param1) {
-        this.field_a.a(param1, 7802);
+        this.field_a.drawComponentTree(param1, 7802);
         if (param0 >= -119) {
           this.field_g = (UiComponent) null;
         }

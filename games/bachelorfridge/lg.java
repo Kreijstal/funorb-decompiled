@@ -36,7 +36,7 @@ class lg {
         }
         try {
           var7 = new UiComponent(param0, this.field_e, param5, param4, param3, param1, param0);
-          this.field_a.a(-1, var7);
+          this.field_a.addChildComponent(-1, var7);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "lg.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
@@ -73,11 +73,11 @@ class lg {
 
     final int b(int param0) {
         int var4 = BachelorFridge.field_y;
-        this.field_a.a(19842, true);
+        this.field_a.updateComponentTreeInput(19842, true);
         UiComponent var2 = (UiComponent) (this.field_a.children.beginForward((byte) 90));
         int var3 = param0;
         while (var2 != null) {
-          var2.a(param0 ^ 19842, true);
+          var2.updateComponentTreeInput(param0 ^ 19842, true);
           if (1 == var2.field_R) {
             return var3;
           }
@@ -95,12 +95,12 @@ class lg {
           this.field_g = param0;
           this.field_e = mka.a(13558251, 13558251, 13558251, (byte) -119, jha.field_g, 13558251, 1118481, 13558251);
           this.field_e.field_N = 1;
-          this.field_e.field_eb = wd.field_w;
+          this.field_e.field_eb = WidgetStyle.field_w;
           this.field_e.field_db = BattleState.field_I;
           this.field_b = param5;
           this.field_e.field_A = RageSpecial.field_p;
           this.field_a = new UiComponent();
-          this.field_a.a(this.field_c >> 2, 31407, this.field_d, this.field_g, -(this.field_c >> 2) + this.field_f + this.field_c);
+          this.field_a.setBounds(this.field_c >> 2, 31407, this.field_d, this.field_g, -(this.field_c >> 2) + this.field_f + this.field_c);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "lg.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }

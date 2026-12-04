@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wd extends DefaultWidgetRenderer {
+final class WidgetStyle extends DefaultWidgetRenderer {
     private WidgetRenderStyle[] field_u;
     private WidgetRenderStyle field_y;
     static int[] field_x;
@@ -9,16 +9,16 @@ final class wd extends DefaultWidgetRenderer {
     static UiComponent field_v;
     static Sprite[] field_w;
 
-    wd(wd param0, boolean param1) {
+    WidgetStyle(WidgetStyle param0, boolean param1) {
         this();
         try {
-          param0.a(this, (byte) 110, param1);
+          param0.copyStylesTo(this, (byte) 110, param1);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "wd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final void a(int param0, int param1, Sprite[] param2) {
+    final void setStateNineSliceSprites(int param0, int param1, Sprite[] param2) {
         int var4_int = 0;
         try {
           var4_int = param0;
@@ -114,10 +114,10 @@ final class wd extends DefaultWidgetRenderer {
         }
     }
 
-    final WidgetRenderStyle a(int param0, byte param1) {
+    final WidgetRenderStyle createStateStyle(int param0, byte param1) {
         if (param1 != 78) {
           java.awt.Canvas var4 = (java.awt.Canvas) null;
-          wd.a((byte) -9, (java.awt.Canvas) null);
+          WidgetStyle.a((byte) -9, (java.awt.Canvas) null);
         }
         WidgetRenderStyle dupTemp$0 = new WidgetRenderStyle();
         this.field_u[param0] = dupTemp$0;
@@ -131,11 +131,11 @@ final class wd extends DefaultWidgetRenderer {
         field_t = null;
         if (param0 != 1) {
           java.math.BigInteger var2 = (java.math.BigInteger) null;
-          wd.a((java.math.BigInteger) null, (byte) 93, (PacketBuffer) null, (PacketBuffer) null, (java.math.BigInteger) null);
+          WidgetStyle.a((java.math.BigInteger) null, (byte) 93, (PacketBuffer) null, (PacketBuffer) null, (java.math.BigInteger) null);
         }
     }
 
-    private final void a(wd param0, byte param1, boolean param2) {
+    private final void copyStylesTo(WidgetStyle param0, byte param1, boolean param2) {
         int var5 = 0;
         WidgetRenderStyle dupTemp$0 = null;
         WidgetRenderStyle stackIn_7_0 = null;
@@ -191,7 +191,7 @@ final class wd extends DefaultWidgetRenderer {
         }
     }
 
-    final void a(Sprite param0, int param1) {
+    final void setSpriteForAllStates(Sprite param0, int param1) {
         int var4 = 0;
         WidgetRenderStyle[] var3 = null;
         WidgetRenderStyle var5 = null;
@@ -230,7 +230,7 @@ final class wd extends DefaultWidgetRenderer {
         }
     }
 
-    public wd() {
+    public WidgetStyle() {
         this.field_u = new WidgetRenderStyle[6];
         this.field_y = new WidgetRenderStyle();
         WidgetRenderStyle dupTemp$0 = new WidgetRenderStyle();
@@ -243,14 +243,14 @@ final class wd extends DefaultWidgetRenderer {
         try {
           EmbossOperator.a((byte) -68, 0, param0, param4, param2, param3.payload, param3.position);
           if (param1 >= -50) {
-            wd.c(36);
+            WidgetStyle.c(36);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "wd.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final void a(byte param0, Sprite[] param1) {
+    final void setNineSliceSpritesForAllStates(byte param0, Sprite[] param1) {
         int var4 = 0;
         WidgetRenderStyle[] var3 = null;
         WidgetRenderStyle var5 = null;
@@ -274,7 +274,7 @@ final class wd extends DefaultWidgetRenderer {
           }
           if (param0 != 95) {
             var7 = (java.awt.Canvas) null;
-            wd.a((byte) -81, (java.awt.Canvas) null);
+            WidgetStyle.a((byte) -81, (java.awt.Canvas) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

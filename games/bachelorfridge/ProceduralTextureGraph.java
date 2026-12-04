@@ -124,7 +124,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
           this.field_y = new TextureOperator[var2_int];
           var12 = new int[var2_int][];
           for (var6 = 0; var6 < var2_int; var6++) {
-            var13 = wb.decodeTextureOperator(param0, 94);
+            var13 = FridgeControlsTutorialLesson.decodeTextureOperator(param0, 94);
             var14 = var13;
             if (var14.getSpriteId(-2359) >= 0) {
               var3++;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wa extends lw {
+final class WelcomeTutorialLesson extends TutorialLesson {
     static String field_o;
     static String field_l;
     static int[] field_m;
@@ -13,7 +13,7 @@ final class wa extends lw {
         field_m = null;
         field_n = null;
         if (param0 >= -54) {
-          wa.e((byte) -49);
+          WelcomeTutorialLesson.e((byte) -49);
         }
     }
 
@@ -30,7 +30,7 @@ final class wa extends lw {
         try {
           if (param0 != -21231) {
             var3 = (byte[]) null;
-            wa.a(-91, (byte[]) null);
+            WelcomeTutorialLesson.a(-91, (byte[]) null);
           }
           if (param1 == null) {
             stackIn_4_0 = null;
@@ -54,22 +54,22 @@ final class wa extends lw {
         }
     }
 
-    final void a(byte param0) {
+    final void drawTutorialHighlights(byte param0) {
         if (param0 <= 103) {
-          wa.e((byte) -22);
+          WelcomeTutorialLesson.e((byte) -22);
         }
     }
 
-    final void a(int param0, byte param1) {
+    final void handleTutorialEvent(int param0, byte param1) {
         if (param0 != 34) {
           if (param1 != 73) {
             field_o = (String) null;
           }
           return;
         }
-        this.b(1);
-        if (this.c((byte) 95)) {
-          this.b((byte) 112);
+        this.recordTutorialStep(1);
+        if (this.isLessonComplete((byte) 95)) {
+          this.hideTutorialTip((byte) 112);
           ShieldSpecial.b(23621);
           return;
         }
@@ -78,7 +78,7 @@ final class wa extends lw {
         }
     }
 
-    wa() {
+    WelcomeTutorialLesson() {
         super(true, new String[]{LineNoiseOperator.field_p}, GameMenuScreen.field_f);
         this.field_c = new int[][]{new int[]{160, 180}, new int[]{160, 180}};
     }
@@ -88,7 +88,7 @@ final class wa extends lw {
         int var2 = BachelorFridge.field_y;
         try {
           if (param0 > -85) {
-            wa.d((byte) -63);
+            WelcomeTutorialLesson.d((byte) -63);
           }
           if (qg.field_b.children != null) {
             var1 = (kr) (qg.field_b.children.beginForward((byte) 90));

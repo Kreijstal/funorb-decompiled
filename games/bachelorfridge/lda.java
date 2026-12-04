@@ -82,7 +82,7 @@ final class lda {
             stackIn_5_0 = ShapeRasterizerOperator.field_l;
             return stackIn_5_0;
           }
-          if (wb.a((byte) 52, param2)) {
+          if (FridgeControlsTutorialLesson.a((byte) 52, param2)) {
             stackIn_8_0 = cea.field_a;
             return stackIn_8_0;
           }
@@ -103,7 +103,7 @@ final class lda {
             return stackIn_22_0;
           }
           if (DisableAnimation.a((byte) 5, param2)) {
-            stackIn_25_0 = lga.substituteIndexedPlaceholders(true, new String[]{param2}, bda.field_p);
+            stackIn_25_0 = lga.substituteIndexedPlaceholders(true, new String[]{param2}, ArenaIntroductionTutorialLesson.field_p);
             return stackIn_25_0;
           }
           var5 = StandardContentDialog.field_fb;

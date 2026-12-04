@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wb extends lw {
+final class FridgeControlsTutorialLesson extends TutorialLesson {
     static ResourceArchive field_l;
 
     final static boolean a(int param0, int param1, boolean param2, int param3) {
@@ -32,12 +32,12 @@ final class wb extends lw {
         }
     }
 
-    wb() {
+    FridgeControlsTutorialLesson() {
         super(false, new String[]{PasswordValidator.field_h, WeaveOperator.field_n, WeaveOperator.field_m, WidgetTheme.field_g, paa.field_h, TeleportSpecial.field_p}, BoardChange.field_h);
         this.field_c = new int[][]{new int[]{180, 20}, new int[]{110, 190}, new int[]{70, 30}, new int[]{190, 310}, new int[]{30, 90}, new int[]{160, 350}, new int[]{200, 190}};
     }
 
-    final void a(int param0, byte param1) {
+    final void handleTutorialEvent(int param0, byte param1) {
         int var4;
         var4 = BachelorFridge.field_y;
         if (param0 != 1) {
@@ -45,43 +45,43 @@ final class wb extends lw {
             if (param0 != 3) {
               if (param0 == 4) {
                 this.field_a = 4;
-                this.b(1);
-                this.c(94);
+                this.recordTutorialStep(1);
+                this.showTutorialTip(94);
               } else {
                 if (param0 != 5) {
                   if (param0 == 6) {
                     this.field_a = 6;
-                    this.b(param1 - 72);
-                    this.c(116);
+                    this.recordTutorialStep(param1 - 72);
+                    this.showTutorialTip(116);
                   } else {
                     if (34 == param0 &&
-                      this.c((byte) 95)) {
+                      this.isLessonComplete((byte) 95)) {
                       ShieldSpecial.b(23621);
                     }
                   }
                 } else {
                   this.field_a = 5;
-                  this.b(1);
-                  this.c(74);
+                  this.recordTutorialStep(1);
+                  this.showTutorialTip(74);
                 }
               }
             } else {
               this.field_a = 3;
-              this.b(1);
-              this.c(param1 + 17);
+              this.recordTutorialStep(1);
+              this.showTutorialTip(param1 + 17);
             }
           } else {
             this.field_a = 2;
-            this.b(1);
-            this.c(70);
+            this.recordTutorialStep(1);
+            this.showTutorialTip(70);
           }
         } else {
           this.field_a = 1;
-          this.b(1);
-          this.c(param1 ^ 39);
+          this.recordTutorialStep(1);
+          this.showTutorialTip(param1 ^ 39);
         }
         if (param1 != 73) {
-          wb.a(false, 111, 23);
+          FridgeControlsTutorialLesson.a(false, 111, 23);
         }
     }
 
@@ -137,20 +137,20 @@ final class wb extends lw {
             var8 = 0;
             if (var7.children == null) {
               var7.field_Db = new UiComponent(0L, ClientException.field_c);
-              var7.a(-1, var7.field_Db);
+              var7.addChildComponent(-1, var7.field_Db);
               var7.field_zb = new UiComponent(0L, ClientException.field_c);
-              var7.a(-1, var7.field_zb);
-              var7.d((byte) 116);
+              var7.addChildComponent(-1, var7.field_zb);
+              var7.markChildComponentsDirty((byte) 116);
               var8 = 1;
             }
             var7.field_sb = RageAnimation.field_w.field_wb.field_sb;
-            var7.field_Db.a(rg.field_h, 31407, var7.field_sb, 0, 0);
+            var7.field_Db.setBounds(rg.field_h, 31407, var7.field_sb, 0, 0);
             var9 = 0;
             if (var7.field_Ab != null &&
               !var7.field_Ab.equals("")) {
               var7.field_zb.field_v = TeleportAnimation.field_x;
               var7.field_zb.field_ab = 16737894;
-              var7.field_zb.a(rg.field_h, 31407, TeleportAnimation.field_x.field_n + 3, 0, 0);
+              var7.field_zb.setBounds(rg.field_h, 31407, TeleportAnimation.field_x.field_n + 3, 0, 0);
               var9 = 1;
             }
             var10 = 0;
@@ -168,12 +168,12 @@ final class wb extends lw {
             stackIn_20_0.field_Z = stackIn_21_1;
             stackIn_24_0 = (var7.field_Db.field_Z.equals(var7.field_xb)) ? 0 : 1;
             var12 = stackIn_24_0;
-            var7.field_Db.a(rg.field_h, 31407, var11, var10, 0);
+            var7.field_Db.setBounds(rg.field_h, 31407, var11, var10, 0);
             if (var3_int == 0) {
               var7.field_hb = rg.field_h - var7.field_p;
             }
             if (var8 != 0) {
-              RageAnimation.field_w.field_wb.a(false, var7, (UiComponent) (var6), 2);
+              RageAnimation.field_w.field_wb.positionComponentBelow(false, var7, (UiComponent) (var6), 2);
             }
             if (null != var7.field_zb &&
               var7.field_zb.field_T) {
@@ -285,7 +285,7 @@ final class wb extends lw {
         var7 = BachelorFridge.field_y;
         try {
           if (param1 <= 45) {
-            wb.a(false, -57, -18);
+            FridgeControlsTutorialLesson.a(false, -57, -18);
           }
           param0.readUnsignedByte(16711935);
           var2_int = param0.readUnsignedByte(16711935);
@@ -313,10 +313,10 @@ final class wb extends lw {
         }
     }
 
-    final void a(byte param0) {
+    final void drawTutorialHighlights(byte param0) {
         int var2 = (int)((-Math.cos((double)(ResourceArchive.field_b * 4) * 3.141592653589793 / 200.0) + 1.0) * 32.0);
         if (0 == (this.field_e & 2)) {
-          wa.field_n.drawWithOpacity(520, 12, var2);
+          WelcomeTutorialLesson.field_n.drawWithOpacity(520, 12, var2);
         }
         if ((4 & this.field_e) == 0) {
           CrossedSineBandsOperator.field_s.drawWithOpacity(419, 149, var2);
@@ -328,7 +328,7 @@ final class wb extends lw {
           rj.field_l.drawWithOpacity(522, 318, var2);
         }
         if (param0 <= 103) {
-          wb.a(-31, 72, false, 62);
+          FridgeControlsTutorialLesson.a(-31, 72, false, 62);
         }
         if ((this.field_e & 32) == 0) {
           ColorGradientOperator.field_m.drawWithOpacity(10, 7, var2);

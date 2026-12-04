@@ -110,7 +110,7 @@ final class MoveInfoPanel {
         if (this.field_m.field_n != var10.field_s.ownerIndex) {
           this.field_l.field_kb = this.field_d.field_kb + 30;
           this.field_l.field_rb = this.field_d.field_rb + 40;
-          this.field_l.a(19842, true);
+          this.field_l.updateComponentTreeInput(19842, true);
         }
         return;
     }
@@ -249,10 +249,10 @@ final class MoveInfoPanel {
         if (var25.field_s.ownerIndex != var5) {
           this.field_l.field_kb = this.field_d.field_kb + 30;
           this.field_l.field_rb = this.field_d.field_rb + 40;
-          this.field_l.a(true, 7802);
+          this.field_l.drawComponentTree(true, 7802);
         } else {
           if (this.field_c == 0) {
-            this.field_d.a(true, 7802);
+            this.field_d.drawComponentTree(true, 7802);
             var7 = this.field_d.children.countWithOffset(0);
             if (var7 != 1) {
               switch (var7) {
@@ -373,14 +373,14 @@ final class MoveInfoPanel {
                     var8.field_zb != this.field_m.field_Z.moveId)) {
                     if (!var8.field_yb &&
                       var25.field_s.isMoveAllowedByStatus((byte) -10, var8.field_zb)) {
-                      nia.field_l[var27.field_b].drawGrayRampTinted(-5 + var8.field_kb + this.field_d.field_kb, -5 + (var8.field_rb + this.field_d.field_rb), 11250603);
+                      CreatureFeedingTutorialLesson.field_l[var27.field_b].drawGrayRampTinted(-5 + var8.field_kb + this.field_d.field_kb, -5 + (var8.field_rb + this.field_d.field_rb), 11250603);
                     } else {
-                      nia.field_l[WhirlpoolDigest.field_e[var8.field_zb].field_b].drawGrayRampTinted(-5 + this.field_d.field_kb + var8.field_kb, -5 + this.field_d.field_rb + var8.field_rb, 14964736);
+                      CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[var8.field_zb].field_b].drawGrayRampTinted(-5 + this.field_d.field_kb + var8.field_kb, -5 + this.field_d.field_rb + var8.field_rb, 14964736);
                     }
                     decompiledFrameRemainder0 = false;
                   }
                   else {
-                    nia.field_l[var27.field_b].drawGrayRampTinted(-5 + this.field_d.field_kb + var8.field_kb, this.field_d.field_rb - (-var8.field_rb + 5), 16769792);
+                    CreatureFeedingTutorialLesson.field_l[var27.field_b].drawGrayRampTinted(-5 + this.field_d.field_kb + var8.field_kb, this.field_d.field_rb - (-var8.field_rb + 5), 16769792);
                   }
                 } else {
                   if (var27 instanceof BasicMoveDefinition) {
@@ -393,12 +393,12 @@ final class MoveInfoPanel {
                           var8.field_zb != this.field_m.field_Z.moveId)) {
                           if (!var8.field_yb &&
                             var25.field_s.isMoveAllowedByStatus((byte) -10, var8.field_zb)) {
-                            nia.field_l[var27.field_b].drawGrayRampTinted(-5 + this.field_d.field_kb + var8.field_kb, this.field_d.field_rb - (-var8.field_rb + 5), 11250603);
+                            CreatureFeedingTutorialLesson.field_l[var27.field_b].drawGrayRampTinted(-5 + this.field_d.field_kb + var8.field_kb, this.field_d.field_rb - (-var8.field_rb + 5), 11250603);
                           } else {
-                            nia.field_l[WhirlpoolDigest.field_e[var8.field_zb].field_b].drawGrayRampTinted(this.field_d.field_kb + var8.field_kb - 5, this.field_d.field_rb + (var8.field_rb - 5), 15204352);
+                            CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[var8.field_zb].field_b].drawGrayRampTinted(this.field_d.field_kb + var8.field_kb - 5, this.field_d.field_rb + (var8.field_rb - 5), 15204352);
                           }
                         } else {
-                          nia.field_l[var27.field_b].drawGrayRampTinted(-5 + (this.field_d.field_kb + var8.field_kb), this.field_d.field_rb + var8.field_rb - 5, 16725815);
+                          CreatureFeedingTutorialLesson.field_l[var27.field_b].drawGrayRampTinted(-5 + (this.field_d.field_kb + var8.field_kb), this.field_d.field_rb + var8.field_rb - 5, 16725815);
                         }
                       } else {
                         if ((var10 == null ||
@@ -407,12 +407,12 @@ final class MoveInfoPanel {
                           var8.field_zb != this.field_m.field_Z.moveId)) {
                           if (!var8.field_yb &&
                             var25.field_s.isMoveAllowedByStatus((byte) -10, var8.field_zb)) {
-                            nia.field_l[var27.field_b].drawGrayRampTinted(this.field_d.field_kb + (var8.field_kb - 5), this.field_d.field_rb + (var8.field_rb - 5), 11250603);
+                            CreatureFeedingTutorialLesson.field_l[var27.field_b].drawGrayRampTinted(this.field_d.field_kb + (var8.field_kb - 5), this.field_d.field_rb + (var8.field_rb - 5), 11250603);
                           } else {
-                            nia.field_l[WhirlpoolDigest.field_e[var8.field_zb].field_b].drawGrayRampTinted(var8.field_kb + (this.field_d.field_kb - 5), this.field_d.field_rb - (-var8.field_rb + 5), 16754688);
+                            CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[var8.field_zb].field_b].drawGrayRampTinted(var8.field_kb + (this.field_d.field_kb - 5), this.field_d.field_rb - (-var8.field_rb + 5), 16754688);
                           }
                         } else {
-                          nia.field_l[var27.field_b].drawGrayRampTinted(-5 + var8.field_kb + this.field_d.field_kb, -5 + this.field_d.field_rb + var8.field_rb, 16769792);
+                          CreatureFeedingTutorialLesson.field_l[var27.field_b].drawGrayRampTinted(-5 + var8.field_kb + this.field_d.field_kb, -5 + this.field_d.field_rb + var8.field_rb, 16769792);
                         }
                       }
                       decompiledFrameRemainder0 = false;
@@ -424,14 +424,14 @@ final class MoveInfoPanel {
                         this.field_m.field_Z.moveId != var8.field_zb)) {
                         if (!var8.field_yb &&
                           var25.field_s.isMoveAllowedByStatus((byte) -10, var8.field_zb)) {
-                          nia.field_l[var27.field_b].drawGrayRampTinted(-5 + (var8.field_kb + this.field_d.field_kb), this.field_d.field_rb + (var8.field_rb - 5), 11250603);
+                          CreatureFeedingTutorialLesson.field_l[var27.field_b].drawGrayRampTinted(-5 + (var8.field_kb + this.field_d.field_kb), this.field_d.field_rb + (var8.field_rb - 5), 11250603);
                         } else {
-                          nia.field_l[WhirlpoolDigest.field_e[var8.field_zb].field_b].drawGrayRampTinted(this.field_d.field_kb - (-var8.field_kb + 5), -5 + (this.field_d.field_rb + var8.field_rb), 818659);
+                          CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[var8.field_zb].field_b].drawGrayRampTinted(this.field_d.field_kb - (-var8.field_kb + 5), -5 + (this.field_d.field_rb + var8.field_rb), 818659);
                         }
                         decompiledFrameRemainder0 = false;
                       }
                       else {
-                        nia.field_l[var27.field_b].drawGrayRampTinted(-5 + this.field_d.field_kb + var8.field_kb, -5 + var8.field_rb + this.field_d.field_rb, 4564479);
+                        CreatureFeedingTutorialLesson.field_l[var27.field_b].drawGrayRampTinted(-5 + this.field_d.field_kb + var8.field_kb, -5 + var8.field_rb + this.field_d.field_rb, 4564479);
                       }
                     }
                   }
@@ -443,14 +443,14 @@ final class MoveInfoPanel {
                   var8.field_zb != this.field_m.field_Z.moveId)) {
                   if (!var8.field_yb &&
                     var25.field_s.isMoveAllowedByStatus((byte) -10, var8.field_zb)) {
-                    nia.field_l[var24.field_b].drawGrayRampTinted(this.field_d.field_kb + var8.field_kb - 5, -5 + this.field_d.field_rb + var8.field_rb, 11250603);
+                    CreatureFeedingTutorialLesson.field_l[var24.field_b].drawGrayRampTinted(this.field_d.field_kb + var8.field_kb - 5, -5 + this.field_d.field_rb + var8.field_rb, 11250603);
                   } else {
-                    nia.field_l[WhirlpoolDigest.field_e[var8.field_zb].field_b].drawGrayRampTinted(-5 + (this.field_d.field_kb + var8.field_kb), this.field_d.field_rb + var8.field_rb - 5, 51233);
+                    CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[var8.field_zb].field_b].drawGrayRampTinted(-5 + (this.field_d.field_kb + var8.field_kb), this.field_d.field_rb + var8.field_rb - 5, 51233);
                   }
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  nia.field_l[var27.field_b].drawGrayRampTinted(-5 + (var8.field_kb + this.field_d.field_kb), var8.field_rb + this.field_d.field_rb - 5, 4388192);
+                  CreatureFeedingTutorialLesson.field_l[var27.field_b].drawGrayRampTinted(-5 + (var8.field_kb + this.field_d.field_kb), var8.field_rb + this.field_d.field_rb - 5, 4388192);
                 }
               }
               if (-1 != var8.field_zb &&
@@ -675,7 +675,7 @@ final class MoveInfoPanel {
         var8 = this.field_g;
         for (var9Lifetime1 = 0; var9Lifetime1 < var8.length; var9Lifetime1++) {
           var10 = var8[var9Lifetime1];
-          this.field_d.a(-1, var10);
+          this.field_d.addChildComponent(-1, var10);
         }
     }
 
@@ -732,14 +732,14 @@ final class MoveInfoPanel {
             this.field_o[var2] = (128 - var2) * dda.bitwiseAnd(65793, this.field_m.getTeamColor(this.field_m.field_P.field_s.ownerIndex, 2271));
           }
         }
-        this.field_d.a(19842, param0);
-        this.field_i.a(19842, true);
+        this.field_d.updateComponentTreeInput(19842, param0);
+        this.field_i.updateComponentTreeInput(19842, true);
         if (!this.field_i.field_T) {
           this.field_i.field_vb = 0;
         } else {
           this.field_i.field_vb = this.field_i.field_vb + 1;
         }
-        this.field_h.a(19842, true);
+        this.field_h.updateComponentTreeInput(19842, true);
         if (this.field_h.field_T) {
           this.field_h.field_vb = this.field_h.field_vb + 1;
         } else {
@@ -954,7 +954,7 @@ final class MoveInfoPanel {
           this.field_l = new UiComponent("stats", param1, 0, 360, 60, 20, tv.field_n);
           this.field_i = new jj(0);
           this.field_h = new jj(0);
-          this.field_d.a(-1, this.field_i);
+          this.field_d.addChildComponent(-1, this.field_i);
           this.field_o = new int[256];
           for (var3_int = 0; var3_int < 256; var3_int++) {
             this.field_o[var3_int] = var3_int * 65793;

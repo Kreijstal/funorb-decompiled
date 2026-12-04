@@ -67,8 +67,8 @@ final class lha {
                       var1Lifetime1 = stackIn_56_0;
                     } else {
                       if (var2 == 7) {
-                        iq.field_m = MusicTrack.load(oaa.field_b, "", "bf_competition_arena_intro_jingle");
-                        stackIn_60_0 = (null == iq.field_m) ? 0 : 1;
+                        ArenaCombatTutorialLesson.field_m = MusicTrack.load(oaa.field_b, "", "bf_competition_arena_intro_jingle");
+                        stackIn_60_0 = (null == ArenaCombatTutorialLesson.field_m) ? 0 : 1;
                         var1Lifetime1 = stackIn_60_0;
                       } else {
                         if (var2 == 8) {
@@ -116,7 +116,7 @@ final class lha {
                                                 var1Lifetime1 = stackIn_108_0;
                                               }
                                             } else {
-                                              stackIn_104_0 = (!uf.field_c.prepareTrackSamples(db.field_a, iq.field_m, ai.field_d, (byte) 118, 22050)) ? 0 : 1;
+                                              stackIn_104_0 = (!uf.field_c.prepareTrackSamples(db.field_a, ArenaCombatTutorialLesson.field_m, ai.field_d, (byte) 118, 22050)) ? 0 : 1;
                                               var1Lifetime1 = stackIn_104_0;
                                             }
                                           }

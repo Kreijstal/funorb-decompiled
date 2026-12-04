@@ -306,18 +306,18 @@ final class GasCloudAnimation extends EventAnimation {
               stackIn_8_1 = param4;
               var15 = stackIn_8_0 | stackIn_8_1;
               var13.field_hc = new UiComponent(0L, wv.field_l);
-              var13.a(-1, var13.field_hc);
+              var13.addChildComponent(-1, var13.field_hc);
               var13.field_hc.field_N = 1;
               var13.field_Hb = new UiComponent(0L, ClientException.field_c);
-              var13.a(-1, var13.field_Hb);
+              var13.addChildComponent(-1, var13.field_Hb);
               var13.field_yb = new UiComponent(0L, wv.field_l);
-              var13.a(-1, var13.field_yb);
+              var13.addChildComponent(-1, var13.field_yb);
               var13.field_yb.field_L = 0;
               var13.field_Yb = new UiComponent(0L, wv.field_l);
-              var13.a(-1, var13.field_Yb);
+              var13.addChildComponent(-1, var13.field_Yb);
               var13.field_Yb.field_L = 0;
               var13.field_vb = new UiComponent(0L, ClientException.field_c);
-              var13.a(-1, var13.field_vb);
+              var13.addChildComponent(-1, var13.field_vb);
               var13.field_vb.field_N = 2;
               stackIn_10_0 = var13;
               stackIn_10_1 = null;
@@ -333,23 +333,23 @@ final class GasCloudAnimation extends EventAnimation {
                 stackIn_11_4 = ClientException.field_c;
               }
               stackIn_10_0.field_Db = new UiComponent(stackIn_10_3, stackIn_11_4);
-              var13.a(-1, var13.field_Db);
+              var13.addChildComponent(-1, var13.field_Db);
               var13.field_Ab = new UiComponent[ld.field_q];
               var13.field_xb = new UiComponent(0L, (UiComponent) null);
               if ((1 << wba.field_c & var15) != 0) {
-                var13.field_Db.a(-1, var13.field_xb);
+                var13.field_Db.addChildComponent(-1, var13.field_xb);
               }
               var13.field_wb = new UiComponent(0L, (UiComponent) null);
               if ((var15 & 1 << kf.field_b) != 0) {
-                var13.field_Db.a(-1, var13.field_wb);
+                var13.field_Db.addChildComponent(-1, var13.field_wb);
               }
               var13.field_Qb = new UiComponent(0L, (UiComponent) null);
               if ((var15 & 1 << gf.field_l) != 0) {
-                var13.field_Db.a(-1, var13.field_Qb);
+                var13.field_Db.addChildComponent(-1, var13.field_Qb);
               }
               var13.field_fc = new UiComponent(0L, (UiComponent) null);
               if ((var15 & 1 << lga.field_r) != 0) {
-                var13.field_Db.a(-1, var13.field_fc);
+                var13.field_Db.addChildComponent(-1, var13.field_fc);
               }
               var46 = var13.field_xb;
               var45 = var13.field_fc;
@@ -361,7 +361,7 @@ final class GasCloudAnimation extends EventAnimation {
               for (var19_int = 0; var19_int < ld.field_q; var19_int++) {
                 var13.field_Ab[var19_int] = new UiComponent(0L, (UiComponent) null);
                 if (0 != (var15 & 1 << ClamsEvent.field_v + var19_int)) {
-                  var13.field_Db.a(-1, var13.field_Ab[var19_int]);
+                  var13.field_Db.addChildComponent(-1, var13.field_Ab[var19_int]);
                 }
                 var13.field_Ab[var19_int].field_Y = 1;
               }
@@ -379,20 +379,20 @@ final class GasCloudAnimation extends EventAnimation {
                 stackIn_31_4 = wv.field_l;
               }
               stackIn_30_0.field_Gb = new UiComponent(stackIn_30_3, stackIn_31_4);
-              var13.a(-1, var13.field_Gb);
+              var13.addChildComponent(-1, var13.field_Gb);
               var13.field_Gb.field_N = 2;
               var13.field_cc = new UiComponent(0L, ClientException.field_c);
-              var13.a(-1, var13.field_cc);
+              var13.addChildComponent(-1, var13.field_cc);
               var13.field_Tb = new UiComponent(0L, dla.field_k);
-              var13.a(-1, var13.field_Tb);
+              var13.addChildComponent(-1, var13.field_Tb);
               var13.field_Ib = new UiComponent(0L, dla.field_k);
-              var13.a(-1, var13.field_Ib);
+              var13.addChildComponent(-1, var13.field_Ib);
               var13.field_ac = new UiComponent(0L, qs.field_m);
-              var13.a(-1, var13.field_ac);
-              var13.d((byte) 119);
+              var13.addChildComponent(-1, var13.field_ac);
+              var13.markChildComponentsDirty((byte) 119);
               var13.field_Ub = new UiComponent(0L, CreaturePoseEffect.field_k);
               var14 = 1;
-              var13.a(-1, var13.field_Ub);
+              var13.addChildComponent(-1, var13.field_Ub);
             }
             var13.field_hc.field_Z = null;
             stackIn_35_0 = (var13.field_Zb) ? param6 : param4;
@@ -503,12 +503,12 @@ final class GasCloudAnimation extends EventAnimation {
                 }
               }
               if (var13.field_Ub.field_Z == null) {
-                var13.field_hc.a(rg.field_h, 31407, 68, 0, var32);
+                var13.field_hc.setBounds(rg.field_h, 31407, 68, 0, var32);
               } else {
-                var13.field_Ub.a(rg.field_h, 31407, 68, 0, var32);
+                var13.field_Ub.setBounds(rg.field_h, 31407, 68, 0, var32);
               }
               var13.field_Hb.field_Z = BitmapFont.truncateWithEllipsis(var13.field_Hb.field_jb, var33, 78);
-              var13.field_Hb.a(rg.field_h, 31407, 78, 70, var32);
+              var13.field_Hb.setBounds(rg.field_h, 31407, 78, 70, var32);
               if (var13.field_Hb.field_T &&
                 !var13.field_Hb.field_Z.equals(var33)) {
                 MusicPatchPcmStream.field_m = var33;
@@ -516,24 +516,24 @@ final class GasCloudAnimation extends EventAnimation {
               var13.field_yb.field_Z = Integer.toString(var13.field_Rb);
               if (!var13.field_Fb) {
                 var13.field_yb.field_N = 1;
-                var13.field_yb.a(rg.field_h, 31407, 48, 150, var32);
+                var13.field_yb.setBounds(rg.field_h, 31407, 48, 150, var32);
               } else {
                 var13.field_Yb.field_Z = "/" + var13.field_Pb;
                 var13.field_yb.field_N = 2;
                 var34_int = (-var13.field_Yb.field_jb.stringWidth("/") + 348) / 2;
-                var13.field_yb.a(rg.field_h, 31407, var34_int - 150, 150, var32);
-                var13.field_Yb.a(rg.field_h, 31407, -var34_int + 198, var34_int, var32);
+                var13.field_yb.setBounds(rg.field_h, 31407, var34_int - 150, 150, var32);
+                var13.field_Yb.setBounds(rg.field_h, 31407, -var34_int + 198, var34_int, var32);
               }
               var13.field_vb.field_Z = Integer.toString(var13.field_bc);
-              var13.field_vb.a(rg.field_h, 31407, 48, 200, var32);
+              var13.field_vb.setBounds(rg.field_h, 31407, 48, 200, var32);
               stackIn_70_0 = (IntrusiveDeque.field_c) ? 250 : 200;
               var34_intLifetime1 = stackIn_70_0;
-              var13.field_Db.a(rg.field_h, 31407, -var34_intLifetime1 + 363, var34_intLifetime1, var32);
+              var13.field_Db.setBounds(rg.field_h, 31407, -var34_intLifetime1 + 363, var34_intLifetime1, var32);
               var35_int = lm.field_d;
               if ((1 << wba.field_c & var15Lifetime1) != 0) {
                 var51_ref = ut.field_r[var13.field_Kb];
                 var13.field_xb.field_v = var51_ref;
-                var13.field_xb.a(var13.field_Db.field_p, 31407, var51_ref.field_n, var35_int, 0);
+                var13.field_xb.setBounds(var13.field_Db.field_p, 31407, var51_ref.field_n, var35_int, 0);
                 var35_int = var35_int + (var51_ref.field_n + lm.field_d);
               }
               if ((var15Lifetime1 & 1 << kf.field_b) != 0) {
@@ -551,13 +551,13 @@ final class GasCloudAnimation extends EventAnimation {
                 }
                 var52_ref = stackIn_81_0[stackIn_82_1];
                 var13.field_wb.field_v = var52_ref;
-                var13.field_wb.a(var13.field_Db.field_p, 31407, var52_ref.field_n, var35_int, 0);
+                var13.field_wb.setBounds(var13.field_Db.field_p, 31407, var52_ref.field_n, var35_int, 0);
                 var35_int = var35_int + (lm.field_d + var52_ref.field_n);
               }
               if (0 != (var15Lifetime1 & 1 << gf.field_l)) {
                 var53_ref = EffectBatch.field_k[var13.field_Lb - 1];
                 var13.field_Qb.field_v = var53_ref;
-                var13.field_Qb.a(var13.field_Db.field_p, 31407, var53_ref.field_n, var35_int, 0);
+                var13.field_Qb.setBounds(var13.field_Db.field_p, 31407, var53_ref.field_n, var35_int, 0);
                 var35_int = var35_int + (lm.field_d + var53_ref.field_n);
               }
               if ((var15Lifetime1 & 1 << lga.field_r) != 0) {
@@ -569,7 +569,7 @@ final class GasCloudAnimation extends EventAnimation {
                 }
                 var54_ref = stackIn_89_0[stackIn_90_1];
                 var13.field_fc.field_v = var54_ref;
-                var13.field_fc.a(var13.field_Db.field_p, 31407, var54_ref.field_n, var35_int, 0);
+                var13.field_fc.setBounds(var13.field_Db.field_p, 31407, var54_ref.field_n, var35_int, 0);
                 var35_int = var35_int + (var54_ref.field_n + lm.field_d);
               }
               if (null != uha.field_Xb) {
@@ -579,7 +579,7 @@ final class GasCloudAnimation extends EventAnimation {
                     var43 = uha.field_Xb[var37Lifetime1][255 & var13.field_Eb[var37Lifetime1]];
                     var55 = var43;
                     var13.field_Ab[var37Lifetime1].field_v = var43;
-                    var13.field_Ab[var37Lifetime1].a(var13.field_Db.field_p, 31407, var55.field_n, var35_int, 0);
+                    var13.field_Ab[var37Lifetime1].setBounds(var13.field_Db.field_p, 31407, var55.field_n, var35_int, 0);
                     var35_int = var35_int + (var55.field_n + lm.field_d);
                   }
                 }
@@ -611,7 +611,7 @@ final class GasCloudAnimation extends EventAnimation {
                   var13.field_Gb.field_Z = var40 + ":" + var39_int / 10 + var39_int % 10;
                 }
               }
-              var13.field_Gb.a(rg.field_h, 31407, -365 + var13.field_sb, 365, var32);
+              var13.field_Gb.setBounds(rg.field_h, 31407, -365 + var13.field_sb, 365, var32);
               var32 = var32 + rg.field_h;
               if (var13.field_Cb != null) {
                 var32 += 2;
@@ -625,17 +625,17 @@ final class GasCloudAnimation extends EventAnimation {
                 var39 = var38.toString();
                 var13.field_cc.field_Z = var39;
                 var40Lifetime1 = var13.field_cc.field_jb.lineCount(var39, -(var13.field_cc.field_L * 2) + var13.field_sb);
-                var13.field_cc.a(rg.field_h * var40Lifetime1, 31407, var13.field_sb, 0, var32);
+                var13.field_cc.setBounds(rg.field_h * var40Lifetime1, 31407, var13.field_sb, 0, var32);
                 var32 = var32 + var40Lifetime1 * rg.field_h;
               }
               if (var13.field_Wb) {
                 var13.field_Tb.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var33}, MusicPatch.field_o);
-                var13.field_Tb.a(rg.field_h, 31407, var13.field_sb - 2 * gba.field_Bb, gba.field_Bb, var32);
+                var13.field_Tb.setBounds(rg.field_h, 31407, var13.field_sb - 2 * gba.field_Bb, gba.field_Bb, var32);
                 var32 = var32 + rg.field_h;
               }
               if (var13.field_gc) {
                 var13.field_Ib.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var33}, wn.field_l);
-                var13.field_Ib.a(rg.field_h, 31407, var13.field_sb - 2 * gba.field_Bb, gba.field_Bb, var32);
+                var13.field_Ib.setBounds(rg.field_h, 31407, var13.field_sb - 2 * gba.field_Bb, gba.field_Bb, var32);
                 var32 = var32 + rg.field_h;
               }
             }
@@ -644,14 +644,14 @@ final class GasCloudAnimation extends EventAnimation {
               var35_intLifetime1 = var13.field_ac.field_jb.lineCount(var34, -gba.field_Bb + (var13.field_sb - gba.field_Bb));
               var13.field_ac.field_Z = var34;
               var13.field_ac.field_cb = var13.field_Mb * 256 / DiveBomberAnimation.field_x;
-              var13.field_ac.a(rg.field_h * var35_intLifetime1, 31407, var13.field_sb - 2 * gba.field_Bb, gba.field_Bb, var32);
+              var13.field_ac.setBounds(rg.field_h * var35_intLifetime1, 31407, var13.field_sb - 2 * gba.field_Bb, gba.field_Bb, var32);
               var32 = var32 + rg.field_h * var35_intLifetime1;
             }
             if (var7_int == 0) {
               var13.field_hb = var32 - var13.field_p;
             }
             if (var14 != 0) {
-              p.field_n.field_vb.a(false, var13, (UiComponent) (var12), 2);
+              p.field_n.field_vb.positionComponentBelow(false, var13, (UiComponent) (var12), 2);
             }
             for (var35_intLifetime2 = 0; var35_intLifetime2 < ld.field_q; var35_intLifetime2++) {
               if (var13.field_Ab[var35_intLifetime2].field_T) {
@@ -691,7 +691,7 @@ final class GasCloudAnimation extends EventAnimation {
               if (!var13.field_zb &&
                 !var13.field_Wb) {
                 if (var13.field_Fb) {
-                  stackIn_163_0 = dp.field_m;
+                  stackIn_163_0 = ShoppingBagTutorialLesson.field_m;
                 } else {
                   stackIn_163_0 = bja.field_p;
                 }
@@ -915,22 +915,22 @@ final class GasCloudAnimation extends EventAnimation {
           AchievementsMenu.field_n.field_eb = nba.a(false, 1513239, 1, false, 16, 1513239);
           AchievementsMenu.field_n.field_L = 2;
           wv.field_l = new UiComponent(0L, rea.field_g);
-          wv.field_l.a(dla.field_k, param0 ^ 30944);
+          wv.field_l.inheritComponentStyle(dla.field_k, param0 ^ 30944);
           ClientException.field_c = new UiComponent(0L, AchievementsMenu.field_n);
-          ClientException.field_c.a(dla.field_k, 41);
+          ClientException.field_c.inheritComponentStyle(dla.field_k, 41);
           var16 = gw.a("lobby", "button_mouseover", param2, param0 - 30928);
           SpecialOrder.field_o = new pna(kha.field_i, var12, qs.field_m, dla.field_k, 3, 2, lm.field_d, 3, rg.field_h);
-          wd.field_v = new UiComponent(0L, dla.field_k);
-          wd.field_v.field_V = 1;
-          wd.field_v.field_lb = 1;
-          wd.field_v.field_r = 1;
-          wd.field_v.field_ob = 1;
-          wd.field_v.field_A = var16;
-          wd.field_v.field_eb = var13;
-          wd.field_v.field_db = gw.a("lobby", "button_mouseheld", param2, -32);
-          wd.field_v.field_K = gw.a("lobby", "button_active", param2, param0 - 30961);
-          wd.field_v.field_X = gw.a("lobby", "button_disabled", param2, -85);
-          wd.field_v.field_N = 1;
+          WidgetStyle.field_v = new UiComponent(0L, dla.field_k);
+          WidgetStyle.field_v.field_V = 1;
+          WidgetStyle.field_v.field_lb = 1;
+          WidgetStyle.field_v.field_r = 1;
+          WidgetStyle.field_v.field_ob = 1;
+          WidgetStyle.field_v.field_A = var16;
+          WidgetStyle.field_v.field_eb = var13;
+          WidgetStyle.field_v.field_db = gw.a("lobby", "button_mouseheld", param2, -32);
+          WidgetStyle.field_v.field_K = gw.a("lobby", "button_active", param2, param0 - 30961);
+          WidgetStyle.field_v.field_X = gw.a("lobby", "button_disabled", param2, -85);
+          WidgetStyle.field_v.field_N = 1;
           CreatureActor.field_q = new UiComponent(0L, dla.field_k);
           CreatureActor.field_q.field_N = 1;
           CreatureActor.field_q.field_eb = tj.a(gw.a("lobby", "tab_inactive", param2, -80), (byte) 106);

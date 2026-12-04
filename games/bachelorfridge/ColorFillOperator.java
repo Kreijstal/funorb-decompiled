@@ -114,18 +114,18 @@ final class ColorFillOperator extends TextureOperator {
     }
 
     final static void b(int param0, int param1) {
-        bf.field_h = new lw[11];
-        bf.field_h[0] = (lw) ((Object) new wa());
-        bf.field_h[1] = (lw) ((Object) new wb());
-        bf.field_h[2] = (lw) ((Object) new li());
-        bf.field_h[3] = (lw) ((Object) new dp());
-        bf.field_h[4] = (lw) ((Object) new nia());
-        bf.field_h[5] = (lw) ((Object) new cha());
-        bf.field_h[6] = (lw) ((Object) new bda());
-        bf.field_h[7] = (lw) ((Object) new dea());
-        bf.field_h[8] = (lw) ((Object) new iq());
-        bf.field_h[9] = (lw) ((Object) new ih());
-        bf.field_h[10] = (lw) ((Object) new sc());
+        bf.field_h = new TutorialLesson[11];
+        bf.field_h[0] = (TutorialLesson) ((Object) new WelcomeTutorialLesson());
+        bf.field_h[1] = (TutorialLesson) ((Object) new FridgeControlsTutorialLesson());
+        bf.field_h[2] = (TutorialLesson) ((Object) new FridgeFoodTutorialLesson());
+        bf.field_h[3] = (TutorialLesson) ((Object) new ShoppingBagTutorialLesson());
+        bf.field_h[4] = (TutorialLesson) ((Object) new CreatureFeedingTutorialLesson());
+        bf.field_h[5] = (TutorialLesson) ((Object) new CreatureViewerTutorialLesson());
+        bf.field_h[6] = (TutorialLesson) ((Object) new ArenaIntroductionTutorialLesson());
+        bf.field_h[7] = (TutorialLesson) ((Object) new ArenaBasicsTutorialLesson());
+        bf.field_h[8] = (TutorialLesson) ((Object) new ArenaCombatTutorialLesson());
+        bf.field_h[9] = (TutorialLesson) ((Object) new FirstBattleTutorialLesson());
+        bf.field_h[10] = (TutorialLesson) ((Object) new BattleResultsTutorialLesson());
         if (param1 != 20208) {
           ColorFillOperator.b(121, -115);
         }
@@ -166,7 +166,7 @@ final class ColorFillOperator extends TextureOperator {
         if (ChangeAllCreaturesHealthEffect.d((byte) 54)) {
           AccountRequestState.field_a = false;
         } else {
-          bf.field_h[CreatureType.field_n].a(108);
+          bf.field_h[CreatureType.field_n].resetLessonProgress(108);
           ua.field_b = true;
           AccountRequestState.field_a = true;
           BattleCreature.initializeTutorialPanels(false);

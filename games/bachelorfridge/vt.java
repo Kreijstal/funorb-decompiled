@@ -135,20 +135,20 @@ final class vt extends tia {
             var13 = 0;
             if (var12.children == null) {
               var12.field_Ib = new UiComponent(0L, ClientException.field_c);
-              var12.a(-1, var12.field_Ib);
+              var12.addChildComponent(-1, var12.field_Ib);
               var12.field_Bb = new UiComponent(0L, wv.field_l);
               if (IntrusiveDeque.field_c) {
-                var12.a(-1, var12.field_Bb);
+                var12.addChildComponent(-1, var12.field_Bb);
               }
               var12.field_Bb.field_N = 2;
               var12.field_vb = new UiComponent(0L, qs.field_m);
-              var12.a(~param2, var12.field_vb);
-              var12.d((byte) 118);
+              var12.addChildComponent(~param2, var12.field_vb);
+              var12.markChildComponentsDirty((byte) 118);
               var12.field_Fb = new UiComponent(0L, CreaturePoseEffect.field_k);
-              var12.a(-1, var12.field_Fb);
+              var12.addChildComponent(-1, var12.field_Fb);
               var12.field_Db = new UiComponent(0L, JaggrabDownloader.field_c);
               var13 = 1;
-              var12.a(-1, var12.field_Db);
+              var12.addChildComponent(-1, var12.field_Db);
             }
             var12.field_Ib.field_Z = null;
             var12.field_Ib.field_p = 0;
@@ -235,17 +235,17 @@ final class vt extends tia {
                 ZombiesEvent.d(-118) &&
                 LabeledWidgetContainer.field_F != var12.field_Eb) {
                 if (var12.field_Fb.field_Z != null) {
-                  var26 = var12.field_Fb.e(-1) + gba.field_Bb * 2;
-                  var12.field_Fb.a(rg.field_h, 31407, var26, var25_int, var19);
+                  var26 = var12.field_Fb.measurePreferredWidth(-1) + gba.field_Bb * 2;
+                  var12.field_Fb.setBounds(rg.field_h, 31407, var26, var25_int, var19);
                   var25_int = var25_int + var26;
                 }
                 if (null != var12.field_Db.field_Z) {
                   if (SnowEvent.field_q == param0) {
                     var26Lifetime2 = 40;
                   } else {
-                    var26Lifetime2 = var12.field_Db.e(-1) + gba.field_Bb * 2;
+                    var26Lifetime2 = var12.field_Db.measurePreferredWidth(-1) + gba.field_Bb * 2;
                   }
-                  var12.field_Db.a(rg.field_h, 31407, var26Lifetime2, var25_int, var19);
+                  var12.field_Db.setBounds(rg.field_h, 31407, var26Lifetime2, var25_int, var19);
                   var25_int = var25_int + var26Lifetime2;
                 }
               }
@@ -258,9 +258,9 @@ final class vt extends tia {
               } else {
                 stackIn_96_4 = 42;
               }
-              ((UiComponent) (Object) stackIn_95_0).a(stackIn_95_1, stackIn_95_2, stackIn_95_3 - stackIn_96_4 - var25_int, var25_int, var19);
+              ((UiComponent) (Object) stackIn_95_0).setBounds(stackIn_95_1, stackIn_95_2, stackIn_95_3 - stackIn_96_4 - var25_int, var25_int, var19);
               var12.field_Bb.field_Z = Integer.toString(var12.field_Jb);
-              var12.field_Bb.a(rg.field_h, param2 + 31407, 40, -40 + var12.field_sb, var19);
+              var12.field_Bb.setBounds(rg.field_h, param2 + 31407, 40, -40 + var12.field_sb, var19);
               if (var12.field_Ib.field_T &&
                 var22 != 0) {
                 MusicPatchPcmStream.field_m = var12.field_Nb;
@@ -286,14 +286,14 @@ final class vt extends tia {
               var24_intLifetime1 = var12.field_vb.field_jb.lineCount(var23, -gba.field_Bb - gba.field_Bb + var12.field_sb);
               var12.field_vb.field_Z = var23;
               var12.field_vb.field_cb = 256 * var12.field_Mb / DiveBomberAnimation.field_x;
-              var12.field_vb.a(rg.field_h * var24_intLifetime1, 31407, -(gba.field_Bb * 2) + var12.field_sb, gba.field_Bb, var19);
+              var12.field_vb.setBounds(rg.field_h * var24_intLifetime1, 31407, -(gba.field_Bb * 2) + var12.field_sb, gba.field_Bb, var19);
               var19 = var19 + var24_intLifetime1 * rg.field_h;
             }
             if (var9Lifetime1 == 0) {
               var12.field_hb = var19 - var12.field_p;
             }
             if (var13 != 0) {
-              param0.field_vb.a(false, var12, (UiComponent) (var11), 2);
+              param0.field_vb.positionComponentBelow(false, var12, (UiComponent) (var11), 2);
             }
             if (var12.field_R != 0 &&
               !var12.isDetachedFromSecondaryList((byte) 21)) {

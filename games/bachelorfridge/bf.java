@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class bf extends IntrusiveNode {
-    static lw[] field_h;
+    static TutorialLesson[] field_h;
     static hw[] field_g;
     static boolean field_f;
 
@@ -111,7 +111,7 @@ abstract class bf extends IntrusiveNode {
           var7 = jc.field_r;
           var5Lifetime1.field_a.a(0, false, var6, 0, var7);
         }
-        wb.a(param1, param0, -115);
+        FridgeControlsTutorialLesson.a(param1, param0, -115);
     }
 
     public static void releaseStatics(byte param0) {

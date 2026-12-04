@@ -130,7 +130,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (!CreatureSpriteRenderer.field_f) {
               this.showErrorPage("reconnect", (byte) -48);
             }
-            ih.e(param0 ^ 1);
+            FirstBattleTutorialLesson.e(param0 ^ 1);
             ns.a(vt.field_m, -11, var2);
             ViewportSizingController.field_l = true;
             StandardContentDialog.field_hb = f.correctedCurrentTimeMillis((byte) 73) + 15000L;
@@ -168,7 +168,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           qt.field_l.updateViewport((byte) 106);
         }
         hi.a(116);
-        WidgetTheme.b((byte) 117);
+        WidgetTheme.snapshotPointerInput((byte) 117);
         if (!sn.c(94) &&
           11 != jv.field_j) {
           SpiltMilkEvent.d(-1);
@@ -183,7 +183,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             !(var3 >= FridgeCreature.getInputTickCount(-124))) {
             this.field_s = false;
             vc.a((byte) -65);
-            ih.e(10);
+            FirstBattleTutorialLesson.e(10);
             ns.a(bja.field_m, -11, 2);
             MusicPatch.c((byte) -69);
             ViewportSizingController.field_l = true;
@@ -228,7 +228,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           } else {
             if (10 <= jv.field_j) {
-              ih.e(10);
+              FirstBattleTutorialLesson.e(10);
               if (3 != AttackUpAllAnimation.field_x) {
                 if (AttackUpAllAnimation.field_x == 4) {
                   ns.a(PerlinNoiseOperator.field_u, -11, 256);
@@ -337,7 +337,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (SuperSpeedAllEvent.field_r == 11) {
           if (nha.field_c != null && (!nha.field_c.ensureIndexLoaded(0) ||
             !nha.field_c.tryLoadAllGroups((byte) 99))) {
-            dea.a(MassPoisonEvent.a(nha.field_c, (byte) -57, OneAnimation.field_G, rj.field_q), 0.0f, 120);
+            ArenaBasicsTutorialLesson.a(MassPoisonEvent.a(nha.field_c, (byte) -57, OneAnimation.field_G, rj.field_q), 0.0f, 120);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -357,7 +357,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (null != HailSpecial.field_t) {
             stackIn_140_0 = (!HailSpecial.field_t.a((byte) 49)) ? 0 : 1;
             var3Lifetime2 = stackIn_140_0;
-            dea.a(HailSpecial.field_t.field_d, HailSpecial.field_t.field_b, 115);
+            ArenaBasicsTutorialLesson.a(HailSpecial.field_t.field_d, HailSpecial.field_t.field_b, 115);
           }
           if (var3Lifetime2 != 0) {
             SuperSpeedAllEvent.field_r = 20;
@@ -365,7 +365,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (!param1 &&
           daa.field_vb) {
-          wd.a((byte) 70, TBomberAnimation.field_y);
+          WidgetStyle.a((byte) 70, TBomberAnimation.field_y);
           this.createCanvas(44);
           nl.a(TBomberAnimation.field_y, (byte) 106);
         }
@@ -379,7 +379,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != -1) {
           return;
         }
-        BoxBlurOperator.writeAppletSessionCookie(var2, param0 - 103, nia.d(param0 - 31767));
+        BoxBlurOperator.writeAppletSessionCookie(var2, param0 - 103, CreatureFeedingTutorialLesson.d(param0 - 31767));
     }
 
     final static UiComponent getLobbyGameListContent(int param0) {
@@ -427,7 +427,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                       nja.a(118);
                       break regionExit1;
                     default:
-                      SpiltMilkEvent.a(1, "MGS1: " + nia.d((byte) -113), (Throwable) null);
+                      SpiltMilkEvent.a(1, "MGS1: " + CreatureFeedingTutorialLesson.d((byte) -113), (Throwable) null);
                       vc.a((byte) -72);
                       break regionExit1;
                   }
@@ -462,7 +462,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           return;
         }
-        SpiltMilkEvent.a(1, "MGS2: " + nia.d((byte) -96), (Throwable) null);
+        SpiltMilkEvent.a(1, "MGS2: " + CreatureFeedingTutorialLesson.d((byte) -96), (Throwable) null);
         vc.a((byte) -70);
     }
 
@@ -569,36 +569,36 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (var4 == 4) {
             if (vs.field_c) {
-              dp.a(nia.d(-31768), -99);
+              ShoppingBagTutorialLesson.a(CreatureFeedingTutorialLesson.d(-31768), -99);
             } else {
               jv.field_j = 10;
               qo.field_c = true;
             }
           }
           if (var4 == 5) {
-            ArmPetAttackEffect.openQuitPage(nia.d(-31768), 56);
+            ArmPetAttackEffect.openQuitPage(CreatureFeedingTutorialLesson.d(-31768), 56);
           }
           if (var4 == 6 &&
             ChangeHealthAndStatusEffect.field_i) {
             jv.field_j = 10;
           }
           if (var4 == 7) {
-            gma.openServerListPage(nia.d(-31768), false);
+            gma.openServerListPage(CreatureFeedingTutorialLesson.d(-31768), false);
           }
           if (var4 == 8) {
-            dp.a(nia.d(-31768), -80);
+            ShoppingBagTutorialLesson.a(CreatureFeedingTutorialLesson.d(-31768), -80);
           }
           if (var4 == 9) {
-            lha.openSupportPage(nia.d(-31768), -17672);
+            lha.openSupportPage(CreatureFeedingTutorialLesson.d(-31768), -17672);
           }
           if (var4 == 10) {
             StandardContentDialog.field_fb.writeCipheredByte(17, (byte) 127);
           }
           if (var4 == 11) {
-            NetworkArchiveRequest.reloadAppletPage(nia.d(-31768), -61);
+            NetworkArchiveRequest.reloadAppletPage(CreatureFeedingTutorialLesson.d(-31768), -61);
           }
           if (var4 == 12) {
-            eea.a((byte) 127, mg.d(320), nia.d(-31768));
+            eea.a((byte) 127, mg.d(320), CreatureFeedingTutorialLesson.d(-31768));
           }
           var5Lifetime3 = 110 / ((-1 - param1) / 57);
           if (var4 == 13) {
@@ -721,7 +721,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var4 = dw.field_f - 1;
         byte[] var5 = new byte[var4];
         BrickPatternOperator.field_m.readCipheredBytes(var5, var4, 0, param0 - 31918);
-        gja.a(var3 != 0, nia.d(-31768), ChangeCreatureStatOrHealthEffect.a(var5, false), 38);
+        gja.a(var3 != 0, CreatureFeedingTutorialLesson.d(-31768), ChangeCreatureStatOrHealthEffect.a(var5, false), 38);
         if (param0 != 10) {
           discarded$0 = this.processAccountUiActions(false, 81, false);
         }
@@ -758,7 +758,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         GzipDecompressor.field_d = param7;
         OneEvent.field_q = param3;
         this.initializePacketLengths((byte) -115);
-        ih.d(15366);
+        FirstBattleTutorialLesson.d(15366);
     }
 
     final void startWithDefaultSize(int param0, String param1, int param2) {

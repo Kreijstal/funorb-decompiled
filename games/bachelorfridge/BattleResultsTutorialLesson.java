@@ -1,30 +1,30 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sc extends lw {
+final class BattleResultsTutorialLesson extends TutorialLesson {
     static String field_n;
     static String field_l;
     static int[] field_o;
     static nv field_m;
 
-    final void a(byte param0) {
+    final void drawTutorialHighlights(byte param0) {
         int var2 = (int)((1.0 - Math.cos((double)(ResourceArchive.field_b * 4) * 3.141592653589793 / 100.0)) * 256.0);
         if (param0 > 103) {
           vg.a(sia.field_j, 8640, 22997, 32000, var2 + 4096, 6400, var2 + 4096, sia.field_j.field_o << 3, sia.field_j.field_n << 3);
           return;
         }
-        this.a(48, (byte) -20);
+        this.handleTutorialEvent(48, (byte) -20);
         vg.a(sia.field_j, 8640, 22997, 32000, var2 + 4096, 6400, var2 + 4096, sia.field_j.field_o << 3, sia.field_j.field_n << 3);
     }
 
-    final void a(int param0) {
+    final void resetLessonProgress(int param0) {
         int var2 = 26 % ((59 - param0) / 33);
-        this.c(126);
+        this.showTutorialTip(126);
     }
 
-    final void a(int param0, byte param1) {
+    final void handleTutorialEvent(int param0, byte param1) {
         if (param0 == 39) {
-          this.b(1);
+          this.recordTutorialStep(1);
           ShieldSpecial.b(23621);
           mka.field_j = true;
           pka.field_f = true;
@@ -33,10 +33,10 @@ final class sc extends lw {
         if (param1 == 73) {
           return;
         }
-        sc.releaseStatics(-97);
+        BattleResultsTutorialLesson.releaseStatics(-97);
     }
 
-    sc() {
+    BattleResultsTutorialLesson() {
         super(true, new String[]{BananarangEvent.field_t}, ls.field_d);
         this.field_c = new int[][]{new int[]{170, 160}};
     }

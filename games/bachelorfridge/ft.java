@@ -9,22 +9,22 @@ final class ft extends IntrusiveNode {
     final static void a(int param0) {
         SetMoveSlotCooldownEffect.field_m = new UiComponent(0L, (UiComponent) null);
         if (IntrusiveDeque.field_c) {
-          SetMoveSlotCooldownEffect.field_m.a(-1, dea.field_m);
+          SetMoveSlotCooldownEffect.field_m.addChildComponent(-1, ArenaBasicsTutorialLesson.field_m);
         }
-        SetMoveSlotCooldownEffect.field_m.a(-1, tv.field_o);
+        SetMoveSlotCooldownEffect.field_m.addChildComponent(-1, tv.field_o);
         if (param0 == 2048) {
           ChangeHealthAndStatusEffect.field_j = new lm(FlyEvent.field_r, SetMoveSlotCooldownEffect.field_m);
           MoveInfoPanel.field_e = new UiComponent(0L, (UiComponent) null);
-          MoveInfoPanel.field_e.a(-1, ChangeHealthAndStatusEffect.field_j.field_a);
-          MoveInfoPanel.field_e.a(-1, mc.field_g);
+          MoveInfoPanel.field_e.addChildComponent(-1, ChangeHealthAndStatusEffect.field_j.field_a);
+          MoveInfoPanel.field_e.addChildComponent(-1, mc.field_g);
           kf.a((byte) -6);
           return;
         }
         ft.a(93);
         ChangeHealthAndStatusEffect.field_j = new lm(FlyEvent.field_r, SetMoveSlotCooldownEffect.field_m);
         MoveInfoPanel.field_e = new UiComponent(0L, (UiComponent) null);
-        MoveInfoPanel.field_e.a(-1, ChangeHealthAndStatusEffect.field_j.field_a);
-        MoveInfoPanel.field_e.a(-1, mc.field_g);
+        MoveInfoPanel.field_e.addChildComponent(-1, ChangeHealthAndStatusEffect.field_j.field_a);
+        MoveInfoPanel.field_e.addChildComponent(-1, mc.field_g);
         kf.a((byte) -6);
     }
 

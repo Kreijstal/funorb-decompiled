@@ -27,7 +27,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
 
     final static String e(int param0) {
         if (FridgeScreen.field_p == StopFloodEffect.field_j) {
-          return sc.field_n;
+          return BattleResultsTutorialLesson.field_n;
         }
         if (!ut.field_m.a(false)) {
           return ut.field_m.b(25477);

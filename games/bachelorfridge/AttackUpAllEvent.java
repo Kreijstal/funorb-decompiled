@@ -78,7 +78,7 @@ final class AttackUpAllEvent extends SpecialEvent {
         if (param0 < 72) {
           return true;
         }
-        return WidgetRenderStyle.hasTutorialStatusMarker(24215, nia.d(-31768));
+        return WidgetRenderStyle.hasTutorialStatusMarker(24215, CreatureFeedingTutorialLesson.d(-31768));
     }
 
     public static void d(int param0) {

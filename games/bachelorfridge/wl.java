@@ -15,11 +15,11 @@ final class wl extends UiComponent {
           this.field_xb = new UiComponent(0L, param2);
           this.field_vb = new gba(0L, param3, true);
           this.field_zb = new gba(0L, param3, false);
-          this.a(-1, this.field_xb);
-          this.a(-1, this.field_vb);
-          this.a(-1, this.field_zb);
+          this.addChildComponent(-1, this.field_xb);
+          this.addChildComponent(-1, this.field_vb);
+          this.addChildComponent(-1, this.field_zb);
           this.field_Ab = param1;
-          this.field_xb.a(-1, param1);
+          this.field_xb.addChildComponent(-1, param1);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "wl.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
@@ -46,26 +46,26 @@ final class wl extends UiComponent {
         var6 = stackIn_6_0;
         if (var5 != 0 &&
           var6 != 0) {
-          this.a(-1, this.field_zb);
-          this.a(-1, this.field_vb);
+          this.addChildComponent(-1, this.field_zb);
+          this.addChildComponent(-1, this.field_vb);
           this.field_xb.field_sb = this.field_xb.field_sb - (param1 + param0);
           this.field_xb.field_p = this.field_xb.field_p - (param1 + param0);
-          this.field_zb.a(param1, 31407, -param1 + this.field_sb, 0, -param1 + this.field_p);
+          this.field_zb.setBounds(param1, 31407, -param1 + this.field_sb, 0, -param1 + this.field_p);
           this.field_zb.b(this.field_Ab.field_sb, -this.field_Ab.field_kb, this.field_xb.field_sb, (byte) -117);
-          this.field_vb.a(-param1 + this.field_p, 31407, param1, -param1 + this.field_sb, 0);
+          this.field_vb.setBounds(-param1 + this.field_p, 31407, param1, -param1 + this.field_sb, 0);
           this.field_vb.b(this.field_Ab.field_p, -this.field_Ab.field_rb, this.field_xb.field_p, (byte) -117);
         } else {
           if (var5 == 0) {
             if (var6 != 0) {
-              this.a(-1, this.field_vb);
+              this.addChildComponent(-1, this.field_vb);
               this.field_xb.field_sb = this.field_xb.field_sb - (param0 + param1);
-              this.field_vb.a(this.field_p, 31407, param1, this.field_sb - param1, 0);
+              this.field_vb.setBounds(this.field_p, 31407, param1, this.field_sb - param1, 0);
               this.field_vb.b(this.field_Ab.field_p, -this.field_Ab.field_rb, this.field_xb.field_p, (byte) -117);
             }
           } else {
-            this.a(-1, this.field_zb);
+            this.addChildComponent(-1, this.field_zb);
             this.field_xb.field_p = this.field_xb.field_p - (param0 + param1);
-            this.field_zb.a(param1, 31407, this.field_sb, 0, this.field_p - param1);
+            this.field_zb.setBounds(param1, 31407, this.field_sb, 0, this.field_p - param1);
             this.field_zb.b(this.field_Ab.field_sb, -this.field_Ab.field_kb, this.field_xb.field_sb, (byte) -117);
           }
         }

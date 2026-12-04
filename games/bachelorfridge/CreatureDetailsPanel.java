@@ -54,7 +54,7 @@ final class CreatureDetailsPanel {
             if (var4 < 0) {
               var5 = fa.field_f;
             } else {
-              if (dp.field_o.field_g != var4) {
+              if (ShoppingBagTutorialLesson.field_o.field_g != var4) {
                 var5 = jc.field_t;
               } else {
                 var5 = nja.field_a;
@@ -100,7 +100,7 @@ final class CreatureDetailsPanel {
             var7Lifetime1 = gg.a(!(0 > var4), -59, var6);
             var8Lifetime1 = -(var7Lifetime1 >> 1) + mg.field_k;
             if (var4 >= 0) {
-              if (var4 != dp.field_o.field_g) {
+              if (var4 != ShoppingBagTutorialLesson.field_o.field_g) {
                 stackIn_43_0 = st.field_b;
               } else {
                 stackIn_43_0 = hi.field_a;
@@ -223,7 +223,7 @@ final class CreatureDetailsPanel {
         if (!this.field_b) {
           return false;
         }
-        this.field_d.a(19842, true);
+        this.field_d.updateComponentTreeInput(19842, true);
         if (1 == this.field_d.field_R) {
           this.field_c.closeCreatureDetails(7955);
           lf.field_c = 0;
@@ -231,10 +231,10 @@ final class CreatureDetailsPanel {
         }
         for (var2 = 0; var2 < this.field_e.length; var2++) {
           if (this.field_e[var2] != null) {
-            this.field_e[var2].a(19842, true);
+            this.field_e[var2].updateComponentTreeInput(19842, true);
           }
         }
-        this.field_a.a(param0 ^ -214830717, true);
+        this.field_a.updateComponentTreeInput(param0 ^ -214830717, true);
         return true;
     }
 
@@ -298,18 +298,18 @@ final class CreatureDetailsPanel {
                 if (!(var14 instanceof SpecialMoveDefinition)) {
                   if (var14 instanceof a) {
                     if (var14.field_b == 3) {
-                      nia.field_l[var14.field_b].drawGrayRampTinted(-1 + this.field_e[var3_int].field_kb, this.field_e[var3_int].field_rb - 1, 16769792);
+                      CreatureFeedingTutorialLesson.field_l[var14.field_b].drawGrayRampTinted(-1 + this.field_e[var3_int].field_kb, this.field_e[var3_int].field_rb - 1, 16769792);
                     } else {
                       if (4 != var14.field_b) {
                         if (var14.field_b == 2) {
-                          nia.field_l[var14.field_b].drawGrayRampTinted(this.field_e[var3_int].field_kb - 1, this.field_e[var3_int].field_rb - 1, 15204352);
+                          CreatureFeedingTutorialLesson.field_l[var14.field_b].drawGrayRampTinted(this.field_e[var3_int].field_kb - 1, this.field_e[var3_int].field_rb - 1, 15204352);
                         } else {
                           if (var14.field_b == 1) {
-                            nia.field_l[var14.field_b].drawGrayRampTinted(this.field_e[var3_int].field_kb - 1, this.field_e[var3_int].field_rb - 1, 818659);
+                            CreatureFeedingTutorialLesson.field_l[var14.field_b].drawGrayRampTinted(this.field_e[var3_int].field_kb - 1, this.field_e[var3_int].field_rb - 1, 818659);
                           }
                         }
                       } else {
-                        nia.field_l[var14.field_b].drawGrayRampTinted(this.field_e[var3_int].field_kb - 1, -1 + this.field_e[var3_int].field_rb, 51233);
+                        CreatureFeedingTutorialLesson.field_l[var14.field_b].drawGrayRampTinted(this.field_e[var3_int].field_kb - 1, -1 + this.field_e[var3_int].field_rb, 51233);
                       }
                     }
                   } else {
@@ -317,20 +317,20 @@ final class CreatureDetailsPanel {
                       if (((BasicMoveDefinition) (var14)).field_p != 1 &&
                         ((BasicMoveDefinition) (var14)).field_p != 2) {
                         if (4 != ((BasicMoveDefinition) (var14)).field_p) {
-                          nia.field_l[var14.field_b].drawGrayRampTinted(-1 + this.field_e[var3_int].field_kb, -1 + this.field_e[var3_int].field_rb, 15204352);
+                          CreatureFeedingTutorialLesson.field_l[var14.field_b].drawGrayRampTinted(-1 + this.field_e[var3_int].field_kb, -1 + this.field_e[var3_int].field_rb, 15204352);
                         } else {
-                          nia.field_l[var14.field_b].drawGrayRampTinted(this.field_e[var3_int].field_kb - 1, this.field_e[var3_int].field_rb - 1, 16754688);
+                          CreatureFeedingTutorialLesson.field_l[var14.field_b].drawGrayRampTinted(this.field_e[var3_int].field_kb - 1, this.field_e[var3_int].field_rb - 1, 16754688);
                         }
                         break regionExit1;
                       }
-                      nia.field_l[var14.field_b].drawGrayRampTinted(-1 + this.field_e[var3_int].field_kb, this.field_e[var3_int].field_rb - 1, 818659);
+                      CreatureFeedingTutorialLesson.field_l[var14.field_b].drawGrayRampTinted(-1 + this.field_e[var3_int].field_kb, this.field_e[var3_int].field_rb - 1, 818659);
                     }
                   }
                 } else {
-                  nia.field_l[var14.field_b].drawGrayRampTinted(-1 + this.field_e[var3_int].field_kb, this.field_e[var3_int].field_rb - 1, 14964736);
+                  CreatureFeedingTutorialLesson.field_l[var14.field_b].drawGrayRampTinted(-1 + this.field_e[var3_int].field_kb, this.field_e[var3_int].field_rb - 1, 14964736);
                 }
               } else {
-                nia.field_l[var11.field_b].drawGrayRampTinted(this.field_e[var3_int].field_kb - 1, -1 + this.field_e[var3_int].field_rb, 51233);
+                CreatureFeedingTutorialLesson.field_l[var11.field_b].drawGrayRampTinted(this.field_e[var3_int].field_kb - 1, -1 + this.field_e[var3_int].field_rb, 51233);
               }
             }
             CreatureType.drawMoveIcon(true, this.field_e[var3_int].field_rb, this.field_e[var3_int].field_kb, this.field_e[var3_int].field_zb, 117);

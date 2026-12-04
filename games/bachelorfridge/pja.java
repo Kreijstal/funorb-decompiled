@@ -25,7 +25,7 @@ final class pja {
         if (param0 != -11204) {
           return;
         }
-        IconButtonMenuScreen.field_h.a(param1, 7802);
+        IconButtonMenuScreen.field_h.drawComponentTree(param1, 7802);
     }
 
     final static void a(byte param0, boolean param1) {

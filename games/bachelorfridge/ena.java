@@ -52,7 +52,7 @@ final class ena extends pu {
         }
         ProgressDialog.field_U.setAsRasterTarget((byte) 114);
         hk.a("basic_frame", param1, param0 + 152, "basic");
-        wd.field_w = hk.a("button_frame", param1, -54, "basic");
+        WidgetStyle.field_w = hk.a("button_frame", param1, -54, "basic");
         RageSpecial.field_p = hk.a("button_frame_hover", param1, -68, "basic");
         BattleState.field_I = hk.a("button_frame_pressed", param1, 60, "basic");
         DreamsEvent.field_r = pi.a(param1, -8845, "basic", "stars");
@@ -69,12 +69,12 @@ final class ena extends pu {
         FlySpecial.field_p = gw.a("basic", "category_icons", param1, -102);
         mq.field_b = gw.a("basic", "category_icons_small", param1, -121);
         hh.field_b = pi.a(param1, -8845, "basic", "move_icons");
-        nia.field_l = pi.a(param1, -8845, "basic", "icon_frames");
-        hp.field_b = new Sprite[nia.field_l.length];
-        for (var2_intLifetime2 = 0; var2_intLifetime2 < nia.field_l.length; var2_intLifetime2++) {
-          hp.field_b[var2_intLifetime2] = new Sprite(nia.field_l[var2_intLifetime2].field_q, nia.field_l[var2_intLifetime2].field_p);
+        CreatureFeedingTutorialLesson.field_l = pi.a(param1, -8845, "basic", "icon_frames");
+        hp.field_b = new Sprite[CreatureFeedingTutorialLesson.field_l.length];
+        for (var2_intLifetime2 = 0; var2_intLifetime2 < CreatureFeedingTutorialLesson.field_l.length; var2_intLifetime2++) {
+          hp.field_b[var2_intLifetime2] = new Sprite(CreatureFeedingTutorialLesson.field_l[var2_intLifetime2].field_q, CreatureFeedingTutorialLesson.field_l[var2_intLifetime2].field_p);
           hp.field_b[var2_intLifetime2].bindAsRenderTarget();
-          FlyEvent.a(5587456, nia.field_l[var2_intLifetime2], (byte) -116, 0, 0);
+          FlyEvent.a(5587456, CreatureFeedingTutorialLesson.field_l[var2_intLifetime2], (byte) -116, 0, 0);
           ProgressDialog.field_U.setAsRasterTarget((byte) -41);
         }
         ZombiesAnimation.field_y = hca.a("basic", param1, -79, "shop_cost_left");
@@ -110,14 +110,14 @@ final class ena extends pu {
         ve.field_l = pi.a(param1, param0 - 8801, "basic", "arena_entrance_anim");
         rea.field_k = FullHealEvent.a("arena_sign_off", param1, "basic", (byte) -100);
         ot.field_e = FullHealEvent.a("arena_sign_on", param1, "basic", (byte) 116);
-        dp.field_n = pi.a(param1, -8845, "basic", "bin");
+        ShoppingBagTutorialLesson.field_n = pi.a(param1, -8845, "basic", "bin");
         iea.field_a = FullHealEvent.a("bin_shadow", param1, "basic", (byte) 117);
         BattleState.field_u = FullHealEvent.a("bin_shadow2", param1, "basic", (byte) -117);
         ua.field_d = FullHealEvent.a("mould_white", param1, "basic", (byte) 105);
         SauceOfFlameAnimation.field_y = FullHealEvent.a("mould_green", param1, "basic", (byte) 83);
         StampedeEvent.field_q = pi.a(param1, param0 ^ 8871, "basic", "sporesplosion");
         DisableAnimation.field_v = FullHealEvent.a("thought_bubble", param1, "basic", (byte) -13);
-        iq.field_l = FullHealEvent.a("burp", param1, "basic", (byte) 67);
+        ArenaCombatTutorialLesson.field_l = FullHealEvent.a("burp", param1, "basic", (byte) 67);
         pja.field_b = gw.a("basic", "counter_numbers", param1, -116);
         gba.field_xb = hca.a("basic", param1, 123, "counter_frame");
         TeleportAnimation.field_v = hca.a("basic", param1, 125, "counter_icon");
@@ -129,7 +129,7 @@ final class ena extends pu {
         }
         try {
           ColorGradientOperator.field_m = BagpipeSpecial.a(param1, param0 ^ 43, "basic", "tutorial_highlight_freezer");
-          wa.field_n = BagpipeSpecial.a(param1, -1, "basic", "tutorial_highlight_list");
+          WelcomeTutorialLesson.field_n = BagpipeSpecial.a(param1, -1, "basic", "tutorial_highlight_list");
           bn.field_i = BagpipeSpecial.a(param1, -1, "basic", "tutorial_highlight_mag");
           var2 = null;
           gg.field_a = FullHealEvent.a("padlock_freezer", param1, "basic", (byte) -58);

@@ -25,7 +25,7 @@ final class va {
             }
             return;
           }
-          var6 = oja.field_f[ih.field_l];
+          var6 = oja.field_f[FirstBattleTutorialLesson.field_l];
           var1 = var6;
           if (param0 < 124) {
             va.a((byte) -87);

@@ -35,7 +35,7 @@ final class FoodShopPanel {
         while (var2 < this.field_o.length) {
           if (var3 == 0) {
             if (this.field_o[var2] != 0) {
-              cc.field_b.a(-1, new ona(var2, kka.field_i[var2], new kna(var2, this.field_o[var2])));
+              cc.field_b.addChildComponent(-1, new ona(var2, kka.field_i[var2], new kna(var2, this.field_o[var2])));
             }
             var2++;
             continue;
@@ -459,7 +459,7 @@ final class FoodShopPanel {
                     }
                   }
                   if (var3Lifetime2 == null) {
-                    cc.field_b.a(-1, new ona(this.field_p.field_g, kka.field_i[this.field_p.field_g], new kna(this.field_p.field_g, this.field_o[this.field_p.field_g])));
+                    cc.field_b.addChildComponent(-1, new ona(this.field_p.field_g, kka.field_i[this.field_p.field_g], new kna(this.field_p.field_g, this.field_o[this.field_p.field_g])));
                     if (var8 != 0) {
                       ((ona) (var3Lifetime2)).field_zb.b(true);
                     }
@@ -506,7 +506,7 @@ final class FoodShopPanel {
         SoftwareRasterizer.darkenRectangle(374, 0, 266, 480);
         ConsumeCreatureRemainsEffect.field_k.draw(-this.field_i + 640, 50);
         if (this.field_i >= 256) {
-          this.field_q.a(true, 7802);
+          this.field_q.drawComponentTree(true, 7802);
           if (this.field_q.field_vb.field_T) {
             ColorGradientOperator.field_l.draw(594, 160);
             if (var3 != 0) {
@@ -633,7 +633,7 @@ final class FoodShopPanel {
 
     private final void createShopControls(int param0) {
         UiComponent var3 = mka.a(13558251, 13558251, 13558251, (byte) -119, jha.field_g, 13558251, 1118481, 13558251);
-        var3.field_eb = wd.field_w;
+        var3.field_eb = WidgetStyle.field_w;
         var3.field_A = RageSpecial.field_p;
         var3.field_db = BattleState.field_I;
         this.field_s = new UiComponent("food", var3, 410, 138, 130, 140, "");
@@ -644,7 +644,7 @@ final class FoodShopPanel {
         this.field_r = new UiComponent("up", var3, 441, 159, 179, 16, "");
         this.field_t = new UiComponent("down", var3, 441, 371, 179, 16, "");
         this.field_k = new UiComponent();
-        this.field_k.a(var3, param0 ^ 12760);
+        this.field_k.inheritComponentStyle(var3, param0 ^ 12760);
         this.field_n = mka.a(12688481, 12688481, 12688481, (byte) -119, jha.field_g, 12688481, 16777215, 12688481);
         this.field_e = mka.a(12688481, 12688481, 12688481, (byte) -123, jha.field_g, 12688481, 12688481, 12688481);
         this.field_e.field_db = og.field_b;
@@ -653,7 +653,7 @@ final class FoodShopPanel {
         this.field_e.field_eb = og.field_b;
         this.field_m = new gba("scrollbar", this.field_e, new Sprite(8, 8), new Sprite(8, 8), this.field_n, this.field_e, true);
         cc.field_b = new UiComponent();
-        cc.field_b.a(506, 31407, 170, 442, 161);
+        cc.field_b.setBounds(506, 31407, 170, 442, 161);
         this.field_q = new wl("basket", cc.field_b, this.field_n, this.field_m);
         this.field_q.a(0, 154, false, 19, 261, 410, 198);
     }
@@ -691,20 +691,20 @@ final class FoodShopPanel {
         int discarded$1 = 0;
         int var3;
         var3 = BachelorFridge.field_y;
-        this.field_s.a(19842, true);
+        this.field_s.updateComponentTreeInput(19842, true);
         if (this.field_s.field_T) {
           if (AccountRequestState.field_a) {
             Crc32Table.a(2, (byte) -57);
           }
           au.field_c = 3;
         }
-        this.field_l.a(19842, true);
+        this.field_l.updateComponentTreeInput(19842, true);
         if (AccountRequestState.field_a &&
           this.field_l.field_T) {
           Crc32Table.a(5, (byte) 1);
         }
-        this.field_k.a(19842, true);
-        this.field_q.a(19842, true);
+        this.field_k.updateComponentTreeInput(19842, true);
+        this.field_q.updateComponentTreeInput(19842, true);
         this.field_q.a(vc.field_a * 32, param0, 32, 120);
         if (this.field_a == 1 &&
           this.field_b < 260) {
@@ -868,7 +868,7 @@ final class FoodShopPanel {
             }
             if (this.field_o[var3_int] != 0 &&
               this.field_o[var3_int] != 0) {
-              cc.field_b.a(-1, new ona(var3_int, kka.field_i[var3_int], new kna(var3_int, this.field_o[var3_int])));
+              cc.field_b.addChildComponent(-1, new ona(var3_int, kka.field_i[var3_int], new kna(var3_int, this.field_o[var3_int])));
             }
             var3_int++;
           }

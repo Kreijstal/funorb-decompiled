@@ -10,9 +10,9 @@ final class vw {
         }
         if (param0 != -1334) {
           field_a = (ArenaTheme[]) null;
-          return (java.awt.Container) ((Object) nia.d(-31768));
+          return (java.awt.Container) ((Object) CreatureFeedingTutorialLesson.d(-31768));
         }
-        return (java.awt.Container) ((Object) nia.d(-31768));
+        return (java.awt.Container) ((Object) CreatureFeedingTutorialLesson.d(-31768));
     }
 
     public static void releaseStatics(int param0) {

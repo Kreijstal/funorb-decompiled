@@ -76,7 +76,7 @@ final class StatusEffectInfo {
             ai.field_c = false;
           }
           if (LabeledWidgetContainer.field_D) {
-            ih.d((byte) -109);
+            FirstBattleTutorialLesson.d((byte) -109);
             FlirtEvent.e(46);
             DualLinkNode.c(106);
             LabeledWidgetContainer.field_D = false;

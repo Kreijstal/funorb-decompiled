@@ -213,7 +213,7 @@ final class BattleResultsMenu extends GameMenuScreen {
         }
         SoftwareRasterizer.fillRoundedRectangleAlpha(40, 60, 560, 215, 20, 0, 80);
         SoftwareRasterizer.fillRoundedRectangleAlpha(40, 295, 560, 95, 20, 0, 80);
-        if (li.field_m) {
+        if (FridgeFoodTutorialLesson.field_m) {
           var2 = BasicMoveDefinition.field_m;
         } else {
           if (null != NameSuggestionsPanel.field_G) {

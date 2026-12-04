@@ -1,36 +1,36 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cha extends lw {
+final class CreatureViewerTutorialLesson extends TutorialLesson {
     static rga field_m;
     static String field_l;
 
-    cha() {
+    CreatureViewerTutorialLesson() {
         super(true, new String[]{MoveInfoPanel.field_n, CachedArchiveSource.field_t, mu.field_b, oe.field_d}, fi.field_o);
         this.field_c = new int[][]{new int[]{80, 20}, new int[]{320, 380}, new int[]{330, 380}, new int[]{320, 400}};
     }
 
-    final void a(int param0) {
+    final void resetLessonProgress(int param0) {
         int var2 = -13 / ((59 - param0) / 33);
-        this.c(117);
+        this.showTutorialTip(117);
         bfa.field_a = true;
     }
 
     public static void releaseStatics(int param0) {
         field_l = null;
         if (param0 != -30518) {
-          cha.releaseStatics(59);
+          CreatureViewerTutorialLesson.releaseStatics(59);
           field_m = null;
           return;
         }
         field_m = null;
     }
 
-    final void a(byte param0) {
+    final void drawTutorialHighlights(byte param0) {
         int var2 = 0;
         int var2Lifetime1;
         if (param0 < 103) {
-          cha.releaseStatics(-74);
+          CreatureViewerTutorialLesson.releaseStatics(-74);
           var2 = (int)((-Math.cos((double)(4 * ResourceArchive.field_b) * 3.141592653589793 / 100.0) + 1.0) * 256.0);
           if (this.field_e == 0) {
             vg.a(sia.field_j, 7520, 22997, 1000, var2 + 4096, 1840, 4096 + var2, sia.field_j.field_o << 3, sia.field_j.field_n << 3);
@@ -45,33 +45,33 @@ final class cha extends lw {
         vg.a(sia.field_j, 7520, 22997, 1000, var2Lifetime1 + 4096, 1840, 4096 + var2Lifetime1, sia.field_j.field_o << 3, sia.field_j.field_n << 3);
     }
 
-    final void a(int param0, byte param1) {
+    final void handleTutorialEvent(int param0, byte param1) {
         int var4;
         var4 = BachelorFridge.field_y;
         if (param1 == 73) {
           if (this.field_e == 0 &&
             11 == param0) {
-            this.c(param1 ^ 43);
+            this.showTutorialTip(param1 ^ 43);
             return;
           }
           if (34 == param0) {
             if (this.field_e != 3) {
               return;
             }
-            this.b((byte) 112);
+            this.hideTutorialTip((byte) 112);
             return;
           }
           if (this.field_e == 0 &&
             param0 == 16) {
-            this.b(1);
-            this.c(98);
+            this.recordTutorialStep(1);
+            this.showTutorialTip(98);
             ConsumeCreatureRemainsEffect.d((byte) 120);
             return;
           }
           if (this.field_e == 1 &&
             17 == param0) {
-            this.b(1);
-            this.c(81);
+            this.recordTutorialStep(1);
+            this.showTutorialTip(81);
             ClientException.field_a = true;
             return;
           }
@@ -83,30 +83,30 @@ final class cha extends lw {
               return;
             }
             ShieldSpecial.b(23621);
-            this.c(125);
+            this.showTutorialTip(125);
             return;
           }
         } else {
-          this.a(26);
+          this.resetLessonProgress(26);
           if (this.field_e != 0) {
             if (34 == param0) {
               if (this.field_e != 3) {
                 return;
               }
-              this.b((byte) 112);
+              this.hideTutorialTip((byte) 112);
               return;
             }
             if (this.field_e == 0 &&
               param0 == 16) {
-              this.b(1);
-              this.c(98);
+              this.recordTutorialStep(1);
+              this.showTutorialTip(98);
               ConsumeCreatureRemainsEffect.d((byte) 120);
               return;
             }
             if (this.field_e != 1) {
               if (this.field_e == 2 &&
                 param0 == 18) {
-                this.b(1);
+                this.recordTutorialStep(1);
                 DirectByteStorage.field_k = true;
                 return;
               }
@@ -117,12 +117,12 @@ final class cha extends lw {
                 return;
               }
               ShieldSpecial.b(23621);
-              this.c(125);
+              this.showTutorialTip(125);
               return;
             }
             if (17 == param0) {
-              this.b(1);
-              this.c(81);
+              this.recordTutorialStep(1);
+              this.showTutorialTip(81);
               ClientException.field_a = true;
               return;
             }
@@ -134,67 +134,67 @@ final class cha extends lw {
                 return;
               }
               ShieldSpecial.b(23621);
-              this.c(125);
+              this.showTutorialTip(125);
               return;
             }
           } else {
             if (11 == param0) {
-              this.c(param1 ^ 43);
+              this.showTutorialTip(param1 ^ 43);
               return;
             }
             if (34 == param0) {
               if (this.field_e != 3) {
                 return;
               }
-              this.b((byte) 112);
+              this.hideTutorialTip((byte) 112);
               return;
             }
             if (this.field_e != 0) {
               if (this.field_e == 1 &&
                 17 == param0) {
-                this.b(1);
-                this.c(81);
+                this.recordTutorialStep(1);
+                this.showTutorialTip(81);
                 ClientException.field_a = true;
                 return;
               }
               if (this.field_e == 2 &&
                 param0 == 18) {
-                this.b(1);
+                this.recordTutorialStep(1);
                 DirectByteStorage.field_k = true;
                 return;
               }
               if (param0 == 37 &&
                 this.field_e == 3) {
                 ShieldSpecial.b(23621);
-                this.c(125);
+                this.showTutorialTip(125);
                 return;
               }
               return;
             }
             if (param0 == 16) {
-              this.b(1);
-              this.c(98);
+              this.recordTutorialStep(1);
+              this.showTutorialTip(98);
               ConsumeCreatureRemainsEffect.d((byte) 120);
               return;
             }
             if (this.field_e != 1) {
               if (this.field_e == 2 &&
                 param0 == 18) {
-                this.b(1);
+                this.recordTutorialStep(1);
                 DirectByteStorage.field_k = true;
                 return;
               }
               if (param0 == 37 &&
                 this.field_e == 3) {
                 ShieldSpecial.b(23621);
-                this.c(125);
+                this.showTutorialTip(125);
                 return;
               }
               return;
             }
             if (17 == param0) {
-              this.b(1);
-              this.c(81);
+              this.recordTutorialStep(1);
+              this.showTutorialTip(81);
               ClientException.field_a = true;
               return;
             }
@@ -202,7 +202,7 @@ final class cha extends lw {
               if (param0 == 37 &&
                 this.field_e == 3) {
                 ShieldSpecial.b(23621);
-                this.c(125);
+                this.showTutorialTip(125);
                 return;
               }
               return;
@@ -210,13 +210,13 @@ final class cha extends lw {
           }
         }
         if (param0 == 18) {
-          this.b(1);
+          this.recordTutorialStep(1);
           DirectByteStorage.field_k = true;
         } else {
           if (param0 == 37 &&
             this.field_e == 3) {
             ShieldSpecial.b(23621);
-            this.c(125);
+            this.showTutorialTip(125);
           }
         }
     }

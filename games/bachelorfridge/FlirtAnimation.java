@@ -113,7 +113,7 @@ final class FlirtAnimation extends EventAnimation {
         kaa.field_m = -3;
         if (param0 < -64) {
           ena.a((byte) -44, IterableNodeHashTable.field_a);
-          gs.field_f = new FridgeInterface(cha.field_l);
+          gs.field_f = new FridgeInterface(CreatureViewerTutorialLesson.field_l);
           aq.a(0, -1);
           jn.b(0);
           return;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dp extends lw {
+final class ShoppingBagTutorialLesson extends TutorialLesson {
     static MenuSelectionState field_o;
     static IntPoint field_l;
     static String field_m;
@@ -9,7 +9,7 @@ final class dp extends lw {
     static Sprite[] field_n;
     static int field_q;
 
-    final void a(int param0, byte param1) {
+    final void handleTutorialEvent(int param0, byte param1) {
         int var4;
         var4 = BachelorFridge.field_y;
         if (this.field_e != 0) {
@@ -23,9 +23,9 @@ final class dp extends lw {
             }
           } else {
             if (param0 == 12) {
-              this.b(1);
-              this.c(param1 + 24);
-              if (!this.c((byte) 95)) {
+              this.recordTutorialStep(1);
+              this.showTutorialTip(param1 + 24);
+              if (!this.isLessonComplete((byte) 95)) {
                 if (param1 != 73) {
                   field_m = (String) null;
                 }
@@ -47,8 +47,8 @@ final class dp extends lw {
           }
           if (this.field_e != 0 &&
             this.field_e != 1) {
-            this.b(1);
-            if (this.c((byte) 95)) {
+            this.recordTutorialStep(1);
+            if (this.isLessonComplete((byte) 95)) {
               ShieldSpecial.b(23621);
             }
             if (param1 != 73) {
@@ -59,8 +59,8 @@ final class dp extends lw {
           return;
         }
         if (10 == param0) {
-          this.b(1);
-          this.c(85);
+          this.recordTutorialStep(1);
+          this.showTutorialTip(85);
         } else {
           if (this.field_e != 1) {
             if (34 == param0) {
@@ -70,8 +70,8 @@ final class dp extends lw {
               if (this.field_e == 1) {
                 return;
               }
-              this.b(1);
-              if (this.c((byte) 95)) {
+              this.recordTutorialStep(1);
+              if (this.isLessonComplete((byte) 95)) {
                 ShieldSpecial.b(23621);
               }
             }
@@ -84,15 +84,15 @@ final class dp extends lw {
                 if (this.field_e == 1) {
                   return;
                 }
-                this.b(1);
-                if (this.c((byte) 95)) {
+                this.recordTutorialStep(1);
+                if (this.isLessonComplete((byte) 95)) {
                   ShieldSpecial.b(23621);
                 }
               }
             } else {
-              this.b(1);
-              this.c(param1 + 24);
-              if (this.c((byte) 95)) {
+              this.recordTutorialStep(1);
+              this.showTutorialTip(param1 + 24);
+              if (this.isLessonComplete((byte) 95)) {
                 ShieldSpecial.b(23621);
               }
             }
@@ -104,13 +104,13 @@ final class dp extends lw {
         field_m = (String) null;
     }
 
-    final void a(int param0) {
+    final void resetLessonProgress(int param0) {
         FloodEvent.field_q = true;
-        this.c(120);
+        this.showTutorialTip(120);
         int var2 = -115 % ((param0 - 59) / 33);
     }
 
-    dp() {
+    ShoppingBagTutorialLesson() {
         super(true, new String[]{MusicPatchEnvelope.field_f, ConsumeCreatureRemainsEffect.field_l}, FullHealAnimation.field_w);
         this.field_c = new int[][]{new int[]{280, 290}, new int[]{320, 400}};
     }
@@ -121,7 +121,7 @@ final class dp extends lw {
           NetworkArchiveRequest.reloadAppletPage(param0, -118);
           if (param1 >= -78) {
             java.applet.Applet var3 = (java.applet.Applet) null;
-            dp.a((java.applet.Applet) null, 36);
+            ShoppingBagTutorialLesson.a((java.applet.Applet) null, 36);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "dp.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -137,7 +137,7 @@ final class dp extends lw {
         field_n = null;
     }
 
-    final void a(byte param0) {
+    final void drawTutorialHighlights(byte param0) {
         if (param0 <= 103) {
           return;
         }

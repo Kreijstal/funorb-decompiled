@@ -234,7 +234,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
           var11 = new BattleScreen(var8, var7Lifetime1, (CreatureProfile[]) (var10), true);
           var11.field_g = BrickPatternOperator.field_m.readInt(51);
           if (var8.field_A != 0) {
-            ala.a(26219, iq.field_m);
+            ala.a(26219, ArenaCombatTutorialLesson.field_m);
             var11.initializeBoardAndRosterActors(-60);
             var11.field_k = var9;
             var11.field_p = -500 + var9;

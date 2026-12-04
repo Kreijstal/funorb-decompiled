@@ -52,11 +52,11 @@ final class InsanoSauceSpecial extends SpecialOrder {
           }
           if (var2 == 1) {
             var5_int = var11.readSignedSmart(-4095);
-            var6_ref_gea = (gea) (wd.field_t.beginForward((byte) 90));
+            var6_ref_gea = (gea) (WidgetStyle.field_t.beginForward((byte) 90));
             while (var6_ref_gea != null) {
               if (var6_ref_gea.field_i != var4 ||
                 var5_int != var6_ref_gea.field_m) {
-                var6_ref_gea = (gea) (wd.field_t.nextForward(0));
+                var6_ref_gea = (gea) (WidgetStyle.field_t.nextForward(0));
                 continue;
               }
               break;
@@ -68,7 +68,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
             var6_ref_gea.unlink(false);
             return;
           }
-          SpiltMilkEvent.a(1, "LR1: " + nia.d((byte) -116), (Throwable) null);
+          SpiltMilkEvent.a(1, "LR1: " + CreatureFeedingTutorialLesson.d((byte) -116), (Throwable) null);
           vc.a((byte) -71);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -173,7 +173,7 @@ final class GzipDecompressor {
         regionExit1: {
           discarded$0 = BoardChange.field_g.append((char) var4);
           var5Lifetime1 = 485;
-          var16 = cha.field_l;
+          var16 = CreatureViewerTutorialLesson.field_l;
           var23 = var16;
           var26 = var23;
           var7Lifetime1 = var26;

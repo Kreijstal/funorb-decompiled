@@ -156,7 +156,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
               !var3[var7].equals("")) {
               var8 = 16777215;
               var28 = var3[var7];
-              if (wb.a((byte) 52, var28)) {
+              if (FridgeControlsTutorialLesson.a((byte) 52, var28)) {
                 var8 = 16760864;
                 var6 = 1;
               }
@@ -177,7 +177,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
               return stackIn_52_0;
             }
             var7Lifetime4 = 3518976;
-            this.drawRankingRow(cha.field_l, var5, ri.field_b.field_l, 22442, ri.field_b.field_j, ri.field_b.field_f, ri.field_b.field_h, var7Lifetime4, -1);
+            this.drawRankingRow(CreatureViewerTutorialLesson.field_l, var5, ri.field_b.field_l, 22442, ri.field_b.field_j, ri.field_b.field_f, ri.field_b.field_h, var7Lifetime4, -1);
             var2 = 1;
           }
           if (var2 == 0) {
@@ -197,7 +197,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
             !var3[var7Lifetime1].equals("")) {
             var8Lifetime1 = 16777215;
             var11 = var3[var7Lifetime1];
-            if (wb.a((byte) 52, var11)) {
+            if (FridgeControlsTutorialLesson.a((byte) 52, var11)) {
               var8Lifetime1 = 16760864;
               var6 = 1;
             }
@@ -216,7 +216,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
         }
         if (ri.field_b.field_f != 0) {
           var7Lifetime2 = 3518976;
-          this.drawRankingRow(cha.field_l, var5, ri.field_b.field_l, 22442, ri.field_b.field_j, ri.field_b.field_f, ri.field_b.field_h, var7Lifetime2, -1);
+          this.drawRankingRow(CreatureViewerTutorialLesson.field_l, var5, ri.field_b.field_l, 22442, ri.field_b.field_j, ri.field_b.field_f, ri.field_b.field_h, var7Lifetime2, -1);
           var2 = 1;
           if (var2 == 0) {
             stackIn_23_0 = gea.field_g;
@@ -228,7 +228,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
         if (ri.field_b.field_h != 0 ||
           ri.field_b.field_l != 0) {
           var7Lifetime3 = 3518976;
-          this.drawRankingRow(cha.field_l, var5, ri.field_b.field_l, 22442, ri.field_b.field_j, ri.field_b.field_f, ri.field_b.field_h, var7Lifetime3, -1);
+          this.drawRankingRow(CreatureViewerTutorialLesson.field_l, var5, ri.field_b.field_l, 22442, ri.field_b.field_j, ri.field_b.field_f, ri.field_b.field_h, var7Lifetime3, -1);
           var2 = 1;
         }
         if (var2 == 0) {
@@ -293,7 +293,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
 
     final void drawMenu(int param0) {
         this.drawMenuBackground(-12988);
-        InsanoSauceEvent.a(wa.field_l, 40, 16760896, true, 320, false);
+        InsanoSauceEvent.a(WelcomeTutorialLesson.field_l, 40, 16760896, true, 320, false);
         SoftwareRasterizer.fillRoundedRectangleAlpha(40, 60, 560, 335, 20, 0, 80);
         if (param0 != 9) {
           this.field_k = (BitmapFont) null;

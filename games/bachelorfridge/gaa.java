@@ -64,7 +64,7 @@ final class gaa extends lg {
             SoftwareRasterizer.drawVerticalLine(var8, var8 + 1, 14 - (var8 << 1), 16777215);
           }
           SoftwareRasterizer.setTarget(var17, var5, var6);
-          sc.field_m = CreatureActor.a(mj.field_k, var4, tga.field_p, jv.field_i, false);
+          BattleResultsTutorialLesson.field_m = CreatureActor.a(mj.field_k, var4, tga.field_p, jv.field_i, false);
           fo.field_a.children = new IntrusiveDeque();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -130,19 +130,19 @@ final class gaa extends lg {
           aja.field_p = new UiComponent(0L, param1);
           HailAnimation.field_A = new UiComponent(0L, param0);
           HailAnimation.field_A.field_jb = PerlinNoiseOperator.field_r;
-          aja.field_p.a(-1, HailAnimation.field_A);
+          aja.field_p.addChildComponent(-1, HailAnimation.field_A);
           if (param2 != 55) {
             field_k = -39;
           }
           DisableSpecial.field_r = new UiComponent(0L, EdgeDetectOperator.field_q);
-          aja.field_p.a(param2 ^ -56, DisableSpecial.field_r);
+          aja.field_p.addChildComponent(param2 ^ -56, DisableSpecial.field_r);
           BoardChangeAnimation.field_k = new UiComponent(0L, uc.field_l, FlySpecial.field_s);
           ChangeCreatureStatOrHealthEffect.field_k = new UiComponent(0L, uc.field_l);
-          IconButtonMenuScreen.field_h.a(param2 ^ -56, qc.field_b);
-          IconButtonMenuScreen.field_h.a(-1, tga.field_m);
-          tga.field_m.a(param2 ^ -56, aja.field_p);
-          tga.field_m.a(param2 ^ -56, BoardChangeAnimation.field_k);
-          tga.field_m.a(-1, ChangeCreatureStatOrHealthEffect.field_k);
+          IconButtonMenuScreen.field_h.addChildComponent(param2 ^ -56, qc.field_b);
+          IconButtonMenuScreen.field_h.addChildComponent(-1, tga.field_m);
+          tga.field_m.addChildComponent(param2 ^ -56, aja.field_p);
+          tga.field_m.addChildComponent(param2 ^ -56, BoardChangeAnimation.field_k);
+          tga.field_m.addChildComponent(-1, ChangeCreatureStatOrHealthEffect.field_k);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

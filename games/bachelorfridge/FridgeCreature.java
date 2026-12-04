@@ -413,7 +413,7 @@ final class FridgeCreature extends IntrusiveNode {
             if (var6.field_m[var4][2] <= 0) {
               return;
             }
-            iq.field_l.drawScaled(param1 + (30 - var6.field_m[var4][0]) + this.field_n, -var6.field_m[var4][1] + this.field_k, var6.field_m[var4][3], var6.field_m[var4][3]);
+            ArenaCombatTutorialLesson.field_l.drawScaled(param1 + (30 - var6.field_m[var4][0]) + this.field_n, -var6.field_m[var4][1] + this.field_k, var6.field_m[var4][3], var6.field_m[var4][3]);
           }
         }
     }

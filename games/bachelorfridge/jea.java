@@ -14,7 +14,7 @@ final class jea {
         }
         lga.c((byte) 112);
         if (TBomberAnimation.field_y != null) {
-          wd.a((byte) 70, TBomberAnimation.field_y);
+          WidgetStyle.a((byte) 70, TBomberAnimation.field_y);
         }
         oda.a(-705481812);
         qi.b(-1);

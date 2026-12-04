@@ -128,7 +128,7 @@ final class SpiltMilkSpecial extends SpecialOrder {
           }
           FridgeScreen.field_p = StopFloodEffect.field_j;
           ColorFillOperator.field_k = param1;
-          sc.field_n = param5;
+          BattleResultsTutorialLesson.field_n = param5;
           ZombiesSpecial.field_p = null;
           UiWidget.field_i = param4;
           FullscreenStatusDialog.field_V = param6;

@@ -81,8 +81,8 @@ final class sr {
             var6.field_sb = 0;
             GzipDecompressor.field_a.field_Z = tw.field_d.toUpperCase();
             var7 = (2 + ho.field_g.field_sb) / 2;
-            cw.field_yb.a(40, 31407, var7 - 2, 0, ho.field_g.field_p - 40);
-            PlaceCreatureEffect.field_j.a(40, 31407, -var7 + ho.field_g.field_sb, var7, ho.field_g.field_p - 40);
+            cw.field_yb.setBounds(40, 31407, var7 - 2, 0, ho.field_g.field_p - 40);
+            PlaceCreatureEffect.field_j.setBounds(40, 31407, -var7 + ho.field_g.field_sb, var7, ho.field_g.field_p - 40);
             if (1 == qha.field_c.length &&
               qha.field_c[0] == 2) {
               var8 = 0;
@@ -209,15 +209,15 @@ final class sr {
           stackIn_73_0 = DisableMoveSlotEffect.field_i;
           stackIn_73_1 = 19842;
           stackIn_74_2 = (param3) && (!param1) && (!w.field_e);
-          ((UiComponent) (Object) stackIn_73_0).a(stackIn_73_1, stackIn_74_2);
+          ((UiComponent) (Object) stackIn_73_0).updateComponentTreeInput(stackIn_73_1, stackIn_74_2);
           stackIn_78_0 = ho.field_g;
           stackIn_78_1 = 19842;
           stackIn_79_2 = (param3) && (!param1) && (!w.field_e);
-          ((UiComponent) (Object) stackIn_78_0).a(stackIn_78_1, stackIn_79_2);
+          ((UiComponent) (Object) stackIn_78_0).updateComponentTreeInput(stackIn_78_1, stackIn_79_2);
           stackIn_83_0 = qw.field_b;
           stackIn_83_1 = 19842;
           stackIn_84_2 = (param3) && (!param1) && (w.field_e);
-          ((UiComponent) (Object) stackIn_83_0).a(stackIn_83_1, stackIn_84_2);
+          ((UiComponent) (Object) stackIn_83_0).updateComponentTreeInput(stackIn_83_1, stackIn_84_2);
           BitPacketBuffer.field_n.field_a.f(18632);
           if (null != EffectBatch.field_n) {
             if (jj.field_wb.field_R != 0) {

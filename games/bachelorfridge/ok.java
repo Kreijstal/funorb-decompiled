@@ -73,9 +73,9 @@ final class ok extends UiComponent {
           this.field_yb = new UiComponent(0L, param4);
           this.field_Ab.field_Z = param5;
           this.field_yb.field_Z = param6;
-          this.a(-1, this.field_xb);
-          this.a(-1, this.field_Ab);
-          this.a(-1, this.field_yb);
+          this.addChildComponent(-1, this.field_xb);
+          this.addChildComponent(-1, this.field_Ab);
+          this.addChildComponent(-1, this.field_yb);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ok.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ')');
         }

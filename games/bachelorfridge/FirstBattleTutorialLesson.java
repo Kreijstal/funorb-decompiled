@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ih extends lw {
+final class FirstBattleTutorialLesson extends TutorialLesson {
     static int field_l;
 
     final static BattleUpdate a(PacketBuffer param0, int param1) {
@@ -33,8 +33,8 @@ final class ih extends lw {
         }
     }
 
-    final void a(int param0) {
-        this.b((byte) 112);
+    final void resetLessonProgress(int param0) {
+        this.hideTutorialTip((byte) 112);
         int var2 = 113 % ((59 - param0) / 33);
     }
 
@@ -54,7 +54,7 @@ final class ih extends lw {
         wk.field_b = true;
     }
 
-    final void a(int param0, byte param1) {
+    final void handleTutorialEvent(int param0, byte param1) {
         PacketBuffer var4 = null;
         PacketBuffer var4Lifetime1;
         PacketBuffer var4Lifetime2;
@@ -62,7 +62,7 @@ final class ih extends lw {
           if (param0 != 29) {
             if (param1 != 73) {
               var4 = (PacketBuffer) null;
-              ih.a((PacketBuffer) null, 104);
+              FirstBattleTutorialLesson.a((PacketBuffer) null, 104);
               return;
             }
             return;
@@ -72,20 +72,20 @@ final class ih extends lw {
           dj.field_c.showBattleResults(-60);
           if (param1 != 73) {
             var4Lifetime2 = (PacketBuffer) null;
-            ih.a((PacketBuffer) null, 104);
+            FirstBattleTutorialLesson.a((PacketBuffer) null, 104);
             return;
           }
           return;
         }
-        this.b((byte) 112);
+        this.hideTutorialTip((byte) 112);
         if (param1 == 73) {
           return;
         }
         var4Lifetime1 = (PacketBuffer) null;
-        ih.a((PacketBuffer) null, 104);
+        FirstBattleTutorialLesson.a((PacketBuffer) null, 104);
     }
 
-    ih() {
+    FirstBattleTutorialLesson() {
         super(false, new String[]{AttackUpAllEvent.field_q, we.field_a, gea.field_l}, FishRainSpecial.field_r);
         this.field_c = new int[][]{new int[]{150, 300}, new int[]{150, 300}, new int[]{150, 290}};
     }
@@ -104,7 +104,7 @@ final class ih extends lw {
         }
     }
 
-    final void a(byte param0) {
+    final void drawTutorialHighlights(byte param0) {
         if (param0 <= 103) {
           field_l = 125;
         }

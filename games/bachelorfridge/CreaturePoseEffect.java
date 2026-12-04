@@ -116,7 +116,7 @@ final class CreaturePoseEffect extends EventEffect {
             if (!ZombiesEvent.d(-119)) {
               var9_ref_String = SnowAnimation.field_w.field_Jb;
               GzipDecompressor.field_a.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var9_ref_String}, HomingMissileSpecial.field_r).toUpperCase();
-              cw.field_yb.a(40, 31407, ho.field_g.field_sb, 0, -40 + ho.field_g.field_p);
+              cw.field_yb.setBounds(40, 31407, ho.field_g.field_sb, 0, -40 + ho.field_g.field_p);
               cw.field_yb.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var9_ref_String}, ne.field_n);
               var8 = cw.field_yb;
               decompiledFrameRemainder1 = (var19 != 0);
@@ -124,7 +124,7 @@ final class CreaturePoseEffect extends EventEffect {
             if (decompiledFrameRemainder1) {
               GzipDecompressor.field_a.field_Z = AccountCreationResultPanel.field_lb.toUpperCase();
               var9 = (2 + ho.field_g.field_sb) / 2;
-              PlayerContextMenu.field_i.a(40, 31407, -2 + var9, 0, ho.field_g.field_p - 40);
+              PlayerContextMenu.field_i.setBounds(40, 31407, -2 + var9, 0, ho.field_g.field_p - 40);
               if (SnowAnimation.field_w.field_Pb <= SnowAnimation.field_w.field_Rb) {
                 PlayerContextMenu.field_i.field_Z = oia.field_i.toUpperCase();
                 PlayerContextMenu.field_i.field_u = false;
@@ -152,7 +152,7 @@ final class CreaturePoseEffect extends EventEffect {
                   PlayerContextMenu.field_i.field_eb = vo.field_b.field_A;
                 }
               }
-              PlaceCreatureEffect.field_j.a(40, 31407, -var9 + ho.field_g.field_sb, var9, ho.field_g.field_p - 40);
+              PlaceCreatureEffect.field_j.setBounds(40, 31407, -var9 + ho.field_g.field_sb, var9, ho.field_g.field_p - 40);
               PlaceCreatureEffect.field_j.field_Z = SplitEvent.field_q.toUpperCase();
               stackIn_20_0 = PlaceCreatureEffect.field_j;
               stackIn_21_1 = (param0) && (wda.field_a == 0L);
@@ -445,15 +445,15 @@ final class CreaturePoseEffect extends EventEffect {
           stackIn_167_0 = DisableMoveSlotEffect.field_i;
           stackIn_167_1 = 19842;
           stackIn_168_2 = (param2) && (!param1) && (!w.field_e);
-          ((UiComponent) (Object) stackIn_167_0).a(stackIn_167_1, stackIn_168_2);
+          ((UiComponent) (Object) stackIn_167_0).updateComponentTreeInput(stackIn_167_1, stackIn_168_2);
           stackIn_172_0 = ho.field_g;
           stackIn_172_1 = 19842;
           stackIn_173_2 = (param2) && (!param1) && (!w.field_e);
-          ((UiComponent) (Object) stackIn_172_0).a(stackIn_172_1, stackIn_173_2);
+          ((UiComponent) (Object) stackIn_172_0).updateComponentTreeInput(stackIn_172_1, stackIn_173_2);
           stackIn_177_0 = qw.field_b;
           stackIn_177_1 = 19842;
           stackIn_178_2 = (param2) && (!param1) && (w.field_e);
-          ((UiComponent) (Object) stackIn_177_0).a(stackIn_177_1, stackIn_178_2);
+          ((UiComponent) (Object) stackIn_177_0).updateComponentTreeInput(stackIn_177_1, stackIn_178_2);
           BitPacketBuffer.field_n.field_a.f(18632);
           if (null != SnowAnimation.field_w) {
             if (0 != jj.field_wb.field_R) {

@@ -45,8 +45,8 @@ final class PlayerRoster {
             field_d = (PcmSample[]) null;
           }
           while (kaa.b(127)) {
-            dp.field_o.handleVerticalMenuKeys(true);
-            if (dp.field_o.isSelectionActivated(0)) {
+            ShoppingBagTutorialLesson.field_o.handleVerticalMenuKeys(true);
+            if (ShoppingBagTutorialLesson.field_o.isSelectionActivated(0)) {
               var1_int = 1;
             }
             if (gf.field_k != 13) {
@@ -54,14 +54,14 @@ final class PlayerRoster {
             }
             var2 = 1;
           }
-          dp.field_o.updatePointerSelection(SetFriendlyEffect.a(nfa.field_a, jc.field_r, -126), -122, SetFriendlyEffect.a(CreatureProfileDialog.field_p, gd.field_m, -125));
-          if (dp.field_o.isSelectionActivated(0)) {
+          ShoppingBagTutorialLesson.field_o.updatePointerSelection(SetFriendlyEffect.a(nfa.field_a, jc.field_r, -126), -122, SetFriendlyEffect.a(CreatureProfileDialog.field_p, gd.field_m, -125));
+          if (ShoppingBagTutorialLesson.field_o.isSelectionActivated(0)) {
             var1_int = 1;
           }
           var3 = 0;
           if (var1_int != 0 &&
-            dp.field_o.field_g >= 0) {
-            var3 = mu.field_l[dp.field_o.field_g];
+            ShoppingBagTutorialLesson.field_o.field_g >= 0) {
+            var3 = mu.field_l[ShoppingBagTutorialLesson.field_o.field_g];
             if (var3 == 2 ||
               var3 == 5) {
               qja.a(0);

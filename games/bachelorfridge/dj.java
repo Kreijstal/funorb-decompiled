@@ -18,16 +18,16 @@ final class dj {
     }
 
     final static void a(int param0, boolean param1) {
-        BitPacketBuffer.field_n = !param1 ? new lm(WidgetWrapper.field_B, ByteStorage.field_f) : new lm(dea.field_l, sr.field_b);
+        BitPacketBuffer.field_n = !param1 ? new lm(WidgetWrapper.field_B, ByteStorage.field_f) : new lm(ArenaBasicsTutorialLesson.field_l, sr.field_b);
         DisableMoveSlotEffect.field_i = new UiComponent(0L, (UiComponent) null);
-        DisableMoveSlotEffect.field_i.a(-1, BitPacketBuffer.field_n.field_a);
-        DisableMoveSlotEffect.field_i.a(param0 - 1, jj.field_wb);
+        DisableMoveSlotEffect.field_i.addChildComponent(-1, BitPacketBuffer.field_n.field_a);
+        DisableMoveSlotEffect.field_i.addChildComponent(param0 - 1, jj.field_wb);
         qw.field_b = new UiComponent(0L, BoundedRandomAccessFile.field_d);
         ArchiveIndex.field_q = new UiComponent((long)param0, (UiComponent) null);
-        qw.field_b.a(-1, FridgeInterface.field_f);
-        qw.field_b.a(param0 - 1, ArchiveIndex.field_q);
-        ArchiveIndex.field_q.a(-1, tv.field_o);
-        ArchiveIndex.field_q.a(-1, FloatingNotice.field_h);
+        qw.field_b.addChildComponent(-1, FridgeInterface.field_f);
+        qw.field_b.addChildComponent(param0 - 1, ArchiveIndex.field_q);
+        ArchiveIndex.field_q.addChildComponent(-1, tv.field_o);
+        ArchiveIndex.field_q.addChildComponent(-1, FloatingNotice.field_h);
         pv.a(param1, true);
     }
 

@@ -29,7 +29,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             }
             if (gfa.field_c >= 0 &&
               var2_int >= 0) {
-              wd.field_x[gfa.field_c] = var2_int;
+              WidgetStyle.field_x[gfa.field_c] = var2_int;
               gfa.field_c = gfa.field_c + 1 & 127;
               if (BattleUpdate.field_i == gfa.field_c) {
                 gfa.field_c = -1;
@@ -85,7 +85,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             }
             if (gfa.field_c >= 0 &&
               0 <= var2_int) {
-              wd.field_x[gfa.field_c] = ~var2_int;
+              WidgetStyle.field_x[gfa.field_c] = ~var2_int;
               gfa.field_c = 127 & gfa.field_c + 1;
               if (gfa.field_c == BattleUpdate.field_i) {
                 gfa.field_c = -1;

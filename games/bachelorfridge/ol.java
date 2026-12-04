@@ -37,12 +37,12 @@ final class ol extends pu {
             if (var4 == 45) {
               if (0 == var3 ||
                 var3 == -1 + var2_int) {
-                stackIn_18_0 = cha.field_m;
+                stackIn_18_0 = CreatureViewerTutorialLesson.field_m;
                 return stackIn_18_0;
               }
             } else {
               if (MatchingFieldValidator.field_i.indexOf(var4) == -1) {
-                stackIn_22_0 = cha.field_m;
+                stackIn_22_0 = CreatureViewerTutorialLesson.field_m;
                 return stackIn_22_0;
               }
             }

@@ -43,7 +43,7 @@ final class uu extends UiComponent {
           this.field_Cb = param1;
           this.field_xb = fw.field_h[this.field_Cb].field_c;
           this.field_v = this.b(true);
-          this.a(-1, new UiComponent("buy", (UiComponent) null, 294, 70, 80, 20, qd.field_l));
+          this.addChildComponent(-1, new UiComponent("buy", (UiComponent) null, 294, 70, 80, 20, qd.field_l));
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "uu.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

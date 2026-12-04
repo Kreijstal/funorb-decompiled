@@ -15,10 +15,10 @@ final class StickySpecial extends SpecialOrder {
         try {
           AudioOutput.configure(param0, param3, 10);
           BoardChangeBatch.field_l = AudioOutput.createOutput(param4, param6, 0, param1);
-          nia.field_m = AudioOutput.createOutput(param4, param6, 1, param2);
+          CreatureFeedingTutorialLesson.field_m = AudioOutput.createOutput(param4, param6, 1, param2);
           FridgeInterface.field_a = new PcmStreamMixer();
           SauceOfFlameSpecial.field_p = 1000 * param2 / param0;
-          nia.field_m.setRootStream(FridgeInterface.field_a);
+          CreatureFeedingTutorialLesson.field_m.setRootStream(FridgeInterface.field_a);
           uf.field_c = param7;
           uf.field_c.setMasterVolume(23679, bs.field_k);
           BoardChangeBatch.field_l.setRootStream(uf.field_c);

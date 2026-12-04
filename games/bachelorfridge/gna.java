@@ -29,14 +29,14 @@ final class gna extends UiComponent {
           if (param4 != null) {
             this.field_wb = new UiComponent(0L, param2);
             this.field_wb.field_v = param4;
-            this.a(-1, this.field_wb);
+            this.addChildComponent(-1, this.field_wb);
           }
           if (param5 != null) {
             this.field_vb = new UiComponent(0L, param3, param5);
-            this.a(-1, this.field_vb);
-            this.d((byte) 121);
+            this.addChildComponent(-1, this.field_vb);
+            this.markChildComponentsDirty((byte) 121);
           } else {
-            this.d((byte) 121);
+            this.markChildComponentsDirty((byte) 121);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -99,10 +99,10 @@ final class gna extends UiComponent {
           var4 = -param1;
           var5 = -param1;
           if (null != this.field_wb) {
-            var4 = this.field_wb.e(-1);
+            var4 = this.field_wb.measurePreferredWidth(-1);
           }
           if (this.field_vb != null) {
-            var5 = this.field_vb.b(-param2 + (-var4 - param2 + this.field_sb - param1), 127);
+            var5 = this.field_vb.measureContentWidth(-param2 + (-var4 - param2 + this.field_sb - param1), 127);
           }
           var6 = param2 + (param2 + (var4 + param1 + var5));
           if (this.field_sb < var6) {
@@ -116,13 +116,13 @@ final class gna extends UiComponent {
             param2 = param2 + (this.field_sb - var6);
           }
           if (this.field_wb != null) {
-            this.field_wb.a(this.field_p, 31407, var4, param2, 0);
+            this.field_wb.setBounds(this.field_p, 31407, var4, param2, 0);
             this.field_wb.field_Y = this.field_Y;
           }
           if (null == this.field_vb) {
             return;
           }
-          this.field_vb.a(this.field_p, 31407, var5, param1 + param2 + var4, 0);
+          this.field_vb.setBounds(this.field_p, 31407, var5, param1 + param2 + var4, 0);
           this.field_vb.field_Y = this.field_Y;
           if (this.field_wb != null) {
             this.field_vb.field_N = 0;
@@ -135,10 +135,10 @@ final class gna extends UiComponent {
         var4Lifetime1 = -param1;
         var5Lifetime1 = -param1;
         if (null != this.field_wb) {
-          var4Lifetime1 = this.field_wb.e(-1);
+          var4Lifetime1 = this.field_wb.measurePreferredWidth(-1);
         }
         if (this.field_vb != null) {
-          var5Lifetime1 = this.field_vb.b(-param2 + (-var4Lifetime1 - param2 + this.field_sb - param1), 127);
+          var5Lifetime1 = this.field_vb.measureContentWidth(-param2 + (-var4Lifetime1 - param2 + this.field_sb - param1), 127);
         }
         var6Lifetime1 = param2 + (param2 + (var4Lifetime1 + param1 + var5Lifetime1));
         if (this.field_sb < var6Lifetime1) {
@@ -152,13 +152,13 @@ final class gna extends UiComponent {
           param2 = param2 + (this.field_sb - var6Lifetime1);
         }
         if (this.field_wb != null) {
-          this.field_wb.a(this.field_p, 31407, var4Lifetime1, param2, 0);
+          this.field_wb.setBounds(this.field_p, 31407, var4Lifetime1, param2, 0);
           this.field_wb.field_Y = this.field_Y;
         }
         if (null == this.field_vb) {
           return;
         }
-        this.field_vb.a(this.field_p, 31407, var5Lifetime1, param1 + param2 + var4Lifetime1, 0);
+        this.field_vb.setBounds(this.field_p, 31407, var5Lifetime1, param1 + param2 + var4Lifetime1, 0);
         this.field_vb.field_Y = this.field_Y;
         if (this.field_wb != null) {
           this.field_vb.field_N = 0;
@@ -238,25 +238,25 @@ final class gna extends UiComponent {
         int var5 = -param1;
         if (param0 > 117) {
           if (this.field_wb != null) {
-            var4 = this.field_wb.e(-1);
+            var4 = this.field_wb.measurePreferredWidth(-1);
           }
           if (null != this.field_vb) {
-            var5 = this.field_vb.e(-1);
+            var5 = this.field_vb.measurePreferredWidth(-1);
           }
           return var5 + (var4 + param2 + (param1 + param2));
         }
         gna.f((byte) 127);
         if (this.field_wb != null) {
-          var4 = this.field_wb.e(-1);
+          var4 = this.field_wb.measurePreferredWidth(-1);
         }
         if (null != this.field_vb) {
-          var5 = this.field_vb.e(-1);
+          var5 = this.field_vb.measurePreferredWidth(-1);
         }
         return var5 + (var4 + param2 + (param1 + param2));
     }
 
     final void a(int param0, int param1, int param2, int param3, int param4, byte param5, int param6) {
-        this.a(param2, 31407, param0, param3, param6);
+        this.setBounds(param2, 31407, param0, param3, param6);
         int var8 = -127 / ((param5 + 43) / 32);
         this.a(true, param4, param1);
     }

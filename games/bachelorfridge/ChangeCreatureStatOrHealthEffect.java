@@ -87,7 +87,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
             if (256 < var6) {
               var6 = 256;
             }
-            lw.field_b[1 + (var5 & 1)].drawWithOpacity(param1 + (var4.field_i >> 4) - 32, -32 + (-(var4.field_h >> 5) + (param2 + (var4.field_q >> 4)) - 2), var4.field_o << 3);
+            TutorialLesson.field_b[1 + (var5 & 1)].drawWithOpacity(param1 + (var4.field_i >> 4) - 32, -32 + (-(var4.field_h >> 5) + (param2 + (var4.field_q >> 4)) - 2), var4.field_o << 3);
             var5++;
             var4 = (lh) (param0.nextForward(param3 ^ -3227));
           }
@@ -222,22 +222,22 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
           if (param9 != -30803) {
             field_k = (UiComponent) null;
           }
-          SoundCache.field_a.a(-1, DefaultWidgetRenderer.field_d);
+          SoundCache.field_a.addChildComponent(-1, DefaultWidgetRenderer.field_d);
           var17 = new UiComponent(0L, (UiComponent) null);
           var17.children = new IntrusiveDeque();
           AccountRequestState.field_b = new sga(0L, var17, param5, param2);
-          DefaultWidgetRenderer.field_d.a(-1, AccountRequestState.field_b);
+          DefaultWidgetRenderer.field_d.addChildComponent(-1, AccountRequestState.field_b);
           ResetAnimation.field_w = new UiComponent(0L, param3);
-          DefaultWidgetRenderer.field_d.a(-1, ResetAnimation.field_w);
+          DefaultWidgetRenderer.field_d.addChildComponent(-1, ResetAnimation.field_w);
           HailAnimation.field_A = new UiComponent(0L, param6);
           HailAnimation.field_A.field_jb = PerlinNoiseOperator.field_r;
-          ResetAnimation.field_w.a(-1, HailAnimation.field_A);
-          ResetAnimation.field_w.d((byte) 116);
+          ResetAnimation.field_w.addChildComponent(-1, HailAnimation.field_A);
+          ResetAnimation.field_w.markChildComponentsDirty((byte) 116);
           DisableSpecial.field_r = new UiComponent(0L, (UiComponent) null);
           DisableSpecial.field_r.field_eb = var16;
-          ResetAnimation.field_w.a(-1, DisableSpecial.field_r);
+          ResetAnimation.field_w.addChildComponent(-1, DisableSpecial.field_r);
           r.field_l = new UiComponent[5];
-          bda.field_m = new UiComponent[5];
+          ArenaIntroductionTutorialLesson.field_m = new UiComponent[5];
           cb.field_o = new UiComponent[5];
           PasswordValidator.field_i = new UiComponent[5];
           var18 = 0;
@@ -269,13 +269,13 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
                 cb.field_o[var18] = new UiComponent(0L, uc.field_l, var19);
                 PasswordValidator.field_i[var18] = new UiComponent(0L, (UiComponent) null);
                 PasswordValidator.field_i[var18].field_Y = 1;
-                bda.field_m[var18] = new UiComponent(0L, uc.field_l);
-                bda.field_m[var18].field_Y = 1;
-                r.field_l[var18].a(param9 + 30802, cb.field_o[var18]);
-                r.field_l[var18].a(-1, PasswordValidator.field_i[var18]);
-                r.field_l[var18].a(-1, bda.field_m[var18]);
-                r.field_l[var18].d((byte) 126);
-                SoundCache.field_a.a(param9 ^ 30802, r.field_l[var18]);
+                ArenaIntroductionTutorialLesson.field_m[var18] = new UiComponent(0L, uc.field_l);
+                ArenaIntroductionTutorialLesson.field_m[var18].field_Y = 1;
+                r.field_l[var18].addChildComponent(param9 + 30802, cb.field_o[var18]);
+                r.field_l[var18].addChildComponent(-1, PasswordValidator.field_i[var18]);
+                r.field_l[var18].addChildComponent(-1, ArenaIntroductionTutorialLesson.field_m[var18]);
+                r.field_l[var18].markChildComponentsDirty((byte) 126);
+                SoundCache.field_a.addChildComponent(param9 ^ 30802, r.field_l[var18]);
                 ArchiveIndex.field_k = ArchiveIndex.field_k + 1;
               }
               var18++;
@@ -286,7 +286,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
           if (decompiledNaturalLoopExit0) {
             FullscreenFocusCanvas.field_a = new UiComponent(0L, param1);
             FullscreenFocusCanvas.field_a.field_Z = sv.field_b;
-            SoundCache.field_a.a(-1, FullscreenFocusCanvas.field_a);
+            SoundCache.field_a.addChildComponent(-1, FullscreenFocusCanvas.field_a);
             stackIn_31_0 = BattleParticle.isLobbyConnectionReady(0) ? 1 : 0;
           }
           if (stackIn_31_0 != 0 &&

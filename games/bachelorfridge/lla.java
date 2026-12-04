@@ -43,21 +43,21 @@ final class lla extends pu {
           }
           MeshObject.a(-123);
           if (dga.field_a == 0) {
-            mda.field_b.a(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, param1 ^ 31436, 400, 105, 350);
+            mda.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, param1 ^ 31436, 400, 105, 350);
             RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
             uaa.a(false);
             lf.a(114);
-            qg.field_b.a(507, 31407, 170, 442, 161);
+            qg.field_b.setBounds(507, 31407, 170, 442, 161);
             ug.field_q = new wl("basket", qg.field_b, bu.field_j, ika.field_a);
             ug.field_q.a(0, 161, false, 19, 122, 442, 170);
             return;
           }
           if (dga.field_a == 1) {
-            mda.field_b.a(400, 31407, 400, 105, 350);
+            mda.field_b.setBounds(400, 31407, 400, 105, 350);
             RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
             uaa.a(false);
             lf.a(114);
-            qg.field_b.a(507, 31407, 170, 442, 161);
+            qg.field_b.setBounds(507, 31407, 170, 442, 161);
             ug.field_q = new wl("basket", qg.field_b, bu.field_j, ika.field_a);
             ug.field_q.a(0, 161, false, 19, 122, 442, 170);
             return;
@@ -65,7 +65,7 @@ final class lla extends pu {
           RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
           uaa.a(false);
           lf.a(114);
-          qg.field_b.a(507, 31407, 170, 442, 161);
+          qg.field_b.setBounds(507, 31407, 170, 442, 161);
           ug.field_q = new wl("basket", qg.field_b, bu.field_j, ika.field_a);
           ug.field_q.a(0, 161, false, 19, 122, 442, 170);
           return;
@@ -94,21 +94,21 @@ final class lla extends pu {
           }
           MeshObject.a(-123);
           if (dga.field_a == 0) {
-            mda.field_b.a(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, param1 ^ 31436, 400, 105, 350);
+            mda.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, param1 ^ 31436, 400, 105, 350);
             RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
             uaa.a(false);
             lf.a(114);
-            qg.field_b.a(507, 31407, 170, 442, 161);
+            qg.field_b.setBounds(507, 31407, 170, 442, 161);
             ug.field_q = new wl("basket", qg.field_b, bu.field_j, ika.field_a);
             ug.field_q.a(0, 161, false, 19, 122, 442, 170);
             return;
           }
           if (dga.field_a == 1) {
-            mda.field_b.a(400, 31407, 400, 105, 350);
+            mda.field_b.setBounds(400, 31407, 400, 105, 350);
             RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
             uaa.a(false);
             lf.a(114);
-            qg.field_b.a(507, 31407, 170, 442, 161);
+            qg.field_b.setBounds(507, 31407, 170, 442, 161);
             ug.field_q = new wl("basket", qg.field_b, bu.field_j, ika.field_a);
             ug.field_q.a(0, 161, false, 19, 122, 442, 170);
             return;
@@ -116,7 +116,7 @@ final class lla extends pu {
           RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
           uaa.a(false);
           lf.a(114);
-          qg.field_b.a(507, 31407, 170, 442, 161);
+          qg.field_b.setBounds(507, 31407, 170, 442, 161);
           ug.field_q = new wl("basket", qg.field_b, bu.field_j, ika.field_a);
           ug.field_q.a(0, 161, false, 19, 122, 442, 170);
           return;
@@ -143,11 +143,11 @@ final class lla extends pu {
         }
         MeshObject.a(-123);
         if (dga.field_a == 0) {
-          mda.field_b.a(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, param1 ^ 31436, 400, 105, 350);
+          mda.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, param1 ^ 31436, 400, 105, 350);
           RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
           uaa.a(false);
           lf.a(114);
-          qg.field_b.a(507, 31407, 170, 442, 161);
+          qg.field_b.setBounds(507, 31407, 170, 442, 161);
           ug.field_q = new wl("basket", qg.field_b, bu.field_j, ika.field_a);
           ug.field_q.a(0, 161, false, 19, 122, 442, 170);
           return;
@@ -156,16 +156,16 @@ final class lla extends pu {
           RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
           uaa.a(false);
           lf.a(114);
-          qg.field_b.a(507, 31407, 170, 442, 161);
+          qg.field_b.setBounds(507, 31407, 170, 442, 161);
           ug.field_q = new wl("basket", qg.field_b, bu.field_j, ika.field_a);
           ug.field_q.a(0, 161, false, 19, 122, 442, 170);
           return;
         }
-        mda.field_b.a(400, 31407, 400, 105, 350);
+        mda.field_b.setBounds(400, 31407, 400, 105, 350);
         RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
         uaa.a(false);
         lf.a(114);
-        qg.field_b.a(507, 31407, 170, 442, 161);
+        qg.field_b.setBounds(507, 31407, 170, 442, 161);
         ug.field_q = new wl("basket", qg.field_b, bu.field_j, ika.field_a);
         ug.field_q.a(0, 161, false, 19, 122, 442, 170);
     }

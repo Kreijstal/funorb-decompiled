@@ -46,8 +46,8 @@ final class ColorRowCache {
         if (null != BoardChangeBatch.field_l) {
           BoardChangeBatch.field_l.dispose();
         }
-        if (null != nia.field_m) {
-          nia.field_m.dispose();
+        if (null != CreatureFeedingTutorialLesson.field_m) {
+          CreatureFeedingTutorialLesson.field_m.dispose();
         }
     }
 

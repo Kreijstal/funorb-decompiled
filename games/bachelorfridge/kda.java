@@ -47,7 +47,7 @@ class kda {
         if (param0 <= 92) {
           kda.a(-99, -54);
         }
-        if (bf.field_h[CreatureType.field_n].c((byte) 95)) {
+        if (bf.field_h[CreatureType.field_n].isLessonComplete((byte) 95)) {
           if (!bf.field_h[CreatureType.field_n].field_i) {
             return bf.field_h[CreatureType.field_n].field_h[-1 + bf.field_h[CreatureType.field_n].field_a];
           }
