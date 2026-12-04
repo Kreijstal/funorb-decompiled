@@ -9,7 +9,7 @@ final class vd {
 
     final static void a(int param0, mp param1, int param2, int param3, int param4, mp param5) {
         try {
-          qc.field_z = param3;
+          WeightedCacheEntry.field_z = param3;
           MusicPatch.field_z = param4;
           MusicPatchEnvelope.field_l = param0;
           MusicPatchEnvelope.field_i = param5;

@@ -547,7 +547,7 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final static void buildLobbyPanels(boolean param0, boolean param1) {
-        IterableNodeHashTable.field_e = !param0 ? new lb(or.field_k, DebouncedFieldValidator.field_g) : new lb(GameKeyHandler.field_c, ViewportAndTextDrawing.field_a);
+        IterableNodeHashTable.field_e = !param0 ? new lb(RotationQuaternion.field_k, DebouncedFieldValidator.field_g) : new lb(GameKeyHandler.field_c, ViewportAndTextDrawing.field_a);
         AccountNameAvailabilityValidator.field_o = new UiPanel(0L, (UiPanel) null);
         AccountNameAvailabilityValidator.field_o.addChildWidget(IterableNodeHashTable.field_e.field_b, 118);
         AccountNameAvailabilityValidator.field_o.addChildWidget(DisplayNameSelectionPanel.field_G, 118);

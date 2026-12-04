@@ -203,10 +203,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
             MusicPatch.field_s = new int[100 + param0];
           }
           var29 = -113 / ((-19 - param19) / 47);
-          if (param9 != null && (null == or.field_e ||
-            !(param0 <= or.field_e.length))) {
+          if (param9 != null && (null == RotationQuaternion.field_e ||
+            !(param0 <= RotationQuaternion.field_e.length))) {
             IntrusiveDequeCursor.field_d = new int[100 + param0];
-            or.field_e = new int[100 + param0];
+            RotationQuaternion.field_e = new int[100 + param0];
             LevelCompletionAndScoreResources.field_e = new int[100 + param0];
           }
           if (HorizontalGradientTextureFilter.field_z == null ||
@@ -309,7 +309,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 }
                 BumpLightingTextureFilter.field_C[var34] = var35;
                 if (param9 != null) {
-                  or.field_e[var34] = param9[var39];
+                  RotationQuaternion.field_e[var34] = param9[var39];
                   LevelCompletionAndScoreResources.field_e[var34] = param10[var39];
                   IntrusiveDequeCursor.field_d[var34] = param7[var39];
                 }
@@ -553,8 +553,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   BumpLightingTextureFilter.field_C = var55Lifetime2Lifetime2;
                   if (param9 != null) {
                     var55Lifetime2Lifetime3 = new int[98 + var58 + (var31 + param0)];
-                    ArrayBlockSupport.copyIntRange(or.field_e, 0, var55Lifetime2Lifetime3, 0, var34);
-                    or.field_e = var55Lifetime2Lifetime3;
+                    ArrayBlockSupport.copyIntRange(RotationQuaternion.field_e, 0, var55Lifetime2Lifetime3, 0, var34);
+                    RotationQuaternion.field_e = var55Lifetime2Lifetime3;
                     var55Lifetime2Lifetime3 = new int[98 + param0 + var31 + var58];
                     ArrayBlockSupport.copyIntRange(LevelCompletionAndScoreResources.field_e, 0, var55Lifetime2Lifetime3, 0, var34);
                     LevelCompletionAndScoreResources.field_e = var55Lifetime2Lifetime3;
@@ -568,10 +568,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 BumpLightingTextureFilter.field_C[var34] = var26[2];
                 if (param9 != null) {
                   if (var65 == 0) {
-                    or.field_e[var34] = var36;
+                    RotationQuaternion.field_e[var34] = var36;
                     IntrusiveDequeCursor.field_d[var34] = var38;
                   } else {
-                    or.field_e[var34] = var26[8];
+                    RotationQuaternion.field_e[var34] = var26[8];
                     LevelCompletionAndScoreResources.field_e[var34] = var26[9];
                     IntrusiveDequeCursor.field_d[var34] = var26[10];
                   }
@@ -583,11 +583,11 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   BumpLightingTextureFilter.field_C[var34] = var26[0];
                   if (null != param9) {
                     if (var65 != 0) {
-                      or.field_e[var34] = var26[10];
+                      RotationQuaternion.field_e[var34] = var26[10];
                       LevelCompletionAndScoreResources.field_e[var34] = var26[11];
                       IntrusiveDequeCursor.field_d[var34] = var26[8];
                     } else {
-                      or.field_e[var34] = var36;
+                      RotationQuaternion.field_e[var34] = var36;
                       IntrusiveDequeCursor.field_d[var34] = var38;
                     }
                   }

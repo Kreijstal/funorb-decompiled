@@ -33,7 +33,7 @@ final class MusicPatchPcmStream extends PcmStream {
         int[] var15 = null;
         var9 = Vertigo2.field_L ? 1 : 0;
         try {
-          var3_int = np.field_Lb;
+          var3_int = QuickChatHelpPanel.field_Lb;
           BirthDateChatEnableForm.field_L = new UiPanel(0L, (UiPanel) null);
           if (param2 == null) {
             var10 = (Throwable) null;
@@ -345,7 +345,7 @@ final class MusicPatchPcmStream extends PcmStream {
           }
           var6 = stackIn_4_0;
           if (CurveTextureFilter.field_D == 0) {
-            var8 = CellularNoiseTextureFilter.a(480, var12, (byte) 79, or.field_n, oc.field_s);
+            var8 = CellularNoiseTextureFilter.a(480, var12, (byte) 79, RotationQuaternion.field_n, oc.field_s);
             var9 = 3 + var8;
             MusicPatch.field_y = new String[var9];
             ClientException.field_f = new int[var9];
@@ -354,7 +354,7 @@ final class MusicPatchPcmStream extends PcmStream {
             }
             rc.field_c = new int[2];
             for (var10 = 0; var8 > var10; var10++) {
-              MusicPatch.field_y[var10] = or.field_n[var10];
+              MusicPatch.field_y[var10] = RotationQuaternion.field_n[var10];
             }
             MusicPatch.field_y[var9 - 3] = "";
             MusicPatch.field_y[var9 - 2] = var6;
@@ -367,7 +367,7 @@ final class MusicPatchPcmStream extends PcmStream {
             if (CurveTextureFilter.field_D != 1) {
               throw new IllegalArgumentException();
             }
-            var8 = CellularNoiseTextureFilter.a(480, var12, (byte) 99, or.field_n, oc.field_s);
+            var8 = CellularNoiseTextureFilter.a(480, var12, (byte) 99, RotationQuaternion.field_n, oc.field_s);
             var9 = 2 + var8;
             MusicPatch.field_y = new String[var9];
             ClientException.field_f = new int[var9];
@@ -376,7 +376,7 @@ final class MusicPatchPcmStream extends PcmStream {
             }
             rc.field_c = new int[1];
             for (var10 = 0; var8 > var10; var10++) {
-              MusicPatch.field_y[var10] = or.field_n[var10];
+              MusicPatch.field_y[var10] = RotationQuaternion.field_n[var10];
             }
             MusicPatch.field_y[-2 + var9] = "";
             MusicPatch.field_y[-1 + var9] = ValidationStatusIcon.field_N;

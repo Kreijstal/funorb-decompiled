@@ -121,14 +121,14 @@ final class en {
         try {
           var9 = (CharSequence) ((Object) param0);
           if (!BlastDebrisModel.isValidPlayerName((byte) 126, var9)) {
-            stackIn_3_0 = or.field_a;
+            stackIn_3_0 = RotationQuaternion.field_a;
             return stackIn_3_0;
           }
           if (BirthDateValidationStatus.field_d != 2) {
             stackIn_7_0 = DiskCacheWorker.field_n;
             return stackIn_7_0;
           }
-          var8 = or.a(90, param2);
+          var8 = RotationQuaternion.findIgnoredPlayerByName(90, param2);
           if (var8 == null) {
             stackIn_11_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, jp.field_R, -114);
             return stackIn_11_0;

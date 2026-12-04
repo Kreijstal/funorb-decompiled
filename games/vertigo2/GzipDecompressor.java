@@ -12,7 +12,7 @@ final class GzipDecompressor {
     final static void clearMultiplayerSessionUi(boolean param0) {
         RuntimeException var1 = null;
         int var2 = 0;
-        bs var3 = null;
+        LobbyPlayerRow var3 = null;
         RuntimeException decompiledCaughtException = null;
         var2 = Vertigo2.field_L ? 1 : 0;
         try {
@@ -29,18 +29,18 @@ final class GzipDecompressor {
             CachedMaterialTextureSource.field_p = null;
           }
           LobbyConnectionState.field_b = null;
-          if (null != kq.field_Rb) {
-            kq.field_Rb.clear(0);
-            kq.field_Rb = null;
+          if (null != ContextMenuWidget.field_Rb) {
+            ContextMenuWidget.field_Rb.clear(0);
+            ContextMenuWidget.field_Rb = null;
           }
           ToggleButton.field_I = null;
           if (null == GameShell.field_l) {
             return;
           }
-          var3 = (bs) (GameShell.field_l.first(29));
+          var3 = (LobbyPlayerRow) (GameShell.field_l.first(29));
           while (var3 != null) {
             var3.unlinkSecondary(-123);
-            var3 = (bs) (GameShell.field_l.next((byte) -60));
+            var3 = (LobbyPlayerRow) (GameShell.field_l.next((byte) -60));
           }
           GameShell.field_l = null;
           return;
@@ -71,7 +71,7 @@ final class GzipDecompressor {
         if (param0 != -15922) {
           return (QuickChatParameterType[]) null;
         }
-        return new QuickChatParameterType[]{g.field_f, EmailFormatValidator.field_o, gi.field_t, ti.field_b, RangeMaskTextureFilter.field_H, kk.field_e, ValidatedTextField.field_Y, WhirlpoolHasher.field_e, RandomAccessCacheFile.field_g, DelegatingCanvas.field_c, DisplacementTextureFilter.field_y, kq.field_Lb, rp.field_f, CrossPatternTextureFilter.field_B};
+        return new QuickChatParameterType[]{g.field_f, EmailFormatValidator.field_o, gi.field_t, ti.field_b, RangeMaskTextureFilter.field_H, kk.field_e, ValidatedTextField.field_Y, WhirlpoolHasher.field_e, RandomAccessCacheFile.field_g, DelegatingCanvas.field_c, DisplacementTextureFilter.field_y, ContextMenuWidget.field_Lb, rp.field_f, CrossPatternTextureFilter.field_B};
     }
 
     final void decompress(PacketBuffer param0, byte param1, byte[] param2) {

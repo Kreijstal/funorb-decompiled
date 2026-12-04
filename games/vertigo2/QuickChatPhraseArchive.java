@@ -4,7 +4,7 @@
 final class QuickChatPhraseArchive {
     static String field_d;
     static SecondaryNodeHashTable field_g;
-    private lo field_e;
+    private WeightedObjectCache field_e;
     private Archive field_f;
     private Archive field_a;
     static int field_c;
@@ -14,7 +14,7 @@ final class QuickChatPhraseArchive {
         QuickChatPhraseDefinition var3;
         byte[] var4;
         QuickChatPhraseDefinition var3Lifetime1;
-        var3 = (QuickChatPhraseDefinition) (this.field_e.b((long)param1, (byte) 74));
+        var3 = (QuickChatPhraseDefinition) (this.field_e.getAndRefreshRecency((long)param1, (byte) 74));
         if (var3 != null) {
           return var3;
         }
@@ -33,7 +33,7 @@ final class QuickChatPhraseArchive {
         if (32768 <= param1) {
           var3Lifetime1.markLinkedPhrasesAsShared((byte) 93);
         }
-        this.field_e.a((long)param1, var3Lifetime1, (byte) -86);
+        this.field_e.putValue((long)param1, var3Lifetime1, (byte) -86);
         return var3Lifetime1;
     }
 
@@ -58,8 +58,8 @@ final class QuickChatPhraseArchive {
         StandardContentDialog.createGameMenuScreens(NanoFrameTimer.field_e, param0, param0 ^ 82);
         StandardContentDialog.createGameMenuScreens(DiskArchiveRequest.field_G, 6, 86);
         StandardContentDialog.createGameMenuScreens(ir.field_e, 8, param0 ^ 126);
-        StandardContentDialog.createGameMenuScreens(aa.field_Jb, 13, 80);
-        if (!mm.b(-12942)) {
+        StandardContentDialog.createGameMenuScreens(QuickChatMenu.field_Jb, 13, 80);
+        if (!HighscoreAndChatSupport.b(-12942)) {
           StandardContentDialog.createGameMenuScreens(PauseMenuResources.field_c, 18, 127);
         }
     }
@@ -83,7 +83,7 @@ final class QuickChatPhraseArchive {
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
-        this.field_e = new lo(64);
+        this.field_e = new WeightedObjectCache(64);
         try {
           this.field_f = param1;
           this.field_a = param2;
@@ -129,12 +129,12 @@ final class QuickChatPhraseArchive {
           MouseWheelInput.field_g = new PcmStreamMixer();
           DomainValidationStatus.field_a = param1 * 1000 / param0;
           mh.field_d.setRootStream(MouseWheelInput.field_g);
-          qc.field_v = param6;
-          qc.field_v.setMasterVolume(-82, AlternateAccountNameLoginRequest.field_k);
+          WeightedCacheEntry.field_v = param6;
+          WeightedCacheEntry.field_v.setMasterVolume(-82, AlternateAccountNameLoginRequest.field_k);
           if (param5 != 18246) {
             field_c = 51;
           }
-          MatchResultsRequest.field_r.setRootStream(qc.field_v);
+          MatchResultsRequest.field_r.setRootStream(WeightedCacheEntry.field_v);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "jn.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + (param7 != null ? "{...}" : "null") + ')');
         }
@@ -144,7 +144,7 @@ final class QuickChatPhraseArchive {
         if (param1 != -4765) {
           return;
         }
-        or.field_c = param0;
+        RotationQuaternion.field_c = param0;
         GrayscaleTintTextureFilter.field_E = param2;
     }
 

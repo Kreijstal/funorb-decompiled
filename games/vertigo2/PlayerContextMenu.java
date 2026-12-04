@@ -15,7 +15,7 @@ final class PlayerContextMenu {
     static String field_f;
     static String field_b;
     private String field_e;
-    kq field_n;
+    ContextMenuWidget field_n;
     String field_k;
 
     final void addPlayerContactActions(int[] param0, int param1, byte param2) {
@@ -39,31 +39,31 @@ final class PlayerContextMenu {
             var6 = UiWidget.b(this.field_k, 100) ? 1 : 0;
             if (var5 == null &&
               var6 == 0) {
-              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, LobbyAndRasterUtilities.field_e, 69), 4, 0);
-              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, BitPacketBuffer.field_x, 103), 6, 0);
+              this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, LobbyAndRasterUtilities.field_e, 69), 4, 0);
+              this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, BitPacketBuffer.field_x, 103), 6, 0);
               if (param0 != null &&
                 param1 != 2 &&
                 !MusicPatchNode.field_r) {
                 this.field_g = param0;
-                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, DomainValidationStatus.field_b, -124), 19, 0);
+                this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, DomainValidationStatus.field_b, -124), 19, 0);
               }
             }
             if (var5 != null) {
-              if (!ak.a(-89, this.field_k) &&
+              if (!DualLinkNodeDeque.isActivePrivateChatRecipient(-89, this.field_k) &&
                 !MusicPatchNode.field_r) {
                 if (!hj.field_b) {
-                  this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, YawTransformConfiguration.field_b, -116), 8, 0);
+                  this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, YawTransformConfiguration.field_b, -116), 8, 0);
                 }
-                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, hh.field_d, 76), 18, 0);
+                this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, hh.field_d, 76), 18, 0);
                 if (param0 != null) {
                   this.field_g = param0;
-                  this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, DomainValidationStatus.field_b, -128), 19, 0);
+                  this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, DomainValidationStatus.field_b, -128), 19, 0);
                 }
               }
-              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, ProgressDialog.field_X, -115), 5, 0);
+              this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, ProgressDialog.field_X, -115), 5, 0);
             }
             if (var6 != 0) {
-              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, RangeMaskTextureFilter.field_J, -121), 7, 0);
+              this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, RangeMaskTextureFilter.field_J, -121), 7, 0);
             }
           }
           var4_int = -4 / ((param2 + 17) / 33);
@@ -105,7 +105,7 @@ final class PlayerContextMenu {
                   this.field_j = 36;
                   return;
                 }
-                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
+                this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
                 if (param0 != 2) {
                   this.field_j = 36;
                   return;
@@ -120,7 +120,7 @@ final class PlayerContextMenu {
                   }
                   return;
                 }
-                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
+                this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
                 if (param0 != 2) {
                   this.field_j = 36;
                   return;
@@ -128,7 +128,7 @@ final class PlayerContextMenu {
                 return;
               }
               if (!var5.field_kc) {
-                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, AccountFormValue.field_a, -117), 2, 0);
+                this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, AccountFormValue.field_a, -117), 2, 0);
                 if (!var5.field_qc) {
                   if (param0 != 2) {
                     this.field_j = 36;
@@ -136,7 +136,7 @@ final class PlayerContextMenu {
                   }
                   return;
                 }
-                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
+                this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
                 if (param0 != 2) {
                   this.field_j = 36;
                   return;
@@ -144,7 +144,7 @@ final class PlayerContextMenu {
                 return;
               }
               if (var5.field_dc) {
-                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, AccountFormValue.field_a, -117), 2, 0);
+                this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, AccountFormValue.field_a, -117), 2, 0);
                 if (!var5.field_qc) {
                   if (param0 != 2) {
                     this.field_j = 36;
@@ -152,7 +152,7 @@ final class PlayerContextMenu {
                   }
                   return;
                 }
-                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
+                this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
                 if (param0 != 2) {
                   this.field_j = 36;
                   return;
@@ -166,14 +166,14 @@ final class PlayerContextMenu {
                 }
                 return;
               }
-              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
+              this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
               if (param0 != 2) {
                 this.field_j = 36;
                 return;
               }
               return;
             }
-            this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, kq.field_Ub, -123), 2, 0);
+            this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, ContextMenuWidget.field_Ub, -123), 2, 0);
             if (!var5.field_qc) {
               if (param0 != 2) {
                 this.field_j = 36;
@@ -181,15 +181,15 @@ final class PlayerContextMenu {
               }
               return;
             }
-            this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
+            this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, StripedProgressWidget.field_L, param0 ^ -114), 3, 0);
             if (param0 != 2) {
               this.field_j = 36;
               return;
             }
             return;
           }
-          this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, DateInputWidget.field_G, 87), 2, param0 - 2);
-          this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, aq.field_b, -124), 3, 0);
+          this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, DateInputWidget.field_G, 87), 2, param0 - 2);
+          this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, aq.field_b, -124), 3, 0);
           if (param0 != 2) {
             this.field_j = 36;
             return;
@@ -208,7 +208,7 @@ final class PlayerContextMenu {
           this.field_o != RadialSelectorWidget.field_N) {
           var3 = this.getTargetDisplayName(true);
           String var2 = var3;
-          this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, PlayerContextMenuResources.field_c, -121), 17, 0);
+          this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, PlayerContextMenuResources.field_c, -121), 17, 0);
         }
         if (param0 == -24634) {
           return;
@@ -229,21 +229,21 @@ final class PlayerContextMenu {
           this.field_c = param1.field_s;
           if (param1.field_s == 0) {
             if (TileTextureFilter.field_B == 0) {
-              this.field_n.a(jk.field_a, 12, 0);
+              this.field_n.addTextMenuAction(jk.field_a, 12, 0);
             }
-            this.field_n.a(on.field_d, 13, 0);
+            this.field_n.addTextMenuAction(on.field_d, 13, 0);
           }
           if (param1.field_s == 1) {
             if (ConfirmedEmailAvailabilityValidator.field_p == 0) {
-              this.field_n.a(ng.field_b, 12, 0);
+              this.field_n.addTextMenuAction(ng.field_b, 12, 0);
             }
-            this.field_n.a(ResizableModalDialog.field_P, 13, 0);
+            this.field_n.addTextMenuAction(ResizableModalDialog.field_P, 13, 0);
           }
           if (param1.field_s == 2) {
             if (mf.field_b == 0) {
-              this.field_n.a(gm.field_b, 12, 0);
+              this.field_n.addTextMenuAction(gm.field_b, 12, 0);
             }
-            this.field_n.a(LobbyAndChatMessages.field_d, 13, 0);
+            this.field_n.addTextMenuAction(LobbyAndChatMessages.field_d, 13, 0);
           }
           if (param0) {
             return;
@@ -344,7 +344,7 @@ final class PlayerContextMenu {
         boolean discarded$1 = false;
         boolean discarded$2 = false;
         boolean discarded$3 = false;
-        int var6 = this.field_n.a(false, param1);
+        int var6 = this.field_n.updateAndPollMenuAction(false, param1);
         if (var6 == -2) {
           return false;
         }
@@ -355,7 +355,7 @@ final class PlayerContextMenu {
           discarded$3 = this.handleReportPlayerAction(59, var6, param3);
           return true;
         }
-        this.field_n = (kq) null;
+        this.field_n = (ContextMenuWidget) null;
         boolean discarded$4 = this.dispatchPlayerRoomAction(var6, param0, (byte) 41);
         boolean discarded$5 = this.dispatchPlayerContactAction(param2, var6, 0);
         boolean discarded$6 = this.dispatchChatContextAction(param2, var6, (byte) 110);
@@ -369,7 +369,7 @@ final class PlayerContextMenu {
           if (this.field_n == null) {
             return false;
           }
-          if (this.field_n.b((byte) 81)) {
+          if (this.field_n.handleMenuDismissal((byte) 81)) {
             return true;
           }
           return false;
@@ -377,7 +377,7 @@ final class PlayerContextMenu {
         if (this.field_n == null) {
           return false;
         }
-        if (this.field_n.b((byte) 81)) {
+        if (this.field_n.handleMenuDismissal((byte) 81)) {
           return true;
         }
         return false;
@@ -478,10 +478,10 @@ final class PlayerContextMenu {
     }
 
     final void addPlayerRoomActions(int param0, boolean param1) {
-        bs var4;
+        LobbyPlayerRow var4;
         String var5;
         int var6;
-        bs var7;
+        LobbyPlayerRow var7;
         var6 = Vertigo2.field_L ? 1 : 0;
         if (this.field_k == null) {
           if (param0 == 0) {
@@ -516,10 +516,10 @@ final class PlayerContextMenu {
         var5 = this.getTargetDisplayName(true);
         if (var4 != null) {
           if (!BezierTexturePrimitive.field_j.field_kc) {
-            this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, CampaignScoreSubmission.field_s, -126), 1, 0);
+            this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, CampaignScoreSubmission.field_s, -126), 1, 0);
           } else {
             if (BezierTexturePrimitive.field_j.field_Yb >= 0) {
-              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, CampaignScoreSubmission.field_s, -126), 1, 0);
+              this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, CampaignScoreSubmission.field_s, -126), 1, 0);
             }
           }
         } else {
@@ -527,16 +527,16 @@ final class PlayerContextMenu {
             BezierTexturePrimitive.field_j.field_vc &&
             BezierTexturePrimitive.field_j.field_Qb < BezierTexturePrimitive.field_j.field_uc) {
             if (var7.field_Yb) {
-              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, LobbyPreviewResources.field_a, param0 ^ -118), 1, 0);
+              this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, LobbyPreviewResources.field_a, param0 ^ -118), 1, 0);
             } else {
               if (!param1) {
-                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, pp.field_v, -118), 0, 0);
+                this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, IncomingPlayerInputBatch.field_v, -118), 0, 0);
               } else {
                 if (!var7.field_Ob) {
-                  this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, pp.field_v, -118), 0, 0);
+                  this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, IncomingPlayerInputBatch.field_v, -118), 0, 0);
                 } else {
-                  this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, ConstantColorTextureFilter.field_y, param0 ^ 9), 0, param0 + 0);
-                  this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, MultiplayerRejectionOverlayState.field_a, -7), 1, 0);
+                  this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, ConstantColorTextureFilter.field_y, param0 ^ 9), 0, param0 + 0);
+                  this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, MultiplayerRejectionOverlayState.field_a, -7), 1, 0);
                 }
               }
             }
@@ -572,7 +572,7 @@ final class PlayerContextMenu {
           return true;
         }
         if (param0 == 10) {
-          bs.a(param1, (byte) -47, this.field_j);
+          LobbyPlayerRow.a(param1, (byte) -47, this.field_j);
           return true;
         }
         if (param0 == 15) {
@@ -588,7 +588,7 @@ final class PlayerContextMenu {
 
     PlayerContextMenu(UiPanel param0, long param1, String param2, String param3, int param4, int param5, int[] param6) {
         try {
-          this.field_n = new kq(ViewportSizingController.field_c);
+          this.field_n = new ContextMenuWidget(ViewportSizingController.field_c);
           this.field_l = param0;
           this.field_e = param3;
           this.field_o = param1;

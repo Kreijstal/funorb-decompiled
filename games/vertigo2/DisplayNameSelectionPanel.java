@@ -104,7 +104,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var10 = new LabeledWidgetContainer(20, param0, 120 + param1, 25, param6, false, 120, 3, qc.field_x, 16777215, param2);
+          var10 = new LabeledWidgetContainer(20, param0, 120 + param1, 25, param6, false, 120, 3, WeightedCacheEntry.field_x, 16777215, param2);
           this.addChild((byte) -78, var10);
           var9 = new ValidationStatusWidget(((FieldValidatorProvider) ((Object) param6)).getFieldValidator((byte) -5), param5, 126, param0 + var10.height, param1 - param3, param4);
           var9.field_v = (WidgetEventListener) (this);
@@ -230,7 +230,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetListener) null);
         this.field_H = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(bl.field_N, 0, 0, 0, 0, 16777215, -1, 3, 0, qc.field_x.field_z, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(bl.field_N, 0, 0, 0, 0, 16777215, -1, 3, 0, WeightedCacheEntry.field_x.field_z, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(CachedNoisePermutation.field_v, var1, (WidgetEventListener) null);
         this.field_L = new InteractiveWidget(LinearRemapTextureFilter.field_y, (WidgetEventListener) null);
         this.field_M = new InteractiveWidget(mp.field_c, (WidgetEventListener) null);

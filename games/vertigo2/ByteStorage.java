@@ -124,7 +124,7 @@ abstract class ByteStorage {
           int var8Lifetime1;
           var9 = Vertigo2.field_L ? 1 : 0;
           try {
-            if (null == lo.field_k &&
+            if (null == WeightedObjectCache.field_k &&
               !ce.a((byte) 13, param5)) {
               stackIn_5_0 = -1;
               return stackIn_5_0;
@@ -134,7 +134,7 @@ abstract class ByteStorage {
                 var11 = (String) null;
                 qn.field_y = StripePatternTextureFilter.createLoginCredentials(param2, (String) null, (byte) -7, false, tn.field_p);
               } else {
-                qn.field_y = kq.createLoginCredentialsFromText(false, param2, param0 ^ -24430, param3);
+                qn.field_y = ContextMenuWidget.createLoginCredentialsFromText(false, param2, param0 ^ -24430, param3);
               }
               uh.field_Wb.position = 0;
               uh.field_Wb.writeByte(14, -47);
@@ -200,7 +200,7 @@ abstract class ByteStorage {
                 g.a(param0 ^ 24429);
               }
               stackIn_41_0 = ((var7 & 16) != 0);
-              lo.field_i = stackIn_41_0;
+              WeightedObjectCache.field_i = stackIn_41_0;
               if (!param5) {
                 stackIn_46_0 = ((var7 & 8) != 0);
                 MusicPatchNode.field_r = stackIn_46_0;
@@ -286,7 +286,7 @@ abstract class ByteStorage {
               stackIn_93_0 = lc.field_f;
               return stackIn_93_0;
             }
-            if (lo.field_k == null) {
+            if (WeightedObjectCache.field_k == null) {
               if (LobbyAndLoginResources.field_d) {
                 if (30000L < DraggableWidgetContainer.getElapsedConnectionMillis(false)) {
                   nk.field_Kb = ChatPacketAndOverlaySupport.field_m;

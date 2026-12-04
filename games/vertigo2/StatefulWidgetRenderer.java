@@ -157,7 +157,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
               if ((1 << LobbyAndRasterUtilities.field_d.field_B | LobbyAndRasterUtilities.field_d.field_h) == -1 + (1 << LobbyAndRasterUtilities.field_d.field_D.field_z)) {
                 RichTextLayout.field_q[12] = GameShell.field_B;
               } else {
-                RichTextLayout.field_q[12] = oq.field_H;
+                RichTextLayout.field_q[12] = StrongCacheEntry.field_H;
               }
             } else {
               RichTextLayout.field_q[12] = LevelSimulation.field_H;

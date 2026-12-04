@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bs extends UiPanel {
+final class LobbyPlayerRow extends UiPanel {
     int field_Kb;
     int field_Ib;
     UiPanel field_Lb;
@@ -31,7 +31,7 @@ final class bs extends UiPanel {
         return !this.isSecondaryLinked(param0 - 109) ? true : false;
     }
 
-    bs(String param0, String param1, long param2) {
+    LobbyPlayerRow(String param0, String param1, long param2) {
         super(0L, (UiPanel) null);
         CharSequence var6 = null;
         try {
@@ -45,7 +45,7 @@ final class bs extends UiPanel {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void fillClippedBorderedRectangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var7_int = 0;
         int var8 = 0;
         int var9 = 0;
@@ -93,7 +93,7 @@ final class bs extends UiPanel {
         }
     }
 
-    final boolean a(bs param0, boolean param1) {
+    final boolean comesBeforeLobbyPlayer(LobbyPlayerRow param0, boolean param1) {
         RuntimeException var3 = null;
         int stackIn_5_0 = 0;
         int stackIn_8_1 = 0;
@@ -149,20 +149,20 @@ final class bs extends UiPanel {
     public static void clearSharedPanelAndLabels(byte param0) {
         field_Xb = null;
         if (param0 < 62) {
-          bs.a((byte) 14);
+          LobbyPlayerRow.renderStartupLogoGlow((byte) 14);
         }
         field_Vb = null;
         field_ac = null;
     }
 
-    final static void a(byte param0) {
+    final static void renderStartupLogoGlow(byte param0) {
         Sprite var1 = null;
         Sprite var2 = null;
         int var3 = 0;
         int var4 = Vertigo2.field_L ? 1 : 0;
         try {
           if (param0 != -12) {
-            bs.clearSharedPanelAndLabels((byte) 18);
+            LobbyPlayerRow.clearSharedPanelAndLabels((byte) 18);
           }
           var1 = new Sprite(540, 140);
           TextLineMetrics.bindSpriteAsRasterTarget(var1, (byte) -94);
@@ -183,7 +183,7 @@ final class bs extends UiPanel {
         }
     }
 
-    final static void a(Archive param0, int param1) {
+    final static void initializeSocialListPanels(Archive param0, int param1) {
         UiPanel var3 = null;
         UiPanel var4 = null;
         try {
@@ -215,11 +215,11 @@ final class bs extends UiPanel {
         }
     }
 
-    final void a(int param0, String param1, String param2) {
+    final void setLobbyPlayerNames(int param0, String param1, String param2) {
         CharSequence var5 = null;
         try {
           if (param0 != 1) {
-            bs.a(6, (byte) -63, 124);
+            LobbyPlayerRow.a(6, (byte) -63, 124);
           }
           this.field_Wb = param1;
           this.field_bc = param2;

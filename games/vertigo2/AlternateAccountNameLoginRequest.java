@@ -46,7 +46,7 @@ final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
           } else {
             stackIn_3_3 = param0.field_q;
           }
-          oq.a((ScrollableWidgetPane) (stackIn_2_0), stackIn_2_1, stackIn_2_2, stackIn_3_3, param0.field_l, (int[]) null, param0.field_e, param0.field_b, param0.field_a);
+          StrongCacheEntry.a((ScrollableWidgetPane) (stackIn_2_0), stackIn_2_1, stackIn_2_2, stackIn_3_3, param0.field_l, (int[]) null, param0.field_e, param0.field_b, param0.field_a);
           if (param0.field_s == 0 &&
             !ja.a(param1 ^ -32193) &&
             BezierTexturePrimitive.field_j == null &&
@@ -54,11 +54,11 @@ final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
             if (!hj.field_b) {
               var5 = un.field_Lb;
               var6 = ToggleButton.field_K;
-              var5.field_n.a(var6, 14, param1 ^ 32192);
+              var5.field_n.addTextMenuAction(var6, 14, param1 ^ 32192);
             }
             var7 = un.field_Lb;
             var8 = MatchResultsRequest.field_x;
-            var7.field_n.a(var8, 20, 0);
+            var7.field_n.addTextMenuAction(var8, 20, 0);
           }
           if (param0.field_s == 1 &&
             !ja.a(-1) &&
@@ -67,11 +67,11 @@ final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
             if (!hj.field_b) {
               var9 = un.field_Lb;
               var10 = WeaveTextureFilter.field_D;
-              var9.field_n.a(var10, 14, 0);
+              var9.field_n.addTextMenuAction(var10, 14, 0);
             }
             var11 = un.field_Lb;
             var12 = ja.field_g;
-            var11.field_n.a(var12, 20, 0);
+            var11.field_n.addTextMenuAction(var12, 20, 0);
           }
           if (param1 != 32192) {
             return;
@@ -84,7 +84,7 @@ final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
           var13 = un.field_Lb;
           var3 = ModalDialogHost.field_N;
           var4 = MultiplayerLobbyState.field_e;
-          var13.field_n.c(0, var4, -1220, var3, 0);
+          var13.field_n.layoutPopupAtAnchor(0, var4, -1220, var3, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -560,7 +560,7 @@ final class HuffmanCodec {
             stackIn_14_2 = null;
             stackIn_14_3 = null;
             stackIn_14_4 = LineTexturePrimitive.field_h.getCodeBase();
-            stackIn_14_5 = new StringBuilder().append("clienterror.ws?c=").append(oq.field_I).append("&u=");
+            stackIn_14_5 = new StringBuilder().append("clienterror.ws?c=").append(StrongCacheEntry.field_I).append("&u=");
             if (AccountNameLoginRequest.field_f != null) {
               stackIn_15_2 = null;
               stackIn_15_3 = null;

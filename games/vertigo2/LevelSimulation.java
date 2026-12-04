@@ -946,7 +946,7 @@ final class LevelSimulation {
                           }
                         } else {
                           if (PacketBuffer.field_q) {
-                            bs.a(11, (byte) -47, 0);
+                            LobbyPlayerRow.a(11, (byte) -47, 0);
                           }
                         }
                       }

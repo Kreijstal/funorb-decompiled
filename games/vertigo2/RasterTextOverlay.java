@@ -428,7 +428,7 @@ final class RasterTextOverlay {
         try {
           var14 = param2.getSubmittedText(param0);
           var8 = param6.getSubmittedText(param0);
-          if (lo.field_k == null &&
+          if (WeightedObjectCache.field_k == null &&
             !ce.a((byte) 116, false)) {
             stackIn_5_0 = -1;
             return stackIn_5_0;
@@ -550,7 +550,7 @@ final class RasterTextOverlay {
             stackIn_55_0 = lc.field_f;
             return stackIn_55_0;
           }
-          if (null == lo.field_k) {
+          if (null == WeightedObjectCache.field_k) {
             if (LobbyAndLoginResources.field_d) {
               if (DraggableWidgetContainer.getElapsedConnectionMillis(false) <= 30000L) {
                 nk.field_Kb = BirthDateValidationStatus.field_c;

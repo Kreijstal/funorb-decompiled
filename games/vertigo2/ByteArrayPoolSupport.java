@@ -96,14 +96,14 @@ final class ByteArrayPoolSupport {
 
     final static void a(byte param0) {
         RuntimeException decompiledCaughtException = null;
-        bs var1 = null;
+        LobbyPlayerRow var1 = null;
         uh var1_ref = null;
         RuntimeException var1_ref2 = null;
         int var2 = 0;
-        bs var1Lifetime1;
+        LobbyPlayerRow var1Lifetime1;
         var2 = Vertigo2.field_L ? 1 : 0;
         try {
-          var1 = (bs) (AccountRegistrationPanel.field_J.beginBackward((byte) 100));
+          var1 = (LobbyPlayerRow) (AccountRegistrationPanel.field_J.beginBackward((byte) 100));
           while (var1 != null) {
             if (var1.field_Ub > 0) {
               var1.field_Ub = var1.field_Ub - 1;
@@ -114,7 +114,7 @@ final class ByteArrayPoolSupport {
                 }
               }
             }
-            var1 = (bs) (AccountRegistrationPanel.field_J.nextBackward(103));
+            var1 = (LobbyPlayerRow) (AccountRegistrationPanel.field_J.nextBackward(103));
           }
           if (param0 != -59) {
             field_a = (String) null;
@@ -132,10 +132,10 @@ final class ByteArrayPoolSupport {
             }
             var1_ref = (uh) (CachedMaterialTextureSource.field_p.nextBackward(47));
           }
-          var1Lifetime1 = (bs) (kq.field_Rb.beginBackward((byte) 100));
+          var1Lifetime1 = (LobbyPlayerRow) (ContextMenuWidget.field_Rb.beginBackward((byte) 100));
           while (var1Lifetime1 != null) {
             if (var1Lifetime1.field_Ub <= 0) {
-              var1Lifetime1 = (bs) (kq.field_Rb.nextBackward(38));
+              var1Lifetime1 = (LobbyPlayerRow) (ContextMenuWidget.field_Rb.nextBackward(38));
               continue;
             }
             var1Lifetime1.field_Ub = var1Lifetime1.field_Ub - 1;
@@ -145,7 +145,7 @@ final class ByteArrayPoolSupport {
                 var1Lifetime1.unlink(2);
               }
             }
-            var1Lifetime1 = (bs) (kq.field_Rb.nextBackward(38));
+            var1Lifetime1 = (LobbyPlayerRow) (ContextMenuWidget.field_Rb.nextBackward(38));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

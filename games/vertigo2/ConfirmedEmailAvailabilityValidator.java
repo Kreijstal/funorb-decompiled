@@ -59,7 +59,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     }
 
     final BirthDateValidationStatus getValidationStatus(int param0, String param1) {
-        bk var3 = null;
+        AccountTextValidationRequest var3 = null;
         RuntimeException var3_ref = null;
         BirthDateValidationStatus stackIn_2_0 = null;
         BirthDateValidationStatus stackIn_7_0 = null;
@@ -75,12 +75,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           if (!param1.equals(this.field_n)) {
             var3 = SocketConnector.a(param1, false);
-            if (!var3.a((byte) -100)) {
+            if (!var3.isValidationComplete((byte) -100)) {
               stackIn_7_0 = SharedPanelAndClientSettingsResources.field_c;
               return stackIn_7_0;
             }
             this.field_n = param1;
-            this.field_r = var3.c((byte) -119);
+            this.field_r = var3.isValidationAccepted((byte) -119);
           }
           if (!this.field_r) {
             stackIn_12_0 = ir.field_a;

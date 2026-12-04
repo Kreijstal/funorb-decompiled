@@ -120,7 +120,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           if (param1 < 45) {
             discarded$1 = this.canSubmitRegistration(115);
           }
-          var6 = new LabeledWidgetContainer(20, param4, param3 + 120, 25, param2, false, 120, 3, qc.field_x, 16777215, param0);
+          var6 = new LabeledWidgetContainer(20, param4, param3 + 120, 25, param2, false, 120, 3, WeightedCacheEntry.field_x, 16777215, param0);
           this.addChild((byte) 107, var6);
           stackIn_3_0 = var6.height;
           return stackIn_3_0;
@@ -162,7 +162,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
             var8 = (String) null;
             discarded$1 = this.addLabeledFieldWithValidationMessage(107, -127, -24, (UiWidget) null, (String) null, -91, (String) null);
           }
-          var9 = new LabeledWidgetContainer(20, param3, 120 + param1, 25, param2, false, 120, 3, qc.field_x, 16777215, param0);
+          var9 = new LabeledWidgetContainer(20, param3, 120 + param1, 25, param2, false, 120, 3, WeightedCacheEntry.field_x, 16777215, param0);
           this.addChild((byte) -75, var9);
           var7 = new ValidationStatusIcon(((FieldValidatorProvider) ((Object) param2)).getFieldValidator((byte) -5));
           this.addChild((byte) 79, var7);
@@ -319,7 +319,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_I = new InteractiveWidget(DiskArchiveRequest.field_K, (WidgetEventListener) null);
         this.field_O = new InteractiveWidget(ChatPanelAndBackButtonResources.field_a, (WidgetEventListener) null);
         this.field_H.field_q = BlastDebrisBatch.field_d;
-        this.field_F.field_q = ak.field_f;
+        this.field_F.field_q = DualLinkNodeDeque.field_f;
         this.field_L.field_q = BirthDateValidator.field_i;
         this.field_U.field_q = dl.field_c;
         this.field_Q.field_q = jk.field_c;
@@ -354,7 +354,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.width - 90, 25, this.field_R, true, -120 + this.width, 5, bl.field_N, 11579568, FullscreenNoticeType.field_d);
         this.addChild((byte) 88, var4);
         var3 = var3 + var4.height;
-        DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(qc.field_x, 0, 0, 0, 0, 16777215, -1, 0, 0, qc.field_x.field_z, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(WeightedCacheEntry.field_x, 0, 0, 0, 0, 16777215, -1, 0, 0, WeightedCacheEntry.field_x.field_z, -1, 2147483647, true);
         this.field_N = new RichTextWidget(var2, var5);
         this.field_N.field_q = "";
         this.field_N.setHotspotTooltip(0, 0, fm.field_c);
@@ -383,7 +383,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         var2.position = var2.position + 1;
         int var3 = var2.position;
         var2.writeByte(2, 87);
-        var2.writeBytes(0, -10140, qc.field_w, qc.field_w.length);
+        var2.writeBytes(0, -10140, WeightedCacheEntry.field_w, WeightedCacheEntry.field_w.length);
         var2.writeByte(ua.field_a, 103);
         if (param0 < -76) {
           var2.writeByte(FractalNoiseTextureFilter.field_y, 106);
@@ -473,7 +473,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var10 = new LabeledWidgetContainer(20, param1, param5 + 120, 25, param3, false, 120, 3, qc.field_x, 16777215, param6);
+          var10 = new LabeledWidgetContainer(20, param1, param5 + 120, 25, param3, false, 120, 3, WeightedCacheEntry.field_x, 16777215, param6);
           this.addChild((byte) -30, var10);
           var9 = new ValidationStatusWidget(((FieldValidatorProvider) ((Object) param3)).getFieldValidator((byte) -5), param4, 126, param1 + var10.height, param5 + 50, param2);
           var9.field_v = (WidgetEventListener) (this);

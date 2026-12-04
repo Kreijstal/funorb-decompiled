@@ -48,7 +48,7 @@ final class AnimationFrameSet extends DualLinkNode {
           var17 = new PacketBuffer(var29);
           var17.position = 1;
           var6 = var17.readUnsignedShort((byte) -11);
-          var2 = var2 != 0 & hd.field_b.tryLoadFlatFile(var6, (byte) -124) ? 1 : 0;
+          var2 = var2 != 0 & OutgoingPlayerInputQueue.field_b.tryLoadFlatFile(var6, (byte) -124) ? 1 : 0;
           var14++;
         }
         if (param0 < 68) {
@@ -78,7 +78,7 @@ final class AnimationFrameSet extends DualLinkNode {
             break;
           }
           if (var10 == null) {
-            var10 = new AnimationSkeleton(var9, hd.field_b.getFlatFile(true, var9));
+            var10 = new AnimationSkeleton(var9, OutgoingPlayerInputQueue.field_b.getFlatFile(true, var9));
             var3.addFirst((IntrusiveNode) (var10), false);
           }
           this.field_t[var30[var6Lifetime1]] = new AnimationFrame(var31, (AnimationSkeleton) (var10));

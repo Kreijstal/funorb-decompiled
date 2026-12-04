@@ -131,7 +131,7 @@ final class cb extends UiPanel {
             stackIn_8_1 = !(this.field_Ob.field_V);
             stackIn_7_0.field_V = stackIn_8_1;
           }
-          for (var3 = 0; var3 < kq.field_Jb; var3++) {
+          for (var3 = 0; var3 < ContextMenuWidget.field_Jb; var3++) {
             if (this.field_Qb[var3] != null) {
               stackIn_16_0 = this.field_Qb[var3];
               stackIn_17_1 = !(this.field_Mb.length() <= 0);
@@ -303,8 +303,8 @@ final class cb extends UiPanel {
             this.field_Nb.addChildWidget(var28[1], 125);
             var28[2] = new UiPanel(0L, (UiPanel) null);
             this.field_Nb.addChildWidget(var28[2], 126);
-            this.field_Qb = new UiPanel[kq.field_Jb];
-            for (var16 = 0; var16 < kq.field_Jb; var16++) {
+            this.field_Qb = new UiPanel[ContextMenuWidget.field_Jb];
+            for (var16 = 0; var16 < ContextMenuWidget.field_Jb; var16++) {
               if (AchievementLabelsAndKeyboardState.field_c[var16] != null) {
                 this.field_Qb[var16] = new UiPanel(0L, param10, AchievementLabelsAndKeyboardState.field_c[var16]);
                 this.field_Qb[var16].field_O = 0;
@@ -331,7 +331,7 @@ final class cb extends UiPanel {
             if (var17Lifetime3 > var16Lifetime2) {
               var16Lifetime2 = var17Lifetime3;
             }
-            for (var17Lifetime4 = 0; kq.field_Jb > var17Lifetime4; var17Lifetime4++) {
+            for (var17Lifetime4 = 0; ContextMenuWidget.field_Jb > var17Lifetime4; var17Lifetime4++) {
               if (null != this.field_Qb[var17Lifetime4]) {
                 var18 = this.field_Qb[var17Lifetime4].measurePreferredWidth(-21391);
                 if (var18 > var16Lifetime2) {

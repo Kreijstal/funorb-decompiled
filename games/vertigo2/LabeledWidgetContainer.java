@@ -256,22 +256,22 @@ final class LabeledWidgetContainer extends WidgetWrapper {
           }
           if (2 <= rc.field_a.length) {
             if (param2) {
-              stackIn_44_0 = (-1 != np.field_Ob) ? 1 : 0;
+              stackIn_44_0 = (-1 != QuickChatHelpPanel.field_Ob) ? 1 : 0;
             } else {
               stackIn_44_0 = 0;
             }
             var6Lifetime1 = stackIn_44_0;
             if (var6Lifetime1 != 0) {
-              var7 = np.field_Ob;
-              for (var8_int = 0; qc.field_w.length > var8_int; var8_int++) {
-                qc.field_w[var8_int] = (byte) 0;
+              var7 = QuickChatHelpPanel.field_Ob;
+              for (var8_int = 0; WeightedCacheEntry.field_w.length > var8_int; var8_int++) {
+                WeightedCacheEntry.field_w[var8_int] = (byte) 0;
               }
-              qc.field_w[var7 / 8] = (byte)om.bitwiseOr((int) qc.field_w[var7 / 8], 1 << var7 % 8);
+              WeightedCacheEntry.field_w[var7 / 8] = (byte)om.bitwiseOr((int) WeightedCacheEntry.field_w[var7 / 8], 1 << var7 % 8);
             }
             stackIn_52_0 = (!param2) ? 0 : -1;
             for (var7 = stackIn_52_0; rc.field_a.length > var7; var7++) {
               if (var6Lifetime1 != 0) {
-                stackIn_60_0 = (var7 != np.field_Ob) ? 1 : 0;
+                stackIn_60_0 = (var7 != QuickChatHelpPanel.field_Ob) ? 1 : 0;
               } else {
                 stackIn_60_0 = 0;
               }
@@ -281,11 +281,11 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                 if (param2) {
                   if (var6Lifetime1 == 0) {
                     if (var7 == -1) {
-                      for (var9 = 0; var9 < qc.field_w.length; var9++) {
-                        qc.field_w[var9] = (byte) 0;
+                      for (var9 = 0; var9 < WeightedCacheEntry.field_w.length; var9++) {
+                        WeightedCacheEntry.field_w[var9] = (byte) 0;
                       }
                     } else {
-                      qc.field_w[var7 / 8] = (byte)ArchiveNetworkClient.bitwiseXor((int) qc.field_w[var7 / 8], 1 << PlayerContextMenu.bitwiseAnd(var7, 7));
+                      WeightedCacheEntry.field_w[var7 / 8] = (byte)ArchiveNetworkClient.bitwiseXor((int) WeightedCacheEntry.field_w[var7 / 8], 1 << PlayerContextMenu.bitwiseAnd(var7, 7));
                     }
                   }
                 } else {
@@ -303,12 +303,12 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                     dupTemp$0 = field_S[1][1 + var7];
                     stackIn_88_0 = dupTemp$0;
                     stackIn_88_1 = dupTemp$0.field_V;
-                    stackIn_89_2 = ((qc.field_w[var9 / 8] & 1 << (7 & var9)) == 0);
+                    stackIn_89_2 = ((WeightedCacheEntry.field_w[var9 / 8] & 1 << (7 & var9)) == 0);
                     stackIn_88_0.field_V = stackIn_88_1 & stackIn_89_2;
                   }
                 } else {
                   stackIn_80_0 = field_S[1][var7 + 1];
-                  stackIn_80_1 = ~(qc.field_w[var7 / 8] & 1 << (var7 & 7));
+                  stackIn_80_1 = ~(WeightedCacheEntry.field_w[var7 / 8] & 1 << (var7 & 7));
                   stackIn_80_2 = -1;
                   stackIn_83_1 = (stackIn_80_1 != stackIn_80_2);
                   stackIn_80_0.field_V = stackIn_83_1;
@@ -618,7 +618,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                     }
                   }
                   if (var23 != 0) {
-                    var21 = qc.field_u + (String) (var22);
+                    var21 = WeightedCacheEntry.field_u + (String) (var22);
                   } else {
                     var21 = Vertigo2.substituteIndexedPlaceholders(new String[]{(String) (var22)}, ir.field_b, -124);
                   }

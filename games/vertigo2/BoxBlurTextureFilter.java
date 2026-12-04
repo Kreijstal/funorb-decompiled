@@ -214,7 +214,7 @@ final class BoxBlurTextureFilter extends TextureOperator {
           }
           var1_intLifetime1 = -12 % ((28 - param0) / 55);
           for (var2 = 0; 32 > var2; var2++) {
-            hd.field_d[var2] = 0L;
+            OutgoingPlayerInputQueue.field_d[var2] = 0L;
           }
           ChatPacketAndOverlaySupport.field_n = 0;
         } catch (RuntimeException runtimeException) {

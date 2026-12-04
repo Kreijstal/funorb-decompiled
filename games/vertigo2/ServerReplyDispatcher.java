@@ -50,7 +50,7 @@ final class ServerReplyDispatcher {
             return;
           }
           if (1 != var2) {
-            HuffmanCodec.reportClientError((Throwable) null, "A1: " + or.a(122), 0);
+            HuffmanCodec.reportClientError((Throwable) null, "A1: " + RotationQuaternion.formatIncomingPacketDiagnostics(122), 0);
             TileTextureFilter.b((byte) 117);
             return;
           }

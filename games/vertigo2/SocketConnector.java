@@ -129,10 +129,10 @@ abstract class SocketConnector {
 
     abstract java.net.Socket openSocket(int param0) throws IOException;
 
-    final static bk a(String param0, boolean param1) {
+    final static AccountTextValidationRequest a(String param0, boolean param1) {
         RuntimeException var2 = null;
         String var3 = null;
-        bk stackIn_6_0 = null;
+        AccountTextValidationRequest stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -142,9 +142,9 @@ abstract class SocketConnector {
             var3 = (String) null;
             SocketConnector.a((String) null, true);
           }
-          if (DisplayMode.field_c.a((byte) -82) &&
-            !param0.equals(DisplayMode.field_c.d((byte) 105))) {
-            DisplayMode.field_c = qc.a(0, param0);
+          if (DisplayMode.field_c.isValidationComplete((byte) -82) &&
+            !param0.equals(DisplayMode.field_c.getValidationText((byte) 105))) {
+            DisplayMode.field_c = WeightedCacheEntry.createAccountTextValidation(0, param0);
           }
           stackIn_6_0 = DisplayMode.field_c;
           return stackIn_6_0;

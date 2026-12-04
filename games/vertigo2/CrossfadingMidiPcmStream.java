@@ -481,11 +481,11 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               var6 = uc.measureSelectedFontTextWidth(mn.field_q[var3_int], true, false);
               var7 = -(var6 >> 1) + CanvasInputAndViewportState.field_c;
               var4 = var4 + MusicPatch.field_z;
-              if (MusicPatchNode.containsPointInRectangle(GameShell.field_z + (qc.field_z << 1), var4, param0, param2, (byte) 17, var7 - MusicPatchEnvelope.field_l, (MusicPatchEnvelope.field_l << 1) + var6)) {
+              if (MusicPatchNode.containsPointInRectangle(GameShell.field_z + (WeightedCacheEntry.field_z << 1), var4, param0, param2, (byte) 17, var7 - MusicPatchEnvelope.field_l, (MusicPatchEnvelope.field_l << 1) + var6)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }
-              var4 = var4 + (GameShell.field_z + ((qc.field_z << 1) + MusicPatch.field_z));
+              var4 = var4 + (GameShell.field_z + ((WeightedCacheEntry.field_z << 1) + MusicPatch.field_z));
             }
             var3_int++;
           }

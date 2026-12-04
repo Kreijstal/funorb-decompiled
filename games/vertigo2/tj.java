@@ -74,13 +74,13 @@ final class tj {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, ScrollableWidgetPane param2, bs param3, boolean param4, int param5, int param6) {
+    final static void a(int param0, int param1, ScrollableWidgetPane param2, LobbyPlayerRow param3, boolean param4, int param5, int param6) {
         RuntimeException var7 = null;
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
-        bs var12 = null;
+        LobbyPlayerRow var12 = null;
         PlayerContextMenu var13 = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -89,7 +89,7 @@ final class tj {
         String stackIn_9_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          oq.a(param2, -1, 4462, -1, param3.field_Wb, (int[]) null, param3, param3.field_Pb, param3.field_bc);
+          StrongCacheEntry.a(param2, -1, 4462, -1, param3.field_Wb, (int[]) null, param3, param3.field_Pb, param3.field_bc);
           un.field_Lb.addPlayerRoomActions(0, true);
           un.field_Lb.addPlayerContactActions((int[]) null, 0, (byte) -79);
           un.field_Lb.addReportPlayerAction(-24634);
@@ -98,12 +98,12 @@ final class tj {
           var9 = param6;
           var10 = param5;
           var11 = param1;
-          var13.field_n.c(var11, var9, -1220, var8, var10);
+          var13.field_n.layoutPopupAtAnchor(var11, var9, -1220, var8, var10);
           if (!param4) {
             return;
           }
-          var12 = (bs) null;
-          tj.a(57, -125, (ScrollableWidgetPane) null, (bs) null, true, 20, -118);
+          var12 = (LobbyPlayerRow) null;
+          tj.a(57, -125, (ScrollableWidgetPane) null, (LobbyPlayerRow) null, true, 20, -118);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

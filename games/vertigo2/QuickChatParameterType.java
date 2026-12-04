@@ -74,23 +74,23 @@ final class QuickChatParameterType {
         String var13 = null;
         PlayerContextMenu var14 = null;
         try {
-          oq.a(CachedArchiveSource.field_v, -1, 4462, param1.a((byte) -38), (String) null, (int[]) null, param1, 0L, (String) null);
+          StrongCacheEntry.a(CachedArchiveSource.field_v, -1, 4462, param1.a((byte) -38), (String) null, (int[]) null, param1, 0L, (String) null);
           if (param1.field_kc && (param1.field_xc == 2 ||
             !(HashNoiseTextureFilter.field_z < 2))) {
             var8 = un.field_Lb;
             var9 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, AccountServiceResult.field_g, param0 - 243);
-            var8.field_n.a(var9, 10, param0 - 117);
+            var8.field_n.addTextMenuAction(var9, 10, param0 - 117);
           }
           un.field_Lb.addLobbyRoomActions(param0 ^ 119);
           if (param3) {
             if (ValidatedTextField.field_Q == un.field_Lb.field_j) {
               var12 = un.field_Lb;
               var13 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, be.field_s, param0 ^ 60);
-              var12.field_n.a(var13, 16, 0);
+              var12.field_n.addTextMenuAction(var13, 16, 0);
             } else {
               var10 = un.field_Lb;
               var11 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, PlayerContextMenuResources.field_f, -113);
-              var10.field_n.a(var11, 15, 0);
+              var10.field_n.addTextMenuAction(var11, 15, 0);
             }
           }
           var14 = un.field_Lb;
@@ -99,7 +99,7 @@ final class QuickChatParameterType {
           }
           var5 = ModalDialogHost.field_N;
           var6 = MultiplayerLobbyState.field_e;
-          var14.field_n.c(0, var6, -1220, var5, 0);
+          var14.field_n.layoutPopupAtAnchor(0, var6, -1220, var5, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -130,7 +130,7 @@ final class QuickChatParameterType {
             BirthDateChatEnableForm.i(113);
           }
           mh.a(param4, (byte) -73, param6);
-          pp.a(param3 ^ -21953, param4, param0);
+          IncomingPlayerInputBatch.processAbuseReportDialogResult(param3 ^ -21953, param4, param0);
           param4 = false;
         }
         if (param3 != 21911) {

@@ -197,7 +197,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -121, "INSTRUCTIONS_CONTROLS");
                 if (null != var2) {
-                  pp.field_w = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  IncomingPlayerInputBatch.field_w = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -37, "INSTRUCTIONS_INGAMECONTROLS");
                 if (null != var2) {
@@ -213,51 +213,51 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -71, "instructions_block_names,0");
                 if (null != var2) {
-                  aa.field_Sb[0] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  QuickChatMenu.field_Sb[0] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -16, "instructions_block_names,1");
                 if (null != var2) {
-                  aa.field_Sb[1] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  QuickChatMenu.field_Sb[1] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -75, "instructions_block_names,2");
                 if (null != var2) {
-                  aa.field_Sb[2] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  QuickChatMenu.field_Sb[2] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -40, "instructions_block_names,3");
                 if (null != var2) {
-                  aa.field_Sb[3] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  QuickChatMenu.field_Sb[3] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -9, "instructions_block_names,4");
                 if (null != var2) {
-                  aa.field_Sb[4] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  QuickChatMenu.field_Sb[4] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -68, "instructions_block_names,5");
                 if (var2 != null) {
-                  aa.field_Sb[5] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  QuickChatMenu.field_Sb[5] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -13, "instructions_block_names,6");
                 if (null != var2) {
-                  aa.field_Sb[6] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  QuickChatMenu.field_Sb[6] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -79, "instructions_block_names,7");
                 if (var2 != null) {
-                  aa.field_Sb[7] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  QuickChatMenu.field_Sb[7] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -66, "instructions_block_names,8");
                 if (var2 != null) {
-                  aa.field_Sb[8] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  QuickChatMenu.field_Sb[8] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -37, "instructions_block_names,9");
                 if (null != var2) {
-                  aa.field_Sb[9] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  QuickChatMenu.field_Sb[9] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -113, "instructions_block_names,10");
                 if (var2 != null) {
-                  aa.field_Sb[10] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  QuickChatMenu.field_Sb[10] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -115, "instructions_block_names,11");
                 if (var2 != null) {
-                  aa.field_Sb[11] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  QuickChatMenu.field_Sb[11] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -126, "instructions_block_descriptions,0");
                 if (var2 != null) {
@@ -1244,7 +1244,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -50, "YOUWONDEATHMATCH");
                 if (var2 != null) {
-                  or.field_l = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  RotationQuaternion.field_l = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -20, "YOULOSTDEATHMATCH");
                 if (null != var2) {
@@ -1264,7 +1264,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -21, "SCORESXTOY_DEATHMATCH");
                 if (null != var2) {
-                  hd.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  OutgoingPlayerInputQueue.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -22, "YOUFINISHEDCOOP");
                 if (var2 != null) {
@@ -1304,7 +1304,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -96, "STATS_SPECTATORTIMETAKEN");
                 if (null != var2) {
-                  bs.field_Vb = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  LobbyPlayerRow.field_Vb = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -31, "SECONDS");
                 if (var2 != null) {
@@ -1420,7 +1420,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -29, "TIMEATTACK_PREVIOUSBESTTIME");
                 if (var2 != null) {
-                  or.field_g = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  RotationQuaternion.field_g = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -14, "TIMEATTACK_MINUS");
                 if (null != var2) {
@@ -1428,7 +1428,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -42, "TIMEATTACK_NEWMEDAL");
                 if (null != var2) {
-                  hd.field_h = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  OutgoingPlayerInputQueue.field_h = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -104, "TIMEATTACK_TOTALTIME");
                 if (var2 != null) {

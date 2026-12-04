@@ -6,7 +6,7 @@ final class DisplayMode {
     int field_e;
     int field_g;
     int field_b;
-    static bk field_c;
+    static AccountTextValidationRequest field_c;
     static int field_d;
     int field_a;
 

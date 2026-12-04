@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oq extends qc {
+final class StrongCacheEntry extends WeightedCacheEntry {
     static String field_H;
     static byte[] field_G;
     private Object field_J;
@@ -10,7 +10,7 @@ final class oq extends qc {
     static String field_D;
     static int field_I;
 
-    oq(Object param0, int param1) {
+    StrongCacheEntry(Object param0, int param1) {
         super(param1);
         try {
           this.field_J = param0;
@@ -23,14 +23,14 @@ final class oq extends qc {
         DialogMessagePane.b(-14, 4);
         if (!param0) {
           CharSequence[] var2 = (CharSequence[]) null;
-          oq.concatenateTextSegments((CharSequence[]) null, 95);
+          StrongCacheEntry.concatenateTextSegments((CharSequence[]) null, 95);
         }
     }
 
     final static void a(ScrollableWidgetPane param0, int param1, int param2, int param3, String param4, int[] param5, UiPanel param6, long param7, String param8) {
         try {
           if (param2 != 4462) {
-            oq.a(-92, 42, (byte) 11, 8, -120);
+            StrongCacheEntry.a(-92, 42, (byte) 11, 8, -120);
           }
           AlphaWidgetContainer.field_M = param0;
           un.field_Lb = new PlayerContextMenu(param6, param7, param8, param4, param3, param1, param5);
@@ -112,7 +112,7 @@ final class oq extends qc {
         }
     }
 
-    final Object a(byte param0) {
+    final Object getCachedValue(byte param0) {
         if (param0 != 121) {
           field_D = (String) null;
           return this.field_J;
@@ -168,7 +168,7 @@ final class oq extends qc {
         }
     }
 
-    final boolean i(int param0) {
+    final boolean isSoftReference(int param0) {
         if (param0 != 0) {
           return false;
         }

@@ -37,7 +37,7 @@ final class on {
           if (param10 != 24) {
             on.a((byte) 31, -11);
           }
-          hd.field_f = param0;
+          OutgoingPlayerInputQueue.field_f = param0;
           oc.field_s = param15;
           DiskCacheWorker.a(param17, param3, param4, param18, (byte) 89);
           aq.a(param12, (byte) -122, param19, param9);
@@ -113,7 +113,7 @@ final class on {
           var5.field_o = param0;
           var5.field_p = param4;
           ModelAnimationPlayer.field_i.addFirst(var5, false);
-          mm.a(param1, var5, (byte) 108);
+          HighscoreAndChatSupport.writeHighscoreQuery(param1, var5, (byte) 108);
           return var5;
         }
         return (LeaderboardRequest) null;

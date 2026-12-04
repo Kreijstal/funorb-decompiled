@@ -56,11 +56,11 @@ final class ClampTextureFilter extends TextureOperator {
         return var3;
     }
 
-    final static bs findLobbyPlayerRowById(long param0, byte param1) {
+    final static LobbyPlayerRow findLobbyPlayerRowById(long param0, byte param1) {
         if (param1 < 80) {
-          return (bs) null;
+          return (LobbyPlayerRow) null;
         }
-        return (bs) (ToggleButton.field_I.get(3661, param0));
+        return (LobbyPlayerRow) (ToggleButton.field_I.get(3661, param0));
     }
 
     final int[][] getColorRow(int param0, int param1) {
@@ -245,7 +245,7 @@ final class ClampTextureFilter extends TextureOperator {
               param2 <= 105) {
               var4 = args;
               vj.updateDisplayNameSuggestions((byte) -76, var4);
-              MatchingFieldValidator.field_p = oq.createAccountSuggestionsResult(param3 - 11, args);
+              MatchingFieldValidator.field_p = StrongCacheEntry.createAccountSuggestionsResult(param3 - 11, args);
             } else {
               MatchingFieldValidator.field_p = HashNoiseTextureFilter.createAccountErrorResult(param2, true, param1);
             }

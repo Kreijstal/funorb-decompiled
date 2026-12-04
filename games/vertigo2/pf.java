@@ -169,18 +169,18 @@ final class pf {
                 !var7.field_Ob.field_pb) {
                 if (var7.field_tb != 0) {
                   var16 = var7.field_Mb;
-                  oq.a(ExternalTextureFilter.field_D.field_Lb, -1, 4462, -1, (String) null, (int[]) null, var7, 0L, var16);
+                  StrongCacheEntry.a(ExternalTextureFilter.field_D.field_Lb, -1, 4462, -1, (String) null, (int[]) null, var7, 0L, var16);
                   if (var7.field_Lb != null &&
-                    !ak.a(76, un.field_Lb.field_k) &&
+                    !DualLinkNodeDeque.isActivePrivateChatRecipient(76, un.field_Lb.field_k) &&
                     !MusicPatchNode.field_r) {
                     if (!hj.field_b) {
                       var17 = un.field_Lb;
                       var18 = Vertigo2.substituteIndexedPlaceholders(new String[]{var16}, YawTransformConfiguration.field_b, -23);
-                      var17.field_n.a(var18, 8, 0);
+                      var17.field_n.addTextMenuAction(var18, 8, 0);
                     }
                     var17Lifetime1 = un.field_Lb;
                     var18Lifetime1 = Vertigo2.substituteIndexedPlaceholders(new String[]{var16}, hh.field_d, 19);
-                    var17Lifetime1.field_n.a(var18Lifetime1, 18, 0);
+                    var17Lifetime1.field_n.addTextMenuAction(var18Lifetime1, 18, 0);
                   }
                   var5 = var7;
                 } else if (var7.field_Jb.field_pb &&

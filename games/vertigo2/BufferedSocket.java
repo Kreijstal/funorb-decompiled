@@ -213,7 +213,7 @@ final class BufferedSocket implements Runnable {
     }
 
     final static void a(byte param0, boolean param1) {
-        ak.a(false, param1, 3);
+        DualLinkNodeDeque.showLoginPanel(false, param1, 3);
         if (param0 != 52) {
           BufferedSocket.openClientResourceArchive(-23, -49);
         }

@@ -101,7 +101,7 @@ final class ClientException extends RuntimeException {
         int var11_int = 0;
         Object var11 = null;
         int var12 = 0;
-        bs var13 = null;
+        LobbyPlayerRow var13 = null;
         int var14 = 0;
         UiPanel var15 = null;
         UiPanel var16 = null;
@@ -196,7 +196,7 @@ final class ClientException extends RuntimeException {
           var12 = 58 % ((param0 + 19) / 46);
           var10 = param1.field_Nb.field_M;
           var11 = null;
-          var13 = (bs) (var10.beginBackward((byte) 100));
+          var13 = (LobbyPlayerRow) (var10.beginBackward((byte) 100));
           while (var13 != null) {
             var14 = 0;
             if (null == var13.field_M) {
@@ -288,7 +288,7 @@ final class ClientException extends RuntimeException {
                   if (var13.field_Ob) {
                     var13.field_Sb.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, StripedProgressWidget.field_N, -114);
                     var13.field_Tb.field_S = ImageProducerRasterBuffer.field_k;
-                    var13.field_Lb.field_S = bs.field_ac;
+                    var13.field_Lb.field_S = LobbyPlayerRow.field_ac;
                   } else {
                     var13.field_Tb.field_S = ti.field_a;
                   }
@@ -377,7 +377,7 @@ final class ClientException extends RuntimeException {
             var11 = var13;
             if (var13.field_G) {
               if (var13.k(15)) {
-                var13 = (bs) (var10.nextBackward(84));
+                var13 = (LobbyPlayerRow) (var10.nextBackward(84));
                 continue;
               }
               var25Lifetime2 = null;
@@ -422,7 +422,7 @@ final class ClientException extends RuntimeException {
                   if (var13.field_Mb < var7) {
                     var26_int = var7 - var13.field_Mb;
                     if (1 == var26_int) {
-                      var25Lifetime2 = ak.field_c;
+                      var25Lifetime2 = DualLinkNodeDeque.field_c;
                     }
                     var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{null, Integer.toString(var26_int)}, DelegatingCanvas.field_d, -116);
                   } else {
@@ -527,7 +527,7 @@ final class ClientException extends RuntimeException {
                 NumericDateInputWidget.field_S = (String) (var25Lifetime2);
               }
             }
-            var13 = (bs) (var10.nextBackward(84));
+            var13 = (LobbyPlayerRow) (var10.nextBackward(84));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

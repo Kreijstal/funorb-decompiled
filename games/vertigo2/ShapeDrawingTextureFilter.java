@@ -44,11 +44,11 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
         }
         if (this.field_v.field_c) {
           var4 = StripedProgressWidget.field_M;
-          var5 = aa.field_Vb;
+          var5 = QuickChatMenu.field_Vb;
           var29 = new int[var5][var4];
           var30 = this.field_v.a(0);
           this.renderTexturePrimitives(17989, var29);
-          for (var8 = 0; var8 < aa.field_Vb; var8++) {
+          for (var8 = 0; var8 < QuickChatMenu.field_Vb; var8++) {
             var32 = var29[var8];
             var31 = var30[var8];
             var11 = var31[0];
@@ -154,7 +154,7 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
             field_A = (Model) null;
           }
           var3_int = StripedProgressWidget.field_M;
-          var4 = aa.field_Vb;
+          var4 = QuickChatMenu.field_Vb;
           RetryAndFullscreenState.setSoftwareRasterTarget(0, param1);
           WavePatternTextureFilter.a(CrossfadingMidiPcmStream.field_x, 0, TileTextureFilter.field_z, 0, (byte) -16);
           if (this.field_z != null) {

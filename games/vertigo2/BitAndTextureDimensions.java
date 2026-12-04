@@ -49,7 +49,7 @@ final class BitAndTextureDimensions {
             StripedProgressWidget.field_M = param2;
             ExternalTextureFilter.field_y = param2 * 32;
           }
-          if (aa.field_Vb == param1) {
+          if (QuickChatMenu.field_Vb == param1) {
             return;
           }
           if (param1 != StripedProgressWidget.field_M) {
@@ -63,7 +63,7 @@ final class BitAndTextureDimensions {
           } else {
             HorizontalGradientTextureFilter.field_y = DialogMessagePane.field_O;
           }
-          aa.field_Vb = param1;
+          QuickChatMenu.field_Vb = param1;
           CrossfadingMidiPcmStream.field_x = -1 + param1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

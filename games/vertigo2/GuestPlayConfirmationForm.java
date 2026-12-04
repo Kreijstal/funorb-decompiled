@@ -115,7 +115,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
     }
 
     final static boolean a(int[] param0, String param1, byte param2, int param3, long param4) {
-        aa var6 = null;
+        QuickChatMenu var6 = null;
         RuntimeException var6_ref = null;
         CharSequence var7 = null;
         RuntimeException stackIn_12_0 = null;
@@ -165,7 +165,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
     final void drawWidget(boolean param0, int param1, int param2, int param3) {
         int var5 = this.x + param2;
         int var6 = this.y + param3;
-        qc.field_x.drawParagraph(kl.field_Jb, var5 + 20, var6 + 20, -40 + this.width, -50 + this.height, 16777215, -1, 1, 0, qc.field_x.field_z);
+        WeightedCacheEntry.field_x.drawParagraph(kl.field_Jb, var5 + 20, var6 + 20, -40 + this.width, -50 + this.height, 16777215, -1, 1, 0, WeightedCacheEntry.field_x.field_z);
         super.drawWidget(param0, param1, param2, param3);
     }
 

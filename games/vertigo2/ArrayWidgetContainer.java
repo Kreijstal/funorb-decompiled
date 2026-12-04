@@ -263,8 +263,8 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
               }
             }
           }
-          if (qc.field_v != null) {
-            stackIn_19_0 = qc.field_v.isMidiReady(-26083);
+          if (WeightedCacheEntry.field_v != null) {
+            stackIn_19_0 = WeightedCacheEntry.field_v.isMidiReady(-26083);
             if (stackIn_19_0) {
               return;
             }

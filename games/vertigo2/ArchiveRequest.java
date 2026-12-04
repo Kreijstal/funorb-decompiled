@@ -62,7 +62,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           if (param2 != 14) {
             return null;
           }
-          stackIn_30_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, bk.field_b, -115);
+          stackIn_30_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, AccountTextValidationRequest.field_b, -115);
           return stackIn_30_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

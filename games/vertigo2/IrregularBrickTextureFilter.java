@@ -321,8 +321,8 @@ final class IrregularBrickTextureFilter extends TextureOperator {
           var13 = 0;
           var14 = this.field_D * StripedProgressWidget.field_M >> 12;
           var15 = this.field_y * StripedProgressWidget.field_M >> 12;
-          var16 = aa.field_Vb * this.field_C >> 12;
-          var17 = aa.field_Vb * this.field_L >> 12;
+          var16 = QuickChatMenu.field_Vb * this.field_C >> 12;
+          var17 = QuickChatMenu.field_Vb * this.field_L >> 12;
           if (var17 <= 1) {
             return var46[param0];
           }
@@ -405,8 +405,8 @@ final class IrregularBrickTextureFilter extends TextureOperator {
               }
               var22 = 0;
             }
-            if (aa.field_Vb < var22 + var24) {
-              var24 = aa.field_Vb - var22;
+            if (QuickChatMenu.field_Vb < var22 + var24) {
+              var24 = QuickChatMenu.field_Vb - var22;
             } else {
               var10 = 0;
             }

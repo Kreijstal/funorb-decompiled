@@ -29,7 +29,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
             return stackIn_2_0;
           }
           var4 = this.field_h.getYear(false);
-          var5 = hd.b(false);
+          var5 = OutgoingPlayerInputQueue.getCurrentYear(false);
           if (var4 < 1890) {
             stackIn_6_0 = ir.field_a;
             return stackIn_6_0;
@@ -119,7 +119,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           var2_int = this.field_h.getDay(-32410);
           var3 = this.field_h.getMonthIndex(0);
           var4 = this.field_h.getYear(false);
-          var5 = hd.b(false);
+          var5 = OutgoingPlayerInputQueue.getCurrentYear(false);
           if (1890 <= var4 &&
             var4 <= -3 + var5) {
             if (BitmapFontAndDateSupport.isValidDayOfMonth(-4151, var3, var2_int, var4)) {

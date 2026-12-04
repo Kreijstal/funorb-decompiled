@@ -130,11 +130,11 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static aa a(UiPanel param0, UiPanel param1, QuickChatCategoryDefinition param2, int param3, UiPanel param4) {
+    final static QuickChatMenu a(UiPanel param0, UiPanel param1, QuickChatCategoryDefinition param2, int param3, UiPanel param4) {
         int var14 = 0;
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;
-        aa stackIn_27_0 = null;
+        QuickChatMenu stackIn_27_0 = null;
         RuntimeException stackIn_30_0 = null;
         StringBuilder stackIn_30_1 = null;
         String stackIn_31_2 = null;
@@ -152,7 +152,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         String[] var8 = null;
         char[] var9 = null;
         int[] var10 = null;
-        aa[] var11 = null;
+        QuickChatMenu[] var11 = null;
         int var12 = 0;
         QuickChatCategoryDefinition var13_ref_ud = null;
         int var13 = 0;
@@ -189,7 +189,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var20 = new int[var7];
           var18 = var20;
           var10 = var18;
-          var11 = new aa[var7];
+          var11 = new QuickChatMenu[var7];
           if (null != param2.field_C) {
             for (var12 = 0; var12 < param2.field_C.length; var12++) {
               var13_ref_ud = QuickChatAndAccountResources.field_d.getQuickChatCategory(param2.field_C[var12], true);
@@ -222,7 +222,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               }
             }
           }
-          stackIn_27_0 = new aa(0L, param0, param4, param1, var11, var20, var8, var21);
+          stackIn_27_0 = new QuickChatMenu(0L, param0, param4, param1, var11, var20, var8, var21);
           return stackIn_27_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -345,13 +345,13 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             if (256 != param0) {
               stackIn_15_0 = var6;
               if (this.field_ib) {
-                stackIn_16_1 = bk.field_d;
+                stackIn_16_1 = AccountTextValidationRequest.field_d;
               } else {
                 stackIn_16_1 = CanvasInputAndMusicPatchSupport.field_f;
               }
               ((DialogMessagePane) (Object) stackIn_15_0).addActionButton(stackIn_16_1, -1, -60);
             } else {
-              var6.addListenerButton(bk.field_d, (WidgetEventListener) (this), -109);
+              var6.addListenerButton(AccountTextValidationRequest.field_d, (WidgetEventListener) (this), -109);
             }
           } else {
             var6.addActionButton(HslAdjustmentTextureFilter.field_A, 11, -66);

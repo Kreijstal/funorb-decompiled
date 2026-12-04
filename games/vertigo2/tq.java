@@ -88,9 +88,9 @@ final class tq {
 
     final static void a(byte param0) {
         int stackIn_47_0 = 0;
-        bs stackIn_53_0 = null;
+        LobbyPlayerRow stackIn_53_0 = null;
         boolean stackIn_54_1 = false;
-        bs stackIn_102_0 = null;
+        LobbyPlayerRow stackIn_102_0 = null;
         boolean stackIn_103_1 = false;
         RuntimeException decompiledCaughtException = null;
         BitPacketBuffer var1 = null;
@@ -98,19 +98,19 @@ final class tq {
         int var2 = 0;
         int var3 = 0;
         long var3_long = 0L;
-        bs var3_ref_bs = null;
+        LobbyPlayerRow var3_ref_bs = null;
         uh var4 = null;
         int var4_int = 0;
         int var5 = 0;
         uh var6 = null;
-        bs var7 = null;
+        LobbyPlayerRow var7 = null;
         int var8 = 0;
-        bs var8_ref_bs = null;
+        LobbyPlayerRow var8_ref_bs = null;
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
         uh var13 = null;
-        bs var14 = null;
+        LobbyPlayerRow var14 = null;
         uh var15 = null;
         Object var16 = null;
         Object var17 = null;
@@ -119,19 +119,19 @@ final class tq {
         String var19 = null;
         String var20 = null;
         String var21 = null;
-        bs var22 = null;
-        bs var23 = null;
+        LobbyPlayerRow var22 = null;
+        LobbyPlayerRow var23 = null;
         uh var24 = null;
-        bs var25 = null;
+        LobbyPlayerRow var25 = null;
         String var26 = null;
         String var27 = null;
-        bs var28 = null;
-        bs var29 = null;
+        LobbyPlayerRow var28 = null;
+        LobbyPlayerRow var29 = null;
         Object var30 = null;
         uh var31 = null;
         uh var32 = null;
-        bs var33 = null;
-        bs var3_ref_bsLifetime1;
+        LobbyPlayerRow var33 = null;
+        LobbyPlayerRow var3_ref_bsLifetime1;
         int var3Lifetime1;
         int var3Lifetime2;
         int var3Lifetime3;
@@ -171,10 +171,10 @@ final class tq {
               var9 = stackIn_47_0;
               if (var22 != null) {
                 if (var9 != 0) {
-                  var22.a(1, var21, var20);
+                  var22.setLobbyPlayerNames(1, var21, var20);
                 }
               } else {
-                var8_ref_bs = new bs(var20, var21, var3_long);
+                var8_ref_bs = new LobbyPlayerRow(var20, var21, var3_long);
                 GameShell.field_l.put(var8_ref_bs, var3_long, 61);
               }
               var8_ref_bs.field_Jb = gk.correctedCurrentTimeMillis(53) - (long)((PacketBuffer) ((Object) var1)).readInt(true);
@@ -210,11 +210,11 @@ final class tq {
               return;
             }
             if (var2 == 7) {
-              var33 = (bs) (AccountRegistrationPanel.field_J.beginBackward((byte) 100));
+              var33 = (LobbyPlayerRow) (AccountRegistrationPanel.field_J.beginBackward((byte) 100));
               while (var33 != null) {
                 var33.unlink(2);
                 var33.unlinkSecondary(param0 - 59);
-                var33 = (bs) (AccountRegistrationPanel.field_J.nextBackward(88));
+                var33 = (LobbyPlayerRow) (AccountRegistrationPanel.field_J.nextBackward(88));
               }
               kk.field_j = 0;
               return;
@@ -285,7 +285,7 @@ final class tq {
                     var27 = ((PacketBuffer) ((Object) var1)).readString(128);
                     var7 = ClampTextureFilter.findLobbyPlayerRowById(var3_longLifetime2, (byte) 89);
                     if (var7 == null) {
-                      var7 = new bs(var26, var27, var3_longLifetime2);
+                      var7 = new LobbyPlayerRow(var26, var27, var3_longLifetime2);
                       ToggleButton.field_I.put(var7, var3_longLifetime2, param0 - 1);
                       BezierTexturePrimitive.field_j.field_Qb = BezierTexturePrimitive.field_j.field_Qb + 1;
                     }
@@ -297,7 +297,7 @@ final class tq {
                     var7.field_Mb = var8 >> 1;
                     var7.field_Ib = ((PacketBuffer) ((Object) var1)).readUnsignedByte(-11);
                     var7.field_Kb = ((PacketBuffer) ((Object) var1)).readUnsignedByte(-11);
-                    kq.field_Rb.addFirst(var7, false);
+                    ContextMenuWidget.field_Rb.addFirst(var7, false);
                     return;
                   }
                   if (var2 == 19) {
@@ -340,7 +340,7 @@ final class tq {
                     RadialSelectorWidget.field_N = ((PacketBuffer) ((Object) var1)).readLong(param0 ^ 31078);
                     return;
                   }
-                  HuffmanCodec.reportClientError((Throwable) null, "L1: " + or.a(param0 + 181), 0);
+                  HuffmanCodec.reportClientError((Throwable) null, "L1: " + RotationQuaternion.formatIncomingPacketDiagnostics(param0 + 181), 0);
                   TileTextureFilter.b((byte) -115);
                   return;
                 }
@@ -392,13 +392,13 @@ final class tq {
             }
             return;
           }
-          var3_ref_bs = (bs) (kq.field_Rb.beginBackward((byte) 100));
+          var3_ref_bs = (LobbyPlayerRow) (ContextMenuWidget.field_Rb.beginBackward((byte) 100));
           while (var3_ref_bs != null) {
             var3_ref_bs.unlink(2);
             var3_ref_bs.unlinkSecondary(-117);
-            var3_ref_bs = (bs) (kq.field_Rb.nextBackward(param0 + 181));
+            var3_ref_bs = (LobbyPlayerRow) (ContextMenuWidget.field_Rb.nextBackward(param0 + 181));
           }
-          var3_ref_bsLifetime1 = (bs) (GameShell.field_l.first(-128));
+          var3_ref_bsLifetime1 = (LobbyPlayerRow) (GameShell.field_l.first(-128));
           while (var3_ref_bsLifetime1 != null) {
             if (var3_ref_bsLifetime1.field_Yb ||
               var3_ref_bsLifetime1.field_Ob) {
@@ -409,7 +409,7 @@ final class tq {
               var3_ref_bsLifetime1.field_Yb = false;
               NetworkArchiveRequest.a((byte) 77, var3_ref_bsLifetime1);
             }
-            var3_ref_bsLifetime1 = (bs) (GameShell.field_l.next((byte) -60));
+            var3_ref_bsLifetime1 = (LobbyPlayerRow) (GameShell.field_l.next((byte) -60));
           }
           if (var2 == 1 &&
             BezierTexturePrimitive.field_j != null) {
@@ -437,8 +437,8 @@ final class tq {
             return;
           }
           qn.field_q = true;
-          for (var3Lifetime2 = 0; qc.field_w.length > var3Lifetime2; var3Lifetime2++) {
-            qc.field_w[var3Lifetime2] = ((PacketBuffer) ((Object) var1)).readSignedByte(114);
+          for (var3Lifetime2 = 0; WeightedCacheEntry.field_w.length > var3Lifetime2; var3Lifetime2++) {
+            WeightedCacheEntry.field_w[var3Lifetime2] = ((PacketBuffer) ((Object) var1)).readSignedByte(114);
           }
           ua.field_a = ((PacketBuffer) ((Object) var1)).readUnsignedByte(-11);
           FractalNoiseTextureFilter.field_y = ((PacketBuffer) ((Object) var1)).readUnsignedByte(param0 ^ 75);
@@ -460,7 +460,7 @@ final class tq {
           String var2 = (String) null;
           tq.drawStartupProgressBar((java.awt.Color) null, false, (String) null, (byte) 8, 11);
         }
-        ak.a(true, true, 3);
+        DualLinkNodeDeque.showLoginPanel(true, true, 3);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -586,7 +586,7 @@ final class tq {
           }
           if (var2 != null) {
             var3 = (CharSequence) ((Object) var2);
-            if (kq.encodeBase37AccountName((byte) 123, var3) != 0L) {
+            if (ContextMenuWidget.encodeBase37AccountName((byte) 123, var3) != 0L) {
               return;
             }
           }

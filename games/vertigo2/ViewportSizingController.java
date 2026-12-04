@@ -17,7 +17,7 @@ final class ViewportSizingController {
     private int field_u;
     private int field_f;
     private boolean field_b;
-    static kq field_c;
+    static ContextMenuWidget field_c;
     private int field_d;
     private int field_m;
     private int field_p;
@@ -50,10 +50,10 @@ final class ViewportSizingController {
           return;
         }
         if (this.field_r > op.field_c) {
-          bk.field_f = (-op.field_c + this.field_r) / 2;
+          AccountTextValidationRequest.field_f = (-op.field_c + this.field_r) / 2;
         } else {
           if (0 < this.field_r) {
-            bk.field_f = 0;
+            AccountTextValidationRequest.field_f = 0;
           }
         }
         if (op.field_c == this.field_j &&
@@ -180,7 +180,7 @@ final class ViewportSizingController {
         this.field_n = param1;
         this.field_r = param2;
         if (param0 != 5) {
-          field_c = (kq) null;
+          field_c = (ContextMenuWidget) null;
         }
     }
 
@@ -237,7 +237,7 @@ final class ViewportSizingController {
                   if (this.field_r <= 0) {
                     return;
                   }
-                  bk.field_f = (-op.field_c + this.field_r) / 2;
+                  AccountTextValidationRequest.field_f = (-op.field_c + this.field_r) / 2;
                   return;
                 }
                 var3 = (int)((float)var2 / this.field_k);
@@ -275,7 +275,7 @@ final class ViewportSizingController {
         if (this.field_r <= 0) {
           return;
         }
-        bk.field_f = (-op.field_c + this.field_r) / 2;
+        AccountTextValidationRequest.field_f = (-op.field_c + this.field_r) / 2;
     }
 
     final static void setSceneViewportBounds(int param0, byte param1, int param2, int param3, int param4) {

@@ -39,7 +39,7 @@ final class CurveTextureFilter extends TextureOperator {
           }
           var5 = (LeaderboardRequest) (ModelAnimationPlayer.field_i.beginBackward((byte) 100));
           while (var5 != null) {
-            mm.a(param0, var5, (byte) 108);
+            HighscoreAndChatSupport.writeHighscoreQuery(param0, var5, (byte) 108);
             var5 = (LeaderboardRequest) (ModelAnimationPlayer.field_i.nextBackward(125));
           }
           if (!param1) {
@@ -63,7 +63,7 @@ final class CurveTextureFilter extends TextureOperator {
         if (param0 > -85) {
           field_D = -44;
         }
-        if (!DisplayMode.field_c.a((byte) -86)) {
+        if (!DisplayMode.field_c.isValidationComplete((byte) -86)) {
           return CachedArchiveSource.field_u;
         }
         return ArchiveIndex.field_u;

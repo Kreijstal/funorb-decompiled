@@ -9,7 +9,7 @@ final class la {
     static BitmapFont field_a;
     static Archive field_e;
     static String field_c;
-    private ak field_h;
+    private DualLinkNodeDeque field_h;
     private IntrusiveNodeHashTable field_g;
     private int field_j;
 
@@ -18,7 +18,7 @@ final class la {
         if (param1) {
           field_i = (SavedLoginMethod) null;
           if (var4 != null) {
-            this.field_h.a(false, var4);
+            this.field_h.addLast(false, var4);
             return var4;
           }
           return var4;
@@ -26,7 +26,7 @@ final class la {
         if (var4 == null) {
           return var4;
         }
-        this.field_h.a(false, var4);
+        this.field_h.addLast(false, var4);
         return var4;
     }
 
@@ -76,17 +76,17 @@ final class la {
           if (~this.field_j != param0) {
             this.field_j = this.field_j - 1;
           } else {
-            var5 = this.field_h.a(-124);
+            var5 = this.field_h.removeLast(-124);
             var5.unlink(param0 ^ -3);
             var5.unlinkSecondary(-99);
             if (var5 == this.field_b) {
-              var5 = this.field_h.a(-98);
+              var5 = this.field_h.removeLast(-98);
               var5.unlink(param0 + 3);
               var5.unlinkSecondary(-109);
             }
           }
           this.field_g.put(param1, param2, false);
-          this.field_h.a(false, param1);
+          this.field_h.addLast(false, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -123,7 +123,7 @@ final class la {
     la(int param0) {
         int var2 = 0;
         this.field_b = new DualLinkNode();
-        this.field_h = new ak();
+        this.field_h = new DualLinkNodeDeque();
         this.field_j = param0;
         for (var2 = 1; var2 + var2 < param0; var2 = var2 + var2) {
         }

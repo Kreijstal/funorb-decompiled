@@ -56,7 +56,7 @@ abstract class TextureDrawingPrimitive {
         if (param0 != 29) {
           return -36;
         }
-        return mm.field_a;
+        return HighscoreAndChatSupport.field_a;
     }
 
     abstract void drawScaledFillAndOutline(int param0, byte param1, int param2);

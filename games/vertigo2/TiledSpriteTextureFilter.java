@@ -20,7 +20,7 @@ final class TiledSpriteTextureFilter extends SpriteImageTextureFilter {
         if (!param1) {
           return;
         }
-        DisplayMode.field_c.a(0, param0);
+        DisplayMode.field_c.setValidationResult(0, param0);
     }
 
     final int[][] getColorRow(int param0, int param1) {

@@ -7,7 +7,7 @@ final class om extends ml {
     static String field_C;
 
     om(int param0) {
-        this(qc.field_x, param0);
+        this(WeightedCacheEntry.field_x, param0);
     }
 
     private om(BitmapFont param0, int param1) {

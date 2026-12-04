@@ -43,7 +43,7 @@ final class CampaignScoreSubmission extends IntrusiveNode {
           RandomLineTextureFilter.field_D = param1;
           FullscreenFocusCanvas.field_a = param0;
           IrregularBrickTextureFilter.field_H = param3;
-          or.field_f = param6;
+          RotationQuaternion.field_f = param6;
           MatchingFieldValidator.field_l = param2;
           ScrollableWidgetPane.field_Kb = param4;
           kb.field_e = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());

@@ -8,7 +8,7 @@ final class IntrusiveDequeCursor {
     private IntrusiveDeque field_e;
     static Archive field_c;
 
-    final IntrusiveNode a(int param0, IntrusiveNode param1) {
+    final IntrusiveNode beginForwardAt(int param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -47,7 +47,7 @@ final class IntrusiveDequeCursor {
         }
     }
 
-    final IntrusiveNode c(int param0) {
+    final IntrusiveNode nextForward(int param0) {
         IntrusiveNode var2 = this.field_a;
         if (var2 == this.field_e.sentinel) {
           this.field_a = null;
@@ -61,12 +61,12 @@ final class IntrusiveDequeCursor {
         return var2;
     }
 
-    final IntrusiveNode b(int param0) {
+    final IntrusiveNode beginBackward(int param0) {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (param0 != 4) {
           IntrusiveNode var3 = (IntrusiveNode) null;
-          this.a(23, (IntrusiveNode) null);
+          this.beginForwardAt(23, (IntrusiveNode) null);
           var2 = this.field_e.sentinel.next;
           if (this.field_e.sentinel == var2) {
             this.field_a = null;
@@ -84,7 +84,7 @@ final class IntrusiveDequeCursor {
         return var2Lifetime1;
     }
 
-    final IntrusiveNode a(IntrusiveNode param0, int param1) {
+    final IntrusiveNode beginBackwardAt(IntrusiveNode param0, int param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_5_0 = null;
@@ -124,7 +124,7 @@ final class IntrusiveDequeCursor {
         }
     }
 
-    final IntrusiveNode d(int param0) {
+    final IntrusiveNode beginForward(int param0) {
         IntrusiveNode var2 = this.field_e.sentinel.previous;
         if (var2 == this.field_e.sentinel) {
           this.field_a = null;
@@ -137,7 +137,7 @@ final class IntrusiveDequeCursor {
         return (IntrusiveNode) null;
     }
 
-    final static int a(byte param0, int param1) {
+    final static int getMenuOptionCount(byte param0, int param1) {
         int var2 = -36 / ((28 - param0) / 47);
         return NameSuggestionsPanel.field_O[param1].length;
     }
@@ -308,7 +308,7 @@ final class IntrusiveDequeCursor {
         return stackIn_68_0;
     }
 
-    final IntrusiveNode a(byte param0) {
+    final IntrusiveNode nextBackward(byte param0) {
         IntrusiveNode var2 = this.field_a;
         if (this.field_e.sentinel == var2) {
           this.field_a = null;

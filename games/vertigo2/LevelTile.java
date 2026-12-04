@@ -324,14 +324,14 @@ class LevelTile extends LevelRenderable {
         }
     }
 
-    final static bs findLobbyPlayerById(long param0, int param1) {
-        bs stackIn_1_0 = null;
+    final static LobbyPlayerRow findLobbyPlayerById(long param0, int param1) {
+        LobbyPlayerRow stackIn_1_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
         try {
           var3_int = 42 % ((-65 - param1) / 51);
-          stackIn_1_0 = (bs) (GameShell.field_l.get(3661, param0));
+          stackIn_1_0 = (LobbyPlayerRow) (GameShell.field_l.get(3661, param0));
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

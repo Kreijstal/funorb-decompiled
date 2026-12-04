@@ -181,7 +181,7 @@ final class wl {
                         if (param0.field_G > 0 &&
                           param0.field_x != null) {
                           dupTemp$0 = param0.field_x[var8];
-                          oq.field_F[dupTemp$0] = oq.field_F[dupTemp$0] + 1;
+                          StrongCacheEntry.field_F[dupTemp$0] = StrongCacheEntry.field_F[dupTemp$0] + 1;
                         }
                         ja.field_a = ja.field_a + 1;
                         break;
@@ -202,9 +202,9 @@ final class wl {
             null != param0.field_x) {
             var8Lifetime1 = 0;
             var9Lifetime1 = 0;
-            while (!(oq.field_F.length <= var9Lifetime1)) {
-              var10Lifetime1 = oq.field_F[var9Lifetime1];
-              oq.field_F[var9Lifetime1] = var8Lifetime1;
+            while (!(StrongCacheEntry.field_F.length <= var9Lifetime1)) {
+              var10Lifetime1 = StrongCacheEntry.field_F[var9Lifetime1];
+              StrongCacheEntry.field_F[var9Lifetime1] = var8Lifetime1;
               var8Lifetime1 = var8Lifetime1 + var10Lifetime1;
               var9Lifetime1++;
               if (var19 != 0) {

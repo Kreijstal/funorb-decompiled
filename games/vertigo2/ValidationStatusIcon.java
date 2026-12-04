@@ -10,7 +10,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
     static String field_S;
     static String field_N;
     private int field_Q;
-    static aa field_H;
+    static QuickChatMenu field_H;
     static UiPanel field_P;
     static String field_M;
     static String field_T;
@@ -385,14 +385,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
             0 <= QuickChatParameterType.field_d.selectedIndex) {
             var3 = gi.field_n[QuickChatParameterType.field_d.selectedIndex];
             if (var3 == 2) {
-              hd.a((byte) 47);
+              OutgoingPlayerInputQueue.resetAccountPromptState((byte) 47);
             } else if (var3 == 5) {
-              hd.a((byte) 47);
+              OutgoingPlayerInputQueue.resetAccountPromptState((byte) 47);
             }
           } else {
             if (var2 != 0 &&
               TextFieldValidator.field_j != 2) {
-              hd.a((byte) 47);
+              OutgoingPlayerInputQueue.resetAccountPromptState((byte) 47);
             }
           }
           if (param0 > -52) {

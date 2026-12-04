@@ -91,7 +91,7 @@ final class pb {
           if (var44.field_x != null &&
             var44.field_G > 1) {
             var60 = var44.field_x;
-            op.groupMeshFacesByPriority(0, oq.field_F, 0, var60, false);
+            op.groupMeshFacesByPriority(0, StrongCacheEntry.field_F, 0, var60, false);
           } else {
             LobbyAndRasterUtilities.compactFaceDepthBuckets(0);
           }

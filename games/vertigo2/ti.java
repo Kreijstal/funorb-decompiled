@@ -45,7 +45,7 @@ final class ti {
           if (param2 != 4) {
             field_b = (QuickChatParameterType) null;
           }
-          BirthDateValidationStatus.field_f[0] = lo.field_g;
+          BirthDateValidationStatus.field_f[0] = WeightedObjectCache.field_g;
           MusicPatchPcmStream.a(IntrusiveNode.field_e, param2 - 2, param3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

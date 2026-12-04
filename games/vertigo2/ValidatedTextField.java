@@ -111,7 +111,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         try {
           var6 = (CharSequence) ((Object) param0);
           if (!BlastDebrisModel.isValidPlayerName((byte) 122, var6)) {
-            stackIn_3_0 = or.field_a;
+            stackIn_3_0 = RotationQuaternion.field_a;
             return stackIn_3_0;
           }
           if (PasswordValidator.isCurrentPlayerName(param0, true)) {

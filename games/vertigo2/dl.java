@@ -36,7 +36,7 @@ final class dl {
               return;
             }
             if (param3 <= 105) {
-              mp.field_f = oq.createAccountSuggestionsResult(param0 ^ 7, param1);
+              mp.field_f = StrongCacheEntry.createAccountSuggestionsResult(param0 ^ 7, param1);
               return;
             }
             mp.field_f = HashNoiseTextureFilter.createAccountErrorResult(param3, true, param2);

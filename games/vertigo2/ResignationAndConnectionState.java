@@ -20,7 +20,7 @@ final class ResignationAndConnectionState {
         if (param0 != -27440) {
           return true;
         }
-        if (null == lo.field_k) {
+        if (null == WeightedObjectCache.field_k) {
           return false;
         }
         if (!ProxyAuthenticationRequiredException.field_d.a((byte) 125)) {

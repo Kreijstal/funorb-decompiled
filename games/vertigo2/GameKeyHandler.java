@@ -31,7 +31,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         RuntimeException var2 = null;
         try {
           if (null != kb.field_a) {
-            mm.field_a = 0;
+            HighscoreAndChatSupport.field_a = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
               gk.field_a.length > var2_int) {
@@ -110,7 +110,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           if (kb.field_a == null) {
             return;
           }
-          mm.field_a = 0;
+          HighscoreAndChatSupport.field_a = 0;
           var2_int = param0.getKeyCode();
           if (var2_int >= 0 &&
             var2_int < gk.field_a.length) {

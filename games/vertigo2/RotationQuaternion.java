@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class or {
+final class RotationQuaternion {
     private double field_j;
     static int[] field_e;
     private double field_i;
@@ -17,7 +17,7 @@ final class or {
     private double field_m;
     static String field_g;
 
-    final void a(byte param0, double param1, double param2, double param3, double param4) {
+    final void setFromAxisAngle(byte param0, double param1, double param2, double param3, double param4) {
         param1 = param1 * 0.5;
         double var10 = Math.sin(param1);
         double var12 = Math.cos(param1);
@@ -33,14 +33,14 @@ final class or {
         this.field_m = param2 * var10;
     }
 
-    final static void b(byte param0) {
-        IntrusiveDeque.field_b = new np(PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, ja.field_e);
+    final static void openQuickChatHelp(byte param0) {
+        IntrusiveDeque.field_b = new QuickChatHelpPanel(PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, ja.field_e);
         if (param0 <= 76) {
-          or.b(-8);
+          RotationQuaternion.showConnectionRecoveryNotice(-8);
         }
     }
 
-    final static void b(int param0) {
+    final static void showConnectionRecoveryNotice(int param0) {
         LobbyPreviewResources.a((byte) -32);
         ArchiveNetworkClient.field_e = true;
         if (param0 == 4) {
@@ -55,7 +55,7 @@ final class or {
         SecondaryNodeHashTable.showLoginProgressDialog(param0 + 31816, false, DomainValidationStatus.field_c);
     }
 
-    final static String a(int param0) {
+    final static String formatIncomingPacketDiagnostics(int param0) {
         String var1;
         int var2;
         int var3;
@@ -129,7 +129,7 @@ final class or {
         return var1Lifetime2;
     }
 
-    final void a(int[] param0, int param1) {
+    final void writeFixedPointRotationMatrix(int[] param0, int param1) {
         double var3_double = 0.0;
         double var5 = 0.0;
         double var7 = 0.0;
@@ -166,11 +166,11 @@ final class or {
         }
     }
 
-    final static void a(String param0, boolean param1, int param2, boolean param3) {
+    final static void openLoginDialog(String param0, boolean param1, int param2, boolean param3) {
         try {
           if (param2 != 65536) {
             String var5 = (String) null;
-            or.a((String) null, false, -70, false);
+            RotationQuaternion.openLoginDialog((String) null, false, -70, false);
           }
           LobbyPreviewResources.a((byte) -32);
           AccountServiceResult.field_e.closeAllDialogs(param2 - 65536);
@@ -182,7 +182,7 @@ final class or {
         }
     }
 
-    private final void c(byte param0) {
+    private final void normalizeQuaternion(byte param0) {
         int var4 = 111 / ((60 - param0) / 51);
         double var2 = this.field_d * this.field_d + this.field_i * this.field_i + this.field_m * this.field_m + this.field_j * this.field_j;
         if (0.999999999999 > var2) {
@@ -203,7 +203,7 @@ final class or {
         }
     }
 
-    final void a(or param0, int param1) {
+    final void multiplyAndNormalizeQuaternion(RotationQuaternion param0, int param1) {
         double var3_double = 0.0;
         double var5 = 0.0;
         double var7 = 0.0;
@@ -218,7 +218,7 @@ final class or {
           this.field_m = var7;
           this.field_i = var3_double;
           this.field_d = var5;
-          this.c((byte) 119);
+          this.normalizeQuaternion((byte) 119);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "or.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -247,7 +247,7 @@ final class or {
         field_f = null;
     }
 
-    final static SocialListPlayerRow a(int param0, String param1) {
+    final static SocialListPlayerRow findIgnoredPlayerByName(int param0, String param1) {
         String var2 = null;
         SocialListPlayerRow var3 = null;
         String var4 = null;
@@ -305,7 +305,7 @@ final class or {
         }
     }
 
-    public or() {
+    public RotationQuaternion() {
         this.field_i = 1.0;
     }
 

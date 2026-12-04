@@ -33,7 +33,7 @@ final class GameplayScreen {
     private int field_C;
     static int field_f;
     private float field_E;
-    private hd field_a;
+    private OutgoingPlayerInputQueue field_a;
     private boolean field_w;
     private int field_r;
     int field_h;
@@ -157,7 +157,7 @@ final class GameplayScreen {
         LevelSimulation stackIn_469_1 = null;
         int stackIn_469_2 = 0;
         boolean stackIn_472_3 = false;
-        hd stackIn_537_0 = null;
+        OutgoingPlayerInputQueue stackIn_537_0 = null;
         boolean stackIn_538_1 = false;
         boolean stackIn_607_0 = false;
         RuntimeException decompiledCaughtException = null;
@@ -379,7 +379,7 @@ final class GameplayScreen {
               var4 < 10) &&
               (decompiledFrameRemainder2 = !(3 >= this.field_z.size(true)))) {
               while (!(this.field_z.size(true) <= 3)) {
-                this.applyMatchInputBatch((pp) (this.field_z.removeLast((byte) -43)), (byte) 11);
+                this.applyMatchInputBatch((IncomingPlayerInputBatch) (this.field_z.removeLast((byte) -43)), (byte) 11);
                 if (var12 != 0) {
                   decompiledFrameCompleted0 = false;
                   break;
@@ -389,7 +389,7 @@ final class GameplayScreen {
             }
             if ((decompiledFrameRemainder2) &&
               (decompiledFrameCompleted0)) {
-              this.applyMatchInputBatch((pp) (this.field_z.removeLast((byte) -43)), (byte) 11);
+              this.applyMatchInputBatch((IncomingPlayerInputBatch) (this.field_z.removeLast((byte) -43)), (byte) 11);
             }
             if (decompiledFrameCompleted0) {
               boolean decompiledFrameRemainder1 = true;
@@ -735,7 +735,7 @@ final class GameplayScreen {
             if (this.field_B >= 0) {
               stackIn_537_0 = this.field_a;
               stackIn_538_1 = !(param1);
-              ((hd) (Object) stackIn_537_0).a(stackIn_538_1);
+              ((OutgoingPlayerInputQueue) (Object) stackIn_537_0).writeQueuedInputBatches(stackIn_538_1);
             }
             scanLoop1: while (true) {
               if (this.field_I >= 1.0f) {
@@ -749,7 +749,7 @@ final class GameplayScreen {
                   break scanLoop1;
                 }
               }
-              this.field_a.a(this.field_u, var4, 7829367);
+              this.field_a.recordTickInput(this.field_u, var4, 7829367);
               break;
             }
             this.field_C = 0;
@@ -779,7 +779,7 @@ final class GameplayScreen {
               }
             }
             var5 = ArchiveNetworkClient.field_c.stringWidth(j.field_p);
-            np.field_Nb = np.field_Nb + ((float)var5 - np.field_Nb) * 0.05000000074505806f;
+            QuickChatHelpPanel.field_Nb = QuickChatHelpPanel.field_Nb + ((float)var5 - QuickChatHelpPanel.field_Nb) * 0.05000000074505806f;
           }
           if (!this.field_o ||
             !param0 ||
@@ -794,7 +794,7 @@ final class GameplayScreen {
           hj.field_g = false;
           var5 = ValidationStatusWidget.field_W.field_t;
           if (PacketBuffer.field_n >= 0 &&
-            (float)PacketBuffer.field_n < np.field_Nb * 2.0f &&
+            (float)PacketBuffer.field_n < QuickChatHelpPanel.field_Nb * 2.0f &&
             gb.field_d >= (-4 - var5 + td.field_c.field_C) &&
             gb.field_d < -4 + td.field_c.field_C) {
             hj.field_g = true;
@@ -905,7 +905,7 @@ final class GameplayScreen {
             }
           }
           if (param0 != 0) {
-            this.field_a = (hd) null;
+            this.field_a = (OutgoingPlayerInputQueue) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -992,7 +992,7 @@ final class GameplayScreen {
         }
     }
 
-    private final void applyMatchInputBatch(pp param0, byte param1) {
+    private final void applyMatchInputBatch(IncomingPlayerInputBatch param0, byte param1) {
         int fieldTemp$0 = 0;
         int stackIn_48_0 = 0;
         RuntimeException stackIn_65_0 = null;
@@ -1015,7 +1015,7 @@ final class GameplayScreen {
           var3_int = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var3_int >= 10))) {
-            param0.a(this.field_F, this.field_L, 32);
+            param0.readNextPlayerInputs(this.field_F, this.field_L, 32);
             fieldTemp$0 = this.field_r - 1;
             this.field_r = this.field_r - 1;
             stackIn_48_0 = fieldTemp$0;
@@ -1053,17 +1053,17 @@ final class GameplayScreen {
             stackIn_48_0 = 0;
           }
           if (stackIn_48_0 <= this.field_B) {
-            if (param0.b(false, this.field_B)) {
-              this.field_k = this.field_a.a((byte) -17, param0.b(this.field_B, -96));
-              this.field_M = 10 + this.field_k + (param0.a((byte) 76, this.field_B) - 1);
+            if (param0.hasPlayerInputAcknowledgment(false, this.field_B)) {
+              this.field_k = this.field_a.acknowledgeInputSequence((byte) -17, param0.getPlayerAcknowledgedSequence(this.field_B, -96));
+              this.field_M = 10 + this.field_k + (param0.getPlayerInputTickAdjustment((byte) 76, this.field_B) - 1);
               this.field_j = gk.correctedCurrentTimeMillis(param1 ^ 52);
               if (var5 != 0) {
-                this.field_M = this.field_M + (param0.a((byte) 76, this.field_B) - 1);
+                this.field_M = this.field_M + (param0.getPlayerInputTickAdjustment((byte) 76, this.field_B) - 1);
                 this.field_j = gk.correctedCurrentTimeMillis(param1 + 83);
                 this.field_M = this.field_M + 10;
               }
             } else {
-              this.field_M = this.field_M + (param0.a((byte) 76, this.field_B) - 1);
+              this.field_M = this.field_M + (param0.getPlayerInputTickAdjustment((byte) 76, this.field_B) - 1);
               if (var5 != 0) {
                 this.field_j = gk.correctedCurrentTimeMillis(param1 + 83);
                 this.field_M = this.field_M + 10;
@@ -1584,7 +1584,7 @@ final class GameplayScreen {
                         return;
                       }
                     }
-                    kq.a((byte) -40);
+                    ContextMenuWidget.a((byte) -40);
                     if (var8 == 0) {
                       return;
                     }
@@ -1641,7 +1641,7 @@ final class GameplayScreen {
         }
     }
 
-    final void enqueueMatchInputBatch(int param0, pp param1) {
+    final void enqueueMatchInputBatch(int param0, IncomingPlayerInputBatch param1) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -1737,7 +1737,7 @@ final class GameplayScreen {
                 break;
               }
               if (this.field_B >= 0) {
-                var4_int = this.field_a.a(true, var3_int);
+                var4_int = this.field_a.getInputBitsForTick(true, var3_int);
                 if (var4_int == -1 &&
                   this.field_B >= 0 &&
                   var14 == 0) {
@@ -1920,13 +1920,13 @@ final class GameplayScreen {
             if (decompiledFrameRemainder2) {
               var7_intLifetime1Lifetime1 = stackIn_167_0;
               var8Lifetime1 = 15;
-              var9 = var8Lifetime1 * 2 + (int)np.field_Nb;
+              var9 = var8Lifetime1 * 2 + (int)QuickChatHelpPanel.field_Nb;
               var10 = var8Lifetime1 * 2 + ArchiveNetworkClient.field_c.field_z;
               DefaultTextWidgetRenderer.field_s.compositePendingTextOverlay(93);
               FullscreenFocusCanvas.a(false, 25, var9, 3 + td.field_c.field_C - var10);
               stackIn_171_0 = (var7_intLifetime1Lifetime1 != 0) ? 14586368 : 16777215;
               var11_intLifetime1 = stackIn_171_0;
-              DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(j.field_p, var11_intLifetime1, -1, var8Lifetime1 + ((int)np.field_Nb / 2 + 25), td.field_c.field_C - var8Lifetime1, 2);
+              DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(j.field_p, var11_intLifetime1, -1, var8Lifetime1 + ((int)QuickChatHelpPanel.field_Nb / 2 + 25), td.field_c.field_C - var8Lifetime1, 2);
             }
             var7 = this.field_D.field_l[this.field_n];
             if (null != DefaultTextWidgetRenderer.field_s &&
@@ -1975,7 +1975,7 @@ final class GameplayScreen {
                 var8Lifetime2 = var8Lifetime2 + var9Lifetime1;
                 ArchiveNetworkClient.field_c.drawRightAligned("Predicitons per frame: " + (this.field_u - this.field_M), var10Lifetime1, var8Lifetime2, 65280, -1);
                 var8Lifetime2 = var8Lifetime2 + var9Lifetime1;
-                ArchiveNetworkClient.field_c.drawRightAligned("Keys Out Packets: " + this.field_a.a(16777215), var10Lifetime1, var8Lifetime2, 65280, -1);
+                ArchiveNetworkClient.field_c.drawRightAligned("Keys Out Packets: " + this.field_a.getPendingInputBatchCount(16777215), var10Lifetime1, var8Lifetime2, 65280, -1);
                 var8Lifetime2 = var8Lifetime2 + var9Lifetime1;
                 if (this.field_J > 0) {
                   ArchiveNetworkClient.field_c.drawRightAligned("Auth Updates/Sec: " + this.field_y / this.field_J, var10Lifetime1, var8Lifetime2, 65280, -1);
@@ -2008,7 +2008,7 @@ final class GameplayScreen {
               }
               var8Lifetime2Lifetime1 = 480;
               if (mf.a((byte) 126, 32)) {
-                this.field_a.a(this.field_M, 20, (byte) 51, var8Lifetime2Lifetime1, 30);
+                this.field_a.drawInputQueueDiagnostics(this.field_M, 20, (byte) 51, var8Lifetime2Lifetime1, 30);
               }
             }
             DefaultTextWidgetRenderer.drawKeyboardHelpOverlay(127);
@@ -2106,7 +2106,7 @@ final class GameplayScreen {
           this.field_m = this.field_D.copyLevelSimulation((byte) -116);
           this.field_G = new LevelRenderer(param4, this.field_D.field_l.length, param1);
           var9_int = param1.length;
-          this.field_a = new hd(this.field_B, var9_int);
+          this.field_a = new OutgoingPlayerInputQueue(this.field_B, var9_int);
           this.field_K = new PlayerState[10][var9_int];
           this.field_p = new boolean[var9_int];
           this.field_q = new int[var9_int];

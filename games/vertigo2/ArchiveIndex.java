@@ -252,7 +252,7 @@ final class ArchiveIndex {
     }
 
     final static void a(boolean param0, int param1) {
-        kq.b(-69, param0);
+        ContextMenuWidget.b(-69, param0);
         ProxyAuthenticationRequiredException.a((byte) 53, param0);
         if (param1 != 11182) {
           ArchiveIndex.showRegistrationPanel((byte) 54);

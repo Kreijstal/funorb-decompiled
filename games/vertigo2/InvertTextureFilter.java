@@ -32,7 +32,7 @@ final class InvertTextureFilter extends TextureOperator {
           RadialSelectorWidget.field_N = -1L;
           BrickPatternTextureFilter.field_A = param5.length;
           BezierTexturePrimitive.field_j = null;
-          qc.field_w = new byte[(FullscreenStatusDialog.field_Z + 7) / 8];
+          WeightedCacheEntry.field_w = new byte[(FullscreenStatusDialog.field_Z + 7) / 8];
           qn.field_q = false;
           MultiplayerRejectionOverlayState.field_d = null;
           var10_int = 0;
@@ -63,8 +63,8 @@ final class InvertTextureFilter extends TextureOperator {
           if (null == param0.field_M) {
             param0.field_M = new IntrusiveDeque();
           }
-          kq.field_Rb = param0.field_M;
-          kq.field_Rb.clear(0);
+          ContextMenuWidget.field_Rb = param0.field_M;
+          ContextMenuWidget.field_Rb.clear(0);
           ToggleButton.field_I = new SecondaryNodeHashTable(param9);
           ConstantMonochromeTextureFilter.field_D = param2;
           Archive.field_h = 0L;

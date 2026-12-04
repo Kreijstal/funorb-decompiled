@@ -278,14 +278,14 @@ class InteractiveWidget extends UiWidget {
               var9 != 0) {
               var5 = var1.readString(128);
             }
-            var6 = or.a(56, var4_ref_String);
+            var6 = RotationQuaternion.findIgnoredPlayerByName(56, var4_ref_String);
             var7_ref = var1.readString(128);
             var8 = rc.a((CharSequence) ((Object) var4_ref_String), 320);
             if (null == var8) {
               var8 = var4_ref_String;
             }
             if (null == var6) {
-              var6 = or.a(56, var7_ref);
+              var6 = RotationQuaternion.findIgnoredPlayerByName(56, var7_ref);
               if (var6 != null) {
                 QuickChatPhraseArchive.field_g.put(var6, (long)var8.hashCode(), 72);
               }
@@ -317,7 +317,7 @@ class InteractiveWidget extends UiWidget {
               return;
             }
             if (var2 != 4) {
-              HuffmanCodec.reportClientError((Throwable) null, "F1: " + or.a(118), 0);
+              HuffmanCodec.reportClientError((Throwable) null, "F1: " + RotationQuaternion.formatIncomingPacketDiagnostics(118), 0);
               TileTextureFilter.b((byte) -57);
               return;
             }

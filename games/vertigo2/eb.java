@@ -112,13 +112,13 @@ final class eb {
               var9 = stackIn_45_0;
               var1_int = var1_int + MusicPatch.field_z;
               if (var9 != null) {
-                var9.a(GameShell.field_z + (qc.field_z << 1), var8Lifetime1 - MusicPatchEnvelope.field_l, var1_int, var7Lifetime1 + (MusicPatchEnvelope.field_l << 1), -114);
+                var9.a(GameShell.field_z + (WeightedCacheEntry.field_z << 1), var8Lifetime1 - MusicPatchEnvelope.field_l, var1_int, var7Lifetime1 + (MusicPatchEnvelope.field_l << 1), -114);
               }
-              var1_int = var1_int + qc.field_z;
+              var1_int = var1_int + WeightedCacheEntry.field_z;
             }
             if (0 <= var4) {
               gb.field_b.drawString(var6, var8Lifetime1, var1_int + GrowableIntArray.field_g, var5, -1);
-              var1_int = var1_int + (GameShell.field_z + MusicPatch.field_z + qc.field_z);
+              var1_int = var1_int + (GameShell.field_z + MusicPatch.field_z + WeightedCacheEntry.field_z);
             } else {
               mf.field_c.drawString(var6, var8Lifetime1, MaskBlendTextureFilter.field_y + var1_int, var5, -1);
               var1_int = var1_int + BezierTexturePrimitive.field_k;
@@ -204,11 +204,11 @@ final class eb {
         if (un.field_Hb == LoginFlowResources.field_b) {
           return AccountRegistrationPanel.field_S;
         }
-        if (!DisplayMode.field_c.a((byte) -108)) {
-          return DisplayMode.field_c.d((byte) 121);
+        if (!DisplayMode.field_c.isValidationComplete((byte) -108)) {
+          return DisplayMode.field_c.getValidationText((byte) 121);
         }
         if (ArrayWidgetContainer.field_F == LoginFlowResources.field_b) {
-          return DisplayMode.field_c.d((byte) 119);
+          return DisplayMode.field_c.getValidationText((byte) 119);
         }
         if (param0 != -1) {
           field_h = -125;

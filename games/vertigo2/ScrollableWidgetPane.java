@@ -33,10 +33,10 @@ final class ScrollableWidgetPane extends UiPanel {
     }
 
     final static int getStartupLoadingPercent(byte param0) {
-        if (qc.field_A < 2) {
+        if (WeightedCacheEntry.field_A < 2) {
           return 0;
         }
-        if (np.field_Lb == 0) {
+        if (QuickChatHelpPanel.field_Lb == 0) {
           if (!HuffmanCodec.field_b.ensureIndexLoaded(0)) {
             return 20;
           }
@@ -56,14 +56,14 @@ final class ScrollableWidgetPane extends UiPanel {
             return 80;
           }
         } else {
-          if (null != qc.field_B) {
-            if (!qc.field_B.ensureIndexLoaded(0)) {
+          if (null != WeightedCacheEntry.field_B) {
+            if (!WeightedCacheEntry.field_B.ensureIndexLoaded(0)) {
               return 14;
             }
-            if (!qc.field_B.hasGroupName("", -1)) {
+            if (!WeightedCacheEntry.field_B.hasGroupName("", -1)) {
               return 29;
             }
-            if (!qc.field_B.tryLoadGroupByName("", 0)) {
+            if (!WeightedCacheEntry.field_B.tryLoadGroupByName("", 0)) {
               return 29;
             }
           }

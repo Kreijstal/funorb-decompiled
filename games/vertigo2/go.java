@@ -57,7 +57,7 @@ final class go {
           if (param0 < 13) {
             return;
           }
-          var5 = oq.field_F;
+          var5 = StrongCacheEntry.field_F;
           var1 = var5;
           var2 = 0;
           var3 = var5.length;

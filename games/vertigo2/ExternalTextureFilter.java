@@ -36,8 +36,8 @@ final class ExternalTextureFilter extends TextureOperator {
         }
         if (this.field_v.field_c) {
           stackIn_5_0 = this.field_B;
-          if (aa.field_Vb != this.field_C) {
-            stackIn_6_1 = this.field_C * param1 / aa.field_Vb;
+          if (QuickChatMenu.field_Vb != this.field_C) {
+            stackIn_6_1 = this.field_C * param1 / QuickChatMenu.field_Vb;
           } else {
             stackIn_6_1 = param1;
           }

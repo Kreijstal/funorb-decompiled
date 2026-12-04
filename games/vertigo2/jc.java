@@ -160,7 +160,7 @@ final class jc implements WidgetListener {
     public jc() {
         this.field_d = 1;
         this.field_a = 1;
-        this.field_e = qc.field_x;
+        this.field_e = WeightedCacheEntry.field_x;
     }
 
     jc(BitmapFont param0, int param1, int param2) {

@@ -70,12 +70,12 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
               }
               var10 = CrossPatternTextureFilter.a(var8_ref_tn, 106);
               var11 = var10 + BitmapFont.escapeMarkup(var8_ref_tn.field_d);
-              var12 = mm.a(var8_ref_tn, 0);
-              var8_ref_tn.field_e = new UiPanel(0L, np.field_Ib, var11);
+              var12 = HighscoreAndChatSupport.getChatMessageColor(var8_ref_tn, 0);
+              var8_ref_tn.field_e = new UiPanel(0L, QuickChatHelpPanel.field_Ib, var11);
               var8_ref_tn.field_e.field_A = var12;
-              var8_ref_tn.field_e.field_B = (np.field_Ib.field_B >> 1 & 8355711) + var12 - (8355711 & var12 >> 1);
+              var8_ref_tn.field_e.field_B = (QuickChatHelpPanel.field_Ib.field_B >> 1 & 8355711) + var12 - (8355711 & var12 >> 1);
               var8_ref_tn.field_e.field_z = GameKeyHandler.field_f;
-              var8_ref_tn.field_e.field_H = var12 + (-((var12 & 16711423) >> 1) + (8355711 & np.field_Ib.field_H >> 1));
+              var8_ref_tn.field_e.field_H = var12 + (-((var12 & 16711423) >> 1) + (8355711 & QuickChatHelpPanel.field_Ib.field_H >> 1));
               var6 = var6 + param3;
             }
           }

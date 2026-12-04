@@ -130,7 +130,7 @@ final class uq {
             if (param7) {
               if (param4 == -1) {
                 for (var10 = 0; var10 < rc.field_a.length; var10++) {
-                  if ((qc.field_w[var10 / 8] & 1 << (var10 & 7)) != 0) {
+                  if ((WeightedCacheEntry.field_w[var10 / 8] & 1 << (var10 & 7)) != 0) {
                     var9 = 0;
                     decompiledFrameCompleted0 = false;
                     break;

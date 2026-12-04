@@ -28,7 +28,7 @@ final class MatchResultsRequest extends IntrusiveNode {
 
     final static void b(boolean param0, int param1) {
         if (null != IntrusiveDeque.field_b) {
-          if (!IntrusiveDeque.field_b.a((byte) -51, param0)) {
+          if (!IntrusiveDeque.field_b.updateAndPollHelpDismissal((byte) -51, param0)) {
             if (param1 != 30834) {
               field_z = (String) null;
               return;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ak {
+final class DualLinkNodeDeque {
     static int[] field_d;
     static String field_c;
     static String field_f;
@@ -9,15 +9,15 @@ final class ak {
     private DualLinkNode field_a;
     private DualLinkNode field_b;
 
-    final static void a(boolean param0, boolean param1, int param2) {
+    final static void showLoginPanel(boolean param0, boolean param1, int param2) {
         String var4 = (String) null;
-        or.a((String) null, param0, 65536, param1);
+        RotationQuaternion.openLoginDialog((String) null, param0, 65536, param1);
         if (param2 != 3) {
-          ak.a(false, true, -39);
+          DualLinkNodeDeque.showLoginPanel(false, true, -39);
         }
     }
 
-    final DualLinkNode b(byte param0) {
+    final DualLinkNode beginBackward(byte param0) {
         DualLinkNode var2 = null;
         DualLinkNode var2Lifetime1;
         if (param0 != -50) {
@@ -39,7 +39,7 @@ final class ak {
         return var2Lifetime1;
     }
 
-    final int a(byte param0) {
+    final int size(byte param0) {
         DualLinkNode var3 = null;
         int var4 = Vertigo2.field_L ? 1 : 0;
         int var2 = 0;
@@ -52,7 +52,7 @@ final class ak {
           }
           return var2;
         }
-        ak.clearStaticReferences(24);
+        DualLinkNodeDeque.clearStaticReferences(24);
         var3Lifetime1 = this.field_a.secondaryPrevious;
         while (var3Lifetime1 != this.field_a) {
           var3Lifetime1 = var3Lifetime1.secondaryPrevious;
@@ -68,7 +68,7 @@ final class ak {
         field_c = null;
     }
 
-    final void a(boolean param0, DualLinkNode param1) {
+    final void addLast(boolean param0, DualLinkNode param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -85,7 +85,7 @@ final class ak {
           if (!param0) {
             return;
           }
-          this.a((byte) 76);
+          this.size((byte) 76);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -101,7 +101,7 @@ final class ak {
         }
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean isActivePrivateChatRecipient(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         CharSequence var3 = null;
@@ -137,13 +137,13 @@ final class ak {
         }
     }
 
-    public ak() {
+    public DualLinkNodeDeque() {
         this.field_a = new DualLinkNode();
         this.field_a.secondaryPrevious = this.field_a;
         this.field_a.secondaryNext = this.field_a;
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode removeLast(int param0) {
         if (param0 > -8) {
           return (DualLinkNode) null;
         }
@@ -155,7 +155,7 @@ final class ak {
         return null;
     }
 
-    final DualLinkNode a(boolean param0) {
+    final DualLinkNode nextBackward(boolean param0) {
         DualLinkNode var2 = this.field_b;
         if (var2 == this.field_a) {
           this.field_b = null;

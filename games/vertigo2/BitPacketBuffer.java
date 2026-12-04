@@ -84,7 +84,7 @@ final class BitPacketBuffer extends PacketBuffer {
             BitPacketBuffer.releaseDeclaredStaticReferences(66);
           }
           var5 = param1.getFileIdByName(var4_int, param0, 94);
-          stackIn_3_0 = bk.loadSpriteFramesById(var4_int, var5, param1, -2724);
+          stackIn_3_0 = AccountTextValidationRequest.loadSpriteFramesById(var4_int, var5, param1, -2724);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -93,20 +93,20 @@ final class KaleidoscopeTextureFilter extends TextureOperator {
         } else if (0.0f >= var6 &&
           (double)var6 >= -0.7853981633974483) {
           tn.field_j = param1;
-          LevelSimulation.field_c = aa.field_Vb - param2;
+          LevelSimulation.field_c = QuickChatMenu.field_Vb - param2;
         } else if (var6 >= 0.0f &&
           0.7853981633974483 >= (double)var6) {
-          LevelSimulation.field_c = aa.field_Vb - param2;
+          LevelSimulation.field_c = QuickChatMenu.field_Vb - param2;
           tn.field_j = -param1 + StripedProgressWidget.field_M;
         } else if ((double)var6 >= 0.7853981633974483 &&
           (double)var6 <= 1.5707963267948966) {
           tn.field_j = StripedProgressWidget.field_M - param2;
-          LevelSimulation.field_c = -param1 + aa.field_Vb;
+          LevelSimulation.field_c = -param1 + QuickChatMenu.field_Vb;
         } else {
           if ((double)var6 >= 1.5707963267948966) {
             if ((double)var6 <= 2.356194490192345) {
               tn.field_j = param2;
-              LevelSimulation.field_c = aa.field_Vb - param1;
+              LevelSimulation.field_c = QuickChatMenu.field_Vb - param1;
             } else {
               if (2.356194490192345 <= (double)var6 &&
                 (double)var6 <= 3.141592653589793) {

@@ -89,7 +89,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (param0 <= 59) {
           field_rb = (String) null;
         }
-        stackIn_6_0 = (null != lo.field_k) && (LinearRemapTextureFilter.field_I == ProxyAuthenticationRequiredException.field_d);
+        stackIn_6_0 = (null != WeightedObjectCache.field_k) && (LinearRemapTextureFilter.field_I == ProxyAuthenticationRequiredException.field_d);
         return stackIn_6_0;
     }
 
@@ -204,7 +204,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(int param0, InteractiveWidget param1, byte param2, int param3, int param4) {
         if (this.field_ub) {
-          ak.a(true, false, 3);
+          DualLinkNodeDeque.showLoginPanel(true, false, 3);
           return;
         }
         try {

@@ -66,7 +66,7 @@ final class ha {
           MusicPatchEnvelope.field_p = param5;
           LobbyConnectionState.field_c = param11;
           TextureDrawingPrimitive.field_c = param4;
-          oq.field_G = param12;
+          StrongCacheEntry.field_G = param12;
           RandomLineTextureFilter.field_C = param6;
           MatchingFieldValidator.field_m = param3;
           LobbyPreviewResources.field_d = param1;
@@ -181,28 +181,28 @@ final class ha {
             IterableNodeHashTable.field_h[1] = new UiPanel(0L, fm.field_e, MusicPatchPcmStream.field_v);
             array$0 = new nk[rc.field_a.length + 1];
             LabeledWidgetContainer.field_S[1] = array$0;
-            LabeledWidgetContainer.field_S[1][0] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, pp.field_r);
+            LabeledWidgetContainer.field_S[1][0] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, IncomingPlayerInputBatch.field_r);
             for (var17_intLifetime1 = 0; var17_intLifetime1 < rc.field_a.length; var17_intLifetime1++) {
               LabeledWidgetContainer.field_S[1][var17_intLifetime1 + 1] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, Integer.toString(rc.field_a[var17_intLifetime1]));
             }
           }
           IterableNodeHashTable.field_h[2] = new UiPanel(0L, fm.field_e, ChatHistoryAndClientUi.field_f);
-          LabeledWidgetContainer.field_S[2] = new nk[]{new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, pp.field_r), new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, sf.field_a[0], nf.field_w), new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, sf.field_a[1], ProxyAuthenticationRequiredException.field_h)};
+          LabeledWidgetContainer.field_S[2] = new nk[]{new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, IncomingPlayerInputBatch.field_r), new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, sf.field_a[0], nf.field_w), new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, sf.field_a[1], ProxyAuthenticationRequiredException.field_h)};
           if (ResizableModalDialog.field_O > 1) {
             IterableNodeHashTable.field_h[3] = new UiPanel(0L, fm.field_e, ArrayWidgetContainer.field_H);
             array$1 = new nk[1 + ResizableModalDialog.field_O];
             LabeledWidgetContainer.field_S[3] = array$1;
-            LabeledWidgetContainer.field_S[3][0] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, pp.field_r);
+            LabeledWidgetContainer.field_S[3][0] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, IncomingPlayerInputBatch.field_r);
             for (var17_intLifetime2 = 0; var17_intLifetime2 < ResizableModalDialog.field_O; var17_intLifetime2++) {
               LabeledWidgetContainer.field_S[3][var17_intLifetime2 + 1] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, MusicPatchEnvelope.field_p[var17_intLifetime2]);
             }
           }
           for (var17_intLifetime3 = 0; var17_intLifetime3 < param7; var17_intLifetime3++) {
             IterableNodeHashTable.field_h[var17_intLifetime3 + 4] = new UiPanel(0L, fm.field_e, RandomLineTextureFilter.field_C[var17_intLifetime3]);
-            array$2 = new nk[PlayerContextMenu.bitwiseAnd((int) oq.field_G[var17_intLifetime3], 255) + 1];
+            array$2 = new nk[PlayerContextMenu.bitwiseAnd((int) StrongCacheEntry.field_G[var17_intLifetime3], 255) + 1];
             LabeledWidgetContainer.field_S[var17_intLifetime3 + 4] = array$2;
-            LabeledWidgetContainer.field_S[4 + var17_intLifetime3][0] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, pp.field_r);
-            for (var18 = 0; (255 & oq.field_G[var17_intLifetime3]) > var18; var18++) {
+            LabeledWidgetContainer.field_S[4 + var17_intLifetime3][0] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, IncomingPlayerInputBatch.field_r);
+            for (var18 = 0; (255 & StrongCacheEntry.field_G[var17_intLifetime3]) > var18; var18++) {
               if (LobbyPreviewResources.field_d != null) {
                 if (LobbyPreviewResources.field_d[var17_intLifetime3] == null) {
                   var19_ref = null;
@@ -238,7 +238,7 @@ final class ha {
             }
           }
           GameMenuScreen.field_f = new UiPanel(0L, SpriteState.field_u);
-          hd.field_g = new UiPanel(0L, SpriteState.field_u);
+          OutgoingPlayerInputQueue.field_g = new UiPanel(0L, SpriteState.field_u);
           kk.field_f = new UiPanel(0L, RichTextWidget.field_N);
           kk.field_f.inheritDefinedStyleProperties(AccountRequestState.field_b, -86);
           var17 = kk.field_f;
@@ -261,7 +261,7 @@ final class ha {
             }
           }
           lb.field_c.addChildWidget(GameMenuScreen.field_f, 119);
-          lb.field_c.addChildWidget(hd.field_g, 123);
+          lb.field_c.addChildWidget(OutgoingPlayerInputQueue.field_g, 123);
           lb.field_c.addChildWidget(kk.field_f, 118);
           ProceduralTextureGraph.field_x = new UiPanel(0L, TextureOperator.field_s, eh.field_g.toUpperCase());
           Vertigo2.field_M = new UiPanel(0L, LevelScoreSubmission.field_t, DateInputWidget.field_I.toUpperCase());
@@ -456,7 +456,7 @@ final class ha {
         SoftwareRasterizer.fillRectangle(1 + param2, param4 + var7, 9, 7, 8795773);
         SoftwareRasterizer.fillRectangle(param2 + 4, var7 + param4, 6, 10, 8795773);
         SoftwareRasterizer.resetClip();
-        pp.a(16777215, (byte) 57, param4, param0, param2, 40, param3, 3355443);
+        IncomingPlayerInputBatch.drawRoundedDialogFrame(16777215, (byte) 57, param4, param0, param2, 40, param3, 3355443);
         MidiPcmStream.a(param2, param3, param0, 0, param4);
         TextLayout.field_g.setAsRasterTarget(-60);
         for (var10Lifetime2 = 0; this.field_e.field_F.length > var10Lifetime2; var10Lifetime2++) {

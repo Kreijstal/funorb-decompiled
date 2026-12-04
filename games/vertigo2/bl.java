@@ -316,7 +316,7 @@ final class bl extends l {
               }
             }
           }
-          jp.field_o = QuickChatParameterType.field_d.itemCount * (qc.field_z + MusicPatch.field_z << 1);
+          jp.field_o = QuickChatParameterType.field_d.itemCount * (WeightedCacheEntry.field_z + MusicPatch.field_z << 1);
           sg.field_d = -(var3_intLifetime1 >> 1) + CanvasInputAndViewportState.field_c;
           AccountNameLoginRequest.field_e = -(var3_intLifetime1 >> 1) + var3_intLifetime1 + CanvasInputAndViewportState.field_c;
           for (var4Lifetime2 = 0; var4Lifetime2 < mn.field_q.length; var4Lifetime2++) {
@@ -344,8 +344,8 @@ final class bl extends l {
               CampaignScoreSubmission.field_C[var4Lifetime3][0] = -MusicPatchEnvelope.field_l + var8Lifetime1;
               CampaignScoreSubmission.field_C[var4Lifetime3][1] = var5Lifetime3;
               CampaignScoreSubmission.field_C[var4Lifetime3][2] = (MusicPatchEnvelope.field_l << 1) + var7Lifetime2;
-              CampaignScoreSubmission.field_C[var4Lifetime3][3] = (qc.field_z << 1) + GameShell.field_z;
-              var5Lifetime3 = var5Lifetime3 + (GameShell.field_z + (qc.field_z << 1) + MusicPatch.field_z);
+              CampaignScoreSubmission.field_C[var4Lifetime3][3] = (WeightedCacheEntry.field_z << 1) + GameShell.field_z;
+              var5Lifetime3 = var5Lifetime3 + (GameShell.field_z + (WeightedCacheEntry.field_z << 1) + MusicPatch.field_z);
             }
             var4Lifetime3++;
           }
@@ -496,7 +496,7 @@ final class bl extends l {
                 MouseWheelInput.field_c.drawOpaque(42, var10_int - 2);
               } else {
                 if (sf.field_e[var3] >= SocketConnector.field_c[var3]) {
-                  kq.field_Kb.drawOpaque(42, var10_int - 2);
+                  ContextMenuWidget.field_Kb.drawOpaque(42, var10_int - 2);
                 } else {
                   if (!(SocketConnector.field_c[var3] > DisplacementTextureFilter.field_E[var3])) {
                     hh.field_a.drawOpaque(42, var10_int - 2);

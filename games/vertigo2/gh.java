@@ -126,54 +126,54 @@ final class gh {
         Sprite var20Lifetime5;
         Sprite var20Lifetime6;
         try {
-          oq.a((ScrollableWidgetPane) null, param2, 4462, -1, (String) null, (int[]) null, param0, 0L, (String) null);
+          StrongCacheEntry.a((ScrollableWidgetPane) null, param2, 4462, -1, (String) null, (int[]) null, param0, 0L, (String) null);
           if (param2 == 0) {
             var9 = un.field_Lb;
             var11 = kb.field_d[0];
             var20 = var11;
             var20Lifetime2 = var11;
             var10 = AccountNameLoginRequest.field_i;
-            var9.field_n.a(var10, var11, 11, -78);
+            var9.field_n.addMenuActionWithIcon(var10, var11, 11, -78);
             var12 = un.field_Lb;
             var14 = kb.field_d[1];
             var20Lifetime3 = var14;
             var20Lifetime4 = var14;
             var13 = LobbyAndChatMessages.field_i;
-            var12.field_n.a(var13, var14, 12, -77);
+            var12.field_n.addMenuActionWithIcon(var13, var14, 12, -77);
             var15 = un.field_Lb;
             var17 = kb.field_d[2];
             var20Lifetime5 = var17;
             var20Lifetime6 = var17;
             var16 = on.field_d;
-            var15.field_n.a(var16, var17, 13, -88);
+            var15.field_n.addMenuActionWithIcon(var16, var17, 13, -88);
           }
           if (1 == param2) {
             var18 = un.field_Lb;
             var20Lifetime1 = kb.field_d[0];
             var19 = TiledSpriteTextureFilter.field_G;
-            var18.field_n.a(var19, var20Lifetime1, 11, -126);
+            var18.field_n.addMenuActionWithIcon(var19, var20Lifetime1, 11, -126);
             var21 = un.field_Lb;
             var23 = kb.field_d[1];
             var22 = ArrayWidgetContainer.field_D;
-            var21.field_n.a(var22, var23, 12, param1 - 122);
+            var21.field_n.addMenuActionWithIcon(var22, var23, 12, param1 - 122);
             var24 = un.field_Lb;
             var26 = kb.field_d[2];
             var25 = ResizableModalDialog.field_P;
-            var24.field_n.a(var25, var26, 13, -60);
+            var24.field_n.addMenuActionWithIcon(var25, var26, 13, -60);
           }
           if (param2 == 2) {
             var27 = un.field_Lb;
             var29 = kb.field_d[0];
             var28 = QuickChatCategoryDefinition.field_E;
-            var27.field_n.a(var28, var29, 11, -71);
+            var27.field_n.addMenuActionWithIcon(var28, var29, 11, -71);
             var30 = un.field_Lb;
             var32 = kb.field_d[1];
             var31 = TextureFilterFactory.field_c;
-            var30.field_n.a(var31, var32, 12, -128);
+            var30.field_n.addMenuActionWithIcon(var31, var32, 12, -128);
             var33 = un.field_Lb;
             var35 = kb.field_d[2];
             var34 = LobbyAndChatMessages.field_d;
-            var33.field_n.a(var34, var35, 13, -62);
+            var33.field_n.addMenuActionWithIcon(var34, var35, 13, -62);
           }
           var36 = un.field_Lb;
           var4 = param0.field_ob;
@@ -183,7 +183,7 @@ final class gh {
           }
           var6 = param0.field_Fb;
           var7 = param0.field_db;
-          var36.field_n.c(var7, var5, -1220, var4, var6);
+          var36.field_n.layoutPopupAtAnchor(var7, var5, -1220, var4, var6);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "gh.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
@@ -202,18 +202,18 @@ final class gh {
           if (jp.field_n != null) {
             pd.a(-1, param3, 1048576, param2, param0);
           }
-          if (null != qc.field_v) {
+          if (null != WeightedCacheEntry.field_v) {
             var4_ref = MatchResultsRequest.field_r;
             synchronized (var4_ref) {
-              qc.field_v.setChannelGain(param3, -1, (byte) -61);
+              WeightedCacheEntry.field_v.setChannelGain(param3, -1, (byte) -61);
               if (param0 == GameMenuScreen.field_e) {
                 return;
               }
-              qc.field_v.stopPlayback(true);
+              WeightedCacheEntry.field_v.stopPlayback(true);
               MatchResultsRequest.field_r.flushAndMarkDrainCheck();
               GameMenuScreen.field_e = param0;
               if (null != GameMenuScreen.field_e) {
-                qc.field_v.playTrack(-15, GameMenuScreen.field_e, param2);
+                WeightedCacheEntry.field_v.playTrack(-15, GameMenuScreen.field_e, param2);
               }
             }
           }

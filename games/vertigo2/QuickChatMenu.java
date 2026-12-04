@@ -1,17 +1,17 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aa extends UiPanel {
+final class QuickChatMenu extends UiPanel {
     private int[] field_Ob;
     private int field_Rb;
     static int[] field_Jb;
-    private aa field_Ib;
+    private QuickChatMenu field_Ib;
     private char[] field_Hb;
     private int field_Pb;
     static int field_Vb;
     private int field_Tb;
     private int field_Mb;
-    private aa[] field_Wb;
+    private QuickChatMenu[] field_Wb;
     private int field_Ub;
     private int field_Qb;
     static String[] field_Sb;
@@ -19,18 +19,18 @@ final class aa extends UiPanel {
     private int field_Kb;
     private int field_Nb;
 
-    final boolean a(int param0, boolean param1, int param2) {
+    final boolean handleQuickChatMenuKey(int param0, boolean param1, int param2) {
         int var6 = 0;
         int var7 = Vertigo2.field_L ? 1 : 0;
         int var4 = DebouncedFieldValidator.field_f == 85 ? 1 : 0;
         if (null != this.field_Ib) {
           if (var4 != 0 &&
             this.field_Ib.field_Ub == -1) {
-            this.a((byte) 34);
-            this.c(0, 0);
+            this.resetMenuSelection((byte) 34);
+            this.setExpansionTicks(0, 0);
             return true;
           }
-          return this.field_Ib.a(param0, false, param2);
+          return this.field_Ib.handleQuickChatMenuKey(param0, false, param2);
         }
         if (null == this.field_Ib &&
           TextureOperator.field_n == this &&
@@ -45,18 +45,18 @@ final class aa extends UiPanel {
           }
           for (var6 = 0; this.field_Hb.length > var6; var6++) {
             if (this.field_Hb[var6] == var5) {
-              this.a(var6, param2, 32768, param0);
+              this.activateQuickChatOption(var6, param2, 32768, param0);
               return true;
             }
           }
         }
         if (param1) {
-          this.a((byte) -1);
+          this.resetMenuSelection((byte) -1);
         }
         return false;
     }
 
-    aa(long param0, UiPanel param1, UiPanel param2, UiPanel param3, aa[] param4, int[] param5, String[] param6, char[] param7) {
+    QuickChatMenu(long param0, UiPanel param1, UiPanel param2, UiPanel param3, QuickChatMenu[] param4, int[] param5, String[] param6, char[] param7) {
         super(param0, param1);
         int var13 = 0;
         RuntimeException stackIn_15_0 = null;
@@ -113,7 +113,7 @@ final class aa extends UiPanel {
             }
           }
           this.field_Nb = this.field_Nb + (fm.field_g.field_x + 10);
-          this.c(0, 12);
+          this.setExpansionTicks(0, 12);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -165,7 +165,7 @@ final class aa extends UiPanel {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final void layoutQuickChatMenu(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var7;
         int var8;
         int var9;
@@ -177,7 +177,7 @@ final class aa extends UiPanel {
         this.setBoundsAndResetScroll(107, this.field_Qb, this.field_Rb, param0 - this.field_Rb, param4);
         if (param1 != this.field_Kb) {
           this.field_Kb = param1;
-          this.c(0, this.field_Pb);
+          this.setExpansionTicks(0, this.field_Pb);
         }
         for (var8 = 0; var8 < this.field_Tb; var8++) {
           this.field_Lb[var8].a(this.field_Lb[var8].field_N, this.field_Qb, param2, this.field_Mb, param3, 1, 0);
@@ -187,11 +187,11 @@ final class aa extends UiPanel {
           var8Lifetime1 = this.field_Wb[this.field_Ub].field_Tb;
           for (var9 = this.field_N + this.field_Mb * (this.field_Ub + var8Lifetime1); param0 < var9; var9 = var9 - this.field_Mb) {
           }
-          this.field_Wb[this.field_Ub].a(var9, this.field_Lb[this.field_Ub].field_C, param2, param3, param4 + this.field_Qb, 122);
+          this.field_Wb[this.field_Ub].layoutQuickChatMenu(var9, this.field_Lb[this.field_Ub].field_C, param2, param3, param4 + this.field_Qb, 122);
         }
     }
 
-    private final void c(int param0, int param1) {
+    private final void setExpansionTicks(int param0, int param1) {
         int var5 = 0;
         int var3 = 0;
         int var4 = 0;
@@ -204,7 +204,7 @@ final class aa extends UiPanel {
         }
     }
 
-    final void a(byte param0) {
+    final void resetMenuSelection(byte param0) {
         int var3 = 0;
         nk var4 = null;
         int var5 = Vertigo2.field_L ? 1 : 0;
@@ -216,25 +216,25 @@ final class aa extends UiPanel {
           var4.field_V = false;
         }
         if (param0 != 34) {
-          this.a(-5, -11, -120, 53);
+          this.activateQuickChatOption(-5, -11, -120, 53);
         }
         if (null != this.field_Ib) {
-          this.field_Ib.a((byte) 34);
+          this.field_Ib.resetMenuSelection((byte) 34);
           this.field_Ib.unlink(2);
         }
         this.field_Ib = null;
         this.field_Ub = -1;
-        this.c(param0 ^ 34, 12);
+        this.setExpansionTicks(param0 ^ 34, 12);
     }
 
-    final int k(int param0) {
+    final int getExpandedMenuWidth(int param0) {
         if (param0 != 12282) {
           this.field_Pb = 32;
         }
-        return this.field_Qb + (this.field_Ib != null ? this.field_Ib.k(12282) : 0);
+        return this.field_Qb + (this.field_Ib != null ? this.field_Ib.getExpandedMenuWidth(12282) : 0);
     }
 
-    private final void a(int param0, int param1, int param2, int param3) {
+    private final void activateQuickChatOption(int param0, int param1, int param2, int param3) {
         int var5;
         int var6;
         int var7;
@@ -242,15 +242,15 @@ final class aa extends UiPanel {
         var7 = Vertigo2.field_L ? 1 : 0;
         if (this.field_Ub != param0) {
           if (this.field_Wb[param0] != null) {
-            this.a((byte) 34);
-            this.c(0, 0);
+            this.resetMenuSelection((byte) 34);
+            this.setExpansionTicks(0, 0);
             this.field_Ub = param0;
             this.field_Ib = this.field_Wb[this.field_Ub];
             NormalMapTextureFilter.a(this.field_Ib, -1);
-            this.field_Ib.c(0, 12);
+            this.field_Ib.setExpansionTicks(0, 12);
           } else {
             if (this.field_Ob[param0] == -1) {
-              or.b((byte) 110);
+              RotationQuaternion.openQuickChatHelp((byte) 110);
               LinearRemapTextureFilter.g(0);
             } else {
               var5 = this.field_Ob[param0] | 32768;
@@ -270,56 +270,56 @@ final class aa extends UiPanel {
             }
           }
         } else {
-          this.a((byte) 34);
-          this.c(param2 - 32768, 0);
+          this.resetMenuSelection((byte) 34);
+          this.setExpansionTicks(param2 - 32768, 0);
         }
         if (param2 != 32768) {
-          this.field_Wb = (aa[]) null;
+          this.field_Wb = (QuickChatMenu[]) null;
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void processPickedMenuOptions(int param0, int param1, int param2) {
         int var4_int = 0;
         nk var5;
         int var6;
         nk stackIn_7_0 = null;
         boolean stackIn_8_1 = false;
-        aa var4;
-        aa var7;
+        QuickChatMenu var4;
+        QuickChatMenu var7;
         var6 = Vertigo2.field_L ? 1 : 0;
         for (var4_int = 0; var4_int < this.field_Lb.length; var4_int++) {
           var5 = this.field_Lb[var4_int];
           if (1 == var5.field_tb) {
-            this.a(var4_int, param0, 32768, param2);
+            this.activateQuickChatOption(var4_int, param0, 32768, param2);
             stackIn_7_0 = var5;
             stackIn_8_1 = (this.field_Ub == var4_int);
             stackIn_7_0.field_V = stackIn_8_1;
           }
         }
         if (param1 != 538) {
-          this.a((byte) -37);
+          this.resetMenuSelection((byte) -37);
         }
         if (this.field_Ub != -1) {
           var7 = this.field_Wb[this.field_Ub];
           var4 = var7;
           if (var4 != null) {
-            var7.a(param0, 538, param2);
+            var7.processPickedMenuOptions(param0, 538, param2);
           }
         }
         if (this.field_Pb > 0) {
-          this.c(0, -1 + this.field_Pb);
+          this.setExpansionTicks(0, -1 + this.field_Pb);
         }
     }
 
     public static void clearStaticReferences(int param0) {
         field_Jb = null;
         if (param0 != -29238) {
-          aa.clearStaticReferences(73);
+          QuickChatMenu.clearStaticReferences(73);
         }
         field_Sb = null;
     }
 
-    final boolean l(int param0) {
+    final boolean hasPressedMenuOption(int param0) {
         int var4 = 0;
         nk var5 = null;
         int var6 = Vertigo2.field_L ? 1 : 0;
@@ -331,7 +331,7 @@ final class aa extends UiPanel {
         }
         if (var2 == 0 && this.field_Ub != -1 &&
           this.field_Wb[this.field_Ub] != null) {
-          var2 = this.field_Wb[this.field_Ub].l(0) ? 1 : 0;
+          var2 = this.field_Wb[this.field_Ub].hasPressedMenuOption(0) ? 1 : 0;
         }
         return var2 != 0;
     }

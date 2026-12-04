@@ -272,7 +272,7 @@ final class StripePatternTextureFilter extends TextureOperator {
         try {
           var1 = kb.field_a;
           synchronized (var1) {
-            mm.field_a = mm.field_a + 1;
+            HighscoreAndChatSupport.field_a = HighscoreAndChatSupport.field_a + 1;
             MusicPatchPcmStream.field_B = ah.field_l;
             if (StatusMessageDialogSupport.field_w < 0) {
               var5 = 0;

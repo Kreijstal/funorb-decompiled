@@ -148,7 +148,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
               this.field_E[var4_int] = vj.a((CharSequence) ((Object) param0[var4_int]), (byte) 8).replace(' ', ' ');
             }
-            var4 = new jc(qc.field_x, 0, 1);
+            var4 = new jc(WeightedCacheEntry.field_x, 0, 1);
             if (param1 != -1546) {
               return;
             }
@@ -200,7 +200,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         if (param1 != 0) {
           return;
         }
-        BitmapFont var5 = qc.field_x;
+        BitmapFont var5 = WeightedCacheEntry.field_x;
         if (null != this.field_E) {
           var5.drawParagraph(RegistrationAndRespawnUi.field_a, this.x + param2, param3 + this.y, this.width, 20, 16777215, -1, 0, 0, var5.field_M + var5.field_z);
         }

@@ -78,7 +78,7 @@ final class StripedProgressWidget extends UiWidget {
     }
 
     final static void i(int param0) {
-        FullscreenAndNameEntrySupport.a((byte) 126);
+        FullscreenAndNameEntrySupport.leaveAlternateDisplayFrame((byte) 126);
         if (null != DisplayNameSelectionPanel.field_F) {
           Vertigo2.a(DisplayNameSelectionPanel.field_F, (byte) -35);
         }
@@ -151,8 +151,8 @@ final class StripedProgressWidget extends UiWidget {
     }
 
     final static void a(Archive param0, boolean param1, byte param2, Archive param3, Archive param4) {
-        DisplayMode.field_c = qc.a(param2 + 7, "");
-        DisplayMode.field_c.a(0, false);
+        DisplayMode.field_c = WeightedCacheEntry.createAccountTextValidation(param2 + 7, "");
+        DisplayMode.field_c.setValidationResult(0, false);
         if (param2 != -7) {
           return;
         }
@@ -333,7 +333,7 @@ final class StripedProgressWidget extends UiWidget {
             field_L = (String) null;
           }
           bl.field_N = (BitmapFont) ((Object) ContentTransitionDialog.loadBitmapFontByName(param1, 12, param0, "commonui", "arezzo12"));
-          qc.field_x = (BitmapFont) ((Object) ContentTransitionDialog.loadBitmapFontByName(param1, param3 ^ -53, param0, "commonui", "arezzo14"));
+          WeightedCacheEntry.field_x = (BitmapFont) ((Object) ContentTransitionDialog.loadBitmapFontByName(param1, param3 ^ -53, param0, "commonui", "arezzo14"));
           sg.field_a = (BitmapFont) ((Object) ContentTransitionDialog.loadBitmapFontByName(param1, param3 ^ -53, param0, "commonui", "arezzo14bold"));
           var17 = new Sprite(param2.getFileByName("button.gif", "", 0), (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F));
           vl.a(0, "commonui", param1, "dropdown");

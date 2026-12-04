@@ -81,7 +81,7 @@ final class ChatHistoryAndClientUi {
         }
         QuickChatCategoryArchive.a(param7, param2, param5, param1, param4, param6, 0);
         ClientException.a((byte) -121, vd.field_d, param1, param6, param5);
-        lo.field_d = lo.field_d + 1;
+        WeightedObjectCache.field_d = WeightedObjectCache.field_d + 1;
     }
 
     final static void a(byte param0, int param1) {

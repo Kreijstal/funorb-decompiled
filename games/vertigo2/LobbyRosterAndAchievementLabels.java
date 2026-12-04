@@ -23,10 +23,10 @@ final class LobbyRosterAndAchievementLabels {
     }
 
     final static void a(byte param0) {
-        AchievementLabelsAndKeyboardState.field_c = new String[kq.field_Jb];
+        AchievementLabelsAndKeyboardState.field_c = new String[ContextMenuWidget.field_Jb];
         AchievementLabelsAndKeyboardState.field_c[16] = g.field_b;
         AchievementLabelsAndKeyboardState.field_c[21] = LabeledWidgetContainer.field_L;
-        AchievementLabelsAndKeyboardState.field_c[17] = mm.field_b;
+        AchievementLabelsAndKeyboardState.field_c[17] = HighscoreAndChatSupport.field_b;
         AchievementLabelsAndKeyboardState.field_c[4] = GamePanelPresentation.field_a;
         AchievementLabelsAndKeyboardState.field_c[9] = SocketConnector.field_d;
         AchievementLabelsAndKeyboardState.field_c[19] = DropTargetWidgetContainer.field_M;
@@ -36,7 +36,7 @@ final class LobbyRosterAndAchievementLabels {
         AchievementLabelsAndKeyboardState.field_c[5] = TextLayout.field_a;
         AchievementLabelsAndKeyboardState.field_c[7] = EmailFormatValidator.field_l;
         AchievementLabelsAndKeyboardState.field_c[param0] = jp.field_j;
-        AchievementLabelsAndKeyboardState.field_c[15] = pp.field_x;
+        AchievementLabelsAndKeyboardState.field_c[15] = IncomingPlayerInputBatch.field_x;
         AchievementLabelsAndKeyboardState.field_c[20] = CurveTextureFilter.field_z;
     }
 

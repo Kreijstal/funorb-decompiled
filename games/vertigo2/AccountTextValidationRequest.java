@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bk {
+final class AccountTextValidationRequest {
     static String field_d;
     private boolean field_e;
     static String field_b;
@@ -9,7 +9,7 @@ final class bk {
     static int field_f;
     private String field_a;
 
-    final String d(byte param0) {
+    final String getValidationText(byte param0) {
         if (param0 < 104) {
           this.field_e = false;
           return this.field_a;
@@ -75,7 +75,7 @@ final class bk {
               var2 = var2 + eb.field_h;
             }
             if (var4 >= 0) {
-              hd.field_f.drawString(var6, var8, SpriteSheetLoader.field_r + var2, var5, -1);
+              OutgoingPlayerInputQueue.field_f.drawString(var6, var8, SpriteSheetLoader.field_r + var2, var5, -1);
               var2 = var2 + (ml.field_v + vo.field_y + eb.field_h);
             } else {
               oc.field_s.drawString(var6, var8, ColorGradientTextureFilter.field_G + var2, var5, -1);
@@ -90,11 +90,11 @@ final class bk {
         }
     }
 
-    final void a(int param0, boolean param1) {
+    final void setValidationResult(int param0, boolean param1) {
         this.field_e = param1 ? true : false;
         this.field_c = true;
         if (param0 != 0) {
-          bk.b((byte) 100);
+          AccountTextValidationRequest.b((byte) 100);
         }
     }
 
@@ -110,7 +110,7 @@ final class bk {
         try {
           if (param3 != -2724) {
             var5 = (Archive) null;
-            bk.loadSpriteFramesById(-14, -96, (Archive) null, 39);
+            AccountTextValidationRequest.loadSpriteFramesById(-14, -96, (Archive) null, 39);
           }
           if (SpriteSheetLoader.decodeSpriteSheetFromArchive(124, param0, param1, param2)) {
             stackIn_6_0 = IsaacCipher.createSpritesFromDecodedPixels(param3 + 2846);
@@ -140,22 +140,22 @@ final class bk {
         field_b = null;
     }
 
-    final boolean a(byte param0) {
+    final boolean isValidationComplete(byte param0) {
         if (param0 >= -61) {
           return true;
         }
         return this.field_c;
     }
 
-    final boolean c(byte param0) {
+    final boolean isValidationAccepted(byte param0) {
         if (param0 > -109) {
-          bk.b((byte) -90);
+          AccountTextValidationRequest.b((byte) -90);
           return this.field_e;
         }
         return this.field_e;
     }
 
-    bk(String param0) {
+    AccountTextValidationRequest(String param0) {
         this.field_e = false;
         this.field_c = false;
         try {

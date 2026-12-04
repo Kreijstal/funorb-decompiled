@@ -239,7 +239,7 @@ final class MidiPcmStream extends PcmStream {
             }
             GameMenuScreen.field_e = param3;
             if (GameMenuScreen.field_e != null) {
-              qc.field_v.a(param5, param1, true, param4, param0, GameMenuScreen.field_e);
+              WeightedCacheEntry.field_v.a(param5, param1, true, param4, param0, GameMenuScreen.field_e);
             }
           }
           return;
@@ -461,11 +461,11 @@ final class MidiPcmStream extends PcmStream {
     }
 
     final static String h(int param0) {
-        if (!(qc.field_A >= param0)) {
+        if (!(WeightedCacheEntry.field_A >= param0)) {
           return CanvasInputAndMusicPatchSupport.field_g;
         }
-        if (null != qc.field_B) {
-          if (!qc.field_B.ensureIndexLoaded(0)) {
+        if (null != WeightedCacheEntry.field_B) {
+          if (!WeightedCacheEntry.field_B.ensureIndexLoaded(0)) {
             return eb.field_a;
           }
           return NormalMapTextureFilter.field_A;

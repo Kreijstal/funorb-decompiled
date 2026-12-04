@@ -26,7 +26,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         BirthDateChatEnableForm.field_L.setBoundsAndResetScroll(88, param0, param3, param2, param6);
         if (param4 == -4803) {
           if (TextureOperator.field_n != null) {
-            TextureOperator.field_n.a(param3, param3, param1, param5, -FullscreenStatusDialog.field_Y + param5, -126);
+            TextureOperator.field_n.layoutQuickChatMenu(param3, param3, param1, param5, -FullscreenStatusDialog.field_Y + param5, -126);
           }
           return;
         }

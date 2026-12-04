@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pp extends IntrusiveNode {
+final class IncomingPlayerInputBatch extends IntrusiveNode {
     static String field_w;
     static String field_r;
     private int[] field_q;
@@ -33,7 +33,7 @@ final class pp extends IntrusiveNode {
         return ExternalTextureFilter.field_D.field_Mb;
     }
 
-    final boolean a(boolean[] param0, int[] param1, int param2) {
+    final boolean readNextPlayerInputs(boolean[] param0, int[] param1, int param2) {
         int dupTemp$0 = 0;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
@@ -89,7 +89,7 @@ final class pp extends IntrusiveNode {
         }
     }
 
-    final int a(byte param0, int param1) {
+    final int getPlayerInputTickAdjustment(byte param0, int param1) {
         if (param0 != 76) {
           this.field_z = -29;
           return this.field_o[param1];
@@ -104,15 +104,15 @@ final class pp extends IntrusiveNode {
         return ja.field_f.field_Nb;
     }
 
-    final boolean b(boolean param0, int param1) {
+    final boolean hasPlayerInputAcknowledgment(boolean param0, int param1) {
         if (param0) {
-          pp.a((byte) 19);
+          IncomingPlayerInputBatch.a((byte) 19);
           return this.field_t[param1];
         }
         return this.field_t[param1];
     }
 
-    final int b(int param0, int param1) {
+    final int getPlayerAcknowledgedSequence(int param0, int param1) {
         if (param1 > -58) {
           return -97;
         }
@@ -122,13 +122,13 @@ final class pp extends IntrusiveNode {
     final static UiPanel a(int param0) {
         if (param0 != 12) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          pp.isAppletStartupMarkerSet((java.applet.Applet) null, 100);
+          IncomingPlayerInputBatch.isAppletStartupMarkerSet((java.applet.Applet) null, 100);
           return BlastDebrisModel.getIgnoreListContent(117);
         }
         return BlastDebrisModel.getIgnoreListContent(117);
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawRoundedDialogFrame(int param0, byte param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         Sprite var8 = new Sprite(param3, param6);
         int[] var9 = SoftwareRasterizer.field_l;
         int var10 = SoftwareRasterizer.field_e;
@@ -197,7 +197,7 @@ final class pp extends IntrusiveNode {
         }
     }
 
-    final void a(byte param0, int param1, BitPacketBuffer param2) {
+    final void decodePlayerInputBatch(byte param0, int param1, BitPacketBuffer param2) {
         int var4_int = 0;
         int var5 = 0;
         boolean[] stackIn_9_0 = null;
@@ -252,7 +252,7 @@ final class pp extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, boolean param1, int param2) {
+    final static void processAbuseReportDialogResult(int param0, boolean param1, int param2) {
         int var3 = 0;
         int var4 = 0;
         if (WeaveTextureFilter.field_z != null) {
@@ -269,10 +269,10 @@ final class pp extends IntrusiveNode {
         if (param0 <= -46) {
           return;
         }
-        pp.f(63);
+        IncomingPlayerInputBatch.f(63);
     }
 
-    pp(int param0) {
+    IncomingPlayerInputBatch(int param0) {
         this.field_n = new int[param0];
         this.field_u = new int[param0][10];
         this.field_q = new int[param0];

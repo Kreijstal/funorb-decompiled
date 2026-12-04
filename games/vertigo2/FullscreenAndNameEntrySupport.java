@@ -8,7 +8,7 @@ final class FullscreenAndNameEntrySupport {
 
     final static boolean a(int param0) {
         int var1 = -123 / ((param0 - 52) / 44);
-        if (qc.field_A < 20) {
+        if (WeightedCacheEntry.field_A < 20) {
           return true;
         }
         if (!ArchiveNetworkClient.c((byte) -38)) {
@@ -80,7 +80,7 @@ final class FullscreenAndNameEntrySupport {
         }
     }
 
-    final static void a(byte param0) {
+    final static void leaveAlternateDisplayFrame(byte param0) {
         if (CellularNoiseTextureFilter.field_L == null) {
           return;
         }

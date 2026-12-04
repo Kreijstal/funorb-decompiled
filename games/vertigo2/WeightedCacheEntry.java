@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class qc extends DualLinkNode {
+abstract class WeightedCacheEntry extends DualLinkNode {
     static Archive field_B;
     static MidiPcmStream field_v;
     static int field_A;
@@ -13,7 +13,7 @@ abstract class qc extends DualLinkNode {
     static byte[] field_w;
     static BitmapFont field_x;
 
-    abstract Object a(byte param0);
+    abstract Object getCachedValue(byte param0);
 
     public static void clearStaticReferences(int param0) {
         field_y = null;
@@ -25,14 +25,14 @@ abstract class qc extends DualLinkNode {
           field_w = null;
           return;
         }
-        qc.clearStaticReferences(126);
+        WeightedCacheEntry.clearStaticReferences(126);
         field_v = null;
         field_w = null;
     }
 
-    final static bk a(int param0, String param1) {
+    final static AccountTextValidationRequest createAccountTextValidation(int param0, String param1) {
         RuntimeException var2 = null;
-        bk stackIn_3_0 = null;
+        AccountTextValidationRequest stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -41,7 +41,7 @@ abstract class qc extends DualLinkNode {
           if (param0 != 0) {
             field_t = -26;
           }
-          stackIn_3_0 = new bk(param1);
+          stackIn_3_0 = new AccountTextValidationRequest(param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -57,9 +57,9 @@ abstract class qc extends DualLinkNode {
         }
     }
 
-    abstract boolean i(int param0);
+    abstract boolean isSoftReference(int param0);
 
-    final static void a(String param0, int param1) {
+    final static void updateTooltipState(String param0, int param1) {
         int stackIn_17_0 = 0;
         RuntimeException stackIn_43_0 = null;
         StringBuilder stackIn_43_1 = null;
@@ -73,9 +73,9 @@ abstract class qc extends DualLinkNode {
         try {
           TextureFilterFactory.field_b = TextureFilterFactory.field_b + 1;
           if (GrayscaleTintTextureFilter.field_E == -1 &&
-            or.field_c == -1) {
+            RotationQuaternion.field_c == -1) {
             GrayscaleTintTextureFilter.field_E = PacketBuffer.field_n;
-            or.field_c = gb.field_d;
+            RotationQuaternion.field_c = gb.field_d;
           }
           boolean decompiledFrameRemainder0 = true;
           if (param0 != null) {
@@ -115,7 +115,7 @@ abstract class qc extends DualLinkNode {
               MusicPatchEnvelope.field_o = false;
             }
             hn.field_n = GrayscaleTintTextureFilter.field_E;
-            ContentTransitionDialog.field_db = or.field_c;
+            ContentTransitionDialog.field_db = RotationQuaternion.field_c;
           }
           PlayerContextMenuResources.field_a = param0;
           if (!MusicPatchEnvelope.field_o &&
@@ -123,14 +123,14 @@ abstract class qc extends DualLinkNode {
             PlayerState.field_s) {
             hn.field_n = GrayscaleTintTextureFilter.field_E;
             TextureFilterFactory.field_b = 0;
-            ContentTransitionDialog.field_db = or.field_c;
+            ContentTransitionDialog.field_db = RotationQuaternion.field_c;
           }
           if (MusicPatchEnvelope.field_o &&
             TextureFilterFactory.field_b == td.field_g) {
             MusicPatchEnvelope.field_o = false;
             TextureFilterFactory.field_b = 0;
           }
-          or.field_c = -1;
+          RotationQuaternion.field_c = -1;
           var2_intLifetime1 = -102 % ((-47 - param1) / 38);
           GrayscaleTintTextureFilter.field_E = -1;
           return;
@@ -148,7 +148,7 @@ abstract class qc extends DualLinkNode {
         }
     }
 
-    qc(int param0) {
+    WeightedCacheEntry(int param0) {
         this.field_C = param0;
     }
 

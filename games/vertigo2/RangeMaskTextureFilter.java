@@ -166,7 +166,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
           }
           try {
             if (param0 == MusicPatch.field_t) {
-              IntHashTable.field_f = or.field_f.requestSocket(param0 - 108, MatchingFieldValidator.field_l, IrregularBrickTextureFilter.field_H);
+              IntHashTable.field_f = RotationQuaternion.field_f.requestSocket(param0 - 108, MatchingFieldValidator.field_l, IrregularBrickTextureFilter.field_H);
               MusicPatch.field_t = MusicPatch.field_t + 1;
             }
             if (1 == MusicPatch.field_t) {
@@ -179,7 +179,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
               }
             }
             if (MusicPatch.field_t == 2) {
-              HashNoiseTextureFilter.field_y = new BufferedSocket((java.net.Socket) (IntHashTable.field_f.result), or.field_f);
+              HashNoiseTextureFilter.field_y = new BufferedSocket((java.net.Socket) (IntHashTable.field_f.result), RotationQuaternion.field_f);
               var2 = new PacketBuffer(13);
               jo.a(var2, ScrollableWidgetPane.field_Kb, FullscreenFocusCanvas.field_a, 124, MouseWheelInput.field_h);
               var2.writeByte(15, param0 - 85);
@@ -265,7 +265,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
           if (!NodeHashTableIterator.a((byte) -105)) {
             if (null != CellularNoiseTextureFilter.field_L &&
               CellularNoiseTextureFilter.field_L.field_e) {
-              FullscreenAndNameEntrySupport.a((byte) 127);
+              FullscreenAndNameEntrySupport.leaveAlternateDisplayFrame((byte) 127);
               JaggrabClient.field_d.showDialog(new FullscreenStatusDialog(JaggrabClient.field_d, ModalDialogHost.field_I), 0);
             }
             return;

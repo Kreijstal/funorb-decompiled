@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kq extends UiPanel {
+final class ContextMenuWidget extends UiPanel {
     private int field_Yb;
     static String field_Vb;
     static int field_Jb;
@@ -30,7 +30,7 @@ final class kq extends UiPanel {
         int var1 = -56 / ((92 - param0) / 32);
     }
 
-    kq(UiPanel param0, Sprite[] param1, UiPanel param2, UiPanel param3, int param4, int param5, int param6, int param7, int param8) {
+    ContextMenuWidget(UiPanel param0, Sprite[] param1, UiPanel param2, UiPanel param3, int param4, int param5, int param6, int param7, int param8) {
         super(0L, param0);
         this.field_Mb = new int[256];
         this.field_Ib = -2;
@@ -49,7 +49,7 @@ final class kq extends UiPanel {
         }
     }
 
-    final void c(int param0, int param1, int param2, int param3, int param4) {
+    final void layoutPopupAtAnchor(int param0, int param1, int param2, int param3, int param4) {
         int var10 = 0;
         int var6;
         int var7;
@@ -156,7 +156,7 @@ final class kq extends UiPanel {
         }
     }
 
-    final int a(boolean param0, boolean param1) {
+    final int updateAndPollMenuAction(boolean param0, boolean param1) {
         int var3 = 0;
         int var4 = Vertigo2.field_L ? 1 : 0;
         this.layoutWidgetInRaster(0, param1);
@@ -169,7 +169,7 @@ final class kq extends UiPanel {
           }
         }
         if (param0) {
-          this.a(true, false);
+          this.updateAndPollMenuAction(true, false);
         }
         if (kf.field_c != 0) {
           return -1;
@@ -177,7 +177,7 @@ final class kq extends UiPanel {
         return this.field_Ib;
     }
 
-    final void a(String param0, Sprite param1, int param2, int param3) {
+    final void addMenuActionWithIcon(String param0, Sprite param1, int param2, int param3) {
         try {
           this.field_Wb[this.field_Tb] = new nk(0L, (UiPanel) null, (UiPanel) null, this.field_Sb, param1, param0);
           if (param3 >= -48) {
@@ -200,7 +200,7 @@ final class kq extends UiPanel {
         field_Kb = null;
         field_Lb = null;
         if (param0 < 110) {
-          kq.a((byte) -85);
+          ContextMenuWidget.a((byte) -85);
         }
         field_Ub = null;
     }
@@ -224,7 +224,7 @@ final class kq extends UiPanel {
             var6 = param3;
           } else {
             var7 = (CharSequence) ((Object) param3);
-            var4_long = kq.encodeBase37AccountName((byte) 123, var7);
+            var4_long = ContextMenuWidget.encodeBase37AccountName((byte) 123, var7);
           }
           stackIn_4_0 = StripePatternTextureFilter.createLoginCredentials(param1, (String) (var6), (byte) -7, param0, var4_long);
           return stackIn_4_0;
@@ -248,11 +248,11 @@ final class kq extends UiPanel {
         }
     }
 
-    kq(kq param0) {
+    ContextMenuWidget(ContextMenuWidget param0) {
         this(param0, param0.field_Pb, param0.field_Nb, param0.field_Sb, param0.field_Xb, param0.field_Ob, param0.field_Qb, param0.field_Yb, param0.field_Hb);
     }
 
-    final boolean b(byte param0) {
+    final boolean handleMenuDismissal(byte param0) {
         if (this.field_Ib != -2) {
           return false;
         }
@@ -261,12 +261,12 @@ final class kq extends UiPanel {
         }
         if (param0 != 81) {
           String var3 = (String) null;
-          this.a((String) null, -67, -19);
+          this.addTextMenuAction((String) null, -67, -19);
         }
         return true;
     }
 
-    final void a(String param0, int param1, int param2) {
+    final void addTextMenuAction(String param0, int param1, int param2) {
         try {
           this.field_Wb[this.field_Tb] = new nk((long)param2, (UiPanel) null, (UiPanel) null, this.field_Sb, (Sprite) null, param0);
           this.field_Wb[this.field_Tb].field_Q = this.field_Pb;

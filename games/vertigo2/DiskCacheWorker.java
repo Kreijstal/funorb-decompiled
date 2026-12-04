@@ -3,7 +3,7 @@
  */
 final class DiskCacheWorker implements Runnable {
     static ViewportSizingController field_m;
-    private ak field_e;
+    private DualLinkNodeDeque field_e;
     static int field_b;
     static String field_n;
     static int field_a;
@@ -27,7 +27,7 @@ final class DiskCacheWorker implements Runnable {
         try {
           var3 = this.field_e;
           synchronized (var3) {
-            this.field_e.a(false, param0);
+            this.field_e.addLast(false, param0);
             this.field_d = this.field_d + 1;
             this.field_e.notifyAll();
           }
@@ -74,7 +74,7 @@ final class DiskCacheWorker implements Runnable {
           while (!this.field_j) {
             var2 = this.field_e;
             synchronized (var2) {
-              var7 = (DiskArchiveRequest) (this.field_e.a(-112));
+              var7 = (DiskArchiveRequest) (this.field_e.removeLast(-112));
               if (var7 != null) {
                 this.field_d = this.field_d - 1;
                 decompiledRegionSelector0 = 1;
@@ -150,8 +150,8 @@ final class DiskCacheWorker implements Runnable {
         if (null == hj.field_e) {
           hj.field_e = BumpLightingTextureFilter.a(4, true);
         }
-        if (null == bs.field_Xb) {
-          bs.field_Xb = BrickPatternTextureFilter.a(106, 5, 0, 1);
+        if (null == LobbyPlayerRow.field_Xb) {
+          LobbyPlayerRow.field_Xb = BrickPatternTextureFilter.a(106, 5, 0, 1);
         }
         if (hj.field_e != null &&
           hj.field_e.field_o) {
@@ -160,11 +160,11 @@ final class DiskCacheWorker implements Runnable {
           ResizableModalDialog.field_V = true;
           hj.field_e = null;
         }
-        if (bs.field_Xb != null &&
-          bs.field_Xb.field_p) {
-          var1 = -1 + bs.field_Xb.field_o[0];
+        if (LobbyPlayerRow.field_Xb != null &&
+          LobbyPlayerRow.field_Xb.field_p) {
+          var1 = -1 + LobbyPlayerRow.field_Xb.field_o[0];
           vj.field_h = true;
-          bs.field_Xb = null;
+          LobbyPlayerRow.field_Xb = null;
           if (field_l < var1) {
             field_l = var1;
           }
@@ -192,7 +192,7 @@ final class DiskCacheWorker implements Runnable {
           IntrusiveNodeHashTable.loadAnimatedLogoScene(param3, (byte) -85);
           RadialSelectorWidget.loadFinalFrameLayers(param1 - 1513236, param3);
           uc.a((byte) 73);
-          bs.a((byte) -12);
+          LobbyPlayerRow.renderStartupLogoGlow((byte) -12);
           if (param1 != 1513239) {
             field_f = 65;
           }
@@ -233,7 +233,7 @@ final class DiskCacheWorker implements Runnable {
           var4.field_B = 1;
           var5 = this.field_e;
           synchronized (var5) {
-            var6 = (DiskArchiveRequest) (this.field_e.b((byte) -50));
+            var6 = (DiskArchiveRequest) (this.field_e.beginBackward((byte) -50));
             while (var6 != null) {
               if (~var6.secondaryKey == ~(long)param2 &&
                 var6.field_F == param1 &&
@@ -243,7 +243,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_8_0 = var4;
                 return stackIn_8_0;
               }
-              var6 = (DiskArchiveRequest) (this.field_e.a(true));
+              var6 = (DiskArchiveRequest) (this.field_e.nextBackward(true));
             }
           }
           var4.field_L = param1.read(param2, 27176);
@@ -523,7 +523,7 @@ final class DiskCacheWorker implements Runnable {
           IterableNodeHashTable.field_b = new UiPanel(0L, fm.field_e);
           IterableNodeHashTable.field_b.inheritDefinedStyleProperties(ja.field_e, -104);
           var16 = gk.a(param3, "lobby", "button_mouseover", true);
-          ViewportSizingController.field_c = new kq(ArithmeticCombineTextureFilter.field_B, var12, AccountRequestState.field_b, ja.field_e, 3, 2, Archive.field_j, 3, Archive.field_f);
+          ViewportSizingController.field_c = new ContextMenuWidget(ArithmeticCombineTextureFilter.field_B, var12, AccountRequestState.field_b, ja.field_e, 3, 2, Archive.field_j, 3, Archive.field_f);
           NormalMapTextureFilter.field_B = new UiPanel(0L, ja.field_e);
           NormalMapTextureFilter.field_B.field_bb = 1;
           NormalMapTextureFilter.field_B.field_Y = 1;
@@ -773,7 +773,7 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         AsyncRequest var2 = null;
-        this.field_e = new ak();
+        this.field_e = new DualLinkNodeDeque();
         this.field_d = 0;
         this.field_j = false;
         try {

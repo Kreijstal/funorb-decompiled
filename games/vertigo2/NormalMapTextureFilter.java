@@ -22,7 +22,7 @@ final class NormalMapTextureFilter extends TextureOperator {
         this.field_z = true;
     }
 
-    final static void a(aa param0, int param1) {
+    final static void a(QuickChatMenu param0, int param1) {
         try {
           BirthDateChatEnableForm.field_L.addChildWidget(param0, param1 ^ -120);
           if (param1 != -1) {

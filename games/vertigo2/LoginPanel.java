@@ -126,7 +126,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           this.handleKey('g', -59, 99, (UiWidget) null);
         }
         if (null != this.field_P) {
-          qc.field_x.drawParagraph(this.field_P, this.x + param2 + 20, 15 + this.y + param3, this.width - 40, this.height, 16777215, -1, 1, 0, qc.field_x.field_z);
+          WeightedCacheEntry.field_x.drawParagraph(this.field_P, this.x + param2 + 20, 15 + this.y + param3, this.width - 40, this.height, 16777215, -1, 1, 0, WeightedCacheEntry.field_x.field_z);
         }
         if (null != this.field_K) {
           SoftwareRasterizer.drawHorizontalLine(10 + param2, 134 + param3, this.width - 20, 4210752);
@@ -193,7 +193,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           this.field_H = (EditableTextField) ((Object) new ValidatedTextField(param0, (WidgetEventListener) (this), 100));
           this.field_O = (EditableTextField) ((Object) new ValidatedTextField("", (WidgetEventListener) (this), 20));
           if (this.field_N) {
-            this.field_J = new InteractiveWidget(bk.field_d, (WidgetEventListener) null);
+            this.field_J = new InteractiveWidget(AccountTextValidationRequest.field_d, (WidgetEventListener) null);
             this.field_G = new InteractiveWidget(RegistrationAndRespawnUi.field_b, (WidgetEventListener) null);
             this.field_H.field_F = false;
           } else {
@@ -239,7 +239,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             }
           }
           this.y = 15;
-          var7 = qc.field_x;
+          var7 = WeightedCacheEntry.field_x;
           if (this.field_P != null) {
             this.y = this.y + (5 + var7.textHeight(this.field_P, this.width - 40, var7.field_z));
           }
@@ -349,7 +349,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                   if (this.field_R) {
                     sg.b((byte) 81);
                   } else {
-                    oq.a(true);
+                    StrongCacheEntry.a(true);
                   }
                 }
               }

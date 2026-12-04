@@ -6,19 +6,19 @@ final class QuickChatMenuBuilder {
     static String field_c;
     static String[] field_a;
 
-    final static aa buildQuickChatPhraseMenu(UiPanel param0, UiPanel param1, int param2, int[] param3, UiPanel param4) {
+    final static QuickChatMenu buildQuickChatPhraseMenu(UiPanel param0, UiPanel param1, int param2, int[] param3, UiPanel param4) {
         int var10_int = 0;
         int var5_int = 0;
         String[] var6 = null;
         char[] var7 = null;
-        aa[] var8 = null;
+        QuickChatMenu[] var8 = null;
         int var9 = 0;
         QuickChatPhraseDefinition var11 = null;
         int var12 = 0;
         char[] var13 = null;
         char[] var14 = null;
         Object stackIn_9_0 = null;
-        aa stackIn_11_0 = null;
+        QuickChatMenu stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -41,7 +41,7 @@ final class QuickChatMenuBuilder {
           var14 = new char[var5_int];
           var13 = var14;
           var7 = var13;
-          var8 = new aa[var5_int];
+          var8 = new QuickChatMenu[var5_int];
           var9 = 49;
           try {
             for (var10_int = 0; var10_int < var5_int; var10_int++) {
@@ -55,9 +55,9 @@ final class QuickChatMenuBuilder {
             decompiledCaughtException = decompiledCaughtParameter0;
             var10 = (Exception) (Object) decompiledCaughtException;
             stackIn_9_0 = null;
-            return (aa) (stackIn_9_0);
+            return (QuickChatMenu) (stackIn_9_0);
           }
-          stackIn_11_0 = new aa(0L, param4, param1, param0, var8, param3, var6, var14);
+          stackIn_11_0 = new QuickChatMenu(0L, param4, param1, param0, var8, param3, var6, var14);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
           decompiledCaughtException = decompiledCaughtParameter1;

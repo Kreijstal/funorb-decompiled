@@ -12,8 +12,8 @@ final class hj {
 
     final static void a(int param0, byte param1) {
         AlternateAccountNameLoginRequest.field_k = param0;
-        if (null != qc.field_v) {
-          qc.field_v.setMasterVolume(-82, param0);
+        if (null != WeightedCacheEntry.field_v) {
+          WeightedCacheEntry.field_v.setMasterVolume(-82, param0);
         }
         if (param1 > 121) {
           if (null != jp.field_n) {

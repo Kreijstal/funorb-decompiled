@@ -26,7 +26,7 @@ final class LobbyAndRasterUtilities {
         if (param0 != 132199140) {
           return true;
         }
-        return !DisplayMode.field_c.a((byte) -105) ? true : false;
+        return !DisplayMode.field_c.isValidationComplete((byte) -105) ? true : false;
     }
 
     final static void compactFaceDepthBuckets(int param0) {

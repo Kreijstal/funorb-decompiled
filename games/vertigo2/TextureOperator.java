@@ -6,7 +6,7 @@ abstract class TextureOperator extends IntrusiveNode {
     int field_t;
     static String field_q;
     static UiPanel field_s;
-    static aa field_n;
+    static QuickChatMenu field_n;
     static ArgbSprite field_p;
     kk field_v;
     static char field_r;

@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class hd {
+final class OutgoingPlayerInputQueue {
     static String field_c;
     static long[] field_d;
     private int field_a;
@@ -13,7 +13,7 @@ final class hd {
     private IntrusiveDeque field_e;
     static Archive field_b;
 
-    final int a(byte param0, int param1) {
+    final int acknowledgeInputSequence(byte param0, int param1) {
         IntrusiveDequeCursor var4 = null;
         PlayerInputBatch var5 = null;
         int var6 = Vertigo2.field_L ? 1 : 0;
@@ -24,10 +24,10 @@ final class hd {
         while (var3 != null) {
           if (param1 == var3.field_q) {
             var4 = new IntrusiveDequeCursor(this.field_e);
-            var5 = (PlayerInputBatch) (var4.a(var3, 3));
+            var5 = (PlayerInputBatch) (var4.beginBackwardAt(var3, 3));
             while (var5 != null) {
               var5.unlink(param0 ^ -19);
-              var5 = (PlayerInputBatch) (var4.a((byte) 23));
+              var5 = (PlayerInputBatch) (var4.nextBackward((byte) 23));
             }
             return var3.field_s;
           }
@@ -36,7 +36,7 @@ final class hd {
         return 0;
     }
 
-    final int a(boolean param0, int param1) {
+    final int getInputBitsForTick(boolean param0, int param1) {
         int var4 = Vertigo2.field_L ? 1 : 0;
         PlayerInputBatch var3 = (PlayerInputBatch) (this.field_e.beginBackward((byte) 100));
         while (var3 != null) {
@@ -52,14 +52,14 @@ final class hd {
         return -1;
     }
 
-    final int a(int param0) {
+    final int getPendingInputBatchCount(int param0) {
         if (param0 != 16777215) {
           return 90;
         }
         return this.field_e.size(true);
     }
 
-    final void a(boolean param0) {
+    final void writeQueuedInputBatches(boolean param0) {
         BitPacketBuffer var2;
         PlayerInputBatch var3;
         int var4;
@@ -86,7 +86,7 @@ final class hd {
         return;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void recordTickInput(int param0, int param1, int param2) {
         if (param2 != 7829367) {
           field_h = (String) null;
         }
@@ -106,7 +106,7 @@ final class hd {
         var4.appendPackedPlayerInput(param1, param2 - 7829378);
     }
 
-    final static int b(boolean param0) {
+    final static int getCurrentYear(boolean param0) {
         if (param0) {
           return -24;
         }
@@ -125,7 +125,7 @@ final class hd {
         field_f = null;
     }
 
-    final int a(int param0, int param1, byte param2, int param3, int param4) {
+    final int drawInputQueueDiagnostics(int param0, int param1, byte param2, int param3, int param4) {
         Object var16 = null;
         int var17 = Vertigo2.field_L ? 1 : 0;
         int var6 = param4 / 5;
@@ -165,7 +165,7 @@ final class hd {
         var11 = var11 + (param4 + var6);
         ArchiveNetworkClient.field_c.drawString(var21, var11, param3 + var12, 16777215, -1);
         if (param2 != 51) {
-          this.a((byte) -125, 58);
+          this.acknowledgeInputSequence((byte) -125, 58);
         }
         var11 = var11 + (var6 + ArchiveNetworkClient.field_c.maxLineWidth(var21, 640));
         SoftwareRasterizer.fillRectangleAlpha(var11, param3, param4, param1, 8912896, 180);
@@ -215,7 +215,7 @@ final class hd {
         return param3;
     }
 
-    final static void a(byte param0) {
+    final static void resetAccountPromptState(byte param0) {
         ModalDialog.field_J = false;
         rp.field_e = null;
         bl.field_z = null;
@@ -226,7 +226,7 @@ final class hd {
         }
     }
 
-    hd(int param0, int param1) {
+    OutgoingPlayerInputQueue(int param0, int param1) {
         this.field_a = param0;
         if (this.field_a >= 0) {
           this.field_e = new IntrusiveDeque();

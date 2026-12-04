@@ -27,10 +27,10 @@ final class TileTextureFilter extends TextureOperator {
         var3 = this.field_x.a(param0, (byte) 60);
         if (this.field_x.field_i) {
           var5 = StripedProgressWidget.field_M / this.field_C;
-          var6 = aa.field_Vb / this.field_D;
+          var6 = QuickChatMenu.field_Vb / this.field_D;
           if (0 < var6) {
             var7 = param0 % var6;
-            var4 = this.getInputMonochromeRow(0, -1, var7 * aa.field_Vb / var6);
+            var4 = this.getInputMonochromeRow(0, -1, var7 * QuickChatMenu.field_Vb / var6);
           } else {
             var4 = this.getInputMonochromeRow(0, -1, 0);
           }
@@ -167,10 +167,10 @@ final class TileTextureFilter extends TextureOperator {
         var3 = var17;
         if (this.field_v.field_c) {
           var5 = StripedProgressWidget.field_M / this.field_C;
-          var6 = aa.field_Vb / this.field_D;
+          var6 = QuickChatMenu.field_Vb / this.field_D;
           if (0 < var6) {
             var7_int = param1 % var6;
-            var4 = this.getInputColorRow(0, 3, var7_int * aa.field_Vb / var6);
+            var4 = this.getInputColorRow(0, 3, var7_int * QuickChatMenu.field_Vb / var6);
           } else {
             var4 = this.getInputColorRow(0, param0 + 3783, 0);
           }
@@ -206,9 +206,9 @@ final class TileTextureFilter extends TextureOperator {
 
     final static void b(byte param0) {
         int var1 = -81 % ((47 - param0) / 34);
-        if (lo.field_k != null) {
-          lo.field_k.close(0);
-          lo.field_k = null;
+        if (WeightedObjectCache.field_k != null) {
+          WeightedObjectCache.field_k.close(0);
+          WeightedObjectCache.field_k = null;
         }
     }
 

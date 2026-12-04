@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mm {
+final class HighscoreAndChatSupport {
     static String field_b;
     static volatile int field_a;
 
-    final static void a(int param0, LeaderboardRequest param1, byte param2) {
+    final static void writeHighscoreQuery(int param0, LeaderboardRequest param1, byte param2) {
         BitPacketBuffer var3 = uh.field_Wb;
         if (param2 != 108) {
           return;
@@ -26,11 +26,11 @@ final class mm {
         field_b = null;
         if (param0 < 104) {
           tn var2 = (tn) null;
-          mm.a((tn) null, -99);
+          HighscoreAndChatSupport.getChatMessageColor((tn) null, -99);
         }
     }
 
-    final static int a(tn param0, int param1) {
+    final static int getChatMessageColor(tn param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         int stackIn_15_0 = 0;
@@ -86,7 +86,7 @@ final class mm {
         }
     }
 
-    final static int[] a(int param0) {
+    final static int[] allocateEightValueBuffer(int param0) {
         if (param0 != 8) {
           return (int[]) null;
         }
@@ -95,7 +95,7 @@ final class mm {
 
     final static boolean b(int param0) {
         if (param0 != -12942) {
-          mm.b(-83);
+          HighscoreAndChatSupport.b(-83);
           if (!QuickChatMenuBuilder.b(49)) {
             return QuickChatPhraseDefinition.field_y <= 0 ? true : false;
           }

@@ -58,7 +58,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
 
     BirthDateChatEnableForm(int param0, int param1, int param2, int param3) {
         super(param0, param1, param2, param3, (WidgetListener) null);
-        this.field_I = new NumericDateInputWidget(new ml(10000536), lo.field_i, 0, 0, 140, 25);
+        this.field_I = new NumericDateInputWidget(new ml(10000536), WeightedObjectCache.field_i, 0, 0, 140, 25);
         this.field_I.setDateValidator(-11808, new BirthDateValidator());
         this.field_J = new InteractiveWidget(CampaignScoreSubmission.field_x, (WidgetEventListener) (this));
         this.field_G = new UiWidget[]{(UiWidget) ((Object) this.field_I), (UiWidget) ((Object) this.field_J)};
@@ -167,14 +167,14 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
               }
             }
             if (var6.field_tb != 0) {
-              oq.a(RadialSelectorWidget.field_O.field_Lb, -1, 4462, -1, var6.field_Mb, (int[]) null, var6, 0L, var6.field_Hb);
+              StrongCacheEntry.a(RadialSelectorWidget.field_O.field_Lb, -1, 4462, -1, var6.field_Mb, (int[]) null, var6, 0L, var6.field_Hb);
               var16 = un.field_Lb;
               var13_ref_String = ClampTextureFilter.field_B;
-              var16.field_n.a(var13_ref_String, 7, 0);
+              var16.field_n.addTextMenuAction(var13_ref_String, 7, 0);
               var17 = un.field_Lb;
               var13 = ModalDialogHost.field_N;
               var14 = MultiplayerLobbyState.field_e;
-              var17.field_n.c(0, var14, -1220, var13, 0);
+              var17.field_n.layoutPopupAtAnchor(0, var14, -1220, var13, 0);
             }
             var5 = var6;
             var6 = (SocialListPlayerRow) (var4.nextBackward(75));
@@ -186,7 +186,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           if (RadialSelectorWidget.field_O.field_Kb.field_tb == 0) {
             return;
           }
-          rc.field_d = new un(RadialSelectorWidget.field_O.field_Kb.field_ob, RadialSelectorWidget.field_O.field_Kb.field_C, RadialSelectorWidget.field_O.field_Kb.field_Fb, RadialSelectorWidget.field_O.field_Kb.field_db, qc.field_y, ArithmeticCombineTextureFilter.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
+          rc.field_d = new un(RadialSelectorWidget.field_O.field_Kb.field_ob, RadialSelectorWidget.field_O.field_Kb.field_C, RadialSelectorWidget.field_O.field_Kb.field_Fb, RadialSelectorWidget.field_O.field_Kb.field_db, WeightedCacheEntry.field_y, ArithmeticCombineTextureFilter.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
           AccountNameAvailabilityValidator.field_n = 3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

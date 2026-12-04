@@ -25,18 +25,18 @@ final class vo extends DefaultTextWidgetRenderer {
           try {
             var6 = null;
             var7 = null;
-            if (null != or.field_f.field_o) {
-              MultiplayerStatusMessages.field_g = new BufferedRandomAccessFile(or.field_f.field_o, 5200, 0);
-              or.field_f.field_o = null;
-              var6 = new SectorCacheStore(255, MultiplayerStatusMessages.field_g, new BufferedRandomAccessFile(or.field_f.field_r, 12000, 0), 2097152);
+            if (null != RotationQuaternion.field_f.field_o) {
+              MultiplayerStatusMessages.field_g = new BufferedRandomAccessFile(RotationQuaternion.field_f.field_o, 5200, 0);
+              RotationQuaternion.field_f.field_o = null;
+              var6 = new SectorCacheStore(255, MultiplayerStatusMessages.field_g, new BufferedRandomAccessFile(RotationQuaternion.field_f.field_r, 12000, 0), 2097152);
             }
             if (MultiplayerStatusMessages.field_g != null) {
               if (null == ProxyAuthenticationRequiredException.field_g) {
-                ProxyAuthenticationRequiredException.field_g = new BufferedRandomAccessFile[or.field_f.field_n.length];
+                ProxyAuthenticationRequiredException.field_g = new BufferedRandomAccessFile[RotationQuaternion.field_f.field_n.length];
               }
               if (null == ProxyAuthenticationRequiredException.field_g[param3]) {
-                ProxyAuthenticationRequiredException.field_g[param3] = new BufferedRandomAccessFile(or.field_f.field_n[param3], 12000, 0);
-                or.field_f.field_n[param3] = null;
+                ProxyAuthenticationRequiredException.field_g[param3] = new BufferedRandomAccessFile(RotationQuaternion.field_f.field_n[param3], 12000, 0);
+                RotationQuaternion.field_f.field_n[param3] = null;
               }
               var7 = new SectorCacheStore(param3, MultiplayerStatusMessages.field_g, ProxyAuthenticationRequiredException.field_g[param3], 2097152);
             }
@@ -161,7 +161,7 @@ final class vo extends DefaultTextWidgetRenderer {
             } else {
               SocketArchiveNetworkClient.field_t = FullscreenNoticeType.field_c;
             }
-            SocketArchiveNetworkClient.field_t = oq.concatenateTextSegments(new CharSequence[]{(CharSequence) ((Object) SocketArchiveNetworkClient.field_t), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) WidgetAppearance.field_j)}, param0 - 31);
+            SocketArchiveNetworkClient.field_t = StrongCacheEntry.concatenateTextSegments(new CharSequence[]{(CharSequence) ((Object) SocketArchiveNetworkClient.field_t), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) WidgetAppearance.field_j)}, param0 - 31);
           }
           BirthDateValidator.field_l.closeDialog((byte) 63);
           p.a(-33);

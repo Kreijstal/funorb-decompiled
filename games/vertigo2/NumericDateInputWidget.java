@@ -92,9 +92,9 @@ final class NumericDateInputWidget extends DateInputWidget {
     final static boolean hasAppletStartupMarker(byte param0) {
         if (param0 > -88) {
           field_M = (HuffmanCodec) null;
-          return pp.isAppletStartupMarkerSet(LoginPanel.getActiveApplet((byte) -124), 0);
+          return IncomingPlayerInputBatch.isAppletStartupMarkerSet(LoginPanel.getActiveApplet((byte) -124), 0);
         }
-        return pp.isAppletStartupMarkerSet(LoginPanel.getActiveApplet((byte) -124), 0);
+        return IncomingPlayerInputBatch.isAppletStartupMarkerSet(LoginPanel.getActiveApplet((byte) -124), 0);
     }
 
     final static boolean isZeroOrSingleBitSet(byte param0, int param1) {

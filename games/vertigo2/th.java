@@ -18,7 +18,7 @@ final class th {
         if (!param0) {
           th.clearStaticReferences((byte) -18);
         }
-        return pp.a((byte) 116);
+        return IncomingPlayerInputBatch.a((byte) 116);
     }
 
     private final void a(qp param0, int param1, int param2) {

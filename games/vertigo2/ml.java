@@ -14,7 +14,7 @@ class ml extends DefaultTextWidgetRenderer {
     static int field_z;
 
     ml(int param0) {
-        this(qc.field_x, param0);
+        this(WeightedCacheEntry.field_x, param0);
     }
 
     ml(BitmapFont param0, int param1) {

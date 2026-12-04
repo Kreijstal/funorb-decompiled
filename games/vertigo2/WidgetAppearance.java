@@ -58,7 +58,7 @@ final class WidgetAppearance {
           WidgetContainer.field_D >= param3) {
           param4 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4, CanvasInputAndMusicPatchSupport.field_e);
           param1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param1, CanvasInputAndMusicPatchSupport.field_e);
-          oq.a(param1, param4, (byte) -86, param3, param2);
+          StrongCacheEntry.a(param1, param4, (byte) -86, param3, param2);
         }
     }
 
@@ -113,9 +113,9 @@ final class WidgetAppearance {
           ir.setChatHeaderText((String) null, MatchSession.field_p, var5, 0, 0);
           ha.field_a = SharedPanelAndClientSettingsResources.field_d;
           MaskBlendTextureFilter.field_z = TextureMaterialProperties.field_b;
-          SharedPanelAndClientSettingsResources.field_d.field_B = ((np.field_Ib.field_B & 16711422) >> 1) + MatchSession.field_p - (8355711 & MatchSession.field_p >> 1);
-          SharedPanelAndClientSettingsResources.field_d.field_H = -((16711423 & MatchSession.field_p) >> 1) + MatchSession.field_p + ((16711422 & np.field_Ib.field_H) >> 1);
-          SharedPanelAndClientSettingsResources.field_d.field_K = MatchSession.field_p - (((16711422 & MatchSession.field_p) >> 1) - (np.field_Ib.field_K >> 1 & 8355711));
+          SharedPanelAndClientSettingsResources.field_d.field_B = ((QuickChatHelpPanel.field_Ib.field_B & 16711422) >> 1) + MatchSession.field_p - (8355711 & MatchSession.field_p >> 1);
+          SharedPanelAndClientSettingsResources.field_d.field_H = -((16711423 & MatchSession.field_p) >> 1) + MatchSession.field_p + ((16711422 & QuickChatHelpPanel.field_Ib.field_H) >> 1);
+          SharedPanelAndClientSettingsResources.field_d.field_K = MatchSession.field_p - (((16711422 & MatchSession.field_p) >> 1) - (QuickChatHelpPanel.field_Ib.field_K >> 1 & 8355711));
           gk.field_c = new UiPanel(0L, param1);
           PlayerAvatarRenderer.field_j = new UiPanel(0L, param2);
           IrregularBrickTextureFilter.field_F = new UiPanel(0L, (UiPanel) null);
@@ -129,8 +129,8 @@ final class WidgetAppearance {
           SamplePlaybackEntry.field_o.addChildWidget(SharedPanelAndClientSettingsResources.field_d, 125);
           TextureMaterialProperties.field_b = new UiPanel(0L, MaskBlendTextureFilter.field_z);
           SamplePlaybackEntry.field_o.addChildWidget(TextureMaterialProperties.field_b, 125);
-          kk.field_a = new UiPanel(0L, np.field_Ib, AccountCreationResultPanel.field_rb);
-          ConfirmedEmailAvailabilityValidator.field_s = new UiPanel(0L, np.field_Ib);
+          kk.field_a = new UiPanel(0L, QuickChatHelpPanel.field_Ib, AccountCreationResultPanel.field_rb);
+          ConfirmedEmailAvailabilityValidator.field_s = new UiPanel(0L, QuickChatHelpPanel.field_Ib);
           gk.field_c.addChildWidget(PlayerAvatarRenderer.field_j, 127);
           gk.field_c.addChildWidget(IrregularBrickTextureFilter.field_F, 123);
           IrregularBrickTextureFilter.field_F.addChildWidget(SamplePlaybackEntry.field_o, param0 ^ 12824);

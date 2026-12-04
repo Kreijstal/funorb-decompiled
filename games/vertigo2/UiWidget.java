@@ -176,7 +176,7 @@ class UiWidget extends IntrusiveNode {
           }
         }
         ProxyAuthenticationRequiredException.field_c = QuickChatPhraseDefinition.field_v;
-        qc.a(this.getTooltipText(false), 74);
+        WeightedCacheEntry.updateTooltipState(this.getTooltipText(false), 74);
         var6 = 96 % ((4 - param2) / 50);
         return param1;
     }
@@ -532,7 +532,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 > 84) {
-            stackIn_6_0 = (null != or.a(118, param0));
+            stackIn_6_0 = (null != RotationQuaternion.findIgnoredPlayerByName(118, param0));
             return stackIn_6_0;
           }
           return true;

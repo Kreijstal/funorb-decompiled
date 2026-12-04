@@ -35,7 +35,7 @@ abstract class RasterBuffer {
         try {
           var9 = (CharSequence) ((Object) param2);
           if (!BlastDebrisModel.isValidPlayerName((byte) -3, var9)) {
-            stackIn_3_0 = or.field_a;
+            stackIn_3_0 = RotationQuaternion.field_a;
             return stackIn_3_0;
           }
           if (BirthDateValidationStatus.field_d != 2) {

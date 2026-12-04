@@ -103,8 +103,8 @@ class SpriteImageTextureFilter extends TextureOperator {
           var5 = var14[1];
           var6 = var14[2];
           stackIn_6_0 = this.field_z;
-          if (this.field_C != aa.field_Vb) {
-            stackIn_7_1 = this.field_C * param1 / aa.field_Vb;
+          if (this.field_C != QuickChatMenu.field_Vb) {
+            stackIn_7_1 = this.field_C * param1 / QuickChatMenu.field_Vb;
           } else {
             stackIn_7_1 = param1;
           }

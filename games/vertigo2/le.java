@@ -78,7 +78,7 @@ final class le {
             return;
           }
           if (var2 != 1) {
-            HuffmanCodec.reportClientError((Throwable) null, "LR1: " + or.a(119), 0);
+            HuffmanCodec.reportClientError((Throwable) null, "LR1: " + RotationQuaternion.formatIncomingPacketDiagnostics(119), 0);
             TileTextureFilter.b((byte) -30);
             return;
           }

@@ -34,11 +34,11 @@ final class BlastDebrisBatch {
           un.field_Lb.addPlayerRoomActions(0, false);
           var4 = un.field_Lb;
           var5_ref_String = nf.field_o;
-          var4.field_n.a(var5_ref_String, 5, param0 ^ 24285);
+          var4.field_n.addTextMenuAction(var5_ref_String, 5, param0 ^ 24285);
           var4Lifetime1 = un.field_Lb;
           var5 = ModalDialogHost.field_N;
           var6 = MultiplayerLobbyState.field_e;
-          var4Lifetime1.field_n.c(0, var6, -1220, var5, 0);
+          var4Lifetime1.field_n.layoutPopupAtAnchor(0, var6, -1220, var5, 0);
         }
         if (param0 != 24285) {
           field_i = (String) null;

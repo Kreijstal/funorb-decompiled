@@ -7,7 +7,7 @@ final class IntrusiveDeque {
     static int[] field_a;
     IntrusiveNode sentinel;
     static String[] field_i;
-    static np field_b;
+    static QuickChatHelpPanel field_b;
     static String field_c;
     static int field_d;
     private IntrusiveNode iterationCursor;

@@ -23,8 +23,8 @@ final class NetworkArchiveRequest extends ArchiveRequest {
 
     final byte[] getData(byte param0) {
         if (param0 != -106) {
-          bs var3 = (bs) null;
-          NetworkArchiveRequest.a((byte) -71, (bs) null);
+          LobbyPlayerRow var3 = (LobbyPlayerRow) null;
+          NetworkArchiveRequest.a((byte) -71, (LobbyPlayerRow) null);
         }
         if (this.field_z ||
           this.field_J.payload.length - this.field_B > this.field_J.position) {
@@ -54,7 +54,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         try {
           var6 = (CharSequence) ((Object) param2);
           if (!BlastDebrisModel.isValidPlayerName((byte) 118, var6)) {
-            stackIn_2_0 = or.field_a;
+            stackIn_2_0 = RotationQuaternion.field_a;
             return stackIn_2_0;
           }
           if (BirthDateValidationStatus.field_d != 2) {
@@ -109,8 +109,8 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static void a(byte param0, bs param1) {
-        bs var2 = null;
+    final static void a(byte param0, LobbyPlayerRow param1) {
+        LobbyPlayerRow var2 = null;
         int var3 = 0;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -123,10 +123,10 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             field_I = (String) null;
           }
           param1.unlink(param0 - 75);
-          var2 = (bs) (AccountRegistrationPanel.field_J.beginBackward((byte) 100));
+          var2 = (LobbyPlayerRow) (AccountRegistrationPanel.field_J.beginBackward((byte) 100));
           while (var2 != null) {
-            if (var2.a(param1, false)) {
-              var2 = (bs) (AccountRegistrationPanel.field_J.nextBackward(param0 - 34));
+            if (var2.comesBeforeLobbyPlayer(param1, false)) {
+              var2 = (LobbyPlayerRow) (AccountRegistrationPanel.field_J.nextBackward(param0 - 34));
               continue;
             }
             break;
@@ -182,7 +182,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         try {
           TextFieldValidator.field_k = param0.field_E;
           BumpLightingTextureFilter.field_C = param0.field_u;
-          or.field_e = param0.field_i;
+          RotationQuaternion.field_e = param0.field_i;
           pd.field_a = param0.field_D;
           LevelCompletionAndScoreResources.field_e = param0.field_X;
           StandardContentDialog.field_hb = param9.field_C;
@@ -214,7 +214,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           param0.field_T = RegistrationAndRespawnUi.field_d;
           param0.field_C = AccountNameAvailabilityValidator.field_q;
           param0.field_W = PasswordValidator.field_n;
-          param0.field_i = or.field_e;
+          param0.field_i = RotationQuaternion.field_e;
           param0.field_A = MouseInputHandler.field_c;
           param0.field_bb = IntrusiveDequeCursor.field_d;
           param0.field_D = pd.field_a;

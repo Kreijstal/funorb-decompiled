@@ -19,10 +19,10 @@ final class ModalDialogHost extends WidgetWrapper {
         if (param0 != 0) {
           return;
         }
-        ModalDialog var3 = (ModalDialog) (var2.d(4));
+        ModalDialog var3 = (ModalDialog) (var2.beginForward(4));
         while (var3 != null) {
           var3.field_I = false;
-          var3 = (ModalDialog) (var2.c(2));
+          var3 = (ModalDialog) (var2.nextForward(2));
         }
         this.field_C = null;
     }
@@ -35,7 +35,7 @@ final class ModalDialogHost extends WidgetWrapper {
     final void snapAndPruneDialogs(int param0) {
         int var4 = Vertigo2.field_L ? 1 : 0;
         IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_J);
-        ModalDialog var3 = (ModalDialog) (var2.d(4));
+        ModalDialog var3 = (ModalDialog) (var2.beginForward(4));
         if (param0 != 0) {
           return;
         }
@@ -43,7 +43,7 @@ final class ModalDialogHost extends WidgetWrapper {
           if (var3.snapDialogAnimation(-1)) {
             var3.unlink(2);
           }
-          var3 = (ModalDialog) (var2.c(2));
+          var3 = (ModalDialog) (var2.nextForward(2));
         }
     }
 
@@ -54,7 +54,7 @@ final class ModalDialogHost extends WidgetWrapper {
         UiWidget var5;
         var4 = Vertigo2.field_L ? 1 : 0;
         var2 = new IntrusiveDequeCursor(this.field_J);
-        var3 = (ModalDialog) (var2.d(4));
+        var3 = (ModalDialog) (var2.beginForward(4));
         if (param0 != 15197) {
           var5 = (UiWidget) null;
           this.showDialog((UiWidget) null, 32);
@@ -63,7 +63,7 @@ final class ModalDialogHost extends WidgetWrapper {
           if (var3.field_I) {
             return var3.getFocusedChild(true);
           }
-          var3 = (ModalDialog) (var2.c(2));
+          var3 = (ModalDialog) (var2.nextForward(2));
         }
         return null;
     }
@@ -71,12 +71,12 @@ final class ModalDialogHost extends WidgetWrapper {
     final void advanceDialogs(int param0) {
         int var4 = Vertigo2.field_L ? 1 : 0;
         IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_J);
-        ModalDialog var3 = (ModalDialog) (var2.d(4));
+        ModalDialog var3 = (ModalDialog) (var2.beginForward(4));
         while (var3 != null) {
           if (var3.advanceDialogAnimation(17)) {
             var3.unlink(param0 ^ 2);
           }
-          var3 = (ModalDialog) (var2.c(2));
+          var3 = (ModalDialog) (var2.nextForward(2));
         }
         this.field_C = (UiWidget) ((Object) this.getTopOpenDialog(param0 + param0));
     }
@@ -116,10 +116,10 @@ final class ModalDialogHost extends WidgetWrapper {
         if (param0) {
           this.getFocusedChild(45);
         }
-        UiWidget var6 = (UiWidget) (var5.b(4));
+        UiWidget var6 = (UiWidget) (var5.beginBackward(4));
         while (var6 != null) {
           var6.drawWidget(false, param1, param2 + this.x, this.y + param3);
-          var6 = (UiWidget) (var5.a((byte) 50));
+          var6 = (UiWidget) (var5.nextBackward((byte) 50));
         }
     }
 
@@ -145,12 +145,12 @@ final class ModalDialogHost extends WidgetWrapper {
           ModalDialogHost.f((byte) 76);
         }
         var2 = new IntrusiveDequeCursor(this.field_J);
-        var3 = (ModalDialog) (var2.d(4));
+        var3 = (ModalDialog) (var2.beginForward(4));
         while (var3 != null) {
           if (var3.field_I) {
             return var3;
           }
-          var3 = (ModalDialog) (var2.c(2));
+          var3 = (ModalDialog) (var2.nextForward(2));
         }
         return null;
     }

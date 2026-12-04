@@ -24,14 +24,14 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (param1 != 13) {
             this.children = (IntrusiveDeque) null;
           }
-          var6_ref_iq = (UiWidget) (var8.d(param1 - 9));
+          var6_ref_iq = (UiWidget) (var8.beginForward(param1 - 9));
           while (var6_ref_iq != null) {
             if (var6_ref_iq.isLinked(92)) {
               if (var6_ref_iq.isFocused(102) &&
                 var6_ref_iq.handleKey(param0, param1 ^ 0, param2, param3)) {
                 return true;
               }
-              var6_ref_iq = (UiWidget) (var8.c(2));
+              var6_ref_iq = (UiWidget) (var8.nextForward(2));
               continue;
             }
             break;
@@ -66,10 +66,10 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         if (param0 != 2) {
           field_D = 47;
         }
-        UiWidget var3 = (UiWidget) (var2.d(param0 ^ 6));
+        UiWidget var3 = (UiWidget) (var2.beginForward(param0 ^ 6));
         while (var3 != null) {
           var3.blur((byte) 2);
-          var3 = (UiWidget) (var2.c(param0 + 0));
+          var3 = (UiWidget) (var2.nextForward(param0 + 0));
         }
     }
 
@@ -83,13 +83,13 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           this.getFocusedChild(true);
         }
         var2 = new IntrusiveDequeCursor(this.children);
-        var3 = (UiWidget) (var2.d(4));
+        var3 = (UiWidget) (var2.beginForward(4));
         while (var3 != null) {
           var4 = var3.getTooltipText(false);
           if (var4 != null) {
             return var4;
           }
-          var3 = (UiWidget) (var2.c(2));
+          var3 = (UiWidget) (var2.nextForward(2));
         }
         return null;
     }
@@ -111,21 +111,21 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             return false;
           }
           var8 = new IntrusiveDequeCursor(this.children);
-          var4 = (UiWidget) (var8.d(4));
+          var4 = (UiWidget) (var8.beginForward(4));
           while (var4 != null) {
             if (var4.isFocused(34)) {
               var5 = new IntrusiveDequeCursor(this.children);
-              var5.a(-108, var4);
-              var6 = (UiWidget) (var5.c(2));
+              var5.beginForwardAt(-108, var4);
+              var6 = (UiWidget) (var5.nextForward(2));
               while (var6 != null) {
                 if (!var6.takeFocus((byte) 116, param1)) {
-                  var6 = (UiWidget) (var5.c(2));
+                  var6 = (UiWidget) (var5.nextForward(2));
                   continue;
                 }
                 return true;
               }
             }
-            var4 = (UiWidget) (var8.c(2));
+            var4 = (UiWidget) (var8.nextForward(2));
           }
           if (param0 < -63) {
             return false;
@@ -152,10 +152,10 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         if (param0 != -641) {
           this.children = (IntrusiveDeque) null;
         }
-        UiWidget var3 = (UiWidget) (var2.d(4));
+        UiWidget var3 = (UiWidget) (var2.beginForward(4));
         while (var3 != null) {
           var3.refreshLayout(param0 + 553);
-          var3 = (UiWidget) (var2.c(param0 + 643));
+          var3 = (UiWidget) (var2.nextForward(param0 + 643));
         }
     }
 
@@ -172,14 +172,14 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         var11 = Vertigo2.field_L ? 1 : 0;
         try {
           var8 = new IntrusiveDequeCursor(this.children);
-          var9 = (UiWidget) (var8.d(4));
+          var9 = (UiWidget) (var8.beginForward(4));
           while (var9 != null) {
             if (var9.isLinked(94)) {
               if (var9.isFocused(61) &&
                 var9.handleWheel(param0, param1, param2, param3, param4, (byte) -123, param6)) {
                 return true;
               }
-              var9 = (UiWidget) (var8.c(2));
+              var9 = (UiWidget) (var8.nextForward(2));
               continue;
             }
             break;
@@ -217,7 +217,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         int var6 = Vertigo2.field_L ? 1 : 0;
         int var2 = 0;
         IntrusiveDequeCursor var3 = new IntrusiveDequeCursor(this.children);
-        UiWidget var4 = (UiWidget) (var3.d(4));
+        UiWidget var4 = (UiWidget) (var3.beginForward(4));
         if (param0 > -97) {
           UiWidget var7 = (UiWidget) null;
           this.updatePointer((byte) 126, 47, 97, (UiWidget) null);
@@ -227,7 +227,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (var2 < var5) {
             var2 = var5;
           }
-          var4 = (UiWidget) (var3.c(2));
+          var4 = (UiWidget) (var3.nextForward(2));
         }
         return var2;
     }
@@ -249,13 +249,13 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             this.pointerPressed(77, -56, -46, (UiWidget) null, 32, (byte) 26, 97);
           }
           var12 = new IntrusiveDequeCursor(this.children);
-          var9 = (UiWidget) (var12.d(4));
+          var9 = (UiWidget) (var12.beginForward(4));
           while (var9 != null) {
             if (var9.isLinked(115)) {
               if (var9.pointerPressed(param0, param1 + this.x, param2 + this.y, param3, param4, (byte) -108, param6)) {
                 return true;
               }
-              var9 = (UiWidget) (var12.c(2));
+              var9 = (UiWidget) (var12.nextForward(2));
               continue;
             }
             break;
@@ -300,14 +300,14 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (param1) {
             return;
           }
-          var6 = (UiWidget) (var5.d(4));
+          var6 = (UiWidget) (var5.beginForward(4));
           while (var6 != null) {
             discarded$3 = param2.append('\n');
             for (var7 = 0; param0 >= var7; var7++) {
               discarded$4 = param2.append(' ');
             }
             var6.appendDebugTree(param3, 1 + param0, (byte) -79, param2);
-            var6 = (UiWidget) (var5.c(2));
+            var6 = (UiWidget) (var5.nextForward(2));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -345,11 +345,11 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             return;
           }
           var7 = new IntrusiveDequeCursor(this.children);
-          var8 = (UiWidget) (var7.d(4));
+          var8 = (UiWidget) (var7.beginForward(4));
           while (var8 != null) {
             if (var8.isLinked(125)) {
               var8.pointerReleased(param0, (byte) 46, param2 + this.x, this.y + param3, param4, param5);
-              var8 = (UiWidget) (var7.c(param1 - 44));
+              var8 = (UiWidget) (var7.nextForward(param1 - 44));
               continue;
             }
             break;
@@ -389,21 +389,21 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (param0 != 32345) {
             this.children = (IntrusiveDeque) null;
           }
-          var4 = (UiWidget) (var8.b(param0 - 32341));
+          var4 = (UiWidget) (var8.beginBackward(param0 - 32341));
           while (var4 != null) {
             if (var4.isFocused(85)) {
               var5 = new IntrusiveDequeCursor(this.children);
-              var5.a(var4, param0 - 32342);
-              var6 = (UiWidget) (var5.a((byte) 76));
+              var5.beginBackwardAt(var4, param0 - 32342);
+              var6 = (UiWidget) (var5.nextBackward((byte) 76));
               while (var6 != null) {
                 if (!var6.takeFocus((byte) 116, param1)) {
-                  var6 = (UiWidget) (var5.a((byte) 121));
+                  var6 = (UiWidget) (var5.nextBackward((byte) 121));
                   continue;
                 }
                 return true;
               }
             }
-            var4 = (UiWidget) (var8.a((byte) 101));
+            var4 = (UiWidget) (var8.nextBackward((byte) 101));
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -438,12 +438,12 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           this.getTooltipText(false);
         }
         var2 = new IntrusiveDequeCursor(this.children);
-        var3 = (UiWidget) (var2.d(4));
+        var3 = (UiWidget) (var2.beginForward(4));
         while (var3 != null) {
           if (var3.isFocused(93)) {
             return var3;
           }
-          var3 = (UiWidget) (var2.c(2));
+          var3 = (UiWidget) (var2.nextForward(2));
         }
         return null;
     }
@@ -458,10 +458,10 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         if (param0) {
           this.drawWidget(true, 10, -73, -106);
         }
-        UiWidget var6 = (UiWidget) (var5.b(4));
+        UiWidget var6 = (UiWidget) (var5.beginBackward(4));
         while (var6 != null) {
           var6.drawWidget(false, param1, param2 + this.x, this.y + param3);
-          var6 = (UiWidget) (var5.a((byte) 15));
+          var6 = (UiWidget) (var5.nextBackward((byte) 15));
         }
     }
 
@@ -524,11 +524,11 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             var8 = (UiWidget) null;
             this.focusNextChild((byte) 25, (UiWidget) null);
           }
-          var6 = (UiWidget) (var5.d(4));
+          var6 = (UiWidget) (var5.beginForward(4));
           while (var6 != null) {
             if (var6.isLinked(101)) {
               var6.updatePointer((byte) 73, param1 + this.x, this.y + param2, param3);
-              var6 = (UiWidget) (var5.c(2));
+              var6 = (UiWidget) (var5.nextForward(2));
               continue;
             }
             break;
@@ -555,19 +555,19 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           return;
         }
         BirthDateChatEnableForm.field_L.layoutWidgetInRaster(0, param0);
-        var4 = TextureOperator.field_n.l(0) ? 1 : 0;
+        var4 = TextureOperator.field_n.hasPressedMenuOption(0) ? 1 : 0;
         if (param1 != ~kf.field_c &&
           var4 == 0) {
           param0 = false;
           on.a(9110);
         }
         if (param0) {
-          TextureOperator.field_n.a(param2, 538, param3);
+          TextureOperator.field_n.processPickedMenuOptions(param2, 538, param3);
         }
         if (var4 != 0) {
           BirthDateChatEnableForm.field_L.layoutWidgetInRaster(0, param0);
         }
-        var5 = TextureOperator.field_n.k(12282) + TextureOperator.field_n.field_ob;
+        var5 = TextureOperator.field_n.getExpandedMenuWidth(12282) + TextureOperator.field_n.field_ob;
         if (var5 <= 640) {
           if (635 > var5 &&
             !(0 >= FullscreenStatusDialog.field_Y)) {
@@ -593,12 +593,12 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             return true;
           }
           var3 = new IntrusiveDequeCursor(this.children);
-          var4 = (UiWidget) (var3.d(param0 - 112));
+          var4 = (UiWidget) (var3.beginForward(param0 - 112));
           while (var4 != null) {
             if (var4.takeFocus((byte) 116, param1)) {
               return true;
             }
-            var4 = (UiWidget) (var3.c(2));
+            var4 = (UiWidget) (var3.nextForward(2));
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

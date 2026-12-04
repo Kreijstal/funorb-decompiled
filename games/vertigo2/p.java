@@ -30,7 +30,7 @@ final class p {
             field_a = (String) null;
           }
           if (var2 == 0) {
-            var10 = mm.a(8);
+            var10 = HighscoreAndChatSupport.allocateEightValueBuffer(8);
             var16 = var10;
             var13 = var16;
             var3 = var13;
@@ -62,7 +62,7 @@ final class p {
             return;
           }
           if (var2 != 2) {
-            HuffmanCodec.reportClientError((Throwable) null, "A1: " + or.a(117), 0);
+            HuffmanCodec.reportClientError((Throwable) null, "A1: " + RotationQuaternion.formatIncomingPacketDiagnostics(117), 0);
             TileTextureFilter.b((byte) 89);
             return;
           }
@@ -71,7 +71,7 @@ final class p {
             TileTextureFilter.b((byte) 100);
             return;
           }
-          var15.field_n = mm.a(8);
+          var15.field_n = HighscoreAndChatSupport.allocateEightValueBuffer(8);
           var15.field_o = true;
           var15.field_p = var15.field_n[0];
           var15.unlink(2);

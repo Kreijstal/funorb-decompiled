@@ -97,7 +97,7 @@ final class ng {
           if (param4 == 1) {
             dm.a(0, param1, param6, param3, param0, param2);
           } else {
-            bs.a(param4, param3, param0, param2, param1, param6, 0);
+            LobbyPlayerRow.fillClippedBorderedRectangle(param4, param3, param0, param2, param1, param6, 0);
           }
         }
         var7 = 116 / ((25 - param5) / 35);

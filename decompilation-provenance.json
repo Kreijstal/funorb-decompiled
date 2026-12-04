@@ -11260,17 +11260,17 @@
       "inputTreeSha256": "b86ada205c32613a036a9e416609fcf457a10b96880520acbb3f7a85a216b7f7",
       "sources": {
         "files": 437,
-        "sha256": "d25be56a48383a02cf33ebbb0f7878c578ee9f01e639981a0c8995b3b676369b"
+        "sha256": "a1c208040a7f6ef355a10d1326391d7041d9e9b718aacb7e42564055d17e05f2"
       },
       "dictionary": {
         "path": "decompilation/vertigo2-naming.json",
-        "sha256": "00b3d2dcba50652cc65dd2d4f388a108297e5bd795f43097102a7113a8303550"
+        "sha256": "09db7ce8d7f2f39291e2892153cc2ea5f1c28685a67d2f63d83b8a61503b24e6"
       },
       "readingGuide": {
         "path": "games/vertigo2/README.md",
-        "sha256": "043e30ce31201cdeef7da367e8a8883f76d34036b44c70ec999d0f81c46774f5"
+        "sha256": "080b7666a5b1bf5c25aedc92f9e5beb8061dc767a5630478fa9ff0cd836f11e6"
       },
-      "rulesSha256": "69da59847d058ed1e2da337746a6f3340653ef1b8e15a5c92829e3db6e193a19",
+      "rulesSha256": "977371214bb4acf35dd0b045c043ae072506b3cce593c3c84650ba4c3ab793f6",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -13597,7 +13597,7 @@
         },
         "publishedSources": {
           "files": 437,
-          "sha256": "d25be56a48383a02cf33ebbb0f7878c578ee9f01e639981a0c8995b3b676369b"
+          "sha256": "a1c208040a7f6ef355a10d1326391d7041d9e9b718aacb7e42564055d17e05f2"
         }
       },
       "virogrid": {

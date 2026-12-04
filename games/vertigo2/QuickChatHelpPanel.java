@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class np extends UiPanel {
+final class QuickChatHelpPanel extends UiPanel {
     private UiPanel field_Hb;
     static UiPanel field_Ib;
     static float field_Nb;
@@ -11,7 +11,7 @@ final class np extends UiPanel {
     static String field_Mb;
     static String field_Jb;
 
-    final boolean a(byte param0, boolean param1) {
+    final boolean updateAndPollHelpDismissal(byte param0, boolean param1) {
         this.layoutWidgetInRaster(param0 ^ -51, true);
         if (param0 != -51) {
           field_Ob = 28;
@@ -43,7 +43,7 @@ final class np extends UiPanel {
         int var1 = 87 / ((-67 - param0) / 34);
     }
 
-    np(UiPanel param0, UiPanel param1, UiPanel param2, UiPanel param3, UiPanel param4, UiPanel param5) {
+    QuickChatHelpPanel(UiPanel param0, UiPanel param1, UiPanel param2, UiPanel param3, UiPanel param4, UiPanel param5) {
         int var12 = 0;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;

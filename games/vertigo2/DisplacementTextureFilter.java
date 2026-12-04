@@ -20,7 +20,7 @@ final class DisplacementTextureFilter extends TextureOperator {
         java.awt.Canvas var5 = null;
         var4 = Vertigo2.field_L ? 1 : 0;
         try {
-          if (10 > qc.field_A) {
+          if (10 > WeightedCacheEntry.field_A) {
             var3_int = 0;
             if (uh.field_sc) {
               uh.field_sc = false;

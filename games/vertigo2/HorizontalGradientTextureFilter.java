@@ -34,7 +34,7 @@ final class HorizontalGradientTextureFilter extends TextureOperator {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
-          if (lo.field_k != null && (0 > param1 ||
+          if (WeightedObjectCache.field_k != null && (0 > param1 ||
             LinearRemapTextureFilter.field_I == ProxyAuthenticationRequiredException.field_d)) {
             if (0 == uh.field_Wb.position &&
               (10000L + LinearRemapTextureFilter.field_H) < gk.correctedCurrentTimeMillis(55)) {
@@ -45,7 +45,7 @@ final class HorizontalGradientTextureFilter extends TextureOperator {
             }
             if (uh.field_Wb.position > 0) {
               try {
-                lo.field_k.enqueueWrite(0, uh.field_Wb.position, -93, uh.field_Wb.payload);
+                WeightedObjectCache.field_k.enqueueWrite(0, uh.field_Wb.position, -93, uh.field_Wb.payload);
                 LinearRemapTextureFilter.field_H = gk.correctedCurrentTimeMillis(48);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

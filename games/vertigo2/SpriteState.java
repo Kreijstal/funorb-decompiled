@@ -68,7 +68,7 @@ abstract class SpriteState extends DualLinkNode {
         field_w = new boolean[][]{new boolean[11], new boolean[10]};
         field_D = new StringBuilder(80);
         field_E = 0;
-        or discarded$0 = new or();
+        RotationQuaternion discarded$0 = new RotationQuaternion();
         field_A = "Lobby";
     }
 }

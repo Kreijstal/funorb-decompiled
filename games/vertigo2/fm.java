@@ -71,7 +71,7 @@ final class fm {
           SamplePlaybackEntry.field_n[2] = 9474303;
           IndexedSpriteState.field_i = param7;
           SamplePlaybackEntry.field_n[4] = 16711935;
-          np.field_Ib = param9;
+          QuickChatHelpPanel.field_Ib = param9;
           GameKeyHandler.field_f = param5;
           PasswordValidator.field_q[3] = 16736511;
           PasswordValidator.field_q[1] = 6356832;
@@ -132,14 +132,14 @@ final class fm {
                   var19 = TextureOperator.field_q;
                 }
               } else {
-                var19 = or.field_k;
+                var19 = RotationQuaternion.field_k;
               }
               if (decompiledFrameRemainder0) {
                 DelayedIncomingPacket.field_q[var18] = new UiPanel(0L, param2);
-                gh.field_d[var18] = new UiPanel(0L, np.field_Ib, var19);
+                gh.field_d[var18] = new UiPanel(0L, QuickChatHelpPanel.field_Ib, var19);
                 VerticalGradientTextureFilter.field_C[var18] = new UiPanel(0L, (UiPanel) null);
                 VerticalGradientTextureFilter.field_C[var18].field_ab = 1;
-                LabeledWidgetContainer.field_M[var18] = new UiPanel(0L, np.field_Ib);
+                LabeledWidgetContainer.field_M[var18] = new UiPanel(0L, QuickChatHelpPanel.field_Ib);
                 LabeledWidgetContainer.field_M[var18].field_ab = 1;
                 DelayedIncomingPacket.field_q[var18].addChildWidget(gh.field_d[var18], 125);
                 DelayedIncomingPacket.field_q[var18].addChildWidget(VerticalGradientTextureFilter.field_C[var18], param4 ^ 12837);

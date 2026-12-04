@@ -32,7 +32,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
             stackIn_6_0 = oc.field_s.stringWidth(param1);
             return stackIn_6_0;
           }
-          stackIn_4_0 = hd.field_f.stringWidth(param1);
+          stackIn_4_0 = OutgoingPlayerInputQueue.field_f.stringWidth(param1);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

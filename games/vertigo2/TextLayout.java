@@ -125,7 +125,7 @@ abstract class TextLayout {
         }
         RichTextLayout.field_q = new String[37];
         RichTextLayout.field_q[8] = null;
-        RichTextLayout.field_q[9] = np.field_Jb;
+        RichTextLayout.field_q[9] = QuickChatHelpPanel.field_Jb;
         RichTextLayout.field_q[2] = gb.field_a;
         RichTextLayout.field_q[11] = HashNoiseTextureFilter.field_B;
         RichTextLayout.field_q[3] = ClientException.field_c;
@@ -188,7 +188,7 @@ abstract class TextLayout {
         td.field_l[4] = MatchResultsRequest.field_z;
         td.field_l[10] = rp.field_d;
         ValidationStatusWidget.field_U = new String[10];
-        td.field_l[2] = or.field_l;
+        td.field_l[2] = RotationQuaternion.field_l;
         td.field_l[1] = DomainValidationStatus.field_e;
         td.field_l[5] = MenuSelectionCursor.field_e;
         td.field_l[3] = ua.field_d;

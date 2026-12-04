@@ -143,7 +143,7 @@ final class LinearRemapTextureFilter extends TextureOperator {
     final static void g(int param0) {
         BufferedSocket.field_a = false;
         if (null != TextureOperator.field_n) {
-          TextureOperator.field_n.a((byte) 34);
+          TextureOperator.field_n.resetMenuSelection((byte) 34);
         }
         if (TextureMaterialProperties.field_g != param0) {
           SpriteState.h(0);

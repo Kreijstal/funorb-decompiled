@@ -7,7 +7,7 @@ final class hh {
     static PacketBuffer field_b;
     static boolean field_c;
 
-    final static void a(int param0, aa param1) {
+    final static void a(int param0, QuickChatMenu param1) {
         if (param1 == null) {
           return;
         }

@@ -4,7 +4,7 @@
 final class QuickChatCategoryArchive {
     static String field_d;
     private Archive field_b;
-    private lo field_i;
+    private WeightedObjectCache field_i;
     private Archive field_a;
     static int field_h;
     static GzipDecompressor field_g;
@@ -16,7 +16,7 @@ final class QuickChatCategoryArchive {
     final static mc a(int param0) {
         if (null == CellularNoiseTextureFilter.field_P) {
           CellularNoiseTextureFilter.field_P = new mc();
-          CellularNoiseTextureFilter.field_P.a(qc.field_x, -2);
+          CellularNoiseTextureFilter.field_P.a(WeightedCacheEntry.field_x, -2);
           CellularNoiseTextureFilter.field_P.field_l = 5;
           CellularNoiseTextureFilter.field_P.field_n = bl.field_N;
           CellularNoiseTextureFilter.field_P.field_o = 14;
@@ -338,13 +338,13 @@ final class QuickChatCategoryArchive {
                   }
                   else {
                     if (var12.field_xc != 2) {
-                      var12.field_rc.field_S = or.field_h;
+                      var12.field_rc.field_S = RotationQuaternion.field_h;
                     } else {
                       var12.field_nc.field_S = vo.field_C;
                     }
                   }
                 } else {
-                  var12.field_rc.field_S = np.field_Mb;
+                  var12.field_rc.field_S = QuickChatHelpPanel.field_Mb;
                 }
               } else {
                 if (!var12.field_dc &&
@@ -573,7 +573,7 @@ final class QuickChatCategoryArchive {
                 if (var12.field_kc && (!var12.field_vc ||
                   !var12.field_dc &&
                   !var12.field_Sb)) {
-                  bs.a(param2, (byte) -47, var12.a((byte) -38));
+                  LobbyPlayerRow.a(param2, (byte) -47, var12.a((byte) -38));
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -595,7 +595,7 @@ final class QuickChatCategoryArchive {
 
     final QuickChatCategoryDefinition getQuickChatCategory(int param0, boolean param1) {
         byte[] var4 = null;
-        QuickChatCategoryDefinition var3 = (QuickChatCategoryDefinition) (this.field_i.b((long)param0, (byte) 96));
+        QuickChatCategoryDefinition var3 = (QuickChatCategoryDefinition) (this.field_i.getAndRefreshRecency((long)param0, (byte) 96));
         if (!param1) {
           return (QuickChatCategoryDefinition) null;
         }
@@ -614,7 +614,7 @@ final class QuickChatCategoryArchive {
         if (param0 >= 32768) {
           var3.markCategoryLinksAsShared((byte) 89);
         }
-        this.field_i.a((long)param0, var3, (byte) -89);
+        this.field_i.putValue((long)param0, var3, (byte) -89);
         return var3;
     }
 
@@ -626,7 +626,7 @@ final class QuickChatCategoryArchive {
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
-        this.field_i = new lo(64);
+        this.field_i = new WeightedObjectCache(64);
         try {
           this.field_a = param1;
           this.field_b = param2;

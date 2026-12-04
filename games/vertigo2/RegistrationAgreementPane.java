@@ -78,7 +78,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           this.field_P.listener = (WidgetListener) ((Object) new vo());
           var7 = Vertigo2.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(0), this.getAgreementLinkClosingTag((byte) -88)}, BlastDebrisModel.field_n, -127);
           var3 = 20;
-          var4 = new DefaultTextWidgetRenderer(qc.field_x, 0, 0, 0, 0, 16777215, -1, 3, 0, qc.field_x.field_z, -1, 2147483647, true);
+          var4 = new DefaultTextWidgetRenderer(WeightedCacheEntry.field_x, 0, 0, 0, 0, 16777215, -1, 3, 0, WeightedCacheEntry.field_x.field_z, -1, 2147483647, true);
           this.field_L = new RichTextWidget(var7, var4);
           this.field_L.field_q = "";
           this.field_L.setHotspotTooltip(0, 0, fm.field_c);

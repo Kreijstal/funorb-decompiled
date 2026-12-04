@@ -39,12 +39,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 this.showErrorPage(0, "alreadyloaded");
                 return;
               }
-              oq.field_I = param3;
+              StrongCacheEntry.field_I = param3;
               op.field_c = param5;
               lc.field_a = param5;
               ValidationStatusWidget.field_T = this;
               ServerReplyDispatcher.field_e = 0;
-              bk.field_f = 0;
+              AccountTextValidationRequest.field_f = 0;
               gh.field_a = param4;
               AccountNameAvailabilityValidator.field_m = param4;
               LineTexturePrimitive.field_h = LoginPanel.getActiveApplet((byte) -106);
@@ -282,8 +282,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         Object var7 = null;
         try {
           var2_long = gk.correctedCurrentTimeMillis(50);
-          var4 = hd.field_d[NanoFrameTimer.field_d];
-          hd.field_d[NanoFrameTimer.field_d] = var2_long;
+          var4 = OutgoingPlayerInputQueue.field_d[NanoFrameTimer.field_d];
+          OutgoingPlayerInputQueue.field_d[NanoFrameTimer.field_d] = var2_long;
           NanoFrameTimer.field_d = NanoFrameTimer.field_d + 1 & 31;
           var6 = -101 % ((param0 - 59) / 36);
           if (0L != var4 &&
@@ -364,7 +364,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             DisplayNameSelectionPanel.field_F.getParent().remove((java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F));
           }
           boolean decompiledFrameRemainder0 = true;
-          if (lo.field_j == null) {
+          if (WeightedObjectCache.field_j == null) {
             if (null != RetryAndFullscreenState.field_k) {
               var2 = RetryAndFullscreenState.field_k;
               decompiledFrameRemainder0 = (var4 != 0);
@@ -374,17 +374,17 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 var2 = DefaultTextWidgetRenderer.field_o;
                 if (var4 != 0) {
                   var2 = ValidationStatusWidget.field_T;
-                  var2 = lo.field_j;
+                  var2 = WeightedObjectCache.field_j;
                 }
               } else {
                 var2 = ValidationStatusWidget.field_T;
                 if (var4 != 0) {
-                  var2 = lo.field_j;
+                  var2 = WeightedObjectCache.field_j;
                 }
               }
             }
           } else {
-            var2 = lo.field_j;
+            var2 = WeightedObjectCache.field_j;
           }
           if (param0 != -57) {
             return;
@@ -396,12 +396,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           DisplayNameSelectionPanel.field_F.setVisible(true);
           if (var2 == RetryAndFullscreenState.field_k) {
             var3 = RetryAndFullscreenState.field_k.getInsets();
-            DisplayNameSelectionPanel.field_F.setLocation(bk.field_f + var3.left, var3.top + ServerReplyDispatcher.field_e);
+            DisplayNameSelectionPanel.field_F.setLocation(AccountTextValidationRequest.field_f + var3.left, var3.top + ServerReplyDispatcher.field_e);
             if (var4 != 0) {
-              DisplayNameSelectionPanel.field_F.setLocation(bk.field_f, ServerReplyDispatcher.field_e);
+              DisplayNameSelectionPanel.field_F.setLocation(AccountTextValidationRequest.field_f, ServerReplyDispatcher.field_e);
             }
           } else {
-            DisplayNameSelectionPanel.field_F.setLocation(bk.field_f, ServerReplyDispatcher.field_e);
+            DisplayNameSelectionPanel.field_F.setLocation(AccountTextValidationRequest.field_f, ServerReplyDispatcher.field_e);
           }
           DisplayNameSelectionPanel.field_F.addFocusListener((java.awt.event.FocusListener) (this));
           DisplayNameSelectionPanel.field_F.requestFocus();
@@ -880,14 +880,14 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             DisplayNameSelectionPanel.field_F.setSize(op.field_c, gh.field_a);
             DisplayNameSelectionPanel.field_F.setVisible(true);
             if (RetryAndFullscreenState.field_k != null &&
-              null == lo.field_j) {
+              null == WeightedObjectCache.field_j) {
               var6 = RetryAndFullscreenState.field_k.getInsets();
-              DisplayNameSelectionPanel.field_F.setLocation(bk.field_f + var6.left, var6.top + ServerReplyDispatcher.field_e);
+              DisplayNameSelectionPanel.field_F.setLocation(AccountTextValidationRequest.field_f + var6.left, var6.top + ServerReplyDispatcher.field_e);
               if (Vertigo2.field_L) {
-                DisplayNameSelectionPanel.field_F.setLocation(bk.field_f, ServerReplyDispatcher.field_e);
+                DisplayNameSelectionPanel.field_F.setLocation(AccountTextValidationRequest.field_f, ServerReplyDispatcher.field_e);
               }
             } else {
-              DisplayNameSelectionPanel.field_F.setLocation(bk.field_f, ServerReplyDispatcher.field_e);
+              DisplayNameSelectionPanel.field_F.setLocation(AccountTextValidationRequest.field_f, ServerReplyDispatcher.field_e);
             }
           }
           this.renderClientFrame(param0 - 48);

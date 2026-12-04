@@ -14,7 +14,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         if (!param0) {
           return (UiPanel) null;
         }
-        return pp.f(-126);
+        return IncomingPlayerInputBatch.f(-126);
     }
 
     final static boolean a(int param0, int param1, int param2) {
@@ -26,13 +26,13 @@ final class SecondaryNodeDequeIterator implements Iterator {
           return true;
         }
         if (DebouncedFieldValidator.field_f == 102) {
-          TextureOperator.field_n.a((byte) 34);
+          TextureOperator.field_n.resetMenuSelection((byte) 34);
           return true;
         }
         if (TextureOperator.field_n == null) {
           return false;
         }
-        if (TextureOperator.field_n.a(param1, false, param2)) {
+        if (TextureOperator.field_n.handleQuickChatMenuKey(param1, false, param2)) {
           return true;
         }
         return false;
