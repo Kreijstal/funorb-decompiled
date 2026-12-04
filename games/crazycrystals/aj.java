@@ -127,7 +127,7 @@ final class aj extends ExplosionTileOverlay {
         if (FirstCrystalCountStep.field_j < 20) {
           return true;
         }
-        if (!kf.isStartupUiReady(47)) {
+        if (!StartupUiState.isStartupUiReady(47)) {
           return true;
         }
         if (0 >= ProgressDialog.field_V) {

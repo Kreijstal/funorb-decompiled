@@ -159,7 +159,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, BitmapFont param5, int param6, int param7, BitmapFont param8, int param9, int param10, int param11, NineSliceFrame param12, NineSliceFrame param13, int param14, NineSliceFrame param15, int param16, int param17, int param18, int param19, int param20) {
+    final static void configureClientNoticeTheme(int param0, int param1, int param2, int param3, int param4, BitmapFont param5, int param6, int param7, BitmapFont param8, int param9, int param10, int param11, NineSliceFrame param12, NineSliceFrame param13, int param14, NineSliceFrame param15, int param16, int param17, int param18, int param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -180,7 +180,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           OffsetEntityTile.configureOverlayFonts(param5, param8, 107, param18);
           DelayedIncomingPacket.setOverlayLineMetrics(param20, param3, param4, param0, (byte) -16);
           TextMenuButton.a(param7, -20, param1);
-          PuzzleTile.a(param16, param15, param17, param13, param14, (byte) 104);
+          PuzzleTile.configureNoticePanelFrames(param16, param15, param17, param13, param14, (byte) 104);
           AccountRequestState.a(param6, param12, 250, param9);
           KeyboardInputHandler.setOverlayTextColors(param11, (byte) 118, param10, param19);
           return;
@@ -231,7 +231,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         field_c = null;
         if (!param0) {
           NineSliceFrame var2 = (NineSliceFrame) null;
-          MouseInputHandler.a(74, 5, -18, 74, -59, (BitmapFont) null, -54, -86, (BitmapFont) null, -31, 85, -40, (NineSliceFrame) null, (NineSliceFrame) null, 11, (NineSliceFrame) null, -17, -43, 64, -124, 62);
+          MouseInputHandler.configureClientNoticeTheme(74, 5, -18, 74, -59, (BitmapFont) null, -54, -86, (BitmapFont) null, -31, 85, -40, (NineSliceFrame) null, (NineSliceFrame) null, 11, (NineSliceFrame) null, -17, -43, 64, -124, 62);
         }
     }
 
@@ -269,7 +269,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         InheritableUiStyle.field_t = false;
         if (param0 != 63) {
           var3 = (CharSequence) null;
-          MouseInputHandler.a(-70, (CharSequence) null);
+          MouseInputHandler.isDisplayNameValid(-70, (CharSequence) null);
         }
         if (ne.field_d) {
           SectorCacheStore.field_a.showConnectionFailure(126);
@@ -284,11 +284,11 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             ValidatedTextField.field_T = MusicPatch.joinText(new CharSequence[]{(CharSequence) ((Object) ValidatedTextField.field_T), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) LastCrystalBonus.field_h)}, (byte) -55);
           }
           SectorCacheStore.field_a.closeDialog((byte) -78);
-          RichTextWidget.a(param0 - 60);
+          RichTextWidget.showConnectionProgressDialog(param0 - 60);
         }
     }
 
-    final static boolean a(int param0, CharSequence param1) {
+    final static boolean isDisplayNameValid(int param0, CharSequence param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         boolean stackIn_1_0 = false;

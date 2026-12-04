@@ -78,7 +78,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
               je.field_j = je.field_j + 128;
               LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 256;
               WeightedLruCache.field_a = WeightedLruCache.field_a + 128;
-              ua.field_a.accumulateSpatialSound(256, param1 * 12, 12 * param0, 0, (byte) -111);
+              RememberedLoginMethod.field_a.accumulateSpatialSound(256, param1 * 12, 12 * param0, 0, (byte) -111);
               this.field_B = false;
               var6.field_j = (PositionedTileEntity) (this);
               stackIn_16_0 = this.removeEntityFromTile(param2, param0, (PuzzleTile) (this), 11460, param1);

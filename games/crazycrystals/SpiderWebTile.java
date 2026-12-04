@@ -491,7 +491,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
               GameLoginHandshake.closeGameSocket(4);
               return;
             }
-            var5 = -var9.position + rk.field_b;
+            var5 = -var9.position + AccountDialogActions.field_b;
             var11 = var4.field_g;
             var10 = var11;
             var6 = var10;

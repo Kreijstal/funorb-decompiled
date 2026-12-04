@@ -155,9 +155,9 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     final static boolean d(boolean param0) {
         if (param0) {
           field_S = (java.math.BigInteger) null;
-          return BufferedSocket.c((byte) -23);
+          return BufferedSocket.scheduleLoginRetry((byte) -23);
         }
-        return BufferedSocket.c((byte) -23);
+        return BufferedSocket.scheduleLoginRetry((byte) -23);
     }
 
     static {

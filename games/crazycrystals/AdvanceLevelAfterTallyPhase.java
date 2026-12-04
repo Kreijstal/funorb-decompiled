@@ -62,7 +62,7 @@ final class AdvanceLevelAfterTallyPhase extends ResultScenePhase {
           var3_int = param2.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = FadeOutTallyBoardPhase.normalizeDisplayName(60136, param2);
+            var4 = LevelLostExitPhase.normalizeDisplayName(60136, param2);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!SpatialSoundEffect.isNameSeparator(var4.charAt(0), (byte) 100) &&
@@ -77,7 +77,7 @@ final class AdvanceLevelAfterTallyPhase extends ResultScenePhase {
                   }
                   if (2 <= var5 &&
                     !param1) {
-                    stackIn_28_0 = FadeOutTallyBoardPhase.field_e;
+                    stackIn_28_0 = LevelLostExitPhase.field_e;
                     return stackIn_28_0;
                   }
                 }

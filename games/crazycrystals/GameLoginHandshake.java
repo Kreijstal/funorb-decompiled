@@ -78,7 +78,7 @@ final class GameLoginHandshake {
                 ScoreTallyRevealPhase.field_k = SecondCrystalRevealStep.field_j;
               } else {
                 FullscreenNoticeType.field_b = var6_int;
-                rk.field_b = -1;
+                AccountDialogActions.field_b = -1;
                 ScoreTallyRevealPhase.field_k = GameCanvas.field_a;
               }
             }
@@ -88,7 +88,7 @@ final class GameLoginHandshake {
               stackIn_25_1 = !(param1);
               CipherPacketBuffer.field_m = ((CipherPacketBuffer) (Object) stackIn_24_0).readLong(stackIn_25_1);
               ConfirmedEmailAvailabilityValidator.field_n.position = 0;
-              tf.a(param4, (byte) 75, GameConnectionStage.field_c, param3, param5);
+              LoginPacketSupport.writeLoginHandshakePacket(param4, (byte) 75, GameConnectionStage.field_c, param3, param5);
               ScoreTallyRevealPhase.field_k = ImageProducerRasterBuffer.field_k;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -101,7 +101,7 @@ final class GameLoginHandshake {
               if (var6_intLifetime1 != 0 &&
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
-                  rk.field_b = -1;
+                  AccountDialogActions.field_b = -1;
                   ScoreTallyRevealPhase.field_k = GameCanvas.field_a;
                   decompiledFrameRemainder0 = false;
                 }
@@ -114,7 +114,7 @@ final class GameLoginHandshake {
               }
               if (decompiledFrameRemainder0) {
                 ScoreTallyRevealPhase.field_k = TeleportParticleOverlay.field_y;
-                rk.field_b = -1;
+                AccountDialogActions.field_b = -1;
               }
             }
             if (TeleportParticleOverlay.field_y == ScoreTallyRevealPhase.field_k &&
@@ -148,7 +148,7 @@ final class GameLoginHandshake {
               }
               je.field_g = ConfirmedEmailAvailabilityValidator.field_n.readString(119);
               var11 = (CharSequence) ((Object) je.field_g);
-              ArchiveProvider.field_b = FadeOutTallyBoardPhase.normalizeDisplayName(60136, var11);
+              ArchiveProvider.field_b = LevelLostExitPhase.normalizeDisplayName(60136, var11);
               ProgressDialog.field_V = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               ScoreTallyRevealPhase.field_k = LevelCompleteEntrancePhase.field_h;
               if (GameConnectionStage.field_c.getLoginRequestType(0) == CheckboxWidget.field_C) {
@@ -217,8 +217,8 @@ final class GameLoginHandshake {
                 stackIn_94_0 = 3;
                 return stackIn_94_0;
               }
-              var6_intLifetime2 = FadeOutTallyBoardPhase.field_j;
-              FadeOutTallyBoardPhase.field_j = ScoreTallyRevealPhase.field_l;
+              var6_intLifetime2 = LevelLostExitPhase.field_j;
+              LevelLostExitPhase.field_j = ScoreTallyRevealPhase.field_l;
               ScoreTallyRevealPhase.field_l = var6_intLifetime2;
               SurvivalBonus.field_g = true;
             }

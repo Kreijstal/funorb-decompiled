@@ -1,17 +1,17 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class la {
+final class MembershipBenefitsScreen {
     static NineSliceFrame field_a;
 
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != 16777215) {
-          la.b(122);
+          MembershipBenefitsScreen.drawMembershipBenefitsScreen(122);
         }
     }
 
-    final static void b(int param0) {
+    final static void drawMembershipBenefitsScreen(int param0) {
         RgbSprite var1 = null;
         int var1_int = 0;
         int var2 = 0;

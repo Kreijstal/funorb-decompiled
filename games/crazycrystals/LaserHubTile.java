@@ -98,7 +98,7 @@ final class LaserHubTile extends bo implements Cloneable {
         }
     }
 
-    final static DefaultTextWidgetRenderer b(boolean param0) {
+    final static DefaultTextWidgetRenderer getDefaultTextWidgetRenderer(boolean param0) {
         if (param0) {
           LaserHubTile.clearStaticReferences(83);
         }

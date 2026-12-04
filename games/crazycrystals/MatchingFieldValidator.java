@@ -24,12 +24,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
             var3 = ((FieldValidatorProvider) ((Object) this.field_j)).getFieldValidator(-117);
             if (var3 != null &&
               var3.getValidationStatus((byte) 45) != GzipDecompressor.field_b) {
-              stackIn_8_0 = rk.field_c;
+              stackIn_8_0 = AccountDialogActions.field_c;
               return stackIn_8_0;
             }
           }
           if (!param0.equals(this.field_j.field_o)) {
-            stackIn_12_0 = rk.field_c;
+            stackIn_12_0 = AccountDialogActions.field_c;
           } else {
             stackIn_12_0 = GzipDecompressor.field_b;
           }

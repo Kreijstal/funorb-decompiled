@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ua {
+final class RememberedLoginMethod {
     static SpatialSoundEffect field_a;
 
     final static LoginMethodToken readRememberedLoginMethod(int param0, java.applet.Applet param1) {

@@ -7,7 +7,7 @@ final class ClientContextException extends RuntimeException {
     static HighScoreNameEntry[] field_d;
     static int[] field_b;
 
-    final static int a(int param0) {
+    final static int getNoticeContentWidth(int param0) {
         if (param0 != 255) {
           return -99;
         }
@@ -38,7 +38,7 @@ final class ClientContextException extends RuntimeException {
           }
         }
         if (param0 != 0) {
-          ClientContextException.a(-12);
+          ClientContextException.getNoticeContentWidth(-12);
         }
     }
 

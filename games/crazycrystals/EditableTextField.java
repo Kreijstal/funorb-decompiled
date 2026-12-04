@@ -501,7 +501,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static int p(int param0) {
+    final static int pollAccountDialogAction(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -561,7 +561,7 @@ class EditableTextField extends InteractiveWidget {
           this.notifyTextChanged(126);
           return;
         }
-        EditableTextField.p(-5);
+        EditableTextField.pollAccountDialogAction(-5);
         this.notifyTextChanged(126);
     }
 

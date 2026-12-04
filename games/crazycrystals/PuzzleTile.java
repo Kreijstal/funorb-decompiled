@@ -17,7 +17,7 @@ abstract class PuzzleTile {
         try {
           if (param3 >= -8) {
             NineSliceFrame var6 = (NineSliceFrame) null;
-            PuzzleTile.a(-95, (NineSliceFrame) null, -94, (NineSliceFrame) null, -123, (byte) -100);
+            PuzzleTile.configureNoticePanelFrames(-95, (NineSliceFrame) null, -94, (NineSliceFrame) null, -123, (byte) -100);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "f.IB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
@@ -139,12 +139,12 @@ abstract class PuzzleTile {
             stackIn_9_0 = !(MirrorTile.field_n >= 13);
             nn.field_a = oe.createAccountSuccessResult(stackIn_9_0, (byte) 119);
             var6 = (String[]) null;
-            rk.publishAccountNameSuggestions((String[]) null, 3928);
+            AccountDialogActions.publishAccountNameSuggestions((String[]) null, 3928);
           } else {
             if (100 <= param3 &&
               param3 <= 105) {
               var4 = param1;
-              rk.publishAccountNameSuggestions(var4, 3928);
+              AccountDialogActions.publishAccountNameSuggestions(var4, 3928);
               nn.field_a = ResizableModalDialog.createAccountSuggestionsResult(param1, 169);
             } else {
               nn.field_a = me.createAccountErrorResult(param2, 20, param3);
@@ -179,7 +179,7 @@ abstract class PuzzleTile {
         field_h = null;
         if (param0 != 100) {
           NineSliceFrame var2 = (NineSliceFrame) null;
-          PuzzleTile.a(38, (NineSliceFrame) null, 75, (NineSliceFrame) null, -18, (byte) 62);
+          PuzzleTile.configureNoticePanelFrames(38, (NineSliceFrame) null, 75, (NineSliceFrame) null, -18, (byte) 62);
         }
         field_f = null;
         field_d = null;
@@ -315,7 +315,7 @@ abstract class PuzzleTile {
         try {
           if (param0 != -9352) {
             var7 = (NineSliceFrame) null;
-            PuzzleTile.a(38, (NineSliceFrame) null, 80, (NineSliceFrame) null, -43, (byte) -37);
+            PuzzleTile.configureNoticePanelFrames(38, (NineSliceFrame) null, 80, (NineSliceFrame) null, -43, (byte) -37);
           }
           stackIn_3_0 = 0;
           return stackIn_3_0;
@@ -634,7 +634,7 @@ abstract class PuzzleTile {
         }
     }
 
-    final static void a(int param0, NineSliceFrame param1, int param2, NineSliceFrame param3, int param4, byte param5) {
+    final static void configureNoticePanelFrames(int param0, NineSliceFrame param1, int param2, NineSliceFrame param3, int param4, byte param5) {
         try {
           int var6_int = -80 % ((param5 - 59) / 44);
           SoundCache.field_c = param4;

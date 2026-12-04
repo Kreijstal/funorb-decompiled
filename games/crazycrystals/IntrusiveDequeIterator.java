@@ -144,16 +144,16 @@ final class IntrusiveDequeIterator {
           param0 = param0 & 8191;
           if (param0 >= 4096) {
             if (param0 >= 6144) {
-              stackIn_19_0 = FadeOutTallyBoardPhase.field_h[-6144 + param0];
+              stackIn_19_0 = LevelLostExitPhase.field_h[-6144 + param0];
             } else {
-              stackIn_19_0 = -FadeOutTallyBoardPhase.field_h[6144 - param0];
+              stackIn_19_0 = -LevelLostExitPhase.field_h[6144 - param0];
             }
             return stackIn_19_0;
           }
           if (param0 < 2048) {
-            stackIn_15_0 = FadeOutTallyBoardPhase.field_h[-param0 + 2048];
+            stackIn_15_0 = LevelLostExitPhase.field_h[-param0 + 2048];
           } else {
-            stackIn_15_0 = -FadeOutTallyBoardPhase.field_h[param0 - 2048];
+            stackIn_15_0 = -LevelLostExitPhase.field_h[param0 - 2048];
           }
           return stackIn_15_0;
         }
@@ -161,16 +161,16 @@ final class IntrusiveDequeIterator {
         param0 = param0 & 8191;
         if (param0 >= 4096) {
           if (param0 >= 6144) {
-            stackIn_9_0 = FadeOutTallyBoardPhase.field_h[-6144 + param0];
+            stackIn_9_0 = LevelLostExitPhase.field_h[-6144 + param0];
           } else {
-            stackIn_9_0 = -FadeOutTallyBoardPhase.field_h[6144 - param0];
+            stackIn_9_0 = -LevelLostExitPhase.field_h[6144 - param0];
           }
           return stackIn_9_0;
         }
         if (param0 < 2048) {
-          stackIn_5_0 = FadeOutTallyBoardPhase.field_h[-param0 + 2048];
+          stackIn_5_0 = LevelLostExitPhase.field_h[-param0 + 2048];
         } else {
-          stackIn_5_0 = -FadeOutTallyBoardPhase.field_h[param0 - 2048];
+          stackIn_5_0 = -LevelLostExitPhase.field_h[param0 - 2048];
         }
         return stackIn_5_0;
     }

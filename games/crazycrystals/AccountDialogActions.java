@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rk {
+final class AccountDialogActions {
     static String field_e;
     static int field_d;
     static int field_g;

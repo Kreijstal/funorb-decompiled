@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kf {
+final class StartupUiState {
     static GameConnectionStage field_b;
     static int field_c;
     static int[] field_d;

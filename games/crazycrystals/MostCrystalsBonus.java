@@ -46,9 +46,9 @@ final class MostCrystalsBonus extends ScoreModifier {
           boolean decompiledFrameRemainder0 = true;
           ScoreModifierRevealStep.field_o = ScoreModifierRevealStep.field_o + 1;
           if (param1 != null) {
-            decompiledFrameRemainder0 = !(param1.equals(kf.field_f));
+            decompiledFrameRemainder0 = !(param1.equals(StartupUiState.field_f));
           } else {
-            decompiledFrameRemainder0 = (kf.field_f == null);
+            decompiledFrameRemainder0 = (StartupUiState.field_f == null);
           }
           if (decompiledFrameRemainder0) {
             if (!StripedProgressWidget.field_F) {
@@ -84,7 +84,7 @@ final class MostCrystalsBonus extends ScoreModifier {
             RichTextWidget.field_G = ContactListEntry.field_gb;
             DiskCacheWorker.field_b = RasterStateSnapshot.field_i;
           }
-          kf.field_f = param1;
+          StartupUiState.field_f = param1;
           if (!StripedProgressWidget.field_F &&
             ScoreModifierRevealStep.field_o < GzipDecompressor.field_a &&
             DualLinkNode.field_h) {

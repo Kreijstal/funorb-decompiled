@@ -26,7 +26,7 @@ final class AgeValidator extends TextFieldValidator {
         try {
           var4 = (CharSequence) ((Object) param0);
           if (!StickyBall.isDecimalInteger(var4, (byte) -117)) {
-            stackIn_2_0 = rk.field_c;
+            stackIn_2_0 = AccountDialogActions.field_c;
             return stackIn_2_0;
           }
           var5 = (CharSequence) ((Object) param0);
@@ -40,7 +40,7 @@ final class AgeValidator extends TextFieldValidator {
             stackIn_10_0 = (FieldValidationState) null;
             return stackIn_10_0;
           }
-          stackIn_7_0 = rk.field_c;
+          stackIn_7_0 = AccountDialogActions.field_c;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -189,7 +189,7 @@ final class AgeValidator extends TextFieldValidator {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.getValidationStatus(param0, (byte) -122) == rk.field_c) {
+          if (this.getValidationStatus(param0, (byte) -122) == AccountDialogActions.field_c) {
             stackIn_2_0 = TextLineMetrics.field_d;
             return stackIn_2_0;
           }

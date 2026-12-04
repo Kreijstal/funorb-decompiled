@@ -20,7 +20,7 @@ final class SpatialSoundEffect {
         int var2 = -40 % ((param0 - 4) / 56);
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    private final void accumulateListenerContribution(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         double stackIn_27_0 = 0.0;
         int stackIn_28_1 = 0;
         int var8;
@@ -156,7 +156,7 @@ final class SpatialSoundEffect {
           QueuedKeyboardEvents.field_d = ArchiveRequest.loadNamedRgbSprite("menuback", param0, 10, "");
           CachedArchiveSource.field_m = ArchiveRequest.loadNamedRgbSprite("menulogo", param0, 10, "");
           me.field_b = CachedArchiveSource.field_m.field_n / 2 - CachedArchiveSource.field_m.field_v;
-          kf.field_c = CachedArchiveSource.field_m.field_n / 2 - CachedArchiveSource.field_m.field_v;
+          StartupUiState.field_c = CachedArchiveSource.field_m.field_n / 2 - CachedArchiveSource.field_m.field_v;
           var3_int = -30 + CachedArchiveSource.field_m.field_o;
           var4 = CachedArchiveSource.field_m.field_o;
           if (SecondCrystalRevealStep.field_g != 0) {
@@ -173,11 +173,11 @@ final class SpatialSoundEffect {
             if (CachedArchiveSource.field_m.field_t <= var5_int &&
               CachedArchiveSource.field_m.field_u + CachedArchiveSource.field_m.field_t > var5_int) {
               var6 = CachedArchiveSource.field_m.field_l * (-CachedArchiveSource.field_m.field_t + var5_int);
-              for (var7 = 0; kf.field_c > var7; var7++) {
+              for (var7 = 0; StartupUiState.field_c > var7; var7++) {
                 if (CachedArchiveSource.field_m.field_w[var7 + var6] == 0) {
                   continue;
                 }
-                kf.field_c = var7;
+                StartupUiState.field_c = var7;
                 break;
               }
               for (var7 = -1 + CachedArchiveSource.field_m.field_l; var7 > me.field_b; var7--) {
@@ -188,7 +188,7 @@ final class SpatialSoundEffect {
               }
             }
           }
-          kf.field_c = kf.field_c + CachedArchiveSource.field_m.field_v;
+          StartupUiState.field_c = StartupUiState.field_c + CachedArchiveSource.field_m.field_v;
           me.field_b = me.field_b + CachedArchiveSource.field_m.field_v;
           var5 = new PacketBuffer(param1.getFile(0, 0, 0));
           Spider.field_A = new int[480];
@@ -291,7 +291,7 @@ final class SpatialSoundEffect {
             if (oe.field_a[var7] != null) {
               var8 = 12 * oe.field_a[var7].field_A + oe.field_a[var7].field_o * oe.field_a[var7].field_m;
               var9 = oe.field_a[var7].field_t * 12 + oe.field_a[var7].field_s * oe.field_a[var7].field_m;
-              this.a(param3, param1, var8, param0, param2, -128, var9);
+              this.accumulateListenerContribution(param3, param1, var8, param0, param2, -128, var9);
               var6_int = 1;
             }
           }
@@ -300,13 +300,13 @@ final class SpatialSoundEffect {
             var9_ref_fq = (PlayerTileEntity) (ScoreModifierCountStep.field_o.elementAt(var8Lifetime1));
             var10 = 12 * var9_ref_fq.field_A + var9_ref_fq.field_o * var9_ref_fq.field_m;
             var11 = var9_ref_fq.field_m * var9_ref_fq.field_s + 12 * var9_ref_fq.field_t;
-            this.a(param3, param1, var10, param0, param2, param4 ^ 17, var11);
+            this.accumulateListenerContribution(param3, param1, var10, param0, param2, param4 ^ 17, var11);
             var6_int = 1;
           }
           if (var6_int == 0) {
             var8Lifetime2 = (int)(EmailLoginCredentials.field_i[0] / EmailLoginCredentials.field_i[2] * 6.0 - 5.5);
             var9Lifetime1 = (int)(6.0 * (EmailLoginCredentials.field_i[1] / EmailLoginCredentials.field_i[2]) - 5.5);
-            this.a(param3, param1, var8Lifetime2, param0, param2, -125, var9Lifetime1);
+            this.accumulateListenerContribution(param3, param1, var8Lifetime2, param0, param2, -125, var9Lifetime1);
           }
         } else {
           var6 = (double)(param0 * param0) * 0.03125;

@@ -12,7 +12,7 @@ abstract class ResultScene {
           Throwable decompiledCaughtException = null;
           try {
             if (PlayerAnimationSprites.field_b == null) {
-              PlayerAnimationSprites.field_b = gf.field_b.requestDirectSocket(FadeOutTallyBoardPhase.field_j, false, df.field_a);
+              PlayerAnimationSprites.field_b = gf.field_b.requestDirectSocket(LevelLostExitPhase.field_j, false, df.field_a);
             }
             if (PlayerAnimationSprites.field_b.status == 0) {
               return false;

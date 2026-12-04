@@ -75,7 +75,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_K.field_t = MarkedValueWidget.field_C;
         this.field_M.field_t = LevelProgressUpdate.field_l;
         this.field_I.field_t = SecondCrystalCountStep.field_j;
-        this.field_z.field_t = tf.field_a;
+        this.field_z.field_t = LoginPacketSupport.field_a;
         this.field_F.field_t = ProgressMessageDialog.field_fb;
         this.field_N.setFieldValidator(true, new AccountNameAvailabilityValidator(this.field_N));
         this.field_A.setFieldValidator(true, new EmailFormatValidator(this.field_A));
@@ -511,7 +511,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             return true;
           }
           var4 = var3.getValidationStatus((byte) 45);
-          if (var4 == rk.field_c) {
+          if (var4 == AccountDialogActions.field_c) {
             return false;
           }
           if (var4 == AnimatedScoreTallyPhase.field_h) {

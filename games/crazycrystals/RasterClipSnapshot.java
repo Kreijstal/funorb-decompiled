@@ -31,7 +31,7 @@ final class RasterClipSnapshot {
         if (null != SectorCacheStore.field_a) {
           SectorCacheStore.field_a.closeDialog((byte) -99);
         }
-        String var1 = vg.c((byte) 104);
+        String var1 = AccountLoginText.getPrefilledLoginName((byte) 104);
         GameConnectionStage.field_b = new LoginPanel(var1, (String) null, true, false, false);
         LastCrystalBonus.field_g.showDialog(-3264, MouseWheelInput.field_d);
         if (param0 != -12) {

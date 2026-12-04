@@ -52,14 +52,14 @@ final class StyledWidgetRenderer extends DefaultTextWidgetRenderer {
             return (ContactListEntry) (stackIn_3_0);
           }
           var6 = (CharSequence) ((Object) param1);
-          var2 = FadeOutTallyBoardPhase.normalizeDisplayName(60136, var6);
+          var2 = LevelLostExitPhase.normalizeDisplayName(60136, var6);
           if (var2 == null) {
             var2 = param1;
           }
           var3 = (ContactListEntry) (vl.field_d.findFirstByKey((long)var2.hashCode(), param0));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_fb);
-            var4 = FadeOutTallyBoardPhase.normalizeDisplayName(60136, var7);
+            var4 = LevelLostExitPhase.normalizeDisplayName(60136, var7);
             if (var4 == null) {
               var4 = var3.field_fb;
             }

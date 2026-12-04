@@ -61,9 +61,9 @@ final class LevelCompleteScene extends AnimatedResultScene {
             var8 = AsyncUrlDownload.field_j[9] >> 2;
             var9 = AsyncUrlDownload.field_j[10] >> 2;
             var10_int = AsyncUrlDownload.field_j[11] >> 2;
-            var11 = kf.field_a[5] * var10_int + var8 * kf.field_a[3] + var9 * kf.field_a[4] >> 14;
-            var12 = var9 * kf.field_a[7] + (var8 * kf.field_a[6] + var10_int * kf.field_a[8]) >> 14;
-            var13 = kf.field_a[10] * var9 + (var8 * kf.field_a[9] + var10_int * kf.field_a[11]) >> 14;
+            var11 = StartupUiState.field_a[5] * var10_int + var8 * StartupUiState.field_a[3] + var9 * StartupUiState.field_a[4] >> 14;
+            var12 = var9 * StartupUiState.field_a[7] + (var8 * StartupUiState.field_a[6] + var10_int * StartupUiState.field_a[8]) >> 14;
+            var13 = StartupUiState.field_a[10] * var9 + (var8 * StartupUiState.field_a[9] + var10_int * StartupUiState.field_a[11]) >> 14;
             var2[var3] = var13 * var7 + (var11 * var5 + var12 * var6) >> 16;
           }
           var3Lifetime1 = AsyncUrlDownload.field_j[9] >> 8;
@@ -104,9 +104,9 @@ final class LevelCompleteScene extends AnimatedResultScene {
             var17 = SpiderRevealStep.field_o[var16];
             PlayerLevelStatistics.a(var16, 10718);
             for (var18 = 0; var18 < 3; var18++) {
-              kf.field_a[var18] = kf.field_a[var18] + je.field_d[var15][var18];
+              StartupUiState.field_a[var18] = StartupUiState.field_a[var18] + je.field_d[var15][var18];
             }
-            ArchiveRequest.a(AsyncUrlDownload.field_j, var17, 9, false, false, kf.field_a, true);
+            ArchiveRequest.a(AsyncUrlDownload.field_j, var17, 9, false, false, StartupUiState.field_a, true);
             tg.rasterizeLitModelFaces(var9Lifetime1, var7Lifetime1, var12Lifetime1, -9206, var14, var8Lifetime1, var17, var13Lifetime1);
           }
           return;
@@ -414,7 +414,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
         if (var2 != 1) {
           stackIn_24_3 = null;
           stackIn_24_4 = null;
-          stackIn_24_5 = tf.field_b;
+          stackIn_24_5 = LoginPacketSupport.field_b;
         } else {
           stackIn_24_3 = null;
           stackIn_24_4 = null;

@@ -100,7 +100,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.field_z = param0;
           this.field_C = new InteractiveWidget(FriendlyFirePenalty.field_j, (WidgetEventListener) null);
           this.field_C.field_i = (WidgetRenderer) ((Object) new TintedFrameButtonRenderer());
-          var7 = AgeValidator.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(106), this.getAgreementLinkClosingTag(64)}, cc.field_d, 3);
+          var7 = AgeValidator.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(106), this.getAgreementLinkClosingTag(64)}, MembershipOfferSupport.field_d, 3);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(AsyncUrlDownload.field_h, 0, 0, 0, 0, 16777215, -1, 3, 0, AsyncUrlDownload.field_h.field_o, -1, 2147483647, true);
           this.field_B = new RichTextWidget(var7, var4);

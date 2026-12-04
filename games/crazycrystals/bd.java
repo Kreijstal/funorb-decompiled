@@ -73,7 +73,7 @@ class bd extends DualLinkNode {
             bd.advanceToNextLevel((byte) -64, false);
           }
           ValidationStatusWidget.field_I[17] = SpiderCountStep.field_j;
-          cc.a(8438015, FadeOutTallyBoardPhase.field_g, (byte) -121, 2121856, ValidationStatusWidget.field_I, 192);
+          MembershipOfferSupport.configureMembershipOffers(8438015, LevelLostExitPhase.field_g, (byte) -121, 2121856, ValidationStatusWidget.field_I, 192);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "bd.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

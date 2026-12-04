@@ -132,9 +132,9 @@ abstract class FirstCrystalTallyStep extends TileScoreTallyStep {
           return 95;
         }
         if (param0 >= 4096) {
-          return param0 >= 6144 ? -FadeOutTallyBoardPhase.field_h[-param0 + 8192] : -FadeOutTallyBoardPhase.field_h[param0 - 4096];
+          return param0 >= 6144 ? -LevelLostExitPhase.field_h[-param0 + 8192] : -LevelLostExitPhase.field_h[param0 - 4096];
         }
-        return param0 >= 2048 ? FadeOutTallyBoardPhase.field_h[-param0 + 4096] : FadeOutTallyBoardPhase.field_h[param0];
+        return param0 >= 2048 ? LevelLostExitPhase.field_h[-param0 + 4096] : LevelLostExitPhase.field_h[param0];
     }
 
     static {

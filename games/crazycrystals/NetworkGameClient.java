@@ -47,7 +47,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var4;
         var4 = CrazyCrystals.field_B;
         if (param0 >= -116) {
-          this.a(false, true, false, false, -110);
+          this.configureOptionalPacketHandlers(false, true, false, false, -110);
         }
         var2 = FullscreenNoticeType.field_b;
         if (var2 < 64 &&
@@ -67,7 +67,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                         this.readSessionCookieUpdate(-8);
                       } else {
                         if (var2 == 8) {
-                          WhirlpoolHasher.decodeAndQueueReflectionCheck(ConfirmedEmailAvailabilityValidator.field_n, rk.field_b, -126, ResultScene.field_a);
+                          WhirlpoolHasher.decodeAndQueueReflectionCheck(ConfirmedEmailAvailabilityValidator.field_n, AccountDialogActions.field_b, -126, ResultScene.field_a);
                         } else {
                           if (var2 == 16) {
                             NetworkArchiveRequest.g(-1266);
@@ -79,7 +79,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                                 return;
                               }
                               if (var2 == 17) {
-                                this.g(7808);
+                                this.openUrlFromInboundPacket(7808);
                                 return;
                               }
                               if (var2 == 18) {
@@ -92,7 +92,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                             }
                             stackIn_26_0 = 16;
                             stackIn_27_1 = (var2 == 12);
-                            var3 = LevelLostEntrancePhase.decodePuzzleLaunch(stackIn_26_0, stackIn_27_1);
+                            var3 = LevelLostEntrancePhase.decodeGameChatMessage(stackIn_26_0, stackIn_27_1);
                             LaserHubTile.queuePuzzleLaunch(-1, var3);
                           }
                         }
@@ -154,7 +154,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = gg.pollAccountCreation(TextLineMetrics.a((byte) 78), (byte) 126, this.field_x, BallRevealStep.c(70), TallyAnimationData.getAccountCreationAge(6), vg.b((byte) -29), hp.getLoginPassword(5));
+            var5_intLifetime1 = gg.pollAccountCreation(TextLineMetrics.a((byte) 78), (byte) 126, this.field_x, BallRevealStep.c(70), TallyAnimationData.getAccountCreationAge(6), AccountLoginText.getLoginTextForAccountFlow((byte) -29), hp.getLoginPassword(5));
             if (var5_intLifetime1 != -1) {
               LevelLostScene.setLoginResponseMessage(-13405, ScoreTallyRevealPhase.field_o, var5_intLifetime1, MainMenu.field_j);
               MainMenu.field_j = null;
@@ -170,7 +170,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (param0) {
               LevelMenuRow.field_r = false;
             } else {
-              var5_intLifetime2 = GameLoginHandshake.pollGameLoginHandshake(hp.getLoginPassword(param1 ^ -89), false, vg.b((byte) -29), this.field_x, false, this.field_t);
+              var5_intLifetime2 = GameLoginHandshake.pollGameLoginHandshake(hp.getLoginPassword(param1 ^ -89), false, AccountLoginText.getLoginTextForAccountFlow((byte) -29), this.field_x, false, this.field_t);
               if (var5_intLifetime2 != -1) {
                 if (var5_intLifetime2 != 0) {
                   rg.handleGameLoginResult(MainMenu.field_j, var5_intLifetime2, -257);
@@ -215,7 +215,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             LastCrystalBonus.reloadAppletPage(param1 ^ -94, FirstTryBonus.getActiveApplet((byte) -20));
           }
           if (12 == var4) {
-            vo.openAppletRelativePage(31251, Bzip2State.a((byte) -114), FirstTryBonus.getActiveApplet((byte) -20));
+            AppletNavigation.openAppletRelativePage(31251, Bzip2State.a((byte) -114), FirstTryBonus.getActiveApplet((byte) -20));
           }
           if (var4 == 13) {
             try {
@@ -261,7 +261,7 @@ abstract class NetworkGameClient extends GameAppletShell {
 
     public static void clearNetworkClientSharedReferences(byte param0) {
         if (param0 < 3) {
-          NetworkGameClient.a((byte) -108, 100);
+          NetworkGameClient.alignLengthToEightBytes((byte) -108, 100);
         }
         field_w = null;
         field_y = null;
@@ -291,13 +291,13 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var10 = -98 % ((-48 - param2) / 38);
     }
 
-    private final void g(int param0) {
+    private final void openUrlFromInboundPacket(int param0) {
         if (param0 != 7808) {
           this.field_n = -14L;
         }
         int var2 = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
         int var3 = 0 != (1 & var2) ? 1 : 0;
-        int var4 = -1 + rk.field_b;
+        int var4 = -1 + AccountDialogActions.field_b;
         byte[] var5 = new byte[var4];
         ConfirmedEmailAvailabilityValidator.field_n.readCipheredBytes(var4, 0, 29712, var5);
         SurvivalBonus.openExternalUrl(var3 != 0, EncodedNameLoginCredentials.decodeCp1252Text((byte) -70, var5), FirstTryBonus.getActiveApplet((byte) -20), (byte) -17);
@@ -393,7 +393,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         AsyncUrlDownload.field_c[4] = -1;
     }
 
-    private final void c(boolean param0) {
+    private final void setHighScoreResponsesEnabled(boolean param0) {
         GameChatMessage.field_i[2] = param0;
     }
 
@@ -407,7 +407,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (LevelMenuRow.field_r) {
           return -1;
         }
-        int var2 = GameLoginHandshake.pollGameLoginHandshake(hp.getLoginPassword(5), false, vg.b((byte) -29), this.field_x, true, this.field_t);
+        int var2 = GameLoginHandshake.pollGameLoginHandshake(hp.getLoginPassword(5), false, AccountLoginText.getLoginTextForAccountFlow((byte) -29), this.field_x, true, this.field_t);
         if (param0 == var2) {
           return -1;
         }
@@ -429,7 +429,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         return var2;
     }
 
-    final void a(boolean param0, boolean param1, boolean param2, boolean param3, int param4) {
+    final void configureOptionalPacketHandlers(boolean param0, boolean param1, boolean param2, boolean param3, int param4) {
         if (param4 != -1) {
           this.field_x = -85;
         }
@@ -438,7 +438,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           this.enablePacketOne(26528);
         }
         if (param2) {
-          this.c(true);
+          this.setHighScoreResponsesEnabled(true);
         }
         if (param3) {
           this.enablePacketFour((byte) -84);
@@ -489,7 +489,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           var3 = AdvanceLevelAfterTallyPhase.d((byte) 24) * 1200;
           if (this.field_q ||
             !(var3 >= Spider.e((byte) 125)) &&
-            !(var3 >= DisplayMode.a(false))) {
+            !(var3 >= DisplayMode.getTicksSinceMouseInput(false))) {
             this.field_q = false;
             GameLoginHandshake.closeGameSocket(4);
             OffsetSparkBurstOverlay.e((byte) -128);
@@ -683,10 +683,10 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
     }
 
-    final static int a(byte param0, int param1) {
+    final static int alignLengthToEightBytes(byte param0, int param1) {
         int var2 = 0;
         if (param0 != -113) {
-          NetworkGameClient.a((byte) 10, -72);
+          NetworkGameClient.alignLengthToEightBytes((byte) 10, -72);
         }
         if ((param1 & 7) != 0) {
           var2 = 8 - (param1 & 7);
@@ -715,10 +715,10 @@ abstract class NetworkGameClient extends GameAppletShell {
         Object stackIn_4_0;
         boolean stackIn_4_3;
         var3 = CrazyCrystals.field_B;
-        if (!kf.isStartupUiReady(param0 ^ 6572)) {
+        if (!StartupUiState.isStartupUiReady(param0 ^ 6572)) {
           if (FirstCrystalCountStep.field_j >= 10) {
             if (!SparkBurstTileOverlay.hasStartupLogoIntroElapsed(250)) {
-              vg.a((byte) -82);
+              AccountLoginText.a((byte) -82);
             } else {
               if (hp.field_s != 0) {
                 ReflectionCheckRequest.a(CheckboxWidget.field_H, -109);

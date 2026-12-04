@@ -29,7 +29,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = -118 / ((41 - param1) / 49);
-          if (this.getValidationStatus(param0, (byte) -122) != rk.field_c) {
+          if (this.getValidationStatus(param0, (byte) -122) != AccountDialogActions.field_c) {
             stackIn_4_0 = FirstCrystalTallyStep.field_f;
             return stackIn_4_0;
           }
@@ -64,7 +64,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           stackIn_3_0 = (ModalDialog.validateEmailAddress(param0, (byte) -114) != null) ? 0 : 1;
           var3_int = stackIn_3_0;
           if (var3_int == 0) {
-            stackIn_6_0 = rk.field_c;
+            stackIn_6_0 = AccountDialogActions.field_c;
             return stackIn_6_0;
           }
           if (param1 == -122) {

@@ -104,13 +104,13 @@ final class PasswordValidator extends TextFieldValidator {
             return true;
           }
           var3_int = 94 / ((param0 + 31) / 58);
-          if (ClientErrorReporter.a(param2, -1, param1)) {
+          if (ClientErrorReporter.containsTextOrReverse(param2, -1, param1)) {
             return false;
           }
           if (MarkedValueWidget.containsTextOrReverseIgnoringUnderscores(param2, -83, param1)) {
             return false;
           }
-          if (!tf.a(112, param2, param1)) {
+          if (!LoginPacketSupport.containsNameOrReverseIgnoringUnderscores(112, param2, param1)) {
             return true;
           }
           return false;
@@ -192,7 +192,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_29_0 = OffsetEntityTile.field_u;
             return stackIn_29_0;
           }
-          if (ClientErrorReporter.a(var5, -1, var7)) {
+          if (ClientErrorReporter.containsTextOrReverse(var5, -1, var7)) {
             stackIn_19_0 = HighScoreNameEntry.field_d;
             return stackIn_19_0;
           }
@@ -200,7 +200,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_23_0 = rg.field_c;
             return stackIn_23_0;
           }
-          if (!tf.a(81, var5, var7)) {
+          if (!LoginPacketSupport.containsNameOrReverseIgnoringUnderscores(81, var5, var7)) {
             return MarkedValueWidget.field_G;
           }
           stackIn_27_0 = HighScoreNameEntry.field_d;
@@ -240,18 +240,18 @@ final class PasswordValidator extends TextFieldValidator {
             this.getValidationStatus((String) null, (byte) 73);
           }
           if (0 == var4.length()) {
-            stackIn_4_0 = rk.field_c;
+            stackIn_4_0 = AccountDialogActions.field_c;
             return stackIn_4_0;
           }
           if (!PasswordValidator.a((byte) 112, var3, var4)) {
-            stackIn_8_0 = rk.field_c;
+            stackIn_8_0 = AccountDialogActions.field_c;
             return stackIn_8_0;
           }
           if (!this.containsEmailComponent(param0, false)) {
             stackIn_13_0 = GzipDecompressor.field_b;
             return stackIn_13_0;
           }
-          stackIn_11_0 = rk.field_c;
+          stackIn_11_0 = AccountDialogActions.field_c;
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

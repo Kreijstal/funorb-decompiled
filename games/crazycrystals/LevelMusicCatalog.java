@@ -7,7 +7,7 @@ final class LevelMusicCatalog {
     static String[] field_b;
 
     final static void a(int param0) {
-        RichTextWidget.a(param0 ^ 7);
+        RichTextWidget.showConnectionProgressDialog(param0 ^ 7);
         rc.setPendingAccountMenuAction(param0 - 25541, param0);
     }
 

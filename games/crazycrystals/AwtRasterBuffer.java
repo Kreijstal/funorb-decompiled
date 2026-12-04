@@ -50,7 +50,7 @@ abstract class AwtRasterBuffer {
           if (sn.field_c > 200) {
             var5 = (-sn.field_c + 250 << 8) / 50;
           }
-          PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, rk.field_a);
+          PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, AccountDialogActions.field_a);
           RasterViewport.syncRasterClip();
           SoftwareRasterizer.clearRaster();
           LevelCompleteScene.drawModelsInDepthOrder((byte) -67);
@@ -59,7 +59,7 @@ abstract class AwtRasterBuffer {
           }
           QuickChatPhraseRepository.popRasterState(1);
           if (sn.field_c < 150) {
-            rk.field_a.drawHalfSize(var3, var4);
+            AccountDialogActions.field_a.drawHalfSize(var3, var4);
           } else {
             EarthTile.field_p.drawWithOpacity(15 + var3, 10 + var4, var5);
           }
@@ -110,7 +110,7 @@ abstract class AwtRasterBuffer {
         if (sn.field_c > 200) {
           var5Lifetime1 = (-sn.field_c + 250 << 8) / 50;
         }
-        PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, rk.field_a);
+        PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, AccountDialogActions.field_a);
         RasterViewport.syncRasterClip();
         SoftwareRasterizer.clearRaster();
         LevelCompleteScene.drawModelsInDepthOrder((byte) -67);
@@ -145,7 +145,7 @@ abstract class AwtRasterBuffer {
           }
           return;
         }
-        rk.field_a.drawHalfSize(var3Lifetime1, var4Lifetime1);
+        AccountDialogActions.field_a.drawHalfSize(var3Lifetime1, var4Lifetime1);
         var6Lifetime2 = sn.field_c - 125;
         if (var6Lifetime2 <= 0) {
           var6Lifetime2 = sn.field_c - 140;

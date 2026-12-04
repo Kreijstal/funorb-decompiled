@@ -78,7 +78,7 @@ final class MainMenu extends FrontendMenu {
             DelayedGamePhase.field_h.equals("top")) {
             var5 = -8 + this.field_q;
           }
-          SecondaryIntrusiveHashTable.field_i[0][this.field_m].drawScaled(-46 + (kf.field_c + 20), var5, 42, 63);
+          SecondaryIntrusiveHashTable.field_i[0][this.field_m].drawScaled(-46 + (StartupUiState.field_c + 20), var5, 42, 63);
           SecondaryIntrusiveHashTable.field_i[0][this.field_m].drawScaled(me.field_b + 20 + 4, var5, 42, 63);
           if (param1) {
             MainMenu.clearMainMenuSharedResources((byte) 114);
@@ -608,7 +608,7 @@ final class MainMenu extends FrontendMenu {
           var2 += 26;
           var2 += 10;
           var3 = FriendlyFirePenalty.field_l.stringWidth(EncodedNameLoginCredentials.field_m);
-          var4 = FriendlyFirePenalty.field_l.stringWidth(cc.field_b);
+          var4 = FriendlyFirePenalty.field_l.stringWidth(MembershipOfferSupport.field_b);
           var5 = var3;
           if (var4 > var5) {
             var5 = var4;
@@ -619,7 +619,7 @@ final class MainMenu extends FrontendMenu {
           dupTemp$15 = (TextMenuButton) (this.field_d[var1_int]);
           dupTemp$15.field_k = dupTemp$15.field_k + (-var3 + this.field_r);
           var1_int++;
-          this.field_d[var1_int] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, cc.field_b, 0));
+          this.field_d[var1_int] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, MembershipOfferSupport.field_b, 0));
           var2 += 26;
           dupTemp$16 = (TextMenuButton) (this.field_d[var1_int]);
           dupTemp$16.field_k = dupTemp$16.field_k + (-var4 + this.field_r);

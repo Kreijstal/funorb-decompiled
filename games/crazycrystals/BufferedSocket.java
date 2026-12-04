@@ -41,7 +41,7 @@ final class BufferedSocket implements Runnable {
             this.field_a = new byte[this.field_d];
           }
           if (param1 < 85) {
-            BufferedSocket.c((byte) -1);
+            BufferedSocket.scheduleLoginRetry((byte) -1);
           }
           var5 = this;
           synchronized (var5) {
@@ -337,7 +337,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static boolean c(byte param0) {
+    final static boolean scheduleLoginRetry(byte param0) {
         MusicPatchPcmStream.field_j = true;
         if (param0 == -23) {
           CachedArchiveSource.field_e = ClientClockSupport.correctedCurrentTimeMillis((byte) 81) + 15000L;

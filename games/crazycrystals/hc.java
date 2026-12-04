@@ -6,7 +6,7 @@ final class hc {
     static IntrusiveDeque field_b;
     static String field_c;
 
-    final static void a(boolean param0, boolean param1) {
+    final static void restartCurrentLevel(boolean param0, boolean param1) {
         if (null != ModalDialog.field_D) {
           ModalDialog.field_D.disposeResultScene(-1);
           ModalDialog.field_D = null;

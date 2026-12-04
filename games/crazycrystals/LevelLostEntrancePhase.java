@@ -11,7 +11,7 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
         if (param0 != -90) {
           return (ResultScenePhase) null;
         }
-        return (ResultScenePhase) ((Object) new FadeOutTallyBoardPhase(this.field_f));
+        return (ResultScenePhase) ((Object) new LevelLostExitPhase(this.field_f));
     }
 
     final static boolean hasStatsButtonMarker(java.applet.Applet param0, int param1) {
@@ -39,7 +39,7 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param0, "getcookies", 16));
               var4 = MenuControl.a(var3, (byte) -76, ';');
               if (param1 > -39) {
-                LevelLostEntrancePhase.decodePuzzleLaunch(-13, true);
+                LevelLostEntrancePhase.decodeGameChatMessage(-13, true);
               }
               for (var5 = 0; var5 < var4.length; var5++) {
                 var6 = var4[var5].indexOf('=');
@@ -82,10 +82,10 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
           this.field_f = (LevelLostScene) null;
         }
         GameLoginHandshake.field_b = 0;
-        return (ResultScenePhase) ((Object) new DelayedGamePhase(30, new FadeOutTallyBoardPhase(this.field_f)));
+        return (ResultScenePhase) ((Object) new DelayedGamePhase(30, new LevelLostExitPhase(this.field_f)));
     }
 
-    final static GameChatMessage decodePuzzleLaunch(int param0, boolean param1) {
+    final static GameChatMessage decodeGameChatMessage(int param0, boolean param1) {
         boolean stackIn_3_0 = false;
         int stackIn_9_0 = 0;
         int[] stackIn_24_0 = null;

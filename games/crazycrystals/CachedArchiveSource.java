@@ -582,9 +582,9 @@ final class CachedArchiveSource extends ArchiveProvider {
             if (var4_ref_mo != null &&
               var4_ref_mo.field_k < var2_long) {
               var4_ref_mo.unlink(false);
-              rk.field_b = var4_ref_mo.field_g.length;
+              AccountDialogActions.field_b = var4_ref_mo.field_g.length;
               ConfirmedEmailAvailabilityValidator.field_n.position = 0;
-              for (var5_int = 0; rk.field_b > var5_int; var5_int++) {
+              for (var5_int = 0; AccountDialogActions.field_b > var5_int; var5_int++) {
                 ConfirmedEmailAvailabilityValidator.field_n.payload[var5_int] = var4_ref_mo.field_g[var5_int];
               }
               CheckboxRenderer.field_m = PositionedTileEntity.field_n;
@@ -616,7 +616,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               }
               AdvanceLevelAfterTallyPhase.field_i = ConfirmedEmailAvailabilityValidator.field_n.readCipheredByte(true);
               ConfirmedEmailAvailabilityValidator.field_n.position = 0;
-              rk.field_b = param0[AdvanceLevelAfterTallyPhase.field_i];
+              AccountDialogActions.field_b = param0[AdvanceLevelAfterTallyPhase.field_i];
             }
             if (!ModalDialogHost.f((byte) 60)) {
               return false;
@@ -636,8 +636,8 @@ final class CachedArchiveSource extends ArchiveProvider {
                 var4 = 0;
               }
             }
-            var5 = new DelayedIncomingPacket((long)var4 + var2_long, AdvanceLevelAfterTallyPhase.field_i, new byte[rk.field_b]);
-            for (var6 = 0; var6 < rk.field_b; var6++) {
+            var5 = new DelayedIncomingPacket((long)var4 + var2_long, AdvanceLevelAfterTallyPhase.field_i, new byte[AccountDialogActions.field_b]);
+            for (var6 = 0; var6 < AccountDialogActions.field_b; var6++) {
               var5.field_g[var6] = ConfirmedEmailAvailabilityValidator.field_n.payload[var6];
             }
             SoundCache.field_i.addLast(param1 ^ 64, var5);

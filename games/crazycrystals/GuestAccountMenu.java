@@ -372,7 +372,7 @@ final class GuestAccountMenu extends FrontendMenu {
           }
           if (0 == ByteStorage.field_a) {
             MouseInputHandler.field_b = (FrontendMenu) ((Object) this.field_g);
-            this.field_g.a(this.field_b.field_i, -13880);
+            this.field_g.restoreMenuSelection(this.field_b.field_i, -13880);
           }
           this.field_g.updateMenu(param0);
           return;
@@ -394,7 +394,7 @@ final class GuestAccountMenu extends FrontendMenu {
               return;
             }
             if (!this.field_k) {
-              rk.openOfflineLoginAtStage(0);
+              AccountDialogActions.openOfflineLoginAtStage(0);
               this.field_b.resetPointerSelection(-1, true, -1);
               this.field_k = true;
               return;
@@ -417,7 +417,7 @@ final class GuestAccountMenu extends FrontendMenu {
           }
           do {
             if (!QueuedKeyboardEvents.pollKeyboardEvent(-26)) {
-              this.a((byte) 95);
+              this.updateHoveredMenuControl((byte) 95);
               if (0 != WallTile.field_v) {
                 var2 = StyledWidgetRenderer.field_s;
                 var3 = this.c((byte) -117);
@@ -507,7 +507,7 @@ final class GuestAccountMenu extends FrontendMenu {
           if (ByteStorage.field_a == 0) {
             if (!this.field_r) {
               MouseInputHandler.field_b = (FrontendMenu) ((Object) this.field_t);
-              this.field_t.a(this.field_b.field_i, -13880);
+              this.field_t.restoreMenuSelection(this.field_b.field_i, -13880);
               decompiledFrameRemainder0 = false;
             }
             else {
@@ -586,10 +586,10 @@ final class GuestAccountMenu extends FrontendMenu {
         if ((StyledWidgetRenderer.field_s & 1 << param0) != 0) {
           return true;
         }
-        if (kf.field_e[param0] == -1) {
+        if (StartupUiState.field_e[param0] == -1) {
           return true;
         }
-        if (!AsyncUrlDownload.a(100, kf.field_e[param0])) {
+        if (!AsyncUrlDownload.a(100, StartupUiState.field_e[param0])) {
           return false;
         }
         return true;

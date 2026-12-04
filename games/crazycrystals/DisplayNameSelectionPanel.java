@@ -99,20 +99,20 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           Throwable decompiledCaughtException = null;
           try {
             var6 = null;
-            if (cc.field_a.field_p != null) {
-              fj.field_c = new BufferedRandomAccessFile(cc.field_a.field_p, 5200, 0);
-              cc.field_a.field_p = null;
-              var6 = new SectorCacheStore(255, fj.field_c, new BufferedRandomAccessFile(cc.field_a.field_g, 12000, 0), 2097152);
+            if (MembershipOfferSupport.field_a.field_p != null) {
+              fj.field_c = new BufferedRandomAccessFile(MembershipOfferSupport.field_a.field_p, 5200, 0);
+              MembershipOfferSupport.field_a.field_p = null;
+              var6 = new SectorCacheStore(255, fj.field_c, new BufferedRandomAccessFile(MembershipOfferSupport.field_a.field_g, 12000, 0), 2097152);
             }
             var7 = null;
             var8 = -47 % ((-23 - param1) / 46);
             if (null != fj.field_c) {
               if (null == DebouncedFieldValidator.field_d) {
-                DebouncedFieldValidator.field_d = new BufferedRandomAccessFile[cc.field_a.field_n.length];
+                DebouncedFieldValidator.field_d = new BufferedRandomAccessFile[MembershipOfferSupport.field_a.field_n.length];
               }
               if (DebouncedFieldValidator.field_d[param0] == null) {
-                DebouncedFieldValidator.field_d[param0] = new BufferedRandomAccessFile(cc.field_a.field_n[param0], 12000, 0);
-                cc.field_a.field_n[param0] = null;
+                DebouncedFieldValidator.field_d[param0] = new BufferedRandomAccessFile(MembershipOfferSupport.field_a.field_n[param0], 12000, 0);
+                MembershipOfferSupport.field_a.field_n[param0] = null;
               }
               var7 = new SectorCacheStore(param0, fj.field_c, DebouncedFieldValidator.field_d[param0], 2097152);
             }

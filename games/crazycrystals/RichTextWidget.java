@@ -75,7 +75,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static String a(CharSequence param0, int param1) {
+    final static String getDisplayNameValidationError(CharSequence param0, int param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -86,7 +86,7 @@ class RichTextWidget extends InteractiveWidget {
           if (param1 >= -35) {
             RichTextWidget.clearStaticReferences((byte) 56);
           }
-          stackIn_3_0 = TextMenuLabel.a(false, (byte) 66, param0);
+          stackIn_3_0 = TextMenuLabel.validateDisplayNameCharacters(false, (byte) 66, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -118,7 +118,7 @@ class RichTextWidget extends InteractiveWidget {
         return this.field_F[this.field_D.field_n];
     }
 
-    final static void a(int param0) {
+    final static void showConnectionProgressDialog(int param0) {
         if (param0 != 3) {
           RichTextWidget.clearStaticReferences((byte) 124);
         }
@@ -132,7 +132,7 @@ class RichTextWidget extends InteractiveWidget {
     final static void a(IntrusiveNode param0, IntrusiveNode param1, int param2) {
         try {
           if (param2 != 47) {
-            RichTextWidget.a(-16);
+            RichTextWidget.showConnectionProgressDialog(-16);
           }
           if (param1.field_d != null) {
             param1.unlink(false);
@@ -206,7 +206,7 @@ class RichTextWidget extends InteractiveWidget {
           try {
             if (!param2) {
               var10 = (CharSequence) null;
-              RichTextWidget.a((CharSequence) null, -46);
+              RichTextWidget.getDisplayNameValidationError((CharSequence) null, -46);
             }
             var5 = param4.getFile();
             var6 = 0;
@@ -412,7 +412,7 @@ class RichTextWidget extends InteractiveWidget {
         super.drawWidget(param0, (byte) -33, param2, param3);
         if (param1 >= -12) {
           CharSequence var9 = (CharSequence) null;
-          RichTextWidget.a((CharSequence) null, 14);
+          RichTextWidget.getDisplayNameValidationError((CharSequence) null, 14);
         }
         if (0 != param3) {
           return;

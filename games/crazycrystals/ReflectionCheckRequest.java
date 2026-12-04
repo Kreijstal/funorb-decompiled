@@ -40,7 +40,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
     }
 
     final static void a(int param0, int param1) {
-        EditableTextField.p(-1);
+        EditableTextField.pollAccountDialogAction(-1);
         int var2 = 97 / ((param1 + 34) / 55);
     }
 

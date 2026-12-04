@@ -19,7 +19,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         try {
           if (BoundedRandomAccessFile.field_h == this &&
-            !kf.field_g) {
+            !StartupUiState.field_g) {
             FirstCrystalRevealStep.field_j = 0L;
             return;
           }
@@ -390,10 +390,10 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             if (param0) {
               return;
             }
-            if (kf.field_g) {
+            if (StartupUiState.field_g) {
               return;
             }
-            kf.field_g = true;
+            StartupUiState.field_g = true;
           }
           if (ImageProducerRasterBuffer.field_i != null) {
             ImageProducerRasterBuffer.field_i.destroy();
@@ -515,7 +515,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     public final void destroy() {
         if (this != BoundedRandomAccessFile.field_h ||
-          kf.field_g) {
+          StartupUiState.field_g) {
           return;
         }
         try {
@@ -540,7 +540,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException var2_ref = null;
         try {
           if (this == BoundedRandomAccessFile.field_h &&
-            !kf.field_g) {
+            !StartupUiState.field_g) {
             DisplayMode.field_f = true;
             if (DialogMessagePane.field_H &&
               -bd.field_m + ClientClockSupport.correctedCurrentTimeMillis((byte) -23) > 1000L) {
@@ -602,7 +602,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         try {
           if (this == BoundedRandomAccessFile.field_h &&
-            !kf.field_g) {
+            !StartupUiState.field_g) {
             FirstCrystalRevealStep.field_j = ClientClockSupport.correctedCurrentTimeMillis((byte) -9) + 4000L;
             return;
           }

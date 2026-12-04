@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class FadeOutTallyBoardPhase extends ResultScenePhase {
+final class LevelLostExitPhase extends ResultScenePhase {
     private int field_i;
     private LevelLostScene field_f;
     static int field_j;
@@ -22,11 +22,11 @@ final class FadeOutTallyBoardPhase extends ResultScenePhase {
         AccountRegistrationPanel.a(param0, (byte) 114, true);
         if (param1 != 7923) {
           CharSequence var3 = (CharSequence) null;
-          FadeOutTallyBoardPhase.normalizeDisplayName(91, (CharSequence) null);
+          LevelLostExitPhase.normalizeDisplayName(91, (CharSequence) null);
         }
     }
 
-    FadeOutTallyBoardPhase(LevelLostScene param0) {
+    LevelLostExitPhase(LevelLostScene param0) {
         this.field_i = 0;
         try {
           this.field_f = param0;
@@ -43,7 +43,7 @@ final class FadeOutTallyBoardPhase extends ResultScenePhase {
           GameLoginHandshake.field_b = GameLoginHandshake.field_b - (~GameLoginHandshake.field_b >> 3);
           if (!(this.field_f.field_n > GameLoginHandshake.field_b)) {
             FloatingScoreLabel.field_a = (PuzzleTile[][]) null;
-            hc.a(true, false);
+            hc.restartCurrentLevel(true, false);
             return null;
           }
         }
@@ -133,7 +133,7 @@ final class FadeOutTallyBoardPhase extends ResultScenePhase {
 
     final ResultScenePhase fastForwardPhase(byte param0) {
         FloatingScoreLabel.field_a = (PuzzleTile[][]) null;
-        hc.a(true, false);
+        hc.restartCurrentLevel(true, false);
         if (param0 == -90) {
           return null;
         }
@@ -147,7 +147,7 @@ final class FadeOutTallyBoardPhase extends ResultScenePhase {
         CampaignKeyRequest.field_i[0] = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(StyledWidgetRenderer.field_x[0], 100, 0));
         CampaignKeyRequest.field_i[1] = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(StyledWidgetRenderer.field_x[1], 100, 0));
         EditableTextField.field_B = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(TextMenuLabel.field_j, 100, 0));
-        ua.field_a = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(BallCountStep.field_i, 100, 0));
+        RememberedLoginMethod.field_a = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(BallCountStep.field_i, 100, 0));
         TeleportTile.field_n = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(PasswordFieldRenderer.field_t, 100, 0));
         IntrusiveDequeIterator.field_f = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(FallingTileEntity.field_w, 100, 0));
         for (var1_int = 0; var1_int < 4; var1_int++) {

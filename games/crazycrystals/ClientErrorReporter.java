@@ -88,7 +88,7 @@ final class ClientErrorReporter {
         }
     }
 
-    final static void b(byte param0) {
+    final static void drawNoticeRows(byte param0) {
         int var3 = 0;
         int stackIn_18_0 = 0;
         int stackIn_21_0 = 0;
@@ -206,7 +206,7 @@ final class ClientErrorReporter {
         }
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean containsTextOrReverse(String param0, int param1, String param2) {
         String var3 = null;
         boolean stackIn_12_0 = false;
         RuntimeException stackIn_15_0 = null;

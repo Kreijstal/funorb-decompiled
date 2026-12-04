@@ -25,11 +25,11 @@ final class DisplayMode {
         field_h = null;
         field_a = null;
         if (param0 != 31753) {
-          DisplayMode.a(false);
+          DisplayMode.getTicksSinceMouseInput(false);
         }
     }
 
-    final static int a(boolean param0) {
+    final static int getTicksSinceMouseInput(boolean param0) {
         if (param0) {
           return -37;
         }

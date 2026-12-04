@@ -281,7 +281,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             stackIn_22_0 = !param0;
             var5 = StyledWidgetRenderer.findContactByDisplayName(stackIn_22_0, var4_ref_String);
             var6 = var1.readString(122);
-            var7 = FadeOutTallyBoardPhase.normalizeDisplayName(60136, (CharSequence) ((Object) var4_ref_String));
+            var7 = LevelLostExitPhase.normalizeDisplayName(60136, (CharSequence) ((Object) var4_ref_String));
             if (var7 == null) {
               var7 = var4_ref_String;
             }
@@ -341,12 +341,12 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           if (null == var6_ref) {
             var6_ref = rg.findFriendByName(var5_ref, (byte) -1);
             if (var6_ref != null) {
-              me.field_f.put(var6_ref, (long)FadeOutTallyBoardPhase.normalizeDisplayName(60136, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), (byte) 92);
+              me.field_f.put(var6_ref, (long)LevelLostExitPhase.normalizeDisplayName(60136, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), (byte) 92);
             }
           }
           if (var6_ref == null) {
             var6_ref = new ContactListEntry();
-            me.field_f.put(var6_ref, (long)FadeOutTallyBoardPhase.normalizeDisplayName(60136, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), (byte) 85);
+            me.field_f.put(var6_ref, (long)LevelLostExitPhase.normalizeDisplayName(60136, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), (byte) 85);
             fieldTemp$1 = ArchiveNetworkClient.field_g;
             ArchiveNetworkClient.field_g = ArchiveNetworkClient.field_g + 1;
             var6_ref.field_db = fieldTemp$1;

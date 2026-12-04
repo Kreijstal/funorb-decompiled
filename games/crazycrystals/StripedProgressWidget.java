@@ -86,7 +86,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           try {
             if (MenuSelectionInput.field_e == 0) {
-              AgeValidator.field_k = cc.field_a.requestDirectSocket(TeleportTile.field_m, false, PlayerElectrocutionAnimation.field_g);
+              AgeValidator.field_k = MembershipOfferSupport.field_a.requestDirectSocket(TeleportTile.field_m, false, PlayerElectrocutionAnimation.field_g);
               MenuSelectionInput.field_e = MenuSelectionInput.field_e + 1;
             }
             if (MenuSelectionInput.field_e == 1) {
@@ -99,7 +99,7 @@ final class StripedProgressWidget extends UiWidget {
               }
             }
             if (2 == MenuSelectionInput.field_e) {
-              so.field_c = new BufferedSocket((java.net.Socket) (AgeValidator.field_k.result), cc.field_a);
+              so.field_c = new BufferedSocket((java.net.Socket) (AgeValidator.field_k.result), MembershipOfferSupport.field_a);
               var2 = new PacketBuffer(13);
               EmailFormatValidator.a(EarthTile.field_q, WallTile.field_x, 12, var2, StyledWidgetRenderer.field_v);
               var2.writeByte(true, 15);

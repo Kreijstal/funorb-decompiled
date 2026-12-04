@@ -758,7 +758,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           if (decompiledNaturalLoopExit0) {
             var6 = (HoleTile) (var5);
             if (null == var6.field_j) {
-              ua.field_a.accumulateSpatialSound(256, param1 * 12, param0 * 12, 0, (byte) -111);
+              RememberedLoginMethod.field_a.accumulateSpatialSound(256, param1 * 12, param0 * 12, 0, (byte) -111);
               var6.field_j = (PositionedTileEntity) (this);
               this.field_v = false;
               stackIn_5_0 = this.removeEntityFromTile(param2, param0, (PuzzleTile) (this), 11460, param1);
@@ -826,8 +826,8 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         CampaignKeyRequest.field_i[1] = null;
         EditableTextField.field_B.applySpatialMix((byte) -127);
         EditableTextField.field_B = null;
-        ua.field_a.applySpatialMix((byte) -113);
-        ua.field_a = null;
+        RememberedLoginMethod.field_a.applySpatialMix((byte) -113);
+        RememberedLoginMethod.field_a = null;
         TeleportTile.field_n.applySpatialMix((byte) -84);
         TeleportTile.field_n = null;
         IntrusiveDequeIterator.field_f.applySpatialMix((byte) -74);

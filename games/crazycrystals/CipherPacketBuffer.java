@@ -22,10 +22,10 @@ final class CipherPacketBuffer extends PacketBuffer {
         if (param0 >= -59) {
           return false;
         }
-        if (null == kf.field_h) {
+        if (null == StartupUiState.field_h) {
           return false;
         }
-        if (null == kf.field_h.getTopOpenDialog(0)) {
+        if (null == StartupUiState.field_h.getTopOpenDialog(0)) {
           return false;
         }
         return true;

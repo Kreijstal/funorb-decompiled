@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vg {
+final class AccountLoginText {
     static QuickChatParameterType field_a;
     static int[] field_b;
     static String field_c;
@@ -27,9 +27,9 @@ final class vg {
         }
     }
 
-    final static String b(byte param0) {
+    final static String getLoginTextForAccountFlow(byte param0) {
         if (param0 != -29) {
-          vg.b((byte) 15);
+          AccountLoginText.getLoginTextForAccountFlow((byte) 15);
           if (lc.field_c == ResultScenePhase.field_b) {
             return SparkBurstTileOverlay.field_x;
           }
@@ -53,7 +53,7 @@ final class vg {
         return DialogMessagePane.field_G;
     }
 
-    final static String c(byte param0) {
+    final static String getPrefilledLoginName(byte param0) {
         int var2 = -3 / ((param0 - 52) / 52);
         String var1 = "";
         if (null != GameConnectionStage.field_b) {

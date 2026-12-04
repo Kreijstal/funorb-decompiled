@@ -91,9 +91,9 @@ final class IntrusiveNodeHashTable implements Iterable {
         if (param0 != -1815) {
           return (String) null;
         }
-        if (rk.field_b > 0) {
+        if (AccountDialogActions.field_b > 0) {
           var1 = var6 + ":";
-          for (var2 = 0; rk.field_b > var2; var2++) {
+          for (var2 = 0; AccountDialogActions.field_b > var2; var2++) {
             var7 = var1 + ' ';
             var3 = ConfirmedEmailAvailabilityValidator.field_n.payload[var2] & 255;
             var4 = var3 >> 4;

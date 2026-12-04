@@ -72,7 +72,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
         RgbSprite var3;
         if (null != EditableTextField.field_L) {
           boolean decompiledFrameRemainder0 = true;
-          if (!tf.field_c) {
+          if (!LoginPacketSupport.field_c) {
             if (!EditableTextField.field_L.tryLoadGroupByName(param0 ^ -20410, "benefits")) {
               if (!ArchiveNetworkClient.field_o &&
                 EditableTextField.field_L.tryLoadGroupByName(param0 ^ -20410, "screenshots")) {
@@ -91,7 +91,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
               MusicPatch.field_o.setAsRasterTarget(6945);
               RankingTableRequest.a(3, var3.field_o, 0, var3.field_n, var3, -126, 1, 0);
               TextHotspotBounds.a(param0 ^ -12, var3);
-              tf.field_c = true;
+              LoginPacketSupport.field_c = true;
               SecondaryIntrusiveHashTable.resetFrameTimingHistory(107);
             }
           }
@@ -101,7 +101,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
             ArchiveNetworkClient.field_o = true;
             SecondaryIntrusiveHashTable.resetFrameTimingHistory(127);
           }
-          if (tf.field_c &&
+          if (LoginPacketSupport.field_c &&
             ArchiveNetworkClient.field_o) {
             EditableTextField.field_L = null;
           }
@@ -110,7 +110,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
         if (this.field_f.field_f != 0) {
           return;
         }
-        la.b(-79);
+        MembershipBenefitsScreen.drawMembershipBenefitsScreen(-79);
     }
 
     final boolean handleMenuAction(int param0) {
@@ -137,11 +137,11 @@ final class MembershipBenefitsMenu extends FrontendMenu {
         }
         if (var2 == 1) {
           MouseInputHandler.field_b = (FrontendMenu) ((Object) this.field_f);
-          this.field_f.a(false, -13880);
+          this.field_f.restoreMenuSelection(false, -13880);
         }
         if (var2 == 2) {
           MouseInputHandler.field_b = (FrontendMenu) ((Object) this.field_f);
-          this.field_f.a(true, -13880);
+          this.field_f.restoreMenuSelection(true, -13880);
         }
         if (!param0) {
           return;

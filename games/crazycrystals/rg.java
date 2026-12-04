@@ -34,7 +34,7 @@ final class rg {
             return (ContactListEntry) (stackIn_7_0);
           }
           var7 = (CharSequence) ((Object) param0);
-          var2 = FadeOutTallyBoardPhase.normalizeDisplayName(60136, var7);
+          var2 = LevelLostExitPhase.normalizeDisplayName(60136, var7);
           if (var2 == null) {
             return null;
           }
@@ -42,7 +42,7 @@ final class rg {
           var4 = -77 % ((-63 - param1) / 52);
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_fb);
-            var5 = FadeOutTallyBoardPhase.normalizeDisplayName(60136, var8);
+            var5 = LevelLostExitPhase.normalizeDisplayName(60136, var8);
             if (var5.equals(var2)) {
               stackIn_17_0 = var3;
               return stackIn_17_0;

@@ -34,17 +34,17 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             if (RegistrationAgreementPane.field_E != null &&
               RegistrationAgreementPane.field_E.focusLost) {
               AccountNameAvailabilityValidator.e((byte) -23);
-              kf.field_h.showDialog(-3264, new FullscreenStatusDialog(kf.field_h, ModalDialog.field_A));
+              StartupUiState.field_h.showDialog(-3264, new FullscreenStatusDialog(StartupUiState.field_h, ModalDialog.field_A));
             }
             return;
           }
           if (param0 != 3) {
             return;
           }
-          kf.field_h.processPointerInput(NetworkGameClient.field_l, false, true, vl.field_a);
-          kf.field_h.advanceDialogs(false);
+          StartupUiState.field_h.processPointerInput(NetworkGameClient.field_l, false, true, vl.field_a);
+          StartupUiState.field_h.advanceDialogs(false);
           while (QueuedKeyboardEvents.pollKeyboardEvent(-65)) {
-            kf.field_h.processKeyInput(WallTile.field_q, false, LaserHubTile.field_p);
+            StartupUiState.field_h.processKeyInput(WallTile.field_q, false, LaserHubTile.field_p);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -76,8 +76,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_o.getValidationStatus(param0, param1) == rk.field_c) {
-            stackIn_3_0 = rk.field_c;
+          if (this.field_o.getValidationStatus(param0, param1) == AccountDialogActions.field_c) {
+            stackIn_3_0 = AccountDialogActions.field_c;
             return stackIn_3_0;
           }
           if (!param0.equals(this.field_p)) {
@@ -92,7 +92,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (this.field_q) {
             stackIn_12_0 = GzipDecompressor.field_b;
           } else {
-            stackIn_12_0 = rk.field_c;
+            stackIn_12_0 = AccountDialogActions.field_c;
           }
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -120,11 +120,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_o.getValidationStatus(param0, (byte) -122) == rk.field_c) {
+          if (this.field_o.getValidationStatus(param0, (byte) -122) == AccountDialogActions.field_c) {
             stackIn_3_0 = this.field_o.getValidationMessage(param0, -21);
             return stackIn_3_0;
           }
-          if (this.getValidationStatus(param0, (byte) -122) == rk.field_c) {
+          if (this.getValidationStatus(param0, (byte) -122) == AccountDialogActions.field_c) {
             stackIn_6_0 = AsyncUrlDownload.field_l;
             return stackIn_6_0;
           }

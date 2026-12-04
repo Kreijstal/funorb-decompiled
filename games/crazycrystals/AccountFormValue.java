@@ -129,12 +129,12 @@ final class AccountFormValue {
         if (param0 != 365) {
           field_e = (String) null;
         }
-        String var1 = vg.b((byte) -29);
+        String var1 = AccountLoginText.getLoginTextForAccountFlow((byte) -29);
         if (var1 != null &&
           var1.indexOf('@') >= 0) {
           var1 = "";
         }
-        return new AccountFormValue(vg.b((byte) -29), ArchiveProvider.b(param0 - 359));
+        return new AccountFormValue(AccountLoginText.getLoginTextForAccountFlow((byte) -29), ArchiveProvider.b(param0 - 359));
     }
 
     AccountFormValue(String param0, boolean param1) {

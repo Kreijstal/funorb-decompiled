@@ -85,7 +85,7 @@ abstract class FrontendMenu {
         GameLoginHandshake.closeGameSocket(4);
     }
 
-    final void a(boolean param0, int param1) {
+    final void restoreMenuSelection(boolean param0, int param1) {
         int var4 = 0;
         int var3;
         int var5;
@@ -109,7 +109,7 @@ abstract class FrontendMenu {
         return ((param1 >>> 31) + param1) % param0 + var3;
     }
 
-    final void a(byte param0) {
+    final void updateHoveredMenuControl(byte param0) {
         int var5 = 0;
         int var2;
         int var3;
@@ -139,7 +139,7 @@ abstract class FrontendMenu {
         var3 = CrazyCrystals.field_B;
         do {
           if (!QueuedKeyboardEvents.pollKeyboardEvent(-120)) {
-            this.a((byte) 62);
+            this.updateHoveredMenuControl((byte) 62);
             if (param0) {
               this.field_d = (MenuControl[]) null;
             }

@@ -52,12 +52,12 @@ abstract class AnimatedResultScene extends ResultScene {
         try {
           var5_int = param4.readUnsignedByte();
           var6 = 0;
-          var7 = kf.field_d[0];
-          for (var8_int = param2; var8_int < kf.field_d.length; var8_int++) {
-            if (kf.field_d[var8_int] <= var5_int &&
-              kf.field_d[var8_int] > var7) {
+          var7 = StartupUiState.field_d[0];
+          for (var8_int = param2; var8_int < StartupUiState.field_d.length; var8_int++) {
+            if (StartupUiState.field_d[var8_int] <= var5_int &&
+              StartupUiState.field_d[var8_int] > var7) {
               var6 = var8_int;
-              var7 = kf.field_d[var8_int];
+              var7 = StartupUiState.field_d[var8_int];
             }
           }
           var8 = (PuzzleTile) (ArchiveLoadTask.field_d[var6].clone());

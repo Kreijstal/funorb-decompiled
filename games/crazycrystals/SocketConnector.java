@@ -346,7 +346,7 @@ abstract class SocketConnector {
           }
           var2Lifetime7 = LevelProgressUpdate.loadRootArchiveFile("keycode_p2left", 1);
           if (null != var2Lifetime7) {
-            rk.field_d = var2Lifetime7[0] & 255;
+            AccountDialogActions.field_d = var2Lifetime7[0] & 255;
           }
           var2Lifetime8 = LevelProgressUpdate.loadRootArchiveFile("keycode_p2right", 1);
           if (var2Lifetime8 != null) {
@@ -1281,7 +1281,7 @@ abstract class SocketConnector {
           }
           var2Lifetime240 = LevelProgressUpdate.loadRootArchiveFile("bonus_lastspider", 1);
           if (null != var2Lifetime240) {
-            tf.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -124, var2Lifetime240);
+            LoginPacketSupport.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -124, var2Lifetime240);
           }
           var2Lifetime241 = LevelProgressUpdate.loadRootArchiveFile("bonus_rightfirsttime", 1);
           if (null != var2Lifetime241) {

@@ -327,7 +327,7 @@ final class LevelSelectionMenu extends FrontendMenu {
               } else {
                 var3_ref = FriendlyFirePenalty.field_k;
               }
-              var4_ref_String = me.field_d + "<br>" + vo.field_a + "<br>" + TextLineMetrics.field_a;
+              var4_ref_String = me.field_d + "<br>" + AppletNavigation.field_a + "<br>" + TextLineMetrics.field_a;
               var3_ref = var4_ref_String;
               var3_ref = var4_ref_String;
             }
@@ -719,7 +719,7 @@ final class LevelSelectionMenu extends FrontendMenu {
           }
           if (StripedProgressWidget.field_x == 0) {
             MouseInputHandler.field_b = (FrontendMenu) ((Object) this.field_n);
-            this.field_n.a(this.field_b.field_i, -13880);
+            this.field_n.restoreMenuSelection(this.field_b.field_i, -13880);
           }
           this.field_n.updateMenu(param0);
           return;
@@ -745,7 +745,7 @@ final class LevelSelectionMenu extends FrontendMenu {
             return;
           }
           if (!this.field_q) {
-            rk.openOfflineLoginAtStage(0);
+            AccountDialogActions.openOfflineLoginAtStage(0);
             this.field_b.resetPointerSelection(-1, true, -1);
             this.field_q = true;
             return;

@@ -42,7 +42,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           var3_int = 15 % ((41 - param1) / 49);
           var6 = (CharSequence) ((Object) param0);
-          var4 = RichTextWidget.a(var6, -63);
+          var4 = RichTextWidget.getDisplayNameValidationError(var6, -63);
           if (var4 != null) {
             stackIn_2_0 = var4;
             return stackIn_2_0;
@@ -110,8 +110,8 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.invalidateCheckedName(70);
           }
           var4 = (CharSequence) ((Object) param0);
-          if (!MouseInputHandler.a(-30, var4)) {
-            stackIn_5_0 = rk.field_c;
+          if (!MouseInputHandler.isDisplayNameValid(-30, var4)) {
+            stackIn_5_0 = AccountDialogActions.field_c;
             return stackIn_5_0;
           }
           if (!param0.equals(this.checkedName)) {
@@ -126,7 +126,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             }
           }
           if (!this.nameAvailable) {
-            stackIn_17_0 = rk.field_c;
+            stackIn_17_0 = AccountDialogActions.field_c;
           } else {
             stackIn_17_0 = GzipDecompressor.field_b;
           }

@@ -50,7 +50,7 @@ abstract class ScoreTallyStep {
           EarthTile.field_q = param2;
           WhirlpoolHasher.field_e = param7;
           TeleportTile.field_m = param0;
-          cc.field_a = param1;
+          MembershipOfferSupport.field_a = param1;
           CrazyCrystals.field_D = param3;
           if (param4 != 1843275042) {
             field_b = (String) null;

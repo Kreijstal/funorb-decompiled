@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tf {
+final class LoginPacketSupport {
     static String field_a;
     static boolean field_c;
     static String field_b;
 
-    final static boolean a(int param0, String param1, String param2) {
+    final static boolean containsNameOrReverseIgnoringUnderscores(int param0, String param1, String param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
@@ -44,7 +44,7 @@ final class tf {
         }
     }
 
-    final static void a(boolean param0, byte param1, LoginCredentials param2, int param3, boolean param4) {
+    final static void writeLoginHandshakePacket(boolean param0, byte param1, LoginCredentials param2, int param3, boolean param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;

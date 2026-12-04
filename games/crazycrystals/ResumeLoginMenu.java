@@ -128,7 +128,7 @@ final class ResumeLoginMenu extends FrontendMenu {
           return;
         }
         if (!this.field_h) {
-          rk.openOfflineLoginAtStage(0);
+          AccountDialogActions.openOfflineLoginAtStage(0);
           this.field_b.resetPointerSelection(-1, true, -1);
           this.field_h = true;
         } else {
@@ -156,7 +156,7 @@ final class ResumeLoginMenu extends FrontendMenu {
                   MouseInputHandler.field_b = (FrontendMenu) ((Object) new MembershipBenefitsMenu(this.field_f, true));
                 } else {
                   MouseInputHandler.field_b = (FrontendMenu) ((Object) this.field_f);
-                  this.field_f.a(this.field_b.field_i, -13880);
+                  this.field_f.restoreMenuSelection(this.field_b.field_i, -13880);
                 }
               }
             }

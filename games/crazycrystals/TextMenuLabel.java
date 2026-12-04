@@ -35,7 +35,7 @@ class TextMenuLabel extends MenuControl {
         field_n = null;
     }
 
-    final static String a(boolean param0, byte param1, CharSequence param2) {
+    final static String validateDisplayNameCharacters(boolean param0, byte param1, CharSequence param2) {
         String var3 = null;
         int var4 = 0;
         int var5 = 0;
@@ -67,7 +67,7 @@ class TextMenuLabel extends MenuControl {
             }
             break;
           }
-          stackIn_12_0 = vg.field_c;
+          stackIn_12_0 = AccountLoginText.field_c;
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

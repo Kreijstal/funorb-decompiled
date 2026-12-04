@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cc {
+final class MembershipOfferSupport {
     static PlatformTaskDispatcher field_a;
     static String field_d;
     static QuickChatParameterType field_c;
@@ -17,7 +17,7 @@ final class cc {
         field_a = null;
     }
 
-    final static void a(int param0, java.applet.Applet param1, byte param2, int param3, String[] param4, int param5) {
+    final static void configureMembershipOffers(int param0, java.applet.Applet param1, byte param2, int param3, String[] param4, int param5) {
         String var6 = null;
         int var8 = 0;
         RuntimeException stackIn_18_0 = null;

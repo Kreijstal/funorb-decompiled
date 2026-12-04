@@ -57,7 +57,7 @@ final class ClientSessionPacketSupport {
         int var9Lifetime1;
         var10 = CrazyCrystals.field_B;
         try {
-          var7_int = NetworkGameClient.a((byte) -113, param4);
+          var7_int = NetworkGameClient.alignLengthToEightBytes((byte) -113, param4);
           if (null == OffsetEntityTile.field_s) {
             OffsetEntityTile.field_s = new java.security.SecureRandom();
           }

@@ -180,7 +180,7 @@ final class LastCrystalBonus extends ScoreModifier {
             if (param0 > -70) {
               return;
             }
-            FadeOutTallyBoardPhase.field_j = param2;
+            LevelLostExitPhase.field_j = param2;
             ag.field_b = param1;
             df.field_a = param10;
             LogTile.field_m = param7;

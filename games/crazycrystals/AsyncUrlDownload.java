@@ -211,7 +211,7 @@ final class AsyncUrlDownload implements Runnable {
             AsyncUrlDownload.a((byte) -21, (String) null);
           }
           var4 = (CharSequence) ((Object) param1);
-          stackIn_3_0 = ArchiveProvider.field_b.equals(FadeOutTallyBoardPhase.normalizeDisplayName(60136, var4));
+          stackIn_3_0 = ArchiveProvider.field_b.equals(LevelLostExitPhase.normalizeDisplayName(60136, var4));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -347,8 +347,8 @@ final class AsyncUrlDownload implements Runnable {
               }
               if (var9Lifetime1 != 99) {
                 FullscreenNoticeType.field_b = var9Lifetime1;
-                rk.field_b = -1;
-                ScoreTallyRevealPhase.field_k = kf.field_b;
+                AccountDialogActions.field_b = -1;
+                ScoreTallyRevealPhase.field_k = StartupUiState.field_b;
               } else {
                 PlayerTileEntity.tryReadGameConnectionBytes(DecodedSpritePixels.b((byte) -123), (byte) 75);
                 LevelCompleteScene.field_f = new Boolean(MeshMaterial.readBooleanByte(ConfirmedEmailAvailabilityValidator.field_n, -2));
@@ -373,7 +373,7 @@ final class AsyncUrlDownload implements Runnable {
               }
             }
           }
-          if (ScoreTallyRevealPhase.field_k == kf.field_b &&
+          if (ScoreTallyRevealPhase.field_k == StartupUiState.field_b &&
             ModalDialogHost.f((byte) 60)) {
             if (FullscreenNoticeType.field_b != 255) {
               MainMenu.field_j = ConfirmedEmailAvailabilityValidator.field_n.readString(122);
@@ -399,8 +399,8 @@ final class AsyncUrlDownload implements Runnable {
               stackIn_64_0 = 249;
               return stackIn_64_0;
             }
-            var9Lifetime3 = FadeOutTallyBoardPhase.field_j;
-            FadeOutTallyBoardPhase.field_j = ScoreTallyRevealPhase.field_l;
+            var9Lifetime3 = LevelLostExitPhase.field_j;
+            LevelLostExitPhase.field_j = ScoreTallyRevealPhase.field_l;
             SurvivalBonus.field_g = true;
             ScoreTallyRevealPhase.field_l = var9Lifetime3;
           }

@@ -66,7 +66,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
     }
 
     final static void m(int param0) {
-        kf.field_f = null;
+        StartupUiState.field_f = null;
         StripedProgressWidget.field_F = false;
         ScoreModifierRevealStep.field_o = param0;
         RichTextWidget.field_G = -1;

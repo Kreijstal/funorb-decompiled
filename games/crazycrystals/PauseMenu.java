@@ -71,11 +71,11 @@ final class PauseMenu extends MenuOverlay {
             if (1 != param2) {
               if (param2 != 2) {
                 if (param2 == 3) {
-                  ScoreTallyRevealPhase.field_m.drawRightAligned(cc.field_b, this.field_g, param1 + 17, var9, -1);
+                  ScoreTallyRevealPhase.field_m.drawRightAligned(MembershipOfferSupport.field_b, this.field_g, param1 + 17, var9, -1);
                   HighScoreTableRequest.drawVolumeTrack((byte) 61, this.field_g, param1, StrongCacheEntry.field_r, var5_int);
                 } else {
                   if (ScoreModifierCountStep.field_k != param2) {
-                    if (param2 == rk.field_g) {
+                    if (param2 == AccountDialogActions.field_g) {
                       var10 = ScoreTallyRevealPhase.field_m.stringWidth(PlayerResultState.field_d);
                       var11 = ScoreTallyRevealPhase.field_m.stringWidth(StyledWidgetRenderer.field_t);
                       var12 = ScoreTallyRevealPhase.field_m.stringWidth(LoginPanel.field_D);
@@ -137,7 +137,7 @@ final class PauseMenu extends MenuOverlay {
           }
           if (this.field_e.field_c == 1 &&
             this.field_e.isClickOrConfirmRequested(true)) {
-            hc.a(true, false);
+            hc.restartCurrentLevel(true, false);
             uh.field_p = null;
             return true;
           }
@@ -225,7 +225,7 @@ final class PauseMenu extends MenuOverlay {
             this.field_e.resetPointerSelection(param0 ^ -70, true, -1);
             return true;
           }
-          if (rk.field_g == this.field_e.field_c &&
+          if (AccountDialogActions.field_g == this.field_e.field_c &&
             this.field_e.isClickOrConfirmRequested(true)) {
             stackIn_87_0 = !(MouseWheelInput.field_j);
             MouseWheelInput.field_j = stackIn_87_0;
@@ -287,7 +287,7 @@ final class PauseMenu extends MenuOverlay {
           }
           fieldTemp$6 = PasswordValidator.field_p;
           PasswordValidator.field_p = PasswordValidator.field_p + 1;
-          rk.field_g = fieldTemp$6;
+          AccountDialogActions.field_g = fieldTemp$6;
           fieldTemp$7 = PasswordValidator.field_p;
           PasswordValidator.field_p = PasswordValidator.field_p + 1;
           QuickChatParameterType.field_c = fieldTemp$7;
@@ -295,7 +295,7 @@ final class PauseMenu extends MenuOverlay {
           this.field_e = new MenuSelectionInput(PasswordValidator.field_p);
           this.field_e.resetPointerSelection(-1, param0, this.field_e.findOptionAt((byte) -24, 26, ScoreModifierCountStep.field_i, 325, ScoreTallyRevealPhase.field_n, 157, IsaacRandom.field_h));
           var2_int = FriendlyFirePenalty.field_l.stringWidth(EncodedNameLoginCredentials.field_m);
-          var3 = FriendlyFirePenalty.field_l.stringWidth(cc.field_b);
+          var3 = FriendlyFirePenalty.field_l.stringWidth(MembershipOfferSupport.field_b);
           if (var3 > var2_int) {
             var2_int = var3;
           }

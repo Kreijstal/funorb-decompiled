@@ -46,7 +46,7 @@ final class ScoreModifierCountStep extends ScoreModifierTallyStep {
             return false;
           }
           StartupProgressState.setStartupLoadingStatus((float)param1, FieldValidationState.field_b, false);
-          FadeOutTallyBoardPhase.field_g.renderClientFrame(param0 - 9384);
+          LevelLostExitPhase.field_g.renderClientFrame(param0 - 9384);
           while (var4_int < 23 * (1 + param2) >> 2) {
             array$0 = new RgbSprite[TallyAnimationData.field_c[var4_int]];
             PlayerAnimationSprites.field_a[var4_int] = array$0;

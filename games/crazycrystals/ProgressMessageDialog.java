@@ -154,7 +154,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         try {
           var6_int = -78 / ((param0 - 83) / 36);
           if (!this.field_gb) {
-            vo.openAppletRelativePage(31251, "tochangedisplayname.ws", FirstTryBonus.getActiveApplet((byte) -20));
+            AppletNavigation.openAppletRelativePage(31251, "tochangedisplayname.ws", FirstTryBonus.getActiveApplet((byte) -20));
             return;
           }
           rc.setPendingAccountMenuAction(-25537, 3);

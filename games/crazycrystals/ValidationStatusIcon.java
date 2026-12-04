@@ -163,7 +163,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var8 = this.field_H.getValidationStatus((byte) 45);
           if (var8 != AnimatedScoreTallyPhase.field_h &&
             var8 != SurvivalBonus.field_h) {
-            if (var8 == rk.field_c) {
+            if (var8 == AccountDialogActions.field_c) {
               var20 = ao.field_b[2];
               var20.drawAdditive(-(var20.field_l >> 1) + var5, -(var20.field_u >> 1) + var6, 256);
               return;
@@ -221,7 +221,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           return;
         }
         if (var8Lifetime1 != SurvivalBonus.field_h) {
-          if (var8Lifetime1 == rk.field_c) {
+          if (var8Lifetime1 == AccountDialogActions.field_c) {
             var17 = ao.field_b[2];
             var17.drawAdditive(-(var17.field_l >> 1) + var5, -(var17.field_u >> 1) + var6, 256);
             return;

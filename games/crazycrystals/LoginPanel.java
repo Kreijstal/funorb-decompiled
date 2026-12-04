@@ -303,7 +303,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_j = this.field_j + (5 + var7.textHeight(this.field_B, -40 + this.field_g, var7.field_o));
           }
           var8 = CachedArchiveSource.field_q;
-          var9 = ua.readRememberedLoginMethod(-11662, FirstTryBonus.getActiveApplet((byte) -20));
+          var9 = RememberedLoginMethod.readRememberedLoginMethod(-11662, FirstTryBonus.getActiveApplet((byte) -20));
           if (var9 != gg.field_d) {
             if (var9 == ClientErrorReporter.field_c) {
               var8 = to.field_e;

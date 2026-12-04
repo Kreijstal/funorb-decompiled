@@ -47,7 +47,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
           }
           if (0 == BouncyBall.field_B) {
             MouseInputHandler.field_b = (FrontendMenu) ((Object) this.field_g);
-            this.field_g.a(this.field_b.field_i, -13880);
+            this.field_g.restoreMenuSelection(this.field_b.field_i, -13880);
           }
           this.field_g.updateMenu(false);
           return;
@@ -75,7 +75,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
             return;
           }
           if (!this.field_o) {
-            rk.openOfflineLoginAtStage(0);
+            AccountDialogActions.openOfflineLoginAtStage(0);
             this.field_b.resetPointerSelection(-1, true, -1);
             this.field_o = true;
             return;
@@ -95,7 +95,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         this.field_g.decreaseBackgroundFade(-1);
         do {
           if (!QueuedKeyboardEvents.pollKeyboardEvent(-59)) {
-            this.a((byte) 118);
+            this.updateHoveredMenuControl((byte) 118);
             return;
           }
           if (!rc.isOfflinePlayActive(-93)) {

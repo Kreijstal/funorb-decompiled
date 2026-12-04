@@ -1717,7 +1717,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("checking", 5236);
                 if (null != var2) {
-                  vo.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -84, var2);
+                  AppletNavigation.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -84, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("create_namealreadytaken", 5236);
                 if (null != var2) {
@@ -1949,7 +1949,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("create_u13terms", 5236);
                 if (null != var2) {
-                  cc.field_d = EncodedNameLoginCredentials.decodeCp1252Text((byte) -108, var2);
+                  MembershipOfferSupport.field_d = EncodedNameLoginCredentials.decodeCp1252Text((byte) -108, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("login_username_email", 5236);
                 if (var2 != null) {
@@ -2029,7 +2029,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("create_age_tooltip", 5236);
                 if (null != var2) {
-                  tf.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -91, var2);
+                  LoginPacketSupport.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -91, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("create_optin_news_tooltip", 5236);
                 if (var2 != null) {
@@ -2073,7 +2073,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("create_alert_namechars", 5236);
                 if (null != var2) {
-                  vg.field_c = EncodedNameLoginCredentials.decodeCp1252Text((byte) -73, var2);
+                  AccountLoginText.field_c = EncodedNameLoginCredentials.decodeCp1252Text((byte) -73, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("create_alert_nameleadingspace", 5236);
                 if (var2 != null) {
@@ -2081,7 +2081,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("create_alert_doublespace", 5236);
                 if (null != var2) {
-                  FadeOutTallyBoardPhase.field_e = EncodedNameLoginCredentials.decodeCp1252Text((byte) -102, var2);
+                  LevelLostExitPhase.field_e = EncodedNameLoginCredentials.decodeCp1252Text((byte) -102, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("create_alert_passchars", 5236);
                 if (var2 != null) {
@@ -2253,7 +2253,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("waitingfor_soundeffects", 5236);
                 if (var2 != null) {
-                  rk.field_e = EncodedNameLoginCredentials.decodeCp1252Text((byte) -112, var2);
+                  AccountDialogActions.field_e = EncodedNameLoginCredentials.decodeCp1252Text((byte) -112, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("waitingfor_music", 5236);
                 if (null != var2) {
@@ -2377,7 +2377,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("music_colon", 5236);
                 if (null != var2) {
-                  cc.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -86, var2);
+                  MembershipOfferSupport.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -86, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("fullscreen", 5236);
                 if (null != var2) {
@@ -2707,7 +2707,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("unreachedlevel_createtip_line2", 5236);
                 if (null != var2) {
-                  vo.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -94, var2);
+                  AppletNavigation.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -94, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("unreachedlevel_logintip", 5236);
                 if (var2 != null) {
