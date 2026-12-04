@@ -139,7 +139,7 @@ final class WidgetThemeAndTooltipRenderer {
           }
           rgbSpriteArrayLocal3[4] = (RgbSprite) ((Object) renderingSupport008Local5);
           mixedSupport009Local2.createStateStyle(4, 25).setPaintBeforeApplying(integerArgument1 - 13438370, true).setFrameSprites(113, rgbSpriteArrayLocal3);
-          mixedSupport009Local2.createStateStyle(5, 44).setFrameSprites(integerArgument1 ^ 13421739, AccountValidationRequest.computeRgbSpriteArray1565(false, 0, 65793, 0, 0)).setPaintBeforeApplying(integerArgument1 - 13438370, true).setTextColor(-1, (byte) 106);
+          mixedSupport009Local2.createStateStyle(5, 44).setFrameSprites(integerArgument1 ^ 13421739, AccountValidationRequest.buildThinBorderedNineSliceFrame(false, 0, 65793, 0, 0)).setPaintBeforeApplying(integerArgument1 - 13438370, true).setTextColor(-1, (byte) 106);
           this.callbackContract004State0001 = (WidgetRenderer) ((Object) mixedSupport009Local2);
           mixedSupport009Local7 = new StatefulWidgetPainter(mixedSupport009Local2, true);
           mixedSupport009Local7.integerState0009 = 0;

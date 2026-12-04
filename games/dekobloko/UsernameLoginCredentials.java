@@ -67,13 +67,13 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
     LoginCredentialKind getLoginCredentialKind(int integerArgument1) {
         if (integerArgument1 != 18) {
           LevelProgressUpdate mixedSupport038Local1 = (LevelProgressUpdate) null;
-          UsernameLoginCredentials.performAction1824(124, -86, (LevelProgressUpdate) null);
+          UsernameLoginCredentials.queueLevelProgressUpdate(124, -86, (LevelProgressUpdate) null);
           return MusicTrack.mixedSupport048State0003;
         }
         return MusicTrack.mixedSupport048State0003;
     }
 
-    final static void performAction1824(int integerArgument1, int integerArgument2, LevelProgressUpdate mixedSupport038Argument3) {
+    final static void queueLevelProgressUpdate(int integerArgument1, int integerArgument2, LevelProgressUpdate mixedSupport038Argument3) {
         try {
           if (integerArgument1 != 3) {
             booleanState0227 = false;
@@ -85,7 +85,7 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
         }
     }
 
-    final static void performAction1823(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final static void drawSelectedGuidePage(int integerArgument1, int integerArgument2, int integerArgument3) {
         int integerLocal1;
         int integerLocal2;
         int integerLocal3;
@@ -107,7 +107,7 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
         if (3 != integerLocal2) {
           return;
         }
-        CipherPacketBuffer.performAction1642(integerArgument3, -2093);
+        CipherPacketBuffer.drawSpecialTileGuide(integerArgument3, -2093);
     }
 
     final void writeLoginCredentials(PacketBuffer packetBufferArgument1, byte byteArgument2) {
@@ -135,7 +135,7 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
           return;
         }
         LevelProgressUpdate mixedSupport038Local1 = (LevelProgressUpdate) null;
-        UsernameLoginCredentials.performAction1824(12, -125, (LevelProgressUpdate) null);
+        UsernameLoginCredentials.queueLevelProgressUpdate(12, -125, (LevelProgressUpdate) null);
         resourceArchiveState0027 = null;
         stringState0629 = null;
         stringState0626 = null;

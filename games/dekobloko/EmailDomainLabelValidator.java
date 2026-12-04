@@ -77,7 +77,7 @@ final class EmailDomainLabelValidator implements QuickChatArchiveMarker {
         stringState0190 = null;
     }
 
-    final static void performAction0555(byte byteArgument1) {
+    final static void resetReflectionCheckQueue(byte byteArgument1) {
         AccountNameState.nodeDequeState0001 = new NodeDeque();
         if (byteArgument1 != -112) {
           emailValidationErrorState0003 = (EmailValidationError) null;

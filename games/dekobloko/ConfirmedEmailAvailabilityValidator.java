@@ -12,7 +12,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     private String stringState0538;
     private MatchingFieldValidator matchingFieldValidatorState0001;
 
-    final static boolean computeBoolean1614(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final static boolean handleQuickChatMenuKey(int integerArgument1, int integerArgument2, int integerArgument3) {
         if (13 == KeyboardEventState.integerState0931) {
           ProgressDialog.closeQuickChatOverlay(integerArgument2 - 89);
           return true;

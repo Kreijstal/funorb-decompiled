@@ -30,7 +30,7 @@ abstract class ArchiveProvider {
 
     abstract int getGroupRequestProgressPercent(int integerArgument1, int integerArgument2);
 
-    final static void performAction1164(int integerArgument1) {
+    final static void advanceMenuTipCounters(int integerArgument1) {
         LobbyAssetsAndLogoEffects.integerState0053 = LobbyAssetsAndLogoEffects.integerState0053 + 1;
         if (integerArgument1 != 0) {
           return;

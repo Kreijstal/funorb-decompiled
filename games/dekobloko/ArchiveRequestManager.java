@@ -21,7 +21,7 @@ final class ArchiveRequestManager extends ArchiveRequest {
         return this.byteArrayState0006;
     }
 
-    public static void performAction0468(boolean booleanArgument1) {
+    public static void clearInvitationAndTextScratchReferences(boolean booleanArgument1) {
         stringArrayState0013 = null;
         stringState0156 = null;
         if (!booleanArgument1) {

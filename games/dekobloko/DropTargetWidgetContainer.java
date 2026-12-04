@@ -88,7 +88,7 @@ final class DropTargetWidgetContainer extends ComponentDecorator {
         }
     }
 
-    public static void performAction0705(boolean booleanArgument1) {
+    public static void clearLobbyPaneSharedReferences(boolean booleanArgument1) {
         integerArrayState0100 = null;
         sceneWidgetPart010State0002 = null;
         if (booleanArgument1) {
@@ -110,7 +110,7 @@ final class DropTargetWidgetContainer extends ComponentDecorator {
           UiComponent.integerState0106 = integerArgument2;
           MouseInput.rgbSpriteState0073 = rgbSpriteArgument8;
           if (integerArgument7 != 8192) {
-            DropTargetWidgetContainer.performAction0705(false);
+            DropTargetWidgetContainer.clearLobbyPaneSharedReferences(false);
           }
           SecondaryNodeHashTable.integerState0543 = integerArgument1;
         } catch (RuntimeException runtimeException) {
@@ -120,7 +120,7 @@ final class DropTargetWidgetContainer extends ComponentDecorator {
 
     final static SceneWidget getLobbyBrowsePlayerRows(int integerArgument1) {
         if (integerArgument1 != 8192) {
-          DropTargetWidgetContainer.performAction0705(false);
+          DropTargetWidgetContainer.clearLobbyPaneSharedReferences(false);
           return LoginCredentials.getLobbyBrowsePlayerListContent(false);
         }
         return LoginCredentials.getLobbyBrowsePlayerListContent(false);

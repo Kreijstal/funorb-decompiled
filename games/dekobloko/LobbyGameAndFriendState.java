@@ -644,7 +644,7 @@ final class LobbyGameAndFriendState {
           }
           if (integerLocal61 != 0 &&
             !booleanArgument2) {
-            AlternateUsernameLoginCredentials.performAction1283(integerArgument3, 1850462342);
+            AlternateUsernameLoginCredentials.sendCurrentLobbyGameOptionUpdate(integerArgument3, 1850462342);
             return;
           }
           return;

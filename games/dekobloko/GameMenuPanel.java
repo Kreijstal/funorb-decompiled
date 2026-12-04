@@ -263,7 +263,7 @@ final class GameMenuPanel {
           if (KeyboardEventState.integerState0931 == 13) {
             VerticalScrollPane.playMenuMoveSound(-26);
             AbuseReportPanel.booleanState0114 = false;
-            RichTextWidget.performAction1363(false, (byte) -108);
+            RichTextWidget.openSelectedProgressOrLobbyScreen(false, (byte) -108);
             return;
           }
           if (StandardContentDialog.isOfflineMode(-30146)) {
@@ -584,7 +584,7 @@ final class GameMenuPanel {
         SoftwareRaster.fillRectangleAlpha(integerLocal1 + 4 + this.integerState0374, this.integerState0375 + 4, -8 + this.integerState0368, -8 + this.integerState0372, 0, 150);
         GameplayControls.drawNineSliceSprites(this.integerState0372, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, this.integerState0368, this.integerState0375, integerLocal1 + this.integerState0374);
         HighscoreSubmission.drawOutlinedRightAlignedText(SceneWidget.renderingSupport009State0007, (byte) -39, 362, LobbyRoomRow.formatFourPageGuidePosition(this.integerState0367, 26135), 16777215, 560 + integerLocal1);
-        UsernameLoginCredentials.performAction1823(72, this.integerState0367, integerLocal1);
+        UsernameLoginCredentials.drawSelectedGuidePage(72, this.integerState0367, integerLocal1);
     }
 
     final void drawAchievementsMenu(byte byteArgument1) {
@@ -684,7 +684,7 @@ final class GameMenuPanel {
         if ((integerLocal2 == 13 || !booleanArgument2) &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           LobbyRoomRow.booleanState0203 = false;
-          RichTextWidget.performAction1363(booleanArgument2, (byte) -111);
+          RichTextWidget.openSelectedProgressOrLobbyScreen(booleanArgument2, (byte) -111);
           VerticalScrollPane.playMenuMoveSound(integerArgument1 ^ -14836);
           return true;
         }
@@ -954,7 +954,7 @@ final class GameMenuPanel {
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           LobbyListPane.resetLocalUnlockAndAchievementState(true);
           DebouncedFieldValidator.booleanState0006 = false;
-          RichTextWidget.performAction1363(booleanArgument2, (byte) -104);
+          RichTextWidget.openSelectedProgressOrLobbyScreen(booleanArgument2, (byte) -104);
           VerticalScrollPane.playMenuMoveSound(integerArgument1 ^ -126);
           return true;
         }
@@ -1025,7 +1025,7 @@ final class GameMenuPanel {
           if (KeyboardEventState.integerState0931 == 13) {
             VerticalScrollPane.playMenuMoveSound(integerArgument1 + 8749);
             LobbyRoomRow.booleanState0203 = false;
-            RichTextWidget.performAction1363(false, (byte) -112);
+            RichTextWidget.openSelectedProgressOrLobbyScreen(false, (byte) -112);
             return;
           }
           if (StandardContentDialog.isOfflineMode(-30146)) {
@@ -1123,7 +1123,7 @@ final class GameMenuPanel {
             LoginCredentialPayload.booleanState0048 = false;
             AbuseReportPanel.booleanState0114 = false;
           }
-          RichTextWidget.performAction1363(booleanArgument1, (byte) -102);
+          RichTextWidget.openSelectedProgressOrLobbyScreen(booleanArgument1, (byte) -102);
           VerticalScrollPane.playMenuMoveSound(115);
           return true;
         }
@@ -1794,7 +1794,7 @@ final class GameMenuPanel {
           if (KeyboardEventState.integerState0931 == 13) {
             VerticalScrollPane.playMenuMoveSound(-77);
             LoginCredentialPayload.booleanState0048 = false;
-            RichTextWidget.performAction1363(false, (byte) -107);
+            RichTextWidget.openSelectedProgressOrLobbyScreen(false, (byte) -107);
             return;
           }
           boolean frameRemainderLocal4 = true;
@@ -1885,7 +1885,7 @@ final class GameMenuPanel {
           if (integerLocal1 == 13) {
             LoginPanel.booleanState0066 = false;
           }
-          RichTextWidget.performAction1363(booleanArgument1, (byte) -103);
+          RichTextWidget.openSelectedProgressOrLobbyScreen(booleanArgument1, (byte) -103);
           VerticalScrollPane.playMenuMoveSound(11);
           return true;
         }
@@ -2011,7 +2011,7 @@ final class GameMenuPanel {
           if (13 == KeyboardEventState.integerState0931) {
             VerticalScrollPane.playMenuMoveSound(118);
             BucketBoard.booleanState0109 = false;
-            RichTextWidget.performAction1363(false, (byte) -117);
+            RichTextWidget.openSelectedProgressOrLobbyScreen(false, (byte) -117);
             return;
           }
           this.mixedSupport116State0002.handleVerticalNavigation(-36);
@@ -2217,7 +2217,7 @@ final class GameMenuPanel {
           if (MultiplayerRankingTable.fullscreenCanvasState0001 == null) {
             HuffmanCodec.openFullscreenOrShowNotice(2, booleanArgument2);
           } else {
-            WidgetStateStyle.performAction1548(false);
+            WidgetStateStyle.exitFullscreen(false);
           }
           VerticalScrollPane.playMenuMoveSound(119);
           return true;
@@ -2253,7 +2253,7 @@ final class GameMenuPanel {
         if (12 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           VerticalScrollPane.playMenuMoveSound(-38);
-          WidgetStateStyle.performAction1548(false);
+          WidgetStateStyle.exitFullscreen(false);
           TextHotspotBounds.openQuitPage((byte) -17, DraggableWidgetContainer.getActiveApplet(25144));
         }
         if (integerLocal1 == 13 &&
@@ -2355,7 +2355,7 @@ final class GameMenuPanel {
         if ((integerLocal1 == 13 || !booleanArgument1) &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           AbuseReportPanel.booleanState0114 = false;
-          RichTextWidget.performAction1363(booleanArgument1, (byte) -103);
+          RichTextWidget.openSelectedProgressOrLobbyScreen(booleanArgument1, (byte) -103);
           VerticalScrollPane.playMenuMoveSound(122);
           return true;
         }

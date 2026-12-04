@@ -18,7 +18,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
         return ValidationStatus.sceneWidgetPart008State0006.sceneWidgetState0090;
     }
 
-    final static void performAction1283(int integerArgument1, int integerArgument2) {
+    final static void sendCurrentLobbyGameOptionUpdate(int integerArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         CipherPacketBuffer cipherPacketBufferLocal2 = SocketFactory.cipherPacketBufferState0002;
         int integerLocal3;
@@ -34,14 +34,14 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
           cipherPacketBufferLocal2.writeLengthByte(cipherPacketBufferLocal2.position - integerLocal4, true);
           return;
         }
-        AlternateUsernameLoginCredentials.performAction1285(-25);
+        AlternateUsernameLoginCredentials.clearLobbyOptionControlReferences(-25);
         integerLocal3 = (AccountValidationResult.sceneWidgetPart013State0001.integerState0845 << 6) + AccountValidationResult.sceneWidgetPart013State0001.integerState0842;
         cipherPacketBufferLocal2.writeByte(true, integerLocal3);
         cipherPacketBufferLocal2.writeBytes(false, AccountValidationResult.sceneWidgetPart013State0001.byteArrayState0032.length, AccountValidationResult.sceneWidgetPart013State0001.byteArrayState0032, 0);
         cipherPacketBufferLocal2.writeLengthByte(cipherPacketBufferLocal2.position - integerLocal4, true);
     }
 
-    public static void performAction1285(int integerArgument1) {
+    public static void clearLobbyOptionControlReferences(int integerArgument1) {
         if (integerArgument1 == -30349) {
           stringState0437 = null;
           rawSoundState0018 = null;
@@ -50,7 +50,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
           sceneWidgetPart009ArrayArrayState0001 = (IconLabelWidget[][]) null;
           return;
         }
-        AlternateUsernameLoginCredentials.performAction1283(99, -109);
+        AlternateUsernameLoginCredentials.sendCurrentLobbyGameOptionUpdate(99, -109);
         stringState0437 = null;
         rawSoundState0018 = null;
         floatArrayState0002 = null;

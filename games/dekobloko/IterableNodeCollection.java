@@ -108,7 +108,7 @@ final class IterableNodeCollection implements Iterable {
         ChatAndSpriteSupport.nodeDequeState0005.addFirst(mixedSupport144Local3, 2777);
     }
 
-    final static void performAction1658(IndexedSprite[] indexedSpriteArrayArgument1, byte byteArgument2) {
+    final static void normalizeIndexedSpriteCanvases(IndexedSprite[] indexedSpriteArrayArgument1, byte byteArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         int integerLocal3;
@@ -124,7 +124,7 @@ final class IterableNodeCollection implements Iterable {
         }
     }
 
-    final static void performAction1660(int integerArgument1) {
+    final static void drawClientMessageDialogChoices(int integerArgument1) {
         int integerLocal1 = 0;
         int stackIntegerLocal2 = 0;
         String stackStringLocal3 = null;
@@ -148,7 +148,7 @@ final class IterableNodeCollection implements Iterable {
           ArchiveIndex.integerState0021 = -(integerLocal7 >> 1) + AccountFlowStage.integerState0029;
           if (integerArgument1 != 32659) {
             indexedSpriteArrayLocal17 = (IndexedSprite[]) null;
-            IterableNodeCollection.performAction1658((IndexedSprite[]) null, (byte) 12);
+            IterableNodeCollection.normalizeIndexedSpriteCanvases((IndexedSprite[]) null, (byte) 12);
           }
           TileSpriteAssets.integerState0219 = ArchiveIndex.integerState0021 + integerLocal7;
           LobbyOptionsArtwork.integerState0721 = -(QuickChatCategory.integerState0018 >> 1) + DiscardPromptAndLobbyOptions.integerState0402;
@@ -202,7 +202,7 @@ final class IterableNodeCollection implements Iterable {
     public static void clearSharedLobbyActionWidget(byte byteArgument1) {
         sceneWidgetState0126 = null;
         if (byteArgument1 <= 44) {
-          IterableNodeCollection.performAction1660(-20);
+          IterableNodeCollection.drawClientMessageDialogChoices(-20);
         }
     }
 

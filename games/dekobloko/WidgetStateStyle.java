@@ -164,7 +164,7 @@ final class WidgetStateStyle {
         }
     }
 
-    final static void performAction1551(byte byteArgument1) {
+    final static void resetArchiveConnectionFailureState(byte byteArgument1) {
         AccountValidationRequest.networkSupport003State0003.integerState0132 = 0;
         AccountValidationRequest.networkSupport003State0003.integerState0131 = 0;
         int integerLocal1 = -59 % ((-49 - byteArgument1) / 38);
@@ -389,7 +389,7 @@ final class WidgetStateStyle {
             }
             if (GameSession.bufferedSocketState0002 == null) {
               if (VerticalScrollbar.booleanState0083) {
-                if (PlayerMenuAndTooltipSupport.computeLong1528(-1) <= 30000L) {
+                if (PlayerMenuAndTooltipSupport.getMillisSinceLastNetworkRead(-1) <= 30000L) {
                   EditableTextField.stringState0483 = MatchingFieldValidator.stringState0470;
                 } else {
                   EditableTextField.stringState0483 = SectorCacheStore.stringState0311;
@@ -531,7 +531,7 @@ final class WidgetStateStyle {
         }
     }
 
-    final static void performAction1548(boolean booleanArgument1) {
+    final static void exitFullscreen(boolean booleanArgument1) {
         if (MultiplayerRankingTable.fullscreenCanvasState0001 == null) {
           return;
         }

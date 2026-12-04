@@ -191,7 +191,7 @@ final class AsyncUrlDownload implements Runnable {
         sceneWidgetState0094 = null;
     }
 
-    final static void performAction1170(byte byteArgument1) {
+    final static void checkLocalizedTextLoadGuard(byte byteArgument1) {
         if (byteArgument1 != 13) {
           String stringLocal1 = (String) null;
           AsyncUrlDownload.readNamedLocalizedGameText((String) null, -97);

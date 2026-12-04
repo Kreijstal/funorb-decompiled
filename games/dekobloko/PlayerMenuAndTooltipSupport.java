@@ -46,7 +46,7 @@ final class PlayerMenuAndTooltipSupport {
         SoftwareRaster.fillRectangleVerticalGradient(integerArgument3, integerArgument1, 640, 480, integerLocal3, integerLocal6);
     }
 
-    final static long computeLong1528(int integerArgument1) {
+    final static long getMillisSinceLastNetworkRead(int integerArgument1) {
         if (integerArgument1 != -1) {
           PlayerMenuAndTooltipSupport.createPlayerContextMenuWithIntegerArgument((String) null, (int[]) null, 24, (VerticalScrollPane) null, (SceneWidget) null, (String) null, -106L, 12, -60);
         }

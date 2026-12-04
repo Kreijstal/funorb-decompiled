@@ -118,10 +118,10 @@ final class MenuEffectsAndRankingRequests {
         RuntimeException runtimeExceptionLocal4 = null;
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          if (!AnimatedTileRegion.computeBoolean1666(-22802)) {
+          if (!AnimatedTileRegion.hasOpenFullscreenDialog(-22802)) {
             if (MultiplayerRankingTable.fullscreenCanvasState0001 != null &&
               MultiplayerRankingTable.fullscreenCanvasState0001.booleanState0156) {
-              WidgetStateStyle.performAction1548(false);
+              WidgetStateStyle.exitFullscreen(false);
               SessionAndPrivateChatState.uiComponentPart016State0003.showDialog((byte) -105, new FullscreenStatusDialog(SessionAndPrivateChatState.uiComponentPart016State0003, ReflectionCheckRequest.mixedSupport080State0002));
             }
             return;

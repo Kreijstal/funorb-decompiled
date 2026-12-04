@@ -388,7 +388,7 @@ abstract class ModalDialog extends ComponentContainer {
         integerLocal2 = integerLocal2 + (16 + EmailDomainLabelValidator.drawOutlinedWrappedText(188, 0, integerLocal2, SecondaryNodeHashTable.stringState0367, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 110) * 16);
         MatchOptionsAndSpecialTileArt.getThemedSpecialTileSprite(true, 2).drawScaled(82 + integerArgument1, integerLocal2, 18, 18);
         integerLocal2 = integerLocal2 + ((AgeValidator.integerState0360 == 0 ? 16 : 0) + EmailDomainLabelValidator.drawOutlinedWrappedText(188, 0, integerLocal2, GameTextResources.stringState0301, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, integerArgument1 + 110) * 16);
-        GameplayControls.performAction1750(TextLineMetrics.integerState0534, integerArgument1 + 190, 3, InterfaceGeometryAndChatSupport.integerState0264, DiscardPromptAndLobbyOptions.integerState0396, integerLocal2, -22981);
+        GameplayControls.drawSpecialTileMatchAnimation(TextLineMetrics.integerState0534, integerArgument1 + 190, 3, InterfaceGeometryAndChatSupport.integerState0264, DiscardPromptAndLobbyOptions.integerState0396, integerLocal2, -22981);
         SoftwareRaster.drawVerticalLine(309 + integerArgument1, 117, 242, 263172);
         SoftwareRaster.drawVerticalLine(310 + integerArgument1, 117, 242, 6316128);
         UiTextAndColourSupport.drawOutlinedText(130, integerArgument2 ^ 12362, 16694016, LobbyPanelTransitions.stringState0233, 320 + integerArgument1, SceneWidget.renderingSupport009State0007);

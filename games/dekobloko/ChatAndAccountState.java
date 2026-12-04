@@ -87,7 +87,7 @@ final class ChatAndAccountState {
           throw new IllegalStateException();
         }
         RichTextWidget.booleanState0152 = true;
-        GameplayControls.performAction1753(true, 841566312);
+        GameplayControls.openDefaultLoginPanel(true, 841566312);
         StartupScreenshotAndLobbySupport.integerState0269 = 0;
         if (integerArgument1 > 101) {
           return;

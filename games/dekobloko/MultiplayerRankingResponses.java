@@ -116,7 +116,7 @@ final class MultiplayerRankingResponses {
             }
           }
           if (byteArgument1 <= 107) {
-            MultiplayerRankingResponses.computeInteger1672(-19, 9, -103);
+            MultiplayerRankingResponses.getAccountBadgeType(-19, 9, -103);
           }
           mixedSupport020Local6.booleanState0022 = true;
           mixedSupport020Local6.unlink((byte) 104);
@@ -140,7 +140,7 @@ final class MultiplayerRankingResponses {
         rawSoundState0021 = null;
     }
 
-    final static int computeInteger1672(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final static int getAccountBadgeType(int integerArgument1, int integerArgument2, int integerArgument3) {
         if (integerArgument3 != -28705) {
           MultiplayerRankingResponses.performAction1671(55, 34);
         }

@@ -289,7 +289,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
                 return stackIntegerLocal9;
               }
               if (99 == integerLocal39) {
-                LobbyPacketAndAccountSupport.readAvailablePacketBytes(25973, ObjectCacheEntry.computeInteger1729(1));
+                LobbyPacketAndAccountSupport.readAvailablePacketBytes(25973, ObjectCacheEntry.getAccountResponseFlagSize(1));
                 LobbyContactRow.booleanState0220 = new Boolean(GameMenuAndAccountSupport.readAccountResponseFlag(LabeledWidgetContainer.cipherPacketBufferState0001, 19));
                 LabeledWidgetContainer.cipherPacketBufferState0001.position = 0;
               } else {
@@ -333,7 +333,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
           }
           if (null == GameSession.bufferedSocketState0002) {
             if (VerticalScrollbar.booleanState0083) {
-              if (30000L < PlayerMenuAndTooltipSupport.computeLong1528(-1)) {
+              if (30000L < PlayerMenuAndTooltipSupport.getMillisSinceLastNetworkRead(-1)) {
                 EditableTextField.stringState0483 = SectorCacheStore.stringState0311;
               } else {
                 EditableTextField.stringState0483 = MatchingFieldValidator.stringState0470;

@@ -604,9 +604,9 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
                   RichTextWidget.queueAccountDialogAction(17);
                 } else {
                   if (this.booleanState0068) {
-                    ResizableModalDialog.performAction1557((byte) -73);
+                    ResizableModalDialog.openGuestPlayConfirmation((byte) -73);
                   } else {
-                    GuestPlayConfirmationForm.performAction0954(8927);
+                    GuestPlayConfirmationForm.queueGuestPlayAction(8927);
                   }
                 }
               }

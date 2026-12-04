@@ -54,7 +54,7 @@ final class LocalPlayerAndMenuState {
         integerLocal1 = integerLocal1 + (54 + (AgeValidator.integerState0360 == 1 ? 8 : 16));
         TileSpriteAssets.rgbSpriteArrayArrayState0006[3][1].drawScaled(82 + integerArgument1, integerLocal1, 18, 18);
         integerLocal1 = integerLocal1 + EmailDomainLabelValidator.drawOutlinedWrappedText(140, 0, integerLocal1, EditableTextField.stringState0480, 16, 64, 16777215, DraggableWidgetContainer.renderingSupport009State0005, (byte) -127, 0, 110 + integerArgument1) * 16;
-        QuickChatAndWidgetSupport.performAction1778(InterfaceGeometryAndChatSupport.integerState0264, TextLineMetrics.integerState0534, integerLocal1 - (90 + (AgeValidator.integerState0360 != 1 ? 0 : 16)), integerArgument1 + 242, -1, 0, DiscardPromptAndLobbyOptions.integerState0396);
+        QuickChatAndWidgetSupport.drawTwistGuideTileAnimation(InterfaceGeometryAndChatSupport.integerState0264, TextLineMetrics.integerState0534, integerLocal1 - (90 + (AgeValidator.integerState0360 != 1 ? 0 : 16)), integerArgument1 + 242, -1, 0, DiscardPromptAndLobbyOptions.integerState0396);
         SoftwareRaster.drawVerticalLine(309 + integerArgument1, 117, 242, 263172);
         SoftwareRaster.drawVerticalLine(integerArgument1 + 310, 117, 242, 6316128);
         UiTextAndColourSupport.drawOutlinedText(130, 256, 16694016, HighscoreTableRequest.stringState0303, 322 + integerArgument1, SceneWidget.renderingSupport009State0007);

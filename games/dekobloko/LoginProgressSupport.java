@@ -100,7 +100,7 @@ final class LoginProgressSupport {
         }
     }
 
-    public static void performAction1809(int integerArgument1) {
+    public static void clearLoginProgressLabel(int integerArgument1) {
         stringState0622 = null;
         if (integerArgument1 != 0) {
           String[] stringArrayLocal1 = (String[]) null;

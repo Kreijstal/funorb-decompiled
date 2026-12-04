@@ -286,7 +286,7 @@ final class MultiplayerRankingTable extends HashNode {
               }
               integerLocal33 = integerLocal33 + ComponentContainer.integerState0377;
             }
-            stringLocal38 = PcmResampler.computeString0784(stringLocal34, sceneWidgetPart012Local26.integerState0786, (byte) -128);
+            stringLocal38 = PcmResampler.getLobbyPlayerStatusMessage(stringLocal34, sceneWidgetPart012Local26.integerState0786, (byte) -128);
             objectLocal40 = stringLocal38;
             objectLocal54 = stringLocal38;
             if (stringLocal38 != null) {

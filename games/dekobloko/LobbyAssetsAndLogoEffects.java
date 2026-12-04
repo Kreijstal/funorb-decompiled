@@ -36,7 +36,7 @@ final class LobbyAssetsAndLogoEffects {
 
     final static void clearChatOverlays(boolean booleanArgument1) {
         if (!booleanArgument1) {
-          LobbyAssetsAndLogoEffects.performAction0092((byte) -17);
+          LobbyAssetsAndLogoEffects.checkStartupResourceGuard((byte) -17);
         }
         AccountRegistrationPanel.closePlayerContextMenu((byte) -121);
         ProxyAuthenticationRequiredException.clearActiveNamePrompt(booleanArgument1);
@@ -394,7 +394,7 @@ final class LobbyAssetsAndLogoEffects {
         }
     }
 
-    final static void performAction0092(byte byteArgument1) {
+    final static void checkStartupResourceGuard(byte byteArgument1) {
         if (byteArgument1 != -22) {
           LobbyAssetsAndLogoEffects.clearStaticReferences(-30);
         }

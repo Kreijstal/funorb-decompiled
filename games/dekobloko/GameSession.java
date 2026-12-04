@@ -3645,7 +3645,7 @@ final class GameSession {
                   this.drawDoubleRectangleBorder(0, 473, 16, 66 + integerLocal115 + 17, 12769767, 98, 9918);
                   SoftwareRaster.fillRectangle(476, 66 + integerLocal115 + 20, 92, 10, 0);
                   SoftwareRaster.setClip(0, 0, 476 + 92 * this.integerState0614 / this.getStageCompletionThreshold((byte) -122), 480);
-                  ArrayWidgetContainer.performAction1155(92, 10, 16776960, -1, 16711680, 476, 66 + integerLocal115 + 20);
+                  ArrayWidgetContainer.fillClippedVerticalColorGradient(92, 10, 16776960, -1, 16711680, 476, 66 + integerLocal115 + 20);
                   SoftwareRaster.resetClip();
                 } else {
                   if (!this.booleanState0147) {
@@ -3658,7 +3658,7 @@ final class GameSession {
                     this.drawDoubleRectangleBorder(0, 473, 16, 66 + integerLocal115 + 17, 12769767, 98, 9918);
                     SoftwareRaster.fillRectangle(476, 66 + integerLocal115 + 20, 92, 10, 0);
                     SoftwareRaster.setClip(0, 0, 476 + 92 * this.integerState0614 / this.getStageCompletionThreshold((byte) 125), 480);
-                    ArrayWidgetContainer.performAction1155(92, 10, 16776960, -1, 16711680, 476, 66 + integerLocal115 + 20);
+                    ArrayWidgetContainer.fillClippedVerticalColorGradient(92, 10, 16776960, -1, 16711680, 476, 66 + integerLocal115 + 20);
                     SoftwareRaster.resetClip();
                   }
                 }
@@ -3751,7 +3751,7 @@ final class GameSession {
                           if (this.integerState0624 != 3) {
                             throw new IllegalStateException();
                           }
-                          GameplayControls.performAction1750(this.integerState0636, 320, 3, this.integerState0632, this.integerState0628, integerLocal176, -22981);
+                          GameplayControls.drawSpecialTileMatchAnimation(this.integerState0636, 320, 3, this.integerState0632, this.integerState0628, integerLocal176, -22981);
                         } else {
                           LoginCredentialPayload.drawFallingTileExample(2, 320, integerLocal176, this.integerState0632, this.integerState0628, 123, this.integerState0636);
                         }

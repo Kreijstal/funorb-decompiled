@@ -16,7 +16,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
     static String stringState0618;
     static java.awt.Font fontState0001;
 
-    final static void performAction1797(int integerArgument1, int integerArgument2, int integerArgument3, boolean booleanArgument4) {
+    final static void configureChatLayoutMetrics(int integerArgument1, int integerArgument2, int integerArgument3, boolean booleanArgument4) {
         TextFieldValidator.integerState0937 = integerArgument2;
         AppletNavigationContext.integerState0266 = integerArgument1;
         QuickChatAndWidgetSupport.integerState0918 = integerArgument3;
@@ -48,7 +48,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
         this.imageConsumerState0001.imageComplete(2);
     }
 
-    final static SceneWidget computeSceneWidget1800(int integerArgument1) {
+    final static SceneWidget getFriendListRowsWidget(int integerArgument1) {
         int integerLocal1 = 12 % ((-44 - integerArgument1) / 51);
         return LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetState0108;
     }

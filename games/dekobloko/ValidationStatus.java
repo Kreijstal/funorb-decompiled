@@ -6,7 +6,7 @@ final class ValidationStatus {
     static SceneWidget sceneWidgetState0112;
     static String stringState0524;
 
-    final static void performAction1569(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
+    final static void drawHalfBlendTriangle(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
         int integerLocal1;
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (integerArgument6 > integerArgument1) {
@@ -36,11 +36,11 @@ final class ValidationStatus {
         sceneWidgetState0112 = (SceneWidget) null;
     }
 
-    final static void performAction1568(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final static void setClientMessageDialogCenter(int integerArgument1, int integerArgument2, int integerArgument3) {
         AccountFlowStage.integerState0029 = integerArgument1;
         DiscardPromptAndLobbyOptions.integerState0402 = integerArgument3;
         if (integerArgument2 != -25073) {
-          ValidationStatus.performAction1569(-106, -58, 44, 19, 93, -115, 108, -54);
+          ValidationStatus.drawHalfBlendTriangle(-106, -58, 44, 19, 93, -115, 108, -54);
         }
     }
 
@@ -53,7 +53,7 @@ final class ValidationStatus {
           IterableNodeCollection.pushRasterState(-9074);
           SoftwareRaster.setRasterBuffer(rgbSpriteArgument2.integerArrayState0024, rgbSpriteArgument2.integerState0254, rgbSpriteArgument2.integerState0260);
           if (!booleanArgument1) {
-            ValidationStatus.performAction1568(60, 93, -89);
+            ValidationStatus.setClientMessageDialogCenter(60, 93, -89);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "tb.D(" + booleanArgument1 + ',' + (rgbSpriteArgument2 != null ? "{...}" : "null") + ')');

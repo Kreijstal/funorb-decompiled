@@ -54,7 +54,7 @@ final class StartupArchiveLoadStep {
         UiTextAndColourSupport.drawOutlinedText(integerLocal1 + 454, 256, 16777215, stringLocal2, -(LobbyAssetsAndLogoEffects.integerState0053 & 1023) + 642, SceneWidget.renderingSupport009State0007);
     }
 
-    final static void performAction1209(int integerArgument1) {
+    final static void drawMembershipBenefitsScreen(int integerArgument1) {
         int stackIntegerLocal1 = 0;
         int stackIntegerLocal2 = 0;
         int stackIntegerLocal3 = 0;

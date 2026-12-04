@@ -102,7 +102,7 @@ final class LobbyPlayerRow extends SceneWidget {
         }
     }
 
-    final static void performAction1608(boolean booleanArgument1, int integerArgument2) {
+    final static void initializeMembershipChoiceSelection(boolean booleanArgument1, int integerArgument2) {
         ProxySocketFactory.integerState0732 = 0;
         if (integerArgument2 >= 97) {
           AccountDialogAndChatSupport.integerState0682 = 0;

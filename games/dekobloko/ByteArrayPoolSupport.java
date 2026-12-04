@@ -10,7 +10,7 @@ final class ByteArrayPoolSupport {
     static String stringState0565;
     static RgbSprite[][] rgbSpriteArrayArrayState0012;
 
-    final static void performAction1665(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
+    final static void layoutChatPanelWidgets(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;

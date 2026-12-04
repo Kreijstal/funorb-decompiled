@@ -81,7 +81,7 @@ final class SoundAndChatReportSupport {
         if (byteArgument1 != -89) {
           integerState0252 = 0;
         }
-        return new LoginCredentials(AccountNameState.getDisplayNameForAccountRequest(-65), AnimatedTileRegion.computeBoolean1668((byte) -17));
+        return new LoginCredentials(AccountNameState.getDisplayNameForAccountRequest(-65), AnimatedTileRegion.isDisplayNameValidationStage((byte) -17));
     }
 
     public static void clearStaticReferences(boolean booleanArgument1) {

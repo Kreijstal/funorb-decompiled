@@ -70,7 +70,7 @@ final class NodeHashTable implements Iterable {
         RuntimeException caughtExceptionLocal7 = null;
         try {
           if (booleanArgument1) {
-            NodeHashTable.performAction1500(115, true, -31, -28, 79, (byte) 85, -127);
+            NodeHashTable.updateComposerForCurrentChatChannel(115, true, -31, -28, 79, (byte) 85, -127);
           }
           if (booleanArgument3) {
             stackIntegerLocal3 = ClientThemeSetup.bitmapFontState0005.stringWidth(stringArgument2);
@@ -92,7 +92,7 @@ final class NodeHashTable implements Iterable {
         }
     }
 
-    final static void performAction1507(int integerArgument1) {
+    final static void openDisplayNameForm(int integerArgument1) {
         String stringLocal1 = null;
         String stringLocal2;
         if (MultiplayerRankingTable.uiComponentPart012State0001 != null) {
@@ -264,7 +264,7 @@ final class NodeHashTable implements Iterable {
         }
     }
 
-    final static void performAction1500(int integerArgument1, boolean booleanArgument2, int integerArgument3, int integerArgument4, int integerArgument5, byte byteArgument6, int integerArgument7) {
+    final static void updateComposerForCurrentChatChannel(int integerArgument1, boolean booleanArgument2, int integerArgument3, int integerArgument4, int integerArgument5, byte byteArgument6, int integerArgument7) {
         String stringLocal1 = null;
         if (byteArgument6 == -41) {
           if (TextHotspotBounds.integerState0585 == 2) {
@@ -272,7 +272,7 @@ final class NodeHashTable implements Iterable {
           } else {
             stringLocal1 = EmailLoginCredentials.stringState0376;
           }
-          BirthDateTextFields.performAction1271(integerArgument4, integerArgument3, booleanArgument2, integerArgument5, stringLocal1, byteArgument6 + 168, integerArgument1, integerArgument7);
+          BirthDateTextFields.updateChatComposerInput(integerArgument4, integerArgument3, booleanArgument2, integerArgument5, stringLocal1, byteArgument6 + 168, integerArgument1, integerArgument7);
           return;
         }
     }

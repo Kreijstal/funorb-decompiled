@@ -31,7 +31,7 @@ final class RasterStateSnapshot extends HashNode {
         }
     }
 
-    public static void performAction1787(int integerArgument1) {
+    public static void clearRasterSnapshotSharedReferences(int integerArgument1) {
         stringState0607 = null;
         if (integerArgument1 != 2) {
           RasterStateSnapshot.sortPackedDrawEntriesByDepth(64, -36, -122);

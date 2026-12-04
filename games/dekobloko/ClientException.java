@@ -32,7 +32,7 @@ final class ClientException {
           UiTextAndColourSupport.setDialogRowSpacing(integerArgument15, integerArgument18, integerArgument20, 0, integerArgument11);
           ReturnedShapeUpdate.performAction1758(mixedSupport015Argument5, integerArgument12, integerArgument2, -11);
           ByteStorage.configureDialogButtonFrames(integerArgument10, integerArgument16, (byte) -118, mixedSupport015Argument6, integerArgument3, mixedSupport015Argument4);
-          ValidationStatus.performAction1568(integerArgument8, -25073, integerArgument19);
+          ValidationStatus.setClientMessageDialogCenter(integerArgument8, -25073, integerArgument19);
           QuickChatParameterKind.setDialogLabelLayoutMetrics(integerArgument17, -115, integerArgument7, integerArgument13);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal14) {
@@ -73,7 +73,7 @@ final class ClientException {
         }
     }
 
-    public static void performAction0364(byte byteArgument1) {
+    public static void clearClientDialogSharedReferences(byte byteArgument1) {
         sceneWidgetArrayState0001 = null;
         stringArrayState0006 = null;
         if (byteArgument1 != -68) {

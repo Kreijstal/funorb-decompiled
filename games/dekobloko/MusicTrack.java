@@ -89,7 +89,7 @@ final class MusicTrack {
         }
     }
 
-    private final void performAction1661(byte byteArgument1) {
+    private final void resolveTrackInstrumentSamples(byte byteArgument1) {
         int integerLocal1 = 0;
         int integerLocal2;
         int integerLocal3;
@@ -296,7 +296,7 @@ final class MusicTrack {
               }
             }
           }
-          this.performAction1661((byte) 103);
+          this.resolveTrackInstrumentSamples((byte) 103);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ui.<init>(" + (packetBufferArgument1 != null ? "{...}" : "null") + ',' + (networkSupport011Argument2 != null ? "{...}" : "null") + ')');
         }

@@ -10,7 +10,7 @@ final class TileSpriteAssets {
     static RgbSprite[][] rgbSpriteArrayArrayState0006;
     static int integerState0220;
 
-    public static void performAction0501(byte byteArgument1) {
+    public static void clearTileSpriteAndUiReferences(byte byteArgument1) {
         stringState0165 = null;
         sceneWidgetState0026 = null;
         colorState0001 = null;

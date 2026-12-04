@@ -179,7 +179,7 @@ final class QuickChatAndWidgetSupport {
         stringState0601 = null;
     }
 
-    final static void performAction1778(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
+    final static void drawTwistGuideTileAnimation(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
         int integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         int integerLocal2 = integerArgument7 >= 80 ? 54 : integerArgument7 / 20 * 18;
         int integerLocal3 = 0;

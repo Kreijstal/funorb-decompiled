@@ -162,7 +162,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
               discarded$1 = this.submitRegistration((byte) -35);
             }
           } else {
-            ResizableModalDialog.performAction1557((byte) -73);
+            ResizableModalDialog.openGuestPlayConfirmation((byte) -73);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
@@ -529,7 +529,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
           if (mixedSupport056Local8 != null) {
             StartupArchiveLoadQueue.openChatMessageContextMenu(mixedSupport056Local8, false);
           }
-          stringLocal7 = ArchiveRequest.computeString1487(-36);
+          stringLocal7 = ArchiveRequest.updateChatRecipientAndHeader(-36);
           if (stringLocal7 != null) {
             PlayerMenuAndTooltipSupport.stringState0515 = stringLocal7;
           }

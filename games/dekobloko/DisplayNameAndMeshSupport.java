@@ -179,7 +179,7 @@ final class DisplayNameAndMeshSupport extends HashNode {
               integerLocal48 = integerLocal46 & 65280;
               integerLocal49 = 1476460288 & integerLocal48 * integerLocal44 >>> 8 | -268500737 & integerLocal47 * integerLocal44 >>> 8;
               integerLocal49 = integerLocal49 + 65793 * integerLocal45;
-              ValidationStatus.performAction1569(integerLocal39, integerLocal43, integerLocal38, integerLocal49 >> 1 & 8355711, integerLocal40, integerLocal41, 127, integerLocal42);
+              ValidationStatus.drawHalfBlendTriangle(integerLocal39, integerLocal43, integerLocal38, integerLocal49 >> 1 & 8355711, integerLocal40, integerLocal41, 127, integerLocal42);
             } else {
               integerLocal44 = integerArrayLocal60[integerLocal34];
               integerLocal45 = integerArrayLocal60[integerLocal35];

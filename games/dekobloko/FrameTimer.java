@@ -72,7 +72,7 @@ abstract class FrameTimer {
         }
     }
 
-    public static void performAction0707(byte byteArgument1) {
+    public static void clearFrameTimerSharedUiReferences(byte byteArgument1) {
         mixedSupport106State0004 = null;
         sceneWidgetState0055 = null;
         if (byteArgument1 < -117) {

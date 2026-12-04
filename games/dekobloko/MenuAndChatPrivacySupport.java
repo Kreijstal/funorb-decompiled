@@ -39,7 +39,7 @@ final class MenuAndChatPrivacySupport {
         }
     }
 
-    public static void performAction1633(byte byteArgument1) {
+    public static void clearMenuNoticeAndArtworkReferences(byte byteArgument1) {
         rgbSpriteState0060 = null;
         stringState0556 = null;
         stringState0555 = null;
@@ -47,11 +47,11 @@ final class MenuAndChatPrivacySupport {
           stringState0557 = null;
           return;
         }
-        MenuAndChatPrivacySupport.computeInteger1634(-36, 12);
+        MenuAndChatPrivacySupport.lookupFixedPointCosine(-36, 12);
         stringState0557 = null;
     }
 
-    final static int computeInteger1634(int integerArgument1, int integerArgument2) {
+    final static int lookupFixedPointCosine(int integerArgument1, int integerArgument2) {
         integerArgument1 = integerArgument1 & 8191;
         int integerLocal1 = -44 % ((integerArgument2 + 3) / 44);
         if (integerArgument1 >= 4096) {

@@ -120,7 +120,7 @@ abstract class ArchiveNetworkClient {
             }
             if (integerArgument3 == 10) {
               integerLocal1 = 0;
-              NodeHashTable.performAction1507(-31842);
+              NodeHashTable.openDisplayNameForm(-31842);
             }
             if (integerLocal1 != 0) {
               if (LobbyPlayerRow.booleanState0188) {

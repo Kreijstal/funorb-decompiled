@@ -12,7 +12,7 @@ abstract class ArchiveRequest extends DualNode {
 
     abstract byte[] getData(byte byteArgument1);
 
-    final static String computeString1487(int integerArgument1) {
+    final static String updateChatRecipientAndHeader(int integerArgument1) {
         String stackStringLocal1 = null;
         Object stackObjectLocal2 = null;
         RuntimeException caughtExceptionLocal3 = null;

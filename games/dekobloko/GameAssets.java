@@ -35,7 +35,7 @@ final class GameAssets {
         }
     }
 
-    final static void performAction1494(int integerArgument1) {
+    final static void resetTooltipState(int integerArgument1) {
         try {
           LocalIdentityAndFriendsPanel.stringState0295 = null;
           TooltipAndAccountSupport.booleanState0222 = false;
@@ -96,7 +96,7 @@ final class GameAssets {
             break;
           }
           if (stackIntegerLocal5 != -25724) {
-            GameAssets.performAction1494(-65);
+            GameAssets.resetTooltipState(-65);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal16) {

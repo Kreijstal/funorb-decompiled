@@ -42,7 +42,7 @@ class HashNode {
               objectLocal1 = WidgetThemeAndTooltipRenderer.nodeDequeState0002.beginBackward((byte) 99);
               break;
             }
-            SceneWidget.performAction1765(124, integerArgument1, (MultiplayerSessionState) (objectLocal1));
+            SceneWidget.writeAchievementSubmission(124, integerArgument1, (MultiplayerSessionState) (objectLocal1));
             objectLocal1 = (MultiplayerSessionState) (ScorePopup.nodeDequeState0030.nextBackward(true));
           } while (integerLocal2 == 0);
           while (true) {

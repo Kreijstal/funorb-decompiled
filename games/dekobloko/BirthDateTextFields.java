@@ -42,7 +42,7 @@ final class BirthDateTextFields extends BirthDateInput {
         this.drawDateFieldLabel(integerArgument1, PlayerContextMenu.stringState0419, integerArgument4, this.uiComponentPart028State0005, 0);
     }
 
-    final static void performAction1271(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4, String stringArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
+    final static void updateChatComposerInput(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4, String stringArgument5, int integerArgument6, int integerArgument7, int integerArgument8) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;

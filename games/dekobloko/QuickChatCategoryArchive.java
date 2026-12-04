@@ -266,9 +266,9 @@ final class QuickChatCategoryArchive {
             QuickChatCategoryArchive.buildTwoAxisRotationMatrix(107, 61, (byte) -72);
           }
           integerLocal1 = MenuSelectionInput.lookupFixedPointSine(integerArgument2, -104);
-          integerLocal3 = MenuAndChatPrivacySupport.computeInteger1634(integerArgument2, 92);
+          integerLocal3 = MenuAndChatPrivacySupport.lookupFixedPointCosine(integerArgument2, 92);
           integerLocal4 = MenuSelectionInput.lookupFixedPointSine(integerArgument1, -122);
-          integerLocal5 = MenuAndChatPrivacySupport.computeInteger1634(integerArgument1, -63);
+          integerLocal5 = MenuAndChatPrivacySupport.lookupFixedPointCosine(integerArgument1, -63);
           integerLocal6 = (int)((long)integerLocal4 * (long)integerLocal1 >> 16);
           integerLocal7 = (int)((long)integerLocal5 * (long)integerLocal1 >> 16);
           integerLocal8 = (int)((long)integerLocal4 * (long)integerLocal3 >> 16);

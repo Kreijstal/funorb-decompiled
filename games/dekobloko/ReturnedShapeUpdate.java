@@ -91,7 +91,7 @@ final class ReturnedShapeUpdate extends HashNode {
               }
               return false;
             }
-            return ConfirmedEmailAvailabilityValidator.computeBoolean1614(integerArgument2, 102, integerArgument4);
+            return ConfirmedEmailAvailabilityValidator.handleQuickChatMenuKey(integerArgument2, 102, integerArgument4);
           }
           if (!FullscreenCanvas.canEnterFreeTextChat(2)) {
             return false;
@@ -110,10 +110,10 @@ final class ReturnedShapeUpdate extends HashNode {
           }
           if (!LoginCredentials.booleanState0085) {
             if (AchievementsAndQuickChatState.booleanState0087) {
-              return ConfirmedEmailAvailabilityValidator.computeBoolean1614(integerArgument2, 102, integerArgument4);
+              return ConfirmedEmailAvailabilityValidator.handleQuickChatMenuKey(integerArgument2, 102, integerArgument4);
             }
             if (KeyboardEventState.integerState0931 == 9) {
-              return ConfirmedEmailAvailabilityValidator.computeBoolean1614(integerArgument2, 102, integerArgument4);
+              return ConfirmedEmailAvailabilityValidator.handleQuickChatMenuKey(integerArgument2, 102, integerArgument4);
             }
             if (KeyboardEventState.integerState0931 != 10 &&
               KeyboardEventState.integerState0931 != 11) {
@@ -124,7 +124,7 @@ final class ReturnedShapeUpdate extends HashNode {
               }
               return false;
             }
-            return ConfirmedEmailAvailabilityValidator.computeBoolean1614(integerArgument2, 102, integerArgument4);
+            return ConfirmedEmailAvailabilityValidator.handleQuickChatMenuKey(integerArgument2, 102, integerArgument4);
           }
           if (!FullscreenCanvas.canEnterFreeTextChat(2)) {
             return false;
@@ -169,7 +169,7 @@ final class ReturnedShapeUpdate extends HashNode {
         }
     }
 
-    final static String computeString1760(int integerArgument1) {
+    final static String getPendingBrowserPage(int integerArgument1) {
         if (integerArgument1 != -30185) {
           integerState0877 = 3;
           return ChatMessage.stringState0242;

@@ -26,7 +26,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
 
     abstract boolean hasMissingDateFields(int integerArgument1);
 
-    final static void performAction1701(byte byteArgument1) {
+    final static void resetLoginPanel(byte byteArgument1) {
         if (byteArgument1 != 105) {
           booleanState0198 = true;
         }
@@ -55,7 +55,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
         }
     }
 
-    final static void performAction1700(boolean booleanArgument1, int integerArgument2) {
+    final static void layoutLobbyRoomAndChatPanels(boolean booleanArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int stackIntegerLocal3 = 0;

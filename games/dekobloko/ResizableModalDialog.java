@@ -56,7 +56,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         this.integerState0767 = 0;
     }
 
-    final static void performAction1557(byte byteArgument1) {
+    final static void openGuestPlayConfirmation(byte byteArgument1) {
         if (byteArgument1 != -73) {
           return;
         }
@@ -73,7 +73,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         int integerLocal1 = 40 % ((integerArgument1 + 15) / 49);
     }
 
-    final static boolean computeBoolean1556(byte byteArgument1) {
+    final static boolean isMainInterfaceReady(byte byteArgument1) {
         boolean stackBooleanLocal1 = false;
         if (byteArgument1 != 124) {
           stringState0519 = (String) null;

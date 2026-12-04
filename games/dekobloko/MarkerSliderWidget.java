@@ -46,7 +46,7 @@ final class MarkerSliderWidget extends InteractiveComponent {
         String stackStringLocal7 = null;
         RuntimeException caughtExceptionLocal8 = null;
         try {
-          integerLocal1 = MultiplayerRankingResponses.computeInteger1672(ContactListState.integerState0123, PasswordValidator.integerState0776, -28705);
+          integerLocal1 = MultiplayerRankingResponses.getAccountBadgeType(ContactListState.integerState0123, PasswordValidator.integerState0776, -28705);
           if (integerLocal1 == 1) {
             stringArgument2 = "<img=0>" + stringArgument2;
           }

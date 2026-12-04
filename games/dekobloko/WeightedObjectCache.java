@@ -91,7 +91,7 @@ final class WeightedObjectCache {
           this.nodeHashTableState0002.put(longArgument1, false, mixedSupport125Local2);
           this.iterableNodeCollectionState0002.addLast((byte) 4, mixedSupport125Local2);
           if (byteArgument2 != 77) {
-            WeightedObjectCache.performAction0922((byte) -109);
+            WeightedObjectCache.clearSocialPanelSharedReferences((byte) -109);
           }
           ((ObjectCacheEntry) ((Object) mixedSupport125Local2)).longState0003 = 0L;
         } catch (RuntimeException runtimeException) {
@@ -125,7 +125,7 @@ final class WeightedObjectCache {
           LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089.inheritDefinedStyleProperties(integerArgument2 ^ -32262, StrongObjectCacheEntry.sceneWidgetState0125);
           LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089.integerState0885 = 1;
           if (integerArgument2 != 32373) {
-            WeightedObjectCache.performAction0922((byte) 92);
+            WeightedObjectCache.clearSocialPanelSharedReferences((byte) 92);
           }
           sceneWidgetLocal1 = LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetPart008State0005.sceneWidgetState0089;
           sceneWidgetLocal2 = sceneWidgetLocal1;
@@ -139,7 +139,7 @@ final class WeightedObjectCache {
         }
     }
 
-    public static void performAction0922(byte byteArgument1) {
+    public static void clearSocialPanelSharedReferences(byte byteArgument1) {
         stringState0322 = null;
         integerArrayState0141 = null;
         if (byteArgument1 < 36) {

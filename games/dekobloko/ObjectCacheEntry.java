@@ -77,7 +77,7 @@ abstract class ObjectCacheEntry extends DualNode {
         }
     }
 
-    final static int computeInteger1729(int integerArgument1) {
+    final static int getAccountResponseFlagSize(int integerArgument1) {
         if (integerArgument1 != 1) {
           rgbSpriteArrayState0031 = (RgbSprite[]) null;
           return 1;
@@ -123,7 +123,7 @@ abstract class ObjectCacheEntry extends DualNode {
             }
           }
           if (integerArgument2 != 0) {
-            ObjectCacheEntry.computeInteger1729(-63);
+            ObjectCacheEntry.getAccountResponseFlagSize(-63);
           }
           while (true) {
             if (0 > CheckboxWidget.integerState0150) {

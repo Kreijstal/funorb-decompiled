@@ -34,7 +34,7 @@ class RichTextWidget extends InteractiveComponent {
         this.setBounds(((TextWidgetRenderer) ((Object) this.callbackContract004State0006)).getPreferredHeight((UiComponent) (this), -125), integerArgument4, integerArgument2, integerArgument3, -16555);
     }
 
-    final static void performAction1363(boolean booleanArgument1, byte byteArgument2) {
+    final static void openSelectedProgressOrLobbyScreen(boolean booleanArgument1, byte byteArgument2) {
         if (BucketBoard.booleanState0109) {
           LocalPlayerAndMenuState.renderingSupport007State0005 = IterableNodeCollection.createAchievementsMenu(LobbyConnectionAndDisplaySupport.integerArrayState0111, booleanArgument1, !ProgressMessageDialog.booleanState0059 ? 1 : 2, -104);
           return;
@@ -53,7 +53,7 @@ class RichTextWidget extends InteractiveComponent {
           return;
         }
         if (EmailLoginCredentials.booleanState0124) {
-          LobbyPlayerRow.performAction1608(booleanArgument1, 111);
+          LobbyPlayerRow.initializeMembershipChoiceSelection(booleanArgument1, 111);
           InterfaceGeometryAndChatSupport.booleanState0058 = true;
           EmailLoginCredentials.booleanState0124 = false;
           return;

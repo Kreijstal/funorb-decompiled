@@ -294,7 +294,7 @@ final class GameMenuAndAccountSupport extends HashNode {
 
     final static void layoutAndDrawLobbyInterface(int integerArgument1) {
         LinkWidgetPainter.updateChatPanelSlideBounds((byte) -100);
-        ByteArrayPoolSupport.performAction1665(ComponentContainer.integerState0377, PopupLayoutAndChatInputSupport.integerState0855, AlphaWidgetContainer.rgbSpriteArrayState0010[0].integerState0254, GameApplet.integerState0292, SecondaryNodeHashTable.integerState0540, integerArgument1 ^ -110);
+        ByteArrayPoolSupport.layoutChatPanelWidgets(ComponentContainer.integerState0377, PopupLayoutAndChatInputSupport.integerState0855, AlphaWidgetContainer.rgbSpriteArrayState0010[0].integerState0254, GameApplet.integerState0292, SecondaryNodeHashTable.integerState0540, integerArgument1 ^ -110);
         if (integerArgument1 != 18) {
           GameMenuAndAccountSupport.drawLobbyPanelsAndChat(79, true);
         }

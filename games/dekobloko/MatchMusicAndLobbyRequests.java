@@ -28,7 +28,7 @@ final class MatchMusicAndLobbyRequests {
         PlayerMenuAndTooltipSupport.stringState0515 = null;
         UiComponent.showPendingLobbyMessage(116);
         booleanArgument14 = BucketBoard.handleInGameDialogInput(integerArgument9, -121, integerArgument2, integerArgument11, booleanArgument14, integerArgument10, integerArgument4);
-        StandardContentDialog.performAction1240(booleanArgument6, integerArgument13, integerArgument8, booleanArgument7, booleanArgument14, booleanArgument3, booleanArgument5, -1, integerArgument1, integerArgument11);
+        StandardContentDialog.updateLobbyPanelLayoutAndInput(booleanArgument6, integerArgument13, integerArgument8, booleanArgument7, booleanArgument14, booleanArgument3, booleanArgument5, -1, integerArgument1, integerArgument11);
         DefaultTextWidgetRenderer.handleSocialListInteractions(integerArgument13, booleanArgument6, true);
         if (byteArgument12 <= 42) {
           stringState0530 = (String) null;

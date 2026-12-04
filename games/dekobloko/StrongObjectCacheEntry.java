@@ -121,7 +121,7 @@ final class StrongObjectCacheEntry extends ObjectCacheEntry {
         WhirlpoolHasher.sleepIgnoringInterrupts(longArgument1, -111);
     }
 
-    final static void performAction1625(byte byteArgument1) {
+    final static void readLookupAcknowledgement(byte byteArgument1) {
         DisplayNameAndMeshSupport mixedSupport129Local1 = (DisplayNameAndMeshSupport) (RichTextWidget.nodeDequeState0026.beginBackward((byte) -121));
         int integerLocal2 = -11 % ((byteArgument1 - 19) / 35);
         if (mixedSupport129Local1 == null) {

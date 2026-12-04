@@ -130,7 +130,7 @@ final class PcmResampler {
         return integerArgument1;
     }
 
-    final static String computeString0784(String stringArgument1, int integerArgument2, byte byteArgument3) {
+    final static String getLobbyPlayerStatusMessage(String stringArgument1, int integerArgument2, byte byteArgument3) {
         String stackStringLocal1 = null;
         String stackStringLocal2 = null;
         String stackStringLocal3 = null;
@@ -159,7 +159,7 @@ final class PcmResampler {
           }
           if (byteArgument3 != -128) {
             stringLocal17 = (String) null;
-            PcmResampler.computeString0784((String) null, 71, (byte) -56);
+            PcmResampler.getLobbyPlayerStatusMessage((String) null, 71, (byte) -56);
           }
           if (3 == integerArgument2) {
             stackStringLocal3 = NodeHashTableIterator.substituteIndexedPlaceholders(83, ClientThemeSetup.stringState0046, new String[]{stringArgument1});

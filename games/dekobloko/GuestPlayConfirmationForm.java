@@ -190,7 +190,7 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
         }
     }
 
-    final static void performAction0954(int integerArgument1) {
+    final static void queueGuestPlayAction(int integerArgument1) {
         if (integerArgument1 != 8927) {
           uiComponentPart029State0001 = (DraggableWidgetContainer) null;
           MouseWheelInput.setPendingAccountDialogAction(4, (byte) -111);
@@ -239,7 +239,7 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (this.interactiveComponentState0008 == interactiveComponentArgument3) {
-            BirthDateInput.performAction1701((byte) 105);
+            BirthDateInput.resetLoginPanel((byte) 105);
           } else {
             if (interactiveComponentArgument3 != this.interactiveComponentState0009) {
               if (this.interactiveComponentState0007 == interactiveComponentArgument3) {

@@ -67,7 +67,7 @@ final class AccountValidationRequest {
         }
         boolean frameRemainderLocal2 = true;
         if (ContentTransitionDialog.integerState0091 >= 20 &&
-          ResizableModalDialog.computeBoolean1556((byte) 124) && (!(LobbyAssetsAndLogoEffects.integerState0052 > 0) ||
+          ResizableModalDialog.isMainInterfaceReady((byte) 124) && (!(LobbyAssetsAndLogoEffects.integerState0052 > 0) ||
           FunOrbClient.computeBoolean0115((byte) 31))) {
           stackBooleanLocal1 = false;
           frameRemainderLocal2 = false;
@@ -133,9 +133,9 @@ final class AccountValidationRequest {
         }
     }
 
-    final static RgbSprite[] computeRgbSpriteArray1565(boolean booleanArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
+    final static RgbSprite[] buildThinBorderedNineSliceFrame(boolean booleanArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
         if (booleanArgument1) {
-          AccountValidationRequest.computeRgbSpriteArray1565(false, 17, -88, -29, -62);
+          AccountValidationRequest.buildThinBorderedNineSliceFrame(false, 17, -88, -29, -62);
         }
         return ContentTransitionDialog.buildBorderedNineSliceFrame(integerArgument4, 1, integerArgument5, 1, 1, false, integerArgument3, integerArgument2, 3);
     }

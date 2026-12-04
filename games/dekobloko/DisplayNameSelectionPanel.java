@@ -268,7 +268,7 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
             this.onWidgetActivated((byte) 103, -75, (InteractiveComponent) null, 25, 38);
           }
           if (this.interactiveComponentState0001 == interactiveComponentArgument3) {
-            BirthDateInput.performAction1701((byte) 105);
+            BirthDateInput.resetLoginPanel((byte) 105);
             return;
           }
           if (this.interactiveComponentState0002 != interactiveComponentArgument3) {
@@ -332,7 +332,7 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
         RuntimeException caughtExceptionLocal5 = null;
         try {
           if (StartupScreenshotAndLobbySupport.integerState0269 == 11) {
-            LobbyAssetsAndLogoEffects.performAction0092((byte) -22);
+            LobbyAssetsAndLogoEffects.checkStartupResourceGuard((byte) -22);
           }
           ReturnedShape.drawLoginProgressPanel(12, AccountRegistrationPanel.booleanState0185, TileSpriteRenderer.floatState0002, LoginPanel.stringState0227);
           BirthDateChatEnableForm.drawFramebufferToCanvas(1, 0, 0, canvasArgument2);

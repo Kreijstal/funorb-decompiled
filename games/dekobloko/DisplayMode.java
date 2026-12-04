@@ -85,7 +85,7 @@ final class DisplayMode {
         if (integerArgument2 <= 75) {
           stringState0106 = (String) null;
         }
-        RichTextWidget.performAction1363(booleanArgument1, (byte) -108);
+        RichTextWidget.openSelectedProgressOrLobbyScreen(booleanArgument1, (byte) -108);
     }
 
     final static boolean isValidDisplayName(CharSequence charSequenceArgument1, byte byteArgument2) {

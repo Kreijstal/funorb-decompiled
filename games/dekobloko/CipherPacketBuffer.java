@@ -76,7 +76,7 @@ final class CipherPacketBuffer extends PacketBuffer {
         }
     }
 
-    final static void performAction1642(int integerArgument1, int integerArgument2) {
+    final static void drawSpecialTileGuide(int integerArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         RuntimeException caughtExceptionLocal2 = null;
         int integerLocal3 = 0;

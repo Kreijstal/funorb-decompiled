@@ -32,7 +32,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           return;
         }
         try {
-          SectorCacheStore.performAction0902(-31, this.uiComponentPart024State0001.getDayOfMonth(-22079), this.uiComponentPart024State0001.getYear((byte) 48), this.uiComponentPart024State0001.getZeroBasedMonth(false));
+          SectorCacheStore.submitBirthDateValidationRequest(-31, this.uiComponentPart024State0001.getDayOfMonth(-22079), this.uiComponentPart024State0001.getYear((byte) 48), this.uiComponentPart024State0001.getZeroBasedMonth(false));
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "mf.H(" + byteArgument1 + ',' + integerArgument2 + ',' + (interactiveComponentArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ',' + integerArgument5 + ')');
         }

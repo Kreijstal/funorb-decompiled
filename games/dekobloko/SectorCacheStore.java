@@ -39,7 +39,7 @@ final class SectorCacheStore {
         }
     }
 
-    final static void performAction0902(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final static void submitBirthDateValidationRequest(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         ObjectCacheEntry.packetBufferState0008.position = 0;

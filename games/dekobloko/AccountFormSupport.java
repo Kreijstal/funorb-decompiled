@@ -123,14 +123,14 @@ final class AccountFormSupport {
         }
         if (byteArgument1 == -126) {
           RichTextWidget.booleanState0152 = true;
-          GameplayControls.performAction1753(false, 841566312);
+          GameplayControls.openDefaultLoginPanel(false, 841566312);
           StartupScreenshotAndLobbySupport.integerState0269 = 0;
           return;
         }
         String[] stringArrayLocal1 = (String[]) null;
         AccountFormSupport.publishAccountNameSuggestions((String[]) null, true);
         RichTextWidget.booleanState0152 = true;
-        GameplayControls.performAction1753(false, 841566312);
+        GameplayControls.openDefaultLoginPanel(false, 841566312);
         StartupScreenshotAndLobbySupport.integerState0269 = 0;
     }
 

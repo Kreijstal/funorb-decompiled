@@ -309,7 +309,7 @@ final class VerticalScrollPane extends SceneWidget {
         }
     }
 
-    final static void performAction1132(byte byteArgument1) {
+    final static void checkAccountUnlockResetGuard(byte byteArgument1) {
         if (byteArgument1 != 112) {
           booleanState0123 = false;
         }
@@ -318,11 +318,11 @@ final class VerticalScrollPane extends SceneWidget {
     final void updateScrollOffset(int integerArgument1, boolean booleanArgument2, boolean booleanArgument3, int integerArgument4) {
         this.applyScrollbarInput(this.sceneWidgetState0089.integerState0915, integerArgument1, 0, booleanArgument3, integerArgument4);
         if (!booleanArgument2) {
-          VerticalScrollPane.performAction1132((byte) 66);
+          VerticalScrollPane.checkAccountUnlockResetGuard((byte) 66);
         }
     }
 
-    final static void performAction1128(int integerArgument1) {
+    final static void showFullscreenFocusWarningIfDialogActive(int integerArgument1) {
         if (!DialWidget.isClientNoticeVisible((byte) -126)) {
           return;
         }

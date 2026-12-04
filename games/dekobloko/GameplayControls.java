@@ -9,7 +9,7 @@ final class GameplayControls {
     static QuickChatMenu sceneWidgetPart005State0003;
     static String[] stringArrayState0056;
 
-    final static void performAction1753(boolean booleanArgument1, int integerArgument2) {
+    final static void openDefaultLoginPanel(boolean booleanArgument1, int integerArgument2) {
         ArchiveNetworkClient.openLoginWithoutPrefill(booleanArgument1, false, (byte) 66);
         if (integerArgument2 != 841566312) {
           integerState0859 = 7;
@@ -182,7 +182,7 @@ final class GameplayControls {
         }
     }
 
-    final static void performAction1750(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
+    final static void drawSpecialTileMatchAnimation(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
         int integerLocal1;
         int integerLocal2;
         int integerLocal3;
@@ -285,7 +285,7 @@ final class GameplayControls {
           integerLocal29 = StartupLogoAndNoticeState.integerState0250 << 4;
           integerLocal30 = 0;
           integerLocal31 = MenuSelectionInput.lookupFixedPointSine(integerLocal29, -58) >> 8;
-          integerLocal32 = MenuAndChatPrivacySupport.computeInteger1634(integerLocal29, 112) >> 8;
+          integerLocal32 = MenuAndChatPrivacySupport.lookupFixedPointCosine(integerLocal29, 112) >> 8;
           if (-1 != HashNode.integerState0069 &&
             PointerAndDialogHitTestState.integerState0590 != -1) {
             integerLocal30 = -320 + HashNode.integerState0069;
@@ -418,7 +418,7 @@ final class GameplayControls {
         byteArrayArrayState0011 = (byte[][]) null;
         stringState0595 = null;
         if (byteArgument1 != -93) {
-          GameplayControls.performAction1753(true, -94);
+          GameplayControls.openDefaultLoginPanel(true, -94);
         }
         stringArrayState0056 = null;
         mixedSupport106State0013 = null;

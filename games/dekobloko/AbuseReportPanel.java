@@ -355,7 +355,7 @@ final class AbuseReportPanel extends SceneWidget {
         LobbyMatchSetupSupport.sceneWidgetState0087.addChild(MultiplayerRankingTable.sceneWidgetState0013, -16834);
         MultiplayerRankingTable.sceneWidgetState0013.addChild(AbstractSprite.sceneWidgetState0039, -16834);
         MultiplayerRankingTable.sceneWidgetState0013.addChild(GameSession.sceneWidgetState0099, -16834);
-        BirthDateInput.performAction1700(booleanArgument2, -2);
+        BirthDateInput.layoutLobbyRoomAndChatPanels(booleanArgument2, -2);
     }
 
     AbuseReportPanel(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, SceneWidget sceneWidgetArgument6, SceneWidget sceneWidgetArgument7, SceneWidget sceneWidgetArgument8, SceneWidget sceneWidgetArgument9, LabeledCheckboxWidget sceneWidgetPart003Argument10, SceneWidget sceneWidgetArgument11, String stringArgument12, long longArgument13) {

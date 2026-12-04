@@ -42,7 +42,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           NetworkArchiveRequest.setNoticePanelCenter(31004, integerArgument16, integerArgument15);
           ChatAndSpriteSupport.configureNoticePanelFramesAndSpacing(mixedSupport015Argument11, integerArgument14, integerArgument5, (byte) -63, integerArgument12, mixedSupport015Argument6);
           ProgressMessageDialog.performAction0590(integerArgument20, integerArgument19, (byte) -75, mixedSupport015Argument2);
-          SoftwareFramebuffer.performAction1797(integerArgument18, integerArgument4, integerArgument10, true);
+          SoftwareFramebuffer.configureChatLayoutMetrics(integerArgument18, integerArgument4, integerArgument10, true);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal15) {
           caughtExceptionLocal12 = caughtParameterLocal15;

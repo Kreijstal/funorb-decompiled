@@ -56,7 +56,7 @@ final class ProgressDialog extends ResizableModalDialog {
         stringState0461 = null;
     }
 
-    final static void performAction1392(int integerArgument1, int integerArgument2) {
+    final static void resendPendingLookupRequests(int integerArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         DisplayNameAndMeshSupport mixedSupport129Local2 = null;
         RuntimeException caughtExceptionLocal3 = null;

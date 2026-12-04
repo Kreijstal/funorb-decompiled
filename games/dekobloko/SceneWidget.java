@@ -68,7 +68,7 @@ class SceneWidget extends SceneWidgetNode {
         this(longArgument1, sceneWidgetArgument2, 0, 0, 0, 0, stringArgument3);
     }
 
-    final static void performAction1765(int integerArgument1, int integerArgument2, MultiplayerSessionState mixedSupport034Argument3) {
+    final static void writeAchievementSubmission(int integerArgument1, int integerArgument2, MultiplayerSessionState mixedSupport034Argument3) {
         CipherPacketBuffer cipherPacketBufferLocal1 = null;
         int integerLocal2 = 0;
         try {

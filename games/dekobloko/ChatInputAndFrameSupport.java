@@ -12,7 +12,7 @@ final class ChatInputAndFrameSupport {
           return StatefulWidgetPainter.uiComponentPart019State0001.processKeyInput(KeyboardEventState.integerState0931, ArchiveRequestManager.characterState0002, (byte) 126);
         }
         if (AchievementsAndQuickChatState.booleanState0087) {
-          return ConfirmedEmailAvailabilityValidator.computeBoolean1614(integerArgument1, 102, integerArgument4);
+          return ConfirmedEmailAvailabilityValidator.handleQuickChatMenuKey(integerArgument1, 102, integerArgument4);
         }
         if (DisplayMode.handleChatComposerCommandKey(integerArgument4, integerArgument1, 6774)) {
           return true;

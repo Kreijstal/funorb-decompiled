@@ -114,7 +114,7 @@ final class LobbyListPane extends SceneWidget {
     }
 
     final static void shutdownClientInputAndConnection(byte byteArgument1) {
-        WidgetStateStyle.performAction1548(false);
+        WidgetStateStyle.exitFullscreen(false);
         if (null != AchievementsAndQuickChatState.canvasState0001) {
           LobbyPlayerRow.detachCanvasKeyboardMouseAndWheelInput(false, AchievementsAndQuickChatState.canvasState0001);
         }
@@ -178,7 +178,7 @@ final class LobbyListPane extends SceneWidget {
         if (null != TextHotspotBounds.uiComponentPart026State0001) {
           TextHotspotBounds.uiComponentPart026State0001.freezeNormalProgressAnimation((byte) 114);
         }
-        GameAssets.performAction1494(0);
+        GameAssets.resetTooltipState(0);
         int integerLocal1 = 62 % ((-55 - byteArgument1) / 60);
     }
 

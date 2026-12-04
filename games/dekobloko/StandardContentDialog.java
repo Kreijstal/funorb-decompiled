@@ -27,7 +27,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
 
     final static boolean isOfflineMode(int integerArgument1) {
         if (integerArgument1 != -30146) {
-          StandardContentDialog.performAction1240(false, -84, 71, true, false, false, false, -53, -127, 124);
+          StandardContentDialog.updateLobbyPanelLayoutAndInput(false, -84, 71, true, false, false, false, -53, -127, 124);
           return ClientTextAndPackedDataSupport.booleanState0194;
         }
         return ClientTextAndPackedDataSupport.booleanState0194;
@@ -51,14 +51,14 @@ final class StandardContentDialog extends ContentTransitionDialog {
         stringState0424 = null;
     }
 
-    final static void performAction1239(int integerArgument1, int integerArgument2, boolean booleanArgument3, boolean booleanArgument4) {
-        LobbyOptionAndOverlaySupport.performAction1630(integerArgument1, true, booleanArgument4, integerArgument2);
+    final static void updateChatComposerForLobby(int integerArgument1, int integerArgument2, boolean booleanArgument3, boolean booleanArgument4) {
+        LobbyOptionAndOverlaySupport.updateLobbyChatComposer(integerArgument1, true, booleanArgument4, integerArgument2);
         if (booleanArgument3) {
           stringState0425 = (String) null;
         }
     }
 
-    final static void performAction1240(boolean booleanArgument1, int integerArgument2, int integerArgument3, boolean booleanArgument4, boolean booleanArgument5, boolean booleanArgument6, boolean booleanArgument7, int integerArgument8, int integerArgument9, int integerArgument10) {
+    final static void updateLobbyPanelLayoutAndInput(boolean booleanArgument1, int integerArgument2, int integerArgument3, boolean booleanArgument4, boolean booleanArgument5, boolean booleanArgument6, boolean booleanArgument7, int integerArgument8, int integerArgument9, int integerArgument10) {
         int integerLocal1;
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (booleanArgument6) {
@@ -146,7 +146,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             CachedArchiveSource.framebufferState0001.integerState0190 == SoftwareRaster.integerState0285) {
             if (AccountValidationResult.sceneWidgetPart013State0001 == null) {
               if (ValidationStatusIcon.sceneWidgetPart013State0002 != null) {
-                BirthDateInput.performAction1700(true, -2);
+                BirthDateInput.layoutLobbyRoomAndChatPanels(true, -2);
                 if (booleanArgument6) {
                   PopupLayoutAndChatInputSupport.integerState0857 = RichTextLayout.integerState0162;
                 } else {
@@ -181,7 +181,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
               }
               BirthDateChatEnableForm.layoutLobbyPanels(5);
             } else {
-              BirthDateInput.performAction1700(false, -2);
+              BirthDateInput.layoutLobbyRoomAndChatPanels(false, -2);
             }
           }
           if (!booleanArgument6) {

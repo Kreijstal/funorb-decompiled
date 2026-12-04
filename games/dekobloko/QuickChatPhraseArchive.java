@@ -115,7 +115,7 @@ final class QuickChatPhraseArchive {
         }
     }
 
-    final static int computeInteger1531(byte byteArgument1) {
+    final static int getRegistrationAgeInput(byte byteArgument1) {
         if (byteArgument1 > -63) {
           integerState0759 = 90;
           return HuffmanCodec.integerState0352;
@@ -197,7 +197,7 @@ final class QuickChatPhraseArchive {
           networkSupport007Local2.markPhraseLinksGlobal(19423);
           this.mixedSupport074State0002.put(networkSupport007Local2, (long)integerArgument2, 125);
           if (integerArgument1 < 123) {
-            QuickChatPhraseArchive.computeInteger1531((byte) 69);
+            QuickChatPhraseArchive.getRegistrationAgeInput((byte) 69);
             return networkSupport007Local2;
           }
           return networkSupport007Local2;
@@ -206,7 +206,7 @@ final class QuickChatPhraseArchive {
         if (integerArgument1 >= 123) {
           return networkSupport007Local2;
         }
-        QuickChatPhraseArchive.computeInteger1531((byte) 69);
+        QuickChatPhraseArchive.getRegistrationAgeInput((byte) 69);
         return networkSupport007Local2;
     }
 

@@ -32,11 +32,11 @@ final class LobbyOptionAndOverlaySupport {
         TileSpriteRenderer.drawRootInterface(booleanArgument1, 91);
     }
 
-    final static void performAction1630(int integerArgument1, boolean booleanArgument2, boolean booleanArgument3, int integerArgument4) {
+    final static void updateLobbyChatComposer(int integerArgument1, boolean booleanArgument2, boolean booleanArgument3, int integerArgument4) {
         if (!booleanArgument2) {
           stringState0554 = (String) null;
         }
-        NodeHashTable.performAction1500(ComponentContainer.integerState0377, booleanArgument3, SecondaryNodeHashTable.integerState0540, GameApplet.integerState0292, integerArgument1, (byte) -41, integerArgument4);
+        NodeHashTable.updateComposerForCurrentChatChannel(ComponentContainer.integerState0377, booleanArgument3, SecondaryNodeHashTable.integerState0540, GameApplet.integerState0292, integerArgument1, (byte) -41, integerArgument4);
     }
 
     final static void checkLobbyOptionCombinations(int integerArgument1, boolean booleanArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, LobbyRoomRow sceneWidgetPart013Argument7, boolean booleanArgument8) {

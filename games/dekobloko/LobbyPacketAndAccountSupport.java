@@ -120,7 +120,7 @@ final class LobbyPacketAndAccountSupport {
             if (integerLocal1 < 0) {
               NodeHashTable.closeGameSocket(69);
             } else {
-              if (PlayerMenuAndTooltipSupport.computeLong1528(integerArgument1 - 25974) <= 30000L) {
+              if (PlayerMenuAndTooltipSupport.getMillisSinceLastNetworkRead(integerArgument1 - 25974) <= 30000L) {
                 return false;
               }
               NodeHashTable.closeGameSocket(69);

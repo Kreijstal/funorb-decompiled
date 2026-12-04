@@ -141,7 +141,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
           }
           if ((naturalLoopExitLocal10) &&
             (integerArgument3 != 0)) {
-            ArrayWidgetContainer.performAction1155(-94, -2, 108, 7, 101, 46, -99);
+            ArrayWidgetContainer.fillClippedVerticalColorGradient(-94, -2, 108, 7, 101, 46, -99);
           }
           return false;
         } catch (java.lang.RuntimeException caughtParameterLocal11) {
@@ -204,7 +204,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
         }
     }
 
-    final static void performAction1155(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
+    final static void fillClippedVerticalColorGradient(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
         RuntimeException caughtExceptionLocal1 = null;
         int integerLocal2 = 0;
         RuntimeException runtimeExceptionLocal3 = null;
@@ -435,7 +435,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
         try {
           integerLocal1 = stringArgument2.length();
           if (byteArgument1 <= 64) {
-            ArrayWidgetContainer.performAction1163(true);
+            ArrayWidgetContainer.readSocialListUpdate(true);
           }
           integerLocal3 = 0;
           while (integerLocal3 < integerLocal1) {
@@ -500,7 +500,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
         }
     }
 
-    final static void performAction1163(boolean booleanArgument1) {
+    final static void readSocialListUpdate(boolean booleanArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int stackIntegerLocal3 = 0;
@@ -977,7 +977,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
           }
           characterArrayLocal1 = ProxySocketFactory.characterArrayState0008;
           if (integerArgument2 != -6237) {
-            ArrayWidgetContainer.performAction1155(35, -84, -82, 125, 125, -43, -29);
+            ArrayWidgetContainer.fillClippedVerticalColorGradient(35, -84, -82, 125, 125, -43, -29);
           }
           integerLocal2 = 0;
           scanLoop1: while (true) {

@@ -17,7 +17,7 @@ final class MatchSeedAndInterfaceState {
         if (integerArgument1 > -72) {
           return (SceneWidget) null;
         }
-        return SoftwareFramebuffer.computeSceneWidget1800(-122);
+        return SoftwareFramebuffer.getFriendListRowsWidget(-122);
     }
 
     final static int[] generateMatchRandomSeed(int integerArgument1) {

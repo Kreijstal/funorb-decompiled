@@ -316,9 +316,9 @@ final class AnimatedTileRegion extends HashNode {
         animatedTileRegionLocal25.splitRegionAboveAnimationThreshold(integerArgument1, integerArgument2);
     }
 
-    final static boolean computeBoolean1668(byte byteArgument1) {
+    final static boolean isDisplayNameValidationStage(byte byteArgument1) {
         if (byteArgument1 != -17) {
-          AnimatedTileRegion.computeBoolean1668((byte) 22);
+          AnimatedTileRegion.isDisplayNameValidationStage((byte) 22);
         }
         return AccountFieldStatusIndicator.mixedSupport004State0003 == ModalDialogHost.mixedSupport004State0001 ? true : false;
     }
@@ -334,7 +334,7 @@ final class AnimatedTileRegion extends HashNode {
         bigIntegerState0004 = null;
     }
 
-    final static boolean computeBoolean1666(int integerArgument1) {
+    final static boolean hasOpenFullscreenDialog(int integerArgument1) {
         boolean stackBooleanLocal1 = false;
         if (integerArgument1 != -22802) {
           stringState0566 = (String) null;
