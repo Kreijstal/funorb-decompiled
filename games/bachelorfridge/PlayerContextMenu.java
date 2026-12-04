@@ -306,7 +306,7 @@ final class PlayerContextMenu {
                       if (19 != param2) {
                         return false;
                       }
-                      ew.a(this.field_c, this.field_e, this.field_b, false, this.field_j);
+                      NoEffectSpecialEvent.a(this.field_c, this.field_e, this.field_b, false, this.field_j);
                       return true;
                     }
                     HomingMissileEvent.d(param0 + 14);

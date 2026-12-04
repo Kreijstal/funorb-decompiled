@@ -155,15 +155,15 @@ final class ColorGradientOperator extends TextureOperator {
         }
         stackIn_9_0 = MoveInfoPanel.field_e;
         stackIn_9_1 = 19842;
-        stackIn_10_2 = (param0) && (!param3) && (!eda.field_j) && (SnowAnimation.field_w == null) && (null == EffectBatch.field_n);
+        stackIn_10_2 = (param0) && (!param3) && (!TileSpriteRevealEffect.field_j) && (SnowAnimation.field_w == null) && (null == EffectBatch.field_n);
         ((UiComponent) (Object) stackIn_9_0).updateComponentTreeInput(stackIn_9_1, stackIn_10_2);
         stackIn_16_0 = FullHealSpecial.field_r;
         stackIn_16_1 = 19842;
-        stackIn_17_2 = (param0) && (!param3) && (!eda.field_j) && (SnowAnimation.field_w == null) && (EffectBatch.field_n == null);
+        stackIn_17_2 = (param0) && (!param3) && (!TileSpriteRevealEffect.field_j) && (SnowAnimation.field_w == null) && (EffectBatch.field_n == null);
         ((UiComponent) (Object) stackIn_16_0).updateComponentTreeInput(stackIn_16_1, stackIn_17_2);
         stackIn_21_0 = sb.field_n;
         stackIn_21_1 = 19842;
-        stackIn_22_2 = (param0) && (!param3) && (eda.field_j);
+        stackIn_22_2 = (param0) && (!param3) && (TileSpriteRevealEffect.field_j);
         ((UiComponent) (Object) stackIn_21_0).updateComponentTreeInput(stackIn_21_1, stackIn_22_2);
         ChangeHealthAndStatusEffect.field_j.field_a.f(18632);
         if (mc.field_g.field_R != 0) {
@@ -183,7 +183,7 @@ final class ColorGradientOperator extends TextureOperator {
           dn.a(-25, ScavengerSpecial.field_s, 0, param2, true, cla.field_a);
         }
         if (param1 != aja.field_l.field_R) {
-          eda.field_j = false;
+          TileSpriteRevealEffect.field_j = false;
         }
     }
 

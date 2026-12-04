@@ -135,7 +135,7 @@ final class laa extends pv {
             laa.a(123, -54, -39, true, -63, -89, -61);
           }
           WidgetWrapper.field_z.drawText(param4, param2, param0, param5, -1);
-          jha.field_g.drawText(param4, param2, param0, param3, -1);
+          TileCaptureFlash.field_g.drawText(param4, param2, param0, param3, -1);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "laa.G(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
         }

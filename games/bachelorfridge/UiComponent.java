@@ -71,7 +71,7 @@ class UiComponent extends UiNode {
     }
 
     UiComponent(String param0, UiComponent param1, int param2, int param3, int param4, int param5, String param6) {
-        this(ew.a((byte) 8, (CharSequence) ((Object) param0)), param1, param2, param3, param4, param5, param6);
+        this(NoEffectSpecialEvent.a((byte) 8, (CharSequence) ((Object) param0)), param1, param2, param3, param4, param5, param6);
     }
 
     final void positionComponentBelow(boolean param0, UiComponent param1, UiComponent param2, int param3) {

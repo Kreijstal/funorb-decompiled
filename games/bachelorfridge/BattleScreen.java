@@ -89,7 +89,7 @@ final class BattleScreen extends dfa {
           for (var3 = 0; var3 < this.field_h.height; var3++) {
             var4 = this.field_D[var2][var3];
             if (var4 != null &&
-              var4.b(74)) {
+              var4.advanceTileEffect(74)) {
               this.field_D[var2][var3] = var4.field_b;
             }
           }
@@ -370,8 +370,8 @@ final class BattleScreen extends dfa {
           if (this.field_n >= 0) {
             this.field_y.a(65793);
           } else {
-            ew.field_r.draw(120, 100);
-            jha.field_g.drawParagraph(cba.field_b, 230, 160, 200, 200, 16777215, -1, 1, 0, 14);
+            NoEffectSpecialEvent.field_r.draw(120, 100);
+            TileCaptureFlash.field_g.drawParagraph(cba.field_b, 230, 160, 200, 200, 16777215, -1, 1, 0, 14);
           }
           if (null != this.field_A) {
             this.field_A.draw(false);
@@ -441,15 +441,15 @@ final class BattleScreen extends dfa {
               this.field_L % 40 > 20) {
               var4Lifetime2 = 16711680;
             }
-            ej.a(38, var4Lifetime2, ArenaTheme.field_e, true, 12 + (-ShieldAnimation.field_w.field_p + SoundCache.field_a.field_rb + jha.field_g.field_u), -100);
+            ej.a(38, var4Lifetime2, ArenaTheme.field_e, true, 12 + (-ShieldAnimation.field_w.field_p + SoundCache.field_a.field_rb + TileCaptureFlash.field_g.field_u), -100);
           }
         }
         if (BananarangSpecial.field_r >= 2) {
           var3Lifetime1 = this.field_h.computeChecksum((byte) -10);
-          jha.field_g.drawCentred("Client: " + Integer.toHexString(var3Lifetime1), 320, 20, 8421631, -1);
-          jha.field_g.drawCentred("Server: " + Integer.toHexString(this.field_g), 320, 40, 8421504, -1);
+          TileCaptureFlash.field_g.drawCentred("Client: " + Integer.toHexString(var3Lifetime1), 320, 20, 8421631, -1);
+          TileCaptureFlash.field_g.drawCentred("Server: " + Integer.toHexString(this.field_g), 320, 40, 8421504, -1);
           var4Lifetime1 = var3Lifetime1 ^ this.field_g;
-          stackIn_65_0 = jha.field_g;
+          stackIn_65_0 = TileCaptureFlash.field_g;
           stackIn_65_1 = "Diff: " + Integer.toHexString(var4Lifetime1);
           stackIn_65_2 = 320;
           stackIn_65_3 = 60;
@@ -486,8 +486,8 @@ final class BattleScreen extends dfa {
           return;
         }
         this.field_h.tiles[param1][param2].field_m = true;
-        uea var4 = new uea(this, param1, param2, 16711680);
-        ((TileEffect) ((Object) var4)).a(0);
+        ColoredTilePulseEffect var4 = new ColoredTilePulseEffect(this, param1, param2, 16711680);
+        ((TileEffect) ((Object) var4)).attachTileEffect(0);
     }
 
     private final boolean allowsTileEntryPowerup(CreatureActor param0, boolean param1) {
@@ -713,7 +713,7 @@ final class BattleScreen extends dfa {
 
     private final void createBattleControls(int param0, CreatureProfile[] param1) {
         try {
-          this.field_z = mka.a(13558251, param0, 13558251, (byte) -128, jha.field_g, 13558251, 16777215, 13558251);
+          this.field_z = mka.a(13558251, param0, 13558251, (byte) -128, TileCaptureFlash.field_g, 13558251, 16777215, 13558251);
           this.field_z.field_db = BattleState.field_I;
           this.field_z.field_eb = WidgetStyle.field_w;
           this.field_z.field_A = RageSpecial.field_p;
@@ -1318,17 +1318,17 @@ final class BattleScreen extends dfa {
         RuntimeException decompiledCaughtException = null;
         BoardTile var4 = null;
         RuntimeException var4_ref = null;
-        jha var5_ref_jha = null;
-        nj var5_ref_nj = null;
+        TileCaptureFlash var5_ref_jha = null;
+        RisingTileIconEffect var5_ref_nj = null;
         int var5 = 0;
         int var6 = 0;
         Object var7 = null;
         int var7_int = 0;
         DamagePopupAnimation var8_ref_ek = null;
-        jha var10 = null;
+        TileCaptureFlash var10 = null;
         int var11 = 0;
         BoardTile var13 = null;
-        eda var14 = null;
+        TileSpriteRevealEffect var14 = null;
         BoardTile var15 = null;
         int[][] var22 = null;
         int[] var23 = null;
@@ -1346,9 +1346,9 @@ final class BattleScreen extends dfa {
             this.field_x = (Sprite) null;
           }
           if (21 == var15.terrain) {
-            var14 = new eda(this, param0.field_s.tileX, param0.field_s.tileY, param0.field_f, this.field_s.field_k.field_b[93]);
+            var14 = new TileSpriteRevealEffect(this, param0.field_s.tileX, param0.field_s.tileY, param0.field_f, this.field_s.field_k.field_b[93]);
             var14 = var14;
-            ((TileEffect) ((Object) var14)).a(0);
+            ((TileEffect) ((Object) var14)).attachTileEffect(0);
           }
           if (BuffVendorAnimation.field_w[var13.terrain].field_b &&
             var15.field_m &&
@@ -1362,15 +1362,15 @@ final class BattleScreen extends dfa {
                 var15.getPowerupStatusId(-36) != 6 &&
                 5 != var15.getPowerupStatusId(-36) &&
                 var15.getPowerupStatusId(-36) != 7) {
-                var5_ref_jha = new jha(this, param0.field_s.tileX, param0.field_s.tileY, param0.field_s.ownerIndex);
-                ((TileEffect) ((Object) var5_ref_jha)).a(0);
+                var5_ref_jha = new TileCaptureFlash(this, param0.field_s.tileX, param0.field_s.tileY, param0.field_s.ownerIndex);
+                ((TileEffect) ((Object) var5_ref_jha)).attachTileEffect(0);
               } else {
                 TextFieldValidator.a((byte) -52, 15);
               }
             } else {
               TextFieldValidator.a((byte) -53, 16);
-              var5_ref_nj = new nj(this, param0.field_s.tileX, param0.field_s.tileY, BuffVendorAnimation.field_w[var13.terrain].field_f);
-              ((TileEffect) ((Object) var5_ref_nj)).a(0);
+              var5_ref_nj = new RisingTileIconEffect(this, param0.field_s.tileX, param0.field_s.tileY, BuffVendorAnimation.field_w[var13.terrain].field_f);
+              ((TileEffect) ((Object) var5_ref_nj)).attachTileEffect(0);
             }
             param0.a(24831, 11, kna.field_g[var15.getPowerupStatusId(-36)]);
           }
@@ -1389,15 +1389,15 @@ final class BattleScreen extends dfa {
               var8_ref_ek = new DamagePopupAnimation(this, param0, 75);
               this.field_j.addLast(var8_ref_ek, param2);
             }
-            ((TileEffect) (var7)).a(0);
+            ((TileEffect) (var7)).attachTileEffect(0);
           }
           var22 = param0.field_s.battle.field_i;
           for (var8 = 0; var8 < var22.length; var8++) {
             var23 = var22[var8];
             if (param0.field_s.tileX == var23[0] &&
               var23[1] == param0.field_s.tileY) {
-              var10 = new jha(this, param0.field_s.tileX, param0.field_s.tileY, param0.field_s.ownerIndex);
-              ((TileEffect) ((Object) var10)).a(0);
+              var10 = new TileCaptureFlash(this, param0.field_s.tileX, param0.field_s.tileY, param0.field_s.ownerIndex);
+              ((TileEffect) ((Object) var10)).attachTileEffect(0);
               if (param0.field_s.ownerIndex != this.field_n) {
                 TextFieldValidator.a((byte) -117, 18);
               } else {
@@ -1411,8 +1411,8 @@ final class BattleScreen extends dfa {
               this.field_h.field_c[var7_int] = new int[]{param0.field_s.tileX, param0.field_s.tileY};
             }
             if (this.canReturnCarriedFlag((byte) -87, param0)) {
-              var7Lifetime1 = new bu(this, param0.field_s.tileX, param0.field_s.tileY, param0.field_s.ownerIndex);
-              ((TileEffect) (var7Lifetime1)).a(0);
+              var7Lifetime1 = new ScoringTileFlash(this, param0.field_s.tileX, param0.field_s.tileY, param0.field_s.ownerIndex);
+              ((TileEffect) (var7Lifetime1)).attachTileEffect(0);
               this.field_h.returnFlagToBase(this.field_h.getCarriedFlagTeam((byte) 121, param0.field_s), (byte) 97);
               this.field_h.field_C[param0.field_s.ownerIndex] = this.field_h.field_C[param0.field_s.ownerIndex] + 1;
               param0.field_s.statusId = 0;

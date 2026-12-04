@@ -48,9 +48,9 @@ final class gaa extends lg {
           }
           SuperSpeedAllSpecial.a(0, var4);
           var13 = (BitmapFont) null;
-          mj.field_k = qla.a(1513239, 1513239, 0, 1127256, 65793, 8947848, -24, (BitmapFont) null, 4020342, 2245737, 5138823, 65793, 65793);
-          tga.field_p = qla.a(0, 0, 16764006, 0, 0, 0, -24, param0, 0, 0, 0, 0, 0);
-          jv.field_i = qla.a(0, 0, 16777215, 0, 0, 0, -24, param0, 0, 0, 0, 0, 0);
+          mj.field_k = RisingStatusIconEffect.a(1513239, 1513239, 0, 1127256, 65793, 8947848, -24, (BitmapFont) null, 4020342, 2245737, 5138823, 65793, 65793);
+          tga.field_p = RisingStatusIconEffect.a(0, 0, 16764006, 0, 0, 0, -24, param0, 0, 0, 0, 0, 0);
+          jv.field_i = RisingStatusIconEffect.a(0, 0, 16777215, 0, 0, 0, -24, param0, 0, 0, 0, 0, 0);
           var5 = SoftwareRasterizer.field_i;
           var6 = SoftwareRasterizer.field_c;
           var17 = SoftwareRasterizer.field_e;
@@ -217,7 +217,7 @@ final class gaa extends lg {
     }
 
     final void e(int param0) {
-        ew.field_r.draw(this.field_g, this.field_f);
+        NoEffectSpecialEvent.field_r.draw(this.field_g, this.field_f);
         SoftwareRasterizer.fillRoundedRectangleAlpha(this.field_g + 40, this.field_f + 20, this.field_d - 110, this.field_c - 30, 20, 65793, 64);
         this.field_h.field_v.drawCreature(false, false, 2048, 2048, param0, -28, 256, 230, 150);
         if (this.field_j) {

@@ -5,7 +5,7 @@ final class ob extends TileEffect {
     private int field_f;
     static ok field_g;
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         int fieldTemp$0 = this.field_f - 1;
         this.field_f = this.field_f - 1;
         if (0 > fieldTemp$0) {
@@ -15,7 +15,7 @@ final class ob extends TileEffect {
         if (param0 > 21) {
           return false;
         }
-        this.b(-23);
+        this.advanceTileEffect(-23);
         return false;
     }
 
@@ -34,9 +34,9 @@ final class ob extends TileEffect {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         if (param1 != 0) {
-          this.b(1);
+          this.advanceTileEffect(1);
         }
     }
 
@@ -71,7 +71,7 @@ final class ob extends TileEffect {
         }
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (param1) {
           co.field_b[4].drawWithOpacity(param2, -64 + param0, (100 - this.field_f) * 192 / 100);
           return;

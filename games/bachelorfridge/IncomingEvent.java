@@ -42,21 +42,21 @@ final class IncomingEvent extends SpecialEvent {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
-          this.a(param0, (byte) -2);
+          this.applySpecialEventUpdates(param0, (byte) -2);
           int var3_int = -127 % ((param1 - 12) / 35);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "av.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         try {
           if (param0 >= -12) {
             this.field_s = 78;
           }
-          super.a((byte) -38, param1);
+          super.writeEventData((byte) -38, param1);
           param1.writeByte(this.field_s, 0);
           param1.writeByte(this.field_r, 0);
           param1.writeByte(this.field_t, 0);
@@ -114,7 +114,7 @@ final class IncomingEvent extends SpecialEvent {
         try {
           if (param0 != 5) {
             var4 = (PacketBuffer) null;
-            this.a((byte) -84, (PacketBuffer) null);
+            this.writeEventData((byte) -84, (PacketBuffer) null);
           }
           stackIn_3_0 = new IncomingAnimation(param1, this);
           return (AnimationNode) ((Object) stackIn_3_0);

@@ -53,9 +53,9 @@ final class gv extends TileEffect {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         if (param1 != 0) {
-          this.a(-85, true, -42);
+          this.drawTileEffectOverlay(-85, true, -42);
         }
     }
 
@@ -63,7 +63,7 @@ final class gv extends TileEffect {
         super(param0, param1, param2);
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         int fieldTemp$0 = this.field_f + 1;
         this.field_f = this.field_f + 1;
         if (fieldTemp$0 >= 60) {
@@ -75,7 +75,7 @@ final class gv extends TileEffect {
         return true;
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         int var4;
         int var5;
         var5 = BachelorFridge.field_y;
@@ -94,7 +94,7 @@ final class gv extends TileEffect {
         if (param1) {
           return;
         }
-        this.b(-37);
+        this.advanceTileEffect(-37);
     }
 
     static long bitwiseXor(long param0, long param1) {

@@ -57,7 +57,7 @@ final class ba extends mv {
         RageEvent stackIn_172_0 = null;
         GasCloudEvent stackIn_174_0 = null;
         OneEvent stackIn_176_0 = null;
-        ew stackIn_178_0 = null;
+        NoEffectSpecialEvent stackIn_178_0 = null;
         RuntimeException stackIn_182_0 = null;
         StringBuilder stackIn_182_1 = null;
         String stackIn_183_2 = null;
@@ -276,7 +276,7 @@ final class ba extends mv {
           if (var3 != 1023) {
             throw new IllegalArgumentException("Special not found");
           }
-          stackIn_178_0 = new ew(param0);
+          stackIn_178_0 = new NoEffectSpecialEvent(param0);
           return (BattleUpdate) ((Object) stackIn_178_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

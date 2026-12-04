@@ -80,7 +80,7 @@ final class HailAnimation extends EventAnimation {
                 stackIn_15_0 = (this.screen.field_h.tiles[var13][var14].occupant != null) ? 0 : 1;
                 var15 = stackIn_15_0;
                 var16 = new kw(this.screen, var13, var14, var9, var10, var15 != 0);
-                ((TileEffect) ((Object) var16)).a(0);
+                ((TileEffect) ((Object) var16)).attachTileEffect(0);
               }
             }
           }

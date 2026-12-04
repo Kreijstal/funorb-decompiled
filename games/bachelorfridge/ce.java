@@ -248,7 +248,7 @@ final class ce extends AttackEvent {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         RuntimeException var3 = null;
         String var4 = null;
         RuntimeException stackIn_7_0 = null;
@@ -260,7 +260,7 @@ final class ce extends AttackEvent {
             var4 = (String) null;
             ce.a(false, -33, 20, (String) null, -110, true);
           }
-          super.a((byte) -95, param1);
+          super.writeEventData((byte) -95, param1);
           if (this.field_n) {
             return;
           }

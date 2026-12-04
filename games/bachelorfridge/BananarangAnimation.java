@@ -34,7 +34,7 @@ final class BananarangAnimation extends EventAnimation {
         ArchiveRequest.field_r = null;
         RageSpecial.field_p = null;
         ColorizeOperator.field_k = null;
-        ew.field_q = null;
+        NoEffectSpecialEvent.field_q = null;
         gg.field_a = null;
         gba.field_xb = null;
         ArenaCombatTutorialLesson.field_l = null;

@@ -1741,7 +1741,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "create_alert_invalidemail");
                 if (var2 != null) {
-                  bu.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ScoringTileFlash.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "create_alert_email_unavailable");
                 if (var2 != null) {
@@ -1833,7 +1833,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "enterfriend_add");
                 if (null != var2) {
-                  uea.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ColoredTilePulseEffect.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "enterfriend_del");
                 if (var2 != null) {
@@ -3179,20 +3179,20 @@ final class StickyEvent extends SpecialEvent {
             StickyEvent.d((byte) 53);
           }
           if (-1 == dw.field_f) {
-            if (!CreatureEvent.b(1, 0)) {
+            if (!CreatureEvent.pollIncomingBytes(1, 0)) {
               return false;
             }
             dw.field_f = BrickPatternOperator.field_m.readUnsignedByte(16711935);
             BrickPatternOperator.field_m.position = 0;
           }
           if (dw.field_f == -2) {
-            if (!CreatureEvent.b(2, param0 + 67)) {
+            if (!CreatureEvent.pollIncomingBytes(2, param0 + 67)) {
               return false;
             }
             dw.field_f = BrickPatternOperator.field_m.readUnsignedShort((byte) 84);
             BrickPatternOperator.field_m.position = 0;
           }
-          stackIn_20_0 = CreatureEvent.b(dw.field_f, 0);
+          stackIn_20_0 = CreatureEvent.pollIncomingBytes(dw.field_f, 0);
           return stackIn_20_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -3201,7 +3201,7 @@ final class StickyEvent extends SpecialEvent {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -3211,7 +3211,7 @@ final class StickyEvent extends SpecialEvent {
           if (param0 > -12) {
             return;
           }
-          super.a((byte) -26, param1);
+          super.writeEventData((byte) -26, param1);
           param1.writeByte(this.field_r, 0);
           param1.writeByte(this.field_q, 0);
           return;
@@ -3229,7 +3229,7 @@ final class StickyEvent extends SpecialEvent {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         RuntimeException runtimeException = null;
         int var3_int = 0;
         RuntimeException stackIn_5_0 = null;

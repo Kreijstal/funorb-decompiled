@@ -25,7 +25,7 @@ final class FlyAnimation extends EventAnimation {
 
     final boolean isFinished(byte param0) {
         PcmSampleStream var5 = null;
-        uea var2_ref_uea = null;
+        ColoredTilePulseEffect var2_ref_uea = null;
         int var3 = 0;
         int var4 = 0;
         int var3Lifetime1;
@@ -48,8 +48,8 @@ final class FlyAnimation extends EventAnimation {
           return true;
         }
         if (this.field_F == -25) {
-          var2_ref_uea = new uea(this.screen, this.field_C.field_s, this.field_C.field_u, 16777215);
-          ((TileEffect) ((Object) var2_ref_uea)).a(0);
+          var2_ref_uea = new ColoredTilePulseEffect(this.screen, this.field_C.field_s, this.field_C.field_u, 16777215);
+          ((TileEffect) ((Object) var2_ref_uea)).attachTileEffect(0);
         }
         int var2 = 38 % ((param0 - 71) / 47);
         if (this.field_F != 0) {

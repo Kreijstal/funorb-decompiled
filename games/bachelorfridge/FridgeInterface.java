@@ -486,7 +486,7 @@ final class FridgeInterface {
         UiComponent discarded$0 = null;
         UiComponent discarded$1 = null;
         try {
-          var2 = mka.a(13558251, 13558251, 13558251, (byte) -124, jha.field_g, 13558251, 16777215, 13558251);
+          var2 = mka.a(13558251, 13558251, 13558251, (byte) -124, TileCaptureFlash.field_g, 13558251, 16777215, 13558251);
           var2.field_eb = WidgetStyle.field_w;
           var2.field_A = RageSpecial.field_p;
           var2.field_db = BattleState.field_I;

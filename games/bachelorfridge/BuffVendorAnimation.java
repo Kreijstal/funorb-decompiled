@@ -137,7 +137,7 @@ final class BuffVendorAnimation extends EventAnimation {
         if (!this.field_v) {
           this.field_y.creature.resolveCreatureView(-27449, this.screen).playAnimation(-1, 2);
           var2 = new tka(this.screen, this.field_y.field_r, this.field_y.field_u);
-          ((TileEffect) ((Object) var2)).a(0);
+          ((TileEffect) ((Object) var2)).attachTileEffect(0);
           this.field_v = true;
           return false;
         }

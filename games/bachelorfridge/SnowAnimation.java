@@ -235,7 +235,7 @@ final class SnowAnimation extends EventAnimation {
                 0 <= var13 &&
                 var17.height > var13) {
                 var14 = new aca(this.screen, var12, var13, true);
-                ((TileEffect) ((Object) var14)).a(0);
+                ((TileEffect) ((Object) var14)).attachTileEffect(0);
               }
             }
           }

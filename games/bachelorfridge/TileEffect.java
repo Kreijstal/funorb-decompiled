@@ -8,7 +8,7 @@ abstract class TileEffect {
     static String field_a;
     int field_c;
 
-    abstract void a(int param0, boolean param1, int param2);
+    abstract void drawTileEffectOverlay(int param0, boolean param1, int param2);
 
     public static void releaseStatics(byte param0) {
         if (param0 != -110) {
@@ -35,9 +35,9 @@ abstract class TileEffect {
         }
     }
 
-    abstract boolean b(int param0);
+    abstract boolean advanceTileEffect(int param0);
 
-    void a(int param0) {
+    void attachTileEffect(int param0) {
         int var3 = BachelorFridge.field_y;
         if (param0 != 0) {
           TileEffect.b((byte) 107);
@@ -53,7 +53,7 @@ abstract class TileEffect {
         var2.field_b = this;
     }
 
-    void a(int param0, int param1, int param2) {
+    void drawTileEffectUnderlay(int param0, int param1, int param2) {
         if (param1 != 0) {
           return;
         }

@@ -112,7 +112,7 @@ final class RaiseSpecial extends SpecialOrder {
         RaiseEvent var5 = null;
         BattleCreature var6 = null;
         RaiseEvent stackIn_6_0 = null;
-        ew stackIn_8_0 = null;
+        NoEffectSpecialEvent stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -132,7 +132,7 @@ final class RaiseSpecial extends SpecialOrder {
             stackIn_6_0 = var5;
             return (CreatureEvent) ((Object) stackIn_6_0);
           }
-          stackIn_8_0 = new ew(new CreatureRef(var6));
+          stackIn_8_0 = new NoEffectSpecialEvent(new CreatureRef(var6));
           return (CreatureEvent) ((Object) stackIn_8_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -84,7 +84,7 @@ final class lha {
                               } else {
                                 if (var2 != 12) {
                                   if (var2 == 13) {
-                                    stackIn_84_0 = (!uf.field_c.prepareTrackSamples(db.field_a, eda.field_i, ai.field_d, (byte) -13, 22050)) ? 0 : 1;
+                                    stackIn_84_0 = (!uf.field_c.prepareTrackSamples(db.field_a, TileSpriteRevealEffect.field_i, ai.field_d, (byte) -13, 22050)) ? 0 : 1;
                                     var1Lifetime1 = stackIn_84_0;
                                   } else {
                                     if (14 == var2) {
@@ -150,8 +150,8 @@ final class lha {
                 }
               }
             } else {
-              eda.field_i = MusicTrack.load(oaa.field_b, "", "bf_main_view1");
-              stackIn_40_0 = (eda.field_i == null) ? 0 : 1;
+              TileSpriteRevealEffect.field_i = MusicTrack.load(oaa.field_b, "", "bf_main_view1");
+              stackIn_40_0 = (TileSpriteRevealEffect.field_i == null) ? 0 : 1;
               var1Lifetime1 = stackIn_40_0;
             }
           }
@@ -184,7 +184,7 @@ final class lha {
         if (param0 >= -47) {
           lha.releaseStatics(-54);
         }
-        return fga.field_f;
+        return FloatingTileNumberEffect.field_f;
     }
 
     lha(int param0, int param1, int param2) {

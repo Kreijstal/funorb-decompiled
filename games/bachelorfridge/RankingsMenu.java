@@ -52,7 +52,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
 
     public RankingsMenu() {
         super(5);
-        this.field_k = (BitmapFont) ((Object) jha.field_g);
+        this.field_k = (BitmapFont) ((Object) TileCaptureFlash.field_g);
     }
 
     final void drawMenuButton(boolean param0, int param1, int param2) {

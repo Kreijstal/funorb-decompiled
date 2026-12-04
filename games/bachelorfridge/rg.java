@@ -47,7 +47,7 @@ final class rg extends IntrusiveNode {
         int var5 = 0;
         try {
           RaiseSpecial.field_q.field_Z = param0;
-          eda.field_j = true;
+          TileSpriteRevealEffect.field_j = true;
           var2_int = ProgressDialog.field_U.field_b;
           var3 = ProgressDialog.field_U.field_f;
           var4 = RaiseSpecial.field_q.field_jb.measureWrappedHeight(param0, 272, RaiseSpecial.field_q.field_B);

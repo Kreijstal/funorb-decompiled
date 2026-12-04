@@ -35,7 +35,7 @@ final class ClamsAnimation extends EventAnimation {
 
     private final void f(int param0) {
         int var4 = 0;
-        uea discarded$0 = null;
+        ColoredTilePulseEffect discarded$0 = null;
         SpecialMoveDefinition var2;
         BattleState var3;
         int var5;
@@ -55,7 +55,7 @@ final class ClamsAnimation extends EventAnimation {
             var3.width > var5 &&
             var6 >= 0 &&
             var6 < var3.height) {
-            discarded$0 = new uea(this.screen, var5, var6, gma.field_e[var8.field_q].field_a);
+            discarded$0 = new ColoredTilePulseEffect(this.screen, var5, var6, gma.field_e[var8.field_q].field_a);
           }
         }
         this.field_w.apply(this.screen.field_h, false);

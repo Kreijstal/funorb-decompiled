@@ -47,7 +47,7 @@ final class kw extends TileEffect {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int fieldTemp$3 = 0;
@@ -65,7 +65,7 @@ final class kw extends TileEffect {
             MusicPatchPcmStream.a(64, -1, 24);
             return true;
           }
-          this.b(-88);
+          this.advanceTileEffect(-88);
           fieldTemp$1 = this.field_l - 1;
           this.field_l = this.field_l - 1;
           if (fieldTemp$1 >= 0) {
@@ -90,7 +90,7 @@ final class kw extends TileEffect {
           MusicPatchPcmStream.a(64, -1, 24);
           return true;
         }
-        this.b(-88);
+        this.advanceTileEffect(-88);
         fieldTemp$2 = this.field_l - 1;
         this.field_l = this.field_l - 1;
         if (fieldTemp$2 >= 0) {
@@ -103,9 +103,9 @@ final class kw extends TileEffect {
         return true;
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
-          this.b(-84);
+          this.advanceTileEffect(-84);
         }
     }
 
@@ -137,7 +137,7 @@ final class kw extends TileEffect {
         field_m = null;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         int var4 = 0;
         IndexedSprite var5 = null;
         int var6 = 0;

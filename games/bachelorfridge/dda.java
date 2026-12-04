@@ -10,8 +10,8 @@ final class dda extends TileEffect {
     private boolean field_g;
     private int field_i;
 
-    final void a(int param0) {
-        super.a(param0);
+    final void attachTileEffect(int param0) {
+        super.attachTileEffect(param0);
         this.field_h = true;
     }
 
@@ -19,7 +19,7 @@ final class dda extends TileEffect {
         return param0 & param1;
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
           this.c((byte) -29);
         }
@@ -34,7 +34,7 @@ final class dda extends TileEffect {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int fieldTemp$2 = 0;
@@ -103,7 +103,7 @@ final class dda extends TileEffect {
         this.field_g = true;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         SoftwareRasterizer.saveClip(dga.field_b);
         int var4 = this.field_i * 36 / 150;
         if (param1 == 0) {

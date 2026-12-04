@@ -7,7 +7,7 @@ final class FlirtSpecial extends SpecialOrder {
         BattleCreature var4 = null;
         FlirtEvent var5 = null;
         BattleCreature var6 = null;
-        ew stackIn_4_0 = null;
+        NoEffectSpecialEvent stackIn_4_0 = null;
         CreatureEvent stackIn_7_0 = null;
         FlirtEvent stackIn_9_0 = null;
         RuntimeException stackIn_12_0 = null;
@@ -29,7 +29,7 @@ final class FlirtSpecial extends SpecialOrder {
             stackIn_9_0 = var5;
             return (CreatureEvent) ((Object) stackIn_9_0);
           }
-          stackIn_4_0 = new ew(new CreatureRef(var6));
+          stackIn_4_0 = new NoEffectSpecialEvent(new CreatureRef(var6));
           return (CreatureEvent) ((Object) stackIn_4_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

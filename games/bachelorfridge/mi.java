@@ -27,7 +27,7 @@ final class mi extends AnimationNode {
 
     final boolean isFinished(byte param0) {
         int fieldTemp$3 = 0;
-        uea var3;
+        ColoredTilePulseEffect var3;
         int var4;
         IntPoint var5;
         IntPoint var6;
@@ -44,8 +44,8 @@ final class mi extends AnimationNode {
         this.field_o = this.field_o + 1;
         var5 = this.field_m[fieldTemp$3];
         var6 = var5;
-        var3 = new uea(this.field_j, var6.field_c, var6.field_a, 16777215);
-        ((TileEffect) ((Object) var3)).a(0);
+        var3 = new ColoredTilePulseEffect(this.field_j, var6.field_c, var6.field_a, 16777215);
+        ((TileEffect) ((Object) var3)).attachTileEffect(0);
         this.field_j.field_h.tiles[var5.field_c][var5.field_a].field_i = true;
         this.field_j.field_s.rebuildTerrainCornerMasks(74);
         var4 = -120 / ((71 - param0) / 47);

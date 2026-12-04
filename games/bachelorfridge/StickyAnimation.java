@@ -10,7 +10,7 @@ final class StickyAnimation extends EventAnimation {
     private final void d(int param0) {
         int var11 = 0;
         int var12 = 0;
-        uea discarded$0 = null;
+        ColoredTilePulseEffect discarded$0 = null;
         SpecialMoveDefinition var2;
         BattleState var3;
         int var5;
@@ -47,7 +47,7 @@ final class StickyAnimation extends EventAnimation {
                 var3.width > var13 &&
                 var14 >= 0 &&
                 var3.height > var14) {
-                discarded$0 = new uea(this.screen, var13, var14, gma.field_e[var16_ref.field_q].field_a);
+                discarded$0 = new ColoredTilePulseEffect(this.screen, var13, var14, gma.field_e[var16_ref.field_q].field_a);
               }
             }
           }

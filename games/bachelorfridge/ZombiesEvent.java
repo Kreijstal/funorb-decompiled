@@ -79,10 +79,10 @@ final class ZombiesEvent extends SpecialEvent {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
           int var3_int = 45 % ((param1 - 12) / 35);
-          this.a(param0, (byte) -2);
+          this.applySpecialEventUpdates(param0, (byte) -2);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ps.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

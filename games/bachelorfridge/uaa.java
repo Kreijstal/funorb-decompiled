@@ -10,7 +10,7 @@ final class uaa extends TileEffect {
     private IntrusiveDeque field_h;
     private DamageTileEffect field_g;
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         bma var4_ref = null;
         int var5 = 0;
         int var6 = 0;
@@ -114,7 +114,7 @@ final class uaa extends TileEffect {
         return CreatureViewerTutorialLesson.field_l;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         if (param1 != 0) {
           field_f = (iga) null;
         }
@@ -128,7 +128,7 @@ final class uaa extends TileEffect {
         field_f = null;
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         bma var2_ref = null;
         Object var2 = null;
         int var3 = BachelorFridge.field_y;
@@ -163,7 +163,7 @@ final class uaa extends TileEffect {
     }
 
     final static void a(boolean param0) {
-        UiComponent var3 = mka.a(5222712, 9883516, 5222712, (byte) -121, jha.field_g, 9883516, 16777215, 9883516);
+        UiComponent var3 = mka.a(5222712, 9883516, 5222712, (byte) -121, TileCaptureFlash.field_g, 9883516, 16777215, 9883516);
         UiComponent var4 = var3;
         var4.field_Y = 1;
         var4.field_N = 1;

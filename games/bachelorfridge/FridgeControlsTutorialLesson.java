@@ -334,7 +334,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
           ColorGradientOperator.field_m.drawWithOpacity(10, 7, var2);
         }
         if ((this.field_e & 64) == 0) {
-          ew.field_q.drawWithOpacity(36, 330, var2);
+          NoEffectSpecialEvent.field_q.drawWithOpacity(36, 330, var2);
         }
     }
 

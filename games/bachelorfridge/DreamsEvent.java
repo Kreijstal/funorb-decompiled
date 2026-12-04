@@ -47,10 +47,10 @@ final class DreamsEvent extends SpecialEvent {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
           int var3_int = -47 / ((12 - param1) / 35);
-          this.a(param0, (byte) -2);
+          this.applySpecialEventUpdates(param0, (byte) -2);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "bt.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

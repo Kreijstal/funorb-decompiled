@@ -52,10 +52,10 @@ final class HomingMissileEvent extends SpecialEvent {
         bb.h(0);
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         BattleCreature var3 = null;
         try {
-          this.a(param0, (byte) -2);
+          this.applySpecialEventUpdates(param0, (byte) -2);
           var3 = this.creature.resolveCreature(40, param0);
           var3.removeDefeatedCreatureFromTile(-113);
           int var4 = -119 / ((param1 - 12) / 35);
@@ -115,12 +115,12 @@ final class HomingMissileEvent extends SpecialEvent {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         if (param0 > -12) {
           return;
         }
         try {
-          super.a((byte) -52, param1);
+          super.writeEventData((byte) -52, param1);
           param1.writeByte(this.field_q, 0);
           param1.writeByte(this.field_r, 0);
         } catch (RuntimeException runtimeException) {

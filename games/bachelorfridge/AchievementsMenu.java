@@ -235,7 +235,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
           var10_int++;
         }
         var10 = vl.field_a + Integer.toString(vi.field_d[var2]);
-        jha.field_g.drawText(var10, 405, 380, 16777215, -1);
+        TileCaptureFlash.field_g.drawText(var10, 405, 380, 16777215, -1);
         return;
     }
 
@@ -305,7 +305,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
             var6[var4_int] = MassPoisonSpecial.bitwiseOr(var4_int << 7, dda.bitwiseAnd(4128768, var4_int << 14));
           }
           var4 = new Sprite(32, 32);
-          bu.a(param0 ^ 18958, var4);
+          ScoringTileFlash.a(param0 ^ 18958, var4);
           this.getAchievementIcon(121, param1).drawQuarterSize(0, 0);
           db.b(109);
           this.field_q[param1] = SlowAllSpecial.a(var4, var3, false, 255, 91, 8);
@@ -363,12 +363,12 @@ final class AchievementsMenu extends IconButtonMenuScreen {
             return stackIn_3_0;
           }
           if (!param1.equals(this.field_m)) {
-            var3 = jha.field_g;
+            var3 = TileCaptureFlash.field_g;
             var4 = ((BitmapFont) ((Object) var3)).stringWidth(param1);
             var5 = 30 + var4;
             var6 = ((BitmapFont) ((Object) var3)).field_u << 1;
             var7 = new Sprite(var5, var6);
-            bu.a(0, var7);
+            ScoringTileFlash.a(0, var7);
             hp.a(var5, 0, (byte) 108, var6, StripedProgressWidget.field_A, 0);
             for (var8 = 0; var7.field_v.length > var8; var8++) {
               if (0 != var7.field_v[var8]) {

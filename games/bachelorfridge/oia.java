@@ -9,7 +9,7 @@ final class oia extends TileEffect {
     static long field_f;
     static String field_i;
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         int fieldTemp$0 = 0;
         int var3 = 0;
         int stackIn_11_0 = 0;
@@ -82,13 +82,13 @@ final class oia extends TileEffect {
         return false;
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
           this.field_g = (IntrusiveDeque) null;
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         BananarangAnimation.a(this.field_g, true, 65280, param2, param0, 10);
         if (param1 != 0) {
           oia.releaseStatics(85);

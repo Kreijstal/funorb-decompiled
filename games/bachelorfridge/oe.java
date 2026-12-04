@@ -71,7 +71,7 @@ final class oe implements so {
             return;
           }
           if (0 == var6_int) {
-            ew.a(param5, param0, -94, param1, param3);
+            NoEffectSpecialEvent.a(param5, param0, -94, param1, param3);
             return;
           }
           if (var6_int < 0) {

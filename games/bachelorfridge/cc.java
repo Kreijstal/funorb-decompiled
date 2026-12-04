@@ -223,11 +223,11 @@ final class cc {
             }
             var21 = stackIn_41_0;
             var22 = du.field_e[var15Lifetime1];
-            var23 = ew.field_s[var15Lifetime1];
+            var23 = NoEffectSpecialEvent.field_s[var15Lifetime1];
             var24 = du.field_e[var16];
-            var25 = ew.field_s[var16];
+            var25 = NoEffectSpecialEvent.field_s[var16];
             var26 = du.field_e[var17];
-            var27 = ew.field_s[var17];
+            var27 = NoEffectSpecialEvent.field_s[var17];
             if (var18 == var19 &&
               var19 == var20) {
               var28 = var54[var18];
@@ -283,7 +283,7 @@ final class cc {
     }
 
     final static void a(int param0, String param1, int param2, int param3, int param4, PlatformTaskDispatcher param5, int param6, int param7, int param8) {
-        nj.field_f = param4;
+        RisingTileIconEffect.field_f = param4;
         SnowAnimation.field_A = param1;
         ClearTileFlagEffect.field_j = param0;
         if (param2 != -1456477592) {
@@ -293,7 +293,7 @@ final class cc {
           ma.field_E = param6;
           CreaturePoseEffect.field_l = param5;
           bd.field_m = param8;
-          uea.field_i = param7;
+          ColoredTilePulseEffect.field_i = param7;
           DreamsAnimation.field_x = param3;
           HomingMissileAnimation.field_G = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           oea.field_q = new DiskCacheWorker(param5);

@@ -48,7 +48,7 @@ final class InsanoSauceEvent extends SpecialEvent {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         int var4 = 0;
         int[] var3 = null;
         RuntimeException var3_ref = null;
@@ -61,7 +61,7 @@ final class InsanoSauceEvent extends SpecialEvent {
         RuntimeException decompiledCaughtException = null;
         var6 = BachelorFridge.field_y;
         try {
-          super.a((byte) -63, param1);
+          super.writeEventData((byte) -63, param1);
           param1.writeByte(this.field_r, 0);
           param1.writeByte(this.field_s, 0);
           var7 = this.field_q;
@@ -213,7 +213,7 @@ final class InsanoSauceEvent extends SpecialEvent {
         super(param0, param1);
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         BattleCreature var3 = null;
         int var4 = 0;
         int var5 = 0;

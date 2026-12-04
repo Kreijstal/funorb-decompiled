@@ -54,7 +54,7 @@ final class mma {
               ColorRowCache.field_a = ArchiveSourceManager.field_e;
             }
             if (ArchiveSourceManager.field_e == ColorRowCache.field_a &&
-              CreatureEvent.b(1, 0)) {
+              CreatureEvent.pollIncomingBytes(1, 0)) {
               var6_int = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               if (var6_int != 0) {
                 dw.field_f = -1;
@@ -66,7 +66,7 @@ final class mma {
               BrickPatternOperator.field_m.position = 0;
             }
             if (ColorRowCache.field_a == mn.field_m &&
-              CreatureEvent.b(8, 0)) {
+              CreatureEvent.pollIncomingBytes(8, 0)) {
               IconButtonMenuScreen.field_j = BrickPatternOperator.field_m.readLong(-121);
               BrickPatternOperator.field_m.position = 0;
               TileEffectAnimation.a(param5, 0, uaa.field_f, param0, param3);
@@ -74,7 +74,7 @@ final class mma {
             }
             boolean decompiledFrameRemainder0 = true;
             if (ColorRowCache.field_a == DisplayMode.field_c &&
-              CreatureEvent.b(1, 0)) {
+              CreatureEvent.pollIncomingBytes(1, 0)) {
               var6_intLifetime1 = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               ij.field_m = null;
               BrickPatternOperator.field_m.position = 0;

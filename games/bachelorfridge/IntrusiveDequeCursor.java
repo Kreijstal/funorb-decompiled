@@ -57,17 +57,17 @@ final class IntrusiveDequeCursor {
         var3 = -DessertArenaTheme.field_g + var1;
         if (30000L < var3) {
           DessertArenaTheme.field_g = var1;
-          qla.field_f = 0;
+          RisingStatusIconEffect.field_f = 0;
           return true;
         }
         var5 = 3000;
-        if (qla.field_f >= 7) {
+        if (RisingStatusIconEffect.field_f >= 7) {
           var5 = 12000;
         } else {
-          if (qla.field_f >= 5) {
+          if (RisingStatusIconEffect.field_f >= 5) {
             var5 = 9000;
           } else {
-            if (qla.field_f >= 3) {
+            if (RisingStatusIconEffect.field_f >= 3) {
               var5 = 6000;
             }
           }
@@ -75,7 +75,7 @@ final class IntrusiveDequeCursor {
         if ((long)var5 >= var3) {
           return false;
         }
-        qla.field_f = qla.field_f + 1;
+        RisingStatusIconEffect.field_f = RisingStatusIconEffect.field_f + 1;
         DessertArenaTheme.field_g = var1;
         return true;
     }

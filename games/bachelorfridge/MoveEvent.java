@@ -10,7 +10,7 @@ final class MoveEvent extends CreatureEvent {
     int field_p;
     boolean field_t;
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         int var3_int = 0;
         try {
           var3_int = this.field_n << 3 | this.field_p;

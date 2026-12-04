@@ -178,11 +178,11 @@ abstract class ArchiveNetworkClient {
             if (var19 == 0) {
               if (stackIn_13_0) {
                 var12 = du.field_e[var9];
-                var13 = ew.field_s[var9];
+                var13 = NoEffectSpecialEvent.field_s[var9];
                 var14 = -var12 + du.field_e[var10];
                 var15 = -var12 + du.field_e[var11];
-                var16 = -var13 + ew.field_s[var10];
-                var17 = -var13 + ew.field_s[var11];
+                var16 = -var13 + NoEffectSpecialEvent.field_s[var10];
+                var17 = -var13 + NoEffectSpecialEvent.field_s[var11];
               }
               if (!stackIn_13_0 ||
                 !(-(var15 * var16) + var14 * var17 >= 0)) {

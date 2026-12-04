@@ -5,8 +5,8 @@ final class SleepEvent extends SpecialEvent {
     static String field_r;
     int field_q;
 
-    final void a(byte param0, PacketBuffer param1) {
-        super.a((byte) -20, param1);
+    final void writeEventData(byte param0, PacketBuffer param1) {
+        super.writeEventData((byte) -20, param1);
         if (param0 > -12) {
           return;
         }
@@ -42,9 +42,9 @@ final class SleepEvent extends SpecialEvent {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
-          this.a(param0, (byte) -2);
+          this.applySpecialEventUpdates(param0, (byte) -2);
           int var3_int = -5 % ((param1 - 12) / 35);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "mna.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -107,7 +107,7 @@ final class SleepEvent extends SpecialEvent {
         try {
           if (param1 != 106) {
             var6 = (PacketBuffer) null;
-            this.a((byte) 34, (PacketBuffer) null);
+            this.writeEventData((byte) 34, (PacketBuffer) null);
           }
           stackIn_3_0 = (int[][]) null;
           return stackIn_3_0;

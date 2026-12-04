@@ -9,7 +9,7 @@ class AttackEvent extends CreatureEvent {
     boolean field_n;
     IntrusiveDeque field_o;
 
-    void a(byte param0, PacketBuffer param1) {
+    void writeEventData(byte param0, PacketBuffer param1) {
         int var3_int = 0;
         EventEffect var4 = null;
         int var5 = 0;
@@ -207,7 +207,7 @@ class AttackEvent extends CreatureEvent {
         try {
           if (param1) {
             var9 = (PacketBuffer) null;
-            this.a((byte) 108, (PacketBuffer) null);
+            this.writeEventData((byte) 108, (PacketBuffer) null);
           }
           var10 = this.creature.resolveCreature(20, param0);
           if (var10.isDown(55)) {

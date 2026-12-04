@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nj extends TileEffect {
+final class RisingTileIconEffect extends TileEffect {
     private int field_h;
     static String field_i;
     static lda field_j;
     static int field_f;
     private int field_g;
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         int fieldTemp$0 = this.field_g + 1;
         this.field_g = this.field_g + 1;
         if (fieldTemp$0 >= 64) {
@@ -17,18 +17,18 @@ final class nj extends TileEffect {
         if (param0 >= 21) {
           return false;
         }
-        nj.releaseStatics(88);
+        RisingTileIconEffect.releaseStatics(88);
         return false;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         ve.field_m[-4 + this.field_h][(this.field_g >> 1) % 25].drawWithOpacity(-18 + param2 + 64, -this.field_g + param0 - 56, 256 - (this.field_g << 2));
         if (param1 != 0) {
-          this.a(-102, 107, -32);
+          this.drawTileEffectUnderlay(-102, 107, -32);
         }
     }
 
-    nj(BattleScreen param0, int param1, int param2, int param3) {
+    RisingTileIconEffect(BattleScreen param0, int param1, int param2, int param3) {
         super(param0, param1, param2);
         try {
           this.field_h = param3;
@@ -45,7 +45,7 @@ final class nj extends TileEffect {
         }
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
           field_i = (String) null;
         }

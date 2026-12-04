@@ -77,7 +77,7 @@ final class ShuffleEvent extends SpecialEvent {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         int var3_int = 0;
         PlaceCreatureEffect var4 = null;
         int var5 = 0;

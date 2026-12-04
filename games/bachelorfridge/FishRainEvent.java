@@ -8,7 +8,7 @@ final class FishRainEvent extends SpecialEvent {
     int[][] field_t;
     static volatile int field_u;
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -18,7 +18,7 @@ final class FishRainEvent extends SpecialEvent {
         RuntimeException var3 = null;
         var4 = BachelorFridge.field_y;
         try {
-          super.a((byte) -26, param1);
+          super.writeEventData((byte) -26, param1);
           param1.writeByte(this.field_q, 0);
           param1.writeByte(this.field_s, 0);
           for (var3_int = 0; var3_int < 6; var3_int++) {
@@ -50,9 +50,9 @@ final class FishRainEvent extends SpecialEvent {
         field_r = null;
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
-          this.a(param0, (byte) -2);
+          this.applySpecialEventUpdates(param0, (byte) -2);
           int var3_int = 64 / ((param1 - 12) / 35);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "tba.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

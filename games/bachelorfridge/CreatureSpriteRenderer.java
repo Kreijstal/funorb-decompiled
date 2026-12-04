@@ -821,7 +821,7 @@ final class CreatureSpriteRenderer {
         this.field_s = 0;
         this.initializePartAnchorOffsets(1);
         this.initializePartLayout((byte) -69);
-        jha.field_g.drawText("?", 0, jha.field_g.field_u, 16777215, 65793);
+        TileCaptureFlash.field_g.drawText("?", 0, TileCaptureFlash.field_g.field_u, 16777215, 65793);
         ProgressDialog.field_U.setAsRasterTarget((byte) 121);
         this.setAnimationSequence(false, 0, 1, true, -1);
     }

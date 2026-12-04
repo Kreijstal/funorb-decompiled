@@ -10,7 +10,7 @@ final class CranberrySpecial extends SpecialOrder {
         BattleCreature var4 = null;
         CranberryEvent var5 = null;
         gs var6 = null;
-        ew stackIn_4_0 = null;
+        NoEffectSpecialEvent stackIn_4_0 = null;
         CranberryEvent stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
@@ -30,7 +30,7 @@ final class CranberrySpecial extends SpecialOrder {
             stackIn_8_0 = var5;
             return (CreatureEvent) ((Object) stackIn_8_0);
           }
-          stackIn_4_0 = new ew(new CreatureRef(var3));
+          stackIn_4_0 = new NoEffectSpecialEvent(new CreatureRef(var3));
           return (CreatureEvent) ((Object) stackIn_4_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

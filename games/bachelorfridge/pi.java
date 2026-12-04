@@ -73,7 +73,7 @@ final class pi extends TileEffect {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         int var3 = 0;
         int stackIn_10_0 = 0;
         int stackIn_10_1 = 0;
@@ -195,9 +195,9 @@ final class pi extends TileEffect {
         }
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
-          this.b(57);
+          this.advanceTileEffect(57);
         }
     }
 
@@ -211,7 +211,7 @@ final class pi extends TileEffect {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         if (param1 != 0) {
           return;
         }

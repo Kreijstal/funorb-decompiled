@@ -92,7 +92,7 @@ class MoveDefinition {
           ReportAbusePanel.field_G = OhNoAnimation.field_w;
           if (param1 == 255) {
             stackIn_9_0 = 120;
-            stackIn_10_1 = !(13 <= fga.field_f);
+            stackIn_10_1 = !(13 <= FloatingTileNumberEffect.field_f);
             vo.field_d = ShieldAnimation.createAccountSuccessResultWithIntGuard(stackIn_9_0, stackIn_10_1);
             var6 = (String[]) null;
             ThresholdOperator.a((String[]) null, (byte) -38);

@@ -6,9 +6,9 @@ final class SuperSpeedEvent extends SpecialEvent {
     static String[] field_q;
     static boolean field_r;
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
-          this.a(param0, (byte) -2);
+          this.applySpecialEventUpdates(param0, (byte) -2);
           int var3_int = -128 % ((12 - param1) / 35);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "jl.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -67,7 +67,7 @@ final class SuperSpeedEvent extends SpecialEvent {
         try {
           if (param0 != 5) {
             var4 = (BattleState) null;
-            this.a((BattleState) null, -117);
+            this.applySpecialEvent((BattleState) null, -117);
           }
           stackIn_3_0 = new SuperSpeedAnimation(param1, this);
           return (AnimationNode) ((Object) stackIn_3_0);

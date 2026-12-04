@@ -112,17 +112,17 @@ final class ValidationStatusWidget extends LinkTextWidget {
           var13 = var19.field_o << 1;
           if (null == this.field_N) {
             this.field_N = new Sprite(var12, var13);
-            bu.a(0, this.field_N);
+            ScoringTileFlash.a(0, this.field_N);
           } else {
             if (this.field_N.field_q < var12) {
               this.field_N = new Sprite(var12, var13);
-              bu.a(0, this.field_N);
+              ScoringTileFlash.a(0, this.field_N);
             } else {
               if (var13 > this.field_N.field_p) {
                 this.field_N = new Sprite(var12, var13);
-                bu.a(0, this.field_N);
+                ScoringTileFlash.a(0, this.field_N);
               } else {
-                bu.a(0, this.field_N);
+                ScoringTileFlash.a(0, this.field_N);
                 SoftwareRasterizer.clear();
               }
             }
@@ -149,17 +149,17 @@ final class ValidationStatusWidget extends LinkTextWidget {
         var13Lifetime1 = var18.field_o << 1;
         if (null == this.field_N) {
           this.field_N = new Sprite(var12Lifetime1, var13Lifetime1);
-          bu.a(0, this.field_N);
+          ScoringTileFlash.a(0, this.field_N);
         } else {
           if (this.field_N.field_q < var12Lifetime1) {
             this.field_N = new Sprite(var12Lifetime1, var13Lifetime1);
-            bu.a(0, this.field_N);
+            ScoringTileFlash.a(0, this.field_N);
           } else {
             if (var13Lifetime1 > this.field_N.field_p) {
               this.field_N = new Sprite(var12Lifetime1, var13Lifetime1);
-              bu.a(0, this.field_N);
+              ScoringTileFlash.a(0, this.field_N);
             } else {
-              bu.a(0, this.field_N);
+              ScoringTileFlash.a(0, this.field_N);
               SoftwareRasterizer.clear();
             }
           }

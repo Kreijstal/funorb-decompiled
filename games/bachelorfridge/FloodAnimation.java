@@ -26,7 +26,7 @@ final class FloodAnimation extends EventAnimation {
         IntPoint var5 = this.field_v[fieldTemp$1];
         IntPoint var6 = var5;
         pi var3 = new pi(this.screen, var6.field_c, var6.field_a);
-        ((TileEffect) ((Object) var3)).a(0);
+        ((TileEffect) ((Object) var3)).attachTileEffect(0);
         this.screen.field_h.tiles[var5.field_c][var5.field_a].field_i = false;
         int var4 = 75 % ((71 - param0) / 47);
         this.screen.field_s.rebuildTerrainCornerMasks(82);
@@ -52,7 +52,7 @@ final class FloodAnimation extends EventAnimation {
         if (param0 != 19) {
           FloodAnimation.releaseStatics(92);
         }
-        this.field_x.a(this.screen.field_h, (byte) -2);
+        this.field_x.applySpecialEventUpdates(this.screen.field_h, (byte) -2);
     }
 
     FloodAnimation(BattleScreen param0, FloodEvent param1) {

@@ -19,7 +19,7 @@ final class TileEffectAnimation extends AnimationNode {
     final boolean isFinished(byte param0) {
         int var2 = 40 % ((71 - param0) / 47);
         if (0 == this.field_m) {
-          this.field_l.a(0);
+          this.field_l.attachTileEffect(0);
         }
         int fieldTemp$0 = this.field_m + 1;
         this.field_m = this.field_m + 1;

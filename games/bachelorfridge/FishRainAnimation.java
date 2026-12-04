@@ -106,7 +106,7 @@ final class FishRainAnimation extends EventAnimation {
               var5 >= 0 &&
               var8.height > var5) {
               var6 = new gf(this.screen, var4, var5);
-              ((TileEffect) ((Object) var6)).a(0);
+              ((TileEffect) ((Object) var6)).attachTileEffect(0);
             }
           }
           return;
@@ -121,7 +121,7 @@ final class FishRainAnimation extends EventAnimation {
             var5Lifetime1 >= 0 &&
             var8.height > var5Lifetime1) {
             var6Lifetime1 = new gf(this.screen, var4Lifetime1, var5Lifetime1);
-            ((TileEffect) ((Object) var6Lifetime1)).a(0);
+            ((TileEffect) ((Object) var6Lifetime1)).attachTileEffect(0);
           }
         }
     }

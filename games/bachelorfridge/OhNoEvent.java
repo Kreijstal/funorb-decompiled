@@ -122,7 +122,7 @@ final class OhNoEvent extends SpecialEvent {
         try {
           if (param0 != 5) {
             var4 = (BattleState) null;
-            this.a((BattleState) null, 123);
+            this.applySpecialEvent((BattleState) null, 123);
           }
           stackIn_3_0 = new OhNoAnimation(param1, this);
           return (AnimationNode) ((Object) stackIn_3_0);
@@ -192,7 +192,7 @@ final class OhNoEvent extends SpecialEvent {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
           this.creature.resolveCreature(91, param0);
           param0.setTerrain((byte) -85, 34, this.field_q, this.field_r);
@@ -202,8 +202,8 @@ final class OhNoEvent extends SpecialEvent {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
-        super.a((byte) -62, param1);
+    final void writeEventData(byte param0, PacketBuffer param1) {
+        super.writeEventData((byte) -62, param1);
         param1.writeByte(this.field_q, 0);
         if (param0 >= -12) {
           return;

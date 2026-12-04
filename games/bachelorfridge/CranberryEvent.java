@@ -16,7 +16,7 @@ final class CranberryEvent extends SpecialEvent {
         try {
           if (param0 != 5) {
             var4 = (BattleState) null;
-            this.a((BattleState) null, -23);
+            this.applySpecialEvent((BattleState) null, -23);
           }
           stackIn_3_0 = new CranberryAnimation(param1, this);
           return (AnimationNode) ((Object) stackIn_3_0);
@@ -43,9 +43,9 @@ final class CranberryEvent extends SpecialEvent {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         try {
-          super.a((byte) -124, param1);
+          super.writeEventData((byte) -124, param1);
           if (param0 > -12) {
             CranberryEvent.releaseStatics((byte) -104);
           }
@@ -80,9 +80,9 @@ final class CranberryEvent extends SpecialEvent {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
-          this.a(param0, (byte) -2);
+          this.applySpecialEventUpdates(param0, (byte) -2);
           int var3_int = 68 % ((12 - param1) / 35);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "rb.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

@@ -11,7 +11,7 @@ final class aca extends TileEffect {
     static int field_k;
     private IntrusiveDeque field_h;
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         int fieldTemp$2 = 0;
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
@@ -722,7 +722,7 @@ final class aca extends TileEffect {
         }
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         int var5 = 0;
         int var6 = 0;
         int var7 = BachelorFridge.field_y;
@@ -744,7 +744,7 @@ final class aca extends TileEffect {
         } while (var7 == 0);
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         if (param1 == 0) {
           return;
         }

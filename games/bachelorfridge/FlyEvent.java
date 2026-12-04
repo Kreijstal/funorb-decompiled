@@ -9,10 +9,10 @@ final class FlyEvent extends SpecialEvent {
     int field_q;
     static String field_t;
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
           int var3_int = -69 % ((param1 - 12) / 35);
-          this.a(param0, (byte) -2);
+          this.applySpecialEventUpdates(param0, (byte) -2);
           param0.setTerrain((byte) -64, this.field_q, this.field_s, this.field_u);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "cja.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -260,8 +260,8 @@ final class FlyEvent extends SpecialEvent {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
-        super.a((byte) -47, param1);
+    final void writeEventData(byte param0, PacketBuffer param1) {
+        super.writeEventData((byte) -47, param1);
         param1.writeByte(this.field_s, 0);
         param1.writeByte(this.field_u, 0);
         if (param0 > -12) {

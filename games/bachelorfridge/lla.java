@@ -16,16 +16,16 @@ final class lla extends pu {
     final static void a(boolean param0, byte param1, int param2) {
         int var4 = BachelorFridge.field_y;
         iea.field_d = new IntrusiveDeque();
-        cb.field_m = mka.a(8698113, 8698113, 8698113, (byte) -125, jha.field_g, 8698113, 10724259, 8698113);
+        cb.field_m = mka.a(8698113, 8698113, 8698113, (byte) -125, TileCaptureFlash.field_g, 8698113, 10724259, 8698113);
         cb.field_m.field_N = 1;
-        bu.field_j = mka.a(16700762, 16700762, 16700762, (byte) -119, jha.field_g, 16700762, 16777215, 16700762);
+        ScoringTileFlash.field_j = mka.a(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16777215, 16700762);
         if (param2 == 0) {
-          vu.field_p = mka.a(8698113, 8698113, 8698113, (byte) -119, jha.field_g, 8698113, 8698113, 8698113);
+          vu.field_p = mka.a(8698113, 8698113, 8698113, (byte) -119, TileCaptureFlash.field_g, 8698113, 8698113, 8698113);
           vu.field_p.field_N = 1;
           vu.field_p.field_A = AccountServiceResult.field_b;
           vu.field_p.field_eb = AccountServiceResult.field_b;
           vu.field_p.field_db = AccountServiceResult.field_b;
-          nla.field_b = mka.a(16700762, 16700762, 16700762, (byte) -119, jha.field_g, 16700762, 16700762, 16700762);
+          nla.field_b = mka.a(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16700762, 16700762);
           nla.field_b.field_A = RichTextLayout.field_g;
           nla.field_b.field_eb = RichTextLayout.field_g;
           if (param1 != 99) {
@@ -34,7 +34,7 @@ final class lla extends pu {
           nla.field_b.field_db = RichTextLayout.field_g;
           nla.field_b.field_N = 1;
           nha.field_e = new gba("scrollbar", vu.field_p, new Sprite(8, 8), new Sprite(8, 8), cb.field_m, vu.field_p, true);
-          ika.field_a = new gba("scrollbar", nla.field_b, new Sprite(8, 8), new Sprite(8, 8), bu.field_j, nla.field_b, true);
+          ika.field_a = new gba("scrollbar", nla.field_b, new Sprite(8, 8), new Sprite(8, 8), ScoringTileFlash.field_j, nla.field_b, true);
           mda.field_b = new UiComponent();
           qg.field_b = new UiComponent();
           dga.field_a = param2;
@@ -44,39 +44,39 @@ final class lla extends pu {
           MeshObject.a(-123);
           if (dga.field_a == 0) {
             mda.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, param1 ^ 31436, 400, 105, 350);
-            RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
+            RasterBuffer.field_d = new wl("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
             uaa.a(false);
             lf.a(114);
             qg.field_b.setBounds(507, 31407, 170, 442, 161);
-            ug.field_q = new wl("basket", qg.field_b, bu.field_j, ika.field_a);
+            ug.field_q = new wl("basket", qg.field_b, ScoringTileFlash.field_j, ika.field_a);
             ug.field_q.a(0, 161, false, 19, 122, 442, 170);
             return;
           }
           if (dga.field_a == 1) {
             mda.field_b.setBounds(400, 31407, 400, 105, 350);
-            RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
+            RasterBuffer.field_d = new wl("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
             uaa.a(false);
             lf.a(114);
             qg.field_b.setBounds(507, 31407, 170, 442, 161);
-            ug.field_q = new wl("basket", qg.field_b, bu.field_j, ika.field_a);
+            ug.field_q = new wl("basket", qg.field_b, ScoringTileFlash.field_j, ika.field_a);
             ug.field_q.a(0, 161, false, 19, 122, 442, 170);
             return;
           }
-          RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
+          RasterBuffer.field_d = new wl("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
           uaa.a(false);
           lf.a(114);
           qg.field_b.setBounds(507, 31407, 170, 442, 161);
-          ug.field_q = new wl("basket", qg.field_b, bu.field_j, ika.field_a);
+          ug.field_q = new wl("basket", qg.field_b, ScoringTileFlash.field_j, ika.field_a);
           ug.field_q.a(0, 161, false, 19, 122, 442, 170);
           return;
         }
         if (param2 == 1) {
-          vu.field_p = mka.a(13553358, 13558251, 13558251, (byte) -123, jha.field_g, 216853739, 2302755, 13553358);
+          vu.field_p = mka.a(13553358, 13558251, 13558251, (byte) -123, TileCaptureFlash.field_g, 216853739, 2302755, 13553358);
           vu.field_p.field_N = 1;
           vu.field_p.field_A = AccountServiceResult.field_b;
           vu.field_p.field_eb = AccountServiceResult.field_b;
           vu.field_p.field_db = AccountServiceResult.field_b;
-          nla.field_b = mka.a(16700762, 16700762, 16700762, (byte) -119, jha.field_g, 16700762, 16700762, 16700762);
+          nla.field_b = mka.a(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16700762, 16700762);
           nla.field_b.field_A = RichTextLayout.field_g;
           nla.field_b.field_eb = RichTextLayout.field_g;
           if (param1 != 99) {
@@ -85,7 +85,7 @@ final class lla extends pu {
           nla.field_b.field_db = RichTextLayout.field_g;
           nla.field_b.field_N = 1;
           nha.field_e = new gba("scrollbar", vu.field_p, new Sprite(8, 8), new Sprite(8, 8), cb.field_m, vu.field_p, true);
-          ika.field_a = new gba("scrollbar", nla.field_b, new Sprite(8, 8), new Sprite(8, 8), bu.field_j, nla.field_b, true);
+          ika.field_a = new gba("scrollbar", nla.field_b, new Sprite(8, 8), new Sprite(8, 8), ScoringTileFlash.field_j, nla.field_b, true);
           mda.field_b = new UiComponent();
           qg.field_b = new UiComponent();
           dga.field_a = param2;
@@ -95,29 +95,29 @@ final class lla extends pu {
           MeshObject.a(-123);
           if (dga.field_a == 0) {
             mda.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, param1 ^ 31436, 400, 105, 350);
-            RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
+            RasterBuffer.field_d = new wl("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
             uaa.a(false);
             lf.a(114);
             qg.field_b.setBounds(507, 31407, 170, 442, 161);
-            ug.field_q = new wl("basket", qg.field_b, bu.field_j, ika.field_a);
+            ug.field_q = new wl("basket", qg.field_b, ScoringTileFlash.field_j, ika.field_a);
             ug.field_q.a(0, 161, false, 19, 122, 442, 170);
             return;
           }
           if (dga.field_a == 1) {
             mda.field_b.setBounds(400, 31407, 400, 105, 350);
-            RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
+            RasterBuffer.field_d = new wl("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
             uaa.a(false);
             lf.a(114);
             qg.field_b.setBounds(507, 31407, 170, 442, 161);
-            ug.field_q = new wl("basket", qg.field_b, bu.field_j, ika.field_a);
+            ug.field_q = new wl("basket", qg.field_b, ScoringTileFlash.field_j, ika.field_a);
             ug.field_q.a(0, 161, false, 19, 122, 442, 170);
             return;
           }
-          RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
+          RasterBuffer.field_d = new wl("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
           uaa.a(false);
           lf.a(114);
           qg.field_b.setBounds(507, 31407, 170, 442, 161);
-          ug.field_q = new wl("basket", qg.field_b, bu.field_j, ika.field_a);
+          ug.field_q = new wl("basket", qg.field_b, ScoringTileFlash.field_j, ika.field_a);
           ug.field_q.a(0, 161, false, 19, 122, 442, 170);
           return;
         }
@@ -125,7 +125,7 @@ final class lla extends pu {
         vu.field_p.field_A = AccountServiceResult.field_b;
         vu.field_p.field_eb = AccountServiceResult.field_b;
         vu.field_p.field_db = AccountServiceResult.field_b;
-        nla.field_b = mka.a(16700762, 16700762, 16700762, (byte) -119, jha.field_g, 16700762, 16700762, 16700762);
+        nla.field_b = mka.a(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16700762, 16700762);
         nla.field_b.field_A = RichTextLayout.field_g;
         nla.field_b.field_eb = RichTextLayout.field_g;
         if (param1 != 99) {
@@ -134,7 +134,7 @@ final class lla extends pu {
         nla.field_b.field_db = RichTextLayout.field_g;
         nla.field_b.field_N = 1;
         nha.field_e = new gba("scrollbar", vu.field_p, new Sprite(8, 8), new Sprite(8, 8), cb.field_m, vu.field_p, true);
-        ika.field_a = new gba("scrollbar", nla.field_b, new Sprite(8, 8), new Sprite(8, 8), bu.field_j, nla.field_b, true);
+        ika.field_a = new gba("scrollbar", nla.field_b, new Sprite(8, 8), new Sprite(8, 8), ScoringTileFlash.field_j, nla.field_b, true);
         mda.field_b = new UiComponent();
         qg.field_b = new UiComponent();
         dga.field_a = param2;
@@ -144,29 +144,29 @@ final class lla extends pu {
         MeshObject.a(-123);
         if (dga.field_a == 0) {
           mda.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, param1 ^ 31436, 400, 105, 350);
-          RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
+          RasterBuffer.field_d = new wl("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
           uaa.a(false);
           lf.a(114);
           qg.field_b.setBounds(507, 31407, 170, 442, 161);
-          ug.field_q = new wl("basket", qg.field_b, bu.field_j, ika.field_a);
+          ug.field_q = new wl("basket", qg.field_b, ScoringTileFlash.field_j, ika.field_a);
           ug.field_q.a(0, 161, false, 19, 122, 442, 170);
           return;
         }
         if (dga.field_a != 1) {
-          RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
+          RasterBuffer.field_d = new wl("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
           uaa.a(false);
           lf.a(114);
           qg.field_b.setBounds(507, 31407, 170, 442, 161);
-          ug.field_q = new wl("basket", qg.field_b, bu.field_j, ika.field_a);
+          ug.field_q = new wl("basket", qg.field_b, ScoringTileFlash.field_j, ika.field_a);
           ug.field_q.a(0, 161, false, 19, 122, 442, 170);
           return;
         }
         mda.field_b.setBounds(400, 31407, 400, 105, 350);
-        RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
+        RasterBuffer.field_d = new wl("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
         uaa.a(false);
         lf.a(114);
         qg.field_b.setBounds(507, 31407, 170, 442, 161);
-        ug.field_q = new wl("basket", qg.field_b, bu.field_j, ika.field_a);
+        ug.field_q = new wl("basket", qg.field_b, ScoringTileFlash.field_j, ika.field_a);
         ug.field_q.a(0, 161, false, 19, 122, 442, 170);
     }
 

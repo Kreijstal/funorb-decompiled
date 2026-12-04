@@ -83,7 +83,7 @@ final class te extends TileEffect {
         return 0;
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         if (this.field_g == 60) {
           MusicPatchPcmStream.a(192, -1, 25);
         }
@@ -97,7 +97,7 @@ final class te extends TileEffect {
         if (param0 > 21) {
           return false;
         }
-        this.b(1);
+        this.advanceTileEffect(1);
         return false;
     }
 
@@ -109,7 +109,7 @@ final class te extends TileEffect {
         return dfa.field_b - StatusEffectInfo.field_a;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         IndexedSprite var5 = null;
         int var6 = 0;
         int var7 = 0;
@@ -142,7 +142,7 @@ final class te extends TileEffect {
         }
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
           te.c((byte) 59);
         }

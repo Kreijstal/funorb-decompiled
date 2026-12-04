@@ -65,7 +65,7 @@ final class PizzaPartyEvent extends SpecialEvent {
         try {
           if (param0 != 5) {
             var4 = (PacketBuffer) null;
-            this.a((byte) 60, (PacketBuffer) null);
+            this.writeEventData((byte) 60, (PacketBuffer) null);
           }
           stackIn_3_0 = new PizzaPartyAnimation(param1, this);
           return (AnimationNode) ((Object) stackIn_3_0);
@@ -83,7 +83,7 @@ final class PizzaPartyEvent extends SpecialEvent {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -93,7 +93,7 @@ final class PizzaPartyEvent extends SpecialEvent {
         RuntimeException var3 = null;
         var4 = BachelorFridge.field_y;
         try {
-          super.a((byte) -86, param1);
+          super.writeEventData((byte) -86, param1);
           if (param0 > -12) {
             this.d(-70);
           }
@@ -120,7 +120,7 @@ final class PizzaPartyEvent extends SpecialEvent {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         int var3_int = 0;
         int var4 = 0;
         IntPoint var5 = null;
@@ -135,7 +135,7 @@ final class PizzaPartyEvent extends SpecialEvent {
         RuntimeException var3 = null;
         var7 = BachelorFridge.field_y;
         try {
-          this.a(param0, (byte) -2);
+          this.applySpecialEventUpdates(param0, (byte) -2);
           param0.setTerrainAtTilePositions(this.field_u, this.field_s, 38, (byte) -36);
           var4 = 60 / ((12 - param1) / 35);
           for (var3_int = 0; this.field_u > var3_int; var3_int++) {

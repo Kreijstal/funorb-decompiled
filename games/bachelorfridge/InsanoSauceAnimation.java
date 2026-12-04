@@ -95,7 +95,7 @@ final class InsanoSauceAnimation extends EventAnimation {
     private final void e(int param0) {
         int var12 = 0;
         int var13 = 0;
-        uea discarded$0 = null;
+        ColoredTilePulseEffect discarded$0 = null;
         BattleState var3;
         BattleCreature var4;
         int var6;
@@ -134,7 +134,7 @@ final class InsanoSauceAnimation extends EventAnimation {
                 var3.width > var14 &&
                 0 <= var15 &&
                 var3.height > var15) {
-                discarded$0 = new uea(this.screen, var14, var15, gma.field_e[var18_ref.field_q].field_a);
+                discarded$0 = new ColoredTilePulseEffect(this.screen, var14, var15, gma.field_e[var18_ref.field_q].field_a);
               }
             }
           }

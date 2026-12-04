@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qla extends TileEffect {
+final class RisingStatusIconEffect extends TileEffect {
     static Sprite[] field_g;
     static int field_f;
     private int field_i;
@@ -43,7 +43,7 @@ final class qla extends TileEffect {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         int fieldTemp$0 = 0;
         if (param0 >= 21) {
           fieldTemp$0 = this.field_i + 1;
@@ -51,7 +51,7 @@ final class qla extends TileEffect {
           return fieldTemp$0 < 64 ? false : true;
         }
         BitmapFont var3 = (BitmapFont) null;
-        qla.a(96, -29, 54, -43, 95, 72, 56, (BitmapFont) null, -23, -63, 97, 106, -33);
+        RisingStatusIconEffect.a(96, -29, 54, -43, 95, 72, 56, (BitmapFont) null, -23, -63, 97, 106, -33);
         int fieldTemp$1 = this.field_i + 1;
         this.field_i = this.field_i + 1;
         if (fieldTemp$1 >= 64) {
@@ -60,7 +60,7 @@ final class qla extends TileEffect {
         return false;
     }
 
-    qla(BattleScreen param0, int param1, int param2, int param3) {
+    RisingStatusIconEffect(BattleScreen param0, int param1, int param2, int param3) {
         super(param0, param1, param2);
         try {
           this.field_h = param3;
@@ -69,10 +69,10 @@ final class qla extends TileEffect {
         }
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         ResizableModalDialog.field_M[this.field_h].drawScaledAlpha(-24 + (param2 + 64), -this.field_i - 24 + param0 - 32, ResizableModalDialog.field_M[this.field_h].field_q << 1, ResizableModalDialog.field_M[this.field_h].field_p << 1, 256 - (this.field_i << 2));
         if (!param1) {
-          this.a(43, 82, 108);
+          this.drawTileEffectUnderlay(43, 82, 108);
         }
     }
 
@@ -85,9 +85,9 @@ final class qla extends TileEffect {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         if (param1 != 0) {
-          this.a(-97, false, -128);
+          this.drawTileEffectOverlay(-97, false, -128);
         }
     }
 

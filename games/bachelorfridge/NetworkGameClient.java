@@ -306,11 +306,11 @@ abstract class NetworkGameClient extends GameAppletShell {
           MassPoisonSpecial.field_p = LobbyPlayerEntry.field_Ab;
           SauceOfFlameAnimation.a(vs.field_c, -12472, FullscreenStatusDialog.field_T, Bzip2State.field_B, fi.field_n);
           if (FloodSpecial.field_p ||
-            nj.field_i != null) {
+            RisingTileIconEffect.field_i != null) {
             stackIn_103_0 = -6;
             stackIn_104_1 = !(FloodSpecial.field_p);
             stackIn_107_2 = !(FloodSpecial.field_p);
-            vma.showLoginDialogWithIntGuard(stackIn_103_0, stackIn_104_1, stackIn_107_2, nj.field_i);
+            vma.showLoginDialogWithIntGuard(stackIn_103_0, stackIn_104_1, stackIn_107_2, RisingTileIconEffect.field_i);
           }
           if (vla.field_s) {
             SuperSpeedAllAnimation.e((byte) 88);

@@ -985,7 +985,7 @@ class GameMenuScreen {
               if (this.field_e.isRightKey((byte) -73) &&
                 256 > b.field_u) {
                 var5 = 1;
-                CreatureEvent.c((byte) 62);
+                CreatureEvent.increaseSoundEffectsVolume((byte) 62);
               }
               if (var5 == 0) {
                 break regionExit2;

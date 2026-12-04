@@ -112,7 +112,7 @@ final class FridgeScreen {
     }
 
     private final void createFridgeNavigationButtons(int param0) {
-        UiComponent var2 = mka.a(13558251, 13558251, 13558251, (byte) -119, jha.field_g, 13558251, 1118481, 13558251);
+        UiComponent var2 = mka.a(13558251, 13558251, 13558251, (byte) -119, TileCaptureFlash.field_g, 13558251, 1118481, 13558251);
         if (param0 <= 40) {
           return;
         }
@@ -457,10 +457,10 @@ final class FridgeScreen {
         }
         this.field_b = String.valueOf(50);
         this.field_b = this.field_b + ":: ";
-        if (this.field_d < jha.field_g.stringWidth(this.field_b)) {
+        if (this.field_d < TileCaptureFlash.field_g.stringWidth(this.field_b)) {
           this.field_d = this.field_d + 1;
         } else {
-          this.field_d = -jha.field_g.stringWidth(this.field_b);
+          this.field_d = -TileCaptureFlash.field_g.stringWidth(this.field_b);
         }
     }
 

@@ -137,7 +137,7 @@ final class BattleResultsMenu extends GameMenuScreen {
 
     public BattleResultsMenu() {
         super(3);
-        this.field_g = (BitmapFont) ((Object) jha.field_g);
+        this.field_g = (BitmapFont) ((Object) TileCaptureFlash.field_g);
     }
 
     private final Sprite getResultsButtonIcon(int param0, byte param1) {

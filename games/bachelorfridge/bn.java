@@ -17,7 +17,7 @@ final class bn extends TileEffect {
         }
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
           field_h = (IndexedSprite) null;
         }
@@ -84,9 +84,9 @@ final class bn extends TileEffect {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         if (param1 != 0) {
-          this.a(34, true, 68);
+          this.drawTileEffectOverlay(34, true, 68);
         }
         rea.a(this.field_g, 65280, param2, (byte) 118, 10, param0);
     }
@@ -122,7 +122,7 @@ final class bn extends TileEffect {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         int var2 = 0;
         int var3;
         int var4;

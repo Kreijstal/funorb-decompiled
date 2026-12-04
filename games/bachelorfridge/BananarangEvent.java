@@ -9,9 +9,9 @@ final class BananarangEvent extends SpecialEvent {
     int field_r;
     static int field_u;
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         try {
-          super.a((byte) -98, param1);
+          super.writeEventData((byte) -98, param1);
           param1.writeByte(this.field_r, 0);
           if (param0 > -12) {
             field_s = (FridgeCreature) null;
@@ -76,10 +76,10 @@ final class BananarangEvent extends SpecialEvent {
         field_q = (byte[][]) null;
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
           int var3_int = -54 % ((param1 - 12) / 35);
-          this.a(param0, (byte) -2);
+          this.applySpecialEventUpdates(param0, (byte) -2);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "rn.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

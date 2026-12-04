@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ew extends SpecialEvent {
+final class NoEffectSpecialEvent extends SpecialEvent {
     static int[] field_s;
     static IndexedSprite field_q;
     static Sprite field_r;
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         try {
           if (param0 > -12) {
             CharSequence var4 = (CharSequence) null;
-            ew.a((byte) 95, (CharSequence) null);
+            NoEffectSpecialEvent.a((byte) 95, (CharSequence) null);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ew.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -107,7 +107,7 @@ final class ew extends SpecialEvent {
                       }
                       try {
                         if (param1 != 25969) {
-                          ew.releaseStatics(35);
+                          NoEffectSpecialEvent.releaseStatics(35);
                         }
                         stackIn_41_0 = new java.net.URL(param0, var7.toString());
                         return stackIn_41_0;
@@ -155,7 +155,7 @@ final class ew extends SpecialEvent {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
           int var3_int = 113 / ((param1 - 12) / 35);
         } catch (RuntimeException runtimeException) {
@@ -163,7 +163,7 @@ final class ew extends SpecialEvent {
         }
     }
 
-    ew(PacketBuffer param0) {
+    NoEffectSpecialEvent(PacketBuffer param0) {
         super(param0);
     }
 
@@ -226,7 +226,7 @@ final class ew extends SpecialEvent {
         try {
           if (param0 != 5) {
             var4 = (BattleState) null;
-            this.a((BattleState) null, 89);
+            this.applySpecialEvent((BattleState) null, 89);
           }
           stackIn_3_0 = new ra(param1, this);
           return (AnimationNode) ((Object) stackIn_3_0);
@@ -302,13 +302,13 @@ final class ew extends SpecialEvent {
           field_r = null;
           return;
         }
-        ew.a(34, -45, 26, 51, -47);
+        NoEffectSpecialEvent.a(34, -45, 26, 51, -47);
         field_q = null;
         field_s = null;
         field_r = null;
     }
 
-    ew(CreatureRef param0) {
+    NoEffectSpecialEvent(CreatureRef param0) {
         super(1023, param0);
     }
 

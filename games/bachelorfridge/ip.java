@@ -9,7 +9,7 @@ final class ip extends TileEffect {
         super(param0, param1, param2);
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         int var4 = this.field_g * (int)((double)param0 / 30.0);
         if (param1 == 0) {
           HuffmanCodec.field_a.drawScaled((-this.field_g + 30 << 1) + param2, var4, 128 - (30 - this.field_g << 1), 64);
@@ -19,9 +19,9 @@ final class ip extends TileEffect {
         HuffmanCodec.field_a.drawScaled((-this.field_g + 30 << 1) + param2, var4, 128 - (30 - this.field_g << 1), 64);
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
-          this.a(-90, true, -97);
+          this.drawTileEffectOverlay(-90, true, -97);
         }
     }
 
@@ -100,7 +100,7 @@ final class ip extends TileEffect {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         if (0 == this.field_g) {
           MartyrAnimation.a(69, (byte) -91);
         }
@@ -112,7 +112,7 @@ final class ip extends TileEffect {
         if (param0 > 21) {
           return false;
         }
-        this.a(-86, -98, -122);
+        this.drawTileEffectUnderlay(-86, -98, -122);
         return false;
     }
 
@@ -133,7 +133,7 @@ final class ip extends TileEffect {
           return;
         }
         if (-3 == var2) {
-          ala.a(26219, eda.field_i);
+          ala.a(26219, TileSpriteRevealEffect.field_i);
           return;
         }
         if (var2 != -2) {

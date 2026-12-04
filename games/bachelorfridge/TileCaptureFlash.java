@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jha extends TileEffect {
+final class TileCaptureFlash extends TileEffect {
     private Sprite field_h;
     static BinaryBitmapFont field_g;
     private int field_k;
@@ -18,13 +18,13 @@ final class jha extends TileEffect {
         field_i = null;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         int var4 = (int)(128.0 * (1.0 - Math.cos(3.141592653589793 * (double)this.field_f / 32.0)));
-        super.a(param0, param1 + param1, param2);
+        super.drawTileEffectUnderlay(param0, param1 + param1, param2);
         this.field_h.drawWithOpacity(param2, param0, var4);
     }
 
-    jha(BattleScreen param0, int param1, int param2, int param3) {
+    TileCaptureFlash(BattleScreen param0, int param1, int param2, int param3) {
         super(param0, param1, param2);
         Sprite var5 = null;
         try {
@@ -32,7 +32,7 @@ final class jha extends TileEffect {
           this.field_k = param3;
           var5 = param0.field_s.field_p;
           this.field_h = new Sprite(var5.field_q, var5.field_p);
-          bu.a(0, this.field_h);
+          ScoringTileFlash.a(0, this.field_h);
           var5.drawGrayRampTinted(0, 0, 16777215);
           db.b(73);
         } catch (RuntimeException runtimeException) {
@@ -77,13 +77,13 @@ final class jha extends TileEffect {
         return ScavengerSpecial.c(0);
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
           this.field_h = (Sprite) null;
         }
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         int fieldTemp$1 = 0;
         int var3 = 0;
         int[][] var2;

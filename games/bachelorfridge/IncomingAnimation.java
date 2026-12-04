@@ -95,7 +95,7 @@ final class IncomingAnimation extends EventAnimation {
         }
         if (this.field_w == dba.field_a) {
           this.field_x = new qn(this.screen, this.field_E.field_s, this.field_E.field_r);
-          this.field_x.a(0);
+          this.field_x.attachTileEffect(0);
           this.field_y = new ActorAnimation(this.screen, this.field_E.field_s, this.field_E.field_r);
           this.addChild(27799, this.field_y);
           this.field_w = bia.field_i;
@@ -202,11 +202,11 @@ final class IncomingAnimation extends EventAnimation {
               var12 = stackIn_21_0 + stackIn_24_1;
               if (param0 == var12) {
                 if (var12 != 0) {
-                  var13 = new uea(this.screen, var10, var11, var7);
+                  var13 = new ColoredTilePulseEffect(this.screen, var10, var11, var7);
                 } else {
                   var13 = new dw(this.screen, var10, var11);
                 }
-                ((TileEffect) (var13)).a(0);
+                ((TileEffect) (var13)).attachTileEffect(0);
                 this.a(var10, var11, var6, 0);
               }
             }

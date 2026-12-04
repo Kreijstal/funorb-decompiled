@@ -128,7 +128,7 @@ final class FishRainSpecial extends SpecialOrder {
             FlySpecial.field_p[var2_int].draw(77 * var2_int + 36, 91);
           }
           RasterBuffer.field_d.drawComponentTree(true, 7802);
-          jha.field_g.drawText(SnowEvent.field_t, 22, 146, 16370176, -1);
+          TileCaptureFlash.field_g.drawText(SnowEvent.field_t, 22, 146, 16370176, -1);
           WidgetWrapper.field_z.drawText(SnowEvent.field_t, 22, 146, 65793, -1);
           if (mg.field_m.field_a >= ArenaBasicsTutorialLesson.field_n) {
             fba.field_a.draw(48 + IntrusiveNode.field_a.field_kb, 4 + IntrusiveNode.field_a.field_rb);
@@ -137,9 +137,9 @@ final class FishRainSpecial extends SpecialOrder {
             }
           } else {
             WidgetWrapper.field_z.drawCentred(GasCloudSpecial.field_r, IntrusiveNode.field_a.field_kb + (IntrusiveNode.field_a.field_sb >> 1), 4 + IntrusiveNode.field_a.field_rb + (IntrusiveNode.field_a.field_p >> 1), 16204, -1);
-            jha.field_g.drawCentred(GasCloudSpecial.field_r, IntrusiveNode.field_a.field_kb + (IntrusiveNode.field_a.field_sb >> 1), 4 + ((IntrusiveNode.field_a.field_p >> 1) + IntrusiveNode.field_a.field_rb), 16777215, -1);
+            TileCaptureFlash.field_g.drawCentred(GasCloudSpecial.field_r, IntrusiveNode.field_a.field_kb + (IntrusiveNode.field_a.field_sb >> 1), 4 + ((IntrusiveNode.field_a.field_p >> 1) + IntrusiveNode.field_a.field_rb), 16777215, -1);
           }
-          stackIn_15_0 = jha.field_g;
+          stackIn_15_0 = TileCaptureFlash.field_g;
           stackIn_15_1 = ow.field_n;
           stackIn_15_2 = 530;
           stackIn_15_3 = 446;
@@ -155,22 +155,22 @@ final class FishRainSpecial extends SpecialOrder {
             SoftwareRasterizer.setClip(ug.field_q.field_kb, ug.field_q.field_rb, ug.field_q.field_sb + ug.field_q.field_kb, ug.field_q.field_p + ug.field_q.field_rb);
             var2 = (kr) (qg.field_b.children.beginForward((byte) 90));
             while (var2 != null) {
-              jha.field_g.drawText(Integer.toString(var2.field_yb.field_g), ug.field_q.field_kb - (-var2.field_kb - 28), qg.field_b.field_rb + 32 + (ug.field_q.field_rb + var2.field_rb), 16777215, -1);
+              TileCaptureFlash.field_g.drawText(Integer.toString(var2.field_yb.field_g), ug.field_q.field_kb - (-var2.field_kb - 28), qg.field_b.field_rb + 32 + (ug.field_q.field_rb + var2.field_rb), 16777215, -1);
               WidgetWrapper.field_z.drawText(Integer.toString(var2.field_yb.field_g), 28 + var2.field_kb + ug.field_q.field_kb, qg.field_b.field_rb + (32 + (var2.field_rb + ug.field_q.field_rb)), 65793, -1);
               var2 = (kr) (qg.field_b.children.nextForward(0));
             }
             SoftwareRasterizer.resetClip();
           }
-          jha.field_g.drawText(AgeValidator.field_g, 452, 306, 65793, -1);
+          TileCaptureFlash.field_g.drawText(AgeValidator.field_g, 452, 306, 65793, -1);
           var4 = lga.substituteIndexedPlaceholders(true, new String[]{ti.a((byte) -118, 2, (long)ArenaBasicsTutorialLesson.field_n, SetMoveSlotCooldownEffect.field_k, true)}, vla.field_u);
-          jha.field_g.drawRightAligned(var4, 600, 306, 16699649, -1);
+          TileCaptureFlash.field_g.drawRightAligned(var4, 600, 306, 16699649, -1);
           WidgetWrapper.field_z.drawRightAligned(var4, 600, 306, 65793, -1);
-          jha.field_g.drawText(GameMenuScreen.field_c, 452, 400, 65793, -1);
+          TileCaptureFlash.field_g.drawText(GameMenuScreen.field_c, 452, 400, 65793, -1);
           if (param1 != 36) {
             field_q = (String) null;
           }
           var5 = lga.substituteIndexedPlaceholders(true, new String[]{ti.a((byte) -120, 2, (long)mg.field_m.field_a, SetMoveSlotCooldownEffect.field_k, true)}, vla.field_u);
-          jha.field_g.drawRightAligned(var5, 600, 400, 16699649, -1);
+          TileCaptureFlash.field_g.drawRightAligned(var5, 600, 400, 16699649, -1);
           WidgetWrapper.field_z.drawRightAligned(var5, 600, 400, 65793, -1);
           ClamsAnimation.field_y.draw(412, 161);
           DefaultWidgetRenderer.field_b.draw(412, 441);

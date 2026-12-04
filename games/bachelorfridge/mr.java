@@ -25,7 +25,7 @@ final class mr extends TileEffect {
         field_h = null;
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         int stackIn_5_0 = 0;
         int stackIn_10_0 = 0;
         int var4;
@@ -67,7 +67,7 @@ final class mr extends TileEffect {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         int fieldTemp$0 = this.field_g + 1;
         this.field_g = this.field_g + 1;
         if (fieldTemp$0 >= 65) {

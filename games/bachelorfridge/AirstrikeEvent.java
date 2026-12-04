@@ -152,7 +152,7 @@ final class AirstrikeEvent extends SpecialEvent {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -162,7 +162,7 @@ final class AirstrikeEvent extends SpecialEvent {
         RuntimeException var3 = null;
         var4 = BachelorFridge.field_y;
         try {
-          super.a((byte) -82, param1);
+          super.writeEventData((byte) -82, param1);
           param1.writeByte(this.field_v, 0);
           param1.writeByte(this.field_r, 0);
           param1.writeByte(this.field_u, 0);
@@ -232,10 +232,10 @@ final class AirstrikeEvent extends SpecialEvent {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
           int var3_int = -53 / ((param1 - 12) / 35);
-          this.a(param0, (byte) -2);
+          this.applySpecialEventUpdates(param0, (byte) -2);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "tla.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

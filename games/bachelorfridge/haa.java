@@ -5,7 +5,7 @@ final class haa extends TileEffect {
     private int field_g;
     private boolean field_f;
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         if (20 == this.field_g) {
           MusicPatchPcmStream.a(48, -1, 41);
         }
@@ -23,13 +23,13 @@ final class haa extends TileEffect {
         return false;
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
           this.field_g = -66;
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         if (param1 != 0) {
           return;
         }

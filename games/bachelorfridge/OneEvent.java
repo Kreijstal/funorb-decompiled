@@ -90,9 +90,9 @@ final class OneEvent extends SpecialEvent {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         try {
-          super.a((byte) -41, param1);
+          super.writeEventData((byte) -41, param1);
           if (param0 >= -12) {
             field_q = 10;
           }
@@ -101,10 +101,10 @@ final class OneEvent extends SpecialEvent {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
           int var3_int = -99 % ((12 - param1) / 35);
-          this.a(param0, (byte) -2);
+          this.applySpecialEventUpdates(param0, (byte) -2);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ct.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

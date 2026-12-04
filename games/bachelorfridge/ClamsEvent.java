@@ -80,7 +80,7 @@ final class ClamsEvent extends SpecialEvent {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -90,7 +90,7 @@ final class ClamsEvent extends SpecialEvent {
         RuntimeException var3 = null;
         var4 = BachelorFridge.field_y;
         try {
-          super.a((byte) -126, param1);
+          super.writeEventData((byte) -126, param1);
           param1.writeByte(this.field_q, 0);
           param1.writeByte(this.field_t, 0);
           param1.writeByte(this.field_r.length, 0);
@@ -215,7 +215,7 @@ final class ClamsEvent extends SpecialEvent {
             SoftwareRasterizer.drawVerticalLine(var3 + var6, var4, var2, var7 << 16 | var8 << 8);
           }
           if (PizzaPartyAnimation.field_v != null) {
-            jha.field_g.drawCentred(PizzaPartyAnimation.field_v, 320, var4 - 20, 3826700, -1);
+            TileCaptureFlash.field_g.drawCentred(PizzaPartyAnimation.field_v, 320, var4 - 20, 3826700, -1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -242,9 +242,9 @@ final class ClamsEvent extends SpecialEvent {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
-          this.a(param0, (byte) -2);
+          this.applySpecialEventUpdates(param0, (byte) -2);
           param0.setTerrainAtTileCoordinates(this.field_r, (byte) 25, this.field_r.length, 37, this.field_q, this.field_t);
           int var3_int = -52 / ((param1 - 12) / 35);
         } catch (RuntimeException runtimeException) {

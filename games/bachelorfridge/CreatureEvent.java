@@ -17,7 +17,7 @@ abstract class CreatureEvent extends BattleUpdate {
         field_m = null;
     }
 
-    void a(byte param0, PacketBuffer param1) {
+    void writeEventData(byte param0, PacketBuffer param1) {
         try {
           if (param0 > -12) {
             uha var4 = (uha) null;
@@ -35,13 +35,13 @@ abstract class CreatureEvent extends BattleUpdate {
           if (param1 != -9) {
             this.moveId = -23;
           }
-          this.a((byte) -54, param0);
+          this.writeEventData((byte) -54, param0);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ii.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final static void c(byte param0) {
+    final static void increaseSoundEffectsVolume(byte param0) {
         if (param0 != 62) {
           return;
         }
@@ -53,7 +53,7 @@ abstract class CreatureEvent extends BattleUpdate {
         di.a(true, -var1 + 32 + b.field_u);
     }
 
-    final static boolean b(int param0, int param1) {
+    final static boolean pollIncomingBytes(int param0, int param1) {
         try {
           int var2_int = 0;
           IOException var2 = null;

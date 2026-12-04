@@ -39,7 +39,7 @@ final class BuffVendorEvent extends SpecialEvent {
         super(param0, param1);
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
           this.creature.resolveCreature(107, param0);
           this.field_p = !param0.isTileFree(this.field_r, this.field_u, -11066) ? true : false;
@@ -64,9 +64,9 @@ final class BuffVendorEvent extends SpecialEvent {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         try {
-          super.a((byte) -38, param1);
+          super.writeEventData((byte) -38, param1);
           param1.writeByte(this.field_r, 0);
           param1.writeByte(this.field_u, 0);
           if (param0 > -12) {

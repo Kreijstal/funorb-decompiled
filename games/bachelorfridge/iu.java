@@ -272,12 +272,12 @@ final class iu extends AnimationNode {
     final static void d(int param0) {
         mda.field_b.setBounds(100 * FridgeCreature.field_q[BananarangAnimation.field_Q].field_d, 31407, 400, 105, 350);
         if (param0 > 6) {
-          RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
+          RasterBuffer.field_d = new wl("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
           RasterBuffer.field_d.a(0, 155, false, 19, 298, 20, 406);
           return;
         }
         field_l = (String) null;
-        RasterBuffer.field_d = new wl("foodlist", mda.field_b, bu.field_j, nha.field_e);
+        RasterBuffer.field_d = new wl("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
         RasterBuffer.field_d.a(0, 155, false, 19, 298, 20, 406);
     }
 

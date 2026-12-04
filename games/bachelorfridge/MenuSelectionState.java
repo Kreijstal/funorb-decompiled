@@ -43,7 +43,7 @@ final class MenuSelectionState {
             qw.field_b.drawComponentTree(param0, 7802);
           }
         } else {
-          if (!eda.field_j) {
+          if (!TileSpriteRevealEffect.field_j) {
             if (ld.field_p > 0) {
               if (w.field_e) {
                 SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);

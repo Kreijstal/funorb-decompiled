@@ -28,7 +28,7 @@ final class LevitateSpecial extends SpecialOrder {
         LevitateEvent var5 = null;
         BattleCreature var6 = null;
         BattleCreature var7 = null;
-        ew stackIn_4_0 = null;
+        NoEffectSpecialEvent stackIn_4_0 = null;
         LevitateEvent stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
@@ -52,7 +52,7 @@ final class LevitateSpecial extends SpecialOrder {
             stackIn_12_0 = var5;
             return (CreatureEvent) ((Object) stackIn_12_0);
           }
-          stackIn_4_0 = new ew(new CreatureRef(var7));
+          stackIn_4_0 = new NoEffectSpecialEvent(new CreatureRef(var7));
           return (CreatureEvent) ((Object) stackIn_4_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

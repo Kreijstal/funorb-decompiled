@@ -8,7 +8,7 @@ final class ffa extends TileEffect {
     private CranberryEvent field_f;
     static String field_h;
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int fieldTemp$2 = 0;
@@ -206,7 +206,7 @@ final class ffa extends TileEffect {
         }
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         int var4 = (400 + (-(this.field_g * 655360) + 52428800 >> 16)) * this.field_g / 80;
         if (param1) {
           DelegatingCanvas.field_c.drawWithOpacity(param2, param0 + (-var4 - 64), 192);
@@ -224,9 +224,9 @@ final class ffa extends TileEffect {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         if (param1 != 0) {
-          this.a(-61, 93, 65);
+          this.drawTileEffectUnderlay(-61, 93, 65);
         }
     }
 

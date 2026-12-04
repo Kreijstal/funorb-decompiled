@@ -19,7 +19,7 @@ final class lv extends iha {
         for (var4 = 0; var4 < var8.length; var4++) {
           var5 = var8[var4];
           var6 = new mw(this.field_o, var5.field_c, var5.field_a);
-          ((TileEffect) ((Object) var6)).a(0);
+          ((TileEffect) ((Object) var6)).attachTileEffect(0);
           this.field_o.field_h.tiles[var5.field_c][var5.field_a].field_j = 2;
         }
         return true;

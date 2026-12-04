@@ -56,7 +56,7 @@ final class DiveBomberAnimation extends EventAnimation {
         }
         this.field_v.d((byte) 27);
         gv var3 = new gv(this.screen, var2.tileX, var2.tileY);
-        ((TileEffect) ((Object) var3)).a(0);
+        ((TileEffect) ((Object) var3)).attachTileEffect(0);
     }
 
     final static int a(int param0, Random param1, int param2) {

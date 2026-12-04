@@ -36,10 +36,10 @@ final class SauceOfFlameEvent extends SpecialEvent {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
           int var3_int = -26 % ((param1 - 12) / 35);
-          this.a(param0, (byte) -2);
+          this.applySpecialEventUpdates(param0, (byte) -2);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ica.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -148,9 +148,9 @@ final class SauceOfFlameEvent extends SpecialEvent {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         try {
-          super.a((byte) -106, param1);
+          super.writeEventData((byte) -106, param1);
           if (param0 > -12) {
             BattleScreen var4 = (BattleScreen) null;
             this.createAnimation(106, (BattleScreen) null);

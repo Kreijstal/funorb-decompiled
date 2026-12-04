@@ -242,9 +242,9 @@ final class hba extends AttackEvent {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         try {
-          super.a((byte) -38, param1);
+          super.writeEventData((byte) -38, param1);
           if (!this.field_n) {
             param1.writeByte(this.field_t ? 128 : 0, 0);
           }

@@ -103,11 +103,11 @@ final class kf {
           }
           if (cp.field_d != 2) {
             if (var3 == 0) {
-              return ew.a(fl.field_p, w.field_g, cp.field_d, false, dda.field_l);
+              return NoEffectSpecialEvent.a(fl.field_p, w.field_g, cp.field_d, false, dda.field_l);
             }
             return false;
           }
-          return ew.a(fl.field_p, w.field_g, cp.field_d, false, dda.field_l);
+          return NoEffectSpecialEvent.a(fl.field_p, w.field_g, cp.field_d, false, dda.field_l);
         }
         if (gf.field_k == 10) {
           if (var3 != 0) {

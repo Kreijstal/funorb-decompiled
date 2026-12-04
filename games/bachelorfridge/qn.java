@@ -79,7 +79,7 @@ final class qn extends TileEffect {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         SetFriendlyEffect.field_k.draw(param2 + 25, 10 + param0);
         if (param1 != 0) {
           this.field_f = true;
@@ -90,7 +90,7 @@ final class qn extends TileEffect {
         super(param0, param1, param2);
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         if (param0 <= 21) {
           field_i = (cf) null;
           return this.field_f;
@@ -107,7 +107,7 @@ final class qn extends TileEffect {
         }
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
           field_g = (Sprite) null;
         }

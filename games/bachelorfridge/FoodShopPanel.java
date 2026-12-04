@@ -536,7 +536,7 @@ final class FoodShopPanel {
             SoftwareRasterizer.setClip(this.field_q.field_kb, this.field_q.field_rb, this.field_q.field_kb + this.field_q.field_sb, this.field_q.field_rb + this.field_q.field_p);
             var2 = (ona) (cc.field_b.children.beginForward((byte) 90));
             while (var2 != null) {
-              jha.field_g.drawText(Integer.toString(var2.field_zb.field_f), this.field_q.field_kb + var2.field_kb + 28, cc.field_b.field_rb + (32 + var2.field_rb + this.field_q.field_rb), 16777215, -1);
+              TileCaptureFlash.field_g.drawText(Integer.toString(var2.field_zb.field_f), this.field_q.field_kb + var2.field_kb + 28, cc.field_b.field_rb + (32 + var2.field_rb + this.field_q.field_rb), 16777215, -1);
               WidgetWrapper.field_z.drawText(Integer.toString(var2.field_zb.field_f), this.field_q.field_kb + (var2.field_kb + 28), cc.field_b.field_rb + (32 + var2.field_rb + this.field_q.field_rb), 65793, -1);
               var2 = (ona) (cc.field_b.children.nextForward(0));
               if (var3 != 0) {
@@ -632,7 +632,7 @@ final class FoodShopPanel {
     }
 
     private final void createShopControls(int param0) {
-        UiComponent var3 = mka.a(13558251, 13558251, 13558251, (byte) -119, jha.field_g, 13558251, 1118481, 13558251);
+        UiComponent var3 = mka.a(13558251, 13558251, 13558251, (byte) -119, TileCaptureFlash.field_g, 13558251, 1118481, 13558251);
         var3.field_eb = WidgetStyle.field_w;
         var3.field_A = RageSpecial.field_p;
         var3.field_db = BattleState.field_I;
@@ -645,8 +645,8 @@ final class FoodShopPanel {
         this.field_t = new UiComponent("down", var3, 441, 371, 179, 16, "");
         this.field_k = new UiComponent();
         this.field_k.inheritComponentStyle(var3, param0 ^ 12760);
-        this.field_n = mka.a(12688481, 12688481, 12688481, (byte) -119, jha.field_g, 12688481, 16777215, 12688481);
-        this.field_e = mka.a(12688481, 12688481, 12688481, (byte) -123, jha.field_g, 12688481, 12688481, 12688481);
+        this.field_n = mka.a(12688481, 12688481, 12688481, (byte) -119, TileCaptureFlash.field_g, 12688481, 16777215, 12688481);
+        this.field_e = mka.a(12688481, 12688481, 12688481, (byte) -123, TileCaptureFlash.field_g, 12688481, 12688481, 12688481);
         this.field_e.field_db = og.field_b;
         this.field_e.field_A = og.field_b;
         this.field_e.field_N = 1;

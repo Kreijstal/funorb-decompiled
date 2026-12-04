@@ -8,9 +8,9 @@ final class GasCloudEvent extends SpecialEvent {
     static Sprite field_q;
     int field_s;
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         try {
-          super.a((byte) -106, param1);
+          super.writeEventData((byte) -106, param1);
           if (param0 > -12) {
             java.awt.Component var4 = (java.awt.Component) null;
             GasCloudEvent.a(-82, 11, (java.awt.Component) null, 70);
@@ -166,7 +166,7 @@ final class GasCloudEvent extends SpecialEvent {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
           this.creature.resolveCreature(74, param0);
           param0.hideTilesInMask(878, this.field_s, this.field_r, this.e((byte) -108), 30);

@@ -19,7 +19,7 @@ final class CranberryAnimation extends EventAnimation {
         if (this.field_l == 100) {
           var3 = this.field_w.field_q.resolveCreatureView(-27449, this.screen);
           var4 = new ffa(this.screen, this.field_w, var3.field_s.tileX, var3.field_s.tileY);
-          ((TileEffect) ((Object) var4)).a(0);
+          ((TileEffect) ((Object) var4)).attachTileEffect(0);
         }
         int fieldTemp$0 = this.field_l - 1;
         this.field_l = this.field_l - 1;

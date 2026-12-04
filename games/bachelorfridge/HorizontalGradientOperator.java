@@ -173,7 +173,7 @@ final class HorizontalGradientOperator extends TextureOperator {
           while (true) {
             if (SpecialMoveDefinition.field_m < 0) {
               BrickPatternOperator.field_m.position = 0;
-              if (!CreatureEvent.b(1, 0)) {
+              if (!CreatureEvent.pollIncomingBytes(1, 0)) {
                 return false;
               }
               SpecialMoveDefinition.field_m = BrickPatternOperator.field_m.readCipheredByte(694);

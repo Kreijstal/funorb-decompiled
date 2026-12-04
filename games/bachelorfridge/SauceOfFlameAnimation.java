@@ -28,7 +28,7 @@ final class SauceOfFlameAnimation extends EventAnimation {
         int var12 = 0;
         int var13 = 0;
         ip discarded$0 = null;
-        uea discarded$1 = null;
+        ColoredTilePulseEffect discarded$1 = null;
         BattleState var3;
         BattleCreature var4;
         int var6;
@@ -68,7 +68,7 @@ final class SauceOfFlameAnimation extends EventAnimation {
                 var15 >= 0 &&
                 var15 < var3.height) {
                 discarded$0 = new ip(this.screen, var14, var15);
-                discarded$1 = new uea(this.screen, var14, var15, gma.field_e[var18_ref.field_q].field_a);
+                discarded$1 = new ColoredTilePulseEffect(this.screen, var14, var15, gma.field_e[var18_ref.field_q].field_a);
               }
             }
           }

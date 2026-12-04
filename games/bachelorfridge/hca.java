@@ -25,7 +25,7 @@ final class hca {
           var5 = 18 % ((param2 - 27) / 43);
           var4_int = param1.getGroupId(param0, false);
           var6 = param1.getFileId((byte) 6, var4_int, param3);
-          stackIn_1_0 = jha.a(param1, (byte) 4, var4_int, var6);
+          stackIn_1_0 = TileCaptureFlash.a(param1, (byte) 4, var4_int, var6);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

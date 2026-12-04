@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fga extends TileEffect {
+final class FloatingTileNumberEffect extends TileEffect {
     static int field_f;
     private FloatingNotice field_g;
     static ResourceArchive field_h;
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
           this.field_g = (FloatingNotice) null;
         }
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         if (param0 <= 21) {
           return true;
         }
@@ -39,7 +39,7 @@ final class fga extends TileEffect {
         }
     }
 
-    fga(BattleScreen param0, int param1, int param2, int param3) {
+    FloatingTileNumberEffect(BattleScreen param0, int param1, int param2, int param3) {
         super(param0, param1, param2);
         try {
           this.field_g = new FloatingNotice(ActorAnimation.field_u, Integer.toString(param3), 16736256, 20, 30, 50);
@@ -48,18 +48,18 @@ final class fga extends TileEffect {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         if (param1 == 0) {
           this.field_g.drawAt(32 + param0, param2 + 64, false);
           return;
         }
-        this.a(112, -105, -15);
+        this.drawTileEffectUnderlay(112, -105, -15);
         this.field_g.drawAt(32 + param0, param2 + 64, false);
     }
 
     public static void a(boolean param0) {
         if (param0) {
-          fga.a(126, (byte) -89);
+          FloatingTileNumberEffect.a(126, (byte) -89);
           field_h = null;
           return;
         }

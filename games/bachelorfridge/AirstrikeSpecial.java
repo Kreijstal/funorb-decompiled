@@ -53,14 +53,14 @@ final class AirstrikeSpecial extends SpecialOrder {
           ov.field_d = new UiComponent(0L, (UiComponent) null);
           FullscreenFocusCanvas.field_d = new UiComponent(0L, qs.field_m);
           FullscreenFocusCanvas.field_d.field_N = 1;
-          eda.field_k = new UiComponent(0L, iia.field_m, bs.field_j);
+          TileSpriteRevealEffect.field_k = new UiComponent(0L, iia.field_m, bs.field_j);
           vl.field_d = new UiComponent(0L, vda.field_a, te.field_f);
           if (param0 != -12238) {
             field_s = (int[]) null;
           }
           fa.field_k = new UiComponent(0L, dla.field_k);
           ov.field_d.addChildComponent(param0 ^ 12237, FullscreenFocusCanvas.field_d);
-          ov.field_d.addChildComponent(-1, eda.field_k);
+          ov.field_d.addChildComponent(-1, TileSpriteRevealEffect.field_k);
           ov.field_d.addChildComponent(-1, vl.field_d);
           ov.field_d.addChildComponent(param0 ^ 12237, rba.field_a);
           ov.field_d.addChildComponent(-1, fa.field_k);

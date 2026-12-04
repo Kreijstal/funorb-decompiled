@@ -74,7 +74,7 @@ final class RageSpecial extends SpecialOrder {
         BattleCreature var4 = null;
         RageEvent var5 = null;
         Sprite[] var6 = null;
-        ew stackIn_6_0 = null;
+        NoEffectSpecialEvent stackIn_6_0 = null;
         RageEvent stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
@@ -94,7 +94,7 @@ final class RageSpecial extends SpecialOrder {
             stackIn_8_0 = var5;
             return (CreatureEvent) ((Object) stackIn_8_0);
           }
-          stackIn_6_0 = new ew(new CreatureRef(var3));
+          stackIn_6_0 = new NoEffectSpecialEvent(new CreatureRef(var3));
           return (CreatureEvent) ((Object) stackIn_6_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

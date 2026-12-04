@@ -79,7 +79,7 @@ final class PetAttackAnimation extends EventAnimation {
             return;
           }
           stackIn_11_0 = 120;
-          stackIn_12_1 = !(fga.field_f >= 13);
+          stackIn_12_1 = !(FloatingTileNumberEffect.field_f >= 13);
           ZombiesSpecial.field_p = ShieldAnimation.createAccountSuccessResultWithIntGuard(stackIn_11_0, stackIn_12_1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -8,18 +8,18 @@ final class tka extends TileEffect {
     private int field_h;
     private int field_g;
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
-          this.a(-2, -15, 5);
+          this.drawTileEffectUnderlay(-2, -15, 5);
         }
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int fieldTemp$2 = 0;
         if (param0 < 21) {
-          this.a(-95, false, 52);
+          this.drawTileEffectOverlay(-95, false, 52);
           if (this.field_f != 60) {
             fieldTemp$0 = this.field_f - 1;
             this.field_f = this.field_f - 1;
@@ -61,7 +61,7 @@ final class tka extends TileEffect {
         return true;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         IndexedSprite var9 = null;
         int var4 = 0;
         int var6 = 0;
@@ -77,7 +77,7 @@ final class tka extends TileEffect {
           var9.draw(var6, var7 - 64);
           return;
         }
-        this.a(-106, -128, -74);
+        this.drawTileEffectUnderlay(-106, -128, -74);
         var4Lifetime1 = ((655360 * (-this.field_f + 80) >> 16) + 400) * this.field_f / 80;
         IndexedSprite var8 = CreatureDetailsPanel.field_g;
         var6Lifetime1 = -(this.field_g * this.field_f / 80) + param2;

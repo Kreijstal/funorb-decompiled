@@ -6,7 +6,7 @@ final class SplitEvent extends SpecialEvent {
     static ResourceArchive field_r;
     static String field_q;
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         BattleCreature var3 = null;
         try {
           var3 = this.creature.resolveCreature(63, param0);
@@ -33,7 +33,7 @@ final class SplitEvent extends SpecialEvent {
         try {
           if (param0 != 5) {
             var4 = (PacketBuffer) null;
-            this.a((byte) 112, (PacketBuffer) null);
+            this.writeEventData((byte) 112, (PacketBuffer) null);
           }
           stackIn_3_0 = new SplitAnimation(param1, this);
           return (AnimationNode) ((Object) stackIn_3_0);
@@ -80,7 +80,7 @@ final class SplitEvent extends SpecialEvent {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         EventEffect var5 = null;
         int var4 = BachelorFridge.field_y;
         try {

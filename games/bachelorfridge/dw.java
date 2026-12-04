@@ -23,7 +23,7 @@ final class dw extends TileEffect {
         dw.a(30, -41, 76, 123, -15, -79);
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         if (param0 < 21) {
           return true;
         }
@@ -113,19 +113,19 @@ final class dw extends TileEffect {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         if (param1 == 0) {
           return;
         }
         dw.a(-16, -27, -89, -115, 68, -58);
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (param1) {
           mba.field_d[(-this.field_h + 39) / 4].draw(param2, -16 + param0);
           return;
         }
-        this.a(-64, false, -127);
+        this.drawTileEffectOverlay(-64, false, -127);
         mba.field_d[(-this.field_h + 39) / 4].draw(param2, -16 + param0);
     }
 

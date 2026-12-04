@@ -36,8 +36,8 @@ abstract class BattleUpdate extends IntrusiveNode {
         BagpipeSpecial.field_p = null;
         RaiseEvent.field_s = null;
         ds.field_m = 0;
-        var2 = nj.field_f;
-        nj.field_f = DreamsAnimation.field_x;
+        var2 = RisingTileIconEffect.field_f;
+        RisingTileIconEffect.field_f = DreamsAnimation.field_x;
         DreamsAnimation.field_x = var2;
         if (51 == param0) {
           HomingMissileAnimation.field_G.field_k = 2;

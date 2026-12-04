@@ -79,7 +79,7 @@ final class rha {
         if (WhirlpoolDigest.field_d > 200) {
           var5 = (250 - WhirlpoolDigest.field_d << 8) / 50;
         }
-        bu.a(0, BuffVendorSpecial.field_r);
+        ScoringTileFlash.a(0, BuffVendorSpecial.field_r);
         TriangleRasterizer.useRasterClip();
         SoftwareRasterizer.clear();
         WidgetRenderStyle.drawDepthSortedModels(-8144);

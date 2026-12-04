@@ -79,7 +79,7 @@ class w implements q {
             var8 = -(var7 >> 1) + ByteArrayPoolSupport.field_a;
             if (var4 >= 0) {
               if (fw.field_i.field_g == var4) {
-                stackIn_18_0 = nj.field_j;
+                stackIn_18_0 = RisingTileIconEffect.field_j;
               } else {
                 stackIn_18_0 = HomingMissileAnimation.field_x;
               }

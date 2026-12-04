@@ -59,10 +59,10 @@ final class fa extends TileEffect {
             nda.field_l.drawOpaque(MoveInfoPanel.field_e.field_kb, 0);
           }
           stackIn_7_0 = MoveInfoPanel.field_e;
-          stackIn_8_1 = (param0) && (!eda.field_j);
+          stackIn_8_1 = (param0) && (!TileSpriteRevealEffect.field_j);
           ((UiComponent) (Object) stackIn_7_0).drawComponentTree(stackIn_8_1, 7802);
           stackIn_11_0 = FullHealSpecial.field_r;
-          stackIn_12_1 = (param0) && (!eda.field_j);
+          stackIn_12_1 = (param0) && (!TileSpriteRevealEffect.field_j);
           ((UiComponent) (Object) stackIn_11_0).drawComponentTree(stackIn_12_1, 7802);
         }
         if (ld.field_p > 0) {
@@ -109,7 +109,7 @@ final class fa extends TileEffect {
           this.field_i = param3;
           this.field_m = new Sprite(bd.field_i.field_q, bd.field_i.field_p);
           this.field_j = new Sprite(128, 64);
-          bu.a(0, this.field_j);
+          ScoringTileFlash.a(0, this.field_j);
           param0.field_s.field_p.drawGrayRampTinted(0, 0, 16711680);
           db.b(107);
         } catch (RuntimeException runtimeException) {
@@ -123,13 +123,13 @@ final class fa extends TileEffect {
         field_g = null;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         int var4 = (int)((-Math.cos((double)(this.field_h * 4) * 3.141592653589793 / 50.0) + 1.0) * 64.0);
-        super.a(param0, param1, param2);
+        super.drawTileEffectUnderlay(param0, param1, param2);
         this.field_j.drawWithOpacity(param2, param0, var4);
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         int fieldTemp$0 = this.field_h + 1;
         this.field_h = this.field_h + 1;
         if (fieldTemp$0 >= 50) {
@@ -141,7 +141,7 @@ final class fa extends TileEffect {
         return true;
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         this.field_i.composeAndGetAnimatedSprite(86);
         if (this.field_i.field_x) {
           bd.field_i.flipHorizontal();
@@ -154,7 +154,7 @@ final class fa extends TileEffect {
         if (param1) {
           return;
         }
-        this.a(102, 113, -38);
+        this.drawTileEffectUnderlay(102, 113, -38);
     }
 
     static {

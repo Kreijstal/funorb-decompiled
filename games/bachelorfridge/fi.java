@@ -900,7 +900,7 @@ final class fi extends BoardChange {
           }
           this.applyToBattle(false, var3.field_h);
           var4 = new aca(var3, this.field_r, this.field_q, false);
-          ((TileEffect) ((Object) var4)).a(0);
+          ((TileEffect) ((Object) var4)).attachTileEffect(0);
           var3.field_s.field_F = 0;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "fi.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

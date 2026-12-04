@@ -8,7 +8,7 @@ final class HazmatEvent extends SpecialEvent {
     int field_t;
     static int field_s;
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
           param0.setTerrain((byte) 40, 33, this.field_t, this.field_r);
           int var3_int = -24 / ((param1 - 12) / 35);
@@ -86,12 +86,12 @@ final class HazmatEvent extends SpecialEvent {
         }
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         if (param0 >= -12) {
           return;
         }
         try {
-          super.a((byte) -88, param1);
+          super.writeEventData((byte) -88, param1);
           param1.writeByte(this.field_t, 0);
           param1.writeByte(this.field_r, 0);
         } catch (RuntimeException runtimeException) {

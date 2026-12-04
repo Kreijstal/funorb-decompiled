@@ -24,7 +24,7 @@ final class ra extends AnimationNode {
         return false;
     }
 
-    ra(BattleScreen param0, ew param1) {
+    ra(BattleScreen param0, NoEffectSpecialEvent param1) {
         try {
           this.field_o = param0;
           this.field_n = param1.creature.resolveCreatureView(-27449, this.field_o);

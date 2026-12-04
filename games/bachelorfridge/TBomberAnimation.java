@@ -51,7 +51,7 @@ final class TBomberAnimation extends EventAnimation {
         if (!this.field_z) {
           this.field_w.creature.resolveCreatureView(-27449, this.screen).playAnimation(-1, 7);
           var2 = new te(this.screen, this.field_w.field_q, this.field_w.field_t);
-          ((TileEffect) ((Object) var2)).a(0);
+          ((TileEffect) ((Object) var2)).attachTileEffect(0);
           this.field_z = true;
         }
         return false;

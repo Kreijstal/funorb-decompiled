@@ -7,9 +7,9 @@ final class TeleportEvent extends SpecialEvent {
     static int field_r;
     int field_t;
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         try {
-          super.a((byte) -38, param1);
+          super.writeEventData((byte) -38, param1);
           param1.writeByte(this.field_q, 0);
           if (param0 > -12) {
             BattleScreen var4 = (BattleScreen) null;
@@ -32,7 +32,7 @@ final class TeleportEvent extends SpecialEvent {
         try {
           if (param0 != 5) {
             var4 = (PacketBuffer) null;
-            this.a((byte) -31, (PacketBuffer) null);
+            this.writeEventData((byte) -31, (PacketBuffer) null);
           }
           stackIn_3_0 = new TeleportAnimation(param1, this);
           return (AnimationNode) ((Object) stackIn_3_0);
@@ -107,9 +107,9 @@ final class TeleportEvent extends SpecialEvent {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
-          this.a(param0, (byte) -2);
+          this.applySpecialEventUpdates(param0, (byte) -2);
           int var3_int = -3 / ((param1 - 12) / 35);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ima.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

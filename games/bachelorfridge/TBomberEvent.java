@@ -39,7 +39,7 @@ final class TBomberEvent extends SpecialEvent {
         super(param0, param1);
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         boolean stackIn_3_1 = false;
@@ -94,7 +94,7 @@ final class TBomberEvent extends SpecialEvent {
             kga.field_c = GameKeyHandler.a(true, 640, 0, 480, DiveBomberEvent.field_r, 0);
           } else {
             kga.field_c = qt.field_l.enterFullscreen((byte) -91);
-            fga.a(2, (byte) -2);
+            FloatingTileNumberEffect.a(2, (byte) -2);
           }
           if (kga.field_c == null) {
             var2 = 3;
@@ -113,9 +113,9 @@ final class TBomberEvent extends SpecialEvent {
         field_r = -88;
     }
 
-    final void a(byte param0, PacketBuffer param1) {
+    final void writeEventData(byte param0, PacketBuffer param1) {
         try {
-          super.a((byte) -48, param1);
+          super.writeEventData((byte) -48, param1);
           param1.writeByte(this.field_q, 0);
           if (param0 >= -12) {
             this.field_t = -45;

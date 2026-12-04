@@ -195,7 +195,7 @@ final class AlphaWidgetContainer extends WidgetWrapper {
         }
         Sprite var7 = new Sprite(this.child.width, this.child.height);
         int var6 = 59 % ((param0 + 20) / 54);
-        bu.a(0, var7);
+        ScoringTileFlash.a(0, var7);
         this.child.draw((byte) -85, 0, param2, 0);
         db.b(111);
         var7.drawWithOpacity(param3 + this.x, param1 + this.y, this.field_F);

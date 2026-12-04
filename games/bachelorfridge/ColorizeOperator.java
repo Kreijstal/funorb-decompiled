@@ -55,7 +55,7 @@ final class ColorizeOperator extends TextureOperator {
             ColorizeOperator.releaseStatics(51);
           }
           WidgetWrapper.field_z.drawParagraph(param8, param10, param4, param5, param2, param6, -1, param0, param9, param1);
-          jha.field_g.drawParagraph(param8, param10, 20 + param4, param5, param2, param3, -1, param0, param9, param1);
+          TileCaptureFlash.field_g.drawParagraph(param8, param10, 20 + param4, param5, param2, param3, -1, param0, param9, param1);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "wq.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ',' + param9 + ',' + param10 + ')');
         }

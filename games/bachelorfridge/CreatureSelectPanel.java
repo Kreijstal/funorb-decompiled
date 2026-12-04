@@ -26,7 +26,7 @@ final class CreatureSelectPanel {
         var4 = BachelorFridge.field_y;
         ByteStorage.field_e.draw(0, 0);
         ShieldAnimation.field_v.draw(77, 44);
-        jha.field_g.drawCentred(InsanoSauceSpecial.field_p, 320, 68, 16776960, -1);
+        TileCaptureFlash.field_g.drawCentred(InsanoSauceSpecial.field_p, 320, 68, 16776960, -1);
         WidgetWrapper.field_z.drawCentred(InsanoSauceSpecial.field_p, 320, 68, 65793, -1);
         var2 = 0;
         while (var2 < 8) {
@@ -58,9 +58,9 @@ final class CreatureSelectPanel {
         }
         var6 = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(this.field_c), Integer.toString(this.field_f.field_h.field_k)}, vu.field_l);
         WidgetWrapper.field_z.drawText(MartyrEvent.field_r, 105, 380, 65793, -1);
-        jha.field_g.drawText(MartyrEvent.field_r, 105, 380, 16777215, -1);
+        TileCaptureFlash.field_g.drawText(MartyrEvent.field_r, 105, 380, 16777215, -1);
         WidgetWrapper.field_z.drawText(var6, 180, 380, param0, -1);
-        jha.field_g.drawText(var6, 180, 380, 16776960, -1);
+        TileCaptureFlash.field_g.drawText(var6, 180, 380, 16776960, -1);
         SnowAnimation.field_y.draw(490, 430);
         if (this.field_d) {
           stackIn_17_0 = wda.field_g;
@@ -70,7 +70,7 @@ final class CreatureSelectPanel {
         var7 = stackIn_17_0;
         var3 = var7;
         WidgetWrapper.field_z.drawCentred(var7, 542, 452, 65793, -1);
-        stackIn_22_0 = jha.field_g;
+        stackIn_22_0 = TileCaptureFlash.field_g;
         stackIn_22_1 = var7;
         stackIn_22_2 = 542;
         stackIn_22_3 = 452;
@@ -85,7 +85,7 @@ final class CreatureSelectPanel {
           stackIn_23_4 = 11250603;
         }
         ((BinaryBitmapFont) (Object) stackIn_22_0).drawCentred(stackIn_22_1, stackIn_22_2, stackIn_22_3, stackIn_23_4, -1);
-        jha.field_g.drawParagraph(st.field_e, 300, 360, 300, 100, 16776960, -1, 1, 0, 14);
+        TileCaptureFlash.field_g.drawParagraph(st.field_e, 300, 360, 300, 100, 16776960, -1, 1, 0, 14);
         WidgetWrapper.field_z.drawParagraph(st.field_e, 300, 340, 300, 100, 65793, -1, 1, 0, 14);
     }
 

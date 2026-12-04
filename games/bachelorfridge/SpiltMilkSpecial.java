@@ -132,7 +132,7 @@ final class SpiltMilkSpecial extends SpecialOrder {
           ZombiesSpecial.field_p = null;
           UiWidget.field_i = param4;
           FullscreenStatusDialog.field_V = param6;
-          fga.field_f = param0;
+          FloatingTileNumberEffect.field_f = param0;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

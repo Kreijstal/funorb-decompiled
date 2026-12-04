@@ -185,7 +185,7 @@ final class OneSpecial extends SpecialOrder {
         int var8 = 0;
         BattleCreature var9 = null;
         BattleCreature var10 = null;
-        ew stackIn_7_0 = null;
+        NoEffectSpecialEvent stackIn_7_0 = null;
         OneEvent stackIn_13_0 = null;
         OneEvent stackIn_16_0 = null;
         RuntimeException stackIn_19_0 = null;
@@ -220,7 +220,7 @@ final class OneSpecial extends SpecialOrder {
             stackIn_13_0 = var4;
             return (CreatureEvent) ((Object) stackIn_13_0);
           }
-          stackIn_7_0 = new ew(new CreatureRef(var10));
+          stackIn_7_0 = new NoEffectSpecialEvent(new CreatureRef(var10));
           return (CreatureEvent) ((Object) stackIn_7_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

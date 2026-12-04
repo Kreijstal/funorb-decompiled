@@ -19,7 +19,7 @@ class tga extends BoardChange {
 
     void applyForAnimation(BoardChangeAnimation param0, int param1) {
         BattleScreen var3 = param0.field_o;
-        param0.addChild(27799, new TileEffectAnimation(new uea(var3, this.field_n, this.field_o, 16777215)));
+        param0.addChild(27799, new TileEffectAnimation(new ColoredTilePulseEffect(var3, this.field_n, this.field_o, 16777215)));
         if (param1 >= -2) {
           return;
         }

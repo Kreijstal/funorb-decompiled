@@ -56,7 +56,7 @@ final class gf extends TileEffect {
         int var2 = DiveBomberAnimation.a(1024, GasCloudAnimation.field_I, -2147483648);
         int var3 = DiveBomberAnimation.a(1024, GasCloudAnimation.field_I, -2147483648);
         if (param0 >= -97) {
-          this.a(114, true, -46);
+          this.drawTileEffectOverlay(114, true, -46);
         }
         int var4 = var3 + var2;
         int var5 = -var3 + var2 >> 1;
@@ -65,9 +65,9 @@ final class gf extends TileEffect {
         this.field_j.addLast(var7, true);
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
-          this.a(4, true, -18);
+          this.drawTileEffectOverlay(4, true, -18);
         }
     }
 
@@ -79,7 +79,7 @@ final class gf extends TileEffect {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         int stackIn_23_0 = 0;
         boolean stackIn_41_0 = false;
         Object var2;
@@ -143,7 +143,7 @@ final class gf extends TileEffect {
         return stackIn_41_0;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;

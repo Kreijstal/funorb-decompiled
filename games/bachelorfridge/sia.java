@@ -32,7 +32,7 @@ final class sia extends TileEffect {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         if (param0 < 21) {
           sia.releaseStatics(-46);
         }
@@ -249,7 +249,7 @@ final class sia extends TileEffect {
         }
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;

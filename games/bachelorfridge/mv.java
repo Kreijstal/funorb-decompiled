@@ -22,11 +22,11 @@ class mv extends AnimationNode {
         int var6 = 0;
         BoardTile var8 = null;
         int var8_int = 0;
-        fga var9 = null;
+        FloatingTileNumberEffect var9 = null;
         int var10 = 0;
         TileEffect var11 = null;
         fa var11_ref = null;
-        qla var11_ref2 = null;
+        RisingStatusIconEffect var11_ref2 = null;
         int var11_int = 0;
         CreatureActor var12 = null;
         bn var13 = null;
@@ -60,8 +60,8 @@ class mv extends AnimationNode {
                   var15 = (DamageTileEffect) (var4_ref);
                   var21 = var15;
                   var8 = this.field_l.field_h.tiles[var15.field_i][var15.field_l];
-                  var9 = new fga(this.field_l, var21.field_i, var21.field_l, var21.field_f);
-                  ((TileEffect) ((Object) var9)).a(0);
+                  var9 = new FloatingTileNumberEffect(this.field_l, var21.field_i, var21.field_l, var21.field_f);
+                  ((TileEffect) ((Object) var9)).attachTileEffect(0);
                   stackIn_97_0 = (var8.terrain != 28) ? 0 : 1;
                   var10 = stackIn_97_0;
                   if (var10 != 0 &&
@@ -132,7 +132,7 @@ class mv extends AnimationNode {
                   } else {
                     this.addChild(27799, new DamagePopupAnimation(this.field_l, var18, var4_ref.field_f));
                     var11_ref = new fa(this.field_l, var18.field_s.tileX, var18.field_s.tileY, var18.field_f);
-                    ((TileEffect) ((Object) var11_ref)).a(0);
+                    ((TileEffect) ((Object) var11_ref)).attachTileEffect(0);
                   }
                 } else {
                   var18.a(16777215, 106, bja.field_n);
@@ -152,8 +152,8 @@ class mv extends AnimationNode {
                     var18.a(24831, 14, kna.field_g[var5_ref.field_u]);
                     if (pna.field_zb[var5_ref.field_u].field_i != -1 &&
                       var5_ref.field_u != 9) {
-                      var11_ref2 = new qla(this.field_l, var18.field_s.tileX, var18.field_s.tileY, pna.field_zb[var5_ref.field_u].field_i);
-                      ((TileEffect) ((Object) var11_ref2)).a(0);
+                      var11_ref2 = new RisingStatusIconEffect(this.field_l, var18.field_s.tileX, var18.field_s.tileY, pna.field_zb[var5_ref.field_u].field_i);
+                      ((TileEffect) ((Object) var11_ref2)).attachTileEffect(0);
                     }
                   } else {
                     var18.a(24831, 87, ClamsAnimation.field_A);
@@ -186,7 +186,7 @@ class mv extends AnimationNode {
                     var12 = this.field_k.creature.resolveCreatureView(-27449, this.field_l);
                     this.field_k.creature.resolveCreatureView(-27449, this.field_l).a(65280, 9, Integer.toString(var6Lifetime1));
                     var13 = new bn(this.field_l, var12.field_s.tileX, var12.field_s.tileY);
-                    ((TileEffect) ((Object) var13)).a(0);
+                    ((TileEffect) ((Object) var13)).attachTileEffect(0);
                   }
                 }
               }
@@ -401,7 +401,7 @@ class mv extends AnimationNode {
                       this.field_k.moveId != 25 &&
                       this.field_k.moveId != 26) {
                       if (this.field_l.field_h.tiles[var14][var15].occupant == null) {
-                        var16 = new uea(this.field_l, var14, var15, 16711680);
+                        var16 = new ColoredTilePulseEffect(this.field_l, var14, var15, 16711680);
                       }
                     } else {
                       var16 = null;
@@ -410,7 +410,7 @@ class mv extends AnimationNode {
                     var16 = new bn(this.field_l, var14, var15);
                   }
                   if (var16 != null) {
-                    ((TileEffect) (var16)).a(0);
+                    ((TileEffect) (var16)).attachTileEffect(0);
                   }
                 }
               }

@@ -35,8 +35,8 @@ final class mw extends TileEffect {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
-        super.a(param0, param1 ^ param1, param2);
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
+        super.drawTileEffectUnderlay(param0, param1 ^ param1, param2);
         this.a(param0 + 32, param1 + 8192, param2 + 64, param2 + 128, 64 + param0);
         this.a(param0, 8192, param2 + 128, param2 + 64, 32 + param0);
         this.a(param0 + 32, 8192, 64 + param2, param2, 0 + param0);
@@ -73,7 +73,7 @@ final class mw extends TileEffect {
         }
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
           field_g = (String) null;
         }
@@ -90,7 +90,7 @@ final class mw extends TileEffect {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         CreatureFeedingTutorialLesson.e((byte) 113);
         if (Math.max(Math.min(Math.pow(0.5 + Math.sin((double)this.field_j / 20.0), 6.0), 1.0), 0.0) <= 0.1) {
           this.field_f = this.field_f + 1;

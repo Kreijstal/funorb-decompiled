@@ -12,8 +12,8 @@ final class PetAttackEvent extends SpecialEvent {
         super(param0, param1);
     }
 
-    final void a(byte param0, PacketBuffer param1) {
-        super.a((byte) -76, param1);
+    final void writeEventData(byte param0, PacketBuffer param1) {
+        super.writeEventData((byte) -76, param1);
         if (param0 > -12) {
           return;
         }
@@ -25,9 +25,9 @@ final class PetAttackEvent extends SpecialEvent {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applySpecialEvent(BattleState param0, int param1) {
         try {
-          this.a(param0, (byte) -2);
+          this.applySpecialEventUpdates(param0, (byte) -2);
           int var3_int = 10 % ((param1 - 12) / 35);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "tl.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -77,7 +77,7 @@ final class PetAttackEvent extends SpecialEvent {
         try {
           if (param0 != 5) {
             var4 = (BattleState) null;
-            this.a((BattleState) null, -65);
+            this.applySpecialEvent((BattleState) null, -65);
           }
           stackIn_3_0 = new PetAttackAnimation(param1, this);
           return (AnimationNode) ((Object) stackIn_3_0);

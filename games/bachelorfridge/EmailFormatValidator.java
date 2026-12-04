@@ -108,7 +108,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.getValidationStatus(param1, false) == FoodShopPanel.field_f) {
-            stackIn_2_0 = bu.field_g;
+            stackIn_2_0 = ScoringTileFlash.field_g;
             return stackIn_2_0;
           }
           var3_int = 87 % ((param0 + 8) / 45);

@@ -301,18 +301,18 @@ final class CreatureProfileDialog {
         ColorizeOperator.field_k.draw(0, 0);
         InsanoSauceEvent.a(this.field_v, 34, 16762880, true, 444, false);
         HslAdjustOperator.field_k.drawParagraph(BananarangEvent.field_s.field_g.field_o.field_a, 350, 40, 240, 100, 16777215, -1, 0, 1, 14);
-        jha.field_g.drawCentred(AlphaWidgetContainer.field_G[2], 414, 178, 15204352, -1);
+        TileCaptureFlash.field_g.drawCentred(AlphaWidgetContainer.field_G[2], 414, 178, 15204352, -1);
         WidgetWrapper.field_z.drawCentred(AlphaWidgetContainer.field_G[2], 414, 178, 65793, -1);
-        jha.field_g.drawCentred(AlphaWidgetContainer.field_G[3], 412, 206, 818659, -1);
+        TileCaptureFlash.field_g.drawCentred(AlphaWidgetContainer.field_G[3], 412, 206, 818659, -1);
         WidgetWrapper.field_z.drawCentred(AlphaWidgetContainer.field_G[3], 412, 206, 65793, -1);
-        jha.field_g.drawCentred(AlphaWidgetContainer.field_G[0], 414, 232, 16769792, -1);
+        TileCaptureFlash.field_g.drawCentred(AlphaWidgetContainer.field_G[0], 414, 232, 16769792, -1);
         WidgetWrapper.field_z.drawCentred(AlphaWidgetContainer.field_G[0], 414, 232, 65793, -1);
         var3 = 11 / ((65 - param1) / 50);
-        jha.field_g.drawCentred(AlphaWidgetContainer.field_G[1], 408, 259, 51233, -1);
+        TileCaptureFlash.field_g.drawCentred(AlphaWidgetContainer.field_G[1], 408, 259, 51233, -1);
         WidgetWrapper.field_z.drawCentred(AlphaWidgetContainer.field_G[1], 408, 259, 65793, -1);
-        jha.field_g.drawCentred(DelegatingCanvas.field_a, 180, 428, 16776960, -1);
+        TileCaptureFlash.field_g.drawCentred(DelegatingCanvas.field_a, 180, 428, 16776960, -1);
         WidgetWrapper.field_z.drawCentred(DelegatingCanvas.field_a, 180, 428, 65793, -1);
-        jha.field_g.drawCentred(MovementAnimation.field_o, 180, 32, 16776960, -1);
+        TileCaptureFlash.field_g.drawCentred(MovementAnimation.field_o, 180, 32, 16776960, -1);
         WidgetWrapper.field_z.drawCentred(MovementAnimation.field_o, 180, 32, 65793, -1);
         if (!this.field_s.field_A) {
           this.field_s.loadCreaturePartSprites(8);
@@ -328,7 +328,7 @@ final class CreatureProfileDialog {
         this.drawCreatureStatBar((byte) 21, this.field_d[1], GzipDecompressor.field_b, 243, 472, 1);
         this.drawAvailableMoveIcons(false);
         SnowAnimation.field_y.draw(470, 320);
-        stackIn_7_0 = jha.field_g;
+        stackIn_7_0 = TileCaptureFlash.field_g;
         stackIn_7_1 = di.field_l;
         stackIn_7_2 = 522;
         stackIn_7_3 = 342;
@@ -719,12 +719,12 @@ final class CreatureProfileDialog {
           ArrayOperations.copy(BananarangEvent.field_s.field_g.field_m, 0, this.field_k, 0, this.field_k.length);
           this.field_d = BananarangEvent.field_s.field_g.field_k;
           this.field_s = BananarangEvent.field_s.field_g.createCreatureModel((byte) -121);
-          BananarangEvent.field_v = mka.a(13558251, 13558251, 13558251, (byte) -123, jha.field_g, 13558251, 16777215, 13558251);
+          BananarangEvent.field_v = mka.a(13558251, 13558251, 13558251, (byte) -123, TileCaptureFlash.field_g, 13558251, 16777215, 13558251);
           BananarangEvent.field_v.field_eb = WidgetStyle.field_w;
           BananarangEvent.field_v.field_A = RageSpecial.field_p;
           BananarangEvent.field_v.field_db = BattleState.field_I;
           BananarangEvent.field_v.field_N = 1;
-          this.field_u = new UiComponent("confirm", BananarangEvent.field_v, 470, 320, jha.field_g.stringWidth(di.field_l) + 40, 40, di.field_l);
+          this.field_u = new UiComponent("confirm", BananarangEvent.field_v, 470, 320, TileCaptureFlash.field_g.stringWidth(di.field_l) + 40, 40, di.field_l);
           SleepAnimation.field_w = new hw[5];
           bf.field_g = new hw[15];
           NumericDateInputWidget.n(1);

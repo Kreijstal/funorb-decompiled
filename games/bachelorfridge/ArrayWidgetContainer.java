@@ -214,13 +214,13 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
               }
               var1 = (cq) (SocketConnector.field_d.nextForward(0));
             }
-            if (jha.field_i != null) {
-              var1Lifetime1 = (cq) (jha.field_i.beginForward((byte) 90));
+            if (TileCaptureFlash.field_i != null) {
+              var1Lifetime1 = (cq) (TileCaptureFlash.field_i.beginForward((byte) 90));
               while (var1Lifetime1 != null) {
                 if (!var1Lifetime1.field_h.isLinked((byte) -106)) {
                   var1Lifetime1.unlink(false);
                 }
-                var1Lifetime1 = (cq) (jha.field_i.nextForward(0));
+                var1Lifetime1 = (cq) (TileCaptureFlash.field_i.nextForward(0));
               }
             }
           }

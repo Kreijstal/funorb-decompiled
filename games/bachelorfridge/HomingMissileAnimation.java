@@ -35,7 +35,7 @@ final class HomingMissileAnimation extends EventAnimation {
         }
         if (FridgeFoodTutorialLesson.field_l == this.field_z) {
           if (!this.field_A.field_h) {
-            this.field_A.a(0);
+            this.field_A.attachTileEffect(0);
             return false;
           }
           this.field_z = EmbossOperator.field_m;
@@ -124,11 +124,11 @@ final class HomingMissileAnimation extends EventAnimation {
               var13 = stackIn_19_0 + stackIn_22_1;
               if (var13 == param1) {
                 if (var13 != 0) {
-                  var14 = new uea(this.screen, var11, var12, var7);
+                  var14 = new ColoredTilePulseEffect(this.screen, var11, var12, var7);
                 } else {
                   var14 = new dw(this.screen, var11, var12);
                 }
-                ((TileEffect) (var14)).a(param0 + 1);
+                ((TileEffect) (var14)).attachTileEffect(param0 + 1);
                 this.a(var11, var12, var6, param0 + 1);
               }
             }

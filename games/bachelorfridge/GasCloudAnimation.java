@@ -39,7 +39,7 @@ final class GasCloudAnimation extends EventAnimation {
                   var5 >= 0 &&
                   var5 < this.screen.field_h.height) {
                   var6 = new ob(this.screen, var4, var5);
-                  ((TileEffect) ((Object) var6)).a(0);
+                  ((TileEffect) ((Object) var6)).attachTileEffect(0);
                 }
               }
             }

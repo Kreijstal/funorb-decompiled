@@ -1940,7 +1940,7 @@ final class BoardView {
             var35 = this.getTileScreenPosition(var7Lifetime5, (byte) -100, var8Lifetime4);
             var6 = var35;
             if (null != this.field_i.field_D[var8Lifetime4][var7Lifetime5]) {
-              this.field_i.field_D[var8Lifetime4][var7Lifetime5].a(var35.field_a, 0, var35.field_c);
+              this.field_i.field_D[var8Lifetime4][var7Lifetime5].drawTileEffectUnderlay(var35.field_a, 0, var35.field_c);
             }
           }
         }
@@ -2259,7 +2259,7 @@ final class BoardView {
           for (var9Lifetime4 = 0; var9Lifetime4 < this.field_a; var9Lifetime4++) {
             var49 = this.getTileScreenPosition(var8Lifetime9, (byte) 115, var9Lifetime4);
             if (this.field_i.field_D[var9Lifetime4][var8Lifetime9] != null) {
-              this.field_i.field_D[var9Lifetime4][var8Lifetime9].a(var49.field_a, true, var49.field_c);
+              this.field_i.field_D[var9Lifetime4][var8Lifetime9].drawTileEffectOverlay(var49.field_a, true, var49.field_c);
             }
           }
         }

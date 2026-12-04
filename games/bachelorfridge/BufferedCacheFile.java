@@ -411,7 +411,7 @@ final class BufferedCacheFile {
           ShieldEvent.field_r = param5;
           HomingMissileAnimation.field_x = param3;
           DraggableWidgetContainer.field_J = param0;
-          nj.field_j = param4;
+          RisingTileIconEffect.field_j = param4;
           if (param1 <= 19) {
             BufferedCacheFile.releaseStatics(-48);
           }

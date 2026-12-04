@@ -134,9 +134,9 @@ final class fu extends AnimationNode {
           TeleportSpecial.a(0, qs.field_l[6]);
           wo.field_k[6] = SocketArchiveNetworkClient.a(bia.field_h, param1);
           dupTemp$11 = fw.a(8, (byte) -74);
-          qla.field_g = dupTemp$11;
+          RisingStatusIconEffect.field_g = dupTemp$11;
           qs.field_l[11] = dupTemp$11;
-          wo.field_k[11] = SocketArchiveNetworkClient.a(qla.field_g, false);
+          wo.field_k[11] = SocketArchiveNetworkClient.a(RisingStatusIconEffect.field_g, false);
           dupTemp$12 = fw.a(9, (byte) -74);
           SauceOfFlameAnimation.field_w = dupTemp$12;
           qs.field_l[12] = dupTemp$12;
@@ -162,7 +162,7 @@ final class fu extends AnimationNode {
           }
           us.field_c = BagpipeSpecial.a(param0, -1, "basic", "rank_star");
           ByteStorage.field_e = FullHealEvent.a("generic_slime_bg", param0, "basic", (byte) -26);
-          ew.field_r = FullHealEvent.a("small_bg", param0, "basic", (byte) 70);
+          NoEffectSpecialEvent.field_r = FullHealEvent.a("small_bg", param0, "basic", (byte) 70);
           FoodShopPanel.field_g = FullHealEvent.a("lrg_button", param0, "basic", (byte) 126);
           BattleScreen.field_F = FullHealEvent.a("med_button", param0, "basic", (byte) -68);
           EventAnimation.field_r = FullHealEvent.a("small_button", param0, "basic", (byte) -17);

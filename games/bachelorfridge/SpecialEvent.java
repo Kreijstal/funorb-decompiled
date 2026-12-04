@@ -12,11 +12,11 @@ abstract class SpecialEvent extends CreatureEvent {
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
-        SpecialEvent.a(-63, (ResourceArchive) null, (ResourceArchive) null);
+        SpecialEvent.setClientResourceArchives(-63, (ResourceArchive) null, (ResourceArchive) null);
         field_n = (al[][]) null;
     }
 
-    private final void a(BattleCreature param0, int param1) {
+    private final void applySpecialMoveCooldown(BattleCreature param0, int param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
@@ -53,15 +53,15 @@ abstract class SpecialEvent extends CreatureEvent {
     }
 
     final void apply(BattleState param0, boolean param1) {
-        if (this instanceof ew) {
+        if (this instanceof NoEffectSpecialEvent) {
           return;
         }
         if (param1) {
           return;
         }
         try {
-          this.a(this.creature.resolveCreature(109, param0), 119);
-          this.a(param0, -81);
+          this.applySpecialMoveCooldown(this.creature.resolveCreature(109, param0), 119);
+          this.applySpecialEvent(param0, -81);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "bca.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -76,7 +76,7 @@ abstract class SpecialEvent extends CreatureEvent {
         }
     }
 
-    void a(BattleState param0, int param1) {
+    void applySpecialEvent(BattleState param0, int param1) {
         BattleCreature var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -111,11 +111,11 @@ abstract class SpecialEvent extends CreatureEvent {
         }
     }
 
-    final static void a(int param0, ResourceArchive param1, ResourceArchive param2) {
+    final static void setClientResourceArchives(int param0, ResourceArchive param1, ResourceArchive param2) {
         try {
           if (param0 > -101) {
             ResourceArchive var4 = (ResourceArchive) null;
-            SpecialEvent.a(51, (ResourceArchive) null, (ResourceArchive) null);
+            SpecialEvent.setClientResourceArchives(51, (ResourceArchive) null, (ResourceArchive) null);
           }
           TBomberEvent.field_s = param2;
           sha.field_l = param1;
@@ -124,12 +124,12 @@ abstract class SpecialEvent extends CreatureEvent {
         }
     }
 
-    final void a(BattleState param0, byte param1) {
+    final void applySpecialEventUpdates(BattleState param0, byte param1) {
         EventEffect var4 = null;
         int var5 = BachelorFridge.field_y;
         if (param1 != -2) {
           BattleCreature var6 = (BattleCreature) null;
-          this.a((BattleCreature) null, -54);
+          this.applySpecialMoveCooldown((BattleCreature) null, -54);
         }
         BattleCreature var3 = this.creature.resolveCreature(53, param0);
         if (this.field_p) {
@@ -141,13 +141,13 @@ abstract class SpecialEvent extends CreatureEvent {
             var4.apply(var3, param0, 12);
             var4 = (EventEffect) (this.effects.nextForward(0));
           }
-          this.a(var3, param1 + 121);
+          this.applySpecialMoveCooldown(var3, param1 + 121);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "bca.M(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    void a(byte param0, PacketBuffer param1) {
+    void writeEventData(byte param0, PacketBuffer param1) {
         int var4 = 0;
         EventEffect var5 = null;
         RuntimeException stackIn_9_0 = null;

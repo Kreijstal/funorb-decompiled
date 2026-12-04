@@ -32,11 +32,11 @@ final class FloatingNotice extends IntrusiveNode {
         if (!param0) {
           FloatingNotice.resetLobbyRequestThrottle(true);
           DessertArenaTheme.field_g = f.correctedCurrentTimeMillis((byte) 73);
-          qla.field_f = 0;
+          RisingStatusIconEffect.field_f = 0;
           return;
         }
         DessertArenaTheme.field_g = f.correctedCurrentTimeMillis((byte) 73);
-        qla.field_f = 0;
+        RisingStatusIconEffect.field_f = 0;
     }
 
     private final void renderTextSprite(int param0, int param1, int param2, String param3, BitmapFont param4) {
@@ -49,7 +49,7 @@ final class FloatingNotice extends IntrusiveNode {
           var6_int = 2 + (param4.stringWidth(param3) + param3.length() * 4);
           var7 = 8 + (param4.field_B + param4.field_u + 2);
           this.field_g = new Sprite(var6_int, var7);
-          bu.a(0, this.field_g);
+          ScoringTileFlash.a(0, this.field_g);
           ce.a(true, param0, 1 + param4.field_u, param3, 1, true);
           db.b(119);
           this.field_g.addOutline((param0 & 16579836) >> 2);
@@ -57,7 +57,7 @@ final class FloatingNotice extends IntrusiveNode {
             var8 = var6_int;
             var9 = var7;
             var10 = new Sprite(var8, var9);
-            bu.a(0, var10);
+            ScoringTileFlash.a(0, var10);
             this.field_g.drawScaled(0, 0, var8, var9);
             db.b(111);
             this.field_g = var10;

@@ -7,14 +7,14 @@ final class HazmatAnimation extends EventAnimation {
     private HazmatEvent field_x;
 
     final boolean isFinished(byte param0) {
-        uea var2_ref_uea = null;
+        ColoredTilePulseEffect var2_ref_uea = null;
         int fieldTemp$0 = this.field_l - 1;
         this.field_l = this.field_l - 1;
         if (fieldTemp$0 > 0) {
           if (25 == this.field_l) {
             MusicPatchPcmStream.a(256, -1, 26);
-            var2_ref_uea = new uea(this.screen, this.field_x.field_t, this.field_x.field_r, 16777215);
-            ((TileEffect) ((Object) var2_ref_uea)).a(0);
+            var2_ref_uea = new ColoredTilePulseEffect(this.screen, this.field_x.field_t, this.field_x.field_r, 16777215);
+            ((TileEffect) ((Object) var2_ref_uea)).attachTileEffect(0);
             return false;
           }
           return false;

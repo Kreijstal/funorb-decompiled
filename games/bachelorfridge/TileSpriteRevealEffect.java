@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eda extends TileEffect {
+final class TileSpriteRevealEffect extends TileEffect {
     private CreatureSpriteRenderer field_h;
     private int field_f;
     static boolean field_j;
@@ -9,10 +9,10 @@ final class eda extends TileEffect {
     static UiComponent field_k;
     private IndexedSprite field_g;
 
-    final boolean b(int param0) {
+    final boolean advanceTileEffect(int param0) {
         int fieldTemp$0 = 0;
         if (param0 < 21) {
-          eda.releaseStatics(-107);
+          TileSpriteRevealEffect.releaseStatics(-107);
           fieldTemp$0 = this.field_f + 12;
           this.field_f = this.field_f + 12;
           if (fieldTemp$0 < bd.field_i.field_p) {
@@ -32,11 +32,11 @@ final class eda extends TileEffect {
         field_k = null;
         field_i = null;
         if (param0 != 60) {
-          eda.a(18, -71, 96, true, -18);
+          TileSpriteRevealEffect.a(18, -71, 96, true, -18);
         }
     }
 
-    eda(BattleScreen param0, int param1, int param2, CreatureSpriteRenderer param3, IndexedSprite param4) {
+    TileSpriteRevealEffect(BattleScreen param0, int param1, int param2, CreatureSpriteRenderer param3, IndexedSprite param4) {
         super(param0, param1, param2);
         try {
           this.field_g = param4;
@@ -46,14 +46,14 @@ final class eda extends TileEffect {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         this.field_h.composeAndGetAnimatedSprite(66);
         Sprite var4 = ArrayWidgetContainer.a(this.field_g, 8533, bd.field_i, (bd.field_i.field_p >> 1) - (this.field_f + 60), param1);
         var4.drawScaled(param2 + 16, -64 + (param0 - (40 - (this.field_f >> 1))), var4.field_q >> 1, var4.field_p >> 1);
         this.field_g.draw(param2, param0);
     }
 
-    final void a(int param0, boolean param1, int param2) {
+    final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
           this.field_f = 11;
         }

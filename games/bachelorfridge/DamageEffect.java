@@ -241,7 +241,7 @@ final class DamageEffect extends EventEffect {
             ColorRowCache.field_a = PerlinNoiseOperator.field_k;
           }
           if (ColorRowCache.field_a == PerlinNoiseOperator.field_k &&
-            CreatureEvent.b(1, param0 ^ -15)) {
+            CreatureEvent.pollIncomingBytes(1, param0 ^ -15)) {
             var9Lifetime1 = BrickPatternOperator.field_m.readUnsignedByte(16711935);
             BrickPatternOperator.field_m.position = 0;
             if (var9Lifetime1 >= 100 &&
@@ -258,8 +258,8 @@ final class DamageEffect extends EventEffect {
                 return stackIn_33_0;
               }
               if (var9Lifetime1 == 99) {
-                CreatureEvent.b(md.d((byte) -125), param0 ^ -15);
-                vg.field_l = new Boolean(qla.a((byte) 112, BrickPatternOperator.field_m));
+                CreatureEvent.pollIncomingBytes(md.d((byte) -125), param0 ^ -15);
+                vg.field_l = new Boolean(RisingStatusIconEffect.a((byte) 112, BrickPatternOperator.field_m));
                 BrickPatternOperator.field_m.position = 0;
               } else {
                 ColorRowCache.field_a = mba.field_b;
@@ -270,10 +270,10 @@ final class DamageEffect extends EventEffect {
           }
           if (ColorRowCache.field_a == RasterBuffer.field_g) {
             var9Lifetime2 = 2;
-            if (CreatureEvent.b(var9Lifetime2, 0)) {
+            if (CreatureEvent.pollIncomingBytes(var9Lifetime2, 0)) {
               var10Lifetime1 = BrickPatternOperator.field_m.readUnsignedShort((byte) 118);
               BrickPatternOperator.field_m.position = 0;
-              if (CreatureEvent.b(var10Lifetime1, 0)) {
+              if (CreatureEvent.pollIncomingBytes(var10Lifetime1, 0)) {
                 var11 = WidgetContainer.field_B.length;
                 for (var12 = 0; var12 < var11; var12++) {
                   WidgetContainer.field_B[var12] = BrickPatternOperator.field_m.readPrefixedString(0);

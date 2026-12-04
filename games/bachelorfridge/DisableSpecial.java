@@ -108,7 +108,7 @@ final class DisableSpecial extends SpecialOrder {
         int var6 = 0;
         int var7 = 0;
         CreatureEvent stackIn_2_0 = null;
-        ew stackIn_5_0 = null;
+        NoEffectSpecialEvent stackIn_5_0 = null;
         DisableEvent stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -122,7 +122,7 @@ final class DisableSpecial extends SpecialOrder {
           var3 = this.creature.resolveCreature(61, param0);
           var4 = this.field_j.resolveCreature(param1 ^ 96, param0);
           if (var4 == null) {
-            stackIn_5_0 = new ew(new CreatureRef(var3));
+            stackIn_5_0 = new NoEffectSpecialEvent(new CreatureRef(var3));
             return (CreatureEvent) ((Object) stackIn_5_0);
           }
           var5 = new DisableEvent(this.moveId, new CreatureRef(var3), this.field_j);

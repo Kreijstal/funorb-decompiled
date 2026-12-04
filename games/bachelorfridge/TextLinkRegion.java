@@ -78,7 +78,7 @@ final class TextLinkRegion extends IntrusiveNode {
             TBomberEvent.field_s.ensureIndexLoaded(0) &&
             TBomberEvent.field_s.tryLoadGroupByName("benefits", 20637)) {
             lm.field_b = hca.a("benefits", sha.field_l, 72, "headline");
-            uea.field_j = hca.a("benefits", sha.field_l, -71, "blurbpane");
+            ColoredTilePulseEffect.field_j = hca.a("benefits", sha.field_l, -71, "blurbpane");
             HomingMissileAnimation.field_E = hca.a("benefits", sha.field_l, 126, "button");
             ai.field_a = hca.a("benefits", sha.field_l, 87, "signup_text");
             DisableAnimation.field_y = hca.a("benefits", sha.field_l, 106, "menu_text");
@@ -106,8 +106,8 @@ final class TextLinkRegion extends IntrusiveNode {
             ShuffleEvent.field_q.drawCentred(MatchingFieldValidator.field_g, var6, 180, 16777215, -1);
             MidiNoteMask.field_f.drawCentred(LobbyPlayerEntry.field_Lb, var6, 200, 16777215, -1);
             sb.a(0, 3, var12, var12.field_p, 0, var12.field_q, 1, 117);
-            uea.field_j.bindAsRenderTarget();
-            var12.draw(18 - uea.field_j.field_t, -uea.field_j.field_u + 241);
+            ColoredTilePulseEffect.field_j.bindAsRenderTarget();
+            var12.draw(18 - ColoredTilePulseEffect.field_j.field_t, -ColoredTilePulseEffect.field_j.field_u + 241);
             for (var7 = 0; var7 < MeshObject.field_b.length; var7++) {
               ActorAnimation.field_m[var7].bindAsRenderTarget();
               MidiNoteMask.field_f.drawParagraph(MeshObject.field_b[var7], 3, 3, ActorAnimation.field_m[var7].field_q - 6, -6 + ActorAnimation.field_m[var7].field_p, bha.field_o, -1, 1, 1, MidiNoteMask.field_f.field_B + MidiNoteMask.field_f.field_u);
@@ -239,8 +239,8 @@ final class TextLinkRegion extends IntrusiveNode {
           if (param0 >= -105) {
             TextLinkRegion.releaseStatics((byte) 87);
           }
-          if (null != uea.field_j) {
-            uea.field_j.draw(0, 0);
+          if (null != ColoredTilePulseEffect.field_j) {
+            ColoredTilePulseEffect.field_j.draw(0, 0);
           }
           BagpipeAnimation.field_x.draw(0, 0);
           if (is.field_c != null) {

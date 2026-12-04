@@ -93,7 +93,7 @@ abstract class ModalDialog extends WidgetContainer {
         }
         if (null == CrossedSineBandsOperator.field_u) {
           CrossedSineBandsOperator.field_u = new Sprite(this.width, this.height);
-          bu.a(0, CrossedSineBandsOperator.field_u);
+          ScoringTileFlash.a(0, CrossedSineBandsOperator.field_u);
           SoftwareRasterizer.clear();
           var5 = 42 % ((-20 - param0) / 54);
           this.drawDialogBackground(0, (byte) -109, 0);
@@ -104,7 +104,7 @@ abstract class ModalDialog extends WidgetContainer {
         }
         if (this.width > CrossedSineBandsOperator.field_u.field_q) {
           CrossedSineBandsOperator.field_u = new Sprite(this.width, this.height);
-          bu.a(0, CrossedSineBandsOperator.field_u);
+          ScoringTileFlash.a(0, CrossedSineBandsOperator.field_u);
           SoftwareRasterizer.clear();
           var5Lifetime1 = 42 % ((-20 - param0) / 54);
           this.drawDialogBackground(0, (byte) -109, 0);
@@ -115,7 +115,7 @@ abstract class ModalDialog extends WidgetContainer {
         }
         if (this.height > CrossedSineBandsOperator.field_u.field_p) {
           CrossedSineBandsOperator.field_u = new Sprite(this.width, this.height);
-          bu.a(0, CrossedSineBandsOperator.field_u);
+          ScoringTileFlash.a(0, CrossedSineBandsOperator.field_u);
           SoftwareRasterizer.clear();
           var5Lifetime2 = 42 % ((-20 - param0) / 54);
           this.drawDialogBackground(0, (byte) -109, 0);
@@ -124,7 +124,7 @@ abstract class ModalDialog extends WidgetContainer {
           CrossedSineBandsOperator.field_u.drawWithOpacity(param3 + this.x, param1 + this.y, this.field_E);
           return;
         }
-        bu.a(0, CrossedSineBandsOperator.field_u);
+        ScoringTileFlash.a(0, CrossedSineBandsOperator.field_u);
         SoftwareRasterizer.clear();
         var5Lifetime3 = 42 % ((-20 - param0) / 54);
         this.drawDialogBackground(0, (byte) -109, 0);
