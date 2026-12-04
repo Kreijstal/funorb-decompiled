@@ -37,18 +37,18 @@ abstract class FrontendMenu {
 
     final static void a(int param0, int param1) {
         int var3 = 0;
-        sc var4 = null;
+        CampaignKeyRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = CrazyCrystals.field_B;
         try {
-          var4 = (sc) (hd.field_c.beginForward(32073));
+          var4 = (CampaignKeyRequest) (hd.field_c.beginForward(32073));
           if (param1 > -81) {
             FrontendMenu.a(106, 48);
           }
           while (var4 != null) {
-            DropTargetWidgetContainer.a((byte) 105, param0, var4);
-            var4 = (sc) (hd.field_c.nextForward(false));
+            DropTargetWidgetContainer.writeCampaignKeyRequest((byte) 105, param0, var4);
+            var4 = (CampaignKeyRequest) (hd.field_c.nextForward(false));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

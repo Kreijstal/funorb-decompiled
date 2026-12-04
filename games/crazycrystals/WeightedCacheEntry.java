@@ -16,9 +16,9 @@ abstract class WeightedCacheEntry extends DualLinkNode {
         field_m = null;
     }
 
-    final static void e(int param0) {
+    final static void readCampaignKeyResponse(int param0) {
         CipherPacketBuffer var3 = null;
-        sc var1 = (sc) (hd.field_c.beginForward(32073));
+        CampaignKeyRequest var1 = (CampaignKeyRequest) (hd.field_c.beginForward(32073));
         int var2 = -21 / ((param0 - 61) / 40);
         if (var1 != null) {
           var3 = ConfirmedEmailAvailabilityValidator.field_n;

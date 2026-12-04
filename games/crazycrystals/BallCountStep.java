@@ -56,7 +56,7 @@ final class BallCountStep extends nf {
         }
     }
 
-    final static void d(int param0) {
+    final static void loadCampaignsAndPlayerProgress(int param0) {
         try {
           int var2 = 0;
           Throwable decompiledCaughtException = null;
@@ -83,7 +83,7 @@ final class BallCountStep extends nf {
               if (mo.field_l > 0) {
                 if (null == ModalDialogHost.field_z[2]) {
                   if (pd.field_f == null) {
-                    pd.field_f = w.a(param0 + 9762, 0, 2, 5);
+                    pd.field_f = w.queueCampaignKeyRequest(param0 + 9762, 0, 2, 5);
                   }
                   var7 = pd.field_f.field_j;
                   var6 = var7;
@@ -211,7 +211,7 @@ final class BallCountStep extends nf {
         try {
           var2_int = param1.length();
           if (param0 < 43) {
-            BallCountStep.d(38);
+            BallCountStep.loadCampaignsAndPlayerProgress(38);
           }
           var3 = 0;
           while (true) {

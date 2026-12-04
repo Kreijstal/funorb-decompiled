@@ -82,7 +82,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         if (param1 > -94) {
           return (ResourceArchive) null;
         }
-        return DisplayNameSelectionPanel.a(param0, -114, false, true, false, 1);
+        return DisplayNameSelectionPanel.createCachedResourceArchive(param0, -114, false, true, false, 1);
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

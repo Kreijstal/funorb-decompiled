@@ -81,7 +81,7 @@ final class ViewportSizingController {
           if (SocketArchiveNetworkClient.field_r != var2) {
             this.field_q.resizeViewport(118, var3, var2);
           } else {
-            if (var3 != rh.field_f) {
+            if (var3 != AccountFormValue.field_f) {
               this.field_q.resizeViewport(118, var3, var2);
             }
           }
@@ -139,7 +139,7 @@ final class ViewportSizingController {
         if (SocketArchiveNetworkClient.field_r != var2Lifetime1) {
           this.field_q.resizeViewport(118, var3Lifetime1, var2Lifetime1);
         } else {
-          if (var3Lifetime1 != rh.field_f) {
+          if (var3Lifetime1 != AccountFormValue.field_f) {
             this.field_q.resizeViewport(118, var3Lifetime1, var2Lifetime1);
           }
         }
@@ -218,7 +218,7 @@ final class ViewportSizingController {
           }
         }
         if (this.field_r == SocketArchiveNetworkClient.field_r &&
-          rh.field_f == this.field_g) {
+          AccountFormValue.field_f == this.field_g) {
           return;
         }
         this.field_q.resizeViewport(126, this.field_g, this.field_r);

@@ -146,7 +146,7 @@ final class il extends ResultScenePhase {
           if (50000 <= var3) {
             rc.a(1, fn.field_j, LoginMethodToken.field_g, 244, wd.field_j, 11, ArchiveNetworkClient.field_l);
           }
-          BouncyBall.j(-10935);
+          BouncyBall.queueAchievementNotices(-10935);
         }
         var3Lifetime1 = -7 % ((19 - param0) / 47);
     }

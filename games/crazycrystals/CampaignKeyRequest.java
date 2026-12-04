@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sc extends IntrusiveNode {
+final class CampaignKeyRequest extends IntrusiveNode {
     int field_k;
     static int field_h;
     static int field_g;
@@ -12,11 +12,11 @@ final class sc extends IntrusiveNode {
     public static void clearCrystalSoundPlayers(byte param0) {
         field_i = null;
         if (param0 != -34) {
-          sc.a((byte) -64);
+          CampaignKeyRequest.pollArchiveStartupStatus((byte) -64);
         }
     }
 
-    final static int a(byte param0) {
+    final static int pollArchiveStartupStatus(byte param0) {
         GrowableIntArray.field_d.pollArchiveSources(true);
         if (!oi.field_d.pollNetwork((byte) 94)) {
           return StripedProgressWidget.i(1);
@@ -33,7 +33,7 @@ final class sc extends IntrusiveNode {
         pe.field_i = param0;
     }
 
-    sc() {
+    CampaignKeyRequest() {
     }
 
     static {

@@ -301,7 +301,7 @@ final class OffsetEntityTile extends TileOverlay {
           if (var3_int > 12) {
             return false;
           }
-          var4 = fe.a(60136, param1);
+          var4 = fe.normalizeDisplayName(60136, param1);
           if (var4 != null &&
             1 <= var4.length()) {
             if (!SpatialSoundEffect.isNameSeparator(var4.charAt(0), (byte) 34) &&

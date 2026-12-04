@@ -54,7 +54,7 @@ final class QuickChatParameterType {
           o.field_f = param7;
           field_f = param3;
           ProgressDialog.field_U = param1;
-          sc.field_h = param5;
+          CampaignKeyRequest.field_h = param5;
           StyledWidgetRenderer.field_u = param6;
           SecondaryIntrusiveDeque.field_e = param2;
         } catch (RuntimeException runtimeException) {

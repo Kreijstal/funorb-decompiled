@@ -148,7 +148,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 lc.recordMaximumHeapMegabytes(24536);
                 this.b(-42);
-                MusicPatch.field_o = DraggableWidgetContainer.a(SocketArchiveNetworkClient.field_r, 6641, (java.awt.Component) ((Object) DialogMessagePane.field_D), rh.field_f);
+                MusicPatch.field_o = DraggableWidgetContainer.a(SocketArchiveNetworkClient.field_r, 6641, (java.awt.Component) ((Object) DialogMessagePane.field_D), AccountFormValue.field_f);
                 this.initializeClient((byte) -82);
                 MouseWheelInput.field_h = sn.createNanoFrameTimer(27801);
                 do {
@@ -291,7 +291,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (fieldTemp$1 > 50) {
             DisplayMode.field_f = true;
             ProxySocketConnector.field_h = ProxySocketConnector.field_h - 50;
-            DialogMessagePane.field_D.setSize(SocketArchiveNetworkClient.field_r, rh.field_f);
+            DialogMessagePane.field_D.setSize(SocketArchiveNetworkClient.field_r, AccountFormValue.field_f);
             DialogMessagePane.field_D.setVisible(true);
             if (MenuOverlay.field_d != null &&
               null == LoginPanel.field_F) {
@@ -484,7 +484,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           DialogMessagePane.field_D = (java.awt.Canvas) ((Object) new GameCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) DialogMessagePane.field_D));
-          DialogMessagePane.field_D.setSize(SocketArchiveNetworkClient.field_r, rh.field_f);
+          DialogMessagePane.field_D.setSize(SocketArchiveNetworkClient.field_r, AccountFormValue.field_f);
           if (param0 >= -38) {
             return;
           }
@@ -667,7 +667,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               if (param0 != 118) {
                 return;
               }
-              rh.field_f = param5;
+              AccountFormValue.field_f = param5;
               SecondaryNodeDequeIterator.field_b = param5;
               SocketArchiveNetworkClient.field_r = param6;
               MouseWheelInput.field_c = param6;

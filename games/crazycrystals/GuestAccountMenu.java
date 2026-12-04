@@ -61,7 +61,7 @@ final class GuestAccountMenu extends FrontendMenu {
         RgbSprite var11Lifetime1;
         RgbSprite var11Lifetime2;
         var16 = CrazyCrystals.field_B;
-        this.field_g.e(41);
+        this.field_g.drawMenuBackground(41);
         if (param0 != 8) {
           this.drawMenu(-19);
         }
@@ -80,7 +80,7 @@ final class GuestAccountMenu extends FrontendMenu {
         }
         stackIn_9_0 = this.field_g;
         stackIn_10_1 = (this.field_u) ? -1 : 10;
-        ((MainMenu) (Object) stackIn_9_0).a(stackIn_10_1, false);
+        ((MainMenu) (Object) stackIn_9_0).drawMenuItems(stackIn_10_1, false);
         if (ByteStorage.field_a != 20) {
           return;
         }
@@ -378,9 +378,9 @@ final class GuestAccountMenu extends FrontendMenu {
           return;
         }
         if (!this.field_n) {
-          this.field_g.f(-96);
-          this.field_g.c((byte) 65);
-          this.field_g.a((byte) 20, 10);
+          this.field_g.advanceMenuIntro(-96);
+          this.field_g.advanceMenuHeaderBounce((byte) 65);
+          this.field_g.retractMenuItems((byte) 20, 10);
         }
         boolean decompiledFrameRemainder0 = true;
         if (!this.field_p &&
@@ -389,7 +389,7 @@ final class GuestAccountMenu extends FrontendMenu {
             if (0 < ByteStorage.field_a) {
               ByteStorage.field_a = ByteStorage.field_a - 1;
             }
-            this.field_g.c(2, 40, 180);
+            this.field_g.increaseBackgroundFade(2, 40, 180);
             if (this.field_g.field_f < 40) {
               return;
             }
@@ -411,7 +411,7 @@ final class GuestAccountMenu extends FrontendMenu {
           if (ByteStorage.field_a < 20) {
             ByteStorage.field_a = ByteStorage.field_a + 1;
           }
-          this.field_g.c(-1);
+          this.field_g.decreaseBackgroundFade(-1);
           if (param0) {
             return;
           }
@@ -552,7 +552,7 @@ final class GuestAccountMenu extends FrontendMenu {
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "tosupport.ws");
               var3 = 103 % ((-66 - param1) / 56);
-              param0.getAppletContext().showDocument(BouncyBall.a(param0, var2, (byte) 67), "_top");
+              param0.getAppletContext().showDocument(BouncyBall.buildAppletNavigationUrl(param0, var2, (byte) 67), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

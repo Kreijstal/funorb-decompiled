@@ -131,7 +131,7 @@ abstract class AnimatedScoreTallyPhase extends ResultScenePhase {
                 AnimatedScoreTallyPhase.clearStaticReferences(true);
               }
               var2 = new java.net.URL(param0.getCodeBase(), "quit.ws");
-              param0.getAppletContext().showDocument(BouncyBall.a(param0, var2, (byte) 67), "_top");
+              param0.getAppletContext().showDocument(BouncyBall.buildAppletNavigationUrl(param0, var2, (byte) 67), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

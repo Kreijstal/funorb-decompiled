@@ -26,7 +26,7 @@ final class BoundedRandomAccessFile {
 
     final static void b(int param0) {
         String var2 = (String) null;
-        LevelSelectionMenu.a("", 79, (String) null);
+        LevelSelectionMenu.showLoginFormWithPrefill("", 79, (String) null);
         int var1 = 2 / ((1 - param0) / 38);
     }
 

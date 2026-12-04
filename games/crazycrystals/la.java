@@ -132,7 +132,7 @@ final class la {
             var5 = ra.field_c.maxLineWidth(var14, wn.field_c);
             var6Lifetime1 = ra.field_c.textHeight(var14, wn.field_c, ra.field_c.field_u + ra.field_c.field_o);
             var7Lifetime1 = (wn.field_c - var5) / 2 + SecondaryIntrusiveDeque.field_e;
-            var8 = StyledWidgetRenderer.field_u + (-var6Lifetime1 + sc.field_h) / 2;
+            var8 = StyledWidgetRenderer.field_u + (-var6Lifetime1 + CampaignKeyRequest.field_h) / 2;
             var5 += 6;
             var7Lifetime1 -= 3;
             var8 -= 3;
@@ -176,7 +176,7 @@ final class la {
             MouseInputHandler.field_c.normalizeCanvas();
             var9 = new RgbSprite(MouseInputHandler.field_c.field_n, MouseInputHandler.field_c.field_o);
             var9.bindAsRenderTarget();
-            ra.field_c.drawParagraph(var14, SecondaryIntrusiveDeque.field_e, StyledWidgetRenderer.field_u, wn.field_c, sc.field_h, 16777215, -1, 1, 1, ra.field_c.field_u + ra.field_c.field_o);
+            ra.field_c.drawParagraph(var14, SecondaryIntrusiveDeque.field_e, StyledWidgetRenderer.field_u, wn.field_c, CampaignKeyRequest.field_h, 16777215, -1, 1, 1, ra.field_c.field_u + ra.field_c.field_o);
             hb.a(3, var9.field_o, 0, var9.field_n, var9, -42, 1, 0);
             MouseInputHandler.field_c.bindAsRenderTarget();
             var9.draw(0, 0);
@@ -293,7 +293,7 @@ final class la {
               DisplayNameSelectionPanel.field_H.field_u + var1_int > IsaacRandom.field_h) {
               var2Lifetime5 = 40 + (40 * ProxyAuthenticationRequiredException.a(2047, LevelLostEntrancePhase.field_g << 4) >> 16);
               if (var2Lifetime5 <= 0) {
-                rh.a(false);
+                AccountFormValue.a(false);
                 NetworkArchiveRequest.field_v[FrontendMenu.field_a].draw(269, 340);
                 return;
               }
@@ -314,7 +314,7 @@ final class la {
               }
             }
           }
-          rh.a(false);
+          AccountFormValue.a(false);
           NetworkArchiveRequest.field_v[FrontendMenu.field_a].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

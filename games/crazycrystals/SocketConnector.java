@@ -873,7 +873,7 @@ abstract class SocketConnector {
           }
           var2Lifetime138 = LevelProgressUpdate.loadRootArchiveFile("oneplayerpuzzles", 1);
           if (null != var2Lifetime138) {
-            rh.field_d = EncodedNameLoginCredentials.a((byte) -105, var2Lifetime138);
+            AccountFormValue.field_d = EncodedNameLoginCredentials.a((byte) -105, var2Lifetime138);
           }
           var2Lifetime139 = LevelProgressUpdate.loadRootArchiveFile("twoplayerpuzzles", 1);
           if (null != var2Lifetime139) {

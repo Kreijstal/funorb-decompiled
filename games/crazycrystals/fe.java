@@ -22,7 +22,7 @@ final class fe extends ResultScenePhase {
         AccountRegistrationPanel.a(param0, (byte) 114, true);
         if (param1 != 7923) {
           CharSequence var3 = (CharSequence) null;
-          fe.a(91, (CharSequence) null);
+          fe.normalizeDisplayName(91, (CharSequence) null);
         }
     }
 
@@ -51,7 +51,7 @@ final class fe extends ResultScenePhase {
         return (ResultScenePhase) (this);
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String normalizeDisplayName(int param0, CharSequence param1) {
         int var6 = 0;
         StringBuilder discarded$0 = null;
         Object stackIn_18_0 = null;
@@ -141,11 +141,11 @@ final class fe extends ResultScenePhase {
         return null;
     }
 
-    final static void b(int param0) {
+    final static void initializeBoardSoundPlayers(int param0) {
         int var1_int = 0;
         int var2 = CrazyCrystals.field_B;
-        sc.field_i[0] = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(StyledWidgetRenderer.field_x[0], 100, 0));
-        sc.field_i[1] = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(StyledWidgetRenderer.field_x[1], 100, 0));
+        CampaignKeyRequest.field_i[0] = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(StyledWidgetRenderer.field_x[0], 100, 0));
+        CampaignKeyRequest.field_i[1] = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(StyledWidgetRenderer.field_x[1], 100, 0));
         EditableTextField.field_B = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(nk.field_j, 100, 0));
         ua.field_a = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(BallCountStep.field_i, 100, 0));
         TeleportTile.field_n = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(aq.field_t, 100, 0));
@@ -175,7 +175,7 @@ final class fe extends ResultScenePhase {
           ScoreModifier.field_f = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(tg.field_c, 100, 0));
           DraggableWidgetContainer.field_E = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ProxyAuthenticationRequiredException.field_b, 100, 0));
           LaserHubTile.field_q = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(EditableTextField.field_H, 100, 0));
-          NameAvailabilityCheck.b((byte) -122);
+          NameAvailabilityCheck.initializePlayerDeathSoundPlayers((byte) -122);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "fe.G(" + param0 + ')');
         }

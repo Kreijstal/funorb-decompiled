@@ -21,7 +21,7 @@ final class gm {
             }
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "toserverlist.ws");
-              param0.getAppletContext().showDocument(BouncyBall.a(param0, var2, (byte) 67), "_top");
+              param0.getAppletContext().showDocument(BouncyBall.buildAppletNavigationUrl(param0, var2, (byte) 67), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

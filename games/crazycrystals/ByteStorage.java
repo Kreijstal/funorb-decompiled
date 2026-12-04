@@ -2309,7 +2309,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("loading_levels", 5236);
                 if (var2 != null) {
-                  rh.field_e = EncodedNameLoginCredentials.a((byte) -98, var2);
+                  AccountFormValue.field_e = EncodedNameLoginCredentials.a((byte) -98, var2);
                 }
                 var2 = WhirlpoolHasher.a("loading_extradata", 5236);
                 if (var2 != null) {

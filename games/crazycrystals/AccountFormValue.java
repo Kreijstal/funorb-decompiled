@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rh {
+final class AccountFormValue {
     static int field_f;
     static String field_d;
     static boolean[] field_a;
@@ -10,11 +10,11 @@ final class rh {
     static PcmSample field_g;
     private boolean field_b;
 
-    rh(String param0) {
+    AccountFormValue(String param0) {
         this(param0, false);
     }
 
-    final String a(byte param0) {
+    final String getValue(byte param0) {
         if (param0 != -108) {
           field_a = (boolean[]) null;
         }
@@ -31,7 +31,7 @@ final class rh {
         field_g = null;
     }
 
-    final boolean a(int param0) {
+    final boolean shouldIncludeValue(int param0) {
         if (param0 >= -101) {
           field_a = (boolean[]) null;
         }
@@ -125,7 +125,7 @@ final class rh {
         }
     }
 
-    final static rh b(int param0) {
+    final static AccountFormValue getSecondaryAccountFormValue(int param0) {
         if (param0 != 365) {
           field_e = (String) null;
         }
@@ -134,10 +134,10 @@ final class rh {
           var1.indexOf('@') >= 0) {
           var1 = "";
         }
-        return new rh(vg.b((byte) -29), ArchiveProvider.b(param0 - 359));
+        return new AccountFormValue(vg.b((byte) -29), ArchiveProvider.b(param0 - 359));
     }
 
-    rh(String param0, boolean param1) {
+    AccountFormValue(String param0, boolean param1) {
         RuntimeException runtimeException = null;
         boolean stackIn_4_1 = false;
         RuntimeException stackIn_11_0 = null;

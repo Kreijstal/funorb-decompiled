@@ -122,7 +122,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
 
     final void updateMenu(boolean param0) {
         int var2;
-        this.field_f.c(-1);
+        this.field_f.decreaseBackgroundFade(-1);
         if (0 != this.field_f.field_f) {
           if (!param0) {
             return;

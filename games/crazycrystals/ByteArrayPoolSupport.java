@@ -52,7 +52,7 @@ final class ByteArrayPoolSupport {
           MouseWheelInput.field_a = new int[LoginCredentials.field_a];
           uo.field_k = new int[LoginCredentials.field_a];
           PacketBuffer.field_g = new byte[LoginCredentials.field_a][];
-          rh.field_a = new boolean[LoginCredentials.field_a];
+          AccountFormValue.field_a = new boolean[LoginCredentials.field_a];
           je.field_c = new int[LoginCredentials.field_a];
           ui.field_c = new byte[LoginCredentials.field_a][];
           uo.field_l = new int[LoginCredentials.field_a];
@@ -139,7 +139,7 @@ final class ByteArrayPoolSupport {
                 }
               }
             }
-            rh.field_a[var4Lifetime5] = var10 != 0;
+            AccountFormValue.field_a[var4Lifetime5] = var10 != 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

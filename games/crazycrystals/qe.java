@@ -133,7 +133,7 @@ final class qe extends ScoreModifier {
                 var4Lifetime2 = var4Lifetime2 + var2.substring(var3);
               }
               var5 = new java.net.URL(param1.getCodeBase(), var4Lifetime2);
-              param1.getAppletContext().showDocument(BouncyBall.a(param1, var5, (byte) 67), "_self");
+              param1.getAppletContext().showDocument(BouncyBall.buildAppletNavigationUrl(param1, var5, (byte) 67), "_self");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

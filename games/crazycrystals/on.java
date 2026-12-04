@@ -58,7 +58,7 @@ final class on {
             try {
               var2_int = 10 % ((-8 - param0) / 55);
               var3 = new java.net.URL(param1.getCodeBase(), "subscribe.ws");
-              param1.getAppletContext().showDocument(BouncyBall.a(param1, var3, (byte) 67), "_top");
+              param1.getAppletContext().showDocument(BouncyBall.buildAppletNavigationUrl(param1, var3, (byte) 67), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (Exception) (Object) decompiledCaughtException;

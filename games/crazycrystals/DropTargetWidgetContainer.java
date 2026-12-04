@@ -46,7 +46,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(byte param0, int param1, sc param2) {
+    final static void writeCampaignKeyRequest(byte param0, int param1, CampaignKeyRequest param2) {
         CipherPacketBuffer var3 = null;
         try {
           var3 = tp.field_f;

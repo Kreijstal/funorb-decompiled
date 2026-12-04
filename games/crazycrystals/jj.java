@@ -71,7 +71,7 @@ final class jj {
               ScoreTallyRevealPhase.field_k = of.field_F;
             }
             if (ScoreTallyRevealPhase.field_k == of.field_F &&
-              PlayerTileEntity.a(1, (byte) 50)) {
+              PlayerTileEntity.tryReadGameConnectionBytes(1, (byte) 50)) {
               var6_int = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               ConfirmedEmailAvailabilityValidator.field_n.position = 0;
               if (var6_int == 0) {
@@ -83,7 +83,7 @@ final class jj {
               }
             }
             if (ScoreTallyRevealPhase.field_k == SecondCrystalRevealStep.field_j &&
-              PlayerTileEntity.a(8, (byte) 90)) {
+              PlayerTileEntity.tryReadGameConnectionBytes(8, (byte) 90)) {
               stackIn_24_0 = ConfirmedEmailAvailabilityValidator.field_n;
               stackIn_25_1 = !(param1);
               CipherPacketBuffer.field_m = ((CipherPacketBuffer) (Object) stackIn_24_0).readLong(stackIn_25_1);
@@ -93,7 +93,7 @@ final class jj {
             }
             boolean decompiledFrameRemainder0 = true;
             if (ImageProducerRasterBuffer.field_k == ScoreTallyRevealPhase.field_k &&
-              PlayerTileEntity.a(1, (byte) -70)) {
+              PlayerTileEntity.tryReadGameConnectionBytes(1, (byte) -70)) {
               var6_intLifetime1 = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               FullscreenNoticeType.field_b = var6_intLifetime1;
               NetworkArchiveRequest.field_r = null;
@@ -148,7 +148,7 @@ final class jj {
               }
               je.field_g = ConfirmedEmailAvailabilityValidator.field_n.readString(119);
               var11 = (CharSequence) ((Object) je.field_g);
-              ArchiveProvider.field_b = fe.a(60136, var11);
+              ArchiveProvider.field_b = fe.normalizeDisplayName(60136, var11);
               ProgressDialog.field_V = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               ScoreTallyRevealPhase.field_k = LevelCompleteEntrancePhase.field_h;
               if (mk.field_c.getLoginRequestType(0) == of.field_C) {

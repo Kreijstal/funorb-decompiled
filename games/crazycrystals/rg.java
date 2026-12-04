@@ -34,7 +34,7 @@ final class rg {
             return (ce) (stackIn_7_0);
           }
           var7 = (CharSequence) ((Object) param0);
-          var2 = fe.a(60136, var7);
+          var2 = fe.normalizeDisplayName(60136, var7);
           if (var2 == null) {
             return null;
           }
@@ -42,7 +42,7 @@ final class rg {
           var4 = -77 % ((-63 - param1) / 52);
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_fb);
-            var5 = fe.a(60136, var8);
+            var5 = fe.normalizeDisplayName(60136, var8);
             if (var5.equals(var2)) {
               stackIn_17_0 = var3;
               return stackIn_17_0;
@@ -96,7 +96,7 @@ final class rg {
             var3_int = 1;
             if (param1 == 10) {
               var3_int = 0;
-              BouncyBall.f((byte) -10);
+              BouncyBall.showDisplayNameSelection((byte) -10);
             }
             if (var3_int != 0) {
               if (StrongCacheEntry.field_q) {

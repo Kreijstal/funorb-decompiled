@@ -111,7 +111,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               LaserBeamTile.e((byte) 109);
             }
           } else {
-            WeightedCacheEntry.e(-16);
+            WeightedCacheEntry.readCampaignKeyResponse(-16);
           }
           return;
         }
@@ -142,7 +142,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             throw new IllegalStateException();
           }
           if (var4 == 1) {
-            var5_int = UiWidget.a(BouncyBall.h(26500), param1 + 194, rh.b(param1 + 459));
+            var5_int = UiWidget.a(BouncyBall.getCurrentAccountNameValue(26500), param1 + 194, AccountFormValue.getSecondaryAccountFormValue(param1 + 459));
             if (-1 != var5_int) {
               PuzzleTile.setAccountResponseMessage((byte) 125, ScoreTallyRevealPhase.field_o, MainMenu.field_j, var5_int);
               ScoreTallyRevealPhase.field_o = null;
@@ -503,7 +503,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           LabeledWidgetContainer.field_E == 0) {
           stackIn_25_0 = (LabeledWidgetContainer.field_E != -1) ? 0 : 1;
           var3Lifetime1 = stackIn_25_0;
-          LabeledWidgetContainer.field_E = sc.a((byte) -98);
+          LabeledWidgetContainer.field_E = CampaignKeyRequest.pollArchiveStartupStatus((byte) -98);
           if (var3Lifetime1 != 0 &&
             LabeledWidgetContainer.field_E == 0 &&
             hp.field_s == 11 &&

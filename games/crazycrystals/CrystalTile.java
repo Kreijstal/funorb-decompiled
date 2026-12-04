@@ -179,7 +179,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
           je.field_j = je.field_j - 8;
           ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
           fn.field_j = fn.field_j + wd.field_j;
-          sc.field_i[this.field_n].accumulateSpatialSound(128, 12 * (param5 + param2), 12 * (param3 + param0), 0, (byte) -111);
+          CampaignKeyRequest.field_i[this.field_n].accumulateSpatialSound(128, 12 * (param5 + param2), 12 * (param3 + param0), 0, (byte) -111);
           gm.field_c[this.field_n] = gm.field_c[this.field_n] - 1;
           var10 = (PlayerTileEntity) (param1);
           var11 = var10;

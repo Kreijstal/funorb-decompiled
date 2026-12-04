@@ -116,14 +116,14 @@ final class ResumeLoginMenu extends FrontendMenu {
           if (this.field_j < 20) {
             this.field_j = this.field_j + 1;
           }
-          this.field_f.c(-1);
+          this.field_f.decreaseBackgroundFade(-1);
           super.updateMenu(param0);
           return;
         }
         if (this.field_j > 0) {
           this.field_j = this.field_j - 1;
         }
-        this.field_f.c(2, 40, 180);
+        this.field_f.increaseBackgroundFade(2, 40, 180);
         if (this.field_f.field_f < 40) {
           return;
         }
@@ -138,7 +138,7 @@ final class ResumeLoginMenu extends FrontendMenu {
             if (this.field_j < 20) {
               this.field_j = this.field_j + 1;
             }
-            this.field_f.c(-1);
+            this.field_f.decreaseBackgroundFade(-1);
             super.updateMenu(param0);
           } else {
             EmailLoginCredentials.a((byte) -12);

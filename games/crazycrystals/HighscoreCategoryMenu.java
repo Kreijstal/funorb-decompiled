@@ -53,9 +53,9 @@ final class HighscoreCategoryMenu extends FrontendMenu {
           return;
         }
         if (!this.field_q) {
-          this.field_g.f(-112);
-          this.field_g.c((byte) 73);
-          this.field_g.a((byte) 20, this.field_h);
+          this.field_g.advanceMenuIntro(-112);
+          this.field_g.advanceMenuHeaderBounce((byte) 73);
+          this.field_g.retractMenuItems((byte) 20, this.field_h);
         }
         if (this.field_p) {
           if (BouncyBall.field_B > 0) {
@@ -70,7 +70,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
           if (BouncyBall.field_B > 0) {
             BouncyBall.field_B = BouncyBall.field_B - 1;
           }
-          this.field_g.c(2, 40, 180);
+          this.field_g.increaseBackgroundFade(2, 40, 180);
           if (this.field_g.field_f < 40) {
             return;
           }
@@ -92,7 +92,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         if (param0) {
           this.field_q = true;
         }
-        this.field_g.c(-1);
+        this.field_g.decreaseBackgroundFade(-1);
         do {
           if (!ge.b(-59)) {
             this.a((byte) 118);
@@ -269,7 +269,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
           !rc.a(-56)) {
           this.field_k = EmailValidationError.a(this.field_i, 125, 3, 10, 1);
         }
-        this.field_g.e(75);
+        this.field_g.drawMenuBackground(75);
         var2 = BouncyBall.field_B * (580 * BouncyBall.field_B) / 400 + 30;
         stackIn_6_0 = (!this.field_q) ? 110 : 80;
         var3 = stackIn_6_0;
@@ -284,7 +284,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         } else {
           stackIn_11_1 = this.field_h;
         }
-        ((MainMenu) (Object) stackIn_10_0).a(stackIn_11_1, false);
+        ((MainMenu) (Object) stackIn_10_0).drawMenuItems(stackIn_11_1, false);
         if (BouncyBall.field_B != 20) {
           return;
         }

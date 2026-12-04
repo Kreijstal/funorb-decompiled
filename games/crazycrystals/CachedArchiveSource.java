@@ -611,7 +611,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           while (true) {
             if (stackIn_21_0 < 0) {
               ConfirmedEmailAvailabilityValidator.field_n.position = 0;
-              if (!PlayerTileEntity.a(1, (byte) 104)) {
+              if (!PlayerTileEntity.tryReadGameConnectionBytes(1, (byte) 104)) {
                 return false;
               }
               sm.field_i = ConfirmedEmailAvailabilityValidator.field_n.readCipheredByte(true);

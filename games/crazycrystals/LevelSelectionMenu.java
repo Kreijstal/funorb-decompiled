@@ -20,7 +20,7 @@ final class LevelSelectionMenu extends FrontendMenu {
     private PuzzleTile[][] field_p;
     private int field_j;
 
-    private final void c(int param0) {
+    private final void moveSelectionBeforeHiddenRange(int param0) {
         int discarded$0 = 0;
         int var2;
         if (this.field_r != 1) {
@@ -48,7 +48,7 @@ final class LevelSelectionMenu extends FrontendMenu {
           this.field_e = var2 - 1;
         }
         if (param0 > -19) {
-          discarded$0 = this.c((byte) -122);
+          discarded$0 = this.getMaximumLevelScroll((byte) -122);
         }
         if (var2 < 42) {
           var2 = 42;
@@ -60,12 +60,12 @@ final class LevelSelectionMenu extends FrontendMenu {
         return;
     }
 
-    private final int b(int param0, int param1) {
+    private final int getLevelRowY(int param0, int param1) {
         int var5 = 0;
         int var3 = param0;
         int var4 = this.field_m;
-        var3 = var3 + this.c(param0, 20);
-        var4 = var4 + this.c(this.field_m, 20);
+        var3 = var3 + this.getLevelRowIndexAdjustment(param0, 20);
+        var4 = var4 + this.getLevelRowIndexAdjustment(this.field_m, 20);
         int var6 = 74 % ((42 - param1) / 54);
         if (var4 > 13) {
           var5 = -(20 * this.field_j) + 230;
@@ -75,14 +75,14 @@ final class LevelSelectionMenu extends FrontendMenu {
         return var5 + var3 * 20;
     }
 
-    private final int c(byte param0) {
+    private final int getMaximumLevelScroll(byte param0) {
         int var3 = -16 / ((-24 - param0) / 37);
         int var2 = -7 + this.field_m;
-        var2 = var2 + this.c(this.field_m, 20);
+        var2 = var2 + this.getLevelRowIndexAdjustment(this.field_m, 20);
         return var2;
     }
 
-    private final boolean f(int param0, int param1) {
+    private final boolean canStartLevel(int param0, int param1) {
         if (param0 < this.field_s) {
           return true;
         }
@@ -110,13 +110,13 @@ final class LevelSelectionMenu extends FrontendMenu {
           this.field_m = param3;
           this.field_n = param0;
           this.field_r = param1;
-          this.b(false);
+          this.rebuildLevelList(false);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "da.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
-    private final int e(int param0, int param1) {
+    private final int getCollapsedLevelRangeEnd(int param0, int param1) {
         int discarded$0 = 0;
         if (this.field_r != 1) {
           return param1;
@@ -150,12 +150,12 @@ final class LevelSelectionMenu extends FrontendMenu {
           var3 = param1;
         }
         if (param0 < 101) {
-          discarded$0 = this.c(24, 119);
+          discarded$0 = this.getLevelRowIndexAdjustment(24, 119);
         }
         return var3;
     }
 
-    private final String a(String param0, int param1, int param2) {
+    private final String formatLevelRowNumber(String param0, int param1, int param2) {
         int var4_int = 0;
         RuntimeException var4 = null;
         String stackIn_5_0 = null;
@@ -173,7 +173,7 @@ final class LevelSelectionMenu extends FrontendMenu {
             stackIn_5_0 = (String) (param0);
             return stackIn_5_0;
           }
-          var4_int = this.e(118, param1);
+          var4_int = this.getCollapsedLevelRangeEnd(118, param1);
           if (param1 == var4_int) {
             stackIn_10_0 = (String) (param0);
             return stackIn_10_0;
@@ -194,7 +194,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         }
     }
 
-    final static boolean a(int param0, byte param1, boolean param2, int param3) {
+    final static boolean rankingEntryPrecedes(int param0, byte param1, boolean param2, int param3) {
         int var4;
         int var5;
         int var6;
@@ -255,22 +255,22 @@ final class LevelSelectionMenu extends FrontendMenu {
         var10 = CrazyCrystals.field_B;
         if (this.field_f &&
           StripedProgressWidget.field_x < 20) {
-          this.field_n.e(122);
-          this.g(-47);
+          this.field_n.drawMenuBackground(122);
+          this.drawLevelListBackdrop(-47);
         } else {
           if (this.field_n.field_f > 0) {
-            this.field_n.e(48);
-            this.g(param0 ^ 121);
+            this.field_n.drawMenuBackground(48);
+            this.drawLevelListBackdrop(param0 ^ 121);
           } else {
-            this.field_n.e(18);
-            this.g(param0 + 112);
+            this.field_n.drawMenuBackground(18);
+            this.drawLevelListBackdrop(param0 + 112);
             stackIn_6_0 = this.field_n;
             if (this.field_k) {
               stackIn_7_1 = -1;
             } else {
               stackIn_7_1 = this.field_r;
             }
-            ((MainMenu) (Object) stackIn_6_0).a(stackIn_7_1, false);
+            ((MainMenu) (Object) stackIn_6_0).drawMenuItems(stackIn_7_1, false);
           }
         }
         var2 = StripedProgressWidget.field_x * (336 * StripedProgressWidget.field_x) / 400 - 16;
@@ -282,9 +282,9 @@ final class LevelSelectionMenu extends FrontendMenu {
         if (param0 != 8) {
           return;
         }
-        this.c(true);
+        this.updateLevelPreview(true);
         if (this.field_e >= 0 &&
-          this.f(this.field_e, 59)) {
+          this.canStartLevel(this.field_e, 59)) {
           var11 = this.field_p;
           var3 = var11;
           var4 = this.field_h;
@@ -313,7 +313,7 @@ final class LevelSelectionMenu extends FrontendMenu {
           SoftwareRasterizer.fillRectangleAlpha(31, 130, 320, 320, 0, 192);
           if (this.field_e >= 0) {
             if (this.field_e >= this.field_g) {
-              if (this.e(param0 + 112, this.field_e) == this.field_e) {
+              if (this.getCollapsedLevelRangeEnd(param0 + 112, this.field_e) == this.field_e) {
                 var3_ref = an.field_u;
               } else {
                 var3_ref = MirrorTile.field_t;
@@ -322,7 +322,7 @@ final class LevelSelectionMenu extends FrontendMenu {
               var4_ref_String = vl.field_c;
             } else {
               var5 = 8438015;
-              if (this.e(118, this.field_e) != this.field_e) {
+              if (this.getCollapsedLevelRangeEnd(118, this.field_e) != this.field_e) {
                 var3_ref = LoginMethodToken.field_a;
               } else {
                 var3_ref = go.field_k;
@@ -341,11 +341,11 @@ final class LevelSelectionMenu extends FrontendMenu {
         if (StripedProgressWidget.field_x == 20) {
           go.field_l.drawRightAligned(WeightedLruCache.field_b, 611, 54, 16777215, -1);
           SoftwareRasterizer.fillRectangle(383, 60, 228, 2, 12640511);
-          this.b(this.field_m, 22370, this.field_d.length);
+          this.drawLevelListItems(this.field_m, 22370, this.field_d.length);
         }
     }
 
-    private final void c(boolean param0) {
+    private final void updateLevelPreview(boolean param0) {
         int var10;
         kb var3;
         PuzzleTile[][] var4;
@@ -357,7 +357,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         var10 = CrazyCrystals.field_B;
         if (this.field_o != this.field_e) {
           if (0 <= this.field_e &&
-            this.f(this.field_e, 56)) {
+            this.canStartLevel(this.field_e, 56)) {
             var11 = ModalDialogHost.field_z[this.field_r];
             var3 = (kb) (var11.elementAt(this.field_e));
             var4 = var3.field_b;
@@ -387,7 +387,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         }
     }
 
-    private final void g(int param0) {
+    private final void drawLevelListBackdrop(int param0) {
         int var2;
         int var3;
         int var4;
@@ -410,7 +410,7 @@ final class LevelSelectionMenu extends FrontendMenu {
           }
         }
         if (StripedProgressWidget.field_x == 20) {
-          this.b(0, 22370, this.field_m);
+          this.drawLevelListItems(0, 22370, this.field_m);
         }
         var2Lifetime1 = -56 / ((32 - param0) / 59);
     }
@@ -423,13 +423,13 @@ final class LevelSelectionMenu extends FrontendMenu {
           this.field_m > this.field_b.field_c &&
           this.field_b.isClickOrConfirmRequested(true)) {
           this.field_e = this.field_b.field_c;
-          this.d(24902);
+          this.scrollToSelectedLevel(24902);
           return true;
         }
         if (this.field_b.field_c == this.field_m &&
           this.field_b.isClickOrConfirmRequested(true) &&
           this.field_e >= 0 &&
-          this.f(this.field_e, 117)) {
+          this.canStartLevel(this.field_e, 117)) {
           this.field_f = true;
           return true;
         }
@@ -451,14 +451,14 @@ final class LevelSelectionMenu extends FrontendMenu {
         }
         if (this.field_b.field_c == 4 + this.field_m &&
           this.field_b.isActivationRequested(96) &&
-          this.field_j < this.c((byte) 98)) {
+          this.field_j < this.getMaximumLevelScroll((byte) 98)) {
           this.field_j = this.field_j + 1;
           return false;
         }
         return false;
     }
 
-    private final int c(int param0, int param1) {
+    private final int getLevelRowIndexAdjustment(int param0, int param1) {
         int var3;
         int var4;
         int var5;
@@ -547,17 +547,17 @@ final class LevelSelectionMenu extends FrontendMenu {
         return var3;
     }
 
-    private final void d(int param0) {
+    private final void scrollToSelectedLevel(int param0) {
         boolean discarded$0 = false;
-        if (this.d(this.field_e, -1)) {
+        if (this.isLevelRowHidden(this.field_e, -1)) {
           return;
         }
         if (param0 != 24902) {
-          discarded$0 = this.f(72, 53);
+          discarded$0 = this.canStartLevel(72, 53);
         }
         this.field_j = this.field_e;
-        this.field_j = this.field_j + this.c(this.field_e, param0 - 24882);
-        this.e(17832);
+        this.field_j = this.field_j + this.getLevelRowIndexAdjustment(this.field_e, param0 - 24882);
+        this.clampLevelScroll(17832);
     }
 
     final static int updateMembershipSlides(boolean param0, boolean param1) {
@@ -724,9 +724,9 @@ final class LevelSelectionMenu extends FrontendMenu {
           this.field_n.updateMenu(param0);
           return;
         }
-        this.field_n.f(-116);
-        this.field_n.c((byte) 111);
-        this.field_n.a((byte) 20, this.field_r);
+        this.field_n.advanceMenuIntro(-116);
+        this.field_n.advanceMenuHeaderBounce((byte) 111);
+        this.field_n.retractMenuItems((byte) 20, this.field_r);
         if (this.field_f) {
           if (StripedProgressWidget.field_x > 0) {
             StripedProgressWidget.field_x = StripedProgressWidget.field_x - 1;
@@ -740,7 +740,7 @@ final class LevelSelectionMenu extends FrontendMenu {
           if (0 < StripedProgressWidget.field_x) {
             StripedProgressWidget.field_x = StripedProgressWidget.field_x - 1;
           }
-          this.field_n.c(2, 40, 180);
+          this.field_n.increaseBackgroundFade(2, 40, 180);
           if (40 > this.field_n.field_f) {
             return;
           }
@@ -753,22 +753,22 @@ final class LevelSelectionMenu extends FrontendMenu {
           this.field_q = false;
           this.field_l = false;
           if (!rc.a(-71)) {
-            this.b(false);
+            this.rebuildLevelList(false);
           }
         }
         if (StripedProgressWidget.field_x < 20) {
           StripedProgressWidget.field_x = StripedProgressWidget.field_x + 1;
         }
-        this.field_n.c(-1);
+        this.field_n.decreaseBackgroundFade(-1);
         if (!this.field_b.isPointerHeld(-1)) {
           this.field_j = this.field_j + 3 * of.field_H;
-          this.e(17832);
+          this.clampLevelScroll(17832);
           while (ge.b(-35)) {
             if (WallTile.field_q == 80) {
               if (this.field_m > this.field_b.field_c &&
                 this.field_e >= 0) {
                 if (0 <= this.field_e &&
-                  this.f(this.field_e, 32)) {
+                  this.canStartLevel(this.field_e, 32)) {
                   this.field_b.field_c = this.field_m;
                 } else if (rc.a(-69)) {
                   this.field_b.field_c = 1 + this.field_m;
@@ -784,7 +784,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                   }
                   this.field_e = stackIn_41_1;
                 }
-                this.d(24902);
+                this.scrollToSelectedLevel(24902);
                 this.field_b.field_c = this.field_e;
               }
               this.field_b.field_i = false;
@@ -803,7 +803,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                       }
                       this.field_e = stackIn_59_1;
                     }
-                    this.d(24902);
+                    this.scrollToSelectedLevel(24902);
                     this.field_b.field_c = this.field_e;
                   }
                 } else {
@@ -813,7 +813,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                   if (this.field_e < 0) {
                     continue;
                   }
-                  if (!this.f(this.field_e, 65)) {
+                  if (!this.canStartLevel(this.field_e, 65)) {
                     continue;
                   }
                 }
@@ -842,7 +842,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                   if (0 > this.field_e) {
                     continue;
                   }
-                  if (!this.f(this.field_e, 8)) {
+                  if (!this.canStartLevel(this.field_e, 8)) {
                     continue;
                   }
                 }
@@ -862,12 +862,12 @@ final class LevelSelectionMenu extends FrontendMenu {
                       if (this.field_e < 0) {
                         this.field_e = -1 + this.field_m;
                       }
-                      this.d(24902);
+                      this.scrollToSelectedLevel(24902);
                       this.field_b.field_c = this.field_e;
                     } else {
                       if (0 < this.field_e) {
                         this.field_e = this.field_e - 1;
-                        this.d(24902);
+                        this.scrollToSelectedLevel(24902);
                         this.field_b.field_c = this.field_e;
                       } else {
                         this.field_b.field_c = 2 + this.field_m;
@@ -884,7 +884,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                   if (this.field_e < 0) {
                     continue;
                   }
-                  if (!this.f(this.field_e, 20)) {
+                  if (!this.canStartLevel(this.field_e, 20)) {
                     continue;
                   }
                 }
@@ -892,7 +892,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                   !rc.a(-93)) {
                   continue;
                 }
-                if (this.d(this.field_b.field_c, -1)) {
+                if (this.isLevelRowHidden(this.field_b.field_c, -1)) {
                   continue;
                 }
                 break;
@@ -909,7 +909,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                       this.field_e < 0) {
                       if (this.field_e < this.field_m - 1) {
                         this.field_e = this.field_e + 1;
-                        this.d(24902);
+                        this.scrollToSelectedLevel(24902);
                         this.field_b.field_c = this.field_e;
                       } else {
                         this.field_b.field_c = this.field_m;
@@ -924,7 +924,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                   if (this.field_e < 0) {
                     continue;
                   }
-                  if (!this.f(this.field_e, 23)) {
+                  if (!this.canStartLevel(this.field_e, 23)) {
                     continue;
                   }
                 }
@@ -932,7 +932,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                   !rc.a(-46)) {
                   continue;
                 }
-                if (this.d(this.field_b.field_c, -1)) {
+                if (this.isLevelRowHidden(this.field_b.field_c, -1)) {
                   continue;
                 }
                 break;
@@ -947,8 +947,8 @@ final class LevelSelectionMenu extends FrontendMenu {
               if (this.field_e < 0) {
                 this.field_e = 0;
               }
-              this.c(-62);
-              this.d(24902);
+              this.moveSelectionBeforeHiddenRange(-62);
+              this.scrollToSelectedLevel(24902);
               this.field_b.field_i = false;
               this.field_b.field_c = this.field_e;
             }
@@ -960,21 +960,21 @@ final class LevelSelectionMenu extends FrontendMenu {
               if (-1 + this.field_m < this.field_e) {
                 this.field_e = -1 + this.field_m;
               }
-              this.f(-101);
-              this.d(24902);
+              this.moveSelectionPastHiddenRange(-101);
+              this.scrollToSelectedLevel(24902);
               this.field_b.field_c = this.field_e;
               this.field_b.field_i = false;
             }
             if (WallTile.field_q == 102) {
               this.field_e = 0;
-              this.d(24902);
+              this.scrollToSelectedLevel(24902);
               this.field_b.field_i = false;
               this.field_b.field_c = this.field_e;
             }
             if (103 == WallTile.field_q) {
               this.field_e = this.field_m - 1;
-              this.f(116);
-              this.d(24902);
+              this.moveSelectionPastHiddenRange(116);
+              this.scrollToSelectedLevel(24902);
               this.field_b.field_c = this.field_e;
               this.field_b.field_i = false;
             }
@@ -991,7 +991,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                 return;
               }
               if (this.field_e >= 0 &&
-                this.f(this.field_e, 119)) {
+                this.canStartLevel(this.field_e, 119)) {
                 this.field_f = true;
                 return;
               }
@@ -1009,7 +1009,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         for (var4 = 0; this.field_d.length > var4; var4++) {
           if (this.field_d[var4] != null && (var4 != this.field_m ||
             0 <= this.field_e &&
-            this.f(this.field_e, 46))) {
+            this.canStartLevel(this.field_e, 46))) {
             if (this.field_d[var4].b(0)) {
               var2 = var4;
             }
@@ -1025,10 +1025,10 @@ final class LevelSelectionMenu extends FrontendMenu {
         var7 = 0;
         var4Lifetime1 = var7;
         if (param0) {
-          discarded$0 = this.c((byte) 35);
+          discarded$0 = this.getMaximumLevelScroll((byte) 35);
         }
         while (this.field_m > var7) {
-          var5 = this.b(var7, -19);
+          var5 = this.getLevelRowY(var7, -19);
           if (var5 < this.field_d[var7].field_d) {
             dupTemp$1 = this.field_d[var7];
             dupTemp$1.field_d = dupTemp$1.field_d + (var5 - this.field_d[var7].field_d >> 3);
@@ -1041,7 +1041,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         return;
     }
 
-    final static void a(String param0, int param1, String param2) {
+    final static void showLoginFormWithPrefill(String param0, int param1, String param2) {
         if (SectorCacheStore.field_a != null) {
           SectorCacheStore.field_a.closeDialog((byte) -18);
         }
@@ -1056,7 +1056,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         }
     }
 
-    private final boolean d(int param0, int param1) {
+    private final boolean isLevelRowHidden(int param0, int param1) {
         if (this.field_r != 1) {
           return false;
         }
@@ -1101,7 +1101,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         return false;
     }
 
-    private final void f(int param0) {
+    private final void moveSelectionPastHiddenRange(int param0) {
         int var2;
         int var3;
         if (this.field_r != 1) {
@@ -1150,7 +1150,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         return;
     }
 
-    private final void b(boolean param0) {
+    private final void rebuildLevelList(boolean param0) {
         int var3 = 0;
         int stackIn_12_1 = 0;
         String var4;
@@ -1189,13 +1189,13 @@ final class LevelSelectionMenu extends FrontendMenu {
           stackIn_12_1 = 0;
         }
         this.field_e = stackIn_12_1;
-        this.d(24902);
+        this.scrollToSelectedLevel(24902);
         this.field_b.field_c = -1;
         var9 = ModalDialogHost.field_z[this.field_r];
         this.field_d = new MenuControl[5 + this.field_m];
         for (var3 = 0; this.field_m > var3; var3++) {
           var4 = sm.field_h;
-          if (this.f(var3, 4)) {
+          if (this.canStartLevel(var3, 4)) {
             var10 = (kb) (var9.elementAt(var3));
             var11 = var10.field_e;
             var4 = var11;
@@ -1218,7 +1218,7 @@ final class LevelSelectionMenu extends FrontendMenu {
           var12 = 1 + var3 + ". ";
           var7Lifetime1 = var12;
           var7Lifetime2 = var12;
-          var6 = this.a(var12, var3, 20);
+          var6 = this.formatLevelRowNumber(var12, var3, 20);
           var7Lifetime3 = var6;
           var7Lifetime4 = var6;
           var7Lifetime5 = null;
@@ -1236,7 +1236,7 @@ final class LevelSelectionMenu extends FrontendMenu {
               var7Lifetime5 = CipherPacketBuffer.field_t[3];
             }
           }
-          this.field_d[var3] = (MenuControl) ((Object) new an(-go.field_l.stringWidth(var12) + 410, this.b(var3, -15), var6 + var4, 0, (String) (var7Lifetime5)));
+          this.field_d[var3] = (MenuControl) ((Object) new an(-go.field_l.stringWidth(var12) + 410, this.getLevelRowY(var3, -15), var6 + var4, 0, (String) (var7Lifetime5)));
         }
         if (rc.a(-98)) {
           this.field_d[this.field_m] = (MenuControl) ((Object) new TextMenuButton(380, 398, 240, TextMenuButton.field_m, 2));
@@ -1249,7 +1249,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         this.field_d[4 + this.field_m] = (MenuControl) ((Object) new wd(600, 250, 30, 30, true));
     }
 
-    private final void b(int param0, int param1, int param2) {
+    private final void drawLevelListItems(int param0, int param1, int param2) {
         int var4 = 0;
         MenuControl stackIn_44_0 = null;
         boolean stackIn_45_1 = false;
@@ -1257,18 +1257,18 @@ final class LevelSelectionMenu extends FrontendMenu {
         int var6;
         var6 = CrazyCrystals.field_B;
         if (param1 != 22370) {
-          this.e(-89);
+          this.clampLevelScroll(-89);
         }
         for (var4 = param0; var4 < param2; var4++) {
           if (null != this.field_d[var4] && ((this.field_m != var4 ||
             this.field_e >= 0 &&
-            this.f(this.field_e, 42)) &&
+            this.canStartLevel(this.field_e, 42)) &&
             (var4 != this.field_m + 3 ||
             13 < this.field_m &&
             6 < this.field_j) &&
             (var4 != 4 + this.field_m ||
             this.field_m > 13 &&
-            !(this.field_j >= this.c((byte) -90))))) {
+            !(this.field_j >= this.getMaximumLevelScroll((byte) -90))))) {
             var5 = 8438015;
             if (this.field_m <= var4) {
               var5 = 12640511;
@@ -1290,9 +1290,9 @@ final class LevelSelectionMenu extends FrontendMenu {
         }
     }
 
-    private final void e(int param0) {
+    private final void clampLevelScroll(int param0) {
         int var2;
-        var2 = this.c((byte) -99);
+        var2 = this.getMaximumLevelScroll((byte) -99);
         if (this.field_j < 6) {
           this.field_j = 6;
         } else {

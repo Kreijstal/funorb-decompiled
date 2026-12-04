@@ -698,7 +698,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static int a(rh param0, int param1, rh param2) {
+    final static int a(AccountFormValue param0, int param1, AccountFormValue param2) {
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;

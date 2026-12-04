@@ -99,9 +99,9 @@ final class gg {
     }
 
     final static int a(boolean param0, byte param1, int param2, String param3, int param4, String param5, String param6) {
-        rh var7 = null;
+        AccountFormValue var7 = null;
         RuntimeException var7_ref = null;
-        rh var8 = null;
+        AccountFormValue var8 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
         RuntimeException stackIn_7_0 = null;
@@ -117,8 +117,8 @@ final class gg {
             stackIn_2_0 = -2;
             return stackIn_2_0;
           }
-          var7 = new rh(param5);
-          var8 = new rh(param3);
+          var7 = new AccountFormValue(param5);
+          var8 = new AccountFormValue(param3);
           stackIn_4_0 = AsyncUrlDownload.a(var7, param0, param6, param2, var8, (byte) 92, param4);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

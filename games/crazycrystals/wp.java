@@ -191,7 +191,7 @@ final class wp {
               var1_int = var1_int + SoundCache.field_c;
             }
             if (var4 < 0) {
-              ec.field_m.drawString(var6, var8Lifetime1, sc.field_g + var1_int, var5, -1);
+              ec.field_m.drawString(var6, var8Lifetime1, CampaignKeyRequest.field_g + var1_int, var5, -1);
               var1_int = var1_int + ValidationStatusWidget.field_O;
             } else {
               BouncyBall.field_F.drawString(var6, var8Lifetime1, var1_int + kb.field_h, var5, -1);

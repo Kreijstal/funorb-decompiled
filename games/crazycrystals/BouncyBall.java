@@ -87,11 +87,11 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final static rh h(int param0) {
+    final static AccountFormValue getCurrentAccountNameValue(int param0) {
         if (param0 != 26500) {
           field_F = (BitmapFont) null;
         }
-        return new rh(BallRevealStep.c(61), SecondaryIntrusiveDeque.a((byte) -102));
+        return new AccountFormValue(BallRevealStep.c(61), SecondaryIntrusiveDeque.a((byte) -102));
     }
 
     private final void b(int param0, boolean param1, int param2, int param3, int param4, int param5) {
@@ -306,7 +306,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final static void j(int param0) {
+    final static void queueAchievementNotices(int param0) {
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -389,7 +389,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         return 12;
     }
 
-    private final RgbSprite e(byte param0) {
+    private final RgbSprite getBallSprite(byte param0) {
         if (this.field_G < 0) {
           return vp.field_d;
         }
@@ -414,7 +414,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 23525) {
-            BouncyBall.j(58);
+            BouncyBall.queueAchievementNotices(58);
           }
           stackIn_3_0 = PacketBuffer.a(MembershipBenefitsMenu.field_e, param1, new BouncyBall(new FloorTile(-1), 0, 0), (byte) -83, fl.field_f);
           return stackIn_3_0;
@@ -471,7 +471,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final static java.net.URL a(java.applet.Applet param0, java.net.URL param1, byte param2) {
+    final static java.net.URL buildAppletNavigationUrl(java.applet.Applet param0, java.net.URL param1, byte param2) {
         Object var3 = null;
         Object var4 = null;
         java.net.URL stackIn_11_0 = null;
@@ -530,12 +530,12 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           param3 == 24) {
           il.field_e.draw(param1, param4 - param3);
           if (param0) {
-            this.e((byte) 79).draw(param1, param4 - param3);
+            this.getBallSprite((byte) 79).draw(param1, param4 - param3);
           }
         } else {
           il.field_e.drawScaled(param1, param4 - param3, 2 * param2, param3 * 3);
           if (param0) {
-            this.e((byte) 79).drawScaled(param1, param4 - param3, 2 * param2, 3 * param3);
+            this.getBallSprite((byte) 79).drawScaled(param1, param4 - param3, 2 * param2, 3 * param3);
           }
         }
         if (this.field_v) {
@@ -817,13 +817,13 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final static void i(int param0) {
+    final static void releaseBoardSoundPlayers(int param0) {
         int var1_int = 0;
         int var2 = CrazyCrystals.field_B;
-        sc.field_i[0].applySpatialMix((byte) -123);
-        sc.field_i[0] = null;
-        sc.field_i[1].applySpatialMix((byte) -65);
-        sc.field_i[1] = null;
+        CampaignKeyRequest.field_i[0].applySpatialMix((byte) -123);
+        CampaignKeyRequest.field_i[0] = null;
+        CampaignKeyRequest.field_i[1].applySpatialMix((byte) -65);
+        CampaignKeyRequest.field_i[1] = null;
         EditableTextField.field_B.applySpatialMix((byte) -127);
         EditableTextField.field_B = null;
         ua.field_a.applySpatialMix((byte) -113);
@@ -886,7 +886,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final static void f(byte param0) {
+    final static void showDisplayNameSelection(byte param0) {
         if (null != SectorCacheStore.field_a) {
           SectorCacheStore.field_a.closeDialog((byte) -45);
         }

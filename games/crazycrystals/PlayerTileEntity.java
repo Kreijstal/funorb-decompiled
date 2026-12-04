@@ -22,7 +22,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
     private transient Spider field_H;
 
     final static void detachCanvasInputListeners(int param0, java.awt.Canvas param1) {
-        rh.detachKeyboardListeners(-1, (java.awt.Component) ((Object) param1));
+        AccountFormValue.detachKeyboardListeners(-1, (java.awt.Component) ((Object) param1));
         ji.detachMouseListeners(-110, (java.awt.Component) ((Object) param1));
         if (param0 >= -29) {
           return;
@@ -63,7 +63,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
               }
             }
           }
-          this.d(stackIn_11_1, 1, -9634);
+          this.startPlayerAnimation(stackIn_11_1, 1, -9634);
           if (!param2) {
             stackIn_15_0 = super.beginEntityMove(param0, param1, false, param3, param4, param5);
             return stackIn_15_0;
@@ -142,7 +142,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    private final boolean a(int param0, int param1, byte param2, PuzzleTile[][] param3) {
+    private final boolean isVerticalBallBlocked(int param0, int param1, byte param2, PuzzleTile[][] param3) {
         int var5_int = 0;
         RuntimeException var5 = null;
         BouncyBall var6 = null;
@@ -206,21 +206,21 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
           if (!this.a(param3, this.field_w, 49, param1, param0)) {
             this.field_y = true;
           }
-          if (this.i(12555)) {
-            this.d(LoginMethodToken.field_c[this.field_w], 0, -9634);
+          if (this.advancePlayerAnimation(12555)) {
+            this.startPlayerAnimation(LoginMethodToken.field_c[this.field_w], 0, -9634);
           }
           boolean decompiledFrameRemainder0 = true;
           if (this.field_w < 4) {
             if (this.field_F < 180) {
-              this.a((byte) -128, param0);
+              this.playPlayerAnimationSounds((byte) -128, param0);
               var5_int = -1 / ((-43 - param2) / 51);
               return super.updateTileOverlay(param0, param1, (byte) 43, param3);
             }
-            var5 = this.g(param1, param3 - 1, param0, 98);
-            var6 = this.g(param1, 1 + param3, param0, 109);
+            var5 = this.findStationarySpider(param1, param3 - 1, param0, 98);
+            var6 = this.findStationarySpider(param1, 1 + param3, param0, 109);
             if (var5 != null && (var6 == null ||
               Math.random() < 0.5)) {
-              this.d(17, 99, -9634);
+              this.startPlayerAnimation(17, 99, -9634);
               this.field_H = var5;
               this.field_H.field_C = this;
               decompiledFrameRemainder0 = false;
@@ -242,16 +242,16 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
                       var9Lifetime1++;
                     }
                   }
-                  this.d(8 + var9Lifetime1, hp.field_m[8 + var9Lifetime1], -9634);
+                  this.startPlayerAnimation(8 + var9Lifetime1, hp.field_m[8 + var9Lifetime1], -9634);
                 }
               } else {
-                this.d(16, 99, -9634);
+                this.startPlayerAnimation(16, 99, -9634);
                 this.field_H = var6;
                 this.field_H.field_z = this;
               }
             }
           }
-          this.a((byte) -128, param0);
+          this.playPlayerAnimationSounds((byte) -128, param0);
           var5_intLifetime1 = -1 / ((-43 - param2) / 51);
           stackIn_35_0 = super.updateTileOverlay(param0, param1, (byte) 43, param3);
           return stackIn_35_0;
@@ -311,12 +311,12 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         return this.field_l.allowsBombBlastThrough((byte) 53);
     }
 
-    final void d(int param0, int param1, int param2) {
+    final void startPlayerAnimation(int param0, int param1, int param2) {
         if (param2 != -9634) {
           PositionedTileEntity var5 = (PositionedTileEntity) null;
           this.canEntityMoveIntoTile(-45, (PuzzleTile[][]) null, false, -6, 34, -108, (PositionedTileEntity) null, -128);
         }
-        this.e((byte) -126);
+        this.detachFromAnimationSpider((byte) -126);
         this.field_F = 0;
         this.field_E = param1;
         this.field_B = 0;
@@ -355,7 +355,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
             fp.field_a = fp.field_a + 28;
             je.field_j = je.field_j + 14;
             WeightedLruCache.field_a = WeightedLruCache.field_a + 14;
-            this.e((byte) 76);
+            this.detachFromAnimationSpider((byte) 76);
             if (ModalDialog.field_D == null &&
               param2 != null) {
               var6_int = param2.getAttributedPlayerMask(false);
@@ -413,9 +413,9 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         if (this.field_I == null) {
           if (24 == param2 &&
             param3 == 24) {
-            this.h(-110).drawGrayModulated(param1, -param3 + param4, LevelCompleteEntrancePhase.field_f[this.field_u]);
+            this.getPlayerAnimationSprite(-110).drawGrayModulated(param1, -param3 + param4, LevelCompleteEntrancePhase.field_f[this.field_u]);
           } else {
-            this.h(-62).drawGrayModulatedScaled(param1, -param3 + param4, param2 * 2, param3 * 3, LevelCompleteEntrancePhase.field_f[this.field_u]);
+            this.getPlayerAnimationSprite(-62).drawGrayModulatedScaled(param1, -param3 + param4, param2 * 2, param3 * 3, LevelCompleteEntrancePhase.field_f[this.field_u]);
           }
         } else {
           this.field_I.drawPlayerAnimation(false, param2, param3, (byte) -107, false, param1, param4);
@@ -753,7 +753,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final static boolean a(int param0, byte param1) {
+    final static boolean tryReadGameConnectionBytes(int param0, byte param1) {
         try {
           int var2 = 0;
           int var3_int = 0;
@@ -856,7 +856,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    private final void e(byte param0) {
+    private final void detachFromAnimationSpider(byte param0) {
         int var2;
         var2 = -37 / ((param0 + 26) / 56);
         if (null != this.field_H) {
@@ -968,13 +968,13 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
           return 3;
         }
         if (param1 != 0) {
-          discarded$0 = this.a(95, -64, (byte) 36, (PuzzleTile[][]) null);
+          discarded$0 = this.isVerticalBallBlocked(95, -64, (byte) 36, (PuzzleTile[][]) null);
           return 0;
         }
         return 0;
     }
 
-    private final Spider g(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    private final Spider findStationarySpider(int param0, int param1, PuzzleTile[][] param2, int param3) {
         Spider var5 = null;
         RuntimeException var5_ref = null;
         Spider stackIn_2_0 = null;
@@ -1026,7 +1026,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         var8 = CrazyCrystals.field_B;
         try {
           if (param0 != -35) {
-            this.e((byte) -95);
+            this.detachFromAnimationSpider((byte) -95);
           }
           this.field_A = param2;
           this.field_t = param3;
@@ -1064,7 +1064,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         this.field_I.drawPlayerAnimation(param4, param2, param0, (byte) -126, false, param1, param3);
     }
 
-    final boolean i(int param0) {
+    final boolean advancePlayerAnimation(int param0) {
         if (!this.field_y) {
           if (this.field_w < 4) {
             this.field_F = this.field_F + 1;
@@ -1178,11 +1178,11 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
             return stackIn_15_0;
           }
           if (var6_int == 14) {
-            stackIn_19_0 = this.a(-1 + param0, param3, (byte) 87, param4);
+            stackIn_19_0 = this.isVerticalBallBlocked(-1 + param0, param3, (byte) 87, param4);
             return stackIn_19_0;
           }
           if (var6_int == 13) {
-            stackIn_21_0 = this.a(param0 + 1, param3, (byte) 39, param4);
+            stackIn_21_0 = this.isVerticalBallBlocked(param0 + 1, param3, (byte) 39, param4);
             return stackIn_21_0;
           }
           if (var6_int == 15) {
@@ -1190,17 +1190,17 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
             return stackIn_23_0;
           }
           if (var6_int == 17) {
-            stackIn_27_0 = (null != this.g(param3, -1 + param0, param4, 124));
+            stackIn_27_0 = (null != this.findStationarySpider(param3, -1 + param0, param4, 124));
             return stackIn_27_0;
           }
           if (16 == var6_int) {
-            stackIn_31_0 = (this.g(param3, param0 + 1, param4, 100) != null);
+            stackIn_31_0 = (this.findStationarySpider(param3, param0 + 1, param4, 100) != null);
             return stackIn_31_0;
           }
           if (param2 >= 44) {
             return true;
           }
-          PlayerTileEntity.a(-24, (byte) -122);
+          PlayerTileEntity.tryReadGameConnectionBytes(-24, (byte) -122);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1223,7 +1223,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         return 1 << this.field_u;
     }
 
-    private final void a(byte param0, PuzzleTile[][] param1) {
+    private final void playPlayerAnimationSounds(byte param0, PuzzleTile[][] param1) {
         SpatialSoundEffect stackIn_38_0 = null;
         int stackIn_39_1 = 0;
         SpatialSoundEffect stackIn_45_0 = null;
@@ -1364,13 +1364,13 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         field_z = null;
         field_x = null;
         if (!param0) {
-          PlayerTileEntity.a(29, (byte) -86);
+          PlayerTileEntity.tryReadGameConnectionBytes(29, (byte) -86);
         }
     }
 
-    final RgbSprite h(int param0) {
+    final RgbSprite getPlayerAnimationSprite(int param0) {
         if (param0 > -2) {
-          this.d(102, -119, -74);
+          this.startPlayerAnimation(102, -119, -74);
         }
         return vj.field_a[this.field_w][this.field_B >> MenuOverlay.field_c[this.field_w]];
     }

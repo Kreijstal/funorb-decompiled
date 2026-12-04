@@ -89,7 +89,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static ResourceArchive a(int param0, int param1, boolean param2, boolean param3, boolean param4, int param5) {
+    final static ResourceArchive createCachedResourceArchive(int param0, int param1, boolean param2, boolean param3, boolean param4, int param5) {
         try {
           Object var6 = null;
           Object var7 = null;
@@ -427,7 +427,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         String var4 = null;
         try {
           if (param1 != -23752) {
-            DisplayNameSelectionPanel.a(42, -119, true, false, true, -114);
+            DisplayNameSelectionPanel.createCachedResourceArchive(42, -119, true, false, true, -114);
           }
           var3 = this.field_G;
           var4 = param0;

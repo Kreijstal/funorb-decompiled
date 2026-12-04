@@ -11,20 +11,20 @@ class el extends PlayerTileAnimation {
           el.clearStaticReferences(126);
         }
         if (param1 != 24) {
-          this.field_a.h(-80).drawGrayModulatedScaled(param5, -param2 + param6, param1 * 2, param2 * 3, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
+          this.field_a.getPlayerAnimationSprite(-80).drawGrayModulatedScaled(param5, -param2 + param6, param1 * 2, param2 * 3, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
           return;
         }
         if (param2 == 24) {
-          this.field_a.h(-121).drawGrayModulated(param5, -param2 + param6, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
+          this.field_a.getPlayerAnimationSprite(-121).drawGrayModulated(param5, -param2 + param6, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
           return;
         }
-        this.field_a.h(-80).drawGrayModulatedScaled(param5, -param2 + param6, param1 * 2, param2 * 3, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
+        this.field_a.getPlayerAnimationSprite(-80).drawGrayModulatedScaled(param5, -param2 + param6, param1 * 2, param2 * 3, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
     }
 
     el(PlayerTileEntity param0, int param1) {
         super(param0);
         try {
-          param0.d(param1, hp.field_m[param1], -9634);
+          param0.startPlayerAnimation(param1, hp.field_m[param1], -9634);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "el.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -41,7 +41,7 @@ class el extends PlayerTileAnimation {
 
     PlayerTileAnimation advancePlayerAnimation(int param0) {
         int var2 = 98 % ((36 - param0) / 62);
-        return this.field_a.i(12555) ? null : (PlayerTileAnimation) (this);
+        return this.field_a.advancePlayerAnimation(12555) ? null : (PlayerTileAnimation) (this);
     }
 
     static {

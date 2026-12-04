@@ -62,7 +62,7 @@ final class sm extends ResultScenePhase {
           var3_int = param2.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = fe.a(60136, param2);
+            var4 = fe.normalizeDisplayName(60136, param2);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!SpatialSoundEffect.isNameSeparator(var4.charAt(0), (byte) 100) &&

@@ -21,9 +21,9 @@ final class NameAvailabilityCheck {
         this.field_c = param1 ? true : false;
     }
 
-    final static void b(byte param0) {
+    final static void initializePlayerDeathSoundPlayers(byte param0) {
         vl.field_f = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(hk.field_e, 100, 0));
-        SecondaryNodeDeque.field_d = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(rh.field_g, 100, 0));
+        SecondaryNodeDeque.field_d = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(AccountFormValue.field_g, 100, 0));
         if (param0 >= -95) {
           field_a = (String) null;
         }
@@ -43,13 +43,13 @@ final class NameAvailabilityCheck {
         }
     }
 
-    final static void a(int param0, ResourceArchive param1, ResourceArchive param2) {
+    final static void loadPlayerDeathSounds(int param0, ResourceArchive param1, ResourceArchive param2) {
         hk.field_e = VorbisSample.loadByName(param2, "initialset", "crushed").decodeAllToPcm();
         if (param0 != 0) {
           return;
         }
         try {
-          rh.field_g = SynthesizedSoundEffect.loadByName(param1, "initialset", "fall-into-hole").toPcmSample();
+          AccountFormValue.field_g = SynthesizedSoundEffect.loadByName(param1, "initialset", "fall-into-hole").toPcmSample();
           mo.field_i = VorbisSample.loadByName(param2, "initialset", "got-by-spider").decodeAllToPcm();
           MusicPatchNode.field_h = VorbisSample.loadByName(param2, "initialset", "blown-up").decodeAllToPcm();
           QuickChatParameterType.field_d = VorbisSample.loadByName(param2, "initialset", "electrocuted-buzz").decodeAllToPcm();

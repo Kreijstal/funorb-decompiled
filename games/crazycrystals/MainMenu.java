@@ -20,7 +20,7 @@ final class MainMenu extends FrontendMenu {
     private int field_i;
     private int[] field_s;
 
-    final void f(int param0) {
+    final void advanceMenuIntro(int param0) {
         int var2_int = 0;
         MenuControl dupTemp$0 = null;
         int var3 = 0;
@@ -50,7 +50,7 @@ final class MainMenu extends FrontendMenu {
         }
     }
 
-    final void a(int param0, boolean param1) {
+    final void drawMenuItems(int param0, boolean param1) {
         int stackIn_16_0 = 0;
         MenuControl stackIn_20_0 = null;
         boolean stackIn_21_1 = false;
@@ -96,10 +96,10 @@ final class MainMenu extends FrontendMenu {
           }
           stackIn_26_0 = (5 != this.field_b.field_c) ? 12640511 : 16777215;
           var6Lifetime1 = stackIn_26_0;
-          this.a(this.field_d[5], var6Lifetime1, KeyTile.field_m, true);
+          this.drawVolumeIndicator(this.field_d[5], var6Lifetime1, KeyTile.field_m, true);
           stackIn_30_0 = (this.field_b.field_c == 6) ? 16777215 : 12640511;
           var6Lifetime2 = stackIn_30_0;
-          this.a(this.field_d[6], var6Lifetime2, StrongCacheEntry.field_r, true);
+          this.drawVolumeIndicator(this.field_d[6], var6Lifetime2, StrongCacheEntry.field_r, true);
           stackIn_34_0 = (this.field_b.field_c == 7) ? 16777215 : 12640511;
           var6Lifetime3 = stackIn_34_0;
           if (MembershipBenefitsMenu.field_h >= 2 &&
@@ -253,14 +253,14 @@ final class MainMenu extends FrontendMenu {
           if (param0 != 8) {
             MainMenu.clearMainMenuSharedResources((byte) 102);
           }
-          this.e(79);
-          this.a(-1, false);
+          this.drawMenuBackground(79);
+          this.drawMenuItems(-1, false);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "re.B(" + param0 + ')');
         }
     }
 
-    private final void a(int param0, byte param1) {
+    private final void animateHighlightedItem(int param0, byte param1) {
         MenuControl dupTemp$0 = null;
         int var3_int = 0;
         MenuControl dupTemp$1 = null;
@@ -295,19 +295,19 @@ final class MainMenu extends FrontendMenu {
         }
     }
 
-    final void b(int param0, int param1, int param2) {
+    final void advanceMenuExit(int param0, int param1, int param2) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
         try {
-          this.a((byte) 20, -1);
-          this.c(param2, param1, 180);
+          this.retractMenuItems((byte) 20, -1);
+          this.increaseBackgroundFade(param2, param1, 180);
           this.field_q = this.field_q - 10;
           this.field_g = 0;
           if (this.field_q < -200) {
             this.field_q = -200;
           }
           if (param0 > -113) {
-            this.a(51, (byte) 114);
+            this.animateHighlightedItem(51, (byte) 114);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -317,7 +317,7 @@ final class MainMenu extends FrontendMenu {
         }
     }
 
-    final void a(byte param0, int param1) {
+    final void retractMenuItems(byte param0, int param1) {
         int var3_int = 0;
         MenuControl dupTemp$0 = null;
         int var4 = 0;
@@ -332,7 +332,7 @@ final class MainMenu extends FrontendMenu {
               dupTemp$0.field_a = dupTemp$0.field_a + 14;
             }
           }
-          this.a(param1, (byte) -18);
+          this.animateHighlightedItem(param1, (byte) -18);
           if (param0 != 20) {
             this.handleMenuAction(-34);
           }
@@ -344,7 +344,7 @@ final class MainMenu extends FrontendMenu {
         }
     }
 
-    final void c(int param0, int param1, int param2) {
+    final void increaseBackgroundFade(int param0, int param1, int param2) {
         if (param1 > this.field_f) {
           this.field_f = this.field_f + param0;
           if (param1 < this.field_f) {
@@ -361,7 +361,7 @@ final class MainMenu extends FrontendMenu {
         }
     }
 
-    final void c(byte param0) {
+    final void advanceMenuHeaderBounce(byte param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
@@ -385,7 +385,7 @@ final class MainMenu extends FrontendMenu {
         }
     }
 
-    private final void a(MenuControl param0, int param1, int param2, boolean param3) {
+    private final void drawVolumeIndicator(MenuControl param0, int param1, int param2, boolean param3) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -393,7 +393,7 @@ final class MainMenu extends FrontendMenu {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param3) {
-            this.e(-68);
+            this.drawMenuBackground(-68);
           }
           ak.a((byte) 61, 9 + (param0.field_a + this.field_r), param0.field_d, param2, param1);
           return;
@@ -475,7 +475,7 @@ final class MainMenu extends FrontendMenu {
         }
     }
 
-    private final void d(int param0) {
+    private final void restoreMenuItems(int param0) {
         int var2_int = 0;
         MenuControl dupTemp$4 = null;
         int var3 = 0;
@@ -493,9 +493,9 @@ final class MainMenu extends FrontendMenu {
               dupTemp$4.field_a = dupTemp$4.field_a - 14;
             }
           }
-          this.a(-1, (byte) -18);
-          this.c(-1);
-          this.c((byte) 52);
+          this.animateHighlightedItem(-1, (byte) -18);
+          this.decreaseBackgroundFade(-1);
+          this.advanceMenuHeaderBounce((byte) 52);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -511,8 +511,8 @@ final class MainMenu extends FrontendMenu {
         RuntimeException var2 = null;
         var3 = CrazyCrystals.field_B;
         try {
-          this.f(-114);
-          this.d(14);
+          this.advanceMenuIntro(-114);
+          this.restoreMenuItems(14);
           if (MembershipBenefitsMenu.field_h >= 2 &&
             MusicPatchEnvelope.field_k[12]) {
             for (var2_int = 0; var2_int < 5; var2_int++) {
@@ -529,7 +529,7 @@ final class MainMenu extends FrontendMenu {
         }
     }
 
-    final void e(int param0) {
+    final void drawMenuBackground(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
@@ -592,7 +592,7 @@ final class MainMenu extends FrontendMenu {
           var2 += 10;
           incrementValue$11 = var1_int;
           var1_int++;
-          this.field_d[incrementValue$11] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, rh.field_d, 2));
+          this.field_d[incrementValue$11] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, AccountFormValue.field_d, 2));
           var2 += 26;
           incrementValue$12 = var1_int;
           var1_int++;
@@ -666,7 +666,7 @@ final class MainMenu extends FrontendMenu {
         }
     }
 
-    final void c(int param0) {
+    final void decreaseBackgroundFade(int param0) {
         String var3 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;

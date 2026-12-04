@@ -5,12 +5,12 @@ final class w extends IntrusiveNode {
     static int field_f;
     static int field_g;
 
-    final static sc a(int param0, int param1, int param2, int param3) {
-        sc var4 = new sc();
+    final static CampaignKeyRequest queueCampaignKeyRequest(int param0, int param1, int param2, int param3) {
+        CampaignKeyRequest var4 = new CampaignKeyRequest();
         var4.field_k = param1;
         var4.field_f = param3;
         hd.field_c.addLast(param0, var4);
-        DropTargetWidgetContainer.a((byte) 121, param2, var4);
+        DropTargetWidgetContainer.writeCampaignKeyRequest((byte) 121, param2, var4);
         return var4;
     }
 

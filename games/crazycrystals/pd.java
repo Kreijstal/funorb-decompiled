@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class pd extends TileScoreTallyStep {
-    static sc field_f;
+    static CampaignKeyRequest field_f;
     static int[] field_g;
 
     final int getTallyStepDelay(byte param0, boolean param1) {

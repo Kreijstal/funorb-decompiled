@@ -45,7 +45,7 @@ final class KeyCountStep extends pd {
         for (var2 = param0; var2 < LoginCredentials.field_a; var2++) {
           var3 = je.field_c[var2] * uo.field_l[var2];
           var21 = ui.field_c[var2];
-          if (!rh.field_a[var2]) {
+          if (!AccountFormValue.field_a[var2]) {
             var10 = new int[var3];
             var22 = var10;
             for (var6 = 0; var6 < var3; var6++) {

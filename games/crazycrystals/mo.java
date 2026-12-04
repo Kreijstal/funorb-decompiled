@@ -13,7 +13,7 @@ final class mo extends IntrusiveNode {
 
     final static void a(byte param0) {
         String var2 = (String) null;
-        LevelSelectionMenu.a(dg.field_a, 114, (String) null);
+        LevelSelectionMenu.showLoginFormWithPrefill(dg.field_a, 114, (String) null);
         if (param0 >= -53) {
           field_l = 108;
         }
@@ -23,7 +23,7 @@ final class mo extends IntrusiveNode {
         BouncyBall.field_w = param3;
         kb.field_h = param1;
         ValidationStatusWidget.field_O = param0;
-        sc.field_g = param2;
+        CampaignKeyRequest.field_g = param2;
         if (param4 != -16) {
           field_l = -54;
         }

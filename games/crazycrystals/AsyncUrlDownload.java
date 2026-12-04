@@ -190,8 +190,8 @@ final class AsyncUrlDownload implements Runnable {
           return true;
         }
         if (param0 != 100) {
-          rh var3 = (rh) null;
-          AsyncUrlDownload.a((rh) null, false, (String) null, 83, (rh) null, (byte) -124, -103);
+          AccountFormValue var3 = (AccountFormValue) null;
+          AsyncUrlDownload.a((AccountFormValue) null, false, (String) null, 83, (AccountFormValue) null, (byte) -124, -103);
         }
         return (1 << param1 & IntHashTable.field_c) != 0 ? true : false;
     }
@@ -211,7 +211,7 @@ final class AsyncUrlDownload implements Runnable {
             AsyncUrlDownload.a((byte) -21, (String) null);
           }
           var4 = (CharSequence) ((Object) param1);
-          stackIn_3_0 = ArchiveProvider.field_b.equals(fe.a(60136, var4));
+          stackIn_3_0 = ArchiveProvider.field_b.equals(fe.normalizeDisplayName(60136, var4));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -227,7 +227,7 @@ final class AsyncUrlDownload implements Runnable {
         }
     }
 
-    final static int a(rh param0, boolean param1, String param2, int param3, rh param4, byte param5, int param6) {
+    final static int a(AccountFormValue param0, boolean param1, String param2, int param3, AccountFormValue param4, byte param5, int param6) {
         int var12 = 0;
         int stackIn_7_0 = 0;
         PacketBuffer stackIn_13_0 = null;
@@ -266,8 +266,8 @@ final class AsyncUrlDownload implements Runnable {
           if (param5 <= 79) {
             field_n = (String) null;
           }
-          var14 = param0.a((byte) -108);
-          var8 = param4.a((byte) -108);
+          var14 = param0.getValue((byte) -108);
+          var8 = param4.getValue((byte) -108);
           if (null == oi.field_c &&
             !ResultScene.pollLoginConnection((byte) -19, false)) {
             stackIn_7_0 = -1;
@@ -306,14 +306,14 @@ final class AsyncUrlDownload implements Runnable {
               SectorCacheStore.field_c.writeInt(DequeWidgetContainer.field_w.nextInt(), -16384);
               SectorCacheStore.field_c.writeInt(DequeWidgetContainer.field_w.nextInt(), -16384);
               stackIn_13_0 = SectorCacheStore.field_c;
-              if (!param0.a(-124)) {
+              if (!param0.shouldIncludeValue(-124)) {
                 stackIn_14_1 = "";
               } else {
                 stackIn_14_1 = var14;
               }
               ((PacketBuffer) (Object) stackIn_13_0).writePrefixedString(stackIn_14_1, (byte) -93);
               stackIn_16_0 = SectorCacheStore.field_c;
-              if (param4.a(-113)) {
+              if (param4.shouldIncludeValue(-113)) {
                 stackIn_17_1 = var8;
               } else {
                 stackIn_17_1 = "";
@@ -329,7 +329,7 @@ final class AsyncUrlDownload implements Runnable {
             ScoreTallyRevealPhase.field_k = FloorTile.field_k;
           }
           if (ScoreTallyRevealPhase.field_k == FloorTile.field_k &&
-            PlayerTileEntity.a(1, (byte) -125)) {
+            PlayerTileEntity.tryReadGameConnectionBytes(1, (byte) -125)) {
             var9Lifetime1 = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
             ConfirmedEmailAvailabilityValidator.field_n.position = 0;
             if (var9Lifetime1 >= 100 &&
@@ -350,7 +350,7 @@ final class AsyncUrlDownload implements Runnable {
                 rk.field_b = -1;
                 ScoreTallyRevealPhase.field_k = kf.field_b;
               } else {
-                PlayerTileEntity.a(ui.b((byte) -123), (byte) 75);
+                PlayerTileEntity.tryReadGameConnectionBytes(ui.b((byte) -123), (byte) 75);
                 LevelCompleteScene.field_f = new Boolean(hm.readBooleanByte(ConfirmedEmailAvailabilityValidator.field_n, -2));
                 ConfirmedEmailAvailabilityValidator.field_n.position = 0;
               }
@@ -358,10 +358,10 @@ final class AsyncUrlDownload implements Runnable {
           }
           if (ScoreTallyRevealPhase.field_k == EditableTextField.field_F) {
             var9Lifetime2 = 2;
-            if (PlayerTileEntity.a(var9Lifetime2, (byte) -50)) {
+            if (PlayerTileEntity.tryReadGameConnectionBytes(var9Lifetime2, (byte) -50)) {
               var10Lifetime1 = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedShort((byte) -7);
               ConfirmedEmailAvailabilityValidator.field_n.position = 0;
-              if (PlayerTileEntity.a(var10Lifetime1, (byte) -40)) {
+              if (PlayerTileEntity.tryReadGameConnectionBytes(var10Lifetime1, (byte) -40)) {
                 var11 = ScoreTallyRevealPhase.field_o.length;
                 for (var12 = 0; var12 < var11; var12++) {
                   ScoreTallyRevealPhase.field_o[var12] = ConfirmedEmailAvailabilityValidator.field_n.readPrefixedString(93);
