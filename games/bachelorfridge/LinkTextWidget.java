@@ -103,2382 +103,2382 @@ class LinkTextWidget extends InteractiveWidget {
             }
             void loadAchievementsInstructionsAndTurnLabels() throws java.lang.RuntimeException {
                 IsaacRandom.field_g = param1;
-                var2 = BuffVendorAnimation.a("text_game_name", (byte) 105);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("text_game_name", (byte) 105);
                 if (var2 != null) {
                   EdgeDetectOperator.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("text_benefits,0", (byte) 124);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("text_benefits,0", (byte) 124);
                 if (null != var2) {
                   lga.field_n[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("text_benefits,1", (byte) 85);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("text_benefits,1", (byte) 85);
                 if (var2 != null) {
                   lga.field_n[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("text_benefits,2", (byte) 121);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("text_benefits,2", (byte) 121);
                 if (var2 != null) {
                   lga.field_n[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,0", (byte) 82);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,0", (byte) 82);
                 if (var2 != null) {
                   EventEffect.field_g[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,1", (byte) 73);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,1", (byte) 73);
                 if (null != var2) {
                   EventEffect.field_g[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,2", (byte) 123);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,2", (byte) 123);
                 if (null != var2) {
                   EventEffect.field_g[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,3", (byte) 93);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,3", (byte) 93);
                 if (null != var2) {
                   EventEffect.field_g[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,4", (byte) 92);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,4", (byte) 92);
                 if (null != var2) {
                   EventEffect.field_g[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,5", (byte) 114);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,5", (byte) 114);
                 if (var2 != null) {
                   EventEffect.field_g[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,6", (byte) 81);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,6", (byte) 81);
                 if (var2 != null) {
                   EventEffect.field_g[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,7", (byte) 104);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,7", (byte) 104);
                 if (var2 != null) {
                   EventEffect.field_g[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,8", (byte) 103);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,8", (byte) 103);
                 if (null != var2) {
                   EventEffect.field_g[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,9", (byte) 116);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,9", (byte) 116);
                 if (null != var2) {
                   EventEffect.field_g[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,10", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,10", (byte) 88);
                 if (null != var2) {
                   EventEffect.field_g[10] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,11", (byte) 125);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,11", (byte) 125);
                 if (var2 != null) {
                   EventEffect.field_g[11] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,12", (byte) 116);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,12", (byte) 116);
                 if (var2 != null) {
                   EventEffect.field_g[12] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,13", (byte) 113);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,13", (byte) 113);
                 if (null != var2) {
                   EventEffect.field_g[13] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,14", (byte) 125);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,14", (byte) 125);
                 if (var2 != null) {
                   EventEffect.field_g[14] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,15", (byte) 78);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,15", (byte) 78);
                 if (var2 != null) {
                   EventEffect.field_g[15] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,16", (byte) 108);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,16", (byte) 108);
                 if (var2 != null) {
                   EventEffect.field_g[16] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,17", (byte) 112);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,17", (byte) 112);
                 if (var2 != null) {
                   EventEffect.field_g[17] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,18", (byte) 71);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,18", (byte) 71);
                 if (null != var2) {
                   EventEffect.field_g[18] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,19", (byte) 90);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,19", (byte) 90);
                 if (null != var2) {
                   EventEffect.field_g[19] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,20", (byte) 90);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,20", (byte) 90);
                 if (var2 != null) {
                   EventEffect.field_g[20] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,21", (byte) 92);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,21", (byte) 92);
                 if (var2 != null) {
                   EventEffect.field_g[21] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,22", (byte) 98);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,22", (byte) 98);
                 if (var2 != null) {
                   EventEffect.field_g[22] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,23", (byte) 127);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,23", (byte) 127);
                 if (var2 != null) {
                   EventEffect.field_g[23] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,24", (byte) 72);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,24", (byte) 72);
                 if (null != var2) {
                   EventEffect.field_g[24] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,25", (byte) 84);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,25", (byte) 84);
                 if (var2 != null) {
                   EventEffect.field_g[25] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,26", (byte) 93);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,26", (byte) 93);
                 if (var2 != null) {
                   EventEffect.field_g[26] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,27", (byte) 119);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,27", (byte) 119);
                 if (null != var2) {
                   EventEffect.field_g[27] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,28", (byte) 74);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,28", (byte) 74);
                 if (var2 != null) {
                   EventEffect.field_g[28] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,29", (byte) 126);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,29", (byte) 126);
                 if (null != var2) {
                   EventEffect.field_g[29] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,30", (byte) 84);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,30", (byte) 84);
                 if (var2 != null) {
                   EventEffect.field_g[30] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,31", (byte) 109);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,31", (byte) 109);
                 if (null != var2) {
                   EventEffect.field_g[31] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,32", (byte) 89);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,32", (byte) 89);
                 if (null != var2) {
                   EventEffect.field_g[32] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,33", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,33", (byte) 88);
                 if (var2 != null) {
                   EventEffect.field_g[33] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,34", (byte) 96);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,34", (byte) 96);
                 if (var2 != null) {
                   EventEffect.field_g[34] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,35", (byte) 93);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,35", (byte) 93);
                 if (null != var2) {
                   EventEffect.field_g[35] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,36", (byte) 70);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,36", (byte) 70);
                 if (null != var2) {
                   EventEffect.field_g[36] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,37", (byte) 101);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,37", (byte) 101);
                 if (null != var2) {
                   EventEffect.field_g[37] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,38", (byte) 104);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,38", (byte) 104);
                 if (null != var2) {
                   EventEffect.field_g[38] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,39", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,39", (byte) 88);
                 if (var2 != null) {
                   EventEffect.field_g[39] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,40", (byte) 99);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,40", (byte) 99);
                 if (null != var2) {
                   EventEffect.field_g[40] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,41", (byte) 95);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,41", (byte) 95);
                 if (null != var2) {
                   EventEffect.field_g[41] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,42", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,42", (byte) 88);
                 if (var2 != null) {
                   EventEffect.field_g[42] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,43", (byte) 85);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,43", (byte) 85);
                 if (var2 != null) {
                   EventEffect.field_g[43] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,44", (byte) 86);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,44", (byte) 86);
                 if (null != var2) {
                   EventEffect.field_g[44] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,45", (byte) 108);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,45", (byte) 108);
                 if (var2 != null) {
                   EventEffect.field_g[45] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,46", (byte) 70);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,46", (byte) 70);
                 if (null != var2) {
                   EventEffect.field_g[46] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,47", (byte) 78);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,47", (byte) 78);
                 if (null != var2) {
                   EventEffect.field_g[47] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,48", (byte) 84);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,48", (byte) 84);
                 if (null != var2) {
                   EventEffect.field_g[48] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_names,49", (byte) 100);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,49", (byte) 100);
                 if (null != var2) {
                   EventEffect.field_g[49] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,0", (byte) 113);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,0", (byte) 113);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,1", (byte) 109);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,1", (byte) 109);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,2", (byte) 105);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,2", (byte) 105);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,3", (byte) 100);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,3", (byte) 100);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,4", (byte) 121);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,4", (byte) 121);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,5", (byte) 97);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,5", (byte) 97);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,6", (byte) 97);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,6", (byte) 97);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,7", (byte) 99);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,7", (byte) 99);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,8", (byte) 94);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,8", (byte) 94);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,9", (byte) 111);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,9", (byte) 111);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,10", (byte) 107);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,10", (byte) 107);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[10] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,11", (byte) 111);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,11", (byte) 111);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[11] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,12", (byte) 126);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,12", (byte) 126);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[12] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,13", (byte) 110);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,13", (byte) 110);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[13] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,14", (byte) 127);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,14", (byte) 127);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[14] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,15", (byte) 72);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,15", (byte) 72);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[15] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,16", (byte) 110);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,16", (byte) 110);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[16] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,17", (byte) 124);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,17", (byte) 124);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[17] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,18", (byte) 74);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,18", (byte) 74);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[18] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,19", (byte) 106);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,19", (byte) 106);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[19] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,20", (byte) 92);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,20", (byte) 92);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[20] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,21", (byte) 117);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,21", (byte) 117);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[21] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,22", (byte) 104);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,22", (byte) 104);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[22] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,23", (byte) 102);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,23", (byte) 102);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[23] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,24", (byte) 93);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,24", (byte) 93);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[24] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,25", (byte) 118);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,25", (byte) 118);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[25] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,26", (byte) 100);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,26", (byte) 100);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[26] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,27", (byte) 72);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,27", (byte) 72);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[27] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,28", (byte) 82);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,28", (byte) 82);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[28] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,29", (byte) 71);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,29", (byte) 71);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[29] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,30", (byte) 72);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,30", (byte) 72);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[30] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,31", (byte) 74);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,31", (byte) 74);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[31] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,32", (byte) 90);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,32", (byte) 90);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[32] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,33", (byte) 72);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,33", (byte) 72);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[33] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,34", (byte) 115);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,34", (byte) 115);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[34] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,35", (byte) 87);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,35", (byte) 87);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[35] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,36", (byte) 106);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,36", (byte) 106);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[36] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,37", (byte) 73);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,37", (byte) 73);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[37] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,38", (byte) 71);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,38", (byte) 71);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[38] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,39", (byte) 74);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,39", (byte) 74);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[39] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,40", (byte) 93);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,40", (byte) 93);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[40] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,41", (byte) 83);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,41", (byte) 83);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[41] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,42", (byte) 99);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,42", (byte) 99);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[42] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,43", (byte) 82);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,43", (byte) 82);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[43] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,44", (byte) 93);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,44", (byte) 93);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[44] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,45", (byte) 105);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,45", (byte) 105);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[45] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,46", (byte) 79);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,46", (byte) 79);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[46] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,47", (byte) 73);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,47", (byte) 73);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[47] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,48", (byte) 109);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,48", (byte) 109);
                 if (null != var2) {
                   DiveBomberAnimation.field_y[48] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("achievement_criteria,49", (byte) 86);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_criteria,49", (byte) 86);
                 if (var2 != null) {
                   DiveBomberAnimation.field_y[49] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptlabels,0", (byte) 113);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptlabels,0", (byte) 113);
                 if (var2 != null) {
                   pt.field_b[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptlabels,1", (byte) 123);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptlabels,1", (byte) 123);
                 if (var2 != null) {
                   pt.field_b[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptlabels,2", (byte) 98);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptlabels,2", (byte) 98);
                 if (var2 != null) {
                   pt.field_b[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptlabels,3", (byte) 111);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptlabels,3", (byte) 111);
                 if (var2 != null) {
                   pt.field_b[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptlabels,4", (byte) 90);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptlabels,4", (byte) 90);
                 if (null != var2) {
                   pt.field_b[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,0,0", (byte) 107);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,0,0", (byte) 107);
                 if (null != var2) {
                   CreatureSpriteRenderer.field_y[0][0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,0,1", (byte) 127);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,0,1", (byte) 127);
                 if (null != var2) {
                   CreatureSpriteRenderer.field_y[0][1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,0,2", (byte) 96);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,0,2", (byte) 96);
                 if (var2 != null) {
                   CreatureSpriteRenderer.field_y[0][2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,0,3", (byte) 85);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,0,3", (byte) 85);
                 if (var2 != null) {
                   CreatureSpriteRenderer.field_y[0][3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,0,4", (byte) 91);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,0,4", (byte) 91);
                 if (null != var2) {
                   CreatureSpriteRenderer.field_y[0][4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,1,0", (byte) 93);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,1,0", (byte) 93);
                 if (var2 != null) {
                   CreatureSpriteRenderer.field_y[1][0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,1,1", (byte) 72);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,1,1", (byte) 72);
                 if (null != var2) {
                   CreatureSpriteRenderer.field_y[1][1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,1,2", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,1,2", (byte) 88);
                 if (var2 != null) {
                   CreatureSpriteRenderer.field_y[1][2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,2,0", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,2,0", (byte) 88);
                 if (null != var2) {
                   CreatureSpriteRenderer.field_y[2][0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,2,1", (byte) 125);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,2,1", (byte) 125);
                 if (null != var2) {
                   CreatureSpriteRenderer.field_y[2][1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,2,2", (byte) 110);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,2,2", (byte) 110);
                 if (var2 != null) {
                   CreatureSpriteRenderer.field_y[2][2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,2,3", (byte) 90);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,2,3", (byte) 90);
                 if (var2 != null) {
                   CreatureSpriteRenderer.field_y[2][3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,3,0", (byte) 87);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,3,0", (byte) 87);
                 if (var2 != null) {
                   CreatureSpriteRenderer.field_y[3][0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,3,1", (byte) 125);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,3,1", (byte) 125);
                 if (null != var2) {
                   CreatureSpriteRenderer.field_y[3][1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,3,2", (byte) 114);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,3,2", (byte) 114);
                 if (var2 != null) {
                   CreatureSpriteRenderer.field_y[3][2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,4,0", (byte) 115);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,4,0", (byte) 115);
                 if (null != var2) {
                   CreatureSpriteRenderer.field_y[4][0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,4,1", (byte) 107);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,4,1", (byte) 107);
                 if (var2 != null) {
                   CreatureSpriteRenderer.field_y[4][1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,4,2", (byte) 92);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,4,2", (byte) 92);
                 if (null != var2) {
                   CreatureSpriteRenderer.field_y[4][2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gameoptnames,4,3", (byte) 112);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gameoptnames,4,3", (byte) 112);
                 if (var2 != null) {
                   CreatureSpriteRenderer.field_y[4][3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("keycode_up", (byte) 89);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("keycode_up", (byte) 89);
                 if (var2 != null) {
                   SlowAllEvent.field_r = var2[0] & 255;
                 }
-                var2 = BuffVendorAnimation.a("keycode_left", (byte) 117);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("keycode_left", (byte) 117);
                 if (null != var2) {
                   oq.field_a = 255 & var2[0];
                 }
-                var2 = BuffVendorAnimation.a("keycode_down", (byte) 81);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("keycode_down", (byte) 81);
                 if (var2 != null) {
                   rq.field_g = 255 & var2[0];
                 }
-                var2 = BuffVendorAnimation.a("keycode_right", (byte) 125);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("keycode_right", (byte) 125);
                 if (null != var2) {
                   MartyrEvent.field_s = 255 & var2[0];
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_welcome,0", (byte) 106);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_welcome,0", (byte) 106);
                 if (var2 != null) {
                   EventAnimation.field_j[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_welcome,1", (byte) 92);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_welcome,1", (byte) 92);
                 if (var2 != null) {
                   EventAnimation.field_j[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_welcome,2", (byte) 70);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_welcome,2", (byte) 70);
                 if (null != var2) {
                   EventAnimation.field_j[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_welcome,3", (byte) 122);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_welcome,3", (byte) 122);
                 if (var2 != null) {
                   EventAnimation.field_j[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_welcome,4", (byte) 101);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_welcome,4", (byte) 101);
                 if (null != var2) {
                   EventAnimation.field_j[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_welcome,5", (byte) 114);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_welcome,5", (byte) 114);
                 if (var2 != null) {
                   EventAnimation.field_j[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_welcome,6", (byte) 90);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_welcome,6", (byte) 90);
                 if (null != var2) {
                   EventAnimation.field_j[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_welcome,7", (byte) 71);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_welcome,7", (byte) 71);
                 if (null != var2) {
                   EventAnimation.field_j[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_welcome,8", (byte) 102);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_welcome,8", (byte) 102);
                 if (var2 != null) {
                   EventAnimation.field_j[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_alive,0", (byte) 84);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_alive,0", (byte) 84);
                 if (null != var2) {
                   EventAnimation.field_s[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_alive,1", (byte) 75);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_alive,1", (byte) 75);
                 if (var2 != null) {
                   EventAnimation.field_s[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_alive,2", (byte) 110);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_alive,2", (byte) 110);
                 if (var2 != null) {
                   EventAnimation.field_s[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_alive,3", (byte) 89);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_alive,3", (byte) 89);
                 if (var2 != null) {
                   EventAnimation.field_s[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_alive,4", (byte) 119);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_alive,4", (byte) 119);
                 if (var2 != null) {
                   EventAnimation.field_s[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_alive,5", (byte) 113);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_alive,5", (byte) 113);
                 if (var2 != null) {
                   EventAnimation.field_s[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_alive,6", (byte) 126);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_alive,6", (byte) 126);
                 if (null != var2) {
                   EventAnimation.field_s[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_alive,7", (byte) 80);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_alive,7", (byte) 80);
                 if (var2 != null) {
                   EventAnimation.field_s[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_skills,0", (byte) 104);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_skills,0", (byte) 104);
                 if (var2 != null) {
                   EventAnimation.field_k[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_skills,1", (byte) 81);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_skills,1", (byte) 81);
                 if (var2 != null) {
                   EventAnimation.field_k[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_skills,2", (byte) 103);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_skills,2", (byte) 103);
                 if (null != var2) {
                   EventAnimation.field_k[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_skills,3", (byte) 123);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_skills,3", (byte) 123);
                 if (null != var2) {
                   EventAnimation.field_k[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_battles,0", (byte) 86);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_battles,0", (byte) 86);
                 if (null != var2) {
                   EventAnimation.field_o[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_battles,1", (byte) 106);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_battles,1", (byte) 106);
                 if (null != var2) {
                   EventAnimation.field_o[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_battles,2", (byte) 81);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_battles,2", (byte) 81);
                 if (var2 != null) {
                   EventAnimation.field_o[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_battles,3", (byte) 96);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_battles,3", (byte) 96);
                 if (var2 != null) {
                   EventAnimation.field_o[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_battles,4", (byte) 71);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_battles,4", (byte) 71);
                 if (null != var2) {
                   EventAnimation.field_o[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_battles,5", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_battles,5", (byte) 88);
                 if (null != var2) {
                   EventAnimation.field_o[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_battles,6", (byte) 119);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_battles,6", (byte) 119);
                 if (var2 != null) {
                   EventAnimation.field_o[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_terrain,0", (byte) 113);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_terrain,0", (byte) 113);
                 if (null != var2) {
                   EventAnimation.field_t[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_terrain,1", (byte) 120);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_terrain,1", (byte) 120);
                 if (var2 != null) {
                   EventAnimation.field_t[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_terrain,2", (byte) 115);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_terrain,2", (byte) 115);
                 if (null != var2) {
                   EventAnimation.field_t[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_terrain,3", (byte) 106);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_terrain,3", (byte) 106);
                 if (var2 != null) {
                   EventAnimation.field_t[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_terrain,4", (byte) 99);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_terrain,4", (byte) 99);
                 if (null != var2) {
                   EventAnimation.field_t[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_terrain,5", (byte) 93);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_terrain,5", (byte) 93);
                 if (null != var2) {
                   EventAnimation.field_t[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_terrain,6", (byte) 115);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_terrain,6", (byte) 115);
                 if (var2 != null) {
                   EventAnimation.field_t[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_terrain,7", (byte) 127);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_terrain,7", (byte) 127);
                 if (null != var2) {
                   EventAnimation.field_t[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_terrain,8", (byte) 96);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_terrain,8", (byte) 96);
                 if (null != var2) {
                   EventAnimation.field_t[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_terrain,9", (byte) 107);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_terrain,9", (byte) 107);
                 if (null != var2) {
                   EventAnimation.field_t[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_rewards,0", (byte) 89);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_rewards,0", (byte) 89);
                 if (var2 != null) {
                   EventAnimation.field_u[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_rewards,1", (byte) 113);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_rewards,1", (byte) 113);
                 if (var2 != null) {
                   EventAnimation.field_u[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_rewards,2", (byte) 111);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_rewards,2", (byte) 111);
                 if (var2 != null) {
                   EventAnimation.field_u[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("instructions_page_rewards,3", (byte) 110);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("instructions_page_rewards,3", (byte) 110);
                 if (var2 != null) {
                   EventAnimation.field_u[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gamemode_names,0", (byte) 105);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gamemode_names,0", (byte) 105);
                 if (var2 != null) {
                   ClampOperator.field_o[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gamemode_names,1", (byte) 121);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gamemode_names,1", (byte) 121);
                 if (var2 != null) {
                   ClampOperator.field_o[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("gamemode_names,2", (byte) 76);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("gamemode_names,2", (byte) 76);
                 if (null != var2) {
                   ClampOperator.field_o[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("open_fridge", (byte) 90);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("open_fridge", (byte) 90);
                 if (var2 != null) {
                   dj.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("rating_byrating_short", (byte) 115);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("rating_byrating_short", (byte) 115);
                 if (var2 != null) {
                   WidgetTheme.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("rating_bywin_short", (byte) 78);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("rating_bywin_short", (byte) 78);
                 if (var2 != null) {
                   ResetSpecial.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("all", (byte) 115);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("all", (byte) 115);
                 if (null != var2) {
                   TextureSampleOperator.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("bakery", (byte) 102);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("bakery", (byte) 102);
                 if (null != var2) {
                   MandelbrotOperator.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("meat", (byte) 80);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("meat", (byte) 80);
                 if (null != var2) {
                   ula.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("fish", (byte) 116);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("fish", (byte) 116);
                 if (null != var2) {
                   md.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("dairy", (byte) 101);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("dairy", (byte) 101);
                 if (var2 != null) {
                   sr.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("fruitnveg", (byte) 116);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("fruitnveg", (byte) 116);
                 if (null != var2) {
                   FlyEvent.field_t = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("drinks", (byte) 85);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("drinks", (byte) 85);
                 if (null != var2) {
                   MandelbrotOperator.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("readymeal", (byte) 96);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("readymeal", (byte) 96);
                 if (var2 != null) {
                   is.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("misc", (byte) 94);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("misc", (byte) 94);
                 if (var2 != null) {
                   lh.field_t = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("options", (byte) 92);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("options", (byte) 92);
                 if (null != var2) {
                   BitPacketBuffer.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("price", (byte) 81);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("price", (byte) 81);
                 if (var2 != null) {
                   TimedAreaAttackAnimation.field_u = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("shop_back", (byte) 113);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("shop_back", (byte) 113);
                 if (var2 != null) {
-                  ow.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  SetBoardTileTimers.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("total_cost", (byte) 122);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("total_cost", (byte) 122);
                 if (var2 != null) {
                   AgeValidator.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("wallet", (byte) 122);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("wallet", (byte) 122);
                 if (var2 != null) {
                   GameMenuScreen.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("add_to_cart", (byte) 117);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("add_to_cart", (byte) 117);
                 if (var2 != null) {
                   BacteriumVerticalSlideAnimation.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("confirm", (byte) 81);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("confirm", (byte) 81);
                 if (null != var2) {
                   di.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("moves_set", (byte) 122);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("moves_set", (byte) 122);
                 if (null != var2) {
                   DelegatingCanvas.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("actions", (byte) 111);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("actions", (byte) 111);
                 if (var2 != null) {
                   MovementAnimation.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("exit_stats", (byte) 82);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("exit_stats", (byte) 82);
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("stats", (byte) 126);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("stats", (byte) 126);
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("start", (byte) 83);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("start", (byte) 83);
                 if (null != var2) {
                   VoronoiNoiseOperator.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("wait", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("wait", (byte) 88);
                 if (var2 != null) {
                   wda.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("select_creatures", (byte) 73);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("select_creatures", (byte) 73);
                 if (null != var2) {
                   InsanoSauceSpecial.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("selected", (byte) 76);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("selected", (byte) 76);
                 if (null != var2) {
                   MartyrEvent.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("selected_val", (byte) 127);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("selected_val", (byte) 127);
                 if (var2 != null) {
                   BacteriumBubbleAnimation.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("right_click_to_view_stats", (byte) 83);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("right_click_to_view_stats", (byte) 83);
                 if (null != var2) {
                   st.field_e = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("end_turn", (byte) 125);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("end_turn", (byte) 125);
                 if (var2 != null) {
                   NetworkGameClient.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("flag_captured", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("flag_captured", (byte) 88);
             }
             void loadBattlePhasesMovesAndStatusEffects() throws java.lang.RuntimeException {
                 if (var2 != null) {
                   FlyCaptureAnimation.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("move_phase", (byte) 95);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("move_phase", (byte) 95);
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("attack_phase", (byte) 122);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("attack_phase", (byte) 122);
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("phases,0", (byte) 122);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("phases,0", (byte) 122);
                 if (null != var2) {
                   fu.field_l[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("phases,1", (byte) 75);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("phases,1", (byte) 75);
                 if (var2 != null) {
                   fu.field_l[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("phase", (byte) 87);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("phase", (byte) 87);
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("warning_win", (byte) 118);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("warning_win", (byte) 118);
                 if (null != var2) {
                   pja.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("warning_you_win", (byte) 75);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("warning_you_win", (byte) 75);
                 if (null != var2) {
                   ByteStorage.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("view_stats", (byte) 80);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("view_stats", (byte) 80);
                 if (var2 != null) {
                   tv.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("cancel", (byte) 116);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("cancel", (byte) 116);
                 if (null != var2) {
                   BananarangSpecial.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("cooldown", (byte) 120);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("cooldown", (byte) 120);
                 if (null != var2) {
                   ona.field_xb = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("cooldown_ready", (byte) 111);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("cooldown_ready", (byte) 111);
                 if (null != var2) {
                   rh.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("on_cooldown", (byte) 80);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("on_cooldown", (byte) 80);
                 if (var2 != null) {
                   gea.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("cant_use", (byte) 71);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("cant_use", (byte) 71);
                 if (var2 != null) {
                   FullHealEvent.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("spectate_waiting_for_teamselect", (byte) 107);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("spectate_waiting_for_teamselect", (byte) 107);
                 if (var2 != null) {
                   cba.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("fly_immunity", (byte) 70);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("fly_immunity", (byte) 70);
                 if (var2 != null) {
                   ClamsAnimation.field_A = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("xturnsremaining", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("xturnsremaining", (byte) 88);
                 if (null != var2) {
                   TimedAreaAttackAnimation.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("xunreadmessages", (byte) 76);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("xunreadmessages", (byte) 76);
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("has_offered_draw", (byte) 120);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("has_offered_draw", (byte) 120);
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("has_withdrawn_draw", (byte) 90);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("has_withdrawn_draw", (byte) 90);
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("spectating", (byte) 98);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("spectating", (byte) 98);
                 if (null != var2) {
                   BufferedSocket.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("turn", (byte) 95);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("turn", (byte) 95);
                 if (var2 != null) {
                   FishRainSpecial.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("suddendeath", (byte) 90);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("suddendeath", (byte) 90);
                 if (var2 != null) {
                   tw.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("you", (byte) 94);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("you", (byte) 94);
                 if (var2 != null) {
                   gaa.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("you_win", (byte) 110);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("you_win", (byte) 110);
                 if (var2 != null) {
                   BasicMoveDefinition.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("x_wins", (byte) 109);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("x_wins", (byte) 109);
                 if (null != var2) {
                   jea.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_drawn", (byte) 79);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_drawn", (byte) 79);
                 if (null != var2) {
                   kw.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("chat", (byte) 70);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("chat", (byte) 70);
                 if (var2 != null) {
                   ArenaTheme.field_e = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("resigned", (byte) 105);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("resigned", (byte) 105);
                 if (null != var2) {
                   ZombiesAnimation.field_w = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("out", (byte) 103);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("out", (byte) 103);
                 if (var2 != null) {
                   cf.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("offered_draw", (byte) 76);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("offered_draw", (byte) 76);
                 if (null != var2) {
                   DisableSpecial.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("resisted", (byte) 84);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("resisted", (byte) 84);
                 if (null != var2) {
                   RestoreBaseTileFlags.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("failed", (byte) 90);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("failed", (byte) 90);
                 if (null != var2) {
                   PerlinNoiseOperator.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("no_target", (byte) 97);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("no_target", (byte) 97);
                 if (var2 != null) {
                   ShuffleSpecial.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("disarmed", (byte) 73);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("disarmed", (byte) 73);
                 if (null != var2) {
                   m.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("ignored", (byte) 120);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("ignored", (byte) 120);
                 if (var2 != null) {
                   NetworkArchiveRequest.field_w = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("target_blocked", (byte) 98);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("target_blocked", (byte) 98);
                 if (var2 != null) {
                   MoveCreatureEffect.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("refreshed", (byte) 78);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("refreshed", (byte) 78);
                 if (null != var2) {
                   kw.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("cleared", (byte) 110);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("cleared", (byte) 110);
                 if (null != var2) {
                   CreaturePartAnimationSequence.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("postwin_columns,0", (byte) 84);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("postwin_columns,0", (byte) 84);
                 if (var2 != null) {
                   cp.field_a[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("postwin_columns,1", (byte) 72);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("postwin_columns,1", (byte) 72);
                 if (var2 != null) {
                   cp.field_a[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("postwin_columns,2", (byte) 125);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("postwin_columns,2", (byte) 125);
                 if (var2 != null) {
                   cp.field_a[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("postwin_columns,3", (byte) 104);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("postwin_columns,3", (byte) 104);
                 if (null != var2) {
                   cp.field_a[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("postwin_columns,4", (byte) 87);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("postwin_columns,4", (byte) 87);
                 if (null != var2) {
                   cp.field_a[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("postwin_columns,5", (byte) 117);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("postwin_columns,5", (byte) 117);
                 if (null != var2) {
                   cp.field_a[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("postwin_columns,6", (byte) 101);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("postwin_columns,6", (byte) 101);
                 if (var2 != null) {
                   cp.field_a[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("HP", (byte) 85);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("HP", (byte) 85);
                 if (null != var2) {
                   HazmatAnimation.field_w = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("SPEED", (byte) 113);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("SPEED", (byte) 113);
                 if (null != var2) {
                   SetTileTerrainEffect.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("ATTACK", (byte) 107);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("ATTACK", (byte) 107);
                 if (var2 != null) {
                   ArchiveNetworkClient.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("SPATTACK", (byte) 76);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("SPATTACK", (byte) 76);
                 if (null != var2) {
                   mg.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("WAITING_FOR_SAVEGAME", (byte) 98);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("WAITING_FOR_SAVEGAME", (byte) 98);
                 if (var2 != null) {
                   AlphaWidgetContainer.field_E = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TURNS_AVAILABLE", (byte) 82);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TURNS_AVAILABLE", (byte) 82);
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("SKIP_TURN", (byte) 101);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("SKIP_TURN", (byte) 101);
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("SHOPS", (byte) 85);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("SHOPS", (byte) 85);
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("CURRENT_MONEY", (byte) 123);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("CURRENT_MONEY", (byte) 123);
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("BASKET", (byte) 107);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("BASKET", (byte) 107);
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("COST", (byte) 71);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("COST", (byte) 71);
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("BUY", (byte) 86);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("BUY", (byte) 86);
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("ADD_TO_BASKET", (byte) 95);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("ADD_TO_BASKET", (byte) 95);
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("REMOVE_ITEM", (byte) 121);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("REMOVE_ITEM", (byte) 121);
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("EXIT", (byte) 71);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("EXIT", (byte) 71);
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("OK", (byte) 80);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("OK", (byte) 80);
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("UPGRADE_FRIDGE", (byte) 120);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("UPGRADE_FRIDGE", (byte) 120);
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("SCORE", (byte) 116);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("SCORE", (byte) 116);
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("FIGHT_WAIT", (byte) 98);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("FIGHT_WAIT", (byte) 98);
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("are_you_sure", (byte) 122);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("are_you_sure", (byte) 122);
                 if (null != var2) {
                   qi.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("your_x_will_be_lost", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("your_x_will_be_lost", (byte) 88);
                 if (var2 != null) {
                   he.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("delete", (byte) 87);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("delete", (byte) 87);
                 if (null != var2) {
                   OneSpecial.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("members_only", (byte) 83);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("members_only", (byte) 83);
                 if (var2 != null) {
                   dj.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("you_cant_delete", (byte) 74);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("you_cant_delete", (byte) 74);
                 if (var2 != null) {
                   FishRainEvent.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("need_at_least_four", (byte) 83);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("need_at_least_four", (byte) 83);
                 if (null != var2) {
                   us.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("ERROR_NOT_ENOUGH_MONEY", (byte) 117);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("ERROR_NOT_ENOUGH_MONEY", (byte) 117);
                 if (null != var2) {
                   GasCloudSpecial.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("error_wrong_moves", (byte) 83);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("error_wrong_moves", (byte) 83);
                 if (var2 != null) {
                   wja.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("error_cannot_enter_arena_justplay", (byte) 99);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("error_cannot_enter_arena_justplay", (byte) 99);
                 if (var2 != null) {
                   DamageEffect.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("error_cannot_enter_arena_nocreatures", (byte) 79);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("error_cannot_enter_arena_nocreatures", (byte) 79);
                 if (var2 != null) {
                   BacteriumBubbleAnimation.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("must_be_rated", (byte) 95);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("must_be_rated", (byte) 95);
                 if (null != var2) {
                   kw.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("FOOD_CATEGORIES,0", (byte) 80);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("FOOD_CATEGORIES,0", (byte) 80);
                 if (var2 != null) {
                   EmailValidationError.field_b[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("FOOD_CATEGORIES,1", (byte) 78);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("FOOD_CATEGORIES,1", (byte) 78);
                 if (var2 != null) {
                   EmailValidationError.field_b[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("FOOD_CATEGORIES,2", (byte) 114);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("FOOD_CATEGORIES,2", (byte) 114);
                 if (null != var2) {
                   EmailValidationError.field_b[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("FOOD_CATEGORIES,3", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("FOOD_CATEGORIES,3", (byte) 88);
                 if (null != var2) {
                   EmailValidationError.field_b[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("FOOD_CATEGORIES,4", (byte) 104);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("FOOD_CATEGORIES,4", (byte) 104);
                 if (var2 != null) {
                   EmailValidationError.field_b[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("FOOD_CATEGORIES,5", (byte) 93);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("FOOD_CATEGORIES,5", (byte) 93);
                 if (null != var2) {
                   EmailValidationError.field_b[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("FOOD_CATEGORIES,6", (byte) 115);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("FOOD_CATEGORIES,6", (byte) 115);
                 if (var2 != null) {
                   EmailValidationError.field_b[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("FOOD_CATEGORIES,7", (byte) 95);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("FOOD_CATEGORIES,7", (byte) 95);
                 if (var2 != null) {
                   EmailValidationError.field_b[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("MOVEMENT_TYPES,0", (byte) 121);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("MOVEMENT_TYPES,0", (byte) 121);
                 if (null != var2) {
                   MoveEventAnimation.field_A[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("MOVEMENT_TYPES,1", (byte) 87);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("MOVEMENT_TYPES,1", (byte) 87);
                 if (null != var2) {
                   MoveEventAnimation.field_A[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("MOVEMENT_TYPES,2", (byte) 120);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("MOVEMENT_TYPES,2", (byte) 120);
                 if (null != var2) {
                   MoveEventAnimation.field_A[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,0", (byte) 107);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,0", (byte) 107);
                 if (var2 != null) {
                   kna.field_g[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,1", (byte) 86);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,1", (byte) 86);
                 if (null != var2) {
                   kna.field_g[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,2", (byte) 115);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,2", (byte) 115);
                 if (var2 != null) {
                   kna.field_g[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,3", (byte) 72);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,3", (byte) 72);
                 if (var2 != null) {
                   kna.field_g[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,4", (byte) 78);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,4", (byte) 78);
                 if (var2 != null) {
                   kna.field_g[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,5", (byte) 77);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,5", (byte) 77);
                 if (null != var2) {
                   kna.field_g[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,6", (byte) 75);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,6", (byte) 75);
                 if (var2 != null) {
                   kna.field_g[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,7", (byte) 83);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,7", (byte) 83);
                 if (var2 != null) {
                   kna.field_g[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,8", (byte) 123);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,8", (byte) 123);
                 if (null != var2) {
                   kna.field_g[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,9", (byte) 97);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,9", (byte) 97);
                 if (null != var2) {
                   kna.field_g[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,10", (byte) 77);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,10", (byte) 77);
                 if (var2 != null) {
                   kna.field_g[10] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,11", (byte) 93);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,11", (byte) 93);
                 if (var2 != null) {
                   kna.field_g[11] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,12", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,12", (byte) 88);
                 if (var2 != null) {
                   kna.field_g[12] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,13", (byte) 123);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,13", (byte) 123);
                 if (var2 != null) {
                   kna.field_g[13] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,14", (byte) 98);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,14", (byte) 98);
                 if (var2 != null) {
                   kna.field_g[14] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,15", (byte) 117);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,15", (byte) 117);
                 if (null != var2) {
                   kna.field_g[15] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,16", (byte) 105);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,16", (byte) 105);
                 if (var2 != null) {
                   kna.field_g[16] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,17", (byte) 102);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,17", (byte) 102);
                 if (null != var2) {
                   kna.field_g[17] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,18", (byte) 106);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,18", (byte) 106);
                 if (var2 != null) {
                   kna.field_g[18] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,19", (byte) 94);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,19", (byte) 94);
                 if (var2 != null) {
                   kna.field_g[19] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,20", (byte) 87);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,20", (byte) 87);
                 if (var2 != null) {
                   kna.field_g[20] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,21", (byte) 71);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,21", (byte) 71);
                 if (null != var2) {
                   kna.field_g[21] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,22", (byte) 72);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,22", (byte) 72);
                 if (var2 != null) {
                   kna.field_g[22] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,23", (byte) 116);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,23", (byte) 116);
                 if (null != var2) {
                   kna.field_g[23] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,24", (byte) 96);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,24", (byte) 96);
                 if (null != var2) {
                   kna.field_g[24] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,25", (byte) 75);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,25", (byte) 75);
                 if (null != var2) {
                   kna.field_g[25] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,26", (byte) 79);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,26", (byte) 79);
                 if (null != var2) {
                   kna.field_g[26] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,27", (byte) 95);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,27", (byte) 95);
                 if (var2 != null) {
                   kna.field_g[27] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,28", (byte) 120);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,28", (byte) 120);
                 if (null != var2) {
                   kna.field_g[28] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,29", (byte) 79);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,29", (byte) 79);
                 if (var2 != null) {
                   kna.field_g[29] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,30", (byte) 89);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,30", (byte) 89);
                 if (var2 != null) {
                   kna.field_g[30] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,31", (byte) 120);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,31", (byte) 120);
                 if (var2 != null) {
                   kna.field_g[31] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,32", (byte) 122);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,32", (byte) 122);
                 if (null != var2) {
                   kna.field_g[32] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,33", (byte) 80);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,33", (byte) 80);
                 if (null != var2) {
                   kna.field_g[33] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,34", (byte) 71);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,34", (byte) 71);
                 if (null != var2) {
                   kna.field_g[34] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,35", (byte) 110);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,35", (byte) 110);
                 if (null != var2) {
                   kna.field_g[35] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,36", (byte) 117);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,36", (byte) 117);
                 if (null != var2) {
                   kna.field_g[36] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,37", (byte) 109);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,37", (byte) 109);
                 if (null != var2) {
                   kna.field_g[37] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,38", (byte) 114);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,38", (byte) 114);
                 if (var2 != null) {
                   kna.field_g[38] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,39", (byte) 125);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,39", (byte) 125);
                 if (null != var2) {
                   kna.field_g[39] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,40", (byte) 74);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,40", (byte) 74);
                 if (var2 != null) {
                   kna.field_g[40] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,41", (byte) 107);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,41", (byte) 107);
                 if (null != var2) {
                   kna.field_g[41] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,42", (byte) 123);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,42", (byte) 123);
                 if (var2 != null) {
                   kna.field_g[42] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,43", (byte) 89);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,43", (byte) 89);
                 if (var2 != null) {
                   kna.field_g[43] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,44", (byte) 79);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,44", (byte) 79);
                 if (null != var2) {
                   kna.field_g[44] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,45", (byte) 92);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,45", (byte) 92);
                 if (null != var2) {
                   kna.field_g[45] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,46", (byte) 91);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,46", (byte) 91);
                 if (var2 != null) {
                   kna.field_g[46] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,47", (byte) 79);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,47", (byte) 79);
                 if (var2 != null) {
                   kna.field_g[47] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,48", (byte) 102);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,48", (byte) 102);
                 if (var2 != null) {
                   kna.field_g[48] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,49", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,49", (byte) 88);
                 if (var2 != null) {
                   kna.field_g[49] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,50", (byte) 77);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,50", (byte) 77);
                 if (var2 != null) {
                   kna.field_g[50] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,51", (byte) 115);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,51", (byte) 115);
                 if (null != var2) {
                   kna.field_g[51] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,52", (byte) 87);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,52", (byte) 87);
                 if (var2 != null) {
                   kna.field_g[52] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,53", (byte) 103);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,53", (byte) 103);
                 if (null != var2) {
                   kna.field_g[53] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_TEXT,54", (byte) 95);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,54", (byte) 95);
                 if (var2 != null) {
                   kna.field_g[54] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("raised", (byte) 94);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("raised", (byte) 94);
                 if (null != var2) {
                   gb.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,0", (byte) 95);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,0", (byte) 95);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,1", (byte) 80);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,1", (byte) 80);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,2", (byte) 111);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,2", (byte) 111);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,3", (byte) 96);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,3", (byte) 96);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,4", (byte) 121);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,4", (byte) 121);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,5", (byte) 107);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,5", (byte) 107);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,6", (byte) 78);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,6", (byte) 78);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,7", (byte) 87);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,7", (byte) 87);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,8", (byte) 93);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,8", (byte) 93);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,9", (byte) 102);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,9", (byte) 102);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 if (param0 < 15) {
                   LinkTextWidget.loadGameInterfaceText((byte) 51, (ResourceArchive) null);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,10", (byte) 82);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,10", (byte) 82);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[10] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,11", (byte) 77);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,11", (byte) 77);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[11] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,12", (byte) 75);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,12", (byte) 75);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[12] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,13", (byte) 122);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,13", (byte) 122);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[13] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,14", (byte) 119);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,14", (byte) 119);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[14] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,15", (byte) 83);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,15", (byte) 83);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[15] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,16", (byte) 114);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,16", (byte) 114);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[16] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,17", (byte) 127);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,17", (byte) 127);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[17] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,18", (byte) 74);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,18", (byte) 74);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[18] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,19", (byte) 123);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,19", (byte) 123);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[19] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,20", (byte) 108);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,20", (byte) 108);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[20] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,21", (byte) 95);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,21", (byte) 95);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[21] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,22", (byte) 91);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,22", (byte) 91);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[22] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,23", (byte) 102);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,23", (byte) 102);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[23] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,24", (byte) 122);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,24", (byte) 122);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[24] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,25", (byte) 82);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,25", (byte) 82);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[25] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,26", (byte) 83);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,26", (byte) 83);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[26] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,27", (byte) 74);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,27", (byte) 74);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[27] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,28", (byte) 98);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,28", (byte) 98);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[28] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,29", (byte) 127);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,29", (byte) 127);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[29] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,30", (byte) 115);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,30", (byte) 115);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[30] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,31", (byte) 83);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,31", (byte) 83);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[31] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,32", (byte) 117);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,32", (byte) 117);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[32] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,33", (byte) 91);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,33", (byte) 91);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[33] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,34", (byte) 106);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,34", (byte) 106);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[34] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,35", (byte) 104);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,35", (byte) 104);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[35] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,36", (byte) 85);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,36", (byte) 85);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[36] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,37", (byte) 76);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,37", (byte) 76);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[37] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,38", (byte) 93);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,38", (byte) 93);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[38] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,39", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,39", (byte) 88);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[39] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,40", (byte) 95);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,40", (byte) 95);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[40] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,41", (byte) 73);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,41", (byte) 73);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[41] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,42", (byte) 78);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,42", (byte) 78);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[42] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,43", (byte) 107);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,43", (byte) 107);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[43] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,44", (byte) 106);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,44", (byte) 106);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[44] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,45", (byte) 125);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,45", (byte) 125);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[45] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,46", (byte) 103);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,46", (byte) 103);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[46] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,47", (byte) 110);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,47", (byte) 110);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[47] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,48", (byte) 110);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,48", (byte) 110);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[48] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,49", (byte) 85);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,49", (byte) 85);
                 if (null != var2) {
                   HoveringStatusVisual.field_k[49] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,50", (byte) 109);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,50", (byte) 109);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[50] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,51", (byte) 75);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,51", (byte) 75);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[51] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,52", (byte) 100);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,52", (byte) 100);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[52] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,53", (byte) 98);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,53", (byte) 98);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[53] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,54", (byte) 93);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,54", (byte) 93);
                 if (var2 != null) {
                   HoveringStatusVisual.field_k[54] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,0", (byte) 108);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,0", (byte) 108);
                 if (null != var2) {
                   vj.field_r[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,1", (byte) 95);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,1", (byte) 95);
                 if (var2 != null) {
                   vj.field_r[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,2", (byte) 75);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,2", (byte) 75);
                 if (var2 != null) {
                   vj.field_r[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,3", (byte) 84);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,3", (byte) 84);
                 if (var2 != null) {
                   vj.field_r[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,4", (byte) 71);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,4", (byte) 71);
                 if (null != var2) {
                   vj.field_r[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,5", (byte) 115);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,5", (byte) 115);
                 if (null != var2) {
                   vj.field_r[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,6", (byte) 117);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,6", (byte) 117);
                 if (null != var2) {
                   vj.field_r[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,7", (byte) 72);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,7", (byte) 72);
                 if (var2 != null) {
                   vj.field_r[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,8", (byte) 123);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,8", (byte) 123);
                 if (null != var2) {
                   vj.field_r[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,9", (byte) 107);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,9", (byte) 107);
                 if (null != var2) {
                   vj.field_r[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,10", (byte) 105);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,10", (byte) 105);
                 if (var2 != null) {
                   vj.field_r[10] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,11", (byte) 108);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,11", (byte) 108);
                 if (null != var2) {
                   vj.field_r[11] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,12", (byte) 121);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,12", (byte) 121);
                 if (null != var2) {
                   vj.field_r[12] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,13", (byte) 74);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,13", (byte) 74);
                 if (var2 != null) {
                   vj.field_r[13] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,14", (byte) 72);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,14", (byte) 72);
                 if (var2 != null) {
                   vj.field_r[14] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,15", (byte) 70);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,15", (byte) 70);
                 if (null != var2) {
                   vj.field_r[15] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,16", (byte) 92);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,16", (byte) 92);
                 if (var2 != null) {
                   vj.field_r[16] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,17", (byte) 112);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,17", (byte) 112);
                 if (var2 != null) {
                   vj.field_r[17] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
             }
             void loadTileDescriptionsTutorialAndRewards() throws java.lang.RuntimeException {
-                var2 = BuffVendorAnimation.a("TILE_NAMES,18", (byte) 110);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,18", (byte) 110);
                 if (var2 != null) {
                   vj.field_r[18] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,19", (byte) 122);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,19", (byte) 122);
                 if (var2 != null) {
                   vj.field_r[19] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,20", (byte) 126);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,20", (byte) 126);
                 if (null != var2) {
                   vj.field_r[20] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,21", (byte) 80);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,21", (byte) 80);
                 if (var2 != null) {
                   vj.field_r[21] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,22", (byte) 85);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,22", (byte) 85);
                 if (null != var2) {
                   vj.field_r[22] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,23", (byte) 93);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,23", (byte) 93);
                 if (var2 != null) {
                   vj.field_r[23] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,24", (byte) 86);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,24", (byte) 86);
                 if (null != var2) {
                   vj.field_r[24] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,25", (byte) 105);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,25", (byte) 105);
                 if (null != var2) {
                   vj.field_r[25] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,26", (byte) 72);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,26", (byte) 72);
                 if (var2 != null) {
                   vj.field_r[26] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,27", (byte) 81);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,27", (byte) 81);
                 if (var2 != null) {
                   vj.field_r[27] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,28", (byte) 103);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,28", (byte) 103);
                 if (null != var2) {
                   vj.field_r[28] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,29", (byte) 125);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,29", (byte) 125);
                 if (null != var2) {
                   vj.field_r[29] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,30", (byte) 101);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,30", (byte) 101);
                 if (null != var2) {
                   vj.field_r[30] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,31", (byte) 106);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,31", (byte) 106);
                 if (var2 != null) {
                   vj.field_r[31] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,32", (byte) 93);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,32", (byte) 93);
                 if (var2 != null) {
                   vj.field_r[32] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,33", (byte) 82);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,33", (byte) 82);
                 if (var2 != null) {
                   vj.field_r[33] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,34", (byte) 99);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,34", (byte) 99);
                 if (null != var2) {
                   vj.field_r[34] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,35", (byte) 70);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,35", (byte) 70);
                 if (var2 != null) {
                   vj.field_r[35] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,36", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,36", (byte) 88);
                 if (null != var2) {
                   vj.field_r[36] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,37", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,37", (byte) 88);
                 if (null != var2) {
                   vj.field_r[37] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,38", (byte) 98);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,38", (byte) 98);
                 if (var2 != null) {
                   vj.field_r[38] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_NAMES,39", (byte) 82);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,39", (byte) 82);
                 if (null != var2) {
                   vj.field_r[39] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,0", (byte) 125);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,0", (byte) 125);
                 if (var2 != null) {
                   MoveDefinition.field_d[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,1", (byte) 119);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,1", (byte) 119);
                 if (var2 != null) {
                   MoveDefinition.field_d[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,2", (byte) 115);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,2", (byte) 115);
                 if (null != var2) {
                   MoveDefinition.field_d[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,3", (byte) 80);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,3", (byte) 80);
                 if (null != var2) {
                   MoveDefinition.field_d[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,4", (byte) 109);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,4", (byte) 109);
                 if (var2 != null) {
                   MoveDefinition.field_d[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,5", (byte) 100);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,5", (byte) 100);
                 if (null != var2) {
                   MoveDefinition.field_d[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,6", (byte) 84);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,6", (byte) 84);
                 if (var2 != null) {
                   MoveDefinition.field_d[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,7", (byte) 80);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,7", (byte) 80);
                 if (var2 != null) {
                   MoveDefinition.field_d[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,8", (byte) 110);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,8", (byte) 110);
                 if (var2 != null) {
                   MoveDefinition.field_d[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,9", (byte) 72);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,9", (byte) 72);
                 if (var2 != null) {
                   MoveDefinition.field_d[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,10", (byte) 86);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,10", (byte) 86);
                 if (null != var2) {
                   MoveDefinition.field_d[10] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,11", (byte) 85);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,11", (byte) 85);
                 if (null != var2) {
                   MoveDefinition.field_d[11] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,12", (byte) 82);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,12", (byte) 82);
                 if (var2 != null) {
                   MoveDefinition.field_d[12] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,13", (byte) 84);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,13", (byte) 84);
                 if (null != var2) {
                   MoveDefinition.field_d[13] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,14", (byte) 121);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,14", (byte) 121);
                 if (var2 != null) {
                   MoveDefinition.field_d[14] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,15", (byte) 118);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,15", (byte) 118);
                 if (null != var2) {
                   MoveDefinition.field_d[15] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,16", (byte) 98);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,16", (byte) 98);
                 if (null != var2) {
                   MoveDefinition.field_d[16] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,17", (byte) 74);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,17", (byte) 74);
                 if (var2 != null) {
                   MoveDefinition.field_d[17] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,18", (byte) 106);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,18", (byte) 106);
                 if (var2 != null) {
                   MoveDefinition.field_d[18] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,19", (byte) 74);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,19", (byte) 74);
                 if (null != var2) {
                   MoveDefinition.field_d[19] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,20", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,20", (byte) 88);
                 if (var2 != null) {
                   MoveDefinition.field_d[20] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,21", (byte) 107);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,21", (byte) 107);
                 if (var2 != null) {
                   MoveDefinition.field_d[21] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,22", (byte) 124);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,22", (byte) 124);
                 if (var2 != null) {
                   MoveDefinition.field_d[22] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,23", (byte) 126);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,23", (byte) 126);
                 if (var2 != null) {
                   MoveDefinition.field_d[23] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,24", (byte) 103);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,24", (byte) 103);
                 if (var2 != null) {
                   MoveDefinition.field_d[24] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,25", (byte) 90);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,25", (byte) 90);
                 if (var2 != null) {
                   MoveDefinition.field_d[25] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,26", (byte) 113);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,26", (byte) 113);
                 if (var2 != null) {
                   MoveDefinition.field_d[26] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,27", (byte) 84);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,27", (byte) 84);
                 if (var2 != null) {
                   MoveDefinition.field_d[27] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,28", (byte) 90);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,28", (byte) 90);
                 if (var2 != null) {
                   MoveDefinition.field_d[28] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,29", (byte) 75);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,29", (byte) 75);
                 if (var2 != null) {
                   MoveDefinition.field_d[29] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,30", (byte) 126);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,30", (byte) 126);
                 if (null != var2) {
                   MoveDefinition.field_d[30] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,31", (byte) 79);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,31", (byte) 79);
                 if (null != var2) {
                   MoveDefinition.field_d[31] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,32", (byte) 101);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,32", (byte) 101);
                 if (null != var2) {
                   MoveDefinition.field_d[32] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,33", (byte) 85);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,33", (byte) 85);
                 if (null != var2) {
                   MoveDefinition.field_d[33] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,34", (byte) 106);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,34", (byte) 106);
                 if (var2 != null) {
                   MoveDefinition.field_d[34] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,35", (byte) 109);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,35", (byte) 109);
                 if (null != var2) {
                   MoveDefinition.field_d[35] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,36", (byte) 104);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,36", (byte) 104);
                 if (null != var2) {
                   MoveDefinition.field_d[36] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,37", (byte) 76);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,37", (byte) 76);
                 if (null != var2) {
                   MoveDefinition.field_d[37] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,38", (byte) 98);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,38", (byte) 98);
                 if (var2 != null) {
                   MoveDefinition.field_d[38] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TILE_DESCS,39", (byte) 79);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,39", (byte) 79);
                 if (null != var2) {
                   MoveDefinition.field_d[39] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_CLICK_TO_CONTINUE", (byte) 101);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_CLICK_TO_CONTINUE", (byte) 101);
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_WELCOME_HELP", (byte) 95);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_WELCOME_HELP", (byte) 95);
                 if (null != var2) {
                   GameMenuScreen.field_f = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_FRIDGE_WELCOME", (byte) 90);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_FRIDGE_WELCOME", (byte) 90);
                 if (var2 != null) {
                   LineNoiseOperator.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_OBJECTS_HELP", (byte) 74);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_OBJECTS_HELP", (byte) 74);
                 if (null != var2) {
                   BoardChange.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_SHOPPING_LIST", (byte) 71);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_SHOPPING_LIST", (byte) 71);
                 if (null != var2) {
                   PasswordValidator.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_SHOPPING_BAG", (byte) 88);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_SHOPPING_BAG", (byte) 88);
                 if (null != var2) {
                   WeaveOperator.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_MAGNIFIER", (byte) 80);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_MAGNIFIER", (byte) 80);
                 if (var2 != null) {
                   WeaveOperator.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_BIN", (byte) 126);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_BIN", (byte) 126);
                 if (null != var2) {
                   WidgetTheme.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_FREEZER", (byte) 114);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_FREEZER", (byte) 114);
                 if (var2 != null) {
                   paa.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_ARENA", (byte) 86);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_ARENA", (byte) 86);
                 if (var2 != null) {
                   TeleportSpecial.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_FOOD_HELP", (byte) 93);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_FOOD_HELP", (byte) 93);
                 if (null != var2) {
                   AttackUpAllAnimation.field_w = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_FOOD_START", (byte) 79);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_FOOD_START", (byte) 79);
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_FOOD_DECOMPOSE", (byte) 118);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_FOOD_DECOMPOSE", (byte) 118);
                 if (var2 != null) {
                   bga.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_FIRST_CREATURE", (byte) 81);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_FIRST_CREATURE", (byte) 81);
                 if (var2 != null) {
                   WhirlpoolDigest.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_SHOPPING_HELP", (byte) 98);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_SHOPPING_HELP", (byte) 98);
                 if (var2 != null) {
                   FullHealAnimation.field_w = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_FILL_SHOPPING_BAG", (byte) 114);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_FILL_SHOPPING_BAG", (byte) 114);
                 if (var2 != null) {
                   MusicPatchEnvelope.field_f = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_OPEN_BAG", (byte) 108);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_OPEN_BAG", (byte) 108);
                 if (null != var2) {
                   ConsumeCreatureRemainsEffect.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_OPEN_BAG2", (byte) 109);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_OPEN_BAG2", (byte) 109);
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_CLOSE_BAG", (byte) 120);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_CLOSE_BAG", (byte) 120);
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_EAT_HELP", (byte) 109);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_EAT_HELP", (byte) 109);
                 if (var2 != null) {
                   PizzaArenaTheme.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_EAT_FOOD", (byte) 70);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_EAT_FOOD", (byte) 70);
                 if (var2 != null) {
                   md.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_DROP_FOOD", (byte) 116);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_DROP_FOOD", (byte) 116);
                 if (null != var2) {
                   HomingMissileSpecial.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_FREEZER_HELP", (byte) 82);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_FREEZER_HELP", (byte) 82);
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_OPEN_FREEZER", (byte) 79);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_OPEN_FREEZER", (byte) 79);
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_CLOSE_FREEZER", (byte) 91);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_CLOSE_FREEZER", (byte) 91);
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_ENTER_ARENA", (byte) 92);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_ENTER_ARENA", (byte) 92);
                 if (null != var2) {
                   oe.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_CREATUREVIEWER_HELP", (byte) 72);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_CREATUREVIEWER_HELP", (byte) 72);
                 if (var2 != null) {
                   AdvanceTimedTileStage.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_OPEN_CREATUREVIEWER", (byte) 109);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_OPEN_CREATUREVIEWER", (byte) 109);
                 if (null != var2) {
                   MoveInfoPanel.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_EQUIP_ACTION", (byte) 71);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_EQUIP_ACTION", (byte) 71);
                 if (null != var2) {
                   CachedArchiveSource.field_t = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_CONFIRM_ACTIONS", (byte) 120);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_CONFIRM_ACTIONS", (byte) 120);
                 if (null != var2) {
                   mu.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_ARENA_HELP", (byte) 123);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_ARENA_HELP", (byte) 123);
                 if (null != var2) {
                   au.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_ARENA_WELCOME", (byte) 112);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_ARENA_WELCOME", (byte) 112);
                 if (var2 != null) {
                   DamagePopupAnimation.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_TEAM_SELECT", (byte) 111);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_TEAM_SELECT", (byte) 111);
                 if (null != var2) {
                   EmailFormatValidator.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_ARENA_BASICS_HELP", (byte) 118);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_ARENA_BASICS_HELP", (byte) 118);
                 if (var2 != null) {
                   via.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_CAMERA", (byte) 75);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_CAMERA", (byte) 75);
                 if (null != var2) {
                   StampedeSpecial.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_SELECT_CREATURE", (byte) 84);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_SELECT_CREATURE", (byte) 84);
                 if (var2 != null) {
                   FlySpecial.field_t = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_ARENA_COMBAT_HELP", (byte) 126);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_ARENA_COMBAT_HELP", (byte) 126);
                 if (null != var2) {
-                  kr.field_xb = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  FoodBasketIconWidget.field_xb = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_ACTIONS", (byte) 77);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_ACTIONS", (byte) 77);
                 if (null != var2) {
                   CreaturePoseInterpolator.field_e = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_MOVEMENT", (byte) 119);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_MOVEMENT", (byte) 119);
                 if (null != var2) {
                   AccountNameValidation.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_SIMULTANEOUS_TURNS", (byte) 90);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_SIMULTANEOUS_TURNS", (byte) 90);
                 if (var2 != null) {
                   WhirlpoolDigest.field_f = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_HIT_OK", (byte) 112);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_HIT_OK", (byte) 112);
                 if (null != var2) {
                   ld.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_ATTACKS", (byte) 98);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_ATTACKS", (byte) 98);
                 if (var2 != null) {
                   uu.field_zb = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_KILL_EM_ALL", (byte) 103);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_KILL_EM_ALL", (byte) 103);
                 if (var2 != null) {
                   MartyrAnimation.field_v = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_ARENA_OBJECTS_HELP", (byte) 105);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_ARENA_OBJECTS_HELP", (byte) 105);
                 if (null != var2) {
                   FishRainSpecial.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_POWERUPS", (byte) 112);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_POWERUPS", (byte) 112);
                 if (null != var2) {
                   AttackUpAllEvent.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_PITS", (byte) 109);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_PITS", (byte) 109);
                 if (var2 != null) {
                   we.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_BLOCKS", (byte) 111);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_BLOCKS", (byte) 111);
                 if (null != var2) {
                   gea.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_WIN_HELP", (byte) 104);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_WIN_HELP", (byte) 104);
                 if (var2 != null) {
-                  ls.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  FoodCategoryAndSoundBarAssets.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_WINSCREEN", (byte) 91);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_WINSCREEN", (byte) 91);
                 if (null != var2) {
                   BananarangEvent.field_t = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_SHOP_HELP", (byte) 107);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_SHOP_HELP", (byte) 107);
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_ENTER_SHOP", (byte) 77);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_ENTER_SHOP", (byte) 77);
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_SHOP_WELCOME", (byte) 96);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_SHOP_WELCOME", (byte) 96);
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_CATEGORY_TABS", (byte) 106);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_CATEGORY_TABS", (byte) 106);
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_ADD_TO_BASKET", (byte) 70);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_ADD_TO_BASKET", (byte) 70);
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("TUT_BUY", (byte) 84);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_BUY", (byte) 84);
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("DAMAGE_LABEL", (byte) 117);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("DAMAGE_LABEL", (byte) 117);
                 if (var2 != null) {
                   qea.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("STATUS_EFFECT_LABEL", (byte) 123);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECT_LABEL", (byte) 123);
                 if (var2 != null) {
                   ModalDialog.field_D = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,0", (byte) 122);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,0", (byte) 122);
                 if (null != var2) {
                   BoardChange.field_k[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,1", (byte) 84);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,1", (byte) 84);
                 if (var2 != null) {
                   BoardChange.field_k[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,2", (byte) 95);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,2", (byte) 95);
                 if (var2 != null) {
                   BoardChange.field_k[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,3", (byte) 96);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,3", (byte) 96);
                 if (var2 != null) {
                   BoardChange.field_k[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,4", (byte) 116);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,4", (byte) 116);
                 if (null != var2) {
                   BoardChange.field_k[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,5", (byte) 70);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,5", (byte) 70);
                 if (null != var2) {
                   BoardChange.field_k[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,6", (byte) 74);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,6", (byte) 74);
                 if (var2 != null) {
                   BoardChange.field_k[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,7", (byte) 117);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,7", (byte) 117);
                 if (null != var2) {
                   BoardChange.field_k[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,8", (byte) 104);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,8", (byte) 104);
                 if (var2 != null) {
                   BoardChange.field_k[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,9", (byte) 89);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,9", (byte) 89);
                 if (var2 != null) {
                   BoardChange.field_k[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,10", (byte) 89);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,10", (byte) 89);
                 if (null != var2) {
                   BoardChange.field_k[10] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,11", (byte) 121);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,11", (byte) 121);
                 if (var2 != null) {
                   BoardChange.field_k[11] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,12", (byte) 71);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,12", (byte) 71);
                 if (null != var2) {
                   BoardChange.field_k[12] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,13", (byte) 97);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,13", (byte) 97);
                 if (var2 != null) {
                   BoardChange.field_k[13] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,14", (byte) 107);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,14", (byte) 107);
                 if (var2 != null) {
                   BoardChange.field_k[14] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,15", (byte) 104);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,15", (byte) 104);
                 if (null != var2) {
                   BoardChange.field_k[15] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,16", (byte) 89);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,16", (byte) 89);
                 if (null != var2) {
                   BoardChange.field_k[16] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,17", (byte) 107);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,17", (byte) 107);
                 if (var2 != null) {
                   BoardChange.field_k[17] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,18", (byte) 80);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,18", (byte) 80);
                 if (null != var2) {
                   BoardChange.field_k[18] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,19", (byte) 114);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,19", (byte) 114);
                 if (null != var2) {
                   BoardChange.field_k[19] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,20", (byte) 112);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,20", (byte) 112);
                 if (null != var2) {
                   BoardChange.field_k[20] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,21", (byte) 110);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,21", (byte) 110);
                 if (var2 != null) {
                   BoardChange.field_k[21] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,22", (byte) 91);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,22", (byte) 91);
                 if (null != var2) {
                   BoardChange.field_k[22] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,23", (byte) 94);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,23", (byte) 94);
                 if (var2 != null) {
                   BoardChange.field_k[23] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,24", (byte) 116);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,24", (byte) 116);
                 if (null != var2) {
                   BoardChange.field_k[24] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,25", (byte) 99);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,25", (byte) 99);
                 if (null != var2) {
                   BoardChange.field_k[25] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,26", (byte) 76);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,26", (byte) 76);
                 if (null != var2) {
                   BoardChange.field_k[26] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,27", (byte) 113);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,27", (byte) 113);
                 if (var2 != null) {
                   BoardChange.field_k[27] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,28", (byte) 73);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,28", (byte) 73);
                 if (var2 != null) {
                   BoardChange.field_k[28] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,29", (byte) 81);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,29", (byte) 81);
                 if (null != var2) {
                   BoardChange.field_k[29] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrases,30", (byte) 110);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrases,30", (byte) 110);
                 if (null != var2) {
                   BoardChange.field_k[30] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_finale_reward_names,0", (byte) 81);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,0", (byte) 81);
                 if (null != var2) {
                   fr.field_o[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_finale_reward_names,1", (byte) 84);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,1", (byte) 84);
                 if (null != var2) {
                   fr.field_o[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_finale_reward_names,2", (byte) 89);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,2", (byte) 89);
                 if (var2 != null) {
                   fr.field_o[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_finale_reward_names,3", (byte) 101);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,3", (byte) 101);
                 if (null != var2) {
                   fr.field_o[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_finale_reward_names,4", (byte) 106);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,4", (byte) 106);
                 if (var2 != null) {
                   fr.field_o[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_finale_reward_names,5", (byte) 125);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,5", (byte) 125);
                 if (var2 != null) {
                   fr.field_o[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_finale_reward_names,6", (byte) 108);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,6", (byte) 108);
                 if (null != var2) {
                   fr.field_o[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_finale_reward_names,7", (byte) 85);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,7", (byte) 85);
                 if (null != var2) {
                   fr.field_o[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_finale_reward_names,8", (byte) 119);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,8", (byte) 119);
                 if (var2 != null) {
                   fr.field_o[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_finale_reward_names,9", (byte) 93);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,9", (byte) 93);
                 if (var2 != null) {
                   fr.field_o[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_finale_reward_names,10", (byte) 73);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,10", (byte) 73);
                 if (var2 != null) {
                   fr.field_o[10] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_finale_reward_names,11", (byte) 73);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,11", (byte) 73);
                 if (var2 != null) {
                   fr.field_o[11] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_finale_reward_names,12", (byte) 115);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,12", (byte) 115);
                 if (var2 != null) {
                   fr.field_o[12] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_finale_reward_names,13", (byte) 102);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,13", (byte) 102);
                 if (null != var2) {
                   fr.field_o[13] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_finale_reward_names,14", (byte) 111);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,14", (byte) 111);
                 if (null != var2) {
                   fr.field_o[14] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_finale_reward_names,15", (byte) 113);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,15", (byte) 113);
                 if (null != var2) {
                   fr.field_o[15] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_finale_reward_names,16", (byte) 124);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,16", (byte) 124);
                 if (null != var2) {
                   fr.field_o[16] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("game_finale_reward_names,17", (byte) 89);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,17", (byte) 89);
                 if (var2 != null) {
                   fr.field_o[17] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("no_rewards", (byte) 85);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("no_rewards", (byte) 85);
                 if (null != var2) {
                   kha.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = BuffVendorAnimation.a("loading_phrase_failed", (byte) 96);
+                var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrase_failed", (byte) 96);
                 if (var2 != null) {
                   PizzaArenaTheme.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }

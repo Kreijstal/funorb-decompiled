@@ -208,7 +208,7 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(-20199, var3, this.field_F, BacteriumHorizontalSlideAnimation.field_m, hm.field_a, 170) + 5);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(-20199, var3, this.field_C, FridgeInterface.field_u, DreamsAnimation.field_v, 170) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(ResourceArchive.field_h, var3, 170, (byte) -32, this.field_D);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.width, 25, this.field_H, true, this.width - 120, 5, oc.field_l, 11579568, ona.field_vb);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.width, 25, this.field_H, true, this.width - 120, 5, LoginBrowserState.field_l, 11579568, ona.field_vb);
         this.addChild(var4, 38);
         var3 = var3 + var4.height;
         DefaultWidgetRenderer var5 = new DefaultWidgetRenderer(jca.field_a, 0, 0, 0, 0, 16777215, -1, 0, 0, jca.field_a.field_u, -1, 2147483647, true);

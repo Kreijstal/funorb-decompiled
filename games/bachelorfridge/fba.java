@@ -4,7 +4,7 @@
 final class fba {
     static IndexedSprite field_a;
 
-    public static void a(int param0) {
+    public static void clearOverlaySprite(int param0) {
         field_a = null;
         if (param0 != 2) {
           fba.resetPointerInteraction(false, (byte) 68);

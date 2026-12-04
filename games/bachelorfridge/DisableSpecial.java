@@ -17,7 +17,7 @@ final class DisableSpecial extends SpecialOrder {
         }
     }
 
-    final static java.awt.Frame a(int param0, PlatformTaskDispatcher param1, int param2, int param3, int param4, int param5) {
+    final static java.awt.Frame openFullscreenFrame(int param0, PlatformTaskDispatcher param1, int param2, int param3, int param4, int param5) {
         int var8 = 0;
         Object stackIn_7_0 = null;
         Object stackIn_27_0 = null;

@@ -299,13 +299,13 @@ final class DisableEvent extends SpecialEvent {
           if (param0) {
             DisableEvent.resetStaticState((byte) 75);
           }
-          var1 = (kha) (iea.field_d.beginForward((byte) 90));
+          var1 = (kha) (FoodBasketItemList.field_d.beginForward((byte) 90));
           while (true) {
             if (var1 == null) {
               return true;
             }
             if (mg.field_m.field_f[var1.field_h] + var1.field_g <= 255) {
-              var1 = (kha) (iea.field_d.nextForward(0));
+              var1 = (kha) (FoodBasketItemList.field_d.nextForward(0));
               continue;
             }
             break;

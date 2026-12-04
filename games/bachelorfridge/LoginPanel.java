@@ -280,7 +280,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           var8 = rw.field_b;
           var9 = SleepAnimation.readRememberedLoginMethod((byte) 127, CreatureFeedingTutorialLesson.d(-31768));
           if (DiskCacheRequest.field_u == var9) {
-            var8 = kr.field_zb;
+            var8 = FoodBasketIconWidget.field_zb;
           } else {
             if (FlirtAnimation.field_x == var9) {
               var8 = ji.field_g;

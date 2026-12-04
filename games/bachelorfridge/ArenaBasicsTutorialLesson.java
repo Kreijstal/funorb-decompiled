@@ -12,7 +12,7 @@ final class ArenaBasicsTutorialLesson extends TutorialLesson {
         this.field_c = new int[][]{new int[]{150, 190}, new int[]{160, 390}};
     }
 
-    final static void a(String param0, float param1, int param2) {
+    final static void setLoadingStatus(String param0, float param1, int param2) {
         try {
           BacteriumVerticalSlideAnimation.field_q = param1;
           MassPoisonSpecial.field_p = param0;

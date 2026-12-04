@@ -98,7 +98,7 @@ final class WidgetStyle extends DefaultWidgetRenderer {
             }
           }
           this.field_y.drawStyledWidget(param3, this, param1, param2 - 32752, param0);
-          db.b(83);
+          db.restoreRasterState(83);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -117,7 +117,7 @@ final class WidgetStyle extends DefaultWidgetRenderer {
     final WidgetRenderStyle createStateStyle(int param0, byte param1) {
         if (param1 != 78) {
           java.awt.Canvas var4 = (java.awt.Canvas) null;
-          WidgetStyle.a((byte) -9, (java.awt.Canvas) null);
+          WidgetStyle.detachCanvasInputListeners((byte) -9, (java.awt.Canvas) null);
         }
         WidgetRenderStyle dupTemp$0 = new WidgetRenderStyle();
         this.field_u[param0] = dupTemp$0;
@@ -131,7 +131,7 @@ final class WidgetStyle extends DefaultWidgetRenderer {
         field_t = null;
         if (param0 != 1) {
           java.math.BigInteger var2 = (java.math.BigInteger) null;
-          WidgetStyle.a((java.math.BigInteger) null, (byte) 93, (PacketBuffer) null, (PacketBuffer) null, (java.math.BigInteger) null);
+          WidgetStyle.writeEncryptedAccountRequest((java.math.BigInteger) null, (byte) 93, (PacketBuffer) null, (PacketBuffer) null, (java.math.BigInteger) null);
         }
     }
 
@@ -239,9 +239,9 @@ final class WidgetStyle extends DefaultWidgetRenderer {
         var1.resetStyle(11);
     }
 
-    final static void a(java.math.BigInteger param0, byte param1, PacketBuffer param2, PacketBuffer param3, java.math.BigInteger param4) {
+    final static void writeEncryptedAccountRequest(java.math.BigInteger param0, byte param1, PacketBuffer param2, PacketBuffer param3, java.math.BigInteger param4) {
         try {
-          EmbossOperator.a((byte) -68, 0, param0, param4, param2, param3.payload, param3.position);
+          EmbossOperator.writeEncryptedAccountPayload((byte) -68, 0, param0, param4, param2, param3.payload, param3.position);
           if (param1 >= -50) {
             WidgetStyle.c(36);
           }
@@ -274,7 +274,7 @@ final class WidgetStyle extends DefaultWidgetRenderer {
           }
           if (param0 != 95) {
             var7 = (java.awt.Canvas) null;
-            WidgetStyle.a((byte) -81, (java.awt.Canvas) null);
+            WidgetStyle.detachCanvasInputListeners((byte) -81, (java.awt.Canvas) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -291,7 +291,7 @@ final class WidgetStyle extends DefaultWidgetRenderer {
         }
     }
 
-    final static void a(byte param0, java.awt.Canvas param1) {
+    final static void detachCanvasInputListeners(byte param0, java.awt.Canvas param1) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;

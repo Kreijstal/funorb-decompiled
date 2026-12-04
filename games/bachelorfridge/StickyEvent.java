@@ -151,7 +151,7 @@ final class StickyEvent extends SpecialEvent {
                 ManifestFileEntry.field_h = param1;
                 var2 = LocalizedTextResources.readNamedClientText(17602, "loginm3");
                 if (var2 != null) {
-                  nca.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  BoardTileShadowSprites.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "loginm2");
                 if (null != var2) {
@@ -191,7 +191,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "create_ineligible");
                 if (var2 != null) {
-                  lda.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  InterfaceFrameSprites.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "usernameprompt");
                 if (var2 != null) {
@@ -311,7 +311,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_entered_other_game");
                 if (null != var2) {
-                  lda.field_d = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  InterfaceFrameSprites.field_d = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_game_is_full");
                 if (var2 != null) {
@@ -343,7 +343,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_lobby_name");
                 if (var2 != null) {
-                  bs.field_j = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  DelayedGamePacket.field_j = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_lobby_rating");
                 if (null != var2) {
@@ -563,7 +563,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_pm_friends_only");
                 if (var2 != null) {
-                  iea.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  FoodBasketItemList.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_pm_friends");
                 if (null != var2) {
@@ -1201,7 +1201,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "logging_in");
                 if (null != var2) {
-                  oc.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LoginBrowserState.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "reconnect");
                 if (var2 != null) {
@@ -1589,7 +1589,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "login_email");
                 if (null != var2) {
-                  kr.field_zb = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  FoodBasketIconWidget.field_zb = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "login_username_tooltip");
                 if (var2 != null) {
@@ -1913,7 +1913,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "loading_graphics");
                 if (var2 != null) {
-                  iea.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  FoodBasketItemList.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "loading_models");
                 if (var2 != null) {
@@ -2830,7 +2830,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mb_including_gamename");
                 if (var2 != null) {
-                  kr.field_wb = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  FoodBasketIconWidget.field_wb = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mb_full_access_1");
                 if (var2 != null) {

@@ -10,7 +10,7 @@ final class EmbossOperator extends TextureOperator {
     static int[] field_k;
     static PalettedBitmapFont field_n;
 
-    final static void a(byte param0, int param1, java.math.BigInteger param2, java.math.BigInteger param3, PacketBuffer param4, byte[] param5, int param6) {
+    final static void writeEncryptedAccountPayload(byte param0, int param1, java.math.BigInteger param2, java.math.BigInteger param3, PacketBuffer param4, byte[] param5, int param6) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;

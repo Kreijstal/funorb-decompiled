@@ -178,7 +178,7 @@ final class NoEffectSpecialEvent extends SpecialEvent {
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!eu.a(param4, (byte) -103, param1, param2, param0)) {
+          if (!eu.canOpenQuickChatOptions(param4, (byte) -103, param1, param2, param0)) {
             return false;
           }
           if (param2 == 1) {

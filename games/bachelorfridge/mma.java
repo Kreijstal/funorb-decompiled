@@ -36,7 +36,7 @@ final class mma {
           var9 = BachelorFridge.field_y;
           try {
             if (GameSocketState.field_b == null &&
-              !LabeledWidgetContainer.a(-29510, param3)) {
+              !LabeledWidgetContainer.pollLoginSocketConnection(-29510, param3)) {
               stackIn_5_0 = -1;
               return stackIn_5_0;
             }
@@ -69,7 +69,7 @@ final class mma {
               CreatureEvent.pollIncomingBytes(8, 0)) {
               IconButtonMenuScreen.field_j = BrickPatternOperator.field_m.readLong(-121);
               BrickPatternOperator.field_m.position = 0;
-              TileEffectAnimation.a(param5, 0, TileDamageParticleCloud.field_f, param0, param3);
+              TileEffectAnimation.writeLoginPacket(param5, 0, TileDamageParticleCloud.field_f, param0, param3);
               ColorRowCache.field_a = DisplayMode.field_c;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -108,7 +108,7 @@ final class mma {
               var11 = BrickPatternOperator.field_m.readNullableString((byte) 65);
               var7 = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               if ((1 & var7) != 0) {
-                ProceduralTextureMetadata.b(99);
+                ProceduralTextureMetadata.storeLoginRandomData(99);
               }
               stackIn_44_0 = ((16 & var7) != 0);
               LoginIdentifierType.field_d = stackIn_44_0;
@@ -138,7 +138,7 @@ final class mma {
               JaggrabDownloader.field_a = HomingMissileSpecial.a(0, var12);
               ChargeAttackAnimation.field_o = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               ColorRowCache.field_a = Crc32Table.field_a;
-              if (TileDamageParticleCloud.field_f.getLoginPacketKind((byte) -106) == bs.field_g) {
+              if (TileDamageParticleCloud.field_f.getLoginPacketKind((byte) -106) == DelayedGamePacket.field_g) {
                 DiskCacheRequest.field_u.rememberLoginMethod(94, CreatureFeedingTutorialLesson.d(-31768));
               } else {
                 if (TileDamageParticleCloud.field_f.getLoginPacketKind((byte) -106) == DisableAnimation.field_x) {
@@ -199,7 +199,7 @@ final class mma {
                 if (TileOperator.e(-9109) <= 30000L) {
                   CreatureSpriteParticleEmitter.field_m = BacteriumVerticalSlideAnimation.field_n;
                 } else {
-                  CreatureSpriteParticleEmitter.field_m = nca.field_b;
+                  CreatureSpriteParticleEmitter.field_m = BoardTileShadowSprites.field_b;
                 }
                 DiskCacheRequest.field_x = false;
                 stackIn_102_0 = 3;

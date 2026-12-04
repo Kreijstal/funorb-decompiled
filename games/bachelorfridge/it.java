@@ -18,7 +18,7 @@ final class it {
     static int field_r;
     private int field_q;
     static IndexedSprite field_i;
-    static lda field_s;
+    static InterfaceFrameSprites field_s;
     int field_p;
     static double[] field_c;
     int field_n;

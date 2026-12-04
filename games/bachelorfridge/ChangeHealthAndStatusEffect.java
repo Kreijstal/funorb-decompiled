@@ -85,7 +85,7 @@ final class ChangeHealthAndStatusEffect extends EventEffect {
           SpriteState.field_s.field_d = 4;
           SpriteState.field_s.field_p = 6;
           SpriteState.field_s.field_e = 7697781;
-          SpriteState.field_s.field_m = oc.field_l;
+          SpriteState.field_s.field_m = LoginBrowserState.field_l;
           SpriteState.field_s.field_c = 5;
         }
         return SpriteState.field_s;

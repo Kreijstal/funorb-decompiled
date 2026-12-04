@@ -122,7 +122,7 @@ final class StatusEffectInfo {
         if (param2 != 0) {
           StatusEffectInfo.a(false);
         }
-        return qma.a(param3, 2097152, false, param0, param1, param4);
+        return CachedResourceArchiveFactory.createCachedResourceArchive(param3, 2097152, false, param0, param1, param4);
     }
 
     public static void releaseStatics(int param0) {

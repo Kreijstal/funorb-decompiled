@@ -9,9 +9,9 @@ final class EmailLoginCredentials extends LoginCredentials {
     final LoginPacketKind getLoginPacketKind(byte param0) {
         if (param0 != -106) {
           field_g = (LoginPacketKind) null;
-          return bs.field_g;
+          return DelayedGamePacket.field_g;
         }
-        return bs.field_g;
+        return DelayedGamePacket.field_g;
     }
 
     final void writeCredentials(PacketBuffer param0, boolean param1) {

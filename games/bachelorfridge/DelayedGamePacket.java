@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bs extends IntrusiveNode {
+final class DelayedGamePacket extends IntrusiveNode {
     long field_f;
     int field_i;
     byte[] field_h;
@@ -9,7 +9,7 @@ final class bs extends IntrusiveNode {
     static String field_j;
     static int field_k;
 
-    final static Sprite a(Sprite param0, byte param1) {
+    final static Sprite copySpriteWithTransparentMask(Sprite param0, byte param1) {
         Sprite var2 = null;
         RuntimeException var2_ref = null;
         Sprite stackIn_3_0 = null;
@@ -19,7 +19,7 @@ final class bs extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 112) {
-            bs.a(-13);
+            DelayedGamePacket.a(-13);
           }
           var2 = new Sprite(param0.field_n, param0.field_o);
           var2.bindAsRenderTarget();
@@ -46,7 +46,7 @@ final class bs extends IntrusiveNode {
         field_g = null;
         if (param0 < 88) {
           Sprite var2 = (Sprite) null;
-          bs.a((Sprite) null, (byte) -55);
+          DelayedGamePacket.copySpriteWithTransparentMask((Sprite) null, (byte) -55);
         }
     }
 
@@ -103,7 +103,7 @@ final class bs extends IntrusiveNode {
           }
           if (param0 > -106) {
             var5 = (Sprite) null;
-            bs.a((Sprite) null, (byte) 34);
+            DelayedGamePacket.copySpriteWithTransparentMask((Sprite) null, (byte) 34);
           }
           if (GameSocketState.field_a) {
             SlowAllSpecial.b(115);
@@ -122,7 +122,7 @@ final class bs extends IntrusiveNode {
         }
     }
 
-    bs(long param0, int param1, byte[] param2) {
+    DelayedGamePacket(long param0, int param1, byte[] param2) {
         try {
           this.field_h = param2;
           this.field_f = param0;

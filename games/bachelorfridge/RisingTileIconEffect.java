@@ -4,7 +4,7 @@
 final class RisingTileIconEffect extends TileEffect {
     private int field_h;
     static String field_i;
-    static lda field_j;
+    static InterfaceFrameSprites field_j;
     static int field_f;
     private int field_g;
 

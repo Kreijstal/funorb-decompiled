@@ -22,7 +22,7 @@ final class BacteriumHorizontalStepAnimation extends BacteriumAnimation {
         if (param0 != 11) {
           return true;
         }
-        if (!DirectionalCreatureSpriteReveal.b(param0 - 16114)) {
+        if (!DirectionalCreatureSpriteReveal.isGameCanvasFocusedOrFullscreen(param0 - 16114)) {
           return false;
         }
         if ((ResourceArchive.field_b & 8) == 0) {

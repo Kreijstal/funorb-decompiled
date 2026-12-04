@@ -55,8 +55,8 @@ final class CreatureHitFlashAnimation extends TileEffect {
         BitPacketBuffer var3Lifetime1;
         DirectionalCreatureParticleTrail.a(640 + SoftwareRasterizer.field_i >> 1, (byte) 106, 0, SoftwareRasterizer.field_i - 640 >> 1, SoftwareRasterizer.field_c);
         if (0 < CrossedSineBandsOperator.field_q) {
-          if (nda.field_l != null) {
-            nda.field_l.drawOpaque(MoveInfoPanel.field_e.field_kb, 0);
+          if (LobbyGameLogoState.field_l != null) {
+            LobbyGameLogoState.field_l.drawOpaque(MoveInfoPanel.field_e.field_kb, 0);
           }
           stackIn_7_0 = MoveInfoPanel.field_e;
           stackIn_8_1 = (param0) && (!TileSpriteRevealEffect.field_j);
@@ -66,8 +66,8 @@ final class CreatureHitFlashAnimation extends TileEffect {
           ((UiComponent) (Object) stackIn_11_0).drawComponentTree(stackIn_12_1, 7802);
         }
         if (ld.field_p > 0) {
-          if (nda.field_l != null) {
-            nda.field_l.drawOpaque(DisableMoveSlotEffect.field_i.field_kb, 0);
+          if (LobbyGameLogoState.field_l != null) {
+            LobbyGameLogoState.field_l.drawOpaque(DisableMoveSlotEffect.field_i.field_kb, 0);
           }
           stackIn_36_0 = DisableMoveSlotEffect.field_i;
           stackIn_37_1 = (param0) && (!ArchiveProceduralTextureProvider.field_e);
@@ -77,8 +77,8 @@ final class CreatureHitFlashAnimation extends TileEffect {
           ((UiComponent) (Object) stackIn_40_0).drawComponentTree(stackIn_41_1, 7802);
         } else {
           if (0 < FridgeFontState.field_m) {
-            if (nda.field_l != null) {
-              nda.field_l.drawOpaque(DisableMoveSlotEffect.field_i.field_kb, 0);
+            if (LobbyGameLogoState.field_l != null) {
+              LobbyGameLogoState.field_l.drawOpaque(DisableMoveSlotEffect.field_i.field_kb, 0);
             }
             stackIn_21_0 = DisableMoveSlotEffect.field_i;
             stackIn_22_1 = (param0) && (!ArchiveProceduralTextureProvider.field_e);
@@ -86,7 +86,7 @@ final class CreatureHitFlashAnimation extends TileEffect {
             stackIn_25_0 = ho.field_g;
             stackIn_26_1 = (param0) && (!ArchiveProceduralTextureProvider.field_e);
             ((UiComponent) (Object) stackIn_25_0).drawComponentTree(stackIn_26_1, 7802);
-            db.b(122);
+            db.restoreRasterState(122);
             if (param1 == 26443) {
               return;
             }
@@ -95,7 +95,7 @@ final class CreatureHitFlashAnimation extends TileEffect {
             return;
           }
         }
-        db.b(122);
+        db.restoreRasterState(122);
         if (param1 == 26443) {
           return;
         }
@@ -111,7 +111,7 @@ final class CreatureHitFlashAnimation extends TileEffect {
           this.field_j = new Sprite(128, 64);
           ScoringTileFlash.a(0, this.field_j);
           param0.field_s.field_p.drawGrayRampTinted(0, 0, 16711680);
-          db.b(107);
+          db.restoreRasterState(107);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "fa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

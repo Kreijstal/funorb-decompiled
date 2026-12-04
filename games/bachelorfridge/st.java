@@ -3,7 +3,7 @@
  */
 final class st {
     static int[] field_d;
-    static lda field_b;
+    static InterfaceFrameSprites field_b;
     static String field_e;
     static int[] field_a;
     static Sprite field_c;

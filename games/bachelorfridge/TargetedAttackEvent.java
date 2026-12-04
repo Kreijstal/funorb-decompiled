@@ -173,11 +173,11 @@ final class TargetedAttackEvent extends AttackEvent {
           for (var6_intLifetime2 = 0; var6_intLifetime2 < 7; var6_intLifetime2++) {
             DebouncedFieldValidator.field_b[var6_intLifetime2] = var5[7 + var6_intLifetime2];
           }
-          ls.field_a = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "box_shadows", param1, -42);
+          FoodCategoryAndSoundBarAssets.field_a = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "box_shadows", param1, -42);
           var5Lifetime1 = null;
-          as.field_a = new Sprite[ls.field_a.length];
-          for (var6_intLifetime3 = 0; var6_intLifetime3 < ls.field_a.length; var6_intLifetime3++) {
-            as.field_a[var6_intLifetime3] = ls.field_a[var6_intLifetime3].copyFlippedHorizontal();
+          as.field_a = new Sprite[FoodCategoryAndSoundBarAssets.field_a.length];
+          for (var6_intLifetime3 = 0; var6_intLifetime3 < FoodCategoryAndSoundBarAssets.field_a.length; var6_intLifetime3++) {
+            as.field_a[var6_intLifetime3] = FoodCategoryAndSoundBarAssets.field_a[var6_intLifetime3].copyFlippedHorizontal();
           }
           GrayscaleOperator.field_k = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "win_takenhold", param1);
           DisableMoveSlotEffect.field_j = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "win_ctf", param1);
@@ -212,7 +212,7 @@ final class TargetedAttackEvent extends AttackEvent {
           LoginPanel.field_C = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, 76, "move_phase");
           PetAttackAnimation.field_y = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, 103, "action_phase");
           InvincibleEvent.field_r = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, -85, "suddendeath");
-          nca.field_a = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "tiles_shadows", param1);
+          BoardTileShadowSprites.field_a = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "tiles_shadows", param1);
           CurryArenaTheme.field_g = FullHealEvent.loadFirstColorSpriteByName("skull", param1, "basic", (byte) 117);
           vc.field_d = new Sprite[9];
           var6 = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "arena_objects_1");
@@ -228,7 +228,7 @@ final class TargetedAttackEvent extends AttackEvent {
           vc.field_d[7] = (Sprite) ((Object) ((ArgbSprite) (var7[1])).copyArgb());
           vc.field_d[8] = (Sprite) ((Object) ((ArgbSprite) (var8[0])).copyArgb());
           ip.field_f = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "combat_dummy");
-          mba.field_d = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "toonsplosion");
+          CartoonExplosionSprites.field_d = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "toonsplosion");
           ed.field_f = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "v_particles");
           LoginCredentials.field_a = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "p_particles");
           TutorialLesson.field_b = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "goo_particles");

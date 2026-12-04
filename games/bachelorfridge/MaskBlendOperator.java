@@ -40,7 +40,7 @@ final class MaskBlendOperator extends TextureOperator {
           if (DirectionalCreatureParticleBurst.field_j == 11) {
             FridgeFontState.b(false);
           }
-          nl.a(BacteriumVerticalSlideAnimation.field_q, MassPoisonSpecial.field_p, QuickChatPhraseArchive.field_b, -36);
+          nl.showClientProgressOverlay(BacteriumVerticalSlideAnimation.field_q, MassPoisonSpecial.field_p, QuickChatPhraseArchive.field_b, -36);
           if (param1 > -122) {
             field_k = (int[]) null;
           }

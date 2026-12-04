@@ -68,7 +68,7 @@ final class hp {
               JavaScriptBridge.evaluate("document.cookie=\"" + var5Lifetime6 + "\"", param0, 119);
             } catch (Throwable throwable) {
             }
-            InsanoSauceSpecial.a(-123, param0);
+            InsanoSauceSpecial.updateBrowserNavigationLinks(-123, param0);
           } catch (RuntimeException runtimeException) {
             throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "hp.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
           }

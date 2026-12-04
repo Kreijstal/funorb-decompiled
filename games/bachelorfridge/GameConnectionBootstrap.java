@@ -3,10 +3,10 @@
  */
 import java.io.*;
 
-final class vda {
+final class GameConnectionBootstrap {
     static UiComponent field_a;
 
-    final static void a(long param0, int param1, int param2, int param3, boolean param4, boolean param5, int param6, int param7, PlatformTaskDispatcher param8, int param9, int param10, String param11, int param12, int param13) {
+    final static void initializeGameConnectionState(long param0, int param1, int param2, int param3, boolean param4, boolean param5, int param6, int param7, PlatformTaskDispatcher param8, int param9, int param10, String param11, int param12, int param13) {
         try {
           RuntimeException stackIn_16_0 = null;
           StringBuilder stackIn_16_1 = null;
@@ -22,7 +22,7 @@ final class vda {
             vs.field_c = param5;
             oja.field_c = param9;
             if (param7 != 64) {
-              vda.a(-73, -89, 99, 10, (byte) 120, -109);
+              GameConnectionBootstrap.a(-73, -89, 99, 10, (byte) 120, -109);
             }
             GameKeyHandler.field_a = param10;
             oca.field_p = param11;

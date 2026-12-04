@@ -21,13 +21,13 @@ final class ua {
         field_a = null;
     }
 
-    final static void a(byte param0, int param1, int param2, lda param3) {
+    final static void a(byte param0, int param1, int param2, InterfaceFrameSprites param3) {
         try {
           it.field_s = param3;
           if (param0 != -50) {
             field_b = false;
           }
-          lda.field_a = param2;
+          InterfaceFrameSprites.field_a = param2;
           MidiNote.field_v = param1;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ua.B(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

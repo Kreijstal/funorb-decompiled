@@ -201,7 +201,7 @@ final class TextLinkRegion extends IntrusiveNode {
             var3Lifetime2 = SoftwareRasterizer.field_c;
             SoftwareRasterizer.saveClip(ie.field_b);
             var16 = new Sprite(412, 43);
-            var5_ref_String = lga.substituteIndexedPlaceholders(true, new String[]{rr.field_r}, kr.field_wb);
+            var5_ref_String = lga.substituteIndexedPlaceholders(true, new String[]{rr.field_r}, FoodBasketIconWidget.field_wb);
             rr.field_r = null;
             var16.bindAsRenderTarget();
             MidiNoteMask.field_f.drawParagraph(var5_ref_String, 3, 3, -6 + var16.field_q, var16.field_p - 6, 16777215, -1, 0, 1, MidiNoteMask.field_f.field_u + MidiNoteMask.field_f.field_B);

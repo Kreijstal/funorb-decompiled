@@ -220,14 +220,14 @@ final class StartFloodEffect extends EventEffect {
             if (var4 == -1) {
               throw new IllegalStateException();
             }
-            mq.field_a = new String[var4];
-            ArrayOperations.copy(ec.field_a, 0, mq.field_a, 0, var4);
+            SmallFoodCategoryIcons.field_a = new String[var4];
+            ArrayOperations.copy(ec.field_a, 0, SmallFoodCategoryIcons.field_a, 0, var4);
             SectorCacheStore.field_b = new String[-1 - var4 + var3_int];
             ArrayOperations.copy(ec.field_a, 1 + var4, SectorCacheStore.field_b, 0, -1 + var3_int - var4);
-            if (GasCloudSpecial.field_p.length >= mq.field_a.length) {
+            if (GasCloudSpecial.field_p.length >= SmallFoodCategoryIcons.field_a.length) {
               stackIn_53_0 = GasCloudSpecial.field_p.length;
             } else {
-              stackIn_53_0 = mq.field_a.length;
+              stackIn_53_0 = SmallFoodCategoryIcons.field_a.length;
             }
             var5 = stackIn_53_0;
             if (LoginPacketKind.field_a.length >= SectorCacheStore.field_b.length) {
@@ -256,8 +256,8 @@ final class StartFloodEffect extends EventEffect {
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
               stackIn_63_0 = mj.field_h;
               stackIn_63_1 = var8Lifetime2 + 6;
-              if (-var5 + var8Lifetime2 + mq.field_a.length >= 0) {
-                stackIn_64_2 = mq.field_a[mq.field_a.length + (var8Lifetime2 - var5)];
+              if (-var5 + var8Lifetime2 + SmallFoodCategoryIcons.field_a.length >= 0) {
+                stackIn_64_2 = SmallFoodCategoryIcons.field_a[SmallFoodCategoryIcons.field_a.length + (var8Lifetime2 - var5)];
               } else {
                 stackIn_64_2 = "";
               }

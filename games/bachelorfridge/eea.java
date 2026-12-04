@@ -25,8 +25,8 @@ final class eea {
             }
             try {
               var3 = new java.net.URL(param2.getCodeBase(), param1);
-              var3 = ow.a(var3, (byte) -104, param2);
-              DirectionalCreatureSpriteReveal.a(true, param2, var3.toString(), param0 ^ 89);
+              var3 = SetBoardTileTimers.applyAppletSessionOverrides(var3, (byte) -104, param2);
+              DirectionalCreatureSpriteReveal.openExternalUrl(true, param2, var3.toString(), param0 ^ 89);
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

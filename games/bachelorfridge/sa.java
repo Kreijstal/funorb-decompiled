@@ -351,7 +351,7 @@ final class sa extends pu {
                     LabeledWidgetContainer.field_F = ((PacketBuffer) ((Object) var1)).readLong(param0 ^ 108);
                     return;
                   }
-                  SpiltMilkEvent.a(1, "L1: " + CreatureFeedingTutorialLesson.d((byte) -106), (Throwable) null);
+                  SpiltMilkEvent.reportClientError(1, "L1: " + CreatureFeedingTutorialLesson.d((byte) -106), (Throwable) null);
                   vc.a((byte) -78);
                   return;
                 }

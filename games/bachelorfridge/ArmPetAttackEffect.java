@@ -25,7 +25,7 @@ final class ArmPetAttackEffect extends EventEffect {
           try {
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "quit.ws");
-              param0.getAppletContext().showDocument(ow.a(var2, (byte) -123, param0), "_top");
+              param0.getAppletContext().showDocument(SetBoardTileTimers.applyAppletSessionOverrides(var2, (byte) -123, param0), "_top");
               if (param1 > 43) {
                 return;
               }

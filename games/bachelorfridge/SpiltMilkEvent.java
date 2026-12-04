@@ -4,7 +4,7 @@
 import java.io.*;
 
 final class SpiltMilkEvent extends SpecialEvent {
-    final static void a(int param0, String param1, Throwable param2) {
+    final static void reportClientError(int param0, String param1, Throwable param2) {
         try {
           PlatformTaskDispatcher stackIn_13_0;
           java.net.URL stackIn_13_1;
@@ -91,7 +91,7 @@ final class SpiltMilkEvent extends SpecialEvent {
         try {
           if (param1 != 28850) {
             var9 = (Throwable) null;
-            SpiltMilkEvent.a(70, (String) null, (Throwable) null);
+            SpiltMilkEvent.reportClientError(70, (String) null, (Throwable) null);
           }
           incrementValue$0 = param5;
           param5++;
@@ -150,7 +150,7 @@ final class SpiltMilkEvent extends SpecialEvent {
         }
     }
 
-    final static void d(int param0) {
+    final static void refreshLobbyInterface(int param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;

@@ -54,7 +54,7 @@ final class StampedeAnimation extends EventAnimation {
           RandomBrickOperator.field_s = BoardMessagePanel.loadFirstRgbSpriteByName("commonui", param1, -59, "jagex_logo_grey");
           DamageTileEffect.field_k = CubicBezierCurve.loadRgbSpriteFramesByName("commonui", "button", param1, -61);
           fr.field_q = pi.loadColorSpriteFramesByName(param1, -8845, "commonui", "validation");
-          oc.field_l = (BitmapFont) ((Object) InvertOperator.loadNamedAntialiasedBitmapFont(param3, (byte) 113, param1, "arezzo12", "commonui"));
+          LoginBrowserState.field_l = (BitmapFont) ((Object) InvertOperator.loadNamedAntialiasedBitmapFont(param3, (byte) 113, param1, "arezzo12", "commonui"));
           jca.field_a = (BitmapFont) ((Object) InvertOperator.loadNamedAntialiasedBitmapFont(param3, (byte) 113, param1, "arezzo14", "commonui"));
           GameConnectionPhase.field_a = (BitmapFont) ((Object) InvertOperator.loadNamedAntialiasedBitmapFont(param3, (byte) 113, param1, "arezzo14bold", "commonui"));
           var17 = new Sprite(param0.getFileByName((byte) 123, "", "button.gif"), (java.awt.Component) ((Object) TBomberAnimation.field_y));
@@ -97,7 +97,7 @@ final class StampedeAnimation extends EventAnimation {
           var12 = new Sprite(-(2 * var9Lifetime1) + var17.field_q, var9Lifetime1);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
-          db.b(103);
+          db.restoreRasterState(103);
           DamageTileEffect.field_k = new Sprite[]{var10, var12, var15};
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "nm.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

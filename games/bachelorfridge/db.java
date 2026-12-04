@@ -38,7 +38,7 @@ final class db {
         }
     }
 
-    final static void b(int param0) {
+    final static void restoreRasterState(int param0) {
         fj var1 = (fj) (TextureSampleOperator.field_o.removeLast((byte) -124));
         if (var1 == null) {
           throw new IllegalStateException();
@@ -50,7 +50,7 @@ final class db {
           CreatureEvent.field_m.addLast(var1, true);
           return;
         }
-        db.b(-65);
+        db.restoreRasterState(-65);
         var1.field_o = null;
         CreatureEvent.field_m.addLast(var1, true);
     }
@@ -66,7 +66,7 @@ final class db {
         field_b = null;
     }
 
-    final static boolean a(String param0, String param1, boolean param2) {
+    final static boolean containsTextOrItsReverseIgnoringUnderscores(String param0, String param1, boolean param2) {
         String var3 = null;
         String var4 = null;
         boolean stackIn_7_0 = false;
@@ -82,7 +82,7 @@ final class db {
           var3 = ArchiveNetworkClient.a(param0, (byte) 106);
           if (param2) {
             var4 = (String) null;
-            db.a((String) null, (String) null, false);
+            db.containsTextOrItsReverseIgnoringUnderscores((String) null, (String) null, false);
           }
           stackIn_7_0 = (param1.indexOf(param0) != -1) || (param1.indexOf(var3) != -1);
           return stackIn_7_0;

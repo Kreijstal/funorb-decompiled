@@ -193,7 +193,7 @@ final class SnowSpecial extends SpecialOrder {
               return;
             }
             if (var2 != 4) {
-              SpiltMilkEvent.a(1, "F1: " + CreatureFeedingTutorialLesson.d((byte) -89), (Throwable) null);
+              SpiltMilkEvent.reportClientError(1, "F1: " + CreatureFeedingTutorialLesson.d((byte) -89), (Throwable) null);
               vc.a((byte) -122);
               return;
             }

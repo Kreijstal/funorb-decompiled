@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kr extends UiComponent {
+final class FoodBasketIconWidget extends UiComponent {
     kha field_yb;
     static String field_wb;
     static String field_xb;
@@ -30,7 +30,7 @@ final class kr extends UiComponent {
         field_wb = null;
     }
 
-    kr(int param0, Sprite param1, kha param2) {
+    FoodBasketIconWidget(int param0, Sprite param1, kha param2) {
         try {
           this.field_p = 39;
           this.field_v = param1;

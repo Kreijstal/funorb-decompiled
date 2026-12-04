@@ -170,7 +170,7 @@ final class fu extends AnimationNode {
           VoronoiNoiseOperator.field_r = FullHealEvent.loadFirstColorSpriteByName("mag", param0, "basic", (byte) 62);
           cba.field_a = FullHealEvent.loadFirstColorSpriteByName("bag", param0, "basic", (byte) -105);
           CreatureStatusVisual.field_g = FullHealEvent.loadFirstColorSpriteByName("bag_full", param0, "basic", (byte) 106);
-          ls.field_c = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param0, 94, "sound_bar_empty");
+          FoodCategoryAndSoundBarAssets.field_c = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param0, 94, "sound_bar_empty");
           ni.field_j = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param0, -42, "sound_bar_full");
           qw.field_c = FullHealEvent.loadFirstColorSpriteByName("sound_button", param0, "basic", (byte) 123);
           HslAdjustOperator.field_q = FullHealEvent.loadFirstColorSpriteByName("options_slime_a", param0, "basic", (byte) 57);

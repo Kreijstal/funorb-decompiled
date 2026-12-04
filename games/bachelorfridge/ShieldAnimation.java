@@ -60,7 +60,7 @@ final class ShieldAnimation extends EventAnimation {
         return var2;
     }
 
-    final static void a(lda param0, lda param1, int param2, int param3, int param4, byte param5) {
+    final static void a(InterfaceFrameSprites param0, InterfaceFrameSprites param1, int param2, int param3, int param4, byte param5) {
         try {
           hi.field_a = param0;
           st.field_b = param1;

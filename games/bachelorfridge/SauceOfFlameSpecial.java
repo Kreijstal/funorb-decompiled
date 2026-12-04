@@ -105,7 +105,7 @@ final class SauceOfFlameSpecial extends SpecialOrder {
           var2 = "tuhstatbut";
           var3 = "rvnadlm";
           var4 = -1L;
-          oc.a(param0, var2, var4, 122, var3);
+          LoginBrowserState.writeBrowserCookie(param0, var2, var4, 122, var3);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ud.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

@@ -85,7 +85,7 @@ final class rha {
         WidgetRenderStyle.drawDepthSortedModels(-8144);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c, 0, -var5 + 256);
-          db.b(110);
+          db.restoreRasterState(110);
           if (WhirlpoolDigest.field_d < 150) {
             BuffVendorSpecial.field_r.drawHalfSize(var3, var4);
           } else {
@@ -107,7 +107,7 @@ final class rha {
             }
           }
         } else {
-          db.b(110);
+          db.restoreRasterState(110);
           if (WhirlpoolDigest.field_d >= 150) {
             nd.field_g.drawWithOpacity(var3 + 15, var4 + 10, var5);
             var6 = WhirlpoolDigest.field_d - 125;

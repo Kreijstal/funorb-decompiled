@@ -27,7 +27,7 @@ final class uw extends DualLinkNode {
           }
           rg.field_j.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          db.b(78);
+          db.restoreRasterState(78);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "uw.B(" + param0 + ')');
         }

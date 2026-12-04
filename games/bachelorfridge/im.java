@@ -27,7 +27,7 @@ final class im {
           if (HslAdjustOperator.field_u < param1) {
             AccountRequestState.field_c = param1;
           }
-          mba.field_a[DirectionalCreatureParticleSweep.field_l] = param5;
+          CartoonExplosionSprites.field_a[DirectionalCreatureParticleSweep.field_l] = param5;
           BattleResultsTutorialLesson.field_o[DirectionalCreatureParticleSweep.field_l] = param4;
           ContentTransitionDialog.field_X[DirectionalCreatureParticleSweep.field_l] = param2;
           var6 = param4 + param5 + param2;
@@ -54,7 +54,7 @@ final class im {
         if (HslAdjustOperator.field_u < param1) {
           AccountRequestState.field_c = param1;
         }
-        mba.field_a[DirectionalCreatureParticleSweep.field_l] = param5;
+        CartoonExplosionSprites.field_a[DirectionalCreatureParticleSweep.field_l] = param5;
         BattleResultsTutorialLesson.field_o[DirectionalCreatureParticleSweep.field_l] = param4;
         ContentTransitionDialog.field_X[DirectionalCreatureParticleSweep.field_l] = param2;
         var6Lifetime1 = param4 + param5 + param2;

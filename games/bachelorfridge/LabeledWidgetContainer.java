@@ -82,7 +82,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
         }
     }
 
-    final static boolean a(int param0, boolean param1) {
+    final static boolean pollLoginSocketConnection(int param0, boolean param1) {
         try {
           long dupTemp$1 = 0L;
           IOException var2 = null;

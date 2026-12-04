@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class hi {
-    static lda field_a;
+    static InterfaceFrameSprites field_a;
 
     final static void a(int param0) {
         int var2 = 0;
@@ -67,7 +67,7 @@ final class hi {
           var3 = 590;
           PlayerContextMenu.field_d[1 + var2_int] = var3;
           if (!param0) {
-            field_a = (lda) null;
+            field_a = (InterfaceFrameSprites) null;
           }
           for (var4 = var2_int; 0 < var4; var4--) {
             var3 = var3 - param1[var4 - 1];

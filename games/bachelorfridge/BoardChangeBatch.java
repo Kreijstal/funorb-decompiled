@@ -178,7 +178,7 @@ final class BoardChangeBatch extends BattleUpdate {
             if (var3 != 9) {
               throw new IllegalStateException();
             }
-            this.field_k.addLast(new ow(param0), true);
+            this.field_k.addLast(new SetBoardTileTimers(param0), true);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

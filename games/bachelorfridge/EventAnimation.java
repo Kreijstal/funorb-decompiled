@@ -15,11 +15,11 @@ abstract class EventAnimation extends AnimationNode {
     static String[] field_o;
     static Sprite field_r;
 
-    final static void a(int param0, String param1) {
+    final static void discardCountryListResponse(int param0, String param1) {
         try {
           if (param0 != -1) {
             String var3 = (String) null;
-            EventAnimation.a(75, (String) null);
+            EventAnimation.discardCountryListResponse(75, (String) null);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ana.O(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

@@ -272,7 +272,7 @@ final class PlatformTaskDispatcher implements Runnable {
                           var3_int = var8.intArgument;
                           var4_int = var8.secondaryIntArgument;
                           if (this.microsoftJvm) {
-                            this.field_l.a(var4_int, var3_int, 9537);
+                            this.field_l.setCursorScreenPosition(var4_int, var3_int, 9537);
                           } else {
                             Class.forName("CursorController").getDeclaredMethod("movemouse", new Class[]{Integer.TYPE, Integer.TYPE}).invoke(this.field_p, new Object[]{new Integer(var3_int), new Integer(var4_int)});
                           }
@@ -286,7 +286,7 @@ final class PlatformTaskDispatcher implements Runnable {
                           if (!this.microsoftJvm) {
                             Class.forName("CursorController").getDeclaredMethod("showcursor", new Class[]{java.awt.Component.class, Boolean.TYPE}).invoke(this.field_p, new Object[]{var13, new Boolean(var3_int != 0)});
                           } else {
-                            this.field_l.a(var13, (byte) -86, var3_int != 0);
+                            this.field_l.setCursorVisible(var13, (byte) -86, var3_int != 0);
                           }
                           break;
                         }
@@ -377,7 +377,7 @@ final class PlatformTaskDispatcher implements Runnable {
                     }
                     try {
                       if (false) throw (ProxyAuthenticationRequiredException) null;
-                      var8.result = lda.a((String) (var8.objectArgument), var8.intArgument, (byte) -113).openSocket((byte) -70);
+                      var8.result = InterfaceFrameSprites.createProxySocketConnector((String) (var8.objectArgument), var8.intArgument, (byte) -113).openSocket((byte) -70);
                     } catch (ProxyAuthenticationRequiredException decompiledCaughtParameter2) {
                       decompiledCaughtException = decompiledCaughtParameter2;
                       var3_ref3 = (ProxyAuthenticationRequiredException) (Object) decompiledCaughtException;

@@ -331,7 +331,7 @@ final class lha {
           try {
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "tosupport.ws");
-              param0.getAppletContext().showDocument(ow.a(var2, (byte) -91, param0), "_top");
+              param0.getAppletContext().showDocument(SetBoardTileTimers.applyAppletSessionOverrides(var2, (byte) -91, param0), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

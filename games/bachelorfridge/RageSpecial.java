@@ -55,7 +55,7 @@ final class RageSpecial extends SpecialOrder {
     }
 
     final static void a(int param0, Sprite[] param1, byte param2, int param3) {
-        DraggableWidgetContainer.field_I = new lda(param1);
+        DraggableWidgetContainer.field_I = new InterfaceFrameSprites(param1);
         wo.field_j = param0;
         if (param2 != 15) {
           return;

@@ -299,7 +299,7 @@ final class AirstrikeAnimation extends EventAnimation {
                 }
                 var5Lifetime1 = null;
                 if (GzipDecompressor.field_f == 0) {
-                  var5Lifetime1 = lda.a(-26181, param1, var4);
+                  var5Lifetime1 = InterfaceFrameSprites.a(-26181, param1, var4);
                 }
                 if (GzipDecompressor.field_f == 1) {
                   var5Lifetime1 = via.removeFriendByName(param1, var4, -75);
@@ -340,11 +340,11 @@ final class AirstrikeAnimation extends EventAnimation {
         var7 = BachelorFridge.field_y;
         var2 = -3 % ((param0 - 71) / 47);
         if (!this.field_v) {
-          this.field_x = bs.field_k;
+          this.field_x = DelayedGamePacket.field_k;
           this.field_v = true;
         }
-        if (bs.field_k > 0) {
-          var3 = -2 + bs.field_k;
+        if (DelayedGamePacket.field_k > 0) {
+          var3 = -2 + DelayedGamePacket.field_k;
           if (0 > var3) {
             var3 = 0;
           }

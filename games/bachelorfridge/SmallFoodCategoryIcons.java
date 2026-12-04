@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mq {
+final class SmallFoodCategoryIcons {
     static String[] field_a;
     static Sprite[] field_b;
 

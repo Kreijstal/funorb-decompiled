@@ -263,15 +263,15 @@ class GameMenuScreen {
               boolean decompiledSharedTail0 = (AccountRequestState.field_a ||
                 AttackUpAllAnimation.isAccountBackActionPending(-29919));
               if (!decompiledSharedTail0) {
-                gs.field_f.sendFoodPurchaseRequest(false, iea.field_d);
-                iea.field_d = new IntrusiveDeque();
+                gs.field_f.sendFoodPurchaseRequest(false, FoodBasketItemList.field_d);
+                FoodBasketItemList.field_d = new IntrusiveDeque();
                 mg.field_m.field_a = mg.field_m.field_a - ArenaBasicsTutorialLesson.field_n;
                 gu.field_d = 0;
                 ArenaBasicsTutorialLesson.field_n = 0;
                 decompiledSharedTail0 = (var3 != 0);
               }
               if (decompiledSharedTail0) {
-                gs.field_f.applyLocalFoodPurchase(iea.field_d, 50);
+                gs.field_f.applyLocalFoodPurchase(FoodBasketItemList.field_d, 50);
                 LinkWidgetRenderer.a((byte) -107, true);
               }
               Crc32Table.a(33, (byte) 98);
@@ -1945,10 +1945,10 @@ class GameMenuScreen {
         if (20 == var4Lifetime1 ||
           var4Lifetime1 == 21) {
           var10 = var10 + CreatureAttackAnimation.field_n;
-          ls.field_c.drawOpaque(var10, var9);
+          FoodCategoryAndSoundBarAssets.field_c.drawOpaque(var10, var9);
           SoftwareRasterizer.saveClip(BattleScreenBase.field_c);
           if (var4Lifetime1 != 20) {
-            stackIn_36_0 = 89 * bs.field_k / 230;
+            stackIn_36_0 = 89 * DelayedGamePacket.field_k / 230;
           } else {
             stackIn_36_0 = 89 * b.field_u / 256;
           }

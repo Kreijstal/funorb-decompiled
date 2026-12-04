@@ -14,7 +14,7 @@ final class WinningCreatureEntry extends MatchResultCreatureEntry {
           return;
         }
         GasCloudSpecial.field_p = null;
-        mq.field_a = null;
+        SmallFoodCategoryIcons.field_a = null;
     }
 
     final static void appendRandomSeedFileBytes(int param0, PacketBuffer param1) {

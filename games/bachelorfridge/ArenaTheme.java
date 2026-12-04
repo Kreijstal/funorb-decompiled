@@ -30,13 +30,13 @@ abstract class ArenaTheme {
         }
         int var4 = -127 / ((param2 + 49) / 34);
         if (param0 == 0) {
-          return nca.field_a[param1];
+          return BoardTileShadowSprites.field_a[param1];
         }
         if (param0 == 1) {
-          return nca.field_a[32 + param1];
+          return BoardTileShadowSprites.field_a[32 + param1];
         }
         if (param0 == 2) {
-          return nca.field_a[96 + param1];
+          return BoardTileShadowSprites.field_a[96 + param1];
         }
         return null;
     }
@@ -195,27 +195,27 @@ abstract class ArenaTheme {
 
     private final IndexedSprite getSpecialTileShadow(int param0, int param1) {
         if (param1 == 0) {
-          return nca.field_a[15];
+          return BoardTileShadowSprites.field_a[15];
         }
         int var3 = 57 % ((param0 + 41) / 36);
         if (param1 == 1) {
-          return nca.field_a[63];
+          return BoardTileShadowSprites.field_a[63];
         }
         if (param1 != 2) {
           return null;
         }
-        return nca.field_a[111];
+        return BoardTileShadowSprites.field_a[111];
     }
 
     private final IndexedSprite getTerrain20Shadow(int param0, int param1) {
         if (param0 == ~param1) {
-          return nca.field_a[14];
+          return BoardTileShadowSprites.field_a[14];
         }
         if (param1 == 1) {
-          return nca.field_a[62];
+          return BoardTileShadowSprites.field_a[62];
         }
         if (param1 == 2) {
-          return nca.field_a[110];
+          return BoardTileShadowSprites.field_a[110];
         }
         return null;
     }
@@ -826,7 +826,7 @@ abstract class ArenaTheme {
         if (1 != param0) {
           return null;
         }
-        return nca.field_a[64 + param1];
+        return BoardTileShadowSprites.field_a[64 + param1];
     }
 
     private final IndexedSprite getTerrainUnderlayVariant(byte param0, int param1) {

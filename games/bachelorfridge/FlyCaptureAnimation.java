@@ -14,7 +14,7 @@ final class FlyCaptureAnimation extends AnimationNode {
 
     final static void a(int param0, int param1) {
         int var2 = -95 / ((12 - param0) / 62);
-        bs.field_k = param1;
+        DelayedGamePacket.field_k = param1;
         if (null != uf.field_c) {
           uf.field_c.setMasterVolume(23679, param1);
           if (null != kw.field_j) {

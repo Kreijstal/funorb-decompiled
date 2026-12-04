@@ -35,7 +35,7 @@ abstract class BattleUpdate extends IntrusiveNode {
         var3 = BachelorFridge.field_y;
         BagpipeSpecial.field_p = null;
         RaiseEvent.field_s = null;
-        ds.field_m = 0;
+        ArchiveSocketHandshakeState.field_m = 0;
         var2 = RisingTileIconEffect.field_f;
         RisingTileIconEffect.field_f = DreamsAnimation.field_x;
         DreamsAnimation.field_x = var2;

@@ -441,7 +441,7 @@ final class FridgeScreen {
             vc.a((byte) -99);
             return;
           }
-          SpiltMilkEvent.a(1, "HS1: " + CreatureFeedingTutorialLesson.d((byte) -108), (Throwable) null);
+          SpiltMilkEvent.reportClientError(1, "HS1: " + CreatureFeedingTutorialLesson.d((byte) -108), (Throwable) null);
           vc.a((byte) -76);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -584,7 +584,7 @@ final class FridgeScreen {
         if (this.field_s.field_R == 1 &&
           this.field_k.field_a == 2 && LinkWidgetRenderer.field_f) {
           Crc32Table.a(30, (byte) -35);
-          lla.a(true, (byte) 99, 0);
+          FoodBasketInterface.initializeFoodBasketInterface(true, (byte) 99, 0);
           iu.d(37);
           StatusEffectInfo.a(true);
           sia.field_h = false;

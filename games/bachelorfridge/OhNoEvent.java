@@ -23,7 +23,7 @@ final class OhNoEvent extends SpecialEvent {
         ConfirmedEmailAvailabilityValidator.field_h = null;
         TextLineMetrics.field_b = null;
         SetFriendlyEffect.field_k = null;
-        ls.field_a = null;
+        FoodCategoryAndSoundBarAssets.field_a = null;
         QuickChatParameterType.field_b = null;
         GrayscaleOperator.field_k = null;
         LabeledWidgetContainer.field_K = null;
@@ -87,7 +87,7 @@ final class OhNoEvent extends SpecialEvent {
         IterableDualLinkDeque.field_d = null;
         SleepAnimation.field_y = null;
         ip.field_f = null;
-        nca.field_a = null;
+        BoardTileShadowSprites.field_a = null;
         if (param0 == 34) {
           DelegatingCanvas.field_c = null;
           FreezerAssetLoader.field_l = null;

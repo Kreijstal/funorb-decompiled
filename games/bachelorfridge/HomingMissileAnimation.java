@@ -12,7 +12,7 @@ final class HomingMissileAnimation extends EventAnimation {
     static Sprite field_E;
     static ArchiveNetworkClient field_G;
     static String field_y;
-    static lda field_x;
+    static InterfaceFrameSprites field_x;
 
     public static void e(byte param0) {
         field_G = null;

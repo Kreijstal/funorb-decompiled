@@ -307,7 +307,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
           var4 = new Sprite(32, 32);
           ScoringTileFlash.a(param0 ^ 18958, var4);
           this.getAchievementIcon(121, param1).drawQuarterSize(0, 0);
-          db.b(109);
+          db.restoreRasterState(109);
           this.field_q[param1] = SlowAllSpecial.a(var4, var3, false, 255, 91, 8);
         }
         if (param0 != 18958) {
@@ -380,7 +380,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
             var8Lifetime1 = DiveBomberAnimation.nextIntBelowBound(768, m.field_a, -2147483648) - 384;
             MassPoisonEvent.a(false, var6 << 3, var5 << 4, 4096, 4096, var6 << 4, var5 << 3, var8Lifetime1, var7);
             ((BitmapFont) ((Object) var3)).drawCentred(param1, var5, (9 * var6 >> 3) - 2, -16711423, -1);
-            db.b(104);
+            db.restoreRasterState(104);
             this.field_l.trimTransparentBorders();
             this.field_m = param1;
           }

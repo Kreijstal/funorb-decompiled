@@ -161,7 +161,7 @@ final class DiveBomberAnimation extends EventAnimation {
           return TileEffect.field_a;
         }
         if (!Bzip2State.field_B.tryLoadGroupByName("commonui", 20637)) {
-          return iea.field_b + " - " + Bzip2State.field_B.getGroupLoadPercentByName(0, "commonui") + "%";
+          return FoodBasketItemList.field_b + " - " + Bzip2State.field_B.getGroupLoadPercentByName(0, "commonui") + "%";
         }
         if (!AdvanceTimedTileStage.field_n.ensureIndexLoaded(param0 + 10284)) {
           return is.field_d;

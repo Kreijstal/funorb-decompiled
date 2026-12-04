@@ -242,14 +242,14 @@ final class sr {
 
     final static void a(byte param0) {
         int var1 = 0;
-        if (32 >= bs.field_k) {
+        if (32 >= DelayedGamePacket.field_k) {
           FlyCaptureAnimation.a(119, 0);
         } else {
-          var1 = bs.field_k % 32;
+          var1 = DelayedGamePacket.field_k % 32;
           if (var1 == 0) {
             var1 = 32;
           }
-          FlyCaptureAnimation.a(126, -var1 + bs.field_k);
+          FlyCaptureAnimation.a(126, -var1 + DelayedGamePacket.field_k);
         }
         if (param0 > -9) {
           sr.resetStaticState((byte) -4);

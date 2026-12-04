@@ -14,11 +14,11 @@ final class jea {
         }
         lga.c((byte) 112);
         if (TBomberAnimation.field_y != null) {
-          WidgetStyle.a((byte) 70, TBomberAnimation.field_y);
+          WidgetStyle.detachCanvasInputListeners((byte) 70, TBomberAnimation.field_y);
         }
         oda.a(-705481812);
         qi.b(-1);
-        te.c((byte) 94);
+        te.closeArchiveAndCacheServices((byte) 94);
         if (lt.hasActiveLoginSocket((byte) 99)) {
           StandardContentDialog.field_fb.writeCipheredByte(1, (byte) 125);
           ConfirmedEmailAvailabilityValidator.a(0, 68);

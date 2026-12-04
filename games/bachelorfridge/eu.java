@@ -15,7 +15,7 @@ final class eu {
         field_a = null;
     }
 
-    final static boolean a(String param0, byte param1, long param2, int param3, int[] param4) {
+    final static boolean canOpenQuickChatOptions(String param0, byte param1, long param2, int param3, int[] param4) {
         RuntimeException var6 = null;
         boolean stackIn_8_0 = false;
         RuntimeException stackIn_11_0 = null;

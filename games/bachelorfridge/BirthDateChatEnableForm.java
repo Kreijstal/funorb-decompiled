@@ -55,7 +55,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
 
     final void draw(byte param0, int param1, int param2, int param3) {
         super.draw((byte) 121, param1, param2, param3);
-        oc.field_l.drawText(DreamsAnimation.field_y, this.x + (param3 + 4), param1 - (-this.y + (-oc.field_l.field_u - 4)), 16777215, -1);
+        LoginBrowserState.field_l.drawText(DreamsAnimation.field_y, this.x + (param3 + 4), param1 - (-this.y + (-LoginBrowserState.field_l.field_u - 4)), 16777215, -1);
         int var5 = -15 % ((-20 - param0) / 54);
     }
 

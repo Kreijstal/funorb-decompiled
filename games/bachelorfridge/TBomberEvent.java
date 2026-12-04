@@ -91,7 +91,7 @@ final class TBomberEvent extends SpecialEvent {
           var2 = 1;
         } else {
           if (null == qt.field_l) {
-            kga.field_c = GameKeyHandler.a(true, 640, 0, 480, DiveBomberEvent.field_r, 0);
+            kga.field_c = GameKeyHandler.createFullscreenCanvas(true, 640, 0, 480, DiveBomberEvent.field_r, 0);
           } else {
             kga.field_c = qt.field_l.enterFullscreen((byte) -91);
             FloatingTileNumberEffect.a(2, (byte) -2);
@@ -99,7 +99,7 @@ final class TBomberEvent extends SpecialEvent {
           if (kga.field_c == null) {
             var2 = 3;
           } else {
-            nl.a(kga.field_c, (byte) 92);
+            nl.attachCanvasInputListeners(kga.field_c, (byte) 92);
             var2 = 2;
           }
         }

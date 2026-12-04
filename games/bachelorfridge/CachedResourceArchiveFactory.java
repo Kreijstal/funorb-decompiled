@@ -3,10 +3,10 @@
  */
 import java.io.*;
 
-final class qma extends pu {
+final class CachedResourceArchiveFactory extends pu {
     private static String field_z;
 
-    final static ResourceArchive a(boolean param0, int param1, boolean param2, int param3, boolean param4, int param5) {
+    final static ResourceArchive createCachedResourceArchive(boolean param0, int param1, boolean param2, int param3, boolean param4, int param5) {
         try {
           ResourceArchive stackIn_5_0 = null;
           ResourceArchive stackIn_16_0 = null;

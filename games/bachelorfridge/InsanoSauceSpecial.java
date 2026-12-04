@@ -68,7 +68,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
             var6_ref_gea.unlink(false);
             return;
           }
-          SpiltMilkEvent.a(1, "LR1: " + CreatureFeedingTutorialLesson.d((byte) -116), (Throwable) null);
+          SpiltMilkEvent.reportClientError(1, "LR1: " + CreatureFeedingTutorialLesson.d((byte) -116), (Throwable) null);
           vc.a((byte) -71);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -78,7 +78,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
         }
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void updateBrowserNavigationLinks(int param0, java.applet.Applet param1) {
         try {
           RuntimeException stackIn_8_0 = null;
           StringBuilder stackIn_8_1 = null;
@@ -92,11 +92,11 @@ final class InsanoSauceSpecial extends SpecialOrder {
           try {
             try {
               var5 = param1.getCodeBase();
-              var3 = ow.a(var5, (byte) -105, param1).getFile();
+              var3 = SetBoardTileTimers.applyAppletSessionOverrides(var5, (byte) -105, param1).getFile();
               JavaScriptBridge.callWithArguments(param1, "updatelinks", new Object[]{"home", var3 + "home.ws"}, (byte) 73);
               if (param0 > -102) {
                 var4 = (java.applet.Applet) null;
-                InsanoSauceSpecial.a(4, (java.applet.Applet) null);
+                InsanoSauceSpecial.updateBrowserNavigationLinks(4, (java.applet.Applet) null);
               }
               JavaScriptBridge.callWithArguments(param1, "updatelinks", new Object[]{"gamelist", var3 + "togamelist.ws"}, (byte) 73);
               JavaScriptBridge.callWithArguments(param1, "updatelinks", new Object[]{"serverlist", var3 + "toserverlist.ws"}, (byte) 73);
@@ -137,7 +137,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
         }
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean hasInvalidPasswordLength(int param0, String param1) {
         RuntimeException var2 = null;
         java.applet.Applet var3 = null;
         RuntimeException stackIn_12_0 = null;
@@ -150,7 +150,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
             param1.length() <= IsaacRandom.field_e) {
             if (param0 != 15) {
               var3 = (java.applet.Applet) null;
-              InsanoSauceSpecial.a(13, (java.applet.Applet) null);
+              InsanoSauceSpecial.updateBrowserNavigationLinks(13, (java.applet.Applet) null);
             }
             return false;
           }

@@ -127,7 +127,7 @@ final class LinkWidgetRenderer implements WidgetRenderer {
     final static void a(byte param0, boolean param1) {
         int var2 = -19 / ((9 - param0) / 54);
         if (param1) {
-          iea.field_d = new IntrusiveDeque();
+          FoodBasketItemList.field_d = new IntrusiveDeque();
           mg.field_m.field_a = mg.field_m.field_a - ArenaBasicsTutorialLesson.field_n;
           ArenaBasicsTutorialLesson.field_n = 0;
           gu.field_d = 0;

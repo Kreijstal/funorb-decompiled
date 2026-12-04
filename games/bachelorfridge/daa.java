@@ -6,9 +6,9 @@ final class daa extends UiComponent {
     private UiComponent field_wb;
     static volatile boolean field_vb;
 
-    final static ResourceArchive c(int param0, int param1) {
+    final static ResourceArchive createStartupResourceArchive(int param0, int param1) {
         int var2 = 62 % ((-2 - param0) / 55);
-        return qma.a(true, 2097152, false, 1, false, param1);
+        return CachedResourceArchiveFactory.createCachedResourceArchive(true, 2097152, false, 1, false, param1);
     }
 
     private daa(long param0, UiComponent param1, UiComponent param2, String param3) {

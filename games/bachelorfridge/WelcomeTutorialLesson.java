@@ -84,14 +84,14 @@ final class WelcomeTutorialLesson extends TutorialLesson {
     }
 
     final static void e(byte param0) {
-        kr var1 = null;
+        FoodBasketIconWidget var1 = null;
         int var2 = BachelorFridge.field_y;
         try {
           if (param0 > -85) {
             WelcomeTutorialLesson.d((byte) -63);
           }
           if (qg.field_b.children != null) {
-            var1 = (kr) (qg.field_b.children.beginForward((byte) 90));
+            var1 = (FoodBasketIconWidget) (qg.field_b.children.beginForward((byte) 90));
             while (var1 != null) {
               if (var1.field_R == 1) {
                 RasterBuffer.a(7, 7758);
@@ -102,7 +102,7 @@ final class WelcomeTutorialLesson extends TutorialLesson {
                 }
                 gu.field_d = gu.field_d - 1;
               }
-              var1 = (kr) (qg.field_b.children.nextForward(0));
+              var1 = (FoodBasketIconWidget) (qg.field_b.children.nextForward(0));
             }
           }
           MoveEventAnimation.e(20434);

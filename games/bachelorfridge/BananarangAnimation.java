@@ -70,7 +70,7 @@ final class BananarangAnimation extends EventAnimation {
           DisableAnimation.field_v = null;
           GreenTileParticleEffect.field_i = null;
           RefreshingAnimation.field_v = null;
-          mq.field_b = null;
+          SmallFoodCategoryIcons.field_b = null;
           wja.field_l = null;
           ColorGradientOperator.field_m = null;
           Runtime.getRuntime().gc();
@@ -103,7 +103,7 @@ final class BananarangAnimation extends EventAnimation {
         DisableAnimation.field_v = null;
         GreenTileParticleEffect.field_i = null;
         RefreshingAnimation.field_v = null;
-        mq.field_b = null;
+        SmallFoodCategoryIcons.field_b = null;
         wja.field_l = null;
         ColorGradientOperator.field_m = null;
         Runtime.getRuntime().gc();

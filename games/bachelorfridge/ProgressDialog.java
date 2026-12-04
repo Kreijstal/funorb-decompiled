@@ -154,7 +154,7 @@ final class ProgressDialog extends ResizableModalDialog {
                   var13 = vc.a(var2_int, 8, -16306);
                   var14 = vc.a(var2_int, 9, -16306);
                   var15 = vc.a(var2_int, 10, -16306);
-                  var16 = mq.a(13, 207, var2_int);
+                  var16 = SmallFoodCategoryIcons.a(13, 207, var2_int);
                   var8 = CurvePoint.a((byte) -113, var2_int);
                   ClamsEvent.a(var15, var10, var12, var16, var11, var3, -52, var14, var13, var8, var9, var4, var5);
                 } else {
@@ -178,7 +178,7 @@ final class ProgressDialog extends ResizableModalDialog {
               var16 = vc.a(var2_int, 10, -16306);
               var17 = vc.a(var2_int, 11, -16306);
               var18 = vc.a(var2_int, 12, -16306);
-              var19 = mq.a(13, 207, var2_int);
+              var19 = SmallFoodCategoryIcons.a(13, 207, var2_int);
               var20 = oaa.a(-74, var2_int);
               var21 = PasswordValidator.a(var2_int, (byte) 83);
               TileOperator.a(var7, var4, var16, var15, var5, var19, var10, var13, var20, var21, var14, var12, var6, var8, var11, var9, var17, var3, var18, -4313);

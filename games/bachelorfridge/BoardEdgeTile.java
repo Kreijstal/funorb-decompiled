@@ -23,7 +23,7 @@ final class BoardEdgeTile extends BoardTile {
           if (StartFloodEffect.a(41, param0)) {
             return false;
           }
-          if (InsanoSauceSpecial.a(15, param0)) {
+          if (InsanoSauceSpecial.hasInvalidPasswordLength(15, param0)) {
             return false;
           }
           if (param1 != 20133) {
@@ -38,7 +38,7 @@ final class BoardEdgeTile extends BoardTile {
           if (VerticalScrollbar.containsNameVariant(param0, param2, true)) {
             return false;
           }
-          if (!db.a(param2, param0, false)) {
+          if (!db.containsTextOrItsReverseIgnoringUnderscores(param2, param0, false)) {
             return true;
           }
           return false;

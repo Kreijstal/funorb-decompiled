@@ -240,7 +240,7 @@ final class ShuffleAnimation extends EventAnimation {
 
     final static DefaultWidgetRenderer b(boolean param0) {
         if (null == gk.field_e) {
-          gk.field_e = new DefaultWidgetRenderer(oc.field_l, 20, 0, 0, 0, 11579568, -1, 0, 0, oc.field_l.field_u, -1, 2147483647, true);
+          gk.field_e = new DefaultWidgetRenderer(LoginBrowserState.field_l, 20, 0, 0, 0, 11579568, -1, 0, 0, LoginBrowserState.field_l.field_u, -1, 2147483647, true);
         }
         if (param0) {
           return (DefaultWidgetRenderer) null;

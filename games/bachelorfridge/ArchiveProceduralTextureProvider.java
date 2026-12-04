@@ -39,7 +39,7 @@ class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
         int var3 = 0;
         boolean stackIn_12_0 = false;
         boolean stackIn_13_1 = false;
-        lda stackIn_18_0 = null;
+        InterfaceFrameSprites stackIn_18_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -49,7 +49,7 @@ class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        lda var9 = null;
+        InterfaceFrameSprites var9 = null;
         int var10 = 0;
         var10 = BachelorFridge.field_y;
         try {
@@ -86,7 +86,7 @@ class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
               var9 = stackIn_18_0;
               var2 = var2 + DraggableWidgetContainer.field_J;
               if (var9 != null) {
-                var9.a(BoardView.field_t + (ShieldEvent.field_r << 1), 28, -ConfirmedEmailAvailabilityValidator.field_k + var8, var2, var7 + (ConfirmedEmailAvailabilityValidator.field_k << 1));
+                var9.drawFrame(BoardView.field_t + (ShieldEvent.field_r << 1), 28, -ConfirmedEmailAvailabilityValidator.field_k + var8, var2, var7 + (ConfirmedEmailAvailabilityValidator.field_k << 1));
               }
               var2 = var2 + ShieldEvent.field_r;
             }

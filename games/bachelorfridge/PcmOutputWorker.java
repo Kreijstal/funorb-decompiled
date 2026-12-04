@@ -28,7 +28,7 @@ final class PcmOutputWorker implements Runnable {
           }
         } catch (Exception exception) {
           String var6 = (String) null;
-          SpiltMilkEvent.a(1, (String) null, (Throwable) ((Object) exception));
+          SpiltMilkEvent.reportClientError(1, (String) null, (Throwable) ((Object) exception));
         } finally {
           this.field_d = false;
         }

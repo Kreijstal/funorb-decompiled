@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ls {
+final class FoodCategoryAndSoundBarAssets {
     static String[] field_b;
     static Sprite[] field_a;
     static Sprite field_c;
@@ -16,7 +16,7 @@ final class ls {
           field_c = null;
           return;
         }
-        ls.releaseStatics(91);
+        FoodCategoryAndSoundBarAssets.releaseStatics(91);
         field_d = null;
         field_c = null;
     }

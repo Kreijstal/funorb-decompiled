@@ -76,7 +76,7 @@ final class PlayerContextMenu {
           }
           if (param1.field_p == 2) {
             if (0 == fj.field_g) {
-              this.field_a.a(iea.field_c, true, 12);
+              this.field_a.a(FoodBasketItemList.field_c, true, 12);
             }
             this.field_a.a(ho.field_f, true, 13);
           }
@@ -408,7 +408,7 @@ final class PlayerContextMenu {
         }
         var4 = null;
         if (param1 == 4) {
-          var4_ref = lda.a(-26181, param0, this.field_j);
+          var4_ref = InterfaceFrameSprites.a(-26181, param0, this.field_j);
         } else {
           if (param1 != 5) {
             if (param1 != 6) {

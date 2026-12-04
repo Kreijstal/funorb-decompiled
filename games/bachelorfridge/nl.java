@@ -4,7 +4,7 @@
 final class nl {
     static String field_a;
 
-    final static void a(java.awt.Canvas param0, byte param1) {
+    final static void attachCanvasInputListeners(java.awt.Canvas param0, byte param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -45,7 +45,7 @@ final class nl {
         }
     }
 
-    final static void a(float param0, String param1, boolean param2, int param3) {
+    final static void showClientProgressOverlay(float param0, String param1, boolean param2, int param3) {
         if (param3 >= -9) {
           return;
         }

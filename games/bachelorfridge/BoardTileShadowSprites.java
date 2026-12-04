@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nca {
+final class BoardTileShadowSprites {
     static String field_b;
     static IndexedSprite[] field_a;
 
@@ -24,7 +24,7 @@ final class nca {
         try {
           if (param0 < 82) {
             BattleUpdate var4 = (BattleUpdate) null;
-            nca.a(-125, (PacketBuffer) null, (BattleUpdate) null);
+            BoardTileShadowSprites.a(-125, (PacketBuffer) null, (BattleUpdate) null);
           }
           param1.writeByte(param2.field_h, 0);
           param2.write(param1, -9);

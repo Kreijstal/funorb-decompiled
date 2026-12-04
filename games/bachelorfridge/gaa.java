@@ -33,7 +33,7 @@ final class gaa extends lg {
           QuickChatMenuRoot.field_a = new UiComponent(0L, (UiComponent) null);
           if (param1 == null) {
             var11 = (Throwable) null;
-            SpiltMilkEvent.a(1, "QC1", (Throwable) null);
+            SpiltMilkEvent.reportClientError(1, "QC1", (Throwable) null);
             return;
           }
           param1.field_g = false;
@@ -43,7 +43,7 @@ final class gaa extends lg {
           var4 = CurryArenaTheme.findDefaultQuickChatCategory(128);
           if (var4 == null) {
             var12 = (Throwable) null;
-            SpiltMilkEvent.a(1, "QC2", (Throwable) null);
+            SpiltMilkEvent.reportClientError(1, "QC2", (Throwable) null);
             return;
           }
           SuperSpeedAllSpecial.makeQuickChatPlaceholder(0, var4);
@@ -178,8 +178,8 @@ final class gaa extends lg {
 
     final static void a(String param0, int param1) {
         try {
-          DirectionalCreatureSpriteReveal.a(param0, (byte) 92);
-          HorizontalGradientOperator.a(false, oc.field_m, false);
+          DirectionalCreatureSpriteReveal.setPendingDisplayName(param0, (byte) 92);
+          HorizontalGradientOperator.a(false, LoginBrowserState.field_m, false);
           if (param1 > -81) {
             String var3 = (String) null;
             gaa.a((String) null, -56);

@@ -12,7 +12,7 @@ final class ProceduralTextureMetadata {
 
     public static void releaseStatics(int param0) {
         if (param0 != -5377) {
-          ProceduralTextureMetadata.b(117);
+          ProceduralTextureMetadata.storeLoginRandomData(117);
           field_e = null;
           field_c = (int[][]) null;
           return;
@@ -29,7 +29,7 @@ final class ProceduralTextureMetadata {
         HorizontalGradientOperator.a(false, RaiseEvent.field_r, false);
     }
 
-    final static void b(int param0) {
+    final static void storeLoginRandomData(int param0) {
         try {
           Exception var1 = null;
           Throwable decompiledCaughtException = null;
@@ -73,7 +73,7 @@ final class ProceduralTextureMetadata {
             }
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "toserverlist.ws");
-              param0.getAppletContext().showDocument(ow.a(var2, (byte) -125, param0), "_top");
+              param0.getAppletContext().showDocument(SetBoardTileTimers.applyAppletSessionOverrides(var2, (byte) -125, param0), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

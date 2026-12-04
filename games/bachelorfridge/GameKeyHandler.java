@@ -155,7 +155,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         return var1;
     }
 
-    final static FullscreenFocusCanvas a(boolean param0, int param1, int param2, int param3, PlatformTaskDispatcher param4, int param5) {
+    final static FullscreenFocusCanvas createFullscreenCanvas(boolean param0, int param1, int param2, int param3, PlatformTaskDispatcher param4, int param5) {
         java.awt.Frame var6 = null;
         RuntimeException var6_ref = null;
         FullscreenFocusCanvas var7 = null;
@@ -168,7 +168,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var8 = DisableSpecial.a(param3, param4, param1, param5, 2, param2);
+          var8 = DisableSpecial.openFullscreenFrame(param3, param4, param1, param5, 2, param2);
           var6 = var8;
           if (var8 == null) {
             stackIn_2_0 = null;

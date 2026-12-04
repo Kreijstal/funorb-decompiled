@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class iea {
+final class FoodBasketItemList {
     static IntrusiveDeque field_d;
     static String field_c;
     static String field_b;

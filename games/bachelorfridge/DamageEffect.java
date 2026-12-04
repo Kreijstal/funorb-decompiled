@@ -181,7 +181,7 @@ final class DamageEffect extends EventEffect {
             return stackIn_3_0;
           }
           if (null == GameSocketState.field_b &&
-            !LabeledWidgetContainer.a(-29510, false)) {
+            !LabeledWidgetContainer.pollLoginSocketConnection(-29510, false)) {
             stackIn_8_0 = -1;
             return stackIn_8_0;
           }
@@ -211,7 +211,7 @@ final class DamageEffect extends EventEffect {
                 var11_ref_String = "";
               }
               StandardContentDialog.field_fb.writeString((byte) -50, var11_ref_String);
-              WidgetStyle.a(SlowAllEvent.field_q, (byte) -67, StandardContentDialog.field_fb, ProxySocketConnector.field_g, SuperSpeedSpecial.field_p);
+              WidgetStyle.writeEncryptedAccountRequest(SlowAllEvent.field_q, (byte) -67, StandardContentDialog.field_fb, ProxySocketConnector.field_g, SuperSpeedSpecial.field_p);
               StandardContentDialog.field_fb.writeLengthShort((byte) -88, StandardContentDialog.field_fb.position - var10);
             } else {
               ProxySocketConnector.field_g.position = 0;
@@ -234,7 +234,7 @@ final class DamageEffect extends EventEffect {
               StandardContentDialog.field_fb.writeByte(16, param0 + 15);
               StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 1;
               var9 = StandardContentDialog.field_fb.position;
-              WidgetStyle.a(SlowAllEvent.field_q, (byte) -89, StandardContentDialog.field_fb, ProxySocketConnector.field_g, SuperSpeedSpecial.field_p);
+              WidgetStyle.writeEncryptedAccountRequest(SlowAllEvent.field_q, (byte) -89, StandardContentDialog.field_fb, ProxySocketConnector.field_g, SuperSpeedSpecial.field_p);
               StandardContentDialog.field_fb.writeLengthByte((byte) -97, StandardContentDialog.field_fb.position - var9);
             }
             ConfirmedEmailAvailabilityValidator.a(-1, 116);
@@ -262,7 +262,7 @@ final class DamageEffect extends EventEffect {
                 MatchResultBattleUpdate.field_l = new Boolean(RisingStatusIconEffect.readBooleanByte((byte) 112, BrickPatternOperator.field_m));
                 BrickPatternOperator.field_m.position = 0;
               } else {
-                ColorRowCache.field_a = mba.field_b;
+                ColorRowCache.field_a = CartoonExplosionSprites.field_b;
                 ri.field_a = var9Lifetime1;
                 CartoonExplosionAnimation.field_f = -1;
               }
@@ -285,7 +285,7 @@ final class DamageEffect extends EventEffect {
               }
             }
           }
-          if (mba.field_b == ColorRowCache.field_a &&
+          if (CartoonExplosionSprites.field_b == ColorRowCache.field_a &&
             StickyEvent.d((byte) -67)) {
             if (ri.field_a != 255) {
               CreatureSpriteParticleEmitter.field_m = BrickPatternOperator.field_m.readString(125);
@@ -305,7 +305,7 @@ final class DamageEffect extends EventEffect {
               if (TileOperator.e(-9109) <= 30000L) {
                 CreatureSpriteParticleEmitter.field_m = BacteriumVerticalSlideAnimation.field_n;
               } else {
-                CreatureSpriteParticleEmitter.field_m = nca.field_b;
+                CreatureSpriteParticleEmitter.field_m = BoardTileShadowSprites.field_b;
               }
               DiskCacheRequest.field_x = false;
               stackIn_63_0 = 249;

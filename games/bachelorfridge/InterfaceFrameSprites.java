@@ -1,23 +1,23 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lda {
+final class InterfaceFrameSprites {
     static String field_d;
     static String field_b;
     static int field_a;
     private Sprite[] field_c;
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void drawFrame(int param0, int param1, int param2, int param3, int param4) {
         if (param1 > 8) {
           hp.a(param4, param2, (byte) 108, param0, this.field_c, param3);
           return;
         }
         String var7 = (String) null;
-        lda.a(26, 32, (String) null);
+        InterfaceFrameSprites.a(26, 32, (String) null);
         hp.a(param4, param2, (byte) 108, param0, this.field_c, param3);
     }
 
-    final static SocketConnector a(String param0, int param1, byte param2) {
+    final static SocketConnector createProxySocketConnector(String param0, int param1, byte param2) {
         ProxySocketConnector var3 = null;
         RuntimeException var3_ref = null;
         ProxySocketConnector stackIn_3_0 = null;
@@ -48,7 +48,7 @@ final class lda {
         }
     }
 
-    final static int a(int param0, byte param1) {
+    final static int toUnsignedByte(int param0, byte param1) {
         if (param1 >= -15) {
           return -52;
         }
@@ -135,7 +135,7 @@ final class lda {
         field_b = null;
     }
 
-    lda(Sprite[] param0) {
+    InterfaceFrameSprites(Sprite[] param0) {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {

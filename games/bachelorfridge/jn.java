@@ -11,7 +11,7 @@ final class jn {
         }
     }
 
-    final static void a(int param0, lda param1, int param2, boolean param3) {
+    final static void a(int param0, InterfaceFrameSprites param1, int param2, boolean param3) {
         try {
           LabeledWidgetContainer.field_I = param0;
           DraggableWidgetContainer.field_I = param1;

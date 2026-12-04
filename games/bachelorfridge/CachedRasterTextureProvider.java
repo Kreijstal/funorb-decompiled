@@ -62,14 +62,14 @@ final class CachedRasterTextureProvider extends ArchiveProceduralTextureProvider
         return ((CachedProceduralTexture) (Object) stackIn_6_0).getOrRenderPixels((ProceduralTextureLookup) (this), stackIn_6_2, stackIn_6_3, stackIn_8_4);
     }
 
-    final static void a(boolean param0, String param1, String param2, byte param3) {
+    final static void startLoginAttempt(boolean param0, String param1, String param2, byte param3) {
         InvincibleAnimation.field_w = param2;
         if (param3 != -68) {
           return;
         }
         try {
           IncomingSpecial.field_p = param1;
-          HorizontalGradientOperator.a(false, oc.field_m, param0);
+          HorizontalGradientOperator.a(false, LoginBrowserState.field_m, param0);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "wi.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -230,7 +230,7 @@ final class CachedRasterTextureProvider extends ArchiveProceduralTextureProvider
         CachedProceduralTexture var3Lifetime1;
         if (param1 != -23060) {
           String var4 = (String) null;
-          CachedRasterTextureProvider.a(true, (String) null, (String) null, (byte) 43);
+          CachedRasterTextureProvider.startLoginAttempt(true, (String) null, (String) null, (byte) 43);
           var3 = this.loadCachedTextureDefinition((byte) 28, param0);
           if (var3 != null) {
             return var3.field_q;

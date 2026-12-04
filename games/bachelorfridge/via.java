@@ -120,7 +120,7 @@ final class via implements WidgetRenderer {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          SpiltMilkEvent.a(1, "CC1", (Throwable) ((Object) var6));
+          SpiltMilkEvent.reportClientError(1, "CC1", (Throwable) ((Object) var6));
           EdgeDetectOperator.field_n = null;
           hv.field_a = null;
           return new gs(param1);

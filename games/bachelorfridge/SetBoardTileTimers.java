@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ow extends BoardChange {
+final class SetBoardTileTimers extends BoardChange {
     private IntPoint[] field_m;
     static String field_n;
 
@@ -10,14 +10,14 @@ final class ow extends BoardChange {
           param0.addChild(27799, new lv(param0.field_o, this.field_m));
           if (param1 >= -2) {
             java.applet.Applet var4 = (java.applet.Applet) null;
-            ow.a((java.net.URL) null, (byte) 29, (java.applet.Applet) null);
+            SetBoardTileTimers.applyAppletSessionOverrides((java.net.URL) null, (byte) 29, (java.applet.Applet) null);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ow.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final static java.net.URL a(java.net.URL param0, byte param1, java.applet.Applet param2) {
+    final static java.net.URL applyAppletSessionOverrides(java.net.URL param0, byte param1, java.applet.Applet param2) {
         Object var3 = null;
         Object var4 = null;
         java.applet.Applet var5 = null;
@@ -43,7 +43,7 @@ final class ow extends BoardChange {
           }
           if (param1 >= -74) {
             var5 = (java.applet.Applet) null;
-            ow.a((java.net.URL) null, (byte) 84, (java.applet.Applet) null);
+            SetBoardTileTimers.applyAppletSessionOverrides((java.net.URL) null, (byte) 84, (java.applet.Applet) null);
           }
           stackIn_9_0 = NoEffectSpecialEvent.rewriteAppletUrlContext(param0, 25969, -1, (String) (var3), (String) (var4));
           return stackIn_9_0;
@@ -105,7 +105,7 @@ final class ow extends BoardChange {
         }
     }
 
-    ow(IntPoint[] param0, int param1) {
+    SetBoardTileTimers(IntPoint[] param0, int param1) {
         int var3_int = 0;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -178,11 +178,11 @@ final class ow extends BoardChange {
     public static void releaseStatics(int param0) {
         field_n = null;
         if (param0 != -1) {
-          ow.releaseStatics(123);
+          SetBoardTileTimers.releaseStatics(123);
         }
     }
 
-    ow(PacketBuffer param0) {
+    SetBoardTileTimers(PacketBuffer param0) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException stackIn_7_0 = null;

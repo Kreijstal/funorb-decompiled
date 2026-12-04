@@ -30,7 +30,7 @@ final class TileEffectAnimation extends AnimationNode {
         return true;
     }
 
-    final static void a(int param0, int param1, LoginCredentials param2, boolean param3, boolean param4) {
+    final static void writeLoginPacket(int param0, int param1, LoginCredentials param2, boolean param3, boolean param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -84,7 +84,7 @@ final class TileEffectAnimation extends AnimationNode {
           if (null != ij.field_m) {
             StandardContentDialog.field_fb.writePrefixedString(ij.field_m, 86);
           }
-          WidgetStyle.a(SlowAllEvent.field_q, (byte) -126, StandardContentDialog.field_fb, ProxySocketConnector.field_g, SuperSpeedSpecial.field_p);
+          WidgetStyle.writeEncryptedAccountRequest(SlowAllEvent.field_q, (byte) -126, StandardContentDialog.field_fb, ProxySocketConnector.field_g, SuperSpeedSpecial.field_p);
           StandardContentDialog.field_fb.writeLengthShort((byte) -88, StandardContentDialog.field_fb.position - var5_int);
           ConfirmedEmailAvailabilityValidator.a(-1, 85);
           return;

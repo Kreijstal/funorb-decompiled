@@ -43,7 +43,7 @@ final class ColoredTilePulseEffect extends TileEffect {
           this.field_f = new Sprite(128, 64);
           ScoringTileFlash.a(0, this.field_f);
           param0.field_s.field_p.drawGrayRampTinted(0, 0, param3);
-          db.b(100);
+          db.restoreRasterState(100);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "uea.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

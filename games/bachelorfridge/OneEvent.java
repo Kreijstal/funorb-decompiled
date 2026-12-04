@@ -43,7 +43,7 @@ final class OneEvent extends SpecialEvent {
     }
 
     final static void c(int param0, int param1) {
-        kr.field_vb = param0;
+        FoodBasketIconWidget.field_vb = param0;
         if (param1 > -112) {
           OneEvent.c(-123, 40);
         }

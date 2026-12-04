@@ -59,7 +59,7 @@ final class TextureCubicCurve extends TextureShape {
                 TextureCubicCurve.openSubscriptionPage(33, (java.applet.Applet) null);
               }
               var2 = new java.net.URL(param1.getCodeBase(), "subscribe.ws");
-              param1.getAppletContext().showDocument(ow.a(var2, (byte) -122, param1), "_top");
+              param1.getAppletContext().showDocument(SetBoardTileTimers.applyAppletSessionOverrides(var2, (byte) -122, param1), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

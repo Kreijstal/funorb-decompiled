@@ -2431,21 +2431,21 @@ final class BoardView {
               var7 = this.getTileScreenPosition(var3_int, (byte) -116, this.field_a + 1);
               param1 = var7;
               if (var3_int == 0) {
-                ls.field_a[5 * this.field_i.field_h.field_E + 1].drawWithOpacity(var7.field_c + 14, 48 + var7.field_a, 128);
+                FoodCategoryAndSoundBarAssets.field_a[5 * this.field_i.field_h.field_E + 1].drawWithOpacity(var7.field_c + 14, 48 + var7.field_a, 128);
               } else {
-                ls.field_a[2 + this.field_i.field_h.field_E * 5].drawWithOpacity(var7.field_c + 14, var7.field_a + 48, 128);
+                FoodCategoryAndSoundBarAssets.field_a[2 + this.field_i.field_h.field_E * 5].drawWithOpacity(var7.field_c + 14, var7.field_a + 48, 128);
               }
             }
             var8 = this.getTileScreenPosition(this.field_z + 1, (byte) -114, 1 + this.field_a);
-            ls.field_a[5 * this.field_i.field_h.field_E + 3].drawWithOpacity(14 + var8.field_c, 48 + var8.field_a, 128);
+            FoodCategoryAndSoundBarAssets.field_a[5 * this.field_i.field_h.field_E + 3].drawWithOpacity(14 + var8.field_c, 48 + var8.field_a, 128);
             var9 = this.getTileScreenPosition(-1, (byte) -114, this.field_a + 1);
-            ls.field_a[5 * this.field_i.field_h.field_E].drawWithOpacity(14 + var9.field_c, var9.field_a + 48, 128);
+            FoodCategoryAndSoundBarAssets.field_a[5 * this.field_i.field_h.field_E].drawWithOpacity(14 + var9.field_c, var9.field_a + 48, 128);
             var10 = this.getTileScreenPosition(-1, (byte) 32, this.field_a);
-            ls.field_a[4 + this.field_i.field_h.field_E * 5].drawWithOpacity(14 + var10.field_c, var10.field_a + 48, 128);
+            FoodCategoryAndSoundBarAssets.field_a[4 + this.field_i.field_h.field_E * 5].drawWithOpacity(14 + var10.field_c, var10.field_a + 48, 128);
             var11 = this.getTileScreenPosition(-1, (byte) -123, -1 + this.field_a);
-            ls.field_a[5 * this.field_i.field_h.field_E + 4].drawWithOpacity(14 + var11.field_c, 48 + var11.field_a, 128);
+            FoodCategoryAndSoundBarAssets.field_a[5 * this.field_i.field_h.field_E + 4].drawWithOpacity(14 + var11.field_c, 48 + var11.field_a, 128);
             var12 = this.getTileScreenPosition(0, (byte) -99, this.field_a);
-            ls.field_a[2 + 5 * this.field_i.field_h.field_E].drawWithOpacity(4 + var12.field_c + 14, var12.field_a + 50, 128);
+            FoodCategoryAndSoundBarAssets.field_a[2 + 5 * this.field_i.field_h.field_E].drawWithOpacity(4 + var12.field_c + 14, var12.field_a + 50, 128);
             var13 = this.getTileScreenPosition(1 + this.field_z, (byte) -111, -1);
             as.field_a[this.field_i.field_h.field_E * 5].drawWithOpacity(14 + var13.field_c, var13.field_a + 48, 128);
             var14 = this.getTileScreenPosition(this.field_z, (byte) -113, -1);
@@ -2476,21 +2476,21 @@ final class BoardView {
               var19 = this.getTileScreenPosition(var3_int, (byte) 72, this.field_a + 1);
               param1 = var19;
               if (var3_int == 0) {
-                ls.field_a[1 + 5 * this.field_i.field_h.field_E].drawWithOpacity(14 + var19.field_c, 48 + var19.field_a, 128);
+                FoodCategoryAndSoundBarAssets.field_a[1 + 5 * this.field_i.field_h.field_E].drawWithOpacity(14 + var19.field_c, 48 + var19.field_a, 128);
               } else {
-                ls.field_a[2 + this.field_i.field_h.field_E * 5].drawWithOpacity(14 + var19.field_c, 48 + var19.field_a, 128);
+                FoodCategoryAndSoundBarAssets.field_a[2 + this.field_i.field_h.field_E * 5].drawWithOpacity(14 + var19.field_c, 48 + var19.field_a, 128);
               }
             }
             var20 = this.getTileScreenPosition(this.field_z + 1, (byte) 70, this.field_a + 1);
-            ls.field_a[5 * this.field_i.field_h.field_E + 3].drawWithOpacity(var20.field_c + 14, var20.field_a + 48, 128);
+            FoodCategoryAndSoundBarAssets.field_a[5 * this.field_i.field_h.field_E + 3].drawWithOpacity(var20.field_c + 14, var20.field_a + 48, 128);
             var21 = this.getTileScreenPosition(-1, (byte) 124, 1 + this.field_a);
-            ls.field_a[this.field_i.field_h.field_E * 5].drawWithOpacity(var21.field_c + 14, var21.field_a + 48, 128);
+            FoodCategoryAndSoundBarAssets.field_a[this.field_i.field_h.field_E * 5].drawWithOpacity(var21.field_c + 14, var21.field_a + 48, 128);
             var22 = this.getTileScreenPosition(-1, (byte) 58, this.field_a);
-            ls.field_a[4 + 5 * this.field_i.field_h.field_E].drawWithOpacity(var22.field_c + 14, 48 + var22.field_a, 128);
+            FoodCategoryAndSoundBarAssets.field_a[4 + 5 * this.field_i.field_h.field_E].drawWithOpacity(var22.field_c + 14, 48 + var22.field_a, 128);
             var23 = this.getTileScreenPosition(-1, (byte) -95, -1 + this.field_a);
-            ls.field_a[this.field_i.field_h.field_E * 5 + 4].drawWithOpacity(var23.field_c + 14, 48 + var23.field_a, 128);
+            FoodCategoryAndSoundBarAssets.field_a[this.field_i.field_h.field_E * 5 + 4].drawWithOpacity(var23.field_c + 14, 48 + var23.field_a, 128);
             var24 = this.getTileScreenPosition(0, (byte) 95, this.field_a);
-            ls.field_a[this.field_i.field_h.field_E * 5 + 2].drawWithOpacity(14 + var24.field_c + 4, 50 + var24.field_a, 128);
+            FoodCategoryAndSoundBarAssets.field_a[this.field_i.field_h.field_E * 5 + 2].drawWithOpacity(14 + var24.field_c + 4, 50 + var24.field_a, 128);
             param1 = this.getTileScreenPosition(1 + this.field_z, (byte) -104, -2);
             param1 = this.getTileScreenPosition(this.field_z, (byte) 70, -1);
             param1 = this.getTileScreenPosition(this.field_z - 1, (byte) -122, -1);
@@ -2511,21 +2511,21 @@ final class BoardView {
               var26 = this.getTileScreenPosition(var3_int, (byte) -112, this.field_a + 1);
               param1 = var26;
               if (0 == var3_int) {
-                ls.field_a[5 * this.field_i.field_h.field_E + 1].drawWithOpacity(var26.field_c + 16, -32 + var26.field_a, 128);
+                FoodCategoryAndSoundBarAssets.field_a[5 * this.field_i.field_h.field_E + 1].drawWithOpacity(var26.field_c + 16, -32 + var26.field_a, 128);
               } else {
-                ls.field_a[2 + this.field_i.field_h.field_E * 5].drawWithOpacity(16 + var26.field_c, var26.field_a - 32, 128);
+                FoodCategoryAndSoundBarAssets.field_a[2 + this.field_i.field_h.field_E * 5].drawWithOpacity(16 + var26.field_c, var26.field_a - 32, 128);
               }
             }
             var27 = this.getTileScreenPosition(1 + this.field_z, (byte) -108, 1 + this.field_a);
-            ls.field_a[3 + 5 * this.field_i.field_h.field_E].drawWithOpacity(var27.field_c + 16, -32 + var27.field_a, 128);
+            FoodCategoryAndSoundBarAssets.field_a[3 + 5 * this.field_i.field_h.field_E].drawWithOpacity(var27.field_c + 16, -32 + var27.field_a, 128);
             var28 = this.getTileScreenPosition(-1, (byte) -114, this.field_a + 1);
-            ls.field_a[5 * this.field_i.field_h.field_E].drawWithOpacity(var28.field_c + 16, var28.field_a - 32, 128);
+            FoodCategoryAndSoundBarAssets.field_a[5 * this.field_i.field_h.field_E].drawWithOpacity(var28.field_c + 16, var28.field_a - 32, 128);
             var29 = this.getTileScreenPosition(-1, (byte) 42, this.field_a);
-            ls.field_a[this.field_i.field_h.field_E * 5 + 4].drawWithOpacity(var29.field_c + 16, -32 + var29.field_a, 128);
+            FoodCategoryAndSoundBarAssets.field_a[this.field_i.field_h.field_E * 5 + 4].drawWithOpacity(var29.field_c + 16, -32 + var29.field_a, 128);
             var30 = this.getTileScreenPosition(-1, (byte) 101, this.field_a - 1);
-            ls.field_a[5 * this.field_i.field_h.field_E + 4].drawWithOpacity(16 + var30.field_c, -32 + var30.field_a, 128);
+            FoodCategoryAndSoundBarAssets.field_a[5 * this.field_i.field_h.field_E + 4].drawWithOpacity(16 + var30.field_c, -32 + var30.field_a, 128);
             var31 = this.getTileScreenPosition(0, (byte) -111, this.field_a);
-            ls.field_a[5 * this.field_i.field_h.field_E + 2].drawWithOpacity(var31.field_c + 16, -32 + var31.field_a, 128);
+            FoodCategoryAndSoundBarAssets.field_a[5 * this.field_i.field_h.field_E + 2].drawWithOpacity(var31.field_c + 16, -32 + var31.field_a, 128);
             var32 = this.getTileScreenPosition(this.field_z + 1, (byte) 88, -1);
             as.field_a[this.field_i.field_h.field_E * 5].drawWithOpacity(var32.field_c + 16, -32 + var32.field_a, 128);
             var33 = this.getTileScreenPosition(this.field_z, (byte) 71, -1);

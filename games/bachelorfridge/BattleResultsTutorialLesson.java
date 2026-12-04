@@ -37,7 +37,7 @@ final class BattleResultsTutorialLesson extends TutorialLesson {
     }
 
     BattleResultsTutorialLesson() {
-        super(true, new String[]{BananarangEvent.field_t}, ls.field_d);
+        super(true, new String[]{BananarangEvent.field_t}, FoodCategoryAndSoundBarAssets.field_d);
         this.field_c = new int[][]{new int[]{170, 160}};
     }
 

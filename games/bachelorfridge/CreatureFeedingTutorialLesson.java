@@ -140,9 +140,9 @@ final class CreatureFeedingTutorialLesson extends TutorialLesson {
           if (param0 < 16) {
             CreatureFeedingTutorialLesson.a(120, true);
           }
-          var3 = (lda.a(16777088, (byte) -36) - lda.a(16711680, (byte) -45)) / 50;
+          var3 = (InterfaceFrameSprites.toUnsignedByte(16777088, (byte) -36) - InterfaceFrameSprites.toUnsignedByte(16711680, (byte) -45)) / 50;
           for (var4 = 0; var4 < 50; var4++) {
-            ByteArrayPoolSupport.field_b[var4] = gna.a(SetFriendlyEffect.a(false, 16711680) + var4 * var1_int, (byte) -64, var4 * var3 + lda.a(16711680, (byte) -21), UiNode.a(-127, 16711680) + var4 * var2);
+            ByteArrayPoolSupport.field_b[var4] = gna.a(SetFriendlyEffect.a(false, 16711680) + var4 * var1_int, (byte) -64, var4 * var3 + InterfaceFrameSprites.toUnsignedByte(16711680, (byte) -21), UiNode.a(-127, 16711680) + var4 * var2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

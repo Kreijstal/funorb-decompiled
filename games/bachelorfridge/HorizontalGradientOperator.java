@@ -130,7 +130,7 @@ final class HorizontalGradientOperator extends TextureOperator {
         super(0, true);
     }
 
-    final static boolean a(byte param0, int[] param1) {
+    final static boolean pollIncomingGamePacket(byte param0, int[] param1) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException stackIn_42_0 = null;
@@ -139,9 +139,9 @@ final class HorizontalGradientOperator extends TextureOperator {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        bs var4_ref_bs = null;
+        DelayedGamePacket var4_ref_bs = null;
         int var4 = 0;
-        bs var5 = null;
+        DelayedGamePacket var5 = null;
         int var7 = 0;
         var7 = BachelorFridge.field_y;
         try {
@@ -154,7 +154,7 @@ final class HorizontalGradientOperator extends TextureOperator {
           }
           if (DisableEvent.field_s != 0 &&
             0 > SpecialMoveDefinition.field_m) {
-            var4_ref_bs = (bs) (mba.field_c.beginForward((byte) 90));
+            var4_ref_bs = (DelayedGamePacket) (CartoonExplosionSprites.field_c.beginForward((byte) 90));
             if (var4_ref_bs != null &&
               var2_long > var4_ref_bs.field_f) {
               var4_ref_bs.unlink(false);
@@ -198,11 +198,11 @@ final class HorizontalGradientOperator extends TextureOperator {
                 var4 = 0;
               }
             }
-            var5 = new bs(var2_long + (long)var4, SpecialMoveDefinition.field_m, new byte[CartoonExplosionAnimation.field_f]);
+            var5 = new DelayedGamePacket(var2_long + (long)var4, SpecialMoveDefinition.field_m, new byte[CartoonExplosionAnimation.field_f]);
             for (var6 = 0; var6 < CartoonExplosionAnimation.field_f; var6++) {
               var5.field_h[var6] = BrickPatternOperator.field_m.payload[var6];
             }
-            mba.field_c.addLast(var5, true);
+            CartoonExplosionSprites.field_c.addLast(var5, true);
             SpecialMoveDefinition.field_m = -1;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -122,11 +122,11 @@ final class CartoonExplosionAnimation extends TileEffect {
 
     final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (param1) {
-          mba.field_d[(-this.field_h + 39) / 4].draw(param2, -16 + param0);
+          CartoonExplosionSprites.field_d[(-this.field_h + 39) / 4].draw(param2, -16 + param0);
           return;
         }
         this.drawTileEffectOverlay(-64, false, -127);
-        mba.field_d[(-this.field_h + 39) / 4].draw(param2, -16 + param0);
+        CartoonExplosionSprites.field_d[(-this.field_h + 39) / 4].draw(param2, -16 + param0);
     }
 
     static {

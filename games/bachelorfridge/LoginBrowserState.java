@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oc extends pu {
+final class LoginBrowserState extends pu {
     static String field_m;
     static BitmapFont field_l;
 
@@ -13,7 +13,7 @@ final class oc extends pu {
         field_l = null;
     }
 
-    final static void a(java.applet.Applet param0, String param1, long param2, int param3, String param4) {
+    final static void writeBrowserCookie(java.applet.Applet param0, String param1, long param2, int param3, String param4) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;

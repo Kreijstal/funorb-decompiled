@@ -16,12 +16,12 @@ abstract class MeshObject {
             field_b = (String[]) null;
           }
           ArenaBasicsTutorialLesson.field_n = 0;
-          var1 = (kha) (iea.field_d.beginForward((byte) 90));
+          var1 = (kha) (FoodBasketItemList.field_d.beginForward((byte) 90));
           while (var1 != null) {
             if (TileClipScratch.field_a == 0) {
               ArenaBasicsTutorialLesson.field_n = ArenaBasicsTutorialLesson.field_n + fw.field_h[var1.field_h].field_f * var1.field_g;
             }
-            var1 = (kha) (iea.field_d.nextForward(0));
+            var1 = (kha) (FoodBasketItemList.field_d.nextForward(0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -61,9 +61,9 @@ final class DirectByteStorage extends ByteStorage {
             PacketBuffer var5 = (PacketBuffer) null;
             DirectByteStorage.a((PacketBuffer) null, (byte) 47);
           }
-          it.field_s = new lda(param3);
+          it.field_s = new InterfaceFrameSprites(param3);
           MidiNote.field_v = param2;
-          lda.field_a = param1;
+          InterfaceFrameSprites.field_a = param1;
           FlipOperator.d(-1488922239);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gla.D(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

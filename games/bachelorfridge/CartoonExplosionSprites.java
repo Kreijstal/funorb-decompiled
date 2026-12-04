@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mba {
+final class CartoonExplosionSprites {
     static GameConnectionPhase field_b;
     static int[] field_a;
     static IntrusiveDeque field_c;
@@ -16,7 +16,7 @@ final class mba {
           field_a = null;
           return;
         }
-        mba.releaseStatics(18);
+        CartoonExplosionSprites.releaseStatics(18);
         field_b = null;
         field_d = null;
         field_c = null;

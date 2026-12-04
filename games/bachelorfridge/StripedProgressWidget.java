@@ -46,13 +46,13 @@ final class StripedProgressWidget extends UiWidget {
             param3.draw(var6, param0);
             var6 = var6 + param3.field_q;
           }
-          db.b(74);
+          db.restoreRasterState(74);
           if (param1 + this.field_N.field_q >= SoftwareRasterizer.field_f) {
             ScoringTileFlash.a(0, this.field_H);
             param3.draw(-this.field_C, 0);
             param3.draw(-this.field_C + this.field_J * 2, 0);
             this.field_z.drawMultiply(0, 0);
-            db.b(121);
+            db.restoreRasterState(121);
             this.field_H.draw(param1, param0);
           }
           if (SoftwareRasterizer.field_h >= var5_int - this.field_N.field_q) {
@@ -62,7 +62,7 @@ final class StripedProgressWidget extends UiWidget {
             param3.draw(-var7, 0);
             param3.draw(this.field_J * 2 - var7, 0);
             this.field_N.drawMultiply(0, 0);
-            db.b(param2 + 107);
+            db.restoreRasterState(param2 + 107);
             this.field_H.draw(-this.field_N.field_q + var5_int, param0);
             return;
           }
@@ -155,7 +155,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5, var4, var8 << 8 | var8 | var8 << 16);
           }
         }
-        db.b(param0 ^ 124);
+        db.restoreRasterState(param0 ^ 124);
         return var3;
     }
 
@@ -192,7 +192,7 @@ final class StripedProgressWidget extends UiWidget {
           SoftwareRasterizer.drawHorizontalLine(this.field_J + var7, var6, this.field_J, var12Lifetime1);
           SoftwareRasterizer.drawHorizontalLine(-this.field_J + var7, var6, this.field_J, var12Lifetime1);
         }
-        db.b(108);
+        db.restoreRasterState(108);
         return var14;
     }
 
@@ -222,7 +222,7 @@ final class StripedProgressWidget extends UiWidget {
         if (this.field_M < 65536) {
           DirectionalCreatureParticleTrail.a(var5 + this.width, (byte) 97, var6, var5 + (this.width * this.field_M >> 16), this.height + var6);
           this.drawStripeTexture(var6, var5, 2, this.field_D[1]);
-          db.b(70);
+          db.restoreRasterState(70);
         }
     }
 

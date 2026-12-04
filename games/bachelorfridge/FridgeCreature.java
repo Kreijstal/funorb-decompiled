@@ -404,7 +404,7 @@ final class FridgeCreature extends IntrusiveNode {
         if (this.field_y != -1 &&
           this.field_g.field_f == -1) {
           DisableAnimation.field_v.draw(param1 + this.field_n + 10, this.field_k - 44);
-          mq.field_b[this.field_y].draw(this.field_n + 23 + param1, this.field_k - 38);
+          SmallFoodCategoryIcons.field_b[this.field_y].draw(this.field_n + 23 + param1, this.field_k - 38);
         }
         if (this.field_i.beginForward((byte) 90) instanceof BacteriumBubbleAnimation) {
           var6 = (BacteriumBubbleAnimation) (this.field_i.beginForward((byte) 90));

@@ -86,7 +86,7 @@ final class FlipOperator extends TextureOperator {
         if (param0 != -1488922239) {
           return;
         }
-        it.field_s.a(var2 + (lda.field_a << 1), 56, -MidiNote.field_v + RaiseSpecial.field_p, HailSpecial.field_s - lda.field_a, var1 + (MidiNote.field_v << 1));
+        it.field_s.drawFrame(var2 + (InterfaceFrameSprites.field_a << 1), 56, -MidiNote.field_v + RaiseSpecial.field_p, HailSpecial.field_s - InterfaceFrameSprites.field_a, var1 + (MidiNote.field_v << 1));
         CreatureDetailsPanel.drawMessagePanelRows(param0 ^ -1488922240);
     }
 

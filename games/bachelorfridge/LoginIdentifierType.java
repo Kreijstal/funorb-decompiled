@@ -116,7 +116,7 @@ final class LoginIdentifierType {
     final void rememberLoginMethod(int param0, java.applet.Applet param1) {
         try {
           int var3_int = 12 % ((-16 - param0) / 61);
-          oc.a(param1, "jagex-last-login-method", 31536000L, 123, this.field_g);
+          LoginBrowserState.writeBrowserCookie(param1, "jagex-last-login-method", 31536000L, 123, this.field_g);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "hk.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

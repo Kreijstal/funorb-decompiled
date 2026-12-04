@@ -8,7 +8,7 @@ final class MicrosoftCursorController extends com.ms.dll.Callback {
     private boolean field_d;
     private volatile int field_e;
 
-    final void a(java.awt.Component param0, byte param1, boolean param2) {
+    final void setCursorVisible(java.awt.Component param0, byte param1, boolean param2) {
         int stackIn_4_0 = 0;
         int stackIn_7_1 = 0;
         boolean stackIn_17_1 = false;
@@ -57,7 +57,7 @@ final class MicrosoftCursorController extends com.ms.dll.Callback {
         com.ms.win32.User32.SendMessage(var5, 101024, 0, 0);
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void setCursorScreenPosition(int param0, int param1, int param2) {
         if (param2 != 9537) {
           this.field_e = 62;
           com.ms.win32.User32.SetCursorPos(param1, param0);

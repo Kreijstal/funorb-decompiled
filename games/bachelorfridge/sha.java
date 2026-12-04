@@ -21,7 +21,7 @@ final class sha extends pu {
           lt.field_a.bindAsRenderTarget();
           var2.drawOpaque(0, -nd.field_g.field_p);
           lt.field_a.field_u = nd.field_g.field_p;
-          db.b(99);
+          db.restoreRasterState(99);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "sha.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

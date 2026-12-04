@@ -42,16 +42,16 @@ final class OhNoSpecial extends SpecialOrder {
           TileSpriteRevealEffect.a(param3, param4, param1, false, param5);
         } else {
           if (param4 - param1 < DualLinkNode.field_l) {
-            vda.a(param0, param5, param3, param1, (byte) -115, param4);
+            GameConnectionBootstrap.a(param0, param5, param3, param1, (byte) -115, param4);
           } else {
             if (SnowAnimation.field_x < param1 + param4) {
-              vda.a(param0, param5, param3, param1, (byte) -115, param4);
+              GameConnectionBootstrap.a(param0, param5, param3, param1, (byte) -115, param4);
             } else {
               if (param3 - param0 < SpriteTileOperator.field_q) {
-                vda.a(param0, param5, param3, param1, (byte) -115, param4);
+                GameConnectionBootstrap.a(param0, param5, param3, param1, (byte) -115, param4);
               } else {
                 if (param3 + param0 > GreenCreatureParticleBurst.field_n) {
-                  vda.a(param0, param5, param3, param1, (byte) -115, param4);
+                  GameConnectionBootstrap.a(param0, param5, param3, param1, (byte) -115, param4);
                 } else {
                   CartoonExplosionAnimation.fillEllipseInRasterRows(param3, param0, 0, param1, param5, param4);
                 }

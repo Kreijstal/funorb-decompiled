@@ -14,7 +14,7 @@ final class MidiNoteMask extends IntrusiveNode {
 
     final static void a(String param0, String param1, byte param2) {
         try {
-          CachedRasterTextureProvider.a(false, param1, param0, (byte) -68);
+          CachedRasterTextureProvider.startLoginAttempt(false, param1, param0, (byte) -68);
           if (param2 <= 55) {
             MidiNoteMask.releaseStatics((byte) 93);
           }

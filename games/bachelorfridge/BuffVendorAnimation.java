@@ -90,7 +90,7 @@ final class BuffVendorAnimation extends EventAnimation {
         }
     }
 
-    final static byte[] a(String param0, byte param1) {
+    final static byte[] readNamedClientTextResource(String param0, byte param1) {
         RuntimeException var2 = null;
         String var3 = null;
         byte[] stackIn_3_0 = null;

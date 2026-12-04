@@ -31,7 +31,7 @@ final class DirectionalCreatureSpriteReveal extends CreatureOverlayEffect {
           return;
         }
         String var2 = (String) null;
-        DirectionalCreatureSpriteReveal.a(false, (java.applet.Applet) null, (String) null, -36);
+        DirectionalCreatureSpriteReveal.openExternalUrl(false, (java.applet.Applet) null, (String) null, -36);
         field_m = null;
     }
 
@@ -47,7 +47,7 @@ final class DirectionalCreatureSpriteReveal extends CreatureOverlayEffect {
           SoftwareRasterizer.resetClip();
           if (param1 != 25415) {
             var6 = (String) null;
-            DirectionalCreatureSpriteReveal.a(false, (java.applet.Applet) null, (String) null, 115);
+            DirectionalCreatureSpriteReveal.openExternalUrl(false, (java.applet.Applet) null, (String) null, 115);
             return;
           }
           return;
@@ -57,7 +57,7 @@ final class DirectionalCreatureSpriteReveal extends CreatureOverlayEffect {
             if (this.field_o != 2) {
               if (param1 != 25415) {
                 var6Lifetime1 = (String) null;
-                DirectionalCreatureSpriteReveal.a(false, (java.applet.Applet) null, (String) null, 115);
+                DirectionalCreatureSpriteReveal.openExternalUrl(false, (java.applet.Applet) null, (String) null, 115);
                 return;
               }
               return;
@@ -69,7 +69,7 @@ final class DirectionalCreatureSpriteReveal extends CreatureOverlayEffect {
               return;
             }
             var6Lifetime1 = (String) null;
-            DirectionalCreatureSpriteReveal.a(false, (java.applet.Applet) null, (String) null, 115);
+            DirectionalCreatureSpriteReveal.openExternalUrl(false, (java.applet.Applet) null, (String) null, 115);
             return;
           }
           SoftwareRasterizer.setClip(OneSpecial.field_r.field_q + param2 - (1056 - (this.field_g << 3)), param0 - 32, OneSpecial.field_r.field_q + (-128 + param2) + 96, -32 + (param0 + OneSpecial.field_r.field_p));
@@ -79,7 +79,7 @@ final class DirectionalCreatureSpriteReveal extends CreatureOverlayEffect {
             return;
           }
           var6Lifetime1Lifetime1 = (String) null;
-          DirectionalCreatureSpriteReveal.a(false, (java.applet.Applet) null, (String) null, 115);
+          DirectionalCreatureSpriteReveal.openExternalUrl(false, (java.applet.Applet) null, (String) null, 115);
           return;
         }
         SoftwareRasterizer.setClip(-8 + param2, -96 + param0, -(this.field_g << 3) - (-1024 - param2) - 16, MusicPatchEnvelope.field_m.field_p + param0 - 96);
@@ -89,7 +89,7 @@ final class DirectionalCreatureSpriteReveal extends CreatureOverlayEffect {
           return;
         }
         var6Lifetime2 = (String) null;
-        DirectionalCreatureSpriteReveal.a(false, (java.applet.Applet) null, (String) null, 115);
+        DirectionalCreatureSpriteReveal.openExternalUrl(false, (java.applet.Applet) null, (String) null, 115);
     }
 
     DirectionalCreatureSpriteReveal(BattleScreen param0, CreatureActor param1, int param2) {
@@ -102,7 +102,7 @@ final class DirectionalCreatureSpriteReveal extends CreatureOverlayEffect {
         }
     }
 
-    final static void a(String param0, byte param1) {
+    final static void setPendingDisplayName(String param0, byte param1) {
         if (param1 < 51) {
           return;
         }
@@ -113,14 +113,14 @@ final class DirectionalCreatureSpriteReveal extends CreatureOverlayEffect {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean isGameCanvasFocusedOrFullscreen(int param0) {
         if (param0 != -16103) {
           return false;
         }
         return kga.field_c != null ? true : SetMoveSlotCooldownEffect.field_i;
     }
 
-    final static void a(boolean param0, java.applet.Applet param1, String param2, int param3) {
+    final static void openExternalUrl(boolean param0, java.applet.Applet param1, String param2, int param3) {
         try {
           java.net.MalformedURLException var4 = null;
           RuntimeException var4_ref = null;
@@ -137,14 +137,14 @@ final class DirectionalCreatureSpriteReveal extends CreatureOverlayEffect {
             }
             try {
               if (param3 != 38) {
-                DirectionalCreatureSpriteReveal.b(10);
+                DirectionalCreatureSpriteReveal.isGameCanvasFocusedOrFullscreen(10);
               }
               param1.getAppletContext().showDocument(new java.net.URL(param2), "_blank");
               return;
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              SpiltMilkEvent.a(1, "MGR1: " + param2, (Throwable) null);
+              SpiltMilkEvent.reportClientError(1, "MGR1: " + param2, (Throwable) null);
               return;
             }
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {

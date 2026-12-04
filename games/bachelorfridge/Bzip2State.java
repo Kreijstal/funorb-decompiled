@@ -48,9 +48,9 @@ final class Bzip2State {
 
     final static void b(int param0) {
         int var1 = 0;
-        if (bs.field_k < 224) {
-          var1 = bs.field_k % 32;
-          FlyCaptureAnimation.a(param0 ^ -16922, 32 + bs.field_k - var1);
+        if (DelayedGamePacket.field_k < 224) {
+          var1 = DelayedGamePacket.field_k % 32;
+          FlyCaptureAnimation.a(param0 ^ -16922, 32 + DelayedGamePacket.field_k - var1);
         } else {
           FlyCaptureAnimation.a(param0 - 17025, 256);
         }

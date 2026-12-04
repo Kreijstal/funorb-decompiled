@@ -23,7 +23,7 @@ final class CreatureDetailsPanel {
         String stackIn_22_0 = null;
         int stackIn_26_0 = 0;
         String stackIn_32_0 = null;
-        lda stackIn_43_0 = null;
+        InterfaceFrameSprites stackIn_43_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -34,7 +34,7 @@ final class CreatureDetailsPanel {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        lda var9 = null;
+        InterfaceFrameSprites var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
@@ -63,8 +63,8 @@ final class CreatureDetailsPanel {
             var6 = mj.field_h[var3];
             if (BoardChangeAnimation.field_j == 2 &&
               var2 == 1) {
-              if (GasCloudSpecial.field_p.length < mq.field_a.length) {
-                stackIn_16_0 = mq.field_a.length;
+              if (GasCloudSpecial.field_p.length < SmallFoodCategoryIcons.field_a.length) {
+                stackIn_16_0 = SmallFoodCategoryIcons.field_a.length;
               } else {
                 stackIn_16_0 = GasCloudSpecial.field_p.length;
               }
@@ -108,7 +108,7 @@ final class CreatureDetailsPanel {
               var9 = stackIn_43_0;
               var1_int = var1_int + cba.field_d;
               if (var9 != null) {
-                var9.a((um.field_d << 1) + DialogMessagePane.field_D, 28, var8Lifetime1 - CreatureSpriteParticleEmitter.field_k, var1_int, (CreatureSpriteParticleEmitter.field_k << 1) + var7Lifetime1);
+                var9.drawFrame((um.field_d << 1) + DialogMessagePane.field_D, 28, var8Lifetime1 - CreatureSpriteParticleEmitter.field_k, var1_int, (CreatureSpriteParticleEmitter.field_k << 1) + var7Lifetime1);
               }
               var1_int = var1_int + um.field_d;
             }

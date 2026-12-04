@@ -67,7 +67,7 @@ final class FreezerAssetLoader extends pu {
         FisticuffsModeAssets.field_a = FullHealEvent.loadFirstColorSpriteByName("fisticuffs", param1, "basic", (byte) 74);
         DualLinkDeque.field_b = FullHealEvent.loadFirstColorSpriteByName("flingstuff", param1, "basic", (byte) 84);
         FlySpecial.field_p = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "category_icons", param1, -102);
-        mq.field_b = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "category_icons_small", param1, -121);
+        SmallFoodCategoryIcons.field_b = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "category_icons_small", param1, -121);
         AccountRequestField.field_b = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "move_icons");
         CreatureFeedingTutorialLesson.field_l = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "icon_frames");
         hp.field_b = new Sprite[CreatureFeedingTutorialLesson.field_l.length];
@@ -111,7 +111,7 @@ final class FreezerAssetLoader extends pu {
         rea.field_k = FullHealEvent.loadFirstColorSpriteByName("arena_sign_off", param1, "basic", (byte) -100);
         EncodedUsernameCredentials.field_e = FullHealEvent.loadFirstColorSpriteByName("arena_sign_on", param1, "basic", (byte) 116);
         ShoppingBagTutorialLesson.field_n = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "bin");
-        iea.field_a = FullHealEvent.loadFirstColorSpriteByName("bin_shadow", param1, "basic", (byte) 117);
+        FoodBasketItemList.field_a = FullHealEvent.loadFirstColorSpriteByName("bin_shadow", param1, "basic", (byte) 117);
         BattleState.field_u = FullHealEvent.loadFirstColorSpriteByName("bin_shadow2", param1, "basic", (byte) -117);
         ua.field_d = FullHealEvent.loadFirstColorSpriteByName("mould_white", param1, "basic", (byte) 105);
         SauceOfFlameAnimation.field_y = FullHealEvent.loadFirstColorSpriteByName("mould_green", param1, "basic", (byte) 83);

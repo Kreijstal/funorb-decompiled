@@ -225,7 +225,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              SpiltMilkEvent.a(1, (String) null, (Throwable) (var1));
+              SpiltMilkEvent.reportClientError(1, (String) null, (Throwable) (var1));
               this.showErrorPage("crash", (byte) -48);
             }
             this.shutdown(0, true);
@@ -292,7 +292,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8 = decompiledCaughtException;
-              SpiltMilkEvent.a(1, (String) null, var8);
+              SpiltMilkEvent.reportClientError(1, (String) null, var8);
               this.showErrorPage("crash", (byte) -48);
             }
             return;

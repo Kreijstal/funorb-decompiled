@@ -6,7 +6,7 @@ import java.util.*;
 final class DraggableWidgetContainer extends WidgetWrapper {
     static int field_F;
     private int field_C;
-    static lda field_I;
+    static InterfaceFrameSprites field_I;
     private int field_D;
     private boolean field_G;
     static int field_J;

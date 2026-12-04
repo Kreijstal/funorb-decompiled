@@ -103,7 +103,7 @@ final class PasswordValidator extends TextFieldValidator {
             return null;
           }
           var5 = var4;
-          if (InsanoSauceSpecial.a(15, var5)) {
+          if (InsanoSauceSpecial.hasInvalidPasswordLength(15, var5)) {
             stackIn_6_0 = AirstrikeAnimation.field_E;
             return stackIn_6_0;
           }
@@ -132,7 +132,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_25_0 = LinkWidgetRenderer.field_a;
             return stackIn_25_0;
           }
-          if (!db.a(var7, var5, false)) {
+          if (!db.containsTextOrItsReverseIgnoringUnderscores(var7, var5, false)) {
             return AirstrikeAnimation.field_E;
           }
           stackIn_29_0 = BuffVendorEvent.field_s;

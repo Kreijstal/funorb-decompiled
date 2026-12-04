@@ -13,7 +13,7 @@ final class iw {
           return;
         }
         try {
-          iea.a(SoftwareRasterizer.field_c / 2, SoftwareRasterizer.field_i / 2, (byte) -98);
+          FoodBasketItemList.a(SoftwareRasterizer.field_c / 2, SoftwareRasterizer.field_i / 2, (byte) -98);
           StampedeSpecial.a(param3.field_v, param2.field_v, 3, param3.field_B + param3.field_v, param2.field_v + param2.field_B);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "iw.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
@@ -30,9 +30,9 @@ final class iw {
         }
         if (gk.field_a == null) {
           gk.field_a = new int[2 * param2];
-          if (mba.field_a == null ||
-            !(param2 <= mba.field_a.length)) {
-            mba.field_a = new int[param2 * 2];
+          if (CartoonExplosionSprites.field_a == null ||
+            !(param2 <= CartoonExplosionSprites.field_a.length)) {
+            CartoonExplosionSprites.field_a = new int[param2 * 2];
           }
           if (null == BattleResultsTutorialLesson.field_o ||
             !(BattleResultsTutorialLesson.field_o.length >= param2)) {
@@ -116,9 +116,9 @@ final class iw {
           }
         } else {
           if (gk.field_a.length >= param2) {
-            if (mba.field_a == null ||
-              !(param2 <= mba.field_a.length)) {
-              mba.field_a = new int[param2 * 2];
+            if (CartoonExplosionSprites.field_a == null ||
+              !(param2 <= CartoonExplosionSprites.field_a.length)) {
+              CartoonExplosionSprites.field_a = new int[param2 * 2];
             }
             if (null == BattleResultsTutorialLesson.field_o ||
               !(BattleResultsTutorialLesson.field_o.length >= param2)) {
@@ -202,9 +202,9 @@ final class iw {
             }
           } else {
             gk.field_a = new int[2 * param2];
-            if (mba.field_a == null ||
-              !(param2 <= mba.field_a.length)) {
-              mba.field_a = new int[param2 * 2];
+            if (CartoonExplosionSprites.field_a == null ||
+              !(param2 <= CartoonExplosionSprites.field_a.length)) {
+              CartoonExplosionSprites.field_a = new int[param2 * 2];
             }
             if (null == BattleResultsTutorialLesson.field_o ||
               !(BattleResultsTutorialLesson.field_o.length >= param2)) {

@@ -56,7 +56,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 if (!param1) {
                   sa.c(-103);
                 }
-                var4 = lda.field_b;
+                var4 = InterfaceFrameSprites.field_b;
                 this.field_mb = true;
               }
             } else {
@@ -116,7 +116,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (param0 != -7) {
           return;
         }
-        this.showAccountCreationResult(-12331, true, ValidationStatusIcon.createAccountErrorResult(248, (byte) 80, lda.field_b));
+        this.showAccountCreationResult(-12331, true, ValidationStatusIcon.createAccountErrorResult(248, (byte) 80, InterfaceFrameSprites.field_b));
     }
 
     public static void releaseStatics(int param0) {

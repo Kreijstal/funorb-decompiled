@@ -54,7 +54,7 @@ final class kf {
         String var5Lifetime1;
         String var5Lifetime2;
         if (gf.field_k == 9) {
-          if (!eu.a(MissileLaunchTileReveal.field_l, (byte) -126, ArchiveProceduralTextureProvider.field_g, cp.field_d, MartyrDefeatAnimation.field_p)) {
+          if (!eu.canOpenQuickChatOptions(MissileLaunchTileReveal.field_l, (byte) -126, ArchiveProceduralTextureProvider.field_g, cp.field_d, MartyrDefeatAnimation.field_p)) {
             if (gf.field_k == 10) {
               if (var3 == 0) {
                 HomingMissileEvent.d(116);

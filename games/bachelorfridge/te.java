@@ -10,7 +10,7 @@ final class te extends TileEffect {
     static String field_f;
     private int field_h;
 
-    final static void c(byte param0) {
+    final static void closeArchiveAndCacheServices(byte param0) {
         try {
           int var1_int = 0;
           Throwable decompiledCaughtException = null;
@@ -65,7 +65,7 @@ final class te extends TileEffect {
 
     public static void c(int param0) {
         if (param0 != 35) {
-          te.c((byte) -70);
+          te.closeArchiveAndCacheServices((byte) -70);
           field_f = null;
           return;
         }
@@ -144,7 +144,7 @@ final class te extends TileEffect {
 
     final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
-          te.c((byte) 59);
+          te.closeArchiveAndCacheServices((byte) 59);
         }
     }
 

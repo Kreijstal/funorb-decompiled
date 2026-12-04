@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ds extends pu {
+final class ArchiveSocketHandshakeState extends pu {
     static int field_m;
     static BinaryBitmapFont field_l;
     private static String field_z;

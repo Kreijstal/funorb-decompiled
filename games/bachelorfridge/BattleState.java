@@ -2724,7 +2724,7 @@ final class BattleState {
           param0.writeByte(this.field_O, 0);
           var3 = (BattleUpdate) (this.field_U.beginForward((byte) 90));
           while (var3 != null) {
-            nca.a(101, param0, var3);
+            BoardTileShadowSprites.a(101, param0, var3);
             param0.writeInt(var3.field_j, -1615464796);
             var3 = (BattleUpdate) (this.field_U.nextForward(~param1));
           }
@@ -2889,7 +2889,7 @@ final class BattleState {
             }
           }
           if (var3Lifetime3 != 0) {
-            var8.a(new ow(DateInputWidget.field_C, var3Lifetime3), (byte) 93);
+            var8.a(new SetBoardTileTimers(DateInputWidget.field_C, var3Lifetime3), (byte) 93);
           }
         }
         if (this.field_x &&

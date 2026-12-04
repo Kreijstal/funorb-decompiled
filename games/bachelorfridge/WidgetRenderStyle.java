@@ -543,7 +543,7 @@ final class WidgetRenderStyle {
           }
           var5 = (rg) (ModalDialogHost.field_C.beginForward((byte) 90));
           while (var5 != null) {
-            kr.a(93, var5, param0);
+            FoodBasketIconWidget.a(93, var5, param0);
             var5 = (rg) (ModalDialogHost.field_C.nextForward(0));
           }
           return;

@@ -111,7 +111,7 @@ final class FishRainSpecial extends SpecialOrder {
         int stackIn_15_3;
         int stackIn_16_4 = 0;
         RuntimeException decompiledCaughtException = null;
-        kr var2 = null;
+        FoodBasketIconWidget var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
         String var4 = null;
@@ -140,7 +140,7 @@ final class FishRainSpecial extends SpecialOrder {
             TileCaptureFlash.field_g.drawCentred(GasCloudSpecial.field_r, IntrusiveNode.field_a.field_kb + (IntrusiveNode.field_a.field_sb >> 1), 4 + ((IntrusiveNode.field_a.field_p >> 1) + IntrusiveNode.field_a.field_rb), 16777215, -1);
           }
           stackIn_15_0 = TileCaptureFlash.field_g;
-          stackIn_15_1 = ow.field_n;
+          stackIn_15_1 = SetBoardTileTimers.field_n;
           stackIn_15_2 = 530;
           stackIn_15_3 = 446;
           if (!CrossedSineBandsOperator.field_l.field_T) {
@@ -149,15 +149,15 @@ final class FishRainSpecial extends SpecialOrder {
             stackIn_16_4 = 16699649;
           }
           ((BinaryBitmapFont) (Object) stackIn_15_0).drawCentred(stackIn_15_1, stackIn_15_2, stackIn_15_3, stackIn_16_4, -1);
-          WidgetWrapper.field_z.drawCentred(ow.field_n, 530, 446, 16204, -1);
+          WidgetWrapper.field_z.drawCentred(SetBoardTileTimers.field_n, 530, 446, 16204, -1);
           BacteriumHorizontalSlideAnimation.field_q.drawComponentTree(true, param1 + 7766);
           if (null != qg.field_b.children) {
             SoftwareRasterizer.setClip(BacteriumHorizontalSlideAnimation.field_q.field_kb, BacteriumHorizontalSlideAnimation.field_q.field_rb, BacteriumHorizontalSlideAnimation.field_q.field_sb + BacteriumHorizontalSlideAnimation.field_q.field_kb, BacteriumHorizontalSlideAnimation.field_q.field_p + BacteriumHorizontalSlideAnimation.field_q.field_rb);
-            var2 = (kr) (qg.field_b.children.beginForward((byte) 90));
+            var2 = (FoodBasketIconWidget) (qg.field_b.children.beginForward((byte) 90));
             while (var2 != null) {
               TileCaptureFlash.field_g.drawText(Integer.toString(var2.field_yb.field_g), BacteriumHorizontalSlideAnimation.field_q.field_kb - (-var2.field_kb - 28), qg.field_b.field_rb + 32 + (BacteriumHorizontalSlideAnimation.field_q.field_rb + var2.field_rb), 16777215, -1);
               WidgetWrapper.field_z.drawText(Integer.toString(var2.field_yb.field_g), 28 + var2.field_kb + BacteriumHorizontalSlideAnimation.field_q.field_kb, qg.field_b.field_rb + (32 + (var2.field_rb + BacteriumHorizontalSlideAnimation.field_q.field_rb)), 65793, -1);
-              var2 = (kr) (qg.field_b.children.nextForward(0));
+              var2 = (FoodBasketIconWidget) (qg.field_b.children.nextForward(0));
             }
             SoftwareRasterizer.resetClip();
           }

@@ -128,7 +128,7 @@ final class ValidationStatusWidget extends LinkTextWidget {
             }
           }
           var19.drawRotatedAbout(112, 144, var19.field_n << 4, var19.field_o << 4, -this.field_Q << 10, 4096);
-          db.b(120);
+          db.restoreRasterState(120);
           this.field_N.drawAdditive(-(var19.field_n >> 1) + var10, -var19.field_o + var11, 256);
           return;
         }
@@ -165,7 +165,7 @@ final class ValidationStatusWidget extends LinkTextWidget {
           }
         }
         var18.drawRotatedAbout(112, 144, var18.field_n << 4, var18.field_o << 4, -this.field_Q << 10, 4096);
-        db.b(120);
+        db.restoreRasterState(120);
         this.field_N.drawAdditive(-(var18.field_n >> 1) + var10, -var18.field_o + var11, 256);
         return;
     }

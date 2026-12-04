@@ -191,8 +191,8 @@ final class pna extends UiComponent {
           QuickChatCategoryArchive.field_d[3] = BacteriumAnimation.field_h;
           QuickChatCategoryArchive.field_d[1] = oja.field_d;
           tv.field_o = new UiComponent(0L, (UiComponent) null);
-          fja.field_a = new UiComponent(0L, iia.field_m, bs.field_j);
-          oca.field_n = new UiComponent(0L, vda.field_a, tv.field_m);
+          fja.field_a = new UiComponent(0L, iia.field_m, DelayedGamePacket.field_j);
+          oca.field_n = new UiComponent(0L, GameConnectionBootstrap.field_a, tv.field_m);
           LocalizedTextResources.field_m = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), MatchResultBattleUpdate.field_k, MoveEventAnimation.field_y);
           tv.field_o.addChildComponent(-1, fja.field_a);
           if (IntrusiveDeque.field_c) {
@@ -214,7 +214,7 @@ final class pna extends UiComponent {
           ScavengerSpecial.field_q = new UiComponent(0L, DisableAnimation.field_z, DreamsAnimation.field_z);
           SplitSpecial.field_p = new UiComponent(0L, DisableAnimation.field_z, oda.field_a);
           ModalDialog.field_F = new UiComponent(0L, DisableAnimation.field_z, LoginCredentials.field_b);
-          TextLinkRegion.field_l = new UiComponent(0L, vda.field_a, fu.field_s);
+          TextLinkRegion.field_l = new UiComponent(0L, GameConnectionBootstrap.field_a, fu.field_s);
           p.field_n = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), MatchResultBattleUpdate.field_k, MoveEventAnimation.field_y);
           ae.field_a = new UiComponent(0L, TextureShape.field_b, si.field_d.toUpperCase());
           ae.field_a.field_u = IntrusiveDeque.field_c;
@@ -263,8 +263,8 @@ final class pna extends UiComponent {
           ByteStorage.field_f = new UiComponent(0L, (UiComponent) null);
           StampedeSpecial.field_t = new UiComponent(0L, qs.field_m);
           StampedeSpecial.field_t.field_N = 1;
-          FlirtEvent.field_t = new UiComponent(0L, iia.field_m, bs.field_j);
-          DirectionalCreatureParticleSweep.field_q = new UiComponent(0L, vda.field_a, tv.field_m);
+          FlirtEvent.field_t = new UiComponent(0L, iia.field_m, DelayedGamePacket.field_j);
+          DirectionalCreatureParticleSweep.field_q = new UiComponent(0L, GameConnectionBootstrap.field_a, tv.field_m);
           SnowEvent.field_q = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), MatchResultBattleUpdate.field_k, MoveEventAnimation.field_y);
           ByteStorage.field_f.addChildComponent(-1, StampedeSpecial.field_t);
           ByteStorage.field_f.addChildComponent(-1, FlirtEvent.field_t);

@@ -29,7 +29,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             var2_int = 20;
           }
           if (param0 != 20) {
-            NetworkArchiveRequest.i(-118);
+            NetworkArchiveRequest.queueReflectionCheckReplies(-118);
           }
           var8 = new char[var2_int];
           var7 = var8;
@@ -138,7 +138,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
                 var4Lifetime2 = var4Lifetime2 + var2.substring(var3);
               }
               var5 = new java.net.URL(param0.getCodeBase(), var4Lifetime2);
-              param0.getAppletContext().showDocument(ow.a(var5, (byte) -107, param0), "_self");
+              param0.getAppletContext().showDocument(SetBoardTileTimers.applyAppletSessionOverrides(var5, (byte) -107, param0), "_self");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -185,7 +185,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 3) {
-            stackIn_3_0 = lda.field_d;
+            stackIn_3_0 = InterfaceFrameSprites.field_d;
             return stackIn_3_0;
           }
           if (param2 >= -75) {
@@ -284,7 +284,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return;
           }
           if (var2 != 1) {
-            SpiltMilkEvent.a(1, "A1: " + CreatureFeedingTutorialLesson.d((byte) -108), (Throwable) null);
+            SpiltMilkEvent.reportClientError(1, "A1: " + CreatureFeedingTutorialLesson.d((byte) -108), (Throwable) null);
             vc.a((byte) -115);
             return;
           }
@@ -310,7 +310,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static void i(int param0) {
+    final static void queueReflectionCheckReplies(int param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         BitPacketBuffer var1 = null;
@@ -355,7 +355,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         if (param0 == -65) {
           return this.field_v.payload;
         }
-        NetworkArchiveRequest.i(1);
+        NetworkArchiveRequest.queueReflectionCheckReplies(1);
         return this.field_v.payload;
     }
 

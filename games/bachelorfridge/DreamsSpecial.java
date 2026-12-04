@@ -5,7 +5,7 @@ final class DreamsSpecial extends SpecialOrder {
     static int field_p;
     static int field_q;
 
-    final static void a(lda param0, BitmapFont param1, int param2, lda param3, int param4, int param5, int param6, int param7, boolean param8, int param9, int param10, BitmapFont param11, lda param12, int param13, int param14, int param15, int param16, int param17, int param18, int param19, int param20) {
+    final static void a(InterfaceFrameSprites param0, BitmapFont param1, int param2, InterfaceFrameSprites param3, int param4, int param5, int param6, int param7, boolean param8, int param9, int param10, BitmapFont param11, InterfaceFrameSprites param12, int param13, int param14, int param15, int param16, int param17, int param18, int param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -25,7 +25,7 @@ final class DreamsSpecial extends SpecialOrder {
             field_p = -92;
           }
           StampedeSpecial.a(param7, param10, 3, param9, param17);
-          iea.a(param15, param2, (byte) -115);
+          FoodBasketItemList.a(param15, param2, (byte) -115);
           ShieldAnimation.a(param0, param3, param18, param4, param13, (byte) 85);
           ua.a((byte) -50, param5, param6, param12);
           MoveInfoPanel.setListEntryColors(param20, param16, param14, 116);

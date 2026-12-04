@@ -526,8 +526,8 @@ final class FridgeInterface {
               while (var4 != null) {
                 if (var4.containsScreenPoint(gd.field_m, (byte) 116, CreatureProfileDialog.field_p)) {
                   var3_int = 1;
-                  if (kr.field_vb <= 3) {
-                    OneEvent.c(4 + kr.field_vb, -113);
+                  if (FoodBasketIconWidget.field_vb <= 3) {
+                    OneEvent.c(4 + FoodBasketIconWidget.field_vb, -113);
                   }
                 }
                 var4 = (FridgeCreature) (this.field_d.field_c.field_m.nextForward(0));
@@ -540,8 +540,8 @@ final class FridgeInterface {
                 this.field_d.field_c.field_k.updateShopAndFreezer(false);
               }
               if (var3_int == 0 &&
-                !(kr.field_vb <= 3)) {
-                OneEvent.c(-4 + kr.field_vb, -126);
+                !(FoodBasketIconWidget.field_vb <= 3)) {
+                OneEvent.c(-4 + FoodBasketIconWidget.field_vb, -126);
               }
             }
             this.updateFridgeControlsAndDialogs((byte) -85);
@@ -624,7 +624,7 @@ final class FridgeInterface {
               VoronoiNoiseOperator.field_r.draw(param1 + 418, 41);
             }
           }
-          iea.field_a.drawWithOpacity(param1 + 524, 420, 64);
+          FoodBasketItemList.field_a.drawWithOpacity(param1 + 524, 420, 64);
           BattleState.field_u.draw(param1 + 540, 424);
           ShoppingBagTutorialLesson.field_n[5].draw(524 + param1, 300);
           if (this.field_n <= 0) {

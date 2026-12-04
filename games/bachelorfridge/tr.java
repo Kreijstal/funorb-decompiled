@@ -3,7 +3,7 @@
  */
 final class tr {
     final static void a(int param0) {
-        CachedRasterTextureProvider.a(true, BattleResultsTutorialLesson.field_n, UiWidget.field_i, (byte) -68);
+        CachedRasterTextureProvider.startLoginAttempt(true, BattleResultsTutorialLesson.field_n, UiWidget.field_i, (byte) -68);
         int var1 = -114 % ((-65 - param0) / 32);
         UiComponent.field_s = true;
     }

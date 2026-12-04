@@ -1,21 +1,21 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lla extends pu {
+final class FoodBasketInterface extends pu {
     static UiComponent field_l;
 
     public static void clearStaticReferences(byte param0) {
         if (param0 != 0) {
-          lla.clearStaticReferences((byte) 46);
+          FoodBasketInterface.clearStaticReferences((byte) 46);
           field_l = null;
           return;
         }
         field_l = null;
     }
 
-    final static void a(boolean param0, byte param1, int param2) {
+    final static void initializeFoodBasketInterface(boolean param0, byte param1, int param2) {
         int var4 = BachelorFridge.field_y;
-        iea.field_d = new IntrusiveDeque();
+        FoodBasketItemList.field_d = new IntrusiveDeque();
         TimedCreaturePoseAnimation.field_m = mka.a(8698113, 8698113, 8698113, (byte) -125, TileCaptureFlash.field_g, 8698113, 10724259, 8698113);
         TimedCreaturePoseAnimation.field_m.field_N = 1;
         ScoringTileFlash.field_j = mka.a(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16777215, 16700762);
