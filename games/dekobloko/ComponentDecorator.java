@@ -790,7 +790,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
         }
     }
 
-    final static int computeInteger1011(int integerArgument1, byte byteArgument2) {
+    final static int getIntegerBitLength(int integerArgument1, byte byteArgument2) {
         int stackIntegerLocal1 = 0;
         int stackIntegerLocal2 = 0;
         int stackIntegerLocal3 = 0;

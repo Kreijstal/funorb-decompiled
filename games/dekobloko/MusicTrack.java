@@ -71,7 +71,7 @@ final class MusicTrack {
         }
     }
 
-    final static String computeString1662(int integerArgument1) {
+    final static String readSessionCookieValue(int integerArgument1) {
         if (integerArgument1 != -12040) {
           return (String) null;
         }
@@ -100,7 +100,7 @@ final class MusicTrack {
         }
         integerLocal2 = 1;
         if (byteArgument1 != 103) {
-          MusicTrack.computeString1662(-5);
+          MusicTrack.readSessionCookieValue(-5);
         }
         for (integerLocal1 = 0; integerLocal1 < this.rawSoundArrayState0003.length; integerLocal1++) {
           if (this.rawSoundArrayState0003[integerLocal1] == null) {

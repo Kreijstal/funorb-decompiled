@@ -47,7 +47,7 @@ final class UiTextAndColourSupport {
         stringState0183 = null;
     }
 
-    final static int computeInteger0536(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
+    final static int interpolateRgbAndScaleBrightness(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -72,11 +72,11 @@ final class UiTextAndColourSupport {
         return 39;
     }
 
-    final static RgbSprite[] computeRgbSpriteArray0535(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final static RgbSprite[] buildSingleThicknessSolidFrame(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         if (integerArgument4 == 32140) {
           return UiComponent.buildSolidNineSliceFrame(1, -109, integerArgument1, integerArgument3, integerArgument2);
         }
-        UiTextAndColourSupport.computeInteger0536(-57, -94, 1, 10, -127);
+        UiTextAndColourSupport.interpolateRgbAndScaleBrightness(-57, -94, 1, 10, -127);
         return UiComponent.buildSolidNineSliceFrame(1, -109, integerArgument1, integerArgument3, integerArgument2);
     }
 
@@ -150,7 +150,7 @@ final class UiTextAndColourSupport {
 
     final static int computeInteger0533(byte byteArgument1) {
         if (byteArgument1 != -108) {
-          UiTextAndColourSupport.computeInteger0536(29, -113, -26, -55, -110);
+          UiTextAndColourSupport.interpolateRgbAndScaleBrightness(29, -113, -26, -55, -110);
           return LobbyLabelsAndMode.integerState0569;
         }
         return LobbyLabelsAndMode.integerState0569;

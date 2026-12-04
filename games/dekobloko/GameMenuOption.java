@@ -37,7 +37,7 @@ final class GameMenuOption {
         }
     }
 
-    final static void performAction0404(int integerArgument1) {
+    final static void flushReadyReflectionReplies(int integerArgument1) {
         int integerLocal1 = 0;
         RuntimeException caughtExceptionLocal2 = null;
         CipherPacketBuffer cipherPacketBufferLocal3 = null;
@@ -47,18 +47,18 @@ final class GameMenuOption {
         integerLocal6 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           cipherPacketBufferLocal3 = SocketFactory.cipherPacketBufferState0002;
-          while (ProxySocketFactory.computeBoolean1478((byte) -104)) {
+          while (ProxySocketFactory.isFirstReflectionCheckReady((byte) -104)) {
             cipherPacketBufferLocal3.writeCipheredByte(8, -4);
             integerLocal1 = cipherPacketBufferLocal3.position + 1;
             cipherPacketBufferLocal3.position = cipherPacketBufferLocal3.position + 1;
             integerLocal5 = integerLocal1;
-            DebouncedFieldValidator.performAction0086(-32141, cipherPacketBufferLocal3);
+            DebouncedFieldValidator.writeReflectionCheckReply(-32141, cipherPacketBufferLocal3);
             SocketFactory.cipherPacketBufferState0002.writeLengthByte(cipherPacketBufferLocal3.position - integerLocal5, true);
           }
           if (integerArgument1 <= -91) {
             return;
           }
-          GameMenuOption.performAction0404(-123);
+          GameMenuOption.flushReadyReflectionReplies(-123);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
           caughtExceptionLocal2 = caughtParameterLocal7;

@@ -298,7 +298,7 @@ final class ProxySocketFactory extends SocketFactory {
         }
     }
 
-    final static boolean computeBoolean1478(byte byteArgument1) {
+    final static boolean isFirstReflectionCheckReady(byte byteArgument1) {
         int integerLocal1 = 0;
         ReflectionCheckRequest mixedSupport071Local2 = null;
         RuntimeException runtimeExceptionLocal3 = null;

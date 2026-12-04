@@ -1990,7 +1990,7 @@ final class GameMenuPanel {
         if (integerLocal1 == 18 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           if (LoginCredentialPayload.booleanState0049) {
-            MatchOptionsAndSpecialTileArt.performAction1600((byte) -46);
+            MatchOptionsAndSpecialTileArt.requestReturnToLobby((byte) -46);
           }
           if (MultiplayerSessionState.booleanState0042) {
             EmailDomainLabelValidator.performAction0554(false, 0, 11);
@@ -2296,7 +2296,7 @@ final class GameMenuPanel {
         if (integerLocal1 == 18 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           if (LoginCredentialPayload.booleanState0049) {
-            MatchOptionsAndSpecialTileArt.performAction1600((byte) -115);
+            MatchOptionsAndSpecialTileArt.requestReturnToLobby((byte) -115);
           }
           if (MultiplayerSessionState.booleanState0042) {
             EmailDomainLabelValidator.performAction0554(false, 0, 11);

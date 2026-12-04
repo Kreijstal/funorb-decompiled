@@ -319,7 +319,7 @@ final class PlayerNamePrompt extends SceneWidget {
           }
           StrongObjectCacheEntry.initializeLobbyChatInterface(46, resourceArchiveArgument16, booleanArgument11, resourceArchiveArgument4);
           SoundAndChatReportSupport.initializeAbuseReportCategories((byte) 123);
-          LobbyPlayerRow.performAction1612((byte) -27);
+          LobbyPlayerRow.initializeLobbyGameListTabs((byte) -27);
           GameMenuAndAccountSupport.layoutAndDrawLobbyInterface(18);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal34) {

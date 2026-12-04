@@ -2334,7 +2334,7 @@ final class BucketBoard {
           integerLocal28 = integerLocal1;
           objectLocal18 = null;
           if (shapeCache != null) {
-            objectLocal18 = shapeCache.computeReturnedShape1180(false, integerLocal28);
+            objectLocal18 = shapeCache.getReturnedShapeById(false, integerLocal28);
           }
           if (objectLocal18 == null) {
             returnedShapeLocal25 = new ReturnedShape(integerLocal28);
@@ -2343,7 +2343,7 @@ final class BucketBoard {
             this.integerState0445 = this.integerState0445 + 1;
             returnedShapeLocal25.integerState0687 = integerLocal2;
             if (shapeCache != null) {
-              shapeCache.performAction1179(returnedShapeLocal25, 0);
+              shapeCache.cacheReturnedShape(returnedShapeLocal25, 0);
             }
           }
           ((ReturnedShape) (objectLocal18)).width = integerLocal26;

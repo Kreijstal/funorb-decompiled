@@ -60,7 +60,7 @@ final class MultiplayerRankingResponses {
             }
             DebouncedFieldValidator.ensureRankingRowCapacity(2147483647, integerLocal7, integerLocal8);
             for (integerLocal19 = 0; integerLocal19 < integerLocal7; integerLocal19++) {
-              BirthDateTextFields.performAction1274(63, cipherPacketBufferLocal18);
+              BirthDateTextFields.readPackedRankingMetrics(63, cipherPacketBufferLocal18);
               if (integerLocal19 == 0) {
                 mixedSupport020Local6.integerState0119 = IntHashTable.integerState0549;
                 mixedSupport020Local6.integerState0120 = DialogMessagePane.integerState0144;

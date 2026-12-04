@@ -128,9 +128,9 @@ final class WidgetThemeAndTooltipRenderer {
           this.integerState0083 = 15658734;
           this.integerState0085 = 3;
           this.integerState0081 = 3;
-          mixedSupport009Local2.createStateStyle(0, 117).setTextColor(15658734, (byte) 106).setFrameSprites(120, UiTextAndColourSupport.computeRgbSpriteArray0535(7829367, 8947848, 10066329, 32140));
-          mixedSupport009Local2.createStateStyle(1, integerArgument1 ^ 13421780).setFrameSprites(-50, UiTextAndColourSupport.computeRgbSpriteArray0535(13421772, 11184810, 10066329, 32140));
-          mixedSupport009Local2.createStateStyle(3, 101).setFrameSprites(121, UiTextAndColourSupport.computeRgbSpriteArray0535(10066329, 8947848, 7829367, 32140)).setFaintTextHorizontalOffset(-1, 1).setVerticalContentOffset(1, -2147483648);
+          mixedSupport009Local2.createStateStyle(0, 117).setTextColor(15658734, (byte) 106).setFrameSprites(120, UiTextAndColourSupport.buildSingleThicknessSolidFrame(7829367, 8947848, 10066329, 32140));
+          mixedSupport009Local2.createStateStyle(1, integerArgument1 ^ 13421780).setFrameSprites(-50, UiTextAndColourSupport.buildSingleThicknessSolidFrame(13421772, 11184810, 10066329, 32140));
+          mixedSupport009Local2.createStateStyle(3, 101).setFrameSprites(121, UiTextAndColourSupport.buildSingleThicknessSolidFrame(10066329, 8947848, 7829367, 32140)).setFaintTextHorizontalOffset(-1, 1).setVerticalContentOffset(1, -2147483648);
           rgbSpriteArrayLocal3 = new RgbSprite[9];
           renderingSupport008Local4 = new ArgbSprite(32, 32);
           renderingSupport008Local5 = renderingSupport008Local4;
@@ -152,7 +152,7 @@ final class WidgetThemeAndTooltipRenderer {
           discarded$1 = new MarkerSliderPainter(bitmapFontArgument2, 16777215, -1, 125269879, 4473924, 3, 268435455);
           mixedSupport009Local11 = new StatefulWidgetPainter();
           mixedSupport001Local1.copyStyleTo(-12253, mixedSupport009Local11);
-          mixedSupport009Local11.createStateStyle(0, 78).setFrameSprites(integerArgument1 ^ -13421740, UiTextAndColourSupport.computeRgbSpriteArray0535(10066329, 15658734, 7829367, integerArgument1 - 13389632)).setTextColor(1118481, (byte) 106).setTextShadowColor(-83, -1);
+          mixedSupport009Local11.createStateStyle(0, 78).setFrameSprites(integerArgument1 ^ -13421740, UiTextAndColourSupport.buildSingleThicknessSolidFrame(10066329, 15658734, 7829367, integerArgument1 - 13389632)).setTextColor(1118481, (byte) 106).setTextShadowColor(-83, -1);
           mixedSupport009Local11.createStateStyle(4, integerArgument1 ^ 13421812).setPaintBeforeApplying(-16598, true).setFrameSprites(-27, rgbSpriteArrayLocal3);
           this.callbackContract004State0002 = (WidgetRenderer) ((Object) mixedSupport009Local11);
           rgbSpriteArrayLocal12 = new RgbSprite[9];

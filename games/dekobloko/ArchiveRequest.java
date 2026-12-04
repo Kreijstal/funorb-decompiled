@@ -48,7 +48,7 @@ abstract class ArchiveRequest extends DualNode {
             }
             if (AchievementsAndQuickChatState.booleanState0087) {
               ContentTransitionDialog.addLocalChatMessage((String) null, (String) null, (String) (objectLocal5), (byte) 125, 2, 0);
-              ProgressDialog.performAction1393(13);
+              ProgressDialog.closeQuickChatOverlay(13);
             }
           }
           if (null == objectLocal5 &&

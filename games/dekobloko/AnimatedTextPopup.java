@@ -492,7 +492,7 @@ final class AnimatedTextPopup extends HashNode {
     }
 
     final static void performAction0749(byte byteArgument1) {
-        ProxyAuthenticationRequiredException.performAction0332(byteArgument1 - 76, PasswordValidator.stringState0527, LobbyRoomRow.stringState0586, true);
+        ProxyAuthenticationRequiredException.startEmailLoginWithCredentials(byteArgument1 - 76, PasswordValidator.stringState0527, LobbyRoomRow.stringState0586, true);
         DisplayMode.booleanState0025 = true;
         if (byteArgument1 != -51) {
           DisplayNameAndMeshSupport mixedSupport129Local1 = (DisplayNameAndMeshSupport) null;

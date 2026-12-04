@@ -65,7 +65,7 @@ final class MatchOptionsAndSpecialTileArt implements WidgetRenderer {
         }
     }
 
-    final static void performAction1600(byte byteArgument1) {
+    final static void requestReturnToLobby(byte byteArgument1) {
         RegistrationAgreementPane.sendLobbyGameCommand(9, 11, AccountValidationResult.sceneWidgetPart013State0001.getRoomId(102));
         UsernameLoginCredentials.booleanState0227 = true;
         if (byteArgument1 >= -2) {

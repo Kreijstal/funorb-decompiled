@@ -22,11 +22,11 @@ final class ProxyAuthenticationRequiredException extends IOException {
           return;
         }
         String stringLocal1 = (String) null;
-        ProxyAuthenticationRequiredException.performAction0332(-81, (String) null, (String) null, false);
+        ProxyAuthenticationRequiredException.startEmailLoginWithCredentials(-81, (String) null, (String) null, false);
         stringArrayState0004 = null;
     }
 
-    final static void performAction0332(int integerArgument1, String stringArgument2, String stringArgument3, boolean booleanArgument4) {
+    final static void startEmailLoginWithCredentials(int integerArgument1, String stringArgument2, String stringArgument3, boolean booleanArgument4) {
         try {
           TabbedPane.stringState0525 = stringArgument3;
           if (integerArgument1 >= -125) {

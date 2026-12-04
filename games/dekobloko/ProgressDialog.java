@@ -47,11 +47,11 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    public static void performAction1395(byte byteArgument1) {
+    public static void clearLoginAndGameNoticeLabels(byte byteArgument1) {
         stringState0460 = null;
         if (byteArgument1 <= 60) {
           RgbSprite rgbSpriteLocal1 = (RgbSprite) null;
-          ProgressDialog.performAction1390((RgbSprite) null, (RgbSprite) null, (byte) -20);
+          ProgressDialog.applyRainbowSpriteTint((RgbSprite) null, (RgbSprite) null, (byte) -20);
         }
         stringState0461 = null;
     }
@@ -87,7 +87,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static void performAction1390(RgbSprite rgbSpriteArgument1, RgbSprite rgbSpriteArgument2, byte byteArgument3) {
+    final static void applyRainbowSpriteTint(RgbSprite rgbSpriteArgument1, RgbSprite rgbSpriteArgument2, byte byteArgument3) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -120,7 +120,7 @@ final class ProgressDialog extends ResizableModalDialog {
           integerLocal15 = 0;
           if (byteArgument3 > -73) {
             rgbSpriteLocal20 = (RgbSprite) null;
-            ProgressDialog.performAction1390((RgbSprite) null, (RgbSprite) null, (byte) 15);
+            ProgressDialog.applyRainbowSpriteTint((RgbSprite) null, (RgbSprite) null, (byte) 15);
           }
           for (integerLocal1 = 0; integerLocal14 > integerLocal1; integerLocal1++) {
             for (integerLocal2 = 0; integerLocal13 > integerLocal2; integerLocal2++) {
@@ -128,7 +128,7 @@ final class ProgressDialog extends ResizableModalDialog {
               integerLocal17 = integerLocal2 + integerLocal1 + integerLocal16 / 5 + CipherPacketBuffer.integerState0799 & 127;
               floatLocal12 = (float)integerLocal16 / 255.0f;
               floatLocal9 = (float)integerLocal17 / 128.0f;
-              integerLocal18 = VerticalScrollPane.computeInteger1120(floatLocal9, floatLocal12, false, floatLocal11);
+              integerLocal18 = VerticalScrollPane.convertHsvToRgb(floatLocal9, floatLocal12, false, floatLocal11);
               integerArrayLocal22[integerLocal15] = integerLocal18;
               integerLocal15++;
             }
@@ -154,7 +154,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static void performAction1389(int integerArgument1, PlatformService platformServiceArgument2, int integerArgument3, PacketBuffer packetBufferArgument4) {
+    final static void readReflectionCheckRequest(int integerArgument1, PlatformService platformServiceArgument2, int integerArgument3, PacketBuffer packetBufferArgument4) {
         try {
           int integerLocal1 = 0;
           int integerLocal2 = 0;
@@ -326,7 +326,7 @@ final class ProgressDialog extends ResizableModalDialog {
             }
           }
           if (integerArgument3 != 4210752) {
-            ProgressDialog.performAction1393(68);
+            ProgressDialog.closeQuickChatOverlay(68);
           }
           this.uiComponentPart027State0002.integerState0680 = (int)(floatArgument2 / 100.0f * 65536.0f);
           this.stringState0459 = stringArgument4;
@@ -357,7 +357,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static void performAction1393(int integerArgument1) {
+    final static void closeQuickChatOverlay(int integerArgument1) {
         if (AchievementsAndQuickChatState.booleanState0087) {
           PlayerContextMenu.setQuickChatOverlayOpen(false);
         }

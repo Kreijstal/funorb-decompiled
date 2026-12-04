@@ -22,7 +22,7 @@ final class VerticalScrollPane extends SceneWidget {
         stringState0368 = null;
     }
 
-    final static int computeInteger1120(float floatArgument1, float floatArgument2, boolean booleanArgument3, float floatArgument4) {
+    final static int convertHsvToRgb(float floatArgument1, float floatArgument2, boolean booleanArgument3, float floatArgument4) {
         float floatLocal1;
         float floatLocal2;
         float floatLocal3;

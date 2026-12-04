@@ -14,7 +14,7 @@ final class DisplayMode {
     static LobbySocialTabs mixedSupport006State0001;
     static String stringState0106;
 
-    final static boolean computeBoolean0339(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final static boolean handleChatComposerCommandKey(int integerArgument1, int integerArgument2, int integerArgument3) {
         if (integerArgument3 != 6774) {
           stringState0104 = (String) null;
         }

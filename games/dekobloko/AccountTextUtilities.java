@@ -126,7 +126,7 @@ final class AccountTextUtilities {
           if (byteArgument1 != -109) {
             AccountTextUtilities.clearStaticReferences((byte) -7);
           }
-          ProxyAuthenticationRequiredException.performAction0332(-127, stringArgument2, stringArgument3, false);
+          ProxyAuthenticationRequiredException.startEmailLoginWithCredentials(-127, stringArgument2, stringArgument3, false);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "da.A(" + byteArgument1 + ',' + (stringArgument2 != null ? "{...}" : "null") + ',' + (stringArgument3 != null ? "{...}" : "null") + ')');
         }
@@ -273,7 +273,7 @@ final class AccountTextUtilities {
     }
 
     final static void performAction0329(boolean booleanArgument1, boolean booleanArgument2) {
-        LoginPanel.performAction0629(booleanArgument2, -95);
+        LoginPanel.drawChatOverlayPanel(booleanArgument2, -95);
         if (booleanArgument1) {
           return;
         }

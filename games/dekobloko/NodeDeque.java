@@ -131,7 +131,7 @@ final class NodeDeque {
         }
     }
 
-    final static void performAction1737(boolean booleanArgument1) {
+    final static void resetClientFrameTiming(boolean booleanArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         RgbSprite rgbSpriteLocal3 = null;
@@ -193,7 +193,7 @@ final class NodeDeque {
         RuntimeException caughtExceptionLocal8 = null;
         try {
           if (integerArgument2 != 32169) {
-            NodeDeque.computeMixedSupport106Array1746(-16);
+            NodeDeque.listQuickChatParameterKinds(-16);
           }
           rgbSpriteArrayLocal3 = new RgbSprite[9];
           rgbSpriteArrayLocal1 = rgbSpriteArrayLocal3;
@@ -330,9 +330,9 @@ final class NodeDeque {
         this.hashNodeState0009.previous = this.hashNodeState0009;
     }
 
-    final static QuickChatParameterKind[] computeMixedSupport106Array1746(int integerArgument1) {
+    final static QuickChatParameterKind[] listQuickChatParameterKinds(int integerArgument1) {
         if (integerArgument1 != -23521) {
-          NodeDeque.performAction1737(false);
+          NodeDeque.resetClientFrameTiming(false);
         }
         return new QuickChatParameterKind[]{BufferedFile.mixedSupport106State0005, AccountValidationRequest.mixedSupport106State0011, FrameTimer.mixedSupport106State0004, AccountFormSupport.mixedSupport106State0002, MultiplayerRankingResponses.mixedSupport106State0012, ReturnedShapeCache.mixedSupport106State0007, SecondaryNodeHashTable.mixedSupport106State0006, GameplayControls.mixedSupport106State0013, ChatFilterAndMembershipState.mixedSupport106State0010, MouseInput.mixedSupport106State0014, LabeledWidgetContainer.mixedSupport106State0001, QuickChatParameterKind.mixedSupport106State0008, ReturnedShape.mixedSupport106State0009, LoginCredentialKind.mixedSupport106State0003};
     }

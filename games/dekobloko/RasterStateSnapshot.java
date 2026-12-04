@@ -34,7 +34,7 @@ final class RasterStateSnapshot extends HashNode {
     public static void performAction1787(int integerArgument1) {
         stringState0607 = null;
         if (integerArgument1 != 2) {
-          RasterStateSnapshot.performAction1788(64, -36, -122);
+          RasterStateSnapshot.sortPackedDrawEntriesByDepth(64, -36, -122);
           rgbSpriteState0071 = null;
           return;
         }
@@ -80,7 +80,7 @@ final class RasterStateSnapshot extends HashNode {
         }
     }
 
-    final static void performAction1788(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final static void sortPackedDrawEntriesByDepth(int integerArgument1, int integerArgument2, int integerArgument3) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -124,8 +124,8 @@ final class RasterStateSnapshot extends HashNode {
           AppletNavigationContext.integerArrayState0052[integerLocal2 + 2] = integerLocal5;
           AppletNavigationContext.integerArrayState0052[integerLocal2 + 3] = integerLocal6;
           AppletNavigationContext.integerArrayState0052[4 + integerLocal2] = integerLocal7;
-          RasterStateSnapshot.performAction1788(integerLocal2, integerArgument2, integerArgument3);
-          RasterStateSnapshot.performAction1788(integerArgument1, 5 + integerLocal2, integerArgument3 + 0);
+          RasterStateSnapshot.sortPackedDrawEntriesByDepth(integerLocal2, integerArgument2, integerArgument3);
+          RasterStateSnapshot.sortPackedDrawEntriesByDepth(integerArgument1, 5 + integerLocal2, integerArgument3 + 0);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal12) {
           caughtExceptionLocal10 = caughtParameterLocal12;

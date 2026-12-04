@@ -58,7 +58,7 @@ final class ReturnedShape {
               cipherPacketBufferArgument2.readBits(12, (byte) 108);
               clientExceptionArrayLocal5[integerLocal1] = clientExceptionLocal7;
             } else {
-              integerLocal6 = cipherPacketBufferArgument2.readBits(ComponentDecorator.computeInteger1011(integerLocal1 - 1, (byte) 49), (byte) 118);
+              integerLocal6 = cipherPacketBufferArgument2.readBits(ComponentDecorator.getIntegerBitLength(integerLocal1 - 1, (byte) 49), (byte) 118);
               clientExceptionArrayLocal5[integerLocal1] = clientExceptionArrayLocal5[integerLocal6];
             }
           }

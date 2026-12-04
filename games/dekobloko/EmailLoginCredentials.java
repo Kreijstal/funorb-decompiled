@@ -45,7 +45,7 @@ final class EmailLoginCredentials extends LoginCredentialPayload {
           rgbSpriteArrayLocal3[integerLocal1] = rgbSpriteArrayLocal3[0];
         }
         if (integerArgument3 != -3932) {
-          EmailLoginCredentials.performAction1141((byte) 72);
+          EmailLoginCredentials.clearLobbyLookupAndArtwork((byte) 72);
         }
         rgbSpriteArrayLocal4[4] = QuickChatPhraseArchive.createSolidColorSquare((byte) -122, 64, integerArgument2);
         return rgbSpriteArrayLocal4;
@@ -97,7 +97,7 @@ final class EmailLoginCredentials extends LoginCredentialPayload {
         }
     }
 
-    public static void performAction1141(byte byteArgument1) {
+    public static void clearLobbyLookupAndArtwork(byte byteArgument1) {
         secondaryNodeHashTableState0004 = null;
         rgbSpriteArrayArrayArrayState0001 = (RgbSprite[][][]) null;
         stringState0376 = null;
@@ -114,7 +114,7 @@ final class EmailLoginCredentials extends LoginCredentialPayload {
           LoginResponseAndMatchAssets.rgbSpriteState0042.drawAdditive(integerArgument1, integerArgument4, integerArgument3 >> 2);
         }
         if (integerArgument2 != -299374302) {
-          EmailLoginCredentials.performAction1141((byte) 0);
+          EmailLoginCredentials.clearLobbyLookupAndArtwork((byte) 0);
         }
     }
 

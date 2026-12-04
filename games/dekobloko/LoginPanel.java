@@ -632,7 +632,7 @@ final class LoginPanel extends ComponentContainer implements TextFieldListener, 
         }
     }
 
-    final static void performAction0629(boolean booleanArgument1, int integerArgument2) {
+    final static void drawChatOverlayPanel(boolean booleanArgument1, int integerArgument2) {
         AccountRegistrationPanel.sceneWidgetState0116.drawWidgetInFullRaster(1141039778, booleanArgument1);
         if (integerArgument2 > -73) {
           stringState0224 = (String) null;

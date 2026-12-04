@@ -327,7 +327,7 @@ final class GameplayControls {
         }
     }
 
-    final static String computeString1751(String stringArgument1, int integerArgument2, boolean booleanArgument3) {
+    final static String getLobbyRoomStatusMessage(String stringArgument1, int integerArgument2, boolean booleanArgument3) {
         RuntimeException runtimeExceptionLocal1 = null;
         String stackStringLocal2 = null;
         String stackStringLocal3 = null;

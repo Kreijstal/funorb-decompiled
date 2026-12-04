@@ -42,7 +42,7 @@ final class LobbyPanelTransitions {
                   } else {
                     if (CheckboxWidget.integerState0149 > GuestPlayConfirmationForm.integerState0437) {
                       if (GuestPlayConfirmationForm.integerState0437 == 0) {
-                        LobbyPlayerRow.performAction1612((byte) -40);
+                        LobbyPlayerRow.initializeLobbyGameListTabs((byte) -40);
                       }
                       GuestPlayConfirmationForm.integerState0437 = GuestPlayConfirmationForm.integerState0437 + 1;
                     }

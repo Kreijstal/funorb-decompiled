@@ -17,7 +17,7 @@ final class PcmResampler {
         QuickChatParameterKind[] mixedSupport106ArrayLocal5;
         integerLocal4 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         integerLocal3 = -128 / ((integerArgument1 + 53) / 58);
-        mixedSupport106ArrayLocal5 = NodeDeque.computeMixedSupport106Array1746(-23521);
+        mixedSupport106ArrayLocal5 = NodeDeque.listQuickChatParameterKinds(-23521);
         mixedSupport106ArrayLocal2 = mixedSupport106ArrayLocal5;
         for (integerLocal1 = 0; integerLocal1 < mixedSupport106ArrayLocal5.length; integerLocal1++) {
           if (mixedSupport106ArrayLocal5[integerLocal1].integerState0671 == integerArgument2) {

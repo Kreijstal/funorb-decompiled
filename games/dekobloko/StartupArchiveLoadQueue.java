@@ -199,7 +199,7 @@ final class StartupArchiveLoadQueue {
           }
           PlayerMenuAndTooltipSupport.createPlayerContextMenuWithIntegerArgument(stackStringLocal1, (int[]) (stackObjectLocal2), stackIntegerLocal3, (VerticalScrollPane) (stackObjectLocal4), stackSceneWidgetLocal5, stackStringLocal6, stackLongLocal7, stackIntegerLocal8, stackIntegerLocal9);
           if (0 == mixedSupport056Argument1.integerState0290 &&
-            !Js5ArchiveManager.computeBoolean1100(-18163) &&
+            !Js5ArchiveManager.isDefaultChatTargetSelected(-18163) &&
             AccountValidationResult.sceneWidgetPart013State0001 == null &&
             null == ValidationStatusIcon.sceneWidgetPart013State0002) {
             if (!PacketBuffer.booleanState0228) {
@@ -212,7 +212,7 @@ final class StartupArchiveLoadQueue {
             mixedSupport099Local19.sceneWidgetPart002State0002.addTextAction(stringLocal20, 20, 91);
           }
           if (mixedSupport056Argument1.integerState0290 == 1 &&
-            !Js5ArchiveManager.computeBoolean1100(-18163) &&
+            !Js5ArchiveManager.isDefaultChatTargetSelected(-18163) &&
             null != AccountValidationResult.sceneWidgetPart013State0001 &&
             mixedSupport056Argument1.integerState0287 == AccountValidationResult.sceneWidgetPart013State0001.getRoomId(125)) {
             if (!PacketBuffer.booleanState0228) {

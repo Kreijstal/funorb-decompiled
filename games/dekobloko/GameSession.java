@@ -2241,7 +2241,7 @@ final class GameSession {
                 return true;
               }
             }
-            this.returnedShapeCache.performAction1178(mixedSupport142Local16.returnedShapeState0001, (byte) 69);
+            this.returnedShapeCache.removeCachedReturnedShape(mixedSupport142Local16.returnedShapeState0001, (byte) 69);
             stackBucketBoardLocal2 = bucketBoardLocal15;
             stackIntegerLocal3 = 3;
             stackIntegerLocal4 = mixedSupport142Local16.integerState0881;
@@ -4897,7 +4897,7 @@ final class GameSession {
               }
             }
           }
-          RasterStateSnapshot.performAction1788(PasswordValidator.integerState0774, 0, -32186);
+          RasterStateSnapshot.sortPackedDrawEntriesByDepth(PasswordValidator.integerState0774, 0, -32186);
           integerLocal43 = CipherPacketBuffer.integerState0799;
           doubleLocal45 = 0.04908738521234052 * (double)(127 & integerLocal43) + 29.45243112740431;
           doubleLocal49 = Math.sin(doubleLocal45);

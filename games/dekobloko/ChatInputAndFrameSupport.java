@@ -14,7 +14,7 @@ final class ChatInputAndFrameSupport {
         if (AchievementsAndQuickChatState.booleanState0087) {
           return ConfirmedEmailAvailabilityValidator.computeBoolean1614(integerArgument1, 102, integerArgument4);
         }
-        if (DisplayMode.computeBoolean0339(integerArgument4, integerArgument1, 6774)) {
+        if (DisplayMode.handleChatComposerCommandKey(integerArgument4, integerArgument1, 6774)) {
           return true;
         }
         if (!PacketBuffer.booleanState0228) {

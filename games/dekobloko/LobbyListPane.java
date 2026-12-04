@@ -116,7 +116,7 @@ final class LobbyListPane extends SceneWidget {
     final static void performAction1468(byte byteArgument1) {
         WidgetStateStyle.performAction1548(false);
         if (null != AchievementsAndQuickChatState.canvasState0001) {
-          LobbyPlayerRow.performAction1609(false, AchievementsAndQuickChatState.canvasState0001);
+          LobbyPlayerRow.detachCanvasKeyboardMouseAndWheelInput(false, AchievementsAndQuickChatState.canvasState0001);
         }
         SoftwareFramebuffer.clearKeyboardHandlerReference(90);
         ReturnedShape.releaseMouseInputHandler((byte) 0);

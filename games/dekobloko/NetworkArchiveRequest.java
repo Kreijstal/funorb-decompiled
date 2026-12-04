@@ -32,7 +32,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         rgbSpriteState0043 = null;
         stringState0428 = null;
         if (byteArgument1 < 78) {
-          NetworkArchiveRequest.computeInteger1250(-100);
+          NetworkArchiveRequest.getClientDialogContentHeight(-100);
         }
     }
 
@@ -46,11 +46,11 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         if (byteArgument1 > 65) {
           return this.packetBufferState0007.payload;
         }
-        NetworkArchiveRequest.computeInteger1250(9);
+        NetworkArchiveRequest.getClientDialogContentHeight(9);
         return this.packetBufferState0007.payload;
     }
 
-    final static int computeInteger1250(int integerArgument1) {
+    final static int getClientDialogContentHeight(int integerArgument1) {
         int integerLocal1 = -62 % ((integerArgument1 - 81) / 40);
         return QuickChatCategory.integerState0018;
     }
@@ -103,7 +103,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         MultiplayerRankingResponses.integerState0819 = integerArgument3;
         BufferedSocket.integerState0661 = integerArgument2;
         if (integerArgument1 != 31004) {
-          NetworkArchiveRequest.computeInteger1250(-44);
+          NetworkArchiveRequest.getClientDialogContentHeight(-44);
         }
     }
 

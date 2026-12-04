@@ -11,11 +11,11 @@ final class LoginCredentialKind {
 
     final static void performAction0583(boolean booleanArgument1) {
         if (StartupScreenshotAndLobbySupport.integerState0269 == 10) {
-          Js5ArchiveManager.performAction1102(-5);
+          Js5ArchiveManager.resetForAccountLoginPrompt(-5);
           StartupScreenshotAndLobbySupport.integerState0269 = 11;
         } else {
           if (!FunOrbClient.computeBoolean0115((byte) -124)) {
-            Js5ArchiveManager.performAction1102(-5);
+            Js5ArchiveManager.resetForAccountLoginPrompt(-5);
             StartupScreenshotAndLobbySupport.integerState0269 = 11;
           }
         }

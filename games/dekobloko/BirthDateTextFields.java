@@ -132,7 +132,7 @@ final class BirthDateTextFields extends BirthDateInput {
         }
     }
 
-    final static void performAction1274(int integerArgument1, PacketBuffer packetBufferArgument2) {
+    final static void readPackedRankingMetrics(int integerArgument1, PacketBuffer packetBufferArgument2) {
         int integerLocal1 = 0;
         int integerLocal2;
         int integerLocal3;

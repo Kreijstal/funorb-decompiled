@@ -144,7 +144,7 @@ final class Js5ArchiveManager {
         }
     }
 
-    final static void performAction1102(int integerArgument1) {
+    final static void resetForAccountLoginPrompt(int integerArgument1) {
         AccountCreationResultPanel.resetAccountFlowState(114);
         if (integerArgument1 != -5) {
           byteArrayState0017 = (byte[]) null;
@@ -166,7 +166,7 @@ final class Js5ArchiveManager {
         this(networkSupport003Argument1, cacheWorkQueueArgument2, (java.math.BigInteger) null, (java.math.BigInteger) null);
     }
 
-    final static boolean computeBoolean1100(int integerArgument1) {
+    final static boolean isDefaultChatTargetSelected(int integerArgument1) {
         if (integerArgument1 != -18163) {
           return true;
         }
@@ -179,9 +179,9 @@ final class Js5ArchiveManager {
         return true;
     }
 
-    final static int computeInteger1099(byte byteArgument1) {
+    final static int getTicksSinceMouseInput(byte byteArgument1) {
         if (byteArgument1 != -40) {
-          Js5ArchiveManager.computeBoolean1100(-2);
+          Js5ArchiveManager.isDefaultChatTargetSelected(-2);
         }
         return PlayerContextMenu.integerState0579;
     }
@@ -211,7 +211,7 @@ final class Js5ArchiveManager {
         }
     }
 
-    final static void performAction1101(int integerArgument1) {
+    final static void readQuickChatOnlyLobbyFlag(int integerArgument1) {
         RasterStateSnapshot.booleanState0221 = false;
         PacketBuffer.booleanState0228 = 0 == LabeledWidgetContainer.cipherPacketBufferState0001.readUnsignedByte((byte) -96) ? true : false;
         if (integerArgument1 != 27721) {

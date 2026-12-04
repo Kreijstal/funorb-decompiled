@@ -128,7 +128,7 @@ final class LobbyPlayerRow extends SceneWidget {
         return !this.isSecondaryLinked((byte) -68) ? true : false;
     }
 
-    final static void performAction1609(boolean booleanArgument1, java.awt.Canvas canvasArgument2) {
+    final static void detachCanvasKeyboardMouseAndWheelInput(boolean booleanArgument1, java.awt.Canvas canvasArgument2) {
         ReturnedShape.detachKeyboardListeners(12, (java.awt.Component) ((Object) canvasArgument2));
         if (booleanArgument1) {
           return;
@@ -152,7 +152,7 @@ final class LobbyPlayerRow extends SceneWidget {
         stringState0531 = null;
     }
 
-    final static void performAction1612(byte byteArgument1) {
+    final static void initializeLobbyGameListTabs(byte byteArgument1) {
         if (byteArgument1 > -22) {
           return;
         }

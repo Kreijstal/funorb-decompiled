@@ -18,7 +18,7 @@ final class ReturnedShapeCache {
         return integerLocal1 + (integerArgument3 + (integerArgument3 >>> 31)) % integerArgument1;
     }
 
-    private final void performAction1175(byte byteArgument1) {
+    private final void growReturnedShapeCache(byte byteArgument1) {
         int integerLocal1 = 0;
         ReturnedShape[] returnedShapeArrayLocal2;
         ReturnedShape returnedShapeLocal3;
@@ -39,7 +39,7 @@ final class ReturnedShapeCache {
         this.returnedShapeArrayState0002 = returnedShapeArrayLocal2;
     }
 
-    final ReturnedShape computeReturnedShape1181(boolean booleanArgument1, boolean booleanArgument2, CipherPacketBuffer cipherPacketBufferArgument3) {
+    final ReturnedShape readPackedReturnedShape(boolean booleanArgument1, boolean booleanArgument2, CipherPacketBuffer cipherPacketBufferArgument3) {
         int integerLocal1 = 0;
         ReturnedShape stackReturnedShapeLocal2 = null;
         ReturnedShape stackReturnedShapeLocal3 = null;
@@ -70,7 +70,7 @@ final class ReturnedShapeCache {
           }
           while (booleanArgument2) {
             if (this.returnedShapeArrayState0002[integerLocal8 % this.returnedShapeArrayState0002.length] != null) {
-              this.performAction1175((byte) 115);
+              this.growReturnedShapeCache((byte) 115);
               continue;
             }
             break;
@@ -103,12 +103,12 @@ final class ReturnedShapeCache {
         }
     }
 
-    final ReturnedShape computeReturnedShape1180(boolean booleanArgument1, int integerArgument2) {
+    final ReturnedShape getReturnedShapeById(boolean booleanArgument1, int integerArgument2) {
         ReturnedShape returnedShapeLocal1 = null;
         ReturnedShape returnedShapeLocal2;
         if (booleanArgument1) {
           ReturnedShape returnedShapeLocal3 = (ReturnedShape) null;
-          this.performAction1178((ReturnedShape) null, (byte) -73);
+          this.removeCachedReturnedShape((ReturnedShape) null, (byte) -73);
           returnedShapeLocal1 = this.returnedShapeArrayState0002[integerArgument2 % this.returnedShapeArrayState0002.length];
           if (returnedShapeLocal1 == null) {
             return null;
@@ -128,7 +128,7 @@ final class ReturnedShapeCache {
         return null;
     }
 
-    final void performAction1178(ReturnedShape returnedShapeArgument1, byte byteArgument2) {
+    final void removeCachedReturnedShape(ReturnedShape returnedShapeArgument1, byte byteArgument2) {
         int integerLocal1 = returnedShapeArgument1.integerState0688;
         if (returnedShapeArgument1 != this.returnedShapeArrayState0002[integerLocal1 % this.returnedShapeArrayState0002.length]) {
           throw new IllegalArgumentException();
@@ -158,7 +158,7 @@ final class ReturnedShapeCache {
         stringState0385 = (String) null;
     }
 
-    final void performAction1179(ReturnedShape returnedShapeArgument1, int integerArgument2) {
+    final void cacheReturnedShape(ReturnedShape returnedShapeArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
@@ -168,7 +168,7 @@ final class ReturnedShapeCache {
             throw new IllegalArgumentException();
           }
           while (null != this.returnedShapeArrayState0002[integerLocal1 % this.returnedShapeArrayState0002.length]) {
-            this.performAction1175((byte) 116);
+            this.growReturnedShapeCache((byte) 116);
           }
           if (integerArgument2 != 0) {
             ReturnedShapeCache.nonnegativeRemainder(93, 98, -46);

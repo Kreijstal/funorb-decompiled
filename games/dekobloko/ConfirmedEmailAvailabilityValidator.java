@@ -14,7 +14,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
 
     final static boolean computeBoolean1614(int integerArgument1, int integerArgument2, int integerArgument3) {
         if (13 == KeyboardEventState.integerState0931) {
-          ProgressDialog.performAction1393(integerArgument2 - 89);
+          ProgressDialog.closeQuickChatOverlay(integerArgument2 - 89);
           return true;
         }
         if (KeyboardEventState.integerState0931 == integerArgument2) {

@@ -146,7 +146,7 @@ final class PopupActionMenu extends SceneWidget {
         if (QuickChatMenu.integerState0328 != 0 &&
           integerLocal1 == 0) {
           booleanArgument2 = false;
-          ProgressDialog.performAction1393(13);
+          ProgressDialog.closeQuickChatOverlay(13);
         }
         if (booleanArgument2) {
           AbuseReportPanel.sceneWidgetPart005State0002.updateQuickChatClicks(integerArgument4, integerArgument1, -115);

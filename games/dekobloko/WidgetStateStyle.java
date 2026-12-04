@@ -535,7 +535,7 @@ final class WidgetStateStyle {
         if (MultiplayerRankingTable.fullscreenCanvasState0001 == null) {
           return;
         }
-        LobbyPlayerRow.performAction1609(booleanArgument1, MultiplayerRankingTable.fullscreenCanvasState0001);
+        LobbyPlayerRow.detachCanvasKeyboardMouseAndWheelInput(booleanArgument1, MultiplayerRankingTable.fullscreenCanvasState0001);
         MultiplayerRankingTable.fullscreenCanvasState0001.exitFullscreen(GzipDecompressor.platformServiceState0003, 115);
         MultiplayerRankingTable.fullscreenCanvasState0001 = null;
         if (null != AccountAndLobbyLabels.displayModeControllerState0001) {
