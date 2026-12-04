@@ -27,7 +27,7 @@ final class StartupUiState {
         int var1;
         boolean stackIn_4_0 = false;
         var1 = -84 / ((-37 - param0) / 38);
-        stackIn_4_0 = (hp.field_s >= 10) && (FirstCrystalCountStep.field_j >= 13);
+        stackIn_4_0 = (HighScoreSubmission.field_s >= 10) && (FirstCrystalCountStep.field_j >= 13);
         return stackIn_4_0;
     }
 

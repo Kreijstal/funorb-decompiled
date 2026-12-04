@@ -28,7 +28,7 @@ final class LevelLostScene extends AnimatedResultScene {
           if (param0 != -13405) {
             field_m = false;
           }
-          lc.field_c = ValidationStatusWidget.field_P;
+          AccountCreationAndBoardSupport.field_c = ValidationStatusWidget.field_P;
           if (param2 == 255) {
             stackIn_13_0 = !(MirrorTile.field_n >= 13);
             BombTallyStep.field_i = oe.createAccountSuccessResult(stackIn_13_0, (byte) 119);
@@ -100,7 +100,7 @@ final class LevelLostScene extends AnimatedResultScene {
         String[] var3 = null;
         String[] var4 = null;
         String[] var5 = null;
-        dg.setTargetFrameRate(false, 60);
+        Cp1252AndClientTiming.setTargetFrameRate(false, 60);
         TextLayout.field_d.playSampleWithPan(RankingTableRequest.field_k, 100, 128 * StrongCacheEntry.field_r, 8192);
         if (SecondCrystalRevealStep.field_g == 1) {
           var3 = new String[]{"     @   @@@ @ @ @@@ @       ", "     @   @   @ @ @   @       ", "     @   @   @ @ @   @       ", "     @   @@  @ @ @@  @       ", "     @   @    @  @   @       ", "     @   @    @  @   @       ", "     @@@ @@@  @  @@@ @@@     ", "                             ", "@ @ @@ @@@ @  @@@ @@@ @@ @  @", "@ @ @  @ @ @  @ @ @ @ @  @@ @", "@ @ @  @ @ @  @ @ @ @ @  @@ @", "@ @ @@ @@  @  @ @ @@  @@ @ @@", " @  @  @ @ @  @ @ @ @ @  @ @@", " @  @  @ @ @  @ @ @ @ @  @  @", " @  @@ @ @ @@ @@@ @ @ @@ @  @"};

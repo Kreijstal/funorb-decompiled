@@ -35,19 +35,19 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
     }
 
     final static AccountServiceResult pollAccountCreationResult(byte param0) {
-        if (lc.field_c == SocketConnector.field_e) {
+        if (AccountCreationAndBoardSupport.field_c == SocketConnector.field_e) {
           throw new IllegalStateException();
         }
         if (param0 != 93) {
           DialogMessagePane.clearStaticReferences((byte) -51);
-          if (lc.field_c == ValidationStatusWidget.field_P) {
-            lc.field_c = SocketConnector.field_e;
+          if (AccountCreationAndBoardSupport.field_c == ValidationStatusWidget.field_P) {
+            AccountCreationAndBoardSupport.field_c = SocketConnector.field_e;
             return BombTallyStep.field_i;
           }
           return null;
         }
-        if (lc.field_c == ValidationStatusWidget.field_P) {
-          lc.field_c = SocketConnector.field_e;
+        if (AccountCreationAndBoardSupport.field_c == ValidationStatusWidget.field_P) {
+          AccountCreationAndBoardSupport.field_c = SocketConnector.field_e;
           return BombTallyStep.field_i;
         }
         return null;

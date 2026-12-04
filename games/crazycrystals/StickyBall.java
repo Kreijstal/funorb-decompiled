@@ -20,7 +20,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           return RichTextWidget.field_C;
         }
         if (this.field_t < param0) {
-          return qi.field_a;
+          return StickyBallUpIndicator.field_a;
         }
         if (this.field_C > 0) {
           return BombClearingBonus.field_j;

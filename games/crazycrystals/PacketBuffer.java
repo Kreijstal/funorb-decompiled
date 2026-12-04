@@ -560,7 +560,7 @@ class PacketBuffer extends IntrusiveNode {
         RuntimeException var5 = null;
         var7 = CrazyCrystals.field_B;
         try {
-          var8 = SpiderRevealStep.a(param4, (byte) -53);
+          var8 = SpiderRevealStep.wrapTextAndNormalizeLineBreaks(param4, (byte) -53);
           var9 = var8;
           if (param3 != -83) {
             stackIn_3_0 = (TileInspectionEntry) null;

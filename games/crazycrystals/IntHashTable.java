@@ -130,7 +130,7 @@ final class IntHashTable {
           var2_int = param1.length();
           var3 = 0;
           for (var4 = 0; var4 < var2_int; var4++) {
-            var3 = dg.encodeCp1252Character(param1.charAt(var4), 17176) - var3 + (var3 << 5);
+            var3 = Cp1252AndClientTiming.encodeCp1252Character(param1.charAt(var4), 17176) - var3 + (var3 << 5);
           }
           if (param0 != -2057727803) {
             field_d = -119;

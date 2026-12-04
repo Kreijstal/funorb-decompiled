@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class on {
+final class StartupLogoAndAccountSupport {
     static String field_a;
     static String field_c;
     static int field_b;
@@ -16,12 +16,12 @@ final class on {
           PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, var1);
           RasterViewport.syncRasterClip();
           SoftwareRasterizer.clearRaster();
-          sn.field_c = 0;
+          ClientTextEncoding.field_c = 0;
           LevelCompleteScene.drawModelsInDepthOrder((byte) -67);
           var2 = var1.copy();
           var3 = 0;
           if (param0 > -66) {
-            on.clearStaticReferences((byte) -56);
+            StartupLogoAndAccountSupport.clearStaticReferences((byte) -56);
           }
           while (var3 < 15) {
             var2.drawSilhouette(-2, -2, 16777215);
@@ -38,7 +38,7 @@ final class on {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 >= -84) {
-          on.clearStaticReferences((byte) -80);
+          StartupLogoAndAccountSupport.clearStaticReferences((byte) -80);
         }
         field_c = null;
         field_a = null;

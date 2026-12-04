@@ -306,7 +306,7 @@ final class TileInspectionEntry {
         try {
           this.field_l = param0;
           this.field_b = param1;
-          this.field_o = SpiderRevealStep.a(param2, (byte) 74);
+          this.field_o = SpiderRevealStep.wrapTextAndNormalizeLineBreaks(param2, (byte) 74);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "nj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

@@ -191,7 +191,7 @@ final class OffsetEntityTile extends TileOverlay {
             return (PuzzleTile) (this);
           }
           cn.field_e.accumulateSpatialSound(64, param2 * 12, 12 * param1, 0, (byte) -111);
-          var8 = new ExplosionTileOverlay(param0, bd.field_n, this.field_l, true);
+          var8 = new ExplosionTileOverlay(param0, SharedExplosionResources.field_n, this.field_l, true);
           var9 = this.field_o.removeEntityFromTile(param3, -this.field_o.field_s + param1, var8, 11460, param2 - this.field_o.field_o);
           this.field_l = (PuzzleTile) ((Object) var8);
           if (var9 == this.field_o) {

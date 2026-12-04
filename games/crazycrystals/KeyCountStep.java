@@ -51,7 +51,7 @@ final class KeyCountStep extends KeyTallyStep {
             for (var6 = 0; var6 < var3; var6++) {
               var10[var6] = BouncyBall.field_z[SpiderWebTile.bitwiseAnd((int) var21[var6], 255)];
             }
-            var1[var2] = new RgbSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, PlayerExplosionAnimation.field_k[var2], MouseWheelInput.field_a[var2], PlayerExplosionAnimation.field_l[var2], je.field_c[var2], var22);
+            var1[var2] = new RgbSprite(SecondaryIntrusiveDeque.field_c, CloneableTileOverlay.field_o, PlayerExplosionAnimation.field_k[var2], MouseWheelInput.field_a[var2], PlayerExplosionAnimation.field_l[var2], je.field_c[var2], var22);
           } else {
             var16 = PacketBuffer.field_g[var2];
             var12 = var16;
@@ -63,7 +63,7 @@ final class KeyCountStep extends KeyTallyStep {
             for (var7 = 0; var7 < var3; var7++) {
               var6_ref_int__[var7] = MeshMaterial.bitwiseOr(BouncyBall.field_z[SpiderWebTile.bitwiseAnd((int) var21[var7], 255)], SpiderWebTile.bitwiseAnd((int) var16[var7], 255) << 24);
             }
-            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, PlayerExplosionAnimation.field_k[var2], MouseWheelInput.field_a[var2], PlayerExplosionAnimation.field_l[var2], je.field_c[var2], var17));
+            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(SecondaryIntrusiveDeque.field_c, CloneableTileOverlay.field_o, PlayerExplosionAnimation.field_k[var2], MouseWheelInput.field_a[var2], PlayerExplosionAnimation.field_l[var2], je.field_c[var2], var17));
           }
         }
         TextLinkRenderer.clearDecodedSpriteData(param0 ^ 2188450);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cf {
+final class HighScoreAndQuickChatSupport {
     static IntrusiveDeque field_c;
     static int[] field_b;
     static GameConnectionStage field_a;
@@ -40,7 +40,7 @@ final class cf {
         field_a = null;
         field_c = null;
         if (param0 != 0) {
-          cf.findQuickChatParameterType(-12, -56);
+          HighScoreAndQuickChatSupport.findQuickChatParameterType(-12, -56);
         }
     }
 

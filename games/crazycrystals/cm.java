@@ -17,8 +17,8 @@ final class cm {
         field_c = null;
     }
 
-    final static void a(int param0) {
-        if (!fj.a(136)) {
+    final static void resetActiveSessionMenu(int param0) {
+        if (!fj.isSessionMenuActive(136)) {
           return;
         }
         MouseInputHandler.a(112, 4, false);

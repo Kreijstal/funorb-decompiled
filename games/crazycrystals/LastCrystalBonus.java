@@ -182,7 +182,7 @@ final class LastCrystalBonus extends ScoreModifier {
             }
             LevelLostExitPhase.field_j = param2;
             ag.field_b = param1;
-            df.field_a = param10;
+            ContactSortAndLevelState.field_a = param10;
             LogTile.field_m = param7;
             fj.field_d = param11;
             SpriteGeometry.field_r = param5;

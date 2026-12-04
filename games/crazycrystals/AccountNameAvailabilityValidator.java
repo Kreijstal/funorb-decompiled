@@ -48,7 +48,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (!param0.equals(this.checkedName)) {
-            var5 = aj.pollAccountNameCheck(-112, param0);
+            var5 = TallyExplosionOverlay.pollAccountNameCheck(-112, param0);
             if (var5 == null) {
               return null;
             }
@@ -59,7 +59,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.nameAvailable = var5.success;
           }
           if (this.nameAvailable) {
-            stackIn_14_0 = ao.field_c;
+            stackIn_14_0 = KeyboardFrameStateSupport.field_c;
             return stackIn_14_0;
           }
           stackIn_12_0 = ResourceArchive.field_f;
@@ -115,7 +115,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           if (!param0.equals(this.checkedName)) {
-            var3 = aj.pollAccountNameCheck(-114, param0);
+            var3 = TallyExplosionOverlay.pollAccountNameCheck(-114, param0);
             if (var3 != null &&
               null == var3.message) {
               this.nameAvailable = var3.success;

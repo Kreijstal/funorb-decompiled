@@ -138,7 +138,7 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
         }
         if (!param1) {
           PlayerTileAnimation.field_b = NanoFrameTimer.readHuffmanCompressedText(var9, 116, 80);
-          so.field_f = null;
+          WhirlpoolLookupTables.field_f = null;
         } else {
           var5 = var9.readUnsignedShort((byte) -7);
           try {
@@ -149,13 +149,13 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
             } else {
               stackIn_24_0 = var10.field_o;
             }
-            so.field_f = stackIn_24_0;
+            WhirlpoolLookupTables.field_f = stackIn_24_0;
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var6 = (Exception) (Object) decompiledCaughtException;
             ClientErrorReporter.reportClientError((Throwable) ((Object) var6), "CC1", 21862);
             PlayerTileAnimation.field_b = null;
-            so.field_f = null;
+            WhirlpoolLookupTables.field_f = null;
           }
         }
         return new GameChatMessage(param1);

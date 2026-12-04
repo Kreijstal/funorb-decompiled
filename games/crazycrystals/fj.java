@@ -52,7 +52,7 @@ final class fj {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean isSessionMenuActive(int param0) {
         if (param0 != 136) {
           field_d = false;
           return SpiderTallyStep.field_h;

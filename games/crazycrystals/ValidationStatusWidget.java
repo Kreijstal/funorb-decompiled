@@ -190,18 +190,18 @@ final class ValidationStatusWidget extends RichTextWidget {
             if (var6 != AnimatedScoreTallyPhase.field_h &&
               SurvivalBonus.field_h != var6) {
               if (var6 == AccountDialogActions.field_c) {
-                var20 = ao.field_b[2];
+                var20 = KeyboardFrameStateSupport.field_b[2];
                 var20.drawAdditive(var9, -(var20.field_u >> 1) + var10, 256);
                 return;
               }
               if (GzipDecompressor.field_b != var6) {
                 return;
               }
-              var19 = ao.field_b[1];
+              var19 = KeyboardFrameStateSupport.field_b[1];
               var19.drawAdditive(var9, -(var19.field_u >> 1) + var10, 256);
               return;
             }
-            var21 = ao.field_b[0];
+            var21 = KeyboardFrameStateSupport.field_b[0];
             var11 = var21.field_n << 1;
             var12 = var21.field_o << 1;
             if (this.field_K != null &&
@@ -226,18 +226,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (var6 != AnimatedScoreTallyPhase.field_h &&
             SurvivalBonus.field_h != var6) {
             if (var6 == AccountDialogActions.field_c) {
-              var24 = ao.field_b[2];
+              var24 = KeyboardFrameStateSupport.field_b[2];
               var24.drawAdditive(var9Lifetime5, -(var24.field_u >> 1) + var10Lifetime5, 256);
               return;
             }
             if (GzipDecompressor.field_b != var6) {
               return;
             }
-            var23 = ao.field_b[1];
+            var23 = KeyboardFrameStateSupport.field_b[1];
             var23.drawAdditive(var9Lifetime5, -(var23.field_u >> 1) + var10Lifetime5, 256);
             return;
           }
-          var25 = ao.field_b[0];
+          var25 = KeyboardFrameStateSupport.field_b[0];
           var11Lifetime5 = var25.field_n << 1;
           var12Lifetime5 = var25.field_o << 1;
           if (this.field_K == null) {
@@ -278,18 +278,18 @@ final class ValidationStatusWidget extends RichTextWidget {
             if (var6 != AnimatedScoreTallyPhase.field_h &&
               SurvivalBonus.field_h != var6) {
               if (var6 == AccountDialogActions.field_c) {
-                var29 = ao.field_b[2];
+                var29 = KeyboardFrameStateSupport.field_b[2];
                 var29.drawAdditive(var9Lifetime1, -(var29.field_u >> 1) + var10Lifetime1, 256);
                 return;
               }
               if (GzipDecompressor.field_b != var6) {
                 return;
               }
-              var28 = ao.field_b[1];
+              var28 = KeyboardFrameStateSupport.field_b[1];
               var28.drawAdditive(var9Lifetime1, -(var28.field_u >> 1) + var10Lifetime1, 256);
               return;
             }
-            var30 = ao.field_b[0];
+            var30 = KeyboardFrameStateSupport.field_b[0];
             var11Lifetime1 = var30.field_n << 1;
             var12Lifetime1 = var30.field_o << 1;
             if (this.field_K != null &&
@@ -314,18 +314,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (var6 != AnimatedScoreTallyPhase.field_h &&
             SurvivalBonus.field_h != var6) {
             if (var6 == AccountDialogActions.field_c) {
-              var33 = ao.field_b[2];
+              var33 = KeyboardFrameStateSupport.field_b[2];
               var33.drawAdditive(var9Lifetime1Lifetime1, -(var33.field_u >> 1) + var10Lifetime1Lifetime1, 256);
               return;
             }
             if (GzipDecompressor.field_b != var6) {
               return;
             }
-            var32 = ao.field_b[1];
+            var32 = KeyboardFrameStateSupport.field_b[1];
             var32.drawAdditive(var9Lifetime1Lifetime1, -(var32.field_u >> 1) + var10Lifetime1Lifetime1, 256);
             return;
           }
-          var34 = ao.field_b[0];
+          var34 = KeyboardFrameStateSupport.field_b[0];
           var11Lifetime1Lifetime1 = var34.field_n << 1;
           var12Lifetime1Lifetime1 = var34.field_o << 1;
           if (this.field_K == null) {
@@ -364,18 +364,18 @@ final class ValidationStatusWidget extends RichTextWidget {
             if (var6Lifetime1 != AnimatedScoreTallyPhase.field_h &&
               SurvivalBonus.field_h != var6Lifetime1) {
               if (var6Lifetime1 == AccountDialogActions.field_c) {
-                var49 = ao.field_b[2];
+                var49 = KeyboardFrameStateSupport.field_b[2];
                 var49.drawAdditive(var9Lifetime2, -(var49.field_u >> 1) + var10Lifetime2, 256);
                 return;
               }
               if (GzipDecompressor.field_b != var6Lifetime1) {
                 return;
               }
-              var48 = ao.field_b[1];
+              var48 = KeyboardFrameStateSupport.field_b[1];
               var48.drawAdditive(var9Lifetime2, -(var48.field_u >> 1) + var10Lifetime2, 256);
               return;
             }
-            var50 = ao.field_b[0];
+            var50 = KeyboardFrameStateSupport.field_b[0];
             var11Lifetime2 = var50.field_n << 1;
             var12Lifetime2 = var50.field_o << 1;
             if (this.field_K != null &&
@@ -401,18 +401,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (var6Lifetime1Lifetime1 != AnimatedScoreTallyPhase.field_h &&
             SurvivalBonus.field_h != var6Lifetime1Lifetime1) {
             if (var6Lifetime1Lifetime1 == AccountDialogActions.field_c) {
-              var45 = ao.field_b[2];
+              var45 = KeyboardFrameStateSupport.field_b[2];
               var45.drawAdditive(var9Lifetime2Lifetime1, -(var45.field_u >> 1) + var10Lifetime2Lifetime1, 256);
               return;
             }
             if (GzipDecompressor.field_b != var6Lifetime1Lifetime1) {
               return;
             }
-            var44 = ao.field_b[1];
+            var44 = KeyboardFrameStateSupport.field_b[1];
             var44.drawAdditive(var9Lifetime2Lifetime1, -(var44.field_u >> 1) + var10Lifetime2Lifetime1, 256);
             return;
           }
-          var46 = ao.field_b[0];
+          var46 = KeyboardFrameStateSupport.field_b[0];
           var11Lifetime2Lifetime1 = var46.field_n << 1;
           var12Lifetime2Lifetime1 = var46.field_o << 1;
           if (this.field_K != null &&
@@ -441,18 +441,18 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (var6Lifetime2 != AnimatedScoreTallyPhase.field_h &&
             SurvivalBonus.field_h != var6Lifetime2) {
             if (var6Lifetime2 == AccountDialogActions.field_c) {
-              var37 = ao.field_b[2];
+              var37 = KeyboardFrameStateSupport.field_b[2];
               var37.drawAdditive(var9Lifetime3, -(var37.field_u >> 1) + var10Lifetime3, 256);
               return;
             }
             if (GzipDecompressor.field_b != var6Lifetime2) {
               return;
             }
-            var36 = ao.field_b[1];
+            var36 = KeyboardFrameStateSupport.field_b[1];
             var36.drawAdditive(var9Lifetime3, -(var36.field_u >> 1) + var10Lifetime3, 256);
             return;
           }
-          var38 = ao.field_b[0];
+          var38 = KeyboardFrameStateSupport.field_b[0];
           var11Lifetime3 = var38.field_n << 1;
           var12Lifetime3 = var38.field_o << 1;
           if (this.field_K != null &&
@@ -477,18 +477,18 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (var6Lifetime3 != AnimatedScoreTallyPhase.field_h &&
           SurvivalBonus.field_h != var6Lifetime3) {
           if (var6Lifetime3 == AccountDialogActions.field_c) {
-            var41 = ao.field_b[2];
+            var41 = KeyboardFrameStateSupport.field_b[2];
             var41.drawAdditive(var9Lifetime4, -(var41.field_u >> 1) + var10Lifetime4, 256);
             return;
           }
           if (GzipDecompressor.field_b != var6Lifetime3) {
             return;
           }
-          var40 = ao.field_b[1];
+          var40 = KeyboardFrameStateSupport.field_b[1];
           var40.drawAdditive(var9Lifetime4, -(var40.field_u >> 1) + var10Lifetime4, 256);
           return;
         }
-        var42 = ao.field_b[0];
+        var42 = KeyboardFrameStateSupport.field_b[0];
         var11Lifetime4 = var42.field_n << 1;
         var12Lifetime4 = var42.field_o << 1;
         if (this.field_K == null) {

@@ -34,7 +34,7 @@ final class AdvanceLevelAfterTallyPhase extends ResultScenePhase {
         return DropTargetWidgetContainer.field_y[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + KeyCountStep.field_l[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 
-    final static String a(byte param0, boolean param1, CharSequence param2) {
+    final static String getDisplayNameFormatError(byte param0, boolean param1, CharSequence param2) {
         String stackIn_3_0 = null;
         String stackIn_8_0 = null;
         String stackIn_13_0 = null;
@@ -85,10 +85,10 @@ final class AdvanceLevelAfterTallyPhase extends ResultScenePhase {
                 if (var5 <= 0) {
                   return null;
                 }
-                stackIn_33_0 = on.field_a;
+                stackIn_33_0 = StartupLogoAndAccountSupport.field_a;
                 return stackIn_33_0;
               }
-              stackIn_18_0 = on.field_a;
+              stackIn_18_0 = StartupLogoAndAccountSupport.field_a;
               return stackIn_18_0;
             }
             stackIn_13_0 = SingleChildWidgetContainer.field_v;
@@ -110,7 +110,7 @@ final class AdvanceLevelAfterTallyPhase extends ResultScenePhase {
         }
     }
 
-    final static int d(byte param0) {
+    final static int getClientTickRate(byte param0) {
         int var1 = -39 / ((param0 + 26) / 39);
         return (int)(1000000000L / NanoFrameTimer.field_k);
     }
@@ -159,8 +159,8 @@ final class AdvanceLevelAfterTallyPhase extends ResultScenePhase {
           GameLoginHandshake.field_b = GameLoginHandshake.field_b - (~GameLoginHandshake.field_b >> 3);
           if (GameLoginHandshake.field_b >= FloatingScoreLabel.field_l) {
             FloatingScoreLabel.field_a = (PuzzleTile[][]) null;
-            bd.advanceToNextLevel((byte) 35, true);
-            kj.clearScoreTallyTemporaryData((byte) 91);
+            SharedExplosionResources.advanceToNextLevel((byte) 35, true);
+            ChatHistoryAndTallySupport.clearScoreTallyTemporaryData((byte) 91);
             return null;
           }
         }
@@ -170,8 +170,8 @@ final class AdvanceLevelAfterTallyPhase extends ResultScenePhase {
 
     final ResultScenePhase fastForwardPhase(byte param0) {
         FloatingScoreLabel.field_a = (PuzzleTile[][]) null;
-        bd.advanceToNextLevel((byte) 35, false);
-        kj.clearScoreTallyTemporaryData((byte) 36);
+        SharedExplosionResources.advanceToNextLevel((byte) 35, false);
+        ChatHistoryAndTallySupport.clearScoreTallyTemporaryData((byte) 36);
         if (param0 == -90) {
           return null;
         }

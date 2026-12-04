@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mm {
-    final static void a(java.awt.Canvas param0, boolean param1) {
+final class SpriteAndCanvasSupport {
+    final static void detachCanvasInputListeners(java.awt.Canvas param0, boolean param1) {
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -11,7 +11,7 @@ final class mm {
         try {
           LoginMethodToken.attachKeyboardListeners(!param1, (java.awt.Component) ((Object) param0));
           if (!param1) {
-            mm.countSetBits(-16, (byte) -13);
+            SpriteAndCanvasSupport.countSetBits(-16, (byte) -13);
           }
           PasswordFieldRenderer.attachMouseListeners((byte) 60, (java.awt.Component) ((Object) param0));
           if (TextLinkRenderer.field_g != null) {
@@ -52,7 +52,7 @@ final class mm {
           for (var6 = 0; var3 > var6; var6++) {
             var5[var6] = BouncyBall.field_z[SpiderWebTile.bitwiseAnd((int) var10[var6], 255)];
           }
-          var1[var2] = new RgbSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, PlayerExplosionAnimation.field_k[var2], MouseWheelInput.field_a[var2], PlayerExplosionAnimation.field_l[var2], je.field_c[var2], var11);
+          var1[var2] = new RgbSprite(SecondaryIntrusiveDeque.field_c, CloneableTileOverlay.field_o, PlayerExplosionAnimation.field_k[var2], MouseWheelInput.field_a[var2], PlayerExplosionAnimation.field_l[var2], je.field_c[var2], var11);
         }
         TextLinkRenderer.clearDecodedSpriteData(2188450);
         var2Lifetime1 = -46 % ((-74 - param0) / 50);

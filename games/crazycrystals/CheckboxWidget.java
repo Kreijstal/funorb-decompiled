@@ -17,7 +17,7 @@ final class CheckboxWidget extends InteractiveWidget {
         if (param0 >= -36) {
           field_C = (LoginRequestType) null;
         }
-        hp.field_s = 0;
+        HighScoreSubmission.field_s = 0;
     }
 
     final void activateFromInput(int param0, int param1, int param2, int param3) {
@@ -54,7 +54,7 @@ final class CheckboxWidget extends InteractiveWidget {
           Bomb.field_x = VorbisSample.loadByName(param2, "initialset", "penalty-appear").decodeAllToPcm();
           ServiceAcknowledgment.field_i = VorbisSample.loadByName(param2, "initialset", "crystal1-disappear").decodeAllToPcm();
           StandardContentDialog.field_cb = VorbisSample.loadByName(param2, "initialset", "crystal2-disappear").decodeAllToPcm();
-          cf.field_d = VorbisSample.loadByName(param2, "initialset", "ball-disappear").decodeAllToPcm();
+          HighScoreAndQuickChatSupport.field_d = VorbisSample.loadByName(param2, "initialset", "ball-disappear").decodeAllToPcm();
           HoleTile.field_l = VorbisSample.loadByName(param2, "initialset", "key-disappear").decodeAllToPcm();
           SpiderTallyStep.field_i = VorbisSample.loadByName(param2, "initialset", "spider-disappear").decodeAllToPcm();
           if (param1 < 22) {

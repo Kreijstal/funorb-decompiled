@@ -35,7 +35,7 @@ final class QuickChatPhrase extends DualLinkNode {
         String stackIn_25_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (lc.field_c != SocketConnector.field_e) {
+          if (AccountCreationAndBoardSupport.field_c != SocketConnector.field_e) {
             return false;
           }
           var8 = new AccountCreationResultPanel(LastCrystalBonus.field_g, param2);
@@ -45,8 +45,8 @@ final class QuickChatPhrase extends DualLinkNode {
             BombTallyStep.field_i = null;
             ScoreModifierCountStep.field_f = param5;
             SparkBurstTileOverlay.field_x = param1;
-            dg.field_a = param3;
-            lc.field_c = ResultScenePhase.field_b;
+            Cp1252AndClientTiming.field_a = param3;
+            AccountCreationAndBoardSupport.field_c = ResultScenePhase.field_b;
             SpiderClearingBonus.field_i = param4;
           } else {
             var8.showAccountCreationConnectionFailure(106);
@@ -179,7 +179,7 @@ final class QuickChatPhrase extends DualLinkNode {
               this.field_n = new int[var4_int][];
               for (var5 = 0; var4_int > var5; var5++) {
                 var6 = param1.readUnsignedShort((byte) -7);
-                var7 = cf.findQuickChatParameterType(var6, 123);
+                var7 = HighScoreAndQuickChatSupport.findQuickChatParameterType(var6, 123);
                 if (var7 != null) {
                   this.field_m[var5] = var6;
                   array$0 = new int[var7.field_a];

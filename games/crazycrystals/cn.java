@@ -8,7 +8,7 @@ final class cn {
     static SpatialSoundEffect field_e;
     static double[] field_d;
 
-    final static boolean b(int param0) {
+    final static boolean isNextReflectionCheckReady(int param0) {
         int var3 = 0;
         ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;

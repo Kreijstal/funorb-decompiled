@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class bd extends DualLinkNode {
+class SharedExplosionResources extends DualLinkNode {
     static RgbSprite[] field_n;
     static String field_l;
     static volatile long field_m;
@@ -22,11 +22,11 @@ class bd extends DualLinkNode {
                 ValidationStatusIcon.field_F = WeightedLruCache.field_a;
                 AdvanceLevelAfterTallyPhase.field_e = LevelProgressUpdate.field_h;
                 NameSuggestionsPanel.field_F = je.field_j;
-                ll.resetAndStartCurrentLevel(-105, true, param1);
+                LevelBoardSetup.resetAndStartCurrentLevel(-105, true, param1);
                 FrontendMenu.field_c = true;
                 return;
               }
-              uh.field_n = true;
+              AlternateUsernameLoginCredentials.field_n = true;
               if (param0 != 35) {
                 return;
               }
@@ -42,11 +42,11 @@ class bd extends DualLinkNode {
           ValidationStatusIcon.field_F = WeightedLruCache.field_a;
           AdvanceLevelAfterTallyPhase.field_e = LevelProgressUpdate.field_h;
           NameSuggestionsPanel.field_F = je.field_j;
-          ll.resetAndStartCurrentLevel(-105, true, param1);
+          LevelBoardSetup.resetAndStartCurrentLevel(-105, true, param1);
           FrontendMenu.field_c = true;
           return;
         }
-        uh.field_n = true;
+        AlternateUsernameLoginCredentials.field_n = true;
         if (param0 != 35) {
           return;
         }
@@ -56,7 +56,7 @@ class bd extends DualLinkNode {
 
     public static void clearBombSharedResources(int param0) {
         if (param0 != 7279) {
-          bd.measureIntegerBitLength(102, (byte) -53);
+          SharedExplosionResources.measureIntegerBitLength(102, (byte) -53);
           field_n = null;
           field_l = null;
           return;
@@ -70,7 +70,7 @@ class bd extends DualLinkNode {
           EditableTextField.field_L = param0;
           ValidationStatusWidget.field_I[16] = TextMenuButton.field_j;
           if (param3 != 8) {
-            bd.advanceToNextLevel((byte) -64, false);
+            SharedExplosionResources.advanceToNextLevel((byte) -64, false);
           }
           ValidationStatusWidget.field_I[17] = SpiderCountStep.field_j;
           MembershipOfferSupport.configureMembershipOffers(8438015, LevelLostExitPhase.field_g, (byte) -121, 2121856, ValidationStatusWidget.field_I, 192);
@@ -136,7 +136,7 @@ class bd extends DualLinkNode {
         return var2Lifetime1;
     }
 
-    bd() {
+    SharedExplosionResources() {
     }
 
     static {

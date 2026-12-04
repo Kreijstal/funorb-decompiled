@@ -224,7 +224,7 @@ final class KeyTile extends TileOverlay implements Cloneable {
           }
           var10Lifetime1 = this.field_p;
           if (var9 <= 0) {
-            so.field_g.accumulateSpatialSound(128, 12 * (param5 + param2), (param0 + param3) * 12, 0, (byte) -111);
+            WhirlpoolLookupTables.field_g.accumulateSpatialSound(128, 12 * (param5 + param2), (param0 + param3) * 12, 0, (byte) -111);
           } else {
             WidgetStateStyle.field_b.accumulateSpatialSound(128, 12 * (param2 + param5), (param3 + param0) * 12, 0, (byte) -111);
             var10Lifetime1 += 4;

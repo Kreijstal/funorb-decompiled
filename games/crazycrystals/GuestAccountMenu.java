@@ -93,7 +93,7 @@ final class GuestAccountMenu extends FrontendMenu {
         var8 = 304 - 20 * (-1 + var7 / 2);
         if (this.field_n) {
           var6 = InteractiveWidget.field_y;
-          var8 = 324 - 20 * mm.countSetBits(var6, (byte) -37);
+          var8 = 324 - 20 * SpriteAndCanvasSupport.countSetBits(var6, (byte) -37);
         }
         var9 = this.field_q;
         for (var10 = 0; 17 > var10; var10++) {
@@ -198,7 +198,7 @@ final class GuestAccountMenu extends FrontendMenu {
             stackIn_86_1 = "?";
           }
           ((BinaryBitmapFont) (Object) stackIn_85_0).drawString(stackIn_86_1, 510, -5 + (64 + this.field_h), 16760896, -1);
-          FriendlyFirePenalty.field_l.drawRightAligned(lc.field_b, 510, this.field_h + 64 + 15, 8438015, -1);
+          FriendlyFirePenalty.field_l.drawRightAligned(AccountCreationAndBoardSupport.field_b, 510, this.field_h + 64 + 15, 8438015, -1);
           if (var12 == 0) {
             for (var15 = 0; var15 < FirstCrystalCountStep.field_l[var5]; var15++) {
               ne.field_i.draw(5 * var15 + 510, this.field_h + 64);
@@ -424,14 +424,14 @@ final class GuestAccountMenu extends FrontendMenu {
                 var4 = 304 - var3 / 2 * 20 + 20;
                 if (this.field_n) {
                   var2 = InteractiveWidget.field_y;
-                  var4 = 324 - 20 * mm.countSetBits(var2, (byte) -43);
+                  var4 = 324 - 20 * SpriteAndCanvasSupport.countSetBits(var2, (byte) -43);
                 }
                 var5 = this.field_q;
                 for (var6 = 0; var6 < 17; var6++) {
                   if (this.a(var6, (byte) -92) && (!this.field_n ||
                     (1 << var6 & var2) != 0)) {
-                    if (to.field_a >= var4 &&
-                      to.field_a < var4 + 32 &&
+                    if (LoadingScreenState.field_a >= var4 &&
+                      LoadingScreenState.field_a < var4 + 32 &&
                       var5 <= ProfileDataRequest.field_h &&
                       ProfileDataRequest.field_h < 32 + var5) {
                       if (var6 != this.field_o) {

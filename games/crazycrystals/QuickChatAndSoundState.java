@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aa {
+final class QuickChatAndSoundState {
     static SoundCache field_b;
     static SpatialSoundEffect field_a;
     private static String field_z;

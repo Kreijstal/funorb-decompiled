@@ -55,20 +55,20 @@ final class HoleTile extends PuzzleTile implements Cloneable {
     final void drawTile(int param0, int param1, int param2, boolean param3, int param4, int param5) {
         int var7;
         if (param2 != 24) {
-          kj.field_a[this.field_i].drawScaled(param5, param4, 2 * param2, param0 * 2);
+          ChatHistoryAndTallySupport.field_a[this.field_i].drawScaled(param5, param4, 2 * param2, param0 * 2);
           if (null != this.field_j) {
             this.field_j.drawEntityInHole(param0, param5, param2, param4, true);
             BombTallyStep.field_f[this.field_i].drawScaled(param5, param4, 2 * param2, 2 * param0);
           }
         } else {
           if (param0 == 24) {
-            kj.field_a[this.field_i].drawOpaque(param5, param4);
+            ChatHistoryAndTallySupport.field_a[this.field_i].drawOpaque(param5, param4);
             if (null != this.field_j) {
               this.field_j.drawEntityInHole(param0, param5, param2, param4, true);
               BombTallyStep.field_f[this.field_i].draw(param5, param4);
             }
           } else {
-            kj.field_a[this.field_i].drawScaled(param5, param4, 2 * param2, param0 * 2);
+            ChatHistoryAndTallySupport.field_a[this.field_i].drawScaled(param5, param4, 2 * param2, param0 * 2);
             if (null != this.field_j) {
               this.field_j.drawEntityInHole(param0, param5, param2, param4, true);
               BombTallyStep.field_f[this.field_i].drawScaled(param5, param4, 2 * param2, 2 * param0);
@@ -157,7 +157,7 @@ final class HoleTile extends PuzzleTile implements Cloneable {
           var2 = new RgbSprite(param1.getFileByName(7693, "", "final_frame.jpg"), (java.awt.Component) ((Object) DialogMessagePane.field_D));
           var3 = var2.field_l;
           var4 = var2.field_u;
-          hd.pushRasterState(false);
+          RasterStateSupport.pushRasterState(false);
           if (param0 >= -58) {
             field_l = (PcmSample) null;
           }

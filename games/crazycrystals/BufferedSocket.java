@@ -341,7 +341,7 @@ final class BufferedSocket implements Runnable {
         MusicPatchPcmStream.field_j = true;
         if (param0 == -23) {
           CachedArchiveSource.field_e = ClientClockSupport.correctedCurrentTimeMillis((byte) 81) + 15000L;
-          return hp.field_s == 11 ? true : false;
+          return HighScoreSubmission.field_s == 11 ? true : false;
         }
         return false;
     }

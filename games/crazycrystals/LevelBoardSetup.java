@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ll {
+final class LevelBoardSetup {
     static String field_a;
 
     final static boolean sortsAfterContact(ContactListEntry param0, int param1, ContactListEntry param2) {
@@ -21,7 +21,7 @@ final class ll {
         try {
           if (param1 != 0) {
             var5 = (ContactListEntry) null;
-            ll.sortsAfterContact((ContactListEntry) null, -78, (ContactListEntry) null);
+            LevelBoardSetup.sortsAfterContact((ContactListEntry) null, -78, (ContactListEntry) null);
           }
           var3_int = -param2.field_db + param0.field_db;
           if (NameSuggestionsPanel.field_z != param0.field_cb) {
@@ -73,7 +73,7 @@ final class ll {
           int var5Lifetime1;
           var9 = CrazyCrystals.field_B;
           try {
-            df.field_c = ScrollArrowButton.field_j;
+            ContactSortAndLevelState.field_c = ScrollArrowButton.field_j;
             AccountNameAvailabilityValidator.field_k = ArchiveNetworkClient.field_l;
             if (param0 >= -80) {
               return;
@@ -109,7 +109,7 @@ final class ll {
             var8 = 4 + (var5Lifetime1 - 2) / 2;
             MostCrystalsBonus.field_i = var8;
             WidgetStateStyle.field_d = 0;
-            to.field_c = 0;
+            LoadingScreenState.field_c = 0;
             BoundedRandomAccessFile.field_e = 0;
             ArchivedSpriteDecoder.field_c = new int[2];
             IntrusiveDequeIterator.field_d = CipherPacketBuffer.copyPuzzleTilesWithBorder(var8, false, var7, -93, var4);
@@ -133,11 +133,11 @@ final class ll {
               StartupProgressState.field_c = ContactListEntry.computePlayerCameraTarget((byte) -125);
               if (null != StartupProgressState.field_c) {
                 AchievementSubmission.field_j = -60;
-                Spider.i(22075);
+                Spider.updateBoardCameraTransitionDuration(22075);
               } else {
                 StartupProgressState.field_c = EmailLoginCredentials.field_i;
                 AchievementSubmission.field_j = -60;
-                Spider.i(22075);
+                Spider.updateBoardCameraTransitionDuration(22075);
               }
             }
             CipherPacketBuffer.field_k[2] = 0;

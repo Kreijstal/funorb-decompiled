@@ -164,18 +164,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (var8 != AnimatedScoreTallyPhase.field_h &&
             var8 != SurvivalBonus.field_h) {
             if (var8 == AccountDialogActions.field_c) {
-              var20 = ao.field_b[2];
+              var20 = KeyboardFrameStateSupport.field_b[2];
               var20.drawAdditive(-(var20.field_l >> 1) + var5, -(var20.field_u >> 1) + var6, 256);
               return;
             }
             if (GzipDecompressor.field_b != var8) {
               return;
             }
-            var21 = ao.field_b[1];
+            var21 = KeyboardFrameStateSupport.field_b[1];
             var21.drawAdditive(-(var21.field_l >> 1) + var5, -(var21.field_u >> 1) + var6, 256);
             return;
           }
-          var22 = ao.field_b[0];
+          var22 = KeyboardFrameStateSupport.field_b[0];
           var9 = var22.field_n << 1;
           var10 = var22.field_o << 1;
           if (null == ImageProducerRasterBuffer.field_l) {
@@ -203,7 +203,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         field_C = (String) null;
         var8Lifetime1 = this.field_H.getValidationStatus((byte) 45);
         if (var8Lifetime1 == AnimatedScoreTallyPhase.field_h) {
-          var15 = ao.field_b[0];
+          var15 = KeyboardFrameStateSupport.field_b[0];
           var9Lifetime1 = var15.field_n << 1;
           var10Lifetime1 = var15.field_o << 1;
           if (null != ImageProducerRasterBuffer.field_l &&
@@ -222,18 +222,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
         if (var8Lifetime1 != SurvivalBonus.field_h) {
           if (var8Lifetime1 == AccountDialogActions.field_c) {
-            var17 = ao.field_b[2];
+            var17 = KeyboardFrameStateSupport.field_b[2];
             var17.drawAdditive(-(var17.field_l >> 1) + var5, -(var17.field_u >> 1) + var6, 256);
             return;
           }
           if (GzipDecompressor.field_b != var8Lifetime1) {
             return;
           }
-          var18 = ao.field_b[1];
+          var18 = KeyboardFrameStateSupport.field_b[1];
           var18.drawAdditive(-(var18.field_l >> 1) + var5, -(var18.field_u >> 1) + var6, 256);
           return;
         }
-        var16 = ao.field_b[0];
+        var16 = KeyboardFrameStateSupport.field_b[0];
         var14 = var16;
         var9Lifetime2 = var16.field_n << 1;
         var10Lifetime2 = var16.field_o << 1;

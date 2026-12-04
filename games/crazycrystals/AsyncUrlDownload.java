@@ -159,7 +159,7 @@ final class AsyncUrlDownload implements Runnable {
                 var3 = var4.getOutputStream();
                 var3.write(17);
                 var5 = (CharSequence) ((Object) ("JAGGRAB " + this.field_i.getFile() + "\n\n"));
-                var3.write(sn.encodeCp1252Bytes(var5, 83));
+                var3.write(ClientTextEncoding.encodeCp1252Bytes(var5, 83));
                 this.field_e = new DataInputStream(var4.getInputStream());
               }
               this.field_k.position = 0;
@@ -273,7 +273,7 @@ final class AsyncUrlDownload implements Runnable {
             stackIn_7_0 = -1;
             return stackIn_7_0;
           }
-          if (ScoreTallyRevealPhase.field_k == cf.field_a) {
+          if (ScoreTallyRevealPhase.field_k == HighScoreAndQuickChatSupport.field_a) {
             HighScoreNameEntry.field_f.position = 0;
             LevelCompleteScene.field_f = null;
             if (param2 != null) {
@@ -339,7 +339,7 @@ final class AsyncUrlDownload implements Runnable {
             } else {
               if (248 == var9Lifetime1) {
                 TeleportTile.setAppletStartupMarker(1148, FirstTryBonus.getActiveApplet((byte) -20));
-                MainMenu.field_j = bo.field_m;
+                MainMenu.field_j = CloneableTileOverlay.field_m;
                 GameLoginHandshake.closeGameSocket(4);
                 SurvivalBonus.field_g = false;
                 stackIn_33_0 = var9Lifetime1;

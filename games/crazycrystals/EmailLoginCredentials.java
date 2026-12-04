@@ -92,7 +92,7 @@ final class EmailLoginCredentials extends LoginCredentials {
             BombClearingBonus.queueAndWriteScoreSubmission(3, 43, ClientClockSupport.field_b);
           }
           while (true) {
-            var3 = (AchievementSubmission) (so.field_h.removeFirst(0));
+            var3 = (AchievementSubmission) (WhirlpoolLookupTables.field_h.removeFirst(0));
             if (var3 != null) {
               LoginMethodToken.submitAchievement(var3, 4, 0);
               continue;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jc {
+final class CampaignProgressLoadState {
     static boolean field_b;
     static PcmSample field_a;
     private static String field_z;

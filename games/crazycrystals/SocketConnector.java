@@ -1073,7 +1073,7 @@ abstract class SocketConnector {
           }
           var2Lifetime188 = LevelProgressUpdate.loadRootArchiveFile("bomb_information", 1);
           if (var2Lifetime188 != null) {
-            bd.field_l = EncodedNameLoginCredentials.decodeCp1252Text((byte) -94, var2Lifetime188);
+            SharedExplosionResources.field_l = EncodedNameLoginCredentials.decodeCp1252Text((byte) -94, var2Lifetime188);
           }
           var2Lifetime189 = LevelProgressUpdate.loadRootArchiveFile("crystal_name", 1);
           if (var2Lifetime189 != null) {
@@ -1137,7 +1137,7 @@ abstract class SocketConnector {
           }
           var2Lifetime204 = LevelProgressUpdate.loadRootArchiveFile("mirror_name", 1);
           if (var2Lifetime204 != null) {
-            sn.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -67, var2Lifetime204);
+            ClientTextEncoding.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -67, var2Lifetime204);
           }
           var2Lifetime205 = LevelProgressUpdate.loadRootArchiveFile("mirror_information", 1);
           if (null != var2Lifetime205) {
@@ -1241,7 +1241,7 @@ abstract class SocketConnector {
           }
           var2Lifetime230 = LevelProgressUpdate.loadRootArchiveFile("gametileinfo_showall", 1);
           if (null != var2Lifetime230) {
-            uh.field_o = EncodedNameLoginCredentials.decodeCp1252Text((byte) -112, var2Lifetime230);
+            AlternateUsernameLoginCredentials.field_o = EncodedNameLoginCredentials.decodeCp1252Text((byte) -112, var2Lifetime230);
           }
           var2Lifetime231 = LevelProgressUpdate.loadRootArchiveFile("gametileinfo_done", 1);
           if (null != var2Lifetime231) {
@@ -1293,7 +1293,7 @@ abstract class SocketConnector {
           }
           var2Lifetime243 = LevelProgressUpdate.loadRootArchiveFile("tutorial_1_3", 1);
           if (var2Lifetime243 != null) {
-            ao.field_d = EncodedNameLoginCredentials.decodeCp1252Text((byte) -121, var2Lifetime243);
+            KeyboardFrameStateSupport.field_d = EncodedNameLoginCredentials.decodeCp1252Text((byte) -121, var2Lifetime243);
           }
           var2Lifetime244 = LevelProgressUpdate.loadRootArchiveFile("tutorial_1_6", 1);
           if (var2Lifetime244 != null) {

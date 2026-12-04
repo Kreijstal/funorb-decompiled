@@ -138,7 +138,7 @@ abstract class SpiderTallyStep extends TileScoreTallyStep {
               param0.readBits((byte) -70, 12);
               var4[var5] = var6;
             } else {
-              var6_int = param0.readBits((byte) -61, bd.measureIntegerBitLength(-1 + var5, (byte) 62));
+              var6_int = param0.readBits((byte) -61, SharedExplosionResources.measureIntegerBitLength(-1 + var5, (byte) 62));
               var4[var5] = var4[var6_int];
             }
           }

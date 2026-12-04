@@ -51,7 +51,7 @@ abstract class TileScoreTallyStep extends ScoreTallyStep {
         }
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAllowedDisplayNameCharacter(char param0, byte param1) {
         if (Character.isISOControl(param0)) {
           return false;
         }
@@ -77,7 +77,7 @@ abstract class TileScoreTallyStep extends ScoreTallyStep {
         return false;
     }
 
-    final static LoginCredentials a(boolean param0, String param1, boolean param2, String param3) {
+    final static LoginCredentials createLoginCredentialsFromText(boolean param0, String param1, boolean param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
@@ -101,7 +101,7 @@ abstract class TileScoreTallyStep extends ScoreTallyStep {
           if (param2) {
             field_e = -111;
           }
-          stackIn_6_0 = SpiderRevealStep.a(0, param0, var4_long, param1, (String) (var6));
+          stackIn_6_0 = SpiderRevealStep.createLoginCredentials(0, param0, var4_long, param1, (String) (var6));
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

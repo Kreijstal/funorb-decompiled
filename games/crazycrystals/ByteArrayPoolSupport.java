@@ -61,7 +61,7 @@ final class ByteArrayPoolSupport {
           if (!param1) {
             ByteArrayPoolSupport.acquireByteArray((byte) 24, 15);
           }
-          bo.field_o = var17.readUnsignedShort((byte) -7);
+          CloneableTileOverlay.field_o = var17.readUnsignedShort((byte) -7);
           var3 = (255 & var17.readUnsignedByte(255)) + 1;
           for (var4 = 0; LoginCredentials.field_a > var4; var4++) {
             PlayerExplosionAnimation.field_k[var4] = var16.readUnsignedShort((byte) -7);
@@ -176,11 +176,11 @@ final class ByteArrayPoolSupport {
         byte[] var2_ref_byte__Lifetime1;
         byte[] var2_ref_byte__Lifetime2;
         if (param1 == 100 &&
-          so.field_e > 0) {
-          fieldTemp$0 = so.field_e - 1;
-          so.field_e = so.field_e - 1;
+          WhirlpoolLookupTables.field_e > 0) {
+          fieldTemp$0 = WhirlpoolLookupTables.field_e - 1;
+          WhirlpoolLookupTables.field_e = WhirlpoolLookupTables.field_e - 1;
           var2_ref_byte__ = KeyCountStep.field_i[fieldTemp$0];
-          KeyCountStep.field_i[so.field_e] = null;
+          KeyCountStep.field_i[WhirlpoolLookupTables.field_e] = null;
           return var2_ref_byte__;
         }
         if (param1 == 5000 &&

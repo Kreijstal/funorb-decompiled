@@ -94,7 +94,7 @@ final class MostCrystalsBonus extends ScoreModifier {
           }
           RasterStateSnapshot.field_i = -1;
           if (StripedProgressWidget.field_F &&
-            ScoreModifierRevealStep.field_o == lc.field_e) {
+            ScoreModifierRevealStep.field_o == AccountCreationAndBoardSupport.field_e) {
             ScoreModifierRevealStep.field_o = 0;
             StripedProgressWidget.field_F = false;
           }
@@ -118,7 +118,7 @@ final class MostCrystalsBonus extends ScoreModifier {
         if (0 > param1) {
           param1 = 0;
           if (param0 == -658435066) {
-            PlayerTileEntity.field_x.setMasterVolume(-20562, param1 * lc.field_d >> 6);
+            PlayerTileEntity.field_x.setMasterVolume(-20562, param1 * AccountCreationAndBoardSupport.field_d >> 6);
             StrongCacheEntry.field_r = param1;
             return;
           }
@@ -128,7 +128,7 @@ final class MostCrystalsBonus extends ScoreModifier {
           param1 = 64;
         }
         if (param0 == -658435066) {
-          PlayerTileEntity.field_x.setMasterVolume(-20562, param1 * lc.field_d >> 6);
+          PlayerTileEntity.field_x.setMasterVolume(-20562, param1 * AccountCreationAndBoardSupport.field_d >> 6);
           StrongCacheEntry.field_r = param1;
           return;
         }

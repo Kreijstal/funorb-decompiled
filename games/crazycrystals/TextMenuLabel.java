@@ -48,7 +48,7 @@ class TextMenuLabel extends MenuControl {
         RuntimeException var3_ref = null;
         var5 = CrazyCrystals.field_B;
         try {
-          var3 = AdvanceLevelAfterTallyPhase.a((byte) 127, param0, param2);
+          var3 = AdvanceLevelAfterTallyPhase.getDisplayNameFormatError((byte) 127, param0, param2);
           if (var3 != null) {
             stackIn_4_0 = var3;
             return stackIn_4_0;
@@ -61,7 +61,7 @@ class TextMenuLabel extends MenuControl {
             if (param2.length() <= var4) {
               return null;
             }
-            if (TileScoreTallyStep.a(param2.charAt(var4), (byte) 108)) {
+            if (TileScoreTallyStep.isAllowedDisplayNameCharacter(param2.charAt(var4), (byte) 108)) {
               var4++;
               continue;
             }

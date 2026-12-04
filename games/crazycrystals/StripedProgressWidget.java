@@ -99,18 +99,18 @@ final class StripedProgressWidget extends UiWidget {
               }
             }
             if (2 == MenuSelectionInput.field_e) {
-              so.field_c = new BufferedSocket((java.net.Socket) (AgeValidator.field_k.result), MembershipOfferSupport.field_a);
+              WhirlpoolLookupTables.field_c = new BufferedSocket((java.net.Socket) (AgeValidator.field_k.result), MembershipOfferSupport.field_a);
               var2 = new PacketBuffer(13);
               EmailFormatValidator.a(EarthTile.field_q, WallTile.field_x, 12, var2, StyledWidgetRenderer.field_v);
               var2.writeByte(true, 15);
               var2.writeInt(WhirlpoolHasher.field_e, -16384);
-              so.field_c.queueWrite(0, 114, var2.payload, 13);
+              WhirlpoolLookupTables.field_c.queueWrite(0, 114, var2.payload, 13);
               MenuSelectionInput.field_e = MenuSelectionInput.field_e + 1;
               TextFieldValidator.field_f = ClientClockSupport.correctedCurrentTimeMillis((byte) 114) + 30000L;
             }
             if (MenuSelectionInput.field_e == 3) {
-              if (so.field_c.availableBytes(0) > 0) {
-                var1_int = so.field_c.readSingleByte(param0 + 4);
+              if (WhirlpoolLookupTables.field_c.availableBytes(0) > 0) {
+                var1_int = WhirlpoolLookupTables.field_c.readSingleByte(param0 + 4);
                 if (var1_int != 0) {
                   stackIn_30_0 = TextFieldValidator.a(var1_int, (byte) -105);
                   return stackIn_30_0;
@@ -126,9 +126,9 @@ final class StripedProgressWidget extends UiWidget {
             if (MenuSelectionInput.field_e != 4) {
               return -1;
             }
-            FieldValidationState.field_d.attachSocket(MidiNoteMask.field_h, so.field_c, false);
+            FieldValidationState.field_d.attachSocket(MidiNoteMask.field_h, WhirlpoolLookupTables.field_c, false);
             MenuSelectionInput.field_e = 0;
-            so.field_c = null;
+            WhirlpoolLookupTables.field_c = null;
             AgeValidator.field_k = null;
             stackIn_35_0 = 0;
             return stackIn_35_0;
@@ -302,7 +302,7 @@ final class StripedProgressWidget extends UiWidget {
           if (PlayerExplosionAnimation.field_o == 1) {
             WhirlpoolHasher.a(LaserBeamTile.field_o, var4, 1, (byte) -53, 1);
             WhirlpoolHasher.a(ClientExceptionSupport.field_b, var4, 9, (byte) 89, 9);
-            aj.a(32293, CipherPacketBuffer.field_k[1], var4, 12, 9, ProxySocketConnector.field_f);
+            TallyExplosionOverlay.a(32293, CipherPacketBuffer.field_k[1], var4, 12, 9, ProxySocketConnector.field_f);
             WhirlpoolHasher.a(BallClearingBonus.field_g, var4, 14, (byte) 116, 14);
           } else {
             if (PlayerExplosionAnimation.field_o != 2) {
@@ -314,10 +314,10 @@ final class StripedProgressWidget extends UiWidget {
               } else {
                 WhirlpoolHasher.a(ThreadSleepSupport.field_a, var4, 3, (byte) 119, 3);
                 WhirlpoolHasher.a(hc.field_c, var4, 3, (byte) -71, 6);
-                aj.a(32293, CipherPacketBuffer.field_k[0], var4, 9, 9, DraggableWidgetContainer.field_M);
-                aj.a(32293, CipherPacketBuffer.field_k[1], var4, 13, 12, SpatialSoundEffect.field_f);
-                aj.a(32293, CipherPacketBuffer.field_k[1], var4, 25, 25, OffsetSparkBurstOverlay.field_o);
-                aj.a(32293, CipherPacketBuffer.field_k[2], var4, 28, 27, GameAppletShell.field_f);
+                TallyExplosionOverlay.a(32293, CipherPacketBuffer.field_k[0], var4, 9, 9, DraggableWidgetContainer.field_M);
+                TallyExplosionOverlay.a(32293, CipherPacketBuffer.field_k[1], var4, 13, 12, SpatialSoundEffect.field_f);
+                TallyExplosionOverlay.a(32293, CipherPacketBuffer.field_k[1], var4, 25, 25, OffsetSparkBurstOverlay.field_o);
+                TallyExplosionOverlay.a(32293, CipherPacketBuffer.field_k[2], var4, 28, 27, GameAppletShell.field_f);
               }
             } else {
               WhirlpoolHasher.a(SecondaryIntrusiveHashTable.field_g, var4, 2, (byte) -94, 1);
@@ -329,7 +329,7 @@ final class StripedProgressWidget extends UiWidget {
             }
           }
         } else {
-          WhirlpoolHasher.a(ao.field_d, var4, 3, (byte) -115, 3);
+          WhirlpoolHasher.a(KeyboardFrameStateSupport.field_d, var4, 3, (byte) -115, 3);
           WhirlpoolHasher.a(HighscoreCategoryMenu.field_m, var4, 6, (byte) -38, 6);
           WhirlpoolHasher.a(TextLayout.field_f, var4, 9, (byte) -63, 9);
           WhirlpoolHasher.a(cm.field_c, var4, 14, (byte) 86, 14);

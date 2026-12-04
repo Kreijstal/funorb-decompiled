@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class bo extends TileOverlay {
+abstract class CloneableTileOverlay extends TileOverlay {
     static int field_o;
     static int field_n;
     static String field_m;
@@ -25,13 +25,13 @@ abstract class bo extends TileOverlay {
     final PuzzleTile receiveSpiderWebSpread(int param0, byte param1, int param2) {
         if (param1 != -110) {
           java.awt.Frame var5 = (java.awt.Frame) null;
-          bo.exitFullscreenFrame((PlatformTaskDispatcher) null, (java.awt.Frame) null, -60);
+          CloneableTileOverlay.exitFullscreenFrame((PlatformTaskDispatcher) null, (java.awt.Frame) null, -60);
           return (PuzzleTile) (this);
         }
         return (PuzzleTile) (this);
     }
 
-    bo(PuzzleTile param0) {
+    CloneableTileOverlay(PuzzleTile param0) {
         super(param0);
     }
 
@@ -86,7 +86,7 @@ abstract class bo extends TileOverlay {
 
     public static void clearDeclaredStaticReferences(int param0) {
         if (param0 != 0) {
-          bo.clearDeclaredStaticReferences(-4);
+          CloneableTileOverlay.clearDeclaredStaticReferences(-4);
           field_m = null;
           return;
         }

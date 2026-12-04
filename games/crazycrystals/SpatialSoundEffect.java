@@ -246,13 +246,13 @@ final class SpatialSoundEffect {
 
     final static void initializeStartupLogoAnimation(PcmStreamMixer param0, int param1, ResourceArchive param2, int param3) {
         try {
-          lc.field_a = param3 * AdvanceLevelAfterTallyPhase.d((byte) -104) / 1000;
+          AccountCreationAndBoardSupport.field_a = param3 * AdvanceLevelAfterTallyPhase.getClientTickRate((byte) -104) / 1000;
           PlayerFallIntoHoleAnimation.predecodeStartupLogoSound(param2, 640);
           ArchiveProvider.loadStartupLogoMeshes(param2, (byte) 65);
           HoleTile.loadFinalFrameLayers((byte) -67, param2);
           SpiderClearingBonus.a(true);
-          on.buildStartupLogoGlowSprite(-85);
-          sn.field_c = param1 - lc.field_a;
+          StartupLogoAndAccountSupport.buildStartupLogoGlowSprite(-85);
+          ClientTextEncoding.field_c = param1 - AccountCreationAndBoardSupport.field_a;
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "am.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

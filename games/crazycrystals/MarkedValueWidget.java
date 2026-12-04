@@ -25,7 +25,7 @@ final class MarkedValueWidget extends InteractiveWidget {
           }
           RegistrationAgreementPane.field_E = ValidationStatusWidget.createFullscreenCanvas(640, 0, param0 ^ -1038173815, ResultScene.field_a, 480, 0);
           if (null != RegistrationAgreementPane.field_E) {
-            mm.a(RegistrationAgreementPane.field_E, true);
+            SpriteAndCanvasSupport.detachCanvasInputListeners(RegistrationAgreementPane.field_E, true);
             TextFieldValidator.a((byte) -80, param1, 2);
             return;
           }
@@ -42,7 +42,7 @@ final class MarkedValueWidget extends InteractiveWidget {
         }
         RegistrationAgreementPane.field_E = ValidationStatusWidget.createFullscreenCanvas(640, 0, param0 ^ -1038173815, ResultScene.field_a, 480, 0);
         if (null != RegistrationAgreementPane.field_E) {
-          mm.a(RegistrationAgreementPane.field_E, true);
+          SpriteAndCanvasSupport.detachCanvasInputListeners(RegistrationAgreementPane.field_E, true);
           TextFieldValidator.a((byte) -80, param1, 2);
           return;
         }

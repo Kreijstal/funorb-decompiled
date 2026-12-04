@@ -61,7 +61,7 @@ final class MusicPatchNode extends IntrusiveNode {
               var3_int = 1;
               DisplayMode.field_f = false;
             }
-            ContentTransitionDialog.drawStartupProgressBar(SpiderRevealStep.getStartupLoadingStatusText(-3), param2 + 60, MatchingFieldValidator.getCommonUiLoadProgress((byte) -110), cf.field_e, var3_int != 0);
+            ContentTransitionDialog.drawStartupProgressBar(SpiderRevealStep.getStartupLoadingStatusText(-3), param2 + 60, MatchingFieldValidator.getCommonUiLoadProgress((byte) -110), HighScoreAndQuickChatSupport.field_e, var3_int != 0);
             return;
           }
           if (!SparkBurstTileOverlay.hasStartupLogoIntroElapsed(250)) {
@@ -70,8 +70,8 @@ final class MusicPatchNode extends IntrusiveNode {
             EmailLoginCredentials.drawRasterToCanvas(param1, 0, 0, 4);
             return;
           }
-          if (0 != hp.field_s) {
-            to.drawLoadingFrameToCanvas(0, param1);
+          if (0 != HighScoreSubmission.field_s) {
+            LoadingScreenState.drawLoadingFrameToCanvas(0, param1);
             return;
           }
           AccountRegistrationPanel.a(param0, (byte) 107, false);
@@ -95,8 +95,8 @@ final class MusicPatchNode extends IntrusiveNode {
         InheritableUiStyle.field_t = false;
         ne.field_d = false;
         rc.setPendingAccountMenuAction(-25537, -1);
-        lc.field_c = SocketConnector.field_e;
-        sg.field_b = SocketConnector.field_e;
+        AccountCreationAndBoardSupport.field_c = SocketConnector.field_e;
+        AccountNameCheckStatus.field_b = SocketConnector.field_e;
         if (param0 >= -116) {
           field_s = (String) null;
         }

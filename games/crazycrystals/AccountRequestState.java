@@ -11,7 +11,7 @@ final class AccountRequestState {
 
     final static void a(int param0, NineSliceFrame param1, int param2, int param3) {
         try {
-          aj.field_t = param3;
+          TallyExplosionOverlay.field_t = param3;
           MembershipBenefitsScreen.field_a = param1;
           if (param2 != 250) {
             NineSliceFrame var5 = (NineSliceFrame) null;

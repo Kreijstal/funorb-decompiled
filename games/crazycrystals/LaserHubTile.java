@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class LaserHubTile extends bo implements Cloneable {
+final class LaserHubTile extends CloneableTileOverlay implements Cloneable {
     static SpatialSoundEffect field_q;
     static char field_p;
 
@@ -82,7 +82,7 @@ final class LaserHubTile extends bo implements Cloneable {
           }
           if (null != param1.field_k) {
           }
-          kj.appendBoundedChatHistory(param1, (byte) 36);
+          ChatHistoryAndTallySupport.appendBoundedChatHistory(param1, (byte) 36);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

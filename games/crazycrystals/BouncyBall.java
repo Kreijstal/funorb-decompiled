@@ -323,7 +323,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           if (QueuedKeyboardEvents.field_c == 0) {
             return;
           }
-          var1_int = mm.countSetBits(QueuedKeyboardEvents.field_c, (byte) -120);
+          var1_int = SpriteAndCanvasSupport.countSetBits(QueuedKeyboardEvents.field_c, (byte) -120);
           if (param0 != -10935) {
             return;
           }
@@ -484,9 +484,9 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         try {
           var3 = null;
           var4 = null;
-          if (null != to.field_f &&
-            !to.field_f.equals(param0.getParameter("settings"))) {
-            var3 = to.field_f;
+          if (null != LoadingScreenState.field_f &&
+            !LoadingScreenState.field_f.equals(param0.getParameter("settings"))) {
+            var3 = LoadingScreenState.field_f;
             var4 = var3;
             var4 = var3;
           }
@@ -555,7 +555,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           if (param1 != 12) {
             field_B = -26;
           }
-          lc.field_d = param3;
+          AccountCreationAndBoardSupport.field_d = param3;
           var4 = gf.field_c;
           synchronized (var4) {
             PlayerTileEntity.field_x.d(62);
@@ -854,8 +854,8 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           SoundCache.field_h = null;
           WidgetStateStyle.field_b.applySpatialMix((byte) -87);
           WidgetStateStyle.field_b = null;
-          so.field_g.applySpatialMix((byte) -118);
-          so.field_g = null;
+          WhirlpoolLookupTables.field_g.applySpatialMix((byte) -118);
+          WhirlpoolLookupTables.field_g = null;
           BallClearingBonus.field_h.applySpatialMix((byte) -75);
           BallClearingBonus.field_h = null;
           FullscreenFocusCanvas.field_c.applySpatialMix((byte) -17);
@@ -879,7 +879,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           StandardContentDialog.field_db.applySpatialMix((byte) -86);
           LoginPanel.field_N.applySpatialMix((byte) -16);
           fp.field_c.applySpatialMix((byte) -84);
-          aa.field_a.applySpatialMix((byte) -94);
+          QuickChatAndSoundState.field_a.applySpatialMix((byte) -94);
           KeyCountStep.b(false);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "gh.GC(" + param0 + ')');

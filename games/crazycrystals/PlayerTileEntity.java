@@ -242,7 +242,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
                       var9Lifetime1++;
                     }
                   }
-                  this.startPlayerAnimation(8 + var9Lifetime1, hp.field_m[8 + var9Lifetime1], -9634);
+                  this.startPlayerAnimation(8 + var9Lifetime1, HighScoreSubmission.field_m[8 + var9Lifetime1], -9634);
                 }
               } else {
                 this.startPlayerAnimation(16, 99, -9634);

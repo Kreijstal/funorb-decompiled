@@ -42,7 +42,7 @@ final class AccountFormValue {
         try {
           param1.removeKeyListener(GameChatMessage.field_c);
           param1.removeFocusListener(GameChatMessage.field_c);
-          bo.field_n = param0;
+          CloneableTileOverlay.field_n = param0;
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "rh.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

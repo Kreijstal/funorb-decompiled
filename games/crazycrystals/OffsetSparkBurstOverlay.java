@@ -243,13 +243,13 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
     }
 
     final static void e(byte param0) {
-        if (hp.field_s == 10) {
+        if (HighScoreSubmission.field_s == 10) {
           ServiceAcknowledgment.a((byte) 102);
-          hp.field_s = 11;
+          HighScoreSubmission.field_s = 11;
         } else {
           if (!AchievementSubmission.a((byte) 72)) {
             ServiceAcknowledgment.a((byte) 102);
-            hp.field_s = 11;
+            HighScoreSubmission.field_s = 11;
           }
         }
         if (param0 > -125) {
@@ -299,7 +299,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
           for (var4_int = 0; var1 > var4_int; var4_int++) {
             var3[var4_int] = BouncyBall.field_z[SpiderWebTile.bitwiseAnd(255, (int) var7[var4_int])];
           }
-          var4 = new RgbSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, PlayerExplosionAnimation.field_k[0], MouseWheelInput.field_a[0], PlayerExplosionAnimation.field_l[0], je.field_c[0], var3);
+          var4 = new RgbSprite(SecondaryIntrusiveDeque.field_c, CloneableTileOverlay.field_o, PlayerExplosionAnimation.field_k[0], MouseWheelInput.field_a[0], PlayerExplosionAnimation.field_l[0], je.field_c[0], var3);
           TextLinkRenderer.clearDecodedSpriteData(2188450);
           return var4;
         }
@@ -307,7 +307,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
         for (var4_intLifetime1 = 0; var1 > var4_intLifetime1; var4_intLifetime1++) {
           var3[var4_intLifetime1] = BouncyBall.field_z[SpiderWebTile.bitwiseAnd(255, (int) var7[var4_intLifetime1])];
         }
-        var4Lifetime1 = new RgbSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, PlayerExplosionAnimation.field_k[0], MouseWheelInput.field_a[0], PlayerExplosionAnimation.field_l[0], je.field_c[0], var3);
+        var4Lifetime1 = new RgbSprite(SecondaryIntrusiveDeque.field_c, CloneableTileOverlay.field_o, PlayerExplosionAnimation.field_k[0], MouseWheelInput.field_a[0], PlayerExplosionAnimation.field_l[0], je.field_c[0], var3);
         TextLinkRenderer.clearDecodedSpriteData(2188450);
         return var4Lifetime1;
     }

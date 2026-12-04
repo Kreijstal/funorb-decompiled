@@ -60,7 +60,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           this.field_l.propagateSpiderWebMaturity(param0, param3, (byte) 40, param1);
           var5_int = 67 / ((param2 + 43) / 51);
           if ((this.field_s | this.field_o) != 0) {
-            aa.field_a.accumulateSpatialSound(128, 12 * param3 + this.field_m * this.field_o, this.field_m * this.field_s + 12 * param1, 0, (byte) -111);
+            QuickChatAndSoundState.field_a.accumulateSpatialSound(128, 12 * param3 + this.field_m * this.field_o, this.field_m * this.field_s + 12 * param1, 0, (byte) -111);
           }
           stackIn_4_0 = super.updateTileOverlay(param0, param1, (byte) -110, param3);
           return stackIn_4_0;
@@ -329,7 +329,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         RuntimeException var7 = null;
         var8 = CrazyCrystals.field_B;
         try {
-          aa.field_a.accumulateSpatialSound(128, param4 * 12, param1 * 12, 0, (byte) -111);
+          QuickChatAndSoundState.field_a.accumulateSpatialSound(128, param4 * 12, param1 * 12, 0, (byte) -111);
           if (0 >= param3) {
             if (param3 < 0) {
               this.field_y = DisplayMode.field_h;
@@ -511,7 +511,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         var7Lifetime3.drawScaled(param1, -param3 + param4, 2 * param2, param3 * 3);
     }
 
-    final static void i(int param0) {
+    final static void updateBoardCameraTransitionDuration(int param0) {
         double var7 = 0.0;
         double var1 = StartupProgressState.field_c[0] / StartupProgressState.field_c[2] - cn.field_d[0] / cn.field_d[2];
         double var3 = -(cn.field_d[1] / cn.field_d[2]) + StartupProgressState.field_c[1] / StartupProgressState.field_c[2];
@@ -532,7 +532,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           return;
         }
         if (!param0) {
-          Spider.i(-117);
+          Spider.updateBoardCameraTransitionDuration(-117);
           WidgetStateStyle.field_d = WidgetStateStyle.field_d + 1;
           return;
         }
@@ -615,7 +615,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
               stackIn_29_0 = new SparkBurstTileOverlay(this.field_l, 0, 0);
               return (PuzzleTile) ((Object) stackIn_29_0);
             }
-            var9 = this.d(param1, param4, param0, 85);
+            var9 = this.findOwnedOffsetTile(param1, param4, param0, 85);
             if (this.field_s > 0) {
               var9.field_l = (PuzzleTile) ((Object) new SparkBurstTileOverlay(var9.field_l, 0, -12 + this.field_m * this.field_s));
               stackIn_23_0 = this.field_l;

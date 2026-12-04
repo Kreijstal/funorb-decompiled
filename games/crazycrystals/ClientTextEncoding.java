@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sn {
+final class ClientTextEncoding {
     static int field_c;
     static String field_b;
     static int[] field_a;
@@ -21,7 +21,7 @@ final class sn {
         var6 = CrazyCrystals.field_B;
         try {
           if (param1 <= 81) {
-            sn.clearStaticReferences((byte) 105);
+            ClientTextEncoding.clearStaticReferences((byte) 105);
           }
           var2_int = param0.length();
           var3 = new byte[var2_int];
@@ -140,7 +140,7 @@ final class sn {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 >= -103) {
-          sn.clearStaticReferences((byte) 111);
+          ClientTextEncoding.clearStaticReferences((byte) 111);
           field_a = null;
           field_b = null;
           return;
@@ -151,7 +151,7 @@ final class sn {
 
     final static FrameTimer createNanoFrameTimer(int param0) {
         if (param0 != 27801) {
-          sn.clearStaticReferences((byte) 15);
+          ClientTextEncoding.clearStaticReferences((byte) 15);
           return (FrameTimer) ((Object) new NanoFrameTimer());
         }
         return (FrameTimer) ((Object) new NanoFrameTimer());

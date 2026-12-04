@@ -40,7 +40,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         RuntimeException var1_ref = null;
         var4 = CrazyCrystals.field_B;
         try {
-          var5 = to.field_b;
+          var5 = LoadingScreenState.field_b;
           var1 = var5;
           if (param0 != 48) {
             return;

@@ -90,7 +90,7 @@ final class tg {
           if (var45.field_o != null &&
             var45.field_s > 1) {
             var61 = var45.field_o;
-            ScoreModifier.bucketModelFaceIndices(-17512, 0, var61, to.field_b, 0);
+            ScoreModifier.bucketModelFaceIndices(-17512, 0, var61, LoadingScreenState.field_b, 0);
           } else {
             FallingTileEntity.compactMeshDepthBuckets(-30693);
           }
@@ -99,7 +99,7 @@ final class tg {
           var41 = var50;
           var8 = var41;
           var65 = new int[param6.field_D];
-          var63 = cf.field_b;
+          var63 = HighScoreAndQuickChatSupport.field_b;
           var62 = EmailValidationError.field_a;
           var64 = ArchiveLoadingProgress.field_d;
           for (var13 = 0; var13 < param6.field_D; var13++) {
@@ -139,19 +139,19 @@ final class tg {
             var15Lifetime1 = param6.field_K[var14Lifetime1];
             var16 = param6.field_g[var14Lifetime1];
             var17 = param6.field_c[var14Lifetime1];
-            if (param6.field_A[var14Lifetime1] < cf.field_b.length) {
+            if (param6.field_A[var14Lifetime1] < HighScoreAndQuickChatSupport.field_b.length) {
               stackIn_26_0 = param6.field_A[var14Lifetime1];
             } else {
               stackIn_26_0 = -1;
             }
             var18 = stackIn_26_0;
-            if (cf.field_b.length <= param6.field_v[var14Lifetime1]) {
+            if (HighScoreAndQuickChatSupport.field_b.length <= param6.field_v[var14Lifetime1]) {
               stackIn_29_0 = -1;
             } else {
               stackIn_29_0 = param6.field_v[var14Lifetime1];
             }
             var19 = stackIn_29_0;
-            if (param6.field_R[var14Lifetime1] < cf.field_b.length) {
+            if (param6.field_R[var14Lifetime1] < HighScoreAndQuickChatSupport.field_b.length) {
               stackIn_32_0 = param6.field_R[var14Lifetime1];
             } else {
               stackIn_32_0 = -1;

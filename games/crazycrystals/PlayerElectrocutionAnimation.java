@@ -26,7 +26,7 @@ final class PlayerElectrocutionAnimation extends PlayerTileAnimation {
           if (param0 != 38) {
             PlayerElectrocutionAnimation.clearStaticReferences(5);
           }
-          hd.pushRasterState(false);
+          RasterStateSupport.pushRasterState(false);
           SoftwareRasterizer.setRasterBuffer(param1.field_w, param1.field_n, param1.field_o);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "em.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

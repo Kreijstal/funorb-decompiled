@@ -100,7 +100,7 @@ final class CheckboxIconRenderer implements WidgetRenderer {
           var6_int = param2 + param3.field_r;
           var7 = param3.field_j + param0;
           AchievementSubmission.drawVerticalGradientBorder((byte) -128, var6_int, var7, param3.field_f, param3.field_g);
-          var8 = ao.field_b[1];
+          var8 = KeyboardFrameStateSupport.field_b[1];
           if (param3 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param3)).field_A) {
             var8.drawAdditive(var6_int + 1 + (param3.field_g - var8.field_n >> 1), var7 + 1 + (param3.field_f - var8.field_o >> 1), 256);

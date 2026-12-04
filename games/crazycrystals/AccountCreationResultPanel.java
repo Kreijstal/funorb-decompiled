@@ -32,7 +32,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           InteractiveWidget var3 = (InteractiveWidget) null;
           this.onWidgetActivated((byte) -11, -96, 75, -54, (InteractiveWidget) null);
         }
-        this.showAccountCreationResult(-1, true, me.createAccountErrorResult(on.field_c, 20, 248));
+        this.showAccountCreationResult(-1, true, me.createAccountErrorResult(StartupLogoAndAccountSupport.field_c, 20, 248));
     }
 
     public static void clearStaticReferences(boolean param0) {
@@ -54,7 +54,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         RawPcmStream var7 = null;
         int var3 = CrazyCrystals.field_B;
         try {
-          uh.field_n = false;
+          AlternateUsernameLoginCredentials.field_n = false;
           LevelLostScene.field_m = true;
           FriendlyFirePenalty.field_i = false;
           PlayerResultState.field_a = new PlayerLevelStatistics[3];
@@ -72,13 +72,13 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           fp.field_c = new SpatialSoundEffect(var6);
           var7 = RawPcmStream.createForPlaybackRate(TileInspectionEntry.field_c, 100, 0);
           var7.setLoopCount(-1);
-          aa.field_a = new SpatialSoundEffect(var7);
+          QuickChatAndSoundState.field_a = new SpatialSoundEffect(var7);
           NameSuggestionsPanel.field_F = je.field_j;
           ValidationStatusIcon.field_F = WeightedLruCache.field_a;
           CheckboxRenderer.field_g = fp.field_a;
           int var2 = 110 % ((param0 - 27) / 50);
           AdvanceLevelAfterTallyPhase.field_e = LevelProgressUpdate.field_h;
-          ll.resetAndStartCurrentLevel(-84, true, true);
+          LevelBoardSetup.resetAndStartCurrentLevel(-84, true, true);
           NetworkArchiveRequest.field_y = 0;
           FrontendMenu.field_c = true;
         } catch (RuntimeException runtimeException) {
@@ -117,7 +117,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                   QueuedKeyboardEvents.a((byte) -62);
                 }
                 this.field_ob = true;
-                var4 = on.field_c;
+                var4 = StartupLogoAndAccountSupport.field_c;
               }
             } else {
               var4 = ResourceArchive.field_f;
@@ -141,7 +141,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var5.addListenerButton(FriendlyFirePenalty.field_j, (WidgetEventListener) (this), 117);
             } else {
               if (param2.statusCode != 5) {
-                var5.addActionButton(cf.field_h, (byte) -124, -1);
+                var5.addActionButton(HighScoreAndQuickChatSupport.field_h, (byte) -124, -1);
               } else {
                 var5.addActionButton(PacketBuffer.field_i, (byte) -124, 11);
                 var5.addActionButton(ClientExceptionSupport.field_c, (byte) -124, 17);

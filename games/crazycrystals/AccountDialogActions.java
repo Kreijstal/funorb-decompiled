@@ -58,7 +58,7 @@ final class AccountDialogActions {
         }
         DialogMessagePane.field_z = true;
         CheckboxRenderer.a(true, param0 + 1);
-        hp.field_s = param0;
+        HighScoreSubmission.field_s = param0;
     }
 
     static {

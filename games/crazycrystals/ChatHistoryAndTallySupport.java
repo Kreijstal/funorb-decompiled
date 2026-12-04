@@ -3,14 +3,14 @@
  */
 import java.util.*;
 
-final class kj {
+final class ChatHistoryAndTallySupport {
     static RgbSprite[] field_a;
     static int field_b;
     static String field_c;
 
     public static void clearStaticReferences(int param0) {
         if (param0 >= -90) {
-          kj.clearStaticReferences(29);
+          ChatHistoryAndTallySupport.clearStaticReferences(29);
         }
         field_a = null;
         field_c = null;

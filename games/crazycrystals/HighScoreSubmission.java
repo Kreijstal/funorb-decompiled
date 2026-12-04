@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hp extends IntrusiveNode {
+final class HighScoreSubmission extends IntrusiveNode {
     static String field_r;
     int field_l;
     static int[] field_q;
@@ -47,7 +47,7 @@ final class hp extends IntrusiveNode {
           var5_int = param3.getGroupIdByName(param4, -1);
           if (param1 != 0) {
             var7 = (String) null;
-            hp.loadNamedAlphaBitmapFont((ResourceArchive) null, 9, (String) null, (ResourceArchive) null, (String) null);
+            HighScoreSubmission.loadNamedAlphaBitmapFont((ResourceArchive) null, 9, (String) null, (ResourceArchive) null, (String) null);
           }
           var6 = param3.getFileIdByName(-2862, param2, var5_int);
           stackIn_3_0 = MusicPatchNode.loadBinaryBitmapFontById(var5_int, var6, param1 ^ -11, param3, param0);
@@ -85,7 +85,7 @@ final class hp extends IntrusiveNode {
     }
 
     final static String getLoginPassword(int param0) {
-        if (ResultScenePhase.field_b == lc.field_c) {
+        if (ResultScenePhase.field_b == AccountCreationAndBoardSupport.field_c) {
           return SpiderClearingBonus.field_i;
         }
         if (param0 != 5) {
@@ -95,7 +95,7 @@ final class hp extends IntrusiveNode {
         return ExplosionTileOverlay.field_p;
     }
 
-    hp(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
+    HighScoreSubmission(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {
         int fieldTemp$0 = 0;
         try {
           this.field_l = param2;

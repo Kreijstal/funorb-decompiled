@@ -34,7 +34,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
           if (GameChatMessage.field_c != null) {
-            bo.field_n = -1;
+            CloneableTileOverlay.field_n = -1;
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "vf.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
@@ -58,12 +58,12 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             } else {
               var2_int = -1;
             }
-            if (bo.field_n >= 0 &&
+            if (CloneableTileOverlay.field_n >= 0 &&
               0 <= var2_int) {
-              MusicPatchNode.field_n[bo.field_n] = ~var2_int;
-              bo.field_n = 127 & bo.field_n + 1;
-              if (bo.field_n == ContentTransitionDialog.field_Z) {
-                bo.field_n = -1;
+              MusicPatchNode.field_n[CloneableTileOverlay.field_n] = ~var2_int;
+              CloneableTileOverlay.field_n = 127 & CloneableTileOverlay.field_n + 1;
+              if (CloneableTileOverlay.field_n == ContentTransitionDialog.field_Z) {
+                CloneableTileOverlay.field_n = -1;
               }
             }
           }
@@ -122,12 +122,12 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             var2_int = -1;
           }
-          if (0 <= bo.field_n &&
+          if (0 <= CloneableTileOverlay.field_n &&
             var2_int >= 0) {
-            MusicPatchNode.field_n[bo.field_n] = var2_int;
-            bo.field_n = 127 & bo.field_n + 1;
-            if (ContentTransitionDialog.field_Z == bo.field_n) {
-              bo.field_n = -1;
+            MusicPatchNode.field_n[CloneableTileOverlay.field_n] = var2_int;
+            CloneableTileOverlay.field_n = 127 & CloneableTileOverlay.field_n + 1;
+            if (ContentTransitionDialog.field_Z == CloneableTileOverlay.field_n) {
+              CloneableTileOverlay.field_n = -1;
             }
           }
           if (var2_int >= 0) {
@@ -166,7 +166,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           return;
         }
         PasswordValidator.field_i = param2;
-        ao.field_e = param0;
+        KeyboardFrameStateSupport.field_e = param0;
     }
 
     public static void clearKeyboardSupportReferences(byte param0) {

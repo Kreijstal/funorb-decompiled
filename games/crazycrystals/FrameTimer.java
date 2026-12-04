@@ -23,7 +23,7 @@ abstract class FrameTimer {
           }
           if (RadialSelectorRenderer.field_e.isComplete(param1 ^ -28494) &&
             !param0.equals(RadialSelectorRenderer.field_e.getCheckedName(125))) {
-            RadialSelectorRenderer.field_e = lc.createNameAvailabilityCheck(param0, (byte) 51);
+            RadialSelectorRenderer.field_e = AccountCreationAndBoardSupport.createNameAvailabilityCheck(param0, (byte) 51);
           }
           stackIn_7_0 = RadialSelectorRenderer.field_e;
           return stackIn_7_0;

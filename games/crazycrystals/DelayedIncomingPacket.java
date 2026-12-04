@@ -13,7 +13,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
 
     final static void reopenLoginFormWithRetainedName(byte param0) {
         String var2 = (String) null;
-        LevelSelectionMenu.showLoginFormWithPrefill(dg.field_a, 114, (String) null);
+        LevelSelectionMenu.showLoginFormWithPrefill(Cp1252AndClientTiming.field_a, 114, (String) null);
         if (param0 >= -53) {
           field_l = 108;
         }

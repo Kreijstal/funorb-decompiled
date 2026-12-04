@@ -41,7 +41,7 @@ final class PcmOutputWorker implements Runnable {
               }
             }
             SpiderClearingBonus.sleepMillis(true, 10L);
-            so.postAwtWakeupEvent((Object) null, this.field_e, true);
+            WhirlpoolLookupTables.postAwtWakeupEvent((Object) null, this.field_e, true);
           }
         } catch (Exception exception) {
           String var5 = (String) null;

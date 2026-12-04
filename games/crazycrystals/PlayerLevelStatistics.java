@@ -59,7 +59,7 @@ final class PlayerLevelStatistics {
         int var6;
         var6 = CrazyCrystals.field_B;
         var2 = 0;
-        var3 = sn.field_c;
+        var3 = ClientTextEncoding.field_c;
         if (var3 < 5) {
           var2 = 8192 * var3 * var3 / 1100;
         } else {

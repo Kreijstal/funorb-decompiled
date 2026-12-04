@@ -7,7 +7,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
     private boolean field_v;
     static String[] field_t;
 
-    final static void a(int param0, int param1, boolean param2, int param3) {
+    final static void drawMembershipButtonBackdrop(int param0, int param1, boolean param2, int param3) {
         int var4;
         int var4Lifetime1;
         CheckboxRenderer.field_a.draw(param3, param0);

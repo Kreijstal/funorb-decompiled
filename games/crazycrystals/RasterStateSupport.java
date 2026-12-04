@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hd {
+final class RasterStateSupport {
     static String field_b;
     static IntrusiveDeque field_d;
     static String field_a;

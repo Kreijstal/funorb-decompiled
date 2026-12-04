@@ -57,12 +57,12 @@ final class GameLoginHandshake {
             if (param1) {
               field_b = -101;
             }
-            if (ScoreTallyRevealPhase.field_k == cf.field_a) {
+            if (ScoreTallyRevealPhase.field_k == HighScoreAndQuickChatSupport.field_a) {
               if (param4) {
                 var10 = (String) null;
-                GameConnectionStage.field_c = SpiderRevealStep.a(0, false, FriendlyFirePenalty.field_h, param0, (String) null);
+                GameConnectionStage.field_c = SpiderRevealStep.createLoginCredentials(0, false, FriendlyFirePenalty.field_h, param0, (String) null);
               } else {
-                GameConnectionStage.field_c = TileScoreTallyStep.a(false, param0, param1, param2);
+                GameConnectionStage.field_c = TileScoreTallyStep.createLoginCredentialsFromText(false, param0, param1, param2);
               }
               HighScoreNameEntry.field_f.position = 0;
               HighScoreNameEntry.field_f.writeByte(true, 14);

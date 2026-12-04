@@ -370,17 +370,17 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             for (var5 = 0; var5 < var4; var5++) {
               ClientContextException.field_b[var5] = -1;
             }
-            sn.field_a = new int[2];
+            ClientTextEncoding.field_a = new int[2];
             for (var5 = 0; var5 < var3_int; var5++) {
               je.field_i[var5] = NetworkGameClient.field_y[var5];
             }
             je.field_i[var4 - 3] = "";
             je.field_i[-2 + var4] = ExplosionTileOverlay.field_m;
             ClientContextException.field_b[-2 + var4] = 0;
-            sn.field_a[0] = 4;
+            ClientTextEncoding.field_a[0] = 4;
             je.field_i[var4 - 1] = SpiderAttackPlayerAnimation.field_o;
             ClientContextException.field_b[-1 + var4] = 1;
-            sn.field_a[1] = 5;
+            ClientTextEncoding.field_a[1] = 5;
           } else if (SpatialSoundEffect.field_g == 1) {
             var3_int = IntHashTable.wrapTextToBalancedLines(SurvivalBonus.field_m, IntrusiveNodeHashTable.field_a, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
             var4 = var3_int + 2;
@@ -389,14 +389,14 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             for (var5 = 0; var5 < var4; var5++) {
               ClientContextException.field_b[var5] = -1;
             }
-            sn.field_a = new int[1];
+            ClientTextEncoding.field_a = new int[1];
             for (var5 = 0; var3_int > var5; var5++) {
               je.field_i[var5] = NetworkGameClient.field_y[var5];
             }
             je.field_i[var4 - 2] = "";
             je.field_i[var4 - 1] = SpiderAttackPlayerAnimation.field_o;
             ClientContextException.field_b[var4 - 1] = 0;
-            sn.field_a[0] = 5;
+            ClientTextEncoding.field_a[0] = 5;
           } else if (SpatialSoundEffect.field_g != 2) {
             if (3 == SpatialSoundEffect.field_g) {
               if (ResultScene.field_a.privilegedTasksEnabled) {
@@ -410,14 +410,14 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               for (var5 = 0; var4 > var5; var5++) {
                 ClientContextException.field_b[var5] = -1;
               }
-              sn.field_a = new int[1];
+              ClientTextEncoding.field_a = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
                 je.field_i[var5] = NetworkGameClient.field_y[var5];
               }
               je.field_i[var4 - 2] = "";
               je.field_i[-1 + var4] = SpiderAttackPlayerAnimation.field_o;
               ClientContextException.field_b[-1 + var4] = 0;
-              sn.field_a[0] = 5;
+              ClientTextEncoding.field_a[0] = 5;
             } else if (SpatialSoundEffect.field_g == 4) {
               var3_int = IntHashTable.wrapTextToBalancedLines(SurvivalBonus.field_m, NameSuggestionsPanel.field_C, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
               var4 = var3_int + 2;
@@ -426,14 +426,14 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               for (var5 = 0; var5 < var4; var5++) {
                 ClientContextException.field_b[var5] = -1;
               }
-              sn.field_a = new int[1];
+              ClientTextEncoding.field_a = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
                 je.field_i[var5] = NetworkGameClient.field_y[var5];
               }
               je.field_i[var4 - 2] = "";
               je.field_i[-1 + var4] = SpiderAttackPlayerAnimation.field_o;
               ClientContextException.field_b[var4 - 1] = 0;
-              sn.field_a[0] = 5;
+              ClientTextEncoding.field_a[0] = 5;
             } else {
               if (SpatialSoundEffect.field_g != 5) {
                 throw new IllegalArgumentException();
@@ -445,17 +445,17 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               for (var5 = 0; var4 > var5; var5++) {
                 ClientContextException.field_b[var5] = -1;
               }
-              sn.field_a = new int[2];
+              ClientTextEncoding.field_a = new int[2];
               for (var5 = 0; var3_int > var5; var5++) {
                 je.field_i[var5] = NetworkGameClient.field_y[var5];
               }
               je.field_i[var4 - 3] = "";
               je.field_i[-2 + var4] = MostCrystalsBonus.field_h;
               ClientContextException.field_b[-2 + var4] = 0;
-              sn.field_a[0] = 3;
+              ClientTextEncoding.field_a[0] = 3;
               je.field_i[-1 + var4] = SpiderAttackPlayerAnimation.field_o;
               ClientContextException.field_b[-1 + var4] = 1;
-              sn.field_a[1] = 5;
+              ClientTextEncoding.field_a[1] = 5;
             }
           } else {
             var3_int = IntHashTable.wrapTextToBalancedLines(SurvivalBonus.field_m, AgeValidator.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, rg.field_b, 3), -27815, LoginPanel.field_L, NetworkGameClient.field_y);
@@ -511,10 +511,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             je.field_i[0] = AccountCreationResultPanel.field_rb;
             ClientContextException.field_b[1] = 0;
             je.field_i[1] = BombTallyStep.field_h;
-            sn.field_a = new int[2];
+            ClientTextEncoding.field_a = new int[2];
             je.field_i[5] = "";
-            sn.field_a[1] = 2;
-            sn.field_a[0] = 5;
+            ClientTextEncoding.field_a[1] = 2;
+            ClientTextEncoding.field_a[0] = 5;
             je.field_i[2] = PlayerSparkBurstAnimation.field_h;
             je.field_i[3] = IntrusiveNode.field_a;
             je.field_i[4] = AchievementSubmission.field_g;
@@ -545,7 +545,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             }
             RasterClipSnapshot.field_d = ClientClockSupport.correctedCurrentTimeMillis((byte) -60);
           }
-          DefaultTextWidgetRenderer.field_l.field_b = sn.field_a.length;
+          DefaultTextWidgetRenderer.field_l.field_b = ClientTextEncoding.field_a.length;
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; var4Lifetime1 < je.field_i.length; var4Lifetime1++) {
             stackIn_90_0 = 90;
@@ -575,18 +575,18 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             }
           }
           DisplayModeCatalog.field_a = ViewportSizingController.field_b + (var3_intLifetime1 - (var3_intLifetime1 >> 1));
-          gp.field_a = (field_a + SoundCache.field_c << 1) * DefaultTextWidgetRenderer.field_l.field_b;
+          NumericParsingSupport.field_a = (field_a + SoundCache.field_c << 1) * DefaultTextWidgetRenderer.field_l.field_b;
           FullscreenNoticeType.field_c = -(var3_intLifetime1 >> 1) + ViewportSizingController.field_b;
           for (var4Lifetime2 = 0; var4Lifetime2 < je.field_i.length; var4Lifetime2++) {
-            stackIn_115_0 = gp.field_a;
+            stackIn_115_0 = NumericParsingSupport.field_a;
             if (ClientContextException.field_b[var4Lifetime2] >= 0) {
               stackIn_116_1 = BouncyBall.field_w;
             } else {
               stackIn_116_1 = ValidationStatusWidget.field_O;
             }
-            gp.field_a = stackIn_115_0 + stackIn_116_1;
+            NumericParsingSupport.field_a = stackIn_115_0 + stackIn_116_1;
           }
-          SpiderWebTile.field_n = -(gp.field_a >> 1) + SpiderRevealStep.field_n;
+          SpiderWebTile.field_n = -(NumericParsingSupport.field_a >> 1) + SpiderRevealStep.field_n;
           StickyBall.field_z = new int[je.field_i.length][];
           if (param0 <= 103) {
             return;
@@ -600,9 +600,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               var5Lifetime3 = var5Lifetime3 + field_a;
               var8Lifetime1 = -(var7Lifetime2 >> 1) + ViewportSizingController.field_b;
               StickyBall.field_z[var4Lifetime3] = new int[4];
-              StickyBall.field_z[var4Lifetime3][0] = var8Lifetime1 - to.field_d;
+              StickyBall.field_z[var4Lifetime3][0] = var8Lifetime1 - LoadingScreenState.field_d;
               StickyBall.field_z[var4Lifetime3][1] = var5Lifetime3;
-              StickyBall.field_z[var4Lifetime3][2] = var7Lifetime2 + (to.field_d << 1);
+              StickyBall.field_z[var4Lifetime3][2] = var7Lifetime2 + (LoadingScreenState.field_d << 1);
               var5Lifetime3 = var5Lifetime3 + (field_a + (SoundCache.field_c << 1) + BouncyBall.field_w);
               StickyBall.field_z[var4Lifetime3][3] = BouncyBall.field_w + (SoundCache.field_c << 1);
             } else {

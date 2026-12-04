@@ -134,10 +134,10 @@ abstract class PuzzleTile {
         String[] var6 = null;
         var5 = CrazyCrystals.field_B;
         try {
-          sg.field_b = ValidationStatusWidget.field_P;
+          AccountNameCheckStatus.field_b = ValidationStatusWidget.field_P;
           if (param3 == 255) {
             stackIn_9_0 = !(MirrorTile.field_n >= 13);
-            nn.field_a = oe.createAccountSuccessResult(stackIn_9_0, (byte) 119);
+            AccountNameCheckResultState.field_a = oe.createAccountSuccessResult(stackIn_9_0, (byte) 119);
             var6 = (String[]) null;
             AccountDialogActions.publishAccountNameSuggestions((String[]) null, 3928);
           } else {
@@ -145,9 +145,9 @@ abstract class PuzzleTile {
               param3 <= 105) {
               var4 = param1;
               AccountDialogActions.publishAccountNameSuggestions(var4, 3928);
-              nn.field_a = ResizableModalDialog.createAccountSuggestionsResult(param1, 169);
+              AccountNameCheckResultState.field_a = ResizableModalDialog.createAccountSuggestionsResult(param1, 169);
             } else {
-              nn.field_a = me.createAccountErrorResult(param2, 20, param3);
+              AccountNameCheckResultState.field_a = me.createAccountErrorResult(param2, 20, param3);
             }
           }
           if (param0 <= 119) {
@@ -641,7 +641,7 @@ abstract class PuzzleTile {
           SpiderAttackPlayerAnimation.field_k = param3;
           ScoreModifierCountStep.field_h = param1;
           MouseInputHandler.field_a = param2;
-          to.field_d = param0;
+          LoadingScreenState.field_d = param0;
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "f.WB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ')');
         }

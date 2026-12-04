@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gp {
+final class NumericParsingSupport {
     static int field_a;
 
     final static int parseIntInRadix(CharSequence param0, byte param1, int param2) {

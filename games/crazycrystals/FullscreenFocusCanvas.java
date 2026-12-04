@@ -31,7 +31,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             java.awt.Graphics var4 = (java.awt.Graphics) null;
             this.paint((java.awt.Graphics) null);
           }
-          bo.exitFullscreenFrame(param0, this.fullscreenFrame, param1 + 93);
+          CloneableTileOverlay.exitFullscreenFrame(param0, this.fullscreenFrame, param1 + 93);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "dd.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

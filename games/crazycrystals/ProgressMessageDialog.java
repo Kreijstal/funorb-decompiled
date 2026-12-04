@@ -74,7 +74,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             } else {
               stackIn_12_0 = var6;
               if (!this.field_ib) {
-                stackIn_13_1 = cf.field_h;
+                stackIn_13_1 = HighScoreAndQuickChatSupport.field_h;
               } else {
                 stackIn_13_1 = BombClearingBonus.field_l;
               }
@@ -117,7 +117,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         DialogMessagePane var2Lifetime1;
         if (param0 >= 117) {
           this.field_cb.setColours((byte) 0, 4210752, 2121792);
-          var2 = new DialogMessagePane(this, this.field_jb, kj.field_c);
+          var2 = new DialogMessagePane(this, this.field_jb, ChatHistoryAndTallySupport.field_c);
           var2.addActionButton(ArchiveLoadingProgress.field_e, (byte) -124, 15);
           this.replaceContent((UiWidget) (var2), (byte) -50);
           return;
@@ -125,20 +125,20 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         InteractiveWidget var3 = (InteractiveWidget) null;
         this.onWidgetActivated((byte) -113, -16, -83, 107, (InteractiveWidget) null);
         this.field_cb.setColours((byte) 0, 4210752, 2121792);
-        var2Lifetime1 = new DialogMessagePane(this, this.field_jb, kj.field_c);
+        var2Lifetime1 = new DialogMessagePane(this, this.field_jb, ChatHistoryAndTallySupport.field_c);
         var2Lifetime1.addActionButton(ArchiveLoadingProgress.field_e, (byte) -124, 15);
         this.replaceContent((UiWidget) (var2Lifetime1), (byte) -50);
     }
 
     final static void a(int param0, boolean param1, PuzzleTile[][] param2, int param3, int param4) {
         try {
-          SecondCrystalRevealStep.a(new LaserTraceCursor(param0, param3, -1, 0), param1, param2, (byte) 102);
-          SecondCrystalRevealStep.a(new LaserTraceCursor(param0, param3, 1, 0), param1, param2, (byte) 48);
-          SecondCrystalRevealStep.a(new LaserTraceCursor(param0, param3, 0, -1), param1, param2, (byte) 92);
+          SecondCrystalRevealStep.propagateLaserThroughBoard(new LaserTraceCursor(param0, param3, -1, 0), param1, param2, (byte) 102);
+          SecondCrystalRevealStep.propagateLaserThroughBoard(new LaserTraceCursor(param0, param3, 1, 0), param1, param2, (byte) 48);
+          SecondCrystalRevealStep.propagateLaserThroughBoard(new LaserTraceCursor(param0, param3, 0, -1), param1, param2, (byte) 92);
           if (param4 != 77) {
             ProgressMessageDialog.a(-116, false, (PuzzleTile[][]) null, -41, 3);
           }
-          SecondCrystalRevealStep.a(new LaserTraceCursor(param0, param3, 0, 1), param1, param2, (byte) 113);
+          SecondCrystalRevealStep.propagateLaserThroughBoard(new LaserTraceCursor(param0, param3, 0, 1), param1, param2, (byte) 113);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "na.JA(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }

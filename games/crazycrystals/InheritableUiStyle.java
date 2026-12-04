@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class InheritableUiStyle extends bd {
+class InheritableUiStyle extends SharedExplosionResources {
     private RgbSprite[] field_T;
     private boolean field_X;
     private int field_N;

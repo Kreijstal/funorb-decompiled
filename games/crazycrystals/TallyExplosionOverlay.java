@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aj extends ExplosionTileOverlay {
+final class TallyExplosionOverlay extends ExplosionTileOverlay {
     static int field_t;
     static PuzzleTile field_s;
 
-    aj(PuzzleTile param0) {
-        super((PuzzleTile) null, bd.field_n, param0, false);
+    TallyExplosionOverlay(PuzzleTile param0) {
+        super((PuzzleTile) null, SharedExplosionResources.field_n, param0, false);
         try {
           this.field_j = false;
         } catch (RuntimeException runtimeException) {
@@ -76,7 +76,7 @@ final class aj extends ExplosionTileOverlay {
     public static void clearSharedTileReference(int param0) {
         if (param0 <= 6) {
           String var2 = (String) null;
-          aj.pollAccountNameCheck(-69, (String) null);
+          TallyExplosionOverlay.pollAccountNameCheck(-69, (String) null);
           field_s = null;
           return;
         }
@@ -94,18 +94,18 @@ final class aj extends ExplosionTileOverlay {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -91 % ((param0 + 46) / 45);
-          if (sg.field_b == ResultScenePhase.field_b) {
+          if (AccountNameCheckStatus.field_b == ResultScenePhase.field_b) {
             return null;
           }
-          if (sg.field_b == ValidationStatusWidget.field_P &&
+          if (AccountNameCheckStatus.field_b == ValidationStatusWidget.field_P &&
             param1.equals(ne.field_h)) {
-            sg.field_b = SocketConnector.field_e;
-            stackIn_6_0 = nn.field_a;
+            AccountNameCheckStatus.field_b = SocketConnector.field_e;
+            stackIn_6_0 = AccountNameCheckResultState.field_a;
             return stackIn_6_0;
           }
           ne.field_h = param1;
-          nn.field_a = null;
-          sg.field_b = ResultScenePhase.field_b;
+          AccountNameCheckResultState.field_a = null;
+          AccountNameCheckStatus.field_b = ResultScenePhase.field_b;
           stackIn_8_0 = null;
           return (AccountServiceResult) (stackIn_8_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -122,7 +122,7 @@ final class aj extends ExplosionTileOverlay {
         }
     }
 
-    final static boolean e(byte param0) {
+    final static boolean shouldDrawStartupScreen(byte param0) {
         int var1 = 31 / ((72 - param0) / 39);
         if (FirstCrystalCountStep.field_j < 20) {
           return true;

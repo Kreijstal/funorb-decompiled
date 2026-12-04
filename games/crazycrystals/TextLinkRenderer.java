@@ -96,11 +96,11 @@ final class TextLinkRenderer implements WidgetRenderer {
               }
               if (!stackIn_11_0 ||
                 var15 * var18 - var16 * var17 < 0) {
-                var13Lifetime1 = cf.field_g[var10];
+                var13Lifetime1 = HighScoreAndQuickChatSupport.field_g[var10];
                 if (var13Lifetime1 != -2147483648) {
-                  var14Lifetime1 = cf.field_g[var11];
+                  var14Lifetime1 = HighScoreAndQuickChatSupport.field_g[var11];
                   if (-2147483648 != var14Lifetime1) {
-                    var15 = cf.field_g[var12];
+                    var15 = HighScoreAndQuickChatSupport.field_g[var12];
                     if (var15 != -2147483648) {
                       var16 = var15 + (var13Lifetime1 + var14Lifetime1 - var7);
                       if (var8 >= 0) {
@@ -130,7 +130,7 @@ final class TextLinkRenderer implements WidgetRenderer {
                         if (param0.field_s > 0 &&
                           null != param0.field_o) {
                           dupTemp$0 = param0.field_o[var9];
-                          to.field_b[dupTemp$0] = to.field_b[dupTemp$0] + 1;
+                          LoadingScreenState.field_b[dupTemp$0] = LoadingScreenState.field_b[dupTemp$0] + 1;
                         }
                         ReflectionCheckRequest.field_o = ReflectionCheckRequest.field_o + 1;
                         break;
@@ -151,9 +151,9 @@ final class TextLinkRenderer implements WidgetRenderer {
             null != param0.field_o) {
             var9Lifetime1 = 0;
             var10Lifetime1 = 0;
-            while (!(to.field_b.length <= var10Lifetime1)) {
-              var11Lifetime1 = to.field_b[var10Lifetime1];
-              to.field_b[var10Lifetime1] = var9Lifetime1;
+            while (!(LoadingScreenState.field_b.length <= var10Lifetime1)) {
+              var11Lifetime1 = LoadingScreenState.field_b[var10Lifetime1];
+              LoadingScreenState.field_b[var10Lifetime1] = var9Lifetime1;
               var9Lifetime1 = var9Lifetime1 + var11Lifetime1;
               var10Lifetime1++;
               if (var20 != 0) {

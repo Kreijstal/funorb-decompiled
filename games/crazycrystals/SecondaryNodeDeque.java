@@ -43,7 +43,7 @@ final class SecondaryNodeDeque implements Iterable {
               var6 = ArchiveLoadingProgress.measureSelectedFontTextWidthWithIntGuard(96, true, je.field_i[var3_int]);
               var4 = var4 + MouseInputHandler.field_a;
               var7 = -(var6 >> 1) + ViewportSizingController.field_b;
-              if (CheckboxIconRenderer.containsPoint(var6 + (to.field_d << 1), param1, param2, var7 - to.field_d, (byte) -30, BouncyBall.field_w + (SoundCache.field_c << 1), var4)) {
+              if (CheckboxIconRenderer.containsPoint(var6 + (LoadingScreenState.field_d << 1), param1, param2, var7 - LoadingScreenState.field_d, (byte) -30, BouncyBall.field_w + (SoundCache.field_c << 1), var4)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }

@@ -74,7 +74,7 @@ final class PlayerExplosionAnimation extends SingleSequencePlayerAnimation {
                 if (!param4) {
                   this.field_p = false;
                 }
-                bd.field_n[var12].drawScaledAdditive(var15, var16, var14 >> 1, var14 * 3 >> 2, 256);
+                SharedExplosionResources.field_n[var12].drawScaledAdditive(var15, var16, var14 >> 1, var14 * 3 >> 2, 256);
               }
               continue;
             }
@@ -107,7 +107,7 @@ final class PlayerExplosionAnimation extends SingleSequencePlayerAnimation {
                 if (!param4) {
                   this.field_p = false;
                 }
-                bd.field_n[var12Lifetime1].drawScaledAdditive(var15Lifetime1, var16Lifetime1, var14Lifetime1 >> 1, var14Lifetime1 * 3 >> 2, 256);
+                SharedExplosionResources.field_n[var12Lifetime1].drawScaledAdditive(var15Lifetime1, var16Lifetime1, var14Lifetime1 >> 1, var14Lifetime1 * 3 >> 2, 256);
               }
               continue;
             }
@@ -155,7 +155,7 @@ final class PlayerExplosionAnimation extends SingleSequencePlayerAnimation {
                 if (!param4) {
                   this.field_p = false;
                 }
-                bd.field_n[var12Lifetime2].drawScaledAdditive(var15Lifetime2, var16Lifetime2, var14Lifetime2Lifetime2 >> 1, var14Lifetime2Lifetime2 * 3 >> 2, 256);
+                SharedExplosionResources.field_n[var12Lifetime2].drawScaledAdditive(var15Lifetime2, var16Lifetime2, var14Lifetime2Lifetime2 >> 1, var14Lifetime2Lifetime2 * 3 >> 2, 256);
               }
               var12Lifetime2++;
               continue;
@@ -203,7 +203,7 @@ final class PlayerExplosionAnimation extends SingleSequencePlayerAnimation {
               if (!param4) {
                 this.field_p = false;
               }
-              bd.field_n[var12Lifetime3].drawScaledAdditive(var15Lifetime3, var16Lifetime3, var14Lifetime3Lifetime1 >> 1, var14Lifetime3Lifetime1 * 3 >> 2, 256);
+              SharedExplosionResources.field_n[var12Lifetime3].drawScaledAdditive(var15Lifetime3, var16Lifetime3, var14Lifetime3Lifetime1 >> 1, var14Lifetime3Lifetime1 * 3 >> 2, 256);
             }
             var12Lifetime3++;
             continue;

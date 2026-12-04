@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class so {
+final class WhirlpoolLookupTables {
     static long[][] field_b;
     static long[] field_a;
     static RgbSprite field_d;
@@ -14,7 +14,7 @@ final class so {
     public static void clearStaticReferences(int param0) {
         if (param0 != -11774) {
           PlatformTaskDispatcher var2 = (PlatformTaskDispatcher) null;
-          so.postAwtWakeupEvent((Object) null, (PlatformTaskDispatcher) null, false);
+          WhirlpoolLookupTables.postAwtWakeupEvent((Object) null, (PlatformTaskDispatcher) null, false);
         }
         field_a = null;
         field_h = null;
@@ -120,7 +120,7 @@ final class so {
         var0 = var15;
         while (var15 <= 10) {
             var1 = var15 * 8 - 8;
-            field_a[var15] = SecondaryIntrusiveDeque.bitwiseXor(ao.bitwiseAnd(field_b[7][7 + var1], 255L), SecondaryIntrusiveDeque.bitwiseXor(SecondaryIntrusiveDeque.bitwiseXor(ao.bitwiseAnd(field_b[5][var1 + 5], 16711680L), SecondaryIntrusiveDeque.bitwiseXor(ao.bitwiseAnd(4278190080L, field_b[4][var1 + 4]), SecondaryIntrusiveDeque.bitwiseXor(SecondaryIntrusiveDeque.bitwiseXor(ao.bitwiseAnd(280375465082880L, field_b[2][var1 + 2]), SecondaryIntrusiveDeque.bitwiseXor(ao.bitwiseAnd(field_b[0][var1], -72057594037927936L), ao.bitwiseAnd(field_b[1][1 + var1], 71776119061217280L))), ao.bitwiseAnd(1095216660480L, field_b[3][var1 + 3])))), ao.bitwiseAnd(field_b[6][var1 + 6], 65280L)));
+            field_a[var15] = SecondaryIntrusiveDeque.bitwiseXor(KeyboardFrameStateSupport.bitwiseAnd(field_b[7][7 + var1], 255L), SecondaryIntrusiveDeque.bitwiseXor(SecondaryIntrusiveDeque.bitwiseXor(KeyboardFrameStateSupport.bitwiseAnd(field_b[5][var1 + 5], 16711680L), SecondaryIntrusiveDeque.bitwiseXor(KeyboardFrameStateSupport.bitwiseAnd(4278190080L, field_b[4][var1 + 4]), SecondaryIntrusiveDeque.bitwiseXor(SecondaryIntrusiveDeque.bitwiseXor(KeyboardFrameStateSupport.bitwiseAnd(280375465082880L, field_b[2][var1 + 2]), SecondaryIntrusiveDeque.bitwiseXor(KeyboardFrameStateSupport.bitwiseAnd(field_b[0][var1], -72057594037927936L), KeyboardFrameStateSupport.bitwiseAnd(field_b[1][1 + var1], 71776119061217280L))), KeyboardFrameStateSupport.bitwiseAnd(1095216660480L, field_b[3][var1 + 3])))), KeyboardFrameStateSupport.bitwiseAnd(field_b[6][var1 + 6], 65280L)));
             var15++;
         }
         field_h = new IntrusiveDeque();

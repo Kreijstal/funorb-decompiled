@@ -71,15 +71,15 @@ final class MembershipBenefitsScreen {
             MusicPatchPcmStream.field_m != null &&
             MusicPatchPcmStream.field_m.ensureIndexLoaded((byte) 102) &&
             MusicPatchPcmStream.field_m.tryLoadGroupByName(-20402, "benefits")) {
-            so.field_d = ArchiveRequest.loadNamedRgbSprite("headline", DraggableWidgetContainer.field_H, 10, "benefits");
-            uh.field_q = ArchiveRequest.loadNamedRgbSprite("blurbpane", DraggableWidgetContainer.field_H, 10, "benefits");
+            WhirlpoolLookupTables.field_d = ArchiveRequest.loadNamedRgbSprite("headline", DraggableWidgetContainer.field_H, 10, "benefits");
+            AlternateUsernameLoginCredentials.field_q = ArchiveRequest.loadNamedRgbSprite("blurbpane", DraggableWidgetContainer.field_H, 10, "benefits");
             SecondCrystalCountStep.field_h = ArchiveRequest.loadNamedRgbSprite("button", DraggableWidgetContainer.field_H, 10, "benefits");
             EditableTextField.field_E = ArchiveRequest.loadNamedRgbSprite("signup_text", DraggableWidgetContainer.field_H, 10, "benefits");
             SingleSequencePlayerAnimation.field_g = ArchiveRequest.loadNamedRgbSprite("menu_text", DraggableWidgetContainer.field_H, 10, "benefits");
             CheckboxRenderer.field_a = ArchiveRequest.loadNamedRgbSprite("button_frame", DraggableWidgetContainer.field_H, 10, "benefits");
             DisplayNameSelectionPanel.field_H = ArchiveRequest.loadNamedRgbSprite("arrow", DraggableWidgetContainer.field_H, 10, "benefits");
-            HuffmanDecoder.field_c = (BitmapFont) ((Object) hp.loadNamedAlphaBitmapFont(MusicPatchPcmStream.field_m, 0, "large_font", DraggableWidgetContainer.field_H, "benefits"));
-            SpiderRevealStep.field_k = (BitmapFont) ((Object) hp.loadNamedAlphaBitmapFont(MusicPatchPcmStream.field_m, 0, "small_font", DraggableWidgetContainer.field_H, "benefits"));
+            HuffmanDecoder.field_c = (BitmapFont) ((Object) HighScoreSubmission.loadNamedAlphaBitmapFont(MusicPatchPcmStream.field_m, 0, "large_font", DraggableWidgetContainer.field_H, "benefits"));
+            SpiderRevealStep.field_k = (BitmapFont) ((Object) HighScoreSubmission.loadNamedAlphaBitmapFont(MusicPatchPcmStream.field_m, 0, "small_font", DraggableWidgetContainer.field_H, "benefits"));
             var28 = SoftwareRasterizer.field_i;
             var2 = SoftwareRasterizer.field_l;
             var3 = SoftwareRasterizer.field_d;
@@ -100,8 +100,8 @@ final class MembershipBenefitsScreen {
             HuffmanDecoder.field_c.drawCentred(NanoFrameTimer.field_f, var6, 180, 16777215, -1);
             SpiderRevealStep.field_k.drawCentred(IntrusiveNode.field_c, var6, 200, 16777215, -1);
             RankingTableRequest.a(3, var12.field_u, 0, var12.field_l, var12, -35, 1, 0);
-            uh.field_q.bindAsRenderTarget();
-            var12.draw(-uh.field_q.field_v + 18, -uh.field_q.field_t + 241);
+            AlternateUsernameLoginCredentials.field_q.bindAsRenderTarget();
+            var12.draw(-AlternateUsernameLoginCredentials.field_q.field_v + 18, -AlternateUsernameLoginCredentials.field_q.field_t + 241);
             for (var7 = 0; var7 < LevelMusicCatalog.field_c.length; var7++) {
               NetworkArchiveRequest.field_v[var7].bindAsRenderTarget();
               SpiderRevealStep.field_k.drawParagraph(LevelMusicCatalog.field_c[var7], 3, 3, NetworkArchiveRequest.field_v[var7].field_l - 6, -6 + NetworkArchiveRequest.field_v[var7].field_u, UiWidget.field_n, -1, 1, 1, SpiderRevealStep.field_k.field_u + SpiderRevealStep.field_k.field_o);
@@ -227,11 +227,11 @@ final class MembershipBenefitsScreen {
           SoftwareRasterizer.saveClip(SpriteGeometry.field_m);
           SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, ScoreTallyStep.field_a, LoginCredentials.field_e);
           SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, ScoreTallyStep.field_a, LoginCredentials.field_e);
-          if (null != so.field_d) {
-            so.field_d.draw(0, 0);
+          if (null != WhirlpoolLookupTables.field_d) {
+            WhirlpoolLookupTables.field_d.draw(0, 0);
           }
-          if (uh.field_q != null) {
-            uh.field_q.draw(0, 0);
+          if (AlternateUsernameLoginCredentials.field_q != null) {
+            AlternateUsernameLoginCredentials.field_q.draw(0, 0);
           }
           if (param0 > -45) {
             field_a = (NineSliceFrame) null;
@@ -271,7 +271,7 @@ final class MembershipBenefitsScreen {
             stackIn_56_0 = CampaignLevel.field_a;
             stackIn_56_1 = -1;
             stackIn_57_2 = (AwtRasterBuffer.field_f.field_c == 0);
-            FallingTileEntity.a(stackIn_56_0, stackIn_56_1, stackIn_57_2, RadialSelectorWidget.field_F);
+            FallingTileEntity.drawMembershipButtonBackdrop(stackIn_56_0, stackIn_56_1, stackIn_57_2, RadialSelectorWidget.field_F);
           }
           if (null != SecondCrystalCountStep.field_h &&
             null != CheckboxRenderer.field_a) {
@@ -283,7 +283,7 @@ final class MembershipBenefitsScreen {
             stackIn_65_0 = gf.field_a;
             stackIn_65_1 = -1;
             stackIn_66_2 = (AwtRasterBuffer.field_f.field_c == 1);
-            FallingTileEntity.a(stackIn_65_0, stackIn_65_1, stackIn_66_2, CipherPacketBuffer.field_q);
+            FallingTileEntity.drawMembershipButtonBackdrop(stackIn_65_0, stackIn_65_1, stackIn_66_2, CipherPacketBuffer.field_q);
           }
           if (null != DisplayNameSelectionPanel.field_H) {
             var1_int = 357 - DisplayNameSelectionPanel.field_H.field_o / 2;

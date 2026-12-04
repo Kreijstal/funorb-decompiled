@@ -7,22 +7,22 @@ final class AccountLoginText {
     static String field_c;
 
     final static void a(byte param0) {
-        if (0 - lc.field_a == sn.field_c) {
+        if (0 - AccountCreationAndBoardSupport.field_a == ClientTextEncoding.field_c) {
           if (param0 == -82) {
-            sn.field_c = sn.field_c + 1;
+            ClientTextEncoding.field_c = ClientTextEncoding.field_c + 1;
             return;
           }
           return;
         }
-        if (250 - lc.field_a != sn.field_c) {
+        if (250 - AccountCreationAndBoardSupport.field_a != ClientTextEncoding.field_c) {
           if (param0 == -82) {
-            sn.field_c = sn.field_c + 1;
+            ClientTextEncoding.field_c = ClientTextEncoding.field_c + 1;
             return;
           }
           return;
         }
         if (param0 == -82) {
-          sn.field_c = sn.field_c + 1;
+          ClientTextEncoding.field_c = ClientTextEncoding.field_c + 1;
           return;
         }
     }
@@ -30,10 +30,10 @@ final class AccountLoginText {
     final static String getLoginTextForAccountFlow(byte param0) {
         if (param0 != -29) {
           AccountLoginText.getLoginTextForAccountFlow((byte) 15);
-          if (lc.field_c == ResultScenePhase.field_b) {
+          if (AccountCreationAndBoardSupport.field_c == ResultScenePhase.field_b) {
             return SparkBurstTileOverlay.field_x;
           }
-          if (ResultScenePhase.field_b == sg.field_b) {
+          if (ResultScenePhase.field_b == AccountNameCheckStatus.field_b) {
             return ne.field_h;
           }
           if (!RadialSelectorRenderer.field_e.isComplete(-82)) {
@@ -41,10 +41,10 @@ final class AccountLoginText {
           }
           return DialogMessagePane.field_G;
         }
-        if (lc.field_c == ResultScenePhase.field_b) {
+        if (AccountCreationAndBoardSupport.field_c == ResultScenePhase.field_b) {
           return SparkBurstTileOverlay.field_x;
         }
-        if (ResultScenePhase.field_b == sg.field_b) {
+        if (ResultScenePhase.field_b == AccountNameCheckStatus.field_b) {
           return ne.field_h;
         }
         if (!RadialSelectorRenderer.field_e.isComplete(-82)) {

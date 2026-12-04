@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class to {
+final class LoadingScreenState {
     static int field_a;
     static int[] field_b;
     static int field_d;
@@ -11,7 +11,7 @@ final class to {
 
     final static void drawLoadingFrameToCanvas(int param0, java.awt.Canvas param1) {
         try {
-          if (11 == hp.field_s) {
+          if (11 == HighScoreSubmission.field_s) {
             KeyRevealStep.c((byte) 95);
           }
           tg.drawStartupProgressDialog(WallTile.field_p, AnimatedScoreTallyPhase.field_i, (byte) -41, BallTallyStep.field_f);

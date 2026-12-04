@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class WallTile extends bo implements Cloneable {
+final class WallTile extends CloneableTileOverlay implements Cloneable {
     static int field_v;
     static java.applet.Applet field_w;
     static int field_x;

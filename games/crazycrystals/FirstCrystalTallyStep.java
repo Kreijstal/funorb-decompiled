@@ -22,7 +22,7 @@ abstract class FirstCrystalTallyStep extends TileScoreTallyStep {
         var3 = CrazyCrystals.field_B;
         try {
           var1 = HighScoreNameEntry.field_f;
-          while (cn.b(114)) {
+          while (cn.isNextReflectionCheckReady(114)) {
             var1.writeCipheredByte(param0 ^ 8, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
@@ -83,9 +83,9 @@ abstract class FirstCrystalTallyStep extends TileScoreTallyStep {
     final static int getOverlayContentHeight(byte param0) {
         if (param0 < 58) {
           FirstCrystalTallyStep.releaseDeclaredStaticReferences(-15);
-          return gp.field_a;
+          return NumericParsingSupport.field_a;
         }
-        return gp.field_a;
+        return NumericParsingSupport.field_a;
     }
 
     final int getPlayerTallyItemCount(int param0, int param1) {

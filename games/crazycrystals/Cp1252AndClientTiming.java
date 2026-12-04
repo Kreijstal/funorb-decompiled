@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dg {
+final class Cp1252AndClientTiming {
     static String field_a;
 
     final static void setTargetFrameRate(boolean param0, int param1) {
@@ -491,13 +491,13 @@ final class dg {
         ClientClockSupport.field_b = null;
         SurvivalBonus.field_l.clear(22800);
         FrameTimer.field_b[CrystalTile.field_o] = 0;
-        so.field_h.clear(22800);
+        WhirlpoolLookupTables.field_h.clear(22800);
         StyledWidgetRenderer.field_s = 0;
         if (param0 <= -25) {
           InteractiveWidget.field_y = 0;
           return;
         }
-        dg.encodeCp1252Character('ￚ', 73);
+        Cp1252AndClientTiming.encodeCp1252Character('ￚ', 73);
         InteractiveWidget.field_y = 0;
     }
 

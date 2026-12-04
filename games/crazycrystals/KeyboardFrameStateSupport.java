@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ao {
+final class KeyboardFrameStateSupport {
     static String field_c;
     static String field_d;
     static int field_e;
@@ -12,7 +12,7 @@ final class ao {
         return param0 & param1;
     }
 
-    final static void a(byte param0) {
+    final static void applyQueuedKeyboardChanges(byte param0) {
         int var2 = 0;
         int var4 = 0;
         Throwable decompiledCaughtException = null;
@@ -28,16 +28,16 @@ final class ao {
             if (param0 >= -32) {
               return;
             }
-            if (bo.field_n < 0) {
+            if (CloneableTileOverlay.field_n < 0) {
               var5 = 0;
               var2 = var5;
               while (var5 < 112) {
                 MusicPatchEnvelope.field_k[var5] = false;
                 var5++;
               }
-              bo.field_n = ContentTransitionDialog.field_Z;
+              CloneableTileOverlay.field_n = ContentTransitionDialog.field_Z;
             } else {
-              while (bo.field_n != ContentTransitionDialog.field_Z) {
+              while (CloneableTileOverlay.field_n != ContentTransitionDialog.field_Z) {
                 var2 = MusicPatchNode.field_n[ContentTransitionDialog.field_Z];
                 ContentTransitionDialog.field_Z = 127 & ContentTransitionDialog.field_Z + 1;
                 if (var2 < 0) {

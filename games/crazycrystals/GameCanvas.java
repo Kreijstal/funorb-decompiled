@@ -58,12 +58,12 @@ final class GameCanvas extends java.awt.Canvas {
             ResourceArchive var6 = (ResourceArchive) null;
             GameCanvas.a((byte) 43, (ResourceArchive) null, false, (ResourceArchive) null, (ResourceArchive) null);
           }
-          RadialSelectorRenderer.field_e = lc.createNameAvailabilityCheck("", (byte) 51);
+          RadialSelectorRenderer.field_e = AccountCreationAndBoardSupport.createNameAvailabilityCheck("", (byte) 51);
           RadialSelectorRenderer.field_e.completeNameAvailabilityCheck(106, false);
           NameAvailabilityCheck.loadCommonInterfaceAssets(4, param1, param4, param3);
           MeshMaterial.a(-3121);
-          sg.field_b = SocketConnector.field_e;
-          lc.field_c = SocketConnector.field_e;
+          AccountNameCheckStatus.field_b = SocketConnector.field_e;
+          AccountCreationAndBoardSupport.field_c = SocketConnector.field_e;
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "pg.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -130,7 +130,7 @@ final class GameCanvas extends java.awt.Canvas {
             stackIn_38_0 = var7;
             return stackIn_38_0;
           }
-          bo.exitFullscreenFrame(param4, var7, 1);
+          CloneableTileOverlay.exitFullscreenFrame(param4, var7, 1);
           stackIn_36_0 = null;
           return (java.awt.Frame) (stackIn_36_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

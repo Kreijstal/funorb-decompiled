@@ -79,7 +79,7 @@ abstract class ArchiveProvider {
         if (param0 != 6) {
           return true;
         }
-        return sg.field_b == ResultScenePhase.field_b ? true : false;
+        return AccountNameCheckStatus.field_b == ResultScenePhase.field_b ? true : false;
     }
 
     static {

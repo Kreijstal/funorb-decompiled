@@ -12,14 +12,14 @@ final class hc {
           ModalDialog.field_D = null;
         }
         BallClearingBonus.field_j = TextLineMetrics.field_c;
-        ScrollArrowButton.field_j = df.field_c;
+        ScrollArrowButton.field_j = ContactSortAndLevelState.field_c;
         ArchiveNetworkClient.field_l = AccountNameAvailabilityValidator.field_k;
         LoginMethodToken.field_g = LoginPanel.field_I;
         LevelProgressUpdate.field_h = AdvanceLevelAfterTallyPhase.field_e;
         WeightedLruCache.field_a = ValidationStatusIcon.field_F;
         fp.field_a = CheckboxRenderer.field_g;
         je.field_j = NameSuggestionsPanel.field_F;
-        ll.resetAndStartCurrentLevel(-94, param0, false);
+        LevelBoardSetup.resetAndStartCurrentLevel(-94, param0, false);
         FrontendMenu.field_c = param1 ? true : false;
     }
 

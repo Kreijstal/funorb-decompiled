@@ -94,7 +94,7 @@ abstract class TextLayout {
         }
     }
 
-    final static void a(int param0, hp param1, byte param2) {
+    final static void a(int param0, HighScoreSubmission param1, byte param2) {
         CipherPacketBuffer var8 = null;
         CipherPacketBuffer var9 = null;
         int var4 = 0;
@@ -176,8 +176,8 @@ abstract class TextLayout {
         TextLineMetrics var4 = null;
         int var5 = CrazyCrystals.field_B;
         if (param1 != 62) {
-          hp var6 = (hp) null;
-          TextLayout.a(-55, (hp) null, (byte) 111);
+          HighScoreSubmission var6 = (HighScoreSubmission) null;
+          TextLayout.a(-55, (HighScoreSubmission) null, (byte) 111);
         }
         for (var3 = 0; var3 < this.field_h.length; var3++) {
           var4 = this.field_h[var3];
@@ -299,14 +299,14 @@ abstract class TextLayout {
             }
             var2 = 1;
           }
-          DefaultTextWidgetRenderer.field_l.updatePointerSelection(0, SecondaryNodeDeque.a(-1013410975, to.field_a, ProfileDataRequest.field_h), SecondaryNodeDeque.a(-1013410975, ScoreModifierCountStep.field_i, IsaacRandom.field_h));
+          DefaultTextWidgetRenderer.field_l.updatePointerSelection(0, SecondaryNodeDeque.a(-1013410975, LoadingScreenState.field_a, ProfileDataRequest.field_h), SecondaryNodeDeque.a(-1013410975, ScoreModifierCountStep.field_i, IsaacRandom.field_h));
           if (DefaultTextWidgetRenderer.field_l.isClickOrConfirmRequested(param0)) {
             var1_int = 1;
           }
           var3 = 0;
           if (var1_int != 0 &&
             DefaultTextWidgetRenderer.field_l.field_c >= 0) {
-            var3 = sn.field_a[DefaultTextWidgetRenderer.field_l.field_c];
+            var3 = ClientTextEncoding.field_a[DefaultTextWidgetRenderer.field_l.field_c];
             if (var3 == 2 ||
               var3 == 5) {
               FullscreenStatusDialog.f(false);

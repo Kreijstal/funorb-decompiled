@@ -380,7 +380,7 @@ class UiWidget extends IntrusiveNode {
                     }
                   }
                 } else {
-                  if (this.pointerPressed(param3, ProfileDataRequest.field_h, this, false, param0, WallTile.field_v, to.field_a)) {
+                  if (this.pointerPressed(param3, ProfileDataRequest.field_h, this, false, param0, WallTile.field_v, LoadingScreenState.field_a)) {
                     param2 = false;
                     if (var7 == 0) {
                       if (gg.field_c == 0 &&
@@ -422,7 +422,7 @@ class UiWidget extends IntrusiveNode {
             }
             regionExit2: {
               if (WallTile.field_v != 0) {
-                if (this.pointerPressed(param3, ProfileDataRequest.field_h, this, false, param0, WallTile.field_v, to.field_a)) {
+                if (this.pointerPressed(param3, ProfileDataRequest.field_h, this, false, param0, WallTile.field_v, LoadingScreenState.field_a)) {
                   param2 = false;
                   if (var7 == 0) {
                     break regionExit2;

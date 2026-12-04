@@ -350,7 +350,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             fieldTemp$1 = ArchiveNetworkClient.field_g;
             ArchiveNetworkClient.field_g = ArchiveNetworkClient.field_g + 1;
             var6_ref.field_db = fieldTemp$1;
-            df.field_b.addLast(0, var6_ref);
+            ContactSortAndLevelState.field_b.addLast(0, var6_ref);
           }
           if (null != var3Lifetime1) {
             var3Lifetime1 = ((String) (var3Lifetime1)).intern();
@@ -358,15 +358,15 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           var6_ref.field_cb = (String) (var3Lifetime1);
           var6_ref.field_fb = var4_ref_StringLifetime1;
           var6_ref.unlink(param0);
-          var7_ref = (ContactListEntry) (df.field_b.beginForward(32073));
+          var7_ref = (ContactListEntry) (ContactSortAndLevelState.field_b.beginForward(32073));
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
             if (var7_ref != null) {
               stackIn_67_0 = var6_ref;
               decompiledFrameRemainder0 = (var8 == 0);
               if ((decompiledFrameRemainder0) &&
-                (ll.sortsAfterContact(stackIn_67_0, 0, var7_ref))) {
-                var7_ref = (ContactListEntry) (df.field_b.nextForward(false));
+                (LevelBoardSetup.sortsAfterContact(stackIn_67_0, 0, var7_ref))) {
+                var7_ref = (ContactListEntry) (ContactSortAndLevelState.field_b.nextForward(false));
                 continue;
               }
             }
@@ -382,7 +382,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             }
             break;
           }
-          df.field_b.addLast(0, var6_ref);
+          ContactSortAndLevelState.field_b.addLast(0, var6_ref);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

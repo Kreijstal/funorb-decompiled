@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nn {
+final class AccountNameCheckResultState {
     static AccountServiceResult field_a;
     static String field_b;
     private static String field_z;
 
     public static void clearStaticReferences(int param0) {
         if (param0 >= -121) {
-          nn.clearStaticReferences(125);
+          AccountNameCheckResultState.clearStaticReferences(125);
           field_a = null;
           field_b = null;
           return;

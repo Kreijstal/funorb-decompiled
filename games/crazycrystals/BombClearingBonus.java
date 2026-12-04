@@ -120,12 +120,12 @@ final class BombClearingBonus extends ScoreModifier {
         field_j = null;
     }
 
-    final static void queueAndWriteScoreSubmission(int param0, int param1, hp param2) {
+    final static void queueAndWriteScoreSubmission(int param0, int param1, HighScoreSubmission param2) {
         try {
           if (param1 <= 37) {
             field_h = (java.awt.Image) null;
           }
-          cf.field_c.addLast(0, param2);
+          HighScoreAndQuickChatSupport.field_c.addLast(0, param2);
           TextLayout.a(param0, param2, (byte) -123);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ba.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');

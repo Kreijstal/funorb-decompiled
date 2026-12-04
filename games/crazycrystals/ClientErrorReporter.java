@@ -128,7 +128,7 @@ final class ClientErrorReporter {
           for (var3 = 0; je.field_i.length > var3; var3++) {
             var4 = ClientContextException.field_b[var3];
             if (0 > var4) {
-              var5 = ao.field_e;
+              var5 = KeyboardFrameStateSupport.field_e;
             } else {
               if (var4 == DefaultTextWidgetRenderer.field_l.field_c) {
                 var5 = PasswordValidator.field_i;
@@ -186,7 +186,7 @@ final class ClientErrorReporter {
               var9 = stackIn_44_0;
               var1_int = var1_int + MouseInputHandler.field_a;
               if (var9 != null) {
-                var9.drawFrame(-to.field_d + var8Lifetime1, 2, var1_int, (SoundCache.field_c << 1) + BouncyBall.field_w, var7Lifetime1 + (to.field_d << 1));
+                var9.drawFrame(-LoadingScreenState.field_d + var8Lifetime1, 2, var1_int, (SoundCache.field_c << 1) + BouncyBall.field_w, var7Lifetime1 + (LoadingScreenState.field_d << 1));
               }
               var1_int = var1_int + SoundCache.field_c;
             }

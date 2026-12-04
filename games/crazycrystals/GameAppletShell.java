@@ -146,11 +146,11 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                lc.recordMaximumHeapMegabytes(24536);
+                AccountCreationAndBoardSupport.recordMaximumHeapMegabytes(24536);
                 this.b(-42);
                 MusicPatch.field_o = DraggableWidgetContainer.createComponentRasterBuffer(SocketArchiveNetworkClient.field_r, 6641, (java.awt.Component) ((Object) DialogMessagePane.field_D), AccountFormValue.field_f);
                 this.initializeClient((byte) -82);
-                MouseWheelInput.field_h = sn.createNanoFrameTimer(27801);
+                MouseWheelInput.field_h = ClientTextEncoding.createNanoFrameTimer(27801);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (0L != FirstCrystalRevealStep.field_j) {
@@ -169,7 +169,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   do {
                     if (!(var3 < LevelMusicCatalog.field_a)) {
                       this.renderAppletFrame((byte) 122);
-                      so.postAwtWakeupEvent(DialogMessagePane.field_D, ResultScene.field_a, true);
+                      WhirlpoolLookupTables.postAwtWakeupEvent(DialogMessagePane.field_D, ResultScene.field_a, true);
                       break;
                     }
                     this.processClientTick(2648);
@@ -504,7 +504,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           OffsetEntityTile.field_t = true;
           DisplayMode.field_f = true;
           PlayerElectrocutionAnimation.field_f = false;
-          bd.field_m = ClientClockSupport.correctedCurrentTimeMillis((byte) 95);
+          SharedExplosionResources.field_m = ClientClockSupport.correctedCurrentTimeMillis((byte) 95);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -543,7 +543,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             !StartupUiState.field_g) {
             DisplayMode.field_f = true;
             if (DialogMessagePane.field_H &&
-              -bd.field_m + ClientClockSupport.correctedCurrentTimeMillis((byte) -23) > 1000L) {
+              -SharedExplosionResources.field_m + ClientClockSupport.correctedCurrentTimeMillis((byte) -23) > 1000L) {
               var2 = param0.getClipBounds();
               if (null != var2) {
                 if (MouseWheelInput.field_c > var2.width) {

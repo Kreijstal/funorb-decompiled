@@ -306,7 +306,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             var3_int = param0.length;
             this.field_B = new String[var3_int];
             for (var4_int = 0; var4_int < var3_int; var4_int++) {
-              this.field_B[var4_int] = BombCountStep.a((byte) 127, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
+              this.field_B[var4_int] = BombCountStep.formatCanonicalDisplayName((byte) 127, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
             }
             var4 = new TextLinkRenderer(AsyncUrlDownload.field_h, 0, 1);
             this.field_D = new InteractiveWidget[var3_int + 1];

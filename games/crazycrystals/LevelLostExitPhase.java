@@ -104,7 +104,7 @@ final class LevelLostExitPhase extends ResultScenePhase {
           var5 = new StringBuilder(var4);
           for (var6 = var2_int; var6 < var3; var6++) {
             var7 = param1.charAt(var6);
-            if (SpiderWebTile.a((byte) -96, (char) var7)) {
+            if (SpiderWebTile.isAllowedNormalizedNameCharacter((byte) -96, (char) var7)) {
               var8 = ImageProducerRasterBuffer.normalizeAccountNameCharacter(235, (char) var7);
               if (0 != var8) {
                 discarded$0 = var5.append((char) var8);
@@ -161,10 +161,10 @@ final class LevelLostExitPhase extends ResultScenePhase {
           StartupProgressState.field_e = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(SpiderCountStep.field_l, 100, 0));
           AwtRasterBuffer.field_a = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(LoginCredentials.field_d, 100, 0));
           ClientExceptionSupport.field_d = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ValidationStatusWidget.field_H, 100, 0));
-          ClientErrorReporter.field_b = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(cf.field_f, 100, 0));
+          ClientErrorReporter.field_b = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(HighScoreAndQuickChatSupport.field_f, 100, 0));
           SoundCache.field_h = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ArchiveLoadTask.field_a, 100, 0));
-          WidgetStateStyle.field_b = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(jc.field_a, 100, 0));
-          so.field_g = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ViewportSizingController.field_e, 100, 0));
+          WidgetStateStyle.field_b = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(CampaignProgressLoadState.field_a, 100, 0));
+          WhirlpoolLookupTables.field_g = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ViewportSizingController.field_e, 100, 0));
           BallClearingBonus.field_h = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(RadialSelectorRenderer.field_j, 100, 0));
           FullscreenFocusCanvas.field_c = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(MouseWheelInput.field_k, (int)(Math.random() * 11.0) + 95, 0));
           cn.field_e = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(DefaultTextWidgetRenderer.field_d, 95 + (int)(Math.random() * 11.0), 0));

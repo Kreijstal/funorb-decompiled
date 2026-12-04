@@ -90,13 +90,13 @@ abstract class ArchiveRequest extends DualLinkNode {
               stackIn_62_1 = -51;
               if (var30 != 0) {
                 if (stackIn_62_0 < stackIn_62_1) {
-                  if (cf.field_b.length <= var18) {
+                  if (HighScoreAndQuickChatSupport.field_b.length <= var18) {
                     break scanLoop1;
                   }
                   var19 = param1.field_a[var18];
                   var20 = param1.field_N[var18];
                   var21 = param1.field_u[var18];
-                  cf.field_b[var18] = var15 * var21 + var12 * var20 + var9 * var19 >> 16;
+                  HighScoreAndQuickChatSupport.field_b[var18] = var15 * var21 + var12 * var20 + var9 * var19 >> 16;
                   EmailValidationError.field_a[var18] = var21 * var16 + var13 * var20 + var19 * var10 >> 16;
                   ArchiveLoadingProgress.field_d[var18] = var19 * var11 - (-(var14 * var20) - var21 * var17) >> 16;
                   var18++;
@@ -105,11 +105,11 @@ abstract class ArchiveRequest extends DualLinkNode {
                 break scanLoop1;
               }
               if (stackIn_62_0 > stackIn_62_1) {
-                cf.field_g[var23] = -2147483648;
+                HighScoreAndQuickChatSupport.field_g[var23] = -2147483648;
               } else {
                 ClientExceptionSupport.field_a[var23] = var21 + var27 / var29;
                 DisplayNameSelectionPanel.field_E[var23] = var28 / var29 + var22;
-                cf.field_g[var23] = var29;
+                HighScoreAndQuickChatSupport.field_g[var23] = var29;
                 if (var29 > var8) {
                   var8 = var29;
                 }
@@ -152,7 +152,7 @@ abstract class ArchiveRequest extends DualLinkNode {
                 var24 = param1.field_z[var23];
                 var25 = param1.field_m[var23];
                 var26 = param1.field_y[var23];
-                hp.field_q[var23] = (var18 * var26 + var25 * var15 + var24 * var12 >> 16) + var9;
+                HighScoreSubmission.field_q[var23] = (var18 * var26 + var25 * var15 + var24 * var12 >> 16) + var9;
                 KeyboardInputHandler.field_e[var23] = var10 + (var25 * var16 + (var13 * var24 + var19 * var26) >> 16);
                 d.field_a[var23] = (var25 * var17 + var24 * var14 + var26 * var20 >> 16) + var11;
                 var23++;
@@ -183,13 +183,13 @@ abstract class ArchiveRequest extends DualLinkNode {
               if (stackIn_62_0 >= stackIn_62_1) {
                 break;
               }
-              if (cf.field_b.length <= var18) {
+              if (HighScoreAndQuickChatSupport.field_b.length <= var18) {
                 break;
               }
               var19 = param1.field_a[var18];
               var20 = param1.field_N[var18];
               var21 = param1.field_u[var18];
-              cf.field_b[var18] = var15 * var21 + var12 * var20 + var9 * var19 >> 16;
+              HighScoreAndQuickChatSupport.field_b[var18] = var15 * var21 + var12 * var20 + var9 * var19 >> 16;
               EmailValidationError.field_a[var18] = var21 * var16 + var13 * var20 + var19 * var10 >> 16;
               ArchiveLoadingProgress.field_d[var18] = var19 * var11 - (-(var14 * var20) - var21 * var17) >> 16;
               var18++;
@@ -241,7 +241,7 @@ abstract class ArchiveRequest extends DualLinkNode {
             ArchiveRequest.a((byte) 54);
           }
           if (ArchivedSpriteDecoder.decodeArchivedSpriteSheet(param2, param0, true, param1)) {
-            stackIn_7_0 = mm.createDecodedRgbSprites(71);
+            stackIn_7_0 = SpriteAndCanvasSupport.createDecodedRgbSprites(71);
             return stackIn_7_0;
           }
           stackIn_5_0 = null;

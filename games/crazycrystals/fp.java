@@ -18,7 +18,7 @@ final class fp {
           field_e = null;
           return;
         }
-        fp.a(true, false, false, (byte) 3);
+        fp.getSaveResultsAlternativePrompt(true, false, false, (byte) 3);
         field_b = null;
         field_e = null;
     }
@@ -27,7 +27,7 @@ final class fp {
         throw new IllegalStateException();
     }
 
-    final static String a(boolean param0, boolean param1, boolean param2, byte param3) {
+    final static String getSaveResultsAlternativePrompt(boolean param0, boolean param1, boolean param2, byte param3) {
         int var4 = 0;
         if (param0) {
           var4 += 4;

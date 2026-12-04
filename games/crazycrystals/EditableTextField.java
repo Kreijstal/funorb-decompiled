@@ -529,7 +529,7 @@ class EditableTextField extends InteractiveWidget {
             stackIn_11_0 = 3;
             return stackIn_11_0;
           }
-          if (ResultScenePhase.field_b == sg.field_b) {
+          if (ResultScenePhase.field_b == AccountNameCheckStatus.field_b) {
             stackIn_14_0 = 1;
             return stackIn_14_0;
           }
@@ -537,7 +537,7 @@ class EditableTextField extends InteractiveWidget {
             stackIn_17_0 = 1;
             return stackIn_17_0;
           }
-          if (ResultScenePhase.field_b == lc.field_c) {
+          if (ResultScenePhase.field_b == AccountCreationAndBoardSupport.field_c) {
             stackIn_21_0 = 2;
             return stackIn_21_0;
           }

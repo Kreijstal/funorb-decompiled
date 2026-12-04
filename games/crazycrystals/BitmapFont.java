@@ -111,7 +111,7 @@ abstract class BitmapFont extends DualLinkNode {
             }
             if ((decompiledFrameRemainder0) &&
               (var2 == -1)) {
-              var7 = (char)(dg.encodeCp1252Character((char) var7, 17176) & 255);
+              var7 = (char)(Cp1252AndClientTiming.encodeCp1252Character((char) var7, 17176) & 255);
               var4 = var4 + this.field_G[var7];
               if (this.field_F != null &&
                 var3 != 0) {
@@ -282,7 +282,7 @@ abstract class BitmapFont extends DualLinkNode {
             if (var9 == -1) {
               if (var14 != 0) {
                 discarded$3 = field_x.append((char) var14);
-                var14 = (char)(dg.encodeCp1252Character((char) var14, 17176) & 255);
+                var14 = (char)(Cp1252AndClientTiming.encodeCp1252Character((char) var14, 17176) & 255);
                 var4 = var4 + this.field_G[var14];
                 if (this.field_F != null &&
                   var10 != 0) {
@@ -412,7 +412,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 }
                               } else {
                                 var7 = (CharSequence) ((Object) param0.substring(5));
-                                field_E = gp.parseIntInRadix(var7, (byte) 97, 16);
+                                field_E = NumericParsingSupport.parseIntInRadix(var7, (byte) 97, 16);
                               }
                             } else {
                               field_n = -1;
@@ -422,7 +422,7 @@ abstract class BitmapFont extends DualLinkNode {
                           }
                         } else {
                           var6 = (CharSequence) ((Object) param0.substring(2));
-                          field_n = gp.parseIntInRadix(var6, (byte) 97, 16);
+                          field_n = NumericParsingSupport.parseIntInRadix(var6, (byte) 97, 16);
                         }
                       } else {
                         field_m = -1;
@@ -432,7 +432,7 @@ abstract class BitmapFont extends DualLinkNode {
                     }
                   } else {
                     var5 = (CharSequence) ((Object) param0.substring(4));
-                    field_m = gp.parseIntInRadix(var5, (byte) 97, 16);
+                    field_m = NumericParsingSupport.parseIntInRadix(var5, (byte) 97, 16);
                   }
                 } else {
                   field_l = field_r;
@@ -446,7 +446,7 @@ abstract class BitmapFont extends DualLinkNode {
             }
           } else {
             var3 = (CharSequence) ((Object) param0.substring(4));
-            field_v = gp.parseIntInRadix(var3, (byte) 97, 16);
+            field_v = NumericParsingSupport.parseIntInRadix(var3, (byte) 97, 16);
           }
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -455,7 +455,7 @@ abstract class BitmapFont extends DualLinkNode {
     }
 
     final int charWidth(char param0) {
-        return this.field_G[dg.encodeCp1252Character(param0, 17176) & 255];
+        return this.field_G[Cp1252AndClientTiming.encodeCp1252Character(param0, 17176) & 255];
     }
 
     final int drawParagraphAlpha(String param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10) {
@@ -722,7 +722,7 @@ abstract class BitmapFont extends DualLinkNode {
             }
             if ((decompiledFrameRemainder0) &&
               (var4 == -1)) {
-              var8 = (char)(dg.encodeCp1252Character((char) var8, 17176) & 255);
+              var8 = (char)(Cp1252AndClientTiming.encodeCp1252Character((char) var8, 17176) & 255);
               if (this.field_F != null &&
                 var5 != 0) {
                 param1 = param1 + this.field_F[(var5 << 8) + var8];

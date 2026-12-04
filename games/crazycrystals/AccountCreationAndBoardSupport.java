@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lc {
+final class AccountCreationAndBoardSupport {
     static AccountRequestState field_c;
     static int field_e;
     static String field_b;
@@ -12,7 +12,7 @@ final class lc {
         field_c = null;
         field_b = null;
         if (param0 >= -10) {
-          lc.recordMaximumHeapMegabytes(-1);
+          AccountCreationAndBoardSupport.recordMaximumHeapMegabytes(-1);
         }
     }
 
@@ -52,7 +52,7 @@ final class lc {
         }
     }
 
-    final static void a(int param0) {
+    final static void shiftColumnBoardRowsUp(int param0) {
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;

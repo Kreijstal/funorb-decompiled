@@ -69,7 +69,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
           var3Lifetime1 = AsyncUrlDownload.field_j[9] >> 8;
           var4 = AsyncUrlDownload.field_j[10] >> 8;
           var5Lifetime1 = AsyncUrlDownload.field_j[11] >> 8;
-          var6Lifetime1 = sn.field_c << 4;
+          var6Lifetime1 = ClientTextEncoding.field_c << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = FirstCrystalTallyStep.sampleFixedPointSine(var6Lifetime1, (byte) -23) >> 8;
           var9Lifetime1 = IntrusiveDequeIterator.sampleFixedPointCosine(var6Lifetime1, 500) >> 8;
@@ -306,15 +306,15 @@ final class LevelCompleteScene extends AnimatedResultScene {
         var8 = 0;
         var6Lifetime1 = var8;
         while (var8 < var4Lifetime1) {
-          FloatingScoreLabel.field_a[15][HighscoreCategoryMenu.field_l[var8]] = aj.field_s;
-          FloatingScoreLabel.field_a[15][HighscoreCategoryMenu.field_l[var8] + 1] = aj.field_s;
-          FloatingScoreLabel.field_a[15][2 + HighscoreCategoryMenu.field_l[var8]] = aj.field_s;
-          FloatingScoreLabel.field_a[16][HighscoreCategoryMenu.field_l[var8]] = aj.field_s;
-          FloatingScoreLabel.field_a[16][HighscoreCategoryMenu.field_l[var8] + 1] = aj.field_s;
-          FloatingScoreLabel.field_a[16][HighscoreCategoryMenu.field_l[var8] + 2] = aj.field_s;
-          FloatingScoreLabel.field_a[17][HighscoreCategoryMenu.field_l[var8]] = aj.field_s;
-          FloatingScoreLabel.field_a[17][1 + HighscoreCategoryMenu.field_l[var8]] = aj.field_s;
-          FloatingScoreLabel.field_a[17][2 + HighscoreCategoryMenu.field_l[var8]] = aj.field_s;
+          FloatingScoreLabel.field_a[15][HighscoreCategoryMenu.field_l[var8]] = TallyExplosionOverlay.field_s;
+          FloatingScoreLabel.field_a[15][HighscoreCategoryMenu.field_l[var8] + 1] = TallyExplosionOverlay.field_s;
+          FloatingScoreLabel.field_a[15][2 + HighscoreCategoryMenu.field_l[var8]] = TallyExplosionOverlay.field_s;
+          FloatingScoreLabel.field_a[16][HighscoreCategoryMenu.field_l[var8]] = TallyExplosionOverlay.field_s;
+          FloatingScoreLabel.field_a[16][HighscoreCategoryMenu.field_l[var8] + 1] = TallyExplosionOverlay.field_s;
+          FloatingScoreLabel.field_a[16][HighscoreCategoryMenu.field_l[var8] + 2] = TallyExplosionOverlay.field_s;
+          FloatingScoreLabel.field_a[17][HighscoreCategoryMenu.field_l[var8]] = TallyExplosionOverlay.field_s;
+          FloatingScoreLabel.field_a[17][1 + HighscoreCategoryMenu.field_l[var8]] = TallyExplosionOverlay.field_s;
+          FloatingScoreLabel.field_a[17][2 + HighscoreCategoryMenu.field_l[var8]] = TallyExplosionOverlay.field_s;
           var8++;
         }
         GameLoginHandshake.field_b = (int)Math.floor(-172.5);
@@ -326,7 +326,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
         if (param0 != -1) {
           this.field_g = 31;
         }
-        kj.clearScoreTallyTemporaryData((byte) 37);
+        ChatHistoryAndTallySupport.clearScoreTallyTemporaryData((byte) 37);
     }
 
     private final void buildPlayerBonusBreakdowns(int param0) {

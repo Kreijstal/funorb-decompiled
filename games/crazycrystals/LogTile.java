@@ -111,7 +111,7 @@ final class LogTile extends TileOverlay implements Cloneable {
             field_m = -6L;
           }
           cn.field_e.accumulateSpatialSound(64, 12 * param2, 12 * param1, 0, (byte) -111);
-          stackIn_3_0 = new ExplosionTileOverlay(param0, bd.field_n, this.field_l, true);
+          stackIn_3_0 = new ExplosionTileOverlay(param0, SharedExplosionResources.field_n, this.field_l, true);
           return (PuzzleTile) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

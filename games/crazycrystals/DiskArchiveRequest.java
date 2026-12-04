@@ -55,10 +55,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = decompiledCaughtException;
             }
-            if (to.field_f == null) {
+            if (LoadingScreenState.field_f == null) {
               return param0.getParameter("settings");
             }
-            stackIn_16_0 = to.field_f;
+            stackIn_16_0 = LoadingScreenState.field_f;
             return stackIn_16_0;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

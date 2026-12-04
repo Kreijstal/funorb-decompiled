@@ -338,7 +338,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isAllowedNormalizedNameCharacter(byte param0, char param1) {
         char[] var2 = null;
         int var3 = 0;
         int var4 = 0;

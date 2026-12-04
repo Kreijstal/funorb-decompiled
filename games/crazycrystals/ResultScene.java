@@ -12,7 +12,7 @@ abstract class ResultScene {
           Throwable decompiledCaughtException = null;
           try {
             if (PlayerAnimationSprites.field_b == null) {
-              PlayerAnimationSprites.field_b = gf.field_b.requestDirectSocket(LevelLostExitPhase.field_j, false, df.field_a);
+              PlayerAnimationSprites.field_b = gf.field_b.requestDirectSocket(LevelLostExitPhase.field_j, false, ContactSortAndLevelState.field_a);
             }
             if (PlayerAnimationSprites.field_b.status == 0) {
               return false;
@@ -33,7 +33,7 @@ abstract class ResultScene {
                 CheckboxRenderer.field_m = stackIn_14_0;
                 PositionedTileEntity.field_n = stackIn_14_0;
                 Bzip2State.field_u = stackIn_14_0;
-                ScoreTallyRevealPhase.field_k = cf.field_a;
+                ScoreTallyRevealPhase.field_k = HighScoreAndQuickChatSupport.field_a;
                 EmailFormatValidator.a(SpriteGeometry.field_r, GuestAccountMenu.field_f, 12, (PacketBuffer) ((Object) HighScoreNameEntry.field_f), ProgressDialog.field_T);
                 HighScoreTableRequest.flushGameConnectionOutput(-1, (byte) -48);
                 decompiledRegionSelector0 = false;

@@ -117,7 +117,7 @@ final class ScoreTransferStep extends ResultScenePhase {
           }
           var9Lifetime1 = 9 + (HighscoreCategoryMenu.field_l[var6Lifetime2] - 1);
           while (var8Lifetime1 >= 8) {
-            FloatingScoreLabel.field_a[14][var9Lifetime1] = aj.field_s;
+            FloatingScoreLabel.field_a[14][var9Lifetime1] = TallyExplosionOverlay.field_s;
             var8Lifetime1 -= 15;
             var9Lifetime1--;
           }

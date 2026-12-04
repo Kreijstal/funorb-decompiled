@@ -9,7 +9,7 @@ final class ServicePayloadRequest extends IntrusiveNode {
         CampaignKeyRequest var4 = new CampaignKeyRequest();
         var4.field_k = param1;
         var4.field_f = param3;
-        hd.field_c.addLast(param0, var4);
+        RasterStateSupport.field_c.addLast(param0, var4);
         DropTargetWidgetContainer.writeCampaignKeyRequest((byte) 121, param2, var4);
         return var4;
     }

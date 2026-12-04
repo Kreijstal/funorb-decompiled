@@ -33,7 +33,7 @@ final class BoundedRandomAccessFile {
     final static boolean c(int param0) {
         if (param0 != -11) {
           BoundedRandomAccessFile.b(-7);
-          if (hp.field_s < 10) {
+          if (HighScoreSubmission.field_s < 10) {
             return false;
           }
           if (!field_c) {
@@ -41,7 +41,7 @@ final class BoundedRandomAccessFile {
           }
           return false;
         }
-        if (hp.field_s < 10) {
+        if (HighScoreSubmission.field_s < 10) {
           return false;
         }
         if (!field_c) {

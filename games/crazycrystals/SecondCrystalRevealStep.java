@@ -39,7 +39,7 @@ final class SecondCrystalRevealStep extends SecondCrystalTallyStep {
         }
     }
 
-    final static void a(LaserTraceCursor param0, boolean param1, PuzzleTile[][] param2, byte param3) {
+    final static void propagateLaserThroughBoard(LaserTraceCursor param0, boolean param1, PuzzleTile[][] param2, byte param3) {
         int var5 = 0;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
@@ -61,7 +61,7 @@ final class SecondCrystalRevealStep extends SecondCrystalTallyStep {
           if (param3 >= 18) {
             return;
           }
-          SecondCrystalRevealStep.a((LaserTraceCursor) null, true, (PuzzleTile[][]) null, (byte) 24);
+          SecondCrystalRevealStep.propagateLaserThroughBoard((LaserTraceCursor) null, true, (PuzzleTile[][]) null, (byte) 24);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -90,13 +90,13 @@ final class SecondCrystalRevealStep extends SecondCrystalTallyStep {
         this.field_h = 0;
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean isCampaignReadyToPlay(boolean param0) {
         if (!param0) {
           SecondCrystalRevealStep.clearStaticReferences(false);
           if (ModalDialogHost.field_z[0 >= DelayedIncomingPacket.field_l ? 1 : 2] == null) {
             return false;
           }
-          if (!jc.field_b) {
+          if (!CampaignProgressLoadState.field_b) {
             return rc.isOfflinePlayActive(-82) ? true : false;
           }
           if (!BouncyBall.field_y) {
@@ -107,7 +107,7 @@ final class SecondCrystalRevealStep extends SecondCrystalTallyStep {
         if (ModalDialogHost.field_z[0 >= DelayedIncomingPacket.field_l ? 1 : 2] == null) {
           return false;
         }
-        if (jc.field_b) {
+        if (CampaignProgressLoadState.field_b) {
           if (BouncyBall.field_y) {
             return true;
           }

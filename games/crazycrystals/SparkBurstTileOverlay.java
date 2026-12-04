@@ -296,7 +296,7 @@ final class SparkBurstTileOverlay extends TileOverlay {
         if (param0 != 250) {
           field_t = -10;
         }
-        return 250 < sn.field_c ? true : false;
+        return 250 < ClientTextEncoding.field_c ? true : false;
     }
 
     final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {

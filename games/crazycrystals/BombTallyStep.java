@@ -7,7 +7,7 @@ abstract class BombTallyStep extends TileScoreTallyStep {
     static String field_h;
     static RgbSprite[] field_f;
 
-    final static void a(boolean param0, int param1) {
+    final static void toggleFullscreenMode(boolean param0, int param1) {
         if (RegistrationAgreementPane.field_E == null) {
           MarkedValueWidget.a(-32056, param0);
         } else {

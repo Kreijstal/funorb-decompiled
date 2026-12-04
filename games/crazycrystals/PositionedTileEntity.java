@@ -94,7 +94,7 @@ abstract class PositionedTileEntity extends TileOverlay {
             return (PuzzleTile) (this);
           }
           cn.field_e.accumulateSpatialSound(64, param2 * 12, param1 * 12, 0, (byte) -111);
-          var8 = new ExplosionTileOverlay(param0, bd.field_n, (PuzzleTile) null, true);
+          var8 = new ExplosionTileOverlay(param0, SharedExplosionResources.field_n, (PuzzleTile) null, true);
           var8.field_l = this.a(param1, param2, var8, -122, param3);
           stackIn_14_0 = var8;
           return (PuzzleTile) ((Object) stackIn_14_0);
@@ -817,7 +817,7 @@ abstract class PositionedTileEntity extends TileOverlay {
               }
               if (!this.handleDestructiveTileHit((byte) 42, param0, var5)) {
                 cn.field_e.accumulateSpatialSound(64, param1 * 12, 12 * param2, 0, (byte) -111);
-                param0[param2][param1] = (PuzzleTile) ((Object) new ExplosionTileOverlay(var5, bd.field_n, this.a(param2, param1, var5, 103, param0), true));
+                param0[param2][param1] = (PuzzleTile) ((Object) new ExplosionTileOverlay(var5, SharedExplosionResources.field_n, this.a(param2, param1, var5, 103, param0), true));
                 ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
                 LoginMethodToken.field_g = LoginMethodToken.field_g - ScrollArrowButton.field_j;
                 fp.field_a = fp.field_a - 4;
@@ -844,7 +844,7 @@ abstract class PositionedTileEntity extends TileOverlay {
               }
               cn.field_e.accumulateSpatialSound(64, param1 * 12, 12 * param2, 0, (byte) -111);
               param0[param2][param1] = this.a(param2, param1, var5, -119, param0);
-              param0[this.field_s + param2][this.field_o + param1] = (PuzzleTile) ((Object) new ExplosionTileOverlay(var5, bd.field_n, param0[this.field_s + param2][this.field_o + param1], true));
+              param0[this.field_s + param2][this.field_o + param1] = (PuzzleTile) ((Object) new ExplosionTileOverlay(var5, SharedExplosionResources.field_n, param0[this.field_s + param2][this.field_o + param1], true));
               LoginMethodToken.field_g = LoginMethodToken.field_g - ScrollArrowButton.field_j;
               ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
               LoginMethodToken.field_g = LoginMethodToken.field_g + ArchiveNetworkClient.field_l;
@@ -1124,7 +1124,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         return (PuzzleTile) null;
     }
 
-    final OffsetEntityTile d(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    final OffsetEntityTile findOwnedOffsetTile(int param0, int param1, PuzzleTile[][] param2, int param3) {
         PuzzleTile var5 = null;
         int var6 = 0;
         OffsetEntityTile stackIn_7_0 = null;

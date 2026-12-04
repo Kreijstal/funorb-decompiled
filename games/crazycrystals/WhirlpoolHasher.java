@@ -41,7 +41,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (8 > var2) {
-          this.field_k[var2] = SecondaryIntrusiveDeque.bitwiseXor(SecondaryIntrusiveDeque.bitwiseXor(ao.bitwiseAnd((long)this.field_c[var3 + 6] << 8, 65280L), SecondaryIntrusiveDeque.bitwiseXor(SecondaryIntrusiveDeque.bitwiseXor(SecondaryIntrusiveDeque.bitwiseXor(SecondaryIntrusiveDeque.bitwiseXor(ao.bitwiseAnd((long)this.field_c[2 + var3], 255L) << 40, SecondaryIntrusiveDeque.bitwiseXor((long)this.field_c[var3] << 56, ao.bitwiseAnd((long)this.field_c[var3 + 1], 255L) << 48)), ao.bitwiseAnd(255L, (long)this.field_c[var3 + 3]) << 32), ao.bitwiseAnd((long)this.field_c[var3 + 4] << 24, 4278190080L)), ao.bitwiseAnd((long)this.field_c[var3 + 5], 255L) << 16)), ao.bitwiseAnd(255L, (long)this.field_c[var3 + 7]));
+          this.field_k[var2] = SecondaryIntrusiveDeque.bitwiseXor(SecondaryIntrusiveDeque.bitwiseXor(KeyboardFrameStateSupport.bitwiseAnd((long)this.field_c[var3 + 6] << 8, 65280L), SecondaryIntrusiveDeque.bitwiseXor(SecondaryIntrusiveDeque.bitwiseXor(SecondaryIntrusiveDeque.bitwiseXor(SecondaryIntrusiveDeque.bitwiseXor(KeyboardFrameStateSupport.bitwiseAnd((long)this.field_c[2 + var3], 255L) << 40, SecondaryIntrusiveDeque.bitwiseXor((long)this.field_c[var3] << 56, KeyboardFrameStateSupport.bitwiseAnd((long)this.field_c[var3 + 1], 255L) << 48)), KeyboardFrameStateSupport.bitwiseAnd(255L, (long)this.field_c[var3 + 3]) << 32), KeyboardFrameStateSupport.bitwiseAnd((long)this.field_c[var3 + 4] << 24, 4278190080L)), KeyboardFrameStateSupport.bitwiseAnd((long)this.field_c[var3 + 5], 255L) << 16)), KeyboardFrameStateSupport.bitwiseAnd(255L, (long)this.field_c[var3 + 7]));
           var3 += 8;
           var2++;
         }
@@ -57,7 +57,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_m[var3Lifetime1] = SecondaryIntrusiveDeque.bitwiseXor(this.field_m[var3Lifetime1], so.field_b[var4][SpiderWebTile.bitwiseAnd((int)(this.field_o[SpiderWebTile.bitwiseAnd(7, -var4 + var3Lifetime1)] >>> var5), 255)]);
+              this.field_m[var3Lifetime1] = SecondaryIntrusiveDeque.bitwiseXor(this.field_m[var3Lifetime1], WhirlpoolLookupTables.field_b[var4][SpiderWebTile.bitwiseAnd((int)(this.field_o[SpiderWebTile.bitwiseAnd(7, -var4 + var3Lifetime1)] >>> var5), 255)]);
               var4++;
               var5 -= 8;
             }
@@ -65,14 +65,14 @@ final class WhirlpoolHasher {
           for (var3Lifetime1Lifetime1 = 0; 8 > var3Lifetime1Lifetime1; var3Lifetime1Lifetime1++) {
             this.field_o[var3Lifetime1Lifetime1] = this.field_m[var3Lifetime1Lifetime1];
           }
-          this.field_o[0] = SecondaryIntrusiveDeque.bitwiseXor(this.field_o[0], so.field_a[var2Lifetime2]);
+          this.field_o[0] = SecondaryIntrusiveDeque.bitwiseXor(this.field_o[0], WhirlpoolLookupTables.field_a[var2Lifetime2]);
           for (var3Lifetime1Lifetime2 = 0; var3Lifetime1Lifetime2 < 8; var3Lifetime1Lifetime2++) {
             this.field_m[var3Lifetime1Lifetime2] = this.field_o[var3Lifetime1Lifetime2];
             var8 = 0;
             var4Lifetime1 = var8;
             var5Lifetime1 = 56;
             while (var8 < 8) {
-              this.field_m[var3Lifetime1Lifetime2] = SecondaryIntrusiveDeque.bitwiseXor(this.field_m[var3Lifetime1Lifetime2], so.field_b[var8][SpiderWebTile.bitwiseAnd(255, (int)(this.field_n[SpiderWebTile.bitwiseAnd(var3Lifetime1Lifetime2 - var8, 7)] >>> var5Lifetime1))]);
+              this.field_m[var3Lifetime1Lifetime2] = SecondaryIntrusiveDeque.bitwiseXor(this.field_m[var3Lifetime1Lifetime2], WhirlpoolLookupTables.field_b[var8][SpiderWebTile.bitwiseAnd(255, (int)(this.field_n[SpiderWebTile.bitwiseAnd(var3Lifetime1Lifetime2 - var8, 7)] >>> var5Lifetime1))]);
               var5Lifetime1 -= 8;
               var8++;
             }
@@ -329,7 +329,7 @@ final class WhirlpoolHasher {
     final static void a(String param0, int param1, int param2, byte param3, int param4) {
         try {
           int var5_int = 108 % ((param3 - 31) / 54);
-          aj.a(32293, 32, param1, param4, param2, param0);
+          TallyExplosionOverlay.a(32293, 32, param1, param4, param2, param0);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ah.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
@@ -525,7 +525,7 @@ final class WhirlpoolHasher {
           String var5Lifetime5;
           String var5Lifetime6;
           try {
-            to.field_f = param1;
+            LoadingScreenState.field_f = param1;
             try {
               if (param0 > -46) {
                 var6 = (String) null;

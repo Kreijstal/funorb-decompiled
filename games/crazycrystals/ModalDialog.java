@@ -242,52 +242,52 @@ abstract class ModalDialog extends DequeWidgetContainer {
           super.drawWidget(param0, (byte) -87, param2, param3);
           return;
         }
-        if (hp.field_g == null) {
-          hp.field_g = new RgbSprite(this.field_g, this.field_f);
-          PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, hp.field_g);
+        if (HighScoreSubmission.field_g == null) {
+          HighScoreSubmission.field_g = new RgbSprite(this.field_g, this.field_f);
+          PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, HighScoreSubmission.field_g);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(30, 0, 0);
           super.drawWidget(-this.field_j - param0, (byte) -89, -this.field_r - param2, param3);
           QuickChatPhraseRepository.popRasterState(1);
           if (param1 < -12) {
-            hp.field_g.drawWithOpacity(this.field_r + param2, param0 + this.field_j, this.field_B);
+            HighScoreSubmission.field_g.drawWithOpacity(this.field_r + param2, param0 + this.field_j, this.field_B);
             return;
           }
           return;
         }
-        if (this.field_g > hp.field_g.field_l) {
-          hp.field_g = new RgbSprite(this.field_g, this.field_f);
-          PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, hp.field_g);
+        if (this.field_g > HighScoreSubmission.field_g.field_l) {
+          HighScoreSubmission.field_g = new RgbSprite(this.field_g, this.field_f);
+          PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, HighScoreSubmission.field_g);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(30, 0, 0);
           super.drawWidget(-this.field_j - param0, (byte) -89, -this.field_r - param2, param3);
           QuickChatPhraseRepository.popRasterState(1);
           if (param1 < -12) {
-            hp.field_g.drawWithOpacity(this.field_r + param2, param0 + this.field_j, this.field_B);
+            HighScoreSubmission.field_g.drawWithOpacity(this.field_r + param2, param0 + this.field_j, this.field_B);
             return;
           }
           return;
         }
-        if (hp.field_g.field_u < this.field_f) {
-          hp.field_g = new RgbSprite(this.field_g, this.field_f);
-          PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, hp.field_g);
+        if (HighScoreSubmission.field_g.field_u < this.field_f) {
+          HighScoreSubmission.field_g = new RgbSprite(this.field_g, this.field_f);
+          PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, HighScoreSubmission.field_g);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(30, 0, 0);
           super.drawWidget(-this.field_j - param0, (byte) -89, -this.field_r - param2, param3);
           QuickChatPhraseRepository.popRasterState(1);
           if (param1 < -12) {
-            hp.field_g.drawWithOpacity(this.field_r + param2, param0 + this.field_j, this.field_B);
+            HighScoreSubmission.field_g.drawWithOpacity(this.field_r + param2, param0 + this.field_j, this.field_B);
             return;
           }
           return;
         }
-        PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, hp.field_g);
+        PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, HighScoreSubmission.field_g);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(30, 0, 0);
         super.drawWidget(-this.field_j - param0, (byte) -89, -this.field_r - param2, param3);
         QuickChatPhraseRepository.popRasterState(1);
         if (param1 < -12) {
-          hp.field_g.drawWithOpacity(this.field_r + param2, param0 + this.field_j, this.field_B);
+          HighScoreSubmission.field_g.drawWithOpacity(this.field_r + param2, param0 + this.field_j, this.field_B);
           return;
         }
     }

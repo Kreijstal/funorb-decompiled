@@ -44,17 +44,17 @@ final class ProfileDataRequest extends IntrusiveNode {
           var14 = var12;
           var6 = var14;
           for (var7 = 0; param0 > var7; var7++) {
-            var12[0][var7] = aj.field_s;
+            var12[0][var7] = TallyExplosionOverlay.field_s;
           }
           for (var7Lifetime1 = 1; -1 + param5 > var7Lifetime1; var7Lifetime1++) {
-            var14[var7Lifetime1][0] = aj.field_s;
+            var14[var7Lifetime1][0] = TallyExplosionOverlay.field_s;
             for (var8 = 1; var8 < param0 - 1; var8++) {
               var14[var7Lifetime1][var8] = IsaacRandom.field_g;
             }
-            var14[var7Lifetime1][-1 + param0] = aj.field_s;
+            var14[var7Lifetime1][-1 + param0] = TallyExplosionOverlay.field_s;
           }
           for (var7Lifetime2 = 0; var7Lifetime2 < param0; var7Lifetime2++) {
-            var6[param5 - 1][var7Lifetime2] = aj.field_s;
+            var6[param5 - 1][var7Lifetime2] = TallyExplosionOverlay.field_s;
           }
           for (var7Lifetime3 = 0; var7Lifetime3 < param3.length; var7Lifetime3++) {
             var13 = 0;

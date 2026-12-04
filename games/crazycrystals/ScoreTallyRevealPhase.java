@@ -39,7 +39,7 @@ final class ScoreTallyRevealPhase extends AnimatedScoreTallyPhase {
             this.field_p = this.field_p.advanceToActiveTallyStep((byte) -120);
             return this.field_p.field_e.getTallyStepDelay((byte) -102, false);
           }
-          lc.a(-1);
+          AccountCreationAndBoardSupport.shiftColumnBoardRowsUp(-1);
           this.field_g = this.field_g - 1;
           this.field_p.field_g = this.field_p.field_g - 1;
           return 4;
@@ -48,7 +48,7 @@ final class ScoreTallyRevealPhase extends AnimatedScoreTallyPhase {
           this.field_p = this.field_p.advanceToActiveTallyStep((byte) -120);
           return this.field_p.field_e.getTallyStepDelay((byte) -102, false);
         }
-        lc.a(-1);
+        AccountCreationAndBoardSupport.shiftColumnBoardRowsUp(-1);
         this.field_g = this.field_g - 1;
         this.field_p.field_g = this.field_p.field_g - 1;
         return 4;

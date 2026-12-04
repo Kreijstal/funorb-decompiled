@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uh extends EncodedNameLoginCredentials {
+final class AlternateUsernameLoginCredentials extends EncodedNameLoginCredentials {
     static MenuOverlay field_p;
     static RgbSprite field_q;
     static String field_o;
@@ -16,7 +16,7 @@ final class uh extends EncodedNameLoginCredentials {
         field_q = null;
     }
 
-    uh(long param0, String param1) {
+    AlternateUsernameLoginCredentials(long param0, String param1) {
         super(param0, param1);
     }
 

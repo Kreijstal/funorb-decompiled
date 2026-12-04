@@ -108,14 +108,14 @@ final class BallRevealStep extends BallTallyStep {
     }
 
     final static String c(int param0) {
-        if (lc.field_c == ResultScenePhase.field_b) {
-          return dg.field_a;
+        if (AccountCreationAndBoardSupport.field_c == ResultScenePhase.field_b) {
+          return Cp1252AndClientTiming.field_a;
         }
         int var1 = 17 % ((param0 + 79) / 38);
         if (!RadialSelectorRenderer.field_e.isComplete(-67)) {
           return RadialSelectorRenderer.field_e.getCheckedName(120);
         }
-        if (sg.field_b == ResultScenePhase.field_b) {
+        if (AccountNameCheckStatus.field_b == ResultScenePhase.field_b) {
           return RadialSelectorRenderer.field_e.getCheckedName(124);
         }
         return DialogMessagePane.field_G;

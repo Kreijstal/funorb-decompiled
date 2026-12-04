@@ -109,8 +109,8 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(AsyncUrlDownload.field_h, 0, 0, 0, 0, 16777215, -1, 0, 0, AsyncUrlDownload.field_h.field_o, -1, 2147483647, true);
         this.field_H = new RichTextWidget(var2, var5);
         this.field_H.field_t = "";
-        this.field_H.setHotspotTooltip(47, hp.field_r, 0);
-        this.field_H.setHotspotTooltip(47, hp.field_r, 1);
+        this.field_H.setHotspotTooltip(47, HighScoreSubmission.field_r, 0);
+        this.field_H.setHotspotTooltip(47, HighScoreSubmission.field_r, 1);
         this.field_H.field_l = (WidgetEventListener) (this);
         this.field_H.setTextBounds(var3, 47, 46, -90 + this.field_g);
         var3 = var3 + (15 + this.field_H.field_f);
@@ -365,7 +365,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             }
             stackIn_9_0 = PlayerTileEntity.field_x;
             stackIn_9_1 = FirstCrystalTallyStep.field_i;
-            stackIn_9_2 = aa.field_b;
+            stackIn_9_2 = QuickChatAndSoundState.field_b;
             stackIn_9_3 = var5;
             stackIn_9_4 = -128;
             if (param0) {

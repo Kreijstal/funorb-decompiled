@@ -6,7 +6,7 @@ import java.io.*;
 final class ClientClockSupport {
     static ResourceArchive field_a;
     static String[] field_c;
-    static hp field_b;
+    static HighScoreSubmission field_b;
 
     final static boolean containsNonAsciiAlphanumeric(String param0, int param1) {
         int var2_int = 0;

@@ -632,14 +632,14 @@ final class LevelSelectionMenu extends FrontendMenu {
             if (WallTile.field_v != 0 &&
               var3 < ProfileDataRequest.field_h &&
               var3 + DisplayNameSelectionPanel.field_H.field_u > ProfileDataRequest.field_h) {
-              if (to.field_a > 269 - DisplayNameSelectionPanel.field_H.field_l &&
-                269 > to.field_a) {
+              if (LoadingScreenState.field_a > 269 - DisplayNameSelectionPanel.field_H.field_l &&
+                269 > LoadingScreenState.field_a) {
                 var4 = 1;
                 TintedFrameButtonRenderer.field_t = false;
                 LoginMethodToken.field_f = ByteArrayPoolSupport.field_c;
               }
-              if (to.field_a > 586 &&
-                DisplayNameSelectionPanel.field_H.field_l + 586 > to.field_a) {
+              if (LoadingScreenState.field_a > 586 &&
+                DisplayNameSelectionPanel.field_H.field_l + 586 > LoadingScreenState.field_a) {
                 var4 = 1;
                 TintedFrameButtonRenderer.field_t = true;
                 LoginMethodToken.field_f = ByteArrayPoolSupport.field_c;
@@ -660,7 +660,7 @@ final class LevelSelectionMenu extends FrontendMenu {
             }
           }
           if (param0) {
-            AwtRasterBuffer.field_f.updatePointerSelection(0, DequeWidgetContainer.a(0, ProfileDataRequest.field_h, to.field_a), DequeWidgetContainer.a(0, IsaacRandom.field_h, ScoreModifierCountStep.field_i));
+            AwtRasterBuffer.field_f.updatePointerSelection(0, DequeWidgetContainer.a(0, ProfileDataRequest.field_h, LoadingScreenState.field_a), DequeWidgetContainer.a(0, IsaacRandom.field_h, ScoreModifierCountStep.field_i));
             if (AwtRasterBuffer.field_f.isClickOrConfirmRequested(true)) {
               if (0 == AwtRasterBuffer.field_f.field_c) {
                 stackIn_59_0 = 3;

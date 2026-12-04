@@ -104,10 +104,10 @@ final class MainMenu extends FrontendMenu {
           var6Lifetime3 = stackIn_34_0;
           if (MembershipBenefitsMenu.field_h >= 2 &&
             MouseInputHandler.field_b == this) {
-            if (!sg.field_a) {
+            if (!AccountNameCheckStatus.field_a) {
               return;
             }
-            LevelMenuRow.field_q.drawRightAligned(ll.field_a, 635, 476, 16711680, 0);
+            LevelMenuRow.field_q.drawRightAligned(LevelBoardSetup.field_a, 635, 476, 16711680, 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -214,7 +214,7 @@ final class MainMenu extends FrontendMenu {
           }
           if (var2_int == 7 &&
             this.field_b.isClickOrConfirmRequested(true)) {
-            BombTallyStep.a(this.field_b.field_i, 0);
+            BombTallyStep.toggleFullscreenMode(this.field_b.field_i, 0);
             this.field_b.resetPointerSelection(-1, true, -1);
             return true;
           }
@@ -518,7 +518,7 @@ final class MainMenu extends FrontendMenu {
             for (var2_int = 0; var2_int < 5; var2_int++) {
               FrameTimer.field_b[var2_int] = ClientSessionPacketSupport.field_c[var2_int];
             }
-            ll.field_a = "All levels considered reached - free player restrictions may apply";
+            LevelBoardSetup.field_a = "All levels considered reached - free player restrictions may apply";
           }
           super.updateMenu(param0);
           return;

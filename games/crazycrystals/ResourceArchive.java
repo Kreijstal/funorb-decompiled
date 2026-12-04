@@ -268,7 +268,7 @@ final class ResourceArchive {
           if (param0 < 87) {
             field_a = (IndexedSprite[]) null;
           }
-          stackIn_3_0 = uh.decodeLegacyUtf8Text(param1, 192, 0, param1.length);
+          stackIn_3_0 = AlternateUsernameLoginCredentials.decodeLegacyUtf8Text(param1, 192, 0, param1.length);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -23,7 +23,7 @@ final class SpiderRevealStep extends SpiderTallyStep {
         try {
           if (param0) {
             var7 = (String) null;
-            SpiderRevealStep.a(-72, true, 42L, (String) null, (String) null);
+            SpiderRevealStep.createLoginCredentials(-72, true, 42L, (String) null, (String) null);
           }
           this.field_l = this.field_l + param3;
           this.field_m = this.field_m + 1;
@@ -43,7 +43,7 @@ final class SpiderRevealStep extends SpiderTallyStep {
         }
     }
 
-    final static String[] a(String param0, byte param1) {
+    final static String[] wrapTextAndNormalizeLineBreaks(String param0, byte param1) {
         int var2_int = 0;
         String[] var3 = null;
         int var4 = 0;
@@ -106,9 +106,9 @@ final class SpiderRevealStep extends SpiderTallyStep {
         return (ScoreTallyStep) ((Object) new ScoreModifierRevealStep());
     }
 
-    final static LoginCredentials a(int param0, boolean param1, long param2, String param3, String param4) {
+    final static LoginCredentials createLoginCredentials(int param0, boolean param1, long param2, String param3, String param4) {
         RuntimeException var6 = null;
-        uh stackIn_5_0 = null;
+        AlternateUsernameLoginCredentials stackIn_5_0 = null;
         EmailLoginCredentials stackIn_7_0 = null;
         EncodedNameLoginCredentials stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
@@ -124,7 +124,7 @@ final class SpiderRevealStep extends SpiderTallyStep {
             return (LoginCredentials) ((Object) stackIn_7_0);
           }
           if (param1) {
-            stackIn_5_0 = new uh(param2, param3);
+            stackIn_5_0 = new AlternateUsernameLoginCredentials(param2, param3);
             return (LoginCredentials) ((Object) stackIn_5_0);
           }
           if (param0 != 0) {
@@ -171,7 +171,7 @@ final class SpiderRevealStep extends SpiderTallyStep {
 
     final static String getStartupLoadingStatusText(int param0) {
         if (param0 < ~FirstCrystalCountStep.field_j) {
-          return hd.field_b;
+          return RasterStateSupport.field_b;
         }
         if (null != SecondaryNodeDeque.field_e) {
           if (!SecondaryNodeDeque.field_e.ensureIndexLoaded((byte) 102)) {

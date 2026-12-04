@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class EarthTile extends bo implements Cloneable {
+final class EarthTile extends CloneableTileOverlay implements Cloneable {
     private int field_r;
     static int field_q;
     static RgbSprite field_p;
@@ -177,7 +177,7 @@ final class EarthTile extends bo implements Cloneable {
           fp.field_a = fp.field_a + 128;
           cn.field_e.accumulateSpatialSound(64, param2 * 12, 12 * param1, 0, (byte) -111);
           this.field_l.copyTileAttribution((byte) 108, param0);
-          stackIn_3_0 = new ExplosionTileOverlay(param0, bd.field_n, this.field_l, true);
+          stackIn_3_0 = new ExplosionTileOverlay(param0, SharedExplosionResources.field_n, this.field_l, true);
           return (PuzzleTile) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

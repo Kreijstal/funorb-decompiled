@@ -44,7 +44,7 @@ final class ResumeLoginMenu extends FrontendMenu {
         var3 = ArchivedSpriteDecoder.a(stackIn_3_0, stackIn_6_1, true, 12184);
         stackIn_9_0 = (InteractiveWidget.field_y != 0);
         stackIn_12_1 = (null == this.field_i) ? false : true;
-        var4 = fp.a(stackIn_9_0, stackIn_12_1, true, (byte) -69);
+        var4 = fp.getSaveResultsAlternativePrompt(stackIn_9_0, stackIn_12_1, true, (byte) -69);
         stackIn_15_0 = (InteractiveWidget.field_y != 0);
         stackIn_17_1 = 0;
         stackIn_17_2 = true;
@@ -107,7 +107,7 @@ final class ResumeLoginMenu extends FrontendMenu {
             this.field_j = this.field_j - 1;
           }
           if (0 == this.field_j) {
-            dg.a((byte) -85);
+            Cp1252AndClientTiming.a((byte) -85);
             MouseInputHandler.field_b = (FrontendMenu) ((Object) new MembershipBenefitsMenu(this.field_f, this.field_b.field_i));
           }
           return;

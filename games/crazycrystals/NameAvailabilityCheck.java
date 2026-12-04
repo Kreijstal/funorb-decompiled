@@ -90,7 +90,7 @@ final class NameAvailabilityCheck {
           ArchiveLoadTask.field_g = FullscreenNoticeType.loadNamedRgbSprites(-1, "frame_bottom", "commonui", param2);
           PauseMenu.field_f = ArchiveRequest.loadNamedRgbSprite("jagex_logo_grey", param2, 10, "commonui");
           ValidationStatusIcon.field_B = FullscreenNoticeType.loadNamedRgbSprites(-1, "button", "commonui", param2);
-          ao.field_b = LevelProgressUpdate.loadNamedSpriteSet("validation", "commonui", param2, false);
+          KeyboardFrameStateSupport.field_b = LevelProgressUpdate.loadNamedSpriteSet("validation", "commonui", param2, false);
           BombClearingBonus.field_i = (BitmapFont) ((Object) lj.loadNamedBinaryBitmapFont(param2, "commonui", param3, "arezzo12", 17153));
           AsyncUrlDownload.field_h = (BitmapFont) ((Object) lj.loadNamedBinaryBitmapFont(param2, "commonui", param3, "arezzo14", 17153));
           DelayedIncomingPacket.field_m = (BitmapFont) ((Object) lj.loadNamedBinaryBitmapFont(param2, "commonui", param3, "arezzo14bold", 17153));
@@ -120,7 +120,7 @@ final class NameAvailabilityCheck {
             }
           }
           var9Lifetime1 = var17.field_u;
-          hd.pushRasterState(false);
+          RasterStateSupport.pushRasterState(false);
           var17.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_d);
           var15 = new RgbSprite(var9Lifetime1, var9Lifetime1);

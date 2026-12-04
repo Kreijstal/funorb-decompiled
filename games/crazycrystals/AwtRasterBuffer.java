@@ -38,17 +38,17 @@ abstract class AwtRasterBuffer {
         var8 = CrazyCrystals.field_B;
         if (param1 < 116) {
           field_f = (MenuSelectionInput) null;
-          if (sn.field_c < 0) {
+          if (ClientTextEncoding.field_c < 0) {
             return;
           }
           var3 = param2 - 135;
           var4 = param0 - 35;
           var5 = 256;
-          if (75 > sn.field_c) {
-            var5 = (sn.field_c << 8) / 75;
+          if (75 > ClientTextEncoding.field_c) {
+            var5 = (ClientTextEncoding.field_c << 8) / 75;
           }
-          if (sn.field_c > 200) {
-            var5 = (-sn.field_c + 250 << 8) / 50;
+          if (ClientTextEncoding.field_c > 200) {
+            var5 = (-ClientTextEncoding.field_c + 250 << 8) / 50;
           }
           PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, AccountDialogActions.field_a);
           RasterViewport.syncRasterClip();
@@ -58,15 +58,15 @@ abstract class AwtRasterBuffer {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_d, 0, 256 - var5);
           }
           QuickChatPhraseRepository.popRasterState(1);
-          if (sn.field_c < 150) {
+          if (ClientTextEncoding.field_c < 150) {
             AccountDialogActions.field_a.drawHalfSize(var3, var4);
           } else {
             EarthTile.field_p.drawWithOpacity(15 + var3, 10 + var4, var5);
           }
-          var6 = sn.field_c - 125;
+          var6 = ClientTextEncoding.field_c - 125;
           if (var6 > 0) {
             if (var6 >= 50) {
-              var6 = sn.field_c - 140;
+              var6 = ClientTextEncoding.field_c - 140;
               if (0 < var6) {
                 var7 = 256;
                 if (var6 < 20) {
@@ -88,7 +88,7 @@ abstract class AwtRasterBuffer {
               FirstCrystalCountStep.field_k.drawAdditive(var3, var4, var7Lifetime9);
             }
           }
-          var6Lifetime4 = sn.field_c - 140;
+          var6Lifetime4 = ClientTextEncoding.field_c - 140;
           if (0 < var6Lifetime4) {
             var7Lifetime8 = 256;
             if (var6Lifetime4 < 20) {
@@ -98,17 +98,17 @@ abstract class AwtRasterBuffer {
           }
           return;
         }
-        if (sn.field_c < 0) {
+        if (ClientTextEncoding.field_c < 0) {
           return;
         }
         var3Lifetime1 = param2 - 135;
         var4Lifetime1 = param0 - 35;
         var5Lifetime1 = 256;
-        if (75 > sn.field_c) {
-          var5Lifetime1 = (sn.field_c << 8) / 75;
+        if (75 > ClientTextEncoding.field_c) {
+          var5Lifetime1 = (ClientTextEncoding.field_c << 8) / 75;
         }
-        if (sn.field_c > 200) {
-          var5Lifetime1 = (-sn.field_c + 250 << 8) / 50;
+        if (ClientTextEncoding.field_c > 200) {
+          var5Lifetime1 = (-ClientTextEncoding.field_c + 250 << 8) / 50;
         }
         PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, AccountDialogActions.field_a);
         RasterViewport.syncRasterClip();
@@ -118,9 +118,9 @@ abstract class AwtRasterBuffer {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_d, 0, 256 - var5Lifetime1);
         }
         QuickChatPhraseRepository.popRasterState(1);
-        if (sn.field_c >= 150) {
+        if (ClientTextEncoding.field_c >= 150) {
           EarthTile.field_p.drawWithOpacity(15 + var3Lifetime1, 10 + var4Lifetime1, var5Lifetime1);
-          var6Lifetime1 = sn.field_c - 125;
+          var6Lifetime1 = ClientTextEncoding.field_c - 125;
           if (var6Lifetime1 > 0 &&
             var6Lifetime1 < 50) {
             if (20 <= var6Lifetime1) {
@@ -135,7 +135,7 @@ abstract class AwtRasterBuffer {
               FirstCrystalCountStep.field_k.drawAdditive(var3Lifetime1, var4Lifetime1, var7Lifetime1);
             }
           }
-          var6Lifetime1Lifetime1 = sn.field_c - 140;
+          var6Lifetime1Lifetime1 = ClientTextEncoding.field_c - 140;
           if (0 < var6Lifetime1Lifetime1) {
             var7Lifetime1Lifetime1 = 256;
             if (var6Lifetime1Lifetime1 < 20) {
@@ -146,9 +146,9 @@ abstract class AwtRasterBuffer {
           return;
         }
         AccountDialogActions.field_a.drawHalfSize(var3Lifetime1, var4Lifetime1);
-        var6Lifetime2 = sn.field_c - 125;
+        var6Lifetime2 = ClientTextEncoding.field_c - 125;
         if (var6Lifetime2 <= 0) {
-          var6Lifetime2 = sn.field_c - 140;
+          var6Lifetime2 = ClientTextEncoding.field_c - 140;
           if (0 < var6Lifetime2) {
             var7Lifetime2 = 256;
             if (var6Lifetime2 < 20) {
@@ -159,7 +159,7 @@ abstract class AwtRasterBuffer {
           return;
         }
         if (var6Lifetime2 >= 50) {
-          var6Lifetime2 = sn.field_c - 140;
+          var6Lifetime2 = ClientTextEncoding.field_c - 140;
           if (0 < var6Lifetime2) {
             var7Lifetime3 = 256;
             if (var6Lifetime2 < 20) {
@@ -172,7 +172,7 @@ abstract class AwtRasterBuffer {
         if (20 > var6Lifetime2) {
           var7Lifetime4 = 256 * var6Lifetime2 / 20;
           FirstCrystalCountStep.field_k.drawAdditive(var3Lifetime1, var4Lifetime1, var7Lifetime4);
-          var6Lifetime2 = sn.field_c - 140;
+          var6Lifetime2 = ClientTextEncoding.field_c - 140;
           if (0 < var6Lifetime2) {
             var7Lifetime4Lifetime1 = 256;
             if (var6Lifetime2 < 20) {
@@ -184,7 +184,7 @@ abstract class AwtRasterBuffer {
         }
         if (var6Lifetime2 < 30) {
           FirstCrystalCountStep.field_k.drawAdditive(var3Lifetime1, var4Lifetime1, 256);
-          var6Lifetime2 = sn.field_c - 140;
+          var6Lifetime2 = ClientTextEncoding.field_c - 140;
           if (0 < var6Lifetime2) {
             var7Lifetime5 = 256;
             if (var6Lifetime2 < 20) {
@@ -196,7 +196,7 @@ abstract class AwtRasterBuffer {
         }
         var7Lifetime6 = 256 * (-var6Lifetime2 + 50) / 20;
         FirstCrystalCountStep.field_k.drawAdditive(var3Lifetime1, var4Lifetime1, var7Lifetime6);
-        var6Lifetime3 = sn.field_c - 140;
+        var6Lifetime3 = ClientTextEncoding.field_c - 140;
         if (0 < var6Lifetime3) {
           var7Lifetime7 = 256;
           if (var6Lifetime3 < 20) {

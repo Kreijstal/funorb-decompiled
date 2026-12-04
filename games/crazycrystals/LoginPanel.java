@@ -147,7 +147,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         StandardContentDialog.field_db.stopPlayback((byte) -107);
         field_N.stopPlayback((byte) 64);
         fp.field_c.stopPlayback((byte) 111);
-        aa.field_a.stopPlayback((byte) -126);
+        QuickChatAndSoundState.field_a.stopPlayback((byte) -126);
         oe.field_a = null;
         PlayerResultState.field_a = null;
         if (ModalDialog.field_D != null) {
@@ -168,7 +168,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           PlayerExplosionAnimation.field_o = PlayerExplosionAnimation.field_o + 1;
         } else {
           BallClearingBonus.field_j = TextLineMetrics.field_c;
-          ScrollArrowButton.field_j = df.field_c;
+          ScrollArrowButton.field_j = ContactSortAndLevelState.field_c;
           LoginMethodToken.field_g = field_I;
           ArchiveNetworkClient.field_l = AccountNameAvailabilityValidator.field_k;
         }
@@ -266,7 +266,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             } else {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
-              stackIn_18_3 = cf.field_h;
+              stackIn_18_3 = HighScoreAndQuickChatSupport.field_h;
             }
             this.field_G = new InteractiveWidget(stackIn_18_3, (WidgetEventListener) null);
             if (this.field_C) {
@@ -306,7 +306,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var9 = RememberedLoginMethod.readRememberedLoginMethod(-11662, FirstTryBonus.getActiveApplet((byte) -20));
           if (var9 != gg.field_d) {
             if (var9 == ClientErrorReporter.field_c) {
-              var8 = to.field_e;
+              var8 = LoadingScreenState.field_e;
             }
           } else {
             var8 = ContactListEntry.field_bb;

@@ -24,7 +24,7 @@ class SingleSequencePlayerAnimation extends PlayerTileAnimation {
     SingleSequencePlayerAnimation(PlayerTileEntity param0, int param1) {
         super(param0);
         try {
-          param0.startPlayerAnimation(param1, hp.field_m[param1], -9634);
+          param0.startPlayerAnimation(param1, HighScoreSubmission.field_m[param1], -9634);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "el.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

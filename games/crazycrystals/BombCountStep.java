@@ -7,7 +7,7 @@ final class BombCountStep extends BombTallyStep {
 
     final PuzzleTile createTallyDisplayTile(boolean param0, int param1, int param2, int param3, AnimatedScoreTallyPhase param4) {
         RuntimeException var6 = null;
-        aj stackIn_3_0 = null;
+        TallyExplosionOverlay stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -19,7 +19,7 @@ final class BombCountStep extends BombTallyStep {
           }
           this.field_j = this.field_j + 1;
           RegistrationAgreementPane.a(1, (byte) 107, param1, param4);
-          stackIn_3_0 = new aj(IsaacRandom.field_g);
+          stackIn_3_0 = new TallyExplosionOverlay(IsaacRandom.field_g);
           return (PuzzleTile) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -51,7 +51,7 @@ final class BombCountStep extends BombTallyStep {
         }
     }
 
-    final static String a(byte param0, CharSequence param1) {
+    final static String formatCanonicalDisplayName(byte param0, CharSequence param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         CharSequence var3 = null;
@@ -63,7 +63,7 @@ final class BombCountStep extends BombTallyStep {
         try {
           if (param0 != 127) {
             var3 = (CharSequence) null;
-            BombCountStep.a((byte) 51, (CharSequence) null);
+            BombCountStep.formatCanonicalDisplayName((byte) 51, (CharSequence) null);
           }
           var2 = DiskCacheWorker.decodeBase37DisplayName(37, StandardContentDialog.encodeBase37AccountName((byte) 95, param1));
           if (var2 == null) {
@@ -151,7 +151,7 @@ final class BombCountStep extends BombTallyStep {
         this.field_k = 0;
     }
 
-    final static java.awt.Canvas c(int param0) {
+    final static java.awt.Canvas getActiveGameCanvas(int param0) {
         if (param0 != 128) {
           return (java.awt.Canvas) null;
         }

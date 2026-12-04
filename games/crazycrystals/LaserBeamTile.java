@@ -198,7 +198,7 @@ final class LaserBeamTile extends TileOverlay {
         long var4_long = 0L;
         int var5 = 0;
         int var6 = 0;
-        hp var6_ref_hp = null;
+        HighScoreSubmission var6_ref_hp = null;
         int var7 = 0;
         String[][] var8 = null;
         String[][] var9 = null;
@@ -230,10 +230,10 @@ final class LaserBeamTile extends TileOverlay {
           }
           if (var2 == 0) {
             var3 = var27.readUnsignedShort((byte) -7);
-            var4 = (HighScoreTableRequest) (hd.field_d.beginForward(32073));
+            var4 = (HighScoreTableRequest) (RasterStateSupport.field_d.beginForward(32073));
             while (var4 != null) {
               if (var3 != var4.field_g) {
-                var4 = (HighScoreTableRequest) (hd.field_d.nextForward(false));
+                var4 = (HighScoreTableRequest) (RasterStateSupport.field_d.nextForward(false));
                 continue;
               }
               break;
@@ -329,10 +329,10 @@ final class LaserBeamTile extends TileOverlay {
           if (var2 == 1) {
             var3Lifetime1 = var27.readUnsignedShort((byte) -7);
             var4_long = var27.readLong(true);
-            var6_ref_hp = (hp) (cf.field_c.beginForward(32073));
+            var6_ref_hp = (HighScoreSubmission) (HighScoreAndQuickChatSupport.field_c.beginForward(32073));
             while (var6_ref_hp != null) {
               if (var6_ref_hp.field_n != var3Lifetime1) {
-                var6_ref_hp = (hp) (cf.field_c.nextForward(false));
+                var6_ref_hp = (HighScoreSubmission) (HighScoreAndQuickChatSupport.field_c.nextForward(false));
                 continue;
               }
               break;

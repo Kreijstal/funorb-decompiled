@@ -63,7 +63,7 @@ final class GameChatMessage {
         if (!param0) {
           this.field_k = null;
         } else {
-          this.field_k = so.field_f;
+          this.field_k = WhirlpoolLookupTables.field_f;
         }
         this.field_j = SingleChildWidgetContainer.field_u;
         this.field_h = PlayerTileAnimation.field_b;

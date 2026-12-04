@@ -112,7 +112,7 @@ final class BallCountStep extends BallTallyStep {
               var1_ref = (IOException) (Object) decompiledCaughtException;
               throw new RuntimeException(var1_ref.getMessage());
             }
-            if (!jc.field_b &&
+            if (!CampaignProgressLoadState.field_b &&
               !rc.isOfflinePlayActive(-39)) {
               if (null == InteractiveWidget.field_u) {
                 InteractiveWidget.field_u = new CampaignProgressRequest[5];
@@ -138,7 +138,7 @@ final class BallCountStep extends BallTallyStep {
                 }
               }
               if (var1_intLifetime1 != 0) {
-                jc.field_b = true;
+                CampaignProgressLoadState.field_b = true;
                 InteractiveWidget.field_u = null;
               }
             }
@@ -178,7 +178,7 @@ final class BallCountStep extends BallTallyStep {
 
     final void playQueuedTallySounds(byte param0) {
         int var2 = -37 % ((param0 - 29) / 42);
-        TextLayout.field_d.playSampleWithPan(cf.field_d, 100, 48 * (KeyTile.field_m * this.field_h), this.field_k / this.field_h);
+        TextLayout.field_d.playSampleWithPan(HighScoreAndQuickChatSupport.field_d, 100, 48 * (KeyTile.field_m * this.field_h), this.field_k / this.field_h);
         this.field_h = 0;
         this.field_k = 0;
     }

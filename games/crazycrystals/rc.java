@@ -22,7 +22,7 @@ final class rc {
         if (!rc.isOfflinePlayActive(-126)) {
           LoginMethodToken.submitAchievement(var7, 4, 0);
         } else {
-          so.field_h.addLast(0, var7);
+          WhirlpoolLookupTables.field_h.addLast(0, var7);
         }
         StyledWidgetRenderer.field_s = StyledWidgetRenderer.field_s + (param0 << param5);
         InteractiveWidget.field_y = InteractiveWidget.field_y + (1 << param5);

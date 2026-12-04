@@ -132,13 +132,13 @@ final class PauseMenu extends MenuOverlay {
           }
           if (this.field_e.field_c == 0 &&
             this.field_e.isClickOrConfirmRequested(true)) {
-            uh.field_p = null;
+            AlternateUsernameLoginCredentials.field_p = null;
             return true;
           }
           if (this.field_e.field_c == 1 &&
             this.field_e.isClickOrConfirmRequested(true)) {
             hc.restartCurrentLevel(true, false);
-            uh.field_p = null;
+            AlternateUsernameLoginCredentials.field_p = null;
             return true;
           }
           if (this.field_e.field_c == 2) {
@@ -221,7 +221,7 @@ final class PauseMenu extends MenuOverlay {
           }
           if (ScoreModifierCountStep.field_k == this.field_e.field_c &&
             this.field_e.isClickOrConfirmRequested(true)) {
-            BombTallyStep.a(this.field_e.field_i, 0);
+            BombTallyStep.toggleFullscreenMode(this.field_e.field_i, 0);
             this.field_e.resetPointerSelection(param0 ^ -70, true, -1);
             return true;
           }
@@ -236,8 +236,8 @@ final class PauseMenu extends MenuOverlay {
           if (!this.field_e.isClickOrConfirmRequested(true)) {
             return false;
           }
-          uh.field_n = true;
-          uh.field_p = null;
+          AlternateUsernameLoginCredentials.field_n = true;
+          AlternateUsernameLoginCredentials.field_p = null;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -255,7 +255,7 @@ final class PauseMenu extends MenuOverlay {
             return true;
           }
           if (WallTile.field_q == 13) {
-            uh.field_p = null;
+            AlternateUsernameLoginCredentials.field_p = null;
             return true;
           }
           this.field_e.handleVerticalNavigation(0);

@@ -36,7 +36,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         int var3 = CrazyCrystals.field_B;
         AgeValidator.field_k = null;
         MenuSelectionInput.field_e = 0;
-        so.field_c = null;
+        WhirlpoolLookupTables.field_c = null;
         int var2 = TeleportTile.field_m;
         if (param1 > -99) {
           TextFieldValidator.a(-41, (byte) -4);
