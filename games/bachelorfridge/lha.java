@@ -109,7 +109,7 @@ final class lha {
                                                   uf.field_c.releasePatchSampleIds(-5359);
                                                   return true;
                                                 }
-                                                stackIn_112_0 = (!uf.field_c.prepareTrackSamples(db.field_a, mu.field_d, ai.field_d, (byte) -102, 22050)) ? 0 : 1;
+                                                stackIn_112_0 = (!uf.field_c.prepareTrackSamples(db.field_a, FridgePlayerProfile.field_d, ai.field_d, (byte) -102, 22050)) ? 0 : 1;
                                                 var1Lifetime1 = stackIn_112_0;
                                               } else {
                                                 stackIn_108_0 = (!uf.field_c.prepareTrackSamples(db.field_a, ByteStorage.field_h, ai.field_d, (byte) -89, 22050)) ? 0 : 1;
@@ -135,8 +135,8 @@ final class lha {
                               var1Lifetime1 = stackIn_72_0;
                             }
                           } else {
-                            mu.field_d = MusicTrack.load(oaa.field_b, "", "bf_competition_victory_jingle");
-                            stackIn_68_0 = (null == mu.field_d) ? 0 : 1;
+                            FridgePlayerProfile.field_d = MusicTrack.load(oaa.field_b, "", "bf_competition_victory_jingle");
+                            stackIn_68_0 = (null == FridgePlayerProfile.field_d) ? 0 : 1;
                             var1Lifetime1 = stackIn_68_0;
                           }
                         }

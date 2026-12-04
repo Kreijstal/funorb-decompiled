@@ -45,7 +45,7 @@ final class GreenCreatureParticleBurst extends CreatureOverlayEffect {
             this.field_j.addLast(var8, true);
           }
         }
-        cla.a((byte) 11, this.field_j, this.field_g, this.field_f);
+        cla.launchActiveParticles((byte) 11, this.field_j, this.field_g, this.field_f);
         if (param0 > 0) {
           return true;
         }

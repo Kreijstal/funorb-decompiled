@@ -91,7 +91,7 @@ final class BattleResultsMenu extends GameMenuScreen {
         if (param0 != 1) {
           this.drawMatchAwardColumns(-74);
         }
-        var2 = fr.field_o.length;
+        var2 = LobbyConnectionMessages.field_o.length;
         var3 = pu.field_j.field_h.playerCount;
         var4 = 40;
         var5 = 110;
@@ -116,7 +116,7 @@ final class BattleResultsMenu extends GameMenuScreen {
               } else {
                 var14 = 0;
               }
-              var15 = var15 + fr.field_o[var16];
+              var15 = var15 + LobbyConnectionMessages.field_o[var16];
             }
           }
           if (var14 != 0) {

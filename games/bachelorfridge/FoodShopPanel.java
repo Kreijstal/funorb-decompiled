@@ -696,7 +696,7 @@ final class FoodShopPanel {
           if (AccountRequestState.field_a) {
             Crc32Table.a(2, (byte) -57);
           }
-          au.field_c = 3;
+          LeaderboardAndTutorialState.field_c = 3;
         }
         this.field_l.updateComponentTreeInput(19842, true);
         if (AccountRequestState.field_a &&

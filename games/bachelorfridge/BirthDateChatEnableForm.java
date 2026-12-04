@@ -33,14 +33,14 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
     final void updateMouseOver(int param0, int param1, UiWidget param2, int param3) {
         try {
           super.updateMouseOver(param0, param1, param2, param3);
-          this.field_C.field_z = this.field_G.getFieldValidator(16728128).getValidationStatus(-19704) == cm.field_u ? true : false;
+          this.field_C.field_z = this.field_G.getFieldValidator(16728128).getValidationStatus(-19704) == PasswordMaskedTextRenderer.field_u ? true : false;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "d.O(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
     public final void onWidgetActivated(int param0, InteractiveWidget param1, int param2, byte param3, int param4) {
-        if (this.field_G.getFieldValidator(16728128).getValidationStatus(-19704) != cm.field_u) {
+        if (this.field_G.getFieldValidator(16728128).getValidationStatus(-19704) != PasswordMaskedTextRenderer.field_u) {
           return;
         }
         if (param3 <= 50) {

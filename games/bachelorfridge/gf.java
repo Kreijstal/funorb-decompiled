@@ -52,7 +52,7 @@ final class gf extends TileEffect {
         }
     }
 
-    private final void c(byte param0) {
+    private final void spawnRandomSpriteParticle(byte param0) {
         int var2 = DiveBomberAnimation.nextIntBelowBound(1024, GasCloudAnimation.field_I, -2147483648);
         int var3 = DiveBomberAnimation.nextIntBelowBound(1024, GasCloudAnimation.field_I, -2147483648);
         if (param0 >= -97) {
@@ -120,7 +120,7 @@ final class gf extends TileEffect {
           }
           var2_int = stackIn_23_0;
           if (0 == (var2_int & this.field_f)) {
-            this.c((byte) -121);
+            this.spawnRandomSpriteParticle((byte) -121);
           }
         }
         if (this.field_f == 0) {
@@ -152,7 +152,7 @@ final class gf extends TileEffect {
         int var10 = 0;
         int var11 = BachelorFridge.field_y;
         if (param1 != 0) {
-          this.c((byte) 63);
+          this.spawnRandomSpriteParticle((byte) 63);
         }
         mia var4 = (mia) (this.field_j.beginForward((byte) 90));
         while (var4 != null) {

@@ -105,7 +105,7 @@ final class FlySpecial extends SpecialOrder {
           FixedCapacityNodeCache.b(16);
           TeleportAnimation.f(-93);
           TargetedAttackEvent.c(7);
-          TextureSampleOperator.d(param1 - 109);
+          TextureSampleOperator.indexFoodCatalogLabels(param1 - 109);
           lg.c(8);
           FridgeFoodTutorialLesson.e(-117);
           CreatureProfileDialog.buildAnimationNameLookup((byte) -43);

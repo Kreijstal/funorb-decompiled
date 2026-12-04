@@ -711,7 +711,7 @@ final class BoardView {
                   } else {
                     stackIn_38_1 = this.field_i.field_L % 128;
                   }
-                  BagAndTileDropSprites.a(stackIn_37_0, stackIn_38_1 * 4, -29 + var8, var14, -60);
+                  BagAndTileDropSprites.drawFoodDefinitionIcon(stackIn_37_0, stackIn_38_1 * 4, -29 + var8, var14, -60);
                 } else {
                   CreatureActor.field_h.drawCentred("" + var6.field_v, var8 + 2 - 16, var9 + 30 - 26, var6.ownerIndex + 2, -1);
                 }

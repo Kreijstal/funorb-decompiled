@@ -7,7 +7,7 @@ final class FoodBasketItemList {
     static String field_b;
     static Sprite field_a;
 
-    final static void a(int param0, int param1, byte param2) {
+    final static void setTooltipAnchor(int param0, int param1, byte param2) {
         BoundedRandomAccessFile.field_c = param0;
         if (param2 > -81) {
           return;

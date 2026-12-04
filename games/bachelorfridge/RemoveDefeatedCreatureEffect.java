@@ -69,8 +69,8 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
 
     final static int getTargetFrameRate(int param0) {
         if (param0 != 0) {
-          gs var2 = (gs) null;
-          RemoveDefeatedCreatureEffect.a((gs) null, 109);
+          LobbyChatEntry var2 = (LobbyChatEntry) null;
+          RemoveDefeatedCreatureEffect.a((LobbyChatEntry) null, 109);
         }
         return (int)(1000000000L / TextureEllipse.field_h);
     }
@@ -90,7 +90,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
         try {
           DirectionalCreatureSpriteReveal.field_m.processInput(true, LoginIdentifierType.field_e, RichTextLayout.field_q, param0 ^ 6380);
           DirectionalCreatureSpriteReveal.field_m.advanceDialogs(0);
-          while (kaa.b(127)) {
+          while (kaa.pollKeyboardSnapshotEvent(127)) {
             DirectionalCreatureSpriteReveal.field_m.processKeyInput(DefeatedCreatureEntry.field_j, (byte) 7, gf.field_k);
           }
           if (TBomberEvent.field_r != -1) {
@@ -163,9 +163,9 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
         }
     }
 
-    final static void a(gs param0, int param1) {
+    final static void a(LobbyChatEntry param0, int param1) {
         int var2_int = 0;
-        gs var3 = null;
+        LobbyChatEntry var3 = null;
         int var4 = 0;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;

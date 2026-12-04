@@ -38,7 +38,7 @@ final class nja {
                 } else {
                   if (FridgeInterface.field_b > ld.field_p) {
                     if (ld.field_p == 0) {
-                      ActiveBattleScreenState.a(0, true);
+                      ActiveBattleScreenState.assembleLobbyChatWidgets(0, true);
                     }
                     ld.field_p = ld.field_p + 1;
                   }
@@ -70,7 +70,7 @@ final class nja {
               if (ld.field_p <= 0) {
                 if (FridgeFontState.field_m < FridgeInterface.field_b) {
                   if (FridgeFontState.field_m == 0) {
-                    ActiveBattleScreenState.a(param1 - 81, false);
+                    ActiveBattleScreenState.assembleLobbyChatWidgets(param1 - 81, false);
                   }
                   FridgeFontState.field_m = FridgeFontState.field_m + 1;
                 }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ne extends IntrusiveNode {
+final class LeaderboardQueryResult extends IntrusiveNode {
     int field_h;
     int field_j;
     static String field_n;
@@ -15,7 +15,7 @@ final class ne extends IntrusiveNode {
     boolean field_p;
     private static String field_z;
 
-    ne() {
+    LeaderboardQueryResult() {
     }
 
     public static void releaseStatics(int param0) {

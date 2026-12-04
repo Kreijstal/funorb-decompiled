@@ -80,7 +80,7 @@ final class FreezerAssetLoader extends pu {
         ZombiesAnimation.field_y = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, -79, "shop_cost_left");
         wja.field_l = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, param0 ^ -76, "shop_cost_right");
         us.field_b = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, 104, "shop_cost_mid");
-        fw.a((byte) -122, us.field_b, wja.field_l, ZombiesAnimation.field_y);
+        fw.createHorizontalThreeSliceFrame((byte) -122, us.field_b, wja.field_l, ZombiesAnimation.field_y);
         ZombiesEvent.field_q = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "shop_bg");
         BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "button_add_to_cart");
         fba.field_a = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "icon_buy");

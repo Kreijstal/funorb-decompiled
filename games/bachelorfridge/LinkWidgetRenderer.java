@@ -130,10 +130,10 @@ final class LinkWidgetRenderer implements WidgetRenderer {
           FoodBasketItemList.field_d = new IntrusiveDeque();
           mg.field_m.field_a = mg.field_m.field_a - ArenaBasicsTutorialLesson.field_n;
           ArenaBasicsTutorialLesson.field_n = 0;
-          gu.field_d = 0;
+          LoginBufferAndProfileNoticeState.field_d = 0;
           StatusEffectInfo.a(true);
           lg.a(true, -3, true);
-          gs.field_f.copyFridgeIdToSaveState(-65);
+          LobbyChatEntry.field_f.copyFridgeIdToSaveState(-65);
         }
     }
 

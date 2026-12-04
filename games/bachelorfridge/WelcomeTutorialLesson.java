@@ -100,7 +100,7 @@ final class WelcomeTutorialLesson extends TutorialLesson {
                   var1.field_yb.unlink(false);
                   var1.unlink(false);
                 }
-                gu.field_d = gu.field_d - 1;
+                LoginBufferAndProfileNoticeState.field_d = LoginBufferAndProfileNoticeState.field_d - 1;
               }
               var1 = (FoodBasketIconWidget) (FoodBasketWidgetState.field_b.children.nextForward(0));
             }

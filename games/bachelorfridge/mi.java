@@ -10,7 +10,7 @@ final class mi extends AnimationNode {
     private int field_q;
     static int field_k;
     private IntPoint[] field_m;
-    static gu[] field_l;
+    static LoginBufferAndProfileNoticeState[] field_l;
     private int field_p;
 
     public static void releaseStatics(byte param0) {
@@ -140,9 +140,9 @@ final class mi extends AnimationNode {
         int var0 = 0;
         field_k = 480;
         field_n = "If you are not, please change your password to something more obscure!";
-        field_l = new gu[255];
+        field_l = new LoginBufferAndProfileNoticeState[255];
         for (var0 = 0; field_l.length > var0; var0++) {
-          field_l[var0] = new gu();
+          field_l[var0] = new LoginBufferAndProfileNoticeState();
         }
     }
 }

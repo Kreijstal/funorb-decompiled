@@ -4,7 +4,7 @@
 final class mg extends AnimationNode {
     private int field_n;
     static UiComponent field_l;
-    static mu field_m;
+    static FridgePlayerProfile field_m;
     static int field_k;
     private CreatureActor field_j;
     static String field_p;
@@ -39,7 +39,7 @@ final class mg extends AnimationNode {
         this.field_j.field_k = 0;
     }
 
-    final static PcmSample a(byte param0, int param1) {
+    final static PcmSample getCreatureSoundSample(byte param0, int param1) {
         PcmSample var2 = null;
         if (param0 > -114) {
           return (PcmSample) null;

@@ -205,7 +205,7 @@ class BacteriumAnimation extends IntrusiveNode {
           ClientCanvasLayoutState.field_b.setBounds(-124 + (SoftwareRasterizer.field_c - 10 - 10), 31407, 360, SoftwareRasterizer.field_i - 360 >> 1, 10);
           FridgeInterface.field_f.setBounds(24, 31407, ClientCanvasLayoutState.field_b.field_sb, 0, 0);
           ArchiveIndex.field_q.setBounds(-24 + ClientCanvasLayoutState.field_b.field_p, 31407, ClientCanvasLayoutState.field_b.field_sb, 0, 24);
-          ArchiveIndex.field_q.field_eb = mu.a(11579568, 3, ArchiveIndex.field_q.field_p, 8421504, 1, (byte) 17);
+          ArchiveIndex.field_q.field_eb = FridgePlayerProfile.createRoundedPanelBorderSprites(11579568, 3, ArchiveIndex.field_q.field_p, 8421504, 1, (byte) 17);
           tv.field_o.setBounds(-26 + (-10 + ArchiveIndex.field_q.field_p), 31407, ArchiveIndex.field_q.field_sb - 10, 5, 5);
           FloatingNotice.field_h.setBounds(24, 31407, 80, (ArchiveIndex.field_q.field_sb - 80) / 2, -24 + ArchiveIndex.field_q.field_p - 5);
           RageEvent.e(0);

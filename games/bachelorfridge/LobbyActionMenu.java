@@ -251,7 +251,7 @@ final class LobbyActionMenu extends UiComponent {
           RaiseSpecial.field_q = new UiComponent(0L, qs.field_m);
           RaiseSpecial.field_q.field_Y = 0;
           RaiseSpecial.field_q.field_N = 1;
-          BacteriumHorizontalStepAnimation.field_l = new UiComponent(0L, sn.field_l, ne.field_m.toUpperCase());
+          BacteriumHorizontalStepAnimation.field_l = new UiComponent(0L, sn.field_l, LeaderboardQueryResult.field_m.toUpperCase());
           sb.field_n = new UiComponent(0L, BoundedRandomAccessFile.field_d);
           sb.field_n.addChildComponent(-1, RaiseSpecial.field_q);
           sb.field_n.addChildComponent(-1, BacteriumHorizontalStepAnimation.field_l);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cm extends oka {
+final class PasswordMaskedTextRenderer extends oka {
     static boolean field_v;
     static jg field_u;
 
@@ -10,7 +10,7 @@ final class cm extends oka {
         field_u = null;
     }
 
-    cm(int param0) {
+    PasswordMaskedTextRenderer(int param0) {
         this(jca.field_a, param0);
     }
 
@@ -23,7 +23,7 @@ final class cm extends oka {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 1) {
-            cm.releaseStatics(35);
+            PasswordMaskedTextRenderer.releaseStatics(35);
           }
           stackIn_3_0 = uu.buildCharacterFilledString(param0.text.length(), param1 + 82, '*');
           return stackIn_3_0;
@@ -41,7 +41,7 @@ final class cm extends oka {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void positionStartupPanel(int param0, byte param1) {
         int var2 = 0;
         int var3 = 0;
         BattleSessionController.field_f = param0;
@@ -55,7 +55,7 @@ final class cm extends oka {
           ActorAnimation.a(5, AxisScrollbar.field_Bb, 115, -24 + QuickChatPhraseDefinition.field_p, LobbyTabPanel.field_d, 0, 640);
           return;
         }
-        cm.releaseStatics(27);
+        PasswordMaskedTextRenderer.releaseStatics(27);
         ActorAnimation.a(5, AxisScrollbar.field_Bb, 115, -24 + QuickChatPhraseDefinition.field_p, LobbyTabPanel.field_d, 0, 640);
     }
 
@@ -66,7 +66,7 @@ final class cm extends oka {
         NanoGameClock.field_c = param1;
     }
 
-    private cm(BitmapFont param0, int param1) {
+    private PasswordMaskedTextRenderer(BitmapFont param0, int param1) {
         super(param0, param1);
     }
 

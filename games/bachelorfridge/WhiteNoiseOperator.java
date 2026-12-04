@@ -5,7 +5,7 @@ final class WhiteNoiseOperator extends TextureOperator {
     static Sprite field_k;
 
     final static void d(int param0) {
-        if (bka.field_h) {
+        if (SliderTickRenderer.field_h) {
           return;
         }
         TeleportAnimation.e(-116);

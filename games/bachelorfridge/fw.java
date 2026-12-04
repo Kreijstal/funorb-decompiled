@@ -35,7 +35,7 @@ final class fw extends IntrusiveNode {
         try {
           if (!param4) {
             var14 = (Sprite) null;
-            fw.a((byte) 13, (Sprite) null, (Sprite) null, (Sprite) null);
+            fw.createHorizontalThreeSliceFrame((byte) 13, (Sprite) null, (Sprite) null, (Sprite) null);
           }
           param6 -= 3;
           if (param1.field_q < param2) {
@@ -112,7 +112,7 @@ final class fw extends IntrusiveNode {
         }
     }
 
-    final static Sprite[] a(byte param0, Sprite param1, Sprite param2, Sprite param3) {
+    final static Sprite[] createHorizontalThreeSliceFrame(byte param0, Sprite param1, Sprite param2, Sprite param3) {
         Sprite[] var4 = null;
         RuntimeException var4_ref = null;
         Sprite[] var5 = null;
@@ -162,7 +162,7 @@ final class fw extends IntrusiveNode {
         }
     }
 
-    final static Sprite[] a(int param0, byte param1) {
+    final static Sprite[] buildFoodIconPaletteVariant(int param0, byte param1) {
         int var3 = 0;
         int var4 = BachelorFridge.field_y;
         Sprite[] var5 = new Sprite[50];

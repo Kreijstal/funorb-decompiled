@@ -18,7 +18,7 @@ final class MoveEventAnimation extends MovementAnimation {
         try {
           var6 = this.field_s.getCreatureActor(param1, -23990);
           var6.field_s.field_s = param2;
-          super.a(param2, param4, 27230);
+          super.beginMovementSegment(param2, param4, 27230);
           this.field_n = -50;
           if (param0 != 0) {
             this.isFinished((byte) -81);

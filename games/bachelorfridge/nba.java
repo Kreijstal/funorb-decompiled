@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nba extends ao {
+final class nba extends BirthMonthSelector {
     final static Sprite[] a(boolean param0, int param1, int param2, boolean param3, int param4, int param5) {
         Object var10 = null;
         Object var11 = null;

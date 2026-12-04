@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gs {
+final class LobbyChatEntry {
     UiComponent field_h;
     int field_b;
     boolean field_i;
@@ -42,7 +42,7 @@ final class gs {
           var3 = new byte[var2_int];
           ArrayOperations.copy(param1, 0, var3, 0, var2_int);
           if (param0 < 118) {
-            gs.releaseStatics(-47);
+            LobbyChatEntry.releaseStatics(-47);
           }
           stackIn_3_0 = var3;
           return stackIn_3_0;
@@ -60,7 +60,7 @@ final class gs {
         }
     }
 
-    final int a(byte param0) {
+    final int getChatDisplayPriority(byte param0) {
         if (this.field_i) {
           return 2;
         }
@@ -82,7 +82,7 @@ final class gs {
         return 0;
     }
 
-    gs(boolean param0) {
+    LobbyChatEntry(boolean param0) {
         this.field_m = CreatureActor.field_g;
         this.field_i = OneAnimation.field_x;
         this.field_e = AxisScrollbar.field_yb;
@@ -101,7 +101,7 @@ final class gs {
         this.field_a = sr.field_a;
     }
 
-    gs(int param0, String param1, int param2, String param3, String param4) {
+    LobbyChatEntry(int param0, String param1, int param2, String param3, String param4) {
         try {
           this.field_k = param3;
           this.field_i = true;
@@ -120,7 +120,7 @@ final class gs {
         }
     }
 
-    final static EventEffect a(boolean param0, PacketBuffer param1) {
+    final static EventEffect decodeAllCreatureHealthEffect(boolean param0, PacketBuffer param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         EventEffect stackIn_2_0 = null;

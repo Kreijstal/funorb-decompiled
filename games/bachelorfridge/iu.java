@@ -6,7 +6,7 @@ final class iu extends AnimationNode {
     static String field_l;
     private int field_j;
 
-    final static gs a(int param0, byte param1, int param2, int param3) {
+    final static LobbyChatEntry a(int param0, byte param1, int param2, int param3) {
         boolean stackIn_46_0 = false;
         boolean stackIn_68_0 = false;
         boolean stackIn_75_0 = false;
@@ -25,7 +25,7 @@ final class iu extends AnimationNode {
         int var6;
         int var7;
         int var8;
-        gs var8_ref_gs;
+        LobbyChatEntry var8_ref_gs;
         int var9;
         int var10_int;
         String var10;
@@ -33,8 +33,8 @@ final class iu extends AnimationNode {
         int var12;
         int var13;
         ResourceArchive var14;
-        gs var15;
-        gs var16;
+        LobbyChatEntry var15;
+        LobbyChatEntry var16;
         int var7Lifetime1;
         int var7Lifetime2;
         int var8Lifetime1;
@@ -57,7 +57,7 @@ final class iu extends AnimationNode {
           if (!AlphaWidgetContainer.field_I &&
             ProceduralTextureGraph.field_t > var5) {
             var10_int = AccountRequestState.a(var8_ref_gs.field_p, 26291);
-            if (var10_int <= var8_ref_gs.a((byte) 122) && (var8_ref_gs.field_i ||
+            if (var10_int <= var8_ref_gs.getChatDisplayPriority((byte) 122) && (var8_ref_gs.field_i ||
               !DisableAnimation.a((byte) 5, var8_ref_gs.field_g))) {
               var9 = 1;
             }
@@ -122,7 +122,7 @@ final class iu extends AnimationNode {
           AccountRequestState.field_b.updateVerticalScrollPosition(true, 0, param3, param0 * param3 * 2);
           stackIn_46_0 = (var9Lifetime1 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
           WidgetTheme.field_l = stackIn_46_0;
-          return (gs) (var4);
+          return (LobbyChatEntry) (var4);
         }
         var7Lifetime2 = 0;
         for (var8Lifetime1 = 0; qs.field_n > var8Lifetime1; var8Lifetime1++) {
@@ -185,7 +185,7 @@ final class iu extends AnimationNode {
               }
             }
           }
-          return (gs) (var4);
+          return (LobbyChatEntry) (var4);
         }
         if (!BoardTile.field_e) {
           AccountRequestState.field_b.field_vb.field_hb = -AccountRequestState.field_b.field_vb.field_p + var7Lifetime2;
@@ -202,7 +202,7 @@ final class iu extends AnimationNode {
                 stackIn_123_0 = (var9Lifetime3 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
                 WidgetTheme.field_l = stackIn_123_0;
               }
-              return (gs) (var4);
+              return (LobbyChatEntry) (var4);
             }
             WidgetTheme.field_l = true;
           }
@@ -217,7 +217,7 @@ final class iu extends AnimationNode {
             stackIn_134_0 = (var9Lifetime3Lifetime1 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
             WidgetTheme.field_l = stackIn_134_0;
           }
-          return (gs) (var4);
+          return (LobbyChatEntry) (var4);
         }
         AccountRequestState.field_b.field_vb.field_I = 0;
         BoardTile.field_e = false;
@@ -237,7 +237,7 @@ final class iu extends AnimationNode {
               stackIn_100_0 = (var9Lifetime4 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
               WidgetTheme.field_l = stackIn_100_0;
             }
-            return (gs) (var4);
+            return (LobbyChatEntry) (var4);
           }
           WidgetTheme.field_l = true;
         }
@@ -252,7 +252,7 @@ final class iu extends AnimationNode {
           stackIn_111_0 = (var9Lifetime5 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
           WidgetTheme.field_l = stackIn_111_0;
         }
-        return (gs) (var4);
+        return (LobbyChatEntry) (var4);
     }
 
     final boolean isFinished(byte param0) {

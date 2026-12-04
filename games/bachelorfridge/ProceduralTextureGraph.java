@@ -219,7 +219,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
         int var15Lifetime1;
         var24 = BachelorFridge.field_y;
         try {
-          da.field_c = param2;
+          UpdateConnectionMessages.field_c = param2;
           SplitEvent.field_r = param5;
           for (var10_int = 0; var10_int < this.field_y.length; var10_int++) {
             this.field_y[var10_int].createRowCache(param4, (byte) -93, param3);

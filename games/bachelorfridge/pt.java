@@ -31,7 +31,7 @@ final class pt implements WidgetRenderer {
           }
           var7 = param1.y + param3;
           oka.a(var6_int, param1.width, var7, false, param1.height);
-          var8 = fr.field_q[1];
+          var8 = LobbyConnectionMessages.field_q[1];
           if (param1 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param1)).field_B) {
             var8.drawAdditive((param1.width - var8.field_n >> 1) + var6_int + 1, var7 + 1 + (param1.height - var8.field_o >> 1), 256);

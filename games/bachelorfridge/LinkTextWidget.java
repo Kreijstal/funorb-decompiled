@@ -885,7 +885,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("confirm", (byte) 81);
                 if (null != var2) {
-                  di.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  MembershipBenefitsAssets.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("moves_set", (byte) 122);
                 if (null != var2) {
@@ -2100,7 +2100,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_FOOD_DECOMPOSE", (byte) 118);
                 if (var2 != null) {
-                  bga.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  QuickChatAndRetryState.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_FIRST_CREATURE", (byte) 81);
                 if (var2 != null) {
@@ -2168,11 +2168,11 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_CONFIRM_ACTIONS", (byte) 120);
                 if (null != var2) {
-                  mu.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  FridgePlayerProfile.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_ARENA_HELP", (byte) 123);
                 if (null != var2) {
-                  au.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LeaderboardAndTutorialState.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_ARENA_WELCOME", (byte) 112);
                 if (var2 != null) {
@@ -2404,75 +2404,75 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,0", (byte) 81);
                 if (null != var2) {
-                  fr.field_o[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyConnectionMessages.field_o[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,1", (byte) 84);
                 if (null != var2) {
-                  fr.field_o[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyConnectionMessages.field_o[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,2", (byte) 89);
                 if (var2 != null) {
-                  fr.field_o[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyConnectionMessages.field_o[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,3", (byte) 101);
                 if (null != var2) {
-                  fr.field_o[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyConnectionMessages.field_o[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,4", (byte) 106);
                 if (var2 != null) {
-                  fr.field_o[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyConnectionMessages.field_o[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,5", (byte) 125);
                 if (var2 != null) {
-                  fr.field_o[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyConnectionMessages.field_o[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,6", (byte) 108);
                 if (null != var2) {
-                  fr.field_o[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyConnectionMessages.field_o[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,7", (byte) 85);
                 if (null != var2) {
-                  fr.field_o[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyConnectionMessages.field_o[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,8", (byte) 119);
                 if (var2 != null) {
-                  fr.field_o[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyConnectionMessages.field_o[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,9", (byte) 93);
                 if (var2 != null) {
-                  fr.field_o[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyConnectionMessages.field_o[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,10", (byte) 73);
                 if (var2 != null) {
-                  fr.field_o[10] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyConnectionMessages.field_o[10] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,11", (byte) 73);
                 if (var2 != null) {
-                  fr.field_o[11] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyConnectionMessages.field_o[11] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,12", (byte) 115);
                 if (var2 != null) {
-                  fr.field_o[12] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyConnectionMessages.field_o[12] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,13", (byte) 102);
                 if (null != var2) {
-                  fr.field_o[13] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyConnectionMessages.field_o[13] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,14", (byte) 111);
                 if (null != var2) {
-                  fr.field_o[14] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyConnectionMessages.field_o[14] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,15", (byte) 113);
                 if (null != var2) {
-                  fr.field_o[15] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyConnectionMessages.field_o[15] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,16", (byte) 124);
                 if (null != var2) {
-                  fr.field_o[16] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyConnectionMessages.field_o[16] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_finale_reward_names,17", (byte) 89);
                 if (var2 != null) {
-                  fr.field_o[17] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyConnectionMessages.field_o[17] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("no_rewards", (byte) 85);
                 if (null != var2) {

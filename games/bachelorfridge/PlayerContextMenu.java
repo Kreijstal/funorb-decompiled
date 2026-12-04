@@ -48,7 +48,7 @@ final class PlayerContextMenu {
         }
     }
 
-    final void addChatVisibilityActions(int param0, gs param1) {
+    final void addChatVisibilityActions(int param0, LobbyChatEntry param1) {
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -70,7 +70,7 @@ final class PlayerContextMenu {
           }
           if (param1.field_p == 1) {
             if (IncomingGamePacketState.field_c == 0) {
-              this.field_a.addTextAction(ffa.field_i, true, 12);
+              this.field_a.addTextAction(RatedMatchSetupPanel.field_i, true, 12);
             }
             this.field_a.addTextAction(GasCloudAnimation.field_B, true, 13);
           }
@@ -182,7 +182,7 @@ final class PlayerContextMenu {
           discarded$1 = this.handleSocialAndChatAction(-100, 21, 18);
         }
         if (param0 == 0) {
-          bia.a((byte) 35, this.field_e, param2);
+          bia.sendLobbyActionForPlayer((byte) 35, this.field_e, param2);
         } else {
           if (param0 == 1) {
             BuffVendorAnimation.a(this.field_e, param2, 2);
@@ -417,7 +417,7 @@ final class PlayerContextMenu {
               }
               var4_ref = DreamsSpecial.a(2, this.field_j, this.field_f, param0);
             } else {
-              var4_ref = ip.a(this.field_j, (byte) -80, param0);
+              var4_ref = ip.requestAddIgnoredPlayer(this.field_j, (byte) -80, param0);
             }
           } else {
             var4_ref = via.removeFriendByName(param0, this.field_j, -100);

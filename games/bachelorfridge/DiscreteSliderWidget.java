@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bb extends InteractiveWidget {
+final class DiscreteSliderWidget extends InteractiveWidget {
     private int field_E;
     private GrowableIntArray field_G;
     static int field_F;
     int field_D;
     int field_A;
 
-    final int a(int param0) {
+    final int getSliderStopCount(int param0) {
         if (param0 != 2) {
           return 30;
         }
@@ -77,14 +77,14 @@ final class bb extends InteractiveWidget {
         }
     }
 
-    final static void h(int param0) {
+    final static void restoreChatInputFocus(int param0) {
         FridgeRoutePlanner.a(BattleResultsTutorialLesson.field_m, true);
         if (param0 != 0) {
-          bb.h(-125);
+          DiscreteSliderWidget.restoreChatInputFocus(-125);
         }
     }
 
-    final int a(int param0, int param1) {
+    final int getSliderStopValue(int param0, int param1) {
         if (param1 < ~param0) {
           return -1;
         }
@@ -94,11 +94,11 @@ final class bb extends InteractiveWidget {
         return -1;
     }
 
-    private bb() throws Throwable {
+    private DiscreteSliderWidget() throws Throwable {
         throw new Error();
     }
 
-    final int g(int param0) {
+    final int getSliderMaximum(int param0) {
         if (param0 != 0) {
           return -15;
         }

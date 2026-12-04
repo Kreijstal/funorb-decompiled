@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ika {
+final class FridgeLevelManifest {
     static AxisScrollbar field_a;
     IntrusiveDeque field_b;
     int field_c;
 
-    final static PlayerMatchStats a(byte param0, PacketBuffer param1) {
+    final static PlayerMatchStats decodePlayerMatchStats(byte param0, PacketBuffer param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -71,7 +71,7 @@ final class ika {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawMinutesAndSeconds(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var8;
         int var9;
         int var10;
@@ -114,14 +114,14 @@ final class ika {
         }
     }
 
-    ika(byte[] param0) {
+    FridgeLevelManifest(byte[] param0) {
         this(new PacketBuffer(param0));
     }
 
-    final static void a(byte param0, HuffmanCodec param1) {
+    final static void setChatHuffmanCodec(byte param0, HuffmanCodec param1) {
         try {
           if (param0 != 18) {
-            ika.a(70, -118, -128, -79, -74, -69, 108, -112);
+            FridgeLevelManifest.drawMinutesAndSeconds(70, -118, -128, -79, -74, -69, 108, -112);
           }
           EllipseOutlineRasterizer.field_l = param1;
         } catch (RuntimeException runtimeException) {
@@ -131,23 +131,23 @@ final class ika {
 
     public static void releaseStatics(boolean param0) {
         if (!param0) {
-          ika.a(124, 64, -125, -20, 67, -93, -14, 87);
+          FridgeLevelManifest.drawMinutesAndSeconds(124, 64, -125, -20, 67, -93, -14, 87);
           field_a = null;
           return;
         }
         field_a = null;
     }
 
-    private ika(PacketBuffer param0) {
+    private FridgeLevelManifest(PacketBuffer param0) {
         this.field_b = new IntrusiveDeque();
         try {
-          this.a(param0, 0);
+          this.readLevelManifestEntries(param0, 0);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ika.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
-    private final void a(PacketBuffer param0, int param1) {
+    private final void readLevelManifestEntries(PacketBuffer param0, int param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_7_0 = null;

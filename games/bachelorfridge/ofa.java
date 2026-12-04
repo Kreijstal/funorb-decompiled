@@ -85,7 +85,7 @@ final class ofa extends UiComponent {
           this.field_vb.setBounds(15, 31407, 15, -20 + var17.field_sb, 5);
           var8.setBounds(-var17.field_p + this.field_p, 31407, this.field_sb, 0, var17.field_p);
           var9.setBounds(15, 31407, this.field_sb, 0, 20);
-          var8.field_eb = mu.a(11579568, 3, var8.field_p, 8421504, 2105376, (byte) 17);
+          var8.field_eb = FridgePlayerProfile.createRoundedPanelBorderSprites(11579568, 3, var8.field_p, 8421504, 2105376, (byte) 17);
           var17.addChildComponent(-1, this.field_vb);
           var8.addChildComponent(-1, var9);
           this.addChildComponent(-1, var17);

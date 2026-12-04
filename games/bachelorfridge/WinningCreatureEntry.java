@@ -7,7 +7,7 @@ final class WinningCreatureEntry extends MatchResultCreatureEntry {
     CreatureRef field_i;
 
     final static void a(int param0) {
-        fr.field_n = false;
+        LobbyConnectionMessages.field_n = false;
         LoginPacketKind.field_a = null;
         SectorCacheStore.field_b = null;
         if (param0 != 0) {

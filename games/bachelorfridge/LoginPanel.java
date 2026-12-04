@@ -227,7 +227,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           this.field_Q = (TextInputWidget) ((Object) new ValidatedTextField(param0, (WidgetListener) (this), 100));
           this.field_H = (TextInputWidget) ((Object) new ValidatedTextField("", (WidgetListener) (this), 20));
           if (this.field_J) {
-            this.field_M = new InteractiveWidget(bga.field_k, (WidgetListener) null);
+            this.field_M = new InteractiveWidget(QuickChatAndRetryState.field_k, (WidgetListener) null);
             this.field_K = new InteractiveWidget(ContentTransitionDialog.field_ab, (WidgetListener) null);
             this.field_Q.field_z = false;
           } else {
@@ -249,7 +249,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             }
           }
           this.field_Q.renderer = (WidgetRenderer) ((Object) new oka(10000536));
-          this.field_H.renderer = (WidgetRenderer) ((Object) new cm(10000536));
+          this.field_H.renderer = (WidgetRenderer) ((Object) new PasswordMaskedTextRenderer(10000536));
           var6 = new ThreePieceButtonRenderer();
           this.field_M.renderer = (WidgetRenderer) ((Object) var6);
           if (this.field_K != null) {

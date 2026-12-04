@@ -5,7 +5,7 @@ final class DisplacementOperator extends TextureOperator {
     private int field_k;
 
     final void finishDecoding(byte param0) {
-        gea.a(4231);
+        gea.initializeTextureSineAndCosineTables(4231);
         if (param0 != -68) {
           PacketBuffer var3 = (PacketBuffer) null;
           this.decodeParameter((byte) 21, (PacketBuffer) null, 123);

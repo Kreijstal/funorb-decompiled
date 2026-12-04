@@ -24,7 +24,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int var9 = -121 % ((-20 - param0) / 54);
         jg var8 = this.field_A.getValidationStatus(-19704);
         if (var8 == ActiveSoundEffect.field_g) {
-          var16 = fr.field_q[0];
+          var16 = LobbyConnectionMessages.field_q[0];
           var10 = var16.field_n << 1;
           var11 = var16.field_o << 1;
           if (null == StatusEffectInfo.field_f) {
@@ -59,7 +59,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           return;
         }
         if (var8 == ji.field_f) {
-          var17 = fr.field_q[0];
+          var17 = LobbyConnectionMessages.field_q[0];
           var10Lifetime1 = var17.field_n << 1;
           var11Lifetime1 = var17.field_o << 1;
           if (null == StatusEffectInfo.field_f) {
@@ -94,12 +94,12 @@ final class ValidationStatusIcon extends InteractiveWidget {
           return;
         }
         if (var8 == FoodShopPanel.field_f) {
-          var14 = fr.field_q[2];
+          var14 = LobbyConnectionMessages.field_q[2];
           var14.drawAdditive(-(var14.field_q >> 1) + var5, var6 - (var14.field_p >> 1), 256);
           return;
         }
-        if (var8 == cm.field_u) {
-          var13 = fr.field_q[1];
+        if (var8 == PasswordMaskedTextRenderer.field_u) {
+          var13 = LobbyConnectionMessages.field_q[1];
           var13.drawAdditive(var5 - (var13.field_q >> 1), var6 - (var13.field_p >> 1), 256);
           return;
         }

@@ -187,7 +187,7 @@ abstract class MovementAnimation extends AnimationNode {
         }
     }
 
-    final boolean d(byte param0) {
+    final boolean hasMovementAnimationFinished(byte param0) {
         if (param0 < -109) {
           return this.field_n > this.field_q ? true : false;
         }
@@ -195,7 +195,7 @@ abstract class MovementAnimation extends AnimationNode {
         return this.field_n > this.field_q ? true : false;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void beginMovementSegment(int param0, int param1, int param2) {
         BattleCreature var4;
         int var5;
         var5 = BachelorFridge.field_y;

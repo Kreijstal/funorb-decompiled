@@ -7,7 +7,7 @@ final class ua {
     static boolean field_b;
     static Sprite field_d;
 
-    ua(String param0, mu param1) {
+    ua(String param0, FridgePlayerProfile param1) {
         try {
           this.field_c = new FridgeScreen();
         } catch (RuntimeException runtimeException) {

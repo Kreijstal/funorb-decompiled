@@ -293,7 +293,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
             !AlphaWidgetContainer.field_I) {
             return;
           }
-          ao.field_d = new BirthDateChatEnableForm(0, 0, 0, 0);
+          BirthMonthSelector.field_d = new BirthDateChatEnableForm(0, 0, 0, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

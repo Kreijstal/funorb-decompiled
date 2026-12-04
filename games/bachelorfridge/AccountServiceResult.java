@@ -87,9 +87,9 @@ final class AccountServiceResult {
           } else {
             stackIn_28_1 = UiWidget.field_l;
           }
-          hi.a(stackIn_27_0, stackIn_28_1);
+          KeyboardSnapshotUpdater.calculateRightAlignedColumnBounds(stackIn_27_0, stackIn_28_1);
           if (FridgeFoodTutorialLesson.field_m) {
-            LinkWidgetRenderer.a(mu.field_d, false, (byte) 73);
+            LinkWidgetRenderer.a(FridgePlayerProfile.field_d, false, (byte) 73);
           } else {
             LinkWidgetRenderer.a(ByteStorage.field_h, false, (byte) 73);
           }

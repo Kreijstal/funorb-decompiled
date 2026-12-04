@@ -17,7 +17,7 @@ final class ActiveBattleScreenState {
         field_b = null;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void assembleLobbyChatWidgets(int param0, boolean param1) {
         BitPacketBuffer.field_n = !param1 ? new LobbyTabPanel(WidgetWrapper.field_B, ByteStorage.field_f) : new LobbyTabPanel(ArenaBasicsTutorialLesson.field_l, sr.field_b);
         DisableMoveSlotEffect.field_i = new UiComponent(0L, (UiComponent) null);
         DisableMoveSlotEffect.field_i.addChildComponent(-1, BitPacketBuffer.field_n.field_a);
@@ -31,7 +31,7 @@ final class ActiveBattleScreenState {
         BacteriumAnimation.a(param1, true);
     }
 
-    final static boolean a(boolean param0, int param1, CharSequence param2) {
+    final static boolean hasAllowedDisplayNameCharacters(boolean param0, int param1, CharSequence param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

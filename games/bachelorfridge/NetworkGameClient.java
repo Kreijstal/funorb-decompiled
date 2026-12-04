@@ -167,7 +167,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           CloseButtonSpriteState.field_l.updateViewport((byte) 106);
         }
-        hi.a(116);
+        KeyboardSnapshotUpdater.updateKeyboardSnapshot(116);
         WidgetTheme.snapshotPointerInput((byte) 117);
         if (!sn.c(94) &&
           11 != DirectionalCreatureParticleBurst.field_j) {
@@ -393,7 +393,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int stackIn_31_0 = 0;
         boolean stackIn_32_1 = false;
         int var2;
-        gs var3;
+        LobbyChatEntry var3;
         int var4;
         var4 = BachelorFridge.field_y;
         var2 = IncomingGamePacketState.field_a;

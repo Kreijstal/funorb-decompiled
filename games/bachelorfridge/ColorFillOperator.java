@@ -146,7 +146,7 @@ final class ColorFillOperator extends TextureOperator {
           ClientException.field_a = false;
         }
         if (CreatureType.field_n <= 8) {
-          cm.field_v = false;
+          PasswordMaskedTextRenderer.field_v = false;
         }
         if (CreatureType.field_n <= 2) {
           hp.field_a = false;

@@ -62,7 +62,7 @@ final class ShieldAnimation extends EventAnimation {
 
     final static void a(InterfaceFrameSprites param0, InterfaceFrameSprites param1, int param2, int param3, int param4, byte param5) {
         try {
-          hi.field_a = param0;
+          KeyboardSnapshotUpdater.field_a = param0;
           MembershipBenefitsPriceSpriteState.field_b = param1;
           BagAndTileDropSprites.field_d = param2;
           int var6_int = 68 % ((param5 - 1) / 47);

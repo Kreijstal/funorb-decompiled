@@ -32,7 +32,7 @@ final class LobbyGameLogoState extends pu {
           stackIn_4_0 = param12;
           stackIn_5_1 = !(param9);
           MeshFacePriorityScratch.setMenuAnchorCoordinates(stackIn_4_0, stackIn_5_1, param16);
-          cm.setMenuItemTextColors(param4, param11, param18, -123);
+          PasswordMaskedTextRenderer.setMenuItemTextColors(param4, param11, param18, -123);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -38,13 +38,13 @@ final class MatchingFieldValidator extends TextFieldValidator {
               if ((~OhNoEvent.field_s == param0 ||
                 OhNoEvent.field_s == 1) &&
                 kaa.field_m == 0) {
-                au.field_b = false;
+                LeaderboardAndTutorialState.field_b = false;
               }
               decompiledFrameRemainder0 = false;
             }
             else {
               MatchResultCreatureEntry.field_f = false;
-              au.field_b = true;
+              LeaderboardAndTutorialState.field_b = true;
             }
           }
           if (decompiledFrameRemainder0) {
@@ -52,20 +52,20 @@ final class MatchingFieldValidator extends TextFieldValidator {
               DirectionalCreatureParticleSweep.field_o = 0;
               if ((~OhNoEvent.field_s == param0 ||
                 OhNoEvent.field_s == 1) && kaa.field_m == 0) {
-                au.field_b = false;
+                LeaderboardAndTutorialState.field_b = false;
               }
             } else {
               if (kaa.field_m != 8) {
                 if ((~OhNoEvent.field_s == param0 ||
                   OhNoEvent.field_s == 1) &&
                   kaa.field_m == 0) {
-                  au.field_b = false;
+                  LeaderboardAndTutorialState.field_b = false;
                 }
               } else {
                 DirectionalCreatureParticleSweep.field_o = 0;
                 if ((~OhNoEvent.field_s == param0 ||
                   OhNoEvent.field_s == 1) && kaa.field_m == 0) {
-                  au.field_b = false;
+                  LeaderboardAndTutorialState.field_b = false;
                 }
               }
             }
@@ -86,12 +86,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
               }
               if (~OhNoEvent.field_s == param0) {
                 if (kaa.field_m == 0) {
-                  au.field_b = false;
+                  LeaderboardAndTutorialState.field_b = false;
                 }
               } else {
                 if (OhNoEvent.field_s == 1 &&
                   kaa.field_m == 0) {
-                  au.field_b = false;
+                  LeaderboardAndTutorialState.field_b = false;
                 }
               }
               if (1 == kaa.field_m) {
@@ -100,7 +100,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
               return;
             }
             MatchResultCreatureEntry.field_f = false;
-            au.field_b = true;
+            LeaderboardAndTutorialState.field_b = true;
           }
           if (kaa.field_m == 7) {
             DirectionalCreatureParticleSweep.field_o = 0;
@@ -111,12 +111,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
           }
           if (~OhNoEvent.field_s == param0) {
             if (kaa.field_m == 0) {
-              au.field_b = false;
+              LeaderboardAndTutorialState.field_b = false;
             }
           } else {
             if (OhNoEvent.field_s == 1 &&
               kaa.field_m == 0) {
-              au.field_b = false;
+              LeaderboardAndTutorialState.field_b = false;
             }
           }
         }
@@ -148,8 +148,8 @@ final class MatchingFieldValidator extends TextFieldValidator {
           var7 = var7 - (param3 + 2);
           DisableSpecial.field_r.setBounds(param3, 31407, DisableSpecial.field_r.field_sb, param1 + HailAnimation.field_A.field_sb, 0);
           AccountRequestState.field_b.layoutVerticalScrollPane((byte) -58, -5 + var7, 5, 5, param5 + 2 + 485 + param1, param5, 2);
-          if (ao.field_d != null) {
-            ao.field_d.setBounds(AccountRequestState.field_b.field_kb, AccountRequestState.field_b.field_p, (byte) 59, AccountRequestState.field_b.field_sb, AccountRequestState.field_b.field_rb);
+          if (BirthMonthSelector.field_d != null) {
+            BirthMonthSelector.field_d.setBounds(AccountRequestState.field_b.field_kb, AccountRequestState.field_b.field_p, (byte) 59, AccountRequestState.field_b.field_sb, AccountRequestState.field_b.field_rb);
           }
           var8 = -var6_int - param1 + SoundCache.field_a.field_sb;
           var9 = var8 / 2;
@@ -200,13 +200,13 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_h instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_h)).getFieldValidator(16728128);
             if (var3 != null &&
-              var3.getValidationStatus(-19704) != cm.field_u) {
+              var3.getValidationStatus(-19704) != PasswordMaskedTextRenderer.field_u) {
               stackIn_8_0 = FoodShopPanel.field_f;
               return stackIn_8_0;
             }
           }
           if (param0.equals(this.field_h.text)) {
-            stackIn_12_0 = cm.field_u;
+            stackIn_12_0 = PasswordMaskedTextRenderer.field_u;
           } else {
             stackIn_12_0 = FoodShopPanel.field_f;
           }
@@ -241,7 +241,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (this.field_h instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_h)).getFieldValidator(16728128);
             if (var3 != null) {
-              if (var3.getValidationStatus(-19704) == cm.field_u &&
+              if (var3.getValidationStatus(-19704) == PasswordMaskedTextRenderer.field_u &&
                 !param1.equals(this.field_h.text)) {
                 stackIn_6_0 = sa.field_l;
                 return stackIn_6_0;

@@ -35,7 +35,7 @@ final class StatusEffectInfo {
           if (GameClock.isNonnegativeScreenId(OhNoEvent.field_s, 124)) {
             LevitateSpecial.field_p[OhNoEvent.field_s].onMenuExit(-5);
           }
-          ip.a((byte) 22, kaa.field_m);
+          ip.selectMusicForClientState((byte) 22, kaa.field_m);
           OhNoEvent.field_s = kaa.field_m;
           TimedAreaAttackAnimation.field_w = sia.field_h;
           SplitAnimation.field_v = 0;
@@ -48,7 +48,7 @@ final class StatusEffectInfo {
           }
           if (ByteStorage.field_b) {
             ByteStorage.field_b = false;
-            gs.field_f = null;
+            LobbyChatEntry.field_f = null;
             ActiveBattleScreenState.field_c = null;
             UiComponent.field_fb = null;
             BananarangAnimation.e(17035);

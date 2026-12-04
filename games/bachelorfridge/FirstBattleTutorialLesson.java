@@ -91,7 +91,7 @@ final class FirstBattleTutorialLesson extends TutorialLesson {
     }
 
     final static void d(byte param0) {
-        di.c(67);
+        MembershipBenefitsAssets.c(67);
         HoveringStatusVisual.clearActiveAccountRequest((byte) 48);
         HslAdjustOperator.field_n = null;
         int var1 = 62 % ((58 - param0) / 40);

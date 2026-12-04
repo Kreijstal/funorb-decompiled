@@ -134,9 +134,9 @@ abstract class ModalDialog extends WidgetContainer {
     }
 
     final static void a(String param0, int param1, int param2, String param3, String param4, int param5) {
-        gs var6 = null;
+        LobbyChatEntry var6 = null;
         try {
-          var6 = new gs(param5, param0, param1, param3, param4);
+          var6 = new LobbyChatEntry(param5, param0, param1, param3, param4);
           CranberrySpecial.appendChatHistory((byte) 105, var6);
           int var7 = -6 / ((70 - param2) / 45);
         } catch (RuntimeException runtimeException) {

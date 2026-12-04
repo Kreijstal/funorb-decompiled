@@ -10,9 +10,9 @@ final class vs {
     final static boolean a(int param0) {
         if (param0 != 23864) {
           field_a = (String[]) null;
-          return fr.field_n;
+          return LobbyConnectionMessages.field_n;
         }
-        return fr.field_n;
+        return LobbyConnectionMessages.field_n;
     }
 
     final static boolean a(int param0, String param1, String param2) {

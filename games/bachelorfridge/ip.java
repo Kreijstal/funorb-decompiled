@@ -25,7 +25,7 @@ final class ip extends TileEffect {
         }
     }
 
-    final static String a(String param0, byte param1, int param2) {
+    final static String requestAddIgnoredPlayer(String param0, byte param1, int param2) {
         RuntimeException var3 = null;
         int var4 = 0;
         BitPacketBuffer var5 = null;
@@ -116,30 +116,30 @@ final class ip extends TileEffect {
         return false;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void selectMusicForClientState(byte param0, int param1) {
         int var2;
         int var3;
         var3 = BachelorFridge.field_y;
         if (param0 != 22) {
-          ip.a((byte) 109, 122);
+          ip.selectMusicForClientState((byte) 109, 122);
         }
         var2 = param1;
         if (var2 == 0) {
-          EmailUpdateMessages.a(26219, HazmatSpecial.field_p);
+          EmailUpdateMessages.playClientMusicTrack(26219, HazmatSpecial.field_p);
           return;
         }
         if (var2 == 12) {
-          EmailUpdateMessages.a(26219, PizzaPartyAnimation.field_z);
+          EmailUpdateMessages.playClientMusicTrack(26219, PizzaPartyAnimation.field_z);
           return;
         }
         if (-3 == var2) {
-          EmailUpdateMessages.a(26219, TileSpriteRevealEffect.field_i);
+          EmailUpdateMessages.playClientMusicTrack(26219, TileSpriteRevealEffect.field_i);
           return;
         }
         if (var2 != -2) {
           return;
         }
-        EmailUpdateMessages.a(26219, IncomingAnimation.field_z);
+        EmailUpdateMessages.playClientMusicTrack(26219, IncomingAnimation.field_z);
         AirstrikeEvent.d(-80);
     }
 

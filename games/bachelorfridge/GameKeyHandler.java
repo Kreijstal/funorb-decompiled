@@ -38,7 +38,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             if (0 <= var2_int) {
               var3 = ClamsAnimation.field_x + 1 & 127;
               if (DefaultWidgetRenderer.field_q != var3) {
-                aq.field_a[ClamsAnimation.field_x] = var2_int;
+                RatedQueueAndKeyboardState.field_a[ClamsAnimation.field_x] = var2_int;
                 DefeatedCreatureEntry.field_i[ClamsAnimation.field_x] = (char)0;
                 ClamsAnimation.field_x = var3;
               }
@@ -227,7 +227,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
               ArchiveRequest.isSupportedCp1252KeyCharacter(255, (char) var2_int)) {
               var3 = ClamsAnimation.field_x + 1 & 127;
               if (var3 != DefaultWidgetRenderer.field_q) {
-                aq.field_a[ClamsAnimation.field_x] = -1;
+                RatedQueueAndKeyboardState.field_a[ClamsAnimation.field_x] = -1;
                 DefeatedCreatureEntry.field_i[ClamsAnimation.field_x] = (char)var2_int;
                 ClamsAnimation.field_x = var3;
               }

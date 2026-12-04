@@ -111,16 +111,16 @@ final class CachedRasterTextureProvider extends ArchiveProceduralTextureProvider
           return true;
         }
         if (gf.field_k == 102) {
-          da.field_d.closeQuickChatSubmenus((byte) -118);
+          UpdateConnectionMessages.field_d.closeQuickChatSubmenus((byte) -118);
           return true;
         }
         if (param0 < 71) {
           return false;
         }
-        if (null == da.field_d) {
+        if (null == UpdateConnectionMessages.field_d) {
           return false;
         }
-        if (da.field_d.handleQuickChatShortcut(param2, -19044, param1)) {
+        if (UpdateConnectionMessages.field_d.handleQuickChatShortcut(param2, -19044, param1)) {
           return true;
         }
         return false;

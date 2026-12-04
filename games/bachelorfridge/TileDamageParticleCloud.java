@@ -167,7 +167,7 @@ final class TileDamageParticleCloud extends TileEffect {
         UiComponent var4 = var3;
         var4.field_Y = 1;
         var4.field_N = 1;
-        var4.field_eb = bga.field_j;
+        var4.field_eb = QuickChatAndRetryState.field_j;
         if (param0) {
           TileDamageParticleCloud.d((byte) -72);
         }

@@ -351,7 +351,7 @@ class UiComponent extends UiNode {
         if (param0 != 19842) {
           this.measureContentWidth(68, -125);
         }
-        mu.field_k = !param1 ? true : false;
+        FridgePlayerProfile.field_k = !param1 ? true : false;
         ProceduralTextureGraph.field_x = !param1 ? true : false;
         this.updateComponentInput(true, 0, false, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c, 0);
     }
@@ -488,9 +488,9 @@ class UiComponent extends UiNode {
         var21 = this.field_x + var19;
         var22 = this.field_O + var20;
         if (!this.field_qb) {
-          hp.a(this.field_sb, this.field_D, (byte) -121, this.field_p, var16, this.field_M);
+          hp.drawNineSliceFrame(this.field_sb, this.field_D, (byte) -121, this.field_p, var16, this.field_M);
         } else {
-          hp.a(param8, param5, (byte) -89, param6, var16, param2);
+          hp.drawNineSliceFrame(param8, param5, (byte) -89, param6, var16, param2);
         }
         if (var17 != null) {
           var23_int = var21 + this.field_D;
@@ -648,7 +648,7 @@ class UiComponent extends UiNode {
         var11 = SoftwareRasterizer.field_k;
         SoftwareRasterizer.intersectClip(this.field_D, this.field_M, this.field_sb + this.field_D, this.field_M + this.field_p);
         var12 = param2 ? 1 : 0;
-        if (!mu.field_k &&
+        if (!FridgePlayerProfile.field_k &&
           param0 &&
           lf.field_c != 0 &&
           SoftwareRasterizer.field_f <= PointerXState.field_a &&
@@ -681,7 +681,7 @@ class UiComponent extends UiNode {
           }
         }
         if (var12 != 0) {
-          mu.field_k = true;
+          FridgePlayerProfile.field_k = true;
         }
         if (this.field_E) {
           ProceduralTextureGraph.field_x = true;

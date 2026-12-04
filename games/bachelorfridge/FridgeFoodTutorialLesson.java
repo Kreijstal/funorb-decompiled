@@ -100,7 +100,7 @@ final class FridgeFoodTutorialLesson extends TutorialLesson {
     }
 
     FridgeFoodTutorialLesson() {
-        super(true, new String[]{bga.field_h, WhirlpoolDigest.field_m}, AttackUpAllAnimation.field_w);
+        super(true, new String[]{QuickChatAndRetryState.field_h, WhirlpoolDigest.field_m}, AttackUpAllAnimation.field_w);
         this.field_c = new int[][]{new int[]{250, 195}, new int[]{320, 400}};
     }
 

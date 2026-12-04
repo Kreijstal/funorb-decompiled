@@ -26,8 +26,8 @@ abstract class BoardChange extends IntrusiveNode {
         boolean stackIn_24_0 = false;
         int stackIn_28_0 = 0;
         boolean stackIn_29_1 = false;
-        if (gs.field_f != null) {
-          gs.field_f.drawFridgeInterface(2, 0, param0);
+        if (LobbyChatEntry.field_f != null) {
+          LobbyChatEntry.field_f.drawFridgeInterface(2, 0, param0);
         }
         if (ActiveBattleScreenState.field_c != null) {
           ActiveBattleScreenState.field_c.drawBattleScreen(78, param0);

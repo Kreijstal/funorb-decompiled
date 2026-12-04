@@ -117,7 +117,7 @@ final class CreaturePoseEffect extends EventEffect {
               var9_ref_String = SnowAnimation.field_w.field_Jb;
               GzipDecompressor.field_a.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var9_ref_String}, HomingMissileSpecial.field_r).toUpperCase();
               VerticalScrollbar.field_yb.setBounds(40, 31407, ho.field_g.field_sb, 0, -40 + ho.field_g.field_p);
-              VerticalScrollbar.field_yb.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var9_ref_String}, ne.field_n);
+              VerticalScrollbar.field_yb.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var9_ref_String}, LeaderboardQueryResult.field_n);
               var8 = VerticalScrollbar.field_yb;
               decompiledFrameRemainder1 = (var19 != 0);
             }
@@ -141,10 +141,10 @@ final class CreaturePoseEffect extends EventEffect {
                 if (DialogMessagePane.field_J != 1) {
                   var10_ref_String = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{Integer.toString(DialogMessagePane.field_J)}, CreatureProfileDialog.field_y);
                   if (var19 != 0) {
-                    var10_ref_String = mu.field_m;
+                    var10_ref_String = FridgePlayerProfile.field_m;
                   }
                 } else {
-                  var10_ref_String = mu.field_m;
+                  var10_ref_String = FridgePlayerProfile.field_m;
                 }
                 PlayerContextMenu.field_i.field_Z = PlayerContextMenu.field_i.field_Z + "<br>" + var10_ref_String;
                 if ((16 & MoveEventAnimation.field_v) == 0 &&
@@ -333,7 +333,7 @@ final class CreaturePoseEffect extends EventEffect {
                       null != DropTargetWidgetContainer.field_F[var16]) {
                       var18_int = DropTargetWidgetContainer.field_F[var16][var17_int];
                       if (var18_int != 0 &&
-                        !bha.field_l) {
+                        !MembershipAccentColorState.field_l) {
                         var11 = 1;
                       }
                       if (var18_int > var13Lifetime1) {
@@ -348,7 +348,7 @@ final class CreaturePoseEffect extends EventEffect {
                       null != ProceduralTextureMetadata.field_c[var16]) {
                       var18_intLifetime1 = ProceduralTextureMetadata.field_c[var16][var17_int];
                       if (0 != var18_intLifetime1 &&
-                        !bha.field_l) {
+                        !MembershipAccentColorState.field_l) {
                         var11 = 1;
                       }
                       if (var18_intLifetime1 > var14) {

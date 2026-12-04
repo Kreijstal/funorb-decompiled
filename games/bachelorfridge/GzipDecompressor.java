@@ -402,7 +402,7 @@ final class GzipDecompressor {
             field_a = (UiComponent) null;
           }
           if (param1 == 6) {
-            stackIn_22_0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param0}, fr.field_s);
+            stackIn_22_0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param0}, LobbyConnectionMessages.field_s);
             return stackIn_22_0;
           }
           if (param1 == 7) {

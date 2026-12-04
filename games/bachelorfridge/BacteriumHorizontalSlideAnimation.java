@@ -37,7 +37,7 @@ final class BacteriumHorizontalSlideAnimation extends BacteriumAnimation {
             return stackIn_8_0;
           }
           if (param0) {
-            stackIn_13_0 = gs.copyBytes((byte) 119, param1);
+            stackIn_13_0 = LobbyChatEntry.copyBytes((byte) 119, param1);
             return stackIn_13_0;
           }
           stackIn_11_0 = (byte[]) (param1);

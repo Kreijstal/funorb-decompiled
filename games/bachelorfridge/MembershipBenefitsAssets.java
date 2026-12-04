@@ -1,27 +1,27 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class di extends pu {
+final class MembershipBenefitsAssets extends pu {
     static String field_l;
 
     final static void c(int param0) {
         int var1 = -52 % ((-35 - param0) / 52);
         if (null == NetworkGameClient.field_u) {
-          bga.field_m = null;
+          QuickChatAndRetryState.field_m = null;
           NetworkGameClient.field_u = null;
           return;
         }
         if (null != NetworkGameClient.field_u.field_g) {
           NetworkGameClient.field_u.field_g.field_t = false;
-          bga.field_m = null;
+          QuickChatAndRetryState.field_m = null;
           NetworkGameClient.field_u = null;
           return;
         }
-        bga.field_m = null;
+        QuickChatAndRetryState.field_m = null;
         NetworkGameClient.field_u = null;
     }
 
-    final static nea a(String param0, int param1) {
+    final static nea findChatContact(String param0, int param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         nea var3 = null;
@@ -53,7 +53,7 @@ final class di extends pu {
               if (param1 < -110) {
                 return null;
               }
-              di.b(-9);
+              MembershipBenefitsAssets.ensureMembershipBenefitsAssetsLoaded(-9);
               stackIn_18_0 = null;
               return (nea) (stackIn_18_0);
             }
@@ -84,7 +84,7 @@ final class di extends pu {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean ensureMembershipBenefitsAssetsLoaded(int param0) {
         if (ChangeCreatureStatOrHealthEffect.field_l != null) {
           return true;
         }
@@ -102,7 +102,7 @@ final class di extends pu {
         return false;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void setSoundEffectsVolume(boolean param0, int param1) {
         ActiveSoundEffect var2 = null;
         int var3 = 0;
         boolean stackIn_14_0 = false;
@@ -147,7 +147,7 @@ final class di extends pu {
 
     public static void releaseStatics(byte param0) {
         if (param0 != -53) {
-          di.a(false, 44);
+          MembershipBenefitsAssets.setSoundEffectsVolume(false, 44);
           field_l = null;
           return;
         }

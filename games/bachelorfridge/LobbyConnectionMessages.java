@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fr extends pu {
+final class LobbyConnectionMessages extends pu {
     static String field_s;
     static boolean field_n;
     static String field_r;
@@ -23,7 +23,7 @@ final class fr extends pu {
           field_r = null;
           return;
         }
-        fr.clearStaticReferences((byte) 103);
+        LobbyConnectionMessages.clearStaticReferences((byte) 103);
         field_q = null;
         field_o = null;
         field_r = null;

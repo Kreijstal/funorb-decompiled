@@ -37,13 +37,13 @@ final class BomberTileDropAnimation extends TileEffect {
                 var1 = (IOException) (Object) decompiledCaughtException;
               }
             }
-            if (null == fr.field_m) {
+            if (null == LobbyConnectionMessages.field_m) {
               return;
             }
-            for (var1_int = 0; fr.field_m.length > var1_int; var1_int++) {
-              if (fr.field_m[var1_int] != null) {
+            for (var1_int = 0; LobbyConnectionMessages.field_m.length > var1_int; var1_int++) {
+              if (LobbyConnectionMessages.field_m[var1_int] != null) {
                 try {
-                  fr.field_m[var1_int].close(-7);
+                  LobbyConnectionMessages.field_m[var1_int].close(-7);
                 } catch (java.io.IOException decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var2 = (IOException) (Object) decompiledCaughtException;

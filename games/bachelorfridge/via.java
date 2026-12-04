@@ -52,7 +52,7 @@ final class via implements WidgetRenderer {
         return stackIn_5_0;
     }
 
-    final static gs a(int param0, boolean param1) {
+    final static LobbyChatEntry a(int param0, boolean param1) {
         boolean stackIn_5_0 = false;
         int stackIn_11_0 = 0;
         int[] stackIn_25_0 = null;
@@ -105,7 +105,7 @@ final class via implements WidgetRenderer {
         if (!param1) {
           EdgeDetectOperator.field_n = oka.readHuffmanCompressedText(var8, 80, (byte) -68);
           hv.field_a = null;
-          return new gs(param1);
+          return new LobbyChatEntry(param1);
         }
         var5 = var8.readUnsignedShort((byte) 123);
         try {
@@ -123,9 +123,9 @@ final class via implements WidgetRenderer {
           SpiltMilkEvent.reportClientError(1, "CC1", (Throwable) ((Object) var6));
           EdgeDetectOperator.field_n = null;
           hv.field_a = null;
-          return new gs(param1);
+          return new LobbyChatEntry(param1);
         }
-        return new gs(param1);
+        return new LobbyChatEntry(param1);
     }
 
     public final void paintWidget(int param0, UiWidget param1, int param2, int param3, boolean param4) {

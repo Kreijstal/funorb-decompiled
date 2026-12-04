@@ -293,7 +293,7 @@ final class GasCloudAnimation extends EventAnimation {
           stackIn_3_1 = 2 * (rg.field_h + 2);
           stackIn_3_2 = 2;
           stackIn_3_3 = param3 * (rg.field_h * 4 + 8);
-          stackIn_4_4 = (bga.field_m == p.field_n);
+          stackIn_4_4 = (QuickChatAndRetryState.field_m == p.field_n);
           var7_int = ((VerticalScrollPane) (Object) stackIn_3_0).handleVerticalScrollInput(stackIn_3_1, stackIn_3_2, stackIn_3_3, stackIn_4_4, param1, true) ? 1 : 0;
           var9 = p.field_n.field_vb.children;
           var10 = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
@@ -871,7 +871,7 @@ final class GasCloudAnimation extends EventAnimation {
           ByteStorage.field_c = new UiComponent(0L, (UiComponent) null);
           ByteStorage.field_c.field_eb = nba.a(false, 8421504, 1, false, 120, 4210752);
           oe.field_c = new UiComponent(0L, (UiComponent) null);
-          oe.field_c.field_eb = mu.a(6316128, 3, 114, 6316128, 1, (byte) 17);
+          oe.field_c.field_eb = FridgePlayerProfile.createRoundedPanelBorderSprites(6316128, 3, 114, 6316128, 1, (byte) 17);
           kha.field_i = new UiComponent(0L, (UiComponent) null);
           kha.field_i.field_eb = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "popup", param2, -54), (byte) -56);
           var12 = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "popup_mouseover", param2, param0 - 30913), (byte) 125);
@@ -937,9 +937,9 @@ final class GasCloudAnimation extends EventAnimation {
           CreatureActor.field_q.field_A = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "tab_mouseover", param2, -44), (byte) 103);
           CreatureActor.field_q.field_K = var14;
           FridgeCreature.field_f = new UiComponent(0L, (UiComponent) null);
-          FridgeCreature.field_f.field_eb = mu.a(1856141, 3, 206, 1127256, -1, (byte) 17);
+          FridgeCreature.field_f.field_eb = FridgePlayerProfile.createRoundedPanelBorderSprites(1856141, 3, 206, 1127256, -1, (byte) 17);
           SlowAllAnimation.field_v = new UiComponent(0L, (UiComponent) null);
-          SlowAllAnimation.field_v.field_eb = mu.a(11579568, 3, 290, 6052956, -1, (byte) 17);
+          SlowAllAnimation.field_v.field_eb = FridgePlayerProfile.createRoundedPanelBorderSprites(11579568, 3, 290, 6052956, -1, (byte) 17);
           TextureShape.field_b = new UiComponent(0L, var15);
           TextureShape.field_b.field_ob = 1;
           TextureShape.field_b.field_N = 1;

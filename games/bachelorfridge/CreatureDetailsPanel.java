@@ -50,7 +50,7 @@ final class CreatureDetailsPanel {
             }
           }
           for (var3 = 0; var3 < mj.field_h.length; var3++) {
-            var4 = fr.field_l[var3];
+            var4 = LobbyConnectionMessages.field_l[var3];
             if (var4 < 0) {
               var5 = CreatureHitFlashAnimation.field_f;
             } else {
@@ -103,7 +103,7 @@ final class CreatureDetailsPanel {
               if (var4 != ShoppingBagTutorialLesson.field_o.field_g) {
                 stackIn_43_0 = MembershipBenefitsPriceSpriteState.field_b;
               } else {
-                stackIn_43_0 = hi.field_a;
+                stackIn_43_0 = KeyboardSnapshotUpdater.field_a;
               }
               var9 = stackIn_43_0;
               var1_int = var1_int + BagAndTileDropSprites.field_d;

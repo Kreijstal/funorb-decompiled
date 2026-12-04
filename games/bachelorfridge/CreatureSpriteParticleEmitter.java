@@ -100,7 +100,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   var6 = var11_int;
                 }
                 if (var11_int != 0 &&
-                  !bha.field_l) {
+                  !MembershipAccentColorState.field_l) {
                   var5_int = 1;
                 }
               }
@@ -108,7 +108,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                 ProceduralTextureMetadata.field_c[var9] != null) {
                 var11_intLifetime1 = ProceduralTextureMetadata.field_c[var9][var10_int];
                 if (var11_intLifetime1 != 0 &&
-                  !bha.field_l) {
+                  !MembershipAccentColorState.field_l) {
                   var5_int = 1;
                 }
                 if (var11_intLifetime1 > var7) {
@@ -125,7 +125,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
           stackIn_40_1 = 4 + rg.field_h * 2;
           stackIn_40_2 = 2;
           stackIn_40_3 = (rg.field_h * 4 + 8) * param4;
-          stackIn_41_4 = (bga.field_m == param0);
+          stackIn_41_4 = (QuickChatAndRetryState.field_m == param0);
           stackIn_44_0 = (!((VerticalScrollPane) (Object) stackIn_40_0).handleVerticalScrollInput(stackIn_40_1, stackIn_40_2, stackIn_40_3, stackIn_41_4, param3, true)) ? 0 : 1;
           var9Lifetime1 = stackIn_44_0;
           var10 = param0.field_vb.children;
@@ -227,7 +227,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   }
                 } else {
                   var12.field_Ib.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20}, TimedAreaAttackAnimation.field_t);
-                  var12.field_Db.field_Z = bga.field_f;
+                  var12.field_Db.field_Z = QuickChatAndRetryState.field_f;
                 }
               }
               var25_int = 0;
@@ -304,7 +304,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   rda.a((byte) -104, 0, 0, param0, QuickChatCategoryDefinition.field_r, var12, PointerXState.field_a);
                 }
               } else {
-                bia.a((byte) 90, var12.field_Eb, param1);
+                bia.sendLobbyActionForPlayer((byte) 90, var12.field_Eb, param1);
               }
             }
             var11 = var12;
@@ -333,10 +333,10 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                         var25_int = ho.highestSetBitMask(91, ~var12.field_xb & var8);
                         var24Lifetime2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20}, VoronoiNoiseOperator.field_s);
                         if (0 < var25_int &&
-                          null != ffa.field_j &&
-                          var25_int <= ffa.field_j.length &&
-                          null != ffa.field_j[var25_int - 1]) {
-                          var24Lifetime2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20}, ffa.field_j[var25_int - 1][2]);
+                          null != RatedMatchSetupPanel.field_j &&
+                          var25_int <= RatedMatchSetupPanel.field_j.length &&
+                          null != RatedMatchSetupPanel.field_j[var25_int - 1]) {
+                          var24Lifetime2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20}, RatedMatchSetupPanel.field_j[var25_int - 1][2]);
                         }
                       }
                     } else {
@@ -357,10 +357,10 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                         var25_int = ho.highestSetBitMask(86, ~var12.field_xb & var8);
                         var24Lifetime2 = BirthDateValidator.field_f;
                         if (var25_int > 0 &&
-                          ffa.field_j != null &&
-                          ffa.field_j.length >= var25_int &&
-                          ffa.field_j[-1 + var25_int] != null) {
-                          var24Lifetime2 = ffa.field_j[var25_int - 1][1];
+                          RatedMatchSetupPanel.field_j != null &&
+                          RatedMatchSetupPanel.field_j.length >= var25_int &&
+                          RatedMatchSetupPanel.field_j[-1 + var25_int] != null) {
+                          var24Lifetime2 = RatedMatchSetupPanel.field_j[var25_int - 1][1];
                         }
                       }
                     }
@@ -395,7 +395,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                     null != DropTargetWidgetContainer.field_F[var27_int]) {
                     var30_int = DropTargetWidgetContainer.field_F[var27_int][var28];
                     if (var30_int != 0 &&
-                      !bha.field_l &&
+                      !MembershipAccentColorState.field_l &&
                       !var12.field_zb) {
                       var29 = 1;
                     }
@@ -407,7 +407,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                     null != ProceduralTextureMetadata.field_c[var27_int]) {
                     var30_intLifetime1 = ProceduralTextureMetadata.field_c[var27_int][var28];
                     if (var30_intLifetime1 != 0 &&
-                      !bha.field_l &&
+                      !MembershipAccentColorState.field_l &&
                       !var12.field_zb) {
                       var29 = 1;
                     }

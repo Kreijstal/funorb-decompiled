@@ -33,8 +33,8 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         this.field_G = new ValidatedTextField("", (WidgetListener) null, 12);
         DefaultWidgetRenderer var1 = new DefaultWidgetRenderer(LoginBrowserState.field_l, 0, 0, 0, 0, 16777215, -1, 3, 0, jca.field_a.field_u, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(AccountServiceResult.field_f, var1, (WidgetListener) null);
-        this.field_F = new InteractiveWidget(ne.field_m, (WidgetListener) null);
-        this.field_C = new InteractiveWidget(bga.field_f, (WidgetListener) null);
+        this.field_F = new InteractiveWidget(LeaderboardQueryResult.field_m, (WidgetListener) null);
+        this.field_C = new InteractiveWidget(QuickChatAndRetryState.field_f, (WidgetListener) null);
         this.field_G.tooltip = FloodAnimation.field_z;
         this.field_G.setFieldValidator(7, new AccountNameAvailabilityValidator(this.field_G));
         this.field_F.field_z = false;
@@ -316,7 +316,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
             return true;
           }
           var5 = var3.getValidationStatus(-19704);
-          stackIn_6_0 = (cm.field_u == var5);
+          stackIn_6_0 = (PasswordMaskedTextRenderer.field_u == var5);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -152,7 +152,7 @@ final class QuickChatCategoryArchive {
             var60 = var44.field_d;
             DefeatedCreatureEntry.groupMeshFacesByRenderPriority(0, MeshFacePriorityScratch.field_a, 72, var60, 0);
           } else {
-            FloodEvent.d(-372);
+            FloodEvent.generateStackedTileBand(-372);
           }
           var54 = new int[param4.field_i];
           var49 = var54;

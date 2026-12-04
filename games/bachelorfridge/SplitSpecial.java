@@ -77,7 +77,7 @@ final class SplitSpecial extends SpecialOrder {
           stackIn_7_1 = rg.field_h + 2;
           stackIn_7_2 = 2;
           stackIn_7_3 = (rg.field_h * 3 + 6) * param1;
-          stackIn_8_4 = (bga.field_m == rba.field_a.field_xb);
+          stackIn_8_4 = (QuickChatAndRetryState.field_m == rba.field_a.field_xb);
           boolean decompiledFrameRemainder0 = true;
           var3_int = ((VerticalScrollPane) (Object) stackIn_7_0).handleVerticalScrollInput(stackIn_7_1, stackIn_7_2, stackIn_7_3, stackIn_8_4, param2, true) ? 1 : 0;
           var4 = rba.field_a.field_wb.children;

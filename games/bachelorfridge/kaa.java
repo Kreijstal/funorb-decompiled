@@ -5,7 +5,7 @@ final class kaa extends pu {
     static Sprite[] field_l;
     static int field_m;
 
-    final static boolean b(int param0) {
+    final static boolean pollKeyboardSnapshotEvent(int param0) {
         Object var1 = null;
         Object var1_ref = null;
         Throwable var2 = null;
@@ -16,7 +16,7 @@ final class kaa extends pu {
           if (DefaultWidgetRenderer.field_q == HazmatEvent.field_s) {
             return false;
           }
-          gf.field_k = aq.field_a[DefaultWidgetRenderer.field_q];
+          gf.field_k = RatedQueueAndKeyboardState.field_a[DefaultWidgetRenderer.field_q];
           DefeatedCreatureEntry.field_j = DefeatedCreatureEntry.field_i[DefaultWidgetRenderer.field_q];
           DefaultWidgetRenderer.field_q = param0 & 1 + DefaultWidgetRenderer.field_q;
           stackIn_5_0 = true;
@@ -31,7 +31,7 @@ final class kaa extends pu {
         field_l = null;
     }
 
-    final static String c(int param0) {
+    final static String getLoginNamePrefill(int param0) {
         String var1 = "";
         if (FridgeScreen.field_e != null) {
           var1 = FridgeScreen.field_e.getAccountIdentifier(1);

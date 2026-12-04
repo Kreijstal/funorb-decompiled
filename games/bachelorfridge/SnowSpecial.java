@@ -154,14 +154,14 @@ final class SnowSpecial extends SpecialOrder {
               var9 != 0) {
               var5 = var4_ref_String;
             }
-            var6 = di.a(var4_ref_String, -118);
+            var6 = MembershipBenefitsAssets.findChatContact(var4_ref_String, -118);
             var7 = var1.readString(param0 + 157);
             var8 = HomingMissileSpecial.a(0, (CharSequence) ((Object) var4_ref_String));
             if (var8 == null) {
               var8 = var4_ref_String;
             }
             if (null == var6) {
-              var6 = di.a(var7, -124);
+              var6 = MembershipBenefitsAssets.findChatContact(var7, -124);
               if (null != var6) {
                 HomingMissileSpecial.field_s.put(var6, 91, (long)var8.hashCode());
               }

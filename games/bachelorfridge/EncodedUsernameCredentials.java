@@ -20,7 +20,7 @@ class EncodedUsernameCredentials extends LoginCredentials {
             if (NetworkGameClient.field_u != null &&
               NetworkGameClient.field_u.handlePlayerContextMenuInput(true, param2, param1, param0, param4)) {
               param2 = false;
-              di.c(55);
+              MembershipBenefitsAssets.c(55);
             }
             AirstrikeAnimation.a(true, param1, param2);
             WidgetContainer.a((byte) -35, param2, param5);
@@ -34,7 +34,7 @@ class EncodedUsernameCredentials extends LoginCredentials {
           if (NetworkGameClient.field_u != null &&
             NetworkGameClient.field_u.handlePlayerContextMenuInput(true, param2, param1, param0, param4)) {
             param2 = false;
-            di.c(55);
+            MembershipBenefitsAssets.c(55);
           }
           AirstrikeAnimation.a(true, param1, param2);
           WidgetContainer.a((byte) -35, param2, param5);

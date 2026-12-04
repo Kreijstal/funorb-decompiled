@@ -92,7 +92,7 @@ final class TextLinkRegion extends IntrusiveNode {
             SoftwareRasterizer.saveClip(RasterClipScratch.field_b);
             var11 = new Sprite(4 + PizzaArenaTheme.field_h.field_q, 4 + PizzaArenaTheme.field_h.field_p);
             var11.bindAsRenderTarget();
-            PizzaArenaTheme.field_h.drawGrayModulated(2, 2, bha.field_o);
+            PizzaArenaTheme.field_h.drawGrayModulated(2, 2, MembershipAccentColorState.field_o);
             sb.a(0, 2, var11, var11.field_p, 0, var11.field_q, 1, 87);
             PizzaArenaTheme.field_h = var11;
             vs.field_b = PizzaArenaTheme.field_h.copyFlippedHorizontal();
@@ -110,7 +110,7 @@ final class TextLinkRegion extends IntrusiveNode {
             var12.draw(18 - ColoredTilePulseEffect.field_j.field_t, -ColoredTilePulseEffect.field_j.field_u + 241);
             for (var7 = 0; var7 < MeshObject.field_b.length; var7++) {
               ActorAnimation.field_m[var7].bindAsRenderTarget();
-              MidiNoteMask.field_f.drawParagraph(MeshObject.field_b[var7], 3, 3, ActorAnimation.field_m[var7].field_q - 6, -6 + ActorAnimation.field_m[var7].field_p, bha.field_o, -1, 1, 1, MidiNoteMask.field_f.field_B + MidiNoteMask.field_f.field_u);
+              MidiNoteMask.field_f.drawParagraph(MeshObject.field_b[var7], 3, 3, ActorAnimation.field_m[var7].field_q - 6, -6 + ActorAnimation.field_m[var7].field_p, MembershipAccentColorState.field_o, -1, 1, 1, MidiNoteMask.field_f.field_B + MidiNoteMask.field_f.field_u);
               sb.a(0, 3, ActorAnimation.field_m[var7], ActorAnimation.field_m[var7].field_p, 0, ActorAnimation.field_m[var7].field_q, 1, 88);
             }
             MeshObject.field_b = null;

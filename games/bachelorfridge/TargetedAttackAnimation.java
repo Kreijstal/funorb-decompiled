@@ -417,7 +417,7 @@ final class TargetedAttackAnimation extends CreatureAttackAnimation {
         boolean decompiledFrameRemainder0 = true;
         if (1 == this.field_j) {
           if (null != this.field_q &&
-            !this.field_q.d((byte) -128)) {
+            !this.field_q.hasMovementAnimationFinished((byte) -128)) {
             this.field_j = 2;
           } else {
             this.applyAttackVisualEffects((byte) -124);

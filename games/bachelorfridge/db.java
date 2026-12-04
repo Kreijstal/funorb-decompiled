@@ -5,7 +5,7 @@ final class db {
     static ResourceArchive field_a;
     static String[] field_b;
 
-    final static EventEffect a(PacketBuffer param0, int param1) {
+    final static EventEffect decodeCreatureStatOrHealthEffect(PacketBuffer param0, int param1) {
         CreatureRef var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;

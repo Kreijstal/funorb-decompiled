@@ -32,7 +32,7 @@ final class WidgetTheme {
         WidgetStyle var6 = null;
         WidgetStyle var7 = null;
         via discarded$0 = null;
-        bka discarded$1 = null;
+        SliderTickRenderer discarded$1 = null;
         WidgetStyle var8 = null;
         Sprite[] var9 = null;
         Sprite[] var10 = null;
@@ -86,7 +86,7 @@ final class WidgetTheme {
           var7.createStateStyle(1, (byte) 78).setBackgroundSprites(BoundedRandomAccessFile.createCenterOnlyFrame(11184810, -25), (byte) -40).setTextColor(2236962, -25251);
           this.field_h = (WidgetRenderer) ((Object) new sea(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new via(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          discarded$1 = new bka(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
+          discarded$1 = new SliderTickRenderer(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new WidgetStyle();
           var17.copyStyleTo(-24, var8);
           var8.createStateStyle(0, (byte) 78).setBackgroundSprites(MovementAnimation.a(10066329, -99, 7829367, 15658734), (byte) -40).setTextColor(1118481, -25251).setTextShadowColor(127, -1);

@@ -83,7 +83,7 @@ final class sp extends pu {
         if (oq.field_b != null) {
           oq.field_b.closeDialog(-96);
         }
-        String var1 = kaa.c(97);
+        String var1 = kaa.getLoginNamePrefill(97);
         FridgeScreen.field_e = new LoginPanel(var1, (String) null, true, false, false);
         DirectionalCreatureSpriteReveal.field_m.showDialog((UiWidget) (kka.field_l), (byte) 82);
         kka.field_l.replaceContent(FridgeScreen.field_e, 33);

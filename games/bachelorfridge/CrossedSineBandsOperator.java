@@ -24,7 +24,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
         field_u = null;
     }
 
-    private final boolean b(int param0, int param1, int param2) {
+    private final boolean isNearNegativeDiagonalSineBand(int param0, int param1, int param2) {
         int var4;
         int var5;
         boolean stackIn_6_0 = false;
@@ -162,7 +162,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
               var3 = ((BattleScreen) (var1)).field_h;
               var4 = new PlayerMatchStats[var3.playerCount];
               for (var5Lifetime2 = 0; var3.playerCount > var5Lifetime2; var5Lifetime2++) {
-                var4[var5Lifetime2] = ika.a((byte) 85, BrickPatternOperator.field_m);
+                var4[var5Lifetime2] = FridgeLevelManifest.decodePlayerMatchStats((byte) 85, BrickPatternOperator.field_m);
               }
               var3.endMatch(true, var2Lifetime3);
               var3.field_H = var4;
@@ -207,7 +207,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
           }
           BananarangAnimation.e(17035);
           TargetedAttackEvent.a(true, IterableNodeHashTable.field_a);
-          gs.field_f = null;
+          LobbyChatEntry.field_f = null;
           var1_int = BrickPatternOperator.field_m.readUnsignedByte(16711935);
           var2Lifetime1 = BrickPatternOperator.field_m.readUnsignedByte(16711935);
           var3_intLifetime1 = BrickPatternOperator.field_m.readUnsignedByte(16711935);
@@ -234,7 +234,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
           var11 = new BattleScreen(var8, var7Lifetime1, (CreatureProfile[]) (var10), true);
           var11.field_g = BrickPatternOperator.field_m.readInt(51);
           if (var8.field_A != 0) {
-            EmailUpdateMessages.a(26219, ArenaCombatTutorialLesson.field_m);
+            EmailUpdateMessages.playClientMusicTrack(26219, ArenaCombatTutorialLesson.field_m);
             var11.initializeBoardAndRosterActors(-60);
             var11.field_k = var9;
             var11.field_p = -500 + var9;
@@ -277,7 +277,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
     }
 
     final void finishDecoding(byte param0) {
-        gea.a(4231);
+        gea.initializeTextureSineAndCosineTables(4231);
         if (param0 != -68) {
           PacketBuffer var3 = (PacketBuffer) null;
           this.decodeParameter((byte) -6, (PacketBuffer) null, -101);
@@ -378,8 +378,8 @@ final class CrossedSineBandsOperator extends TextureOperator {
             var10Lifetime2 = stackIn_30_0;
             stackIn_33_0 = var12;
             stackIn_33_1 = var5;
-            if (!this.b(0, var8Lifetime2, var7Lifetime2) &&
-              !this.a(var10Lifetime2, var9Lifetime2, -106)) {
+            if (!this.isNearNegativeDiagonalSineBand(0, var8Lifetime2, var7Lifetime2) &&
+              !this.isNearPositiveDiagonalSineBand(var10Lifetime2, var9Lifetime2, -106)) {
               stackIn_34_2 = 0;
             } else {
               stackIn_34_2 = 4096;
@@ -457,7 +457,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
         }
     }
 
-    private final boolean a(int param0, int param1, int param2) {
+    private final boolean isNearPositiveDiagonalSineBand(int param0, int param1, int param2) {
         int var4;
         int var5;
         PacketBuffer var6;

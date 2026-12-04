@@ -129,7 +129,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           var2 = (NumberFormatException) (Object) decompiledCaughtException;
           return FoodShopPanel.field_f;
         }
-        return cm.field_u;
+        return PasswordMaskedTextRenderer.field_u;
     }
 
     public final void onTextChanged(TextInputWidget param0, byte param1) {

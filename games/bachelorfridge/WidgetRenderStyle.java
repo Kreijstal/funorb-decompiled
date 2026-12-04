@@ -13,11 +13,11 @@ final class WidgetRenderStyle {
 
     final static boolean dispatchActiveWidgetInput(int param0, int param1, int param2, boolean param3) {
         if (param3) {
-          gs var5 = (gs) null;
-          WidgetRenderStyle.getChatMessageColor(false, (gs) null);
+          LobbyChatEntry var5 = (LobbyChatEntry) null;
+          WidgetRenderStyle.getChatMessageColor(false, (LobbyChatEntry) null);
         }
         if (AlphaWidgetContainer.field_I) {
-          return ao.field_d.processKeyInput(DefeatedCreatureEntry.field_j, (byte) 7, gf.field_k);
+          return BirthMonthSelector.field_d.processKeyInput(DefeatedCreatureEntry.field_j, (byte) 7, gf.field_k);
         }
         if (MoveOrder.field_k) {
           return CachedRasterTextureProvider.a(93, param1, param0);
@@ -210,7 +210,7 @@ final class WidgetRenderStyle {
           String[] var4 = null;
           int var6 = 0;
           int var7 = 0;
-          gs var8 = null;
+          LobbyChatEntry var8 = null;
           boolean stackIn_20_0 = false;
           RuntimeException stackIn_23_0 = null;
           StringBuilder stackIn_23_1 = null;
@@ -225,8 +225,8 @@ final class WidgetRenderStyle {
             }
             try {
               if (param0 != 24215) {
-                var8 = (gs) null;
-                WidgetRenderStyle.getChatMessageColor(true, (gs) null);
+                var8 = (LobbyChatEntry) null;
+                WidgetRenderStyle.getChatMessageColor(true, (LobbyChatEntry) null);
               }
               var2 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param1, "getcookies", (byte) 64));
@@ -288,7 +288,7 @@ final class WidgetRenderStyle {
         RuntimeException var6_ref = null;
         int var7 = 0;
         try {
-          hp.a(param2.width, param4 + param2.x, (byte) -5, param2.height, this.field_c, param2.y + param0);
+          hp.drawNineSliceFrame(param2.width, param4 + param2.x, (byte) -5, param2.height, this.field_c, param2.y + param0);
           if (null != this.field_g) {
             var6_int = param4 + (param2.x + this.field_f);
             var7 = param0 - (-param2.y - this.field_d);
@@ -460,7 +460,7 @@ final class WidgetRenderStyle {
         return this;
     }
 
-    final static int getChatMessageColor(boolean param0, gs param1) {
+    final static int getChatMessageColor(boolean param0, LobbyChatEntry param1) {
         int var2_int = 0;
         int var3 = 0;
         int stackIn_16_0 = 0;

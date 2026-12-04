@@ -28,14 +28,14 @@ final class CachedResourceArchiveFactory extends pu {
                 return stackIn_5_0;
               }
               if (MonotonicClientClock.field_a != null) {
-                if (null == fr.field_m) {
-                  fr.field_m = new BufferedCacheFile[CreaturePoseEffect.field_l.field_v.length];
+                if (null == LobbyConnectionMessages.field_m) {
+                  LobbyConnectionMessages.field_m = new BufferedCacheFile[CreaturePoseEffect.field_l.field_v.length];
                 }
-                if (null == fr.field_m[param5]) {
-                  fr.field_m[param5] = new BufferedCacheFile(CreaturePoseEffect.field_l.field_v[param5], 12000, 0);
+                if (null == LobbyConnectionMessages.field_m[param5]) {
+                  LobbyConnectionMessages.field_m[param5] = new BufferedCacheFile(CreaturePoseEffect.field_l.field_v[param5], 12000, 0);
                   CreaturePoseEffect.field_l.field_v[param5] = null;
                 }
-                var7 = new SectorCacheStore(param5, MonotonicClientClock.field_a, fr.field_m[param5], 2097152);
+                var7 = new SectorCacheStore(param5, MonotonicClientClock.field_a, LobbyConnectionMessages.field_m[param5], 2097152);
               }
               var8 = ga.field_c.getOrCreateArchiveSource(param2, param5, (SectorCacheStore) (var7), (SectorCacheStore) (var6), 64);
               if (param4) {

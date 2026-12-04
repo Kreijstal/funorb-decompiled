@@ -3,7 +3,7 @@
  */
 final class IncomingGamePacketState {
     static int field_c;
-    static ne field_b;
+    static LeaderboardQueryResult field_b;
     static int field_a;
     private static String field_z;
 

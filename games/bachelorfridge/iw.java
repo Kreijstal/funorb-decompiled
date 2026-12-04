@@ -13,14 +13,14 @@ final class iw {
           return;
         }
         try {
-          FoodBasketItemList.a(SoftwareRasterizer.field_c / 2, SoftwareRasterizer.field_i / 2, (byte) -98);
+          FoodBasketItemList.setTooltipAnchor(SoftwareRasterizer.field_c / 2, SoftwareRasterizer.field_i / 2, (byte) -98);
           StampedeSpecial.a(param3.field_v, param2.field_v, 3, param3.field_B + param3.field_v, param2.field_v + param2.field_B);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "iw.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void ensureParallelLayoutArrays(int param0, int param1, int param2) {
         if (param1 != -10410) {
           return;
         }
@@ -331,17 +331,17 @@ final class iw {
         ScavengerSpecial.field_r = 2147483647;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void initializeLobbyChatHistory(int param0, byte param1) {
         if (param1 < -8) {
           ProceduralTextureGraph.field_t = param0;
-          kw.field_k = new gs[15 * param0];
+          kw.field_k = new LobbyChatEntry[15 * param0];
           oma.field_a = new int[3];
           qs.field_n = 0;
           return;
         }
         field_a = (UiComponent) null;
         ProceduralTextureGraph.field_t = param0;
-        kw.field_k = new gs[15 * param0];
+        kw.field_k = new LobbyChatEntry[15 * param0];
         oma.field_a = new int[3];
         qs.field_n = 0;
     }

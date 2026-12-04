@@ -107,7 +107,7 @@ final class ValidationStatusWidget extends LinkTextWidget {
         var10 = param3 + this.x;
         var11 = var9.getTextOriginY((UiWidget) (this), param1, (byte) -54) + (var9.getTextLayout((UiWidget) (this), false).getLayoutHeight(false) >> 1);
         if (var6Lifetime1 == ActiveSoundEffect.field_g) {
-          var19 = fr.field_q[0];
+          var19 = LobbyConnectionMessages.field_q[0];
           var12 = var19.field_n << 1;
           var13 = var19.field_o << 1;
           if (null == this.field_N) {
@@ -134,17 +134,17 @@ final class ValidationStatusWidget extends LinkTextWidget {
         }
         if (var6Lifetime1 != ji.field_f) {
           if (FoodShopPanel.field_f == var6Lifetime1) {
-            var16 = fr.field_q[2];
+            var16 = LobbyConnectionMessages.field_q[2];
             var16.drawAdditive(var10, var11 - (var16.field_p >> 1), 256);
             return;
           }
-          if (var6Lifetime1 == cm.field_u) {
-            var17 = fr.field_q[1];
+          if (var6Lifetime1 == PasswordMaskedTextRenderer.field_u) {
+            var17 = LobbyConnectionMessages.field_q[1];
             var17.drawAdditive(var10, -(var17.field_p >> 1) + var11, 256);
           }
           return;
         }
-        var18 = fr.field_q[0];
+        var18 = LobbyConnectionMessages.field_q[0];
         var12Lifetime1 = var18.field_n << 1;
         var13Lifetime1 = var18.field_o << 1;
         if (null == this.field_N) {

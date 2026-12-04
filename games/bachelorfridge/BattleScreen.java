@@ -1803,7 +1803,7 @@ final class BattleScreen extends BattleScreenBase {
           this.field_h.tiles[0][2].field_h = 20;
           this.field_h.field_e = 3;
         }
-        aq.a(1 + this.field_h.field_E, -1);
+        RatedQueueAndKeyboardState.switchBattleMusic(1 + this.field_h.field_E, -1);
         return;
     }
 
@@ -2168,7 +2168,7 @@ final class BattleScreen extends BattleScreenBase {
             !this.field_ab &&
             !this.field_w &&
             !this.field_cb &&
-            cm.field_v) {
+            PasswordMaskedTextRenderer.field_v) {
             this.clearQueuedOrderReservations((byte) -126);
             this.field_cb = true;
             this.field_J = false;
@@ -2390,8 +2390,8 @@ final class BattleScreen extends BattleScreenBase {
         EliminatePlayerChange.drawCenteredBattleLabel(592, 16776960, TileEffectAnimation.field_j[-1 + this.field_M][0], true, 16, 86);
         EliminatePlayerChange.drawCenteredBattleLabel(592, 16776960, TileEffectAnimation.field_j[-1 + this.field_M][1], true, 30, -66);
         if (this.field_e.field_a) {
-          ika.a(3, 2, 563, 16777215, -54, 52, this.field_p / 50, 256);
-          ika.a(3, 1, 597, 16777215, -120, 52, this.field_p / 50, 256);
+          FridgeLevelManifest.drawMinutesAndSeconds(3, 2, 563, 16777215, -54, 52, this.field_p / 50, 256);
+          FridgeLevelManifest.drawMinutesAndSeconds(3, 1, 597, 16777215, -120, 52, this.field_p / 50, 256);
         }
         int var2 = 63 / ((param0 - 66) / 46);
     }

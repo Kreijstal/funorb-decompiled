@@ -127,7 +127,7 @@ final class sr {
               if (var8 != 0) {
                 stackIn_44_3 = AttackUpAllEvent.field_r;
               } else {
-                stackIn_44_3 = ffa.field_h;
+                stackIn_44_3 = RatedMatchSetupPanel.field_h;
               }
               stackIn_43_0.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(stackIn_43_1, stackIn_43_2, stackIn_44_3);
               VerticalScrollbar.field_yb.field_Z = FullscreenNoticeType.field_a;
@@ -203,7 +203,7 @@ final class sr {
                 var9 = (String) (var9) + "...";
               }
               VerticalScrollbar.field_yb.field_Z = (String) (var9);
-              PlaceCreatureEffect.field_j.field_Z = bga.field_f.toUpperCase();
+              PlaceCreatureEffect.field_j.field_Z = QuickChatAndRetryState.field_f.toUpperCase();
             }
           }
           stackIn_73_0 = DisableMoveSlotEffect.field_i;
@@ -243,13 +243,13 @@ final class sr {
     final static void a(byte param0) {
         int var1 = 0;
         if (32 >= DelayedGamePacket.field_k) {
-          FlyCaptureAnimation.a(119, 0);
+          FlyCaptureAnimation.setSharedAudioVolume(119, 0);
         } else {
           var1 = DelayedGamePacket.field_k % 32;
           if (var1 == 0) {
             var1 = 32;
           }
-          FlyCaptureAnimation.a(126, -var1 + DelayedGamePacket.field_k);
+          FlyCaptureAnimation.setSharedAudioVolume(126, -var1 + DelayedGamePacket.field_k);
         }
         if (param0 > -9) {
           sr.resetStaticState((byte) -4);
@@ -264,7 +264,7 @@ final class sr {
         if (param1 < 5) {
           field_c = (boolean[]) null;
         }
-        PerlinNoiseOperator.field_m = da.field_a[param0];
+        PerlinNoiseOperator.field_m = UpdateConnectionMessages.field_a[param0];
         OneAnimation.field_G = sb.field_m[param0];
         TextureCubicCurve.field_q = BattleResultsMenu.field_k[param0];
     }

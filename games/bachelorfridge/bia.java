@@ -18,7 +18,7 @@ class bia extends IntrusiveNode {
         field_f = null;
     }
 
-    final static void a(byte param0, long param1, int param2) {
+    final static void sendLobbyActionForPlayer(byte param0, long param1, int param2) {
         BitPacketBuffer var4 = null;
         int var5 = 0;
         BitPacketBuffer var4Lifetime1;

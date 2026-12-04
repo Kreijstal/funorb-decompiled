@@ -99,11 +99,11 @@ final class TBomberAnimation extends EventAnimation {
             return stackIn_8_0;
           }
           if (4 == var2_int) {
-            stackIn_11_0 = im.a(-22833, param1);
+            stackIn_11_0 = im.decodeTileDamageEffect(-22833, param1);
             return stackIn_11_0;
           }
           if (5 == var2_int) {
-            stackIn_14_0 = gs.a(true, param1);
+            stackIn_14_0 = LobbyChatEntry.decodeAllCreatureHealthEffect(true, param1);
             return stackIn_14_0;
           }
           if (6 == var2_int) {
@@ -171,9 +171,9 @@ final class TBomberAnimation extends EventAnimation {
         if (MoveInfoPanel.usesLimitedContent((byte) -24)) {
           return;
         }
-        fma.a(1, true, CachedRasterTextureProvider.field_o);
-        fma.a(2, true, MoveOrder.field_j);
-        fma.a(4, true, MeshProjectionScratch.field_g);
+        fma.registerClientScreen(1, true, CachedRasterTextureProvider.field_o);
+        fma.registerClientScreen(2, true, MoveOrder.field_j);
+        fma.registerClientScreen(4, true, MeshProjectionScratch.field_g);
     }
 
     static {

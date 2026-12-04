@@ -102,7 +102,7 @@ final class FullscreenNoticeType {
         try {
           if (78 == IncomingGamePacketState.field_a) {
             if (null != mg.field_m) {
-              if (!mg.field_m.a((byte) 127)) {
+              if (!mg.field_m.hasCompletedFridgeTutorial((byte) 127)) {
                 ColorFillOperator.b(0, 20208);
               }
               var9 = CreatureStatusVisual.a(0, BrickPatternOperator.field_m);
@@ -129,7 +129,7 @@ final class FullscreenNoticeType {
             mg.field_m.field_f = var2_ref_int__Lifetime1;
             LinkWidgetRenderer.a((byte) -111, var1_int != 0);
             if (var1_int != 0) {
-              gs.field_f.refreshFoodStockFromSave(11);
+              LobbyChatEntry.field_f.refreshFoodStockFromSave(11);
             }
             return true;
           }
@@ -159,7 +159,7 @@ final class FullscreenNoticeType {
             }
             var8++;
           }
-          gs.field_f.receiveFridgeFlagsPacket(10, var13);
+          LobbyChatEntry.field_f.receiveFridgeFlagsPacket(10, var13);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

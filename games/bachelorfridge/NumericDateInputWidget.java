@@ -283,7 +283,7 @@ final class NumericDateInputWidget extends DateInputWidget {
         int var5 = 83 % ((param0 + 20) / 54);
         param3 = param3 + this.x;
         this.drawDateFieldLabel((byte) -68, this.field_Q, JaggrabDownloader.field_b, param1, param3);
-        this.drawDateFieldLabel((byte) -68, this.field_N, ao.field_c, param1, param3);
+        this.drawDateFieldLabel((byte) -68, this.field_N, BirthMonthSelector.field_c, param1, param3);
         this.drawDateFieldLabel((byte) -68, this.field_L, MouldyFoodIconState.field_d, param1, param3);
     }
 

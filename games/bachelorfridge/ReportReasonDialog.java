@@ -162,7 +162,7 @@ final class ReportReasonDialog extends UiComponent {
     final static void h(int param0) {
         BananarangAnimation.e(17035);
         TargetedAttackEvent.a(true, IterableNodeHashTable.field_a);
-        gs.field_f = null;
+        LobbyChatEntry.field_f = null;
         int var1 = 3;
         int var2 = 0;
         int var3 = 2;
@@ -433,7 +433,7 @@ final class ReportReasonDialog extends UiComponent {
             var28[2].setBounds(var17Lifetime5, 31407, var16Lifetime2, 13 + var16Lifetime2 * 2 + 26, var21);
             var22 = var21;
             this.field_Ab.setBounds(var22 + (var17Lifetime5 + 10), 31407, 13 + (13 + var19), 0, 24);
-            this.field_Ab.field_eb = mu.a(11579568, 3, this.field_Ab.field_p, 8421504, 2105376, (byte) 17);
+            this.field_Ab.field_eb = FridgePlayerProfile.createRoundedPanelBorderSprites(11579568, 3, this.field_Ab.field_p, 8421504, 2105376, (byte) 17);
             var23 = var19 + 13 + 13;
             var24 = 10 + (24 + var22 + var17Lifetime5);
             var25 = ResetAnimation.a(param2, var23, param0, -21264);
@@ -451,7 +451,7 @@ final class ReportReasonDialog extends UiComponent {
           this.field_wb.setBounds(var17Lifetime1 * rg.field_h, 31407, var15_int, 13, var16Lifetime1);
           var16Lifetime1 = var16Lifetime1 + var17Lifetime1 * rg.field_h;
           this.field_Ab.setBounds(var16Lifetime1 + 10, 31407, 26 + var15_int, 0, 24);
-          this.field_Ab.field_eb = mu.a(11579568, 3, this.field_Ab.field_p, 8421504, 2105376, (byte) 17);
+          this.field_Ab.field_eb = FridgePlayerProfile.createRoundedPanelBorderSprites(11579568, 3, this.field_Ab.field_p, 8421504, 2105376, (byte) 17);
           var18Lifetime1 = 13 + var15_int + 13;
           var19Lifetime1 = 34 + var16Lifetime1;
           var20Lifetime1 = ResetAnimation.a(param2, var18Lifetime1, param0, -21264);
@@ -509,7 +509,7 @@ final class ReportReasonDialog extends UiComponent {
     }
 
     final static void g(byte param0) {
-        mg.field_m = new mu();
+        mg.field_m = new FridgePlayerProfile();
         Random discarded$0 = new Random();
         int var1 = 63 % ((-7 - param0) / 47);
     }

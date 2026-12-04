@@ -13,7 +13,7 @@ final class gea extends IntrusiveNode {
     int field_i;
     static String field_n;
 
-    final static void a(int param0) {
+    final static void initializeTextureSineAndCosineTables(int param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = BachelorFridge.field_y;

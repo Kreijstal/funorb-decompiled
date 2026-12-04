@@ -131,7 +131,7 @@ final class BufferedSocket implements Runnable {
           var6 = (CharSequence) ((Object) param0);
           MoveEvent.field_s = HomingMissileSpecial.a(0, var6);
           IntrusiveDeque.field_a = param2;
-          bb.h(0);
+          DiscreteSliderWidget.restoreChatInputFocus(0);
           if (param1 <= 42) {
             ResourceArchive var5 = (ResourceArchive) null;
             BufferedSocket.a(true, (ResourceArchive) null);
@@ -596,22 +596,22 @@ final class BufferedSocket implements Runnable {
         field_l = new int[16];
         field_c = new int[16];
         field_h = new int[16];
-        FloodEvent.a(46, 460, new int[]{0, 5, 1, 33, 4, 22, 19}, 190, 170, 36, 0);
-        FloodEvent.a(-117, 460, new int[]{2, 20, 21, 5, 9}, 132, 170, 36, 1);
-        FloodEvent.a(-57, 460, new int[]{2, 20, 21, 5, 10, 11, 13}, 34, 170, 36, 2);
-        FloodEvent.a(-57, 460, new int[]{12, 34}, 200, 170, 36, 3);
-        FloodEvent.a(97, 460, new int[]{2, 20, 21, 5, 13}, 34, 170, 36, 4);
-        FloodEvent.a(40, 460, new int[]{17, 18, 23, 8}, 410, 180, 36, 5);
-        FloodEvent.a(-58, 460, new int[]{25, 8, 26}, 447, 70, 36, 6);
-        FloodEvent.a(-91, 460, new int[]{23, 8}, 400, 180, 36, 7);
-        FloodEvent.a(26, 460, new int[]{23, 8}, 400, 180, 36, 8);
-        FloodEvent.a(-55, 460, new int[]{23, 24}, 400, 180, 36, 9);
-        FloodEvent.a(-81, 460, new int[]{7}, 400, 290, 36, 10);
-        FloodEvent.a(101, 460, new int[]{}, 200, 170, 36, 11);
-        FloodEvent.a(-108, 460, new int[]{27, 28, 29}, 200, 170, 36, 12);
-        FloodEvent.a(42, 460, new int[]{30, 31}, 200, 170, 36, 13);
-        FloodEvent.a(-101, 460, new int[]{20, 21, 6, 7}, 200, 170, 36, 14);
-        FloodEvent.a(-97, 460, new int[]{20, 21, 6, 8}, 237, 170, 36, 15);
+        FloodEvent.registerTutorialInstructionLayout(46, 460, new int[]{0, 5, 1, 33, 4, 22, 19}, 190, 170, 36, 0);
+        FloodEvent.registerTutorialInstructionLayout(-117, 460, new int[]{2, 20, 21, 5, 9}, 132, 170, 36, 1);
+        FloodEvent.registerTutorialInstructionLayout(-57, 460, new int[]{2, 20, 21, 5, 10, 11, 13}, 34, 170, 36, 2);
+        FloodEvent.registerTutorialInstructionLayout(-57, 460, new int[]{12, 34}, 200, 170, 36, 3);
+        FloodEvent.registerTutorialInstructionLayout(97, 460, new int[]{2, 20, 21, 5, 13}, 34, 170, 36, 4);
+        FloodEvent.registerTutorialInstructionLayout(40, 460, new int[]{17, 18, 23, 8}, 410, 180, 36, 5);
+        FloodEvent.registerTutorialInstructionLayout(-58, 460, new int[]{25, 8, 26}, 447, 70, 36, 6);
+        FloodEvent.registerTutorialInstructionLayout(-91, 460, new int[]{23, 8}, 400, 180, 36, 7);
+        FloodEvent.registerTutorialInstructionLayout(26, 460, new int[]{23, 8}, 400, 180, 36, 8);
+        FloodEvent.registerTutorialInstructionLayout(-55, 460, new int[]{23, 24}, 400, 180, 36, 9);
+        FloodEvent.registerTutorialInstructionLayout(-81, 460, new int[]{7}, 400, 290, 36, 10);
+        FloodEvent.registerTutorialInstructionLayout(101, 460, new int[]{}, 200, 170, 36, 11);
+        FloodEvent.registerTutorialInstructionLayout(-108, 460, new int[]{27, 28, 29}, 200, 170, 36, 12);
+        FloodEvent.registerTutorialInstructionLayout(42, 460, new int[]{30, 31}, 200, 170, 36, 13);
+        FloodEvent.registerTutorialInstructionLayout(-101, 460, new int[]{20, 21, 6, 7}, 200, 170, 36, 14);
+        FloodEvent.registerTutorialInstructionLayout(-97, 460, new int[]{20, 21, 6, 8}, 237, 170, 36, 15);
         field_a = "Spectating...";
         field_n = new kf();
     }

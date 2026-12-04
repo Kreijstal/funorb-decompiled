@@ -49,14 +49,14 @@ final class SpiltMilkEvent extends SpecialEvent {
             stackIn_13_2 = null;
             stackIn_13_3 = BoxBlurOperator.field_m.getCodeBase();
             stackIn_13_4 = new StringBuilder().append("clienterror.ws?c=").append(EliminatePlayerChange.field_p).append("&u=");
-            if (null == da.field_b) {
+            if (null == UpdateConnectionMessages.field_b) {
               stackIn_14_1 = null;
               stackIn_14_2 = null;
               stackIn_14_5 = "" + ShuffleAnimation.field_v;
             } else {
               stackIn_14_1 = null;
               stackIn_14_2 = null;
-              stackIn_14_5 = da.field_b;
+              stackIn_14_5 = UpdateConnectionMessages.field_b;
             }
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_13_0).requestUrlStream(new java.net.URL(stackIn_13_3, ((StringBuilder) (Object) stackIn_13_4).append(stackIn_14_5).append("&v1=").append(PlatformTaskDispatcher.field_g).append("&v2=").append(PlatformTaskDispatcher.field_c).append("&e=").append(var10).toString()), param0 + 23);
             while (var4.status == 0) {
@@ -169,7 +169,7 @@ final class SpiltMilkEvent extends SpecialEvent {
             return;
           }
           pja.field_e.advanceDialogs(0);
-          while (kaa.b(127)) {
+          while (kaa.pollKeyboardSnapshotEvent(127)) {
             pja.field_e.processKeyInput(DefeatedCreatureEntry.field_j, (byte) 7, gf.field_k);
           }
           return;

@@ -77,7 +77,7 @@ final class im {
         }
     }
 
-    final static EventEffect a(int param0, PacketBuffer param1) {
+    final static EventEffect decodeTileDamageEffect(int param0, PacketBuffer param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -92,7 +92,7 @@ final class im {
           var2_int = param1.readUnsignedShort((byte) 73);
           if (param0 != -22833) {
             var5 = (PacketBuffer) null;
-            im.a(9, (PacketBuffer) null);
+            im.decodeTileDamageEffect(9, (PacketBuffer) null);
           }
           var3 = param1.readUnsignedByte(param0 ^ -16734672);
           var4 = param1.readUnsignedByte(16711935);

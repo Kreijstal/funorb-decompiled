@@ -15,7 +15,7 @@ final class EmailUpdateMessages {
         field_c = null;
     }
 
-    final static void a(int param0, MusicTrack param1) {
+    final static void playClientMusicTrack(int param0, MusicTrack param1) {
         try {
           LinkWidgetRenderer.a(param1, true, (byte) 73);
           if (param0 != 26219) {

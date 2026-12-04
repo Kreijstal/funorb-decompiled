@@ -134,7 +134,7 @@ final class EffectBatch extends BattleUpdate {
               continue;
             }
             if (var3 == 2) {
-              this.field_m.addLast(db.a(param0, 95), true);
+              this.field_m.addLast(db.decodeCreatureStatOrHealthEffect(param0, 95), true);
               continue;
             }
             if (var3 == 3) {

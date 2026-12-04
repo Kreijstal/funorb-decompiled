@@ -50,9 +50,9 @@ final class Bzip2State {
         int var1 = 0;
         if (DelayedGamePacket.field_k < 224) {
           var1 = DelayedGamePacket.field_k % 32;
-          FlyCaptureAnimation.a(param0 ^ -16922, 32 + DelayedGamePacket.field_k - var1);
+          FlyCaptureAnimation.setSharedAudioVolume(param0 ^ -16922, 32 + DelayedGamePacket.field_k - var1);
         } else {
-          FlyCaptureAnimation.a(param0 - 17025, 256);
+          FlyCaptureAnimation.setSharedAudioVolume(param0 - 17025, 256);
         }
         if (param0 != 16964) {
           CharSequence var2 = (CharSequence) null;

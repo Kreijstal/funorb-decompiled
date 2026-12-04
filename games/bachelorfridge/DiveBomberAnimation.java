@@ -28,7 +28,7 @@ final class DiveBomberAnimation extends EventAnimation {
             if (null != param0[var3]) {
               var2[var3] = new Sprite(param0[var3].field_n, param0[var3].field_o);
               var2[var3].bindAsRenderTarget();
-              da.a(0, 0, -110, param0[var3]);
+              UpdateConnectionMessages.drawClippedSprite(0, 0, -110, param0[var3]);
             }
           }
           ProgressDialog.field_U.setAsRasterTarget((byte) 119);

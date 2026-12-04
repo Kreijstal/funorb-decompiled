@@ -136,7 +136,7 @@ final class ShuffleAnimation extends EventAnimation {
         }
     }
 
-    final static void a(gs param0, byte param1) {
+    final static void a(LobbyChatEntry param0, byte param1) {
         int stackIn_3_0 = 0;
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
@@ -262,7 +262,7 @@ final class ShuffleAnimation extends EventAnimation {
         Object var10 = null;
         int var11 = 0;
         int var12 = 0;
-        gs var13 = null;
+        LobbyChatEntry var13 = null;
         var12 = BachelorFridge.field_y;
         try {
           var8_int = 0;
@@ -309,8 +309,8 @@ final class ShuffleAnimation extends EventAnimation {
             break;
           }
           if (param1 <= 11) {
-            var13 = (gs) null;
-            ShuffleAnimation.a((gs) null, (byte) -115);
+            var13 = (LobbyChatEntry) null;
+            ShuffleAnimation.a((LobbyChatEntry) null, (byte) -115);
           }
           stackIn_32_0 = var8_int;
           return stackIn_32_0;

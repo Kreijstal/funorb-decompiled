@@ -8,7 +8,7 @@ final class nha {
     static String field_b;
     static AxisScrollbar field_e;
 
-    final static void a(int param0, bga param1, byte param2) {
+    final static void a(int param0, QuickChatAndRetryState param1, byte param2) {
         BitPacketBuffer var6 = null;
         int var4 = 0;
         try {
@@ -27,8 +27,8 @@ final class nha {
           var6.appendCrc32(var4, 19);
           var6.position = var6.position - 4;
           if (param2 >= -22) {
-            bga var5 = (bga) null;
-            nha.a(-98, (bga) null, (byte) 0);
+            QuickChatAndRetryState var5 = (QuickChatAndRetryState) null;
+            nha.a(-98, (QuickChatAndRetryState) null, (byte) 0);
           }
           param1.field_i = var6.readInt(-76);
           var6.writeLengthByte((byte) 117, var6.position - var4);

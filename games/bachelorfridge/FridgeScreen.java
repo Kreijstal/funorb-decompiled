@@ -555,7 +555,7 @@ final class FridgeScreen {
           if (AccountRequestState.field_a) {
             Crc32Table.a(6, (byte) -35);
           }
-          au.field_c = 5;
+          LeaderboardAndTutorialState.field_c = 5;
         }
         if (1 == this.field_a.field_R &&
           DirectByteStorage.field_k) {
@@ -579,7 +579,7 @@ final class FridgeScreen {
           if (AccountRequestState.field_a) {
             Crc32Table.a(1, (byte) 127);
           }
-          au.field_c = 2;
+          LeaderboardAndTutorialState.field_c = 2;
         }
         if (this.field_s.field_R == 1 &&
           this.field_k.field_a == 2 && LinkWidgetRenderer.field_f) {

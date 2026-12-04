@@ -25,7 +25,7 @@ final class SetFriendlyEffect extends EventEffect {
           var3_int = 0;
           var4 = HailSpecial.field_s;
           while (mj.field_h.length > var3_int) {
-            var5 = fr.field_l[var3_int];
+            var5 = LobbyConnectionMessages.field_l[var3_int];
             if (0 > var5) {
               var4 = var4 + FlyAnimation.field_z;
             } else {

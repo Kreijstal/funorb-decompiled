@@ -48,7 +48,7 @@ final class StartupTextFontState {
           }
           var3 = (byte[]) (param2);
           if (param0) {
-            stackIn_11_0 = gs.copyBytes((byte) 120, var3);
+            stackIn_11_0 = LobbyChatEntry.copyBytes((byte) 120, var3);
             return stackIn_11_0;
           }
           stackIn_9_0 = var3;

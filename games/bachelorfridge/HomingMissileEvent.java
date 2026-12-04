@@ -49,7 +49,7 @@ final class HomingMissileEvent extends SpecialEvent {
     final static void resetChatComposer(int param0) {
         gk.field_d = 0;
         int var1 = -62 / ((58 - param0) / 51);
-        bb.h(0);
+        DiscreteSliderWidget.restoreChatInputFocus(0);
     }
 
     final void applySpecialEvent(BattleState param0, int param1) {
@@ -89,15 +89,15 @@ final class HomingMissileEvent extends SpecialEvent {
     final static void c(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        bga var4 = null;
+        QuickChatAndRetryState var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = BachelorFridge.field_y;
         try {
-          var4 = (bga) (ProceduralTextureGraph.field_r.beginForward((byte) 90));
+          var4 = (QuickChatAndRetryState) (ProceduralTextureGraph.field_r.beginForward((byte) 90));
           while (var4 != null) {
             nha.a(param1, var4, (byte) -85);
-            var4 = (bga) (ProceduralTextureGraph.field_r.nextForward(0));
+            var4 = (QuickChatAndRetryState) (ProceduralTextureGraph.field_r.nextForward(0));
           }
           var2 = us.field_e.beginForward((byte) 90);
           if (param0 > -12) {

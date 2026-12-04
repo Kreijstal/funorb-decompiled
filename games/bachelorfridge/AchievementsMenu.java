@@ -32,9 +32,9 @@ final class AchievementsMenu extends IconButtonMenuScreen {
             bia.field_f[param0]) {
             return false;
           }
-          return !hp.a(param0, (byte) -99, lv.field_l) ? true : false;
+          return !hp.isPackedBitSet(param0, (byte) -99, lv.field_l) ? true : false;
         }
-        return hp.a(param0, (byte) -102, TextureLine.field_i);
+        return hp.isPackedBitSet(param0, (byte) -102, TextureLine.field_i);
     }
 
     public static void releaseStatics(byte param0) {
@@ -320,7 +320,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
         if (!param1) {
           this.drawMenu(-29);
         }
-        return hp.a(param0, (byte) -121, ZombiesSpecial.field_q);
+        return hp.isPackedBitSet(param0, (byte) -121, ZombiesSpecial.field_q);
     }
 
     final void updateMenu(int param0) {
@@ -369,7 +369,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
             var6 = ((BitmapFont) ((Object) var3)).field_u << 1;
             var7 = new Sprite(var5, var6);
             ScoringTileFlash.a(0, var7);
-            hp.a(var5, 0, (byte) 108, var6, StripedProgressWidget.field_A, 0);
+            hp.drawNineSliceFrame(var5, 0, (byte) 108, var6, StripedProgressWidget.field_A, 0);
             for (var8 = 0; var7.field_v.length > var8; var8++) {
               if (0 != var7.field_v[var8]) {
                 var7.field_v[var8] = MassPoisonSpecial.bitwiseOr(var7.field_v[var8], -16777216);

@@ -20,7 +20,7 @@ final class StripeOperator extends TextureOperator {
         if (NetworkGameClient.field_u != null) {
           NetworkGameClient.field_u.drawPlayerContextMenu((byte) -120, param1);
         }
-        bga.a(param0 ^ 10043, param1);
+        QuickChatAndRetryState.updatePendingDialog(param0 ^ 10043, param1);
         if (null != HslAdjustOperator.field_n) {
           HslAdjustOperator.field_n.drawComponentTree(param1, 7802);
         }

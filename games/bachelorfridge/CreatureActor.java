@@ -151,7 +151,7 @@ final class CreatureActor extends IntrusiveNode {
           var11 = new QuickChatMenu[var7];
           if (param1.field_u != null) {
             for (var12 = 0; var12 < param1.field_u.length; var12++) {
-              var13_ref_jc = bga.field_l.getQuickChatCategory((byte) 105, param1.field_u[var12]);
+              var13_ref_jc = QuickChatAndRetryState.field_l.getQuickChatCategory((byte) 105, param1.field_u[var12]);
               var8[var12] = var13_ref_jc.field_s;
               var9[var12] = param1.field_p[var12];
               var11[var12] = CreatureActor.buildQuickChatCategoryMenu(param0, var13_ref_jc, param2, param3, false);

@@ -311,7 +311,7 @@ final class QuickChatMenu extends UiComponent {
           return this.field_Eb.handleQuickChatShortcut(param0, param1 ^ 0, param2);
         }
         if (this.field_Eb == null &&
-          this == da.field_d &&
+          this == UpdateConnectionMessages.field_d &&
           var4 != 0) {
           OhNoAnimation.g(-26);
           return true;

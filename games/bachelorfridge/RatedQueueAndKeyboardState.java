@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aq {
+final class RatedQueueAndKeyboardState {
     static int[] field_a;
     static UiComponent field_b;
 
-    final static void a(int param0, byte param1) {
+    final static void sendJoinRatedQueue(int param0, byte param1) {
         BitPacketBuffer var2 = null;
         BitPacketBuffer var2Lifetime1;
         if (param1 >= 42) {
@@ -15,14 +15,14 @@ final class aq {
           var2.writeByte(0, 0);
           return;
         }
-        aq.a(121, (byte) 73);
+        RatedQueueAndKeyboardState.sendJoinRatedQueue(121, (byte) 73);
         var2Lifetime1 = StandardContentDialog.field_fb;
         var2Lifetime1.writeCipheredByte(param0, (byte) 115);
         var2Lifetime1.writeByte(1, 0);
         var2Lifetime1.writeByte(0, 0);
     }
 
-    final static void a(int param0, int param1) {
+    final static void switchBattleMusic(int param0, int param1) {
         int var3 = BachelorFridge.field_y;
         AirstrikeEvent.d(param1 ^ 92);
         if (0 != param0) {
@@ -34,7 +34,7 @@ final class aq {
             ofa.a(0, IntHashTable.field_c);
             ofa.a(0, sla.field_a);
             if (param1 != -1) {
-              aq.a(-13, (byte) 0);
+              RatedQueueAndKeyboardState.sendJoinRatedQueue(-13, (byte) 0);
               return;
             }
             return;
@@ -42,7 +42,7 @@ final class aq {
           if (2 != param0) {
             if (3 != param0) {
               if (param1 != -1) {
-                aq.a(-13, (byte) 0);
+                RatedQueueAndKeyboardState.sendJoinRatedQueue(-13, (byte) 0);
                 return;
               }
               return;
@@ -59,7 +59,7 @@ final class aq {
             if (param1 == -1) {
               return;
             }
-            aq.a(-13, (byte) 0);
+            RatedQueueAndKeyboardState.sendJoinRatedQueue(-13, (byte) 0);
             return;
           }
           IntHashTable.field_c = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[1], 256, 96);
@@ -71,7 +71,7 @@ final class aq {
           if (param1 == -1) {
             return;
           }
-          aq.a(-13, (byte) 0);
+          RatedQueueAndKeyboardState.sendJoinRatedQueue(-13, (byte) 0);
           return;
         }
         IntHashTable.field_c = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[0], 256, 96);
@@ -80,7 +80,7 @@ final class aq {
         if (param1 == -1) {
           return;
         }
-        aq.a(-13, (byte) 0);
+        RatedQueueAndKeyboardState.sendJoinRatedQueue(-13, (byte) 0);
     }
 
     public static void releaseStatics(byte param0) {

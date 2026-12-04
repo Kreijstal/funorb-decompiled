@@ -7,7 +7,7 @@ final class hp {
     static Sprite[] field_b;
     static int field_c;
 
-    final static boolean a(int param0, byte param1, int[] param2) {
+    final static boolean isPackedBitSet(int param0, byte param1, int[] param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         boolean stackIn_3_0 = false;
@@ -114,7 +114,7 @@ final class hp {
         }
     }
 
-    final static void a(int param0, int param1, byte param2, int param3, Sprite[] param4, int param5) {
+    final static void drawNineSliceFrame(int param0, int param1, byte param2, int param3, Sprite[] param4, int param5) {
         int var22 = 0;
         int stackIn_11_0 = 0;
         int stackIn_14_0 = 0;

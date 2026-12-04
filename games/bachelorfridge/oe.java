@@ -30,7 +30,7 @@ final class oe implements so {
             param0 = 230;
           }
         }
-        FlyCaptureAnimation.a(102, param0);
+        FlyCaptureAnimation.setSharedAudioVolume(102, param0);
         if (param1 < 11) {
           oe.a(-101, -109, 0, -60, 10, -92);
         }

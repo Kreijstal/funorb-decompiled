@@ -102,7 +102,7 @@ final class TeleportAnimation extends EventAnimation {
         if (param0 > -114) {
           TeleportAnimation.e(-92);
         }
-        gs.field_f.snapshotFridgeForSave((byte) 79);
+        LobbyChatEntry.field_f.snapshotFridgeForSave((byte) 79);
         if (!AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
           StandardContentDialog.field_fb.writeCipheredByte(79, (byte) 103);
         }

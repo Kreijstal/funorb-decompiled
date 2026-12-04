@@ -241,7 +241,7 @@ final class BagpipeAnimation extends EventAnimation {
               SuperSpeedAllEvent.field_q = CreatureTableEntry.parseDecimalInt((byte) 47, (CharSequence) ((Object) var6));
             }
           }
-          bha.field_o = param3;
+          MembershipAccentColorState.field_o = param3;
           ShoppingBagTutorialLesson.field_q = param2;
           BuffVendorSpecial.field_q = param0;
           ActorAnimation.field_m = new Sprite[param1.length];

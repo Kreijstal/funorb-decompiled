@@ -44,7 +44,7 @@ final class PlayerRoster {
           if (!param0) {
             field_d = (PcmSample[]) null;
           }
-          while (kaa.b(127)) {
+          while (kaa.pollKeyboardSnapshotEvent(127)) {
             ShoppingBagTutorialLesson.field_o.handleVerticalMenuKeys(true);
             if (ShoppingBagTutorialLesson.field_o.isSelectionActivated(0)) {
               var1_int = 1;
@@ -61,7 +61,7 @@ final class PlayerRoster {
           var3 = 0;
           if (var1_int != 0 &&
             ShoppingBagTutorialLesson.field_o.field_g >= 0) {
-            var3 = mu.field_l[ShoppingBagTutorialLesson.field_o.field_g];
+            var3 = FridgePlayerProfile.field_l[ShoppingBagTutorialLesson.field_o.field_g];
             if (var3 == 2 ||
               var3 == 5) {
               WinningCreatureEntry.a(0);

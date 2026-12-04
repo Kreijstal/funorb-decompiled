@@ -53,7 +53,7 @@ final class StampedeAnimation extends EventAnimation {
           LevitateAnimation.field_v = CubicBezierCurve.loadRgbSpriteFramesByName("commonui", "frame_bottom", param1, -84);
           RandomBrickOperator.field_s = BoardMessagePanel.loadFirstRgbSpriteByName("commonui", param1, -59, "jagex_logo_grey");
           DamageTileEffect.field_k = CubicBezierCurve.loadRgbSpriteFramesByName("commonui", "button", param1, -61);
-          fr.field_q = pi.loadColorSpriteFramesByName(param1, -8845, "commonui", "validation");
+          LobbyConnectionMessages.field_q = pi.loadColorSpriteFramesByName(param1, -8845, "commonui", "validation");
           LoginBrowserState.field_l = (BitmapFont) ((Object) InvertOperator.loadNamedAntialiasedBitmapFont(param3, (byte) 113, param1, "arezzo12", "commonui"));
           jca.field_a = (BitmapFont) ((Object) InvertOperator.loadNamedAntialiasedBitmapFont(param3, (byte) 113, param1, "arezzo14", "commonui"));
           GameConnectionPhase.field_a = (BitmapFont) ((Object) InvertOperator.loadNamedAntialiasedBitmapFont(param3, (byte) 113, param1, "arezzo14bold", "commonui"));

@@ -97,7 +97,7 @@ final class rh {
         int var7 = 0;
         IntrusiveDeque var8 = null;
         String var9 = null;
-        gs var10 = null;
+        LobbyChatEntry var10 = null;
         var7 = BachelorFridge.field_y;
         try {
           if (FridgeInterface.field_b > FishRainSpecial.field_t) {
@@ -116,11 +116,11 @@ final class rh {
             rh.a(true, (IntrusiveDeque) null);
           }
           SoundCache.field_a.updateComponentTreeInput(19842, param2);
-          if (ao.field_d != null) {
+          if (BirthMonthSelector.field_d != null) {
             if (AlphaWidgetContainer.field_I) {
-              ao.field_d.processInput(param2, SoundCache.field_a.field_D, SoundCache.field_a.field_M, 6381);
+              BirthMonthSelector.field_d.processInput(param2, SoundCache.field_a.field_D, SoundCache.field_a.field_M, 6381);
             } else {
-              ao.field_d = null;
+              BirthMonthSelector.field_d = null;
             }
           }
           for (var4_int = 0; var4_int < 5; var4_int++) {

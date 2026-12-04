@@ -9,7 +9,7 @@ final class CranberrySpecial extends SpecialOrder {
         RuntimeException var3_ref = null;
         BattleCreature var4 = null;
         CranberryEvent var5 = null;
-        gs var6 = null;
+        LobbyChatEntry var6 = null;
         NoEffectSpecialEvent stackIn_4_0 = null;
         CranberryEvent stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
@@ -23,8 +23,8 @@ final class CranberrySpecial extends SpecialOrder {
             !var4.isDown(-127)) {
             var5 = new CranberryEvent(this.moveId, new CreatureRef(var3), this.field_j);
             if (param1 != 3) {
-              var6 = (gs) null;
-              CranberrySpecial.appendChatHistory((byte) -120, (gs) null);
+              var6 = (LobbyChatEntry) null;
+              CranberrySpecial.appendChatHistory((byte) -120, (LobbyChatEntry) null);
             }
             var5.effects.addLast(new DamageEffect(new CreatureRef(var4), false, 1, 0, 39), true);
             stackIn_8_0 = var5;
@@ -55,7 +55,7 @@ final class CranberrySpecial extends SpecialOrder {
         }
     }
 
-    final static void appendChatHistory(byte param0, gs param1) {
+    final static void appendChatHistory(byte param0, LobbyChatEntry param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int incrementValue$2 = 0;
@@ -79,17 +79,17 @@ final class CranberrySpecial extends SpecialOrder {
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < qs.field_n; var2_intLifetime1++) {
             if (param1.field_p == kw.field_k[var2_intLifetime1].field_p) {
-              dupTemp$3 = kw.field_k[var2_intLifetime1].a((byte) 124);
+              dupTemp$3 = kw.field_k[var2_intLifetime1].getChatDisplayPriority((byte) 124);
               oma.field_a[dupTemp$3] = oma.field_a[dupTemp$3] + 1;
             }
           }
-          dupTemp$0 = param1.a((byte) 124);
+          dupTemp$0 = param1.getChatDisplayPriority((byte) 124);
           oma.field_a[dupTemp$0] = oma.field_a[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; qs.field_n > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (kw.field_k[var3].field_p == param1.field_p) {
-              var4 = kw.field_k[var3].a((byte) 119);
+              var4 = kw.field_k[var3].getChatDisplayPriority((byte) 119);
               if (oma.field_a[var4] > ProceduralTextureGraph.field_t) {
                 oma.field_a[var4] = oma.field_a[var4] - 1;
                 decompiledFrameRemainder0 = false;

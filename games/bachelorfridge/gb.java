@@ -75,22 +75,22 @@ final class gb extends IntrusiveNode {
         int var2_int = param0 > 0 ? (param0 + 0 << 8) / 255 : 0;
         int var3 = 137 * var2_int >> 8;
         ColorGradientOperator.field_p.drawOpaque(-var3, 0);
-        gs.field_f.drawFridgeInterface(param1 ^ 16777213, -var3 + 137, false);
-        if (au.field_b) {
+        LobbyChatEntry.field_f.drawFridgeInterface(param1 ^ 16777213, -var3 + 137, false);
+        if (LeaderboardAndTutorialState.field_b) {
           if (!MatchResultCreatureEntry.field_f) {
             var4 = 20;
             var5 = 20;
             var6 = var5 / 2;
             for (var7 = 0; var7 < 24; var7++) {
               var4 = var4 + (var6 + DiveBomberAnimation.nextIntBelowBound(var5, BacteriumVerticalStepAnimation.field_n, param1 ^ -2130706433));
-              gs.field_c[var7] = var4;
+              LobbyChatEntry.field_c[var7] = var4;
               TextureRectangle.field_h[var7] = DiveBomberAnimation.nextIntBelowBound(120, BacteriumVerticalStepAnimation.field_n, param1 + 2130706433) + 70;
               FridgeGridCell.field_b[var7] = DiveBomberAnimation.nextIntBelowBound(120, BacteriumVerticalStepAnimation.field_n, -2147483648) + 70;
             }
             MatchResultCreatureEntry.field_f = true;
           }
-          for (var4 = 0; var4 < gs.field_c.length; var4++) {
-            SoftwareRasterizer.fillCircleAlpha((FridgeGridCell.field_b[var4] * var3 >> 9) + 362 - var3 + 137, -(param0 * TextureRectangle.field_h[var4] * param0 >> 17) + gs.field_c[var4], 30 + (param0 * FridgeGridCell.field_b[var4] >> 12), 16777215, 128 <= param0 ? 256 - param0 >> 1 : param0 >> 1);
+          for (var4 = 0; var4 < LobbyChatEntry.field_c.length; var4++) {
+            SoftwareRasterizer.fillCircleAlpha((FridgeGridCell.field_b[var4] * var3 >> 9) + 362 - var3 + 137, -(param0 * TextureRectangle.field_h[var4] * param0 >> 17) + LobbyChatEntry.field_c[var4], 30 + (param0 * FridgeGridCell.field_b[var4] >> 12), 16777215, 128 <= param0 ? 256 - param0 >> 1 : param0 >> 1);
           }
         }
         var4 = (var2_int * 53 >> 8) + 84;
@@ -102,7 +102,7 @@ final class gb extends IntrusiveNode {
         try {
           var7 = ManifestFileEntry.lookupFixedPointCosine(8191 & 4096 - var5, (byte) -128);
           TextInputWidget.field_G = new int[]{-var4, 90, -42, var6, 0, -var7, 0, 65536, 0, var7, 0, var6};
-          ni.field_l.projectAndDrawWithTransforms(mu.field_j, TextInputWidget.field_G);
+          ni.field_l.projectAndDrawWithTransforms(FridgePlayerProfile.field_j, TextInputWidget.field_G);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gb.B(" + param0 + ',' + param1 + ')');
         }
@@ -119,9 +119,9 @@ final class gb extends IntrusiveNode {
           if (var1 == 0) {
             var1 = 32;
           }
-          di.a(true, AnimatedSpriteParticle.field_u - var1);
+          MembershipBenefitsAssets.setSoundEffectsVolume(true, AnimatedSpriteParticle.field_u - var1);
         } else {
-          di.a(true, 0);
+          MembershipBenefitsAssets.setSoundEffectsVolume(true, 0);
         }
     }
 

@@ -169,18 +169,18 @@ final class ColorGradientOperator extends TextureOperator {
         if (mc.field_g.field_R != 0) {
           StickySpecial.field_p = true;
         }
-        if (RatedGameButtonState.field_a.field_R != 0 && (bha.field_l ||
+        if (RatedGameButtonState.field_a.field_R != 0 && (MembershipAccentColorState.field_l ||
           !(ProxySocketConnector.field_f <= 0) ||
           !(BananarangSpecial.field_r < 2) &&
           InvincibleEvent.field_q[12])) {
-          aq.a(param2, (byte) 47);
+          RatedQueueAndKeyboardState.sendJoinRatedQueue(param2, (byte) 47);
         }
         if (BagpipeAnimation.field_y.field_R != 0) {
           if (ArchiveLoadingProgress.field_c.length == 1 &&
             ScavengerSpecial.field_s != ArchiveLoadingProgress.field_c[0]) {
             ScavengerSpecial.field_s = ArchiveLoadingProgress.field_c[0];
           }
-          dn.a(-25, ScavengerSpecial.field_s, 0, param2, true, cla.field_a);
+          dn.sendLobbyGameCreationOptions(-25, ScavengerSpecial.field_s, 0, param2, true, cla.field_a);
         }
         if (param1 != BacteriumHorizontalStepAnimation.field_l.field_R) {
           TileSpriteRevealEffect.field_j = false;

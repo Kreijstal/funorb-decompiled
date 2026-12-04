@@ -7,13 +7,13 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
     final static boolean a(int param0, int param1, boolean param2, int param3) {
         if (null != NetworkGameClient.field_u &&
           NetworkGameClient.field_u.isPlayerContextMenuOpen(true)) {
-          di.c(-87);
+          MembershipBenefitsAssets.c(-87);
           return true;
         }
         if (null != HslAdjustOperator.field_n &&
           HslAdjustOperator.field_n.cancelOnEscape((byte) -116)) {
           HslAdjustOperator.field_n = null;
-          di.c(96);
+          MembershipBenefitsAssets.c(96);
           return true;
         }
         if (SuperSpeedAllEvent.d(2)) {
@@ -118,7 +118,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
           stackIn_3_1 = 2 + rg.field_h;
           stackIn_3_2 = 2;
           stackIn_3_3 = (6 + 3 * rg.field_h) * param1;
-          stackIn_4_4 = (RageAnimation.field_w.field_xb == bga.field_m);
+          stackIn_4_4 = (RageAnimation.field_w.field_xb == QuickChatAndRetryState.field_m);
           var3_int = ((VerticalScrollPane) (Object) stackIn_3_0).handleVerticalScrollInput(stackIn_3_1, stackIn_3_2, stackIn_3_3, stackIn_4_4, param0, true) ? 1 : 0;
           var4 = RageAnimation.field_w.field_wb.children;
           var5 = -98 / ((-4 - param2) / 42);
@@ -289,7 +289,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
           }
           param0.readUnsignedByte(16711935);
           var2_int = param0.readUnsignedByte(16711935);
-          var3 = ffa.createTextureOperator(-16, var2_int);
+          var3 = RatedMatchSetupPanel.createTextureOperator(-16, var2_int);
           var3.field_i = param0.readUnsignedByte(16711935);
           var4 = param0.readUnsignedByte(16711935);
           for (var5 = 0; var4 > var5; var5++) {

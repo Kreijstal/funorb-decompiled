@@ -11,7 +11,7 @@ final class kw extends TileEffect {
     static String field_m;
     static String field_g;
     private int field_i;
-    static gs[] field_k;
+    static LobbyChatEntry[] field_k;
     private boolean field_o;
     static String field_n;
 

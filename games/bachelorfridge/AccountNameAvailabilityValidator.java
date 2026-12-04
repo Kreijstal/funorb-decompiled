@@ -75,7 +75,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (!this.nameAvailable) {
             stackIn_17_0 = FoodShopPanel.field_f;
           } else {
-            stackIn_17_0 = cm.field_u;
+            stackIn_17_0 = PasswordMaskedTextRenderer.field_u;
           }
           return stackIn_17_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

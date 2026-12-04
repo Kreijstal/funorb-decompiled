@@ -11,7 +11,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
 
     final void showConnectionFailure(int param0) {
         this.field_kb.setColours(1705304705, 2121792, 4210752);
-        DialogMessagePane var2 = new DialogMessagePane(this, this.field_hb, fr.field_r);
+        DialogMessagePane var2 = new DialogMessagePane(this, this.field_hb, LobbyConnectionMessages.field_r);
         if (param0 == 2113632) {
           var2.addActionButton(7, QuickChatPhraseArchive.field_i, 15);
           this.replaceContent(var2, 33);
@@ -81,14 +81,14 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var4 = var6;
           if (5 != param0) {
             if (param0 == 256) {
-              var6.addListenerButton((WidgetListener) (this), bga.field_k, 19528);
+              var6.addListenerButton((WidgetListener) (this), QuickChatAndRetryState.field_k, 19528);
             } else {
               stackIn_14_0 = var6;
               stackIn_14_1 = 7;
               if (!this.field_jb) {
                 stackIn_15_2 = AchievementsMenu.field_s;
               } else {
-                stackIn_15_2 = bga.field_k;
+                stackIn_15_2 = QuickChatAndRetryState.field_k;
               }
               ((DialogMessagePane) (Object) stackIn_14_0).addActionButton(stackIn_14_1, stackIn_15_2, -1);
             }

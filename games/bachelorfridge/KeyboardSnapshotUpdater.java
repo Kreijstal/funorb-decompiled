@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hi {
+final class KeyboardSnapshotUpdater {
     static InterfaceFrameSprites field_a;
 
-    final static void a(int param0) {
+    final static void updateKeyboardSnapshot(int param0) {
         int var2 = 0;
         int var4 = 0;
         Throwable decompiledCaughtException = null;
@@ -49,7 +49,7 @@ final class hi {
         }
     }
 
-    final static void a(boolean param0, int[] param1) {
+    final static void calculateRightAlignedColumnBounds(boolean param0, int[] param1) {
         int var4 = 0;
         int var2_int = 0;
         int var3 = 0;
@@ -91,7 +91,7 @@ final class hi {
     public static void clearStaticReferences(byte param0) {
         field_a = null;
         if (param0 < 17) {
-          hi.clearStaticReferences((byte) -70);
+          KeyboardSnapshotUpdater.clearStaticReferences((byte) -70);
         }
     }
 

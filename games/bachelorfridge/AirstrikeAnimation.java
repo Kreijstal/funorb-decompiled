@@ -123,7 +123,7 @@ final class AirstrikeAnimation extends EventAnimation {
         if (this.field_G != null) {
           PizzaArenaTheme.removeSoundFromMixer(-95, this.field_G);
         }
-        FlyCaptureAnimation.a(-128, this.field_x);
+        FlyCaptureAnimation.setSharedAudioVolume(-128, this.field_x);
         int var2 = -114 % ((param0 + 7) / 34);
     }
 
@@ -305,7 +305,7 @@ final class AirstrikeAnimation extends EventAnimation {
                   var5Lifetime1 = via.removeFriendByName(param1, var4, -75);
                 }
                 if (GzipDecompressor.field_f == 2) {
-                  var5Lifetime1 = ip.a(var4, (byte) -80, param1);
+                  var5Lifetime1 = ip.requestAddIgnoredPlayer(var4, (byte) -80, param1);
                 }
                 if (GzipDecompressor.field_f == 3) {
                   var5Lifetime1 = DreamsSpecial.a(2, var4, var4, param1);
@@ -348,7 +348,7 @@ final class AirstrikeAnimation extends EventAnimation {
           if (0 > var3) {
             var3 = 0;
           }
-          FlyCaptureAnimation.a(-56, var3);
+          FlyCaptureAnimation.setSharedAudioVolume(-56, var3);
         }
         this.field_w = this.field_w + 1;
         if (this.field_m.isLinked((byte) -106)) {
@@ -360,7 +360,7 @@ final class AirstrikeAnimation extends EventAnimation {
         }
         if (this.field_w > 128 &&
           this.field_G == null) {
-          FlyCaptureAnimation.a(107, 0);
+          FlyCaptureAnimation.setSharedAudioVolume(107, 0);
           this.field_G = tw.registerSoundEffectStream(PcmSampleStream.createWithVolume(rt.field_a[68], 384, 256), (byte) -36);
         }
         var3Lifetime1 = 1;

@@ -8,7 +8,7 @@ final class gaa extends lg {
     boolean field_j;
     private FridgeCreature field_h;
 
-    final static void a(BitmapFont param0, ResourceArchive param1, int param2) {
+    final static void initializeQuickChatWidgets(BitmapFont param0, ResourceArchive param1, int param2) {
         int var8 = 0;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
@@ -38,7 +38,7 @@ final class gaa extends lg {
           }
           param1.field_g = false;
           param1.field_e = 0;
-          bga.field_l = new QuickChatCategoryArchive(var3_int, param1, param1);
+          QuickChatAndRetryState.field_l = new QuickChatCategoryArchive(var3_int, param1, param1);
           WrappedAngleInterpolator.field_h = new QuickChatPhraseArchive(var3_int, param1, param1, new oe());
           var4 = CurryArenaTheme.findDefaultQuickChatCategory(128);
           if (var4 == null) {
@@ -196,7 +196,7 @@ final class gaa extends lg {
         this.a(BananarangSpecial.field_s, 40, -4586, 72, 334, 366);
     }
 
-    public static void d(int param0) {
+    public static void clearCreatureDialogResources(int param0) {
         field_l = null;
         field_i = null;
         if (param0 != 350) {

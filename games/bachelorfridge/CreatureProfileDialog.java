@@ -128,14 +128,14 @@ final class CreatureProfileDialog {
           }
           RasterBuffer.playBattleSound(14, 7758);
           if (!this.haveEqualMoveLoadouts(this.field_k, 0, BananarangEvent.field_s.field_g.field_m)) {
-            FridgeDirtLevelState.a((byte) 42, BananarangEvent.field_s, this.field_l, this.field_e, BananarangEvent.field_s.field_g.field_m);
+            FridgeDirtLevelState.sendFridgeConfiguration((byte) 42, BananarangEvent.field_s, this.field_l, this.field_e, BananarangEvent.field_s.field_g.field_m);
           }
           if (this.field_l) {
             BananarangEvent.field_s.field_v.setAnimationSequence(false, 0, 0, true, -1);
           }
           BananarangEvent.field_s.field_g.field_i = 0;
-          gs.field_f.field_i = false;
-          gs.field_f.field_p = false;
+          LobbyChatEntry.field_f.field_i = false;
+          LobbyChatEntry.field_f.field_p = false;
           Crc32Table.a(18, (byte) -19);
         }
         if (this.field_m != null) {
@@ -329,12 +329,12 @@ final class CreatureProfileDialog {
         this.drawAvailableMoveIcons(false);
         SnowAnimation.field_y.draw(470, 320);
         stackIn_7_0 = TileCaptureFlash.field_g;
-        stackIn_7_1 = di.field_l;
+        stackIn_7_1 = MembershipBenefitsAssets.field_l;
         stackIn_7_2 = 522;
         stackIn_7_3 = 342;
         stackIn_8_4 = (!this.field_u.field_T) ? 16777215 : 16776960;
         ((BinaryBitmapFont) (Object) stackIn_7_0).drawCentred(stackIn_7_1, stackIn_7_2, stackIn_7_3, stackIn_8_4, -1);
-        WidgetWrapper.field_z.drawCentred(di.field_l, 522, 342, 65793, -1);
+        WidgetWrapper.field_z.drawCentred(MembershipBenefitsAssets.field_l, 522, 342, 65793, -1);
         for (var5 = 0; var5 < BananarangEvent.field_s.field_g.field_m.length; var5++) {
           if (BananarangEvent.field_s.field_g.field_m[var5] != -1) {
             regionExit1: {
@@ -724,14 +724,14 @@ final class CreatureProfileDialog {
           BananarangEvent.field_v.field_A = RageSpecial.field_p;
           BananarangEvent.field_v.field_db = BattleState.field_I;
           BananarangEvent.field_v.field_N = 1;
-          this.field_u = new UiComponent("confirm", BananarangEvent.field_v, 470, 320, TileCaptureFlash.field_g.stringWidth(di.field_l) + 40, 40, di.field_l);
+          this.field_u = new UiComponent("confirm", BananarangEvent.field_v, 470, 320, TileCaptureFlash.field_g.stringWidth(MembershipBenefitsAssets.field_l) + 40, 40, MembershipBenefitsAssets.field_l);
           SleepAnimation.field_w = new hw[5];
           MatchResultCreatureEntry.field_g = new hw[15];
           NumericDateInputWidget.n(1);
           var8 = new Sprite(350, 80);
           var8.bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, 330, 30, 5667119);
-          hp.a(330, 0, (byte) -65, 30, StripedProgressWidget.field_A, 0);
+          hp.drawNineSliceFrame(330, 0, (byte) -65, 30, StripedProgressWidget.field_A, 0);
           this.field_i = new Sprite(340, 60);
           this.field_i.bindAsRenderTarget();
           var8.drawRotated(180, 60, 100, 4096);
@@ -739,7 +739,7 @@ final class CreatureProfileDialog {
           var9.bindAsRenderTarget();
           SoftwareRasterizer.clear();
           SoftwareRasterizer.fillRectangle(0, 0, 112, 30, 6127926);
-          hp.a(112, 0, (byte) -42, 30, StripedProgressWidget.field_A, 0);
+          hp.drawNineSliceFrame(112, 0, (byte) -42, 30, StripedProgressWidget.field_A, 0);
           this.field_j = new Sprite(120, 60);
           this.field_j.bindAsRenderTarget();
           var9.drawRotated(60, 30, 0, 4096);
@@ -750,7 +750,7 @@ final class CreatureProfileDialog {
           var10.bindAsRenderTarget();
           SoftwareRasterizer.clear();
           SoftwareRasterizer.fillRectangle(0, 0, 100, 30, 6127926);
-          hp.a(100, 0, (byte) 106, 30, StripedProgressWidget.field_A, 0);
+          hp.drawNineSliceFrame(100, 0, (byte) 106, 30, StripedProgressWidget.field_A, 0);
           this.field_c = new Sprite(120, 60);
           this.field_c.bindAsRenderTarget();
           var10.drawRotated(60, 30, 200, 4096);
@@ -760,7 +760,7 @@ final class CreatureProfileDialog {
           var11 = new Sprite(180, 30);
           var11.bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, 180, 30, 6127926);
-          hp.a(180, 0, (byte) -23, 30, StripedProgressWidget.field_A, 0);
+          hp.drawNineSliceFrame(180, 0, (byte) -23, 30, StripedProgressWidget.field_A, 0);
           this.field_g = new Sprite(200, 60);
           this.field_g.bindAsRenderTarget();
           var11.drawRotated(100, 30, 200, 4096);

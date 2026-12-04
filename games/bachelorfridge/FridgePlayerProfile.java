@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mu {
+final class FridgePlayerProfile {
     CreatureProfile[] field_i;
     FridgeScreen field_e;
     static int[] field_j;
@@ -16,18 +16,18 @@ final class mu {
     static String field_m;
     static int[] field_l;
 
-    public static void a(int param0) {
+    public static void clearPlayerProfileResources(int param0) {
         field_j = null;
         field_d = null;
         if (param0 != 9072) {
-          mu.a(99, -114, 75, 42, 22, (byte) -8);
+          FridgePlayerProfile.createRoundedPanelBorderSprites(99, -114, 75, 42, 22, (byte) -8);
         }
         field_b = null;
         field_m = null;
         field_l = null;
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, int param4, byte param5) {
+    final static Sprite[] createRoundedPanelBorderSprites(int param0, int param1, int param2, int param3, int param4, byte param5) {
         Sprite var16 = null;
         int[] var18 = SoftwareRasterizer.field_e;
         int[] var17 = var18;
@@ -64,14 +64,14 @@ final class mu {
         return new Sprite[]{var10, var11, var10, var9, (Sprite) (var14), var9, var12, var13, var12};
     }
 
-    final void b(int param0) {
+    final void resetToDefaultProfile(int param0) {
         this.field_c = 0;
         this.field_e = ProgressDialog.n(param0 ^ -27213);
         this.field_a = 500;
         this.field_f = new int[50];
         this.field_h = new int[50];
         if (param0 != 27185) {
-          mu.a(-82, -8, -124, -44, 91, (byte) -42);
+          FridgePlayerProfile.createRoundedPanelBorderSprites(-82, -8, -124, -44, 91, (byte) -42);
         }
         this.field_f[0] = this.field_f[0] + 1;
         this.field_f[28] = this.field_f[28] + 1;
@@ -91,7 +91,7 @@ final class mu {
         this.field_g = 0;
     }
 
-    private final int a(PacketBuffer param0, boolean param1) {
+    private final int readVersionedProfile(PacketBuffer param0, boolean param1) {
         int stackIn_38_0 = 0;
         RuntimeException stackIn_41_0 = null;
         StringBuilder stackIn_41_1 = null;
@@ -150,7 +150,7 @@ final class mu {
           }
           this.field_f = SnowSpecial.a(true, param0);
           if (param1) {
-            this.a((byte) -6);
+            this.hasCompletedFridgeTutorial((byte) -6);
           }
           if (var3_int >= 2) {
             param0.readSmartInt((byte) 97);
@@ -192,24 +192,24 @@ final class mu {
         }
     }
 
-    public mu() {
+    public FridgePlayerProfile() {
         this.field_i = new CreatureProfile[50];
-        this.b(27185);
+        this.resetToDefaultProfile(27185);
     }
 
-    mu(PacketBuffer param0) {
+    FridgePlayerProfile(PacketBuffer param0) {
         int discarded$0 = 0;
         this.field_i = new CreatureProfile[50];
         try {
-          discarded$0 = this.a(param0, false);
+          discarded$0 = this.readVersionedProfile(param0, false);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "mu.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final boolean a(byte param0) {
+    final boolean hasCompletedFridgeTutorial(byte param0) {
         if (param0 < 76) {
-          this.a((byte) -41);
+          this.hasCompletedFridgeTutorial((byte) -41);
         }
         return this.field_g >= 10 ? true : false;
     }

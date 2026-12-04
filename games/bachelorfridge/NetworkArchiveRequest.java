@@ -102,7 +102,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           if (param3 > -114) {
             field_w = (String) null;
           }
-          RestoreOriginalTileChange.field_m.field_eb = mu.a(11579568, 3, RestoreOriginalTileChange.field_m.field_p, 8421504, 2105376, (byte) 17);
+          RestoreOriginalTileChange.field_m.field_eb = FridgePlayerProfile.createRoundedPanelBorderSprites(11579568, 3, RestoreOriginalTileChange.field_m.field_p, 8421504, 2105376, (byte) 17);
           var12 = var12 + param8;
           IconButtonMenuScreen.field_h.setBounds(var12, 31407, var9_int, param2 - var9_int / 2, -(var12 / 2) + param6);
         } catch (RuntimeException runtimeException) {
@@ -249,7 +249,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        bga var4_ref_bga = null;
+        QuickChatAndRetryState var4_ref_bga = null;
         Object var5 = null;
         int var6 = 0;
         MeshProjectionScratch var9 = null;
@@ -289,10 +289,10 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return;
           }
           var3 = var10.readInt(-108);
-          var4_ref_bga = (bga) (ProceduralTextureGraph.field_r.beginForward((byte) 90));
+          var4_ref_bga = (QuickChatAndRetryState) (ProceduralTextureGraph.field_r.beginForward((byte) 90));
           while (var4_ref_bga != null) {
             if (var4_ref_bga.field_i != var3) {
-              var4_ref_bga = (bga) (ProceduralTextureGraph.field_r.nextForward(0));
+              var4_ref_bga = (QuickChatAndRetryState) (ProceduralTextureGraph.field_r.nextForward(0));
               continue;
             }
             break;

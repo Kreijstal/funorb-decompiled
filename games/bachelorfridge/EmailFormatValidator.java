@@ -193,7 +193,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           if (var3_int != 0) {
-            stackIn_10_0 = cm.field_u;
+            stackIn_10_0 = PasswordMaskedTextRenderer.field_u;
             return stackIn_10_0;
           }
           stackIn_8_0 = FoodShopPanel.field_f;

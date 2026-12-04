@@ -371,7 +371,7 @@ final class LineNoiseOperator extends TextureOperator {
         if (param0 != -68) {
           this.getMonochromeRow(-111, 60);
         }
-        gea.a(4231);
+        gea.initializeTextureSineAndCosineTables(4231);
     }
 
     final int[] getMonochromeRow(int param0, int param1) {

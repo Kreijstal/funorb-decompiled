@@ -53,7 +53,7 @@ final class rg extends IntrusiveNode {
           var4 = RaiseSpecial.field_q.field_jb.measureWrappedHeight(param0, 272, RaiseSpecial.field_q.field_B);
           var5 = 7 + (-110 + var3 / param1 - var4 / 2);
           sb.field_n.setBounds(var3 - 120 - var5 * 2, 31407, 320, (-320 + var2_int) / 2, var5);
-          sb.field_n.field_eb = mu.a(11579568, 3, sb.field_n.field_p, 8421504, 2105376, (byte) 17);
+          sb.field_n.field_eb = FridgePlayerProfile.createRoundedPanelBorderSprites(11579568, 3, sb.field_n.field_p, 8421504, 2105376, (byte) 17);
           RaiseSpecial.field_q.setBounds(-24 + (sb.field_n.field_p - 20), 31407, -24 + (-24 + sb.field_n.field_sb), 24, 16);
           BacteriumHorizontalStepAnimation.field_l.setBounds(24, param1 ^ 31405, 80, 120, -24 + (-20 + sb.field_n.field_p));
         } catch (RuntimeException runtimeException) {
@@ -79,11 +79,11 @@ final class rg extends IntrusiveNode {
             RageAnimation.a(param1, var5, (byte) 102);
             var5 = (CircleSectorRasterizer) (IntrusiveDeque.field_d.nextForward(0));
           }
-          var2 = gs.field_l.beginForward((byte) 90);
+          var2 = LobbyChatEntry.field_l.beginForward((byte) 90);
           var3 = 17 / ((-41 - param0) / 59);
           while (var2 != null) {
             DirectionalCreatureParticleTrail.a(4, param1);
-            var2 = gs.field_l.nextForward(0);
+            var2 = LobbyChatEntry.field_l.nextForward(0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

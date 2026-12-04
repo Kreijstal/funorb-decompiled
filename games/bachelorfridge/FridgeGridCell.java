@@ -16,7 +16,7 @@ final class FridgeGridCell {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        ne var3 = null;
+        LeaderboardQueryResult var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -37,13 +37,13 @@ final class FridgeGridCell {
         try {
           var14 = BrickPatternOperator.field_m;
           var2 = var14.readUnsignedByte(16711935);
-          var3 = (ne) (rg.field_f.beginForward((byte) 90));
+          var3 = (LeaderboardQueryResult) (rg.field_f.beginForward((byte) 90));
           if (param0 < 98) {
             return;
           }
           while (var3 != null) {
             if (var2 != var3.field_o) {
-              var3 = (ne) (rg.field_f.nextForward(0));
+              var3 = (LeaderboardQueryResult) (rg.field_f.nextForward(0));
               continue;
             }
             break;
@@ -59,7 +59,7 @@ final class FridgeGridCell {
             for (var6_int = 1; var4 > var6_int; var6_int++) {
               vs.field_a[var6_int] = var14.readString(80);
             }
-            iw.a(var5, -10410, var4);
+            iw.ensureParallelLayoutArrays(var5, -10410, var4);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               ml.a(var14, 2064384);
               if (var6_intLifetime1 == 0) {

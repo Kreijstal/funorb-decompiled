@@ -1,24 +1,24 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gu {
+final class LoginBufferAndProfileNoticeState {
     static int field_d;
     static PacketBuffer field_a;
     String field_e;
     boolean field_c;
     String field_b;
 
-    public static void a(boolean param0) {
+    public static void clearLoginPacketScratchBuffer(boolean param0) {
         if (param0) {
           field_a = null;
           return;
         }
         Sprite[] var2 = (Sprite[]) null;
-        gu.a(40, true, -118, (BitmapFont) null, -87, (String) null, -19, false, (Sprite[]) null, -15, -124, -124, (Sprite[]) null, -26, 29);
+        LoginBufferAndProfileNoticeState.configureProfileSignInNotice(40, true, -118, (BitmapFont) null, -87, (String) null, -19, false, (Sprite[]) null, -15, -124, -124, (Sprite[]) null, -26, 29);
         field_a = null;
     }
 
-    final static void a(int param0, boolean param1, int param2, BitmapFont param3, int param4, String param5, int param6, boolean param7, Sprite[] param8, int param9, int param10, int param11, Sprite[] param12, int param13, int param14) {
+    final static void configureProfileSignInNotice(int param0, boolean param1, int param2, BitmapFont param3, int param4, String param5, int param6, boolean param7, Sprite[] param8, int param9, int param10, int param11, Sprite[] param12, int param13, int param14) {
         if (param2 != 6106) {
           return;
         }

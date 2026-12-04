@@ -433,7 +433,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                   null != DropTargetWidgetContainer.field_F[var7]) {
                   var16 = DropTargetWidgetContainer.field_F[var7][var9];
                   if (var16 != 0 &&
-                    !bha.field_l &&
+                    !MembershipAccentColorState.field_l &&
                     ProxySocketConnector.field_f <= 0) {
                     var10 = 1;
                   }
@@ -450,7 +450,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                     var11 = 1;
                   }
                   if (var16Lifetime2 != 0 &&
-                    !bha.field_l &&
+                    !MembershipAccentColorState.field_l &&
                     ProxySocketConnector.field_f <= 0) {
                     var10 = 1;
                   }
@@ -587,10 +587,10 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                     if (var14 != 0) {
                       var22 = MoveEvent.field_q;
                       if (0 < var15 &&
-                        ffa.field_j != null &&
-                        var15 <= ffa.field_j.length &&
-                        null != ffa.field_j[var15 - 1]) {
-                        var22 = ffa.field_j[var15 - 1][0];
+                        RatedMatchSetupPanel.field_j != null &&
+                        var15 <= RatedMatchSetupPanel.field_j.length &&
+                        null != RatedMatchSetupPanel.field_j[var15 - 1]) {
+                        var22 = RatedMatchSetupPanel.field_j[var15 - 1][0];
                       }
                       if (var21 == null) {
                         var21 = var22;
@@ -695,7 +695,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
             if (param3) {
               return;
             }
-            bka.b(-112, param2);
+            SliderTickRenderer.sendEditedGameOptions(-112, param2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -66,7 +66,7 @@ final class FloodEvent extends SpecialEvent {
         }
     }
 
-    final static void d(int param0) {
+    final static void generateStackedTileBand(int param0) {
         int var2 = 0;
         int var1_int = 0;
         int var3 = 0;
@@ -116,7 +116,7 @@ final class FloodEvent extends SpecialEvent {
         }
     }
 
-    final static void a(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6) {
+    final static void registerTutorialInstructionLayout(int param0, int param1, int[] param2, int param3, int param4, int param5, int param6) {
         try {
           BufferedSocket.field_b[param6] = param2;
           BufferedSocket.field_c[param6] = param4;

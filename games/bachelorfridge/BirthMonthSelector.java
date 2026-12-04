@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ao extends kda {
+class BirthMonthSelector extends kda {
     static BirthDateChatEnableForm field_d;
     static String field_c;
 
-    ao() {
+    BirthMonthSelector() {
     }
 
     public static void releaseStatics(byte param0) {

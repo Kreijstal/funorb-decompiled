@@ -12,7 +12,7 @@ final class FlyCaptureAnimation extends AnimationNode {
     private boolean field_q;
     static String field_r;
 
-    final static void a(int param0, int param1) {
+    final static void setSharedAudioVolume(int param0, int param1) {
         int var2 = -95 / ((12 - param0) / 62);
         DelayedGamePacket.field_k = param1;
         if (null != uf.field_c) {
@@ -40,7 +40,7 @@ final class FlyCaptureAnimation extends AnimationNode {
         field_n = null;
     }
 
-    private final void d(int param0) {
+    private final void clearCaptureAnimationWidgetIfRequested(int param0) {
         if (param0 < 80) {
           this.field_k = (ActorAnimation) null;
         }
@@ -91,7 +91,7 @@ final class FlyCaptureAnimation extends AnimationNode {
         }
         if (this.field_j) {
           this.addChild(27799, new TileEffectAnimation(this.field_l));
-          this.d(91);
+          this.clearCaptureAnimationWidgetIfRequested(91);
           return true;
         }
         this.field_p.field_s.field_d = this.field_p.field_s.field_d - 2;

@@ -253,7 +253,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
         int var3Lifetime4;
         int var3Lifetime5;
         if (IncomingGamePacketState.field_b == null) {
-          IncomingGamePacketState.field_b = au.a(7, 16757, 0, 10);
+          IncomingGamePacketState.field_b = LeaderboardAndTutorialState.getOrRequestLeaderboard(7, 16757, 0, 10);
         }
         if (param0 != 1) {
           this.field_k = (BitmapFont) null;

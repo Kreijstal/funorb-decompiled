@@ -31,7 +31,7 @@ final class SlowAllAnimation extends EventAnimation {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == -60) {
-            stackIn_4_0 = ActiveBattleScreenState.a(false, -15437, param1);
+            stackIn_4_0 = ActiveBattleScreenState.hasAllowedDisplayNameCharacters(false, -15437, param1);
             return stackIn_4_0;
           }
           return true;

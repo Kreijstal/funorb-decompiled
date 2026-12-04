@@ -137,17 +137,17 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
             return;
           }
           if (param0 == 0) {
-            ffa.queueAccountPageAction("terms.ws", 12);
+            RatedMatchSetupPanel.queueAccountPageAction("terms.ws", 12);
             return;
           }
           if (param0 == 1) {
-            ffa.queueAccountPageAction("privacy.ws", 12);
+            RatedMatchSetupPanel.queueAccountPageAction("privacy.ws", 12);
             return;
           }
           if (param0 != 2) {
             return;
           }
-          ffa.queueAccountPageAction("conduct.ws", 12);
+          RatedMatchSetupPanel.queueAccountPageAction("conduct.ws", 12);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -197,7 +197,7 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
         this.field_I.renderer = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_D.renderer = (WidgetRenderer) ((Object) new oka(10000536));
         this.field_H.renderer = (WidgetRenderer) ((Object) new pt());
-        cm dupTemp$1 = new cm(10000536);
+        PasswordMaskedTextRenderer dupTemp$1 = new PasswordMaskedTextRenderer(10000536);
         this.field_F.renderer = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_G.renderer = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{this.getLinkOpenMarkup(-81), this.getLinkCloseMarkup((byte) 125)}, ZombiesAnimation.field_x);

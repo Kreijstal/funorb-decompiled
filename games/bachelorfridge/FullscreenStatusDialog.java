@@ -118,7 +118,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 return stackIn_64_0;
               }
             }
-            while (kaa.b(param1 + 127)) {
+            while (kaa.pollKeyboardSnapshotEvent(param1 + 127)) {
               ClearPendingPetAttackEffect.field_i.handleHorizontalMenuKeys(0, -128);
               if (ClearPendingPetAttackEffect.field_i.isSelectionActivated(0)) {
                 if (ClearPendingPetAttackEffect.field_i.field_g == 0) {

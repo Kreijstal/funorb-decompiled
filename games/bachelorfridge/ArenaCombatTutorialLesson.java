@@ -66,7 +66,7 @@ final class ArenaCombatTutorialLesson extends TutorialLesson {
             this.field_e == 1) {
             this.recordTutorialStep(1);
             this.showTutorialTip(param1 ^ 42);
-            cm.field_v = true;
+            PasswordMaskedTextRenderer.field_v = true;
             return;
           }
           if (param0 == 22 &&
@@ -84,7 +84,7 @@ final class ArenaCombatTutorialLesson extends TutorialLesson {
             this.field_e == 2) {
             this.recordTutorialStep(1);
             this.hideTutorialTip((byte) 112);
-            cm.field_v = false;
+            PasswordMaskedTextRenderer.field_v = false;
             return;
           }
           if (param0 == 23 &&
@@ -111,7 +111,7 @@ final class ArenaCombatTutorialLesson extends TutorialLesson {
             5 != this.field_e) {
             this.recordTutorialStep(1);
             this.showTutorialTip(param1 + 27);
-            cm.field_v = true;
+            PasswordMaskedTextRenderer.field_v = true;
             return;
           }
           if (param0 == 34) {

@@ -1,21 +1,21 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class au {
+final class LeaderboardAndTutorialState {
     static boolean field_b;
     static int field_c;
     static String field_a;
 
-    final static ne a(int param0, int param1, int param2, int param3) {
+    final static LeaderboardQueryResult getOrRequestLeaderboard(int param0, int param1, int param2, int param3) {
         int var5 = BachelorFridge.field_y;
-        ne var4 = (ne) (rg.field_f.beginForward((byte) 90));
+        LeaderboardQueryResult var4 = (LeaderboardQueryResult) (rg.field_f.beginForward((byte) 90));
         while (var4 != null) {
           if (~param2 == ~var4.field_o) {
             return var4;
           }
-          var4 = (ne) (rg.field_f.nextForward(0));
+          var4 = (LeaderboardQueryResult) (rg.field_f.nextForward(0));
         }
-        var4 = new ne();
+        var4 = new LeaderboardQueryResult();
         var4.field_o = param2;
         var4.field_i = param3;
         rg.field_f.addLast(var4, true);
@@ -34,7 +34,7 @@ final class au {
         }
     }
 
-    final static void a(int param0, String param1, boolean param2) {
+    final static void setClientTransitionTarget(int param0, String param1, boolean param2) {
         try {
           GreenCreatureParticleBurst.field_k = DreamsEvent.field_s;
           ActorAnimation.field_l = param0;

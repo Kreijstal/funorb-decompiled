@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bha extends pu {
+final class MembershipAccentColorState extends pu {
     static boolean field_n;
     static Sprite[] field_m;
     static boolean field_l;

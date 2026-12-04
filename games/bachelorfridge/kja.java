@@ -45,12 +45,12 @@ final class kja {
         return new Date().getYear() + 1900;
     }
 
-    final static void a(int param0, byte param1, ne param2) {
+    final static void a(int param0, byte param1, LeaderboardQueryResult param2) {
         BitPacketBuffer var3 = null;
         try {
           if (param1 < 1) {
-            ne var4 = (ne) null;
-            kja.a(80, (byte) 81, (ne) null);
+            LeaderboardQueryResult var4 = (LeaderboardQueryResult) null;
+            kja.a(80, (byte) 81, (LeaderboardQueryResult) null);
           }
           var3 = StandardContentDialog.field_fb;
           var3.writeCipheredByte(param0, (byte) 108);

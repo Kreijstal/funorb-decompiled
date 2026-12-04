@@ -158,7 +158,7 @@ final class HomingMissileAnimation extends EventAnimation {
           var3_ref_ad = this.field_C.creature.resolveCreatureView(-27449, this.screen);
           var4 = this.screen.field_s.getTileScreenPosition(var3_ref_ad.field_s.tileY, (byte) 33, var3_ref_ad.field_s.tileX);
           var5 = (-var2 + 150) * ((150 - var2) * 400) / 22500;
-          SoftwareRasterizer.saveClip(fr.field_p);
+          SoftwareRasterizer.saveClip(LobbyConnectionMessages.field_p);
           var6 = 32 + var4.field_a;
           SoftwareRasterizer.setClip(0, 0, 640, var6);
           this.field_B.drawVerticalFlip(var4.field_c, 30 + (var4.field_a - var5));
@@ -167,7 +167,7 @@ final class HomingMissileAnimation extends EventAnimation {
             SoftwareRasterizer.setClip(var4.field_c + var7[var8], var6 + var8, var4.field_c - (-128 + var7[var8]), 1 + (var8 + var6));
             this.field_B.drawVerticalFlip(var4.field_c, 30 + (var4.field_a - var5));
           }
-          SoftwareRasterizer.restoreClip(fr.field_p);
+          SoftwareRasterizer.restoreClip(LobbyConnectionMessages.field_p);
           return;
         }
         if (this.field_z == qn.field_i) {

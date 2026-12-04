@@ -117,7 +117,7 @@ final class DirectionalCreatureParticleTrail extends CreatureOverlayEffect {
         }
     }
 
-    final static String a(gs param0, byte param1) {
+    final static String a(LobbyChatEntry param0, byte param1) {
         String stackIn_32_0 = null;
         Object stackIn_35_0 = null;
         StringBuilder stackIn_35_1 = null;

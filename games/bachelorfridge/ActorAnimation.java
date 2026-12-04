@@ -22,16 +22,16 @@ final class ActorAnimation extends AnimationNode {
         QuickChatMenuRoot.field_a.setBounds(param3, 31407, param6, param0, param5);
         if (param2 < 87) {
           field_m = (Sprite[]) null;
-          if (null != da.field_d) {
-            da.field_d.layoutQuickChatMenu((byte) -120, param3, param3, param1 - FullHealAnimation.field_x, param1, param4);
+          if (null != UpdateConnectionMessages.field_d) {
+            UpdateConnectionMessages.field_d.layoutQuickChatMenu((byte) -120, param3, param3, param1 - FullHealAnimation.field_x, param1, param4);
             return;
           }
           return;
         }
-        if (null == da.field_d) {
+        if (null == UpdateConnectionMessages.field_d) {
           return;
         }
-        da.field_d.layoutQuickChatMenu((byte) -120, param3, param3, param1 - FullHealAnimation.field_x, param1, param4);
+        UpdateConnectionMessages.field_d.layoutQuickChatMenu((byte) -120, param3, param3, param1 - FullHealAnimation.field_x, param1, param4);
     }
 
     private final void a(int param0, byte param1, int param2, BattleScreen param3) {

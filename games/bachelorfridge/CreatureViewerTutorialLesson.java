@@ -6,7 +6,7 @@ final class CreatureViewerTutorialLesson extends TutorialLesson {
     static String field_l;
 
     CreatureViewerTutorialLesson() {
-        super(true, new String[]{MoveInfoPanel.field_n, CachedArchiveSource.field_t, mu.field_b, oe.field_d}, AdvanceTimedTileStage.field_o);
+        super(true, new String[]{MoveInfoPanel.field_n, CachedArchiveSource.field_t, FridgePlayerProfile.field_b, oe.field_d}, AdvanceTimedTileStage.field_o);
         this.field_c = new int[][]{new int[]{80, 20}, new int[]{320, 380}, new int[]{330, 380}, new int[]{320, 400}};
     }
 

@@ -173,7 +173,7 @@ final class FridgeInterface {
               Crc32Table.a(3, (byte) 124);
             }
             if (sn.field_m.field_T) {
-              au.field_c = 1;
+              LeaderboardAndTutorialState.field_c = 1;
             }
             if (!this.field_i &&
               sn.field_m.field_R == 1 &&
@@ -358,7 +358,7 @@ final class FridgeInterface {
             this.field_c = false;
             this.field_l = -1;
           }
-          aq.field_b.updateComponentTreeInput(19842, true);
+          RatedQueueAndKeyboardState.field_b.updateComponentTreeInput(19842, true);
           HomingMissilePhase.field_b.updateComponentTreeInput(19842, true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -498,8 +498,8 @@ final class FridgeInterface {
           BirthDateChatEnableForm.field_H = new UiComponent("clean", var2, 526, 318, 82, 124, "");
           discarded$0 = new UiComponent("freeze", var2, 576, 430, 50, 42, "");
           discarded$1 = new UiComponent("throwin", var2, 580, 380, 80, 20, "Throw in");
-          aq.field_b = new UiComponent("viewstats", var2, -50, -50, 50, 20, "View");
-          aq.field_b.field_L = 10;
+          RatedQueueAndKeyboardState.field_b = new UiComponent("viewstats", var2, -50, -50, 50, 20, "View");
+          RatedQueueAndKeyboardState.field_b.field_L = 10;
           HomingMissilePhase.field_b = new UiComponent("close", var2, -50, -50, 50, 20, "Close");
           HomingMissilePhase.field_b.field_L = 10;
         } catch (RuntimeException runtimeException) {
@@ -570,16 +570,16 @@ final class FridgeInterface {
           if (this.field_o > 0) {
             this.field_o = this.field_o - 1;
           }
-          if (this.field_m != au.field_c) {
-            if (1 != au.field_c) {
-              if (au.field_c == 5) {
+          if (this.field_m != LeaderboardAndTutorialState.field_c) {
+            if (1 != LeaderboardAndTutorialState.field_c) {
+              if (LeaderboardAndTutorialState.field_c == 5) {
                 RasterBuffer.playBattleSound(19, 7758);
               } else {
-                if (au.field_c == 2) {
+                if (LeaderboardAndTutorialState.field_c == 2) {
                   RasterBuffer.playBattleSound(27, 7758);
                 } else {
-                  if (au.field_c != 3) {
-                    if (-1 == au.field_c &&
+                  if (LeaderboardAndTutorialState.field_c != 3) {
+                    if (-1 == LeaderboardAndTutorialState.field_c &&
                       this.field_m == 5) {
                       RasterBuffer.playBattleSound(20, 7758);
                     }
@@ -591,12 +591,12 @@ final class FridgeInterface {
             } else {
               RasterBuffer.playBattleSound(28, 7758);
             }
-            this.field_m = au.field_c;
+            this.field_m = LeaderboardAndTutorialState.field_c;
           }
           if (param0) {
             return;
           }
-          au.field_c = -1;
+          LeaderboardAndTutorialState.field_c = -1;
           if (!param1) {
             this.field_d.field_c.field_k.advancePanelClosingAnimation(-21060);
           }

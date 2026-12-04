@@ -103,7 +103,7 @@ final class oa extends UiComponent {
           return this.field_zb;
         }
         while (true) {
-          if (!kaa.b(127)) {
+          if (!kaa.pollKeyboardSnapshotEvent(127)) {
             this.field_yb.field_Z = this.field_Ab.toString();
             if (!param0) {
               return this.field_zb;

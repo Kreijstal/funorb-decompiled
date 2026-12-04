@@ -64,7 +64,7 @@ final class ns extends BoardChange {
             var3_int = 1;
             if (param2 == 10) {
               var3_int = 0;
-              bga.c((byte) -106);
+              QuickChatAndRetryState.showLoginRetryPanel((byte) -106);
             }
             if (var3_int != 0) {
               if (ImageProducerRasterBuffer.field_j) {

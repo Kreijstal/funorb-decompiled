@@ -37,7 +37,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_10_0;
           }
           if (!param1) {
-            stackIn_15_0 = cm.field_u;
+            stackIn_15_0 = PasswordMaskedTextRenderer.field_u;
             return stackIn_15_0;
           }
           stackIn_13_0 = (jg) null;

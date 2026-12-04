@@ -10,7 +10,7 @@ final class WaveformOperator extends TextureOperator {
     private int field_n;
 
     final void finishDecoding(byte param0) {
-        gea.a(4231);
+        gea.initializeTextureSineAndCosineTables(4231);
         if (param0 != -68) {
           this.getMonochromeRow(-5, -83);
         }

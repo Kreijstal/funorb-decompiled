@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class da {
+final class UpdateConnectionMessages {
     static String[] field_a;
     static ProceduralTextureLookup field_c;
     static QuickChatMenu field_d;
     static String field_b;
 
-    final static void a(int param0, int param1, int param2, Sprite param3) {
+    final static void drawClippedSprite(int param0, int param1, int param2, Sprite param3) {
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;

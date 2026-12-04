@@ -12,7 +12,7 @@ final class dn {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, boolean param4, byte[] param5) {
+    final static void sendLobbyGameCreationOptions(int param0, int param1, int param2, int param3, boolean param4, byte[] param5) {
         BitPacketBuffer var6 = null;
         int var7 = 0;
         int var9 = 0;

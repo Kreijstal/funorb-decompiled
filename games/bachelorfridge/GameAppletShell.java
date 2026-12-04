@@ -173,7 +173,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   if (stackIn_79_0 < stackIn_79_1) {
                     break;
                   }
-                  bha.field_n = true;
+                  MembershipAccentColorState.field_n = true;
                   break;
                 }
               }
@@ -473,7 +473,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (this == DropTargetWidgetContainer.field_C &&
             !NameSuggestionsPanel.field_H) {
             ValidationStatusWidget.field_K = true;
-            if (bha.field_n &&
+            if (MembershipAccentColorState.field_n &&
               -gd.field_l + MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {

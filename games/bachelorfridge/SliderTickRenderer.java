@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bka implements WidgetRenderer {
+final class SliderTickRenderer implements WidgetRenderer {
     private BitmapFont field_a;
     private int field_b;
     private int field_c;
@@ -11,7 +11,7 @@ final class bka implements WidgetRenderer {
     private int field_e;
     private int field_f;
 
-    final static void b(int param0, int param1) {
+    final static void sendEditedGameOptions(int param0, int param1) {
         int var4 = 0;
         BitPacketBuffer var2 = StandardContentDialog.field_fb;
         int var4Lifetime1;
@@ -35,14 +35,14 @@ final class bka implements WidgetRenderer {
         var2.writeLengthByte((byte) -32, -var3 + var2.position);
     }
 
-    final static void a(int param0, int param1) {
-        cm.a(param1, (byte) -111);
+    final static void updateStartupPanelLayout(int param0, int param1) {
+        PasswordMaskedTextRenderer.positionStartupPanel(param1, (byte) -111);
         if (param0 != -14305) {
           field_h = false;
         }
     }
 
-    final static void a(ResourceArchive param0, boolean param1) {
+    final static void loadFridgeInstructionArtwork(ResourceArchive param0, boolean param1) {
         try {
           to.field_b = new Sprite(param0.getFileByName((byte) 123, "dirty-floor.jpg", ""), (java.awt.Component) ((Object) TBomberAnimation.field_y));
           if (!param1) {
@@ -61,7 +61,7 @@ final class bka implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var11 = 0;
-        bb var12 = null;
+        DiscreteSliderWidget var12 = null;
         UiWidget stackIn_4_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
@@ -69,12 +69,12 @@ final class bka implements WidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         var11 = BachelorFridge.field_y;
         try {
-          if (param1 instanceof bb) {
+          if (param1 instanceof DiscreteSliderWidget) {
             stackIn_4_0 = (UiWidget) (param1);
           } else {
             stackIn_4_0 = null;
           }
-          var12 = (bb) (stackIn_4_0);
+          var12 = (DiscreteSliderWidget) (stackIn_4_0);
           if (var12 == null) {
           }
           SoftwareRasterizer.fillRectangle(param0 + param1.x, param1.y + param3, param1.width, param1.height, this.field_g);
@@ -85,8 +85,8 @@ final class bka implements WidgetRenderer {
           if (param2 != 32679) {
             return;
           }
-          for (var10 = -1 + var12.a(param2 ^ 32677); var10 >= 0; var10--) {
-            SoftwareRasterizer.fillCircle(var8 + var12.a(var10, -1) * var7 / var12.g(param2 - 32679), var9, this.field_e, this.field_c);
+          for (var10 = -1 + var12.getSliderStopCount(param2 ^ 32677); var10 >= 0; var10--) {
+            SoftwareRasterizer.fillCircle(var8 + var12.getSliderStopValue(var10, -1) * var7 / var12.getSliderMaximum(param2 - 32679), var9, this.field_e, this.field_c);
           }
           if (this.field_a == null) {
             return;
@@ -107,7 +107,7 @@ final class bka implements WidgetRenderer {
         }
     }
 
-    bka(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    SliderTickRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           this.field_g = param4;
           this.field_d = param1;

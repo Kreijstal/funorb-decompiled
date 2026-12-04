@@ -33,7 +33,7 @@ final class CreaturePoseAnimation extends AnimationNode {
         var3 = BachelorFridge.field_y;
         try {
           var1_int = 0;
-          while (kaa.b(127)) {
+          while (kaa.pollKeyboardSnapshotEvent(127)) {
             fw.field_i.handleVerticalMenuKeys(true);
             if (!fw.field_i.isSelectionActivated(0)) {
               continue;

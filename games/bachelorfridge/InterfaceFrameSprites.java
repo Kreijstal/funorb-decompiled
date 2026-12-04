@@ -9,12 +9,12 @@ final class InterfaceFrameSprites {
 
     final void drawFrame(int param0, int param1, int param2, int param3, int param4) {
         if (param1 > 8) {
-          hp.a(param4, param2, (byte) 108, param0, this.field_c, param3);
+          hp.drawNineSliceFrame(param4, param2, (byte) 108, param0, this.field_c, param3);
           return;
         }
         String var7 = (String) null;
         InterfaceFrameSprites.a(26, 32, (String) null);
-        hp.a(param4, param2, (byte) 108, param0, this.field_c, param3);
+        hp.drawNineSliceFrame(param4, param2, (byte) 108, param0, this.field_c, param3);
     }
 
     final static SocketConnector createProxySocketConnector(String param0, int param1, byte param2) {

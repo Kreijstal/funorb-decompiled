@@ -160,7 +160,7 @@ final class DisableAnimation extends EventAnimation {
             var3 = (String) null;
             DisableAnimation.b(65, (String) null);
           }
-          stackIn_5_0 = (null != di.a(param1, -125));
+          stackIn_5_0 = (null != MembershipBenefitsAssets.findChatContact(param1, -125));
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

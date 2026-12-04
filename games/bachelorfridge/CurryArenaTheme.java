@@ -192,7 +192,7 @@ final class CurryArenaTheme extends ArenaTheme {
         try {
           var1_int = 0;
           while (true) {
-            var2 = bga.field_l.getQuickChatCategory((byte) -108, var1_int);
+            var2 = QuickChatAndRetryState.field_l.getQuickChatCategory((byte) -108, var1_int);
             if (var2.field_w) {
               stackIn_6_0 = var2;
               return stackIn_6_0;

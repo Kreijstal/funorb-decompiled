@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class fma extends pu {
-    final static void a(int param0, boolean param1, int[] param2) {
+    final static void registerClientScreen(int param0, boolean param1, int[] param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;

@@ -46,11 +46,11 @@ abstract class CreatureEvent extends BattleUpdate {
           return;
         }
         if (AnimatedSpriteParticle.field_u >= 224) {
-          di.a(true, 256);
+          MembershipBenefitsAssets.setSoundEffectsVolume(true, 256);
           return;
         }
         int var1 = AnimatedSpriteParticle.field_u % 32;
-        di.a(true, -var1 + 32 + AnimatedSpriteParticle.field_u);
+        MembershipBenefitsAssets.setSoundEffectsVolume(true, -var1 + 32 + AnimatedSpriteParticle.field_u);
     }
 
     final static boolean pollIncomingBytes(int param0, int param1) {

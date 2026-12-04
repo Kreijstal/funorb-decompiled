@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bga extends IntrusiveNode {
+final class QuickChatAndRetryState extends IntrusiveNode {
     static VerticalScrollPane field_m;
     static String field_h;
     int field_i;
@@ -11,7 +11,7 @@ final class bga extends IntrusiveNode {
     byte[] field_g;
     static QuickChatCategoryArchive field_l;
 
-    final static void c(byte param0) {
+    final static void showLoginRetryPanel(byte param0) {
         if (null != oq.field_b) {
           oq.field_b.closeDialog(-79);
         }
@@ -34,7 +34,7 @@ final class bga extends IntrusiveNode {
           field_m = null;
           return;
         }
-        bga.a(-57, true);
+        QuickChatAndRetryState.updatePendingDialog(-57, true);
         field_j = null;
         field_f = null;
         field_k = null;
@@ -42,7 +42,7 @@ final class bga extends IntrusiveNode {
         field_m = null;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void updatePendingDialog(int param0, boolean param1) {
         if (RefreshingSpecial.field_p != null) {
           RefreshingSpecial.field_p.drawComponentTree(param1, param0 + 17884);
         }
@@ -52,7 +52,7 @@ final class bga extends IntrusiveNode {
         }
     }
 
-    private bga() throws Throwable {
+    private QuickChatAndRetryState() throws Throwable {
         throw new Error();
     }
 

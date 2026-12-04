@@ -155,9 +155,9 @@ final class TextureSampleOperator extends TextureOperator {
         if (this.field_l < 0) {
           return;
         }
-        if (da.field_c != null) {
-          var4 = !da.field_c.getTextureMetadata(this.field_l, 0).field_d ? 128 : 64;
-          this.field_n = da.field_c.renderTexturePixels(0, false, var4, 1.0f, this.field_l, var4);
+        if (UpdateConnectionMessages.field_c != null) {
+          var4 = !UpdateConnectionMessages.field_c.getTextureMetadata(this.field_l, 0).field_d ? 128 : 64;
+          this.field_n = UpdateConnectionMessages.field_c.renderTexturePixels(0, false, var4, 1.0f, this.field_l, var4);
           this.field_q = var4;
           this.field_k = var4;
           return;
@@ -171,7 +171,7 @@ final class TextureSampleOperator extends TextureOperator {
 
     final int getTextureId(byte param0) {
         if (param0 <= 35) {
-          TextureSampleOperator.d(-92);
+          TextureSampleOperator.indexFoodCatalogLabels(-92);
           return this.field_l;
         }
         return this.field_l;
@@ -182,7 +182,7 @@ final class TextureSampleOperator extends TextureOperator {
         this.field_n = null;
     }
 
-    final static void d(int param0) {
+    final static void indexFoodCatalogLabels(int param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;

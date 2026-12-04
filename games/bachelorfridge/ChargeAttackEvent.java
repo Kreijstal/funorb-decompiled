@@ -196,7 +196,7 @@ final class ChargeAttackEvent extends AttackEvent {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
-        ika var3 = null;
+        FridgeLevelManifest var3 = null;
         int var4 = 0;
         ManifestFileEntry var5 = null;
         int var6 = 0;
@@ -211,7 +211,7 @@ final class ChargeAttackEvent extends AttackEvent {
             var10 = (String) null;
             ChargeAttackEvent.a(false, -81, -123, (String) null, 28, false);
           }
-          var3 = new ika(param0.getFileByName((byte) 123, "", "manifest"));
+          var3 = new FridgeLevelManifest(param0.getFileByName((byte) 123, "", "manifest"));
           BananarangEvent.field_u = var3.field_c;
           StatusEffectInfo.field_g = new ArenaBoardLayout[BananarangEvent.field_u];
           var4 = 0;

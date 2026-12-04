@@ -52,7 +52,7 @@ final class AgeValidator extends TextFieldValidator {
           }
           if (var3_int > 0 &&
             var3_int <= 130) {
-            stackIn_12_0 = cm.field_u;
+            stackIn_12_0 = PasswordMaskedTextRenderer.field_u;
             return stackIn_12_0;
           }
           stackIn_10_0 = FoodShopPanel.field_f;

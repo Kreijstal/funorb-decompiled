@@ -173,19 +173,19 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
             return;
           }
           QuickChatMenuRoot.field_a.updateComponentTreeInput(19842, param3);
-          var4 = da.field_d.hasPressedMenuEntry(-16360) ? 1 : 0;
+          var4 = UpdateConnectionMessages.field_d.hasPressedMenuEntry(-16360) ? 1 : 0;
           if (lf.field_c != 0 &&
             var4 == 0) {
             BoardChangeBatch.b(-1);
             param3 = false;
           }
           if (param3) {
-            da.field_d.updateQuickChatMenu(param2, 30091, param1);
+            UpdateConnectionMessages.field_d.updateQuickChatMenu(param2, 30091, param1);
           }
           if (var4 != 0) {
             QuickChatMenuRoot.field_a.updateComponentTreeInput(19842, param3);
           }
-          var5 = da.field_d.getOpenMenuWidth(false) + da.field_d.field_D;
+          var5 = UpdateConnectionMessages.field_d.getOpenMenuWidth(false) + UpdateConnectionMessages.field_d.field_D;
           if (var5 > 640) {
             FullHealAnimation.field_x = FullHealAnimation.field_x + 5;
             return;
@@ -202,7 +202,7 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
           return;
         }
         QuickChatMenuRoot.field_a.updateComponentTreeInput(19842, param3);
-        var4Lifetime1 = da.field_d.hasPressedMenuEntry(-16360) ? 1 : 0;
+        var4Lifetime1 = UpdateConnectionMessages.field_d.hasPressedMenuEntry(-16360) ? 1 : 0;
         if (lf.field_c != 0 &&
           var4Lifetime1 == 0) {
           BoardChangeBatch.b(-1);
@@ -211,7 +211,7 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
         if (!param3) {
           if (var4Lifetime1 != 0) {
             QuickChatMenuRoot.field_a.updateComponentTreeInput(19842, param3);
-            var5Lifetime1 = da.field_d.getOpenMenuWidth(false) + da.field_d.field_D;
+            var5Lifetime1 = UpdateConnectionMessages.field_d.getOpenMenuWidth(false) + UpdateConnectionMessages.field_d.field_D;
             if (var5Lifetime1 > 640) {
               FullHealAnimation.field_x = FullHealAnimation.field_x + 5;
             } else {
@@ -223,12 +223,12 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
             return;
           }
         } else {
-          da.field_d.updateQuickChatMenu(param2, 30091, param1);
+          UpdateConnectionMessages.field_d.updateQuickChatMenu(param2, 30091, param1);
           if (var4Lifetime1 != 0) {
             QuickChatMenuRoot.field_a.updateComponentTreeInput(19842, param3);
           }
         }
-        var5Lifetime2 = da.field_d.getOpenMenuWidth(false) + da.field_d.field_D;
+        var5Lifetime2 = UpdateConnectionMessages.field_d.getOpenMenuWidth(false) + UpdateConnectionMessages.field_d.field_D;
         if (var5Lifetime2 > 640) {
           FullHealAnimation.field_x = FullHealAnimation.field_x + 5;
           return;

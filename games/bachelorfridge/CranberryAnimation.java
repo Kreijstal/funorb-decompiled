@@ -8,7 +8,7 @@ final class CranberryAnimation extends EventAnimation {
 
     final boolean isFinished(byte param0) {
         CreatureActor var3 = null;
-        ffa var4 = null;
+        RatedMatchSetupPanel var4 = null;
         int var2 = 56 / ((71 - param0) / 47);
         if (this.field_m.isLinked((byte) -106)) {
           return false;
@@ -18,7 +18,7 @@ final class CranberryAnimation extends EventAnimation {
         }
         if (this.field_l == 100) {
           var3 = this.field_w.field_q.resolveCreatureView(-27449, this.screen);
-          var4 = new ffa(this.screen, this.field_w, var3.field_s.tileX, var3.field_s.tileY);
+          var4 = new RatedMatchSetupPanel(this.screen, this.field_w, var3.field_s.tileX, var3.field_s.tileY);
           ((TileEffect) ((Object) var4)).attachTileEffect(0);
         }
         int fieldTemp$0 = this.field_l - 1;

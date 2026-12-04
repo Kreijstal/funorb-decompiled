@@ -81,7 +81,7 @@ final class rba {
         return var2.field_n;
     }
 
-    final static void a(mu param0, byte param1) {
+    final static void a(FridgePlayerProfile param0, byte param1) {
         int[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;

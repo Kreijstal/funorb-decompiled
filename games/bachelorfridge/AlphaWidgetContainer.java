@@ -211,7 +211,7 @@ final class AlphaWidgetContainer extends WidgetWrapper {
         if (param0 != 0) {
           return;
         }
-        BirthDateChatEnableForm var2 = ao.field_d;
+        BirthDateChatEnableForm var2 = BirthMonthSelector.field_d;
         if (var2 != null) {
           var2.drawAllLayers(SoundCache.field_a.field_D, SoundCache.field_a.field_M, 20077);
         }

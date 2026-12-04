@@ -82,7 +82,7 @@ final class ok extends UiComponent {
     }
 
     final static int c(int param0, int param1) {
-        PcmSample var2 = mg.a((byte) -126, param0);
+        PcmSample var2 = mg.getCreatureSoundSample((byte) -126, param0);
         if (var2 == null) {
           return 0;
         }

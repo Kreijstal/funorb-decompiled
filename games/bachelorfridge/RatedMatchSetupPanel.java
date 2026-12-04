@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ffa extends TileEffect {
+final class RatedMatchSetupPanel extends TileEffect {
     static String field_i;
     private int field_g;
     static String[][] field_j;
@@ -55,7 +55,7 @@ final class ffa extends TileEffect {
         return true;
     }
 
-    ffa(BattleScreen param0, CranberryEvent param1, int param2, int param3) {
+    RatedMatchSetupPanel(BattleScreen param0, CranberryEvent param1, int param2, int param3) {
         super(param0, param2, param3);
         try {
           this.field_f = param1;
@@ -214,13 +214,13 @@ final class ffa extends TileEffect {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearRatedMatchSetupCaptions(int param0) {
         field_j = (String[][]) null;
         field_h = null;
         field_i = null;
         if (param0 != 22533) {
           String var2 = (String) null;
-          ffa.queueAccountPageAction((String) null, -3);
+          RatedMatchSetupPanel.queueAccountPageAction((String) null, -3);
         }
     }
 

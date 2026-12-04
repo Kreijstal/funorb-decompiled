@@ -25,7 +25,7 @@ final class DreamsSpecial extends SpecialOrder {
             field_p = -92;
           }
           StampedeSpecial.a(param7, param10, 3, param9, param17);
-          FoodBasketItemList.a(param15, param2, (byte) -115);
+          FoodBasketItemList.setTooltipAnchor(param15, param2, (byte) -115);
           ShieldAnimation.a(param0, param3, param18, param4, param13, (byte) 85);
           ua.a((byte) -50, param5, param6, param12);
           MoveInfoPanel.setListEntryColors(param20, param16, param14, 116);
@@ -130,7 +130,7 @@ final class DreamsSpecial extends SpecialOrder {
             stackIn_6_0 = BattleParticle.field_n;
             return stackIn_6_0;
           }
-          var7 = di.a(param2, -112);
+          var7 = MembershipBenefitsAssets.findChatContact(param2, -112);
           if (var7 == null) {
             stackIn_10_0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param2}, vc.field_e);
             return stackIn_10_0;
