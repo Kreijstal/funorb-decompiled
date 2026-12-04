@@ -6,7 +6,7 @@ abstract class GraphicsRenderer {
     int field_c;
     TextureProvider field_a;
 
-    final void e(int param0) throws FramePresentationException {
+    final void releaseRendererSharedScratch(int param0) throws FramePresentationException {
         this.presentFrameAt(0, 0);
         if (param0 >= -3) {
           field_b = (of) null;
@@ -15,7 +15,7 @@ abstract class GraphicsRenderer {
 
     abstract void copyFrontBufferToBack();
 
-    private final static GraphicsRenderer a(java.awt.Canvas param0, int param1, TextureProvider param2, int param3, byte param4) {
+    private final static GraphicsRenderer createNativeSoftwareRenderer(java.awt.Canvas param0, int param1, TextureProvider param2, int param3, byte param4) {
         String stackIn_5_2 = null;
         String stackIn_8_2 = null;
         try {
@@ -55,7 +55,7 @@ abstract class GraphicsRenderer {
 
     abstract void setDepthRange(int param0, int param1);
 
-    final synchronized static GraphicsRenderer a(int param0, ResourceArchive param1, int param2, java.awt.Canvas param3, int param4, int param5, int param6, TextureProvider param7) {
+    final synchronized static GraphicsRenderer createRendererForBackend(int param0, ResourceArchive param1, int param2, java.awt.Canvas param3, int param4, int param5, int param6, TextureProvider param7) {
         String stackIn_20_2 = null;
         String stackIn_23_2 = null;
         String stackIn_26_2 = null;
@@ -65,7 +65,7 @@ abstract class GraphicsRenderer {
             return stackIn_2_0;
           }
           if (2 == param2) {
-            GraphicsRenderer stackIn_6_0 = GraphicsRenderer.a(param3, param6, param7, param0, (byte) -64);
+            GraphicsRenderer stackIn_6_0 = GraphicsRenderer.createNativeSoftwareRenderer(param3, param6, param7, param0, (byte) -64);
             return stackIn_6_0;
           }
           if (param2 == 1) {
@@ -143,7 +143,7 @@ abstract class GraphicsRenderer {
         this.releaseRendererResources();
     }
 
-    final RenderSprite a(int param0, int param1, int[] param2, int param3, int param4, int param5) {
+    final RenderSprite createSpriteFromArgbPixels(int param0, int param1, int[] param2, int param3, int param4, int param5) {
         String stackIn_5_2 = null;
         try {
           int var7_int = -44 % ((param0 - 43) / 53);

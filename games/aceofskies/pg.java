@@ -3,7 +3,7 @@
  */
 final class pg {
     static byte[][] field_c;
-    static ej field_d;
+    static QuickChatParameterType field_d;
     static eg field_a;
     static String field_b;
 
@@ -51,7 +51,7 @@ final class pg {
 
     static {
         field_c = new byte[1000][];
-        field_d = new ej(4, 1, 1, 1);
+        field_d = new QuickChatParameterType(4, 1, 1, 1);
         field_b = "Creating your account";
         field_a = new eg();
     }

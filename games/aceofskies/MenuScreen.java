@@ -112,7 +112,7 @@ final class MenuScreen {
           int var7 = this.getItemLeft(itemIndex, 200);
           int discarded$0 = this.getItemRight(obfuscationGuard + 116, itemIndex);
           int var8 = OpenGlBuffer.menuActions[this.screenId][itemIndex];
-          String var9 = du.menuActionLabels[var8];
+          String var9 = VertexDataBuffer.menuActionLabels[var8];
           if (var9 == null) {
             var9 = "ERROR: missing text";
           }
@@ -153,7 +153,7 @@ final class MenuScreen {
             if (var8 != 12) {
               stackIn_12_0 = RendererManager.field_c;
             } else {
-              stackIn_12_0 = gn.field_a;
+              stackIn_12_0 = ScorchSpriteDataState.field_a;
             }
             int var15 = stackIn_12_0;
             this.a(var14, var15, 3 + var6_int, renderer, 130, (byte) -55);
@@ -209,11 +209,11 @@ final class MenuScreen {
         int var8 = 108 + verticalOffset;
         int var9 = 400;
         int var10 = 280;
-        if (2 == fb.field_e) {
+        if (2 == ClientInputSnapshot.field_e) {
           var7 -= 10;
           var9 += 20;
         }
-        if (fb.field_e == 3) {
+        if (ClientInputSnapshot.field_e == 3) {
           var9 += 20;
           var7 -= 10;
         }
@@ -230,16 +230,16 @@ final class MenuScreen {
         regionExit1: {
           this.a(verticalOffset, (byte) -122, var11);
           if (!RadialSelectorWidget.b(true)) {
-            if (null == ql.activeHighscoreQuery) {
-              ql.activeHighscoreQuery = TextFieldValidator.requestHighscores((byte) 127, 3, 10, 1, OpenGlNormalMapGenerator.highscoreMode);
+            if (null == PerlinNoiseGenerator.activeHighscoreQuery) {
+              PerlinNoiseGenerator.activeHighscoreQuery = TextFieldValidator.requestHighscores((byte) 127, 3, 10, 1, OpenGlNormalMapGenerator.highscoreMode);
             }
-            HighscoreQuery var13_ref_uc = ql.activeHighscoreQuery;
+            HighscoreQuery var13_ref_uc = PerlinNoiseGenerator.activeHighscoreQuery;
             if (var13_ref_uc.completed) {
               if (null != var13_ref_uc.namesByView) {
                 var12Lifetime1 = IndexedSpriteState.field_g;
                 String[] var14 = var13_ref_uc.namesByView[AchievementSubmission.highscoreView];
                 int[] var35 = var13_ref_uc.valuesByView[AchievementSubmission.highscoreView];
-                int var16 = ca.findSubmittedScoreRow(var13_ref_uc, (byte) 113, AchievementSubmission.highscoreView, SingleChildWidgetContainer.lastScoreSubmission);
+                int var16 = ArchiveLoadingProgress.findSubmittedScoreRow(var13_ref_uc, (byte) 113, AchievementSubmission.highscoreView, SingleChildWidgetContainer.lastScoreSubmission);
                 kn.bigFontMetrics.measureTextWidth((byte) 94, "10. ");
                 int var17 = verticalOffset + (AlphaWidgetContainer.gameFontMetrics.maxAscent + 140);
                 int var18 = 310;
@@ -309,7 +309,7 @@ final class MenuScreen {
               }
               var12Lifetime1 = ul.field_t;
             } else {
-              var12Lifetime1 = jr.field_r;
+              var12Lifetime1 = QuickChatPhraseDefinition.field_r;
             }
           } else {
             var12Lifetime1 = IndexedSpriteState.field_g;
@@ -354,8 +354,8 @@ final class MenuScreen {
     }
 
     final static java.awt.Container b(byte param0) {
-        if (null != si.field_d) {
-          return (java.awt.Container) ((Object) si.field_d);
+        if (null != OpenGlDisplayListBlock.field_d) {
+          return (java.awt.Container) ((Object) OpenGlDisplayListBlock.field_d);
         }
         if (param0 < 126) {
           String var2 = (String) null;
@@ -402,7 +402,7 @@ final class MenuScreen {
             this.handleNavigationKey(-92);
           }
           int var13 = param0;
-          RenderSprite[] var14 = ko.brassFrameSprites;
+          RenderSprite[] var14 = AlternateNumericLoginCredentials.brassFrameSprites;
           ReflectionAndCountryListState.a(var11, 0, var10, 1, 1, var12, var13, var9, (byte) 104, var14);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "nk.G(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
@@ -419,7 +419,7 @@ final class MenuScreen {
           EditableTextField.a((byte) -70, FixedPointNoiseVolumeGenerator.field_a);
         } else if (var4 != this.previousActionId) {
           this.previousActionId = var4;
-          EditableTextField.a((byte) -70, kq.field_b);
+          EditableTextField.a((byte) -70, HuffmanDecodeTree.field_b);
         }
         if (obfuscationGuard != 3) {
           return;
@@ -471,11 +471,11 @@ final class MenuScreen {
               break;
             case 12:
               if (this.input.isHomePressed(55)) {
-                rt.b(0, (byte) -117);
+                FixedFunctionOpenGlTexture.setSoundEffectVolume(0, (byte) -117);
                 lq.a(OpenGlVolumeTextureData.field_b[3], 110);
               }
               if (this.input.isEndPressed(-99)) {
-                rt.b(256, (byte) 59);
+                FixedFunctionOpenGlTexture.setSoundEffectVolume(256, (byte) 59);
                 lq.a(OpenGlVolumeTextureData.field_b[3], obfuscationGuard ^ -10);
               }
               if (this.input.isLeftPressed(-78)) {
@@ -491,11 +491,11 @@ final class MenuScreen {
                 var6 = (this.getItemLeft(itemIndex, obfuscationGuard + 197) + this.getItemRight(obfuscationGuard + 121, itemIndex) - var5 >> 1) + FullscreenStatusDialog.field_K + 8;
                 var7 = ic.field_b - var6 << 1;
                 if (var7 <= 0) {
-                  rt.b(0, (byte) 70);
+                  FixedFunctionOpenGlTexture.setSoundEffectVolume(0, (byte) 70);
                 } else if (256 <= var7) {
-                  rt.b(256, (byte) -114);
+                  FixedFunctionOpenGlTexture.setSoundEffectVolume(256, (byte) -114);
                 } else {
-                  rt.b(var7, (byte) -123);
+                  FixedFunctionOpenGlTexture.setSoundEffectVolume(var7, (byte) -123);
                 }
                 if (!(this.soundPreviewCooldown > 0)) {
                   lq.a(OpenGlVolumeTextureData.field_b[3], 81);
@@ -537,7 +537,7 @@ final class MenuScreen {
                 tt.b(-32546);
                 break;
               }
-              ql.a((byte) -103, pointerSelection);
+              PerlinNoiseGenerator.a((byte) -103, pointerSelection);
               break;
             case 8:
               if (!this.input.isActivated((byte) 124)) {
@@ -586,7 +586,7 @@ final class MenuScreen {
               if (!this.input.isActivated((byte) 106)) {
                 break;
               }
-              ql.activeHighscoreQuery = null;
+              PerlinNoiseGenerator.activeHighscoreQuery = null;
               OpenGlNormalMapGenerator.highscoreMode = 1;
               break;
             default:
@@ -594,7 +594,7 @@ final class MenuScreen {
             case 21:
               if (this.input.isActivated((byte) 110)) {
                 OpenGlNormalMapGenerator.highscoreMode = 0;
-                ql.activeHighscoreQuery = null;
+                PerlinNoiseGenerator.activeHighscoreQuery = null;
               }
               break;
             case 17:
@@ -716,8 +716,8 @@ final class MenuScreen {
 
     final void advanceMenu(int obfuscationGuard) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
-        if (cd.field_f < 100) {
-          cd.field_f = cd.field_f + 1;
+        if (LoginIdentifierInput.field_f < 100) {
+          LoginIdentifierInput.field_f = LoginIdentifierInput.field_f + 1;
         }
         if (this.soundPreviewCooldown > 0) {
           this.soundPreviewCooldown = this.soundPreviewCooldown - 1;
@@ -726,7 +726,7 @@ final class MenuScreen {
           if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 50 &&
             FramePresentationException.heldKeys[81] &&
             ln.field_d >= 2) {
-            mj.field_b = mj.field_b ^ true;
+            RendererStateSnapshot.field_b = RendererStateSnapshot.field_b ^ true;
           }
           if (OpenGlAnimatedTextureProgramEffect.lastKeyCode != 13) {
             this.handleNavigationKey(obfuscationGuard + 29185);
@@ -835,7 +835,7 @@ final class MenuScreen {
           int var13 = param3;
           int var14 = param5;
           int var16 = -25 % ((-20 - param0) / 40);
-          RenderSprite[] var15 = ko.brassFrameSprites;
+          RenderSprite[] var15 = AlternateNumericLoginCredentials.brassFrameSprites;
           ReflectionAndCountryListState.a(var12, 0, var11, 1, 1, var13, var14, var10, (byte) 98, var15);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "nk.W(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
@@ -861,7 +861,7 @@ final class MenuScreen {
             this.pendingClickY = -36;
           }
           if (this.screenId == 1) {
-            this.a(verticalOffset, (byte) 81, kg.field_c);
+            this.a(verticalOffset, (byte) 81, CommonUiAssetLoader.field_c);
           } else if (this.screenId == 7) {
             this.a(verticalOffset, (byte) -89, OpenGlWaterReflectionEffect.field_m);
           } else if (this.screenId == 2) {
@@ -965,7 +965,7 @@ final class MenuScreen {
         this.a(var10, (byte) 86, var7, var9, var25, var8);
         String var11 = OpenGlIndexBuffer.field_p;
         if (alternateView) {
-          var11 = pm.field_d;
+          var11 = NumericLoginCredentials.field_d;
         }
         this.a(verticalOffset, (byte) 75, var11);
         boolean[] var12 = new boolean[]{false, false, false, false, false, false, false, false, false};
@@ -1113,7 +1113,7 @@ final class MenuScreen {
         if (param0 != 68) {
           return 56;
         }
-        if (0 != fb.field_e) {
+        if (0 != ClientInputSnapshot.field_e) {
           if (OpenGlAnimatedDepthTextureEffect.field_h != null) {
             if (!OpenGlAnimatedDepthTextureEffect.field_h.ensureIndexLoaded((byte) -105)) {
               return 14;
@@ -1125,10 +1125,10 @@ final class MenuScreen {
               return 29;
             }
           }
-          if (!oi.field_a.ensureIndexLoaded((byte) 83)) {
+          if (!CommonUiArchiveAndFontState.field_a.ensureIndexLoaded((byte) 83)) {
             return 43;
           }
-          if (!oi.field_a.tryLoadGroupByName("commonui", param0 - 14080)) {
+          if (!CommonUiArchiveAndFontState.field_a.tryLoadGroupByName("commonui", param0 - 14080)) {
             return 57;
           }
           if (!uj.field_b.ensureIndexLoaded((byte) 89)) {
@@ -1144,10 +1144,10 @@ final class MenuScreen {
             return 86;
           }
         } else {
-          if (!oi.field_a.ensureIndexLoaded((byte) 82)) {
+          if (!CommonUiArchiveAndFontState.field_a.ensureIndexLoaded((byte) 82)) {
             return 20;
           }
-          if (!oi.field_a.tryLoadGroupByName("commonui", -14012)) {
+          if (!CommonUiArchiveAndFontState.field_a.tryLoadGroupByName("commonui", -14012)) {
             return 40;
           }
           if (!uj.field_b.ensureIndexLoaded((byte) 93)) {
@@ -1370,7 +1370,7 @@ final class MenuScreen {
             for (int var8 = 0; var7 > var8; var8++) {
               rn.field_a[var8] = -1;
             }
-            OpenGlReflectionCubeMapEffect.field_g[1] = du.field_n;
+            OpenGlReflectionCubeMapEffect.field_g[1] = VertexDataBuffer.field_n;
             OpenGlReflectionCubeMapEffect.field_g[0] = MouseWheelInput.field_b;
             DisplayMode.field_g = new int[2];
             rn.field_a[1] = 0;

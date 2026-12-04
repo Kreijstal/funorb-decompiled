@@ -55,10 +55,10 @@ final class us implements WidgetRenderer {
     final static void a(int param0) {
         int var23 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          if (null != sa.field_h) {
+          if (null != ClientWidgetTheme.field_h) {
             return;
           }
-          sa.field_h = new int[65536];
+          ClientWidgetTheme.field_h = new int[65536];
           double var1_double = -0.015 + 0.03 * Math.random() + 0.7;
           if (param0 != 2069944240) {
             us.a(-104);
@@ -113,7 +113,7 @@ final class us implements WidgetRenderer {
               int var22 = var21 + (var19 << 16) + (-16777216 + (var20 << 8));
               int incrementValue$0 = var3;
               var3++;
-              sa.field_h[incrementValue$0] = var22;
+              ClientWidgetTheme.field_h[incrementValue$0] = var22;
             }
           }
           return;

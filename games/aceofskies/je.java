@@ -11,7 +11,7 @@ final class je {
           if (null == MidiNote.field_l) {
             return false;
           }
-          if (ca.field_f.a(true)) {
+          if (ArchiveLoadingProgress.field_f.a(true)) {
             return true;
           }
           return false;
@@ -19,7 +19,7 @@ final class je {
         if (null == MidiNote.field_l) {
           return false;
         }
-        if (ca.field_f.a(true)) {
+        if (ArchiveLoadingProgress.field_f.a(true)) {
           return true;
         }
         return false;

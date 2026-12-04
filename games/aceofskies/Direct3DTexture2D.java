@@ -8,14 +8,14 @@ final class Direct3DTexture2D extends Direct3DTexture implements HardwareTexture
     private int field_f;
     private jagdx.IDirect3DTexture field_i;
 
-    public final void a(ke param0, int param1) {
-        super.a(param0, param1);
+    public final void setTextureFilter(TextureFilter param0, int param1) {
+        super.setTextureFilter(param0, param1);
     }
 
-    public final void a(byte param0) {
+    public final void bindTexture(byte param0) {
         this.field_c.a(this, 87);
         if (param0 != -50) {
-          this.b((byte) -21);
+          this.getTextureHeight((byte) -21);
         }
     }
 
@@ -44,9 +44,9 @@ final class Direct3DTexture2D extends Direct3DTexture implements HardwareTexture
           this.field_f = param2;
         }
         if (!param4) {
-          this.field_i = this.field_c.field_Rc.a(this.field_f, this.field_h, 1, 0, HardwareDirect3DRenderer.a(this.field_e, BufferElementType.field_h, false), 1);
+          this.field_i = this.field_c.field_Rc.createTexture2D(this.field_f, this.field_h, 1, 0, HardwareDirect3DRenderer.a(this.field_e, BufferElementType.field_h, false), 1);
         } else {
-          this.field_i = this.field_c.field_Rc.a(this.field_f, this.field_h, 0, 1024, HardwareDirect3DRenderer.a(this.field_e, BufferElementType.field_h, false), 1);
+          this.field_i = this.field_c.field_Rc.createTexture2D(this.field_f, this.field_h, 0, 1024, HardwareDirect3DRenderer.a(this.field_e, BufferElementType.field_h, false), 1);
         }
         jagdx.PixelBuffer var13 = this.field_c.field_Ec;
         int var10 = this.field_i.LockRect(0, 0, 0, param2, param3, 0, var13);
@@ -76,21 +76,21 @@ final class Direct3DTexture2D extends Direct3DTexture implements HardwareTexture
         }
     }
 
-    public final boolean c(byte param0) {
+    public final boolean usesNormalizedTextureCoordinates(byte param0) {
         if (param0 > -104) {
           return false;
         }
         return true;
     }
 
-    public final int a(int param0) {
+    public final int getTextureWidth(int param0) {
         if (param0 < 56) {
           return -84;
         }
         return this.field_f;
     }
 
-    public final int b(byte param0) {
+    public final int getTextureHeight(byte param0) {
         if (param0 < 2) {
           return -101;
         }
@@ -105,7 +105,7 @@ final class Direct3DTexture2D extends Direct3DTexture implements HardwareTexture
         return (jagdx.IDirect3DBaseTexture) ((Object) this.field_i);
     }
 
-    public final float a(float param0, byte param1) {
+    public final float toTextureV(float param0, byte param1) {
         if (param1 == -32) {
           return param0 / (float)this.field_h;
         }
@@ -113,7 +113,7 @@ final class Direct3DTexture2D extends Direct3DTexture implements HardwareTexture
         return param0 / (float)this.field_h;
     }
 
-    public final float a(int param0, float param1) {
+    public final float toTextureU(int param0, float param1) {
         if (param0 < 65) {
           this.field_g = true;
           return param1 / (float)this.field_f;
@@ -130,7 +130,7 @@ final class Direct3DTexture2D extends Direct3DTexture implements HardwareTexture
           this.field_f = param3;
           this.field_h = param4;
         }
-        this.field_i = this.field_c.field_Rc.a(param3, param4, 1, 0, HardwareDirect3DRenderer.a(this.field_e, this.field_d, false), 1);
+        this.field_i = this.field_c.field_Rc.createTexture2D(param3, param4, 1, 0, HardwareDirect3DRenderer.a(this.field_e, this.field_d, false), 1);
     }
 
     Direct3DTexture2D(HardwareDirect3DRenderer param0, int param1, int param2, boolean param3, int[] param4, int param5, int param6) {
@@ -158,9 +158,9 @@ final class Direct3DTexture2D extends Direct3DTexture implements HardwareTexture
           this.field_h = fk.roundUpPowerOfTwo(param2, 22);
         }
         if (!param3) {
-          this.field_i = this.field_c.field_Rc.a(this.field_f, this.field_h, 1, 0, 21, 1);
+          this.field_i = this.field_c.field_Rc.createTexture2D(this.field_f, this.field_h, 1, 0, 21, 1);
         } else {
-          this.field_i = this.field_c.field_Rc.a(this.field_f, this.field_h, 0, 1024, 21, 1);
+          this.field_i = this.field_c.field_Rc.createTexture2D(this.field_f, this.field_h, 0, 1024, 21, 1);
         }
         jagdx.PixelBuffer var12 = this.field_c.field_Ec;
         int var9 = this.field_i.LockRect(0, 0, 0, param1, param2, 0, var12);
@@ -190,13 +190,13 @@ final class Direct3DTexture2D extends Direct3DTexture implements HardwareTexture
         return;
     }
 
-    public final void a(boolean param0, boolean param1, byte param2) {
+    public final void setTextureWrap(boolean param0, boolean param1, byte param2) {
         this.field_g = param0 ? true : false;
         if (param2 == -127) {
           this.field_j = param1 ? true : false;
           return;
         }
-        this.c((byte) -41);
+        this.usesNormalizedTextureCoordinates((byte) -41);
         this.field_j = param1 ? true : false;
     }
 }

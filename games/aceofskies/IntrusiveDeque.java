@@ -60,7 +60,7 @@ final class IntrusiveDeque {
             int stackIn_13_0 = 8448;
             return stackIn_13_0;
           }
-          if (param1 == du.field_l) {
+          if (param1 == VertexDataBuffer.field_l) {
             int stackIn_4_0 = 34165;
             return stackIn_4_0;
           }

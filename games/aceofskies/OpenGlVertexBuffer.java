@@ -5,7 +5,7 @@ final class OpenGlVertexBuffer extends OpenGlBuffer implements HardwareVertexBuf
     static qr field_p;
     private byte field_o;
 
-    public final boolean a(byte param0) {
+    public final boolean unlockVertexBuffer(byte param0) {
         if (param0 != -60) {
           return false;
         }
@@ -15,7 +15,7 @@ final class OpenGlVertexBuffer extends OpenGlBuffer implements HardwareVertexBuf
     public final void releaseBuffer(int param0) {
         super.releaseBuffer(param0 + 0);
         if (param0 != 4665) {
-          this.a((byte) 95);
+          this.unlockVertexBuffer((byte) 95);
         }
     }
 
@@ -26,7 +26,7 @@ final class OpenGlVertexBuffer extends OpenGlBuffer implements HardwareVertexBuf
         }
     }
 
-    public final jaclib.memory.Buffer a(boolean param0, byte param1) {
+    public final jaclib.memory.Buffer lockVertexBuffer(boolean param0, byte param1) {
         if (param1 >= -58) {
           return (jaclib.memory.Buffer) null;
         }
@@ -62,21 +62,21 @@ final class OpenGlVertexBuffer extends OpenGlBuffer implements HardwareVertexBuf
         super(param0, 34962, param1);
     }
 
-    public final boolean a(int param0, int param1, int param2) {
+    public final boolean allocateVertexBuffer(int param0, int param1, int param2) {
         if (param1 <= -112) {
           this.field_o = (byte)param0;
-          super.a(-12880, param2);
+          super.ensureBufferCapacity(-12880, param2);
           return true;
         }
         this.field_o = (byte) 15;
         this.field_o = (byte)param0;
-        super.a(-12880, param2);
+        super.ensureBufferCapacity(-12880, param2);
         return true;
     }
 
     final int c(byte param0) {
         if (param0 < 17) {
-          this.a((byte) -104);
+          this.unlockVertexBuffer((byte) -104);
           return this.field_o;
         }
         return this.field_o;
@@ -86,7 +86,7 @@ final class OpenGlVertexBuffer extends OpenGlBuffer implements HardwareVertexBuf
         try {
           ModalDialog.field_x = OpenGlRidgedNoiseVolume.a("", 66);
           ModalDialog.field_x.a(param0, false);
-          kg.a(4, param2, param4, param1);
+          CommonUiAssetLoader.loadCommonInterfaceAssets(4, param2, param4, param1);
           SoftwareScanlineMask.initializeLoginUi(-8129);
           OpenGlEffectTextureData.field_c = DiskCacheWorker.field_h;
           ht.field_k = DiskCacheWorker.field_h;

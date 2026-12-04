@@ -59,7 +59,7 @@ final class tg {
           if (MidiNote.field_l == null) {
             return false;
           }
-          if (ca.field_f == ArchiveSourceManager.field_e) {
+          if (ArchiveLoadingProgress.field_f == ArchiveSourceManager.field_e) {
             return true;
           }
           return false;
@@ -67,7 +67,7 @@ final class tg {
         if (MidiNote.field_l == null) {
           return false;
         }
-        if (ca.field_f == ArchiveSourceManager.field_e) {
+        if (ArchiveLoadingProgress.field_f == ArchiveSourceManager.field_e) {
           return true;
         }
         return false;

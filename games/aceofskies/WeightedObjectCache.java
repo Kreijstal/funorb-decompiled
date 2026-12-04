@@ -71,17 +71,17 @@ final class WeightedObjectCache {
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         CacheReference var3 = (CacheReference) (this.field_h.a(-115));
         while (var3 != null) {
-          if (!var3.e(0)) {
+          if (!var3.isSoftReference(0)) {
             long fieldTemp$0 = var3.secondaryKey + 1L;
             var3.secondaryKey = var3.secondaryKey + 1L;
             if (fieldTemp$0 > (long)param1) {
-              SoftCacheReference var4 = new SoftCacheReference(var3.a((byte) 74), var3.field_p);
+              SoftCacheReference var4 = new SoftCacheReference(var3.getCachedValue((byte) 74), var3.field_p);
               this.field_b.put(-1, var4, var3.key);
               ns.a(var4, -30575, var3);
               var3.unlink(-125);
               var3.unlinkSecondaryNode(-115);
             }
-          } else if (var3.a((byte) 74) == null) {
+          } else if (var3.getCachedValue((byte) 74) == null) {
             var3.unlink(-128);
             var3.unlinkSecondaryNode(-126);
             this.field_g = this.field_g + var3.field_p;
@@ -176,7 +176,7 @@ final class WeightedObjectCache {
         if (var7 == null) {
           return null;
         }
-        Object var5 = var7.a((byte) 74);
+        Object var5 = var7.getCachedValue((byte) 74);
         if (param1 >= -90) {
           this.field_g = 32;
           if (var5 == null) {
@@ -185,7 +185,7 @@ final class WeightedObjectCache {
             this.field_g = this.field_g + var7.field_p;
             return null;
           }
-          if (!var7.e(0)) {
+          if (!var7.isSoftReference(0)) {
             this.field_h.a((DualLinkNode) (var7), (byte) 85);
             var7.secondaryKey = 0L;
             return var5;
@@ -204,7 +204,7 @@ final class WeightedObjectCache {
           this.field_g = this.field_g + var7.field_p;
           return null;
         }
-        if (!var7.e(0)) {
+        if (!var7.isSoftReference(0)) {
           this.field_h.a((DualLinkNode) (var7), (byte) 85);
           var7.secondaryKey = 0L;
           return var5;
@@ -282,7 +282,7 @@ final class WeightedObjectCache {
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         CacheReference var2 = (CacheReference) (this.field_b.next(param0 - 6533));
         while (var2 != null) {
-          Object var3 = var2.a((byte) 74);
+          Object var3 = var2.getCachedValue((byte) 74);
           if (var3 != null) {
             return var3;
           }
@@ -315,7 +315,7 @@ final class WeightedObjectCache {
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         CacheReference var2 = (CacheReference) (this.field_b.beginIterationAtBucket(param0 ^ -16));
         while (var2 != null) {
-          Object var3 = var2.a((byte) 74);
+          Object var3 = var2.getCachedValue((byte) 74);
           if (var3 != null) {
             return var3;
           }

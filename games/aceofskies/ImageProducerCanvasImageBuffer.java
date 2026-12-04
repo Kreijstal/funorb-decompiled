@@ -61,7 +61,7 @@ final class ImageProducerCanvasImageBuffer extends CanvasImageBuffer implements 
         this.field_k.imageComplete(2);
     }
 
-    final void a(int param0, int param1, java.awt.Canvas param2, int param3) {
+    final void initializeCanvasImage(int param0, int param1, java.awt.Canvas param2, int param3) {
         try {
           this.field_i = param2;
           this.field_h = param3;
@@ -150,7 +150,7 @@ final class ImageProducerCanvasImageBuffer extends CanvasImageBuffer implements 
     public final void requestTopDownLeftRightResend(java.awt.image.ImageConsumer param0) {
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, java.awt.Graphics param5, int param6, int param7) {
+    final void drawCanvasImageRegion(int param0, int param1, int param2, int param3, int param4, java.awt.Graphics param5, int param6, int param7) {
         try {
           int var10 = -117 / ((param4 - 65) / 59);
           this.a(param3, param6, param0, param1, false);
@@ -243,7 +243,7 @@ final class ImageProducerCanvasImageBuffer extends CanvasImageBuffer implements 
     }
 
     final static void f(int param0) {
-        fp var1 = (fp) (ks.field_d.first(268435455));
+        fp var1 = (fp) (QuickChatParameterTypes.field_d.first(268435455));
         if (var1 == null) {
           te.b(true);
           return;

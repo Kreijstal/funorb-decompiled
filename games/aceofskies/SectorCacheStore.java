@@ -38,9 +38,9 @@ final class SectorCacheStore {
             if (ConfirmedEmailAvailabilityValidator.field_m != null) {
               ConfirmedEmailAvailabilityValidator.field_m.shutdown((byte) -85);
             }
-            if (null != eq.field_e) {
+            if (null != FramebufferEffect.field_e) {
               try {
-                eq.field_e.close((byte) 106);
+                FramebufferEffect.field_e.close((byte) 106);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 IOException iOException = (IOException) (Object) decompiledCaughtException;
@@ -248,7 +248,7 @@ final class SectorCacheStore {
             }
             var1[var2] = new Sprite(pu.field_a, JaggrabDownloader.field_i, FullscreenNoticeType.field_a[var2], RidgedNoiseVolume.field_j[var2], ji.field_b[var2], ee.field_e[var2], var22);
           } else {
-            byte[] var15 = ql.field_p[var2];
+            byte[] var15 = PerlinNoiseGenerator.field_p[var2];
             byte[] var11 = var15;
             byte[] var9 = var11;
             byte[] var5 = var9;

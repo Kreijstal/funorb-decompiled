@@ -7,7 +7,7 @@ final class HardwareReflectionCubeMapEffect extends RenderEffect {
     static String field_f;
 
     final void bindEffectTexture(int param0, int param1, HardwareTexture param2) {
-        this.field_b.a(param2, -9135);
+        this.field_b.setActiveTextureBinding(param2, -9135);
         if (param1 < 66) {
           return;
         }
@@ -27,26 +27,26 @@ final class HardwareReflectionCubeMapEffect extends RenderEffect {
         if (param1 <= 2) {
           return;
         }
-        HardwareCubeTexture var3 = this.field_b.O(29190);
+        HardwareCubeTexture var3 = this.field_b.getEnvironmentCubeTexture(29190);
         if (var3 == null) {
-          this.field_b.a(SoftwareDepthBuffer.field_b, 0, 0);
+          this.field_b.setTextureAlphaSource(SoftwareDepthBuffer.field_b, 0, 0);
           return;
         }
         if (!param0) {
-          this.field_b.a(SoftwareDepthBuffer.field_b, 0, 0);
+          this.field_b.setTextureAlphaSource(SoftwareDepthBuffer.field_b, 0, 0);
           return;
         }
-        this.field_b.a(1, (byte) 47);
-        this.field_b.a(var3, -9135);
+        this.field_b.setActiveTextureStage(1, (byte) 47);
+        this.field_b.setActiveTextureBinding(var3, -9135);
         this.field_b.setTextureCoordinateGeneration(ResourceArchive.field_g, false);
-        this.field_b.a(1, (byte) 120);
-        this.field_b.a(du.field_l, true, Bzip2State.field_C);
-        this.field_b.a(true, 2, true, ArchiveNetworkClient.field_i, false);
-        this.field_b.a(SoftwareDepthBuffer.field_b, 0, 0);
-        AffineTransform3D var4 = this.field_b.d(12343);
-        var4.copyLinearComponents(this.field_b.f(false), (byte) -121);
-        this.field_b.setActiveTextureTransformMode(qn.field_a, (byte) 117);
-        this.field_b.a(0, (byte) 64);
+        this.field_b.setActiveTextureStage(1, (byte) 120);
+        this.field_b.setActiveTextureCombineOperations(VertexDataBuffer.field_l, true, Bzip2State.field_C);
+        this.field_b.setTextureColorArgument(true, 2, true, ArchiveNetworkClient.field_i, false);
+        this.field_b.setTextureAlphaSource(SoftwareDepthBuffer.field_b, 0, 0);
+        AffineTransform3D var4 = this.field_b.getTextureTransformForActiveStage(12343);
+        var4.copyLinearComponents(this.field_b.getHardwareTextureTransform(false), (byte) -121);
+        this.field_b.setActiveTextureTransformMode(GameAudioAndLoadingImageState.field_a, (byte) 117);
+        this.field_b.setActiveTextureStage(0, (byte) 64);
         this.field_g = true;
     }
 
@@ -73,7 +73,7 @@ final class HardwareReflectionCubeMapEffect extends RenderEffect {
     }
 
     final void refreshEffectState(boolean param0, boolean param1) {
-        this.field_b.a(ru.field_a, !param0 ? true : false, Bzip2State.field_C);
+        this.field_b.setActiveTextureCombineOperations(ru.field_a, !param0 ? true : false, Bzip2State.field_C);
         if (!param0) {
           return;
         }
@@ -83,19 +83,19 @@ final class HardwareReflectionCubeMapEffect extends RenderEffect {
 
     final void disableEffect(boolean param0) {
         if (!this.field_g) {
-          this.field_b.a(CipherPacketBuffer.field_p, 0, 0);
+          this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
         } else {
-          this.field_b.a(1, (byte) 78);
+          this.field_b.setActiveTextureStage(1, (byte) 78);
           this.field_b.setTextureCoordinateGeneration(b.field_b, false);
-          this.field_b.a(ru.field_a, true, ru.field_a);
-          this.field_b.a((byte) 124, 2, GameKeyHandler.field_a);
-          this.field_b.a(CipherPacketBuffer.field_p, 0, 0);
+          this.field_b.setActiveTextureCombineOperations(ru.field_a, true, ru.field_a);
+          this.field_b.setTextureColorSource((byte) 124, 2, GameKeyHandler.field_a);
+          this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
           this.field_b.resetActiveTextureTransform(-21041);
-          this.field_b.a((HardwareTexture) null, -9135);
-          this.field_b.a(0, (byte) 83);
+          this.field_b.setActiveTextureBinding((HardwareTexture) null, -9135);
+          this.field_b.setActiveTextureStage(0, (byte) 83);
           this.field_g = false;
         }
-        this.field_b.a(ru.field_a, param0, ru.field_a);
+        this.field_b.setActiveTextureCombineOperations(ru.field_a, param0, ru.field_a);
     }
 
     public static void clearStaticReferences(boolean param0) {

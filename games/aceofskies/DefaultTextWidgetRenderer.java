@@ -154,7 +154,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
 
     final static void a(int param0, byte param1) {
         ji.field_a = pb.field_b[param0];
-        ModalDialog.field_w = du.field_o[param0];
+        ModalDialog.field_w = VertexDataBuffer.field_o[param0];
         if (param1 != -44) {
           return;
         }

@@ -48,7 +48,7 @@ abstract class hr extends or {
             var8 = var9.height;
             var7 = var9.width;
           }
-          GraphicsRenderer stackIn_3_0 = GraphicsRenderer.a(var7, param0, param5, param4, param3, 5, var8, param1);
+          GraphicsRenderer stackIn_3_0 = GraphicsRenderer.createRendererForBackend(var7, param0, param5, param4, param3, 5, var8, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -88,7 +88,7 @@ abstract class hr extends or {
           }
           OpenGlVertexBufferObject.field_d.setProgress(param2, -111, param3, param0);
           SoftwareRasterizer.clearFramebuffer();
-          si.a(true, -32106);
+          OpenGlDisplayListBlock.a(true, -32106);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "hr.B(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

@@ -5,7 +5,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     int field_x;
     static String[] field_v;
     byte field_z;
-    static wu[] field_y;
+    static ModelMeshGeometry[] field_y;
     static int field_w;
     PacketBuffer field_u;
 

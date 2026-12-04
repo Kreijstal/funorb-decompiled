@@ -65,7 +65,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         }
     }
 
-    final void Q(int param0) {
+    final void applyViewport(int param0) {
         jaggl.OpenGL.glViewport(this.field_Rb, this.field_Ib, this.field_Z, this.field_jb);
         if (param0 < 52) {
           this.field_zc = true;
@@ -96,7 +96,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         jaggl.OpenGL.glFogfv(2918, OpenGlUnlitMaterialEffect.field_d, 0);
     }
 
-    final HardwareCubeTexture a(int param0, int param1, boolean param2, int[][] param3) {
+    final HardwareCubeTexture createCubeTextureFromFaces(int param0, int param1, boolean param2, int[][] param3) {
         String stackIn_5_2 = null;
         try {
           int var5_int = 123 % ((param1 - 18) / 51);
@@ -143,15 +143,15 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         }
     }
 
-    final HardwareTexture2D a(float[] param0, int param1, TextureComponentLayout param2, boolean param3, int param4, int param5, int param6, boolean param7) {
+    final HardwareTexture2D createTextureFromFloats(float[] param0, int param1, TextureComponentLayout param2, boolean param3, int param4, int param5, int param6, boolean param7) {
         String stackIn_16_2 = null;
         String stackIn_19_2 = null;
         try {
           if (param3) {
             this.field_Tc = -76;
           }
-          if (!this.field_zc && (!mg.a(param1, (byte) 114) ||
-            !mg.a(param5, (byte) 105))) {
+          if (!this.field_zc && (!mg.isPowerOfTwoOrZero(param1, (byte) 114) ||
+            !mg.isPowerOfTwoOrZero(param5, (byte) 105))) {
             if (this.field_tc) {
               OpenGlRectangleTexture stackIn_12_0 = new OpenGlRectangleTexture(this, param2, param1, param5, param0, param6, param4);
               return (HardwareTexture2D) ((Object) stackIn_12_0);
@@ -183,7 +183,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         }
     }
 
-    final void r(int param0) {
+    final void applyScissorEnabled(int param0) {
         if (this.field_Cb) {
           jaggl.OpenGL.glEnable(3089);
         } else {
@@ -195,21 +195,21 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
     }
 
     final synchronized void b(int param0, int param1, int param2) {
-        iq var4 = new iq(param1);
+        IntegerPayloadNode var4 = new IntegerPayloadNode(param1);
         if (param0 != 3) {
-          this.g(91);
+          this.applyTextureFactorColor(91);
         }
         var4.key = (long)param2;
         this.field_Lc.addLast(81, var4);
     }
 
-    final void s(byte param0) {
+    final void applyDirectionalLights(byte param0) {
         if (param0 != -94) {
           this.field_Cc = false;
         }
     }
 
-    final void a(int param0, HardwareVertexBuffer param1, int param2) {
+    final void bindVertexStream(int param0, HardwareVertexBuffer param1, int param2) {
         try {
           if (param0 != 1) {
             this.field_Oc = true;
@@ -220,12 +220,12 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         }
     }
 
-    final void I(int param0) {
+    final void applyScissorRectangle(int param0) {
         int var2 = 60 % ((27 - param0) / 38);
         jaggl.OpenGL.glScissor(this.field_R + this.field_Rb, -this.field_V + (this.field_Ib + this.field_jb), this.field_gc - this.field_R, this.field_V - this.field_Nb);
     }
 
-    final void g(int param0) {
+    final void applyTextureFactorColor(int param0) {
         OpenGlUnlitMaterialEffect.field_d[1] = (float)pg.bitwiseAnd(65280, this.field_cc) / 65280.0f;
         OpenGlUnlitMaterialEffect.field_d[2] = (float)pg.bitwiseAnd(this.field_cc, 255) / 255.0f;
         OpenGlUnlitMaterialEffect.field_d[0] = (float)pg.bitwiseAnd(this.field_cc, 16711680) / 16711680.0f;
@@ -233,7 +233,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         jaggl.OpenGL.glTexEnvfv(8960, 8705, OpenGlUnlitMaterialEffect.field_d, param0);
     }
 
-    final void b(boolean param0) {
+    final void applyFogEnabled(boolean param0) {
         if (this.field_I &&
           this.field_o &&
           this.field_p >= 0) {
@@ -269,7 +269,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
             jaggl.OpenGL.glLoadMatrixf(this.field_t.writeColumnMajorMatrix(MouseWheelInput.field_a, true), 0);
             this.field_Dc = true;
             this.applyDirectionalLightPositions(0);
-            this.k((byte) 126);
+            this.applyPointLights((byte) 126);
           }
           if (this.field_Lb) {
             this.field_Kc = false;
@@ -280,7 +280,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
           }
         }
         if (param0 != 2) {
-          this.d(true);
+          this.applyDepthTestEnabled(true);
         }
     }
 
@@ -297,7 +297,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         jaggl.OpenGL.glLightfv(16385, 4611, this.field_Gb, 0);
     }
 
-    final void d(boolean param0) {
+    final void applyDepthTestEnabled(boolean param0) {
         if (this.field_ib) {
           jaggl.OpenGL.glEnable(2929);
         } else {
@@ -308,7 +308,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         }
     }
 
-    final void a(TextureCombineSource param0, int param1, boolean param2, byte param3) {
+    final void setTextureAlphaArgument(TextureCombineSource param0, int param1, boolean param2, byte param3) {
         int stackIn_3_2 = 0;
         String stackIn_9_2 = null;
         try {
@@ -344,15 +344,15 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         int var2 = this.field_gc;
         int var3 = this.field_Nb;
         int var4 = this.field_V;
-        this.U(0);
+        this.resetScissorBounds(0);
         jaggl.OpenGL.glReadBuffer(1028);
         jaggl.OpenGL.glDrawBuffer(1029);
         this.S(-32);
-        this.a(false, false);
+        this.setFogAllowed(false, false);
         this.setLightingEnabled(false, 256);
-        this.a((byte) -1, false);
-        this.a(-32, false);
-        this.a((HardwareTexture) null, -9135);
+        this.setDepthTestEnabled((byte) -1, false);
+        this.setDepthWriteEnabled(-32, false);
+        this.setActiveTextureBinding((HardwareTexture) null, -9135);
         this.a(false, false, -2, 3);
         this.setTextureCombineMode(1, false);
         this.e(true, 0);
@@ -369,7 +369,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         this.setClip(var1, var3, var2, var4);
     }
 
-    final HardwareTexture2D a(BufferElementType param0, int param1, int param2, int param3, TextureComponentLayout param4) {
+    final HardwareTexture2D createEmptyTexture2D(BufferElementType param0, int param1, int param2, int param3, TextureComponentLayout param4) {
         String stackIn_17_2 = null;
         String stackIn_20_2 = null;
         try {
@@ -377,8 +377,8 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
             HardwareTexture2D stackIn_2_0 = (HardwareTexture2D) null;
             return stackIn_2_0;
           }
-          if (!this.field_zc && (!mg.a(param3, (byte) -58) ||
-            !mg.a(param2, (byte) -64))) {
+          if (!this.field_zc && (!mg.isPowerOfTwoOrZero(param3, (byte) -58) ||
+            !mg.isPowerOfTwoOrZero(param2, (byte) -64))) {
             if (!this.field_tc) {
               OpenGlTexture2D stackIn_13_0 = new OpenGlTexture2D(this, param4, param0, fk.roundUpPowerOfTwo(param3, 67), fk.roundUpPowerOfTwo(param2, 78));
               return (HardwareTexture2D) ((Object) stackIn_13_0);
@@ -602,7 +602,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         }
     }
 
-    final void l(int param0) {
+    final void applyDirectionalLightsEnabled(int param0) {
         if (param0 != -30535) {
           return;
         }
@@ -621,7 +621,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
     final void bindSpriteTarget(RenderSprite param0, boolean param1) {
     }
 
-    final void a(fa param0, byte param1) {
+    final void bindVertexLayout(fa param0, byte param1) {
         boolean stackIn_50_1 = false;
         String stackIn_73_2 = null;
         int var17 = AceOfSkies.obfuscationControl ? 1 : 0;
@@ -642,32 +642,32 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
             long var13 = var10.getClientBufferAddress((byte) 96);
             var10.bindBufferObject(-17310);
             for (int var15 = 0; var9.getVertexAttributeCount((byte) 90) > var15; var15++) {
-              rl var16 = var9.getVertexAttribute(var15, 121);
-              if (rl.field_b == var16) {
+              VertexAttributeFormat var16 = var9.getVertexAttribute(var15, 121);
+              if (VertexAttributeFormat.field_b == var16) {
                 jaggl.OpenGL.glVertexPointer(3, 5126, var12, var13 + (long)var11);
                 var7 = true;
-              } else if (var16 == rl.field_m) {
+              } else if (var16 == VertexAttributeFormat.field_m) {
                 var6 = true;
                 jaggl.OpenGL.glNormalPointer(5126, var12, (long)var11 + var13);
-              } else if (var16 == rl.field_c) {
+              } else if (var16 == VertexAttributeFormat.field_c) {
                 var5 = true;
                 jaggl.OpenGL.glColorPointer(4, 5121, var12, var13 + (long)var11);
-              } else if (rl.field_k == var16) {
+              } else if (VertexAttributeFormat.field_k == var16) {
                 int incrementValue$0 = var4;
                 var4++;
                 jaggl.OpenGL.glClientActiveTexture(incrementValue$0 + 33984);
                 jaggl.OpenGL.glTexCoordPointer(1, 5126, var12, var13 + (long)var11);
-              } else if (rl.field_j == var16) {
+              } else if (VertexAttributeFormat.field_j == var16) {
                 int incrementValue$1 = var4;
                 var4++;
                 jaggl.OpenGL.glClientActiveTexture(33984 + incrementValue$1);
                 jaggl.OpenGL.glTexCoordPointer(2, 5126, var12, (long)var11 + var13);
-              } else if (rl.field_g == var16) {
+              } else if (VertexAttributeFormat.field_g == var16) {
                 int incrementValue$2 = var4;
                 var4++;
                 jaggl.OpenGL.glClientActiveTexture(incrementValue$2 + 33984);
                 jaggl.OpenGL.glTexCoordPointer(3, 5126, var12, (long)var11 + var13);
-              } else if (var16 == rl.field_n) {
+              } else if (var16 == VertexAttributeFormat.field_n) {
                 int incrementValue$3 = var4;
                 var4++;
                 jaggl.OpenGL.glClientActiveTexture(incrementValue$3 + 33984);
@@ -751,9 +751,9 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         jaggl.OpenGL.glMatrixMode(5888);
     }
 
-    final float o(byte param0) {
+    final float getPixelCenterOffset(byte param0) {
         if (param0 != 42) {
-          this.w(107);
+          this.applyDepthWriteEnabled(107);
         }
         return 0.0f;
     }
@@ -810,7 +810,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         }
     }
 
-    final fa a(PackedVertexAttributeLayout[] param0, int param1) {
+    final fa createVertexLayout(PackedVertexAttributeLayout[] param0, int param1) {
         String stackIn_7_2 = null;
         try {
           if (param1 > -126) {
@@ -837,7 +837,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         param0 = param0 & 2147483647;
         int var2 = 0;
         while (!this.field_Ec.isEmpty(true)) {
-          iq var5 = (iq) (this.field_Ec.removeFirst(126));
+          IntegerPayloadNode var5 = (IntegerPayloadNode) (this.field_Ec.removeFirst(126));
           int incrementValue$3 = var2;
           var2++;
           SoftwareDepthBuffer.field_e[incrementValue$3] = (int)var5.key;
@@ -853,7 +853,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
           var2 = 0;
         }
         while (!this.field_Lc.isEmpty(true)) {
-          iq var6 = (iq) (this.field_Lc.removeFirst(124));
+          IntegerPayloadNode var6 = (IntegerPayloadNode) (this.field_Lc.removeFirst(124));
           int incrementValue$2 = var2;
           var2++;
           SoftwareDepthBuffer.field_e[incrementValue$2] = (int)var6.key;
@@ -869,7 +869,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
           var2 = 0;
         }
         while (!this.field_Wc.isEmpty(true)) {
-          iq var7 = (iq) (this.field_Wc.removeFirst(121));
+          IntegerPayloadNode var7 = (IntegerPayloadNode) (this.field_Wc.removeFirst(121));
           int incrementValue$1 = var2;
           var2++;
           SoftwareDepthBuffer.field_e[incrementValue$1] = var7.field_f;
@@ -884,7 +884,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
           var2 = 0;
         }
         while (!this.field_vc.isEmpty(true)) {
-          iq var8 = (iq) (this.field_vc.removeFirst(124));
+          IntegerPayloadNode var8 = (IntegerPayloadNode) (this.field_vc.removeFirst(124));
           int incrementValue$0 = var2;
           var2++;
           SoftwareDepthBuffer.field_e[incrementValue$0] = (int)var8.key;
@@ -900,7 +900,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
           var2 = 0;
         }
         while (!this.field_uc.isEmpty(true)) {
-          iq var9 = (iq) (this.field_uc.removeFirst(120));
+          IntegerPayloadNode var9 = (IntegerPayloadNode) (this.field_uc.removeFirst(120));
           jaggl.OpenGL.glDeleteLists((int)var9.key, var9.field_f);
         }
         while (!this.field_Sc.isEmpty(true)) {
@@ -912,10 +912,10 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
           jaggl.OpenGL.glDeleteObjectARB(var11.key);
         }
         while (!this.field_uc.isEmpty(true)) {
-          iq var12 = (iq) (this.field_uc.removeFirst(124));
+          IntegerPayloadNode var12 = (IntegerPayloadNode) (this.field_uc.removeFirst(124));
           jaggl.OpenGL.glDeleteLists((int)var12.key, var12.field_f);
         }
-        if (this.i((byte) -91) > 100663296 &&
+        if (this.getTrackedGraphicsMemoryBytes((byte) -91) > 100663296 &&
           kh.correctedCurrentTimeMillis(-72) > (60000L + this.field_xc)) {
           System.gc();
           this.field_xc = kh.correctedCurrentTimeMillis(-59);
@@ -925,7 +925,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
 
     final void applyTextureTransform(int param0) {
         jaggl.OpenGL.glMatrixMode(5890);
-        if (mq.field_g != this.field_f[this.field_F]) {
+        if (RendererAuxiliaryCacheEntry.field_g != this.field_f[this.field_F]) {
           jaggl.OpenGL.glLoadMatrixf(this.field_L[this.field_F].writeColumnMajorMatrix(MouseWheelInput.field_a, true), 0);
         } else {
           jaggl.OpenGL.glLoadIdentity();
@@ -959,7 +959,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         }
     }
 
-    final void a(int param0, java.awt.Canvas param1, Object param2) {
+    final void releaseCanvasSurface(int param0, java.awt.Canvas param1, Object param2) {
         String stackIn_6_2 = null;
         String stackIn_9_2 = null;
         try {
@@ -1024,7 +1024,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         jaggl.OpenGL.glTexEnvi(8960, 34162, IntrusiveDeque.a(61, this.field_w[this.field_F]));
     }
 
-    final void t(byte param0) {
+    final void applyDirectionalLightColors(byte param0) {
         OpenGlUnlitMaterialEffect.field_d[0] = this.field_g * this.field_fb;
         OpenGlUnlitMaterialEffect.field_d[3] = 1.0f;
         OpenGlUnlitMaterialEffect.field_d[1] = this.field_rb * this.field_fb;
@@ -1038,7 +1038,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         jaggl.OpenGL.glLightfv(16385, 4609, OpenGlUnlitMaterialEffect.field_d, 0);
     }
 
-    final HardwareIndexBuffer c(boolean param0, int param1) {
+    final HardwareIndexBuffer createIndexBuffer(boolean param0, int param1) {
         if (param1 != 8762) {
           DepthBuffer var4 = (DepthBuffer) null;
           this.createFramebuffer((ColorBuffer) null, (DepthBuffer) null);
@@ -1053,8 +1053,8 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
           if (param4 < 73) {
             field_Rc = (String[]) null;
           }
-          if (!this.field_zc && (!mg.a(param0, (byte) -112) ||
-            !mg.a(param3, (byte) -41))) {
+          if (!this.field_zc && (!mg.isPowerOfTwoOrZero(param0, (byte) -112) ||
+            !mg.isPowerOfTwoOrZero(param3, (byte) -41))) {
             if (this.field_tc) {
               OpenGlRectangleTexture stackIn_10_0 = new OpenGlRectangleTexture(this, param2, param0, param3, param7, param6, param5);
               return (HardwareTexture2D) ((Object) stackIn_10_0);
@@ -1086,9 +1086,9 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         }
     }
 
-    final HardwareVertexBuffer a(boolean param0, byte param1) {
+    final HardwareVertexBuffer createVertexBuffer(boolean param0, byte param1) {
         if (param1 < 72) {
-          this.l(-122);
+          this.applyDirectionalLightsEnabled(-122);
         }
         return (HardwareVertexBuffer) ((Object) new OpenGlVertexBuffer(this, param0));
     }
@@ -1096,9 +1096,9 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
     final void copyPixels(int x, int y, int width, int height, int[] pixels, int offset, int stride) {
         try {
           this.c(true);
-          this.a((HardwareTexture) null, -9135);
+          this.setActiveTextureBinding((HardwareTexture) null, -9135);
           this.e(true, 0);
-          this.a((byte) 108);
+          this.resetDrawTransform((byte) 108);
           jaggl.OpenGL.glPixelZoom(1.0f, -1.0f);
           jaggl.OpenGL.glRasterPos2i(x, y);
           jaggl.OpenGL.glDrawPixelsi(width, height, 32993, this.field_Bc, pixels, offset);
@@ -1109,7 +1109,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         }
     }
 
-    final void G(int param0) {
+    final void initializeRenderPipelineState(int param0) {
         int var6 = AceOfSkies.obfuscationControl ? 1 : 0;
         int var2 = -58 % ((param0 + 65) / 51);
         for (int var3_int = -1 + this.field_h; var3_int >= 0; var3_int--) {
@@ -1143,7 +1143,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         jaggl.OpenGL.glFogi(2917, 9729);
         jaggl.OpenGL.glHint(3156, 4353);
         this.field_Ac.setSwapInterval(0);
-        super.G(-127);
+        super.initializeRenderPipelineState(-127);
     }
 
     final Framebuffer createFramebuffer(ColorBuffer param0, DepthBuffer param1) {
@@ -1185,7 +1185,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
     }
 
     final synchronized void a(int param0, int param1, int param2) {
-        iq var4 = new iq(param0);
+        IntegerPayloadNode var4 = new IntegerPayloadNode(param0);
         if (param1 != 9841) {
           this.field_zc = true;
         }
@@ -1197,7 +1197,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         this.field_Ac.swapBuffers();
     }
 
-    final void w(int param0) {
+    final void applyDepthWriteEnabled(int param0) {
         boolean stackIn_4_0 = (this.field_mb) && (this.field_Y);
         jaggl.OpenGL.glDepthMask(stackIn_4_0);
         if (param0 != 0) {
@@ -1214,15 +1214,15 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         this.field_Uc.addLast(90, var4);
     }
 
-    final HardwareTexture2D a(int param0, boolean param1, boolean param2, int param3, int param4, int[] param5, int param6) {
+    final HardwareTexture2D createTextureFromArgb(int param0, boolean param1, boolean param2, int param3, int param4, int[] param5, int param6) {
         String stackIn_17_2 = null;
         try {
           if (!param1) {
             HardwareTexture2D stackIn_2_0 = (HardwareTexture2D) null;
             return stackIn_2_0;
           }
-          if (!this.field_zc && (!mg.a(param6, (byte) 32) ||
-            !mg.a(param3, (byte) 123))) {
+          if (!this.field_zc && (!mg.isPowerOfTwoOrZero(param6, (byte) 32) ||
+            !mg.isPowerOfTwoOrZero(param3, (byte) 123))) {
             if (this.field_tc) {
               OpenGlRectangleTexture stackIn_11_0 = new OpenGlRectangleTexture(this, param6, param3, param5, param0, param4);
               return (HardwareTexture2D) ((Object) stackIn_11_0);
@@ -1248,7 +1248,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         }
     }
 
-    final void b(byte param0, boolean param1) {
+    final void setMultisamplingEnabled(byte param0, boolean param1) {
         if (param1) {
           jaggl.OpenGL.glEnable(32925);
         } else {
@@ -1271,14 +1271,14 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         }
     }
 
-    final boolean a(BufferElementType param0, int param1, TextureComponentLayout param2) {
+    final boolean supportsVolumeTextureFormat(BufferElementType param0, int param1, TextureComponentLayout param2) {
         String stackIn_7_2 = null;
         String stackIn_10_2 = null;
         try {
           if (param1 == 0) {
             return true;
           }
-          this.o((byte) -62);
+          this.getPixelCenterOffset((byte) -62);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -1300,9 +1300,9 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         }
     }
 
-    final void u(byte param0) {
+    final void applyAlphaTestEnabled(byte param0) {
         if (param0 >= -29) {
-          this.r(-74);
+          this.applyScissorEnabled(-74);
         }
         if (this.field_Vb) {
           jaggl.OpenGL.glEnable(3008);
@@ -1332,7 +1332,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         int var1 = 10 / ((50 - param0) / 52);
     }
 
-    final void a(boolean param0, int param1, boolean param2, TextureCombineSource param3, boolean param4) {
+    final void setTextureColorArgument(boolean param0, int param1, boolean param2, TextureCombineSource param3, boolean param4) {
         int stackIn_4_2 = 0;
         int stackIn_8_2 = 0;
         String stackIn_15_2 = null;
@@ -1414,7 +1414,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         }
     }
 
-    final void p(byte param0) {
+    final void applyAlphaBlendEnabled(byte param0) {
         if (this.field_Db) {
           jaggl.OpenGL.glEnable(3042);
         } else {
@@ -1425,9 +1425,9 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         }
     }
 
-    final void c(int param0, byte param1) {
+    final void setStageTextureCoordinateIndex(int param0, byte param1) {
         if (param1 >= -76) {
-          this.Q(98);
+          this.applyViewport(98);
         }
     }
 
@@ -1437,26 +1437,26 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         OpenGlUnlitMaterialEffect.field_d[1] = this.field_Wb * this.field_rb;
         OpenGlUnlitMaterialEffect.field_d[3] = 1.0f;
         if (param0 >= -108) {
-          this.g(29);
+          this.applyTextureFactorColor(29);
         }
         jaggl.OpenGL.glLightModelfv(2899, OpenGlUnlitMaterialEffect.field_d, 0);
     }
 
-    final void k(byte param0) {
+    final void applyPointLights(byte param0) {
         int var2 = 0;
         int var7 = AceOfSkies.obfuscationControl ? 1 : 0;
-        this.a((byte) 82);
+        this.resetDrawTransform((byte) 82);
         if (param0 < 123) {
           this.applyDirectionalLightPositions(93);
         }
         for (var2 = 0; var2 < this.field_B; var2++) {
-          sf var3 = this.field_D[var2];
-          int var4 = var3.a(105);
+          RendererPointLight var3 = this.field_D[var2];
+          int var4 = var3.getLightColor(105);
           int var5 = 16386 + var2;
-          float var6 = var3.a(false) / 255.0f;
-          OpenGlUnlitMaterialEffect.field_d[0] = (float)var3.c((byte) -96);
-          OpenGlUnlitMaterialEffect.field_d[1] = (float)var3.a((byte) -111);
-          OpenGlUnlitMaterialEffect.field_d[2] = (float)var3.e(0);
+          float var6 = var3.getLightIntensity(false) / 255.0f;
+          OpenGlUnlitMaterialEffect.field_d[0] = (float)var3.getLightX((byte) -96);
+          OpenGlUnlitMaterialEffect.field_d[1] = (float)var3.getLightY((byte) -111);
+          OpenGlUnlitMaterialEffect.field_d[2] = (float)var3.getLightZ(0);
           OpenGlUnlitMaterialEffect.field_d[3] = 1.0f;
           jaggl.OpenGL.glLightfv(var5, 4611, OpenGlUnlitMaterialEffect.field_d, 0);
           OpenGlUnlitMaterialEffect.field_d[1] = var6 * (float)pg.bitwiseAnd(255, var4 >> 8);
@@ -1464,14 +1464,14 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
           OpenGlUnlitMaterialEffect.field_d[2] = (float)pg.bitwiseAnd(255, var4) * var6;
           OpenGlUnlitMaterialEffect.field_d[3] = 1.0f;
           jaggl.OpenGL.glLightfv(var5, 4609, OpenGlUnlitMaterialEffect.field_d, 0);
-          jaggl.OpenGL.glLightf(var5, 4617, 1.0f / (float)(var3.d(0) * var3.d(0)));
+          jaggl.OpenGL.glLightf(var5, 4617, 1.0f / (float)(var3.getLightRadius(0) * var3.getLightRadius(0)));
           jaggl.OpenGL.glEnable(var5);
         }
         while (var2 < this.field_ic) {
           jaggl.OpenGL.glDisable(var2 + 16386);
           var2++;
         }
-        super.k((byte) 124);
+        super.applyPointLights((byte) 124);
     }
 
     final void applyActiveTextureUnit(byte param0) {

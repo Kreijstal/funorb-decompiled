@@ -63,7 +63,7 @@ final class HardwareTextureFallbackEffect extends RenderEffect {
 
     final void bindEffectTexture(int param0, int param1, HardwareTexture param2) {
         try {
-          this.field_b.a(param2, -9135);
+          this.field_b.setActiveTextureBinding(param2, -9135);
           if (param1 < 66) {
             HardwareTexture var5 = (HardwareTexture) null;
             this.bindEffectTexture(-11, 5, (HardwareTexture) null);

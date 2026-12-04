@@ -2,10 +2,10 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class op {
-    static ej field_b;
+    static QuickChatParameterType field_b;
     static int field_a;
 
-    final static fn a(String param0, boolean param1, String param2, boolean param3) {
+    final static LoginCredentials a(String param0, boolean param1, String param2, boolean param3) {
         String stackIn_10_2 = null;
         String stackIn_13_2 = null;
         try {
@@ -21,7 +21,7 @@ final class op {
             CharSequence var8 = (CharSequence) ((Object) param2);
             var4_long = AceOfSkies.encodeBase37AccountName(var8, -47);
           }
-          fn stackIn_6_0 = WhirlpoolHasher.a(param3, (String) (var6), param0, var4_long, true);
+          LoginCredentials stackIn_6_0 = WhirlpoolHasher.a(param3, (String) (var6), param0, var4_long, true);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -67,6 +67,6 @@ final class op {
     }
 
     static {
-        field_b = new ej(10, 2, 2, 0);
+        field_b = new QuickChatParameterType(10, 2, 2, 0);
     }
 }

@@ -22,10 +22,10 @@ final class tt {
           if (param1 != 2048) {
             field_b = (String) null;
           }
-          ds var4 = (ds) (cl.field_eb.first(268435455));
+          ds var4 = (ds) (ContactListEntry.field_eb.first(268435455));
           while (var4 != null) {
             nn.a(var4, param0, (byte) 62);
-            var4 = (ds) (cl.field_eb.next((byte) 103));
+            var4 = (ds) (ContactListEntry.field_eb.next((byte) 103));
           }
           IntrusiveNode var2 = DisplayNameSelectionPanel.field_z.first(268435455);
           while (var2 != null) {

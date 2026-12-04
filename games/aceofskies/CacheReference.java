@@ -15,13 +15,13 @@ abstract class CacheReference extends DualLinkNode {
         field_o = null;
     }
 
-    abstract Object a(byte param0);
+    abstract Object getCachedValue(byte param0);
 
     CacheReference(int param0) {
         this.field_p = param0;
     }
 
-    abstract boolean e(int param0);
+    abstract boolean isSoftReference(int param0);
 
     static {
         field_n = 0;

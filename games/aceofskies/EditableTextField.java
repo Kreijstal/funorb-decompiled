@@ -230,7 +230,7 @@ class EditableTextField extends InteractiveWidget {
         String stackIn_8_2 = null;
         try {
           if (param0 == -70) {
-            SoundPlayback stackIn_4_0 = am.a(param1, false);
+            SoundPlayback stackIn_4_0 = VertexBufferBinding.createPcmSamplePlayback(param1, false);
             return stackIn_4_0;
           }
           SoundPlayback stackIn_2_0 = (SoundPlayback) null;

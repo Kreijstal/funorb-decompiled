@@ -102,12 +102,12 @@ final class MusicPatchPcmStream extends PcmStream {
         CipherPacketBuffer var8 = IntKeyLookup.incomingPacket;
         CipherPacketBuffer var2 = var8;
         int var3 = var8.readUnsignedByte(39);
-        m.field_f = 127 & var3;
+        QueuedArchivePayload.field_f = 127 & var3;
         boolean stackIn_3_0 = ((var3 & 128) != 0);
         sj.field_b = stackIn_3_0;
-        km.field_b = var8.readUnsignedByte(-100);
+        QuickChatPhraseArchive.field_b = var8.readUnsignedByte(-100);
         NodeHashTableIterator.field_g = var8.readLong((byte) 118);
-        if (2 == m.field_f) {
+        if (2 == QueuedArchivePayload.field_f) {
           CrossfadingMidiPcmStream.field_t = var8.readUnsignedShort((byte) 0);
           GrowableIntArray.field_a = var8.readUnsignedMedium((byte) -92);
         } else {
@@ -122,22 +122,22 @@ final class MusicPatchPcmStream extends PcmStream {
         } else {
           GuestPlayConfirmationForm.field_t = DirectByteStorage.field_g;
         }
-        if (1 == m.field_f) {
+        if (1 == QueuedArchivePayload.field_f) {
           var8.readUnsignedShort((byte) 0);
           var8.readNullTerminatedText(-17883);
-        } else if (m.field_f == 4) {
+        } else if (QueuedArchivePayload.field_f == 4) {
           var8.readUnsignedShort((byte) 0);
           var8.readNullTerminatedText(-17883);
         }
         if (!param0) {
-          DisplayNameSelectionPanel.field_x = ko.readHuffmanCompressedText(var8, 80, (byte) -114);
+          DisplayNameSelectionPanel.field_x = AlternateNumericLoginCredentials.readHuffmanCompressedText(var8, 80, (byte) -114);
           DirectByteStorage.field_e = null;
           return new s(param0);
         }
         int var5 = var8.readUnsignedShort((byte) 0);
         try {
-          jr var9 = uk.field_f.a(var5, -43);
-          DisplayNameSelectionPanel.field_x = var9.c((byte) 1);
+          QuickChatPhraseDefinition var9 = uk.field_f.getQuickChatPhrase(var5, -43);
+          DisplayNameSelectionPanel.field_x = var9.getPhraseTemplate((byte) 1);
           if (!GuestPlayConfirmationForm.field_t.equals(fj.playerDisplayName)) {
             stackIn_23_0 = var9.field_t;
           } else {

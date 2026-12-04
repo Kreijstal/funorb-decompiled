@@ -7,7 +7,7 @@ final class ve {
 
     final static String a(boolean param0) {
         if (AccountCreationResultPanel.field_fb == ht.field_k) {
-          return rt.field_e;
+          return FixedFunctionOpenGlTexture.field_e;
         }
         if (!ModalDialog.field_x.a(false)) {
           return ModalDialog.field_x.b(2);

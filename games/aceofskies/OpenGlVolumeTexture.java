@@ -10,8 +10,8 @@ final class OpenGlVolumeTexture extends OpenGlTexture implements HardwareVolumeT
     private int field_k;
     static PcmSample field_o;
 
-    public final void a(byte param0) {
-        super.a(param0);
+    public final void bindTexture(byte param0) {
+        super.bindTexture(param0);
     }
 
     OpenGlVolumeTexture(HardwareOpenGlRenderer param0, TextureComponentLayout param1, int param2, int param3, int param4, byte[] param5) {
@@ -20,7 +20,7 @@ final class OpenGlVolumeTexture extends OpenGlTexture implements HardwareVolumeT
           this.field_m = param4;
           this.field_i = param3;
           this.field_k = param2;
-          this.field_g.a((HardwareTexture) (this), -9135);
+          this.field_g.setActiveTextureBinding((HardwareTexture) (this), -9135);
           jaggl.OpenGL.glPixelStorei(3317, 1);
           jaggl.OpenGL.glTexImage3Dub(this.field_e, 0, this.getGlInternalTextureFormat(false), this.field_k, this.field_i, this.field_m, 0, WeightedObjectCache.getGlPixelFormat(this.field_h, -29824), 5121, param5, 0);
           jaggl.OpenGL.glPixelStorei(3317, 4);
@@ -29,12 +29,12 @@ final class OpenGlVolumeTexture extends OpenGlTexture implements HardwareVolumeT
         }
     }
 
-    public final void a(ke param0, int param1) {
+    public final void setTextureFilter(TextureFilter param0, int param1) {
         try {
           if (param1 != -31662) {
             this.field_m = -6;
           }
-          super.a(param0, param1 ^ 0);
+          super.setTextureFilter(param0, param1 ^ 0);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "mh.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

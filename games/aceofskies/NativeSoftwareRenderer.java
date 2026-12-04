@@ -138,7 +138,7 @@ final class NativeSoftwareRenderer extends GraphicsRenderer implements NativeRes
 
     final RenderSprite createSprite(SpriteData data, boolean preferIndexed) {
         NativeSoftwareRenderSprite var3 = new NativeSoftwareRenderSprite(this, data.palette, data.indices, data.alpha, 0, data.width, data.width, data.height);
-        ((RenderSprite) ((Object) var3)).a(data.padLeft, data.padTop, data.padRight, data.padBottom);
+        ((RenderSprite) ((Object) var3)).setSpriteInsets(data.padLeft, data.padTop, data.padRight, data.padBottom);
         return (RenderSprite) ((Object) var3);
     }
 

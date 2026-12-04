@@ -90,7 +90,7 @@ abstract class FixedPointNoiseVolumeGenerator {
           FixedPointNoiseVolumeGenerator.buildFractalNoiseVolume(121, 109, 0.5157560110092163f, (NoisePlaneSampler) null, 51, 109, -0.17956805229187012f, 1.0828834772109985f, -1.4294534921646118f, 111, 0.21281719207763672f);
         }
         StripedProgressWidget.field_t = false;
-        oi.a(-1, 20665);
+        CommonUiArchiveAndFontState.a(-1, 20665);
         OpenGlEffectTextureData.field_c = DiskCacheWorker.field_h;
         ht.field_k = DiskCacheWorker.field_h;
     }
@@ -168,18 +168,18 @@ abstract class FixedPointNoiseVolumeGenerator {
                 int var27 = this.field_d[var24 + var13];
                 int var28 = this.field_d[var14 + var24];
                 int var25 = this.field_d[var23 + var13];
-                int var29 = mq.a((byte) -128, var5, var7, (int) this.field_d[var25 + var11], var6);
-                int var30 = mq.a((byte) -125, var20, var7, (int) this.field_d[var12 + var25], var6);
+                int var29 = RendererAuxiliaryCacheEntry.a((byte) -128, var5, var7, (int) this.field_d[var25 + var11], var6);
+                int var30 = RendererAuxiliaryCacheEntry.a((byte) -125, var20, var7, (int) this.field_d[var12 + var25], var6);
                 int var31 = var29 + (var17 * (-var29 + var30) >> 12);
-                int var29Lifetime1 = mq.a((byte) -84, var5, var7, (int) this.field_d[var26 + var11], var21);
-                int var30Lifetime1 = mq.a((byte) -109, var20, var7, (int) this.field_d[var26 + var12], var21);
+                int var29Lifetime1 = RendererAuxiliaryCacheEntry.a((byte) -84, var5, var7, (int) this.field_d[var26 + var11], var21);
+                int var30Lifetime1 = RendererAuxiliaryCacheEntry.a((byte) -109, var20, var7, (int) this.field_d[var26 + var12], var21);
                 int var32 = ((-var29Lifetime1 + var30Lifetime1) * var17 >> 12) + var29Lifetime1;
                 int var33 = var31 + (var18 * (var32 - var31) >> 12);
-                int var29Lifetime2 = mq.a((byte) 78, var5, var22, (int) this.field_d[var27 + var11], var6);
-                int var30Lifetime2 = mq.a((byte) -62, var20, var22, (int) this.field_d[var12 + var27], var6);
+                int var29Lifetime2 = RendererAuxiliaryCacheEntry.a((byte) 78, var5, var22, (int) this.field_d[var27 + var11], var6);
+                int var30Lifetime2 = RendererAuxiliaryCacheEntry.a((byte) -62, var20, var22, (int) this.field_d[var12 + var27], var6);
                 int var31Lifetime1 = var29Lifetime2 + ((var30Lifetime2 - var29Lifetime2) * var17 >> 12);
-                int var29Lifetime3 = mq.a((byte) 110, var5, var22, (int) this.field_d[var11 + var28], var21);
-                int var30Lifetime3 = mq.a((byte) 108, var20, var22, (int) this.field_d[var12 + var28], var21);
+                int var29Lifetime3 = RendererAuxiliaryCacheEntry.a((byte) 110, var5, var22, (int) this.field_d[var11 + var28], var21);
+                int var30Lifetime3 = RendererAuxiliaryCacheEntry.a((byte) 108, var20, var22, (int) this.field_d[var12 + var28], var21);
                 int var32Lifetime1 = ((var30Lifetime3 - var29Lifetime3) * var17 >> 12) + var29Lifetime3;
                 int var34 = var31Lifetime1 + (var18 * (var32Lifetime1 - var31Lifetime1) >> 12);
                 this.accumulateNoiseOctave(var38, var33 + (var19 * (-var33 + var34) >> 12), (byte) 119);

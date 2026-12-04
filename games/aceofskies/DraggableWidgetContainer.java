@@ -5,7 +5,7 @@ import java.util.*;
 
 final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     static String field_z;
-    static ca field_y;
+    static ArchiveLoadingProgress field_y;
     private int field_v;
     private int field_u;
     private int field_A;
@@ -217,7 +217,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         field_z = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, wu param7) {
+    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, ModelMeshGeometry param7) {
         int stackIn_14_0 = 0;
         int stackIn_17_1 = 0;
         int stackIn_25_0 = 0;
@@ -235,7 +235,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         int var33 = 0;
         int var40 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          wu var45 = param7;
+          ModelMeshGeometry var45 = param7;
           if (var45.field_x != null &&
             1 < var45.field_f) {
             byte[] var61 = var45.field_x;
@@ -249,7 +249,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           int[] var8 = var41;
           int[] var65 = new int[param7.field_q];
           int[] var63 = ArchiveProvider.field_b;
-          int[] var62 = ql.field_o;
+          int[] var62 = PerlinNoiseGenerator.field_o;
           int[] var64 = AccountRequestState.field_c;
           for (int var13 = 0; var13 < param7.field_q; var13++) {
             int var14 = param1 * var62[var13] + var63[var13] * param6 + var64[var13] * param4 >> 8;
@@ -278,7 +278,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           int var44 = 0;
           int var13Lifetime1 = var44;
           while (AircraftDefinition.field_k > var44) {
-            int var14Lifetime1 = jr.field_n[var44];
+            int var14Lifetime1 = QuickChatPhraseDefinition.field_n[var44];
             int var15Lifetime1 = param7.field_I[var14Lifetime1];
             int var16 = param7.field_t[var14Lifetime1];
             int var17 = param7.field_m[var14Lifetime1];

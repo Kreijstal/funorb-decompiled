@@ -4,14 +4,14 @@
 final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
     private boolean field_e;
     static int field_f;
-    private si field_i;
+    private OpenGlDisplayListBlock field_i;
     static double field_g;
     private boolean field_h;
     private LegacyOpenGlCubeTexture[] field_d;
 
-    final void bindEffectTexture(int param0, int param1, rt param2) {
+    final void bindEffectTexture(int param0, int param1, FixedFunctionOpenGlTexture param2) {
         try {
-          this.field_a.a(param2, 1);
+          this.field_a.bindTextureOnActiveStage(param2, 1);
           if (param1 != -1486691000) {
             AccountRegistrationPanel var5 = (AccountRegistrationPanel) null;
             OpenGlNormalCubeMapEffect.a((String) null, 16, (String) null, (String) null, (AccountRegistrationPanel) null, -73, false);
@@ -26,9 +26,9 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
         if (param0 != -65) {
           this.updateEffectParameters((byte) 58, 85, 122);
           if (this.field_h) {
-            this.field_a.a(false, 1);
-            this.field_a.a(this.field_d[param1 - 1], 1);
-            this.field_a.a(false, 0);
+            this.field_a.selectOpenGlTextureUnit(false, 1);
+            this.field_a.bindTextureOnActiveStage(this.field_d[param1 - 1], 1);
+            this.field_a.selectOpenGlTextureUnit(false, 0);
             return;
           }
           return;
@@ -36,9 +36,9 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
         if (!this.field_h) {
           return;
         }
-        this.field_a.a(false, 1);
-        this.field_a.a(this.field_d[param1 - 1], 1);
-        this.field_a.a(false, 0);
+        this.field_a.selectOpenGlTextureUnit(false, 1);
+        this.field_a.bindTextureOnActiveStage(this.field_d[param1 - 1], 1);
+        this.field_a.selectOpenGlTextureUnit(false, 0);
     }
 
     final static boolean a(String param0, int param1, String param2, String param3, AccountRegistrationPanel param4, int param5, boolean param6) {
@@ -59,7 +59,7 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
           OpenGlWaterReflectionEffect.field_h = param1;
           SpriteState.field_s = param6;
           ld.field_c = null;
-          rt.field_e = param3;
+          FixedFunctionOpenGlTexture.field_e = param3;
           BoundedRandomAccessFile.field_g = param0;
           ht.field_k = AccountCreationResultPanel.field_fb;
           nh.field_b = param2;
@@ -174,7 +174,7 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
     }
 
     final void refreshEffectState(int param0, boolean param1) {
-        this.field_a.a(8448, param0 ^ -30721, 7681);
+        this.field_a.setTextureCombineOperations(8448, param0 ^ -30721, 7681);
         if (param0 != 4096) {
           OpenGlNormalCubeMapEffect.c((byte) 102);
         }
@@ -187,7 +187,7 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
 
     final void enableEffect(boolean param0, boolean param1) {
         if (null == this.field_i) {
-          this.field_a.a(770, 34168, 0, (byte) 81);
+          this.field_a.setOpenGlAlphaCombineArgument(770, 34168, 0, (byte) 81);
           if (!param0) {
             return;
           }
@@ -195,7 +195,7 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
           return;
         }
         if (!param1) {
-          this.field_a.a(770, 34168, 0, (byte) 81);
+          this.field_a.setOpenGlAlphaCombineArgument(770, 34168, 0, (byte) 81);
           if (!param0) {
             return;
           }
@@ -203,11 +203,11 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
           return;
         }
         if (!this.field_e) {
-          this.field_a.a(false, 2);
-          this.field_a.a(this.field_a.field_Vb, 1);
-          this.field_a.a(false, 0);
+          this.field_a.selectOpenGlTextureUnit(false, 2);
+          this.field_a.bindTextureOnActiveStage(this.field_a.field_Vb, 1);
+          this.field_a.selectOpenGlTextureUnit(false, 0);
         }
-        this.field_i.a(-23085, '\0');
+        this.field_i.callDisplayList(-23085, '\0');
         this.field_h = true;
         if (!param0) {
           return;
@@ -217,9 +217,9 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
 
     private final void d(byte param0) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
-        this.field_i = new si(this.field_a, 2);
-        this.field_i.a((byte) 125, 0);
-        this.field_a.a(false, 1);
+        this.field_i = new OpenGlDisplayListBlock(this.field_a, 2);
+        this.field_i.beginDisplayList((byte) 125, 0);
+        this.field_a.selectOpenGlTextureUnit(false, 1);
         jaggl.OpenGL.glTexGeni(8192, 9472, 34065);
         jaggl.OpenGL.glTexGeni(8193, 9472, 34065);
         jaggl.OpenGL.glTexGeni(8194, 9472, 34065);
@@ -231,22 +231,22 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
         jaggl.OpenGL.glRotatef(22.5f, 1.0f, 0.0f, 0.0f);
         jaggl.OpenGL.glMatrixMode(5888);
         if (this.field_e) {
-          this.field_a.a(260, -26625, 7681);
-          this.field_a.a(5890, 770, 34176, 0);
-          this.field_a.a(770, 34167, 0, (byte) 75);
+          this.field_a.setTextureCombineOperations(260, -26625, 7681);
+          this.field_a.setOpenGlColorCombineArgument(5890, 770, 34176, 0);
+          this.field_a.setOpenGlAlphaCombineArgument(770, 34167, 0, (byte) 75);
         } else {
-          this.field_a.a(7681, -26625, 8448);
-          this.field_a.a(34168, 768, 34176, 0);
-          this.field_a.a(false, 2);
-          this.field_a.a(260, -26625, 7681);
-          this.field_a.a(34168, 768, param0 ^ -34233, 0);
-          this.field_a.a(34168, 770, 34176, 1);
-          this.field_a.a(770, 34167, 0, (byte) 107);
+          this.field_a.setTextureCombineOperations(7681, -26625, 8448);
+          this.field_a.setOpenGlColorCombineArgument(34168, 768, 34176, 0);
+          this.field_a.selectOpenGlTextureUnit(false, 2);
+          this.field_a.setTextureCombineOperations(260, -26625, 7681);
+          this.field_a.setOpenGlColorCombineArgument(34168, 768, param0 ^ -34233, 0);
+          this.field_a.setOpenGlColorCombineArgument(34168, 770, 34176, 1);
+          this.field_a.setOpenGlAlphaCombineArgument(770, 34167, 0, (byte) 107);
         }
-        this.field_a.a(false, 0);
-        this.field_i.b(false);
-        this.field_i.a((byte) 37, 1);
-        this.field_a.a(false, 1);
+        this.field_a.selectOpenGlTextureUnit(false, 0);
+        this.field_i.endDisplayList(false);
+        this.field_i.beginDisplayList((byte) 37, 1);
+        this.field_a.selectOpenGlTextureUnit(false, 1);
         jaggl.OpenGL.glDisable(3168);
         jaggl.OpenGL.glDisable(3169);
         jaggl.OpenGL.glDisable(3170);
@@ -257,26 +257,26 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
         }
         jaggl.OpenGL.glMatrixMode(5888);
         if (this.field_e) {
-          this.field_a.a(8448, -26625, 8448);
-          this.field_a.a(5890, 768, 34176, 0);
-          this.field_a.a(770, 5890, 0, (byte) 108);
+          this.field_a.setTextureCombineOperations(8448, -26625, 8448);
+          this.field_a.setOpenGlColorCombineArgument(5890, 768, 34176, 0);
+          this.field_a.setOpenGlAlphaCombineArgument(770, 5890, 0, (byte) 108);
         } else {
-          this.field_a.a(8448, -26625, 8448);
-          this.field_a.a(5890, 768, 34176, 0);
-          this.field_a.a(false, 2);
-          this.field_a.a(8448, param0 - 26568, 8448);
-          this.field_a.a(5890, 768, 34176, 0);
-          this.field_a.a(34168, 768, param0 + 34233, 1);
-          this.field_a.a(770, 5890, 0, (byte) 82);
+          this.field_a.setTextureCombineOperations(8448, -26625, 8448);
+          this.field_a.setOpenGlColorCombineArgument(5890, 768, 34176, 0);
+          this.field_a.selectOpenGlTextureUnit(false, 2);
+          this.field_a.setTextureCombineOperations(8448, param0 - 26568, 8448);
+          this.field_a.setOpenGlColorCombineArgument(5890, 768, 34176, 0);
+          this.field_a.setOpenGlColorCombineArgument(34168, 768, param0 + 34233, 1);
+          this.field_a.setOpenGlAlphaCombineArgument(770, 5890, 0, (byte) 82);
         }
-        this.field_a.a(false, 0);
-        this.field_i.b(false);
+        this.field_a.selectOpenGlTextureUnit(false, 0);
+        this.field_i.endDisplayList(false);
     }
 
     final void disableEffect(byte param0) {
         if (!this.field_h) {
-          this.field_a.a(770, 5890, 0, (byte) 94);
-          this.field_a.a(8448, -26625, 8448);
+          this.field_a.setOpenGlAlphaCombineArgument(770, 5890, 0, (byte) 94);
+          this.field_a.setTextureCombineOperations(8448, -26625, 8448);
           if (param0 <= 5) {
             OpenGlNormalCubeMapEffect.c((byte) 80);
             return;
@@ -284,27 +284,27 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
           return;
         }
         if (!this.field_e) {
-          this.field_a.a(false, 2);
-          this.field_a.a((rt) null, 1);
+          this.field_a.selectOpenGlTextureUnit(false, 2);
+          this.field_a.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
         } else {
-          this.field_a.a(false, 1);
-          this.field_a.a((rt) null, 1);
-          this.field_a.a(false, 0);
-          this.field_i.a(-23085, '\001');
+          this.field_a.selectOpenGlTextureUnit(false, 1);
+          this.field_a.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
+          this.field_a.selectOpenGlTextureUnit(false, 0);
+          this.field_i.callDisplayList(-23085, '\001');
           this.field_h = false;
-          this.field_a.a(8448, -26625, 8448);
+          this.field_a.setTextureCombineOperations(8448, -26625, 8448);
           if (param0 <= 5) {
             OpenGlNormalCubeMapEffect.c((byte) 80);
             return;
           }
           return;
         }
-        this.field_a.a(false, 1);
-        this.field_a.a((rt) null, 1);
-        this.field_a.a(false, 0);
-        this.field_i.a(-23085, '\001');
+        this.field_a.selectOpenGlTextureUnit(false, 1);
+        this.field_a.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
+        this.field_a.selectOpenGlTextureUnit(false, 0);
+        this.field_i.callDisplayList(-23085, '\001');
         this.field_h = false;
-        this.field_a.a(8448, -26625, 8448);
+        this.field_a.setTextureCombineOperations(8448, -26625, 8448);
         if (param0 > 5) {
           return;
         }

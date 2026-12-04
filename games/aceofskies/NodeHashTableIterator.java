@@ -114,7 +114,7 @@ final class NodeHashTableIterator implements Iterator {
           RendererManager.bulletSpriteData = SpriteData.loadFirstFrame(gameSpriteArchive, "aceofskies", "bullet");
           tq.smokeSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "smoke");
           ud.explosionSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "explosion");
-          gn.scorchSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "scorch");
+          ScorchSpriteDataState.scorchSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "scorch");
           BoundedRandomAccessFile.titleImageData = SpriteData.loadFirstFrame(gameSpriteArchive, "", "titleimage");
           ArchiveIndex.gaugeSpriteData = new SpriteData[3][];
           ArchiveIndex.gaugeSpriteData[0] = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "oilgauge");
@@ -126,20 +126,20 @@ final class NodeHashTableIterator implements Iterator {
           OpenGlTextureCache.counterPanelSpriteData[0] = SpriteData.loadFirstFrame(gameSpriteArchive, "aceofskies", "scorecounter");
           OpenGlTextureCache.counterPanelSpriteData[1] = SpriteData.loadFirstFrame(gameSpriteArchive, "aceofskies", "multiplier");
           ValidationStatusWidget.scoreDigitSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "scorenumbers");
-          hq.levelRingSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "levelring");
-          qa.keySpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "keys");
+          LevelRingSpriteDataState.levelRingSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "levelring");
+          KeyboardIconAndPasswordTextState.keySpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "keys");
           CipherPacketBuffer.fontSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "fontalpha");
           AlphaWidgetContainer.gameFontMetrics = tg.a(fontMetricsArchive, 8191, "", "font");
           LegacyOpenGlCubeTexture.bigFontSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "bigfontalpha");
           kn.bigFontMetrics = tg.a(fontMetricsArchive, 8191, "", "bigfont");
-          nc.titleFontSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "titlefontalpha");
+          TitleFontSpriteDataState.titleFontSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "titlefontalpha");
           ImageProducerRasterBuffer.titleFontMetrics = tg.a(fontMetricsArchive, 8191, "", "titlefont");
           ModalDialogHost.woodenTileSpriteData = SpriteData.loadFirstFrame(gameSpriteArchive, "", "woodentile");
           LoginIdentifierKind.brassFrameSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "brassframe");
           vl.brassButtonSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "brassbutton");
           qk.brassSliderSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "brassslider");
           SeededGradientNoiseSampler.powerchuteSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "powerchutes");
-          nu.powerIconSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "powericons");
+          PowerIconSpriteDataState.powerIconSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "powericons");
           tt.powerBulbSpriteData = new SpriteData[2];
           tt.powerBulbSpriteData[0] = SpriteData.loadFirstFrame(gameSpriteArchive, "aceofskies", "glassbulb");
           tt.powerBulbSpriteData[1] = SpriteData.loadFirstFrame(gameSpriteArchive, "aceofskies", "bulblight");
@@ -205,7 +205,7 @@ final class NodeHashTableIterator implements Iterator {
     final static DefaultTextWidgetRenderer a(byte param0) {
         int var1 = 33 / ((14 - param0) / 58);
         if (OpenGlAnimatedDepthTextureEffect.field_j == null) {
-          OpenGlAnimatedDepthTextureEffect.field_j = new DefaultTextWidgetRenderer(oi.field_c, 20, 0, 0, 0, 11579568, -1, 0, 0, oi.field_c.maxAscent, -1, 2147483647, true);
+          OpenGlAnimatedDepthTextureEffect.field_j = new DefaultTextWidgetRenderer(CommonUiArchiveAndFontState.field_c, 20, 0, 0, 0, 11579568, -1, 0, 0, CommonUiArchiveAndFontState.field_c.maxAscent, -1, 2147483647, true);
         }
         return OpenGlAnimatedDepthTextureEffect.field_j;
     }

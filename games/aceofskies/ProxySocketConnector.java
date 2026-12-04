@@ -243,13 +243,13 @@ final class ProxySocketConnector extends SocketConnector {
 
     final static ResourceArchive a(int param0, byte param1) {
         int var2 = -125 % ((34 - param1) / 51);
-        if (null != iq.field_h) {
-          return iq.field_h;
+        if (null != IntegerPayloadNode.field_h) {
+          return IntegerPayloadNode.field_h;
         }
         if (param0 != -1) {
           return IterableNodeHashTable.a(true, false, true, (byte) -65, 1, param0);
         }
-        return iq.field_h;
+        return IntegerPayloadNode.field_h;
     }
 
     static {

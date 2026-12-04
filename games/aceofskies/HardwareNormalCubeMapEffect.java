@@ -63,9 +63,9 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
               }
             }
             this.field_h = new HardwareCubeTexture[3];
-            this.field_h[0] = this.field_b.a(64, -118, false, var27);
-            this.field_h[1] = this.field_b.a(64, 80, false, var28);
-            this.field_h[2] = this.field_b.a(64, -69, false, var29);
+            this.field_h[0] = this.field_b.createCubeTextureFromFaces(64, -118, false, var27);
+            this.field_h[1] = this.field_b.createCubeTextureFromFaces(64, 80, false, var28);
+            this.field_h[2] = this.field_b.createCubeTextureFromFaces(64, -69, false, var29);
             return;
           }
           return;
@@ -90,30 +90,30 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
           this.bindEffectTexture(-6, -33, (HardwareTexture) null);
         }
         if (null == this.field_h) {
-          this.field_b.a(SoftwareDepthBuffer.field_b, 0, 0);
+          this.field_b.setTextureAlphaSource(SoftwareDepthBuffer.field_b, 0, 0);
         } else if (!param0) {
-          this.field_b.a(SoftwareDepthBuffer.field_b, 0, 0);
+          this.field_b.setTextureAlphaSource(SoftwareDepthBuffer.field_b, 0, 0);
         } else {
-          this.field_b.a(1, (byte) 78);
+          this.field_b.setActiveTextureStage(1, (byte) 78);
           this.field_b.setTextureCoordinateGeneration(ResizableModalDialog.field_A, false);
-          AffineTransform3D var6 = this.field_b.d(12343);
+          AffineTransform3D var6 = this.field_b.getTextureTransformForActiveStage(12343);
           var6.setXRotationAndScale(1024, 1);
-          this.field_b.setActiveTextureTransformMode(qn.field_a, (byte) -127);
+          this.field_b.setActiveTextureTransformMode(GameAudioAndLoadingImageState.field_a, (byte) -127);
           if (this.field_i) {
-            this.field_b.a(OpenGlEnvironmentWaterEffect.field_j, true, Bzip2State.field_C);
-            this.field_b.a(true, 0, true, CipherPacketBuffer.field_p, false);
-            this.field_b.a(SoftwareDepthBuffer.field_b, 0, 0);
+            this.field_b.setActiveTextureCombineOperations(OpenGlEnvironmentWaterEffect.field_j, true, Bzip2State.field_C);
+            this.field_b.setTextureColorArgument(true, 0, true, CipherPacketBuffer.field_p, false);
+            this.field_b.setTextureAlphaSource(SoftwareDepthBuffer.field_b, 0, 0);
           } else {
-            this.field_b.a(Bzip2State.field_C, true, ru.field_a);
-            this.field_b.a((byte) 119, 0, ArchiveNetworkClient.field_i);
-            this.field_b.a(2, (byte) 79);
-            this.field_b.a(OpenGlEnvironmentWaterEffect.field_j, true, Bzip2State.field_C);
-            this.field_b.a((byte) 120, 0, ArchiveNetworkClient.field_i);
-            this.field_b.a(true, 1, true, ArchiveNetworkClient.field_i, false);
-            this.field_b.a(SoftwareDepthBuffer.field_b, 0, 0);
-            this.field_b.a(this.field_b.field_Kb, -9135);
+            this.field_b.setActiveTextureCombineOperations(Bzip2State.field_C, true, ru.field_a);
+            this.field_b.setTextureColorSource((byte) 119, 0, ArchiveNetworkClient.field_i);
+            this.field_b.setActiveTextureStage(2, (byte) 79);
+            this.field_b.setActiveTextureCombineOperations(OpenGlEnvironmentWaterEffect.field_j, true, Bzip2State.field_C);
+            this.field_b.setTextureColorSource((byte) 120, 0, ArchiveNetworkClient.field_i);
+            this.field_b.setTextureColorArgument(true, 1, true, ArchiveNetworkClient.field_i, false);
+            this.field_b.setTextureAlphaSource(SoftwareDepthBuffer.field_b, 0, 0);
+            this.field_b.setActiveTextureBinding(this.field_b.field_Kb, -9135);
           }
-          this.field_b.a(0, (byte) 40);
+          this.field_b.setActiveTextureStage(0, (byte) 40);
           this.field_f = true;
         }
     }
@@ -126,7 +126,7 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
 
     final void bindEffectTexture(int param0, int param1, HardwareTexture param2) {
         try {
-          this.field_b.a(param2, -9135);
+          this.field_b.setActiveTextureBinding(param2, -9135);
           this.field_b.setTextureCombineMode(param0, false);
           if (param1 <= 66) {
             this.field_h = (HardwareCubeTexture[]) null;
@@ -190,7 +190,7 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
     }
 
     final void refreshEffectState(boolean param0, boolean param1) {
-        this.field_b.a(ru.field_a, true, Bzip2State.field_C);
+        this.field_b.setActiveTextureCombineOperations(ru.field_a, true, Bzip2State.field_C);
         if (param0) {
           this.disableEffect(false);
         }
@@ -217,10 +217,10 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
               return;
             }
             try {
-              if (null == qn.field_d) {
-                qn.field_d = OpenGlFoamWaterReflectionEffect.field_f.createImage(304, 34);
+              if (null == GameAudioAndLoadingImageState.field_d) {
+                GameAudioAndLoadingImageState.field_d = OpenGlFoamWaterReflectionEffect.field_f.createImage(304, 34);
               }
-              java.awt.Graphics var10 = qn.field_d.getGraphics();
+              java.awt.Graphics var10 = GameAudioAndLoadingImageState.field_d.getGraphics();
               var10.setColor(param1);
               var10.drawRect(0, 0, 303, 33);
               var10.fillRect(2, 2, 3 * param3, 30);
@@ -230,7 +230,7 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
               var10.setFont(OpenGlRendererShader.field_b);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param0, (304 - param0.length() * 6) / 2, 22);
-              var9.drawImage(qn.field_d, td.field_b / 2 - 152, -18 + ArchiveIndex.field_h / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(GameAudioAndLoadingImageState.field_d, td.field_b / 2 - 152, -18 + ArchiveIndex.field_h / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               Exception var6 = (Exception) (Object) decompiledCaughtException;
@@ -280,30 +280,30 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
     final void disableEffect(boolean param0) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (!this.field_f) {
-          this.field_b.a(CipherPacketBuffer.field_p, 0, 0);
+          this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
         } else {
-          this.field_b.a(1, (byte) 45);
-          this.field_b.a((HardwareTexture) null, -9135);
+          this.field_b.setActiveTextureStage(1, (byte) 45);
+          this.field_b.setActiveTextureBinding((HardwareTexture) null, -9135);
           this.field_b.setTextureCoordinateGeneration(b.field_b, false);
           this.field_b.resetActiveTextureTransform(-21041);
           if (this.field_i) {
-            this.field_b.a(ru.field_a, true, ru.field_a);
-            this.field_b.a((byte) 118, 0, CipherPacketBuffer.field_p);
-            this.field_b.a(CipherPacketBuffer.field_p, 0, 0);
+            this.field_b.setActiveTextureCombineOperations(ru.field_a, true, ru.field_a);
+            this.field_b.setTextureColorSource((byte) 118, 0, CipherPacketBuffer.field_p);
+            this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
           } else {
-            this.field_b.a(ru.field_a, param0, ru.field_a);
-            this.field_b.a((byte) 121, 0, CipherPacketBuffer.field_p);
-            this.field_b.a(2, (byte) 26);
-            this.field_b.a(ru.field_a, true, ru.field_a);
-            this.field_b.a((byte) 122, 0, CipherPacketBuffer.field_p);
-            this.field_b.a((byte) 121, 1, ArchiveNetworkClient.field_i);
-            this.field_b.a(CipherPacketBuffer.field_p, 0, 0);
-            this.field_b.a((HardwareTexture) null, -9135);
+            this.field_b.setActiveTextureCombineOperations(ru.field_a, param0, ru.field_a);
+            this.field_b.setTextureColorSource((byte) 121, 0, CipherPacketBuffer.field_p);
+            this.field_b.setActiveTextureStage(2, (byte) 26);
+            this.field_b.setActiveTextureCombineOperations(ru.field_a, true, ru.field_a);
+            this.field_b.setTextureColorSource((byte) 122, 0, CipherPacketBuffer.field_p);
+            this.field_b.setTextureColorSource((byte) 121, 1, ArchiveNetworkClient.field_i);
+            this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
+            this.field_b.setActiveTextureBinding((HardwareTexture) null, -9135);
           }
-          this.field_b.a(0, (byte) 103);
+          this.field_b.setActiveTextureStage(0, (byte) 103);
           this.field_f = false;
         }
-        this.field_b.a(ru.field_a, param0, ru.field_a);
+        this.field_b.setActiveTextureCombineOperations(ru.field_a, param0, ru.field_a);
     }
 
     final void updateEffectParameters(int param0, int param1, int param2) {
@@ -311,16 +311,16 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
           HardwareNormalCubeMapEffect.f(-93);
         }
         if (this.field_f) {
-          this.field_b.a(1, (byte) 101);
-          this.field_b.a(this.field_h[param1 - 1], -9135);
-          this.field_b.a(0, (byte) 104);
+          this.field_b.setActiveTextureStage(1, (byte) 101);
+          this.field_b.setActiveTextureBinding(this.field_h[param1 - 1], -9135);
+          this.field_b.setActiveTextureStage(0, (byte) 104);
         }
     }
 
     final static void setAppletStartupMarker(int param0, java.applet.Applet param1) {
         String stackIn_6_2 = null;
         try {
-          jr.field_u = true;
+          QuickChatPhraseDefinition.field_u = true;
           String var2 = "tuhstatbut";
           String var3 = "rvnadlm";
           long var4 = -1L;

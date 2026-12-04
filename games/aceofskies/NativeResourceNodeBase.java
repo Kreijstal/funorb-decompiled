@@ -19,15 +19,15 @@ abstract class NativeResourceNodeBase extends DualLinkNode {
         if (param0 != -14598) {
           return;
         }
-        if (32 >= gn.field_a) {
-          rt.b(0, (byte) 28);
+        if (32 >= ScorchSpriteDataState.field_a) {
+          FixedFunctionOpenGlTexture.setSoundEffectVolume(0, (byte) 28);
           return;
         }
-        int var1 = gn.field_a % 32;
+        int var1 = ScorchSpriteDataState.field_a % 32;
         if (var1 == 0) {
           var1 = 32;
         }
-        rt.b(-var1 + gn.field_a, (byte) -127);
+        FixedFunctionOpenGlTexture.setSoundEffectVolume(-var1 + ScorchSpriteDataState.field_a, (byte) -127);
     }
 
     static {

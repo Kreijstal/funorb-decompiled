@@ -9,7 +9,7 @@ final class OpenGlAnimatedTextureProgramEffect extends OpenGlMaterialEffect {
     private float field_d;
     static int[] menuTop;
     static String field_g;
-    private si field_l;
+    private OpenGlDisplayListBlock field_l;
     private uf field_i;
 
     public static void resetStaticState(int param0) {
@@ -27,20 +27,20 @@ final class OpenGlAnimatedTextureProgramEffect extends OpenGlMaterialEffect {
         if (null == this.field_l) {
           return;
         }
-        this.field_l.a(-23085, '\001');
-        this.field_a.a(false, 1);
-        this.field_a.a((rt) null, 1);
+        this.field_l.callDisplayList(-23085, '\001');
+        this.field_a.selectOpenGlTextureUnit(false, 1);
+        this.field_a.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
         if (param0 > 5) {
-          this.field_a.a(false, 0);
+          this.field_a.selectOpenGlTextureUnit(false, 0);
           return;
         }
         field_g = (String) null;
-        this.field_a.a(false, 0);
+        this.field_a.selectOpenGlTextureUnit(false, 0);
     }
 
-    final void bindEffectTexture(int param0, int param1, rt param2) {
+    final void bindEffectTexture(int param0, int param1, FixedFunctionOpenGlTexture param2) {
         try {
-          this.field_a.a(param2, 1);
+          this.field_a.bindTextureOnActiveStage(param2, 1);
           this.field_a.a(param0, (byte) -39);
           if (param1 != -1486691000) {
             menuTop = (int[]) null;
@@ -55,17 +55,17 @@ final class OpenGlAnimatedTextureProgramEffect extends OpenGlMaterialEffect {
         if (null == this.field_l) {
           return;
         }
-        this.field_a.a(false, 1);
+        this.field_a.selectOpenGlTextureUnit(false, 1);
         if ((param1 & 128) == 0) {
           if ((param2 & 1) == 1) {
             if (!this.field_h.field_d) {
               int var4 = 16 * (this.field_a.field_hb % 4000) / 4000;
-              this.field_a.a(this.field_h.field_h[var4], param0 + 66);
+              this.field_a.bindTextureOnActiveStage(this.field_h.field_h[var4], param0 + 66);
               jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 65, 0.0f, 0.0f, 0.0f, 1.0f);
               if (param0 != -65) {
                 this.field_j = 19;
               }
-              this.field_a.a(false, 0);
+              this.field_a.selectOpenGlTextureUnit(false, 0);
               if (0 != (64 & param1)) {
                 jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 66, 1.0f, 1.0f, 1.0f, 1.0f);
               } else {
@@ -84,10 +84,10 @@ final class OpenGlAnimatedTextureProgramEffect extends OpenGlMaterialEffect {
               }
               return;
             }
-            this.field_a.a(this.field_h.field_j, 1);
+            this.field_a.bindTextureOnActiveStage(this.field_h.field_j, 1);
             jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 65, this.field_d, 0.0f, 0.0f, 1.0f);
             if (param0 == -65) {
-              this.field_a.a(false, 0);
+              this.field_a.selectOpenGlTextureUnit(false, 0);
               if (0 != (64 & param1)) {
                 jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 66, 1.0f, 1.0f, 1.0f, 1.0f);
                 int var4Lifetime2 = param1 & 3;
@@ -106,7 +106,7 @@ final class OpenGlAnimatedTextureProgramEffect extends OpenGlMaterialEffect {
               jaggl.OpenGL.glProgramLocalParameter4fvARB(34336, 66, st.field_a, 0);
             } else {
               this.field_j = 19;
-              this.field_a.a(false, 0);
+              this.field_a.selectOpenGlTextureUnit(false, 0);
               if (0 != (64 & param1)) {
                 jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 66, 1.0f, 1.0f, 1.0f, 1.0f);
               } else {
@@ -127,18 +127,18 @@ final class OpenGlAnimatedTextureProgramEffect extends OpenGlMaterialEffect {
             return;
           }
           if (!this.field_h.field_d) {
-            this.field_a.a(this.field_h.field_h[0], 1);
+            this.field_a.bindTextureOnActiveStage(this.field_h.field_h[0], 1);
           } else {
-            this.field_a.a(this.field_h.field_j, 1);
+            this.field_a.bindTextureOnActiveStage(this.field_h.field_j, 1);
           }
           jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 65, 0.0f, 0.0f, 0.0f, 1.0f);
         } else {
-          this.field_a.a((rt) null, 1);
+          this.field_a.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
         }
         if (param0 != -65) {
           this.field_j = 19;
         }
-        this.field_a.a(false, 0);
+        this.field_a.selectOpenGlTextureUnit(false, 0);
         if (0 != (64 & param1)) {
           jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 66, 1.0f, 1.0f, 1.0f, 1.0f);
         } else {
@@ -223,12 +223,12 @@ final class OpenGlAnimatedTextureProgramEffect extends OpenGlMaterialEffect {
         if (null == this.field_l) {
           return;
         }
-        this.field_l.a(-23085, '\0');
-        this.field_a.a(param0, 1);
+        this.field_l.callDisplayList(-23085, '\0');
+        this.field_a.selectOpenGlTextureUnit(param0, 1);
         jaggl.OpenGL.glMatrixMode(5890);
-        jaggl.OpenGL.glLoadMatrixf(this.field_a.field_H.b(126), 0);
+        jaggl.OpenGL.glLoadMatrixf(this.field_a.field_H.writeAffineMatrix(126), 0);
         jaggl.OpenGL.glMatrixMode(5888);
-        this.field_a.a(false, 0);
+        this.field_a.selectOpenGlTextureUnit(false, 0);
         if (this.field_a.field_hb == this.field_j) {
         } else {
           int var3 = this.field_a.field_hb % 5000 * 128 / 5000;
@@ -251,37 +251,37 @@ final class OpenGlAnimatedTextureProgramEffect extends OpenGlMaterialEffect {
     }
 
     private final void a(boolean param0) {
-        this.field_l = new si(this.field_a, 2);
-        this.field_l.a((byte) 111, 0);
-        this.field_a.a(!param0 ? true : false, 1);
-        this.field_a.c(2, -16777216);
-        this.field_a.a(260, -26625, 7681);
-        this.field_a.a(770, 34166, 0, (byte) 115);
-        this.field_a.a(false, 0);
+        this.field_l = new OpenGlDisplayListBlock(this.field_a, 2);
+        this.field_l.beginDisplayList((byte) 111, 0);
+        this.field_a.selectOpenGlTextureUnit(!param0 ? true : false, 1);
+        this.field_a.setTextureEnvironmentArgb(2, -16777216);
+        this.field_a.setTextureCombineOperations(260, -26625, 7681);
+        this.field_a.setOpenGlAlphaCombineArgument(770, 34166, 0, (byte) 115);
+        this.field_a.selectOpenGlTextureUnit(false, 0);
         jaggl.OpenGL.glBindProgramARB(34336, this.field_i.field_a);
         jaggl.OpenGL.glEnable(34336);
-        this.field_l.b(false);
-        this.field_l.a((byte) -121, 1);
-        this.field_a.a(false, 1);
+        this.field_l.endDisplayList(false);
+        this.field_l.beginDisplayList((byte) -121, 1);
+        this.field_a.selectOpenGlTextureUnit(false, 1);
         jaggl.OpenGL.glMatrixMode(5890);
         jaggl.OpenGL.glLoadIdentity();
         jaggl.OpenGL.glMatrixMode(5888);
         this.field_a.a(0, (byte) -39);
-        this.field_a.a(770, 5890, 0, (byte) 88);
-        this.field_a.a(false, 0);
+        this.field_a.setOpenGlAlphaCombineArgument(770, 5890, 0, (byte) 88);
+        this.field_a.selectOpenGlTextureUnit(false, 0);
         jaggl.OpenGL.glBindProgramARB(34336, 0);
         if (!param0) {
-          rt var3 = (rt) null;
-          this.bindEffectTexture(114, 52, (rt) null);
+          FixedFunctionOpenGlTexture var3 = (FixedFunctionOpenGlTexture) null;
+          this.bindEffectTexture(114, 52, (FixedFunctionOpenGlTexture) null);
         } else {
           jaggl.OpenGL.glDisable(34336);
           jaggl.OpenGL.glDisable(34820);
-          this.field_l.b(false);
+          this.field_l.endDisplayList(false);
           return;
         }
         jaggl.OpenGL.glDisable(34336);
         jaggl.OpenGL.glDisable(34820);
-        this.field_l.b(false);
+        this.field_l.endDisplayList(false);
     }
 
     static {

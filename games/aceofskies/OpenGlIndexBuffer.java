@@ -49,11 +49,11 @@ final class OpenGlIndexBuffer extends OpenGlBuffer implements HardwareIndexBuffe
         }
     }
 
-    public final void a(int param0, int param1) {
-        super.a(param0, param1 * this.field_s.field_c);
+    public final void ensureBufferCapacity(int param0, int param1) {
+        super.ensureBufferCapacity(param0, param1 * this.field_s.field_c);
     }
 
-    public final boolean a(byte param0) {
+    public final boolean unlockIndexBuffer(byte param0) {
         int var2 = 16 / ((param0 + 61) / 59);
         return super.finishBufferWrite(this.field_a.field_Qc, (byte) -115);
     }
@@ -140,9 +140,9 @@ final class OpenGlIndexBuffer extends OpenGlBuffer implements HardwareIndexBuffe
         }
     }
 
-    public final jaclib.memory.Buffer a(boolean param0, int param1) {
+    public final jaclib.memory.Buffer lockIndexBuffer(boolean param0, int param1) {
         if (param1 != 32570) {
-          this.a((byte) -43);
+          this.unlockIndexBuffer((byte) -43);
         }
         return super.mapBufferForWrite(this.field_a.field_Qc, param0, -10386);
     }

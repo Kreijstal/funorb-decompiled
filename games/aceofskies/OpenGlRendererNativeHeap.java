@@ -45,7 +45,7 @@ final class OpenGlRendererNativeHeap extends GraphicsMemoryHeap {
           if (SectorCacheStore.field_c < 20) {
             return true;
           }
-          if (!jr.a((byte) 32)) {
+          if (!QuickChatPhraseDefinition.a((byte) 32)) {
             return true;
           }
           if (ArchiveNetworkClient.field_c <= 0) {
@@ -59,7 +59,7 @@ final class OpenGlRendererNativeHeap extends GraphicsMemoryHeap {
         if (SectorCacheStore.field_c < 20) {
           return true;
         }
-        if (!jr.a((byte) 32)) {
+        if (!QuickChatPhraseDefinition.a((byte) 32)) {
           return true;
         }
         if (ArchiveNetworkClient.field_c <= 0) {

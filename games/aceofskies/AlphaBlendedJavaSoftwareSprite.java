@@ -8,7 +8,7 @@ final class AlphaBlendedJavaSoftwareSprite extends JavaSoftwareRenderSprite {
         int var22Lifetime2;
         int var23Lifetime1;
         int var24Lifetime1;
-        if (this.field_D.h()) {
+        if (this.field_D.isSoftwareRasterUnavailable()) {
           throw new IllegalStateException();
         }
         int var6 = this.field_D.field_f;
@@ -396,7 +396,7 @@ final class AlphaBlendedJavaSoftwareSprite extends JavaSoftwareRenderSprite {
         int var29Lifetime2;
         int var30Lifetime1;
         int var31Lifetime1;
-        if (this.field_D.h()) {
+        if (this.field_D.isSoftwareRasterUnavailable()) {
           throw new IllegalStateException();
         }
         boolean decompiledFrameRemainder0 = true;
@@ -803,7 +803,7 @@ final class AlphaBlendedJavaSoftwareSprite extends JavaSoftwareRenderSprite {
         this.field_E = param1;
     }
 
-    final void b(int param0, int param1) {
+    final void rasterizeAffineSprite(int param0, int param1) {
         int var4;
         int var5;
         int var6;

@@ -380,7 +380,7 @@ final class Aircraft extends FlightBody {
           int var21_int = -4 / ((46 - param10) / 53);
           ViewportSizingController.configureMenuEntryFrames(119, param17, param4, param16, param13, param0);
           HighscoreQuery.a(param11, 25345, param3, param19);
-          ql.a(param12, 2048, param14, param1);
+          PerlinNoiseGenerator.a(param12, 2048, param14, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

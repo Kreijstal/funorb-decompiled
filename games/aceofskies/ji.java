@@ -19,15 +19,15 @@ final class ji {
           if (param2 != 37) {
             return;
           }
-          if (ms.field_d != param1) {
+          if (IndexBufferBinding.field_d != param1) {
             NetworkGameClient.field_v = new int[param1];
             for (int var3_int = 0; param1 > var3_int; var3_int++) {
               NetworkGameClient.field_v[var3_int] = (var3_int << 12) / param1;
             }
-            ms.field_d = param1;
+            IndexBufferBinding.field_d = param1;
           }
           if (IndexedSpriteState.field_f != param0) {
-            if (ms.field_d != param0) {
+            if (IndexBufferBinding.field_d != param0) {
               OpenGlAssemblyProgram.field_c = new int[param0];
               int var5 = 0;
               int var3_intLifetime1 = var5;

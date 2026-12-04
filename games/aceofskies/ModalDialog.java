@@ -6,7 +6,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     private int field_t;
     boolean field_z;
     static AircraftDefinition field_y;
-    static ej field_v;
+    static QuickChatParameterType field_v;
     static String field_w;
     static id field_x;
 
@@ -21,7 +21,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     final void setCenteredSize(int param0, byte param1, int param2) {
-        this.setBounds(param2, fj.field_c - param0 >> 1, nc.field_d - param2 >> 1, param0, (byte) 124);
+        this.setBounds(param2, fj.field_c - param0 >> 1, TitleFontSpriteDataState.field_d - param2 >> 1, param0, (byte) 124);
         if (param1 != 29) {
           this.drawDialogBackground(true, 82, -19);
         }
@@ -72,7 +72,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {
-        super(fj.field_c - param1 >> 1, nc.field_d - param2 >> 1, param1, param2, (WidgetRenderer) null);
+        super(fj.field_c - param1 >> 1, TitleFontSpriteDataState.field_d - param2 >> 1, param1, param2, (WidgetRenderer) null);
         try {
           this.field_t = 0;
           this.field_u = param0;
@@ -115,6 +115,6 @@ abstract class ModalDialog extends DequeWidgetContainer {
 
     static {
         field_y = new AircraftDefinition(1.6, 5, 10, 100, 5, 5.0, 7.0, 32, 1);
-        field_v = new ej(0, 2, 2, 1);
+        field_v = new QuickChatParameterType(0, 2, 2, 1);
     }
 }

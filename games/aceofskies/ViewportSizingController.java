@@ -238,7 +238,7 @@ final class ViewportSizingController {
             field_g = (String) null;
           }
           OpenGlTextureCombineMode.field_c = param3;
-          ej.field_a = param2;
+          QuickChatParameterType.field_a = param2;
           TextLayout.field_a = param5;
           HardwareAnimatedVolumeEffect.field_g = param1;
           ud.field_g = param4;
@@ -250,7 +250,7 @@ final class ViewportSizingController {
     final boolean canUseAdaptiveSize(boolean param0) {
         if (param0) {
           this.field_u = -43;
-          if (this.field_s > ki.field_g) {
+          if (this.field_s > NameBasedLoginCredentials.field_g) {
             return false;
           }
           if (qr.field_a > 0) {
@@ -258,7 +258,7 @@ final class ViewportSizingController {
           }
           return false;
         }
-        if (this.field_s > ki.field_g) {
+        if (this.field_s > NameBasedLoginCredentials.field_g) {
           return false;
         }
         if (qr.field_a > 0) {
@@ -281,7 +281,7 @@ final class ViewportSizingController {
                 return;
               }
               this.field_j = this.field_f;
-              if (ki.field_g < this.field_s) {
+              if (NameBasedLoginCredentials.field_g < this.field_s) {
                 this.field_b = false;
               } else {
                 this.applyAdaptiveSize((byte) -122);
@@ -308,7 +308,7 @@ final class ViewportSizingController {
               return;
             }
             this.field_j = this.field_f;
-            if (ki.field_g < this.field_s) {
+            if (NameBasedLoginCredentials.field_g < this.field_s) {
               this.field_b = false;
             } else {
               this.applyAdaptiveSize((byte) -122);
@@ -329,7 +329,7 @@ final class ViewportSizingController {
               return;
             }
             this.field_j = this.field_f;
-            if (ki.field_g < this.field_s) {
+            if (NameBasedLoginCredentials.field_g < this.field_s) {
               this.field_b = false;
             } else {
               this.applyAdaptiveSize((byte) -122);
@@ -349,7 +349,7 @@ final class ViewportSizingController {
               return;
             }
             this.field_j = this.field_f;
-            if (ki.field_g < this.field_s) {
+            if (NameBasedLoginCredentials.field_g < this.field_s) {
               this.field_b = false;
             } else {
               this.applyAdaptiveSize((byte) -122);

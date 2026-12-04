@@ -3,7 +3,7 @@
  */
 class FlightBody {
     Vector2 position;
-    static ej field_c;
+    static QuickChatParameterType field_c;
     double heading;
     int headingOffset;
     double speed;
@@ -149,7 +149,7 @@ class FlightBody {
 
     final void turn(double angleDelta, byte obfuscationGuard) {
         if (obfuscationGuard != 25) {
-          field_c = (ej) null;
+          field_c = (QuickChatParameterType) null;
         }
         this.heading = this.heading + angleDelta;
         if (this.heading < 0.0) {
@@ -258,6 +258,6 @@ class FlightBody {
     }
 
     static {
-        field_c = new ej(1, 2, 2, 0);
+        field_c = new QuickChatParameterType(1, 2, 2, 0);
     }
 }

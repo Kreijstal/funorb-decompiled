@@ -4,7 +4,7 @@
 abstract class ArchiveRequest extends DualLinkNode {
     static String field_o;
     boolean field_t;
-    static sa field_n;
+    static ClientWidgetTheme field_n;
     volatile boolean field_p;
     static int field_r;
     boolean field_q;

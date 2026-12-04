@@ -43,16 +43,16 @@ abstract class ka {
         RuntimeException var2 = null;
         int var7 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          if (ca.field_f != ArchiveSourceManager.field_e) {
+          if (ArchiveLoadingProgress.field_f != ArchiveSourceManager.field_e) {
             return false;
           }
           if (param0 <= 75) {
             field_a = (Sprite[]) null;
           }
           var2_long = kh.correctedCurrentTimeMillis(-125);
-          if (tj.field_m != 0 &&
+          if (OpenGlAffineTransform.field_m != 0 &&
             0 > AffineTransform3D.field_g) {
-            m var4_ref_m = (m) (ProgressMessageDialog.field_T.first(268435455));
+            QueuedArchivePayload var4_ref_m = (QueuedArchivePayload) (ProgressMessageDialog.field_T.first(268435455));
             if (var4_ref_m != null &&
               var2_long > var4_ref_m.field_e) {
               var4_ref_m.unlink(-123);
@@ -61,8 +61,8 @@ abstract class ka {
               for (int var5_int = 0; ArchiveRequest.field_s > var5_int; var5_int++) {
                 IntKeyLookup.incomingPacket.payload[var5_int] = var4_ref_m.field_h[var5_int];
               }
-              ScoreSubmission.field_l = kg.field_b;
-              kg.field_b = AlphaWidgetContainer.field_w;
+              ScoreSubmission.field_l = CommonUiAssetLoader.field_b;
+              CommonUiAssetLoader.field_b = AlphaWidgetContainer.field_w;
               AlphaWidgetContainer.field_w = qs.field_b;
               qs.field_b = var4_ref_m.field_i;
               return true;
@@ -95,22 +95,22 @@ abstract class ka {
             if (!DisplayMode.a(0)) {
               return false;
             }
-            if (tj.field_m == 0) {
-              ScoreSubmission.field_l = kg.field_b;
-              kg.field_b = AlphaWidgetContainer.field_w;
+            if (OpenGlAffineTransform.field_m == 0) {
+              ScoreSubmission.field_l = CommonUiAssetLoader.field_b;
+              CommonUiAssetLoader.field_b = AlphaWidgetContainer.field_w;
               AlphaWidgetContainer.field_w = qs.field_b;
               qs.field_b = AffineTransform3D.field_g;
               AffineTransform3D.field_g = -1;
               return true;
             }
-            int var4 = tj.field_m;
+            int var4 = OpenGlAffineTransform.field_m;
             if (0.0 != OpenGlNormalCubeMapEffect.field_g) {
               var4 = (int)((double)var4 + OpenGlMaterialEffectManager.field_h.nextGaussian() * OpenGlNormalCubeMapEffect.field_g);
               if (0 > var4) {
                 var4 = 0;
               }
             }
-            m var5 = new m((long)var4 + var2_long, AffineTransform3D.field_g, new byte[ArchiveRequest.field_s]);
+            QueuedArchivePayload var5 = new QueuedArchivePayload((long)var4 + var2_long, AffineTransform3D.field_g, new byte[ArchiveRequest.field_s]);
             for (int var6 = 0; ArchiveRequest.field_s > var6; var6++) {
               var5.field_h[var6] = IntKeyLookup.incomingPacket.payload[var6];
             }
@@ -143,15 +143,15 @@ abstract class ka {
               return;
             }
             LegacyOpenGlCubeTexture.outgoingPacket = new CipherPacketBuffer(param3);
-            ca.field_h = param4;
+            ArchiveLoadingProgress.field_h = param4;
             MidiNoteMask.field_g = param11;
             HighscoreNameEntry.field_a = param5;
-            ca.field_g = param2;
+            ArchiveLoadingProgress.field_g = param2;
             ConfirmedEmailAvailabilityValidator.field_j = param12;
             sg.field_b = param10;
             ut.field_a = param8;
             BoundedRandomAccessFile.field_a = param1;
-            ko.field_f = param13;
+            AlternateNumericLoginCredentials.field_f = param13;
             te.field_h = param6;
             id.field_d = param9;
             if (null == ConfirmedEmailAvailabilityValidator.field_j.field_g) {
@@ -198,10 +198,10 @@ abstract class ka {
         field_a = (Sprite[]) null;
     }
 
-    final static sa b(byte param0) {
+    final static ClientWidgetTheme b(byte param0) {
         if (RendererTransform.field_b == null) {
-          RendererTransform.field_b = new sa();
-          RendererTransform.field_b.a(qo.field_b, 3);
+          RendererTransform.field_b = new ClientWidgetTheme();
+          RendererTransform.field_b.initializeWidgetTheme(qo.field_b, 3);
           RendererTransform.field_b.field_o = 0;
           RendererTransform.field_b.field_i = 14;
           RendererTransform.field_b.field_d = 7697781;
@@ -209,16 +209,16 @@ abstract class ka {
           RendererTransform.field_b.field_j = 2763306;
           RendererTransform.field_b.field_e = 5;
           RendererTransform.field_b.field_f = 6;
-          RendererTransform.field_b.field_b = oi.field_c;
+          RendererTransform.field_b.field_b = CommonUiArchiveAndFontState.field_c;
           if (param0 > 98) {
             return RendererTransform.field_b;
           }
-          return (sa) null;
+          return (ClientWidgetTheme) null;
         }
         if (param0 > 98) {
           return RendererTransform.field_b;
         }
-        return (sa) null;
+        return (ClientWidgetTheme) null;
     }
 
     static {

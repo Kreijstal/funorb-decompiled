@@ -318,7 +318,7 @@ final class ResourceArchive {
         if (this.discardPackedGroups) {
           this.packedGroups[param0] = this.provider.takeGroupData(param0, 2);
         } else {
-          this.packedGroups[param0] = sf.a(false, -137, this.provider.takeGroupData(param0, 2));
+          this.packedGroups[param0] = RendererPointLight.a(false, -137, this.provider.takeGroupData(param0, 2));
         }
         if (!param1) {
           int[] var4 = (int[]) null;
@@ -510,7 +510,7 @@ final class ResourceArchive {
               var11 = 0;
             }
             if (this.fileRetentionMode == 0) {
-              var7[var11] = sf.a(false, -137, var36);
+              var7[var11] = RendererPointLight.a(false, -137, var36);
               return true;
             }
             var7[var11] = var43;
@@ -605,7 +605,7 @@ final class ResourceArchive {
                 var18 = var34[var17];
               }
               if (this.fileRetentionMode == 0) {
-                var7[var18] = sf.a(false, -137, var40[var17]);
+                var7[var18] = RendererPointLight.a(false, -137, var40[var17]);
               } else {
                 var7[var18] = var40[var17];
               }

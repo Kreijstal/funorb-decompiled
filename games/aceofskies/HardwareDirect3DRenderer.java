@@ -16,7 +16,7 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
     boolean field_Gc;
     private boolean[] field_Lc;
     private Direct3DSwapChainTarget field_xc;
-    private ke[] field_Oc;
+    private TextureFilter[] field_Oc;
     private static float[] field_Sc;
     private boolean[] field_Ac;
     private int[] field_Cc;
@@ -31,7 +31,7 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
     jaclib.peer.PeerReferenceTracker field_Ic;
     private int field_tc;
 
-    final void a(int param0, HardwareVertexBuffer param1, int param2) {
+    final void bindVertexStream(int param0, HardwareVertexBuffer param1, int param2) {
         Direct3DVertexBuffer var4 = (Direct3DVertexBuffer) (param1);
         this.field_Rc.SetStreamSource(param2, var4.buffer, 0, var4.b(param0));
     }
@@ -101,14 +101,14 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         this.field_Rc.SetPixelShader(param1);
     }
 
-    final void I(int param0) {
+    final void applyScissorRectangle(int param0) {
         int var2 = -74 / ((27 - param0) / 38);
         this.field_Rc.SetScissorRect(this.field_Rb + this.field_R, this.field_Nb + this.field_Ib, this.field_gc, this.field_V);
     }
 
     final void copyPixels(int x, int y, int width, int height, int[] pixels, int offset, int stride) {
-        jagdx.IDirect3DSurface var12 = this.field_Rc.c(0);
-        jagdx.IDirect3DSurface var9 = this.field_Rc.a(width, height, 21, 0, 0, true);
+        jagdx.IDirect3DSurface var12 = this.field_Rc.getRenderTargetSurface(0);
+        jagdx.IDirect3DSurface var9 = this.field_Rc.createRenderTargetSurface(width, height, 21, 0, 0, true);
         if (jagdx.HResult.succeeded((byte) 93, var9.LockRect(0, 0, width, height, 0, this.field_Ec))) {
           if (stride == 0) {
             stride = width;
@@ -152,11 +152,11 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         this.applyTextureTransform(-119);
     }
 
-    final void b(boolean param0) {
+    final void applyFogEnabled(boolean param0) {
         jagdx.IDirect3DDevice stackIn_4_0 = this.field_Rc;
         int stackIn_4_1 = 28;
         boolean stackIn_5_2 = (this.field_I) && (this.field_o) && (this.field_p >= 0);
-        ((jagdx.IDirect3DDevice) (Object) stackIn_4_0).a(stackIn_4_1, stackIn_5_2);
+        ((jagdx.IDirect3DDevice) (Object) stackIn_4_0).setBooleanRenderState(stackIn_4_1, stackIn_5_2);
         if (param0) {
           this.field_Fc = (jagdx.D3DLIGHT) null;
         }
@@ -180,7 +180,7 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         this.field_Rc.BeginScene();
     }
 
-    final void G(int param0) {
+    final void initializeRenderPipelineState(int param0) {
         for (int var2 = 0; var2 < this.field_h; var2++) {
           this.field_Rc.SetSamplerState(var2, 7, 0);
           this.field_Rc.SetSamplerState(var2, 6, 2);
@@ -204,13 +204,13 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         this.field_Rc.SetRenderState(22, 2);
         this.field_Rc.SetRenderState(147, 1);
         this.field_Rc.SetRenderState(145, 1);
-        this.field_Rc.a(38, 0.949999988079071f);
+        this.field_Rc.setFloatRenderState(38, 0.949999988079071f);
         this.field_Rc.SetRenderState(140, 3);
         this.field_Nc.SetType(3);
         this.field_yc.SetType(3);
         this.field_Fc.SetType(1);
         this.field_Mc = false;
-        super.G(1);
+        super.initializeRenderPipelineState(1);
     }
 
     final void a(Direct3DTexture param0, byte param1) {
@@ -259,14 +259,14 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         }
     }
 
-    final HardwareTexture2D a(BufferElementType param0, int param1, int param2, int param3, TextureComponentLayout param4) {
+    final HardwareTexture2D createEmptyTexture2D(BufferElementType param0, int param1, int param2, int param3, TextureComponentLayout param4) {
         if (param1 != 8) {
           return (HardwareTexture2D) null;
         }
         return (HardwareTexture2D) ((Object) new Direct3DTexture2D(this, param4, param0, param3, param2));
     }
 
-    private final static int a(ke param0, int param1) {
+    private final static int a(TextureFilter param0, int param1) {
         if (param1 != 2) {
           field_Sc = (float[]) null;
         }
@@ -279,11 +279,11 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         throw new IllegalArgumentException();
     }
 
-    final void w(int param0) {
+    final void applyDepthWriteEnabled(int param0) {
         jagdx.IDirect3DDevice stackIn_3_0 = this.field_Rc;
         int stackIn_3_1 = 14;
         boolean stackIn_4_2 = (this.field_mb) && (this.field_Y);
-        ((jagdx.IDirect3DDevice) (Object) stackIn_3_0).a(stackIn_3_1, stackIn_4_2);
+        ((jagdx.IDirect3DDevice) (Object) stackIn_3_0).setBooleanRenderState(stackIn_3_1, stackIn_4_2);
         if (param0 != 0) {
           this.field_yc = (jagdx.D3DLIGHT) null;
         }
@@ -301,16 +301,16 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         }
     }
 
-    final void g(int param0) {
+    final void applyTextureFactorColor(int param0) {
         if (param0 != 0) {
-          this.r(6);
+          this.applyScissorEnabled(6);
         }
         this.field_Rc.SetRenderState(60, this.field_cc);
     }
 
     final void applyTextureTransform(int param0) {
         if (this.field_zc == null &&
-          mq.field_g != this.field_f[this.field_F]) {
+          RendererAuxiliaryCacheEntry.field_g != this.field_f[this.field_F]) {
           if (this.field_f[this.field_F] == tr.field_a) {
             this.field_Rc.SetTransform(this.field_F + 16, this.field_L[this.field_F].writeTextureTransformMatrix(field_Sc, 3911));
           } else {
@@ -330,7 +330,7 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         }
     }
 
-    final void a(boolean param0, int param1, boolean param2, TextureCombineSource param3, boolean param4) {
+    final void setTextureColorArgument(boolean param0, int param1, boolean param2, TextureCombineSource param3, boolean param4) {
         int var6;
         int var7 = 0;
         int var8 = param1;
@@ -340,7 +340,7 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
           var6 = (var8 == 2) ? 26 : 2;
         }
         if (!param2) {
-          this.p((byte) 127);
+          this.applyAlphaBlendEnabled((byte) 127);
         }
         if (param0) {
           var7 = var7 | 32;
@@ -354,10 +354,10 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
     final void bindSpriteTarget(RenderSprite param0, boolean param1) {
     }
 
-    final void u(byte param0) {
-        this.field_Rc.a(15, this.field_Vb);
+    final void applyAlphaTestEnabled(byte param0) {
+        this.field_Rc.setBooleanRenderState(15, this.field_Vb);
         if (param0 > -29) {
-          this.a(-112, -74, false, (int[][]) null);
+          this.createCubeTextureFromFaces(-112, -74, false, (int[][]) null);
         }
     }
 
@@ -367,7 +367,7 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         }
     }
 
-    final void t(byte param0) {
+    final void applyDirectionalLightColors(byte param0) {
         float var2 = this.field_Ab ? this.field_fb : 0.0f;
         int var3 = 92 % ((param0 - 17) / 37);
         float var4 = this.field_Ab ? -this.field_ub : 0.0f;
@@ -454,10 +454,10 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
             jagdx.Direct3DException var14 = (jagdx.Direct3DException) (Object) decompiledCaughtException;
             var12_ref = var8.a(var5_int, var6, param0, var11 | 32, var10);
           }
-          Direct3DSwapChainTarget var13 = new Direct3DSwapChainTarget(var12_ref.b(0), var12_ref.b());
+          Direct3DSwapChainTarget var13 = new Direct3DSwapChainTarget(var12_ref.getSwapChain(0), var12_ref.getDepthStencilSurface());
           HardwareDirect3DRenderer var15 = new HardwareDirect3DRenderer(var5_int, var6, param0, var7, var8, var12_ref, var13, var10, var9, param1, param2, param3.intValue());
           var4 = var15;
-          var15.f((byte) 101);
+          var15.initializeTextureStageState((byte) 101);
           HardwareDirect3DRenderer stackIn_43_0 = var15;
           return (GraphicsRenderer) ((Object) stackIn_43_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -511,7 +511,7 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         return (HardwareTexture2D) ((Object) new Direct3DTexture2D(this, param2, param0, param3, param1, param7, param6, param5));
     }
 
-    final void a(fa param0, byte param1) {
+    final void bindVertexLayout(fa param0, byte param1) {
         dxVertexLayout var3 = (dxVertexLayout) (param0);
         if (param1 != 75) {
           return;
@@ -522,34 +522,34 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
     final void copyFrontBufferToBack() {
     }
 
-    final void d(boolean param0) {
+    final void applyDepthTestEnabled(boolean param0) {
         if (param0) {
           TextureComponentLayout var3 = (TextureComponentLayout) null;
-          this.a((BufferElementType) null, -42, (TextureComponentLayout) null);
+          this.supportsVolumeTextureFormat((BufferElementType) null, -42, (TextureComponentLayout) null);
         }
-        this.field_Rc.a(7, this.field_ib);
+        this.field_Rc.setBooleanRenderState(7, this.field_ib);
     }
 
-    final void p(byte param0) {
+    final void applyAlphaBlendEnabled(byte param0) {
         if (param0 >= -127) {
           jagdx.IDirect3D var3 = (jagdx.IDirect3D) null;
           HardwareDirect3DRenderer.a(-104, (jagdx.D3DPRESENT_PARAMETERS) null, (byte) -33, 21, -35, (jagdx.IDirect3D) null);
         }
-        this.field_Rc.a(27, this.field_Db);
+        this.field_Rc.setBooleanRenderState(27, this.field_Db);
     }
 
     final Framebuffer createFramebuffer(ColorBuffer param0, DepthBuffer param1) {
         return null;
     }
 
-    final void b(byte param0, boolean param1) {
-        this.field_Rc.a(161, param1);
+    final void setMultisamplingEnabled(byte param0, boolean param1) {
+        this.field_Rc.setBooleanRenderState(161, param1);
         if (param0 >= -113) {
           this.field_Hc = -52;
         }
     }
 
-    final boolean a(BufferElementType param0, int param1, TextureComponentLayout param2) {
+    final boolean supportsVolumeTextureFormat(BufferElementType param0, int param1, TextureComponentLayout param2) {
         jagdx.D3DDISPLAYMODE var4 = new jagdx.D3DDISPLAYMODE();
         if (param1 != 0) {
           this.field_Pc = (jagdx.D3DPRESENT_PARAMETERS) null;
@@ -558,11 +558,11 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         return stackIn_6_0;
     }
 
-    final HardwareTexture2D a(float[] param0, int param1, TextureComponentLayout param2, boolean param3, int param4, int param5, int param6, boolean param7) {
+    final HardwareTexture2D createTextureFromFloats(float[] param0, int param1, TextureComponentLayout param2, boolean param3, int param4, int param5, int param6, boolean param7) {
         if (!param3) {
           return null;
         }
-        this.d(false);
+        this.applyDepthTestEnabled(false);
         return null;
     }
 
@@ -608,7 +608,7 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         }
         if (param0 != 5) {
           Object var3 = (Object) null;
-          this.a(-26, (java.awt.Canvas) null, (Object) null);
+          this.releaseCanvasSurface(-26, (java.awt.Canvas) null, (Object) null);
         }
         this.field_Rc.SetTransform(2, field_Sc);
     }
@@ -623,7 +623,7 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         jagdx.IDirect3DDevice stackIn_5_0 = this.field_Rc;
         int stackIn_5_1 = 137;
         boolean stackIn_6_2 = (this.field_ob) && (!this.field_pc);
-        ((jagdx.IDirect3DDevice) (Object) stackIn_5_0).a(stackIn_5_1, stackIn_6_2);
+        ((jagdx.IDirect3DDevice) (Object) stackIn_5_0).setBooleanRenderState(stackIn_5_1, stackIn_6_2);
     }
 
     final boolean supportsTexturePixelFormat(byte param0, BufferElementType param1, TextureComponentLayout param2) {
@@ -650,21 +650,21 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         }
     }
 
-    final void k(byte param0) {
+    final void applyPointLights(byte param0) {
         int var2 = 0;
         if (param0 < 123) {
           RenderSprite var7 = (RenderSprite) null;
           this.bindSpriteTarget((RenderSprite) null, true);
         }
         while (var2 < this.field_B) {
-          sf var3 = this.field_D[var2];
+          RendererPointLight var3 = this.field_D[var2];
           int var4 = 2 + var2;
-          int var5 = var3.a(87);
-          float var6 = var3.a(false) / 255.0f;
-          this.field_Fc.SetPosition((float)var3.c((byte) -98), (float)var3.a((byte) -102), (float)var3.e(0));
+          int var5 = var3.getLightColor(87);
+          float var6 = var3.getLightIntensity(false) / 255.0f;
+          this.field_Fc.SetPosition((float)var3.getLightX((byte) -98), (float)var3.getLightY((byte) -102), (float)var3.getLightZ(0));
           this.field_Fc.SetDiffuse(var6 * (float)((16721490 & var5) >> 16), (float)((65478 & var5) >> 8) * var6, (float)(255 & var5) * var6, 0.0f);
-          this.field_Fc.SetAttenuation(0.0f, 0.0f, 1.0f / (float)(var3.d(0) * var3.d(0)));
-          this.field_Fc.SetRange((float)var3.d(0));
+          this.field_Fc.SetAttenuation(0.0f, 0.0f, 1.0f / (float)(var3.getLightRadius(0) * var3.getLightRadius(0)));
+          this.field_Fc.SetRange((float)var3.getLightRadius(0));
           this.field_Rc.SetLight(var4, this.field_Fc);
           this.field_Rc.LightEnable(var4, true);
           var2++;
@@ -673,10 +673,10 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
           this.field_Rc.LightEnable(2 + var2, false);
           var2++;
         }
-        super.k((byte) 127);
+        super.applyPointLights((byte) 127);
     }
 
-    final HardwareTexture2D a(int param0, boolean param1, boolean param2, int param3, int param4, int[] param5, int param6) {
+    final HardwareTexture2D createTextureFromArgb(int param0, boolean param1, boolean param2, int param3, int param4, int[] param5, int param6) {
         if (!param1) {
           return (HardwareTexture2D) null;
         }
@@ -690,7 +690,7 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         if (param0 == ru.field_a) {
           return 4;
         }
-        if (du.field_l == param0) {
+        if (VertexDataBuffer.field_l == param0) {
           return 26;
         }
         if (param0 == OpenGlEnvironmentWaterEffect.field_j) {
@@ -705,14 +705,14 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         return 29;
     }
 
-    final HardwareIndexBuffer c(boolean param0, int param1) {
+    final HardwareIndexBuffer createIndexBuffer(boolean param0, int param1) {
         if (param1 != 8762) {
-          this.w(-85);
+          this.applyDepthWriteEnabled(-85);
         }
         return (HardwareIndexBuffer) ((Object) new Direct3DIndexBuffer(this, BufferElementType.field_b, param0));
     }
 
-    final fa a(PackedVertexAttributeLayout[] param0, int param1) {
+    final fa createVertexLayout(PackedVertexAttributeLayout[] param0, int param1) {
         if (param1 > -126) {
           this.applyActiveTextureUnit((byte) -105);
         }
@@ -742,7 +742,7 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
     final void restoreDefaultFramebuffer() {
     }
 
-    final void c(int param0, byte param1) {
+    final void setStageTextureCoordinateIndex(int param0, byte param1) {
         if (param1 >= -76) {
           st var4 = (st) null;
           HardwareDirect3DRenderer.a(true, (st) null);
@@ -760,23 +760,23 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
           return false;
         }
         Direct3DSwapChainTarget var3 = (Direct3DSwapChainTarget) (this.field_Fb);
-        this.o(0);
+        this.releaseDeviceDrawResources(0);
         var3.releaseSwapChainAndSurfaces((byte) -83);
         this.field_Pc.BackBufferWidth = 0;
         this.field_Pc.BackBufferHeight = 0;
         if (HardwareDirect3DRenderer.a(this.field_lc, this.field_Pc, (byte) 114, this.field_tc, this.field_Kc, this.field_wc)) {
           int var4 = this.field_Rc.Reset(this.field_Pc);
           if (jagdx.HResult.succeeded((byte) 78, var4)) {
-            var3.attachSwapChainAndSurface(this.field_Rc.b(), this.field_Rc.b(0), 0);
-            this.c((byte) 61);
-            this.G(117);
+            var3.attachSwapChainAndSurface(this.field_Rc.getDepthStencilSurface(), this.field_Rc.getSwapChain(0), 0);
+            this.rebuildCanvasSurfaceHandles((byte) 61);
+            this.initializeRenderPipelineState(117);
             return true;
           }
         }
         return false;
     }
 
-    final void Q(int param0) {
+    final void applyViewport(int param0) {
         if (param0 <= 52) {
           return;
         }
@@ -791,7 +791,7 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
     final RenderEffect createMaterialEffect(int param0, byte param1) {
         if (param1 < 31) {
           HardwareVertexBuffer var4 = (HardwareVertexBuffer) null;
-          this.a(55, (HardwareVertexBuffer) null, -60);
+          this.bindVertexStream(55, (HardwareVertexBuffer) null, -60);
         }
         int var3 = param0;
         if (3 == var3) {
@@ -806,7 +806,7 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         return (RenderEffect) ((Object) new Direct3DEnvironmentWaterEffect(this, this.field_d, this.field_Tb));
     }
 
-    final float o(byte param0) {
+    final float getPixelCenterOffset(byte param0) {
         if (param0 != 42) {
           return -0.4905053675174713f;
         }
@@ -828,11 +828,11 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         }
     }
 
-    final void r(int param0) {
+    final void applyScissorEnabled(int param0) {
         if (param0 != 0) {
           return;
         }
-        this.field_Rc.a(174, this.field_Cb);
+        this.field_Rc.setBooleanRenderState(174, this.field_Cb);
     }
 
     final void releaseRendererResources() {
@@ -840,7 +840,7 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         super.releaseRendererResources();
     }
 
-    final void a(int param0, java.awt.Canvas param1, Object param2) {
+    final void releaseCanvasSurface(int param0, java.awt.Canvas param1, Object param2) {
         if (param0 != 0) {
           boolean discarded$0 = this.h(true);
         }
@@ -856,10 +856,10 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         if (tr.field_a == param1) {
           return 2;
         }
-        if (qn.field_a == param1) {
+        if (GameAudioAndLoadingImageState.field_a == param1) {
           return 3;
         }
-        if (param1 == rl.field_o) {
+        if (param1 == VertexAttributeFormat.field_o) {
           return 4;
         }
         if (param1 != td.field_a) {
@@ -874,8 +874,8 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         if (this.field_Xb < (float)this.field_Mb) {
           this.field_Xb = (float)this.field_Mb;
         }
-        this.field_Rc.a(36, this.field_Xb);
-        this.field_Rc.a(37, this.field_y);
+        this.field_Rc.setFloatRenderState(36, this.field_Xb);
+        this.field_Rc.setFloatRenderState(37, this.field_y);
         this.field_Rc.SetRenderState(34, this.field_X);
         if (param0 > -98) {
           byte[] var3 = (byte[]) null;
@@ -887,7 +887,7 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         this.field_Nc.SetAmbient(this.field_g * this.field_Wb, this.field_Wb * this.field_rb, this.field_Wb * this.field_Hb, 0.0f);
         this.field_Mc = false;
         if (param0 > -108) {
-          this.o((byte) 24);
+          this.getPixelCenterOffset((byte) 24);
         }
     }
 
@@ -959,7 +959,7 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         }
     }
 
-    final HardwareVertexBuffer a(boolean param0, byte param1) {
+    final HardwareVertexBuffer createVertexBuffer(boolean param0, byte param1) {
         if (param1 <= 72) {
           this.applyAmbientLightColor(-115);
         }
@@ -969,7 +969,7 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
     final void applyBlendFactors(byte param0) {
         if (param0 <= 39) {
           TextureComponentLayout var3 = (TextureComponentLayout) null;
-          this.a((BufferElementType) null, 12, 69, 77, (TextureComponentLayout) null);
+          this.createEmptyTexture2D((BufferElementType) null, 12, 69, 77, (TextureComponentLayout) null);
         }
         if (this.field_zb == ValidationStatusIcon.field_x) {
           this.field_Rc.SetRenderState(19, 5);
@@ -1023,7 +1023,7 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
           if (this.field_lc <= 0) {
             this.field_wc.CheckDeviceMultiSampleType(this.field_Kc, this.field_tc, this.field_Pc.BackBufferFormat, true, 2);
           }
-          this.field_Oc = new ke[this.field_h];
+          this.field_Oc = new TextureFilter[this.field_h];
           this.field_sc = new boolean[this.field_h];
           this.field_Qc = new boolean[this.field_h];
           this.field_Ac = new boolean[this.field_h];
@@ -1040,15 +1040,15 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         }
     }
 
-    final void l(int param0) {
-        this.t((byte) 119);
+    final void applyDirectionalLightsEnabled(int param0) {
+        this.applyDirectionalLightColors((byte) 119);
         if (param0 != -30535) {
           return;
         }
-        this.s((byte) -94);
+        this.applyDirectionalLights((byte) -94);
     }
 
-    final void a(TextureCombineSource param0, int param1, boolean param2, byte param3) {
+    final void setTextureAlphaArgument(TextureCombineSource param0, int param1, boolean param2, byte param3) {
         int var5;
         if (param3 < 90) {
           this.applyActiveTextureUnit((byte) -7);
@@ -1066,15 +1066,15 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
         this.field_Rc.SetTextureStageState(this.field_F, var5, var6 | HardwareDirect3DRenderer.getDirect3DTextureCombineSource(param0, (byte) -68));
     }
 
-    final HardwareCubeTexture a(int param0, int param1, boolean param2, int[][] param3) {
+    final HardwareCubeTexture createCubeTextureFromFaces(int param0, int param1, boolean param2, int[][] param3) {
         int var5 = -45 / ((param1 - 18) / 51);
         return (HardwareCubeTexture) ((Object) new Direct3DCubeTexture(this, param0, param2, param3));
     }
 
-    final void s(byte param0) {
+    final void applyDirectionalLights(byte param0) {
         if (param0 != -94) {
           TextureCombineSource var3 = (TextureCombineSource) null;
-          this.a(true, 113, false, (TextureCombineSource) null, false);
+          this.setTextureColorArgument(true, 113, false, (TextureCombineSource) null, false);
         }
         if (!this.field_Mc) {
           this.field_Rc.LightEnable(0, false);

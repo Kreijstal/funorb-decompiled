@@ -18,10 +18,10 @@ final class pu {
               AceOfSkies.field_J = false;
               var3_int = true;
             }
-            HardwareNormalCubeMapEffect.drawStartupProgressBar(qn.b(-115), OpenGlWaterFogVertexEffect.field_h, param0 ^ 153, MenuScreen.a((byte) 68), (var3_int));
+            HardwareNormalCubeMapEffect.drawStartupProgressBar(GameAudioAndLoadingImageState.getClientResourceLoadingMessage(-115), OpenGlWaterFogVertexEffect.field_h, param0 ^ 153, MenuScreen.a((byte) 68), (var3_int));
           } else if (!uk.a((byte) -5)) {
             SoftwareRasterizer.clearFramebuffer();
-            qa.a(240, (byte) -4, 320);
+            KeyboardIconAndPasswordTextState.a(240, (byte) -4, 320);
             ArchiveIndex.drawRasterToCanvas(0, false, param1, 0);
           } else if (SoundCache.field_d != 0) {
             FullscreenFocusCanvas.a(param1, -12);
@@ -56,14 +56,14 @@ final class pu {
         int var23 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param6 > 0 &&
-            !mg.a(param6, (byte) 32)) {
+            !mg.isPowerOfTwoOrZero(param6, (byte) 32)) {
             throw new IllegalArgumentException("");
           }
           if (param5 > 0 &&
-            !mg.a(param5, (byte) 6)) {
+            !mg.isPowerOfTwoOrZero(param5, (byte) 6)) {
             throw new IllegalArgumentException("");
           }
-          int var7_int = rl.a(param0 + 59, param1);
+          int var7_int = VertexAttributeFormat.getOpenGlPixelFormatSize(param0 + 59, param1);
           if (param0 != -55) {
             field_a = -4;
           }

@@ -5,7 +5,7 @@ final class vu {
     GraphicsRenderer field_c;
     static int heldMouseButton;
     sn field_d;
-    private mj field_e;
+    private RendererStateSnapshot field_e;
     long field_a;
     java.awt.Canvas field_b;
     static of field_g;
@@ -72,15 +72,15 @@ final class vu {
         }
     }
 
-    final mj a(byte param0) {
+    final RendererStateSnapshot a(byte param0) {
         if (param0 == 38) {
           if (this.field_e == null) {
-            this.field_e = new mj();
+            this.field_e = new RendererStateSnapshot();
           }
-          this.field_e.a(this, false);
+          this.field_e.captureRendererState(this, false);
           return this.field_e;
         }
-        return (mj) null;
+        return (RendererStateSnapshot) null;
     }
 
     final static int a(CharSequence param0, byte param1, char param2) {

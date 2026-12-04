@@ -33,10 +33,10 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         try {
           int var6_int = 80 % ((param4 + 27) / 61);
           if (!this.field_X) {
-            vi.a((byte) 103, "tochangedisplayname.ws", EditableTextField.m(125));
+            LayeredWidgetStyle.a((byte) 103, "tochangedisplayname.ws", EditableTextField.m(125));
             return;
           }
-          oi.a(3, 20665);
+          CommonUiArchiveAndFontState.a(3, 20665);
           this.closeDialog((byte) -64);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -151,7 +151,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             var7.addListenerButton((WidgetEventListener) (this), 17547, DraggableWidgetContainer.field_z);
           }
           if (param1 == 3) {
-            var7.addActionButton(7, (byte) 75, lu.field_a);
+            var7.addActionButton(7, (byte) 75, OpenGlFramebufferEffectManager.field_a);
           } else if (param1 == 4) {
             var7.addActionButton(8, (byte) 101, OpenGlVolumeTexture.field_n);
           } else if (param1 == 6) {

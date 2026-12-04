@@ -30,7 +30,7 @@ abstract class OpenGlMaterialEffect {
         }
     }
 
-    abstract void bindEffectTexture(int param0, int param1, rt param2);
+    abstract void bindEffectTexture(int param0, int param1, FixedFunctionOpenGlTexture param2);
 
     final static void a(int param0, GraphicsRenderer param1) {
         try {
@@ -54,14 +54,14 @@ abstract class OpenGlMaterialEffect {
     final static void a(int param0, int param1, int param2, int param3, int param4) {
         LoginPanel.field_u = param1;
         if (param2 < -52) {
-          ke.field_b = param3;
+          TextureFilter.field_b = param3;
           FrameTimer.field_b = param4;
           FramePresentationException.field_h = param0;
           return;
         }
         GraphicsRenderer var6 = (GraphicsRenderer) null;
         OpenGlMaterialEffect.a(-76, (GraphicsRenderer) null);
-        ke.field_b = param3;
+        TextureFilter.field_b = param3;
         FrameTimer.field_b = param4;
         FramePresentationException.field_h = param0;
     }
@@ -84,7 +84,7 @@ abstract class OpenGlMaterialEffect {
         RendererManager.field_f = param2;
         IntKeyLookup.field_b = param3;
         SoundCache.field_e = param8;
-        si.field_c = param7;
+        OpenGlDisplayListBlock.field_c = param7;
         if (param4 != -36) {
           return;
         }
@@ -115,17 +115,17 @@ abstract class OpenGlMaterialEffect {
         int[][] var15 = var16;
         int[][] var14 = var15;
         int[][] var9 = var14;
-        ql var10 = new ql();
+        PerlinNoiseGenerator var10 = new PerlinNoiseGenerator();
         var10.field_j = (int)(param5 * 4096.0f);
         var10.field_h = param6;
         var10.field_q = param8;
         int var11 = 119 % ((2 - param0) / 58);
         var10.field_s = param1;
         var10.field_n = param3 ? true : false;
-        var10.d(1);
+        var10.initializeNoiseGenerator(1);
         ji.a(param4, param2, (byte) 37);
         for (int var12 = 0; param4 > var12; var12++) {
-          var10.a(true, var16[var12], var12);
+          var10.fillNoiseRow(true, var16[var12], var12);
         }
         return var9;
     }

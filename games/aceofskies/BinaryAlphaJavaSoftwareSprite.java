@@ -8,7 +8,7 @@ final class BinaryAlphaJavaSoftwareSprite extends JavaSoftwareRenderSprite {
         int var22Lifetime2;
         int var23Lifetime1;
         int var24Lifetime1;
-        if (this.field_D.h()) {
+        if (this.field_D.isSoftwareRasterUnavailable()) {
           throw new IllegalStateException();
         }
         int var6 = this.field_D.field_f;
@@ -443,7 +443,7 @@ final class BinaryAlphaJavaSoftwareSprite extends JavaSoftwareRenderSprite {
         return;
     }
 
-    final void b(int param0, int param1) {
+    final void rasterizeAffineSprite(int param0, int param1) {
         int var4;
         int var5;
         int var6;
@@ -2084,7 +2084,7 @@ final class BinaryAlphaJavaSoftwareSprite extends JavaSoftwareRenderSprite {
     }
 
     final void drawScaled(int x, int y, int destinationWidth, int destinationHeight, int param4, int param5, int param6, int param7) {
-        if (this.field_D.h()) {
+        if (this.field_D.isSoftwareRasterUnavailable()) {
           throw new IllegalStateException();
         }
         boolean decompiledFrameRemainder1 = true;

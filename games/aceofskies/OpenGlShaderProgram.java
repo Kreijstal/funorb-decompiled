@@ -25,10 +25,10 @@ final class OpenGlShaderProgram {
     final static void resendQueuedRequests(byte param0, int param1) {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          fp var5 = (fp) (ks.field_d.first(268435455));
+          fp var5 = (fp) (QuickChatParameterTypes.field_d.first(268435455));
           while (var5 != null) {
             po.a(var5, (byte) 115, param1);
-            var5 = (fp) (ks.field_d.next((byte) 103));
+            var5 = (fp) (QuickChatParameterTypes.field_d.next((byte) 103));
           }
           int var3 = 127 % ((param0 + 37) / 51);
         } catch (RuntimeException runtimeException) {

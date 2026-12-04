@@ -361,7 +361,7 @@ final class FlightSession {
             this.lightningCountdown = this.lightningCountdown - 1;
           }
           if (10 == this.lightningCountdown) {
-            lq.a(hp.field_i, -28);
+            lq.a(FloatFramebufferEffect.field_i, -28);
           }
           if (this.lightningCountdown == 0) {
             if (this.lightningRandomBound <= 0) {
@@ -1455,7 +1455,7 @@ final class FlightSession {
                 AccountRegistrationPanel.hudMessages.clear(268435455);
                 int var2_int = -1;
                 while (var2_int < 8) {
-                  MenuScreen.field_g.addLast(95, new iq(var2_int));
+                  MenuScreen.field_g.addLast(95, new IntegerPayloadNode(var2_int));
                   var2_int++;
                   if (var5) {
                     decompiledFrameCompleted1 = false;
@@ -1518,7 +1518,7 @@ final class FlightSession {
                 tt.field_a = true;
               }
               if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 50) {
-                mj.field_b = mj.field_b ^ true;
+                RendererStateSnapshot.field_b = RendererStateSnapshot.field_b ^ true;
               }
               if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 65) {
                 this.emitScorchMark(0, -14630, 0, 64);
@@ -1633,7 +1633,7 @@ final class FlightSession {
                 this.playerAircraft.temporaryWeaponTicks = 100;
                 this.playerAircraft.temporaryWeapon = 1 + var4.pickupCode;
                 EditableTextField.a((byte) -70, uh.upgradeSounds[1]);
-                this.queueTimedHudMessage(50, (byte) -127, -16711681, ke.field_c[var4.pickupCode]);
+                this.queueTimedHudMessage(50, (byte) -127, -16711681, TextureFilter.field_c[var4.pickupCode]);
                 int incrementValue$3 = var3_int;
                 var3_int--;
                 this.removePickup(false, incrementValue$3);
@@ -2853,7 +2853,7 @@ final class FlightSession {
           boolean decompiledFrameRemainder0 = true;
           if (!RadialSelectorWidget.b(true)) {
             sg.flightSession.submitFinalScore(-8);
-            ql.activeHighscoreQuery = null;
+            PerlinNoiseGenerator.activeHighscoreQuery = null;
             int stackIn_19_0 = (!this.arcadeMode) ? 0 : 1;
             OpenGlNormalMapGenerator.highscoreMode = stackIn_19_0;
             if (0 == NativeResourceNodeBase.field_n) {
@@ -2907,7 +2907,7 @@ final class FlightSession {
           int var5 = -64 + NetworkArchiveRequest.field_w + insetOffset;
           AffineTransform3D.radarSprites[0].draw(3 - insetOffset, insetOffset + (-126 + NetworkArchiveRequest.field_w));
           int var6 = 7 * -this.simulationTick & 511;
-          AffineTransform3D.radarSprites[1].a((float)var4_int, (float)var5, 4096, 65536 * var6 / 511);
+          AffineTransform3D.radarSprites[1].drawRotatedAboutCenter((float)var4_int, (float)var5, 4096, 65536 * var6 / 511);
           if (obfuscationGuard != 16711935) {
             return;
           }
@@ -3421,7 +3421,7 @@ final class FlightSession {
               }
               int var23 = stackIn_48_0;
               while (var23 <= DropTargetWidgetContainer.field_u) {
-                is.backgroundSprites[MouseWheelInput.a((byte) 110, is.backgroundSprites.length, var22_int * 23 + 7 * var18)].drawBlended((int)(var13 + this.cameraLookAheadX) + var23, var21 + (int)(var15 + this.cameraLookAheadY), 1, 0, 0);
+                BackgroundRenderSprites.backgroundSprites[MouseWheelInput.a((byte) 110, BackgroundRenderSprites.backgroundSprites.length, var22_int * 23 + 7 * var18)].drawBlended((int)(var13 + this.cameraLookAheadX) + var23, var21 + (int)(var15 + this.cameraLookAheadY), 1, 0, 0);
                 var22_int++;
                 var23 += 1720;
               }
@@ -3538,7 +3538,7 @@ final class FlightSession {
                   Bullet var22_ref4 = this.bullets[var21Lifetime2];
                   var23Lifetime3 = (int)(var13 + (var22_ref4.position.x + this.cameraLookAheadX) * var3);
                   var24Lifetime2 = (int)(var3 * (var22_ref4.position.y + this.cameraLookAheadY) + var15);
-                  OpenGlTextureMask.bulletSprite.a((float)var23Lifetime3, (float)var24Lifetime2, (int)((double)(var22_ref4.remainingTicks * 42) * var3), (int)(256.0 * var22_ref4.heading));
+                  OpenGlTextureMask.bulletSprite.drawRotatedAboutCenter((float)var23Lifetime3, (float)var24Lifetime2, (int)((double)(var22_ref4.remainingTicks * 42) * var3), (int)(256.0 * var22_ref4.heading));
                   var21Lifetime2++;
                   break scanLoop4;
                 }
@@ -3560,7 +3560,7 @@ final class FlightSession {
                 if (0 > var22_ref3.remainingTicks) {
                   Pickup.powerchuteSprites[var22_ref3.pickupCode].drawRotated((float)var24Lifetime2, (float)var25Lifetime2, var26Lifetime1, var22_ref3.remainingTicks * 20, 0, -16777216 | 190 * var23Lifetime3 / 92 * 65793, 1);
                 } else {
-                  Pickup.powerchuteSprites[var22_ref3.pickupCode].a((float)var24Lifetime2, (float)var25Lifetime2, var26Lifetime1, 20 * var22_ref3.remainingTicks);
+                  Pickup.powerchuteSprites[var22_ref3.pickupCode].drawRotatedAboutCenter((float)var24Lifetime2, (float)var25Lifetime2, var26Lifetime1, 20 * var22_ref3.remainingTicks);
                 }
                 var21Lifetime2++;
                 continue;
@@ -3577,7 +3577,7 @@ final class FlightSession {
                 Bullet var22_ref4Lifetime1 = this.bullets[var21Lifetime2];
                 int var23Lifetime3Lifetime1 = (int)(var13 + (var22_ref4Lifetime1.position.x + this.cameraLookAheadX) * var3);
                 var24Lifetime2 = (int)(var3 * (var22_ref4Lifetime1.position.y + this.cameraLookAheadY) + var15);
-                OpenGlTextureMask.bulletSprite.a((float)var23Lifetime3Lifetime1, (float)var24Lifetime2, (int)((double)(var22_ref4Lifetime1.remainingTicks * 42) * var3), (int)(256.0 * var22_ref4Lifetime1.heading));
+                OpenGlTextureMask.bulletSprite.drawRotatedAboutCenter((float)var23Lifetime3Lifetime1, (float)var24Lifetime2, (int)((double)(var22_ref4Lifetime1.remainingTicks * 42) * var3), (int)(256.0 * var22_ref4Lifetime1.heading));
                 var21Lifetime2++;
                 if (var28) {
                   break scanLoop4;
@@ -3603,18 +3603,18 @@ final class FlightSession {
                 }
                 if (decompiledFrameRemainder2) {
                   if (OpenGlIndexBuffer.field_u == var23_ref_md.definition) {
-                    var23_ref_md.definition.getSprites(-32275)[0].a((float)var24Lifetime2Lifetime1, (float)var25Lifetime2Lifetime1, (int)((double)(var23_ref_md.lifecyclePhase * 32) * var3), 0);
-                    var23_ref_md.definition.getSprites(-32275)[1].a((float)var24Lifetime2Lifetime1, (float)var25Lifetime2Lifetime1, (int)((double)(32 * var23_ref_md.lifecyclePhase) * var3), var23_ref_md.bankOffset << 10);
+                    var23_ref_md.definition.getSprites(-32275)[0].drawRotatedAboutCenter((float)var24Lifetime2Lifetime1, (float)var25Lifetime2Lifetime1, (int)((double)(var23_ref_md.lifecyclePhase * 32) * var3), 0);
+                    var23_ref_md.definition.getSprites(-32275)[1].drawRotatedAboutCenter((float)var24Lifetime2Lifetime1, (float)var25Lifetime2Lifetime1, (int)((double)(32 * var23_ref_md.lifecyclePhase) * var3), var23_ref_md.bankOffset << 10);
                     int var27Lifetime1Lifetime1 = (var23_ref_md.bankOffset & 536870975) << 3;
                     int stackIn_144_0 = (var27Lifetime1Lifetime1 <= 255) ? (var27Lifetime1Lifetime1) : (511 - var27Lifetime1Lifetime1);
                     var27Lifetime1Lifetime1 = stackIn_144_0;
                     var23_ref_md.definition.getSprites(-32275)[2].drawRotated((float)var24Lifetime2Lifetime1, (float)var25Lifetime2Lifetime1, (int)((double)(var23_ref_md.lifecyclePhase * 32) * var3), var23_ref_md.bankOffset << 10, 0, var27Lifetime1Lifetime1 * -16711423, 2);
                     var23_ref_md.definition.getSprites(obfuscationGuard ^ 132651706)[2].drawRotated((float)var24Lifetime2Lifetime1, (float)var25Lifetime2Lifetime1, (int)((double)(32 * var23_ref_md.lifecyclePhase) * var3), var23_ref_md.bankOffset << 10, 0, var27Lifetime1Lifetime1 * -16711423, 2);
                     if (var28) {
-                      var23_ref_md.definition.getSprites(-32275)[var26Lifetime1Lifetime1].a((float)var24Lifetime2Lifetime1, (float)var25Lifetime2Lifetime1, (int)(var3 * (double)(32 * var23_ref_md.lifecyclePhase)), (int)(256.0 * var23_ref_md.heading));
+                      var23_ref_md.definition.getSprites(-32275)[var26Lifetime1Lifetime1].drawRotatedAboutCenter((float)var24Lifetime2Lifetime1, (float)var25Lifetime2Lifetime1, (int)(var3 * (double)(32 * var23_ref_md.lifecyclePhase)), (int)(256.0 * var23_ref_md.heading));
                     }
                   } else {
-                    var23_ref_md.definition.getSprites(-32275)[var26Lifetime1Lifetime1].a((float)var24Lifetime2Lifetime1, (float)var25Lifetime2Lifetime1, (int)(var3 * (double)(32 * var23_ref_md.lifecyclePhase)), (int)(256.0 * var23_ref_md.heading));
+                    var23_ref_md.definition.getSprites(-32275)[var26Lifetime1Lifetime1].drawRotatedAboutCenter((float)var24Lifetime2Lifetime1, (float)var25Lifetime2Lifetime1, (int)(var3 * (double)(32 * var23_ref_md.lifecyclePhase)), (int)(256.0 * var23_ref_md.heading));
                   }
                 }
               }

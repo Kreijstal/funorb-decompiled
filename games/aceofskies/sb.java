@@ -32,8 +32,8 @@ final class sb {
             int stackIn_14_2 = var6;
             int stackIn_14_3 = param0 ^ -69;
             boolean stackIn_15_4 = (0 == var5.field_k) ? false : true;
-            HardwareTexture2D var13 = ((HardwareRenderer) (Object) stackIn_14_0).a(stackIn_14_1, stackIn_14_2, stackIn_14_3, stackIn_15_4, var6);
-            var13.a(var5.field_l, var5.field_d, (byte) -127);
+            HardwareTexture2D var13 = ((HardwareRenderer) (Object) stackIn_14_0).createArgbTextureFromPixels(stackIn_14_1, stackIn_14_2, stackIn_14_3, stackIn_15_4, var6);
+            var13.setTextureWrap(var5.field_l, var5.field_d, (byte) -127);
             this.field_b.putUnitWeightValue((long)param1, var13, -123);
             if (param0 != -69) {
               byte[] var9 = (byte[]) null;
@@ -48,8 +48,8 @@ final class sb {
             int stackIn_20_2 = var6;
             int stackIn_20_3 = param0 ^ -69;
             boolean stackIn_21_4 = (0 == var5.field_k) ? false : true;
-            HardwareTexture2D var14 = ((HardwareRenderer) (Object) stackIn_20_0).a(stackIn_20_1, stackIn_20_2, stackIn_20_3, stackIn_21_4, var6);
-            var14.a(var5.field_l, var5.field_d, (byte) -127);
+            HardwareTexture2D var14 = ((HardwareRenderer) (Object) stackIn_20_0).createArgbTextureFromPixels(stackIn_20_1, stackIn_20_2, stackIn_20_3, stackIn_21_4, var6);
+            var14.setTextureWrap(var5.field_l, var5.field_d, (byte) -127);
             this.field_b.putUnitWeightValue((long)param1, var14, -123);
             if (param0 != -69) {
               byte[] var9Lifetime5 = (byte[]) null;
@@ -63,8 +63,8 @@ final class sb {
           int stackIn_26_2 = var6;
           int stackIn_26_3 = param0 ^ -69;
           boolean stackIn_27_4 = (0 == var5.field_k) ? false : true;
-          HardwareTexture2D var4 = ((HardwareRenderer) (Object) stackIn_26_0).a(stackIn_26_1, stackIn_26_2, stackIn_26_3, stackIn_27_4, var6);
-          var4.a(var5.field_l, var5.field_d, (byte) -127);
+          HardwareTexture2D var4 = ((HardwareRenderer) (Object) stackIn_26_0).createArgbTextureFromPixels(stackIn_26_1, stackIn_26_2, stackIn_26_3, stackIn_27_4, var6);
+          var4.setTextureWrap(var5.field_l, var5.field_d, (byte) -127);
           this.field_b.putUnitWeightValue((long)param1, var4, -123);
           if (param0 == -69) {
             return var4;
@@ -80,8 +80,8 @@ final class sb {
           float[] var7 = var10;
           HardwareRenderer stackIn_58_0 = this.field_a;
           boolean stackIn_59_1 = (var5.field_k == 0) ? false : true;
-          HardwareTexture2D var22 = ((HardwareRenderer) (Object) stackIn_58_0).a(stackIn_59_1, var6, var12, IterableNodeHashTable.field_g, (byte) 40, var6);
-          var22.a(var5.field_l, var5.field_d, (byte) -127);
+          HardwareTexture2D var22 = ((HardwareRenderer) (Object) stackIn_58_0).createPackedFloatTexture(stackIn_59_1, var6, var12, IterableNodeHashTable.field_g, (byte) 40, var6);
+          var22.setTextureWrap(var5.field_l, var5.field_d, (byte) -127);
           this.field_b.putUnitWeightValue((long)param1, var22, -123);
           if (param0 == -69) {
             return var22;
@@ -97,9 +97,9 @@ final class sb {
           int stackIn_37_2 = var6;
           int stackIn_37_3 = param0 ^ -69;
           boolean stackIn_38_4 = (0 == var5.field_k) ? false : true;
-          HardwareTexture2D var19 = ((HardwareRenderer) (Object) stackIn_37_0).a(stackIn_37_1, stackIn_37_2, stackIn_37_3, stackIn_38_4, var6);
+          HardwareTexture2D var19 = ((HardwareRenderer) (Object) stackIn_37_0).createArgbTextureFromPixels(stackIn_37_1, stackIn_37_2, stackIn_37_3, stackIn_38_4, var6);
           HardwareTexture2D var4Lifetime1 = var19;
-          var19.a(var5.field_l, var5.field_d, (byte) -127);
+          var19.setTextureWrap(var5.field_l, var5.field_d, (byte) -127);
           this.field_b.putUnitWeightValue((long)param1, var19, -123);
           if (param0 == -69) {
             return var19;
@@ -115,9 +115,9 @@ final class sb {
           int stackIn_51_2 = var6;
           int stackIn_51_3 = param0 ^ -69;
           boolean stackIn_52_4 = (0 == var5.field_k) ? false : true;
-          HardwareTexture2D var21 = ((HardwareRenderer) (Object) stackIn_51_0).a(stackIn_51_1, stackIn_51_2, stackIn_51_3, stackIn_52_4, var6);
+          HardwareTexture2D var21 = ((HardwareRenderer) (Object) stackIn_51_0).createArgbTextureFromPixels(stackIn_51_1, stackIn_51_2, stackIn_51_3, stackIn_52_4, var6);
           HardwareTexture2D var4Lifetime2 = var21;
-          var21.a(var5.field_l, var5.field_d, (byte) -127);
+          var21.setTextureWrap(var5.field_l, var5.field_d, (byte) -127);
           this.field_b.putUnitWeightValue((long)param1, var21, -123);
           if (param0 == -69) {
             return var21;
@@ -132,9 +132,9 @@ final class sb {
         int stackIn_44_2 = var6;
         int stackIn_44_3 = param0 ^ -69;
         boolean stackIn_45_4 = (0 == var5.field_k) ? false : true;
-        HardwareTexture2D var20 = ((HardwareRenderer) (Object) stackIn_44_0).a(stackIn_44_1, stackIn_44_2, stackIn_44_3, stackIn_45_4, var6);
+        HardwareTexture2D var20 = ((HardwareRenderer) (Object) stackIn_44_0).createArgbTextureFromPixels(stackIn_44_1, stackIn_44_2, stackIn_44_3, stackIn_45_4, var6);
         HardwareTexture2D var4Lifetime3 = var20;
-        var20.a(var5.field_l, var5.field_d, (byte) -127);
+        var20.setTextureWrap(var5.field_l, var5.field_d, (byte) -127);
         this.field_b.putUnitWeightValue((long)param1, var20, -123);
         if (param0 == -69) {
           return var20;

@@ -12,7 +12,7 @@ final class OpenGlEnvironmentWaterEffect extends RenderEffect {
         String stackIn_9_2 = null;
         try {
           if (!this.field_i) {
-            this.field_b.a(param2, -9135);
+            this.field_b.setActiveTextureBinding(param2, -9135);
             this.field_b.setTextureCombineMode(param0, false);
           }
           if (param1 > 66) {
@@ -141,13 +141,13 @@ final class OpenGlEnvironmentWaterEffect extends RenderEffect {
     final void enableEffect(boolean param0, byte param1) {
         if (param1 < 2) {
           field_j = (OpenGlTextureCombineMode) null;
-          HardwareCubeTexture var3 = this.field_b.O(29190);
+          HardwareCubeTexture var3 = this.field_b.getEnvironmentCubeTexture(29190);
           if (this.field_g) {
             if (var3 != null) {
-              this.field_b.a(1, (byte) 125);
-              this.field_b.a(var3, -9135);
-              this.field_b.a(0, (byte) 59);
-              this.field_b.a(this.field_f.field_a, -9135);
+              this.field_b.setActiveTextureStage(1, (byte) 125);
+              this.field_b.setActiveTextureBinding(var3, -9135);
+              this.field_b.setActiveTextureStage(0, (byte) 59);
+              this.field_b.setActiveTextureBinding(this.field_f.field_a, -9135);
               long var4 = this.field_h.field_d;
               jaggl.OpenGL.glUseProgramObjectARB(var4);
               jaggl.OpenGL.glUniform1iARB(jaggl.OpenGL.glGetUniformLocationARB(var4, "normalSampler"), 0);
@@ -161,15 +161,15 @@ final class OpenGlEnvironmentWaterEffect extends RenderEffect {
           }
           return;
         }
-        HardwareCubeTexture var3Lifetime1 = this.field_b.O(29190);
+        HardwareCubeTexture var3Lifetime1 = this.field_b.getEnvironmentCubeTexture(29190);
         if (!this.field_g) {
           return;
         }
         if (var3Lifetime1 != null) {
-          this.field_b.a(1, (byte) 125);
-          this.field_b.a(var3Lifetime1, -9135);
-          this.field_b.a(0, (byte) 59);
-          this.field_b.a(this.field_f.field_a, -9135);
+          this.field_b.setActiveTextureStage(1, (byte) 125);
+          this.field_b.setActiveTextureBinding(var3Lifetime1, -9135);
+          this.field_b.setActiveTextureStage(0, (byte) 59);
+          this.field_b.setActiveTextureBinding(this.field_f.field_a, -9135);
           long var4Lifetime1 = this.field_h.field_d;
           jaggl.OpenGL.glUseProgramObjectARB(var4Lifetime1);
           jaggl.OpenGL.glUniform1iARB(jaggl.OpenGL.glGetUniformLocationARB(var4Lifetime1, "normalSampler"), 0);
@@ -184,10 +184,10 @@ final class OpenGlEnvironmentWaterEffect extends RenderEffect {
 
     final void disableEffect(boolean param0) {
         if (this.field_i) {
-          this.field_b.a(1, (byte) 52);
-          this.field_b.a((HardwareTexture) null, -9135);
-          this.field_b.a(0, (byte) 27);
-          this.field_b.a((HardwareTexture) null, -9135);
+          this.field_b.setActiveTextureStage(1, (byte) 52);
+          this.field_b.setActiveTextureBinding((HardwareTexture) null, -9135);
+          this.field_b.setActiveTextureStage(0, (byte) 27);
+          this.field_b.setActiveTextureBinding((HardwareTexture) null, -9135);
           jaggl.OpenGL.glUseProgramObjectARB(0L);
           this.field_i = false;
           if (!param0) {

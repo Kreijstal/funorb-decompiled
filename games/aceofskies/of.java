@@ -20,7 +20,7 @@ final class of {
           return;
         }
         SoftwareScanlineMask.showLoadingPanel(-113);
-        oi.a(4, 20665);
+        CommonUiArchiveAndFontState.a(4, 20665);
     }
 
     final static int[] a(int param0, int param1, int param2) {

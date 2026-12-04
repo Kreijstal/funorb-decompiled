@@ -14,7 +14,7 @@ final class GzipInflater {
         try {
           int var1_int = -36 % ((-50 - param0) / 48);
           CipherPacketBuffer var2 = LegacyOpenGlCubeTexture.outgoingPacket;
-          while (sa.a(true)) {
+          while (ClientWidgetTheme.a(true)) {
             var2.writeCipheredOpcode(65, 8);
             int fieldTemp$0 = var2.position + 1;
             var2.position = var2.position + 1;

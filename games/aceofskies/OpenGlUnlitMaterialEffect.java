@@ -45,12 +45,12 @@ final class OpenGlUnlitMaterialEffect extends OpenGlMaterialEffect {
         return true;
     }
 
-    final void bindEffectTexture(int param0, int param1, rt param2) {
+    final void bindEffectTexture(int param0, int param1, FixedFunctionOpenGlTexture param2) {
         if (param1 != -1486691000) {
           return;
         }
         try {
-          this.field_a.a(param2, 1);
+          this.field_a.bindTextureOnActiveStage(param2, 1);
           this.field_a.a(param0, (byte) -39);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "np.J(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');

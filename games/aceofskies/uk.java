@@ -10,7 +10,7 @@ final class uk extends IntrusiveNode {
     int field_n;
     static AccountRequestState field_j;
     static int field_g;
-    static km field_f;
+    static QuickChatPhraseArchive field_f;
     int field_k;
 
     final static boolean a(byte param0) {

@@ -1,26 +1,26 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class LegacyOpenGlTexture1D extends rt {
+final class LegacyOpenGlTexture1D extends FixedFunctionOpenGlTexture {
     private int field_l;
     static AircraftDefinition field_k;
     static int field_m;
 
-    final static cd e(int param0) {
+    final static LoginIdentifierInput e(int param0) {
         String var1 = BufferElementType.a(4);
         if (var1 != null &&
           var1.indexOf('@') >= 0) {
           var1 = "";
         }
         if (param0 > 120) {
-          return new cd(BufferElementType.a(4), FlightSession.d(-98));
+          return new LoginIdentifierInput(BufferElementType.a(4), FlightSession.d(-98));
         }
         field_k = (AircraftDefinition) null;
-        return new cd(BufferElementType.a(4), FlightSession.d(-98));
+        return new LoginIdentifierInput(BufferElementType.a(4), FlightSession.d(-98));
     }
 
     final void b(boolean param0, boolean param1) {
-        this.field_j.a((rt) (this), 1);
+        this.field_j.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (this), 1);
         if (!param0) {
           jaggl.OpenGL.glTexParameteri(this.field_f, 10242, param1 ? 10497 : 33071);
           return;
@@ -76,11 +76,11 @@ final class LegacyOpenGlTexture1D extends rt {
         super(param0, 3552, param1, param2, false);
         try {
           this.field_l = param2;
-          this.field_j.a((rt) (this), 1);
+          this.field_j.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (this), 1);
           jaggl.OpenGL.glPixelStorei(3317, 1);
           jaggl.OpenGL.glTexImage1Dub(this.field_f, 0, this.field_b, this.field_l, 0, param4, 5121, param3, 0);
           jaggl.OpenGL.glPixelStorei(3317, 4);
-          this.a(true, -128);
+          this.setLinearFiltering(true, -128);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "ju.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
@@ -98,12 +98,12 @@ final class LegacyOpenGlTexture1D extends rt {
           ld.field_a = ld.field_a + (var2_int >> 3);
           BoundedRandomAccessFile.field_c = BoundedRandomAccessFile.field_c + (param1.readUnsignedShort((byte) 0) << 2);
           int var2_intLifetime1 = param1.readUnsignedByte(57);
-          tj.field_o = (63 & var2_intLifetime1) << 15;
+          OpenGlAffineTransform.field_o = (63 & var2_intLifetime1) << 15;
           BoundedRandomAccessFile.field_c = BoundedRandomAccessFile.field_c + (var2_intLifetime1 >> 6);
-          tj.field_o = tj.field_o + (param1.readUnsignedByte(-81) << 7);
+          OpenGlAffineTransform.field_o = OpenGlAffineTransform.field_o + (param1.readUnsignedByte(-81) << 7);
           int var2_intLifetime2 = param1.readUnsignedByte(-56);
           HighscoreNameEntry.field_b = 65536 & var2_intLifetime2 << 16;
-          tj.field_o = tj.field_o + (var2_intLifetime2 >> 1);
+          OpenGlAffineTransform.field_o = OpenGlAffineTransform.field_o + (var2_intLifetime2 >> 1);
           HighscoreNameEntry.field_b = HighscoreNameEntry.field_b + param1.readUnsignedShort((byte) 0);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "ju.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

@@ -346,7 +346,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           this.field_v = (EditableTextField) ((Object) new ValidatedTextField(param0, (WidgetEventListener) (this), 100));
           this.field_x = (EditableTextField) ((Object) new ValidatedTextField("", (WidgetEventListener) (this), 20));
           if (!this.field_C) {
-            this.field_D = new InteractiveWidget(ms.field_a, (WidgetEventListener) null);
+            this.field_D = new InteractiveWidget(IndexBufferBinding.field_a, (WidgetEventListener) null);
             InteractiveWidget stackIn_18_1 = null;
             InteractiveWidget stackIn_18_2 = null;
             if (!this.field_E) {
@@ -354,7 +354,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             } else {
               InteractiveWidget stackIn_19_1 = null;
               InteractiveWidget stackIn_19_2 = null;
-              stackIn_19_3 = nu.field_a;
+              stackIn_19_3 = PowerIconSpriteDataState.field_a;
             }
             this.field_z = new InteractiveWidget(stackIn_19_3, (WidgetEventListener) null);
             if (this.field_B) {
@@ -377,7 +377,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_w.field_e = (WidgetRenderer) ((Object) var6);
           }
           if (this.field_w != null) {
-            this.field_w.field_k = cl.field_db;
+            this.field_w.field_k = ContactListEntry.field_db;
           }
           if (this.field_C) {
             this.field_z.field_k = WeightedObjectCache.field_d;

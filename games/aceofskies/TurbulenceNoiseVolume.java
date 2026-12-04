@@ -4,7 +4,7 @@
 class TurbulenceNoiseVolume extends FixedPointNoiseVolumeGenerator {
     static volatile int field_m;
     private int field_j;
-    static ej field_n;
+    static QuickChatParameterType field_n;
     private byte[] field_l;
     static int[] field_p;
     private int field_o;
@@ -96,12 +96,12 @@ class TurbulenceNoiseVolume extends FixedPointNoiseVolumeGenerator {
         this.field_o = 0;
         this.field_j = 0;
         if (param0 != -30042) {
-          field_n = (ej) null;
+          field_n = (QuickChatParameterType) null;
         }
     }
 
     static {
         field_m = -1;
-        field_n = new ej(11, 0, 1, 2);
+        field_n = new QuickChatParameterType(11, 0, 1, 2);
     }
 }

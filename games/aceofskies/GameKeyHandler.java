@@ -23,12 +23,12 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             } else {
               var2_int = -1;
             }
-            if (fb.field_a >= 0 &&
+            if (ClientInputSnapshot.field_a >= 0 &&
               var2_int >= 0) {
-              RendererBitmapFont.field_b[fb.field_a] = var2_int;
-              fb.field_a = 127 & fb.field_a + 1;
-              if (fb.field_a == MenuInputState.field_h) {
-                fb.field_a = -1;
+              RendererBitmapFont.field_b[ClientInputSnapshot.field_a] = var2_int;
+              ClientInputSnapshot.field_a = 127 & ClientInputSnapshot.field_a + 1;
+              if (ClientInputSnapshot.field_a == MenuInputState.field_h) {
+                ClientInputSnapshot.field_a = -1;
               }
             }
             if (var2_int >= 0) {
@@ -85,12 +85,12 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             } else {
               var2_int = -1;
             }
-            if (fb.field_a >= 0 &&
+            if (ClientInputSnapshot.field_a >= 0 &&
               var2_int >= 0) {
-              RendererBitmapFont.field_b[fb.field_a] = ~var2_int;
-              fb.field_a = fb.field_a + 1 & 127;
-              if (fb.field_a == MenuInputState.field_h) {
-                fb.field_a = -1;
+              RendererBitmapFont.field_b[ClientInputSnapshot.field_a] = ~var2_int;
+              ClientInputSnapshot.field_a = ClientInputSnapshot.field_a + 1 & 127;
+              if (ClientInputSnapshot.field_a == MenuInputState.field_h) {
+                ClientInputSnapshot.field_a = -1;
               }
             }
           }
@@ -124,7 +124,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
           if (null != OpenGlBuffer.field_d) {
-            fb.field_a = -1;
+            ClientInputSnapshot.field_a = -1;
           }
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "bs.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
@@ -138,7 +138,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           if (~param2 >= param0) {
             throw new IllegalArgumentException();
           }
-          if (mg.a(param2, (byte) -20)) {
+          if (mg.isPowerOfTwoOrZero(param2, (byte) -20)) {
             int stackIn_4_0 = (int)((4294967295L & (long)param1.nextInt()) * (long)param2 >> 32);
             return stackIn_4_0;
           }

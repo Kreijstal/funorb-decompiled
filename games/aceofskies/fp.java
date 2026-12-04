@@ -11,7 +11,7 @@ final class fp extends IntrusiveNode {
     final static boolean a(byte param0, boolean param1) {
         try {
           if (null == MenuInputState.field_b) {
-            MenuInputState.field_b = ConfirmedEmailAvailabilityValidator.field_j.requestDirectSocket(2, ca.field_g, sg.field_b);
+            MenuInputState.field_b = ConfirmedEmailAvailabilityValidator.field_j.requestDirectSocket(2, ArchiveLoadingProgress.field_g, sg.field_b);
           }
           if (MenuInputState.field_b.status == 0) {
             return false;
@@ -21,7 +21,7 @@ final class fp extends IntrusiveNode {
           TextLineMetrics.field_e = dupTemp$1;
           ff.field_b = dupTemp$1;
           if (MenuInputState.field_b.status != 1) {
-            ca.field_f = RasterBuffer.field_f;
+            ArchiveLoadingProgress.field_f = RasterBuffer.field_f;
           } else {
             try {
               MidiNote.field_l = new BufferedSocket((java.net.Socket) (MenuInputState.field_b.result), ConfirmedEmailAvailabilityValidator.field_j);
@@ -30,15 +30,15 @@ final class fp extends IntrusiveNode {
               var4.position = 0;
               int stackIn_11_0 = (!param1) ? -1 : -2;
               ScoreSubmission.field_l = stackIn_11_0;
-              kg.field_b = stackIn_11_0;
+              CommonUiAssetLoader.field_b = stackIn_11_0;
               AlphaWidgetContainer.field_w = stackIn_11_0;
-              ca.field_f = qa.field_b;
-              tr.a(LegacyOpenGlCubeTexture.outgoingPacket, ut.field_a, id.field_d, ko.field_f, 0);
+              ArchiveLoadingProgress.field_f = KeyboardIconAndPasswordTextState.field_b;
+              tr.a(LegacyOpenGlCubeTexture.outgoingPacket, ut.field_a, id.field_d, AlternateNumericLoginCredentials.field_f, 0);
               AccountServiceResult.a(-34, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               Throwable decompiledCaughtException = decompiledCaughtParameter0;
               IOException var3 = (IOException) (Object) decompiledCaughtException;
-              ca.field_f = RasterBuffer.field_f;
+              ArchiveLoadingProgress.field_f = RasterBuffer.field_f;
               MenuInputState.field_b = null;
               return true;
             }

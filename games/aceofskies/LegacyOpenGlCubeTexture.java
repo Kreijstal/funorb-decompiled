@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class LegacyOpenGlCubeTexture extends rt {
+final class LegacyOpenGlCubeTexture extends FixedFunctionOpenGlTexture {
     private int field_m;
     static CipherPacketBuffer outgoingPacket;
     static String field_l;
@@ -33,11 +33,11 @@ final class LegacyOpenGlCubeTexture extends rt {
         this.field_m = -1;
         this.field_n = -1;
         try {
-          this.field_j.a((rt) (this), 1);
+          this.field_j.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (this), 1);
           for (int var7_int = 0; var7_int < 6; var7_int++) {
             jaggl.OpenGL.glTexImage2Dub(var7_int + 34069, 0, this.field_b, param2, param2, 0, param5, 5121, param4[var7_int], 0);
           }
-          this.a(true, -128);
+          this.setLinearFiltering(true, -128);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "q.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
         }

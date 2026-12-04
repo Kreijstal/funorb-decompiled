@@ -3,7 +3,7 @@
  */
 final class AccountRequestState {
     static int[] field_c;
-    static fn field_a;
+    static LoginCredentials field_a;
     static String loadingMessage;
 
     public final String toString() {
@@ -23,20 +23,20 @@ final class AccountRequestState {
     final static void a(byte param0) {
         if (param0 != -2) {
           loadingMessage = (String) null;
-          if (224 <= gn.field_a) {
-            rt.b(256, (byte) -106);
+          if (224 <= ScorchSpriteDataState.field_a) {
+            FixedFunctionOpenGlTexture.setSoundEffectVolume(256, (byte) -106);
             return;
           }
-          int var1 = gn.field_a % 32;
-          rt.b(-var1 + (32 + gn.field_a), (byte) -116);
+          int var1 = ScorchSpriteDataState.field_a % 32;
+          FixedFunctionOpenGlTexture.setSoundEffectVolume(-var1 + (32 + ScorchSpriteDataState.field_a), (byte) -116);
           return;
         }
-        if (224 <= gn.field_a) {
-          rt.b(256, (byte) -106);
+        if (224 <= ScorchSpriteDataState.field_a) {
+          FixedFunctionOpenGlTexture.setSoundEffectVolume(256, (byte) -106);
           return;
         }
-        int var1Lifetime1 = gn.field_a % 32;
-        rt.b(-var1Lifetime1 + (32 + gn.field_a), (byte) -116);
+        int var1Lifetime1 = ScorchSpriteDataState.field_a % 32;
+        FixedFunctionOpenGlTexture.setSoundEffectVolume(-var1Lifetime1 + (32 + ScorchSpriteDataState.field_a), (byte) -116);
     }
 
     final static AccountServiceResult createAccountErrorResult(int param0, int param1, String param2) {

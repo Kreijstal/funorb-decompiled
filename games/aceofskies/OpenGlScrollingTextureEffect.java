@@ -2,8 +2,8 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
-    static ej field_e;
-    private si field_f;
+    static QuickChatParameterType field_e;
+    private OpenGlDisplayListBlock field_f;
     private qe field_g;
     static Vector2 field_d;
 
@@ -11,19 +11,19 @@ final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
         if (param0 <= 5) {
           return;
         }
-        this.field_f.a(-23085, '\001');
-        this.field_a.a(false, 1);
-        this.field_a.a((rt) null, 1);
-        this.field_a.a(false, 0);
+        this.field_f.callDisplayList(-23085, '\001');
+        this.field_a.selectOpenGlTextureUnit(false, 1);
+        this.field_a.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
+        this.field_a.selectOpenGlTextureUnit(false, 0);
     }
 
     OpenGlScrollingTextureEffect(OpenGlRenderer param0, qe param1) {
         super(param0);
         try {
           this.field_g = param1;
-          this.field_f = new si(param0, 2);
-          this.field_f.a((byte) 82, 0);
-          this.field_a.a(false, 1);
+          this.field_f = new OpenGlDisplayListBlock(param0, 2);
+          this.field_f.beginDisplayList((byte) 82, 0);
+          this.field_a.selectOpenGlTextureUnit(false, 1);
           if (this.field_g.field_d) {
             jaggl.OpenGL.glTexGeni(8194, 9472, 9217);
             jaggl.OpenGL.glEnable(3170);
@@ -32,17 +32,17 @@ final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
           jaggl.OpenGL.glTexGeni(8193, 9472, 9216);
           jaggl.OpenGL.glEnable(3168);
           jaggl.OpenGL.glEnable(3169);
-          this.field_a.a(false, 0);
-          this.field_f.b(false);
-          this.field_f.a((byte) -110, 1);
-          this.field_a.a(false, 1);
+          this.field_a.selectOpenGlTextureUnit(false, 0);
+          this.field_f.endDisplayList(false);
+          this.field_f.beginDisplayList((byte) -110, 1);
+          this.field_a.selectOpenGlTextureUnit(false, 1);
           if (this.field_g.field_d) {
             jaggl.OpenGL.glDisable(3170);
           }
           jaggl.OpenGL.glDisable(3168);
           jaggl.OpenGL.glDisable(3169);
-          this.field_a.a(false, 0);
-          this.field_f.b(false);
+          this.field_a.selectOpenGlTextureUnit(false, 0);
+          this.field_f.endDisplayList(false);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "rc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -54,12 +54,12 @@ final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
         }
     }
 
-    final void bindEffectTexture(int param0, int param1, rt param2) {
+    final void bindEffectTexture(int param0, int param1, FixedFunctionOpenGlTexture param2) {
         try {
           if (param1 != -1486691000) {
-            this.field_f = (si) null;
+            this.field_f = (OpenGlDisplayListBlock) null;
           }
-          this.field_a.a(param2, 1);
+          this.field_a.bindTextureOnActiveStage(param2, 1);
           this.field_a.a(param0, (byte) -39);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "rc.J(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
@@ -77,7 +77,7 @@ final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
     final static void c(byte param0) {
         if (SoundCache.field_d == 10 ||
           !ur.b(-125)) {
-          rl.a((byte) 0);
+          VertexAttributeFormat.a((byte) 0);
           SoundCache.field_d = 11;
         }
         int var1 = 8 % ((63 - param0) / 57);
@@ -97,7 +97,7 @@ final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
         float var6 = stackIn_3_0;
         boolean stackIn_6_0 = !((param1 & 128) == 0);
         boolean var7 = stackIn_6_0;
-        this.field_a.a(false, 1);
+        this.field_a.selectOpenGlTextureUnit(false, 1);
         if (!var7) {
           rn.field_b[2] = var6;
           rn.field_b[0] = 0.0f;
@@ -120,7 +120,7 @@ final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
         }
         if (!this.field_g.field_d) {
           int var8 = (int)(var5 * (float)this.field_a.field_hb * 16.0f);
-          this.field_a.a(this.field_g.field_c[var8 % 16], param0 ^ -66);
+          this.field_a.bindTextureOnActiveStage(this.field_g.field_c[var8 % 16], param0 ^ -66);
         } else {
           rn.field_b[2] = 0.0f;
           rn.field_b[0] = 0.0f;
@@ -128,7 +128,7 @@ final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
           rn.field_b[3] = (float)this.field_a.field_hb * var5 % 1.0f;
           jaggl.OpenGL.glTexGenfv(8194, 9473, rn.field_b, 0);
         }
-        this.field_a.a(false, 0);
+        this.field_a.selectOpenGlTextureUnit(false, 0);
     }
 
     final static int b(byte param0, int param1, int param2) {
@@ -145,7 +145,7 @@ final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
               int var6 = IntrusiveDeque.a(true, OpenGlReflectionCubeMapEffect.field_g[var3_int], true);
               int var7 = -(var6 >> 1) + ri.field_a;
               var4 = var4 + TextLayout.field_a;
-              if (rl.a((byte) -21, param1, param2, var6 + (ud.field_g << 1), FramePresentationException.field_h + (OpenGlTextureCombineMode.field_c << 1), -ud.field_g + var7, var4)) {
+              if (VertexAttributeFormat.a((byte) -21, param1, param2, var6 + (ud.field_g << 1), FramePresentationException.field_h + (OpenGlTextureCombineMode.field_c << 1), -ud.field_g + var7, var4)) {
                 int stackIn_9_0 = var5;
                 return stackIn_9_0;
               }
@@ -165,19 +165,19 @@ final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
     }
 
     final void enableEffect(boolean param0, boolean param1) {
-        this.field_f.a(-23085, '\0');
+        this.field_f.callDisplayList(-23085, '\0');
         if (this.field_g.field_d) {
-          this.field_a.a(false, 1);
-          this.field_a.a(this.field_g.field_g, 1);
-          this.field_a.a(false, 0);
+          this.field_a.selectOpenGlTextureUnit(false, 1);
+          this.field_a.bindTextureOnActiveStage(this.field_g.field_g, 1);
+          this.field_a.selectOpenGlTextureUnit(false, 0);
         }
         if (param0) {
-          field_e = (ej) null;
+          field_e = (QuickChatParameterType) null;
         }
     }
 
     static {
-        field_e = new ej(12, 0, 1, 0);
+        field_e = new QuickChatParameterType(12, 0, 1, 0);
         field_d = new Vector2();
     }
 }

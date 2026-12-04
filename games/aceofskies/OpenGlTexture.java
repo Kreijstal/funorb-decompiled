@@ -9,7 +9,7 @@ abstract class OpenGlTexture implements HardwareTexture {
     BufferElementType field_c;
     private int field_b;
     int field_e;
-    private ke field_a;
+    private TextureFilter field_a;
 
     protected final void finalize() throws Throwable {
         this.queueTextureDeletion(-1);
@@ -32,11 +32,11 @@ abstract class OpenGlTexture implements HardwareTexture {
         }
     }
 
-    public void a(byte param0) {
+    public void bindTexture(byte param0) {
         if (param0 != -50) {
           this.field_c = (BufferElementType) null;
         }
-        int var2 = this.field_g.M(7693);
+        int var2 = this.field_g.getActiveTextureStageIndex(7693);
         int var3 = this.field_g.field_Hc[var2];
         if (var3 != this.field_e) {
           if (var3 != 0) {
@@ -54,11 +54,11 @@ abstract class OpenGlTexture implements HardwareTexture {
         int var22 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param2 > 0 &&
-            !mg.a(param2, (byte) 0)) {
+            !mg.isPowerOfTwoOrZero(param2, (byte) 0)) {
             throw new IllegalArgumentException("");
           }
           if (param3 > 0 &&
-            !mg.a(param3, (byte) 103)) {
+            !mg.isPowerOfTwoOrZero(param3, (byte) 103)) {
             throw new IllegalArgumentException("");
           }
           if (!param1) {
@@ -124,7 +124,7 @@ abstract class OpenGlTexture implements HardwareTexture {
     }
 
     private final void applyTextureFilterParameters(byte param0) {
-        this.field_g.a((HardwareTexture) (this), -9135);
+        this.field_g.setActiveTextureBinding((HardwareTexture) (this), -9135);
         int var2 = 122 / ((param0 - 86) / 39);
         if (CachedArchiveProvider.field_A == this.field_a) {
           jaggl.OpenGL.glTexParameteri(this.field_e, 10241, this.field_f ? 9987 : 9729);
@@ -147,11 +147,11 @@ abstract class OpenGlTexture implements HardwareTexture {
         int var22 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (0 < param3 &&
-            !mg.a(param3, (byte) 114)) {
+            !mg.isPowerOfTwoOrZero(param3, (byte) 114)) {
             throw new IllegalArgumentException("");
           }
           if (param1 > 0 &&
-            !mg.a(param1, (byte) -117)) {
+            !mg.isPowerOfTwoOrZero(param1, (byte) -117)) {
             throw new IllegalArgumentException("");
           }
           int var6_int = this.field_h.field_b;
@@ -221,11 +221,11 @@ abstract class OpenGlTexture implements HardwareTexture {
         int var26 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param2 > 0 &&
-            !mg.a(param2, (byte) -12)) {
+            !mg.isPowerOfTwoOrZero(param2, (byte) -12)) {
             throw new IllegalArgumentException("");
           }
           if (param1 > 0 &&
-            !mg.a(param1, (byte) 118)) {
+            !mg.isPowerOfTwoOrZero(param1, (byte) 118)) {
             throw new IllegalArgumentException("");
           }
           if (IterableNodeHashTable.field_g != this.field_h) {
@@ -385,7 +385,7 @@ abstract class OpenGlTexture implements HardwareTexture {
         }
     }
 
-    public void a(ke param0, int param1) {
+    public void setTextureFilter(TextureFilter param0, int param1) {
         String stackIn_8_2 = null;
         try {
           if (this.field_a != param0) {
@@ -393,8 +393,8 @@ abstract class OpenGlTexture implements HardwareTexture {
             this.applyTextureFilterParameters((byte) 127);
           }
           if (param1 != -31662) {
-            ke var4 = (ke) null;
-            this.a((ke) null, 89);
+            TextureFilter var4 = (TextureFilter) null;
+            this.setTextureFilter((TextureFilter) null, 89);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

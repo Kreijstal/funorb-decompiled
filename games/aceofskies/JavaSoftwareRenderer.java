@@ -50,16 +50,16 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
     final void copyFrontBufferToBack() {
     }
 
-    private final void b(java.awt.Canvas param0, int param1, int param2) {
+    private final void ensureCanvasSurfaceSize(java.awt.Canvas param0, int param1, int param2) {
         CanvasImageBuffer var4 = (CanvasImageBuffer) (this.field_g.findByKey((byte) 106, (long)param0.hashCode()));
         if (var4 != null) {
           if (var4.field_g == param1 &&
             var4.field_h == param2) {
             return;
           }
-          this.a(param0, param1, param2);
+          this.replaceCanvasSurface(param0, param1, param2);
         } else {
-          var4 = oi.a(param0, -30, param1, param2);
+          var4 = CommonUiArchiveAndFontState.createSoftwareCanvasSurface(param0, -30, param1, param2);
           this.field_g.put(123, (long)param0.hashCode(), var4);
         }
     }
@@ -81,7 +81,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         return new int[]{this.field_G, this.field_i, this.field_r, this.field_j};
     }
 
-    private final void f() {
+    private final void updateRasterizerScanlineOffsets() {
         for (int var1 = 0; var1 < this.field_A; var1++) {
         }
         int var1Lifetime1 = this.field_w * this.field_f + this.field_z;
@@ -123,7 +123,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         this.field_C = var2;
         this.field_x = var2.field_c;
         this.field_m = var2.field_b;
-        this.g();
+        this.resetSoftwareRenderContexts();
     }
 
     final RenderSprite createSprite(SpriteData data, boolean preferIndexed) {
@@ -185,7 +185,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
             var7 = new BinaryAlphaJavaSoftwareSprite(this, var23, var5, var6);
           }
         }
-        ((RenderSprite) (var7)).a(data.padLeft, data.padTop, data.padRight, data.padBottom);
+        ((RenderSprite) (var7)).setSpriteInsets(data.padLeft, data.padTop, data.padRight, data.padBottom);
         return (RenderSprite) (var7);
     }
 
@@ -307,8 +307,8 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         try {
           this.field_F = new WeightedObjectCache(256);
           iu discarded$0 = new iu();
-          this.f(1);
-          this.d(0);
+          this.allocateSoftwareRenderContexts(1);
+          this.bindSoftwareContextToCurrentThread(0);
           AccountServiceResult.a(true, 0, true);
           this.field_h = true;
           this.field_B = (int)kh.correctedCurrentTimeMillis(-61);
@@ -324,7 +324,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         this.field_w = 0;
         this.field_k = this.field_f;
         this.field_D = this.field_v;
-        this.f();
+        this.updateRasterizerScanlineOffsets();
     }
 
     final void selectGraphicsHeap(GraphicsMemoryHeap param0) {
@@ -513,7 +513,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         return (RendererBitmapFont) ((Object) new JavaAlphaBitmapFont(this, metrics, glyphSprites, var4, var5));
     }
 
-    private final void f(int param0) {
+    private final void allocateSoftwareRenderContexts(int param0) {
         this.field_A = param0;
         this.field_e = new SoftwareRendererThreadContext[this.field_A];
         for (int var2 = 0; var2 < this.field_A; var2++) {
@@ -528,7 +528,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         }
         try {
           java.awt.Graphics var3 = this.field_l.getGraphics();
-          this.field_p.a(this.field_q, param1, 0, this.field_n, -57, var3, param0, 0);
+          this.field_p.drawCanvasImageRegion(this.field_q, param1, 0, this.field_n, -57, var3, param0, 0);
         } catch (Exception exception) {
           this.field_l.repaint();
         }
@@ -551,7 +551,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         this.field_k = right;
         this.field_w = top;
         this.field_D = bottom;
-        this.f();
+        this.updateRasterizerScanlineOffsets();
     }
 
     final boolean supportsGraphicsHeaps() {
@@ -613,11 +613,11 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         return (DepthBuffer) ((Object) new SoftwareDepthBuffer(param0, param1));
     }
 
-    private final void a(java.awt.Canvas param0, int param1, int param2) {
+    private final void replaceCanvasSurface(java.awt.Canvas param0, int param1, int param2) {
         CanvasImageBuffer var4 = (CanvasImageBuffer) (this.field_g.findByKey((byte) 106, (long)param0.hashCode()));
         if (var4 != null) {
           var4.unlink(-128);
-          var4 = oi.a(param0, -43, param1, param2);
+          var4 = CommonUiArchiveAndFontState.createSoftwareCanvasSurface(param0, -43, param1, param2);
           this.field_g.put(-32, (long)param0.hashCode(), var4);
           if (this.field_l == param0 &&
             this.field_C == null) {
@@ -635,7 +635,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
               this.field_m = this.field_v;
               this.field_t = this.field_v;
             }
-            this.g();
+            this.resetSoftwareRenderContexts();
           }
           return;
         }
@@ -646,7 +646,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         this.field_i = param1;
         this.field_r = param2;
         this.field_j = param3;
-        this.f();
+        this.updateRasterizerScanlineOffsets();
     }
 
     final void setDepthRange(int param0, int param1) {
@@ -655,7 +655,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         this.field_o = param1;
     }
 
-    private final void a(java.awt.Canvas param0) {
+    private final void removeCanvasSurface(java.awt.Canvas param0) {
         if (param0 == null) {
           this.field_l = null;
           this.field_p = null;
@@ -665,7 +665,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
             this.field_f = 1;
             this.field_m = 1;
             this.field_x = 1;
-            this.g();
+            this.resetSoftwareRenderContexts();
           }
         } else {
           CanvasImageBuffer var2 = (CanvasImageBuffer) (this.field_g.findByKey((byte) 106, (long)param0.hashCode()));
@@ -686,7 +686,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
                 this.field_m = this.field_v;
                 this.field_t = this.field_v;
               }
-              this.g();
+              this.resetSoftwareRenderContexts();
             }
           }
         }
@@ -734,17 +734,17 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
           this.field_m = 1;
         }
         this.field_C = null;
-        this.g();
+        this.resetSoftwareRenderContexts();
     }
 
-    private final void g() {
+    private final void resetSoftwareRenderContexts() {
         for (int var1 = 0; var1 < this.field_A; var1++) {
           this.field_e[var1].resetContextRasterScratch(false);
         }
         this.resetClip();
     }
 
-    private final void d(int param0) {
+    private final void bindSoftwareContextToCurrentThread(int param0) {
         this.field_e[param0].setContextOwner((Runnable) ((Object) Thread.currentThread()), 6);
     }
 
@@ -761,7 +761,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         if (this.field_D > bottom) {
           this.field_D = bottom;
         }
-        this.f();
+        this.updateRasterizerScanlineOffsets();
     }
 
     private final void b(int param0, int param1, int param2, int param3, int param4) {
@@ -817,8 +817,8 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
     JavaSoftwareRenderer(java.awt.Canvas param0, TextureProvider param1, int param2, int param3) {
         this(param1);
         try {
-          this.b(param0, param2, param3);
-          this.a(param0);
+          this.ensureCanvasSurfaceSize(param0, param2, param3);
+          this.removeCanvasSurface(param0);
         } catch (Throwable throwable) {
           throwable.printStackTrace();
           this.a(-9);
@@ -830,7 +830,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         return false;
     }
 
-    final boolean h() {
+    final boolean isSoftwareRasterUnavailable() {
         return this.field_y;
     }
 

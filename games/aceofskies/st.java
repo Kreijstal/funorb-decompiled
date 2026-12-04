@@ -17,7 +17,7 @@ final class st {
           me[] var4 = new me[var3];
           for (int var5 = 0; var3 > var5; var5++) {
             if (!GuestPlayConfirmationForm.a(101, param1)) {
-              int var6 = param1.readBits((byte) 83, eo.a(112, var5 - 1));
+              int var6 = param1.readBits((byte) 83, eo.countSignificantBits(112, var5 - 1));
               var4[var5] = var4[var6];
             } else {
               me var6_ref_me = new me();

@@ -22,7 +22,7 @@ abstract class ud extends IntrusiveNode {
           return;
         }
         try {
-          qn.pcmMixer.removeSubstream(param0.field_g);
+          GameAudioAndLoadingImageState.pcmMixer.removeSubstream(param0.field_g);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "ud.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

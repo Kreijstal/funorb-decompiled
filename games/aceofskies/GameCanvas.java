@@ -17,7 +17,7 @@ final class GameCanvas extends java.awt.Canvas {
 
     final static void a(boolean param0, String param1) {
         try {
-          ke.a(-1, param1);
+          TextureFilter.a(-1, param1);
           if (!param0) {
             String var3 = (String) null;
             GameCanvas.a(true, (String) null);

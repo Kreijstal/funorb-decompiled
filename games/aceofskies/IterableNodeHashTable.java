@@ -11,7 +11,7 @@ final class IterableNodeHashTable implements Iterable {
     private IntrusiveNode iterationCursor;
     private IntrusiveNode lookupCursor;
     IntrusiveNode[] buckets;
-    static ej field_b;
+    static QuickChatParameterType field_b;
 
     final IntrusiveNode get(long param0, byte param1) {
         int var6 = AceOfSkies.obfuscationControl ? 1 : 0;
@@ -122,15 +122,15 @@ final class IterableNodeHashTable implements Iterable {
             var6 = null;
             Object var7 = null;
             if (OpenGlNormalMapGenerator.field_d.field_n != null) {
-              eq.field_e = new BufferedRandomAccessFile(OpenGlNormalMapGenerator.field_d.field_n, 5200, 0);
+              FramebufferEffect.field_e = new BufferedRandomAccessFile(OpenGlNormalMapGenerator.field_d.field_n, 5200, 0);
               OpenGlNormalMapGenerator.field_d.field_n = null;
-              var6 = new SectorCacheStore(255, eq.field_e, new BufferedRandomAccessFile(OpenGlNormalMapGenerator.field_d.field_a, 12000, 0), 2097152);
+              var6 = new SectorCacheStore(255, FramebufferEffect.field_e, new BufferedRandomAccessFile(OpenGlNormalMapGenerator.field_d.field_a, 12000, 0), 2097152);
             }
             if (param3 != -65) {
               ResourceArchive stackIn_4_0 = (ResourceArchive) null;
               return stackIn_4_0;
             }
-            if (eq.field_e != null) {
+            if (FramebufferEffect.field_e != null) {
               if (WhirlpoolHasher.field_i == null) {
                 WhirlpoolHasher.field_i = new BufferedRandomAccessFile[OpenGlNormalMapGenerator.field_d.field_r.length];
               }
@@ -138,7 +138,7 @@ final class IterableNodeHashTable implements Iterable {
                 WhirlpoolHasher.field_i[param5] = new BufferedRandomAccessFile(OpenGlNormalMapGenerator.field_d.field_r[param5], 12000, 0);
                 OpenGlNormalMapGenerator.field_d.field_r[param5] = null;
               }
-              var7 = new SectorCacheStore(param5, eq.field_e, WhirlpoolHasher.field_i[param5], 2097152);
+              var7 = new SectorCacheStore(param5, FramebufferEffect.field_e, WhirlpoolHasher.field_i[param5], 2097152);
             }
             CachedArchiveProvider var8 = OpenGlClientVertexSource.field_c.getOrCreateArchiveSource((byte) -122, (SectorCacheStore) (var6), (SectorCacheStore) (var7), param2, param5);
             if (param1) {
@@ -215,6 +215,6 @@ final class IterableNodeHashTable implements Iterable {
 
     static {
         field_g = new TextureComponentLayout(4);
-        field_b = new ej(14, 0, 4, 1);
+        field_b = new QuickChatParameterType(14, 0, 4, 1);
     }
 }

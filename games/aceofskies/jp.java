@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class jp {
-    static ke field_a;
+    static TextureFilter field_a;
     static int field_b;
 
     final static void a(int param0, SoundPlayback param1) {
@@ -22,7 +22,7 @@ final class jp {
 
     public static void clearStaticReferences(boolean param0) {
         if (!param0) {
-          field_a = (ke) null;
+          field_a = (TextureFilter) null;
           field_a = null;
           return;
         }
@@ -30,7 +30,7 @@ final class jp {
     }
 
     static {
-        field_a = new ke();
+        field_a = new TextureFilter();
         field_b = 50;
     }
 }

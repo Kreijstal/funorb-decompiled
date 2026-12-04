@@ -40,7 +40,7 @@ final class NativeSoftwareRenderSprite extends RenderSprite implements NativeRes
 
     private final native void drawScaledNative(long param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8);
 
-    final void a(float param0, float param1, float param2, float param3, float param4, float param5, int param6, int param7, int param8, int param9) {
+    final void drawAffine(float param0, float param1, float param2, float param3, float param4, float param5, int param6, int param7, int param8, int param9) {
         this.drawAffineNative(this.field_nativeid, param0, param1, param2, param3, param4, param5, param6, param7, param8, param9);
     }
 
@@ -52,7 +52,7 @@ final class NativeSoftwareRenderSprite extends RenderSprite implements NativeRes
         return this.getNativePaddedWidth(this.field_nativeid);
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void setSpriteInsets(int param0, int param1, int param2, int param3) {
         this.setNativeInsets(this.field_nativeid, param0, param1, param2, param3);
     }
 

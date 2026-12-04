@@ -10,9 +10,9 @@ final class Direct3DIndexBuffer implements HardwareIndexBuffer {
     private int requestedSize;
     private boolean dynamic;
 
-    public final jaclib.memory.Buffer a(boolean param0, int param1) {
+    public final jaclib.memory.Buffer lockIndexBuffer(boolean param0, int param1) {
         if (param1 != 32570) {
-          this.a(75, -106);
+          this.ensureBufferCapacity(75, -106);
           if (this.buffer == null) {
             return null;
           }
@@ -40,7 +40,7 @@ final class Direct3DIndexBuffer implements HardwareIndexBuffer {
         return null;
     }
 
-    public final boolean a(byte param0) {
+    public final boolean unlockIndexBuffer(byte param0) {
         int var2 = 31 % ((-61 - param0) / 59);
         if (!this.locked) {
           return false;
@@ -52,7 +52,7 @@ final class Direct3DIndexBuffer implements HardwareIndexBuffer {
         return false;
     }
 
-    public final void a(int param0, int param1) {
+    public final void ensureBufferCapacity(int param0, int param1) {
         int var3 = 0;
         this.requestedSize = this.elementType.field_c * param1;
         if (this.requestedSize <= this.allocatedSize) {
@@ -66,7 +66,7 @@ final class Direct3DIndexBuffer implements HardwareIndexBuffer {
           }
           if (this.buffer != null) {
             this.buffer.a(1618);
-            this.buffer = this.renderer.field_Rc.a(this.requestedSize, var4, this.elementType != BufferElementType.field_b ? 102 : 101, var3, this.buffer);
+            this.buffer = this.renderer.field_Rc.createOrReplaceIndexBuffer(this.requestedSize, var4, this.elementType != BufferElementType.field_b ? 102 : 101, var3, this.buffer);
             this.allocatedSize = this.requestedSize;
             if (param0 == -12880) {
               return;
@@ -74,7 +74,7 @@ final class Direct3DIndexBuffer implements HardwareIndexBuffer {
             this.requestedSize = -21;
             return;
           }
-          this.buffer = this.renderer.field_Rc.a(this.requestedSize, var4, this.elementType != BufferElementType.field_b ? 102 : 101, var3, this.buffer);
+          this.buffer = this.renderer.field_Rc.createOrReplaceIndexBuffer(this.requestedSize, var4, this.elementType != BufferElementType.field_b ? 102 : 101, var3, this.buffer);
           this.allocatedSize = this.requestedSize;
         }
         if (param0 == -12880) {
@@ -90,7 +90,7 @@ final class Direct3DIndexBuffer implements HardwareIndexBuffer {
           this.allocatedSize = 0;
           this.requestedSize = 0;
           if (param0 != 4665) {
-            this.a((byte) 35);
+            this.unlockIndexBuffer((byte) 35);
             return;
           }
           return;
@@ -100,7 +100,7 @@ final class Direct3DIndexBuffer implements HardwareIndexBuffer {
         if (param0 == 4665) {
           return;
         }
-        this.a((byte) 35);
+        this.unlockIndexBuffer((byte) 35);
     }
 
     Direct3DIndexBuffer(HardwareDirect3DRenderer param0, BufferElementType param1, boolean param2) {

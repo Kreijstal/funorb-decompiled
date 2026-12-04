@@ -29,7 +29,7 @@ final class uf {
     }
 
     protected final void finalize() throws Throwable {
-        this.field_c.d(-124, this.field_a);
+        this.field_c.queueAssemblyProgramDeletion(-124, this.field_a);
         super.finalize();
     }
 

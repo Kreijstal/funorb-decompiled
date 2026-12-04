@@ -36,7 +36,7 @@ final class se {
             if (var3_int) {
               var1.readNullTerminatedText(-17883);
             }
-            cl var5 = CachedArchiveProvider.a(var4_ref_String, 17680);
+            ContactListEntry var5 = CachedArchiveProvider.a(var4_ref_String, 17680);
             String var6 = var1.readNullTerminatedText(-17883);
             String var7 = vu.normalizePlayerName(125, (CharSequence) ((Object) var4_ref_String));
             if (var7 == null) {
@@ -49,7 +49,7 @@ final class se {
               }
             }
             if (var5 == null) {
-              var5 = new cl();
+              var5 = new ContactListEntry();
               HardwareRendererNativeHeap.field_g.put(var5, (long)var7.hashCode(), (byte) 56);
               int fieldTemp$0 = OpenGlVertexAttributeDescription.field_a;
               OpenGlVertexAttributeDescription.field_a = OpenGlVertexAttributeDescription.field_a + 1;
@@ -94,15 +94,15 @@ final class se {
           }
           String var4_ref_StringLifetime1 = var1.readNullTerminatedText(-17883);
           String var5_ref = var1.readNullTerminatedText(-17883);
-          cl var6_ref = kg.a(var4_ref_StringLifetime1, (byte) 61);
+          ContactListEntry var6_ref = CommonUiAssetLoader.a(var4_ref_StringLifetime1, (byte) 61);
           if (null == var6_ref) {
-            var6_ref = kg.a(var5_ref, (byte) 61);
+            var6_ref = CommonUiAssetLoader.a(var5_ref, (byte) 61);
             if (var6_ref != null) {
               RasterBuffer.field_a.put(var6_ref, (long)vu.normalizePlayerName(126, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), (byte) 56);
             }
           }
           if (var6_ref == null) {
-            var6_ref = new cl();
+            var6_ref = new ContactListEntry();
             RasterBuffer.field_a.put(var6_ref, (long)vu.normalizePlayerName(126, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), (byte) 56);
             int fieldTemp$1 = RasterStateSnapshot.field_o;
             RasterStateSnapshot.field_o = RasterStateSnapshot.field_o + 1;
@@ -115,7 +115,7 @@ final class se {
           var6_ref.field_bb = (String) (var3Lifetime1);
           var6_ref.field_I = var4_ref_StringLifetime1;
           var6_ref.unlink(-123);
-          cl var7_ref = (cl) (SoundPlayback.field_f.first(268435455));
+          ContactListEntry var7_ref = (ContactListEntry) (SoundPlayback.field_f.first(268435455));
           scanLoop1: while (true) {
             if (var7_ref != null) {
               boolean stackOut_56_0 = OpenGlNormalMapGenerator.a(var7_ref, -115, var6_ref);
@@ -125,7 +125,7 @@ final class se {
                 break scanLoop1;
               }
               if (stackIn_57_0) {
-                var7_ref = (cl) (SoundPlayback.field_f.next((byte) 103));
+                var7_ref = (ContactListEntry) (SoundPlayback.field_f.next((byte) 103));
                 continue;
               }
             }

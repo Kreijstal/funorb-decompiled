@@ -15,10 +15,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (var2 != 0) {
             if (var2 == 1) {
               int var3 = var9.readInt((byte) 117);
-              ds var4 = (ds) (cl.field_eb.first(268435455));
+              ds var4 = (ds) (ContactListEntry.field_eb.first(268435455));
               while (var4 != null) {
                 if (var4.field_g != var3) {
-                  var4 = (ds) (cl.field_eb.next((byte) 103));
+                  var4 = (ds) (ContactListEntry.field_eb.next((byte) 103));
                   continue;
                 }
                 break;
@@ -66,7 +66,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             HardwareNormalCubeMapEffect.field_g = 0;
             sj.field_a = -1;
             TurbulenceNoiseVolume.field_m = -1;
-            si.field_b = true;
+            OpenGlDisplayListBlock.field_b = true;
           }
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "rq.mouseExited(" + (param0 != null ? "{...}" : "null") + ')');
@@ -78,14 +78,14 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         int var23 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param5 > 0 &&
-            !mg.a(param5, (byte) 127)) {
+            !mg.isPowerOfTwoOrZero(param5, (byte) 127)) {
             throw new IllegalArgumentException("");
           }
           if (param6 > ~param3 &&
-            !mg.a(param3, (byte) 21)) {
+            !mg.isPowerOfTwoOrZero(param3, (byte) 21)) {
             throw new IllegalArgumentException("");
           }
-          int var7_int = rl.a(param6 + 5, param4);
+          int var7_int = VertexAttributeFormat.getOpenGlPixelFormatSize(param6 + 5, param4);
           int var8 = 0;
           int stackIn_10_0 = (param5 >= param3) ? param3 : param5;
           int var9 = stackIn_10_0;
@@ -150,7 +150,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (null != ho.field_b) {
             HardwareNormalCubeMapEffect.field_g = 0;
             AccountNameAvailabilityValidator.field_g = 0;
-            si.field_b = true;
+            OpenGlDisplayListBlock.field_b = true;
             int var2_int = param0.getModifiers();
             if ((8 & var2_int) != 0) {
             }
@@ -190,7 +190,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (ho.field_b != null) {
             HardwareNormalCubeMapEffect.field_g = 0;
-            kg.field_a = param0.getX();
+            CommonUiAssetLoader.field_a = param0.getX();
             SteeringMode.field_e = param0.getY();
             kh.correctedCurrentTimeMillis(-125);
             if (javax.swing.SwingUtilities.isRightMouseButton(param0)) {
@@ -203,7 +203,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             int var2_int = param0.getModifiers();
             if ((var2_int & 8) == 0) {
             }
-            si.field_b = true;
+            OpenGlDisplayListBlock.field_b = true;
             if ((4 & var2_int) != 0) {
             }
             if (0 != (var2_int & 16)) {
@@ -282,7 +282,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             HardwareNormalCubeMapEffect.field_g = 0;
             sj.field_a = param0.getX();
             TurbulenceNoiseVolume.field_m = param0.getY();
-            si.field_b = true;
+            OpenGlDisplayListBlock.field_b = true;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -305,7 +305,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             HardwareNormalCubeMapEffect.field_g = 0;
             sj.field_a = param0.getX();
             TurbulenceNoiseVolume.field_m = param0.getY();
-            si.field_b = true;
+            OpenGlDisplayListBlock.field_b = true;
           }
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "rq.mouseEntered(" + (param0 != null ? "{...}" : "null") + ')');
@@ -318,7 +318,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             HardwareNormalCubeMapEffect.field_g = 0;
             sj.field_a = param0.getX();
             TurbulenceNoiseVolume.field_m = param0.getY();
-            si.field_b = true;
+            OpenGlDisplayListBlock.field_b = true;
           }
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "rq.mouseDragged(" + (param0 != null ? "{...}" : "null") + ')');

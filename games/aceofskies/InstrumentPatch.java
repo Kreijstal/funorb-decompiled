@@ -6,7 +6,7 @@ final class InstrumentPatch extends IntrusiveNode {
     short[] field_n;
     private int[] field_g;
     byte[] field_q;
-    static ej field_j;
+    static QuickChatParameterType field_j;
     byte[] field_k;
     InstrumentEnvelope[] field_o;
     int field_i;
@@ -523,7 +523,7 @@ final class InstrumentPatch extends IntrusiveNode {
     }
 
     static {
-        field_j = new ej(15, 0, 1, 0);
+        field_j = new QuickChatParameterType(15, 0, 1, 0);
         field_l = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
         field_h = new float[]{1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f};
     }

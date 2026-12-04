@@ -13,7 +13,7 @@ final class EmailValidationError {
             PcmSampleStream var3 = (PcmSampleStream) null;
             EmailValidationError.startPcmPlayback(117, (PcmSampleStream) null);
           }
-          qn.pcmMixer.addSubstream(param1);
+          GameAudioAndLoadingImageState.pcmMixer.addSubstream(param1);
           SoundPlayback stackIn_3_0 = var2;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

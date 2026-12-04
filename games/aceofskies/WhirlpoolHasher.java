@@ -147,7 +147,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static fn a(boolean param0, String param1, String param2, long param3, boolean param4) {
+    final static LoginCredentials a(boolean param0, String param1, String param2, long param3, boolean param4) {
         String stackIn_14_2 = null;
         String stackIn_17_2 = null;
         try {
@@ -157,15 +157,15 @@ final class WhirlpoolHasher {
           }
           if (param3 == 0L &&
             param1 != null) {
-            ki stackIn_5_0 = new ki(param1, param2);
-            return (fn) ((Object) stackIn_5_0);
+            NameBasedLoginCredentials stackIn_5_0 = new NameBasedLoginCredentials(param1, param2);
+            return (LoginCredentials) ((Object) stackIn_5_0);
           }
           if (!param0) {
-            pm stackIn_10_0 = new pm(param3, param2);
-            return (fn) ((Object) stackIn_10_0);
+            NumericLoginCredentials stackIn_10_0 = new NumericLoginCredentials(param3, param2);
+            return (LoginCredentials) ((Object) stackIn_10_0);
           }
-          ko stackIn_8_0 = new ko(param3, param2);
-          return (fn) ((Object) stackIn_8_0);
+          AlternateNumericLoginCredentials stackIn_8_0 = new AlternateNumericLoginCredentials(param3, param2);
+          return (LoginCredentials) ((Object) stackIn_8_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
           RuntimeException var6 = decompiledCaughtException;

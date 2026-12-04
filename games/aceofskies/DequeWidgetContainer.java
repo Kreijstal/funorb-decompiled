@@ -513,8 +513,8 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             OpenGlSpriteTexture stackIn_2_0 = (OpenGlSpriteTexture) null;
             return stackIn_2_0;
           }
-          if (!param0.field_Cc && (!mg.a(param6, (byte) -72) ||
-            !mg.a(param7, (byte) -39))) {
+          if (!param0.field_Cc && (!mg.isPowerOfTwoOrZero(param6, (byte) -72) ||
+            !mg.isPowerOfTwoOrZero(param7, (byte) -39))) {
             if (param0.field_u) {
               OpenGlSpriteTexture stackIn_13_0 = new OpenGlSpriteTexture(param0, 34037, param6, param7, param2, param3, param5, param4);
               return stackIn_13_0;

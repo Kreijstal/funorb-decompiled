@@ -12,7 +12,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
     int field_g;
     SystemTask[] field_f;
 
-    final static int a(cd param0, byte param1, cd param2) {
+    final static int a(LoginIdentifierInput param0, byte param1, LoginIdentifierInput param2) {
         String stackIn_5_2 = null;
         String stackIn_8_2 = null;
         try {

@@ -2,16 +2,16 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class po extends ka {
-    private am field_f;
+    private VertexBufferBinding field_f;
     private int field_g;
-    private am field_b;
-    private am field_k;
+    private VertexBufferBinding field_b;
+    private VertexBufferBinding field_k;
     static RenderSprite[] powerIconSprites;
     private int field_d;
-    private am field_c;
+    private VertexBufferBinding field_c;
     static int activeMenuId;
     static int field_j;
-    private ms field_i;
+    private IndexBufferBinding field_i;
 
     final static void a(fp param0, byte param1, int param2) {
         try {
@@ -128,44 +128,44 @@ final class po extends ka {
 
     final void b(int param0) {
         if (null != this.field_c) {
-          this.field_c.a(true);
+          this.field_c.releaseVertexBufferBinding(true);
           if (null != this.field_b) {
-            this.field_b.a(true);
+            this.field_b.releaseVertexBufferBinding(true);
           }
           if (null != this.field_k) {
-            this.field_k.a(true);
+            this.field_k.releaseVertexBufferBinding(true);
           }
           if (null != this.field_f) {
-            this.field_f.a(true);
+            this.field_f.releaseVertexBufferBinding(true);
           }
           if (param0 != 0) {
             CharSequence var3 = (CharSequence) null;
             po.a(-108, (CharSequence) null, true);
           }
           if (null != this.field_i) {
-            this.field_i.b((byte) 29);
+            this.field_i.releaseIndexBufferBinding((byte) 29);
           }
           return;
         }
         if (null != this.field_b) {
-          this.field_b.a(true);
+          this.field_b.releaseVertexBufferBinding(true);
         }
         if (null != this.field_k) {
-          this.field_k.a(true);
+          this.field_k.releaseVertexBufferBinding(true);
         }
         if (null != this.field_f) {
-          this.field_f.a(true);
+          this.field_f.releaseVertexBufferBinding(true);
         }
         if (param0 == 0) {
           if (null != this.field_i) {
-            this.field_i.b((byte) 29);
+            this.field_i.releaseIndexBufferBinding((byte) 29);
           }
           return;
         }
         CharSequence var3Lifetime1 = (CharSequence) null;
         po.a(-108, (CharSequence) null, true);
         if (null != this.field_i) {
-          this.field_i.b((byte) 29);
+          this.field_i.releaseIndexBufferBinding((byte) 29);
         }
         return;
     }
@@ -184,25 +184,25 @@ final class po extends ka {
           this.field_g = param1;
           if (param3 ||
             tt.a(this.field_g, true, this.field_d)) {
-            this.field_c = new am(OpenGlRenderbuffer.a((byte) 117, this.field_g, this.field_d));
+            this.field_c = new VertexBufferBinding(OpenGlRenderbuffer.a((byte) 117, this.field_g, this.field_d));
           }
           if (param3 ||
             HardwareReflectionCubeMapEffect.hasMaterialFlag2048(this.field_g, this.field_d, (byte) 91)) {
-            this.field_b = new am(ReflectionCheckQueueAndPalette.a(22847, this.field_d, this.field_g));
+            this.field_b = new VertexBufferBinding(ReflectionCheckQueueAndPalette.a(22847, this.field_d, this.field_g));
           }
           if (param3 ||
-            si.a(this.field_d, 2, this.field_g)) {
-            this.field_k = new am(AlphaWidgetContainer.c(14834, this.field_g, this.field_d));
+            OpenGlDisplayListBlock.a(this.field_d, 2, this.field_g)) {
+            this.field_k = new VertexBufferBinding(AlphaWidgetContainer.c(14834, this.field_g, this.field_d));
           }
           if (param3 ||
             ScoreSubmission.a(0, this.field_d, this.field_g)) {
-            this.field_f = new am(ln.a(17, this.field_g, this.field_d));
+            this.field_f = new VertexBufferBinding(ln.a(17, this.field_g, this.field_d));
           }
           if (!param3 &&
             !BufferElementType.a(this.field_d, this.field_g, (byte) 21)) {
             return;
           }
-          this.field_i = new ms(IterableDualLinkDeque.a(true, this.field_g, this.field_d));
+          this.field_i = new IndexBufferBinding(IterableDualLinkDeque.a(true, this.field_g, this.field_d));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

@@ -31,42 +31,42 @@ final class qq {
     }
 
     final static void a(byte param0) {
-        if (null != du.menuActionLabels) {
+        if (null != VertexDataBuffer.menuActionLabels) {
           return;
         }
-        du.menuActionLabels = new String[23];
-        du.menuActionLabels[4] = DiskCacheWorker.field_b;
-        du.menuActionLabels[11] = OpenGlReflectionCubeMapEffect.field_h;
-        du.menuActionLabels[0] = HighscoreNameEntry.field_c;
-        du.menuActionLabels[16] = LegacyOpenGlCubeTexture.field_l;
-        du.menuActionLabels[1] = s.field_h;
-        du.menuActionLabels[12] = ByteStorage.field_a;
-        du.menuActionLabels[6] = ViewportSizingController.field_i;
-        du.menuActionLabels[5] = ViewportSizingController.field_i;
-        du.menuActionLabels[14] = so.field_a;
-        du.menuActionLabels[15] = iu.field_e;
-        du.menuActionLabels[7] = ic.field_a;
-        du.menuActionLabels[3] = me.field_a;
-        du.menuActionLabels[13] = NetworkGameClient.field_C;
-        du.menuActionLabels[2] = OpenGlRidgedNoiseVolume.field_v;
-        du.menuActionLabels[17] = ve.field_a;
-        du.menuActionLabels[19] = iu.field_f;
-        du.menuActionLabels[8] = tq.field_e[0];
-        du.menuActionLabels[20] = ArchiveSourceManager.field_i;
+        VertexDataBuffer.menuActionLabels = new String[23];
+        VertexDataBuffer.menuActionLabels[4] = DiskCacheWorker.field_b;
+        VertexDataBuffer.menuActionLabels[11] = OpenGlReflectionCubeMapEffect.field_h;
+        VertexDataBuffer.menuActionLabels[0] = HighscoreNameEntry.field_c;
+        VertexDataBuffer.menuActionLabels[16] = LegacyOpenGlCubeTexture.field_l;
+        VertexDataBuffer.menuActionLabels[1] = s.field_h;
+        VertexDataBuffer.menuActionLabels[12] = ByteStorage.field_a;
+        VertexDataBuffer.menuActionLabels[6] = ViewportSizingController.field_i;
+        VertexDataBuffer.menuActionLabels[5] = ViewportSizingController.field_i;
+        VertexDataBuffer.menuActionLabels[14] = so.field_a;
+        VertexDataBuffer.menuActionLabels[15] = iu.field_e;
+        VertexDataBuffer.menuActionLabels[7] = ic.field_a;
+        VertexDataBuffer.menuActionLabels[3] = me.field_a;
+        VertexDataBuffer.menuActionLabels[13] = NetworkGameClient.field_C;
+        VertexDataBuffer.menuActionLabels[2] = OpenGlRidgedNoiseVolume.field_v;
+        VertexDataBuffer.menuActionLabels[17] = ve.field_a;
+        VertexDataBuffer.menuActionLabels[19] = iu.field_f;
+        VertexDataBuffer.menuActionLabels[8] = tq.field_e[0];
+        VertexDataBuffer.menuActionLabels[20] = ArchiveSourceManager.field_i;
         if (param0 <= -83) {
-          du.menuActionLabels[18] = so.field_c;
-          du.menuActionLabels[10] = tq.field_e[2];
-          du.menuActionLabels[21] = ki.field_c;
-          du.menuActionLabels[22] = ConfirmedEmailAvailabilityValidator.field_l;
-          du.menuActionLabels[9] = tq.field_e[1];
+          VertexDataBuffer.menuActionLabels[18] = so.field_c;
+          VertexDataBuffer.menuActionLabels[10] = tq.field_e[2];
+          VertexDataBuffer.menuActionLabels[21] = NameBasedLoginCredentials.field_c;
+          VertexDataBuffer.menuActionLabels[22] = ConfirmedEmailAvailabilityValidator.field_l;
+          VertexDataBuffer.menuActionLabels[9] = tq.field_e[1];
           return;
         }
         upgradeSpriteData = (SpriteData[]) null;
-        du.menuActionLabels[18] = so.field_c;
-        du.menuActionLabels[10] = tq.field_e[2];
-        du.menuActionLabels[21] = ki.field_c;
-        du.menuActionLabels[22] = ConfirmedEmailAvailabilityValidator.field_l;
-        du.menuActionLabels[9] = tq.field_e[1];
+        VertexDataBuffer.menuActionLabels[18] = so.field_c;
+        VertexDataBuffer.menuActionLabels[10] = tq.field_e[2];
+        VertexDataBuffer.menuActionLabels[21] = NameBasedLoginCredentials.field_c;
+        VertexDataBuffer.menuActionLabels[22] = ConfirmedEmailAvailabilityValidator.field_l;
+        VertexDataBuffer.menuActionLabels[9] = tq.field_e[1];
     }
 
     private qq() throws Throwable {

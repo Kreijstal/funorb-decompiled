@@ -22,7 +22,7 @@ final class ScorchMark {
             ResourceArchive var3 = (ResourceArchive) null;
             ScorchMark.a((ResourceArchive) null, -26, (byte) 6, 3);
           }
-          boolean stackIn_5_0 = (kg.a(param1, (byte) 61) != null);
+          boolean stackIn_5_0 = (CommonUiAssetLoader.a(param1, (byte) 61) != null);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

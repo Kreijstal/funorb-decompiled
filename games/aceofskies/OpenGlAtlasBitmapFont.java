@@ -3,7 +3,7 @@
  */
 final class OpenGlAtlasBitmapFont extends RendererBitmapFont {
     private OpenGlRenderer field_f;
-    private si field_g;
+    private OpenGlDisplayListBlock field_g;
     private boolean field_e;
     private OpenGlSpriteTexture field_h;
 
@@ -11,18 +11,18 @@ final class OpenGlAtlasBitmapFont extends RendererBitmapFont {
         OpenGlTextureMask var9 = (OpenGlTextureMask) (mask);
         OpenGlSpriteTexture var10 = var9.field_e;
         this.field_f.a((byte) 10);
-        this.field_f.a(this.field_h, 1);
+        this.field_f.bindTextureOnActiveStage(this.field_h, 1);
         if (!this.field_e &&
           !shadowPass) {
-          this.field_f.a(7681, -26625, 7681);
+          this.field_f.setTextureCombineOperations(7681, -26625, 7681);
         } else {
-          this.field_f.a(7681, -26625, 8448);
-          this.field_f.a(34168, 768, 34176, 0);
+          this.field_f.setTextureCombineOperations(7681, -26625, 8448);
+          this.field_f.setOpenGlColorCombineArgument(34168, 768, 34176, 0);
         }
-        this.field_f.a(false, 1);
-        this.field_f.a(var10, 1);
-        this.field_f.a(7681, -26625, 8448);
-        this.field_f.a(34168, 768, 34176, 0);
+        this.field_f.selectOpenGlTextureUnit(false, 1);
+        this.field_f.bindTextureOnActiveStage(var10, 1);
+        this.field_f.setTextureCombineOperations(7681, -26625, 8448);
+        this.field_f.setOpenGlColorCombineArgument(34168, 768, 34176, 0);
         jaggl.OpenGL.glTexGeni(8192, 9472, 9216);
         jaggl.OpenGL.glTexGeni(8193, 9472, 9216);
         float var11 = var10.field_r / (float)var10.field_q;
@@ -33,37 +33,37 @@ final class OpenGlAtlasBitmapFont extends RendererBitmapFont {
         jaggl.OpenGL.glEnable(3169);
         jaggl.OpenGL.glColor4ub((byte)(color >> 16), (byte)(color >> 8), (byte)color, (byte)(color >> 24));
         jaggl.OpenGL.glTranslatef((float)x, (float)y, 0.0f);
-        this.field_g.a(-23085, glyph);
+        this.field_g.callDisplayList(-23085, glyph);
         jaggl.OpenGL.glLoadIdentity();
         jaggl.OpenGL.glDisable(3168);
         jaggl.OpenGL.glDisable(3169);
-        this.field_f.a(5890, 768, 34176, 0);
-        this.field_f.a(8448, -26625, 8448);
-        this.field_f.a((rt) null, 1);
-        this.field_f.a(false, 0);
+        this.field_f.setOpenGlColorCombineArgument(5890, 768, 34176, 0);
+        this.field_f.setTextureCombineOperations(8448, -26625, 8448);
+        this.field_f.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
+        this.field_f.selectOpenGlTextureUnit(false, 0);
         if (this.field_e ||
           shadowPass) {
-          this.field_f.a(5890, 768, 34176, 0);
+          this.field_f.setOpenGlColorCombineArgument(5890, 768, 34176, 0);
         }
     }
 
     final void drawGlyph(char glyph, int x, int y, int color, boolean shadowPass) {
         this.field_f.a((byte) 10);
-        this.field_f.a(this.field_h, 1);
+        this.field_f.bindTextureOnActiveStage(this.field_h, 1);
         if (!this.field_e &&
           !shadowPass) {
-          this.field_f.a(7681, -26625, 7681);
+          this.field_f.setTextureCombineOperations(7681, -26625, 7681);
         } else {
-          this.field_f.a(7681, -26625, 8448);
-          this.field_f.a(34168, 768, 34176, 0);
+          this.field_f.setTextureCombineOperations(7681, -26625, 8448);
+          this.field_f.setOpenGlColorCombineArgument(34168, 768, 34176, 0);
         }
         jaggl.OpenGL.glColor4ub((byte)(color >> 16), (byte)(color >> 8), (byte)color, (byte)(color >> 24));
         jaggl.OpenGL.glTranslatef((float)x, (float)y, 0.0f);
-        this.field_g.a(-23085, glyph);
+        this.field_g.callDisplayList(-23085, glyph);
         jaggl.OpenGL.glLoadIdentity();
         if (this.field_e ||
           shadowPass) {
-          this.field_f.a(5890, 768, 34176, 0);
+          this.field_f.setOpenGlColorCombineArgument(5890, 768, 34176, 0);
         }
     }
 
@@ -181,8 +181,8 @@ final class OpenGlAtlasBitmapFont extends RendererBitmapFont {
           this.field_h = ArchiveSourceManager.a(param0, var6Lifetime1, var6Lifetime1, false, 6406, 6406, 9980, var30);
           this.field_e = true;
         }
-        this.field_h.a(false, -128);
-        this.field_g = new si(param0, 256);
+        this.field_h.setLinearFiltering(false, -128);
+        this.field_g = new OpenGlDisplayListBlock(param0, 256);
         float var7 = this.field_h.field_r / (float)this.field_h.field_q;
         float var8 = this.field_h.field_p / (float)this.field_h.field_o;
         for (int var9 = 0; var9 < 256; var9++) {
@@ -197,7 +197,7 @@ final class OpenGlAtlasBitmapFont extends RendererBitmapFont {
           float var18 = var16 * var8;
           float var19 = (var15 + (float)var12Lifetime1) * var7;
           float var20 = (var16 + (float)var11Lifetime1) * var8;
-          this.field_g.a((byte) 111, var9);
+          this.field_g.beginDisplayList((byte) 111, var9);
           jaggl.OpenGL.glBegin(7);
           jaggl.OpenGL.glTexCoord2f(var17, this.field_h.field_p - var18);
           jaggl.OpenGL.glVertex2i(var14Lifetime1, var13Lifetime1);
@@ -208,7 +208,7 @@ final class OpenGlAtlasBitmapFont extends RendererBitmapFont {
           jaggl.OpenGL.glTexCoord2f(var19, this.field_h.field_p - var18);
           jaggl.OpenGL.glVertex2i(var14Lifetime1 + var12Lifetime1, var13Lifetime1);
           jaggl.OpenGL.glEnd();
-          this.field_g.b(false);
+          this.field_g.endDisplayList(false);
         }
     }
 }

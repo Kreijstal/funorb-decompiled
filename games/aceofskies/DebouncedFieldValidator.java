@@ -76,7 +76,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
               if (!TextureCoordinateGenerationMode.field_a) {
                 param2 = id.field_e;
               } else {
-                param2 = jr.field_p;
+                param2 = QuickChatPhraseDefinition.field_p;
               }
               param1 = 2;
               OpenGlMaterialEffectManager.field_b.setAccountAndClearPassword(se.field_a, 122);

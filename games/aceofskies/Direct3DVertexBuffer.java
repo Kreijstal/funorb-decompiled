@@ -10,7 +10,7 @@ final class Direct3DVertexBuffer implements HardwareVertexBuffer {
     private int requestedSize;
     private boolean locked;
 
-    public final boolean a(int param0, int param1, int param2) {
+    public final boolean allocateVertexBuffer(int param0, int param1, int param2) {
         int var4;
         if (param1 > -112) {
           return true;
@@ -29,13 +29,13 @@ final class Direct3DVertexBuffer implements HardwareVertexBuffer {
           var4 = 1;
         }
         if (this.buffer == null) {
-          this.buffer = this.renderer.field_Rc.a(this.requestedSize, var5, 0, var4, this.buffer);
+          this.buffer = this.renderer.field_Rc.createOrReplaceVertexBuffer(this.requestedSize, var5, 0, var4, this.buffer);
           this.allocatedSize = this.requestedSize;
           boolean stackIn_14_0 = (this.buffer != null);
           return stackIn_14_0;
         }
         this.buffer.a(1618);
-        this.buffer = this.renderer.field_Rc.a(this.requestedSize, var5, 0, var4, this.buffer);
+        this.buffer = this.renderer.field_Rc.createOrReplaceVertexBuffer(this.requestedSize, var5, 0, var4, this.buffer);
         this.allocatedSize = this.requestedSize;
         boolean stackIn_18_0 = (this.buffer != null);
         return stackIn_18_0;
@@ -58,13 +58,13 @@ final class Direct3DVertexBuffer implements HardwareVertexBuffer {
 
     final int b(int param0) {
         if (param0 != 1) {
-          this.a((byte) 105);
+          this.unlockVertexBuffer((byte) 105);
           return this.field_g;
         }
         return this.field_g;
     }
 
-    public final boolean a(byte param0) {
+    public final boolean unlockVertexBuffer(byte param0) {
         if (this.locked) {
           if (jagdx.HResult.succeeded((byte) 73, this.buffer.Unlock())) {
             this.locked = false;
@@ -81,7 +81,7 @@ final class Direct3DVertexBuffer implements HardwareVertexBuffer {
         return true;
     }
 
-    public final jaclib.memory.Buffer a(boolean param0, byte param1) {
+    public final jaclib.memory.Buffer lockVertexBuffer(boolean param0, byte param1) {
         if (null == this.buffer) {
           return null;
         }

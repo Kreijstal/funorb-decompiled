@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class HudMessage extends IntrusiveNode {
-    static ej field_g;
+    static QuickChatParameterType field_g;
     static String field_e;
     private int ageTicks;
     private int colour;
@@ -79,7 +79,7 @@ final class HudMessage extends IntrusiveNode {
     }
 
     static {
-        field_g = new ej(7, 0, 1, 1);
+        field_g = new QuickChatParameterType(7, 0, 1, 1);
         field_e = "That name is not available";
     }
 }

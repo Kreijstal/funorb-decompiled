@@ -53,7 +53,7 @@ final class OpenGlDynamicVertexResources {
     }
 
     final void allocateDynamicVertexBuffer(byte param0, OpenGlRenderer param1) {
-        this.field_a = param1.a((byte) -49, 24, (byte[]) null, 196584, true);
+        this.field_a = param1.createVertexArrayBuffer((byte) -49, 24, (byte[]) null, 196584, true);
         OpenGlVertexAttributeDescription discarded$0 = new OpenGlVertexAttributeDescription(this.field_a, 5126, 2, 0);
         OpenGlVertexAttributeDescription discarded$3 = new OpenGlVertexAttributeDescription(this.field_a, 5126, 3, 8);
         if (param0 < 34) {
@@ -67,7 +67,7 @@ final class OpenGlDynamicVertexResources {
     }
 
     OpenGlDynamicVertexResources() {
-        du discarded$0 = new du(786336);
+        VertexDataBuffer discarded$0 = new VertexDataBuffer(786336);
         NameSuggestionsPanel.bitLength((byte) 108, 1600);
     }
 

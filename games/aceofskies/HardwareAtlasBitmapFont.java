@@ -82,7 +82,7 @@ final class HardwareAtlasBitmapFont extends RendererBitmapFont {
               }
             }
           }
-          this.field_e = param0.a(var39, var6Lifetime1, 0, false, var6Lifetime1);
+          this.field_e = param0.createArgbTextureFromPixels(var39, var6Lifetime1, 0, false, var6Lifetime1);
           this.field_g = false;
         } else {
           byte[] var35 = new byte[var6Lifetime1 * var6Lifetime1];
@@ -121,29 +121,29 @@ final class HardwareAtlasBitmapFont extends RendererBitmapFont {
               }
             }
           }
-          if (!param0.a(BufferElementType.field_h, 0, OpenGlIndexBuffer.field_o)) {
+          if (!param0.supportsVolumeTextureFormat(BufferElementType.field_h, 0, OpenGlIndexBuffer.field_o)) {
             int[] var36 = new int[var35.length];
             int[] var28 = var36;
             int[] var8_ref_int__ = var28;
             for (int var9 = 0; var9 < var35.length; var9++) {
               var8_ref_int__[var9] = var35[var9] << 24;
             }
-            this.field_e = param0.a(var36, var6Lifetime1, 0, false, var6Lifetime1);
+            this.field_e = param0.createArgbTextureFromPixels(var36, var6Lifetime1, 0, false, var6Lifetime1);
           } else {
-            this.field_e = param0.a(var35, var6Lifetime1, true, var6Lifetime1, OpenGlIndexBuffer.field_o, false);
+            this.field_e = param0.createPackedByteTexture(var35, var6Lifetime1, true, var6Lifetime1, OpenGlIndexBuffer.field_o, false);
           }
           this.field_g = true;
         }
-        this.field_e.a(jp.field_a, -31662);
-        this.field_h = param0.a(false, (byte) 126);
-        this.field_h.a(20, -121, 20480);
+        this.field_e.setTextureFilter(jp.field_a, -31662);
+        this.field_h = param0.createVertexBuffer(false, (byte) 126);
+        this.field_h.allocateVertexBuffer(20, -121, 20480);
         int var7 = 0;
         while (var7 < 4) {
-          jaclib.memory.Buffer var33 = this.field_h.a(true, (byte) -126);
+          jaclib.memory.Buffer var33 = this.field_h.lockVertexBuffer(true, (byte) -126);
           if (var33 != null) {
-            jaclib.memory.Stream var34 = this.field_f.a(112, var33);
-            float var10 = this.field_e.a(118, (float)var6Lifetime1) / (float)var6Lifetime1;
-            float var11 = this.field_e.a((float)var6Lifetime1, (byte) -32) / (float)var6Lifetime1;
+            jaclib.memory.Stream var34 = this.field_f.getBufferWriteStream(112, var33);
+            float var10 = this.field_e.toTextureU(118, (float)var6Lifetime1) / (float)var6Lifetime1;
+            float var11 = this.field_e.toTextureV((float)var6Lifetime1, (byte) -32) / (float)var6Lifetime1;
             int var24 = 0;
             int var12Lifetime1 = var24;
             while (var24 < 256) {
@@ -204,7 +204,7 @@ final class HardwareAtlasBitmapFont extends RendererBitmapFont {
               var24++;
             }
             var34.a();
-            if (this.field_h.a((byte) -60)) {
+            if (this.field_h.unlockVertexBuffer((byte) -60)) {
               return;
             }
           }
@@ -214,25 +214,25 @@ final class HardwareAtlasBitmapFont extends RendererBitmapFont {
     }
 
     final void drawGlyph(char glyph, int x, int y, int color, boolean shadowPass) {
-        this.field_f.x(-23608);
-        this.field_f.a(this.field_e, -9135);
+        this.field_f.prepareUntexturedGeometry(-23608);
+        this.field_f.setActiveTextureBinding(this.field_e, -9135);
         if (!this.field_g &&
           !shadowPass) {
-          this.field_f.a(Bzip2State.field_C, true, Bzip2State.field_C);
+          this.field_f.setActiveTextureCombineOperations(Bzip2State.field_C, true, Bzip2State.field_C);
         } else {
-          this.field_f.a(Bzip2State.field_C, true, ru.field_a);
-          this.field_f.a((byte) 122, 0, GameKeyHandler.field_a);
-          this.field_f.a((byte) -74, color);
+          this.field_f.setActiveTextureCombineOperations(Bzip2State.field_C, true, ru.field_a);
+          this.field_f.setTextureColorSource((byte) 122, 0, GameKeyHandler.field_a);
+          this.field_f.setTextureFactorColor((byte) -74, color);
         }
-        AffineTransform3D var6 = this.field_f.y(-108);
+        AffineTransform3D var6 = this.field_f.getDrawTransform(-108);
         var6.setIntegerTranslation(0, (byte) 106, x, y);
-        this.field_f.q((byte) 57);
-        this.field_f.a(1, this.field_h, 0);
-        this.field_f.a(this.field_f.field_Eb, (byte) 75);
+        this.field_f.useDrawModelViewTransform((byte) 57);
+        this.field_f.bindVertexStream(1, this.field_h, 0);
+        this.field_f.bindVertexLayout(this.field_f.field_Eb, (byte) 75);
         this.field_f.drawPrimitives(true, OpenGlCubeTexture.field_j, 2, glyph * 4);
         if (this.field_g ||
           shadowPass) {
-          this.field_f.a((byte) 118, 0, CipherPacketBuffer.field_p);
+          this.field_f.setTextureColorSource((byte) 118, 0, CipherPacketBuffer.field_p);
         }
     }
 }

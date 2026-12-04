@@ -199,7 +199,7 @@ class UiWidget extends IntrusiveNode {
         }
         String var5 = PasswordValidator.c((byte) -125);
         if (var5 != null) {
-          ArchiveRequest.field_n.a(10066329, var5, SpriteState.field_o, we.field_c);
+          ArchiveRequest.field_n.drawTooltip(10066329, var5, SpriteState.field_o, we.field_c);
         }
     }
 

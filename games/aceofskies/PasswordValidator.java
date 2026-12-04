@@ -131,7 +131,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_27_0;
           }
           if (NanoFrameTimer.a(var5, var6, (byte) 52)) {
-            String stackIn_30_0 = qa.field_c;
+            String stackIn_30_0 = KeyboardIconAndPasswordTextState.field_c;
             return stackIn_30_0;
           }
           if (!SoftwareFramebuffer.containsNameOrReverse(var6, var5, -115)) {
@@ -167,7 +167,7 @@ final class PasswordValidator extends TextFieldValidator {
             pt stackIn_6_0 = bt.field_a;
             return stackIn_6_0;
           }
-          if (!bu.a(118, var4, var3)) {
+          if (!CommonUiReadiness.a(118, var4, var3)) {
             pt stackIn_9_0 = bt.field_a;
             return stackIn_9_0;
           }

@@ -18,7 +18,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     final void showAccountCreationConnectionFailure(int param0) {
         int var2 = -27 / ((71 - param0) / 52);
-        this.showAccountCreationResult(true, AccountRequestState.createAccountErrorResult(248, 32, rl.field_i), 11);
+        this.showAccountCreationResult(true, AccountRequestState.createAccountErrorResult(248, 32, VertexAttributeFormat.field_i), 11);
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
@@ -66,7 +66,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               if (!param0) {
                 OpenGlBuffer.c(0);
               }
-              var4 = rl.field_i;
+              var4 = VertexAttributeFormat.field_i;
               this.field_eb = true;
             }
           }
@@ -76,10 +76,10 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               this.replaceContent(new RegistrationAgreementPane(this), -30244);
               return;
             }
-            var5.addListenerButton((WidgetEventListener) (this), param2 + 17536, mq.field_i);
+            var5.addListenerButton((WidgetEventListener) (this), param2 + 17536, RendererAuxiliaryCacheEntry.field_i);
           } else {
             if (this.field_eb) {
-              var5.addListenerButton((WidgetEventListener) (this), param2 ^ 17536, mq.field_i);
+              var5.addListenerButton((WidgetEventListener) (this), param2 ^ 17536, RendererAuxiliaryCacheEntry.field_i);
             } else if (param1.statusCode == 5) {
               var5.addActionButton(11, (byte) 105, ln.field_a);
               var5.addActionButton(17, (byte) -126, SoftCacheReference.field_s);
@@ -87,7 +87,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var5.addActionButton(-1, (byte) -51, Bullet.field_j);
             }
             if (param1.statusCode == 3) {
-              var5.addActionButton(7, (byte) -103, lu.field_a);
+              var5.addActionButton(7, (byte) -103, OpenGlFramebufferEffectManager.field_a);
             } else if (param1.statusCode == 6) {
               var5.addActionButton(9, (byte) -41, RendererTransform.field_d);
             }

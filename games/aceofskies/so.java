@@ -18,10 +18,10 @@ final class so {
             SoftwareDepthBuffer.writeAchievementSubmission(param0, 0, var4);
             var4 = (AchievementSubmission) (OpenGlFoamWaterReflectionEffect.field_j.next((byte) 103));
           }
-          IntrusiveNode var2 = wu.field_w.first(268435455);
+          IntrusiveNode var2 = ModelMeshGeometry.field_w.first(268435455);
           while (var2 != null) {
             SoftwareFramebuffer.writeAchievementStateRequest(param0, 0);
-            var2 = wu.field_w.next((byte) 103);
+            var2 = ModelMeshGeometry.field_w.next((byte) 103);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

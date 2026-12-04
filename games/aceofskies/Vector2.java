@@ -202,13 +202,13 @@ final class Vector2 {
           synchronized (var1) {
             CacheReference.field_n = CacheReference.field_n + 1;
             KeyboardEventReadIndex.field_a = ModalDialogHost.field_u;
-            if (param0 > fb.field_a) {
+            if (param0 > ClientInputSnapshot.field_a) {
               for (var2 = 0; var2 < 112; var2++) {
                 FramePresentationException.heldKeys[var2] = false;
               }
-              fb.field_a = MenuInputState.field_h;
+              ClientInputSnapshot.field_a = MenuInputState.field_h;
             } else {
-              while (fb.field_a != MenuInputState.field_h) {
+              while (ClientInputSnapshot.field_a != MenuInputState.field_h) {
                 var2 = RendererBitmapFont.field_b[MenuInputState.field_h];
                 MenuInputState.field_h = 127 & MenuInputState.field_h + 1;
                 if (var2 < 0) {

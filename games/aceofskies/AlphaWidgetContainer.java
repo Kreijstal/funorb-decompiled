@@ -33,7 +33,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
 
     final static boolean c(int param0, int param1, int param2) {
         if (param0 == 14834) {
-          if (!si.a(param2, 2, param1)) {
+          if (!OpenGlDisplayListBlock.a(param2, 2, param1)) {
             return false;
           }
           boolean stackIn_20_0 = qr.a(param1, param0 - 22084, param2);
@@ -47,7 +47,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           return stackIn_27_0 & stackIn_28_1;
         }
         AlphaWidgetContainer.clearStaticReferences(13);
-        if (!si.a(param2, 2, param1)) {
+        if (!OpenGlDisplayListBlock.a(param2, 2, param1)) {
           return false;
         }
         boolean stackIn_5_0 = qr.a(param1, param0 - 22084, param2);

@@ -136,7 +136,7 @@ final class RendererManager {
               int var7_int = var6.field_d;
               if (var7_int != 0) {
                 if (5 == var7_int) {
-                  if (!oi.field_d.ensureIndexLoaded((byte) -90)) {
+                  if (!CommonUiArchiveAndFontState.field_d.ensureIndexLoaded((byte) -90)) {
                     return;
                   }
                   var7_int = LabeledWidgetContainer.a("hw3d", (byte) -95);
@@ -167,7 +167,7 @@ final class RendererManager {
                     }
                   }
                 } else if (var7_int == 1) {
-                  if (!oi.field_d.ensureIndexLoaded((byte) -44)) {
+                  if (!CommonUiArchiveAndFontState.field_d.ensureIndexLoaded((byte) -44)) {
                     return;
                   }
                   var7_int = LabeledWidgetContainer.a("jaclib", (byte) -120);
@@ -188,7 +188,7 @@ final class RendererManager {
                     }
                   }
                 } else if (var7_int == 3) {
-                  if (!oi.field_d.ensureIndexLoaded((byte) 116)) {
+                  if (!CommonUiArchiveAndFontState.field_d.ensureIndexLoaded((byte) 116)) {
                     return;
                   }
                   var7_int = LabeledWidgetContainer.a("jaclib", (byte) 12);
@@ -222,7 +222,7 @@ final class RendererManager {
                   if (var7_int != 2) {
                     throw new IllegalStateException("UT" + var6.field_d);
                   }
-                  if (!oi.field_d.ensureIndexLoaded((byte) -39)) {
+                  if (!CommonUiArchiveAndFontState.field_d.ensureIndexLoaded((byte) -39)) {
                     return;
                   }
                   var7_int = LabeledWidgetContainer.a("jaclib", (byte) 74);
@@ -261,7 +261,7 @@ final class RendererManager {
                   }
                 }
                 try {
-                  GraphicsRenderer var11 = hr.a(iq.field_h, this.field_b, -106, var6.field_a, param0, var6.field_d);
+                  GraphicsRenderer var11 = hr.a(IntegerPayloadNode.field_h, this.field_b, -106, var6.field_a, param0, var6.field_d);
                   if (var11 != null) {
                     vu var8 = new vu(var11, var6, param0);
                     if (var6.a(var8, 0)) {
@@ -281,7 +281,7 @@ final class RendererManager {
                       if (var3 == null) {
                         var8.field_a = kh.correctedCurrentTimeMillis(-75);
                       } else {
-                        ((mj) (var3)).a(true, var8);
+                        ((RendererStateSnapshot) (var3)).restoreRendererState(true, var8);
                       }
                       this.field_d = true;
                       this.field_e = var8;
@@ -358,9 +358,9 @@ final class RendererManager {
     private RendererManager(ResourceArchive param0, ResourceArchive param1, TextureProvider param2, SystemTaskService param3, sn[] param4) {
         this.field_d = false;
         try {
-          oi.field_d = param0;
+          CommonUiArchiveAndFontState.field_d = param0;
           this.field_b = param2;
-          iq.field_h = param1;
+          IntegerPayloadNode.field_h = param1;
           ViewportSizingController.configureNativeLibraryResources((byte) 100, param3, param0);
           this.a((byte) 116, param4);
         } catch (RuntimeException runtimeException) {

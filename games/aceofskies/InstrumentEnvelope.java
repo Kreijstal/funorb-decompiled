@@ -44,7 +44,7 @@ final class InstrumentEnvelope {
             for (int var7 = 0; var7 < var6; var7++) {
               var10[var7] = ((PacketBuffer) ((Object) var5)).readInt((byte) 124);
             }
-            AchievementStateRequest var16_ref = (AchievementStateRequest) (wu.field_w.first(268435455));
+            AchievementStateRequest var16_ref = (AchievementStateRequest) (ModelMeshGeometry.field_w.first(268435455));
             if (var16_ref == null) {
               te.b(true);
               return;
@@ -63,7 +63,7 @@ final class InstrumentEnvelope {
             }
             var12.unlink(-123);
           } else if (var2 == 2) {
-            AchievementStateRequest var14 = (AchievementStateRequest) (wu.field_w.first(268435455));
+            AchievementStateRequest var14 = (AchievementStateRequest) (ModelMeshGeometry.field_w.first(268435455));
             if (var14 == null) {
               te.b(true);
               return;

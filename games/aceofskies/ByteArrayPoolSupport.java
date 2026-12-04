@@ -22,8 +22,8 @@ final class ByteArrayPoolSupport {
               DisplayMode.field_e > 0) {
               int fieldTemp$26 = DisplayMode.field_e - 1;
               DisplayMode.field_e = DisplayMode.field_e - 1;
-              var2_ref_byte__ = fb.field_d[fieldTemp$26];
-              fb.field_d[DisplayMode.field_e] = null;
+              var2_ref_byte__ = ClientInputSnapshot.field_d[fieldTemp$26];
+              ClientInputSnapshot.field_d[DisplayMode.field_e] = null;
               return var2_ref_byte__;
             }
             if (null == HardwareQuadBuffers.field_c) {
@@ -54,8 +54,8 @@ final class ByteArrayPoolSupport {
               DisplayMode.field_e > 0) {
               int fieldTemp$21 = DisplayMode.field_e - 1;
               DisplayMode.field_e = DisplayMode.field_e - 1;
-              var2_ref_byte__Lifetime5 = fb.field_d[fieldTemp$21];
-              fb.field_d[DisplayMode.field_e] = null;
+              var2_ref_byte__Lifetime5 = ClientInputSnapshot.field_d[fieldTemp$21];
+              ClientInputSnapshot.field_d[DisplayMode.field_e] = null;
               return var2_ref_byte__Lifetime5;
             }
             if (null == HardwareQuadBuffers.field_c) {
@@ -94,8 +94,8 @@ final class ByteArrayPoolSupport {
           if (DisplayMode.field_e > 0) {
             int fieldTemp$20 = DisplayMode.field_e - 1;
             DisplayMode.field_e = DisplayMode.field_e - 1;
-            byte[] var2_ref_byte__Lifetime6 = fb.field_d[fieldTemp$20];
-            fb.field_d[DisplayMode.field_e] = null;
+            byte[] var2_ref_byte__Lifetime6 = ClientInputSnapshot.field_d[fieldTemp$20];
+            ClientInputSnapshot.field_d[DisplayMode.field_e] = null;
             return var2_ref_byte__Lifetime6;
           }
           if (null == HardwareQuadBuffers.field_c) {
@@ -114,11 +114,11 @@ final class ByteArrayPoolSupport {
           }
           return new byte[param0];
         }
-        if (0 < ki.field_e) {
-          int fieldTemp$15 = ki.field_e - 1;
-          ki.field_e = ki.field_e - 1;
+        if (0 < NameBasedLoginCredentials.field_e) {
+          int fieldTemp$15 = NameBasedLoginCredentials.field_e - 1;
+          NameBasedLoginCredentials.field_e = NameBasedLoginCredentials.field_e - 1;
           byte[] var2_ref_byte__Lifetime1 = pg.field_c[fieldTemp$15];
-          pg.field_c[ki.field_e] = null;
+          pg.field_c[NameBasedLoginCredentials.field_e] = null;
           return var2_ref_byte__Lifetime1;
         }
         if (param1 < 110) {
@@ -135,8 +135,8 @@ final class ByteArrayPoolSupport {
             DisplayMode.field_e > 0) {
             int fieldTemp$12 = DisplayMode.field_e - 1;
             DisplayMode.field_e = DisplayMode.field_e - 1;
-            byte[] var2_ref_byte__Lifetime2Lifetime1 = fb.field_d[fieldTemp$12];
-            fb.field_d[DisplayMode.field_e] = null;
+            byte[] var2_ref_byte__Lifetime2Lifetime1 = ClientInputSnapshot.field_d[fieldTemp$12];
+            ClientInputSnapshot.field_d[DisplayMode.field_e] = null;
             return var2_ref_byte__Lifetime2Lifetime1;
           }
           if (null == HardwareQuadBuffers.field_c) {
@@ -167,8 +167,8 @@ final class ByteArrayPoolSupport {
             DisplayMode.field_e > 0) {
             int fieldTemp$7 = DisplayMode.field_e - 1;
             DisplayMode.field_e = DisplayMode.field_e - 1;
-            byte[] var2_ref_byte__Lifetime3Lifetime1 = fb.field_d[fieldTemp$7];
-            fb.field_d[DisplayMode.field_e] = null;
+            byte[] var2_ref_byte__Lifetime3Lifetime1 = ClientInputSnapshot.field_d[fieldTemp$7];
+            ClientInputSnapshot.field_d[DisplayMode.field_e] = null;
             return var2_ref_byte__Lifetime3Lifetime1;
           }
           if (null == HardwareQuadBuffers.field_c) {
@@ -207,8 +207,8 @@ final class ByteArrayPoolSupport {
         if (DisplayMode.field_e > 0) {
           int fieldTemp$6 = DisplayMode.field_e - 1;
           DisplayMode.field_e = DisplayMode.field_e - 1;
-          byte[] var2_ref_byte__Lifetime4 = fb.field_d[fieldTemp$6];
-          fb.field_d[DisplayMode.field_e] = null;
+          byte[] var2_ref_byte__Lifetime4 = ClientInputSnapshot.field_d[fieldTemp$6];
+          ClientInputSnapshot.field_d[DisplayMode.field_e] = null;
           return var2_ref_byte__Lifetime4;
         }
         if (null == HardwareQuadBuffers.field_c) {

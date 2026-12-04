@@ -50,7 +50,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_w = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(oi.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, qo.field_b.maxAscent, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(CommonUiArchiveAndFontState.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, qo.field_b.maxAscent, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(HardwareReflectionCubeMapEffect.field_f, var1, (WidgetEventListener) null);
         this.field_v = new InteractiveWidget(SmokeParticle.field_k, (WidgetEventListener) null);
         this.field_y = new InteractiveWidget(dd.field_d, (WidgetEventListener) null);
@@ -66,7 +66,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         var2.setBounds(50, 20, var3, 270, (byte) 124);
         var3 += 50;
         this.addChild(var2, 1);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(this.field_w, 170, var3, (byte) 107, SecondaryKeyHashTable.field_g, sc.field_b));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(this.field_w, 170, var3, (byte) 107, SecondaryKeyHashTable.field_g, WidgetAppearanceLayer.field_b));
         this.field_v.setBounds(40, -var5 + 496 >> 1, var3, var5, (byte) 126);
         this.field_y.setBounds(40, 3 + var4, var3 + 15, 60, (byte) 125);
         this.field_y.field_o = (WidgetEventListener) (this);

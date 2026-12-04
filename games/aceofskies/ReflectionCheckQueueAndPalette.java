@@ -4,7 +4,7 @@
 final class ReflectionCheckQueueAndPalette {
     static IntrusiveDeque field_c;
     private static int[] field_b;
-    static ej field_a;
+    static QuickChatParameterType field_a;
 
     final static boolean a(boolean param0) {
         if (OpenGlBuffer.menuActions[0] != null) {
@@ -18,8 +18,8 @@ final class ReflectionCheckQueueAndPalette {
         GraphicsMemoryHeap.registerMenuLayout(32, new int[]{2, 5}, 400, 260, 5, 498, (byte) -64);
         GraphicsMemoryHeap.registerMenuLayout(32, new int[]{15, 16}, 200, 110, 6, 530, (byte) -65);
         GraphicsMemoryHeap.registerMenuLayout(32, new int[]{12, 13, 5}, 240, 170, 7, 470, (byte) 119);
-        FullscreenStatusDialog.field_K = kn.bigFontMetrics.measureTextWidth((byte) 94, du.menuActionLabels[12]);
-        int var1 = kn.bigFontMetrics.measureTextWidth((byte) 94, du.menuActionLabels[13]);
+        FullscreenStatusDialog.field_K = kn.bigFontMetrics.measureTextWidth((byte) 94, VertexDataBuffer.menuActionLabels[12]);
+        int var1 = kn.bigFontMetrics.measureTextWidth((byte) 94, VertexDataBuffer.menuActionLabels[13]);
         if (FullscreenStatusDialog.field_K < var1) {
           FullscreenStatusDialog.field_K = var1;
         }
@@ -90,7 +90,7 @@ final class ReflectionCheckQueueAndPalette {
           int var3Lifetime2Lifetime1 = (var6 & 16711680 | -16711936 & var5) >>> 8;
           field_b[64 + var2Lifetime2] = var3Lifetime2Lifetime1;
         }
-        field_a = new ej(2, 4, 4, 0);
+        field_a = new QuickChatParameterType(2, 4, 4, 0);
     }
 
     /* Full JVM integer arguments; original narrow signature preserved. */

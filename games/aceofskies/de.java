@@ -78,7 +78,7 @@ final class de implements WidgetRenderer {
           }
           if (-1 != InstrumentEnvelope.field_c) {
             int var1_int = InstrumentEnvelope.field_c;
-            oi.a(-1, param0 + 20573);
+            CommonUiArchiveAndFontState.a(-1, param0 + 20573);
             int stackIn_9_0 = var1_int;
             return stackIn_9_0;
           }

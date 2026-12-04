@@ -24,11 +24,11 @@ final class OpenGlPbuffer extends DualLinkNode {
         field_r = null;
     }
 
-    final static cd snapshotLoginIdentifier(byte param0) {
+    final static LoginIdentifierInput snapshotLoginIdentifier(byte param0) {
         if (param0 != -46) {
-          return (cd) null;
+          return (LoginIdentifierInput) null;
         }
-        return new cd(ve.a(true), oh.a((byte) 114));
+        return new LoginIdentifierInput(ve.a(true), oh.a((byte) 114));
     }
 
     final static GraphicsRenderer createHardwareOpenGlRenderer(int param0, TextureProvider param1, java.awt.Canvas param2, ResourceArchive param3, int param4) {
@@ -51,7 +51,7 @@ final class OpenGlPbuffer extends DualLinkNode {
             throw new RuntimeException("");
           }
           HardwareOpenGlRenderer var8 = new HardwareOpenGlRenderer(var9, param2, var6, param1, param3, param4);
-          var8.f((byte) 101);
+          var8.initializeTextureStageState((byte) 101);
           HardwareOpenGlRenderer stackIn_10_0 = var8;
           return (GraphicsRenderer) ((Object) stackIn_10_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

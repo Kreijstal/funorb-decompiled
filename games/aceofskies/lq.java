@@ -10,7 +10,7 @@ final class lq {
           Throwable decompiledCaughtException = null;
           int var7 = AceOfSkies.obfuscationControl ? 1 : 0;
           try {
-            if (jr.field_u) {
+            if (QuickChatPhraseDefinition.field_u) {
               return true;
             }
             try {

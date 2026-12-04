@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class OpenGlFramebuffer implements up {
+final class OpenGlFramebuffer implements FramebufferBinding {
     private int field_f;
     private int field_a;
     private int field_d;
@@ -11,7 +11,7 @@ final class OpenGlFramebuffer implements up {
     private int field_c;
     private int field_h;
 
-    public final void b(int param0) {
+    public final void unbindFramebuffer(int param0) {
         jaggl.OpenGL.glBindFramebufferEXT(36160, 0);
         if (param0 != 10383) {
           this.field_e = (OpenGlRenderer) null;
@@ -61,9 +61,9 @@ final class OpenGlFramebuffer implements up {
           int[] var21 = var22;
           int[] var2 = var21;
           for (int var3 = 0; var3 < var1_int; var3++) {
-            wu var4_ref_wu = NetworkArchiveRequest.field_y[var3];
+            ModelMeshGeometry var4_ref_wu = NetworkArchiveRequest.field_y[var3];
             var4_ref_wu.b(32767);
-            kg.a(0, var3);
+            CommonUiAssetLoader.a(0, var3);
             int var5 = var4_ref_wu.field_b + var4_ref_wu.field_N >> 1;
             int var6 = var4_ref_wu.field_h + var4_ref_wu.field_J >> 1;
             int var7 = var4_ref_wu.field_A + var4_ref_wu.field_s >> 1;
@@ -111,8 +111,8 @@ final class OpenGlFramebuffer implements up {
               }
             }
             var22[var16] = -2147483648;
-            wu var17 = NetworkArchiveRequest.field_y[var16];
-            kg.a(0, var16);
+            ModelMeshGeometry var17 = NetworkArchiveRequest.field_y[var16];
+            CommonUiAssetLoader.a(0, var16);
             for (int var18 = 0; 3 > var18; var18++) {
               PacketBuffer.field_k[var18] = PacketBuffer.field_k[var18] + PrimitiveTopology.field_a[var15][var18];
             }
@@ -149,12 +149,12 @@ final class OpenGlFramebuffer implements up {
           return 36008;
         }
         if (param0 != -15395) {
-          this.c((byte) -77);
+          this.bindReadFramebuffer((byte) -77);
         }
         return -1;
     }
 
-    public final void a(int param0) {
+    public final void bindFramebuffer(int param0) {
         jaggl.OpenGL.glBindFramebufferEXT(36160, this.field_d);
         this.field_a = this.field_a | 4;
         if (param0 != -19065) {
@@ -163,7 +163,7 @@ final class OpenGlFramebuffer implements up {
         this.field_c = this.getActiveFramebufferTarget(-15395);
     }
 
-    public final void c(byte param0) {
+    public final void bindReadFramebuffer(byte param0) {
         jaggl.OpenGL.glBindFramebufferEXT(36008, this.field_d);
         this.field_a = this.field_a | 1;
         if (param0 <= 79) {
@@ -218,7 +218,7 @@ final class OpenGlFramebuffer implements up {
         }
     }
 
-    public final void c(int param0) {
+    public final void bindDrawFramebuffer(int param0) {
         jaggl.OpenGL.glBindFramebufferEXT(36009, this.field_d);
         if (param0 != -1122) {
           this.field_a = 59;
@@ -228,7 +228,7 @@ final class OpenGlFramebuffer implements up {
     }
 
     protected final void finalize() throws Throwable {
-        this.field_e.a((byte) -85, this.field_d);
+        this.field_e.queueFramebufferDeletion((byte) -85, this.field_d);
         super.finalize();
     }
 
@@ -237,10 +237,10 @@ final class OpenGlFramebuffer implements up {
           AudioOutput.configureAudio(param3, param4, 10);
           MusicPatchPcmStream.field_m = AudioOutput.createOutput(param1, param2, 0, param6);
           RendererBitmapFont.field_a = AudioOutput.createOutput(param1, param2, 1, param7);
-          qn.pcmMixer = new PcmStreamMixer();
+          GameAudioAndLoadingImageState.pcmMixer = new PcmStreamMixer();
           int var8_int = -86 % ((param0 + 12) / 37);
           Vector2.field_c = param7;
-          RendererBitmapFont.field_a.setRootStream(qn.pcmMixer);
+          RendererBitmapFont.field_a.setRootStream(GameAudioAndLoadingImageState.pcmMixer);
           DualLinkNode.field_e = param5;
           DualLinkNode.field_e.setVolume((byte) 125, RendererManager.field_c);
           MusicPatchPcmStream.field_m.setRootStream(DualLinkNode.field_e);
@@ -260,7 +260,7 @@ final class OpenGlFramebuffer implements up {
         return true;
     }
 
-    public final void b(byte param0) {
+    public final void unbindDrawFramebuffer(byte param0) {
         jaggl.OpenGL.glBindFramebufferEXT(36009, 0);
         this.field_a = this.field_a & -3;
         int var2 = -33 / ((-88 - param0) / 38);
@@ -275,7 +275,7 @@ final class OpenGlFramebuffer implements up {
         }
     }
 
-    public final void a(byte param0) {
+    public final void unbindReadFramebuffer(byte param0) {
         if (param0 <= 65) {
           this.field_h = 108;
         }

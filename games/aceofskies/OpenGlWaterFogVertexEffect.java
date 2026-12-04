@@ -16,13 +16,13 @@ final class OpenGlWaterFogVertexEffect extends OpenGlMaterialEffect {
 
     final void enableEffect(boolean param0, boolean param1) {
         this.field_i = param1 ? true : false;
-        this.field_a.a(param0, 1);
-        this.field_a.a(this.field_l, 1);
-        this.field_a.a(34165, -26625, 7681);
-        this.field_a.a(34166, 768, 34176, 0);
-        this.field_a.a(5890, 770, 34176, 2);
-        this.field_a.a(770, 34168, 0, (byte) 95);
-        this.field_a.a(false, 0);
+        this.field_a.selectOpenGlTextureUnit(param0, 1);
+        this.field_a.bindTextureOnActiveStage(this.field_l, 1);
+        this.field_a.setTextureCombineOperations(34165, -26625, 7681);
+        this.field_a.setOpenGlColorCombineArgument(34166, 768, 34176, 0);
+        this.field_a.setOpenGlColorCombineArgument(5890, 770, 34176, 2);
+        this.field_a.setOpenGlAlphaCombineArgument(770, 34168, 0, (byte) 95);
+        this.field_a.selectOpenGlTextureUnit(false, 0);
         this.c(-120);
     }
 
@@ -33,33 +33,33 @@ final class OpenGlWaterFogVertexEffect extends OpenGlMaterialEffect {
           jaggl.OpenGL.glDisable(34336);
           this.field_e = false;
         }
-        this.field_a.a(false, 1);
-        this.field_a.a((rt) null, 1);
+        this.field_a.selectOpenGlTextureUnit(false, 1);
+        this.field_a.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
         if (param0 < 5) {
           OpenGlWaterFogVertexEffect.clearDeclaredStaticReferences(-66);
-          this.field_a.a(8448, -26625, 8448);
-          this.field_a.a(5890, 768, 34176, 0);
-          this.field_a.a(34166, 770, 34176, 2);
-          this.field_a.a(770, 5890, 0, (byte) 93);
-          this.field_a.a(false, 0);
+          this.field_a.setTextureCombineOperations(8448, -26625, 8448);
+          this.field_a.setOpenGlColorCombineArgument(5890, 768, 34176, 0);
+          this.field_a.setOpenGlColorCombineArgument(34166, 770, 34176, 2);
+          this.field_a.setOpenGlAlphaCombineArgument(770, 5890, 0, (byte) 93);
+          this.field_a.selectOpenGlTextureUnit(false, 0);
           if (this.field_j) {
-            this.field_a.a(5890, 768, 34176, 0);
-            this.field_a.a(770, 5890, 0, (byte) 109);
+            this.field_a.setOpenGlColorCombineArgument(5890, 768, 34176, 0);
+            this.field_a.setOpenGlAlphaCombineArgument(770, 5890, 0, (byte) 109);
             this.field_j = false;
             return;
           }
           return;
         }
-        this.field_a.a(8448, -26625, 8448);
-        this.field_a.a(5890, 768, 34176, 0);
-        this.field_a.a(34166, 770, 34176, 2);
-        this.field_a.a(770, 5890, 0, (byte) 93);
-        this.field_a.a(false, 0);
+        this.field_a.setTextureCombineOperations(8448, -26625, 8448);
+        this.field_a.setOpenGlColorCombineArgument(5890, 768, 34176, 0);
+        this.field_a.setOpenGlColorCombineArgument(34166, 770, 34176, 2);
+        this.field_a.setOpenGlAlphaCombineArgument(770, 5890, 0, (byte) 93);
+        this.field_a.selectOpenGlTextureUnit(false, 0);
         if (!this.field_j) {
           return;
         }
-        this.field_a.a(5890, 768, 34176, 0);
-        this.field_a.a(770, 5890, 0, (byte) 109);
+        this.field_a.setOpenGlColorCombineArgument(5890, 768, 34176, 0);
+        this.field_a.setOpenGlAlphaCombineArgument(770, 5890, 0, (byte) 109);
         this.field_j = false;
     }
 
@@ -76,16 +76,16 @@ final class OpenGlWaterFogVertexEffect extends OpenGlMaterialEffect {
           float var5 = (float)var3 - (float)(-var4 + var3) * 0.125f;
           float var6 = (float)var3 - 0.25f * (float)(-var4 + var3);
           jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 0, var6, var5, 1.0f / (float)this.field_a.field_U, (float)this.field_a.field_Lb / 255.0f);
-          this.field_a.a(false, 1);
-          this.field_a.c(2, this.field_a.field_Dc);
-          this.field_a.a(false, 0);
+          this.field_a.selectOpenGlTextureUnit(false, 1);
+          this.field_a.setTextureEnvironmentArgb(2, this.field_a.field_Dc);
+          this.field_a.selectOpenGlTextureUnit(false, 0);
         }
     }
 
     final void refreshEffectState(int param0, boolean param1) {
         if (param0 != 4096) {
-          rt var4 = (rt) null;
-          this.bindEffectTexture(-78, -62, (rt) null);
+          FixedFunctionOpenGlTexture var4 = (FixedFunctionOpenGlTexture) null;
+          this.bindEffectTexture(-78, -62, (FixedFunctionOpenGlTexture) null);
         }
     }
 
@@ -132,22 +132,22 @@ final class OpenGlWaterFogVertexEffect extends OpenGlMaterialEffect {
         }
     }
 
-    final void bindEffectTexture(int param0, int param1, rt param2) {
+    final void bindEffectTexture(int param0, int param1, FixedFunctionOpenGlTexture param2) {
         String stackIn_14_2 = null;
         try {
           if (param2 != null) {
             if (this.field_j) {
-              this.field_a.a(5890, 768, 34176, 0);
-              this.field_a.a(770, 5890, 0, (byte) 79);
+              this.field_a.setOpenGlColorCombineArgument(5890, 768, 34176, 0);
+              this.field_a.setOpenGlAlphaCombineArgument(770, 5890, 0, (byte) 79);
               this.field_j = false;
             }
-            this.field_a.a(param2, param1 + 1486691001);
+            this.field_a.bindTextureOnActiveStage(param2, param1 + 1486691001);
             this.field_a.a(param0, (byte) -39);
           } else if (!this.field_j) {
-            this.field_a.a(this.field_a.field_Vb, 1);
+            this.field_a.bindTextureOnActiveStage(this.field_a.field_Vb, 1);
             this.field_a.a(1, (byte) -39);
-            this.field_a.a(34168, 768, 34176, 0);
-            this.field_a.a(770, 34168, 0, (byte) 80);
+            this.field_a.setOpenGlColorCombineArgument(34168, 768, 34176, 0);
+            this.field_a.setOpenGlAlphaCombineArgument(770, 34168, 0, (byte) 80);
             this.field_j = true;
           }
           if (param1 == -1486691000) {
@@ -192,13 +192,13 @@ final class OpenGlWaterFogVertexEffect extends OpenGlMaterialEffect {
     }
 
     private final void c(int param0) {
-        tj var2 = this.field_a.field_h;
+        OpenGlAffineTransform var2 = this.field_a.field_h;
         if (this.field_i) {
           jaggl.OpenGL.glBindProgramARB(34336, 2147483647 == this.field_a.field_E ? this.field_g.field_a : this.field_d.field_a);
         } else {
           jaggl.OpenGL.glBindProgramARB(34336, this.field_a.field_E == 2147483647 ? this.field_m.field_a : this.field_n.field_a);
         }
-        var2.a((float)this.field_a.field_E, 0.0f, OpenGlBuffer.field_c, -1.0f, -99, 0.0f);
+        var2.transformPlane((float)this.field_a.field_E, 0.0f, OpenGlBuffer.field_c, -1.0f, -99, 0.0f);
         jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 1, OpenGlBuffer.field_c[0], OpenGlBuffer.field_c[1], OpenGlBuffer.field_c[2], OpenGlBuffer.field_c[3]);
         int var3 = 50 % ((-33 - param0) / 55);
         jaggl.OpenGL.glEnable(34336);

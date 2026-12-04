@@ -3,14 +3,14 @@
  */
 abstract class Direct3DTexture {
     TextureComponentLayout field_e;
-    ke field_a;
+    TextureFilter field_a;
     HardwareDirect3DRenderer field_c;
     BufferElementType field_d;
     boolean field_b;
 
     abstract jagdx.IDirect3DBaseTexture getDirect3DTextureHandle(int param0);
 
-    void a(ke param0, int param1) {
+    void setTextureFilter(TextureFilter param0, int param1) {
         if (param1 != -31662) {
           this.field_d = (BufferElementType) null;
           this.field_a = param0;

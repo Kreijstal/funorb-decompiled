@@ -59,9 +59,9 @@ final class LoginIdentifierKind {
             for (int var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               LegacyOpenGlTexture1D.a(965924047, var15);
               if (var6_intLifetime1 != 0) {
-                FlightBody.a(BoundedRandomAccessFile.field_c, var6_intLifetime1, 54, tj.field_o, ld.field_a, HighscoreNameEntry.field_b);
+                FlightBody.a(BoundedRandomAccessFile.field_c, var6_intLifetime1, 54, OpenGlAffineTransform.field_o, ld.field_a, HighscoreNameEntry.field_b);
               } else {
-                FlightBody.a(BoundedRandomAccessFile.field_c, var6_intLifetime1, 56, tj.field_o, ld.field_a, HighscoreNameEntry.field_b);
+                FlightBody.a(BoundedRandomAccessFile.field_c, var6_intLifetime1, 56, OpenGlAffineTransform.field_o, ld.field_a, HighscoreNameEntry.field_b);
               }
             }
             Bullet.a(var5, true);

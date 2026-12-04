@@ -68,7 +68,7 @@ final class ul extends sl {
         if (param2 != -7395) {
           field_t = (String) null;
         }
-        si.a(param1, -32106);
+        OpenGlDisplayListBlock.a(param1, -32106);
     }
 
     ul(int param0) {

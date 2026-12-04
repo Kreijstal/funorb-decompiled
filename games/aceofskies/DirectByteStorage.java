@@ -21,13 +21,13 @@ final class DirectByteStorage extends ByteStorage {
         field_g = null;
     }
 
-    final void a(byte param0, byte[] param1) {
+    final void storeBytes(byte param0, byte[] param1) {
         try {
           this.field_d = java.nio.ByteBuffer.allocateDirect(param1.length);
           this.field_d.position(0);
           if (param0 != 56) {
             byte[] var4 = (byte[]) null;
-            this.a((byte) -3, (byte[]) null);
+            this.storeBytes((byte) -3, (byte[]) null);
           }
           this.field_d.put(param1);
         } catch (RuntimeException runtimeException) {
@@ -35,7 +35,7 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final byte[] b(int param0) {
+    final byte[] copyAllBytes(int param0) {
         byte[] var4 = new byte[this.field_d.capacity()];
         byte[] var2 = var4;
         this.field_d.position(0);
@@ -44,7 +44,7 @@ final class DirectByteStorage extends ByteStorage {
         return var4;
     }
 
-    final byte[] a(int param0, int param1, int param2) {
+    final byte[] copyByteRange(int param0, int param1, int param2) {
         this.field_d.position(param1);
         byte[] var5 = new byte[param2];
         byte[] var4 = var5;

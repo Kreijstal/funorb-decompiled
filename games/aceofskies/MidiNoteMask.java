@@ -81,7 +81,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "idlemessage20min");
                 if (null != var2) {
-                  oi.field_b = UiWidget.a(0, var2);
+                  CommonUiArchiveAndFontState.field_b = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "error_js5crc");
                 if (null != var2) {
@@ -89,7 +89,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "error_js5io");
                 if (var2 != null) {
-                  vi.field_n = UiWidget.a(0, var2);
+                  LayeredWidgetStyle.field_n = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "error_js5connect_full");
                 if (null != var2) {
@@ -97,7 +97,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "error_js5connect");
                 if (null != var2) {
-                  rt.field_g = UiWidget.a(0, var2);
+                  FixedFunctionOpenGlTexture.field_g = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "login_gameupdated");
                 if (null != var2) {
@@ -109,7 +109,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_ineligible");
                 if (var2 != null) {
-                  rl.field_i = UiWidget.a(0, var2);
+                  VertexAttributeFormat.field_i = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "usernameprompt");
                 if (null != var2) {
@@ -1072,7 +1072,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "toserverlist");
                 if (var2 != null) {
-                  lu.field_a = UiWidget.a(0, var2);
+                  OpenGlFramebufferEffectManager.field_a = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "tocustomersupport");
                 if (null != var2) {
@@ -1088,7 +1088,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "justplay");
                 if (null != var2) {
-                  nu.field_a = UiWidget.a(0, var2);
+                  PowerIconSpriteDataState.field_a = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "justplay_excl");
                 if (null != var2) {
@@ -1096,7 +1096,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "login");
                 if (var2 != null) {
-                  ms.field_a = UiWidget.a(0, var2);
+                  IndexBufferBinding.field_a = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "goback");
                 if (var2 != null) {
@@ -1154,7 +1154,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "invalidpass");
                 if (null != var2) {
-                  jr.field_p = UiWidget.a(0, var2);
+                  QuickChatPhraseDefinition.field_p = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "retry");
                 if (var2 != null) {
@@ -1318,7 +1318,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "openinpopupwindow");
                 if (null != var2) {
-                  m.field_g = UiWidget.a(0, var2);
+                  QueuedArchivePayload.field_g = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create");
                 if (null != var2) {
@@ -1498,7 +1498,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_u13terms");
                 if (null != var2) {
-                  cd.field_c = UiWidget.a(0, var2);
+                  LoginIdentifierInput.field_c = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "login_username_email");
                 if (null != var2) {
@@ -1526,7 +1526,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "login_create_tooltip");
                 if (var2 != null) {
-                  cl.field_db = UiWidget.a(0, var2);
+                  ContactListEntry.field_db = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "login_justplay_tooltip");
                 if (var2 != null) {
@@ -1554,7 +1554,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_displayname_hint");
                 if (null != var2) {
-                  sc.field_b = UiWidget.a(0, var2);
+                  WidgetAppearanceLayer.field_b = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_password_tooltip");
                 if (null != var2) {
@@ -1562,11 +1562,11 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_password_hint");
                 if (var2 != null) {
-                  tj.field_n = UiWidget.a(0, var2);
+                  OpenGlAffineTransform.field_n = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_password_confirm_tooltip");
                 if (var2 != null) {
-                  nc.field_b = UiWidget.a(0, var2);
+                  TitleFontSpriteDataState.field_b = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_email_tooltip");
                 if (null != var2) {
@@ -1654,7 +1654,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_passcontainsname_partial");
                 if (var2 != null) {
-                  qa.field_c = UiWidget.a(0, var2);
+                  KeyboardIconAndPasswordTextState.field_c = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_checkname");
                 if (var2 != null) {
@@ -1810,7 +1810,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "waitingfor_instruments");
                 if (var2 != null) {
-                  fn.field_b = UiWidget.a(0, var2);
+                  LoginCredentials.field_b = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "waitingfor_levels");
                 if (var2 != null) {
@@ -1842,7 +1842,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "loading_fonts");
                 if (var2 != null) {
-                  ks.field_c = UiWidget.a(0, var2);
+                  QuickChatParameterTypes.field_c = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "loading_soundeffects");
                 if (null != var2) {
@@ -2122,7 +2122,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "cont");
                 if (null != var2) {
-                  mq.field_i = UiWidget.a(0, var2);
+                  RendererAuxiliaryCacheEntry.field_i = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "continue_spectating");
                 if (null != var2) {
@@ -2680,7 +2680,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_button_accept");
                 if (var2 != null) {
-                  du.field_n = UiWidget.a(0, var2);
+                  VertexDataBuffer.field_n = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_accept_afteraccept");
                 if (var2 != null) {
@@ -2848,7 +2848,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "pleasewait_dotdotdot");
                 if (null != var2) {
-                  jr.field_r = UiWidget.a(0, var2);
+                  QuickChatPhraseDefinition.field_r = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "serviceunavailable");
                 if (var2 != null) {

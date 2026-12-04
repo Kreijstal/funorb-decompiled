@@ -10,7 +10,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         String stackIn_6_2 = null;
         try {
           int var9_int = -48 / ((-58 - param0) / 45);
-          this.field_g.a((HardwareTexture) (this), -9135);
+          this.field_g.setActiveTextureBinding((HardwareTexture) (this), -9135);
           jaggl.OpenGL.glPixelStorei(3314, param3);
           jaggl.OpenGL.glTexSubImage2Di(this.field_e, 0, param2, param6, param4, param5, 32993, this.field_g.field_Bc, param7, param1);
           jaggl.OpenGL.glPixelStorei(3314, 0);
@@ -33,7 +33,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         String stackIn_6_2 = null;
         String stackIn_10_2 = null;
         try {
-          this.field_g.a((HardwareTexture) (this), -9135);
+          this.field_g.setActiveTextureBinding((HardwareTexture) (this), -9135);
           jaggl.OpenGL.glPixelStorei(3317, 1);
           int var10_int = 49 % ((param4 - 67) / 37);
           jaggl.OpenGL.glPixelStorei(3314, param8);
@@ -65,7 +65,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         String stackIn_6_2 = null;
         String stackIn_10_2 = null;
         try {
-          this.field_g.a((HardwareTexture) (this), -9135);
+          this.field_g.setActiveTextureBinding((HardwareTexture) (this), -9135);
           int var10_int = 25 % ((param1 + 57) / 57);
           jaggl.OpenGL.glPixelStorei(3314, param5);
           jaggl.OpenGL.glTexSubImage2Df(this.field_e, 0, param3, param2, param8, param6, WeightedObjectCache.getGlPixelFormat(param7, -29824), 5121, param0, param4);
@@ -99,7 +99,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         try {
           this.field_j = param2;
           this.field_k = param3;
-          this.field_g.a((HardwareTexture) (this), -9135);
+          this.field_g.setActiveTextureBinding((HardwareTexture) (this), -9135);
           jaggl.OpenGL.glPixelStorei(3317, 1);
           if (!param4 ||
             param7 != 0 ||
@@ -141,7 +141,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         }
     }
 
-    public final int a(int param0) {
+    public final int getTextureWidth(int param0) {
         try {
           if (param0 > 56) {
             int stackIn_4_0 = this.field_j;
@@ -156,14 +156,14 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         }
     }
 
-    public final void a(boolean param0, boolean param1, byte param2) {
+    public final void setTextureWrap(boolean param0, boolean param1, byte param2) {
         int stackIn_7_2 = 0;
         int stackIn_11_2 = 0;
         try {
           if (param2 != -127) {
             this.field_k = 119;
           }
-          this.field_g.a((HardwareTexture) (this), -9135);
+          this.field_g.setActiveTextureBinding((HardwareTexture) (this), -9135);
           int stackIn_6_0 = this.field_e;
           int stackIn_6_1 = 10242;
           stackIn_7_2 = (!param1) ? (33071) : (10497);
@@ -188,7 +188,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         try {
           this.field_k = param3;
           this.field_j = param2;
-          this.field_g.a((HardwareTexture) (this), -9135);
+          this.field_g.setActiveTextureBinding((HardwareTexture) (this), -9135);
           if (param4 ||
             param7 != 0 ||
             0 != param6) {
@@ -235,7 +235,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         try {
           this.field_k = param4;
           this.field_j = param3;
-          this.field_g.a((HardwareTexture) (this), -9135);
+          this.field_g.setActiveTextureBinding((HardwareTexture) (this), -9135);
           jaggl.OpenGL.glTexImage2Dub(this.field_e, 0, this.getGlInternalTextureFormat(false), param3, param4, 0, WeightedObjectCache.getGlPixelFormat(this.field_h, -29824), ValidatedTextField.a(this.field_c, (byte) -96), (byte[]) null, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -264,10 +264,10 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         }
     }
 
-    public final void a(ke param0, int param1) {
+    public final void setTextureFilter(TextureFilter param0, int param1) {
         String stackIn_6_2 = null;
         try {
-          super.a(param0, param1);
+          super.setTextureFilter(param0, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -283,7 +283,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         }
     }
 
-    public final float a(float param0, byte param1) {
+    public final float toTextureV(float param0, byte param1) {
         try {
           if (param1 != -32) {
             this.field_k = -67;
@@ -297,7 +297,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         }
     }
 
-    public final float a(int param0, float param1) {
+    public final float toTextureU(int param0, float param1) {
         try {
           if (param0 > 65) {
             float stackIn_4_0 = param1 / (float)this.field_j;
@@ -312,15 +312,15 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         }
     }
 
-    public final void a(byte param0) {
+    public final void bindTexture(byte param0) {
         try {
-          super.a(param0);
+          super.bindTexture(param0);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "ed.C(" + param0 + ')');
         }
     }
 
-    final static void a(int param0, wu param1, byte param2, int param3, boolean param4) {
+    final static void a(int param0, ModelMeshGeometry param1, byte param2, int param3, boolean param4) {
         int stackIn_34_2 = 0;
         int stackIn_53_0 = 0;
         String stackIn_70_2 = null;
@@ -334,7 +334,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
           int var6 = param0 * 3;
           PackedVertexAttributeLayout.a(0);
           if (param2 >= -60) {
-            OpenGlTexture2D.a(-54, (wu) null, (byte) -49, -81, true);
+            OpenGlTexture2D.a(-54, (ModelMeshGeometry) null, (byte) -49, -81, true);
           }
           int var7 = var5_int - 10;
           if (param1.field_f > 0 &&
@@ -389,7 +389,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
                         int stackIn_44_0Lifetime1 = var16 << 4;
                         int stackIn_44_1Lifetime1 = -var17;
                         int var18 = stackIn_44_0Lifetime1 - stackIn_44_1Lifetime1;
-                        jr.field_n[var18] = var8;
+                        QuickChatPhraseDefinition.field_n[var18] = var8;
                         HardwareRendererNativeHeap.field_i[var16] = var17 + 1;
                         if (0 < param1.field_f &&
                           null != param1.field_x) {
@@ -440,10 +440,10 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         }
     }
 
-    public final int b(byte param0) {
+    public final int getTextureHeight(byte param0) {
         try {
           if (param0 <= 2) {
-            OpenGlTexture2D.a(125, (wu) null, (byte) -44, -22, true);
+            OpenGlTexture2D.a(125, (ModelMeshGeometry) null, (byte) -44, -22, true);
           }
           int stackIn_4_0 = this.field_k;
           return stackIn_4_0;
@@ -461,7 +461,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         try {
           this.field_j = param1;
           this.field_k = param2;
-          this.field_g.a((HardwareTexture) (this), -9135);
+          this.field_g.setActiveTextureBinding((HardwareTexture) (this), -9135);
           if (!param3 ||
             0 != param6 ||
             param5 != 0) {
@@ -494,7 +494,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         }
     }
 
-    public final boolean c(byte param0) {
+    public final boolean usesNormalizedTextureCoordinates(byte param0) {
         try {
           if (param0 >= -104) {
             this.field_j = 49;

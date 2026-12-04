@@ -97,9 +97,9 @@ final class s {
         this.field_j = DisplayNameSelectionPanel.field_x;
         this.field_g = GuestPlayConfirmationForm.field_t;
         this.field_a = CrossfadingMidiPcmStream.field_t;
-        this.field_f = m.field_f;
+        this.field_f = QueuedArchivePayload.field_f;
         this.field_e = sj.field_b;
-        this.field_l = km.field_b;
+        this.field_l = QuickChatPhraseArchive.field_b;
         if (param0) {
           this.field_k = DirectByteStorage.field_e;
         } else {

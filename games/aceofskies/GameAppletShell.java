@@ -48,8 +48,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             decompiledFrameRemainder0 = ((var4));
           }
           if (decompiledFrameRemainder0) {
-            if (null != si.field_d) {
-              var2 = si.field_d;
+            if (null != OpenGlDisplayListBlock.field_d) {
+              var2 = OpenGlDisplayListBlock.field_d;
               if (var4) {
                 if (CurrentAppletReference.field_a == null) {
                   var2 = BufferedRandomAccessFile.field_f;
@@ -72,13 +72,13 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) OpenGlFoamWaterReflectionEffect.field_f));
           OpenGlFoamWaterReflectionEffect.field_f.setSize(td.field_b, ArchiveIndex.field_h);
           OpenGlFoamWaterReflectionEffect.field_f.setVisible(true);
-          boolean decompiledSharedTail0 = (si.field_d == var2);
+          boolean decompiledSharedTail0 = (OpenGlDisplayListBlock.field_d == var2);
           if (!decompiledSharedTail0) {
             OpenGlFoamWaterReflectionEffect.field_f.setLocation(OpenGlFoamWaterReflectionEffect.field_g, CrossfadingMidiPcmStream.field_x);
             decompiledSharedTail0 = ((var4));
           }
           if (decompiledSharedTail0) {
-            java.awt.Insets var3 = si.field_d.getInsets();
+            java.awt.Insets var3 = OpenGlDisplayListBlock.field_d.getInsets();
             OpenGlFoamWaterReflectionEffect.field_f.setLocation(OpenGlFoamWaterReflectionEffect.field_g + var3.left, var3.top + CrossfadingMidiPcmStream.field_x);
           }
           OpenGlFoamWaterReflectionEffect.field_f.addFocusListener((java.awt.event.FocusListener) (this));
@@ -124,7 +124,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (BufferedRandomAccessFile.field_f == this &&
             !RenderEffect.field_c) {
             AceOfSkies.field_J = true;
-            if (rl.field_p &&
+            if (VertexAttributeFormat.field_p &&
               -mg.field_b + kh.correctedCurrentTimeMillis(-67) > 1000L) {
               java.awt.Rectangle var2 = param0.getClipBounds();
               if (var2 != null) {
@@ -175,7 +175,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
     public final String getParameter(String param0) {
         String stackIn_19_2 = null;
         try {
-          if (si.field_d != null) {
+          if (OpenGlDisplayListBlock.field_d != null) {
             Object stackIn_4_0 = null;
             return (String) (stackIn_4_0);
           }
@@ -225,7 +225,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     public final java.net.URL getCodeBase() {
         RuntimeException var1;
-        if (null != si.field_d) {
+        if (null != OpenGlDisplayListBlock.field_d) {
           return null;
         }
         if (CurrentAppletReference.field_a != null &&
@@ -237,7 +237,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     public final java.applet.AppletContext getAppletContext() {
         try {
-          if (si.field_d != null) {
+          if (OpenGlDisplayListBlock.field_d != null) {
             Object stackIn_2_0 = null;
             return (java.applet.AppletContext) (stackIn_2_0);
           }
@@ -274,9 +274,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             iu.field_g = iu.field_g - 50;
             OpenGlFoamWaterReflectionEffect.field_f.setSize(td.field_b, ArchiveIndex.field_h);
             OpenGlFoamWaterReflectionEffect.field_f.setVisible(true);
-            if (null != si.field_d &&
+            if (null != OpenGlDisplayListBlock.field_d &&
               null == DirectByteStorage.field_f) {
-              java.awt.Insets var7 = si.field_d.getInsets();
+              java.awt.Insets var7 = OpenGlDisplayListBlock.field_d.getInsets();
               OpenGlFoamWaterReflectionEffect.field_f.setLocation(OpenGlFoamWaterReflectionEffect.field_g + var7.left, var7.top + CrossfadingMidiPcmStream.field_x);
               if (AceOfSkies.obfuscationControl) {
                 OpenGlFoamWaterReflectionEffect.field_f.setLocation(OpenGlFoamWaterReflectionEffect.field_g, CrossfadingMidiPcmStream.field_x);
@@ -332,7 +332,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             }
           }
           this.releaseClientStatics(19469);
-          if (si.field_d != null) {
+          if (OpenGlDisplayListBlock.field_d != null) {
             try {
               System.exit(0);
             } catch (java.lang.Throwable decompiledCaughtParameter3) {
@@ -448,7 +448,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           SoftwareFramebuffer.field_g = kh.correctedCurrentTimeMillis(-96);
           IntrusiveNode.sleepMillis(5000L, false);
-          mj.field_a = null;
+          RendererStateSnapshot.field_a = null;
           this.shutdownApplet(false, (byte) 29);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "vb.destroy()");
@@ -472,7 +472,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     public final java.net.URL getDocumentBase() {
         try {
-          if (null != si.field_d) {
+          if (null != OpenGlDisplayListBlock.field_d) {
             Object stackIn_2_0 = null;
             return (java.net.URL) (stackIn_2_0);
           }
@@ -580,7 +580,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   if (stackIn_81_0 > stackIn_81_1) {
                     break;
                   }
-                  rl.field_p = true;
+                  VertexAttributeFormat.field_p = true;
                   break;
                 }
               }
@@ -600,7 +600,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 OpenGlCubeTexture.recordMaximumHeapMegabytes(34069);
                 this.b(-14829);
-                cl.field_fb = TurbulenceNoiseVolume.createMouseWheelHandler((java.awt.Component) ((Object) OpenGlFoamWaterReflectionEffect.field_f), true, ArchiveIndex.field_h, td.field_b);
+                ContactListEntry.field_fb = TurbulenceNoiseVolume.createMouseWheelHandler((java.awt.Component) ((Object) OpenGlFoamWaterReflectionEffect.field_f), true, ArchiveIndex.field_h, td.field_b);
                 this.initializeClient(28060);
                 OpenGlShaderProgram.field_c = OpenGlAnimatedDepthTextureEffect.c(8194);
                 do {
@@ -706,8 +706,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           try {
             try {
               if (null != BufferedRandomAccessFile.field_f) {
-                cd.field_b = cd.field_b + 1;
-                if (cd.field_b >= 3) {
+                LoginIdentifierInput.field_b = LoginIdentifierInput.field_b + 1;
+                if (LoginIdentifierInput.field_b >= 3) {
                   this.showErrorPage(-110, "alreadyloaded");
                   return;
                 }
@@ -722,10 +722,10 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               SoftwareScanlineMask.field_e = param0;
               OpenGlFoamWaterReflectionEffect.field_g = param1;
               CrossfadingMidiPcmStream.field_x = 0;
-              fb.field_c = EditableTextField.m(124);
+              ClientInputSnapshot.field_c = EditableTextField.m(124);
               SystemTaskService dupTemp$0 = new SystemTaskService(param6, param3, param2, true);
               pt.field_b = dupTemp$0;
-              mj.field_a = dupTemp$0;
+              RendererStateSnapshot.field_a = dupTemp$0;
               SystemTask var8 = pt.field_b.requestThreadStart(1, 1048576, (Runnable) (this));
               while (true) {
                 if (var8.status == 0) {

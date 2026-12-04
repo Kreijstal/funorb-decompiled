@@ -32,7 +32,7 @@ final class OpenGlRendererShader {
     }
 
     protected final void finalize() throws Throwable {
-        this.field_c.a(this.field_a, 3);
+        this.field_c.queueShaderObjectDeletion(this.field_a, 3);
         super.finalize();
     }
 

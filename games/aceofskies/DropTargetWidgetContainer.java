@@ -55,7 +55,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static wu a(CipherPacketBuffer param0, byte param1) {
+    final static ModelMeshGeometry a(CipherPacketBuffer param0, byte param1) {
         String stackIn_29_2 = null;
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -64,12 +64,12 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             throw new IllegalStateException("" + var2_int);
           }
           if (param1 != -14) {
-            wu stackIn_5_0 = (wu) null;
+            ModelMeshGeometry stackIn_5_0 = (ModelMeshGeometry) null;
             return stackIn_5_0;
           }
           boolean var3 = (GuestPlayConfirmationForm.a(83, param0));
           boolean var4 = (GuestPlayConfirmationForm.a(-64, param0));
-          wu var5 = new wu();
+          ModelMeshGeometry var5 = new ModelMeshGeometry();
           var5.field_r = (short)param0.readBits((byte) 87, 16);
           var5.field_z = OpenGlBuffer.a(param0, var5.field_z, 0, 16);
           var5.field_P = OpenGlBuffer.a(param0, var5.field_P, param1 + 14, 16);
@@ -112,7 +112,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
               var5.field_f = (byte)(var6 + 1);
             }
           }
-          wu stackIn_25_0 = var5;
+          ModelMeshGeometry stackIn_25_0 = var5;
           return stackIn_25_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

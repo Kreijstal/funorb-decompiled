@@ -15,7 +15,7 @@ final class OpenGlRenderbuffer extends DualLinkNode implements FramebufferAttach
     final void d(byte param0) {
         if (param0 == -108) {
           if (0 < this.field_p) {
-            this.field_t.a((byte) -126, this.field_o, this.field_p);
+            this.field_t.queueRenderbufferDeletion((byte) -126, this.field_o, this.field_p);
             this.field_p = 0;
           }
           return;
@@ -80,7 +80,7 @@ final class OpenGlRenderbuffer extends DualLinkNode implements FramebufferAttach
           this.field_p = RenderbufferIdScratch.field_a[0];
           jaggl.OpenGL.glBindRenderbufferEXT(36161, this.field_p);
           jaggl.OpenGL.glRenderbufferStorageEXT(36161, this.field_s, this.field_u, this.field_v);
-          this.field_o = this.field_v * this.field_u * this.field_t.e(-32334, this.field_s);
+          this.field_o = this.field_v * this.field_u * this.field_t.getOpenGlPixelFormatComponentCount(-32334, this.field_s);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "cu.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

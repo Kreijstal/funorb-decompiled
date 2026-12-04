@@ -79,7 +79,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
                 this.field_x.closeDialog((byte) -67);
                 break;
               }
-              oi.a(this.field_A[var6_int], 20665);
+              CommonUiArchiveAndFontState.a(this.field_A[var6_int], 20665);
               break;
             }
           }
@@ -96,7 +96,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         if (!RadialSelectorWidget.b(true) &&
           !InstrumentPatch.field_p) {
           if (fa.field_b == null) {
-            fa.field_b = sc.a(false, 4);
+            fa.field_b = WidgetAppearanceLayer.a(false, 4);
           }
           if (fa.field_b.field_g) {
             NativeResourceNodeBase.field_n = NativeResourceNodeBase.field_n & ~fa.field_b.field_e;

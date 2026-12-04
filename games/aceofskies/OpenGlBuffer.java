@@ -171,7 +171,7 @@ abstract class OpenGlBuffer implements HardwareBuffer {
         }
     }
 
-    void a(int param0, int param1) {
+    void ensureBufferCapacity(int param0, int param1) {
         if (param0 != -12880) {
           return;
         }
@@ -182,7 +182,7 @@ abstract class OpenGlBuffer implements HardwareBuffer {
             jaggl.OpenGL.glBufferDataARBub(this.field_b, param1, (byte[]) null, 0, !this.field_e ? 35044 : 35040);
             this.field_a.field_j = this.field_a.field_j + (-this.field_i + param1);
           } else {
-            this.field_f = this.field_a.a((byte) -77, param1, false);
+            this.field_f = this.field_a.allocateGraphicsHeapBuffer((byte) -77, param1, false);
           }
           this.field_i = param1;
         }

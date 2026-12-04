@@ -7,10 +7,10 @@ final class OpenGlVertexArrayBuffer extends OpenGlVertexBufferObject implements 
     final void bindVertexBuffer(byte param0) {
         if (param0 <= 32) {
           this.bindVertexBuffer((byte) -14);
-          this.field_b.a((byte) -120, (OpenGlVertexSource) (this));
+          this.field_b.bindVertexArrayBuffer((byte) -120, (OpenGlVertexSource) (this));
           return;
         }
-        this.field_b.a((byte) -120, (OpenGlVertexSource) (this));
+        this.field_b.bindVertexArrayBuffer((byte) -120, (OpenGlVertexSource) (this));
     }
 
     OpenGlVertexArrayBuffer(OpenGlRenderer param0, int param1, byte[] param2, int param3, boolean param4) {

@@ -111,15 +111,15 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         super(0, 0, 288, 0, (WidgetRenderer) null);
         try {
           this.field_y = param0;
-          this.field_z = new InteractiveWidget(mq.field_i, (WidgetEventListener) null);
+          this.field_z = new InteractiveWidget(RendererAuxiliaryCacheEntry.field_i, (WidgetEventListener) null);
           this.field_z.field_e = (WidgetRenderer) ((Object) new qb());
-          String var7 = sn.substituteIndexedPlaceholders(cd.field_c, 122, new String[]{this.getAgreementLinkOpeningTag((byte) 127), this.getAgreementLinkClosingTag((byte) 101)});
+          String var7 = sn.substituteIndexedPlaceholders(LoginIdentifierInput.field_c, 122, new String[]{this.getAgreementLinkOpeningTag((byte) 127), this.getAgreementLinkClosingTag((byte) 101)});
           int var3 = 20;
           DefaultTextWidgetRenderer var4 = new DefaultTextWidgetRenderer(qo.field_b, 0, 0, 0, 0, 16777215, -1, 3, 0, qo.field_b.maxAscent, -1, 2147483647, true);
           this.field_A = new RichTextWidget(var7, var4);
           this.field_A.field_k = "";
-          this.field_A.setHotspotTooltip(-57, m.field_g, 0);
-          this.field_A.setHotspotTooltip(72, m.field_g, 1);
+          this.field_A.setHotspotTooltip(-57, QueuedArchivePayload.field_g, 0);
+          this.field_A.setHotspotTooltip(72, QueuedArchivePayload.field_g, 1);
           this.field_A.field_q = this.field_q - 40;
           this.field_A.field_o = (WidgetEventListener) (this);
           this.field_A.setTextBounds(26, var3, -40 + this.field_q, (byte) 110);

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class RendererTransform {
-    static sa field_b;
+    static ClientWidgetTheme field_b;
     static String field_d;
     static String field_a;
     static IntrusiveDeque field_c;

@@ -71,7 +71,7 @@ final class OpenGlAssemblyProgram {
     }
 
     final static void beginLoginFromGuest(int param0) {
-        if (!ks.field_b) {
+        if (!QuickChatParameterTypes.field_b) {
           throw new IllegalStateException();
         }
         nq.field_a = true;

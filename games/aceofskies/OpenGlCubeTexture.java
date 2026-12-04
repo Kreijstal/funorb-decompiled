@@ -5,9 +5,9 @@ final class OpenGlCubeTexture extends OpenGlTexture implements HardwareCubeTextu
     static PrimitiveTopology field_j;
     static boolean field_i;
 
-    public final void a(ke param0, int param1) {
+    public final void setTextureFilter(TextureFilter param0, int param1) {
         try {
-          super.a(param0, param1);
+          super.setTextureFilter(param0, param1);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "qp.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -28,7 +28,7 @@ final class OpenGlCubeTexture extends OpenGlTexture implements HardwareCubeTextu
               Runtime var2 = Runtime.getRuntime();
               Object[] var4 = (Object[]) null;
               Long var3 = (Long) (var1.invoke((Object) (var2), (Object[]) null));
-              ki.field_g = 1 + (int)(var3.longValue() / 1048576L);
+              NameBasedLoginCredentials.field_g = 1 + (int)(var3.longValue() / 1048576L);
               return;
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -56,8 +56,8 @@ final class OpenGlCubeTexture extends OpenGlTexture implements HardwareCubeTextu
         field_j = null;
     }
 
-    public final void a(byte param0) {
-        super.a(param0);
+    public final void bindTexture(byte param0) {
+        super.bindTexture(param0);
     }
 
     OpenGlCubeTexture(HardwareOpenGlRenderer param0, int param1, boolean param2, int[][] param3) {
@@ -65,7 +65,7 @@ final class OpenGlCubeTexture extends OpenGlTexture implements HardwareCubeTextu
         String stackIn_12_2 = null;
         String stackIn_15_2 = null;
         try {
-          this.field_g.a((HardwareTexture) (this), -9135);
+          this.field_g.setActiveTextureBinding((HardwareTexture) (this), -9135);
           if (param2) {
             for (int var5_int = 0; 6 > var5_int; var5_int++) {
               this.uploadPackedIntMipLevels((byte) -110, param1, param1, param3[var5_int], 34069 + var5_int);

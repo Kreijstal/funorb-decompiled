@@ -17,7 +17,7 @@ abstract class fa {
           if (!param1) {
             fa.a(72);
           }
-          mq var2 = (mq) (ca.field_i.findByKey((byte) 106, (long)param0.field_c));
+          RendererAuxiliaryCacheEntry var2 = (RendererAuxiliaryCacheEntry) (ArchiveLoadingProgress.field_i.findByKey((byte) 106, (long)param0.field_c));
           if (var2 != null &&
             var2.field_f == param0) {
             var3 = var2.field_j;
@@ -26,7 +26,7 @@ abstract class fa {
               var2.unlink(-124);
             }
             var3 = new RenderStateStack(param0);
-            ca.field_i.put(123, (long)param0.field_c, new mq(param0, var3));
+            ArchiveLoadingProgress.field_i.put(123, (long)param0.field_c, new RendererAuxiliaryCacheEntry(param0, var3));
           }
           ArchiveNetworkClient.field_f = var3;
           ns.field_a = param0;

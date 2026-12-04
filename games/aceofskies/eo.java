@@ -15,7 +15,7 @@ final class eo {
         field_b = null;
     }
 
-    final static int a(int param0, int param1) {
+    final static int countSignificantBits(int param0, int param1) {
         if (param1 == 0) {
           return 0;
         }
@@ -72,7 +72,7 @@ final class eo {
         throw new IllegalStateException();
     }
 
-    final static MonochromeBitmapFont a(ResourceArchive param0, int param1, int param2, int param3, ResourceArchive param4) {
+    final static MonochromeBitmapFont loadMonochromeFont(ResourceArchive param0, int param1, int param2, int param3, ResourceArchive param4) {
         String stackIn_8_2 = null;
         String stackIn_11_2 = null;
         try {

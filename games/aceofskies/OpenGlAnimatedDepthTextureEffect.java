@@ -7,19 +7,19 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
     static ResourceArchive field_h;
     private LegacyOpenGlTexture1D field_d;
     static TextureCoordinateGenerationMode field_g;
-    private si field_e;
+    private OpenGlDisplayListBlock field_e;
     static String field_i;
 
     final void refreshEffectState(int param0, boolean param1) {
         if (param0 == 4096) {
-          this.field_a.a(260, -26625, 8448);
+          this.field_a.setTextureCombineOperations(260, -26625, 8448);
           return;
         }
         field_i = (String) null;
-        this.field_a.a(260, -26625, 8448);
+        this.field_a.setTextureCombineOperations(260, -26625, 8448);
     }
 
-    final void bindEffectTexture(int param0, int param1, rt param2) {
+    final void bindEffectTexture(int param0, int param1, FixedFunctionOpenGlTexture param2) {
         try {
           if (param1 != -1486691000) {
             OpenGlAnimatedDepthTextureEffect.clearDeclaredStaticReferences(-8);
@@ -81,14 +81,14 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
         if ((1 & param1) == 1) {
           if (!this.field_f.field_d) {
             int var4 = this.field_a.field_hb % 4000 * 16 / 4000;
-            this.field_a.a(this.field_f.field_h[var4], 1);
+            this.field_a.bindTextureOnActiveStage(this.field_f.field_h[var4], 1);
             if (param0 != -65) {
               this.disableEffect((byte) -110);
               return;
             }
             return;
           }
-          this.field_a.a(this.field_f.field_j, param0 + 66);
+          this.field_a.bindTextureOnActiveStage(this.field_f.field_j, param0 + 66);
           OpenGlRenderer.field_Ub[2] = 0.0f;
           OpenGlRenderer.field_Ub[0] = 0.0f;
           OpenGlRenderer.field_Ub[3] = (float)(this.field_a.field_hb % 4000) / 4000.0f;
@@ -101,14 +101,14 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
           return;
         }
         if (!this.field_f.field_d) {
-          this.field_a.a(this.field_f.field_h[0], param0 ^ -66);
+          this.field_a.bindTextureOnActiveStage(this.field_f.field_h[0], param0 ^ -66);
           if (param0 == -65) {
             return;
           }
           this.disableEffect((byte) -110);
           return;
         }
-        this.field_a.a(this.field_f.field_j, 1);
+        this.field_a.bindTextureOnActiveStage(this.field_f.field_j, 1);
         OpenGlRenderer.field_Ub[3] = 0.0f;
         OpenGlRenderer.field_Ub[1] = 0.0f;
         OpenGlRenderer.field_Ub[2] = 0.0f;
@@ -123,7 +123,7 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
     final void enableEffect(boolean param0, boolean param1) {
         if (!(this.field_a.field_C <= 0)) {
           float var3 = -0.5f / (float)this.field_a.field_C;
-          this.field_a.a(false, 1);
+          this.field_a.selectOpenGlTextureUnit(false, 1);
           OpenGlRenderer.field_Ub[0] = 0.0f;
           OpenGlRenderer.field_Ub[3] = this.field_a.field_Tb * var3 + 0.25f;
           OpenGlRenderer.field_Ub[2] = var3;
@@ -133,10 +133,10 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
           jaggl.OpenGL.glTexGenfv(8192, 9474, OpenGlRenderer.field_Ub, 0);
           jaggl.OpenGL.glPopMatrix();
           this.field_a.a(0.5f, (float)this.field_a.field_C, 61);
-          this.field_a.a(this.field_d, 1);
-          this.field_a.a(false, 0);
+          this.field_a.bindTextureOnActiveStage(this.field_d, 1);
+          this.field_a.selectOpenGlTextureUnit(false, 0);
         }
-        this.field_e.a(-23085, '\0');
+        this.field_e.callDisplayList(-23085, '\0');
         jaggl.OpenGL.glMatrixMode(5890);
         jaggl.OpenGL.glPushMatrix();
         jaggl.OpenGL.glScalef(0.25f, 0.25f, 1.0f);
@@ -166,28 +166,28 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
 
     final void disableEffect(byte param0) {
         if (param0 > 5) {
-          this.field_e.a(-23085, '\001');
+          this.field_e.callDisplayList(-23085, '\001');
           if (!(this.field_a.field_C <= 0)) {
-            this.field_a.a(false, 1);
-            this.field_a.a((rt) null, 1);
+            this.field_a.selectOpenGlTextureUnit(false, 1);
+            this.field_a.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
             this.field_a.a(1.0f, 0.0f, 62);
-            this.field_a.a(false, 0);
+            this.field_a.selectOpenGlTextureUnit(false, 0);
           }
-          this.field_a.a(8448, -26625, 8448);
+          this.field_a.setTextureCombineOperations(8448, -26625, 8448);
           jaggl.OpenGL.glMatrixMode(5890);
           jaggl.OpenGL.glPopMatrix();
           jaggl.OpenGL.glMatrixMode(5888);
           return;
         }
         this.refreshEffectState(89, true);
-        this.field_e.a(-23085, '\001');
+        this.field_e.callDisplayList(-23085, '\001');
         if (!(this.field_a.field_C <= 0)) {
-          this.field_a.a(false, 1);
-          this.field_a.a((rt) null, 1);
+          this.field_a.selectOpenGlTextureUnit(false, 1);
+          this.field_a.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
           this.field_a.a(1.0f, 0.0f, 62);
-          this.field_a.a(false, 0);
+          this.field_a.selectOpenGlTextureUnit(false, 0);
         }
-        this.field_a.a(8448, -26625, 8448);
+        this.field_a.setTextureCombineOperations(8448, -26625, 8448);
         jaggl.OpenGL.glMatrixMode(5890);
         jaggl.OpenGL.glPopMatrix();
         jaggl.OpenGL.glMatrixMode(5888);
@@ -206,14 +206,14 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
     }
 
     private final void c(byte param0) {
-        this.field_e = new si(this.field_a, 2);
-        this.field_e.a((byte) -125, 0);
-        this.field_a.a(false, 1);
-        this.field_a.a(7681, -26625, 260);
-        this.field_a.a(34168, 768, 34176, 0);
+        this.field_e = new OpenGlDisplayListBlock(this.field_a, 2);
+        this.field_e.beginDisplayList((byte) -125, 0);
+        this.field_a.selectOpenGlTextureUnit(false, 1);
+        this.field_a.setTextureCombineOperations(7681, -26625, 260);
+        this.field_a.setOpenGlColorCombineArgument(34168, 768, 34176, 0);
         jaggl.OpenGL.glTexGeni(8192, 9472, 9216);
         jaggl.OpenGL.glEnable(3168);
-        this.field_a.a(false, 0);
+        this.field_a.selectOpenGlTextureUnit(false, 0);
         jaggl.OpenGL.glTexEnvf(8960, 34163, 2.0f);
         if (this.field_f.field_d) {
           jaggl.OpenGL.glTexGeni(8194, 9472, 9217);
@@ -221,76 +221,76 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
           jaggl.OpenGL.glTexGenfv(8195, 9473, new float[]{0.0f, 0.0f, 0.0f, 1.0f}, 0);
           jaggl.OpenGL.glEnable(3170);
           jaggl.OpenGL.glEnable(3171);
-          this.field_e.b(false);
-          this.field_e.a((byte) 66, 1);
+          this.field_e.endDisplayList(false);
+          this.field_e.beginDisplayList((byte) 66, 1);
           if (param0 >= 100) {
-            this.field_a.a(false, 1);
-            this.field_a.a(8448, -26625, 8448);
-            this.field_a.a(5890, 768, 34176, 0);
+            this.field_a.selectOpenGlTextureUnit(false, 1);
+            this.field_a.setTextureCombineOperations(8448, -26625, 8448);
+            this.field_a.setOpenGlColorCombineArgument(5890, 768, 34176, 0);
             jaggl.OpenGL.glDisable(3168);
-            this.field_a.a(false, 0);
+            this.field_a.selectOpenGlTextureUnit(false, 0);
             jaggl.OpenGL.glTexEnvf(8960, 34163, 1.0f);
             if (this.field_f.field_d) {
               jaggl.OpenGL.glDisable(3170);
               jaggl.OpenGL.glDisable(3171);
             } else {
-              this.field_e.b(false);
+              this.field_e.endDisplayList(false);
               return;
             }
-            this.field_e.b(false);
+            this.field_e.endDisplayList(false);
             return;
           }
           field_j = (DefaultTextWidgetRenderer) null;
-          this.field_a.a(false, 1);
-          this.field_a.a(8448, -26625, 8448);
-          this.field_a.a(5890, 768, 34176, 0);
+          this.field_a.selectOpenGlTextureUnit(false, 1);
+          this.field_a.setTextureCombineOperations(8448, -26625, 8448);
+          this.field_a.setOpenGlColorCombineArgument(5890, 768, 34176, 0);
           jaggl.OpenGL.glDisable(3168);
-          this.field_a.a(false, 0);
+          this.field_a.selectOpenGlTextureUnit(false, 0);
           jaggl.OpenGL.glTexEnvf(8960, 34163, 1.0f);
           if (this.field_f.field_d) {
             jaggl.OpenGL.glDisable(3170);
             jaggl.OpenGL.glDisable(3171);
           } else {
-            this.field_e.b(false);
+            this.field_e.endDisplayList(false);
             return;
           }
-          this.field_e.b(false);
+          this.field_e.endDisplayList(false);
           return;
         }
-        this.field_e.b(false);
-        this.field_e.a((byte) 66, 1);
+        this.field_e.endDisplayList(false);
+        this.field_e.beginDisplayList((byte) 66, 1);
         if (param0 < 100) {
           field_j = (DefaultTextWidgetRenderer) null;
-          this.field_a.a(false, 1);
-          this.field_a.a(8448, -26625, 8448);
-          this.field_a.a(5890, 768, 34176, 0);
+          this.field_a.selectOpenGlTextureUnit(false, 1);
+          this.field_a.setTextureCombineOperations(8448, -26625, 8448);
+          this.field_a.setOpenGlColorCombineArgument(5890, 768, 34176, 0);
           jaggl.OpenGL.glDisable(3168);
-          this.field_a.a(false, 0);
+          this.field_a.selectOpenGlTextureUnit(false, 0);
           jaggl.OpenGL.glTexEnvf(8960, 34163, 1.0f);
           if (this.field_f.field_d) {
             jaggl.OpenGL.glDisable(3170);
             jaggl.OpenGL.glDisable(3171);
           } else {
-            this.field_e.b(false);
+            this.field_e.endDisplayList(false);
             return;
           }
-          this.field_e.b(false);
+          this.field_e.endDisplayList(false);
           return;
         }
-        this.field_a.a(false, 1);
-        this.field_a.a(8448, -26625, 8448);
-        this.field_a.a(5890, 768, 34176, 0);
+        this.field_a.selectOpenGlTextureUnit(false, 1);
+        this.field_a.setTextureCombineOperations(8448, -26625, 8448);
+        this.field_a.setOpenGlColorCombineArgument(5890, 768, 34176, 0);
         jaggl.OpenGL.glDisable(3168);
-        this.field_a.a(false, 0);
+        this.field_a.selectOpenGlTextureUnit(false, 0);
         jaggl.OpenGL.glTexEnvf(8960, 34163, 1.0f);
         if (this.field_f.field_d) {
           jaggl.OpenGL.glDisable(3170);
           jaggl.OpenGL.glDisable(3171);
         } else {
-          this.field_e.b(false);
+          this.field_e.endDisplayList(false);
           return;
         }
-        this.field_e.b(false);
+        this.field_e.endDisplayList(false);
     }
 
     static {

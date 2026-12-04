@@ -12,9 +12,9 @@ abstract class RasterBuffer {
     final static PcmStreamMixer c(byte param0) {
         if (param0 > -61) {
           RasterBuffer.clearStaticReferences((byte) 38);
-          return qn.pcmMixer;
+          return GameAudioAndLoadingImageState.pcmMixer;
         }
-        return qn.pcmMixer;
+        return GameAudioAndLoadingImageState.pcmMixer;
     }
 
     abstract void drawImage(int param0, java.awt.Graphics param1, int param2, int param3);

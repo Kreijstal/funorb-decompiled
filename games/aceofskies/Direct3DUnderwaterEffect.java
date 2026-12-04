@@ -37,7 +37,7 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
           this.updateEffectFogParameters(10);
         }
         var6.transformPlane(0.0f, -1.0f, field_o, 0.0f, (float)var5, 11);
-        var4.a(12, field_o);
+        var4.setVertexShaderConstantVectors(12, field_o);
     }
 
     final void updateEffectParameters(int param0, int param1, int param2) {
@@ -51,7 +51,7 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
           if (this.field_f != null) {
             jagdx.IDirect3DDevice var2 = this.field_j.field_Rc;
             AffineTransform3D var3 = this.field_j.getModelViewTransform((byte) 68);
-            var2.a(0, var3.writeRowMajorMatrix(field_m, 78));
+            var2.setVertexShaderConstantVectors(0, var3.writeRowMajorMatrix(field_m, 78));
           }
           return;
         }
@@ -59,7 +59,7 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
         if (this.field_f != null) {
           jagdx.IDirect3DDevice var2Lifetime1 = this.field_j.field_Rc;
           AffineTransform3D var3Lifetime1 = this.field_j.getModelViewTransform((byte) 68);
-          var2Lifetime1.a(0, var3Lifetime1.writeRowMajorMatrix(field_m, 78));
+          var2Lifetime1.setVertexShaderConstantVectors(0, var3Lifetime1.writeRowMajorMatrix(field_m, 78));
         }
     }
 
@@ -70,9 +70,9 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
           int var4 = this.field_b.getNearClipDistance();
           float var5 = (float)var3 - 0.125f * (float)(-var4 + var3);
           float var6 = (float)var3 - 0.25f * (float)(var3 - var4);
-          var2.b(10, var6, 1.0f / (-var6 + var5), var5, 1.0f / (-var5 + (float)var3));
-          var2.b(11, 1.0f / (float)this.field_b.j((byte) 5), (float)this.field_b.H(param0 + 73) / 255.0f, this.field_b.field_y, 1.0f / (-this.field_b.field_Xb + this.field_b.field_y));
-          this.field_b.a((byte) -74, this.field_b.q(0));
+          var2.setVertexShaderConstantVector(10, var6, 1.0f / (-var6 + var5), var5, 1.0f / (-var5 + (float)var3));
+          var2.setVertexShaderConstantVector(11, 1.0f / (float)this.field_b.j((byte) 5), (float)this.field_b.H(param0 + 73) / 255.0f, this.field_b.field_y, 1.0f / (-this.field_b.field_Xb + this.field_b.field_y));
+          this.field_b.setTextureFactorColor((byte) -74, this.field_b.q(0));
         }
         if (param0 == 10) {
           return;
@@ -84,7 +84,7 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
         if (this.field_f != null) {
           jagdx.IDirect3DDevice var2 = this.field_j.field_Rc;
           AffineTransform3D var3 = this.field_j.getModelViewTransform((byte) -83);
-          var2.a(0, var3.writeRowMajorMatrix(field_m, 59));
+          var2.setVertexShaderConstantVectors(0, var3.writeRowMajorMatrix(field_m, 59));
         }
         if (param0 < -117) {
           return;
@@ -101,10 +101,10 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
         } else if ((65535 & this.field_j.field_Bc.VertexShaderVersion) < 257) {
           this.field_n = false;
         } else {
-          this.field_g = this.field_j.field_Rc.b(param1.getFileByName("dx", (byte) -71, "uw_ground_unlit"));
-          this.field_l = this.field_j.field_Rc.b(param1.getFileByName("dx", (byte) -71, "uw_ground_lit"));
-          this.field_p = this.field_j.field_Rc.b(param1.getFileByName("dx", (byte) -71, "uw_model_unlit"));
-          this.field_i = this.field_j.field_Rc.b(param1.getFileByName("dx", (byte) -71, "uw_model_lit"));
+          this.field_g = this.field_j.field_Rc.createVertexShader(param1.getFileByName("dx", (byte) -71, "uw_ground_unlit"));
+          this.field_l = this.field_j.field_Rc.createVertexShader(param1.getFileByName("dx", (byte) -71, "uw_ground_lit"));
+          this.field_p = this.field_j.field_Rc.createVertexShader(param1.getFileByName("dx", (byte) -71, "uw_model_unlit"));
+          this.field_i = this.field_j.field_Rc.createVertexShader(param1.getFileByName("dx", (byte) -71, "uw_model_lit"));
           boolean stackIn_5_0 = !(null == this.field_p);
           boolean stackIn_8_1 = !(this.field_l == null);
           boolean stackIn_11_2 = !(null == this.field_g);
@@ -113,8 +113,8 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
           if (!(stackIn_13_0 & stackIn_14_1)) {
             this.field_n = false;
           } else {
-            this.field_k = this.field_b.a(new int[]{0, -1}, 2, 0, false, 1);
-            this.field_k.a(false, false, (byte) -127);
+            this.field_k = this.field_b.createArgbTextureFromPixels(new int[]{0, -1}, 2, 0, false, 1);
+            this.field_k.setTextureWrap(false, false, (byte) -127);
             this.field_n = true;
           }
         }
@@ -129,35 +129,35 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
     final void enableEffect(boolean param0, byte param1) {
         this.field_q = param0 ? true : false;
         if (param1 >= 2) {
-          this.field_b.a(1, (byte) 123);
-          this.field_b.a(this.field_k, -9135);
-          this.field_b.a(du.field_l, true, Bzip2State.field_C);
-          this.field_b.a((byte) 125, 0, GameKeyHandler.field_a);
-          this.field_b.a(true, 2, true, CipherPacketBuffer.field_p, false);
-          this.field_b.a(ArchiveNetworkClient.field_i, 0, 0);
-          this.field_b.a(0, (byte) 45);
+          this.field_b.setActiveTextureStage(1, (byte) 123);
+          this.field_b.setActiveTextureBinding(this.field_k, -9135);
+          this.field_b.setActiveTextureCombineOperations(VertexDataBuffer.field_l, true, Bzip2State.field_C);
+          this.field_b.setTextureColorSource((byte) 125, 0, GameKeyHandler.field_a);
+          this.field_b.setTextureColorArgument(true, 2, true, CipherPacketBuffer.field_p, false);
+          this.field_b.setTextureAlphaSource(ArchiveNetworkClient.field_i, 0, 0);
+          this.field_b.setActiveTextureStage(0, (byte) 45);
           this.c((byte) -111);
           return;
         }
         this.field_q = true;
-        this.field_b.a(1, (byte) 123);
-        this.field_b.a(this.field_k, -9135);
-        this.field_b.a(du.field_l, true, Bzip2State.field_C);
-        this.field_b.a((byte) 125, 0, GameKeyHandler.field_a);
-        this.field_b.a(true, 2, true, CipherPacketBuffer.field_p, false);
-        this.field_b.a(ArchiveNetworkClient.field_i, 0, 0);
-        this.field_b.a(0, (byte) 45);
+        this.field_b.setActiveTextureStage(1, (byte) 123);
+        this.field_b.setActiveTextureBinding(this.field_k, -9135);
+        this.field_b.setActiveTextureCombineOperations(VertexDataBuffer.field_l, true, Bzip2State.field_C);
+        this.field_b.setTextureColorSource((byte) 125, 0, GameKeyHandler.field_a);
+        this.field_b.setTextureColorArgument(true, 2, true, CipherPacketBuffer.field_p, false);
+        this.field_b.setTextureAlphaSource(ArchiveNetworkClient.field_i, 0, 0);
+        this.field_b.setActiveTextureStage(0, (byte) 45);
         this.c((byte) -111);
     }
 
     final void bindEffectTexture(int param0, int param1, HardwareTexture param2) {
         if (param2 != null) {
           if (this.field_h) {
-            this.field_b.a((byte) 118, 0, CipherPacketBuffer.field_p);
-            this.field_b.a(CipherPacketBuffer.field_p, 0, 0);
+            this.field_b.setTextureColorSource((byte) 118, 0, CipherPacketBuffer.field_p);
+            this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
             this.field_h = false;
           }
-          this.field_b.a(param2, -9135);
+          this.field_b.setActiveTextureBinding(param2, -9135);
           this.field_b.setTextureCombineMode(param0, false);
           if (param1 < 66) {
             this.field_h = true;
@@ -172,10 +172,10 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
           }
           return;
         }
-        this.field_b.a(this.field_b.field_Kb, -9135);
+        this.field_b.setActiveTextureBinding(this.field_b.field_Kb, -9135);
         this.field_b.setTextureCombineMode(1, false);
-        this.field_b.a((byte) 118, 0, ArchiveNetworkClient.field_i);
-        this.field_b.a(ArchiveNetworkClient.field_i, 0, 0);
+        this.field_b.setTextureColorSource((byte) 118, 0, ArchiveNetworkClient.field_i);
+        this.field_b.setTextureAlphaSource(ArchiveNetworkClient.field_i, 0, 0);
         this.field_h = true;
         if (param1 >= 66) {
           return;
@@ -184,15 +184,15 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
     }
 
     final void disableEffect(boolean param0) {
-        this.field_b.a(1, (byte) 114);
-        this.field_b.a((HardwareTexture) null, -9135);
-        this.field_b.a(ru.field_a, param0, ru.field_a);
-        this.field_b.a((byte) 125, 0, CipherPacketBuffer.field_p);
-        this.field_b.a((byte) 122, 2, GameKeyHandler.field_a);
-        this.field_b.a(CipherPacketBuffer.field_p, 0, 0);
+        this.field_b.setActiveTextureStage(1, (byte) 114);
+        this.field_b.setActiveTextureBinding((HardwareTexture) null, -9135);
+        this.field_b.setActiveTextureCombineOperations(ru.field_a, param0, ru.field_a);
+        this.field_b.setTextureColorSource((byte) 125, 0, CipherPacketBuffer.field_p);
+        this.field_b.setTextureColorSource((byte) 122, 2, GameKeyHandler.field_a);
+        this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
         if (!param0) {
           field_m = (float[]) null;
-          this.field_b.a(0, (byte) 56);
+          this.field_b.setActiveTextureStage(0, (byte) 56);
           if (!this.field_h) {
             if (this.field_f == null) {
               return;
@@ -201,8 +201,8 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
             this.field_f = null;
             return;
           }
-          this.field_b.a((byte) 118, 0, CipherPacketBuffer.field_p);
-          this.field_b.a(CipherPacketBuffer.field_p, 0, 0);
+          this.field_b.setTextureColorSource((byte) 118, 0, CipherPacketBuffer.field_p);
+          this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
           this.field_h = false;
           if (this.field_f != null) {
             this.field_j.a((jagdx.IDirect3DVertexShader) null, 5243);
@@ -211,10 +211,10 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
           }
           return;
         }
-        this.field_b.a(0, (byte) 56);
+        this.field_b.setActiveTextureStage(0, (byte) 56);
         if (this.field_h) {
-          this.field_b.a((byte) 118, 0, CipherPacketBuffer.field_p);
-          this.field_b.a(CipherPacketBuffer.field_p, 0, 0);
+          this.field_b.setTextureColorSource((byte) 118, 0, CipherPacketBuffer.field_p);
+          this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
           this.field_h = false;
           if (this.field_f == null) {
             return;
@@ -245,12 +245,12 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
     private final void f(int param0) {
         if (this.field_f != null &&
           this.field_q) {
-          AffineTransform3D var4 = this.field_b.f(false);
+          AffineTransform3D var4 = this.field_b.getHardwareTextureTransform(false);
           AffineTransform3D var2_ref_ec = var4;
           jagdx.IDirect3DDevice var3 = this.field_j.field_Rc;
-          var3.b(13, this.field_b.field_g * this.field_b.field_Wb, this.field_b.field_rb * this.field_b.field_Wb, this.field_b.field_Hb * this.field_b.field_Wb, 1.0f);
-          var3.b(14, this.field_b.field_fb * this.field_b.field_g, this.field_b.field_fb * this.field_b.field_rb, this.field_b.field_fb * this.field_b.field_Hb, 1.0f);
-          var3.b(16, this.field_b.field_g * this.field_b.field_ub, this.field_b.field_rb * this.field_b.field_ub, this.field_b.field_Hb * this.field_b.field_ub, 1.0f);
+          var3.setVertexShaderConstantVector(13, this.field_b.field_g * this.field_b.field_Wb, this.field_b.field_rb * this.field_b.field_Wb, this.field_b.field_Hb * this.field_b.field_Wb, 1.0f);
+          var3.setVertexShaderConstantVector(14, this.field_b.field_fb * this.field_b.field_g, this.field_b.field_fb * this.field_b.field_rb, this.field_b.field_fb * this.field_b.field_Hb, 1.0f);
+          var3.setVertexShaderConstantVector(16, this.field_b.field_g * this.field_b.field_ub, this.field_b.field_rb * this.field_b.field_ub, this.field_b.field_Hb * this.field_b.field_ub, 1.0f);
           var4.transformDirection(this.field_b.field_Jb[1], field_o, -11232, this.field_b.field_Jb[2], this.field_b.field_Jb[0]);
           var3.SetVertexShaderConstantF(15, field_o, 1);
           var4.transformDirection(this.field_b.field_Gb[1], field_o, -11232, this.field_b.field_Gb[2], this.field_b.field_Gb[0]);
@@ -263,7 +263,7 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
         if (param0 == 404277666) {
           if (this.field_f != null) {
             jagdx.IDirect3DDevice var2 = this.field_j.field_Rc;
-            var2.a(4, this.field_b.a(param0 - 404277654, field_m));
+            var2.setVertexShaderConstantVectors(4, this.field_b.copyProjectionMatrixTransposed(param0 - 404277654, field_m));
           }
           return;
         }

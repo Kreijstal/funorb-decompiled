@@ -5,7 +5,7 @@ final class tq extends fa {
     PackedVertexAttributeLayout[] field_g;
     static byte[][] field_f;
     static IntrusiveDeque pendingScoreSubmissions;
-    static kq field_i;
+    static HuffmanDecodeTree field_i;
     static SpriteData[] smokeSpriteData;
     static String[] field_e;
 
@@ -42,13 +42,13 @@ final class tq extends fa {
         if (qr.field_a <= 0) {
           TextLineMetrics.returnMenuId = 0;
           if ((64 & DraggableWidgetContainer.field_D) != 0) {
-            si.c(true);
+            OpenGlDisplayListBlock.c(true);
             return;
           }
           if (ln.field_d < 2) {
             return;
           }
-          si.c(true);
+          OpenGlDisplayListBlock.c(true);
           return;
         }
         if (RadialSelectorWidget.a(pt.field_b, (byte) 75)) {
@@ -59,11 +59,11 @@ final class tq extends fa {
         }
         TextLineMetrics.returnMenuId = 0;
         if ((64 & DraggableWidgetContainer.field_D) != 0) {
-          si.c(true);
+          OpenGlDisplayListBlock.c(true);
           return;
         }
         if (ln.field_d >= 2) {
-          si.c(true);
+          OpenGlDisplayListBlock.c(true);
           return;
         }
     }

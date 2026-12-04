@@ -15,16 +15,16 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
     private HardwareTexture2D field_n;
 
     final void disableEffect(boolean param0) {
-        this.field_b.a(1, (byte) 116);
-        this.field_b.a((HardwareTexture) null, -9135);
-        this.field_b.a(ru.field_a, param0, ru.field_a);
-        this.field_b.a((byte) 126, 0, CipherPacketBuffer.field_p);
-        this.field_b.a((byte) 119, 2, GameKeyHandler.field_a);
-        this.field_b.a(CipherPacketBuffer.field_p, 0, 0);
+        this.field_b.setActiveTextureStage(1, (byte) 116);
+        this.field_b.setActiveTextureBinding((HardwareTexture) null, -9135);
+        this.field_b.setActiveTextureCombineOperations(ru.field_a, param0, ru.field_a);
+        this.field_b.setTextureColorSource((byte) 126, 0, CipherPacketBuffer.field_p);
+        this.field_b.setTextureColorSource((byte) 119, 2, GameKeyHandler.field_a);
+        this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
         if (!param0) {
           return;
         }
-        this.field_b.a(0, (byte) 79);
+        this.field_b.setActiveTextureStage(0, (byte) 79);
         if (!this.field_i) {
           if (this.field_h) {
             jaggl.OpenGL.glBindProgramARB(34336, 0);
@@ -34,8 +34,8 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
           }
           return;
         }
-        this.field_b.a((byte) 125, 0, CipherPacketBuffer.field_p);
-        this.field_b.a(CipherPacketBuffer.field_p, 0, 0);
+        this.field_b.setTextureColorSource((byte) 125, 0, CipherPacketBuffer.field_p);
+        this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
         this.field_i = false;
         if (this.field_h) {
           jaggl.OpenGL.glBindProgramARB(34336, 0);
@@ -106,8 +106,8 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
               this.field_k = false;
               return;
             }
-            this.field_n = this.field_b.a(new int[]{0, -1}, 2, 0, false, 1);
-            this.field_n.a(false, false, (byte) -127);
+            this.field_n = this.field_b.createArgbTextureFromPixels(new int[]{0, -1}, 2, 0, false, 1);
+            this.field_n.setTextureWrap(false, false, (byte) -127);
             this.field_k = true;
             return;
           }
@@ -156,21 +156,21 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
           }
           if (param2 != null) {
             if (this.field_i) {
-              this.field_b.a((byte) 120, 0, CipherPacketBuffer.field_p);
-              this.field_b.a(CipherPacketBuffer.field_p, 0, 0);
+              this.field_b.setTextureColorSource((byte) 120, 0, CipherPacketBuffer.field_p);
+              this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
               this.field_i = false;
             }
-            this.field_b.a(param2, -9135);
+            this.field_b.setActiveTextureBinding(param2, -9135);
             this.field_b.setTextureCombineMode(param0, false);
             return;
           }
           if (this.field_i) {
             return;
           }
-          this.field_b.a(this.field_b.field_Kb, -9135);
+          this.field_b.setActiveTextureBinding(this.field_b.field_Kb, -9135);
           this.field_b.setTextureCombineMode(1, false);
-          this.field_b.a((byte) 118, 0, ArchiveNetworkClient.field_i);
-          this.field_b.a(ArchiveNetworkClient.field_i, 0, 0);
+          this.field_b.setTextureColorSource((byte) 118, 0, ArchiveNetworkClient.field_i);
+          this.field_b.setTextureAlphaSource(ArchiveNetworkClient.field_i, 0, 0);
           this.field_i = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -208,9 +208,9 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
           float var4 = (float)var2 - 0.125f * (float)(-var3 + var2);
           float var5 = (float)var2 - (float)(-var3 + var2) * 0.25f;
           jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 0, var5, var4, 1.0f / (float)this.field_b.j((byte) 5), (float)this.field_b.H(param0 ^ 111) / 255.0f);
-          this.field_b.a(1, (byte) 52);
-          this.field_b.a((byte) -74, this.field_b.q(0));
-          this.field_b.a(0, (byte) 35);
+          this.field_b.setActiveTextureStage(1, (byte) 52);
+          this.field_b.setTextureFactorColor((byte) -74, this.field_b.q(0));
+          this.field_b.setActiveTextureStage(0, (byte) 35);
         }
         if (param0 == 10) {
           return;
@@ -221,25 +221,25 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
     final void enableEffect(boolean param0, byte param1) {
         if (param1 > 2) {
           this.field_f = param0 ? true : false;
-          this.field_b.a(1, (byte) 81);
-          this.field_b.a(this.field_n, -9135);
-          this.field_b.a(du.field_l, true, Bzip2State.field_C);
-          this.field_b.a((byte) 127, 0, GameKeyHandler.field_a);
-          this.field_b.a(true, 2, true, CipherPacketBuffer.field_p, false);
-          this.field_b.a(ArchiveNetworkClient.field_i, 0, 0);
-          this.field_b.a(0, (byte) 109);
+          this.field_b.setActiveTextureStage(1, (byte) 81);
+          this.field_b.setActiveTextureBinding(this.field_n, -9135);
+          this.field_b.setActiveTextureCombineOperations(VertexDataBuffer.field_l, true, Bzip2State.field_C);
+          this.field_b.setTextureColorSource((byte) 127, 0, GameKeyHandler.field_a);
+          this.field_b.setTextureColorArgument(true, 2, true, CipherPacketBuffer.field_p, false);
+          this.field_b.setTextureAlphaSource(ArchiveNetworkClient.field_i, 0, 0);
+          this.field_b.setActiveTextureStage(0, (byte) 109);
           this.h(-23521);
           return;
         }
         this.field_k = false;
         this.field_f = param0 ? true : false;
-        this.field_b.a(1, (byte) 81);
-        this.field_b.a(this.field_n, -9135);
-        this.field_b.a(du.field_l, true, Bzip2State.field_C);
-        this.field_b.a((byte) 127, 0, GameKeyHandler.field_a);
-        this.field_b.a(true, 2, true, CipherPacketBuffer.field_p, false);
-        this.field_b.a(ArchiveNetworkClient.field_i, 0, 0);
-        this.field_b.a(0, (byte) 109);
+        this.field_b.setActiveTextureStage(1, (byte) 81);
+        this.field_b.setActiveTextureBinding(this.field_n, -9135);
+        this.field_b.setActiveTextureCombineOperations(VertexDataBuffer.field_l, true, Bzip2State.field_C);
+        this.field_b.setTextureColorSource((byte) 127, 0, GameKeyHandler.field_a);
+        this.field_b.setTextureColorArgument(true, 2, true, CipherPacketBuffer.field_p, false);
+        this.field_b.setTextureAlphaSource(ArchiveNetworkClient.field_i, 0, 0);
+        this.field_b.setActiveTextureStage(0, (byte) 109);
         this.h(-23521);
     }
 

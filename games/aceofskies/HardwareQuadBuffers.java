@@ -10,7 +10,7 @@ final class HardwareQuadBuffers {
 
     final void allocateDynamicQuadVertices(HardwareRenderer param0, int param1) {
         try {
-          this.field_d.a(24, -116, 786336);
+          this.field_d.allocateVertexBuffer(24, -116, 786336);
           if (param1 != 0) {
             this.field_e = (HardwareIndexBuffer) null;
           }
@@ -107,15 +107,15 @@ final class HardwareQuadBuffers {
         String stackIn_24_2 = null;
         int var5Lifetime1;
         try {
-          param0.a(new PackedVertexAttributeLayout[]{new PackedVertexAttributeLayout(new rl[]{rl.field_b, rl.field_c, rl.field_j}), new PackedVertexAttributeLayout(rl.field_m)}, -127);
-          this.field_d = param0.a(true, (byte) 101);
-          this.field_a = param0.a(false, (byte) 81);
-          this.field_a.a(12, -126, 393168);
-          this.field_e = param0.c(false, 8762);
-          this.field_e.a(-12880, 49146);
-          jaclib.memory.Buffer var7 = this.field_e.a(true, 32570);
+          param0.createVertexLayout(new PackedVertexAttributeLayout[]{new PackedVertexAttributeLayout(new VertexAttributeFormat[]{VertexAttributeFormat.field_b, VertexAttributeFormat.field_c, VertexAttributeFormat.field_j}), new PackedVertexAttributeLayout(VertexAttributeFormat.field_m)}, -127);
+          this.field_d = param0.createVertexBuffer(true, (byte) 101);
+          this.field_a = param0.createVertexBuffer(false, (byte) 81);
+          this.field_a.allocateVertexBuffer(12, -126, 393168);
+          this.field_e = param0.createIndexBuffer(false, 8762);
+          this.field_e.ensureBufferCapacity(-12880, 49146);
+          jaclib.memory.Buffer var7 = this.field_e.lockIndexBuffer(true, 32570);
           if (var7 != null) {
-            jaclib.memory.Stream var8 = param0.a(86, var7);
+            jaclib.memory.Stream var8 = param0.getBufferWriteStream(86, var7);
             if (!jaclib.memory.Stream.b()) {
               for (var4_int = 0; var4_int < 8191; var4_int++) {
                 var5 = 4 * var4_int;
@@ -138,13 +138,13 @@ final class HardwareQuadBuffers {
               }
             }
             var8.a();
-            this.field_e.a((byte) 33);
+            this.field_e.unlockIndexBuffer((byte) 33);
           }
-          jaclib.memory.Buffer var9 = this.field_a.a(true, (byte) -87);
+          jaclib.memory.Buffer var9 = this.field_a.lockVertexBuffer(true, (byte) -87);
           if (var9 == null) {
             return;
           }
-          jaclib.memory.Stream var4 = param0.a(-115, var9);
+          jaclib.memory.Stream var4 = param0.getBufferWriteStream(-115, var9);
           if (jaclib.memory.Stream.b()) {
             for (var5Lifetime1 = 0; 8191 > var5Lifetime1; var5Lifetime1++) {
               var4.b(0.0f);
@@ -177,7 +177,7 @@ final class HardwareQuadBuffers {
             }
           }
           var4.a();
-          this.field_a.a((byte) -60);
+          this.field_a.unlockVertexBuffer((byte) -60);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

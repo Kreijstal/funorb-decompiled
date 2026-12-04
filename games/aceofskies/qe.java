@@ -4,7 +4,7 @@
 final class qe {
     LegacyOpenGlTexture2D[] field_c;
     LegacyOpenGlTexture2D[] field_h;
-    static ej field_e;
+    static QuickChatParameterType field_e;
     LegacyOpenGlTexture3D field_b;
     boolean field_d;
     LegacyOpenGlTexture3D field_j;
@@ -42,14 +42,14 @@ final class qe {
             }
             this.field_c = new LegacyOpenGlTexture2D[16];
             for (int var2_intLifetime1 = 0; var2_intLifetime1 < 16; var2_intLifetime1++) {
-              byte[] var24 = OpenGlNormalMapGenerator.copyTextureDataSlice(false, var2_intLifetime1 * 32768, 32768, mq.field_e);
+              byte[] var24 = OpenGlNormalMapGenerator.copyTextureDataSlice(false, var2_intLifetime1 * 32768, 32768, RendererAuxiliaryCacheEntry.field_e);
               this.field_c[var2_intLifetime1] = new LegacyOpenGlTexture2D(param0, 3553, 6410, 128, 128, true, var24, 6410, false);
             }
             return;
           }
           byte[] var20 = PacketBuffer.extractByteArray(false, OpenGlRenderer.field_Kb, 50);
           this.field_j = new LegacyOpenGlTexture3D(param0, 6410, 128, 128, 16, var20, 6410);
-          byte[] var21 = PacketBuffer.extractByteArray(false, mq.field_e, -77);
+          byte[] var21 = PacketBuffer.extractByteArray(false, RendererAuxiliaryCacheEntry.field_e, -77);
           this.field_g = new LegacyOpenGlTexture3D(param0, 6410, 128, 128, 16, var21, 6410);
           OpenGlNormalMapGenerator var10 = param0.field_cc;
           if (var10.prepareNormalMapShader(true)) {
@@ -57,12 +57,12 @@ final class qe {
             this.field_b = new LegacyOpenGlTexture3D(param0, 6408, 128, 128, 16);
             LegacyOpenGlTexture3D var4 = new LegacyOpenGlTexture3D(param0, 6409, 128, 128, 16, var22, 6409);
             if (var10.generateNormalMapSlices((byte) 97, this.field_b, var4, 2.0f)) {
-              this.field_b.a(false);
+              this.field_b.generateMipmaps(false);
             } else {
-              this.field_b.b((byte) -50);
+              this.field_b.queueTextureDeletion((byte) -50);
               this.field_b = null;
             }
-            var4.b((byte) -67);
+            var4.queueTextureDeletion((byte) -67);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -81,7 +81,7 @@ final class qe {
 
     static {
         field_f = new int[]{1, 2, 5, 2, 2, 10, 3, 10, 10};
-        field_e = new ej(6, 0, 4, 2);
+        field_e = new QuickChatParameterType(6, 0, 4, 2);
         field_a = new float[16384];
         field_i = new float[16384];
         double var0 = 0.0003834951969714103;

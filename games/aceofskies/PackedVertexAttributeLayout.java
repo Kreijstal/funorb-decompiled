@@ -30,24 +30,24 @@ final class PackedVertexAttributeLayout {
         }
     }
 
-    final rl getVertexAttribute(int param0, int param1) {
+    final VertexAttributeFormat getVertexAttribute(int param0, int param1) {
         int var3 = -83 % ((param1 + 62) / 63);
-        return rl.a(this.getVertexAttributeId(param0, -5825), (byte) -101);
+        return VertexAttributeFormat.getVertexAttributeFormat(this.getVertexAttributeId(param0, -5825), (byte) -101);
     }
 
     private final int getVertexAttributeId(int param0, int param1) {
         if (param1 == -5825) {
-          return 15 & (int)(this.field_a >> rl.field_e * param0);
+          return 15 & (int)(this.field_a >> VertexAttributeFormat.field_e * param0);
         }
         this.getVertexAttribute(-43, -86);
-        return 15 & (int)(this.field_a >> rl.field_e * param0);
+        return 15 & (int)(this.field_a >> VertexAttributeFormat.field_e * param0);
     }
 
-    private final void appendVertexAttribute(rl param0, int param1) {
+    private final void appendVertexAttribute(VertexAttributeFormat param0, int param1) {
         try {
           int fieldTemp$0 = this.field_b;
           this.field_b = this.field_b + 1;
-          this.field_a = this.field_a | (long)(param0.field_f << rl.field_e * fieldTemp$0);
+          this.field_a = this.field_a | (long)(param0.field_f << VertexAttributeFormat.field_e * fieldTemp$0);
           if (param1 != 15258) {
             int discarded$1 = this.getVertexAttributeId(45, 78);
           }
@@ -80,7 +80,7 @@ final class PackedVertexAttributeLayout {
         }
     }
 
-    PackedVertexAttributeLayout(rl param0) {
+    PackedVertexAttributeLayout(VertexAttributeFormat param0) {
         try {
           this.field_b = 1;
           this.field_a = (long)param0.field_f;
@@ -112,7 +112,7 @@ final class PackedVertexAttributeLayout {
         PackedVertexAttributeLayout.resendPendingHighscores(70, -13);
     }
 
-    PackedVertexAttributeLayout(rl[] param0) {
+    PackedVertexAttributeLayout(VertexAttributeFormat[] param0) {
         String stackIn_8_2 = null;
         try {
           for (int var2_int = 0; param0.length > var2_int; var2_int++) {

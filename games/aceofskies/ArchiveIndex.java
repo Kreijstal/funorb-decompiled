@@ -53,7 +53,7 @@ final class ArchiveIndex {
         if (!param0) {
           ArchiveIndex.b(111);
         }
-        qn.field_d = null;
+        GameAudioAndLoadingImageState.field_d = null;
     }
 
     private final void decode(byte[] param0, int param1) {
@@ -239,7 +239,7 @@ final class ArchiveIndex {
     }
 
     final static void b(int param0) {
-        oi.a(param0, 20665);
+        CommonUiArchiveAndFontState.a(param0, 20665);
     }
 
     final static void drawRasterToCanvas(int param0, boolean param1, java.awt.Canvas param2, int param3) {
@@ -248,7 +248,7 @@ final class ArchiveIndex {
         try {
           try {
             java.awt.Graphics var4 = param2.getGraphics();
-            cl.field_fb.drawImage(118, var4, param3, param0);
+            ContactListEntry.field_fb.drawImage(118, var4, param3, param0);
             if (param1) {
               return;
             }

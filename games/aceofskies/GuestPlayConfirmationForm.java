@@ -86,7 +86,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           if (var6 == null) {
             return false;
           }
-          jr.a(var6, param1 + 7275);
+          QuickChatPhraseDefinition.a(var6, param1 + 7275);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -119,7 +119,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         super(0, 0, 476, 225, (WidgetRenderer) null);
         this.field_u = new InteractiveWidget(SteeringMode.field_b, (WidgetEventListener) null);
         this.field_v = new InteractiveWidget(Aircraft.field_s, (WidgetEventListener) null);
-        this.field_x = new InteractiveWidget(nu.field_a, (WidgetEventListener) null);
+        this.field_x = new InteractiveWidget(PowerIconSpriteDataState.field_a, (WidgetEventListener) null);
         qb var1 = new qb();
         this.field_u.field_e = (WidgetRenderer) ((Object) var1);
         this.field_v.field_e = (WidgetRenderer) ((Object) var1);
@@ -133,7 +133,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_v.field_o = (WidgetEventListener) (this);
         this.field_u.field_o = (WidgetEventListener) (this);
         this.field_x.field_o = (WidgetEventListener) (this);
-        this.field_u.field_k = cl.field_db;
+        this.field_u.field_k = ContactListEntry.field_db;
         this.field_x.field_k = td.field_c;
         this.addChild(this.field_v, 1);
         this.addChild(this.field_u, 1);

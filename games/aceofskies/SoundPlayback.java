@@ -29,11 +29,11 @@ final class SoundPlayback extends IntrusiveNode {
         param1 = param1 << 6;
         this.field_h = param1;
         if (param0 == -128) {
-          this.field_g.setVolume(128 + param1 * gn.field_a >> 8);
+          this.field_g.setVolume(128 + param1 * ScorchSpriteDataState.field_a >> 8);
           return;
         }
         SoundPlayback.clearStaticReferences(-71);
-        this.field_g.setVolume(128 + param1 * gn.field_a >> 8);
+        this.field_g.setVolume(128 + param1 * ScorchSpriteDataState.field_a >> 8);
     }
 
     SoundPlayback(PcmSampleStream param0, IntrusiveNode param1) {
@@ -41,7 +41,7 @@ final class SoundPlayback extends IntrusiveNode {
           this.field_g = param0;
           this.field_h = param0.getTargetVolume();
           this.field_i = param1;
-          this.field_g.setVolume(this.field_h * gn.field_a + 128 >> 8);
+          this.field_g.setVolume(this.field_h * ScorchSpriteDataState.field_a + 128 >> 8);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "rh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

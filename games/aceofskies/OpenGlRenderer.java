@@ -19,11 +19,11 @@ final class OpenGlRenderer extends GraphicsRenderer {
     static String field_zc;
     int field_bb;
     private int field_g;
-    private lu field_pc;
+    private OpenGlFramebufferEffectManager field_pc;
     int field_Ab;
     private OpenGlDynamicVertexResources field_q;
     private OpenGlMaterialEffectManager field_vb;
-    private hp field_yb;
+    private FloatFramebufferEffect field_yb;
     int field_Hb;
     private OpenGlTextureCache field_X;
     private boolean field_S;
@@ -33,15 +33,15 @@ final class OpenGlRenderer extends GraphicsRenderer {
     int field_hb;
     private OpenGlFramebuffer field_y;
     private int field_fc;
-    private up[] field_Fc;
+    private FramebufferBinding[] field_Fc;
     private SecondaryNodeDeque field_Ec;
     private OpenGlRenderSprite field_j;
     private int field_rc;
-    private up field_Rb;
+    private FramebufferBinding field_Rb;
     private int field_Y;
-    private up field_qb;
-    private up[] field_ob;
-    private up[] field_Jb;
+    private FramebufferBinding field_qb;
+    private FramebufferBinding[] field_ob;
+    private FramebufferBinding[] field_Jb;
     private IntrusiveNodeHashTable field_s;
     private int field_rb;
     private IntrusiveDeque field_Gc;
@@ -62,8 +62,8 @@ final class OpenGlRenderer extends GraphicsRenderer {
     private int field_Cb;
     private long field_l;
     private int field_O;
-    tj field_h;
-    tj field_H;
+    OpenGlAffineTransform field_h;
+    OpenGlAffineTransform field_H;
     private boolean field_V;
     int field_Lb;
     private int field_jc;
@@ -116,7 +116,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
     private int field_F;
     int field_Xb;
     private boolean field_Mb;
-    private rt[] field_bc;
+    private FixedFunctionOpenGlTexture[] field_bc;
     private boolean field_Eb;
     private int field_ub;
     private boolean field_I;
@@ -181,8 +181,8 @@ final class OpenGlRenderer extends GraphicsRenderer {
               }
             }
           }
-          RenderSprite var6 = this.a(97, data.height, var12, 0, data.width, data.width);
-          var6.a(data.padLeft, data.padTop, data.padRight, data.padBottom);
+          RenderSprite var6 = this.createSpriteFromArgbPixels(97, data.height, var12, 0, data.width, data.width);
+          var6.setSpriteInsets(data.padLeft, data.padTop, data.padRight, data.padBottom);
           RenderSprite stackIn_18_0 = var6;
           return stackIn_18_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -205,7 +205,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
           this.field_db = param0;
           this.field_Ob = param1;
           this.u(3);
-          this.k(-107);
+          this.applyOpenGlFogDistances(-107);
           if (this.field_N == 3) {
             this.d(5888);
           } else if (2 == this.field_N) {
@@ -214,11 +214,11 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    final int[] a(int param0, int param1, byte param2, int param3, int param4) {
+    final int[] readFramebufferPixels(int param0, int param1, byte param2, int param3, int param4) {
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (param2 != -78) {
-          up var9 = (up) null;
-          this.a((up) null, (byte) -74);
+          FramebufferBinding var9 = (FramebufferBinding) null;
+          this.a((FramebufferBinding) null, (byte) -74);
         }
         int[] var10 = new int[param3 * param1];
         int[] var6 = var10;
@@ -231,18 +231,18 @@ final class OpenGlRenderer extends GraphicsRenderer {
     private final void a(int param0, int param1, boolean param2) {
         this.a(true, param0, (byte) 125, param2);
         if (param1 != 4873) {
-          this.c(80, -100);
+          this.setTextureEnvironmentArgb(80, -100);
         }
     }
 
-    final void a(rt param0, int param1) {
+    final void bindTextureOnActiveStage(FixedFunctionOpenGlTexture param0, int param1) {
         String stackIn_19_2 = null;
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param1 != 1) {
             return;
           }
-          rt var3 = this.field_bc[this.field_Pb];
+          FixedFunctionOpenGlTexture var3 = this.field_bc[this.field_Pb];
           if (param0 != var3) {
             if (param0 == null) {
               jaggl.OpenGL.glDisable(var3.field_f);
@@ -253,7 +253,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
                 jaggl.OpenGL.glDisable(var3.field_f);
                 jaggl.OpenGL.glEnable(param0.field_f);
               }
-              jaggl.OpenGL.glBindTexture(param0.field_f, param0.a(125));
+              jaggl.OpenGL.glBindTexture(param0.field_f, param0.getTextureName(125));
             }
             this.field_bc[this.field_Pb] = param0;
           }
@@ -275,7 +275,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
 
     private final void m(int param0) {
         if (param0 != 5149) {
-          this.c(-102, -84);
+          this.setTextureEnvironmentArgb(-102, -84);
         }
     }
 
@@ -292,16 +292,16 @@ final class OpenGlRenderer extends GraphicsRenderer {
         this.field_R = new Hashtable();
         this.field_Ab = 128;
         this.field_q = new OpenGlDynamicVertexResources();
-        tj discarded$0 = new tj();
-        tj discarded$1 = new tj();
+        OpenGlAffineTransform discarded$0 = new OpenGlAffineTransform();
+        OpenGlAffineTransform discarded$1 = new OpenGlAffineTransform();
         this.field_S = false;
         this.field_jb = new IntrusiveDeque();
-        this.field_Fc = new up[4];
+        this.field_Fc = new FramebufferBinding[4];
         this.field_Y = -1;
         this.field_rc = -1;
         this.field_fc = -1;
-        this.field_ob = new up[4];
-        this.field_Jb = new up[4];
+        this.field_ob = new FramebufferBinding[4];
+        this.field_Jb = new FramebufferBinding[4];
         this.field_Ec = new SecondaryNodeDeque();
         this.field_s = new IntrusiveNodeHashTable(16);
         this.field_Gc = new IntrusiveDeque();
@@ -311,9 +311,9 @@ final class OpenGlRenderer extends GraphicsRenderer {
         this.field_Gb = new IntrusiveDeque();
         this.field_dc = new IntrusiveDeque();
         this.field_f = new IntrusiveDeque();
-        tj discarded$2 = new tj();
-        this.field_h = new tj();
-        this.field_H = new tj();
+        OpenGlAffineTransform discarded$2 = new OpenGlAffineTransform();
+        this.field_h = new OpenGlAffineTransform();
+        this.field_H = new OpenGlAffineTransform();
         this.field_Lb = 0;
         this.field_Bb = 8448;
         this.field_ic = 1.0f;
@@ -344,7 +344,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         this.field_Ob = 3584;
         this.field_Zb = 0.0f;
         this.field_Q = 0;
-        du discarded$3 = new du(8192);
+        VertexDataBuffer discarded$3 = new VertexDataBuffer(8192);
         try {
           this.field_Wb = param0;
           this.field_Hb = param2;
@@ -363,7 +363,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
               throw new RuntimeException("");
             }
             this.b(false);
-            int var4_int = this.e((byte) -94);
+            int var4_int = this.checkOpenGlCapabilities((byte) -94);
             if (var4_int != 0) {
               throw new RuntimeException("");
             }
@@ -457,19 +457,19 @@ final class OpenGlRenderer extends GraphicsRenderer {
             AccountServiceResult.a(false, 0, true);
             this.field_S = true;
             this.field_X = new OpenGlTextureCache(this, this.field_a);
-            this.x(-26394);
+            this.initializeOpenGlFallbackResources(-26394);
             this.field_cc = new OpenGlNormalMapGenerator(this);
-            this.field_pc = new lu(this);
-            if (this.field_pc.b(1)) {
-              this.field_yb = new hp(this);
-              if (!this.field_yb.e(0)) {
-                this.field_yb.a((byte) -31);
+            this.field_pc = new OpenGlFramebufferEffectManager(this);
+            if (this.field_pc.hasEffectFramebuffer(1)) {
+              this.field_yb = new FloatFramebufferEffect(this);
+              if (!this.field_yb.supportsFloatFramebufferEffects(0)) {
+                this.field_yb.releaseEffectResources((byte) -31);
                 this.field_yb = null;
               }
             }
             this.field_vb = new OpenGlMaterialEffectManager(this);
-            this.f((byte) -66);
-            this.s(-11103);
+            this.resetFixedFunctionTextureUnits((byte) -66);
+            this.updateOpenGlCanvasDimensions(-11103);
             this.copyFrontBufferToBack();
             return;
           } catch (java.lang.Throwable decompiledCaughtParameter2) {
@@ -515,7 +515,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    private final void a(float param0, float param1, float param2, int param3) {
+    private final void translateTextureMatrix(float param0, float param1, float param2, int param3) {
         jaggl.OpenGL.glMatrixMode(5890);
         if (this.field_Bc) {
           jaggl.OpenGL.glLoadIdentity();
@@ -556,9 +556,9 @@ final class OpenGlRenderer extends GraphicsRenderer {
         jaggl.OpenGL.glEnd();
     }
 
-    final synchronized void b(int param0, int param1, int param2) {
+    final synchronized void queueTextureDeletion(int param0, int param1, int param2) {
         int var5 = 40 / ((69 - param2) / 47);
-        iq var4 = new iq(param1);
+        IntegerPayloadNode var4 = new IntegerPayloadNode(param1);
         var4.key = (long)param0;
         this.field_Ac.addLast(80, var4);
     }
@@ -582,7 +582,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         this.field_L = left;
         jaggl.OpenGL.glEnable(3089);
         this.m(5149);
-        this.v(0);
+        this.applyScissorRectangle(0);
     }
 
     final LegacyOpenGlCubeTexture c(boolean param0) {
@@ -594,10 +594,10 @@ final class OpenGlRenderer extends GraphicsRenderer {
 
     final void a(byte param0) {
         if (this.field_O != 4) {
-          this.h(-84);
+          this.setCanvasOrthographicProjection(-84);
           this.a(false, false);
           this.b(false, (byte) -125);
-          this.c(false, param0 ^ -117);
+          this.setOpenGlDepthTest(false, param0 ^ -117);
           this.a(false, (byte) -28);
           this.g(-2, -100);
           this.b((byte) -103, 1);
@@ -627,7 +627,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         jaggl.OpenGL.glEnd();
     }
 
-    final int b(boolean param0, int param1) {
+    final int getOpenGlTextureCombineOperation(boolean param0, int param1) {
         if (!param0) {
           this.a(-87, -43, true);
         }
@@ -649,7 +649,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         return 34023;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void setTextureCombineOperations(int param0, int param1, int param2) {
         if (this.field_Pb != 0) {
           jaggl.OpenGL.glTexEnvi(8960, 34161, param0);
           jaggl.OpenGL.glTexEnvi(8960, 34162, param2);
@@ -674,7 +674,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    private final void o(int param0) {
+    private final void applyViewport(int param0) {
         if (param0 != 0) {
           this.field_kc = (jaggl.OpenGL) null;
         }
@@ -686,51 +686,51 @@ final class OpenGlRenderer extends GraphicsRenderer {
         try {
           this.field_mb = ((OpenGlRendererNativeHeap) (param0)).field_g;
           if (null == this.field_gb) {
-            du var3 = new du(80);
+            VertexDataBuffer var3 = new VertexDataBuffer(80);
             if (!this.field_V) {
-              var3.b((byte) -90, -1.0f);
-              var3.b((byte) -90, -1.0f);
-              var3.b((byte) -90, 0.0f);
-              var3.b((byte) -90, 0.0f);
-              var3.b((byte) -90, 1.0f);
-              var3.b((byte) -90, 1.0f);
-              var3.b((byte) -90, -1.0f);
-              var3.b((byte) -90, 0.0f);
-              var3.b((byte) -90, 1.0f);
-              var3.b((byte) -90, 1.0f);
-              var3.b((byte) -90, 1.0f);
-              var3.b((byte) -90, 1.0f);
-              var3.b((byte) -90, 0.0f);
-              var3.b((byte) -90, 1.0f);
-              var3.b((byte) -90, 0.0f);
-              var3.b((byte) -90, -1.0f);
-              var3.b((byte) -90, 1.0f);
-              var3.b((byte) -90, 0.0f);
-              var3.b((byte) -90, 0.0f);
-              var3.b((byte) -90, 0.0f);
+              var3.writeLittleEndianFloat((byte) -90, -1.0f);
+              var3.writeLittleEndianFloat((byte) -90, -1.0f);
+              var3.writeLittleEndianFloat((byte) -90, 0.0f);
+              var3.writeLittleEndianFloat((byte) -90, 0.0f);
+              var3.writeLittleEndianFloat((byte) -90, 1.0f);
+              var3.writeLittleEndianFloat((byte) -90, 1.0f);
+              var3.writeLittleEndianFloat((byte) -90, -1.0f);
+              var3.writeLittleEndianFloat((byte) -90, 0.0f);
+              var3.writeLittleEndianFloat((byte) -90, 1.0f);
+              var3.writeLittleEndianFloat((byte) -90, 1.0f);
+              var3.writeLittleEndianFloat((byte) -90, 1.0f);
+              var3.writeLittleEndianFloat((byte) -90, 1.0f);
+              var3.writeLittleEndianFloat((byte) -90, 0.0f);
+              var3.writeLittleEndianFloat((byte) -90, 1.0f);
+              var3.writeLittleEndianFloat((byte) -90, 0.0f);
+              var3.writeLittleEndianFloat((byte) -90, -1.0f);
+              var3.writeLittleEndianFloat((byte) -90, 1.0f);
+              var3.writeLittleEndianFloat((byte) -90, 0.0f);
+              var3.writeLittleEndianFloat((byte) -90, 0.0f);
+              var3.writeLittleEndianFloat((byte) -90, 0.0f);
             } else {
-              var3.a((byte) 125, -1.0f);
-              var3.a((byte) 127, -1.0f);
-              var3.a((byte) 115, 0.0f);
-              var3.a((byte) 108, 0.0f);
-              var3.a((byte) 82, 1.0f);
-              var3.a((byte) 64, 1.0f);
-              var3.a((byte) 102, -1.0f);
-              var3.a((byte) 90, 0.0f);
-              var3.a((byte) 116, 1.0f);
-              var3.a((byte) 82, 1.0f);
-              var3.a((byte) 87, 1.0f);
-              var3.a((byte) 102, 1.0f);
-              var3.a((byte) 75, 0.0f);
-              var3.a((byte) 81, 1.0f);
-              var3.a((byte) 113, 0.0f);
-              var3.a((byte) 60, -1.0f);
-              var3.a((byte) 72, 1.0f);
-              var3.a((byte) 104, 0.0f);
-              var3.a((byte) 95, 0.0f);
-              var3.a((byte) 60, 0.0f);
+              var3.writeBigEndianFloat((byte) 125, -1.0f);
+              var3.writeBigEndianFloat((byte) 127, -1.0f);
+              var3.writeBigEndianFloat((byte) 115, 0.0f);
+              var3.writeBigEndianFloat((byte) 108, 0.0f);
+              var3.writeBigEndianFloat((byte) 82, 1.0f);
+              var3.writeBigEndianFloat((byte) 64, 1.0f);
+              var3.writeBigEndianFloat((byte) 102, -1.0f);
+              var3.writeBigEndianFloat((byte) 90, 0.0f);
+              var3.writeBigEndianFloat((byte) 116, 1.0f);
+              var3.writeBigEndianFloat((byte) 82, 1.0f);
+              var3.writeBigEndianFloat((byte) 87, 1.0f);
+              var3.writeBigEndianFloat((byte) 102, 1.0f);
+              var3.writeBigEndianFloat((byte) 75, 0.0f);
+              var3.writeBigEndianFloat((byte) 81, 1.0f);
+              var3.writeBigEndianFloat((byte) 113, 0.0f);
+              var3.writeBigEndianFloat((byte) 60, -1.0f);
+              var3.writeBigEndianFloat((byte) 72, 1.0f);
+              var3.writeBigEndianFloat((byte) 104, 0.0f);
+              var3.writeBigEndianFloat((byte) 95, 0.0f);
+              var3.writeBigEndianFloat((byte) 60, 0.0f);
             }
-            this.field_gb = this.a((byte) -49, 20, var3.payload, var3.position, false);
+            this.field_gb = this.createVertexArrayBuffer((byte) -49, 20, var3.payload, var3.position, false);
             OpenGlVertexAttributeDescription discarded$2 = new OpenGlVertexAttributeDescription(this.field_gb, 5126, 3, 0);
             OpenGlVertexAttributeDescription discarded$3 = new OpenGlVertexAttributeDescription(this.field_gb, 5126, 2, 12);
             this.field_q.allocateDynamicVertexBuffer((byte) 102, this);
@@ -750,14 +750,14 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    final synchronized void d(int param0, int param1) {
+    final synchronized void queueAssemblyProgramDeletion(int param0, int param1) {
         int var3 = 19 / ((param0 + 68) / 56);
         IntrusiveNode var4 = new IntrusiveNode();
         var4.key = (long)param1;
         this.field_dc.addLast(110, var4);
     }
 
-    private final void l(int param0) {
+    private final void resetScissorBounds(int param0) {
         this.field_d = this.field_ec;
         if (param0 != 24643) {
           return;
@@ -769,17 +769,17 @@ final class OpenGlRenderer extends GraphicsRenderer {
         this.m(5149);
     }
 
-    private final void f(byte param0) {
+    private final void resetFixedFunctionTextureUnits(byte param0) {
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         this.g(-2, -88);
         for (int var2 = this.field_Xb - 1; var2 >= 0; var2--) {
-          this.a(false, var2);
-          this.a((rt) null, 1);
+          this.selectOpenGlTextureUnit(false, var2);
+          this.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
           jaggl.OpenGL.glTexEnvi(8960, 8704, 34160);
         }
-        this.a(8448, param0 ^ 26689, 8448);
-        this.a(34168, 770, param0 + 34242, 2);
-        this.q(-127);
+        this.setTextureCombineOperations(8448, param0 ^ 26689, 8448);
+        this.setOpenGlColorCombineArgument(34168, 770, param0 + 34242, 2);
+        this.resetOpenGlTextureMatrix(-127);
         this.field_Cb = 1;
         jaggl.OpenGL.glEnable(3042);
         jaggl.OpenGL.glBlendFunc(770, 771);
@@ -791,7 +791,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         this.field_hc = true;
         this.a(false, true);
         this.b(true, (byte) -125);
-        this.c(true, param0 - 61);
+        this.setOpenGlDepthTest(true, param0 - 61);
         this.a(true, (byte) -28);
         if (param0 != -66) {
           return;
@@ -821,7 +821,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         jaggl.OpenGL.glFogi(2917, 9729);
         jaggl.OpenGL.glHint(3156, 4353);
         this.field_F = -1;
-        this.l(24643);
+        this.resetScissorBounds(24643);
     }
 
     private final void a(boolean param0, int param1, byte param2, boolean param3) {
@@ -848,12 +848,12 @@ final class OpenGlRenderer extends GraphicsRenderer {
             uh var10 = this.field_a.getTextureMetadata(false, param1);
             if (0 == var10.field_n &&
               0 == var10.field_j) {
-              this.q(67);
+              this.resetOpenGlTextureMatrix(67);
             } else {
               int stackIn_22_0 = (!var10.field_o) ? 128 : 64;
               int var11 = stackIn_22_0;
               int var12 = 50 * var11;
-              this.a(0.0f, (float)(this.field_hb % var12 * var10.field_n) / (float)var12, (float)(var10.field_j * (this.field_hb % var12)) / (float)var12, 5888);
+              this.translateTextureMatrix(0.0f, (float)(this.field_hb % var12 * var10.field_n) / (float)var12, (float)(var10.field_j * (this.field_hb % var12)) / (float)var12, 5888);
             }
             var6 = var10.field_e;
             if (!this.field_qc) {
@@ -862,11 +862,11 @@ final class OpenGlRenderer extends GraphicsRenderer {
               var9 = var10.field_c;
             }
           } else {
-            this.q(116);
+            this.resetOpenGlTextureMatrix(116);
           }
           this.field_vb.selectMaterialEffect(var9, param3, 2147483647, var8, param0, var7);
-          if (!this.field_vb.a(var6, -1896, (rt) (var5))) {
-            this.a((rt) (var5), 1);
+          if (!this.field_vb.a(var6, -1896, (FixedFunctionOpenGlTexture) (var5))) {
+            this.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (var5), 1);
             this.a(var6, (byte) -39);
           }
           this.field_vc = this.field_qc;
@@ -875,7 +875,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         this.field_O = this.field_O & -8;
     }
 
-    private final void b(byte param0) {
+    private final void applyFixedFunctionLighting(byte param0) {
         if (param0 != -67) {
           this.a((byte) -71);
         }
@@ -964,10 +964,10 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
         jaggl.OpenGL.glEnable(3089);
         this.m(5149);
-        this.v(0);
+        this.applyScissorRectangle(0);
     }
 
-    final synchronized void a(long param0, int param1) {
+    final synchronized void queueShaderObjectDeletion(long param0, int param1) {
         if (param1 != 3) {
           return;
         }
@@ -976,7 +976,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         this.field_f.addLast(param1 + 98, var4);
     }
 
-    private final void v(int param0) {
+    private final void applyScissorRectangle(int param0) {
         if (param0 != 0) {
           return;
         }
@@ -988,7 +988,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    private final void n(int param0) {
+    private final void applyFogEnabled(int param0) {
         if (this.field_tc &&
           this.field_C >= 0) {
           jaggl.OpenGL.glEnable(2912);
@@ -996,26 +996,26 @@ final class OpenGlRenderer extends GraphicsRenderer {
           jaggl.OpenGL.glDisable(2912);
         }
         if (param0 != -1) {
-          this.a(-19, -108, -19);
+          this.setTextureCombineOperations(-19, -108, -19);
         }
     }
 
     final void g(int param0) {
         if (this.field_O != 2) {
-          this.h(-109);
+          this.setCanvasOrthographicProjection(-109);
           this.a(false, false);
           this.b(false, (byte) -125);
-          this.c(false, -128);
+          this.setOpenGlDepthTest(false, -128);
           this.a(false, (byte) -28);
           this.g(-2, 115);
           this.field_O = 2;
         }
         if (param0 != 1025208104) {
-          this.f((byte) 124);
+          this.resetFixedFunctionTextureUnits((byte) 124);
         }
     }
 
-    final void b(byte param0, up param1) {
+    final void b(byte param0, FramebufferBinding param1) {
         String stackIn_16_2 = null;
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -1026,15 +1026,15 @@ final class OpenGlRenderer extends GraphicsRenderer {
               int fieldTemp$18 = this.field_rc;
               this.field_rc = this.field_rc - 1;
               this.field_Jb[fieldTemp$18] = null;
-              param1.b(10383);
+              param1.unbindFramebuffer(10383);
               if (this.field_rc < 0) {
                 this.field_Rb = null;
                 this.field_qb = null;
               } else {
-                up dupTemp$19 = this.field_Jb[this.field_rc];
+                FramebufferBinding dupTemp$19 = this.field_Jb[this.field_rc];
                 this.field_qb = dupTemp$19;
                 this.field_Rb = dupTemp$19;
-                this.field_Rb.a(param0 ^ 18952);
+                this.field_Rb.bindFramebuffer(param0 ^ 18952);
               }
               decompiledFrameRemainder0 = false;
             }
@@ -1064,19 +1064,19 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    private final void a(int param0, up param1) {
+    private final void a(int param0, FramebufferBinding param1) {
         try {
           if (~this.field_Y <= param0) {
             throw new RuntimeException();
           }
           if (this.field_Y >= 0) {
-            this.field_ob[this.field_Y].b((byte) -40);
+            this.field_ob[this.field_Y].unbindDrawFramebuffer((byte) -40);
           }
           int fieldTemp$0 = this.field_Y + 1;
           this.field_Y = this.field_Y + 1;
           this.field_ob[fieldTemp$0] = param1;
           this.field_qb = param1;
-          this.field_qb.c(-1122);
+          this.field_qb.bindDrawFramebuffer(-1122);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "wl.KC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -1085,15 +1085,15 @@ final class OpenGlRenderer extends GraphicsRenderer {
     final void a(int param0, byte param1) {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (1 == param0) {
-          this.a(7681, -26625, 7681);
+          this.setTextureCombineOperations(7681, -26625, 7681);
         } else if (param0 == 0) {
-          this.a(8448, -26625, 8448);
+          this.setTextureCombineOperations(8448, -26625, 8448);
         } else if (param0 == 2) {
-          this.a(34165, -26625, 7681);
+          this.setTextureCombineOperations(34165, -26625, 7681);
         } else if (param0 == 3) {
-          this.a(260, -26625, 8448);
+          this.setTextureCombineOperations(260, -26625, 8448);
         } else if (4 == param0) {
-          this.a(34023, param1 ^ 26662, 34023);
+          this.setTextureCombineOperations(34023, param1 ^ 26662, 34023);
         }
         if (param1 != -39) {
           this.a(-44, -126, true);
@@ -1111,11 +1111,11 @@ final class OpenGlRenderer extends GraphicsRenderer {
         field_Kb = null;
     }
 
-    final void a(byte param0, OpenGlVertexSource param1) {
+    final void bindVertexArrayBuffer(byte param0, OpenGlVertexSource param1) {
         String stackIn_11_2 = null;
         try {
           if (param0 != -120) {
-            this.field_ob = (up[]) null;
+            this.field_ob = (FramebufferBinding[]) null;
           }
           if (this.field_Qb != param1) {
             if (this.field_M) {
@@ -1141,22 +1141,22 @@ final class OpenGlRenderer extends GraphicsRenderer {
     final void a(byte param0, boolean param1) {
         if ((!param1 ? 1 : 0) != (!this.field_xc ? 1 : 0)) {
           this.field_xc = param1 ? true : false;
-          this.b((byte) -67);
+          this.applyFixedFunctionLighting((byte) -67);
         }
         if (param0 != -126) {
           OpenGlVertexSource var4 = (OpenGlVertexSource) null;
-          this.a((byte) -46, (OpenGlVertexSource) null);
+          this.bindVertexArrayBuffer((byte) -46, (OpenGlVertexSource) null);
         }
     }
 
     private final int w(int param0) {
         if (param0 != 8705) {
-          this.field_ob = (up[]) null;
+          this.field_ob = (FramebufferBinding[]) null;
         }
         return this.field_ib - (-this.field_lb - this.field_yc);
     }
 
-    final void a(up param0, int param1) {
+    final void a(FramebufferBinding param0, int param1) {
         String stackIn_14_2 = null;
         try {
           if (this.field_i) {
@@ -1167,14 +1167,14 @@ final class OpenGlRenderer extends GraphicsRenderer {
               throw new RuntimeException();
             }
             if (this.field_rc >= 0) {
-              this.field_Jb[this.field_rc].b(param1 ^ 43026);
+              this.field_Jb[this.field_rc].unbindFramebuffer(param1 ^ 43026);
             }
             int fieldTemp$1 = this.field_rc + 1;
             this.field_rc = this.field_rc + 1;
             this.field_Jb[fieldTemp$1] = param0;
             this.field_qb = param0;
             this.field_Rb = param0;
-            this.field_Rb.a(param1 - 51990);
+            this.field_Rb.bindFramebuffer(param1 - 51990);
           }
           if (param1 != 32925) {
             this.field_D = -1.2460601329803467f;
@@ -1194,7 +1194,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    private final void c(boolean param0, int param1) {
+    private final void setOpenGlDepthTest(boolean param0, int param1) {
         if (this.field_P != param0) {
           if (param0) {
             jaggl.OpenGL.glEnable(2929);
@@ -1232,7 +1232,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         param0 = param0 & 2147483647;
         int var2 = 0;
         while (!this.field_nb.isEmpty(true)) {
-          iq var5 = (iq) (this.field_nb.removeFirst(123));
+          IntegerPayloadNode var5 = (IntegerPayloadNode) (this.field_nb.removeFirst(123));
           int incrementValue$3 = var2;
           var2++;
           OpenGlRendererShaderProgram.field_b[incrementValue$3] = (int)var5.key;
@@ -1248,7 +1248,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
           var2 = 0;
         }
         while (!this.field_Ac.isEmpty(true)) {
-          iq var6 = (iq) (this.field_Ac.removeFirst(121));
+          IntegerPayloadNode var6 = (IntegerPayloadNode) (this.field_Ac.removeFirst(121));
           int incrementValue$2 = var2;
           var2++;
           OpenGlRendererShaderProgram.field_b[incrementValue$2] = (int)var6.key;
@@ -1264,7 +1264,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
           var2 = 0;
         }
         while (!this.field_zb.isEmpty(true)) {
-          iq var7 = (iq) (this.field_zb.removeFirst(124));
+          IntegerPayloadNode var7 = (IntegerPayloadNode) (this.field_zb.removeFirst(124));
           int incrementValue$1 = var2;
           var2++;
           OpenGlRendererShaderProgram.field_b[incrementValue$1] = var7.field_f;
@@ -1279,7 +1279,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
           var2 = 0;
         }
         while (!this.field_Gb.isEmpty(true)) {
-          iq var8 = (iq) (this.field_Gb.removeFirst(127));
+          IntegerPayloadNode var8 = (IntegerPayloadNode) (this.field_Gb.removeFirst(127));
           int incrementValue$0 = var2;
           var2++;
           OpenGlRendererShaderProgram.field_b[incrementValue$0] = (int)var8.key;
@@ -1295,7 +1295,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
           var2 = 0;
         }
         while (!this.field_Gc.isEmpty(true)) {
-          iq var9 = (iq) (this.field_Gc.removeFirst(121));
+          IntegerPayloadNode var9 = (IntegerPayloadNode) (this.field_Gc.removeFirst(121));
           jaggl.OpenGL.glDeleteLists((int)var9.key, var9.field_f);
         }
         while (!this.field_dc.isEmpty(true)) {
@@ -1307,7 +1307,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
           jaggl.OpenGL.glDeleteObjectARB(var11.key);
         }
         while (!this.field_Gc.isEmpty(true)) {
-          iq var12 = (iq) (this.field_Gc.removeFirst(124));
+          IntegerPayloadNode var12 = (IntegerPayloadNode) (this.field_Gc.removeFirst(124));
           jaggl.OpenGL.glDeleteLists((int)var12.key, var12.field_f);
         }
         this.field_X.ageTextureCache(64);
@@ -1319,7 +1319,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         this.field_hb = param0;
     }
 
-    final void c(int param0, int param1) {
+    final void setTextureEnvironmentArgb(int param0, int param1) {
         MenuTransitionAndNameHash.field_a[0] = (float)pg.bitwiseAnd(16711680, param1) / 16711680.0f;
         MenuTransitionAndNameHash.field_a[1] = (float)pg.bitwiseAnd(65280, param1) / 65280.0f;
         MenuTransitionAndNameHash.field_a[param0] = (float)pg.bitwiseAnd(255, param1) / 255.0f;
@@ -1337,19 +1337,19 @@ final class OpenGlRenderer extends GraphicsRenderer {
 
     private final void j(int param0) {
         if (this.field_O != param0) {
-          this.h(-114);
+          this.setCanvasOrthographicProjection(-114);
           this.a(false, false);
           this.b(false, (byte) -125);
-          this.c(false, -128);
+          this.setOpenGlDepthTest(false, -128);
           this.a(false, (byte) -28);
-          this.a((rt) null, param0 ^ 0);
+          this.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, param0 ^ 0);
           this.g(-2, 103);
           this.a(1, (byte) -39);
           this.field_O = 1;
         }
     }
 
-    private final void a(up param0, byte param1) {
+    private final void a(FramebufferBinding param0, byte param1) {
         String stackIn_13_2 = null;
         try {
           if (this.field_Y >= 0 &&
@@ -1357,13 +1357,13 @@ final class OpenGlRenderer extends GraphicsRenderer {
             int fieldTemp$1 = this.field_Y;
             this.field_Y = this.field_Y - 1;
             this.field_ob[fieldTemp$1] = null;
-            param0.b((byte) -128);
+            param0.unbindDrawFramebuffer((byte) -128);
             if (param1 <= 7) {
               this.field_ac = true;
             }
             if (this.field_Y >= 0) {
               this.field_qb = this.field_ob[this.field_Y];
-              this.field_qb.c(-1122);
+              this.field_qb.bindDrawFramebuffer(-1122);
             } else {
               this.field_qb = null;
             }
@@ -1390,7 +1390,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
         if ((!param0 ? 1 : 0) == (this.field_uc ? 1 : 0)) {
           this.field_uc = param0 ? true : false;
-          this.r(param1 ^ 102);
+          this.applyOpenGlDepthWriteMask(param1 ^ 102);
           this.field_O = this.field_O & -32;
         }
     }
@@ -1403,7 +1403,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
           var1 = this.field_jb.next((byte) 103);
         }
         if (this.field_pc != null) {
-          this.field_pc.a(1);
+          this.field_pc.releaseFramebufferEffectResources(1);
         }
         if (this.field_kc != null) {
           this.f(8960);
@@ -1422,11 +1422,11 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    final synchronized void a(byte param0, int param1) {
+    final synchronized void queueFramebufferDeletion(byte param0, int param1) {
         if (param0 != -85) {
-          this.r(8);
+          this.applyOpenGlDepthWriteMask(8);
         }
-        iq var3 = new iq(param1);
+        IntegerPayloadNode var3 = new IntegerPayloadNode(param1);
         this.field_zb.addLast(118, var3);
     }
 
@@ -1461,7 +1461,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    private final void a(byte param0, up param1) {
+    private final void a(byte param0, FramebufferBinding param1) {
         String stackIn_13_2 = null;
         try {
           if (this.field_fc >= 0 &&
@@ -1469,13 +1469,13 @@ final class OpenGlRenderer extends GraphicsRenderer {
             int fieldTemp$1 = this.field_fc;
             this.field_fc = this.field_fc - 1;
             this.field_Fc[fieldTemp$1] = null;
-            param1.a((byte) 97);
+            param1.unbindReadFramebuffer((byte) 97);
             if (param0 != -94) {
               return;
             }
             if (0 <= this.field_fc) {
               this.field_Rb = this.field_Fc[this.field_fc];
-              this.field_Rb.c((byte) 109);
+              this.field_Rb.bindReadFramebuffer((byte) 109);
             } else {
               this.field_Rb = null;
             }
@@ -1496,13 +1496,13 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    private final void r(int param0) {
+    private final void applyOpenGlDepthWriteMask(int param0) {
         int var2 = 70 % ((param0 + 17) / 58);
         boolean stackIn_4_0 = (this.field_uc) && (this.field_p);
         jaggl.OpenGL.glDepthMask(stackIn_4_0);
     }
 
-    final int e(int param0, int param1) {
+    final int getOpenGlPixelFormatComponentCount(int param0, int param1) {
         if (param1 == 6406) {
           return 1;
         }
@@ -1613,7 +1613,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         this.i(121);
     }
 
-    final OpenGlVertexSource a(byte param0, int param1, byte[] param2, int param3, boolean param4) {
+    final OpenGlVertexSource createVertexArrayBuffer(byte param0, int param1, byte[] param2, int param3, boolean param4) {
         String stackIn_14_2 = null;
         try {
           if (this.field_M && (!param4 ||
@@ -1681,7 +1681,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         return this.field_vb.a((byte) -118, 3);
     }
 
-    private final void q(int param0) {
+    private final void resetOpenGlTextureMatrix(int param0) {
         if (this.field_Bc) {
           jaggl.OpenGL.glMatrixMode(5890);
           jaggl.OpenGL.glLoadIdentity();
@@ -1697,10 +1697,10 @@ final class OpenGlRenderer extends GraphicsRenderer {
           return;
         }
         this.field_Zb = param1;
-        this.k(-91);
+        this.applyOpenGlFogDistances(-91);
     }
 
-    private final void k(int param0) {
+    private final void applyOpenGlFogDistances(int param0) {
         this.field_t = -this.field_Zb + (float)(this.field_Ob - this.field_oc);
         this.field_Tb = this.field_t - (float)this.field_C * this.field_D;
         if ((float)this.field_db > this.field_Tb) {
@@ -1717,7 +1717,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         jaggl.OpenGL.glFogfv(2918, MenuTransitionAndNameHash.field_a, 0);
     }
 
-    final void a(boolean param0, int param1) {
+    final void selectOpenGlTextureUnit(boolean param0, int param1) {
         if (param1 != this.field_Pb) {
           jaggl.OpenGL.glActiveTexture(param1 + 33984);
           this.field_Pb = param1;
@@ -1762,8 +1762,8 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    final synchronized void c(int param0, int param1, int param2) {
-        iq var4 = new iq(param1);
+    final synchronized void queueBufferDeletion(int param0, int param1, int param2) {
+        IntegerPayloadNode var4 = new IntegerPayloadNode(param1);
         var4.key = (long)param0;
         int var5 = 112 % ((param2 + 54) / 58);
         this.field_nb.addLast(96, var4);
@@ -1782,15 +1782,15 @@ final class OpenGlRenderer extends GraphicsRenderer {
           }
           try {
             if (EditableTextField.field_z == 0) {
-              wu.field_l = OpenGlNormalMapGenerator.field_d.requestDirectSocket(2, AlphaWidgetContainer.field_x, RendererManager.field_f);
+              ModelMeshGeometry.field_l = OpenGlNormalMapGenerator.field_d.requestDirectSocket(2, AlphaWidgetContainer.field_x, RendererManager.field_f);
               EditableTextField.field_z = EditableTextField.field_z + 1;
             }
             if (EditableTextField.field_z == 1) {
-              if (wu.field_l.status == 2) {
-                int stackIn_15_0 = tj.a(-112, -1);
+              if (ModelMeshGeometry.field_l.status == 2) {
+                int stackIn_15_0 = OpenGlAffineTransform.a(-112, -1);
                 return stackIn_15_0;
               }
-              if (wu.field_l.status == 1) {
+              if (ModelMeshGeometry.field_l.status == 1) {
                 EditableTextField.field_z = EditableTextField.field_z + 1;
               }
             }
@@ -1799,25 +1799,25 @@ final class OpenGlRenderer extends GraphicsRenderer {
               return stackIn_20_0;
             }
             if (2 == EditableTextField.field_z) {
-              du.field_m = new BufferedSocket((java.net.Socket) (wu.field_l.result), OpenGlNormalMapGenerator.field_d);
+              VertexDataBuffer.field_m = new BufferedSocket((java.net.Socket) (ModelMeshGeometry.field_l.result), OpenGlNormalMapGenerator.field_d);
               PacketBuffer var2 = new PacketBuffer(13);
               tr.a(var2, uk.field_g, SoundCache.field_e, IntKeyLookup.field_b, 0);
               var2.writeByte(-1336879960, 15);
-              var2.writeInt((byte) 20, si.field_c);
-              du.field_m.enqueueWrite(13, 0, 41, var2.payload);
+              var2.writeInt((byte) 20, OpenGlDisplayListBlock.field_c);
+              VertexDataBuffer.field_m.enqueueWrite(13, 0, 41, var2.payload);
               EditableTextField.field_z = EditableTextField.field_z + 1;
               AircraftDefinition.field_j = 30000L + kh.correctedCurrentTimeMillis(-70);
             }
             if (EditableTextField.field_z == 3) {
-              if (!(du.field_m.availableBytes(-120) <= 0)) {
-                int var1_int = du.field_m.readByteOrEof((byte) -116);
+              if (!(VertexDataBuffer.field_m.availableBytes(-120) <= 0)) {
+                int var1_int = VertexDataBuffer.field_m.readByteOrEof((byte) -116);
                 if (var1_int != 0) {
-                  int stackIn_29_0 = tj.a(92, var1_int);
+                  int stackIn_29_0 = OpenGlAffineTransform.a(92, var1_int);
                   return stackIn_29_0;
                 }
                 EditableTextField.field_z = EditableTextField.field_z + 1;
               } else if (kh.correctedCurrentTimeMillis(-116) > AircraftDefinition.field_j) {
-                int stackIn_34_0 = tj.a(-126, -2);
+                int stackIn_34_0 = OpenGlAffineTransform.a(-126, -2);
                 return stackIn_34_0;
               }
             }
@@ -1825,16 +1825,16 @@ final class OpenGlRenderer extends GraphicsRenderer {
               int stackIn_39_0 = -1;
               return stackIn_39_0;
             }
-            ul.field_r.attachSocket(param0 ^ 16696, RegistrationAgreementPane.field_C, du.field_m);
-            wu.field_l = null;
+            ul.field_r.attachSocket(param0 ^ 16696, RegistrationAgreementPane.field_C, VertexDataBuffer.field_m);
+            ModelMeshGeometry.field_l = null;
             EditableTextField.field_z = 0;
-            du.field_m = null;
+            VertexDataBuffer.field_m = null;
             int stackIn_37_0 = 0;
             return stackIn_37_0;
           } catch (java.io.IOException decompiledCaughtParameter0) {
             Throwable decompiledCaughtException = decompiledCaughtParameter0;
             IOException var1 = (IOException) (Object) decompiledCaughtException;
-            return tj.a(107, -3);
+            return OpenGlAffineTransform.a(107, -3);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -1846,7 +1846,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
     private final void b(boolean param0, byte param1) {
         if (this.field_ac != param0) {
           this.field_ac = param0 ? true : false;
-          this.b((byte) -67);
+          this.applyFixedFunctionLighting((byte) -67);
           this.field_O = this.field_O & -8;
         }
         if (param1 != -125) {
@@ -1859,7 +1859,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         return true;
     }
 
-    final void a(float param0, float param1, float param2, float param3, byte param4) {
+    final void setTextureEnvironmentRgba(float param0, float param1, float param2, float param3, byte param4) {
         MenuTransitionAndNameHash.field_a[1] = param1;
         MenuTransitionAndNameHash.field_a[2] = param0;
         MenuTransitionAndNameHash.field_a[0] = param2;
@@ -1870,7 +1870,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         jaggl.OpenGL.glTexEnvfv(8960, 8705, MenuTransitionAndNameHash.field_a, 0);
     }
 
-    final void a(int param0, int param1, int param2, byte param3) {
+    final void setOpenGlAlphaCombineArgument(int param0, int param1, int param2, byte param3) {
         jaggl.OpenGL.glTexEnvi(8960, 34184 + param2, param1);
         if (param3 <= 74) {
           this.field_gb = (OpenGlVertexSource) null;
@@ -1878,11 +1878,11 @@ final class OpenGlRenderer extends GraphicsRenderer {
         jaggl.OpenGL.glTexEnvi(8960, param2 + 34200, param0);
     }
 
-    final synchronized void a(byte param0, int param1, int param2) {
+    final synchronized void queueRenderbufferDeletion(byte param0, int param1, int param2) {
         if (param0 != -126) {
           this.createGraphicsHeap(27);
         }
-        iq var4 = new iq(param1);
+        IntegerPayloadNode var4 = new IntegerPayloadNode(param1);
         var4.key = (long)param2;
         this.field_Gb.addLast(93, var4);
     }
@@ -1895,17 +1895,17 @@ final class OpenGlRenderer extends GraphicsRenderer {
           }
           param0.removeKeyListener(OpenGlBuffer.field_d);
           param0.removeFocusListener(OpenGlBuffer.field_d);
-          fb.field_a = -1;
+          ClientInputSnapshot.field_a = -1;
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "wl.UB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
     final boolean supportsFloatingPointTextures() {
-        return this.field_yb != null && this.field_yb.a(-118);
+        return this.field_yb != null && this.field_yb.isEffectEnabled(-118);
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void setOpenGlColorCombineArgument(int param0, int param1, int param2, int param3) {
         jaggl.OpenGL.glTexEnvi(8960, param3 + param2, param0);
         jaggl.OpenGL.glTexEnvi(8960, 34192 + param3, param1);
     }
@@ -1920,15 +1920,15 @@ final class OpenGlRenderer extends GraphicsRenderer {
           int var2 = this.field_d;
           int var3 = this.field_e;
           int var4 = this.field_Q;
-          this.l(24643);
+          this.resetScissorBounds(24643);
           jaggl.OpenGL.glReadBuffer(1028);
           jaggl.OpenGL.glDrawBuffer(1029);
           this.p(65);
           this.a(false, false);
           this.b(false, (byte) -125);
-          this.c(false, -127);
+          this.setOpenGlDepthTest(false, -127);
           this.a(false, (byte) -28);
-          this.a((rt) null, 1);
+          this.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
           this.g(-2, 126);
           this.a(1, (byte) -39);
           this.b((byte) -97, 0);
@@ -2014,8 +2014,8 @@ final class OpenGlRenderer extends GraphicsRenderer {
           this.field_ec = param0.getWidth();
           this.field_bb = param0.getHeight();
           this.p(-123);
-          this.o(0);
-          this.l(24643);
+          this.applyViewport(0);
+          this.resetScissorBounds(24643);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -2043,21 +2043,21 @@ final class OpenGlRenderer extends GraphicsRenderer {
           if (!this.field_Mb) {
             throw new RuntimeException("");
           }
-          this.field_j.b(this.field_ec, 0, 0, 0, 0, -14164, this.field_bb);
+          this.field_j.copyFramebufferToSpriteTexture(this.field_ec, 0, 0, 0, 0, -14164, this.field_bb);
           this.field_kc.setSurface(this.field_gc);
         }
         this.field_bb = this.field_Yb;
         this.field_ec = this.field_g;
         this.field_j = null;
         this.p(47);
-        this.o(0);
-        this.l(24643);
+        this.applyViewport(0);
+        this.resetScissorBounds(24643);
     }
 
     private final void a(boolean param0, boolean param1) {
         if (param1 != this.field_tc) {
           this.field_tc = param1 ? true : false;
-          this.n(-1);
+          this.applyFogEnabled(-1);
           this.field_O = this.field_O & -32;
         }
         if (param0) {
@@ -2069,7 +2069,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         return new int[]{this.field_Ib, this.field_jc, this.field_ub, this.field_mc};
     }
 
-    private final void h(int param0) {
+    private final void setCanvasOrthographicProjection(int param0) {
         if (this.field_N != 1) {
           jaggl.OpenGL.glMatrixMode(5889);
           jaggl.OpenGL.glLoadIdentity();
@@ -2087,7 +2087,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    private final void s(int param0) {
+    private final void updateOpenGlCanvasDimensions(int param0) {
         if (null == this.field_Wb) {
           this.field_Yb = 0;
           this.field_g = 0;
@@ -2099,13 +2099,13 @@ final class OpenGlRenderer extends GraphicsRenderer {
         if (this.field_qb == null) {
           this.field_ec = this.field_g;
           this.field_bb = this.field_Yb;
-          this.o(0);
+          this.applyViewport(0);
         }
         this.p(-98);
         if (param0 != -11103) {
           this.setDepthRange(-17, -62);
         }
-        this.l(24643);
+        this.resetScissorBounds(24643);
     }
 
     final void bindFramebuffer(Framebuffer param0) {
@@ -2137,7 +2137,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    private final int e(byte param0) {
+    private final int checkOpenGlCapabilities(byte param0) {
         int var2 = 0;
         this.field_B = jaggl.OpenGL.glGetString(7936).toLowerCase();
         this.field_sb = jaggl.OpenGL.glGetString(7937).toLowerCase();
@@ -2178,7 +2178,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         int[] var13 = var7;
         jaggl.OpenGL.glGetIntegerv(34018, var13, 0);
         if (param0 != -94) {
-          this.field_pc = (lu) null;
+          this.field_pc = (OpenGlFramebufferEffectManager) null;
         }
         this.field_Xb = var11[0];
         jaggl.OpenGL.glGetIntegerv(34929, var11, 0);
@@ -2219,8 +2219,8 @@ final class OpenGlRenderer extends GraphicsRenderer {
 
     final void copyPixels(int x, int y, int width, int height, int[] pixels, int offset, int stride) {
         try {
-          this.h(-59);
-          this.a((rt) null, 1);
+          this.setCanvasOrthographicProjection(-59);
+          this.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
           this.b((byte) -118, 0);
           jaggl.OpenGL.glPixelZoom(1.0f, -1.0f);
           jaggl.OpenGL.glRasterPos2i(x, y);
@@ -2232,13 +2232,13 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    private final void b(up param0, int param1) {
+    private final void b(FramebufferBinding param0, int param1) {
         try {
           if (this.field_fc >= 3) {
             throw new RuntimeException();
           }
           if (this.field_fc >= 0) {
-            this.field_Fc[this.field_fc].a((byte) 125);
+            this.field_Fc[this.field_fc].unbindReadFramebuffer((byte) 125);
           }
           if (param1 < 95) {
             this.c((byte) -104);
@@ -2247,7 +2247,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
           this.field_fc = this.field_fc + 1;
           this.field_Fc[fieldTemp$0] = param0;
           this.field_Rb = param0;
-          this.field_Rb.c((byte) 82);
+          this.field_Rb.bindReadFramebuffer((byte) 82);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "wl.QB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -2275,8 +2275,8 @@ final class OpenGlRenderer extends GraphicsRenderer {
         return (GraphicsMemoryHeap) ((Object) var2);
     }
 
-    private final void x(int param0) {
-        this.field_bc = new rt[this.field_Xb];
+    private final void initializeOpenGlFallbackResources(int param0) {
+        this.field_bc = new FixedFunctionOpenGlTexture[this.field_Xb];
         this.field_Vb = new LegacyOpenGlTexture2D(this, 3553, 6408, 1, 1);
         LegacyOpenGlTexture2D discarded$0 = new LegacyOpenGlTexture2D(this, 3553, 6408, 1, 1);
         LegacyOpenGlTexture2D discarded$3 = new LegacyOpenGlTexture2D(this, 3553, 6408, 1, 1);

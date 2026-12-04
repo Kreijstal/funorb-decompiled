@@ -5,20 +5,20 @@ final class Direct3DCubeTexture extends Direct3DTexture implements HardwareCubeT
     private jagdx.IDirect3DCubeTexture field_f;
     private int field_g;
 
-    public final void a(byte param0) {
+    public final void bindTexture(byte param0) {
         this.field_c.a((Direct3DTexture) (this), (byte) 73);
         if (param0 != -50) {
-          this.a((byte) -19);
+          this.bindTexture((byte) -19);
         }
     }
 
-    public final void a(ke param0, int param1) {
-        super.a(param0, param1);
+    public final void setTextureFilter(TextureFilter param0, int param1) {
+        super.setTextureFilter(param0, param1);
     }
 
     final jagdx.IDirect3DBaseTexture getDirect3DTextureHandle(int param0) {
         if (param0 < 87) {
-          this.a((byte) -105);
+          this.bindTexture((byte) -105);
         }
         return (jagdx.IDirect3DBaseTexture) ((Object) this.field_f);
     }
@@ -42,9 +42,9 @@ final class Direct3DCubeTexture extends Direct3DTexture implements HardwareCubeT
         }
         this.field_g = param1;
         if (this.field_b) {
-          this.field_f = this.field_c.field_Rc.a(this.field_g, 0, 1024, 21, 1);
+          this.field_f = this.field_c.field_Rc.createCubeTexture(this.field_g, 0, 1024, 21, 1);
         } else {
-          this.field_f = this.field_c.field_Rc.a(this.field_g, 1, 0, 21, 1);
+          this.field_f = this.field_c.field_Rc.createCubeTexture(this.field_g, 1, 0, 21, 1);
         }
         jagdx.PixelBuffer var10 = this.field_c.field_Ec;
         jagdx.PixelBuffer var11 = var10;

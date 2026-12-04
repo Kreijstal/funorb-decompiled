@@ -27,10 +27,10 @@ final class Direct3DEnvironmentWaterEffect extends RenderEffect {
         if (this.field_j) {
           this.field_f.a((jagdx.IDirect3DVertexShader) null, 5243);
           this.field_f.a(68, (jagdx.IDirect3DPixelShader) null);
-          this.field_b.a(1, (byte) 107);
-          this.field_b.a((HardwareTexture) null, -9135);
-          this.field_b.a(0, (byte) 83);
-          this.field_b.a((HardwareTexture) null, -9135);
+          this.field_b.setActiveTextureStage(1, (byte) 107);
+          this.field_b.setActiveTextureBinding((HardwareTexture) null, -9135);
+          this.field_b.setActiveTextureStage(0, (byte) 83);
+          this.field_b.setActiveTextureBinding((HardwareTexture) null, -9135);
           this.field_j = false;
         }
         if (param0) {
@@ -44,7 +44,7 @@ final class Direct3DEnvironmentWaterEffect extends RenderEffect {
           if (this.field_j) {
             jagdx.IDirect3DDevice var2 = this.field_f.field_Rc;
             AffineTransform3D var3 = this.field_f.getModelViewTransform((byte) -49);
-            var2.a(0, var3.writeRowMajorMatrix(field_k, 77));
+            var2.setVertexShaderConstantVectors(0, var3.writeRowMajorMatrix(field_k, 77));
           }
           return;
         }
@@ -78,8 +78,8 @@ final class Direct3DEnvironmentWaterEffect extends RenderEffect {
           this.field_h = null;
           return;
         }
-        this.field_i = this.field_f.field_Rc.b(param1.getFileByName("dx", (byte) -71, "environment_mapped_water_v"));
-        this.field_h = this.field_f.field_Rc.a(param1.getFileByName("dx", (byte) -71, "environment_mapped_water_f"));
+        this.field_i = this.field_f.field_Rc.createVertexShader(param1.getFileByName("dx", (byte) -71, "environment_mapped_water_v"));
+        this.field_h = this.field_f.field_Rc.createPixelShader(param1.getFileByName("dx", (byte) -71, "environment_mapped_water_f"));
         boolean stackIn_9_1 = (null != this.field_i) && (null != this.field_h) && (this.field_g.ensureWaterNormalVolume(0));
         this.field_l = stackIn_9_1;
     }
@@ -91,35 +91,35 @@ final class Direct3DEnvironmentWaterEffect extends RenderEffect {
             int var5 = 1 << (3 & param1);
             float var6 = (float)(1 << ((param1 & 56) >> 3)) / 32.0f;
             int var7 = 65535 & param2;
-            var4.b(14, (float)(this.field_b.field_r * var5 % 40000) / 40000.0f, 0.0f, 0.0f, 0.0f);
+            var4.setVertexShaderConstantVector(14, (float)(this.field_b.field_r * var5 % 40000) / 40000.0f, 0.0f, 0.0f, 0.0f);
             float var8 = (float)((param2 & 257550) >> 16) / 8.0f;
-            var4.b(15, var6, 0.0f, 0.0f, 0.0f);
-            var4.a(4, (float)var7, 0.0f, 0.0f, 0.0f);
-            var4.a(5, var8, 0.0f, 0.0f, 0.0f);
+            var4.setVertexShaderConstantVector(15, var6, 0.0f, 0.0f, 0.0f);
+            var4.setPixelShaderConstantVector(4, (float)var7, 0.0f, 0.0f, 0.0f);
+            var4.setPixelShaderConstantVector(5, var8, 0.0f, 0.0f, 0.0f);
           }
           return;
         }
     }
 
     final void enableEffect(boolean param0, byte param1) {
-        HardwareCubeTexture var3 = this.field_b.O(29190);
+        HardwareCubeTexture var3 = this.field_b.getEnvironmentCubeTexture(29190);
         if (this.field_l &&
           var3 != null) {
           jagdx.IDirect3DDevice var4 = this.field_f.field_Rc;
           this.field_f.a(this.field_i, 5243);
           this.field_f.a(124, this.field_h);
-          this.field_b.a(1, (byte) 34);
-          this.field_b.a(var3, -9135);
-          this.field_b.a(0, (byte) 90);
-          this.field_b.a(this.field_g.field_a, -9135);
+          this.field_b.setActiveTextureStage(1, (byte) 34);
+          this.field_b.setActiveTextureBinding(var3, -9135);
+          this.field_b.setActiveTextureStage(0, (byte) 90);
+          this.field_b.setActiveTextureBinding(this.field_g.field_a, -9135);
           this.field_j = true;
           this.updateEffectRenderMode(-120);
           this.updateEffectTextureTransform(18580);
           this.updateEffectProjection(404277666);
           this.updateEffectFogParameters(10);
-          var4.a(1, -this.field_b.field_Jb[0], -this.field_b.field_Jb[1], -this.field_b.field_Jb[2], 0.0f);
-          var4.a(2, this.field_b.field_g, this.field_b.field_rb, this.field_b.field_Hb, 1.0f);
-          var4.a(3, Math.abs(this.field_b.field_Jb[1]) * 928.0f + 96.0f, 0.0f, 0.0f, 0.0f);
+          var4.setPixelShaderConstantVector(1, -this.field_b.field_Jb[0], -this.field_b.field_Jb[1], -this.field_b.field_Jb[2], 0.0f);
+          var4.setPixelShaderConstantVector(2, this.field_b.field_g, this.field_b.field_rb, this.field_b.field_Hb, 1.0f);
+          var4.setPixelShaderConstantVector(3, Math.abs(this.field_b.field_Jb[1]) * 928.0f + 96.0f, 0.0f, 0.0f, 0.0f);
         }
         if (param1 >= 2) {
           return;
@@ -140,8 +140,8 @@ final class Direct3DEnvironmentWaterEffect extends RenderEffect {
           jagdx.IDirect3DDevice var2 = this.field_f.field_Rc;
           AffineTransform3D var3 = this.field_f.getViewTransform(-11198);
           AffineTransform3D var4 = this.field_f.getModelViewTransform((byte) -69);
-          var2.a(0, var4.writeRowMajorMatrix(field_k, 107));
-          var2.a(4, var3.writeRowMajorLinearMatrix(field_k, 35));
+          var2.setVertexShaderConstantVectors(0, var4.writeRowMajorMatrix(field_k, 107));
+          var2.setVertexShaderConstantVectors(4, var3.writeRowMajorLinearMatrix(field_k, 35));
         }
         if (param0 < -117) {
           return;
@@ -162,11 +162,11 @@ final class Direct3DEnvironmentWaterEffect extends RenderEffect {
             if (this.field_b.field_p > 0) {
               float var3 = this.field_b.field_y;
               float var4 = this.field_b.field_Xb;
-              var7.b(16, var3, 1.0f / (-var4 + var3), 0.0f, 0.0f);
+              var7.setVertexShaderConstantVector(16, var3, 1.0f / (-var4 + var3), 0.0f, 0.0f);
             } else {
-              var7.b(16, 0.0f, 0.0f, 0.0f, 0.0f);
+              var7.setVertexShaderConstantVector(16, 0.0f, 0.0f, 0.0f, 0.0f);
             }
-            var7.a(0, (float)((16741111 & this.field_b.field_X) >> 16) / 255.0f, (float)(this.field_b.field_X >> 8 & 255) / 255.0f, (float)(this.field_b.field_X & 255) / 255.0f, 0.0f);
+            var7.setPixelShaderConstantVector(0, (float)((16741111 & this.field_b.field_X) >> 16) / 255.0f, (float)(this.field_b.field_X >> 8 & 255) / 255.0f, (float)(this.field_b.field_X & 255) / 255.0f, 0.0f);
           }
           return;
         }
@@ -177,11 +177,11 @@ final class Direct3DEnvironmentWaterEffect extends RenderEffect {
           if (this.field_b.field_p > 0) {
             float var3Lifetime1 = this.field_b.field_y;
             float var4Lifetime1 = this.field_b.field_Xb;
-            var6.b(16, var3Lifetime1, 1.0f / (-var4Lifetime1 + var3Lifetime1), 0.0f, 0.0f);
+            var6.setVertexShaderConstantVector(16, var3Lifetime1, 1.0f / (-var4Lifetime1 + var3Lifetime1), 0.0f, 0.0f);
           } else {
-            var6.b(16, 0.0f, 0.0f, 0.0f, 0.0f);
+            var6.setVertexShaderConstantVector(16, 0.0f, 0.0f, 0.0f, 0.0f);
           }
-          var6.a(0, (float)((16741111 & this.field_b.field_X) >> 16) / 255.0f, (float)(this.field_b.field_X >> 8 & 255) / 255.0f, (float)(this.field_b.field_X & 255) / 255.0f, 0.0f);
+          var6.setPixelShaderConstantVector(0, (float)((16741111 & this.field_b.field_X) >> 16) / 255.0f, (float)(this.field_b.field_X >> 8 & 255) / 255.0f, (float)(this.field_b.field_X & 255) / 255.0f, 0.0f);
         }
     }
 
@@ -194,7 +194,7 @@ final class Direct3DEnvironmentWaterEffect extends RenderEffect {
     final void updateEffectProjection(int param0) {
         if (this.field_j) {
           jagdx.IDirect3DDevice var2 = this.field_f.field_Rc;
-          var2.a(8, this.field_b.a(12, field_k));
+          var2.setVertexShaderConstantVectors(8, this.field_b.copyProjectionMatrixTransposed(12, field_k));
         }
         if (param0 == 404277666) {
           return;

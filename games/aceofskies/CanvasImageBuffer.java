@@ -19,9 +19,9 @@ abstract class CanvasImageBuffer extends IntrusiveNode {
         return null;
     }
 
-    abstract void a(int param0, int param1, int param2, int param3, int param4, java.awt.Graphics param5, int param6, int param7);
+    abstract void drawCanvasImageRegion(int param0, int param1, int param2, int param3, int param4, java.awt.Graphics param5, int param6, int param7);
 
-    abstract void a(int param0, int param1, java.awt.Canvas param2, int param3);
+    abstract void initializeCanvasImage(int param0, int param1, java.awt.Canvas param2, int param3);
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 6259) {

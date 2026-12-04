@@ -26,7 +26,7 @@ final class eg {
         }
     }
 
-    final static void a(wu param0, int[] param1, int param2, boolean param3, boolean param4, int[] param5, boolean param6) {
+    final static void a(ModelMeshGeometry param0, int[] param1, int param2, boolean param3, boolean param4, int[] param5, boolean param6) {
         int stackIn_66_0 = 0;
         String stackIn_72_2 = null;
         String stackIn_76_2 = null;
@@ -96,7 +96,7 @@ final class eg {
                   FramePresentationException.field_d[var24Lifetime1] = -2147483648;
                 }
                 if (param4) {
-                  wu.field_c[var24Lifetime1] = var28Lifetime1 >> OpenGlRendererNativeHeap.field_f;
+                  ModelMeshGeometry.field_c[var24Lifetime1] = var28Lifetime1 >> OpenGlRendererNativeHeap.field_f;
                   OpenGlRenderSprite.field_l[var24Lifetime1] = var29Lifetime1 >> OpenGlRendererNativeHeap.field_f;
                   ur.field_b[var24Lifetime1] = var30;
                 }
@@ -168,7 +168,7 @@ final class eg {
                   var20 = param0.field_L[var18];
                   var21Lifetime2 = param0.field_n[var18];
                   ArchiveProvider.field_b[var18] = var12 * var20 + var9 * var19 + var21Lifetime2 * var15 >> 16;
-                  ql.field_o[var18] = var21Lifetime2 * var16 + (var19 * var10 + var20 * var13) >> 16;
+                  PerlinNoiseGenerator.field_o[var18] = var21Lifetime2 * var16 + (var19 * var10 + var20 * var13) >> 16;
                   AccountRequestState.field_c[var18] = var17 * var21Lifetime2 + (var11 * var19 + var20 * var14) >> 16;
                   var18++;
                 }

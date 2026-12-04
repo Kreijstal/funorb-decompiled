@@ -3,7 +3,7 @@
  */
 final class ValidationStatusWidget extends RichTextWidget {
     private Sprite field_F;
-    static ej field_C;
+    static QuickChatParameterType field_C;
     private String field_A;
     private int field_E;
     private FieldValidator field_B;
@@ -12,7 +12,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     public static void clearStaticReferences(int param0) {
         field_C = null;
         if (param0 != 1927884356) {
-          field_C = (ej) null;
+          field_C = (QuickChatParameterType) null;
           scoreDigitSpriteData = null;
           return;
         }
@@ -272,6 +272,6 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     static {
-        field_C = new ej(9, 0, 4, 1);
+        field_C = new QuickChatParameterType(9, 0, 4, 1);
     }
 }

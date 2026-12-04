@@ -39,7 +39,7 @@ class PacketBuffer extends IntrusiveNode {
               throw new IllegalArgumentException();
             }
             ByteStorage var5 = (ByteStorage) (param1);
-            byte[] stackIn_12_0 = var5.b(-126);
+            byte[] stackIn_12_0 = var5.copyAllBytes(-126);
             return stackIn_12_0;
           }
           byte[] var4 = (byte[]) (param1);
@@ -166,7 +166,7 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final int appendCrc32(int startPosition, int obfuscationGuard) {
-        int var3 = cl.computeCrc32(startPosition, this.payload, this.position, (byte) -105);
+        int var3 = ContactListEntry.computeCrc32(startPosition, this.payload, this.position, (byte) -105);
         this.writeInt((byte) 67, var3);
         if (obfuscationGuard <= 10) {
           field_k = (int[]) null;
@@ -358,7 +358,7 @@ class PacketBuffer extends IntrusiveNode {
           this.writeLong40((byte) -90, 19L);
         }
         this.position = this.position - 4;
-        int var2 = cl.computeCrc32(0, this.payload, this.position, (byte) -105);
+        int var2 = ContactListEntry.computeCrc32(0, this.payload, this.position, (byte) -105);
         int var3 = this.readInt((byte) 111);
         if (var2 == var3) {
           return true;
@@ -613,7 +613,7 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final static void i(int param0) {
-        oi.a(4, 20665);
+        CommonUiArchiveAndFontState.a(4, 20665);
         int var1 = -84 % ((param0 - 3) / 35);
     }
 

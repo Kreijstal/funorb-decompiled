@@ -20,7 +20,7 @@ final class HardwareWaterTextureResources {
             byte[] var19 = var22;
             byte[] var18 = var19;
             byte[] var2 = var18;
-            EditableTextField.field_C = sf.a(false, -137, var22);
+            EditableTextField.field_C = RendererPointLight.a(false, -137, var22);
           }
           byte[] var23 = PacketBuffer.extractByteArray(false, EditableTextField.field_C, -76);
           byte[] var20 = var23;
@@ -92,7 +92,7 @@ final class HardwareWaterTextureResources {
             this.field_e = false;
           }
           if (!this.field_e &&
-            !this.field_g.a(BufferElementType.field_h, 0, OpenGlMaterialEffect.field_c)) {
+            !this.field_g.supportsVolumeTextureFormat(BufferElementType.field_h, 0, OpenGlMaterialEffect.field_c)) {
             return;
           }
           OpenGlVolumeTextureData.initializeOpenGlVolumeTextureData(-70);
@@ -100,12 +100,12 @@ final class HardwareWaterTextureResources {
             this.field_i = new HardwareTexture2D[16];
             for (int var2_int = 0; var2_int < 16; var2_int++) {
               byte[] var15 = OpenGlNormalMapGenerator.copyTextureDataSlice(false, var2_int * 32768, 32768, OpenGlRenderer.field_r);
-              this.field_i[var2_int] = this.field_g.a(var15, 128, true, 128, OpenGlMaterialEffect.field_c, true);
+              this.field_i[var2_int] = this.field_g.createPackedByteTexture(var15, 128, true, 128, OpenGlMaterialEffect.field_c, true);
             }
             this.field_h = new HardwareTexture2D[16];
             for (int var2_intLifetime1 = 0; 16 > var2_intLifetime1; var2_intLifetime1++) {
               byte[] var16 = OpenGlNormalMapGenerator.copyTextureDataSlice(false, 32768 * var2_intLifetime1, 32768, RidgedNoiseVolume.field_l);
-              this.field_h[var2_intLifetime1] = this.field_g.a(var16, 128, true, 128, OpenGlMaterialEffect.field_c, true);
+              this.field_h[var2_intLifetime1] = this.field_g.createPackedByteTexture(var16, 128, true, 128, OpenGlMaterialEffect.field_c, true);
             }
             return;
           }

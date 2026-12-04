@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class LegacyOpenGlTexture2D extends rt {
+class LegacyOpenGlTexture2D extends FixedFunctionOpenGlTexture {
     int field_m;
     private int field_l;
     private int field_n;
@@ -17,7 +17,7 @@ class LegacyOpenGlTexture2D extends rt {
           }
           boolean decompiledFrameCompleted0 = true;
           if (param3) {
-            int var11_int = rl.a(4, param8);
+            int var11_int = VertexAttributeFormat.getOpenGlPixelFormatSize(4, param8);
             int var12 = var11_int * param9;
             int var13 = var11_int * param7;
             byte[] var14 = new byte[var12 * param6];
@@ -42,7 +42,7 @@ class LegacyOpenGlTexture2D extends rt {
             }
           }
           if (decompiledFrameCompleted0) {
-            this.field_j.a((rt) (this), 1);
+            this.field_j.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (this), 1);
             jaggl.OpenGL.glPixelStorei(3317, 1);
             stackIn_17_0 = ~param7;
           }
@@ -105,7 +105,7 @@ class LegacyOpenGlTexture2D extends rt {
             }
           }
           if (decompiledFrameCompleted0) {
-            this.field_j.a((rt) (this), 1);
+            this.field_j.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (this), 1);
             stackIn_16_0 = ~param0;
           }
           if (stackIn_16_0 != ~param8) {
@@ -136,7 +136,7 @@ class LegacyOpenGlTexture2D extends rt {
 
     final void a(boolean param0, int param1, boolean param2) {
         if (this.field_f == 3553) {
-          this.field_j.a((rt) (this), 1);
+          this.field_j.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (this), 1);
           jaggl.OpenGL.glTexParameteri(this.field_f, 10242, !param2 ? 33071 : 10497);
           jaggl.OpenGL.glTexParameteri(this.field_f, 10243, !param0 ? 33071 : 10497);
         }
@@ -194,7 +194,7 @@ class LegacyOpenGlTexture2D extends rt {
             }
           }
           if (decompiledFrameCompleted0) {
-            this.field_j.a((rt) (this), 1);
+            this.field_j.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (this), 1);
             stackIn_13_0 = -34038;
           }
           boolean decompiledSharedTail0 = (stackIn_13_0 != ~this.field_f &&
@@ -205,14 +205,14 @@ class LegacyOpenGlTexture2D extends rt {
             jaggl.OpenGL.glPixelStorei(3314, param7);
             jaggl.OpenGL.glTexImage2Di(this.field_f, 0, this.field_b, this.field_m, this.field_k, 0, 32993, this.field_j.field_tb, param6, 4 * param8);
             jaggl.OpenGL.glPixelStorei(3314, 0);
-            this.a(false, false);
+            this.markMipmapsPresent(false, false);
             decompiledSharedTail0 = ((var16));
           }
           if (decompiledSharedTail0) {
             CachedArchiveProvider.a(this.field_m, this.field_k, this.field_f, 32993, 72, param6, this.field_j.field_tb, this.field_b);
-            this.a(true, false);
+            this.markMipmapsPresent(true, false);
           }
-          this.a(true, -128);
+          this.setLinearFiltering(true, -128);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -282,7 +282,7 @@ class LegacyOpenGlTexture2D extends rt {
             }
           }
           if (decompiledFrameCompleted0) {
-            this.field_j.a((rt) (this), 1);
+            this.field_j.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (this), 1);
             jaggl.OpenGL.glPixelStorei(3317, 1);
             stackIn_13_0 = param5 ? 1 : 0;
           }
@@ -290,15 +290,15 @@ class LegacyOpenGlTexture2D extends rt {
             this.field_f != 34037);
           if (!decompiledSharedTail0) {
             jaggl.OpenGL.glTexImage2Dub(this.field_f, 0, this.field_b, this.field_m, this.field_k, 0, param7, 5121, param6, 0);
-            this.a(false, false);
+            this.markMipmapsPresent(false, false);
             decompiledSharedTail0 = ((var15));
           }
           if (decompiledSharedTail0) {
             pu.a((byte) -55, param7, param2, param6, param1, param4, param3);
-            this.a(true, false);
+            this.markMipmapsPresent(true, false);
           }
           jaggl.OpenGL.glPixelStorei(3317, 4);
-          this.a(true, -128);
+          this.setLinearFiltering(true, -128);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -323,7 +323,7 @@ class LegacyOpenGlTexture2D extends rt {
     final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param6 > 79) {
           int var8 = -param3 - param0 + this.field_j.field_bb;
-          this.field_j.a((rt) (this), 1);
+          this.field_j.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (this), 1);
           jaggl.OpenGL.glCopyTexSubImage2D(this.field_f, 0, param4, this.field_k + (-param2 - param3), param1, var8, param5, param3);
           jaggl.OpenGL.glFlush();
           return;
@@ -339,19 +339,19 @@ class LegacyOpenGlTexture2D extends rt {
         try {
           this.field_m = param3;
           this.field_k = param4;
-          this.field_j.a((rt) (this), 1);
+          this.field_j.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (this), 1);
           boolean decompiledSharedTail0 = (!(param5) ||
             34037 == this.field_f);
           if (!decompiledSharedTail0) {
             MouseInputHandler.a(param6, param1, param2, param4, param7, param3, -1);
-            this.a(true, false);
+            this.markMipmapsPresent(true, false);
             decompiledSharedTail0 = (AceOfSkies.obfuscationControl);
           }
           if (decompiledSharedTail0) {
             jaggl.OpenGL.glTexImage2Df(this.field_f, 0, this.field_b, this.field_m, this.field_k, 0, param7, 5126, param6, 0);
-            this.a(false, false);
+            this.markMipmapsPresent(false, false);
           }
-          this.a(true, -128);
+          this.setLinearFiltering(true, -128);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -380,9 +380,9 @@ class LegacyOpenGlTexture2D extends rt {
         try {
           this.field_k = param4;
           this.field_m = param3;
-          this.field_j.a((rt) (this), 1);
+          this.field_j.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (this), 1);
           jaggl.OpenGL.glTexImage2Dub(this.field_f, 0, this.field_b, param3, param4, 0, PrimitiveTopology.a(this.field_b, -16445), 5121, (byte[]) null, 0);
-          this.a(true, -128);
+          this.setLinearFiltering(true, -128);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "nr.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
@@ -409,11 +409,11 @@ class LegacyOpenGlTexture2D extends rt {
               if (0 != incrementValue$0) {
                 int incrementValue$1 = var6;
                 var6++;
-                param4 = jr.field_n[incrementValue$1];
+                param4 = QuickChatPhraseDefinition.field_n[incrementValue$1];
                 byte dupTemp$2 = param2[param4];
                 int dupTemp$3 = param0[dupTemp$2];
                 param0[dupTemp$2] = dupTemp$3 + 1;
-                jr.field_n[dupTemp$3] = param4;
+                QuickChatPhraseDefinition.field_n[dupTemp$3] = param4;
                 continue;
               }
               break;

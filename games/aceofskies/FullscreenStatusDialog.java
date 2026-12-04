@@ -30,7 +30,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.field_h = 50;
           var4.field_n = 80;
           var4.field_p = 0;
-          var4.field_e = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(oi.field_c, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
+          var4.field_e = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(CommonUiArchiveAndFontState.field_c, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild(var4, 1);
           this.field_J = this.createCloseButton(OpenGlReflectionCubeMapEffect.field_e, -83, (WidgetEventListener) (this));
           return;

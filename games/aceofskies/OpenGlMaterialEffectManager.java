@@ -282,7 +282,7 @@ final class OpenGlMaterialEffectManager {
         this.field_a = param5;
     }
 
-    final boolean a(int param0, int param1, rt param2) {
+    final boolean a(int param0, int param1, FixedFunctionOpenGlTexture param2) {
         String stackIn_11_2 = null;
         try {
           if (0 == this.field_i) {

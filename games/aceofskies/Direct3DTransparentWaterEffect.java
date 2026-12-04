@@ -11,7 +11,7 @@ final class Direct3DTransparentWaterEffect extends RenderEffect {
         if (null != this.field_f) {
           jagdx.IDirect3DDevice var2 = this.field_g.field_Rc;
           AffineTransform3D var3 = this.field_g.getModelViewTransform((byte) 56);
-          var2.a(0, var3.writeRowMajorMatrix(field_h, param0 ^ 74));
+          var2.setVertexShaderConstantVectors(0, var3.writeRowMajorMatrix(field_h, param0 ^ 74));
         }
         if (param0 == -25) {
           return;
@@ -23,7 +23,7 @@ final class Direct3DTransparentWaterEffect extends RenderEffect {
         if (null != this.field_f) {
           jagdx.IDirect3DDevice var2 = this.field_g.field_Rc;
           AffineTransform3D var3 = this.field_g.getModelViewTransform((byte) -80);
-          var2.a(0, var3.writeRowMajorMatrix(field_h, -72));
+          var2.setVertexShaderConstantVectors(0, var3.writeRowMajorMatrix(field_h, -72));
         }
         if (param0 <= -117) {
           return;
@@ -35,12 +35,12 @@ final class Direct3DTransparentWaterEffect extends RenderEffect {
         jagdx.IDirect3DDevice var4 = this.field_g.field_Rc;
         if (this.field_i.field_e) {
           float var5_float = (float)(this.field_b.field_r % 4000) / 4000.0f;
-          this.field_b.a(this.field_i.field_f, -9135);
-          var4.b(11, var5_float, 0.0f, 0.0f, 0.0f);
+          this.field_b.setActiveTextureBinding(this.field_i.field_f, -9135);
+          var4.setVertexShaderConstantVector(11, var5_float, 0.0f, 0.0f, 0.0f);
         } else {
           int var5 = 16 * (this.field_b.field_r % 4000) / 4000;
-          this.field_b.a(this.field_i.field_i[var5], -9135);
-          var4.b(11, 0.0f, 0.0f, 0.0f, 0.0f);
+          this.field_b.setActiveTextureBinding(this.field_i.field_i[var5], -9135);
+          var4.setVertexShaderConstantVector(11, 0.0f, 0.0f, 0.0f, 0.0f);
         }
         if (param0 == 1786747298) {
           return;
@@ -69,10 +69,10 @@ final class Direct3DTransparentWaterEffect extends RenderEffect {
     }
 
     final void enableEffect(boolean param0, byte param1) {
-        this.field_b.a((byte) 127, 0, CipherPacketBuffer.field_p);
-        this.field_b.a((byte) 122, 1, GameKeyHandler.field_a);
-        this.field_b.a(false, 2, true, SoftwareDepthBuffer.field_b, true);
-        this.field_b.d(false, -113);
+        this.field_b.setTextureColorSource((byte) 127, 0, CipherPacketBuffer.field_p);
+        this.field_b.setTextureColorSource((byte) 122, 1, GameKeyHandler.field_a);
+        this.field_b.setTextureColorArgument(false, 2, true, SoftwareDepthBuffer.field_b, true);
+        this.field_b.setFogEnabled(false, -113);
         this.field_g.a(this.field_f, 5243);
         this.updateEffectModelView((byte) -25);
         this.updateEffectTextureTransform(18580);
@@ -84,7 +84,7 @@ final class Direct3DTransparentWaterEffect extends RenderEffect {
     }
 
     final void refreshEffectState(boolean param0, boolean param1) {
-        this.field_b.a(du.field_l, !param0 ? true : false, OpenGlEnvironmentWaterEffect.field_j);
+        this.field_b.setActiveTextureCombineOperations(VertexDataBuffer.field_l, !param0 ? true : false, OpenGlEnvironmentWaterEffect.field_j);
         if (param0) {
           this.enableEffect(true, (byte) -77);
           return;
@@ -100,11 +100,11 @@ final class Direct3DTransparentWaterEffect extends RenderEffect {
               float var3 = this.field_b.field_y;
               float var4 = this.field_b.field_Xb;
               float var5 = var4 - 512.0f;
-              var2.b(10, var5, 1.0f / (-var5 + var4), var4, 1.0f / (-var4 + var3));
+              var2.setVertexShaderConstantVector(10, var5, 1.0f / (-var5 + var4), var4, 1.0f / (-var4 + var3));
             } else {
-              var2.b(10, 0.0f, 0.0f, 0.0f, 0.0f);
+              var2.setVertexShaderConstantVector(10, 0.0f, 0.0f, 0.0f, 0.0f);
             }
-            this.field_b.a((byte) -74, this.field_b.field_X);
+            this.field_b.setTextureFactorColor((byte) -74, this.field_b.field_X);
           }
           return;
         }
@@ -117,7 +117,7 @@ final class Direct3DTransparentWaterEffect extends RenderEffect {
         if (param1 != null &&
           this.field_i.hasWaterNoiseTextures(false) &&
           (65535 & this.field_g.field_Bc.VertexShaderVersion) >= 257) {
-          this.field_f = this.field_g.field_Rc.b(param1.getFileByName("dx", (byte) -71, "transparent_water"));
+          this.field_f = this.field_g.field_Rc.createVertexShader(param1.getFileByName("dx", (byte) -71, "transparent_water"));
         } else {
           this.field_f = null;
         }
@@ -125,16 +125,16 @@ final class Direct3DTransparentWaterEffect extends RenderEffect {
 
     final void disableEffect(boolean param0) {
         this.field_g.a((jagdx.IDirect3DVertexShader) null, 5243);
-        this.field_b.a((byte) 119, 0, CipherPacketBuffer.field_p);
-        this.field_b.a((byte) 123, 1, SoftwareDepthBuffer.field_b);
-        this.field_b.a((byte) 119, 2, GameKeyHandler.field_a);
-        this.field_b.d(param0, -121);
+        this.field_b.setTextureColorSource((byte) 119, 0, CipherPacketBuffer.field_p);
+        this.field_b.setTextureColorSource((byte) 123, 1, SoftwareDepthBuffer.field_b);
+        this.field_b.setTextureColorSource((byte) 119, 2, GameKeyHandler.field_a);
+        this.field_b.setFogEnabled(param0, -121);
     }
 
     final void updateEffectProjection(int param0) {
         if (this.field_f != null) {
           jagdx.IDirect3DDevice var2 = this.field_g.field_Rc;
-          var2.a(4, this.field_b.a(12, field_h));
+          var2.setVertexShaderConstantVectors(4, this.field_b.copyProjectionMatrixTransposed(12, field_h));
         }
         if (param0 == 404277666) {
           return;

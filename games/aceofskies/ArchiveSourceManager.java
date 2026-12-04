@@ -27,8 +27,8 @@ final class ArchiveSourceManager {
           if (param6 != 9980) {
             field_i = (String) null;
           }
-          if (!param0.field_Cc && (!mg.a(param1, (byte) -26) ||
-            !mg.a(param2, (byte) 124))) {
+          if (!param0.field_Cc && (!mg.isPowerOfTwoOrZero(param1, (byte) -26) ||
+            !mg.isPowerOfTwoOrZero(param2, (byte) 124))) {
             if (param0.field_u) {
               OpenGlSpriteTexture stackIn_10_0 = new OpenGlSpriteTexture(param0, 34037, param4, param1, param2, param3, param7, param5);
               return stackIn_10_0;

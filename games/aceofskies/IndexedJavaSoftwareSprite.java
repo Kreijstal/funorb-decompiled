@@ -11,7 +11,7 @@ final class IndexedJavaSoftwareSprite extends JavaSoftwareRenderSprite {
         int var23Lifetime1;
         int var24Lifetime1;
         int var25Lifetime1;
-        if (this.field_D.h()) {
+        if (this.field_D.isSoftwareRasterUnavailable()) {
           throw new IllegalStateException();
         }
         int var6 = this.field_D.field_f;
@@ -433,7 +433,7 @@ final class IndexedJavaSoftwareSprite extends JavaSoftwareRenderSprite {
         this.field_E = param2;
     }
 
-    final void b(int param0, int param1) {
+    final void rasterizeAffineSprite(int param0, int param1) {
         int stackIn_38_0 = 0;
         int stackIn_57_0 = 0;
         int stackIn_104_0 = 0;
@@ -2196,7 +2196,7 @@ final class IndexedJavaSoftwareSprite extends JavaSoftwareRenderSprite {
         int stackIn_44_0 = 0;
         int stackIn_97_0 = 0;
         int stackIn_142_0 = 0;
-        if (this.field_D.h()) {
+        if (this.field_D.isSoftwareRasterUnavailable()) {
           throw new IllegalStateException();
         }
         boolean decompiledFrameRemainder1 = true;

@@ -16,7 +16,7 @@ final class OpenGlRenderSprite extends RenderSprite {
     static int rendererSpaceExpansionQ8;
 
     final void drawBlended(int x, int y, int blendMode, int argb, int param4) {
-        this.field_j.a(false, -128);
+        this.field_j.setLinearFiltering(false, -128);
         this.field_g.g(1025208104);
         this.field_g.b((byte) -113, param4);
         jaggl.OpenGL.glColor4ub((byte)(argb >> 16), (byte)(argb >> 8), (byte)argb, (byte)(argb >> 24));
@@ -24,7 +24,7 @@ final class OpenGlRenderSprite extends RenderSprite {
         y = y + this.field_a;
         if (this.field_f != null) {
           this.a(false, blendMode);
-          this.field_f.a(false, -128);
+          this.field_f.setLinearFiltering(false, -128);
           jaggl.OpenGL.glBegin(7);
           jaggl.OpenGL.glMultiTexCoord2f(33985, 0.0f, this.field_j.field_p);
           jaggl.OpenGL.glTexCoord2f(0.0f, this.field_j.field_p);
@@ -41,7 +41,7 @@ final class OpenGlRenderSprite extends RenderSprite {
           jaggl.OpenGL.glEnd();
           this.b(118);
         } else {
-          this.field_g.a(this.field_j, 1);
+          this.field_g.bindTextureOnActiveStage(this.field_j, 1);
           this.field_g.a(blendMode, (byte) -39);
           jaggl.OpenGL.glBegin(7);
           jaggl.OpenGL.glTexCoord2f(0.0f, this.field_j.field_p);
@@ -60,7 +60,7 @@ final class OpenGlRenderSprite extends RenderSprite {
         return this.field_b + (this.field_j.field_o + this.field_a);
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void setSpriteInsets(int param0, int param1, int param2, int param3) {
         this.field_d = param2;
         this.field_a = param1;
         this.field_c = param0;
@@ -69,7 +69,7 @@ final class OpenGlRenderSprite extends RenderSprite {
         this.field_e = stackIn_7_1;
     }
 
-    final void a(float param0, float param1, float param2, float param3, float param4, float param5, int param6, int param7, int param8, int param9) {
+    final void drawAffine(float param0, float param1, float param2, float param3, float param4, float param5, int param6, int param7, int param8, int param9) {
         if (this.field_e) {
           float var11 = (float)this.getFullWidth();
           float var12 = (float)this.getFullHeight();
@@ -93,10 +93,10 @@ final class OpenGlRenderSprite extends RenderSprite {
           param5 = var24 + (var20 + param5);
         }
         float var11Lifetime1 = param4 + (-param0 + param2);
-        this.field_j.a((1 & param9) != 0 ? true : false, -128);
+        this.field_j.setLinearFiltering((1 & param9) != 0 ? true : false, -128);
         float var12Lifetime1 = param3 + (-param1 + param5);
         this.field_g.g(1025208104);
-        this.field_g.a(this.field_j, 1);
+        this.field_g.bindTextureOnActiveStage(this.field_j, 1);
         this.field_g.b((byte) -126, param8);
         this.field_g.a(param6, (byte) -39);
         jaggl.OpenGL.glColor4ub((byte)(param7 >> 16), (byte)(param7 >> 8), (byte)param7, (byte)(param7 >> 24));
@@ -120,46 +120,46 @@ final class OpenGlRenderSprite extends RenderSprite {
     }
 
     private final void b(int param0) {
-        this.field_g.a(false, 1);
-        this.field_g.a((rt) null, 1);
-        this.field_g.a(8448, -26625, 8448);
+        this.field_g.selectOpenGlTextureUnit(false, 1);
+        this.field_g.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
+        this.field_g.setTextureCombineOperations(8448, -26625, 8448);
         if (param0 < 82) {
           OpenGlRenderSprite.setTargetFrameRate(47, -9);
         }
-        this.field_g.a(34168, 768, 34176, 1);
-        this.field_g.a(770, 5890, 0, (byte) 113);
-        this.field_g.a(false, 0);
-        this.field_g.a(34168, 768, 34176, 1);
+        this.field_g.setOpenGlColorCombineArgument(34168, 768, 34176, 1);
+        this.field_g.setOpenGlAlphaCombineArgument(770, 5890, 0, (byte) 113);
+        this.field_g.selectOpenGlTextureUnit(false, 0);
+        this.field_g.setOpenGlColorCombineArgument(34168, 768, 34176, 1);
     }
 
     private final void a(boolean param0, int param1) {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
-        this.field_g.a(param0, 1);
-        this.field_g.a(this.field_j, 1);
-        this.field_g.a(this.field_g.b(true, param1), -26625, 7681);
-        this.field_g.a(34167, 768, 34176, 1);
-        this.field_g.a(770, 34168, 0, (byte) 103);
-        this.field_g.a(false, 0);
-        this.field_g.a(this.field_f, 1);
-        this.field_g.a(34479, -26625, 7681);
-        this.field_g.a(34166, 768, 34176, 1);
+        this.field_g.selectOpenGlTextureUnit(param0, 1);
+        this.field_g.bindTextureOnActiveStage(this.field_j, 1);
+        this.field_g.setTextureCombineOperations(this.field_g.getOpenGlTextureCombineOperation(true, param1), -26625, 7681);
+        this.field_g.setOpenGlColorCombineArgument(34167, 768, 34176, 1);
+        this.field_g.setOpenGlAlphaCombineArgument(770, 34168, 0, (byte) 103);
+        this.field_g.selectOpenGlTextureUnit(false, 0);
+        this.field_g.bindTextureOnActiveStage(this.field_f, 1);
+        this.field_g.setTextureCombineOperations(34479, -26625, 7681);
+        this.field_g.setOpenGlColorCombineArgument(34166, 768, 34176, 1);
         if (this.field_k == 0) {
-          this.field_g.a(0.5f, 0.5f, 1.0f, 0.0f, (byte) 35);
+          this.field_g.setTextureEnvironmentRgba(0.5f, 0.5f, 1.0f, 0.0f, (byte) 35);
         } else if (this.field_k == 1) {
-          this.field_g.a(0.5f, 1.0f, 0.5f, 0.0f, (byte) 35);
+          this.field_g.setTextureEnvironmentRgba(0.5f, 1.0f, 0.5f, 0.0f, (byte) 35);
         } else if (2 == this.field_k) {
-          this.field_g.a(1.0f, 0.5f, 0.5f, 0.0f, (byte) 35);
+          this.field_g.setTextureEnvironmentRgba(1.0f, 0.5f, 0.5f, 0.0f, (byte) 35);
         } else if (3 == this.field_k) {
-          this.field_g.a(128.5f, 128.5f, 128.5f, 0.0f, (byte) 35);
+          this.field_g.setTextureEnvironmentRgba(128.5f, 128.5f, 128.5f, 0.0f, (byte) 35);
         }
     }
 
-    final void b(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void copyFramebufferToSpriteTexture(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var10 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (!this.field_g.field_eb) {
           this.field_j.a(param3, param1, param2, param6, param4, param0, 83);
         } else {
-          int[] var14 = this.field_g.a(param1, param6, (byte) -78, param0, param3);
+          int[] var14 = this.field_g.readFramebufferPixels(param1, param6, (byte) -78, param0, param3);
           int[] var12 = var14;
           int[] var11 = var12;
           int[] var15 = var11;
@@ -167,7 +167,7 @@ final class OpenGlRenderSprite extends RenderSprite {
             for (int var9 = 0; var9 < var14.length; var9++) {
               var11[var9] = TextFieldValidator.bitwiseOr(var14[var9], -16777216);
             }
-            this.a(var15, param2, 0, param0, param0, param4, param6, 0);
+            this.uploadSpritePixels(var15, param2, 0, param0, param0, param4, param6, 0);
           }
         }
         if (param5 != -14164) {
@@ -183,7 +183,7 @@ final class OpenGlRenderSprite extends RenderSprite {
         int var15 = AceOfSkies.obfuscationControl ? 1 : 0;
         OpenGlSpriteTexture stackIn_2_0 = this.field_j;
         boolean stackIn_3_1 = ((param7 & 1) == 0) ? false : true;
-        ((OpenGlSpriteTexture) (Object) stackIn_2_0).a(stackIn_3_1, -128);
+        ((OpenGlSpriteTexture) (Object) stackIn_2_0).setLinearFiltering(stackIn_3_1, -128);
         this.field_g.g(1025208104);
         this.field_g.b((byte) -97, param6);
         jaggl.OpenGL.glColor4ub((byte)(param5 >> 16), (byte)(param5 >> 8), (byte)param5, (byte)(param5 >> 24));
@@ -196,7 +196,7 @@ final class OpenGlRenderSprite extends RenderSprite {
           float var14 = (float)this.field_j.field_o * var10 + var12;
           if (null != this.field_f) {
             this.a(false, param4);
-            this.field_f.a(true, -128);
+            this.field_f.setLinearFiltering(true, -128);
             jaggl.OpenGL.glBegin(7);
             jaggl.OpenGL.glMultiTexCoord2f(33985, 0.0f, this.field_j.field_p);
             jaggl.OpenGL.glTexCoord2f(0.0f, this.field_j.field_p);
@@ -213,7 +213,7 @@ final class OpenGlRenderSprite extends RenderSprite {
             jaggl.OpenGL.glEnd();
             this.b(85);
           } else {
-            this.field_g.a(this.field_j, 1);
+            this.field_g.bindTextureOnActiveStage(this.field_j, 1);
             this.field_g.a(param4, (byte) -39);
             jaggl.OpenGL.glBegin(7);
             jaggl.OpenGL.glTexCoord2f(0.0f, this.field_j.field_p);
@@ -227,7 +227,7 @@ final class OpenGlRenderSprite extends RenderSprite {
             jaggl.OpenGL.glEnd();
           }
         } else if (null == this.field_f) {
-          this.field_g.a(this.field_j, 1);
+          this.field_g.bindTextureOnActiveStage(this.field_j, 1);
           this.field_g.a(param4, (byte) -39);
           jaggl.OpenGL.glBegin(7);
           jaggl.OpenGL.glTexCoord2f(0.0f, this.field_j.field_p);
@@ -241,7 +241,7 @@ final class OpenGlRenderSprite extends RenderSprite {
           jaggl.OpenGL.glEnd();
         } else {
           this.a(false, param4);
-          this.field_f.a(true, -128);
+          this.field_f.setLinearFiltering(true, -128);
           jaggl.OpenGL.glBegin(7);
           jaggl.OpenGL.glMultiTexCoord2f(33985, 0.0f, this.field_j.field_p);
           jaggl.OpenGL.glTexCoord2f(0.0f, this.field_j.field_p);
@@ -277,11 +277,11 @@ final class OpenGlRenderSprite extends RenderSprite {
         return this.field_c + (this.field_j.field_q + this.field_d);
     }
 
-    private final void a(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    private final void uploadSpritePixels(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_j.a(param3, param1, param6, true, param5, param0, param7, (byte) 0, param4);
           if (param2 != 0) {
-            this.a(-1.3366332054138184f, -0.0905967578291893f, 1.239539384841919f, -0.2479313760995865f, 0.13926813006401062f, -0.1986529529094696f, -78, 35, 110, -22);
+            this.drawAffine(-1.3366332054138184f, -0.0905967578291893f, 1.239539384841919f, -0.2479313760995865f, 0.13926813006401062f, -0.1986529529094696f, -78, 35, 110, -22);
           }
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "tm.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');

@@ -9,7 +9,7 @@ final class BufferedImageCanvasImageBuffer extends CanvasImageBuffer {
     private java.awt.Image field_k;
     private java.awt.Rectangle field_l;
 
-    final void a(int param0, int param1, java.awt.Canvas param2, int param3) {
+    final void initializeCanvasImage(int param0, int param1, java.awt.Canvas param2, int param3) {
         this.field_j = param2;
         this.field_l = new java.awt.Rectangle();
         if (param0 == -12189) {
@@ -24,7 +24,7 @@ final class BufferedImageCanvasImageBuffer extends CanvasImageBuffer {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, java.awt.Graphics param5, int param6, int param7) {
+    final void drawCanvasImageRegion(int param0, int param1, int param2, int param3, int param4, java.awt.Graphics param5, int param6, int param7) {
         this.field_i = param5.getClip();
         this.field_l.height = param3;
         this.field_l.y = param7;

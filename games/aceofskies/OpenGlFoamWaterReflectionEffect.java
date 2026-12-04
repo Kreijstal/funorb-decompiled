@@ -31,10 +31,10 @@ final class OpenGlFoamWaterReflectionEffect extends OpenGlMaterialEffect {
         }
         if (var3 != null) {
           float var4 = 2.0f * (1.0f - Math.abs(this.field_a.field_n[1])) + 1.0f;
-          this.field_a.a(false, 1);
-          this.field_a.a(var3, 1);
-          this.field_a.a(false, 0);
-          this.field_a.a(this.field_h.field_b, 1);
+          this.field_a.selectOpenGlTextureUnit(false, 1);
+          this.field_a.bindTextureOnActiveStage(var3, 1);
+          this.field_a.selectOpenGlTextureUnit(false, 0);
+          this.field_a.bindTextureOnActiveStage(this.field_h.field_b, 1);
           long var5 = this.field_k.field_d;
           jaggl.OpenGL.glUseProgramObjectARB(var5);
           jaggl.OpenGL.glUniform1iARB(jaggl.OpenGL.glGetUniformLocationARB(var5, "normalSampler"), 0);
@@ -55,10 +55,10 @@ final class OpenGlFoamWaterReflectionEffect extends OpenGlMaterialEffect {
     final void disableEffect(byte param0) {
         if (param0 >= 5) {
           if (this.field_l) {
-            this.field_a.a(false, 1);
-            this.field_a.a((rt) null, 1);
-            this.field_a.a(false, 0);
-            this.field_a.a((rt) null, 1);
+            this.field_a.selectOpenGlTextureUnit(false, 1);
+            this.field_a.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
+            this.field_a.selectOpenGlTextureUnit(false, 0);
+            this.field_a.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
             jaggl.OpenGL.glUseProgramObjectARB(0L);
             this.field_l = false;
           }
@@ -66,10 +66,10 @@ final class OpenGlFoamWaterReflectionEffect extends OpenGlMaterialEffect {
         }
         OpenGlFoamWaterReflectionEffect.resetStaticState((byte) -62);
         if (this.field_l) {
-          this.field_a.a(false, 1);
-          this.field_a.a((rt) null, 1);
-          this.field_a.a(false, 0);
-          this.field_a.a((rt) null, 1);
+          this.field_a.selectOpenGlTextureUnit(false, 1);
+          this.field_a.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
+          this.field_a.selectOpenGlTextureUnit(false, 0);
+          this.field_a.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
           jaggl.OpenGL.glUseProgramObjectARB(0L);
           this.field_l = false;
         }
@@ -82,11 +82,11 @@ final class OpenGlFoamWaterReflectionEffect extends OpenGlMaterialEffect {
         return Vector2.field_c;
     }
 
-    final void bindEffectTexture(int param0, int param1, rt param2) {
+    final void bindEffectTexture(int param0, int param1, FixedFunctionOpenGlTexture param2) {
         String stackIn_8_2 = null;
         try {
           if (!this.field_l) {
-            this.field_a.a(param2, param1 + 1486691001);
+            this.field_a.bindTextureOnActiveStage(param2, param1 + 1486691001);
             this.field_a.a(param0, (byte) -39);
           }
           if (param1 == -1486691000) {
@@ -194,9 +194,9 @@ final class OpenGlFoamWaterReflectionEffect extends OpenGlMaterialEffect {
           if (null != this.field_h.field_b &&
             this.field_a.field_v &&
             this.field_a.field_lc) {
-            OpenGlRendererShader var5 = kg.a("uniform float time;\nuniform float scale;\nvarying vec3 wvVertex;\nvarying float waterDepth;\nvoid main() {\nwaterDepth = gl_MultiTexCoord0.z;\nvec4 ecVertex = gl_ModelViewMatrix*gl_Vertex;\nwvVertex.x = dot(gl_NormalMatrix[0], ecVertex.xyz);\nwvVertex.y = dot(gl_NormalMatrix[1], ecVertex.xyz);\nwvVertex.z = dot(gl_NormalMatrix[2], ecVertex.xyz);\ngl_TexCoord[0].x = dot(gl_TextureMatrix[0][0], gl_MultiTexCoord0)*scale;\ngl_TexCoord[0].y = dot(gl_TextureMatrix[0][1], gl_MultiTexCoord0)*scale;\ngl_TexCoord[0].z = time;\ngl_TexCoord[0].w = 1.0;\ngl_FogFragCoord = 1.0-clamp((gl_Fog.end+ecVertex.z)*gl_Fog.scale, 0.0, 1.0);\ngl_Position = ftransform();\n}\n", 35633, true, this.field_a);
+            OpenGlRendererShader var5 = CommonUiAssetLoader.compileOpenGlShader("uniform float time;\nuniform float scale;\nvarying vec3 wvVertex;\nvarying float waterDepth;\nvoid main() {\nwaterDepth = gl_MultiTexCoord0.z;\nvec4 ecVertex = gl_ModelViewMatrix*gl_Vertex;\nwvVertex.x = dot(gl_NormalMatrix[0], ecVertex.xyz);\nwvVertex.y = dot(gl_NormalMatrix[1], ecVertex.xyz);\nwvVertex.z = dot(gl_NormalMatrix[2], ecVertex.xyz);\ngl_TexCoord[0].x = dot(gl_TextureMatrix[0][0], gl_MultiTexCoord0)*scale;\ngl_TexCoord[0].y = dot(gl_TextureMatrix[0][1], gl_MultiTexCoord0)*scale;\ngl_TexCoord[0].z = time;\ngl_TexCoord[0].w = 1.0;\ngl_FogFragCoord = 1.0-clamp((gl_Fog.end+ecVertex.z)*gl_Fog.scale, 0.0, 1.0);\ngl_Position = ftransform();\n}\n", 35633, true, this.field_a);
             OpenGlRendererShader var3 = var5;
-            OpenGlRendererShader var4 = kg.a("varying vec3 wvVertex;\nvarying float waterDepth;\nuniform vec3 sunDir;\nuniform vec4 sunColour;\nuniform float sunExponent;\nuniform vec2 waveIntensity;\nuniform float waveExponent;\nuniform float breakWaterDepth;\nuniform float breakWaterOffset;\nuniform sampler3D normalSampler;\nuniform samplerCube envMapSampler;\nvoid main() {\nvec4 wnNormal = texture3D(normalSampler, gl_TexCoord[0].xyz).rbga;\nwnNormal.xyz = 2.0*wnNormal.xyz-1.0;\nvec3 wnVector = normalize(wvVertex);\nvec3 wnReflection = reflect(wnVector, wnNormal.xyz);\nvec3 envColour = textureCube(envMapSampler, wnReflection).rgb;\nvec4 specularColour = sunColour*pow(clamp(-dot(sunDir, wnReflection), 0.0, 1.0), sunExponent);\nfloat shoreFactor = clamp(waterDepth/breakWaterDepth-breakWaterOffset*wnNormal.w, 0.0, 1.0);\nfloat waveFactor = pow(1.0-shoreFactor, waveExponent)-0.5;\nwaveFactor = -4.0*waveFactor*waveFactor+1.0;\nfloat ndote = dot(wnVector, wnNormal.xyz);\nfloat fresnel = pow(1.0-abs(ndote), 1.0);\nvec4 surfaceColour = mix(vec4(envColour, fresnel*shoreFactor), (waveIntensity.x*wnNormal.wwww)+waveIntensity.y, waveFactor)+specularColour*shoreFactor;\ngl_FragColor = vec4(mix(surfaceColour.rgb, gl_Fog.color.rgb, gl_FogFragCoord), surfaceColour.a);\n}\n", 35632, true, this.field_a);
+            OpenGlRendererShader var4 = CommonUiAssetLoader.compileOpenGlShader("varying vec3 wvVertex;\nvarying float waterDepth;\nuniform vec3 sunDir;\nuniform vec4 sunColour;\nuniform float sunExponent;\nuniform vec2 waveIntensity;\nuniform float waveExponent;\nuniform float breakWaterDepth;\nuniform float breakWaterOffset;\nuniform sampler3D normalSampler;\nuniform samplerCube envMapSampler;\nvoid main() {\nvec4 wnNormal = texture3D(normalSampler, gl_TexCoord[0].xyz).rbga;\nwnNormal.xyz = 2.0*wnNormal.xyz-1.0;\nvec3 wnVector = normalize(wvVertex);\nvec3 wnReflection = reflect(wnVector, wnNormal.xyz);\nvec3 envColour = textureCube(envMapSampler, wnReflection).rgb;\nvec4 specularColour = sunColour*pow(clamp(-dot(sunDir, wnReflection), 0.0, 1.0), sunExponent);\nfloat shoreFactor = clamp(waterDepth/breakWaterDepth-breakWaterOffset*wnNormal.w, 0.0, 1.0);\nfloat waveFactor = pow(1.0-shoreFactor, waveExponent)-0.5;\nwaveFactor = -4.0*waveFactor*waveFactor+1.0;\nfloat ndote = dot(wnVector, wnNormal.xyz);\nfloat fresnel = pow(1.0-abs(ndote), 1.0);\nvec4 surfaceColour = mix(vec4(envColour, fresnel*shoreFactor), (waveIntensity.x*wnNormal.wwww)+waveIntensity.y, waveFactor)+specularColour*shoreFactor;\ngl_FragColor = vec4(mix(surfaceColour.rgb, gl_Fog.color.rgb, gl_FogFragCoord), surfaceColour.a);\n}\n", 35632, true, this.field_a);
             this.field_k = ImageProducerCanvasImageBuffer.a(this.field_a, new OpenGlRendererShader[]{var5, var4}, (byte) 9);
             this.field_e = null != this.field_k ? true : false;
           }

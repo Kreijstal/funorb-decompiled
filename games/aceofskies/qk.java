@@ -15,7 +15,7 @@ final class qk {
     final static void a(String param0, boolean param1) {
         try {
           RegistrationAgreementPane.field_x = param0;
-          oi.a(12, 20665);
+          CommonUiArchiveAndFontState.a(12, 20665);
           if (param1) {
             field_g = 25;
           }

@@ -20,7 +20,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
     private IntrusiveDeque field_o;
     private boolean field_s;
     static String[] field_f;
-    static ke field_A;
+    static TextureFilter field_A;
     static String field_k;
     private boolean field_q;
     private int field_d;
@@ -53,7 +53,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
         }
     }
 
-    final static cl a(String param0, int param1) {
+    final static ContactListEntry a(String param0, int param1) {
         String stackIn_21_2 = null;
         try {
           if (HardwareRendererNativeHeap.field_g == null) {
@@ -67,7 +67,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
           if (var2 == null) {
             var2 = param0;
           }
-          cl var3 = (cl) (HardwareRendererNativeHeap.field_g.firstWithKey(param1 - 17556, (long)var2.hashCode()));
+          ContactListEntry var3 = (ContactListEntry) (HardwareRendererNativeHeap.field_g.firstWithKey(param1 - 17556, (long)var2.hashCode()));
           while (var3 != null) {
             CharSequence var6 = (CharSequence) ((Object) var3.field_I);
             String var4 = vu.normalizePlayerName(125, var6);
@@ -75,10 +75,10 @@ final class CachedArchiveProvider extends ArchiveProvider {
               var4 = var3.field_I;
             }
             if (var4.equals(var2)) {
-              cl stackIn_15_0 = var3;
+              ContactListEntry stackIn_15_0 = var3;
               return stackIn_15_0;
             }
-            var3 = (cl) (HardwareRendererNativeHeap.field_g.nextWithLookupKey(false));
+            var3 = (ContactListEntry) (HardwareRendererNativeHeap.field_g.nextWithLookupKey(false));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -155,7 +155,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
     }
 
     final static void b(boolean param0) {
-        GuestPlayConfirmationForm.a(1, param0, nh.field_b, rt.field_e);
+        GuestPlayConfirmationForm.a(1, param0, nh.field_b, FixedFunctionOpenGlTexture.field_e);
         HardwareTextureFallbackEffect.field_f = true;
     }
 
@@ -560,11 +560,11 @@ final class CachedArchiveProvider extends ArchiveProvider {
         int var28 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param0 > 0 &&
-            !mg.a(param0, (byte) 23)) {
+            !mg.isPowerOfTwoOrZero(param0, (byte) 23)) {
             throw new IllegalArgumentException("");
           }
           if (param1 > 0 &&
-            !mg.a(param1, (byte) 10)) {
+            !mg.isPowerOfTwoOrZero(param1, (byte) 10)) {
             throw new IllegalArgumentException("");
           }
           if (param3 != 32993) {
@@ -578,7 +578,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
           int[] var12 = param5;
           int[] var13 = new int[var11 * var10];
           if (param4 < 35) {
-            field_A = (ke) null;
+            field_A = (TextureFilter) null;
           }
           while (true) {
             jaggl.OpenGL.glTexImage2Di(param2, var8_int, param7, param0, param1, 0, param3, param6, var12, 0);
@@ -726,6 +726,6 @@ final class CachedArchiveProvider extends ArchiveProvider {
     static {
         field_r = new IntrusiveDeque();
         field_f = new String[]{"January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"};
-        field_A = new ke();
+        field_A = new TextureFilter();
     }
 }

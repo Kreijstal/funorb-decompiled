@@ -33,75 +33,75 @@ abstract class JavaSoftwareRenderSprite extends RenderSprite {
     static int field_f;
     private static int field_t;
 
-    final void a(float param0, float param1, float param2, float param3, float param4, float param5, int param6, int param7, int param8, int param9) {
-        if (this.field_D.h()) {
+    final void drawAffine(float param0, float param1, float param2, float param3, float param4, float param5, int param6, int param7, int param8, int param9) {
+        if (this.field_D.isSoftwareRasterUnavailable()) {
           throw new IllegalStateException();
         }
-        if (!this.a(param0, param1, param2, param3, param4, param5)) {
+        if (!this.prepareAffineRasterization(param0, param1, param2, param3, param4, param5)) {
           return;
         }
         field_d = param7;
         if (param6 == 1) {
           if (param6 == 1) {
             if (param8 == 0) {
-              this.b(1, 0);
+              this.rasterizeAffineSprite(1, 0);
               return;
             }
             if (param8 == 1) {
-              this.b(1, 1);
+              this.rasterizeAffineSprite(1, 1);
               return;
             }
             if (param8 != 2) {
               return;
             }
-            this.b(1, 2);
+            this.rasterizeAffineSprite(1, 2);
             return;
           }
           if (param6 == 0) {
             if (param8 == 0) {
-              this.b(0, 0);
+              this.rasterizeAffineSprite(0, 0);
               return;
             }
             if (param8 == 1) {
-              this.b(0, 1);
+              this.rasterizeAffineSprite(0, 1);
               return;
             }
             if (param8 != 2) {
               return;
             }
-            this.b(0, 2);
+            this.rasterizeAffineSprite(0, 2);
             return;
           }
           if (param6 == 3) {
             if (param8 == 0) {
-              this.b(3, 0);
+              this.rasterizeAffineSprite(3, 0);
               return;
             }
             if (param8 == 1) {
-              this.b(3, 1);
+              this.rasterizeAffineSprite(3, 1);
               return;
             }
             if (param8 != 2) {
               return;
             }
-            this.b(3, 2);
+            this.rasterizeAffineSprite(3, 2);
             return;
           }
           if (param6 != 2) {
             return;
           }
           if (param8 == 0) {
-            this.b(2, 0);
+            this.rasterizeAffineSprite(2, 0);
             return;
           }
           if (param8 == 1) {
-            this.b(2, 1);
+            this.rasterizeAffineSprite(2, 1);
             return;
           }
           if (param8 != 2) {
             return;
           }
-          this.b(2, 2);
+          this.rasterizeAffineSprite(2, 2);
           return;
         }
         field_C = param7 >>> 24;
@@ -112,64 +112,64 @@ abstract class JavaSoftwareRenderSprite extends RenderSprite {
           field_b = param7 & 255;
           if (param6 == 1) {
             if (param8 == 0) {
-              this.b(1, 0);
+              this.rasterizeAffineSprite(1, 0);
               return;
             }
             if (param8 == 1) {
-              this.b(1, 1);
+              this.rasterizeAffineSprite(1, 1);
               return;
             }
             if (param8 != 2) {
               return;
             }
-            this.b(1, 2);
+            this.rasterizeAffineSprite(1, 2);
             return;
           }
           if (param6 == 0) {
             if (param8 == 0) {
-              this.b(0, 0);
+              this.rasterizeAffineSprite(0, 0);
               return;
             }
             if (param8 == 1) {
-              this.b(0, 1);
+              this.rasterizeAffineSprite(0, 1);
               return;
             }
             if (param8 != 2) {
               return;
             }
-            this.b(0, 2);
+            this.rasterizeAffineSprite(0, 2);
             return;
           }
           if (param6 == 3) {
             if (param8 == 0) {
-              this.b(3, 0);
+              this.rasterizeAffineSprite(3, 0);
               return;
             }
             if (param8 == 1) {
-              this.b(3, 1);
+              this.rasterizeAffineSprite(3, 1);
               return;
             }
             if (param8 != 2) {
               return;
             }
-            this.b(3, 2);
+            this.rasterizeAffineSprite(3, 2);
             return;
           }
           if (param6 != 2) {
             return;
           }
           if (param8 == 0) {
-            this.b(2, 0);
+            this.rasterizeAffineSprite(2, 0);
             return;
           }
           if (param8 == 1) {
-            this.b(2, 1);
+            this.rasterizeAffineSprite(2, 1);
             return;
           }
           if (param8 != 2) {
             return;
           }
-          this.b(2, 2);
+          this.rasterizeAffineSprite(2, 2);
           return;
         }
         if (param6 == 2) {
@@ -181,56 +181,56 @@ abstract class JavaSoftwareRenderSprite extends RenderSprite {
         }
         if (param6 == 1) {
           if (param8 == 0) {
-            this.b(1, 0);
+            this.rasterizeAffineSprite(1, 0);
             return;
           }
           if (param8 == 1) {
-            this.b(1, 1);
+            this.rasterizeAffineSprite(1, 1);
             return;
           }
           if (param8 != 2) {
             return;
           }
-          this.b(1, 2);
+          this.rasterizeAffineSprite(1, 2);
           return;
         }
         if (param6 == 0) {
           if (param8 == 0) {
-            this.b(0, 0);
+            this.rasterizeAffineSprite(0, 0);
             return;
           }
           if (param8 == 1) {
-            this.b(0, 1);
+            this.rasterizeAffineSprite(0, 1);
             return;
           }
           if (param8 == 2) {
-            this.b(0, 2);
+            this.rasterizeAffineSprite(0, 2);
             return;
           }
         } else if (param6 == 3) {
           if (param8 == 0) {
-            this.b(3, 0);
+            this.rasterizeAffineSprite(3, 0);
             return;
           }
           if (param8 == 1) {
-            this.b(3, 1);
+            this.rasterizeAffineSprite(3, 1);
             return;
           }
           if (param8 == 2) {
-            this.b(3, 2);
+            this.rasterizeAffineSprite(3, 2);
             return;
           }
         } else if (param6 == 2) {
           if (param8 == 0) {
-            this.b(2, 0);
+            this.rasterizeAffineSprite(2, 0);
             return;
           }
           if (param8 == 1) {
-            this.b(2, 1);
+            this.rasterizeAffineSprite(2, 1);
             return;
           }
           if (param8 == 2) {
-            this.b(2, 2);
+            this.rasterizeAffineSprite(2, 2);
             return;
           }
         }
@@ -240,7 +240,7 @@ abstract class JavaSoftwareRenderSprite extends RenderSprite {
         return this.field_g + this.field_o + this.field_m;
     }
 
-    private final boolean a(float param0, float param1, float param2, float param3, float param4, float param5) {
+    private final boolean prepareAffineRasterization(float param0, float param1, float param2, float param3, float param4, float param5) {
         float var9;
         float var10;
         float var11;
@@ -377,7 +377,7 @@ abstract class JavaSoftwareRenderSprite extends RenderSprite {
         return true;
     }
 
-    abstract void b(int param0, int param1);
+    abstract void rasterizeAffineSprite(int param0, int param1);
 
     final int getWidth() {
         return this.field_o;
@@ -387,7 +387,7 @@ abstract class JavaSoftwareRenderSprite extends RenderSprite {
 
     abstract void drawBlended(int x, int y, int blendMode, int argb, int param4);
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void setSpriteInsets(int param0, int param1, int param2, int param3) {
         this.field_g = param0;
         this.field_z = param1;
         this.field_m = param2;

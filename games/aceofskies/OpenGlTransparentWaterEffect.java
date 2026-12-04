@@ -17,7 +17,7 @@ final class OpenGlTransparentWaterEffect extends RenderEffect {
     }
 
     final void refreshEffectState(boolean param0, boolean param1) {
-        this.field_b.a(Bzip2State.field_C, true, OpenGlEnvironmentWaterEffect.field_j);
+        this.field_b.setActiveTextureCombineOperations(Bzip2State.field_C, true, OpenGlEnvironmentWaterEffect.field_j);
         if (param0) {
           this.isEffectSupported(-33);
         }
@@ -26,7 +26,7 @@ final class OpenGlTransparentWaterEffect extends RenderEffect {
     final void enableEffect(boolean param0, byte param1) {
         jaggl.OpenGL.glBindProgramARB(34336, this.field_h.field_d);
         jaggl.OpenGL.glEnable(34336);
-        this.field_b.a((byte) 125, 0, ArchiveNetworkClient.field_i);
+        this.field_b.setTextureColorSource((byte) 125, 0, ArchiveNetworkClient.field_i);
         if (param1 <= 2) {
           this.isEffectSupported(51);
         }
@@ -34,14 +34,14 @@ final class OpenGlTransparentWaterEffect extends RenderEffect {
 
     final void disableEffect(boolean param0) {
         if (param0) {
-          this.field_b.a((byte) 125, 0, CipherPacketBuffer.field_p);
+          this.field_b.setTextureColorSource((byte) 125, 0, CipherPacketBuffer.field_p);
           jaggl.OpenGL.glBindProgramARB(34336, 0);
           jaggl.OpenGL.glDisable(34820);
           jaggl.OpenGL.glDisable(34336);
           return;
         }
         this.field_g = (HardwareWaterTextureResources) null;
-        this.field_b.a((byte) 125, 0, CipherPacketBuffer.field_p);
+        this.field_b.setTextureColorSource((byte) 125, 0, CipherPacketBuffer.field_p);
         jaggl.OpenGL.glBindProgramARB(34336, 0);
         jaggl.OpenGL.glDisable(34820);
         jaggl.OpenGL.glDisable(34336);
@@ -51,11 +51,11 @@ final class OpenGlTransparentWaterEffect extends RenderEffect {
         if (param0 == 1786747298) {
           if (!this.field_g.field_e) {
             int var4_int = 16 * (this.field_b.field_r % 4000) / 4000;
-            this.field_b.a(this.field_g.field_i[var4_int], -9135);
+            this.field_b.setActiveTextureBinding(this.field_g.field_i[var4_int], -9135);
             jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 0, 0.0f, 0.0f, 0.0f, 1.0f);
           } else {
             float var4 = (float)(this.field_b.field_r % 4000) / 4000.0f;
-            this.field_b.a(this.field_g.field_f, -9135);
+            this.field_b.setActiveTextureBinding(this.field_g.field_f, -9135);
             jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 0, var4, 0.0f, 0.0f, 1.0f);
           }
           return;
@@ -63,11 +63,11 @@ final class OpenGlTransparentWaterEffect extends RenderEffect {
         this.field_f = (HardwareOpenGlRenderer) null;
         if (!this.field_g.field_e) {
           int var4_intLifetime1 = 16 * (this.field_b.field_r % 4000) / 4000;
-          this.field_b.a(this.field_g.field_i[var4_intLifetime1], -9135);
+          this.field_b.setActiveTextureBinding(this.field_g.field_i[var4_intLifetime1], -9135);
           jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 0, 0.0f, 0.0f, 0.0f, 1.0f);
         } else {
           float var4Lifetime1 = (float)(this.field_b.field_r % 4000) / 4000.0f;
-          this.field_b.a(this.field_g.field_f, -9135);
+          this.field_b.setActiveTextureBinding(this.field_g.field_f, -9135);
           jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 0, var4Lifetime1, 0.0f, 0.0f, 1.0f);
         }
     }
@@ -82,12 +82,12 @@ final class OpenGlTransparentWaterEffect extends RenderEffect {
         }
         DraggableWidgetContainer.field_D = DraggableWidgetContainer.field_D | var3;
         NativeResourceNodeBase.field_n = NativeResourceNodeBase.field_n | var3;
-        MenuScreen.field_g.addLast(92, new iq(param2));
+        MenuScreen.field_g.addLast(92, new IntegerPayloadNode(param2));
         if (!tt.field_a) {
           sb.field_c.addLast(param1 + 6, new AchievementSubmission(param2, param0, NetworkGameClient.field_x, RenderStateStack.field_h, se.field_b, GzipInflater.field_a - or.score));
           if (param2 == 6) {
-            MenuScreen.field_g.addLast(116, new iq(-1));
-            si.c(true);
+            MenuScreen.field_g.addLast(116, new IntegerPayloadNode(-1));
+            OpenGlDisplayListBlock.c(true);
             return;
           }
           return;
@@ -95,8 +95,8 @@ final class OpenGlTransparentWaterEffect extends RenderEffect {
         if (param2 != 6) {
           return;
         }
-        MenuScreen.field_g.addLast(116, new iq(-1));
-        si.c(true);
+        MenuScreen.field_g.addLast(116, new IntegerPayloadNode(-1));
+        OpenGlDisplayListBlock.c(true);
     }
 
     OpenGlTransparentWaterEffect(HardwareOpenGlRenderer param0, ResourceArchive param1, HardwareWaterTextureResources param2) {

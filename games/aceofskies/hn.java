@@ -15,7 +15,7 @@ final class hn {
           var10.beginBitAccess(91);
           GameCanvas.field_a = st.a(param1, var10);
           PrimitiveTopology.field_a = new int[var3][];
-          NetworkArchiveRequest.field_y = new wu[var3];
+          NetworkArchiveRequest.field_y = new ModelMeshGeometry[var3];
           for (int var4 = 0; var3 > var4; var4++) {
             NetworkArchiveRequest.field_y[var4] = DropTargetWidgetContainer.a(var8, (byte) -14);
           }
@@ -23,12 +23,12 @@ final class hn {
           int var9 = 0;
           int var4Lifetime1 = var9;
           while (var3 > var9) {
-            wu var5 = NetworkArchiveRequest.field_y[var9];
-            var5.a(6, 1, 6, 6, false);
+            ModelMeshGeometry var5 = NetworkArchiveRequest.field_y[var9];
+            var5.scaleVertices(6, 1, 6, 6, false);
             var5.b(32767);
             int[] var6 = new int[]{var5.field_b + var5.field_N >> 1, var5.field_h + var5.field_J >> 1, var5.field_A + var5.field_s >> 1};
             PrimitiveTopology.field_a[var9] = var6;
-            var5.a(-var6[0], 95, -var6[1], -var6[2]);
+            var5.translateVertices(-var6[0], 95, -var6[1], -var6[2]);
             var9++;
           }
           return;

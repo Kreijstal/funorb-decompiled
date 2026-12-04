@@ -19,21 +19,21 @@ final class jf implements WidgetRenderer {
     }
 
     final static void a(int param0, ResourceArchive param1, ResourceArchive param2) {
-        lj.aircraftEngineSamples = nc.a(param1, param0 ^ 102, param2, TextureCombineSource.field_a, (boolean[]) null);
+        lj.aircraftEngineSamples = TitleFontSpriteDataState.loadNamedPcmSamples(param1, param0 ^ 102, param2, TextureCombineSource.field_a, (boolean[]) null);
         boolean[] var5 = (boolean[]) null;
-        kn.field_c = nc.a(param1, -107, param2, s.field_d, (boolean[]) null);
+        kn.field_c = TitleFontSpriteDataState.loadNamedPcmSamples(param1, -107, param2, s.field_d, (boolean[]) null);
         if (param0 != -4) {
           return;
         }
         try {
           boolean[] var6 = (boolean[]) null;
-          FramePresentationException.field_g = nc.a(param1, -114, param2, iq.field_g, (boolean[]) null);
+          FramePresentationException.field_g = TitleFontSpriteDataState.loadNamedPcmSamples(param1, -114, param2, IntegerPayloadNode.field_g, (boolean[]) null);
           OpenGlVolumeTextureData.field_b = dt.a(param1, 19501, StandardContentDialog.field_T, param2, tt.field_d);
-          uh.upgradeSounds = nc.a(param1, -76, param2, DualLinkNode.field_k, ht.field_j);
-          hp.field_i = nc.a(param1, -114, param2, DualLinkNode.field_g, rj.field_c);
+          uh.upgradeSounds = TitleFontSpriteDataState.loadNamedPcmSamples(param1, -76, param2, DualLinkNode.field_k, ht.field_j);
+          FloatFramebufferEffect.field_i = TitleFontSpriteDataState.loadNamedPcmSamples(param1, -114, param2, DualLinkNode.field_g, rj.field_c);
           OpenGlVolumeTexture.field_o = SynthesizedSoundEffect.loadByName(param2, "", wg.field_c).toPcmSample();
           FixedPointNoiseVolumeGenerator.field_a = SynthesizedSoundEffect.loadByName(param2, "", ResizableModalDialog.field_C).toPcmSample();
-          kq.field_b = SynthesizedSoundEffect.loadByName(param2, "", OpenGlUnlitMaterialEffect.field_e).toPcmSample();
+          HuffmanDecodeTree.field_b = SynthesizedSoundEffect.loadByName(param2, "", OpenGlUnlitMaterialEffect.field_e).toPcmSample();
           SynthesizedSoundEffect.loadByName(param2, "", ArchiveNetworkClient.field_q).toPcmSample();
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "jf.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');

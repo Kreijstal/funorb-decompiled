@@ -39,7 +39,7 @@ final class StrongCacheReference extends CacheReference {
         }
     }
 
-    final boolean e(int param0) {
+    final boolean isSoftReference(int param0) {
         if (param0 != 0) {
           field_t = (int[]) null;
           return false;
@@ -48,7 +48,7 @@ final class StrongCacheReference extends CacheReference {
     }
 
     final static void c(byte param0) {
-        if (ks.field_b) {
+        if (QuickChatParameterTypes.field_b) {
           int var1 = 71 % ((param0 + 64) / 57);
           nq.field_a = true;
           DisplayNameSelectionPanel.a(true, 0);
@@ -73,7 +73,7 @@ final class StrongCacheReference extends CacheReference {
         }
     }
 
-    final Object a(byte param0) {
+    final Object getCachedValue(byte param0) {
         if (param0 != 74) {
           return (Object) null;
         }

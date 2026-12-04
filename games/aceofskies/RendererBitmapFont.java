@@ -55,11 +55,11 @@ abstract class RendererBitmapFont {
         if (param1 != 1) {
           field_b = (int[]) null;
         }
-        if (null == oi.field_d &&
+        if (null == CommonUiArchiveAndFontState.field_d &&
           param0 != -1) {
           stackIn_6_0 = IterableNodeHashTable.a(true, false, true, (byte) -65, 1, param0);
         } else {
-          stackIn_6_0 = oi.field_d;
+          stackIn_6_0 = CommonUiArchiveAndFontState.field_d;
         }
         return stackIn_6_0;
     }
@@ -143,7 +143,7 @@ abstract class RendererBitmapFont {
         if (param2) {
           WeightedObjectCache.field_e = WeightedObjectCache.field_e - 1;
           if (WeightedObjectCache.field_e == 0) {
-            sa.field_h = null;
+            ClientWidgetTheme.field_h = null;
           }
         }
     }
@@ -190,11 +190,11 @@ abstract class RendererBitmapFont {
               maximumLines = 1;
             }
           }
-          int var19 = this.metrics.wrapText(-121, inlineImages, (int[]) (var18), vi.field_p, text);
+          int var19 = this.metrics.wrapText(-121, inlineImages, (int[]) (var18), LayeredWidgetStyle.field_p, text);
           if (0 < maximumLines &&
             var19 >= maximumLines) {
             var19 = maximumLines;
-            vi.field_p[maximumLines - 1] = this.metrics.a(inlineImages, 0, width, vi.field_p[-1 + maximumLines]);
+            LayeredWidgetStyle.field_p[maximumLines - 1] = this.metrics.a(inlineImages, 0, width, LayeredWidgetStyle.field_p[-1 + maximumLines]);
           }
           if (3 == verticalAlignment &&
             var19 == 1) {
@@ -216,17 +216,17 @@ abstract class RendererBitmapFont {
           }
           for (int var22Lifetime1 = 0; var22Lifetime1 < var19; var22Lifetime1++) {
             if (horizontalAlignment == 0) {
-              this.drawStyledText(maskX, inlineImages, left, vi.field_p[var22Lifetime1], (byte) 5, inlineImageBaselineOffsets, var21, mask, maskY);
+              this.drawStyledText(maskX, inlineImages, left, LayeredWidgetStyle.field_p[var22Lifetime1], (byte) 5, inlineImageBaselineOffsets, var21, mask, maskY);
             } else if (horizontalAlignment == 1) {
-              this.drawStyledText(maskX, inlineImages, left + (-this.metrics.measureTextWidth((byte) 94, vi.field_p[var22Lifetime1]) + width) / 2, vi.field_p[var22Lifetime1], (byte) 5, inlineImageBaselineOffsets, var21, mask, maskY);
+              this.drawStyledText(maskX, inlineImages, left + (-this.metrics.measureTextWidth((byte) 94, LayeredWidgetStyle.field_p[var22Lifetime1]) + width) / 2, LayeredWidgetStyle.field_p[var22Lifetime1], (byte) 5, inlineImageBaselineOffsets, var21, mask, maskY);
             } else if (horizontalAlignment == 2) {
-              this.drawStyledText(maskX, inlineImages, -this.metrics.measureTextWidth((byte) 94, vi.field_p[var22Lifetime1]) + (left + width), vi.field_p[var22Lifetime1], (byte) 5, inlineImageBaselineOffsets, var21, mask, maskY);
+              this.drawStyledText(maskX, inlineImages, -this.metrics.measureTextWidth((byte) 94, LayeredWidgetStyle.field_p[var22Lifetime1]) + (left + width), LayeredWidgetStyle.field_p[var22Lifetime1], (byte) 5, inlineImageBaselineOffsets, var21, mask, maskY);
             } else if (var22Lifetime1 != var19 - 1) {
-              this.prepareJustification(width, (byte) 104, vi.field_p[var22Lifetime1]);
-              this.drawStyledText(maskX, inlineImages, left, vi.field_p[var22Lifetime1], (byte) 5, inlineImageBaselineOffsets, var21, mask, maskY);
+              this.prepareJustification(width, (byte) 104, LayeredWidgetStyle.field_p[var22Lifetime1]);
+              this.drawStyledText(maskX, inlineImages, left, LayeredWidgetStyle.field_p[var22Lifetime1], (byte) 5, inlineImageBaselineOffsets, var21, mask, maskY);
               OpenGlRenderSprite.rendererSpaceExpansionQ8 = 0;
             } else {
-              this.drawStyledText(maskX, inlineImages, left, vi.field_p[var22Lifetime1], (byte) 5, inlineImageBaselineOffsets, var21, mask, maskY);
+              this.drawStyledText(maskX, inlineImages, left, LayeredWidgetStyle.field_p[var22Lifetime1], (byte) 5, inlineImageBaselineOffsets, var21, mask, maskY);
             }
             var21 = var21 + lineSpacing;
           }

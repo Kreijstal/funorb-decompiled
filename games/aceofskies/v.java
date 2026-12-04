@@ -30,14 +30,14 @@ final class v {
               return;
             }
             String var10 = AchievementStateRequest.replaceSubstring("#", 118, "%23", var9);
-            if (null == fb.field_c) {
+            if (null == ClientInputSnapshot.field_c) {
               return;
             }
-            SystemTaskService stackIn_16_0 = mj.field_a;
+            SystemTaskService stackIn_16_0 = RendererStateSnapshot.field_a;
             int stackIn_16_1 = 70;
             java.net.URL stackIn_16_2 = null;
             java.net.URL stackIn_16_3 = null;
-            java.net.URL stackIn_16_4 = fb.field_c.getCodeBase();
+            java.net.URL stackIn_16_4 = ClientInputSnapshot.field_c.getCodeBase();
             StringBuilder stackIn_16_5 = new StringBuilder().append("clienterror.ws?c=").append(GameKeyHandler.field_c).append("&u=");
             if (TextLineMetrics.field_g == null) {
               stackIn_17_6 = "" + CipherPacketBuffer.field_o;

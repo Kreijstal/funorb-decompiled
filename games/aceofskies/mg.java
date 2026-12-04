@@ -24,7 +24,7 @@ final class mg {
         we.a(param2, param1, param4, false, param3, this.field_c);
     }
 
-    final static boolean a(int param0, byte param1) {
+    final static boolean isPowerOfTwoOrZero(int param0, byte param1) {
         int var2 = -59 % ((param1 - 70) / 32);
         return param0 == (-param0 & param0) ? true : false;
     }

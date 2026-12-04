@@ -16,7 +16,7 @@ final class OpenGlRendererShaderProgram {
     }
 
     protected final void finalize() throws Throwable {
-        this.field_a.a(this.field_d, 3);
+        this.field_a.queueShaderObjectDeletion(this.field_d, 3);
         super.finalize();
     }
 

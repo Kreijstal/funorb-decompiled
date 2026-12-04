@@ -15,7 +15,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
 
     public final native int Clear(int param0, int param1, float param2, int param3);
 
-    public final int a(int param0, float param1, float param2, float param3, float param4) {
+    public final int setPixelShaderConstantVector(int param0, float param1, float param2, float param3, float param4) {
         a[2] = param3;
         a[3] = param4;
         a[1] = param2;
@@ -27,7 +27,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
 
     public final native int _CreatePixelShader(byte[] param0, jagdx.IDirect3DPixelShader param1);
 
-    public final jagdx.IDirect3DVolumeTexture a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    public final jagdx.IDirect3DVolumeTexture createVolumeTexture(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         jagdx.IDirect3DVolumeTexture var8 = new jagdx.IDirect3DVolumeTexture(this.b);
         int var9 = this._CreateVolumeTexture(param0, param1, param2, param3, param4, param5, param6, var8);
         if (!jagdx.HResult.failed(-1, var9)) {
@@ -44,7 +44,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
 
     public final native int SetTransform(int param0, float[] param1);
 
-    public final int b(int param0, float param1, float param2, float param3, float param4) {
+    public final int setVertexShaderConstantVector(int param0, float param1, float param2, float param3, float param4) {
         a[3] = param4;
         a[1] = param2;
         a[2] = param3;
@@ -52,7 +52,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
         return this.SetVertexShaderConstantF(param0, a, 1);
     }
 
-    public final jagdx.IDirect3DIndexBuffer a(int param0, int param1, int param2, int param3, jagdx.IDirect3DIndexBuffer param4) {
+    public final jagdx.IDirect3DIndexBuffer createOrReplaceIndexBuffer(int param0, int param1, int param2, int param3, jagdx.IDirect3DIndexBuffer param4) {
         if (param4 != null) {
           param4.a(1618);
         } else {
@@ -71,7 +71,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
 
     private final native int _CreateVertexDeclaration(jagdx.VertexElementCollection param0, jagdx.IDirect3DVertexDeclaration param1);
 
-    public final jagdx.IDirect3DCubeTexture a(int param0, int param1, int param2, int param3, int param4) {
+    public final jagdx.IDirect3DCubeTexture createCubeTexture(int param0, int param1, int param2, int param3, int param4) {
         jagdx.IDirect3DCubeTexture var6 = new jagdx.IDirect3DCubeTexture(this.b);
         int var7 = this._CreateCubeTexture(param0, param1, param2, param3, param4, var6);
         if (jagdx.HResult.failed(-1, var7)) {
@@ -90,7 +90,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
 
     public final native int SetStreamSource(int param0, jagdx.IDirect3DVertexBuffer param1, int param2, int param3);
 
-    public final int a(int param0, boolean param1) {
+    public final int setBooleanRenderState(int param0, boolean param1) {
         return this.SetRenderStateb(param0, param1);
     }
 
@@ -100,7 +100,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
 
     private final native int _CreateRenderTarget(int param0, int param1, int param2, int param3, int param4, boolean param5, jagdx.IDirect3DSurface param6);
 
-    public final int a(int param0, float[] param1) {
+    public final int setVertexShaderConstantVectors(int param0, float[] param1) {
         return this.SetVertexShaderConstantF(param0, param1, param1.length / 4);
     }
 
@@ -108,7 +108,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
 
     public final native int _CreateVolumeTexture(int param0, int param1, int param2, int param3, int param4, int param5, int param6, jagdx.IDirect3DVolumeTexture param7);
 
-    public final jagdx.IDirect3DSurface c(int param0) {
+    public final jagdx.IDirect3DSurface getRenderTargetSurface(int param0) {
         jagdx.IDirect3DSurface var2 = new jagdx.IDirect3DSurface(this.b);
         int var3 = this._GetRenderTarget(param0, var2);
         if (!jagdx.HResult.failed(-1, var3)) {
@@ -117,7 +117,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
         throw new jagdx.Direct3DException(String.valueOf(var3));
     }
 
-    public final jagdx.IDirect3DVertexShader b(byte[] param0) {
+    public final jagdx.IDirect3DVertexShader createVertexShader(byte[] param0) {
         if (param0 == null) {
           return null;
         }
@@ -133,7 +133,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
 
     private final native int _CreateDepthStencilSurface(int param0, int param1, int param2, int param3, int param4, boolean param5, jagdx.IDirect3DSurface param6);
 
-    public final jagdx.IDirect3DSurface b() {
+    public final jagdx.IDirect3DSurface getDepthStencilSurface() {
         jagdx.IDirect3DSurface var1 = new jagdx.IDirect3DSurface(this.b);
         int var2 = this._GetDepthStencilSurface(var1);
         if (jagdx.HResult.failed(-1, var2)) {
@@ -144,7 +144,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
 
     private final native int _GetSwapChain(int param0, jagdx.IDirect3DSwapChain param1);
 
-    public final int a(int param0, float param1) {
+    public final int setFloatRenderState(int param0, float param1) {
         return this.SetRenderStatef(param0, param1);
     }
 
@@ -156,7 +156,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
 
     private final native int _GetDepthStencilSurface(jagdx.IDirect3DSurface param0);
 
-    public final jagdx.IDirect3DSurface a(int param0, int param1, int param2, int param3, int param4, boolean param5) {
+    public final jagdx.IDirect3DSurface createRenderTargetSurface(int param0, int param1, int param2, int param3, int param4, boolean param5) {
         jagdx.IDirect3DSurface var7 = new jagdx.IDirect3DSurface(this.b);
         int var8 = this._CreateRenderTarget(param0, param1, param2, param3, param4, param5, var7);
         if (!jagdx.HResult.failed(-1, var8)) {
@@ -169,7 +169,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
 
     public final native int SetVertexDeclaration(jagdx.IDirect3DVertexDeclaration param0);
 
-    public final jagdx.IDirect3DTexture a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    public final jagdx.IDirect3DTexture createTexture2D(int param0, int param1, int param2, int param3, int param4, int param5) {
         jagdx.IDirect3DTexture var7 = new jagdx.IDirect3DTexture(this.b);
         int var8 = this._CreateTexture(param0, param1, param2, param3, param4, param5, var7);
         if (jagdx.HResult.failed(-1, var8)) {
@@ -180,7 +180,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
 
     public final native int SetScissorRect(int param0, int param1, int param2, int param3);
 
-    public final jagdx.IDirect3DSwapChain b(int param0) {
+    public final jagdx.IDirect3DSwapChain getSwapChain(int param0) {
         jagdx.IDirect3DSwapChain var2 = new jagdx.IDirect3DSwapChain(this.b);
         int var3 = this._GetSwapChain(param0, var2);
         if (jagdx.HResult.failed(-1, var3)) {
@@ -204,7 +204,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
 
     public final native int DrawPrimitive(int param0, int param1, int param2);
 
-    public final jagdx.IDirect3DVertexBuffer a(int param0, int param1, int param2, int param3, jagdx.IDirect3DVertexBuffer param4) {
+    public final jagdx.IDirect3DVertexBuffer createOrReplaceVertexBuffer(int param0, int param1, int param2, int param3, jagdx.IDirect3DVertexBuffer param4) {
         if (param4 == null) {
           param4 = new jagdx.IDirect3DVertexBuffer(this.b);
         } else {
@@ -221,7 +221,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
 
     public final native int SetFVF(int param0);
 
-    public final jagdx.IDirect3DVertexDeclaration a(jagdx.VertexElementCollection param0, jagdx.IDirect3DVertexDeclaration param1) {
+    public final jagdx.IDirect3DVertexDeclaration createOrReplaceVertexDeclaration(jagdx.VertexElementCollection param0, jagdx.IDirect3DVertexDeclaration param1) {
         if (param1 == null) {
           param1 = new jagdx.IDirect3DVertexDeclaration(this.b);
         } else {
@@ -238,7 +238,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
 
     public final native int SetVertexShader(jagdx.IDirect3DVertexShader param0);
 
-    public final jagdx.IDirect3DPixelShader a(byte[] param0) {
+    public final jagdx.IDirect3DPixelShader createPixelShader(byte[] param0) {
         if (param0 == null) {
           return null;
         }

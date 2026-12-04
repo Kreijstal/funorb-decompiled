@@ -23,7 +23,7 @@ final class HardwareUnlitEffect extends RenderEffect {
             int var7 = param0[1].fullWidth;
             param0[0].draw(param1, param3);
             param0[2].draw(param1 + param4 - var6, param3);
-            SoftwareRasterizer.saveClip(rl.field_a);
+            SoftwareRasterizer.saveClip(VertexAttributeFormat.field_a);
             SoftwareRasterizer.intersectClip(param1 + var5_int, param3, param4 + (param1 - var6), param0[1].fullHeight + param3);
             int var8 = param1 + var5_int;
             int var9 = -var6 + param1 + param4;
@@ -35,7 +35,7 @@ final class HardwareUnlitEffect extends RenderEffect {
               param0[1].draw(param1, param3);
               param1 = param1 + var7;
             }
-            SoftwareRasterizer.restoreClip(rl.field_a);
+            SoftwareRasterizer.restoreClip(VertexAttributeFormat.field_a);
             return;
           }
           return;
@@ -62,7 +62,7 @@ final class HardwareUnlitEffect extends RenderEffect {
 
     final void bindEffectTexture(int param0, int param1, HardwareTexture param2) {
         try {
-          this.field_b.a(param2, -9135);
+          this.field_b.setActiveTextureBinding(param2, -9135);
           if (param1 <= 66) {
             Sprite[] var5 = (Sprite[]) null;
             HardwareUnlitEffect.drawTiledHorizontalStrip((Sprite[]) null, -3, (byte) -124, 39, -48);

@@ -258,7 +258,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (10 > SoundCache.field_d) {
           return false;
         }
-        if (!ks.field_b) {
+        if (!QuickChatParameterTypes.field_b) {
           return !tg.a(-90) ? true : false;
         }
         return false;

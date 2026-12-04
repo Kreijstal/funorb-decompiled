@@ -11,7 +11,7 @@ abstract class OpenGlVertexBufferObject {
 
     protected final void finalize() throws Throwable {
         if (!this.field_c) {
-          this.field_b.c(this.field_f, this.field_e, 107);
+          this.field_b.queueBufferDeletion(this.field_f, this.field_e, 107);
           this.field_c = true;
         }
         super.finalize();

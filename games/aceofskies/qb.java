@@ -33,7 +33,7 @@ final class qb extends DefaultTextWidgetRenderer {
             stackIn_16_0 = this.field_q;
           }
           int var7 = stackIn_16_0;
-          kg.a(107, param2 + param3.field_p, var7, (-this.field_r[0].fullHeight + param3.field_n >> 1) + param3.field_h + param4, param3.field_q, this.field_r);
+          CommonUiAssetLoader.drawHorizontalSpriteStrip(107, param2 + param3.field_p, var7, (-this.field_r[0].fullHeight + param3.field_n >> 1) + param3.field_h + param4, param3.field_q, this.field_r);
           int stackIn_19_0 = (param0) ? 16777215 : 7105644;
           int var8 = stackIn_19_0;
           this.field_i.drawParagraph(param3.field_f, param2 + param3.field_p, -2 + (param3.field_h + param4), param3.field_q, param3.field_n, var8, -1, 1, 1, this.field_i.maxAscent);

@@ -36,7 +36,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
 
     final void a(byte param0, SystemTaskService param1) {
         try {
-          ke.exitFullscreenAndDisposeFrame(973, param1, this.field_a);
+          TextureFilter.exitFullscreenAndDisposeFrame(973, param1, this.field_a);
           if (param0 != 87) {
             java.awt.Canvas var4 = (java.awt.Canvas) null;
             FullscreenFocusCanvas.a((java.awt.Canvas) null, 95);

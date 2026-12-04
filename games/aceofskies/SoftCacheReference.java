@@ -31,7 +31,7 @@ final class SoftCacheReference extends CacheReference {
         Aircraft.field_o = param0;
     }
 
-    final Object a(byte param0) {
+    final Object getCachedValue(byte param0) {
         if (param0 != 74) {
           SoftCacheReference.a(69, -77, (byte) 76);
           return this.field_r.get();
@@ -75,7 +75,7 @@ final class SoftCacheReference extends CacheReference {
         }
     }
 
-    final boolean e(int param0) {
+    final boolean isSoftReference(int param0) {
         if (param0 != 0) {
           return false;
         }

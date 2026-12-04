@@ -14,11 +14,11 @@ abstract class ByteStorage {
         medalSpriteData = null;
     }
 
-    abstract byte[] a(int param0, int param1, int param2);
+    abstract byte[] copyByteRange(int param0, int param1, int param2);
 
-    abstract byte[] b(int param0);
+    abstract byte[] copyAllBytes(int param0);
 
-    abstract void a(byte param0, byte[] param1);
+    abstract void storeBytes(byte param0, byte[] param1);
 
     static {
         field_z = "af.E(";

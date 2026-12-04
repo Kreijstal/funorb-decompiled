@@ -36,7 +36,7 @@ final class OpenGlNormalMapGenerator {
             jaggl.OpenGL.glUniform2fARB(jaggl.OpenGL.glGetUniformLocationARB(this.field_b.field_d, "sampleSize"), 1.0f / (float)param2.field_l, 1.0f / (float)param2.field_m);
             for (int var9 = 0; param1.field_n > var9; var9++) {
               float var10 = (float)var9 / (float)param1.field_n;
-              this.field_c.a(param2, 1);
+              this.field_c.bindTextureOnActiveStage(param2, 1);
               jaggl.OpenGL.glBegin(7);
               jaggl.OpenGL.glTexCoord3f(0.0f, 0.0f, var10);
               jaggl.OpenGL.glVertex2f(0.0f, 0.0f);
@@ -93,7 +93,7 @@ final class OpenGlNormalMapGenerator {
         if (null != this.field_b) {
           return this.field_b != null ? true : false;
         }
-        OpenGlRendererShader var3 = kg.a("uniform float rcpRelief;\nuniform vec2 sampleSize;\nuniform sampler3D heightMap;\nvoid main() {\nfloat dx = texture3D(heightMap, vec3(-sampleSize.x, 0.0, 0.0)+gl_TexCoord[0].xyz).r - texture3D(heightMap, vec3(sampleSize.x, 0.0, 0.0)+gl_TexCoord[0].xyz).r;\nfloat dy = texture3D(heightMap, vec3(0.0, -sampleSize.y, 0.0)+gl_TexCoord[0].xyz).r - texture3D(heightMap, vec3(0.0, sampleSize.y, 0.0)+gl_TexCoord[0].xyz).r;\ngl_FragColor = vec4(0.5+normalize(vec3(dx, dy, rcpRelief))*0.5, texture3D(heightMap, gl_TexCoord[0].xyz).r);\n}\n", 35632, true, this.field_c);
+        OpenGlRendererShader var3 = CommonUiAssetLoader.compileOpenGlShader("uniform float rcpRelief;\nuniform vec2 sampleSize;\nuniform sampler3D heightMap;\nvoid main() {\nfloat dx = texture3D(heightMap, vec3(-sampleSize.x, 0.0, 0.0)+gl_TexCoord[0].xyz).r - texture3D(heightMap, vec3(sampleSize.x, 0.0, 0.0)+gl_TexCoord[0].xyz).r;\nfloat dy = texture3D(heightMap, vec3(0.0, -sampleSize.y, 0.0)+gl_TexCoord[0].xyz).r - texture3D(heightMap, vec3(0.0, sampleSize.y, 0.0)+gl_TexCoord[0].xyz).r;\ngl_FragColor = vec4(0.5+normalize(vec3(dx, dy, rcpRelief))*0.5, texture3D(heightMap, gl_TexCoord[0].xyz).r);\n}\n", 35632, true, this.field_c);
         OpenGlRendererShader var2 = var3;
         if (var2 != null) {
           this.field_b = ImageProducerCanvasImageBuffer.a(this.field_c, new OpenGlRendererShader[]{var3}, (byte) -122);
@@ -120,7 +120,7 @@ final class OpenGlNormalMapGenerator {
             throw new IllegalArgumentException();
           }
           ByteStorage var5 = (ByteStorage) (param3);
-          byte[] stackIn_11_0 = var5.a(-19920, param1, param2);
+          byte[] stackIn_11_0 = var5.copyByteRange(-19920, param1, param2);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -136,7 +136,7 @@ final class OpenGlNormalMapGenerator {
         }
     }
 
-    final static boolean a(cl param0, int param1, cl param2) {
+    final static boolean a(ContactListEntry param0, int param1, ContactListEntry param2) {
         String stackIn_19_2 = null;
         String stackIn_22_2 = null;
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;

@@ -103,9 +103,9 @@ final class RadialSelectorWidget extends InteractiveWidget {
     final static boolean b(boolean param0) {
         if (!param0) {
           RadialSelectorWidget.a(95);
-          return ks.field_b;
+          return QuickChatParameterTypes.field_b;
         }
-        return ks.field_b;
+        return QuickChatParameterTypes.field_b;
     }
 
     private RadialSelectorWidget() throws Throwable {
