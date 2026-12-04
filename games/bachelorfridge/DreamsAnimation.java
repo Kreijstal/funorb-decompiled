@@ -99,11 +99,11 @@ final class DreamsAnimation extends EventAnimation {
     }
 
     final static void a(boolean param0, int param1) {
-        if (it.field_l == null) {
-          it.field_l = new int[param1];
+        if (FridgeFoodItem.field_l == null) {
+          FridgeFoodItem.field_l = new int[param1];
         } else {
-          if (it.field_l.length < param1) {
-            it.field_l = new int[param1];
+          if (FridgeFoodItem.field_l.length < param1) {
+            FridgeFoodItem.field_l = new int[param1];
           }
         }
         if (param0) {

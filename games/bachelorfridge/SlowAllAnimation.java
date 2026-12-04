@@ -108,7 +108,7 @@ final class SlowAllAnimation extends EventAnimation {
             var10 = var3_ref.target.resolveCreatureView(-27449, this.screen);
             this.addChild(27799, new ActorAnimation(this.screen, var10));
             this.addChild(27799, new TimedCreaturePoseAnimation(var10, 6));
-            this.addChild(27799, new wn(var10, kna.field_g[5], 24831));
+            this.addChild(27799, new CreatureStatusCallout(var10, kna.field_g[5], 24831));
             var3_ref = (DamageEffect) (this.field_x.effects.nextForward(0));
           }
           return;
@@ -125,7 +125,7 @@ final class SlowAllAnimation extends EventAnimation {
           var8 = var3_refLifetime1.target.resolveCreatureView(-27449, this.screen);
           this.addChild(27799, new ActorAnimation(this.screen, var8));
           this.addChild(27799, new TimedCreaturePoseAnimation(var8, 6));
-          this.addChild(27799, new wn(var8, kna.field_g[5], 24831));
+          this.addChild(27799, new CreatureStatusCallout(var8, kna.field_g[5], 24831));
           var3_refLifetime1 = (DamageEffect) (this.field_x.effects.nextForward(0));
         }
         return;

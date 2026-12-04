@@ -165,7 +165,7 @@ final class oa extends UiComponent {
         MusicPatchPcmStream.field_m = null;
         FlirtAnimation.e(9941);
         param1 = EncodedUsernameCredentials.a(param8, param11, param1, param3, param2, param6, (byte) 92);
-        lr.a(param7, param5, param0, param9, param2, 1, param4, param13, param10, param1);
+        ArenaBoardLayout.a(param7, param5, param0, param9, param2, 1, param4, param13, param10, param1);
         MatchResultCreatureEntry.a(param5, param10, (byte) -88);
         rh.a(param5, 67, param1, param8);
         if (!param12) {
@@ -214,7 +214,7 @@ final class oa extends UiComponent {
               if (ml.a(-130697146, (char) var2)) {
                 discarded$13 = this.field_Ab.append((char) var2);
               } else {
-                if (ula.isAsciiDigit((char) var2, 48)) {
+                if (MiniCreatureStatsPanel.isAsciiDigit((char) var2, 48)) {
                   discarded$14 = this.field_Ab.append((char) var2);
                 }
               }
@@ -247,7 +247,7 @@ final class oa extends UiComponent {
               }
               return true;
             }
-            if (ula.isAsciiDigit((char) var2, 48)) {
+            if (MiniCreatureStatsPanel.isAsciiDigit((char) var2, 48)) {
               discarded$16 = this.field_Ab.append((char) var2);
               if (gf.field_k == 84) {
                 if (this.field_Ab.length() > 0) {
@@ -294,7 +294,7 @@ final class oa extends UiComponent {
               if (ml.a(-130697146, (char) var2Lifetime1)) {
                 discarded$8 = this.field_Ab.append((char) var2Lifetime1);
               } else {
-                if (ula.isAsciiDigit((char) var2Lifetime1, 48)) {
+                if (MiniCreatureStatsPanel.isAsciiDigit((char) var2Lifetime1, 48)) {
                   discarded$9 = this.field_Ab.append((char) var2Lifetime1);
                 }
               }
@@ -326,7 +326,7 @@ final class oa extends UiComponent {
               }
               return true;
             }
-            if (ula.isAsciiDigit((char) var2Lifetime1, 48)) {
+            if (MiniCreatureStatsPanel.isAsciiDigit((char) var2Lifetime1, 48)) {
               discarded$11 = this.field_Ab.append((char) var2Lifetime1);
               if (gf.field_k == 84) {
                 if (this.field_Ab.length() > 0) {
@@ -399,7 +399,7 @@ final class oa extends UiComponent {
             this.field_zb = 1;
             return true;
           }
-          if (ula.isAsciiDigit((char) var2Lifetime2, 48)) {
+          if (MiniCreatureStatsPanel.isAsciiDigit((char) var2Lifetime2, 48)) {
             discarded$6 = this.field_Ab.append((char) var2Lifetime2);
             if (gf.field_k != 84) {
               if (13 != gf.field_k) {
@@ -425,7 +425,7 @@ final class oa extends UiComponent {
             if (ml.a(-130697146, (char) var2Lifetime2)) {
               discarded$1 = this.field_Ab.append((char) var2Lifetime2);
             } else {
-              if (ula.isAsciiDigit((char) var2Lifetime2, 48)) {
+              if (MiniCreatureStatsPanel.isAsciiDigit((char) var2Lifetime2, 48)) {
                 discarded$2 = this.field_Ab.append((char) var2Lifetime2);
               }
             }
@@ -458,7 +458,7 @@ final class oa extends UiComponent {
             this.field_zb = 1;
             return true;
           }
-          if (ula.isAsciiDigit((char) var2Lifetime2, 48)) {
+          if (MiniCreatureStatsPanel.isAsciiDigit((char) var2Lifetime2, 48)) {
             discarded$4 = this.field_Ab.append((char) var2Lifetime2);
             if (gf.field_k != 84) {
               if (13 != gf.field_k) {

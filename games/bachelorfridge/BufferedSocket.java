@@ -320,7 +320,7 @@ final class BufferedSocket implements Runnable {
               var11 >= 1) {
               var11--;
               var12 = var12 - (var11 << 1);
-              it.field_l[var11] = var7_int;
+              FridgeFoodItem.field_l[var11] = var7_int;
             }
             var7_int++;
             if (var10 >= 0) {
@@ -331,7 +331,7 @@ final class BufferedSocket implements Runnable {
               if (var16Lifetime1 >= SpriteTileOperator.field_q &&
                 GreenCreatureParticleBurst.field_n >= var15) {
                 if (var8 > var9) {
-                  var17Lifetime1 = it.field_l[var9];
+                  var17Lifetime1 = FridgeFoodItem.field_l[var9];
                   var18Lifetime1 = IntHashTable.a(DualLinkNode.field_l, var7_int + param3, SnowAnimation.field_x, param2 - 170);
                   var19Lifetime1 = IntHashTable.a(DualLinkNode.field_l, param3 - var7_int, SnowAnimation.field_x, 0);
                   var20 = IntHashTable.a(DualLinkNode.field_l, param3 + var17Lifetime1, SnowAnimation.field_x, 0);
@@ -389,7 +389,7 @@ final class BufferedSocket implements Runnable {
               continue;
             }
             if (var11 < var7_int) {
-              stackIn_38_0 = it.field_l[var7_int];
+              stackIn_38_0 = FridgeFoodItem.field_l[var7_int];
             } else {
               stackIn_38_0 = var11;
             }

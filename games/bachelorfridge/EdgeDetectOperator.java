@@ -56,12 +56,12 @@ final class EdgeDetectOperator extends TextureOperator {
           var17 = this.field_j.getMonochromeRow(param0, -1);
           var3 = var17;
           if (this.field_j.field_m) {
-            var20 = this.getInputMonochromeRow(0, -1 + param0 & it.field_r, (byte) 105);
+            var20 = this.getInputMonochromeRow(0, -1 + param0 & FridgeFoodItem.field_r, (byte) 105);
             var5 = this.getInputMonochromeRow(0, param0, (byte) 116);
-            var21 = this.getInputMonochromeRow(0, param0 + 1 & it.field_r, (byte) 109);
+            var21 = this.getInputMonochromeRow(0, param0 + 1 & FridgeFoodItem.field_r, (byte) 109);
             for (var7 = 0; AccountRequestField.field_d > var7; var7++) {
               var8 = this.field_o * (-var20[var7] + var21[var7]);
-              var9 = (-var5[-1 + var7 & wp.field_r] + var5[1 + var7 & wp.field_r]) * this.field_o;
+              var9 = (-var5[-1 + var7 & DetonateTimedTileChange.field_r] + var5[1 + var7 & DetonateTimedTileChange.field_r]) * this.field_o;
               var10 = var9 >> 12;
               var11 = var8 >> 12;
               var12 = var10 * var10 >> 12;
@@ -77,12 +77,12 @@ final class EdgeDetectOperator extends TextureOperator {
         var17Lifetime1 = this.field_j.getMonochromeRow(param0, -1);
         var3Lifetime1 = var17Lifetime1;
         if (this.field_j.field_m) {
-          var20Lifetime1 = this.getInputMonochromeRow(0, -1 + param0 & it.field_r, (byte) 105);
+          var20Lifetime1 = this.getInputMonochromeRow(0, -1 + param0 & FridgeFoodItem.field_r, (byte) 105);
           var5Lifetime1 = this.getInputMonochromeRow(0, param0, (byte) 116);
-          var21Lifetime1 = this.getInputMonochromeRow(0, param0 + 1 & it.field_r, (byte) 109);
+          var21Lifetime1 = this.getInputMonochromeRow(0, param0 + 1 & FridgeFoodItem.field_r, (byte) 109);
           for (var7Lifetime1 = 0; AccountRequestField.field_d > var7Lifetime1; var7Lifetime1++) {
             var8Lifetime1 = this.field_o * (-var20Lifetime1[var7Lifetime1] + var21Lifetime1[var7Lifetime1]);
-            var9Lifetime1 = (-var5Lifetime1[-1 + var7Lifetime1 & wp.field_r] + var5Lifetime1[1 + var7Lifetime1 & wp.field_r]) * this.field_o;
+            var9Lifetime1 = (-var5Lifetime1[-1 + var7Lifetime1 & DetonateTimedTileChange.field_r] + var5Lifetime1[1 + var7Lifetime1 & DetonateTimedTileChange.field_r]) * this.field_o;
             var10Lifetime1 = var9Lifetime1 >> 12;
             var11Lifetime1 = var8Lifetime1 >> 12;
             var12Lifetime1 = var10Lifetime1 * var10Lifetime1 >> 12;

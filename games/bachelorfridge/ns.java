@@ -68,7 +68,7 @@ final class ns extends BoardChange {
             }
             if (var3_int != 0) {
               if (ImageProducerRasterBuffer.field_j) {
-                param0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, ok.field_Cb);
+                param0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param0}, ok.field_Cb);
               }
               if (UiComponent.field_s) {
                 param0 = kda.field_a;

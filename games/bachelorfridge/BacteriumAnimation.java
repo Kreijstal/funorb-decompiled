@@ -51,7 +51,7 @@ class BacteriumAnimation extends IntrusiveNode {
         int stackIn_11_2 = 0;
         int stackIn_12_3 = 0;
         Object stackIn_33_0 = null;
-        gna stackIn_33_1 = null;
+        LobbyOptionWidget stackIn_33_1 = null;
         int stackIn_57_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
@@ -63,9 +63,9 @@ class BacteriumAnimation extends IntrusiveNode {
         int var7 = 0;
         int var8_int = 0;
         UiComponent var8 = null;
-        gna var9_ref_gna = null;
+        LobbyOptionWidget var9_ref_gna = null;
         int var9 = 0;
-        gna var10 = null;
+        LobbyOptionWidget var10 = null;
         int var10_int = 0;
         int var12 = 0;
         int var13 = 0;
@@ -152,8 +152,8 @@ class BacteriumAnimation extends IntrusiveNode {
               } else {
                 if (param0) {
                   if (var6 >= 4) {
-                    if (null != vl.field_e) {
-                      stackIn_57_0 = (vl.field_e[var6 - 4]) ? 1 : 0;
+                    if (null != IceTrayTopSpriteState.field_e) {
+                      stackIn_57_0 = (IceTrayTopSpriteState.field_e[var6 - 4]) ? 1 : 0;
                     } else {
                       stackIn_57_0 = 0;
                     }
@@ -188,14 +188,14 @@ class BacteriumAnimation extends IntrusiveNode {
                       var9_ref_gna.field_sb = 0;
                     }
                   } else {
-                    gd.field_n[var6][0].a(38, 2, var3, var8_int, LobbyTabPanel.field_d, (byte) -113, var5);
+                    gd.field_n[var6][0].layoutOptionRow(38, 2, var3, var8_int, LobbyTabPanel.field_d, (byte) -113, var5);
                     var8_int += 40;
                   }
                   var9 = ho.field_g.field_sb + (-5 - var8_int + 2);
                   var10_int = -1 + gd.field_n[var6].length;
                   for (var11 = 0; var10_int > var11; var11++) {
                     var12 = var11 * var9 / var10_int;
-                    gd.field_n[var6][var11 + 1].a(-var12 + (var9 * (1 + var11) / var10_int - 2), 2, var3, var12 + var8_int, LobbyTabPanel.field_d, (byte) -9, var5);
+                    gd.field_n[var6][var11 + 1].layoutOptionRow(-var12 + (var9 * (1 + var11) / var10_int - 2), 2, var3, var12 + var8_int, LobbyTabPanel.field_d, (byte) -9, var5);
                   }
                   var5 = var5 + (2 + var3);
                 }

@@ -51,8 +51,8 @@ final class KaleidoscopeOperator extends TextureOperator {
             AttackUpAllEvent.field_s = param1;
           }
         }
-        ArchiveSourceManager.field_g = ArchiveSourceManager.field_g & wp.field_r;
-        AttackUpAllEvent.field_s = AttackUpAllEvent.field_s & it.field_r;
+        ArchiveSourceManager.field_g = ArchiveSourceManager.field_g & DetonateTimedTileChange.field_r;
+        AttackUpAllEvent.field_s = AttackUpAllEvent.field_s & FridgeFoodItem.field_r;
     }
 
     final int[][] getColorRow(boolean param0, int param1) {

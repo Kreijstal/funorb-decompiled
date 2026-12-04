@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wda {
+final class FridgeGridCell {
     static long field_a;
     byte field_d;
     static int[][] field_c;
     static int[] field_b;
     int field_e;
     static String field_g;
-    it field_f;
+    FridgeFoodItem field_f;
 
     final static void a(byte param0) {
         String[][] dupTemp$0 = null;
@@ -72,7 +72,7 @@ final class wda {
                 im.a(var6_intLifetime1, kka.field_g, CreaturePartAnimationReference.field_a, false, TextureEllipse.field_k, gk.field_b);
               }
             }
-            it.a(8766, var5);
+            FridgeFoodItem.a(8766, var5);
             dupTemp$0 = new String[2][var5];
             var3.field_k = dupTemp$0;
             var6 = dupTemp$0;
@@ -135,7 +135,7 @@ final class wda {
         field_b = null;
     }
 
-    final boolean a(boolean param0, it param1) {
+    final boolean a(boolean param0, FridgeFoodItem param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -150,7 +150,7 @@ final class wda {
             return false;
           }
           this.field_f = param1;
-          this.field_f.a((byte) -83);
+          this.field_f.randomizeMouldPattern((byte) -83);
           if (!param0) {
             return true;
           }
@@ -170,12 +170,12 @@ final class wda {
         }
     }
 
-    wda(byte param0, int param1) {
+    FridgeGridCell(byte param0, int param1) {
         this.field_d = param0;
         this.field_e = param1;
     }
 
-    wda(PacketBuffer param0) {
+    FridgeGridCell(PacketBuffer param0) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -186,7 +186,7 @@ final class wda {
           this.field_e = param0.readUnsignedByte(16711935);
           if (param0.readByte(true) != -1) {
             param0.position = param0.position - 1;
-            this.field_f = new it(param0);
+            this.field_f = new FridgeFoodItem(param0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

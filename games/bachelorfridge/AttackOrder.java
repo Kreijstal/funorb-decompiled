@@ -544,30 +544,30 @@ final class AttackOrder extends CreatureOrder {
         if (((BattleScreenBase) ((Object) dj.field_c)).field_a) {
           if ((dj.field_c.field_h.field_f & 1 << dj.field_c.field_n) == 0) {
             if (0 != dj.field_c.field_h.field_f) {
-              lr.field_k[12] = IterableNodeHashTable.field_g;
+              ArenaBoardLayout.field_k[12] = IterableNodeHashTable.field_g;
             } else {
               if ((1 << dj.field_c.field_h.playerCount) - 1 == (1 << dj.field_c.field_n | dj.field_c.field_V)) {
-                lr.field_k[12] = ShapeRasterizerOperator.field_m;
+                ArenaBoardLayout.field_k[12] = ShapeRasterizerOperator.field_m;
               } else {
-                lr.field_k[12] = IntrusiveDequeCursor.field_b;
+                ArenaBoardLayout.field_k[12] = IntrusiveDequeCursor.field_b;
               }
             }
           } else {
-            lr.field_k[12] = as.field_b;
+            ArenaBoardLayout.field_k[12] = as.field_b;
           }
         } else {
           if (0 == (1 << dj.field_c.field_n & dj.field_c.field_h.field_f)) {
             if (dj.field_c.field_h.field_f != 0) {
-              lr.field_k[12] = iia.field_o;
+              ArenaBoardLayout.field_k[12] = iia.field_o;
             } else {
               if ((1 << dj.field_c.field_h.playerCount) - 1 == (1 << dj.field_c.field_n | dj.field_c.field_V)) {
-                lr.field_k[12] = MissileLaunchTileReveal.field_k;
+                ArenaBoardLayout.field_k[12] = MissileLaunchTileReveal.field_k;
               } else {
-                lr.field_k[12] = mw.field_g;
+                ArenaBoardLayout.field_k[12] = mw.field_g;
               }
             }
           } else {
-            lr.field_k[12] = IncomingSpecial.field_q;
+            ArenaBoardLayout.field_k[12] = IncomingSpecial.field_q;
           }
         }
         if (param0 > -99) {

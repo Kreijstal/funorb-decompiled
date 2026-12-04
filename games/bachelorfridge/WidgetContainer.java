@@ -17,10 +17,10 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
     private final void refreshChildLayouts(int param0) {
         int var4 = BachelorFridge.field_y;
         IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.children);
-        UiWidget var5 = (UiWidget) (var2.b((byte) 86));
+        UiWidget var5 = (UiWidget) (var2.beginForward((byte) 86));
         while (var5 != null) {
           var5.refreshLayout(6);
-          var5 = (UiWidget) (var2.a((byte) 0));
+          var5 = (UiWidget) (var2.nextForward((byte) 0));
         }
         int var3 = -30 % ((param0 + 8) / 57);
     }
@@ -33,10 +33,10 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           this.renderer.paintWidget(param3, (UiWidget) (this), 32679, param1, true);
         }
         IntrusiveDequeCursor var6 = new IntrusiveDequeCursor(this.children);
-        UiWidget var7 = (UiWidget) (var6.c((byte) 120));
+        UiWidget var7 = (UiWidget) (var6.beginBackward((byte) 120));
         while (var7 != null) {
           var7.draw((byte) -104, param1 + this.y, param2, this.x + param3);
-          var7 = (UiWidget) (var6.d((byte) -124));
+          var7 = (UiWidget) (var6.nextBackward((byte) -124));
         }
     }
 
@@ -57,14 +57,14 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         var8 = BachelorFridge.field_y;
         try {
           var5 = new IntrusiveDequeCursor(this.children);
-          var6 = (UiWidget) (var5.b((byte) 40));
+          var6 = (UiWidget) (var5.beginForward((byte) 40));
           while (var6 != null) {
             discarded$2 = param2.append('\n');
             for (var7 = 0; param0 >= var7; var7++) {
               discarded$3 = param2.append(' ');
             }
             var6.appendDebugTree(param1, 1 + param0, (byte) 113, param2);
-            var6 = (UiWidget) (var5.a((byte) 0));
+            var6 = (UiWidget) (var5.nextForward((byte) 0));
           }
           if (param3 > -77) {
             field_z = (Random) null;
@@ -162,7 +162,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (var3 != -2) {
             if (var3 != -1) {
               var4 = HslAdjustOperator.field_n.g(0) ? 1 : 0;
-              ula.a(param2, (byte) 75, HslAdjustOperator.field_n.h((byte) 82), var3, var4 != 0, HslAdjustOperator.field_n.field_Eb);
+              MiniCreatureStatsPanel.a(param2, (byte) 75, HslAdjustOperator.field_n.getReportedPlayerName((byte) 82), var3, var4 != 0, HslAdjustOperator.field_n.field_Eb);
             }
             HslAdjustOperator.field_n = null;
             di.c(-121);
@@ -184,12 +184,12 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           var5 = (ResourceArchive) null;
           WidgetContainer.a((byte) 113, (ResourceArchive) null);
         }
-        var3 = (UiWidget) (var2.b((byte) 106));
+        var3 = (UiWidget) (var2.beginForward((byte) 106));
         while (var3 != null) {
           if (var3.isFocused(1023)) {
             return var3;
           }
-          var3 = (UiWidget) (var2.a((byte) 0));
+          var3 = (UiWidget) (var2.nextForward((byte) 0));
         }
         return null;
     }
@@ -209,12 +209,12 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (param1 > -78) {
             this.getTooltip((byte) -5);
           }
-          var4 = (UiWidget) (var3.b((byte) -117));
+          var4 = (UiWidget) (var3.beginForward((byte) -117));
           while (var4 != null) {
             if (var4.acquireFocus(param0, -117)) {
               return true;
             }
-            var4 = (UiWidget) (var3.a((byte) 0));
+            var4 = (UiWidget) (var3.nextForward((byte) 0));
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -253,20 +253,20 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             var8 = (UiWidget) null;
             this.pointerPressed(-33, -39, 54, -107, -45, (UiWidget) null, -22);
           }
-          var4 = (UiWidget) (var9.c((byte) 121));
+          var4 = (UiWidget) (var9.beginBackward((byte) 121));
           while (var4 != null) {
             if (var4.isFocused(1023)) {
               var5 = new IntrusiveDequeCursor(this.children);
-              var5.a(var4, (byte) -86);
-              var6 = (UiWidget) (var5.d((byte) -124));
+              var5.beginBackwardFrom(var4, (byte) -86);
+              var6 = (UiWidget) (var5.nextBackward((byte) -124));
               while (var6 != null) {
                 if (var6.acquireFocus(param1, -112)) {
                   return true;
                 }
-                var6 = (UiWidget) (var5.d((byte) -124));
+                var6 = (UiWidget) (var5.nextBackward((byte) -124));
               }
             }
-            var4 = (UiWidget) (var9.d((byte) -124));
+            var4 = (UiWidget) (var9.nextBackward((byte) -124));
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -298,11 +298,11 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (param1 != -7375) {
             this.setBounds(78, -90, (byte) 87, -47, 82);
           }
-          var9 = (UiWidget) (var11.b((byte) -103));
+          var9 = (UiWidget) (var11.beginForward((byte) -103));
           while (var9 != null) {
             if (var9.isLinked((byte) -106)) {
               if (!var9.pointerPressed(param0, -7375, param2 + this.x, param3, param4 + this.y, param5, param6)) {
-                var9 = (UiWidget) (var11.a((byte) 0));
+                var9 = (UiWidget) (var11.nextForward((byte) 0));
                 continue;
               }
               return true;
@@ -338,14 +338,14 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         var7 = BachelorFridge.field_y;
         try {
           var9 = new IntrusiveDequeCursor(this.children);
-          var8 = (UiWidget) (var9.b((byte) -109));
+          var8 = (UiWidget) (var9.beginForward((byte) -109));
           while (var8 != null) {
             if (var8.isLinked((byte) -106)) {
               if (var8.isFocused(1023) &&
                 var8.handleKey(10, param1, param2, param3)) {
                 return true;
               }
-              var8 = (UiWidget) (var9.a((byte) 0));
+              var8 = (UiWidget) (var9.nextForward((byte) 0));
               continue;
             }
             break;
@@ -390,11 +390,11 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         try {
           super.updateMouseOver(param0, param1, param2, param3);
           var5 = new IntrusiveDequeCursor(this.children);
-          var6 = (UiWidget) (var5.b((byte) 14));
+          var6 = (UiWidget) (var5.beginForward((byte) 14));
           while (var6 != null) {
             if (var6.isLinked((byte) -106)) {
               var6.updateMouseOver(param0 + this.x, param1 + this.y, param2, 20);
-              var6 = (UiWidget) (var5.a((byte) 0));
+              var6 = (UiWidget) (var5.nextForward((byte) 0));
               continue;
             }
             break;
@@ -465,14 +465,14 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         var10 = BachelorFridge.field_y;
         try {
           var8 = new IntrusiveDequeCursor(this.children);
-          var9 = (UiWidget) (var8.b((byte) 127));
+          var9 = (UiWidget) (var8.beginForward((byte) 127));
           while (var9 != null) {
             if (var9.isLinked((byte) -106)) {
               if (var9.isFocused(1023) &&
                 var9.handleWheel(param0, 13, param2, param3, param4, param5, param6)) {
                 return true;
               }
-              var9 = (UiWidget) (var8.a((byte) 0));
+              var9 = (UiWidget) (var8.nextForward((byte) 0));
               continue;
             }
             break;
@@ -508,13 +508,13 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           var6 = (StringBuilder) null;
           this.appendChildDebugTrees(-68, (Hashtable) null, (StringBuilder) null, (byte) -17);
         }
-        var3 = (UiWidget) (var2.b((byte) -122));
+        var3 = (UiWidget) (var2.beginForward((byte) -122));
         while (var3 != null) {
           var4 = var3.getTooltip((byte) 16);
           if (var4 != null) {
             return var4;
           }
-          var3 = (UiWidget) (var2.a((byte) 0));
+          var3 = (UiWidget) (var2.nextForward((byte) 0));
         }
         return null;
     }
@@ -560,20 +560,20 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
             return false;
           }
           var8 = new IntrusiveDequeCursor(this.children);
-          var4 = (UiWidget) (var8.b((byte) 30));
+          var4 = (UiWidget) (var8.beginForward((byte) 30));
           while (var4 != null) {
             if (var4.isFocused(1023)) {
               var5 = new IntrusiveDequeCursor(this.children);
-              var5.a(param1 + 5999, var4);
-              var6 = (UiWidget) (var5.a((byte) 0));
+              var5.beginForwardFrom(param1 + 5999, var4);
+              var6 = (UiWidget) (var5.nextForward((byte) 0));
               while (var6 != null) {
                 if (var6.acquireFocus(param0, -123)) {
                   return true;
                 }
-                var6 = (UiWidget) (var5.a((byte) 0));
+                var6 = (UiWidget) (var5.nextForward((byte) 0));
               }
             }
-            var4 = (UiWidget) (var8.a((byte) 0));
+            var4 = (UiWidget) (var8.nextForward((byte) 0));
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -607,13 +607,13 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           this.children = (IntrusiveDeque) null;
         }
         IntrusiveDequeCursor var3 = new IntrusiveDequeCursor(this.children);
-        UiWidget var4 = (UiWidget) (var3.b((byte) 36));
+        UiWidget var4 = (UiWidget) (var3.beginForward((byte) 36));
         while (var4 != null) {
           var5 = var4.getMaximumRenderLayer(-61);
           if (var5 > var2) {
             var2 = var5;
           }
-          var4 = (UiWidget) (var3.a((byte) 0));
+          var4 = (UiWidget) (var3.nextForward((byte) 0));
         }
         return var2;
     }
@@ -630,11 +630,11 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         var9 = BachelorFridge.field_y;
         try {
           var7 = new IntrusiveDequeCursor(this.children);
-          var8 = (UiWidget) (var7.b((byte) -128));
+          var8 = (UiWidget) (var7.beginForward((byte) -128));
           while (var8 != null) {
             if (var8.isLinked((byte) -106)) {
               var8.pointerReleased(param0 + this.x, param1, (byte) -101, param3, param4, param5 + this.y);
-              var8 = (UiWidget) (var7.a((byte) 0));
+              var8 = (UiWidget) (var7.nextForward((byte) 0));
               continue;
             }
             break;
@@ -663,10 +663,10 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           field_y = (ResourceArchive) null;
         }
         IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.children);
-        UiWidget var3 = (UiWidget) (var2.b((byte) 79));
+        UiWidget var3 = (UiWidget) (var2.beginForward((byte) 79));
         while (var3 != null) {
           var3.blur(31);
-          var3 = (UiWidget) (var2.a((byte) 0));
+          var3 = (UiWidget) (var2.nextForward((byte) 0));
         }
     }
 

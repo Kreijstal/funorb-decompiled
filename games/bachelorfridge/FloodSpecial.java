@@ -6,14 +6,14 @@ import java.util.*;
 final class FloodSpecial extends SpecialOrder {
     static boolean field_p;
 
-    final static lr a(int param0, int param1, int param2, int param3, boolean param4) {
+    final static ArenaBoardLayout a(int param0, int param1, int param2, int param3, boolean param4) {
         int var6;
         int var10;
         IntrusiveDeque var11;
         IntrusiveDeque var12;
         int var7;
         int var8;
-        lr var9;
+        ArenaBoardLayout var9;
         int var6Lifetime1;
         var10 = BachelorFridge.field_y;
         var11 = new IntrusiveDeque();
@@ -27,11 +27,11 @@ final class FloodSpecial extends SpecialOrder {
         var6Lifetime1 = var12.countWithOffset(0);
         var7 = DiveBomberAnimation.nextIntBelowBound(var6Lifetime1, vj.field_o, -2147483648);
         var8 = param0;
-        var9 = (lr) (var12.beginForward((byte) 90));
+        var9 = (ArenaBoardLayout) (var12.beginForward((byte) 90));
         while (var9 != null) {
           if (var8 < var7) {
             var8++;
-            var9 = (lr) (var12.nextForward(param0 ^ 0));
+            var9 = (ArenaBoardLayout) (var12.nextForward(param0 ^ 0));
             continue;
           }
           break;

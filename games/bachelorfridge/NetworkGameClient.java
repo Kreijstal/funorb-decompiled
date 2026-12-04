@@ -438,7 +438,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 RemoveDefeatedCreatureEffect.a(var3, 3100);
                 break;
               case 6:
-                wda.a((byte) 116);
+                FridgeGridCell.a((byte) 116);
                 break;
               case 5:
                 NetworkArchiveRequest.h(-63);

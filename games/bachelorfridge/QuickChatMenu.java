@@ -9,7 +9,7 @@ final class QuickChatMenu extends UiComponent {
     private int field_Ab;
     private QuickChatMenu[] field_Hb;
     private int field_Bb;
-    private gna[] field_vb;
+    private LobbyOptionWidget[] field_vb;
     private char[] field_Db;
     private int field_Gb;
     private int field_xb;
@@ -47,7 +47,7 @@ final class QuickChatMenu extends UiComponent {
           this.positionAnimatedMenuRows(this.field_Bb, false);
         }
         for (var7 = 0; this.field_Cb > var7; var7++) {
-          this.field_vb[var7].a(this.field_Fb, param4, this.field_Ab, 0, param5, (byte) -88, this.field_vb[var7].field_rb);
+          this.field_vb[var7].layoutOptionRow(this.field_Fb, param4, this.field_Ab, 0, param5, (byte) -88, this.field_vb[var7].field_rb);
         }
         if (-1 != this.field_xb &&
           this.field_Hb[this.field_xb] != null) {
@@ -120,10 +120,10 @@ final class QuickChatMenu extends UiComponent {
 
     final void closeQuickChatSubmenus(byte param0) {
         int var3 = 0;
-        gna var4 = null;
+        LobbyOptionWidget var4 = null;
         int var5 = BachelorFridge.field_y;
-        gna[] var6 = this.field_vb;
-        gna[] var2 = var6;
+        LobbyOptionWidget[] var6 = this.field_vb;
+        LobbyOptionWidget[] var2 = var6;
         for (var3 = 0; var6.length > var3; var3++) {
           var4 = var6[var3];
           var4.field_t = false;
@@ -218,7 +218,7 @@ final class QuickChatMenu extends UiComponent {
           var17 = param3.field_jb;
           var18 = var17;
           this.field_Ab = var18.field_B + (2 + var18.field_u);
-          this.field_vb = new gna[this.field_Cb];
+          this.field_vb = new LobbyOptionWidget[this.field_Cb];
           this.field_Gb = 0;
           this.field_Ib = this.field_Cb * this.field_Ab;
           var11 = "<col=999999>";
@@ -232,7 +232,7 @@ final class QuickChatMenu extends UiComponent {
               this.field_yb[var13] == -1) {
               var14 = kga.field_a;
             }
-            this.field_vb[var13] = new gna(0L, param2, (UiComponent) null, param3, (Sprite) (var14), param6[var13]);
+            this.field_vb[var13] = new LobbyOptionWidget(0L, param2, (UiComponent) null, param3, (Sprite) (var14), param6[var13]);
             this.addChildComponent(-1, this.field_vb[var13]);
             var15 = var17.stringWidth(param6[var13]);
             if (var15 > this.field_Gb) {
@@ -339,9 +339,9 @@ final class QuickChatMenu extends UiComponent {
 
     final boolean hasPressedMenuEntry(int param0) {
         int var2;
-        gna[] var3;
+        LobbyOptionWidget[] var3;
         int var4;
-        gna var5;
+        LobbyOptionWidget var5;
         int var6;
         int stackIn_7_0 = 0;
         int stackIn_7_1 = 0;
@@ -377,9 +377,9 @@ final class QuickChatMenu extends UiComponent {
 
     final void updateQuickChatMenu(int param0, int param1, int param2) {
         int var4_int = 0;
-        gna var5;
+        LobbyOptionWidget var5;
         int var6;
-        gna stackIn_7_0 = null;
+        LobbyOptionWidget stackIn_7_0 = null;
         boolean stackIn_8_1 = false;
         QuickChatMenu var4;
         QuickChatMenu var7;

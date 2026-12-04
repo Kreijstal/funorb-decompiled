@@ -163,12 +163,12 @@ final class SnowSpecial extends SpecialOrder {
             if (null == var6) {
               var6 = di.a(var7, -124);
               if (null != var6) {
-                HomingMissileSpecial.field_s.a(var6, 91, (long)var8.hashCode());
+                HomingMissileSpecial.field_s.put(var6, 91, (long)var8.hashCode());
               }
             }
             if (null == var6) {
               var6 = new nea();
-              HomingMissileSpecial.field_s.a(var6, 91, (long)var8.hashCode());
+              HomingMissileSpecial.field_s.put(var6, 91, (long)var8.hashCode());
               fieldTemp$0 = ArenaIntroductionTutorialLesson.field_l;
               ArenaIntroductionTutorialLesson.field_l = ArenaIntroductionTutorialLesson.field_l + 1;
               var6.field_wb = fieldTemp$0;
@@ -218,12 +218,12 @@ final class SnowSpecial extends SpecialOrder {
           if (var6Lifetime1 == null) {
             var6Lifetime1 = DisableAnimation.b(-102, var5Lifetime1);
             if (var6Lifetime1 != null) {
-              wja.field_m.a(var6Lifetime1, 91, (long)HomingMissileSpecial.a(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
+              wja.field_m.put(var6Lifetime1, 91, (long)HomingMissileSpecial.a(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             }
           }
           if (var6Lifetime1 == null) {
             var6Lifetime1 = new nea();
-            wja.field_m.a(var6Lifetime1, param0 ^ -54, (long)HomingMissileSpecial.a(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
+            wja.field_m.put(var6Lifetime1, param0 ^ -54, (long)HomingMissileSpecial.a(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             fieldTemp$1 = SuperSpeedAnimation.field_v;
             SuperSpeedAnimation.field_v = SuperSpeedAnimation.field_v + 1;
             var6Lifetime1.field_wb = fieldTemp$1;

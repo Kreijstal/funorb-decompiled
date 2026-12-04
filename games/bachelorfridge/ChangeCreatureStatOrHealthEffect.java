@@ -201,11 +201,11 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
           PerlinNoiseOperator.field_r = param4;
           ResizableModalDialog.field_O = param11;
           HazmatEvent.field_u[1] = 6356832;
-          wp.field_q[2] = 16736352;
-          wp.field_q[0] = 16764000;
+          DetonateTimedTileChange.field_q[2] = 16736352;
+          DetonateTimedTileChange.field_q[0] = 16764000;
           HazmatEvent.field_u[4] = 16711935;
-          wp.field_q[3] = 16736511;
-          wp.field_q[1] = 6356832;
+          DetonateTimedTileChange.field_q[3] = 16736511;
+          DetonateTimedTileChange.field_q[1] = 6356832;
           SlowAllAnimation.field_w = 8421504;
           var12 = new Sprite(4, 4);
           var13 = var12.field_v;

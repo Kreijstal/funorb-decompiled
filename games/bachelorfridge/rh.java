@@ -23,7 +23,7 @@ final class rh {
           var3_int = 0;
           var4 = GasCloudSpecial.field_q;
           while (pt.field_a.length > var3_int) {
-            var5 = gn.field_l[var3_int];
+            var5 = MessageMenuActionCodes.field_l[var3_int];
             if (var5 < 0) {
               var4 = var4 + MusicPatchEnvelope.field_i;
             } else {
@@ -135,7 +135,7 @@ final class rh {
             }
           }
           if (FullscreenFocusCanvas.field_a.field_R != 0) {
-            HslAdjustOperator.field_n = new uq(FullscreenFocusCanvas.field_a.field_D, FullscreenFocusCanvas.field_a.field_M, FullscreenFocusCanvas.field_a.field_sb, FullscreenFocusCanvas.field_a.field_p, param3, BoundedRandomAccessFile.field_d, mda.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, DefeatedCreatureEntry.field_k, (String) null, 0L);
+            HslAdjustOperator.field_n = new ReportReasonDialog(FullscreenFocusCanvas.field_a.field_D, FullscreenFocusCanvas.field_a.field_M, FullscreenFocusCanvas.field_a.field_sb, FullscreenFocusCanvas.field_a.field_p, param3, BoundedRandomAccessFile.field_d, mda.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, DefeatedCreatureEntry.field_k, (String) null, 0L);
           }
           var10 = iu.a(param0, (byte) 114, AxisScrollbar.field_Bb, rg.field_h);
           if (var10 != null) {

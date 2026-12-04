@@ -61,7 +61,7 @@ final class DirectByteStorage extends ByteStorage {
             PacketBuffer var5 = (PacketBuffer) null;
             DirectByteStorage.a((PacketBuffer) null, (byte) 47);
           }
-          it.field_s = new InterfaceFrameSprites(param3);
+          FridgeFoodItem.field_s = new InterfaceFrameSprites(param3);
           MidiNote.field_v = param2;
           InterfaceFrameSprites.field_a = param1;
           FlipOperator.d(-1488922239);

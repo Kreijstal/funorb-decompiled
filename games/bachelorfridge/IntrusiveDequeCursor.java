@@ -7,7 +7,7 @@ final class IntrusiveDequeCursor {
     static String[] field_a;
     private IntrusiveNode field_d;
 
-    final IntrusiveNode c(byte param0) {
+    final IntrusiveNode beginBackward(byte param0) {
         IntrusiveNode var2 = this.field_c.sentinel.previous;
         if (param0 < 118) {
           return (IntrusiveNode) null;
@@ -20,7 +20,7 @@ final class IntrusiveDequeCursor {
         return null;
     }
 
-    final IntrusiveNode a(byte param0) {
+    final IntrusiveNode nextForward(byte param0) {
         if (param0 != 0) {
           return (IntrusiveNode) null;
         }
@@ -33,7 +33,7 @@ final class IntrusiveDequeCursor {
         return null;
     }
 
-    final IntrusiveNode b(byte param0) {
+    final IntrusiveNode beginForward(byte param0) {
         int var3 = 30 / ((param0 + 47) / 53);
         IntrusiveNode var2 = this.field_c.sentinel.next;
         if (var2 != this.field_c.sentinel) {
@@ -88,7 +88,7 @@ final class IntrusiveDequeCursor {
         field_a = null;
     }
 
-    final IntrusiveNode d(byte param0) {
+    final IntrusiveNode nextBackward(byte param0) {
         IntrusiveNode var2 = this.field_d;
         if (param0 != -124) {
           return (IntrusiveNode) null;
@@ -101,7 +101,7 @@ final class IntrusiveDequeCursor {
         return var2;
     }
 
-    final IntrusiveNode a(IntrusiveNode param0, byte param1) {
+    final IntrusiveNode beginBackwardFrom(IntrusiveNode param0, byte param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         IntrusiveNode stackIn_2_0 = null;
@@ -143,7 +143,7 @@ final class IntrusiveDequeCursor {
         }
     }
 
-    final IntrusiveNode a(int param0, IntrusiveNode param1) {
+    final IntrusiveNode beginForwardFrom(int param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         IntrusiveNode stackIn_5_0 = null;

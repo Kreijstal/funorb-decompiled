@@ -8,7 +8,7 @@ final class nka {
         if (param0 != -74) {
           return -19;
         }
-        return ula.field_f;
+        return MiniCreatureStatsPanel.field_f;
     }
 
     static {

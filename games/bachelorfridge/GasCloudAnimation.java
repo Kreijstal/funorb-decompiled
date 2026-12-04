@@ -348,7 +348,7 @@ final class GasCloudAnimation extends EventAnimation {
                 var13.field_Db.addChildComponent(-1, var13.field_Qb);
               }
               var13.field_fc = new UiComponent(0L, (UiComponent) null);
-              if ((var15 & 1 << lga.field_r) != 0) {
+              if ((var15 & 1 << FridgeRoutePlanner.field_r) != 0) {
                 var13.field_Db.addChildComponent(-1, var13.field_fc);
               }
               var46 = var13.field_xb;
@@ -560,7 +560,7 @@ final class GasCloudAnimation extends EventAnimation {
                 var13.field_Qb.setBounds(var13.field_Db.field_p, 31407, var53_ref.field_n, var35_int, 0);
                 var35_int = var35_int + (LobbyTabPanel.field_d + var53_ref.field_n);
               }
-              if ((var15Lifetime1 & 1 << lga.field_r) != 0) {
+              if ((var15Lifetime1 & 1 << FridgeRoutePlanner.field_r) != 0) {
                 stackIn_89_0 = AxisScrollbar.field_Db;
                 if (!var13.field_dc) {
                   stackIn_90_1 = 0;
@@ -629,12 +629,12 @@ final class GasCloudAnimation extends EventAnimation {
                 var32 = var32 + var40Lifetime1 * rg.field_h;
               }
               if (var13.field_Wb) {
-                var13.field_Tb.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var33}, MusicPatch.field_o);
+                var13.field_Tb.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var33}, MusicPatch.field_o);
                 var13.field_Tb.setBounds(rg.field_h, 31407, var13.field_sb - 2 * AxisScrollbar.field_Bb, AxisScrollbar.field_Bb, var32);
                 var32 = var32 + rg.field_h;
               }
               if (var13.field_gc) {
-                var13.field_Ib.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var33}, wn.field_l);
+                var13.field_Ib.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var33}, CreatureStatusCallout.field_l);
                 var13.field_Ib.setBounds(rg.field_h, 31407, var13.field_sb - 2 * AxisScrollbar.field_Bb, AxisScrollbar.field_Bb, var32);
                 var32 = var32 + rg.field_h;
               }
@@ -919,7 +919,7 @@ final class GasCloudAnimation extends EventAnimation {
           ClientException.field_c = new UiComponent(0L, AchievementsMenu.field_n);
           ClientException.field_c.inheritComponentStyle(DefeatedCreatureEntry.field_k, 41);
           var16 = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "button_mouseover", param2, param0 - 30928);
-          SpecialOrder.field_o = new pna(kha.field_i, var12, qs.field_m, DefeatedCreatureEntry.field_k, 3, 2, LobbyTabPanel.field_d, 3, rg.field_h);
+          SpecialOrder.field_o = new LobbyActionMenu(kha.field_i, var12, qs.field_m, DefeatedCreatureEntry.field_k, 3, 2, LobbyTabPanel.field_d, 3, rg.field_h);
           WidgetStyle.field_v = new UiComponent(0L, DefeatedCreatureEntry.field_k);
           WidgetStyle.field_v.field_V = 1;
           WidgetStyle.field_v.field_lb = 1;

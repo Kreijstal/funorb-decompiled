@@ -121,7 +121,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     (var2.startsWith("1.6.0_"))) {
                     var3 = 6;
                     while (var3 < var2.length()) {
-                      stackIn_64_0 = ula.isAsciiDigit(var2.charAt(var3), 48);
+                      stackIn_64_0 = MiniCreatureStatsPanel.isAsciiDigit(var2.charAt(var3), 48);
                       if (var5 != 0) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -571,8 +571,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             TBomberAnimation.field_y.getParent().remove((java.awt.Component) ((Object) TBomberAnimation.field_y));
           }
           boolean decompiledFrameRemainder0 = true;
-          if (ve.field_n != null) {
-            var2 = ve.field_n;
+          if (AppletPopupFrameState.field_n != null) {
+            var2 = AppletPopupFrameState.field_n;
             decompiledFrameRemainder0 = (var4 != 0);
           }
           if (decompiledFrameRemainder0) {
@@ -802,7 +802,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             TBomberAnimation.field_y.setSize(MissileLaunchTileReveal.field_j, MouseInputHandler.field_b);
             TBomberAnimation.field_y.setVisible(true);
             if (RemoveDefeatedCreatureEffect.field_j != null &&
-              ve.field_n == null) {
+              AppletPopupFrameState.field_n == null) {
               var6 = RemoveDefeatedCreatureEffect.field_j.getInsets();
               TBomberAnimation.field_y.setLocation(var6.left + ClientCanvasLayoutState.field_d, QuickChatPhraseArchive.field_g + var6.top);
               if (BachelorFridge.field_y != 0) {

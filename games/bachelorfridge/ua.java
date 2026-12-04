@@ -23,7 +23,7 @@ final class ua {
 
     final static void a(byte param0, int param1, int param2, InterfaceFrameSprites param3) {
         try {
-          it.field_s = param3;
+          FridgeFoodItem.field_s = param3;
           if (param0 != -50) {
             field_b = false;
           }

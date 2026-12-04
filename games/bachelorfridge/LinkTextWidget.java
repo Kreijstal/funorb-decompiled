@@ -109,15 +109,15 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("text_benefits,0", (byte) 124);
                 if (null != var2) {
-                  lga.field_n[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  FridgeRoutePlanner.field_n[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("text_benefits,1", (byte) 85);
                 if (var2 != null) {
-                  lga.field_n[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  FridgeRoutePlanner.field_n[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("text_benefits,2", (byte) 121);
                 if (var2 != null) {
-                  lga.field_n[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  FridgeRoutePlanner.field_n[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("achievement_names,0", (byte) 82);
                 if (var2 != null) {
@@ -833,7 +833,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("meat", (byte) 80);
                 if (null != var2) {
-                  ula.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  MiniCreatureStatsPanel.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("fish", (byte) 116);
                 if (null != var2) {
@@ -909,7 +909,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("wait", (byte) 88);
                 if (var2 != null) {
-                  wda.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  FridgeGridCell.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("select_creatures", (byte) 73);
                 if (null != var2) {

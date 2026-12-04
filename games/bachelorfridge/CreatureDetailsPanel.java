@@ -269,7 +269,7 @@ final class CreatureDetailsPanel {
         }
         var10 = this.field_f.field_s;
         var13 = var10;
-        ula.field_h.draw(120, 120);
+        MiniCreatureStatsPanel.field_h.draw(120, 120);
         this.field_f.field_f.drawCreature(this.field_f.field_f.field_x, param0, 2048, 2048, 0, -119, 256, 130, 104);
         MassPoisonSpecial.field_s.draw(280, 180);
         TileCaptureFlash.field_g.drawCentred(AlphaWidgetContainer.field_G[2], 334, 194, 15204352, -1);
@@ -362,8 +362,8 @@ final class CreatureDetailsPanel {
         }
         if (this.field_a.field_T &&
           this.field_f.field_s.statusId != 0) {
-          var3 = pna.field_zb[this.field_f.field_s.statusId].name;
-          var16 = pna.field_zb[this.field_f.field_s.statusId].description;
+          var3 = LobbyActionMenu.field_zb[this.field_f.field_s.statusId].name;
+          var16 = LobbyActionMenu.field_zb[this.field_f.field_s.statusId].description;
           var5Lifetime1 = CreatureActor.field_h.maxLineWidth(var16, 200) + 10;
           var6Lifetime1 = CreatureActor.field_h.measureWrappedHeight(var16, 200, 0) + (CreatureActor.field_h.field_F << 1);
           SoftwareRasterizer.fillRoundedRectangleAlpha(CreatureProfileDialog.field_p + 17, 4 + gd.field_m, var5Lifetime1 + 6, var6Lifetime1, 10, 65793, 128);

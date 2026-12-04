@@ -231,7 +231,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
             if (uf.field_c.isMidiReady(28607)) {
               return;
             }
-            uw.field_o = null;
+            NoisePermutationCacheEntry.field_o = null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

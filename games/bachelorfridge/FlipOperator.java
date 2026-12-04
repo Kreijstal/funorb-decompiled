@@ -37,7 +37,7 @@ final class FlipOperator extends TextureOperator {
           stackIn_4_1 = -80;
           stackIn_4_2 = 0;
           if (this.field_l) {
-            stackIn_5_3 = -param1 + it.field_r;
+            stackIn_5_3 = -param1 + FridgeFoodItem.field_r;
           } else {
             stackIn_5_3 = param1;
           }
@@ -56,9 +56,9 @@ final class FlipOperator extends TextureOperator {
           var10 = var20[2];
           if (this.field_k) {
             for (var11 = 0; AccountRequestField.field_d > var11; var11++) {
-              var8[var11] = var5[wp.field_r - var11];
-              var9[var11] = var6[-var11 + wp.field_r];
-              var10[var11] = var7[-var11 + wp.field_r];
+              var8[var11] = var5[DetonateTimedTileChange.field_r - var11];
+              var9[var11] = var6[-var11 + DetonateTimedTileChange.field_r];
+              var10[var11] = var7[-var11 + DetonateTimedTileChange.field_r];
             }
           } else {
             for (var11 = 0; var11 < AccountRequestField.field_d; var11++) {
@@ -86,7 +86,7 @@ final class FlipOperator extends TextureOperator {
         if (param0 != -1488922239) {
           return;
         }
-        it.field_s.drawFrame(var2 + (InterfaceFrameSprites.field_a << 1), 56, -MidiNote.field_v + RaiseSpecial.field_p, HailSpecial.field_s - InterfaceFrameSprites.field_a, var1 + (MidiNote.field_v << 1));
+        FridgeFoodItem.field_s.drawFrame(var2 + (InterfaceFrameSprites.field_a << 1), 56, -MidiNote.field_v + RaiseSpecial.field_p, HailSpecial.field_s - InterfaceFrameSprites.field_a, var1 + (MidiNote.field_v << 1));
         CreatureDetailsPanel.drawMessagePanelRows(param0 ^ -1488922240);
     }
 
@@ -98,12 +98,12 @@ final class FlipOperator extends TextureOperator {
         int[] var3 = var7;
         if (!this.field_j.field_m) {
         } else {
-          var4 = this.getInputMonochromeRow(0, this.field_l ? -param0 + it.field_r : param0, (byte) 109);
+          var4 = this.getInputMonochromeRow(0, this.field_l ? -param0 + FridgeFoodItem.field_r : param0, (byte) 109);
           if (!this.field_k) {
             ArrayOperations.copy(var4, 0, var7, 0, AccountRequestField.field_d);
           } else {
             for (var5 = 0; AccountRequestField.field_d > var5; var5++) {
-              var3[var5] = var4[wp.field_r - var5];
+              var3[var5] = var4[DetonateTimedTileChange.field_r - var5];
             }
           }
         }

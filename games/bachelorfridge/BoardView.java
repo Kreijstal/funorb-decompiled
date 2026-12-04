@@ -721,9 +721,9 @@ final class BoardView {
                   IncomingAnimation.field_v[(this.field_i.field_L >> 2) % 2].draw(72 + var19.field_c, var14Lifetime1 + (var19.field_a - 32));
                 }
                 if (var5.field_s.statusId != 0 &&
-                  pna.field_zb[var5.field_s.statusId].field_i != -1) {
-                  lga.field_k.draw(15 + var19.field_c, var19.field_a + 2);
-                  ResizableModalDialog.field_M[pna.field_zb[var5.field_s.statusId].field_i].draw(var19.field_c + 17, var19.field_a + 4);
+                  LobbyActionMenu.field_zb[var5.field_s.statusId].field_i != -1) {
+                  FridgeRoutePlanner.field_k.draw(15 + var19.field_c, var19.field_a + 2);
+                  ResizableModalDialog.field_M[LobbyActionMenu.field_zb[var5.field_s.statusId].field_i].draw(var19.field_c + 17, var19.field_a + 4);
                 }
                 if (!var5.field_s.isDown(-89)) {
                   if (var5.field_s.statusId == 39) {
@@ -1924,7 +1924,7 @@ final class BoardView {
               var6 = var34;
               if (var9 != -1) {
                 nk.a(this.field_y, 40 + var34.field_c, var34.field_a + 16, 38, 24);
-                stackIn_67_0 = ve.field_m;
+                stackIn_67_0 = AppletPopupFrameState.field_m;
                 if (var9 < 4) {
                   stackIn_68_1 = var9;
                 } else {
@@ -2610,7 +2610,7 @@ final class BoardView {
           } else {
             var2_intLifetime1 = 0;
             var3 = 0;
-            var10 = this.field_i.field_h.field_L.b(this.field_i.field_n, -60);
+            var10 = this.field_i.field_h.field_L.getBoardCoordinateSet(this.field_i.field_n, -60);
             var3 = var10[0][1];
             var2_intLifetime1Lifetime1 = var10[0][0];
             this.centerBoardOnTile((byte) -57, var3, var2_intLifetime1Lifetime1);

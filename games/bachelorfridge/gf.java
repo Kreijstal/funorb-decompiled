@@ -171,7 +171,7 @@ final class gf extends TileEffect {
         if (param1) {
           field_k = 23;
         }
-        return (LobbyPlayerEntry) (LoginCredentials.field_c.a(param0, (byte) -87));
+        return (LobbyPlayerEntry) (LoginCredentials.field_c.findFirstByKey(param0, (byte) -87));
     }
 
     static {

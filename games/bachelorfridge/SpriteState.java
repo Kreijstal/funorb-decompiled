@@ -23,7 +23,7 @@ abstract class SpriteState extends DualLinkNode {
     }
 
     final static void registerStatusEffectDefinition(int param0, byte param1, int param2) {
-        pna.field_zb[param2] = new StatusEffectInfo(param2, param0);
+        LobbyActionMenu.field_zb[param2] = new StatusEffectInfo(param2, param0);
         if (param1 >= -125) {
           field_r = (String) null;
         }

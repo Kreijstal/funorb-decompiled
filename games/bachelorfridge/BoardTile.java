@@ -219,22 +219,22 @@ class BoardTile {
         RuntimeException var6 = null;
         BattleState var7 = null;
         try {
-          param2.a("tile: " + BuffVendorAnimation.field_w[this.terrain].field_a, 4819);
-          param2.a(104, 2);
-          param2.a("x: " + param1 + " y: " + param4, 4819);
+          param2.appendLine("tile: " + BuffVendorAnimation.field_w[this.terrain].field_a, 4819);
+          param2.adjustIndentation(104, 2);
+          param2.appendLine("x: " + param1 + " y: " + param4, 4819);
           if (null != this.occupant) {
-            param2.a("occupied: " + this.occupant.describeCreatureIdentity(52), 4819);
+            param2.appendLine("occupied: " + this.occupant.describeCreatureIdentity(52), 4819);
           }
           if (this.field_a != -1) {
-            param2.a("object id: " + this.field_a, 4819);
+            param2.appendLine("object id: " + this.field_a, 4819);
           }
           if (this.field_m) {
-            param2.a("powerup present", 4819);
+            param2.appendLine("powerup present", 4819);
           }
           if (this.hasTileCounter(param3, (byte) -125)) {
-            param2.a("counter: " + this.field_j, 4819);
+            param2.appendLine("counter: " + this.field_j, 4819);
           }
-          param2.a(-116, -2);
+          param2.adjustIndentation(-116, -2);
           if (param0 <= -88) {
             return;
           }

@@ -139,7 +139,7 @@ final class FlyAnimation extends EventAnimation {
           if (var7Lifetime1 >= 4) {
             var7Lifetime1 -= 4;
           } else {
-            ve.field_m[var7Lifetime1][(this.screen.field_L >> 2) % 25].draw(var2 + 44, -var5 + var3);
+            AppletPopupFrameState.field_m[var7Lifetime1][(this.screen.field_L >> 2) % 25].draw(var2 + 44, -var5 + var3);
             var7Lifetime1 = -(var5 >> 2) + 64;
             var8 = 48 - (var5 >> 2);
             nk.a(this.screen.field_s.field_y, -(var7Lifetime1 >> 1) + 64 + var2, 24 + (var3 - (var8 >> 1)), var7Lifetime1, var8);
@@ -150,7 +150,7 @@ final class FlyAnimation extends EventAnimation {
             ho.field_j[var4].draw(var2, -var5 + var3 - 45);
             return;
           }
-          ve.field_m[var7Lifetime1][(this.screen.field_L >> 2) % 25].draw(var2 + 44, -var5 + var3);
+          AppletPopupFrameState.field_m[var7Lifetime1][(this.screen.field_L >> 2) % 25].draw(var2 + 44, -var5 + var3);
           var7Lifetime1Lifetime1 = -(var5 >> 2) + 64;
           var8Lifetime2 = 48 - (var5 >> 2);
           nk.a(this.screen.field_s.field_y, -(var7Lifetime1Lifetime1 >> 1) + 64 + var2, 24 + (var3 - (var8Lifetime2 >> 1)), var7Lifetime1Lifetime1, var8Lifetime2);

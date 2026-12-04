@@ -276,7 +276,7 @@ final class MoveInfoPanel {
               var9 = 12;
               if (var25.field_s.statusId != 31 &&
                 !var25.field_s.isCarryingFlag((byte) 85)) {
-                CreatureActor.field_h.drawCentred(lga.substituteIndexedPlaceholders(true, new String[]{"" + var25.field_s.statusTurns}, TimedAreaAttackAnimation.field_p), var8_int + this.field_d.field_kb, var9 + this.field_d.field_rb, 2, -1);
+                CreatureActor.field_h.drawCentred(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{"" + var25.field_s.statusTurns}, TimedAreaAttackAnimation.field_p), var8_int + this.field_d.field_kb, var9 + this.field_d.field_rb, 2, -1);
                 var9 -= 15;
               }
               CreatureActor.field_h.drawCentred(HoveringStatusVisual.field_k[var25.field_s.statusId], this.field_d.field_kb + var8_int, var9 + this.field_d.field_rb, 2, -1);
@@ -531,8 +531,8 @@ final class MoveInfoPanel {
               if (this.field_i.field_vb > 50 &&
                 this.field_i.field_T &&
                 0 != var25.field_s.statusId) {
-                var30 = pna.field_zb[var25.field_s.statusId].name;
-                var29 = pna.field_zb[var25.field_s.statusId].description;
+                var30 = LobbyActionMenu.field_zb[var25.field_s.statusId].name;
+                var29 = LobbyActionMenu.field_zb[var25.field_s.statusId].description;
                 var13 = CreatureProfileDialog.field_p + 4;
                 var14_int = gd.field_m + 4;
                 var15_int = CreatureActor.field_h.maxLineWidth(var29, 200) + 10;
@@ -585,7 +585,7 @@ final class MoveInfoPanel {
                     var22 = 3;
                   }
                   if (var20 >= 0) {
-                    var20 = (int)((double)var20 * it.field_c[var25.field_s.field_k[var22]] / 100.0);
+                    var20 = (int)((double)var20 * FridgeFoodItem.field_c[var25.field_s.field_k[var22]] / 100.0);
                   }
                   CreatureActor.field_h.drawText("Damage " + var20, 20 + var12, var19 + 48 + var13, 0, -1);
                   if (var21 != 0) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uw extends DualLinkNode {
+final class NoisePermutationCacheEntry extends DualLinkNode {
     static MusicTrack field_o;
     byte[] field_n;
 
@@ -66,7 +66,7 @@ final class uw extends DualLinkNode {
         TriangleRasterizer.setProjectionCenter(320, 240);
     }
 
-    uw(byte[] param0) {
+    NoisePermutationCacheEntry(byte[] param0) {
         try {
           this.field_n = param0;
         } catch (RuntimeException runtimeException) {

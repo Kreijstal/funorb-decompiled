@@ -220,7 +220,7 @@ final class WidgetRenderStyle {
           RuntimeException var2_ref2 = null;
           var7 = BachelorFridge.field_y;
           try {
-            if (wn.field_p) {
+            if (CreatureStatusCallout.field_p) {
               return true;
             }
             try {
@@ -478,10 +478,10 @@ final class WidgetRenderStyle {
               if (LabeledWidgetContainer.field_F == param1.field_a) {
                 var2_intLifetime1 = HazmatEvent.field_u[param1.field_p];
               } else {
-                var2_intLifetime1 = wp.field_q[param1.field_p];
+                var2_intLifetime1 = DetonateTimedTileChange.field_q[param1.field_p];
               }
             } else {
-              var2_intLifetime1 = wp.field_q[param1.field_p];
+              var2_intLifetime1 = DetonateTimedTileChange.field_q[param1.field_p];
             }
           } else {
             if (!param1.field_i) {
@@ -489,7 +489,7 @@ final class WidgetRenderStyle {
                 param1.field_j == 0) {
                 var2_intLifetime1 = HazmatEvent.field_u[param1.field_p];
               } else {
-                var2_intLifetime1 = wp.field_q[param1.field_p];
+                var2_intLifetime1 = DetonateTimedTileChange.field_q[param1.field_p];
               }
             } else {
               var2_intLifetime1 = SlowAllAnimation.field_w;

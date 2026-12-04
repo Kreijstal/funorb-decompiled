@@ -4,14 +4,14 @@
 import java.util.*;
 
 final class FridgeScreen {
-    wda[][] field_i;
+    FridgeGridCell[][] field_i;
     private mj field_f;
     private FridgeInterface field_c;
     private IntrusiveDeque field_q;
     FridgeCreature[] field_r;
     static AccountRequestState field_p;
     private int field_d;
-    ula field_j;
+    MiniCreatureStatsPanel field_j;
     int field_n;
     boolean field_h;
     private UiComponent field_a;
@@ -41,7 +41,7 @@ final class FridgeScreen {
               discarded$0 = this.getFridgeBandAtY(-1, gd.field_m);
               var5.unlink(false);
               var5.resetCreatureActions(0);
-              this.field_j = new ula(CreatureProfileDialog.field_p, gd.field_m, var5, var5.field_u, var5.field_l);
+              this.field_j = new MiniCreatureStatsPanel(CreatureProfileDialog.field_p, gd.field_m, var5, var5.field_u, var5.field_l);
               this.field_h = true;
             }
           }
@@ -170,24 +170,24 @@ final class FridgeScreen {
         ((Sprite) (Object) stackIn_5_0[stackIn_6_1]).draw(28 + param1, 79);
         if (!this.field_a.field_T) {
           if (8 < this.field_o) {
-            ve.field_l[0].draw(param1 + 35, 358);
+            AppletPopupFrameState.field_l[0].draw(param1 + 35, 358);
           } else {
             if (this.field_o <= 6) {
               if (this.field_o > 4) {
-                ve.field_l[2].draw(35 + param1, 358);
+                AppletPopupFrameState.field_l[2].draw(35 + param1, 358);
               } else {
                 if (this.field_o <= 2) {
                   if (this.field_o > 0) {
-                    ve.field_l[3].draw(param1 + 35, 358);
+                    AppletPopupFrameState.field_l[3].draw(param1 + 35, 358);
                   } else {
-                    ve.field_l[4].draw(param1 + 35, 358);
+                    AppletPopupFrameState.field_l[4].draw(param1 + 35, 358);
                   }
                 } else {
-                  ve.field_l[3].draw(35 + param1, 358);
+                  AppletPopupFrameState.field_l[3].draw(35 + param1, 358);
                 }
               }
             } else {
-              ve.field_l[1].draw(35 + param1, 358);
+              AppletPopupFrameState.field_l[1].draw(35 + param1, 358);
             }
           }
           this.field_o = this.field_o - 1;
@@ -199,22 +199,22 @@ final class FridgeScreen {
             if (4 <= this.field_o) {
               if (this.field_o >= 6) {
                 if (this.field_o < 8) {
-                  ve.field_l[0].draw(param1 + 35, 358);
+                  AppletPopupFrameState.field_l[0].draw(param1 + 35, 358);
                 } else {
                   if (10 <= this.field_o) {
-                    ve.field_l[0].draw(param1 + 35, 358);
+                    AppletPopupFrameState.field_l[0].draw(param1 + 35, 358);
                   } else {
-                    ve.field_l[1].draw(param1 + 35, 358);
+                    AppletPopupFrameState.field_l[1].draw(param1 + 35, 358);
                   }
                 }
               } else {
-                ve.field_l[1].draw(35 + param1, 358);
+                AppletPopupFrameState.field_l[1].draw(35 + param1, 358);
               }
             } else {
-              ve.field_l[2].draw(param1 + 35, 358);
+              AppletPopupFrameState.field_l[2].draw(param1 + 35, 358);
             }
           } else {
-            ve.field_l[3].draw(param1 + 35, 358);
+            AppletPopupFrameState.field_l[3].draw(param1 + 35, 358);
           }
           this.field_o = this.field_o + 1;
           if (this.field_o > 10) {
@@ -231,7 +231,7 @@ final class FridgeScreen {
         for (var4_int = 0; var4_int < 6; var4_int++) {
           for (var5 = 0; var5 < 10; var5++) {
             if (this.field_i[var4_int][var5].field_f != null) {
-              this.field_i[var4_int][var5].field_f.a(false, param1);
+              this.field_i[var4_int][var5].field_f.drawFoodItem(false, param1);
             }
           }
         }
@@ -494,7 +494,7 @@ final class FridgeScreen {
               if (this.field_i[var3][var4].field_f.field_g) {
                 this.field_i[var3][var4].field_f.field_a = false;
               } else {
-                this.field_i[var3][var4].field_f.b(24981);
+                this.field_i[var3][var4].field_f.advanceFoodSpoilage(24981);
                 if (this.field_i[var3][var4].field_f.field_b <= 12 &&
                   this.field_i[var3][var4].field_f.field_a && (this.field_m.countWithOffset(0) < 7 &&
                   this.field_j != null ||
@@ -627,7 +627,7 @@ final class FridgeScreen {
         int var5 = 0;
         int var3_int = 0;
         int var4 = 0;
-        it var5_ref_it = null;
+        FridgeFoodItem var5_ref_it = null;
         CreatureProfile var6 = null;
         int var7 = 0;
         RuntimeException stackIn_18_0 = null;
@@ -642,12 +642,12 @@ final class FridgeScreen {
         try {
           for (var3_int = 0; 6 > var3_int; var3_int++) {
             for (var4 = 0; var4 < 10; var4++) {
-              this.field_i[var3_int][var4] = new wda(param1);
+              this.field_i[var3_int][var4] = new FridgeGridCell(param1);
             }
           }
           var3_intLifetime1 = param1.readUnsignedByte(16711935);
           for (var4Lifetime1 = 0; var3_intLifetime1 > var4Lifetime1; var4Lifetime1++) {
-            var5_ref_it = new it(param1);
+            var5_ref_it = new FridgeFoodItem(param1);
             this.field_i[var5_ref_it.field_h][var5_ref_it.field_m].field_f = var5_ref_it;
           }
           var4Lifetime2 = param1.readUnsignedByte(16711935);
@@ -789,7 +789,7 @@ final class FridgeScreen {
           while (6 > var3_int) {
             for (var4 = 0; var4 < 10; var4++) {
               if (this.field_i[var3_int][var4].field_f != null) {
-                this.field_i[var3_int][var4].field_f.a((byte) -51);
+                this.field_i[var3_int][var4].field_f.randomizeMouldPattern((byte) -51);
               }
             }
             var3_int++;
@@ -827,7 +827,7 @@ final class FridgeScreen {
     final boolean tryPlaceFoodInFridge(byte param0, int param1, int param2, int param3) {
         int var5;
         int var6;
-        it var7;
+        FridgeFoodItem var7;
         int var8;
         FridgeInterface var9;
         var8 = BachelorFridge.field_y;
@@ -853,7 +853,7 @@ final class FridgeScreen {
               var6++;
             }
           }
-          var7 = new it(var5, var6, param3);
+          var7 = new FridgeFoodItem(var5, var6, param3);
           if (param0 != -89) {
             var9 = (FridgeInterface) null;
             this.initializeFridgeInterface(true, (FridgeInterface) null);

@@ -4,7 +4,7 @@
 class SpecialOrder extends CreatureOrder {
     private boolean field_m;
     static String field_l;
-    static pna field_o;
+    static LobbyActionMenu field_o;
     CreatureRef field_j;
     int field_k;
     int field_i;

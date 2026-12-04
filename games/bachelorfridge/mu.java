@@ -87,7 +87,7 @@ final class mu {
         this.field_f[14] = this.field_f[14] + 1;
         this.field_f[30] = this.field_f[30] + 1;
         this.field_f[21] = this.field_f[21] + 1;
-        this.field_e.field_i[2][3].field_f = new it(2, 3, 0);
+        this.field_e.field_i[2][3].field_f = new FridgeFoodItem(2, 3, 0);
         this.field_g = 0;
     }
 

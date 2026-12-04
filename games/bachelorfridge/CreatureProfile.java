@@ -208,7 +208,7 @@ class CreatureProfile extends IntrusiveNode {
           var3 = (BasicMoveDefinition) (param0);
           stackIn_8_0 = (var3.c(27863)) ? 3 : 2;
           var4 = stackIn_8_0;
-          stackIn_9_0 = it.field_c[this.field_k[var4]] / 100.0;
+          stackIn_9_0 = FridgeFoodItem.field_c[this.field_k[var4]] / 100.0;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

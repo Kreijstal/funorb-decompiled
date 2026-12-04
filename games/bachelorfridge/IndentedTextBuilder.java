@@ -8,13 +8,13 @@ final class IndentedTextBuilder {
     private int field_b;
     private boolean field_a;
 
-    private final void a(int param0) {
+    private final void appendNewline(int param0) {
         StringBuilder discarded$0 = this.field_c.append('\n');
         this.field_a = true;
         int var2 = -40 / ((param0 - 26) / 54);
     }
 
-    private final void b(int param0) {
+    private final void appendIndentation(int param0) {
         int var2 = 0;
         StringBuilder discarded$0 = null;
         int var3 = BachelorFridge.field_y;
@@ -29,27 +29,27 @@ final class IndentedTextBuilder {
         this.field_a = false;
     }
 
-    final void a(int param0, int param1) {
+    final void adjustIndentation(int param0, int param1) {
         int var3 = -60 % ((param0 - 41) / 56);
         if (!this.field_a) {
-          this.a(121);
+          this.appendNewline(121);
         }
         this.field_b = this.field_b + param1;
     }
 
-    final void a(Object param0, int param1) {
+    final void appendLine(Object param0, int param1) {
         if (param1 != 4819) {
           return;
         }
         try {
-          this.a(true, param0);
-          this.a(83);
+          this.appendText(true, param0);
+          this.appendNewline(83);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "rha.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final String a(byte param0) {
+    final String getText(byte param0) {
         if (param0 > -28) {
           field_d = (String) null;
           return this.field_c.toString();
@@ -158,14 +158,14 @@ final class IndentedTextBuilder {
         }
     }
 
-    private final void a(boolean param0, Object param1) {
+    private final void appendText(boolean param0, Object param1) {
         StringBuilder discarded$0 = null;
         try {
           if (!param0) {
             this.field_c = (StringBuilder) null;
           }
           if (this.field_a) {
-            this.b(101);
+            this.appendIndentation(101);
           }
           discarded$0 = this.field_c.append(param1.toString());
         } catch (RuntimeException runtimeException) {
@@ -179,7 +179,7 @@ final class IndentedTextBuilder {
         int var1 = -18 % ((40 - param0) / 37);
     }
 
-    final static void a(CreatureProfile param0, PacketBuffer param1, byte param2) {
+    final static void writeGameOptionEntry(CreatureProfile param0, PacketBuffer param1, byte param2) {
         if (param2 >= -61) {
           field_e = (Sprite[][]) null;
         }

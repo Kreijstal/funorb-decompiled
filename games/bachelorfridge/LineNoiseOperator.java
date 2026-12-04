@@ -75,21 +75,21 @@ final class LineNoiseOperator extends TextureOperator {
             var31 = var22;
             var22Lifetime2 = var13;
             var12 = MonochromeRowCache.field_e;
-            var11.field_a.a((byte) 62, var12, var13, 11);
+            var11.field_a.addIconAction((byte) 62, var12, var13, 11);
             var14 = NetworkGameClient.field_u;
             var16 = ClientException.field_b[1];
             var22Lifetime3 = var16;
             var31Lifetime3 = var22Lifetime3;
             var22Lifetime4 = var16;
             var15 = hw.field_wb;
-            var14.field_a.a((byte) 119, var15, var16, 12);
+            var14.field_a.addIconAction((byte) 119, var15, var16, 12);
             var17 = NetworkGameClient.field_u;
             var19 = ClientException.field_b[2];
             var22Lifetime5 = var19;
             var31Lifetime4 = var22Lifetime5;
             var22Lifetime6 = var19;
             var18 = BirthDateChatEnableForm.field_D;
-            var17.field_a.a((byte) 31, var18, var19, 13);
+            var17.field_a.addIconAction((byte) 31, var18, var19, 13);
           }
           if (param0 == 1) {
             var20 = NetworkGameClient.field_u;
@@ -97,40 +97,40 @@ final class LineNoiseOperator extends TextureOperator {
             var31Lifetime1 = var22Lifetime1;
             var31Lifetime1Lifetime1 = var22Lifetime1;
             var21 = IntrusiveDeque.field_f;
-            var20.field_a.a((byte) 118, var21, var22Lifetime1, 11);
+            var20.field_a.addIconAction((byte) 118, var21, var22Lifetime1, 11);
             var23 = NetworkGameClient.field_u;
             var25 = ClientException.field_b[1];
             var31Lifetime1Lifetime2 = var25;
             var31Lifetime1Lifetime3 = var25;
             var24 = mn.field_n;
-            var23.field_a.a((byte) 116, var24, var25, 12);
+            var23.field_a.addIconAction((byte) 116, var24, var25, 12);
             var26 = NetworkGameClient.field_u;
             var28 = ClientException.field_b[2];
             var31Lifetime1Lifetime4 = var28;
             var31Lifetime1Lifetime5 = var28;
             var27 = GasCloudAnimation.field_B;
-            var26.field_a.a((byte) 49, var27, var28, 13);
+            var26.field_a.addIconAction((byte) 49, var27, var28, 13);
           }
           if (param0 == 2) {
             var29 = NetworkGameClient.field_u;
             var31Lifetime2 = ClientException.field_b[0];
             var30 = DateInputWidget.field_H;
-            var29.field_a.a((byte) 69, var30, var31Lifetime2, 11);
+            var29.field_a.addIconAction((byte) 69, var30, var31Lifetime2, 11);
             var32 = NetworkGameClient.field_u;
             var34 = ClientException.field_b[1];
             var33 = AttackUpAllEvent.field_t;
-            var32.field_a.a((byte) 59, var33, var34, 12);
+            var32.field_a.addIconAction((byte) 59, var33, var34, 12);
             var35 = NetworkGameClient.field_u;
             var37 = ClientException.field_b[2];
             var36 = ho.field_f;
-            var35.field_a.a((byte) 122, var36, var37, 13);
+            var35.field_a.addIconAction((byte) 122, var36, var37, 13);
           }
           var38 = NetworkGameClient.field_u;
           var4 = param1.field_D;
           var5 = param1.field_M;
           var6 = param1.field_sb;
           var7 = param1.field_p;
-          var38.field_a.a(var6, false, var4, var7, var5);
+          var38.field_a.layoutActionMenu(var6, false, var4, var7, var5);
           if (param2 != 124) {
             field_p = (String) null;
           }
@@ -471,8 +471,8 @@ final class LineNoiseOperator extends TextureOperator {
               }
               for (var23 = var9; var23 < var11; var23++) {
                 var24 = 1024 + var21 + var20 * (var23 - var9);
-                var25 = wp.field_r & var23;
-                var26 = var16Lifetime2 & it.field_r;
+                var25 = DetonateTimedTileChange.field_r & var23;
+                var26 = var16Lifetime2 & FridgeFoodItem.field_r;
                 if (var15 != 0) {
                   var32[var26][var25] = var24;
                 } else {

@@ -149,7 +149,7 @@ final class ColorGradientOperator extends TextureOperator {
         boolean stackIn_22_2 = false;
         IncomingAnimation.f(199);
         if (QuickChatPhraseArchive.field_a >= 0) {
-          ArenaBasicsTutorialLesson.field_m.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(QuickChatPhraseArchive.field_a)}, RageSpecial.field_q);
+          ArenaBasicsTutorialLesson.field_m.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{Integer.toString(QuickChatPhraseArchive.field_a)}, RageSpecial.field_q);
         } else {
           ArenaBasicsTutorialLesson.field_m.field_Z = null;
         }

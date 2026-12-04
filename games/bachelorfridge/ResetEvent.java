@@ -82,7 +82,7 @@ final class ResetEvent extends SpecialEvent {
             param3 == param9 &&
             param6 == param2 &&
             param5 == param8) {
-            pna.drawClippedLine(param8, param4, 0, param6, param0, param3);
+            LobbyActionMenu.drawClippedLine(param8, param4, 0, param6, param0, param3);
           } else {
             var10_int = param0;
             var11 = param3;
@@ -109,7 +109,7 @@ final class ResetEvent extends SpecialEvent {
               var32 = var23 * var24;
               var33 = (var29 + (var27 + var31) >> 12) + param0;
               var34 = param3 + (var28 + (var30 + var32) >> 12);
-              pna.drawClippedLine(var34, param4, 0, var33, var10_int, var11);
+              LobbyActionMenu.drawClippedLine(var34, param4, 0, var33, var10_int, var11);
               var11 = var34;
               var10_int = var33;
             }

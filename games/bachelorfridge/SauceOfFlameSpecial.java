@@ -97,7 +97,7 @@ final class SauceOfFlameSpecial extends SpecialOrder {
         String var2 = null;
         String var3 = null;
         long var4 = 0L;
-        wn.field_p = true;
+        CreatureStatusCallout.field_p = true;
         if (param1 < 77) {
           return;
         }

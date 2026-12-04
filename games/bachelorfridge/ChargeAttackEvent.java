@@ -186,9 +186,9 @@ final class ChargeAttackEvent extends AttackEvent {
     }
 
     final static void a(ResourceArchive param0, int param1) {
-        lr incrementValue$0 = null;
+        ArenaBoardLayout incrementValue$0 = null;
         int incrementValue$1 = 0;
-        lr stackIn_9_0 = null;
+        ArenaBoardLayout stackIn_9_0 = null;
         boolean stackIn_10_1 = false;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
@@ -213,14 +213,14 @@ final class ChargeAttackEvent extends AttackEvent {
           }
           var3 = new ika(param0.getFileByName((byte) 123, "", "manifest"));
           BananarangEvent.field_u = var3.field_c;
-          StatusEffectInfo.field_g = new lr[BananarangEvent.field_u];
+          StatusEffectInfo.field_g = new ArenaBoardLayout[BananarangEvent.field_u];
           var4 = 0;
           var5 = (ManifestFileEntry) (var3.field_b.beginForward((byte) 90));
           while (var5 != null) {
             var6 = var5.field_g;
             var7 = var5.field_f ? 1 : 0;
             var14 = param0.getFile(-102, var2_int, var6);
-            StatusEffectInfo.field_g[var4] = new lr(new PacketBuffer(var14));
+            StatusEffectInfo.field_g[var4] = new ArenaBoardLayout(new PacketBuffer(var14));
             if (var7 != 0) {
             }
             stackIn_9_0 = StatusEffectInfo.field_g[var4];

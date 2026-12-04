@@ -193,7 +193,7 @@ final class NoEffectSpecialEvent extends SpecialEvent {
           if (param3) {
             return true;
           }
-          lga.a(var6, true);
+          FridgeRoutePlanner.a(var6, true);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

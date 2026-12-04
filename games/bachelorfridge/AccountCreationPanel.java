@@ -200,7 +200,7 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
         cm dupTemp$1 = new cm(10000536);
         this.field_F.renderer = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_G.renderer = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = lga.substituteIndexedPlaceholders(true, new String[]{this.getLinkOpenMarkup(-81), this.getLinkCloseMarkup((byte) 125)}, ZombiesAnimation.field_x);
+        String var2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{this.getLinkOpenMarkup(-81), this.getLinkCloseMarkup((byte) 125)}, ZombiesAnimation.field_x);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(var3, 170, ua.field_a, this.field_I, 120);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(this.field_K, "", var3, 20, 170, (byte) -14, rm.field_b));

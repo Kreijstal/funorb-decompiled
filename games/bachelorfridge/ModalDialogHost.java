@@ -19,12 +19,12 @@ final class ModalDialogHost extends WidgetWrapper {
           return (ModalDialog) null;
         }
         var2 = new IntrusiveDequeCursor(this.field_D);
-        var3 = (ModalDialog) (var2.b((byte) 90));
+        var3 = (ModalDialog) (var2.beginForward((byte) 90));
         while (var3 != null) {
           if (var3.field_C) {
             return var3;
           }
-          var3 = (ModalDialog) (var2.a((byte) 0));
+          var3 = (ModalDialog) (var2.nextForward((byte) 0));
         }
         return null;
     }
@@ -32,12 +32,12 @@ final class ModalDialogHost extends WidgetWrapper {
     final void advanceDialogs(int param0) {
         int var4 = BachelorFridge.field_y;
         IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_D);
-        ModalDialog var3 = (ModalDialog) (var2.b((byte) 44));
+        ModalDialog var3 = (ModalDialog) (var2.beginForward((byte) 44));
         while (var3 != null) {
           if (var3.advanceDialogAnimation(param0 ^ -68)) {
             var3.unlink(false);
           }
-          var3 = (ModalDialog) (var2.a((byte) 0));
+          var3 = (ModalDialog) (var2.nextForward((byte) 0));
         }
         this.child = (UiWidget) ((Object) this.getTopOpenDialog(param0));
     }
@@ -58,12 +58,12 @@ final class ModalDialogHost extends WidgetWrapper {
           ModalDialogHost.releaseStatics((byte) -80);
         }
         var2 = new IntrusiveDequeCursor(this.field_D);
-        var3 = (ModalDialog) (var2.b((byte) 107));
+        var3 = (ModalDialog) (var2.beginForward((byte) 107));
         while (var3 != null) {
           if (var3.field_C) {
             return var3.getFocusedChild(-102);
           }
-          var3 = (ModalDialog) (var2.a((byte) 0));
+          var3 = (ModalDialog) (var2.nextForward((byte) 0));
         }
         return null;
     }
@@ -75,10 +75,10 @@ final class ModalDialogHost extends WidgetWrapper {
           this.renderer.paintWidget(param3, (UiWidget) (this), 32679, param1, true);
         }
         IntrusiveDequeCursor var6 = new IntrusiveDequeCursor(this.field_D);
-        UiWidget var7 = (UiWidget) (var6.c((byte) 126));
+        UiWidget var7 = (UiWidget) (var6.beginBackward((byte) 126));
         while (var7 != null) {
           var7.draw((byte) -127, this.y + param1, param2, param3 + this.x);
-          var7 = (UiWidget) (var6.d((byte) -124));
+          var7 = (UiWidget) (var6.nextBackward((byte) -124));
         }
     }
 
@@ -88,10 +88,10 @@ final class ModalDialogHost extends WidgetWrapper {
           return;
         }
         IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_D);
-        ModalDialog var3 = (ModalDialog) (var2.b((byte) -112));
+        ModalDialog var3 = (ModalDialog) (var2.beginForward((byte) -112));
         while (var3 != null) {
           var3.field_C = false;
-          var3 = (ModalDialog) (var2.a((byte) 0));
+          var3 = (ModalDialog) (var2.nextForward((byte) 0));
         }
         this.child = null;
     }
@@ -102,12 +102,12 @@ final class ModalDialogHost extends WidgetWrapper {
         if (param0 <= 126) {
           this.field_D = (IntrusiveDeque) null;
         }
-        ModalDialog var3 = (ModalDialog) (var2.b((byte) 69));
+        ModalDialog var3 = (ModalDialog) (var2.beginForward((byte) 69));
         while (var3 != null) {
           if (var3.snapDialogAnimation(-116)) {
             var3.unlink(false);
           }
-          var3 = (ModalDialog) (var2.a((byte) 0));
+          var3 = (ModalDialog) (var2.nextForward((byte) 0));
         }
     }
 

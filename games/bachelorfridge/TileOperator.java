@@ -130,7 +130,7 @@ final class TileOperator extends TextureOperator {
             field_k = (String) null;
           }
           var2_int = StandardContentDialog.field_fb.position;
-          IndentedTextBuilder.a(param0.field_g, StandardContentDialog.field_fb, (byte) -107);
+          IndentedTextBuilder.writeGameOptionEntry(param0.field_g, StandardContentDialog.field_fb, (byte) -107);
           StandardContentDialog.field_fb.writeLengthShort((byte) -88, StandardContentDialog.field_fb.position - var2_int);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ag.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

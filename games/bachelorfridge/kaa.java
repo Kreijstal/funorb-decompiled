@@ -70,7 +70,7 @@ final class kaa extends pu {
           for (var2_int = 0; param0.length() > var2_int; var2_int++) {
             var3 = param0.charAt(var2_int);
             if (!ml.a(-130697146, (char) var3) &&
-              !ula.isAsciiDigit((char) var3, 48)) {
+              !MiniCreatureStatsPanel.isAsciiDigit((char) var3, 48)) {
               return true;
             }
           }

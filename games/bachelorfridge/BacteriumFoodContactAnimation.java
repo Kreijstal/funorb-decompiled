@@ -201,7 +201,7 @@ final class BacteriumFoodContactAnimation extends BacteriumAnimation {
         }
     }
 
-    BacteriumFoodContactAnimation(FridgeCreature param0, it param1) {
+    BacteriumFoodContactAnimation(FridgeCreature param0, FridgeFoodItem param1) {
         try {
           this.field_f = param0;
         } catch (RuntimeException runtimeException) {

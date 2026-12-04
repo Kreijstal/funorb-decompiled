@@ -11,7 +11,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
           return true;
         }
         if (null != HslAdjustOperator.field_n &&
-          HslAdjustOperator.field_n.f((byte) -116)) {
+          HslAdjustOperator.field_n.cancelOnEscape((byte) -116)) {
           HslAdjustOperator.field_n = null;
           di.c(96);
           return true;
@@ -188,11 +188,11 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
               SleepEvent.a(-1, (int[]) null, 0L, var7.field_xb, var7.field_Cb, -1, -113, RageAnimation.field_w.field_xb, var7);
               var17 = NetworkGameClient.field_u;
               var14_ref_String = SleepEvent.field_r;
-              var17.field_a.a(var14_ref_String, true, 7);
+              var17.field_a.addTextAction(var14_ref_String, true, 7);
               var18 = NetworkGameClient.field_u;
               var14 = PointerXState.field_a;
               var15 = QuickChatCategoryDefinition.field_r;
-              var18.field_a.a(0, false, var14, 0, var15);
+              var18.field_a.layoutActionMenu(0, false, var14, 0, var15);
             }
             var6 = var7;
             var7 = (nea) (var4.nextForward(0));

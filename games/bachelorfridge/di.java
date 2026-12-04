@@ -47,7 +47,7 @@ final class di extends pu {
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (nea) (HomingMissileSpecial.field_s.a((long)var2.hashCode(), (byte) -87));
+          var3 = (nea) (HomingMissileSpecial.field_s.findFirstByKey((long)var2.hashCode(), (byte) -87));
           while (true) {
             if (var3 == null) {
               if (param1 < -110) {
@@ -63,7 +63,7 @@ final class di extends pu {
               var4 = var3.field_xb;
             }
             if (!var4.equals(var2)) {
-              var3 = (nea) (HomingMissileSpecial.field_s.a((byte) -31));
+              var3 = (nea) (HomingMissileSpecial.field_s.findNextWithSameKey((byte) -31));
               continue;
             }
             break;

@@ -68,7 +68,7 @@ final class TargetedAttackEvent extends AttackEvent {
         int var6_intLifetime6;
         try {
           System.gc();
-          ula.field_h = FullHealEvent.loadFirstColorSpriteByName("mini_stat_bg", param1, "basic", (byte) -35);
+          MiniCreatureStatsPanel.field_h = FullHealEvent.loadFirstColorSpriteByName("mini_stat_bg", param1, "basic", (byte) -35);
           MassPoisonSpecial.field_s = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, -93, "stats_tabs");
           FullHealEvent.loadFirstColorSpriteByName("splat_stat", param1, "basic", (byte) 105);
           DreamsEvent.field_r = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "stars");
@@ -92,11 +92,11 @@ final class TargetedAttackEvent extends AttackEvent {
           TextureEllipse.field_j.bindAsRenderTarget();
           AccountRequestField.field_b[2].drawHalfSize(0, 0);
           ProgressDialog.field_U.setAsRasterTarget((byte) -45);
-          ve.field_m = new Sprite[4][];
-          ve.field_m[0] = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_hp");
-          ve.field_m[1] = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_speed");
-          ve.field_m[2] = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_attack");
-          ve.field_m[3] = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_special");
+          AppletPopupFrameState.field_m = new Sprite[4][];
+          AppletPopupFrameState.field_m[0] = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_hp");
+          AppletPopupFrameState.field_m[1] = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_speed");
+          AppletPopupFrameState.field_m[2] = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_attack");
+          AppletPopupFrameState.field_m[3] = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_special");
           ResizableModalDialog.field_M = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "status_icons");
           DefaultWidgetRenderer.field_h = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "doughnut", param1)[0];
           var10 = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "special_tiles_ones", param1);
@@ -117,7 +117,7 @@ final class TargetedAttackEvent extends AttackEvent {
           cba.field_c = new IndexedSprite[]{var10[23], var10[24], var10[25]};
           iw.field_b = new IndexedSprite[]{var10[26], var10[27], var10[28]};
           sv.field_c = var10[29];
-          it.field_i = var10[32];
+          FridgeFoodItem.field_i = var10[32];
           MusicPatch.field_g = new IndexedSprite[][]{new IndexedSprite[]{var10[34], var10[35]}, new IndexedSprite[]{var10[36], var10[37]}, new IndexedSprite[]{var10[38], var10[39]}};
           FreezerAssetLoader.field_l = var10[33];
           rw.field_a = var10[31];
@@ -151,7 +151,7 @@ final class TargetedAttackEvent extends AttackEvent {
           QuickChatParameterType.field_b = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "cat_head");
           PacketBuffer.field_f = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "cat_eyes");
           IterableDualLinkDeque.field_d = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "cat_paw", param1);
-          vi.field_f = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "cat_leg");
+          FixedCapacityNodeCache.field_f = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "cat_leg");
           var4 = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "fish", param1);
           SauceOfFlameAnimation.field_v = new IndexedSprite[3][3];
           if (!param0) {
@@ -200,7 +200,7 @@ final class TargetedAttackEvent extends AttackEvent {
             GasCloudEvent.a((byte) -92, BacteriumFoodContactAnimation.field_j[var6_intLifetime6]);
           }
           sia.field_g = FullHealEvent.loadFirstColorSpriteByName("hp_meter", param1, "basic", (byte) -11);
-          lga.field_k = FullHealEvent.loadFirstColorSpriteByName("status_frame", param1, "basic", (byte) 64);
+          FridgeRoutePlanner.field_k = FullHealEvent.loadFirstColorSpriteByName("status_frame", param1, "basic", (byte) 64);
           ShieldAnimation.field_v = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, -64, "char_select_bg");
           StickyAnimation.field_x = FullHealEvent.loadFirstColorSpriteByName("selected_dot", param1, "basic", (byte) 110);
           SnowAnimation.field_y = FullHealEvent.loadFirstColorSpriteByName("creatureviewer_button", param1, "basic", (byte) 103);

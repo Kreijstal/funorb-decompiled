@@ -14,7 +14,7 @@ final class DropTargetWidgetContainer extends WidgetWrapper {
           FullscreenFocusCanvas.a(param2, 112);
           MembershipBenefitsArchiveState.a(param2, param3);
           MonochromeRowCache.c(-95);
-          uw.e(65536);
+          NoisePermutationCacheEntry.e(65536);
           WhirlpoolDigest.field_d = 0 - CreatureHitFlashAnimation.field_l;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "re.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');

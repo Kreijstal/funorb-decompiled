@@ -59,7 +59,7 @@ class BattleScreenBase {
           bia.field_g = param6.children;
           bia.field_g.clear(param3 + 92);
           CachedRasterTextureProvider.field_i = new DualLinkNodeHashTable(param1);
-          wda.field_a = 0L;
+          FridgeGridCell.field_a = 0L;
           DiveBomberAnimation.field_x = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -113,7 +113,7 @@ final class BoxBlurOperator extends TextureOperator {
           var30 = var38;
           var8 = var30;
           for (var9_int = param1 - this.field_n; this.field_n + param1 >= var9_int; var9_int++) {
-            var46 = this.getInputColorRow((byte) -59, 0, var9_int & it.field_r);
+            var46 = this.getInputColorRow((byte) -59, 0, var9_int & FridgeFoodItem.field_r);
             var50 = new int[3][AccountRequestField.field_d];
             var12 = 0;
             var13 = 0;
@@ -122,7 +122,7 @@ final class BoxBlurOperator extends TextureOperator {
             var48 = var46[1];
             var47 = var46[2];
             for (var18_int = -this.field_k; this.field_k >= var18_int; var18_int++) {
-              var19_int = var18_int & wp.field_r;
+              var19_int = var18_int & DetonateTimedTileChange.field_r;
               var14 = var14 + var47[var19_int];
               var13 = var13 + var48[var19_int];
               var12 = var12 + var49[var19_int];
@@ -135,12 +135,12 @@ final class BoxBlurOperator extends TextureOperator {
               var18[var21] = var7 * var12 >> 16;
               var19[var21] = var7 * var13 >> 16;
               var20[var21] = var14 * var7 >> 16;
-              var22 = -this.field_k + var21 & wp.field_r;
+              var22 = -this.field_k + var21 & DetonateTimedTileChange.field_r;
               var13 = var13 - var48[var22];
               var21++;
               var14 = var14 - var47[var22];
               var12 = var12 - var49[var22];
-              var22Lifetime1 = var21 + this.field_k & wp.field_r;
+              var22Lifetime1 = var21 + this.field_k & DetonateTimedTileChange.field_r;
               var13 = var13 + var48[var22Lifetime1];
               var14 = var14 + var47[var22Lifetime1];
               var12 = var12 + var49[var22Lifetime1];
@@ -298,21 +298,21 @@ final class BoxBlurOperator extends TextureOperator {
           var17 = var19;
           var8 = var17;
           for (var9 = param0 - this.field_n; var9 <= param0 + this.field_n; var9++) {
-            var10_ref_int__ = this.getInputMonochromeRow(0, it.field_r & var9, (byte) 107);
+            var10_ref_int__ = this.getInputMonochromeRow(0, FridgeFoodItem.field_r & var9, (byte) 107);
             var18 = new int[AccountRequestField.field_d];
             var16 = var18;
             var11_ref_int__ = var16;
             var12 = 0;
             for (var13 = -this.field_k; this.field_k >= var13; var13++) {
-              var12 = var12 + var10_ref_int__[var13 & wp.field_r];
+              var12 = var12 + var10_ref_int__[var13 & DetonateTimedTileChange.field_r];
             }
             var15 = 0;
             var13Lifetime1 = var15;
             while (var15 < AccountRequestField.field_d) {
               var11_ref_int__[var15] = var7 * var12 >> 16;
-              var12 = var12 - var10_ref_int__[-this.field_k + var15 & wp.field_r];
+              var12 = var12 - var10_ref_int__[-this.field_k + var15 & DetonateTimedTileChange.field_r];
               var15++;
-              var12 = var12 + var10_ref_int__[wp.field_r & var15 + this.field_k];
+              var12 = var12 + var10_ref_int__[DetonateTimedTileChange.field_r & var15 + this.field_k];
             }
             var8[-param0 + this.field_n + var9] = var18;
           }

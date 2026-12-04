@@ -38,7 +38,7 @@ final class TextureLine extends TextureShape {
         int var5 = this.field_l * param0 >> 12;
         int var6 = param2 * this.field_h >> 12;
         int var7 = param2 * this.field_m >> 12;
-        pna.drawClippedLine(var7, this.field_f, param1 ^ param1, var5, var4, var6);
+        LobbyActionMenu.drawClippedLine(var7, this.field_f, param1 ^ param1, var5, var4, var6);
     }
 
     public static void a(int param0) {

@@ -79,7 +79,7 @@ final class DisableAnimation extends EventAnimation {
             var6 = (String) null;
             DisableAnimation.a((byte) -52, (String) null);
           }
-          var3 = (nea) (wja.field_m.a((long)var2.hashCode(), (byte) -87));
+          var3 = (nea) (wja.field_m.findFirstByKey((long)var2.hashCode(), (byte) -87));
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_xb);
             var4 = HomingMissileSpecial.a(0, var8);
@@ -87,7 +87,7 @@ final class DisableAnimation extends EventAnimation {
               stackIn_19_0 = var3;
               return stackIn_19_0;
             }
-            var3 = (nea) (wja.field_m.a((byte) -31));
+            var3 = (nea) (wja.field_m.findNextWithSameKey((byte) -31));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

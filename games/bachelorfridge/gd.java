@@ -6,7 +6,7 @@ import java.util.*;
 final class gd extends pu {
     static Calendar field_o;
     static int field_m;
-    static gna[][] field_n;
+    static LobbyOptionWidget[][] field_n;
     static volatile long field_l;
 
     final static int a(int param0, boolean param1, int param2) {
@@ -36,7 +36,7 @@ final class gd extends pu {
     }
 
     public static void resetStaticState(byte param0) {
-        field_n = (gna[][]) null;
+        field_n = (LobbyOptionWidget[][]) null;
         field_o = null;
         if (param0 != -49) {
           field_m = 109;

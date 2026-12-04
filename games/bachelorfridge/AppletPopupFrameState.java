@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ve extends pu {
+final class AppletPopupFrameState extends pu {
     static java.awt.Frame field_n;
     static Sprite[][] field_m;
     static Sprite[] field_l;
@@ -14,7 +14,7 @@ final class ve extends pu {
           field_l = null;
           return;
         }
-        ve.clearStaticReferences((byte) 107);
+        AppletPopupFrameState.clearStaticReferences((byte) 107);
         field_m = (Sprite[][]) null;
         field_n = null;
         field_l = null;

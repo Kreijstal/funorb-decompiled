@@ -26,7 +26,7 @@ final class DirectionalCreatureParticleTrail extends CreatureOverlayEffect {
         if (param1 != 25415) {
           return;
         }
-        lr.a(65280, param2, 100, this.field_n, param1 + 265923678, param0);
+        ArenaBoardLayout.a(65280, param2, 100, this.field_n, param1 + 265923678, param0);
     }
 
     final boolean advanceCreatureOverlay(int param0) {
@@ -157,7 +157,7 @@ final class DirectionalCreatureParticleTrail extends CreatureOverlayEffect {
               var4_ref = "[" + FlyEvent.field_r + "] ";
             }
             if (1 == param0.field_p) {
-              var4_ref = "[" + lga.substituteIndexedPlaceholders(true, new String[]{param0.field_k}, HomingMissileSpecial.field_r) + "] ";
+              var4_ref = "[" + FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param0.field_k}, HomingMissileSpecial.field_r) + "] ";
             }
             if (4 == param0.field_p &&
               QuickChatCategoryDefinition.field_n != null) {
@@ -173,9 +173,9 @@ final class DirectionalCreatureParticleTrail extends CreatureOverlayEffect {
             if (!param0.field_i) {
               if (param0.field_m == 0 &&
                 param0.field_j == 0) {
-                var4_ref = lga.substituteIndexedPlaceholders(true, new String[]{(String) (var2)}, iia.field_q);
+                var4_ref = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{(String) (var2)}, iia.field_q);
               } else {
-                var4_ref = lga.substituteIndexedPlaceholders(true, new String[]{(String) (var2)}, ColorKeyOperator.field_n);
+                var4_ref = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{(String) (var2)}, ColorKeyOperator.field_n);
               }
             }
           }

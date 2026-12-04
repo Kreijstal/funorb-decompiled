@@ -371,7 +371,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gamelist_all_games");
                 if (null != var2) {
-                  vl.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  IceTrayTopSpriteState.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gamelist_status");
                 if (var2 != null) {
@@ -467,7 +467,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "send_qc_to_x");
                 if (var2 != null) {
-                  lga.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  FridgeRoutePlanner.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "send_pm");
                 if (var2 != null) {
@@ -735,7 +735,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "asking_to_join_xs_game");
                 if (var2 != null) {
-                  wn.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusCallout.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "who_can_join");
                 if (null != var2) {
@@ -2387,7 +2387,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "orbpoints_colon");
                 if (var2 != null) {
-                  vl.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  IceTrayTopSpriteState.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "orbcoins_colon");
                 if (null != var2) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lr extends IntrusiveNode {
+final class ArenaBoardLayout extends IntrusiveNode {
     int field_q;
     int[][] field_h;
     int field_f;
@@ -15,7 +15,7 @@ final class lr extends IntrusiveNode {
     private int field_l;
     static String[] field_k;
 
-    final int[][] b(int param0, int param1) {
+    final int[][] getBoardCoordinateSet(int param0, int param1) {
         if (param1 >= -1) {
           return (int[][]) null;
         }
@@ -88,7 +88,7 @@ final class lr extends IntrusiveNode {
           var6 = (lh) (param3.beginForward((byte) 90));
           if (param5 != -4) {
             var10 = (IntrusiveDeque) null;
-            lr.a(44, -29, -91, (IntrusiveDeque) null, 24, -68);
+            ArenaBoardLayout.a(44, -29, -91, (IntrusiveDeque) null, 24, -68);
           }
           var7 = 0;
           while (var6 != null) {
@@ -201,11 +201,11 @@ final class lr extends IntrusiveNode {
     public static void releaseStatics(int param0) {
         field_k = null;
         if (param0 != 34) {
-          lr.releaseStatics(54);
+          ArenaBoardLayout.releaseStatics(54);
         }
     }
 
-    lr(PacketBuffer param0) {
+    ArenaBoardLayout(PacketBuffer param0) {
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -275,7 +275,7 @@ final class lr extends IntrusiveNode {
         }
         if (param4 != -2581) {
           IntrusiveDeque var7 = (IntrusiveDeque) null;
-          lr.a(-128, -48, 46, (IntrusiveDeque) null, -89, (byte) 122);
+          ArenaBoardLayout.a(-128, -48, 46, (IntrusiveDeque) null, -89, (byte) 122);
         }
         if (param3 > this.field_n) {
           return false;

@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pna extends UiComponent {
+final class LobbyActionMenu extends UiComponent {
     private int field_vb;
     private int[] field_Hb;
     private UiComponent field_Fb;
     private int field_Ab;
-    private gna[] field_Gb;
+    private LobbyOptionWidget[] field_Gb;
     private int field_yb;
     private int field_Eb;
     private UiComponent field_Cb;
@@ -23,9 +23,9 @@ final class pna extends UiComponent {
         field_zb = null;
     }
 
-    final void a(String param0, boolean param1, int param2) {
+    final void addTextAction(String param0, boolean param1, int param2) {
         try {
-          this.field_Gb[this.field_yb] = new gna(0L, (UiComponent) null, (UiComponent) null, this.field_Cb, (Sprite) null, param0);
+          this.field_Gb[this.field_yb] = new LobbyOptionWidget(0L, (UiComponent) null, (UiComponent) null, this.field_Cb, (Sprite) null, param0);
           this.field_Gb[this.field_yb].field_A = this.field_Db;
           this.field_Gb[this.field_yb].field_qb = param1 ? true : false;
           this.field_Gb[this.field_yb].field_Y = 1;
@@ -112,9 +112,9 @@ final class pna extends UiComponent {
     }
 
     final static void a(Sprite[][] param0, int param1, ResourceArchive param2, int param3, String[] param4, byte[] param5, byte[] param6, String[][] param7, String[] param8, boolean param9, int param10, String[] param11, Sprite[][] param12, int[] param13, String[][] param14) {
-        gna[] array$0 = null;
-        gna[] array$1 = null;
-        gna[] array$2 = null;
+        LobbyOptionWidget[] array$0 = null;
+        LobbyOptionWidget[] array$1 = null;
+        LobbyOptionWidget[] array$2 = null;
         int var19 = 0;
         UiComponent stackIn_8_0;
         UiComponent stackIn_8_1;
@@ -207,7 +207,7 @@ final class pna extends UiComponent {
           ArenaBasicsTutorialLesson.field_m = new UiComponent(0L, qs.field_m);
           ArenaBasicsTutorialLesson.field_m.field_N = 1;
           mc.field_g = new UiComponent(0L, iw.field_a, pja.field_f.toUpperCase());
-          BoardTile.field_f = new UiComponent(0L, p.field_o, vl.field_b.toUpperCase());
+          BoardTile.field_f = new UiComponent(0L, p.field_o, IceTrayTopSpriteState.field_b.toUpperCase());
           nea.field_yb = new UiComponent(0L, SlowAllAnimation.field_v);
           MartyrDefeatAnimation.field_m = new UiComponent(0L, iia.field_m, MoveDefinition.field_e);
           nd.field_i = new UiComponent(0L, DisableAnimation.field_z, iia.field_n);
@@ -277,37 +277,37 @@ final class pna extends UiComponent {
           ArchiveNetworkClient.field_i = new UiComponent(0L, SlowAllAnimation.field_v);
           CreaturePoseEffect.field_j = new UiComponent(0L, rda.field_a, IterableDualLinkDeque.field_c.toUpperCase());
           LinkWidgetRenderer.field_b = new UiComponent[param3 + 4];
-          gd.field_n = new gna[4 + param3][];
+          gd.field_n = new LobbyOptionWidget[4 + param3][];
           LinkWidgetRenderer.field_b[0] = new UiComponent(0L, AchievementsMenu.field_n, BitPacketBuffer.field_k);
-          gd.field_n[0] = new gna[6];
+          gd.field_n[0] = new LobbyOptionWidget[6];
           for (var17_int = 0; var17_int < 5; var17_int++) {
-            gd.field_n[0][var17_int + 1] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, DirectionalCreatureParticleSweep.field_r[var17_int], QuickChatCategoryArchive.field_d[var17_int]);
+            gd.field_n[0][var17_int + 1] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, DirectionalCreatureParticleSweep.field_r[var17_int], QuickChatCategoryArchive.field_d[var17_int]);
           }
           if (ArchiveLoadingProgress.field_c.length >= 2) {
             LinkWidgetRenderer.field_b[1] = new UiComponent(0L, AchievementsMenu.field_n, gb.field_j);
-            array$0 = new gna[ArchiveLoadingProgress.field_c.length + 1];
+            array$0 = new LobbyOptionWidget[ArchiveLoadingProgress.field_c.length + 1];
             gd.field_n[1] = array$0;
-            gd.field_n[1][0] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
+            gd.field_n[1][0] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
             for (var17_intLifetime1 = 0; ArchiveLoadingProgress.field_c.length > var17_intLifetime1; var17_intLifetime1++) {
-              gd.field_n[1][1 + var17_intLifetime1] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, Integer.toString(ArchiveLoadingProgress.field_c[var17_intLifetime1]));
+              gd.field_n[1][1 + var17_intLifetime1] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, Integer.toString(ArchiveLoadingProgress.field_c[var17_intLifetime1]));
             }
           }
           LinkWidgetRenderer.field_b[2] = new UiComponent(0L, AchievementsMenu.field_n, SauceOfFlameSpecial.field_q);
-          gd.field_n[2] = new gna[]{new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j), new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, EffectBatch.field_k[0], MartyrDefeatAnimation.field_l), new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, EffectBatch.field_k[1], vj.field_l)};
+          gd.field_n[2] = new LobbyOptionWidget[]{new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j), new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, EffectBatch.field_k[0], MartyrDefeatAnimation.field_l), new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, EffectBatch.field_k[1], vj.field_l)};
           if (BattleSpriteParticle.field_u > 1) {
             LinkWidgetRenderer.field_b[3] = new UiComponent(0L, AchievementsMenu.field_n, MassPoisonAnimation.field_w);
-            array$1 = new gna[1 + BattleSpriteParticle.field_u];
+            array$1 = new LobbyOptionWidget[1 + BattleSpriteParticle.field_u];
             gd.field_n[3] = array$1;
-            gd.field_n[3][0] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
+            gd.field_n[3][0] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
             for (var17_intLifetime2 = 0; var17_intLifetime2 < BattleSpriteParticle.field_u; var17_intLifetime2++) {
-              gd.field_n[3][var17_intLifetime2 + 1] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, BattleParticle.field_f[var17_intLifetime2]);
+              gd.field_n[3][var17_intLifetime2 + 1] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, BattleParticle.field_f[var17_intLifetime2]);
             }
           }
           for (var17_intLifetime3 = 0; var17_intLifetime3 < param3; var17_intLifetime3++) {
             LinkWidgetRenderer.field_b[4 + var17_intLifetime3] = new UiComponent(0L, AchievementsMenu.field_n, kka.field_k[var17_intLifetime3]);
-            array$2 = new gna[1 + MissileLaunchTileReveal.bitwiseAnd(255, (int) CartoonExplosionAnimation.field_g[var17_intLifetime3])];
+            array$2 = new LobbyOptionWidget[1 + MissileLaunchTileReveal.bitwiseAnd(255, (int) CartoonExplosionAnimation.field_g[var17_intLifetime3])];
             gd.field_n[var17_intLifetime3 + 4] = array$2;
-            gd.field_n[4 + var17_intLifetime3][0] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
+            gd.field_n[4 + var17_intLifetime3][0] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
             for (var18 = 0; var18 < (CartoonExplosionAnimation.field_g[var17_intLifetime3] & 255); var18++) {
               if (IndentedTextBuilder.field_e == null) {
                 var19_ref = null;
@@ -327,7 +327,7 @@ final class pna extends UiComponent {
                   var20 = co.field_a[var17_intLifetime3][var18];
                 }
               }
-              gd.field_n[var17_intLifetime3 + 4][var18 + 1] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) (var19_ref), (String) (var20));
+              gd.field_n[var17_intLifetime3 + 4][var18 + 1] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) (var19_ref), (String) (var20));
             }
           }
           for (var17_intLifetime4 = 0; var17_intLifetime4 < param3 + 4; var17_intLifetime4++) {
@@ -446,15 +446,15 @@ final class pna extends UiComponent {
         }
     }
 
-    pna(pna param0) {
+    LobbyActionMenu(LobbyActionMenu param0) {
         this(param0, param0.field_Db, param0.field_Fb, param0.field_Cb, param0.field_Eb, param0.field_xb, param0.field_vb, param0.field_Bb, param0.field_wb);
     }
 
-    pna(UiComponent param0, Sprite[] param1, UiComponent param2, UiComponent param3, int param4, int param5, int param6, int param7, int param8) {
+    LobbyActionMenu(UiComponent param0, Sprite[] param1, UiComponent param2, UiComponent param3, int param4, int param5, int param6, int param7, int param8) {
         super(0L, param0);
         this.field_Hb = new int[256];
         this.field_Ab = -2;
-        this.field_Gb = new gna[256];
+        this.field_Gb = new LobbyOptionWidget[256];
         try {
           this.field_Fb = param2;
           this.field_Eb = param4;
@@ -469,7 +469,7 @@ final class pna extends UiComponent {
         }
     }
 
-    final void a(int param0, boolean param1, int param2, int param3, int param4) {
+    final void layoutActionMenu(int param0, boolean param1, int param2, int param3, int param4) {
         int var10 = 0;
         int var6;
         int var7;
@@ -480,7 +480,7 @@ final class pna extends UiComponent {
         int var8Lifetime1;
         var11 = BachelorFridge.field_y;
         if (this.field_yb == 0) {
-          this.field_Gb[this.field_yb] = new gna(0L, (UiComponent) null, (UiComponent) null, this.field_Fb, (Sprite) null, TargetedAttackEvent.field_u);
+          this.field_Gb[this.field_yb] = new LobbyOptionWidget(0L, (UiComponent) null, (UiComponent) null, this.field_Fb, (Sprite) null, TargetedAttackEvent.field_u);
           this.field_Gb[this.field_yb].field_Y = 1;
           this.addChildComponent(-1, this.field_Gb[this.field_yb]);
           this.field_Hb[this.field_yb] = -1;
@@ -488,7 +488,7 @@ final class pna extends UiComponent {
         }
         var6 = 0;
         for (var7 = 0; this.field_yb > var7; var7++) {
-          var8 = this.field_Gb[var7].a(120, this.field_vb, this.field_xb);
+          var8 = this.field_Gb[var7].measureRowWidth(120, this.field_vb, this.field_xb);
           if (var8 > var6) {
             var6 = var8;
           }
@@ -497,16 +497,16 @@ final class pna extends UiComponent {
         var7Lifetime1 = this.field_Bb + this.field_wb * this.field_yb + this.field_Bb;
         var8Lifetime1 = ResetAnimation.a(param0, var6, param2, -21264);
         if (param1) {
-          this.a(-23, true, -68, 36, -73);
+          this.layoutActionMenu(-23, true, -68, 36, -73);
         }
         var9 = TextureLine.a(var7Lifetime1, param4, (byte) 119, param3);
         this.setBounds(var7Lifetime1, 31407, var6, var8Lifetime1, var9);
         for (var10 = 0; var10 < this.field_yb; var10++) {
-          this.field_Gb[var10].a(var6 - 2 * this.field_Eb, this.field_xb, this.field_wb, this.field_Eb, this.field_vb, (byte) -123, var10 * this.field_wb + this.field_Bb);
+          this.field_Gb[var10].layoutOptionRow(var6 - 2 * this.field_Eb, this.field_xb, this.field_wb, this.field_Eb, this.field_vb, (byte) -123, var10 * this.field_wb + this.field_Bb);
         }
     }
 
-    final int b(boolean param0, int param1) {
+    final int pollSelectedAction(boolean param0, int param1) {
         int var3 = 0;
         int var4 = BachelorFridge.field_y;
         this.updateComponentTreeInput(19842, param0);
@@ -527,12 +527,12 @@ final class pna extends UiComponent {
         return this.field_Ab;
     }
 
-    final void a(byte param0, String param1, Sprite param2, int param3) {
+    final void addIconAction(byte param0, String param1, Sprite param2, int param3) {
         try {
-          this.field_Gb[this.field_yb] = new gna(0L, (UiComponent) null, (UiComponent) null, this.field_Cb, param2, param1);
+          this.field_Gb[this.field_yb] = new LobbyOptionWidget(0L, (UiComponent) null, (UiComponent) null, this.field_Cb, param2, param1);
           this.field_Gb[this.field_yb].field_A = this.field_Db;
           if (param0 < 8) {
-            this.a(63, false, -121, 19, -117);
+            this.layoutActionMenu(63, false, -121, 19, -117);
           }
           this.field_Gb[this.field_yb].field_qb = true;
           this.field_Gb[this.field_yb].field_Y = 1;
@@ -544,7 +544,7 @@ final class pna extends UiComponent {
         }
     }
 
-    final boolean g(int param0) {
+    final boolean cancelOnEscape(int param0) {
         if (this.field_Ab != -2) {
           return false;
         }
@@ -552,7 +552,7 @@ final class pna extends UiComponent {
           this.field_Ab = -1;
         }
         if (param0 != 0) {
-          pna.a((Sprite[][]) null, -30, (ResourceArchive) null, -6, (String[]) null, (byte[]) null, (byte[]) null, (String[][]) null, (String[]) null, true, 101, (String[]) null, (Sprite[][]) null, (int[]) null, (String[][]) null);
+          LobbyActionMenu.a((Sprite[][]) null, -30, (ResourceArchive) null, -6, (String[]) null, (byte[]) null, (byte[]) null, (String[][]) null, (String[]) null, true, 101, (String[]) null, (Sprite[][]) null, (int[]) null, (String[][]) null);
         }
         return true;
     }

@@ -54,14 +54,14 @@ final class AirstrikeSpecial extends SpecialOrder {
           FullscreenFocusCanvas.field_d = new UiComponent(0L, qs.field_m);
           FullscreenFocusCanvas.field_d.field_N = 1;
           TileSpriteRevealEffect.field_k = new UiComponent(0L, iia.field_m, DelayedGamePacket.field_j);
-          vl.field_d = new UiComponent(0L, GameConnectionBootstrap.field_a, BomberTileDropAnimation.field_f);
+          IceTrayTopSpriteState.field_d = new UiComponent(0L, GameConnectionBootstrap.field_a, BomberTileDropAnimation.field_f);
           if (param0 != -12238) {
             field_s = (int[]) null;
           }
           CreatureHitFlashAnimation.field_k = new UiComponent(0L, DefeatedCreatureEntry.field_k);
           ov.field_d.addChildComponent(param0 ^ 12237, FullscreenFocusCanvas.field_d);
           ov.field_d.addChildComponent(-1, TileSpriteRevealEffect.field_k);
-          ov.field_d.addChildComponent(-1, vl.field_d);
+          ov.field_d.addChildComponent(-1, IceTrayTopSpriteState.field_d);
           ov.field_d.addChildComponent(param0 ^ 12237, rba.field_a);
           ov.field_d.addChildComponent(-1, CreatureHitFlashAnimation.field_k);
           rba.field_a.field_xb.field_wb.inheritComponentStyle(qs.field_m, 80);

@@ -15,8 +15,8 @@ final class FridgeCreature extends IntrusiveNode {
     private Random field_r;
     boolean field_s;
     int field_l;
-    lga field_o;
-    wda[][] field_m;
+    FridgeRoutePlanner field_o;
+    FridgeGridCell[][] field_m;
     int field_u;
     int field_k;
     private Sprite field_j;
@@ -191,14 +191,14 @@ final class FridgeCreature extends IntrusiveNode {
         }
         if (this.field_t &&
           null == this.field_o) {
-          this.field_o = new lga(this);
-          this.field_o.a((byte) 86);
-          this.field_o.a(8);
+          this.field_o = new FridgeRoutePlanner(this);
+          this.field_o.searchFridgeRoutes((byte) 86);
+          this.field_o.buildRouteMovementSteps(8);
           return false;
         }
         if (this.field_o != null &&
           !this.field_o.field_e.isEmpty(12917)) {
-          this.field_o.b((byte) 82);
+          this.field_o.queueNextRouteMovement((byte) 82);
           return true;
         }
         if (this.field_o != null && (this.field_o == null ||
@@ -359,7 +359,7 @@ final class FridgeCreature extends IntrusiveNode {
 
     final int getTileScreenY(boolean param0) {
         if (!param0) {
-          this.field_o = (lga) null;
+          this.field_o = (FridgeRoutePlanner) null;
         }
         return 84 + this.field_l * 39;
     }
@@ -371,7 +371,7 @@ final class FridgeCreature extends IntrusiveNode {
         this.field_z = -1;
         this.field_t = false;
         if (param0 != 0) {
-          this.field_m = (wda[][]) null;
+          this.field_m = (FridgeGridCell[][]) null;
         }
     }
 
@@ -418,7 +418,7 @@ final class FridgeCreature extends IntrusiveNode {
         }
     }
 
-    FridgeCreature(CreatureProfile param0, int param1, int param2, wda[][] param3) {
+    FridgeCreature(CreatureProfile param0, int param1, int param2, FridgeGridCell[][] param3) {
         int[] var5 = null;
         int[] var8 = null;
         int[] var7 = null;

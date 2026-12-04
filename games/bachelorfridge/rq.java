@@ -21,7 +21,7 @@ final class rq extends TileEffect {
           return;
         }
         if (this.field_h < 30) {
-          it.field_i.draw(param2, param0 - 32);
+          FridgeFoodItem.field_i.draw(param2, param0 - 32);
           if (param1 != 0) {
             this.drawTileEffectUnderlay(120, 124, -85);
             return;

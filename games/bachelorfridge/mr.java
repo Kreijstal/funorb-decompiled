@@ -56,13 +56,13 @@ final class mr extends TileEffect {
         if (param1) {
           while (var7 > 0) {
             var7 -= 64;
-            vi.field_f.draw(param2, var7);
+            FixedCapacityNodeCache.field_f.draw(param2, var7);
           }
         } else {
           field_f = (Sprite) null;
           while (var7 > 0) {
             var7 -= 64;
-            vi.field_f.draw(param2, var7);
+            FixedCapacityNodeCache.field_f.draw(param2, var7);
           }
         }
     }

@@ -152,7 +152,7 @@ final class BoardChangeBatch extends BattleUpdate {
               continue;
             }
             if (3 == var3) {
-              this.field_k.addLast(new wp(param0), true);
+              this.field_k.addLast(new DetonateTimedTileChange(param0), true);
               continue;
             }
             if (var3 == 4) {

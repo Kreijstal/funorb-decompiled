@@ -9,7 +9,7 @@ final class HslAdjustOperator extends TextureOperator {
     private int field_t;
     private int field_v;
     private int field_p;
-    static uq field_n;
+    static ReportReasonDialog field_n;
     private int field_r;
     private int field_s;
     static int field_u;

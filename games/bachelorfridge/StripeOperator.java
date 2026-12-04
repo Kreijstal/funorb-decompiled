@@ -208,14 +208,14 @@ final class StripeOperator extends TextureOperator {
             var4_ref = BoardChangeBatch.field_l;
             synchronized (var4_ref) {
               uf.field_c.setChannelGain(-1, param3, (byte) -107);
-              if (param1 == uw.field_o) {
+              if (param1 == NoisePermutationCacheEntry.field_o) {
                 return;
               }
               uf.field_c.stopPlayback(true);
               BoardChangeBatch.field_l.flushAndMarkDrainCheck();
-              uw.field_o = param1;
-              if (uw.field_o != null) {
-                uf.field_c.playTrack(uw.field_o, (byte) -115, param2);
+              NoisePermutationCacheEntry.field_o = param1;
+              if (NoisePermutationCacheEntry.field_o != null) {
+                uf.field_c.playTrack(NoisePermutationCacheEntry.field_o, (byte) -115, param2);
               }
             }
           }

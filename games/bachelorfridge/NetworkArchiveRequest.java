@@ -219,7 +219,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           if (param0 != 14) {
             return null;
           }
-          stackIn_30_0 = lga.substituteIndexedPlaceholders(true, new String[]{param1}, ClamsSpecial.field_r);
+          stackIn_30_0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param1}, ClamsSpecial.field_r);
           return stackIn_30_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

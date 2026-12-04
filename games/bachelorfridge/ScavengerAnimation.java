@@ -129,7 +129,7 @@ final class ScavengerAnimation extends EventAnimation {
             var10 = var10 + var13;
             if (0 <= var12 &&
               var11 >= 1) {
-              it.field_l[var11] = var7_int;
+              FridgeFoodItem.field_l[var11] = var7_int;
               var11--;
               var12 = var12 - (var11 << 1);
             }
@@ -140,7 +140,7 @@ final class ScavengerAnimation extends EventAnimation {
               if (var8 > var9) {
                 var29 = ShapeRasterState.field_b[param3 + var9];
                 var30 = ShapeRasterState.field_b[-var9 + param3];
-                var20 = it.field_l[var9];
+                var20 = FridgeFoodItem.field_l[var9];
                 var21 = param6 + var7_int;
                 var22 = -var7_int + param6;
                 var23 = var20 + param6;
@@ -170,7 +170,7 @@ final class ScavengerAnimation extends EventAnimation {
               continue;
             }
             if (var11 < var7_int) {
-              stackIn_22_0 = it.field_l[var7_int];
+              stackIn_22_0 = FridgeFoodItem.field_l[var7_int];
             } else {
               stackIn_22_0 = var11;
             }

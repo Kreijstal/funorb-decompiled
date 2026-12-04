@@ -42,7 +42,7 @@ final class BananarangAnimation extends EventAnimation {
         WidgetStyle.field_w = null;
         kja.field_e = null;
         SpriteTileOperator.field_r = null;
-        vl.field_c = null;
+        IceTrayTopSpriteState.field_c = null;
         ZombiesEvent.field_q = null;
         if (param0 == 17035) {
           pja.field_b = null;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
-    private vi field_a;
+    private FixedCapacityNodeCache field_a;
     private ResourceArchive field_b;
     static long field_g;
     static int[][] field_h;
@@ -12,7 +12,7 @@ class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
     private int field_f;
 
     ProceduralTextureGraph loadTextureGraph(int param0, int param1) {
-        DualLinkNode var3 = this.field_a.a(param1 ^ -23159, (long)param0);
+        DualLinkNode var3 = this.field_a.getCachedNode(param1 ^ -23159, (long)param0);
         if (var3 != null) {
           return (ProceduralTextureGraph) (var3);
         }
@@ -21,7 +21,7 @@ class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
           return null;
         }
         ProceduralTextureGraph var5 = new ProceduralTextureGraph(new PacketBuffer(var4));
-        this.field_a.a(var5, (long)param0, 97);
+        this.field_a.cacheNode(var5, (long)param0, 97);
         if (param1 != -23060) {
           field_h = (int[][]) null;
         }
@@ -58,11 +58,11 @@ class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
           }
           var1_int = BattleScreenBase.field_b - StatusEffectInfo.field_a;
           StatusEffectInfo.field_a = ByteArrayPoolSupport.field_a - (var1_int >> 1);
-          GasCloudSpecial.field_q = -(ula.field_f >> 1) + FridgeCreature.field_w;
+          GasCloudSpecial.field_q = -(MiniCreatureStatsPanel.field_f >> 1) + FridgeCreature.field_w;
           BattleScreenBase.field_b = var1_int + StatusEffectInfo.field_a;
           var2 = GasCloudSpecial.field_q;
           for (var3 = 0; pt.field_a.length > var3; var3++) {
-            var4 = gn.field_l[var3];
+            var4 = MessageMenuActionCodes.field_l[var3];
             if (var4 >= 0) {
               if (var4 != fw.field_i.field_g) {
                 var5 = ScavengerSpecial.field_v;
@@ -150,7 +150,7 @@ class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
         int var5Lifetime17;
         int var5Lifetime18;
         int var5Lifetime19;
-        this.field_a = new vi(256);
+        this.field_a = new FixedCapacityNodeCache(256);
         try {
           this.field_d = param1;
           this.field_b = param2;

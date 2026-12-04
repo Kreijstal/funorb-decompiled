@@ -85,7 +85,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
           if (SnowAnimation.field_w != null && (null != DelegatingCanvas.field_b ||
             null != DropTargetWidgetContainer.field_F ||
             null != ProceduralTextureMetadata.field_c ||
-            null != wda.field_c)) {
+            null != FridgeGridCell.field_c)) {
             for (var9 = 0; var9 < ld.field_q; var9++) {
               var10_int = SnowAnimation.field_w.field_Eb[var9] & 255;
               if (DelegatingCanvas.field_b != null &&
@@ -115,9 +115,9 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   var7 = var11_intLifetime1;
                 }
               }
-              if (wda.field_c != null &&
-                null != wda.field_c[var9]) {
-                var8 = var8 | wda.field_c[var9][var10_int];
+              if (FridgeGridCell.field_c != null &&
+                null != FridgeGridCell.field_c[var9]) {
+                var8 = var8 | FridgeGridCell.field_c[var9][var10_int];
               }
             }
           }
@@ -221,12 +221,12 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   if (!var12.field_Ob) {
                     var12.field_Fb.field_Z = SpriteState.field_r;
                   } else {
-                    var12.field_Ib.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var20}, HailSpecial.field_p);
+                    var12.field_Ib.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20}, HailSpecial.field_p);
                     var12.field_Fb.field_Z = mc.field_i;
                     var12.field_Db.field_Z = im.field_b;
                   }
                 } else {
-                  var12.field_Ib.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var20}, TimedAreaAttackAnimation.field_t);
+                  var12.field_Ib.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20}, TimedAreaAttackAnimation.field_t);
                   var12.field_Db.field_Z = bga.field_f;
                 }
               }
@@ -314,7 +314,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
               if (~LabeledWidgetContainer.field_F != ~var12.field_Eb) {
                 if (var5_int != 0 &&
                   !var12.field_zb) {
-                  var24Lifetime2 = lga.substituteIndexedPlaceholders(true, new String[]{var20}, DualLinkDeque.field_d);
+                  var24Lifetime2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20}, DualLinkDeque.field_d);
                   var30Lifetime1 = var24Lifetime2;
                   var25 = var30Lifetime1;
                   var24Lifetime2 = var25;
@@ -324,23 +324,23 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   if (var7 > var12.field_Gb) {
                     var25_int = var7 - var12.field_Gb;
                     if (var25_int == 1) {
-                      var24Lifetime2 = lga.substituteIndexedPlaceholders(true, new String[]{var20}, UiComponent.field_C);
+                      var24Lifetime2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20}, UiComponent.field_C);
                     }
-                    var24Lifetime2 = lga.substituteIndexedPlaceholders(true, new String[]{var20, Integer.toString(var25_int)}, pi.field_h);
+                    var24Lifetime2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20, Integer.toString(var25_int)}, pi.field_h);
                   } else {
                     if (var6 <= var12.field_Jb) {
                       if (0 != (var8 & ~var12.field_xb)) {
                         var25_int = ho.highestSetBitMask(91, ~var12.field_xb & var8);
-                        var24Lifetime2 = lga.substituteIndexedPlaceholders(true, new String[]{var20}, VoronoiNoiseOperator.field_s);
+                        var24Lifetime2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20}, VoronoiNoiseOperator.field_s);
                         if (0 < var25_int &&
                           null != ffa.field_j &&
                           var25_int <= ffa.field_j.length &&
                           null != ffa.field_j[var25_int - 1]) {
-                          var24Lifetime2 = lga.substituteIndexedPlaceholders(true, new String[]{var20}, ffa.field_j[var25_int - 1][2]);
+                          var24Lifetime2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20}, ffa.field_j[var25_int - 1][2]);
                         }
                       }
                     } else {
-                      var24Lifetime2 = lga.substituteIndexedPlaceholders(true, new String[]{var20, Integer.toString(var6)}, IntrusiveNode.field_d);
+                      var24Lifetime2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20, Integer.toString(var6)}, IntrusiveNode.field_d);
                     }
                   }
                 }
@@ -351,7 +351,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                 } else {
                   if (var7 <= var12.field_Gb) {
                     if (var12.field_Jb < var6) {
-                      var24Lifetime2 = lga.substituteIndexedPlaceholders(true, new String[]{null, Integer.toString(var6)}, QuickChatPhraseDefinition.field_q);
+                      var24Lifetime2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{null, Integer.toString(var6)}, QuickChatPhraseDefinition.field_q);
                     } else {
                       if ((~var12.field_xb & var8) != 0) {
                         var25_int = ho.highestSetBitMask(86, ~var12.field_xb & var8);
@@ -369,7 +369,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                     if (var25_int == 1) {
                       var24Lifetime2 = SpiltMilkAnimation.field_w;
                     }
-                    var24Lifetime2 = lga.substituteIndexedPlaceholders(true, new String[]{null, Integer.toString(var25_int)}, TextureCubicCurve.field_o);
+                    var24Lifetime2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{null, Integer.toString(var25_int)}, TextureCubicCurve.field_o);
                   }
                 }
               }
@@ -415,9 +415,9 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                       var29 = 1;
                     }
                   }
-                  if (null != wda.field_c &&
-                    null != wda.field_c[var27_int] &&
-                    (~var12.field_xb & wda.field_c[var27_int][var28]) != 0) {
+                  if (null != FridgeGridCell.field_c &&
+                    null != FridgeGridCell.field_c[var27_int] &&
+                    (~var12.field_xb & FridgeGridCell.field_c[var27_int][var28]) != 0) {
                     var29 = 1;
                   }
                   if (var29 != 0) {
@@ -440,11 +440,11 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   if (var26Lifetime1 != 0) {
                     var24Lifetime2 = var34 + "<br>" + qn.field_h + (String) (var25);
                   } else {
-                    var24Lifetime2 = var34 + "<br>" + lga.substituteIndexedPlaceholders(true, new String[]{(String) (var25)}, TimedCreaturePoseAnimation.field_n);
+                    var24Lifetime2 = var34 + "<br>" + FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{(String) (var25)}, TimedCreaturePoseAnimation.field_n);
                   }
                 } else {
                   if (var26Lifetime1 == 0) {
-                    var24Lifetime2 = var34 + "<br>" + lga.substituteIndexedPlaceholders(true, new String[]{(String) (var25)}, jn.field_a);
+                    var24Lifetime2 = var34 + "<br>" + FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{(String) (var25)}, jn.field_a);
                   } else {
                     var24Lifetime2 = var34 + "<br>" + ra.field_l + (String) (var25);
                   }
@@ -452,7 +452,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                 if (SnowEvent.field_q == param0 &&
                   !ZombiesEvent.d(-121)) {
                   var27 = SnowAnimation.field_w.field_Jb;
-                  var24Lifetime2 = (String) (var24Lifetime2) + "<br>" + lga.substituteIndexedPlaceholders(true, new String[]{var27}, RangeOperator.field_m);
+                  var24Lifetime2 = (String) (var24Lifetime2) + "<br>" + FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var27}, RangeOperator.field_m);
                 }
                 MusicPatchPcmStream.field_m = (String) (var24Lifetime2);
               }

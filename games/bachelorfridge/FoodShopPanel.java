@@ -20,7 +20,7 @@ final class FoodShopPanel {
     int field_a;
     private int field_i;
     private int field_j;
-    ula field_h;
+    MiniCreatureStatsPanel field_h;
     private UiComponent field_e;
 
     private final void rebuildFoodStockWidgets(int param0) {
@@ -156,7 +156,7 @@ final class FoodShopPanel {
           }
           this.field_d = this.field_d + 1;
           ArchiveRequest.field_r.draw(param0 + (640 - this.field_b), 0);
-          vl.field_c.draw(-this.field_b + (656 + param0), 56);
+          IceTrayTopSpriteState.field_c.draw(-this.field_b + (656 + param0), 56);
           var3 = 0;
           do {
             if (var3 >= 8) {
@@ -299,7 +299,7 @@ final class FoodShopPanel {
                     this.field_c.field_r[var7] != null) {
                     if (var5 == var6) {
                       this.field_c.field_h = true;
-                      this.field_h = new ula(CreatureProfileDialog.field_p, gd.field_m, this.field_c.field_r[var7], var7, 0);
+                      this.field_h = new MiniCreatureStatsPanel(CreatureProfileDialog.field_p, gd.field_m, this.field_c.field_r[var7], var7, 0);
                       this.field_c.field_r[var7] = null;
                       break;
                     }
@@ -356,7 +356,7 @@ final class FoodShopPanel {
                         this.field_c.field_r[var7Lifetime1] != null) {
                         if (var5Lifetime1 == var6Lifetime1) {
                           this.field_c.field_h = true;
-                          this.field_h = new ula(CreatureProfileDialog.field_p, gd.field_m, this.field_c.field_r[var7Lifetime1], var7Lifetime1, 0);
+                          this.field_h = new MiniCreatureStatsPanel(CreatureProfileDialog.field_p, gd.field_m, this.field_c.field_r[var7Lifetime1], var7Lifetime1, 0);
                           this.field_c.field_r[var7Lifetime1] = null;
                           break;
                         }

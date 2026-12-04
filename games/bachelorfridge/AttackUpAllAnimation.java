@@ -81,7 +81,7 @@ final class AttackUpAllAnimation extends EventAnimation {
                 this.addChild(27799, new ActorAnimation(this.screen, var8));
                 this.addChild(27799, new iu(3));
                 this.addChild(27799, new TimedCreaturePoseAnimation(var8, 7));
-                this.addChild(27799, new wn(var8, kna.field_g[18], 24831));
+                this.addChild(27799, new CreatureStatusCallout(var8, kna.field_g[18], 24831));
               }
               var3_ref = (DamageEffect) (this.field_v.effects.nextForward(0));
             }
@@ -100,7 +100,7 @@ final class AttackUpAllAnimation extends EventAnimation {
               this.addChild(27799, new ActorAnimation(this.screen, var10));
               this.addChild(27799, new iu(3));
               this.addChild(27799, new TimedCreaturePoseAnimation(var10, 7));
-              this.addChild(27799, new wn(var10, kna.field_g[18], 24831));
+              this.addChild(27799, new CreatureStatusCallout(var10, kna.field_g[18], 24831));
             }
             var3_refLifetime1 = (DamageEffect) (this.field_v.effects.nextForward(0));
           }

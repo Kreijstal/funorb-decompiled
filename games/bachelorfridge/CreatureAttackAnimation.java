@@ -150,9 +150,9 @@ class CreatureAttackAnimation extends AnimationNode {
                   var5_ref.c(27863))) {
                   if (!var18.field_s.isCarryingFlag((byte) 85)) {
                     var18.queueFloatingCreatureText(24831, 14, kna.field_g[var5_ref.field_u]);
-                    if (pna.field_zb[var5_ref.field_u].field_i != -1 &&
+                    if (LobbyActionMenu.field_zb[var5_ref.field_u].field_i != -1 &&
                       var5_ref.field_u != 9) {
-                      var11_ref2 = new RisingStatusIconEffect(this.field_l, var18.field_s.tileX, var18.field_s.tileY, pna.field_zb[var5_ref.field_u].field_i);
+                      var11_ref2 = new RisingStatusIconEffect(this.field_l, var18.field_s.tileX, var18.field_s.tileY, LobbyActionMenu.field_zb[var5_ref.field_u].field_i);
                       ((TileEffect) ((Object) var11_ref2)).attachTileEffect(0);
                     }
                   } else {

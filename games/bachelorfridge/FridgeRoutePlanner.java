@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lga {
+final class FridgeRoutePlanner {
     private boolean[][] field_p;
     private int field_h;
     private int field_j;
     private FridgeCreature field_o;
-    private wda[][] field_f;
+    private FridgeGridCell[][] field_f;
     private int field_c;
     static String[] field_n;
     private mka[][] field_m;
@@ -60,7 +60,7 @@ final class lga {
             if (0 <= var6_int) {
               stackIn_8_0 = 2 + var6_int;
               for (var5 = stackIn_8_0; var3_int > var5; var5++) {
-                if (ula.isAsciiDigit(param2.charAt(var5), 48)) {
+                if (MiniCreatureStatsPanel.isAsciiDigit(param2.charAt(var5), 48)) {
                   continue;
                 }
                 break;
@@ -93,7 +93,7 @@ final class lga {
               return stackIn_28_0;
             }
             for (var5Lifetime1 = var8Lifetime1 + 2; var3_int > var5Lifetime1; var5Lifetime1++) {
-              if (ula.isAsciiDigit(param2.charAt(var5Lifetime1), 48)) {
+              if (MiniCreatureStatsPanel.isAsciiDigit(param2.charAt(var5Lifetime1), 48)) {
                 continue;
               }
               break;
@@ -142,7 +142,7 @@ final class lga {
           return;
         }
         String var2 = (String) null;
-        lga.substituteIndexedPlaceholders(true, (String[]) null, (String) null);
+        FridgeRoutePlanner.substituteIndexedPlaceholders(true, (String[]) null, (String) null);
         field_i = null;
         field_n = null;
         field_k = null;
@@ -162,7 +162,7 @@ final class lga {
         }
     }
 
-    private final void a(mka param0, int param1, int param2, int param3) {
+    private final void visitFridgeRouteNeighbor(mka param0, int param1, int param2, int param3) {
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -213,7 +213,7 @@ final class lga {
         }
     }
 
-    final void b(byte param0) {
+    final void queueNextRouteMovement(byte param0) {
         int var3;
         mc var4;
         var3 = BachelorFridge.field_y;
@@ -242,7 +242,7 @@ final class lga {
         field_k = (Sprite) null;
     }
 
-    final void a(int param0) {
+    final void buildRouteMovementSteps(int param0) {
         mka var2;
         int var3;
         int var4;
@@ -296,7 +296,7 @@ final class lga {
             var5.field_j = var5.field_j + 1;
           }
         } else {
-          this.a(-28);
+          this.buildRouteMovementSteps(-28);
           var8 = this.field_m[this.field_h][this.field_c];
           var2 = var8;
           this.field_e = new IntrusiveDeque();
@@ -346,7 +346,7 @@ final class lga {
         this.field_e.addFirst(-57, var5);
     }
 
-    final void a(byte param0) {
+    final void searchFridgeRoutes(byte param0) {
         int var3;
         mka var4;
         mka var5;
@@ -361,22 +361,22 @@ final class lga {
           var4 = (mka) (this.field_e.removeFirst(false));
           var5 = var4;
           if ((this.field_f[var4.field_k][var4.field_g].field_d & 2) == 2) {
-            this.a(var5, 1 + var5.field_k, var5.field_g, -1);
+            this.visitFridgeRouteNeighbor(var5, 1 + var5.field_k, var5.field_g, -1);
           }
           if ((this.field_f[var4.field_k][var4.field_g].field_d & 8) == 8) {
-            this.a(var5, var5.field_k - 1, var5.field_g, -1);
+            this.visitFridgeRouteNeighbor(var5, var5.field_k - 1, var5.field_g, -1);
           }
           if ((4 & this.field_f[var4.field_k][var4.field_g].field_d) == 4) {
-            this.a(var5, var5.field_k, 2 + var5.field_g, -1);
+            this.visitFridgeRouteNeighbor(var5, var5.field_k, 2 + var5.field_g, -1);
           }
           if ((this.field_f[var4.field_k][var4.field_g].field_d & 1) != 1) {
             continue;
           }
-          this.a(var5, var5.field_k, -2 + var5.field_g, -1);
+          this.visitFridgeRouteNeighbor(var5, var5.field_k, -2 + var5.field_g, -1);
         }
     }
 
-    final static void c(byte param0) {
+    final static void leaveFullscreen(byte param0) {
         if (null == kga.field_c) {
           return;
         }
@@ -394,7 +394,7 @@ final class lga {
         TBomberAnimation.field_y.requestFocus();
     }
 
-    lga(FridgeCreature param0) {
+    FridgeRoutePlanner(FridgeCreature param0) {
         try {
           this.field_o = param0;
           this.field_f = this.field_o.field_m;

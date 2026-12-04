@@ -5,7 +5,7 @@ final class CachedRasterTextureProvider extends ArchiveProceduralTextureProvider
     static DualLinkNodeHashTable field_i;
     static int[] field_o;
     private boolean field_k;
-    private vi field_n;
+    private FixedCapacityNodeCache field_n;
     private ResourceArchive field_j;
     private int field_l;
     private ResourceArchive field_m;
@@ -19,7 +19,7 @@ final class CachedRasterTextureProvider extends ArchiveProceduralTextureProvider
           this.field_j = param0;
           this.field_k = param4 ? true : false;
           this.field_m = param2;
-          this.field_n = new vi(this.field_l);
+          this.field_n = new FixedCapacityNodeCache(this.field_l);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "wi.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
@@ -76,14 +76,14 @@ final class CachedRasterTextureProvider extends ArchiveProceduralTextureProvider
     }
 
     private final CachedProceduralTexture loadCachedTextureDefinition(byte param0, int param1) {
-        CachedProceduralTexture var3 = (CachedProceduralTexture) (this.field_n.a(126, (long)param1));
+        CachedProceduralTexture var3 = (CachedProceduralTexture) (this.field_n.getCachedNode(126, (long)param1));
         if (var3 != null) {
           return var3;
         }
         byte[] var4 = this.field_j.getFile(-54, param1, 0);
         if (var4 != null) {
           var3 = new CachedProceduralTexture(new PacketBuffer(var4));
-          this.field_n.a(var3, (long)param1, 83);
+          this.field_n.cacheNode(var3, (long)param1, 83);
           int var5 = -80 / ((param0 + 37) / 48);
           return var3;
         }

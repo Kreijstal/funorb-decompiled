@@ -149,11 +149,11 @@ final class SuperSpeedAllEvent extends SpecialEvent {
 
     final static uha c(int param0, int param1) {
         if (param0 == -12411) {
-          return null != FridgeScreen.field_g ? (uha) (FridgeScreen.field_g.a((long)param1, (byte) -87)) : null;
+          return null != FridgeScreen.field_g ? (uha) (FridgeScreen.field_g.findFirstByKey((long)param1, (byte) -87)) : null;
         }
         CharSequence var3 = (CharSequence) null;
         SuperSpeedAllEvent.a((CharSequence) null, true, (byte) 50);
-        return null != FridgeScreen.field_g ? (uha) (FridgeScreen.field_g.a((long)param1, (byte) -87)) : null;
+        return null != FridgeScreen.field_g ? (uha) (FridgeScreen.field_g.findFirstByKey((long)param1, (byte) -87)) : null;
     }
 
     final static boolean d(int param0) {

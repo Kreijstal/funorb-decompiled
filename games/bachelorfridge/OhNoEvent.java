@@ -55,7 +55,7 @@ final class OhNoEvent extends SpecialEvent {
         ShieldAnimation.field_v = null;
         TextureEllipse.field_j = null;
         ResizableModalDialog.field_M = null;
-        ve.field_m = (Sprite[][]) null;
+        AppletPopupFrameState.field_m = (Sprite[][]) null;
         bfa.field_b = null;
         StickyAnimation.field_x = null;
         WidgetStyle.field_w = null;
@@ -63,7 +63,7 @@ final class OhNoEvent extends SpecialEvent {
         MusicPatchEnvelope.field_m = null;
         GasCloudEvent.field_q = null;
         KaleidoscopeOperator.field_k = null;
-        lga.field_k = null;
+        FridgeRoutePlanner.field_k = null;
         hp.field_b = null;
         nha.field_a = null;
         StripedProgressWidget.field_F = null;
@@ -78,12 +78,12 @@ final class OhNoEvent extends SpecialEvent {
         MusicPatch.field_g = (IndexedSprite[][]) null;
         DisableMoveSlotEffect.field_j = null;
         ChangeCreatureStatOrHealthEffect.field_i = null;
-        it.field_i = null;
-        vi.field_f = null;
+        FridgeFoodItem.field_i = null;
+        FixedCapacityNodeCache.field_f = null;
         as.field_a = null;
         SauceOfFlameAnimation.field_v = (IndexedSprite[][]) null;
         ed.field_f = null;
-        ula.field_h = null;
+        MiniCreatureStatsPanel.field_h = null;
         IterableDualLinkDeque.field_d = null;
         SleepAnimation.field_y = null;
         ip.field_f = null;

@@ -78,7 +78,7 @@ final class bb extends InteractiveWidget {
     }
 
     final static void h(int param0) {
-        lga.a(BattleResultsTutorialLesson.field_m, true);
+        FridgeRoutePlanner.a(BattleResultsTutorialLesson.field_m, true);
         if (param0 != 0) {
           bb.h(-125);
         }

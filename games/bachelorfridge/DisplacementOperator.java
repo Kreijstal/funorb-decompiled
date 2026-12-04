@@ -106,8 +106,8 @@ final class DisplacementOperator extends TextureOperator {
             var11 = var39[var9] * this.field_k >> 12;
             var12 = var11 * ResizableModalDialog.field_R[var10] >> 12;
             var13 = BananarangAnimation.field_z[var10] * var11 >> 12;
-            var14 = var9 + (var12 >> 12) & wp.field_r;
-            var15 = param1 + (var13 >> 12) & it.field_r;
+            var14 = var9 + (var12 >> 12) & DetonateTimedTileChange.field_r;
+            var15 = param1 + (var13 >> 12) & FridgeFoodItem.field_r;
             var40 = this.getInputColorRow((byte) -82, 0, var15);
             var6[var9] = var40[0][var14];
             var7[var9] = var40[1][var14];
@@ -131,8 +131,8 @@ final class DisplacementOperator extends TextureOperator {
           var11Lifetime1 = var30[var9Lifetime1] * this.field_k >> 12;
           var12Lifetime1 = var11Lifetime1 * ResizableModalDialog.field_R[var10Lifetime1] >> 12;
           var13Lifetime1 = BananarangAnimation.field_z[var10Lifetime1] * var11Lifetime1 >> 12;
-          var14Lifetime1 = var9Lifetime1 + (var12Lifetime1 >> 12) & wp.field_r;
-          var15Lifetime1 = param1 + (var13Lifetime1 >> 12) & it.field_r;
+          var14Lifetime1 = var9Lifetime1 + (var12Lifetime1 >> 12) & DetonateTimedTileChange.field_r;
+          var15Lifetime1 = param1 + (var13Lifetime1 >> 12) & FridgeFoodItem.field_r;
           var37 = this.getInputColorRow((byte) -82, 0, var15Lifetime1);
           var6Lifetime1[var9Lifetime1] = var37[0][var14Lifetime1];
           var7Lifetime1[var9Lifetime1] = var37[1][var14Lifetime1];
@@ -171,8 +171,8 @@ final class DisplacementOperator extends TextureOperator {
             var8 = this.field_k * var26[var6] >> 12;
             var9 = var8 * ResizableModalDialog.field_R[var7] >> 12;
             var10 = BananarangAnimation.field_z[var7] * var8 >> 12;
-            var11 = wp.field_r & (var9 >> 12) + var6;
-            var12 = param0 + (var10 >> 12) & it.field_r;
+            var11 = DetonateTimedTileChange.field_r & (var9 >> 12) + var6;
+            var12 = param0 + (var10 >> 12) & FridgeFoodItem.field_r;
             var27 = this.getInputMonochromeRow(0, var12, (byte) 105);
             var15[var6] = var27[var11];
           }

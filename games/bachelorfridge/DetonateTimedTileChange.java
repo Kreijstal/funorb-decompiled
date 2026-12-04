@@ -1,15 +1,15 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wp extends RestoreOriginalTileChange {
+final class DetonateTimedTileChange extends RestoreOriginalTileChange {
     static int[] field_q;
     static int field_r;
 
-    wp(PacketBuffer param0) {
+    DetonateTimedTileChange(PacketBuffer param0) {
         this(param0.readUnsignedByte(16711935), param0.readUnsignedByte(16711935));
     }
 
-    wp(int param0, int param1) {
+    DetonateTimedTileChange(int param0, int param1) {
         super(param0, param1);
         this.field_j = 3;
     }
@@ -81,7 +81,7 @@ final class wp extends RestoreOriginalTileChange {
     public static void releaseStatics(int param0) {
         field_q = null;
         if (param0 <= 58) {
-          wp.releaseStatics(44);
+          DetonateTimedTileChange.releaseStatics(44);
         }
     }
 
@@ -99,58 +99,58 @@ final class wp extends RestoreOriginalTileChange {
     }
 
     final static void a(boolean param0, uha param1, int param2, boolean param3) {
-        gna dupTemp$0 = null;
+        LobbyOptionWidget dupTemp$0 = null;
         int var17_int = 0;
         int var24 = 0;
         int stackIn_8_0 = 0;
         int stackIn_12_0 = 0;
         int stackIn_22_0 = 0;
-        gna stackIn_34_0 = null;
+        LobbyOptionWidget stackIn_34_0 = null;
         boolean stackIn_35_1 = false;
-        gna stackIn_41_0 = null;
+        LobbyOptionWidget stackIn_41_0 = null;
         boolean stackIn_42_1 = false;
         int stackIn_55_0 = 0;
         int stackIn_63_0 = 0;
         int stackIn_71_0 = 0;
-        gna stackIn_87_0 = null;
+        LobbyOptionWidget stackIn_87_0 = null;
         boolean stackIn_88_1 = false;
-        gna stackIn_94_0 = null;
+        LobbyOptionWidget stackIn_94_0 = null;
         boolean stackIn_94_1 = false;
         boolean stackIn_95_2 = false;
-        gna stackIn_97_0 = null;
+        LobbyOptionWidget stackIn_97_0 = null;
         int stackIn_97_1 = 0;
         int stackIn_97_2 = 0;
         boolean stackIn_100_1 = false;
-        gna stackIn_104_0 = null;
+        LobbyOptionWidget stackIn_104_0 = null;
         boolean stackIn_105_1 = false;
         int stackIn_109_0 = 0;
-        gna stackIn_123_0 = null;
+        LobbyOptionWidget stackIn_123_0 = null;
         boolean stackIn_124_1 = false;
-        gna stackIn_127_0 = null;
+        LobbyOptionWidget stackIn_127_0 = null;
         boolean stackIn_128_1 = false;
-        gna stackIn_132_0 = null;
+        LobbyOptionWidget stackIn_132_0 = null;
         boolean stackIn_133_1 = false;
-        gna stackIn_136_0 = null;
+        LobbyOptionWidget stackIn_136_0 = null;
         boolean stackIn_137_1 = false;
         String stackIn_154_0 = null;
-        gna stackIn_158_0 = null;
+        LobbyOptionWidget stackIn_158_0 = null;
         boolean stackIn_159_1 = false;
-        gna stackIn_161_0 = null;
+        LobbyOptionWidget stackIn_161_0 = null;
         boolean stackIn_162_1 = false;
         int stackIn_168_0 = 0;
         int stackIn_212_0 = 0;
         int stackIn_225_0 = 0;
-        gna stackIn_325_0 = null;
+        LobbyOptionWidget stackIn_325_0 = null;
         boolean stackIn_326_1 = false;
-        gna stackIn_331_0 = null;
+        LobbyOptionWidget stackIn_331_0 = null;
         boolean stackIn_331_1 = false;
         boolean stackIn_332_2 = false;
         int stackIn_335_1 = 0;
         byte stackIn_335_2 = 0;
         int stackIn_335_3 = 0;
-        gna stackIn_337_0 = null;
+        LobbyOptionWidget stackIn_337_0 = null;
         boolean stackIn_338_1 = false;
-        gna stackIn_342_0 = null;
+        LobbyOptionWidget stackIn_342_0 = null;
         boolean stackIn_343_1 = false;
         RuntimeException stackIn_352_0 = null;
         StringBuilder stackIn_352_1 = null;
@@ -163,7 +163,7 @@ final class wp extends RestoreOriginalTileChange {
         int var7 = 0;
         int var8_int = 0;
         String var8 = null;
-        gna[] var8_array = null;
+        LobbyOptionWidget[] var8_array = null;
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
@@ -172,7 +172,7 @@ final class wp extends RestoreOriginalTileChange {
         int var14 = 0;
         int var15 = 0;
         int var16 = 0;
-        gna var17 = null;
+        LobbyOptionWidget var17 = null;
         int var18 = 0;
         Object var18_ref = null;
         Object var19 = null;
@@ -185,9 +185,9 @@ final class wp extends RestoreOriginalTileChange {
         String var25_ref = null;
         int var26 = 0;
         int var27 = 0;
-        gna var28 = null;
-        gna var29 = null;
-        gna[] var30 = null;
+        LobbyOptionWidget var28 = null;
+        LobbyOptionWidget var29 = null;
+        LobbyOptionWidget[] var30 = null;
         Object var31 = null;
         String var31_ref = null;
         String var32 = null;
@@ -255,7 +255,7 @@ final class wp extends RestoreOriginalTileChange {
             }
             if (gd.field_n[0][2].field_E) {
               if (!ZombiesEvent.d(-117)) {
-                MusicPatchPcmStream.field_m = lga.substituteIndexedPlaceholders(true, new String[]{SnowAnimation.field_w.field_Jb}, WelcomeTutorialLesson.field_o);
+                MusicPatchPcmStream.field_m = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{SnowAnimation.field_w.field_Jb}, WelcomeTutorialLesson.field_o);
               } else {
                 MusicPatchPcmStream.field_m = BacteriumVerticalSlideAnimation.field_p;
               }
@@ -417,11 +417,11 @@ final class wp extends RestoreOriginalTileChange {
               var15 = 0;
               if (var4_int != 0 &&
                 var9 >= 0) {
-                if (null != wda.field_c &&
-                  wda.field_c[var7] != null &&
-                  (wda.field_c[var7][var9] & ~ArenaTheme.field_d) > 0) {
+                if (null != FridgeGridCell.field_c &&
+                  FridgeGridCell.field_c[var7] != null &&
+                  (FridgeGridCell.field_c[var7][var9] & ~ArenaTheme.field_d) > 0) {
                   var14 = 1;
-                  var15 = ho.highestSetBitMask(62, wda.field_c[var7][var9] & ~ArenaTheme.field_d);
+                  var15 = ho.highestSetBitMask(62, FridgeGridCell.field_c[var7][var9] & ~ArenaTheme.field_d);
                 }
                 if (DelegatingCanvas.field_b != null &&
                   DelegatingCanvas.field_b[var7] != null &&
@@ -565,7 +565,7 @@ final class wp extends RestoreOriginalTileChange {
                     if (var11 != 0) {
                       var22_int = -FullHealSpecial.field_q + ProceduralTextureMetadata.field_c[var7][var9];
                       if (1 != var22_int) {
-                        var21 = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(var22_int)}, tv.field_p);
+                        var21 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{Integer.toString(var22_int)}, tv.field_p);
                         var31 = var21;
                         var21 = var31;
                         var31Lifetime1 = var21;
@@ -575,7 +575,7 @@ final class wp extends RestoreOriginalTileChange {
                       }
                     }
                     if (var12 != 0) {
-                      var31_ref = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(QuickChatPhraseArchive.field_a), Integer.toString(DropTargetWidgetContainer.field_F[var7][var9])}, oca.field_o);
+                      var31_ref = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{Integer.toString(QuickChatPhraseArchive.field_a), Integer.toString(DropTargetWidgetContainer.field_F[var7][var9])}, oca.field_o);
                       var21 = var31_ref;
                       var21 = var31_ref;
                       if (var21 != null) {
@@ -633,7 +633,7 @@ final class wp extends RestoreOriginalTileChange {
                     }
                   }
                   if (var23 == 0) {
-                    var21 = lga.substituteIndexedPlaceholders(true, new String[]{(String) (var22)}, SplitEvent.field_s);
+                    var21 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{(String) (var22)}, SplitEvent.field_s);
                   } else {
                     var21 = gf.field_i + (String) (var22);
                   }

@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class uq extends UiComponent {
+final class ReportReasonDialog extends UiComponent {
     private UiComponent field_wb;
     private UiComponent field_Fb;
     private int field_vb;
@@ -62,7 +62,7 @@ final class uq extends UiComponent {
         return this.field_vb;
     }
 
-    private final int a(int param0, UiComponent param1, byte param2, String param3, UiComponent param4, int param5) {
+    private final int appendReasonHeading(int param0, UiComponent param1, byte param2, String param3, UiComponent param4, int param5) {
         UiComponent var7 = null;
         RuntimeException var7_ref = null;
         int stackIn_3_0 = 0;
@@ -109,7 +109,7 @@ final class uq extends UiComponent {
         }
     }
 
-    private final int a(int param0, int param1, UiComponent param2, int param3, UiComponent param4) {
+    private final int appendReasonButton(int param0, int param1, UiComponent param2, int param3, UiComponent param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         int stackIn_2_0 = 0;
@@ -152,7 +152,7 @@ final class uq extends UiComponent {
         }
     }
 
-    final String h(byte param0) {
+    final String getReportedPlayerName(byte param0) {
         if (param0 != 82) {
           return (String) null;
         }
@@ -170,7 +170,7 @@ final class uq extends UiComponent {
         int var5 = 3;
         String[] var6 = new String[]{gaa.field_l};
         if (param0 != -28716) {
-          uq.h(-43);
+          ReportReasonDialog.h(-43);
         }
         int var7 = 0;
         BattleState var8 = new BattleState(var1, var2, var3, var4, var5, var6);
@@ -194,7 +194,7 @@ final class uq extends UiComponent {
         field_zb = null;
     }
 
-    final boolean f(byte param0) {
+    final boolean cancelOnEscape(byte param0) {
         if (this.field_vb != -2) {
           return false;
         }
@@ -202,13 +202,13 @@ final class uq extends UiComponent {
           this.field_vb = -1;
         }
         if (param0 >= -101) {
-          this.h((byte) -125);
+          this.getReportedPlayerName((byte) -125);
           return true;
         }
         return true;
     }
 
-    uq(int param0, int param1, int param2, int param3, int param4, UiComponent param5, UiComponent param6, UiComponent param7, UiComponent param8, daa param9, UiComponent param10, String param11, long param12) {
+    ReportReasonDialog(int param0, int param1, int param2, int param3, int param4, UiComponent param5, UiComponent param6, UiComponent param7, UiComponent param8, daa param9, UiComponent param10, String param11, long param12) {
         super(0L, param5);
         StringBuilder discarded$0 = null;
         Object stackIn_6_0;
@@ -375,31 +375,31 @@ final class uq extends UiComponent {
             var17Lifetime5 = 0;
             var18Lifetime2 = 0;
             var18Lifetime3 = 0;
-            var18Lifetime3 = this.a(var16Lifetime2, var28[0], (byte) -57, oe.field_a, param6, var18Lifetime3);
-            var18Lifetime3 = this.a(var18Lifetime3, var16Lifetime2, this.field_Bb[6], -13403, var28[0]);
-            var18Lifetime3 = this.a(var18Lifetime3, var16Lifetime2, this.field_Bb[9], -13403, var28[0]);
-            var18Lifetime3 = this.a(var18Lifetime3, var16Lifetime2, this.field_Bb[5], -13403, var28[0]);
-            var18Lifetime3 = this.a(var18Lifetime3, var16Lifetime2, this.field_Bb[7], -13403, var28[0]);
-            var18Lifetime3 = this.a(var18Lifetime3, var16Lifetime2, this.field_Bb[15], -13403, var28[0]);
-            var18Lifetime3 = this.a(var18Lifetime3, var16Lifetime2, this.field_Bb[4], -13403, var28[0]);
+            var18Lifetime3 = this.appendReasonHeading(var16Lifetime2, var28[0], (byte) -57, oe.field_a, param6, var18Lifetime3);
+            var18Lifetime3 = this.appendReasonButton(var18Lifetime3, var16Lifetime2, this.field_Bb[6], -13403, var28[0]);
+            var18Lifetime3 = this.appendReasonButton(var18Lifetime3, var16Lifetime2, this.field_Bb[9], -13403, var28[0]);
+            var18Lifetime3 = this.appendReasonButton(var18Lifetime3, var16Lifetime2, this.field_Bb[5], -13403, var28[0]);
+            var18Lifetime3 = this.appendReasonButton(var18Lifetime3, var16Lifetime2, this.field_Bb[7], -13403, var28[0]);
+            var18Lifetime3 = this.appendReasonButton(var18Lifetime3, var16Lifetime2, this.field_Bb[15], -13403, var28[0]);
+            var18Lifetime3 = this.appendReasonButton(var18Lifetime3, var16Lifetime2, this.field_Bb[4], -13403, var28[0]);
             if (var17Lifetime5 < var18Lifetime3) {
               var17Lifetime5 = var18Lifetime3;
             }
             var18Lifetime4 = 0;
-            var18Lifetime4 = this.a(var16Lifetime2, var28[1], (byte) -75, RageAnimation.field_y, param6, var18Lifetime4);
-            var18Lifetime4 = this.a(var18Lifetime4, var16Lifetime2, this.field_Bb[16], -13403, var28[1]);
-            var18Lifetime4 = this.a(var18Lifetime4, var16Lifetime2, this.field_Bb[17], -13403, var28[1]);
-            var18Lifetime4 = this.a(var18Lifetime4, var16Lifetime2, this.field_Bb[18], -13403, var28[1]);
-            var18Lifetime4 = this.a(var18Lifetime4, var16Lifetime2, this.field_Bb[19], -13403, var28[1]);
-            var18Lifetime4 = this.a(var18Lifetime4, var16Lifetime2, this.field_Bb[20], -13403, var28[1]);
+            var18Lifetime4 = this.appendReasonHeading(var16Lifetime2, var28[1], (byte) -75, RageAnimation.field_y, param6, var18Lifetime4);
+            var18Lifetime4 = this.appendReasonButton(var18Lifetime4, var16Lifetime2, this.field_Bb[16], -13403, var28[1]);
+            var18Lifetime4 = this.appendReasonButton(var18Lifetime4, var16Lifetime2, this.field_Bb[17], -13403, var28[1]);
+            var18Lifetime4 = this.appendReasonButton(var18Lifetime4, var16Lifetime2, this.field_Bb[18], -13403, var28[1]);
+            var18Lifetime4 = this.appendReasonButton(var18Lifetime4, var16Lifetime2, this.field_Bb[19], -13403, var28[1]);
+            var18Lifetime4 = this.appendReasonButton(var18Lifetime4, var16Lifetime2, this.field_Bb[20], -13403, var28[1]);
             if (var18Lifetime4 > var17Lifetime5) {
               var17Lifetime5 = var18Lifetime4;
             }
             var18Lifetime5 = 0;
-            var18Lifetime5 = this.a(var16Lifetime2, var28[2], (byte) -117, WhirlpoolDigest.field_p, param6, var18Lifetime5);
-            var18Lifetime5 = this.a(var18Lifetime5, var16Lifetime2, this.field_Bb[13], -13403, var28[2]);
-            var18Lifetime5 = this.a(var18Lifetime5, var16Lifetime2, this.field_Bb[21], -13403, var28[2]);
-            var18Lifetime5 = this.a(var18Lifetime5, var16Lifetime2, this.field_Bb[11], -13403, var28[2]);
+            var18Lifetime5 = this.appendReasonHeading(var16Lifetime2, var28[2], (byte) -117, WhirlpoolDigest.field_p, param6, var18Lifetime5);
+            var18Lifetime5 = this.appendReasonButton(var18Lifetime5, var16Lifetime2, this.field_Bb[13], -13403, var28[2]);
+            var18Lifetime5 = this.appendReasonButton(var18Lifetime5, var16Lifetime2, this.field_Bb[21], -13403, var28[2]);
+            var18Lifetime5 = this.appendReasonButton(var18Lifetime5, var16Lifetime2, this.field_Bb[11], -13403, var28[2]);
             if (var17Lifetime5 < var18Lifetime5) {
               var17Lifetime5 = var18Lifetime5;
             }

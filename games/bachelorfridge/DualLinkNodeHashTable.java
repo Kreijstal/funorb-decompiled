@@ -10,7 +10,7 @@ final class DualLinkNodeHashTable {
     private DualLinkNode field_c;
     private DualLinkNode[] field_g;
 
-    final DualLinkNode a(long param0, byte param1) {
+    final DualLinkNode findFirstByKey(long param0, byte param1) {
         DualLinkNode var4;
         DualLinkNode var5;
         int var6;
@@ -37,7 +37,7 @@ final class DualLinkNodeHashTable {
         return var5;
     }
 
-    final void a(DualLinkNode param0, int param1, long param2) {
+    final void put(DualLinkNode param0, int param1, long param2) {
         DualLinkNode var5 = null;
         try {
           if (null != param0.secondaryPrevious) {
@@ -48,7 +48,7 @@ final class DualLinkNodeHashTable {
           param0.secondaryNext = var5;
           param0.secondaryPrevious.secondaryNext = param0;
           if (param1 != 91) {
-            this.a(47);
+            this.next(47);
           }
           param0.secondaryNext.secondaryPrevious = param0;
           param0.secondaryKey = param2;
@@ -57,12 +57,12 @@ final class DualLinkNodeHashTable {
         }
     }
 
-    final DualLinkNode b(byte param0) {
+    final DualLinkNode beginIteration(byte param0) {
         this.field_a = 0;
         if (param0 != -73) {
           return (DualLinkNode) null;
         }
-        return this.a(-25177);
+        return this.next(-25177);
     }
 
     final static void initializePunctuationKeyMappings(byte param0) {
@@ -93,7 +93,7 @@ final class DualLinkNodeHashTable {
         NanoGameClock.field_d[91] = 42;
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode next(int param0) {
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
         int fieldTemp$3 = 0;
@@ -135,7 +135,7 @@ final class DualLinkNodeHashTable {
           this.field_f = var38.secondaryNext;
           return var38;
         }
-        this.a(72);
+        this.next(72);
         if (this.field_a <= 0) {
           do {
             if (this.field_e <= this.field_a) {
@@ -165,7 +165,7 @@ final class DualLinkNodeHashTable {
         return var36;
     }
 
-    final DualLinkNode a(byte param0) {
+    final DualLinkNode findNextWithSameKey(byte param0) {
         DualLinkNode var3 = null;
         int var4 = BachelorFridge.field_y;
         if (null == this.field_c) {
@@ -184,7 +184,7 @@ final class DualLinkNodeHashTable {
           this.field_c = null;
           return null;
         }
-        this.a(-83L, (byte) 79);
+        this.findFirstByKey(-83L, (byte) 79);
         this.field_c = null;
         return null;
     }

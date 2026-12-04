@@ -105,11 +105,11 @@ abstract class MatchResultCreatureEntry extends IntrusiveNode {
           NetworkGameClient.field_u.addCurrentGamePlayerActions(117, false);
           var5 = NetworkGameClient.field_u;
           var6_ref_String = ClampOperator.field_p;
-          var5.field_a.a(var6_ref_String, true, 5);
+          var5.field_a.addTextAction(var6_ref_String, true, 5);
           var5Lifetime1 = NetworkGameClient.field_u;
           var6 = PointerXState.field_a;
           var7 = QuickChatCategoryDefinition.field_r;
-          var5Lifetime1.field_a.a(0, false, var6, 0, var7);
+          var5Lifetime1.field_a.layoutActionMenu(0, false, var6, 0, var7);
         }
         FridgeControlsTutorialLesson.a(param1, param0, -115);
     }

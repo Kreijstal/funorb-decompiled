@@ -55,7 +55,7 @@ final class BoardMessagePanel {
 
     final void drawBoardMessagePanel(byte param0) {
         if (param0 == 19) {
-          hp.a(this.field_c.field_sb, this.field_c.field_kb, (byte) 102, this.field_c.field_p, uq.field_zb, this.field_c.field_rb);
+          hp.a(this.field_c.field_sb, this.field_c.field_kb, (byte) 102, this.field_c.field_p, ReportReasonDialog.field_zb, this.field_c.field_rb);
           MidiNoteMask.field_g.drawParagraph(this.field_a, this.field_d, this.field_b, 300, 200, 16777215, -1, 0, 0, 14);
           return;
         }

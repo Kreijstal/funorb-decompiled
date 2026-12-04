@@ -33,7 +33,7 @@ final class BattleState {
     int field_O;
     String[] field_y;
     private int[] field_g;
-    lr field_L;
+    ArenaBoardLayout field_L;
     boolean field_N;
     IntrusiveDeque field_U;
     int height;
@@ -1981,7 +1981,7 @@ final class BattleState {
           }
           for (var4_int = 0; var4_int < 7; var4_int++) {
             var5 = this.rosters[param0].field_b[var4_int];
-            IndentedTextBuilder.a(var5, param1, (byte) -118);
+            IndentedTextBuilder.writeGameOptionEntry(var5, param1, (byte) -118);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -2864,7 +2864,7 @@ final class BattleState {
           for (var4Lifetime2 = 0; var4Lifetime2 < this.height; var4Lifetime2++) {
             if (this.tiles[var3Lifetime2][var4Lifetime2].field_j == 0 && (this.tiles[var3Lifetime2][var4Lifetime2].terrain == 37 ||
               35 == this.tiles[var3Lifetime2][var4Lifetime2].terrain)) {
-              var8.a(new wp(var3Lifetime2, var4Lifetime2), (byte) 93);
+              var8.a(new DetonateTimedTileChange(var3Lifetime2, var4Lifetime2), (byte) 93);
             }
             if (this.tiles[var3Lifetime2][var4Lifetime2].field_j == -1 &&
               this.tiles[var3Lifetime2][var4Lifetime2].terrain == 33) {
@@ -3035,7 +3035,7 @@ final class BattleState {
             }
           }
           IncomingSpecial.sortObjectsByIntKeyWithIntGuard(param1, 96, var14);
-          var17 = this.field_L.b(param2, -36);
+          var17 = this.field_L.getBoardCoordinateSet(param2, -36);
           var6 = this.rosters[param2].field_b;
           for (var7 = 0; var17.length > var7; var7++) {
             if (var7 < param1.length) {
@@ -3086,31 +3086,31 @@ final class BattleState {
         int var4Lifetime1;
         var6 = BachelorFridge.field_y;
         var8 = new IndentedTextBuilder();
-        var8.a("gametype: " + this.getBattleModeName((byte) 42), 4819);
-        var8.a("players: " + this.playerCount, 4819);
-        var8.a(99, 2);
+        var8.appendLine("gametype: " + this.getBattleModeName((byte) 42), 4819);
+        var8.appendLine("players: " + this.playerCount, 4819);
+        var8.adjustIndentation(99, 2);
         for (var3 = 0; var3 < this.playerCount; var3++) {
           if (this.field_o == 3) {
-            var8.a(this.field_y[var3] + ": " + this.field_C[var3], 4819);
+            var8.appendLine(this.field_y[var3] + ": " + this.field_C[var3], 4819);
           } else {
-            var8.a(this.field_y[var3], 4819);
+            var8.appendLine(this.field_y[var3], 4819);
           }
         }
-        var8.a(102, -2);
-        var8.a("boardtype: " + this.getTerrainThemeName((byte) -83), 4819);
-        var8.a("turnid: " + this.field_A, 4819);
+        var8.adjustIndentation(102, -2);
+        var8.appendLine("boardtype: " + this.getTerrainThemeName((byte) -83), 4819);
+        var8.appendLine("turnid: " + this.field_A, 4819);
         if (this.field_o == 3) {
-          var8.a("flags:", 4819);
-          var8.a(119, 2);
+          var8.appendLine("flags:", 4819);
+          var8.adjustIndentation(119, 2);
           for (var3Lifetime1 = 0; var3Lifetime1 < this.playerCount; var3Lifetime1++) {
-            var8.a(this.field_c[var3Lifetime1][0] + ", " + this.field_c[var3Lifetime1][1], 4819);
+            var8.appendLine(this.field_c[var3Lifetime1][0] + ", " + this.field_c[var3Lifetime1][1], 4819);
           }
-          var8.a(120, -2);
+          var8.adjustIndentation(120, -2);
         }
         if (this.field_M != -1) {
-          var8.a("winning: " + this.field_M + ": " + this.field_Q + " turns", 4819);
+          var8.appendLine("winning: " + this.field_M + ": " + this.field_Q + " turns", 4819);
         }
-        var8.a("map: " + this.field_D + " - " + this.width + "x" + this.height, 4819);
+        var8.appendLine("map: " + this.field_D + " - " + this.width + "x" + this.height, 4819);
         for (var3Lifetime2 = 0; this.width > var3Lifetime2; var3Lifetime2++) {
           for (var4 = 0; this.height > var4; var4++) {
             var5_int = this.field_E * 2 + this.field_L.field_o[var3Lifetime2][var4].terrain;
@@ -3124,8 +3124,8 @@ final class BattleState {
           this.field_U = (IntrusiveDeque) null;
         }
         while (var3Lifetime3 < this.playerCount) {
-          var8.a("player: " + this.field_y[var3Lifetime3], 4819);
-          var8.a(-17, 2);
+          var8.appendLine("player: " + this.field_y[var3Lifetime3], 4819);
+          var8.adjustIndentation(-17, 2);
           var7 = 0;
           var4Lifetime1 = var7;
           while (var7 < 7) {
@@ -3133,15 +3133,15 @@ final class BattleState {
             if (var5 != null) {
               var5.appendCreatureDebugInfo(var8, (byte) 73);
             } else {
-              var8.a(var7 + ": (empty)", 4819);
+              var8.appendLine(var7 + ": (empty)", 4819);
             }
             var7++;
           }
-          var8.a(101, -2);
+          var8.adjustIndentation(101, -2);
           var3Lifetime3++;
         }
-        var8.a("Resultant checksum: " + Integer.toHexString(this.computeChecksum((byte) -87)), 4819);
-        return var8.a((byte) -128);
+        var8.appendLine("Resultant checksum: " + Integer.toHexString(this.computeChecksum((byte) -87)), 4819);
+        return var8.getText((byte) -128);
     }
 
     final boolean isTeamFlagAtTile(int param0, int param1, int param2, byte param3) {

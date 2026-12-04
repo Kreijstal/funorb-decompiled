@@ -62,7 +62,7 @@ final class LobbyInterfaceBootstrap {
           stackIn_4_7 = (String[][]) (param5);
           stackIn_4_8 = (String[]) (param15);
           stackIn_5_9 = !(param9);
-          pna.a(stackIn_4_0, stackIn_4_1, stackIn_4_2, stackIn_4_3, stackIn_4_4, stackIn_4_5, stackIn_4_6, stackIn_4_7, stackIn_4_8, stackIn_5_9, param19, param4, param7, param11, param3);
+          LobbyActionMenu.a(stackIn_4_0, stackIn_4_1, stackIn_4_2, stackIn_4_3, stackIn_4_4, stackIn_4_5, stackIn_4_6, stackIn_4_7, stackIn_4_8, stackIn_5_9, param19, param4, param7, param11, param3);
           RefreshingAnimation.a(param10, true, param6, param16);
           RageSpecial.c((byte) 13);
           ManifestFileEntry.initializeLobbyTabContents(2048);

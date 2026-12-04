@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gna extends UiComponent {
+final class LobbyOptionWidget extends UiComponent {
     private UiComponent field_wb;
     UiComponent field_vb;
 
-    final static void f(byte param0) {
+    final static void refreshFridgeSurfaceSprites(byte param0) {
         int var1 = 20 % ((-9 - param0) / 54);
         RestoreBaseTileFlags.rebuildFridgeDirtSprites(new Sprite(AdvanceTimedTileStage.field_p, (java.awt.Component) ((Object) TBomberAnimation.field_y)), 6, ep.field_m);
     }
 
-    gna(long param0, UiComponent param1, UiComponent param2, UiComponent param3, Sprite param4, String param5) {
+    LobbyOptionWidget(long param0, UiComponent param1, UiComponent param2, UiComponent param3, Sprite param4, String param5) {
         super(param0, param1);
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
@@ -80,7 +80,7 @@ final class gna extends UiComponent {
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, Sprite param6, int param7, int param8) {
         try {
           if (param1 >= -90) {
-            gna.a(11, (byte) 124, -90, -102);
+            LobbyOptionWidget.a(11, (byte) 124, -90, -102);
           }
           PacketBuffer.a(0, param6, 0, (byte) -4, 0, param0, param7, 0, param2, 0, param4, SoftwareRasterizer.field_e, param5, param6.field_v, param3, param8, 0);
         } catch (RuntimeException runtimeException) {
@@ -88,7 +88,7 @@ final class gna extends UiComponent {
         }
     }
 
-    private final void a(boolean param0, int param1, int param2) {
+    private final void layoutRowContents(boolean param0, int param1, int param2) {
         int var4;
         int var5;
         int var6;
@@ -203,7 +203,7 @@ final class gna extends UiComponent {
             SoftwareRasterizer.setTarget(var12, var7, var8);
             HomingMissileEvent.d((byte) -111);
             if (param4) {
-              gna.f((byte) -62);
+              LobbyOptionWidget.refreshFridgeSurfaceSprites((byte) -62);
             }
             if (param0) {
               PlaceCreatureEffect.a((byte) -63, var9, ArchiveLoadingStep.field_c, param1, param3, param5, MouseWheelInput.field_a);
@@ -233,7 +233,7 @@ final class gna extends UiComponent {
         }
     }
 
-    final int a(int param0, int param1, int param2) {
+    final int measureRowWidth(int param0, int param1, int param2) {
         int var4 = -param1;
         int var5 = -param1;
         if (param0 > 117) {
@@ -245,7 +245,7 @@ final class gna extends UiComponent {
           }
           return var5 + (var4 + param2 + (param1 + param2));
         }
-        gna.f((byte) 127);
+        LobbyOptionWidget.refreshFridgeSurfaceSprites((byte) 127);
         if (this.field_wb != null) {
           var4 = this.field_wb.measurePreferredWidth(-1);
         }
@@ -255,10 +255,10 @@ final class gna extends UiComponent {
         return var5 + (var4 + param2 + (param1 + param2));
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, byte param5, int param6) {
+    final void layoutOptionRow(int param0, int param1, int param2, int param3, int param4, byte param5, int param6) {
         this.setBounds(param2, 31407, param0, param3, param6);
         int var8 = -127 / ((param5 + 43) / 32);
-        this.a(true, param4, param1);
+        this.layoutRowContents(true, param4, param1);
     }
 
     final static int reverseLowBits(int param0, int param1, int param2) {

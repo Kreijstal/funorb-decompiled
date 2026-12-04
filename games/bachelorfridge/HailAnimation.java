@@ -108,7 +108,7 @@ final class HailAnimation extends EventAnimation {
         field_A = null;
     }
 
-    final static void a(it param0, FridgeCreature param1, int param2) {
+    final static void a(FridgeFoodItem param0, FridgeCreature param1, int param2) {
         int var3_int = 0;
         if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
           return;
@@ -117,7 +117,7 @@ final class HailAnimation extends EventAnimation {
           StandardContentDialog.field_fb.writeCipheredByte(param2, (byte) 109);
           StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 2;
           var3_int = StandardContentDialog.field_fb.position;
-          IndentedTextBuilder.a(param1.field_g, StandardContentDialog.field_fb, (byte) -93);
+          IndentedTextBuilder.writeGameOptionEntry(param1.field_g, StandardContentDialog.field_fb, (byte) -93);
           oe.a(-21332, StandardContentDialog.field_fb, param0);
           StandardContentDialog.field_fb.writeLengthShort((byte) -88, StandardContentDialog.field_fb.position - var3_int);
         } catch (RuntimeException runtimeException) {
@@ -150,7 +150,7 @@ final class HailAnimation extends EventAnimation {
           param1.addMouseListener(uc.field_m);
           if (param0 != -30229) {
             FridgeCreature var3 = (FridgeCreature) null;
-            HailAnimation.a((it) null, (FridgeCreature) null, -106);
+            HailAnimation.a((FridgeFoodItem) null, (FridgeCreature) null, -106);
           }
           param1.addMouseMotionListener(uc.field_m);
           param1.addFocusListener(uc.field_m);

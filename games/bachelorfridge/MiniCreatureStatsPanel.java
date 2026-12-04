@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ula {
+final class MiniCreatureStatsPanel {
     private int field_e;
     float field_i;
     float field_a;
@@ -85,7 +85,7 @@ final class ula {
         }
     }
 
-    ula(int param0, int param1, FridgeCreature param2, int param3, int param4) {
+    MiniCreatureStatsPanel(int param0, int param1, FridgeCreature param2, int param3, int param4) {
         try {
           this.field_c = param2;
           this.field_b = param0;

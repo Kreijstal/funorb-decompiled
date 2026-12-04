@@ -8,7 +8,7 @@ final class DualLinkDeque {
     private DualLinkNode field_c;
     static Sprite field_b;
 
-    final DualLinkNode a(boolean param0) {
+    final DualLinkNode removeFirst(boolean param0) {
         DualLinkNode var2 = this.field_a.secondaryNext;
         if (this.field_a == var2) {
           return null;
@@ -20,7 +20,7 @@ final class DualLinkDeque {
         return (DualLinkNode) null;
     }
 
-    final int b(boolean param0) {
+    final int size(boolean param0) {
         int var4 = BachelorFridge.field_y;
         int var2 = 0;
         DualLinkNode var3 = this.field_a.secondaryNext;
@@ -35,7 +35,7 @@ final class DualLinkDeque {
         return var2;
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode beginForward(int param0) {
         DualLinkNode var2 = this.field_a.secondaryNext;
         if (param0 >= -73) {
           return (DualLinkNode) null;
@@ -48,7 +48,7 @@ final class DualLinkDeque {
         return null;
     }
 
-    final DualLinkNode a(byte param0) {
+    final DualLinkNode nextForward(byte param0) {
         DualLinkNode var2 = this.field_c;
         if (var2 == this.field_a) {
           this.field_c = null;
@@ -58,7 +58,7 @@ final class DualLinkDeque {
         if (param0 >= 80) {
           return var2;
         }
-        this.a((byte) 52);
+        this.nextForward((byte) 52);
         return var2;
     }
 
@@ -76,7 +76,7 @@ final class DualLinkDeque {
         }
     }
 
-    final void a(DualLinkNode param0, byte param1) {
+    final void addLast(DualLinkNode param0, byte param1) {
         try {
           if (param0.secondaryPrevious != null) {
             param0.unlinkSecondary(0);

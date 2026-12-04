@@ -12,7 +12,7 @@ final class jea {
         if (!param0) {
           jea.releaseStatics(25);
         }
-        lga.c((byte) 112);
+        FridgeRoutePlanner.leaveFullscreen((byte) 112);
         if (TBomberAnimation.field_y != null) {
           WidgetStyle.detachCanvasInputListeners((byte) 70, TBomberAnimation.field_y);
         }

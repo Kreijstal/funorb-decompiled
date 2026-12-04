@@ -33,7 +33,7 @@ final class ShieldAnimation extends EventAnimation {
             if (var7 != null) {
               this.addChild(27799, new ActorAnimation(this.screen, var7));
               this.addChild(27799, new TileEffectAnimation(new nd(this.screen, var7.field_s.tileX, var7.field_s.tileY)));
-              this.addChild(27799, new wn(var7, kna.field_g[3], 24831));
+              this.addChild(27799, new CreatureStatusCallout(var7, kna.field_g[3], 24831));
             }
             var3.apply(var6, this.screen.field_h, 12);
             var3 = (DamageEffect) (this.field_x.effects.nextForward(0));
@@ -46,7 +46,7 @@ final class ShieldAnimation extends EventAnimation {
           if (var8 != null) {
             this.addChild(27799, new ActorAnimation(this.screen, var8));
             this.addChild(27799, new TileEffectAnimation(new nd(this.screen, var8.field_s.tileX, var8.field_s.tileY)));
-            this.addChild(27799, new wn(var8, kna.field_g[3], 24831));
+            this.addChild(27799, new CreatureStatusCallout(var8, kna.field_g[3], 24831));
           }
           var3.apply(var6, this.screen.field_h, 12);
           var3 = (DamageEffect) (this.field_x.effects.nextForward(0));

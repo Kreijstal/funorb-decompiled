@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wn extends AnimationNode {
+final class CreatureStatusCallout extends AnimationNode {
     static boolean field_p;
     private String field_k;
     static String field_l;
@@ -31,14 +31,14 @@ final class wn extends AnimationNode {
         int var2 = 122 % ((param0 - 71) / 47);
         int fieldTemp$0 = this.field_n + 1;
         this.field_n = this.field_n + 1;
-        if (fieldTemp$0 < this.e(-12304)) {
+        if (fieldTemp$0 < this.getCalloutDuration(-12304)) {
           return false;
         }
         this.f(7);
         return true;
     }
 
-    private final int e(int param0) {
+    private final int getCalloutDuration(int param0) {
         if (param0 != -12304) {
           this.isFinished((byte) 38);
           return 10;
@@ -46,7 +46,7 @@ final class wn extends AnimationNode {
         return 10;
     }
 
-    wn(CreatureActor param0, String param1, int param2) {
+    CreatureStatusCallout(CreatureActor param0, String param1, int param2) {
         try {
           this.field_k = param1;
           this.field_m = param2;

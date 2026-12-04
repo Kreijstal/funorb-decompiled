@@ -27,7 +27,7 @@ final class GameConnectionBootstrap {
             GameKeyHandler.field_a = param10;
             oca.field_p = param11;
             cp.field_c = param12;
-            vi.field_a = param0;
+            FixedCapacityNodeCache.field_a = param0;
             IntHashTable.field_b = param4;
             kha.field_k = param3;
             QuickChatCategoryArchive.field_e = param8;

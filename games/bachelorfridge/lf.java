@@ -40,7 +40,7 @@ final class lf {
             return;
           }
           if (var1 == 2) {
-            SnowEvent.field_t = ula.field_j;
+            SnowEvent.field_t = MiniCreatureStatsPanel.field_j;
             return;
           }
           if (3 == var1) {
@@ -85,7 +85,7 @@ final class lf {
           return;
         }
         if (var1Lifetime1 == 2) {
-          SnowEvent.field_t = ula.field_j;
+          SnowEvent.field_t = MiniCreatureStatsPanel.field_j;
           return;
         }
         if (3 == var1Lifetime1) {

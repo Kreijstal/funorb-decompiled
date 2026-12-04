@@ -230,7 +230,7 @@ final class via implements WidgetRenderer {
           }
           var8 = DisableAnimation.b(-50, param1);
           if (var8 == null) {
-            stackIn_11_0 = lga.substituteIndexedPlaceholders(true, new String[]{param1}, OneSpecial.field_q);
+            stackIn_11_0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param1}, OneSpecial.field_q);
             return stackIn_11_0;
           }
           FridgeStainPlacement.field_j.beginForwardFrom(var8, 0);

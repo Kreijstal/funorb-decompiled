@@ -151,7 +151,7 @@ final class ShapeRasterizerOperator extends TextureOperator {
           var3_int = AccountRequestField.field_d;
           var4 = IconButtonMenuScreen.field_g;
           SplitAnimation.a(param1, -5);
-          SetTileTerrainEffect.setTextureShapeClipBounds(it.field_r, 0, wp.field_r, -14702, 0);
+          SetTileTerrainEffect.setTextureShapeClipBounds(FridgeFoodItem.field_r, 0, DetonateTimedTileChange.field_r, -14702, 0);
           if (this.field_n != null) {
             for (var5 = 0; var5 < this.field_n.length; var5++) {
               var6 = this.field_n[var5];

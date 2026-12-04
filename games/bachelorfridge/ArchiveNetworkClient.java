@@ -70,7 +70,7 @@ abstract class ArchiveNetworkClient {
           if (param0 != 0) {
             this.field_e = 112;
           }
-          stackIn_4_0 = this.field_f.b(true) + this.field_a.b(true);
+          stackIn_4_0 = this.field_f.size(true) + this.field_a.size(true);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -100,14 +100,14 @@ abstract class ArchiveNetworkClient {
             if (this.getPrefetchRequestCount(-117) >= 20) {
               throw new RuntimeException();
             }
-            this.field_c.a(var8, (byte) 110);
+            this.field_c.addLast(var8, (byte) 110);
           }
           if (param4 ||
             BachelorFridge.field_y != 0) {
             if (this.getPriorityRequestCount((byte) 0) >= 20) {
               throw new RuntimeException();
             }
-            this.field_f.a(var8, (byte) -120);
+            this.field_f.addLast(var8, (byte) -120);
           }
           stackIn_19_0 = var8;
           return stackIn_19_0;
@@ -274,7 +274,7 @@ abstract class ArchiveNetworkClient {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= -114) {
-            stackIn_4_0 = this.field_c.b(true) + this.field_l.b(true);
+            stackIn_4_0 = this.field_c.size(true) + this.field_l.size(true);
             return stackIn_4_0;
           }
           stackIn_2_0 = -97;

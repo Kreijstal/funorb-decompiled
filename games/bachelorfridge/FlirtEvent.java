@@ -45,10 +45,10 @@ final class FlirtEvent extends SpecialEvent {
           }
           CachedRasterTextureProvider.field_i = null;
           if (null != LoginCredentials.field_c) {
-            var3 = (LobbyPlayerEntry) (LoginCredentials.field_c.b((byte) -73));
+            var3 = (LobbyPlayerEntry) (LoginCredentials.field_c.beginIteration((byte) -73));
             while (var3 != null) {
               var3.unlinkSecondary(0);
-              var3 = (LobbyPlayerEntry) (LoginCredentials.field_c.a(-25177));
+              var3 = (LobbyPlayerEntry) (LoginCredentials.field_c.next(-25177));
             }
             LoginCredentials.field_c = null;
           }

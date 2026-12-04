@@ -3,8 +3,8 @@
  */
 import java.util.*;
 
-final class it {
-    static vi field_o;
+final class FridgeFoodItem {
+    static FixedCapacityNodeCache field_o;
     private int field_k;
     int field_e;
     boolean field_f;
@@ -24,10 +24,10 @@ final class it {
     int field_n;
     boolean field_g;
 
-    final void a(byte param0) {
+    final void randomizeMouldPattern(byte param0) {
         int discarded$0 = 0;
         if (param0 >= -13) {
-          discarded$0 = this.c(95);
+          discarded$0 = this.getGridPixelY(95);
         }
         this.field_k = DiveBomberAnimation.nextIntBelowBound(100, m.field_a, -2147483648);
         this.field_q = DiveBomberAnimation.nextIntBelowBound(100, m.field_a, -2147483648);
@@ -44,7 +44,7 @@ final class it {
         field_i = null;
     }
 
-    final void a(boolean param0, int param1) {
+    final void drawFoodItem(boolean param0, int param1) {
         int var4;
         var4 = BachelorFridge.field_y;
         if (this.field_a) {
@@ -71,12 +71,12 @@ final class it {
         }
     }
 
-    private final int c(int param0) {
+    private final int getGridPixelY(int param0) {
         int var2 = -117 % ((param0 - 8) / 58);
         return this.field_m * 39 + 84;
     }
 
-    final void b(int param0) {
+    final void advanceFoodSpoilage(int param0) {
         if (param0 != 24981) {
           this.field_b = -103;
         }
@@ -106,7 +106,7 @@ final class it {
         }
     }
 
-    private final int a(int param0) {
+    private final int getGridPixelX(int param0) {
         int var2 = 69 / ((77 - param0) / 42);
         return 10 + this.field_h * 56;
     }
@@ -120,7 +120,7 @@ final class it {
         try {
           BacteriumVerticalStepAnimation.a(param1, HslAdjustOperator.field_u, DirectionalCreatureParticleSweep.field_l, true, waa.field_a, param0 - 2392, 0);
           if (param0 != 8766) {
-            it.a(127, 20);
+            FridgeFoodItem.a(127, 20);
           }
           for (var2_int = 0; var2_int < DirectionalCreatureParticleSweep.field_l; var2_int++) {
             EmbossOperator.field_k[var2_int + param1] = var2_int;
@@ -137,26 +137,26 @@ final class it {
         }
     }
 
-    it(int param0, int param1, int param2) {
+    FridgeFoodItem(int param0, int param1, int param2) {
         this.field_a = true;
         this.field_e = param2;
         this.field_m = param1;
         this.field_h = param0;
         this.field_d = fw.field_h[this.field_e];
-        this.field_p = this.a(120);
-        this.field_j = this.c(-97);
+        this.field_p = this.getGridPixelX(120);
+        this.field_j = this.getGridPixelY(-97);
         this.field_b = 1024;
     }
 
-    it(PacketBuffer param0) {
+    FridgeFoodItem(PacketBuffer param0) {
         this.field_a = true;
         try {
           this.field_e = param0.readUnsignedByte(16711935);
           this.field_h = param0.readUnsignedByte(16711935);
           this.field_m = param0.readUnsignedByte(16711935);
           this.field_d = fw.field_h[this.field_e];
-          this.field_p = this.a(-19);
-          this.field_j = this.c(98);
+          this.field_p = this.getGridPixelX(-19);
+          this.field_j = this.getGridPixelY(98);
           this.field_b = param0.readUnsignedShort((byte) 87);
           this.field_a = param0.readUnsignedByte(16711935) == 1 ? true : false;
         } catch (RuntimeException runtimeException) {
@@ -165,7 +165,7 @@ final class it {
     }
 
     static {
-        field_o = new vi(16);
+        field_o = new FixedCapacityNodeCache(16);
         field_c = new double[]{50.0, 100.0, 120.0, 140.0, 160.0, 200.0};
     }
 }

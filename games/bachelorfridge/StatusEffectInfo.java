@@ -5,7 +5,7 @@ final class StatusEffectInfo {
     int field_i;
     private int field_b;
     static String field_h;
-    static lr[] field_g;
+    static ArenaBoardLayout[] field_g;
     static int field_c;
     static int field_a;
     static Sprite field_f;

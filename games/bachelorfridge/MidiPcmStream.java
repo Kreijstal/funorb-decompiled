@@ -704,7 +704,7 @@ final class MidiPcmStream extends PcmStream {
             for (var4 = 0; param1 > var4; var4++) {
               MaskBlendOperator.field_k[var4] = (var4 << 12) / param1;
             }
-            wp.field_r = param1 - 1;
+            DetonateTimedTileChange.field_r = param1 - 1;
             NormalMapOperator.field_k = 32 * param1;
             AccountRequestField.field_d = param1;
           }
@@ -717,7 +717,7 @@ final class MidiPcmStream extends PcmStream {
             } else {
               ShapeRasterState.field_f = MaskBlendOperator.field_k;
             }
-            it.field_r = param2 - 1;
+            FridgeFoodItem.field_r = param2 - 1;
             IconButtonMenuScreen.field_g = param2;
           }
           return;

@@ -56,7 +56,7 @@ final class ip extends TileEffect {
             return stackIn_9_0;
           }
           if (DisableAnimation.a((byte) 5, param0)) {
-            stackIn_12_0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, ByteStorage.field_d);
+            stackIn_12_0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param0}, ByteStorage.field_d);
             return stackIn_12_0;
           }
           if (100 <= ArenaIntroductionTutorialLesson.field_l) {
@@ -64,7 +64,7 @@ final class ip extends TileEffect {
             return stackIn_15_0;
           }
           if (BirthDateValidator.a(3, param0)) {
-            stackIn_18_0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, fja.field_b);
+            stackIn_18_0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param0}, fja.field_b);
             return stackIn_18_0;
           }
           if (param1 != -80) {

@@ -169,11 +169,11 @@ final class ShuffleAnimation extends EventAnimation {
             if (!sea.field_j) {
               var6 = NetworkGameClient.field_u;
               var7 = or.field_j;
-              var6.field_a.a(var7, true, 14);
+              var6.field_a.addTextAction(var7, true, 14);
             }
             var8 = NetworkGameClient.field_u;
             var9 = gea.field_f;
-            var8.field_a.a(var9, true, 20);
+            var8.field_a.addTextAction(var9, true, 20);
           }
           if (param0.field_p == 1 &&
             !CreaturePartAnimationSequence.a(125) &&
@@ -182,11 +182,11 @@ final class ShuffleAnimation extends EventAnimation {
             if (!sea.field_j) {
               var10 = NetworkGameClient.field_u;
               var11 = ShapeRasterizerOperator.field_k;
-              var10.field_a.a(var11, true, 14);
+              var10.field_a.addTextAction(var11, true, 14);
             }
             var12 = NetworkGameClient.field_u;
             var13 = PackedCreatureMesh.field_k;
-            var12.field_a.a(var13, true, 20);
+            var12.field_a.addTextAction(var13, true, 20);
           }
           NetworkGameClient.field_u.addLobbyInvitationActions(true);
           NetworkGameClient.field_u.addCurrentGamePlayerActions(114, false);
@@ -196,7 +196,7 @@ final class ShuffleAnimation extends EventAnimation {
           var14 = NetworkGameClient.field_u;
           var3 = PointerXState.field_a;
           var4 = QuickChatCategoryDefinition.field_r;
-          var14.field_a.a(0, false, var3, 0, var4);
+          var14.field_a.layoutActionMenu(0, false, var3, 0, var4);
           if (param1 > -43) {
             var5 = (BattleState) null;
             ShuffleAnimation.findValidChargeDistance(45, (byte) 61, 72, false, 85, (BattleCreature) null, 59, (BattleState) null);

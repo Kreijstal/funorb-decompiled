@@ -102,7 +102,7 @@ final class FlySpecial extends SpecialOrder {
           var2 = var4;
           var9 = new PacketBuffer(var13);
           CreatureType.initializeAttackShapeNameIndex((byte) -121);
-          vi.b(16);
+          FixedCapacityNodeCache.b(16);
           TeleportAnimation.f(-93);
           TargetedAttackEvent.c(7);
           TextureSampleOperator.d(param1 - 109);

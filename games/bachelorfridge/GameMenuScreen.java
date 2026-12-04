@@ -400,7 +400,7 @@ class GameMenuScreen {
         }
         int var2 = CreaturePartAnimationSequence.a(false, TextureLine.field_i) ? 1 : 0;
         String var3 = TextureLine.field_j;
-        var3 = var3 + " " + BoardChange.replaceCharacter((byte) 75, lga.substituteIndexedPlaceholders(true, new String[]{CreaturePartAnimationPose.field_c}, ResetSpecial.a((byte) -48, false, false, var2 != 0)), '#', "<br><br>");
+        var3 = var3 + " " + BoardChange.replaceCharacter((byte) 75, FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{CreaturePartAnimationPose.field_c}, ResetSpecial.a((byte) -48, false, false, var2 != 0)), '#', "<br><br>");
         LinkTextWidget.field_D.drawParagraph(var3, 80, 200, 480, 300, 3518976, -1, 1, 0, 30);
     }
 
@@ -409,9 +409,9 @@ class GameMenuScreen {
         int var3;
         int var4;
         if (TwoAxisScrollPane.field_yb == null) {
-          boolean decompiledSharedTail0 = (ve.field_m == null);
+          boolean decompiledSharedTail0 = (AppletPopupFrameState.field_m == null);
           if (!decompiledSharedTail0) {
-            TwoAxisScrollPane.field_yb = ve.field_m;
+            TwoAxisScrollPane.field_yb = AppletPopupFrameState.field_m;
             decompiledSharedTail0 = (BachelorFridge.field_y != 0);
           }
           if (decompiledSharedTail0) {
@@ -1074,7 +1074,7 @@ class GameMenuScreen {
                   break regionExit2;
                 }
               }
-              lga.c((byte) 119);
+              FridgeRoutePlanner.leaveFullscreen((byte) 119);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -1359,7 +1359,7 @@ class GameMenuScreen {
         String var3;
         int var4;
         var4 = BachelorFridge.field_y;
-        var3 = lr.field_k[param1];
+        var3 = ArenaBoardLayout.field_k[param1];
         if (param0) {
           field_d = (IndexedSprite) null;
         }
@@ -1369,7 +1369,7 @@ class GameMenuScreen {
             kaa.field_m == 0 ||
             11 == DirectionalCreatureParticleSweep.field_o ||
             kaa.field_m == 11) {
-            var3 = lr.field_k[7];
+            var3 = ArenaBoardLayout.field_k[7];
             decompiledFrameRemainder0 = (var4 != 0);
           }
           if (decompiledFrameRemainder0) {
@@ -1382,7 +1382,7 @@ class GameMenuScreen {
                 4 != DirectionalCreatureParticleSweep.field_o &&
                 kaa.field_m != 4) {
                 if (~kaa.field_m == ~DirectionalCreatureParticleSweep.field_o) {
-                  var3 = lr.field_k[7];
+                  var3 = ArenaBoardLayout.field_k[7];
                   if (var4 != 0) {
                     var3 = MassPoisonSpecial.field_t;
                     var3 = BananarangAnimation.field_E;
@@ -1685,7 +1685,7 @@ class GameMenuScreen {
           var2 = FullscreenStatusDialog.updateMembershipSlides(stackIn_6_0, param0 ^ 8456);
           if (var2 == 3) {
             if (null != kga.field_c) {
-              lga.c((byte) 119);
+              FridgeRoutePlanner.leaveFullscreen((byte) 119);
             }
             TextureCubicCurve.openSubscriptionPage(param0 - 38592, CreatureFeedingTutorialLesson.d(-31768));
           }
@@ -1941,7 +1941,7 @@ class GameMenuScreen {
           }
         }
         var20 = a.interpolateRgbGradient(var12, 32, param2 + 16763049, var13);
-        gna.a(true, var20, var5, var10, false, var9 + LinkTextWidget.field_D.field_u);
+        LobbyOptionWidget.a(true, var20, var5, var10, false, var9 + LinkTextWidget.field_D.field_u);
         if (20 == var4Lifetime1 ||
           var4Lifetime1 == 21) {
           var10 = var10 + CreatureAttackAnimation.field_n;

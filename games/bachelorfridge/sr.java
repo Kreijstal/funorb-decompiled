@@ -129,7 +129,7 @@ final class sr {
               } else {
                 stackIn_44_3 = ffa.field_h;
               }
-              stackIn_43_0.field_Z = lga.substituteIndexedPlaceholders(stackIn_43_1, stackIn_43_2, stackIn_44_3);
+              stackIn_43_0.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(stackIn_43_1, stackIn_43_2, stackIn_44_3);
               VerticalScrollbar.field_yb.field_Z = FullscreenNoticeType.field_a;
               ShieldSpecial.field_q = true;
               jj.field_wb.field_u = true;
@@ -230,7 +230,7 @@ final class sr {
                 HomingMissileSpecial.a(param2, (byte) -124);
               }
             }
-            wp.a(false, EffectBatch.field_n, param2, true);
+            DetonateTimedTileChange.a(false, EffectBatch.field_n, param2, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

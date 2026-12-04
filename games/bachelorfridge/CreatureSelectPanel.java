@@ -56,14 +56,14 @@ final class CreatureSelectPanel {
           }
           break;
         }
-        var6 = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(this.field_c), Integer.toString(this.field_f.field_h.field_k)}, BacteriumBubbleAnimation.field_l);
+        var6 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{Integer.toString(this.field_c), Integer.toString(this.field_f.field_h.field_k)}, BacteriumBubbleAnimation.field_l);
         WidgetWrapper.field_z.drawText(MartyrEvent.field_r, 105, 380, 65793, -1);
         TileCaptureFlash.field_g.drawText(MartyrEvent.field_r, 105, 380, 16777215, -1);
         WidgetWrapper.field_z.drawText(var6, 180, 380, param0, -1);
         TileCaptureFlash.field_g.drawText(var6, 180, 380, 16776960, -1);
         SnowAnimation.field_y.draw(490, 430);
         if (this.field_d) {
-          stackIn_17_0 = wda.field_g;
+          stackIn_17_0 = FridgeGridCell.field_g;
         } else {
           stackIn_17_0 = VoronoiNoiseOperator.field_p;
         }

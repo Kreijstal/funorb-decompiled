@@ -7,7 +7,7 @@ final class oe implements so {
     static UiComponent field_c;
     static String field_a;
 
-    final static void a(int param0, PacketBuffer param1, it param2) {
+    final static void a(int param0, PacketBuffer param1, FridgeFoodItem param2) {
         if (param2 == null) {
           return;
         }

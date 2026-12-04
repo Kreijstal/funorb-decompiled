@@ -7,7 +7,7 @@ final class PlayerContextMenu {
     private String field_f;
     UiComponent field_g;
     static Sprite[] field_l;
-    pna field_a;
+    LobbyActionMenu field_a;
     private long field_e;
     private int[] field_c;
     private int field_b;
@@ -25,20 +25,20 @@ final class PlayerContextMenu {
           if (var5 != null) {
             var3 = var5.field_Jb;
             if (var5.field_Wb) {
-              this.field_a.a(lga.substituteIndexedPlaceholders(param0, new String[]{var3}, WidgetTheme.field_a), true, 2);
-              this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var3}, QuickChatCategoryArchive.field_a), true, 3);
+              this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(param0, new String[]{var3}, WidgetTheme.field_a), true, 2);
+              this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var3}, QuickChatCategoryArchive.field_a), true, 3);
             } else {
               if (var5.field_zb) {
-                this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var3}, ChangeAllCreaturesHealthEffect.field_i), true, 2);
+                this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var3}, ChangeAllCreaturesHealthEffect.field_i), true, 2);
               } else {
                 if (!var5.field_gc &&
                   var5.field_Fb && (!var5.field_Zb ||
                   var5.field_zb)) {
-                  this.field_a.a(lga.substituteIndexedPlaceholders(param0, new String[]{var3}, p.field_m), true, 2);
+                  this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(param0, new String[]{var3}, p.field_m), true, 2);
                 }
               }
               if (var5.field_gc) {
-                this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var3}, MidiNote.field_s), true, 3);
+                this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var3}, MidiNote.field_s), true, 3);
               }
             }
           }
@@ -64,21 +64,21 @@ final class PlayerContextMenu {
           this.field_b = param1.field_p;
           if (0 == param1.field_p) {
             if (ShuffleSpecial.field_p == 0) {
-              this.field_a.a(eea.field_c, true, 12);
+              this.field_a.addTextAction(eea.field_c, true, 12);
             }
-            this.field_a.a(BirthDateChatEnableForm.field_D, true, 13);
+            this.field_a.addTextAction(BirthDateChatEnableForm.field_D, true, 13);
           }
           if (param1.field_p == 1) {
             if (IncomingGamePacketState.field_c == 0) {
-              this.field_a.a(ffa.field_i, true, 12);
+              this.field_a.addTextAction(ffa.field_i, true, 12);
             }
-            this.field_a.a(GasCloudAnimation.field_B, true, 13);
+            this.field_a.addTextAction(GasCloudAnimation.field_B, true, 13);
           }
           if (param1.field_p == 2) {
             if (0 == SavedRasterState.field_g) {
-              this.field_a.a(FoodBasketItemList.field_c, true, 12);
+              this.field_a.addTextAction(FoodBasketItemList.field_c, true, 12);
             }
-            this.field_a.a(ho.field_f, true, 13);
+            this.field_a.addTextAction(ho.field_f, true, 13);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -101,7 +101,7 @@ final class PlayerContextMenu {
           ~this.field_e != ~LabeledWidgetContainer.field_F) {
           var3 = this.getTargetDisplayName(param0 - 13144);
           String var2 = var3;
-          this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var3}, LoginPacketKind.field_d), true, 17);
+          this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var3}, LoginPacketKind.field_d), true, 17);
         }
         if (param0 != 21654) {
           field_l = (Sprite[]) null;
@@ -127,21 +127,21 @@ final class PlayerContextMenu {
           if (var4 != null) {
             if (!SnowAnimation.field_w.field_Zb ||
               !(0 > SnowAnimation.field_w.field_Nb)) {
-              this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var5}, FlyCaptureAnimation.field_m), true, 1);
+              this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var5}, FlyCaptureAnimation.field_m), true, 1);
             }
           } else {
             if (var7 != null &&
               SnowAnimation.field_w.field_Fb &&
               SnowAnimation.field_w.field_Rb < SnowAnimation.field_w.field_Pb) {
               if (var7.field_wb) {
-                this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var5}, HailAnimation.field_w), true, 1);
+                this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var5}, HailAnimation.field_w), true, 1);
               } else {
                 if (param1 &&
                   var7.field_Ob) {
-                  this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var5}, BattleState.field_q), true, 0);
-                  this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var5}, CreatureProfile.field_r), true, 1);
+                  this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var5}, BattleState.field_q), true, 0);
+                  this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var5}, CreatureProfile.field_r), true, 1);
                 } else {
-                  this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var5}, FloatingNotice.field_m), true, 0);
+                  this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var5}, FloatingNotice.field_m), true, 0);
                 }
               }
             }
@@ -244,33 +244,33 @@ final class PlayerContextMenu {
             var6 = DisableAnimation.a((byte) 5, this.field_j) ? 1 : 0;
             if (var5 == null &&
               var6 == 0) {
-              this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, ClippedThickRectangleRasterizer.field_a), true, 4);
-              this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, TargetedAttackEvent.field_v), true, 6);
+              this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var7}, ClippedThickRectangleRasterizer.field_a), true, 4);
+              this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var7}, TargetedAttackEvent.field_v), true, 6);
               if (param0 != null &&
                 2 != param2 &&
                 !AlphaWidgetContainer.field_I) {
                 this.field_c = param0;
-                this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, VerticalGradientOperator.field_n), true, 19);
+                this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var7}, VerticalGradientOperator.field_n), true, 19);
               }
             }
             if (var5 != null) {
               if (!MembershipBenefitsArchiveState.isActivePrivateChatRecipient((byte) -24, this.field_j) &&
                 !AlphaWidgetContainer.field_I) {
                 if (!sea.field_j) {
-                  this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, DirectionalCreatureParticleBurst.field_m), true, 8);
+                  this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var7}, DirectionalCreatureParticleBurst.field_m), true, 8);
                 }
-                this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, lga.field_i), true, 18);
+                this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var7}, FridgeRoutePlanner.field_i), true, 18);
                 if (param0 != null) {
                   this.field_c = param0;
-                  this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, VerticalGradientOperator.field_n), true, 19);
+                  this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var7}, VerticalGradientOperator.field_n), true, 19);
                 }
               }
-              this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, BirthDateValidator.field_g), true, 5);
+              this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var7}, BirthDateValidator.field_g), true, 5);
             }
             if (var6 == 0) {
               return;
             }
-            this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, MandelbrotOperator.field_n), true, 7);
+            this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var7}, MandelbrotOperator.field_n), true, 7);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -348,12 +348,12 @@ final class PlayerContextMenu {
         if (!param0) {
           discarded$1 = this.getTargetDisplayName(-99);
         }
-        stackIn_6_0 = (null != this.field_a) && (this.field_a.g(0));
+        stackIn_6_0 = (null != this.field_a) && (this.field_a.cancelOnEscape(0));
         return stackIn_6_0;
     }
 
     final boolean handlePlayerContextMenuInput(boolean param0, boolean param1, int param2, int param3, int param4) {
-        int var6 = this.field_a.b(param1, 74);
+        int var6 = this.field_a.pollSelectedAction(param1, 74);
         if (var6 == -2) {
           return false;
         }
@@ -378,7 +378,7 @@ final class PlayerContextMenu {
           var4.writeCipheredByte(85, (byte) 117);
           StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 2;
           var5 = StandardContentDialog.field_fb.position;
-          IndentedTextBuilder.a(param1.field_g, var4, (byte) -116);
+          IndentedTextBuilder.writeGameOptionEntry(param1.field_g, var4, (byte) -116);
           var4.writeByte(param0, 0);
           var4.writeByte(param3, param2 ^ param2);
           StandardContentDialog.field_fb.writeLengthShort((byte) -88, StandardContentDialog.field_fb.position - var5);
@@ -389,7 +389,7 @@ final class PlayerContextMenu {
 
     private final boolean openPlayerReportDialog(int param0, int param1, int param2) {
         if (param0 == 17) {
-          HslAdjustOperator.field_n = new uq(this.field_g.field_D, this.field_g.field_M, this.field_g.field_sb, this.field_g.field_p, param1, BoundedRandomAccessFile.field_d, mda.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, DefeatedCreatureEntry.field_k, this.field_j, this.field_e);
+          HslAdjustOperator.field_n = new ReportReasonDialog(this.field_g.field_D, this.field_g.field_M, this.field_g.field_sb, this.field_g.field_p, param1, BoundedRandomAccessFile.field_d, mda.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, DefeatedCreatureEntry.field_k, this.field_j, this.field_e);
           return true;
         }
         if (param2 != -12211) {
@@ -433,7 +433,7 @@ final class PlayerContextMenu {
 
     PlayerContextMenu(UiComponent param0, long param1, String param2, String param3, int param4, int param5, int[] param6) {
         try {
-          this.field_a = new pna(SpecialOrder.field_o);
+          this.field_a = new LobbyActionMenu(SpecialOrder.field_o);
           this.field_f = param3;
           this.field_j = param2;
           this.field_k = param4;

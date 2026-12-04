@@ -20,7 +20,7 @@ final class WhiteNoiseOperator extends TextureOperator {
           }
           return;
         }
-        uq.h(-28716);
+        ReportReasonDialog.h(-28716);
         if (param0 >= 115) {
           Crc32Table.a(18, (byte) 117);
           return;

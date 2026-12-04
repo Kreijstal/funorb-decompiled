@@ -43,7 +43,7 @@ final class rba {
     }
 
     final static byte[] getNoisePermutationTable(int param0, int param1) {
-        uw var2;
+        NoisePermutationCacheEntry var2;
         byte[] var3;
         Random var4;
         int var5;
@@ -58,7 +58,7 @@ final class rba {
         if (param1 >= -82) {
           return (byte[]) null;
         }
-        var2 = (uw) (it.field_o.a(118, (long)param0));
+        var2 = (NoisePermutationCacheEntry) (FridgeFoodItem.field_o.getCachedNode(118, (long)param0));
         if (var2 == null) {
           var11 = new byte[512];
           var10 = var11;
@@ -75,8 +75,8 @@ final class rba {
             var3[511 - var5Lifetime1] = (byte) var8;
             var3[var6] = (byte) var8;
           }
-          var2 = new uw(var11);
-          it.field_o.a(var2, (long)param0, 83);
+          var2 = new NoisePermutationCacheEntry(var11);
+          FridgeFoodItem.field_o.cacheNode(var2, (long)param0, 83);
         }
         return var2.field_n;
     }

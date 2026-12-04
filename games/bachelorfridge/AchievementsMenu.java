@@ -234,7 +234,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
           var11 += 20;
           var10_int++;
         }
-        var10 = vl.field_a + Integer.toString(vi.field_d[var2]);
+        var10 = IceTrayTopSpriteState.field_a + Integer.toString(FixedCapacityNodeCache.field_d[var2]);
         TileCaptureFlash.field_g.drawText(var10, 405, 380, 16777215, -1);
         return;
     }

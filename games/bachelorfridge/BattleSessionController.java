@@ -236,15 +236,15 @@ final class BattleSessionController {
         }
     }
 
-    final static wda[][] createDefaultFridgeTiles(int param0) {
+    final static FridgeGridCell[][] createDefaultFridgeTiles(int param0) {
         int var2 = 0;
         int var3 = 0;
-        wda[][] var1;
+        FridgeGridCell[][] var1;
         int var4;
         int var5;
-        wda[][] var6;
+        FridgeGridCell[][] var6;
         var5 = BachelorFridge.field_y;
-        var6 = new wda[6][10];
+        var6 = new FridgeGridCell[6][10];
         var1 = var6;
         if (param0 != 1) {
           BattleSessionController.createDefaultFridgeTiles(11);
@@ -257,17 +257,17 @@ final class BattleSessionController {
                 var4 = (byte)(var4 | 2);
                 var4 = (byte)(var4 | 8);
                 var4 = (byte)(var4 | 4);
-                var6[var2][var3] = new wda((byte) var4, 2);
+                var6[var2][var3] = new FridgeGridCell((byte) var4, 2);
               } else {
                 if (jf.field_n[var3][var2] != 3) {
                   var4 = 4;
-                  var6[var2][var3] = new wda((byte) var4, 0);
+                  var6[var2][var3] = new FridgeGridCell((byte) var4, 0);
                 } else {
                   var4 = (byte)(var4 | 2);
                   var4 = (byte)(var4 | 8);
                   var4 = (byte)(var4 | 1);
                   var4 = (byte)(var4 | 4);
-                  var6[var2][var3] = new wda((byte) var4, 3);
+                  var6[var2][var3] = new FridgeGridCell((byte) var4, 3);
                 }
               }
             } else {
@@ -275,7 +275,7 @@ final class BattleSessionController {
               var4 = (byte)(var4 | 8);
               var4 = (byte)(var4 | 1);
               var4 = (byte)(var4 | 4);
-              var6[var2][var3] = new wda((byte) var4, 1);
+              var6[var2][var3] = new FridgeGridCell((byte) var4, 1);
             }
           }
         }

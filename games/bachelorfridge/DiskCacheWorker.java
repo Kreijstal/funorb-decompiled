@@ -23,7 +23,7 @@ final class DiskCacheWorker implements Runnable {
           while (!this.field_c) {
             var2 = this.field_e;
             synchronized (var2) {
-              var7 = (DiskCacheRequest) (this.field_e.a(true));
+              var7 = (DiskCacheRequest) (this.field_e.removeFirst(true));
               if (var7 != null) {
                 this.field_b = this.field_b - 1;
                 decompiledRegionSelector0 = 1;
@@ -205,7 +205,7 @@ final class DiskCacheWorker implements Runnable {
           if (param1 != -6778) {
             this.field_a = (Thread) null;
           }
-          this.field_e.a(param0, (byte) 106);
+          this.field_e.addLast(param0, (byte) 106);
           this.field_b = this.field_b + 1;
           this.field_e.notifyAll();
         }
@@ -231,7 +231,7 @@ final class DiskCacheWorker implements Runnable {
           var5 = -20 / ((param1 - 63) / 40);
           var6 = this.field_e;
           synchronized (var6) {
-            var7 = (DiskCacheRequest) (this.field_e.a(-122));
+            var7 = (DiskCacheRequest) (this.field_e.beginForward(-122));
             while (var7 != null) {
               if ((long)param0 == var7.secondaryKey &&
                 param2 == var7.field_w &&
@@ -241,7 +241,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_9_0 = var4;
                 return stackIn_9_0;
               }
-              var7 = (DiskCacheRequest) (this.field_e.a((byte) 122));
+              var7 = (DiskCacheRequest) (this.field_e.nextForward((byte) 122));
             }
           }
           var4.field_t = param2.read(param0, (byte) -5);

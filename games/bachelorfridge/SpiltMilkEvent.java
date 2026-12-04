@@ -159,7 +159,7 @@ final class SpiltMilkEvent extends SpecialEvent {
           if (!StatusEffectInfo.b(true)) {
             if (kga.field_c != null &&
               kga.field_c.field_f) {
-              lga.c((byte) 112);
+              FridgeRoutePlanner.leaveFullscreen((byte) 112);
               pja.field_e.showDialog((UiWidget) (new FullscreenStatusDialog(pja.field_e, r.field_m)), (byte) 93);
             }
             return;

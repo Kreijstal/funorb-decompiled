@@ -25,11 +25,11 @@ final class FreezerAssetLoader extends pu {
         int var2_intLifetime1;
         int var2_intLifetime2;
         System.gc();
-        gna.f((byte) -98);
+        LobbyOptionWidget.refreshFridgeSurfaceSprites((byte) -98);
         ArchiveRequest.field_r = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, param0 ^ 43, "basic", "freezer_side");
         kja.field_e = FullHealEvent.loadFirstColorSpriteByName("ice_cube", param1, "basic", (byte) 113);
         GameMenuScreen.field_d = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "ice_tray_mid");
-        vl.field_c = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "ice_tray_top");
+        IceTrayTopSpriteState.field_c = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "ice_tray_top");
         SpriteTileOperator.field_r = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "ice_tray_lower");
         BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "freezer_open");
         PerlinNoiseOperator.field_y = pi.loadColorSpriteFramesByName(param1, param0 ^ 8871, "basic", "food_icons");
@@ -107,7 +107,7 @@ final class FreezerAssetLoader extends pu {
         MoveInfoPanel.field_a = FullHealEvent.loadFirstColorSpriteByName("bag_hover", param1, "basic", (byte) 88);
         ConsumeCreatureRemainsEffect.field_k = FullHealEvent.loadFirstColorSpriteByName("bag_bg", param1, "basic", (byte) -108);
         kga.field_d = FullHealEvent.loadFirstColorSpriteByName("bag_full_hover", param1, "basic", (byte) -111);
-        ve.field_l = pi.loadColorSpriteFramesByName(param1, param0 - 8801, "basic", "arena_entrance_anim");
+        AppletPopupFrameState.field_l = pi.loadColorSpriteFramesByName(param1, param0 - 8801, "basic", "arena_entrance_anim");
         BattleEffectParticle.field_k = FullHealEvent.loadFirstColorSpriteByName("arena_sign_off", param1, "basic", (byte) -100);
         EncodedUsernameCredentials.field_e = FullHealEvent.loadFirstColorSpriteByName("arena_sign_on", param1, "basic", (byte) 116);
         ShoppingBagTutorialLesson.field_n = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "bin");

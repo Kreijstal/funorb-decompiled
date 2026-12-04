@@ -85,12 +85,12 @@ final class gb extends IntrusiveNode {
               var4 = var4 + (var6 + DiveBomberAnimation.nextIntBelowBound(var5, BacteriumVerticalStepAnimation.field_n, param1 ^ -2130706433));
               gs.field_c[var7] = var4;
               TextureRectangle.field_h[var7] = DiveBomberAnimation.nextIntBelowBound(120, BacteriumVerticalStepAnimation.field_n, param1 + 2130706433) + 70;
-              wda.field_b[var7] = DiveBomberAnimation.nextIntBelowBound(120, BacteriumVerticalStepAnimation.field_n, -2147483648) + 70;
+              FridgeGridCell.field_b[var7] = DiveBomberAnimation.nextIntBelowBound(120, BacteriumVerticalStepAnimation.field_n, -2147483648) + 70;
             }
             MatchResultCreatureEntry.field_f = true;
           }
           for (var4 = 0; var4 < gs.field_c.length; var4++) {
-            SoftwareRasterizer.fillCircleAlpha((wda.field_b[var4] * var3 >> 9) + 362 - var3 + 137, -(param0 * TextureRectangle.field_h[var4] * param0 >> 17) + gs.field_c[var4], 30 + (param0 * wda.field_b[var4] >> 12), 16777215, 128 <= param0 ? 256 - param0 >> 1 : param0 >> 1);
+            SoftwareRasterizer.fillCircleAlpha((FridgeGridCell.field_b[var4] * var3 >> 9) + 362 - var3 + 137, -(param0 * TextureRectangle.field_h[var4] * param0 >> 17) + gs.field_c[var4], 30 + (param0 * FridgeGridCell.field_b[var4] >> 12), 16777215, 128 <= param0 ? 256 - param0 >> 1 : param0 >> 1);
           }
         }
         var4 = (var2_int * 53 >> 8) + 84;

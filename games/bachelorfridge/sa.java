@@ -186,7 +186,7 @@ final class sa extends pu {
               var9 = stackIn_12_0;
               if (var17 == null) {
                 var8_ref_ema = new LobbyPlayerEntry(var18, var19, var3_long);
-                LoginCredentials.field_c.a(var8_ref_ema, param0 + 98, var3_long);
+                LoginCredentials.field_c.put(var8_ref_ema, param0 + 98, var3_long);
               } else {
                 if (var9 != 0) {
                   var17.setNames(var18, param0 + 7, var19);
@@ -236,10 +236,10 @@ final class sa extends pu {
             }
             if (var2 == 8) {
               var3 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 97);
-              var4_ref_uha = (uha) (FridgeScreen.field_g.a((long)var3, (byte) -87));
+              var4_ref_uha = (uha) (FridgeScreen.field_g.findFirstByKey((long)var3, (byte) -87));
               if (var4_ref_uha == null) {
                 var4_ref_uha = new uha(ld.field_q);
-                FridgeScreen.field_g.a(var4_ref_uha, 91, (long)var3);
+                FridgeScreen.field_g.put(var4_ref_uha, 91, (long)var3);
               }
               FlyEvent.a(var4_ref_uha, var1, 80, true);
               SpiltMilkSpecial.a(var4_ref_uha, 0);
@@ -248,7 +248,7 @@ final class sa extends pu {
             if (var2 == 9) {
               var3Lifetime4 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 54);
               var4 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(16711935);
-              var29 = (uha) (FridgeScreen.field_g.a((long)var3Lifetime4, (byte) -87));
+              var29 = (uha) (FridgeScreen.field_g.findFirstByKey((long)var3Lifetime4, (byte) -87));
               if (var29 != null) {
                 if (var4 != 0) {
                   var29.field_Mb = DiveBomberAnimation.field_x;
@@ -274,7 +274,7 @@ final class sa extends pu {
               if (var2 == 13) {
                 var3Lifetime5 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 100);
                 var4Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(16711935);
-                var27_ref = (uha) (FridgeScreen.field_g.a((long)var3Lifetime5, (byte) -87));
+                var27_ref = (uha) (FridgeScreen.field_g.findFirstByKey((long)var3Lifetime5, (byte) -87));
                 if (var27_ref == null) {
                   return;
                 }
@@ -299,7 +299,7 @@ final class sa extends pu {
                     var7 = ImageProducerRasterBuffer.a(var3_longLifetime2, 28791);
                     if (var7 == null) {
                       var7 = new LobbyPlayerEntry(var25, var26, var3_longLifetime2);
-                      CachedRasterTextureProvider.field_i.a(var7, param0 + 98, var3_longLifetime2);
+                      CachedRasterTextureProvider.field_i.put(var7, param0 + 98, var3_longLifetime2);
                       SnowAnimation.field_w.field_Rb = SnowAnimation.field_w.field_Rb + 1;
                     }
                     var7.field_Jb = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 106);
@@ -336,10 +336,10 @@ final class sa extends pu {
                   if (var2 == 21) {
                     var3Lifetime5 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 51);
                     if (var3Lifetime5 != 0) {
-                      wda.field_a = (long)var3Lifetime5 + MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
+                      FridgeGridCell.field_a = (long)var3Lifetime5 + MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
                       return;
                     }
-                    wda.field_a = 0L;
+                    FridgeGridCell.field_a = 0L;
                     return;
                   }
                   if (var2 == 22) {
@@ -391,7 +391,7 @@ final class sa extends pu {
               return;
             }
             var3Lifetime6 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 72);
-            var14 = (uha) (FridgeScreen.field_g.a((long)var3Lifetime6, (byte) -87));
+            var14 = (uha) (FridgeScreen.field_g.findFirstByKey((long)var3Lifetime6, (byte) -87));
             var28 = var14;
             if (var14 == null) {
               return;
@@ -410,7 +410,7 @@ final class sa extends pu {
             var3_ref_emaLifetime1.unlinkSecondary(0);
             var3_ref_emaLifetime1 = (LobbyPlayerEntry) (bia.field_g.nextForward(0));
           }
-          var3_ref_emaLifetime2 = (LobbyPlayerEntry) (LoginCredentials.field_c.b((byte) -73));
+          var3_ref_emaLifetime2 = (LobbyPlayerEntry) (LoginCredentials.field_c.beginIteration((byte) -73));
           while (var3_ref_emaLifetime2 != null) {
             if (var3_ref_emaLifetime2.field_wb ||
               var3_ref_emaLifetime2.field_Ob) {
@@ -421,7 +421,7 @@ final class sa extends pu {
               var3_ref_emaLifetime2.field_wb = false;
               BattleScreen.insertSortedSocialEntry((byte) 38, var3_ref_emaLifetime2);
             }
-            var3_ref_emaLifetime2 = (LobbyPlayerEntry) (LoginCredentials.field_c.a(param0 - 25170));
+            var3_ref_emaLifetime2 = (LobbyPlayerEntry) (LoginCredentials.field_c.next(param0 - 25170));
           }
           if (var2 == 1 &&
             null != SnowAnimation.field_w) {
@@ -432,7 +432,7 @@ final class sa extends pu {
             SnowAnimation.field_w = new uha(ld.field_q);
             SnowAnimation.field_w.setSecondaryKey(true, (long)var3Lifetime1);
             FlyEvent.a(SnowAnimation.field_w, var1, 54, false);
-            wda.field_a = 0L;
+            FridgeGridCell.field_a = 0L;
           } else {
             SnowAnimation.field_w = null;
           }

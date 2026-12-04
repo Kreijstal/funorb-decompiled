@@ -355,7 +355,7 @@ final class BattleCreature extends CreatureProfile {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          this.field_t = (int)it.field_c[this.field_k[0]];
+          this.field_t = (int)FridgeFoodItem.field_c[this.field_k[0]];
           if (this.hp > this.field_t) {
             this.hp = this.field_t;
           }
@@ -425,22 +425,22 @@ final class BattleCreature extends CreatureProfile {
         int var8 = 0;
         var8 = BachelorFridge.field_y;
         try {
-          param0.a(this.rosterSlot + ": " + this.field_o.field_f, 4819);
-          param0.a(109, 2);
-          param0.a("x: " + this.tileX + " y: " + this.tileY, 4819);
-          param0.a("hp: " + this.hp + "/" + this.field_t, 4819);
+          param0.appendLine(this.rosterSlot + ": " + this.field_o.field_f, 4819);
+          param0.adjustIndentation(109, 2);
+          param0.appendLine("x: " + this.tileX + " y: " + this.tileY, 4819);
+          param0.appendLine("hp: " + this.hp + "/" + this.field_t, 4819);
           var3_int = 99 % ((-30 - param1) / 56);
           if (this.splitId != 0) {
-            param0.a("splitid: " + this.splitId, 4819);
+            param0.appendLine("splitid: " + this.splitId, 4819);
           }
           if (this.statusId != 0) {
-            param0.a("status: " + pna.field_zb[this.statusId].name + " (" + this.statusTurns + " turns)", 4819);
+            param0.appendLine("status: " + LobbyActionMenu.field_zb[this.statusId].name + " (" + this.statusTurns + " turns)", 4819);
           }
           if (37 == this.statusId) {
-            param0.a("friendly: " + this.friendly, 4819);
+            param0.appendLine("friendly: " + this.friendly, 4819);
           }
           if (this.shield != 0) {
-            param0.a("shield: " + this.shield, 4819);
+            param0.appendLine("shield: " + this.shield, 4819);
           }
           var4 = 0;
           while (var4 < 5) {
@@ -453,15 +453,15 @@ final class BattleCreature extends CreatureProfile {
               var6 = CreaturePartAnimationReference.findMoveDefinitionById(-80, this.field_o.field_g.field_b[var5]);
               var7 = this.field_K[var4];
               if (var7 == 0) {
-                param0.a("move " + var4 + ": " + var6.name, 4819);
+                param0.appendLine("move " + var4 + ": " + var6.name, 4819);
               } else {
-                param0.a("move " + var4 + ": " + var6.name + " (cooldown " + var7 + ")", 4819);
+                param0.appendLine("move " + var4 + ": " + var6.name + " (cooldown " + var7 + ")", 4819);
               }
             }
             var4++;
           }
-          param0.a("Creature checksum: " + Integer.toString(this.computeCreatureChecksum(96), 16), 4819);
-          param0.a(115, -2);
+          param0.appendLine("Creature checksum: " + Integer.toString(this.computeCreatureChecksum(96), 16), 4819);
+          param0.adjustIndentation(115, -2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1179,12 +1179,12 @@ final class BattleCreature extends CreatureProfile {
           this.statusId = param1;
           this.statusTurns = 1 + is.field_b[this.statusId];
           if (16 == param1) {
-            var3_double = 100.0 * ((double)this.hp / it.field_c[this.field_k[0]]);
+            var3_double = 100.0 * ((double)this.hp / FridgeFoodItem.field_c[this.field_k[0]]);
             var5 = this.field_k[0] + 1;
             if (var5 > 5) {
               var5 = 5;
             }
-            this.hp = (int)(var3_double * it.field_c[var5] / 100.0);
+            this.hp = (int)(var3_double * FridgeFoodItem.field_c[var5] / 100.0);
           }
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1277,7 +1277,7 @@ final class BattleCreature extends CreatureProfile {
           this.ownerIndex = param2;
           this.splitId = 0;
           this.rosterSlot = param3;
-          this.field_t = (int)it.field_c[this.field_k[0]];
+          this.field_t = (int)FridgeFoodItem.field_c[this.field_k[0]];
           this.hp = this.field_t;
           this.field_s = 4;
           this.field_K = new int[this.field_m.length];

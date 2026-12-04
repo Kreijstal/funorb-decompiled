@@ -115,9 +115,9 @@ final class CreaturePoseEffect extends EventEffect {
             var7.field_sb = 0;
             if (!ZombiesEvent.d(-119)) {
               var9_ref_String = SnowAnimation.field_w.field_Jb;
-              GzipDecompressor.field_a.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var9_ref_String}, HomingMissileSpecial.field_r).toUpperCase();
+              GzipDecompressor.field_a.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var9_ref_String}, HomingMissileSpecial.field_r).toUpperCase();
               VerticalScrollbar.field_yb.setBounds(40, 31407, ho.field_g.field_sb, 0, -40 + ho.field_g.field_p);
-              VerticalScrollbar.field_yb.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var9_ref_String}, ne.field_n);
+              VerticalScrollbar.field_yb.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var9_ref_String}, ne.field_n);
               var8 = VerticalScrollbar.field_yb;
               decompiledFrameRemainder1 = (var19 != 0);
             }
@@ -139,7 +139,7 @@ final class CreaturePoseEffect extends EventEffect {
               PlayerContextMenu.field_i.field_eb = TextureShape.field_b.field_eb;
               if (DialogMessagePane.field_J > 0) {
                 if (DialogMessagePane.field_J != 1) {
-                  var10_ref_String = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(DialogMessagePane.field_J)}, CreatureProfileDialog.field_y);
+                  var10_ref_String = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{Integer.toString(DialogMessagePane.field_J)}, CreatureProfileDialog.field_y);
                   if (var19 != 0) {
                     var10_ref_String = mu.field_m;
                   }
@@ -155,7 +155,7 @@ final class CreaturePoseEffect extends EventEffect {
               PlaceCreatureEffect.field_j.setBounds(40, 31407, -var9 + ho.field_g.field_sb, var9, ho.field_g.field_p - 40);
               PlaceCreatureEffect.field_j.field_Z = SplitEvent.field_q.toUpperCase();
               stackIn_20_0 = PlaceCreatureEffect.field_j;
-              stackIn_21_1 = (param0) && (wda.field_a == 0L);
+              stackIn_21_1 = (param0) && (FridgeGridCell.field_a == 0L);
               stackIn_20_0.field_u = stackIn_21_1;
               var8 = PlaceCreatureEffect.field_j;
               var10 = 2;
@@ -294,7 +294,7 @@ final class CreaturePoseEffect extends EventEffect {
                       decompiledSharedTail2 = (var19 != 0);
                     }
                     if (decompiledSharedTail2) {
-                      var14_ref_String = lga.substituteIndexedPlaceholders(true, new String[]{(String) (var11_ref)}, ec.field_b);
+                      var14_ref_String = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{(String) (var11_ref)}, ec.field_b);
                     }
                   } else {
                     var13_ref_String = LinkTextWidget.field_H;
@@ -304,7 +304,7 @@ final class CreaturePoseEffect extends EventEffect {
                       decompiledSharedTail1 = (var19 != 0);
                     }
                     if (decompiledSharedTail1) {
-                      var14_ref_String = lga.substituteIndexedPlaceholders(true, new String[]{(String) (var11_ref)}, EdgeDetectOperator.field_p);
+                      var14_ref_String = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{(String) (var11_ref)}, EdgeDetectOperator.field_p);
                     }
                   }
                   MusicPatchPcmStream.field_m = "<col=A00000>" + var13_ref_String + "<br>" + var14_ref_String;
@@ -313,7 +313,7 @@ final class CreaturePoseEffect extends EventEffect {
               if ((decompiledFrameRemainder1) && (!(var10 < 2) || var19 != 0) && (DelegatingCanvas.field_b != null ||
                 null != DropTargetWidgetContainer.field_F ||
                 null != ProceduralTextureMetadata.field_c ||
-                null != wda.field_c)) {
+                null != FridgeGridCell.field_c)) {
                 var11 = 0;
                 var12 = 0;
                 var13Lifetime1 = 0;
@@ -340,9 +340,9 @@ final class CreaturePoseEffect extends EventEffect {
                         var13Lifetime1 = var18_int;
                       }
                     }
-                    if (null != wda.field_c &&
-                      wda.field_c[var16] != null) {
-                      var15 = var15 | wda.field_c[var16][var17_int];
+                    if (null != FridgeGridCell.field_c &&
+                      FridgeGridCell.field_c[var16] != null) {
+                      var15 = var15 | FridgeGridCell.field_c[var16][var17_int];
                     }
                     if (null != ProceduralTextureMetadata.field_c &&
                       null != ProceduralTextureMetadata.field_c[var16]) {
@@ -426,21 +426,21 @@ final class CreaturePoseEffect extends EventEffect {
                       decompiledSharedTail0 = (var19 != 0);
                     }
                     if (decompiledSharedTail0) {
-                      MusicPatchPcmStream.field_m = lga.substituteIndexedPlaceholders(true, new String[]{WidgetWrapper.field_B}, AccountNameValidation.field_c);
+                      MusicPatchPcmStream.field_m = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{WidgetWrapper.field_B}, AccountNameValidation.field_c);
                     }
                   }
                 }
               }
             }
-            if (wda.field_a != 0L) {
-              var9 = (int)(-MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) + wda.field_a);
+            if (FridgeGridCell.field_a != 0L) {
+              var9 = (int)(-MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) + FridgeGridCell.field_a);
               var9 = (var9 + 999) / 1000;
               if (var9 < 1) {
                 var9 = 1;
               }
-              var8.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(var9)}, CreaturePoseAnimation.field_p);
+              var8.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{Integer.toString(var9)}, CreaturePoseAnimation.field_p);
             }
-            StampedeSpecial.field_t.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(SnowAnimation.field_w.field_Rb), Integer.toString(SnowAnimation.field_w.field_Pb)}, CreaturePartTransform.field_b);
+            StampedeSpecial.field_t.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{Integer.toString(SnowAnimation.field_w.field_Rb), Integer.toString(SnowAnimation.field_w.field_Pb)}, CreaturePartTransform.field_b);
           }
           stackIn_167_0 = DisableMoveSlotEffect.field_i;
           stackIn_167_1 = 19842;
@@ -468,7 +468,7 @@ final class CreaturePoseEffect extends EventEffect {
             if (0 != FloatingNotice.field_h.field_R) {
               ArchiveProceduralTextureProvider.field_e = false;
             }
-            wp.a(false, SnowAnimation.field_w, param3, false);
+            DetonateTimedTileChange.a(false, SnowAnimation.field_w, param3, false);
           }
           var5_int = -73 / ((param4 - 27) / 42);
           return;

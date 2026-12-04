@@ -142,19 +142,19 @@ abstract class CreatureEvent extends BattleUpdate {
           if (param3.field_Zb && (2 == param3.field_Lb ||
             !(BananarangSpecial.field_r < 2))) {
             var9 = NetworkGameClient.field_u;
-            var10 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, ClamsEvent.field_s);
-            var9.field_a.a(var10, true, 10);
+            var10 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param0}, ClamsEvent.field_s);
+            var9.field_a.addTextAction(var10, true, 10);
           }
           NetworkGameClient.field_u.addLobbyInvitationActions(true);
           if (param1) {
             if (BoardTileType.field_i != NetworkGameClient.field_u.field_k) {
               var13 = NetworkGameClient.field_u;
-              var14 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, BevelOperator.field_k);
-              var13.field_a.a(var14, true, 15);
+              var14 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param0}, BevelOperator.field_k);
+              var13.field_a.addTextAction(var14, true, 15);
             } else {
               var11 = NetworkGameClient.field_u;
-              var12 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, TwoAxisScrollPane.field_wb);
-              var11.field_a.a(var12, true, 16);
+              var12 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param0}, TwoAxisScrollPane.field_wb);
+              var11.field_a.addTextAction(var12, true, 16);
             }
           }
           var15 = NetworkGameClient.field_u;
@@ -163,7 +163,7 @@ abstract class CreatureEvent extends BattleUpdate {
           }
           var5 = PointerXState.field_a;
           var6 = QuickChatCategoryDefinition.field_r;
-          var15.field_a.a(0, false, var5, 0, var6);
+          var15.field_a.layoutActionMenu(0, false, var5, 0, var6);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

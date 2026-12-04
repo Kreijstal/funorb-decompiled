@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vi {
+final class FixedCapacityNodeCache {
     static IndexedSprite field_f;
     static int[] field_d;
     static long field_a;
@@ -10,26 +10,26 @@ final class vi {
     private DualLinkDeque field_c;
     private int field_b;
 
-    final void a(DualLinkNode param0, long param1, int param2) {
+    final void cacheNode(DualLinkNode param0, long param1, int param2) {
         DualLinkNode var5 = null;
         try {
           if (param2 <= 64) {
-            vi.b(13);
+            FixedCapacityNodeCache.b(13);
           }
           if (0 != this.field_b) {
             this.field_b = this.field_b - 1;
           } else {
-            var5 = this.field_c.a(true);
+            var5 = this.field_c.removeFirst(true);
             var5.unlink(false);
             var5.unlinkSecondary(0);
             if (var5 == this.field_e) {
-              var5 = this.field_c.a(true);
+              var5 = this.field_c.removeFirst(true);
               var5.unlink(false);
               var5.unlinkSecondary(0);
             }
           }
           this.field_g.put(param1, (byte) -97, param0);
-          this.field_c.a(param0, (byte) -107);
+          this.field_c.addLast(param0, (byte) -107);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "vi.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
@@ -60,18 +60,18 @@ final class vi {
         field_d = null;
     }
 
-    final DualLinkNode a(int param0, long param1) {
+    final DualLinkNode getCachedNode(int param0, long param1) {
         if (param0 < 98) {
           return (DualLinkNode) null;
         }
         DualLinkNode var4 = (DualLinkNode) (this.field_g.get(true, param1));
         if (var4 != null) {
-          this.field_c.a(var4, (byte) 115);
+          this.field_c.addLast(var4, (byte) 115);
         }
         return var4;
     }
 
-    vi(int param0) {
+    FixedCapacityNodeCache(int param0) {
         int var2 = 0;
         this.field_e = new DualLinkNode();
         this.field_c = new DualLinkDeque();

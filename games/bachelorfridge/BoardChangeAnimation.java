@@ -46,7 +46,7 @@ final class BoardChangeAnimation extends AnimationNode {
     }
 
     final static void a(int param0, boolean param1, int param2, int param3, int param4, uha param5, int param6, int param7) {
-        gna[][] stackIn_36_0 = null;
+        LobbyOptionWidget[][] stackIn_36_0 = null;
         int stackIn_37_1 = 0;
         int stackIn_55_0 = 0;
         int stackIn_56_1 = 0;
@@ -56,7 +56,7 @@ final class BoardChangeAnimation extends AnimationNode {
         StringBuilder stackIn_105_1 = null;
         String stackIn_106_2 = null;
         RuntimeException decompiledCaughtException = null;
-        gna[] var8 = null;
+        LobbyOptionWidget[] var8 = null;
         int var8_int = 0;
         RuntimeException var8_ref = null;
         int var9 = 0;
@@ -64,13 +64,13 @@ final class BoardChangeAnimation extends AnimationNode {
         int[] var10_ref_int__ = null;
         int var11 = 0;
         int var12 = 0;
-        gna var13 = null;
+        LobbyOptionWidget var13 = null;
         int var13_int = 0;
         int var14 = 0;
         int var15 = 0;
-        gna[] var16 = null;
+        LobbyOptionWidget[] var16 = null;
         int[] var17 = null;
-        gna[] var18 = null;
+        LobbyOptionWidget[] var18 = null;
         int[] var19 = null;
         int var10Lifetime1;
         int var13_intLifetime1;

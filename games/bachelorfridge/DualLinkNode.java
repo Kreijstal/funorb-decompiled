@@ -94,16 +94,16 @@ class DualLinkNode extends IntrusiveNode {
           SuperSpeedAnimation.field_v = 0;
           FridgeStainPlacement.field_j.clear(71);
           HazmatAnimation.field_v.clear(59);
-          var1 = wja.field_m.b((byte) -73);
+          var1 = wja.field_m.beginIteration((byte) -73);
           while (var1 != null) {
             var1.unlinkSecondary(0);
-            var1 = wja.field_m.a(-25177);
+            var1 = wja.field_m.next(-25177);
           }
           int var2 = -42 / ((param0 - 35) / 54);
-          var1Lifetime1 = HomingMissileSpecial.field_s.b((byte) -73);
+          var1Lifetime1 = HomingMissileSpecial.field_s.beginIteration((byte) -73);
           while (var1Lifetime1 != null) {
             var1Lifetime1.unlinkSecondary(0);
-            var1Lifetime1 = HomingMissileSpecial.field_s.a(-25177);
+            var1Lifetime1 = HomingMissileSpecial.field_s.next(-25177);
           }
           um.field_c = 0;
         } catch (RuntimeException runtimeException) {

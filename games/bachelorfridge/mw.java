@@ -43,7 +43,7 @@ final class mw extends TileEffect {
         this.a(64 + param0, 8192, param2, 64 + param2, 32 + param0);
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean containsCurrentPasswordIgnoringCase(String param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_8_0 = false;
         RuntimeException stackIn_11_0 = null;
@@ -182,7 +182,7 @@ final class mw extends TileEffect {
           VerticalGradientOperator.field_m = VerticalGradientOperator.field_m + 1;
           if (param0 > -117) {
             String var9 = (String) null;
-            mw.a((String) null, -49);
+            mw.containsCurrentPasswordIgnoringCase((String) null, -49);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "mw.L(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ')');
