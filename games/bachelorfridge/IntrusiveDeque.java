@@ -120,7 +120,7 @@ final class IntrusiveDeque {
         this.iterationCursor = null;
     }
 
-    final static void f(int param0) {
+    final static void initializeChatChannelColors(int param0) {
         CreatureActionPanelState.a(16777215, 0, 45, 0);
         CreatureActionPanelState.a(12648447, 3, 45, 3);
         CreatureActionPanelState.a(16777152, 5, 45, 5);

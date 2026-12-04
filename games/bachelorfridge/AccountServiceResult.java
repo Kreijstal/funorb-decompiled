@@ -62,7 +62,7 @@ final class AccountServiceResult {
             stackIn_9_0 = pu.field_j.field_h.field_y[pu.field_j.field_h.field_b];
           }
           NameSuggestionsPanel.field_G = stackIn_9_0;
-          vj.field_m = param0;
+          ReportRulesAndMenuArtworkState.field_m = param0;
           if (null != EmailValidationError.field_a) {
             var4_ref_ad__ = EmailValidationError.field_a;
             for (var5 = 0; var4_ref_ad__.length > var5; var5++) {

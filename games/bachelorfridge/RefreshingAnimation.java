@@ -24,11 +24,11 @@ final class RefreshingAnimation extends EventAnimation {
           if (!param1) {
             RefreshingAnimation.clearRefreshingAnimationSharedReference(126);
           }
-          ChangeCreatureStatOrHealthEffect.a(TileDamageParticleCloud.field_i, CreaturePartTransform.field_f, MoveEventAnimation.field_y, BattleEffectParticle.field_g, AlphaWidgetContainer.field_H, AchievementsMenu.field_n, qs.field_m, oe.field_c, DefeatedCreatureEntry.field_k, -30803, ByteStorage.field_c, param2);
+          ChangeCreatureStatOrHealthEffect.configureLobbyChatAppearance(TileDamageParticleCloud.field_i, CreaturePartTransform.field_f, MoveEventAnimation.field_y, BattleEffectParticle.field_g, AlphaWidgetContainer.field_H, AchievementsMenu.field_n, qs.field_m, oe.field_c, DefeatedCreatureEntry.field_k, -30803, ByteStorage.field_c, param2);
           ClientException.field_b = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "chatfilter", param3, -112);
-          qo.field_a[0] = UiWidget.field_x;
-          qo.field_a[2] = PlaceCreatureEffect.field_i;
-          qo.field_a[1] = StripedProgressWidget.field_K;
+          ChatPasswordWarningState.field_a[0] = UiWidget.field_x;
+          ChatPasswordWarningState.field_a[2] = PlaceCreatureEffect.field_i;
+          ChatPasswordWarningState.field_a[1] = StripedProgressWidget.field_K;
           CreatureRemovalConfirmationDialog.initializeQuickChatWidgets(ArchiveSocketHandshakeState.field_l, param0, -95);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "nma.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

@@ -79,7 +79,7 @@ final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
             for (var8Lifetime1 = param6; var8Lifetime1 < var7_intLifetime1; var8Lifetime1++) {
               var9Lifetime1 = EmbossOperator.field_k[var8Lifetime1];
               var10Lifetime1 = EmbossOperator.field_k[1 + var8Lifetime1];
-              if (MusicPatchEnvelope.a(param3, var10Lifetime1, -17596, var9Lifetime1)) {
+              if (MusicPatchEnvelope.shouldRankStatisticsRowFirst(param3, var10Lifetime1, -17596, var9Lifetime1)) {
                 EmbossOperator.field_k[var8Lifetime1] = var10Lifetime1;
                 EmbossOperator.field_k[var8Lifetime1 + 1] = var9Lifetime1;
               }

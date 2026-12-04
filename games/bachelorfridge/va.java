@@ -38,7 +38,7 @@ final class va {
             }
           }
           if (DreamsAnimation.field_A < LoginPanel.field_E) {
-            var7 = oja.field_f[vj.field_n];
+            var7 = oja.field_f[ReportRulesAndMenuArtworkState.field_n];
             if (var7 != null) {
               var2_int = (60 + var7.field_n) * DreamsAnimation.field_A / LoginPanel.field_E;
               var3 = var2_int - 30;

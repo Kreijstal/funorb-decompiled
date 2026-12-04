@@ -47,7 +47,7 @@ final class RisingBeamAnimation extends TileEffect {
             stackIn_3_0 = CreatureProfileDialog.field_f;
             return stackIn_3_0;
           }
-          if (FridgeControlsTutorialLesson.a((byte) 52, param0)) {
+          if (FridgeControlsTutorialLesson.matchesLocalPlayerName((byte) 52, param0)) {
             stackIn_6_0 = WrappedAngleInterpolator.field_a;
             return stackIn_6_0;
           }
@@ -63,7 +63,7 @@ final class RisingBeamAnimation extends TileEffect {
             stackIn_15_0 = HoveringStatusVisual.field_i;
             return stackIn_15_0;
           }
-          if (BirthDateValidator.a(3, param0)) {
+          if (BirthDateValidator.isPlayerOnFriendList(3, param0)) {
             stackIn_18_0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param0}, MembershipBenefitsCaptionState.field_b);
             return stackIn_18_0;
           }

@@ -265,7 +265,7 @@ final class sr {
           field_c = (boolean[]) null;
         }
         PerlinNoiseOperator.field_m = UpdateConnectionMessages.field_a[param0];
-        OneAnimation.field_G = sb.field_m[param0];
+        OneAnimation.field_G = StartupStatusTranslations.field_m[param0];
         TextureCubicCurve.field_q = BattleResultsMenu.field_k[param0];
     }
 

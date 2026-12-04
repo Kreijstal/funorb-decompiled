@@ -22,7 +22,7 @@ final class HomingMissilePhase {
     final static void a(boolean param0, int param1, boolean param2, byte param3) {
         int var5 = BachelorFridge.field_y;
         if (param1 == -1) {
-          BoardChange.a(param0, true);
+          BoardChange.refreshLobbyAndBattleOverlays(param0, true);
           if (param3 >= 13) {
             return;
           }
@@ -30,7 +30,7 @@ final class HomingMissilePhase {
           return;
         }
         if (-3 == param1) {
-          BoardChange.a(param0, true);
+          BoardChange.refreshLobbyAndBattleOverlays(param0, true);
           if (param3 >= 13) {
             return;
           }
@@ -46,7 +46,7 @@ final class HomingMissilePhase {
           return;
         }
         if (param2) {
-          BoardChange.a(false, true);
+          BoardChange.refreshLobbyAndBattleOverlays(false, true);
           SoftwareRasterizer.darkenRectangle(0, 0, 640, 480);
           LevitateSpecial.field_p[param1].drawMenu(9);
           if (param3 >= 13) {

@@ -22,14 +22,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int var5 = (this.width >> 1) + param3 + this.x;
         int var6 = this.y + (param1 + (this.height >> 1));
         int var9 = -121 % ((-20 - param0) / 54);
-        jg var8 = this.field_A.getValidationStatus(-19704);
+        InputValidationResult var8 = this.field_A.getValidationStatus(-19704);
         if (var8 == ActiveSoundEffect.field_g) {
           var16 = LobbyConnectionMessages.field_q[0];
           var10 = var16.field_n << 1;
           var11 = var16.field_o << 1;
           if (null == StatusEffectInfo.field_f) {
             StatusEffectInfo.field_f = new Sprite(var10, var11);
-            ScoringTileFlash.a(0, StatusEffectInfo.field_f);
+            ScoringTileFlash.pushSpriteRasterTarget(0, StatusEffectInfo.field_f);
             var16.drawRotatedAbout(112, 144, var16.field_n << 4, var16.field_o << 4, -this.field_D << 10, 4096);
             StartupArchiveState.restoreRasterState(89);
             StatusEffectInfo.field_f.drawAdditive(var5 - var16.field_n, var6 - var16.field_o, 256);
@@ -37,7 +37,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           }
           if (var10 > StatusEffectInfo.field_f.field_q) {
             StatusEffectInfo.field_f = new Sprite(var10, var11);
-            ScoringTileFlash.a(0, StatusEffectInfo.field_f);
+            ScoringTileFlash.pushSpriteRasterTarget(0, StatusEffectInfo.field_f);
             var16.drawRotatedAbout(112, 144, var16.field_n << 4, var16.field_o << 4, -this.field_D << 10, 4096);
             StartupArchiveState.restoreRasterState(89);
             StatusEffectInfo.field_f.drawAdditive(var5 - var16.field_n, var6 - var16.field_o, 256);
@@ -45,13 +45,13 @@ final class ValidationStatusIcon extends InteractiveWidget {
           }
           if (StatusEffectInfo.field_f.field_p < var11) {
             StatusEffectInfo.field_f = new Sprite(var10, var11);
-            ScoringTileFlash.a(0, StatusEffectInfo.field_f);
+            ScoringTileFlash.pushSpriteRasterTarget(0, StatusEffectInfo.field_f);
             var16.drawRotatedAbout(112, 144, var16.field_n << 4, var16.field_o << 4, -this.field_D << 10, 4096);
             StartupArchiveState.restoreRasterState(89);
             StatusEffectInfo.field_f.drawAdditive(var5 - var16.field_n, var6 - var16.field_o, 256);
             return;
           }
-          ScoringTileFlash.a(0, StatusEffectInfo.field_f);
+          ScoringTileFlash.pushSpriteRasterTarget(0, StatusEffectInfo.field_f);
           SoftwareRasterizer.clear();
           var16.drawRotatedAbout(112, 144, var16.field_n << 4, var16.field_o << 4, -this.field_D << 10, 4096);
           StartupArchiveState.restoreRasterState(89);
@@ -64,7 +64,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var11Lifetime1 = var17.field_o << 1;
           if (null == StatusEffectInfo.field_f) {
             StatusEffectInfo.field_f = new Sprite(var10Lifetime1, var11Lifetime1);
-            ScoringTileFlash.a(0, StatusEffectInfo.field_f);
+            ScoringTileFlash.pushSpriteRasterTarget(0, StatusEffectInfo.field_f);
             var17.drawRotatedAbout(112, 144, var17.field_n << 4, var17.field_o << 4, -this.field_D << 10, 4096);
             StartupArchiveState.restoreRasterState(89);
             StatusEffectInfo.field_f.drawAdditive(var5 - var17.field_n, var6 - var17.field_o, 256);
@@ -72,7 +72,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           }
           if (var10Lifetime1 > StatusEffectInfo.field_f.field_q) {
             StatusEffectInfo.field_f = new Sprite(var10Lifetime1, var11Lifetime1);
-            ScoringTileFlash.a(0, StatusEffectInfo.field_f);
+            ScoringTileFlash.pushSpriteRasterTarget(0, StatusEffectInfo.field_f);
             var17.drawRotatedAbout(112, 144, var17.field_n << 4, var17.field_o << 4, -this.field_D << 10, 4096);
             StartupArchiveState.restoreRasterState(89);
             StatusEffectInfo.field_f.drawAdditive(var5 - var17.field_n, var6 - var17.field_o, 256);
@@ -80,13 +80,13 @@ final class ValidationStatusIcon extends InteractiveWidget {
           }
           if (StatusEffectInfo.field_f.field_p < var11Lifetime1) {
             StatusEffectInfo.field_f = new Sprite(var10Lifetime1, var11Lifetime1);
-            ScoringTileFlash.a(0, StatusEffectInfo.field_f);
+            ScoringTileFlash.pushSpriteRasterTarget(0, StatusEffectInfo.field_f);
             var17.drawRotatedAbout(112, 144, var17.field_n << 4, var17.field_o << 4, -this.field_D << 10, 4096);
             StartupArchiveState.restoreRasterState(89);
             StatusEffectInfo.field_f.drawAdditive(var5 - var17.field_n, var6 - var17.field_o, 256);
             return;
           }
-          ScoringTileFlash.a(0, StatusEffectInfo.field_f);
+          ScoringTileFlash.pushSpriteRasterTarget(0, StatusEffectInfo.field_f);
           SoftwareRasterizer.clear();
           var17.drawRotatedAbout(112, 144, var17.field_n << 4, var17.field_o << 4, -this.field_D << 10, 4096);
           StartupArchiveState.restoreRasterState(89);

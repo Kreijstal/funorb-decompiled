@@ -833,7 +833,7 @@ final class BattleState {
                 stackIn_25_0 = (var11 < var10) ? var10 : var11;
                 var12 = stackIn_25_0;
                 if (param1 >= var12) {
-                  var14.a(true, new ChangeHealthAndStatusEffect(new CreatureRef(var9), param3, -1));
+                  var14.appendBattleEffect(true, new ChangeHealthAndStatusEffect(new CreatureRef(var9), param3, -1));
                 }
               }
             }
@@ -2251,7 +2251,7 @@ final class BattleState {
                   var9++;
                 }
                 var10 = new EffectBatch();
-                var10.a(true, new ChangeCreatureStatOrHealthEffect(new CreatureRef(var8Lifetime1), -1, var9));
+                var10.appendBattleEffect(true, new ChangeCreatureStatOrHealthEffect(new CreatureRef(var8Lifetime1), -1, var9));
                 var10.apply(this, false);
                 this.field_U.addLast(var10, true);
               }

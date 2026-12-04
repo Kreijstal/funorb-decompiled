@@ -5,7 +5,7 @@ final class FoodShopPanel {
     int[] field_o;
     private UiComponent field_n;
     private FridgeScreen field_c;
-    static jg field_f;
+    static InputValidationResult field_f;
     private int field_b;
     static Sprite field_g;
     UiComponent field_l;
@@ -825,7 +825,7 @@ final class FoodShopPanel {
         field_g = null;
         field_f = null;
         if (!param0) {
-          field_f = (jg) null;
+          field_f = (InputValidationResult) null;
         }
     }
 
@@ -998,6 +998,6 @@ final class FoodShopPanel {
     }
 
     static {
-        field_f = new jg();
+        field_f = new InputValidationResult();
     }
 }

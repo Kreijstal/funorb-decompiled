@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qo {
+final class ChatPasswordWarningState {
     static String field_b;
     static boolean field_c;
     static String[] field_a;

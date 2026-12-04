@@ -206,7 +206,7 @@ final class MusicPatchPcmStream extends PcmStream {
     final static void readLocalDisplayName(int param0) {
         CreatureViewerTutorialLesson.field_l = BrickPatternOperator.field_m.readString(76);
         CharSequence var2 = (CharSequence) ((Object) CreatureViewerTutorialLesson.field_l);
-        JaggrabDownloader.field_a = HomingMissileSpecial.a(param0 ^ param0, var2);
+        JaggrabDownloader.field_a = HomingMissileSpecial.normalizePlayerName(param0 ^ param0, var2);
     }
 
     public static void releaseStatics(byte param0) {

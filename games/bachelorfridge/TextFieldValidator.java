@@ -5,7 +5,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
     static boolean field_f;
     private TextInputWidget field_e;
 
-    final jg evaluateValidationStatus(byte param0) {
+    final InputValidationResult evaluateValidationStatus(byte param0) {
         if (param0 == 35) {
           return this.getValidationStatus(this.field_e.text, false);
         }
@@ -124,7 +124,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    abstract jg getValidationStatus(String param0, boolean param1);
+    abstract InputValidationResult getValidationStatus(String param0, boolean param1);
 
     abstract String getValidationMessage(byte param0, String param1);
 

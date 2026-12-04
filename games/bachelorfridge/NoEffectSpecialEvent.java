@@ -187,7 +187,7 @@ final class NoEffectSpecialEvent extends SpecialEvent {
           ChatComposerState.field_d = param2;
           AlternateUsernameCredentials.field_k = param4;
           var7 = (CharSequence) ((Object) param4);
-          MoveEvent.field_s = HomingMissileSpecial.a(0, var7);
+          MoveEvent.field_s = HomingMissileSpecial.normalizePlayerName(0, var7);
           IntrusiveDeque.field_a = param1;
           var6 = ClamsAnimation.buildQuickChatPhraseMenu(DirectionalCreatureParticleBurst.field_i, param0, RestoreOriginalTileChange.field_p, 0, SingleButtonNoticeDialog.field_k);
           if (param3) {

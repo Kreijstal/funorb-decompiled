@@ -174,13 +174,13 @@ final class EmailFormatValidator extends TextFieldValidator {
         ArchiveProceduralTextureProvider.drawCenteredMenuEntries(true);
     }
 
-    final jg getValidationStatus(String param0, boolean param1) {
+    final InputValidationResult getValidationStatus(String param0, boolean param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
-        jg stackIn_5_0 = null;
-        jg stackIn_8_0 = null;
-        jg stackIn_10_0 = null;
+        InputValidationResult stackIn_5_0 = null;
+        InputValidationResult stackIn_8_0 = null;
+        InputValidationResult stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -189,7 +189,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           stackIn_3_0 = (null != ChangeCreatureStatOrHealthEffect.validateEmailAddress(107, param0)) ? 0 : 1;
           var3_int = stackIn_3_0;
           if (param1) {
-            stackIn_5_0 = (jg) null;
+            stackIn_5_0 = (InputValidationResult) null;
             return stackIn_5_0;
           }
           if (var3_int != 0) {

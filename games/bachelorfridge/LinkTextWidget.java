@@ -1730,165 +1730,165 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,0", (byte) 108);
                 if (null != var2) {
-                  vj.field_r[0] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[0] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,1", (byte) 95);
                 if (var2 != null) {
-                  vj.field_r[1] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[1] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,2", (byte) 75);
                 if (var2 != null) {
-                  vj.field_r[2] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[2] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,3", (byte) 84);
                 if (var2 != null) {
-                  vj.field_r[3] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[3] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,4", (byte) 71);
                 if (null != var2) {
-                  vj.field_r[4] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[4] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,5", (byte) 115);
                 if (null != var2) {
-                  vj.field_r[5] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[5] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,6", (byte) 117);
                 if (null != var2) {
-                  vj.field_r[6] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[6] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,7", (byte) 72);
                 if (var2 != null) {
-                  vj.field_r[7] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[7] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,8", (byte) 123);
                 if (null != var2) {
-                  vj.field_r[8] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[8] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,9", (byte) 107);
                 if (null != var2) {
-                  vj.field_r[9] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[9] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,10", (byte) 105);
                 if (var2 != null) {
-                  vj.field_r[10] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[10] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,11", (byte) 108);
                 if (null != var2) {
-                  vj.field_r[11] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[11] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,12", (byte) 121);
                 if (null != var2) {
-                  vj.field_r[12] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[12] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,13", (byte) 74);
                 if (var2 != null) {
-                  vj.field_r[13] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[13] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,14", (byte) 72);
                 if (var2 != null) {
-                  vj.field_r[14] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[14] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,15", (byte) 70);
                 if (null != var2) {
-                  vj.field_r[15] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[15] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,16", (byte) 92);
                 if (var2 != null) {
-                  vj.field_r[16] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[16] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,17", (byte) 112);
                 if (var2 != null) {
-                  vj.field_r[17] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[17] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
             }
             void loadTileDescriptionsTutorialAndRewards() throws java.lang.RuntimeException {
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,18", (byte) 110);
                 if (var2 != null) {
-                  vj.field_r[18] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[18] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,19", (byte) 122);
                 if (var2 != null) {
-                  vj.field_r[19] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[19] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,20", (byte) 126);
                 if (null != var2) {
-                  vj.field_r[20] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[20] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,21", (byte) 80);
                 if (var2 != null) {
-                  vj.field_r[21] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[21] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,22", (byte) 85);
                 if (null != var2) {
-                  vj.field_r[22] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[22] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,23", (byte) 93);
                 if (var2 != null) {
-                  vj.field_r[23] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[23] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,24", (byte) 86);
                 if (null != var2) {
-                  vj.field_r[24] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[24] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,25", (byte) 105);
                 if (null != var2) {
-                  vj.field_r[25] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[25] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,26", (byte) 72);
                 if (var2 != null) {
-                  vj.field_r[26] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[26] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,27", (byte) 81);
                 if (var2 != null) {
-                  vj.field_r[27] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[27] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,28", (byte) 103);
                 if (null != var2) {
-                  vj.field_r[28] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[28] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,29", (byte) 125);
                 if (null != var2) {
-                  vj.field_r[29] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[29] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,30", (byte) 101);
                 if (null != var2) {
-                  vj.field_r[30] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[30] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,31", (byte) 106);
                 if (var2 != null) {
-                  vj.field_r[31] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[31] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,32", (byte) 93);
                 if (var2 != null) {
-                  vj.field_r[32] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[32] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,33", (byte) 82);
                 if (var2 != null) {
-                  vj.field_r[33] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[33] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,34", (byte) 99);
                 if (null != var2) {
-                  vj.field_r[34] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[34] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,35", (byte) 70);
                 if (var2 != null) {
-                  vj.field_r[35] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[35] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,36", (byte) 88);
                 if (null != var2) {
-                  vj.field_r[36] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[36] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,37", (byte) 88);
                 if (null != var2) {
-                  vj.field_r[37] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[37] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,38", (byte) 98);
                 if (var2 != null) {
-                  vj.field_r[38] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[38] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_NAMES,39", (byte) 82);
                 if (null != var2) {
-                  vj.field_r[39] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_r[39] = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TILE_DESCS,0", (byte) 125);
                 if (var2 != null) {

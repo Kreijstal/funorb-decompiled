@@ -110,15 +110,15 @@ final class GzipDecompressor {
               if (TileFlameBorderAnimation.containsCurrentPasswordIgnoringCase(var4_ref_String, -1)) {
                 var13 = (String) null;
                 var12 = (String) null;
-                ModalDialog.a((String) null, 0, 125, (String) null, qo.field_b, 2);
-                ModalDialog.a((String) null, 0, param1 + 124, (String) null, SequentialTileHighlight.field_n, 2);
+                ModalDialog.appendLobbyChatEntry((String) null, 0, 125, (String) null, ChatPasswordWarningState.field_b, 2);
+                ModalDialog.appendLobbyChatEntry((String) null, 0, param1 + 124, (String) null, SequentialTileHighlight.field_n, 2);
                 if (var11 != 0) {
                   var5 = ChatComposerState.field_d;
                   if (var5 == 0 &&
                     SnowAnimation.field_w != null) {
                     var5 = 1;
                   }
-                  if (AccountRequestState.a(var5, 26291) != 2) {
+                  if (AccountRequestState.getChatFilterForChannel(var5, 26291) != 2) {
                     PetAttackSpecial.a(-1, ChatComposerState.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
                   } else {
                     HomingMissileEvent.a(116, var5, param2, 1);
@@ -131,7 +131,7 @@ final class GzipDecompressor {
                   SnowAnimation.field_w != null) {
                   var5 = 1;
                 }
-                if (AccountRequestState.a(var5, 26291) != 2) {
+                if (AccountRequestState.getChatFilterForChannel(var5, 26291) != 2) {
                   PetAttackSpecial.a(-1, ChatComposerState.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
                 } else {
                   HomingMissileEvent.a(116, var5, param2, 1);

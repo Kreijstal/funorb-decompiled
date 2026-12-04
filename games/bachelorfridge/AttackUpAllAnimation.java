@@ -145,7 +145,7 @@ final class AttackUpAllAnimation extends EventAnimation {
         if (param0 != -29919) {
           return false;
         }
-        return qo.field_c;
+        return ChatPasswordWarningState.field_c;
     }
 
     static {

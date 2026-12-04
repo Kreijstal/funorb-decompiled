@@ -27,7 +27,7 @@ final class SnowSpecial extends SpecialOrder {
         }
     }
 
-    final static int[] a(boolean param0, PacketBuffer param1) {
+    final static int[] readFoodInventoryCounts(boolean param0, PacketBuffer param1) {
         int[] var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -92,7 +92,7 @@ final class SnowSpecial extends SpecialOrder {
           var4.field_s = this.field_n;
           var4.effects.addLast(new SnowEffect(), true);
           if (param1 != 3) {
-            SnowSpecial.c((byte) 77);
+            SnowSpecial.readFriendListUpdate((byte) 77);
           }
           stackIn_4_0 = var4;
           return (CreatureEvent) ((Object) stackIn_4_0);
@@ -110,7 +110,7 @@ final class SnowSpecial extends SpecialOrder {
         }
     }
 
-    final static void c(byte param0) {
+    final static void readFriendListUpdate(byte param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int stackIn_11_0 = 0;
@@ -154,14 +154,14 @@ final class SnowSpecial extends SpecialOrder {
               var9 != 0) {
               var5 = var4_ref_String;
             }
-            var6 = MembershipBenefitsAssets.findChatContact(var4_ref_String, -118);
+            var6 = MembershipBenefitsAssets.findIgnoredPlayerByName(var4_ref_String, -118);
             var7 = var1.readString(param0 + 157);
-            var8 = HomingMissileSpecial.a(0, (CharSequence) ((Object) var4_ref_String));
+            var8 = HomingMissileSpecial.normalizePlayerName(0, (CharSequence) ((Object) var4_ref_String));
             if (var8 == null) {
               var8 = var4_ref_String;
             }
             if (null == var6) {
-              var6 = MembershipBenefitsAssets.findChatContact(var7, -124);
+              var6 = MembershipBenefitsAssets.findIgnoredPlayerByName(var7, -124);
               if (null != var6) {
                 HomingMissileSpecial.field_s.put(var6, 91, (long)var8.hashCode());
               }
@@ -201,7 +201,7 @@ final class SnowSpecial extends SpecialOrder {
             var3 = var1.readString(52);
             StandardContentDialog.field_gb = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(param0 ^ -16711826);
-            FullscreenStatusDialog.a(param0 ^ -109, var4);
+            FullscreenStatusDialog.unpackChatFilterSettings(param0 ^ -109, var4);
             return;
           }
           if (wja.field_m == null) {
@@ -218,12 +218,12 @@ final class SnowSpecial extends SpecialOrder {
           if (var6Lifetime1 == null) {
             var6Lifetime1 = DisableAnimation.b(-102, var5Lifetime1);
             if (var6Lifetime1 != null) {
-              wja.field_m.put(var6Lifetime1, 91, (long)HomingMissileSpecial.a(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
+              wja.field_m.put(var6Lifetime1, 91, (long)HomingMissileSpecial.normalizePlayerName(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             }
           }
           if (var6Lifetime1 == null) {
             var6Lifetime1 = new nea();
-            wja.field_m.put(var6Lifetime1, param0 ^ -54, (long)HomingMissileSpecial.a(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
+            wja.field_m.put(var6Lifetime1, param0 ^ -54, (long)HomingMissileSpecial.normalizePlayerName(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             fieldTemp$1 = SuperSpeedAnimation.field_v;
             SuperSpeedAnimation.field_v = SuperSpeedAnimation.field_v + 1;
             var6Lifetime1.field_wb = fieldTemp$1;

@@ -20,7 +20,7 @@ abstract class BoardChange extends IntrusiveNode {
         field_i = null;
     }
 
-    final static void a(boolean param0, boolean param1) {
+    final static void refreshLobbyAndBattleOverlays(boolean param0, boolean param1) {
         int var2;
         int stackIn_19_0 = 0;
         boolean stackIn_24_0 = false;
@@ -33,7 +33,7 @@ abstract class BoardChange extends IntrusiveNode {
           ActiveBattleScreenState.field_c.drawBattleScreen(78, param0);
         }
         if (!param1) {
-          BoardChange.a((byte) 31, 92);
+          BoardChange.formatSixStepProgress((byte) 31, 92);
         }
         if (null != UiComponent.field_fb) {
           UiComponent.field_fb.drawBattleScreen(106, param0);
@@ -155,7 +155,7 @@ abstract class BoardChange extends IntrusiveNode {
 
     abstract void applyToBattle(boolean param0, BattleState param1);
 
-    final static String a(byte param0, int param1) {
+    final static String formatSixStepProgress(byte param0, int param1) {
         if (param0 > -15) {
           field_l = (String) null;
         }

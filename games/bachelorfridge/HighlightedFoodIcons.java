@@ -42,7 +42,7 @@ final class HighlightedFoodIcons {
           }
           if (ChatComposerState.field_d == 2 &&
             !PrivateChatRecipientState.canUsePrivateChat(-19229)) {
-            if (!BirthDateValidator.a(3, MoveEvent.field_s)) {
+            if (!BirthDateValidator.isPlayerOnFriendList(3, MoveEvent.field_s)) {
               var2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{AlternateUsernameCredentials.field_k}, ResetSpecial.field_r);
               if (var10 != 0) {
                 var2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{AlternateUsernameCredentials.field_k}, NumericDateInputWidget.field_O);
@@ -51,7 +51,7 @@ final class HighlightedFoodIcons {
               var2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{AlternateUsernameCredentials.field_k}, NumericDateInputWidget.field_O);
             }
             if (MoveOrder.field_k) {
-              ModalDialog.a((String) null, 0, param0 + 115, (String) null, (String) (var2), 2);
+              ModalDialog.appendLobbyChatEntry((String) null, 0, param0 + 115, (String) null, (String) (var2), 2);
               BoardChangeBatch.b(-1);
             }
           }

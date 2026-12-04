@@ -946,7 +946,7 @@ final class GasCloudAnimation extends EventAnimation {
           TextureShape.field_b.field_r = 1;
           TextureShape.field_b.field_lb = 1;
           TextureShape.field_b.field_V = 1;
-          sn.field_l = new UiComponent(0L, TextureShape.field_b);
+          LoginRetryGate.field_l = new UiComponent(0L, TextureShape.field_b);
           SleepingStatusVisual.field_k = new UiComponent(0L, DefeatedCreatureEntry.field_k);
           SleepingStatusVisual.field_k.field_r = 1;
           SleepingStatusVisual.field_k.field_ob = 1;
@@ -969,9 +969,9 @@ final class GasCloudAnimation extends EventAnimation {
           SleepingStatusVisual.field_k.field_K = dupTemp$0;
           SleepingStatusVisual.field_k.field_db = dupTemp$0;
           SleepingStatusVisual.field_k.field_X = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "smallbutton_disabled", param2, -85), (byte) 114);
-          sn.field_l.field_eb = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "mediumbutton", param2, -34), (byte) 107);
-          sn.field_l.field_A = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "mediumbutton_mouseover", param2, param0 ^ -30959), (byte) 126);
-          sn.field_l.field_db = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "mediumbutton_mouseheld", param2, -61), (byte) -90);
+          LoginRetryGate.field_l.field_eb = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "mediumbutton", param2, -34), (byte) 107);
+          LoginRetryGate.field_l.field_A = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "mediumbutton_mouseover", param2, param0 ^ -30959), (byte) 126);
+          LoginRetryGate.field_l.field_db = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "mediumbutton_mouseheld", param2, -61), (byte) -90);
           TextureShape.field_b.field_eb = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "bigbutton", param2, -125), (byte) -81);
           TextureShape.field_b.field_A = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "bigbutton_mouseover", param2, -68), (byte) -32);
           TextureShape.field_b.field_db = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "bigbutton_mouseheld", param2, -68), (byte) 114);

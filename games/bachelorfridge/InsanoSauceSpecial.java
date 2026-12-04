@@ -9,7 +9,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
     static String field_p;
     static int[] field_q;
 
-    final static void c(int param0) {
+    final static void handleCommonPacketFour(int param0) {
         int var8 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -173,7 +173,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
         field_s = null;
         field_q = null;
         if (param0 != -1452) {
-          InsanoSauceSpecial.c(-28);
+          InsanoSauceSpecial.handleCommonPacketFour(-28);
         }
         field_p = null;
         field_r = null;

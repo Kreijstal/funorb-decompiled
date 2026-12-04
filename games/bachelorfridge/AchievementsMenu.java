@@ -305,7 +305,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
             var6[var4_int] = MassPoisonSpecial.bitwiseOr(var4_int << 7, MissileLaunchTileReveal.bitwiseAnd(4128768, var4_int << 14));
           }
           var4 = new Sprite(32, 32);
-          ScoringTileFlash.a(param0 ^ 18958, var4);
+          ScoringTileFlash.pushSpriteRasterTarget(param0 ^ 18958, var4);
           this.getAchievementIcon(121, param1).drawQuarterSize(0, 0);
           StartupArchiveState.restoreRasterState(109);
           this.field_q[param1] = SlowAllSpecial.a(var4, var3, false, 255, 91, 8);
@@ -368,7 +368,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
             var5 = 30 + var4;
             var6 = ((BitmapFont) ((Object) var3)).field_u << 1;
             var7 = new Sprite(var5, var6);
-            ScoringTileFlash.a(0, var7);
+            ScoringTileFlash.pushSpriteRasterTarget(0, var7);
             FridgeViewProgressState.drawNineSliceFrame(var5, 0, (byte) 108, var6, StripedProgressWidget.field_A, 0);
             for (var8 = 0; var7.field_v.length > var8; var8++) {
               if (0 != var7.field_v[var8]) {

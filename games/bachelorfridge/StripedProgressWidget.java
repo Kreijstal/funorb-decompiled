@@ -48,7 +48,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           StartupArchiveState.restoreRasterState(74);
           if (param1 + this.field_N.field_q >= SoftwareRasterizer.field_f) {
-            ScoringTileFlash.a(0, this.field_H);
+            ScoringTileFlash.pushSpriteRasterTarget(0, this.field_H);
             param3.draw(-this.field_C, 0);
             param3.draw(-this.field_C + this.field_J * 2, 0);
             this.field_z.drawMultiply(0, 0);
@@ -56,7 +56,7 @@ final class StripedProgressWidget extends UiWidget {
             this.field_H.draw(param1, param0);
           }
           if (SoftwareRasterizer.field_h >= var5_int - this.field_N.field_q) {
-            ScoringTileFlash.a(0, this.field_H);
+            ScoringTileFlash.pushSpriteRasterTarget(0, this.field_H);
             for (var7 = -this.field_N.field_q + this.width + this.field_C; var7 > this.field_J * 2; var7 = var7 - this.field_J * 2) {
             }
             param3.draw(-var7, 0);
@@ -143,7 +143,7 @@ final class StripedProgressWidget extends UiWidget {
         }
         int var2 = this.height >> 1;
         Sprite var3 = new Sprite(var2, this.height);
-        ScoringTileFlash.a(param0 - 5, var3);
+        ScoringTileFlash.pushSpriteRasterTarget(param0 - 5, var3);
         for (var4 = 0; this.height > var4; var4++) {
           for (var5 = 0; var2 > var5; var5++) {
             var6 = (double)var5 * (double)var5 / (double)(var4 * (this.height - var4));
@@ -172,7 +172,7 @@ final class StripedProgressWidget extends UiWidget {
         int var8Lifetime1;
         int var9Lifetime1;
         int var12Lifetime1;
-        ScoringTileFlash.a(0, var14);
+        ScoringTileFlash.pushSpriteRasterTarget(0, var14);
         int var5 = this.height >> 1;
         if (param2 > -13) {
           StripedProgressWidget.d(117, -107, -102);

@@ -56,7 +56,7 @@ final class IndexedBattleSoundAction extends AnimationNode {
           var9 = 0;
           if (!AlphaWidgetContainer.field_I &&
             ProceduralTextureGraph.field_t > var5) {
-            var10_int = AccountRequestState.a(var8_ref_gs.field_p, 26291);
+            var10_int = AccountRequestState.getChatFilterForChannel(var8_ref_gs.field_p, 26291);
             if (var10_int <= var8_ref_gs.getChatDisplayPriority((byte) 122) && (var8_ref_gs.field_i ||
               !DisableAnimation.isPlayerIgnored((byte) 5, var8_ref_gs.field_g))) {
               var9 = 1;

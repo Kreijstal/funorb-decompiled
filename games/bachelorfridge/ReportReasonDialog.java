@@ -290,7 +290,7 @@ final class ReportReasonDialog extends UiComponent {
             this.field_wb.field_N = 1;
             this.field_wb.field_gb = 11184810;
             this.field_Ab.addChildComponent(-1, this.field_wb);
-            this.field_xb = new UiComponent(0L, param8, vj.field_q);
+            this.field_xb = new UiComponent(0L, param8, ReportRulesAndMenuArtworkState.field_q);
             this.field_xb.field_gb = 11184810;
             this.field_xb.field_N = 1;
             this.field_Ab.addChildComponent(-1, this.field_xb);

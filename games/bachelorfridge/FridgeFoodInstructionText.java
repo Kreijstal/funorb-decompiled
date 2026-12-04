@@ -4,7 +4,7 @@
 final class FridgeFoodInstructionText extends pu {
     static String field_m;
     static String field_n;
-    static jg field_o;
+    static InputValidationResult field_o;
     static String[] field_p;
     static int field_l;
 
@@ -29,6 +29,6 @@ final class FridgeFoodInstructionText extends pu {
     static {
         field_m = "Certain creatures will eat certain foods, the key to Bachelor Fridge is figuring out what your creatures want to eat.";
         field_n = "Fish";
-        field_o = new jg();
+        field_o = new InputValidationResult();
     }
 }

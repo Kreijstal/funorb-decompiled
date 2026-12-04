@@ -95,7 +95,7 @@ class MoveDefinition {
             stackIn_10_1 = !(13 <= FloatingTileNumberEffect.field_f);
             TextureShape.field_d = ShieldAnimation.createAccountSuccessResultWithIntGuard(stackIn_9_0, stackIn_10_1);
             var6 = (String[]) null;
-            ThresholdOperator.a((String[]) null, (byte) -38);
+            ThresholdOperator.setAccountNameSuggestions((String[]) null, (byte) -38);
           } else {
             if (param1 < 100) {
               TextureShape.field_d = ValidationStatusIcon.createAccountErrorResult(param1, (byte) -56, param3);
@@ -104,7 +104,7 @@ class MoveDefinition {
                 TextureShape.field_d = ValidationStatusIcon.createAccountErrorResult(param1, (byte) -56, param3);
               } else {
                 var4 = args;
-                ThresholdOperator.a(var4, (byte) -38);
+                ThresholdOperator.setAccountNameSuggestions(var4, (byte) -38);
                 TextureShape.field_d = LobbyChatHistoryState.createAccountSuggestionsResult(false, args);
               }
             }

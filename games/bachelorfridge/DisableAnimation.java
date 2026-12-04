@@ -70,7 +70,7 @@ final class DisableAnimation extends EventAnimation {
             return (nea) (stackIn_7_0);
           }
           var7 = (CharSequence) ((Object) param1);
-          var2 = HomingMissileSpecial.a(0, var7);
+          var2 = HomingMissileSpecial.normalizePlayerName(0, var7);
           if (var2 == null) {
             stackIn_10_0 = null;
             return (nea) (stackIn_10_0);
@@ -82,7 +82,7 @@ final class DisableAnimation extends EventAnimation {
           var3 = (nea) (wja.field_m.findFirstByKey((long)var2.hashCode(), (byte) -87));
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_xb);
-            var4 = HomingMissileSpecial.a(0, var8);
+            var4 = HomingMissileSpecial.normalizePlayerName(0, var8);
             if (var4.equals(var2)) {
               stackIn_19_0 = var3;
               return stackIn_19_0;
@@ -160,7 +160,7 @@ final class DisableAnimation extends EventAnimation {
             var3 = (String) null;
             DisableAnimation.b(65, (String) null);
           }
-          stackIn_5_0 = (null != MembershipBenefitsAssets.findChatContact(param1, -125));
+          stackIn_5_0 = (null != MembershipBenefitsAssets.findIgnoredPlayerByName(param1, -125));
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

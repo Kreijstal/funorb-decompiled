@@ -4,7 +4,7 @@
 final class ActiveSoundEffect extends IntrusiveNode {
     PcmSampleStream field_i;
     int field_f;
-    static jg field_g;
+    static InputValidationResult field_g;
     IntrusiveNode field_h;
 
     public static void releaseStatics(byte param0) {
@@ -24,6 +24,6 @@ final class ActiveSoundEffect extends IntrusiveNode {
     }
 
     static {
-        field_g = new jg();
+        field_g = new InputValidationResult();
     }
 }

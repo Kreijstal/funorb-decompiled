@@ -342,7 +342,7 @@ final class LineNoiseOperator extends TextureOperator {
         }
     }
 
-    final static UiComponent e(int param0) {
+    final static UiComponent getLobbyContentWidget(int param0) {
         if (param0 != -117485887) {
           field_l = (String) null;
         }

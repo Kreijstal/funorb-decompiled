@@ -156,7 +156,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
               !var3[var7].equals("")) {
               var8 = 16777215;
               var28 = var3[var7];
-              if (FridgeControlsTutorialLesson.a((byte) 52, var28)) {
+              if (FridgeControlsTutorialLesson.matchesLocalPlayerName((byte) 52, var28)) {
                 var8 = 16760864;
                 var6 = 1;
               }
@@ -197,7 +197,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
             !var3[var7Lifetime1].equals("")) {
             var8Lifetime1 = 16777215;
             var11 = var3[var7Lifetime1];
-            if (FridgeControlsTutorialLesson.a((byte) 52, var11)) {
+            if (FridgeControlsTutorialLesson.matchesLocalPlayerName((byte) 52, var11)) {
               var8Lifetime1 = 16760864;
               var6 = 1;
             }

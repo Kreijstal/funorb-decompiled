@@ -48,7 +48,7 @@ final class DamageTileEffect extends EventEffect {
           if (var3_int >= 1 &&
             var3_int <= 12) {
             var5 = 28 % ((78 - param1) / 34);
-            var4 = HomingMissileSpecial.a(0, param2);
+            var4 = HomingMissileSpecial.normalizePlayerName(0, param2);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!MassPoisonSpecial.a(true, var4.charAt(0)) &&

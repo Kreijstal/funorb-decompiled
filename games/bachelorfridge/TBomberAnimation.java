@@ -95,7 +95,7 @@ final class TBomberAnimation extends EventAnimation {
             return stackIn_51_0;
           }
           if (var2_int == 3) {
-            stackIn_8_0 = TargetedAttackEvent.a(-30, param1);
+            stackIn_8_0 = TargetedAttackEvent.decodeMoveCreatureToTileEffect(-30, param1);
             return stackIn_8_0;
           }
           if (4 == var2_int) {
@@ -135,7 +135,7 @@ final class TBomberAnimation extends EventAnimation {
             return stackIn_41_0;
           }
           if (var2_int == 13) {
-            stackIn_39_0 = FridgeControlsTutorialLesson.a(param1, -45);
+            stackIn_39_0 = FridgeControlsTutorialLesson.decodeStartFloodEffect(param1, -45);
             return stackIn_39_0;
           }
           if (14 == var2_int) {

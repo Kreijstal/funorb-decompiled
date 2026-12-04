@@ -129,9 +129,9 @@ final class rh {
               if (0 != var5.field_R) {
                 LineNoiseOperator.openChatFilterMenu(var4_int, var5, (byte) 124);
               }
-              var6 = AccountRequestState.a(var4_int, 26291);
+              var6 = AccountRequestState.getChatFilterForChannel(var4_int, 26291);
               PasswordValidator.field_i[var4_int].field_v = ClientException.field_b[var6];
-              ArenaIntroductionTutorialLesson.field_m[var4_int].field_Z = qo.field_a[var6];
+              ArenaIntroductionTutorialLesson.field_m[var4_int].field_Z = ChatPasswordWarningState.field_a[var6];
             }
           }
           if (FullscreenFocusCanvas.field_a.field_R != 0) {

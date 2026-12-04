@@ -251,10 +251,10 @@ final class LobbyActionMenu extends UiComponent {
           RaiseSpecial.field_q = new UiComponent(0L, qs.field_m);
           RaiseSpecial.field_q.field_Y = 0;
           RaiseSpecial.field_q.field_N = 1;
-          BacteriumHorizontalStepAnimation.field_l = new UiComponent(0L, sn.field_l, LeaderboardQueryResult.field_m.toUpperCase());
-          sb.field_n = new UiComponent(0L, BoundedRandomAccessFile.field_d);
-          sb.field_n.addChildComponent(-1, RaiseSpecial.field_q);
-          sb.field_n.addChildComponent(-1, BacteriumHorizontalStepAnimation.field_l);
+          BacteriumHorizontalStepAnimation.field_l = new UiComponent(0L, LoginRetryGate.field_l, LeaderboardQueryResult.field_m.toUpperCase());
+          StartupStatusTranslations.field_n = new UiComponent(0L, BoundedRandomAccessFile.field_d);
+          StartupStatusTranslations.field_n.addChildComponent(-1, RaiseSpecial.field_q);
+          StartupStatusTranslations.field_n.addChildComponent(-1, BacteriumHorizontalStepAnimation.field_l);
           sr.field_b = new UiComponent(0L, MatchResultBattleUpdate.field_k);
           sr.field_b.inheritComponentStyle(qs.field_m, 58);
           var16 = sr.field_b;
@@ -293,7 +293,7 @@ final class LobbyActionMenu extends UiComponent {
             }
           }
           LinkWidgetRenderer.field_b[2] = new UiComponent(0L, AchievementsMenu.field_n, SauceOfFlameSpecial.field_q);
-          PointerYAndBoardTileState.field_n[2] = new LobbyOptionWidget[]{new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j), new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, EffectBatch.field_k[0], MartyrDefeatAnimation.field_l), new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, EffectBatch.field_k[1], vj.field_l)};
+          PointerYAndBoardTileState.field_n[2] = new LobbyOptionWidget[]{new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j), new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, EffectBatch.field_k[0], MartyrDefeatAnimation.field_l), new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, EffectBatch.field_k[1], ReportRulesAndMenuArtworkState.field_l)};
           if (BattleSpriteParticle.field_u > 1) {
             LinkWidgetRenderer.field_b[3] = new UiComponent(0L, AchievementsMenu.field_n, MassPoisonAnimation.field_w);
             array$1 = new LobbyOptionWidget[1 + BattleSpriteParticle.field_u];
@@ -370,7 +370,7 @@ final class LobbyActionMenu extends UiComponent {
           CreatureFoodSlotEntry.field_g.addChildComponent(-1, PlaceCreatureEffect.field_j);
           CreatureFoodSlotEntry.field_g.addChildComponent(-1, VerticalScrollbar.field_yb);
           FridgeInterface.field_f = new UiComponent(0L, FridgeFoodListState.field_c, VerticalGradientOperator.field_l.toUpperCase());
-          FloatingNotice.field_h = new UiComponent(0L, sn.field_l, HomingMissileEvent.field_t.toUpperCase());
+          FloatingNotice.field_h = new UiComponent(0L, LoginRetryGate.field_l, HomingMissileEvent.field_t.toUpperCase());
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

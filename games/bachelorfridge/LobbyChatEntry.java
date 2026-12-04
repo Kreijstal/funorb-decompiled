@@ -72,7 +72,7 @@ final class LobbyChatEntry {
           return 1;
         }
         if (um.field_c == 2 &&
-          BirthDateValidator.a(3, this.field_g)) {
+          BirthDateValidator.isPlayerOnFriendList(3, this.field_g)) {
           return 1;
         }
         if (param0 >= 117) {

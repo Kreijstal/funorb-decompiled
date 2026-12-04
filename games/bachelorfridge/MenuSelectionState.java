@@ -58,7 +58,7 @@ final class MenuSelectionState {
             }
           } else {
             SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
-            sb.field_n.drawComponentTree(param0, 7802);
+            StartupStatusTranslations.field_n.drawComponentTree(param0, 7802);
             if (CreatureActionPanelState.field_p > 0) {
               if (ArchiveProceduralTextureProvider.field_e) {
                 SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);

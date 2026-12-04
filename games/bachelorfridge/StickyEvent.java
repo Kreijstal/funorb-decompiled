@@ -431,7 +431,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "yes");
                 if (null != var2) {
-                  vj.field_l = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  ReportRulesAndMenuArtworkState.field_l = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "no");
                 if (var2 != null) {
@@ -519,7 +519,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "unable_to_send_message_password_a");
                 if (null != var2) {
-                  qo.field_b = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
+                  ChatPasswordWarningState.field_b = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "unable_to_send_message_password_b");
                 if (null != var2) {
@@ -1041,7 +1041,7 @@ final class StickyEvent extends SpecialEvent {
             void loadAccountFormsAndLoadingText() throws java.lang.RuntimeException {
                 var2 = LocalizedTextResources.readNamedClientText(17602, "ra_explanation");
                 if (null != var2) {
-                  vj.field_q = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
+                  ReportRulesAndMenuArtworkState.field_q = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "rule_pillar_0");
                 if (null != var2) {
@@ -1761,7 +1761,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_mismatch");
                 if (var2 != null) {
-                  sa.field_l = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
+                  LobbyRosterPacketHandler.field_l = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "create_passwordvalid");
                 if (var2 != null) {

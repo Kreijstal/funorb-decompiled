@@ -436,7 +436,7 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
     private final boolean isFieldReadyForRegistration(int param0, FieldValidatorProvider param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        jg var4 = null;
+        InputValidationResult var4 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;

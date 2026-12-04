@@ -544,7 +544,7 @@ final class BattleScreen extends BattleScreenBase {
           var3 = 124 % ((-58 - param0) / 54);
           var4 = var10.field_s.tileX;
           var5 = var10.field_s.tileY;
-          var6 = MusicPatchEnvelope.a(126, this.field_H - var5, this.field_N - var4);
+          var6 = MusicPatchEnvelope.getDirectionCodeForOffset(126, this.field_H - var5, this.field_N - var4);
           var7 = 0;
           if (this.field_N - var4 == 0) {
             var7Lifetime1 = Math.abs(-var5 + this.field_H);
@@ -1849,7 +1849,7 @@ final class BattleScreen extends BattleScreenBase {
             this.field_K = -53;
           }
           var4 = var9.field_s.tileY;
-          var5 = MusicPatchEnvelope.a(param0 + 105, -var4 + this.field_H, -var3 + this.field_N);
+          var5 = MusicPatchEnvelope.getDirectionCodeForOffset(param0 + 105, -var4 + this.field_H, -var3 + this.field_N);
           if (this.isValidSpecialTarget(param0 + 19)) {
             var6 = null;
             var7 = (SpecialMoveDefinition) (WhirlpoolDigest.field_e[this.field_Z.moveId]);

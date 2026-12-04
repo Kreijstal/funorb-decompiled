@@ -148,7 +148,7 @@ final class FridgePlayerProfile {
               var6 = param0.readUnsignedByte(16711935);
             }
           }
-          this.field_f = SnowSpecial.a(true, param0);
+          this.field_f = SnowSpecial.readFoodInventoryCounts(true, param0);
           if (param1) {
             this.hasCompletedFridgeTutorial((byte) -6);
           }

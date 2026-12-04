@@ -8,7 +8,7 @@ final class BoardEdgeTile extends BoardTile {
         super(param0);
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean isAllowedPasswordText(String param0, int param1, String param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_34_0 = null;
         StringBuilder stackIn_34_1 = null;

@@ -129,7 +129,7 @@ final class BufferedSocket implements Runnable {
           ChatComposerState.field_d = 2;
           AlternateUsernameCredentials.field_k = param0;
           var6 = (CharSequence) ((Object) param0);
-          MoveEvent.field_s = HomingMissileSpecial.a(0, var6);
+          MoveEvent.field_s = HomingMissileSpecial.normalizePlayerName(0, var6);
           IntrusiveDeque.field_a = param2;
           DiscreteSliderWidget.restoreChatInputFocus(0);
           if (param1 <= 42) {

@@ -82,11 +82,11 @@ final class InterfaceFrameSprites {
             stackIn_5_0 = ShapeRasterizerOperator.field_l;
             return stackIn_5_0;
           }
-          if (FridgeControlsTutorialLesson.a((byte) 52, param2)) {
+          if (FridgeControlsTutorialLesson.matchesLocalPlayerName((byte) 52, param2)) {
             stackIn_8_0 = WrappedAngleInterpolator.field_a;
             return stackIn_8_0;
           }
-          if (BirthDateValidator.a(3, param2)) {
+          if (BirthDateValidator.isPlayerOnFriendList(3, param2)) {
             stackIn_12_0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param2}, rt.field_c);
             return stackIn_12_0;
           }

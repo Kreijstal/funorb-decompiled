@@ -109,7 +109,7 @@ final class CreatureHitFlashAnimation extends TileEffect {
           this.field_i = param3;
           this.field_m = new Sprite(AlternateUsernameCredentials.field_i.field_q, AlternateUsernameCredentials.field_i.field_p);
           this.field_j = new Sprite(128, 64);
-          ScoringTileFlash.a(0, this.field_j);
+          ScoringTileFlash.pushSpriteRasterTarget(0, this.field_j);
           param0.field_s.field_p.drawGrayRampTinted(0, 0, 16711680);
           StartupArchiveState.restoreRasterState(107);
         } catch (RuntimeException runtimeException) {

@@ -36,7 +36,7 @@ final class EffectBatch extends BattleUpdate {
         }
     }
 
-    final void a(boolean param0, EventEffect param1) {
+    final void appendBattleEffect(boolean param0, EventEffect param1) {
         try {
           this.field_m.addLast(param1, param0);
         } catch (RuntimeException runtimeException) {

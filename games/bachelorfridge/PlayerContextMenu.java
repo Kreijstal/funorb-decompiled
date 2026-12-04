@@ -427,7 +427,7 @@ final class PlayerContextMenu {
           return true;
         }
         var5 = (String) null;
-        ModalDialog.a(this.field_j, 0, 124, (String) null, var4_ref, 2);
+        ModalDialog.appendLobbyChatEntry(this.field_j, 0, 124, (String) null, var4_ref, 2);
         return true;
     }
 

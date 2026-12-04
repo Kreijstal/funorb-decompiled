@@ -39,7 +39,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
         int var4_intLifetime1;
         var5 = BachelorFridge.field_y;
         try {
-          if (sp.field_l < 0) {
+          if (LoginPanelAndFoodTableLoader.field_l < 0) {
             for (var4_int = 0; this.field_o.length > var4_int; var4_int++) {
               if (!param1.tryLoadSingleFile(0, this.field_o[var4_int])) {
                 return false;
@@ -48,7 +48,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
           } else {
             var4_int = 0;
             while (var4_int < this.field_o.length) {
-              if (param1.tryLoadFile(-122, this.field_o[var4_int], sp.field_l)) {
+              if (param1.tryLoadFile(-122, this.field_o[var4_int], LoginPanelAndFoodTableLoader.field_l)) {
                 var4_int++;
                 continue;
               }

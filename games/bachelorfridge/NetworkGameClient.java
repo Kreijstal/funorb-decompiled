@@ -169,7 +169,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         KeyboardSnapshotUpdater.updateKeyboardSnapshot(116);
         WidgetTheme.snapshotPointerInput((byte) 117);
-        if (!sn.c(94) &&
+        if (!LoginRetryGate.isLoginRetryDeferred(94) &&
           11 != DirectionalCreatureParticleBurst.field_j) {
           SpiltMilkEvent.refreshLobbyInterface(-1);
         }
@@ -418,7 +418,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   var2 != 12) {
                   switch (var2) {
                     case 13:
-                      SnowSpecial.c((byte) -111);
+                      SnowSpecial.readFriendListUpdate((byte) -111);
                       break regionExit1;
                     case 17:
                       this.handleOpenUrlPacket(10);
@@ -441,10 +441,10 @@ abstract class NetworkGameClient extends GameAppletShell {
                 FridgeGridCell.readLeaderboardResponse((byte) 116);
                 break;
               case 5:
-                NetworkArchiveRequest.h(-63);
+                NetworkArchiveRequest.handleCommonPacketFive(-63);
                 break;
               case 4:
-                InsanoSauceSpecial.c(-64);
+                InsanoSauceSpecial.handleCommonPacketFour(-64);
                 break;
               case 3:
                 DateInputWidget.l(-71);
@@ -525,7 +525,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             throw new IllegalStateException();
           }
           if (var4 == 1) {
-            var5 = sp.pollAccountIdentifierValidation(DiveBomberAnimation.createLoginNameAndPasswordPair(52), false, ti.captureEmailValidationField(-22));
+            var5 = LoginPanelAndFoodTableLoader.pollAccountIdentifierValidation(DiveBomberAnimation.createLoginNameAndPasswordPair(52), false, ti.captureEmailValidationField(-22));
             if (var5 != -1) {
               MoveDefinition.a(WidgetContainer.field_B, var5, 4, CreatureSpriteParticleEmitter.field_m);
               WidgetContainer.field_B = null;
@@ -559,7 +559,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 } else {
                   ShuffleAnimation.field_v = DefaultWidgetRenderer.field_a;
                   BacteriumVerticalStepAnimation.b(-122);
-                  qo.field_c = false;
+                  ChatPasswordWarningState.field_c = false;
                   DirectionalCreatureParticleBurst.field_j = 10;
                 }
               }
@@ -572,7 +572,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               ShoppingBagTutorialLesson.a(CreatureFeedingTutorialLesson.getActiveClientApplet(-31768), -99);
             } else {
               DirectionalCreatureParticleBurst.field_j = 10;
-              qo.field_c = true;
+              ChatPasswordWarningState.field_c = true;
             }
           }
           if (var4 == 5) {

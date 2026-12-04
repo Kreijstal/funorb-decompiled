@@ -8,5 +8,5 @@ interface FieldValidator {
 
     public abstract void recordInputChange(int param0);
 
-    public abstract jg getValidationStatus(int param0);
+    public abstract InputValidationResult getValidationStatus(int param0);
 }

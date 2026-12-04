@@ -303,7 +303,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
-        jg var5 = null;
+        InputValidationResult var5 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;

@@ -49,7 +49,7 @@ final class FlirtAnimation extends EventAnimation {
           if (DirectionalCreatureParticleBurst.field_j < 10) {
             return false;
           }
-          if (!qo.field_c) {
+          if (!ChatPasswordWarningState.field_c) {
             return !BattleParticle.isLobbyConnectionReady(0) ? true : false;
           }
           return false;
@@ -57,7 +57,7 @@ final class FlirtAnimation extends EventAnimation {
         if (DirectionalCreatureParticleBurst.field_j < 10) {
           return false;
         }
-        if (!qo.field_c) {
+        if (!ChatPasswordWarningState.field_c) {
           return !BattleParticle.isLobbyConnectionReady(0) ? true : false;
         }
         return false;

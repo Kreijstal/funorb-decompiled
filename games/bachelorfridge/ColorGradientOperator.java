@@ -161,7 +161,7 @@ final class ColorGradientOperator extends TextureOperator {
         stackIn_16_1 = 19842;
         stackIn_17_2 = (param0) && (!param3) && (!TileSpriteRevealEffect.field_j) && (SnowAnimation.field_w == null) && (EffectBatch.field_n == null);
         ((UiComponent) (Object) stackIn_16_0).updateComponentTreeInput(stackIn_16_1, stackIn_17_2);
-        stackIn_21_0 = sb.field_n;
+        stackIn_21_0 = StartupStatusTranslations.field_n;
         stackIn_21_1 = 19842;
         stackIn_22_2 = (param0) && (!param3) && (TileSpriteRevealEffect.field_j);
         ((UiComponent) (Object) stackIn_21_0).updateComponentTreeInput(stackIn_21_1, stackIn_22_2);

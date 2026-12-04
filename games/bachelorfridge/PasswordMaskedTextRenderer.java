@@ -3,7 +3,7 @@
  */
 final class PasswordMaskedTextRenderer extends oka {
     static boolean field_v;
-    static jg field_u;
+    static InputValidationResult field_u;
 
     public static void releaseStatics(int param0) {
         int var1 = -70 / ((60 - param0) / 47);
@@ -72,6 +72,6 @@ final class PasswordMaskedTextRenderer extends oka {
 
     static {
         field_v = true;
-        field_u = new jg();
+        field_u = new InputValidationResult();
     }
 }

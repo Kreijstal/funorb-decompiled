@@ -7,13 +7,13 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
     final static boolean a(int param0, int param1, boolean param2, int param3) {
         if (null != NetworkGameClient.field_u &&
           NetworkGameClient.field_u.isPlayerContextMenuOpen(true)) {
-          MembershipBenefitsAssets.c(-87);
+          MembershipBenefitsAssets.dismissActiveChatContextMenu(-87);
           return true;
         }
         if (null != HslAdjustOperator.field_n &&
           HslAdjustOperator.field_n.cancelOnEscape((byte) -116)) {
           HslAdjustOperator.field_n = null;
-          MembershipBenefitsAssets.c(96);
+          MembershipBenefitsAssets.dismissActiveChatContextMenu(96);
           return true;
         }
         if (SuperSpeedAllEvent.d(2)) {
@@ -214,7 +214,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
         }
     }
 
-    final static EventEffect a(PacketBuffer param0, int param1) {
+    final static EventEffect decodeStartFloodEffect(PacketBuffer param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         StartFloodEffect stackIn_1_0 = null;
@@ -240,7 +240,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
         }
     }
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean matchesLocalPlayerName(byte param0, String param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         boolean stackIn_3_0 = false;
@@ -253,7 +253,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
             field_l = (ResourceArchive) null;
           }
           var3 = (CharSequence) ((Object) param1);
-          stackIn_3_0 = JaggrabDownloader.field_a.equals(HomingMissileSpecial.a(param0 ^ 52, var3));
+          stackIn_3_0 = JaggrabDownloader.field_a.equals(HomingMissileSpecial.normalizePlayerName(param0 ^ 52, var3));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -93,7 +93,7 @@ final class TextLinkRegion extends IntrusiveNode {
             var11 = new Sprite(4 + PizzaArenaTheme.field_h.field_q, 4 + PizzaArenaTheme.field_h.field_p);
             var11.bindAsRenderTarget();
             PizzaArenaTheme.field_h.drawGrayModulated(2, 2, MembershipAccentColorState.field_o);
-            sb.a(0, 2, var11, var11.field_p, 0, var11.field_q, 1, 87);
+            StartupStatusTranslations.a(0, 2, var11, var11.field_p, 0, var11.field_q, 1, 87);
             PizzaArenaTheme.field_h = var11;
             vs.field_b = PizzaArenaTheme.field_h.copyFlippedHorizontal();
             var12 = new Sprite(195, 221);
@@ -105,13 +105,13 @@ final class TextLinkRegion extends IntrusiveNode {
             MidiNoteMask.field_f.drawCentred(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{SpecialOrder.field_l}, FloatingNotice.field_i), var6, 130, 16777215, -1);
             ShuffleEvent.field_q.drawCentred(MatchingFieldValidator.field_g, var6, 180, 16777215, -1);
             MidiNoteMask.field_f.drawCentred(LobbyPlayerEntry.field_Lb, var6, 200, 16777215, -1);
-            sb.a(0, 3, var12, var12.field_p, 0, var12.field_q, 1, 117);
+            StartupStatusTranslations.a(0, 3, var12, var12.field_p, 0, var12.field_q, 1, 117);
             ColoredTilePulseEffect.field_j.bindAsRenderTarget();
             var12.draw(18 - ColoredTilePulseEffect.field_j.field_t, -ColoredTilePulseEffect.field_j.field_u + 241);
             for (var7 = 0; var7 < MeshObject.field_b.length; var7++) {
               ActorAnimation.field_m[var7].bindAsRenderTarget();
               MidiNoteMask.field_f.drawParagraph(MeshObject.field_b[var7], 3, 3, ActorAnimation.field_m[var7].field_q - 6, -6 + ActorAnimation.field_m[var7].field_p, MembershipAccentColorState.field_o, -1, 1, 1, MidiNoteMask.field_f.field_B + MidiNoteMask.field_f.field_u);
-              sb.a(0, 3, ActorAnimation.field_m[var7], ActorAnimation.field_m[var7].field_p, 0, ActorAnimation.field_m[var7].field_q, 1, 88);
+              StartupStatusTranslations.a(0, 3, ActorAnimation.field_m[var7], ActorAnimation.field_m[var7].field_p, 0, ActorAnimation.field_m[var7].field_q, 1, 88);
             }
             MeshObject.field_b = null;
             BananarangAnimation.field_y = BattleSoundAndArtworkState.field_a.copy();
@@ -183,7 +183,7 @@ final class TextLinkRegion extends IntrusiveNode {
             var9 = new Sprite(BuffVendorAnimation.field_B.field_n, BuffVendorAnimation.field_B.field_o);
             var9.bindAsRenderTarget();
             ShuffleEvent.field_q.drawParagraph(var14, StatusEffectInfo.field_c, vc.field_c, TeleportEvent.field_r, SetMoveSlotCooldownEffect.field_j, 16777215, -1, 1, 1, ShuffleEvent.field_q.field_B + ShuffleEvent.field_q.field_u);
-            sb.a(0, 3, var9, var9.field_o, 0, var9.field_n, 1, 89);
+            StartupStatusTranslations.a(0, 3, var9, var9.field_o, 0, var9.field_n, 1, 89);
             BuffVendorAnimation.field_B.bindAsRenderTarget();
             var9.draw(0, 0);
             LoadingBackdropAndFoodLabels.field_c = new Sprite(640, 480);
@@ -205,7 +205,7 @@ final class TextLinkRegion extends IntrusiveNode {
             AirstrikeProjectileAnimation.field_r = null;
             var16.bindAsRenderTarget();
             MidiNoteMask.field_f.drawParagraph(var5_ref_String, 3, 3, -6 + var16.field_q, var16.field_p - 6, 16777215, -1, 0, 1, MidiNoteMask.field_f.field_u + MidiNoteMask.field_f.field_B);
-            sb.a(0, 3, var16, var16.field_p, 0, var16.field_q, 1, 120);
+            StartupStatusTranslations.a(0, 3, var16, var16.field_p, 0, var16.field_q, 1, 120);
             BagpipeAnimation.field_x.bindAsRenderTarget();
             var16.draw(-BagpipeAnimation.field_x.field_t + 199, 83 - BagpipeAnimation.field_x.field_u);
             SoftwareRasterizer.setTarget(var29, var2Lifetime2, var3Lifetime2);
@@ -223,7 +223,7 @@ final class TextLinkRegion extends IntrusiveNode {
             var7Lifetime2 = 20 + ClientSurfaceAndLobbyLabels.field_h.field_n + var6Lifetime2;
             BagpipeAnimation.field_x.bindAsRenderTarget();
             MidiNoteMask.field_f.drawText(MembershipBenefitsCaptionState.field_c, -BagpipeAnimation.field_x.field_t + var7Lifetime2, MidiNoteMask.field_f.field_B + (MidiNoteMask.field_f.field_u - BagpipeAnimation.field_x.field_u) + 155, 16777215, -1);
-            sb.a(-4 - BagpipeAnimation.field_x.field_t + var7Lifetime2, 3, BagpipeAnimation.field_x, 50, -BagpipeAnimation.field_x.field_u + 155, var4, 1, 117);
+            StartupStatusTranslations.a(-4 - BagpipeAnimation.field_x.field_t + var7Lifetime2, 3, BagpipeAnimation.field_x, 50, -BagpipeAnimation.field_x.field_u + 155, var4, 1, 117);
             var8Lifetime1 = -((-MidiNoteMask.field_f.field_B + (-MidiNoteMask.field_f.field_u - 3 + ClientSurfaceAndLobbyLabels.field_h.field_o)) / 2) + 155 - BagpipeAnimation.field_x.field_u;
             ClientSurfaceAndLobbyLabels.field_h.draw(-BagpipeAnimation.field_x.field_t + var6Lifetime2, var8Lifetime1);
             SoftwareRasterizer.setTarget(var30, var2Lifetime3, var3Lifetime3);

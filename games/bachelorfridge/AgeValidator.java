@@ -27,14 +27,14 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final jg getValidationStatus(String param0, boolean param1) {
+    final InputValidationResult getValidationStatus(String param0, boolean param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         CharSequence var4 = null;
         CharSequence var5 = null;
-        jg stackIn_3_0 = null;
-        jg stackIn_10_0 = null;
-        jg stackIn_12_0 = null;
+        InputValidationResult stackIn_3_0 = null;
+        InputValidationResult stackIn_10_0 = null;
+        InputValidationResult stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;

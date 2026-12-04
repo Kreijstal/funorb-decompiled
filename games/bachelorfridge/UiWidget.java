@@ -388,7 +388,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static Sprite[] a(int param0, int[] param1) {
+    final static Sprite[] selectFoodAppearanceSprites(int param0, int[] param1) {
         Sprite[] var2 = null;
         RuntimeException var2_ref = null;
         Sprite[] var3 = null;

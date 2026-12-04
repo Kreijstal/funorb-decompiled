@@ -156,7 +156,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
         }
     }
 
-    final static void a(UiComponent param0, UiComponent param1, VerticalScrollbar param2, UiComponent param3, BitmapFont param4, UiComponent param5, UiComponent param6, UiComponent param7, UiComponent param8, int param9, UiComponent param10, boolean param11) {
+    final static void configureLobbyChatAppearance(UiComponent param0, UiComponent param1, VerticalScrollbar param2, UiComponent param3, BitmapFont param4, UiComponent param5, UiComponent param6, UiComponent param7, UiComponent param8, int param9, UiComponent param10, boolean param11) {
         String stackIn_27_0 = null;
         int stackIn_31_0 = 0;
         RuntimeException stackIn_41_0 = null;
@@ -363,7 +363,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
         }
     }
 
-    final static void a(boolean param0, String param1, String param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void registerFoodDefinition(boolean param0, String param1, String param2, int param3, int param4, int param5, int param6, int param7) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;

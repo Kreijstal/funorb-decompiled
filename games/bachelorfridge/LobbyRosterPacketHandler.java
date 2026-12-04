@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sa extends pu {
+final class LobbyRosterPacketHandler extends pu {
     static String field_l;
 
     final static PackedCreatureMesh decodePackedCreatureMesh(boolean param0, BitPacketBuffer param1) {
@@ -30,7 +30,7 @@ final class sa extends pu {
           var5 = new PackedCreatureMesh();
           if (param0) {
             var9 = (BitPacketBuffer) null;
-            sa.decodePackedCreatureMesh(true, (BitPacketBuffer) null);
+            LobbyRosterPacketHandler.decodePackedCreatureMesh(true, (BitPacketBuffer) null);
           }
           var5.field_g = (short)param1.readBits(16, (byte) 121);
           var5.field_x = BoxShadowSpriteState.readPackedShortArray(var5.field_x, 127, param1, 16);
@@ -94,18 +94,18 @@ final class sa extends pu {
         field_l = null;
         if (param0 != 0) {
           BitPacketBuffer var2 = (BitPacketBuffer) null;
-          sa.decodePackedCreatureMesh(true, (BitPacketBuffer) null);
+          LobbyRosterPacketHandler.decodePackedCreatureMesh(true, (BitPacketBuffer) null);
         }
     }
 
     final static void c(int param0) {
         SauceOfFlameSpecial.setAppletStartupMarker(CreatureFeedingTutorialLesson.getActiveClientApplet(-31768), (byte) 95);
         if (param0 >= -82) {
-          sa.clearEntryMismatchMessage(116);
+          LobbyRosterPacketHandler.clearEntryMismatchMessage(116);
         }
     }
 
-    final static void d(int param0) {
+    final static void readLobbyRosterPacket(int param0) {
         int stackIn_12_0 = 0;
         LobbyPlayerEntry stackIn_19_0 = null;
         boolean stackIn_20_1 = false;
@@ -167,7 +167,7 @@ final class sa extends pu {
         try {
           var1 = BrickPatternOperator.field_m;
           if (param0 != -7) {
-            sa.c(41);
+            LobbyRosterPacketHandler.c(41);
           }
           var2 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(16711935);
           if (var2 != 0 &&

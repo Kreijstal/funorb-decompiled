@@ -30,13 +30,13 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         field_h = null;
     }
 
-    final jg getValidationStatus(String param0, boolean param1) {
+    final InputValidationResult getValidationStatus(String param0, boolean param1) {
         AccountNameValidation var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
-        jg stackIn_3_0 = null;
-        jg stackIn_10_0 = null;
-        jg stackIn_15_0 = null;
+        InputValidationResult stackIn_3_0 = null;
+        InputValidationResult stackIn_10_0 = null;
+        InputValidationResult stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;

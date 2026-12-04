@@ -24,7 +24,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         field_b = null;
     }
 
-    abstract jg evaluateValidationStatus(byte param0);
+    abstract InputValidationResult evaluateValidationStatus(byte param0);
 
     public final String getValidationMessage(byte param0) {
         if (param0 < 27) {
@@ -77,12 +77,12 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
     }
 
-    public final jg getValidationStatus(int param0) {
+    public final InputValidationResult getValidationStatus(int param0) {
         if (this.hasMissingInput((byte) 5)) {
           return FridgeFoodInstructionText.field_o;
         }
         if (param0 != -19704) {
-          return (jg) null;
+          return (InputValidationResult) null;
         }
         if (MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) >= (350L + this.field_d)) {
           return this.evaluateValidationStatus((byte) 35);

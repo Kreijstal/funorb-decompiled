@@ -135,7 +135,7 @@ final class mma {
               }
               CreatureViewerTutorialLesson.field_l = BrickPatternOperator.field_m.readString(-107);
               var12 = (CharSequence) ((Object) CreatureViewerTutorialLesson.field_l);
-              JaggrabDownloader.field_a = HomingMissileSpecial.a(0, var12);
+              JaggrabDownloader.field_a = HomingMissileSpecial.normalizePlayerName(0, var12);
               ChargeAttackAnimation.field_o = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               ColorRowCache.field_a = Crc32Table.field_a;
               if (TileDamageParticleCloud.field_f.getLoginPacketKind((byte) -106) == DelayedGamePacket.field_g) {

@@ -165,18 +165,18 @@ final class FridgeInterface {
           if (param0 > -31) {
             return;
           }
-          sn.field_m.updateComponentTreeInput(19842, true);
+          LoginRetryGate.field_m.updateComponentTreeInput(19842, true);
           BirthDateChatEnableForm.field_H.updateComponentTreeInput(19842, true);
           if (this.field_d.field_c.field_k.field_a == 2) {
-            if (sn.field_m.field_T &&
+            if (LoginRetryGate.field_m.field_T &&
               AccountRequestState.field_a) {
               Crc32Table.a(3, (byte) 124);
             }
-            if (sn.field_m.field_T) {
+            if (LoginRetryGate.field_m.field_T) {
               LeaderboardAndTutorialState.field_c = 1;
             }
             if (!this.field_i &&
-              sn.field_m.field_R == 1 &&
+              LoginRetryGate.field_m.field_R == 1 &&
               this.field_o <= 0) {
               stackIn_37_1 = !(this.field_p);
               this.field_p = stackIn_37_1;
@@ -494,7 +494,7 @@ final class FridgeInterface {
             field_a = (PcmStreamMixer) null;
           }
           FullscreenFocusCanvas.field_e = new UiComponent("shopbutton", var2, 433, 87, 195, 42, "");
-          sn.field_m = new UiComponent("getmagnify", var2, 420, 32, 80, 62, "");
+          LoginRetryGate.field_m = new UiComponent("getmagnify", var2, 420, 32, 80, 62, "");
           BirthDateChatEnableForm.field_H = new UiComponent("clean", var2, 526, 318, 82, 124, "");
           discarded$0 = new UiComponent("freeze", var2, 576, 430, 50, 42, "");
           discarded$1 = new UiComponent("throwin", var2, 580, 380, 80, 20, "Throw in");
@@ -617,7 +617,7 @@ final class FridgeInterface {
           DirectByteStorage.field_j.drawOpaque(param1, 0);
           Math.sin(0.5 * ((double)ResourceArchive.field_b / 10.0));
           if (!this.field_p) {
-            if (sn.field_m.field_T &&
+            if (LoginRetryGate.field_m.field_T &&
               this.field_d.field_c.field_k.field_a != 0) {
               MagnifierHoverSpriteState.field_a.draw(param1 + 418, 31);
             } else {

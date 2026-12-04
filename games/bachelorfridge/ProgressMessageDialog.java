@@ -168,7 +168,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           }
           this.field_C = false;
           if (this.field_jb) {
-            sp.b(1);
+            LoginPanelAndFoodTableLoader.openStandardLoginPanel(1);
             return;
           }
           if (this.field_fb) {
@@ -182,7 +182,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_C = false;
         if (this.field_jb) {
-          sp.b(1);
+          LoginPanelAndFoodTableLoader.openStandardLoginPanel(1);
           return;
         }
         if (this.field_fb) {

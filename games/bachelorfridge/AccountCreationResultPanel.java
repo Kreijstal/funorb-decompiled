@@ -54,7 +54,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param2.message;
               if (param2.statusCode == 248) {
                 if (!param1) {
-                  sa.c(-103);
+                  LobbyRosterPacketHandler.c(-103);
                 }
                 var4 = InterfaceFrameSprites.field_b;
                 this.field_mb = true;

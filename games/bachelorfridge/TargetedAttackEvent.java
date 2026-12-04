@@ -345,7 +345,7 @@ final class TargetedAttackEvent extends AttackEvent {
         }
     }
 
-    final static EventEffect a(int param0, PacketBuffer param1) {
+    final static EventEffect decodeMoveCreatureToTileEffect(int param0, PacketBuffer param1) {
         CreatureRef var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -377,7 +377,7 @@ final class TargetedAttackEvent extends AttackEvent {
         }
     }
 
-    final static void c(int param0) {
+    final static void initializeMoveTypeNameIndex(int param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;

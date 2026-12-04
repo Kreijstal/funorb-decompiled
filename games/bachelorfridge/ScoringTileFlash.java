@@ -16,7 +16,7 @@ final class ScoringTileFlash extends TileEffect {
           this.field_i = 64;
           var5 = param0.field_s.field_p;
           this.field_f = new Sprite(var5.field_q, var5.field_p);
-          ScoringTileFlash.a(0, this.field_f);
+          ScoringTileFlash.pushSpriteRasterTarget(0, this.field_f);
           var5.drawGrayRampTinted(0, 0, 16777215);
           StartupArchiveState.restoreRasterState(62);
         } catch (RuntimeException runtimeException) {
@@ -30,7 +30,7 @@ final class ScoringTileFlash extends TileEffect {
         int var1 = 81 / ((14 - param0) / 62);
     }
 
-    final static void a(int param0, Sprite param1) {
+    final static void pushSpriteRasterTarget(int param0, Sprite param1) {
         uc.d(125);
         if (param0 != 0) {
           return;

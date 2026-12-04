@@ -77,7 +77,7 @@ final class RisingStatusIconEffect extends TileEffect {
     }
 
     final static void d(int param0) {
-        IntrusiveDeque.f(31883);
+        IntrusiveDeque.initializeChatChannelColors(31883);
         StampedeAnimation.f(-21522);
         uc.clearStaticReferences(-103);
         if (param0 != -64) {

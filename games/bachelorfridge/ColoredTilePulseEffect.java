@@ -41,7 +41,7 @@ final class ColoredTilePulseEffect extends TileEffect {
         try {
           this.field_h = 50;
           this.field_f = new Sprite(128, 64);
-          ScoringTileFlash.a(0, this.field_f);
+          ScoringTileFlash.pushSpriteRasterTarget(0, this.field_f);
           param0.field_s.field_p.drawGrayRampTinted(0, 0, param3);
           StartupArchiveState.restoreRasterState(100);
         } catch (RuntimeException runtimeException) {

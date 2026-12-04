@@ -293,7 +293,7 @@ final class AirstrikeAnimation extends EventAnimation {
                   var4 = RefreshingSpecial.field_p.field_Z;
                 } else {
                   var7 = (CharSequence) ((Object) RefreshingSpecial.field_p.field_Z);
-                  var4 = HomingMissileSpecial.a(0, var7);
+                  var4 = HomingMissileSpecial.normalizePlayerName(0, var7);
                   var5 = var4;
                   var5Lifetime2 = var4;
                 }
@@ -312,7 +312,7 @@ final class AirstrikeAnimation extends EventAnimation {
                 }
                 if (var5Lifetime1 != null) {
                   String var6 = (String) null;
-                  ModalDialog.a(var4, 0, -101, (String) null, (String) (var5Lifetime1), 2);
+                  ModalDialog.appendLobbyChatEntry(var4, 0, -101, (String) null, (String) (var5Lifetime1), 2);
                 }
               }
             }

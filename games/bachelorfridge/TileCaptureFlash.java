@@ -32,7 +32,7 @@ final class TileCaptureFlash extends TileEffect {
           this.field_k = param3;
           var5 = param0.field_s.field_p;
           this.field_h = new Sprite(var5.field_q, var5.field_p);
-          ScoringTileFlash.a(0, this.field_h);
+          ScoringTileFlash.pushSpriteRasterTarget(0, this.field_h);
           var5.drawGrayRampTinted(0, 0, 16777215);
           StartupArchiveState.restoreRasterState(73);
         } catch (RuntimeException runtimeException) {

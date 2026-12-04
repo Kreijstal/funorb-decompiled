@@ -34,7 +34,7 @@ final class BoardTileType {
         boolean stackIn_46_1 = false;
         this.field_f = -1;
         this.field_h = param0;
-        this.field_a = vj.field_r[this.field_h];
+        this.field_a = ReportRulesAndMenuArtworkState.field_r[this.field_h];
         this.field_d = MoveDefinition.field_d[this.field_h];
         stackIn_3_1 = (param2);
         this.field_b = stackIn_3_1;

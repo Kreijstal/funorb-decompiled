@@ -388,7 +388,7 @@ class GameMenuScreen {
         } else {
           BagAndTileDropSprites.field_a.draw(var2 + 410, 148);
         }
-        vj.field_p.draw(154, 17);
+        ReportRulesAndMenuArtworkState.field_p.draw(154, 17);
         if (param0 != -12988) {
           this.onMenuExit(-44);
         }
@@ -1573,7 +1573,7 @@ class GameMenuScreen {
           break;
         }
         var2Lifetime1 = stackIn_11_0;
-        MidiNoteMask.field_g.drawRightAligned(BoardChange.a((byte) -117, RasterClipScratch.field_a), 600, 460, FullHealAnimation.field_v, -1);
+        MidiNoteMask.field_g.drawRightAligned(BoardChange.formatSixStepProgress((byte) -117, RasterClipScratch.field_a), 600, 460, FullHealAnimation.field_v, -1);
         return;
     }
 

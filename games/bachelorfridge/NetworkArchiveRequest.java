@@ -8,7 +8,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     byte field_s;
     static String field_t;
 
-    final static String a(int param0, CharSequence param1) {
+    final static String normalizeRegistrationPassword(int param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         char[] var3 = null;
@@ -243,7 +243,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         field_t = null;
     }
 
-    final static void h(int param0) {
+    final static void handleCommonPacketFive(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;

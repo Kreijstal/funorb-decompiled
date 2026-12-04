@@ -52,7 +52,7 @@ final class ArchiveLoadingProgress {
     final static void loadMinimalStartupSprites(int param0, ResourceArchive param1) {
         try {
           IterableNodeHashTable.field_a = param1;
-          vj.field_p = FullHealEvent.loadFirstColorSpriteByName("logo", param1, "minimal", (byte) -86);
+          ReportRulesAndMenuArtworkState.field_p = FullHealEvent.loadFirstColorSpriteByName("logo", param1, "minimal", (byte) -86);
           if (param0 < 114) {
             ResourceArchive var3 = (ResourceArchive) null;
             ArchiveLoadingProgress.loadMinimalStartupSprites(-41, (ResourceArchive) null);

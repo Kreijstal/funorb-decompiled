@@ -232,7 +232,7 @@ final class ChargeAttackEvent extends AttackEvent {
             incrementValue$0.field_g = incrementValue$1;
             var5 = (ManifestFileEntry) (var3.field_b.nextForward(0));
           }
-          vj.field_o = new Random();
+          ReportRulesAndMenuArtworkState.field_o = new Random();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -130,7 +130,7 @@ final class DreamsSpecial extends SpecialOrder {
             stackIn_6_0 = BattleParticle.field_n;
             return stackIn_6_0;
           }
-          var7 = MembershipBenefitsAssets.findChatContact(param2, -112);
+          var7 = MembershipBenefitsAssets.findIgnoredPlayerByName(param2, -112);
           if (var7 == null) {
             stackIn_10_0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param2}, vc.field_e);
             return stackIn_10_0;

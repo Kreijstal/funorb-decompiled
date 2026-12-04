@@ -203,8 +203,8 @@ final class BattleResultsMenu extends GameMenuScreen {
         Sprite discarded$0 = null;
         String var2 = null;
         int var3 = BachelorFridge.field_y;
-        if (null != vj.field_m) {
-          vj.field_m.drawOpaque(0, 0);
+        if (null != ReportRulesAndMenuArtworkState.field_m) {
+          ReportRulesAndMenuArtworkState.field_m.drawOpaque(0, 0);
         }
         SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, 128);
         ByteStorage.field_e.draw(-5, 0);
@@ -270,7 +270,7 @@ final class BattleResultsMenu extends GameMenuScreen {
     }
 
     final void onMenuExit(int param0) {
-        vj.field_m = null;
+        ReportRulesAndMenuArtworkState.field_m = null;
         super.onMenuExit(param0);
     }
 

@@ -202,7 +202,7 @@ final class ClamsEvent extends SpecialEvent {
           ColorGradientOperator.field_p.drawOpaque(0, 0);
           DirectByteStorage.field_j.drawOpaque(137, 0);
           ml.field_a.drawOpaque(127, 0);
-          vj.field_p.draw(154, 17);
+          ReportRulesAndMenuArtworkState.field_p.draw(154, 17);
           var1_int = 249;
           var2 = 10;
           var3 = -var1_int + 640 >> 1;

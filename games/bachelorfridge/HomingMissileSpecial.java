@@ -55,7 +55,7 @@ final class HomingMissileSpecial extends SpecialOrder {
         var2.writeLengthByte((byte) 81, var2.position - var3Lifetime1);
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String normalizePlayerName(int param0, CharSequence param1) {
         int var6 = 0;
         StringBuilder discarded$0 = null;
         Object stackIn_3_0 = null;

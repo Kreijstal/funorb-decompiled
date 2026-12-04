@@ -182,19 +182,19 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final jg getValidationStatus(String param0, boolean param1) {
+    final InputValidationResult getValidationStatus(String param0, boolean param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        jg stackIn_2_0 = null;
-        jg stackIn_8_0 = null;
-        jg stackIn_12_0 = null;
+        InputValidationResult stackIn_2_0 = null;
+        InputValidationResult stackIn_8_0 = null;
+        InputValidationResult stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1) {
-            stackIn_2_0 = (jg) null;
+            stackIn_2_0 = (InputValidationResult) null;
             return stackIn_2_0;
           }
           if (this.field_h instanceof FieldValidatorProvider) {
@@ -243,7 +243,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             if (var3 != null) {
               if (var3.getValidationStatus(-19704) == PasswordMaskedTextRenderer.field_u &&
                 !param1.equals(this.field_h.text)) {
-                stackIn_6_0 = sa.field_l;
+                stackIn_6_0 = LobbyRosterPacketHandler.field_l;
                 return stackIn_6_0;
               }
               stackIn_8_0 = var3.getValidationMessage((byte) 36);
@@ -251,7 +251,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             }
           }
           if (!param1.equals(this.field_h.text)) {
-            stackIn_12_0 = sa.field_l;
+            stackIn_12_0 = LobbyRosterPacketHandler.field_l;
             return stackIn_12_0;
           }
           var3_int = 117 / ((param0 + 8) / 45);

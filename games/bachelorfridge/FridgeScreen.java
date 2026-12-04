@@ -393,7 +393,7 @@ final class FridgeScreen {
                 var12++;
               }
               if (var21 != null &&
-                FridgeControlsTutorialLesson.a((byte) 52, var21)) {
+                FridgeControlsTutorialLesson.matchesLocalPlayerName((byte) 52, var21)) {
                 var8[1][var13] = CreatureViewerTutorialLesson.field_l;
                 var9[1][var13] = null;
                 var35[1][var13] = var22;

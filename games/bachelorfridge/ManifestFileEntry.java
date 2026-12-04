@@ -29,7 +29,7 @@ final class ManifestFileEntry extends IntrusiveNode {
     }
 
     final static void reopenLoginAfterBackAction(byte param0) {
-        if (qo.field_c) {
+        if (ChatPasswordWarningState.field_c) {
           ChangeHealthAndStatusEffect.field_i = true;
           int var1 = -76 % ((param0 - 32) / 42);
           OneAnimation.a(false, 19626);

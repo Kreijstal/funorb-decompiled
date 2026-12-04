@@ -49,7 +49,7 @@ final class OhNoEvent extends SpecialEvent {
         if (null != ActiveBattleScreenState.field_c) {
           ActiveBattleScreenState.field_c.field_s.field_k = null;
         }
-        vj.field_m = null;
+        ReportRulesAndMenuArtworkState.field_m = null;
         TutorialLesson.field_b = null;
         MatchingFieldValidator.field_k = null;
         ShieldAnimation.field_v = null;

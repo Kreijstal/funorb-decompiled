@@ -194,7 +194,7 @@ abstract class TextLayout {
         if (param0 != 31185) {
           return (UiComponent) null;
         }
-        return LineNoiseOperator.e(param0 - 117517072);
+        return LineNoiseOperator.getLobbyContentWidget(param0 - 117517072);
     }
 
     static {

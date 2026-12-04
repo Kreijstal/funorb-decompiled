@@ -12,7 +12,7 @@ final class NoisePermutationCacheEntry extends DualLinkNode {
         int var4 = BachelorFridge.field_y;
         try {
           var1 = new Sprite(540, 140);
-          ScoringTileFlash.a(0, var1);
+          ScoringTileFlash.pushSpriteRasterTarget(0, var1);
           TriangleRasterizer.useRasterClip();
           SoftwareRasterizer.clear();
           WhirlpoolDigest.field_d = 0;

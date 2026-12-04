@@ -22,7 +22,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public static void clearFullscreenCanvasSharedAssets(byte param0) {
         if (param0 != 36) {
           ResourceArchive var2 = (ResourceArchive) null;
-          FullscreenFocusCanvas.a((ResourceArchive) null, -47);
+          FullscreenFocusCanvas.loadClientLogoModel((ResourceArchive) null, -47);
         }
         field_d = null;
         field_c = null;
@@ -60,7 +60,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     FullscreenFocusCanvas() {
     }
 
-    final static void a(ResourceArchive param0, int param1) {
+    final static void loadClientLogoModel(ResourceArchive param0, int param1) {
         int var3 = 0;
         int var4 = 0;
         PackedCreatureMesh var5 = null;
@@ -88,7 +88,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             return;
           }
           for (var4 = 0; var4 < var3; var4++) {
-            CreatureRemovalConfirmationDialog.field_i[var4] = sa.decodePackedCreatureMesh(false, var8);
+            CreatureRemovalConfirmationDialog.field_i[var4] = LobbyRosterPacketHandler.decodePackedCreatureMesh(false, var8);
           }
           var10.endBitAccess((byte) -86);
           var9 = 0;

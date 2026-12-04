@@ -23,12 +23,12 @@ final class MusicPatchEnvelope {
           field_m = null;
           return;
         }
-        MusicPatchEnvelope.a(false, -119, 88, 16);
+        MusicPatchEnvelope.shouldRankStatisticsRowFirst(false, -119, 88, 16);
         field_a = null;
         field_m = null;
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int getDirectionCodeForOffset(int param0, int param1, int param2) {
         if (param0 < 82) {
           return -51;
         }
@@ -47,7 +47,7 @@ final class MusicPatchEnvelope {
         return param1 >= 0 ? 3 : 4;
     }
 
-    final static boolean a(boolean param0, int param1, int param2, int param3) {
+    final static boolean shouldRankStatisticsRowFirst(boolean param0, int param1, int param2, int param3) {
         int var4;
         int var5;
         int var4Lifetime1;

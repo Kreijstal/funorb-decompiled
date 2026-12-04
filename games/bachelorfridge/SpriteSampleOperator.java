@@ -26,7 +26,7 @@ class SpriteSampleOperator extends TextureOperator {
           return true;
         }
         if (this.field_k >= 0) {
-          var2 = sp.field_l >= 0 ? IndexedSpriteSheetFrame.loadFrameByGroupAndFile(SplitEvent.field_r, sp.field_l, this.field_k) : IndexedSpriteSheetFrame.loadFrameByGroup(SplitEvent.field_r, this.field_k);
+          var2 = LoginPanelAndFoodTableLoader.field_l >= 0 ? IndexedSpriteSheetFrame.loadFrameByGroupAndFile(SplitEvent.field_r, LoginPanelAndFoodTableLoader.field_l, this.field_k) : IndexedSpriteSheetFrame.loadFrameByGroup(SplitEvent.field_r, this.field_k);
           var2.expandToCanvas();
           this.field_n = var2.toArgbPixels();
           this.field_o = var2.field_i;

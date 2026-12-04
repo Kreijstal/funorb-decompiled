@@ -74,7 +74,7 @@ final class ThresholdOperator extends TextureOperator {
         try {
           if (param0 != -71) {
             var5 = (String[]) null;
-            ThresholdOperator.a((String[]) null, (byte) 3);
+            ThresholdOperator.setAccountNameSuggestions((String[]) null, (byte) 3);
           }
           var4_int = param2;
           if (0 == var4_int) {
@@ -100,7 +100,7 @@ final class ThresholdOperator extends TextureOperator {
         }
     }
 
-    final static void a(String[] args, byte param1) {
+    final static void setAccountNameSuggestions(String[] args, byte param1) {
         RuntimeException var2 = null;
         String[] var3 = null;
         RuntimeException stackIn_11_0 = null;
@@ -118,7 +118,7 @@ final class ThresholdOperator extends TextureOperator {
             return;
           }
           var3 = (String[]) null;
-          ThresholdOperator.a((String[]) null, (byte) 34);
+          ThresholdOperator.setAccountNameSuggestions((String[]) null, (byte) 34);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sp extends pu {
+final class LoginPanelAndFoodTableLoader extends pu {
     static int field_l;
 
     final static int integerPower(int param0, int param1, byte param2) {
@@ -48,7 +48,7 @@ final class sp extends pu {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1) {
-            sp.b(-122);
+            LoginPanelAndFoodTableLoader.openStandardLoginPanel(-122);
           }
           var4 = (String) null;
           stackIn_3_0 = DamageEffect.a(-15, 0, 0, param0, (String) null, false, param2);
@@ -73,7 +73,7 @@ final class sp extends pu {
         }
     }
 
-    final static void b(int param0) {
+    final static void openStandardLoginPanel(int param0) {
         if (param0 != 1) {
           field_l = -10;
         }
@@ -90,7 +90,7 @@ final class sp extends pu {
         ClientSurfaceAndLobbyLabels.field_l.finishResize(param0 ^ 17311);
     }
 
-    final static void a(byte[] param0, int param1) {
+    final static void decodeFoodCatalogTable(byte[] param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         int var4 = 0;
@@ -116,7 +116,7 @@ final class sp extends pu {
           }
           if (param1 != -7) {
             var5 = (AccountRequestField) null;
-            sp.pollAccountIdentifierValidation((AccountRequestField) null, false, (AccountRequestField) null);
+            LoginPanelAndFoodTableLoader.pollAccountIdentifierValidation((AccountRequestField) null, false, (AccountRequestField) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

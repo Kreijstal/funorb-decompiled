@@ -5,7 +5,7 @@ final class IntegerValueNode extends IntrusiveNode {
     int field_h;
     static int[] field_i;
     static String field_g;
-    static jg field_f;
+    static InputValidationResult field_f;
 
     final static void a(int param0, String param1) {
         int stackIn_19_0 = 0;
@@ -105,12 +105,12 @@ final class IntegerValueNode extends IntrusiveNode {
     final static void refreshLobbyInputWidgets(boolean param0, int param1) {
         if (param1 >= 40) {
           jna.a(true, param0);
-          StripeOperator.a((byte) -91, param0);
+          StripeOperator.updateTransientLobbyWidgets((byte) -91, param0);
           return;
         }
-        field_f = (jg) null;
+        field_f = (InputValidationResult) null;
         jna.a(true, param0);
-        StripeOperator.a((byte) -91, param0);
+        StripeOperator.updateTransientLobbyWidgets((byte) -91, param0);
     }
 
     public static void releaseStatics(int param0) {
@@ -127,6 +127,6 @@ final class IntegerValueNode extends IntrusiveNode {
     static {
         field_g = "Username: ";
         field_i = new int[8192];
-        field_f = new jg();
+        field_f = new InputValidationResult();
     }
 }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sn extends pu {
+final class LoginRetryGate extends pu {
     static UiComponent field_l;
     static UiComponent field_m;
 
@@ -15,9 +15,9 @@ final class sn extends pu {
         field_m = null;
     }
 
-    final static boolean c(int param0) {
+    final static boolean isLoginRetryDeferred(int param0) {
         if (param0 <= 44) {
-          sn.c(-66);
+          LoginRetryGate.isLoginRetryDeferred(-66);
           if (20 > SuperSpeedAllEvent.field_r) {
             return true;
           }

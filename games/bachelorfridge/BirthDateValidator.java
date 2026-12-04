@@ -6,7 +6,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
     DateInputWidget field_e;
     static String field_f;
 
-    final static boolean a(int param0, String param1) {
+    final static boolean isPlayerOnFriendList(int param0, String param1) {
         RuntimeException var2 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -94,15 +94,15 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
         return this.field_e.isDateEmpty(param0 ^ -81);
     }
 
-    final jg evaluateValidationStatus(byte param0) {
+    final InputValidationResult evaluateValidationStatus(byte param0) {
         int var2_int = 0;
         NumberFormatException var2 = null;
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
-        jg stackIn_5_0 = null;
-        jg stackIn_9_0 = null;
-        jg stackIn_13_0 = null;
+        InputValidationResult stackIn_5_0 = null;
+        InputValidationResult stackIn_9_0 = null;
+        InputValidationResult stackIn_13_0 = null;
         Throwable decompiledCaughtException = null;
         try {
           var2_int = this.field_e.getDay((byte) 107);

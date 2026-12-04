@@ -75,7 +75,7 @@ final class InvincibleAnimation extends EventAnimation {
         if (NetworkGameClient.field_u != null) {
           return true;
         }
-        if (FullscreenStatusDialog.d((byte) -104)) {
+        if (FullscreenStatusDialog.hasPendingChatInputPrompt((byte) -104)) {
           return true;
         }
         if (HslAdjustOperator.field_n != null) {

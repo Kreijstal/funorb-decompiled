@@ -41,13 +41,13 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         return IncomingSpecial.field_p;
     }
 
-    final jg getValidationStatus(String param0, boolean param1) {
+    final InputValidationResult getValidationStatus(String param0, boolean param1) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
         CharSequence var4 = null;
-        jg stackIn_3_0 = null;
-        jg stackIn_10_0 = null;
-        jg stackIn_17_0 = null;
+        InputValidationResult stackIn_3_0 = null;
+        InputValidationResult stackIn_10_0 = null;
+        InputValidationResult stackIn_17_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;

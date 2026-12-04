@@ -439,7 +439,7 @@ final class MidiPcmStream extends PcmStream {
           if (param3 < 1) {
             return false;
           }
-          if (param3 <= vj.a(param1, param0, (byte) 126)) {
+          if (param3 <= ReportRulesAndMenuArtworkState.a(param1, param0, (byte) 126)) {
             return true;
           }
           return false;

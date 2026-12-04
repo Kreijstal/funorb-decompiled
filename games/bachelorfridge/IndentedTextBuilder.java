@@ -79,7 +79,7 @@ final class IndentedTextBuilder {
         if (WhirlpoolDigest.field_d > 200) {
           var5 = (250 - WhirlpoolDigest.field_d << 8) / 50;
         }
-        ScoringTileFlash.a(0, BuffVendorSpecial.field_r);
+        ScoringTileFlash.pushSpriteRasterTarget(0, BuffVendorSpecial.field_r);
         TriangleRasterizer.useRasterClip();
         SoftwareRasterizer.clear();
         WidgetRenderStyle.drawDepthSortedModels(-8144);

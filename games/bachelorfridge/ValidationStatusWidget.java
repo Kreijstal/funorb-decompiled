@@ -59,7 +59,7 @@ final class ValidationStatusWidget extends LinkTextWidget {
 
     final void draw(byte param0, int param1, int param2, int param3) {
         String var5;
-        jg var6;
+        InputValidationResult var6;
         int var14;
         int var7;
         WidgetMetrics var9;
@@ -73,7 +73,7 @@ final class ValidationStatusWidget extends LinkTextWidget {
         Sprite var19;
         int var12Lifetime1;
         int var13Lifetime1;
-        jg var6Lifetime1;
+        InputValidationResult var6Lifetime1;
         regionExit1: {
           regionExit2: {
             regionExit3: {
@@ -112,17 +112,17 @@ final class ValidationStatusWidget extends LinkTextWidget {
           var13 = var19.field_o << 1;
           if (null == this.field_N) {
             this.field_N = new Sprite(var12, var13);
-            ScoringTileFlash.a(0, this.field_N);
+            ScoringTileFlash.pushSpriteRasterTarget(0, this.field_N);
           } else {
             if (this.field_N.field_q < var12) {
               this.field_N = new Sprite(var12, var13);
-              ScoringTileFlash.a(0, this.field_N);
+              ScoringTileFlash.pushSpriteRasterTarget(0, this.field_N);
             } else {
               if (var13 > this.field_N.field_p) {
                 this.field_N = new Sprite(var12, var13);
-                ScoringTileFlash.a(0, this.field_N);
+                ScoringTileFlash.pushSpriteRasterTarget(0, this.field_N);
               } else {
-                ScoringTileFlash.a(0, this.field_N);
+                ScoringTileFlash.pushSpriteRasterTarget(0, this.field_N);
                 SoftwareRasterizer.clear();
               }
             }
@@ -149,17 +149,17 @@ final class ValidationStatusWidget extends LinkTextWidget {
         var13Lifetime1 = var18.field_o << 1;
         if (null == this.field_N) {
           this.field_N = new Sprite(var12Lifetime1, var13Lifetime1);
-          ScoringTileFlash.a(0, this.field_N);
+          ScoringTileFlash.pushSpriteRasterTarget(0, this.field_N);
         } else {
           if (this.field_N.field_q < var12Lifetime1) {
             this.field_N = new Sprite(var12Lifetime1, var13Lifetime1);
-            ScoringTileFlash.a(0, this.field_N);
+            ScoringTileFlash.pushSpriteRasterTarget(0, this.field_N);
           } else {
             if (var13Lifetime1 > this.field_N.field_p) {
               this.field_N = new Sprite(var12Lifetime1, var13Lifetime1);
-              ScoringTileFlash.a(0, this.field_N);
+              ScoringTileFlash.pushSpriteRasterTarget(0, this.field_N);
             } else {
-              ScoringTileFlash.a(0, this.field_N);
+              ScoringTileFlash.pushSpriteRasterTarget(0, this.field_N);
               SoftwareRasterizer.clear();
             }
           }

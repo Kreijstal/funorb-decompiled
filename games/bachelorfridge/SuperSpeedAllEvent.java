@@ -34,7 +34,7 @@ final class SuperSpeedAllEvent extends SpecialEvent {
           var4 = 57 / ((71 - param2) / 51);
           if (var3_int >= 1 &&
             12 >= var3_int) {
-            var5 = HomingMissileSpecial.a(0, param0);
+            var5 = HomingMissileSpecial.normalizePlayerName(0, param0);
             if (var5 != null &&
               1 <= var5.length()) {
               if (!MassPoisonSpecial.a(true, var5.charAt(0)) &&

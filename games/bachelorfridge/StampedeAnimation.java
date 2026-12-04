@@ -61,9 +61,9 @@ final class StampedeAnimation extends EventAnimation {
           BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "commonui", "dropdown");
           var5 = RageSpecial.loadIndexedSpriteFramesByName(29611, "commonui", "screen_options", param1);
           DateInputWidget.field_G = new IndexedSprite[4];
-          sb.field_l = new IndexedSprite[4];
+          StartupStatusTranslations.field_l = new IndexedSprite[4];
           nea.field_Bb = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{sb.field_l, nea.field_Bb, DateInputWidget.field_G};
+          var6 = new IndexedSprite[][]{StartupStatusTranslations.field_l, nea.field_Bb, DateInputWidget.field_G};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;

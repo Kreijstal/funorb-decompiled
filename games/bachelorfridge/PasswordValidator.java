@@ -8,15 +8,15 @@ final class PasswordValidator extends TextFieldValidator {
     private TextInputWidget field_k;
     static UiComponent[] field_i;
 
-    final jg getValidationStatus(String param0, boolean param1) {
+    final InputValidationResult getValidationStatus(String param0, boolean param1) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
-        jg stackIn_3_0 = null;
-        jg stackIn_6_0 = null;
-        jg stackIn_10_0 = null;
-        jg stackIn_13_0 = null;
-        jg stackIn_15_0 = null;
+        InputValidationResult stackIn_3_0 = null;
+        InputValidationResult stackIn_6_0 = null;
+        InputValidationResult stackIn_10_0 = null;
+        InputValidationResult stackIn_13_0 = null;
+        InputValidationResult stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -28,7 +28,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_3_0 = FoodShopPanel.field_f;
             return stackIn_3_0;
           }
-          if (!BoardEdgeTile.a(var4, 20133, var3)) {
+          if (!BoardEdgeTile.isAllowedPasswordText(var4, 20133, var3)) {
             stackIn_6_0 = FoodShopPanel.field_f;
             return stackIn_6_0;
           }
@@ -40,7 +40,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_15_0 = PasswordMaskedTextRenderer.field_u;
             return stackIn_15_0;
           }
-          stackIn_13_0 = (jg) null;
+          stackIn_13_0 = (InputValidationResult) null;
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -57,7 +57,7 @@ final class PasswordValidator extends TextFieldValidator {
     }
 
     final static void requestLobbyLoginScreen(boolean param0) {
-        if (!qo.field_c) {
+        if (!ChatPasswordWarningState.field_c) {
           throw new IllegalStateException();
         }
         if (param0) {

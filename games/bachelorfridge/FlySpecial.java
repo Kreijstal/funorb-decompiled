@@ -104,7 +104,7 @@ final class FlySpecial extends SpecialOrder {
           CreatureType.initializeAttackShapeNameIndex((byte) -121);
           FixedCapacityNodeCache.b(16);
           TeleportAnimation.f(-93);
-          TargetedAttackEvent.c(7);
+          TargetedAttackEvent.initializeMoveTypeNameIndex(7);
           TextureSampleOperator.indexFoodCatalogLabels(param1 - 109);
           FramedMessageDialog.c(8);
           FridgeFoodTutorialLesson.e(-117);
@@ -127,7 +127,7 @@ final class FlySpecial extends SpecialOrder {
           var11 = var15;
           var6 = var11;
           var2Lifetime2 = var6;
-          sp.a(var15, param1 ^ -5);
+          LoginPanelAndFoodTableLoader.decodeFoodCatalogTable(var15, param1 ^ -5);
           var16 = param0.getFileByName((byte) 123, "CreatureTable.csv", "");
           var12 = var16;
           var7 = var12;

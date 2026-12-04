@@ -89,7 +89,7 @@ final class FridgeGridCell {
               var7[0][1 + var10 * 4] = CartoonExplosionSprites.field_a[var11];
               var7[0][2 + var10 * 4] = BattleResultsTutorialLesson.field_o[var11];
               var7[0][3 + var10 * 4] = ContentTransitionDialog.field_X[var11];
-              if (FridgeControlsTutorialLesson.a((byte) 52, vs.field_a[var11]) &&
+              if (FridgeControlsTutorialLesson.matchesLocalPlayerName((byte) 52, vs.field_a[var11]) &&
                 0 == BattleResultsTutorialLesson.field_o[var11] + CartoonExplosionSprites.field_a[var11] + ContentTransitionDialog.field_X[var11]) {
                 var6[0][var10] = null;
                 var10--;
@@ -107,7 +107,7 @@ final class FridgeGridCell {
               var7[1][4 * var13 + 1] = CartoonExplosionSprites.field_a[var11Lifetime1];
               var7[1][4 * var13 + 2] = BattleResultsTutorialLesson.field_o[var11Lifetime1];
               var7[1][4 * var13 + 3] = ContentTransitionDialog.field_X[var11Lifetime1];
-              if (FridgeControlsTutorialLesson.a((byte) 52, vs.field_a[var11Lifetime1]) &&
+              if (FridgeControlsTutorialLesson.matchesLocalPlayerName((byte) 52, vs.field_a[var11Lifetime1]) &&
                 BattleResultsTutorialLesson.field_o[var11Lifetime1] + (CartoonExplosionSprites.field_a[var11Lifetime1] + ContentTransitionDialog.field_X[var11Lifetime1]) == 0) {
                 var6[1][var13] = null;
                 var13--;

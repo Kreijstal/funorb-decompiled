@@ -8,7 +8,7 @@ final class AccountRequestState {
 
     public static void releaseStatics(int param0) {
         if (param0 != 9680) {
-          AccountRequestState.a(73, 86);
+          AccountRequestState.getChatFilterForChannel(73, 86);
           field_b = null;
           return;
         }
@@ -19,7 +19,7 @@ final class AccountRequestState {
         throw new IllegalStateException();
     }
 
-    final static int a(int param0, int param1) {
+    final static int getChatFilterForChannel(int param0, int param1) {
         int var2 = 0;
         int var2Lifetime1;
         if (param1 == 26291) {
@@ -35,7 +35,7 @@ final class AccountRequestState {
           }
           return var2;
         }
-        AccountRequestState.a(-60, 33);
+        AccountRequestState.getChatFilterForChannel(-60, 33);
         var2Lifetime1 = 0;
         if (param0 == 0) {
           var2Lifetime1 = ShuffleSpecial.field_p;

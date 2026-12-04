@@ -4,7 +4,7 @@
 final class MembershipBenefitsAssets extends pu {
     static String field_l;
 
-    final static void c(int param0) {
+    final static void dismissActiveChatContextMenu(int param0) {
         int var1 = -52 % ((-35 - param0) / 52);
         if (null == NetworkGameClient.field_u) {
           QuickChatAndRetryState.field_m = null;
@@ -21,7 +21,7 @@ final class MembershipBenefitsAssets extends pu {
         NetworkGameClient.field_u = null;
     }
 
-    final static nea findChatContact(String param0, int param1) {
+    final static nea findIgnoredPlayerByName(String param0, int param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         nea var3 = null;
@@ -43,7 +43,7 @@ final class MembershipBenefitsAssets extends pu {
             return (nea) (stackIn_3_0);
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = HomingMissileSpecial.a(0, var6);
+          var2 = HomingMissileSpecial.normalizePlayerName(0, var6);
           if (var2 == null) {
             var2 = param0;
           }
@@ -58,7 +58,7 @@ final class MembershipBenefitsAssets extends pu {
               return (nea) (stackIn_18_0);
             }
             var7 = (CharSequence) ((Object) var3.field_xb);
-            var4 = HomingMissileSpecial.a(0, var7);
+            var4 = HomingMissileSpecial.normalizePlayerName(0, var7);
             if (var4 == null) {
               var4 = var3.field_xb;
             }

@@ -52,7 +52,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               }
             }
             if (DreamsAnimation.field_A >= LoginPanel.field_G) {
-              vj.field_n = FirstBattleTutorialLesson.field_l;
+              ReportRulesAndMenuArtworkState.field_n = FirstBattleTutorialLesson.field_l;
               if (!ResetSpecial.field_p) {
                 FirstBattleTutorialLesson.field_l = FirstBattleTutorialLesson.field_l - 1;
                 if (FirstBattleTutorialLesson.field_l < 0) {
@@ -146,7 +146,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void unpackChatFilterSettings(int param0, int param1) {
         ShuffleSpecial.field_p = param1 >> 4 & 3;
         if (!(ShuffleSpecial.field_p <= 2)) {
           ShuffleSpecial.field_p = 2;
@@ -281,7 +281,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         this.field_C = false;
     }
 
-    final static boolean d(byte param0) {
+    final static boolean hasPendingChatInputPrompt(byte param0) {
         if (param0 > -26) {
           return true;
         }

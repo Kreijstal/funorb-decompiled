@@ -10,9 +10,9 @@ final class StripeOperator extends TextureOperator {
     static String field_l;
     private int field_n;
 
-    final static void a(byte param0, boolean param1) {
+    final static void updateTransientLobbyWidgets(byte param0, boolean param1) {
         if (param0 != -91) {
-          StripeOperator.a((byte) 27, true);
+          StripeOperator.updateTransientLobbyWidgets((byte) 27, true);
         }
         if (null != MusicPatchPcmStream.field_m) {
           DreamsAnimation.b(-25942, MusicPatchPcmStream.field_m);
@@ -169,7 +169,7 @@ final class StripeOperator extends TextureOperator {
         this.field_m = 0;
     }
 
-    private final void d(int param0) {
+    private final void initializeStripeBandBoundaries(int param0) {
         int var5 = 0;
         int var6 = BachelorFridge.field_y;
         this.field_q = new int[this.field_k + 1];
@@ -238,7 +238,7 @@ final class StripeOperator extends TextureOperator {
         if (param0 != -68) {
           return;
         }
-        this.d(2048);
+        this.initializeStripeBandBoundaries(2048);
     }
 
     static {
