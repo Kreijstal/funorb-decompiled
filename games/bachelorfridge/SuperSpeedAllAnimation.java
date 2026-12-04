@@ -38,7 +38,7 @@ final class SuperSpeedAllAnimation extends EventAnimation {
         if (param0 == 24831) {
           return;
         }
-        this.f(3);
+        this.checkSuperSpeedAllAnimationGuard(3);
     }
 
     final boolean isFinished(byte param0) {
@@ -58,7 +58,7 @@ final class SuperSpeedAllAnimation extends EventAnimation {
               }
               return false;
             }
-            this.f(-6020);
+            this.checkSuperSpeedAllAnimationGuard(-6020);
             return true;
           }
           MartyrAnimation.playIndexedSoundEffect(3, (byte) 126);
@@ -72,7 +72,7 @@ final class SuperSpeedAllAnimation extends EventAnimation {
           this.applySuperSpeedAllEffects(24831);
           return false;
         }
-        this.f(-6020);
+        this.checkSuperSpeedAllAnimationGuard(-6020);
         return true;
     }
 
@@ -85,13 +85,13 @@ final class SuperSpeedAllAnimation extends EventAnimation {
         }
     }
 
-    private final void f(int param0) {
+    private final void checkSuperSpeedAllAnimationGuard(int param0) {
         if (param0 != -6020) {
-          this.f(92);
+          this.checkSuperSpeedAllAnimationGuard(92);
         }
     }
 
-    final static void e(byte param0) {
+    final static void showClientMessagePanel(byte param0) {
         if (param0 <= 77) {
           return;
         }

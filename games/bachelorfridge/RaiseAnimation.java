@@ -69,7 +69,7 @@ final class RaiseAnimation extends EventAnimation {
         if (fieldTemp$0 >= 0) {
           return false;
         }
-        this.f((byte) -91);
+        this.checkRaiseAnimationGuard((byte) -91);
         return true;
     }
 
@@ -82,7 +82,7 @@ final class RaiseAnimation extends EventAnimation {
         field_x = null;
     }
 
-    private final void f(byte param0) {
+    private final void checkRaiseAnimationGuard(byte param0) {
         if (param0 >= -90) {
           this.field_v = (ActorAnimation) null;
         }

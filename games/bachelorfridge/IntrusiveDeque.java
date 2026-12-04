@@ -121,19 +121,19 @@ final class IntrusiveDeque {
     }
 
     final static void initializeChatChannelColors(int param0) {
-        CreatureActionPanelState.a(16777215, 0, 45, 0);
-        CreatureActionPanelState.a(12648447, 3, 45, 3);
-        CreatureActionPanelState.a(16777152, 5, 45, 5);
-        CreatureActionPanelState.a(49407, 2, 45, 2);
-        CreatureActionPanelState.a(12648384, 4, 45, 4);
-        CreatureActionPanelState.a(16760832, 1, param0 ^ 31910, 1);
-        CreatureActionPanelState.a(12632256, 7, 45, 7);
+        CreatureActionPanelState.registerBoardTileType(16777215, 0, 45, 0);
+        CreatureActionPanelState.registerBoardTileType(12648447, 3, 45, 3);
+        CreatureActionPanelState.registerBoardTileType(16777152, 5, 45, 5);
+        CreatureActionPanelState.registerBoardTileType(49407, 2, 45, 2);
+        CreatureActionPanelState.registerBoardTileType(12648384, 4, 45, 4);
+        CreatureActionPanelState.registerBoardTileType(16760832, 1, param0 ^ 31910, 1);
+        CreatureActionPanelState.registerBoardTileType(12632256, 7, 45, 7);
         if (param0 == 31883) {
-          CreatureActionPanelState.a(16711872, 6, param0 - 31838, 6);
+          CreatureActionPanelState.registerBoardTileType(16711872, 6, param0 - 31838, 6);
           return;
         }
         IntrusiveDeque.resetStaticState(60);
-        CreatureActionPanelState.a(16711872, 6, param0 - 31838, 6);
+        CreatureActionPanelState.registerBoardTileType(16711872, 6, param0 - 31838, 6);
     }
 
     final int copyToArray(byte param0, IntrusiveNode[] param1) {

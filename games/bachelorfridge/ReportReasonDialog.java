@@ -184,7 +184,7 @@ final class ReportReasonDialog extends UiComponent {
         CreatureReferenceAndRemovalState.a((byte) 78);
         ClientModeAndKeyboardState.field_m = -1;
         OrbitingCreatureHighlight.field_h = true;
-        ArmPetAttackEffect.a((byte) 58, var2);
+        ArmPetAttackEffect.playIndexedClientMusicTrack((byte) 58, var2);
     }
 
     public static void releaseStatics(int param0) {
@@ -409,7 +409,7 @@ final class ReportReasonDialog extends UiComponent {
               var19 = var20;
             }
             if (this.field_Db != null) {
-              var20Lifetime2 = this.field_Db.a((byte) -108, 4);
+              var20Lifetime2 = this.field_Db.measureStackedNoticeWidth((byte) -108, 4);
               if (var20Lifetime2 > var19) {
                 var19 = var20Lifetime2;
               }
@@ -424,8 +424,8 @@ final class ReportReasonDialog extends UiComponent {
             this.field_yb.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, 0, 0, var21);
             var21 = var21 + (LeaderboardRequestAndNoticeState.field_h + 10);
             if (null != this.field_Db) {
-              var20Lifetime3 = this.field_Db.a((byte) -118, 4);
-              this.field_Db.a((byte) -42, LeaderboardRequestAndNoticeState.field_h, 13 + (var19 - var20Lifetime3) / 2, 4, var20Lifetime3, var21);
+              var20Lifetime3 = this.field_Db.measureStackedNoticeWidth((byte) -118, 4);
+              this.field_Db.layoutStackedNotice((byte) -42, LeaderboardRequestAndNoticeState.field_h, 13 + (var19 - var20Lifetime3) / 2, 4, var20Lifetime3, var21);
               var21 = var21 + (10 + LeaderboardRequestAndNoticeState.field_h);
             }
             var28[0].setBounds(var17Lifetime5, 31407, var16Lifetime2, 13, var21);
@@ -508,7 +508,7 @@ final class ReportReasonDialog extends UiComponent {
         }
     }
 
-    final static void g(byte param0) {
+    final static void initializeFridgePlayerProfile(byte param0) {
         CreatureBounceAnimation.field_m = new FridgePlayerProfile();
         Random discarded$0 = new Random();
         int var1 = 63 % ((-7 - param0) / 47);

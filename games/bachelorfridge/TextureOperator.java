@@ -157,7 +157,7 @@ abstract class TextureOperator extends IntrusiveNode {
         this.field_j = new MonochromeRowCache(var4, param0, param2);
     }
 
-    final static void c(int param0) {
+    final static void saveSoftwareRasterClipBounds(int param0) {
         ColorRowCache.field_d = SoftwareRasterizer.field_k;
         RasterClipAndTileIconState.field_m = SoftwareRasterizer.field_f;
         RichTextLayout.field_r = SoftwareRasterizer.field_h;

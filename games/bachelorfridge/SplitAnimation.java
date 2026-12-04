@@ -7,7 +7,7 @@ final class SplitAnimation extends EventAnimation {
     static FirstDecodedSpriteFactory field_w;
     static int field_v;
 
-    private final void b(boolean param0) {
+    private final void checkSplitAnimationGuard(boolean param0) {
         if (param0) {
           this.isFinished((byte) 26);
         }
@@ -56,7 +56,7 @@ final class SplitAnimation extends EventAnimation {
         this.field_l = this.field_l - 1;
         if (0 > fieldTemp$0) {
           int var2 = 97 / ((param0 - 71) / 47);
-          this.b(false);
+          this.checkSplitAnimationGuard(false);
           return true;
         }
         if (this.field_l == 25) {

@@ -82,7 +82,7 @@ final class HailEvent extends SpecialEvent {
         }
     }
 
-    final int[][] d(int param0) {
+    final int[][] createCenteredCrossPattern(int param0) {
         int[][] var3 = new int[17][17];
         int[][] var2 = var3;
         var3[8][7] = 1;
@@ -95,7 +95,7 @@ final class HailEvent extends SpecialEvent {
 
     final void applySpecialEvent(BattleState param0, int param1) {
         try {
-          param0.applyTerrainToTileMask(0, this.field_q, this.field_t, false, this.d(1), 28);
+          param0.applyTerrainToTileMask(0, this.field_q, this.field_t, false, this.createCenteredCrossPattern(1), 28);
           int var3_int = -67 / ((param1 - 12) / 35);
           this.applySpecialEventUpdates(param0, (byte) -2);
         } catch (RuntimeException runtimeException) {

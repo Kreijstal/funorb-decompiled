@@ -8,7 +8,7 @@ final class WhiteNoiseOperator extends TextureOperator {
         if (SliderTickRenderer.field_h) {
           return;
         }
-        TeleportAnimation.e(-116);
+        TeleportAnimation.requestFridgeSave(-116);
         FridgeViewProgressState.field_c = -3;
         if (!AccountRequestState.field_a) {
           StatusEffectInfo.a(true);
@@ -39,7 +39,7 @@ final class WhiteNoiseOperator extends TextureOperator {
         if (this.field_j.field_m) {
           var4 = ShapeRasterState.field_f[param0];
           for (var5 = 0; AccountRequestField.field_d > var5; var5++) {
-            var7[var5] = this.a(false, MaskBlendOperator.field_k[var5], var4) % 4096;
+            var7[var5] = this.sampleWhiteNoise(false, MaskBlendOperator.field_k[var5], var4) % 4096;
           }
           return var3;
         }
@@ -55,7 +55,7 @@ final class WhiteNoiseOperator extends TextureOperator {
         field_k = null;
     }
 
-    private final int a(boolean param0, int param1, int param2) {
+    private final int sampleWhiteNoise(boolean param0, int param1, int param2) {
         int var4 = param1 + 57 * param2;
         if (!param0) {
           var4 = var4 ^ var4 << 1;

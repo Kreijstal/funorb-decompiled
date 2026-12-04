@@ -19,7 +19,7 @@ final class PizzaPartyAnimation extends EventAnimation {
         int fieldTemp$0 = this.field_l - 1;
         this.field_l = this.field_l - 1;
         if (0 > fieldTemp$0) {
-          this.b(false);
+          this.checkPizzaPartyAnimationGuard(false);
           return true;
         }
         if (25 != this.field_l) {
@@ -65,7 +65,7 @@ final class PizzaPartyAnimation extends EventAnimation {
         field_v = (String) null;
     }
 
-    private final void b(boolean param0) {
+    private final void checkPizzaPartyAnimationGuard(boolean param0) {
         if (param0) {
           field_v = (String) null;
         }

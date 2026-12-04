@@ -92,7 +92,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
             if (var3_int == 0) {
               if (param1 == var4.field_h &&
                 255 > CreatureBounceAnimation.field_m.field_f[param1] + var4.field_g) {
-                var4.d((byte) 95);
+                var4.incrementPendingFoodCount((byte) 95);
                 var3_int = 1;
               }
               if (param1 == var4.field_h &&

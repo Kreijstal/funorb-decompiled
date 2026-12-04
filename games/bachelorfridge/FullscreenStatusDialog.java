@@ -227,7 +227,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (FridgeTutorialAndAssetState.field_m == param1) {
               var3 = PlaceCreatureEffect.field_k;
               this.height = this.height + 10;
-              if (BuffVendorAnimation.e((byte) -127)) {
+              if (BuffVendorAnimation.hasActiveGameConnection((byte) -127)) {
                 this.height = this.height + 20;
                 var3 = ProxySocketConnector.field_e;
               }

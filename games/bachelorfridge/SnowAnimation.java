@@ -192,7 +192,7 @@ final class SnowAnimation extends EventAnimation {
           }
           return false;
         }
-        this.f((byte) 61);
+        this.checkSnowAnimationGuard((byte) 61);
         int var2 = -95 % ((71 - param0) / 47);
         return true;
     }
@@ -273,7 +273,7 @@ final class SnowAnimation extends EventAnimation {
         field_w = null;
     }
 
-    private final void f(byte param0) {
+    private final void checkSnowAnimationGuard(byte param0) {
         int var2 = 28 % ((param0 + 12) / 40);
     }
 

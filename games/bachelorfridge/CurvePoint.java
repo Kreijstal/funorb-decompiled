@@ -27,7 +27,7 @@ final class CurvePoint {
           var7 = new AccountRequestField(param2);
           var8 = new AccountRequestField(param4);
           if (param1 == 53) {
-            stackIn_4_0 = DamageEffect.a(-15, param5, param0, var7, param6, param3, var8);
+            stackIn_4_0 = DamageEffect.pollAccountServiceRequest(-15, param5, param0, var7, param6, param3, var8);
             return stackIn_4_0;
           }
           stackIn_2_0 = -12;

@@ -81,7 +81,7 @@ final class ActorAnimation extends AnimationNode {
         this.field_q = new CubicBezierCurve(var8, var9, var10, var11, 0);
     }
 
-    private final void d(int param0) {
+    private final void checkActorAnimationGuard(int param0) {
         if (param0 != 1998707041) {
           ActorAnimation.clearStaticReferences((byte) -37);
         }
@@ -101,7 +101,7 @@ final class ActorAnimation extends AnimationNode {
         if (!((double)fieldTemp$0 > 50.0)) {
           return false;
         }
-        this.d(1998707041);
+        this.checkActorAnimationGuard(1998707041);
         return true;
     }
 

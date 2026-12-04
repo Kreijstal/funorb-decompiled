@@ -67,7 +67,7 @@ final class FridgeFoodItem {
           PassiveMoveDefinition.field_n[this.field_e].draw(this.field_p + 16 + param1, this.field_j - 22);
         }
         if (param0) {
-          this.a(true);
+          this.checkFoodItemLayoutGuard(true);
         }
     }
 
@@ -100,7 +100,7 @@ final class FridgeFoodItem {
         }
     }
 
-    final void a(boolean param0) {
+    final void checkFoodItemLayoutGuard(boolean param0) {
         if (!param0) {
           this.field_p = -25;
         }

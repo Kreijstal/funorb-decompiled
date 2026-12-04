@@ -8,7 +8,7 @@ final class AttackUpAllAnimation extends EventAnimation {
     static int field_z;
     private AttackUpAllEvent field_v;
 
-    private final void g(int param0) {
+    private final void checkAttackAllAnimationGuard(int param0) {
         if (param0 > -41) {
           AttackUpAllAnimation.refreshDialogAndFridgeProgress(112);
         }
@@ -42,7 +42,7 @@ final class AttackUpAllAnimation extends EventAnimation {
               return false;
             }
             var2 = 89 / ((71 - param0) / 47);
-            this.g(-114);
+            this.checkAttackAllAnimationGuard(-114);
             return true;
           }
           MartyrAnimation.playIndexedSoundEffect(3, (byte) 126);
@@ -56,7 +56,7 @@ final class AttackUpAllAnimation extends EventAnimation {
           return false;
         }
         var2Lifetime1 = 89 / ((71 - param0) / 47);
-        this.g(-114);
+        this.checkAttackAllAnimationGuard(-114);
         return true;
     }
 

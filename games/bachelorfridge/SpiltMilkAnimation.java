@@ -64,7 +64,7 @@ final class SpiltMilkAnimation extends EventAnimation {
         int fieldTemp$0 = this.field_l - 1;
         this.field_l = this.field_l - 1;
         if (fieldTemp$0 < 0) {
-          this.d(7);
+          this.checkSpiltMilkAnimationGuard(7);
           return true;
         }
         if (25 != this.field_l) {
@@ -75,7 +75,7 @@ final class SpiltMilkAnimation extends EventAnimation {
         return false;
     }
 
-    private final void d(int param0) {
+    private final void checkSpiltMilkAnimationGuard(int param0) {
         if (param0 != 7) {
           field_w = (String) null;
         }

@@ -42,14 +42,14 @@ final class FridgeFoodListTile extends UiComponent {
           this.field_Ab = param0;
           this.field_Cb = param1;
           this.field_xb = FoodDefinitionTableState.field_h[this.field_Cb].field_c;
-          this.field_v = this.b(true);
+          this.field_v = this.buildFoodListTilePreview(true);
           this.addChildComponent(-1, new UiComponent("buy", (UiComponent) null, 294, 70, 80, 20, BacteriumVerticalSlideAnimation.field_l));
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "uu.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
-    private final Sprite b(boolean param0) {
+    private final Sprite buildFoodListTilePreview(boolean param0) {
         Sprite var4 = new Sprite(400, 102);
         var4.bindAsRenderTarget();
         SoftwareRasterizer.fillRectangle(0, 0, 400, 102, 16777215);
@@ -63,7 +63,7 @@ final class FridgeFoodListTile extends UiComponent {
         TileCaptureFlash.field_g.drawText(this.field_Bb, 102, 26, 11796224, -1);
         WidgetWrapper.field_z.drawText(this.field_Bb, 102, 26, 65793, -1);
         MidiNoteMask.field_g.drawParagraph(this.field_xb, 102, 36, 240, 70, 8553090, -1, 0, 0, 14);
-        String var3 = FridgeRoutePlanner.substituteIndexedPlaceholders(param0, new String[]{EmailFieldCaptureState.a((byte) 124, 2, (long)this.field_wb, SetMoveSlotCooldownEffect.field_k, param0)}, TimedAreaAttackAnimation.field_u);
+        String var3 = FridgeRoutePlanner.substituteIndexedPlaceholders(param0, new String[]{EmailFieldCaptureState.formatLocalizedFixedPointNumber((byte) 124, 2, (long)this.field_wb, SetMoveSlotCooldownEffect.field_k, param0)}, TimedAreaAttackAnimation.field_u);
         TileCaptureFlash.field_g.drawCentred(var3, 43, 86, 16699649, -1);
         WidgetWrapper.field_z.drawCentred(var3, 43, 86, 65793, -1);
         SoftwareRasterizer.fillRoundedRectangle(294, 70, 80, 20, 9, 8698113);

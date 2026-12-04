@@ -6,7 +6,7 @@ final class InvincibleAnimation extends EventAnimation {
     static int field_v;
     private InvincibleEvent field_x;
 
-    private final void e(byte param0) {
+    private final void checkInvincibleAnimationGuard(byte param0) {
         int var2 = 120 / ((param0 + 3) / 44);
     }
 
@@ -22,7 +22,7 @@ final class InvincibleAnimation extends EventAnimation {
           this.d(15084);
           return false;
         }
-        this.e((byte) -61);
+        this.checkInvincibleAnimationGuard((byte) -61);
         return true;
     }
 

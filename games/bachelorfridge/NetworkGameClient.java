@@ -111,7 +111,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (ViewportSizingController.field_l) {
           return -1;
         }
-        var2 = AccountLoginExchange.pollGameLoginHandshake(this.field_o, QuickChatPhraseArchive.a(true), 28, true, StatisticsBoundsAndArchiveErrors.a(true), this.field_p);
+        var2 = AccountLoginExchange.pollGameLoginHandshake(this.field_o, QuickChatPhraseArchive.getLoginPassword(true), 28, true, StatisticsBoundsAndArchiveErrors.a(true), this.field_p);
         if (var2 == -1) {
           return -1;
         }
@@ -266,7 +266,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           QuickChatPhraseArchive.field_b = false;
         }
         if (SuperSpeedAllEvent.field_r == 0 &&
-          UnratedGameLabelState.a(109)) {
+          UnratedGameLabelState.pollMasterArchiveIndex(109)) {
           SuperSpeedAllEvent.field_r = 1;
         }
         if (1 == SuperSpeedAllEvent.field_r) {
@@ -300,7 +300,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (3 == SuperSpeedAllEvent.field_r &&
           StartupUiAndReportTextState.areStartupUiAssetsReady(AdvanceTimedTileStage.field_n, Bzip2State.field_B, FullscreenStatusDialog.field_T, 76) &&
           WidgetContainer.tryLoadAllArchiveGroups((byte) 89, FullscreenStatusDialog.field_T)) {
-          MusicVolumeAndLocalizedStartupState.a(48);
+          MusicVolumeAndLocalizedStartupState.clearStartupTextReferences(48);
           DirectionalCreatureParticleSweep.d(-124);
           ChangeHealthAndStatusEffect.field_i = false;
           MassPoisonSpecial.field_p = LobbyPlayerEntry.field_Ab;
@@ -313,7 +313,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             BacteriumFoodContactAnimation.showLoginDialogWithIntGuard(stackIn_103_0, stackIn_104_1, stackIn_107_2, RisingTileIconEffect.field_i);
           }
           if (TimedAreaAttackAnimation.field_s) {
-            SuperSpeedAllAnimation.e((byte) 88);
+            SuperSpeedAllAnimation.showClientMessagePanel((byte) 88);
           }
           if (null == DefeatedCreatureEntry.field_l) {
             DefeatedCreatureEntry.field_l = CreaturePartKeyframe.getGameAudioMixer(0);
@@ -375,7 +375,7 @@ abstract class NetworkGameClient extends GameAppletShell {
     }
 
     private final void readSessionCookieUpdate(int param0) {
-        String var2 = SlowAllEvent.e(-45);
+        String var2 = SlowAllEvent.readIncomingPacketString(-45);
         if (param0 != -1) {
           return;
         }
@@ -533,11 +533,11 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
             var12 = RefreshingAnimation.takeAccountNameCheckResult(true);
             if (var12 != null) {
-              SlowAllAnimation.a((byte) -64, var12.booleanValue());
+              SlowAllAnimation.applyValidationResponse((byte) -64, var12.booleanValue());
             }
           }
           if (var4 == 2) {
-            var5Lifetime1 = CurvePoint.pollAccountCreation(SlidingFoodIcon.a((byte) -89), (byte) 53, StatisticsBoundsAndArchiveErrors.a(true), QuickChatCategoryDefinition.getAccountCreationCheckboxValue(-24457), AccountNameAvailabilityValidator.getLoginIdentifierForCurrentFlow(21240), this.field_p, QuickChatPhraseArchive.a(true));
+            var5Lifetime1 = CurvePoint.pollAccountCreation(SlidingFoodIcon.a((byte) -89), (byte) 53, StatisticsBoundsAndArchiveErrors.a(true), QuickChatCategoryDefinition.getAccountCreationCheckboxValue(-24457), AccountNameAvailabilityValidator.getLoginIdentifierForCurrentFlow(21240), this.field_p, QuickChatPhraseArchive.getLoginPassword(true));
             if (var5Lifetime1 != -1) {
               PetAttackAnimation.a(true, var5Lifetime1, CreatureSpriteParticleEmitter.field_m, WidgetContainer.field_B);
               CreatureSpriteParticleEmitter.field_m = null;
@@ -551,7 +551,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               StatisticsBoundsAndArchiveErrors.resetArchiveConnectionErrors(false);
             }
             if (!param2) {
-              var5Lifetime2 = AccountLoginExchange.pollGameLoginHandshake(this.field_o, QuickChatPhraseArchive.a(true), 5, false, StatisticsBoundsAndArchiveErrors.a(true), this.field_p);
+              var5Lifetime2 = AccountLoginExchange.pollGameLoginHandshake(this.field_o, QuickChatPhraseArchive.getLoginPassword(true), 5, false, StatisticsBoundsAndArchiveErrors.a(true), this.field_p);
               if (var5Lifetime2 != -1) {
                 if (var5Lifetime2 != 0) {
                   EdgeCreatureDefeatChange.showAccountDialogResult(CreatureSpriteParticleEmitter.field_m, -11, var5Lifetime2);

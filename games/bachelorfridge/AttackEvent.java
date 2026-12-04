@@ -73,7 +73,7 @@ class AttackEvent extends CreatureEvent {
             var2 = var3;
           }
         } else {
-          AttackEvent.a((byte) 40, true);
+          AttackEvent.drawDimmedPanelOverlay((byte) 40, true);
           if (var2 >= 128 &&
             var2 < 160) {
             var3 = ProceduralTextureGraph.field_s[var2 - 128];
@@ -134,7 +134,7 @@ class AttackEvent extends CreatureEvent {
         }
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void drawDimmedPanelOverlay(byte param0, boolean param1) {
         if (param0 >= 84) {
           if (null != MeshFaceNormal.field_c) {
             SoftwareRasterizer.darkenRectangle(SoftwareRasterizer.field_f, SoftwareRasterizer.field_j, -SoftwareRasterizer.field_f + SoftwareRasterizer.field_h, SoftwareRasterizer.field_k - SoftwareRasterizer.field_j);

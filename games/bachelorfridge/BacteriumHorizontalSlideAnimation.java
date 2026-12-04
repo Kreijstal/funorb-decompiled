@@ -56,7 +56,7 @@ final class BacteriumHorizontalSlideAnimation extends BacteriumAnimation {
         }
     }
 
-    private final void b(int param0) {
+    private final void checkHorizontalSlideAnimationGuard(int param0) {
         if (param0 != 1) {
           field_o = (Sprite) null;
         }
@@ -82,11 +82,11 @@ final class BacteriumHorizontalSlideAnimation extends BacteriumAnimation {
         int fieldTemp$0 = this.field_g + 1;
         this.field_g = this.field_g + 1;
         if (fieldTemp$0 > this.getBacteriumSlideProgressPercent(-137)) {
-          this.b(1);
+          this.checkHorizontalSlideAnimationGuard(1);
           return true;
         }
         if (this.field_j == 0) {
-          this.b(1);
+          this.checkHorizontalSlideAnimationGuard(1);
           return true;
         }
         if (param0) {

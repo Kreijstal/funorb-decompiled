@@ -165,7 +165,7 @@ final class ChatInputPrompt extends UiComponent {
         MusicPatchPcmStream.field_m = null;
         FlirtAnimation.showRemovedFromLobbyNotice(9941);
         param1 = EncodedUsernameCredentials.a(param8, param11, param1, param3, param2, param6, (byte) 92);
-        ArenaBoardLayout.a(param7, param5, param0, param9, param2, 1, param4, param13, param10, param1);
+        ArenaBoardLayout.updateLobbyPanelLayoutAndInput(param7, param5, param0, param9, param2, 1, param4, param13, param10, param1);
         MatchResultCreatureEntry.a(param5, param10, (byte) -88);
         CreatureReadyMessageState.updateBottomChatPanel(param5, 67, param1, param8);
         if (!param12) {

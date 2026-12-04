@@ -59,7 +59,7 @@ final class HailAnimation extends EventAnimation {
         int var17;
         int[][] var21;
         var17 = BachelorFridge.field_y;
-        var21 = this.field_z.d(1);
+        var21 = this.field_z.createCenteredCrossPattern(1);
         var3 = this.field_z.field_q;
         var4 = this.field_z.field_t;
         var5 = 17;

@@ -54,7 +54,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetAction
         }
     }
 
-    final static void d(byte param0) {
+    final static void showEmptyLoginPanel(byte param0) {
         String var2 = (String) null;
         DuplicateFriendMessageState.replaceLoginPanel("", (String) null, 9);
         if (param0 >= -10) {

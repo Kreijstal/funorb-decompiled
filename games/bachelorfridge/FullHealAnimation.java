@@ -61,7 +61,7 @@ final class FullHealAnimation extends EventAnimation {
         }
     }
 
-    private final void d(int param0) {
+    private final void checkFullHealAnimationGuard(int param0) {
         if (param0 > -10) {
           field_w = (String) null;
         }
@@ -159,7 +159,7 @@ final class FullHealAnimation extends EventAnimation {
           this.applyFullHealEffects((byte) -90);
           return false;
         }
-        this.d(-63);
+        this.checkFullHealAnimationGuard(-63);
         int var2 = -17 / ((71 - param0) / 47);
         return true;
     }

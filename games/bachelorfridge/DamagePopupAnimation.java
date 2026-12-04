@@ -9,7 +9,7 @@ final class DamagePopupAnimation extends AnimationNode {
     static String field_o;
     static String field_m;
 
-    final static void d(byte param0) {
+    final static void measureAudioOptionLabelWidth(byte param0) {
         int var2 = 0;
         int var2Lifetime1;
         CreatureAttackAnimation.field_n = SmallInterfaceFontState.field_c.stringWidth(ArenaBoardLayout.field_k[20]);

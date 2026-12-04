@@ -129,7 +129,7 @@ final class WidgetRenderStyle {
           for (var3 = 0; var3 < var1_int; var3++) {
             var4_ref_ma = CreatureRemovalConfirmationDialog.field_i[var3];
             var4_ref_ma.computeBoundsIfNeeded(108);
-            LobbyMenuButtonStyleState.a(var3, 11259);
+            LobbyMenuButtonStyleState.updateStartupLogoMeshTransform(var3, 11259);
             var5 = var4_ref_ma.field_u + var4_ref_ma.field_A >> 1;
             var6 = var4_ref_ma.field_B + var4_ref_ma.field_G >> 1;
             var7 = var4_ref_ma.field_I + var4_ref_ma.field_q >> 1;
@@ -174,7 +174,7 @@ final class WidgetRenderStyle {
             }
             var21[var16] = -2147483648;
             var17 = CreatureRemovalConfirmationDialog.field_i[var16];
-            LobbyMenuButtonStyleState.a(var16, 11259);
+            LobbyMenuButtonStyleState.updateStartupLogoMeshTransform(var16, 11259);
             for (var18 = 0; 3 > var18; var18++) {
               BattleResultsMenu.field_j[var18] = BattleResultsMenu.field_j[var18] + AlternateUsernameCredentials.field_l[var15][var18];
             }

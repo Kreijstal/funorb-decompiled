@@ -16,7 +16,7 @@ final class FlyAnimation extends EventAnimation {
     private ActiveSoundEffect field_y;
     private int field_B;
 
-    private final void e(byte param0) {
+    private final void stopFlyAnimationSound(byte param0) {
         int var2 = 10 % ((-10 - param0) / 39);
         if (null != this.field_y) {
           PizzaArenaTheme.removeSoundFromMixer(127, this.field_y);
@@ -44,7 +44,7 @@ final class FlyAnimation extends EventAnimation {
         int fieldTemp$0 = this.field_F + 1;
         this.field_F = this.field_F + 1;
         if (this.field_H <= fieldTemp$0) {
-          this.e((byte) -111);
+          this.stopFlyAnimationSound((byte) -111);
           return true;
         }
         if (this.field_F == -25) {
@@ -58,7 +58,7 @@ final class FlyAnimation extends EventAnimation {
           this.screen.field_s.setClampedBoardOrigin(18, -var4 + 240, -var3 + 320);
           return false;
         }
-        this.d(58);
+        this.applyFlyActorAnimation(58);
         MusicPatchPcmStream.playBattleSampleWithGain(192, -1, 3);
         var3Lifetime1 = this.field_G + this.field_F * this.field_v;
         var4Lifetime1 = this.field_x + this.field_B * this.field_F;
@@ -66,7 +66,7 @@ final class FlyAnimation extends EventAnimation {
         return false;
     }
 
-    private final void d(int param0) {
+    private final void applyFlyActorAnimation(int param0) {
         if (param0 > 19) {
           this.field_C.apply(this.screen.field_h, false);
           return;

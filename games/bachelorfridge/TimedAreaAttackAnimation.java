@@ -176,7 +176,7 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
           var4 = UpdateConnectionMessages.field_d.hasPressedMenuEntry(-16360) ? 1 : 0;
           if (FoodListSelectionState.field_c != 0 &&
             var4 == 0) {
-            BoardChangeBatch.b(-1);
+            BoardChangeBatch.closeQuickChatIfOpen(-1);
             param3 = false;
           }
           if (param3) {
@@ -205,7 +205,7 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
         var4Lifetime1 = UpdateConnectionMessages.field_d.hasPressedMenuEntry(-16360) ? 1 : 0;
         if (FoodListSelectionState.field_c != 0 &&
           var4Lifetime1 == 0) {
-          BoardChangeBatch.b(-1);
+          BoardChangeBatch.closeQuickChatIfOpen(-1);
           param3 = false;
         }
         if (!param3) {

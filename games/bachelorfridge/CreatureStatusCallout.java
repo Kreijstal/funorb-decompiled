@@ -10,7 +10,7 @@ final class CreatureStatusCallout extends AnimationNode {
     static QuickChatParameterType field_j;
     private int field_m;
 
-    private final void f(int param0) {
+    private final void checkCreatureStatusCalloutGuard(int param0) {
         if (param0 != 7) {
           field_l = (String) null;
         }
@@ -34,7 +34,7 @@ final class CreatureStatusCallout extends AnimationNode {
         if (fieldTemp$0 < this.getCalloutDuration(-12304)) {
           return false;
         }
-        this.f(7);
+        this.checkCreatureStatusCalloutGuard(7);
         return true;
     }
 

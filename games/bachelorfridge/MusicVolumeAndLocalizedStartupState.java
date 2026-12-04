@@ -269,7 +269,7 @@ final class MusicVolumeAndLocalizedStartupState {
         TextureCubicCurve.field_q = BattleResultsMenu.field_k[param0];
     }
 
-    final static void a(int param0) {
+    final static void clearStartupTextReferences(int param0) {
         WaveformOperator.field_m = null;
         StartupTextFontState.field_b = null;
         if (param0 != 48) {

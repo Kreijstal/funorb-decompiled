@@ -22,9 +22,9 @@ final class BuffVendorAnimation extends EventAnimation {
         }
     }
 
-    final static boolean e(byte param0) {
+    final static boolean hasActiveGameConnection(byte param0) {
         if (param0 >= -124) {
-          BuffVendorAnimation.a(-16L, 12, -52);
+          BuffVendorAnimation.writePlayerIdActionRequest(-16L, 12, -52);
           if (CloseButtonSpriteState.field_l == null) {
             return false;
           }
@@ -42,7 +42,7 @@ final class BuffVendorAnimation extends EventAnimation {
         return false;
     }
 
-    final static void a(long param0, String param1, boolean param2) {
+    final static void openPrivateChatConversation(long param0, String param1, boolean param2) {
         CharSequence var5 = null;
         try {
           ChatComposerState.field_d = 2;
@@ -50,7 +50,7 @@ final class BuffVendorAnimation extends EventAnimation {
           var5 = (CharSequence) ((Object) param1);
           MoveEvent.field_s = HomingMissileSpecial.normalizePlayerName(0, var5);
           if (param2) {
-            BuffVendorAnimation.e((byte) 9);
+            BuffVendorAnimation.hasActiveGameConnection((byte) 9);
           }
           IntrusiveDeque.field_a = param0;
           CreatureSpriteRenderer.field_q = true;
@@ -70,7 +70,7 @@ final class BuffVendorAnimation extends EventAnimation {
         field_z = null;
     }
 
-    final static void a(long param0, int param1, int param2) {
+    final static void writePlayerIdActionRequest(long param0, int param1, int param2) {
         int var5 = 0;
         BitPacketBuffer var4 = StandardContentDialog.field_fb;
         if (param2 == 2) {
@@ -84,7 +84,7 @@ final class BuffVendorAnimation extends EventAnimation {
         }
     }
 
-    private final void f(byte param0) {
+    private final void checkBuffVendorAnimationGuard(byte param0) {
         if (param0 > -16) {
           field_A = (int[][]) null;
         }
@@ -101,7 +101,7 @@ final class BuffVendorAnimation extends EventAnimation {
         try {
           if (param1 <= 69) {
             var3 = (String) null;
-            BuffVendorAnimation.a(-51L, (String) null, true);
+            BuffVendorAnimation.openPrivateChatConversation(-51L, (String) null, true);
           }
           stackIn_3_0 = IsaacRandom.field_g.getFileByName((byte) 123, param0, "");
           return stackIn_3_0;
@@ -131,7 +131,7 @@ final class BuffVendorAnimation extends EventAnimation {
         this.field_l = this.field_l - 1;
         if (0 > fieldTemp$0) {
           int var2_int = 39 / ((param0 - 71) / 47);
-          this.f((byte) -66);
+          this.checkBuffVendorAnimationGuard((byte) -66);
           return true;
         }
         if (!this.field_v) {

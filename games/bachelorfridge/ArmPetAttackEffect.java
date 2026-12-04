@@ -59,10 +59,10 @@ final class ArmPetAttackEffect extends EventEffect {
     public ArmPetAttackEffect() {
     }
 
-    final static void a(byte param0, int param1) {
+    final static void playIndexedClientMusicTrack(byte param0, int param1) {
         EmailUpdateMessages.playClientMusicTrack(param0 + 26161, LoginPacketKind.field_e[param1]);
         if (param0 != 58) {
-          ArmPetAttackEffect.a((byte) 17, -16);
+          ArmPetAttackEffect.playIndexedClientMusicTrack((byte) 17, -16);
         }
     }
 

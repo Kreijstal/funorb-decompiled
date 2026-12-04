@@ -5,7 +5,7 @@ final class ResetAnimation extends EventAnimation {
     static IntrusiveNodeHashTable field_v;
     static UiComponent field_w;
 
-    private final void d(int param0) {
+    private final void checkResetAnimationGuard(int param0) {
         if (param0 != 256) {
           ResetAnimation.clearResetAnimationResources(28);
         }
@@ -52,7 +52,7 @@ final class ResetAnimation extends EventAnimation {
           }
           return false;
         }
-        this.d(256);
+        this.checkResetAnimationGuard(256);
         return true;
     }
 

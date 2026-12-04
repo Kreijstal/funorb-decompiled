@@ -73,7 +73,7 @@ final class ShieldAnimation extends EventAnimation {
         }
     }
 
-    private final void b(boolean param0) {
+    private final void checkShieldAnimationGuard(boolean param0) {
         if (param0) {
           this.field_x = (ShieldEvent) null;
         }
@@ -91,7 +91,7 @@ final class ShieldAnimation extends EventAnimation {
           return false;
         }
         int var2 = 100 / ((param0 - 71) / 47);
-        this.b(false);
+        this.checkShieldAnimationGuard(false);
         return true;
     }
 

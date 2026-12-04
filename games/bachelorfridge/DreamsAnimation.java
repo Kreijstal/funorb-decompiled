@@ -15,7 +15,7 @@ final class DreamsAnimation extends EventAnimation {
         this.field_l = this.field_l - 1;
         if (fieldTemp$0 < 0) {
           int var2 = 89 % ((param0 - 71) / 47);
-          this.f(99);
+          this.checkDreamsAnimationGuard(99);
           return true;
         }
         if (this.field_l != 25) {
@@ -94,7 +94,7 @@ final class DreamsAnimation extends EventAnimation {
         }
     }
 
-    private final void f(int param0) {
+    private final void checkDreamsAnimationGuard(int param0) {
         int var2 = -38 % ((-11 - param0) / 52);
     }
 

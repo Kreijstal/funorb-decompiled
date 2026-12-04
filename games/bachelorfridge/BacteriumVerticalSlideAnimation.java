@@ -11,7 +11,7 @@ final class BacteriumVerticalSlideAnimation extends BacteriumAnimation {
     private int field_m;
     static String field_p;
 
-    private final void c(int param0) {
+    private final void snapBacteriumToTilePosition(int param0) {
         if (param0 < -116) {
           this.field_f.field_n = this.field_f.getTileScreenX((byte) -125);
           this.field_f.field_k = this.field_f.getTileScreenY(true);
@@ -32,12 +32,12 @@ final class BacteriumVerticalSlideAnimation extends BacteriumAnimation {
     final boolean advanceBacteriumAnimation(boolean param0) {
         int fieldTemp$0 = this.field_g + 1;
         this.field_g = this.field_g + 1;
-        if (fieldTemp$0 > this.c(false)) {
-          this.c(-123);
+        if (fieldTemp$0 > this.getVerticalSlideDuration(false)) {
+          this.snapBacteriumToTilePosition(-123);
           return true;
         }
         if (this.field_m == 0) {
-          this.c(-123);
+          this.snapBacteriumToTilePosition(-123);
           return true;
         }
         if (1 == this.field_g) {
@@ -45,7 +45,7 @@ final class BacteriumVerticalSlideAnimation extends BacteriumAnimation {
           this.field_f.field_v.setCreatureAnimationState((byte) 55, this.field_f.field_g.field_o.field_b, 2);
         }
         if (this.field_g >= 18) {
-          if (this.field_g > (this.c(!param0 ? true : false) - 25)) {
+          if (this.field_g > (this.getVerticalSlideDuration(!param0 ? true : false) - 25)) {
             if (param0) {
               return false;
             }
@@ -61,7 +61,7 @@ final class BacteriumVerticalSlideAnimation extends BacteriumAnimation {
         return false;
     }
 
-    private final int c(boolean param0) {
+    private final int getVerticalSlideDuration(boolean param0) {
         if (param0) {
           return -126;
         }
@@ -72,7 +72,7 @@ final class BacteriumVerticalSlideAnimation extends BacteriumAnimation {
         if (param0 <= -101) {
           return (int)((double)(this.field_g - 18) * this.field_j) + this.field_o;
         }
-        int discarded$0 = this.c(true);
+        int discarded$0 = this.getVerticalSlideDuration(true);
         return (int)((double)(this.field_g - 18) * this.field_j) + this.field_o;
     }
 
@@ -131,7 +131,7 @@ final class BacteriumVerticalSlideAnimation extends BacteriumAnimation {
           this.field_f = param0;
           this.field_m = param1;
           this.field_o = this.field_f.field_k;
-          this.field_j = (double)this.field_m / (-43.0 + (double)this.c(false));
+          this.field_j = (double)this.field_m / (-43.0 + (double)this.getVerticalSlideDuration(false));
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "qd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

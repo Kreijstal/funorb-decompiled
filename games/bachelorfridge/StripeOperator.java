@@ -24,7 +24,7 @@ final class StripeOperator extends TextureOperator {
         if (null != HslAdjustOperator.field_n) {
           HslAdjustOperator.field_n.drawComponentTree(param1, 7802);
         }
-        AttackEvent.a((byte) 88, param1);
+        AttackEvent.drawDimmedPanelOverlay((byte) 88, param1);
     }
 
     final void decodeParameter(byte param0, PacketBuffer param1, int param2) {

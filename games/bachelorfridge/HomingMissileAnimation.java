@@ -69,7 +69,7 @@ final class HomingMissileAnimation extends EventAnimation {
           this.field_A.startMissileTileFadeOut((byte) -19);
         }
         if (this.field_D >= MassPoisonSpecial.field_q.length) {
-          this.d(14481);
+          this.checkHomingMissileAnimationGuard(14481);
           return true;
         }
         fieldTemp$1 = this.field_D;
@@ -136,7 +136,7 @@ final class HomingMissileAnimation extends EventAnimation {
         }
     }
 
-    private final void d(int param0) {
+    private final void checkHomingMissileAnimationGuard(int param0) {
         if (param0 != 14481) {
           this.a(-47, -111);
         }
@@ -176,7 +176,7 @@ final class HomingMissileAnimation extends EventAnimation {
           this.field_B.draw(var10.field_c, 60 - this.field_B.field_o - var3 + var10.field_a);
         }
         if (param0 > -10) {
-          this.d(53);
+          this.checkHomingMissileAnimationGuard(53);
         }
     }
 

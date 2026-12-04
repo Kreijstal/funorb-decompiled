@@ -51,12 +51,12 @@ final class DamageTileEffect extends EventEffect {
             var4 = HomingMissileSpecial.normalizePlayerName(0, param2);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!MassPoisonSpecial.a(true, var4.charAt(0)) &&
-                !MassPoisonSpecial.a(true, var4.charAt(var4.length() - 1))) {
+              if (!MassPoisonSpecial.isDisplayNameSeparator(true, var4.charAt(0)) &&
+                !MassPoisonSpecial.isDisplayNameSeparator(true, var4.charAt(var4.length() - 1))) {
                 var6 = 0;
                 for (var7 = 0; var7 < param2.length(); var7++) {
                   var8 = param2.charAt(var7);
-                  if (MassPoisonSpecial.a(true, (char) var8)) {
+                  if (MassPoisonSpecial.isDisplayNameSeparator(true, (char) var8)) {
                     var6++;
                   } else {
                     var6 = 0;

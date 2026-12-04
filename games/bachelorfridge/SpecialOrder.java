@@ -21,7 +21,7 @@ class SpecialOrder extends CreatureOrder {
 
     final void writeOrderPayload(int param0, PacketBuffer param1) {
         try {
-          if (this.a(-4)) {
+          if (this.isThirdCategorySpecialOrder(-4)) {
             FlirtAnimation.writePackedCreatureReference(this.field_j, 111, param1);
           } else {
             param1.writeByte(this.field_k, 0);
@@ -111,7 +111,7 @@ class SpecialOrder extends CreatureOrder {
         }
     }
 
-    private final boolean a(int param0) {
+    private final boolean isThirdCategorySpecialOrder(int param0) {
         if (param0 != -4) {
           BattleState var3 = (BattleState) null;
           this.createEvent((BattleState) null, 56);

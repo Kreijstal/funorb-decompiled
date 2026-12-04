@@ -694,7 +694,7 @@ final class FridgeInterface {
           while (6 > var2_int) {
             for (var3 = 0; var3 < 10; var3++) {
               if (CreatureBounceAnimation.field_m.field_e.field_i[var2_int][var3].field_f != null) {
-                CreatureBounceAnimation.field_m.field_e.field_i[var2_int][var3].field_f.a(true);
+                CreatureBounceAnimation.field_m.field_e.field_i[var2_int][var3].field_f.checkFoodItemLayoutGuard(true);
               }
             }
             var2_int++;
@@ -735,8 +735,8 @@ final class FridgeInterface {
           }
           this.field_d.field_c.field_k.closeShopAndFreezer(-123);
           this.field_q = null;
-          TeleportAnimation.e(-122);
-          CranberryAnimation.e((byte) 90);
+          TeleportAnimation.requestFridgeSave(-122);
+          CranberryAnimation.playFridgeSaveSound((byte) 90);
           if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
             if (!CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
               FramedMessageDialog.a(true, 0, param0);

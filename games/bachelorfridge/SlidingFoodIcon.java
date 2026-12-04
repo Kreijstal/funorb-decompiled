@@ -206,7 +206,7 @@ final class SlidingFoodIcon {
           field_b = (BitmapFont) null;
         }
         if (!(FishRainSpecial.field_t <= 0)) {
-          DamageEffect.b(false);
+          DamageEffect.layoutChatPanelTransition(false);
         }
     }
 

@@ -82,14 +82,14 @@ final class HomingMissileSpecial extends SpecialOrder {
           var2_int = param0;
           var3 = param1.length();
           while (var3 > var2_int) {
-            if (MassPoisonSpecial.a(true, param1.charAt(var2_int))) {
+            if (MassPoisonSpecial.isDisplayNameSeparator(true, param1.charAt(var2_int))) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var2_int < var3) {
-            if (MassPoisonSpecial.a(true, param1.charAt(-1 + var3))) {
+            if (MassPoisonSpecial.isDisplayNameSeparator(true, param1.charAt(-1 + var3))) {
               var3--;
               continue;
             }

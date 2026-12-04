@@ -18,7 +18,7 @@ final class FloodAnimation extends EventAnimation {
           return false;
         }
         if (this.field_w <= this.field_A) {
-          this.e(19);
+          this.applyFloodSpecialEvent(19);
           return true;
         }
         int fieldTemp$1 = this.field_A;
@@ -48,7 +48,7 @@ final class FloodAnimation extends EventAnimation {
         int var1 = 64 / ((-34 - param0) / 33);
     }
 
-    private final void e(int param0) {
+    private final void applyFloodSpecialEvent(int param0) {
         if (param0 != 19) {
           FloodAnimation.releaseStatics(92);
         }

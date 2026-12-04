@@ -47,7 +47,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
           var2 = BrickPatternOperator.field_m;
           var3 = var2.readUnsignedByte(16711935);
           if (var3 == 0) {
-            var12 = TextLayout.a((byte) 123);
+            var12 = TextLayout.createEightWordStateArray((byte) 123);
             var4 = var12;
             var11 = var12;
             var5 = var11;
@@ -85,7 +85,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
             GameStartedAndIgnoreListState.a((byte) -100);
             return;
           }
-          var15.field_m = TextLayout.a((byte) 113);
+          var15.field_m = TextLayout.createEightWordStateArray((byte) 113);
           var15.field_j = true;
           var15.unlink(false);
           return;

@@ -26,11 +26,11 @@ final class CranberryAnimation extends EventAnimation {
         if (0 <= fieldTemp$0) {
           return false;
         }
-        this.d(-66);
+        this.checkCranberryAnimationGuard(-66);
         return true;
     }
 
-    private final void d(int param0) {
+    private final void checkCranberryAnimationGuard(int param0) {
         if (param0 > -43) {
           field_v = (Sprite[]) null;
         }
@@ -47,14 +47,14 @@ final class CranberryAnimation extends EventAnimation {
         }
     }
 
-    final static void e(byte param0) {
+    final static void playFridgeSaveSound(byte param0) {
         EmailDomainAndSampleSupport.playSoundEffect(IconButtonMenuScreen.field_i[1], true);
         if (param0 < 86) {
           field_v = (Sprite[]) null;
         }
     }
 
-    final static void e(int param0) {
+    final static void initializeBattleDefinitions(int param0) {
         AttackUpAllEvent.e((byte) 113);
         if (param0 != 0) {
           field_v = (Sprite[]) null;
@@ -68,7 +68,7 @@ final class CranberryAnimation extends EventAnimation {
 
     public static void clearCranberryAnimationSprites(int param0) {
         if (param0 <= 78) {
-          CranberryAnimation.e((byte) -99);
+          CranberryAnimation.playFridgeSaveSound((byte) -99);
           field_v = null;
           return;
         }

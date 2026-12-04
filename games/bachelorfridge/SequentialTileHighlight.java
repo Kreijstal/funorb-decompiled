@@ -19,7 +19,7 @@ final class SequentialTileHighlight extends AnimationNode {
         int var1 = 17 / ((-49 - param0) / 54);
     }
 
-    private final void b(boolean param0) {
+    private final void checkSequentialHighlightGuard(boolean param0) {
         if (param0) {
           SequentialTileHighlight.releaseStatics((byte) 97);
         }
@@ -37,7 +37,7 @@ final class SequentialTileHighlight extends AnimationNode {
           return false;
         }
         if (this.field_p <= this.field_o) {
-          this.b(false);
+          this.checkSequentialHighlightGuard(false);
           return true;
         }
         fieldTemp$3 = this.field_o;

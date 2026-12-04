@@ -32,7 +32,7 @@ final class OhNoAnimation extends EventAnimation {
         this.field_l = this.field_l - 1;
         if (fieldTemp$0 < 0) {
           int var2 = -41 % ((71 - param0) / 47);
-          this.d(-26);
+          this.checkOhNoAnimationGuard(-26);
           return true;
         }
         if (this.field_l == 25) {
@@ -64,7 +64,7 @@ final class OhNoAnimation extends EventAnimation {
         }
     }
 
-    private final void d(int param0) {
+    private final void checkOhNoAnimationGuard(int param0) {
         if (param0 != -26) {
           this.field_v = (OhNoEvent) null;
         }

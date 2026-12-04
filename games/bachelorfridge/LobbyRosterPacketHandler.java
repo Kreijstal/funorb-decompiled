@@ -98,7 +98,7 @@ final class LobbyRosterPacketHandler extends LobbySpectateAndArchiveState {
         }
     }
 
-    final static void c(int param0) {
+    final static void markAppletStartupComplete(int param0) {
         SauceOfFlameSpecial.setAppletStartupMarker(CreatureFeedingTutorialLesson.getActiveClientApplet(-31768), (byte) 95);
         if (param0 >= -82) {
           LobbyRosterPacketHandler.clearEntryMismatchMessage(116);
@@ -167,7 +167,7 @@ final class LobbyRosterPacketHandler extends LobbySpectateAndArchiveState {
         try {
           var1 = BrickPatternOperator.field_m;
           if (param0 != -7) {
-            LobbyRosterPacketHandler.c(41);
+            LobbyRosterPacketHandler.markAppletStartupComplete(41);
           }
           var2 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(16711935);
           if (var2 != 0 &&

@@ -5,7 +5,7 @@ final class LobbyMenuButtonStyleState {
     static UiComponent field_a;
     static byte[] field_b;
 
-    final static void a(byte param0, int param1, int param2, VerticalScrollPane param3, int param4, LobbyPlayerEntry param5, int param6) {
+    final static void openLobbyPlayerContextMenu(byte param0, int param1, int param2, VerticalScrollPane param3, int param4, LobbyPlayerEntry param5, int param6) {
         PlayerContextMenu var12 = null;
         int var8 = 0;
         int var9 = 0;
@@ -33,7 +33,7 @@ final class LobbyMenuButtonStyleState {
     final static void drawDialogOverlay(int param0, boolean param1, boolean param2) {
         if (param2) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c, 0, 192);
-          BattleVictoryWarningAndAssets.a((byte) 111, param2);
+          BattleVictoryWarningAndAssets.drawModalDialogLayers((byte) 111, param2);
           if (param0 != 0) {
             LobbyMenuButtonStyleState.drawDialogOverlay(125, false, true);
             return;
@@ -41,14 +41,14 @@ final class LobbyMenuButtonStyleState {
           return;
         }
         SoftwareRasterizer.clear();
-        BattleVictoryWarningAndAssets.a((byte) 111, param2);
+        BattleVictoryWarningAndAssets.drawModalDialogLayers((byte) 111, param2);
         if (param0 != 0) {
           LobbyMenuButtonStyleState.drawDialogOverlay(125, false, true);
           return;
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void updateStartupLogoMeshTransform(int param0, int param1) {
         int var2;
         int var3;
         int var4;

@@ -66,7 +66,7 @@ final class FridgePlayerProfile {
 
     final void resetToDefaultProfile(int param0) {
         this.field_c = 0;
-        this.field_e = ProgressDialog.n(param0 ^ -27213);
+        this.field_e = ProgressDialog.createFridgeScreen(param0 ^ -27213);
         this.field_a = 500;
         this.field_f = new int[50];
         this.field_h = new int[50];

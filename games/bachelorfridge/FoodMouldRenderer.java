@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class FoodMouldRenderer {
-    final static void a(int param0) {
+    final static void submitCurrentLoginCredentials(int param0) {
         CachedRasterTextureProvider.startLoginAttempt(true, BattleResultsTutorialLesson.field_n, UiWidget.field_i, (byte) -68);
         int var1 = -114 % ((-65 - param0) / 32);
         UiComponent.field_s = true;
@@ -32,7 +32,7 @@ final class FoodMouldRenderer {
           if (param6 == -26512) {
             return;
           }
-          FoodMouldRenderer.a(-31);
+          FoodMouldRenderer.submitCurrentLoginCredentials(-31);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

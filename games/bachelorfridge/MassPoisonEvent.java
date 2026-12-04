@@ -89,17 +89,17 @@ final class MassPoisonEvent extends SpecialEvent {
         }
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void drawChatOverlayAndQuickChat(byte param0, boolean param1) {
         if (InvincibleAnimation.hasActiveChatOverlay((byte) 77)) {
           param1 = false;
         }
         MenuSelectionState.drawChatOverlayWidgets(param1, (byte) 86);
         if (param0 <= -47) {
-          BufferedCacheFile.a((byte) -50);
+          BufferedCacheFile.drawQuickChatMenuOverlay((byte) -50);
           return;
         }
         field_q = 118;
-        BufferedCacheFile.a((byte) -50);
+        BufferedCacheFile.drawQuickChatMenuOverlay((byte) -50);
     }
 
     final static String formatArchiveLoadStatus(ResourceArchive param0, byte param1, String param2, String param3) {

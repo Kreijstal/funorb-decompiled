@@ -16,7 +16,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
           MembershipBenefitsAssets.dismissActiveChatContextMenu(96);
           return true;
         }
-        if (SuperSpeedAllEvent.d(2)) {
+        if (SuperSpeedAllEvent.handleContactPromptKey(2)) {
           return true;
         }
         if (WidgetRenderStyle.dispatchActiveWidgetInput(param1, param0, param3, param2)) {

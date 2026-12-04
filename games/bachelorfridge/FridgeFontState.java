@@ -5,9 +5,9 @@ final class FridgeFontState extends LobbySpectateAndArchiveState {
     static int field_m;
     static PalettedBitmapFont field_l;
 
-    final static void b(boolean param0) {
+    final static void checkFridgeInterfaceSetupGuard(boolean param0) {
         if (param0) {
-          FridgeFontState.b(false);
+          FridgeFontState.checkFridgeInterfaceSetupGuard(false);
         }
     }
 

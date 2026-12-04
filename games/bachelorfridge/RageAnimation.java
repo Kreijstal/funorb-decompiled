@@ -11,7 +11,7 @@ final class RageAnimation extends EventAnimation {
         int fieldTemp$0 = this.field_l - 1;
         this.field_l = this.field_l - 1;
         if (0 > fieldTemp$0) {
-          this.d(-26);
+          this.checkRageAnimationGuard(-26);
           int var2 = -71 / ((param0 - 71) / 47);
           return true;
         }
@@ -60,7 +60,7 @@ final class RageAnimation extends EventAnimation {
         }
     }
 
-    private final void d(int param0) {
+    private final void checkRageAnimationGuard(int param0) {
         if (param0 != -26) {
           this.field_x = (RageEvent) null;
         }
@@ -74,7 +74,7 @@ final class RageAnimation extends EventAnimation {
         int var5 = BachelorFridge.field_y;
         BattleCreature var6 = this.field_x.creature.resolveCreature(49, this.screen.field_h);
         if (param0 < 12) {
-          this.d(-101);
+          this.checkRageAnimationGuard(-101);
         }
         this.addChild(27799, new ActorAnimation(this.screen, this.field_x.field_r.resolveCreatureView(-27449, this.screen)));
         if (!var6.isDown(78)) {

@@ -66,11 +66,11 @@ final class TextureLine extends TextureShape {
           return;
         }
         DirectionalCreatureSpriteReveal.field_m = new ModalDialogHost();
-        FlySpecial.a(true, true, (byte) -107);
+        FlySpecial.showLoginDialogWithOptions(true, true, (byte) -107);
     }
 
     static {
         field_j = "You are not currently logged in to the game.";
-        field_i = TextLayout.a((byte) 109);
+        field_i = TextLayout.createEightWordStateArray((byte) 109);
     }
 }

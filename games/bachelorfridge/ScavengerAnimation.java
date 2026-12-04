@@ -21,11 +21,11 @@ final class ScavengerAnimation extends EventAnimation {
           PizzaArenaTheme.playAngryCreatureVoice(49, var2.field_s.field_o.field_e);
           return false;
         }
-        this.d(107);
+        this.checkScavengerAnimationGuard(107);
         return true;
     }
 
-    private final void d(int param0) {
+    private final void checkScavengerAnimationGuard(int param0) {
         if (param0 <= 57) {
           field_w = (Sprite) null;
         }

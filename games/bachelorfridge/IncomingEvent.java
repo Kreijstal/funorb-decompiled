@@ -132,8 +132,8 @@ final class IncomingEvent extends SpecialEvent {
         }
     }
 
-    final static void a(int param0, boolean param1) {
-        TimedCreatureActionAnimation.a(param1, -84);
+    final static void drawClientTreeAndPointerTooltip(int param0, boolean param1) {
+        TimedCreatureActionAnimation.drawClientTreeWithPointerTooltip(param1, -84);
         if (param0 != 0) {
           return;
         }

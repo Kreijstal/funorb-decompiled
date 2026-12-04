@@ -26,7 +26,7 @@ final class TileEffectAnimation extends AnimationNode {
         if (fieldTemp$0 < this.getTileEffectLayer(-18093)) {
           return false;
         }
-        this.e(1);
+        this.checkTileEffectAnimationGuard(1);
         return true;
     }
 
@@ -102,7 +102,7 @@ final class TileEffectAnimation extends AnimationNode {
         }
     }
 
-    private final void e(int param0) {
+    private final void checkTileEffectAnimationGuard(int param0) {
         if (param0 == 1) {
           return;
         }

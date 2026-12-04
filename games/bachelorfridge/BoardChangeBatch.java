@@ -199,7 +199,7 @@ final class BoardChangeBatch extends BattleUpdate {
         this.field_k = new IntrusiveDeque();
     }
 
-    final static void b(int param0) {
+    final static void closeQuickChatIfOpen(int param0) {
         if (param0 == -1) {
           if (MoveOrder.field_k) {
             OhNoAnimation.closeQuickChatMenu(param0 - 25);

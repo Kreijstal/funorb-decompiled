@@ -26,7 +26,7 @@ final class TabbedWidgetContainer extends UiComponent {
           }
         }
         if (param0 != 18632) {
-          TabbedWidgetContainer.f((byte) 59);
+          TabbedWidgetContainer.initializeChatComposer((byte) 59);
         }
     }
 
@@ -105,7 +105,7 @@ final class TabbedWidgetContainer extends UiComponent {
         int var4 = var3 - param0 * param0;
         DisableMoveSlotEffect.field_i.setBounds(SoftwareRasterizer.field_c - 124 - 90, 31407, 199, -(199 * var4 / var3) + var2, 90);
         if (param1) {
-          TabbedWidgetContainer.f((byte) 74);
+          TabbedWidgetContainer.initializeChatComposer((byte) 74);
         }
         CreatureFoodSlotEntry.field_g.setBounds(-4 + SoftwareRasterizer.field_c - 120, 31407, 438, var4 * 438 / var3 + (var2 + 202), 0);
     }
@@ -115,13 +115,13 @@ final class TabbedWidgetContainer extends UiComponent {
         this.field_rb = param5;
         this.field_p = param3;
         if (param2 != 0) {
-          TabbedWidgetContainer.f((byte) -76);
+          TabbedWidgetContainer.initializeChatComposer((byte) -76);
         }
         this.field_sb = param4;
         this.layoutTabsAndContentPanes(false, param0, param6);
     }
 
-    final static void f(byte param0) {
+    final static void initializeChatComposer(byte param0) {
         if (param0 != -12) {
           return;
         }

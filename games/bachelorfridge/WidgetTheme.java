@@ -76,7 +76,7 @@ final class WidgetTheme {
           }
           var5[4] = (Sprite) ((Object) var18);
           var4.createStateStyle(4, (byte) 78).setResetBeforeApplying(true, -2147483648).setBackgroundSprites(var5, (byte) -40);
-          var4.createStateStyle(5, (byte) 78).setBackgroundSprites(SocketConnector.a(0, 65793, 3, 0, 0), (byte) -40).setResetBeforeApplying(true, -2147483648).setTextColor(-1, -25251);
+          var4.createStateStyle(5, (byte) 78).setBackgroundSprites(SocketConnector.createBeveledFramePreset(0, 65793, 3, 0, 0), (byte) -40).setResetBeforeApplying(true, -2147483648).setTextColor(-1, -25251);
           this.field_r = (WidgetRenderer) ((Object) var4);
           var6 = new WidgetStyle(var4, true);
           var6.field_m = 0;

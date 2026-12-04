@@ -38,7 +38,7 @@ final class MaskBlendOperator extends TextureOperator {
     final static void a(java.awt.Canvas param0, int param1) {
         try {
           if (DirectionalCreatureParticleBurst.field_j == 11) {
-            FridgeFontState.b(false);
+            FridgeFontState.checkFridgeInterfaceSetupGuard(false);
           }
           PrivateMessagePreviewExplanation.showClientProgressOverlay(BacteriumVerticalSlideAnimation.field_q, MassPoisonSpecial.field_p, QuickChatPhraseArchive.field_b, -36);
           if (param1 > -122) {

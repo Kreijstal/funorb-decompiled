@@ -137,7 +137,7 @@ final class DamageEffect extends EventEffect {
         }
     }
 
-    final static int a(int param0, int param1, int param2, AccountRequestField param3, String param4, boolean param5, AccountRequestField param6) {
+    final static int pollAccountServiceRequest(int param0, int param1, int param2, AccountRequestField param3, String param4, boolean param5, AccountRequestField param6) {
         int var12 = 0;
         int stackIn_3_0 = 0;
         int stackIn_8_0 = 0;
@@ -502,9 +502,9 @@ final class DamageEffect extends EventEffect {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void layoutChatPanelTransition(boolean param0) {
         if (param0) {
-          DamageEffect.b(true);
+          DamageEffect.layoutChatPanelTransition(true);
         }
         int var1 = FridgeInterface.field_b * FridgeInterface.field_b;
         int var2 = -(FishRainSpecial.field_t * FishRainSpecial.field_t) + var1;

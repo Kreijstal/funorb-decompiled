@@ -138,7 +138,7 @@ abstract class CreatureEvent extends BattleUpdate {
         String var14 = null;
         PlayerContextMenu var15 = null;
         try {
-          SleepEvent.openPlayerContextMenu(param3.f((byte) -92), (int[]) null, 0L, (String) null, (String) null, -1, -99, LobbyJoinActionState.field_n, param3);
+          SleepEvent.openPlayerContextMenu(param3.getLobbyGameId((byte) -92), (int[]) null, 0L, (String) null, (String) null, -1, -99, LobbyJoinActionState.field_n, param3);
           if (param3.field_Zb && (2 == param3.field_Lb ||
             !(BananarangSpecial.field_r < 2))) {
             var9 = NetworkGameClient.field_u;

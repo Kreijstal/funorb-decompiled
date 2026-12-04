@@ -54,7 +54,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param2.message;
               if (param2.statusCode == 248) {
                 if (!param1) {
-                  LobbyRosterPacketHandler.c(-103);
+                  LobbyRosterPacketHandler.markAppletStartupComplete(-103);
                 }
                 var4 = InterfaceFrameSprites.field_b;
                 this.field_mb = true;
@@ -137,11 +137,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(int param0, InteractiveWidget param1, int param2, byte param3, int param4) {
         if (this.field_mb) {
-          FlySpecial.a(true, false, (byte) 60);
+          FlySpecial.showLoginDialogWithOptions(true, false, (byte) 60);
           return;
         }
         try {
-          FoodMouldRenderer.a(-97);
+          FoodMouldRenderer.submitCurrentLoginCredentials(-97);
           this.closeDialog(-120);
           if (param3 < 50) {
             field_lb = (String) null;

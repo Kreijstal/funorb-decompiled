@@ -18,7 +18,7 @@ final class BacteriumHorizontalStepAnimation extends BacteriumAnimation {
         return 100 * Math.abs(this.field_k) / 56;
     }
 
-    final static boolean e(int param0) {
+    final static boolean canHandleFocusedGameInput(int param0) {
         if (param0 != 11) {
           return true;
         }
@@ -38,7 +38,7 @@ final class BacteriumHorizontalStepAnimation extends BacteriumAnimation {
         field_m = null;
     }
 
-    private final void c(int param0) {
+    private final void checkHorizontalStepGuard(int param0) {
         if (param0 != 64) {
           this.field_n = 44;
         }
@@ -57,7 +57,7 @@ final class BacteriumHorizontalStepAnimation extends BacteriumAnimation {
         int fieldTemp$0 = this.field_g + 1;
         this.field_g = this.field_g + 1;
         if (fieldTemp$0 > this.getHorizontalStepProgressPercent(124)) {
-          this.c(64);
+          this.checkHorizontalStepGuard(64);
           return true;
         }
         if (param0) {

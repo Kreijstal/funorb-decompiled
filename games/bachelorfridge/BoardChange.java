@@ -46,12 +46,12 @@ abstract class BoardChange extends IntrusiveNode {
             stackIn_19_0 = 0;
           }
           var2 = stackIn_19_0;
-          stackIn_24_0 = (param0) && (BacteriumHorizontalStepAnimation.e(11)) && (var2 == 0);
+          stackIn_24_0 = (param0) && (BacteriumHorizontalStepAnimation.canHandleFocusedGameInput(11)) && (var2 == 0);
           IntegerValueNode.refreshLobbyInputWidgets(stackIn_24_0, 76);
           if (var2 != 0) {
             stackIn_28_0 = 0;
-            stackIn_29_1 = (param0) && (BacteriumHorizontalStepAnimation.e(11));
-            IncomingEvent.a(stackIn_28_0, stackIn_29_1);
+            stackIn_29_1 = (param0) && (BacteriumHorizontalStepAnimation.canHandleFocusedGameInput(11));
+            IncomingEvent.drawClientTreeAndPointerTooltip(stackIn_28_0, stackIn_29_1);
           }
         }
     }

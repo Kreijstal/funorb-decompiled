@@ -9,7 +9,7 @@ final class EmailFieldCaptureState {
         return new AccountRequestField(AccountNameAvailabilityValidator.getLoginIdentifierForCurrentFlow(21240), IntPoint.isAccountNameCheckPending((byte) -65));
     }
 
-    final static String a(byte param0, int param1, long param2, int param3, boolean param4) {
+    final static String formatLocalizedFixedPointNumber(byte param0, int param1, long param2, int param3, boolean param4) {
         StringBuilder discarded$1 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$2 = null;

@@ -206,7 +206,7 @@ final class AlphaWidgetContainer extends WidgetWrapper {
         this.field_F = 256;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void drawLoginInterfaceLayers(int param0, boolean param1) {
         SoundCache.field_a.drawComponentTree(param1, 7802);
         if (param0 != 0) {
           return;

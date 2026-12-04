@@ -14,7 +14,7 @@ final class TermsPanel extends WidgetContainer implements TextHotspotListener, W
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == this.field_E) {
-            FoodMouldRenderer.a(12);
+            FoodMouldRenderer.submitCurrentLoginCredentials(12);
             this.field_F.closeDialog(-76);
           }
           if (param3 > 50) {

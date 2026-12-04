@@ -66,7 +66,7 @@ final class StickyAnimation extends EventAnimation {
         }
     }
 
-    private final void e(int param0) {
+    private final void checkStickyAnimationGuard(int param0) {
         if (param0 != -1) {
           field_x = (Sprite) null;
         }
@@ -85,7 +85,7 @@ final class StickyAnimation extends EventAnimation {
         fieldTemp$1 = this.field_l - 1;
         this.field_l = this.field_l - 1;
         if (fieldTemp$1 < 0) {
-          this.e(-1);
+          this.checkStickyAnimationGuard(-1);
           return true;
         }
         if (this.field_l == 75) {

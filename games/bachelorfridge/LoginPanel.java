@@ -369,6 +369,6 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
 
     static {
         field_N = "This game option is only available to members.";
-        BattleVictoryWarningAndAssets.a(false, 50);
+        BattleVictoryWarningAndAssets.setLoginProgress(false, 50);
     }
 }

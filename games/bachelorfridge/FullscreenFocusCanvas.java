@@ -38,7 +38,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
         }
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3, int param4, int param5, int param6) {
+    final static void drawLobbyChatComposer(int param0, int param1, int param2, boolean param3, int param4, int param5, int param6) {
         String var7 = null;
         if (~ChatComposerState.field_d != param4) {
           var7 = ShapeRasterizerOperator.field_k;

@@ -48,7 +48,7 @@ final class HailSpecial extends SpecialOrder {
           var4 = new HailEvent(this.moveId, new CreatureRef(var18));
           var4.field_q = this.field_k;
           var4.field_t = this.field_n;
-          var22 = var4.d(1);
+          var22 = var4.createCenteredCrossPattern(1);
           var6 = 17;
           var7 = 17;
           var8 = -1 + var6 >> 1;

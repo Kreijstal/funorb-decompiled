@@ -9,7 +9,7 @@ final class PendingFoodItemCount extends IntrusiveNode {
     static String field_j;
     static int field_k;
 
-    final void c(byte param0) {
+    final void decrementPendingFoodCount(byte param0) {
         this.field_g = this.field_g - 1;
         int var2 = 41 % ((param0 + 14) / 40);
     }
@@ -30,7 +30,7 @@ final class PendingFoodItemCount extends IntrusiveNode {
         field_i = null;
     }
 
-    final void d(byte param0) {
+    final void incrementPendingFoodCount(byte param0) {
         this.field_g = this.field_g + 1;
         int var2 = 115 / ((-80 - param0) / 46);
     }

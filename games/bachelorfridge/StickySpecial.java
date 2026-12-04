@@ -4,9 +4,9 @@
 final class StickySpecial extends SpecialOrder {
     static boolean field_p;
 
-    final static UiComponent c(boolean param0) {
+    final static UiComponent getContactsListWidget(boolean param0) {
         if (!param0) {
-          StickySpecial.c(false);
+          StickySpecial.getContactsListWidget(false);
         }
         return LobbyRosterPanel.getContactListRowsWidget((byte) -15);
     }

@@ -247,7 +247,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
             ActiveBattleScreenState.field_c = var11;
             AttackOrder.c((byte) -119);
             CreatureReferenceAndRemovalState.a((byte) 122);
-            TabbedWidgetContainer.f((byte) -12);
+            TabbedWidgetContainer.initializeChatComposer((byte) -12);
           } else {
             UiComponent.field_fb = var11;
             DirectionalCreatureSpriteReveal.field_n = true;
@@ -255,7 +255,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
           WeightedObjectCache.field_a = false;
           OrbitingCreatureHighlight.field_h = true;
           ClientModeAndKeyboardState.field_m = -1;
-          ArmPetAttackEffect.a((byte) 58, var2Lifetime1);
+          ArmPetAttackEffect.playIndexedClientMusicTrack((byte) 58, var2Lifetime1);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

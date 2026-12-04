@@ -9,7 +9,7 @@ final class ClamsAnimation extends EventAnimation {
     static int field_x;
     private ClamsEvent field_w;
 
-    private final void e(int param0) {
+    private final void checkClamsAnimationGuard(int param0) {
         int var2 = 28 % ((51 - param0) / 62);
     }
 
@@ -88,7 +88,7 @@ final class ClamsAnimation extends EventAnimation {
           }
           return false;
         }
-        this.e(118);
+        this.checkClamsAnimationGuard(118);
         return true;
     }
 

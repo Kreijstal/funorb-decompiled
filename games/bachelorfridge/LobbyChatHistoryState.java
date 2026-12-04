@@ -15,7 +15,7 @@ final class LobbyChatHistoryState extends TileEffect {
     private boolean field_o;
     static String field_n;
 
-    final static void a(boolean param0) {
+    final static void setChatComposerActive(boolean param0) {
         ChatComposerState.field_d = 0;
         CreatureSpriteRenderer.field_q = param0 ? true : false;
     }

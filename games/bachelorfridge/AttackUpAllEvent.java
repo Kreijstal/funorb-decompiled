@@ -74,7 +74,7 @@ final class AttackUpAllEvent extends SpecialEvent {
         }
     }
 
-    final static boolean d(byte param0) {
+    final static boolean hasAppletTutorialStatusMarker(byte param0) {
         if (param0 < 72) {
           return true;
         }

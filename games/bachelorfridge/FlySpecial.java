@@ -63,7 +63,7 @@ final class FlySpecial extends SpecialOrder {
           field_q = null;
           return;
         }
-        FlySpecial.a(false, false, (byte) -101);
+        FlySpecial.showLoginDialogWithOptions(false, false, (byte) -101);
         field_t = null;
         field_s = null;
         field_p = null;
@@ -71,7 +71,7 @@ final class FlySpecial extends SpecialOrder {
         field_q = null;
     }
 
-    final static void a(boolean param0, boolean param1, byte param2) {
+    final static void showLoginDialogWithOptions(boolean param0, boolean param1, byte param2) {
         String var4 = (String) null;
         BacteriumFoodContactAnimation.showLoginDialogWithIntGuard(-6, param0, param1, (String) null);
         int var3 = -72 / ((-21 - param2) / 58);
@@ -103,7 +103,7 @@ final class FlySpecial extends SpecialOrder {
           var9 = new PacketBuffer(var13);
           CreatureType.initializeAttackShapeNameIndex((byte) -121);
           FixedCapacityNodeCache.b(16);
-          TeleportAnimation.f(-93);
+          TeleportAnimation.initializeLabelIndex(-93);
           TargetedAttackEvent.initializeMoveTypeNameIndex(7);
           TextureSampleOperator.indexFoodCatalogLabels(param1 - 109);
           FramedMessageDialog.c(8);

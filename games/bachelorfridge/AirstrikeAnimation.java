@@ -119,7 +119,7 @@ final class AirstrikeAnimation extends EventAnimation {
         }
     }
 
-    private final void e(int param0) {
+    private final void removeAirstrikeSoundAndRestoreVolume(int param0) {
         if (this.field_G != null) {
           PizzaArenaTheme.removeSoundFromMixer(-95, this.field_G);
         }
@@ -386,7 +386,7 @@ final class AirstrikeAnimation extends EventAnimation {
         if (var3Lifetime1 == 0) {
           return false;
         }
-        this.e(-86);
+        this.removeAirstrikeSoundAndRestoreVolume(-86);
         return true;
     }
 

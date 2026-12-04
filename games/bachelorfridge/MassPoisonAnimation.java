@@ -54,7 +54,7 @@ final class MassPoisonAnimation extends EventAnimation {
         int fieldTemp$0 = this.field_l - 1;
         this.field_l = this.field_l - 1;
         if (fieldTemp$0 < 0) {
-          this.f(11642);
+          this.checkMassPoisonAnimationGuard(11642);
           int var2 = -109 % ((param0 - 71) / 47);
           return true;
         }
@@ -66,7 +66,7 @@ final class MassPoisonAnimation extends EventAnimation {
         return false;
     }
 
-    private final void f(int param0) {
+    private final void checkMassPoisonAnimationGuard(int param0) {
         if (param0 != 11642) {
           this.isFinished((byte) 8);
         }

@@ -32,7 +32,7 @@ final class ManifestFileEntry extends IntrusiveNode {
         if (ChatPasswordWarningState.field_c) {
           ChangeHealthAndStatusEffect.field_i = true;
           int var1 = -76 % ((param0 - 32) / 42);
-          OneAnimation.a(false, 19626);
+          OneAnimation.showLoginDialog(false, 19626);
           DirectionalCreatureParticleBurst.field_j = 0;
           return;
         }

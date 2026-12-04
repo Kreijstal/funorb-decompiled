@@ -5,9 +5,9 @@ final class RefreshingAnimation extends EventAnimation {
     static Sprite field_v;
     private RefreshingEvent field_w;
 
-    private final void c(boolean param0) {
+    private final void checkRefreshingAnimationGuard(boolean param0) {
         if (param0) {
-          this.c(true);
+          this.checkRefreshingAnimationGuard(true);
         }
     }
 
@@ -40,7 +40,7 @@ final class RefreshingAnimation extends EventAnimation {
         this.field_l = this.field_l - 1;
         if (fieldTemp$0 < 0) {
           int var2 = -29 / ((param0 - 71) / 47);
-          this.c(false);
+          this.checkRefreshingAnimationGuard(false);
           return true;
         }
         if (25 != this.field_l) {

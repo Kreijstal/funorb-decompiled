@@ -166,7 +166,7 @@ final class LobbyInterfaceBootstrap {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeChatFilterRequest(int param0, int param1) {
         BitPacketBuffer var2 = StandardContentDialog.field_fb;
         var2.writeCipheredByte(param1, (byte) 122);
         var2.writeByte(2, 0);
@@ -180,7 +180,7 @@ final class LobbyInterfaceBootstrap {
           if (param0 == -34) {
             return;
           }
-          LobbyInterfaceBootstrap.a(126, 17);
+          LobbyInterfaceBootstrap.writeChatFilterRequest(126, 17);
           return;
         }
         if (WhirlpoolDigest.field_d != -CreatureHitFlashAnimation.field_l + 250) {
@@ -188,14 +188,14 @@ final class LobbyInterfaceBootstrap {
           if (param0 == -34) {
             return;
           }
-          LobbyInterfaceBootstrap.a(126, 17);
+          LobbyInterfaceBootstrap.writeChatFilterRequest(126, 17);
           return;
         }
         WhirlpoolDigest.field_d = WhirlpoolDigest.field_d + 1;
         if (param0 == -34) {
           return;
         }
-        LobbyInterfaceBootstrap.a(126, 17);
+        LobbyInterfaceBootstrap.writeChatFilterRequest(126, 17);
     }
 
     static {

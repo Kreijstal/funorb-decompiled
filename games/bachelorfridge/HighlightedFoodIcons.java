@@ -52,7 +52,7 @@ final class HighlightedFoodIcons {
             }
             if (MoveOrder.field_k) {
               ModalDialog.appendLobbyChatEntry((String) null, 0, param0 + 115, (String) null, (String) (var2), 2);
-              BoardChangeBatch.b(-1);
+              BoardChangeBatch.closeQuickChatIfOpen(-1);
             }
           }
           if (null == var2 &&

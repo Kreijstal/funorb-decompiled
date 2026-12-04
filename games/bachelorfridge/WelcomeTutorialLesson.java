@@ -95,7 +95,7 @@ final class WelcomeTutorialLesson extends TutorialLesson {
             while (var1 != null) {
               if (var1.field_R == 1) {
                 RasterBuffer.playBattleSound(7, 7758);
-                var1.field_yb.c((byte) -80);
+                var1.field_yb.decrementPendingFoodCount((byte) -80);
                 if (var1.field_yb.field_g == 0) {
                   var1.field_yb.unlink(false);
                   var1.unlink(false);

@@ -95,7 +95,7 @@ final class ChatComposerAndPacketNode extends IntrusiveNode {
 
     final static void refreshChatComposer(boolean param0, boolean param1) {
         BoardTile.renderInterfaceLayers(param1, (byte) 31);
-        MassPoisonEvent.a((byte) -74, param1);
+        MassPoisonEvent.drawChatOverlayAndQuickChat((byte) -74, param1);
         if (param0) {
           return;
         }

@@ -56,7 +56,7 @@ final class PrivateMessagePreviewExplanation {
           }
           FridgeViewProgressState.field_d.setProgress(50, param2, param0, param1);
           SoftwareRasterizer.clear();
-          BattleVictoryWarningAndAssets.a((byte) 53, true);
+          BattleVictoryWarningAndAssets.drawModalDialogLayers((byte) 53, true);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "nl.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

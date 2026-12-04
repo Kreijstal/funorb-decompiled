@@ -79,7 +79,7 @@ final class SlowAllEvent extends SpecialEvent {
 
     final static void a(boolean param0, int param1, int param2, int param3) {
         if (param0) {
-          SlowAllEvent.e(-51);
+          SlowAllEvent.readIncomingPacketString(-51);
           if (!AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
             StandardContentDialog.field_fb.writeCipheredByte(81, (byte) 126);
             StandardContentDialog.field_fb.writeByte(param1, 0);
@@ -102,14 +102,14 @@ final class SlowAllEvent extends SpecialEvent {
         super(param0, param1);
     }
 
-    final static String e(int param0) {
+    final static String readIncomingPacketString(int param0) {
         int var1 = -30 / ((19 - param0) / 63);
         return BrickPatternOperator.field_m.readString(-32);
     }
 
     public static void releaseStatics(int param0) {
         if (param0 != -1) {
-          SlowAllEvent.e(-8);
+          SlowAllEvent.readIncomingPacketString(-8);
           field_s = null;
           field_q = null;
           return;

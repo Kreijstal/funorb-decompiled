@@ -37,12 +37,12 @@ final class SuperSpeedAllEvent extends SpecialEvent {
             var5 = HomingMissileSpecial.normalizePlayerName(0, param0);
             if (var5 != null &&
               1 <= var5.length()) {
-              if (!MassPoisonSpecial.a(true, var5.charAt(0)) &&
-                !MassPoisonSpecial.a(true, var5.charAt(var5.length() - 1))) {
+              if (!MassPoisonSpecial.isDisplayNameSeparator(true, var5.charAt(0)) &&
+                !MassPoisonSpecial.isDisplayNameSeparator(true, var5.charAt(var5.length() - 1))) {
                 var6 = 0;
                 for (var7 = 0; param0.length() > var7; var7++) {
                   var8 = param0.charAt(var7);
-                  if (!MassPoisonSpecial.a(true, (char) var8)) {
+                  if (!MassPoisonSpecial.isDisplayNameSeparator(true, (char) var8)) {
                     var6 = 0;
                   } else {
                     var6++;
@@ -147,7 +147,7 @@ final class SuperSpeedAllEvent extends SpecialEvent {
         }
     }
 
-    final static LobbyGameRosterEntry c(int param0, int param1) {
+    final static LobbyGameRosterEntry findLobbyGameById(int param0, int param1) {
         if (param0 == -12411) {
           return null != FridgeScreen.field_g ? (LobbyGameRosterEntry) (FridgeScreen.field_g.findFirstByKey((long)param1, (byte) -87)) : null;
         }
@@ -156,7 +156,7 @@ final class SuperSpeedAllEvent extends SpecialEvent {
         return null != FridgeScreen.field_g ? (LobbyGameRosterEntry) (FridgeScreen.field_g.findFirstByKey((long)param1, (byte) -87)) : null;
     }
 
-    final static boolean d(int param0) {
+    final static boolean handleContactPromptKey(int param0) {
         if (param0 != 2) {
           return false;
         }

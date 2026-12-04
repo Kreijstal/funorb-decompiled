@@ -172,7 +172,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             return;
           }
           if (this.field_fb) {
-            DefeatedCreatureEntry.b(0);
+            DefeatedCreatureEntry.showPrefilledLoginPanel(0);
             return;
           }
           return;
@@ -186,7 +186,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           return;
         }
         if (this.field_fb) {
-          DefeatedCreatureEntry.b(0);
+          DefeatedCreatureEntry.showPrefilledLoginPanel(0);
           return;
         }
     }

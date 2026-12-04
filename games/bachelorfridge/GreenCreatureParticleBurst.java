@@ -52,7 +52,7 @@ final class GreenCreatureParticleBurst extends CreatureOverlayEffect {
         return true;
     }
 
-    final static void a(int param0, int param1, boolean param2) {
+    final static void setCreatureActionPanelDimensions(int param0, int param1, boolean param2) {
         CreatureActionPanelState.field_n = param1;
         if (param2) {
           GreenCreatureParticleBurst.releaseStatics(true);

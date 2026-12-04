@@ -64,7 +64,7 @@ final class PasswordValidator extends TextFieldValidator {
           return;
         }
         ChangeHealthAndStatusEffect.field_i = true;
-        OneAnimation.a(true, 19626);
+        OneAnimation.showLoginDialog(true, 19626);
         DirectionalCreatureParticleBurst.field_j = 0;
     }
 
@@ -204,7 +204,7 @@ final class PasswordValidator extends TextFieldValidator {
         String var2 = null;
         String var2Lifetime1;
         if (param1 != 83) {
-          PasswordValidator.a(false, -62);
+          PasswordValidator.closeDismissedPanelOverlay(false, -62);
           var2 = TextInputWidget.field_E[param0][19];
           var2 = var2.trim();
           if (var2.equals("")) {
@@ -230,7 +230,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void closeDismissedPanelOverlay(boolean param0, int param1) {
         if (param1 > -21) {
           return;
         }

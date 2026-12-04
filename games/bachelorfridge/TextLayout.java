@@ -35,7 +35,7 @@ abstract class TextLayout {
         return var2;
     }
 
-    final static int[] a(byte param0) {
+    final static int[] createEightWordStateArray(byte param0) {
         if (param0 <= 101) {
           field_c = (Sprite[]) null;
         }
@@ -190,7 +190,7 @@ abstract class TextLayout {
         return -1;
     }
 
-    final static UiComponent a(int param0) {
+    final static UiComponent getLobbyContentWidget(int param0) {
         if (param0 != 31185) {
           return (UiComponent) null;
         }

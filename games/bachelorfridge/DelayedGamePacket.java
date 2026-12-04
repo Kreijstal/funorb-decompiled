@@ -75,7 +75,7 @@ final class DelayedGamePacket extends IntrusiveNode {
           }
           if (!GameSocketState.field_a &&
             null == TimedAreaAttackAnimation.field_x) {
-            TimedAreaAttackAnimation.field_x = PlaceCreatureEffect.a((byte) -68, 4);
+            TimedAreaAttackAnimation.field_x = PlaceCreatureEffect.queueLobbyChatEntry((byte) -68, 4);
           }
           if (!GameSocketState.field_a &&
             TimedAreaAttackAnimation.field_x.field_j) {
@@ -107,7 +107,7 @@ final class DelayedGamePacket extends IntrusiveNode {
           }
           if (GameSocketState.field_a) {
             SlowAllSpecial.b(115);
-            TBomberAnimation.d(-122);
+            TBomberAnimation.registerMultiplayerClientScreens(-122);
             if (OhNoEvent.field_s == 8 &&
               !CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
               FramedMessageDialog.a(true, 0, false);

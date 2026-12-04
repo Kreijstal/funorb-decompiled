@@ -94,7 +94,7 @@ final class MoveOrder extends CreatureOrder {
         }
     }
 
-    private final MoveEvent b(int param0, int param1, boolean param2) {
+    private final MoveEvent createMoveEvent(int param0, int param1, boolean param2) {
         if (param0 != 25683) {
           return (MoveEvent) null;
         }
@@ -211,17 +211,17 @@ final class MoveOrder extends CreatureOrder {
           var12 = this.creature.resolveCreature(32, param0);
           var13 = var12;
           if (8 == var13.statusId) {
-            stackIn_3_0 = this.b(25683, 0, true);
+            stackIn_3_0 = this.createMoveEvent(25683, 0, true);
             return (CreatureEvent) ((Object) stackIn_3_0);
           }
           if (var13.statusId == 11 &&
             DiveBomberAnimation.nextIntBelowBound(100, param0.field_w, param1 + 2147483645) > 50) {
-            stackIn_8_0 = this.b(25683, 0, true);
+            stackIn_8_0 = this.createMoveEvent(25683, 0, true);
             return (CreatureEvent) ((Object) stackIn_8_0);
           }
           if (param0.tiles[var12.tileX][var12.tileY].terrain == 30 &&
             var13.statusId != 32) {
-            stackIn_13_0 = this.b(25683, 0, true);
+            stackIn_13_0 = this.createMoveEvent(25683, 0, true);
             return (CreatureEvent) ((Object) stackIn_13_0);
           }
           if (var13.statusId == 51) {
@@ -230,7 +230,7 @@ final class MoveOrder extends CreatureOrder {
           var13.field_s = this.field_i;
           this.field_l = this.a((byte) -97, param0);
           if (this.field_l == 0) {
-            stackIn_20_0 = this.b(25683, 0, true);
+            stackIn_20_0 = this.createMoveEvent(25683, 0, true);
             return (CreatureEvent) ((Object) stackIn_20_0);
           }
           var4 = var13.tileX;
@@ -300,18 +300,18 @@ final class MoveOrder extends CreatureOrder {
                   param0.tiles[var13.tileX + var9][var13.tileY].occupant != null)) {
                   if (this.field_i == 3 &&
                     param0.tiles[var13.tileX][var9 + var13.tileY].occupant == null) {
-                    return (CreatureEvent) ((Object) this.b(25683, var9, true));
+                    return (CreatureEvent) ((Object) this.createMoveEvent(25683, var9, true));
                   }
                   var9--;
                   continue;
                 }
                 break;
               }
-              stackIn_63_0 = this.b(25683, var9, true);
+              stackIn_63_0 = this.createMoveEvent(25683, var9, true);
               return (CreatureEvent) ((Object) stackIn_63_0);
             }
           }
-          stackIn_65_0 = this.b(25683, this.field_l, false);
+          stackIn_65_0 = this.createMoveEvent(25683, this.field_l, false);
           return (CreatureEvent) ((Object) stackIn_65_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

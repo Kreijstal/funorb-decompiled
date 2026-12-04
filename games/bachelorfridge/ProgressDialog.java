@@ -40,7 +40,7 @@ final class ProgressDialog extends ResizableModalDialog {
     final void freezeNormalProgressAnimation(byte param0) {
         this.field_T.field_P = false;
         if (param0 != 47) {
-          ProgressDialog.n(-84);
+          ProgressDialog.createFridgeScreen(-84);
           this.field_W = true;
           return;
         }
@@ -211,7 +211,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static FridgeScreen n(int param0) {
+    final static FridgeScreen createFridgeScreen(int param0) {
         int var1 = -44 % ((param0 + 54) / 61);
         return new FridgeScreen();
     }

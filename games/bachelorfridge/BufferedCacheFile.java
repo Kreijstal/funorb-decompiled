@@ -17,7 +17,7 @@ final class BufferedCacheFile {
     static PlatformTaskDispatcher field_d;
     private byte[] field_a;
 
-    final static void a(byte param0) {
+    final static void drawQuickChatMenuOverlay(byte param0) {
         if (MoveOrder.field_k) {
           SoftwareRasterizer.darkenRectangle(SoftwareRasterizer.field_f, SoftwareRasterizer.field_j, SoftwareRasterizer.field_h - SoftwareRasterizer.field_f, -SoftwareRasterizer.field_j + SoftwareRasterizer.field_k);
           QuickChatMenuRoot.field_a.drawComponentTree(false, 7802);
@@ -215,7 +215,7 @@ final class BufferedCacheFile {
         int var4;
         var4 = BachelorFridge.field_y;
         if (param0 != -1) {
-          BufferedCacheFile.a((byte) -81);
+          BufferedCacheFile.drawQuickChatMenuOverlay((byte) -81);
         }
         this.field_f = 0;
         if (this.field_b != this.field_g) {

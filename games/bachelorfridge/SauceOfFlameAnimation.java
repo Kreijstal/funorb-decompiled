@@ -86,13 +86,13 @@ final class SauceOfFlameAnimation extends EventAnimation {
           }
           return false;
         }
-        this.d(17);
+        this.checkSauceOfFlameAnimationGuard(17);
         return true;
     }
 
-    private final void d(int param0) {
+    private final void checkSauceOfFlameAnimationGuard(int param0) {
         if (param0 != 17) {
-          this.d(-75);
+          this.checkSauceOfFlameAnimationGuard(-75);
         }
     }
 

@@ -122,7 +122,7 @@ final class SpiltMilkSpecial extends SpecialOrder {
           var9 = new AccountCreationResultPanel(DirectionalCreatureSpriteReveal.field_m, param2);
           var8 = -49 / ((-8 - param3) / 56);
           DirectionalCreatureSpriteReveal.field_m.showDialog((UiWidget) (var9), (byte) 86);
-          if (AttackUpAllEvent.d((byte) 77)) {
+          if (AttackUpAllEvent.hasAppletTutorialStatusMarker((byte) 77)) {
             var9.showAccountCreationConnectionFailure(-7);
             return true;
           }

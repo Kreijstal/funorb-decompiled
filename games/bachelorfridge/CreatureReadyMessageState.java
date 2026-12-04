@@ -110,7 +110,7 @@ final class CreatureReadyMessageState {
           if (FishRainSpecial.field_t <= 0) {
             return;
           }
-          DamageEffect.b(false);
+          DamageEffect.layoutChatPanelTransition(false);
           if (param1 < 45) {
             var8 = (IntrusiveDeque) null;
             CreatureReadyMessageState.a(true, (IntrusiveDeque) null);

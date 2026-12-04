@@ -117,18 +117,18 @@ final class PetAttackAnimation extends EventAnimation {
           if (!(this.screen.field_s.field_d >= 100)) {
             return false;
           }
-          this.d(-103);
+          this.resetPetAttackScreenEffectLevel(-103);
           return true;
         }
         this.screen.field_s.field_d = this.screen.field_s.field_d + 2;
         if (!(this.screen.field_s.field_d >= 100)) {
           return false;
         }
-        this.d(-103);
+        this.resetPetAttackScreenEffectLevel(-103);
         return true;
     }
 
-    private final void d(int param0) {
+    private final void resetPetAttackScreenEffectLevel(int param0) {
         if (param0 >= -76) {
           return;
         }

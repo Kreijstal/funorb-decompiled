@@ -29,7 +29,7 @@ final class DefeatedCreatureEntry extends MatchResultCreatureEntry {
         }
     }
 
-    final static void b(int param0) {
+    final static void showPrefilledLoginPanel(int param0) {
         if (param0 != 0) {
           return;
         }

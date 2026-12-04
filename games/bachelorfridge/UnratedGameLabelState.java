@@ -6,9 +6,9 @@ final class UnratedGameLabelState {
     static boolean[] field_b;
     static MidiPcmStream field_c;
 
-    final static boolean a(int param0) {
+    final static boolean pollMasterArchiveIndex(int param0) {
         if (param0 <= 89) {
-          UnratedGameLabelState.a(-98);
+          UnratedGameLabelState.pollMasterArchiveIndex(-98);
           return ArchiveDiskCacheWorkerState.field_c.loadMasterIndex((byte) 11);
         }
         return ArchiveDiskCacheWorkerState.field_c.loadMasterIndex((byte) 11);

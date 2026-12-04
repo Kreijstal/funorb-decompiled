@@ -21,7 +21,7 @@ final class PlayerContextMenu {
         LobbyGameRosterEntry var5;
         var4 = BachelorFridge.field_y;
         if (null == SnowAnimation.field_w) {
-          var5 = SuperSpeedAllEvent.c(-12411, this.field_k);
+          var5 = SuperSpeedAllEvent.findLobbyGameById(-12411, this.field_k);
           if (var5 != null) {
             var3 = var5.field_Jb;
             if (var5.field_Wb) {
@@ -185,7 +185,7 @@ final class PlayerContextMenu {
           LobbyListAndActionState.sendLobbyActionForPlayer((byte) 35, this.field_e, param2);
         } else {
           if (param0 == 1) {
-            BuffVendorAnimation.a(this.field_e, param2, 2);
+            BuffVendorAnimation.writePlayerIdActionRequest(this.field_e, param2, 2);
           } else {
             if (2 != param0) {
               if (param0 != 3) {
@@ -295,7 +295,7 @@ final class PlayerContextMenu {
           discarded$1 = this.handlePlayerListAction(35, -60, 45);
         }
         if (8 == param2) {
-          BuffVendorAnimation.a(this.field_e, this.field_j, false);
+          BuffVendorAnimation.openPrivateChatConversation(this.field_e, this.field_j, false);
         } else {
           if (param2 != 18) {
             if (param2 != 11) {
@@ -311,7 +311,7 @@ final class PlayerContextMenu {
                     }
                     HomingMissileEvent.resetChatComposer(param0 + 14);
                   } else {
-                    LobbyChatHistoryState.a(true);
+                    LobbyChatHistoryState.setChatComposerActive(true);
                   }
                 } else {
                   HomingMissileEvent.a(param0 ^ -108, this.field_b, param1, 2);

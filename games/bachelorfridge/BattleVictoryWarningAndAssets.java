@@ -21,21 +21,21 @@ final class BattleVictoryWarningAndAssets {
         field_d = null;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void drawMainInterfaceTree(int param0, boolean param1) {
         if (param0 != -11204) {
           return;
         }
         IconButtonMenuScreen.field_h.drawComponentTree(param1, 7802);
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void drawModalDialogLayers(byte param0, boolean param1) {
         DirectionalCreatureSpriteReveal.field_m.drawAllLayers(0, 0, 20077);
         if (param0 < 49) {
-          BattleVictoryWarningAndAssets.a((byte) 94, true);
+          BattleVictoryWarningAndAssets.drawModalDialogLayers((byte) 94, true);
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void setLoginProgress(boolean param0, int param1) {
         LoginPanel.field_E = param1 * 100 / 150;
         LoginPanel.field_G = 400 * param1 / 150;
         if (!param0) {

@@ -8,9 +8,9 @@ class CreatureOverlayEffect extends IntrusiveNode {
     Random field_f;
     int field_g;
 
-    final static void b(boolean param0) {
+    final static void checkCreatureOverlaySetupGuard(boolean param0) {
         if (param0) {
-          CreatureOverlayEffect.b(false);
+          CreatureOverlayEffect.checkCreatureOverlaySetupGuard(false);
         }
     }
 
@@ -22,7 +22,7 @@ class CreatureOverlayEffect extends IntrusiveNode {
 
     boolean advanceCreatureOverlay(int param0) {
         if (param0 > 0) {
-          CreatureOverlayEffect.b(false);
+          CreatureOverlayEffect.checkCreatureOverlaySetupGuard(false);
           return false;
         }
         return false;

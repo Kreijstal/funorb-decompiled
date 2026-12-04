@@ -94,13 +94,13 @@ final class TeleportAnimation extends EventAnimation {
         field_v = null;
         field_x = null;
         if (param0 != 4) {
-          TeleportAnimation.f(41);
+          TeleportAnimation.initializeLabelIndex(41);
         }
     }
 
-    final static void e(int param0) {
+    final static void requestFridgeSave(int param0) {
         if (param0 > -114) {
-          TeleportAnimation.e(-92);
+          TeleportAnimation.requestFridgeSave(-92);
         }
         LobbyChatEntry.field_f.snapshotFridgeForSave((byte) 79);
         if (!AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
@@ -152,7 +152,7 @@ final class TeleportAnimation extends EventAnimation {
         }
     }
 
-    final static void f(int param0) {
+    final static void initializeLabelIndex(int param0) {
         int var1_int = 0;
         int var3 = BachelorFridge.field_y;
         try {

@@ -22,7 +22,7 @@ final class ArenaBoardLayout extends IntrusiveNode {
         return this.field_p[param0];
     }
 
-    final static void a(boolean param0, int param1, int param2, int param3, int param4, int param5, boolean param6, boolean param7, boolean param8, boolean param9) {
+    final static void updateLobbyPanelLayoutAndInput(boolean param0, int param1, int param2, int param3, int param4, int param5, boolean param6, boolean param7, boolean param8, boolean param9) {
         int var11;
         var11 = BachelorFridge.field_y;
         if (!param6 && (FullscreenFocusCanvas.field_b != SoftwareRasterizer.field_i ||

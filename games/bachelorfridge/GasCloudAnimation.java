@@ -52,7 +52,7 @@ final class GasCloudAnimation extends EventAnimation {
           return false;
         }
         var2Lifetime1 = -32 / ((param0 - 71) / 47);
-        this.d(69);
+        this.checkGasCloudAnimationGuard(69);
         return true;
     }
 
@@ -469,7 +469,7 @@ final class GasCloudAnimation extends EventAnimation {
             var13.field_sb = LobbyJoinActionState.field_n.field_vb.field_sb;
             var32 = 0;
             var33 = var13.field_Jb;
-            if (!var13.f(74)) {
+            if (!var13.isUnlinkedLobbyGame(74)) {
               boolean decompiledFrameRemainder1 = true;
               if (var13.field_Zb) {
                 if (var13.field_Nb >= 0) {
@@ -710,18 +710,18 @@ final class GasCloudAnimation extends EventAnimation {
             }
             boolean decompiledFrameRemainder0 = true;
             if (0 != var13.field_R &&
-              !var13.f(73)) {
+              !var13.isUnlinkedLobbyGame(73)) {
               if (var13.field_Ub.field_R == 0) {
                 CreatureEvent.a(var33, param0, -3, var13);
               } else {
                 if (var13.field_Zb && (!var13.field_Fb ||
                   !var13.field_zb &&
                   !var13.field_Wb)) {
-                  CreatureOrder.a(param5, var13.f((byte) -91), false);
+                  CreatureOrder.a(param5, var13.getLobbyGameId((byte) -91), false);
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  FridgeDirtLevelState.a(false, param5, var13.f((byte) -79));
+                  FridgeDirtLevelState.a(false, param5, var13.getLobbyGameId((byte) -79));
                 }
               }
             }
@@ -758,7 +758,7 @@ final class GasCloudAnimation extends EventAnimation {
         return ChargeAttackEvent.field_x;
     }
 
-    private final void d(int param0) {
+    private final void checkGasCloudAnimationGuard(int param0) {
         if (param0 <= 38) {
           this.field_D = (int[][]) null;
         }

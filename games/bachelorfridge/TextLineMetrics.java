@@ -69,7 +69,7 @@ final class TextLineMetrics {
               var1_ref.field_Mb = var1_ref.field_Mb - 1;
               if (var1_ref.field_Mb == 0) {
                 var1_ref.field_ec = 0;
-                if (var1_ref.f(26)) {
+                if (var1_ref.isUnlinkedLobbyGame(26)) {
                   var1_ref.unlink(false);
                 }
               }

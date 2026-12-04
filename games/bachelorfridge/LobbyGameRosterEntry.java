@@ -204,7 +204,7 @@ final class LobbyGameRosterEntry extends UiComponent {
         }
     }
 
-    final int f(byte param0) {
+    final int getLobbyGameId(byte param0) {
         if (param0 >= -44) {
           return -126;
         }
@@ -216,7 +216,7 @@ final class LobbyGameRosterEntry extends UiComponent {
         this.field_Eb = new byte[param0];
     }
 
-    final boolean f(int param0) {
+    final boolean isUnlinkedLobbyGame(int param0) {
         if (param0 >= 24) {
           return !this.isSecondaryLinked(0) ? true : false;
         }

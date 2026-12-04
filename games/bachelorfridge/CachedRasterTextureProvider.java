@@ -107,7 +107,7 @@ final class CachedRasterTextureProvider extends ArchiveProceduralTextureProvider
 
     final static boolean a(int param0, int param1, int param2) {
         if (TileSpriteParticleAnimation.field_k == 13) {
-          BoardChangeBatch.b(-1);
+          BoardChangeBatch.closeQuickChatIfOpen(-1);
           return true;
         }
         if (TileSpriteParticleAnimation.field_k == 102) {

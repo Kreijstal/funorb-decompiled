@@ -12,7 +12,7 @@ final class MassPoisonSpecial extends SpecialOrder {
         super(param0, param1);
     }
 
-    final static boolean a(boolean param0, char param1) {
+    final static boolean isDisplayNameSeparator(boolean param0, char param1) {
         boolean stackIn_9_0 = false;
         if (!param0) {
           MassPoisonSpecial.releaseStatics(-30);

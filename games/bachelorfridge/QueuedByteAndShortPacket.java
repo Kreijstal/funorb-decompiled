@@ -24,7 +24,7 @@ final class QueuedByteAndShortPacket extends IntrusiveNode {
         int[] var11 = null;
         int[] var12 = null;
         try {
-          TextureOperator.c(param3 + 3685);
+          TextureOperator.saveSoftwareRasterClipBounds(param3 + 3685);
           var12 = SoftwareRasterizer.field_e;
           var11 = var12;
           var10 = var11;

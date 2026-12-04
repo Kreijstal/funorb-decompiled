@@ -56,7 +56,7 @@ final class SuperSpeedAnimation extends EventAnimation {
         SuperSpeedAnimation.clearStaticReferences((byte) 8);
     }
 
-    private final void d(int param0) {
+    private final void checkSuperSpeedAnimationGuard(int param0) {
         if (param0 == 15642) {
           return;
         }
@@ -75,7 +75,7 @@ final class SuperSpeedAnimation extends EventAnimation {
           this.b(false);
           return false;
         }
-        this.d(15642);
+        this.checkSuperSpeedAnimationGuard(15642);
         return true;
     }
 

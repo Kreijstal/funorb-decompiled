@@ -32,7 +32,7 @@ final class LobbyRosterPanel extends UiComponent {
           if (12 <= var3_int) {
             return false;
           }
-          if (!MassPoisonSpecial.a(true, param1)) {
+          if (!MassPoisonSpecial.isDisplayNameSeparator(true, param1)) {
             return true;
           }
           if (var3_int != 0) {

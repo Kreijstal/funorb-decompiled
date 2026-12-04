@@ -8,14 +8,14 @@ final class SlowAllAnimation extends EventAnimation {
 
     public static void clearSlowAllSharedReference(byte param0) {
         if (param0 < 53) {
-          SlowAllAnimation.a((byte) 89, false);
+          SlowAllAnimation.applyValidationResponse((byte) 89, false);
           field_v = null;
           return;
         }
         field_v = null;
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void applyValidationResponse(byte param0, boolean param1) {
         DirectionalCreatureParticleSweep.field_m.setValidationResponse(param1, param0 + 1537025669);
         if (param0 != -64) {
           SlowAllAnimation.clearSlowAllSharedReference((byte) -127);
@@ -61,7 +61,7 @@ final class SlowAllAnimation extends EventAnimation {
           fieldTemp$0 = this.field_l - 1;
           this.field_l = this.field_l - 1;
           if (fieldTemp$0 < 0) {
-            this.b(false);
+            this.checkSlowAllAnimationGuard(false);
             var2 = -79 / ((71 - param0) / 47);
             return true;
           }
@@ -74,7 +74,7 @@ final class SlowAllAnimation extends EventAnimation {
         fieldTemp$1 = this.field_l - 1;
         this.field_l = this.field_l - 1;
         if (fieldTemp$1 < 0) {
-          this.b(false);
+          this.checkSlowAllAnimationGuard(false);
           var2Lifetime1 = -79 / ((71 - param0) / 47);
           return true;
         }
@@ -140,7 +140,7 @@ final class SlowAllAnimation extends EventAnimation {
         }
     }
 
-    private final void b(boolean param0) {
+    private final void checkSlowAllAnimationGuard(boolean param0) {
         if (param0) {
           field_w = 77;
         }

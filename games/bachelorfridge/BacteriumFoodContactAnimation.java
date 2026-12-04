@@ -172,7 +172,7 @@ final class BacteriumFoodContactAnimation extends BacteriumAnimation {
         }
         int fieldTemp$0 = this.field_g + 1;
         this.field_g = this.field_g + 1;
-        if (!(fieldTemp$0 <= this.d(2))) {
+        if (!(fieldTemp$0 <= this.getFoodContactAnimationDuration(2))) {
           return true;
         }
         if (this.field_g == 1) {
@@ -181,7 +181,7 @@ final class BacteriumFoodContactAnimation extends BacteriumAnimation {
         return false;
     }
 
-    private final int d(int param0) {
+    private final int getFoodContactAnimationDuration(int param0) {
         int var2 = -23 / ((param0 - 86) / 32);
         return 50;
     }

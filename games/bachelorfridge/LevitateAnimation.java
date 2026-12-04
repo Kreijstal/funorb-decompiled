@@ -49,7 +49,7 @@ final class LevitateAnimation extends EventAnimation {
         }
     }
 
-    private final void f(int param0) {
+    private final void checkLevitationAnimationGuard(int param0) {
         if (param0 == 7) {
           return;
         }
@@ -68,7 +68,7 @@ final class LevitateAnimation extends EventAnimation {
           return false;
         }
         int var2 = -38 / ((param0 - 71) / 47);
-        this.f(7);
+        this.checkLevitationAnimationGuard(7);
         return true;
     }
 

@@ -27,7 +27,7 @@ final class TBomberAnimation extends EventAnimation {
         }
     }
 
-    private final void f(byte param0) {
+    private final void checkBomberAnimationGuard(byte param0) {
         if (param0 != 68) {
           this.field_z = false;
         }
@@ -45,7 +45,7 @@ final class TBomberAnimation extends EventAnimation {
         this.field_l = this.field_l - 1;
         if (fieldTemp$0 < 0) {
           int var2_int = -97 % ((71 - param0) / 47);
-          this.f((byte) 68);
+          this.checkBomberAnimationGuard((byte) 68);
           return true;
         }
         if (!this.field_z) {
@@ -166,7 +166,7 @@ final class TBomberAnimation extends EventAnimation {
         }
     }
 
-    final static void d(int param0) {
+    final static void registerMultiplayerClientScreens(int param0) {
         int var1 = -78 % ((param0 - 6) / 53);
         if (MoveInfoPanel.usesLimitedContent((byte) -24)) {
           return;

@@ -39,7 +39,7 @@ final class FlirtAnimation extends EventAnimation {
           return false;
         }
         int var2 = 100 % ((71 - param0) / 47);
-        this.g((byte) 28);
+        this.checkFlirtAnimationGuard((byte) 28);
         return true;
     }
 
@@ -88,7 +88,7 @@ final class FlirtAnimation extends EventAnimation {
         return null;
     }
 
-    private final void g(byte param0) {
+    private final void checkFlirtAnimationGuard(byte param0) {
         if (param0 >= 7) {
           return;
         }

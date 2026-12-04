@@ -23,7 +23,7 @@ final class QuickChatPhraseArchive {
         field_i = null;
     }
 
-    final static String a(boolean param0) {
+    final static String getLoginPassword(boolean param0) {
         if (StopFloodEffect.field_j == FridgeScreen.field_p) {
           return UiWidget.field_i;
         }

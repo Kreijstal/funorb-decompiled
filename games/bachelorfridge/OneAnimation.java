@@ -20,15 +20,15 @@ final class OneAnimation extends EventAnimation {
         field_G = null;
         field_E = null;
         if (param0) {
-          OneAnimation.a(false, -86);
+          OneAnimation.showLoginDialog(false, -86);
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void showLoginDialog(boolean param0, int param1) {
         if (param1 != 19626) {
           return;
         }
-        FlySpecial.a(false, param0, (byte) 85);
+        FlySpecial.showLoginDialogWithOptions(false, param0, (byte) 85);
     }
 
     OneAnimation(BattleScreen param0, OneEvent param1) {

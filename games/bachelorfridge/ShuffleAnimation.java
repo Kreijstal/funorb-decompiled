@@ -178,7 +178,7 @@ final class ShuffleAnimation extends EventAnimation {
           if (param0.field_p == 1 &&
             !CreaturePartAnimationSequence.a(125) &&
             null != SnowAnimation.field_w &&
-            param0.field_d == SnowAnimation.field_w.f((byte) -106)) {
+            param0.field_d == SnowAnimation.field_w.getLobbyGameId((byte) -106)) {
             if (!ToggleBoxPainter.field_j) {
               var10 = NetworkGameClient.field_u;
               var11 = ShapeRasterizerOperator.field_k;

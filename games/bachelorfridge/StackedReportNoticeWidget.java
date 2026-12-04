@@ -25,7 +25,7 @@ final class StackedReportNoticeWidget extends UiComponent {
         }
     }
 
-    final void a(byte param0, int param1, int param2, int param3, int param4, int param5) {
+    final void layoutStackedNotice(byte param0, int param1, int param2, int param3, int param4, int param5) {
         this.setBounds(param1, 31407, param4, param2, param5);
         this.a(param3, (byte) -108);
         if (param0 != -42) {
@@ -33,7 +33,7 @@ final class StackedReportNoticeWidget extends UiComponent {
         }
     }
 
-    final int a(byte param0, int param1) {
+    final int measureStackedNoticeWidth(byte param0, int param1) {
         if (param0 < -101) {
           return param1 + (this.field_wb.measurePreferredWidth(-1) + this.field_xb.measurePreferredWidth(-1));
         }
@@ -65,7 +65,7 @@ final class StackedReportNoticeWidget extends UiComponent {
           this.field_xb.setBounds(this.field_p, 31407, -var3 + this.field_sb, var3, 0);
           return;
         }
-        this.a((byte) -67, -74, -46, -17, -10, -3);
+        this.layoutStackedNotice((byte) -67, -74, -46, -17, -10, -3);
         var3Lifetime1 = param0 + this.field_wb.field_sb;
         this.field_xb.setBounds(this.field_p, 31407, -var3Lifetime1 + this.field_sb, var3Lifetime1, 0);
     }

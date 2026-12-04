@@ -59,11 +59,11 @@ final class ReportAbusePanel extends WidgetContainer implements WidgetActionList
               NetworkArchiveRequest.openAccountCreationPanel(114);
             } else {
               if (this.field_F == param1) {
-                SuperSpeedAllAnimation.e((byte) 123);
+                SuperSpeedAllAnimation.showClientMessagePanel((byte) 123);
               }
             }
           } else {
-            NameSuggestionsPanel.d((byte) -88);
+            NameSuggestionsPanel.showEmptyLoginPanel((byte) -88);
           }
           if (param3 >= 50) {
             return;

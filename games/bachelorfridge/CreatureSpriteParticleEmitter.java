@@ -299,9 +299,9 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
               !var12.isDetachedFromSecondaryList((byte) 21)) {
               if (var12.field_Fb.field_R == 0) {
                 if (var12.field_Db.field_R != 0) {
-                  BuffVendorAnimation.a(var12.field_Eb, param1, 2);
+                  BuffVendorAnimation.writePlayerIdActionRequest(var12.field_Eb, param1, 2);
                 } else {
-                  LobbyMenuButtonStyleState.a((byte) -104, 0, 0, param0, QuickChatCategoryDefinition.field_r, var12, PointerXState.field_a);
+                  LobbyMenuButtonStyleState.openLobbyPlayerContextMenu((byte) -104, 0, 0, param0, QuickChatCategoryDefinition.field_r, var12, PointerXState.field_a);
                 }
               } else {
                 LobbyListAndActionState.sendLobbyActionForPlayer((byte) 90, var12.field_Eb, param1);

@@ -39,13 +39,13 @@ final class TimedCreatureActionAnimation extends BacteriumAnimation {
         return true;
     }
 
-    final static void a(boolean param0, int param1) {
-        BattleVictoryWarningAndAssets.a(-11204, param0);
+    final static void drawClientTreeWithPointerTooltip(boolean param0, int param1) {
+        BattleVictoryWarningAndAssets.drawMainInterfaceTree(-11204, param0);
         if (null != MusicPatchPcmStream.field_m) {
           DreamsAnimation.drawPointerTooltip(-25942, MusicPatchPcmStream.field_m);
         }
         if (param1 > -72) {
-          TimedCreatureActionAnimation.a(false, -79);
+          TimedCreatureActionAnimation.drawClientTreeWithPointerTooltip(false, -79);
           return;
         }
     }
