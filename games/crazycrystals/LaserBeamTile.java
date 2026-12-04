@@ -194,7 +194,7 @@ final class LaserBeamTile extends TileOverlay {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        ak var4 = null;
+        HighScoreTableRequest var4 = null;
         long var4_long = 0L;
         int var5 = 0;
         int var6 = 0;
@@ -230,10 +230,10 @@ final class LaserBeamTile extends TileOverlay {
           }
           if (var2 == 0) {
             var3 = var27.readUnsignedShort((byte) -7);
-            var4 = (ak) (hd.field_d.beginForward(32073));
+            var4 = (HighScoreTableRequest) (hd.field_d.beginForward(32073));
             while (var4 != null) {
               if (var3 != var4.field_g) {
-                var4 = (ak) (hd.field_d.nextForward(false));
+                var4 = (HighScoreTableRequest) (hd.field_d.nextForward(false));
                 continue;
               }
               break;

@@ -15,7 +15,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     final static void a(int param0, byte param1) {
         int var3 = 0;
         hp var4 = null;
-        ak var5 = null;
+        HighScoreTableRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = CrazyCrystals.field_B;
@@ -25,13 +25,13 @@ final class TextHotspotBounds extends IntrusiveNode {
             TextLayout.a(param0, var4, (byte) -125);
             var4 = (hp) (cf.field_c.nextForward(false));
           }
-          var5 = (ak) (hd.field_d.beginForward(32073));
+          var5 = (HighScoreTableRequest) (hd.field_d.beginForward(32073));
           if (param1 != -98) {
             field_m = (int[]) null;
           }
           while (var5 != null) {
             BufferedSocket.a(var5, param0, false);
-            var5 = (ak) (hd.field_d.nextForward(false));
+            var5 = (HighScoreTableRequest) (hd.field_d.nextForward(false));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

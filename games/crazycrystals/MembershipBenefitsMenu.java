@@ -62,7 +62,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
         super(0);
         try {
           this.field_f = param0;
-          ip.a(0, param1);
+          MarkedValueWidgetRenderer.a(0, param1);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "rb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -78,7 +78,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
                 EditableTextField.field_L.tryLoadGroupByName(param0 ^ -20410, "screenshots")) {
                 IsaacRandom.a(6437, FullscreenNoticeType.loadNamedRgbSprites(-1, "screenshots", "screenshots", EditableTextField.field_L));
                 ArchiveNetworkClient.field_o = true;
-                vp.a(127);
+                SecondaryIntrusiveHashTable.resetFrameTimingHistory(127);
               }
               decompiledFrameRemainder0 = false;
             }
@@ -92,14 +92,14 @@ final class MembershipBenefitsMenu extends FrontendMenu {
               hb.a(3, var3.field_o, 0, var3.field_n, var3, -126, 1, 0);
               TextHotspotBounds.a(param0 ^ -12, var3);
               tf.field_c = true;
-              vp.a(107);
+              SecondaryIntrusiveHashTable.resetFrameTimingHistory(107);
             }
           }
           if ((decompiledFrameRemainder0) && (!ArchiveNetworkClient.field_o &&
             EditableTextField.field_L.tryLoadGroupByName(param0 ^ -20410, "screenshots"))) {
             IsaacRandom.a(6437, FullscreenNoticeType.loadNamedRgbSprites(-1, "screenshots", "screenshots", EditableTextField.field_L));
             ArchiveNetworkClient.field_o = true;
-            vp.a(127);
+            SecondaryIntrusiveHashTable.resetFrameTimingHistory(127);
           }
           if (tf.field_c &&
             ArchiveNetworkClient.field_o) {

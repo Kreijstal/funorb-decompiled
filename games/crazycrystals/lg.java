@@ -35,7 +35,7 @@ final class lg {
 
     final QuickChatPhrase a(int param0, int param1) {
         byte[] var4 = null;
-        QuickChatPhrase var3 = (QuickChatPhrase) (this.field_d.a(101, (long)param1));
+        QuickChatPhrase var3 = (QuickChatPhrase) (this.field_d.getAndRefreshRecency(101, (long)param1));
         if (var3 != null) {
           return var3;
         }
@@ -49,38 +49,38 @@ final class lg {
           var5.decodePhrase(new PacketBuffer(var4), (byte) 48);
           if (param0 > 21) {
             if (param1 < 32768) {
-              this.field_d.a(var5, 1, (long)param1);
+              this.field_d.putWeighted(var5, 1, (long)param1);
               return var5;
             }
             var5.markResponseIdsAsGlobal((byte) -90);
-            this.field_d.a(var5, 1, (long)param1);
+            this.field_d.putWeighted(var5, 1, (long)param1);
             return var5;
           }
           this.field_d = (WeightedLruCache) null;
           if (param1 >= 32768) {
             var5.markResponseIdsAsGlobal((byte) -90);
-            this.field_d.a(var5, 1, (long)param1);
+            this.field_d.putWeighted(var5, 1, (long)param1);
             return var5;
           }
-          this.field_d.a(var5, 1, (long)param1);
+          this.field_d.putWeighted(var5, 1, (long)param1);
           return var5;
         }
         if (param0 <= 21) {
           this.field_d = (WeightedLruCache) null;
           if (param1 < 32768) {
-            this.field_d.a(var5, 1, (long)param1);
+            this.field_d.putWeighted(var5, 1, (long)param1);
             return var5;
           }
           var5.markResponseIdsAsGlobal((byte) -90);
-          this.field_d.a(var5, 1, (long)param1);
+          this.field_d.putWeighted(var5, 1, (long)param1);
           return var5;
         }
         if (param1 < 32768) {
-          this.field_d.a(var5, 1, (long)param1);
+          this.field_d.putWeighted(var5, 1, (long)param1);
           return var5;
         }
         var5.markResponseIdsAsGlobal((byte) -90);
-        this.field_d.a(var5, 1, (long)param1);
+        this.field_d.putWeighted(var5, 1, (long)param1);
         return var5;
     }
 

@@ -26,10 +26,10 @@ final class aj extends ExplosionTileOverlay {
         RuntimeException decompiledCaughtException = null;
         try {
           param3 = param3 + ia.field_i;
-          var6 = go.field_l;
+          var6 = FriendlyFirePenalty.field_l;
           param4 = param4 + ia.field_i;
           var7 = param2 + 48 * param3;
-          var8 = go.field_l.lineCount(param5, 148);
+          var8 = FriendlyFirePenalty.field_l.lineCount(param5, 148);
           if (param0 != 32293) {
             return;
           }
@@ -133,7 +133,7 @@ final class aj extends ExplosionTileOverlay {
         if (0 >= ProgressDialog.field_V) {
           return false;
         }
-        if (!ca.a((byte) 117)) {
+        if (!AchievementSubmission.a((byte) 117)) {
           return true;
         }
         return false;

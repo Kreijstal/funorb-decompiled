@@ -88,7 +88,7 @@ final class fl implements WidgetRenderer {
         LoginPanel.a(param1 ^ -39, false, param0);
     }
 
-    final static String a(int param0, String param1, ResourceArchive param2, String param3) {
+    final static String formatArchiveLoadingStatus(int param0, String param1, ResourceArchive param2, String param3) {
         RuntimeException var4 = null;
         String var5 = null;
         String stackIn_3_0 = null;
@@ -108,7 +108,7 @@ final class fl implements WidgetRenderer {
           }
           if (param0 < 36) {
             var5 = (String) null;
-            fl.a(-14, (String) null, (ResourceArchive) null, (String) null);
+            fl.formatArchiveLoadingStatus(-14, (String) null, (ResourceArchive) null, (String) null);
           }
           stackIn_7_0 = param3 + " - " + param2.getArchiveLoadPercent(3492) + "%";
           return stackIn_7_0;

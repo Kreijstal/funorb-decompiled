@@ -16,7 +16,7 @@ final class sg {
 
     final static void a(int param0) {
         KeyRevealStep.field_i = null;
-        ba.field_h = null;
+        BombClearingBonus.field_h = null;
         if (param0 <= 79) {
           sg.clearStaticReferences(true);
         }

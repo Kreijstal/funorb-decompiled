@@ -43,10 +43,10 @@ final class wp {
               var3 = var3 + param1;
             }
             FallingTileEntity.a(var3, param2 - 21861);
-            var7 = ca.replaceLiteralText("%3a", param2 - 21862, var3, ":");
-            var8 = ca.replaceLiteralText("%40", 0, var7, "@");
-            var9 = ca.replaceLiteralText("%26", 0, var8, "&");
-            var10 = ca.replaceLiteralText("%23", 0, var9, "#");
+            var7 = AchievementSubmission.replaceLiteralText("%3a", param2 - 21862, var3, ":");
+            var8 = AchievementSubmission.replaceLiteralText("%40", 0, var7, "@");
+            var9 = AchievementSubmission.replaceLiteralText("%26", 0, var8, "&");
+            var10 = AchievementSubmission.replaceLiteralText("%23", 0, var9, "#");
             if (WallTile.field_w == null) {
               return;
             }

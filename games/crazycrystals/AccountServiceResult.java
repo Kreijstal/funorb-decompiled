@@ -25,14 +25,14 @@ final class AccountServiceResult {
         IntrusiveNode var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
-        ca var4 = null;
+        AchievementSubmission var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = CrazyCrystals.field_B;
         try {
-          var4 = (ca) (FullscreenStatusDialog.field_Q.beginForward(32073));
+          var4 = (AchievementSubmission) (FullscreenStatusDialog.field_Q.beginForward(32073));
           while (var4 != null) {
-            NameSuggestionsPanel.a(param0, (byte) -99, var4);
-            var4 = (ca) (FullscreenStatusDialog.field_Q.nextForward(false));
+            NameSuggestionsPanel.writeAchievementSubmission(param0, (byte) -99, var4);
+            var4 = (AchievementSubmission) (FullscreenStatusDialog.field_Q.nextForward(false));
           }
           var2 = WidgetStateStyle.field_c.beginForward(32073);
           while (var2 != null) {

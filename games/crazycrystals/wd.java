@@ -14,7 +14,7 @@ final class wd extends MenuControl {
           field_h = (String) null;
         }
         if (!rc.a(-53)) {
-          ba.a(3, 51, lo.field_b);
+          BombClearingBonus.a(3, 51, lo.field_b);
         }
         MusicPatch.field_q = param3;
         FloorTile.field_m = param4;

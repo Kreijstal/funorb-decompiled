@@ -56,7 +56,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         try {
           uh.field_n = false;
           LevelLostScene.field_m = true;
-          go.field_i = false;
+          FriendlyFirePenalty.field_i = false;
           q.field_a = new PlayerLevelStatistics[3];
           for (var1_int = 0; var1_int < 3; var1_int++) {
             q.field_a[var1_int] = new PlayerLevelStatistics();
@@ -135,10 +135,10 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               this.replaceContent((UiWidget) (new RegistrationAgreementPane(this)), (byte) -50);
               return;
             }
-            var5.addListenerButton(go.field_j, (WidgetEventListener) (this), 39);
+            var5.addListenerButton(FriendlyFirePenalty.field_j, (WidgetEventListener) (this), 39);
           } else {
             if (this.field_ob) {
-              var5.addListenerButton(go.field_j, (WidgetEventListener) (this), 117);
+              var5.addListenerButton(FriendlyFirePenalty.field_j, (WidgetEventListener) (this), 117);
             } else {
               if (param2.statusCode != 5) {
                 var5.addActionButton(cf.field_h, (byte) -124, -1);

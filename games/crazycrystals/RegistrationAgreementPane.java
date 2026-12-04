@@ -98,7 +98,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         int var6 = 0;
         try {
           this.field_z = param0;
-          this.field_C = new InteractiveWidget(go.field_j, (WidgetEventListener) null);
+          this.field_C = new InteractiveWidget(FriendlyFirePenalty.field_j, (WidgetEventListener) null);
           this.field_C.field_i = (WidgetRenderer) ((Object) new ve());
           var7 = AgeValidator.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(106), this.getAgreementLinkClosingTag(64)}, cc.field_d, 3);
           var3 = 20;

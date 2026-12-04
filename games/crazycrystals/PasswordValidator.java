@@ -107,7 +107,7 @@ final class PasswordValidator extends TextFieldValidator {
           if (wp.a(param2, -1, param1)) {
             return false;
           }
-          if (dq.a(param2, -83, param1)) {
+          if (MarkedValueWidget.containsTextOrReverseIgnoringUnderscores(param2, -83, param1)) {
             return false;
           }
           if (!tf.a(112, param2, param1)) {
@@ -172,7 +172,7 @@ final class PasswordValidator extends TextFieldValidator {
           }
           var5 = var4;
           if (FullscreenNoticeType.a(var5, false)) {
-            stackIn_5_0 = dq.field_G;
+            stackIn_5_0 = MarkedValueWidget.field_G;
             return stackIn_5_0;
           }
           if (lo.a(var5, 52)) {
@@ -196,12 +196,12 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_19_0 = tp.field_d;
             return stackIn_19_0;
           }
-          if (dq.a(var5, -65, var7)) {
+          if (MarkedValueWidget.containsTextOrReverseIgnoringUnderscores(var5, -65, var7)) {
             stackIn_23_0 = rg.field_c;
             return stackIn_23_0;
           }
           if (!tf.a(81, var5, var7)) {
-            return dq.field_G;
+            return MarkedValueWidget.field_G;
           }
           stackIn_27_0 = tp.field_d;
           return stackIn_27_0;

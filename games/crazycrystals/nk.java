@@ -12,11 +12,11 @@ class nk extends MenuControl {
 
     void drawMenuControl(boolean param0, int param1, int param2) {
         if (param2 == 1) {
-          go.field_l.drawString(this.field_i, this.field_a, 15 + this.field_d, param1, -1);
+          FriendlyFirePenalty.field_l.drawString(this.field_i, this.field_a, 15 + this.field_d, param1, -1);
           return;
         }
         this.drawMenuControl(true, 102, -32);
-        go.field_l.drawString(this.field_i, this.field_a, 15 + this.field_d, param1, -1);
+        FriendlyFirePenalty.field_l.drawString(this.field_i, this.field_a, 15 + this.field_d, param1, -1);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -93,7 +93,7 @@ class nk extends MenuControl {
           this.field_i = param2;
           this.field_a = param0;
           this.field_d = param1;
-          this.field_b = go.field_l.stringWidth(param2);
+          this.field_b = FriendlyFirePenalty.field_l.stringWidth(param2);
           if (param3 == 1) {
             this.field_a = this.field_a - this.field_b;
           } else {

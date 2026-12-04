@@ -72,7 +72,7 @@ final class TooltipRenderer {
         StyledWidgetRenderer var6 = null;
         StyledWidgetRenderer var7 = null;
         gk discarded$0 = null;
-        ip discarded$1 = null;
+        MarkedValueWidgetRenderer discarded$1 = null;
         StyledWidgetRenderer var8 = null;
         RgbSprite[] var9 = null;
         RgbSprite[] var10 = null;
@@ -123,7 +123,7 @@ final class TooltipRenderer {
           var7.createStateStyle((byte) 101, 1).setFrameSprites(44, Spider.createSolidPanelFrame(-90, 11184810)).setTextColor(2236962, -48);
           this.field_i = (WidgetRenderer) ((Object) new fl(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new gk(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          discarded$1 = new ip(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
+          discarded$1 = new MarkedValueWidgetRenderer(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StyledWidgetRenderer();
           var17.copyStyleTo((byte) 119, var8);
           var8.createStateStyle((byte) 8, 0).setFrameSprites(105, NanoFrameTimer.a(7829367, 10066329, 15658734, (byte) 127)).setTextColor(1118481, -51).setTextShadowColor(-1, 0);

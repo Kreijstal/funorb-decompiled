@@ -287,7 +287,7 @@ final class AsyncUrlDownload implements Runnable {
               SectorCacheStore.field_c.writePrefixedString(var14, (byte) -103);
               SectorCacheStore.field_c.writePrefixedString(var8, (byte) -99);
               var15 = (CharSequence) ((Object) param2);
-              SectorCacheStore.field_c.writePrefixedString(ba.a(48, var15), (byte) -120);
+              SectorCacheStore.field_c.writePrefixedString(BombClearingBonus.a(48, var15), (byte) -120);
               SectorCacheStore.field_c.writeShort(-161478600, param3);
               SectorCacheStore.field_c.writeByte(true, param6);
               SectorCacheStore.field_c.writeByte(true, var9);
@@ -325,7 +325,7 @@ final class AsyncUrlDownload implements Runnable {
               tg.appendEncryptedLoginPayload(SectorCacheStore.field_c, tp.field_f, FullscreenStatusDialog.field_S, -122, ArchiveLoadTask.field_j);
               tp.field_f.backpatchByteLength((byte) 46, tp.field_f.position - var9);
             }
-            ak.a(-1, (byte) -48);
+            HighScoreTableRequest.flushGameConnectionOutput(-1, (byte) -48);
             ScoreTallyRevealPhase.field_k = FloorTile.field_k;
           }
           if (ScoreTallyRevealPhase.field_k == FloorTile.field_k &&

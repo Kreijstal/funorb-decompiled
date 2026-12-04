@@ -6,7 +6,7 @@ final class on {
     static String field_c;
     static int field_b;
 
-    final static void a(int param0) {
+    final static void buildStartupLogoGlowSprite(int param0) {
         RgbSprite var1 = null;
         RgbSprite var2 = null;
         int var3 = 0;

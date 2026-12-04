@@ -7,7 +7,7 @@ final class me {
     static int field_b;
     static int field_c;
     static String field_a;
-    static vp field_f;
+    static SecondaryIntrusiveHashTable field_f;
 
     final static AccountServiceResult createAccountErrorResult(String param0, int param1, int param2) {
         AccountServiceResult var3 = null;
@@ -53,7 +53,7 @@ final class me {
 
     final static void clearStaticReferences(int param0) {
         if (param0 != 20) {
-          field_f = (vp) null;
+          field_f = (SecondaryIntrusiveHashTable) null;
         }
     }
 

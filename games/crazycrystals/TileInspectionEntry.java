@@ -69,14 +69,14 @@ final class TileInspectionEntry {
         }
         var13.restoreClip((byte) -85);
         if (this.field_i) {
-          var5 = go.field_l.stringWidth(this.field_b);
+          var5 = FriendlyFirePenalty.field_l.stringWidth(this.field_b);
           var6 = this.field_b.lastIndexOf(' ');
           if (0 <= var6 &&
             96 < var5) {
             var21 = this.field_b.substring(0, var6);
             var22 = this.field_b.substring(var6 + 1);
-            var9 = go.field_l.stringWidth(var21);
-            var10 = go.field_l.stringWidth(var22);
+            var9 = FriendlyFirePenalty.field_l.stringWidth(var21);
+            var10 = FriendlyFirePenalty.field_l.stringWidth(var22);
             GzipDecompressor.a((byte) -20, var9, var21, param1 + 4 + 31);
             GzipDecompressor.a((byte) -20, var10, var22, 36 + param1 + 4 + 15);
           } else {
@@ -92,10 +92,10 @@ final class TileInspectionEntry {
             var12++;
           }
         } else {
-          var5 = go.field_l.stringWidth(this.field_b);
+          var5 = FriendlyFirePenalty.field_l.stringWidth(this.field_b);
           var6 = this.field_b.lastIndexOf(' ');
           if (var6 >= 0 &&
-            go.field_l.stringWidth(this.field_b) > 96) {
+            FriendlyFirePenalty.field_l.stringWidth(this.field_b) > 96) {
             var16 = this.field_b.substring(0, var6);
             var8 = var16;
             var7_ref_String = var8;
@@ -104,7 +104,7 @@ final class TileInspectionEntry {
             var8 = var17;
             var7_ref_String = var8;
             var8 = var17;
-            var9 = go.field_l.stringWidth(var16);
+            var9 = FriendlyFirePenalty.field_l.stringWidth(var16);
             if (var6 >= this.field_h) {
               var19 = var16.substring(0, this.field_h);
               var7_ref_String = var19;
@@ -116,7 +116,7 @@ final class TileInspectionEntry {
               }
               GzipDecompressor.a((byte) -20, var9, var7_ref_String, -1 + (param1 + 36));
             } else {
-              var10 = go.field_l.stringWidth(var17);
+              var10 = FriendlyFirePenalty.field_l.stringWidth(var17);
               var18 = var17.substring(0, -var6 + (this.field_h - 1));
               var8 = var18;
               var7_ref_String = var8;

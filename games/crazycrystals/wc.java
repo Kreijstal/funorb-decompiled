@@ -20,7 +20,7 @@ class wc extends DefaultTextWidgetRenderer {
     public final void paintWidget(int param0, boolean param1, int param2, UiWidget param3, boolean param4) {
         try {
           if (param4) {
-            ca.a((byte) -125, param3.field_r + param2, param0 + param3.field_j, param3.field_f, param3.field_g);
+            AchievementSubmission.drawVerticalGradientBorder((byte) -125, param3.field_r + param2, param0 + param3.field_j, param3.field_f, param3.field_g);
           }
           super.paintWidget(param0, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {

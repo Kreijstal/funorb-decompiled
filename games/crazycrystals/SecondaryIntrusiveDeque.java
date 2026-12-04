@@ -9,7 +9,7 @@ final class SecondaryIntrusiveDeque {
     static int field_e;
     static byte[] field_f;
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode nextForward(int param0) {
         DualLinkNode var2 = this.field_b;
         if (var2 == this.field_a) {
           this.field_b = null;
@@ -23,7 +23,7 @@ final class SecondaryIntrusiveDeque {
         return var2;
     }
 
-    final int c(int param0) {
+    final int countWithOffset(int param0) {
         int var4 = CrazyCrystals.field_B;
         int var2 = param0;
         DualLinkNode var3 = this.field_a.field_j;
@@ -38,7 +38,7 @@ final class SecondaryIntrusiveDeque {
         return param0 ^ param1;
     }
 
-    final void a(byte param0, DualLinkNode param1) {
+    final void addLast(byte param0, DualLinkNode param1) {
         if (param1.field_g != null) {
           param1.unlinkSecondary(1);
         }
@@ -55,14 +55,14 @@ final class SecondaryIntrusiveDeque {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isAccountNameValidationPending(byte param0) {
         if (param0 >= -95) {
           return true;
         }
         return !gk.field_e.isComplete(-45) ? true : false;
     }
 
-    final DualLinkNode d(int param0) {
+    final DualLinkNode removeFirst(int param0) {
         DualLinkNode var2 = null;
         DualLinkNode var2Lifetime1;
         if (param0 != -4425) {
@@ -82,7 +82,7 @@ final class SecondaryIntrusiveDeque {
         return null;
     }
 
-    final DualLinkNode b(int param0) {
+    final DualLinkNode beginForward(int param0) {
         DualLinkNode var2 = this.field_a.field_j;
         if (this.field_a == var2) {
           this.field_b = null;

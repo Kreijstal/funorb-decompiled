@@ -26,10 +26,10 @@ final class wn implements WidgetRenderer {
             return;
           }
           if (var8 >= 256) {
-            go.field_l.drawString(param3, param2, 15 + param4, param1, -1);
+            FriendlyFirePenalty.field_l.drawString(param3, param2, 15 + param4, param1, -1);
             return;
           }
-          go.field_l.drawStringAlpha(param3, param2, 15 + param4, param1, -1, var8);
+          FriendlyFirePenalty.field_l.drawStringAlpha(param3, param2, 15 + param4, param1, -1, var8);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -99,7 +99,7 @@ final class wn implements WidgetRenderer {
           }
           var6_int = param2 + param3.field_r;
           var7 = param3.field_j + param0;
-          ca.a((byte) -128, var6_int, var7, param3.field_f, param3.field_g);
+          AchievementSubmission.drawVerticalGradientBorder((byte) -128, var6_int, var7, param3.field_f, param3.field_g);
           var8 = ao.field_b[1];
           if (param3 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param3)).field_A) {

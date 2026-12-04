@@ -110,10 +110,10 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
         KeyboardInputHandler.field_d = var9.readLong(true);
         if (lj.field_b == 2) {
           ProgressMessageDialog.field_kb = var9.readUnsignedShort((byte) -7);
-          ca.field_m = var9.readUnsignedMedium(false);
+          AchievementSubmission.field_m = var9.readUnsignedMedium(false);
         } else {
           ProgressMessageDialog.field_kb = 0;
-          ca.field_m = 0;
+          AchievementSubmission.field_m = 0;
         }
         stackIn_9_0 = (var9.readUnsignedByte(255) != 1) ? 0 : 1;
         var4 = stackIn_9_0;

@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class ak extends IntrusiveNode {
+final class HighScoreTableRequest extends IntrusiveNode {
     int field_g;
     boolean field_n;
     int[][] field_l;
@@ -21,7 +21,7 @@ final class ak extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void flushGameConnectionOutput(int param0, byte param1) {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
@@ -45,7 +45,7 @@ final class ak extends IntrusiveNode {
             if (param1 == -48) {
               return;
             }
-            ak.a((byte) -60, 78, 70, 24, -99);
+            HighScoreTableRequest.drawVolumeTrack((byte) -60, 78, 70, 24, -99);
             return;
           }
           tp.field_f.position = 0;
@@ -56,16 +56,16 @@ final class ak extends IntrusiveNode {
         }
     }
 
-    ak() {
+    HighScoreTableRequest() {
     }
 
-    final static void a(byte param0, int param1, int param2, int param3, int param4) {
+    final static void drawVolumeTrack(byte param0, int param1, int param2, int param3, int param4) {
         SoftwareRasterizer.fillRectangle(param1, param2 + 10, 79, 4, 0);
         SoftwareRasterizer.fillRectangle(param1 + 1, param2 + 9, 77, 6, 0);
         SoftwareRasterizer.fillRectangle(param1 + 1, 10 + param2, 77, 4, param4);
         NineSliceRenderer.drawNineSlice(DirectByteStorage.field_c, 26, param2, param3 + param1, 15, -123);
         if (param0 != 61) {
-          ak.clearDeclaredStaticReferences(-86);
+          HighScoreTableRequest.clearDeclaredStaticReferences(-86);
         }
     }
 

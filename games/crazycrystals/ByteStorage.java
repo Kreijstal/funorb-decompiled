@@ -140,8 +140,8 @@ abstract class ByteStorage {
                   break;
                 }
                 if (stackIn_247_0 < stackIn_247_1) {
-                  go.field_l.drawRightAligned(Integer.toString(gm.field_c[var4_int]), 608, 12 + var3_int + 5, 8438015, -1);
-                  vp.field_i[var4_int][SecondaryIntrusiveDeque.field_d % vp.field_i[var4_int].length].draw(506, -24 + var3_int);
+                  FriendlyFirePenalty.field_l.drawRightAligned(Integer.toString(gm.field_c[var4_int]), 608, 12 + var3_int + 5, 8438015, -1);
+                  SecondaryIntrusiveHashTable.field_i[var4_int][SecondaryIntrusiveDeque.field_d % SecondaryIntrusiveHashTable.field_i[var4_int].length].draw(506, -24 + var3_int);
                 }
                 var3_int += 48;
                 var4_int++;
@@ -151,12 +151,12 @@ abstract class ByteStorage {
                   uh.field_p == null &&
                   null == ModalDialog.field_D &&
                   !FullscreenStatusDialog.d(false)) {
-                  go.field_l.drawParagraph(EncodedNameLoginCredentials.field_i, 484, -go.field_l.field_o + 15 + 4 + var3_int, 152, 1000, 16760896, -1, 1, 0, 20);
+                  FriendlyFirePenalty.field_l.drawParagraph(EncodedNameLoginCredentials.field_i, 484, -FriendlyFirePenalty.field_l.field_o + 15 + 4 + var3_int, 152, 1000, 16760896, -1, 1, 0, 20);
                   if (ScoreModifierCountStep.field_o.isEmpty() &&
                     ResizableModalDialog.field_O == 0 &&
                     cn.field_d == null) {
                     var4_intLifetime1 = 16760896;
-                    var5_int = go.field_l.lineCount(PuzzleTile.field_e, 152);
+                    var5_int = FriendlyFirePenalty.field_l.lineCount(PuzzleTile.field_e, 152);
                     var6 = -(10 * var5_int) + 100;
                     if (var5_int >= 3) {
                       var6 += 10;
@@ -168,7 +168,7 @@ abstract class ByteStorage {
                       var7 + 4 + var3_int > IsaacRandom.field_h) {
                       var4_intLifetime1 = 16777215;
                     }
-                    go.field_l.drawParagraph(PuzzleTile.field_e, 484, -go.field_l.field_o + (15 + (4 + var3_int + var6)), 152, 1000, var4_intLifetime1, -1, 1, 0, 20);
+                    FriendlyFirePenalty.field_l.drawParagraph(PuzzleTile.field_e, 484, -FriendlyFirePenalty.field_l.field_o + (15 + (4 + var3_int + var6)), 152, 1000, var4_intLifetime1, -1, 1, 0, 20);
                   }
                 }
                 decompiledFrameRemainder1 = (var11 != 0);
@@ -181,7 +181,7 @@ abstract class ByteStorage {
                 (ResizableModalDialog.field_O == 0) &&
                 (cn.field_d == null) &&
                 (!(ModalDialog.field_D instanceof LevelCompleteScene)) &&
-                (!go.field_i)) {
+                (!FriendlyFirePenalty.field_i)) {
                 SoftwareRasterizer.setClip(484, 58, 636, var1_int - 4);
                 StripedProgressWidget.d((byte) -51);
                 SoftwareRasterizer.resetClip();
@@ -221,7 +221,7 @@ abstract class ByteStorage {
                 } else {
                   stackIn_142_1 = TextHotspotBounds.field_g;
                 }
-                ip.a(stackIn_141_0, stackIn_142_1, 160, 20, 2, 480, var2 - 16);
+                MarkedValueWidgetRenderer.a(stackIn_141_0, stackIn_142_1, 160, 20, 2, 480, var2 - 16);
                 stackIn_145_0 = var2;
                 stackIn_145_1 = false;
                 if (var3_intLifetime1 == 0) {
@@ -274,7 +274,7 @@ abstract class ByteStorage {
                   } else {
                     stackIn_184_1 = Spider.field_x;
                   }
-                  ip.a(stackIn_183_0, stackIn_184_1, 160, 20, 2, 480, -16 + var2);
+                  MarkedValueWidgetRenderer.a(stackIn_183_0, stackIn_184_1, 160, 20, 2, 480, -16 + var2);
                   stackIn_187_0 = var2;
                   stackIn_187_1 = false;
                   if (var3_intLifetime1Lifetime1 != 0) {
@@ -309,7 +309,7 @@ abstract class ByteStorage {
                   } else {
                     stackIn_212_1 = TextHotspotBounds.field_g;
                   }
-                  ip.a(stackIn_211_0, stackIn_212_1, 160, 20, 2, 480, -16 + var2);
+                  MarkedValueWidgetRenderer.a(stackIn_211_0, stackIn_212_1, 160, 20, 2, 480, -16 + var2);
                   stackIn_215_0 = var2;
                   stackIn_215_1 = false;
                   if (var3_intLifetime1Lifetime2 != 0) {
@@ -342,7 +342,7 @@ abstract class ByteStorage {
                   } else {
                     stackIn_237_1 = TextHotspotBounds.field_g;
                   }
-                  ip.a(stackIn_236_0, stackIn_237_1, 160, 20, 2, 480, var2 - 16);
+                  MarkedValueWidgetRenderer.a(stackIn_236_0, stackIn_237_1, 160, 20, 2, 480, var2 - 16);
                   stackIn_240_0 = var2;
                   stackIn_240_1 = false;
                   if (var3_intLifetime1Lifetime3 != 0) {
@@ -363,7 +363,7 @@ abstract class ByteStorage {
               }
             }
             SoftwareRasterizer.setClip(0, 0, 640, 54);
-            ip.a(224, ByteArrayPoolSupport.field_d, 162, 56, 2, 480, 0);
+            MarkedValueWidgetRenderer.a(224, ByteArrayPoolSupport.field_d, 162, 56, 2, 480, 0);
             SoftwareRasterizer.resetClip();
             var2 = rc.field_a.size();
             stackIn_247_0 = 1;
@@ -376,20 +376,20 @@ abstract class ByteStorage {
             }
           }
           var3 = AgeValidator.substituteIndexedPlaceholders(new String[]{Integer.toString(uo.field_o + 1), Integer.toString(var2)}, lg.field_e, 3);
-          go.field_l.drawCentred(var3, 559, 22, 0, -1);
-          go.field_l.drawCentred(var3, 561, 22, 0, -1);
-          go.field_l.drawCentred(var3, 560, 21, 0, -1);
-          go.field_l.drawCentred(var3, 560, 23, 0, -1);
-          go.field_l.drawCentred(var3, 560, 22, 16760896, -1);
+          FriendlyFirePenalty.field_l.drawCentred(var3, 559, 22, 0, -1);
+          FriendlyFirePenalty.field_l.drawCentred(var3, 561, 22, 0, -1);
+          FriendlyFirePenalty.field_l.drawCentred(var3, 560, 21, 0, -1);
+          FriendlyFirePenalty.field_l.drawCentred(var3, 560, 23, 0, -1);
+          FriendlyFirePenalty.field_l.drawCentred(var3, 560, 22, 16760896, -1);
           var4Lifetime1 = ((kb) (rc.field_a.elementAt(uo.field_o))).field_e;
-          go.field_l.drawCentred(var4Lifetime1, 559, 42, 0, -1);
-          go.field_l.drawCentred(var4Lifetime1, 561, 42, 0, -1);
-          go.field_l.drawCentred(var4Lifetime1, 560, 41, 0, -1);
-          go.field_l.drawCentred(var4Lifetime1, 560, 43, 0, -1);
-          go.field_l.drawCentred(var4Lifetime1, 560, 42, 12640511, -1);
+          FriendlyFirePenalty.field_l.drawCentred(var4Lifetime1, 559, 42, 0, -1);
+          FriendlyFirePenalty.field_l.drawCentred(var4Lifetime1, 561, 42, 0, -1);
+          FriendlyFirePenalty.field_l.drawCentred(var4Lifetime1, 560, 41, 0, -1);
+          FriendlyFirePenalty.field_l.drawCentred(var4Lifetime1, 560, 43, 0, -1);
+          FriendlyFirePenalty.field_l.drawCentred(var4Lifetime1, 560, 42, 12640511, -1);
           if (!PlayerLevelStatistics.field_a) {
             if (!(ModalDialog.field_D instanceof LevelCompleteScene) &&
-              !go.field_i) {
+              !FriendlyFirePenalty.field_i) {
               var5_intLifetime1 = 0;
               var6Lifetime1 = 0;
               while (true) {
@@ -469,7 +469,7 @@ abstract class ByteStorage {
                 var5Lifetime1 = PasswordValidator.field_n;
               }
               if (var5Lifetime1 != null) {
-                go.field_l.drawParagraph((String) (var5Lifetime1), 486, 54, 148, 114, 16760896, -1, 1, 1, 20);
+                FriendlyFirePenalty.field_l.drawParagraph((String) (var5Lifetime1), 486, 54, 148, 114, 16760896, -1, 1, 1, 20);
               }
             }
           }
@@ -1541,7 +1541,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("justplay", 5236);
                 if (null != var2) {
-                  ip.field_b = EncodedNameLoginCredentials.a((byte) -104, var2);
+                  MarkedValueWidgetRenderer.field_b = EncodedNameLoginCredentials.a((byte) -104, var2);
                 }
                 var2 = WhirlpoolHasher.a("justplay_excl", 5236);
                 if (null != var2) {
@@ -1609,7 +1609,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("retry", 5236);
                 if (var2 != null) {
-                  ba.field_l = EncodedNameLoginCredentials.a((byte) -95, var2);
+                  BombClearingBonus.field_l = EncodedNameLoginCredentials.a((byte) -95, var2);
                 }
                 var2 = WhirlpoolHasher.a("back", 5236);
                 if (var2 != null) {
@@ -2021,11 +2021,11 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("create_email_tooltip", 5236);
                 if (var2 != null) {
-                  go.field_g = EncodedNameLoginCredentials.a((byte) -80, var2);
+                  FriendlyFirePenalty.field_g = EncodedNameLoginCredentials.a((byte) -80, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_email_confirm_tooltip", 5236);
                 if (var2 != null) {
-                  dq.field_C = EncodedNameLoginCredentials.a((byte) -95, var2);
+                  MarkedValueWidget.field_C = EncodedNameLoginCredentials.a((byte) -95, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_age_tooltip", 5236);
                 if (null != var2) {
@@ -2093,7 +2093,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("create_alert_passlength", 5236);
                 if (var2 != null) {
-                  dq.field_G = EncodedNameLoginCredentials.a((byte) -70, var2);
+                  MarkedValueWidget.field_G = EncodedNameLoginCredentials.a((byte) -70, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_alert_passcontainsname", 5236);
                 if (null != var2) {
@@ -2575,7 +2575,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("cont", 5236);
                 if (var2 != null) {
-                  go.field_j = EncodedNameLoginCredentials.a((byte) -119, var2);
+                  FriendlyFirePenalty.field_j = EncodedNameLoginCredentials.a((byte) -119, var2);
                 }
                 var2 = WhirlpoolHasher.a("continue_spectating", 5236);
                 if (null != var2) {
@@ -2679,7 +2679,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("unreachedlevel_cannotplayreason_shorter", 5236);
                 if (var2 != null) {
-                  go.field_k = EncodedNameLoginCredentials.a((byte) -102, var2);
+                  FriendlyFirePenalty.field_k = EncodedNameLoginCredentials.a((byte) -102, var2);
                 }
                 var2 = WhirlpoolHasher.a("unreachedworld_cannotplayreason", 5236);
                 if (var2 != null) {
@@ -3143,7 +3143,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("fs_accept_aftercancel", 5236);
                 if (var2 != null) {
-                  ca.field_g = EncodedNameLoginCredentials.a((byte) -128, var2);
+                  AchievementSubmission.field_g = EncodedNameLoginCredentials.a((byte) -128, var2);
                 }
                 var2 = WhirlpoolHasher.a("fs_accept_countdown_sing", 5236);
                 if (var2 != null) {

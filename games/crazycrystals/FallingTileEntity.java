@@ -164,7 +164,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
     }
 
     final static void a(String param0, int param1) {
-        System.out.println("Error: " + ca.replaceLiteralText("\n", 0, param0, "%0a"));
+        System.out.println("Error: " + AchievementSubmission.replaceLiteralText("\n", 0, param0, "%0a"));
         if (param1 != 1) {
           FallingTileEntity.h(77);
         }

@@ -517,7 +517,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             sn.field_a[0] = 5;
             je.field_i[2] = jk.field_h;
             je.field_i[3] = IntrusiveNode.field_a;
-            je.field_i[4] = ca.field_g;
+            je.field_i[4] = AchievementSubmission.field_g;
             ub.field_b[3] = 1;
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
               stackIn_69_0 = je.field_i;

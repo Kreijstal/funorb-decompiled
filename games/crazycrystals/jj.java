@@ -60,14 +60,14 @@ final class jj {
             if (ScoreTallyRevealPhase.field_k == cf.field_a) {
               if (param4) {
                 var10 = (String) null;
-                mk.field_c = SpiderRevealStep.a(0, false, go.field_h, param0, (String) null);
+                mk.field_c = SpiderRevealStep.a(0, false, FriendlyFirePenalty.field_h, param0, (String) null);
               } else {
                 mk.field_c = TileScoreTallyStep.a(false, param0, param1, param2);
               }
               tp.field_f.position = 0;
               tp.field_f.writeByte(true, 14);
               tp.field_f.writeByte(true, mk.field_c.getLoginRequestType(0).field_b);
-              ak.a(-1, (byte) -48);
+              HighScoreTableRequest.flushGameConnectionOutput(-1, (byte) -48);
               ScoreTallyRevealPhase.field_k = of.field_F;
             }
             if (ScoreTallyRevealPhase.field_k == of.field_F &&
@@ -119,7 +119,7 @@ final class jj {
             }
             if (fm.field_y == ScoreTallyRevealPhase.field_k &&
               ModalDialogHost.f((byte) 60)) {
-              go.field_h = ConfirmedEmailAvailabilityValidator.field_n.readLong(true);
+              FriendlyFirePenalty.field_h = ConfirmedEmailAvailabilityValidator.field_n.readLong(true);
               MembershipBenefitsMenu.field_h = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               mo.field_l = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedShort((byte) -7);
@@ -172,7 +172,7 @@ final class jj {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(-3729, "zap", le.b((byte) -20), new Object[]{DiskCacheWorker.decodeBase37DisplayName(37, go.field_h)});
+                  JavaScriptBridge.callWithArguments(-3729, "zap", le.b((byte) -20), new Object[]{DiskCacheWorker.decodeBase37DisplayName(37, FriendlyFirePenalty.field_h)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

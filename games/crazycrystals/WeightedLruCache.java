@@ -13,7 +13,7 @@ final class WeightedLruCache {
     static String field_d;
     private int field_g;
 
-    private final void a(int param0, WeightedCacheEntry param1) {
+    private final void removeEntry(int param0, WeightedCacheEntry param1) {
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -21,7 +21,7 @@ final class WeightedLruCache {
         RuntimeException var3 = null;
         try {
           if (param0 <= 62) {
-            this.a((Object) null, -109, (byte) 8, -120L);
+            this.insertWeightedEntry((Object) null, -109, (byte) 8, -120L);
           }
           if (param1 != null) {
             param1.unlink(false);
@@ -51,7 +51,7 @@ final class WeightedLruCache {
         field_d = null;
     }
 
-    final static Vector a(int param0, InputStream param1, String[] param2) throws IOException {
+    final static Vector readCampaignLevels(int param0, InputStream param1, String[] param2) throws IOException {
         int var7 = 0;
         int var15 = 0;
         Vector stackIn_27_0 = null;
@@ -118,7 +118,7 @@ final class WeightedLruCache {
                 }
                 var19 = param2[var7];
                 var8 = var19;
-                if (go.field_l.stringWidth(var19) > 146) {
+                if (FriendlyFirePenalty.field_l.stringWidth(var19) > 146) {
                 }
               }
             }
@@ -148,7 +148,7 @@ final class WeightedLruCache {
         }
     }
 
-    final Object a(int param0, long param1) {
+    final Object getAndRefreshRecency(int param0, long param1) {
         StrongCacheEntry var6 = null;
         WeightedCacheEntry var7 = (WeightedCacheEntry) (this.field_e.get(param1, -114));
         if (var7 == null) {
@@ -178,7 +178,7 @@ final class WeightedLruCache {
         return var5;
     }
 
-    private final void a(Object param0, int param1, byte param2, long param3) {
+    private final void insertWeightedEntry(Object param0, int param1, byte param2, long param3) {
         WeightedCacheEntry var6 = null;
         StrongCacheEntry var6_ref = null;
         int var7 = CrazyCrystals.field_B;
@@ -189,11 +189,11 @@ final class WeightedLruCache {
           if (param1 > this.field_f) {
             throw new IllegalStateException();
           }
-          this.a(param3, -70);
+          this.removeByKey(param3, -70);
           this.field_g = this.field_g - param1;
           while (this.field_g < 0) {
             var6 = (WeightedCacheEntry) (this.field_c.removeFirst(30244));
-            this.a(66, var6);
+            this.removeEntry(66, var6);
           }
           var6_ref = new StrongCacheEntry(param0, param1);
           this.field_e.put(param3, (byte) 42, var6_ref);
@@ -233,7 +233,7 @@ final class WeightedLruCache {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean hasReadyGameConnection(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 0) {
           field_a = -27;
@@ -309,17 +309,17 @@ final class WeightedLruCache {
         }
     }
 
-    private final void a(long param0, int param1) {
+    private final void removeByKey(long param0, int param1) {
         WeightedCacheEntry var4 = (WeightedCacheEntry) (this.field_e.get(param0, -117));
-        this.a(98, var4);
+        this.removeEntry(98, var4);
         if (param1 > -66) {
           WeightedLruCache.a(6, -67, 121, -107, 106, -115, -66, 114, 26, -103, -124, 35, 74, -126, 34, 60);
         }
     }
 
-    final void a(Object param0, int param1, long param2) {
+    final void putWeighted(Object param0, int param1, long param2) {
         try {
-          this.a(param0, param1, (byte) 60, param2);
+          this.insertWeightedEntry(param0, param1, (byte) 60, param2);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "b.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

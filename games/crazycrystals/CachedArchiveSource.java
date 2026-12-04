@@ -160,7 +160,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         var2Lifetime1 = -100 / ((param0 + 13) / 37);
     }
 
-    final static IndexedSprite a(ResourceArchive param0, String param1, byte param2, String param3) {
+    final static IndexedSprite loadNamedIndexedSprite(ResourceArchive param0, String param1, byte param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -179,7 +179,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (param2 >= -14) {
             field_m = (RgbSprite) null;
           }
-          stackIn_3_0 = IntHashTable.a(28297, var4_int, var5, param0);
+          stackIn_3_0 = IntHashTable.loadFirstIndexedSpriteById(28297, var4_int, var5, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

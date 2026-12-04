@@ -23,7 +23,7 @@ final class ve extends DefaultTextWidgetRenderer {
             return null;
           }
           if (param0 >= 53) {
-            stackIn_7_0 = dq.createDecodedCoverageFont(-18289, param3.getFile(param2, 0, param4));
+            stackIn_7_0 = MarkedValueWidget.createDecodedCoverageFont(-18289, param3.getFile(param2, 0, param4));
             return stackIn_7_0;
           }
           stackIn_5_0 = (CoverageBitmapFont) null;

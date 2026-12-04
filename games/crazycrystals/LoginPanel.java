@@ -88,7 +88,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   if (!this.field_A) {
                     MidiPcmStream.f(-11142);
                   } else {
-                    ba.c((byte) 93);
+                    BombClearingBonus.c((byte) 93);
                   }
                 }
               }
@@ -164,7 +164,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         td.field_c = null;
         ScoreModifierCountStep.field_o = null;
         var2 = new MainMenu();
-        if (go.field_i) {
+        if (FriendlyFirePenalty.field_i) {
           uo.field_o = uo.field_o + 1;
         } else {
           fn.field_j = TextLineMetrics.field_c;
@@ -252,7 +252,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           this.field_J = (EditableTextField) ((Object) new ValidatedTextField(param0, (WidgetEventListener) (this), 100));
           this.field_z = (EditableTextField) ((Object) new ValidatedTextField("", (WidgetEventListener) (this), 20));
           if (this.field_E) {
-            this.field_M = new InteractiveWidget(ba.field_l, (WidgetEventListener) null);
+            this.field_M = new InteractiveWidget(BombClearingBonus.field_l, (WidgetEventListener) null);
             this.field_G = new InteractiveWidget(dn.field_c, (WidgetEventListener) null);
             this.field_J.field_x = false;
           } else {
@@ -262,7 +262,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             if (this.field_A) {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
-              stackIn_18_3 = ip.field_b;
+              stackIn_18_3 = MarkedValueWidgetRenderer.field_b;
             } else {
               stackIn_18_1 = null;
               stackIn_18_2 = null;

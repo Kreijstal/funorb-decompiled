@@ -229,7 +229,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    final static void a(int param0, byte param1, ca param2) {
+    final static void writeAchievementSubmission(int param0, byte param1, AchievementSubmission param2) {
         CipherPacketBuffer var5 = null;
         int var4 = 0;
         if (param1 > -13) {

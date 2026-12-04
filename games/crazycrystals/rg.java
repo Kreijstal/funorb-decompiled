@@ -38,7 +38,7 @@ final class rg {
           if (var2 == null) {
             return null;
           }
-          var3 = (ce) (me.field_f.a((long)var2.hashCode(), true));
+          var3 = (ce) (me.field_f.findFirstByKey((long)var2.hashCode(), true));
           var4 = -77 % ((-63 - param1) / 52);
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_fb);
@@ -47,7 +47,7 @@ final class rg {
               stackIn_17_0 = var3;
               return stackIn_17_0;
             }
-            var3 = (ce) (me.field_f.b(50));
+            var3 = (ce) (me.field_f.findNextByKey(50));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

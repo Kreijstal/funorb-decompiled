@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class go extends ScoreModifier {
+final class FriendlyFirePenalty extends ScoreModifier {
     static String field_k;
     static boolean field_i;
     static String field_g;
@@ -9,7 +9,7 @@ final class go extends ScoreModifier {
     static String field_j;
     static long field_h;
 
-    final static void a(int param0, int param1) {
+    final static void sortAndLimitRankingRows(int param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -38,7 +38,7 @@ final class go extends ScoreModifier {
     public static void clearDeclaredStaticReferences(byte param0) {
         field_l = null;
         if (param0 < 48) {
-          go.clearDeclaredStaticReferences((byte) -69);
+          FriendlyFirePenalty.clearDeclaredStaticReferences((byte) -69);
         }
         field_g = null;
         field_j = null;
@@ -50,11 +50,11 @@ final class go extends ScoreModifier {
         return q.field_a[param0].field_l;
     }
 
-    go(String param0, int param1, int param2, int param3) {
+    FriendlyFirePenalty(String param0, int param1, int param2, int param3) {
         super(param0, param1, param2, param3);
     }
 
-    final static void a(int param0) {
+    final static void clearMeshDepthBucketCounts(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -97,7 +97,7 @@ final class go extends ScoreModifier {
         }
     }
 
-    final static void a(int param0, int param1, boolean param2) {
+    final static void drawFramedBoardBackdrop(int param0, int param1, boolean param2) {
         int var3_int = 0;
         int var4 = 0;
         int var5 = 0;

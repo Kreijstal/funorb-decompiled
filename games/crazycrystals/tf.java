@@ -103,7 +103,7 @@ final class tf {
           }
           tg.appendEncryptedLoginPayload(SectorCacheStore.field_c, tp.field_f, FullscreenStatusDialog.field_S, -107, ArchiveLoadTask.field_j);
           tp.field_f.backpatchShortLength(977272835, -var5_int + tp.field_f.position);
-          ak.a(-1, (byte) -48);
+          HighScoreTableRequest.flushGameConnectionOutput(-1, (byte) -48);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

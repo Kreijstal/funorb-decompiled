@@ -9,7 +9,7 @@ abstract class qc extends TileScoreTallyStep {
 
     final static void a(boolean param0, int param1) {
         if (RegistrationAgreementPane.field_E == null) {
-          dq.a(-32056, param0);
+          MarkedValueWidget.a(-32056, param0);
         } else {
           q.a(false);
         }

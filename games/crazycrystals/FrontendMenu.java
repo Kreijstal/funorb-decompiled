@@ -78,9 +78,9 @@ abstract class FrontendMenu {
         KeyboardInputHandler.a(-1);
         ub.b(0);
         IntrusiveNodeHashTable.a((byte) -127);
-        if (WeightedLruCache.b(0)) {
+        if (WeightedLruCache.hasReadyGameConnection(0)) {
           tp.field_f.writeCipheredByte(8, 1);
-          ak.a(0, (byte) -48);
+          HighScoreTableRequest.flushGameConnectionOutput(0, (byte) -48);
         }
         jj.a(4);
     }

@@ -70,7 +70,7 @@ final class ok implements WidgetRenderer {
           var6 = FirstCrystalCountStep.bitLength((-param1 + param4) * 3, (byte) 100);
           var7 = param1 * 3;
           var8 = var6 - 10;
-          go.a(-21587);
+          FriendlyFirePenalty.clearMeshDepthBucketCounts(-21587);
           if (0 < param0.field_s &&
             null != param0.field_o) {
             StandardContentDialog.n(48);

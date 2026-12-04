@@ -23,7 +23,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           return qi.field_a;
         }
         if (this.field_C > 0) {
-          return ba.field_j;
+          return BombClearingBonus.field_j;
         }
         return ScoreModifier.field_d;
     }
@@ -642,7 +642,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
 
     private final RgbSprite i(int param0) {
         if (this.field_x < 0) {
-          return vp.field_d;
+          return SecondaryIntrusiveHashTable.field_d;
         }
         if (this.field_x > 0) {
           return ProgressMessageDialog.field_eb;

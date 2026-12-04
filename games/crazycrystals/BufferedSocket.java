@@ -72,7 +72,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void a(ak param0, int param1, boolean param2) {
+    final static void a(HighScoreTableRequest param0, int param1, boolean param2) {
         CipherPacketBuffer var3 = tp.field_f;
         if (param2) {
           return;

@@ -103,7 +103,7 @@ final class LaserHubTile extends bo implements Cloneable {
           LaserHubTile.clearStaticReferences(83);
         }
         if (AccountCreationResultPanel.field_lb == null) {
-          AccountCreationResultPanel.field_lb = new DefaultTextWidgetRenderer(ba.field_i, 20, 0, 0, 0, 11579568, -1, 0, 0, ba.field_i.field_o, -1, 2147483647, true);
+          AccountCreationResultPanel.field_lb = new DefaultTextWidgetRenderer(BombClearingBonus.field_i, 20, 0, 0, 0, 11579568, -1, 0, 0, BombClearingBonus.field_i.field_o, -1, 2147483647, true);
         }
         return AccountCreationResultPanel.field_lb;
     }

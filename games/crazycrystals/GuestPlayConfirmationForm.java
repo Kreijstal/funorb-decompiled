@@ -14,7 +14,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         super(0, 0, 476, 225, (WidgetRenderer) null);
         this.field_E = new InteractiveWidget(LaserTraceCursor.field_d, (WidgetEventListener) null);
         this.field_B = new InteractiveWidget(ProfileDataRequest.field_i, (WidgetEventListener) null);
-        this.field_z = new InteractiveWidget(ip.field_b, (WidgetEventListener) null);
+        this.field_z = new InteractiveWidget(MarkedValueWidgetRenderer.field_b, (WidgetEventListener) null);
         ve var1 = new ve();
         this.field_E.field_i = (WidgetRenderer) ((Object) var1);
         this.field_B.field_i = (WidgetRenderer) ((Object) var1);

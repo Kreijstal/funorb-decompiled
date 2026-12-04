@@ -18,7 +18,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (!this.canSubmitDisplayName((byte) -32)) {
           return;
         }
-        ba.a((byte) -65, this.field_G.field_o);
+        BombClearingBonus.a((byte) -65, this.field_G.field_o);
         if (param0 != -25) {
           this.field_G = (ValidatedTextField) null;
         }
@@ -27,7 +27,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_G = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(ba.field_i, 0, 0, 0, 0, 16777215, -1, 3, 0, AsyncUrlDownload.field_h.field_o, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(BombClearingBonus.field_i, 0, 0, 0, 0, 16777215, -1, 3, 0, AsyncUrlDownload.field_h.field_o, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(gg.field_a, var1, (WidgetEventListener) null);
         this.field_B = new InteractiveWidget(hb.field_i, (WidgetEventListener) null);
         this.field_C = new InteractiveWidget(GameAppletShell.field_k, (WidgetEventListener) null);
@@ -279,7 +279,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static int a(int param0, int param1, ak param2, hp param3) {
+    final static int a(int param0, int param1, HighScoreTableRequest param2, hp param3) {
         int var6 = 0;
         int var7 = 0;
         int stackIn_7_0 = 0;

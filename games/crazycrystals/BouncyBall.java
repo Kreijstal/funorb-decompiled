@@ -91,7 +91,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         if (param0 != 26500) {
           field_F = (BitmapFont) null;
         }
-        return new AccountFormValue(BallRevealStep.c(61), SecondaryIntrusiveDeque.a((byte) -102));
+        return new AccountFormValue(BallRevealStep.c(61), SecondaryIntrusiveDeque.isAccountNameValidationPending((byte) -102));
     }
 
     private final void b(int param0, boolean param1, int param2, int param3, int param4, int param5) {
@@ -391,7 +391,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
 
     private final RgbSprite getBallSprite(byte param0) {
         if (this.field_G < 0) {
-          return vp.field_d;
+          return SecondaryIntrusiveHashTable.field_d;
         }
         if (this.field_G > 0) {
           return ProgressMessageDialog.field_eb;

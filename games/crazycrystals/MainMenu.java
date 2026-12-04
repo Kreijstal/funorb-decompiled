@@ -41,7 +41,7 @@ final class MainMenu extends FrontendMenu {
             }
             this.field_i = this.field_i + 1;
           }
-          this.field_m = (this.field_m + 1) % vp.field_i[0].length;
+          this.field_m = (this.field_m + 1) % SecondaryIntrusiveHashTable.field_i[0].length;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -78,8 +78,8 @@ final class MainMenu extends FrontendMenu {
             o.field_h.equals("top")) {
             var5 = -8 + this.field_q;
           }
-          vp.field_i[0][this.field_m].drawScaled(-46 + (kf.field_c + 20), var5, 42, 63);
-          vp.field_i[0][this.field_m].drawScaled(me.field_b + 20 + 4, var5, 42, 63);
+          SecondaryIntrusiveHashTable.field_i[0][this.field_m].drawScaled(-46 + (kf.field_c + 20), var5, 42, 63);
+          SecondaryIntrusiveHashTable.field_i[0][this.field_m].drawScaled(me.field_b + 20 + 4, var5, 42, 63);
           if (param1) {
             MainMenu.clearMainMenuSharedResources((byte) 114);
           }
@@ -395,7 +395,7 @@ final class MainMenu extends FrontendMenu {
           if (!param3) {
             this.drawMenuBackground(-68);
           }
-          ak.a((byte) 61, 9 + (param0.field_a + this.field_r), param0.field_d, param2, param1);
+          HighScoreTableRequest.drawVolumeTrack((byte) 61, 9 + (param0.field_a + this.field_r), param0.field_d, param2, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -607,8 +607,8 @@ final class MainMenu extends FrontendMenu {
           this.field_d[incrementValue$14] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, WeightedLruCache.field_d, 2));
           var2 += 26;
           var2 += 10;
-          var3 = go.field_l.stringWidth(EncodedNameLoginCredentials.field_m);
-          var4 = go.field_l.stringWidth(cc.field_b);
+          var3 = FriendlyFirePenalty.field_l.stringWidth(EncodedNameLoginCredentials.field_m);
+          var4 = FriendlyFirePenalty.field_l.stringWidth(cc.field_b);
           var5 = var3;
           if (var4 > var5) {
             var5 = var4;

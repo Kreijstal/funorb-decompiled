@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vp {
+final class SecondaryIntrusiveHashTable {
     static String field_g;
     static RgbSprite field_d;
     private long field_f;
@@ -12,7 +12,7 @@ final class vp {
     private DualLinkNode[] field_e;
     static int field_b;
 
-    final DualLinkNode b(int param0) {
+    final DualLinkNode findNextByKey(int param0) {
         DualLinkNode var3 = null;
         int var4 = CrazyCrystals.field_B;
         if (this.field_c == null) {
@@ -31,15 +31,15 @@ final class vp {
         if (param0 == 50) {
           return null;
         }
-        this.b(-23);
+        this.findNextByKey(-23);
         return null;
     }
 
-    final void a(DualLinkNode param0, long param1, byte param2) {
+    final void put(DualLinkNode param0, long param1, byte param2) {
         DualLinkNode var5 = null;
         try {
           if (param2 <= 33) {
-            this.a((DualLinkNode) null, 115L, (byte) -90);
+            this.put((DualLinkNode) null, 115L, (byte) -90);
           }
           if (null != param0.field_g) {
             param0.unlinkSecondary(1);
@@ -55,7 +55,7 @@ final class vp {
         }
     }
 
-    final DualLinkNode a(long param0, boolean param1) {
+    final DualLinkNode findFirstByKey(long param0, boolean param1) {
         DualLinkNode var5 = null;
         int var6 = CrazyCrystals.field_B;
         this.field_f = param0;
@@ -86,7 +86,7 @@ final class vp {
         }
     }
 
-    final static void a(int param0) {
+    final static void resetFrameTimingHistory(int param0) {
         int var1_int = 0;
         int var2 = CrazyCrystals.field_B;
         int var1_intLifetime1;
@@ -107,7 +107,7 @@ final class vp {
         }
     }
 
-    vp(int param0) {
+    SecondaryIntrusiveHashTable(int param0) {
         int var2 = 0;
         DualLinkNode dupTemp$0 = null;
         DualLinkNode var3 = null;

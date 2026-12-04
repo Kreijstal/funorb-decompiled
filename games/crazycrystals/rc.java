@@ -14,13 +14,13 @@ final class rc {
         return BoundedRandomAccessFile.field_c;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void recordAchievementUnlock(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if ((StyledWidgetRenderer.field_s & 1 << param5) != 0) {
           return;
         }
-        ca var7 = new ca(param5, param3, param1, param2, param4, param6);
+        AchievementSubmission var7 = new AchievementSubmission(param5, param3, param1, param2, param4, param6);
         if (!rc.a(-126)) {
-          LoginMethodToken.a(var7, 4, 0);
+          LoginMethodToken.submitAchievement(var7, 4, 0);
         } else {
           so.field_h.addLast(0, var7);
         }

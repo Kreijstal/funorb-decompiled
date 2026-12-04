@@ -85,7 +85,7 @@ final class GuestAccountMenu extends FrontendMenu {
           return;
         }
         if (this.field_n) {
-          go.field_l.drawCentred(PcmOutputWorker.field_a, 320, this.field_v - 5, 16777215, -1);
+          FriendlyFirePenalty.field_l.drawCentred(PcmOutputWorker.field_a, 320, this.field_v - 5, 16777215, -1);
         }
         var5 = this.field_o;
         var6 = StyledWidgetRenderer.field_s;
@@ -144,12 +144,12 @@ final class GuestAccountMenu extends FrontendMenu {
         if (0 > var5) {
           if (!this.field_n ||
             0 != var6) {
-            go.field_l.drawCentred(StickyBall.field_A, 320, -5 + this.field_h, 8438015, -1);
+            FriendlyFirePenalty.field_l.drawCentred(StickyBall.field_A, 320, -5 + this.field_h, 8438015, -1);
           }
         } else {
           stackIn_63_0 = ((var6 & 1 << var5) == 0) ? 0 : 1;
           var10Lifetime1 = stackIn_63_0;
-          go.field_l.drawCentred(MouseWheelInput.field_e[var5], 320, -5 + this.field_h, 16760896, -1);
+          FriendlyFirePenalty.field_l.drawCentred(MouseWheelInput.field_e[var5], 320, -5 + this.field_h, 16760896, -1);
           var11Lifetime1 = MirrorTile.field_q;
           if (mo.field_l <= 0 &&
             (1 << var5 & 769) == 0) {
@@ -173,10 +173,10 @@ final class GuestAccountMenu extends FrontendMenu {
             stackIn_77_0 = an.field_o[var5];
           }
           var13 = stackIn_77_0;
-          var14 = 1 + go.field_l.lineCount(var13, 191);
+          var14 = 1 + FriendlyFirePenalty.field_l.lineCount(var13, 191);
           var9Lifetime1Lifetime1 = -(var14 * 20 / 2) + (15 + this.field_h) + 64;
-          var9Lifetime1Lifetime1 = var9Lifetime1Lifetime1 + 20 * go.field_l.drawParagraph(var13, 50, -go.field_l.field_o + var9Lifetime1Lifetime1, 191, 1000, 8438015, -1, 2, 0, 20);
-          stackIn_79_0 = go.field_l;
+          var9Lifetime1Lifetime1 = var9Lifetime1Lifetime1 + 20 * FriendlyFirePenalty.field_l.drawParagraph(var13, 50, -FriendlyFirePenalty.field_l.field_o + var9Lifetime1Lifetime1, 191, 1000, 8438015, -1, 2, 0, 20);
+          stackIn_79_0 = FriendlyFirePenalty.field_l;
           if (var10Lifetime1 == 0) {
             stackIn_80_1 = fl.field_l;
           } else {
@@ -190,28 +190,28 @@ final class GuestAccountMenu extends FrontendMenu {
             stackIn_83_4 = 16728064;
           }
           ((BinaryBitmapFont) (Object) stackIn_79_0).drawRightAligned(stackIn_80_1, stackIn_82_2, stackIn_82_3, stackIn_83_4, -1);
-          go.field_l.drawRightAligned(GzipDecompressor.field_d, 510, -5 + (64 + this.field_h), 8438015, -1);
-          stackIn_85_0 = go.field_l;
+          FriendlyFirePenalty.field_l.drawRightAligned(GzipDecompressor.field_d, 510, -5 + (64 + this.field_h), 8438015, -1);
+          stackIn_85_0 = FriendlyFirePenalty.field_l;
           if (var12 == 0) {
             stackIn_86_1 = Integer.toString(IntrusiveDequeIterator.field_a[var5]);
           } else {
             stackIn_86_1 = "?";
           }
           ((BinaryBitmapFont) (Object) stackIn_85_0).drawString(stackIn_86_1, 510, -5 + (64 + this.field_h), 16760896, -1);
-          go.field_l.drawRightAligned(lc.field_b, 510, this.field_h + 64 + 15, 8438015, -1);
+          FriendlyFirePenalty.field_l.drawRightAligned(lc.field_b, 510, this.field_h + 64 + 15, 8438015, -1);
           if (var12 == 0) {
             for (var15 = 0; var15 < FirstCrystalCountStep.field_l[var5]; var15++) {
               ne.field_i.draw(5 * var15 + 510, this.field_h + 64);
             }
           } else {
-            go.field_l.drawString("?", 510, 15 + this.field_h + 64, 16760896, -1);
+            FriendlyFirePenalty.field_l.drawString("?", 510, 15 + this.field_h + 64, 16760896, -1);
           }
         }
         if ((var6 & 4096) != 0) {
           an.field_q.drawCentred(pp.field_i, 320, this.field_j, 8438015, -1);
         }
         if (rc.a(param0 - 110)) {
-          go.field_l.drawCentred(el.field_f, 320, this.field_e, 16760896, -1);
+          FriendlyFirePenalty.field_l.drawCentred(el.field_f, 320, this.field_e, 16760896, -1);
         }
         for (var10Lifetime2 = 0; var10Lifetime2 < this.field_d.length; var10Lifetime2++) {
           if (null != this.field_d[var10Lifetime2]) {

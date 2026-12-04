@@ -132,11 +132,11 @@ final class ll {
               EmailLoginCredentials.field_i = ConfirmedEmailAvailabilityValidator.field_l;
               td.field_c = ce.b((byte) -125);
               if (null != td.field_c) {
-                ca.field_j = -60;
+                AchievementSubmission.field_j = -60;
                 Spider.i(22075);
               } else {
                 td.field_c = EmailLoginCredentials.field_i;
-                ca.field_j = -60;
+                AchievementSubmission.field_j = -60;
                 Spider.i(22075);
               }
             }

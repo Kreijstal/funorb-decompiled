@@ -247,7 +247,7 @@ final class tn extends TileOverlay {
           qp.a((byte) 102);
           hp.field_s = 11;
         } else {
-          if (!ca.a((byte) 72)) {
+          if (!AchievementSubmission.a((byte) 72)) {
             qp.a((byte) 102);
             hp.field_s = 11;
           }

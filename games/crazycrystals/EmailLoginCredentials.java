@@ -82,19 +82,19 @@ final class EmailLoginCredentials extends LoginCredentials {
 
     final static void a(byte param0) {
         int var2 = 0;
-        ca var3 = null;
+        AchievementSubmission var3 = null;
         RuntimeException decompiledCaughtException = null;
         LevelProgressUpdate var1 = null;
         RuntimeException var1_ref = null;
         var2 = CrazyCrystals.field_B;
         try {
           if (lo.field_b != null) {
-            ba.a(3, 43, lo.field_b);
+            BombClearingBonus.a(3, 43, lo.field_b);
           }
           while (true) {
-            var3 = (ca) (so.field_h.removeFirst(0));
+            var3 = (AchievementSubmission) (so.field_h.removeFirst(0));
             if (var3 != null) {
-              LoginMethodToken.a(var3, 4, 0);
+              LoginMethodToken.submitAchievement(var3, 4, 0);
               continue;
             }
             break;

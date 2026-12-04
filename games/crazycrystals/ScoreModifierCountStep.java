@@ -23,7 +23,7 @@ final class ScoreModifierCountStep extends hk {
         return (ScoreTallyStep) null;
     }
 
-    final static boolean a(int param0, int param1, int param2, ResourceArchive param3) {
+    final static boolean loadPlayerAnimationSpriteBatch(int param0, int param1, int param2, ResourceArchive param3) {
         RgbSprite[] array$0 = null;
         RuntimeException stackIn_32_0 = null;
         StringBuilder stackIn_32_1 = null;

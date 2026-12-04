@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ip implements WidgetRenderer {
+final class MarkedValueWidgetRenderer implements WidgetRenderer {
     static String field_b;
     private int field_c;
     private int field_a;
@@ -32,15 +32,15 @@ final class ip implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var11 = 0;
-        dq var12 = null;
+        MarkedValueWidget var12 = null;
         var11 = CrazyCrystals.field_B;
         try {
-          if (!(param3 instanceof dq)) {
+          if (!(param3 instanceof MarkedValueWidget)) {
             stackIn_4_0 = null;
           } else {
             stackIn_4_0 = (UiWidget) (param3);
           }
-          var12 = (dq) (stackIn_4_0);
+          var12 = (MarkedValueWidget) (stackIn_4_0);
           if (param1) {
             return;
           }
@@ -51,8 +51,8 @@ final class ip implements WidgetRenderer {
           var8 = param2 - (-param3.field_r - var12.field_E);
           var9 = param0 + (param3.field_j + var12.field_J);
           SoftwareRasterizer.drawLine(var8, var9, var7 + var8, var9, this.field_a);
-          for (var10 = var12.e((byte) -49) - 1; var10 >= 0; var10--) {
-            SoftwareRasterizer.fillCircle(var12.a(var10, 6) * var7 / var12.h(-1) + var8, var9, this.field_c, this.field_d);
+          for (var10 = var12.getMarkerCount((byte) -49) - 1; var10 >= 0; var10--) {
+            SoftwareRasterizer.fillCircle(var12.getMarkerValue(var10, 6) * var7 / var12.getScaleRange(-1) + var8, var9, this.field_c, this.field_d);
           }
           if (this.field_f == null) {
             return;
@@ -90,7 +90,7 @@ final class ip implements WidgetRenderer {
         }
     }
 
-    ip(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    MarkedValueWidgetRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           this.field_a = param3;
           this.field_g = param4;

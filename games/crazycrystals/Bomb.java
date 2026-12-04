@@ -393,7 +393,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
                                 {
                                 }
                                 {
-                                    var5 = this.field_l.applyBombBlast((PuzzleTile) (this), param0, param1, param2, ba.field_g, (byte) -87).applyBombBlast((PuzzleTile) (this), param0, param1, param2, ModelMesh.field_i, (byte) -87);
+                                    var5 = this.field_l.applyBombBlast((PuzzleTile) (this), param0, param1, param2, BombClearingBonus.field_g, (byte) -87).applyBombBlast((PuzzleTile) (this), param0, param1, param2, ModelMesh.field_i, (byte) -87);
                                     var6 = 1;
                                     statePc = 16;
                                     continue scanLoop1;
@@ -480,7 +480,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
                                                 stackIn_23_4 = stackIn_21_4;
                                                 stackIn_23_5 = stackIn_21_5;
                                                 stackIn_23_6 = stackIn_21_6;
-                                                stackIn_23_7 = ba.field_g;
+                                                stackIn_23_7 = BombClearingBonus.field_g;
                                                 statePc = 23;
                                                 continue scanLoop1;
                                             }
@@ -638,7 +638,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
                                                 stackIn_33_4 = stackIn_31_4;
                                                 stackIn_33_5 = stackIn_31_5;
                                                 stackIn_33_6 = stackIn_31_6;
-                                                stackIn_33_7 = ba.field_g;
+                                                stackIn_33_7 = BombClearingBonus.field_g;
                                                 statePc = 33;
                                                 continue scanLoop1;
                                             }

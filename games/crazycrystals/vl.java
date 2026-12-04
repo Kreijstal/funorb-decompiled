@@ -3,7 +3,7 @@
  */
 final class vl {
     static int field_a;
-    static vp field_d;
+    static SecondaryIntrusiveHashTable field_d;
     static String field_b;
     static String field_e;
     static SpatialSoundEffect field_f;
@@ -24,7 +24,7 @@ final class vl {
         field_b = null;
     }
 
-    final static String a(String param0, int param1, int param2, String param3, ResourceArchive param4) {
+    final static String formatArchiveGroupProgressById(String param0, int param1, int param2, String param3, ResourceArchive param4) {
         RuntimeException var5 = null;
         String stackIn_4_0 = null;
         String stackIn_6_0 = null;

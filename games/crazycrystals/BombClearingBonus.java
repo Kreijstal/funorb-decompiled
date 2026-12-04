@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ba extends ScoreModifier {
+final class BombClearingBonus extends ScoreModifier {
     static RgbSprite field_j;
     static String field_l;
     static BitmapFont field_i;
@@ -114,7 +114,7 @@ final class ba extends ScoreModifier {
           field_j = null;
           return;
         }
-        ba.c((byte) -100);
+        BombClearingBonus.c((byte) -100);
         field_h = null;
         field_k = null;
         field_j = null;
@@ -132,7 +132,7 @@ final class ba extends ScoreModifier {
         }
     }
 
-    ba(String param0, int param1, int param2, int param3) {
+    BombClearingBonus(String param0, int param1, int param2, int param3) {
         super(param0, param1, param2, param3);
     }
 

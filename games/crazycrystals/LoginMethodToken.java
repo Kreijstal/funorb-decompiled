@@ -10,10 +10,10 @@ final class LoginMethodToken {
     static int field_f;
     static boolean field_d;
 
-    final static void a(ca param0, int param1, int param2) {
+    final static void submitAchievement(AchievementSubmission param0, int param1, int param2) {
         try {
           FullscreenStatusDialog.field_Q.addLast(param2, param0);
-          NameSuggestionsPanel.a(param1, (byte) -94, param0);
+          NameSuggestionsPanel.writeAchievementSubmission(param1, (byte) -94, param0);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "mb.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

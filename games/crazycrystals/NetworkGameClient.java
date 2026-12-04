@@ -83,7 +83,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                                 return;
                               }
                               if (var2 == 18) {
-                                go.b(480);
+                                FriendlyFirePenalty.b(480);
                                 return;
                               }
                               wp.a((Throwable) null, "MGS1: " + IntrusiveNodeHashTable.a(-1815), 21862);
@@ -176,7 +176,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   rg.a(MainMenu.field_j, var5_intLifetime2, -257);
                   MainMenu.field_j = null;
                 } else {
-                  IndexedSpriteState.field_h = go.field_h;
+                  IndexedSpriteState.field_h = FriendlyFirePenalty.field_h;
                   MouseInputHandler.a((byte) 63);
                   BoundedRandomAccessFile.field_c = false;
                   hp.field_s = 10;
@@ -598,7 +598,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               if (SecondaryNodeDeque.field_e.tryLoadGroupByName(-20402, "")) {
                 ByteStorage.loadSharedInterfaceText(SecondaryNodeDeque.field_e, param1 ^ -15041);
                 SecondaryNodeDeque.field_e = null;
-                vp.a(106);
+                SecondaryIntrusiveHashTable.resetFrameTimingHistory(106);
               }
             }
           }
@@ -624,7 +624,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             hf.a(4);
           }
           if (SpatialSoundEffect.field_e == null) {
-            SpatialSoundEffect.field_e = ba.getSharedPcmMixer(-29513);
+            SpatialSoundEffect.field_e = BombClearingBonus.getSharedPcmMixer(-29513);
             TextLayout.field_a = SafeTile.c((byte) 112);
           }
           SpatialSoundEffect.initializeStartupLogoAnimation(SpatialSoundEffect.field_e, 0, FullscreenFocusCanvas.field_a, TextLayout.field_a);
@@ -632,7 +632,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           FullscreenFocusCanvas.field_a = null;
           ok.field_c = null;
           MembershipBenefitsMenu.a((java.applet.Applet) (this), (byte) 126);
-          vp.a(param1 ^ 15078);
+          SecondaryIntrusiveHashTable.resetFrameTimingHistory(param1 ^ 15078);
           FirstCrystalCountStep.field_j = 10;
         }
         if (param1 != 15000) {
@@ -641,15 +641,15 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (FirstCrystalCountStep.field_j == 10) {
           if (0 != SecondCrystalRevealStep.field_g) {
-            ak.field_f = Spider.openDiscardingResourceArchive(MenuControl.field_e, param1 - 15113);
+            HighScoreTableRequest.field_f = Spider.openDiscardingResourceArchive(MenuControl.field_e, param1 - 15113);
           }
           FirstCrystalCountStep.field_j = 11;
         }
         boolean decompiledFrameRemainder0 = true;
         if (FirstCrystalCountStep.field_j == 11) {
-          if (null != ak.field_f && (!ak.field_f.ensureIndexLoaded((byte) 102) ||
-            !ak.field_f.tryLoadAllGroups(false))) {
-            td.a(0.0f, fl.a(127, ModelMesh.field_h, ak.field_f, ge.field_a), false);
+          if (null != HighScoreTableRequest.field_f && (!HighScoreTableRequest.field_f.ensureIndexLoaded((byte) 102) ||
+            !HighScoreTableRequest.field_f.tryLoadAllGroups(false))) {
+            td.a(0.0f, fl.formatArchiveLoadingStatus(127, ModelMesh.field_h, HighScoreTableRequest.field_f, ge.field_a), false);
             decompiledFrameRemainder0 = false;
           }
           else {

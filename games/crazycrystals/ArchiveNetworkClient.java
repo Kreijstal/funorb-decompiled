@@ -25,7 +25,7 @@ abstract class ArchiveNetworkClient {
         if (param0 != 20) {
           return -98;
         }
-        return this.field_k.c(0) + this.field_a.c(param0 ^ 20);
+        return this.field_k.countWithOffset(0) + this.field_a.countWithOffset(param0 ^ 20);
     }
 
     public static void resetStaticState(int param0) {
@@ -49,11 +49,11 @@ abstract class ArchiveNetworkClient {
 
     final int getPriorityRequestCount(int param0) {
         if (param0 == 20) {
-          return this.field_m.c(param0 - 20) + this.field_f.c(0);
+          return this.field_m.countWithOffset(param0 - 20) + this.field_f.countWithOffset(0);
         }
         Object var3 = (Object) null;
         this.attachSocket(true, (Object) null, false);
-        return this.field_m.c(param0 - 20) + this.field_f.c(0);
+        return this.field_m.countWithOffset(param0 - 20) + this.field_f.countWithOffset(0);
     }
 
     final NetworkArchiveRequest enqueueRequest(boolean param0, int param1, int param2, int param3, byte param4) {
@@ -78,12 +78,12 @@ abstract class ArchiveNetworkClient {
             if (20 <= this.getPriorityRequestCount(param1 ^ 18283)) {
               throw new RuntimeException();
             }
-            this.field_m.a((byte) 110, var8);
+            this.field_m.addLast((byte) 110, var8);
           } else {
             if (this.getPrefetchRequestCount(20) >= 20) {
               throw new RuntimeException();
             }
-            this.field_k.a((byte) 100, var8);
+            this.field_k.addLast((byte) 100, var8);
           }
           return var8;
         }
@@ -100,12 +100,12 @@ abstract class ArchiveNetworkClient {
           if (20 <= this.getPriorityRequestCount(param1 ^ 18283)) {
             throw new RuntimeException();
           }
-          this.field_m.a((byte) 110, var8Lifetime1);
+          this.field_m.addLast((byte) 110, var8Lifetime1);
         } else {
           if (this.getPrefetchRequestCount(20) >= 20) {
             throw new RuntimeException();
           }
-          this.field_k.a((byte) 100, var8Lifetime1);
+          this.field_k.addLast((byte) 100, var8Lifetime1);
         }
         return var8Lifetime1;
     }

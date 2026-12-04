@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dq extends InteractiveWidget {
+final class MarkedValueWidget extends InteractiveWidget {
     static String field_C;
     static String field_H;
     static String field_F;
@@ -14,7 +14,7 @@ final class dq extends InteractiveWidget {
     final static void a(int param0, boolean param1) {
         int var3 = CrazyCrystals.field_B;
         if (param0 != -32056) {
-          dq.a(-128, true);
+          MarkedValueWidget.a(-128, true);
           if (mo.field_l <= 0) {
             if (!rc.a(param0 ^ 32034)) {
               TextFieldValidator.a((byte) -64, param1, 1);
@@ -63,16 +63,16 @@ final class dq extends InteractiveWidget {
         field_C = null;
     }
 
-    final static void a(int param0) {
+    final static void drawGameBoardWithOverlay(int param0) {
         DraggableWidgetContainer.a(true, IntrusiveDequeIterator.field_d, 480, 480, EmailLoginCredentials.field_i[1], 0, EmailLoginCredentials.field_i[2], 0, (byte) -32, EmailLoginCredentials.field_i[0]);
         if (param0 != -26477) {
           byte[] var2 = (byte[]) null;
-          dq.createDecodedCoverageFont(44, (byte[]) null);
+          MarkedValueWidget.createDecodedCoverageFont(44, (byte[]) null);
           if (ModalDialog.field_D != null) {
             ModalDialog.field_D.drawResultScene(-1771219320);
             return;
           }
-          if (go.field_i) {
+          if (FriendlyFirePenalty.field_i) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, 480, 480, 0, 192);
             return;
           }
@@ -82,13 +82,13 @@ final class dq extends InteractiveWidget {
           ModalDialog.field_D.drawResultScene(-1771219320);
           return;
         }
-        if (!go.field_i) {
+        if (!FriendlyFirePenalty.field_i) {
           return;
         }
         SoftwareRasterizer.fillRectangleAlpha(0, 0, 480, 480, 0, 192);
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean containsTextOrReverseIgnoringUnderscores(String param0, int param1, String param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
@@ -126,7 +126,7 @@ final class dq extends InteractiveWidget {
         }
     }
 
-    final int e(byte param0) {
+    final int getMarkerCount(byte param0) {
         if (param0 != -49) {
           return 23;
         }
@@ -150,7 +150,7 @@ final class dq extends InteractiveWidget {
           var2 = new CoverageBitmapFont(param1, uo.field_k, MouseWheelInput.field_a, uo.field_l, je.field_c, BouncyBall.field_z, ui.field_c);
           ok.a(2188450);
           if (param0 != -18289) {
-            dq.clearStaticReferences((byte) -96);
+            MarkedValueWidget.clearStaticReferences((byte) -96);
           }
           stackIn_6_0 = var2;
           return stackIn_6_0;
@@ -168,7 +168,7 @@ final class dq extends InteractiveWidget {
         }
     }
 
-    final int a(int param0, int param1) {
+    final int getMarkerValue(int param0, int param1) {
         if (param0 < 0) {
           return -1;
         }
@@ -200,7 +200,7 @@ final class dq extends InteractiveWidget {
           if (!super.pointerPressed(param0, param1, param2, param3, param4, param5, param6)) {
             if (param3) {
               var15 = (byte[]) null;
-              dq.createDecodedCoverageFont(116, (byte[]) null);
+              MarkedValueWidget.createDecodedCoverageFont(116, (byte[]) null);
             }
             return false;
           }
@@ -255,13 +255,13 @@ final class dq extends InteractiveWidget {
         }
     }
 
-    private dq() throws Throwable {
+    private MarkedValueWidget() throws Throwable {
         throw new Error();
     }
 
-    final int h(int param0) {
+    final int getScaleRange(int param0) {
         if (param0 != -1) {
-          this.h(-4);
+          this.getScaleRange(-4);
           return this.field_I;
         }
         return this.field_I;

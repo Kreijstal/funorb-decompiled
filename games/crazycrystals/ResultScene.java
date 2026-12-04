@@ -35,7 +35,7 @@ abstract class ResultScene {
                 Bzip2State.field_u = stackIn_14_0;
                 ScoreTallyRevealPhase.field_k = cf.field_a;
                 EmailFormatValidator.a(SpriteGeometry.field_r, GuestAccountMenu.field_f, 12, (PacketBuffer) ((Object) tp.field_f), ProgressDialog.field_T);
-                ak.a(-1, (byte) -48);
+                HighScoreTableRequest.flushGameConnectionOutput(-1, (byte) -48);
                 decompiledRegionSelector0 = false;
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;

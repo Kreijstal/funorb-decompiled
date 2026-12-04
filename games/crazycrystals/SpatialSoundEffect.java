@@ -247,11 +247,11 @@ final class SpatialSoundEffect {
     final static void initializeStartupLogoAnimation(PcmStreamMixer param0, int param1, ResourceArchive param2, int param3) {
         try {
           lc.field_a = param3 * sm.d((byte) -104) / 1000;
-          nl.a(param2, 640);
+          nl.predecodeStartupLogoSound(param2, 640);
           ArchiveProvider.a(param2, (byte) 65);
           HoleTile.loadFinalFrameLayers((byte) -67, param2);
           fh.a(true);
-          on.a(-85);
+          on.buildStartupLogoGlowSprite(-85);
           sn.field_c = param1 - lc.field_a;
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "am.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');

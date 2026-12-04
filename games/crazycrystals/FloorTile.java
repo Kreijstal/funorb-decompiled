@@ -20,13 +20,13 @@ final class FloorTile extends PuzzleTile implements Cloneable {
         if (4 <= this.field_o) {
           return;
         }
-        int var3 = vp.field_a[1 + this.field_o] - vp.field_a[this.field_o];
+        int var3 = SecondaryIntrusiveHashTable.field_a[1 + this.field_o] - SecondaryIntrusiveHashTable.field_a[this.field_o];
         int var4 = (int)(3.0 * ((double)var3 * Math.random()));
         if (var4 < 0) {
           return;
         }
         if (var4 < var3) {
-          this.field_i = vp.field_a[this.field_o] + var4;
+          this.field_i = SecondaryIntrusiveHashTable.field_a[this.field_o] + var4;
           return;
         }
     }

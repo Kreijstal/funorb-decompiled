@@ -82,12 +82,12 @@ final class pe extends IntrusiveNode {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               TextLayout.readPackedScoreRow(-31416, var14);
               if (var6_intLifetime1 != 0) {
-                ca.a(SpriteGeometry.field_q, PasswordValidator.field_q, DialogMessagePane.field_I, var6_intLifetime1, true, of.field_D);
+                AchievementSubmission.appendRankingEntry(SpriteGeometry.field_q, PasswordValidator.field_q, DialogMessagePane.field_I, var6_intLifetime1, true, of.field_D);
               } else {
-                ca.a(SpriteGeometry.field_q, PasswordValidator.field_q, DialogMessagePane.field_I, var6_intLifetime1, true, of.field_D);
+                AchievementSubmission.appendRankingEntry(SpriteGeometry.field_q, PasswordValidator.field_q, DialogMessagePane.field_I, var6_intLifetime1, true, of.field_D);
               }
             }
-            go.a(var5, 240);
+            FriendlyFirePenalty.sortAndLimitRankingRows(var5, 240);
             var6 = new String[2][var5];
             var18 = new int[2][var5 * 4];
             var8 = SecondaryNodeDeque.field_c;

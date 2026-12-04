@@ -16,7 +16,7 @@ final class le extends ScoreModifier {
         int var8 = 0;
         int[] var9 = null;
         int[] var10 = null;
-        ca var11 = null;
+        AchievementSubmission var11 = null;
         CipherPacketBuffer var12 = null;
         ProfileDataRequest var13 = null;
         int[] var14 = null;
@@ -53,7 +53,7 @@ final class le extends ScoreModifier {
             return;
           }
           if (var2 == 1) {
-            var11 = (ca) (FullscreenStatusDialog.field_Q.beginForward(param0 ^ 18166));
+            var11 = (AchievementSubmission) (FullscreenStatusDialog.field_Q.beginForward(param0 ^ 18166));
             if (var11 == null) {
               jj.a(4);
               return;

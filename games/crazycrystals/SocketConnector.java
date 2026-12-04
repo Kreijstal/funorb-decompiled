@@ -334,7 +334,7 @@ abstract class SocketConnector {
           }
           var2Lifetime4 = LevelProgressUpdate.loadRootArchiveFile("keycode_p1right", 1);
           if (var2Lifetime4 != null) {
-            vp.field_b = 255 & var2Lifetime4[0];
+            SecondaryIntrusiveHashTable.field_b = 255 & var2Lifetime4[0];
           }
           var2Lifetime5 = LevelProgressUpdate.loadRootArchiveFile("keycode_p1up", 1);
           if (null != var2Lifetime5) {
@@ -1085,7 +1085,7 @@ abstract class SocketConnector {
           }
           var2Lifetime191 = LevelProgressUpdate.loadRootArchiveFile("earth_name", 1);
           if (null != var2Lifetime191) {
-            dq.field_H = EncodedNameLoginCredentials.a((byte) -91, var2Lifetime191);
+            MarkedValueWidget.field_H = EncodedNameLoginCredentials.a((byte) -91, var2Lifetime191);
           }
           var2Lifetime192 = LevelProgressUpdate.loadRootArchiveFile("earth_information", 1);
           if (null != var2Lifetime192) {
@@ -1129,7 +1129,7 @@ abstract class SocketConnector {
           }
           var2Lifetime202 = LevelProgressUpdate.loadRootArchiveFile("log_name", 1);
           if (null != var2Lifetime202) {
-            dq.field_F = EncodedNameLoginCredentials.a((byte) -116, var2Lifetime202);
+            MarkedValueWidget.field_F = EncodedNameLoginCredentials.a((byte) -116, var2Lifetime202);
           }
           var2Lifetime203 = LevelProgressUpdate.loadRootArchiveFile("log_information", 1);
           if (var2Lifetime203 != null) {
@@ -1325,7 +1325,7 @@ abstract class SocketConnector {
           }
           var2Lifetime251 = LevelProgressUpdate.loadRootArchiveFile("tutorial_3_1", 1);
           if (null != var2Lifetime251) {
-            vp.field_g = EncodedNameLoginCredentials.a((byte) -119, var2Lifetime251);
+            SecondaryIntrusiveHashTable.field_g = EncodedNameLoginCredentials.a((byte) -119, var2Lifetime251);
           }
           var2Lifetime252 = LevelProgressUpdate.loadRootArchiveFile("tutorial_3_5", 1);
           if (var2Lifetime252 != null) {

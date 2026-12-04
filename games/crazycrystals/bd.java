@@ -30,7 +30,7 @@ class bd extends DualLinkNode {
               if (param0 != 35) {
                 return;
               }
-              go.field_i = true;
+              FriendlyFirePenalty.field_i = true;
               uo.field_o = uo.field_o - 1;
               return;
             }
@@ -50,7 +50,7 @@ class bd extends DualLinkNode {
         if (param0 != 35) {
           return;
         }
-        go.field_i = true;
+        FriendlyFirePenalty.field_i = true;
         uo.field_o = uo.field_o - 1;
     }
 

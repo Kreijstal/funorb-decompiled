@@ -233,10 +233,10 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               param3 = new java.awt.Color(140, 17, 17);
             }
             try {
-              if (null == ba.field_h) {
-                ba.field_h = DialogMessagePane.field_D.createImage(304, 34);
+              if (null == BombClearingBonus.field_h) {
+                BombClearingBonus.field_h = DialogMessagePane.field_D.createImage(304, 34);
               }
-              var10 = ba.field_h.getGraphics();
+              var10 = BombClearingBonus.field_h.getGraphics();
               var10.setColor(param3);
               var10.drawRect(0, 0, 303, 33);
               var10.fillRect(2, 2, 3 * param2, 30);
@@ -246,7 +246,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               var10.setFont(KeyRevealStep.field_i);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param0, (304 - param0.length() * 6) / 2, 22);
-              var9.drawImage(ba.field_h, SocketArchiveNetworkClient.field_r / 2 - 152, -18 + AccountFormValue.field_f / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(BombClearingBonus.field_h, SocketArchiveNetworkClient.field_r / 2 - 152, -18 + AccountFormValue.field_f / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               exception = (Exception) (Object) decompiledCaughtException;

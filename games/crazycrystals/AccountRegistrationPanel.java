@@ -71,8 +71,8 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_G = new InteractiveWidget(ok.field_i, (WidgetEventListener) null);
         this.field_E = new InteractiveWidget(ProfileDataRequest.field_i, (WidgetEventListener) null);
         this.field_N.field_t = BallRevealStep.field_k;
-        this.field_A.field_t = go.field_g;
-        this.field_K.field_t = dq.field_C;
+        this.field_A.field_t = FriendlyFirePenalty.field_g;
+        this.field_K.field_t = MarkedValueWidget.field_C;
         this.field_M.field_t = LevelProgressUpdate.field_l;
         this.field_I.field_t = SecondCrystalCountStep.field_j;
         this.field_z.field_t = tf.field_a;
@@ -103,7 +103,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(ArchiveSourceManager.field_f, var3, this.field_I, true, AccountServiceResult.field_c, 170) + 5);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(fh.field_g, var3, this.field_N, true, TextLayout.field_c, 170));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(170, -81, ui.field_b, var3, this.field_z);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_g, 25, this.field_F, true, -120 + this.field_g, 5, ba.field_i, 11579568, Bzip2State.field_j);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_g, 25, this.field_F, true, -120 + this.field_g, 5, BombClearingBonus.field_i, 11579568, Bzip2State.field_j);
         this.addChild(var4, -123);
         var3 = var3 + var4.field_f;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(AsyncUrlDownload.field_h, 0, 0, 0, 0, 16777215, -1, 0, 0, AsyncUrlDownload.field_h.field_o, -1, 2147483647, true);
@@ -412,7 +412,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         try {
           var6_int = -47 / ((param0 - 83) / 36);
           if (this.field_E == param4) {
-            ba.c((byte) 93);
+            BombClearingBonus.c((byte) 93);
             return;
           }
           if (this.field_G != param4) {

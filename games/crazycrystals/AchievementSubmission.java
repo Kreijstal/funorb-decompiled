@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ca extends IntrusiveNode {
+final class AchievementSubmission extends IntrusiveNode {
     int field_l;
     int field_f;
     static String field_g;
@@ -43,7 +43,7 @@ final class ca extends IntrusiveNode {
         field_g = null;
     }
 
-    final static void a(byte param0, int param1, int param2, int param3, int param4) {
+    final static void drawVerticalGradientBorder(byte param0, int param1, int param2, int param3, int param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -87,7 +87,7 @@ final class ca extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, boolean param4, int param5) {
+    final static void appendRankingEntry(int param0, int param1, int param2, int param3, boolean param4, int param5) {
         int stackIn_5_0 = 0;
         int stackIn_18_0 = 0;
         int stackIn_32_0 = 0;
@@ -120,7 +120,7 @@ final class ca extends IntrusiveNode {
             if (param4) {
               return;
             }
-            ca.a((byte) 11, -117, 22, 53, 16);
+            AchievementSubmission.drawVerticalGradientBorder((byte) 11, -117, 22, 53, 16);
             return;
           }
           em.field_i = param2;
@@ -172,10 +172,10 @@ final class ca extends IntrusiveNode {
         if (param4) {
           return;
         }
-        ca.a((byte) 11, -117, 22, 53, 16);
+        AchievementSubmission.drawVerticalGradientBorder((byte) 11, -117, 22, 53, 16);
     }
 
-    ca(int param0, int param1, int param2, int param3, int param4, int param5) {
+    AchievementSubmission(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_n = param2;
         this.field_i = param0;
         this.field_f = param4;

@@ -68,7 +68,7 @@ abstract class rl extends TileScoreTallyStep {
           PauseMenu.field_i.field_f = 14;
           PauseMenu.field_i.field_d = 0;
           PauseMenu.field_i.field_h = 2763306;
-          PauseMenu.field_i.field_m = ba.field_i;
+          PauseMenu.field_i.field_m = BombClearingBonus.field_i;
           if (param0 == -9918) {
             return PauseMenu.field_i;
           }

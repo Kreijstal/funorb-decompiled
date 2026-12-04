@@ -91,11 +91,11 @@ final class NameAvailabilityCheck {
           PauseMenu.field_f = ArchiveRequest.loadNamedRgbSprite("jagex_logo_grey", param2, 10, "commonui");
           ValidationStatusIcon.field_B = FullscreenNoticeType.loadNamedRgbSprites(-1, "button", "commonui", param2);
           ao.field_b = LevelProgressUpdate.loadNamedSpriteSet("validation", "commonui", param2, false);
-          ba.field_i = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo12", 17153));
+          BombClearingBonus.field_i = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo12", 17153));
           AsyncUrlDownload.field_h = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo14", 17153));
           mo.field_m = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo14bold", 17153));
           var17 = new RgbSprite(param1.getFileByName(7693, "", "button.gif"), (java.awt.Component) ((Object) DialogMessagePane.field_D));
-          CachedArchiveSource.a(param2, "commonui", (byte) -92, "dropdown");
+          CachedArchiveSource.loadNamedIndexedSprite(param2, "commonui", (byte) -92, "dropdown");
           var5 = SafeTile.loadNamedIndexedSprites(param2, "screen_options", "commonui", false);
           MenuControl.field_g = new IndexedSprite[param0];
           TileOverlay.field_i = new IndexedSprite[4];

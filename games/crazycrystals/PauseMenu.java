@@ -72,7 +72,7 @@ final class PauseMenu extends MenuOverlay {
               if (param2 != 2) {
                 if (param2 == 3) {
                   ScoreTallyRevealPhase.field_m.drawRightAligned(cc.field_b, this.field_g, param1 + 17, var9, -1);
-                  ak.a((byte) 61, this.field_g, param1, StrongCacheEntry.field_r, var5_int);
+                  HighScoreTableRequest.drawVolumeTrack((byte) 61, this.field_g, param1, StrongCacheEntry.field_r, var5_int);
                 } else {
                   if (ScoreModifierCountStep.field_k != param2) {
                     if (param2 == rk.field_g) {
@@ -102,7 +102,7 @@ final class PauseMenu extends MenuOverlay {
                 }
               } else {
                 ScoreTallyRevealPhase.field_m.drawRightAligned(EncodedNameLoginCredentials.field_m, this.field_g, param1 + 17, var9, -1);
-                ak.a((byte) 61, this.field_g, param1, KeyTile.field_m, var5_int);
+                HighScoreTableRequest.drawVolumeTrack((byte) 61, this.field_g, param1, KeyTile.field_m, var5_int);
               }
             } else {
               ScoreTallyRevealPhase.field_m.drawCentred(DialogMessagePane.field_J, 240, 17 + param1, var9, -1);
@@ -294,8 +294,8 @@ final class PauseMenu extends MenuOverlay {
           ScoreTallyRevealPhase.field_n = -(PasswordValidator.field_p * 26 / 2) + 241;
           this.field_e = new MenuSelectionInput(PasswordValidator.field_p);
           this.field_e.resetPointerSelection(-1, param0, this.field_e.findOptionAt((byte) -24, 26, ScoreModifierCountStep.field_i, 325, ScoreTallyRevealPhase.field_n, 157, IsaacRandom.field_h));
-          var2_int = go.field_l.stringWidth(EncodedNameLoginCredentials.field_m);
-          var3 = go.field_l.stringWidth(cc.field_b);
+          var2_int = FriendlyFirePenalty.field_l.stringWidth(EncodedNameLoginCredentials.field_m);
+          var3 = FriendlyFirePenalty.field_l.stringWidth(cc.field_b);
           if (var3 > var2_int) {
             var2_int = var3;
           }
@@ -321,7 +321,7 @@ final class PauseMenu extends MenuOverlay {
         RuntimeException var2 = null;
         var3 = CrazyCrystals.field_B;
         try {
-          go.a(PasswordValidator.field_p + 2, 8, false);
+          FriendlyFirePenalty.drawFramedBoardBackdrop(PasswordValidator.field_p + 2, 8, false);
           for (var2_int = 0; var2_int < PasswordValidator.field_p; var2_int++) {
             stackIn_6_0 = this;
             stackIn_6_1 = -17;

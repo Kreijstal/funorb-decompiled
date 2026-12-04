@@ -117,7 +117,7 @@ final class TextMenuButton extends MenuControl {
           this.field_i = param2;
           this.field_a = param0 - 9;
           this.field_d = param1 - 4;
-          this.field_b = go.field_l.stringWidth(param2) + 20;
+          this.field_b = FriendlyFirePenalty.field_l.stringWidth(param2) + 20;
           this.field_c = 26;
           if (param3 != 1) {
             if (param3 == 2) {
@@ -156,10 +156,10 @@ final class TextMenuButton extends MenuControl {
           this.field_b = param2 + 20;
           if (param4 != 1) {
             if (param4 == 2) {
-              this.field_k = this.field_k + (-go.field_l.stringWidth(param3) + param2) / 2;
+              this.field_k = this.field_k + (-FriendlyFirePenalty.field_l.stringWidth(param3) + param2) / 2;
             }
           } else {
-            this.field_k = this.field_k + (param2 - go.field_l.stringWidth(param3));
+            this.field_k = this.field_k + (param2 - FriendlyFirePenalty.field_l.stringWidth(param3));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
