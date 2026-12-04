@@ -197,7 +197,7 @@ public final class DekoBlokoClient extends FunOrbClient {
             LobbySocialTabs.integerState0039 = 1;
           }
           UiTextAndColourSupport.computeInteger0533((byte) -108);
-          PointerAndDialogLayoutState.integerState0589 = Js5ArchiveManager.computeInteger1099((byte) -40);
+          PointerAndDialogHitTestState.integerState0589 = Js5ArchiveManager.computeInteger1099((byte) -40);
           if (ScorePopup.booleanState0166 &&
             null != AccountCreationResultPanel.midiSynthesizerState0001) {
             AccountCreationResultPanel.midiSynthesizerState0001.setMasterVolume(DefaultTextWidgetRenderer.integerState0011 * 50 / 128);
@@ -1428,7 +1428,7 @@ public final class DekoBlokoClient extends FunOrbClient {
         AnimatedTextPopup.clearStaticReferences(123);
         ReturnedShapeUpdate.resetStaticState(121);
         ChatVisibilityAndOptionSupport.clearStaticReferences(10140);
-        PointerAndDialogLayoutState.clearStaticReferences(62);
+        PointerAndDialogHitTestState.clearStaticReferences(62);
         BirthDateChatEnableForm.clearStaticReferences(-17690);
         StartupLogoAndNoticeState.clearStaticReferences((byte) -118);
         PolygonScanlineRasterizer.clearStaticReferences();
@@ -2824,8 +2824,8 @@ public final class DekoBlokoClient extends FunOrbClient {
                 if (byteArrayLocal28.length <= integerLocal29) {
                   GameApplet.renderingSupport009State0002 = AbstractSprite.createBitmapFontFromGlyphSprites(indexedSpriteArrayLocal27, 121, byteArrayLocal28);
                   DefaultTextWidgetRenderer.rgbSpriteArrayState0001 = ProxyAuthenticationRequiredException.loadSymmetricNineSliceSprites("ui_frame_vbrick", "ui_frame_hbrick", EmailFormatValidator.resourceArchiveState0008, true, "ui_frame_corner");
-                  LinkWidgetPainter.rgbSpriteArrayState0020 = InteractiveComponent.computeRgbSpriteArray0463("ui_button_up", "", integerArgument1 ^ -95, EmailFormatValidator.resourceArchiveState0008);
-                  CacheWorkQueue.rgbSpriteArrayState0016 = InteractiveComponent.computeRgbSpriteArray0463("ui_button_highlight", "", -114, EmailFormatValidator.resourceArchiveState0008);
+                  LinkWidgetPainter.rgbSpriteArrayState0020 = InteractiveComponent.loadTrimmedNineSliceFramesByName("ui_button_up", "", integerArgument1 ^ -95, EmailFormatValidator.resourceArchiveState0008);
+                  CacheWorkQueue.rgbSpriteArrayState0016 = InteractiveComponent.loadTrimmedNineSliceFramesByName("ui_button_highlight", "", -114, EmailFormatValidator.resourceArchiveState0008);
                   UiComponent.rgbSpriteArrayState0005 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "chat_toggle_button");
                   StartupLogoAndNoticeState.rgbSpriteArrayState0015 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "", "chat_toggle_button_highlight");
                   VertexMesh.rgbSpriteState0063 = DropTargetWidgetContainer.loadNamedRgbSprite(RootInterfaceState.resourceArchiveState0002, "unachieved", "basic", 8192);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class PointerAndDialogLayoutState {
+final class PointerAndDialogHitTestState {
     static boolean booleanState0135;
     static String stringState0433;
     static long longState0042;
@@ -31,7 +31,7 @@ final class PointerAndDialogLayoutState {
         try {
           integerLocal1 = 0;
           if (integerArgument2 != -2141435999) {
-            PointerAndDialogLayoutState.findDialogButtonAt(7, 120, -115);
+            PointerAndDialogHitTestState.findDialogButtonAt(7, 120, -115);
           }
           integerLocal2 = LobbyOptionsArtwork.integerState0721;
           while (AlphaWidgetContainer.stringArrayState0012.length > integerLocal1) {

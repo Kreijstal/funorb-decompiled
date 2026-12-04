@@ -124,7 +124,7 @@ final class DraggableWidgetContainer extends ComponentDecorator {
             ((InteractiveComponent) (this.uiComponentState0002)).booleanState0035) &&
             1 == this.integerState0109) {
             integerLocal9 = HashNode.integerState0069 - (this.integerState0742 + integerArgument4);
-            integerLocal11 = PointerAndDialogLayoutState.integerState0590 - this.integerState0743 - integerArgument3;
+            integerLocal11 = PointerAndDialogHitTestState.integerState0590 - this.integerState0743 - integerArgument3;
             if (this.integerState0110 != integerLocal9 ||
               integerLocal11 != this.integerState0104) {
               this.integerState0104 = integerLocal11;
@@ -189,7 +189,7 @@ final class DraggableWidgetContainer extends ComponentDecorator {
         try {
           ThemeTips.mixedSupport119State0001 = MusicTrack.createAccountValidationRequest(0, "");
           ThemeTips.mixedSupport119State0001.completeValidation(-21, false);
-          DirectByteStorage.performAction0548(resourceArchiveArgument1, resourceArchiveArgument2, resourceArchiveArgument5, 0);
+          DirectByteStorage.loadCommonInterfaceAssets(resourceArchiveArgument1, resourceArchiveArgument2, resourceArchiveArgument5, 0);
           ModalDialog.performAction0168((byte) -121);
           GameAssets.mixedSupport004State0004 = LobbyOptionAndOverlaySupport.mixedSupport004State0005;
           if (byteArgument3 != 76) {

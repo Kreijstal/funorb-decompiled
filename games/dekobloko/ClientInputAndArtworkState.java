@@ -51,10 +51,10 @@ final class ClientInputAndArtworkState {
         if (integerArgument1 == 4) {
           longLocal1 = System.currentTimeMillis();
           if (!(StartupFrameRenderer.longState0022 <= longLocal1)) {
-            PointerAndDialogLayoutState.longState0042 = PointerAndDialogLayoutState.longState0042 + (-longLocal1 + StartupFrameRenderer.longState0022);
+            PointerAndDialogHitTestState.longState0042 = PointerAndDialogHitTestState.longState0042 + (-longLocal1 + StartupFrameRenderer.longState0022);
           }
           StartupFrameRenderer.longState0022 = longLocal1;
-          return PointerAndDialogLayoutState.longState0042 + longLocal1;
+          return PointerAndDialogHitTestState.longState0042 + longLocal1;
         }
         return -114L;
     }

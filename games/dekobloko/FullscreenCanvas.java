@@ -159,8 +159,8 @@ final class FullscreenCanvas extends java.awt.Canvas implements java.awt.event.F
           if (integerArgument1 != -2) {
             FullscreenCanvas.snapshotMouseInput(-55);
           }
-          PointerAndDialogLayoutState.integerState0590 = PasswordValidator.integerState0775;
-          PointerAndDialogLayoutState.booleanState0135 = TranslatedUiText.booleanState0115;
+          PointerAndDialogHitTestState.integerState0590 = PasswordValidator.integerState0775;
+          PointerAndDialogHitTestState.booleanState0135 = TranslatedUiText.booleanState0115;
           TranslatedUiText.booleanState0115 = false;
           QuickChatMenu.integerState0328 = SecondaryNodeHashTable.integerState0544;
           LoginPanel.integerState0276 = SoundAndChatReportSupport.integerState0253;

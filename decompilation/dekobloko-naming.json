@@ -2350,10 +2350,10 @@
     {
       "symbol": "C:pm",
       "originalName": "pm",
-      "to": "PointerAndDialogLayoutState",
-      "evidence": "Retains the horizontal pointer coordinate and hit-tests the button area of a dialog.",
+      "to": "PointerAndDialogHitTestState",
+      "evidence": "Retains the vertical pointer coordinate and finds the active dialog button at the pointer position.",
       "confidence": "reviewed",
-      "renamedSymbol": "C:PointerAndDialogLayoutState"
+      "renamedSymbol": "C:PointerAndDialogHitTestState"
     },
     {
       "symbol": "C:pn",
@@ -19841,7 +19841,7 @@
       "to": "stringState0433",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:PointerAndDialogLayoutState.stringState0433:Ljava/lang/String;"
+      "renamedSymbol": "F:PointerAndDialogHitTestState.stringState0433:Ljava/lang/String;"
     },
     {
       "symbol": "F:pm.field_b:Z",
@@ -19849,7 +19849,7 @@
       "to": "booleanState0135",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:PointerAndDialogLayoutState.booleanState0135:Z"
+      "renamedSymbol": "F:PointerAndDialogHitTestState.booleanState0135:Z"
     },
     {
       "symbol": "F:pm.field_c:Ljava/lang/String;",
@@ -19857,7 +19857,7 @@
       "to": "stringState0434",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:PointerAndDialogLayoutState.stringState0434:Ljava/lang/String;"
+      "renamedSymbol": "F:PointerAndDialogHitTestState.stringState0434:Ljava/lang/String;"
     },
     {
       "symbol": "F:pm.field_d:I",
@@ -19865,7 +19865,7 @@
       "to": "integerState0591",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:PointerAndDialogLayoutState.integerState0591:I"
+      "renamedSymbol": "F:PointerAndDialogHitTestState.integerState0591:I"
     },
     {
       "symbol": "F:pm.field_e:J",
@@ -19873,7 +19873,7 @@
       "to": "longState0042",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:PointerAndDialogLayoutState.longState0042:J"
+      "renamedSymbol": "F:PointerAndDialogHitTestState.longState0042:J"
     },
     {
       "symbol": "F:pm.field_f:I",
@@ -19881,7 +19881,7 @@
       "to": "integerState0590",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:PointerAndDialogLayoutState.integerState0590:I"
+      "renamedSymbol": "F:PointerAndDialogHitTestState.integerState0590:I"
     },
     {
       "symbol": "F:pm.field_g:I",
@@ -19889,7 +19889,7 @@
       "to": "integerState0589",
       "evidence": "Resolved declaration type; state label, finer field purpose unresolved.",
       "confidence": "typed",
-      "renamedSymbol": "F:PointerAndDialogLayoutState.integerState0589:I"
+      "renamedSymbol": "F:PointerAndDialogHitTestState.integerState0589:I"
     },
     {
       "symbol": "F:pn.field_ab:I",
@@ -37769,7 +37769,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:WidgetThemeAndTooltipRenderer.performAction0174(BIIIIII)V#0"
+      "renamedSymbol": "L:WidgetThemeAndTooltipRenderer.fillThemeRectangleWithOpacity(BIIIIII)V#0"
     },
     {
       "symbol": "L:c.a(BLjava/lang/String;ZLjava/applet/Applet;)V#0",
@@ -37873,7 +37873,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:WidgetThemeAndTooltipRenderer.performAction0176(IIIIBI)V#0"
+      "renamedSymbol": "L:WidgetThemeAndTooltipRenderer.drawThemeLine(IIIIBI)V#0"
     },
     {
       "symbol": "L:c.a(IILjava/lang/String;I)V#0",
@@ -39833,7 +39833,7 @@
       "to": "cachedRgbSpriteLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#0"
+      "renamedSymbol": "L:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#0"
     },
     {
       "symbol": "L:ce.a(IIIII)[Lck;#1",
@@ -39841,7 +39841,7 @@
       "to": "cachedRgbSpriteLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#1"
+      "renamedSymbol": "L:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#1"
     },
     {
       "symbol": "L:ce.a(IIIII)[Lck;#2",
@@ -39849,7 +39849,7 @@
       "to": "rgbSpriteArrayLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#2"
+      "renamedSymbol": "L:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#2"
     },
     {
       "symbol": "L:ce.a(IIIII)[Lck;#3",
@@ -39857,7 +39857,7 @@
       "to": "rgbSpriteArrayLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#3"
+      "renamedSymbol": "L:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#3"
     },
     {
       "symbol": "L:ce.a(IIIII)[Lck;#4",
@@ -39865,7 +39865,7 @@
       "to": "cachedRgbSpriteLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#4"
+      "renamedSymbol": "L:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#4"
     },
     {
       "symbol": "L:ce.a(IIIII)[Lck;#5",
@@ -39873,7 +39873,7 @@
       "to": "cachedRgbSpriteLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#5"
+      "renamedSymbol": "L:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#5"
     },
     {
       "symbol": "L:ce.a(IIILce;IIZ)Z#0",
@@ -55273,7 +55273,7 @@
       "to": "rgbSpriteArrayLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#0"
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#0"
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#1",
@@ -55281,7 +55281,7 @@
       "to": "runtimeExceptionLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#1"
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#1"
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#10",
@@ -55289,7 +55289,7 @@
       "to": "stackStringBuilderLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#10"
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#10"
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#11",
@@ -55297,7 +55297,7 @@
       "to": "stackStringLocal12",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#11"
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#11"
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#12",
@@ -55305,7 +55305,7 @@
       "to": "caughtExceptionLocal13",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#12"
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#12"
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#13",
@@ -55313,7 +55313,7 @@
       "to": "caughtParameterLocal14",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#13"
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#13"
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#2",
@@ -55321,7 +55321,7 @@
       "to": "resourceArchiveLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#2"
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#2"
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#3",
@@ -55329,7 +55329,7 @@
       "to": "rgbSpriteArrayLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#3"
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#3"
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#4",
@@ -55337,7 +55337,7 @@
       "to": "stackRgbSpriteArrayLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#4"
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#4"
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#5",
@@ -55345,7 +55345,7 @@
       "to": "stackRuntimeExceptionLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#5"
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#5"
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#6",
@@ -55353,7 +55353,7 @@
       "to": "stackStringBuilderLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#6"
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#6"
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#7",
@@ -55361,7 +55361,7 @@
       "to": "stackStringLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#7"
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#7"
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#8",
@@ -55369,7 +55369,7 @@
       "to": "stackStringBuilderLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#8"
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#8"
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#9",
@@ -55377,7 +55377,7 @@
       "to": "stackStringLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#9"
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#9"
     },
     {
       "symbol": "L:ek.a(Ljava/util/Hashtable;ILjava/lang/StringBuilder;Z)Ljava/lang/StringBuilder;#10",
@@ -55857,7 +55857,7 @@
       "to": "caughtExceptionLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:QuickChatCategoryArchive.performAction0472(I)V#0"
+      "renamedSymbol": "L:QuickChatCategoryArchive.showClientProgressPanel(I)V#0"
     },
     {
       "symbol": "L:em.a(I)V#1",
@@ -55865,7 +55865,7 @@
       "to": "runtimeExceptionLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:QuickChatCategoryArchive.performAction0472(I)V#1"
+      "renamedSymbol": "L:QuickChatCategoryArchive.showClientProgressPanel(I)V#1"
     },
     {
       "symbol": "L:em.a(I)V#2",
@@ -55873,7 +55873,7 @@
       "to": "caughtParameterLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:QuickChatCategoryArchive.performAction0472(I)V#2"
+      "renamedSymbol": "L:QuickChatCategoryArchive.showClientProgressPanel(I)V#2"
     },
     {
       "symbol": "L:em.a(II)Lac;#0",
@@ -58985,7 +58985,7 @@
       "to": "rgbSpriteLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#0"
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#0"
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#1",
@@ -58993,7 +58993,7 @@
       "to": "indexedSpriteArrayLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#1"
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#1"
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#10",
@@ -59001,7 +59001,7 @@
       "to": "rgbSpriteLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#10"
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#10"
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#11",
@@ -59009,7 +59009,7 @@
       "to": "rgbSpriteLocal12",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#11"
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#11"
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#12",
@@ -59017,7 +59017,7 @@
       "to": "integerLocal13",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#12"
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#12"
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#13",
@@ -59025,7 +59025,7 @@
       "to": "integerLocal14",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#13"
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#13"
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#14",
@@ -59033,7 +59033,7 @@
       "to": "integerLocal15",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#14"
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#14"
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#15",
@@ -59041,7 +59041,7 @@
       "to": "integerLocal16",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#15"
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#15"
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#16",
@@ -59049,7 +59049,7 @@
       "to": "integerLocal17",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#16"
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#16"
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#17",
@@ -59057,7 +59057,7 @@
       "to": "indexedSpriteArrayLocal18",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#17"
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#17"
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#2",
@@ -59065,7 +59065,7 @@
       "to": "indexedSpriteArrayArrayLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#2"
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#2"
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#3",
@@ -59073,7 +59073,7 @@
       "to": "integerArrayArrayLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#3"
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#3"
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#4",
@@ -59081,7 +59081,7 @@
       "to": "integerArrayArrayLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#4"
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#4"
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#5",
@@ -59089,7 +59089,7 @@
       "to": "integerArrayArrayLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#5"
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#5"
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#6",
@@ -59097,7 +59097,7 @@
       "to": "indexedSpriteArrayLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#6"
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#6"
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#7",
@@ -59105,7 +59105,7 @@
       "to": "integerLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#7"
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#7"
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#8",
@@ -59113,7 +59113,7 @@
       "to": "rgbSpriteLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#8"
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#8"
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#9",
@@ -59121,7 +59121,7 @@
       "to": "rgbSpriteLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#9"
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#9"
     },
     {
       "symbol": "L:fn.b(I)V#0",
@@ -95593,7 +95593,7 @@
       "to": "mixedSupport144Local1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ByteStorage.performAction1060(B)V#0"
+      "renamedSymbol": "L:ByteStorage.popRasterState(B)V#0"
     },
     {
       "symbol": "L:mk.a(B)V#1",
@@ -95601,7 +95601,7 @@
       "to": "mixedSupport015Local2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ByteStorage.performAction1060(B)V#1"
+      "renamedSymbol": "L:ByteStorage.popRasterState(B)V#1"
     },
     {
       "symbol": "L:mk.a(B)V#2",
@@ -95609,7 +95609,7 @@
       "to": "mixedSupport144Local3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:ByteStorage.performAction1060(B)V#2"
+      "renamedSymbol": "L:ByteStorage.popRasterState(B)V#2"
     },
     {
       "symbol": "L:ml$1$CfrPartitionedBody.run()V#0",
@@ -108233,7 +108233,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.clearStaticReferences(I)V#0"
+      "renamedSymbol": "L:PointerAndDialogHitTestState.clearStaticReferences(I)V#0"
     },
     {
       "symbol": "L:pm.a(III)I#0",
@@ -108241,7 +108241,7 @@
       "to": "integerLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#0"
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#0"
     },
     {
       "symbol": "L:pm.a(III)I#1",
@@ -108249,7 +108249,7 @@
       "to": "integerLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#1"
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#1"
     },
     {
       "symbol": "L:pm.a(III)I#10",
@@ -108257,7 +108257,7 @@
       "to": "caughtParameterLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#10"
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#10"
     },
     {
       "symbol": "L:pm.a(III)I#2",
@@ -108265,7 +108265,7 @@
       "to": "integerLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#2"
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#2"
     },
     {
       "symbol": "L:pm.a(III)I#3",
@@ -108273,7 +108273,7 @@
       "to": "integerLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#3"
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#3"
     },
     {
       "symbol": "L:pm.a(III)I#4",
@@ -108281,7 +108281,7 @@
       "to": "integerLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#4"
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#4"
     },
     {
       "symbol": "L:pm.a(III)I#5",
@@ -108289,7 +108289,7 @@
       "to": "integerLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#5"
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#5"
     },
     {
       "symbol": "L:pm.a(III)I#6",
@@ -108297,7 +108297,7 @@
       "to": "stackIntegerLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#6"
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#6"
     },
     {
       "symbol": "L:pm.a(III)I#7",
@@ -108305,7 +108305,7 @@
       "to": "stackIntegerLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#7"
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#7"
     },
     {
       "symbol": "L:pm.a(III)I#8",
@@ -108313,7 +108313,7 @@
       "to": "caughtExceptionLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#8"
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#8"
     },
     {
       "symbol": "L:pm.a(III)I#9",
@@ -108321,7 +108321,7 @@
       "to": "runtimeExceptionLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#9"
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#9"
     },
     {
       "symbol": "L:pn.a(BLqf;)V#0",
@@ -119889,7 +119889,7 @@
       "to": "rgbSpriteArrayLocal1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:QuickChatParameterKind.computeRgbSpriteArray1384(II)[LRgbSprite;#0"
+      "renamedSymbol": "L:QuickChatParameterKind.createCenterOnlyFrame(II)[LRgbSprite;#0"
     },
     {
       "symbol": "L:qm.a(II)[Lck;#1",
@@ -119897,7 +119897,7 @@
       "to": "rgbSpriteArrayLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:QuickChatParameterKind.computeRgbSpriteArray1384(II)[LRgbSprite;#1"
+      "renamedSymbol": "L:QuickChatParameterKind.createCenterOnlyFrame(II)[LRgbSprite;#1"
     },
     {
       "symbol": "L:qm.a(IIII)V#0",
@@ -127209,7 +127209,7 @@
       "to": "integerLocal2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#1"
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#1"
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#10",
@@ -127217,7 +127217,7 @@
       "to": "caughtParameterLocal11",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#10"
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#10"
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#2",
@@ -127225,7 +127225,7 @@
       "to": "integerLocal3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#2"
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#2"
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#3",
@@ -127233,7 +127233,7 @@
       "to": "integerLocal4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#3"
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#3"
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#4",
@@ -127241,7 +127241,7 @@
       "to": "stackRuntimeExceptionLocal5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#4"
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#4"
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#5",
@@ -127249,7 +127249,7 @@
       "to": "stackStringBuilderLocal6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#5"
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#5"
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#6",
@@ -127257,7 +127257,7 @@
       "to": "stackStringLocal7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#6"
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#6"
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#7",
@@ -127265,7 +127265,7 @@
       "to": "caughtExceptionLocal8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#7"
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#7"
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#8",
@@ -127273,7 +127273,7 @@
       "to": "integerLocal9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#8"
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#8"
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#9",
@@ -127281,7 +127281,7 @@
       "to": "integerLocal10",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#9"
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#9"
     },
     {
       "symbol": "L:sh.a(ZLji;)V#0",
@@ -136153,7 +136153,7 @@
       "to": "cachedMixedSupport144Local1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:IterableNodeCollection.performAction1656(I)V#0"
+      "renamedSymbol": "L:IterableNodeCollection.pushRasterState(I)V#0"
     },
     {
       "symbol": "L:uh.a(I)V#1",
@@ -136161,7 +136161,7 @@
       "to": "mixedSupport144Local2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:IterableNodeCollection.performAction1656(I)V#1"
+      "renamedSymbol": "L:IterableNodeCollection.pushRasterState(I)V#1"
     },
     {
       "symbol": "L:uh.a(I)V#2",
@@ -136169,7 +136169,7 @@
       "to": "mixedSupport144Local3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "L:IterableNodeCollection.performAction1656(I)V#2"
+      "renamedSymbol": "L:IterableNodeCollection.pushRasterState(I)V#2"
     },
     {
       "symbol": "L:uh.a([IZII)Lke;#0",
@@ -148790,10 +148790,10 @@
     {
       "symbol": "M:c.a(BIIIIII)V",
       "originalName": "a",
-      "to": "performAction0174",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:WidgetThemeAndTooltipRenderer.performAction0174(BIIIIII)V"
+      "to": "fillThemeRectangleWithOpacity",
+      "evidence": "Source-purpose review: Fills the themed rectangle through the raster opacity routine.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:WidgetThemeAndTooltipRenderer.fillThemeRectangleWithOpacity(BIIIIII)V"
     },
     {
       "symbol": "M:c.a(BLjava/lang/String;ZLjava/applet/Applet;)V",
@@ -148814,10 +148814,10 @@
     {
       "symbol": "M:c.a(IIIIBI)V",
       "originalName": "a",
-      "to": "performAction0176",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:WidgetThemeAndTooltipRenderer.performAction0176(IIIIBI)V"
+      "to": "drawThemeLine",
+      "evidence": "Source-purpose review: Draws a themed line between the supplied endpoints.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:WidgetThemeAndTooltipRenderer.drawThemeLine(IIIIBI)V"
     },
     {
       "symbol": "M:c.a(IILjava/lang/String;I)V",
@@ -149142,10 +149142,10 @@
     {
       "symbol": "M:ce.a(IIIII)[Lck;",
       "originalName": "a",
-      "to": "computeRgbSpriteArray0211",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;"
+      "to": "buildSolidNineSliceFrame",
+      "evidence": "Source-purpose review: Builds the nine-sprite frame using solid edge and corner sprites and the optional center fill.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;"
     },
     {
       "symbol": "M:ce.a(IIIIILjava/lang/String;Lfd;II)V",
@@ -151534,10 +151534,10 @@
     {
       "symbol": "M:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;",
       "originalName": "a",
-      "to": "computeRgbSpriteArray0463",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;"
+      "to": "loadTrimmedNineSliceFramesByName",
+      "evidence": "Source-purpose review: Loads the named nine-slice frames and normalizes the heights of the top and bottom edge sprites.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;"
     },
     {
       "symbol": "M:ek.a(Ljava/util/Hashtable;ILjava/lang/StringBuilder;Z)Ljava/lang/StringBuilder;",
@@ -151646,10 +151646,10 @@
     {
       "symbol": "M:em.a(I)V",
       "originalName": "a",
-      "to": "performAction0472",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:QuickChatCategoryArchive.performAction0472(I)V"
+      "to": "showClientProgressPanel",
+      "evidence": "Source-purpose review: Clears the current interface and adds the shared client progress panel.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:QuickChatCategoryArchive.showClientProgressPanel(I)V"
     },
     {
       "symbol": "M:em.a(II)Lac;",
@@ -152350,10 +152350,10 @@
     {
       "symbol": "M:fn.a(Lji;Lji;Lji;I)V",
       "originalName": "a",
-      "to": "performAction0548",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V"
+      "to": "loadCommonInterfaceAssets",
+      "evidence": "Source-purpose review: Loads the shared interface frames, buttons, graphics and fonts.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V"
     },
     {
       "symbol": "M:fn.a([BZ)V",
@@ -152654,10 +152654,10 @@
     {
       "symbol": "M:gg.a(IIIII)V",
       "originalName": "a",
-      "to": "performAction0579",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:AbstractSprite.performAction0579(IIIII)V"
+      "to": "pushAndIntersectRasterClip",
+      "evidence": "Source-purpose review: Saves the current raster state and intersects its clip with the supplied bounds.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:AbstractSprite.pushAndIntersectRasterClip(IIIII)V"
     },
     {
       "symbol": "M:gg.a([Lpi;I[B)Llm;",
@@ -153950,10 +153950,10 @@
     {
       "symbol": "M:ib.l(I)I",
       "originalName": "l",
-      "to": "computeInteger0700",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:FullscreenStatusDialog.computeInteger0700(I)I"
+      "to": "pollArchiveNetwork",
+      "evidence": "Source-purpose review: Advances archive requests and returns the status of the archive connection.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:FullscreenStatusDialog.pollArchiveNetwork(I)I"
     },
     {
       "symbol": "M:ib.m(B)V",
@@ -157926,10 +157926,10 @@
     {
       "symbol": "M:mk.a(B)V",
       "originalName": "a",
-      "to": "performAction1060",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:ByteStorage.performAction1060(B)V"
+      "to": "popRasterState",
+      "evidence": "Source-purpose review: Restores the preceding raster target and clip, then recycles the saved state record.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:ByteStorage.popRasterState(B)V"
     },
     {
       "symbol": "M:mk.a(I)[B",
@@ -160425,7 +160425,7 @@
       "to": "clearStaticReferences",
       "evidence": "Source-purpose review: Clears 2 owned static reference fields by null assignment. Full source-bound restricted-effect parse permits only these null stores, primitive guard/local expressions, conditional returns, and direct self calls (0 sites). No external calls or foreign field/array effects. Preserve modifiers,full primitive domains,casts,sentinel control flow,self recursion/overflow,division exceptions and original write/evaluation order. Effect parser passed7positive/14hostile fixtures;representative bodies/callers separately reviewed;all original caller bindings retained. Cleanup synonym selected to avoid inherited or same-signature name collisions;all unselected meaningful names preserved.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:PointerAndDialogLayoutState.clearStaticReferences(I)V"
+      "renamedSymbol": "M:PointerAndDialogHitTestState.clearStaticReferences(I)V"
     },
     {
       "symbol": "M:pm.a(III)I",
@@ -160433,7 +160433,7 @@
       "to": "findDialogButtonAt",
       "evidence": "Source-purpose review: Walks the dialog rows and returns the action index of the button hit at the coordinate, or minus one.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:PointerAndDialogLayoutState.findDialogButtonAt(III)I"
+      "renamedSymbol": "M:PointerAndDialogHitTestState.findDialogButtonAt(III)I"
     },
     {
       "symbol": "M:pn.a(BLqf;)V",
@@ -161606,10 +161606,10 @@
     {
       "symbol": "M:qm.a(II)[Lck;",
       "originalName": "a",
-      "to": "computeRgbSpriteArray1384",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:QuickChatParameterKind.computeRgbSpriteArray1384(II)[LRgbSprite;"
+      "to": "createCenterOnlyFrame",
+      "evidence": "Source-purpose review: Creates a frame sprite array with a solid center tile and empty edge entries.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:QuickChatParameterKind.createCenterOnlyFrame(II)[LRgbSprite;"
     },
     {
       "symbol": "M:qm.a(IIII)V",
@@ -162814,10 +162814,10 @@
     {
       "symbol": "M:sh.a(IIIIIIILck;I)V",
       "originalName": "a",
-      "to": "performAction1495",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V"
+      "to": "drawClippedSpriteEdgeGlow",
+      "evidence": "Source-purpose review: Draws the sprite at four diagonal offsets with separate clip regions for the glow.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V"
     },
     {
       "symbol": "M:sh.a(ZLji;)V",
@@ -163878,10 +163878,10 @@
     {
       "symbol": "M:th.a(Lui;I)V",
       "originalName": "a",
-      "to": "queueMatchMusicTrack",
-      "evidence": "Source-purpose review: Queues the match music track with the supplied fade value and stores its reference.",
+      "to": "queueMatchMusicAtOrder",
+      "evidence": "Source-purpose review: Queues the selected match track at the supplied tracker order and retains the track reference.",
       "confidence": "reviewed",
-      "renamedSymbol": "M:MatchMusicAndLobbyRequests.queueMatchMusicTrack(LMusicTrack;I)V"
+      "renamedSymbol": "M:MatchMusicAndLobbyRequests.queueMatchMusicAtOrder(LMusicTrack;I)V"
     },
     {
       "symbol": "M:tj.a(BLjava/lang/String;Ljava/lang/String;)V",
@@ -164350,10 +164350,10 @@
     {
       "symbol": "M:uh.a(I)V",
       "originalName": "a",
-      "to": "performAction1656",
-      "evidence": "Resolved override family; type-based operation label, finer purpose unresolved.",
-      "confidence": "typed",
-      "renamedSymbol": "M:IterableNodeCollection.performAction1656(I)V"
+      "to": "pushRasterState",
+      "evidence": "Source-purpose review: Stores the current raster target, dimensions and clip bounds for later restoration.",
+      "confidence": "reviewed",
+      "renamedSymbol": "M:IterableNodeCollection.pushRasterState(I)V"
     },
     {
       "symbol": "M:uh.a([IZII)Lke;",
@@ -170497,7 +170497,7 @@
       "to": "byteArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0174(BIIIIII)V#0"
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.fillThemeRectangleWithOpacity(BIIIIII)V#0"
     },
     {
       "symbol": "P:c.a(BIIIIII)V#1",
@@ -170505,7 +170505,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0174(BIIIIII)V#1"
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.fillThemeRectangleWithOpacity(BIIIIII)V#1"
     },
     {
       "symbol": "P:c.a(BIIIIII)V#2",
@@ -170513,7 +170513,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0174(BIIIIII)V#2"
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.fillThemeRectangleWithOpacity(BIIIIII)V#2"
     },
     {
       "symbol": "P:c.a(BIIIIII)V#3",
@@ -170521,7 +170521,7 @@
       "to": "integerArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0174(BIIIIII)V#3"
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.fillThemeRectangleWithOpacity(BIIIIII)V#3"
     },
     {
       "symbol": "P:c.a(BIIIIII)V#4",
@@ -170529,7 +170529,7 @@
       "to": "integerArgument5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0174(BIIIIII)V#4"
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.fillThemeRectangleWithOpacity(BIIIIII)V#4"
     },
     {
       "symbol": "P:c.a(BIIIIII)V#5",
@@ -170537,7 +170537,7 @@
       "to": "integerArgument6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0174(BIIIIII)V#5"
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.fillThemeRectangleWithOpacity(BIIIIII)V#5"
     },
     {
       "symbol": "P:c.a(BIIIIII)V#6",
@@ -170545,7 +170545,7 @@
       "to": "integerArgument7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0174(BIIIIII)V#6"
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.fillThemeRectangleWithOpacity(BIIIIII)V#6"
     },
     {
       "symbol": "P:c.a(BLjava/lang/String;ZLjava/applet/Applet;)V#0",
@@ -170593,7 +170593,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0176(IIIIBI)V#0"
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.drawThemeLine(IIIIBI)V#0"
     },
     {
       "symbol": "P:c.a(IIIIBI)V#1",
@@ -170601,7 +170601,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0176(IIIIBI)V#1"
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.drawThemeLine(IIIIBI)V#1"
     },
     {
       "symbol": "P:c.a(IIIIBI)V#2",
@@ -170609,7 +170609,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0176(IIIIBI)V#2"
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.drawThemeLine(IIIIBI)V#2"
     },
     {
       "symbol": "P:c.a(IIIIBI)V#3",
@@ -170617,7 +170617,7 @@
       "to": "integerArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0176(IIIIBI)V#3"
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.drawThemeLine(IIIIBI)V#3"
     },
     {
       "symbol": "P:c.a(IIIIBI)V#4",
@@ -170625,7 +170625,7 @@
       "to": "byteArgument5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0176(IIIIBI)V#4"
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.drawThemeLine(IIIIBI)V#4"
     },
     {
       "symbol": "P:c.a(IIIIBI)V#5",
@@ -170633,7 +170633,7 @@
       "to": "integerArgument6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0176(IIIIBI)V#5"
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.drawThemeLine(IIIIBI)V#5"
     },
     {
       "symbol": "P:c.a(IILjava/lang/String;I)V#0",
@@ -171705,7 +171705,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#0"
+      "renamedSymbol": "P:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#0"
     },
     {
       "symbol": "P:ce.a(IIIII)[Lck;#1",
@@ -171713,7 +171713,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#1"
+      "renamedSymbol": "P:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#1"
     },
     {
       "symbol": "P:ce.a(IIIII)[Lck;#2",
@@ -171721,7 +171721,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#2"
+      "renamedSymbol": "P:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#2"
     },
     {
       "symbol": "P:ce.a(IIIII)[Lck;#3",
@@ -171729,7 +171729,7 @@
       "to": "integerArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#3"
+      "renamedSymbol": "P:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#3"
     },
     {
       "symbol": "P:ce.a(IIIII)[Lck;#4",
@@ -171737,7 +171737,7 @@
       "to": "integerArgument5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#4"
+      "renamedSymbol": "P:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#4"
     },
     {
       "symbol": "P:ce.a(IIIIILjava/lang/String;Lfd;II)V#0",
@@ -180425,7 +180425,7 @@
       "to": "stringArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#0"
+      "renamedSymbol": "P:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#0"
     },
     {
       "symbol": "P:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#1",
@@ -180433,7 +180433,7 @@
       "to": "stringArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#1"
+      "renamedSymbol": "P:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#1"
     },
     {
       "symbol": "P:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#2",
@@ -180441,7 +180441,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#2"
+      "renamedSymbol": "P:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#2"
     },
     {
       "symbol": "P:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#3",
@@ -180449,7 +180449,7 @@
       "to": "resourceArchiveArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#3"
+      "renamedSymbol": "P:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#3"
     },
     {
       "symbol": "P:ek.a(Ljava/util/Hashtable;ILjava/lang/StringBuilder;Z)Ljava/lang/StringBuilder;#0",
@@ -180689,7 +180689,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:QuickChatCategoryArchive.performAction0472(I)V#0"
+      "renamedSymbol": "P:QuickChatCategoryArchive.showClientProgressPanel(I)V#0"
     },
     {
       "symbol": "P:em.a(II)Lac;#0",
@@ -182393,7 +182393,7 @@
       "to": "resourceArchiveArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#0"
+      "renamedSymbol": "P:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#0"
     },
     {
       "symbol": "P:fn.a(Lji;Lji;Lji;I)V#1",
@@ -182401,7 +182401,7 @@
       "to": "resourceArchiveArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#1"
+      "renamedSymbol": "P:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#1"
     },
     {
       "symbol": "P:fn.a(Lji;Lji;Lji;I)V#2",
@@ -182409,7 +182409,7 @@
       "to": "resourceArchiveArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#2"
+      "renamedSymbol": "P:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#2"
     },
     {
       "symbol": "P:fn.a(Lji;Lji;Lji;I)V#3",
@@ -182417,7 +182417,7 @@
       "to": "integerArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#3"
+      "renamedSymbol": "P:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#3"
     },
     {
       "symbol": "P:fn.a([BZ)V#0",
@@ -183289,7 +183289,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:AbstractSprite.performAction0579(IIIII)V#0"
+      "renamedSymbol": "P:AbstractSprite.pushAndIntersectRasterClip(IIIII)V#0"
     },
     {
       "symbol": "P:gg.a(IIIII)V#1",
@@ -183297,7 +183297,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:AbstractSprite.performAction0579(IIIII)V#1"
+      "renamedSymbol": "P:AbstractSprite.pushAndIntersectRasterClip(IIIII)V#1"
     },
     {
       "symbol": "P:gg.a(IIIII)V#2",
@@ -183305,7 +183305,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:AbstractSprite.performAction0579(IIIII)V#2"
+      "renamedSymbol": "P:AbstractSprite.pushAndIntersectRasterClip(IIIII)V#2"
     },
     {
       "symbol": "P:gg.a(IIIII)V#3",
@@ -183313,7 +183313,7 @@
       "to": "integerArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:AbstractSprite.performAction0579(IIIII)V#3"
+      "renamedSymbol": "P:AbstractSprite.pushAndIntersectRasterClip(IIIII)V#3"
     },
     {
       "symbol": "P:gg.a(IIIII)V#4",
@@ -183321,7 +183321,7 @@
       "to": "integerArgument5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:AbstractSprite.performAction0579(IIIII)V#4"
+      "renamedSymbol": "P:AbstractSprite.pushAndIntersectRasterClip(IIIII)V#4"
     },
     {
       "symbol": "P:gg.a([Lpi;I[B)Llm;#0",
@@ -187185,7 +187185,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:FullscreenStatusDialog.computeInteger0700(I)I#0"
+      "renamedSymbol": "P:FullscreenStatusDialog.pollArchiveNetwork(I)I#0"
     },
     {
       "symbol": "P:ib.m(B)V#0",
@@ -198825,7 +198825,7 @@
       "to": "byteArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:ByteStorage.performAction1060(B)V#0"
+      "renamedSymbol": "P:ByteStorage.popRasterState(B)V#0"
     },
     {
       "symbol": "P:mk.a(I)[B#0",
@@ -206337,7 +206337,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:PointerAndDialogLayoutState.clearStaticReferences(I)V#0"
+      "renamedSymbol": "P:PointerAndDialogHitTestState.clearStaticReferences(I)V#0"
     },
     {
       "symbol": "P:pm.a(III)I#0",
@@ -206345,7 +206345,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:PointerAndDialogLayoutState.findDialogButtonAt(III)I#0"
+      "renamedSymbol": "P:PointerAndDialogHitTestState.findDialogButtonAt(III)I#0"
     },
     {
       "symbol": "P:pm.a(III)I#1",
@@ -206353,7 +206353,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:PointerAndDialogLayoutState.findDialogButtonAt(III)I#1"
+      "renamedSymbol": "P:PointerAndDialogHitTestState.findDialogButtonAt(III)I#1"
     },
     {
       "symbol": "P:pm.a(III)I#2",
@@ -206361,7 +206361,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:PointerAndDialogLayoutState.findDialogButtonAt(III)I#2"
+      "renamedSymbol": "P:PointerAndDialogHitTestState.findDialogButtonAt(III)I#2"
     },
     {
       "symbol": "P:pn.<init>(Lgl;Z)V#0",
@@ -210041,7 +210041,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:QuickChatParameterKind.computeRgbSpriteArray1384(II)[LRgbSprite;#0"
+      "renamedSymbol": "P:QuickChatParameterKind.createCenterOnlyFrame(II)[LRgbSprite;#0"
     },
     {
       "symbol": "P:qm.a(II)[Lck;#1",
@@ -210049,7 +210049,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:QuickChatParameterKind.computeRgbSpriteArray1384(II)[LRgbSprite;#1"
+      "renamedSymbol": "P:QuickChatParameterKind.createCenterOnlyFrame(II)[LRgbSprite;#1"
     },
     {
       "symbol": "P:qm.a(IIII)V#0",
@@ -213777,7 +213777,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#0"
+      "renamedSymbol": "P:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#0"
     },
     {
       "symbol": "P:sh.a(IIIIIIILck;I)V#1",
@@ -213785,7 +213785,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#1"
+      "renamedSymbol": "P:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#1"
     },
     {
       "symbol": "P:sh.a(IIIIIIILck;I)V#2",
@@ -213793,7 +213793,7 @@
       "to": "integerArgument3",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#2"
+      "renamedSymbol": "P:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#2"
     },
     {
       "symbol": "P:sh.a(IIIIIIILck;I)V#3",
@@ -213801,7 +213801,7 @@
       "to": "integerArgument4",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#3"
+      "renamedSymbol": "P:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#3"
     },
     {
       "symbol": "P:sh.a(IIIIIIILck;I)V#4",
@@ -213809,7 +213809,7 @@
       "to": "integerArgument5",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#4"
+      "renamedSymbol": "P:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#4"
     },
     {
       "symbol": "P:sh.a(IIIIIIILck;I)V#5",
@@ -213817,7 +213817,7 @@
       "to": "integerArgument6",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#5"
+      "renamedSymbol": "P:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#5"
     },
     {
       "symbol": "P:sh.a(IIIIIIILck;I)V#6",
@@ -213825,7 +213825,7 @@
       "to": "integerArgument7",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#6"
+      "renamedSymbol": "P:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#6"
     },
     {
       "symbol": "P:sh.a(IIIIIIILck;I)V#7",
@@ -213833,7 +213833,7 @@
       "to": "rgbSpriteArgument8",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#7"
+      "renamedSymbol": "P:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#7"
     },
     {
       "symbol": "P:sh.a(IIIIIIILck;I)V#8",
@@ -213841,7 +213841,7 @@
       "to": "integerArgument9",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#8"
+      "renamedSymbol": "P:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#8"
     },
     {
       "symbol": "P:sh.a(ZLji;)V#0",
@@ -216769,7 +216769,7 @@
       "to": "musicTrackArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MatchMusicAndLobbyRequests.queueMatchMusicTrack(LMusicTrack;I)V#0"
+      "renamedSymbol": "P:MatchMusicAndLobbyRequests.queueMatchMusicAtOrder(LMusicTrack;I)V#0"
     },
     {
       "symbol": "P:th.a(Lui;I)V#1",
@@ -216777,7 +216777,7 @@
       "to": "integerArgument2",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:MatchMusicAndLobbyRequests.queueMatchMusicTrack(LMusicTrack;I)V#1"
+      "renamedSymbol": "P:MatchMusicAndLobbyRequests.queueMatchMusicAtOrder(LMusicTrack;I)V#1"
     },
     {
       "symbol": "P:tj.<init>(Ljava/lang/String;Ljava/lang/String;J)V#0",
@@ -217873,7 +217873,7 @@
       "to": "integerArgument1",
       "evidence": "Resolved declaration ordinal and type; cached values, stores and branch behavior are unchanged.",
       "confidence": "typed",
-      "renamedSymbol": "P:IterableNodeCollection.performAction1656(I)V#0"
+      "renamedSymbol": "P:IterableNodeCollection.pushRasterState(I)V#0"
     },
     {
       "symbol": "P:uh.a([IZII)Lke;#0",
@@ -225814,9 +225814,9 @@
     },
     {
       "symbol": "C:pm",
-      "renamedSymbol": "C:PointerAndDialogLayoutState",
+      "renamedSymbol": "C:PointerAndDialogHitTestState",
       "originalName": "pm",
-      "renamedName": "PointerAndDialogLayoutState",
+      "renamedName": "PointerAndDialogHitTestState",
       "declaration": {
         "file": "pm.java",
         "start": 50,
@@ -249860,7 +249860,7 @@
     },
     {
       "symbol": "F:pm.field_a:Ljava/lang/String;",
-      "renamedSymbol": "F:PointerAndDialogLayoutState.stringState0433:Ljava/lang/String;",
+      "renamedSymbol": "F:PointerAndDialogHitTestState.stringState0433:Ljava/lang/String;",
       "originalName": "field_a",
       "renamedName": "stringState0433",
       "declaration": {
@@ -249871,7 +249871,7 @@
     },
     {
       "symbol": "F:pm.field_b:Z",
-      "renamedSymbol": "F:PointerAndDialogLayoutState.booleanState0135:Z",
+      "renamedSymbol": "F:PointerAndDialogHitTestState.booleanState0135:Z",
       "originalName": "field_b",
       "renamedName": "booleanState0135",
       "declaration": {
@@ -249882,7 +249882,7 @@
     },
     {
       "symbol": "F:pm.field_c:Ljava/lang/String;",
-      "renamedSymbol": "F:PointerAndDialogLayoutState.stringState0434:Ljava/lang/String;",
+      "renamedSymbol": "F:PointerAndDialogHitTestState.stringState0434:Ljava/lang/String;",
       "originalName": "field_c",
       "renamedName": "stringState0434",
       "declaration": {
@@ -249893,7 +249893,7 @@
     },
     {
       "symbol": "F:pm.field_d:I",
-      "renamedSymbol": "F:PointerAndDialogLayoutState.integerState0591:I",
+      "renamedSymbol": "F:PointerAndDialogHitTestState.integerState0591:I",
       "originalName": "field_d",
       "renamedName": "integerState0591",
       "declaration": {
@@ -249904,7 +249904,7 @@
     },
     {
       "symbol": "F:pm.field_e:J",
-      "renamedSymbol": "F:PointerAndDialogLayoutState.longState0042:J",
+      "renamedSymbol": "F:PointerAndDialogHitTestState.longState0042:J",
       "originalName": "field_e",
       "renamedName": "longState0042",
       "declaration": {
@@ -249915,7 +249915,7 @@
     },
     {
       "symbol": "F:pm.field_f:I",
-      "renamedSymbol": "F:PointerAndDialogLayoutState.integerState0590:I",
+      "renamedSymbol": "F:PointerAndDialogHitTestState.integerState0590:I",
       "originalName": "field_f",
       "renamedName": "integerState0590",
       "declaration": {
@@ -249926,7 +249926,7 @@
     },
     {
       "symbol": "F:pm.field_g:I",
-      "renamedSymbol": "F:PointerAndDialogLayoutState.integerState0589:I",
+      "renamedSymbol": "F:PointerAndDialogHitTestState.integerState0589:I",
       "originalName": "field_g",
       "renamedName": "integerState0589",
       "declaration": {
@@ -274896,7 +274896,7 @@
     },
     {
       "symbol": "L:c.a(BIIIIII)V#0",
-      "renamedSymbol": "L:WidgetThemeAndTooltipRenderer.performAction0174(BIIIIII)V#0",
+      "renamedSymbol": "L:WidgetThemeAndTooltipRenderer.fillThemeRectangleWithOpacity(BIIIIII)V#0",
       "originalName": "var8",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -275039,7 +275039,7 @@
     },
     {
       "symbol": "L:c.a(IIIIBI)V#0",
-      "renamedSymbol": "L:WidgetThemeAndTooltipRenderer.performAction0176(IIIIBI)V#0",
+      "renamedSymbol": "L:WidgetThemeAndTooltipRenderer.drawThemeLine(IIIIBI)V#0",
       "originalName": "var7",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -277954,7 +277954,7 @@
     },
     {
       "symbol": "L:ce.a(IIIII)[Lck;#0",
-      "renamedSymbol": "L:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#0",
+      "renamedSymbol": "L:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#0",
       "originalName": "dupTemp$0",
       "renamedName": "cachedRgbSpriteLocal1",
       "declaration": {
@@ -277965,7 +277965,7 @@
     },
     {
       "symbol": "L:ce.a(IIIII)[Lck;#1",
-      "renamedSymbol": "L:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#1",
+      "renamedSymbol": "L:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#1",
       "originalName": "dupTemp$1",
       "renamedName": "cachedRgbSpriteLocal2",
       "declaration": {
@@ -277976,7 +277976,7 @@
     },
     {
       "symbol": "L:ce.a(IIIII)[Lck;#2",
-      "renamedSymbol": "L:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#2",
+      "renamedSymbol": "L:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#2",
       "originalName": "var6",
       "renamedName": "rgbSpriteArrayLocal3",
       "declaration": {
@@ -277987,7 +277987,7 @@
     },
     {
       "symbol": "L:ce.a(IIIII)[Lck;#3",
-      "renamedSymbol": "L:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#3",
+      "renamedSymbol": "L:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#3",
       "originalName": "var5",
       "renamedName": "rgbSpriteArrayLocal4",
       "declaration": {
@@ -277998,7 +277998,7 @@
     },
     {
       "symbol": "L:ce.a(IIIII)[Lck;#4",
-      "renamedSymbol": "L:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#4",
+      "renamedSymbol": "L:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#4",
       "originalName": "dupTemp$2",
       "renamedName": "cachedRgbSpriteLocal5",
       "declaration": {
@@ -278009,7 +278009,7 @@
     },
     {
       "symbol": "L:ce.a(IIIII)[Lck;#5",
-      "renamedSymbol": "L:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#5",
+      "renamedSymbol": "L:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#5",
       "originalName": "dupTemp$3",
       "renamedName": "cachedRgbSpriteLocal6",
       "declaration": {
@@ -299756,7 +299756,7 @@
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#0",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#0",
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#0",
       "originalName": "var4",
       "renamedName": "rgbSpriteArrayLocal1",
       "declaration": {
@@ -299767,7 +299767,7 @@
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#1",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#1",
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#1",
       "originalName": "var4_ref",
       "renamedName": "runtimeExceptionLocal2",
       "declaration": {
@@ -299778,7 +299778,7 @@
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#10",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#10",
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#10",
       "originalName": "stackIn_12_1",
       "renamedName": "stackStringBuilderLocal11",
       "declaration": {
@@ -299789,7 +299789,7 @@
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#11",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#11",
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#11",
       "originalName": "stackIn_13_2",
       "renamedName": "stackStringLocal12",
       "declaration": {
@@ -299800,7 +299800,7 @@
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#12",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#12",
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#12",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal13",
       "declaration": {
@@ -299811,7 +299811,7 @@
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#13",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#13",
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#13",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal14",
       "declaration": {
@@ -299822,7 +299822,7 @@
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#2",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#2",
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#2",
       "originalName": "var5",
       "renamedName": "resourceArchiveLocal3",
       "declaration": {
@@ -299833,7 +299833,7 @@
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#3",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#3",
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#3",
       "originalName": "var6",
       "renamedName": "rgbSpriteArrayLocal4",
       "declaration": {
@@ -299844,7 +299844,7 @@
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#4",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#4",
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#4",
       "originalName": "stackIn_3_0",
       "renamedName": "stackRgbSpriteArrayLocal5",
       "declaration": {
@@ -299855,7 +299855,7 @@
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#5",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#5",
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#5",
       "originalName": "stackIn_6_0",
       "renamedName": "stackRuntimeExceptionLocal6",
       "declaration": {
@@ -299866,7 +299866,7 @@
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#6",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#6",
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#6",
       "originalName": "stackIn_6_1",
       "renamedName": "stackStringBuilderLocal7",
       "declaration": {
@@ -299877,7 +299877,7 @@
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#7",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#7",
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#7",
       "originalName": "stackIn_7_2",
       "renamedName": "stackStringLocal8",
       "declaration": {
@@ -299888,7 +299888,7 @@
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#8",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#8",
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#8",
       "originalName": "stackIn_9_1",
       "renamedName": "stackStringBuilderLocal9",
       "declaration": {
@@ -299899,7 +299899,7 @@
     },
     {
       "symbol": "L:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#9",
-      "renamedSymbol": "L:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#9",
+      "renamedSymbol": "L:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#9",
       "originalName": "stackIn_10_2",
       "renamedName": "stackStringLocal10",
       "declaration": {
@@ -300603,7 +300603,7 @@
     },
     {
       "symbol": "L:em.a(I)V#0",
-      "renamedSymbol": "L:QuickChatCategoryArchive.performAction0472(I)V#0",
+      "renamedSymbol": "L:QuickChatCategoryArchive.showClientProgressPanel(I)V#0",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal1",
       "declaration": {
@@ -300614,7 +300614,7 @@
     },
     {
       "symbol": "L:em.a(I)V#1",
-      "renamedSymbol": "L:QuickChatCategoryArchive.performAction0472(I)V#1",
+      "renamedSymbol": "L:QuickChatCategoryArchive.showClientProgressPanel(I)V#1",
       "originalName": "var1",
       "renamedName": "runtimeExceptionLocal2",
       "declaration": {
@@ -300625,7 +300625,7 @@
     },
     {
       "symbol": "L:em.a(I)V#2",
-      "renamedSymbol": "L:QuickChatCategoryArchive.performAction0472(I)V#2",
+      "renamedSymbol": "L:QuickChatCategoryArchive.showClientProgressPanel(I)V#2",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal3",
       "declaration": {
@@ -305036,7 +305036,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#0",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#0",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#0",
       "originalName": "var17",
       "renamedName": "rgbSpriteLocal1",
       "declaration": {
@@ -305047,7 +305047,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#1",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#1",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#1",
       "originalName": "var5",
       "renamedName": "indexedSpriteArrayLocal2",
       "declaration": {
@@ -305058,7 +305058,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#10",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#10",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#10",
       "originalName": "var11",
       "renamedName": "rgbSpriteLocal11",
       "declaration": {
@@ -305069,7 +305069,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#11",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#11",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#11",
       "originalName": "var12",
       "renamedName": "rgbSpriteLocal12",
       "declaration": {
@@ -305080,7 +305080,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#12",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#12",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#12",
       "originalName": "var8",
       "renamedName": "integerLocal13",
       "declaration": {
@@ -305091,7 +305091,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#13",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#13",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#13",
       "originalName": "var9",
       "renamedName": "integerLocal14",
       "declaration": {
@@ -305102,7 +305102,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#14",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#14",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#14",
       "originalName": "var13",
       "renamedName": "integerLocal15",
       "declaration": {
@@ -305113,7 +305113,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#15",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#15",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#15",
       "originalName": "var8Lifetime1",
       "renamedName": "integerLocal16",
       "declaration": {
@@ -305124,7 +305124,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#16",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#16",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#16",
       "originalName": "var9Lifetime1",
       "renamedName": "integerLocal17",
       "declaration": {
@@ -305135,7 +305135,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#17",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#17",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#17",
       "originalName": "var10",
       "renamedName": "indexedSpriteArrayLocal18",
       "declaration": {
@@ -305146,7 +305146,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#18",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#18",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#18",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -305157,7 +305157,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#2",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#2",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#2",
       "originalName": "var6",
       "renamedName": "indexedSpriteArrayArrayLocal3",
       "declaration": {
@@ -305168,7 +305168,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#3",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#3",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#3",
       "originalName": "var19",
       "renamedName": "integerArrayArrayLocal4",
       "declaration": {
@@ -305179,7 +305179,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#4",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#4",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#4",
       "originalName": "var16",
       "renamedName": "integerArrayArrayLocal5",
       "declaration": {
@@ -305190,7 +305190,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#5",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#5",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#5",
       "originalName": "var7",
       "renamedName": "integerArrayArrayLocal6",
       "declaration": {
@@ -305201,7 +305201,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#6",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#6",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#6",
       "originalName": "var14",
       "renamedName": "indexedSpriteArrayLocal7",
       "declaration": {
@@ -305212,7 +305212,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#7",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#7",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#7",
       "originalName": "var11_int",
       "renamedName": "integerLocal8",
       "declaration": {
@@ -305223,7 +305223,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#8",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#8",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#8",
       "originalName": "var15",
       "renamedName": "rgbSpriteLocal9",
       "declaration": {
@@ -305234,7 +305234,7 @@
     },
     {
       "symbol": "L:fn.a(Lji;Lji;Lji;I)V#9",
-      "renamedSymbol": "L:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#9",
+      "renamedSymbol": "L:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#9",
       "originalName": "var18",
       "renamedName": "rgbSpriteLocal10",
       "declaration": {
@@ -356901,7 +356901,7 @@
     },
     {
       "symbol": "L:mk.a(B)V#0",
-      "renamedSymbol": "L:ByteStorage.performAction1060(B)V#0",
+      "renamedSymbol": "L:ByteStorage.popRasterState(B)V#0",
       "originalName": "var3",
       "renamedName": "mixedSupport144Local1",
       "declaration": {
@@ -356912,7 +356912,7 @@
     },
     {
       "symbol": "L:mk.a(B)V#1",
-      "renamedSymbol": "L:ByteStorage.performAction1060(B)V#1",
+      "renamedSymbol": "L:ByteStorage.popRasterState(B)V#1",
       "originalName": "var2",
       "renamedName": "mixedSupport015Local2",
       "declaration": {
@@ -356923,7 +356923,7 @@
     },
     {
       "symbol": "L:mk.a(B)V#2",
-      "renamedSymbol": "L:ByteStorage.performAction1060(B)V#2",
+      "renamedSymbol": "L:ByteStorage.popRasterState(B)V#2",
       "originalName": "var4",
       "renamedName": "mixedSupport144Local3",
       "declaration": {
@@ -375029,7 +375029,7 @@
     },
     {
       "symbol": "L:pm.a(I)V#0",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.clearStaticReferences(I)V#0",
+      "renamedSymbol": "L:PointerAndDialogHitTestState.clearStaticReferences(I)V#0",
       "originalName": "var1",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -375040,7 +375040,7 @@
     },
     {
       "symbol": "L:pm.a(III)I#0",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#0",
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#0",
       "originalName": "var3_int",
       "renamedName": "integerLocal1",
       "declaration": {
@@ -375051,7 +375051,7 @@
     },
     {
       "symbol": "L:pm.a(III)I#1",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#1",
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#1",
       "originalName": "var4",
       "renamedName": "integerLocal2",
       "declaration": {
@@ -375062,7 +375062,7 @@
     },
     {
       "symbol": "L:pm.a(III)I#10",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#10",
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal11",
       "declaration": {
@@ -375073,7 +375073,7 @@
     },
     {
       "symbol": "L:pm.a(III)I#2",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#2",
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#2",
       "originalName": "var5",
       "renamedName": "integerLocal3",
       "declaration": {
@@ -375084,7 +375084,7 @@
     },
     {
       "symbol": "L:pm.a(III)I#3",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#3",
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#3",
       "originalName": "var6",
       "renamedName": "integerLocal4",
       "declaration": {
@@ -375095,7 +375095,7 @@
     },
     {
       "symbol": "L:pm.a(III)I#4",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#4",
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#4",
       "originalName": "var7",
       "renamedName": "integerLocal5",
       "declaration": {
@@ -375106,7 +375106,7 @@
     },
     {
       "symbol": "L:pm.a(III)I#5",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#5",
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#5",
       "originalName": "var8",
       "renamedName": "integerLocal6",
       "declaration": {
@@ -375117,7 +375117,7 @@
     },
     {
       "symbol": "L:pm.a(III)I#6",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#6",
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#6",
       "originalName": "stackIn_8_0",
       "renamedName": "stackIntegerLocal7",
       "declaration": {
@@ -375128,7 +375128,7 @@
     },
     {
       "symbol": "L:pm.a(III)I#7",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#7",
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#7",
       "originalName": "stackIn_14_0",
       "renamedName": "stackIntegerLocal8",
       "declaration": {
@@ -375139,7 +375139,7 @@
     },
     {
       "symbol": "L:pm.a(III)I#8",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#8",
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#8",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal9",
       "declaration": {
@@ -375150,7 +375150,7 @@
     },
     {
       "symbol": "L:pm.a(III)I#9",
-      "renamedSymbol": "L:PointerAndDialogLayoutState.findDialogButtonAt(III)I#9",
+      "renamedSymbol": "L:PointerAndDialogHitTestState.findDialogButtonAt(III)I#9",
       "originalName": "var3",
       "renamedName": "runtimeExceptionLocal10",
       "declaration": {
@@ -391342,7 +391342,7 @@
     },
     {
       "symbol": "L:qm.a(II)[Lck;#0",
-      "renamedSymbol": "L:QuickChatParameterKind.computeRgbSpriteArray1384(II)[LRgbSprite;#0",
+      "renamedSymbol": "L:QuickChatParameterKind.createCenterOnlyFrame(II)[LRgbSprite;#0",
       "originalName": "var3",
       "renamedName": "rgbSpriteArrayLocal1",
       "declaration": {
@@ -391353,7 +391353,7 @@
     },
     {
       "symbol": "L:qm.a(II)[Lck;#1",
-      "renamedSymbol": "L:QuickChatParameterKind.computeRgbSpriteArray1384(II)[LRgbSprite;#1",
+      "renamedSymbol": "L:QuickChatParameterKind.createCenterOnlyFrame(II)[LRgbSprite;#1",
       "originalName": "var2",
       "renamedName": "rgbSpriteArrayLocal2",
       "declaration": {
@@ -401660,7 +401660,7 @@
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#0",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#0",
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -401671,7 +401671,7 @@
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#1",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#1",
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#1",
       "originalName": "var9_int",
       "renamedName": "integerLocal2",
       "declaration": {
@@ -401682,7 +401682,7 @@
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#10",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#10",
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#10",
       "originalName": "decompiledCaughtParameter0",
       "renamedName": "caughtParameterLocal11",
       "declaration": {
@@ -401693,7 +401693,7 @@
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#2",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#2",
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#2",
       "originalName": "var10",
       "renamedName": "integerLocal3",
       "declaration": {
@@ -401704,7 +401704,7 @@
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#3",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#3",
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#3",
       "originalName": "var11",
       "renamedName": "integerLocal4",
       "declaration": {
@@ -401715,7 +401715,7 @@
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#4",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#4",
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#4",
       "originalName": "stackIn_8_0",
       "renamedName": "stackRuntimeExceptionLocal5",
       "declaration": {
@@ -401726,7 +401726,7 @@
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#5",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#5",
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#5",
       "originalName": "stackIn_8_1",
       "renamedName": "stackStringBuilderLocal6",
       "declaration": {
@@ -401737,7 +401737,7 @@
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#6",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#6",
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#6",
       "originalName": "stackIn_9_2",
       "renamedName": "stackStringLocal7",
       "declaration": {
@@ -401748,7 +401748,7 @@
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#7",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#7",
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#7",
       "originalName": "decompiledCaughtException",
       "renamedName": "caughtExceptionLocal8",
       "declaration": {
@@ -401759,7 +401759,7 @@
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#8",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#8",
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#8",
       "originalName": "var9_intLifetime1",
       "renamedName": "integerLocal9",
       "declaration": {
@@ -401770,7 +401770,7 @@
     },
     {
       "symbol": "L:sh.a(IIIIIIILck;I)V#9",
-      "renamedSymbol": "L:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#9",
+      "renamedSymbol": "L:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#9",
       "originalName": "var10Lifetime1",
       "renamedName": "integerLocal10",
       "declaration": {
@@ -411373,7 +411373,7 @@
     },
     {
       "symbol": "L:th.a(Lui;I)V#0",
-      "renamedSymbol": "L:MatchMusicAndLobbyRequests.queueMatchMusicTrack(LMusicTrack;I)V#0",
+      "renamedSymbol": "L:MatchMusicAndLobbyRequests.queueMatchMusicAtOrder(LMusicTrack;I)V#0",
       "originalName": "runtimeException",
       "renamedName": "runtimeException",
       "declaration": {
@@ -414222,7 +414222,7 @@
     },
     {
       "symbol": "L:uh.a(I)V#0",
-      "renamedSymbol": "L:IterableNodeCollection.performAction1656(I)V#0",
+      "renamedSymbol": "L:IterableNodeCollection.pushRasterState(I)V#0",
       "originalName": "dupTemp$0",
       "renamedName": "cachedMixedSupport144Local1",
       "declaration": {
@@ -414233,7 +414233,7 @@
     },
     {
       "symbol": "L:uh.a(I)V#1",
-      "renamedSymbol": "L:IterableNodeCollection.performAction1656(I)V#1",
+      "renamedSymbol": "L:IterableNodeCollection.pushRasterState(I)V#1",
       "originalName": "var2",
       "renamedName": "mixedSupport144Local2",
       "declaration": {
@@ -414244,7 +414244,7 @@
     },
     {
       "symbol": "L:uh.a(I)V#2",
-      "renamedSymbol": "L:IterableNodeCollection.performAction1656(I)V#2",
+      "renamedSymbol": "L:IterableNodeCollection.pushRasterState(I)V#2",
       "originalName": "var1",
       "renamedName": "mixedSupport144Local3",
       "declaration": {
@@ -432284,9 +432284,9 @@
     },
     {
       "symbol": "M:c.a(BIIIIII)V",
-      "renamedSymbol": "M:WidgetThemeAndTooltipRenderer.performAction0174(BIIIIII)V",
+      "renamedSymbol": "M:WidgetThemeAndTooltipRenderer.fillThemeRectangleWithOpacity(BIIIIII)V",
       "originalName": "a",
-      "renamedName": "performAction0174",
+      "renamedName": "fillThemeRectangleWithOpacity",
       "declaration": {
         "file": "c.java",
         "start": 587,
@@ -432317,9 +432317,9 @@
     },
     {
       "symbol": "M:c.a(IIIIBI)V",
-      "renamedSymbol": "M:WidgetThemeAndTooltipRenderer.performAction0176(IIIIBI)V",
+      "renamedSymbol": "M:WidgetThemeAndTooltipRenderer.drawThemeLine(IIIIBI)V",
       "originalName": "a",
-      "renamedName": "performAction0176",
+      "renamedName": "drawThemeLine",
       "declaration": {
         "file": "c.java",
         "start": 9153,
@@ -432856,9 +432856,9 @@
     },
     {
       "symbol": "M:ce.a(IIIII)[Lck;",
-      "renamedSymbol": "M:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;",
+      "renamedSymbol": "M:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;",
       "originalName": "a",
-      "renamedName": "computeRgbSpriteArray0211",
+      "renamedName": "buildSolidNineSliceFrame",
       "declaration": {
         "file": "ce.java",
         "start": 26825,
@@ -436596,9 +436596,9 @@
     },
     {
       "symbol": "M:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;",
-      "renamedSymbol": "M:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;",
+      "renamedSymbol": "M:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;",
       "originalName": "a",
-      "renamedName": "computeRgbSpriteArray0463",
+      "renamedName": "loadTrimmedNineSliceFramesByName",
       "declaration": {
         "file": "ek.java",
         "start": 4706,
@@ -436772,9 +436772,9 @@
     },
     {
       "symbol": "M:em.a(I)V",
-      "renamedSymbol": "M:QuickChatCategoryArchive.performAction0472(I)V",
+      "renamedSymbol": "M:QuickChatCategoryArchive.showClientProgressPanel(I)V",
       "originalName": "a",
-      "renamedName": "performAction0472",
+      "renamedName": "showClientProgressPanel",
       "declaration": {
         "file": "em.java",
         "start": 1330,
@@ -437861,9 +437861,9 @@
     },
     {
       "symbol": "M:fn.a(Lji;Lji;Lji;I)V",
-      "renamedSymbol": "M:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V",
+      "renamedSymbol": "M:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V",
       "originalName": "a",
-      "renamedName": "performAction0548",
+      "renamedName": "loadCommonInterfaceAssets",
       "declaration": {
         "file": "fn.java",
         "start": 462,
@@ -438323,9 +438323,9 @@
     },
     {
       "symbol": "M:gg.a(IIIII)V",
-      "renamedSymbol": "M:AbstractSprite.performAction0579(IIIII)V",
+      "renamedSymbol": "M:AbstractSprite.pushAndIntersectRasterClip(IIIII)V",
       "originalName": "a",
-      "renamedName": "performAction0579",
+      "renamedName": "pushAndIntersectRasterClip",
       "declaration": {
         "file": "gg.java",
         "start": 3289,
@@ -440567,9 +440567,9 @@
     },
     {
       "symbol": "M:ib.l(I)I",
-      "renamedSymbol": "M:FullscreenStatusDialog.computeInteger0700(I)I",
+      "renamedSymbol": "M:FullscreenStatusDialog.pollArchiveNetwork(I)I",
       "originalName": "l",
-      "renamedName": "computeInteger0700",
+      "renamedName": "pollArchiveNetwork",
       "declaration": {
         "file": "ib.java",
         "start": 13400,
@@ -446661,9 +446661,9 @@
     },
     {
       "symbol": "M:mk.a(B)V",
-      "renamedSymbol": "M:ByteStorage.performAction1060(B)V",
+      "renamedSymbol": "M:ByteStorage.popRasterState(B)V",
       "originalName": "a",
-      "renamedName": "performAction1060",
+      "renamedName": "popRasterState",
       "declaration": {
         "file": "mk.java",
         "start": 1082,
@@ -450500,7 +450500,7 @@
     },
     {
       "symbol": "M:pm.a(I)V",
-      "renamedSymbol": "M:PointerAndDialogLayoutState.clearStaticReferences(I)V",
+      "renamedSymbol": "M:PointerAndDialogHitTestState.clearStaticReferences(I)V",
       "originalName": "a",
       "renamedName": "clearStaticReferences",
       "declaration": {
@@ -450511,7 +450511,7 @@
     },
     {
       "symbol": "M:pm.a(III)I",
-      "renamedSymbol": "M:PointerAndDialogLayoutState.findDialogButtonAt(III)I",
+      "renamedSymbol": "M:PointerAndDialogHitTestState.findDialogButtonAt(III)I",
       "originalName": "a",
       "renamedName": "findDialogButtonAt",
       "declaration": {
@@ -452359,9 +452359,9 @@
     },
     {
       "symbol": "M:qm.a(II)[Lck;",
-      "renamedSymbol": "M:QuickChatParameterKind.computeRgbSpriteArray1384(II)[LRgbSprite;",
+      "renamedSymbol": "M:QuickChatParameterKind.createCenterOnlyFrame(II)[LRgbSprite;",
       "originalName": "a",
-      "renamedName": "computeRgbSpriteArray1384",
+      "renamedName": "createCenterOnlyFrame",
       "declaration": {
         "file": "qm.java",
         "start": 6288,
@@ -454251,9 +454251,9 @@
     },
     {
       "symbol": "M:sh.a(IIIIIIILck;I)V",
-      "renamedSymbol": "M:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V",
+      "renamedSymbol": "M:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V",
       "originalName": "a",
-      "renamedName": "performAction1495",
+      "renamedName": "drawClippedSpriteEdgeGlow",
       "declaration": {
         "file": "sh.java",
         "start": 4018,
@@ -455846,9 +455846,9 @@
     },
     {
       "symbol": "M:th.a(Lui;I)V",
-      "renamedSymbol": "M:MatchMusicAndLobbyRequests.queueMatchMusicTrack(LMusicTrack;I)V",
+      "renamedSymbol": "M:MatchMusicAndLobbyRequests.queueMatchMusicAtOrder(LMusicTrack;I)V",
       "originalName": "a",
-      "renamedName": "queueMatchMusicTrack",
+      "renamedName": "queueMatchMusicAtOrder",
       "declaration": {
         "file": "th.java",
         "start": 144,
@@ -456605,9 +456605,9 @@
     },
     {
       "symbol": "M:uh.a(I)V",
-      "renamedSymbol": "M:IterableNodeCollection.performAction1656(I)V",
+      "renamedSymbol": "M:IterableNodeCollection.pushRasterState(I)V",
       "originalName": "a",
-      "renamedName": "performAction1656",
+      "renamedName": "pushRasterState",
       "declaration": {
         "file": "uh.java",
         "start": 3161,
@@ -465537,7 +465537,7 @@
     },
     {
       "symbol": "P:c.a(BIIIIII)V#0",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0174(BIIIIII)V#0",
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.fillThemeRectangleWithOpacity(BIIIIII)V#0",
       "originalName": "param0",
       "renamedName": "byteArgument1",
       "declaration": {
@@ -465548,7 +465548,7 @@
     },
     {
       "symbol": "P:c.a(BIIIIII)V#1",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0174(BIIIIII)V#1",
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.fillThemeRectangleWithOpacity(BIIIIII)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -465559,7 +465559,7 @@
     },
     {
       "symbol": "P:c.a(BIIIIII)V#2",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0174(BIIIIII)V#2",
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.fillThemeRectangleWithOpacity(BIIIIII)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -465570,7 +465570,7 @@
     },
     {
       "symbol": "P:c.a(BIIIIII)V#3",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0174(BIIIIII)V#3",
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.fillThemeRectangleWithOpacity(BIIIIII)V#3",
       "originalName": "param3",
       "renamedName": "integerArgument4",
       "declaration": {
@@ -465581,7 +465581,7 @@
     },
     {
       "symbol": "P:c.a(BIIIIII)V#4",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0174(BIIIIII)V#4",
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.fillThemeRectangleWithOpacity(BIIIIII)V#4",
       "originalName": "param4",
       "renamedName": "integerArgument5",
       "declaration": {
@@ -465592,7 +465592,7 @@
     },
     {
       "symbol": "P:c.a(BIIIIII)V#5",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0174(BIIIIII)V#5",
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.fillThemeRectangleWithOpacity(BIIIIII)V#5",
       "originalName": "param5",
       "renamedName": "integerArgument6",
       "declaration": {
@@ -465603,7 +465603,7 @@
     },
     {
       "symbol": "P:c.a(BIIIIII)V#6",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0174(BIIIIII)V#6",
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.fillThemeRectangleWithOpacity(BIIIIII)V#6",
       "originalName": "param6",
       "renamedName": "integerArgument7",
       "declaration": {
@@ -465669,7 +465669,7 @@
     },
     {
       "symbol": "P:c.a(IIIIBI)V#0",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0176(IIIIBI)V#0",
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.drawThemeLine(IIIIBI)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -465680,7 +465680,7 @@
     },
     {
       "symbol": "P:c.a(IIIIBI)V#1",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0176(IIIIBI)V#1",
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.drawThemeLine(IIIIBI)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -465691,7 +465691,7 @@
     },
     {
       "symbol": "P:c.a(IIIIBI)V#2",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0176(IIIIBI)V#2",
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.drawThemeLine(IIIIBI)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -465702,7 +465702,7 @@
     },
     {
       "symbol": "P:c.a(IIIIBI)V#3",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0176(IIIIBI)V#3",
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.drawThemeLine(IIIIBI)V#3",
       "originalName": "param3",
       "renamedName": "integerArgument4",
       "declaration": {
@@ -465713,7 +465713,7 @@
     },
     {
       "symbol": "P:c.a(IIIIBI)V#4",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0176(IIIIBI)V#4",
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.drawThemeLine(IIIIBI)V#4",
       "originalName": "param4",
       "renamedName": "byteArgument5",
       "declaration": {
@@ -465724,7 +465724,7 @@
     },
     {
       "symbol": "P:c.a(IIIIBI)V#5",
-      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.performAction0176(IIIIBI)V#5",
+      "renamedSymbol": "P:WidgetThemeAndTooltipRenderer.drawThemeLine(IIIIBI)V#5",
       "originalName": "param5",
       "renamedName": "integerArgument6",
       "declaration": {
@@ -467198,7 +467198,7 @@
     },
     {
       "symbol": "P:ce.a(IIIII)[Lck;#0",
-      "renamedSymbol": "P:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#0",
+      "renamedSymbol": "P:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -467209,7 +467209,7 @@
     },
     {
       "symbol": "P:ce.a(IIIII)[Lck;#1",
-      "renamedSymbol": "P:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#1",
+      "renamedSymbol": "P:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -467220,7 +467220,7 @@
     },
     {
       "symbol": "P:ce.a(IIIII)[Lck;#2",
-      "renamedSymbol": "P:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#2",
+      "renamedSymbol": "P:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -467231,7 +467231,7 @@
     },
     {
       "symbol": "P:ce.a(IIIII)[Lck;#3",
-      "renamedSymbol": "P:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#3",
+      "renamedSymbol": "P:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#3",
       "originalName": "param3",
       "renamedName": "integerArgument4",
       "declaration": {
@@ -467242,7 +467242,7 @@
     },
     {
       "symbol": "P:ce.a(IIIII)[Lck;#4",
-      "renamedSymbol": "P:UiComponent.computeRgbSpriteArray0211(IIIII)[LRgbSprite;#4",
+      "renamedSymbol": "P:UiComponent.buildSolidNineSliceFrame(IIIII)[LRgbSprite;#4",
       "originalName": "param4",
       "renamedName": "integerArgument5",
       "declaration": {
@@ -479188,7 +479188,7 @@
     },
     {
       "symbol": "P:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#0",
-      "renamedSymbol": "P:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#0",
+      "renamedSymbol": "P:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#0",
       "originalName": "param0",
       "renamedName": "stringArgument1",
       "declaration": {
@@ -479199,7 +479199,7 @@
     },
     {
       "symbol": "P:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#1",
-      "renamedSymbol": "P:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#1",
+      "renamedSymbol": "P:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#1",
       "originalName": "param1",
       "renamedName": "stringArgument2",
       "declaration": {
@@ -479210,7 +479210,7 @@
     },
     {
       "symbol": "P:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#2",
-      "renamedSymbol": "P:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#2",
+      "renamedSymbol": "P:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -479221,7 +479221,7 @@
     },
     {
       "symbol": "P:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;#3",
-      "renamedSymbol": "P:InteractiveComponent.computeRgbSpriteArray0463(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#3",
+      "renamedSymbol": "P:InteractiveComponent.loadTrimmedNineSliceFramesByName(Ljava/lang/String;Ljava/lang/String;ILResourceArchive;)[LRgbSprite;#3",
       "originalName": "param3",
       "renamedName": "resourceArchiveArgument4",
       "declaration": {
@@ -479551,7 +479551,7 @@
     },
     {
       "symbol": "P:em.a(I)V#0",
-      "renamedSymbol": "P:QuickChatCategoryArchive.performAction0472(I)V#0",
+      "renamedSymbol": "P:QuickChatCategoryArchive.showClientProgressPanel(I)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -481905,7 +481905,7 @@
     },
     {
       "symbol": "P:fn.a(Lji;Lji;Lji;I)V#0",
-      "renamedSymbol": "P:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#0",
+      "renamedSymbol": "P:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#0",
       "originalName": "param0",
       "renamedName": "resourceArchiveArgument1",
       "declaration": {
@@ -481916,7 +481916,7 @@
     },
     {
       "symbol": "P:fn.a(Lji;Lji;Lji;I)V#1",
-      "renamedSymbol": "P:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#1",
+      "renamedSymbol": "P:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#1",
       "originalName": "param1",
       "renamedName": "resourceArchiveArgument2",
       "declaration": {
@@ -481927,7 +481927,7 @@
     },
     {
       "symbol": "P:fn.a(Lji;Lji;Lji;I)V#2",
-      "renamedSymbol": "P:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#2",
+      "renamedSymbol": "P:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#2",
       "originalName": "param2",
       "renamedName": "resourceArchiveArgument3",
       "declaration": {
@@ -481938,7 +481938,7 @@
     },
     {
       "symbol": "P:fn.a(Lji;Lji;Lji;I)V#3",
-      "renamedSymbol": "P:DirectByteStorage.performAction0548(LResourceArchive;LResourceArchive;LResourceArchive;I)V#3",
+      "renamedSymbol": "P:DirectByteStorage.loadCommonInterfaceAssets(LResourceArchive;LResourceArchive;LResourceArchive;I)V#3",
       "originalName": "param3",
       "renamedName": "integerArgument4",
       "declaration": {
@@ -483148,7 +483148,7 @@
     },
     {
       "symbol": "P:gg.a(IIIII)V#0",
-      "renamedSymbol": "P:AbstractSprite.performAction0579(IIIII)V#0",
+      "renamedSymbol": "P:AbstractSprite.pushAndIntersectRasterClip(IIIII)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -483159,7 +483159,7 @@
     },
     {
       "symbol": "P:gg.a(IIIII)V#1",
-      "renamedSymbol": "P:AbstractSprite.performAction0579(IIIII)V#1",
+      "renamedSymbol": "P:AbstractSprite.pushAndIntersectRasterClip(IIIII)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -483170,7 +483170,7 @@
     },
     {
       "symbol": "P:gg.a(IIIII)V#2",
-      "renamedSymbol": "P:AbstractSprite.performAction0579(IIIII)V#2",
+      "renamedSymbol": "P:AbstractSprite.pushAndIntersectRasterClip(IIIII)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -483181,7 +483181,7 @@
     },
     {
       "symbol": "P:gg.a(IIIII)V#3",
-      "renamedSymbol": "P:AbstractSprite.performAction0579(IIIII)V#3",
+      "renamedSymbol": "P:AbstractSprite.pushAndIntersectRasterClip(IIIII)V#3",
       "originalName": "param3",
       "renamedName": "integerArgument4",
       "declaration": {
@@ -483192,7 +483192,7 @@
     },
     {
       "symbol": "P:gg.a(IIIII)V#4",
-      "renamedSymbol": "P:AbstractSprite.performAction0579(IIIII)V#4",
+      "renamedSymbol": "P:AbstractSprite.pushAndIntersectRasterClip(IIIII)V#4",
       "originalName": "param4",
       "renamedName": "integerArgument5",
       "declaration": {
@@ -488527,7 +488527,7 @@
     },
     {
       "symbol": "P:ib.l(I)I#0",
-      "renamedSymbol": "P:FullscreenStatusDialog.computeInteger0700(I)I#0",
+      "renamedSymbol": "P:FullscreenStatusDialog.pollArchiveNetwork(I)I#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -504543,7 +504543,7 @@
     },
     {
       "symbol": "P:mk.a(B)V#0",
-      "renamedSymbol": "P:ByteStorage.performAction1060(B)V#0",
+      "renamedSymbol": "P:ByteStorage.popRasterState(B)V#0",
       "originalName": "param0",
       "renamedName": "byteArgument1",
       "declaration": {
@@ -514905,7 +514905,7 @@
     },
     {
       "symbol": "P:pm.a(I)V#0",
-      "renamedSymbol": "P:PointerAndDialogLayoutState.clearStaticReferences(I)V#0",
+      "renamedSymbol": "P:PointerAndDialogHitTestState.clearStaticReferences(I)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -514916,7 +514916,7 @@
     },
     {
       "symbol": "P:pm.a(III)I#0",
-      "renamedSymbol": "P:PointerAndDialogLayoutState.findDialogButtonAt(III)I#0",
+      "renamedSymbol": "P:PointerAndDialogHitTestState.findDialogButtonAt(III)I#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -514927,7 +514927,7 @@
     },
     {
       "symbol": "P:pm.a(III)I#1",
-      "renamedSymbol": "P:PointerAndDialogLayoutState.findDialogButtonAt(III)I#1",
+      "renamedSymbol": "P:PointerAndDialogHitTestState.findDialogButtonAt(III)I#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -514938,7 +514938,7 @@
     },
     {
       "symbol": "P:pm.a(III)I#2",
-      "renamedSymbol": "P:PointerAndDialogLayoutState.findDialogButtonAt(III)I#2",
+      "renamedSymbol": "P:PointerAndDialogHitTestState.findDialogButtonAt(III)I#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -519998,7 +519998,7 @@
     },
     {
       "symbol": "P:qm.a(II)[Lck;#0",
-      "renamedSymbol": "P:QuickChatParameterKind.computeRgbSpriteArray1384(II)[LRgbSprite;#0",
+      "renamedSymbol": "P:QuickChatParameterKind.createCenterOnlyFrame(II)[LRgbSprite;#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -520009,7 +520009,7 @@
     },
     {
       "symbol": "P:qm.a(II)[Lck;#1",
-      "renamedSymbol": "P:QuickChatParameterKind.computeRgbSpriteArray1384(II)[LRgbSprite;#1",
+      "renamedSymbol": "P:QuickChatParameterKind.createCenterOnlyFrame(II)[LRgbSprite;#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -525157,7 +525157,7 @@
     },
     {
       "symbol": "P:sh.a(IIIIIIILck;I)V#0",
-      "renamedSymbol": "P:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#0",
+      "renamedSymbol": "P:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -525168,7 +525168,7 @@
     },
     {
       "symbol": "P:sh.a(IIIIIIILck;I)V#1",
-      "renamedSymbol": "P:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#1",
+      "renamedSymbol": "P:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -525179,7 +525179,7 @@
     },
     {
       "symbol": "P:sh.a(IIIIIIILck;I)V#2",
-      "renamedSymbol": "P:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#2",
+      "renamedSymbol": "P:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#2",
       "originalName": "param2",
       "renamedName": "integerArgument3",
       "declaration": {
@@ -525190,7 +525190,7 @@
     },
     {
       "symbol": "P:sh.a(IIIIIIILck;I)V#3",
-      "renamedSymbol": "P:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#3",
+      "renamedSymbol": "P:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#3",
       "originalName": "param3",
       "renamedName": "integerArgument4",
       "declaration": {
@@ -525201,7 +525201,7 @@
     },
     {
       "symbol": "P:sh.a(IIIIIIILck;I)V#4",
-      "renamedSymbol": "P:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#4",
+      "renamedSymbol": "P:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#4",
       "originalName": "param4",
       "renamedName": "integerArgument5",
       "declaration": {
@@ -525212,7 +525212,7 @@
     },
     {
       "symbol": "P:sh.a(IIIIIIILck;I)V#5",
-      "renamedSymbol": "P:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#5",
+      "renamedSymbol": "P:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#5",
       "originalName": "param5",
       "renamedName": "integerArgument6",
       "declaration": {
@@ -525223,7 +525223,7 @@
     },
     {
       "symbol": "P:sh.a(IIIIIIILck;I)V#6",
-      "renamedSymbol": "P:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#6",
+      "renamedSymbol": "P:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#6",
       "originalName": "param6",
       "renamedName": "integerArgument7",
       "declaration": {
@@ -525234,7 +525234,7 @@
     },
     {
       "symbol": "P:sh.a(IIIIIIILck;I)V#7",
-      "renamedSymbol": "P:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#7",
+      "renamedSymbol": "P:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#7",
       "originalName": "param7",
       "renamedName": "rgbSpriteArgument8",
       "declaration": {
@@ -525245,7 +525245,7 @@
     },
     {
       "symbol": "P:sh.a(IIIIIIILck;I)V#8",
-      "renamedSymbol": "P:GameAssets.performAction1495(IIIIIIILRgbSprite;I)V#8",
+      "renamedSymbol": "P:GameAssets.drawClippedSpriteEdgeGlow(IIIIIIILRgbSprite;I)V#8",
       "originalName": "param8",
       "renamedName": "integerArgument9",
       "declaration": {
@@ -529271,7 +529271,7 @@
     },
     {
       "symbol": "P:th.a(Lui;I)V#0",
-      "renamedSymbol": "P:MatchMusicAndLobbyRequests.queueMatchMusicTrack(LMusicTrack;I)V#0",
+      "renamedSymbol": "P:MatchMusicAndLobbyRequests.queueMatchMusicAtOrder(LMusicTrack;I)V#0",
       "originalName": "param0",
       "renamedName": "musicTrackArgument1",
       "declaration": {
@@ -529282,7 +529282,7 @@
     },
     {
       "symbol": "P:th.a(Lui;I)V#1",
-      "renamedSymbol": "P:MatchMusicAndLobbyRequests.queueMatchMusicTrack(LMusicTrack;I)V#1",
+      "renamedSymbol": "P:MatchMusicAndLobbyRequests.queueMatchMusicAtOrder(LMusicTrack;I)V#1",
       "originalName": "param1",
       "renamedName": "integerArgument2",
       "declaration": {
@@ -530789,7 +530789,7 @@
     },
     {
       "symbol": "P:uh.a(I)V#0",
-      "renamedSymbol": "P:IterableNodeCollection.performAction1656(I)V#0",
+      "renamedSymbol": "P:IterableNodeCollection.pushRasterState(I)V#0",
       "originalName": "param0",
       "renamedName": "integerArgument1",
       "declaration": {
@@ -537305,7 +537305,7 @@
       "original": "a.java",
       "renamed": "DefaultTextWidgetRenderer.java",
       "inputSha256": "8a2878feda6b80acacf6a2ef30d74f85ab85e52af30e16498630be694d5e9c83",
-      "outputSha256": "0530a0519206a33caa07f3832fbfa31e29929426dda7419795fc890cc2d5fdd7",
+      "outputSha256": "986625674f55b69ed24f655f2cc3243d73ca3b12a9442838d393d1c3e2750832",
       "edits": [
         {
           "start": 44,
@@ -539580,7 +539580,7 @@
           "end": 7374,
           "symbol": "M:gg.a(IIIII)V",
           "original": "a",
-          "renamed": "performAction0579"
+          "renamed": "pushAndIntersectRasterClip"
         },
         {
           "start": 7375,
@@ -539713,7 +539713,7 @@
           "end": 7543,
           "symbol": "M:c.a(IIIIBI)V",
           "original": "a",
-          "renamed": "performAction0176"
+          "renamed": "drawThemeLine"
         },
         {
           "start": 7544,
@@ -539762,7 +539762,7 @@
           "end": 7614,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 7653,
@@ -542331,7 +542331,7 @@
           "end": 17330,
           "symbol": "M:gg.a(IIIII)V",
           "original": "a",
-          "renamed": "performAction0579"
+          "renamed": "pushAndIntersectRasterClip"
         },
         {
           "start": 17331,
@@ -542709,7 +542709,7 @@
           "end": 18182,
           "symbol": "M:c.a(BIIIIII)V",
           "original": "a",
-          "renamed": "performAction0174"
+          "renamed": "fillThemeRectangleWithOpacity"
         },
         {
           "start": 18196,
@@ -542849,7 +542849,7 @@
           "end": 18406,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 18445,
@@ -544543,7 +544543,7 @@
           "end": 24719,
           "symbol": "M:gg.a(IIIII)V",
           "original": "a",
-          "renamed": "performAction0579"
+          "renamed": "pushAndIntersectRasterClip"
         },
         {
           "start": 24720,
@@ -545390,7 +545390,7 @@
           "end": 26671,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 26746,
@@ -563594,7 +563594,7 @@
       "original": "ak.java",
       "renamed": "LobbySocialTabs.java",
       "inputSha256": "061e302701b16c3ff89c49c3d47407b43acf343ddefd381fa851c17bd70caec5",
-      "outputSha256": "b5fe208509301cdf7afcf2cd6293fcd560503ba520bbc5ae22b2c49e4849c342",
+      "outputSha256": "1d250d838448aca5d7fe7d54c405a9aa2babf0a23a1c95fac4be2f48f2411e3e",
       "edits": [
         {
           "start": 50,
@@ -564287,7 +564287,7 @@
           "end": 1451,
           "symbol": "M:sh.a(IIIIIIILck;I)V",
           "original": "a",
-          "renamed": "performAction1495"
+          "renamed": "drawClippedSpriteEdgeGlow"
         },
         {
           "start": 1466,
@@ -579665,7 +579665,7 @@
       "original": "bb.java",
       "renamed": "LobbyAssetsAndLogoEffects.java",
       "inputSha256": "5c58737a183299e590931a3f1be71b783ec47465ed8957412377c4793778205d",
-      "outputSha256": "ba748f6ba33ef15cda75e0d842faa84c0071feae29e46250f48b9cd15e031df5",
+      "outputSha256": "ae967343ed25a6ff632c67bafb4ad125fc2cd4f3e069ee43611d5c1a14320cc2",
       "edits": [
         {
           "start": 50,
@@ -580022,7 +580022,7 @@
           "end": 745,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 828,
@@ -588619,7 +588619,7 @@
       "original": "bc.java",
       "renamed": "StatefulWidgetPainter.java",
       "inputSha256": "a78e191313c2aad0edae9959c9cf820e5c14b0b78fee6b54166a4d4ac84d60e5",
-      "outputSha256": "17c56dbcaa1aa1778390f83d36b927537df5abbb9bf32dfa40dde39bc70da512",
+      "outputSha256": "c6455c5a4a177935655867bacdee4fcc737c8aa6386b30f79dc49b7deb70d4bc",
       "edits": [
         {
           "start": 50,
@@ -590586,7 +590586,7 @@
           "end": 6458,
           "symbol": "M:gg.a(IIIII)V",
           "original": "a",
-          "renamed": "performAction0579"
+          "renamed": "pushAndIntersectRasterClip"
         },
         {
           "start": 6459,
@@ -591237,7 +591237,7 @@
           "end": 7989,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 8016,
@@ -592274,7 +592274,7 @@
       "original": "bd.java",
       "renamed": "FunOrbClient.java",
       "inputSha256": "358bafbd0819303ebe572e323a1f53f866e3668a85faa63c2e4a806f5f391336",
-      "outputSha256": "34d11745ae24a917023ca478d4d8aff34a9b249f903df246c5b08420f25b0e56",
+      "outputSha256": "e3598b3cc3b7ceff411bf409556f9d1ad479bc2d06b6b43109fa1a99ae0b4063",
       "edits": [
         {
           "start": 53,
@@ -595494,7 +595494,7 @@
           "end": 10517,
           "symbol": "M:ib.l(I)I",
           "original": "l",
-          "renamed": "computeInteger0700"
+          "renamed": "pollArchiveNetwork"
         },
         {
           "start": 10540,
@@ -614486,7 +614486,7 @@
       "original": "bl.java",
       "renamed": "ModalDialog.java",
       "inputSha256": "4e886e5f1b9b1da58de6e6000df1061100b1b30ebcdf97322485b54f6725c3f6",
-      "outputSha256": "98c3fb8ac3b1e247774fd0c7bb1fb486d793b25c37fcfafbb5bd2799ee7d6a80",
+      "outputSha256": "24765f6b9931d3f0c4263e022c5ca853e67d3c0bc8b660f00e3167eb80d1e716",
       "edits": [
         {
           "start": 53,
@@ -615060,7 +615060,7 @@
           "end": 1448,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 1469,
@@ -620786,7 +620786,7 @@
           "end": 14429,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 14430,
@@ -626200,7 +626200,7 @@
       "original": "c.java",
       "renamed": "WidgetThemeAndTooltipRenderer.java",
       "inputSha256": "24181645828ef6d172211393d14034e44aeb9788a9b77c10000c1e46e0673dd3",
-      "outputSha256": "508b53f5a94ca60ccda3161d528fe8daea9d55a743bfa799140023901d3689fd",
+      "outputSha256": "e46d2d2ca95d32294992392cebb70d7627f829ab0a41232d91a9840eb681c3bd",
       "edits": [
         {
           "start": 50,
@@ -626445,7 +626445,7 @@
           "end": 588,
           "symbol": "M:c.a(BIIIIII)V",
           "original": "a",
-          "renamed": "performAction0174"
+          "renamed": "fillThemeRectangleWithOpacity"
         },
         {
           "start": 594,
@@ -627992,7 +627992,7 @@
           "end": 5347,
           "symbol": "M:qm.a(II)[Lck;",
           "original": "a",
-          "renamed": "computeRgbSpriteArray1384"
+          "renamed": "createCenterOnlyFrame"
         },
         {
           "start": 5379,
@@ -628027,7 +628027,7 @@
           "end": 5405,
           "symbol": "M:qm.a(II)[Lck;",
           "original": "a",
-          "renamed": "computeRgbSpriteArray1384"
+          "renamed": "createCenterOnlyFrame"
         },
         {
           "start": 5420,
@@ -629336,7 +629336,7 @@
           "end": 9154,
           "symbol": "M:c.a(IIIIBI)V",
           "original": "a",
-          "renamed": "performAction0176"
+          "renamed": "drawThemeLine"
         },
         {
           "start": 9159,
@@ -630827,7 +630827,7 @@
           "end": 13210,
           "symbol": "M:c.a(IIIIBI)V",
           "original": "a",
-          "renamed": "performAction0176"
+          "renamed": "drawThemeLine"
         },
         {
           "start": 13310,
@@ -643485,7 +643485,7 @@
       "original": "ce.java",
       "renamed": "UiComponent.java",
       "inputSha256": "10669f9a7547461f4f2d6ef3afffea9698c6bc7b7c16499323f7a800db2d9744",
-      "outputSha256": "d9f8c51422c5975baf412a30b1a57b144ee5c0b014a9240b174f42e42ab523a7",
+      "outputSha256": "bd0b0ebec3865208f92843f824e8da8e26c5eb145814b20ed112fa5497ccc538",
       "edits": [
         {
           "start": 65,
@@ -647202,7 +647202,7 @@
           "end": 13528,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 13529,
@@ -648602,7 +648602,7 @@
           "end": 17738,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 17739,
@@ -649127,7 +649127,7 @@
           "end": 19055,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 19056,
@@ -649386,7 +649386,7 @@
           "end": 19667,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 19668,
@@ -649722,7 +649722,7 @@
           "end": 20489,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 20490,
@@ -651206,7 +651206,7 @@
           "end": 26826,
           "symbol": "M:ce.a(IIIII)[Lck;",
           "original": "a",
-          "renamed": "computeRgbSpriteArray0211"
+          "renamed": "buildSolidNineSliceFrame"
         },
         {
           "start": 26831,
@@ -661660,7 +661660,7 @@
       "original": "ch.java",
       "renamed": "LobbyPanelRenderer.java",
       "inputSha256": "f7be6ce0109e37f15df35f92d25c0d9ba6c81766d3314bd1eecd4fe4487c2b01",
-      "outputSha256": "9ff5cf3f80ecbef4b3437268bd47417195bcfa4d2ae4e0deace46dcab67e06cc",
+      "outputSha256": "3d59735603e6b8acb93813c4f3b0a9c523e5327bd7d4e3630e64cdf0639a8fb7",
       "edits": [
         {
           "start": 50,
@@ -662332,7 +662332,7 @@
           "end": 2381,
           "symbol": "M:gg.a(IIIII)V",
           "original": "a",
-          "renamed": "performAction0579"
+          "renamed": "pushAndIntersectRasterClip"
         },
         {
           "start": 2398,
@@ -663578,7 +663578,7 @@
           "end": 5250,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 5305,
@@ -664712,7 +664712,7 @@
           "end": 7803,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 7844,
@@ -708321,7 +708321,7 @@
       "original": "client.java",
       "renamed": "DekoBlokoClient.java",
       "inputSha256": "762f5e43ad92e5c59eb72fec239e808c117daf40f5ad8dc76e6e4bdc4a4cf96f",
-      "outputSha256": "ac74585916f200fe26ba20b9359d70a30e207cc7b8f5c5639e328b0347650ef5",
+      "outputSha256": "5950ff1ef9adee6dc4a570c48dcd942de27301c87fe1db163bbdbe0a83d4bcaf",
       "edits": [
         {
           "start": 57,
@@ -711198,7 +711198,7 @@
           "end": 7068,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 7069,
@@ -727026,7 +727026,7 @@
           "end": 53181,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 53182,
@@ -751541,7 +751541,7 @@
           "end": 110340,
           "symbol": "M:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;",
           "original": "a",
-          "renamed": "computeRgbSpriteArray0463"
+          "renamed": "loadTrimmedNineSliceFramesByName"
         },
         {
           "start": 110361,
@@ -751590,7 +751590,7 @@
           "end": 110423,
           "symbol": "M:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;",
           "original": "a",
-          "renamed": "computeRgbSpriteArray0463"
+          "renamed": "loadTrimmedNineSliceFramesByName"
         },
         {
           "start": 110457,
@@ -780126,7 +780126,7 @@
       "original": "de.java",
       "renamed": "LabeledWidgetContainer.java",
       "inputSha256": "44a8bb2880ea26a569ea8bed47200534f794071330d80824db23ca3d248971dd",
-      "outputSha256": "0e3439f3f8b89a58aeda8cd293a65d18c2d714f5e6238bc579a16857e2d129d7",
+      "outputSha256": "dcbfc6359acc3ba5c898546b89a359ef6ba61e38201e80338d1dcc9ebf8f9b30",
       "edits": [
         {
           "start": 50,
@@ -782940,7 +782940,7 @@
           "end": 7594,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 7595,
@@ -782954,7 +782954,7 @@
           "end": 7599,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 7600,
@@ -809122,7 +809122,7 @@
       "original": "ef.java",
       "renamed": "AlphaWidgetContainer.java",
       "inputSha256": "e919a903f7d3d77d9385c860a02a97faba6aced709293a591b0b99655e9b5d32",
-      "outputSha256": "5a652f87f373815bd75ecc8e7993c5aecf4d055f22cf109d229d4f1c134d409c",
+      "outputSha256": "9725e047ada0566f0c5826b51ca9e13b26f2b25afd5954fe6605a2a5d5291e20",
       "edits": [
         {
           "start": 50,
@@ -809528,7 +809528,7 @@
           "end": 1173,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 1196,
@@ -809766,7 +809766,7 @@
           "end": 1796,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 1817,
@@ -839731,7 +839731,7 @@
       "original": "ek.java",
       "renamed": "InteractiveComponent.java",
       "inputSha256": "2e7c2c3208f0955b2e53b68c639d2c6fdfc76158af11f9273583c57ba0b743dc",
-      "outputSha256": "64d61d5ac69e8b9fa381031727729b23994915bde69f8f4fe4340215a516cd6c",
+      "outputSha256": "1a08462df45e5d9631bf4679218dc50a644a500dfa1bfdfe36f23838d05fbe3b",
       "edits": [
         {
           "start": 65,
@@ -840942,7 +840942,7 @@
           "end": 4707,
           "symbol": "M:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;",
           "original": "a",
-          "renamed": "computeRgbSpriteArray0463"
+          "renamed": "loadTrimmedNineSliceFramesByName"
         },
         {
           "start": 4715,
@@ -841187,7 +841187,7 @@
           "end": 5419,
           "symbol": "M:ek.a(Ljava/lang/String;Ljava/lang/String;ILji;)[Lck;",
           "original": "a",
-          "renamed": "computeRgbSpriteArray0463"
+          "renamed": "loadTrimmedNineSliceFramesByName"
         },
         {
           "start": 5456,
@@ -842034,7 +842034,7 @@
           "end": 9027,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 9028,
@@ -842097,7 +842097,7 @@
           "end": 9126,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 9127,
@@ -842132,7 +842132,7 @@
           "end": 9200,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 9201,
@@ -844550,7 +844550,7 @@
       "original": "em.java",
       "renamed": "QuickChatCategoryArchive.java",
       "inputSha256": "b80ba9ad5f27351207c926c4dc5c0ec7ba2c074cf867a163c7b6107b04d7d4fb",
-      "outputSha256": "210fbbe62cdc018803133a3fad39a4c381dcdcba3b95329df7ce0c55c09cd5cc",
+      "outputSha256": "e45507fdd81a2b2eebfb49fda0958256d207e9df7f246513d4be454b319054bc",
       "edits": [
         {
           "start": 50,
@@ -844872,7 +844872,7 @@
           "end": 1331,
           "symbol": "M:em.a(I)V",
           "original": "a",
-          "renamed": "performAction0472"
+          "renamed": "showClientProgressPanel"
         },
         {
           "start": 1336,
@@ -847917,7 +847917,7 @@
           "end": 10981,
           "symbol": "M:uh.a(I)V",
           "original": "a",
-          "renamed": "performAction1656"
+          "renamed": "pushRasterState"
         },
         {
           "start": 11000,
@@ -848176,7 +848176,7 @@
           "end": 11369,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 11444,
@@ -852548,7 +852548,7 @@
       "original": "f.java",
       "renamed": "GameMenuAndAccountSupport.java",
       "inputSha256": "dd88e41ec81431de020a6955310db4036a923cbb27b32a15d0e8f08a413ba2a6",
-      "outputSha256": "c620583b4d7602031a885b01b653b80e0aca00f645c5e4158e859e34821cd611",
+      "outputSha256": "1c25de0ba14108bca610303e3e3987c376c82bbd84ada16bef169151806123d0",
       "edits": [
         {
           "start": 71,
@@ -853801,7 +853801,7 @@
           "end": 3457,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 3458,
@@ -871000,7 +871000,7 @@
       "original": "fl.java",
       "renamed": "UiTextAndColourSupport.java",
       "inputSha256": "feb379764936b5a7f71e16ef2bab737e0d8d71707938cc794a230610523a2079",
-      "outputSha256": "4227ff105e7965a7f54bab5eb82e7b37298d94162e30e2f5124c33d33f9fe7e4",
+      "outputSha256": "58c2749b8fc93900338e10b4d32b13c8252a3db275d3db7cdbecde808fd2393e",
       "edits": [
         {
           "start": 50,
@@ -871714,7 +871714,7 @@
           "end": 2162,
           "symbol": "M:ce.a(IIIII)[Lck;",
           "original": "a",
-          "renamed": "computeRgbSpriteArray0211"
+          "renamed": "buildSolidNineSliceFrame"
         },
         {
           "start": 2172,
@@ -871763,7 +871763,7 @@
           "end": 2263,
           "symbol": "M:ce.a(IIIII)[Lck;",
           "original": "a",
-          "renamed": "computeRgbSpriteArray0211"
+          "renamed": "buildSolidNineSliceFrame"
         },
         {
           "start": 2273,
@@ -875447,7 +875447,7 @@
       "original": "fn.java",
       "renamed": "DirectByteStorage.java",
       "inputSha256": "9949d6c22d0db5d9abd3976245a190405d9c0c2d435c8fc868a0e39c9021020c",
-      "outputSha256": "b7cc86266c7200194085051c2ae1c5a1df82947017bbd609689bb46de69aa9a7",
+      "outputSha256": "549531f252f8f56c5a4ab5d3c7e978b94bdd75fbd67cb0bd8bcfb14476c7fbc6",
       "edits": [
         {
           "start": 50,
@@ -875573,7 +875573,7 @@
           "end": 463,
           "symbol": "M:fn.a(Lji;Lji;Lji;I)V",
           "original": "a",
-          "renamed": "performAction0548"
+          "renamed": "loadCommonInterfaceAssets"
         },
         {
           "start": 464,
@@ -876693,7 +876693,7 @@
           "end": 2782,
           "symbol": "M:uh.a(I)V",
           "original": "a",
-          "renamed": "performAction1656"
+          "renamed": "pushRasterState"
         },
         {
           "start": 2801,
@@ -876994,7 +876994,7 @@
           "end": 3269,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 3292,
@@ -877141,7 +877141,7 @@
           "end": 3755,
           "symbol": "M:fn.a(Lji;Lji;Lji;I)V",
           "original": "a",
-          "renamed": "performAction0548"
+          "renamed": "loadCommonInterfaceAssets"
         },
         {
           "start": 3757,
@@ -877282,7 +877282,7 @@
       "original": "g.java",
       "renamed": "ValidationStatusIcon.java",
       "inputSha256": "a54cdaeafd2e9b5f9f51c06d421916ec92c632ca15abffe2f7ea1ecbe319832e",
-      "outputSha256": "5002704cafd9aa21d8aabd54bfa799d643192f787227ecf399a37fd31ebf13f8",
+      "outputSha256": "43bbf8a302ff4b835cfa3adbac579dd6db9615f0249cc97890c33ca6b5489691",
       "edits": [
         {
           "start": 50,
@@ -878087,7 +878087,7 @@
           "end": 1654,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 1679,
@@ -878808,7 +878808,7 @@
           "end": 3124,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 3147,
@@ -879557,7 +879557,7 @@
           "end": 4608,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 4629,
@@ -892121,7 +892121,7 @@
       "original": "gg.java",
       "renamed": "AbstractSprite.java",
       "inputSha256": "dc461b6a1c70631dce0ce09a154d8aa1c79b5b0c1dfac415f2f8fef359d0ced2",
-      "outputSha256": "c2d804dfe62be4d32a45b9aca0fd262417ae2ff3b2812c6789f0cb865732ff05",
+      "outputSha256": "58017a58e090c4646dcb13bb51b1ec42bec6cc2beba736bd8c295cd230296da7",
       "edits": [
         {
           "start": 74,
@@ -893164,7 +893164,7 @@
           "end": 3290,
           "symbol": "M:gg.a(IIIII)V",
           "original": "a",
-          "renamed": "performAction0579"
+          "renamed": "pushAndIntersectRasterClip"
         },
         {
           "start": 3295,
@@ -893213,7 +893213,7 @@
           "end": 3365,
           "symbol": "M:uh.a(I)V",
           "original": "a",
-          "renamed": "performAction1656"
+          "renamed": "pushRasterState"
         },
         {
           "start": 3386,
@@ -966756,7 +966756,7 @@
       "original": "ib.java",
       "renamed": "FullscreenStatusDialog.java",
       "inputSha256": "bc34661a6ae3b2ad8c2f88a6e6c0ca003c231649df75db7a5c06694446b128e2",
-      "outputSha256": "6b7c4be33d6fabdaffd21d74a3a018ca72b5d6c691a221398f20b60517caff0b",
+      "outputSha256": "30d8088853ddee811ea499677d0e87756eb843c40564f7ec6f242f2cf64aaaf1",
       "edits": [
         {
           "start": 50,
@@ -971334,7 +971334,7 @@
           "end": 13401,
           "symbol": "M:ib.l(I)I",
           "original": "l",
-          "renamed": "computeInteger0700"
+          "renamed": "pollArchiveNetwork"
         },
         {
           "start": 13406,
@@ -972246,7 +972246,7 @@
       "original": "id.java",
       "renamed": "DropTargetWidgetContainer.java",
       "inputSha256": "8c144abd40e7e8df7f99a306422e236e3599d81337f0b179c1158c4b9bf340c4",
-      "outputSha256": "4b32931e59cf4c3aa2752ff644f5f55a44f83f0dd47b81d4cf5277549fa8161a",
+      "outputSha256": "52f4ef2e410165c3a9db2707c6e29ffd1f8192df3b6071f313e60f95bd74bfc1",
       "edits": [
         {
           "start": 50,
@@ -973527,7 +973527,7 @@
           "end": 4047,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 4048,
@@ -987113,7 +987113,7 @@
       "original": "ik.java",
       "renamed": "ClientInputAndArtworkState.java",
       "inputSha256": "0bee37236fdc460d3d43845add2ab9de84a4c04beeb1b3ea971062e6c9f999f4",
-      "outputSha256": "22320c9de49b64cc128f6740337eb079166512df7e28921b90c428d1b0b968a0",
+      "outputSha256": "02a449ba4f2734d585199d98aa609f8a93a219eb212005b3bef56373c0d9408c",
       "edits": [
         {
           "start": 50,
@@ -987568,7 +987568,7 @@
           "end": 1447,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 1448,
@@ -987582,7 +987582,7 @@
           "end": 1460,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 1461,
@@ -987638,7 +987638,7 @@
           "end": 1553,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 1554,
@@ -1013903,7 +1013903,7 @@
       "original": "jd.java",
       "renamed": "VerticalScrollbar.java",
       "inputSha256": "071fcc69fe0bc4f240aaad77b05c18af7e7f8820f2589e20edb2775e7cb4d518",
-      "outputSha256": "bb00dfc55db89349c25f39b8e2b682b2b7c905400f0bde1f923fb39c6247f740",
+      "outputSha256": "6481046700eece3a56bd075fc93112985cb9aac1729d9e2f2bb70ff50cd362ab",
       "edits": [
         {
           "start": 50,
@@ -1014911,7 +1014911,7 @@
           "end": 3543,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 3544,
@@ -1018670,7 +1018670,7 @@
           "end": 13861,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 13862,
@@ -1045143,7 +1045143,7 @@
       "original": "ka.java",
       "renamed": "ModalDialogHost.java",
       "inputSha256": "e60f0627f7ba99b4aa3441098e86b363938f30e6682e70c6082c5455baf91a4a",
-      "outputSha256": "983e997e21fccc69a288d1918cd673b2a3efd4beb37bb28c72b38633ac71e9d9",
+      "outputSha256": "ab76d6aafbc884a2f2e10a51084dbe74557e86e206a77f6035b03860608d0cfd",
       "edits": [
         {
           "start": 71,
@@ -1046487,7 +1046487,7 @@
           "end": 4072,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 4073,
@@ -1052560,7 +1052560,7 @@
       "original": "ke.java",
       "renamed": "GameMenuPanel.java",
       "inputSha256": "dde8853d6c4caa6caff6315ff0096737e2873d4912ff8b5ec37c4b2f16944397",
-      "outputSha256": "897d967ca44b2aa937ae087024ff37ae460eec47a11b1c9fb6a385a17a1827d6",
+      "outputSha256": "02038f5fda7a6a14568ad44bac282ec66d4d6d6494d6d900559b71bd98f750f3",
       "edits": [
         {
           "start": 50,
@@ -1055430,7 +1055430,7 @@
           "end": 7934,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 7935,
@@ -1055626,7 +1055626,7 @@
           "end": 8460,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 8461,
@@ -1057292,7 +1057292,7 @@
           "end": 12575,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 12576,
@@ -1057306,7 +1057306,7 @@
           "end": 12607,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 12608,
@@ -1059609,7 +1059609,7 @@
           "end": 18338,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 18339,
@@ -1063977,7 +1063977,7 @@
           "end": 28275,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 28276,
@@ -1067288,7 +1067288,7 @@
           "end": 36546,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 36547,
@@ -1076745,7 +1076745,7 @@
           "end": 61332,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 61333,
@@ -1077508,7 +1077508,7 @@
           "end": 62717,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 62718,
@@ -1077662,7 +1077662,7 @@
           "end": 63141,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 63142,
@@ -1080462,7 +1080462,7 @@
           "end": 71219,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 71220,
@@ -1080714,7 +1080714,7 @@
           "end": 71945,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 71946,
@@ -1081379,7 +1081379,7 @@
           "end": 73710,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 73711,
@@ -1082114,7 +1082114,7 @@
           "end": 75562,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 75563,
@@ -1083920,7 +1083920,7 @@
           "end": 80179,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 80180,
@@ -1133931,7 +1133931,7 @@
       "original": "lg.java",
       "renamed": "GuestPlayConfirmationForm.java",
       "inputSha256": "593df3d81f1af3afeb5f17d8f528b7b915c20ef5b245b5757ac68994456fc4c8",
-      "outputSha256": "b80e40a1bf7c3aab409bb482058438233e78b15042368bfa1521edcea948cbd1",
+      "outputSha256": "388102caf42466b0d49a7b8a536ac1448034d3b9389028e27a2a4f921ff88f07",
       "edits": [
         {
           "start": 50,
@@ -1135982,7 +1135982,7 @@
           "end": 4672,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 4673,
@@ -1135996,7 +1135996,7 @@
           "end": 4700,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 4701,
@@ -1136269,7 +1136269,7 @@
           "end": 5243,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 5244,
@@ -1224548,7 +1224548,7 @@
       "original": "mk.java",
       "renamed": "ByteStorage.java",
       "inputSha256": "4f8c0a4253c0b6703a0022c82a541f0411d7e5e7d11861331d25621449d4b850",
-      "outputSha256": "b38208b042356f21efab88920a0df6c18cc3bb69cfb3014be684af5a6e99aa36",
+      "outputSha256": "fb21c62be2036848c0d92b538af83a3227ceab6042cd2940c378433054cb6068",
       "edits": [
         {
           "start": 53,
@@ -1224751,7 +1224751,7 @@
           "end": 590,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 624,
@@ -1224919,7 +1224919,7 @@
           "end": 1083,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 1089,
@@ -1225494,7 +1225494,7 @@
       "original": "ml.java",
       "renamed": "TranslatedUiText.java",
       "inputSha256": "a7ca5fb816ee398e28630d1801b6e2c83764f87ecc6107ebae287cac9a090756",
-      "outputSha256": "3eb4c9093ec7ec23f2a109a89920e3a9e2dbe487c94988631d6e69fa2a2a9b69",
+      "outputSha256": "f7f58c464a7c878ac3dd25783e059f8f4ad94b60e5b482881dde07b3a5c8980b",
       "edits": [
         {
           "start": 50,
@@ -1228553,7 +1228553,7 @@
           "end": 8623,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 8624,
@@ -1253543,7 +1253543,7 @@
           "end": 74185,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 74186,
@@ -1286250,7 +1286250,7 @@
       "original": "n.java",
       "renamed": "KeyboardInputHandler.java",
       "inputSha256": "f21e7a2f2bfcec4b158bc45cb36c412f4cc17138a77347abac6f9c854c345658",
-      "outputSha256": "d5e8853b8ddc7f2d0ec97135f4ee9431512828b84b9412dca334d77a650825d8",
+      "outputSha256": "349d1eeb04bcbd16d179db1e4fc9842bb637e01ae135ed21baa9699876d36502",
       "edits": [
         {
           "start": 50,
@@ -1288945,7 +1288945,7 @@
           "end": 9773,
           "symbol": "M:em.a(I)V",
           "original": "a",
-          "renamed": "performAction0472"
+          "renamed": "showClientProgressPanel"
         },
         {
           "start": 9826,
@@ -1335280,7 +1335280,7 @@
       "original": "og.java",
       "renamed": "ValidatedTextField.java",
       "inputSha256": "30b60ba2277bff654204afce5897bcf25e022aae03f1ed9a4c3d1a5a89ec836b",
-      "outputSha256": "d1c7e9c9f2c31bcaa8393feacbbb3070c57ce7e79b589ed66cc5212ecc98370a",
+      "outputSha256": "c554c7137045f185dd1d115e0ce55a10e94f67efb898df85825604a27e0b7c17",
       "edits": [
         {
           "start": 50,
@@ -1335427,7 +1335427,7 @@
           "end": 474,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 475,
@@ -1359660,7 +1359660,7 @@
       "original": "pa.java",
       "renamed": "AccountFieldStatusIndicator.java",
       "inputSha256": "850109ca3b905d97c4296c8cec5444b80a36a396f0a7752a457051e617036fcd",
-      "outputSha256": "6d0b251fc7e7470935ea4ea9134956dadaea6695155d6aa3ba0abd29eaeb677e",
+      "outputSha256": "704d0fcfe2052749ec6285e9a855a7fd42894ff0cf6a4a15ec940c5c8c03910f",
       "edits": [
         {
           "start": 50,
@@ -1361403,7 +1361403,7 @@
           "end": 4008,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 4038,
@@ -1362089,7 +1362089,7 @@
           "end": 5612,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 5640,
@@ -1362901,7 +1362901,7 @@
           "end": 7571,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 7601,
@@ -1363587,7 +1363587,7 @@
           "end": 9364,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 9392,
@@ -1364392,7 +1364392,7 @@
           "end": 11311,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 11339,
@@ -1365120,7 +1365120,7 @@
           "end": 13000,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 13026,
@@ -1365996,7 +1365996,7 @@
       "original": "pb.java",
       "renamed": "StartupArchiveLoadStep.java",
       "inputSha256": "a5e26abff406a5733c7306731273da0cb24a1e3225bf7f5ae731a99401fb9707",
-      "outputSha256": "ea555e402310fd39810ce057e4a8e97570253a13bdb1b43f4b16dc9cc83f8577",
+      "outputSha256": "6cfa6474edccafc7ba7e774f9f75cfc5aec1f30169c6baa747ba1957f7da5b23",
       "edits": [
         {
           "start": 50,
@@ -1369496,7 +1369496,7 @@
           "end": 6952,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 6953,
@@ -1369664,7 +1369664,7 @@
           "end": 7296,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 7297,
@@ -1369678,7 +1369678,7 @@
           "end": 7309,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 7310,
@@ -1369965,7 +1369965,7 @@
           "end": 7871,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 7872,
@@ -1369979,7 +1369979,7 @@
           "end": 7884,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 7885,
@@ -1370756,7 +1370756,7 @@
           "end": 9293,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 9294,
@@ -1373549,7 +1373549,7 @@
           "end": 14175,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 14176,
@@ -1373591,7 +1373591,7 @@
           "end": 14235,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 14236,
@@ -1400326,16 +1400326,16 @@
     },
     {
       "original": "pm.java",
-      "renamed": "PointerAndDialogLayoutState.java",
+      "renamed": "PointerAndDialogHitTestState.java",
       "inputSha256": "27a9bc74fb2366e34a44eadc1db8d6e4b3920fee2b9808142433de510dd94411",
-      "outputSha256": "9ea825d60569ba96d66b9365035253855bc6efd20fe670bec3146d2e07ef4a88",
+      "outputSha256": "07417262c093c871256e44b451c5ccc34b5c0f4579e0b62faf4f709e88929f8a",
       "edits": [
         {
           "start": 50,
           "end": 52,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 74,
@@ -1400566,7 +1400566,7 @@
           "end": 859,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 860,
@@ -1415712,7 +1415712,7 @@
       "original": "qc.java",
       "renamed": "GameSession.java",
       "inputSha256": "7a5446e9a9f769263f0e6ae2c0a4efa579defbcdd10bccd04e1a0259a23203ab",
-      "outputSha256": "22afcc7b7ba951734c4c003f50684f4814f27d2e39a12c602668643a987f5506",
+      "outputSha256": "b429f000c623d7e42aadfed66a3c58f49295907e03e528c0119e0a757885654f",
       "edits": [
         {
           "start": 71,
@@ -1427076,7 +1427076,7 @@
           "end": 38510,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 38511,
@@ -1427111,7 +1427111,7 @@
           "end": 38562,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 38563,
@@ -1428840,7 +1428840,7 @@
           "end": 44479,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 44504,
@@ -1434188,7 +1434188,7 @@
           "end": 57861,
           "symbol": "M:th.a(Lui;I)V",
           "original": "a",
-          "renamed": "queueMatchMusicTrack"
+          "renamed": "queueMatchMusicAtOrder"
         },
         {
           "start": 57862,
@@ -1463468,7 +1463468,7 @@
           "end": 143239,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 143240,
@@ -1463489,7 +1463489,7 @@
           "end": 143295,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 143296,
@@ -1463727,7 +1463727,7 @@
           "end": 144222,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 144223,
@@ -1463748,7 +1463748,7 @@
           "end": 144280,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 144281,
@@ -1490540,7 +1490540,7 @@
       "original": "qd.java",
       "renamed": "IconLabelWidget.java",
       "inputSha256": "523e1ed55cb4623e4567a1569e3d25c37833f562f8d3e7bec7fe1d4a025143a5",
-      "outputSha256": "b8860c5603aed6e3c7e7e697896e573550ed48a31833d00778002c7b0cd253bb",
+      "outputSha256": "d95f426b2d97a2e232423e9afe4af0250ec049ae1711f984b571e245e52cd9b0",
       "edits": [
         {
           "start": 50,
@@ -1492213,7 +1492213,7 @@
           "end": 4558,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 4559,
@@ -1502060,7 +1502060,7 @@
       "original": "qi.java",
       "renamed": "RichTextWidget.java",
       "inputSha256": "d42b9f9f6fdda8e448cf094028c5320a4120ee070565f5189087e62a40017c37",
-      "outputSha256": "e0e800a568a89d995f3d241d1e04faf4ab66b34b9c3f31a5c68399670d83f838",
+      "outputSha256": "aba014024396a3269166acc5f365a321b718e23f1c390e4f603f0991ef1cf4a7",
       "edits": [
         {
           "start": 44,
@@ -1502900,7 +1502900,7 @@
           "end": 2201,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 2202,
@@ -1511674,7 +1511674,7 @@
       "original": "ql.java",
       "renamed": "FullscreenCanvas.java",
       "inputSha256": "d7f9a4245a04ea6f3b0ad628cd25acd272ae9ac0bcf8d3b501ba42f2daa4be39",
-      "outputSha256": "c4e0daba902739f62e7e37752f66e4a05be761a27d686169339b6a125987ad18",
+      "outputSha256": "d168278d75df311531981532ad4477de6aa392a61a781508e9566110a9c6a567",
       "edits": [
         {
           "start": 50,
@@ -1513237,7 +1513237,7 @@
           "end": 5342,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 5343,
@@ -1513265,7 +1513265,7 @@
           "end": 5377,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 5378,
@@ -1513553,7 +1513553,7 @@
       "original": "qm.java",
       "renamed": "QuickChatParameterKind.java",
       "inputSha256": "cd5f6793436ae381023a522940dfcd51e0b7168b50f6f9aeb903dfe67242009d",
-      "outputSha256": "6ef4476b94854978aa73d60a973ca2a1146330fe921fe474383910acca28847d",
+      "outputSha256": "1fd170ef4edf64f46de94030f42004326af229fae31e45a9a1be8222c63f8726",
       "edits": [
         {
           "start": 50,
@@ -1515947,7 +1515947,7 @@
           "end": 6289,
           "symbol": "M:qm.a(II)[Lck;",
           "original": "a",
-          "renamed": "computeRgbSpriteArray1384"
+          "renamed": "createCenterOnlyFrame"
         },
         {
           "start": 6294,
@@ -1520618,7 +1520618,7 @@
       "original": "r.java",
       "renamed": "StripedProgressWidget.java",
       "inputSha256": "074b78284eeb01ad6e0051167e6426b181c598b6abce8fea32c057c28f85c87f",
-      "outputSha256": "913e5452f9f92e22d17a33045086796005519ee6b687a9f376f9a96e047d63d4",
+      "outputSha256": "d7175efe0ee3db1377f4e7c14566d9d5f1405e89732f6bc143f6648758de2e66",
       "edits": [
         {
           "start": 50,
@@ -1521339,7 +1521339,7 @@
           "end": 1753,
           "symbol": "M:gg.a(IIIII)V",
           "original": "a",
-          "renamed": "performAction0579"
+          "renamed": "pushAndIntersectRasterClip"
         },
         {
           "start": 1754,
@@ -1521437,7 +1521437,7 @@
           "end": 1922,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 1970,
@@ -1521787,7 +1521787,7 @@
           "end": 2696,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 2721,
@@ -1522515,7 +1522515,7 @@
           "end": 4321,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 4349,
@@ -1523096,7 +1523096,7 @@
           "end": 6561,
           "symbol": "M:gg.a(IIIII)V",
           "original": "a",
-          "renamed": "performAction0579"
+          "renamed": "pushAndIntersectRasterClip"
         },
         {
           "start": 6562,
@@ -1523264,7 +1523264,7 @@
           "end": 6821,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 6848,
@@ -1523397,7 +1523397,7 @@
           "end": 7082,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 7112,
@@ -1523628,7 +1523628,7 @@
           "end": 7537,
           "symbol": "M:mk.a(B)V",
           "original": "a",
-          "renamed": "performAction1060"
+          "renamed": "popRasterState"
         },
         {
           "start": 7567,
@@ -1548797,7 +1548797,7 @@
       "original": "rk.java",
       "renamed": "EditableTextField.java",
       "inputSha256": "5a36b4d29951aa1f44d53daaa0053c56a46aaf94ecf023762aa478a74b87d505",
-      "outputSha256": "c04f73144f62728bd1fb2140b9a5fff7b520c00d848deff04f06472fdd9f33c8",
+      "outputSha256": "446ecba0f492dd10d8c6d3d75e02a23475d7599a0cc139cda35745d720a62323",
       "edits": [
         {
           "start": 44,
@@ -1550498,7 +1550498,7 @@
           "end": 5528,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 5529,
@@ -1551205,7 +1551205,7 @@
           "end": 8060,
           "symbol": "M:em.a(I)V",
           "original": "a",
-          "renamed": "performAction0472"
+          "renamed": "showClientProgressPanel"
         },
         {
           "start": 8087,
@@ -1552276,7 +1552276,7 @@
           "end": 12039,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 12040,
@@ -1559393,7 +1559393,7 @@
       "original": "sa.java",
       "renamed": "ScorePopup.java",
       "inputSha256": "ce2d5e961b6a676f54f290225221152745103e6c8786b9617e4ea02794be77ae",
-      "outputSha256": "1a1591d7b85db90328fe28a688d68e918a563903b6a5e239cd1c5f7e95a74d6d",
+      "outputSha256": "dcd335d3d00cbb2f74acca948a8a99dfac69b5894cdc55454dbc2fdd1943104c",
       "edits": [
         {
           "start": 50,
@@ -1559785,7 +1559785,7 @@
           "end": 1189,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 1190,
@@ -1560275,7 +1560275,7 @@
           "end": 2613,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 2614,
@@ -1566243,7 +1566243,7 @@
       "original": "se.java",
       "renamed": "DraggableWidgetContainer.java",
       "inputSha256": "5326d4dbdf65f2669a12a1f3c8e7937db9bf6996d5ec5a70212d113ddd8d3368",
-      "outputSha256": "eed266f554cf96f178a490db10906db33428aa9b5a2f5a688f18b0ca2f148065",
+      "outputSha256": "052896533ba7334e428f4bc356fa75068b042ef53bfc8e92f9a20e341813105d",
       "edits": [
         {
           "start": 71,
@@ -1567426,7 +1567426,7 @@
           "end": 4060,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 4061,
@@ -1568091,7 +1568091,7 @@
           "end": 6520,
           "symbol": "M:fn.a(Lji;Lji;Lji;I)V",
           "original": "a",
-          "renamed": "performAction0548"
+          "renamed": "loadCommonInterfaceAssets"
         },
         {
           "start": 6521,
@@ -1574569,7 +1574569,7 @@
       "original": "sh.java",
       "renamed": "GameAssets.java",
       "inputSha256": "9006fc71290fe64ad4c69e8d73b4aa664b8f8518a8ec3fa5f39e96eeb6df35ef",
-      "outputSha256": "858d92a113063384b42be046aafc9b2243147f12298387827e0f658b6ea85d91",
+      "outputSha256": "24021aa0e31a2a19686e03836bb81ea1416e10e46a2dcd52988447db44fc26f6",
       "edits": [
         {
           "start": 50,
@@ -1575615,7 +1575615,7 @@
           "end": 4019,
           "symbol": "M:sh.a(IIIIIIILck;I)V",
           "original": "a",
-          "renamed": "performAction1495"
+          "renamed": "drawClippedSpriteEdgeGlow"
         },
         {
           "start": 4024,
@@ -1598494,7 +1598494,7 @@
       "original": "sk.java",
       "renamed": "MenuSelectionInput.java",
       "inputSha256": "9813ce8a3b9d0d06386f16ca5395ec9c9aaebecdd22170cbc949b0087fc5ef84",
-      "outputSha256": "7ebb174ce5cf24d8cad23789e5f335367445c932a6074f4095e73298ba951a6a",
+      "outputSha256": "eb6d2899cdc46e4627a7d03352590a66ba4e8bbaef6c66b6c1f457af2ac670b4",
       "edits": [
         {
           "start": 50,
@@ -1600853,7 +1600853,7 @@
           "end": 8502,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 8503,
@@ -1615896,7 +1615896,7 @@
       "original": "tb.java",
       "renamed": "ValidationStatus.java",
       "inputSha256": "55451c595d4c92fb7eaf48d2240f307663d6c582664040799491ec3967a59f8d",
-      "outputSha256": "f46c58c084c62a93c939ebcd6614fd91c6be64ac06566d308fc2d69543cc12bf",
+      "outputSha256": "bce68141521025e0b9408c3bd176e896380f12bdaa62af236031a1dd5148065d",
       "edits": [
         {
           "start": 50,
@@ -1616715,7 +1616715,7 @@
           "end": 1712,
           "symbol": "M:uh.a(I)V",
           "original": "a",
-          "renamed": "performAction1656"
+          "renamed": "pushRasterState"
         },
         {
           "start": 1731,
@@ -1639943,7 +1639943,7 @@
       "original": "th.java",
       "renamed": "MatchMusicAndLobbyRequests.java",
       "inputSha256": "9abed24d4f1dcb5129bb42bd496abedf2c6973e3e966aaaa601896e56f113cfa",
-      "outputSha256": "9e32a154fdf26767c98286b6265592a067dfa7531a2fc517c840892d9b2a5c8c",
+      "outputSha256": "4a590d3239a9ddf1352449db2c4976ae462fe32bc8006ebe384b4e7f71b20794",
       "edits": [
         {
           "start": 50,
@@ -1639971,7 +1639971,7 @@
           "end": 145,
           "symbol": "M:th.a(Lui;I)V",
           "original": "a",
-          "renamed": "queueMatchMusicTrack"
+          "renamed": "queueMatchMusicAtOrder"
         },
         {
           "start": 146,
@@ -1640883,7 +1640883,7 @@
       "original": "tj.java",
       "renamed": "LobbyPlayerRow.java",
       "inputSha256": "bf0785fd2d666de98c938efaa681505405775a157fe42d6251ccc35a16c68d47",
-      "outputSha256": "21280a30c3e5c960a53a785ef631adfde02f1a983bb8a0d63bc43dcf4c813db8",
+      "outputSha256": "316eeadf01d1f055f9a0a14804bef01fe7d8d7db253ea60e4fcf2265a0eb9a1f",
       "edits": [
         {
           "start": 50,
@@ -1641947,7 +1641947,7 @@
           "end": 3747,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 3748,
@@ -1642108,7 +1642108,7 @@
           "end": 3984,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 3985,
@@ -1644554,7 +1644554,7 @@
       "original": "tm.java",
       "renamed": "ClientNoticeAndTextTables.java",
       "inputSha256": "52773476f0cd68817fe822995a7ff7708ff36eb7f19a26122084955409062d31",
-      "outputSha256": "9c492e99e9ecfd0a3eb4188efe659807eab1f38c0c1293712607b5ae3dd26350",
+      "outputSha256": "5eb56ca5a6fbe8837e51f8bf6eda387fea64abbec55791ecd1ec62e05d566b2a",
       "edits": [
         {
           "start": 50,
@@ -1644876,7 +1644876,7 @@
           "end": 995,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 996,
@@ -1659410,7 +1659410,7 @@
       "original": "uh.java",
       "renamed": "IterableNodeCollection.java",
       "inputSha256": "1cadad7301f83bfc11d83990e2d511419989bf2d70188503974b9592b1380642",
-      "outputSha256": "db71c3b4de073d3b9af1e54e92256fe935d2fd02e7f3701456062a8e4c36ac70",
+      "outputSha256": "96b51da363ec301a13611dade3401d2ba70594317cff92fa13cfc80011133f66",
       "edits": [
         {
           "start": 71,
@@ -1660229,7 +1660229,7 @@
           "end": 1725,
           "symbol": "M:uh.a(I)V",
           "original": "a",
-          "renamed": "performAction1656"
+          "renamed": "pushRasterState"
         },
         {
           "start": 1755,
@@ -1660677,7 +1660677,7 @@
           "end": 3162,
           "symbol": "M:uh.a(I)V",
           "original": "a",
-          "renamed": "performAction1656"
+          "renamed": "pushRasterState"
         },
         {
           "start": 3167,
@@ -1711947,7 +1711947,7 @@
       "original": "vk.java",
       "renamed": "GameplayControls.java",
       "inputSha256": "108d2629fa50ea4af8831644829b9efd46e431d4e5b29067a782acbd4a14ae52",
-      "outputSha256": "a588e968a1f5a75a5b98ec312727f4446db4449ea9e8759e0d169bc76560d27a",
+      "outputSha256": "a6618a4f2d76f4a009533ee9104604497726d2a9bb8e5a8b858a5dad3b9f1584",
       "edits": [
         {
           "start": 50,
@@ -1716280,7 +1716280,7 @@
           "end": 10446,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 10447,
@@ -1716322,7 +1716322,7 @@
           "end": 10547,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 10548,
@@ -1717323,7 +1717323,7 @@
           "end": 13544,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 13545,
@@ -1720358,7 +1720358,7 @@
       "original": "w.java",
       "renamed": "SceneWidget.java",
       "inputSha256": "fe47599db9732f054852485ed166ced7ea866e8ec997a5fce743c9add5278a21",
-      "outputSha256": "42a28b47a8ad791449e7492427893fcec4fd768412732bdc63f3b578259579cd",
+      "outputSha256": "920dea4fc780b5ed19959b76b2ec4f43ed388e2ff9ac334f3144556344cf333e",
       "edits": [
         {
           "start": 44,
@@ -1726525,7 +1726525,7 @@
           "end": 16213,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 16214,
@@ -1726539,7 +1726539,7 @@
           "end": 16229,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 16230,
@@ -1726924,7 +1726924,7 @@
           "end": 17112,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 17113,
@@ -1739655,7 +1739655,7 @@
       "original": "we.java",
       "renamed": "SocketFactory.java",
       "inputSha256": "b9ff93a9e63659251aa22d73cbb82183bc0d7bff0f8d9e185b459c7b82b09f9a",
-      "outputSha256": "792ac02b4c73cd773d53a8be190cd20ddaa7d93c70564bcd172c69a3d79b260a",
+      "outputSha256": "f5edc44a362949bbc4bcfdeb5dce52b51e8147fb942ab5c060f21df51c31a8af",
       "edits": [
         {
           "start": 72,
@@ -1740446,7 +1740446,7 @@
           "end": 2880,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 2881,
@@ -1740460,7 +1740460,7 @@
           "end": 2885,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 2886,
@@ -1740488,7 +1740488,7 @@
           "end": 2931,
           "symbol": "C:pm",
           "original": "pm",
-          "renamed": "PointerAndDialogLayoutState"
+          "renamed": "PointerAndDialogHitTestState"
         },
         {
           "start": 2932,
@@ -1763840,10 +1763840,10 @@
       "commit": "1655ca853d0d4027018f3efcdc37be76ab7895f4",
       "subdirectory": "games/dekobloko"
     },
-    "rulesSha256": "86915c8a3a1a51482c6ca2fdcde6f9a7f91979cea40cea0a19ea936b0573a1c7",
+    "rulesSha256": "87c11c252ae539b6302925c150ffa9876d9a6b1279ea5f8727c4ea2e900d63f3",
     "generatorSha256": "c87ba8382ad34d3c3c57003e11e034e8eb16f2f20a91985e9179c7253427aab7",
     "inputTreeSha256": "889d4c36cb11f8cc007dc663a1f4a375f6d1a96a9677a6a24037a9c86fb474d8",
-    "outputTreeSha256": "69f417280f90c2d747858e22d3ce1057bf06e27807d9c79e8d9dd987c76fe7b1",
+    "outputTreeSha256": "8a578c37c5b74c818e4ea5e597a4a2bcfe0b671d68cd8202963226fd898b6996",
     "jdk": "openjdk version \"11.0.32.1\" 2026-08-18\nOpenJDK Runtime Environment (build 11.0.32.1+1)\nOpenJDK 64-Bit Server VM (build 11.0.32.1+1, mixed mode)",
     "classpath": [
       {

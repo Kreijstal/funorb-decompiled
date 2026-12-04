@@ -30,7 +30,7 @@ final class WidgetThemeAndTooltipRenderer {
         rgbSpriteState0008 = null;
     }
 
-    final void performAction0174(byte byteArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
+    final void fillThemeRectangleWithOpacity(byte byteArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
         SoftwareRaster.fillRectangleAlpha(integerArgument7, integerArgument2, integerArgument4, integerArgument5, integerArgument6, integerArgument3);
         int integerLocal1 = -40 / ((byteArgument1 + 68) / 42);
     }
@@ -145,8 +145,8 @@ final class WidgetThemeAndTooltipRenderer {
           mixedSupport009Local7.integerState0009 = 0;
           mixedSupport009Local8 = new StatefulWidgetPainter(mixedSupport009Local2, true);
           mixedSupport009Local8.integerState0009 = 0;
-          mixedSupport009Local8.setFrameSpritesForAllStates(QuickChatParameterKind.computeRgbSpriteArray1384(9, 8947848), false);
-          mixedSupport009Local8.createStateStyle(1, 95).setFrameSprites(-128, QuickChatParameterKind.computeRgbSpriteArray1384(9, 11184810)).setTextColor(2236962, (byte) 106);
+          mixedSupport009Local8.setFrameSpritesForAllStates(QuickChatParameterKind.createCenterOnlyFrame(9, 8947848), false);
+          mixedSupport009Local8.createStateStyle(1, 95).setFrameSprites(-128, QuickChatParameterKind.createCenterOnlyFrame(9, 11184810)).setTextColor(2236962, (byte) 106);
           this.callbackContract004State0004 = (WidgetRenderer) ((Object) new DiscardPromptAndLobbyOptions(bitmapFontArgument2, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new DialWidgetPainter(bitmapFontArgument2, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new MarkerSliderPainter(bitmapFontArgument2, 16777215, -1, 125269879, 4473924, 3, 268435455);
@@ -226,7 +226,7 @@ final class WidgetThemeAndTooltipRenderer {
         }
     }
 
-    final void performAction0176(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, byte byteArgument5, int integerArgument6) {
+    final void drawThemeLine(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, byte byteArgument5, int integerArgument6) {
         int integerLocal1 = 111 % ((byteArgument5 + 23) / 54);
         SoftwareRaster.drawLine(integerArgument3, integerArgument2, integerArgument1, integerArgument6, integerArgument4);
     }
@@ -332,7 +332,7 @@ final class WidgetThemeAndTooltipRenderer {
           if (integerArgument2 == -1) {
             return;
           }
-          this.performAction0176(124, 123, -118, 6, (byte) -71, 127);
+          this.drawThemeLine(124, 123, -118, 6, (byte) -71, 127);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal6) {
           caughtExceptionLocal5 = caughtParameterLocal6;

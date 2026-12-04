@@ -202,7 +202,7 @@ final class LabeledWidgetContainer extends ComponentDecorator {
             QuickChatCategory.integerState0018 = stackIntegerLocal5 + stackIntegerLocal6;
           }
           LobbyOptionsArtwork.integerState0721 = DiscardPromptAndLobbyOptions.integerState0402 - (QuickChatCategory.integerState0018 >> 1);
-          AccountCreationResultPanel.mixedSupport116State0004.initializeSelection(0, 0, PointerAndDialogLayoutState.findDialogButtonAt(PointerAndDialogLayoutState.integerState0590, -2141435999, HashNode.integerState0069), booleanArgument1);
+          AccountCreationResultPanel.mixedSupport116State0004.initializeSelection(0, 0, PointerAndDialogHitTestState.findDialogButtonAt(PointerAndDialogHitTestState.integerState0590, -2141435999, HashNode.integerState0069), booleanArgument1);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal22) {
           caughtExceptionLocal10 = caughtParameterLocal22;

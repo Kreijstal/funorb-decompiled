@@ -226,7 +226,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("mu_you_declined_invite", -15192);
                 if (byteArrayState0015 != null) {
-                  PointerAndDialogLayoutState.stringState0433 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayState0015, 2);
+                  PointerAndDialogHitTestState.stringState0433 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("mu_invite_withdrawn", -15192);
                 if (null != byteArrayState0015) {
@@ -1904,7 +1904,7 @@ final class TranslatedUiText {
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("sound_colon", -15192);
                 if (null != byteArrayState0015) {
-                  PointerAndDialogLayoutState.stringState0434 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayState0015, 2);
+                  PointerAndDialogHitTestState.stringState0434 = MarkerSliderPainter.decodeCp1252Bytes(byteArrayState0015, 2);
                 }
                 byteArrayState0015 = AsyncUrlDownload.readNamedLocalizedGameText("music_colon", -15192);
                 if (byteArrayState0015 != null) {

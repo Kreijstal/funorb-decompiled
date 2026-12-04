@@ -45,7 +45,7 @@ final class ScorePopup extends HashNode {
           EmailValidationError.integerState0341 = EmailValidationError.integerState0341 + 1;
           if (integerState0726 == -1 &&
             SessionAndPrivateChatState.integerState0790 == -1) {
-            SessionAndPrivateChatState.integerState0790 = PointerAndDialogLayoutState.integerState0590;
+            SessionAndPrivateChatState.integerState0790 = PointerAndDialogHitTestState.integerState0590;
             integerState0726 = HashNode.integerState0069;
           }
           boolean frameRemainderLocal9 = true;
@@ -91,7 +91,7 @@ final class ScorePopup extends HashNode {
           LocalIdentityAndFriendsPanel.stringState0295 = stringArgument1;
           if (!TooltipAndAccountSupport.booleanState0222 &&
             PopupAndWidgetState.integerState0545 > EmailValidationError.integerState0341 &&
-            PointerAndDialogLayoutState.booleanState0135) {
+            PointerAndDialogHitTestState.booleanState0135) {
             ClientException.integerState0142 = SessionAndPrivateChatState.integerState0790;
             AccountFieldStatusIndicator.integerState0573 = integerState0726;
             EmailValidationError.integerState0341 = 0;

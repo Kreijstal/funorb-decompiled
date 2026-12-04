@@ -132,8 +132,8 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
             }
             if (integerLocal13 == 0 &&
               QuickChatCategory.integerState0019 > DelegatingCanvas.integerState0147 &&
-              integerLocal12 < PointerAndDialogLayoutState.integerState0590 &&
-              PointerAndDialogLayoutState.integerState0590 < SoundAndChatReportSupport.rgbSpriteState0017.integerState0255 + integerLocal12) {
+              integerLocal12 < PointerAndDialogHitTestState.integerState0590 &&
+              PointerAndDialogHitTestState.integerState0590 < SoundAndChatReportSupport.rgbSpriteState0017.integerState0255 + integerLocal12) {
               if (269 - SoundAndChatReportSupport.rgbSpriteState0017.integerState0258 < HashNode.integerState0069 &&
                 HashNode.integerState0069 < 269) {
                 QuickChatCategory.integerState0019 = DelegatingCanvas.integerState0147;
@@ -149,7 +149,7 @@ final class GuestPlayConfirmationForm extends ComponentContainer implements Widg
             return stackIntegerLocal1;
           }
           if (booleanArgument2) {
-            ChatFilterAndMembershipState.mixedSupport116State0003.updatePointerSelection(LobbySocialTabs.hitTestMembershipBenefitsButton(HashNode.integerState0069, PointerAndDialogLayoutState.integerState0590, (byte) 7), -20563, LobbySocialTabs.hitTestMembershipBenefitsButton(LoginPanel.integerState0276, TextLineMetrics.integerState0535, (byte) 7));
+            ChatFilterAndMembershipState.mixedSupport116State0003.updatePointerSelection(LobbySocialTabs.hitTestMembershipBenefitsButton(HashNode.integerState0069, PointerAndDialogHitTestState.integerState0590, (byte) 7), -20563, LobbySocialTabs.hitTestMembershipBenefitsButton(LoginPanel.integerState0276, TextLineMetrics.integerState0535, (byte) 7));
             if (ChatFilterAndMembershipState.mixedSupport116State0003.isActivationRequested((byte) 114)) {
               if (ChatFilterAndMembershipState.mixedSupport116State0003.integerState0754 == 0) {
                 stackIntegerLocal2 = 3;

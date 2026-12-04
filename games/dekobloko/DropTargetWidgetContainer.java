@@ -103,7 +103,7 @@ final class DropTargetWidgetContainer extends ComponentDecorator {
     final static void configureMembershipPriceBadge(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, RgbSprite rgbSpriteArgument8, int integerArgument9) {
         try {
           BufferedSocket.integerState0668 = integerArgument9;
-          PointerAndDialogLayoutState.integerState0591 = integerArgument6;
+          PointerAndDialogHitTestState.integerState0591 = integerArgument6;
           ValidationStatusIcon.integerState0240 = integerArgument3;
           ProxyAuthenticationRequiredException.integerState0125 = integerArgument4;
           CachedArchiveSource.integerState0429 = integerArgument5;

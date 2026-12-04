@@ -23,7 +23,7 @@ abstract class ByteStorage {
     final static void performAction1061(int integerArgument1, int integerArgument2, byte byteArgument3, NineSliceSprite mixedSupport015Argument4, int integerArgument5, NineSliceSprite mixedSupport015Argument6) {
         try {
           if (byteArgument3 >= 0) {
-            ByteStorage.performAction1060((byte) 1);
+            ByteStorage.popRasterState((byte) 1);
           }
           CachedArchiveSource.integerState0433 = integerArgument1;
           PcmResampler.integerState0344 = integerArgument2;
@@ -35,7 +35,7 @@ abstract class ByteStorage {
         }
     }
 
-    final static void performAction1060(byte byteArgument1) {
+    final static void popRasterState(byte byteArgument1) {
         RasterStateSnapshot mixedSupport144Local1 = null;
         if (byteArgument1 != -5) {
           NineSliceSprite mixedSupport015Local2 = (NineSliceSprite) null;

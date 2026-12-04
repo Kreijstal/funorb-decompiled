@@ -287,9 +287,9 @@ final class GameplayControls {
           integerLocal31 = MenuSelectionInput.lookupFixedPointSine(integerLocal29, -58) >> 8;
           integerLocal32 = MenuAndChatPrivacySupport.computeInteger1634(integerLocal29, 112) >> 8;
           if (-1 != HashNode.integerState0069 &&
-            PointerAndDialogLayoutState.integerState0590 != -1) {
+            PointerAndDialogHitTestState.integerState0590 != -1) {
             integerLocal30 = -320 + HashNode.integerState0069;
-            integerLocal31 = 240 - PointerAndDialogLayoutState.integerState0590;
+            integerLocal31 = 240 - PointerAndDialogHitTestState.integerState0590;
             integerLocal32 = -128;
           }
           doubleLocal15 = 256.0 / Math.sqrt((double)(integerLocal31 * integerLocal31 + integerLocal30 * integerLocal30 + integerLocal32 * integerLocal32));
@@ -358,7 +358,7 @@ final class GameplayControls {
             return stackStringLocal4;
           }
           if (integerArgument2 == 8) {
-            stackStringLocal5 = PointerAndDialogLayoutState.stringState0433;
+            stackStringLocal5 = PointerAndDialogHitTestState.stringState0433;
             return stackStringLocal5;
           }
           if (integerArgument2 == 9) {

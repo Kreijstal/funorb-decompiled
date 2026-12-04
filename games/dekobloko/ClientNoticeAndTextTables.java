@@ -35,7 +35,7 @@ final class ClientNoticeAndTextTables {
             }
             integerLocal5 = 1;
           }
-          LocalIdentityAndFriendsPanel.mixedSupport116State0001.updatePointerSelection(ClientNoticeAndOverlaySupport.findClientNoticeButtonAt(HashNode.integerState0069, (byte) -81, PointerAndDialogLayoutState.integerState0590), -20563, ClientNoticeAndOverlaySupport.findClientNoticeButtonAt(LoginPanel.integerState0276, (byte) -81, TextLineMetrics.integerState0535));
+          LocalIdentityAndFriendsPanel.mixedSupport116State0001.updatePointerSelection(ClientNoticeAndOverlaySupport.findClientNoticeButtonAt(HashNode.integerState0069, (byte) -81, PointerAndDialogHitTestState.integerState0590), -20563, ClientNoticeAndOverlaySupport.findClientNoticeButtonAt(LoginPanel.integerState0276, (byte) -81, TextLineMetrics.integerState0535));
           if (LocalIdentityAndFriendsPanel.mixedSupport116State0001.isActivationRequested((byte) 114)) {
             integerLocal3 = 1;
           }

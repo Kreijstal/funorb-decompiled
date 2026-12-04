@@ -310,7 +310,7 @@ abstract class FunOrbClient extends GameApplet {
             LobbyListPane.integerState0722 == 0) {
             stackIntegerLocal1 = (LobbyListPane.integerState0722 == -1) ? 1 : 0;
             integerLocal15 = stackIntegerLocal1;
-            LobbyListPane.integerState0722 = FullscreenStatusDialog.computeInteger0700(102);
+            LobbyListPane.integerState0722 = FullscreenStatusDialog.pollArchiveNetwork(102);
             if (integerLocal15 != 0 &&
               LobbyListPane.integerState0722 == 0 &&
               StartupScreenshotAndLobbySupport.integerState0269 == 11 &&

@@ -28,7 +28,7 @@ final class LobbyAssetsAndLogoEffects {
           }
           RichTextWidget.rgbSpriteState0045.bindAsRenderTarget();
           rgbSpriteLocal1.drawHalfSize(0, 0);
-          ByteStorage.performAction1060((byte) -5);
+          ByteStorage.popRasterState((byte) -5);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "bb.E(" + booleanArgument1 + ')');
         }

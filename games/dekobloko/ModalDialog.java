@@ -47,7 +47,7 @@ abstract class ModalDialog extends ComponentContainer {
         SoftwareRaster.clearRaster();
         this.drawDialogBackground(-128, 0, 0);
         super.drawWidget(-this.integerState0110 - integerArgument1, -116, integerArgument3, -integerArgument4 - this.integerState0104);
-        ByteStorage.performAction1060((byte) -5);
+        ByteStorage.popRasterState((byte) -5);
         NodeHashTable.rgbSpriteState0055.drawWithOpacity(this.integerState0110 + integerArgument1, this.integerState0104 + integerArgument4, this.integerState0074);
         if (integerArgument2 >= -103) {
           this.integerState0074 = -41;
@@ -368,7 +368,7 @@ abstract class ModalDialog extends ComponentContainer {
             integerLocal36++;
           }
           if (StatefulWidgetPainter.integerState0054 != 2) {
-            LocalIdentityAndFriendsPanel.mixedSupport116State0001.initializeSelection(0, 0, ClientNoticeAndOverlaySupport.findClientNoticeButtonAt(HashNode.integerState0069, (byte) -81, PointerAndDialogLayoutState.integerState0590), booleanArgument3);
+            LocalIdentityAndFriendsPanel.mixedSupport116State0001.initializeSelection(0, 0, ClientNoticeAndOverlaySupport.findClientNoticeButtonAt(HashNode.integerState0069, (byte) -81, PointerAndDialogHitTestState.integerState0590), booleanArgument3);
           } else {
             LocalIdentityAndFriendsPanel.mixedSupport116State0001.initializeSelection(-1, 0, -1, booleanArgument3);
           }

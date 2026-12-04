@@ -55,7 +55,7 @@ final class ValidationStatusIcon extends InteractiveComponent {
               ValidationStatus.bindSpriteRasterBuffer(true, ReflectionCheckRequest.rgbSpriteState0027);
             }
             rgbSpriteLocal8.drawRotatedAbout(112, 144, rgbSpriteLocal8.integerState0254 << 4, rgbSpriteLocal8.integerState0260 << 4, -this.integerState0239 << 10, 4096);
-            ByteStorage.performAction1060((byte) -5);
+            ByteStorage.popRasterState((byte) -5);
             ReflectionCheckRequest.rgbSpriteState0027.drawAdditive(integerLocal1 - rgbSpriteLocal8.integerState0254, -rgbSpriteLocal8.integerState0260 + integerLocal2, 256);
             return;
           }
@@ -94,7 +94,7 @@ final class ValidationStatusIcon extends InteractiveComponent {
             }
           }
           rgbSpriteLocal9.drawRotatedAbout(112, 144, rgbSpriteLocal9.integerState0254 << 4, rgbSpriteLocal9.integerState0260 << 4, -this.integerState0239 << 10, 4096);
-          ByteStorage.performAction1060((byte) -5);
+          ByteStorage.popRasterState((byte) -5);
           ReflectionCheckRequest.rgbSpriteState0027.drawAdditive(integerLocal1 - rgbSpriteLocal9.integerState0254, -rgbSpriteLocal9.integerState0260 + integerLocal2, 256);
           return;
         }
@@ -134,7 +134,7 @@ final class ValidationStatusIcon extends InteractiveComponent {
           }
         }
         rgbSpriteLocal14.drawRotatedAbout(112, 144, rgbSpriteLocal14.integerState0254 << 4, rgbSpriteLocal14.integerState0260 << 4, -this.integerState0239 << 10, 4096);
-        ByteStorage.performAction1060((byte) -5);
+        ByteStorage.popRasterState((byte) -5);
         ReflectionCheckRequest.rgbSpriteState0027.drawAdditive(integerLocal1 - rgbSpriteLocal14.integerState0254, -rgbSpriteLocal14.integerState0260 + integerLocal2, 256);
     }
 

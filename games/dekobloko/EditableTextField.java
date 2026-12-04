@@ -175,7 +175,7 @@ class EditableTextField extends InteractiveComponent {
           if (!(this.callbackContract004State0006 instanceof TextWidgetRenderer)) {
             return false;
           }
-          integerLocal8 = ((TextWidgetRenderer) ((Object) this.callbackContract004State0006)).findTextOffsetAtScreenPosition(integerArgument6, -257, (UiComponent) (this), integerArgument5, PointerAndDialogLayoutState.integerState0590, HashNode.integerState0069);
+          integerLocal8 = ((TextWidgetRenderer) ((Object) this.callbackContract004State0006)).findTextOffsetAtScreenPosition(integerArgument6, -257, (UiComponent) (this), integerArgument5, PointerAndDialogHitTestState.integerState0590, HashNode.integerState0069);
           stackIntegerLocal1 = byteArgument7 ^ 30294;
           if (integerLocal8 == -1) {
             stackIntegerLocal2 = 0;
@@ -245,7 +245,7 @@ class EditableTextField extends InteractiveComponent {
     }
 
     final static void performAction1445(boolean booleanArgument1) {
-        QuickChatCategoryArchive.performAction0472(-1199770620);
+        QuickChatCategoryArchive.showClientProgressPanel(-1199770620);
         if (booleanArgument1) {
           return;
         }
@@ -351,7 +351,7 @@ class EditableTextField extends InteractiveComponent {
           if (this.integerState0109 == 1) {
             if (this.callbackContract004State0006 instanceof TextWidgetRenderer) {
               callbackContract012Local1 = (TextWidgetRenderer) ((Object) this.callbackContract004State0006);
-              integerLocal2 = callbackContract012Local1.findTextOffsetAtScreenPosition(integerArgument4, -257, (UiComponent) (this), integerArgument3, PointerAndDialogLayoutState.integerState0590, HashNode.integerState0069);
+              integerLocal2 = callbackContract012Local1.findTextOffsetAtScreenPosition(integerArgument4, -257, (UiComponent) (this), integerArgument3, PointerAndDialogHitTestState.integerState0590, HashNode.integerState0069);
               if (integerLocal2 != -1) {
                 if (this.booleanState0165 && this.integerState0715 > integerLocal2 &&
                   this.integerState0717 < integerLocal2) {

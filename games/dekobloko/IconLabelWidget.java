@@ -140,7 +140,7 @@ final class IconLabelWidget extends SceneWidget {
         int integerLocal7 = 0;
         try {
           integerLocal1 = HashNode.integerState0069;
-          integerLocal2 = PointerAndDialogLayoutState.integerState0590;
+          integerLocal2 = PointerAndDialogHitTestState.integerState0590;
           integerLocal3 = StrongObjectCacheEntry.sceneWidgetState0125.bitmapFontState0020.lineCount(stringArgument1, 500);
           integerLocal4 = StrongObjectCacheEntry.sceneWidgetState0125.bitmapFontState0020.maxLineWidth(stringArgument1, 500) + 6;
           integerLocal5 = ComponentContainer.integerState0377 * integerLocal3 + 2;

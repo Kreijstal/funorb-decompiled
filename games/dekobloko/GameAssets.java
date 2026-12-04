@@ -119,7 +119,7 @@ final class GameAssets {
         }
     }
 
-    final static void performAction1495(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, RgbSprite rgbSpriteArgument8, int integerArgument9) {
+    final static void drawClippedSpriteEdgeGlow(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, RgbSprite rgbSpriteArgument8, int integerArgument9) {
         RuntimeException runtimeException = null;
         int integerLocal2 = 0;
         int integerLocal3 = 0;

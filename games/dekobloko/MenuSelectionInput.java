@@ -296,7 +296,7 @@ final class MenuSelectionInput {
           this.integerState0755 = 0;
         }
         if (this.integerState0755 == 0 && (this.booleanState0178 ||
-          PointerAndDialogLayoutState.booleanState0135)) {
+          PointerAndDialogHitTestState.booleanState0135)) {
           if (integerArgument1 >= 0) {
             if (this.integerState0754 != integerArgument1) {
               this.booleanState0177 = true;

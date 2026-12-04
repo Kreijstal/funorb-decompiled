@@ -257,7 +257,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             ChatAndAccountState.stringState0148 = ProxyAuthenticationRequiredException.joinCharSequences(new CharSequence[]{(CharSequence) ((Object) ChatAndAccountState.stringState0148), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) BoundedRandomAccessFile.stringState0228)}, -62);
           }
           MultiplayerRankingTable.uiComponentPart012State0001.closeDialog(-127);
-          QuickChatCategoryArchive.performAction0472(-1199770620);
+          QuickChatCategoryArchive.showClientProgressPanel(-1199770620);
         }
     }
 

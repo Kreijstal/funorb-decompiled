@@ -1043,8 +1043,8 @@ final class GameSession {
               integerLocal77 = stackIntegerLocal14;
               if (HashNode.integerState0069 >= integerLocal77 &&
                 HashNode.integerState0069 < integerLocal77 + ClientNoticeAndTextTables.integerState0788 &&
-                RichTextLayout.sceneWidgetState0021.integerState0903 - 28 <= PointerAndDialogLayoutState.integerState0590 &&
-                RichTextLayout.sceneWidgetState0021.integerState0903 > PointerAndDialogLayoutState.integerState0590) {
+                RichTextLayout.sceneWidgetState0021.integerState0903 - 28 <= PointerAndDialogHitTestState.integerState0590 &&
+                RichTextLayout.sceneWidgetState0021.integerState0903 > PointerAndDialogHitTestState.integerState0590) {
                 TextLineMetrics.booleanState0119 = true;
               }
               if (QuickChatMenu.integerState0328 != 0 &&
@@ -1237,7 +1237,7 @@ final class GameSession {
         if (256 > integerLocal3) {
           SoftwareRaster.fillRectangleAlpha(0, 0, SoftwareRaster.integerState0285, SoftwareRaster.integerState0284, 0, 256 - integerLocal3);
         }
-        ByteStorage.performAction1060((byte) -5);
+        ByteStorage.popRasterState((byte) -5);
         if (StartupLogoAndNoticeState.integerState0250 >= 150) {
           MatchingFieldValidator.rgbSpriteState0051.drawWithOpacity(15 + integerLocal1, 10 + integerLocal2, integerLocal3);
         } else {
@@ -1536,7 +1536,7 @@ final class GameSession {
             } else {
               musicTrackLocal1 = LoginCredentials.musicTrackState0004;
             }
-            MatchMusicAndLobbyRequests.queueMatchMusicTrack(musicTrackLocal1, integerArgument2 + 0);
+            MatchMusicAndLobbyRequests.queueMatchMusicAtOrder(musicTrackLocal1, integerArgument2 + 0);
             this.integerState0641 = integerArgument2;
           }
           return;
@@ -3577,8 +3577,8 @@ final class GameSession {
                   AgeValidator.rgbSpriteState0026.drawScaled(459, integerLocal116 + 22, 18, 18);
                   if (HashNode.integerState0069 >= 459 &&
                     HashNode.integerState0069 < 477 &&
-                    PointerAndDialogLayoutState.integerState0590 >= integerLocal116 + 22 &&
-                    PointerAndDialogLayoutState.integerState0590 < integerLocal116 + 22 + 18) {
+                    PointerAndDialogHitTestState.integerState0590 >= integerLocal116 + 22 &&
+                    PointerAndDialogHitTestState.integerState0590 < integerLocal116 + 22 + 18) {
                     this.integerState0643 = 6;
                   }
                 }
@@ -3599,8 +3599,8 @@ final class GameSession {
                     MatchOptionsAndSpecialTileArt.getThemedSpecialTileSprite(true, integerLocal36).drawScaled(477 + 18 * integerLocal36, integerLocal116 + 22, 18, 18);
                     if (HashNode.integerState0069 >= 477 + 18 * integerLocal36 &&
                       HashNode.integerState0069 < 477 + 18 * integerLocal36 + 18 &&
-                      PointerAndDialogLayoutState.integerState0590 >= integerLocal116 + 22 &&
-                      PointerAndDialogLayoutState.integerState0590 < integerLocal116 + 22 + 18) {
+                      PointerAndDialogHitTestState.integerState0590 >= integerLocal116 + 22 &&
+                      PointerAndDialogHitTestState.integerState0590 < integerLocal116 + 22 + 18) {
                       this.integerState0643 = integerLocal36;
                     }
                   }

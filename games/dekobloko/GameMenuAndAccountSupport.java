@@ -101,7 +101,7 @@ final class GameMenuAndAccountSupport extends HashNode {
         if (integerArgument6 != 32357) {
           GameMenuAndAccountSupport.buildGameMenu(false, true, 98, true, false, 42, false, false);
         }
-        gameDomainSupport002Local10 = new GameMenuOption(6, PointerAndDialogLayoutState.stringState0434, DefaultTextWidgetRenderer.renderingSupport009State0001);
+        gameDomainSupport002Local10 = new GameMenuOption(6, PointerAndDialogHitTestState.stringState0434, DefaultTextWidgetRenderer.renderingSupport009State0001);
         gameDomainSupport002Local11 = new GameMenuOption(7, ClientNoticeAndMenuFrameState.stringState0179, DefaultTextWidgetRenderer.renderingSupport009State0001);
         stackGameDomainSupport002Local5 = gameDomainSupport002Local10;
         stackGameDomainSupport002Local6 = gameDomainSupport002Local11;

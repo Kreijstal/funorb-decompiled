@@ -52,7 +52,7 @@ final class IterableNodeCollection implements Iterable {
           }
           gameDomainSupport002Local12 = new GameMenuOption(13, AccountRequestAndQuickChatSupport.stringState0411, DefaultTextWidgetRenderer.renderingSupport009State0001);
           if (integerArgument4 > -103) {
-            IterableNodeCollection.performAction1656(-120);
+            IterableNodeCollection.pushRasterState(-120);
           }
           gameDomainSupport002Local12.integerState0174 = 320 - gameDomainSupport002Local12.integerState0176 / 2;
           gameDomainSupport002Local12.integerState0178 = 415;
@@ -94,7 +94,7 @@ final class IterableNodeCollection implements Iterable {
         return dualNodeLocal1;
     }
 
-    final static void performAction1656(int integerArgument1) {
+    final static void pushRasterState(int integerArgument1) {
         RasterStateSnapshot cachedMixedSupport144Local1 = (RasterStateSnapshot) (WidgetStateStyle.nodeDequeState0032.removeFirst(-89));
         RasterStateSnapshot mixedSupport144Local2 = cachedMixedSupport144Local1;
         RasterStateSnapshot mixedSupport144Local3 = cachedMixedSupport144Local1;

@@ -49,7 +49,7 @@ final class LobbySocialTabs {
               integerLocal1 = WidgetThemeAndTooltipRenderer.rgbSpriteState0008.integerState0258 - 40;
             }
           }
-          GameAssets.performAction1495(0, 80, 25547, integerArgument1, 30, 0, integerLocal1, WidgetThemeAndTooltipRenderer.rgbSpriteState0008, integerArgument2);
+          GameAssets.drawClippedSpriteEdgeGlow(0, 80, 25547, integerArgument1, 30, 0, integerLocal1, WidgetThemeAndTooltipRenderer.rgbSpriteState0008, integerArgument2);
         }
         if (integerArgument4 != 40) {
           LobbySocialTabs.drawMembershipBenefitsButton(43, 33, true, -46);

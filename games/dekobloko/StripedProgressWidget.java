@@ -55,9 +55,9 @@ final class StripedProgressWidget extends UiComponent {
         int integerLocal2 = integerArgument4 + this.integerState0104;
         this.drawStripeTexture(-2044, integerLocal2, integerLocal1, this.rgbSpriteArrayState0023[0]);
         if (65536 > this.integerState0680) {
-          AbstractSprite.performAction0579(integerLocal2, 20763, integerLocal1 + this.integerState0107, integerLocal1 + (this.integerState0680 * this.integerState0107 >> 16), this.integerState0108 + integerLocal2);
+          AbstractSprite.pushAndIntersectRasterClip(integerLocal2, 20763, integerLocal1 + this.integerState0107, integerLocal1 + (this.integerState0680 * this.integerState0107 >> 16), this.integerState0108 + integerLocal2);
           this.drawStripeTexture(-2044, integerLocal2, integerLocal1, this.rgbSpriteArrayState0023[1]);
-          ByteStorage.performAction1060((byte) -5);
+          ByteStorage.popRasterState((byte) -5);
         }
     }
 
@@ -81,7 +81,7 @@ final class StripedProgressWidget extends UiComponent {
             SoftwareRaster.setPixel(integerLocal2, integerLocal1, integerLocal4 << 8 | integerLocal4 | integerLocal4 << 16);
           }
         }
-        ByteStorage.performAction1060((byte) -5);
+        ByteStorage.popRasterState((byte) -5);
         if (byteArgument1 > -73) {
           this.integerState0676 = -48;
         }
@@ -121,7 +121,7 @@ final class StripedProgressWidget extends UiComponent {
           SoftwareRaster.drawHorizontalLine(integerLocal2 + this.integerState0675, integerLocal1, this.integerState0675, integerLocal11);
           SoftwareRaster.drawHorizontalLine(-this.integerState0675 + integerLocal2, integerLocal1, this.integerState0675, integerLocal11);
         }
-        ByteStorage.performAction1060((byte) -5);
+        ByteStorage.popRasterState((byte) -5);
         return rgbSpriteLocal12;
     }
 
@@ -185,17 +185,17 @@ final class StripedProgressWidget extends UiComponent {
           if (integerArgument1 != -2044) {
             StripedProgressWidget.performAction1398(true, 38);
           }
-          AbstractSprite.performAction0579(integerArgument2, 20763, integerLocal6 - this.rgbSpriteState0048.integerState0258, this.rgbSpriteState0048.integerState0258 + integerArgument3, this.integerState0108 + integerArgument2);
+          AbstractSprite.pushAndIntersectRasterClip(integerArgument2, 20763, integerLocal6 - this.rgbSpriteState0048.integerState0258, this.rgbSpriteState0048.integerState0258 + integerArgument3, this.integerState0108 + integerArgument2);
           for (integerLocal1 = integerArgument3 - this.integerState0679; integerLocal6 > integerLocal1; integerLocal1 = integerLocal1 + rgbSpriteArgument4.integerState0258) {
             rgbSpriteArgument4.draw(integerLocal1, integerArgument2);
           }
-          ByteStorage.performAction1060((byte) -5);
+          ByteStorage.popRasterState((byte) -5);
           if (integerArgument3 + this.rgbSpriteState0048.integerState0258 >= SoftwareRaster.integerState0282) {
             ValidationStatus.bindSpriteRasterBuffer(true, this.rgbSpriteState0050);
             rgbSpriteArgument4.draw(-this.integerState0679, 0);
             rgbSpriteArgument4.draw(-this.integerState0679 + this.integerState0675 * 2, 0);
             this.rgbSpriteState0049.drawMultiply(0, 0);
-            ByteStorage.performAction1060((byte) -5);
+            ByteStorage.popRasterState((byte) -5);
             this.rgbSpriteState0050.draw(integerArgument3, integerArgument2);
           }
           if (-this.rgbSpriteState0048.integerState0258 + integerLocal6 <= SoftwareRaster.integerState0281) {
@@ -205,7 +205,7 @@ final class StripedProgressWidget extends UiComponent {
             rgbSpriteArgument4.draw(-integerLocal8, 0);
             rgbSpriteArgument4.draw(2 * this.integerState0675 - integerLocal8, 0);
             this.rgbSpriteState0048.drawMultiply(0, 0);
-            ByteStorage.performAction1060((byte) -5);
+            ByteStorage.popRasterState((byte) -5);
             this.rgbSpriteState0050.draw(integerLocal6 - this.rgbSpriteState0048.integerState0258, integerArgument2);
             return;
           }

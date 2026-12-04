@@ -74,10 +74,10 @@ final class UiTextAndColourSupport {
 
     final static RgbSprite[] computeRgbSpriteArray0535(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         if (integerArgument4 == 32140) {
-          return UiComponent.computeRgbSpriteArray0211(1, -109, integerArgument1, integerArgument3, integerArgument2);
+          return UiComponent.buildSolidNineSliceFrame(1, -109, integerArgument1, integerArgument3, integerArgument2);
         }
         UiTextAndColourSupport.computeInteger0536(-57, -94, 1, 10, -127);
-        return UiComponent.computeRgbSpriteArray0211(1, -109, integerArgument1, integerArgument3, integerArgument2);
+        return UiComponent.buildSolidNineSliceFrame(1, -109, integerArgument1, integerArgument3, integerArgument2);
     }
 
     final static void openLobbyPlayerContextMenu(int integerArgument1, LobbyPlayerRow sceneWidgetPart012Argument2, VerticalScrollPane sceneWidgetPart008Argument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {

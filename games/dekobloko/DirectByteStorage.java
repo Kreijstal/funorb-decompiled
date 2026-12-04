@@ -17,7 +17,7 @@ final class DirectByteStorage extends ByteStorage {
         return byteArrayLocal1;
     }
 
-    final static void performAction0548(ResourceArchive resourceArchiveArgument1, ResourceArchive resourceArchiveArgument2, ResourceArchive resourceArchiveArgument3, int integerArgument4) {
+    final static void loadCommonInterfaceAssets(ResourceArchive resourceArchiveArgument1, ResourceArchive resourceArchiveArgument2, ResourceArchive resourceArchiveArgument3, int integerArgument4) {
         RgbSprite rgbSpriteLocal1 = null;
         IndexedSprite[] indexedSpriteArrayLocal2 = null;
         IndexedSprite[][] indexedSpriteArrayArrayLocal3 = null;
@@ -70,7 +70,7 @@ final class DirectByteStorage extends ByteStorage {
             }
           }
           integerLocal17 = rgbSpriteLocal1.integerState0255;
-          IterableNodeCollection.performAction1656(-9074);
+          IterableNodeCollection.pushRasterState(-9074);
           rgbSpriteLocal1.bindAsRenderTarget();
           SoftwareRaster.grayscaleRectangle(0, 0, SoftwareRaster.integerState0285, SoftwareRaster.integerState0284);
           rgbSpriteLocal9 = new RgbSprite(integerLocal17, integerLocal17);
@@ -83,7 +83,7 @@ final class DirectByteStorage extends ByteStorage {
           rgbSpriteLocal12 = new RgbSprite(rgbSpriteLocal1.integerState0258 - 2 * integerLocal17, integerLocal17);
           rgbSpriteLocal12.bindAsRenderTarget();
           rgbSpriteLocal1.drawOpaque(-integerLocal17, 0);
-          ByteStorage.performAction1060((byte) -5);
+          ByteStorage.popRasterState((byte) -5);
           ChatInputAndFrameSupport.rgbSpriteArrayState0024 = new RgbSprite[]{rgbSpriteLocal9, rgbSpriteLocal12, rgbSpriteLocal11};
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "fn.F(" + (resourceArchiveArgument1 != null ? "{...}" : "null") + ',' + (resourceArchiveArgument2 != null ? "{...}" : "null") + ',' + (resourceArchiveArgument3 != null ? "{...}" : "null") + ',' + integerArgument4 + ')');
@@ -96,7 +96,7 @@ final class DirectByteStorage extends ByteStorage {
     public static void performAction0550(int integerArgument1) {
         if (integerArgument1 != 0) {
           ResourceArchive resourceArchiveLocal1 = (ResourceArchive) null;
-          DirectByteStorage.performAction0548((ResourceArchive) null, (ResourceArchive) null, (ResourceArchive) null, 51);
+          DirectByteStorage.loadCommonInterfaceAssets((ResourceArchive) null, (ResourceArchive) null, (ResourceArchive) null, 51);
         }
         sceneWidgetState0034 = null;
         stringState0187 = null;

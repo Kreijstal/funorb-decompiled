@@ -97,7 +97,7 @@ abstract class SocketFactory {
             }
             integerLocal1 = 1;
           }
-          AccountCreationResultPanel.mixedSupport116State0004.updatePointerSelection(PointerAndDialogLayoutState.findDialogButtonAt(PointerAndDialogLayoutState.integerState0590, -2141435999, HashNode.integerState0069), -20563, PointerAndDialogLayoutState.findDialogButtonAt(TextLineMetrics.integerState0535, -2141435999, LoginPanel.integerState0276));
+          AccountCreationResultPanel.mixedSupport116State0004.updatePointerSelection(PointerAndDialogHitTestState.findDialogButtonAt(PointerAndDialogHitTestState.integerState0590, -2141435999, HashNode.integerState0069), -20563, PointerAndDialogHitTestState.findDialogButtonAt(TextLineMetrics.integerState0535, -2141435999, LoginPanel.integerState0276));
           if (AccountCreationResultPanel.mixedSupport116State0004.isActivationRequested((byte) 114)) {
             integerLocal1 = 1;
           }

@@ -40,7 +40,7 @@ final class QuickChatCategoryArchive {
         }
     }
 
-    final static void performAction0472(int integerArgument1) {
+    final static void showClientProgressPanel(int integerArgument1) {
         RuntimeException caughtExceptionLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         try {
@@ -295,7 +295,7 @@ final class QuickChatCategoryArchive {
           rgbSpriteLocal2 = new RgbSprite(resourceArchiveArgument2.getFileByName(0, "", "final_frame.jpg"), (java.awt.Component) ((Object) AchievementsAndQuickChatState.canvasState0001));
           integerLocal3 = rgbSpriteLocal2.integerState0258;
           integerLocal4 = rgbSpriteLocal2.integerState0255;
-          IterableNodeCollection.performAction1656(-9074);
+          IterableNodeCollection.pushRasterState(-9074);
           MatchingFieldValidator.rgbSpriteState0051 = new RgbSprite(integerLocal3, 3 * integerLocal4 / 4);
           MatchingFieldValidator.rgbSpriteState0051.bindAsRenderTarget();
           rgbSpriteLocal2.drawOpaque(0, 0);
@@ -306,7 +306,7 @@ final class QuickChatCategoryArchive {
             QuickChatCategoryArchive.buildTwoAxisRotationMatrix(16, 35, (byte) 0);
           }
           MarkerSliderPainter.rgbSpriteState0046.integerState0256 = MatchingFieldValidator.rgbSpriteState0051.integerState0255;
-          ByteStorage.performAction1060((byte) -5);
+          ByteStorage.popRasterState((byte) -5);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal9) {
           caughtExceptionLocal8 = caughtParameterLocal9;

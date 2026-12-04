@@ -189,7 +189,7 @@ final class StatefulWidgetPainter extends DefaultTextWidgetRenderer {
             stackUiComponentLocal1 = null;
           }
           interactiveComponentLocal10 = (InteractiveComponent) (stackUiComponentLocal1);
-          AbstractSprite.performAction0579(uiComponentArgument5.integerState0104 + integerArgument3, 20763, uiComponentArgument5.integerState0107 + uiComponentArgument5.integerState0110 + integerArgument2, integerArgument2 + uiComponentArgument5.integerState0110, uiComponentArgument5.integerState0104 + integerArgument3 + uiComponentArgument5.integerState0108);
+          AbstractSprite.pushAndIntersectRasterClip(uiComponentArgument5.integerState0104 + integerArgument3, 20763, uiComponentArgument5.integerState0107 + uiComponentArgument5.integerState0110 + integerArgument2, integerArgument2 + uiComponentArgument5.integerState0110, uiComponentArgument5.integerState0104 + integerArgument3 + uiComponentArgument5.integerState0108);
           if (interactiveComponentLocal10 != null) {
             booleanArgument1 = booleanArgument1 & interactiveComponentLocal10.booleanState0035;
           }
@@ -229,7 +229,7 @@ final class StatefulWidgetPainter extends DefaultTextWidgetRenderer {
             }
           }
           this.mixedSupport118State0001.drawWidgetStyleLayer(-2, uiComponentArgument5, integerArgument2, this, integerArgument3);
-          ByteStorage.performAction1060((byte) -5);
+          ByteStorage.popRasterState((byte) -5);
           if (byteArgument4 > -60) {
             uiComponentLocal9 = (UiComponent) null;
             this.paintWidget(true, -61, 21, (byte) -12, (UiComponent) null);

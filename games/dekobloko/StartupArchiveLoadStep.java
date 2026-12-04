@@ -171,7 +171,7 @@ final class StartupArchiveLoadStep {
             stringLocal25 = NodeHashTableIterator.substituteIndexedPlaceholders(120, ChatHistoryAndReportState.stringState0413, new String[]{ComponentDecorator.stringArrayState0020[AccountDialogAndChatSupport.integerState0683]});
             integerLocal16 = AppletPageNavigation.bitmapFontState0002.maxLineWidth(stringLocal25, UiComponent.integerState0106);
             integerLocal41 = AppletPageNavigation.bitmapFontState0002.textHeight(stringLocal25, UiComponent.integerState0106, AppletPageNavigation.bitmapFontState0002.integerState0518 + AppletPageNavigation.bitmapFontState0002.integerState0523);
-            integerLocal43 = PointerAndDialogLayoutState.integerState0591 + (-integerLocal16 + UiComponent.integerState0106) / 2;
+            integerLocal43 = PointerAndDialogHitTestState.integerState0591 + (-integerLocal16 + UiComponent.integerState0106) / 2;
             integerLocal16 += 6;
             integerLocal19 = BufferedSocket.integerState0668 + (SecondaryNodeHashTable.integerState0543 - integerLocal41) / 2;
             integerLocal43 -= 3;
@@ -179,7 +179,7 @@ final class StartupArchiveLoadStep {
               integerLocal20 = -integerLocal43;
               integerLocal16 = integerLocal16 + integerLocal20 * 2;
               CachedArchiveSource.integerState0429 = CachedArchiveSource.integerState0429 - integerLocal20;
-              PointerAndDialogLayoutState.integerState0591 = PointerAndDialogLayoutState.integerState0591 + integerLocal20;
+              PointerAndDialogHitTestState.integerState0591 = PointerAndDialogHitTestState.integerState0591 + integerLocal20;
               integerLocal43 = integerLocal43 + integerLocal20;
               MouseInput.rgbSpriteState0073.integerState0259 = MouseInput.rgbSpriteState0073.integerState0259 + integerLocal20;
               MouseInput.rgbSpriteState0073.integerState0254 = MouseInput.rgbSpriteState0073.integerState0254 + 2 * integerLocal20;
@@ -190,7 +190,7 @@ final class StartupArchiveLoadStep {
               integerLocal46 = integerLocal16 + (integerLocal43 - MouseInput.rgbSpriteState0073.integerState0254);
               CachedArchiveSource.integerState0429 = CachedArchiveSource.integerState0429 - integerLocal46;
               integerLocal43 = integerLocal43 + integerLocal46;
-              PointerAndDialogLayoutState.integerState0591 = PointerAndDialogLayoutState.integerState0591 + integerLocal46;
+              PointerAndDialogHitTestState.integerState0591 = PointerAndDialogHitTestState.integerState0591 + integerLocal46;
               integerLocal16 = integerLocal16 + 2 * integerLocal46;
               MouseInput.rgbSpriteState0073.integerState0254 = MouseInput.rgbSpriteState0073.integerState0254 + integerLocal46 * 2;
               MouseInput.rgbSpriteState0073.integerState0259 = MouseInput.rgbSpriteState0073.integerState0259 + integerLocal46;
@@ -216,7 +216,7 @@ final class StartupArchiveLoadStep {
             MouseInput.rgbSpriteState0073.normalizeCanvas();
             rgbSpriteLocal21 = new RgbSprite(MouseInput.rgbSpriteState0073.integerState0254, MouseInput.rgbSpriteState0073.integerState0260);
             rgbSpriteLocal21.bindAsRenderTarget();
-            AppletPageNavigation.bitmapFontState0002.drawParagraph(stringLocal25, PointerAndDialogLayoutState.integerState0591, BufferedSocket.integerState0668, UiComponent.integerState0106, SecondaryNodeHashTable.integerState0543, 16777215, -1, 1, 1, AppletPageNavigation.bitmapFontState0002.integerState0518 + AppletPageNavigation.bitmapFontState0002.integerState0523);
+            AppletPageNavigation.bitmapFontState0002.drawParagraph(stringLocal25, PointerAndDialogHitTestState.integerState0591, BufferedSocket.integerState0668, UiComponent.integerState0106, SecondaryNodeHashTable.integerState0543, 16777215, -1, 1, 1, AppletPageNavigation.bitmapFontState0002.integerState0518 + AppletPageNavigation.bitmapFontState0002.integerState0523);
             MatchingFieldValidator.performAction1425(3, 1, 0, 2, rgbSpriteLocal21, 0, rgbSpriteLocal21.integerState0254, rgbSpriteLocal21.integerState0260);
             MouseInput.rgbSpriteState0073.bindAsRenderTarget();
             rgbSpriteLocal21.draw(0, 0);
@@ -326,8 +326,8 @@ final class StartupArchiveLoadStep {
             integerLocal11 = -(SoundAndChatReportSupport.rgbSpriteState0017.integerState0260 / 2) + 357;
             SoundAndChatReportSupport.rgbSpriteState0017.draw(-SoundAndChatReportSupport.rgbSpriteState0017.integerState0254 + 269, integerLocal11);
             MatchSeedAndInterfaceState.rgbSpriteState0028.draw(586, integerLocal11);
-            if (integerLocal11 < PointerAndDialogLayoutState.integerState0590 &&
-              integerLocal11 + SoundAndChatReportSupport.rgbSpriteState0017.integerState0255 > PointerAndDialogLayoutState.integerState0590) {
+            if (integerLocal11 < PointerAndDialogHitTestState.integerState0590 &&
+              integerLocal11 + SoundAndChatReportSupport.rgbSpriteState0017.integerState0255 > PointerAndDialogHitTestState.integerState0590) {
               integerLocal36 = (40 * LocalPlayerAndMenuState.getFixedPointSine(AccountDialogAndChatSupport.integerState0682 << 4, (byte) -122) >> 16) + 40;
               if (0 < integerLocal36) {
                 if (HashNode.integerState0069 > 269 - SoundAndChatReportSupport.rgbSpriteState0017.integerState0258 &&

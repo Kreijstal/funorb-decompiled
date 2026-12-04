@@ -140,7 +140,7 @@ class InteractiveComponent extends UiComponent {
         this.updatePointer((UiComponent) null, -106, -89, 48);
     }
 
-    final static RgbSprite[] computeRgbSpriteArray0463(String stringArgument1, String stringArgument2, int integerArgument3, ResourceArchive resourceArchiveArgument4) {
+    final static RgbSprite[] loadTrimmedNineSliceFramesByName(String stringArgument1, String stringArgument2, int integerArgument3, ResourceArchive resourceArchiveArgument4) {
         RgbSprite[] rgbSpriteArrayLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         ResourceArchive resourceArchiveLocal3 = null;
@@ -159,7 +159,7 @@ class InteractiveComponent extends UiComponent {
           rgbSpriteArrayLocal1 = rgbSpriteArrayLocal4;
           if (integerArgument3 > -43) {
             resourceArchiveLocal3 = (ResourceArchive) null;
-            InteractiveComponent.computeRgbSpriteArray0463((String) null, (String) null, -51, (ResourceArchive) null);
+            InteractiveComponent.loadTrimmedNineSliceFramesByName((String) null, (String) null, -51, (ResourceArchive) null);
           }
           rgbSpriteArrayLocal4[1].integerState0260 = rgbSpriteArrayLocal4[1].integerState0255;
           rgbSpriteArrayLocal4[7].integerState0260 = rgbSpriteArrayLocal4[7].integerState0255;
@@ -252,11 +252,11 @@ class InteractiveComponent extends UiComponent {
           super.updatePointer(uiComponentArgument1, 94, integerArgument3, integerArgument4);
           if (this.integerState0109 != 0 &&
             DualNode.integerState0062 != this.integerState0109) {
-            if (this.containsPointer(HashNode.integerState0069, (byte) -124, integerArgument3, PointerAndDialogLayoutState.integerState0590, integerArgument4) &&
+            if (this.containsPointer(HashNode.integerState0069, (byte) -124, integerArgument3, PointerAndDialogHitTestState.integerState0590, integerArgument4) &&
               DualNode.integerState0062 == 0) {
-              this.activateFromInput(-integerArgument4 + HashNode.integerState0069, PointerAndDialogLayoutState.integerState0590 - integerArgument3, this.integerState0109, 520);
+              this.activateFromInput(-integerArgument4 + HashNode.integerState0069, PointerAndDialogHitTestState.integerState0590 - integerArgument3, this.integerState0109, 520);
             }
-            this.pointerReleased(PointerAndDialogLayoutState.integerState0590, 64, integerArgument4, uiComponentArgument1, integerArgument3, HashNode.integerState0069);
+            this.pointerReleased(PointerAndDialogHitTestState.integerState0590, 64, integerArgument4, uiComponentArgument1, integerArgument3, HashNode.integerState0069);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "ek.A(" + (uiComponentArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + integerArgument3 + ',' + integerArgument4 + ')');

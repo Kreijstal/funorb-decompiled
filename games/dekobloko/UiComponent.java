@@ -373,7 +373,7 @@ class UiComponent extends HashNode {
         RuntimeException caughtExceptionLocal7 = null;
         RuntimeException runtimeExceptionLocal8 = null;
         try {
-          integerLocal1 = this.containsPointer(HashNode.integerState0069, (byte) -87, integerArgument3, PointerAndDialogLayoutState.integerState0590, integerArgument4) ? 1 : 0;
+          integerLocal1 = this.containsPointer(HashNode.integerState0069, (byte) -87, integerArgument3, PointerAndDialogHitTestState.integerState0590, integerArgument4) ? 1 : 0;
           stackIntegerLocal2 = (this.booleanState0018) ? 0 : 1;
           if (stackIntegerLocal2 == integerLocal1) {
             stackBooleanLocal3 = (integerLocal1 != 0);
@@ -509,7 +509,7 @@ class UiComponent extends HashNode {
             ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
             return booleanArgument2;
           }
-          this.pointerReleased(PointerAndDialogLayoutState.integerState0590, 64, integerArgument3, this, integerArgument1, HashNode.integerState0069);
+          this.pointerReleased(PointerAndDialogHitTestState.integerState0590, 64, integerArgument3, this, integerArgument1, HashNode.integerState0069);
           uiComponentPart029Local3 = GuestPlayConfirmationForm.uiComponentPart029State0001;
           if (uiComponentPart029Local3 != null) {
             if (uiComponentPart029Local3.callbackContract006State0001 instanceof WidgetDropListener) {
@@ -552,7 +552,7 @@ class UiComponent extends HashNode {
             ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
             return booleanArgument2;
           }
-          this.pointerReleased(PointerAndDialogLayoutState.integerState0590, 64, integerArgument3, this, integerArgument1, HashNode.integerState0069);
+          this.pointerReleased(PointerAndDialogHitTestState.integerState0590, 64, integerArgument3, this, integerArgument1, HashNode.integerState0069);
           uiComponentPart029Local4 = GuestPlayConfirmationForm.uiComponentPart029State0001;
           if (uiComponentPart029Local4 != null) {
             if (uiComponentPart029Local4.callbackContract006State0001 instanceof WidgetDropListener) {
@@ -572,7 +572,7 @@ class UiComponent extends HashNode {
           ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
           return booleanArgument2;
         }
-        this.handleWheel(PointerAndDialogLayoutState.integerState0590, integerArgument1, HashNode.integerState0069, this, HuffmanCodec.integerState0353, integerArgument3, false);
+        this.handleWheel(PointerAndDialogHitTestState.integerState0590, integerArgument1, HashNode.integerState0069, this, HuffmanCodec.integerState0353, integerArgument3, false);
         if (QuickChatMenu.integerState0328 != 0) {
           if (this.pointerPressed(TextLineMetrics.integerState0535, LoginPanel.integerState0276, this, QuickChatMenu.integerState0328, integerArgument1, integerArgument3, (byte) -55)) {
             booleanArgument2 = false;
@@ -599,7 +599,7 @@ class UiComponent extends HashNode {
           ScorePopup.updateTooltipState(this.getTooltipText((byte) 113), -1);
           return booleanArgument2;
         }
-        this.pointerReleased(PointerAndDialogLayoutState.integerState0590, 64, integerArgument3, this, integerArgument1, HashNode.integerState0069);
+        this.pointerReleased(PointerAndDialogHitTestState.integerState0590, 64, integerArgument3, this, integerArgument1, HashNode.integerState0069);
         uiComponentPart029Local5 = GuestPlayConfirmationForm.uiComponentPart029State0001;
         if (uiComponentPart029Local5 != null) {
           if (uiComponentPart029Local5.callbackContract006State0001 instanceof WidgetDropListener) {
@@ -770,7 +770,7 @@ class UiComponent extends HashNode {
         return false;
     }
 
-    final static RgbSprite[] computeRgbSpriteArray0211(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
+    final static RgbSprite[] buildSolidNineSliceFrame(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
         RgbSprite cachedRgbSpriteLocal1 = null;
         RgbSprite cachedRgbSpriteLocal2 = null;
         RgbSprite[] rgbSpriteArrayLocal3 = new RgbSprite[9];

@@ -103,8 +103,8 @@ abstract class AbstractSprite extends DualNode {
         return 5 * ((integerArgument1 + 1) * integerArgument1);
     }
 
-    final static void performAction0579(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
-        IterableNodeCollection.performAction1656(-9074);
+    final static void pushAndIntersectRasterClip(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
+        IterableNodeCollection.pushRasterState(-9074);
         if (integerArgument2 == 20763) {
           SoftwareRaster.intersectClip(integerArgument4, integerArgument1, integerArgument3, integerArgument5);
           return;

@@ -192,9 +192,9 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               stackIntegerLocal12 = textLineMetricsLocal2.bottomY;
             }
             integerLocal6 = stackIntegerLocal9 + Math.min(stackIntegerLocal10, Math.min(stackIntegerLocal11, stackIntegerLocal12));
-            AbstractSprite.performAction0579(integerArgument5 + uiComponentArgument1.integerState0104, 20763, uiComponentArgument1.integerState0110 + (integerArgument4 + uiComponentArgument1.integerState0107), uiComponentArgument1.integerState0110 + integerArgument4, uiComponentArgument1.integerState0104 + integerArgument5 + uiComponentArgument1.integerState0108);
-            DelayedInboundPacket.networkSupport002State0001.performAction0176(integerLocal4, integerLocal5, integerLocal4, this.integerState0012, (byte) 64, integerLocal6);
-            ByteStorage.performAction1060((byte) -5);
+            AbstractSprite.pushAndIntersectRasterClip(integerArgument5 + uiComponentArgument1.integerState0104, 20763, uiComponentArgument1.integerState0110 + (integerArgument4 + uiComponentArgument1.integerState0107), uiComponentArgument1.integerState0110 + integerArgument4, uiComponentArgument1.integerState0104 + integerArgument5 + uiComponentArgument1.integerState0108);
+            DelayedInboundPacket.networkSupport002State0001.drawThemeLine(integerLocal4, integerLocal5, integerLocal4, this.integerState0012, (byte) 64, integerLocal6);
+            ByteStorage.popRasterState((byte) -5);
           }
           if (integerArgument3 != 1) {
             this.integerState0007 = -31;
@@ -443,7 +443,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             integerLocal11 = textLayoutLocal18.getLineIndexForTextOffset(false, integerLocal9);
             integerLocal12 = textLayoutLocal18.getLineIndexForTextOffset(false, integerLocal10);
-            AbstractSprite.performAction0579(integerArgument3 + uiComponentArgument6.integerState0104, 20763, uiComponentArgument6.integerState0107 + integerArgument4 + uiComponentArgument6.integerState0110, uiComponentArgument6.integerState0110 + integerArgument4, integerArgument3 + (uiComponentArgument6.integerState0104 + uiComponentArgument6.integerState0108));
+            AbstractSprite.pushAndIntersectRasterClip(integerArgument3 + uiComponentArgument6.integerState0104, 20763, uiComponentArgument6.integerState0107 + integerArgument4 + uiComponentArgument6.integerState0110, uiComponentArgument6.integerState0110 + integerArgument4, integerArgument3 + (uiComponentArgument6.integerState0104 + uiComponentArgument6.integerState0108));
             for (integerLocal1 = integerLocal11; integerLocal1 <= integerLocal12; integerLocal1++) {
               textLineMetricsLocal13 = textLayoutLocal17.lines[integerLocal1];
               if (integerLocal1 == integerLocal11) {
@@ -462,9 +462,9 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
                 stackIntegerLocal3 = textLayoutLocal18.getXForTextOffset((byte) -94, integerLocal10);
               }
               integerLocal15 = stackIntegerLocal3;
-              DelayedInboundPacket.networkSupport002State0001.performAction0174((byte) -115, textLineMetricsLocal13.topY + uiComponentArgument6.integerState0105 + (integerArgument3 - (-uiComponentArgument6.integerState0104 - this.integerState0003)), this.integerState0007 >>> 24, -integerLocal14 + integerLocal15, textLineMetricsLocal13.bottomY, this.integerState0007, this.getUnalignedTextOriginX(uiComponentArgument6, integerLocal14, 96, integerArgument4));
+              DelayedInboundPacket.networkSupport002State0001.fillThemeRectangleWithOpacity((byte) -115, textLineMetricsLocal13.topY + uiComponentArgument6.integerState0105 + (integerArgument3 - (-uiComponentArgument6.integerState0104 - this.integerState0003)), this.integerState0007 >>> 24, -integerLocal14 + integerLocal15, textLineMetricsLocal13.bottomY, this.integerState0007, this.getUnalignedTextOriginX(uiComponentArgument6, integerLocal14, 96, integerArgument4));
             }
-            ByteStorage.performAction1060((byte) -5);
+            ByteStorage.popRasterState((byte) -5);
           }
           if (integerArgument5 > -89) {
             this.integerState0001 = -114;
@@ -626,7 +626,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int integerLocal11;
         integerLocal10 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          AbstractSprite.performAction0579(uiComponentArgument5.integerState0104 + integerArgument8, 20763, uiComponentArgument5.integerState0107 + (uiComponentArgument5.integerState0110 + integerArgument4), integerArgument4 + uiComponentArgument5.integerState0110, integerArgument8 + uiComponentArgument5.integerState0104 + uiComponentArgument5.integerState0108);
+          AbstractSprite.pushAndIntersectRasterClip(uiComponentArgument5.integerState0104 + integerArgument8, 20763, uiComponentArgument5.integerState0107 + (uiComponentArgument5.integerState0110 + integerArgument4), integerArgument4 + uiComponentArgument5.integerState0110, integerArgument8 + uiComponentArgument5.integerState0104 + uiComponentArgument5.integerState0108);
           if (!booleanArgument6) {
             return;
           }
@@ -665,7 +665,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               this.bitmapFontState0001.drawString(this.resolveDisplayText(uiComponentArgument5, (byte) -50), this.getUnalignedTextOriginX(uiComponentArgument5, integerArgument1, 81, integerArgument4), integerLocal8 + this.getUnalignedTextOriginY(uiComponentArgument5, 20881, integerArgument7, integerArgument8), integerArgument2, integerArgument3);
             }
           }
-          ByteStorage.performAction1060((byte) -5);
+          ByteStorage.popRasterState((byte) -5);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal13) {
           caughtExceptionLocal4 = caughtParameterLocal13;

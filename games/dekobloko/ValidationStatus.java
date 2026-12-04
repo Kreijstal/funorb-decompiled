@@ -50,7 +50,7 @@ final class ValidationStatus {
 
     final static void bindSpriteRasterBuffer(boolean booleanArgument1, RgbSprite rgbSpriteArgument2) {
         try {
-          IterableNodeCollection.performAction1656(-9074);
+          IterableNodeCollection.pushRasterState(-9074);
           SoftwareRaster.setRasterBuffer(rgbSpriteArgument2.integerArrayState0024, rgbSpriteArgument2.integerState0254, rgbSpriteArgument2.integerState0260);
           if (!booleanArgument1) {
             ValidationStatus.performAction1568(60, 93, -89);

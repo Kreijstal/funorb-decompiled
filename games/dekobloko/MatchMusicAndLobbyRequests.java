@@ -5,7 +5,7 @@ final class MatchMusicAndLobbyRequests {
     static java.applet.Applet appletState0002;
     static String stringState0530;
 
-    final static void queueMatchMusicTrack(MusicTrack musicTrackArgument1, int integerArgument2) {
+    final static void queueMatchMusicAtOrder(MusicTrack musicTrackArgument1, int integerArgument2) {
         try {
           AccountCreationResultPanel.midiSynthesizerState0001.scheduleModuleTransition(musicTrackArgument1, integerArgument2, 0, -1);
           PcmPlayerService.musicTrackState0005 = musicTrackArgument1;

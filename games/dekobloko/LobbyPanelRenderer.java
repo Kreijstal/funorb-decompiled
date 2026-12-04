@@ -77,7 +77,7 @@ final class LobbyPanelRenderer {
         SceneWidget stackSceneWidgetLocal58 = null;
         int stackIntegerLocal59 = 0;
         boolean stackBooleanLocal60 = false;
-        AbstractSprite.performAction0579(0, 20763, 640 + SoftwareRaster.integerState0285 >> 1, SoftwareRaster.integerState0285 - 640 >> 1, SoftwareRaster.integerState0284);
+        AbstractSprite.pushAndIntersectRasterClip(0, 20763, 640 + SoftwareRaster.integerState0285 >> 1, SoftwareRaster.integerState0285 - 640 >> 1, SoftwareRaster.integerState0284);
         if (GuestPlayConfirmationForm.integerState0437 > 0) {
           if (null != LobbyRoomRow.rgbSpriteState0062) {
             LobbyRoomRow.rgbSpriteState0062.drawOpaque(ValidationStatusIcon.sceneWidgetState0035.integerState0890, 0);
@@ -134,7 +134,7 @@ final class LobbyPanelRenderer {
                 }
               }
             }
-            ByteStorage.performAction1060((byte) -5);
+            ByteStorage.popRasterState((byte) -5);
             return;
           }
           stackSceneWidgetLocal31 = ValidationStatusIcon.sceneWidgetState0035;
@@ -191,7 +191,7 @@ final class LobbyPanelRenderer {
             }
           }
         }
-        ByteStorage.performAction1060((byte) -5);
+        ByteStorage.popRasterState((byte) -5);
     }
 
     static {

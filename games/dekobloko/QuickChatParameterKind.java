@@ -187,7 +187,7 @@ final class QuickChatParameterKind {
         return integerArgument1 ^ integerArgument2;
     }
 
-    final static RgbSprite[] computeRgbSpriteArray1384(int integerArgument1, int integerArgument2) {
+    final static RgbSprite[] createCenterOnlyFrame(int integerArgument1, int integerArgument2) {
         RgbSprite[] rgbSpriteArrayLocal1 = new RgbSprite[integerArgument1];
         RgbSprite[] rgbSpriteArrayLocal2 = rgbSpriteArrayLocal1;
         rgbSpriteArrayLocal1[4] = QuickChatPhraseArchive.createSolidColorSquare((byte) -126, 64, integerArgument2);

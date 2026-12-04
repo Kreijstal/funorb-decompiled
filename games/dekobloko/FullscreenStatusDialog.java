@@ -358,7 +358,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static int computeInteger0700(int integerArgument1) {
+    final static int pollArchiveNetwork(int integerArgument1) {
         ProxySocketFactory.js5ArchiveManagerState0001.serviceProviders(-126);
         if (integerArgument1 <= 65) {
           rawSoundState0010 = (RawSound) null;
