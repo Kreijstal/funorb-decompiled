@@ -33,7 +33,7 @@ final class BacteriumBubbleAnimation extends BacteriumAnimation {
         int fieldTemp$0 = this.field_g + 1;
         this.field_g = this.field_g + 1;
         if (fieldTemp$0 > this.c(false)) {
-          this.d((byte) -125);
+          this.restoreBacteriumSpritePosition((byte) -125);
           return true;
         }
         if (this.field_g == 1) {
@@ -74,7 +74,7 @@ final class BacteriumBubbleAnimation extends BacteriumAnimation {
         return false;
     }
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isAllowedDisplayNameCharacter(byte param0, char param1) {
         if (Character.isISOControl(param1)) {
           return false;
         }
@@ -100,13 +100,13 @@ final class BacteriumBubbleAnimation extends BacteriumAnimation {
         return false;
     }
 
-    private final void d(byte param0) {
+    private final void restoreBacteriumSpritePosition(byte param0) {
         if (param0 <= -3) {
           this.field_f.field_n = this.field_f.getTileScreenX((byte) -115);
           this.field_f.field_k = this.field_f.getTileScreenY(true);
           return;
         }
-        BacteriumBubbleAnimation.a((byte) 18, '￨');
+        BacteriumBubbleAnimation.isAllowedDisplayNameCharacter((byte) 18, '￨');
         this.field_f.field_n = this.field_f.getTileScreenX((byte) -115);
         this.field_f.field_k = this.field_f.getTileScreenY(true);
     }

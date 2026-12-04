@@ -165,7 +165,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
         super.onMenuEnter(param0, param1);
         this.field_p = -1;
         this.field_t = -1;
-        this.field_q = new Sprite[rm.field_a];
+        this.field_q = new Sprite[ConfirmEmailLabelState.field_a];
     }
 
     final int getButtonRight(int param0, int param1) {
@@ -409,7 +409,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
         if (param0 < 108) {
           return 72;
         }
-        for (var3 = 0; var3 < rm.field_a; var3++) {
+        for (var3 = 0; var3 < ConfirmEmailLabelState.field_a; var3++) {
           if (this.isAchievementVisible(var3, 94)) {
             var2++;
           }

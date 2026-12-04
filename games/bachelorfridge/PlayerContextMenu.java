@@ -235,7 +235,7 @@ final class PlayerContextMenu {
           }
           if (null != this.field_j && (~LabeledWidgetContainer.field_F != ~this.field_e ||
             param2 == 2)) {
-            if (um.field_c != 2) {
+            if (PasswordEmailWarningState.field_c != 2) {
               return;
             }
             var7 = this.getTargetDisplayName(8510);

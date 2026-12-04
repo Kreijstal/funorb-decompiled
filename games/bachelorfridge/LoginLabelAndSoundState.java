@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rw {
+final class LoginLabelAndSoundState {
     static String field_b;
     static IndexedSprite field_a;
     private static String field_z;

@@ -68,13 +68,13 @@ abstract class CreatureEvent extends BattleUpdate {
             var2_int = GameSocketState.field_b.availableBytes(-42);
             if (var2_int <= param1) {
               if (var2_int < 0) {
-                vc.a((byte) -106);
+                GameStartedAndIgnoreListState.a((byte) -106);
                 return false;
               }
               if (30000L >= TileOperator.getConnectionElapsedMillis(param1 ^ -9109)) {
                 return false;
               }
-              vc.a((byte) -106);
+              GameStartedAndIgnoreListState.a((byte) -106);
               return false;
             }
             if (-BrickPatternOperator.field_m.position + param0 < var2_int) {
@@ -91,7 +91,7 @@ abstract class CreatureEvent extends BattleUpdate {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = (IOException) (Object) decompiledCaughtException;
-            vc.a((byte) -79);
+            GameStartedAndIgnoreListState.a((byte) -79);
             return false;
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
@@ -102,7 +102,7 @@ abstract class CreatureEvent extends BattleUpdate {
     }
 
     CreatureEvent(int param0, int param1, PacketBuffer param2) {
-        this(param0, param1, qi.a(param2, (byte) 80));
+        this(param0, param1, CreatureReferenceAndRemovalState.readPackedCreatureReference(param2, (byte) 80));
     }
 
     final static void attachKeyboardListeners(int param0, java.awt.Component param1) {
@@ -117,7 +117,7 @@ abstract class CreatureEvent extends BattleUpdate {
     }
 
     CreatureEvent(int param0, PacketBuffer param1) {
-        this(param0, param1.readUnsignedShort((byte) 100), qi.a(param1, (byte) 21));
+        this(param0, param1.readUnsignedShort((byte) 100), CreatureReferenceAndRemovalState.readPackedCreatureReference(param1, (byte) 21));
     }
 
     final static void a(String param0, boolean param1, int param2, uha param3) {

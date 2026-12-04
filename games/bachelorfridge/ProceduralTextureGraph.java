@@ -225,7 +225,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
             this.field_y[var10_int].createRowCache(param4, (byte) -93, param3);
           }
           WidgetContainer.a(param0, 81);
-          MidiPcmStream.a(-117, param3, param4);
+          MidiPcmStream.initializeTextureSamplingDimensions(-117, param3, param4);
           var26 = new int[param4 * param3];
           var10 = var26;
           if (!param6) {

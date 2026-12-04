@@ -130,7 +130,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (!CreatureSpriteRenderer.field_f) {
               this.showErrorPage("reconnect", (byte) -48);
             }
-            FirstBattleTutorialLesson.e(param0 ^ 1);
+            FirstBattleTutorialLesson.beginSessionRecovery(param0 ^ 1);
             ns.showAccountDialogResult(CreatureSpriteParticleEmitter.field_m, -11, var2);
             ViewportSizingController.field_l = true;
             StandardContentDialog.field_hb = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) + 15000L;
@@ -174,7 +174,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           SpiltMilkEvent.refreshLobbyInterface(-1);
         }
         if (null != ByteArrayPoolSupport.field_c) {
-          vc.field_a = ByteArrayPoolSupport.field_c.pollRotation((byte) -127);
+          GameStartedAndIgnoreListState.field_a = ByteArrayPoolSupport.field_c.pollRotation((byte) -127);
         }
         if (BattleParticle.isLobbyConnectionReady(0)) {
           var3 = 1200 * RemoveDefeatedCreatureEffect.getTargetFrameRate(0);
@@ -182,8 +182,8 @@ abstract class NetworkGameClient extends GameAppletShell {
             !(GasCloudAnimation.getClientInputTick(30) <= var3) &&
             !(var3 >= FridgeCreature.getInputTickCount(-124))) {
             this.field_s = false;
-            vc.a((byte) -65);
-            FirstBattleTutorialLesson.e(10);
+            GameStartedAndIgnoreListState.a((byte) -65);
+            FirstBattleTutorialLesson.beginSessionRecovery(10);
             ns.showAccountDialogResult(RestoreBaseTileFlags.field_m, -11, 2);
             MusicPatch.c((byte) -69);
             ViewportSizingController.field_l = true;
@@ -228,7 +228,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           } else {
             if (10 <= DirectionalCreatureParticleBurst.field_j) {
-              FirstBattleTutorialLesson.e(10);
+              FirstBattleTutorialLesson.beginSessionRecovery(10);
               if (3 != AttackUpAllAnimation.field_x) {
                 if (AttackUpAllAnimation.field_x == 4) {
                   ns.showAccountDialogResult(PerlinNoiseOperator.field_u, -11, 256);
@@ -266,7 +266,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           QuickChatPhraseArchive.field_b = false;
         }
         if (SuperSpeedAllEvent.field_r == 0 &&
-          uf.a(109)) {
+          UnratedGameLabelState.a(109)) {
           SuperSpeedAllEvent.field_r = 1;
         }
         if (1 == SuperSpeedAllEvent.field_r) {
@@ -323,21 +323,21 @@ abstract class NetworkGameClient extends GameAppletShell {
           FullscreenStatusDialog.field_T = null;
           Bzip2State.field_B = null;
           AdvanceTimedTileStage.field_n = null;
-          rh.checkAppletUsernameParameter(19007, (java.applet.Applet) (this));
+          CreatureReadyMessageState.checkAppletUsernameParameter(19007, (java.applet.Applet) (this));
           TimedSpriteParticle.b(32);
           SuperSpeedAllEvent.field_r = 10;
         }
         if (10 == SuperSpeedAllEvent.field_r) {
           if (SetMoveSlotCooldownEffect.field_k != 0) {
-            nha.field_c = StackedReportNoticeWidget.createStartupResourceArchive(124, ov.field_c);
+            MenuAndFriendRemovalState.field_c = StackedReportNoticeWidget.createStartupResourceArchive(124, ov.field_c);
           }
           SuperSpeedAllEvent.field_r = 11;
         }
         boolean decompiledFrameRemainder0 = true;
         if (SuperSpeedAllEvent.field_r == 11) {
-          if (nha.field_c != null && (!nha.field_c.ensureIndexLoaded(0) ||
-            !nha.field_c.tryLoadAllGroups((byte) 99))) {
-            ArenaBasicsTutorialLesson.setLoadingStatus(MassPoisonEvent.a(nha.field_c, (byte) -57, OneAnimation.field_G, TextureCubicCurve.field_q), 0.0f, 120);
+          if (MenuAndFriendRemovalState.field_c != null && (!MenuAndFriendRemovalState.field_c.ensureIndexLoaded(0) ||
+            !MenuAndFriendRemovalState.field_c.tryLoadAllGroups((byte) 99))) {
+            ArenaBasicsTutorialLesson.setLoadingStatus(MassPoisonEvent.a(MenuAndFriendRemovalState.field_c, (byte) -57, OneAnimation.field_G, TextureCubicCurve.field_q), 0.0f, 120);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -367,7 +367,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           StackedReportNoticeWidget.field_vb) {
           WidgetStyle.detachCanvasInputListeners((byte) 70, TBomberAnimation.field_y);
           this.createCanvas(44);
-          nl.attachCanvasInputListeners(TBomberAnimation.field_y, (byte) 106);
+          PrivateMessagePreviewExplanation.attachCanvasInputListeners(TBomberAnimation.field_y, (byte) 106);
         }
         if (SocketArchiveNetworkClient.field_p[8]) {
           NetworkArchiveRequest.queueReflectionCheckReplies(8);
@@ -428,7 +428,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                       break regionExit1;
                     default:
                       SpiltMilkEvent.reportClientError(1, "MGS1: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -113), (Throwable) null);
-                      vc.a((byte) -72);
+                      GameStartedAndIgnoreListState.a((byte) -72);
                       break regionExit1;
                   }
                 }
@@ -463,7 +463,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           return;
         }
         SpiltMilkEvent.reportClientError(1, "MGS2: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -96), (Throwable) null);
-        vc.a((byte) -70);
+        GameStartedAndIgnoreListState.a((byte) -70);
     }
 
     final void configureOptionalPacketHandlers(boolean param0, byte param1, boolean param2, boolean param3, boolean param4, boolean param5, boolean param6) {
@@ -520,14 +520,14 @@ abstract class NetworkGameClient extends GameAppletShell {
           int var5Lifetime2;
           int var5Lifetime3;
           var9 = BachelorFridge.field_y;
-          var4 = RaiseAnimation.a(8192, vc.field_a, SetMoveSlotCooldownEffect.field_k, param0);
+          var4 = RaiseAnimation.a(8192, GameStartedAndIgnoreListState.field_a, SetMoveSlotCooldownEffect.field_k, param0);
           if (var4 == 0) {
             throw new IllegalStateException();
           }
           if (var4 == 1) {
             var5 = LoginPanelAndFoodTableLoader.pollAccountIdentifierValidation(DiveBomberAnimation.createLoginNameAndPasswordPair(52), false, ti.captureEmailValidationField(-22));
             if (var5 != -1) {
-              MoveDefinition.a(WidgetContainer.field_B, var5, 4, CreatureSpriteParticleEmitter.field_m);
+              MoveDefinition.applyAccountDetailsValidationReply(WidgetContainer.field_B, var5, 4, CreatureSpriteParticleEmitter.field_m);
               WidgetContainer.field_B = null;
               CreatureSpriteParticleEmitter.field_m = null;
             }
@@ -655,7 +655,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (var2 == 0 ||
           var2 == 1) {
           if (SocketArchiveNetworkClient.field_p[1]) {
-            kda.sendQueuedByteAndShortPackets(-85, 2);
+            RetryMessageAndSearchFilterState.sendQueuedByteAndShortPackets(-85, 2);
           }
           if (SocketArchiveNetworkClient.field_p[2]) {
             BoardChangeAnimation.a(3, 1);
@@ -748,7 +748,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         QuickChatCategoryArchive.initializeArchiveNetwork(param0, this.field_r, -1456477592, this.field_k, this.field_l, DiveBomberEvent.field_r, SetMoveSlotCooldownEffect.field_k, this.field_v, this.field_t);
         DualLinkNodeHashTable.initializePunctuationKeyMappings((byte) 69);
         ByteArrayPoolSupport.field_c = ChangeCreatureStatOrHealthEffect.createMouseWheelInput(-5368);
-        nl.attachCanvasInputListeners(TBomberAnimation.field_y, (byte) 76);
+        PrivateMessagePreviewExplanation.attachCanvasInputListeners(TBomberAnimation.field_y, (byte) 76);
         SingleButtonNoticeDialog.field_j = param6;
         if (param4) {
           this.enablePacketFive(62);
@@ -786,7 +786,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (SuperSpeedAllEvent.field_r >= 10) {
             if (CreatureActor.hasStartupAnimationElapsed((byte) 38)) {
               if (DirectionalCreatureParticleBurst.field_j != 0) {
-                TileParticleBurst.a((byte) -118, vc.field_a);
+                TileParticleBurst.a((byte) -118, GameStartedAndIgnoreListState.field_a);
               } else {
                 discarded$8 = this.processAccountUiActions(false, 113, false);
               }

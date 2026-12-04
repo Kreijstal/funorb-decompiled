@@ -26,7 +26,7 @@ final class ol extends pu {
             return stackIn_3_0;
           }
           if (63 < var2_int) {
-            stackIn_7_0 = rm.field_c;
+            stackIn_7_0 = ConfirmEmailLabelState.field_c;
             return stackIn_7_0;
           }
           if (param1 != 5431) {
@@ -79,7 +79,7 @@ final class ol extends pu {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1) {
-            stackIn_4_0 = tw.registerSoundEffectStream(PcmSampleStream.createForPlaybackRate(param0, 100, 96), (byte) -36);
+            stackIn_4_0 = RatedGameAndSuddenDeathLabels.registerSoundEffectStream(PcmSampleStream.createForPlaybackRate(param0, 100, 96), (byte) -36);
             return stackIn_4_0;
           }
           stackIn_2_0 = (ActiveSoundEffect) null;

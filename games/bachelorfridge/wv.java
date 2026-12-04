@@ -69,14 +69,14 @@ final class wv extends pu {
               var13[7] = ClientSurfaceAndLobbyLabels.a(var2_int, -41, 7);
               var13[10] = ClientSurfaceAndLobbyLabels.a(var2_int, -75, 8);
             }
-            var10 = BagpipeSpecial.a((byte) 91, var2_int);
+            var10 = BagpipeSpecial.lookupCatalogColumnFourteenIndex((byte) 91, var2_int);
             var16 = new int[4];
             var14 = var16;
             var11 = var14;
-            var11[0] = vc.a(var2_int, 10, -16306);
-            var11[1] = vc.a(var2_int, 11, -16306);
-            var11[2] = vc.a(var2_int, 12, -16306);
-            var11[3] = vc.a(var2_int, 13, -16306);
+            var11[0] = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 10, -16306);
+            var11[1] = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 11, -16306);
+            var11[2] = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 12, -16306);
+            var11[3] = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 13, -16306);
             ob.a(var4, var10, var16, var9, var7, (byte) 22, var7, var5, NumericDateInputWidget.field_P[var3], var15);
           }
           return;

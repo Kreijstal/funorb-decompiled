@@ -12,18 +12,18 @@ final class MonotonicClientClock {
         if (param0 == 73) {
           var1 = System.currentTimeMillis();
           if (!(var1 >= FoodDefinitionTableState.field_l)) {
-            oia.field_f = oia.field_f + (FoodDefinitionTableState.field_l - var1);
+            GameFullNoticeState.field_f = GameFullNoticeState.field_f + (FoodDefinitionTableState.field_l - var1);
           }
           FoodDefinitionTableState.field_l = var1;
-          return var1 + oia.field_f;
+          return var1 + GameFullNoticeState.field_f;
         }
         MonotonicClientClock.correctedCurrentTimeMillis((byte) 126);
         var1Lifetime1 = System.currentTimeMillis();
         if (!(var1Lifetime1 >= FoodDefinitionTableState.field_l)) {
-          oia.field_f = oia.field_f + (FoodDefinitionTableState.field_l - var1Lifetime1);
+          GameFullNoticeState.field_f = GameFullNoticeState.field_f + (FoodDefinitionTableState.field_l - var1Lifetime1);
         }
         FoodDefinitionTableState.field_l = var1Lifetime1;
-        return var1Lifetime1 + oia.field_f;
+        return var1Lifetime1 + GameFullNoticeState.field_f;
     }
 
     final static void queueAccountBackAction(byte param0) {

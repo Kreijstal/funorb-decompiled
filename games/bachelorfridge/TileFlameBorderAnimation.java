@@ -51,13 +51,13 @@ final class TileFlameBorderAnimation extends TileEffect {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null == kda.field_b) {
+          if (null == RetryMessageAndSearchFilterState.field_b) {
             return false;
           }
           if (param1 != -1) {
             field_g = (String) null;
           }
-          stackIn_8_0 = !(param0.toLowerCase().indexOf(kda.field_b.toLowerCase()) < 0);
+          stackIn_8_0 = !(param0.toLowerCase().indexOf(RetryMessageAndSearchFilterState.field_b.toLowerCase()) < 0);
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

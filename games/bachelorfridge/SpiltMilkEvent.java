@@ -160,17 +160,17 @@ final class SpiltMilkEvent extends SpecialEvent {
             if (GameOptionValueList.field_c != null &&
               GameOptionValueList.field_c.field_f) {
               FridgeRoutePlanner.leaveFullscreen((byte) 112);
-              pja.field_e.showDialog((UiWidget) (new FullscreenStatusDialog(pja.field_e, r.field_m)), (byte) 93);
+              BattleVictoryWarningAndAssets.field_e.showDialog((UiWidget) (new FullscreenStatusDialog(BattleVictoryWarningAndAssets.field_e, r.field_m)), (byte) 93);
             }
             return;
           }
-          pja.field_e.processInput(true, MassPoisonEvent.field_q, RangeOperator.field_k, param0 + 6382);
+          BattleVictoryWarningAndAssets.field_e.processInput(true, MassPoisonEvent.field_q, RangeOperator.field_k, param0 + 6382);
           if (param0 != -1) {
             return;
           }
-          pja.field_e.advanceDialogs(0);
+          BattleVictoryWarningAndAssets.field_e.advanceDialogs(0);
           while (ClientModeAndKeyboardState.pollKeyboardSnapshotEvent(127)) {
-            pja.field_e.processKeyInput(DefeatedCreatureEntry.field_j, (byte) 7, TileSpriteParticleAnimation.field_k);
+            BattleVictoryWarningAndAssets.field_e.processKeyInput(DefeatedCreatureEntry.field_j, (byte) 7, TileSpriteParticleAnimation.field_k);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

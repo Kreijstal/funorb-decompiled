@@ -71,7 +71,7 @@ final class LobbyChatEntry {
         if (~this.field_a == ~LabeledWidgetContainer.field_F) {
           return 1;
         }
-        if (um.field_c == 2 &&
+        if (PasswordEmailWarningState.field_c == 2 &&
           BirthDateValidator.isPlayerOnFriendList(3, this.field_g)) {
           return 1;
         }

@@ -127,7 +127,7 @@ final class BagpipeSpecial extends SpecialOrder {
         }
     }
 
-    final static int a(byte param0, int param1) {
+    final static int lookupCatalogColumnFourteenIndex(byte param0, int param1) {
         String var2 = TextInputWidget.field_E[param1][14];
         var2 = var2.trim();
         var2 = var2.toLowerCase();
@@ -144,11 +144,11 @@ final class BagpipeSpecial extends SpecialOrder {
         field_p = null;
         field_q = null;
         if (param0 != 14) {
-          BagpipeSpecial.b(56);
+          BagpipeSpecial.getAccountCreationCheckboxValue(56);
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean getAccountCreationCheckboxValue(int param0) {
         if (param0 <= 63) {
           field_q = (String) null;
         }

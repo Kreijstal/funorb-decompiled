@@ -201,9 +201,9 @@ class GameMenuScreen {
         var3 = BachelorFridge.field_y;
         try {
           RasterBuffer.field_d.updateComponentTreeInput(param1 - 8260, true);
-          RasterBuffer.field_d.updateTwoAxisScrollPosition(vc.field_a * 32, false, 32, 105);
+          RasterBuffer.field_d.updateTwoAxisScrollPosition(GameStartedAndIgnoreListState.field_a * 32, false, 32, 105);
           BacteriumHorizontalSlideAnimation.field_q.updateComponentTreeInput(19842, true);
-          BacteriumHorizontalSlideAnimation.field_q.updateTwoAxisScrollPosition(vc.field_a * 32, false, 32, 121);
+          BacteriumHorizontalSlideAnimation.field_q.updateTwoAxisScrollPosition(GameStartedAndIgnoreListState.field_a * 32, false, 32, 121);
           var2 = (uu) (FridgeFoodListState.field_b.children.beginForward((byte) 90));
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var2 == null))) {
@@ -1681,7 +1681,7 @@ class GameMenuScreen {
           return;
         }
         if (this.field_b == 11) {
-          stackIn_6_0 = !(RefreshingAnimation.e(-8774));
+          stackIn_6_0 = !(RefreshingAnimation.scheduleDefaultReconnect(-8774));
           var2 = FullscreenStatusDialog.updateMembershipSlides(stackIn_6_0, param0 ^ 8456);
           if (var2 == 3) {
             if (null != GameOptionValueList.field_c) {

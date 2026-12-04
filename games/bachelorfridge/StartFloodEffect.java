@@ -306,7 +306,7 @@ final class StartFloodEffect extends EventEffect {
             }
           }
           RaiseSpecial.field_p = CreatureBounceAnimation.field_k - (var3_intLifetime1 >> 1);
-          EdgeDetectOperator.field_l = (um.field_d + BagAndTileDropSprites.field_d << 1) * ShoppingBagTutorialLesson.field_o.field_e;
+          EdgeDetectOperator.field_l = (PasswordEmailWarningState.field_d + BagAndTileDropSprites.field_d << 1) * ShoppingBagTutorialLesson.field_o.field_e;
           TextureCubicCurve.field_i = var3_intLifetime1 + CreatureBounceAnimation.field_k - (var3_intLifetime1 >> 1);
           for (var4Lifetime2 = 0; SingleButtonNoticeDialog.field_h.length > var4Lifetime2; var4Lifetime2++) {
             stackIn_116_0 = EdgeDetectOperator.field_l;
@@ -333,8 +333,8 @@ final class StartFloodEffect extends EventEffect {
               a.field_m[var4Lifetime3][0] = -CreatureSpriteParticleEmitter.field_k + var8Lifetime1;
               a.field_m[var4Lifetime3][1] = var5Lifetime3;
               a.field_m[var4Lifetime3][2] = var7Lifetime2 + (CreatureSpriteParticleEmitter.field_k << 1);
-              a.field_m[var4Lifetime3][3] = (um.field_d << 1) + DialogMessagePane.field_D;
-              var5Lifetime3 = var5Lifetime3 + (DialogMessagePane.field_D + BagAndTileDropSprites.field_d + (um.field_d << 1));
+              a.field_m[var4Lifetime3][3] = (PasswordEmailWarningState.field_d << 1) + DialogMessagePane.field_D;
+              var5Lifetime3 = var5Lifetime3 + (DialogMessagePane.field_D + BagAndTileDropSprites.field_d + (PasswordEmailWarningState.field_d << 1));
             }
             var4Lifetime3++;
           }

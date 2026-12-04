@@ -40,7 +40,7 @@ final class CreaturePoseAnimation extends AnimationNode {
             }
             var1_int = 1;
           }
-          FoodDefinitionTableState.field_i.updatePointerSelection(rh.findMenuItemAtPoint(PointerXState.field_a, (byte) -128, QuickChatCategoryDefinition.field_r), -119, rh.findMenuItemAtPoint(CreatureProfileDialog.field_p, (byte) -123, PointerYAndBoardTileState.field_m));
+          FoodDefinitionTableState.field_i.updatePointerSelection(CreatureReadyMessageState.findMenuItemAtPoint(PointerXState.field_a, (byte) -128, QuickChatCategoryDefinition.field_r), -119, CreatureReadyMessageState.findMenuItemAtPoint(CreatureProfileDialog.field_p, (byte) -123, PointerYAndBoardTileState.field_m));
           if (FoodDefinitionTableState.field_i.isSelectionActivated(0)) {
             var1_int = 1;
           }

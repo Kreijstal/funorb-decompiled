@@ -18,7 +18,7 @@ final class SnowAnimation extends EventAnimation {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void fillInBoundsBorderedEllipse(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var8_int = 0;
         int var9 = 0;
         int var10 = 0;
@@ -187,7 +187,7 @@ final class SnowAnimation extends EventAnimation {
           if (this.field_l == 25) {
             this.screen.field_s.field_F = 0;
             this.e((byte) -85);
-            this.e(-1);
+            this.applySnowEffects(-1);
             return false;
           }
           return false;
@@ -246,7 +246,7 @@ final class SnowAnimation extends EventAnimation {
         this.isFinished((byte) 19);
     }
 
-    private final void e(int param0) {
+    private final void applySnowEffects(int param0) {
         EventEffect var3 = null;
         int var4 = BachelorFridge.field_y;
         if (param0 != -1) {

@@ -40,9 +40,9 @@ final class TimedCreatureActionAnimation extends BacteriumAnimation {
     }
 
     final static void a(boolean param0, int param1) {
-        pja.a(-11204, param0);
+        BattleVictoryWarningAndAssets.a(-11204, param0);
         if (null != MusicPatchPcmStream.field_m) {
-          DreamsAnimation.b(-25942, MusicPatchPcmStream.field_m);
+          DreamsAnimation.drawPointerTooltip(-25942, MusicPatchPcmStream.field_m);
         }
         if (param1 > -72) {
           TimedCreatureActionAnimation.a(false, -79);

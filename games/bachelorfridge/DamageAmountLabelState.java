@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class qea {
+abstract class DamageAmountLabelState {
     static String field_a;
 
     public static void releaseStatics(int param0) {
@@ -11,7 +11,7 @@ abstract class qea {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4) {
+    final static void blendPixelWithinRaster(int param0, int param1, int param2, byte param3, int param4) {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -52,7 +52,7 @@ abstract class qea {
         }
     }
 
-    final static int a(boolean param0) {
+    final static int packChatFilterSettings(boolean param0) {
         if (!param0) {
           return SavedRasterState.field_g + (IncomingGamePacketState.field_c << 2) + (ShuffleSpecial.field_p << 4);
         }

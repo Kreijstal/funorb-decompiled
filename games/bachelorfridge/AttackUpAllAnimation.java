@@ -10,7 +10,7 @@ final class AttackUpAllAnimation extends EventAnimation {
 
     private final void g(int param0) {
         if (param0 > -41) {
-          AttackUpAllAnimation.d(112);
+          AttackUpAllAnimation.refreshDialogAndFridgeProgress(112);
         }
     }
 
@@ -36,7 +36,7 @@ final class AttackUpAllAnimation extends EventAnimation {
             this.field_l = this.field_l - 1;
             if (fieldTemp$0 >= 0) {
               if (this.field_l == 75) {
-                this.f(-2602);
+                this.applyAttackUpAllEffects(-2602);
                 return false;
               }
               return false;
@@ -51,7 +51,7 @@ final class AttackUpAllAnimation extends EventAnimation {
         this.field_l = this.field_l - 1;
         if (fieldTemp$1 >= 0) {
           if (this.field_l == 75) {
-            this.f(-2602);
+            this.applyAttackUpAllEffects(-2602);
           }
           return false;
         }
@@ -60,7 +60,7 @@ final class AttackUpAllAnimation extends EventAnimation {
         return true;
     }
 
-    private final void f(int param0) {
+    private final void applyAttackUpAllEffects(int param0) {
         BattleCreature var7 = null;
         CreatureActor var8 = null;
         CreatureActor var10 = null;
@@ -108,7 +108,7 @@ final class AttackUpAllAnimation extends EventAnimation {
         }
     }
 
-    final static void d(int param0) {
+    final static void refreshDialogAndFridgeProgress(int param0) {
         if (null != DirectionalCreatureSpriteReveal.field_m) {
           DirectionalCreatureSpriteReveal.field_m.snapAndPruneDialogs((byte) 127);
           if (param0 != 18) {

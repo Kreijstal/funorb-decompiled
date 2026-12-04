@@ -959,7 +959,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("warning_win", (byte) 118);
                 if (null != var2) {
-                  pja.field_c = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  BattleVictoryWarningAndAssets.field_c = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("warning_you_win", (byte) 75);
                 if (null != var2) {
@@ -979,7 +979,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("cooldown_ready", (byte) 111);
                 if (null != var2) {
-                  rh.field_a = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  CreatureReadyMessageState.field_a = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("on_cooldown", (byte) 80);
                 if (var2 != null) {
@@ -1023,7 +1023,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("suddendeath", (byte) 90);
                 if (var2 != null) {
-                  tw.field_b = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  RatedGameAndSuddenDeathLabels.field_b = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("you", (byte) 94);
                 if (var2 != null) {
@@ -1195,7 +1195,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("are_you_sure", (byte) 122);
                 if (null != var2) {
-                  qi.field_a = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  CreatureReferenceAndRemovalState.field_a = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("your_x_will_be_lost", (byte) 88);
                 if (var2 != null) {
@@ -1223,7 +1223,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("error_wrong_moves", (byte) 83);
                 if (var2 != null) {
-                  wja.field_n = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  EquipmentRequirementAndFriendIndexState.field_n = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("error_cannot_enter_arena_justplay", (byte) 99);
                 if (var2 != null) {
@@ -2084,7 +2084,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_FREEZER", (byte) 114);
                 if (var2 != null) {
-                  paa.field_h = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  MatchStatisticsAccumulator.field_h = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_ARENA", (byte) 86);
                 if (var2 != null) {
@@ -2232,7 +2232,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_PITS", (byte) 109);
                 if (var2 != null) {
-                  we.field_a = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  PitHazardTutorialState.field_a = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_BLOCKS", (byte) 111);
                 if (null != var2) {
@@ -2272,7 +2272,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("DAMAGE_LABEL", (byte) 117);
                 if (var2 != null) {
-                  qea.field_a = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
+                  DamageAmountLabelState.field_a = ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECT_LABEL", (byte) 123);
                 if (var2 != null) {

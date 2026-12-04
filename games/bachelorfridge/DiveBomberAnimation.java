@@ -120,7 +120,7 @@ final class DiveBomberAnimation extends EventAnimation {
           field_x = 109;
         }
         if (null != GameChatAndStarterMenuState.field_l &&
-          ua.field_b) {
+          EmailLoginLabelState.field_b) {
           GameChatAndStarterMenuState.field_l.drawBoardMessagePanel((byte) 19);
         }
         if (!ChangeAllCreaturesHealthEffect.d((byte) 81)) {

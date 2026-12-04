@@ -51,7 +51,7 @@ final class RisingBeamAnimation extends TileEffect {
             stackIn_6_0 = WrappedAngleInterpolator.field_a;
             return stackIn_6_0;
           }
-          if (2 != um.field_c) {
+          if (2 != PasswordEmailWarningState.field_c) {
             stackIn_9_0 = DreamsEvent.field_q;
             return stackIn_9_0;
           }

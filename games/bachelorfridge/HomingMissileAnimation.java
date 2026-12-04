@@ -65,7 +65,7 @@ final class HomingMissileAnimation extends EventAnimation {
           return false;
         }
         if (this.field_z == qn.field_i) {
-          this.field_z = sv.field_a;
+          this.field_z = ReportAbuseLabelAndAssets.field_a;
           this.field_A.startMissileTileFadeOut((byte) -19);
         }
         if (this.field_D >= MassPoisonSpecial.field_q.length) {

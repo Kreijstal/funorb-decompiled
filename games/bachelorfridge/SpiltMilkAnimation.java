@@ -23,7 +23,7 @@ final class SpiltMilkAnimation extends EventAnimation {
         }
     }
 
-    private final void b(boolean param0) {
+    private final void applySpiltMilkEffects(boolean param0) {
         CreatureActor var6 = null;
         CreatureActor var7 = null;
         DamageEffect var3_ref = null;
@@ -71,7 +71,7 @@ final class SpiltMilkAnimation extends EventAnimation {
           return false;
         }
         MartyrAnimation.playIndexedSoundEffect(69, (byte) 127);
-        this.b(true);
+        this.applySpiltMilkEffects(true);
         return false;
     }
 

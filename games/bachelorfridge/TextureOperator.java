@@ -30,7 +30,7 @@ abstract class TextureOperator extends IntrusiveNode {
             stackIn_2_0 = (EventEffect) null;
             return stackIn_2_0;
           }
-          var2 = qi.a(param1, (byte) 60);
+          var2 = CreatureReferenceAndRemovalState.readPackedCreatureReference(param1, (byte) 60);
           var3 = param1.readUnsignedByte(16711935);
           stackIn_4_0 = new SetMoveSlotCooldownEffect(var2, var3);
           return (EventEffect) ((Object) stackIn_4_0);

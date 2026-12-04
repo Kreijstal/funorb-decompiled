@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qi {
+final class CreatureReferenceAndRemovalState {
     static AccountCreationPanel field_b;
     static String field_a;
 
-    final static CreatureRef a(PacketBuffer param0, byte param1) {
+    final static CreatureRef readPackedCreatureReference(PacketBuffer param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         CreatureRef stackIn_6_0 = null;
@@ -72,14 +72,14 @@ final class qi {
         field_b = (AccountCreationPanel) null;
     }
 
-    final static void b(int param0) {
+    final static void clearSharedMouseListener(int param0) {
         Object var1 = null;
         Throwable var2 = null;
         PacketBuffer var3 = null;
         Throwable decompiledCaughtException = null;
         if (param0 != -1) {
           var3 = (PacketBuffer) null;
-          qi.a((PacketBuffer) null, (byte) 14);
+          CreatureReferenceAndRemovalState.readPackedCreatureReference((PacketBuffer) null, (byte) 14);
         }
         if (null == uc.field_m) {
           return;

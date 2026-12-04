@@ -641,8 +641,8 @@ final class MusicPatch extends IntrusiveNode {
         if (param0.children == null) {
           param0.children = new IntrusiveDeque();
         }
-        if (null == wja.field_m) {
-          wja.field_m = new DualLinkNodeHashTable(64);
+        if (null == EquipmentRequirementAndFriendIndexState.field_m) {
+          EquipmentRequirementAndFriendIndexState.field_m = new DualLinkNodeHashTable(64);
         }
         if (HomingMissileSpecial.field_s == null) {
           HomingMissileSpecial.field_s = new DualLinkNodeHashTable(64);

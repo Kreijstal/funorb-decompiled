@@ -431,7 +431,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static boolean a(int param0, int param1, byte param2, int param3) {
+    final static boolean isValidCalendarDate(int param0, int param1, byte param2, int param3) {
         int var4;
         var4 = 112 % ((19 - param2) / 49);
         if (param1 >= 0 &&
@@ -689,7 +689,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void initializeTextureSamplingDimensions(int param0, int param1, int param2) {
         int var3_int = 0;
         int var4 = 0;
         int var5 = 0;

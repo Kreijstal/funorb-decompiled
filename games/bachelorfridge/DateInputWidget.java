@@ -58,7 +58,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
             }
             var14 = (ClientSurfaceAndLobbyLabels) (LobbyChatEntry.field_l.beginForward((byte) 90));
             if (var14 == null) {
-              vc.a((byte) -70);
+              GameStartedAndIgnoreListState.a((byte) -70);
               return;
             }
             var14.field_m = var4;
@@ -72,17 +72,17 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
               var13.unlink(false);
               return;
             }
-            vc.a((byte) -99);
+            GameStartedAndIgnoreListState.a((byte) -99);
             return;
           }
           if (var3 != 2) {
             SpiltMilkEvent.reportClientError(1, "A1: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -108), (Throwable) null);
-            vc.a((byte) -115);
+            GameStartedAndIgnoreListState.a((byte) -115);
             return;
           }
           var15 = (ClientSurfaceAndLobbyLabels) (LobbyChatEntry.field_l.beginForward((byte) 90));
           if (var15 == null) {
-            vc.a((byte) -100);
+            GameStartedAndIgnoreListState.a((byte) -100);
             return;
           }
           var15.field_m = TextLayout.a((byte) 113);

@@ -54,7 +54,7 @@ final class RageSpecial extends SpecialOrder {
         }
     }
 
-    final static void a(int param0, Sprite[] param1, byte param2, int param3) {
+    final static void configureMembershipChoiceFrames(int param0, Sprite[] param1, byte param2, int param3) {
         DraggableWidgetContainer.field_I = new InterfaceFrameSprites(param1);
         wo.field_j = param0;
         if (param2 != 15) {
@@ -83,7 +83,7 @@ final class RageSpecial extends SpecialOrder {
         try {
           if (param1 != 3) {
             var6 = (Sprite[]) null;
-            RageSpecial.a(57, (Sprite[]) null, (byte) 36, -19);
+            RageSpecial.configureMembershipChoiceFrames(57, (Sprite[]) null, (byte) 36, -19);
           }
           var3 = this.creature.resolveCreature(62, param0);
           var4 = this.field_j.resolveCreature(116, param0);
@@ -130,7 +130,7 @@ final class RageSpecial extends SpecialOrder {
         field_q = null;
     }
 
-    final static void c(byte param0) {
+    final static void initializeReportReasonLabels(byte param0) {
         TutorialLesson.field_k = new String[FlyEvent.field_v];
         TutorialLesson.field_k[7] = BuffVendorEvent.field_q;
         TutorialLesson.field_k[18] = FridgeInterface.field_r;

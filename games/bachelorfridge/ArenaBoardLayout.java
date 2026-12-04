@@ -57,7 +57,7 @@ final class ArenaBoardLayout extends IntrusiveNode {
         }
         if (ArchiveProceduralTextureProvider.field_e &&
           SnowAnimation.field_w.field_Pb <= SnowAnimation.field_w.field_Rb) {
-          LocalizedTextResources.field_m.field_wb.field_Z = oia.field_i;
+          LocalizedTextResources.field_m.field_wb.field_Z = GameFullNoticeState.field_i;
           CreatureMovementDefinition.field_o.field_u = false;
           MouseInputHandler.a((byte) -126, LocalizedTextResources.field_m.field_vb);
         } else {

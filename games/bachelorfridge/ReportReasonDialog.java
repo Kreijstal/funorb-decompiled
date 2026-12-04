@@ -181,7 +181,7 @@ final class ReportReasonDialog extends UiComponent {
         FridgeViewProgressState.field_c = 0;
         ActiveBattleScreenState.field_c = var11;
         AttackOrder.c((byte) -124);
-        qi.a((byte) 78);
+        CreatureReferenceAndRemovalState.a((byte) 78);
         ClientModeAndKeyboardState.field_m = -1;
         sia.field_h = true;
         ArmPetAttackEffect.a((byte) 58, var2);

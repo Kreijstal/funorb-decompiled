@@ -96,7 +96,7 @@ final class HomingMissileEvent extends SpecialEvent {
         try {
           var4 = (QuickChatAndRetryState) (ProceduralTextureGraph.field_r.beginForward((byte) 90));
           while (var4 != null) {
-            nha.a(param1, var4, (byte) -85);
+            MenuAndFriendRemovalState.writeQueuedPayloadRequest(param1, var4, (byte) -85);
             var4 = (QuickChatAndRetryState) (ProceduralTextureGraph.field_r.nextForward(0));
           }
           var2 = us.field_e.beginForward((byte) 90);

@@ -97,7 +97,7 @@ final class nja {
         var7 = BachelorFridge.field_y;
         var1 = InsanoSauceSpecial.field_s[0] * ArrayWidgetContainer.field_A[0];
         var16 = BananarangAnimation.field_P[0];
-        if (!uf.field_b[0]) {
+        if (!UnratedGameLabelState.field_b[0]) {
           var8 = new int[var1];
           for (var5_int = 0; var1 > var5_int; var5_int++) {
             var8[var5_int] = LoginIdentifierType.field_f[MissileLaunchTileReveal.bitwiseAnd((int) var16[var5_int], 255)];

@@ -139,7 +139,7 @@ final class TBomberAnimation extends EventAnimation {
             return stackIn_39_0;
           }
           if (14 == var2_int) {
-            stackIn_37_0 = oda.a(-127, param1);
+            stackIn_37_0 = LobbyRatingAndInvitePrompts.decodeStopFloodEffect(-127, param1);
             return stackIn_37_0;
           }
           if (var2_int == 15) {

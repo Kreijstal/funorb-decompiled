@@ -87,7 +87,7 @@ final class mma {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  vc.a((byte) -93);
+                  GameStartedAndIgnoreListState.a((byte) -93);
                   DiskCacheRequest.field_x = false;
                   stackIn_31_0 = var6_intLifetime1;
                   return stackIn_31_0;
@@ -101,7 +101,7 @@ final class mma {
             if (ColorRowCache.field_a == CreatureStatusVisual.field_f &&
               StickyEvent.d((byte) -67)) {
               DefaultWidgetRenderer.field_a = BrickPatternOperator.field_m.readLong(-108);
-              kda.field_b = param1;
+              RetryMessageAndSearchFilterState.field_b = param1;
               BananarangSpecial.field_r = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               AgeValidator.field_i = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               ProxySocketConnector.field_f = BrickPatternOperator.field_m.readUnsignedShort((byte) 115);
@@ -178,7 +178,7 @@ final class mma {
             }
             if (FoodListSelectionState.field_a == ColorRowCache.field_a &&
               StickyEvent.d((byte) -67)) {
-              vc.a((byte) -128);
+              GameStartedAndIgnoreListState.a((byte) -128);
               if (IncomingGamePacketState.field_a == 7 &&
                 !DiskCacheRequest.field_x) {
                 DiskCacheRequest.field_x = true;

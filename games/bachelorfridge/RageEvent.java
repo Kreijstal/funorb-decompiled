@@ -19,7 +19,7 @@ final class RageEvent extends SpecialEvent {
             }
             this.effects.addLast(TBomberAnimation.decodeBattleEffect((byte) 102, param0), true);
           }
-          this.field_r = qi.a(param0, (byte) 68);
+          this.field_r = CreatureReferenceAndRemovalState.readPackedCreatureReference(param0, (byte) 68);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }

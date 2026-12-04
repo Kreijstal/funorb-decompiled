@@ -76,7 +76,7 @@ final class LeaderboardRequestAndNoticeState extends IntrusiveNode {
         try {
           var5 = (CircleSectorRasterizer) (IntrusiveDeque.field_d.beginForward((byte) 90));
           while (var5 != null) {
-            RageAnimation.a(param1, var5, (byte) 102);
+            RageAnimation.writeQueuedResultSubmission(param1, var5, (byte) 102);
             var5 = (CircleSectorRasterizer) (IntrusiveDeque.field_d.nextForward(0));
           }
           var2 = LobbyChatEntry.field_l.beginForward((byte) 90);

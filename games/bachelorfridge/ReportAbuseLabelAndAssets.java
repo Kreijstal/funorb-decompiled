@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sv {
+final class ReportAbuseLabelAndAssets {
     static HomingMissilePhase field_a;
     static String field_b;
     static IndexedSprite field_c;
@@ -14,7 +14,7 @@ final class sv {
           field_b = null;
           return;
         }
-        sv.releaseStatics(90);
+        ReportAbuseLabelAndAssets.releaseStatics(90);
         field_c = null;
         field_a = null;
         field_b = null;

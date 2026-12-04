@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oda {
+final class LobbyRatingAndInvitePrompts {
     static String field_b;
     static String field_a;
 
@@ -83,7 +83,7 @@ final class oda {
         }
     }
 
-    final static EventEffect a(int param0, PacketBuffer param1) {
+    final static EventEffect decodeStopFloodEffect(int param0, PacketBuffer param1) {
         RuntimeException var2 = null;
         PacketBuffer var3 = null;
         StopFloodEffect stackIn_3_0 = null;
@@ -94,7 +94,7 @@ final class oda {
         try {
           if (param0 > -30) {
             var3 = (PacketBuffer) null;
-            oda.a(-17, (PacketBuffer) null);
+            LobbyRatingAndInvitePrompts.decodeStopFloodEffect(-17, (PacketBuffer) null);
           }
           stackIn_3_0 = new StopFloodEffect();
           return (EventEffect) ((Object) stackIn_3_0);
@@ -112,7 +112,7 @@ final class oda {
         }
     }
 
-    final static void a(int param0) {
+    final static void clearSharedKeyboardListener(int param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
@@ -132,7 +132,7 @@ final class oda {
         field_b = null;
         if (param0 != 14124) {
           PacketBuffer var2 = (PacketBuffer) null;
-          oda.a(-77, (PacketBuffer) null);
+          LobbyRatingAndInvitePrompts.decodeStopFloodEffect(-77, (PacketBuffer) null);
         }
     }
 

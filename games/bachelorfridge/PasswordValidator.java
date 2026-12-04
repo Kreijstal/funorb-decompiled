@@ -117,7 +117,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_13_0;
           }
           if (this.containsEmailComponent(true, param1)) {
-            stackIn_16_0 = um.field_b;
+            stackIn_16_0 = PasswordEmailWarningState.field_b;
             return stackIn_16_0;
           }
           if (0 >= var7.length()) {

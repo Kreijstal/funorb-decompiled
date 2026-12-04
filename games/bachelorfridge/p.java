@@ -11,7 +11,7 @@ final class p extends pu {
         int var2 = -3 / ((param0 - 19) / 61);
         QueuedByteAndShortPacket var1 = (QueuedByteAndShortPacket) (ResetSpecial.field_s.beginForward((byte) 90));
         if (var1 == null) {
-          vc.a((byte) -72);
+          GameStartedAndIgnoreListState.a((byte) -72);
           return;
         }
         BitPacketBuffer var3 = BrickPatternOperator.field_m;

@@ -10,11 +10,11 @@ final class DirectByteStorage extends ByteStorage {
         field_j = null;
         if (param0 != -62) {
           PacketBuffer var2 = (PacketBuffer) null;
-          DirectByteStorage.a((PacketBuffer) null, (byte) -126);
+          DirectByteStorage.decodeMatchResultBattleUpdate((PacketBuffer) null, (byte) -126);
         }
     }
 
-    final static BattleUpdate a(PacketBuffer param0, byte param1) {
+    final static BattleUpdate decodeMatchResultBattleUpdate(PacketBuffer param0, byte param1) {
         RuntimeException var2 = null;
         MatchResultBattleUpdate stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -55,11 +55,11 @@ final class DirectByteStorage extends ByteStorage {
         return var3;
     }
 
-    final static void a(int param0, int param1, int param2, Sprite[] param3) {
+    final static void configureSpriteMenuFrame(int param0, int param1, int param2, Sprite[] param3) {
         try {
           if (param0 > -97) {
             PacketBuffer var5 = (PacketBuffer) null;
-            DirectByteStorage.a((PacketBuffer) null, (byte) 47);
+            DirectByteStorage.decodeMatchResultBattleUpdate((PacketBuffer) null, (byte) 47);
           }
           FridgeFoodItem.field_s = new InterfaceFrameSprites(param3);
           MidiNote.field_v = param2;
@@ -80,7 +80,7 @@ final class DirectByteStorage extends ByteStorage {
           this.buffer.put(param1);
           if (param0 < 14) {
             PacketBuffer var4 = (PacketBuffer) null;
-            DirectByteStorage.a((PacketBuffer) null, (byte) 36);
+            DirectByteStorage.decodeMatchResultBattleUpdate((PacketBuffer) null, (byte) 36);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gla.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

@@ -62,7 +62,7 @@ final class BacteriumHorizontalSlideAnimation extends BacteriumAnimation {
         }
     }
 
-    private final int c(int param0) {
+    private final int getBacteriumSlideProgressPercent(int param0) {
         if (param0 == -137) {
           return Math.abs(this.field_j) * 100 / 56 >> 1;
         }
@@ -70,7 +70,7 @@ final class BacteriumHorizontalSlideAnimation extends BacteriumAnimation {
         return Math.abs(this.field_j) * 100 / 56 >> 1;
     }
 
-    private final int d(int param0) {
+    private final int getInterpolatedBacteriumX(int param0) {
         if (param0 == -27656) {
           return (int)((double)this.field_g * this.field_p) + this.field_n;
         }
@@ -81,7 +81,7 @@ final class BacteriumHorizontalSlideAnimation extends BacteriumAnimation {
     final boolean advanceBacteriumAnimation(boolean param0) {
         int fieldTemp$0 = this.field_g + 1;
         this.field_g = this.field_g + 1;
-        if (fieldTemp$0 > this.c(-137)) {
+        if (fieldTemp$0 > this.getBacteriumSlideProgressPercent(-137)) {
           this.b(1);
           return true;
         }
@@ -94,7 +94,7 @@ final class BacteriumHorizontalSlideAnimation extends BacteriumAnimation {
             this.field_f.field_u = this.field_f.field_u + this.field_j / 56;
             this.field_f.field_v.setCreatureAnimationState((byte) 13, this.field_f.field_g.field_o.field_b, 1);
           }
-          this.field_f.field_n = this.d(-27656);
+          this.field_f.field_n = this.getInterpolatedBacteriumX(-27656);
           return false;
         }
         field_k = (String) null;
@@ -102,7 +102,7 @@ final class BacteriumHorizontalSlideAnimation extends BacteriumAnimation {
           this.field_f.field_u = this.field_f.field_u + this.field_j / 56;
           this.field_f.field_v.setCreatureAnimationState((byte) 13, this.field_f.field_g.field_o.field_b, 1);
         }
-        this.field_f.field_n = this.d(-27656);
+        this.field_f.field_n = this.getInterpolatedBacteriumX(-27656);
         return false;
     }
 
@@ -116,7 +116,7 @@ final class BacteriumHorizontalSlideAnimation extends BacteriumAnimation {
           this.field_j = param1;
           this.field_f = param0;
           this.field_n = this.field_f.field_n;
-          this.field_p = (double)this.field_j / (double)this.c(-137);
+          this.field_p = (double)this.field_j / (double)this.getBacteriumSlideProgressPercent(-137);
           if (0 <= this.field_j) {
             this.field_f.field_s = true;
             return;

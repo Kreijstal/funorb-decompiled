@@ -45,7 +45,7 @@ final class OhNoEvent extends SpecialEvent {
         CreatureFeedingTutorialLesson.field_l = null;
         PacketBuffer.field_f = null;
         BattleState.field_I = null;
-        rw.field_a = null;
+        LoginLabelAndSoundState.field_a = null;
         if (null != ActiveBattleScreenState.field_c) {
           ActiveBattleScreenState.field_c.field_s.field_k = null;
         }
@@ -65,7 +65,7 @@ final class OhNoEvent extends SpecialEvent {
         KaleidoscopeOperator.field_k = null;
         FridgeRoutePlanner.field_k = null;
         FridgeViewProgressState.field_b = null;
-        nha.field_a = null;
+        MenuAndFriendRemovalState.field_a = null;
         StripedProgressWidget.field_F = null;
         sia.field_g = null;
         QuickChatMenu.field_wb = null;
@@ -94,7 +94,7 @@ final class OhNoEvent extends SpecialEvent {
           CurryArenaTheme.field_g = null;
           CreatureActionPanelState.field_l = null;
           FoodDefinitionTableState.field_f = null;
-          sv.field_c = null;
+          ReportAbuseLabelAndAssets.field_c = null;
           HuffmanCodec.field_b = null;
           Runtime.getRuntime().gc();
           return;
@@ -106,7 +106,7 @@ final class OhNoEvent extends SpecialEvent {
         CurryArenaTheme.field_g = null;
         CreatureActionPanelState.field_l = null;
         FoodDefinitionTableState.field_f = null;
-        sv.field_c = null;
+        ReportAbuseLabelAndAssets.field_c = null;
         HuffmanCodec.field_b = null;
         Runtime.getRuntime().gc();
     }

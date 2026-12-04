@@ -122,8 +122,8 @@ final class TermsPanel extends WidgetContainer implements TextHotspotListener, W
           var4 = new DefaultWidgetRenderer(InterfaceFontState.field_a, 0, 0, 0, 0, 16777215, -1, 3, 0, InterfaceFontState.field_a.field_u, -1, 2147483647, true);
           this.field_D = new LinkTextWidget(var7, var4);
           this.field_D.tooltip = "";
-          this.field_D.setHotspotTooltip(1, 0, rt.field_b);
-          this.field_D.setHotspotTooltip(1, 1, rt.field_b);
+          this.field_D.setHotspotTooltip(1, 0, DuplicateFriendMessageState.field_b);
+          this.field_D.setHotspotTooltip(1, 1, DuplicateFriendMessageState.field_b);
           this.field_D.width = this.width - 40;
           this.field_D.listener = (WidgetListener) (this);
           this.field_D.setTextBounds(var3, this.width - 40, 26, (byte) -50);

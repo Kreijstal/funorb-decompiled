@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class or extends LobbyListAndActionState {
+final class LobbyMessageActionState extends LobbyListAndActionState {
     static String field_j;
     private static String field_z;
 

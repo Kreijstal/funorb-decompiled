@@ -39,7 +39,7 @@ final class LobbyAcceptActionState extends IntrusiveNode {
             if (param1.length() <= var4) {
               return null;
             }
-            if (BacteriumBubbleAnimation.a((byte) 118, param1.charAt(var4))) {
+            if (BacteriumBubbleAnimation.isAllowedDisplayNameCharacter((byte) 118, param1.charAt(var4))) {
               var4++;
               continue;
             }

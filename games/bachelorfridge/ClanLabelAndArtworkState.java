@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lt {
+final class ClanLabelAndArtworkState {
     static Sprite field_a;
     static int field_b;
     static String field_c;
@@ -9,7 +9,7 @@ final class lt {
     public static void clearStaticReferences(byte param0) {
         field_c = null;
         if (param0 >= -4) {
-          lt.clearStaticReferences((byte) 37);
+          ClanLabelAndArtworkState.clearStaticReferences((byte) 37);
           field_a = null;
           return;
         }
@@ -44,7 +44,7 @@ final class lt {
         String var2 = null;
         String var2Lifetime1;
         if (param0 != 28427) {
-          lt.clearStaticReferences((byte) -113);
+          ClanLabelAndArtworkState.clearStaticReferences((byte) -113);
           var2 = TextInputWidget.field_E[param1][17];
           var2 = var2.trim();
           var2 = var2.toLowerCase();

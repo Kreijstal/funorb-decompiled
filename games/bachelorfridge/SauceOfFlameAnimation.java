@@ -82,7 +82,7 @@ final class SauceOfFlameAnimation extends EventAnimation {
         if (fieldTemp$0 >= 0) {
           if (this.field_l == 25) {
             this.f((byte) -124);
-            this.g((byte) 69);
+            this.queueSauceOfFlameImpactAnimations((byte) 69);
           }
           return false;
         }
@@ -96,7 +96,7 @@ final class SauceOfFlameAnimation extends EventAnimation {
         }
     }
 
-    private final void g(byte param0) {
+    private final void queueSauceOfFlameImpactAnimations(byte param0) {
         CreatureActor var4 = null;
         int var5 = BachelorFridge.field_y;
         BattleCreature var6 = this.field_z.creature.resolveCreature(106, this.screen.field_h);
@@ -113,7 +113,7 @@ final class SauceOfFlameAnimation extends EventAnimation {
           this.addChild(27799, new ActorAnimation(this.screen, var4));
           this.addChild(27799, new TimedCreaturePoseAnimation(var4, 6));
           this.addChild(27799, new TileEffectAnimation(new RisingBeamAnimation(this.screen, var4.field_s.tileX, var4.field_s.tileY)));
-          this.addChild(27799, new TileEffectAnimation(new oia(this.screen, var4.field_s.tileX, var4.field_s.tileY)));
+          this.addChild(27799, new TileEffectAnimation(new GameFullNoticeState(this.screen, var4.field_s.tileX, var4.field_s.tileY)));
           var3.apply(var6, this.screen.field_h, 12);
           var3 = (EventEffect) (this.field_z.effects.nextForward(param0 - 69));
         }

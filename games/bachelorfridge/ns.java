@@ -6,7 +6,7 @@ final class ns extends BoardChange {
     CreatureRef field_n;
 
     ns(PacketBuffer param0) {
-        this(qi.a(param0, (byte) 9));
+        this(CreatureReferenceAndRemovalState.readPackedCreatureReference(param0, (byte) 9));
     }
 
     final void writePayload(PacketBuffer param0, byte param1) {
@@ -71,7 +71,7 @@ final class ns extends BoardChange {
                 param0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param0}, ok.field_Cb);
               }
               if (UiComponent.field_s) {
-                param0 = kda.field_a;
+                param0 = RetryMessageAndSearchFilterState.field_a;
               }
               oq.field_b.showResult(param2, param0, true);
             }

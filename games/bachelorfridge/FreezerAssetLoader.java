@@ -78,9 +78,9 @@ final class FreezerAssetLoader extends pu {
           ProgressDialog.field_U.setAsRasterTarget((byte) -41);
         }
         ZombiesAnimation.field_y = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, -79, "shop_cost_left");
-        wja.field_l = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, param0 ^ -76, "shop_cost_right");
+        EquipmentRequirementAndFriendIndexState.field_l = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, param0 ^ -76, "shop_cost_right");
         us.field_b = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, 104, "shop_cost_mid");
-        FoodDefinitionTableState.createHorizontalThreeSliceFrame((byte) -122, us.field_b, wja.field_l, ZombiesAnimation.field_y);
+        FoodDefinitionTableState.createHorizontalThreeSliceFrame((byte) -122, us.field_b, EquipmentRequirementAndFriendIndexState.field_l, ZombiesAnimation.field_y);
         ZombiesEvent.field_q = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "shop_bg");
         BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "button_add_to_cart");
         FridgeControlIconState.field_a = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "icon_buy");
@@ -113,12 +113,12 @@ final class FreezerAssetLoader extends pu {
         ShoppingBagTutorialLesson.field_n = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "bin");
         FoodBasketItemList.field_a = FullHealEvent.loadFirstColorSpriteByName("bin_shadow", param1, "basic", (byte) 117);
         BattleState.field_u = FullHealEvent.loadFirstColorSpriteByName("bin_shadow2", param1, "basic", (byte) -117);
-        ua.field_d = FullHealEvent.loadFirstColorSpriteByName("mould_white", param1, "basic", (byte) 105);
+        EmailLoginLabelState.field_d = FullHealEvent.loadFirstColorSpriteByName("mould_white", param1, "basic", (byte) 105);
         SauceOfFlameAnimation.field_y = FullHealEvent.loadFirstColorSpriteByName("mould_green", param1, "basic", (byte) 83);
         StampedeEvent.field_q = pi.loadColorSpriteFramesByName(param1, param0 ^ 8871, "basic", "sporesplosion");
         DisableAnimation.field_v = FullHealEvent.loadFirstColorSpriteByName("thought_bubble", param1, "basic", (byte) -13);
         ArenaCombatTutorialLesson.field_l = FullHealEvent.loadFirstColorSpriteByName("burp", param1, "basic", (byte) 67);
-        pja.field_b = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "counter_numbers", param1, -116);
+        BattleVictoryWarningAndAssets.field_b = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "counter_numbers", param1, -116);
         AxisScrollbar.field_xb = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, 123, "counter_frame");
         TeleportAnimation.field_v = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, 125, "counter_icon");
         NoEffectSpecialEvent.field_q = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "tutorial_highlight_arena");

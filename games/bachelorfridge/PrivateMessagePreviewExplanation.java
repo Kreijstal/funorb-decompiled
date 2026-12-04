@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nl {
+final class PrivateMessagePreviewExplanation {
     static String field_a;
 
     final static void attachCanvasInputListeners(java.awt.Canvas param0, byte param1) {
@@ -35,7 +35,7 @@ final class nl {
         }
     }
 
-    nl(FridgeScreen param0) {
+    PrivateMessagePreviewExplanation(FridgeScreen param0) {
     }
 
     public static void releaseStatics(int param0) {
@@ -56,7 +56,7 @@ final class nl {
           }
           FridgeViewProgressState.field_d.setProgress(50, param2, param0, param1);
           SoftwareRasterizer.clear();
-          pja.a((byte) 53, true);
+          BattleVictoryWarningAndAssets.a((byte) 53, true);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "nl.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

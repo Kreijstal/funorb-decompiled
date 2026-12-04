@@ -1859,7 +1859,7 @@ final class BoardView {
           var57 = this.field_G[var7];
           var27 = this.getTileScreenPosition(var57[2], (byte) 120, var57[1]);
           var6 = var27;
-          vc.field_d[var57[0]].draw(var27.field_c, var27.field_a);
+          GameStartedAndIgnoreListState.field_d[var57[0]].draw(var27.field_c, var27.field_a);
         }
         if (this.field_d > 0) {
           var28 = this.getTileScreenPosition(-3, (byte) -97, (this.field_i.field_h.width >> 1) - 1);

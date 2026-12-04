@@ -123,7 +123,7 @@ final class CreatureProfileDialog {
         if (this.field_u.field_R == 1 &&
           ClientException.field_a) {
           if (!this.hasValidMoveLoadout(true)) {
-            this.field_m = new SingleButtonNoticeDialog(100, 150, 440, 160, wja.field_n);
+            this.field_m = new SingleButtonNoticeDialog(100, 150, 440, 160, EquipmentRequirementAndFriendIndexState.field_n);
             return;
           }
           RasterBuffer.playBattleSound(14, 7758);

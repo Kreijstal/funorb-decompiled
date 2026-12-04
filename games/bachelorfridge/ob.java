@@ -24,7 +24,7 @@ final class ob extends TileEffect {
           oa.field_vb = param3;
           EmailFormatValidator.field_h = param2;
           PasswordValidator.field_g = true;
-          we.field_b = param0;
+          PitHazardTutorialState.field_b = param0;
           StripeOperator.field_l = param4;
           if (param1 != -47) {
             ob.releaseStatics(0);

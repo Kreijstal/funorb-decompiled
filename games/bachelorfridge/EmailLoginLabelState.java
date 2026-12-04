@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ua {
+final class EmailLoginLabelState {
     static String field_a;
     FridgeScreen field_c;
     static boolean field_b;
     static Sprite field_d;
 
-    ua(String param0, FridgePlayerProfile param1) {
+    EmailLoginLabelState(String param0, FridgePlayerProfile param1) {
         try {
           this.field_c = new FridgeScreen();
         } catch (RuntimeException runtimeException) {
@@ -21,7 +21,7 @@ final class ua {
         field_a = null;
     }
 
-    final static void a(byte param0, int param1, int param2, InterfaceFrameSprites param3) {
+    final static void configureMenuFrame(byte param0, int param1, int param2, InterfaceFrameSprites param3) {
         try {
           FridgeFoodItem.field_s = param3;
           if (param0 != -50) {

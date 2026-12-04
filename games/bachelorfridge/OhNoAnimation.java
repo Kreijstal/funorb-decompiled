@@ -42,7 +42,7 @@ final class OhNoAnimation extends EventAnimation {
         return false;
     }
 
-    final static void g(int param0) {
+    final static void closeQuickChatMenu(int param0) {
         MoveOrder.field_k = false;
         if (UpdateConnectionMessages.field_d != null) {
           UpdateConnectionMessages.field_d.closeQuickChatSubmenus((byte) -118);

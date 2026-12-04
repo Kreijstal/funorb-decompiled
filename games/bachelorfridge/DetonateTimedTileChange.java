@@ -305,7 +305,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                         LevitateEvent.field_r[var9] = (byte) 0;
                       }
                     } else {
-                      LevitateEvent.field_r[var7 / 8] = (byte)lt.bitwiseXor((int) LevitateEvent.field_r[var7 / 8], 1 << MissileLaunchTileReveal.bitwiseAnd(var7, 7));
+                      LevitateEvent.field_r[var7 / 8] = (byte)ClanLabelAndArtworkState.bitwiseXor((int) LevitateEvent.field_r[var7 / 8], 1 << MissileLaunchTileReveal.bitwiseAnd(var7, 7));
                     }
                   }
                 }
@@ -520,7 +520,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                       MouseWheelInput.field_c[var18 / 8] = (byte)MissileLaunchTileReveal.bitwiseAnd((int) MouseWheelInput.field_c[var18 / 8], ~(1 << MissileLaunchTileReveal.bitwiseAnd(7, var18)));
                     }
                   } else {
-                    MouseWheelInput.field_c[(var9 + var6Lifetime3) / 8] = (byte)lt.bitwiseXor((int) MouseWheelInput.field_c[(var9 + var6Lifetime3) / 8], 1 << MissileLaunchTileReveal.bitwiseAnd(7, var6Lifetime3 + var9));
+                    MouseWheelInput.field_c[(var9 + var6Lifetime3) / 8] = (byte)ClanLabelAndArtworkState.bitwiseXor((int) MouseWheelInput.field_c[(var9 + var6Lifetime3) / 8], 1 << MissileLaunchTileReveal.bitwiseAnd(7, var6Lifetime3 + var9));
                   }
                 } else {
                   if (var16Lifetime1 == 0 &&

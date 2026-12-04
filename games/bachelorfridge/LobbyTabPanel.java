@@ -33,8 +33,8 @@ final class LobbyTabPanel {
           FullscreenFocusCanvas.field_d.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, ov.field_d.field_sb, 0, 0);
           TileSpriteRevealEffect.field_k.setBounds(18, 31407, -82 + ov.field_d.field_sb + (-TextureCubicCurve.field_j - 2), 0, 2 + LeaderboardRequestAndNoticeState.field_h);
           IceTrayTopSpriteState.field_d.setBounds(18, 31407, TextureCubicCurve.field_j + 82, -2 + ov.field_d.field_sb + (-TextureCubicCurve.field_j - 80), 2 + LeaderboardRequestAndNoticeState.field_h);
-          rba.field_a.a(ov.field_d.field_sb, 20 + LeaderboardRequestAndNoticeState.field_h + 2, 107, 2, 0, -22 + (ov.field_d.field_p - LeaderboardRequestAndNoticeState.field_h), 20, TextureCubicCurve.field_j);
-          RageAnimation.field_w.a((byte) -125, TextureCubicCurve.field_j, 20, 2);
+          rba.field_a.setPanelBoundsAndLayout(ov.field_d.field_sb, 20 + LeaderboardRequestAndNoticeState.field_h + 2, 107, 2, 0, -22 + (ov.field_d.field_p - LeaderboardRequestAndNoticeState.field_h), 20, TextureCubicCurve.field_j);
+          RageAnimation.field_w.layoutPanelContentAndFooter((byte) -125, TextureCubicCurve.field_j, 20, 2);
           return;
         }
     }

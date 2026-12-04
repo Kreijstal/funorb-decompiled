@@ -224,8 +224,8 @@ final class via implements WidgetRenderer {
             stackIn_4_0 = CreatureProfileDialog.field_f;
             return stackIn_4_0;
           }
-          if (2 != um.field_c) {
-            stackIn_8_0 = nha.field_d;
+          if (2 != PasswordEmailWarningState.field_c) {
+            stackIn_8_0 = MenuAndFriendRemovalState.field_d;
             return stackIn_8_0;
           }
           var8 = DisableAnimation.b(-50, param1);

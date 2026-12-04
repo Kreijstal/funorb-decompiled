@@ -154,7 +154,7 @@ final class BattleSessionController {
             this.field_b.field_h.write((PacketBuffer) (var3), (byte) 127);
             var3.writeLengthShort((byte) -88, var3.position - var4);
             ConfirmedEmailAvailabilityValidator.a(0, param0 ^ -100);
-            vc.a((byte) -99);
+            GameStartedAndIgnoreListState.a((byte) -99);
           }
         } else {
           if (0 == this.field_b.field_M) {

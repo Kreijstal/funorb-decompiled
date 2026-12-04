@@ -361,7 +361,7 @@ final class AirstrikeAnimation extends EventAnimation {
         if (this.field_w > 128 &&
           this.field_G == null) {
           FlyCaptureAnimation.setSharedAudioVolume(107, 0);
-          this.field_G = tw.registerSoundEffectStream(PcmSampleStream.createWithVolume(rt.field_a[68], 384, 256), (byte) -36);
+          this.field_G = RatedGameAndSuddenDeathLabels.registerSoundEffectStream(PcmSampleStream.createWithVolume(DuplicateFriendMessageState.field_a[68], 384, 256), (byte) -36);
         }
         var3Lifetime1 = 1;
         var8 = this.field_I;

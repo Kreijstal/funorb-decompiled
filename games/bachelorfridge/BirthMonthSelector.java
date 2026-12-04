@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class BirthMonthSelector extends kda {
+class BirthMonthSelector extends RetryMessageAndSearchFilterState {
     static BirthDateChatEnableForm field_d;
     static String field_c;
 

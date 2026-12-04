@@ -79,7 +79,7 @@ final class sr {
             VerticalScrollbar.field_yb.field_p = 0;
             var6 = VerticalScrollbar.field_yb;
             var6.field_sb = 0;
-            GzipDecompressor.field_a.field_Z = tw.field_d.toUpperCase();
+            GzipDecompressor.field_a.field_Z = RatedGameAndSuddenDeathLabels.field_d.toUpperCase();
             var7 = (2 + CreatureFoodSlotEntry.field_g.field_sb) / 2;
             VerticalScrollbar.field_yb.setBounds(40, 31407, var7 - 2, 0, CreatureFoodSlotEntry.field_g.field_p - 40);
             PlaceCreatureEffect.field_j.setBounds(40, 31407, -var7 + CreatureFoodSlotEntry.field_g.field_sb, var7, CreatureFoodSlotEntry.field_g.field_p - 40);
@@ -225,7 +225,7 @@ final class sr {
             }
             if (PlaceCreatureEffect.field_j.field_R != 0) {
               if (ChargeAttackEvent.field_y) {
-                TBomberSpecial.a(54, param2);
+                TBomberSpecial.writeNumberedGameServiceRequest(54, param2);
               } else {
                 HomingMissileSpecial.a(param2, (byte) -124);
               }

@@ -80,7 +80,7 @@ final class PerlinNoiseOperator extends TextureOperator {
         var12 = var12 & 255;
         var11 = -4096 + param0;
         var14 = this.field_s[param4 + var13] & 3;
-        var15 = pja.field_g[param0];
+        var15 = BattleVictoryWarningAndAssets.field_g[param0];
         if (param6 <= ~var14) {
           if (var14 != 0) {
             stackIn_11_0 = -param0 + param5;
@@ -209,7 +209,7 @@ final class PerlinNoiseOperator extends TextureOperator {
               var16 = 0;
             }
             var18 = 255 & this.field_s[var16 & 255];
-            var14 = pja.field_g[var11];
+            var14 = BattleVictoryWarningAndAssets.field_g[var11];
             var17 = this.field_s[255 & var15] & 255;
             if (!this.field_l) {
               for (var10 = 0; var10 < AccountRequestField.field_d; var10++) {
@@ -239,7 +239,7 @@ final class PerlinNoiseOperator extends TextureOperator {
               if (var16 >= var13) {
                 var16 = 0;
               }
-              var14 = pja.field_g[var11];
+              var14 = BattleVictoryWarningAndAssets.field_g[var11];
               var18 = this.field_s[var16 & 255] & 255;
               var17 = this.field_s[var15 & 255] & 255;
               for (var10 = 0; var10 < AccountRequestField.field_d; var10++) {
@@ -264,7 +264,7 @@ final class PerlinNoiseOperator extends TextureOperator {
                 }
                 var17 = this.field_s[var15 & 255] & 255;
                 var18 = 255 & this.field_s[var16 & 255];
-                var14 = pja.field_g[var11];
+                var14 = BattleVictoryWarningAndAssets.field_g[var11];
                 if (this.field_l &&
                   -1 + this.field_n == var7) {
                   for (var10 = 0; var10 < AccountRequestField.field_d; var10++) {

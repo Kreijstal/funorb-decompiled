@@ -28,7 +28,7 @@ final class BattleState {
     int[][] field_c;
     int field_h;
     PlayerMatchStats[] field_H;
-    paa field_T;
+    MatchStatisticsAccumulator field_T;
     private int field_D;
     int field_O;
     String[] field_y;
@@ -975,7 +975,7 @@ final class BattleState {
           this.field_n = new CreatureRef[this.playerCount * 7];
           var3_int = param0.readUnsignedByte(16711935);
           for (var5 = 0; var5 < var3_int; var5++) {
-            this.field_n[var5] = qi.a(param0, (byte) 48);
+            this.field_n[var5] = CreatureReferenceAndRemovalState.readPackedCreatureReference(param0, (byte) 48);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1802,7 +1802,7 @@ final class BattleState {
         }
         this.field_H = new PlayerMatchStats[this.playerCount];
         for (var3Lifetime2 = 0; var3Lifetime2 < this.playerCount; var3Lifetime2++) {
-          this.field_H[var3Lifetime2] = this.field_T.a((byte) 9, var3Lifetime2);
+          this.field_H[var3Lifetime2] = this.field_T.createPlayerMatchStats((byte) 9, var3Lifetime2);
         }
     }
 
@@ -2506,7 +2506,7 @@ final class BattleState {
           this.field_O = param2.readUnsignedByte(16711935);
           this.field_U = new IntrusiveDeque();
           while (var4_int > param2.position) {
-            var5 = SplitAnimation.a(param2, (byte) -50);
+            var5 = SplitAnimation.decodeBattleUpdateByType(param2, (byte) -50);
             var5.field_j = param2.readInt(-98);
             this.field_U.addLast(var5, true);
           }
@@ -3333,7 +3333,7 @@ final class BattleState {
           this.field_n = new CreatureRef[7 * this.playerCount];
           this.field_g = new int[this.playerCount];
           this.field_p = new MatchResultBattleUpdate();
-          this.field_T = new paa(this);
+          this.field_T = new MatchStatisticsAccumulator(this);
           if (AccountRequestState.field_a) {
             this.tiles[3][6].terrain = 39;
             this.tiles[3][6].field_h = 20;

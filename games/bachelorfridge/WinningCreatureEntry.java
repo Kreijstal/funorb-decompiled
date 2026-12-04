@@ -107,7 +107,7 @@ final class WinningCreatureEntry extends MatchResultCreatureEntry {
 
     WinningCreatureEntry(PacketBuffer param0) {
         try {
-          this.field_i = qi.a(param0, (byte) 19);
+          this.field_i = CreatureReferenceAndRemovalState.readPackedCreatureReference(param0, (byte) 19);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "qja.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }

@@ -66,7 +66,7 @@ final class AttackOrder extends CreatureOrder {
           AirstrikeAnimation.field_D = new int[ok.field_vb];
           BananarangAnimation.field_P = new byte[ok.field_vb][];
           WrappedAngleInterpolator.field_d = new byte[ok.field_vb][];
-          uf.field_b = new boolean[ok.field_vb];
+          UnratedGameLabelState.field_b = new boolean[ok.field_vb];
           MartyrDefeatAnimation.field_j = new int[ok.field_vb];
           ArrayWidgetContainer.field_A = new int[ok.field_vb];
           var18.position = -(8 * ok.field_vb) + param1.length - 7;
@@ -150,7 +150,7 @@ final class AttackOrder extends CreatureOrder {
                 }
               }
             }
-            uf.field_b[var5Lifetime2] = var11 != 0;
+            UnratedGameLabelState.field_b[var5Lifetime2] = var11 != 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

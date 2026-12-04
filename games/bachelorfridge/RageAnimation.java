@@ -16,13 +16,13 @@ final class RageAnimation extends EventAnimation {
           return true;
         }
         if (this.field_l == 25) {
-          this.f(121);
+          this.applyRageEffects(121);
           return false;
         }
         return false;
     }
 
-    final static void a(int param0, CircleSectorRasterizer param1, byte param2) {
+    final static void writeQueuedResultSubmission(int param0, CircleSectorRasterizer param1, byte param2) {
         BitPacketBuffer var6 = null;
         int var4 = 0;
         try {
@@ -66,7 +66,7 @@ final class RageAnimation extends EventAnimation {
         }
     }
 
-    private final void f(int param0) {
+    private final void applyRageEffects(int param0) {
         EventEffect var3_ref = null;
         CreatureActor var7 = null;
         rq discarded$0 = null;

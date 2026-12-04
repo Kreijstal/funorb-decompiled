@@ -314,7 +314,7 @@ final class FoodShopPanel {
                   var3_intLifetime1 = this.findFirstEmptyFreezerSlot(50);
                   if (this.field_c.tryPositionCreatureInFridge(this.field_h.field_c, (int)this.field_h.field_a, -19906, (int)this.field_h.field_i)) {
                     this.field_c.field_m.addLast(this.field_h.field_c, true);
-                    tw.a(this.field_h.field_g, this.field_h.field_c, -63);
+                    RatedGameAndSuddenDeathLabels.sendFridgeCreatureMove(this.field_h.field_g, this.field_h.field_c, -63);
                     this.field_h = null;
                     if (var8 != 0) {
                       if (this.isPointerInShopColumn(-22263) &&
@@ -705,7 +705,7 @@ final class FoodShopPanel {
         }
         this.field_k.updateComponentTreeInput(19842, true);
         this.field_q.updateComponentTreeInput(19842, true);
-        this.field_q.updateTwoAxisScrollPosition(vc.field_a * 32, param0, 32, 120);
+        this.field_q.updateTwoAxisScrollPosition(GameStartedAndIgnoreListState.field_a * 32, param0, 32, 120);
         if (this.field_a == 1 &&
           this.field_b < 260) {
           this.field_b = this.field_b + 16;

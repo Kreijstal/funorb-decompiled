@@ -57,7 +57,7 @@ final class FridgeFoodItem {
           } else {
             PerlinNoiseOperator.field_y[this.field_e].draw(param1 + (16 + this.field_p), -22 + this.field_j);
             if (256 - (this.field_b >> 2) > 0) {
-              FoodMouldRenderer.a(this.field_j - 22, PerlinNoiseOperator.field_y[this.field_e], -(this.field_b >> 2) + 256, this.field_k, ua.field_d, this.field_q, -26512, param1 + this.field_p + 16);
+              FoodMouldRenderer.a(this.field_j - 22, PerlinNoiseOperator.field_y[this.field_e], -(this.field_b >> 2) + 256, this.field_k, EmailLoginLabelState.field_d, this.field_q, -26512, param1 + this.field_p + 16);
             }
             if (0 < -(this.field_b >> 1) + 256) {
               FoodMouldRenderer.a(-22 + this.field_j, PerlinNoiseOperator.field_y[this.field_e], -(this.field_b >> 1) + 256, this.field_k, SauceOfFlameAnimation.field_y, this.field_q, -26512, param1 + (16 + this.field_p));
@@ -111,7 +111,7 @@ final class FridgeFoodItem {
         return 10 + this.field_h * 56;
     }
 
-    final static void a(int param0, int param1) {
+    final static void sortAndLimitRankingRows(int param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -120,7 +120,7 @@ final class FridgeFoodItem {
         try {
           BacteriumVerticalStepAnimation.a(param1, HslAdjustOperator.field_u, DirectionalCreatureParticleSweep.field_l, true, waa.field_a, param0 - 2392, 0);
           if (param0 != 8766) {
-            FridgeFoodItem.a(127, 20);
+            FridgeFoodItem.sortAndLimitRankingRows(127, 20);
           }
           for (var2_int = 0; var2_int < DirectionalCreatureParticleSweep.field_l; var2_int++) {
             EmbossOperator.field_k[var2_int + param1] = var2_int;

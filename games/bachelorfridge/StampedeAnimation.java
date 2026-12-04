@@ -84,7 +84,7 @@ final class StampedeAnimation extends EventAnimation {
             }
           }
           var9Lifetime1 = var17.field_p;
-          uc.d(39);
+          uc.pushRasterState(39);
           var17.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c);
           var10 = new Sprite(var9Lifetime1, var9Lifetime1);

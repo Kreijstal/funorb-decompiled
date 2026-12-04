@@ -100,7 +100,7 @@ final class ColorFillOperator extends TextureOperator {
         stackIn_15_2 = 13;
         stackIn_15_3 = 15;
         stackIn_15_4 = var2;
-        stackIn_15_5 = vc.field_a;
+        stackIn_15_5 = GameStartedAndIgnoreListState.field_a;
         stackIn_16_6 = (FridgeFoodInstructionText.field_l <= 50) ? false : true;
         CreaturePartTransform.a(stackIn_13_0, stackIn_15_1, stackIn_15_2, stackIn_15_3, stackIn_15_4 != 0, stackIn_15_5, stackIn_16_6, param1, 0, true, 109, 11);
         if (TextFieldValidator.field_f) {
@@ -167,7 +167,7 @@ final class ColorFillOperator extends TextureOperator {
           AccountRequestState.field_a = false;
         } else {
           MatchResultCreatureEntry.field_h[CreatureType.field_n].resetLessonProgress(108);
-          ua.field_b = true;
+          EmailLoginLabelState.field_b = true;
           AccountRequestState.field_a = true;
           BattleCreature.initializeTutorialPanels(false);
         }

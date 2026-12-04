@@ -15,7 +15,7 @@ final class ShieldAnimation extends EventAnimation {
         }
     }
 
-    private final void e(byte param0) {
+    private final void queueShieldTargetAnimations(byte param0) {
         CreatureActor var7 = null;
         CreatureActor var8 = null;
         int var5 = BachelorFridge.field_y;
@@ -60,13 +60,13 @@ final class ShieldAnimation extends EventAnimation {
         return var2;
     }
 
-    final static void a(InterfaceFrameSprites param0, InterfaceFrameSprites param1, int param2, int param3, int param4, byte param5) {
+    final static void configureOverlayFrames(InterfaceFrameSprites param0, InterfaceFrameSprites param1, int param2, int param3, int param4, byte param5) {
         try {
           KeyboardSnapshotUpdater.field_a = param0;
           MembershipBenefitsPriceSpriteState.field_b = param1;
           BagAndTileDropSprites.field_d = param2;
           int var6_int = 68 % ((param5 - 1) / 47);
-          um.field_d = param4;
+          PasswordEmailWarningState.field_d = param4;
           CreatureSpriteParticleEmitter.field_k = param3;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "nna.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
@@ -85,7 +85,7 @@ final class ShieldAnimation extends EventAnimation {
         if (fieldTemp$0 >= 0) {
           if (this.field_l == 25) {
             MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 50);
-            this.e((byte) -68);
+            this.queueShieldTargetAnimations((byte) -68);
             return false;
           }
           return false;

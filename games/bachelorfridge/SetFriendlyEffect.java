@@ -32,11 +32,11 @@ final class SetFriendlyEffect extends EventEffect {
               var6 = FreezerPadlockSprite.measureMenuTextWidth(true, -103, SingleButtonNoticeDialog.field_h[var3_int]);
               var7 = CreatureBounceAnimation.field_k - (var6 >> 1);
               var4 = var4 + BagAndTileDropSprites.field_d;
-              if (SleepAnimation.containsPointInRectangle((um.field_d << 1) + DialogMessagePane.field_D, param1, (CreatureSpriteParticleEmitter.field_k << 1) + var6, 1, var7 - CreatureSpriteParticleEmitter.field_k, var4, param0)) {
+              if (SleepAnimation.containsPointInRectangle((PasswordEmailWarningState.field_d << 1) + DialogMessagePane.field_D, param1, (CreatureSpriteParticleEmitter.field_k << 1) + var6, 1, var7 - CreatureSpriteParticleEmitter.field_k, var4, param0)) {
                 stackIn_8_0 = var5;
                 return stackIn_8_0;
               }
-              var4 = var4 + (BagAndTileDropSprites.field_d + (um.field_d << 1) + DialogMessagePane.field_D);
+              var4 = var4 + (BagAndTileDropSprites.field_d + (PasswordEmailWarningState.field_d << 1) + DialogMessagePane.field_D);
             }
             var3_int++;
           }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wja extends pu {
+final class EquipmentRequirementAndFriendIndexState extends pu {
     static DualLinkNodeHashTable field_m;
     static Sprite field_l;
     static String field_n;
@@ -9,7 +9,7 @@ final class wja extends pu {
     public static void clearStaticReferences(byte param0) {
         field_n = null;
         if (param0 >= -100) {
-          wja.clearStaticReferences((byte) 105);
+          EquipmentRequirementAndFriendIndexState.clearStaticReferences((byte) 105);
           field_m = null;
           field_l = null;
           return;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vc {
+final class GameStartedAndIgnoreListState {
     static Sprite[] field_d;
     static int field_a;
     static String field_f;
@@ -33,12 +33,12 @@ final class vc {
         field_b = (String) null;
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int readCatalogIntegerOrMissing(int param0, int param1, int param2) {
         NumberFormatException var3 = null;
         int stackIn_3_0 = 0;
         Throwable decompiledCaughtException = null;
         if (param2 != -16306) {
-          vc.a((byte) 16);
+          GameStartedAndIgnoreListState.a((byte) 16);
         }
         try {
           stackIn_3_0 = Integer.parseInt(TextInputWidget.field_E[param0][param1]);

@@ -78,7 +78,7 @@ final class MartyrAnimation extends EventAnimation {
     }
 
     final static void playIndexedSoundEffect(int param0, byte param1) {
-        ol.playSoundEffect(rt.field_a[param0], true);
+        ol.playSoundEffect(DuplicateFriendMessageState.field_a[param0], true);
         int var2 = 49 / ((83 - param1) / 43);
     }
 

@@ -22,7 +22,7 @@ final class SlowAllAnimation extends EventAnimation {
         }
     }
 
-    final static boolean a(byte param0, CharSequence param1) {
+    final static boolean isValidDisplayName(byte param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;

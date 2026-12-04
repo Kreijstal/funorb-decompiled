@@ -79,44 +79,44 @@ final class SlidingFoodIcon {
                           if (var2 != 9) {
                             if (var2 != 10) {
                               if (var2 == 11) {
-                                stackIn_76_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, HazmatSpecial.field_p, BattleSoundAndArtworkState.field_d, (byte) -98, 22050)) ? 0 : 1;
+                                stackIn_76_0 = (!UnratedGameLabelState.field_c.prepareTrackSamples(StartupArchiveState.field_a, HazmatSpecial.field_p, BattleSoundAndArtworkState.field_d, (byte) -98, 22050)) ? 0 : 1;
                                 var1Lifetime1 = stackIn_76_0;
                               } else {
                                 if (var2 != 12) {
                                   if (var2 == 13) {
-                                    stackIn_84_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, TileSpriteRevealEffect.field_i, BattleSoundAndArtworkState.field_d, (byte) -13, 22050)) ? 0 : 1;
+                                    stackIn_84_0 = (!UnratedGameLabelState.field_c.prepareTrackSamples(StartupArchiveState.field_a, TileSpriteRevealEffect.field_i, BattleSoundAndArtworkState.field_d, (byte) -13, 22050)) ? 0 : 1;
                                     var1Lifetime1 = stackIn_84_0;
                                   } else {
                                     if (14 == var2) {
-                                      stackIn_88_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, IncomingAnimation.field_z, BattleSoundAndArtworkState.field_d, (byte) 103, 22050)) ? 0 : 1;
+                                      stackIn_88_0 = (!UnratedGameLabelState.field_c.prepareTrackSamples(StartupArchiveState.field_a, IncomingAnimation.field_z, BattleSoundAndArtworkState.field_d, (byte) 103, 22050)) ? 0 : 1;
                                       var1Lifetime1 = stackIn_88_0;
                                     } else {
                                       if (15 == var2) {
-                                        stackIn_92_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, LoginPacketKind.field_e[0], BattleSoundAndArtworkState.field_d, (byte) 107, 22050)) ? 0 : 1;
+                                        stackIn_92_0 = (!UnratedGameLabelState.field_c.prepareTrackSamples(StartupArchiveState.field_a, LoginPacketKind.field_e[0], BattleSoundAndArtworkState.field_d, (byte) 107, 22050)) ? 0 : 1;
                                         var1Lifetime1 = stackIn_92_0;
                                       } else {
                                         if (var2 == 16) {
-                                          stackIn_96_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, LoginPacketKind.field_e[1], BattleSoundAndArtworkState.field_d, (byte) -91, 22050)) ? 0 : 1;
+                                          stackIn_96_0 = (!UnratedGameLabelState.field_c.prepareTrackSamples(StartupArchiveState.field_a, LoginPacketKind.field_e[1], BattleSoundAndArtworkState.field_d, (byte) -91, 22050)) ? 0 : 1;
                                           var1Lifetime1 = stackIn_96_0;
                                         } else {
                                           if (17 == var2) {
-                                            stackIn_100_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, LoginPacketKind.field_e[2], BattleSoundAndArtworkState.field_d, (byte) 116, 22050)) ? 0 : 1;
+                                            stackIn_100_0 = (!UnratedGameLabelState.field_c.prepareTrackSamples(StartupArchiveState.field_a, LoginPacketKind.field_e[2], BattleSoundAndArtworkState.field_d, (byte) 116, 22050)) ? 0 : 1;
                                             var1Lifetime1 = stackIn_100_0;
                                           } else {
                                             if (18 != var2) {
                                               if (var2 != 19) {
                                                 if (20 != var2) {
-                                                  uf.field_c.releasePatchSampleIds(-5359);
+                                                  UnratedGameLabelState.field_c.releasePatchSampleIds(-5359);
                                                   return true;
                                                 }
-                                                stackIn_112_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, FridgePlayerProfile.field_d, BattleSoundAndArtworkState.field_d, (byte) -102, 22050)) ? 0 : 1;
+                                                stackIn_112_0 = (!UnratedGameLabelState.field_c.prepareTrackSamples(StartupArchiveState.field_a, FridgePlayerProfile.field_d, BattleSoundAndArtworkState.field_d, (byte) -102, 22050)) ? 0 : 1;
                                                 var1Lifetime1 = stackIn_112_0;
                                               } else {
-                                                stackIn_108_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, ByteStorage.field_h, BattleSoundAndArtworkState.field_d, (byte) -89, 22050)) ? 0 : 1;
+                                                stackIn_108_0 = (!UnratedGameLabelState.field_c.prepareTrackSamples(StartupArchiveState.field_a, ByteStorage.field_h, BattleSoundAndArtworkState.field_d, (byte) -89, 22050)) ? 0 : 1;
                                                 var1Lifetime1 = stackIn_108_0;
                                               }
                                             } else {
-                                              stackIn_104_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, ArenaCombatTutorialLesson.field_m, BattleSoundAndArtworkState.field_d, (byte) 118, 22050)) ? 0 : 1;
+                                              stackIn_104_0 = (!UnratedGameLabelState.field_c.prepareTrackSamples(StartupArchiveState.field_a, ArenaCombatTutorialLesson.field_m, BattleSoundAndArtworkState.field_d, (byte) 118, 22050)) ? 0 : 1;
                                               var1Lifetime1 = stackIn_104_0;
                                             }
                                           }
@@ -125,7 +125,7 @@ final class SlidingFoodIcon {
                                     }
                                   }
                                 } else {
-                                  stackIn_80_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, PizzaPartyAnimation.field_z, BattleSoundAndArtworkState.field_d, (byte) -26, 22050)) ? 0 : 1;
+                                  stackIn_80_0 = (!UnratedGameLabelState.field_c.prepareTrackSamples(StartupArchiveState.field_a, PizzaPartyAnimation.field_z, BattleSoundAndArtworkState.field_d, (byte) -26, 22050)) ? 0 : 1;
                                   var1Lifetime1 = stackIn_80_0;
                                 }
                               }

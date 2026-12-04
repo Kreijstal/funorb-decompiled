@@ -4,7 +4,7 @@
 import java.util.*;
 
 final class CreatureTableEntry {
-    si field_g;
+    RatedGameAndNextLabels field_g;
     String field_c;
     String field_h;
     int field_b;
@@ -42,7 +42,7 @@ final class CreatureTableEntry {
         }
     }
 
-    CreatureTableEntry(int param0, String param1, String param2, int param3, si param4, int param5, boolean param6) {
+    CreatureTableEntry(int param0, String param1, String param2, int param3, RatedGameAndNextLabels param4, int param5, boolean param6) {
         Random var8 = null;
         try {
           this.field_h = param1;

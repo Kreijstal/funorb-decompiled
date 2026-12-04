@@ -234,7 +234,7 @@ class CreatureProfile extends IntrusiveNode {
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = qi.a(param1, (byte) 104);
+          var2 = CreatureReferenceAndRemovalState.readPackedCreatureReference(param1, (byte) 104);
           if (param0 != 1) {
             field_r = (String) null;
           }

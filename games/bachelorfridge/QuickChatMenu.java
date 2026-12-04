@@ -74,7 +74,7 @@ final class QuickChatMenu extends UiComponent {
           if (this.field_Hb[param1] == null) {
             if (this.field_yb[param1] == -1) {
               IntrusiveNodeHashTable.openQuickChatHelpOverlay(121);
-              OhNoAnimation.g(-26);
+              OhNoAnimation.closeQuickChatMenu(-26);
             } else {
               var5 = 32768 | this.field_yb[param1];
               var6 = ChatComposerState.field_d;
@@ -88,7 +88,7 @@ final class QuickChatMenu extends UiComponent {
               var8 = (String) null;
               PetAttackSpecial.a(var5, ChatComposerState.field_d, 110, (String) null, AlternateUsernameCredentials.field_k, param2);
               ob.recordPendingQuickChatSelection(IntrusiveDeque.field_a, (byte) -47, ChatComposerState.field_d, var5, AlternateUsernameCredentials.field_k);
-              OhNoAnimation.g(-26);
+              OhNoAnimation.closeQuickChatMenu(-26);
               FloatingNotice.resetLobbyRequestThrottle(true);
             }
           } else {
@@ -313,7 +313,7 @@ final class QuickChatMenu extends UiComponent {
         if (this.field_Eb == null &&
           this == UpdateConnectionMessages.field_d &&
           var4 != 0) {
-          OhNoAnimation.g(-26);
+          OhNoAnimation.closeQuickChatMenu(-26);
           return true;
         }
         var5 = DefeatedCreatureEntry.field_j;

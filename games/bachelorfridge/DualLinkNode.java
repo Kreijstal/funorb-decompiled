@@ -67,7 +67,7 @@ class DualLinkNode extends IntrusiveNode {
           if (param1 != -4479) {
             field_l = 115;
           }
-          var2 = qi.a(param0, (byte) 64);
+          var2 = CreatureReferenceAndRemovalState.readPackedCreatureReference(param0, (byte) 64);
           stackIn_3_0 = new RemoveDefeatedCreatureEffect(var2);
           return (EventEffect) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -94,10 +94,10 @@ class DualLinkNode extends IntrusiveNode {
           SuperSpeedAnimation.field_v = 0;
           FridgeStainPlacement.field_j.clear(71);
           HazmatAnimation.field_v.clear(59);
-          var1 = wja.field_m.beginIteration((byte) -73);
+          var1 = EquipmentRequirementAndFriendIndexState.field_m.beginIteration((byte) -73);
           while (var1 != null) {
             var1.unlinkSecondary(0);
-            var1 = wja.field_m.next(-25177);
+            var1 = EquipmentRequirementAndFriendIndexState.field_m.next(-25177);
           }
           int var2 = -42 / ((param0 - 35) / 54);
           var1Lifetime1 = HomingMissileSpecial.field_s.beginIteration((byte) -73);
@@ -105,7 +105,7 @@ class DualLinkNode extends IntrusiveNode {
             var1Lifetime1.unlinkSecondary(0);
             var1Lifetime1 = HomingMissileSpecial.field_s.next(-25177);
           }
-          um.field_c = 0;
+          PasswordEmailWarningState.field_c = 0;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "eo.I(" + param0 + ')');
         }

@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class oia extends TileEffect {
+final class GameFullNoticeState extends TileEffect {
     private int field_h;
     private IntrusiveDeque field_g;
     static long field_f;
@@ -91,11 +91,11 @@ final class oia extends TileEffect {
     final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         BananarangAnimation.drawBattleEffectParticleTrails(this.field_g, true, 65280, param2, param0, 10);
         if (param1 != 0) {
-          oia.releaseStatics(85);
+          GameFullNoticeState.releaseStatics(85);
         }
     }
 
-    oia(BattleScreen param0, int param1, int param2) {
+    GameFullNoticeState(BattleScreen param0, int param1, int param2) {
         super(param0, param1, param2);
         try {
           this.field_h = 128;

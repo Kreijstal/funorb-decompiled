@@ -196,7 +196,7 @@ final class WhirlpoolDigest {
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = qi.a(param0, (byte) 112);
+          var2 = CreatureReferenceAndRemovalState.readPackedCreatureReference(param0, (byte) 112);
           if (param1 != 120) {
             WhirlpoolDigest.releaseStatics(-96);
           }

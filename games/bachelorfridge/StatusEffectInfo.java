@@ -114,7 +114,7 @@ final class StatusEffectInfo {
         if (!param0) {
           return true;
         }
-        stackIn_6_0 = (null != pja.field_e) && (null != pja.field_e.getTopOpenDialog(0));
+        stackIn_6_0 = (null != BattleVictoryWarningAndAssets.field_e) && (null != BattleVictoryWarningAndAssets.field_e.getTopOpenDialog(0));
         return stackIn_6_0;
     }
 

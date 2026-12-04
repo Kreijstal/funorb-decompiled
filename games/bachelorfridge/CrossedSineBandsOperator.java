@@ -177,7 +177,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
             if (IncomingGamePacketState.field_a == 63) {
               ((BattleScreen) (var1)).field_h.field_h = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               if (vs.field_d) {
-                qi.a((byte) 120);
+                CreatureReferenceAndRemovalState.a((byte) 120);
               }
               return true;
             }
@@ -246,7 +246,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
             vs.field_d = true;
             ActiveBattleScreenState.field_c = var11;
             AttackOrder.c((byte) -119);
-            qi.a((byte) 122);
+            CreatureReferenceAndRemovalState.a((byte) 122);
             TabbedWidgetContainer.f((byte) -12);
           } else {
             UiComponent.field_fb = var11;

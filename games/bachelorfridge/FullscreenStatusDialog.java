@@ -107,7 +107,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             }
           }
           if (param0) {
-            ClearPendingPetAttackEffect.field_i.updatePointerSelection(wja.a(QuickChatCategoryDefinition.field_r, PointerXState.field_a, false), -121, wja.a(PointerYAndBoardTileState.field_m, CreatureProfileDialog.field_p, false));
+            ClearPendingPetAttackEffect.field_i.updatePointerSelection(EquipmentRequirementAndFriendIndexState.a(QuickChatCategoryDefinition.field_r, PointerXState.field_a, false), -121, EquipmentRequirementAndFriendIndexState.a(PointerYAndBoardTileState.field_m, CreatureProfileDialog.field_p, false));
             if (ClearPendingPetAttackEffect.field_i.isSelectionActivated(0)) {
               if (ClearPendingPetAttackEffect.field_i.field_g == 0) {
                 stackIn_61_0 = 3;

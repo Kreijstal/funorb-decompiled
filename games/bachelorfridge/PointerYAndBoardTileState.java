@@ -21,7 +21,7 @@ final class PointerYAndBoardTileState extends pu {
         try {
           IterableDualLinkDeque.field_b = param1;
           ArchiveRequest.field_p = param7;
-          vc.field_c = param0;
+          GameStartedAndIgnoreListState.field_c = param0;
           StatusEffectInfo.field_c = param2;
           BuffVendorAnimation.field_B = param4;
           SetMoveSlotCooldownEffect.field_j = param9;

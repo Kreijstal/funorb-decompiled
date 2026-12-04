@@ -49,7 +49,7 @@ final class FridgeGridCell {
             break;
           }
           if (var3 == null) {
-            vc.a((byte) -113);
+            GameStartedAndIgnoreListState.a((byte) -113);
             return;
           }
           var4 = var14.readUnsignedByte(16711935);
@@ -72,7 +72,7 @@ final class FridgeGridCell {
                 MemberAccessMessages.a(var6_intLifetime1, ClientSurfaceAndLobbyLabels.field_g, CreaturePartAnimationReference.field_a, false, TextureEllipse.field_k, ChatComposerState.field_b);
               }
             }
-            FridgeFoodItem.a(8766, var5);
+            FridgeFoodItem.sortAndLimitRankingRows(8766, var5);
             dupTemp$0 = new String[2][var5];
             var3.field_k = dupTemp$0;
             var6 = dupTemp$0;

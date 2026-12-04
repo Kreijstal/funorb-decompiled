@@ -26,7 +26,7 @@ final class MoveCreatureEffect extends EventEffect {
             field_k = (QuickChatParameterType) null;
           }
           for (var2_int = 1; TextInputWidget.field_E.length > var2_int; var2_int++) {
-            var3 = vc.a(var2_int, 0, -16306);
+            var3 = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 0, -16306);
             var4 = new int[15];
             for (var5 = 0; var4.length > var5; var5++) {
               var4[var5] = SocketArchiveNetworkClient.a(var5 + 2, (byte) 107, var2_int);

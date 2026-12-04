@@ -40,7 +40,7 @@ final class DisableSpecial extends SpecialOrder {
             return null;
           }
           if (0 == param5) {
-            var10 = we.enumerateDisplayModes((byte) -57, param1);
+            var10 = PitHazardTutorialState.enumerateDisplayModes((byte) -57, param1);
             var6 = var10;
             if (var6 == null) {
               stackIn_7_0 = null;

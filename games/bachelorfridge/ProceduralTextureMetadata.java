@@ -6,7 +6,7 @@ final class ProceduralTextureMetadata {
     short field_g;
     boolean field_f;
     boolean field_d;
-    static si[] field_e;
+    static RatedGameAndNextLabels[] field_e;
     boolean field_a;
     static int[][] field_c;
 
@@ -101,6 +101,6 @@ final class ProceduralTextureMetadata {
     }
 
     static {
-        field_e = new si[8];
+        field_e = new RatedGameAndNextLabels[8];
     }
 }

@@ -45,7 +45,7 @@ final class BananarangAnimation extends EventAnimation {
         IceTrayTopSpriteState.field_c = null;
         ZombiesEvent.field_q = null;
         if (param0 == 17035) {
-          pja.field_b = null;
+          BattleVictoryWarningAndAssets.field_b = null;
           MouldyFoodIconState.field_c = null;
           OneAnimation.field_E = null;
           WelcomeTutorialLesson.field_n = null;
@@ -71,14 +71,14 @@ final class BananarangAnimation extends EventAnimation {
           GreenTileParticleEffect.field_i = null;
           RefreshingAnimation.field_v = null;
           SmallFoodCategoryIcons.field_b = null;
-          wja.field_l = null;
+          EquipmentRequirementAndFriendIndexState.field_l = null;
           ColorGradientOperator.field_m = null;
           Runtime.getRuntime().gc();
           return;
         }
         IntrusiveDeque var2 = (IntrusiveDeque) null;
         BananarangAnimation.drawBattleEffectParticleTrails((IntrusiveDeque) null, true, -4, -1, -110, -21);
-        pja.field_b = null;
+        BattleVictoryWarningAndAssets.field_b = null;
         MouldyFoodIconState.field_c = null;
         OneAnimation.field_E = null;
         WelcomeTutorialLesson.field_n = null;
@@ -104,7 +104,7 @@ final class BananarangAnimation extends EventAnimation {
         GreenTileParticleEffect.field_i = null;
         RefreshingAnimation.field_v = null;
         SmallFoodCategoryIcons.field_b = null;
-        wja.field_l = null;
+        EquipmentRequirementAndFriendIndexState.field_l = null;
         ColorGradientOperator.field_m = null;
         Runtime.getRuntime().gc();
     }
@@ -123,7 +123,7 @@ final class BananarangAnimation extends EventAnimation {
           this.field_F = this.field_B.field_r;
           this.field_K = this.field_R.field_s.tileX;
           this.field_I = this.field_R.field_s.tileY;
-          this.field_J = nha.field_a.toRgbSprite();
+          this.field_J = MenuAndFriendRemovalState.field_a.toRgbSprite();
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "baa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

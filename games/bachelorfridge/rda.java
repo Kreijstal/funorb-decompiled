@@ -33,7 +33,7 @@ final class rda {
     final static void a(int param0, boolean param1, boolean param2) {
         if (param2) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c, 0, 192);
-          pja.a((byte) 111, param2);
+          BattleVictoryWarningAndAssets.a((byte) 111, param2);
           if (param0 != 0) {
             rda.a(125, false, true);
             return;
@@ -41,7 +41,7 @@ final class rda {
           return;
         }
         SoftwareRasterizer.clear();
-        pja.a((byte) 111, param2);
+        BattleVictoryWarningAndAssets.a((byte) 111, param2);
         if (param0 != 0) {
           rda.a(125, false, true);
           return;

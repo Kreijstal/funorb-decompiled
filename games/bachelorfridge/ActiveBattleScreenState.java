@@ -45,7 +45,7 @@ final class ActiveBattleScreenState {
             return false;
           }
           for (var3_int = 0; var3_int < param2.length(); var3_int++) {
-            if (!BacteriumBubbleAnimation.a((byte) 117, param2.charAt(var3_int))) {
+            if (!BacteriumBubbleAnimation.isAllowedDisplayNameCharacter((byte) 117, param2.charAt(var3_int))) {
               return false;
             }
           }

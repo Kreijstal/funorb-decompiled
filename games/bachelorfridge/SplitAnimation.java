@@ -22,7 +22,7 @@ final class SplitAnimation extends EventAnimation {
         }
     }
 
-    private final void d(int param0) {
+    private final void applySplitEffects(int param0) {
         int var5 = BachelorFridge.field_y;
         BattleCreature var2 = this.field_y.creature.resolveCreature(116, this.screen.field_h);
         if (var2.isDown(105)) {
@@ -61,7 +61,7 @@ final class SplitAnimation extends EventAnimation {
         }
         if (this.field_l == 25) {
           MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 70);
-          this.d(-18);
+          this.applySplitEffects(-18);
           return false;
         }
         return false;
@@ -78,7 +78,7 @@ final class SplitAnimation extends EventAnimation {
         }
     }
 
-    final static BattleUpdate a(PacketBuffer param0, byte param1) {
+    final static BattleUpdate decodeBattleUpdateByType(PacketBuffer param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         BattleUpdate stackIn_6_0 = null;
@@ -98,7 +98,7 @@ final class SplitAnimation extends EventAnimation {
             return null;
           }
           if (var2_int == 2) {
-            stackIn_6_0 = FirstBattleTutorialLesson.a(param0, param1 ^ -276);
+            stackIn_6_0 = FirstBattleTutorialLesson.decodeMoveEvent(param0, param1 ^ -276);
             return stackIn_6_0;
           }
           if (var2_int == 1) {
@@ -114,17 +114,17 @@ final class SplitAnimation extends EventAnimation {
             return stackIn_17_0;
           }
           if (var2_int == 5) {
-            stackIn_20_0 = MagnifierHoverSpriteState.a(29428, param0);
+            stackIn_20_0 = MagnifierHoverSpriteState.decodeEffectBatch(29428, param0);
             return stackIn_20_0;
           }
           if (var2_int == 6) {
-            stackIn_23_0 = SplitSpecial.a((byte) -121, param0);
+            stackIn_23_0 = SplitSpecial.decodeBoardChangeBatch((byte) -121, param0);
             return stackIn_23_0;
           }
           if (var2_int != 7) {
             throw new IllegalStateException("Invalid move category");
           }
-          stackIn_26_0 = DirectByteStorage.a(param0, (byte) -19);
+          stackIn_26_0 = DirectByteStorage.decodeMatchResultBattleUpdate(param0, (byte) -19);
           return stackIn_26_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

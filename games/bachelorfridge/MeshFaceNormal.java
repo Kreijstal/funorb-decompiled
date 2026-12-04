@@ -16,14 +16,14 @@ final class MeshFaceNormal {
         if (TBomberAnimation.field_y != null) {
           WidgetStyle.detachCanvasInputListeners((byte) 70, TBomberAnimation.field_y);
         }
-        oda.a(-705481812);
-        qi.b(-1);
+        LobbyRatingAndInvitePrompts.clearSharedKeyboardListener(-705481812);
+        CreatureReferenceAndRemovalState.clearSharedMouseListener(-1);
         BomberTileDropAnimation.closeArchiveAndCacheServices((byte) 94);
-        if (lt.hasActiveLoginSocket((byte) 99)) {
+        if (ClanLabelAndArtworkState.hasActiveLoginSocket((byte) 99)) {
           StandardContentDialog.field_fb.writeCipheredByte(1, (byte) 125);
           ConfirmedEmailAvailabilityValidator.a(0, 68);
         }
-        vc.a((byte) -96);
+        GameStartedAndIgnoreListState.a((byte) -96);
     }
 
     public static void releaseStatics(int param0) {

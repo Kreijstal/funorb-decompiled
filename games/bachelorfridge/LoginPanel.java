@@ -27,7 +27,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
     }
 
     private final void submitLogin(int param0) {
-        if (BagpipeSpecial.b(68) ||
+        if (BagpipeSpecial.getAccountCreationCheckboxValue(68) ||
           !(this.field_Q.text.length() <= 0) &&
           !(this.field_H.text.length() <= 0)) {
           MidiNoteMask.a(this.field_H.text, this.field_Q.text, (byte) 81);
@@ -277,7 +277,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           if (null != this.field_L) {
             this.y = this.y + (5 + var7.measureWrappedHeight(this.field_L, -40 + this.width, var7.field_u));
           }
-          var8 = rw.field_b;
+          var8 = LoginLabelAndSoundState.field_b;
           var9 = SleepAnimation.readRememberedLoginMethod((byte) 127, CreatureFeedingTutorialLesson.getActiveClientApplet(-31768));
           if (DiskCacheRequest.field_u == var9) {
             var8 = FoodBasketIconWidget.field_zb;
@@ -369,6 +369,6 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
 
     static {
         field_N = "This game option is only available to members.";
-        pja.a(false, 50);
+        BattleVictoryWarningAndAssets.a(false, 50);
     }
 }

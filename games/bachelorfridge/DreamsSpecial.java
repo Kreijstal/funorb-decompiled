@@ -26,8 +26,8 @@ final class DreamsSpecial extends SpecialOrder {
           }
           StampedeSpecial.a(param7, param10, 3, param9, param17);
           FoodBasketItemList.setTooltipAnchor(param15, param2, (byte) -115);
-          ShieldAnimation.a(param0, param3, param18, param4, param13, (byte) 85);
-          ua.a((byte) -50, param5, param6, param12);
+          ShieldAnimation.configureOverlayFrames(param0, param3, param18, param4, param13, (byte) 85);
+          EmailLoginLabelState.configureMenuFrame((byte) -50, param5, param6, param12);
           MoveInfoPanel.setListEntryColors(param20, param16, param14, 116);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -126,13 +126,13 @@ final class DreamsSpecial extends SpecialOrder {
             stackIn_3_0 = CreatureProfileDialog.field_f;
             return stackIn_3_0;
           }
-          if (um.field_c != param0) {
+          if (PasswordEmailWarningState.field_c != param0) {
             stackIn_6_0 = BattleParticle.field_n;
             return stackIn_6_0;
           }
           var7 = MembershipBenefitsAssets.findIgnoredPlayerByName(param2, -112);
           if (var7 == null) {
-            stackIn_10_0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param2}, vc.field_e);
+            stackIn_10_0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param2}, GameStartedAndIgnoreListState.field_e);
             return stackIn_10_0;
           }
           var7.unlink(false);

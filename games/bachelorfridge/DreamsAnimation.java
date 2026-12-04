@@ -22,7 +22,7 @@ final class DreamsAnimation extends EventAnimation {
           return false;
         }
         MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 52);
-        this.e(44);
+        this.applyDreamsEffects(44);
         return false;
     }
 
@@ -33,11 +33,11 @@ final class DreamsAnimation extends EventAnimation {
         field_v = null;
         if (param0 != -13837) {
           String var2 = (String) null;
-          DreamsAnimation.b(-16, (String) null);
+          DreamsAnimation.drawPointerTooltip(-16, (String) null);
         }
     }
 
-    private final void e(int param0) {
+    private final void applyDreamsEffects(int param0) {
         CreatureActor var4 = null;
         int var5 = BachelorFridge.field_y;
         if (param0 != 44) {
@@ -58,7 +58,7 @@ final class DreamsAnimation extends EventAnimation {
         }
     }
 
-    final static void b(int param0, String param1) {
+    final static void drawPointerTooltip(int param0, String param1) {
         int var2_int = 0;
         int var3 = 0;
         int var4 = 0;

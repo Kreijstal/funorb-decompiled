@@ -33,7 +33,7 @@ final class DefeatedCreatureEntry extends MatchResultCreatureEntry {
         if (param0 != 0) {
           return;
         }
-        rt.replaceLoginPanel(BattleResultsTutorialLesson.field_n, (String) null, param0 + 9);
+        DuplicateFriendMessageState.replaceLoginPanel(BattleResultsTutorialLesson.field_n, (String) null, param0 + 9);
     }
 
     public static void releaseStatics(int param0) {
@@ -118,7 +118,7 @@ final class DefeatedCreatureEntry extends MatchResultCreatureEntry {
 
     DefeatedCreatureEntry(PacketBuffer param0) {
         try {
-          this.field_n = qi.a(param0, (byte) 81);
+          this.field_n = CreatureReferenceAndRemovalState.readPackedCreatureReference(param0, (byte) 81);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "dla.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }

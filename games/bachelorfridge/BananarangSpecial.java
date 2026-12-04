@@ -202,7 +202,7 @@ final class BananarangSpecial extends SpecialOrder {
           if (param0 != 16866) {
             BananarangSpecial.b(20);
           }
-          var2 = qi.a(param1, (byte) 74);
+          var2 = CreatureReferenceAndRemovalState.readPackedCreatureReference(param1, (byte) 74);
           stackIn_3_0 = new ClearCreatureStatusEffect(var2);
           return (EventEffect) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

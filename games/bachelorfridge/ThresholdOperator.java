@@ -108,8 +108,8 @@ final class ThresholdOperator extends TextureOperator {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (qi.field_b != null) {
-            qi.field_b.field_J.setNameSuggestions(args, (byte) -52);
+          if (CreatureReferenceAndRemovalState.field_b != null) {
+            CreatureReferenceAndRemovalState.field_b.field_J.setNameSuggestions(args, (byte) -52);
           }
           if (MartyrEvent.field_q != null) {
             MartyrEvent.field_q.field_E.setNameSuggestions(args, (byte) -35);

@@ -64,7 +64,7 @@ final class LobbyInterfaceBootstrap {
           stackIn_5_9 = !(param9);
           LobbyActionMenu.a(stackIn_4_0, stackIn_4_1, stackIn_4_2, stackIn_4_3, stackIn_4_4, stackIn_4_5, stackIn_4_6, stackIn_4_7, stackIn_4_8, stackIn_5_9, param19, param4, param7, param11, param3);
           RefreshingAnimation.initializeLobbyChatResources(param10, true, param6, param16);
-          RageSpecial.c((byte) 13);
+          RageSpecial.initializeReportReasonLabels((byte) 13);
           ManifestFileEntry.initializeLobbyTabContents(2048);
           CreatureStatusVisual.d((byte) 124);
           return;
@@ -171,7 +171,7 @@ final class LobbyInterfaceBootstrap {
         var2.writeCipheredByte(param1, (byte) 122);
         var2.writeByte(2, 0);
         var2.writeByte(param0, 0);
-        var2.writeByte(qea.a(false), 0);
+        var2.writeByte(DamageAmountLabelState.packChatFilterSettings(false), 0);
     }
 
     final static void a(byte param0) {

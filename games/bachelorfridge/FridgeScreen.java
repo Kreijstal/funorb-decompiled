@@ -161,7 +161,7 @@ final class FridgeScreen {
         }
         AxisScrollbar.field_xb.draw(10 + param1, 75);
         TeleportAnimation.field_v.draw(param1 + 14, 79);
-        stackIn_5_0 = pja.field_b;
+        stackIn_5_0 = BattleVictoryWarningAndAssets.field_b;
         if (-1 + this.field_m.countWithOffset(0) == -1) {
           stackIn_6_1 = 9;
         } else {
@@ -339,7 +339,7 @@ final class FridgeScreen {
               break;
             }
             if (var4_ref == null) {
-              vc.a((byte) -73);
+              GameStartedAndIgnoreListState.a((byte) -73);
               return;
             }
             var5 = var28.readUnsignedByte(16711935);
@@ -438,11 +438,11 @@ final class FridgeScreen {
               var4.unlink(false);
               return;
             }
-            vc.a((byte) -99);
+            GameStartedAndIgnoreListState.a((byte) -99);
             return;
           }
           SpiltMilkEvent.reportClientError(1, "HS1: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -108), (Throwable) null);
-          vc.a((byte) -76);
+          GameStartedAndIgnoreListState.a((byte) -76);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

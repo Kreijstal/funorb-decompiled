@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tw {
+final class RatedGameAndSuddenDeathLabels {
     static Sprite[] field_c;
     static String field_d;
     static String field_b;
@@ -17,7 +17,7 @@ final class tw {
         }
     }
 
-    final static void a(int param0, FridgeCreature param1, int param2) {
+    final static void sendFridgeCreatureMove(int param0, FridgeCreature param1, int param2) {
         int var3_int = 0;
         if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
           return;

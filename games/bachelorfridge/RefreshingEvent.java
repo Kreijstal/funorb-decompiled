@@ -93,7 +93,7 @@ final class RefreshingEvent extends SpecialEvent {
             stackIn_2_0 = (EventEffect) null;
             return stackIn_2_0;
           }
-          var2 = qi.a(param0, (byte) 85);
+          var2 = CreatureReferenceAndRemovalState.readPackedCreatureReference(param0, (byte) 85);
           var3 = param0.readUnsignedByte(16711935);
           var4 = param0.readUnsignedByte(16711935);
           stackIn_4_0 = new PlaceCreatureEffect(var2, var3, var4);

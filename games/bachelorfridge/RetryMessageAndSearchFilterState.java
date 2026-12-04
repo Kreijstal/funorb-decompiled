@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class kda {
+class RetryMessageAndSearchFilterState {
     static String field_a;
     static String field_b;
 
@@ -20,7 +20,7 @@ class kda {
           if (param0 < -16) {
             return;
           }
-          kda.getCurrentTutorialInstruction(5);
+          RetryMessageAndSearchFilterState.getCurrentTutorialInstruction(5);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -45,7 +45,7 @@ class kda {
           return null;
         }
         if (param0 <= 92) {
-          kda.sendQueuedByteAndShortPackets(-99, -54);
+          RetryMessageAndSearchFilterState.sendQueuedByteAndShortPackets(-99, -54);
         }
         if (MatchResultCreatureEntry.field_h[CreatureType.field_n].isLessonComplete((byte) 95)) {
           if (!MatchResultCreatureEntry.field_h[CreatureType.field_n].field_i) {

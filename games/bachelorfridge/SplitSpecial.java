@@ -4,7 +4,7 @@
 final class SplitSpecial extends SpecialOrder {
     static UiComponent field_p;
 
-    final static BattleUpdate a(byte param0, PacketBuffer param1) {
+    final static BattleUpdate decodeBoardChangeBatch(byte param0, PacketBuffer param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         BoardChangeBatch stackIn_1_0 = null;
@@ -82,7 +82,7 @@ final class SplitSpecial extends SpecialOrder {
           var3_int = ((VerticalScrollPane) (Object) stackIn_7_0).handleVerticalScrollInput(stackIn_7_1, stackIn_7_2, stackIn_7_3, stackIn_8_4, param2, true) ? 1 : 0;
           var4 = rba.field_a.field_wb.children;
           var5 = null;
-          if (um.field_c == 2) {
+          if (PasswordEmailWarningState.field_c == 2) {
             ov.field_d.field_u = true;
             FullscreenFocusCanvas.field_d.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{StandardContentDialog.field_gb}, FoodBasketWidgetState.field_c);
             rba.field_a.field_xb.field_wb.field_Z = null;
@@ -206,7 +206,7 @@ final class SplitSpecial extends SpecialOrder {
               stackIn_91_0 = rba.field_a.field_yb;
             }
             if (((UiComponent) (stackIn_91_0)).field_R != 0) {
-              RefreshingSpecial.field_p = new oa(rba.field_a.field_yb.field_D, rba.field_a.field_yb.field_M, rba.field_a.field_yb.field_sb, rba.field_a.field_yb.field_p, vc.field_f, PendingFoodItemCount.field_i, qs.field_m, qs.field_m);
+              RefreshingSpecial.field_p = new oa(rba.field_a.field_yb.field_D, rba.field_a.field_yb.field_M, rba.field_a.field_yb.field_sb, rba.field_a.field_yb.field_p, GameStartedAndIgnoreListState.field_f, PendingFoodItemCount.field_i, qs.field_m, qs.field_m);
               GzipDecompressor.field_f = 1;
             }
             decompiledFrameRemainder0 = false;
@@ -214,7 +214,7 @@ final class SplitSpecial extends SpecialOrder {
           else {
             FullscreenFocusCanvas.field_d.field_Z = QuickChatMenuRoot.field_b;
             ov.field_d.field_u = false;
-            if (um.field_c == 1) {
+            if (PasswordEmailWarningState.field_c == 1) {
               rba.field_a.field_xb.field_wb.field_Z = DamagePopupAnimation.field_m;
               if (var19 != 0) {
                 rba.field_a.field_xb.field_wb.field_Z = LobbyPlayerEntry.field_Ab;

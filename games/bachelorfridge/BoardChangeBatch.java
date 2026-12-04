@@ -202,13 +202,13 @@ final class BoardChangeBatch extends BattleUpdate {
     final static void b(int param0) {
         if (param0 == -1) {
           if (MoveOrder.field_k) {
-            OhNoAnimation.g(param0 - 25);
+            OhNoAnimation.closeQuickChatMenu(param0 - 25);
           }
           return;
         }
         field_l = (AudioOutput) null;
         if (MoveOrder.field_k) {
-          OhNoAnimation.g(param0 - 25);
+          OhNoAnimation.closeQuickChatMenu(param0 - 25);
         }
     }
 

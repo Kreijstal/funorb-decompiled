@@ -137,7 +137,7 @@ final class HighlightedFoodIcons {
               DisableSpecial.field_r.field_T = false;
             }
             if (DisableSpecial.field_r.field_T) {
-              var1 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var3, AlternateUsernameCredentials.field_k}, nl.field_a);
+              var1 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var3, AlternateUsernameCredentials.field_k}, PrivateMessagePreviewExplanation.field_a);
             }
           }
           stackIn_100_0 = var1;

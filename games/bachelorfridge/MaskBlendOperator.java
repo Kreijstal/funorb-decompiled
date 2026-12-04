@@ -40,7 +40,7 @@ final class MaskBlendOperator extends TextureOperator {
           if (DirectionalCreatureParticleBurst.field_j == 11) {
             FridgeFontState.b(false);
           }
-          nl.showClientProgressOverlay(BacteriumVerticalSlideAnimation.field_q, MassPoisonSpecial.field_p, QuickChatPhraseArchive.field_b, -36);
+          PrivateMessagePreviewExplanation.showClientProgressOverlay(BacteriumVerticalSlideAnimation.field_q, MassPoisonSpecial.field_p, QuickChatPhraseArchive.field_b, -36);
           if (param1 > -122) {
             field_k = (int[]) null;
           }
@@ -185,7 +185,7 @@ final class MaskBlendOperator extends TextureOperator {
             return stackIn_4_0;
           }
           if (var2_int > 255) {
-            stackIn_7_0 = rm.field_c;
+            stackIn_7_0 = ConfirmEmailLabelState.field_c;
             return stackIn_7_0;
           }
           var3 = RemoveDefeatedCreatureEffect.splitOnCharacter(-1, '.', param1);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pja {
+final class BattleVictoryWarningAndAssets {
     static String field_c;
     static Sprite[] field_b;
     static int[] field_g;
@@ -31,7 +31,7 @@ final class pja {
     final static void a(byte param0, boolean param1) {
         DirectionalCreatureSpriteReveal.field_m.drawAllLayers(0, 0, 20077);
         if (param0 < 49) {
-          pja.a((byte) 94, true);
+          BattleVictoryWarningAndAssets.a((byte) 94, true);
         }
     }
 

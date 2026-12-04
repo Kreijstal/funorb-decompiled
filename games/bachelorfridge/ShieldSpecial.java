@@ -19,7 +19,7 @@ final class ShieldSpecial extends SpecialOrder {
           return;
         }
         if (ChangeAllCreaturesHealthEffect.d((byte) 119)) {
-          ua.field_b = false;
+          EmailLoginLabelState.field_b = false;
           AccountRequestState.field_a = false;
           return;
         }

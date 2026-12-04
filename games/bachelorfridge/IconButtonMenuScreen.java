@@ -96,7 +96,7 @@ abstract class IconButtonMenuScreen extends GameMenuScreen {
             }
             var21 = param3.field_g;
             var22 = 40 + (param6 + var18);
-            var23 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{String.valueOf(var19)}, qea.field_a);
+            var23 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{String.valueOf(var19)}, DamageAmountLabelState.field_a);
             var24 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{CreatureStatusEffectEntry.field_g[var20]}, ModalDialog.field_D);
             var25 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{Integer.toString(var21 - 1)}, ona.field_xb);
             CreatureActor.field_h.drawText(var23, param4 + 20, var22, 0, -1);

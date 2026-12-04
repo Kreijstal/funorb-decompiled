@@ -93,7 +93,7 @@ final class BattleCreature extends CreatureProfile {
           return;
         }
         try {
-          GameChatAndStarterMenuState.field_l = new BoardMessagePanel(var1[0], var1[1], kda.getCurrentTutorialInstruction(97));
+          GameChatAndStarterMenuState.field_l = new BoardMessagePanel(var1[0], var1[1], RetryMessageAndSearchFilterState.getCurrentTutorialInstruction(97));
           ImageProducerRasterBuffer.field_h = new BoardMessagePanel(320, 400, MatchResultCreatureEntry.field_h[CreatureType.field_n].field_j);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "aga.GA(" + param0 + ')');

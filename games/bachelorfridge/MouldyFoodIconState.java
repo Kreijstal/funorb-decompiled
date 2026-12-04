@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class MouldyFoodIconState extends kda {
+final class MouldyFoodIconState extends RetryMessageAndSearchFilterState {
     static String[] field_e;
     static Sprite[] field_c;
     static String field_d;

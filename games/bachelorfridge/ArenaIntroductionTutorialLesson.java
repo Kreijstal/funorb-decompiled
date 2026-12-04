@@ -43,7 +43,7 @@ final class ArenaIntroductionTutorialLesson extends TutorialLesson {
           if (this.field_e == 1) {
             MartyrAnimation.field_x = true;
           }
-          if (um.a(true) &&
+          if (PasswordEmailWarningState.a(true) &&
             this.isLessonComplete((byte) 95)) {
             ShieldSpecial.b(23621);
           }

@@ -74,7 +74,7 @@ class MoveDefinition {
         return this.name;
     }
 
-    final static void a(String[] args, int param1, int param2, String param3) {
+    final static void applyAccountDetailsValidationReply(String[] args, int param1, int param2, String param3) {
         String[] var4 = null;
         int var5 = 0;
         int stackIn_9_0 = 0;

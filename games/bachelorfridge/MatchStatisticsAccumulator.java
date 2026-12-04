@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class paa {
+final class MatchStatisticsAccumulator {
     int[] field_w;
     int[] field_b;
     int[] field_k;
@@ -44,14 +44,14 @@ final class paa {
         }
     }
 
-    final PlayerMatchStats a(byte param0, int param1) {
+    final PlayerMatchStats createPlayerMatchStats(byte param0, int param1) {
         int var4 = BachelorFridge.field_y;
         int var3 = 0;
         int var3Lifetime1;
         if (1 == this.field_z.field_o) {
           var3 = this.field_w[param1];
           if (param0 != 9) {
-            paa.releaseStatics(-63);
+            MatchStatisticsAccumulator.releaseStatics(-63);
             return new PlayerMatchStats(this.field_f[param1], this.field_b[param1], this.field_F[param1], this.field_i[param1], this.field_l[param1], this.field_v[param1], this.field_E[param1], this.field_e[param1], this.field_p[param1], this.field_I[param1], this.field_D[param1], this.field_B[param1], this.field_k[param1], this.field_c[param1], this.field_o[param1], this.field_g[param1], this.field_q[param1], var3);
           }
           return new PlayerMatchStats(this.field_f[param1], this.field_b[param1], this.field_F[param1], this.field_i[param1], this.field_l[param1], this.field_v[param1], this.field_E[param1], this.field_e[param1], this.field_p[param1], this.field_I[param1], this.field_D[param1], this.field_B[param1], this.field_k[param1], this.field_c[param1], this.field_o[param1], this.field_g[param1], this.field_q[param1], var3);
@@ -59,7 +59,7 @@ final class paa {
         if (2 != this.field_z.field_o) {
           if (this.field_z.field_o != 3) {
             if (param0 != 9) {
-              paa.releaseStatics(-63);
+              MatchStatisticsAccumulator.releaseStatics(-63);
               return new PlayerMatchStats(this.field_f[param1], this.field_b[param1], this.field_F[param1], this.field_i[param1], this.field_l[param1], this.field_v[param1], this.field_E[param1], this.field_e[param1], this.field_p[param1], this.field_I[param1], this.field_D[param1], this.field_B[param1], this.field_k[param1], this.field_c[param1], this.field_o[param1], this.field_g[param1], this.field_q[param1], var3);
             }
             return new PlayerMatchStats(this.field_f[param1], this.field_b[param1], this.field_F[param1], this.field_i[param1], this.field_l[param1], this.field_v[param1], this.field_E[param1], this.field_e[param1], this.field_p[param1], this.field_I[param1], this.field_D[param1], this.field_B[param1], this.field_k[param1], this.field_c[param1], this.field_o[param1], this.field_g[param1], this.field_q[param1], var3);
@@ -68,24 +68,24 @@ final class paa {
           if (param0 == 9) {
             return new PlayerMatchStats(this.field_f[param1], this.field_b[param1], this.field_F[param1], this.field_i[param1], this.field_l[param1], this.field_v[param1], this.field_E[param1], this.field_e[param1], this.field_p[param1], this.field_I[param1], this.field_D[param1], this.field_B[param1], this.field_k[param1], this.field_c[param1], this.field_o[param1], this.field_g[param1], this.field_q[param1], var3);
           }
-          paa.releaseStatics(-63);
+          MatchStatisticsAccumulator.releaseStatics(-63);
           return new PlayerMatchStats(this.field_f[param1], this.field_b[param1], this.field_F[param1], this.field_i[param1], this.field_l[param1], this.field_v[param1], this.field_E[param1], this.field_e[param1], this.field_p[param1], this.field_I[param1], this.field_D[param1], this.field_B[param1], this.field_k[param1], this.field_c[param1], this.field_o[param1], this.field_g[param1], this.field_q[param1], var3);
         }
         var3Lifetime1 = this.field_A[param1];
         if (param0 == 9) {
           return new PlayerMatchStats(this.field_f[param1], this.field_b[param1], this.field_F[param1], this.field_i[param1], this.field_l[param1], this.field_v[param1], this.field_E[param1], this.field_e[param1], this.field_p[param1], this.field_I[param1], this.field_D[param1], this.field_B[param1], this.field_k[param1], this.field_c[param1], this.field_o[param1], this.field_g[param1], this.field_q[param1], var3Lifetime1);
         }
-        paa.releaseStatics(-63);
+        MatchStatisticsAccumulator.releaseStatics(-63);
         return new PlayerMatchStats(this.field_f[param1], this.field_b[param1], this.field_F[param1], this.field_i[param1], this.field_l[param1], this.field_v[param1], this.field_E[param1], this.field_e[param1], this.field_p[param1], this.field_I[param1], this.field_D[param1], this.field_B[param1], this.field_k[param1], this.field_c[param1], this.field_o[param1], this.field_g[param1], this.field_q[param1], var3Lifetime1);
     }
 
-    final static boolean a(int param0) {
+    final static boolean scheduleSessionReconnect(int param0) {
         CreatureSpriteRenderer.field_f = true;
         StandardContentDialog.field_hb = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) + (long)param0;
         return DirectionalCreatureParticleBurst.field_j == 11 ? true : false;
     }
 
-    paa(BattleState param0) {
+    MatchStatisticsAccumulator(BattleState param0) {
         int var2_int = 0;
         try {
           this.field_z = param0;

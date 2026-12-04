@@ -38,14 +38,14 @@ final class FullHealAnimation extends EventAnimation {
         }
     }
 
-    private final void e(byte param0) {
+    private final void applyFullHealEffects(byte param0) {
         DamageEffect var3_ref = null;
         CreatureActor var7 = null;
         Object var3 = null;
         int var5 = BachelorFridge.field_y;
         BattleCreature var6 = this.field_z.creature.resolveCreature(96, this.screen.field_h);
         if (param0 >= -78) {
-          this.e((byte) 27);
+          this.applyFullHealEffects((byte) 27);
         }
         if (!var6.isDown(-83)) {
           var3_ref = (DamageEffect) (this.field_z.effects.beginForward((byte) 90));
@@ -156,7 +156,7 @@ final class FullHealAnimation extends EventAnimation {
             return false;
           }
           MartyrAnimation.playIndexedSoundEffect(22, (byte) 126);
-          this.e((byte) -90);
+          this.applyFullHealEffects((byte) -90);
           return false;
         }
         this.d(-63);

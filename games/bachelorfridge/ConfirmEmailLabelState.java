@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rm {
+final class ConfirmEmailLabelState {
     static EmailValidationError field_c;
     static String field_b;
     static int field_a;
@@ -12,7 +12,7 @@ final class rm {
             field_a = -26;
           }
           IntrusiveDeque.field_d.addLast(param2, true);
-          RageAnimation.a(param0, param2, (byte) -48);
+          RageAnimation.writeQueuedResultSubmission(param0, param2, (byte) -48);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "rm.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -22,7 +22,7 @@ final class rm {
         field_b = null;
         field_c = null;
         if (param0 >= -93) {
-          rm.releaseStatics(-6);
+          ConfirmEmailLabelState.releaseStatics(-6);
         }
     }
 

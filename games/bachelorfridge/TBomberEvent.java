@@ -99,7 +99,7 @@ final class TBomberEvent extends SpecialEvent {
           if (GameOptionValueList.field_c == null) {
             var2 = 3;
           } else {
-            nl.attachCanvasInputListeners(GameOptionValueList.field_c, (byte) 92);
+            PrivateMessagePreviewExplanation.attachCanvasInputListeners(GameOptionValueList.field_c, (byte) 92);
             var2 = 2;
           }
         }

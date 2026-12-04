@@ -101,7 +101,7 @@ final class VoronoiNoiseOperator extends TextureOperator {
           var6 = var5 + 1;
           for (var14 = 0; AccountRequestField.field_d > var14; var14++) {
             TBomberAnimation.field_v = 2147483647;
-            um.field_a = 2147483647;
+            PasswordEmailWarningState.field_a = 2147483647;
             GasCloudAnimation.field_C = 2147483647;
             iia.field_p = 2147483647;
             var15 = 2048 + this.field_u * MaskBlendOperator.field_k[var14];
@@ -195,21 +195,21 @@ final class VoronoiNoiseOperator extends TextureOperator {
                 }
                 if (var11 >= iia.field_p) {
                   if (TBomberAnimation.field_v > var11) {
-                    um.field_a = GasCloudAnimation.field_C;
+                    PasswordEmailWarningState.field_a = GasCloudAnimation.field_C;
                     GasCloudAnimation.field_C = TBomberAnimation.field_v;
                     TBomberAnimation.field_v = var11;
                   } else {
                     if (var11 < GasCloudAnimation.field_C) {
-                      um.field_a = GasCloudAnimation.field_C;
+                      PasswordEmailWarningState.field_a = GasCloudAnimation.field_C;
                       GasCloudAnimation.field_C = var11;
                     } else {
-                      if (var11 < um.field_a) {
-                        um.field_a = var11;
+                      if (var11 < PasswordEmailWarningState.field_a) {
+                        PasswordEmailWarningState.field_a = var11;
                       }
                     }
                   }
                 } else {
-                  um.field_a = GasCloudAnimation.field_C;
+                  PasswordEmailWarningState.field_a = GasCloudAnimation.field_C;
                   GasCloudAnimation.field_C = TBomberAnimation.field_v;
                   TBomberAnimation.field_v = iia.field_p;
                   iia.field_p = var11;
@@ -223,7 +223,7 @@ final class VoronoiNoiseOperator extends TextureOperator {
                   var3[var14] = GasCloudAnimation.field_C;
                 } else {
                   if (var18Lifetime1 == 4) {
-                    var3[var14] = um.field_a;
+                    var3[var14] = PasswordEmailWarningState.field_a;
                   } else {
                     if (2 == var18Lifetime1) {
                       var3[var14] = -iia.field_p + TBomberAnimation.field_v;

@@ -64,7 +64,7 @@ final class uha extends UiComponent {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = qi.a(param0, (byte) 90);
+          var2 = CreatureReferenceAndRemovalState.readPackedCreatureReference(param0, (byte) 90);
           if (param1 != -7) {
             uha.releaseStatics((byte) 6);
           }

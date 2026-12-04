@@ -168,7 +168,7 @@ final class ShuffleAnimation extends EventAnimation {
             EffectBatch.field_n == null) {
             if (!sea.field_j) {
               var6 = NetworkGameClient.field_u;
-              var7 = or.field_j;
+              var7 = LobbyMessageActionState.field_j;
               var6.field_a.addTextAction(var7, true, 14);
             }
             var8 = NetworkGameClient.field_u;

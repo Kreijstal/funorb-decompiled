@@ -108,7 +108,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                   this.field_q.readFully(this.field_d.position, (byte) 108, this.field_d.payload, var5);
                   if (0 != this.field_m) {
                     for (var6 = 0; var6 < var5; var6++) {
-                      this.field_d.payload[var6 + this.field_d.position] = (byte)lt.bitwiseXor((int) this.field_d.payload[var6 + this.field_d.position], (int) this.field_m);
+                      this.field_d.payload[var6 + this.field_d.position] = (byte)ClanLabelAndArtworkState.bitwiseXor((int) this.field_d.payload[var6 + this.field_d.position], (int) this.field_m);
                     }
                   }
                   this.field_d.position = this.field_d.position + var5;
@@ -182,7 +182,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                   this.field_q.readFully(this.field_h.field_v.position, (byte) 106, this.field_h.field_v.payload, var6);
                   if (this.field_m != 0) {
                     for (var7 = 0; var6 > var7; var7++) {
-                      this.field_h.field_v.payload[var7 + this.field_h.field_v.position] = (byte)lt.bitwiseXor((int) this.field_h.field_v.payload[var7 + this.field_h.field_v.position], (int) this.field_m);
+                      this.field_h.field_v.payload[var7 + this.field_h.field_v.position] = (byte)ClanLabelAndArtworkState.bitwiseXor((int) this.field_h.field_v.payload[var7 + this.field_h.field_v.position], (int) this.field_m);
                     }
                   }
                   this.field_h.field_v.position = this.field_h.field_v.position + var6;

@@ -23,7 +23,7 @@ final class TileEffectAnimation extends AnimationNode {
         }
         int fieldTemp$0 = this.field_m + 1;
         this.field_m = this.field_m + 1;
-        if (fieldTemp$0 < this.d(-18093)) {
+        if (fieldTemp$0 < this.getTileEffectLayer(-18093)) {
           return false;
         }
         this.e(1);
@@ -109,7 +109,7 @@ final class TileEffectAnimation extends AnimationNode {
         this.field_l = (TileEffect) null;
     }
 
-    private final int d(int param0) {
+    private final int getTileEffectLayer(int param0) {
         if (param0 != -18093) {
           return -20;
         }
@@ -124,7 +124,7 @@ final class TileEffectAnimation extends AnimationNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void fillClippedBorderedRectangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         RuntimeException decompiledCaughtException = null;
         int var8_int = 0;
         RuntimeException var8 = null;

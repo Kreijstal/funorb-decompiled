@@ -25,7 +25,7 @@ final class PizzaPartyAnimation extends EventAnimation {
         if (25 != this.field_l) {
           return false;
         }
-        this.c(false);
+        this.drawPizzaPartyTileHighlights(false);
         return false;
     }
 
@@ -49,7 +49,7 @@ final class PizzaPartyAnimation extends EventAnimation {
         field_v = null;
     }
 
-    private final void c(boolean param0) {
+    private final void drawPizzaPartyTileHighlights(boolean param0) {
         int var2 = 0;
         IntPoint var3 = null;
         BoardTileDropAnimation var4 = null;

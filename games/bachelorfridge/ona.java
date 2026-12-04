@@ -37,7 +37,7 @@ final class ona extends UiComponent {
             return stackIn_4_0;
           }
           if (var2_int > 64) {
-            stackIn_7_0 = rm.field_c;
+            stackIn_7_0 = ConfirmEmailLabelState.field_c;
             return stackIn_7_0;
           }
           if (param0.charAt(0) == 34) {

@@ -221,7 +221,7 @@ final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
         SoftwareRasterizer.fillRoundedRectangleAlpha(this.field_g + 40, this.field_f + 20, this.field_d - 110, this.field_c - 30, 20, 65793, 64);
         this.field_h.field_v.drawCreature(false, false, 2048, 2048, param0, -28, 256, 230, 150);
         if (this.field_j) {
-          ColorizeOperator.a(1, 14, 300, 16777215, this.field_f + 10, 300, 65793, true, qi.field_a, 0, this.field_g + 54);
+          ColorizeOperator.a(1, 14, 300, 16777215, this.field_f + 10, 300, 65793, true, CreatureReferenceAndRemovalState.field_a, 0, this.field_g + 54);
           BacteriumVerticalStepAnimation.drawCenteredShadowedCaption(284, (byte) -56, 310, 16777215, FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{this.field_h.field_g.field_o.field_h}, MultiplayerAccessMessages.field_o), 65793);
           EventAnimation.field_r.draw(244, 330);
           BacteriumVerticalStepAnimation.drawCenteredShadowedCaption(356, (byte) -111, 298, !this.field_j ? 8421504 : 16777215, OneSpecial.field_s, 65793);

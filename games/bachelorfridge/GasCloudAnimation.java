@@ -673,7 +673,7 @@ final class GasCloudAnimation extends EventAnimation {
             }
             if (var13.field_xb.field_T) {
               if (1 == var13.field_Kb) {
-                var35 = lt.field_c;
+                var35 = ClanLabelAndArtworkState.field_c;
               } else {
                 var35 = QuickChatCategoryArchive.field_d[var13.field_Kb];
               }
@@ -681,9 +681,9 @@ final class GasCloudAnimation extends EventAnimation {
             }
             if (var13.field_fc.field_T) {
               if (var13.field_dc) {
-                stackIn_154_0 = tw.field_d;
+                stackIn_154_0 = RatedGameAndSuddenDeathLabels.field_d;
               } else {
-                stackIn_154_0 = uf.field_a;
+                stackIn_154_0 = UnratedGameLabelState.field_a;
               }
               MusicPatchPcmStream.field_m = stackIn_154_0;
             }

@@ -657,11 +657,11 @@ final class BattleScreen extends BattleScreenBase {
         if (this.field_h.field_J > this.field_h.field_A) {
           var2Lifetime1 = CreatureActor.field_h.stringWidth(ClampOperator.field_o[this.field_h.field_o - 1]);
         } else {
-          var2Lifetime1 = Math.max(CreatureActor.field_h.stringWidth(ClampOperator.field_o[this.field_h.field_o - 1]), CreatureActor.field_h.stringWidth(tw.field_b));
+          var2Lifetime1 = Math.max(CreatureActor.field_h.stringWidth(ClampOperator.field_o[this.field_h.field_o - 1]), CreatureActor.field_h.stringWidth(RatedGameAndSuddenDeathLabels.field_b));
         }
         SoftwareRasterizer.fillRoundedRectangleAlpha(635 + (-var2Lifetime1 - 10), -ScavengerAnimation.field_w.field_p + SoundCache.field_a.field_rb - 26, var2Lifetime1 + 20, 32, 7, 65793, 128);
         if (this.field_h.field_J <= this.field_h.field_A) {
-          CreatureActor.field_h.drawRightAligned(tw.field_b, 630, SoundCache.field_a.field_rb - ScavengerAnimation.field_w.field_p - 12, 0, -1);
+          CreatureActor.field_h.drawRightAligned(RatedGameAndSuddenDeathLabels.field_b, 630, SoundCache.field_a.field_rb - ScavengerAnimation.field_w.field_p - 12, 0, -1);
         } else {
           CreatureActor.field_h.drawRightAligned(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{Integer.toString((this.field_h.field_A - 1) / 2 + 1), Integer.toString(this.field_h.field_J / 2)}, FishRainSpecial.field_q), 630, -12 + SoundCache.field_a.field_rb - ScavengerAnimation.field_w.field_p, 0, -1);
         }
@@ -1385,7 +1385,7 @@ final class BattleScreen extends BattleScreenBase {
               var8_ref_ek = new DamagePopupAnimation(this, param0, -30);
               this.field_j.addLast(var8_ref_ek, true);
             } else {
-              var7 = new oia(this, param0.field_s.tileX, param0.field_s.tileY);
+              var7 = new GameFullNoticeState(this, param0.field_s.tileX, param0.field_s.tileY);
               var8_ref_ek = new DamagePopupAnimation(this, param0, 75);
               this.field_j.addLast(var8_ref_ek, param2);
             }
@@ -1816,7 +1816,7 @@ final class BattleScreen extends BattleScreenBase {
           return;
         }
         if (this.field_n != param1) {
-          var4 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{this.field_h.field_y[param1], Integer.toString(param2)}, pja.field_c);
+          var4 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{this.field_h.field_y[param1], Integer.toString(param2)}, BattleVictoryWarningAndAssets.field_c);
           this.queueTextNotice(16711680, var4, -22468);
         } else {
           var4 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{Integer.toString(param2)}, ByteStorage.field_g);

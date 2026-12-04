@@ -25,7 +25,7 @@ final class MagnifierHoverSpriteState {
         }
     }
 
-    final static BattleUpdate a(int param0, PacketBuffer param1) {
+    final static BattleUpdate decodeEffectBatch(int param0, PacketBuffer param1) {
         RuntimeException var2 = null;
         EffectBatch stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

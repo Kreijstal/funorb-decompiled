@@ -33,7 +33,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
     }
 
     FridgeControlsTutorialLesson() {
-        super(false, new String[]{PasswordValidator.field_h, WeaveOperator.field_n, WeaveOperator.field_m, WidgetTheme.field_g, paa.field_h, TeleportSpecial.field_p}, BoardChange.field_h);
+        super(false, new String[]{PasswordValidator.field_h, WeaveOperator.field_n, WeaveOperator.field_m, WidgetTheme.field_g, MatchStatisticsAccumulator.field_h, TeleportSpecial.field_p}, BoardChange.field_h);
         this.field_c = new int[][]{new int[]{180, 20}, new int[]{110, 190}, new int[]{70, 30}, new int[]{190, 310}, new int[]{30, 90}, new int[]{160, 350}, new int[]{200, 190}};
     }
 
@@ -122,8 +122,8 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
           var3_int = ((VerticalScrollPane) (Object) stackIn_3_0).handleVerticalScrollInput(stackIn_3_1, stackIn_3_2, stackIn_3_3, stackIn_4_4, param0, true) ? 1 : 0;
           var4 = RageAnimation.field_w.field_wb.children;
           var5 = -98 / ((-4 - param2) / 42);
-          if (2 != um.field_c &&
-            um.field_c != 1) {
+          if (2 != PasswordEmailWarningState.field_c &&
+            PasswordEmailWarningState.field_c != 1) {
             RageAnimation.field_w.field_u = false;
             RageAnimation.field_w.field_xb.field_wb.field_Z = LobbyPlayerEntry.field_Ab;
             MouseInputHandler.a((byte) -126, RageAnimation.field_w.field_wb);

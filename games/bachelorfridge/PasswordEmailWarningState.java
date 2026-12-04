@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class um {
+final class PasswordEmailWarningState {
     static int field_a;
     static int field_c;
     static String field_b;
@@ -17,9 +17,9 @@ final class um {
     final static boolean a(boolean param0) {
         if (!param0) {
           field_b = (String) null;
-          return !ua.field_b ? true : false;
+          return !EmailLoginLabelState.field_b ? true : false;
         }
-        return !ua.field_b ? true : false;
+        return !EmailLoginLabelState.field_b ? true : false;
     }
 
     static {

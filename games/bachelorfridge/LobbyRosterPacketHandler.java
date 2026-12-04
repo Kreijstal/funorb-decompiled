@@ -352,7 +352,7 @@ final class LobbyRosterPacketHandler extends pu {
                     return;
                   }
                   SpiltMilkEvent.reportClientError(1, "L1: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -106), (Throwable) null);
-                  vc.a((byte) -78);
+                  GameStartedAndIgnoreListState.a((byte) -78);
                   return;
                 }
                 var3_longLifetime2 = ((PacketBuffer) ((Object) var1)).readLong(param0 - 103);

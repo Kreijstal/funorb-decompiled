@@ -227,8 +227,8 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
           if (param0 != 1) {
             ArrayWidgetContainer.releaseStatics(61);
           }
-          if (null != uf.field_c) {
-            if (uf.field_c.isMidiReady(28607)) {
+          if (null != UnratedGameLabelState.field_c) {
+            if (UnratedGameLabelState.field_c.isMidiReady(28607)) {
               return;
             }
             NoisePermutationCacheEntry.field_o = null;

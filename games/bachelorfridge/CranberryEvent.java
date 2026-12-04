@@ -74,7 +74,7 @@ final class CranberryEvent extends SpecialEvent {
             }
             this.effects.addLast(TBomberAnimation.decodeBattleEffect((byte) 102, param0), true);
           }
-          this.field_q = qi.a(param0, (byte) 75);
+          this.field_q = CreatureReferenceAndRemovalState.readPackedCreatureReference(param0, (byte) 75);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "rb.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }

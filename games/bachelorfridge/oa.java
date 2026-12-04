@@ -121,7 +121,7 @@ final class oa extends UiComponent {
             this.field_Ab.length() > 0) {
             SleepSpecial.resizeBuilderWithPadding(this.field_Ab, 4, this.field_Ab.length() - 1, ' ');
           }
-          if (ok.a((CharSequence) ((Object) this.field_Ab), DefeatedCreatureEntry.field_j, (byte) -19)) {
+          if (ok.canAppendDisplayNameCharacter((CharSequence) ((Object) this.field_Ab), DefeatedCreatureEntry.field_j, (byte) -19)) {
             discarded$0 = this.field_Ab.append(DefeatedCreatureEntry.field_j);
           } else {
             if (this.field_Ab.length() == 0 &&
@@ -167,7 +167,7 @@ final class oa extends UiComponent {
         param1 = EncodedUsernameCredentials.a(param8, param11, param1, param3, param2, param6, (byte) 92);
         ArenaBoardLayout.a(param7, param5, param0, param9, param2, 1, param4, param13, param10, param1);
         MatchResultCreatureEntry.a(param5, param10, (byte) -88);
-        rh.a(param5, 67, param1, param8);
+        CreatureReadyMessageState.updateBottomChatPanel(param5, 67, param1, param8);
         if (!param12) {
           return;
         }

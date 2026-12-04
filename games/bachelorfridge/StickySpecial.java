@@ -19,9 +19,9 @@ final class StickySpecial extends SpecialOrder {
           FridgeInterface.field_a = new PcmStreamMixer();
           SauceOfFlameSpecial.field_p = 1000 * param2 / param0;
           CreatureFeedingTutorialLesson.field_m.setRootStream(FridgeInterface.field_a);
-          uf.field_c = param7;
-          uf.field_c.setMasterVolume(23679, DelayedGamePacket.field_k);
-          BoardChangeBatch.field_l.setRootStream(uf.field_c);
+          UnratedGameLabelState.field_c = param7;
+          UnratedGameLabelState.field_c.setMasterVolume(23679, DelayedGamePacket.field_k);
+          BoardChangeBatch.field_l.setRootStream(UnratedGameLabelState.field_c);
           if (param5 != 19299) {
             field_p = true;
           }

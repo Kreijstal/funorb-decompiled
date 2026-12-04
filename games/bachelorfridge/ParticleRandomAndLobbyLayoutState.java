@@ -87,7 +87,7 @@ final class ParticleRandomAndLobbyLayoutState {
               }
               return false;
             }
-            if (ChatVisibilityState.isAvailableChatContact(StripeOperator.field_l, we.field_b, 83)) {
+            if (ChatVisibilityState.isAvailableChatContact(StripeOperator.field_l, PitHazardTutorialState.field_b, 83)) {
               if (EmailFormatValidator.field_h != 2 &&
                 var3 != 0) {
                 return false;
@@ -119,7 +119,7 @@ final class ParticleRandomAndLobbyLayoutState {
         if (11 == TileSpriteParticleAnimation.field_k &&
           PasswordValidator.field_g) {
           if (EmailFormatValidator.field_h == 2 &&
-            !ChatVisibilityState.isAvailableChatContact(StripeOperator.field_l, we.field_b, 83)) {
+            !ChatVisibilityState.isAvailableChatContact(StripeOperator.field_l, PitHazardTutorialState.field_b, 83)) {
             return false;
           }
           if (EmailFormatValidator.field_h != 2 &&

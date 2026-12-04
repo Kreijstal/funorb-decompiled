@@ -18,7 +18,7 @@ final class SuperSpeedAllAnimation extends EventAnimation {
         field_w = null;
     }
 
-    private final void d(int param0) {
+    private final void applySuperSpeedAllEffects(int param0) {
         CreatureActor var4 = null;
         int var5 = BachelorFridge.field_y;
         BattleCreature var6 = this.field_v.creature.resolveCreature(99, this.screen.field_h);
@@ -53,7 +53,7 @@ final class SuperSpeedAllAnimation extends EventAnimation {
             this.field_l = this.field_l - 1;
             if (0 <= fieldTemp$0) {
               if (this.field_l == 75) {
-                this.d(24831);
+                this.applySuperSpeedAllEffects(24831);
                 return false;
               }
               return false;
@@ -69,7 +69,7 @@ final class SuperSpeedAllAnimation extends EventAnimation {
           if (this.field_l != 75) {
             return false;
           }
-          this.d(24831);
+          this.applySuperSpeedAllEffects(24831);
           return false;
         }
         this.f(-6020);

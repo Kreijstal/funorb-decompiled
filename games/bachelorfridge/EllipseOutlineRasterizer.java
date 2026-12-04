@@ -8,41 +8,41 @@ final class EllipseOutlineRasterizer extends pu {
         if (param5 != 88) {
           field_l = (HuffmanCodec) null;
           if (param1 < DualLinkNode.field_l) {
-            TileEffectAnimation.a(param0, 127, param4, param7, param1, param3, param2, param6);
+            TileEffectAnimation.fillClippedBorderedRectangle(param0, 127, param4, param7, param1, param3, param2, param6);
             return;
           }
           if (param0 > SnowAnimation.field_x) {
-            TileEffectAnimation.a(param0, 127, param4, param7, param1, param3, param2, param6);
+            TileEffectAnimation.fillClippedBorderedRectangle(param0, 127, param4, param7, param1, param3, param2, param6);
             return;
           }
           if (SpriteTileOperator.field_q > param6) {
-            TileEffectAnimation.a(param0, 127, param4, param7, param1, param3, param2, param6);
+            TileEffectAnimation.fillClippedBorderedRectangle(param0, 127, param4, param7, param1, param3, param2, param6);
             return;
           }
           if (GreenCreatureParticleBurst.field_n >= param4) {
             SuperSpeedEvent.a(param2, param1, param3, param4, -1, param6, param0, param7);
             return;
           }
-          TileEffectAnimation.a(param0, 127, param4, param7, param1, param3, param2, param6);
+          TileEffectAnimation.fillClippedBorderedRectangle(param0, 127, param4, param7, param1, param3, param2, param6);
           return;
         }
         if (param1 < DualLinkNode.field_l) {
-          TileEffectAnimation.a(param0, 127, param4, param7, param1, param3, param2, param6);
+          TileEffectAnimation.fillClippedBorderedRectangle(param0, 127, param4, param7, param1, param3, param2, param6);
           return;
         }
         if (param0 > SnowAnimation.field_x) {
-          TileEffectAnimation.a(param0, 127, param4, param7, param1, param3, param2, param6);
+          TileEffectAnimation.fillClippedBorderedRectangle(param0, 127, param4, param7, param1, param3, param2, param6);
           return;
         }
         if (SpriteTileOperator.field_q > param6) {
-          TileEffectAnimation.a(param0, 127, param4, param7, param1, param3, param2, param6);
+          TileEffectAnimation.fillClippedBorderedRectangle(param0, 127, param4, param7, param1, param3, param2, param6);
           return;
         }
         if (GreenCreatureParticleBurst.field_n >= param4) {
           SuperSpeedEvent.a(param2, param1, param3, param4, -1, param6, param0, param7);
           return;
         }
-        TileEffectAnimation.a(param0, 127, param4, param7, param1, param3, param2, param6);
+        TileEffectAnimation.fillClippedBorderedRectangle(param0, 127, param4, param7, param1, param3, param2, param6);
     }
 
     public static void releaseStatics(int param0) {

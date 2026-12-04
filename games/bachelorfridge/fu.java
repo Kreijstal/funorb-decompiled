@@ -33,7 +33,7 @@ final class fu extends AnimationNode {
           }
           if (param0 != 13042) {
             ResourceArchive var3 = (ResourceArchive) null;
-            fu.a((ResourceArchive) null, false);
+            fu.loadCreaturePartAndUiSprites((ResourceArchive) null, false);
           }
           qs.field_n = 0;
         } catch (RuntimeException runtimeException) {
@@ -41,7 +41,7 @@ final class fu extends AnimationNode {
         }
     }
 
-    private final void e(byte param0) {
+    private final void checkCameraPanCompletionGuard(byte param0) {
         if (param0 != -77) {
           fu.clearChatHistory(83);
         }
@@ -56,13 +56,13 @@ final class fu extends AnimationNode {
         int fieldTemp$0 = this.field_o + 1;
         this.field_o = this.field_o + 1;
         if (25.0 < (double)fieldTemp$0) {
-          this.e((byte) -77);
+          this.checkCameraPanCompletionGuard((byte) -77);
           return true;
         }
         return false;
     }
 
-    final static void a(ResourceArchive param0, boolean param1) {
+    final static void loadCreaturePartAndUiSprites(ResourceArchive param0, boolean param1) {
         Sprite[] dupTemp$0 = null;
         Sprite[] dupTemp$1 = null;
         Sprite[] dupTemp$2 = null;
@@ -94,9 +94,9 @@ final class fu extends AnimationNode {
           TeleportSpecial.a(0, qs.field_l[0]);
           wo.field_k[0] = SocketArchiveNetworkClient.a(ns.field_m, false);
           dupTemp$2 = FridgeCreature.loadCreaturePartSprites(param0, 4, "right_eye");
-          pja.field_d = dupTemp$2;
+          BattleVictoryWarningAndAssets.field_d = dupTemp$2;
           qs.field_l[2] = dupTemp$2;
-          wo.field_k[2] = SocketArchiveNetworkClient.a(pja.field_d, false);
+          wo.field_k[2] = SocketArchiveNetworkClient.a(BattleVictoryWarningAndAssets.field_d, false);
           dupTemp$3 = FridgeCreature.loadCreaturePartSprites(param0, 4, "head");
           DualLinkNode.field_k = dupTemp$3;
           qs.field_l[8] = dupTemp$3;
@@ -125,9 +125,9 @@ final class fu extends AnimationNode {
           TeleportSpecial.a(0, qs.field_l[7]);
           wo.field_k[7] = SocketArchiveNetworkClient.a(MembershipAccentColorState.field_m, param1);
           dupTemp$9 = FridgeCreature.loadCreaturePartSprites(param0, 4, "body");
-          tw.field_c = dupTemp$9;
+          RatedGameAndSuddenDeathLabels.field_c = dupTemp$9;
           qs.field_l[10] = dupTemp$9;
-          wo.field_k[10] = SocketArchiveNetworkClient.a(tw.field_c, false);
+          wo.field_k[10] = SocketArchiveNetworkClient.a(RatedGameAndSuddenDeathLabels.field_c, false);
           dupTemp$10 = FridgeCreature.loadCreaturePartSprites(param0, 4, "right_foot");
           LobbyListAndActionState.field_h = dupTemp$10;
           qs.field_l[6] = dupTemp$10;

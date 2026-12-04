@@ -181,31 +181,31 @@ final class SnowSpecial extends SpecialOrder {
           }
           if (1 != var2) {
             if (var2 == 2) {
-              if (um.field_c == 1) {
-                um.field_c = 2;
+              if (PasswordEmailWarningState.field_c == 1) {
+                PasswordEmailWarningState.field_c = 2;
               }
               return;
             }
             if (var2 == 3) {
-              if (um.field_c == 2) {
-                um.field_c = 1;
+              if (PasswordEmailWarningState.field_c == 2) {
+                PasswordEmailWarningState.field_c = 1;
               }
               return;
             }
             if (var2 != 4) {
               SpiltMilkEvent.reportClientError(1, "F1: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -89), (Throwable) null);
-              vc.a((byte) -122);
+              GameStartedAndIgnoreListState.a((byte) -122);
               return;
             }
-            um.field_c = 1;
+            PasswordEmailWarningState.field_c = 1;
             var3 = var1.readString(52);
             StandardContentDialog.field_gb = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(param0 ^ -16711826);
             FullscreenStatusDialog.unpackChatFilterSettings(param0 ^ -109, var4);
             return;
           }
-          if (wja.field_m == null) {
-            wja.field_m = new DualLinkNodeHashTable(128);
+          if (EquipmentRequirementAndFriendIndexState.field_m == null) {
+            EquipmentRequirementAndFriendIndexState.field_m = new DualLinkNodeHashTable(128);
             SuperSpeedAnimation.field_v = 0;
           }
           var3Lifetime1 = var1.readString(79);
@@ -218,12 +218,12 @@ final class SnowSpecial extends SpecialOrder {
           if (var6Lifetime1 == null) {
             var6Lifetime1 = DisableAnimation.b(-102, var5Lifetime1);
             if (var6Lifetime1 != null) {
-              wja.field_m.put(var6Lifetime1, 91, (long)HomingMissileSpecial.normalizePlayerName(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
+              EquipmentRequirementAndFriendIndexState.field_m.put(var6Lifetime1, 91, (long)HomingMissileSpecial.normalizePlayerName(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             }
           }
           if (var6Lifetime1 == null) {
             var6Lifetime1 = new nea();
-            wja.field_m.put(var6Lifetime1, param0 ^ -54, (long)HomingMissileSpecial.normalizePlayerName(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
+            EquipmentRequirementAndFriendIndexState.field_m.put(var6Lifetime1, param0 ^ -54, (long)HomingMissileSpecial.normalizePlayerName(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             fieldTemp$1 = SuperSpeedAnimation.field_v;
             SuperSpeedAnimation.field_v = SuperSpeedAnimation.field_v + 1;
             var6Lifetime1.field_wb = fieldTemp$1;

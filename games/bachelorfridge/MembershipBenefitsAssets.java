@@ -96,7 +96,7 @@ final class MembershipBenefitsAssets extends pu {
           EventEffect.a(EdgeDetectOperator.field_k, -84, ChangeCreatureStatOrHealthEffect.field_l);
           PointerYAndBoardTileState.configureMembershipPriceBadge(param0, -2400, 40, (byte) -85, MembershipBenefitsPriceSpriteState.field_c, 16744576, 80, 2, LinkTextWidget.field_D, 80, 15);
           ResetAnimation.setMembershipScreenshotFrames(3, PlayerContextMenu.field_l);
-          TBomberSpecial.a((byte) 94, MonotonicClientClock.field_c);
+          TBomberSpecial.setOptionalLoginArtwork((byte) 94, MonotonicClientClock.field_c);
           return true;
         }
         return false;

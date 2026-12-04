@@ -158,7 +158,7 @@ final class BagpipeAnimation extends EventAnimation {
         }
     }
 
-    private final void e(int param0) {
+    private final void applyBagpipeEffects(int param0) {
         CreatureActor var8 = null;
         CreatureActor var9 = null;
         CreatureActor var11 = null;
@@ -204,7 +204,7 @@ final class BagpipeAnimation extends EventAnimation {
         }
         if (25 == this.field_l) {
           MusicPatchPcmStream.playBattleSampleWithGain(192, -1, 5);
-          this.e(0);
+          this.applyBagpipeEffects(0);
           return false;
         }
         return false;

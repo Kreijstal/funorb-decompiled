@@ -154,7 +154,7 @@ final class IndentedTextBuilder {
           if (var6Lifetime1 < 20) {
             var7Lifetime1 = 256 * var6Lifetime1 / 20;
           }
-          lt.field_a.drawWithOpacity(var3 + 15, 10 + var4, var5 * var7Lifetime1 >> 8);
+          ClanLabelAndArtworkState.field_a.drawWithOpacity(var3 + 15, 10 + var4, var5 * var7Lifetime1 >> 8);
         }
     }
 

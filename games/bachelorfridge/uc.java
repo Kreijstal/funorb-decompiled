@@ -14,7 +14,7 @@ final class uc extends BacteriumAnimation {
         }
     }
 
-    final static void d(int param0) {
+    final static void pushRasterState(int param0) {
         SavedRasterState var1 = (SavedRasterState) (CreatureEvent.field_m.removeLast((byte) -124));
         if (var1 == null) {
           var1 = new SavedRasterState();

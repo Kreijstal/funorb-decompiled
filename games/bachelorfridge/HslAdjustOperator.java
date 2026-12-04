@@ -41,7 +41,7 @@ final class HslAdjustOperator extends TextureOperator {
           }
         } else {
           if (1 == param2) {
-            nha.drawClippedSinglePixelRectangleBorder(param6, param4, param3, true, param5, param0);
+            MenuAndFriendRemovalState.drawClippedSinglePixelRectangleBorder(param6, param4, param3, true, param5, param0);
           } else {
             ClippedThickRectangleRasterizer.drawClippedThickRectangleBorder(param6, param0, param5, 14040, param4, param3, param2);
           }

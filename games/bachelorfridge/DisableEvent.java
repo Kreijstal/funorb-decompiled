@@ -283,7 +283,7 @@ final class DisableEvent extends SpecialEvent {
             }
             this.effects.addLast(TBomberAnimation.decodeBattleEffect((byte) 102, param0), true);
           }
-          this.field_q = qi.a(param0, (byte) 41);
+          this.field_q = CreatureReferenceAndRemovalState.readPackedCreatureReference(param0, (byte) 41);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "lca.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }

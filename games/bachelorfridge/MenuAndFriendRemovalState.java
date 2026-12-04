@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nha {
+final class MenuAndFriendRemovalState {
     static IndexedSprite field_a;
     static String field_d;
     static ResourceArchive field_c;
     static String field_b;
     static AxisScrollbar field_e;
 
-    final static void a(int param0, QuickChatAndRetryState param1, byte param2) {
+    final static void writeQueuedPayloadRequest(int param0, QuickChatAndRetryState param1, byte param2) {
         BitPacketBuffer var6 = null;
         int var4 = 0;
         try {
@@ -28,7 +28,7 @@ final class nha {
           var6.position = var6.position - 4;
           if (param2 >= -22) {
             QuickChatAndRetryState var5 = (QuickChatAndRetryState) null;
-            nha.a(-98, (QuickChatAndRetryState) null, (byte) 0);
+            MenuAndFriendRemovalState.writeQueuedPayloadRequest(-98, (QuickChatAndRetryState) null, (byte) 0);
           }
           param1.field_i = var6.readInt(-76);
           var6.writeLengthByte((byte) 117, var6.position - var4);
@@ -41,7 +41,7 @@ final class nha {
         field_a = null;
         field_d = null;
         if (param0 != -18307) {
-          nha.drawClippedSinglePixelRectangleBorder(91, -69, -16, true, -30, -112);
+          MenuAndFriendRemovalState.drawClippedSinglePixelRectangleBorder(91, -69, -16, true, -30, -112);
         }
         field_b = null;
         field_e = null;

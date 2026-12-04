@@ -17,7 +17,7 @@ final class CreatureType {
     String field_h;
     int field_e;
     int[] field_l;
-    si field_k;
+    RatedGameAndNextLabels field_k;
 
     final int findAbilitySlotForFood(CreatureTableEntry param0, int param1, boolean[] param2) {
         int var4_int = 0;

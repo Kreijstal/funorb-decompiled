@@ -290,7 +290,7 @@ final class CreatureActionPanelState extends pu {
     }
 
     final static void a(int param0, int param1, int param2, int param3) {
-        ProceduralTextureMetadata.field_e[param1] = new si(param1, param0, param0);
+        ProceduralTextureMetadata.field_e[param1] = new RatedGameAndNextLabels(param1, param0, param0);
         if (param2 != 45) {
           CreatureActionPanelState.resetStaticState(true);
         }

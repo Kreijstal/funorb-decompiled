@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rt {
+final class DuplicateFriendMessageState {
     static String field_b;
     static String field_c;
     static PcmSample[] field_a;
@@ -57,7 +57,7 @@ final class rt {
         }
     }
 
-    final static void a(java.awt.Canvas param0, byte param1, PlatformTaskDispatcher param2) {
+    final static void initializeCanvasAudioOutput(java.awt.Canvas param0, byte param1, PlatformTaskDispatcher param2) {
         StrongWeightedCacheEntry.field_p = new MidiPcmStream();
         if (param1 < 73) {
           return;

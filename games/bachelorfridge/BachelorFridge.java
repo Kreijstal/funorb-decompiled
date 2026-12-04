@@ -362,20 +362,20 @@ public final class BachelorFridge extends NetworkGameClient {
             }
             if (vs.a(23864)) {
               SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c);
-              DirectByteStorage.a(-101, NumericDateInputWidget.field_J[0].field_p, NumericDateInputWidget.field_J[0].field_q, NumericDateInputWidget.field_J);
+              DirectByteStorage.configureSpriteMenuFrame(-101, NumericDateInputWidget.field_J[0].field_p, NumericDateInputWidget.field_J[0].field_q, NumericDateInputWidget.field_J);
             }
             if (nba.b((byte) -125) &&
               !vs.a(23864) &&
-              !paa.a(15000)) {
+              !MatchStatisticsAccumulator.scheduleSessionReconnect(15000)) {
               SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c);
-              RageSpecial.a(NumericDateInputWidget.field_J[0].field_q, NumericDateInputWidget.field_J, (byte) 15, NumericDateInputWidget.field_J[0].field_p);
+              RageSpecial.configureMembershipChoiceFrames(NumericDateInputWidget.field_J[0].field_q, NumericDateInputWidget.field_J, (byte) 15, NumericDateInputWidget.field_J[0].field_p);
             }
           }
           if (param0 < 1) {
             this.field_x = true;
           }
           if (!vs.a(23864) &&
-            paa.a(15000)) {
+            MatchStatisticsAccumulator.scheduleSessionReconnect(15000)) {
             stackIn_69_0 = -1;
             if (null != GameOptionValueList.field_c) {
               stackIn_70_1 = true;
@@ -414,9 +414,9 @@ public final class BachelorFridge extends NetworkGameClient {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != nha.field_c) {
-            LinkTextWidget.loadGameInterfaceText((byte) 54, nha.field_c);
-            nha.field_c = null;
+          if (null != MenuAndFriendRemovalState.field_c) {
+            LinkTextWidget.loadGameInterfaceText((byte) 54, MenuAndFriendRemovalState.field_c);
+            MenuAndFriendRemovalState.field_c = null;
             TimedSpriteParticle.b(32);
           }
           FloatingTileNumberEffect.field_h = StackedReportNoticeWidget.createStartupResourceArchive(param0 + 98, 3);
@@ -435,7 +435,7 @@ public final class BachelorFridge extends NetworkGameClient {
           WidgetContainer.field_y = StackedReportNoticeWidget.createStartupResourceArchive(80, 17);
           FoodDefinitionTableState.field_j = StackedReportNoticeWidget.createStartupResourceArchive(68, 18);
           ContentTransitionDialog.field_U = StackedReportNoticeWidget.createStartupResourceArchive(69, 19);
-          rt.a(TBomberAnimation.field_y, (byte) 120, DiveBomberEvent.field_r);
+          DuplicateFriendMessageState.initializeCanvasAudioOutput(TBomberAnimation.field_y, (byte) 120, DiveBomberEvent.field_r);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -592,8 +592,8 @@ public final class BachelorFridge extends NetworkGameClient {
         NamedPalettedFontLoader.releaseStatics(86);
         QuickChatMenuRoot.releaseStatics(-15135);
         IncomingGamePacketState.releaseStatics(false);
-        vc.releaseStatics(-96);
-        sv.releaseStatics(24173);
+        GameStartedAndIgnoreListState.releaseStatics(-96);
+        ReportAbuseLabelAndAssets.releaseStatics(24173);
         TriangleRasterizer.releaseStatics();
         CachedRasterTextureProvider.releaseStatics(true);
         IntegerValueNode.releaseStatics(125);
@@ -631,9 +631,9 @@ public final class BachelorFridge extends NetworkGameClient {
         GameConnectionBootstrap.releaseStatics((byte) -62);
         PacketBuffer.clearStaticReferences((byte) -19);
         MonotonicClientClock.releaseClockStatics(true);
-        um.resetStaticState((byte) 106);
+        PasswordEmailWarningState.resetStaticState((byte) 106);
         vw.releaseStatics(7130);
-        rt.releaseStatics((byte) -91);
+        DuplicateFriendMessageState.releaseStatics((byte) -91);
         FridgeItemGridPositions.clearStaticReferences((byte) 40);
         FisticuffsModeAssets.releaseStatics((byte) -125);
         MemberAccessMessages.releaseStatics((byte) -66);
@@ -678,14 +678,14 @@ public final class BachelorFridge extends NetworkGameClient {
         ArenaBoardLayout.releaseStatics(34);
         InterfaceFontState.releaseStatics(-8270);
         RasterClipScratch.clearRasterClipScratch(0);
-        tw.releaseStatics(97);
+        RatedGameAndSuddenDeathLabels.releaseStatics(97);
         to.releaseStatics(53);
         LoadingBackdropAndFoodLabels.releaseStatics(12836);
         CreaturePartAnimationSequence.releaseStatics((byte) -127);
         BitPacketBuffer.releaseStatics(-6199);
         CreatureProfile.releaseStatics((byte) 114);
         ShapeRasterState.releaseStatics((byte) -114);
-        nha.releaseStatics(-18307);
+        MenuAndFriendRemovalState.releaseStatics(-18307);
         FridgeFoodItem.releaseStatics(119);
         FridgeCreature.releaseStatics(false);
         BattleSoundAndDisarmState.clearClientRandomAndAssets((byte) 113);
@@ -694,7 +694,7 @@ public final class BachelorFridge extends NetworkGameClient {
         ProceduralTextureMetadata.releaseStatics(-5377);
         ProceduralTextureGraph.resetStaticState(-29639);
         SpriteState.releaseStatics(98);
-        lt.clearStaticReferences((byte) -104);
+        ClanLabelAndArtworkState.clearStaticReferences((byte) -104);
         RatedGameButtonState.releaseStatics(30317);
         EmailUpdateMessages.releaseStatics(-84);
         VerticalScrollbar.releaseStatics(-41);
@@ -702,7 +702,7 @@ public final class BachelorFridge extends NetworkGameClient {
         ok.releaseStatics(7576);
         PlayerContextMenu.releaseStatics((byte) 38);
         ReportReasonDialog.releaseStatics(87);
-        oda.clearLobbySettingLabels(14124);
+        LobbyRatingAndInvitePrompts.clearLobbySettingLabels(14124);
         SmallInterfaceFontState.clearStaticReferences((byte) 32);
         LobbyTabPanel.releaseStatics((byte) -52);
         MembershipBenefitsCaptionState.releaseStatics(6220);
@@ -723,21 +723,21 @@ public final class BachelorFridge extends NetworkGameClient {
         LoginCredentials.releaseStatics(false);
         LobbyGameCreationState.releaseStatics(-114);
         IsaacRandom.clearIsaacClassSharedAssets((byte) -73);
-        we.releaseStatics((byte) -124);
+        PitHazardTutorialState.releaseStatics((byte) -124);
         FridgeScreen.releaseStatics((byte) -120);
         jna.clearSharedChatComposerScratch(30862);
-        uf.releaseStatics((byte) 24);
+        UnratedGameLabelState.releaseStatics((byte) 24);
         BirthDateChatEnableForm.releaseStatics((byte) 7);
         BattleState.clearStaticReferences((byte) 53);
         LobbyListAndActionState.releaseStatics(56);
-        pja.releaseStatics((byte) -120);
+        BattleVictoryWarningAndAssets.releaseStatics((byte) -120);
         ArchiveClientPollState.clearStaticReferences((byte) 62);
         BattleScreenBase.releaseStatics(false);
         BoardTile.releaseStatics(788454);
         BoxShadowSpriteState.releaseStatics((byte) 121);
         wo.releaseStatics((byte) 96);
         pu.releaseStatics((byte) 123);
-        or.releaseStatics((byte) -77);
+        LobbyMessageActionState.releaseStatics((byte) -77);
         TileEffect.releaseStatics((byte) -110);
         vs.releaseStatics(10530);
         IntPoint.releaseStatics(76);
@@ -746,7 +746,7 @@ public final class BachelorFridge extends NetworkGameClient {
         BattleSessionController.releaseStatics((byte) -59);
         CreatureActor.releaseStatics(false);
         CreatureProfileDialog.releaseStatics(1);
-        ua.releaseStatics(-9);
+        EmailLoginLabelState.releaseStatics(-9);
         SocketArchiveNetworkClient.releaseStatics(false);
         DualLinkDeque.releaseStatics(-1);
         NetworkArchiveRequest.releaseStatics(97);
@@ -762,7 +762,7 @@ public final class BachelorFridge extends NetworkGameClient {
         MidiFileReader.releaseStatics();
         MusicPatchPcmStream.releaseStatics((byte) -90);
         PcmOutputWorker.releaseStatics((byte) 94);
-        rm.releaseStatics(-101);
+        ConfirmEmailLabelState.releaseStatics(-101);
         ti.releaseStatics(3);
         BoardChangeBatch.releaseStatics(false);
         BoardChange.releaseStatics((byte) 107);
@@ -771,7 +771,7 @@ public final class BachelorFridge extends NetworkGameClient {
         MatchResultBattleUpdate.releaseStatics((byte) 97);
         EffectBatch.releaseStatics(-4);
         PlayerRoster.releaseStatics(-102);
-        paa.releaseStatics(2);
+        MatchStatisticsAccumulator.releaseStatics(2);
         AppletPopupFrameState.clearStaticReferences((byte) -45);
         IndentedTextBuilder.releaseStatics(-62);
         TutorialLesson.releaseStatics(true);
@@ -780,10 +780,10 @@ public final class BachelorFridge extends NetworkGameClient {
         CreatureEvent.releaseStatics(-225);
         FridgeFoodInstructionText.releaseStatics(28075);
         PolygonScanlineRasterizer.releaseStatics();
-        qi.releaseStatics(10);
+        CreatureReferenceAndRemovalState.releaseStatics(10);
         FoodShopPanel.releaseStatics(true);
         MiniCreatureStatsPanel.releaseStatics(0);
-        nl.releaseStatics(-85);
+        PrivateMessagePreviewExplanation.releaseStatics(-85);
         BacteriumAnimation.releaseStatics(-15565);
         AxisScrollbar.releaseStatics(2);
         TwoAxisScrollPane.releaseStatics(0);
@@ -796,7 +796,7 @@ public final class BachelorFridge extends NetworkGameClient {
         ByteStorage.releaseStatics(76);
         Bzip2Decoder.releaseStatics();
         Bzip2State.releaseStatics(98);
-        rh.releaseStatics(0);
+        CreatureReadyMessageState.releaseStatics(0);
         oe.releaseStatics(false);
         QuickChatMenu.releaseStatics(20038);
         QuickChatCategoryArchive.clearQuickChatArchiveStatics((byte) -122);
@@ -877,7 +877,7 @@ public final class BachelorFridge extends NetworkGameClient {
         SpectatorListState.releaseStatics(-124);
         CreatureActionPanelState.resetStaticState(true);
         qs.releaseStatics(-5232);
-        wm.releaseStatics(false);
+        DeclinedJoinRequestState.releaseStatics(false);
         ArchiveSocketHandshakeState.releaseStatics(-1182);
         LocalizedTextResources.releaseStatics(2753);
         InstructionsCaptionState.clearInstructionsCaption((byte) 63);
@@ -896,7 +896,7 @@ public final class BachelorFridge extends NetworkGameClient {
         RatedQueueAndKeyboardState.releaseStatics((byte) -125);
         ClientModeAndKeyboardState.releaseStatics((byte) 114);
         MultiplayerAccessMessages.clearStaticReferences((byte) 119);
-        rw.releaseStatics((byte) -121);
+        LoginLabelAndSoundState.releaseStatics((byte) -121);
         PrivateChatRecipientState.releaseStatics(false);
         MembershipAccentColorState.releaseStatics((byte) 60);
         r.clearFridgeInstructionSharedImages(-1);
@@ -904,7 +904,7 @@ public final class BachelorFridge extends NetworkGameClient {
         LoginExtraTextState.releaseStatics((byte) 123);
         LobbyConnectionMessages.clearStaticReferences((byte) 3);
         LoginRetryGate.releaseStatics(-103);
-        wja.clearStaticReferences((byte) -106);
+        EquipmentRequirementAndFriendIndexState.clearStaticReferences((byte) -106);
         EllipseOutlineRasterizer.releaseStatics(11178);
         LobbyGameLogoState.releaseStatics(-110);
         ol.releaseStatics((byte) -123);
@@ -940,7 +940,7 @@ public final class BachelorFridge extends NetworkGameClient {
         EmbossOperator.clearEmbossOperatorSharedAssets((byte) 121);
         NormalMapOperator.releaseStatics((byte) -106);
         PerlinNoiseOperator.releaseStatics(true);
-        qea.releaseStatics(-454605656);
+        DamageAmountLabelState.releaseStatics(-454605656);
         EdgeDetectOperator.releaseStatics(89);
         CrossedSineBandsOperator.releaseStatics((byte) -128);
         LineNoiseOperator.releaseStatics(-98);
@@ -956,7 +956,7 @@ public final class BachelorFridge extends NetworkGameClient {
         QuickChatParameterType.releaseStatics(8192);
         StrongWeightedCacheEntry.releaseStatics(-8333);
         Crc32Table.releaseStatics(false);
-        kda.releaseStatics(-1);
+        RetryMessageAndSearchFilterState.releaseStatics(-1);
         BirthMonthSelector.releaseStatics((byte) -44);
         MouldyFoodIconState.releaseStatics(-64);
         if (param0 <= 49) {
@@ -984,7 +984,7 @@ public final class BachelorFridge extends NetworkGameClient {
           AccountServiceResult.releaseStatics(0);
           ManifestFileEntry.releaseStatics((byte) -73);
           FridgeLevelManifest.releaseStatics(true);
-          si.releaseStatics(-28415);
+          RatedGameAndNextLabels.releaseStatics(-28415);
           GameOptionValueList.releaseStatics(15238);
           BoardTileType.clearStaticReferences((byte) 124);
           StatusEffectInfo.releaseStatics(2);
@@ -1055,7 +1055,7 @@ public final class BachelorFridge extends NetworkGameClient {
           TileParticleBurst.resetStaticState(-111);
           GreenTileParticleEffect.releaseStatics(109);
           pi.releaseStatics(false);
-          oia.releaseStatics(126);
+          GameFullNoticeState.releaseStatics(126);
           TileFlameBorderAnimation.releaseStatics(16);
           IndexedGameOptionWidget.releaseStatics(false);
           GameOptionButton.releaseStatics(false);
@@ -1591,7 +1591,7 @@ public final class BachelorFridge extends NetworkGameClient {
           var3Lifetime2 = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "arenafont", TextureRectangle.field_j);
           AnimatedSpriteParticle.field_t = AlphaWidgetContainer.buildOutlinedPalettedFont(16777215, (byte) 107, var3Lifetime2, 65793, var2Lifetime2);
           AnimatedSpriteParticle.field_t.field_M = ChargeAttackEvent.field_w;
-          fu.a(TextureRectangle.field_j, false);
+          fu.loadCreaturePartAndUiSprites(TextureRectangle.field_j, false);
           ReportReasonDialog.field_zb = SpriteTileOperator.a((byte) -127, TextureRectangle.field_j, "basic", "generic_frame");
           NumericDateInputWidget.field_J = SpriteTileOperator.a((byte) -123, TextureRectangle.field_j, "basic", "generic_frame");
           og.field_a = pi.loadColorSpriteFramesByName(TextureRectangle.field_j, -8845, "basic", "achievements_large");
@@ -1734,7 +1734,7 @@ public final class BachelorFridge extends NetworkGameClient {
                 }
               }
               if (decompiledFrameRemainder0) {
-                if (paa.a(15000)) {
+                if (MatchStatisticsAccumulator.scheduleSessionReconnect(15000)) {
                   stackIn_74_1 = (GameOptionValueList.field_c != null);
                   var3 = this.pollAccountUiActions(stackIn_74_1, -48);
                   if (1 == var3 ||
@@ -1764,7 +1764,7 @@ public final class BachelorFridge extends NetworkGameClient {
                       this.updateGameAndMenuState(false, (byte) 98);
                       if (var8 != 0) {
                         this.updateGameAndMenuState(false, (byte) 125);
-                        TileParticleBurst.a((byte) -118, vc.field_a);
+                        TileParticleBurst.a((byte) -118, GameStartedAndIgnoreListState.field_a);
                         if (this.loadBootstrapAssets((byte) 7)) {
                           ZombiesSpecial.field_r = true;
                         }
@@ -1773,7 +1773,7 @@ public final class BachelorFridge extends NetworkGameClient {
                   } else {
                     this.updateGameAndMenuState(false, (byte) 125);
                     if (var8 != 0) {
-                      TileParticleBurst.a((byte) -118, vc.field_a);
+                      TileParticleBurst.a((byte) -118, GameStartedAndIgnoreListState.field_a);
                       if (this.loadBootstrapAssets((byte) 7)) {
                         ZombiesSpecial.field_r = true;
                       }
@@ -1783,7 +1783,7 @@ public final class BachelorFridge extends NetworkGameClient {
               }
             }
           } else {
-            TileParticleBurst.a((byte) -118, vc.field_a);
+            TileParticleBurst.a((byte) -118, GameStartedAndIgnoreListState.field_a);
             if (this.loadBootstrapAssets((byte) 7)) {
               ZombiesSpecial.field_r = true;
             }
@@ -1796,7 +1796,7 @@ public final class BachelorFridge extends NetworkGameClient {
                 if (var3_ref_cfa == null) {
                   break;
                 }
-                rm.a(4, 122, var3_ref_cfa);
+                ConfirmEmailLabelState.a(4, 122, var3_ref_cfa);
                 if (var8 != 0) {
                   decompiledFrameCompleted0 = false;
                   break;
@@ -2018,7 +2018,7 @@ public final class BachelorFridge extends NetworkGameClient {
               var4 = 0;
             }
             if (var4 != 0) {
-              FirstBattleTutorialLesson.e(10);
+              FirstBattleTutorialLesson.beginSessionRecovery(10);
             }
           }
           return;

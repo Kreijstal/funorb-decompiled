@@ -10,7 +10,7 @@ final class FridgeInterface {
     int field_o;
     private int field_g;
     private int field_m;
-    ua field_d;
+    EmailLoginLabelState field_d;
     private int field_l;
     private boolean field_h;
     FridgeCreature field_k;
@@ -429,7 +429,7 @@ final class FridgeInterface {
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          rh.a(param0, param1);
+          CreatureReadyMessageState.a(param0, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -769,7 +769,7 @@ final class FridgeInterface {
     }
 
     FridgeInterface(String param0) {
-        nl discarded$1 = null;
+        PrivateMessagePreviewExplanation discarded$1 = null;
         int var3 = 0;
         int[] var2 = null;
         int[] var5 = null;
@@ -780,10 +780,10 @@ final class FridgeInterface {
         RuntimeException var2_ref = null;
         this.field_e = DiskCacheWorker.field_d;
         try {
-          this.field_d = new ua(param0, CreatureBounceAnimation.field_m);
+          this.field_d = new EmailLoginLabelState(param0, CreatureBounceAnimation.field_m);
           this.field_d.field_c.initializeFridgeInterface(false, this);
           this.restoreSavedFridgeContents((byte) 13);
-          discarded$1 = new nl(this.field_d.field_c);
+          discarded$1 = new PrivateMessagePreviewExplanation(this.field_d.field_c);
           this.createFridgeControls(false);
           this.field_g = -1;
           this.field_l = -1;

@@ -176,7 +176,7 @@ final class FishRainSpecial extends SpecialOrder {
           DefaultWidgetRenderer.field_b.draw(412, 441);
           ClamsAnimation.field_y.draw(598, 166);
           DefaultWidgetRenderer.field_b.draw(598, 271);
-          if (!um.a(true)) {
+          if (!PasswordEmailWarningState.a(true)) {
             DiveBomberAnimation.b(true);
           }
           return;

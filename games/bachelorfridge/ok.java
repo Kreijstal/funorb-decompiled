@@ -11,7 +11,7 @@ final class ok extends UiComponent {
     VerticalScrollPane field_xb;
     UiComponent field_Ab;
 
-    final static boolean a(CharSequence param0, char param1, byte param2) {
+    final static boolean canAppendDisplayNameCharacter(CharSequence param0, char param1, byte param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         RuntimeException stackIn_22_0 = null;
@@ -90,11 +90,11 @@ final class ok extends UiComponent {
           return TimedAreaAttackAnimation.a(-64, var2);
         }
         CharSequence var3 = (CharSequence) null;
-        ok.a((CharSequence) null, 'H', (byte) -6);
+        ok.canAppendDisplayNameCharacter((CharSequence) null, 'H', (byte) -6);
         return TimedAreaAttackAnimation.a(-64, var2);
     }
 
-    final void a(byte param0, int param1, int param2, int param3) {
+    final void layoutPanelContentAndFooter(byte param0, int param1, int param2, int param3) {
         int var5 = (param3 + this.field_sb) / 2;
         int var6 = this.field_p - param2;
         this.field_xb.layoutVerticalScrollPane((byte) -58, -param3 + var6, 0, 0, this.field_sb, param1, param3);
@@ -191,15 +191,15 @@ final class ok extends UiComponent {
           ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
-        oda.a(param2, param5, param7, param0, 123, param4, param6, param3, param9, param8);
+        LobbyRatingAndInvitePrompts.a(param2, param5, param7, param0, 123, param4, param6, param3, param9, param8);
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final void setPanelBoundsAndLayout(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         this.field_rb = param1;
         this.field_sb = param0;
         this.field_kb = param4;
         this.field_p = param5;
-        this.a((byte) -126, param7, param6, param3);
+        this.layoutPanelContentAndFooter((byte) -126, param7, param6, param3);
         if (param2 <= 78) {
           field_Bb = 33;
         }

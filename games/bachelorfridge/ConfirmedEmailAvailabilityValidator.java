@@ -135,7 +135,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                vc.a((byte) -118);
+                GameStartedAndIgnoreListState.a((byte) -118);
               }
               StandardContentDialog.field_fb.position = 0;
             }

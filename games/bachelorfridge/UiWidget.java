@@ -157,9 +157,9 @@ class UiWidget extends IntrusiveNode {
             return param0;
           }
         }
-        if (0 != vc.field_a &&
+        if (0 != GameStartedAndIgnoreListState.field_a &&
           var5 != 0) {
-          this.handleWheel(PointerYAndBoardTileState.field_m, 13, CreatureProfileDialog.field_p, vc.field_a, param2, this, param1);
+          this.handleWheel(PointerYAndBoardTileState.field_m, 13, CreatureProfileDialog.field_p, GameStartedAndIgnoreListState.field_a, param2, this, param1);
         }
         if (0 == FoodListSelectionState.field_c) {
           if (LevitateEvent.field_t == 0 &&

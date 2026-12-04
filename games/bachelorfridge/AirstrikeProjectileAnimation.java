@@ -165,9 +165,9 @@ final class AirstrikeProjectileAnimation extends AnimationNode {
         PcmSampleStream var3 = null;
         int var2 = -62 / ((param0 - 71) / 47);
         if (this.field_w == -this.field_t) {
-          var3 = PcmSampleStream.createWithVolume(rt.field_a[20], 256, 128);
+          var3 = PcmSampleStream.createWithVolume(DuplicateFriendMessageState.field_a[20], 256, 128);
           var3.setLoopCount(-1);
-          this.field_l = tw.registerSoundEffectStream(var3, (byte) -36);
+          this.field_l = RatedGameAndSuddenDeathLabels.registerSoundEffectStream(var3, (byte) -36);
         }
         int fieldTemp$0 = this.field_w + 1;
         this.field_w = this.field_w + 1;
@@ -186,10 +186,10 @@ final class AirstrikeProjectileAnimation extends AnimationNode {
     }
 
     private final void d(byte param0) {
-        oia var2 = null;
+        GameFullNoticeState var2 = null;
         this.field_o.a(this.field_v, this.field_n, this.field_o.field_B.creature.resolveCreatureView(-27449, this.field_j), 0);
         if (param0 > 87) {
-          var2 = new oia(this.field_j, this.field_v, this.field_n);
+          var2 = new GameFullNoticeState(this.field_j, this.field_v, this.field_n);
           ((TileEffect) ((Object) var2)).attachTileEffect(0);
           return;
         }

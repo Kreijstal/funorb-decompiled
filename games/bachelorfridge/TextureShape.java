@@ -36,7 +36,7 @@ abstract class TextureShape {
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = qi.a(param1, (byte) 96);
+          var2 = CreatureReferenceAndRemovalState.readPackedCreatureReference(param1, (byte) 96);
           var3 = param1.readSignedShort((byte) -85);
           if (param0 > -37) {
             TextureShape.clearTextureShapeSharedAssets((byte) 104);

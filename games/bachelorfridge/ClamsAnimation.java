@@ -13,7 +13,7 @@ final class ClamsAnimation extends EventAnimation {
         int var2 = 28 % ((51 - param0) / 62);
     }
 
-    private final void d(int param0) {
+    private final void applyClamsEffects(int param0) {
         CreatureActor var4 = null;
         int var5 = BachelorFridge.field_y;
         BattleCreature var2 = this.field_w.creature.resolveCreature(56, this.screen.field_h);
@@ -83,7 +83,7 @@ final class ClamsAnimation extends EventAnimation {
         if (0 <= fieldTemp$0) {
           if (this.field_l == 25) {
             this.f(0);
-            this.d(6);
+            this.applyClamsEffects(6);
             return false;
           }
           return false;

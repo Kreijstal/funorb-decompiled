@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uf {
+final class UnratedGameLabelState {
     static String field_a;
     static boolean[] field_b;
     static MidiPcmStream field_c;
 
     final static boolean a(int param0) {
         if (param0 <= 89) {
-          uf.a(-98);
+          UnratedGameLabelState.a(-98);
           return ArchiveDiskCacheWorkerState.field_c.loadMasterIndex((byte) 11);
         }
         return ArchiveDiskCacheWorkerState.field_c.loadMasterIndex((byte) 11);

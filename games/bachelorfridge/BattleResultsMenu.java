@@ -14,7 +14,7 @@ final class BattleResultsMenu extends GameMenuScreen {
         CreatureActor var4;
         int var5;
         var5 = BachelorFridge.field_y;
-        if (!um.a(true)) {
+        if (!PasswordEmailWarningState.a(true)) {
           ClearPendingPetAttackEffect.a(61);
         }
         if (EmailValidationError.field_a != null) {
@@ -228,7 +228,7 @@ final class BattleResultsMenu extends GameMenuScreen {
           this.drawResultCreaturePortraits(0);
         }
         this.drawEnabledMenuButtons(true);
-        if (!um.a(true)) {
+        if (!PasswordEmailWarningState.a(true)) {
           DiveBomberAnimation.b(true);
         }
     }

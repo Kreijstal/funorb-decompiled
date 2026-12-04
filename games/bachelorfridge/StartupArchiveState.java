@@ -16,7 +16,7 @@ final class StartupArchiveState {
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = qi.a(param0, (byte) 115);
+          var2 = CreatureReferenceAndRemovalState.readPackedCreatureReference(param0, (byte) 115);
           var3 = param0.readByte(true);
           var4 = param0.readSignedShort((byte) -85);
           if (param1 != 95) {

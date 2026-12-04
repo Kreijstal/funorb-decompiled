@@ -4,7 +4,7 @@
 final class FirstBattleTutorialLesson extends TutorialLesson {
     static int field_l;
 
-    final static BattleUpdate a(PacketBuffer param0, int param1) {
+    final static BattleUpdate decodeMoveEvent(PacketBuffer param0, int param1) {
         RuntimeException var2 = null;
         BattleUpdate stackIn_2_0 = null;
         MoveEvent stackIn_4_0 = null;
@@ -38,7 +38,7 @@ final class FirstBattleTutorialLesson extends TutorialLesson {
         int var2 = 113 % ((59 - param0) / 33);
     }
 
-    final static void e(int param0) {
+    final static void beginSessionRecovery(int param0) {
         if (param0 == DirectionalCreatureParticleBurst.field_j) {
           ProceduralTextureMetadata.openAccountLoginDialog(true);
           DirectionalCreatureParticleBurst.field_j = 11;
@@ -62,7 +62,7 @@ final class FirstBattleTutorialLesson extends TutorialLesson {
           if (param0 != 29) {
             if (param1 != 73) {
               var4 = (PacketBuffer) null;
-              FirstBattleTutorialLesson.a((PacketBuffer) null, 104);
+              FirstBattleTutorialLesson.decodeMoveEvent((PacketBuffer) null, 104);
               return;
             }
             return;
@@ -72,7 +72,7 @@ final class FirstBattleTutorialLesson extends TutorialLesson {
           ActiveBattleScreenState.field_c.showBattleResults(-60);
           if (param1 != 73) {
             var4Lifetime2 = (PacketBuffer) null;
-            FirstBattleTutorialLesson.a((PacketBuffer) null, 104);
+            FirstBattleTutorialLesson.decodeMoveEvent((PacketBuffer) null, 104);
             return;
           }
           return;
@@ -82,11 +82,11 @@ final class FirstBattleTutorialLesson extends TutorialLesson {
           return;
         }
         var4Lifetime1 = (PacketBuffer) null;
-        FirstBattleTutorialLesson.a((PacketBuffer) null, 104);
+        FirstBattleTutorialLesson.decodeMoveEvent((PacketBuffer) null, 104);
     }
 
     FirstBattleTutorialLesson() {
-        super(false, new String[]{AttackUpAllEvent.field_q, we.field_a, QuickChatLobbyMessages.field_l}, FishRainSpecial.field_r);
+        super(false, new String[]{AttackUpAllEvent.field_q, PitHazardTutorialState.field_a, QuickChatLobbyMessages.field_l}, FishRainSpecial.field_r);
         this.field_c = new int[][]{new int[]{150, 300}, new int[]{150, 300}, new int[]{150, 290}};
     }
 
@@ -95,7 +95,7 @@ final class FirstBattleTutorialLesson extends TutorialLesson {
         HoveringStatusVisual.clearActiveAccountRequest((byte) 48);
         HslAdjustOperator.field_n = null;
         int var1 = 62 % ((58 - param0) / 40);
-        OhNoAnimation.g(-26);
+        OhNoAnimation.closeQuickChatMenu(-26);
     }
 
     final static void checkTutorialPacketGuard(int param0) {

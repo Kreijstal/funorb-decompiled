@@ -51,22 +51,22 @@ final class EffectBatch extends BattleUpdate {
           return;
         }
         if (param7 - param4 < DualLinkNode.field_l) {
-          ColorRowCache.a(param0, param1, (byte) -95, param2, param6, param5, param7, param4);
+          ColorRowCache.fillClippedBorderedEllipse(param0, param1, (byte) -95, param2, param6, param5, param7, param4);
           return;
         }
         if (SnowAnimation.field_x < param4 + param7) {
-          ColorRowCache.a(param0, param1, (byte) -95, param2, param6, param5, param7, param4);
+          ColorRowCache.fillClippedBorderedEllipse(param0, param1, (byte) -95, param2, param6, param5, param7, param4);
           return;
         }
         if (param5 - param2 < SpriteTileOperator.field_q) {
-          ColorRowCache.a(param0, param1, (byte) -95, param2, param6, param5, param7, param4);
+          ColorRowCache.fillClippedBorderedEllipse(param0, param1, (byte) -95, param2, param6, param5, param7, param4);
           return;
         }
         if (param2 + param5 > GreenCreatureParticleBurst.field_n) {
-          ColorRowCache.a(param0, param1, (byte) -95, param2, param6, param5, param7, param4);
+          ColorRowCache.fillClippedBorderedEllipse(param0, param1, (byte) -95, param2, param6, param5, param7, param4);
           return;
         }
-        SnowAnimation.a(true, param4, param1, param6, param5, param2, param0, param7);
+        SnowAnimation.fillInBoundsBorderedEllipse(true, param4, param1, param6, param5, param2, param0, param7);
     }
 
     final void apply(BattleState param0, boolean param1) {

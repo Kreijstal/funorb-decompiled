@@ -29,7 +29,7 @@ final class ClearPendingPetAttackEffect extends EventEffect {
 
     final static void a(int param0) {
         if (null != GameChatAndStarterMenuState.field_l &&
-          ua.field_b) {
+          EmailLoginLabelState.field_b) {
           GameChatAndStarterMenuState.field_l.updateBoardMessageInput(-47);
         }
         if (!MatchResultCreatureEntry.field_h[CreatureType.field_n].field_i) {
@@ -59,7 +59,7 @@ final class ClearPendingPetAttackEffect extends EventEffect {
           if (param2 != -31855) {
             field_i = (MenuSelectionState) null;
           }
-          stackIn_3_0 = tw.registerSoundEffectStream(PcmSampleStream.createForPlaybackRate(param1, 100, param0), (byte) -36);
+          stackIn_3_0 = RatedGameAndSuddenDeathLabels.registerSoundEffectStream(PcmSampleStream.createForPlaybackRate(param1, 100, param0), (byte) -36);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

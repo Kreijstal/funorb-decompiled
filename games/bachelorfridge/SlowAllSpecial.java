@@ -160,7 +160,7 @@ final class SlowAllSpecial extends SpecialOrder {
     }
 
     final static void b(int param0) {
-        AttackUpAllAnimation.d(18);
+        AttackUpAllAnimation.refreshDialogAndFridgeProgress(18);
         if (param0 < 79) {
           int[] var2 = (int[]) null;
           SlowAllSpecial.a((Sprite) null, (int[]) null, false, -80, -115, 44);

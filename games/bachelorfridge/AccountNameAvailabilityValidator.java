@@ -54,7 +54,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param0);
-          if (!SlowAllAnimation.a((byte) -60, var4)) {
+          if (!SlowAllAnimation.isValidDisplayName((byte) -60, var4)) {
             stackIn_3_0 = FoodShopPanel.field_f;
             return stackIn_3_0;
           }

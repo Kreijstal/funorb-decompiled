@@ -158,7 +158,7 @@ final class SectorCacheStore {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = 80 % ((-13 - param0) / 38);
-          stackIn_1_0 = new ConsumeCreatureRemainsEffect(qi.a(param1, (byte) 24), param1.readUnsignedByte(16711935), param1.readUnsignedByte(16711935));
+          stackIn_1_0 = new ConsumeCreatureRemainsEffect(CreatureReferenceAndRemovalState.readPackedCreatureReference(param1, (byte) 24), param1.readUnsignedByte(16711935), param1.readUnsignedByte(16711935));
           return (EventEffect) ((Object) stackIn_1_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

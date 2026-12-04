@@ -18,11 +18,11 @@ final class ByteArrayPoolSupport {
         byte[] var2_ref_byte__Lifetime1;
         byte[] var2_ref_byte__Lifetime2;
         if (param0 == 100 &&
-          lt.field_b > 0) {
-          fieldTemp$3 = lt.field_b - 1;
-          lt.field_b = lt.field_b - 1;
+          ClanLabelAndArtworkState.field_b > 0) {
+          fieldTemp$3 = ClanLabelAndArtworkState.field_b - 1;
+          ClanLabelAndArtworkState.field_b = ClanLabelAndArtworkState.field_b - 1;
           var2_ref_byte__ = FreezerAssetLoader.field_p[fieldTemp$3];
-          FreezerAssetLoader.field_p[lt.field_b] = null;
+          FreezerAssetLoader.field_p[ClanLabelAndArtworkState.field_b] = null;
           return var2_ref_byte__;
         }
         if (param0 == param1 &&

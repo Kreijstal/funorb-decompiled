@@ -197,7 +197,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return stackIn_9_0;
           }
           if (param0 == 7) {
-            stackIn_12_0 = vc.field_b;
+            stackIn_12_0 = GameStartedAndIgnoreListState.field_b;
             return stackIn_12_0;
           }
           if (param0 == 8) {
@@ -209,7 +209,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return stackIn_19_0;
           }
           if (param0 == 10) {
-            stackIn_23_0 = wm.field_l;
+            stackIn_23_0 = DeclinedJoinRequestState.field_l;
             return stackIn_23_0;
           }
           if (param0 == 11) {
@@ -265,7 +265,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           if (0 == var2) {
             var9 = (MeshProjectionScratch) (us.field_e.beginForward((byte) 90));
             if (var9 == null) {
-              vc.a((byte) -118);
+              GameStartedAndIgnoreListState.a((byte) -118);
               return;
             }
             var4 = var10.readUnsignedByte(16711935);
@@ -280,12 +280,12 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               var9.unlink(false);
               return;
             }
-            vc.a((byte) -124);
+            GameStartedAndIgnoreListState.a((byte) -124);
             return;
           }
           if (var2 != 1) {
             SpiltMilkEvent.reportClientError(1, "A1: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -108), (Throwable) null);
-            vc.a((byte) -115);
+            GameStartedAndIgnoreListState.a((byte) -115);
             return;
           }
           var3 = var10.readInt(-108);
@@ -298,7 +298,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             break;
           }
           if (var4_ref_bga == null) {
-            vc.a((byte) -80);
+            GameStartedAndIgnoreListState.a((byte) -80);
             return;
           }
           var4_ref_bga.unlink(false);
@@ -340,8 +340,8 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     }
 
     final static void openAccountCreationPanel(int param0) {
-        qi.field_b = new AccountCreationPanel();
-        ClientSurfaceAndLobbyLabels.field_l.replaceContent(qi.field_b, 33);
+        CreatureReferenceAndRemovalState.field_b = new AccountCreationPanel();
+        ClientSurfaceAndLobbyLabels.field_l.replaceContent(CreatureReferenceAndRemovalState.field_b, 33);
         int var1 = -78 / ((param0 - 45) / 53);
     }
 

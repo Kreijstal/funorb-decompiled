@@ -27,7 +27,7 @@ final class FoodListSelectionState {
         if (param0 >= 57) {
           MoveDefinition.buildFridgeFoodList((byte) -34);
           FridgeFoodListState.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, 31407, 400, 105, 350);
-          RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", FridgeFoodListState.field_b, TimedCreaturePoseAnimation.field_m, nha.field_e);
+          RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", FridgeFoodListState.field_b, TimedCreaturePoseAnimation.field_m, MenuAndFriendRemovalState.field_e);
           IndexedBattleSoundAction.createFoodListViewport(118);
           SnowEvent.field_t = "";
           var1 = BananarangAnimation.field_Q;
@@ -72,7 +72,7 @@ final class FoodListSelectionState {
         FoodListSelectionState.resetStaticState(-42);
         MoveDefinition.buildFridgeFoodList((byte) -34);
         FridgeFoodListState.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, 31407, 400, 105, 350);
-        RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", FridgeFoodListState.field_b, TimedCreaturePoseAnimation.field_m, nha.field_e);
+        RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", FridgeFoodListState.field_b, TimedCreaturePoseAnimation.field_m, MenuAndFriendRemovalState.field_e);
         IndexedBattleSoundAction.createFoodListViewport(118);
         SnowEvent.field_t = "";
         var1Lifetime1 = BananarangAnimation.field_Q;

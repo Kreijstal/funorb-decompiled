@@ -78,7 +78,7 @@ final class InterfaceFrameSprites {
             stackIn_2_0 = CreatureProfileDialog.field_f;
             return stackIn_2_0;
           }
-          if (um.field_c != 2) {
+          if (PasswordEmailWarningState.field_c != 2) {
             stackIn_5_0 = ShapeRasterizerOperator.field_l;
             return stackIn_5_0;
           }
@@ -87,7 +87,7 @@ final class InterfaceFrameSprites {
             return stackIn_8_0;
           }
           if (BirthDateValidator.isPlayerOnFriendList(3, param2)) {
-            stackIn_12_0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param2}, rt.field_c);
+            stackIn_12_0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param2}, DuplicateFriendMessageState.field_c);
             return stackIn_12_0;
           }
           if (SuperSpeedAnimation.field_v >= 100 &&

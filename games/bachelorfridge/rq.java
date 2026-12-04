@@ -13,7 +13,7 @@ final class rq extends TileEffect {
     final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         int var5 = BachelorFridge.field_y;
         if (15 > this.field_h) {
-          rw.field_a.draw(param2, -32 + param0);
+          LoginLabelAndSoundState.field_a.draw(param2, -32 + param0);
           if (param1 != 0) {
             this.drawTileEffectUnderlay(120, 124, -85);
             return;

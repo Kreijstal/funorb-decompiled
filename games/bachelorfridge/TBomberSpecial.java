@@ -37,7 +37,7 @@ final class TBomberSpecial extends SpecialOrder {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void writeNumberedGameServiceRequest(int param0, int param1) {
         BitPacketBuffer var2 = StandardContentDialog.field_fb;
         var2.writeCipheredByte(param1, (byte) 125);
         var2.writeByte(1, 0);
@@ -47,7 +47,7 @@ final class TBomberSpecial extends SpecialOrder {
         }
     }
 
-    final static void a(byte param0, Sprite param1) {
+    final static void setOptionalLoginArtwork(byte param0, Sprite param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;

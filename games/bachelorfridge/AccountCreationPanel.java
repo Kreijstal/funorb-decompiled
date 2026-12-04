@@ -202,8 +202,8 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
         this.field_G.renderer = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{this.getLinkOpenMarkup(-81), this.getLinkCloseMarkup((byte) 125)}, ZombiesAnimation.field_x);
         int var3 = 20;
-        var3 = var3 + this.addLabeledField(var3, 170, ua.field_a, this.field_I, 120);
-        var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(this.field_K, "", var3, 20, 170, (byte) -14, rm.field_b));
+        var3 = var3 + this.addLabeledField(var3, 170, EmailLoginLabelState.field_a, this.field_I, 120);
+        var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(this.field_K, "", var3, 20, 170, (byte) -14, ConfirmEmailLabelState.field_b));
         var3 = var3 + this.addLabeledField(var3, 170, MassPoisonSpecial.field_r, this.field_G, 120);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(-20199, var3, this.field_F, BacteriumHorizontalSlideAnimation.field_m, AccountConfirmationAndInputState.field_a, 170) + 5);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(-20199, var3, this.field_C, FridgeInterface.field_u, DreamsAnimation.field_v, 170) + 5);
@@ -214,8 +214,8 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
         DefaultWidgetRenderer var5 = new DefaultWidgetRenderer(InterfaceFontState.field_a, 0, 0, 0, 0, 16777215, -1, 0, 0, InterfaceFontState.field_a.field_u, -1, 2147483647, true);
         this.field_E = new LinkTextWidget(var2, var5);
         this.field_E.tooltip = "";
-        this.field_E.setHotspotTooltip(1, 0, rt.field_b);
-        this.field_E.setHotspotTooltip(1, 1, rt.field_b);
+        this.field_E.setHotspotTooltip(1, 0, DuplicateFriendMessageState.field_b);
+        this.field_E.setHotspotTooltip(1, 1, DuplicateFriendMessageState.field_b);
         this.field_E.listener = (WidgetListener) (this);
         this.field_E.setTextBounds(var3, -90 + this.width, 46, (byte) -50);
         var3 = var3 + (15 + this.field_E.height);

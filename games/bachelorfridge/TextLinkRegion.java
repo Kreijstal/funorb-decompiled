@@ -139,7 +139,7 @@ final class TextLinkRegion extends IntrusiveNode {
             var6Lifetime1 = ShuffleEvent.field_q.measureWrappedHeight(var14, TeleportEvent.field_r, ShuffleEvent.field_q.field_B + ShuffleEvent.field_q.field_u);
             var7Lifetime1 = StatusEffectInfo.field_c + (TeleportEvent.field_r - var5) / 2;
             var5 += 6;
-            var8 = vc.field_c + (-var6Lifetime1 + SetMoveSlotCooldownEffect.field_j) / 2;
+            var8 = GameStartedAndIgnoreListState.field_c + (-var6Lifetime1 + SetMoveSlotCooldownEffect.field_j) / 2;
             var7Lifetime1 -= 3;
             var8 -= 3;
             if (var7Lifetime1 < 0) {
@@ -165,7 +165,7 @@ final class TextLinkRegion extends IntrusiveNode {
               var9_intLifetime2 = -var8;
               ArchiveRequest.field_p = ArchiveRequest.field_p - var9_intLifetime2;
               BuffVendorAnimation.field_B.field_o = BuffVendorAnimation.field_B.field_o + 2 * var9_intLifetime2;
-              vc.field_c = vc.field_c + var9_intLifetime2;
+              GameStartedAndIgnoreListState.field_c = GameStartedAndIgnoreListState.field_c + var9_intLifetime2;
               var6Lifetime1 = var6Lifetime1 + 2 * var9_intLifetime2;
               BuffVendorAnimation.field_B.field_u = BuffVendorAnimation.field_B.field_u + var9_intLifetime2;
               var8 = var8 + var9_intLifetime2;
@@ -173,7 +173,7 @@ final class TextLinkRegion extends IntrusiveNode {
             if (BuffVendorAnimation.field_B.field_o < var8 + var6Lifetime1) {
               var9_intLifetime3 = -BuffVendorAnimation.field_B.field_o + (var6Lifetime1 + var8);
               BuffVendorAnimation.field_B.field_o = BuffVendorAnimation.field_B.field_o + var9_intLifetime3 * 2;
-              vc.field_c = vc.field_c + var9_intLifetime3;
+              GameStartedAndIgnoreListState.field_c = GameStartedAndIgnoreListState.field_c + var9_intLifetime3;
               ArchiveRequest.field_p = ArchiveRequest.field_p - var9_intLifetime3;
               var6Lifetime1 = var6Lifetime1 + 2 * var9_intLifetime3;
               var8 = var8 + var9_intLifetime3;
@@ -182,7 +182,7 @@ final class TextLinkRegion extends IntrusiveNode {
             BuffVendorAnimation.field_B.normalizeCanvas();
             var9 = new Sprite(BuffVendorAnimation.field_B.field_n, BuffVendorAnimation.field_B.field_o);
             var9.bindAsRenderTarget();
-            ShuffleEvent.field_q.drawParagraph(var14, StatusEffectInfo.field_c, vc.field_c, TeleportEvent.field_r, SetMoveSlotCooldownEffect.field_j, 16777215, -1, 1, 1, ShuffleEvent.field_q.field_B + ShuffleEvent.field_q.field_u);
+            ShuffleEvent.field_q.drawParagraph(var14, StatusEffectInfo.field_c, GameStartedAndIgnoreListState.field_c, TeleportEvent.field_r, SetMoveSlotCooldownEffect.field_j, 16777215, -1, 1, 1, ShuffleEvent.field_q.field_B + ShuffleEvent.field_q.field_u);
             StartupStatusTranslations.a(0, 3, var9, var9.field_o, 0, var9.field_n, 1, 89);
             BuffVendorAnimation.field_B.bindAsRenderTarget();
             var9.draw(0, 0);

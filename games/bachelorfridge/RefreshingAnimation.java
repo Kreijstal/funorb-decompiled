@@ -11,12 +11,12 @@ final class RefreshingAnimation extends EventAnimation {
         }
     }
 
-    final static boolean e(int param0) {
+    final static boolean scheduleDefaultReconnect(int param0) {
         if (param0 != -8774) {
           field_v = (Sprite) null;
-          return paa.a(15000);
+          return MatchStatisticsAccumulator.scheduleSessionReconnect(15000);
         }
-        return paa.a(15000);
+        return MatchStatisticsAccumulator.scheduleSessionReconnect(15000);
     }
 
     final static void initializeLobbyChatResources(ResourceArchive param0, boolean param1, boolean param2, ResourceArchive param3) {
@@ -46,7 +46,7 @@ final class RefreshingAnimation extends EventAnimation {
         if (25 != this.field_l) {
           return false;
         }
-        this.e((byte) 100);
+        this.applyRefreshingEffects((byte) 100);
         return false;
     }
 
@@ -64,7 +64,7 @@ final class RefreshingAnimation extends EventAnimation {
         return var1Lifetime1;
     }
 
-    private final void e(byte param0) {
+    private final void applyRefreshingEffects(byte param0) {
         DamageEffect var4 = null;
         CreatureActor var5 = null;
         int var6 = BachelorFridge.field_y;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rh {
+final class CreatureReadyMessageState {
     static String field_a;
 
     final static int findMenuItemAtPoint(int param0, byte param1, int param2) {
@@ -88,7 +88,7 @@ final class rh {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, boolean param2, int param3) {
+    final static void updateBottomChatPanel(int param0, int param1, boolean param2, int param3) {
         int var4_int = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
@@ -113,7 +113,7 @@ final class rh {
           DamageEffect.b(false);
           if (param1 < 45) {
             var8 = (IntrusiveDeque) null;
-            rh.a(true, (IntrusiveDeque) null);
+            CreatureReadyMessageState.a(true, (IntrusiveDeque) null);
           }
           SoundCache.field_a.updateComponentTreeInput(19842, param2);
           if (BirthMonthSelector.field_d != null) {

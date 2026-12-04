@@ -45,7 +45,7 @@ final class AccountNameValidation {
             var8 = (PacketBuffer) null;
             AccountNameValidation.a((PacketBuffer) null, -83);
           }
-          var2 = qi.a(param0, (byte) 123);
+          var2 = CreatureReferenceAndRemovalState.readPackedCreatureReference(param0, (byte) 123);
           var3 = param0.readUnsignedShort((byte) 126);
           stackIn_5_0 = (0 == (var3 & 32768)) ? 0 : 1;
           var4 = stackIn_5_0;

@@ -133,7 +133,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         for (var2 = 0; var2 < ok.field_vb; var2++) {
           var3 = InsanoSauceSpecial.field_s[var2] * ArrayWidgetContainer.field_A[var2];
           var20 = BananarangAnimation.field_P[var2];
-          if (!uf.field_b[var2]) {
+          if (!UnratedGameLabelState.field_b[var2]) {
             var9 = new int[var3];
             var21 = var9;
             for (var6_int = 0; var6_int < var3; var6_int++) {

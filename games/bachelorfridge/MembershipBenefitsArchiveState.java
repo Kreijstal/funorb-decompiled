@@ -13,14 +13,14 @@ final class MembershipBenefitsArchiveState extends pu {
           return;
         }
         try {
-          uc.d(76);
+          uc.pushRasterState(76);
           nd.field_g = new Sprite(var3, 3 * var4 / 4);
           nd.field_g.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          lt.field_a = new Sprite(var3, var4 - nd.field_g.field_p);
-          lt.field_a.bindAsRenderTarget();
+          ClanLabelAndArtworkState.field_a = new Sprite(var3, var4 - nd.field_g.field_p);
+          ClanLabelAndArtworkState.field_a.bindAsRenderTarget();
           var2.drawOpaque(0, -nd.field_g.field_p);
-          lt.field_a.field_u = nd.field_g.field_p;
+          ClanLabelAndArtworkState.field_a.field_u = nd.field_g.field_p;
           StartupArchiveState.restoreRasterState(99);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "sha.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

@@ -126,7 +126,7 @@ final class CreaturePoseEffect extends EventEffect {
               var9 = (2 + CreatureFoodSlotEntry.field_g.field_sb) / 2;
               PlayerContextMenu.field_i.setBounds(40, 31407, -2 + var9, 0, CreatureFoodSlotEntry.field_g.field_p - 40);
               if (SnowAnimation.field_w.field_Pb <= SnowAnimation.field_w.field_Rb) {
-                PlayerContextMenu.field_i.field_Z = oia.field_i.toUpperCase();
+                PlayerContextMenu.field_i.field_Z = GameFullNoticeState.field_i.toUpperCase();
                 PlayerContextMenu.field_i.field_u = false;
                 if (var19 != 0) {
                   PlayerContextMenu.field_i.field_Z = VerticalGradientOperator.field_l.toUpperCase();
@@ -290,7 +290,7 @@ final class CreaturePoseEffect extends EventEffect {
                     var13_ref_String = CreatureRef.field_h;
                     boolean decompiledSharedTail2 = (var12 == 0);
                     if (!decompiledSharedTail2) {
-                      var14_ref_String = oda.field_b + (String) (var11_ref);
+                      var14_ref_String = LobbyRatingAndInvitePrompts.field_b + (String) (var11_ref);
                       decompiledSharedTail2 = (var19 != 0);
                     }
                     if (decompiledSharedTail2) {

@@ -20,7 +20,7 @@ abstract class TutorialLesson {
     }
 
     final void showTutorialTip(int param0) {
-        ua.field_b = true;
+        EmailLoginLabelState.field_b = true;
         if (param0 <= 69) {
           TutorialLesson.drawDashedLine(-78, 62, 3, 125, -30, -74, -51, 3, 42);
         }
@@ -54,7 +54,7 @@ abstract class TutorialLesson {
         if (param0 != 112) {
           this.field_a = 72;
         }
-        ua.field_b = false;
+        EmailLoginLabelState.field_b = false;
     }
 
     final void recordTutorialStep(int param0) {
@@ -101,7 +101,7 @@ abstract class TutorialLesson {
                 incrementValue$4 = var9_int;
                 var9_int++;
                 if (incrementValue$4 / param0 % 2 == 0) {
-                  qea.a(var10, param3, param8, (byte) -107, param2);
+                  DamageAmountLabelState.blendPixelWithinRaster(var10, param3, param8, (byte) -107, param2);
                 }
               }
             } else {
@@ -109,7 +109,7 @@ abstract class TutorialLesson {
                 incrementValue$5 = var9_int;
                 var9_int++;
                 if (incrementValue$5 / param0 % 2 == 0) {
-                  qea.a(var10, param3, param8, (byte) -113, param2);
+                  DamageAmountLabelState.blendPixelWithinRaster(var10, param3, param8, (byte) -113, param2);
                 }
               }
             }
@@ -122,7 +122,7 @@ abstract class TutorialLesson {
                 incrementValue$2 = var9_int;
                 var9_int++;
                 if (incrementValue$2 / param0 % 2 == 0) {
-                  qea.a(param1, var10Lifetime1, param8, (byte) -104, param2);
+                  DamageAmountLabelState.blendPixelWithinRaster(param1, var10Lifetime1, param8, (byte) -104, param2);
                 }
               }
             } else {
@@ -130,7 +130,7 @@ abstract class TutorialLesson {
                 incrementValue$3 = var9_int;
                 var9_int++;
                 if (0 == incrementValue$3 / param0 % 2) {
-                  qea.a(param1, var10Lifetime1, param8, (byte) -97, param2);
+                  DamageAmountLabelState.blendPixelWithinRaster(param1, var10Lifetime1, param8, (byte) -97, param2);
                 }
               }
             }
@@ -154,7 +154,7 @@ abstract class TutorialLesson {
               incrementValue$0 = var9_int;
               var9_int++;
               if (0 == incrementValue$0 / param0 % 2) {
-                qea.a(param1, var11, param8, (byte) -102, param2);
+                DamageAmountLabelState.blendPixelWithinRaster(param1, var11, param8, (byte) -102, param2);
               }
               param3 = param3 + var10Lifetime2;
               param1++;
@@ -171,7 +171,7 @@ abstract class TutorialLesson {
               incrementValue$1 = var9_int;
               var9_int++;
               if (0 == incrementValue$1 / param0 % 2) {
-                qea.a(var11, param3, param8, (byte) -128, param2);
+                DamageAmountLabelState.blendPixelWithinRaster(var11, param3, param8, (byte) -128, param2);
               }
               param3++;
             }

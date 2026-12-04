@@ -15,7 +15,7 @@ final class StripeOperator extends TextureOperator {
           StripeOperator.updateTransientLobbyWidgets((byte) 27, true);
         }
         if (null != MusicPatchPcmStream.field_m) {
-          DreamsAnimation.b(-25942, MusicPatchPcmStream.field_m);
+          DreamsAnimation.drawPointerTooltip(-25942, MusicPatchPcmStream.field_m);
         }
         if (NetworkGameClient.field_u != null) {
           NetworkGameClient.field_u.drawPlayerContextMenu((byte) -120, param1);
@@ -204,18 +204,18 @@ final class StripeOperator extends TextureOperator {
           if (LobbyChatHistoryState.field_j != null) {
             ImageProducerRasterBuffer.a(1048576, param1, param3, param2, (byte) -112);
           }
-          if (null != uf.field_c) {
+          if (null != UnratedGameLabelState.field_c) {
             var4_ref = BoardChangeBatch.field_l;
             synchronized (var4_ref) {
-              uf.field_c.setChannelGain(-1, param3, (byte) -107);
+              UnratedGameLabelState.field_c.setChannelGain(-1, param3, (byte) -107);
               if (param1 == NoisePermutationCacheEntry.field_o) {
                 return;
               }
-              uf.field_c.stopPlayback(true);
+              UnratedGameLabelState.field_c.stopPlayback(true);
               BoardChangeBatch.field_l.flushAndMarkDrainCheck();
               NoisePermutationCacheEntry.field_o = param1;
               if (NoisePermutationCacheEntry.field_o != null) {
-                uf.field_c.playTrack(NoisePermutationCacheEntry.field_o, (byte) -115, param2);
+                UnratedGameLabelState.field_c.playTrack(NoisePermutationCacheEntry.field_o, (byte) -115, param2);
               }
             }
           }

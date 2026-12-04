@@ -136,7 +136,7 @@ final class FlirtEvent extends SpecialEvent {
             }
             this.effects.addLast(TBomberAnimation.decodeBattleEffect((byte) 102, param0), true);
           }
-          this.field_s = qi.a(param0, (byte) 78);
+          this.field_s = CreatureReferenceAndRemovalState.readPackedCreatureReference(param0, (byte) 78);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "oga.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }

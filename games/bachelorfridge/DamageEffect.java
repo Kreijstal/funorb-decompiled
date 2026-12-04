@@ -252,7 +252,7 @@ final class DamageEffect extends EventEffect {
               if (var9Lifetime1 == 248) {
                 SauceOfFlameSpecial.setAppletStartupMarker(CreatureFeedingTutorialLesson.getActiveClientApplet(-31768), (byte) 87);
                 CreatureSpriteParticleEmitter.field_m = oja.field_e;
-                vc.a((byte) -77);
+                GameStartedAndIgnoreListState.a((byte) -77);
                 DiskCacheRequest.field_x = false;
                 stackIn_33_0 = var9Lifetime1;
                 return stackIn_33_0;
@@ -278,7 +278,7 @@ final class DamageEffect extends EventEffect {
                 for (var12 = 0; var12 < var11; var12++) {
                   WidgetContainer.field_B[var12] = BrickPatternOperator.field_m.readPrefixedString(0);
                 }
-                vc.a((byte) -91);
+                GameStartedAndIgnoreListState.a((byte) -91);
                 DiskCacheRequest.field_x = false;
                 stackIn_45_0 = var11 + 100;
                 return stackIn_45_0;
@@ -295,7 +295,7 @@ final class DamageEffect extends EventEffect {
                 FridgeViewProgressState.writeAppletSettingsCookie(CreatureFeedingTutorialLesson.getActiveClientApplet(param0 - 31753), var9_ref_String, 3);
               }
             }
-            vc.a((byte) -121);
+            GameStartedAndIgnoreListState.a((byte) -121);
             DiskCacheRequest.field_x = false;
             stackIn_55_0 = IncomingGamePacketState.field_a;
             return stackIn_55_0;
