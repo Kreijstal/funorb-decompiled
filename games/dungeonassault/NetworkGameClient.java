@@ -182,7 +182,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             f.a(2, (byte) -50);
           }
           if (CombatState.field_w[2]) {
-            fl.a((byte) -93, 3);
+            ScaledAnimationFrameCache.a((byte) -93, 3);
           }
           if (CombatState.field_w[3]) {
             DirectByteStorage.a((byte) 127, 4);
@@ -341,7 +341,7 @@ abstract class NetworkGameClient extends GameAppletShell {
     final void dispatchCommonPacket(boolean param0) {
         boolean stackIn_32_0 = false;
         int var2;
-        la var3;
+        ChatMessage var3;
         int var4;
         var4 = DungeonAssault.field_K;
         var2 = hc.field_c;
@@ -460,7 +460,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             stackIn_7_0 = param0;
             stackIn_7_1 = SectorCacheStore.a((byte) -120);
             stackIn_8_2 = (param0) ? false : true;
-            var5_int = qh.a(stackIn_7_0, stackIn_7_1, om.a(stackIn_8_2));
+            var5_int = TriangleMesh.a(stackIn_7_0, stackIn_7_1, om.a(stackIn_8_2));
             if (-1 != var5_int) {
               ri.a(SocketArchiveNetworkClient.field_v, mf.field_c, var5_int, -15);
               mf.field_c = null;
@@ -492,7 +492,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               if (var5_intLifetime2 != -1) {
                 if (var5_intLifetime2 == 0) {
                   IntrusiveNode.field_g = MusicPatchPcmStream.field_s;
-                  bl.b((byte) -97);
+                  ArchiveLoadStep.b((byte) -97);
                   AccountNameAvailabilityValidator.field_n = 10;
                   AsyncUrlDownload.field_l = false;
                 } else {
@@ -529,10 +529,10 @@ abstract class NetworkGameClient extends GameAppletShell {
             jl.openSupportPage(DebouncedFieldValidator.c(true), false);
           }
           if (10 == var4) {
-            ac.field_B.writeCipheredByte((byte) -90, 17);
+            DungeonRoomType.field_B.writeCipheredByte((byte) -90, 17);
           }
           if (var4 == 11) {
-            DungeonLoginDialog.reloadAppletPage(84, DebouncedFieldValidator.c(true));
+            RaidPartySelectionDialog.reloadAppletPage(84, DebouncedFieldValidator.c(true));
           }
           if (var4 == 12) {
             oe.a(ao.a(-21), DebouncedFieldValidator.c(true), (byte) 94);
@@ -630,7 +630,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (!ao.a((byte) -116) &&
           AccountNameAvailabilityValidator.field_n != 11) {
-          cp.f(-30208);
+          RoomConstructionOptionWidget.f(-30208);
         }
         if (ViewportSizingController.field_j != null) {
           CombatState.field_r = ViewportSizingController.field_j.pollRotation(6);
@@ -658,7 +658,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             0 == gm.field_c &&
             11 == AccountNameAvailabilityValidator.field_n &&
             !dm.c(param1 - 7)) {
-            bl.b((byte) -97);
+            ArchiveLoadStep.b((byte) -97);
           }
           if (gm.field_c != -1 &&
             gm.field_c != 0) {
@@ -758,7 +758,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (dk.field_c == 3 &&
           DelegatingCanvas.areStartupUiAssetsReady(GameAppletShell.field_b, ib.field_b, (byte) 61, InstructionsScreen.field_u) &&
-          fl.a(-43, ib.field_b)) {
+          ScaledAnimationFrameCache.a(-43, ib.field_b)) {
           jm.a(false);
           am.b(112);
           IsometricDungeonViewport.field_e = RenownRankingsScreen.field_t;
@@ -812,7 +812,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (dk.field_c == 13) {
           var3Lifetime2 = 1;
           if (MatchingFieldValidator.field_s != null) {
-            stackIn_135_0 = (!MatchingFieldValidator.field_s.a(false)) ? 0 : 1;
+            stackIn_135_0 = (!MatchingFieldValidator.field_s.pollRequiredArchives(false)) ? 0 : 1;
             var3Lifetime2 = stackIn_135_0;
             SocketArchiveNetworkClient.a(10, MatchingFieldValidator.field_s.field_j, MatchingFieldValidator.field_s.field_b);
           }
@@ -821,7 +821,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (!param0 &&
-          ve.field_a) {
+          FixedPointVector3.field_a) {
           VerticalScrollbar.detachCanvasInputListeners(AwtRasterBuffer.field_h, -32);
           this.d((byte) 121);
           GzipDecompressor.a(AwtRasterBuffer.field_h, (byte) -124);
@@ -862,7 +862,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (AccountNameAvailabilityValidator.field_n == 11 &&
           gm.field_c == 0) {
-          bl.b((byte) -97);
+          ArchiveLoadStep.b((byte) -97);
         }
         return var2;
     }

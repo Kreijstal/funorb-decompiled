@@ -65,7 +65,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    public static void c(byte param0) {
+    public static void clearTextFieldValidatorStatics(byte param0) {
         field_i = null;
         field_l = null;
         field_j = null;

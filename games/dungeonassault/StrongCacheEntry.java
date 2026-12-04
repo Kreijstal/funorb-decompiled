@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pb extends wf {
+final class StrongCacheEntry extends WeightedCacheEntry {
     static int field_G;
     private Object field_E;
     static String field_H;
@@ -21,7 +21,7 @@ final class pb extends wf {
         }
     }
 
-    final boolean c(byte param0) {
+    final boolean requiresPromotionOnAccess(byte param0) {
         RuntimeException var2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
@@ -36,7 +36,7 @@ final class pb extends wf {
         }
     }
 
-    final static void a(boolean param0, int param1, int[] param2, boolean param3, qh param4, boolean param5, int[] param6) {
+    final static void a(boolean param0, int param1, int[] param2, boolean param3, TriangleMesh param4, boolean param5, int[] param6) {
         int stackIn_62_0 = 0;
         int stackIn_62_1 = 0;
         RuntimeException stackIn_67_0 = null;
@@ -109,9 +109,9 @@ final class pb extends wf {
           var21Lifetime1 = -param2[0] + param6[0];
           var22Lifetime1 = param6[1] - param2[1];
           var23Lifetime1 = param6[2] - param2[2];
-          var9 = var22Lifetime1 * param2[4] + (param2[3] * var21Lifetime1 + param2[5] * var23Lifetime1) >> 16 - lh.field_t;
+          var9 = var22Lifetime1 * param2[4] + (param2[3] * var21Lifetime1 + param2[5] * var23Lifetime1) >> 16 - ClientWidgetTheme.field_t;
           var11 = param2[9] * var21Lifetime1 + var22Lifetime1 * param2[10] + param2[11] * var23Lifetime1 >> 16;
-          var10 = param2[8] * var23Lifetime1 + (var21Lifetime1 * param2[6] + param2[7] * var22Lifetime1) >> -lh.field_t + 16;
+          var10 = param2[8] * var23Lifetime1 + (var21Lifetime1 * param2[6] + param2[7] * var22Lifetime1) >> -ClientWidgetTheme.field_t + 16;
           var21Lifetime2 = RasterProjectionViewport.field_d;
           var22Lifetime2 = RasterProjectionViewport.field_h;
           var23Lifetime2 = param1;
@@ -120,8 +120,8 @@ final class pb extends wf {
               var24Lifetime1 = param4.field_L[var23Lifetime2];
               var25Lifetime1 = param4.field_S[var23Lifetime2];
               var26Lifetime1 = param4.field_z[var23Lifetime2];
-              var27Lifetime1 = var9 + (var15 * var25Lifetime1 + (var12 * var24Lifetime1 + var26Lifetime1 * var18) >> -lh.field_t + 16);
-              var28Lifetime1 = var10 + (var26Lifetime1 * var19 + (var13 * var24Lifetime1 + var25Lifetime1 * var16) >> 16 - lh.field_t);
+              var27Lifetime1 = var9 + (var15 * var25Lifetime1 + (var12 * var24Lifetime1 + var26Lifetime1 * var18) >> -ClientWidgetTheme.field_t + 16);
+              var28Lifetime1 = var10 + (var26Lifetime1 * var19 + (var13 * var24Lifetime1 + var25Lifetime1 * var16) >> 16 - ClientWidgetTheme.field_t);
               var29Lifetime1 = (var26Lifetime1 * var20 + (var17 * var25Lifetime1 + var24Lifetime1 * var14) >> 16) + var11;
               stackIn_62_0 = -51;
               stackIn_62_1 = ~var29Lifetime1;
@@ -140,8 +140,8 @@ final class pb extends wf {
                   }
                 }
                 if (param5) {
-                  ie.field_k[var23Lifetime2] = var27Lifetime1 >> lh.field_t;
-                  la.field_l[var23Lifetime2] = var28Lifetime1 >> lh.field_t;
+                  ie.field_k[var23Lifetime2] = var27Lifetime1 >> ClientWidgetTheme.field_t;
+                  ChatMessage.field_l[var23Lifetime2] = var28Lifetime1 >> ClientWidgetTheme.field_t;
                   TextFieldValidator.field_l[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;
@@ -164,7 +164,7 @@ final class pb extends wf {
                   var26Lifetime1 = param4.field_O[var23Lifetime2];
                   NameSuggestionsPanel.field_L[var23Lifetime2] = (var24Lifetime1 * var12 + var15 * var25Lifetime1 + var18 * var26Lifetime1 >> 16) + var9;
                   MusicPatchNode.field_B[var23Lifetime2] = var10 + (var13 * var24Lifetime1 + var25Lifetime1 * var16 + var19 * var26Lifetime1 >> 16);
-                  ok.field_S[var23Lifetime2] = var11 + (var17 * var25Lifetime1 + var14 * var24Lifetime1 + var26Lifetime1 * var20 >> 16);
+                  WidgetTreeNode.field_S[var23Lifetime2] = var11 + (var17 * var25Lifetime1 + var14 * var24Lifetime1 + var26Lifetime1 * var20 >> 16);
                   var24Lifetime1 = param4.field_r[var23Lifetime2];
                   var25Lifetime1 = param4.field_m[var23Lifetime2];
                   var26Lifetime1 = param4.field_T[var23Lifetime2];
@@ -176,7 +176,7 @@ final class pb extends wf {
                   var26Lifetime1 = param4.field_l[var23Lifetime2];
                   i.field_l[var23Lifetime2] = var9 + (var12 * var24Lifetime1 + var15 * var25Lifetime1 + var18 * var26Lifetime1 >> 16);
                   vj.field_d[var23Lifetime2] = (var26Lifetime1 * var19 + var24Lifetime1 * var13 + var16 * var25Lifetime1 >> 16) + var10;
-                  fm.field_h[var23Lifetime2] = (var14 * var24Lifetime1 + var17 * var25Lifetime1 + var26Lifetime1 * var20 >> 16) + var11;
+                  TextTemplateVariables.field_h[var23Lifetime2] = (var14 * var24Lifetime1 + var17 * var25Lifetime1 + var26Lifetime1 * var20 >> 16) + var11;
                   var23Lifetime2++;
                   if (var30 != 0) {
                     return;
@@ -245,7 +245,7 @@ final class pb extends wf {
         }
     }
 
-    final Object d(int param0) {
+    final Object getValue(int param0) {
         RuntimeException var2 = null;
         Object stackIn_2_0 = null;
         Object stackIn_4_0 = null;
@@ -264,7 +264,7 @@ final class pb extends wf {
         }
     }
 
-    pb(Object param0, int param1) {
+    StrongCacheEntry(Object param0, int param1) {
         super(param1);
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;

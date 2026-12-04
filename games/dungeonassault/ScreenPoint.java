@@ -31,14 +31,14 @@ final class ScreenPoint {
         k.field_b = null;
         if (MenuScreen.field_y < 0) {
           var1 = 80 % ((-39 - param0) / 42);
-          stackIn_3_0 = wf.field_w;
+          stackIn_3_0 = WeightedCacheEntry.field_w;
           stackIn_4_1 = (null == k.field_b) ? false : true;
           stackIn_3_0.field_w = stackIn_4_1;
           return;
         }
         if (MenuScreen.field_y >= ao.field_o) {
           var1Lifetime1 = 80 % ((-39 - param0) / 42);
-          stackIn_8_0 = wf.field_w;
+          stackIn_8_0 = WeightedCacheEntry.field_w;
           stackIn_9_1 = (null == k.field_b) ? false : true;
           stackIn_8_0.field_w = stackIn_9_1;
           return;
@@ -46,31 +46,31 @@ final class ScreenPoint {
         var1Lifetime2 = MenuScreen.field_y - vd.field_a;
         if (var1Lifetime2 < 0) {
           var1Lifetime2 = 80 % ((-39 - param0) / 42);
-          stackIn_13_0 = wf.field_w;
+          stackIn_13_0 = WeightedCacheEntry.field_w;
           stackIn_14_1 = (null == k.field_b) ? false : true;
           stackIn_13_0.field_w = stackIn_14_1;
         } else {
           if (10 <= var1Lifetime2) {
             var1Lifetime2 = 80 % ((-39 - param0) / 42);
-            stackIn_18_0 = wf.field_w;
+            stackIn_18_0 = WeightedCacheEntry.field_w;
             stackIn_19_1 = (null == k.field_b) ? false : true;
             stackIn_18_0.field_w = stackIn_19_1;
           } else {
             if (null == fb.field_d[var1Lifetime2]) {
               var1Lifetime2 = 80 % ((-39 - param0) / 42);
-              stackIn_23_0 = wf.field_w;
+              stackIn_23_0 = WeightedCacheEntry.field_w;
               stackIn_24_1 = (null == k.field_b) ? false : true;
               stackIn_23_0.field_w = stackIn_24_1;
             } else {
-              if (eh.a(true, fb.field_d[var1Lifetime2].field_i)) {
+              if (SpriteAnimation.matchesLocalDisplayName(true, fb.field_d[var1Lifetime2].field_i)) {
                 var1Lifetime2 = 80 % ((-39 - param0) / 42);
-                stackIn_32_0 = wf.field_w;
+                stackIn_32_0 = WeightedCacheEntry.field_w;
                 stackIn_33_1 = (null == k.field_b) ? false : true;
                 stackIn_32_0.field_w = stackIn_33_1;
               } else {
                 k.field_b = fb.field_d[var1Lifetime2].field_i;
                 var1Lifetime2 = 80 % ((-39 - param0) / 42);
-                stackIn_28_0 = wf.field_w;
+                stackIn_28_0 = WeightedCacheEntry.field_w;
                 stackIn_29_1 = (null == k.field_b) ? false : true;
                 stackIn_28_0.field_w = stackIn_29_1;
               }

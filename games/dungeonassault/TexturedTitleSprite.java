@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tf {
+final class TexturedTitleSprite {
     private RgbSprite field_c;
     int[] field_h;
     String field_f;
@@ -14,7 +14,7 @@ final class tf {
     static String field_g;
     static RgbSprite field_j;
 
-    final static boolean a(java.applet.Applet param0, int param1) {
+    final static boolean pollStartupAssetInitialization(java.applet.Applet param0, int param1) {
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -28,7 +28,7 @@ final class tf {
             InteractiveWidget.h(-116);
             SocketArchiveNetworkClient.a(10, 75.0f, i.field_s);
             g.a(InstructionsScreen.getActiveCanvas(false), param1 - 1041774190);
-            IntHashTable.b(9);
+            IntHashTable.loadDungeonAudioEffects(9);
             GuestPlayConfirmationForm.field_W = null;
             QuickChatPhraseDefinition.resetFrameTimingHistory(0);
             return false;
@@ -40,12 +40,12 @@ final class tf {
             QuickChatPhraseDefinition.resetFrameTimingHistory(0);
             return false;
           }
-          if (null != bl.field_t) {
+          if (null != ArchiveLoadStep.field_t) {
             SocketArchiveNetworkClient.a(10, 80.0f, ik.field_a);
             g.a(InstructionsScreen.getActiveCanvas(false), 18131);
             mi.a(-114);
             AsyncUrlDownload.field_k = null;
-            bl.field_t = null;
+            ArchiveLoadStep.field_t = null;
             QuickChatPhraseDefinition.resetFrameTimingHistory(0);
             return false;
           }
@@ -53,7 +53,7 @@ final class tf {
             SocketArchiveNetworkClient.a(param1 ^ 1041792331, 84.0f, ib.field_i);
             g.a(InstructionsScreen.getActiveCanvas(false), 18131);
             sl.a((byte) -97, param0);
-            bl.c((byte) -101);
+            ArchiveLoadStep.c((byte) -101);
             gh.field_c = null;
             DungeonWidgetContainer.field_A = null;
             QuickChatPhraseDefinition.resetFrameTimingHistory(param1 - 1041792321);
@@ -88,23 +88,23 @@ final class tf {
         }
     }
 
-    final void b(int param0, int param1, int param2) {
+    final void drawAt(int param0, int param1, int param2) {
         GrowableIntArray.a(param0, this.field_c, param2, (byte) 99);
         this.field_b.draw(param2, param0);
         if (param1 != 32) {
           java.applet.Applet var5 = (java.applet.Applet) null;
-          tf.a((java.applet.Applet) null, -18);
+          TexturedTitleSprite.pollStartupAssetInitialization((java.applet.Applet) null, -18);
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawCentered(int param0, int param1, int param2) {
         if (param2 != 1699) {
           this.field_f = (String) null;
         }
-        this.b(param1 - (this.field_d >> 1), param2 ^ 1667, param0 - (this.field_i >> 1));
+        this.drawAt(param1 - (this.field_d >> 1), param2 ^ 1667, param0 - (this.field_i >> 1));
     }
 
-    tf(BitmapFont param0, String param1, int[] param2) {
+    TexturedTitleSprite(BitmapFont param0, String param1, int[] param2) {
         int var5 = 0;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -167,12 +167,12 @@ final class tf {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_g = null;
         field_k = null;
         if (param0 != -1) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          tf.a((java.applet.Applet) null, 12);
+          TexturedTitleSprite.pollStartupAssetInitialization((java.applet.Applet) null, 12);
         }
         field_j = null;
         field_e = null;

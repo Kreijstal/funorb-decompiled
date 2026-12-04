@@ -80,7 +80,7 @@ final class RenownRankingEntry {
             }
             var4 = pm.field_p;
             if (IterableNodeHashTable.field_a != 0.0) {
-              var4 = (int)((double)var4 + bl.field_i.nextGaussian() * IterableNodeHashTable.field_a);
+              var4 = (int)((double)var4 + ArchiveLoadStep.field_i.nextGaussian() * IterableNodeHashTable.field_a);
               if (var4 < 0) {
                 var4 = 0;
               }

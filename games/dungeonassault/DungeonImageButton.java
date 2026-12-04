@@ -5,7 +5,7 @@ import java.util.*;
 
 class DungeonImageButton extends DungeonWidget {
     RgbSprite field_K;
-    nn field_M;
+    ButtonSelectionGroup field_M;
     RgbSprite field_H;
     int field_C;
     static String field_D;
@@ -221,7 +221,7 @@ class DungeonImageButton extends DungeonWidget {
         }
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3) {
+    final static void switchDungeonScreen(int param0, int param1, int param2, boolean param3) {
         g.field_Hb = param0;
         if (RaiderDetailsTooltip.a(mn.field_b, (byte) -123)) {
           GlowingOrbAnimation.field_f[mn.field_b].releaseScreenResources();
@@ -250,7 +250,7 @@ class DungeonImageButton extends DungeonWidget {
         }
     }
 
-    private final void a(boolean param0, RgbSprite param1) {
+    private final void setButtonSpriteAndSize(boolean param0, RgbSprite param1) {
         RuntimeException var3 = null;
         boolean stackIn_3_1 = false;
         RuntimeException stackIn_8_0 = null;
@@ -289,7 +289,7 @@ class DungeonImageButton extends DungeonWidget {
         throw new RuntimeException("Unsupported");
     }
 
-    final static int a(Random param0, boolean param1) {
+    final static int removeRandomCandidate(Random param0, boolean param1) {
         int fieldTemp$1 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -335,7 +335,7 @@ class DungeonImageButton extends DungeonWidget {
               this.field_B = false;
               return;
             }
-            this.field_M.a((byte) -86, this);
+            this.field_M.deselectButton((byte) -86, this);
             return;
           }
           if (null == this.field_M) {
@@ -343,7 +343,7 @@ class DungeonImageButton extends DungeonWidget {
             this.field_B = true;
             return;
           }
-          this.field_M.a(this, -256);
+          this.field_M.selectButton(this, -256);
           return;
         }
         super.handleWidgetClick(param0, (byte) -113, param2);
@@ -353,7 +353,7 @@ class DungeonImageButton extends DungeonWidget {
             this.field_B = false;
             return;
           }
-          this.field_M.a((byte) -86, this);
+          this.field_M.deselectButton((byte) -86, this);
           return;
         }
         if (null == this.field_M) {
@@ -361,7 +361,7 @@ class DungeonImageButton extends DungeonWidget {
           this.field_B = true;
           return;
         }
-        this.field_M.a(this, -256);
+        this.field_M.selectButton(this, -256);
     }
 
     DungeonImageButton(int param0, int param1, int param2, int param3, int param4) {
@@ -373,7 +373,7 @@ class DungeonImageButton extends DungeonWidget {
         this(param0, param1, param2, param3, param4, param5, param6, 0);
     }
 
-    public static void e(int param0) {
+    public static void clearImageButtonStatics(int param0) {
         field_A = null;
         field_D = null;
         field_J = null;
@@ -382,12 +382,12 @@ class DungeonImageButton extends DungeonWidget {
           field_G = null;
           return;
         }
-        DungeonImageButton.a(-53, 48, -37, false);
+        DungeonImageButton.switchDungeonScreen(-53, 48, -37, false);
         field_G = null;
     }
 
     final void setButtonStateSprites(RgbSprite param0, RgbSprite param1, RgbSprite param2, RgbSprite param3, byte param4, RgbSprite param5) {
-        this.a(true, param1);
+        this.setButtonSpriteAndSize(true, param1);
         this.field_H = param0;
         this.field_z = param3;
         this.field_N = param2;

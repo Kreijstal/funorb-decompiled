@@ -8,7 +8,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
     private EditableTextField field_p;
     static String field_q;
     static NormalMappedSprite field_o;
-    static wk field_s;
+    static ArchiveLoadQueue field_s;
 
     final String getValidationMessage(byte param0, String param1) {
         FieldValidator var3 = null;

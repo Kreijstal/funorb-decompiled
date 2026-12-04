@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bo extends ok {
-    static eh field_Lb;
+final class bo extends WidgetTreeNode {
+    static SpriteAnimation field_Lb;
     String field_Nb;
     static String field_Mb;
     String field_Hb;
@@ -36,13 +36,13 @@ final class bo extends ok {
             SoftwareRasterizer.drawHorizontalLine(param3, var4_int, 200, 0);
             var4_int += 5;
           }
-          var5 = jn.a(param1.field_f, new int[]{194}, -65, la.field_b);
-          var4_int = var4_int + (param0 + la.field_b.field_H);
+          var5 = jn.a(param1.field_f, new int[]{194}, -65, ChatMessage.field_b);
+          var4_int = var4_int + (param0 + ChatMessage.field_b.field_H);
           var6 = var5;
           for (var7 = 0; var7 < var6.length; var7++) {
             var8 = var6[var7];
-            la.field_b.drawString(var8, param3 + 3, var4_int, 0, -1);
-            var4_int = var4_int + la.field_b.field_H;
+            ChatMessage.field_b.drawString(var8, param3 + 3, var4_int, 0, -1);
+            var4_int = var4_int + ChatMessage.field_b.field_H;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -60,7 +60,7 @@ final class bo extends ok {
     }
 
     bo() {
-        super(0L, (ok) null);
+        super(0L, (WidgetTreeNode) null);
     }
 
     final static void h(int param0) {
@@ -79,26 +79,26 @@ final class bo extends ok {
           GuestPlayConfirmationForm.field_W = MidiNoteMask.a(13, (byte) 34);
           DualLinkNode.field_r = MidiNoteMask.a(14, (byte) 34);
           AsyncUrlDownload.field_k = MidiNoteMask.a(15, (byte) 34);
-          bl.field_t = MidiNoteMask.a(16, (byte) 34);
-          MatchingFieldValidator.field_s = new wk(75);
+          ArchiveLoadStep.field_t = MidiNoteMask.a(16, (byte) 34);
+          MatchingFieldValidator.field_s = new ArchiveLoadQueue(75);
           var1 = -17 / ((3 - param0) / 44);
-          MatchingFieldValidator.field_s.a(AnimatedTooltipDisplay.field_w, "basic", qk.field_c, StripedProgressWidget.field_I, -108);
-          MatchingFieldValidator.field_s.a(AnimatedTooltipDisplay.field_w, "lobby", qk.field_c, StripedProgressWidget.field_I, -110);
-          MatchingFieldValidator.field_s.a(AnimatedTooltipDisplay.field_w, "lobby", qk.field_c, gh.field_c, -83);
-          MatchingFieldValidator.field_s.a(qk.field_c, 237, AnimatedTooltipDisplay.field_w, RaiderSelectionWidget.field_Z);
-          MatchingFieldValidator.field_s.a(qk.field_c, 237, AnimatedTooltipDisplay.field_w, sb.field_a);
-          MatchingFieldValidator.field_s.a(StripedProgressWidget.field_L, 237, nb.field_b, ImageProducerRasterBuffer.field_p);
-          MatchingFieldValidator.field_s.a(mp.field_c, "roman20", ModalDialog.field_L, StripedProgressWidget.field_I, -109);
-          MatchingFieldValidator.field_s.a(mp.field_c, "roman20", ModalDialog.field_L, gh.field_c, -101);
-          MatchingFieldValidator.field_s.a(mp.field_c, "roman12", ModalDialog.field_L, StripedProgressWidget.field_I, -93);
-          MatchingFieldValidator.field_s.a(mp.field_c, "roman12", ModalDialog.field_L, gh.field_c, -128);
-          MatchingFieldValidator.field_s.a(ModalDialog.field_L, 237, mp.field_c, DungeonWidgetContainer.field_A);
-          MatchingFieldValidator.field_s.a(wo.field_h, 237, rl.field_k, GuestPlayConfirmationForm.field_W);
-          MatchingFieldValidator.field_s.a(wo.field_h, 237, rl.field_k, DualLinkNode.field_r);
-          MatchingFieldValidator.field_s.a(SecondaryNodeDequeIterator.field_f, 237, LabeledWidgetContainer.field_P, AsyncUrlDownload.field_k);
-          MatchingFieldValidator.field_s.a(SecondaryNodeDequeIterator.field_f, 237, LabeledWidgetContainer.field_P, bl.field_t);
-          MatchingFieldValidator.field_s.a(NanoFrameTimer.field_m, 237, kj.field_m, SecondaryNodeDequeIterator.field_i);
-          MatchingFieldValidator.field_s.a(NanoFrameTimer.field_m, 237, kj.field_m, mi.field_e);
+          MatchingFieldValidator.field_s.queueNamedArchiveGroup(AnimatedTooltipDisplay.field_w, "basic", qk.field_c, StripedProgressWidget.field_I, -108);
+          MatchingFieldValidator.field_s.queueNamedArchiveGroup(AnimatedTooltipDisplay.field_w, "lobby", qk.field_c, StripedProgressWidget.field_I, -110);
+          MatchingFieldValidator.field_s.queueNamedArchiveGroup(AnimatedTooltipDisplay.field_w, "lobby", qk.field_c, gh.field_c, -83);
+          MatchingFieldValidator.field_s.queueWholeArchive(qk.field_c, 237, AnimatedTooltipDisplay.field_w, RaiderSelectionWidget.field_Z);
+          MatchingFieldValidator.field_s.queueWholeArchive(qk.field_c, 237, AnimatedTooltipDisplay.field_w, sb.field_a);
+          MatchingFieldValidator.field_s.queueWholeArchive(StripedProgressWidget.field_L, 237, nb.field_b, ImageProducerRasterBuffer.field_p);
+          MatchingFieldValidator.field_s.queueNamedArchiveGroup(mp.field_c, "roman20", ModalDialog.field_L, StripedProgressWidget.field_I, -109);
+          MatchingFieldValidator.field_s.queueNamedArchiveGroup(mp.field_c, "roman20", ModalDialog.field_L, gh.field_c, -101);
+          MatchingFieldValidator.field_s.queueNamedArchiveGroup(mp.field_c, "roman12", ModalDialog.field_L, StripedProgressWidget.field_I, -93);
+          MatchingFieldValidator.field_s.queueNamedArchiveGroup(mp.field_c, "roman12", ModalDialog.field_L, gh.field_c, -128);
+          MatchingFieldValidator.field_s.queueWholeArchive(ModalDialog.field_L, 237, mp.field_c, DungeonWidgetContainer.field_A);
+          MatchingFieldValidator.field_s.queueWholeArchive(wo.field_h, 237, rl.field_k, GuestPlayConfirmationForm.field_W);
+          MatchingFieldValidator.field_s.queueWholeArchive(wo.field_h, 237, rl.field_k, DualLinkNode.field_r);
+          MatchingFieldValidator.field_s.queueWholeArchive(SecondaryNodeDequeIterator.field_f, 237, LabeledWidgetContainer.field_P, AsyncUrlDownload.field_k);
+          MatchingFieldValidator.field_s.queueWholeArchive(SecondaryNodeDequeIterator.field_f, 237, LabeledWidgetContainer.field_P, ArchiveLoadStep.field_t);
+          MatchingFieldValidator.field_s.queueWholeArchive(NanoFrameTimer.field_m, 237, kj.field_m, SecondaryNodeDequeIterator.field_i);
+          MatchingFieldValidator.field_s.queueWholeArchive(NanoFrameTimer.field_m, 237, kj.field_m, mi.field_e);
           return;
         }
         SecondaryNodeDequeIterator.field_i = MidiNoteMask.a(3, (byte) 34);
@@ -110,26 +110,26 @@ final class bo extends ok {
         GuestPlayConfirmationForm.field_W = MidiNoteMask.a(13, (byte) 34);
         DualLinkNode.field_r = MidiNoteMask.a(14, (byte) 34);
         AsyncUrlDownload.field_k = MidiNoteMask.a(15, (byte) 34);
-        bl.field_t = MidiNoteMask.a(16, (byte) 34);
-        MatchingFieldValidator.field_s = new wk(75);
+        ArchiveLoadStep.field_t = MidiNoteMask.a(16, (byte) 34);
+        MatchingFieldValidator.field_s = new ArchiveLoadQueue(75);
         var1Lifetime1 = -17 / ((3 - param0) / 44);
-        MatchingFieldValidator.field_s.a(AnimatedTooltipDisplay.field_w, "basic", qk.field_c, StripedProgressWidget.field_I, -108);
-        MatchingFieldValidator.field_s.a(AnimatedTooltipDisplay.field_w, "lobby", qk.field_c, StripedProgressWidget.field_I, -110);
-        MatchingFieldValidator.field_s.a(AnimatedTooltipDisplay.field_w, "lobby", qk.field_c, gh.field_c, -83);
-        MatchingFieldValidator.field_s.a(qk.field_c, 237, AnimatedTooltipDisplay.field_w, RaiderSelectionWidget.field_Z);
-        MatchingFieldValidator.field_s.a(qk.field_c, 237, AnimatedTooltipDisplay.field_w, sb.field_a);
-        MatchingFieldValidator.field_s.a(StripedProgressWidget.field_L, 237, nb.field_b, ImageProducerRasterBuffer.field_p);
-        MatchingFieldValidator.field_s.a(mp.field_c, "roman20", ModalDialog.field_L, StripedProgressWidget.field_I, -109);
-        MatchingFieldValidator.field_s.a(mp.field_c, "roman20", ModalDialog.field_L, gh.field_c, -101);
-        MatchingFieldValidator.field_s.a(mp.field_c, "roman12", ModalDialog.field_L, StripedProgressWidget.field_I, -93);
-        MatchingFieldValidator.field_s.a(mp.field_c, "roman12", ModalDialog.field_L, gh.field_c, -128);
-        MatchingFieldValidator.field_s.a(ModalDialog.field_L, 237, mp.field_c, DungeonWidgetContainer.field_A);
-        MatchingFieldValidator.field_s.a(wo.field_h, 237, rl.field_k, GuestPlayConfirmationForm.field_W);
-        MatchingFieldValidator.field_s.a(wo.field_h, 237, rl.field_k, DualLinkNode.field_r);
-        MatchingFieldValidator.field_s.a(SecondaryNodeDequeIterator.field_f, 237, LabeledWidgetContainer.field_P, AsyncUrlDownload.field_k);
-        MatchingFieldValidator.field_s.a(SecondaryNodeDequeIterator.field_f, 237, LabeledWidgetContainer.field_P, bl.field_t);
-        MatchingFieldValidator.field_s.a(NanoFrameTimer.field_m, 237, kj.field_m, SecondaryNodeDequeIterator.field_i);
-        MatchingFieldValidator.field_s.a(NanoFrameTimer.field_m, 237, kj.field_m, mi.field_e);
+        MatchingFieldValidator.field_s.queueNamedArchiveGroup(AnimatedTooltipDisplay.field_w, "basic", qk.field_c, StripedProgressWidget.field_I, -108);
+        MatchingFieldValidator.field_s.queueNamedArchiveGroup(AnimatedTooltipDisplay.field_w, "lobby", qk.field_c, StripedProgressWidget.field_I, -110);
+        MatchingFieldValidator.field_s.queueNamedArchiveGroup(AnimatedTooltipDisplay.field_w, "lobby", qk.field_c, gh.field_c, -83);
+        MatchingFieldValidator.field_s.queueWholeArchive(qk.field_c, 237, AnimatedTooltipDisplay.field_w, RaiderSelectionWidget.field_Z);
+        MatchingFieldValidator.field_s.queueWholeArchive(qk.field_c, 237, AnimatedTooltipDisplay.field_w, sb.field_a);
+        MatchingFieldValidator.field_s.queueWholeArchive(StripedProgressWidget.field_L, 237, nb.field_b, ImageProducerRasterBuffer.field_p);
+        MatchingFieldValidator.field_s.queueNamedArchiveGroup(mp.field_c, "roman20", ModalDialog.field_L, StripedProgressWidget.field_I, -109);
+        MatchingFieldValidator.field_s.queueNamedArchiveGroup(mp.field_c, "roman20", ModalDialog.field_L, gh.field_c, -101);
+        MatchingFieldValidator.field_s.queueNamedArchiveGroup(mp.field_c, "roman12", ModalDialog.field_L, StripedProgressWidget.field_I, -93);
+        MatchingFieldValidator.field_s.queueNamedArchiveGroup(mp.field_c, "roman12", ModalDialog.field_L, gh.field_c, -128);
+        MatchingFieldValidator.field_s.queueWholeArchive(ModalDialog.field_L, 237, mp.field_c, DungeonWidgetContainer.field_A);
+        MatchingFieldValidator.field_s.queueWholeArchive(wo.field_h, 237, rl.field_k, GuestPlayConfirmationForm.field_W);
+        MatchingFieldValidator.field_s.queueWholeArchive(wo.field_h, 237, rl.field_k, DualLinkNode.field_r);
+        MatchingFieldValidator.field_s.queueWholeArchive(SecondaryNodeDequeIterator.field_f, 237, LabeledWidgetContainer.field_P, AsyncUrlDownload.field_k);
+        MatchingFieldValidator.field_s.queueWholeArchive(SecondaryNodeDequeIterator.field_f, 237, LabeledWidgetContainer.field_P, ArchiveLoadStep.field_t);
+        MatchingFieldValidator.field_s.queueWholeArchive(NanoFrameTimer.field_m, 237, kj.field_m, SecondaryNodeDequeIterator.field_i);
+        MatchingFieldValidator.field_s.queueWholeArchive(NanoFrameTimer.field_m, 237, kj.field_m, mi.field_e);
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -150,13 +150,13 @@ final class bo extends ok {
         mc.a((byte) 86, 8, QuickChatPhraseRepository.field_e);
         if (param0 != 1) {
           field_Gb = (String[]) null;
-          if (ve.a(false)) {
+          if (FixedPointVector3.a(false)) {
             return;
           }
           mc.a((byte) 37, 1, NetworkGameClient.field_B);
           return;
         }
-        if (!ve.a(false)) {
+        if (!FixedPointVector3.a(false)) {
           mc.a((byte) 37, 1, NetworkGameClient.field_B);
           return;
         }

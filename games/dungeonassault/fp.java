@@ -6,7 +6,7 @@ final class fp {
     static String field_e;
     static int[] field_c;
     static String field_a;
-    static tf field_d;
+    static TexturedTitleSprite field_d;
 
     public static void clearStaticReferences(int param0) {
         field_a = null;
@@ -20,7 +20,7 @@ final class fp {
     }
 
     final static int a(byte param0) {
-        bl.field_r.pollArchiveSources((byte) 62);
+        ArchiveLoadStep.field_r.pollArchiveSources((byte) 62);
         if (param0 <= 51) {
           fp.a((byte) 113);
           if (Raider.field_a.pollNetwork((byte) 60)) {

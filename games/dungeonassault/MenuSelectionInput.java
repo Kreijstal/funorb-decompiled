@@ -61,7 +61,7 @@ final class MenuSelectionInput {
           return;
         }
         PacketBuffer.field_r = SoundCache.field_k[param0];
-        DisplayMode.field_c = qh.field_R[param0];
+        DisplayMode.field_c = TriangleMesh.field_R[param0];
     }
 
     final void handleArrowNavigation(int param0, byte param1) {
@@ -302,8 +302,8 @@ final class MenuSelectionInput {
             }
             sn.field_a = new String[var4];
             ArrayBlockSupport.copyObjectRange(qj.field_e, 0, sn.field_a, 0, var4);
-            cp.field_Q = new String[-1 + (-var4 + var3_int)];
-            ArrayBlockSupport.copyObjectRange(qj.field_e, var4 + 1, cp.field_Q, 0, var3_int - var4 - 1);
+            RoomConstructionOptionWidget.field_Q = new String[-1 + (-var4 + var3_int)];
+            ArrayBlockSupport.copyObjectRange(qj.field_e, var4 + 1, RoomConstructionOptionWidget.field_Q, 0, var3_int - var4 - 1);
             var4 = -1;
             var3_int = KeyboardInput.a(n.field_c, (byte) 84, qj.field_e, IntrusiveNodeHashTable.field_l, StandardContentDialog.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, ViewportSizingController.field_i, param2 ^ -30497));
             for (var5 = 0; var5 < var3_int; var5++) {
@@ -326,10 +326,10 @@ final class MenuSelectionInput {
               stackIn_32_0 = sn.field_a.length;
             }
             var5 = stackIn_32_0;
-            if (cp.field_Q.length < LoginRequestType.field_b.length) {
+            if (RoomConstructionOptionWidget.field_Q.length < LoginRequestType.field_b.length) {
               stackIn_35_0 = LoginRequestType.field_b.length;
             } else {
-              stackIn_35_0 = cp.field_Q.length;
+              stackIn_35_0 = RoomConstructionOptionWidget.field_Q.length;
             }
             var6 = stackIn_35_0;
             var7 = var6 + (7 + var5);
@@ -399,7 +399,7 @@ final class MenuSelectionInput {
                 var3_intLifetime1 = var7Lifetime1;
               }
             }
-            var4_ref_String__Lifetime1 = cp.field_Q;
+            var4_ref_String__Lifetime1 = RoomConstructionOptionWidget.field_Q;
             for (var5Lifetime2Lifetime1 = 0; var5Lifetime2Lifetime1 < var4_ref_String__Lifetime1.length; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
               var7Lifetime1Lifetime1 = KeyboardInput.a(false, var12, -30633);
@@ -420,7 +420,7 @@ final class MenuSelectionInput {
             }
             jn.field_d = stackIn_114_0 + stackIn_115_1;
           }
-          jm.field_c = -(jn.field_d >> 1) + bl.field_p;
+          jm.field_c = -(jn.field_d >> 1) + ArchiveLoadStep.field_p;
           LabeledWidgetContainer.field_L = new int[DungeonRaidScreen.field_A.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = jm.field_c;
@@ -444,7 +444,7 @@ final class MenuSelectionInput {
           if (AccountNameAvailabilityValidator.field_t == 2) {
             d.field_g.initializeSelection(false, param0, -1, -1);
           } else {
-            d.field_g.initializeSelection(false, param0, 0, EmailValidationError.a(-776726687, RaiderSelectionWidget.field_S, eh.field_h));
+            d.field_g.initializeSelection(false, param0, 0, EmailValidationError.a(-776726687, RaiderSelectionWidget.field_S, SpriteAnimation.field_h));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -485,19 +485,19 @@ final class MenuSelectionInput {
           this.field_j = PlainTextTooltip.field_e;
         }
         if (this.field_g != 0 &&
-          la.field_g != 0) {
+          ChatMessage.field_g != 0) {
           if (this.field_j <= 0) {
             this.field_j = FullscreenNoticeType.field_c;
           }
           this.field_j = this.field_j - 1;
         }
         if (no.field_d == 0 &&
-          la.field_g == 0) {
+          ChatMessage.field_g == 0) {
           this.field_g = 0;
         }
         if (this.field_g == 0 &&
           (this.field_f ||
-          cp.field_U)) {
+          RoomConstructionOptionWidget.field_U)) {
           if (param2 >= 0) {
             if (this.field_b == param2) {
             }

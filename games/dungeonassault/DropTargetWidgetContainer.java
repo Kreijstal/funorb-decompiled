@@ -78,11 +78,11 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           AccountNameAvailabilityValidator.field_n = 0;
           return;
         }
-        DropTargetWidgetContainer.h(-16);
+        DropTargetWidgetContainer.clearDropTargetStatics(-16);
         AccountNameAvailabilityValidator.field_n = 0;
     }
 
-    public static void h(int param0) {
+    public static void clearDropTargetStatics(int param0) {
         field_J = null;
         if (param0 == 31029) {
           field_K = null;

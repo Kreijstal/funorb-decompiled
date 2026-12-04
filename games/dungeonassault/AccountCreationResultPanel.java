@@ -28,12 +28,12 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         sn.field_a = null;
         if (param0 == 61270) {
           LoginRequestType.field_b = null;
-          cp.field_Q = null;
+          RoomConstructionOptionWidget.field_Q = null;
           return;
         }
         field_Ub = (String) null;
         LoginRequestType.field_b = null;
-        cp.field_Q = null;
+        RoomConstructionOptionWidget.field_Q = null;
     }
 
     final boolean advanceDialogAnimation(byte param0) {
@@ -159,7 +159,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           if (param1 != 98) {
             field_Pb = (DungeonTileState) null;
           }
-          up.b(-121);
+          DualLinkDeque.b(-121);
           this.closeDialog((byte) 77);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "jb.FA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
@@ -342,7 +342,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return EmailFormatValidator.field_m;
         }
         if (param1 == 25) {
-          return fl.field_j;
+          return ScaledAnimationFrameCache.field_j;
         }
         if (param1 == 26) {
           return InteractiveWidget.field_G;

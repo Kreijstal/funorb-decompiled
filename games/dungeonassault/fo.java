@@ -3,7 +3,7 @@
  */
 final class fo {
     static int[] field_c;
-    static nn field_d;
+    static ButtonSelectionGroup field_d;
     static int field_b;
     static RgbSprite field_a;
 

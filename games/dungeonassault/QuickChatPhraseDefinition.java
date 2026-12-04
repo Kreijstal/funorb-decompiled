@@ -13,7 +13,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
     static String field_x;
     private int[] field_E;
 
-    public static void e(byte param0) {
+    public static void clearQuickChatPhraseStatics(byte param0) {
         if (param0 < 83) {
           QuickChatPhraseDefinition.resetFrameTimingHistory(-70);
         }
@@ -254,7 +254,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             if (param0 == 8) {
               param0 = 2;
               if (!MenuScreen.field_t) {
-                param2 = DungeonLoginDialog.field_s;
+                param2 = RaidPartySelectionDialog.field_s;
               } else {
                 param2 = d.field_b;
               }

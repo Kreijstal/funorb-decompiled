@@ -14,7 +14,7 @@ final class DungeonTileState {
     int field_g;
     int field_r;
     static String field_b;
-    ac field_h;
+    DungeonRoomType field_h;
     static String field_e;
     static String field_k;
     static String field_d;

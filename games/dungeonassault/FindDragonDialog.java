@@ -3,7 +3,7 @@
  */
 final class FindDragonDialog extends DungeonModalDialog {
     private pp field_n;
-    static eh field_v;
+    static SpriteAnimation field_v;
     static long field_s;
     private pp field_r;
     static int field_p;
@@ -38,7 +38,7 @@ final class FindDragonDialog extends DungeonModalDialog {
         int var3 = this.field_j + 10;
         IntrusiveNode.field_c.drawCentred(Raider.field_l.toUpperCase(), var2, var3 + IntrusiveNode.field_c.field_H, 16777215, -1);
         var3 = var3 + IntrusiveNode.field_c.field_H;
-        la.field_b.drawParagraph(LoginCredentials.field_k, 20 + this.field_k, var3, -40 + this.field_a, this.field_i + this.field_j - var3 - (24 + jm.field_i.field_v * 2), 16777215, -1, 1, 1, la.field_b.field_H);
+        ChatMessage.field_b.drawParagraph(LoginCredentials.field_k, 20 + this.field_k, var3, -40 + this.field_a, this.field_i + this.field_j - var3 - (24 + jm.field_i.field_v * 2), 16777215, -1, 1, 1, ChatMessage.field_b.field_H);
         int var4 = this.field_k + (this.field_a - 200 >> 1);
         int var5 = 60 + var3;
         int var6 = -121 / ((41 - param0) / 63);
@@ -51,7 +51,7 @@ final class FindDragonDialog extends DungeonModalDialog {
             var7 = var9 + "|";
           }
           var8 = this.field_u.length() <= 12 ? 16777215 : 16711680;
-          la.field_b.drawString(var7, var4, (la.field_b.field_H + 20 >> 1) + var5, var8, -1);
+          ChatMessage.field_b.drawString(var7, var4, (ChatMessage.field_b.field_H + 20 >> 1) + var5, var8, -1);
         }
     }
 
@@ -64,7 +64,7 @@ final class FindDragonDialog extends DungeonModalDialog {
           if (!param0) {
             return;
           }
-          field_v = (eh) null;
+          field_v = (SpriteAnimation) null;
           return;
         }
         if (mm.field_t == 13) {
@@ -73,7 +73,7 @@ final class FindDragonDialog extends DungeonModalDialog {
           if (!param0) {
             return;
           }
-          field_v = (eh) null;
+          field_v = (SpriteAnimation) null;
           return;
         }
         if (85 == mm.field_t) {
@@ -83,28 +83,28 @@ final class FindDragonDialog extends DungeonModalDialog {
           if (!param0) {
             return;
           }
-          field_v = (eh) null;
+          field_v = (SpriteAnimation) null;
           return;
         }
         if (this.field_u.length() >= 12) {
           if (!param0) {
             return;
           }
-          field_v = (eh) null;
+          field_v = (SpriteAnimation) null;
           return;
         }
         if (!pe.a((CharSequence) ((Object) this.field_u), ob.field_Yb, (byte) -105)) {
           if (!param0) {
             return;
           }
-          field_v = (eh) null;
+          field_v = (SpriteAnimation) null;
           return;
         }
         discarded$0 = this.field_u.append(ob.field_Yb);
         if (!param0) {
           return;
         }
-        field_v = (eh) null;
+        field_v = (SpriteAnimation) null;
         return;
     }
 
@@ -122,7 +122,7 @@ final class FindDragonDialog extends DungeonModalDialog {
         int var2_int = 0;
         try {
           this.field_u = new StringBuilder(param0);
-          var2_int = 88 + 2 * jm.field_i.field_v + oj.a(LoginCredentials.field_k, -1, new int[]{300}, la.field_b) * la.field_b.field_H;
+          var2_int = 88 + 2 * jm.field_i.field_v + oj.a(LoginCredentials.field_k, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H;
           this.centerDialogInGameArea(350, 0, var2_int);
           this.field_d = false;
           this.field_r = ValidationStatusWidget.a(this.field_k + 10 + (-10 + (this.field_a >> 1) - jm.field_i.field_y >> 1), this.field_i + (this.field_j - 16) - jm.field_i.field_v, IntrusiveNode.field_c, jm.field_i, -85, Raider.field_l);

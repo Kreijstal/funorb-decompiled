@@ -104,7 +104,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 ArchiveNetworkClient.field_b = param1;
                 var2 = rp.readNamedGameTextBytes("loginm3", param0 ^ -27018);
                 if (var2 != null) {
-                  lh.field_r = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ClientWidgetTheme.field_r = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("loginm2", 45);
                 if (null != var2) {
@@ -1083,11 +1083,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("pleaselogin_member", 88);
                 if (null != var2) {
-                  ve.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  FixedPointVector3.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("invaliduserorpass", 86);
                 if (var2 != null) {
-                  DungeonLoginDialog.field_s = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  RaidPartySelectionDialog.field_s = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("pleasetryagain", 61);
                 if (null != var2) {
@@ -1465,11 +1465,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("create_displayname", 116);
                 if (var2 != null) {
-                  wf.field_B = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  WeightedCacheEntry.field_B = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("create_password", 56);
                 if (null != var2) {
-                  DungeonLoginDialog.field_r = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  RaidPartySelectionDialog.field_r = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("create_password_confirm", 85);
                 if (var2 != null) {
@@ -1485,7 +1485,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("create_age", 82);
                 if (null != var2) {
-                  fl.field_o = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ScaledAnimationFrameCache.field_o = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("create_u13_email", 100);
                 if (null != var2) {
@@ -1537,7 +1537,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("login_username_email", 84);
                 if (null != var2) {
-                  cp.field_T = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  RoomConstructionOptionWidget.field_T = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("login_username", 111);
                 if (var2 != null) {
@@ -1677,7 +1677,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("create_alert_passlength", param0 + 27138);
                 if (null != var2) {
-                  fm.field_j = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  TextTemplateVariables.field_j = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("create_alert_passcontainsname", 125);
                 if (null != var2) {
@@ -2111,7 +2111,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("next", 42);
                 if (null != var2) {
-                  bl.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ArchiveLoadStep.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("graphics_colon", param0 + 27149);
                 if (var2 != null) {

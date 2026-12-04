@@ -7,7 +7,7 @@ final class ul {
     static String field_d;
     static char[] field_c;
 
-    final static void a(la param0, int param1) {
+    final static void a(ChatMessage param0, int param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -30,24 +30,24 @@ final class ul {
             return;
           }
           while (var2_int < 3) {
-            nn.field_j[var2_int] = 0;
+            ButtonSelectionGroup.field_j[var2_int] = 0;
             var2_int++;
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < IntroSequenceScreen.field_x; var2_intLifetime1++) {
             if (param0.field_n == nb.field_a[var2_intLifetime1].field_n) {
               dupTemp$3 = nb.field_a[var2_intLifetime1].b((byte) 115);
-              nn.field_j[dupTemp$3] = nn.field_j[dupTemp$3] + 1;
+              ButtonSelectionGroup.field_j[dupTemp$3] = ButtonSelectionGroup.field_j[dupTemp$3] + 1;
             }
           }
           dupTemp$0 = param0.b((byte) 107);
-          nn.field_j[dupTemp$0] = nn.field_j[dupTemp$0] + 1;
+          ButtonSelectionGroup.field_j[dupTemp$0] = ButtonSelectionGroup.field_j[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; var3 < IntroSequenceScreen.field_x; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (nb.field_a[var3].field_n == param0.field_n) {
               var4 = nb.field_a[var3].b((byte) 104);
-              if (nn.field_j[var4] > DiskArchiveRequest.field_H) {
-                nn.field_j[var4] = nn.field_j[var4] - 1;
+              if (ButtonSelectionGroup.field_j[var4] > DiskArchiveRequest.field_H) {
+                ButtonSelectionGroup.field_j[var4] = ButtonSelectionGroup.field_j[var4] - 1;
                 decompiledFrameRemainder0 = false;
               }
             }

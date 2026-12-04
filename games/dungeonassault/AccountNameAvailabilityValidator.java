@@ -214,7 +214,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = (CharSequence) ((Object) param1);
-          var3 = jg.a(104, var5);
+          var3 = jg.getDisplayNameValidationError(104, var5);
           if (var3 != null) {
             stackIn_2_0 = var3;
             return stackIn_2_0;

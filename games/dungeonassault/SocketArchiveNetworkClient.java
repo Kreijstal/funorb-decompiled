@@ -115,23 +115,23 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               return true;
             }
             this.field_D.checkWriteError(-89);
-            var2 = (NetworkArchiveRequest) (this.field_g.c(13395));
+            var2 = (NetworkArchiveRequest) (this.field_g.beginForward(13395));
             while (var2 != null) {
               this.field_o.position = 0;
               this.field_o.writeByte(6, 1);
               this.field_o.writeLong40(var2.field_o, 836);
               this.field_D.queueWrite(this.field_o.payload, false, 0, this.field_o.payload.length);
-              this.field_p.a(var2, -32711);
-              var2 = (NetworkArchiveRequest) (this.field_g.a((byte) 111));
+              this.field_p.addLast(var2, -32711);
+              var2 = (NetworkArchiveRequest) (this.field_g.nextForward((byte) 111));
             }
-            var2Lifetime1 = (NetworkArchiveRequest) (this.field_d.c(13395));
+            var2Lifetime1 = (NetworkArchiveRequest) (this.field_d.beginForward(13395));
             while (var2Lifetime1 != null) {
               this.field_o.position = 0;
               this.field_o.writeByte(6, 0);
               this.field_o.writeLong40(var2Lifetime1.field_o, 836);
               this.field_D.queueWrite(this.field_o.payload, false, 0, this.field_o.payload.length);
-              this.field_s.a(var2Lifetime1, -32711);
-              var2Lifetime1 = (NetworkArchiveRequest) (this.field_d.a((byte) 102));
+              this.field_s.addLast(var2Lifetime1, -32711);
+              var2Lifetime1 = (NetworkArchiveRequest) (this.field_d.nextForward((byte) 102));
             }
             for (var2_int = 0; var2_int < 100; var2_int++) {
               var3_int = this.field_D.availableBytes(0);
@@ -185,24 +185,24 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                       var12 = (long)var7 + ((long)var6 << 32);
                       var14 = null;
                       if (var11 == 0) {
-                        var14_ref = (NetworkArchiveRequest) (this.field_p.c(13395));
+                        var14_ref = (NetworkArchiveRequest) (this.field_p.beginForward(13395));
                         while (var14_ref != null) {
                           if (~var14_ref.field_o == ~var12) {
                             decompiledFrameCompleted0 = false;
                             break;
                           }
-                          var14_ref = (NetworkArchiveRequest) (this.field_p.a((byte) 117));
+                          var14_ref = (NetworkArchiveRequest) (this.field_p.nextForward((byte) 117));
                         }
                         decompiledFrameRemainder0 = !(decompiledFrameCompleted0);
                       }
                       if ((decompiledFrameRemainder0) &&
                         (decompiledFrameCompleted0)) {
-                        var14_ref = (NetworkArchiveRequest) (this.field_s.c(13395));
+                        var14_ref = (NetworkArchiveRequest) (this.field_s.beginForward(13395));
                         while (var14_ref != null) {
                           if (~var12 == ~var14_ref.field_o) {
                             break;
                           }
-                          var14_ref = (NetworkArchiveRequest) (this.field_s.a((byte) 66));
+                          var14_ref = (NetworkArchiveRequest) (this.field_s.nextForward((byte) 66));
                         }
                       }
                       if (var14_ref == null) {
@@ -361,17 +361,17 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             this.field_i = null;
             this.field_m.position = 0;
             while (true) {
-              var4_ref = (NetworkArchiveRequest) (this.field_p.a(-8));
+              var4_ref = (NetworkArchiveRequest) (this.field_p.removeFirst(-8));
               if (var4_ref != null) {
-                this.field_g.a(var4_ref, -32711);
+                this.field_g.addLast(var4_ref, -32711);
                 continue;
               }
               break;
             }
             while (true) {
-              var4_refLifetime1 = (NetworkArchiveRequest) (this.field_s.a(121));
+              var4_refLifetime1 = (NetworkArchiveRequest) (this.field_s.removeFirst(121));
               if (var4_refLifetime1 != null) {
-                this.field_d.a(var4_refLifetime1, -32711);
+                this.field_d.addLast(var4_refLifetime1, -32711);
                 continue;
               }
               break;
@@ -468,10 +468,10 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     public SocketArchiveNetworkClient() {
     }
 
-    final static eh a(ResourceArchive param0, String param1, String param2, int param3) {
+    final static SpriteAnimation a(ResourceArchive param0, String param1, String param2, int param3) {
         int var7 = 0;
-        eh stackIn_6_0 = null;
-        eh stackIn_8_0 = null;
+        SpriteAnimation stackIn_6_0 = null;
+        SpriteAnimation stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -485,12 +485,12 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        eh var11 = null;
-        eh var13 = null;
+        SpriteAnimation var11 = null;
+        SpriteAnimation var13 = null;
         byte[] var16 = null;
         var10 = DungeonAssault.field_K;
         try {
-          var11 = new eh();
+          var11 = new SpriteAnimation();
           var13 = var11;
           var13.field_i = param1;
           var13.field_b = param2;
@@ -515,7 +515,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             stackIn_8_0 = var13;
             return stackIn_8_0;
           }
-          stackIn_6_0 = (eh) null;
+          stackIn_6_0 = (SpriteAnimation) null;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -38,7 +38,7 @@ final class ie extends IntrusiveNode {
         SecondaryNodeDequeIterator.field_e.addFirst(var1Lifetime1, false);
     }
 
-    public static void d(int param0) {
+    public static void clearButtonGroupLinkStatics(int param0) {
         field_j = null;
         field_i = null;
         field_n = null;

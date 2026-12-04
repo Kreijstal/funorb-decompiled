@@ -10,7 +10,7 @@ final class QuickChatParameterType {
 
     final static QuickChatParameterType[] listQuickChatParameterTypes(int param0) {
         if (param0 == 65280) {
-          return new QuickChatParameterType[]{LoginCredentials.field_c, am.field_b, SocketArchiveNetworkClient.field_y, DebouncedFieldValidator.field_d, kj.field_p, u.field_U, KeyboardInput.field_c, ib.field_h, RegistrationAgreementPane.field_T, ve.field_e, pm.field_l, ContentTransitionDialog.field_wb, ResizableModalDialog.field_hb, lg.field_n};
+          return new QuickChatParameterType[]{LoginCredentials.field_c, am.field_b, SocketArchiveNetworkClient.field_y, DebouncedFieldValidator.field_d, kj.field_p, u.field_U, KeyboardInput.field_c, ib.field_h, RegistrationAgreementPane.field_T, FixedPointVector3.field_e, pm.field_l, ContentTransitionDialog.field_wb, ResizableModalDialog.field_hb, lg.field_n};
         }
         return (QuickChatParameterType[]) null;
     }
@@ -81,7 +81,7 @@ final class QuickChatParameterType {
         this.field_a = param3;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, qh param7) {
+    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, TriangleMesh param7) {
         int stackIn_15_0 = 0;
         int[] stackIn_17_0 = null;
         int stackIn_18_1 = 0;
@@ -127,7 +127,7 @@ final class QuickChatParameterType {
         int var40 = 0;
         int[] var41 = null;
         int var44 = 0;
-        qh var45 = null;
+        TriangleMesh var45 = null;
         int[] var50 = null;
         int[] var55 = null;
         byte[] var61 = null;

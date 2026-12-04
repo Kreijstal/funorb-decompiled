@@ -8,7 +8,7 @@ final class jg {
     static String field_b;
     static String field_e;
 
-    final static String a(int param0, CharSequence param1) {
+    final static String getDisplayNameValidationError(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -43,7 +43,7 @@ final class jg {
         return param1 < 2048 ? AccountCreationResultPanel.field_Tb[2048 - param1] : -AccountCreationResultPanel.field_Tb[param1 - 2048];
     }
 
-    final static RememberedLoginMethod[] b(byte param0) {
+    final static RememberedLoginMethod[] listRememberedLoginMethods(byte param0) {
         if (param0 == 24) {
           return new RememberedLoginMethod[]{RememberedLoginMethod.field_e, ScreenPoint.field_c, rl.field_j};
         }
@@ -51,7 +51,7 @@ final class jg {
         return new RememberedLoginMethod[]{RememberedLoginMethod.field_e, ScreenPoint.field_c, rl.field_j};
     }
 
-    final static boolean a(boolean param0, int param1, int param2, int param3, int param4) {
+    final static boolean isPointerInsideRectangle(boolean param0, int param1, int param2, int param3, int param4) {
         if (param0) {
           return false;
         }
@@ -61,16 +61,16 @@ final class jg {
         if (RaiderSelectionWidget.field_S >= param3 + param1) {
           return false;
         }
-        if (param4 > eh.field_h) {
+        if (param4 > SpriteAnimation.field_h) {
           return false;
         }
-        if (param2 + param4 > eh.field_h) {
+        if (param2 + param4 > SpriteAnimation.field_h) {
           return true;
         }
         return false;
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_b = null;
         field_d = null;
         field_c = null;
@@ -80,7 +80,7 @@ final class jg {
           return;
         }
         CharSequence var2 = (CharSequence) null;
-        jg.a(48, (CharSequence) null);
+        jg.getDisplayNameValidationError(48, (CharSequence) null);
         field_e = null;
         field_a = null;
     }

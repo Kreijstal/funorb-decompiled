@@ -61,7 +61,7 @@ final class il {
           if (pp.isAsciiLetterOrDigit(-63, param1)) {
             return true;
           }
-          var8 = wk.field_f;
+          var8 = ArchiveLoadQueue.field_f;
           var7 = var8;
           var6 = var7;
           var2 = var6;

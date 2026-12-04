@@ -269,7 +269,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
     }
 
     final static void a(String param0, int[] param1, int param2, int param3, int param4, BitmapFont param5) {
-        tf var6 = null;
+        TexturedTitleSprite var6 = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -280,8 +280,8 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         RuntimeException decompiledCaughtException = null;
         RuntimeException var6_ref = null;
         try {
-          var6 = new tf(param5, param0, param1);
-          var6.b(-param5.field_H + param4, 32, param2 - (var6.field_i >> 1));
+          var6 = new TexturedTitleSprite(param5, param0, param1);
+          var6.drawAt(-param5.field_H + param4, 32, param2 - (var6.field_i >> 1));
           if (param3 != 1917623617) {
             field_C = -116;
           }

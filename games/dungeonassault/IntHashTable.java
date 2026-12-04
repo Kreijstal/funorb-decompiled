@@ -30,7 +30,7 @@ final class IntHashTable {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_b = null;
         field_a = null;
         if (param0 > -38) {
@@ -45,7 +45,7 @@ final class IntHashTable {
         int var3;
         var3 = DungeonAssault.field_K;
         jj.b((byte) -103);
-        var1 = SoundCache.findAchievementIconAt(RaiderSelectionWidget.field_S, (byte) -98, eh.field_h);
+        var1 = SoundCache.findAchievementIconAt(RaiderSelectionWidget.field_S, (byte) -98, SpriteAnimation.field_h);
         if (var1 != ak.field_n) {
           ak.field_n = var1;
           if (var1 == -1) {
@@ -55,7 +55,7 @@ final class IntHashTable {
           }
         }
         if (param0 != 0) {
-          IntHashTable.b(-102);
+          IntHashTable.loadDungeonAudioEffects(-102);
         }
         if (1 == no.field_d) {
           var2 = SoundCache.findAchievementIconAt(SoundCache.field_c, (byte) -94, AchievementIconEntry.field_k);
@@ -101,7 +101,7 @@ final class IntHashTable {
             var4 = -var1_int + 6;
             var5 = 0;
             while (var5 < 1 + var1_int) {
-              jm.a(var3, var4, 3, var2);
+              jm.drawDungeonPlanDoorMarkers(var3, var4, 3, var2);
               var5++;
               var4 += 8;
               var2 += 54;
@@ -113,7 +113,7 @@ final class IntHashTable {
             var4Lifetime1 = var1_intLifetime1 * 7 - 42;
             var5Lifetime1 = 0;
             while (13 - var1_intLifetime1 > var5Lifetime1) {
-              jm.a(var3Lifetime1, var4Lifetime1, 3, var2Lifetime1);
+              jm.drawDungeonPlanDoorMarkers(var3Lifetime1, var4Lifetime1, 3, var2Lifetime1);
               var5Lifetime1++;
               var2Lifetime1 += 54;
               var4Lifetime1 += 8;
@@ -174,7 +174,7 @@ final class IntHashTable {
         }
     }
 
-    final static void b(int param0) {
+    final static void loadDungeonAudioEffects(int param0) {
         ProxySocketConnector.field_k = new SoundCache(GuestPlayConfirmationForm.field_W, DualLinkNode.field_r);
         BufferedRandomAccessFile.a(false, 30, "menu_select");
         AnimatedTooltipDisplay.field_v = sh.a(-77, "da_ambience_drip", new int[]{110, 110, 110, 110, 140});
@@ -197,9 +197,9 @@ final class IntHashTable {
         u.field_T[6] = BufferedRandomAccessFile.a(false, 256, "07-take upon yourself");
         u.field_T[7] = BufferedRandomAccessFile.a(false, 256, "08-defend your hoard");
         u.field_T[8] = BufferedRandomAccessFile.a(false, 256, "09-become the dragon king");
-        ScrollableWidgetContainer.a("goblin_defeat", 139, 1, 31353, "goblin_runt_reveal", 136);
+        ScrollableWidgetContainer.loadRaiderRevealAndDefeatAnimations("goblin_defeat", 139, 1, 31353, "goblin_runt_reveal", 136);
         GlowingOrbAnimation.loadRoomAnimationSet(256, 2, 256, -18228, "saurus");
-        ScrollableWidgetContainer.a("goblin_defeat", 139, 3, 31353, "goblin_cleaver_reveal", 125);
+        ScrollableWidgetContainer.loadRaiderRevealAndDefeatAnimations("goblin_defeat", 139, 3, 31353, "goblin_cleaver_reveal", 125);
         GlowingOrbAnimation.loadRoomAnimationSet(197, 4, 170, -18228, "ork");
         to.a(119, -116, 136, 140, "witch", 5);
         GlowingOrbAnimation.loadRoomAnimationSet(125, 6, 115, -18228, "beastman");
@@ -212,7 +212,7 @@ final class IntHashTable {
         GlowingOrbAnimation.loadRoomAnimationSet(200, 13, 200, -18228, "ogre");
         to.a(138, -110, 214, 134, "enchantress", 14);
         GlowingOrbAnimation.loadRoomAnimationSet(256, 15, 256, -18228, "saurus");
-        ScrollableWidgetContainer.a("ork_defeat", 197, 16, 31353, "ork_reveal", 170);
+        ScrollableWidgetContainer.loadRaiderRevealAndDefeatAnimations("ork_defeat", 197, 16, 31353, "ork_reveal", 170);
         ByteArrayPoolSupport.a(165, "troll_defeat", 17, 149, 127, 165, "troll_reveal", "troll_reveal");
         to.a(160, param0 ^ -119, 134, 130, "northman_ranger", 18);
         to.a(100, -120, 146, 134, "dwarf_renegade", 19);
@@ -250,9 +250,9 @@ final class IntHashTable {
         DisplayMode.a(114, 32, 114, "vampire_lord", -1);
         DisplayMode.a(103, 33, 116, "hell_beast", -1);
         DisplayMode.a(97, 34, 100, "demon_lord", -1);
-        InstructionsScreen.a(160, -51, "tripwire_bell", 35);
-        InstructionsScreen.a(60, 124, "hallofglass", 36);
-        InstructionsScreen.a(58, 110, "magical_guardian", 37);
+        InstructionsScreen.loadGuardianRoomSound(160, -51, "tripwire_bell", 35);
+        InstructionsScreen.loadGuardianRoomSound(60, 124, "hallofglass", 36);
+        InstructionsScreen.loadGuardianRoomSound(58, 110, "magical_guardian", 37);
         lg.a(63, 200, "hidden_pit", 4);
         lg.a(63, 125, "snakes", 5);
         lg.a(63, 178, "hidden_nails", 6);

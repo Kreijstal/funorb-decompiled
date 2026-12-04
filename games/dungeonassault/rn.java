@@ -10,7 +10,7 @@ final class rn {
     static String field_e;
     static volatile boolean field_b;
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_g = null;
         if (param0 != 64) {
           rn.a(93);
@@ -70,7 +70,7 @@ final class rn {
         if (param0 > -66) {
           return -64;
         }
-        return wk.field_g;
+        return ArchiveLoadQueue.field_g;
     }
 
     static {

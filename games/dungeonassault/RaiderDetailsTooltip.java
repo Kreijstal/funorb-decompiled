@@ -65,15 +65,15 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
         String var17_ref_StringLifetime1;
         var19 = DungeonAssault.field_K;
         NormalMappedRenderTargetStack.saveRenderTarget();
-        var21 = jn.a(this.field_k.field_G, new int[]{param1}, -102, la.field_b);
+        var21 = jn.a(this.field_k.field_G, new int[]{param1}, -102, ChatMessage.field_b);
         var3 = var21;
         var4 = null;
         var5 = null;
         var6 = new String[this.field_k.field_A.length][];
         var7 = new String[this.field_k.field_A.length][];
         var8 = var21.length;
-        var9 = la.field_b.field_E + (var8 + 2) * la.field_b.field_H;
-        var10 = la.field_b.field_H;
+        var9 = ChatMessage.field_b.field_E + (var8 + 2) * ChatMessage.field_b.field_H;
+        var10 = ChatMessage.field_b.field_H;
         if (null != this.field_i) {
           stackIn_6_0 = (this.field_i.canUseRaiderAbility(0, this.field_f)) ? 1 : 0;
         } else {
@@ -100,11 +100,11 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
           var22 = this.field_k.field_d;
           var16_ref_String = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var22[0]}, SoundCache.field_g, 30496);
           var17_ref_String = InteractiveWidget.field_H.substituteNamedPlaceholders(StandardContentDialog.substituteIndexedPlaceholders(new String[]{var14_ref_String}, var22[1], 30496), (byte) -48);
-          var24 = jn.a(var16_ref_String, new int[]{param1}, -118, la.field_b);
+          var24 = jn.a(var16_ref_String, new int[]{param1}, -118, ChatMessage.field_b);
           var4 = var24;
-          var23 = jn.a(var17_ref_String, new int[]{param1}, -75, la.field_b);
+          var23 = jn.a(var17_ref_String, new int[]{param1}, -75, ChatMessage.field_b);
           var5 = var23;
-          var9 = var9 + la.field_b.field_H * (var23.length + (var24.length + 2));
+          var9 = var9 + ChatMessage.field_b.field_H * (var23.length + (var24.length + 2));
           if (var11 != 0) {
             var9 = var9 + DungeonOverviewScreen.field_v.field_H;
           }
@@ -114,9 +114,9 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
           var25 = this.field_k.field_D[var14];
           var17_ref_StringLifetime1 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var25[0]}, EditableTextField.field_J, 30496);
           var18_ref_String = InteractiveWidget.field_H.substituteNamedPlaceholders(StandardContentDialog.substituteIndexedPlaceholders(new String[]{var15_ref_String}, var25[1], 30496), (byte) -48);
-          var6[var14] = jn.a(var17_ref_StringLifetime1, new int[]{param1}, -80, la.field_b);
-          var7[var14] = jn.a(var18_ref_String, new int[]{param1}, IntrusiveDeque.bitwiseXor(param0, -16777100), la.field_b);
-          var9 = var9 + (2 + var6[var14].length + var7[var14].length) * la.field_b.field_H;
+          var6[var14] = jn.a(var17_ref_StringLifetime1, new int[]{param1}, -80, ChatMessage.field_b);
+          var7[var14] = jn.a(var18_ref_String, new int[]{param1}, IntrusiveDeque.bitwiseXor(param0, -16777100), ChatMessage.field_b);
+          var9 = var9 + (2 + var6[var14].length + var7[var14].length) * ChatMessage.field_b.field_H;
         }
         if (var12 != 0) {
           var9 = var9 + 2 * DungeonOverviewScreen.field_v.field_H;
@@ -124,22 +124,22 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
         var26 = new RgbSprite(param1, var9);
         var26.bindAsRenderTarget();
         DungeonOverviewScreen.field_v.drawCentred(this.field_k.field_F.toUpperCase(), param1 >> 1, var10, param0, -1);
-        var10 = var10 + la.field_b.field_H * 2;
+        var10 = var10 + ChatMessage.field_b.field_H * 2;
         var27 = var21;
         for (var16 = 0; var27.length > var16; var16++) {
           var28 = var27[var16];
-          la.field_b.drawCentred(var28, param1 >> 1, var10, 16777215, -1);
-          var10 = var10 + la.field_b.field_H;
+          ChatMessage.field_b.drawCentred(var28, param1 >> 1, var10, 16777215, -1);
+          var10 = var10 + ChatMessage.field_b.field_H;
         }
         if (var13 != null) {
-          var10 = var10 + la.field_b.field_H;
+          var10 = var10 + ChatMessage.field_b.field_H;
           var29 = var13;
           for (var16Lifetime1 = 0; var29.length > var16Lifetime1; var16Lifetime1++) {
             var30 = var29[var16Lifetime1];
             var18 = DungeonOverviewScreen.field_v.stringWidth(var30.field_b) + 24;
-            var30.field_c.drawGrayModulated(param1 - var18 >> 1, -(-var30.field_c.field_v + 3 * la.field_b.field_H >> 1) + var10, var30.field_a);
+            var30.field_c.drawGrayModulated(param1 - var18 >> 1, -(-var30.field_c.field_v + 3 * ChatMessage.field_b.field_H >> 1) + var10, var30.field_a);
             DungeonOverviewScreen.field_v.drawString(var30.field_b, (-var18 + param1 >> 1) + 24, var10, var30.field_a, -1);
-            var10 = var10 + la.field_b.field_H;
+            var10 = var10 + ChatMessage.field_b.field_H;
           }
         }
         if (var12 != 0) {
@@ -151,7 +151,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
           var31 = (Object[]) var4;
           for (var16Lifetime2 = 0; var16Lifetime2 < var31.length; var16Lifetime2++) {
             var32 = var31[var16Lifetime2];
-            var10 = var10 + la.field_b.field_H;
+            var10 = var10 + ChatMessage.field_b.field_H;
             DungeonOverviewScreen.field_v.drawCentred((String) (var32), param1 >> 1, var10, 1543051, -1);
           }
           if (var11 != 0) {
@@ -162,8 +162,8 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
           var33 = (Object[]) var5;
           for (var16Lifetime2Lifetime1 = 0; var33.length > var16Lifetime2Lifetime1; var16Lifetime2Lifetime1++) {
             var34 = var33[var16Lifetime2Lifetime1];
-            la.field_b.drawCentred((String) (var34), param1 >> 1, var10, 16777215, -1);
-            var10 = var10 + la.field_b.field_H;
+            ChatMessage.field_b.drawCentred((String) (var34), param1 >> 1, var10, 16777215, -1);
+            var10 = var10 + ChatMessage.field_b.field_H;
           }
         }
         for (var15 = 0; var15 < this.field_k.field_A.length; var15++) {
@@ -179,8 +179,8 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
           var17Lifetime1 = var20;
           while (var20 < var37.length) {
             var38 = var37[var20];
-            la.field_b.drawCentred(var38, param1 >> 1, var10, 16777215, -1);
-            var10 = var10 + la.field_b.field_H;
+            ChatMessage.field_b.drawCentred(var38, param1 >> 1, var10, 16777215, -1);
+            var10 = var10 + ChatMessage.field_b.field_H;
             var20++;
           }
         }
@@ -199,7 +199,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
           return;
         }
         try {
-          param1.showTooltipSprite(var3, var3.field_v + 8, false, 110, -la.field_b.field_H + param1.field_y >> 1);
+          param1.showTooltipSprite(var3, var3.field_v + 8, false, 110, -ChatMessage.field_b.field_H + param1.field_y >> 1);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "fc.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -255,7 +255,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
           var21 = (Object[]) var2;
           for (var9 = 0; var9 < var21.length; var9++) {
             var22 = var21[var9];
-            var5 = var5 + la.field_b.field_H;
+            var5 = var5 + ChatMessage.field_b.field_H;
             DungeonOverviewScreen.field_v.drawCentred((String) (var22), 100, var5, 16777215, -1);
           }
         }
@@ -306,7 +306,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
             field_l = (String) null;
           }
           mn.a(param8, param17, param10, -8);
-          tk.a(param2, -122, param7, param4);
+          IntroSlideshow.a(param2, -122, param7, param4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

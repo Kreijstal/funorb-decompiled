@@ -49,9 +49,9 @@ final class df {
         return (int)(-16912800L + kd.correctedCurrentTimeMillis(-2456) / 60000L);
     }
 
-    final static qh a(boolean param0, CipherPacketBuffer param1) {
+    final static TriangleMesh a(boolean param0, CipherPacketBuffer param1) {
         int var7 = 0;
-        qh stackIn_27_0 = null;
+        TriangleMesh stackIn_27_0 = null;
         RuntimeException stackIn_30_0 = null;
         StringBuilder stackIn_30_1 = null;
         String stackIn_31_2 = null;
@@ -60,7 +60,7 @@ final class df {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        qh var5 = null;
+        TriangleMesh var5 = null;
         int var6 = 0;
         int var8 = 0;
         var8 = DungeonAssault.field_K;
@@ -71,7 +71,7 @@ final class df {
           }
           var3 = jl.a(param1, -123) ? 1 : 0;
           var4 = jl.a(param1, 90) ? 1 : 0;
-          var5 = new qh();
+          var5 = new TriangleMesh();
           var5.field_B = (short)param1.readBits(-101, 16);
           var5.field_L = aj.a(param1, var5.field_L, (byte) 31, 16);
           var5.field_S = aj.a(param1, var5.field_S, (byte) 31, 16);
@@ -135,7 +135,7 @@ final class df {
 
     final static void a(byte param0, HuffmanDecoder param1) {
         try {
-          qh.field_G = param1;
+          TriangleMesh.field_G = param1;
           if (param0 != 11) {
             CipherPacketBuffer var3 = (CipherPacketBuffer) null;
             df.a(true, (CipherPacketBuffer) null);
@@ -145,7 +145,7 @@ final class df {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_d = null;
         field_b = null;
         field_g = null;

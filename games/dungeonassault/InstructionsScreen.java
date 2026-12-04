@@ -4,10 +4,10 @@
 final class InstructionsScreen extends DungeonAssaultScreen {
     static String field_t;
     static DungeonTooltip[] field_r;
-    private tf[] field_w;
+    private TexturedTitleSprite[] field_w;
     private RgbSprite field_v;
     private DungeonModalDialog field_z;
-    private tf field_A;
+    private TexturedTitleSprite field_A;
     private RgbSprite field_C;
     static ResourceArchive field_u;
     private rh field_s;
@@ -16,7 +16,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
     static String field_x;
     private rh field_D;
 
-    private final int a(int param0, byte param1) {
+    private final int getInstructionOptionRight(int param0, byte param1) {
         int var3 = 120;
         if (param1 != -93) {
           return -30;
@@ -25,18 +25,18 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         if (var4 == 27) {
           var3 = MusicPatchEnvelope.field_j.field_y;
         }
-        return var3 + this.a((byte) -4, param0);
+        return var3 + this.getInstructionOptionLeft((byte) -4, param0);
     }
 
     final static java.awt.Canvas getActiveCanvas(boolean param0) {
         if (param0) {
           String var2 = (String) null;
-          InstructionsScreen.a(105, -61, (String) null, 118);
+          InstructionsScreen.loadGuardianRoomSound(105, -61, (String) null, 118);
         }
         return RegistrationAgreementPane.field_R == null ? AwtRasterBuffer.field_h : (java.awt.Canvas) ((Object) RegistrationAgreementPane.field_R);
     }
 
-    private final int a(boolean param0, int param1) {
+    private final int getInstructionOptionTop(boolean param0, int param1) {
         int var3;
         if (param0) {
           return -14;
@@ -59,12 +59,12 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         int var6;
         var6 = DungeonAssault.field_K;
         for (var4 = 0; var4 < ProgressMessageDialog.field_Fb.length; var4++) {
-          var5 = this.a(false, var4);
+          var5 = this.getInstructionOptionTop(false, var4);
           if (MouseWheelInput.a(var4, (byte) -124) &&
-            param2 >= this.a((byte) -4, var4) &&
-            param2 < this.a(var4, (byte) -93) &&
+            param2 >= this.getInstructionOptionLeft((byte) -4, var4) &&
+            param2 < this.getInstructionOptionRight(var4, (byte) -93) &&
             param0 >= var5 &&
-            param0 < this.c(param1 - 86, var4) + var5) {
+            param0 < this.getInstructionOptionHeight(param1 - 86, var4) + var5) {
             return var4;
           }
         }
@@ -74,7 +74,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         return -1;
     }
 
-    private final void a(boolean param0, int param1, int param2) {
+    private final void drawInstructionOptionLabel(boolean param0, int param1, int param2) {
         int[] stackIn_3_0 = null;
         int var4;
         String var5;
@@ -90,9 +90,9 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         var4 = ProgressMessageDialog.field_Fb[param1];
         var5 = this.getMenuActionLabel(-13, var4);
         var6 = IntrusiveNode.field_c.stringWidth(var5);
-        var7 = this.a((byte) -4, param1);
-        var8 = this.a(param1, (byte) -93);
-        var9 = this.a(false, param1);
+        var7 = this.getInstructionOptionLeft((byte) -4, param1);
+        var8 = this.getInstructionOptionRight(param1, (byte) -93);
+        var9 = this.getInstructionOptionTop(false, param1);
         var10 = var8 - (-var7 + var6) >> 1;
         if (!param0) {
           stackIn_3_0 = RegistrationAgreementPane.field_M;
@@ -105,13 +105,13 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         if (null == this.field_w[param1] ||
           var5 != this.field_w[param1].field_f ||
           this.field_w[param1].field_h != var11) {
-          this.field_w[param1] = new tf(IntrusiveNode.field_c, var5, var14);
+          this.field_w[param1] = new TexturedTitleSprite(IntrusiveNode.field_c, var5, var14);
         }
         MusicPatchEnvelope.field_j.draw(640 - MusicPatchEnvelope.field_j.field_y >> 1, var9 - 4);
-        this.field_w[param1].b(var9, 32, var10);
+        this.field_w[param1].drawAt(var9, 32, var10);
         if (param0) {
           if (param1 != this.field_y) {
-            this.b(param1, -118);
+            this.cacheHighlightedInstructionLabel(param1, -118);
           }
           this.field_v.drawAdditive(var10, var9, 64);
           var12 = (int)((1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a)) * 128.0);
@@ -136,18 +136,18 @@ final class InstructionsScreen extends DungeonAssaultScreen {
           !param0) {
           while (ProxySocketConnector.b((byte) 47)) {
             if (mm.field_t == 13) {
-              DungeonImageButton.a(LoginCredentials.field_f, 0, LoginCredentials.field_f, false);
+              DungeonImageButton.switchDungeonScreen(LoginCredentials.field_f, 0, LoginCredentials.field_f, false);
               continue;
             }
             this.handleScreenKeyPress();
             if (ProgressMessageDialog.field_Jb.field_b == -1) {
               continue;
             }
-            this.b(false, 240, ProgressMessageDialog.field_Jb.field_b);
+            this.activateInstructionOption(false, 240, ProgressMessageDialog.field_Jb.field_b);
           }
-          ProgressMessageDialog.field_Jb.updatePointerSelection(-7734, this.findInstructionsMenuItemAt(AchievementIconEntry.field_k, (byte) 116, SoundCache.field_c), this.findInstructionsMenuItemAt(eh.field_h, (byte) 116, RaiderSelectionWidget.field_S));
+          ProgressMessageDialog.field_Jb.updatePointerSelection(-7734, this.findInstructionsMenuItemAt(AchievementIconEntry.field_k, (byte) 116, SoundCache.field_c), this.findInstructionsMenuItemAt(SpriteAnimation.field_h, (byte) 116, RaiderSelectionWidget.field_S));
           if (-1 != ProgressMessageDialog.field_Jb.field_b) {
-            this.b(true, 240, ProgressMessageDialog.field_Jb.field_b);
+            this.activateInstructionOption(true, 240, ProgressMessageDialog.field_Jb.field_b);
           }
         }
     }
@@ -162,10 +162,10 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         if (ProgressMessageDialog.field_Jb.field_b != -1) {
           var2 = ProgressMessageDialog.field_Jb.field_b;
         }
-        ProgressMessageDialog.field_Jb.initializeSelection(false, param0, var2, this.findInstructionsMenuItemAt(eh.field_h, (byte) 116, RaiderSelectionWidget.field_S));
+        ProgressMessageDialog.field_Jb.initializeSelection(false, param0, var2, this.findInstructionsMenuItemAt(SpriteAnimation.field_h, (byte) 116, RaiderSelectionWidget.field_S));
         this.field_D = new rh(58, 394, 80, 160, 255, 197376, 240);
         this.field_s = new rh(580, 394, 80, 160, 255, 197376, 240);
-        this.field_w = new tf[ProgressMessageDialog.field_Jb.field_i];
+        this.field_w = new TexturedTitleSprite[ProgressMessageDialog.field_Jb.field_i];
         this.field_z = new DungeonModalDialog();
         NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_e);
         GlowingOrbAnimation.drawDecoratedInterfaceFrame(false, -128);
@@ -186,7 +186,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         NormalMappedRenderTargetStack.restoreRenderTarget();
     }
 
-    private final int c(int param0, int param1) {
+    private final int getInstructionOptionHeight(int param0, int param1) {
         if (param0 != 30) {
           return -57;
         }
@@ -218,7 +218,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         for (var2 = 0; var2 < -1 + ProgressMessageDialog.field_Jb.field_i; var2++) {
           if (MouseWheelInput.a(var2, (byte) -124)) {
             stackIn_9_1 = (var2 == ProgressMessageDialog.field_Jb.field_b) && (!ByteArrayPoolSupport.field_e);
-            this.c(stackIn_9_1, -33, var2);
+            this.drawInstructionOptionFrame(stackIn_9_1, -33, var2);
           }
         }
         oe.field_m.draw(24, 383);
@@ -241,21 +241,21 @@ final class InstructionsScreen extends DungeonAssaultScreen {
             this.a(stackIn_22_1, stackIn_22_2, stackIn_23_3);
           }
         }
-        na.field_w.a(320, 25, 1699);
+        na.field_w.drawCentered(320, 25, 1699);
         if (this.field_A == null ||
           this.field_A.field_f != ie.field_j[mo.field_e]) {
-          this.field_A = new tf(IntrusiveNode.field_c, ie.field_j[mo.field_e], ag.field_c);
+          this.field_A = new TexturedTitleSprite(IntrusiveNode.field_c, ie.field_j[mo.field_e], ag.field_c);
         }
-        this.field_A.b(90, 32, 87);
-        this.a(87, 3740, 200, DungeonTooltip.field_a[mo.field_e], 446, 125);
-        wk.a(552, DropTargetWidgetContainer.a(mo.field_e, 77), IntrusiveNode.field_c, 366, ag.field_c, 31139);
+        this.field_A.drawAt(90, 32, 87);
+        this.drawWrappedInstructionText(87, 3740, 200, DungeonTooltip.field_a[mo.field_e], 446, 125);
+        ArchiveLoadQueue.a(552, DropTargetWidgetContainer.a(mo.field_e, 77), IntrusiveNode.field_c, 366, ag.field_c, 31139);
         if (ByteArrayPoolSupport.field_e) {
           this.field_z.renderDialogBackgroundBuffer((byte) -64);
           var2Lifetime2 = ProgressMessageDialog.field_Jb.field_i - 1;
           InstructionsScreen.applyScreenLighting();
           this.field_z.drawDialog(106);
           stackIn_33_1 = (ProgressMessageDialog.field_Jb.field_b == var2Lifetime2);
-          this.a(stackIn_33_1, var2Lifetime2, 0);
+          this.drawInstructionOptionLabel(stackIn_33_1, var2Lifetime2, 0);
           var3 = null;
           var4 = null;
           if (this.field_B == 2) {
@@ -286,14 +286,14 @@ final class InstructionsScreen extends DungeonAssaultScreen {
           }
           WidgetStyle.drawStyledHeading(0, (String) (var4), RegistrationAgreementPane.field_M, 30 + var6, IntrusiveNode.field_c, var5 + var7);
           var7 = var7 + (5 + var5);
-          la.field_b.drawParagraph((String) (var3), 30 + var6, var7, var8 - 60, -30 + var9, 16777215, -1, 0, 0, la.field_b.field_H + la.field_b.field_E);
+          ChatMessage.field_b.drawParagraph((String) (var3), 30 + var6, var7, var8 - 60, -30 + var9, 16777215, -1, 0, 0, ChatMessage.field_b.field_H + ChatMessage.field_b.field_E);
         }
         oh.drawHoveredTooltipOverlay((byte) 36);
         this.field_D.d();
         this.field_s.d();
     }
 
-    private final void c(boolean param0, int param1, int param2) {
+    private final void drawInstructionOptionFrame(boolean param0, int param1, int param2) {
         int stackIn_8_0 = 0;
         int var4;
         int var5;
@@ -302,10 +302,10 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         int var8;
         int var9;
         int var10;
-        var4 = this.a((byte) -4, param2);
-        var5 = this.a(param2, (byte) -93);
-        var6 = this.a(false, param2);
-        var7 = this.c(30, param2);
+        var4 = this.getInstructionOptionLeft((byte) -4, param2);
+        var5 = this.getInstructionOptionRight(param2, (byte) -93);
+        var6 = this.getInstructionOptionTop(false, param2);
+        var7 = this.getInstructionOptionHeight(30, param2);
         SoftwareRasterizer.drawRectangleOutline(-4 + var4, -6 + var6, 8 + (var5 - var4), 8 + var7, 0);
         InstructionsScreen.blendFilledRectangleWithStoredAlpha(var4, var6 - 2, -var4 + var5, var7, 8421504, 128, 128);
         var9 = 106 % ((param1 - 71) / 37);
@@ -328,10 +328,10 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         InstructionsScreen.drawInsetPanelShadow(var4, var6 - 2, var5 - var4, var7, 224, 64, 3, 128);
     }
 
-    final static void a(int param0, int param1, String param2, int param3) {
+    final static void loadGuardianRoomSound(int param0, int param1, String param2, int param3) {
         cf dupTemp$0 = null;
         int var5 = 99 % ((3 - param1) / 34);
-        ac var4 = gh.field_i[param3];
+        DungeonRoomType var4 = gh.field_i[param3];
         if (var4 == null) {
           return;
         }
@@ -344,7 +344,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         }
     }
 
-    private final void b(int param0, int param1) {
+    private final void cacheHighlightedInstructionLabel(int param0, int param1) {
         int var3 = ProgressMessageDialog.field_Fb[param0];
         String var4 = this.getMenuActionLabel(-13, var3);
         int var5 = IntrusiveNode.field_c.stringWidth(var4);
@@ -361,9 +361,9 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         this.field_y = param0;
     }
 
-    private final int a(byte param0, int param1) {
+    private final int getInstructionOptionLeft(byte param0, int param1) {
         if (param0 != -4) {
-          this.a(true, -67, -118);
+          this.drawInstructionOptionLabel(true, -67, -118);
         }
         int var3 = ProgressMessageDialog.field_Fb[param1];
         if (var3 == 27) {
@@ -462,7 +462,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         field_u = null;
     }
 
-    private final void a(int param0, int param1, int param2, String param3, int param4, int param5) {
+    private final void drawWrappedInstructionText(int param0, int param1, int param2, String param3, int param4, int param5) {
         int var10 = 0;
         String[] var7 = null;
         int var8 = 0;
@@ -476,20 +476,20 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         RuntimeException var7_ref = null;
         var12 = DungeonAssault.field_K;
         try {
-          var7 = jn.a(param3, new int[]{param4}, param1 - 3847, la.field_b);
+          var7 = jn.a(param3, new int[]{param4}, param1 - 3847, ChatMessage.field_b);
           if (param1 != 3740) {
             return;
           }
-          var8 = la.field_b.field_H + param5;
+          var8 = ChatMessage.field_b.field_H + param5;
           var9 = var7;
           for (var10 = 0; var9.length > var10; var10++) {
             var11 = var9[var10];
-            if (param4 * 3 >> 2 <= la.field_b.stringWidth(var11)) {
-              la.field_b.drawString(var11, param0, var8, 16777215, -1);
+            if (param4 * 3 >> 2 <= ChatMessage.field_b.stringWidth(var11)) {
+              ChatMessage.field_b.drawString(var11, param0, var8, 16777215, -1);
             } else {
-              la.field_b.drawString(var11, param0, var8, 16777215, -1);
+              ChatMessage.field_b.drawString(var11, param0, var8, 16777215, -1);
             }
-            var8 = var8 + (la.field_b.field_E + la.field_b.field_H);
+            var8 = var8 + (ChatMessage.field_b.field_E + ChatMessage.field_b.field_H);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -506,7 +506,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         }
     }
 
-    private final void b(boolean param0, int param1, int param2) {
+    private final void activateInstructionOption(boolean param0, int param1, int param2) {
         int discarded$1 = 0;
         int var4;
         int var9;
@@ -516,7 +516,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         int var8;
         var9 = DungeonAssault.field_K;
         if (param1 != 240) {
-          discarded$1 = this.a(false, 31);
+          discarded$1 = this.getInstructionOptionTop(false, 31);
         }
         var4 = ProgressMessageDialog.field_Fb[param2];
         if (ProgressMessageDialog.field_Jb.isActivationRequested(param1 ^ 176) &&
@@ -581,9 +581,9 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         if (param0 != 1) {
           return;
         }
-        var7 = this.a((byte) -4, param1);
-        var8 = this.a(param1, (byte) -93);
-        var9 = this.a(false, param1);
+        var7 = this.getInstructionOptionLeft((byte) -4, param1);
+        var8 = this.getInstructionOptionRight(param1, (byte) -93);
+        var9 = this.getInstructionOptionTop(false, param1);
         var10 = -var6 + (var8 + var7) >> 1;
         if (param2) {
           stackIn_5_0 = ml.field_b;
@@ -596,12 +596,12 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         if (null == this.field_w[param1] ||
           var5 != this.field_w[param1].field_f ||
           this.field_w[param1].field_h != var11) {
-          this.field_w[param1] = new tf(IntrusiveNode.field_c, var5, var14);
+          this.field_w[param1] = new TexturedTitleSprite(IntrusiveNode.field_c, var5, var14);
         }
-        this.field_w[param1].b(var9, param0 ^ 33, var10);
+        this.field_w[param1].drawAt(var9, param0 ^ 33, var10);
         if (param2) {
           if (this.field_y != param1) {
-            this.b(param1, -114);
+            this.cacheHighlightedInstructionLabel(param1, -114);
           }
           this.field_v.drawAdditive(var10, var9, 64);
           var12 = (int)(128.0 * (1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a)));

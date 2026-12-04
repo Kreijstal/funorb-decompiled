@@ -61,7 +61,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             return null;
           }
           if (this.field_i != null) {
-            vj.a((byte) 121, eh.field_h, -this.field_U + (this.field_x + RaiderSelectionWidget.field_S));
+            vj.a((byte) 121, SpriteAnimation.field_h, -this.field_U + (this.field_x + RaiderSelectionWidget.field_S));
             return this.field_i;
           }
           return null;
@@ -70,7 +70,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (this.field_i != null) {
-          vj.a((byte) 121, eh.field_h, -this.field_U + (this.field_x + RaiderSelectionWidget.field_S));
+          vj.a((byte) 121, SpriteAnimation.field_h, -this.field_U + (this.field_x + RaiderSelectionWidget.field_S));
           return this.field_i;
         }
         return null;

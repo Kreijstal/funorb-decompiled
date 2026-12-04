@@ -149,16 +149,16 @@ final class ue extends IntrusiveNode {
                     if (var18 == 0) {
                       if (0 <= var17 &&
                         var17 < RasterProjectionViewport.field_b) {
-                        AnimatedTooltipDisplay.a((byte) 45, var18, var16Lifetime2 + var17, param2, param1);
+                        AnimatedTooltipDisplay.blendHalfOpacitySpan((byte) 45, var18, var16Lifetime2 + var17, param2, param1);
                       }
                     } else {
                       if (RasterProjectionViewport.field_b <= var17 + var18) {
                         var18 = RasterProjectionViewport.field_b - var17 - 1;
                       }
                       if (var17 >= 0) {
-                        AnimatedTooltipDisplay.a((byte) 45, var18, var17 + var16Lifetime2, param2, param1);
+                        AnimatedTooltipDisplay.blendHalfOpacitySpan((byte) 45, var18, var17 + var16Lifetime2, param2, param1);
                       } else {
-                        AnimatedTooltipDisplay.a((byte) 45, var18 + var17, var16Lifetime2, param2, param1);
+                        AnimatedTooltipDisplay.blendHalfOpacitySpan((byte) 45, var18 + var17, var16Lifetime2, param2, param1);
                       }
                     }
                   }
@@ -183,16 +183,16 @@ final class ue extends IntrusiveNode {
                     if (var18 == 0) {
                       if (0 <= var17 &&
                         var17 < RasterProjectionViewport.field_b) {
-                        AnimatedTooltipDisplay.a((byte) 45, var18, var16Lifetime2 + var17, param2, param1);
+                        AnimatedTooltipDisplay.blendHalfOpacitySpan((byte) 45, var18, var16Lifetime2 + var17, param2, param1);
                       }
                     } else {
                       if (RasterProjectionViewport.field_b <= var17 + var18) {
                         var18 = RasterProjectionViewport.field_b - var17 - 1;
                       }
                       if (var17 >= 0) {
-                        AnimatedTooltipDisplay.a((byte) 45, var18, var17 + var16Lifetime2, param2, param1);
+                        AnimatedTooltipDisplay.blendHalfOpacitySpan((byte) 45, var18, var17 + var16Lifetime2, param2, param1);
                       } else {
-                        AnimatedTooltipDisplay.a((byte) 45, var18 + var17, var16Lifetime2, param2, param1);
+                        AnimatedTooltipDisplay.blendHalfOpacitySpan((byte) 45, var18 + var17, var16Lifetime2, param2, param1);
                       }
                     }
                   }
@@ -242,16 +242,16 @@ final class ue extends IntrusiveNode {
                 if (var17Lifetime1 == 0) {
                   if (var16Lifetime1 >= 0 &&
                     var16Lifetime1 < RasterProjectionViewport.field_b) {
-                    AnimatedTooltipDisplay.a((byte) 45, var17Lifetime1, var16Lifetime1 + var15Lifetime1, param2, param1);
+                    AnimatedTooltipDisplay.blendHalfOpacitySpan((byte) 45, var17Lifetime1, var16Lifetime1 + var15Lifetime1, param2, param1);
                   }
                 } else {
                   if (var17Lifetime1 + var16Lifetime1 >= RasterProjectionViewport.field_b) {
                     var17Lifetime1 = RasterProjectionViewport.field_b - var16Lifetime1 - 1;
                   }
                   if (var16Lifetime1 >= 0) {
-                    AnimatedTooltipDisplay.a((byte) 45, var17Lifetime1, var16Lifetime1 + var15Lifetime1, param2, param1);
+                    AnimatedTooltipDisplay.blendHalfOpacitySpan((byte) 45, var17Lifetime1, var16Lifetime1 + var15Lifetime1, param2, param1);
                   } else {
-                    AnimatedTooltipDisplay.a((byte) 45, var16Lifetime1 + var17Lifetime1, var15Lifetime1, param2, param1);
+                    AnimatedTooltipDisplay.blendHalfOpacitySpan((byte) 45, var16Lifetime1 + var17Lifetime1, var15Lifetime1, param2, param1);
                   }
                 }
               }

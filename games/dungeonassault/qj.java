@@ -9,7 +9,7 @@ final class qj {
     static String[] field_e;
     static String field_d;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_b = null;
         field_a = null;
         field_c = null;
@@ -102,7 +102,7 @@ final class qj {
             param3 = param3 + param7;
           }
           if (param11 <= 68) {
-            qj.a(-102);
+            qj.clearStaticReferences(-102);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

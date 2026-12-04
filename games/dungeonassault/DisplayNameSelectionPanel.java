@@ -87,7 +87,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 < 55) {
-            DisplayNameSelectionPanel.a(62, (byte) 25);
+            DisplayNameSelectionPanel.notifyBrowserOfResize(62, (byte) 25);
           }
           if (super.handleKey(param0, param1, param2, (byte) 98)) {
             return true;
@@ -115,7 +115,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static DisplayNameAvailabilityCheck a(int param0, String param1) {
+    final static DisplayNameAvailabilityCheck getOrRefreshNameAvailabilityCheck(int param0, String param1) {
         RuntimeException var2 = null;
         DisplayNameAvailabilityCheck stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
@@ -159,7 +159,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         RuntimeException decompiledCaughtException = null;
         try {
           if (param4 != 21287) {
-            DisplayNameSelectionPanel.a(-63, (byte) 34);
+            DisplayNameSelectionPanel.notifyBrowserOfResize(-63, (byte) 34);
           }
           stackIn_3_0 = this.addLabeledFieldWithValidationMessage(param0, 35, 50, param3, param2, param1, param5);
           return stackIn_3_0;
@@ -189,7 +189,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static DungeonTileState a(PacketBuffer param0, byte param1) {
+    final static DungeonTileState readDungeonRoomDefinition(PacketBuffer param0, byte param1) {
         int dupTemp$4 = 0;
         int dupTemp$5 = 0;
         int dupTemp$6 = 0;
@@ -335,7 +335,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         var2.setBounds(0, 270, var3, 20, 50);
         this.addChild((byte) -49, var2);
         var3 += 50;
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(StateStyledWidget.field_z, 170, this.field_R, wf.field_B, 21287, var3));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(StateStyledWidget.field_z, 170, this.field_R, WeightedCacheEntry.field_B, 21287, var3));
         this.field_M.setBounds(0, var5, var3, 496 - var5 >> 1, 40);
         this.field_N.setBounds(0, 60, var3 + 15, 3 + var4, 40);
         this.field_N.field_n = (WidgetEventListener) (this);
@@ -358,7 +358,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         DungeonConfirmationDialog.a(-96, this.field_R.field_w);
     }
 
-    final static void a(int param0, RaiderDefinition param1, int param2, int param3, int param4) {
+    final static void drawRaiderBaseStatLabels(int param0, RaiderDefinition param1, int param2, int param3, int param4) {
         try {
           AlphaWidgetContainer.a(param0, DungeonImageButton.field_E, 76, param3, param1.field_m, param4);
           if (param2 < 94) {
@@ -372,7 +372,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void notifyBrowserOfResize(int param0, byte param1) {
         try {
           try {
             JavaScriptBridge.callWithArguments("resizing", DebouncedFieldValidator.c(true), param1 + 15643, new Object[]{new Integer(param0)});
@@ -382,7 +382,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             return;
           }
           String var3 = (String) null;
-          DisplayNameSelectionPanel.a(-128, (String) null);
+          DisplayNameSelectionPanel.getOrRefreshNameAvailabilityCheck(-128, (String) null);
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {
@@ -425,7 +425,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static boolean a(String param0, String param1, int param2) {
+    final static boolean containsNameOrReverse(String param0, String param1, int param2) {
         String var3 = null;
         boolean stackIn_14_0 = false;
         RuntimeException stackIn_17_0 = null;

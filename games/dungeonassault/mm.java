@@ -47,7 +47,7 @@ final class mm extends IntrusiveNode {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearDungeonContentText(int param0) {
         if (param0 > 110) {
           field_m = null;
           field_j = null;

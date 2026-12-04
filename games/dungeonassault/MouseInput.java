@@ -144,8 +144,8 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     final static void b(int param0) {
         MusicPatchEnvelope.field_k = false;
         QuickChatPhraseDefinition.field_y = param0;
-        eh.field_o.field_N = true;
-        ScrollableWidgetContainer var4 = eh.field_o;
+        SpriteAnimation.field_o.field_N = true;
+        ScrollableWidgetContainer var4 = SpriteAnimation.field_o;
         ScrollableWidgetContainer var5 = var4;
         var5.field_w = true;
         ScrollableWidgetContainer var2 = KeyboardInput.field_e;
@@ -161,11 +161,11 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         if (wh.field_a <= param1) {
           return ScreenPoint.field_g.length > param1 - wh.field_a ? true : false;
         }
-        if (param1 >= cp.field_R) {
-          return -cp.field_R + param1 < SecondaryNodeDequeIterator.field_j.length ? true : false;
+        if (param1 >= RoomConstructionOptionWidget.field_R) {
+          return -RoomConstructionOptionWidget.field_R + param1 < SecondaryNodeDequeIterator.field_j.length ? true : false;
         }
-        if (param1 >= ok.field_z) {
-          return bl.field_n.length > -ok.field_z + param1 ? true : false;
+        if (param1 >= WidgetTreeNode.field_z) {
+          return ArchiveLoadStep.field_n.length > -WidgetTreeNode.field_z + param1 ? true : false;
         }
         if (!(gn.field_d > param1)) {
           return -gn.field_d + param1 < TextHotspotBounds.field_s.length ? true : false;

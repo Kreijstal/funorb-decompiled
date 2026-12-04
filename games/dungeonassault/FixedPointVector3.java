@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ve {
+final class FixedPointVector3 {
     int field_b;
     static QuickChatParameterType field_e;
     int field_f;
@@ -11,22 +11,22 @@ final class ve {
 
     final static boolean a(boolean param0) {
         if (param0) {
-          ve.a(false);
+          FixedPointVector3.a(false);
           if (!ScrollableWidgetContainer.c(true)) {
-            return pb.field_G <= 0 ? true : false;
+            return StrongCacheEntry.field_G <= 0 ? true : false;
           }
           return true;
         }
         if (ScrollableWidgetContainer.c(true)) {
           return true;
         }
-        if (pb.field_G > 0) {
+        if (StrongCacheEntry.field_G > 0) {
           return false;
         }
         return true;
     }
 
-    private final void a(int param0, int param1, int param2, int param3) {
+    private final void setComponents(int param0, int param1, int param2, int param3) {
         this.field_d = param1;
         this.field_f = param3;
         this.field_b = param0;
@@ -36,7 +36,7 @@ final class ve {
         field_e = (QuickChatParameterType) null;
     }
 
-    final void b(boolean param0) {
+    final void normalizeToUnitLength(boolean param0) {
         int var5 = DungeonAssault.field_K;
         if (!param0) {
           return;
@@ -46,7 +46,7 @@ final class ve {
           this.field_d = this.field_d >> 1;
           this.field_b = this.field_b >> 1;
         }
-        int var2 = this.c(false) >> 1;
+        int var2 = this.getLength(false) >> 1;
         int var3 = 15;
         while (65536 <= var2) {
           var3--;
@@ -55,7 +55,7 @@ final class ve {
         this.field_d = (this.field_d << var3) / var2;
         this.field_f = (this.field_f << var3) / var2;
         this.field_b = (this.field_b << var3) / var2;
-        int var4 = this.c(false);
+        int var4 = this.getLength(false);
         if (var4 < 64512) {
           throw new RuntimeException();
         }
@@ -68,7 +68,7 @@ final class ve {
     public static void clearStaticReferences(int param0) {
         field_e = null;
         if (param0 >= -92) {
-          ve.clearStaticReferences(42);
+          FixedPointVector3.clearStaticReferences(42);
           field_c = null;
           return;
         }
@@ -146,11 +146,11 @@ final class ve {
         return var9.reverse().toString();
     }
 
-    private final int c(boolean param0) {
+    private final int getLength(boolean param0) {
         int var2 = 0;
         int var2Lifetime1;
         if (param0) {
-          this.a(56, -92, 125, -12);
+          this.setComponents(56, -92, 125, -12);
           var2 = (this.field_b >> 2) * (this.field_b >> 2) + (this.field_f >> 2) * (this.field_f >> 2) + (this.field_d >> 2) * (this.field_d >> 2);
           if (var2 >= 0) {
             return MidiPcmStream.a(!param0 ? true : false, var2) << 2;
@@ -164,8 +164,8 @@ final class ve {
         throw new RuntimeException();
     }
 
-    ve(int param0, int param1, int param2) {
-        this.a(param2, param0, 124, param1);
+    FixedPointVector3(int param0, int param1, int param2) {
+        this.setComponents(param2, param0, 124, param1);
     }
 
     static {

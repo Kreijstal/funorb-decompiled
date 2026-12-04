@@ -18,9 +18,9 @@ final class EmailValidationError {
         try {
           if (SecondaryNodeDequeIterator.field_l != null &&
             RaiderDetailsTooltip.field_d == uo.field_f.length - 1) {
-            if (SecondaryNodeDequeIterator.field_l != bl.field_l) {
+            if (SecondaryNodeDequeIterator.field_l != ArchiveLoadStep.field_l) {
               RaiderDefinition.field_f = mf.a(16744448, SecondaryNodeDequeIterator.field_l.field_x, 8, SecondaryNodeDequeIterator.field_l.field_q, (byte) -124);
-              bl.field_l = SecondaryNodeDequeIterator.field_l;
+              ArchiveLoadStep.field_l = SecondaryNodeDequeIterator.field_l;
             }
             var1_int = 32 - mo.field_a % 50 << 3;
             if (0 < var1_int) {
@@ -36,7 +36,7 @@ final class EmailValidationError {
           if (-1 == FindDragonDialog.field_p) {
             bo.a(param0 ^ 5, DisplayNameSelectionPanel.field_L, MenuScreen.field_w, ArchiveRequest.field_w);
           } else {
-            if (!bl.field_k) {
+            if (!ArchiveLoadStep.field_k) {
               var1_intLifetime1 = fa.a((byte) 8, 0, -(20 + ui.field_a));
               if (DisplayNameSelectionPanel.field_L == null) {
                 var1_intLifetime1 = 0;

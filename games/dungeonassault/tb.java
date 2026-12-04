@@ -36,7 +36,7 @@ final class tb {
         vj.field_c = null;
         no.field_a = 0;
         CachedArchiveSource.field_f = false;
-        fl.field_l = -1;
+        ScaledAnimationFrameCache.field_l = -1;
         IntrusiveNodeHashTable.field_c = -1;
     }
 

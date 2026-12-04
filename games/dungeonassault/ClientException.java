@@ -7,7 +7,7 @@ final class ClientException extends RuntimeException {
     String context;
     Throwable cause;
 
-    final static void a(int param0, int param1, byte param2, boolean param3, qh param4) {
+    final static void a(int param0, int param1, byte param2, boolean param3, TriangleMesh param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_10_0 = false;
         int stackIn_30_0 = 0;
@@ -139,7 +139,7 @@ final class ClientException extends RuntimeException {
             }
           }
           if (param2 > -27) {
-            ClientException.b(-114);
+            ClientException.clearStaticReferences(-114);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -175,7 +175,7 @@ final class ClientException extends RuntimeException {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_a = null;
         field_b = null;
         if (param0 != -30719) {
@@ -193,8 +193,8 @@ final class ClientException extends RuntimeException {
         int var6 = 0;
         String var7 = null;
         try {
-          n.field_f[0] = bl.field_i.nextInt();
-          n.field_f[1] = bl.field_i.nextInt();
+          n.field_f[0] = ArchiveLoadStep.field_i.nextInt();
+          n.field_f[1] = ArchiveLoadStep.field_i.nextInt();
           ta.field_c.position = 0;
           n.field_f[2] = (int)(DungeonSoundEffectPlayback.field_j >> 32);
           n.field_f[3] = (int)DungeonSoundEffectPlayback.field_j;
@@ -205,21 +205,21 @@ final class ClientException extends RuntimeException {
           mf.appendCachedClientSeed(-30463, ta.field_c);
           ta.field_c.writeShort(param3, -112);
           param0.writeLoginCredentials(ta.field_c, (byte) -79);
-          ac.field_B.position = 0;
+          DungeonRoomType.field_B.position = 0;
           if (param4) {
-            ac.field_B.writeByte(6, 18);
+            DungeonRoomType.field_B.writeByte(6, 18);
           }
           if (!param4 ||
             DungeonAssault.field_K != 0) {
-            ac.field_B.writeByte(6, 16);
+            DungeonRoomType.field_B.writeByte(6, 16);
           }
           if (param2 > -22) {
             return;
           }
-          ac.field_B.position = ac.field_B.position + 2;
-          var5_int = ac.field_B.position;
-          ac.field_B.writeInt((byte) 63, la.field_c);
-          ac.field_B.writeLong(58, LoginPanel.field_Q);
+          DungeonRoomType.field_B.position = DungeonRoomType.field_B.position + 2;
+          var5_int = DungeonRoomType.field_B.position;
+          DungeonRoomType.field_B.writeInt((byte) 63, ChatMessage.field_c);
+          DungeonRoomType.field_B.writeLong(58, LoginPanel.field_Q);
           var6 = 0;
           if (ld.field_g) {
             var6 = var6 | 1;
@@ -233,17 +233,17 @@ final class ClientException extends RuntimeException {
           if (VerticalScrollbar.field_E != null) {
             var6 = var6 | 16;
           }
-          ac.field_B.writeByte(6, var6);
+          DungeonRoomType.field_B.writeByte(6, var6);
           var7 = oj.readSavedAppletSettings(DebouncedFieldValidator.c(true), (byte) 98);
           if (null == var7) {
             var7 = "";
           }
-          ac.field_B.writeString(var7, (byte) -20);
+          DungeonRoomType.field_B.writeString(var7, (byte) -20);
           if (null != VerticalScrollbar.field_E) {
-            ac.field_B.writePrefixedString(2, VerticalScrollbar.field_E);
+            DungeonRoomType.field_B.writePrefixedString(2, VerticalScrollbar.field_E);
           }
-          MusicPatchEnvelope.a(ac.field_B, kd.field_d, om.field_c, (byte) -114, ta.field_c);
-          ac.field_B.backpatchShortLength(-var5_int + ac.field_B.position, 1);
+          MusicPatchEnvelope.a(DungeonRoomType.field_B, kd.field_d, om.field_c, (byte) -114, ta.field_c);
+          DungeonRoomType.field_B.backpatchShortLength(-var5_int + DungeonRoomType.field_B.position, 1);
           op.a(0, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

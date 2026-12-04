@@ -21,25 +21,25 @@ final class oj {
         String stackIn_21_2 = null;
         Throwable decompiledCaughtException = null;
         try {
-          if (null == wk.field_a) {
-            wk.field_a = new String[32];
+          if (null == ArchiveLoadQueue.field_a) {
+            ArchiveLoadQueue.field_a = new String[32];
           }
           if (param1 != -1) {
             field_c = (String) null;
           }
           while (true) {
             try {
-              var4_int = param3.wrapText(param0, param2, wk.field_a);
+              var4_int = param3.wrapText(param0, param2, ArchiveLoadQueue.field_a);
               stackIn_11_0 = var4_int;
               return stackIn_11_0;
             } catch (java.lang.ArrayIndexOutOfBoundsException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               arrayIndexOutOfBoundsException = (ArrayIndexOutOfBoundsException) (Object) decompiledCaughtException;
-              if (wk.field_a.length >= 1024) {
+              if (ArchiveLoadQueue.field_a.length >= 1024) {
                 stackIn_8_0 = -1;
                 return stackIn_8_0;
               }
-              wk.field_a = new String[wk.field_a.length << 1];
+              ArchiveLoadQueue.field_a = new String[ArchiveLoadQueue.field_a.length << 1];
             }
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -91,7 +91,7 @@ final class oj {
         CipherPacketBuffer var5 = null;
         int var4 = 0;
         try {
-          var5 = ac.field_B;
+          var5 = DungeonRoomType.field_B;
           var5.writeCipheredByte((byte) -112, param0);
           var5.position = var5.position + 1;
           var4 = var5.position;

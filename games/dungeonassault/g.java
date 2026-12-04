@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class g extends ok {
+final class g extends WidgetTreeNode {
     static int field_Hb;
     static RgbSprite field_Ib;
     static wh field_Lb;
@@ -137,7 +137,7 @@ final class g extends ok {
         }
     }
 
-    public static void g(int param0) {
+    public static void clearRaiderArtworkStatics(int param0) {
         field_Jb = null;
         field_Kb = null;
         field_Gb = null;
@@ -165,7 +165,7 @@ final class g extends ok {
     }
 
     private g() throws Throwable {
-        super(0L, (ok) null);
+        super(0L, (WidgetTreeNode) null);
         throw new Error();
     }
 
@@ -190,7 +190,7 @@ final class g extends ok {
         CipherPacketBuffer var5 = null;
         int var4 = 0;
         try {
-          var5 = ac.field_B;
+          var5 = DungeonRoomType.field_B;
           var5.writeCipheredByte((byte) -118, param0);
           var5.position = var5.position + 1;
           var4 = var5.position;

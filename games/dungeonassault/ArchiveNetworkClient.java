@@ -10,10 +10,10 @@ abstract class ArchiveNetworkClient {
     static String field_q;
     static java.awt.Image field_e;
     static String[] field_k;
-    up field_g;
-    up field_p;
-    up field_d;
-    up field_s;
+    DualLinkDeque field_g;
+    DualLinkDeque field_p;
+    DualLinkDeque field_d;
+    DualLinkDeque field_s;
     int field_a;
     PacketBuffer field_o;
     long field_n;
@@ -53,7 +53,7 @@ abstract class ArchiveNetworkClient {
         if (param0 == 20) {
           return 20 <= this.getPrefetchRequestCount(param0 + 0) ? true : false;
         }
-        this.field_d = (up) null;
+        this.field_d = (DualLinkDeque) null;
         return 20 <= this.getPrefetchRequestCount(param0 + 0) ? true : false;
     }
 
@@ -65,10 +65,10 @@ abstract class ArchiveNetworkClient {
 
     final int getPriorityRequestCount(int param0) {
         if (param0 == 20) {
-          return this.field_g.b((byte) 53) + this.field_p.b((byte) 53);
+          return this.field_g.size((byte) 53) + this.field_p.size((byte) 53);
         }
         this.field_a = 69;
-        return this.field_g.b((byte) 53) + this.field_p.b((byte) 53);
+        return this.field_g.size((byte) 53) + this.field_p.size((byte) 53);
     }
 
     final boolean isPriorityQueueFull(int param0) {
@@ -80,10 +80,10 @@ abstract class ArchiveNetworkClient {
 
     final int getPrefetchRequestCount(int param0) {
         if (param0 == 20) {
-          return this.field_d.b((byte) 53) + this.field_s.b((byte) 53);
+          return this.field_d.size((byte) 53) + this.field_s.size((byte) 53);
         }
         this.isPrefetchQueueFull(38);
-        return this.field_d.b((byte) 53) + this.field_s.b((byte) 53);
+        return this.field_d.size((byte) 53) + this.field_s.size((byte) 53);
     }
 
     final NetworkArchiveRequest enqueueRequest(boolean param0, int param1, byte param2, int param3, byte param4) {
@@ -96,12 +96,12 @@ abstract class ArchiveNetworkClient {
           if (!(this.getPrefetchRequestCount(20) < 20)) {
             throw new RuntimeException();
           }
-          this.field_d.a(var8, -32711);
+          this.field_d.addLast(var8, -32711);
         } else {
           if (this.getPriorityRequestCount(20) >= 20) {
             throw new RuntimeException();
           }
-          this.field_g.a(var8, -32711);
+          this.field_g.addLast(var8, -32711);
         }
         if (param4 > 65) {
           return var8;
@@ -111,10 +111,10 @@ abstract class ArchiveNetworkClient {
     }
 
     ArchiveNetworkClient() {
-        this.field_g = new up();
-        this.field_p = new up();
-        this.field_d = new up();
-        this.field_s = new up();
+        this.field_g = new DualLinkDeque();
+        this.field_p = new DualLinkDeque();
+        this.field_d = new DualLinkDeque();
+        this.field_s = new DualLinkDeque();
         this.field_o = new PacketBuffer(6);
         this.field_j = (byte) 0;
         this.field_h = 0;

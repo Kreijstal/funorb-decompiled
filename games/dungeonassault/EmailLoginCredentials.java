@@ -39,14 +39,14 @@ final class EmailLoginCredentials extends LoginCredentials {
         return GlowingOrbAnimation.field_o;
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_l = null;
         if (param0 > -51) {
           EmailLoginCredentials.a(-115, (byte) 61);
         }
     }
 
-    final static IndexedSprite[] d(int param0) {
+    final static IndexedSprite[] buildDecodedIndexedSprites(int param0) {
         int var2 = 0;
         int var3 = DungeonAssault.field_K;
         IndexedSprite[] var1 = new IndexedSprite[dk.field_d];
@@ -73,17 +73,17 @@ final class EmailLoginCredentials extends LoginCredentials {
             return;
           }
           gm.field_d.field_K = param0;
-          ac.field_B.writeCipheredByte((byte) -78, 72);
-          ac.field_B.writeByte(6, gm.field_d.field_K);
+          DungeonRoomType.field_B.writeCipheredByte((byte) -78, 72);
+          DungeonRoomType.field_B.writeByte(6, gm.field_d.field_K);
         }
         if (param1 == -49) {
           return;
         }
         int[] var3 = (int[]) null;
-        EmailLoginCredentials.a(105, 115, (int[]) null);
+        EmailLoginCredentials.isPackedBitSet(105, 115, (int[]) null);
     }
 
-    final static boolean a(int param0, int param1, int[] param2) {
+    final static boolean isPackedBitSet(int param0, int param1, int[] param2) {
         RuntimeException var3 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;

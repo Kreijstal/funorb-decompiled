@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class nb {
-    static la[] field_a;
+    static ChatMessage[] field_a;
     static String field_c;
     static RgbSprite field_d;
     static int[] field_e;
@@ -12,7 +12,7 @@ final class nb {
         return param0 & param1;
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_a = null;
         field_e = null;
         field_c = null;

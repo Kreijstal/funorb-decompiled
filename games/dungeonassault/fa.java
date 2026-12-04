@@ -103,7 +103,7 @@ final class fa extends IntrusiveNode {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearSoundEffectHandleStatics(int param0) {
         field_k = null;
         field_m = null;
         if (param0 != -28822) {

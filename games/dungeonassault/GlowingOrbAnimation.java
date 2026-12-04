@@ -15,7 +15,7 @@ final class GlowingOrbAnimation {
     static String field_o;
     private int[] field_c;
     private int[] field_i;
-    static tf field_m;
+    static TexturedTitleSprite field_m;
     static RgbSprite[] field_e;
 
     private final void initializeOrbParticlesAndPalettes(int param0, int param1) {
@@ -149,7 +149,7 @@ final class GlowingOrbAnimation {
           ArchiveRequest.a(432, true, 599, 113, 48);
           ArchiveRequest.a(32, true, 164, -113, 8);
           if (param1 > -127) {
-            field_m = (tf) null;
+            field_m = (TexturedTitleSprite) null;
           }
           ArchiveRequest.a(32, true, 468, 108, 8);
           ByteStorage.a(41, (byte) 77, 558, 416, true);
@@ -267,9 +267,9 @@ final class GlowingOrbAnimation {
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               IntrusiveDequeCursor.readPackedScoreRow(var15, (byte) 123);
               if (var6_intLifetime1 != 0) {
-                RaidEncounterDialog.a(var6_intLifetime1, (byte) -59, SecondaryNodeDeque.field_g, RegistrationAgreementPane.field_P, fm.field_g, SectorCacheStore.field_e);
+                RaidEncounterDialog.a(var6_intLifetime1, (byte) -59, SecondaryNodeDeque.field_g, RegistrationAgreementPane.field_P, TextTemplateVariables.field_g, SectorCacheStore.field_e);
               } else {
-                RaidEncounterDialog.a(var6_intLifetime1, (byte) -66, SecondaryNodeDeque.field_g, RegistrationAgreementPane.field_P, fm.field_g, SectorCacheStore.field_e);
+                RaidEncounterDialog.a(var6_intLifetime1, (byte) -66, SecondaryNodeDeque.field_g, RegistrationAgreementPane.field_P, TextTemplateVariables.field_g, SectorCacheStore.field_e);
               }
             }
             kj.a(var5, 0);
@@ -285,7 +285,7 @@ final class GlowingOrbAnimation {
               var19[0][1 + var10 * 4] = mf.field_d[var11];
               var19[0][2 + var10 * 4] = IntrusiveNodeHashTable.field_m[var11];
               var19[0][4 * var10 + 3] = CrossfadingMidiPcmStream.field_w[var11];
-              if (eh.a(true, ah.field_c[var11]) &&
+              if (SpriteAnimation.matchesLocalDisplayName(true, ah.field_c[var11]) &&
                 IntrusiveNodeHashTable.field_m[var11] + mf.field_d[var11] + CrossfadingMidiPcmStream.field_w[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
@@ -303,7 +303,7 @@ final class GlowingOrbAnimation {
               var19[1][4 * var14 + 1] = mf.field_d[var11Lifetime1];
               var19[1][4 * var14 + 2] = IntrusiveNodeHashTable.field_m[var11Lifetime1];
               var19[1][var14 * 4 + 3] = CrossfadingMidiPcmStream.field_w[var11Lifetime1];
-              if (eh.a(true, ah.field_c[var11Lifetime1]) &&
+              if (SpriteAnimation.matchesLocalDisplayName(true, ah.field_c[var11Lifetime1]) &&
                 CrossfadingMidiPcmStream.field_w[var11Lifetime1] + IntrusiveNodeHashTable.field_m[var11Lifetime1] + mf.field_d[var11Lifetime1] == 0) {
                 var6[1][var14] = null;
                 var14--;

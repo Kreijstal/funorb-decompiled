@@ -209,7 +209,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    public static void h(byte param0) {
+    public static void clearValidationStatusStatics(byte param0) {
         field_Y = null;
         field_W = null;
         if (param0 != -89) {

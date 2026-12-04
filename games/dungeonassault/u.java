@@ -75,10 +75,10 @@ final class u extends DungeonImageButton {
           this.field_Q = param2;
           var19 = this.field_Q.field_F;
           var4 = var19;
-          var5 = ib.a(this.field_Q, 918);
+          var5 = ib.getAdjustedRaiderRecruitmentCost(this.field_Q, 918);
           var6 = jn.a(var19, new int[]{140, 88}, -78, DungeonOverviewScreen.field_v);
-          var7 = var6.length * DungeonOverviewScreen.field_v.field_H + la.field_b.field_H + 42;
-          if (0 >= pb.field_G) {
+          var7 = var6.length * DungeonOverviewScreen.field_v.field_H + ChatMessage.field_b.field_H + 42;
+          if (0 >= StrongCacheEntry.field_G) {
             stackIn_7_0 = (0 != (1 & this.field_Q.field_x)) ? 1 : 0;
           } else {
             stackIn_7_0 = 0;
@@ -98,11 +98,11 @@ final class u extends DungeonImageButton {
           SoftwareRasterizer.clearRaster();
           var14 = 0;
           for (var15 = 0; var6.length > var15; var15++) {
-            var14 = var14 + la.field_b.field_H;
-            stackIn_17_0 = la.field_b;
+            var14 = var14 + ChatMessage.field_b.field_H;
+            stackIn_17_0 = ChatMessage.field_b;
             stackIn_17_1 = var6[var15];
             if (var15 != 0) {
-              stackIn_18_2 = la.field_b.field_H;
+              stackIn_18_2 = ChatMessage.field_b.field_H;
             } else {
               stackIn_18_2 = 0;
             }
@@ -114,30 +114,30 @@ final class u extends DungeonImageButton {
             }
             ((BinaryBitmapFont) (Object) stackIn_17_0).drawString(stackIn_17_1, stackIn_18_2, stackIn_20_3, stackIn_21_4, -1);
           }
-          var14 = var14 + (la.field_b.field_H + 2);
+          var14 = var14 + (ChatMessage.field_b.field_H + 2);
           if (var8 == 0) {
             if (var9 == 0) {
-              la.field_b.drawString(StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var5 / 10)}, n.field_a, 30496), 52, var14, 12632256, -1);
+              ChatMessage.field_b.drawString(StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var5 / 10)}, n.field_a, 30496), 52, var14, 12632256, -1);
             } else {
-              la.field_b.drawString(MatchingFieldValidator.field_q, 52, var14, 16711680, -1);
+              ChatMessage.field_b.drawString(MatchingFieldValidator.field_q, 52, var14, 16711680, -1);
             }
           } else {
-            la.field_b.drawString(LoginPanel.field_T, 52, var14, 16711680, -1);
+            ChatMessage.field_b.drawString(LoginPanel.field_T, 52, var14, 16711680, -1);
           }
           var14 += 4;
           var12.bindAsRenderTarget();
           var15Lifetime1 = -45 + var7;
           SoftwareRasterizer.clearRaster();
           var11.drawSilhouette(0, 0, 16744448);
-          DisplayNameSelectionPanel.a(52, this.field_Q, 95, 16744448, var14);
+          DisplayNameSelectionPanel.drawRaiderBaseStatLabels(52, this.field_Q, 95, 16744448, var14);
           rp.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
           var13.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
           var11.drawSilhouette(0, 0, 12690143);
-          DisplayNameSelectionPanel.a(52, this.field_Q, 118, 10449103, var14);
+          DisplayNameSelectionPanel.drawRaiderBaseStatLabels(52, this.field_Q, 118, 10449103, var14);
           rp.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
           var11.bindAsRenderTarget();
-          DisplayNameSelectionPanel.a(52, this.field_Q, 115, 12632256, var14);
+          DisplayNameSelectionPanel.drawRaiderBaseStatLabels(52, this.field_Q, 115, 12632256, var14);
           rp.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
           NormalMappedRenderTargetStack.restoreRenderTarget();
           var16 = rb.a(16, var12, 255, (byte) 99);
@@ -165,9 +165,9 @@ final class u extends DungeonImageButton {
 
     final static void a(int param0, PlayerDungeonProfile param1) {
         int var2_int = 0;
-        eh var3 = null;
+        SpriteAnimation var3 = null;
         int var4 = 0;
-        eh stackIn_15_0 = null;
+        SpriteAnimation stackIn_15_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -231,7 +231,7 @@ final class u extends DungeonImageButton {
         }
         SoftwareRasterizer.fillRectangleAlpha(var4, var5, 5 + this.field_q, this.field_x + 5, 0, 128);
         super.drawWidget(param0, param1, param2);
-        RgbSprite var13 = null == this.field_Q.field_e ? null : this.field_Q.field_e.a(40, 0, 40, 0);
+        RgbSprite var13 = null == this.field_Q.field_e ? null : this.field_Q.field_e.getScaledAnimationFrame(40, 0, 40, 0);
         RgbSprite var8 = var13;
         int var9 = this.field_x + var5 - 2 - 40;
         int var10 = 5 + var4;

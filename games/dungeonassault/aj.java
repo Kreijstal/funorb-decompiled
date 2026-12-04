@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aj extends ok {
+final class aj extends WidgetTreeNode {
     static int field_Gb;
 
     private aj() throws Throwable {
-        super(0L, (ok) null);
+        super(0L, (WidgetTreeNode) null);
         throw new Error();
     }
 

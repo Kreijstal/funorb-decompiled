@@ -231,7 +231,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           if (mm.field_q == -1 &&
             EmailLoginCredentials.field_m == -1) {
             mm.field_q = RaiderSelectionWidget.field_S;
-            EmailLoginCredentials.field_m = eh.field_h;
+            EmailLoginCredentials.field_m = SpriteAnimation.field_h;
           }
           boolean decompiledFrameRemainder0 = true;
           no.field_a = no.field_a + 1;
@@ -272,12 +272,12 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             } else {
               CachedArchiveSource.field_f = false;
             }
-            fl.field_l = EmailLoginCredentials.field_m;
+            ScaledAnimationFrameCache.field_l = EmailLoginCredentials.field_m;
           }
           if (!CachedArchiveSource.field_f &&
             no.field_a < MusicPatchNode.field_z &&
-            cp.field_U) {
-            fl.field_l = EmailLoginCredentials.field_m;
+            RoomConstructionOptionWidget.field_U) {
+            ScaledAnimationFrameCache.field_l = EmailLoginCredentials.field_m;
             no.field_a = 0;
             IntrusiveNodeHashTable.field_c = mm.field_q;
           }

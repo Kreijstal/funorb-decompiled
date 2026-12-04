@@ -16,7 +16,7 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
     private int field_V;
     static String field_W;
 
-    final static EmailValidationError a(int param0, String param1) {
+    final static EmailValidationError validateEmailDomain(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
@@ -90,7 +90,7 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         if (!this.field_N) {
           return;
         }
-        this.e(76);
+        this.synchronizeScrollLayout(76);
         this.field_U = fa.a(this.field_i + param1, (byte) 95, 7, param0 + this.field_t, this.field_q, this.field_U);
         this.field_Q = fa.a(this.field_i - (-param1 - this.field_x) - 7, (byte) 119, 7, param0 + this.field_t, this.field_q, this.field_Q);
         int var4 = 83 % ((param2 - 41) / 61);
@@ -106,7 +106,7 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         super.resizeWidget(false, param1, param2);
     }
 
-    private final void e(byte param0) {
+    private final void initializeVerticalScrollbar(byte param0) {
         this.field_T = new VerticalScrollbar(-8 + this.field_t + this.field_q, this.field_i + 8, 5, this.field_x - 16, 65536, 0);
         if (param0 >= -30) {
           field_R = (String) null;
@@ -114,7 +114,7 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         this.field_S = 0;
     }
 
-    private final int d(boolean param0) {
+    private final int measureContentHeight(boolean param0) {
         int var5 = 0;
         int var6 = 0;
         int var7 = DungeonAssault.field_K;
@@ -141,7 +141,7 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         return -var2 + var3;
     }
 
-    final void e(int param0) {
+    final void synchronizeScrollLayout(int param0) {
         int var2;
         int var3;
         int var4;
@@ -150,7 +150,7 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         DungeonWidget var7;
         int var4Lifetime1;
         var6 = DungeonAssault.field_K;
-        var2 = this.d(true) + 15;
+        var2 = this.measureContentHeight(true) + 15;
         if (this.field_S != this.field_T.field_z ||
           this.field_H != var2 ||
           this.field_V != this.field_x) {
@@ -213,7 +213,7 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         if (!this.field_N) {
           return;
         }
-        this.e(66);
+        this.synchronizeScrollLayout(66);
         super.drawWidget(param0, param1, param2);
         if (this.field_T.field_w) {
           this.field_T.drawWidget(param0, param1 + 0, param2);
@@ -240,14 +240,14 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         this.field_T.handleWidgetMouseWheel(param0, param1);
     }
 
-    final void a(DungeonWidget param0, byte param1) {
+    final void addChildWidget(DungeonWidget param0, byte param1) {
         try {
           param0.translateWidget(10 + this.field_O, 0, 79);
           if (param1 > -27) {
             String var4 = (String) null;
-            ScrollableWidgetContainer.a(-69, (String) null);
+            ScrollableWidgetContainer.validateEmailDomain(-69, (String) null);
           }
-          super.a(param0, (byte) -76);
+          super.addChildWidget(param0, (byte) -76);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "ed.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -259,7 +259,7 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         field_R = null;
     }
 
-    final static void a(String param0, int param1, int param2, int param3, String param4, int param5) {
+    final static void loadRaiderRevealAndDefeatAnimations(String param0, int param1, int param2, int param3, String param4, int param5) {
         if (param3 != 31353) {
           return;
         }
@@ -278,25 +278,25 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         return AsyncUrlDownload.field_l;
     }
 
-    final void c(int param0, int param1) {
+    final void setScrollPixelOffset(int param0, int param1) {
         if (!this.field_T.field_w) {
           return;
         }
-        int var3 = this.d(true) + 20;
+        int var3 = this.measureContentHeight(true) + 20;
         int var4 = var3 - this.field_x;
         if (param0 <= 23) {
           this.field_B = (int[]) null;
         }
         this.field_T.field_z = this.field_T.field_C * param1 / var4;
-        this.e(77);
+        this.synchronizeScrollLayout(77);
     }
 
-    final void e(boolean param0) {
+    final void scrollToTop(boolean param0) {
         if (!param0) {
           return;
         }
         this.field_T.field_z = 0;
-        this.e(95);
+        this.synchronizeScrollLayout(95);
     }
 
     final static void a(boolean param0, CipherPacketBuffer param1) {
@@ -544,7 +544,7 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
     ScrollableWidgetContainer(int param0, int param1, int param2, int param3) {
         super(param0, param1, param2, param3);
         this.field_B = new int[4];
-        this.e((byte) -40);
+        this.initializeVerticalScrollbar((byte) -40);
     }
 
     final void detachWidget(byte param0) {

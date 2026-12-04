@@ -73,7 +73,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
           }
           FindDragonDialog.field_p = param1;
           DisplayNameSelectionPanel.field_L = param2;
-          bl.field_k = param0 ? true : false;
+          ArchiveLoadStep.field_k = param0 ? true : false;
           hc.field_b = param2 != null ? param2.field_a : 0;
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "og.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
@@ -155,8 +155,8 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             LoginCredentials.field_g = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              fl.field_m.length > var2_int) {
-              var2_int = fl.field_m[var2_int] & -129;
+              ScaledAnimationFrameCache.field_m.length > var2_int) {
+              var2_int = ScaledAnimationFrameCache.field_m[var2_int] & -129;
             } else {
               var2_int = -1;
             }
@@ -301,8 +301,8 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             LoginCredentials.field_g = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              fl.field_m.length > var2_int) {
-              var2_int = fl.field_m[var2_int];
+              ScaledAnimationFrameCache.field_m.length > var2_int) {
+              var2_int = ScaledAnimationFrameCache.field_m[var2_int];
               if ((var2_int & 128) != 0) {
                 var2_int = -1;
               }

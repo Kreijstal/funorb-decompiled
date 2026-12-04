@@ -64,7 +64,7 @@ final class ByteArrayPoolSupport {
         return new byte[param0];
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_a = null;
         field_d = null;
         if (param0 != 0) {

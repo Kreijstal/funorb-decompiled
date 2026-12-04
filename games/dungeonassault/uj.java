@@ -26,7 +26,7 @@ final class uj {
           if (param2 <= 0) {
             throw new IllegalArgumentException();
           }
-          if (qh.a(param2, 245)) {
+          if (TriangleMesh.hasAtMostOneSetBit(param2, 245)) {
             stackIn_7_0 = (int)(((long)param0.nextInt() & 4294967295L) * (long)param2 >> 32);
             return stackIn_7_0;
           }
@@ -124,7 +124,7 @@ final class uj {
         return var12.toString();
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_c = null;
         if (param0 == 37) {
           field_a = null;

@@ -76,7 +76,7 @@ final class pa {
           }
           var4_int = param1.getGroupIdByName(param2, 1000);
           var5 = param1.getFileIdByName(0, param3, var4_int);
-          stackIn_3_0 = fl.a(-1, param1, var5, var4_int);
+          stackIn_3_0 = ScaledAnimationFrameCache.a(-1, param1, var5, var4_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

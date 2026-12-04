@@ -3,17 +3,17 @@
  */
 final class SpriteAnimationPlayer {
     static AccountRequestState field_d;
-    eh field_i;
+    SpriteAnimation field_i;
     private int field_c;
-    static nn field_f;
+    static ButtonSelectionGroup field_f;
     static int field_j;
     int field_e;
     private int field_a;
     private int field_b;
     static GlowingOrbAnimation[] field_l;
     private int field_h;
-    private eh field_g;
-    eh field_n;
+    private SpriteAnimation field_g;
+    SpriteAnimation field_n;
     int field_k;
     private int field_m;
 
@@ -58,7 +58,7 @@ final class SpriteAnimationPlayer {
         }
     }
 
-    final void playOnceThenIdle(int param0, eh param1) {
+    final void playOnceThenIdle(int param0, SpriteAnimation param1) {
         try {
           if (param0 < 8) {
             this.advanceAnimation((byte) 98, 50);
@@ -77,7 +77,7 @@ final class SpriteAnimationPlayer {
         this.field_g = this.field_n;
         this.field_h = this.field_m + 1;
         if (param0 != 28) {
-          field_f = (nn) null;
+          field_f = (ButtonSelectionGroup) null;
           if (this.field_h < this.field_n.field_c) {
             return;
           }
@@ -112,7 +112,7 @@ final class SpriteAnimationPlayer {
         CipherPacketBuffer var6 = null;
         int var4 = 0;
         try {
-          var6 = ac.field_B;
+          var6 = DungeonRoomType.field_B;
           CipherPacketBuffer var3 = var6;
           var6.writeCipheredByte((byte) -126, param1);
           var6.position = var6.position + 1;
@@ -137,7 +137,7 @@ final class SpriteAnimationPlayer {
         }
     }
 
-    final void startAnimation(int param0, eh param1, int param2) {
+    final void startAnimation(int param0, SpriteAnimation param1, int param2) {
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -214,7 +214,7 @@ final class SpriteAnimationPlayer {
         return false;
     }
 
-    SpriteAnimationPlayer(eh param0) {
+    SpriteAnimationPlayer(SpriteAnimation param0) {
         RuntimeException var2 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -247,7 +247,7 @@ final class SpriteAnimationPlayer {
         RgbSprite var11 = null;
         RgbSprite var12 = null;
         int var7 = 0;
-        RgbSprite var8 = this.field_n.a(param2, this.field_m, param4, 0);
+        RgbSprite var8 = this.field_n.getScaledAnimationFrame(param2, this.field_m, param4, 0);
         int var7Lifetime1;
         int var7Lifetime2;
         int var7Lifetime3;
@@ -262,7 +262,7 @@ final class SpriteAnimationPlayer {
             return;
           }
           if (this.field_n != this.field_g) {
-            var10 = this.field_g.a(param2, this.field_h, param4, param1 - 1);
+            var10 = this.field_g.getScaledAnimationFrame(param2, this.field_h, param4, param1 - 1);
             if (var10 != null) {
               var7 = -((this.field_c << 8) / this.field_b) + 256;
               ob.a(var10, param3, var7, param0, true);
@@ -272,7 +272,7 @@ final class SpriteAnimationPlayer {
           if (this.field_h == this.field_m) {
             return;
           }
-          var11 = this.field_g.a(param2, this.field_h, param4, param1 - 1);
+          var11 = this.field_g.getScaledAnimationFrame(param2, this.field_h, param4, param1 - 1);
           RgbSprite var9 = var11;
           if (var11 != null) {
             var7Lifetime3 = -((this.field_c << 8) / this.field_b) + 256;
@@ -287,7 +287,7 @@ final class SpriteAnimationPlayer {
         }
         if (this.field_n == this.field_g) {
           if (this.field_h != this.field_m) {
-            var12 = this.field_g.a(param2, this.field_h, param4, param1 - 1);
+            var12 = this.field_g.getScaledAnimationFrame(param2, this.field_h, param4, param1 - 1);
             if (var12 != null) {
               var7Lifetime1 = -((this.field_c << 8) / this.field_b) + 256;
               ob.a(var12, param3, var7Lifetime1, param0, true);
@@ -296,7 +296,7 @@ final class SpriteAnimationPlayer {
           }
           return;
         }
-        RgbSprite var13 = this.field_g.a(param2, this.field_h, param4, param1 - 1);
+        RgbSprite var13 = this.field_g.getScaledAnimationFrame(param2, this.field_h, param4, param1 - 1);
         if (var13 != null) {
           var7Lifetime2 = -((this.field_c << 8) / this.field_b) + 256;
           ob.a(var13, param3, var7Lifetime2, param0, true);
@@ -314,7 +314,7 @@ final class SpriteAnimationPlayer {
         }
     }
 
-    SpriteAnimationPlayer(eh param0, eh param1, int param2) {
+    SpriteAnimationPlayer(SpriteAnimation param0, SpriteAnimation param1, int param2) {
         try {
           this.field_i = param0;
           this.startAnimation(param2, param1, -10872);

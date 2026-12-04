@@ -107,7 +107,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (param1 == MusicPatchEnvelope.field_g) {
               var3 = jg.field_b;
               this.field_s = this.field_s + 10;
-              if (eh.b(119)) {
+              if (SpriteAnimation.b(119)) {
                 this.field_s = this.field_s + 20;
                 var3 = CachedArchiveSource.field_v;
               }

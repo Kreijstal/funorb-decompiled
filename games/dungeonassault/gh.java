@@ -4,7 +4,7 @@
 final class gh {
     static String field_e;
     static String field_b;
-    static ac[] field_i;
+    static DungeonRoomType[] field_i;
     static long[] field_a;
     static RgbSprite[] field_g;
     static ResourceArchive field_c;
@@ -13,7 +13,7 @@ final class gh {
     static String field_j;
     static wh field_d;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_e = null;
         field_b = null;
         field_d = null;
@@ -35,7 +35,7 @@ final class gh {
           a.field_n = new ProgressMessageDialog(lg.field_w, hc.field_f, param1, MenuScreen.field_t, jd.field_l);
           lg.field_w.showDialog(a.field_n, -1);
           if (param0 != 23321) {
-            field_i = (ac[]) null;
+            field_i = (DungeonRoomType[]) null;
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "gh.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
@@ -65,7 +65,7 @@ final class gh {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var8 = ConfirmedEmailAvailabilityValidator.a(param4, param5, param0, param2, 122, param3);
+          var8 = ConfirmedEmailAvailabilityValidator.enterFullscreenFrame(param4, param5, param0, param2, 122, param3);
           var6 = var8;
           if (var8 == null) {
             return null;
@@ -101,7 +101,7 @@ final class gh {
           return;
         }
         DungeonWidget var3 = (DungeonWidget) null;
-        qh.a(-13716, (DungeonWidget) null, param0);
+        TriangleMesh.a(-13716, (DungeonWidget) null, param0);
     }
 
     static {
@@ -113,7 +113,7 @@ final class gh {
         long var10 = 0L;
         long var12 = 0L;
         int var14 = 0;
-        field_i = new ac[38];
+        field_i = new DungeonRoomType[38];
         field_e = "Centaur";
         field_b = "Hugely muscled man wearing only a loincloth and leather helm for protection, but wielding a ridiculously large hammer to compensate. The berserker enters a trance-like state when he engages foes in combat, giving him great strength, but leaving him vulnerable to skilled opponents.";
         field_a = new long[11];

@@ -16,7 +16,7 @@ final class to {
         return (double)param0 * var5 + param2 * (double)param1;
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 == 0) {
           field_e = null;
           field_f = null;

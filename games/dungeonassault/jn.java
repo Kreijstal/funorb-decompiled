@@ -78,8 +78,8 @@ final class jn implements WidgetRenderer {
         Throwable decompiledCaughtException = null;
         var7 = DungeonAssault.field_K;
         try {
-          if (wk.field_a == null) {
-            wk.field_a = new String[16];
+          if (ArchiveLoadQueue.field_a == null) {
+            ArchiveLoadQueue.field_a = new String[16];
           }
           if (param2 > -59) {
             var8 = (BitmapFont) null;
@@ -87,15 +87,15 @@ final class jn implements WidgetRenderer {
           }
           do {
             try {
-              var4_int = param3.wrapText(param0, param1, wk.field_a);
+              var4_int = param3.wrapText(param0, param1, ArchiveLoadQueue.field_a);
               decompiledRegionSelector0 = 0;
             } catch (java.lang.ArrayIndexOutOfBoundsException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               arrayIndexOutOfBoundsException = (ArrayIndexOutOfBoundsException) (Object) decompiledCaughtException;
-              if (wk.field_a.length >= 1024) {
+              if (ArchiveLoadQueue.field_a.length >= 1024) {
                 return null;
               }
-              wk.field_a = new String[wk.field_a.length << 1];
+              ArchiveLoadQueue.field_a = new String[ArchiveLoadQueue.field_a.length << 1];
               decompiledRegionSelector0 = 1;
             }
           } while (decompiledRegionSelector0 != 0);
@@ -103,7 +103,7 @@ final class jn implements WidgetRenderer {
           var10 = var9;
           var5 = var10;
           for (var6 = 0; var6 < var4_int; var6++) {
-            var9[var6] = new String(wk.field_a[var6]);
+            var9[var6] = new String(ArchiveLoadQueue.field_a[var6]);
           }
           ig.carryTextColorAcrossLines(var10, (byte) -121);
           stackIn_15_0 = var5;

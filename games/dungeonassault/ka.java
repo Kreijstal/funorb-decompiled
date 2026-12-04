@@ -13,9 +13,9 @@ final class ka {
         }
         QuickChatPhraseDefinition.field_y = -1;
         MusicPatchEnvelope.field_k = true;
-        ScrollableWidgetContainer var4 = eh.field_o;
+        ScrollableWidgetContainer var4 = SpriteAnimation.field_o;
         ScrollableWidgetContainer var5 = var4;
-        eh.field_o.field_N = false;
+        SpriteAnimation.field_o.field_N = false;
         var5.field_w = false;
         KeyboardInput.field_e.field_N = true;
         ScrollableWidgetContainer var2 = KeyboardInput.field_e;

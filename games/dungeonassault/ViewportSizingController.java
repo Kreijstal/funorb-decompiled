@@ -44,7 +44,7 @@ final class ViewportSizingController {
           if (RegistrationAgreementPane.field_R != null) {
             return;
           }
-          if (pb.field_G <= 0) {
+          if (StrongCacheEntry.field_G <= 0) {
             this.field_d = false;
           }
           if (this.field_d) {
@@ -61,9 +61,9 @@ final class ViewportSizingController {
             }
             return;
           }
-          if (this.field_x <= up.field_d) {
+          if (this.field_x <= DualLinkDeque.field_d) {
             if (this.field_x <= 0) {
-              if (this.field_o != up.field_d) {
+              if (this.field_o != DualLinkDeque.field_d) {
                 this.field_g.resizeViewport(this.field_v, this.field_o, (byte) -118);
               } else {
                 if (WeightedLruCache.field_d != this.field_v) {
@@ -74,13 +74,13 @@ final class ViewportSizingController {
             }
             aj.field_Gb = 0;
           } else {
-            aj.field_Gb = (-up.field_d + this.field_x) / 2;
+            aj.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
           }
         } else {
           if (RegistrationAgreementPane.field_R != null) {
             return;
           }
-          if (pb.field_G <= 0) {
+          if (StrongCacheEntry.field_G <= 0) {
             this.field_d = false;
           }
           if (this.field_d) {
@@ -97,15 +97,15 @@ final class ViewportSizingController {
             }
             return;
           }
-          if (this.field_x > up.field_d) {
-            aj.field_Gb = (-up.field_d + this.field_x) / 2;
+          if (this.field_x > DualLinkDeque.field_d) {
+            aj.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
           } else {
             if (this.field_x > 0) {
               aj.field_Gb = 0;
             }
           }
         }
-        if (this.field_o == up.field_d &&
+        if (this.field_o == DualLinkDeque.field_d &&
           WeightedLruCache.field_d == this.field_v) {
           return;
         }
@@ -117,7 +117,7 @@ final class ViewportSizingController {
         if (this.field_b > ResizableModalDialog.field_bb) {
           return false;
         }
-        if (pb.field_G > 0) {
+        if (StrongCacheEntry.field_G > 0) {
           return true;
         }
         return false;
@@ -234,7 +234,7 @@ final class ViewportSizingController {
                 }
               }
             }
-            if (var2 != up.field_d) {
+            if (var2 != DualLinkDeque.field_d) {
               this.field_g.resizeViewport(var3, var2, (byte) -109);
             } else {
               if (WeightedLruCache.field_d != var3) {
@@ -242,7 +242,7 @@ final class ViewportSizingController {
               }
             }
             if (0 < this.field_x) {
-              aj.field_Gb = (-up.field_d + this.field_x) / 2;
+              aj.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
             }
             return;
           }
@@ -255,7 +255,7 @@ final class ViewportSizingController {
           if (this.field_l > var3) {
             var3 = this.field_l;
             if (!(0.0f < this.field_y)) {
-              if (var2 != up.field_d) {
+              if (var2 != DualLinkDeque.field_d) {
                 this.field_g.resizeViewport(var3, var2, (byte) -109);
               } else {
                 if (WeightedLruCache.field_d != var3) {
@@ -263,7 +263,7 @@ final class ViewportSizingController {
                 }
               }
               if (0 < this.field_x) {
-                aj.field_Gb = (-up.field_d + this.field_x) / 2;
+                aj.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
               }
               return;
             }
@@ -283,17 +283,17 @@ final class ViewportSizingController {
           var5Lifetime1Lifetime1 = (int)(this.field_y * (float)var3 + 0.5f);
           if (var2 < var5Lifetime1Lifetime1) {
             var3 = (int)((float)var2 / this.field_y);
-            if (var2 == up.field_d &&
+            if (var2 == DualLinkDeque.field_d &&
               WeightedLruCache.field_d == var3) {
               if (0 >= this.field_x) {
                 return;
               }
-              aj.field_Gb = (-up.field_d + this.field_x) / 2;
+              aj.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
               return;
             }
             this.field_g.resizeViewport(var3, var2, (byte) -109);
             if (0 < this.field_x) {
-              aj.field_Gb = (-up.field_d + this.field_x) / 2;
+              aj.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
             }
             return;
           }
@@ -301,7 +301,7 @@ final class ViewportSizingController {
             var2 = var5Lifetime1Lifetime1;
           }
         }
-        if (var2 != up.field_d) {
+        if (var2 != DualLinkDeque.field_d) {
           this.field_g.resizeViewport(var3, var2, (byte) -109);
         } else {
           if (WeightedLruCache.field_d != var3) {
@@ -311,7 +311,7 @@ final class ViewportSizingController {
         if (0 >= this.field_x) {
           return;
         }
-        aj.field_Gb = (-up.field_d + this.field_x) / 2;
+        aj.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
     }
 
     public static void clearViewportStaticReferences(byte param0) {
@@ -336,12 +336,12 @@ final class ViewportSizingController {
 
     final FullscreenFocusCanvas enterFullscreen(int param0) {
         this.field_e = WeightedLruCache.field_d;
-        this.field_t = up.field_d;
+        this.field_t = DualLinkDeque.field_d;
         this.field_g.resizeViewport(this.field_w, this.field_u, (byte) -86);
         if (param0 < 32) {
           return (FullscreenFocusCanvas) null;
         }
-        ve.field_a = false;
+        FixedPointVector3.field_a = false;
         FullscreenFocusCanvas var2 = gh.createFullscreenCanvas(0, -66, 0, this.field_w, i.field_A, this.field_u);
         if (var2 != null) {
           return var2;

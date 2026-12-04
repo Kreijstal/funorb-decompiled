@@ -11,7 +11,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     static RgbSprite field_R;
     static ResourceArchive field_W;
     private InteractiveWidget field_Z;
-    static tk field_K;
+    static IntroSlideshow field_K;
     static String field_Y;
     static RgbSprite field_Q;
     static int field_M;

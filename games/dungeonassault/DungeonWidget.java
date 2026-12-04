@@ -150,7 +150,7 @@ abstract class DungeonWidget extends IntrusiveNode {
         }
     }
 
-    final static CoverageBitmapFont a(byte[] param0, int param1) {
+    final static CoverageBitmapFont createBitmapFontFromDecodedSheet(byte[] param0, int param1) {
         CoverageBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;
@@ -278,7 +278,7 @@ abstract class DungeonWidget extends IntrusiveNode {
           } else {
             try {
               sp.field_c = new BufferedSocket((java.net.Socket) (ImageProducerRasterBuffer.field_m.result), AlternateUsernameLoginCredentials.field_q);
-              ac.field_B.position = 0;
+              DungeonRoomType.field_B.position = 0;
               var5 = IntHashTable.field_c;
               var6 = var5;
               var6.position = 0;
@@ -286,7 +286,7 @@ abstract class DungeonWidget extends IntrusiveNode {
               ProxyAuthenticationRequiredException.field_f = !param1 ? -1 : -2;
               RaidEncounterDialog.field_E = !param1 ? -1 : -2;
               SpriteGeometry.field_C = !param1 ? -1 : -2;
-              AccountRegistrationPanel.a(MouseInput.field_g, ac.field_B, ByteArrayPoolSupport.field_b, 119, SpriteGeometry.field_D);
+              AccountRegistrationPanel.a(MouseInput.field_g, DungeonRoomType.field_B, ByteArrayPoolSupport.field_b, 119, SpriteGeometry.field_D);
               op.a(0, -1);
             } catch (IOException iOException) {
               VerticalScrollbar.field_A = SocketArchiveNetworkClient.field_B;

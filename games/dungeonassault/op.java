@@ -4,7 +4,7 @@
 import java.io.*;
 
 final class op {
-    static nn field_d;
+    static ButtonSelectionGroup field_d;
     static String field_a;
     static String field_b;
     static int[] field_c;
@@ -15,24 +15,24 @@ final class op {
           Throwable decompiledCaughtException = null;
           if (null != sp.field_c && (param1 < 0 ||
             VerticalScrollbar.field_A == ArchiveProvider.field_c)) {
-            if (param0 == ac.field_B.position &&
+            if (param0 == DungeonRoomType.field_B.position &&
               kd.correctedCurrentTimeMillis(-2456) > 10000L + wh.field_e) {
-              ac.field_B.writeCipheredByte((byte) -91, param1);
+              DungeonRoomType.field_B.writeCipheredByte((byte) -91, param1);
             }
-            if (0 < ac.field_B.position) {
+            if (0 < DungeonRoomType.field_B.position) {
               try {
-                sp.field_c.queueWrite(ac.field_B.payload, false, 0, ac.field_B.position);
+                sp.field_c.queueWrite(DungeonRoomType.field_B.payload, false, 0, DungeonRoomType.field_B.position);
                 wh.field_e = kd.correctedCurrentTimeMillis(-2456);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
                 AsyncUrlDownload.a(117);
               }
-              ac.field_B.position = 0;
+              DungeonRoomType.field_B.position = 0;
             }
             return;
           }
-          ac.field_B.position = 0;
+          DungeonRoomType.field_B.position = 0;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {
@@ -98,15 +98,15 @@ final class op {
           }
           if (no.field_c == VerticalScrollbar.field_A) {
             fj.field_e = null;
-            ac.field_B.position = 0;
+            DungeonRoomType.field_B.position = 0;
             if (param4 != null) {
               var9 = 0;
               if (param6) {
                 var9 = var9 | 1;
               }
               ta.field_c.position = 0;
-              ta.field_c.writeInt((byte) 63, bl.field_i.nextInt());
-              ta.field_c.writeInt((byte) 63, bl.field_i.nextInt());
+              ta.field_c.writeInt((byte) 63, ArchiveLoadStep.field_i.nextInt());
+              ta.field_c.writeInt((byte) 63, ArchiveLoadStep.field_i.nextInt());
               ta.field_c.writePrefixedString(2, var14);
               ta.field_c.writePrefixedString(2, var8);
               var15 = (CharSequence) ((Object) param4);
@@ -114,20 +114,20 @@ final class op {
               ta.field_c.writeShort(param1, -86);
               ta.field_c.writeByte(6, param2);
               ta.field_c.writeByte(6, var9);
-              ac.field_B.writeByte(6, 18);
-              ac.field_B.position = ac.field_B.position + 2;
-              var10 = ac.field_B.position;
+              DungeonRoomType.field_B.writeByte(6, 18);
+              DungeonRoomType.field_B.position = DungeonRoomType.field_B.position + 2;
+              var10 = DungeonRoomType.field_B.position;
               var11_ref_StringLifetime4 = oj.readSavedAppletSettings(DebouncedFieldValidator.c(true), (byte) -21);
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
-              ac.field_B.writeString(var11_ref_StringLifetime4, (byte) -20);
-              MusicPatchEnvelope.a(ac.field_B, kd.field_d, om.field_c, (byte) -120, ta.field_c);
-              ac.field_B.backpatchShortLength(-var10 + ac.field_B.position, 1);
+              DungeonRoomType.field_B.writeString(var11_ref_StringLifetime4, (byte) -20);
+              MusicPatchEnvelope.a(DungeonRoomType.field_B, kd.field_d, om.field_c, (byte) -120, ta.field_c);
+              DungeonRoomType.field_B.backpatchShortLength(-var10 + DungeonRoomType.field_B.position, 1);
             } else {
               ta.field_c.position = 0;
-              ta.field_c.writeInt((byte) 63, bl.field_i.nextInt());
-              ta.field_c.writeInt((byte) 63, bl.field_i.nextInt());
+              ta.field_c.writeInt((byte) 63, ArchiveLoadStep.field_i.nextInt());
+              ta.field_c.writeInt((byte) 63, ArchiveLoadStep.field_i.nextInt());
               stackIn_12_0 = ta.field_c;
               stackIn_12_1 = 2;
               if (!param0.a((byte) -102)) {
@@ -144,11 +144,11 @@ final class op {
                 stackIn_16_2 = "";
               }
               ((PacketBuffer) (Object) stackIn_15_0).writePrefixedString(stackIn_15_1, stackIn_16_2);
-              ac.field_B.writeByte(6, 16);
-              ac.field_B.position = ac.field_B.position + 1;
-              var9 = ac.field_B.position;
-              MusicPatchEnvelope.a(ac.field_B, kd.field_d, om.field_c, (byte) -116, ta.field_c);
-              ac.field_B.backpatchByteLength(ac.field_B.position - var9, -1);
+              DungeonRoomType.field_B.writeByte(6, 16);
+              DungeonRoomType.field_B.position = DungeonRoomType.field_B.position + 1;
+              var9 = DungeonRoomType.field_B.position;
+              MusicPatchEnvelope.a(DungeonRoomType.field_B, kd.field_d, om.field_c, (byte) -116, ta.field_c);
+              DungeonRoomType.field_B.backpatchByteLength(DungeonRoomType.field_B.position - var9, -1);
             }
             op.a(0, -1);
             VerticalScrollbar.field_A = kp.field_b;
@@ -171,8 +171,8 @@ final class op {
                 return stackIn_34_0;
               }
               if (99 == var9Lifetime1) {
-                DraggableWidgetContainer.a(-12929, la.a(23940));
-                fj.field_e = new Boolean(fm.a(IntHashTable.field_c, -127));
+                DraggableWidgetContainer.a(-12929, ChatMessage.a(23940));
+                fj.field_e = new Boolean(TextTemplateVariables.readBooleanByte(IntHashTable.field_c, -127));
                 IntHashTable.field_c.position = 0;
               } else {
                 nj.field_b = -1;
@@ -218,7 +218,7 @@ final class op {
               if (30000L >= ClientException.a(119)) {
                 SocketArchiveNetworkClient.field_v = RaiderDetailsTooltip.field_l;
               } else {
-                SocketArchiveNetworkClient.field_v = lh.field_r;
+                SocketArchiveNetworkClient.field_v = ClientWidgetTheme.field_r;
               }
               ResourceArchive.field_e = false;
               stackIn_61_0 = 249;

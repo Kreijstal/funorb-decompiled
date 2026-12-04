@@ -55,15 +55,15 @@ final class ri {
               return;
             }
             var4 = param1;
-            ok.a(2, var4);
+            WidgetTreeNode.publishAccountNameSuggestions(2, var4);
             DualLinkNode.field_p = NetworkArchiveRequest.createAccountSuggestionsResult(param1, 8082);
             return;
           }
           stackIn_11_0 = -49;
-          stackIn_12_1 = !(wk.field_g >= 13);
+          stackIn_12_1 = !(ArchiveLoadQueue.field_g >= 13);
           DualLinkNode.field_p = TextLayout.createAccountSuccessResultWithIntGuard(stackIn_11_0, stackIn_12_1);
           var6 = (String[]) null;
-          ok.a(2, (String[]) null);
+          WidgetTreeNode.publishAccountNameSuggestions(2, (String[]) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

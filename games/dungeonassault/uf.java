@@ -19,18 +19,18 @@ final class uf {
     }
 
     final static void initializePunctuationKeyMappings(int param0) {
-        fl.field_m[param0] = 73;
-        fl.field_m[92] = 74;
-        fl.field_m[46] = 72;
-        fl.field_m[59] = 57;
-        fl.field_m[45] = 26;
-        fl.field_m[91] = 42;
-        fl.field_m[222] = 58;
-        fl.field_m[520] = 59;
-        fl.field_m[192] = 28;
-        fl.field_m[44] = 71;
-        fl.field_m[93] = 43;
-        fl.field_m[61] = 27;
+        ScaledAnimationFrameCache.field_m[param0] = 73;
+        ScaledAnimationFrameCache.field_m[92] = 74;
+        ScaledAnimationFrameCache.field_m[46] = 72;
+        ScaledAnimationFrameCache.field_m[59] = 57;
+        ScaledAnimationFrameCache.field_m[45] = 26;
+        ScaledAnimationFrameCache.field_m[91] = 42;
+        ScaledAnimationFrameCache.field_m[222] = 58;
+        ScaledAnimationFrameCache.field_m[520] = 59;
+        ScaledAnimationFrameCache.field_m[192] = 28;
+        ScaledAnimationFrameCache.field_m[44] = 71;
+        ScaledAnimationFrameCache.field_m[93] = 43;
+        ScaledAnimationFrameCache.field_m[61] = 27;
     }
 
     final static void c(int param0) {

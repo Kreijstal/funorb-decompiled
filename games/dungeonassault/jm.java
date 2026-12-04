@@ -7,12 +7,12 @@ final class jm {
     static String field_b;
     static RgbSprite field_i;
     static String field_e;
-    static lh field_h;
+    static ClientWidgetTheme field_h;
     static int field_c;
     static String field_d;
     static IntrusiveDeque field_f;
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void drawDungeonPlanDoorMarkers(int param0, int param1, int param2, int param3) {
         if (param1 % 7 != 0 &&
           gm.field_d.field_k.isBitSet(-(param1 / 7) + (-1 + param1), (byte) 105)) {
           WhirlpoolHasher.field_a[0].drawAdditive(param3, param0, 256);
@@ -22,7 +22,7 @@ final class jm {
           WhirlpoolHasher.field_a[2].drawAdditive(param3, param0, 256);
         }
         if (param2 != 3) {
-          jm.a(125, 94, 37, 21);
+          jm.drawDungeonPlanDoorMarkers(125, 94, 37, 21);
         }
         if (6 < param1 &&
           gm.field_d.field_k.isBitSet(param1 + 35, (byte) 117)) {
@@ -34,11 +34,11 @@ final class jm {
         }
     }
 
-    final static void a(la param0, byte param1) {
+    final static void a(ChatMessage param0, byte param1) {
         int var2_int = 0;
-        la var3 = null;
+        ChatMessage var3 = null;
         int var4 = 0;
-        la var5 = null;
+        ChatMessage var5 = null;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -61,8 +61,8 @@ final class jm {
             }
           }
           if (param1 != 116) {
-            var5 = (la) null;
-            jm.a((la) null, (byte) 75);
+            var5 = (ChatMessage) null;
+            jm.a((ChatMessage) null, (byte) 75);
           }
           if (null != param0.field_i) {
           }
@@ -82,7 +82,7 @@ final class jm {
         }
     }
 
-    final static void a(int param0, int param1, RgbSprite[] param2, int param3, int param4) {
+    final static void drawHorizontalThreeSlice(int param0, int param1, RgbSprite[] param2, int param3, int param4) {
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -132,8 +132,8 @@ final class jm {
         ArchiveNetworkClient.field_e = null;
         td.field_a = null;
         if (param0) {
-          la var2 = (la) null;
-          jm.a((la) null, (byte) -11);
+          ChatMessage var2 = (ChatMessage) null;
+          jm.a((ChatMessage) null, (byte) -11);
         }
     }
 
@@ -151,17 +151,17 @@ final class jm {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawStatBarFrame(int param0, int param1, int param2, int param3, int param4) {
         SoftwareRasterizer.drawRectangleOutline(param1, param4, param2, param0, 0);
         SoftwareRasterizer.drawRectangleOutline(param1 - 1, param4 - 1, param2 + 2, 2 + param0, 12632256);
         DungeonAssaultScreen.drawOuterPanelShadow(param1 - 1, -1 + param4, 2 + param2, param0 + 2, 192, 64, 3, 192);
         if (param3 >= -73) {
-          la var6 = (la) null;
-          jm.a((la) null, (byte) 25);
+          ChatMessage var6 = (ChatMessage) null;
+          jm.a((ChatMessage) null, (byte) 25);
         }
     }
 
-    final static String a(byte param0, CharSequence param1) {
+    final static String normalizeDisplayName(byte param0, CharSequence param1) {
         int var6 = 0;
         StringBuilder discarded$0 = null;
         Object stackIn_28_0 = null;
@@ -208,7 +208,7 @@ final class jm {
           }
           var5 = new StringBuilder(var4);
           if (param0 != 59) {
-            jm.a(52, -105, -111, 63);
+            jm.drawDungeonPlanDoorMarkers(52, -105, -111, 63);
           }
           for (var6 = var2_int; var3 > var6; var6++) {
             var7 = param1.charAt(var6);
@@ -245,16 +245,16 @@ final class jm {
           return;
         }
         if (!jn.field_c) {
-          ac.field_B.writeCipheredByte((byte) -80, 70);
-          ac.field_B.writeMedium((byte) -106, ke.field_b);
-          ac.field_B.writeByte(6, oh.field_s);
+          DungeonRoomType.field_B.writeCipheredByte((byte) -80, 70);
+          DungeonRoomType.field_B.writeMedium((byte) -106, ke.field_b);
+          DungeonRoomType.field_B.writeByte(6, oh.field_s);
         } else {
-          ac.field_B.writeCipheredByte((byte) -113, 71);
-          ac.field_B.position = ac.field_B.position + 1;
-          var1 = ac.field_B.position;
-          ac.field_B.writePrefixedString(2, TextFieldValidator.field_j);
-          ac.field_B.writeByte(6, oh.field_s);
-          ac.field_B.backpatchByteLength(ac.field_B.position - var1, -1);
+          DungeonRoomType.field_B.writeCipheredByte((byte) -113, 71);
+          DungeonRoomType.field_B.position = DungeonRoomType.field_B.position + 1;
+          var1 = DungeonRoomType.field_B.position;
+          DungeonRoomType.field_B.writePrefixedString(2, TextFieldValidator.field_j);
+          DungeonRoomType.field_B.writeByte(6, oh.field_s);
+          DungeonRoomType.field_B.backpatchByteLength(DungeonRoomType.field_B.position - var1, -1);
         }
         if (param0 != -17573) {
           jm.a(false);

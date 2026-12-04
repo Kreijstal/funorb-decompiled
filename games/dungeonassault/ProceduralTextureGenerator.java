@@ -55,7 +55,7 @@ final class ProceduralTextureGenerator {
         double var17;
         double var19;
         double var21;
-        ve var23;
+        FixedPointVector3 var23;
         int var24;
         int var25;
         int var26;
@@ -104,8 +104,8 @@ final class ProceduralTextureGenerator {
               var19 = var19 * 2.0;
             }
             var21 = 1.0;
-            var23 = new ve((int)(var13 * 65536.0), (int)(var19 * 65536.0), (int)(var21 * 65536.0));
-            var23.b(true);
+            var23 = new FixedPointVector3((int)(var13 * 65536.0), (int)(var19 * 65536.0), (int)(var21 * 65536.0));
+            var23.normalizeToUnitLength(true);
             var24 = var23.field_d >> 10;
             var25 = var23.field_f >> 10;
             var26 = var23.field_b >> 10;

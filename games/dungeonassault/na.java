@@ -8,7 +8,7 @@ final class na extends DefaultTextWidgetRenderer {
     private int field_F;
     private RgbSprite[] field_x;
     private int field_z;
-    static tf field_w;
+    static TexturedTitleSprite field_w;
     private int field_E;
     static RgbSprite[] field_C;
     static int[] field_G;

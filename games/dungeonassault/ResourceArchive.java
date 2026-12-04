@@ -86,7 +86,7 @@ final class ResourceArchive {
 
     final static void initializeLogoAnimation(byte param0, ResourceArchive param1, PcmStreamMixer param2, int param3) {
         DefaultTextWidgetRenderer.field_b = WeightedLruCache.getClientTicksPerSecond(1) * param3 / 1000;
-        ac.a((byte) -125, param1);
+        DungeonRoomType.preloadStartupLogoAudio((byte) -125, param1);
         kd.a(31913, param1);
         ob.a((byte) -53, param1);
         InteractiveWidget.e((byte) 65);
@@ -644,7 +644,7 @@ final class ResourceArchive {
             stackIn_37_0 = var11_ref_RuntimeException;
             stackIn_37_1 = new StringBuilder();
             stackIn_38_2 = (param0 != null);
-            throw AccountServiceResult.wrapClientException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(qh.computeCrc32Prefix(16777215, var9, var9.length)).append(" ").append(qh.computeCrc32Prefix(16777215, var9, -2 + var9.length)).append(" ").append(this.field_h.field_q[param2]).append(" ").append(this.field_h.field_f).toString());
+            throw AccountServiceResult.wrapClientException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(TriangleMesh.computeCrc32Prefix(16777215, var9, var9.length)).append(" ").append(TriangleMesh.computeCrc32Prefix(16777215, var9, -2 + var9.length)).append(" ").append(this.field_h.field_q[param2]).append(" ").append(this.field_h.field_f).toString());
           }
           if (this.field_d) {
             this.field_j[param2] = null;

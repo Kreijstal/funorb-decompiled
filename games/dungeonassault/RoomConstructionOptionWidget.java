@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cp extends DungeonImageButton {
+final class RoomConstructionOptionWidget extends DungeonImageButton {
     static String field_T;
     static boolean field_U;
     static String field_P;
-    ac field_S;
+    DungeonRoomType field_S;
     static String[] field_Q;
     static int field_R;
     static String field_O;
@@ -33,7 +33,7 @@ final class cp extends DungeonImageButton {
           var7 >= SoftwareRasterizer.field_f) {
           SoftwareRasterizer.fillRectangleAlpha(var4, var5, this.field_q + 5, this.field_x + 5, 0, 128);
           super.drawWidget(param0, param1 + 0, param2);
-          var8 = this.field_S.field_d.a(40, 0, 40, 0);
+          var8 = this.field_S.field_d.getScaledAnimationFrame(40, 0, 40, 0);
           var9 = this.field_x + var5 - 42;
           var10 = var4 + 5;
           if (var8 != null) {
@@ -45,7 +45,7 @@ final class cp extends DungeonImageButton {
         }
     }
 
-    cp(int param0, int param1, ac param2) {
+    RoomConstructionOptionWidget(int param0, int param1, DungeonRoomType param2) {
         super(param0, param1, 0, 0, 0);
         int stackIn_7_0 = 0;
         int stackIn_13_0 = 0;
@@ -81,8 +81,8 @@ final class cp extends DungeonImageButton {
           var4 = var19;
           var5 = this.field_S.field_c;
           var6 = jn.a(var19, new int[]{140, 88}, -108, DungeonOverviewScreen.field_v);
-          var7 = DungeonOverviewScreen.field_v.field_H * var6.length + la.field_b.field_H + 42;
-          if (pb.field_G <= 0) {
+          var7 = DungeonOverviewScreen.field_v.field_H * var6.length + ChatMessage.field_b.field_H + 42;
+          if (StrongCacheEntry.field_G <= 0) {
             stackIn_7_0 = ((this.field_S.field_j & 1) != 0) ? 1 : 0;
           } else {
             stackIn_7_0 = 0;
@@ -102,11 +102,11 @@ final class cp extends DungeonImageButton {
           SoftwareRasterizer.clearRaster();
           var14 = 0;
           for (var15 = 0; var15 < var6.length; var15++) {
-            var14 = var14 + la.field_b.field_H;
-            stackIn_17_0 = la.field_b;
+            var14 = var14 + ChatMessage.field_b.field_H;
+            stackIn_17_0 = ChatMessage.field_b;
             stackIn_17_1 = var6[var15];
             if (var15 != 0) {
-              stackIn_18_2 = la.field_b.field_H;
+              stackIn_18_2 = ChatMessage.field_b.field_H;
             } else {
               stackIn_18_2 = 0;
             }
@@ -118,15 +118,15 @@ final class cp extends DungeonImageButton {
             }
             ((BinaryBitmapFont) (Object) stackIn_17_0).drawString(stackIn_17_1, stackIn_18_2, stackIn_20_3, stackIn_21_4, -1);
           }
-          var14 = var14 + (la.field_b.field_H + 2);
+          var14 = var14 + (ChatMessage.field_b.field_H + 2);
           if (var8 == 0) {
             if (var9 == 0) {
-              la.field_b.drawString(StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var5 / 10)}, n.field_a, 30496), 52, var14, 12632256, -1);
+              ChatMessage.field_b.drawString(StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var5 / 10)}, n.field_a, 30496), 52, var14, 12632256, -1);
             } else {
-              la.field_b.drawString(MatchingFieldValidator.field_q, 52, var14, 16711680, -1);
+              ChatMessage.field_b.drawString(MatchingFieldValidator.field_q, 52, var14, 16711680, -1);
             }
           } else {
-            la.field_b.drawString(LoginPanel.field_T, 52, var14, 16711680, -1);
+            ChatMessage.field_b.drawString(LoginPanel.field_T, 52, var14, 16711680, -1);
           }
           var14 += 4;
           var12.bindAsRenderTarget();
@@ -203,7 +203,7 @@ final class cp extends DungeonImageButton {
           DungeonTooltip.field_b = new RgbSprite[param4.length];
           var7 = 0;
           if (param2 != -36) {
-            cp.floorDivideByPositiveDivisor(104, 12, -116);
+            RoomConstructionOptionWidget.floorDivideByPositiveDivisor(104, 12, -116);
           }
           while (var7 < param4.length) {
             DungeonTooltip.field_b[var7] = new RgbSprite(317, 34);
@@ -253,7 +253,7 @@ final class cp extends DungeonImageButton {
         RuntimeException var1 = null;
         var2 = DungeonAssault.field_K;
         try {
-          if (!fm.a((byte) -123)) {
+          if (!TextTemplateVariables.a((byte) -123)) {
             if (RegistrationAgreementPane.field_R != null &&
               RegistrationAgreementPane.field_R.focusLost) {
               ib.exitFullscreen(930);
@@ -267,7 +267,7 @@ final class cp extends DungeonImageButton {
             na.field_D.processKeyInput(param0 + 30335, mm.field_t, ob.field_Yb);
           }
           if (param0 != -30208) {
-            cp.resetStaticState((byte) 49);
+            RoomConstructionOptionWidget.resetStaticState((byte) 49);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

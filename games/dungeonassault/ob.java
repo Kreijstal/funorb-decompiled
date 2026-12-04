@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ob extends ok {
+final class ob extends WidgetTreeNode {
     static int field_hc;
     static int field_Sb;
     static int field_Qb;
@@ -21,7 +21,7 @@ final class ob extends ok {
     static String[] field_oc;
     static int field_Mb;
     static int field_jc;
-    ok field_ic;
+    WidgetTreeNode field_ic;
     static int field_bc;
     static int field_kc;
     static int field_ec;
@@ -31,7 +31,7 @@ final class ob extends ok {
     static int field_Nb;
     static int field_Pb;
     static int field_Jb;
-    ok field_Tb;
+    WidgetTreeNode field_Tb;
     static int field_Wb;
     static int field_fc;
     static char field_Yb;
@@ -113,7 +113,7 @@ final class ob extends ok {
         }
     }
 
-    ob(long param0, ok param1, ok param2, ok param3, RgbSprite param4, String param5) {
+    ob(long param0, WidgetTreeNode param1, WidgetTreeNode param2, WidgetTreeNode param3, RgbSprite param4, String param5) {
         super(param0, param1);
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
@@ -130,16 +130,16 @@ final class ob extends ok {
         RuntimeException var8 = null;
         try {
           if (param4 != null) {
-            this.field_Tb = new ok(0L, param2);
+            this.field_Tb = new WidgetTreeNode(0L, param2);
             this.field_Tb.field_L = param4;
-            this.a(this.field_Tb, (byte) 124);
+            this.addChildWidget(this.field_Tb, (byte) 124);
           }
           if (param5 != null) {
-            this.field_ic = new ok(0L, param3, param5);
-            this.a(this.field_ic, (byte) 124);
-            this.e(30509);
+            this.field_ic = new WidgetTreeNode(0L, param3, param5);
+            this.addChildWidget(this.field_ic, (byte) 124);
+            this.inheritDrawingFlagsInDescendants(30509);
           } else {
-            this.e(30509);
+            this.inheritDrawingFlagsInDescendants(30509);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

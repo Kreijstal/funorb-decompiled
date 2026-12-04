@@ -113,7 +113,7 @@ final class TextTooltip extends DungeonTooltip {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearTextTooltipStatics(int param0) {
         if (param0 != -21) {
           String var2 = (String) null;
           TextTooltip.a(94, true, (String) null, (String) null);
@@ -162,13 +162,13 @@ final class TextTooltip extends DungeonTooltip {
         String var10 = null;
         int var11 = DungeonAssault.field_K;
         NormalMappedRenderTargetStack.saveRenderTarget();
-        String[] var12 = jn.a(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_g, (byte) -48), new int[]{param1}, -83, la.field_b);
+        String[] var12 = jn.a(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_g, (byte) -48), new int[]{param1}, -83, ChatMessage.field_b);
         String[] var3 = var12;
         int var4 = var12.length;
-        int var5 = var4 * la.field_b.field_H + la.field_b.field_E;
-        int var6 = la.field_b.field_H;
+        int var5 = var4 * ChatMessage.field_b.field_H + ChatMessage.field_b.field_E;
+        int var6 = ChatMessage.field_b.field_H;
         if (this.field_e != null) {
-          var5 = var5 + 2 * la.field_b.field_H;
+          var5 = var5 + 2 * ChatMessage.field_b.field_H;
         }
         RgbSprite var7 = new RgbSprite(param1, var5);
         if (param0 <= 22) {
@@ -177,13 +177,13 @@ final class TextTooltip extends DungeonTooltip {
         var7.bindAsRenderTarget();
         if (null != this.field_e) {
           DungeonOverviewScreen.field_v.drawCentred(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_e, (byte) -48), param1 >> 1, var6, 16777215, -1);
-          var6 = var6 + la.field_b.field_H * 2;
+          var6 = var6 + ChatMessage.field_b.field_H * 2;
         }
         String[] var8 = var12;
         for (var9 = 0; var8.length > var9; var9++) {
           var10 = var8[var9];
-          la.field_b.drawCentred(var10, param1 >> 1, var6, 16777215, -1);
-          var6 = var6 + la.field_b.field_H;
+          ChatMessage.field_b.drawCentred(var10, param1 >> 1, var6, 16777215, -1);
+          var6 = var6 + ChatMessage.field_b.field_H;
         }
         NormalMappedRenderTargetStack.restoreRenderTarget();
         return var7;
@@ -201,7 +201,7 @@ final class TextTooltip extends DungeonTooltip {
             discarded$0 = this.renderWrappedTooltipText((byte) -60, 34);
           }
           var3 = this.renderWrappedTooltipText((byte) 32, -40 + param1.field_b);
-          param1.showTooltipSprite(var3, var3.field_v + 8, false, 112, -la.field_b.field_H + param1.field_y >> 1);
+          param1.showTooltipSprite(var3, var3.field_v + 8, false, 112, -ChatMessage.field_b.field_H + param1.field_y >> 1);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "qf.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

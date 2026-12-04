@@ -24,11 +24,11 @@ final class ke {
         Object var1 = null;
         var1 = ib.field_f;
         synchronized (var1) {
-          la.field_g = ua.field_a;
+          ChatMessage.field_g = ua.field_a;
           RaiderDetailsTooltip.field_m = RaiderDetailsTooltip.field_m + 1;
           RaiderSelectionWidget.field_S = ProgressDialog.field_tb;
-          eh.field_h = IntrusiveDequeCursor.field_d;
-          cp.field_U = IsometricDungeonViewport.field_g;
+          SpriteAnimation.field_h = IntrusiveDequeCursor.field_d;
+          RoomConstructionOptionWidget.field_U = IsometricDungeonViewport.field_g;
           IsometricDungeonViewport.field_g = false;
           no.field_d = PackedBitSet.field_g;
           SoundCache.field_c = ak.field_k;

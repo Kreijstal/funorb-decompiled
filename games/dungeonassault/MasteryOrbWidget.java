@@ -39,7 +39,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
         this.g(255);
     }
 
-    public static void h(int param0) {
+    public static void clearMasteryOrbStatics(int param0) {
         field_Q = null;
         field_R = (int[][]) null;
         if (param0 == 25161) {
@@ -84,10 +84,10 @@ final class MasteryOrbWidget extends DungeonImageButton {
           if (var3 != 0) {
             var4 = var9 + ", " + StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var3)}, to.field_a, 30496);
           }
-          if (!ve.a(false)) {
+          if (!FixedPointVector3.a(false)) {
             var10 = li.field_b[this.field_O];
             var6 = DungeonOverviewScreen.field_v.stringWidth(var10);
-            var7 = DungeonOverviewScreen.field_v.field_H + la.field_b.field_E;
+            var7 = DungeonOverviewScreen.field_v.field_H + ChatMessage.field_b.field_E;
             if (var4 != null) {
               var8 = DungeonOverviewScreen.field_v.stringWidth((String) (var4));
               if (var8 > var6) {
@@ -100,7 +100,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
             this.field_z = new RgbSprite(var6, var7);
             NormalMappedRenderTargetStack.saveRenderTarget();
             this.field_K.bindAsRenderTarget();
-            DungeonOverviewScreen.field_v.drawString(var10, 0, la.field_b.field_H, 12632256, -1);
+            DungeonOverviewScreen.field_v.drawString(var10, 0, ChatMessage.field_b.field_H, 12632256, -1);
             if (var4 == null) {
               this.field_H.bindAsRenderTarget();
               SoftwareRasterizer.clearRaster();
@@ -119,7 +119,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
               this.field_N = rb.a(16, this.field_H, 16711680, (byte) -18);
               return;
             }
-            DungeonOverviewScreen.field_v.drawString((String) (var4), 0, la.field_b.field_H * 2, 8421504, -1);
+            DungeonOverviewScreen.field_v.drawString((String) (var4), 0, ChatMessage.field_b.field_H * 2, 8421504, -1);
             this.field_H.bindAsRenderTarget();
             SoftwareRasterizer.clearRaster();
             this.field_K.drawSilhouette(0, 0, 16744448);
@@ -140,7 +140,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
           if (!AchievementIconEntry.field_m[this.field_O]) {
             var11 = li.field_b[this.field_O];
             var6Lifetime2 = DungeonOverviewScreen.field_v.stringWidth(var11);
-            var7Lifetime2 = DungeonOverviewScreen.field_v.field_H + la.field_b.field_E;
+            var7Lifetime2 = DungeonOverviewScreen.field_v.field_H + ChatMessage.field_b.field_E;
             if (var4 != null) {
               var8Lifetime2 = DungeonOverviewScreen.field_v.stringWidth((String) (var4));
               if (var8Lifetime2 > var6Lifetime2) {
@@ -153,7 +153,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
             this.field_z = new RgbSprite(var6Lifetime2, var7Lifetime2);
             NormalMappedRenderTargetStack.saveRenderTarget();
             this.field_K.bindAsRenderTarget();
-            DungeonOverviewScreen.field_v.drawString(var11, 0, la.field_b.field_H, 12632256, -1);
+            DungeonOverviewScreen.field_v.drawString(var11, 0, ChatMessage.field_b.field_H, 12632256, -1);
             if (var4 == null) {
               this.field_H.bindAsRenderTarget();
               SoftwareRasterizer.clearRaster();
@@ -172,7 +172,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
               this.field_N = rb.a(16, this.field_H, 16711680, (byte) -18);
               return;
             }
-            DungeonOverviewScreen.field_v.drawString((String) (var4), 0, la.field_b.field_H * 2, 8421504, -1);
+            DungeonOverviewScreen.field_v.drawString((String) (var4), 0, ChatMessage.field_b.field_H * 2, 8421504, -1);
             this.field_H.bindAsRenderTarget();
             SoftwareRasterizer.clearRaster();
             this.field_K.drawSilhouette(0, 0, 16744448);
@@ -193,7 +193,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
           if (var2 < 5) {
             var12 = li.field_b[this.field_O];
             var6Lifetime3 = DungeonOverviewScreen.field_v.stringWidth(var12);
-            var7Lifetime3 = DungeonOverviewScreen.field_v.field_H + la.field_b.field_E;
+            var7Lifetime3 = DungeonOverviewScreen.field_v.field_H + ChatMessage.field_b.field_E;
             if (var4 != null) {
               var8Lifetime3 = DungeonOverviewScreen.field_v.stringWidth((String) (var4));
               if (var8Lifetime3 > var6Lifetime3) {
@@ -206,7 +206,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
             this.field_z = new RgbSprite(var6Lifetime3, var7Lifetime3);
             NormalMappedRenderTargetStack.saveRenderTarget();
             this.field_K.bindAsRenderTarget();
-            DungeonOverviewScreen.field_v.drawString(var12, 0, la.field_b.field_H, 12632256, -1);
+            DungeonOverviewScreen.field_v.drawString(var12, 0, ChatMessage.field_b.field_H, 12632256, -1);
             if (var4 == null) {
               this.field_H.bindAsRenderTarget();
               SoftwareRasterizer.clearRaster();
@@ -225,7 +225,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
               this.field_N = rb.a(16, this.field_H, 16711680, (byte) -18);
               return;
             }
-            DungeonOverviewScreen.field_v.drawString((String) (var4), 0, la.field_b.field_H * 2, 8421504, -1);
+            DungeonOverviewScreen.field_v.drawString((String) (var4), 0, ChatMessage.field_b.field_H * 2, 8421504, -1);
             this.field_H.bindAsRenderTarget();
             SoftwareRasterizer.clearRaster();
             this.field_K.drawSilhouette(0, 0, 16744448);
@@ -243,10 +243,10 @@ final class MasteryOrbWidget extends DungeonImageButton {
             this.field_N = rb.a(16, this.field_H, 16711680, (byte) -18);
             return;
           }
-          var14 = (String) (var4) + ", " + qh.field_j;
+          var14 = (String) (var4) + ", " + TriangleMesh.field_j;
           var13 = li.field_b[this.field_O];
           var6Lifetime4 = DungeonOverviewScreen.field_v.stringWidth(var13);
-          var7Lifetime4 = DungeonOverviewScreen.field_v.field_H + la.field_b.field_E;
+          var7Lifetime4 = DungeonOverviewScreen.field_v.field_H + ChatMessage.field_b.field_E;
           if (var14 != null) {
             var8Lifetime4 = DungeonOverviewScreen.field_v.stringWidth(var14);
             if (var8Lifetime4 > var6Lifetime4) {
@@ -259,7 +259,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
           this.field_z = new RgbSprite(var6Lifetime4, var7Lifetime4);
           NormalMappedRenderTargetStack.saveRenderTarget();
           this.field_K.bindAsRenderTarget();
-          DungeonOverviewScreen.field_v.drawString(var13, 0, la.field_b.field_H, 12632256, -1);
+          DungeonOverviewScreen.field_v.drawString(var13, 0, ChatMessage.field_b.field_H, 12632256, -1);
           if (var14 == null) {
             this.field_H.bindAsRenderTarget();
             SoftwareRasterizer.clearRaster();
@@ -278,7 +278,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
             this.field_N = rb.a(16, this.field_H, 16711680, (byte) -18);
             return;
           }
-          DungeonOverviewScreen.field_v.drawString(var14, 0, la.field_b.field_H * 2, 8421504, -1);
+          DungeonOverviewScreen.field_v.drawString(var14, 0, ChatMessage.field_b.field_H * 2, 8421504, -1);
           this.field_H.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
           this.field_K.drawSilhouette(0, 0, 16744448);
@@ -301,7 +301,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
         }
         String var15 = li.field_b[this.field_O];
         var6Lifetime1 = DungeonOverviewScreen.field_v.stringWidth(var15);
-        var7Lifetime1 = DungeonOverviewScreen.field_v.field_H + la.field_b.field_E;
+        var7Lifetime1 = DungeonOverviewScreen.field_v.field_H + ChatMessage.field_b.field_E;
         if (var4 != null) {
           var8Lifetime1 = DungeonOverviewScreen.field_v.stringWidth((String) (var4));
           if (var8Lifetime1 > var6Lifetime1) {
@@ -314,7 +314,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
         this.field_z = new RgbSprite(var6Lifetime1, var7Lifetime1);
         NormalMappedRenderTargetStack.saveRenderTarget();
         this.field_K.bindAsRenderTarget();
-        DungeonOverviewScreen.field_v.drawString(var15, 0, la.field_b.field_H, 12632256, -1);
+        DungeonOverviewScreen.field_v.drawString(var15, 0, ChatMessage.field_b.field_H, 12632256, -1);
         if (var4 == null) {
           this.field_H.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
@@ -333,7 +333,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
           this.field_N = rb.a(16, this.field_H, 16711680, (byte) -18);
           return;
         }
-        DungeonOverviewScreen.field_v.drawString((String) (var4), 0, la.field_b.field_H * 2, 8421504, -1);
+        DungeonOverviewScreen.field_v.drawString((String) (var4), 0, ChatMessage.field_b.field_H * 2, 8421504, -1);
         this.field_H.bindAsRenderTarget();
         SoftwareRasterizer.clearRaster();
         this.field_K.drawSilhouette(0, 0, 16744448);

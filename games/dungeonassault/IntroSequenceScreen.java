@@ -11,7 +11,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
     static RgbSprite field_y;
     static String field_u;
 
-    private final int[] a(int[] param0, boolean param1) {
+    private final int[] projectIntroHorizontalKeyframes(int[] param0, boolean param1) {
         int var4 = 0;
         int[] var3 = null;
         RuntimeException var3_ref = null;
@@ -51,7 +51,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
     IntroSequenceScreen() {
         String var1 = DequeWidgetContainer.field_E.toUpperCase();
         BinaryBitmapFont var2 = IntrusiveNode.field_c;
-        ModalDialog.field_O = new ob(0L, (ok) null, (ok) null, (ok) null, jm.field_i, "");
+        ModalDialog.field_O = new ob(0L, (WidgetTreeNode) null, (WidgetTreeNode) null, (WidgetTreeNode) null, jm.field_i, "");
         ModalDialog.field_O.field_D = 10;
         ModalDialog.field_O.field_gb = 630 - ModalDialog.field_O.field_Tb.field_L.field_y;
         ModalDialog.field_O.field_ic.field_fb = 16777215;
@@ -63,19 +63,19 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
         ModalDialog.field_O.field_ic.field_ob = ModalDialog.field_O.field_Tb.field_L.field_y;
         ModalDialog.field_O.field_Tb.field_ob = ModalDialog.field_O.field_Tb.field_L.field_y;
         ModalDialog.field_O.field_ob = ModalDialog.field_O.field_Tb.field_L.field_y;
-        ub.field_i = new tf(IntrusiveNode.field_c, var1, ag.field_c);
-        ok.field_Y = new tf(IntrusiveNode.field_c, var1, ml.field_b);
+        ub.field_i = new TexturedTitleSprite(IntrusiveNode.field_c, var1, ag.field_c);
+        WidgetTreeNode.field_Y = new TexturedTitleSprite(IntrusiveNode.field_c, var1, ml.field_b);
         RaidSetupAndResultsDialog.field_B = false;
     }
 
     private final void finishIntroSequence(boolean param0, int param1) {
         GuestPlayConfirmationForm.field_K.field_w = 0;
         MasteryOrbWidget.f(param1 - 4080);
-        DungeonImageButton.a(0, param1 ^ param1, 0, param0);
+        DungeonImageButton.switchDungeonScreen(0, param1 ^ param1, 0, param0);
         RegistrationAgreementPane.a(1.600000023841858f, 0.9200000166893005f, param1 - 11884, 0.10000000149011612f, 25.0f);
     }
 
-    private final int[] a(boolean param0, int[] param1) {
+    private final int[] projectIntroVerticalKeyframes(boolean param0, int[] param1) {
         int var4 = 0;
         int[] var3 = null;
         RuntimeException var3_ref = null;
@@ -116,7 +116,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
 
     final void initializeScreen(boolean param0) {
         wh var3 = (wh) null;
-        DungeonLoginDialog.a((byte) 121, (wh) null);
+        RaidPartySelectionDialog.a((byte) 121, (wh) null);
         OverheadDungeonViewport.field_g = 256;
         ub.field_p = 0;
     }
@@ -153,11 +153,11 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, OverheadDungeonViewport.field_g);
             }
             ModalDialog.field_O.b(false, 84);
-            (ModalDialog.field_O.field_hb ? ok.field_Y : ub.field_i).b(ModalDialog.field_O.field_D, 32, ModalDialog.field_O.field_gb + ModalDialog.field_O.field_ob / 2 - ok.field_Y.field_i / 2);
+            (ModalDialog.field_O.field_hb ? WidgetTreeNode.field_Y : ub.field_i).drawAt(ModalDialog.field_O.field_D, 32, ModalDialog.field_O.field_gb + ModalDialog.field_O.field_ob / 2 - WidgetTreeNode.field_Y.field_i / 2);
           } else {
             GuestPlayConfirmationForm.field_K.a(-101);
             ModalDialog.field_O.b(false, 125);
-            (!ModalDialog.field_O.field_hb ? ub.field_i : ok.field_Y).b(ModalDialog.field_O.field_D, 32, -(ok.field_Y.field_i / 2) + (ModalDialog.field_O.field_ob / 2 + ModalDialog.field_O.field_gb));
+            (!ModalDialog.field_O.field_hb ? ub.field_i : WidgetTreeNode.field_Y).drawAt(ModalDialog.field_O.field_D, 32, -(WidgetTreeNode.field_Y.field_i / 2) + (ModalDialog.field_O.field_ob / 2 + ModalDialog.field_O.field_gb));
           }
         }
     }
@@ -185,7 +185,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
         if (!RaidSetupAndResultsDialog.field_B) {
           EditableTextField.r(22362);
           if (RaidSetupAndResultsDialog.field_B) {
-            this.d(true);
+            this.buildIntroSequence(true);
           }
         }
         GuestPlayConfirmationForm.field_K.a(true);
@@ -217,7 +217,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
         return;
     }
 
-    private final void d(boolean param0) {
+    private final void buildIntroSequence(boolean param0) {
         int[] var46 = null;
         int var5 = 0;
         int[] var47 = null;
@@ -229,7 +229,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
         int[] var21 = new int[]{ResizableModalDialog.field_db[1], ResizableModalDialog.field_db[2] - ResizableModalDialog.field_db[1], -ResizableModalDialog.field_db[2] + ResizableModalDialog.field_db[3], ResizableModalDialog.field_db[4] - ResizableModalDialog.field_db[3], -ResizableModalDialog.field_db[4] + ResizableModalDialog.field_db[5], -ResizableModalDialog.field_db[5] + ResizableModalDialog.field_db[6], ResizableModalDialog.field_db[7] - ResizableModalDialog.field_db[6], ResizableModalDialog.field_db[8] - ResizableModalDialog.field_db[7], 1870 - ResizableModalDialog.field_db[8]};
         int var3Lifetime1;
         int var9Lifetime1;
-        GuestPlayConfirmationForm.field_K = new tk(ConfirmedEmailAvailabilityValidator.field_o, var21, 0, IntrusiveNode.field_c, qh.field_J, (RgbSprite[]) null);
+        GuestPlayConfirmationForm.field_K = new IntroSlideshow(ConfirmedEmailAvailabilityValidator.field_o, var21, 0, IntrusiveNode.field_c, TriangleMesh.field_J, (RgbSprite[]) null);
         GuestPlayConfirmationForm.field_K.field_i = new boolean[]{param0, true, true, true, false, true, true, true, true};
         GuestPlayConfirmationForm.field_K.field_a[8] = 16777215;
         GuestPlayConfirmationForm.field_K.field_u[7] = 16777215;
@@ -257,8 +257,8 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
         }
         GuestPlayConfirmationForm.field_K.field_y[8] = 2560;
         GuestPlayConfirmationForm.field_K.field_m[8] = 3200;
-        GuestPlayConfirmationForm.field_K.field_j = this.a(new int[]{-160, 160, 0, 42, GuestPlayConfirmationForm.field_K.field_j[4], GuestPlayConfirmationForm.field_K.field_j[5], -120, -18, -18}, false);
-        GuestPlayConfirmationForm.field_K.field_q = this.a(false, new int[]{-120, -120, -120, -9, GuestPlayConfirmationForm.field_K.field_q[4], GuestPlayConfirmationForm.field_K.field_q[5], -70, 2, 2});
+        GuestPlayConfirmationForm.field_K.field_j = this.projectIntroHorizontalKeyframes(new int[]{-160, 160, 0, 42, GuestPlayConfirmationForm.field_K.field_j[4], GuestPlayConfirmationForm.field_K.field_j[5], -120, -18, -18}, false);
+        GuestPlayConfirmationForm.field_K.field_q = this.projectIntroVerticalKeyframes(false, new int[]{-120, -120, -120, -9, GuestPlayConfirmationForm.field_K.field_q[4], GuestPlayConfirmationForm.field_K.field_q[5], -70, 2, 2});
         int var20 = 0;
         var3Lifetime1 = var20;
         while (GuestPlayConfirmationForm.field_K.field_n.length > var20) {

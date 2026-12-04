@@ -44,7 +44,7 @@ final class Bzip2State {
     static String field_v;
     boolean[] field_n;
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_p = null;
         field_k = null;
         field_H = null;
@@ -59,7 +59,7 @@ final class Bzip2State {
 
     final static String a(int param0) {
         if (param0 >= -109) {
-          Bzip2State.a((byte) -113);
+          Bzip2State.clearStaticReferences((byte) -113);
           if (CrossfadingMidiPcmStream.field_u == null) {
             return "";
           }

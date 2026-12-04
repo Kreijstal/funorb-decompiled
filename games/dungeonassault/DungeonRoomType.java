@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ac {
+final class DungeonRoomType {
     cf field_a;
     String field_o;
     int field_r;
@@ -10,7 +10,7 @@ final class ac {
     static int field_s;
     cf field_p;
     int field_j;
-    eh field_d;
+    SpriteAnimation field_d;
     boolean field_b;
     boolean field_C;
     private int[] field_e;
@@ -18,13 +18,13 @@ final class ac {
     static NormalMappedSprite field_w;
     int field_k;
     static String field_h;
-    eh field_u;
+    SpriteAnimation field_u;
     private int[] field_q;
     static String field_f;
     int field_g;
     String field_z;
     static DungeonTileState field_n;
-    eh field_m;
+    SpriteAnimation field_m;
     static CipherPacketBuffer field_B;
     String field_t;
     static String field_D;
@@ -33,7 +33,7 @@ final class ac {
     int field_A;
     cf field_x;
 
-    final int a(int param0, int param1) {
+    final int getRoomModifierValue(int param0, int param1) {
         int var3 = 0;
         int var4 = DungeonAssault.field_K;
         for (var3 = param0; this.field_q.length > var3; var3++) {
@@ -44,7 +44,7 @@ final class ac {
         return 0;
     }
 
-    final boolean a(byte param0, int param1) {
+    final boolean hasRoomModifier(byte param0, int param1) {
         int var4 = DungeonAssault.field_K;
         int var3 = 0;
         if (param0 >= -43) {
@@ -66,7 +66,7 @@ final class ac {
             String var3 = (String) null;
             throw new RuntimeException((String) null);
           }
-          if (eh.a(true, param0)) {
+          if (SpriteAnimation.matchesLocalDisplayName(true, param0)) {
             String var4 = (String) null;
             throw new RuntimeException((String) null);
           }
@@ -102,7 +102,7 @@ final class ac {
         field_B = null;
     }
 
-    final static void a(byte param0, ResourceArchive param1) {
+    final static void preloadStartupLogoAudio(byte param0, ResourceArchive param1) {
         VorbisSample var2 = null;
         if (param0 != -125) {
           return;
@@ -116,7 +116,7 @@ final class ac {
         }
     }
 
-    ac(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, boolean param9, boolean param10, int[][] param11) {
+    DungeonRoomType(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, boolean param9, boolean param10, int[][] param11) {
         int var14 = 0;
         boolean stackIn_4_1 = false;
         boolean stackIn_7_1 = false;

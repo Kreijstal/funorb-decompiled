@@ -19,7 +19,7 @@ final class td {
     }
 
     final static void a(int param0, int param1) {
-        wk.c(false);
+        ArchiveLoadQueue.pollAccountDialogAction(false);
         if (param1 <= 120) {
           String var3 = (String) null;
           td.a((String) null, true, false, (String) null, (AccountRegistrationPanel) null, -5, (String) null);
@@ -55,7 +55,7 @@ final class td {
           field_d = param0;
           MouseInput.field_b = null;
           NetworkGameClient.field_E = param1;
-          wk.field_g = param5;
+          ArchiveLoadQueue.field_g = param5;
           AgeValidator.field_m = param6;
           WhirlpoolHasher.field_i = DelegatingCanvas.field_f;
           NodeHashTableIterator.field_i = param3;

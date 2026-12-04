@@ -4,7 +4,7 @@
 final class cg {
     static RgbSprite field_b;
     static String field_c;
-    static tf field_a;
+    static TexturedTitleSprite field_a;
     private static String field_z;
 
     public static void clearStaticReferences(byte param0) {

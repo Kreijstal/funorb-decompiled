@@ -8,7 +8,7 @@ final class ub extends IntrusiveNode {
     static od field_s;
     static String field_m;
     static int field_p;
-    static tf field_i;
+    static TexturedTitleSprite field_i;
     static String field_r;
     static String field_o;
     static RgbSprite field_j;

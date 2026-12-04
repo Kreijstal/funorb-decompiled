@@ -58,7 +58,7 @@ abstract class FrameTimer {
             }
           } else {
             stackIn_4_0 = -49;
-            stackIn_5_1 = !(13 <= wk.field_g);
+            stackIn_5_1 = !(13 <= ArchiveLoadQueue.field_g);
             MouseInput.field_b = TextLayout.createAccountSuccessResultWithIntGuard(stackIn_4_0, stackIn_5_1);
           }
           if (param1 == 29120) {
@@ -96,7 +96,7 @@ abstract class FrameTimer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == -1704798751) {
-            stackIn_4_0 = ib.a(param1, 918) >> 1;
+            stackIn_4_0 = ib.getAdjustedRaiderRecruitmentCost(param1, 918) >> 1;
             return stackIn_4_0;
           }
           stackIn_2_0 = 54;
@@ -145,7 +145,7 @@ abstract class FrameTimer {
 
     abstract int advanceTicks(long param0, int param1);
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_a = null;
         field_c = null;
         field_b = null;

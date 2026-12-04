@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class tk {
+final class IntroSlideshow {
     int[] field_n;
     private RgbSprite[] field_p;
     int[] field_z;
@@ -102,7 +102,7 @@ final class tk {
           this.field_n = new int[var8_int];
           this.field_f = new int[var8_int];
           if (param6 != 2048) {
-            tk.clearStaticReferences((byte) -101);
+            IntroSlideshow.clearStaticReferences((byte) -101);
           }
           this.field_x = new int[var8_int];
           this.field_c = new int[var8_int];
@@ -276,7 +276,7 @@ final class tk {
         }
     }
 
-    tk(RgbSprite[] param0, int[] param1, int param2, BitmapFont param3, String[] param4, RgbSprite[] param5) {
+    IntroSlideshow(RgbSprite[] param0, int[] param1, int param2, BitmapFont param3, String[] param4, RgbSprite[] param5) {
         try {
           this.field_g = this.a(param5, param0, param1, param3, param2, param4, 2048);
         } catch (RuntimeException runtimeException) {

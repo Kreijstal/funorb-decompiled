@@ -109,8 +109,8 @@ final class TextHotspotBounds extends IntrusiveNode {
                 stackIn_19_0 = sn.field_a.length;
               }
               var7 = stackIn_19_0;
-              if (LoginRequestType.field_b.length <= cp.field_Q.length) {
-                stackIn_22_0 = cp.field_Q.length;
+              if (LoginRequestType.field_b.length <= RoomConstructionOptionWidget.field_Q.length) {
+                stackIn_22_0 = RoomConstructionOptionWidget.field_Q.length;
               } else {
                 stackIn_22_0 = LoginRequestType.field_b.length;
               }
@@ -126,10 +126,10 @@ final class TextHotspotBounds extends IntrusiveNode {
               }
               if (var3 >= var7 + 7 &&
                 var8 + var7 + 7 > var3) {
-                if (-7 + var3 - var7 >= cp.field_Q.length) {
+                if (-7 + var3 - var7 >= RoomConstructionOptionWidget.field_Q.length) {
                   stackIn_34_0 = "";
                 } else {
-                  stackIn_34_0 = cp.field_Q[-var7 + (-7 + var3)];
+                  stackIn_34_0 = RoomConstructionOptionWidget.field_Q[-var7 + (-7 + var3)];
                 }
                 var6 = stackIn_34_0;
               }

@@ -132,7 +132,7 @@ final class DungeonStatAllocationDialog extends DungeonModalDialog {
           SoftwareRasterizer.drawHorizontalLine(var6Lifetime2 - var7Lifetime2, -var7Lifetime2 + (9 + var4), 2, 16744576);
           SoftwareRasterizer.drawHorizontalLine(var7Lifetime2 + var6Lifetime2, -var7Lifetime2 + var4 + 9, 2, 16711680);
         }
-        var7Lifetime3 = this.hitTestAllocationSlider((byte) 55, RaiderSelectionWidget.field_S, eh.field_h);
+        var7Lifetime3 = this.hitTestAllocationSlider((byte) 55, RaiderSelectionWidget.field_S, SpriteAnimation.field_h);
         if (var7Lifetime3 != -1 + this.field_o &&
           var7Lifetime3 != -1) {
           var6Lifetime3 = 32 + (this.field_k + (this.field_a - 64) * (var7Lifetime3 - 1) / (-2 + this.field_n));

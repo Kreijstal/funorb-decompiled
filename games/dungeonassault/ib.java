@@ -68,7 +68,7 @@ final class ib {
         AwtRasterBuffer.field_h.requestFocus();
     }
 
-    public static void d(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_a = null;
         field_i = null;
         field_c = null;
@@ -90,7 +90,7 @@ final class ib {
         try {
           if (!param1) {
             String var4 = (String) null;
-            ib.a((byte) 67, 45, (String) null);
+            ib.applyDefaultTextColor((byte) 67, 45, (String) null);
           }
           var3.field_e = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "idle", param0, -1998);
           var3.field_u = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "select", param0, -1998);
@@ -102,7 +102,7 @@ final class ib {
         }
     }
 
-    final static String a(byte param0, int param1, String param2) {
+    final static String applyDefaultTextColor(byte param0, int param1, String param2) {
         String var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -196,7 +196,7 @@ final class ib {
         return var1;
     }
 
-    final static int a(RaiderDefinition param0, int param1) {
+    final static int getAdjustedRaiderRecruitmentCost(RaiderDefinition param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int stackIn_2_0 = 0;

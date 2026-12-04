@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ok extends ko {
+class WidgetTreeNode extends ko {
     int field_G;
     private boolean field_Cb;
     private RgbSprite field_C;
@@ -27,7 +27,7 @@ class ok extends ko {
     boolean field_hb;
     private RgbSprite[] field_rb;
     private int field_W;
-    static tf field_Y;
+    static TexturedTitleSprite field_Y;
     private RgbSprite[] field_Fb;
     private boolean field_ib;
     private int field_nb;
@@ -67,37 +67,37 @@ class ok extends ko {
     final void a(int param0, boolean param1) {
         im.field_a = !param1 ? true : false;
         CachedArchiveSource.field_i = !param1 ? true : false;
-        this.a(SoftwareRasterizer.field_c, 0, 7183, 0, true, SoftwareRasterizer.field_i);
+        this.updateWidgetTreeLayout(SoftwareRasterizer.field_c, 0, 7183, 0, true, SoftwareRasterizer.field_i);
         if (param0 != -2) {
           this.field_sb = 49;
         }
     }
 
-    final void e(int param0) {
-        ok var4 = null;
+    final void inheritDrawingFlagsInDescendants(int param0) {
+        WidgetTreeNode var4 = null;
         int var3 = DungeonAssault.field_K;
         if (param0 == 30509) {
           if (null != this.field_F) {
-            var4 = (ok) (this.field_F.beginForward(-14205));
+            var4 = (WidgetTreeNode) (this.field_F.beginForward(-14205));
             while (var4 != null) {
               var4.field_O = true;
-              var4.e(30509);
-              var4 = (ok) (this.field_F.nextForward(20));
+              var4.inheritDrawingFlagsInDescendants(30509);
+              var4 = (WidgetTreeNode) (this.field_F.nextForward(20));
             }
           }
           return;
         }
     }
 
-    ok(long param0, ok param1) {
+    WidgetTreeNode(long param0, WidgetTreeNode param1) {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
-    ok(long param0, ok param1, String param2) {
+    WidgetTreeNode(long param0, WidgetTreeNode param1, String param2) {
         this(param0, param1, 0, 0, 0, 0, param2);
     }
 
-    private final void a(int param0, int param1, int param2, boolean param3, boolean param4, boolean param5, boolean param6, boolean param7, boolean param8, int param9, int param10) {
+    private final void drawWidgetTree(int param0, int param1, int param2, boolean param3, boolean param4, boolean param5, boolean param6, boolean param7, boolean param8, int param9, int param10) {
         boolean stackIn_4_0 = false;
         int var12;
         int var13;
@@ -112,7 +112,7 @@ class ok extends ko {
         int var22;
         int var23_int;
         String var23;
-        ok var23_ref;
+        WidgetTreeNode var23_ref;
         int var24;
         int var25;
         String var26;
@@ -268,16 +268,16 @@ class ok extends ko {
           }
         }
         if (null != this.field_F) {
-          var23_ref = (ok) (this.field_F.beginBackward(-24172));
+          var23_ref = (WidgetTreeNode) (this.field_F.beginBackward(-24172));
           while (var23_ref != null) {
-            var23_ref.a(this.field_zb + var19, this.field_B, var20 + this.field_ub, param3, param4, param5, param6, param7, this.field_A, this.field_ob, 0);
-            var23_ref = (ok) (this.field_F.nextBackward(4));
+            var23_ref.drawWidgetTree(this.field_zb + var19, this.field_B, var20 + this.field_ub, param3, param4, param5, param6, param7, this.field_A, this.field_ob, 0);
+            var23_ref = (WidgetTreeNode) (this.field_F.nextBackward(4));
           }
         }
         SoftwareRasterizer.setClip(var12, var13, var14, var15);
     }
 
-    final static void a(int param0, String[] param1) {
+    final static void publishAccountNameSuggestions(int param0, String[] param1) {
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -288,7 +288,7 @@ class ok extends ko {
             cd.field_f.field_W.setNameSuggestions((byte) -104, param1);
           }
           if (param0 != 2) {
-            field_Y = (tf) null;
+            field_Y = (TexturedTitleSprite) null;
           }
           if (null != CombatState.field_c) {
             CombatState.field_c.field_P.setNameSuggestions((byte) -126, param1);
@@ -310,12 +310,12 @@ class ok extends ko {
 
     final void b(boolean param0, int param1) {
         if (param1 < 59) {
-          ok.releaseDeclaredStaticReferences(124);
+          WidgetTreeNode.releaseDeclaredStaticReferences(124);
         }
-        this.a(0, SoftwareRasterizer.field_c, 0, false, true, false, param0, false, false, SoftwareRasterizer.field_i, 0);
+        this.drawWidgetTree(0, SoftwareRasterizer.field_c, 0, false, true, false, param0, false, false, SoftwareRasterizer.field_i, 0);
     }
 
-    private final void a(byte param0, ok param1) {
+    private final void inheritDefinedStyleProperties(byte param0, WidgetTreeNode param1) {
         boolean stackIn_78_1 = false;
         RuntimeException stackIn_100_0 = null;
         StringBuilder stackIn_100_1 = null;
@@ -439,7 +439,7 @@ class ok extends ko {
             }
           }
           if (param0 < 27) {
-            field_Y = (tf) null;
+            field_Y = (TexturedTitleSprite) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -466,7 +466,7 @@ class ok extends ko {
         field_X = null;
     }
 
-    private final void a(int param0, int param1, int param2, int param3, boolean param4, int param5) {
+    private final void updateWidgetTreeLayout(int param0, int param1, int param2, int param3, boolean param4, int param5) {
         boolean stackIn_33_1 = false;
         boolean stackIn_38_1 = false;
         int var7;
@@ -475,7 +475,7 @@ class ok extends ko {
         int var10;
         int var11;
         int var12;
-        ok var13;
+        WidgetTreeNode var13;
         int var14;
         int var7Lifetime1;
         int var7Lifetime2;
@@ -539,18 +539,18 @@ class ok extends ko {
             this.field_I = 0;
           }
         }
-        if (la.field_g == 0) {
+        if (ChatMessage.field_g == 0) {
           this.field_I = 0;
         }
-        stackIn_33_1 = (!im.field_a) && (RaiderSelectionWidget.field_S >= SoftwareRasterizer.field_j) && (SoftwareRasterizer.field_h > RaiderSelectionWidget.field_S) && (eh.field_h >= SoftwareRasterizer.field_f) && (SoftwareRasterizer.field_e > eh.field_h);
+        stackIn_33_1 = (!im.field_a) && (RaiderSelectionWidget.field_S >= SoftwareRasterizer.field_j) && (SoftwareRasterizer.field_h > RaiderSelectionWidget.field_S) && (SpriteAnimation.field_h >= SoftwareRasterizer.field_f) && (SoftwareRasterizer.field_e > SpriteAnimation.field_h);
         this.field_V = stackIn_33_1;
-        stackIn_38_1 = (this.field_V) && (la.field_g == this.field_I) && (param4);
+        stackIn_38_1 = (this.field_V) && (ChatMessage.field_g == this.field_I) && (param4);
         this.field_hb = stackIn_38_1;
         if (null != this.field_F) {
-          var13 = (ok) (this.field_F.beginForward(-14205));
+          var13 = (WidgetTreeNode) (this.field_F.beginForward(-14205));
           while (var13 != null) {
-            var13.a(this.field_B, this.field_zb, 7183, this.field_ub, param4, this.field_ob);
-            var13 = (ok) (this.field_F.nextForward(20));
+            var13.updateWidgetTreeLayout(this.field_B, this.field_zb, 7183, this.field_ub, param4, this.field_ob);
+            var13 = (WidgetTreeNode) (this.field_F.nextForward(20));
           }
         }
         if (this.field_V) {
@@ -563,7 +563,7 @@ class ok extends ko {
         if (this.field_I != 0 &&
           this.field_bb) {
           this.field_gb = -param1 - this.field_db + RaiderSelectionWidget.field_S;
-          this.field_D = -param3 + (eh.field_h - this.field_N);
+          this.field_D = -param3 + (SpriteAnimation.field_h - this.field_N);
           if (0 > this.field_gb) {
             this.field_gb = 0;
           }
@@ -583,7 +583,7 @@ class ok extends ko {
         }
     }
 
-    final void a(ok param0, byte param1) {
+    final void addChildWidget(WidgetTreeNode param0, byte param1) {
         try {
           if (param1 != 124) {
             this.field_xb = 89;
@@ -597,7 +597,7 @@ class ok extends ko {
         }
     }
 
-    private ok(long param0, ok param1, int param2, int param3, int param4, int param5, String param6) {
+    private WidgetTreeNode(long param0, WidgetTreeNode param1, int param2, int param3, int param4, int param5, String param6) {
         this.field_Eb = -2147483648;
         this.field_eb = -2147483648;
         this.field_H = -2147483648;
@@ -619,7 +619,7 @@ class ok extends ko {
           this.field_gb = param2;
           this.field_B = param5;
           this.field_ob = param4;
-          this.a((byte) 30, param1);
+          this.inheritDefinedStyleProperties((byte) 30, param1);
           if (param6 != null) {
             this.field_Q = param6;
           }

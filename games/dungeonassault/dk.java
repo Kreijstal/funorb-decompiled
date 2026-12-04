@@ -69,7 +69,7 @@ final class dk implements WidgetRenderer {
         String stackIn_5_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = MusicTrack.load(bl.field_t, "", param2);
+          var3 = MusicTrack.load(ArchiveLoadStep.field_t, "", param2);
           DungeonTileState.preloadMusicTrackSamples(param1 ^ param1, var3);
           stackIn_1_0 = new wh(var3, param0);
           return stackIn_1_0;

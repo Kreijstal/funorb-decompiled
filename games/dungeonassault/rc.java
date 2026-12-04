@@ -106,7 +106,7 @@ final class rc {
         var10 = DungeonAssault.field_K;
         try {
           var1_int = 108 % ((0 - param0) / 52);
-          DungeonTooltip.field_c = -(fa.field_i >> 1) + wf.field_C;
+          DungeonTooltip.field_c = -(fa.field_i >> 1) + WeightedCacheEntry.field_C;
           var2 = DungeonTooltip.field_c;
           for (var3 = 0; StripedProgressWidget.field_K.length > var3; var3++) {
             var4 = HorizontalScrollbar.field_A[var3];

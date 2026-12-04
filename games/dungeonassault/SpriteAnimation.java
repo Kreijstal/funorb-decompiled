@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eh {
+final class SpriteAnimation {
     int field_g;
     il[] field_l;
     int field_m;
@@ -27,7 +27,7 @@ final class eh {
         return stackIn_6_0;
     }
 
-    final static boolean a(boolean param0, String param1) {
+    final static boolean matchesLocalDisplayName(boolean param0, String param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         boolean stackIn_3_0 = false;
@@ -37,10 +37,10 @@ final class eh {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            eh.b(-91);
+            SpriteAnimation.b(-91);
           }
           var3 = (CharSequence) ((Object) param1);
-          stackIn_3_0 = nn.field_k.equals(jm.a((byte) 59, var3));
+          stackIn_3_0 = ButtonSelectionGroup.field_k.equals(jm.normalizeDisplayName((byte) 59, var3));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -56,26 +56,26 @@ final class eh {
         }
     }
 
-    final void a(byte param0) {
+    final void clearAnimationFrameCaches(byte param0) {
         this.field_n = null;
         if (param0 != -19) {
           String var3 = (String) null;
-          eh.a(true, (String) null);
+          SpriteAnimation.matchesLocalDisplayName(true, (String) null);
         }
         this.field_l = null;
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_e = null;
         field_a = null;
         field_o = null;
         if (param0 <= 49) {
           String var2 = (String) null;
-          eh.a(false, (String) null);
+          SpriteAnimation.matchesLocalDisplayName(false, (String) null);
         }
     }
 
-    private final RgbSprite a(byte param0, int param1) {
+    private final RgbSprite getAnimationFrame(byte param0, int param1) {
         int var3_int = 0;
         RgbSprite var3;
         int var5;
@@ -110,15 +110,15 @@ final class eh {
         return var3Lifetime1;
     }
 
-    final RgbSprite a(int param0, int param1, int param2, int param3) {
-        fl var5;
+    final RgbSprite getScaledAnimationFrame(int param0, int param1, int param2, int param3) {
+        ScaledAnimationFrameCache var5;
         Object var6;
         int var7;
         RgbSprite var8;
         var7 = DungeonAssault.field_K;
         if (param0 == this.field_g &&
           this.field_m == param2) {
-          return this.a((byte) -94, param1);
+          return this.getAnimationFrame((byte) -94, param1);
         }
         if (param3 != 0) {
           return (RgbSprite) null;
@@ -126,17 +126,17 @@ final class eh {
         if (this.field_n == null) {
           this.field_n = new IntrusiveDeque();
         }
-        var5 = (fl) (this.field_n.beginBackward(param3 ^ -24172));
+        var5 = (ScaledAnimationFrameCache) (this.field_n.beginBackward(param3 ^ -24172));
         while (var5 != null) {
           if (var5.field_q != param0 ||
             param2 != var5.field_p) {
-            var5 = (fl) (this.field_n.nextBackward(param3 ^ 4));
+            var5 = (ScaledAnimationFrameCache) (this.field_n.nextBackward(param3 ^ 4));
             continue;
           }
           break;
         }
         if (var5 == null) {
-          var5 = new fl(param0, param2, this.field_c);
+          var5 = new ScaledAnimationFrameCache(param0, param2, this.field_c);
           this.field_n.addFirst(var5, false);
         }
         var6 = null;
@@ -144,7 +144,7 @@ final class eh {
           var6 = var5.field_k[param1].a(param3 ^ 16);
         }
         if (var6 == null) {
-          var8 = SoundCache.resizeSprite(-121, this.a((byte) -105, param1), param0, param2);
+          var8 = SoundCache.resizeSprite(-121, this.getAnimationFrame((byte) -105, param1), param0, param2);
           var6 = var8;
           var5.field_k[param1] = new il(var8);
         }

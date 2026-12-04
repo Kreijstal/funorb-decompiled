@@ -190,7 +190,7 @@ final class GrowableIntArray {
         return this.field_f[param1];
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_c = null;
         field_h = null;
         field_e = null;

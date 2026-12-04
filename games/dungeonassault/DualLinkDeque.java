@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class up {
+final class DualLinkDeque {
     static int field_d;
     private DualLinkNode field_a;
     static String[] field_c;
     private DualLinkNode field_e;
     static RgbSprite field_b;
 
-    final DualLinkNode c(int param0) {
+    final DualLinkNode beginForward(int param0) {
         if (param0 != 13395) {
           return (DualLinkNode) null;
         }
@@ -32,7 +32,7 @@ final class up {
         int var4Lifetime1;
         jn.field_n.a(100, false);
         if (RaiderSelectionWidget.field_S != -1) {
-          DungeonAssaultScreen.field_l = eh.field_h << 16;
+          DungeonAssaultScreen.field_l = SpriteAnimation.field_h << 16;
           DungeonAssaultScreen.field_f = RaiderSelectionWidget.field_S << 16;
           var1 = -DungeonAssaultScreen.field_n + DungeonAssaultScreen.field_f;
           var2 = DungeonAssaultScreen.field_l - DungeonAssaultScreen.field_c;
@@ -76,7 +76,7 @@ final class up {
         DungeonAssaultScreen.field_n = DungeonAssaultScreen.field_n + DungeonAssaultScreen.field_a;
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode removeFirst(int param0) {
         DualLinkNode var2 = this.field_a.field_n;
         int var3 = 89 / ((58 - param0) / 60);
         if (var2 != this.field_a) {
@@ -86,7 +86,7 @@ final class up {
         return null;
     }
 
-    final DualLinkNode a(byte param0) {
+    final DualLinkNode nextForward(byte param0) {
         DualLinkNode var2 = this.field_e;
         if (var2 == this.field_a) {
           this.field_e = null;
@@ -106,12 +106,12 @@ final class up {
           jd.field_l = true;
           return;
         }
-        up.a(true);
+        DualLinkDeque.clearStaticReferences(true);
         MusicPatchNode.a(td.field_d, -40, true, AgeValidator.field_m);
         jd.field_l = true;
     }
 
-    final void a(DualLinkNode param0, int param1) {
+    final void addLast(DualLinkNode param0, int param1) {
         if (null != param0.field_l) {
           param0.unlinkSecondary((byte) -2);
         }
@@ -128,17 +128,17 @@ final class up {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         field_c = null;
         if (param0) {
-          up.c((byte) 109);
+          DualLinkDeque.c((byte) 109);
           field_b = null;
           return;
         }
         field_b = null;
     }
 
-    final int b(byte param0) {
+    final int size(byte param0) {
         int var2 = 0;
         DualLinkNode var3 = null;
         int var4 = DungeonAssault.field_K;
@@ -153,7 +153,7 @@ final class up {
           }
           return var2;
         }
-        this.b((byte) 10);
+        this.size((byte) 10);
         var2Lifetime1 = 0;
         var3Lifetime1 = this.field_a.field_n;
         while (this.field_a != var3Lifetime1) {
@@ -163,7 +163,7 @@ final class up {
         return var2Lifetime1;
     }
 
-    public up() {
+    public DualLinkDeque() {
         this.field_a = new DualLinkNode();
         this.field_a.field_n = this.field_a;
         this.field_a.field_l = this.field_a;

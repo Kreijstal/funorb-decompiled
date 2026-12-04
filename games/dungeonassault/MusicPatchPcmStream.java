@@ -131,9 +131,9 @@ final class MusicPatchPcmStream extends PcmStream {
               !(param2 + param1 <= WhirlpoolHasher.field_k.length)) {
               WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
             }
-            if (tf.field_e == null ||
-              !(param2 <= tf.field_e.length)) {
-              tf.field_e = new boolean[param2 * 2];
+            if (TexturedTitleSprite.field_e == null ||
+              !(param2 <= TexturedTitleSprite.field_e.length)) {
+              TexturedTitleSprite.field_e = new boolean[param2 * 2];
             }
           } else {
             if (param2 > CrossfadingMidiPcmStream.field_w.length) {
@@ -146,9 +146,9 @@ final class MusicPatchPcmStream extends PcmStream {
                 !(param2 + param1 <= WhirlpoolHasher.field_k.length)) {
                 WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
               }
-              if (tf.field_e == null ||
-                !(param2 <= tf.field_e.length)) {
-                tf.field_e = new boolean[param2 * 2];
+              if (TexturedTitleSprite.field_e == null ||
+                !(param2 <= TexturedTitleSprite.field_e.length)) {
+                TexturedTitleSprite.field_e = new boolean[param2 * 2];
               }
             } else {
               if (null == TextHotspotBounds.field_n ||
@@ -157,23 +157,23 @@ final class MusicPatchPcmStream extends PcmStream {
               }
               if (WhirlpoolHasher.field_k == null) {
                 WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
-                if (tf.field_e == null ||
-                  !(param2 <= tf.field_e.length)) {
-                  tf.field_e = new boolean[param2 * 2];
+                if (TexturedTitleSprite.field_e == null ||
+                  !(param2 <= TexturedTitleSprite.field_e.length)) {
+                  TexturedTitleSprite.field_e = new boolean[param2 * 2];
                 }
               } else {
                 if (param2 + param1 > WhirlpoolHasher.field_k.length) {
                   WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
-                  if (tf.field_e == null ||
-                    !(param2 <= tf.field_e.length)) {
-                    tf.field_e = new boolean[param2 * 2];
+                  if (TexturedTitleSprite.field_e == null ||
+                    !(param2 <= TexturedTitleSprite.field_e.length)) {
+                    TexturedTitleSprite.field_e = new boolean[param2 * 2];
                   }
                 } else {
-                  if (tf.field_e == null) {
-                    tf.field_e = new boolean[param2 * 2];
+                  if (TexturedTitleSprite.field_e == null) {
+                    TexturedTitleSprite.field_e = new boolean[param2 * 2];
                   } else {
-                    if (param2 > tf.field_e.length) {
-                      tf.field_e = new boolean[param2 * 2];
+                    if (param2 > TexturedTitleSprite.field_e.length) {
+                      TexturedTitleSprite.field_e = new boolean[param2 * 2];
                     }
                   }
                 }
@@ -207,9 +207,9 @@ final class MusicPatchPcmStream extends PcmStream {
                 !(param2 + param1 <= WhirlpoolHasher.field_k.length)) {
                 WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
               }
-              if (tf.field_e == null ||
-                !(param2 <= tf.field_e.length)) {
-                tf.field_e = new boolean[param2 * 2];
+              if (TexturedTitleSprite.field_e == null ||
+                !(param2 <= TexturedTitleSprite.field_e.length)) {
+                TexturedTitleSprite.field_e = new boolean[param2 * 2];
               }
             } else {
               if (param2 > CrossfadingMidiPcmStream.field_w.length) {
@@ -222,9 +222,9 @@ final class MusicPatchPcmStream extends PcmStream {
                   !(param2 + param1 <= WhirlpoolHasher.field_k.length)) {
                   WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
                 }
-                if (tf.field_e == null ||
-                  !(param2 <= tf.field_e.length)) {
-                  tf.field_e = new boolean[param2 * 2];
+                if (TexturedTitleSprite.field_e == null ||
+                  !(param2 <= TexturedTitleSprite.field_e.length)) {
+                  TexturedTitleSprite.field_e = new boolean[param2 * 2];
                 }
               } else {
                 if (null == TextHotspotBounds.field_n ||
@@ -233,23 +233,23 @@ final class MusicPatchPcmStream extends PcmStream {
                 }
                 if (WhirlpoolHasher.field_k == null) {
                   WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
-                  if (tf.field_e == null ||
-                    !(param2 <= tf.field_e.length)) {
-                    tf.field_e = new boolean[param2 * 2];
+                  if (TexturedTitleSprite.field_e == null ||
+                    !(param2 <= TexturedTitleSprite.field_e.length)) {
+                    TexturedTitleSprite.field_e = new boolean[param2 * 2];
                   }
                 } else {
                   if (param2 + param1 > WhirlpoolHasher.field_k.length) {
                     WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
-                    if (tf.field_e == null ||
-                      !(param2 <= tf.field_e.length)) {
-                      tf.field_e = new boolean[param2 * 2];
+                    if (TexturedTitleSprite.field_e == null ||
+                      !(param2 <= TexturedTitleSprite.field_e.length)) {
+                      TexturedTitleSprite.field_e = new boolean[param2 * 2];
                     }
                   } else {
-                    if (tf.field_e == null) {
-                      tf.field_e = new boolean[param2 * 2];
+                    if (TexturedTitleSprite.field_e == null) {
+                      TexturedTitleSprite.field_e = new boolean[param2 * 2];
                     } else {
-                      if (param2 > tf.field_e.length) {
-                        tf.field_e = new boolean[param2 * 2];
+                      if (param2 > TexturedTitleSprite.field_e.length) {
+                        TexturedTitleSprite.field_e = new boolean[param2 * 2];
                       }
                     }
                   }
@@ -283,11 +283,11 @@ final class MusicPatchPcmStream extends PcmStream {
                 !(param2 + param1 <= WhirlpoolHasher.field_k.length)) {
                 WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
               }
-              if (tf.field_e == null) {
-                tf.field_e = new boolean[param2 * 2];
+              if (TexturedTitleSprite.field_e == null) {
+                TexturedTitleSprite.field_e = new boolean[param2 * 2];
               } else {
-                if (param2 > tf.field_e.length) {
-                  tf.field_e = new boolean[param2 * 2];
+                if (param2 > TexturedTitleSprite.field_e.length) {
+                  TexturedTitleSprite.field_e = new boolean[param2 * 2];
                 }
               }
             } else {
@@ -301,9 +301,9 @@ final class MusicPatchPcmStream extends PcmStream {
                   !(param2 + param1 <= WhirlpoolHasher.field_k.length)) {
                   WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
                 }
-                if (tf.field_e == null ||
-                  !(param2 <= tf.field_e.length)) {
-                  tf.field_e = new boolean[param2 * 2];
+                if (TexturedTitleSprite.field_e == null ||
+                  !(param2 <= TexturedTitleSprite.field_e.length)) {
+                  TexturedTitleSprite.field_e = new boolean[param2 * 2];
                 }
               } else {
                 if (null == TextHotspotBounds.field_n ||
@@ -317,11 +317,11 @@ final class MusicPatchPcmStream extends PcmStream {
                     WhirlpoolHasher.field_k = new int[2 * (param1 + param2)];
                   }
                 }
-                if (tf.field_e == null) {
-                  tf.field_e = new boolean[param2 * 2];
+                if (TexturedTitleSprite.field_e == null) {
+                  TexturedTitleSprite.field_e = new boolean[param2 * 2];
                 } else {
-                  if (param2 > tf.field_e.length) {
-                    tf.field_e = new boolean[param2 * 2];
+                  if (param2 > TexturedTitleSprite.field_e.length) {
+                    TexturedTitleSprite.field_e = new boolean[param2 * 2];
                   }
                 }
               }

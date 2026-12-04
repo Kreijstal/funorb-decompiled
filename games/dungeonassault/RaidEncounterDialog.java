@@ -76,13 +76,13 @@ final class RaidEncounterDialog extends DungeonModalDialog {
             if (this.field_C > 175) {
               this.field_d = true;
               if (null != this.field_n.field_n.field_e) {
-                this.field_n.field_n.field_e.a((byte) -19);
+                this.field_n.field_n.field_e.clearAnimationFrameCaches((byte) -19);
               }
               if (null != this.field_n.field_n.field_t) {
-                this.field_n.field_n.field_t.a((byte) -19);
+                this.field_n.field_n.field_t.clearAnimationFrameCaches((byte) -19);
               }
               if (null != this.field_n.field_n.field_v) {
-                this.field_n.field_n.field_v.a((byte) -19);
+                this.field_n.field_n.field_v.clearAnimationFrameCaches((byte) -19);
               }
               System.gc();
               this.field_w.applyRoomEncounterOutcome(this.field_B, this.field_q, this.field_t, -1);
@@ -108,10 +108,10 @@ final class RaidEncounterDialog extends DungeonModalDialog {
           t.a(1024, HorizontalScrollbar.field_B, false, true);
         }
         if (this.field_x) {
-          qh.a(-13716, this.field_z, 10);
+          TriangleMesh.a(-13716, this.field_z, 10);
         } else {
           if (this.field_F.field_h.field_g != 3) {
-            qh.a(-13716, this.field_z, 11);
+            TriangleMesh.a(-13716, this.field_z, 11);
           }
         }
     }
@@ -204,18 +204,18 @@ final class RaidEncounterDialog extends DungeonModalDialog {
           this.field_z = ValidationStatusWidget.a((this.field_a - jm.field_i.field_y >> 1) + this.field_k, this.field_i + this.field_j - jm.field_i.field_v, IntrusiveNode.field_c, jm.field_i, -75, RaiderSelectionWidget.field_X);
           this.field_f.addFirst(this.field_z, false);
           var5_int = this.field_a - 64;
-          var6 = jn.a(this.field_D, new int[]{var5_int}, -105, la.field_b);
-          var7 = var6.length * la.field_b.field_H + la.field_b.field_E;
+          var6 = jn.a(this.field_D, new int[]{var5_int}, -105, ChatMessage.field_b);
+          var7 = var6.length * ChatMessage.field_b.field_H + ChatMessage.field_b.field_E;
           NormalMappedRenderTargetStack.saveRenderTarget();
           this.field_m = new RgbSprite(var5_int, var7);
           this.field_m.bindAsRenderTarget();
-          var8 = la.field_b.field_H;
+          var8 = ChatMessage.field_b.field_H;
           var13 = var6;
           var9 = var13;
           for (var10 = 0; var13.length > var10; var10++) {
             var11 = var13[var10];
-            la.field_b.drawCentred(var11, var5_int >> 1, var8, 16777215, -1);
-            var8 = var8 + la.field_b.field_H;
+            ChatMessage.field_b.drawCentred(var11, var5_int >> 1, var8, 16777215, -1);
+            var8 = var8 + ChatMessage.field_b.field_H;
           }
           this.field_o = new RgbSprite(var5_int + 4, 4 + var7);
           this.field_o.bindAsRenderTarget();
@@ -224,7 +224,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
           if (!this.field_x) {
             stackIn_16_0 = MusicPatchNode.field_n;
           } else {
-            stackIn_16_0 = ac.field_h;
+            stackIn_16_0 = DungeonRoomType.field_h;
           }
           var14 = stackIn_16_0;
           var9_ref = var14;
@@ -309,7 +309,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         if (this.field_s) {
           var6 = -1 + (ContentTransitionDialog.field_ib.field_c - var6);
         }
-        var19 = ContentTransitionDialog.field_ib.a(108, var6, 108, 0);
+        var19 = ContentTransitionDialog.field_ib.getScaledAnimationFrame(108, var6, 108, 0);
         if (var19 != null) {
           var19.drawOpaque(10, 57);
         }
@@ -318,7 +318,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         if (this.field_u) {
           var6Lifetime1 = ContentTransitionDialog.field_ib.field_c + (-1 - var6Lifetime1);
         }
-        var20 = ContentTransitionDialog.field_ib.a(108, var6Lifetime1, 108, 0);
+        var20 = ContentTransitionDialog.field_ib.getScaledAnimationFrame(108, var6Lifetime1, 108, 0);
         if (var20 != null) {
           var20.drawOpaque(518, 57);
         }

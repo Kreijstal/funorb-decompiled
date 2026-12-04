@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lh {
+final class ClientWidgetTheme {
     private boolean field_s;
     int field_j;
     int field_h;
@@ -23,7 +23,7 @@ final class lh {
     static String[] field_n;
     int field_i;
 
-    private final void a(int param0, byte param1, String param2, int param3) {
+    private final void drawWrappedTooltip(int param0, byte param1, String param2, int param3) {
         RuntimeException stackIn_30_0 = null;
         StringBuilder stackIn_30_1 = null;
         String stackIn_31_2 = null;
@@ -105,7 +105,7 @@ final class lh {
         }
     }
 
-    final void a(int param0, BitmapFont param1) {
+    final void initializeDefaultWidgetTheme(int param0, BitmapFont param1) {
         DefaultTextWidgetRenderer var18 = null;
         StateStyledWidget var4 = null;
         RgbSprite[] var5 = null;
@@ -202,10 +202,10 @@ final class lh {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void fillThemeRectangleWithOpacity(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         SoftwareRasterizer.fillRectangleAlpha(param1, param2, param0, param6, param3, param5);
         if (param4 > -61) {
-          this.a(-30, 77, 78, 91, 100, false);
+          this.drawThemeLine(-30, 77, 78, 91, 100, false);
         }
     }
 
@@ -215,18 +215,18 @@ final class lh {
         field_n = null;
         field_p = null;
         if (param0 > -54) {
-          lh.clearStaticReferences(6);
+          ClientWidgetTheme.clearStaticReferences(6);
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, boolean param5) {
+    final void drawThemeLine(int param0, int param1, int param2, int param3, int param4, boolean param5) {
         SoftwareRasterizer.drawLine(param3, param2, param0, param1, param4);
         if (!param5) {
           this.field_s = true;
         }
     }
 
-    private final void a(int param0, int param1, int param2, String param3) {
+    private final void drawSingleLineTooltip(int param0, int param1, int param2, String param3) {
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -268,7 +268,7 @@ final class lh {
         }
     }
 
-    final void a(String param0, int param1, int param2, int param3) {
+    final void drawTooltip(String param0, int param1, int param2, int param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -276,9 +276,9 @@ final class lh {
         RuntimeException var5 = null;
         try {
           if (this.field_s) {
-            this.a(param3, (byte) -81, param0, param2);
+            this.drawWrappedTooltip(param3, (byte) -81, param0, param2);
           } else {
-            this.a(param2, param3, param1 - 6681922, param0);
+            this.drawSingleLineTooltip(param2, param3, param1 - 6681922, param0);
           }
           if (param1 != 6710886) {
             field_r = (String) null;
@@ -298,7 +298,7 @@ final class lh {
         }
     }
 
-    public lh() {
+    public ClientWidgetTheme() {
         this.field_s = true;
     }
 

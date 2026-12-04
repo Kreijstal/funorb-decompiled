@@ -24,7 +24,7 @@ final class d {
         return 2048 - FrameTimer.a((param1 << 16) / param2, -111);
     }
 
-    final static la a(boolean param0, byte param1) {
+    final static ChatMessage a(boolean param0, byte param1) {
         boolean stackIn_5_0 = false;
         int stackIn_11_0 = 0;
         int[] stackIn_24_0 = null;
@@ -44,7 +44,7 @@ final class d {
         var3 = var8.readUnsignedByte(true);
         GzipDecompressor.field_a = 127 & var3;
         stackIn_5_0 = ((128 & var3) != 0);
-        ac.field_l = stackIn_5_0;
+        DungeonRoomType.field_l = stackIn_5_0;
         SpriteAnimationPlayer.field_j = var8.readUnsignedByte(true);
         ScreenPoint.field_d = var8.readLong((byte) 69);
         if (GzipDecompressor.field_a != 2) {
@@ -58,9 +58,9 @@ final class d {
         var4 = stackIn_11_0;
         ri.field_f = var8.readString(-124);
         if (var4 == 0) {
-          tk.field_v = ri.field_f;
+          IntroSlideshow.field_v = ri.field_f;
         } else {
-          tk.field_v = var8.readString(-96);
+          IntroSlideshow.field_v = var8.readString(-96);
         }
         if (GzipDecompressor.field_a == 1) {
           var8.readUnsignedShort(0);
@@ -74,13 +74,13 @@ final class d {
         if (!param0) {
           AnimatedTooltipDisplay.field_t = AlternateUsernameLoginCredentials.readHuffmanCompressedText(80, var8, 5);
           kp.field_a = null;
-          return new la(param0);
+          return new ChatMessage(param0);
         }
         var5 = var8.readUnsignedShort(0);
         try {
-          var9 = fm.field_f.getQuickChatPhrase(var5, -19256);
+          var9 = TextTemplateVariables.field_f.getQuickChatPhrase(var5, -19256);
           AnimatedTooltipDisplay.field_t = var9.getQuickChatPhrasePreview((byte) -122);
-          if (tk.field_v.equals(CrossfadingMidiPcmStream.field_u)) {
+          if (IntroSlideshow.field_v.equals(CrossfadingMidiPcmStream.field_u)) {
             stackIn_24_0 = null;
           } else {
             stackIn_24_0 = var9.field_D;
@@ -92,9 +92,9 @@ final class d {
           sm.a((Throwable) ((Object) var6), 1, "CC1");
           kp.field_a = null;
           AnimatedTooltipDisplay.field_t = null;
-          return new la(param0);
+          return new ChatMessage(param0);
         }
-        return new la(param0);
+        return new ChatMessage(param0);
     }
 
     final static void a(int param0, int param1, int param2, int param3, boolean param4) {

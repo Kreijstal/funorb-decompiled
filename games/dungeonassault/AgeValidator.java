@@ -233,7 +233,7 @@ final class AgeValidator extends TextFieldValidator {
           DualLinkNode.field_m[16] = uo.field_e.toUpperCase();
           DualLinkNode.field_m[17] = jg.field_e.toUpperCase();
           DualLinkNode.field_m[18] = PlayerDungeonProfile.field_E.toUpperCase();
-          DualLinkNode.field_m[19] = bl.field_a.toUpperCase();
+          DualLinkNode.field_m[19] = ArchiveLoadStep.field_a.toUpperCase();
           DualLinkNode.field_m[20] = ub.field_k.toUpperCase();
           DualLinkNode.field_m[21] = ArchiveRequest.field_y.toUpperCase();
           DualLinkNode.field_m[22] = ag.field_b.toUpperCase();
@@ -246,7 +246,7 @@ final class AgeValidator extends TextFieldValidator {
           var1[ob.field_fc] = bo.field_Gb;
           var1[ob.field_hc] = ao.field_i;
           var1[ob.field_Mb] = DefaultTextWidgetRenderer.field_h;
-          var1[ob.field_Wb] = up.field_c;
+          var1[ob.field_Wb] = DualLinkDeque.field_c;
           var1[ob.field_Nb] = jm.field_a;
           var1[ob.field_jc] = DualLinkNode.field_t;
           var1[ob.field_Hb] = qj.field_f;
@@ -289,7 +289,7 @@ final class AgeValidator extends TextFieldValidator {
           var2[ob.field_gc] = uf.field_d;
           var2[ob.field_bc] = LoginPanel.field_N;
           var2[ob.field_ec] = ua.field_c;
-          var2[ob.field_Ub] = wf.field_z;
+          var2[ob.field_Ub] = WeightedCacheEntry.field_z;
           var9 = hp.field_b;
           for (var4_int = 0; var9.length > var4_int; var4_int++) {
             var10 = var9[var4_int];
@@ -326,7 +326,7 @@ final class AgeValidator extends TextFieldValidator {
             hp.field_b[3].field_G = var4Lifetime2;
           }
           var3_ref_StringLifetime3 = FrameTimer.field_a;
-          var4Lifetime3 = fm.field_d;
+          var4Lifetime3 = TextTemplateVariables.field_d;
           if (null != hp.field_b[4]) {
             hp.field_b[4].field_G = var4Lifetime3;
             hp.field_b[4].field_F = var3_ref_StringLifetime3;
@@ -385,7 +385,7 @@ final class AgeValidator extends TextFieldValidator {
             hp.field_b[13].field_F = var3_ref_StringLifetime12;
             hp.field_b[13].field_G = var4Lifetime12;
           }
-          var3_ref_StringLifetime13 = ok.field_jb;
+          var3_ref_StringLifetime13 = WidgetTreeNode.field_jb;
           var4Lifetime13 = a.field_l;
           if (hp.field_b[14] != null) {
             hp.field_b[14].field_G = var4Lifetime13;
@@ -627,14 +627,14 @@ final class AgeValidator extends TextFieldValidator {
             gh.field_i[13].field_t = var4Lifetime47;
           }
           var3_ref_StringLifetime48 = ea.field_b;
-          var4Lifetime48 = cp.field_P;
+          var4Lifetime48 = RoomConstructionOptionWidget.field_P;
           var5Lifetime14 = (String) null;
           if (null != gh.field_i[14]) {
             gh.field_i[14].field_o = var5Lifetime14;
             gh.field_i[14].field_t = var4Lifetime48;
             gh.field_i[14].field_z = var3_ref_StringLifetime48;
           }
-          var3_ref_StringLifetime49 = cp.field_O;
+          var3_ref_StringLifetime49 = RoomConstructionOptionWidget.field_O;
           var4Lifetime49 = il.field_b;
           var5Lifetime15 = (String) null;
           if (null != gh.field_i[15]) {
@@ -684,14 +684,14 @@ final class AgeValidator extends TextFieldValidator {
           }
           var3_ref_StringLifetime55 = NameSuggestionsPanel.field_P;
           var4Lifetime55 = bc.field_c;
-          var5Lifetime21 = fm.field_l;
+          var5Lifetime21 = TextTemplateVariables.field_l;
           if (null != gh.field_i[21]) {
             gh.field_i[21].field_z = var3_ref_StringLifetime55;
             gh.field_i[21].field_t = var4Lifetime55;
             gh.field_i[21].field_o = var5Lifetime21;
           }
           var3_ref_StringLifetime56 = jj.field_a;
-          var4Lifetime56 = qh.field_D;
+          var4Lifetime56 = TriangleMesh.field_D;
           var5Lifetime22 = ub.field_m;
           if (null != gh.field_i[22]) {
             gh.field_i[22].field_z = var3_ref_StringLifetime56;
@@ -722,7 +722,7 @@ final class AgeValidator extends TextFieldValidator {
             gh.field_i[25].field_o = var5Lifetime25;
             gh.field_i[25].field_t = var4Lifetime59;
           }
-          var3_ref_StringLifetime60 = wf.field_v;
+          var3_ref_StringLifetime60 = WeightedCacheEntry.field_v;
           var4Lifetime60 = ProgressDialog.field_lb;
           var5Lifetime26 = ko.field_w;
           if (gh.field_i[26] != null) {
@@ -788,7 +788,7 @@ final class AgeValidator extends TextFieldValidator {
           }
           var3_ref_StringLifetime68 = FrameTimer.field_b;
           var4Lifetime68 = NanoFrameTimer.field_f;
-          var5Lifetime34 = tk.field_b;
+          var5Lifetime34 = IntroSlideshow.field_b;
           if (null != gh.field_i[34]) {
             gh.field_i[34].field_o = var5Lifetime34;
             gh.field_i[34].field_z = var3_ref_StringLifetime68;
@@ -839,45 +839,45 @@ final class AgeValidator extends TextFieldValidator {
             DiskCacheWorker.field_e[gn.field_d + var3Lifetime2] = BufferedRandomAccessFile.field_m[var3Lifetime2];
             DiskCacheWorker.field_e[var3Lifetime2 + (gn.field_d + DungeonWidget.field_l)] = DisplayMode.field_h[var3Lifetime2];
           }
-          for (var3Lifetime3 = 0; var3Lifetime3 < bl.field_n.length; var3Lifetime3++) {
-            DiskCacheWorker.field_e[var3Lifetime3 + ok.field_z] = nj.field_c[var3Lifetime3];
-            DiskCacheWorker.field_e[ok.field_z + (DungeonWidget.field_l + var3Lifetime3)] = lh.field_n[var3Lifetime3];
+          for (var3Lifetime3 = 0; var3Lifetime3 < ArchiveLoadStep.field_n.length; var3Lifetime3++) {
+            DiskCacheWorker.field_e[var3Lifetime3 + WidgetTreeNode.field_z] = nj.field_c[var3Lifetime3];
+            DiskCacheWorker.field_e[WidgetTreeNode.field_z + (DungeonWidget.field_l + var3Lifetime3)] = ClientWidgetTheme.field_n[var3Lifetime3];
           }
           for (var3Lifetime4 = 0; var3Lifetime4 < SecondaryNodeDequeIterator.field_j.length; var3Lifetime4++) {
-            DiskCacheWorker.field_e[cp.field_R + var3Lifetime4] = PackedBitSet.field_i[var3Lifetime4];
-            DiskCacheWorker.field_e[var3Lifetime4 + (DungeonWidget.field_l + cp.field_R)] = PackedBitSet.field_d[var3Lifetime4];
+            DiskCacheWorker.field_e[RoomConstructionOptionWidget.field_R + var3Lifetime4] = PackedBitSet.field_i[var3Lifetime4];
+            DiskCacheWorker.field_e[var3Lifetime4 + (DungeonWidget.field_l + RoomConstructionOptionWidget.field_R)] = PackedBitSet.field_d[var3Lifetime4];
           }
-          InteractiveWidget.field_H = new fm();
-          InteractiveWidget.field_H.a("<col=FF0000>" + qk.field_d + "</col>", -111, "attack");
-          InteractiveWidget.field_H.a("<col=0A7500>" + IntrusiveDequeCursor.field_c + "</col>", param0 + 23590, "defence");
-          InteractiveWidget.field_H.a("<col=21634A>" + pm.field_n + "</col>", -114, "dodge");
-          InteractiveWidget.field_H.a("<col=00A7D2>" + QuickChatPhraseDefinition.field_x + "</col>", 59, "sneak");
-          InteractiveWidget.field_H.a("<col=9F70CF>" + BufferedSocket.field_a + "</col>", 93, "snare");
-          InteractiveWidget.field_H.a("<col=7B633A>" + WeightedLruCache.field_f + "</col>", 116, "detect");
-          InteractiveWidget.field_H.a(lh.field_b, -114, "charge");
-          InteractiveWidget.field_H.a(LoginPanel.field_L, param0 + 23391, "advance");
-          InteractiveWidget.field_H.a(ArchiveProvider.field_d, 66, "flee");
-          InteractiveWidget.field_H.a(PasswordValidator.field_m, 69, "useskill");
-          InteractiveWidget.field_H.a("<img=1>", 104, "command");
-          InteractiveWidget.field_H.a("<col=FF0000>", -117, "highlight");
-          InteractiveWidget.field_H.a(ClientException.a(ScreenPoint.field_e, -1), param0 ^ 23494, "raider");
-          InteractiveWidget.field_H.a(ClientException.a(AccountRequestState.field_a, param0 ^ 23486), -107, "monster");
-          InteractiveWidget.field_H.a(ClientException.a(DungeonAssault.field_H, -1), 74, "trap");
-          InteractiveWidget.field_H.a(ClientException.a(DisplayMode.field_e, -1), -106, "guardian");
-          InteractiveWidget.field_H.a(ClientException.a(ak.field_m, -1), param0 + 23560, "raiders");
-          InteractiveWidget.field_H.a(ClientException.a(wo.field_f, -1), 102, "monsters");
-          InteractiveWidget.field_H.a(ClientException.a(SecondaryNodeDeque.field_e, -1), param0 ^ -23517, "traps");
-          InteractiveWidget.field_H.a(ClientException.a(PackedBitSet.field_j, -1), -115, "guardians");
-          InteractiveWidget.field_H.a("<col=8B1717>", -103, "col_charge");
-          InteractiveWidget.field_H.a("<col=2E5D17>", -106, "col_advance");
-          InteractiveWidget.field_H.a("<col=8B8B2E>", -101, "col_flee");
-          InteractiveWidget.field_H.a("<col=178B8B>", -113, "col_useskill");
-          InteractiveWidget.field_H.a("<col=FF0000>", 93, "col_attack");
-          InteractiveWidget.field_H.a("<col=0A7500>", 87, "col_defence");
-          InteractiveWidget.field_H.a("<col=21634A>", -126, "col_dodge");
-          InteractiveWidget.field_H.a("<col=00A7D2>", -117, "col_sneak");
-          InteractiveWidget.field_H.a("<col=9F70CF>", 72, "col_snare");
-          InteractiveWidget.field_H.a("<col=7B633A>", -122, "col_detect");
+          InteractiveWidget.field_H = new TextTemplateVariables();
+          InteractiveWidget.field_H.setTemplateVariable("<col=FF0000>" + qk.field_d + "</col>", -111, "attack");
+          InteractiveWidget.field_H.setTemplateVariable("<col=0A7500>" + IntrusiveDequeCursor.field_c + "</col>", param0 + 23590, "defence");
+          InteractiveWidget.field_H.setTemplateVariable("<col=21634A>" + pm.field_n + "</col>", -114, "dodge");
+          InteractiveWidget.field_H.setTemplateVariable("<col=00A7D2>" + QuickChatPhraseDefinition.field_x + "</col>", 59, "sneak");
+          InteractiveWidget.field_H.setTemplateVariable("<col=9F70CF>" + BufferedSocket.field_a + "</col>", 93, "snare");
+          InteractiveWidget.field_H.setTemplateVariable("<col=7B633A>" + WeightedLruCache.field_f + "</col>", 116, "detect");
+          InteractiveWidget.field_H.setTemplateVariable(ClientWidgetTheme.field_b, -114, "charge");
+          InteractiveWidget.field_H.setTemplateVariable(LoginPanel.field_L, param0 + 23391, "advance");
+          InteractiveWidget.field_H.setTemplateVariable(ArchiveProvider.field_d, 66, "flee");
+          InteractiveWidget.field_H.setTemplateVariable(PasswordValidator.field_m, 69, "useskill");
+          InteractiveWidget.field_H.setTemplateVariable("<img=1>", 104, "command");
+          InteractiveWidget.field_H.setTemplateVariable("<col=FF0000>", -117, "highlight");
+          InteractiveWidget.field_H.setTemplateVariable(ClientException.a(ScreenPoint.field_e, -1), param0 ^ 23494, "raider");
+          InteractiveWidget.field_H.setTemplateVariable(ClientException.a(AccountRequestState.field_a, param0 ^ 23486), -107, "monster");
+          InteractiveWidget.field_H.setTemplateVariable(ClientException.a(DungeonAssault.field_H, -1), 74, "trap");
+          InteractiveWidget.field_H.setTemplateVariable(ClientException.a(DisplayMode.field_e, -1), -106, "guardian");
+          InteractiveWidget.field_H.setTemplateVariable(ClientException.a(ak.field_m, -1), param0 + 23560, "raiders");
+          InteractiveWidget.field_H.setTemplateVariable(ClientException.a(wo.field_f, -1), 102, "monsters");
+          InteractiveWidget.field_H.setTemplateVariable(ClientException.a(SecondaryNodeDeque.field_e, -1), param0 ^ -23517, "traps");
+          InteractiveWidget.field_H.setTemplateVariable(ClientException.a(PackedBitSet.field_j, -1), -115, "guardians");
+          InteractiveWidget.field_H.setTemplateVariable("<col=8B1717>", -103, "col_charge");
+          InteractiveWidget.field_H.setTemplateVariable("<col=2E5D17>", -106, "col_advance");
+          InteractiveWidget.field_H.setTemplateVariable("<col=8B8B2E>", -101, "col_flee");
+          InteractiveWidget.field_H.setTemplateVariable("<col=178B8B>", -113, "col_useskill");
+          InteractiveWidget.field_H.setTemplateVariable("<col=FF0000>", 93, "col_attack");
+          InteractiveWidget.field_H.setTemplateVariable("<col=0A7500>", 87, "col_defence");
+          InteractiveWidget.field_H.setTemplateVariable("<col=21634A>", -126, "col_dodge");
+          InteractiveWidget.field_H.setTemplateVariable("<col=00A7D2>", -117, "col_sneak");
+          InteractiveWidget.field_H.setTemplateVariable("<col=9F70CF>", 72, "col_snare");
+          InteractiveWidget.field_H.setTemplateVariable("<col=7B633A>", -122, "col_detect");
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -886,7 +886,7 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    public static void d(byte param0) {
+    public static void clearAgeValidatorStatics(byte param0) {
         field_n = null;
         field_q = null;
         field_r = null;
@@ -1082,7 +1082,7 @@ final class AgeValidator extends TextFieldValidator {
             mi.field_f = 390 + (AsyncUrlDownload.field_i.field_v - MouseWheelInput.field_g.field_v) / 2;
             EditableTextField.field_T = 434 + (AsyncUrlDownload.field_i.field_y - MouseWheelInput.field_g.field_y) / 2;
             fo.field_b = (AsyncUrlDownload.field_i.field_v - MouseWheelInput.field_g.field_v) / 2 + 390;
-            wk.field_h = (AsyncUrlDownload.field_i.field_y - MouseWheelInput.field_g.field_y) / 2 + 231;
+            ArchiveLoadQueue.field_h = (AsyncUrlDownload.field_i.field_y - MouseWheelInput.field_g.field_y) / 2 + 231;
           }
           if (ModalDialog.field_Q == null) {
             return;
@@ -1217,7 +1217,7 @@ final class AgeValidator extends TextFieldValidator {
             } else {
               stackIn_51_1 = 3;
             }
-            var3Lifetime4 = (la.a(stackIn_50_0 << stackIn_51_1, (byte) 86) * 40 >> 16) + 40;
+            var3Lifetime4 = (ChatMessage.a(stackIn_50_0 << stackIn_51_1, (byte) 86) * 40 >> 16) + 40;
             if (var3Lifetime4 > 0) {
               AsyncUrlDownload.field_i.drawAdditive(230, 389, var3Lifetime4);
               AsyncUrlDownload.field_i.drawAdditive(232, 389, var3Lifetime4);
@@ -1229,7 +1229,7 @@ final class AgeValidator extends TextFieldValidator {
               var2_ref_cn.drawAdditive(-1, -1, var3Lifetime4);
             }
             stackIn_57_0 = (DungeonSoundEffectPlayback.field_i.field_b == 0);
-            cf.a(stackIn_57_0, wk.field_h, 127, fo.field_b);
+            cf.a(stackIn_57_0, ArchiveLoadQueue.field_h, 127, fo.field_b);
           }
           if (AsyncUrlDownload.field_i != null &&
             null != MouseWheelInput.field_g) {
@@ -1245,11 +1245,11 @@ final class AgeValidator extends TextFieldValidator {
             var2Lifetime4 = -(DelegatingCanvas.field_c.field_G / 2) + 357;
             DelegatingCanvas.field_c.draw(-DelegatingCanvas.field_c.field_E + 269, var2Lifetime4);
             al.field_j.draw(586, var2Lifetime4);
-            if (var2Lifetime4 < eh.field_h &&
-              var2Lifetime4 + DelegatingCanvas.field_c.field_v > eh.field_h) {
-              var3Lifetime5 = 40 + (la.a(jc.field_e << 4, (byte) 86) * 40 >> 16);
+            if (var2Lifetime4 < SpriteAnimation.field_h &&
+              var2Lifetime4 + DelegatingCanvas.field_c.field_v > SpriteAnimation.field_h) {
+              var3Lifetime5 = 40 + (ChatMessage.a(jc.field_e << 4, (byte) 86) * 40 >> 16);
               if (var3Lifetime5 <= 0) {
-                qh.a(245);
+                TriangleMesh.a(245);
                 DungeonTooltip.field_b[DisplayNameAvailabilityCheck.field_f].draw(269, 340);
                 return;
               }
@@ -1270,7 +1270,7 @@ final class AgeValidator extends TextFieldValidator {
               }
             }
           }
-          qh.a(245);
+          TriangleMesh.a(245);
           DungeonTooltip.field_b[DisplayNameAvailabilityCheck.field_f].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

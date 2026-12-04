@@ -213,12 +213,12 @@ final class WidgetStyle {
     }
 
     final static void drawStyledHeading(int param0, String param1, int[] param2, int param3, BitmapFont param4, int param5) {
-        tf var6 = new tf(param4, param1, param2);
+        TexturedTitleSprite var6 = new TexturedTitleSprite(param4, param1, param2);
         if (param0 != 0) {
           return;
         }
         try {
-          var6.b(-param4.field_H + param5, param0 + 32, param3);
+          var6.drawAt(-param4.field_H + param5, param0 + 32, param3);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "pi.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
         }

@@ -76,7 +76,7 @@ final class al extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, boolean param2, ac param3, int param4) {
+    final static void a(int param0, int param1, boolean param2, DungeonRoomType param3, int param4) {
         try {
           IntrusiveNodeHashTable.a(param3.field_A, -1, param4, DungeonImageButton.field_E, param0, param1);
           IntrusiveNodeHashTable.a(param3.field_k, -1, param4, jj.field_b, 40 + param0, param1);

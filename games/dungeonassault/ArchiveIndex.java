@@ -247,7 +247,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_f = qh.computeCrc32Prefix(16777215, param0, param0.length);
+          this.field_f = TriangleMesh.computeCrc32Prefix(16777215, param0, param0.length);
           if (param1 != this.field_f) {
             throw new RuntimeException();
           }

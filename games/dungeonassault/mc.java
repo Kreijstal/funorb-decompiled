@@ -68,7 +68,7 @@ class mc extends DefaultTextWidgetRenderer {
             var7 = (String) null;
             throw new RuntimeException((String) null);
           }
-          if (eh.a(true, param0)) {
+          if (SpriteAnimation.matchesLocalDisplayName(true, param0)) {
             var8 = (String) null;
             throw new RuntimeException((String) null);
           }
@@ -77,18 +77,18 @@ class mc extends DefaultTextWidgetRenderer {
             throw new RuntimeException((String) null);
           }
           if (!gm.field_d.field_H) {
-            ac.field_B.writeCipheredByte((byte) -89, 58);
+            DungeonRoomType.field_B.writeCipheredByte((byte) -89, 58);
           }
           DungeonSoundEffectPlayback.a(121);
-          ac.field_B.writeCipheredByte((byte) -105, 61);
+          DungeonRoomType.field_B.writeCipheredByte((byte) -105, 61);
           var4_int = 0;
           for (var5 = 0; var5 < 8; var5++) {
             if (param3[var5]) {
               var4_int = var4_int | 1 << var5;
             }
           }
-          ac.field_B.writeShort(param1, -97);
-          ac.field_B.writeByte(6, var4_int);
+          DungeonRoomType.field_B.writeShort(param1, -97);
+          DungeonRoomType.field_B.writeByte(6, var4_int);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

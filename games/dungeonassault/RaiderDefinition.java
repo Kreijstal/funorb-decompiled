@@ -3,12 +3,12 @@
  */
 final class RaiderDefinition {
     cf field_a;
-    eh field_u;
+    SpriteAnimation field_u;
     int field_r;
-    eh field_t;
+    SpriteAnimation field_t;
     static String[] field_y;
     int field_o;
-    eh field_l;
+    SpriteAnimation field_l;
     static String field_i;
     int field_z;
     int field_c;
@@ -31,9 +31,9 @@ final class RaiderDefinition {
     String[][] field_k;
     cf field_p;
     static String field_n;
-    eh field_e;
+    SpriteAnimation field_e;
     static int field_q;
-    eh field_v;
+    SpriteAnimation field_v;
     String[][] field_D;
 
     final static void drawTiledPanelBorder(boolean param0, int param1, int param2, boolean param3, int param4) {

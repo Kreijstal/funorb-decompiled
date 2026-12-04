@@ -65,7 +65,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
           var4 = this.field_j + 10;
           IntrusiveNode.field_c.drawCentred(this.field_t, var3, IntrusiveNode.field_c.field_H + var4, 16777215, -1);
           var4 = var4 + IntrusiveNode.field_c.field_H;
-          la.field_b.drawParagraph(this.field_r, 20 + this.field_k, var4, this.field_a - 40, -(jm.field_i.field_v * 2) + (-24 - var4) + (this.field_i + this.field_j), 16777215, -1, 1, 1, la.field_b.field_H);
+          ChatMessage.field_b.drawParagraph(this.field_r, 20 + this.field_k, var4, this.field_a - 40, -(jm.field_i.field_v * 2) + (-24 - var4) + (this.field_i + this.field_j), 16777215, -1, 1, 1, ChatMessage.field_b.field_H);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "lf.F(" + param0 + ')');
         }
@@ -83,7 +83,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
         try {
           this.field_t = param0;
           this.field_r = param1;
-          var4_int = 88 - (-(2 * jm.field_i.field_v) - oj.a(this.field_r, -1, new int[]{300}, la.field_b) * la.field_b.field_H);
+          var4_int = 88 - (-(2 * jm.field_i.field_v) - oj.a(this.field_r, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H);
           this.centerDialogInGameArea(param2, 0, var4_int);
           this.field_d = false;
           this.field_o = ValidationStatusWidget.a(this.field_k + (-jm.field_i.field_y + this.field_a >> 1), this.field_i + (this.field_j - 24 - jm.field_i.field_v * 2), IntrusiveNode.field_c, jm.field_i, -81, mp.field_e);
@@ -140,8 +140,8 @@ final class SaveChangesDialog extends DungeonModalDialog {
           var1 = IntHashTable.field_c;
           var2 = var1.readUnsignedByte(true);
           if (var2 == 0) {
-            if (null == lh.field_p) {
-              lh.field_p = new tb(128);
+            if (null == ClientWidgetTheme.field_p) {
+              ClientWidgetTheme.field_p = new tb(128);
               kp.field_e = 0;
             }
             stackIn_11_0 = (var1.readUnsignedByte(true) != 1) ? 0 : 1;
@@ -152,23 +152,23 @@ final class SaveChangesDialog extends DungeonModalDialog {
             }
             var5 = vj.a(var4_ref_String, 49);
             var6 = var1.readString(-99);
-            var7 = jm.a((byte) 59, (CharSequence) ((Object) var4_ref_String));
+            var7 = jm.normalizeDisplayName((byte) 59, (CharSequence) ((Object) var4_ref_String));
             if (var7 == null) {
               var7 = var4_ref_String;
             }
             if (var5 == null) {
               var5 = vj.a(var6, 116);
               if (var5 != null) {
-                lh.field_p.a(var5, (long)var7.hashCode(), -106);
+                ClientWidgetTheme.field_p.a(var5, (long)var7.hashCode(), -106);
               }
             }
             if (var5 == null) {
               var5 = new bo();
-              lh.field_p.a(var5, (long)var7.hashCode(), param0 ^ -59);
+              ClientWidgetTheme.field_p.a(var5, (long)var7.hashCode(), param0 ^ -59);
               fieldTemp$0 = kp.field_e;
               kp.field_e = kp.field_e + 1;
               var5.field_Ib = fieldTemp$0;
-              fm.field_b.addFirst(var5, false);
+              TextTemplateVariables.field_b.addFirst(var5, false);
             }
             var5.field_Hb = var4_ref_String;
             return;
@@ -201,8 +201,8 @@ final class SaveChangesDialog extends DungeonModalDialog {
             FullscreenNoticeType.a((byte) -112, var4);
             return;
           }
-          if (DungeonLoginDialog.field_v == null) {
-            DungeonLoginDialog.field_v = new tb(128);
+          if (RaidPartySelectionDialog.field_v == null) {
+            RaidPartySelectionDialog.field_v = new tb(128);
             DungeonSoundEffectPlayback.field_m = 0;
           }
           var3Lifetime1 = var1.readString(-127);
@@ -215,12 +215,12 @@ final class SaveChangesDialog extends DungeonModalDialog {
           if (null == var6_ref) {
             var6_ref = DualLinkNode.a(var5_ref, (byte) -47);
             if (null != var6_ref) {
-              DungeonLoginDialog.field_v.a(var6_ref, (long)jm.a((byte) 59, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), -86);
+              RaidPartySelectionDialog.field_v.a(var6_ref, (long)jm.normalizeDisplayName((byte) 59, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), -86);
             }
           }
           if (null == var6_ref) {
             var6_ref = new bo();
-            DungeonLoginDialog.field_v.a(var6_ref, (long)jm.a((byte) 59, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), param0 ^ -69);
+            RaidPartySelectionDialog.field_v.a(var6_ref, (long)jm.normalizeDisplayName((byte) 59, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), param0 ^ -69);
             fieldTemp$1 = DungeonSoundEffectPlayback.field_m;
             DungeonSoundEffectPlayback.field_m = DungeonSoundEffectPlayback.field_m + 1;
             var6_ref.field_Ib = fieldTemp$1;

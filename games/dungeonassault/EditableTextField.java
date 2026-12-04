@@ -363,7 +363,7 @@ class EditableTextField extends InteractiveWidget {
           if (!(this.field_o instanceof TextWidgetRenderer)) {
             return false;
           }
-          var9_int = ((TextWidgetRenderer) ((Object) this.field_o)).findTextOffsetAtScreenPosition(16, param6, RaiderSelectionWidget.field_S, param3, (UiWidget) (this), eh.field_h);
+          var9_int = ((TextWidgetRenderer) ((Object) this.field_o)).findTextOffsetAtScreenPosition(16, param6, RaiderSelectionWidget.field_S, param3, (UiWidget) (this), SpriteAnimation.field_h);
           if (var9_int != -1) {
             stackIn_7_1 = var9_int;
           } else {
@@ -532,7 +532,7 @@ class EditableTextField extends InteractiveWidget {
           if (1 == this.field_y) {
             if (this.field_o instanceof TextWidgetRenderer) {
               var5 = (TextWidgetRenderer) ((Object) this.field_o);
-              var6 = var5.findTextOffsetAtScreenPosition(16, param1, RaiderSelectionWidget.field_S, param0, (UiWidget) (this), eh.field_h);
+              var6 = var5.findTextOffsetAtScreenPosition(16, param1, RaiderSelectionWidget.field_S, param0, (UiWidget) (this), SpriteAnimation.field_h);
               if (-1 != var6) {
                 if (this.field_N &&
                   var6 < this.field_R &&

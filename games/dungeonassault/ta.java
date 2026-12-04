@@ -69,7 +69,7 @@ final class ta {
             String var4 = (String) null;
             ta.a((BitmapFont) null, -96, -112, (String) null, -121);
           }
-          var3 = ac.field_B;
+          var3 = DungeonRoomType.field_B;
           var3.writeCipheredByte((byte) -81, param1);
           var3.writeByte(6, 2);
           var3.writeByte(6, 0);
@@ -88,7 +88,7 @@ final class ta {
         int var3 = 0;
         var3 = DungeonAssault.field_K;
         try {
-          var1 = ac.field_B;
+          var1 = DungeonRoomType.field_B;
           if (param0 != 12841) {
             field_c = (PacketBuffer) null;
           }
@@ -98,7 +98,7 @@ final class ta {
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
             ScrollableWidgetContainer.a(false, var1);
-            ac.field_B.backpatchByteLength(var1.position - var2, -1);
+            DungeonRoomType.field_B.backpatchByteLength(var1.position - var2, -1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

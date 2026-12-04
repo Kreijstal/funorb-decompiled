@@ -57,7 +57,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             if (this.field_V != param0) {
               if (this.field_K == param0) {
                 if (this.field_X) {
-                  wk.a(-1);
+                  ArchiveLoadQueue.a(-1);
                 } else {
                   if (!this.field_M) {
                     ue.a(param1 - 178);
@@ -345,7 +345,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (this.field_S != null) {
             this.field_v = this.field_v + (5 + var7.textHeight(this.field_S, -40 + this.field_x, var7.field_H));
           }
-          var8 = cp.field_T;
+          var8 = RoomConstructionOptionWidget.field_T;
           var9 = QuickChatPhraseRepository.readRememberedLoginMethod(DebouncedFieldValidator.c(true), -119);
           if (RememberedLoginMethod.field_e == var9) {
             var8 = DisplayNameAvailabilityCheck.field_e;
@@ -358,7 +358,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var12 = dupTemp$0;
           this.addChild((byte) -54, dupTemp$0);
           this.field_v = this.field_v + (((UiWidget) ((Object) var12)).field_s + 5);
-          dupTemp$1 = new LabeledWidgetContainer(10, this.field_v, -20 + this.field_x, 25, this.field_R, false, 80, 3, var7, 16777215, DungeonLoginDialog.field_r);
+          dupTemp$1 = new LabeledWidgetContainer(10, this.field_v, -20 + this.field_x, 25, this.field_R, false, 80, 3, var7, 16777215, RaidPartySelectionDialog.field_r);
           var13 = dupTemp$1;
           this.addChild((byte) -54, dupTemp$1);
           this.field_U.field_n = (WidgetEventListener) (this);

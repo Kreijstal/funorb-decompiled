@@ -7,7 +7,7 @@ class InteractiveWidget extends UiWidget {
     private boolean field_C;
     boolean field_B;
     static RgbSprite field_G;
-    static fm field_H;
+    static TextTemplateVariables field_H;
     static String field_D;
     boolean field_E;
     private boolean field_F;
@@ -166,14 +166,14 @@ class InteractiveWidget extends UiWidget {
         try {
           super.updatePointer(param0, param1, param2, param3);
           if (this.field_y != 0) {
-            if (la.field_g == this.field_y) {
+            if (ChatMessage.field_g == this.field_y) {
               return;
             }
-            if (this.containsPointer(RaiderSelectionWidget.field_S, param0, param1, -1, eh.field_h) &&
-              0 == la.field_g) {
-              this.activateFromInput(-param1 + eh.field_h, this.field_y, 1, -param0 + RaiderSelectionWidget.field_S);
+            if (this.containsPointer(RaiderSelectionWidget.field_S, param0, param1, -1, SpriteAnimation.field_h) &&
+              0 == ChatMessage.field_g) {
+              this.activateFromInput(-param1 + SpriteAnimation.field_h, this.field_y, 1, -param0 + RaiderSelectionWidget.field_S);
             }
-            this.pointerReleased(param1, true, eh.field_h, param2, param0, RaiderSelectionWidget.field_S);
+            this.pointerReleased(param1, true, SpriteAnimation.field_h, param2, param0, RaiderSelectionWidget.field_S);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -236,7 +236,7 @@ class InteractiveWidget extends UiWidget {
         try {
           RasterProjectionViewport.syncRasterClip();
           StandardContentDialog.field_Bb = new int[260];
-          lh.field_t = 11;
+          ClientWidgetTheme.field_t = 11;
           if (param0 != 65) {
             return;
           }

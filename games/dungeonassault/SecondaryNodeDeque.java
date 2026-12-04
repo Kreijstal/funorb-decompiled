@@ -56,9 +56,9 @@ final class SecondaryNodeDeque implements Iterable {
           var14 = var8;
           SoftwareRasterizer.saveClip(var11);
           SoftwareRasterizer.setClip(0, param3 - 16, 640, param2 + (param0 + param3));
-          var5 = (200 - bl.field_s.field_E >> 1) + param1;
-          for (var6 = -16 + param3; 32 + param2 + param3 > var6; var6 = var6 + bl.field_s.field_G) {
-            bl.field_s.draw(var5, var6);
+          var5 = (200 - ArchiveLoadStep.field_s.field_E >> 1) + param1;
+          for (var6 = -16 + param3; 32 + param2 + param3 > var6; var6 = var6 + ArchiveLoadStep.field_s.field_G) {
+            ArchiveLoadStep.field_s.draw(var5, var6);
           }
           SoftwareRasterizer.restoreClip(var14);
           ao.field_n.drawWithVerticalOpacityGradient(param1 + (-ao.field_n.field_E + 200 >> 1), -(ao.field_n.field_G >> 1) - 16 + param3, 500, 0);

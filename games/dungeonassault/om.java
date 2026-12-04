@@ -91,13 +91,13 @@ final class om {
         RuntimeException decompiledCaughtException = null;
         var3 = DungeonAssault.field_K;
         try {
-          if (bl.field_j != null) {
+          if (ArchiveLoadStep.field_j != null) {
             return true;
           }
           if (!RaiderSelectionWidget.field_Z.tryLoadGroupByName(false, "benefits")) {
             return false;
           }
-          bl.field_j = oh.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_borders");
+          ArchiveLoadStep.field_j = oh.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_borders");
           DungeonWidget.field_s = oh.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_price");
           var1_int = -103 / ((param0 - 15) / 37);
           sh.field_a = oh.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_logo");
@@ -109,7 +109,7 @@ final class om {
           for (var2 = g.field_Gb.length - 1; var2 >= 0; var2--) {
             g.field_Gb[var2].makeTransparentPixelsOpaque();
           }
-          GrowableIntArray.a(bl.field_j, (byte) 51, RememberedLoginMethod.field_h);
+          GrowableIntArray.a(ArchiveLoadStep.field_j, (byte) 51, RememberedLoginMethod.field_h);
           WeightedLruCache.a(80, 15, 16744576, 40, 5, DungeonWidget.field_s, 2, 40, -2400, IntrusiveNode.field_c, 80);
           ib.a(-4, g.field_Gb);
           IntrusiveNodeHashTable.a(123, sh.field_a);

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nn extends IntrusiveNode {
+final class ButtonSelectionGroup extends IntrusiveNode {
     static String field_k;
     DungeonImageButton field_l;
     private IntrusiveDeque field_m;
     private boolean field_i;
     static int[] field_j;
 
-    final void a(byte param0) {
+    final void clearButtonSelection(byte param0) {
         ie var2 = null;
         int var3 = DungeonAssault.field_K;
         if (param0 == 80) {
@@ -27,12 +27,12 @@ final class nn extends IntrusiveNode {
         }
     }
 
-    nn(boolean param0) {
+    ButtonSelectionGroup(boolean param0) {
         this.field_m = new IntrusiveDeque();
         this.field_i = param0 ? true : false;
     }
 
-    final void a(DungeonImageButton param0, int param1) {
+    final void selectButton(DungeonImageButton param0, int param1) {
         ie var3 = null;
         int var4 = 0;
         RuntimeException stackIn_14_0 = null;
@@ -74,7 +74,7 @@ final class nn extends IntrusiveNode {
         }
     }
 
-    private final void b(DungeonImageButton param0, int param1) {
+    private final void removeButtonFromGroup(DungeonImageButton param0, int param1) {
         ie var3 = null;
         int var4 = DungeonAssault.field_K;
         try {
@@ -97,7 +97,7 @@ final class nn extends IntrusiveNode {
         }
     }
 
-    final void a(DungeonImageButton param0, byte param1) {
+    final void addButtonToGroup(DungeonImageButton param0, byte param1) {
         ie var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -108,7 +108,7 @@ final class nn extends IntrusiveNode {
         var4 = DungeonAssault.field_K;
         try {
           if (param0.field_M != null) {
-            param0.field_M.b(param0, 29339);
+            param0.field_M.removeButtonFromGroup(param0, 29339);
           }
           param0.field_M = this;
           var3 = (ie) (this.field_m.beginBackward(param1 ^ 24184));
@@ -144,10 +144,10 @@ final class nn extends IntrusiveNode {
         if (param0 == -80) {
           return;
         }
-        nn.clearStaticReferences((byte) 94);
+        ButtonSelectionGroup.clearStaticReferences((byte) 94);
     }
 
-    final void a(byte param0, DungeonImageButton param1) {
+    final void deselectButton(byte param0, DungeonImageButton param1) {
         ie var3 = null;
         int var5 = DungeonAssault.field_K;
         if (!this.field_i) {

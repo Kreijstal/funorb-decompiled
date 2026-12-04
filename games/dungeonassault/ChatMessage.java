@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class la {
+final class ChatMessage {
     static int field_c;
     static BinaryBitmapFont field_b;
     static boolean field_f;
@@ -68,8 +68,8 @@ final class la {
         field_l = null;
     }
 
-    la(boolean param0) {
-        this.field_e = tk.field_v;
+    ChatMessage(boolean param0) {
+        this.field_e = IntroSlideshow.field_v;
         this.field_n = GzipDecompressor.field_a;
         this.field_o = RenownRankingEntry.field_d;
         this.field_h = SpriteAnimationPlayer.field_j;
@@ -81,7 +81,7 @@ final class la {
         this.field_a = ScreenPoint.field_d;
         this.field_d = AnimatedTooltipDisplay.field_t;
         this.field_m = FindDragonDialog.field_w;
-        this.field_k = ac.field_l;
+        this.field_k = DungeonRoomType.field_l;
     }
 
     static {

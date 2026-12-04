@@ -127,7 +127,7 @@ final class oh implements WidgetRenderer {
             if (var1 + var3 > 640) {
               var3 = var3 - var1;
             }
-            var4 = eh.field_h - var2;
+            var4 = SpriteAnimation.field_h - var2;
             if (0 > var4) {
               var4 = var4 + (30 + var2);
             }

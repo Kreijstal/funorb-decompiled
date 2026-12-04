@@ -3,7 +3,7 @@
  */
 final class kd {
     static java.math.BigInteger field_d;
-    static tf[] field_e;
+    static TexturedTitleSprite[] field_e;
     static String field_a;
     static RgbSprite field_f;
     static String field_b;
@@ -48,7 +48,7 @@ final class kd {
     final static void a(int param0, ResourceArchive param1) {
         int var3 = 0;
         int var4 = 0;
-        qh var5 = null;
+        TriangleMesh var5 = null;
         int[] var6 = null;
         int var7 = 0;
         CipherPacketBuffer var8 = null;
@@ -70,7 +70,7 @@ final class kd {
           var3 = var10.readUnsignedByte(true);
           var10.beginBitAccess(false);
           UsernameLoginCredentials.field_n = IndexedSpriteState.a(var10, (byte) -128);
-          RaiderRecruitmentScreen.field_w = new qh[var3];
+          RaiderRecruitmentScreen.field_w = new TriangleMesh[var3];
           MasteryOrbWidget.field_R = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {
             RaiderRecruitmentScreen.field_w[var4] = df.a(false, var8);
@@ -80,11 +80,11 @@ final class kd {
           var4Lifetime1 = var9;
           while (var9 < var3) {
             var5 = RaiderRecruitmentScreen.field_w[var9];
-            var5.a(1, false, 6, 6, 6);
-            var5.a((byte) -127);
+            var5.scaleVertices(1, false, 6, 6, 6);
+            var5.computeMeshBoundsIfNeeded((byte) -127);
             var6 = new int[]{var5.field_H + var5.field_i >> 1, var5.field_p + var5.field_M >> 1, var5.field_a + var5.field_b >> 1};
             MasteryOrbWidget.field_R[var9] = var6;
-            var5.a(0, -var6[0], -var6[2], -var6[1]);
+            var5.translateVerticesFromIndex(0, -var6[0], -var6[2], -var6[1]);
             var9++;
           }
           return;

@@ -34,7 +34,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (this.field_N != param0) {
             return;
           }
-          up.b(-80);
+          DualLinkDeque.b(-80);
           this.field_O.closeDialog((byte) 98);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -78,7 +78,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var3_int = param2.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = jm.a((byte) 59, param2);
+            var4 = jm.normalizeDisplayName((byte) 59, param2);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!jc.isAccountNameSeparator(var4.charAt(0), -128) &&

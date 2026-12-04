@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class DungeonLoginDialog extends DungeonModalDialog {
+final class RaidPartySelectionDialog extends DungeonModalDialog {
     private RgbSprite field_m;
     private RgbSprite field_u;
     private RgbSprite field_n;
@@ -14,7 +14,7 @@ final class DungeonLoginDialog extends DungeonModalDialog {
     static String field_r;
     private String field_w;
 
-    final void a(PlayerDungeonProfile param0, int param1) {
+    final void refreshStableRaiders(PlayerDungeonProfile param0, int param1) {
         int var3_int = 0;
         RuntimeException runtimeException = null;
         Raider var4 = null;
@@ -60,7 +60,7 @@ final class DungeonLoginDialog extends DungeonModalDialog {
         }
     }
 
-    private final void d(byte param0) {
+    private final void drawRaidPartySlotFrames(byte param0) {
         int var5 = 0;
         int var2 = 0;
         int var3 = 0;
@@ -146,7 +146,7 @@ final class DungeonLoginDialog extends DungeonModalDialog {
         var4Lifetime1 = -51 / ((41 - param0) / 63);
         SoftwareRasterizer.fillRectangleAlpha(37 + this.field_k, 57 + this.field_j, 155, 158, 65793, 64);
         super.drawDialog(-64);
-        this.e(-64);
+        this.drawRaidPartyPortraits(-64);
         var5 = null;
         if (-1 != this.field_q) {
           var5 = gm.field_d.field_a[this.field_q];
@@ -173,13 +173,13 @@ final class DungeonLoginDialog extends DungeonModalDialog {
         var5 = DungeonAssault.field_K;
         this.field_q = -1;
         super.processDialogPointerInput(param0);
-        this.field_q = this.b(RaiderSelectionWidget.field_S, 27403, eh.field_h);
+        this.field_q = this.findRaiderSlotAt(RaiderSelectionWidget.field_S, 27403, SpriteAnimation.field_h);
         if (DefaultTextWidgetRenderer.field_s == this.field_p) {
-          this.a(true, (byte) 22);
+          this.requestDialogClose(true, (byte) 22);
         } else {
           if (DefaultTextWidgetRenderer.field_s != this.field_o) {
             if (no.field_d != 0) {
-              var2 = this.b(SoundCache.field_c, 27403, AchievementIconEntry.field_k);
+              var2 = this.findRaiderSlotAt(SoundCache.field_c, 27403, AchievementIconEntry.field_k);
               if (-1 != var2) {
                 var3 = gm.field_d.field_a[var2];
                 if (var3 != null &&
@@ -235,13 +235,13 @@ final class DungeonLoginDialog extends DungeonModalDialog {
           return;
         }
         if (mm.field_t == 13) {
-          this.a(false, (byte) 22);
+          this.requestDialogClose(false, (byte) 22);
         } else {
           super.handleDialogKey(param0);
         }
     }
 
-    private final int b(int param0, int param1, int param2) {
+    private final int findRaiderSlotAt(int param0, int param1, int param2) {
         int var4;
         int var5;
         int var6;
@@ -256,7 +256,7 @@ final class DungeonLoginDialog extends DungeonModalDialog {
         var4 = 0;
         var5 = 0;
         if (param1 != 27403) {
-          this.d((byte) -91);
+          this.drawRaidPartySlotFrames((byte) -91);
         }
         while (var5 < 2) {
           var6 = 0;
@@ -347,7 +347,7 @@ final class DungeonLoginDialog extends DungeonModalDialog {
         }
     }
 
-    private final void e(int param0) {
+    private final void drawRaidPartyPortraits(int param0) {
         Raider stackIn_30_0 = null;
         int var2;
         int var3;
@@ -361,7 +361,7 @@ final class DungeonLoginDialog extends DungeonModalDialog {
         int var5Lifetime1;
         var8 = DungeonAssault.field_K;
         if (param0 > -57) {
-          this.a(false, (byte) -23);
+          this.requestDialogClose(false, (byte) -23);
         }
         var2 = 0;
         for (var3 = 0; var3 < 2; var3++) {
@@ -419,7 +419,7 @@ final class DungeonLoginDialog extends DungeonModalDialog {
         }
     }
 
-    private final void a(boolean param0, byte param1) {
+    private final void requestDialogClose(boolean param0, byte param1) {
         if (param1 != 22) {
           this.handleDialogKey(true);
         }
@@ -442,13 +442,13 @@ final class DungeonLoginDialog extends DungeonModalDialog {
           return;
         }
         SingleChildWidgetContainer.a(WidgetStyle.field_i, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (IntrusiveNode.field_c.field_H + 36 >> 1) + 7, IntrusiveNode.field_c);
-        this.d((byte) -123);
+        this.drawRaidPartySlotFrames((byte) -123);
         SoftwareRasterizer.fillRectangle(44, 64, 141, 53, 65793);
         rp.drawBeveledPanelBorder(4, 133, (byte) 108, 48, 45, DialogMessagePane.field_S, 68);
         NormalMappedRenderTargetStack.restoreRenderTarget();
     }
 
-    DungeonLoginDialog(String param0, int param1) {
+    RaidPartySelectionDialog(String param0, int param1) {
         super(40, 40, 560, 380);
         rh discarded$0 = null;
         rh discarded$1 = null;
@@ -459,7 +459,7 @@ final class DungeonLoginDialog extends DungeonModalDialog {
           this.field_o = ValidationStatusWidget.a(-jm.field_i.field_y + 500, -jm.field_i.field_v + this.field_j + (this.field_i - 20), IntrusiveNode.field_c, jm.field_i, -73, MasteryOrbWidget.field_P);
           this.field_f.addFirst(this.field_p, false);
           this.field_f.addFirst(this.field_o, false);
-          this.a((PlayerDungeonProfile) null, 83);
+          this.refreshStableRaiders((PlayerDungeonProfile) null, 83);
           this.field_m = mf.a(10449103, 72, 6, 72, (byte) -102);
           this.field_n = mf.a(255, 72, 12, 72, (byte) 71);
           this.field_u = mf.a(16711680, 72, 12, 72, (byte) -83);
@@ -468,13 +468,13 @@ final class DungeonLoginDialog extends DungeonModalDialog {
           AlphaWidgetContainer.field_J = 0;
           discarded$0 = new rh(58, 394, 80, 160, 16711680, 768, 249);
           discarded$1 = new rh(580, 394, 80, 160, 16711680, 768, 249);
-          qh.a(-13716, this.field_o, 24);
+          TriangleMesh.a(-13716, this.field_o, 24);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "fk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final static RgbSprite a(byte param0, RgbSprite param1, int param2, int param3) {
+    final static RgbSprite copyTintedSprite(byte param0, RgbSprite param1, int param2, int param3) {
         int var7 = 0;
         RgbSprite stackIn_3_0 = null;
         RgbSprite stackIn_11_0 = null;

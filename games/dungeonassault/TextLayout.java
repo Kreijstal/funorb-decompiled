@@ -219,7 +219,7 @@ abstract class TextLayout {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearTextLayoutStatics(byte param0) {
         field_c = null;
         field_f = null;
         field_d = null;
@@ -235,7 +235,7 @@ abstract class TextLayout {
         }
         if (AccountNameAvailabilityValidator.field_n == 10 ||
           !SecondaryNodeDeque.a(false)) {
-          tk.a((byte) -86);
+          IntroSlideshow.a((byte) -86);
           AccountNameAvailabilityValidator.field_n = 11;
         }
         u.field_O = true;
@@ -309,7 +309,7 @@ abstract class TextLayout {
             }
             var1_int = 1;
           }
-          RaiderDefinition.field_h.updatePointerSelection(-7734, ProgressDialog.c(AchievementIconEntry.field_k, param0 ^ 2118074, SoundCache.field_c), ProgressDialog.c(eh.field_h, 2113632, RaiderSelectionWidget.field_S));
+          RaiderDefinition.field_h.updatePointerSelection(-7734, ProgressDialog.c(AchievementIconEntry.field_k, param0 ^ 2118074, SoundCache.field_c), ProgressDialog.c(SpriteAnimation.field_h, 2113632, RaiderSelectionWidget.field_S));
           if (RaiderDefinition.field_h.isActivationRequested(param0 - 4689)) {
             var1_int = 1;
           }
@@ -349,7 +349,7 @@ abstract class TextLayout {
           return;
         }
         try {
-          gh.field_i[param3] = new ac(param3, param5, param7, param10, param6, param1, param2, param12, param4, param0, param11, param9);
+          gh.field_i[param3] = new DungeonRoomType(param3, param5, param7, param10, param6, param1, param2, param12, param4, param0, param11, param9);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "l.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ',' + param10 + ',' + param11 + ',' + param12 + ')');
         }

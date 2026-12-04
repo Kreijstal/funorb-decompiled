@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qh {
+final class TriangleMesh {
     int field_M;
     static RgbSprite field_q;
     int[] field_k;
@@ -49,7 +49,7 @@ final class qh {
     int[] field_T;
     short field_c;
 
-    final void a(int param0, boolean param1, int param2, int param3, int param4) {
+    final void scaleVertices(int param0, boolean param1, int param2, int param3, int param4) {
         int var6 = 0;
         int var7 = DungeonAssault.field_K;
         for (var6 = 0; this.field_B > var6; var6++) {
@@ -60,7 +60,7 @@ final class qh {
         if (param1) {
           return;
         }
-        this.b(32767);
+        this.invalidateMeshBounds(32767);
     }
 
     final static void a(int param0, DungeonWidget param1, int param2) {
@@ -76,12 +76,12 @@ final class qh {
             return;
           }
           if (param2 == 6) {
-            if (!la.field_f) {
+            if (!ChatMessage.field_f) {
               if (MasteryOrbWidget.field_S > 0) {
                 param2 = 7;
               }
             } else {
-              la.field_f = false;
+              ChatMessage.field_f = false;
               param2 = 4;
               DungeonSoundEffectPlayback.field_n.setBit(6, -64);
             }
@@ -94,15 +94,15 @@ final class qh {
                 return;
               }
             } else {
-              if (la.field_f) {
-                la.field_f = false;
+              if (ChatMessage.field_f) {
+                ChatMessage.field_f = false;
                 param2 = 5;
                 DungeonSoundEffectPlayback.field_n.setBit(8, -69);
               }
             }
           }
           if (param0 != -13716) {
-            qh.clearStaticReferences((byte) -92);
+            TriangleMesh.clearStaticReferences((byte) -92);
           }
           if (!DungeonSoundEffectPlayback.field_n.isBitSet(param2, (byte) 71)) {
             DungeonSoundEffectPlayback.field_n.setBit(param2, param0 ^ 13772);
@@ -123,7 +123,7 @@ final class qh {
         }
     }
 
-    private final void b(int param0) {
+    private final void invalidateMeshBounds(int param0) {
         if (param0 != 32767) {
           this.field_Q = (short[]) null;
         }
@@ -167,10 +167,10 @@ final class qh {
           } else {
             var6.draw(245, 199);
           }
-          if (wf.field_x < am.field_g) {
+          if (WeightedCacheEntry.field_x < am.field_g) {
             var7Lifetime2 = MusicPatchEnvelope.field_q[DungeonTileState.field_n];
             if (var7Lifetime2 != null) {
-              var2_int = wf.field_x * (var7Lifetime2.field_E + 60) / am.field_g;
+              var2_int = WeightedCacheEntry.field_x * (var7Lifetime2.field_E + 60) / am.field_g;
               var3 = -30 + var2_int;
               if (!oo.field_a) {
                 lg.a((var7Lifetime2.field_E - var3) * 256 / 30, 65280, var3 * -256 / 30, 199, 245, var7Lifetime2);
@@ -208,14 +208,14 @@ final class qh {
         }
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean hasAtMostOneSetBit(int param0, int param1) {
         if (param1 != 245) {
           return false;
         }
         return param0 == (param0 & -param0) ? true : false;
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void translateVerticesFromIndex(int param0, int param1, int param2, int param3) {
         int var5 = 0;
         int var6 = DungeonAssault.field_K;
         for (var5 = param0; this.field_B > var5; var5++) {
@@ -223,10 +223,10 @@ final class qh {
           this.field_S[var5] = (short)(this.field_S[var5] + param3);
           this.field_z[var5] = (short)(this.field_z[var5] + param2);
         }
-        this.b(32767);
+        this.invalidateMeshBounds(32767);
     }
 
-    final void a(byte param0) {
+    final void computeMeshBoundsIfNeeded(byte param0) {
         int var8 = 0;
         int var2;
         int var3;
@@ -273,7 +273,7 @@ final class qh {
           }
         }
         if (param0 > -116) {
-          this.a(-99, true, -5, 127, 16);
+          this.scaleVertices(-99, true, -5, 127, 16);
         }
         this.field_M = var6;
         this.field_b = var7;
@@ -329,9 +329,9 @@ final class qh {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 16777215) {
-            qh.a(-67, 5);
+            TriangleMesh.hasAtMostOneSetBit(-67, 5);
           }
-          stackIn_3_0 = fm.computeCrc32(param2, 101, 0, param1);
+          stackIn_3_0 = TextTemplateVariables.computeCrc32(param2, 101, 0, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -360,7 +360,7 @@ final class qh {
         field_R = null;
     }
 
-    qh() {
+    TriangleMesh() {
         this.field_f = false;
         this.field_w = (byte) 0;
     }

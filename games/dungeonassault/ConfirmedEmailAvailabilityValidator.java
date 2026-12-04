@@ -77,7 +77,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (!param0.equals(this.field_m)) {
-            var4 = DisplayNameSelectionPanel.a(-115, param0);
+            var4 = DisplayNameSelectionPanel.getOrRefreshNameAvailabilityCheck(-115, param0);
             if (!var4.hasCompleted(36)) {
               stackIn_7_0 = RaidEncounterDialog.field_A;
               return stackIn_7_0;
@@ -105,7 +105,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static java.awt.Frame a(PlatformTaskDispatcher param0, int param1, int param2, int param3, int param4, int param5) {
+    final static java.awt.Frame enterFullscreenFrame(PlatformTaskDispatcher param0, int param1, int param2, int param3, int param4, int param5) {
         int var8 = 0;
         Object stackIn_3_0 = null;
         Object stackIn_8_0 = null;

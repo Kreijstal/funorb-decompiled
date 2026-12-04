@@ -106,7 +106,7 @@ final class BufferedRandomAccessFile {
             }
             if (param2) {
               var9.setColor(java.awt.Color.black);
-              var9.fillRect(0, 0, up.field_d, WeightedLruCache.field_d);
+              var9.fillRect(0, 0, DualLinkDeque.field_d, WeightedLruCache.field_d);
             }
             if (param1 == null) {
               param1 = new java.awt.Color(140, 17, 17);
@@ -128,11 +128,11 @@ final class BufferedRandomAccessFile {
               }
               var10.setColor(java.awt.Color.white);
               var10.drawString(param0, (304 - param0.length() * 6) / 2, 22);
-              var9.drawImage(ArchiveNetworkClient.field_e, up.field_d / 2 - 152, WeightedLruCache.field_d / 2 - 18, (java.awt.image.ImageObserver) null);
+              var9.drawImage(ArchiveNetworkClient.field_e, DualLinkDeque.field_d / 2 - 152, WeightedLruCache.field_d / 2 - 18, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
-              var7 = -152 + up.field_d / 2;
+              var7 = -152 + DualLinkDeque.field_d / 2;
               var8 = WeightedLruCache.field_d / 2 - 18;
               var9.setColor(param1);
               var9.drawRect(var7, var8, 303, 33);
@@ -147,7 +147,7 @@ final class BufferedRandomAccessFile {
             if (ArchiveNetworkClient.field_f != null) {
               var9.setFont(td.field_a);
               var9.setColor(java.awt.Color.white);
-              var9.drawString(ArchiveNetworkClient.field_f, up.field_d / 2 - 6 * ArchiveNetworkClient.field_f.length() / 2, -26 + WeightedLruCache.field_d / 2);
+              var9.drawString(ArchiveNetworkClient.field_f, DualLinkDeque.field_d / 2 - 6 * ArchiveNetworkClient.field_f.length() / 2, -26 + WeightedLruCache.field_d / 2);
             }
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

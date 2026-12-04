@@ -3,7 +3,7 @@
  */
 abstract class LoginCredentials {
     static RgbSprite field_h;
-    static lh field_a;
+    static ClientWidgetTheme field_a;
     static DungeonImageButton field_b;
     static volatile int field_g;
     static QuickChatParameterType field_c;
@@ -22,7 +22,7 @@ abstract class LoginCredentials {
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = ac.field_B;
+          var3 = DungeonRoomType.field_B;
           var3.writeCipheredByte((byte) -118, param0);
           var3.writeByte(6, 5);
           var3.writeByte(6, 0);
@@ -107,7 +107,7 @@ abstract class LoginCredentials {
           lg.field_w.showDialog(MusicPatchPcmStream.field_r, -1);
           return;
         }
-        field_a = (lh) null;
+        field_a = (ClientWidgetTheme) null;
         if (MusicPatchPcmStream.field_r == null) {
           MusicPatchPcmStream.field_r = new ProgressDialog(lg.field_w, ub.field_o);
         }

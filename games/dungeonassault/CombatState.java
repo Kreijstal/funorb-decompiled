@@ -216,7 +216,7 @@ final class CombatState {
         int stackIn_34_0 = 0;
         int stackIn_44_0 = 0;
         DungeonTileState var3;
-        ac var4;
+        DungeonRoomType var4;
         int var5;
         int var6;
         int var7;
@@ -244,15 +244,15 @@ final class CombatState {
         if (0 > var5) {
           var5 = 0;
         }
-        if (var4.a((byte) -59, 13)) {
+        if (var4.hasRoomModifier((byte) -59, 13)) {
           this.clearTargetRoomAndAdvance(false);
         }
-        if (var4.a((byte) -77, 14)) {
+        if (var4.hasRoomModifier((byte) -77, 14)) {
           var3.field_i = this.rollOpposedSkillCheck(var9.field_p, (byte) 124, this.field_u.field_g);
         }
         if (1 == var9.field_h.field_g) {
           if (this.field_u.field_n.hasAbility(ob.field_hc, -67) &&
-            var4.a((byte) -68, 11)) {
+            var4.hasRoomModifier((byte) -68, 11)) {
             this.clearTargetRoomAndAdvance(false);
             return new mo(66, 36864);
           }
@@ -276,7 +276,7 @@ final class CombatState {
           if (var9.field_h.field_g != 3) {
             throw new IllegalStateException("Can't enter combat in special room");
           }
-          if (var4.a((byte) -53, 10)) {
+          if (var4.hasRoomModifier((byte) -53, 10)) {
             if (this.rollOpposedSkillCheck(var9.field_r, (byte) 124, this.field_u.field_f)) {
               this.clearTargetRoomAndAdvance(false);
               return new mo(66, 36864);
@@ -298,7 +298,7 @@ final class CombatState {
         if (var7Lifetime1 != 0) {
           this.applyRoomEntryDetectionEffects(this.field_B, true, -12331);
         }
-        if (var4.a((byte) -125, 3) &&
+        if (var4.hasRoomModifier((byte) -125, 3) &&
           var7Lifetime1 == 0) {
           if (!this.rollOpposedSkillCheck(var9.field_r, (byte) 126, this.field_u.field_f)) {
             this.resolveFailedRoomAction(2);
@@ -310,7 +310,7 @@ final class CombatState {
           }
           return new mo(66, var8);
         }
-        if (var4.a((byte) -44, 15) &&
+        if (var4.hasRoomModifier((byte) -44, 15) &&
           var7Lifetime1 == 0) {
           this.moveCurrentTileToTarget(-111);
           this.setCombatMode(false, 32);
@@ -440,7 +440,7 @@ final class CombatState {
               var4_int != 24 &&
               var4_int != 42 &&
               var4_int != 48) {
-              this.field_h[var4_int] = bl.a(param1, param2, false);
+              this.field_h[var4_int] = ArchiveLoadStep.a(param1, param2, false);
             }
           }
           this.readTileMask(this.field_p, param2, -23082);
@@ -565,7 +565,7 @@ final class CombatState {
             var5_int = 0;
           }
           var7 = 0;
-          var8 = param1.field_h.a(0, 17);
+          var8 = param1.field_h.getRoomModifierValue(0, 17);
           var9 = this.field_u.field_g;
           if (param3 != 98) {
             var19 = (Raider) null;
@@ -598,7 +598,7 @@ final class CombatState {
           if (var11 < 0) {
             var11 = 0;
           }
-          if (param1.field_h.a((byte) -115, 7) &&
+          if (param1.field_h.hasRoomModifier((byte) -115, 7) &&
             var9 << 1 <= var11) {
             this.setRaidOutcome(param3 + 32670, 3);
             stackIn_30_0 = new mo(66, 32768);
@@ -733,9 +733,9 @@ final class CombatState {
 
     final void applyRoomEntryDetectionEffects(int param0, boolean param1, int param2) {
         DungeonTileState var4 = this.field_h[param0];
-        ac var5 = var4.field_h;
-        this.raiseDungeonMonsterDetection(var5.a(param2 ^ param2, 9), param2 ^ -21561);
-        this.raiseNearbyMonsterDetection(-3, var5.a(0, 5), param0);
+        DungeonRoomType var5 = var4.field_h;
+        this.raiseDungeonMonsterDetection(var5.getRoomModifierValue(param2 ^ param2, 9), param2 ^ -21561);
+        this.raiseNearbyMonsterDetection(-3, var5.getRoomModifierValue(0, 5), param0);
     }
 
     final void setCombatMode(boolean param0, int param1) {
@@ -1109,7 +1109,7 @@ final class CombatState {
     }
 
     final mo resolveSingleRaiderRoomAction(int param0, int param1) {
-        ac var4;
+        DungeonRoomType var4;
         int var5;
         int var6;
         DungeonTileState var7;
@@ -1137,7 +1137,7 @@ final class CombatState {
         }
         if (var7.field_h.field_g == 1) {
           if (this.field_u.field_n.hasAbility(ob.field_hc, 72) &&
-            var4.a((byte) -49, 11)) {
+            var4.hasRoomModifier((byte) -49, 11)) {
             this.clearTargetRoomAndAdvance(false);
             return new mo(66, 36864);
           }
@@ -1159,7 +1159,7 @@ final class CombatState {
         if (var7.field_h.field_g != 3) {
           throw new IllegalStateException("Can't enter combat in special room");
         }
-        if (!var4.a((byte) -65, 10)) {
+        if (!var4.hasRoomModifier((byte) -65, 10)) {
           if (this.rollOpposedSkillCheck(var7.field_q, (byte) 127, var5)) {
             this.clearTargetRoomAndAdvance(false);
             return new mo(66, 36864);
@@ -1226,12 +1226,12 @@ final class CombatState {
 
     final void applyRoomTriggerDetectionEffects(boolean param0, int param1, int param2) {
         DungeonTileState var4 = this.field_h[param2];
-        ac var5 = var4.field_h;
+        DungeonRoomType var5 = var4.field_h;
         if (param1 < 112) {
           return;
         }
-        this.raiseDungeonMonsterDetection(var5.a(0, 8), 25618);
-        this.raiseNearbyMonsterDetection(-3, var5.a(0, 4), param2);
+        this.raiseDungeonMonsterDetection(var5.getRoomModifierValue(0, 8), 25618);
+        this.raiseNearbyMonsterDetection(-3, var5.getRoomModifierValue(0, 4), param2);
     }
 
     final int[] getTilePassageIndices(int param0, byte param1) {
@@ -1332,7 +1332,7 @@ final class CombatState {
 
     private final void applyRoomFailureEffects(byte param0, int param1, boolean param2) {
         int var10 = 0;
-        ac var5;
+        DungeonRoomType var5;
         int var6;
         int var7;
         int var8;
@@ -1347,10 +1347,10 @@ final class CombatState {
         }
         var5 = var13.field_h;
         if (param2) {
-          var6 = var5.a(param0 ^ -52, 0);
-          var7 = var5.a(0, 1);
+          var6 = var5.getRoomModifierValue(param0 ^ -52, 0);
+          var7 = var5.getRoomModifierValue(0, 1);
           this.reduceRaiderAttackAndDefence(var7, var6, this.field_u, -110);
-          if (var5.a((byte) -88, 6)) {
+          if (var5.hasRoomModifier((byte) -88, 6)) {
             if (var13.field_h.field_k << 1 > var13.field_l) {
               var13.field_g = var13.field_g + 1;
               var13.field_l = var13.field_l + 1;
@@ -1360,7 +1360,7 @@ final class CombatState {
               var13.field_j = var13.field_j + 1;
             }
           }
-          var8 = var5.a(0, 16);
+          var8 = var5.getRoomModifierValue(0, 16);
           if (var8 > 0) {
             var9 = this.field_A;
             for (var10 = 0; var10 < var9.length; var10++) {
@@ -1376,7 +1376,7 @@ final class CombatState {
 
     final void moveCurrentTileToTarget(int param0) {
         if (-1 != this.field_q &&
-          this.field_h[this.field_q].field_h.a((byte) -64, 2)) {
+          this.field_h[this.field_q].field_h.hasRoomModifier((byte) -64, 2)) {
           this.field_j.clearBit(this.field_q, 31);
         }
         if (param0 > -83) {
@@ -1423,7 +1423,7 @@ final class CombatState {
     final void resolveFailedRoomAction(int param0) {
         int var10 = 0;
         int stackIn_6_0 = 0;
-        ac var3;
+        DungeonRoomType var3;
         int var4;
         RaiderDefinition var5;
         int var6;
@@ -1449,7 +1449,7 @@ final class CombatState {
         stackIn_6_0 = (!var13.field_i) ? 0 : 1;
         var6 = stackIn_6_0;
         if (var6 != 0 &&
-          !var3.a((byte) -77, 12)) {
+          !var3.hasRoomModifier((byte) -77, 12)) {
           if (var5.hasAbility(ob.field_Vb, -100)) {
             var6 = 0;
           }
@@ -1578,7 +1578,7 @@ final class CombatState {
             var5_int = 0;
           }
           var7 = 0;
-          var8 = param1.field_h.a(0, 17);
+          var8 = param1.field_h.getRoomModifierValue(0, 17);
           var9 = this.field_u.field_g;
           var10 = this.field_u.field_e;
           var11 = param1.field_p;
@@ -1609,7 +1609,7 @@ final class CombatState {
           if (var11 < 0) {
             var11 = 0;
           }
-          if (param1.field_h.a((byte) -78, 7) &&
+          if (param1.field_h.hasRoomModifier((byte) -78, 7) &&
             var9 << 1 <= var11) {
             this.setRaidOutcome(32768, 3);
             stackIn_30_0 = new mo(66, 32768);

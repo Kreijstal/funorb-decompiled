@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class wf extends DualLinkNode {
+abstract class WeightedCacheEntry extends DualLinkNode {
     static String field_v;
     static String field_y;
     static int field_x;
@@ -12,9 +12,9 @@ abstract class wf extends DualLinkNode {
     static String field_B;
     static pp field_w;
 
-    abstract boolean c(byte param0);
+    abstract boolean requiresPromotionOnAccess(byte param0);
 
-    abstract Object d(int param0);
+    abstract Object getValue(int param0);
 
     public static void clearStaticReferences(byte param0) {
         field_w = null;
@@ -26,7 +26,7 @@ abstract class wf extends DualLinkNode {
           field_y = null;
           return;
         }
-        wf.clearStaticReferences((byte) -46);
+        WeightedCacheEntry.clearStaticReferences((byte) -46);
         field_v = null;
         field_B = null;
         field_z = null;
@@ -34,7 +34,7 @@ abstract class wf extends DualLinkNode {
         field_y = null;
     }
 
-    wf(int param0) {
+    WeightedCacheEntry(int param0) {
         this.field_A = param0;
     }
 

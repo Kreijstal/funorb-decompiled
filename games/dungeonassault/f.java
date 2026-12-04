@@ -36,8 +36,8 @@ final class f {
           return -1;
         }
         if (param2 == 1) {
-          if (wk.field_h <= param0 &&
-            param0 < wk.field_h + MouseWheelInput.field_g.field_y &&
+          if (ArchiveLoadQueue.field_h <= param0 &&
+            param0 < ArchiveLoadQueue.field_h + MouseWheelInput.field_g.field_y &&
             param1 >= fo.field_b) {
             if (fo.field_b + MouseWheelInput.field_g.field_v > param1) {
               return 0;
@@ -65,8 +65,8 @@ final class f {
           return -1;
         }
         field_f = (RgbSprite) null;
-        if (wk.field_h <= param0) {
-          if (param0 >= wk.field_h + MouseWheelInput.field_g.field_y) {
+        if (ArchiveLoadQueue.field_h <= param0) {
+          if (param0 >= ArchiveLoadQueue.field_h + MouseWheelInput.field_g.field_y) {
             if (param0 < EditableTextField.field_T) {
               return -1;
             }

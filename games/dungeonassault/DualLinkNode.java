@@ -83,7 +83,7 @@ class DualLinkNode extends IntrusiveNode {
     }
 
     final static void a(int param0) {
-        ModalDialog.field_K = new fm(InteractiveWidget.field_H);
+        ModalDialog.field_K = new TextTemplateVariables(InteractiveWidget.field_H);
         le.field_b = new gn[25][];
         le.field_b[0] = SoundCache.a(-27711, new String[][]{RichTextWidget.field_J, QuickChatPhraseDefinition.field_C});
         le.field_b[1] = SoundCache.a(-27711, new String[][]{rl.field_e, DiskArchiveRequest.field_J});
@@ -95,7 +95,7 @@ class DualLinkNode extends IntrusiveNode {
         le.field_b[6] = SoundCache.a(-27711, new String[][]{rl.field_i, PlayerDungeonProfile.field_d, le.field_c});
         le.field_b[7] = SoundCache.a(-27711, new String[][]{SocketArchiveNetworkClient.field_C, MusicPatchNode.field_F, MouseWheelInput.field_f, field_j});
         le.field_b[8] = SoundCache.a(-27711, new String[][]{ArchiveNetworkClient.field_t, ka.field_d});
-        le.field_b[9] = SoundCache.a(-27711, new String[][]{eh.field_e, PcmOutputWorker.field_f});
+        le.field_b[9] = SoundCache.a(-27711, new String[][]{SpriteAnimation.field_e, PcmOutputWorker.field_f});
         le.field_b[10] = SoundCache.a(-27711, new String[][]{RaiderSelectionWidget.field_O});
         le.field_b[11] = SoundCache.a(-27711, new String[][]{FullscreenFocusCanvas.field_j});
         le.field_b[12] = SoundCache.a(-27711, new String[][]{EditableTextField.field_S});
@@ -104,7 +104,7 @@ class DualLinkNode extends IntrusiveNode {
         le.field_b[15] = SoundCache.a(-27711, new String[][]{ArchiveProvider.field_e});
         le.field_b[16] = SoundCache.a(-27711, new String[][]{AsyncUrlDownload.field_m});
         le.field_b[17] = SoundCache.a(-27711, new String[][]{MidiPcmStream.field_M});
-        le.field_b[18] = SoundCache.a(-27711, new String[][]{qh.field_E, LabeledWidgetContainer.field_O});
+        le.field_b[18] = SoundCache.a(-27711, new String[][]{TriangleMesh.field_E, LabeledWidgetContainer.field_O});
         le.field_b[19] = SoundCache.a(-27711, new String[][]{TextLineMetrics.field_e, uo.field_g});
         le.field_b[20] = SoundCache.a(-27711, new String[][]{DefaultTextWidgetRenderer.field_n, fj.field_a, k.field_a});
         le.field_b[21] = SoundCache.a(-27711, new String[][]{rn.field_g});
@@ -138,7 +138,7 @@ class DualLinkNode extends IntrusiveNode {
         this.field_n = null;
     }
 
-    public static void a(byte param0) {
+    public static void clearDualLinkNodeStatics(byte param0) {
         field_i = null;
         field_t = null;
         field_p = null;
@@ -258,7 +258,7 @@ class DualLinkNode extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         var5 = DungeonAssault.field_K;
         try {
-          if (DungeonLoginDialog.field_v == null) {
+          if (RaidPartySelectionDialog.field_v == null) {
             return null;
           }
           if (param0 == null) {
@@ -268,24 +268,24 @@ class DualLinkNode extends IntrusiveNode {
             return null;
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = jm.a((byte) 59, var6);
+          var2 = jm.normalizeDisplayName((byte) 59, var6);
           if (var2 == null) {
             return null;
           }
-          var3 = (bo) (DungeonLoginDialog.field_v.a((byte) 125, (long)var2.hashCode()));
+          var3 = (bo) (RaidPartySelectionDialog.field_v.a((byte) 125, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_Hb);
-            var4 = jm.a((byte) 59, var7);
+            var4 = jm.normalizeDisplayName((byte) 59, var7);
             if (var4.equals(var2)) {
               stackIn_16_0 = var3;
               return stackIn_16_0;
             }
-            var3 = (bo) (DungeonLoginDialog.field_v.c((byte) 5));
+            var3 = (bo) (RaidPartySelectionDialog.field_v.c((byte) 5));
           }
           if (param1 == -47) {
             return null;
           }
-          DualLinkNode.a((byte) 52);
+          DualLinkNode.clearDualLinkNodeStatics((byte) 52);
           stackIn_21_0 = null;
           return (bo) (stackIn_21_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

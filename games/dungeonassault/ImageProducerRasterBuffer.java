@@ -5,7 +5,7 @@ import java.util.*;
 
 final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.awt.image.ImageProducer, java.awt.image.ImageObserver {
     private java.awt.image.ColorModel field_l;
-    static eh field_j;
+    static SpriteAnimation field_j;
     static PlatformTask field_m;
     static RgbSprite field_k;
     static String field_q;
@@ -54,7 +54,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
           field_m = null;
           return;
         }
-        field_j = (eh) null;
+        field_j = (SpriteAnimation) null;
         field_k = null;
         field_j = null;
         field_i = null;

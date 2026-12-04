@@ -15,7 +15,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     private fb field_kb;
     static QuickChatParameterType field_wb;
     static ScrollableWidgetContainer field_nb;
-    static eh field_ib;
+    static SpriteAnimation field_ib;
     static RgbSprite field_Ab;
     private int field_vb;
     static int[] field_yb;
@@ -65,7 +65,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           }
         }
         if (param0 > -5) {
-          field_ib = (eh) null;
+          field_ib = (SpriteAnimation) null;
         }
     }
 

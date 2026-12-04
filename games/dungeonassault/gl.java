@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gl extends ok {
+final class gl extends WidgetTreeNode {
     static String field_Jb;
     static wh field_Ib;
     static FullscreenNoticeType field_Gb;
@@ -59,7 +59,7 @@ final class gl extends ok {
     }
 
     private gl() throws Throwable {
-        super(0L, (ok) null);
+        super(0L, (WidgetTreeNode) null);
         throw new Error();
     }
 

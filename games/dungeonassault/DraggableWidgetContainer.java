@@ -84,7 +84,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             ((InteractiveWidget) (this.field_D)).field_B) &&
             this.field_y == 1) {
             var5_int = -param0 + (-this.field_K + RaiderSelectionWidget.field_S);
-            var6 = -param1 - this.field_O + eh.field_h;
+            var6 = -param1 - this.field_O + SpriteAnimation.field_h;
             if ((this.field_q != var5_int ||
               var6 != this.field_v)) {
               this.field_q = var5_int;

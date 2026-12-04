@@ -54,20 +54,20 @@ final class NodeHashTableIterator implements Iterator {
           if (param0 != -36) {
             return;
           }
-          ac.field_s = 0;
+          DungeonRoomType.field_s = 0;
           for (var1_int = 0; var1_int < 8; var1_int++) {
             if (SocketConnector.field_i[var1_int] != null &&
               SocketConnector.field_i[var1_int] != gm.field_d.field_a[var1_int]) {
               if (gm.field_d.field_a[var1_int] != null &&
                 gm.field_d.field_a[var1_int].field_c == SocketConnector.field_i[var1_int].field_c) {
-                ac.field_s = ac.field_s + FrameTimer.a(-1704798751, SocketConnector.field_i[var1_int].field_n);
+                DungeonRoomType.field_s = DungeonRoomType.field_s + FrameTimer.a(-1704798751, SocketConnector.field_i[var1_int].field_n);
               } else {
-                ac.field_s = ac.field_s + ib.a(SocketConnector.field_i[var1_int].field_n, 918);
+                DungeonRoomType.field_s = DungeonRoomType.field_s + ib.getAdjustedRaiderRecruitmentCost(SocketConnector.field_i[var1_int].field_n, 918);
               }
             }
           }
           stackIn_16_0 = sn.field_b;
-          stackIn_17_1 = !(gm.field_d.field_s < ac.field_s);
+          stackIn_17_1 = !(gm.field_d.field_s < DungeonRoomType.field_s);
           stackIn_16_0.field_w = stackIn_17_1;
           PlayerDungeonProfile.refreshRaiderStatusIndicators(true);
           return;

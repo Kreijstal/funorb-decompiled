@@ -15,7 +15,7 @@ final class ic extends mc {
         if (param1 != -31425) {
           return;
         }
-        if (0 >= pb.field_G) {
+        if (0 >= StrongCacheEntry.field_G) {
           if (ScrollableWidgetContainer.c(true)) {
             var2 = 0;
             if (il.field_c == null &&
@@ -45,7 +45,7 @@ final class ic extends mc {
           }
         } else {
           RegistrationAgreementPane.field_R = il.field_c.enterFullscreen(92);
-          DisplayNameSelectionPanel.a(2, (byte) 4);
+          DisplayNameSelectionPanel.notifyBrowserOfResize(2, (byte) 4);
           if (RegistrationAgreementPane.field_R == null) {
             var2Lifetime1 = 3;
           } else {
@@ -77,7 +77,7 @@ final class ic extends mc {
         if (param1 != 27029) {
           return;
         }
-        ac var3 = gh.field_i[param0];
+        DungeonRoomType var3 = gh.field_i[param0];
         if (var3 == null) {
           return;
         }

@@ -5,15 +5,15 @@ final class ea {
     static String field_a;
     static String field_b;
 
-    final static lh b(int param0) {
+    final static ClientWidgetTheme b(int param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (jm.field_h != null) {
           var1 = -32 / ((param0 - 70) / 46);
           return jm.field_h;
         }
-        jm.field_h = new lh();
-        jm.field_h.a(-2, MusicPatchNode.field_C);
+        jm.field_h = new ClientWidgetTheme();
+        jm.field_h.initializeDefaultWidgetTheme(-2, MusicPatchNode.field_C);
         jm.field_h.field_e = 6;
         jm.field_h.field_i = 14;
         jm.field_h.field_k = 7697781;
@@ -66,7 +66,7 @@ final class ea {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 != 0) {
           ea.a((byte) 19);
           field_b = null;

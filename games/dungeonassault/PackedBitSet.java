@@ -90,7 +90,7 @@ final class PackedBitSet {
           if (param0.length() == 0) {
             return true;
           }
-          if (DisplayNameSelectionPanel.a(param0, param1, 16777215)) {
+          if (DisplayNameSelectionPanel.containsNameOrReverse(param0, param1, 16777215)) {
             return false;
           }
           if (gl.a(param0, param2 ^ -83, param1)) {
@@ -127,10 +127,10 @@ final class PackedBitSet {
         PasswordValidator.field_r = param1;
         if (param0 >= -41) {
           field_e = (String) null;
-          bl.field_p = param2;
+          ArchiveLoadStep.field_p = param2;
           return;
         }
-        bl.field_p = param2;
+        ArchiveLoadStep.field_p = param2;
     }
 
     PackedBitSet(int param0) {

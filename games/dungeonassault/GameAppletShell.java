@@ -238,7 +238,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 WeightedLruCache.recordMaximumHeapMegabytes(116);
                 this.d((byte) 114);
-                k.field_h = ViewportSizingController.createAwtRasterBuffer(-1, (java.awt.Component) ((Object) AwtRasterBuffer.field_h), up.field_d, WeightedLruCache.field_d);
+                k.field_h = ViewportSizingController.createAwtRasterBuffer(-1, (java.awt.Component) ((Object) AwtRasterBuffer.field_h), DualLinkDeque.field_d, WeightedLruCache.field_d);
                 this.initializeGame((byte) -80);
                 DungeonSoundEffectPlayback.field_o = LoginRequestType.createFrameTimer((byte) 108);
                 do {
@@ -456,7 +456,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           AwtRasterBuffer.field_h = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) AwtRasterBuffer.field_h));
-          AwtRasterBuffer.field_h.setSize(up.field_d, WeightedLruCache.field_d);
+          AwtRasterBuffer.field_h.setSize(DualLinkDeque.field_d, WeightedLruCache.field_d);
           AwtRasterBuffer.field_h.setVisible(true);
           if (QuickChatParameterType.field_d == var2) {
             var3 = QuickChatParameterType.field_d.getInsets();
@@ -472,7 +472,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           DungeonWidget.field_o = true;
           rn.field_b = true;
           im.field_d = true;
-          ve.field_a = false;
+          FixedPointVector3.field_a = false;
           if (param0 < 111) {
             return;
           }
@@ -526,7 +526,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   return;
                 }
               }
-              ve.field_a = true;
+              FixedPointVector3.field_a = true;
             }
             return;
           }
@@ -668,7 +668,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (fieldTemp$1 > 50) {
             im.field_d = true;
             sb.field_b = sb.field_b - 50;
-            AwtRasterBuffer.field_h.setSize(up.field_d, WeightedLruCache.field_d);
+            AwtRasterBuffer.field_h.setSize(DualLinkDeque.field_d, WeightedLruCache.field_d);
             AwtRasterBuffer.field_h.setVisible(true);
             if (null != QuickChatParameterType.field_d &&
               null == DefaultTextWidgetRenderer.field_k) {
@@ -831,7 +831,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               WeightedLruCache.field_d = param3;
               sl.field_d = param3;
               rb.field_L = 0;
-              up.field_d = param4;
+              DualLinkDeque.field_d = param4;
               OverheadDungeonViewport.field_h = param4;
               CipherPacketBuffer.field_s = param6;
               RememberedLoginMethod.field_c = this;

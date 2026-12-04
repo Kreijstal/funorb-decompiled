@@ -13,7 +13,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
     private pp field_s;
     private AnimatedTooltipDisplay field_w;
     private RgbSprite field_q;
-    private eh field_y;
+    private SpriteAnimation field_y;
     static boolean field_u;
     private int field_x;
     private int field_C;
@@ -117,7 +117,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           var4Lifetime10 = -49 % ((param0 - 41) / 63);
           return;
         }
-        this.field_w.a((byte) -108);
+        this.field_w.drawTooltipTransition((byte) -108);
         if (this.field_t == 5) {
           if (null == this.field_v) {
             var4Lifetime1 = -49 % ((param0 - 41) / 63);
@@ -330,9 +330,9 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         }
         this.field_n = null;
         this.field_s.detachWidget((byte) 30);
-        this.field_s = ValidationStatusWidget.a(this.field_k + (-jm.field_i.field_y + this.field_a >> 1), -jm.field_i.field_v + this.field_i + this.field_j, IntrusiveNode.field_c, jm.field_i, -124, tf.field_g);
+        this.field_s = ValidationStatusWidget.a(this.field_k + (-jm.field_i.field_y + this.field_a >> 1), -jm.field_i.field_v + this.field_i + this.field_j, IntrusiveNode.field_c, jm.field_i, -124, TexturedTitleSprite.field_g);
         this.field_f.addFirst(this.field_s, false);
-        this.field_y.a((byte) -19);
+        this.field_y.clearAnimationFrameCaches((byte) -19);
         System.gc();
         this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, bo.field_Lb, -10872);
         this.field_A = 0;
@@ -342,7 +342,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         }
     }
 
-    public static void f(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         if (param0 >= -79) {
           pm var2 = (pm) null;
           RaidSetupAndResultsDialog.a((pm) null, 81, -61);
@@ -446,23 +446,23 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
     }
 
     final void disposeDialogWidgets(int param0) {
-        eh var4 = null;
+        SpriteAnimation var4 = null;
         int var5 = DungeonAssault.field_K;
         super.disposeDialogWidgets(-125);
-        eh[] var6 = AccountRegistrationPanel.field_M;
-        eh[] var2 = var6;
+        SpriteAnimation[] var6 = AccountRegistrationPanel.field_M;
+        SpriteAnimation[] var2 = var6;
         int var3 = 0;
         if (param0 >= -115) {
           return;
         }
         while (var6.length > var3) {
           var4 = var6[var3];
-          var4.a((byte) -19);
+          var4.clearAnimationFrameCaches((byte) -19);
           var3++;
         }
-        bo.field_Lb.a((byte) -19);
-        FindDragonDialog.field_v.a((byte) -19);
-        ImageProducerRasterBuffer.field_j.a((byte) -19);
+        bo.field_Lb.clearAnimationFrameCaches((byte) -19);
+        FindDragonDialog.field_v.clearAnimationFrameCaches((byte) -19);
+        ImageProducerRasterBuffer.field_j.clearAnimationFrameCaches((byte) -19);
     }
 
     RaidSetupAndResultsDialog(DungeonRaidScreen param0) {
@@ -517,17 +517,17 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
 
     private final void d(byte param0) {
         this.field_s.detachWidget((byte) 30);
-        this.field_s = ValidationStatusWidget.a((this.field_a - jm.field_i.field_y >> 1) + this.field_k, -jm.field_i.field_v + (this.field_i + this.field_j), IntrusiveNode.field_c, jm.field_i, -64, tf.field_g);
+        this.field_s = ValidationStatusWidget.a((this.field_a - jm.field_i.field_y >> 1) + this.field_k, -jm.field_i.field_v + (this.field_i + this.field_j), IntrusiveNode.field_c, jm.field_i, -64, TexturedTitleSprite.field_g);
         if (param0 > -86) {
           this.buildDialogBackground((byte) -86);
           this.field_f.addFirst(this.field_s, false);
-          bo.field_Lb.a((byte) -19);
+          bo.field_Lb.clearAnimationFrameCaches((byte) -19);
           this.field_t = 3;
           this.field_s.field_w = true;
           return;
         }
         this.field_f.addFirst(this.field_s, false);
-        bo.field_Lb.a((byte) -19);
+        bo.field_Lb.clearAnimationFrameCaches((byte) -19);
         this.field_t = 3;
         this.field_s.field_w = true;
     }
@@ -536,15 +536,15 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         RgbSprite var5 = null;
         try {
           if (this.field_w == null) {
-            this.field_w = new AnimatedTooltipDisplay(60 + this.field_k, (la.field_b.field_H >> 1) - 120 + (this.field_i + this.field_j), this.field_a - 120, 80);
+            this.field_w = new AnimatedTooltipDisplay(60 + this.field_k, (ChatMessage.field_b.field_H >> 1) - 120 + (this.field_i + this.field_j), this.field_a - 120, 80);
             this.field_w.field_k = 0;
             var5 = new RgbSprite(this.field_a - 120, 80);
             NormalMappedRenderTargetStack.pushColorRenderTarget(var5);
-            this.drawRaidTreasureAndRiskSummary(-60, -(la.field_b.field_H >> 1) + 40, this.field_a, (byte) 4, 120);
+            this.drawRaidTreasureAndRiskSummary(-60, -(ChatMessage.field_b.field_H >> 1) + 40, this.field_a, (byte) 4, 120);
             NormalMappedRenderTargetStack.restoreRenderTarget();
-            this.field_w.a(1929, true, var5);
+            this.field_w.displayCenteredTooltipSprite(1929, true, var5);
           }
-          this.field_w.a(param0, (String) null, (byte) 91, param2, param1);
+          this.field_w.displayFormattedTooltipText(param0, (String) null, (byte) 91, param2, param1);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "ro.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -607,7 +607,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
                 if (0 != (7 & -18 + this.field_A)) {
                   if (this.field_x != -1 &&
                     this.field_A >= this.field_x) {
-                    this.field_y.a((byte) -19);
+                    this.field_y.clearAnimationFrameCaches((byte) -19);
                     System.gc();
                     this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, bo.field_Lb, -10872);
                     this.field_t = 2;
@@ -618,7 +618,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
                     System.gc();
                     this.field_p.announceStolenTreasure((byte) -121);
                     this.showRaidResultMessage(true, 16744448, StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(this.getAnimatedStolenGold(-90))}, ProgressDialog.field_qb, 30496));
-                    this.setRaidResultBanner(ac.field_h, 16744448, -84);
+                    this.setRaidResultBanner(DungeonRoomType.field_h, 16744448, -84);
                     this.d((byte) -94);
                   }
                   return;
@@ -627,7 +627,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
               }
               if (this.field_x != -1 &&
                 this.field_A >= this.field_x) {
-                this.field_y.a((byte) -19);
+                this.field_y.clearAnimationFrameCaches((byte) -19);
                 System.gc();
                 this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, bo.field_Lb, -10872);
                 this.field_t = 2;
@@ -640,7 +640,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
               System.gc();
               this.field_p.announceStolenTreasure((byte) -121);
               this.showRaidResultMessage(true, 16744448, StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(this.getAnimatedStolenGold(-90))}, ProgressDialog.field_qb, 30496));
-              this.setRaidResultBanner(ac.field_h, 16744448, -84);
+              this.setRaidResultBanner(DungeonRoomType.field_h, 16744448, -84);
               this.d((byte) -94);
               return;
             }
@@ -714,7 +714,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             }
             if (this.field_x != -1 &&
               this.field_A >= this.field_x) {
-              this.field_y.a((byte) -19);
+              this.field_y.clearAnimationFrameCaches((byte) -19);
               System.gc();
               this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, bo.field_Lb, -10872);
               this.field_t = 2;
@@ -727,7 +727,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             System.gc();
             this.field_p.announceStolenTreasure((byte) -121);
             this.showRaidResultMessage(true, 16744448, StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(this.getAnimatedStolenGold(-90))}, ProgressDialog.field_qb, 30496));
-            this.setRaidResultBanner(ac.field_h, 16744448, -84);
+            this.setRaidResultBanner(DungeonRoomType.field_h, 16744448, -84);
             this.d((byte) -94);
             return;
           }
@@ -823,13 +823,13 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         var14 = DungeonAssault.field_K;
         var6 = this.field_D;
         if (this.field_t == 5) {
-          DungeonOverviewScreen.field_v.drawParagraph(StandardContentDialog.substituteIndexedPlaceholders(new String[]{gh.a(this.field_p.field_Y.field_l, (byte) -120)}, PackedBitSet.field_e, 30496), 30 + param0, param1 - 20, param2 - 60, 40, 16777215, -1, 1, 1, la.field_b.field_H);
+          DungeonOverviewScreen.field_v.drawParagraph(StandardContentDialog.substituteIndexedPlaceholders(new String[]{gh.a(this.field_p.field_Y.field_l, (byte) -120)}, PackedBitSet.field_e, 30496), 30 + param0, param1 - 20, param2 - 60, 40, 16777215, -1, 1, 1, ChatMessage.field_b.field_H);
         } else {
           if (this.field_t != 0) {
             if (this.field_t != 4) {
               var7 = (param2 * 5 >> 3) + param0;
               var8 = param1 + 10;
-              DungeonOverviewScreen.field_v.drawRightAligned(eh.field_a, var7, var8, 16777215, -1);
+              DungeonOverviewScreen.field_v.drawRightAligned(SpriteAnimation.field_a, var7, var8, 16777215, -1);
               DungeonOverviewScreen.field_v.drawString(Integer.toString(this.getAnimatedStolenGold(param3 - 60)), var7, var8, 16777215, -1);
             }
           } else {
@@ -875,7 +875,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
     final static void a(pm param0, int param1, int param2) {
         CipherPacketBuffer var3 = null;
         try {
-          var3 = ac.field_B;
+          var3 = DungeonRoomType.field_B;
           int var4 = -85 % ((-8 - param2) / 52);
           var3.writeCipheredByte((byte) -126, param1);
           var3.writeByte(6, param0.field_j);

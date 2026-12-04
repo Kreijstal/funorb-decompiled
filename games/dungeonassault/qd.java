@@ -34,7 +34,7 @@ final class qd {
         return uo.a(param0, param4, param1, param2, 27847, false);
     }
 
-    public static void a(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         if (!param0) {
           qd.a(-11, -87, -69);
         }

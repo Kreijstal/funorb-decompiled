@@ -141,7 +141,7 @@ final class ui {
                 }
               }
               if (var21 != null &&
-                eh.a(true, var21)) {
+                SpriteAnimation.matchesLocalDisplayName(true, var21)) {
                 var8[1][var13] = CrossfadingMidiPcmStream.field_u;
                 var9[1][var13] = null;
                 var34[1][var13] = var22;

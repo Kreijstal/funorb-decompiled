@@ -8,7 +8,7 @@ final class k {
     static cf field_f;
     k field_d;
     String field_g;
-    static eh field_c;
+    static SpriteAnimation field_c;
     String field_i;
     static String field_b;
     static AwtRasterBuffer field_h;

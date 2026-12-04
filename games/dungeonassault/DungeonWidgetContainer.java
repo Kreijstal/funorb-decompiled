@@ -102,7 +102,7 @@ class DungeonWidgetContainer extends DungeonWidget {
         super.detachWidget(param0);
     }
 
-    void a(DungeonWidget param0, byte param1) {
+    void addChildWidget(DungeonWidget param0, byte param1) {
         int var3_int = 0;
         int var4 = 0;
         try {

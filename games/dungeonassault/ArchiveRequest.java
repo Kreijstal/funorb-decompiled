@@ -103,7 +103,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           ic.a(36, 27029, "glass");
           k.field_c = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "laugh", "skull", -1998);
           ContentTransitionDialog.field_ib = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "tumble", "dice", -1998);
-          AccountRegistrationPanel.field_M = new eh[4];
+          AccountRegistrationPanel.field_M = new SpriteAnimation[4];
           for (var2 = 0; var2 < 4; var2++) {
             AccountRegistrationPanel.field_M[var2] = SocketArchiveNetworkClient.a(ImageProducerRasterBuffer.field_p, "idle" + (1 + var2), "dragon", -1998);
           }
@@ -126,7 +126,7 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     abstract int getProgressPercent(byte param0);
 
-    public static void d(int param0) {
+    public static void clearArchiveRequestStatics(int param0) {
         field_y = null;
         if (param0 < 17) {
           ArchiveRequest.a(-90, 6, (byte) -38);

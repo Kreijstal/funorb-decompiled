@@ -75,12 +75,12 @@ final class AnimatedTooltipDisplay {
     private final void a(int param0) {
         if (param0 != 384) {
           RgbSprite var3 = (RgbSprite) null;
-          this.a(33, false, (RgbSprite) null);
+          this.displayCenteredTooltipSprite(33, false, (RgbSprite) null);
         }
         this.showTooltipSprite(this.field_g, this.field_d, true, -89, this.field_q);
     }
 
-    final void a(byte param0) {
+    final void drawTooltipTransition(byte param0) {
         int var2;
         int var3;
         int var4;
@@ -90,26 +90,26 @@ final class AnimatedTooltipDisplay {
         var2 = (-this.field_u.field_y + this.field_b >> 1) + this.field_m;
         var3 = this.field_j + this.field_l;
         if (0 == this.field_o) {
-          this.a(var2, var3, this.field_u, (byte) -66);
+          this.drawTooltipWithFadedEdges(var2, var3, this.field_u, (byte) -66);
         } else {
           if (this.field_o <= 256) {
             if (this.field_o <= 128) {
-              this.a(var3, (byte) -28, var2, this.field_o << 1, this.field_r);
-              this.a(var3, (byte) 105, var2, 128 - this.field_o << 1, this.field_u);
+              this.blendTransitionTooltipSprite(var3, (byte) -28, var2, this.field_o << 1, this.field_r);
+              this.blendTransitionTooltipSprite(var3, (byte) 105, var2, 128 - this.field_o << 1, this.field_u);
             } else {
               if (this.field_c != null) {
                 var4 = this.field_m + (this.field_b - this.field_c.field_y >> 1);
                 var5 = this.field_i + this.field_j;
-                this.a(var5, (byte) 62, var4, this.field_o - 128 << 1, this.field_a);
+                this.blendTransitionTooltipSprite(var5, (byte) 62, var4, this.field_o - 128 << 1, this.field_a);
               }
-              this.a(var3, (byte) 107, var2, -this.field_o + 256 << 1, this.field_r);
+              this.blendTransitionTooltipSprite(var3, (byte) 107, var2, -this.field_o + 256 << 1, this.field_r);
             }
           } else {
             if (null != this.field_c) {
               var4 = this.field_m + (this.field_b - this.field_c.field_y >> 1);
               var5 = this.field_i + this.field_j;
-              this.a(var5, (byte) 80, var4, -256 + this.field_o << 1, this.field_c);
-              this.a(var5, (byte) -35, var4, -this.field_o + 384 << 1, this.field_a);
+              this.blendTransitionTooltipSprite(var5, (byte) 80, var4, -256 + this.field_o << 1, this.field_c);
+              this.blendTransitionTooltipSprite(var5, (byte) -35, var4, -this.field_o + 384 << 1, this.field_a);
             }
           }
         }
@@ -118,7 +118,7 @@ final class AnimatedTooltipDisplay {
         }
     }
 
-    private final void a(int param0, byte param1, int param2, int param3, RgbSprite param4) {
+    private final void blendTransitionTooltipSprite(int param0, byte param1, int param2, int param3, RgbSprite param4) {
         int[] var13 = null;
         int[] var11 = null;
         int[] var10 = null;
@@ -149,7 +149,7 @@ final class AnimatedTooltipDisplay {
         }
     }
 
-    private final void a(int param0, int param1, RgbSprite param2, byte param3) {
+    private final void drawTooltipWithFadedEdges(int param0, int param1, RgbSprite param2, byte param3) {
         int[] var12 = null;
         int[] var10 = null;
         int[] var9 = null;
@@ -180,7 +180,7 @@ final class AnimatedTooltipDisplay {
         }
     }
 
-    final void a(int param0, boolean param1, RgbSprite param2) {
+    final void displayCenteredTooltipSprite(int param0, boolean param1, RgbSprite param2) {
         try {
           this.showTooltipSprite(param2, 0, param1, 118, this.field_y - param2.field_v >> 1);
           if (param0 != 1929) {
@@ -191,7 +191,7 @@ final class AnimatedTooltipDisplay {
         }
     }
 
-    final void a(boolean param0, String param1, byte param2, String param3, int param4) {
+    final void displayFormattedTooltipText(boolean param0, String param1, byte param2, String param3, int param4) {
         int var13 = 0;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
@@ -214,30 +214,30 @@ final class AnimatedTooltipDisplay {
         try {
           NormalMappedRenderTargetStack.saveRenderTarget();
           var6_int = -40 + this.field_b;
-          var7 = jn.a(param3, new int[]{var6_int}, -121, la.field_b);
+          var7 = jn.a(param3, new int[]{var6_int}, -121, ChatMessage.field_b);
           var8 = var7.length;
-          var9 = la.field_b.field_E + var8 * la.field_b.field_H;
+          var9 = ChatMessage.field_b.field_E + var8 * ChatMessage.field_b.field_H;
           if (param1 != null) {
-            var9 = var9 + 2 * la.field_b.field_H;
+            var9 = var9 + 2 * ChatMessage.field_b.field_H;
           }
-          var10 = la.field_b.field_H;
+          var10 = ChatMessage.field_b.field_H;
           var11 = new RgbSprite(var6_int, var9);
           var11.bindAsRenderTarget();
           if (param1 != null) {
             DungeonOverviewScreen.field_v.drawCentred(param1, var6_int >> 1, var10, param4, -1);
-            var10 = var10 + 2 * la.field_b.field_H;
+            var10 = var10 + 2 * ChatMessage.field_b.field_H;
           }
           var12 = var7;
           for (var13 = 0; var13 < var12.length; var13++) {
             var14 = var12[var13];
-            la.field_b.drawCentred(var14, var6_int >> 1, var10, param4, -1);
-            var10 = var10 + la.field_b.field_H;
+            ChatMessage.field_b.drawCentred(var14, var6_int >> 1, var10, param4, -1);
+            var10 = var10 + ChatMessage.field_b.field_H;
           }
           NormalMappedRenderTargetStack.restoreRenderTarget();
-          this.a(1929, param0, var11);
+          this.displayCenteredTooltipSprite(1929, param0, var11);
           if (param2 != 91) {
             var16 = (int[]) null;
-            AnimatedTooltipDisplay.a((byte) -10, -54, -25, -114, (int[]) null);
+            AnimatedTooltipDisplay.blendHalfOpacitySpan((byte) -10, -54, -25, -114, (int[]) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -298,7 +298,7 @@ final class AnimatedTooltipDisplay {
         }
     }
 
-    final static void a(byte param0, int param1, int param2, int param3, int[] param4) {
+    final static void blendHalfOpacitySpan(byte param0, int param1, int param2, int param3, int[] param4) {
         int[] var5 = null;
         int var6 = 0;
         int var7 = 0;
@@ -317,7 +317,7 @@ final class AnimatedTooltipDisplay {
             if (param1 < 0) {
               if (param0 != 45) {
                 var9 = (int[]) null;
-                AnimatedTooltipDisplay.a((byte) 65, 42, 56, 44, (int[]) null);
+                AnimatedTooltipDisplay.blendHalfOpacitySpan((byte) 65, 42, 56, 44, (int[]) null);
               }
               return;
             }

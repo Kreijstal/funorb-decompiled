@@ -112,7 +112,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
         super.drawDialog(-81);
         int var2 = 78 / ((41 - param0) / 63);
         int var3 = 60 + this.field_j;
-        la.field_b.drawParagraph(this.field_m, 40 + this.field_k, var3, -80 + this.field_a, -16 + this.field_i + (this.field_j - var3 - (jm.field_i.field_v >> 1)), 16777215, -1, 1, 1, la.field_b.field_H);
+        ChatMessage.field_b.drawParagraph(this.field_m, 40 + this.field_k, var3, -80 + this.field_a, -16 + this.field_i + (this.field_j - var3 - (jm.field_i.field_v >> 1)), 16777215, -1, 1, 1, ChatMessage.field_b.field_H);
     }
 
     final void buildDialogBackground(byte param0) {
@@ -202,7 +202,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
           this.field_p = param0;
           this.field_u = param4;
           this.field_m = param1;
-          var6_int = 78 + (jm.field_i.field_v + oj.a(this.field_m, -1, new int[]{300}, la.field_b) * la.field_b.field_H);
+          var6_int = 78 + (jm.field_i.field_v + oj.a(this.field_m, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H);
           this.centerDialogInGameArea(450, 0, var6_int);
           this.field_d = false;
           this.field_n = ValidationStatusWidget.a(-jm.field_i.field_y + (-10 + (this.field_a >> 1)) + this.field_k, this.field_i + (this.field_j - 16) - (jm.field_i.field_v >> 1), IntrusiveNode.field_c, jm.field_i, -67, param2);

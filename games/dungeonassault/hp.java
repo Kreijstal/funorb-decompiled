@@ -8,7 +8,7 @@ final class hp {
     static cf[] field_c;
 
     final static void a(int param0, byte param1) {
-        CipherPacketBuffer var2 = ac.field_B;
+        CipherPacketBuffer var2 = DungeonRoomType.field_B;
         var2.writeCipheredByte((byte) -88, param0);
         if (param1 > 66) {
           var2.writeByte(6, 1);

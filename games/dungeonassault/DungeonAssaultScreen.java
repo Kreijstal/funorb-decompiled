@@ -464,7 +464,7 @@ abstract class DungeonAssaultScreen {
         DungeonAssaultScreen.applyPixelLighting(param0.field_a.field_B, FullscreenStatusDialog.field_ib, 0, 0, 0, var19Lifetime1 - 1);
     }
 
-    final static void drawRoomDefinitionStatBars(int param0, int param1, ac param2) {
+    final static void drawRoomDefinitionStatBars(int param0, int param1, DungeonRoomType param2) {
         if (param2 != null) {
           DungeonAssaultScreen.drawRightwardStatBarStack(param0, param1, field_o, field_g, new int[]{param2.field_A, param2.field_k, param2.field_y, param2.field_r});
         } else {
@@ -559,7 +559,7 @@ abstract class DungeonAssaultScreen {
         AnimatedTooltipDisplay var5;
         if (RaiderSelectionWidget.field_S != -1) {
           field_f = RaiderSelectionWidget.field_S << 16;
-          field_l = eh.field_h << 16;
+          field_l = SpriteAnimation.field_h << 16;
         }
         var2 = field_f - field_n;
         var3 = field_l - field_c;
@@ -785,7 +785,7 @@ abstract class DungeonAssaultScreen {
           param3 = param4;
         }
         int var8 = 1 + param3 * (param2 - 1) / param4;
-        jm.a(4, param0 + 26, param2, -104, param1 + 6);
+        jm.drawStatBarFrame(4, param0 + 26, param2, -104, param1 + 6);
         int var9 = param6 & 16711935;
         int var10 = param6 & 65280;
         int var11 = param7 & 16711935;
@@ -816,7 +816,7 @@ abstract class DungeonAssaultScreen {
           param3 = param4;
         }
         int var8 = 1 + param3 * (param2 - 1) / param4;
-        jm.a(4, param0 - 26 - param2, param2, -75, param1 + 6);
+        jm.drawStatBarFrame(4, param0 - 26 - param2, param2, -75, param1 + 6);
         int var9 = param6 & 16711935;
         int var10 = param6 & 65280;
         int var11 = param7 & 16711935;

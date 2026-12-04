@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fl extends IntrusiveNode {
+final class ScaledAnimationFrameCache extends IntrusiveNode {
     int field_q;
     static int field_l;
     static RgbSprite field_j;
@@ -43,7 +43,7 @@ final class fl extends IntrusiveNode {
         if (param1 >= 117) {
           return;
         }
-        fl.a((byte) -71, -27);
+        ScaledAnimationFrameCache.a((byte) -71, -27);
     }
 
     final static void a(byte param0, int param1) {
@@ -117,7 +117,7 @@ final class fl extends IntrusiveNode {
         }
     }
 
-    fl(int param0, int param1, int param2) {
+    ScaledAnimationFrameCache(int param0, int param1, int param2) {
         this.field_k = new il[param2];
         this.field_p = param1;
         this.field_q = param0;

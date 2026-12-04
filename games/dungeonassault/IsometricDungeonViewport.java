@@ -356,7 +356,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         int var10 = 0;
         var10 = DungeonAssault.field_K;
         try {
-          var7 = fm.b(param1 - 29348, param3);
+          var7 = TextTemplateVariables.getDungeonEntitySprite(param1 - 29348, param3);
           if (null == var7) {
             return;
           }
@@ -1083,7 +1083,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
             }
             if (~param2 == ~this.field_h.field_B &&
               gh.field_i[var5_int].field_g != 2) {
-              var7_refLifetime1 = fm.b(-29092, this.field_h.field_u.field_c);
+              var7_refLifetime1 = TextTemplateVariables.getDungeonEntitySprite(-29092, this.field_h.field_u.field_c);
               if (null != var7_refLifetime1) {
                 var7_refLifetime1.drawWithOpacity((64 - var7_refLifetime1.field_y >> 1) + param0, -var7_refLifetime1.field_v + param1 + 45, 80);
               }

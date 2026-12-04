@@ -161,7 +161,7 @@ final class PlayerDungeonProfile {
               var5Lifetime1 != 24 &&
               var5Lifetime1 != 42 &&
               var5Lifetime1 != 48) {
-              this.field_L[var5Lifetime1] = DisplayNameSelectionPanel.a(param0, (byte) -36);
+              this.field_L[var5Lifetime1] = DisplayNameSelectionPanel.readDungeonRoomDefinition(param0, (byte) -36);
             }
           }
           this.field_a = new Raider[8];

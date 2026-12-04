@@ -12,27 +12,27 @@ final class WeightedLruCache {
     static int field_d;
 
     final Object getCachedValue(int param0, long param1) {
-        pb var6 = null;
-        wf var7 = (wf) (this.field_h.get(1, param1));
-        pb var6Lifetime1;
+        StrongCacheEntry var6 = null;
+        WeightedCacheEntry var7 = (WeightedCacheEntry) (this.field_h.get(1, param1));
+        StrongCacheEntry var6Lifetime1;
         if (var7 == null) {
           return null;
         }
         if (param0 > -2) {
           return (Object) null;
         }
-        Object var5 = var7.d(22698);
+        Object var5 = var7.getValue(22698);
         if (var5 == null) {
           var7.unlink(false);
           var7.unlinkSecondary((byte) -2);
           this.field_e = this.field_e + var7.field_A;
           return null;
         }
-        if (var7.c((byte) 21)) {
-          var6 = new pb(var5, var7.field_A);
+        if (var7.requiresPromotionOnAccess((byte) 21)) {
+          var6 = new StrongCacheEntry(var5, var7.field_A);
           this.field_h.put(var7.key, (byte) -128, var6);
           this.field_c.addLast(var6, false);
-          ((wf) ((Object) var6)).field_o = 0L;
+          ((WeightedCacheEntry) ((Object) var6)).field_o = 0L;
           var7.unlink(false);
           var7.unlinkSecondary((byte) -2);
           return var5;
@@ -42,10 +42,10 @@ final class WeightedLruCache {
         if (DungeonAssault.field_K == 0) {
           return var5;
         }
-        var6Lifetime1 = new pb(var5, var7.field_A);
+        var6Lifetime1 = new StrongCacheEntry(var5, var7.field_A);
         this.field_h.put(var7.key, (byte) -128, var6Lifetime1);
         this.field_c.addLast(var6Lifetime1, false);
-        ((wf) ((Object) var6Lifetime1)).field_o = 0L;
+        ((WeightedCacheEntry) ((Object) var6Lifetime1)).field_o = 0L;
         var7.unlink(false);
         var7.unlinkSecondary((byte) -2);
         return var5;
@@ -91,19 +91,19 @@ final class WeightedLruCache {
     }
 
     private final void removeCachedValue(long param0, byte param1) {
-        wf var4 = null;
-        wf var4Lifetime1;
+        WeightedCacheEntry var4 = null;
+        WeightedCacheEntry var4Lifetime1;
         if (param1 == -110) {
-          var4 = (wf) (this.field_h.get(1, param0));
+          var4 = (WeightedCacheEntry) (this.field_h.get(1, param0));
           this.removeCacheEntry(var4, (byte) 85);
           return;
         }
         this.field_h = (IterableNodeHashTable) null;
-        var4Lifetime1 = (wf) (this.field_h.get(1, param0));
+        var4Lifetime1 = (WeightedCacheEntry) (this.field_h.get(1, param0));
         this.removeCacheEntry(var4Lifetime1, (byte) 85);
     }
 
-    private final void removeCacheEntry(wf param0, byte param1) {
+    private final void removeCacheEntry(WeightedCacheEntry param0, byte param1) {
         try {
           if (param0 != null) {
             param0.unlink(false);
@@ -315,7 +315,7 @@ final class WeightedLruCache {
             var5 = (IntrusiveDeque) null;
             WeightedLruCache.processWidgetPointerInput((IntrusiveDeque) null, true);
           }
-          var6 = to.a(RaiderSelectionWidget.field_S, eh.field_h, param0, 0);
+          var6 = to.a(RaiderSelectionWidget.field_S, SpriteAnimation.field_h, param0, 0);
           var2 = var6;
           if (ProgressDialog.field_ob != var6) {
             if (null != ProgressDialog.field_ob) {
@@ -329,10 +329,10 @@ final class WeightedLruCache {
           boolean decompiledFrameRemainder0 = true;
           boolean decompiledSharedTail0 = (no.field_d == 1);
           if (!decompiledSharedTail0) {
-            if (la.field_g == 1) {
+            if (ChatMessage.field_g == 1) {
               SocketConnector.field_h = SocketConnector.field_h + 1;
               if (DungeonWidgetContainer.field_M == null) {
-                var3 = (rn.field_a - eh.field_h) * (rn.field_a - eh.field_h) + (-RaiderSelectionWidget.field_S + kp.field_c) * (-RaiderSelectionWidget.field_S + kp.field_c);
+                var3 = (rn.field_a - SpriteAnimation.field_h) * (rn.field_a - SpriteAnimation.field_h) + (-RaiderSelectionWidget.field_S + kp.field_c) * (-RaiderSelectionWidget.field_S + kp.field_c);
                 if (var3 > 5 &&
                   5 < SocketConnector.field_h) {
                   DungeonWidgetContainer.field_M = pa.field_c;
@@ -340,7 +340,7 @@ final class WeightedLruCache {
               }
               decompiledFrameRemainder0 = (null != DungeonWidgetContainer.field_M);
               if (decompiledFrameRemainder0) {
-                DungeonWidgetContainer.field_M.handleWidgetDrag(-DungeonWidgetContainer.field_M.field_t + RaiderSelectionWidget.field_S, 128, -DungeonWidgetContainer.field_M.field_i + eh.field_h);
+                DungeonWidgetContainer.field_M.handleWidgetDrag(-DungeonWidgetContainer.field_M.field_t + RaiderSelectionWidget.field_S, 128, -DungeonWidgetContainer.field_M.field_i + SpriteAnimation.field_h);
                 decompiledFrameRemainder0 = (var4 != 0);
               }
             }
@@ -351,7 +351,7 @@ final class WeightedLruCache {
               } else {
                 DefaultTextWidgetRenderer.field_s = pa.field_c;
                 if (null != DefaultTextWidgetRenderer.field_s) {
-                  DefaultTextWidgetRenderer.field_s.handleWidgetClick(-DefaultTextWidgetRenderer.field_s.field_i + eh.field_h, (byte) -98, -DefaultTextWidgetRenderer.field_s.field_t + RaiderSelectionWidget.field_S);
+                  DefaultTextWidgetRenderer.field_s.handleWidgetClick(-DefaultTextWidgetRenderer.field_s.field_i + SpriteAnimation.field_h, (byte) -98, -DefaultTextWidgetRenderer.field_s.field_t + RaiderSelectionWidget.field_S);
                   if (var4 != 0) {
                     DefaultTextWidgetRenderer.field_s = null;
                   }
@@ -391,10 +391,10 @@ final class WeightedLruCache {
 
     private final void putWeightedCachedValue(Object param0, int param1, byte param2, long param3) {
         RuntimeException runtimeException = null;
-        pb var6 = null;
+        StrongCacheEntry var6 = null;
         int var7 = 0;
         String var8 = null;
-        wf var9 = null;
+        WeightedCacheEntry var9 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -411,17 +411,17 @@ final class WeightedLruCache {
             WeightedLruCache.replaceLiteralText((String) null, (String) null, (String) null, true);
           }
           while (0 > this.field_e) {
-            var9 = (wf) (this.field_c.removeFirst(true));
+            var9 = (WeightedCacheEntry) (this.field_c.removeFirst(true));
             this.removeCacheEntry(var9, (byte) 120);
             if (var7 == 0) {
               continue;
             }
             break;
           }
-          var6 = new pb(param0, param1);
+          var6 = new StrongCacheEntry(param0, param1);
           this.field_h.put(param3, (byte) -128, var6);
           this.field_c.addLast(var6, false);
-          ((wf) ((Object) var6)).field_o = 0L;
+          ((WeightedCacheEntry) ((Object) var6)).field_o = 0L;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

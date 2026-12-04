@@ -28,7 +28,7 @@ final class cb {
         int var9Lifetime1;
         var10 = DungeonAssault.field_K;
         try {
-          var7_int = wk.alignLengthToEightBytes(param1, 18605);
+          var7_int = ArchiveLoadQueue.alignLengthToEightBytes(param1, 18605);
           if (rp.field_g == null) {
             rp.field_g = new java.security.SecureRandom();
           }

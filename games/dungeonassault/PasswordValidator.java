@@ -76,7 +76,7 @@ final class PasswordValidator extends TextFieldValidator {
           }
           var5 = var4;
           if (sm.a(1, var5)) {
-            stackIn_7_0 = fm.field_j;
+            stackIn_7_0 = TextTemplateVariables.field_j;
             return stackIn_7_0;
           }
           if (IntrusiveDequeCursor.a(6623, var5)) {
@@ -95,7 +95,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_21_0 = dl.field_a;
             return stackIn_21_0;
           }
-          if (DisplayNameSelectionPanel.a(var6, var5, 16777215)) {
+          if (DisplayNameSelectionPanel.containsNameOrReverse(var6, var5, 16777215)) {
             stackIn_25_0 = qd.field_b;
             return stackIn_25_0;
           }
@@ -104,7 +104,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_28_0;
           }
           if (!uo.a((byte) -69, var6, var5)) {
-            stackIn_33_0 = fm.field_j;
+            stackIn_33_0 = TextTemplateVariables.field_j;
             return stackIn_33_0;
           }
           stackIn_31_0 = qd.field_b;

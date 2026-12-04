@@ -735,7 +735,7 @@ final class MidiPcmStream extends PcmStream {
         this.field_L = param0;
     }
 
-    public static void e(int param0) {
+    public static void clearMidiStreamStatics(int param0) {
         field_E = null;
         field_y = null;
         field_M = null;

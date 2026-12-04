@@ -43,7 +43,7 @@ class UsernameLoginCredentials extends LoginCredentials {
         int var5 = 0;
         int var6 = DungeonAssault.field_K;
         try {
-          var7 = ac.field_B;
+          var7 = DungeonRoomType.field_B;
           var8 = var7;
           var8.writeCipheredByte((byte) -93, param2);
           var8.position = var8.position + 1;

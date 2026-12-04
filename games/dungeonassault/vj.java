@@ -31,7 +31,7 @@ final class vj {
         RuntimeException var2_ref = null;
         var5 = DungeonAssault.field_K;
         try {
-          if (lh.field_p == null) {
+          if (ClientWidgetTheme.field_p == null) {
             return null;
           }
           if (param1 < 41) {
@@ -39,14 +39,14 @@ final class vj {
             vj.a((String) null, -65);
           }
           var7 = (CharSequence) ((Object) param0);
-          var2 = jm.a((byte) 59, var7);
+          var2 = jm.normalizeDisplayName((byte) 59, var7);
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (bo) (lh.field_p.a((byte) 26, (long)var2.hashCode()));
+          var3 = (bo) (ClientWidgetTheme.field_p.a((byte) 26, (long)var2.hashCode()));
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_Hb);
-            var4 = jm.a((byte) 59, var8);
+            var4 = jm.normalizeDisplayName((byte) 59, var8);
             if (var4 == null) {
               var4 = var3.field_Hb;
             }
@@ -54,7 +54,7 @@ final class vj {
               stackIn_18_0 = var3;
               return stackIn_18_0;
             }
-            var3 = (bo) (lh.field_p.c((byte) 72));
+            var3 = (bo) (ClientWidgetTheme.field_p.c((byte) 72));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -107,7 +107,7 @@ final class vj {
             var11 = this.field_a[var8];
             if (param1 < var11) {
               if (var11 <= var5) {
-                var3[var6] = ok.field_X[-param1 + var11];
+                var3[var6] = WidgetTreeNode.field_X[-param1 + var11];
               } else {
                 var3[var6] = this.field_g[var8];
               }

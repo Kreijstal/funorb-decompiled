@@ -3,7 +3,7 @@
  */
 final class DiskCacheWorker implements Runnable {
     static IntrusiveDeque field_i;
-    private up field_h;
+    private DualLinkDeque field_h;
     static int field_d;
     static String[] field_e;
     private Thread field_g;
@@ -126,7 +126,7 @@ final class DiskCacheWorker implements Runnable {
         try {
           var3 = this.field_h;
           synchronized (var3) {
-            this.field_h.a(param1, -32711);
+            this.field_h.addLast(param1, -32711);
             this.field_f = this.field_f + 1;
             this.field_h.notifyAll();
             if (param0 <= 1) {
@@ -206,7 +206,7 @@ final class DiskCacheWorker implements Runnable {
           }
           var5 = this.field_h;
           synchronized (var5) {
-            var6 = (DiskArchiveRequest) (this.field_h.c(13395));
+            var6 = (DiskArchiveRequest) (this.field_h.beginForward(13395));
             while (var6 != null) {
               if ((long)param1 == var6.field_o &&
                 param0 == var6.field_K &&
@@ -216,7 +216,7 @@ final class DiskCacheWorker implements Runnable {
                 stackIn_11_0 = var4;
                 return stackIn_11_0;
               }
-              var6 = (DiskArchiveRequest) (this.field_h.a((byte) 72));
+              var6 = (DiskArchiveRequest) (this.field_h.nextForward((byte) 72));
             }
           }
           var4.field_D = param0.read(param1, 44);
@@ -253,7 +253,7 @@ final class DiskCacheWorker implements Runnable {
           while (!this.field_b) {
             var2 = this.field_h;
             synchronized (var2) {
-              var7 = (DiskArchiveRequest) (this.field_h.a(120));
+              var7 = (DiskArchiveRequest) (this.field_h.removeFirst(120));
               if (var7 == null) {
                 try {
                   this.field_h.wait();
@@ -309,7 +309,7 @@ final class DiskCacheWorker implements Runnable {
 
     DiskCacheWorker(PlatformTaskDispatcher param0) {
         PlatformTask var2 = null;
-        this.field_h = new up();
+        this.field_h = new DualLinkDeque();
         this.field_f = 0;
         this.field_b = false;
         try {

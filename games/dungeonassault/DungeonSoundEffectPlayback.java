@@ -15,7 +15,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
     final static void a(int param0, int param1, jd param2) {
         CipherPacketBuffer var3 = null;
         try {
-          var3 = ac.field_B;
+          var3 = DungeonRoomType.field_B;
           var3.writeCipheredByte((byte) -122, param0);
           int var4 = -95 % ((-66 - param1) / 54);
           var3.writeByte(6, param2.field_m);
@@ -64,7 +64,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
     }
 
     final static void a(int param0, String param1, int param2) {
-        ac var3 = gh.field_i[param2];
+        DungeonRoomType var3 = gh.field_i[param2];
         if (param0 != 11404) {
           return;
         }
@@ -85,7 +85,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
           String var5 = (String) null;
           DungeonSoundEffectPlayback.a(-52, (String) null, 46);
         }
-        return wk.c(false);
+        return ArchiveLoadQueue.pollAccountDialogAction(false);
     }
 
     final static int a(int param0, byte param1, int param2) {
@@ -130,12 +130,12 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
           if (wh.field_a <= param2) {
             return false;
           }
-          if (param2 >= cp.field_R) {
-            stackIn_17_0 = (param1 != null) && (EmailLoginCredentials.a(param2 - cp.field_R, -109, param1));
+          if (param2 >= RoomConstructionOptionWidget.field_R) {
+            stackIn_17_0 = (param1 != null) && (EmailLoginCredentials.isPackedBitSet(param2 - RoomConstructionOptionWidget.field_R, -109, param1));
             return stackIn_17_0;
           }
-          if (ok.field_z <= param2) {
-            stackIn_20_0 = EmailLoginCredentials.a(bl.field_n[-ok.field_z + param2], -93, param0);
+          if (WidgetTreeNode.field_z <= param2) {
+            stackIn_20_0 = EmailLoginCredentials.isPackedBitSet(ArchiveLoadStep.field_n[-WidgetTreeNode.field_z + param2], -93, param0);
             return stackIn_20_0;
           }
           if (!param4) {

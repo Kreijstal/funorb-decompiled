@@ -40,7 +40,7 @@ final class dl {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 == 51) {
           field_c = null;

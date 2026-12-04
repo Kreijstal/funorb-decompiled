@@ -49,7 +49,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
-        qh var4_ref_qh = null;
+        TriangleMesh var4_ref_qh = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -63,7 +63,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         int var13 = 0;
         int var14 = 0;
         int var16 = 0;
-        qh var17 = null;
+        TriangleMesh var17 = null;
         int var19 = 0;
         String var20 = null;
         int[] var21 = null;
@@ -88,7 +88,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           var2 = var21;
           for (var3 = 0; var1_int > var3; var3++) {
             var4_ref_qh = RaiderRecruitmentScreen.field_w[var3];
-            var4_ref_qh.a((byte) -123);
+            var4_ref_qh.computeMeshBoundsIfNeeded((byte) -123);
             PcmOutputWorker.a(7, var3);
             var5 = var4_ref_qh.field_i + var4_ref_qh.field_H >> 1;
             var6 = var4_ref_qh.field_p + var4_ref_qh.field_M >> 1;
@@ -113,8 +113,8 @@ final class SecondaryNodeDequeIterator implements Iterator {
             SecondaryNodeDequeIterator.a(-29, (String) null);
           }
           if (-1 != RaiderSelectionWidget.field_S &&
-            eh.field_h != -1) {
-            var8Lifetime1 = -eh.field_h + 240;
+            SpriteAnimation.field_h != -1) {
+            var8Lifetime1 = -SpriteAnimation.field_h + 240;
             var9Lifetime1 = -128;
             var7Lifetime1 = -320 + RaiderSelectionWidget.field_S;
           }
@@ -142,7 +142,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
             for (var18 = 0; var18 < 3; var18++) {
               CombatState.field_e[var18] = CombatState.field_e[var18] + MasteryOrbWidget.field_R[var15][var18];
             }
-            pb.a(true, 0, AlphaWidgetContainer.field_F, false, var17, false, CombatState.field_e);
+            StrongCacheEntry.a(true, 0, AlphaWidgetContainer.field_F, false, var17, false, CombatState.field_e);
             QuickChatParameterType.a(var13Lifetime1, var8Lifetime1, var7Lifetime1, var14, -106, var12Lifetime1, var9Lifetime1, var17);
           }
           return;

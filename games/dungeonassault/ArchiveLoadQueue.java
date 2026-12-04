@@ -1,46 +1,46 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wk {
+final class ArchiveLoadQueue {
     static String[] field_a;
     private int field_d;
     private int field_e;
     static char[] field_f;
     float field_j;
-    private bl[] field_i;
+    private ArchiveLoadStep[] field_i;
     static int field_g;
     static int field_h;
     private int field_c;
     String field_b;
 
-    final boolean a(boolean param0) {
+    final boolean pollRequiredArchives(boolean param0) {
         int var3;
-        bl var4;
+        ArchiveLoadStep var4;
         var3 = DungeonAssault.field_K;
         if (param0) {
-          wk.alignLengthToEightBytes(73, -60);
+          ArchiveLoadQueue.alignLengthToEightBytes(73, -60);
         }
         while (this.field_e > this.field_d) {
           var4 = this.field_i[this.field_d];
           if (!var4.field_q.ensureIndexLoaded(-14354)) {
-            this.a((byte) 12, 0, var4);
+            this.updateArchiveLoadProgress((byte) 12, 0, var4);
             return false;
           }
           if (0 <= var4.field_m &&
             !var4.field_q.tryLoadGroup(false, var4.field_m)) {
-            this.a((byte) 12, var4.field_q.getGroupLoadPercent(-123, var4.field_m), var4);
+            this.updateArchiveLoadProgress((byte) 12, var4.field_q.getGroupLoadPercent(-123, var4.field_m), var4);
             return false;
           }
           if (var4.field_h != null &&
             !var4.field_q.tryLoadGroupByName(false, var4.field_h)) {
-            this.a((byte) 12, var4.field_q.getGroupLoadPercentByName(var4.field_h, -1), var4);
+            this.updateArchiveLoadProgress((byte) 12, var4.field_q.getGroupLoadPercentByName(var4.field_h, -1), var4);
             return false;
           }
           if (var4.field_m < 0 &&
             var4.field_h == null &&
             null != var4.field_f &&
             !var4.field_q.tryLoadAllGroups((byte) 59)) {
-            this.a((byte) 12, var4.field_q.getArchiveLoadPercent(100), var4);
+            this.updateArchiveLoadProgress((byte) 12, var4.field_q.getArchiveLoadPercent(100), var4);
             return false;
           }
           this.field_d = this.field_d + 1;
@@ -49,19 +49,19 @@ final class wk {
     }
 
     final static void a(int param0, String param1, BitmapFont param2, int param3, int[] param4, int param5) {
-        tf var6 = null;
+        TexturedTitleSprite var6 = null;
         if (param5 != 31139) {
           return;
         }
         try {
-          var6 = new tf(param2, param1, param4);
-          var6.b(-param2.field_H + param3, 32, -var6.field_i + param0);
+          var6 = new TexturedTitleSprite(param2, param1, param4);
+          var6.drawAt(-param2.field_H + param3, 32, -var6.field_i + param0);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "wk.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
         }
     }
 
-    private final void a(byte param0, int param1, bl param2) {
+    private final void updateArchiveLoadProgress(byte param0, int param1, ArchiveLoadStep param2) {
         float var4_float = 0.0f;
         RuntimeException var4 = null;
         int[] var5 = null;
@@ -74,7 +74,7 @@ final class wk {
           this.field_j = (float)this.field_c * var4_float / (float)(this.field_e + 1);
           if (param0 != 12) {
             var5 = (int[]) null;
-            wk.a(-109, (String) null, (BitmapFont) null, 89, (int[]) null, -3);
+            ArchiveLoadQueue.a(-109, (String) null, (BitmapFont) null, 89, (int[]) null, -3);
           }
           if (param1 != 0) {
             this.field_b = param2.field_f + " - " + param1 + "%";
@@ -96,9 +96,9 @@ final class wk {
         }
     }
 
-    public static void b(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         if (param0) {
-          wk.alignLengthToEightBytes(105, 105);
+          ArchiveLoadQueue.alignLengthToEightBytes(105, 105);
           field_a = null;
           field_f = null;
           return;
@@ -109,7 +109,7 @@ final class wk {
 
     final static void a(int param0) {
         if (param0 != -1) {
-          wk.c(true);
+          ArchiveLoadQueue.pollAccountDialogAction(true);
           sn.a(66, 17);
           return;
         }
@@ -150,7 +150,7 @@ final class wk {
         }
     }
 
-    final static int c(boolean param0) {
+    final static int pollAccountDialogAction(boolean param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -202,25 +202,25 @@ final class wk {
         }
     }
 
-    private final void a(ResourceArchive param0, String param1, String param2, boolean param3, int param4, String param5) {
-        bl[] var10 = null;
-        bl var9 = null;
-        bl var11 = null;
+    private final void addArchiveLoadStep(ResourceArchive param0, String param1, String param2, boolean param3, int param4, String param5) {
+        ArchiveLoadStep[] var10 = null;
+        ArchiveLoadStep var9 = null;
+        ArchiveLoadStep var11 = null;
         int fieldTemp$0 = 0;
         try {
           if (param3) {
             int[] var8 = (int[]) null;
-            wk.a(13, (String) null, (BitmapFont) null, -71, (int[]) null, -117);
+            ArchiveLoadQueue.a(13, (String) null, (BitmapFont) null, -71, (int[]) null, -117);
           }
           if (this.field_i.length <= this.field_e) {
-            var10 = new bl[this.field_e * 2];
-            bl[] var7 = var10;
+            var10 = new ArchiveLoadStep[this.field_e * 2];
+            ArchiveLoadStep[] var7 = var10;
             ArrayBlockSupport.copyObjectRange(this.field_i, 0, var10, 0, this.field_e);
             this.field_i = var10;
           }
-          var9 = new bl();
+          var9 = new ArchiveLoadStep();
           var11 = var9;
-          bl var7_ref = var11;
+          ArchiveLoadStep var7_ref = var11;
           var11.field_g = param5;
           var11.field_h = param2;
           var11.field_m = param4;
@@ -234,24 +234,24 @@ final class wk {
         }
     }
 
-    final void a(String param0, String param1, String param2, ResourceArchive param3, int param4) {
+    final void queueNamedArchiveGroup(String param0, String param1, String param2, ResourceArchive param3, int param4) {
         try {
-          this.a(param3, param0, param1, false, -1, param2);
+          this.addArchiveLoadStep(param3, param0, param1, false, -1, param2);
           if (param4 >= -75) {
             RgbSprite[] var7 = (RgbSprite[]) null;
-            wk.a((RgbSprite[]) null, 114);
+            ArchiveLoadQueue.a((RgbSprite[]) null, 114);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "wk.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 
-    final void a(String param0, int param1, String param2, ResourceArchive param3) {
+    final void queueWholeArchive(String param0, int param1, String param2, ResourceArchive param3) {
         if (param1 != 237) {
           return;
         }
         try {
-          this.a(param3, param2, (String) null, false, -1, param0);
+          this.addArchiveLoadStep(param3, param2, (String) null, false, -1, param0);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "wk.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
@@ -268,13 +268,13 @@ final class wk {
           var3 = var2 + param0;
           return var3;
         }
-        wk.c(true);
+        ArchiveLoadQueue.pollAccountDialogAction(true);
         var3Lifetime1 = var2 + param0;
         return var3Lifetime1;
     }
 
-    wk(int param0) {
-        this.field_i = new bl[16];
+    ArchiveLoadQueue(int param0) {
+        this.field_i = new ArchiveLoadStep[16];
         this.field_c = param0;
     }
 

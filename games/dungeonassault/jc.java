@@ -34,10 +34,10 @@ final class jc {
           }
           NormalMappedRenderTargetStack.restoreRenderTarget();
           if (2 == param3) {
-            ac.field_w.drawFlippedHorizontal(param1, -var6_int + param2);
+            DungeonRoomType.field_w.drawFlippedHorizontal(param1, -var6_int + param2);
           }
           if (param5 == 2) {
-            ac.field_w.draw(param1, param0 + param2);
+            DungeonRoomType.field_w.draw(param1, param0 + param2);
           }
           if (1 == param3) {
             for (var7Lifetime1 = 0; 8 > var7Lifetime1; var7Lifetime1++) {

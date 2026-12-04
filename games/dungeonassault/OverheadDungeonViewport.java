@@ -54,7 +54,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
         int stackIn_18_0 = 0;
         RuntimeException decompiledCaughtException = null;
         try {
-          var4_int = bl.field_d[3].field_y;
+          var4_int = ArchiveLoadStep.field_d[3].field_y;
           param0 = param0 - (this.field_a + var4_int);
           var5 = var4_int + 32;
           param2 = param2 - (var4_int + this.field_d);
@@ -108,7 +108,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
         ScreenPoint stackIn_4_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3_int = bl.field_d[3].field_y;
+          var3_int = ArchiveLoadStep.field_d[3].field_y;
           var4 = 32 + var3_int;
           var5 = param0 % 7;
           var6 = param0 / 7;
@@ -246,7 +246,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
         int var13Lifetime2;
         var16 = DungeonAssault.field_K;
         try {
-          var2_int = bl.field_d[3].field_y;
+          var2_int = ArchiveLoadStep.field_d[3].field_y;
           var3 = var2_int + 32;
           var4 = var2_int + 7 * var3;
           SoftwareRasterizer.fillRectangle(this.field_a - 4, this.field_d - 4, 8 + var4, var4 + 8, 0);
@@ -275,7 +275,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
                 stackIn_169_0 = -1;
                 stackIn_169_1 = ~var9;
                 if (stackIn_169_0 <= stackIn_169_1) {
-                  bl.field_d[0].draw(var2_int + var7, var8);
+                  ArchiveLoadStep.field_d[0].draw(var2_int + var7, var8);
                 } else {
                   var11_int = 0;
                   if (this.field_f.isBitSet(35 + var6, (byte) 96)) {
@@ -297,10 +297,10 @@ final class OverheadDungeonViewport implements DungeonViewport {
                       var11_int = stackIn_44_0;
                     }
                   }
-                  bl.field_d[var11_int].draw(var2_int + var7, var8);
+                  ArchiveLoadStep.field_d[var11_int].draw(var2_int + var7, var8);
                 }
                 if (0 >= var10) {
-                  bl.field_d[3].draw(var7, var2_int + var8);
+                  ArchiveLoadStep.field_d[3].draw(var7, var2_int + var8);
                 } else {
                   var11_intLifetime1 = 3;
                   if (this.field_f.isBitSet(-1 - var6 / 7 + var6, (byte) 103)) {
@@ -322,7 +322,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
                       var11_intLifetime1 = stackIn_76_0;
                     }
                   }
-                  bl.field_d[var11_intLifetime1].draw(var7, var8 + var2_int);
+                  ArchiveLoadStep.field_d[var11_intLifetime1].draw(var7, var8 + var2_int);
                 }
                 if (this.field_j != null) {
                   var11 = this.field_j.field_h[var6];
@@ -398,7 +398,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
                 var10++;
                 var6++;
               }
-              bl.field_d[3].draw(var7, var8 + var2_int);
+              ArchiveLoadStep.field_d[3].draw(var7, var8 + var2_int);
               var7 = this.field_a;
               var9++;
               stackIn_169_0Lifetime1 = var8;
@@ -418,7 +418,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
               var8 = this.field_d;
               break;
             }
-            bl.field_d[0].draw(var7 + var2_int, var8);
+            ArchiveLoadStep.field_d[0].draw(var7 + var2_int, var8);
             var9++;
             var7 = var7 + var3;
           } while (var16 == 0);
@@ -686,7 +686,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
         int var13 = 0;
         var13 = DungeonAssault.field_K;
         try {
-          var4_int = bl.field_d[3].field_y;
+          var4_int = ArchiveLoadStep.field_d[3].field_y;
           var5 = 32 + var4_int;
           var6 = var4_int + var5 * 7;
           if (null == param0) {

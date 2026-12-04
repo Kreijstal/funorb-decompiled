@@ -165,9 +165,9 @@ class RichTextWidget extends InteractiveWidget {
                 var10 = (String) null;
                 MatchingFieldValidator.field_n = TextLayout.createLoginCredentials(param1, false, MusicPatchPcmStream.field_s, false, (String) null);
               }
-              ac.field_B.position = 0;
-              ac.field_B.writeByte(6, 14);
-              ac.field_B.writeByte(6, MatchingFieldValidator.field_n.getLoginRequestType(-110).field_c);
+              DungeonRoomType.field_B.position = 0;
+              DungeonRoomType.field_B.writeByte(6, 14);
+              DungeonRoomType.field_B.writeByte(6, MatchingFieldValidator.field_n.getLoginRequestType(-110).field_c);
               op.a(0, -1);
               VerticalScrollbar.field_A = ik.field_b;
             }
@@ -224,7 +224,7 @@ class RichTextWidget extends InteractiveWidget {
               MusicPatchPcmStream.field_s = IntHashTable.field_c.readLong((byte) 53);
               ResourceArchive.field_k = IntHashTable.field_c.readUnsignedByte(true);
               IntHashTable.field_c.readUnsignedByte(true);
-              pb.field_G = IntHashTable.field_c.readUnsignedShort(0);
+              StrongCacheEntry.field_G = IntHashTable.field_c.readUnsignedShort(0);
               var6 = IntHashTable.field_c.readNullableString(true);
               var7 = IntHashTable.field_c.readUnsignedByte(true);
               if ((1 & var7) != 0) {
@@ -250,7 +250,7 @@ class RichTextWidget extends InteractiveWidget {
               }
               CrossfadingMidiPcmStream.field_u = IntHashTable.field_c.readString(-98);
               var11 = (CharSequence) ((Object) CrossfadingMidiPcmStream.field_u);
-              nn.field_k = jm.a((byte) 59, var11);
+              ButtonSelectionGroup.field_k = jm.normalizeDisplayName((byte) 59, var11);
               ContentTransitionDialog.field_sb = IntHashTable.field_c.readUnsignedByte(true);
               VerticalScrollbar.field_A = ArchiveProvider.field_c;
               if (MatchingFieldValidator.field_n.getLoginRequestType(65) != pe.field_j) {
@@ -264,7 +264,7 @@ class RichTextWidget extends InteractiveWidget {
               if (var6 != null) {
                 AccountCreationResultPanel.writeAppletSettingsCookie(true, var6, DebouncedFieldValidator.c(true));
               }
-              if (pb.field_G <= 0 &&
+              if (StrongCacheEntry.field_G <= 0 &&
                 !PlainTextTooltip.field_l) {
                 try {
                   JavaScriptBridge.callWithoutArguments((byte) -21, DebouncedFieldValidator.c(true), "unzap");
@@ -280,10 +280,10 @@ class RichTextWidget extends InteractiveWidget {
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               }
-              if (pb.field_G > 0) {
+              if (StrongCacheEntry.field_G > 0) {
                 ld.field_g = true;
               }
-              ac.field_B.setCipherSeed(n.field_f, (byte) -86);
+              DungeonRoomType.field_B.setCipherSeed(n.field_f, (byte) -86);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
                 n.field_f[var8Lifetime1] = n.field_f[var8Lifetime1] + 50;
               }
@@ -313,7 +313,7 @@ class RichTextWidget extends InteractiveWidget {
                 if (ClientException.a(123) <= 30000L) {
                   SocketArchiveNetworkClient.field_v = RaiderDetailsTooltip.field_l;
                 } else {
-                  SocketArchiveNetworkClient.field_v = lh.field_r;
+                  SocketArchiveNetworkClient.field_v = ClientWidgetTheme.field_r;
                 }
                 ResourceArchive.field_e = false;
                 stackIn_96_0 = 3;
@@ -390,7 +390,7 @@ class RichTextWidget extends InteractiveWidget {
           this.field_O = null;
           if (this.field_u) {
             var5_int = -this.field_q + (RaiderSelectionWidget.field_S - param0);
-            var6 = -param1 + eh.field_h - this.field_v;
+            var6 = -param1 + SpriteAnimation.field_h - this.field_v;
             this.field_O = this.findHotspotAt(var5_int, var6, true);
           }
           if (!param3) {

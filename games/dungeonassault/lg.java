@@ -160,7 +160,7 @@ final class lg {
         if (param0 != 63) {
           lg.decodeCp1252Byte((byte) 23, 52);
         }
-        ac var4 = gh.field_i[param3];
+        DungeonRoomType var4 = gh.field_i[param3];
         if (var4 == null) {
           return;
         }

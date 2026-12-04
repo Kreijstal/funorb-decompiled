@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fm {
+final class TextTemplateVariables {
     static int field_e;
     static IntrusiveDeque field_b;
-    private fm field_c;
+    private TextTemplateVariables field_c;
     static int[] field_h;
     static QuickChatPhraseRepository field_f;
     static String field_l;
@@ -15,7 +15,7 @@ final class fm {
     static int field_i;
     private k field_k;
 
-    final static RgbSprite b(int param0, int param1) {
+    final static RgbSprite getDungeonEntitySprite(int param0, int param1) {
         if (param1 == 0) {
           return null;
         }
@@ -83,7 +83,7 @@ final class fm {
           return DebouncedFieldValidator.field_c;
         }
         if (param1 == 21) {
-          return up.field_b;
+          return DualLinkDeque.field_b;
         }
         if (param1 == 22) {
           return DualLinkNode.field_q;
@@ -115,7 +115,7 @@ final class fm {
         if (21 != param1) {
           return ValidationStatusWidget.field_I;
         }
-        return up.field_b;
+        return DualLinkDeque.field_b;
     }
 
     final static void a(int[][] param0, int param1, int param2, byte param3) {
@@ -229,7 +229,7 @@ final class fm {
         }
     }
 
-    final static boolean a(PacketBuffer param0, int param1) {
+    final static boolean readBooleanByte(PacketBuffer param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -286,7 +286,7 @@ final class fm {
           var4_int = -1;
           var5 = param2;
           if (param1 < 9) {
-            fm.b(-123, -68);
+            TextTemplateVariables.getDungeonEntitySprite(-123, -68);
           }
           while (param0 > var5) {
             var4_int = var4_int >>> 8 ^ RaiderRecruitmentScreen.field_J[255 & (var4_int ^ param3[var5])];
@@ -321,7 +321,7 @@ final class fm {
         field_j = null;
     }
 
-    final String a(String param0, int param1) {
+    final String lookupTemplateVariable(String param0, int param1) {
         k var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -335,7 +335,7 @@ final class fm {
         try {
           var3 = this.field_k;
           if (param1 > -45) {
-            fm.b(104, -22);
+            TextTemplateVariables.getDungeonEntitySprite(104, -22);
           }
           while (var3 != null) {
             if (param0.equals(var3.field_g)) {
@@ -347,7 +347,7 @@ final class fm {
           if (null == this.field_c) {
             return null;
           }
-          stackIn_12_0 = this.field_c.a(param0, -96);
+          stackIn_12_0 = this.field_c.lookupTemplateVariable(param0, -96);
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -363,7 +363,7 @@ final class fm {
         }
     }
 
-    final void a(String param0, int param1, String param2) {
+    final void setTemplateVariable(String param0, int param1, String param2) {
         k var4 = null;
         int var5 = 0;
         int var6 = 0;
@@ -434,7 +434,7 @@ final class fm {
           }
           var12 = new StringBuilder(param0.length());
           if (param1 != -48) {
-            fm.b(-93, -72);
+            TextTemplateVariables.getDungeonEntitySprite(-93, -72);
           }
           var4 = "<%";
           var5 = ">";
@@ -450,7 +450,7 @@ final class fm {
               var8 = param0.indexOf(var5, var6 + 2);
               if (var8 >= 0) {
                 var9 = param0.substring(2 + var6, var8);
-                var10 = this.a(var9, param1 ^ 91);
+                var10 = this.lookupTemplateVariable(var9, param1 ^ 91);
                 if (var10 != null) {
                   discarded$2 = var12.append(var10);
                 }
@@ -477,18 +477,18 @@ final class fm {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void showTutorialStep(int param0, int param1) {
         DungeonWidget var3 = (DungeonWidget) null;
         RememberedLoginMethod.selectTutorialStep((DungeonWidget) null, (byte) 59, param1);
         if (param0 <= 30) {
-          fm.clearStaticReferences(true);
+          TextTemplateVariables.clearStaticReferences(true);
         }
     }
 
-    public fm() {
+    public TextTemplateVariables() {
     }
 
-    fm(fm param0) {
+    TextTemplateVariables(TextTemplateVariables param0) {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {

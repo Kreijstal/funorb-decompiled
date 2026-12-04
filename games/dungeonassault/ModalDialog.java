@@ -4,7 +4,7 @@
 abstract class ModalDialog extends DequeWidgetContainer {
     private ModalDialogHost field_R;
     static String field_L;
-    static fm field_K;
+    static TextTemplateVariables field_K;
     boolean field_T;
     static int field_M;
     static RgbSprite field_Q;
@@ -57,7 +57,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             return null;
           }
           if (param1 == -71) {
-            stackIn_7_0 = EmailLoginCredentials.d(-89);
+            stackIn_7_0 = EmailLoginCredentials.buildDecodedIndexedSprites(-89);
             return stackIn_7_0;
           }
           stackIn_5_0 = (IndexedSprite[]) null;
@@ -114,7 +114,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         field_Q = null;
         field_K = null;
         if (param0) {
-          field_K = (fm) null;
+          field_K = (TextTemplateVariables) null;
         }
     }
 

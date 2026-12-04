@@ -46,7 +46,7 @@ final class IntrusiveDequeCursor {
           PacketBuffer var16 = null;
           try {
             IntHashTable.field_c = new CipherPacketBuffer(param10);
-            ac.field_B = new CipherPacketBuffer(param1);
+            DungeonRoomType.field_B = new CipherPacketBuffer(param1);
             ld.field_g = param9;
             MouseInput.field_g = param8;
             ByteArrayPoolSupport.field_b = param0;
@@ -59,7 +59,7 @@ final class IntrusiveDequeCursor {
             }
             TextLayout.field_b = param7;
             DequeWidgetContainer.field_D = param4;
-            la.field_c = param5;
+            ChatMessage.field_c = param5;
             AlternateUsernameLoginCredentials.field_q = param13;
             SpriteGeometry.field_D = param6;
             if (null == AlternateUsernameLoginCredentials.field_q.field_h) {
@@ -318,11 +318,11 @@ final class IntrusiveDequeCursor {
           RegistrationAgreementPane.field_P = var2_int << 18 & 1835008;
           RegistrationAgreementPane.field_P = RegistrationAgreementPane.field_P + (param0.readUnsignedShort(0) << 2);
           var2_intLifetime1 = param0.readUnsignedByte(true);
-          fm.field_g = 2064384 & var2_intLifetime1 << 15;
+          TextTemplateVariables.field_g = 2064384 & var2_intLifetime1 << 15;
           RegistrationAgreementPane.field_P = RegistrationAgreementPane.field_P + (var2_intLifetime1 >> 6);
-          fm.field_g = fm.field_g + (param0.readUnsignedByte(true) << 7);
+          TextTemplateVariables.field_g = TextTemplateVariables.field_g + (param0.readUnsignedByte(true) << 7);
           var2_intLifetime2 = param0.readUnsignedByte(true);
-          fm.field_g = fm.field_g + (var2_intLifetime2 >> 1);
+          TextTemplateVariables.field_g = TextTemplateVariables.field_g + (var2_intLifetime2 >> 1);
           SectorCacheStore.field_e = 65536 & var2_intLifetime2 << 16;
           SectorCacheStore.field_e = SectorCacheStore.field_e + param0.readUnsignedShort(0);
         } catch (RuntimeException runtimeException) {
