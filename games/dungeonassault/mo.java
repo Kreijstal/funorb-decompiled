@@ -135,7 +135,7 @@ final class mo {
           }
           if (34 == param0.charAt(0)) {
             if (param0.charAt(var2_int - 1) != 34) {
-              stackIn_11_0 = np.field_E;
+              stackIn_11_0 = DungeonWidgetContainer.field_E;
               return stackIn_11_0;
             }
             var3 = 0;
@@ -147,7 +147,7 @@ final class mo {
               } else {
                 if (var5 == 34 &&
                   var3 == 0) {
-                  stackIn_24_0 = np.field_E;
+                  stackIn_24_0 = DungeonWidgetContainer.field_E;
                   return stackIn_24_0;
                 }
                 var3 = 0;
@@ -170,13 +170,13 @@ final class mo {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                stackIn_40_0 = np.field_E;
+                stackIn_40_0 = DungeonWidgetContainer.field_E;
                 return stackIn_40_0;
               }
             }
             if (decompiledFrameRemainder0) {
               if (PlayerDungeonProfile.field_O.indexOf(var5Lifetime1) == -1) {
-                stackIn_45_0 = np.field_E;
+                stackIn_45_0 = DungeonWidgetContainer.field_E;
                 return stackIn_45_0;
               }
               var3Lifetime1 = 0;

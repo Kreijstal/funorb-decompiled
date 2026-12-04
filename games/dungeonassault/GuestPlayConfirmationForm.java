@@ -36,7 +36,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_Z.field_n = (WidgetEventListener) (this);
         this.field_V.field_n = (WidgetEventListener) (this);
         this.field_T.field_n = (WidgetEventListener) (this);
-        this.field_V.field_i = hj.field_U;
+        this.field_V.field_i = RaiderSelectionWidget.field_U;
         this.field_T.field_i = oh.field_n;
         this.addChild((byte) -69, this.field_Z);
         this.addChild((byte) -75, this.field_V);

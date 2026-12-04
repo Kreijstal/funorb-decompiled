@@ -112,11 +112,11 @@ final class SecondaryNodeDequeIterator implements Iterator {
             var20 = (String) null;
             SecondaryNodeDequeIterator.a(-29, (String) null);
           }
-          if (-1 != hj.field_S &&
+          if (-1 != RaiderSelectionWidget.field_S &&
             eh.field_h != -1) {
             var8Lifetime1 = -eh.field_h + 240;
             var9Lifetime1 = -128;
-            var7Lifetime1 = -320 + hj.field_S;
+            var7Lifetime1 = -320 + RaiderSelectionWidget.field_S;
           }
           var10 = 256.0 / Math.sqrt((double)(var8Lifetime1 * var8Lifetime1 + (var7Lifetime1 * var7Lifetime1 + var9Lifetime1 * var9Lifetime1)));
           var7Lifetime1 = (int)((double)var7Lifetime1 * var10);
@@ -199,7 +199,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
               return null;
             }
           }
-          stackIn_12_0 = np.field_E;
+          stackIn_12_0 = DungeonWidgetContainer.field_E;
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

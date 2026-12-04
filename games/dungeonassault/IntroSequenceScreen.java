@@ -65,13 +65,13 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
         ModalDialog.field_O.field_ob = ModalDialog.field_O.field_Tb.field_L.field_y;
         ub.field_i = new tf(IntrusiveNode.field_c, var1, ag.field_c);
         ok.field_Y = new tf(IntrusiveNode.field_c, var1, ml.field_b);
-        ro.field_B = false;
+        RaidSetupAndResultsDialog.field_B = false;
     }
 
     private final void finishIntroSequence(boolean param0, int param1) {
         GuestPlayConfirmationForm.field_K.field_w = 0;
         lk.f(param1 - 4080);
-        gd.a(0, param1 ^ param1, 0, param0);
+        DungeonImageButton.a(0, param1 ^ param1, 0, param0);
         RegistrationAgreementPane.a(1.600000023841858f, 0.9200000166893005f, param1 - 11884, 0.10000000149011612f, 25.0f);
     }
 
@@ -116,7 +116,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
 
     final void initializeScreen(boolean param0) {
         wh var3 = (wh) null;
-        fk.a((byte) 121, (wh) null);
+        DungeonLoginDialog.a((byte) 121, (wh) null);
         OverheadDungeonViewport.field_g = 256;
         ub.field_p = 0;
     }
@@ -182,9 +182,9 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
           this.finishIntroSequence(false, 4096);
           return;
         }
-        if (!ro.field_B) {
+        if (!RaidSetupAndResultsDialog.field_B) {
           EditableTextField.r(22362);
-          if (ro.field_B) {
+          if (RaidSetupAndResultsDialog.field_B) {
             this.d(true);
           }
         }
@@ -193,7 +193,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
           for (var2 = 0; var2 < ResizableModalDialog.field_db.length; var2++) {
             if (ResizableModalDialog.field_db[var2] == GuestPlayConfirmationForm.field_K.field_w &&
               var2 < u.field_T.length) {
-              gd.a(64, u.field_T[var2]);
+              DungeonImageButton.playDungeonSoundEffect(64, u.field_T[var2]);
             }
           }
           return;

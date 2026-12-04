@@ -355,18 +355,18 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (!this.canSubmitDisplayName(126)) {
           return;
         }
-        pk.a(-96, this.field_R.field_w);
+        DungeonConfirmationDialog.a(-96, this.field_R.field_w);
     }
 
     final static void a(int param0, RaiderDefinition param1, int param2, int param3, int param4) {
         try {
-          AlphaWidgetContainer.a(param0, gd.field_E, 76, param3, param1.field_m, param4);
+          AlphaWidgetContainer.a(param0, DungeonImageButton.field_E, 76, param3, param1.field_m, param4);
           if (param2 < 94) {
             field_L = (gn) null;
           }
           AlphaWidgetContainer.a(40 + param0, jj.field_b, 66, param3, param1.field_r, param4);
           AlphaWidgetContainer.a(param0, ProxyAuthenticationRequiredException.field_d, 87, param3, param1.field_b, param4 + 18);
-          AlphaWidgetContainer.a(param0 + 40, pk.field_o, 89, param3, param1.field_o, param4 + 18);
+          AlphaWidgetContainer.a(param0 + 40, DungeonConfirmationDialog.field_o, 89, param3, param1.field_o, param4 + 18);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "gk.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }

@@ -79,7 +79,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (!param0.equals(this.field_m)) {
             var4 = DisplayNameSelectionPanel.a(-115, param0);
             if (!var4.b(36)) {
-              stackIn_7_0 = oc.field_A;
+              stackIn_7_0 = RaidEncounterDialog.field_A;
               return stackIn_7_0;
             }
             this.field_m = param0;

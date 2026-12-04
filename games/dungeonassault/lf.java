@@ -201,8 +201,8 @@ final class lf extends DungeonModalDialog {
             FullscreenNoticeType.a((byte) -112, var4);
             return;
           }
-          if (fk.field_v == null) {
-            fk.field_v = new tb(128);
+          if (DungeonLoginDialog.field_v == null) {
+            DungeonLoginDialog.field_v = new tb(128);
             o.field_m = 0;
           }
           var3Lifetime1 = var1.readString(-127);
@@ -215,12 +215,12 @@ final class lf extends DungeonModalDialog {
           if (null == var6_ref) {
             var6_ref = DualLinkNode.a(var5_ref, (byte) -47);
             if (null != var6_ref) {
-              fk.field_v.a(var6_ref, (long)jm.a((byte) 59, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), -86);
+              DungeonLoginDialog.field_v.a(var6_ref, (long)jm.a((byte) 59, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), -86);
             }
           }
           if (null == var6_ref) {
             var6_ref = new bo();
-            fk.field_v.a(var6_ref, (long)jm.a((byte) 59, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), param0 ^ -69);
+            DungeonLoginDialog.field_v.a(var6_ref, (long)jm.a((byte) 59, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), param0 ^ -69);
             fieldTemp$1 = o.field_m;
             o.field_m = o.field_m + 1;
             var6_ref.field_Ib = fieldTemp$1;

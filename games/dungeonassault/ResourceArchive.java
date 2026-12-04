@@ -800,7 +800,7 @@ final class ResourceArchive {
           this.field_h.field_i[param1] != 0) {
           return true;
         }
-        if (!ro.field_u) {
+        if (!RaidSetupAndResultsDialog.field_u) {
           return false;
         }
         throw new IllegalArgumentException(Integer.toString(param1));
@@ -873,7 +873,7 @@ final class ResourceArchive {
           param0 < 0 ||
           this.field_h.field_i.length <= param1 ||
           this.field_h.field_i[param1] <= param0) {
-          if (!ro.field_u) {
+          if (!RaidSetupAndResultsDialog.field_u) {
             return false;
           }
           throw new IllegalArgumentException(param1 + " " + param0);

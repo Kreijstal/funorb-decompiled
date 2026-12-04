@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pk extends DungeonModalDialog {
+final class DungeonConfirmationDialog extends DungeonModalDialog {
     boolean field_r;
     private pp field_n;
     static RgbSprite field_o;
@@ -12,13 +12,13 @@ final class pk extends DungeonModalDialog {
     private pp field_s;
     static int field_t;
 
-    pk(String param0, String param1, int param2) {
+    DungeonConfirmationDialog(String param0, String param1, int param2) {
         this(param0, param1, mp.field_e.toUpperCase(), SocketConnector.field_d.toUpperCase(), param2);
     }
 
-    public static void e(int param0) {
+    public static void clearConfirmationDialogReferences(int param0) {
         if (param0 <= 84) {
-          pk.d(-81);
+          DungeonConfirmationDialog.d(-81);
           field_o = null;
           field_q = null;
           return;
@@ -32,7 +32,7 @@ final class pk extends DungeonModalDialog {
           DungeonTileState.setPendingLoginPlayerName(param1, 14);
           gh.a(23321, sl.field_a, false);
           if (param0 >= -1) {
-            pk.d(79);
+            DungeonConfirmationDialog.d(79);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "pk.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -126,8 +126,8 @@ final class pk extends DungeonModalDialog {
         for (var3_int = 0; 64 > var3_int; var3_int++) {
           var10[var3_int] = mp.bitwiseOr((24 + var3_int) * 65793, -2147483648);
         }
-        RgbSprite var3 = te.a(-32 + this.field_a, this.field_i - 28, var10, 16, 8, 0.125);
-        int[] var4 = te.b(-32 + this.field_a, -28 + this.field_i, 0.125);
+        RgbSprite var3 = ProceduralTextureGenerator.buildNoiseTexture(-32 + this.field_a, this.field_i - 28, var10, 16, 8, 0.125);
+        int[] var4 = ProceduralTextureGenerator.buildNoiseNormalMap(-32 + this.field_a, -28 + this.field_i, 0.125);
         RgbSprite var5 = new RgbSprite(0, 0);
         if (param0 == 37) {
           var5.field_y = -32 + this.field_a;
@@ -185,7 +185,7 @@ final class pk extends DungeonModalDialog {
         jh.b();
     }
 
-    pk(String param0, String param1, String param2, String param3, int param4) {
+    DungeonConfirmationDialog(String param0, String param1, String param2, String param3, int param4) {
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;

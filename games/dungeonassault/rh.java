@@ -24,7 +24,7 @@ final class rh {
         int var9;
         int var10;
         int var11;
-        var4 = (int)(32.0 * (1.0 + te.a(mo.field_a << 4)));
+        var4 = (int)(32.0 * (1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a << 4)));
         if (var4 < 0) {
           var4 = 0;
         }
@@ -86,7 +86,7 @@ final class rh {
 
     final void e() {
         int var2 = 0;
-        int var1 = (int)(32.0 * (1.0 + te.a(mo.field_a << 4)));
+        int var1 = (int)(32.0 * (1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a << 4)));
         if (var1 < 0) {
           var1 = 0;
         }
@@ -148,7 +148,7 @@ final class rh {
 
     final void d() {
         int var2 = 0;
-        int var1 = (int)(32.0 * (1.0 + te.a(mo.field_a << 4)));
+        int var1 = (int)(32.0 * (1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a << 4)));
         if (var1 < 0) {
           var1 = 0;
         }

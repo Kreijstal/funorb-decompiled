@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hj extends gd {
+final class RaiderSelectionWidget extends DungeonImageButton {
     static String field_Q;
     static String field_U;
     static String[] field_O;
@@ -27,19 +27,19 @@ final class hj extends gd {
         var4 = param0 + this.field_t;
         var5 = this.field_i + param2;
         if (this.field_R.canUseRaiderAbility(0, this.field_V)) {
-          this.a(var4, var5, this.field_z, (byte) 105);
+          this.drawNoiseModulatedAdditiveSprite(var4, var5, this.field_z, (byte) 105);
         }
         if (this.field_R.field_u == this.field_V &&
           (6 & this.field_V.field_o) == 0) {
-          this.a(var4, var5, this.field_H, (byte) 112);
+          this.drawNoiseModulatedAdditiveSprite(var4, var5, this.field_H, (byte) 112);
         }
         if (ProgressDialog.field_ob == this &&
           this.field_Y) {
-          this.a(var4, var5, this.field_I, (byte) -12);
+          this.drawNoiseModulatedAdditiveSprite(var4, var5, this.field_I, (byte) -12);
         }
         if (param1 != 8187) {
           var7 = (RgbSprite) null;
-          this.a(-8, 106, (RgbSprite) null, (byte) 40);
+          this.drawNoiseModulatedAdditiveSprite(-8, 106, (RgbSprite) null, (byte) 40);
         }
         var11 = new int[4];
         SoftwareRasterizer.saveClip(var11);
@@ -103,7 +103,7 @@ final class hj extends gd {
         int var1 = -89 / ((param0 - 62) / 36);
     }
 
-    hj(CombatState param0, Raider param1, int param2, int param3) {
+    RaiderSelectionWidget(CombatState param0, Raider param1, int param2, int param3) {
         super(param2, param3, 40, 40, 0);
         int var5_int = 0;
         int var6 = 0;
@@ -126,7 +126,7 @@ final class hj extends gd {
         }
     }
 
-    final static int a(byte param0, int param1, int param2, int param3) {
+    final static int blendRgbColors(byte param0, int param1, int param2, int param3) {
         int var4 = 16711935 & param3;
         param3 = param3 & 65280;
         int var5 = param1 & 16711935;
@@ -138,7 +138,7 @@ final class hj extends gd {
         var4 = var4 & -16711936;
         var5 = var5 & -16711936;
         if (param0 < 21) {
-          hj.a(31, 105, (byte) -117, -94, 121);
+          RaiderSelectionWidget.a(31, 105, (byte) -117, -94, 121);
         }
         param3 = param3 & 16711680;
         param1 = param1 & 16711680;
@@ -178,12 +178,12 @@ final class hj extends gd {
         jh.b();
         if (param3 != 3) {
           var14 = (RgbSprite) null;
-          this.a(38, 87, (RgbSprite) null, (byte) 84);
+          this.drawNoiseModulatedAdditiveSprite(38, 87, (RgbSprite) null, (byte) 84);
         }
         return var15;
     }
 
-    private final void a(int param0, int param1, RgbSprite param2, byte param3) {
+    private final void drawNoiseModulatedAdditiveSprite(int param0, int param1, RgbSprite param2, byte param3) {
         int var19 = 0;
         int var20 = 0;
         int var5_int = 0;
@@ -237,7 +237,7 @@ final class hj extends gd {
             var5_intLifetime1 = var19 * param2.field_y + var14;
             for (var20 = var15; var20 < 0; var20++) {
               var11 = 11 * u.a(var7, var8, true) >> 6;
-              var9 = (int)(128.0 * (1.0 + te.c(mo.field_a + param2.hashCode(), var11, 0.0078125)));
+              var9 = (int)(128.0 * (1.0 + ProceduralTextureGenerator.sampleOctaveNoise2D(mo.field_a + param2.hashCode(), var11, 0.0078125)));
               if (var9 > 0) {
                 var10 = param2.field_B[var5_intLifetime1];
                 if (var9 < 256) {

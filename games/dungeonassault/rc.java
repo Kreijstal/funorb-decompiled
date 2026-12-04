@@ -76,7 +76,7 @@ final class rc {
           field_a = (qk) null;
         }
         String var2 = (String) null;
-        gg.a((byte) -103, (String) null, "");
+        ScreenPoint.replaceLoginPanel((byte) -103, (String) null, "");
     }
 
     final static void c(int param0) {
@@ -109,7 +109,7 @@ final class rc {
           DungeonTooltip.field_c = -(fa.field_i >> 1) + wf.field_C;
           var2 = DungeonTooltip.field_c;
           for (var3 = 0; StripedProgressWidget.field_K.length > var3; var3++) {
-            var4 = dd.field_A[var3];
+            var4 = HorizontalScrollbar.field_A[var3];
             if (var4 < 0) {
               var5 = ui.field_b;
             } else {
@@ -142,7 +142,7 @@ final class rc {
               var2 = var2 + (cd.field_e + (i.field_o + SoundCache.field_j));
             } else {
               hc.field_e.drawString(var6, var8, var2 + SingleChildWidgetContainer.field_C, var5, -1);
-              var2 = var2 + gb.field_a;
+              var2 = var2 + QuickChatPhraseRepository.field_a;
             }
           }
           return;

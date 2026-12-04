@@ -44,7 +44,7 @@ final class ea {
         RuntimeException var1_ref = null;
         var4 = DungeonAssault.field_K;
         try {
-          var5 = gg.field_a;
+          var5 = ScreenPoint.field_a;
           var1 = var5;
           var2 = param0;
           var3 = var5.length;

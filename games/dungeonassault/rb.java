@@ -24,7 +24,7 @@ final class rb extends InteractiveWidget {
         int[] var5 = new int[param2];
         int[] var3 = var5;
         for (var4 = 0; var4 < 64; var4++) {
-          var5[var4] = hj.a((byte) 101, param0, var4 << 2, param1);
+          var5[var4] = RaiderSelectionWidget.blendRgbColors((byte) 101, param0, var4 << 2, param1);
         }
         return var5;
     }

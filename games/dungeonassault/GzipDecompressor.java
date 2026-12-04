@@ -64,7 +64,7 @@ final class GzipDecompressor {
             ue.field_j[var2_intLifetime1] = var2_intLifetime1;
           }
           while (RaiderDefinition.field_j > 0) {
-            fo.a(-126, gd.a(param1, true));
+            fo.a(-126, DungeonImageButton.a(param1, true));
           }
           var2_intLifetime2 = uj.a(param1, param0 ^ 37, 4);
           var3 = uj.a(param1, 37, 3);

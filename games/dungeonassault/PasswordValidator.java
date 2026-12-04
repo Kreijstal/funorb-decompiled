@@ -84,7 +84,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_10_0;
           }
           if (RadialSelectorWidget.a(var5, (byte) -124)) {
-            stackIn_14_0 = di.field_k;
+            stackIn_14_0 = RenownRankingEntry.field_k;
             return stackIn_14_0;
           }
           if (this.containsEmailComponent(param1, (byte) -106)) {

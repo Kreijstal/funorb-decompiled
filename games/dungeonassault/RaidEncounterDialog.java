@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oc extends DungeonModalDialog {
+final class RaidEncounterDialog extends DungeonModalDialog {
     static int field_E;
     DungeonRaidScreen field_w;
     private DungeonTileState field_F;
@@ -33,7 +33,7 @@ final class oc extends DungeonModalDialog {
           n.field_d = param5;
         }
         if (param1 >= -48) {
-          oc.a(113, (byte) -124, -63, 82, 80, 14);
+          RaidEncounterDialog.a(113, (byte) -124, -63, 82, 80, 14);
         }
         if (!(param5 >= ib.field_e)) {
           SingleChildWidgetContainer.field_B = param5;
@@ -94,7 +94,7 @@ final class oc extends DungeonModalDialog {
     public static void clearStaticReferences(int param0) {
         field_v = null;
         if (param0 != 4296) {
-          oc.clearStaticReferences(-11);
+          RaidEncounterDialog.clearStaticReferences(-11);
         }
         field_A = null;
     }
@@ -105,7 +105,7 @@ final class oc extends DungeonModalDialog {
           return;
         }
         if (this.field_x) {
-          t.a(1024, dd.field_B, false, true);
+          t.a(1024, HorizontalScrollbar.field_B, false, true);
         }
         if (this.field_x) {
           qh.a(-13716, this.field_z, 10);
@@ -124,8 +124,8 @@ final class oc extends DungeonModalDialog {
         for (var3_int = 0; var3_int < 64; var3_int++) {
           var10[var3_int] = mp.bitwiseOr(-2147483648, 1579032 + 65793 * var3_int);
         }
-        RgbSprite var3 = te.a(-32 + this.field_a, this.field_i - 28, var10, 16, 8, 0.125);
-        int[] var4 = te.b(-32 + this.field_a, this.field_i - 28, 0.125);
+        RgbSprite var3 = ProceduralTextureGenerator.buildNoiseTexture(-32 + this.field_a, this.field_i - 28, var10, 16, 8, 0.125);
+        int[] var4 = ProceduralTextureGenerator.buildNoiseNormalMap(-32 + this.field_a, this.field_i - 28, 0.125);
         RgbSprite var5 = new RgbSprite(0, 0);
         var5.field_v = -28 + this.field_i;
         var5.field_y = -32 + this.field_a;
@@ -157,7 +157,7 @@ final class oc extends DungeonModalDialog {
         jh.b();
     }
 
-    oc(Raider param0, DungeonTileState param1, boolean param2, String param3) {
+    RaidEncounterDialog(Raider param0, DungeonTileState param1, boolean param2, String param3) {
         super(350, 400);
         boolean stackIn_4_1 = false;
         boolean stackIn_7_1 = false;
@@ -201,7 +201,7 @@ final class oc extends DungeonModalDialog {
           stackIn_10_1 = (DraggableWidgetContainer.b(0, 2) == 0);
           this.field_u = stackIn_10_1;
           this.field_p = new SpriteAnimationPlayer(this.field_n.field_n.field_e);
-          this.field_z = ValidationStatusWidget.a((this.field_a - jm.field_i.field_y >> 1) + this.field_k, this.field_i + this.field_j - jm.field_i.field_v, IntrusiveNode.field_c, jm.field_i, -75, hj.field_X);
+          this.field_z = ValidationStatusWidget.a((this.field_a - jm.field_i.field_y >> 1) + this.field_k, this.field_i + this.field_j - jm.field_i.field_v, IntrusiveNode.field_c, jm.field_i, -75, RaiderSelectionWidget.field_X);
           this.field_f.addFirst(this.field_z, false);
           var5_int = this.field_a - 64;
           var6 = jn.a(this.field_D, new int[]{var5_int}, -105, la.field_b);
@@ -238,7 +238,7 @@ final class oc extends DungeonModalDialog {
           this.field_I = rb.a(16, this.field_y, var10Lifetime1, (byte) 100);
           this.field_y.addOutline(65793);
           jh.b();
-          gd.a(64, bc.field_b);
+          DungeonImageButton.playDungeonSoundEffect(64, bc.field_b);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -272,11 +272,11 @@ final class oc extends DungeonModalDialog {
         }
         if (!this.field_x) {
           if (this.field_n.field_n.field_g != null) {
-            gd.a(64, this.field_n.field_n.field_g);
+            DungeonImageButton.playDungeonSoundEffect(64, this.field_n.field_n.field_g);
           }
         } else {
           if (this.field_n.field_n.field_p != null) {
-            gd.a(64, this.field_n.field_n.field_p);
+            DungeonImageButton.playDungeonSoundEffect(64, this.field_n.field_n.field_p);
           }
         }
     }
@@ -328,7 +328,7 @@ final class oc extends DungeonModalDialog {
         }
         var9 = null;
         if (this.field_C < 250) {
-          var9 = te.a(224, 224, this.field_C, var8, 32, 24, 0.03125);
+          var9 = ProceduralTextureGenerator.buildNoiseTextureSlice(224, 224, this.field_C, var8, 32, 24, 0.03125);
         }
         var10 = (this.field_a - 216 >> 1) + this.field_k;
         var11 = this.field_j + 80;

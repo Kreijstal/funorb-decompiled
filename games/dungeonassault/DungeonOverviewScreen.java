@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class db extends DungeonAssaultScreen {
+final class DungeonOverviewScreen extends DungeonAssaultScreen {
     private rh field_r;
     static String field_u;
     private MenuSelectionInput field_w;
@@ -149,11 +149,11 @@ final class db extends DungeonAssaultScreen {
         IntrusiveNode.field_c.drawString(var4, 0, IntrusiveNode.field_c.field_H, 16760960, -1);
         jh.b();
         if (param1 != -121) {
-          db.clearStaticReferences((byte) 98);
+          DungeonOverviewScreen.clearStaticReferences((byte) 98);
         }
         ConfirmedEmailAvailabilityValidator.field_r = rb.a(8, var7, 16760960, (byte) 109);
         DiskArchiveRequest.field_F = rb.a(16, var7, 6307840, (byte) -111);
-        nf.field_y = param0;
+        QuickChatPhraseDefinition.field_y = param0;
     }
 
     private final void a(boolean param0, int param1, int param2) {
@@ -216,14 +216,14 @@ final class db extends DungeonAssaultScreen {
         this.field_s[param1].b(var9, 32, var10);
         if (var4 == 22 &&
           ak.field_o[0] > gm.field_d.field_m) {
-          hj.field_T.draw(-20 + var10, IntrusiveNode.field_c.field_H + var9 - 15);
+          RaiderSelectionWidget.field_T.draw(-20 + var10, IntrusiveNode.field_c.field_H + var9 - 15);
         }
         if (param0) {
-          if (param1 != nf.field_y) {
+          if (param1 != QuickChatPhraseDefinition.field_y) {
             this.a(param1, (byte) -121);
           }
           ConfirmedEmailAvailabilityValidator.field_r.drawAdditive(var10, var9, 64);
-          var13 = (int)((1.0 + te.a(mo.field_a)) * 128.0);
+          var13 = (int)((1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a)) * 128.0);
           if (var13 < 0) {
             var13 = 0;
           }
@@ -253,7 +253,7 @@ final class db extends DungeonAssaultScreen {
         int var6 = 0;
         int[] var7 = null;
         bf[] var8 = null;
-        pk var9 = null;
+        DungeonConfirmationDialog var9 = null;
         int var2_intLifetime1;
         int var3Lifetime1;
         var6 = DungeonAssault.field_K;
@@ -300,8 +300,8 @@ final class db extends DungeonAssaultScreen {
           }
           if (this.field_b != null &&
             this.field_b.field_d) {
-            if (this.field_b instanceof pk) {
-              var9 = (pk) (this.field_b);
+            if (this.field_b instanceof DungeonConfirmationDialog) {
+              var9 = (DungeonConfirmationDialog) (this.field_b);
               if (var9.field_r) {
                 this.a((byte) 111, var9.field_u);
               }
@@ -372,9 +372,9 @@ final class db extends DungeonAssaultScreen {
         var7 = ImageProducerRasterBuffer.a(param1, 3, -114);
         if (ke.a(76, var3)) {
           SoftwareRasterizer.drawRectangleOutline(-4 + var4, -6 + var6, 8 + var5 - var4, var7 + 8, 0);
-          db.b(var4, var6 - 2, var5 - var4, var7, 8421504, 128, 128);
+          DungeonOverviewScreen.b(var4, var6 - 2, var5 - var4, var7, 8421504, 128, 128);
           rp.a(4, var5 - var4, (byte) 108, var4, var7, DialogMessagePane.field_S, var6 - 2);
-          db.a(var4, -2 + var6, var5 - var4, var7, 224, 64, 3, 128);
+          DungeonOverviewScreen.a(var4, -2 + var6, var5 - var4, var7, 224, 64, 3, 128);
           if (DungeonAssault.field_K != 0) {
             MusicPatchEnvelope.field_j.draw(-MusicPatchEnvelope.field_j.field_y + (var4 + var5) >> 1, var6);
             var6 += 4;
@@ -418,17 +418,17 @@ final class db extends DungeonAssaultScreen {
         int[] var13 = null;
         int[] var14 = null;
         int[] var15 = null;
-        gd var16 = null;
-        gd var17 = null;
-        gd var18 = null;
-        gd var19 = null;
-        gd var20 = null;
-        gd var21 = null;
-        gd var22 = null;
-        gd var23 = null;
-        gd var24 = null;
-        gd var25 = null;
-        gd var26 = null;
+        DungeonImageButton var16 = null;
+        DungeonImageButton var17 = null;
+        DungeonImageButton var18 = null;
+        DungeonImageButton var19 = null;
+        DungeonImageButton var20 = null;
+        DungeonImageButton var21 = null;
+        DungeonImageButton var22 = null;
+        DungeonImageButton var23 = null;
+        DungeonImageButton var24 = null;
+        DungeonImageButton var25 = null;
+        DungeonImageButton var26 = null;
         int var3Lifetime1;
         int var5_intLifetime1;
         int var5_intLifetime2;
@@ -587,7 +587,7 @@ final class db extends DungeonAssaultScreen {
         KeyboardInput.field_e.field_N = false;
         var5.field_w = false;
         this.field_p.addFirst(KeyboardInput.field_e, false);
-        ContentTransitionDialog.field_mb = ValidationStatusWidget.a(-(GameAppletShell.field_a.field_y / 2) + (363 + (200 - ao.field_n.field_E >> 1)) + ao.field_n.field_E / 2, 337, field_v, GameAppletShell.field_a, -81, bg.field_x.toUpperCase());
+        ContentTransitionDialog.field_mb = ValidationStatusWidget.a(-(GameAppletShell.field_a.field_y / 2) + (363 + (200 - ao.field_n.field_E >> 1)) + ao.field_n.field_E / 2, 337, field_v, GameAppletShell.field_a, -81, RenownRankingsScreen.field_x.toUpperCase());
         var6 = ContentTransitionDialog.field_mb;
         ContentTransitionDialog.field_mb.field_D = false;
         var6.field_w = false;
@@ -604,7 +604,7 @@ final class db extends DungeonAssaultScreen {
             var9 = new lk(0, var3Lifetime1, 200, 40, var8);
             KeyboardInput.field_e.a(var9, (byte) -101);
             var3Lifetime1 += 40;
-            MidiNoteMask.field_j.a((gd) (var9), (byte) -20);
+            MidiNoteMask.field_j.a((DungeonImageButton) (var9), (byte) -20);
             if (var7Lifetime5 != 0) {
               var7Lifetime5 = 0;
               MidiNoteMask.field_j.a(var9, -256);
@@ -622,7 +622,7 @@ final class db extends DungeonAssaultScreen {
         if (super.dispatchModalOrPointerInput()) {
           return;
         }
-        this.field_w.updatePointerSelection(-7734, this.a(AchievementIconEntry.field_k, SoundCache.field_c, (byte) -117), this.a(eh.field_h, hj.field_S, (byte) -117));
+        this.field_w.updatePointerSelection(-7734, this.a(AchievementIconEntry.field_k, SoundCache.field_c, (byte) -117), this.a(eh.field_h, RaiderSelectionWidget.field_S, (byte) -117));
         if (param0 != -50) {
           this.field_w = (MenuSelectionInput) null;
         }
@@ -632,7 +632,7 @@ final class db extends DungeonAssaultScreen {
         if (DefaultTextWidgetRenderer.field_s == ContentTransitionDialog.field_mb) {
           var2 = ((lk) (MidiNoteMask.field_j.field_l)).field_O;
           if (0 == gm.field_d.field_e) {
-            this.field_b = (DungeonModalDialog) ((Object) new pk(ag.field_b, oj.field_c, var2));
+            this.field_b = (DungeonModalDialog) ((Object) new DungeonConfirmationDialog(ag.field_b, oj.field_c, var2));
             if (DungeonAssault.field_K != 0) {
               this.a((byte) 88, var2);
             }
@@ -817,7 +817,7 @@ final class db extends DungeonAssaultScreen {
         super.initializeScreen(param0);
         TextLineMetrics.field_f[3] = nb.field_e;
         this.field_w = new MenuSelectionInput(TextLineMetrics.field_f[3].length);
-        fk.a((byte) 121, lf.field_w);
+        DungeonLoginDialog.a((byte) 121, lf.field_w);
         jh.a(this.field_e);
         bf.a(false, -128);
         var7 = new int[4];
@@ -846,7 +846,7 @@ final class db extends DungeonAssaultScreen {
         return;
     }
 
-    private final gd a(int param0, int param1, int param2, boolean param3) {
+    private final DungeonImageButton a(int param0, int param1, int param2, boolean param3) {
         int stackIn_3_0 = 0;
         int stackIn_6_0 = 0;
         int stackIn_9_0 = 0;
@@ -862,7 +862,7 @@ final class db extends DungeonAssaultScreen {
         int var14;
         RgbSprite var15;
         RgbSprite var16;
-        gd var17;
+        DungeonImageButton var17;
         stackIn_3_0 = (param3) ? 16777215 : 8421504;
         var5 = stackIn_3_0;
         stackIn_6_0 = (param3) ? 8421616 : 4210816;
@@ -888,7 +888,7 @@ final class db extends DungeonAssaultScreen {
         jh.b();
         var15 = rb.a(16, var12, 255, (byte) 81);
         var16 = rb.a(16, var12, 16711680, (byte) -44);
-        var17 = new gd(var11, var13, var15, var12, var16, 0, param0);
+        var17 = new DungeonImageButton(var11, var13, var15, var12, var16, 0, param0);
         var17.field_u = new Integer(param1);
         eh.field_o.a(var17, (byte) -49);
         fo.field_d.a(var17, (byte) -20);
@@ -960,7 +960,7 @@ final class db extends DungeonAssaultScreen {
         }
         oe.field_m.h(24, 383);
         oe.field_m.j(560, 383);
-        db.applyScreenLighting();
+        DungeonOverviewScreen.applyScreenLighting();
         this.field_r.d();
         this.field_t.d();
         var6 = 0;
@@ -1056,7 +1056,7 @@ final class db extends DungeonAssaultScreen {
         var5Lifetime1 = 16777215;
         if (0 < gm.field_d.field_e) {
           if (1 >= gm.field_d.field_e) {
-            var4 = oc.field_v;
+            var4 = RaidEncounterDialog.field_v;
             if (var9 != 0) {
               var4 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(gm.field_d.field_e)}, LabeledWidgetContainer.field_G, 30496);
             }
@@ -1084,7 +1084,7 @@ final class db extends DungeonAssaultScreen {
 
     final void handleScreenKeyPress() {
         if (mm.field_t == 13) {
-          gd.a(PacketBuffer.field_p, 0, PacketBuffer.field_p, false);
+          DungeonImageButton.a(PacketBuffer.field_p, 0, PacketBuffer.field_p, false);
           return;
         }
         if (DualLinkNode.field_k &&
@@ -1144,7 +1144,7 @@ final class db extends DungeonAssaultScreen {
         field_u = null;
     }
 
-    db() {
+    DungeonOverviewScreen() {
     }
 
     static {

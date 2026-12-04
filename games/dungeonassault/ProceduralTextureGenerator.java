@@ -3,10 +3,10 @@
  */
 import java.util.*;
 
-final class te {
+final class ProceduralTextureGenerator {
     private static double[] field_a;
 
-    final static void a(int param0, int param1, int param2, int[] param3) {
+    final static void drawHorizontalNoiseLine(int param0, int param1, int param2, int[] param3) {
         int var5 = 0;
         if (param1 < SoftwareRasterizer.field_f ||
           param1 >= SoftwareRasterizer.field_e) {
@@ -25,7 +25,7 @@ final class te {
           if (param2 < 0) {
             break;
           }
-          var5 = 16 + (int)(32.0 * te.c(param0 + 102, param1 - 43, 0.125));
+          var5 = 16 + (int)(32.0 * ProceduralTextureGenerator.sampleOctaveNoise2D(param0 + 102, param1 - 43, 0.125));
           if (var5 < 0) {
             var5 = 0;
           }
@@ -38,7 +38,7 @@ final class te {
         }
     }
 
-    final static int[] b(int param0, int param1, double param2) {
+    final static int[] buildNoiseNormalMap(int param0, int param1, double param2) {
         int var6 = 0;
         double stackIn_7_0 = 0.0;
         double stackIn_10_0 = 0.0;
@@ -63,7 +63,7 @@ final class te {
         double[][] var28;
         var4 = new int[param0 * param1];
         var7 = 0;
-        var28 = te.a(param0, param1, param2);
+        var28 = ProceduralTextureGenerator.sampleNoiseGrid(param0, param1, param2);
         var27 = var28;
         var8 = var27;
         for (var6 = 0; var6 < param1; var6++) {
@@ -142,13 +142,13 @@ final class te {
         field_a = null;
     }
 
-    final static double c(int param0, int param1, double param2) {
+    final static double sampleOctaveNoise2D(int param0, int param1, double param2) {
         int var8 = 0;
         double var9 = 0.0;
         double var4 = 0.0;
         double var6 = 1.0;
         for (var8 = 0; var8 < 8; var8++) {
-          var9 = te.a((double)param0 * param2, (double)param1 * param2);
+          var9 = ProceduralTextureGenerator.interpolateNoise2D((double)param0 * param2, (double)param1 * param2);
           var4 = var4 + var9 * var6;
           var6 = var6 * 0.5;
           param2 = param2 * 2.0;
@@ -156,21 +156,21 @@ final class te {
         return var4;
     }
 
-    private final static double a(double param0) {
+    private final static double interpolateNoise1D(double param0) {
         int var2 = (int)param0;
         double var3 = param0 - (double)var2;
-        double var5 = te.b(var2);
-        double var7 = te.b(var2 + 1);
+        double var5 = ProceduralTextureGenerator.getNoiseLatticeValue1D(var2);
+        double var7 = ProceduralTextureGenerator.getNoiseLatticeValue1D(var2 + 1);
         return var5 + (var7 - var5) * var3;
     }
 
-    private final static double a(int param0, int param1, int param2, double param3) {
+    private final static double sampleOctaveNoise3D(int param0, int param1, int param2, double param3) {
         int var9 = 0;
         double var10 = 0.0;
         double var5 = 0.0;
         double var7 = 1.0;
         for (var9 = 0; var9 < 8; var9++) {
-          var10 = te.a((double)param0 * param3, (double)param1 * param3, (double)param2 * param3);
+          var10 = ProceduralTextureGenerator.interpolateNoise3D((double)param0 * param3, (double)param1 * param3, (double)param2 * param3);
           var5 = var5 + var10 * var7;
           var7 = var7 * 0.5;
           param3 = param3 * 2.0;
@@ -178,7 +178,7 @@ final class te {
         return var5;
     }
 
-    final static RgbSprite a(int param0, int param1, int param2, int[] param3, int param4, int param5, double param6) {
+    final static RgbSprite buildNoiseTextureSlice(int param0, int param1, int param2, int[] param3, int param4, int param5, double param6) {
         int var11 = 0;
         int var12 = 0;
         int incrementValue$0 = 0;
@@ -191,7 +191,7 @@ final class te {
         var10 = 0;
         for (var11 = 0; var11 < param1; var11++) {
           for (var12 = 0; var12 < param0; var12++) {
-            var13 = param4 + (int)((double)param5 * te.a(var12, var11, param2, param6));
+            var13 = param4 + (int)((double)param5 * ProceduralTextureGenerator.sampleOctaveNoise3D(var12, var11, param2, param6));
             if (var13 < 0) {
               var13 = 0;
             }
@@ -206,7 +206,7 @@ final class te {
         return var8;
     }
 
-    final static double a(int param0) {
+    final static double sampleOctaveNoise1D(int param0) {
         int var5 = 0;
         double var6 = 0.0;
         double var8 = 0.0;
@@ -214,29 +214,29 @@ final class te {
         double var3 = 1.0;
         for (var5 = 0; var5 < 8; var5++) {
           var6 = (double)(1 << var5);
-          var8 = te.a((double)param0 * var6 * 0.015625);
+          var8 = ProceduralTextureGenerator.interpolateNoise1D((double)param0 * var6 * 0.015625);
           var1 = var1 + var8 * var3;
           var3 = var3 * 0.5;
         }
         return var1;
     }
 
-    private final static double[][] a(int param0, int param1, double param2) {
+    private final static double[][] sampleNoiseGrid(int param0, int param1, double param2) {
         int var5 = 0;
         int var6 = 0;
         double[][] var4 = new double[param0][param1];
         if (field_a == null) {
-          te.b();
+          ProceduralTextureGenerator.initializeNoiseLattice();
         }
         for (var5 = 0; var5 < param1; var5++) {
           for (var6 = 0; var6 < param0; var6++) {
-            var4[var6][var5] = te.c(var6, var5, param2);
+            var4[var6][var5] = ProceduralTextureGenerator.sampleOctaveNoise2D(var6, var5, param2);
           }
         }
         return var4;
     }
 
-    final static void b(int param0, int param1, int param2, int[] param3) {
+    final static void drawVerticalNoiseLine(int param0, int param1, int param2, int[] param3) {
         int var5 = 0;
         if (param0 < SoftwareRasterizer.field_j ||
           param0 >= SoftwareRasterizer.field_h) {
@@ -255,7 +255,7 @@ final class te {
           if (param2 < 0) {
             break;
           }
-          var5 = 16 + (int)(32.0 * te.c(param0 + 102, param1 - 43, 0.125));
+          var5 = 16 + (int)(32.0 * ProceduralTextureGenerator.sampleOctaveNoise2D(param0 + 102, param1 - 43, 0.125));
           if (var5 < 0) {
             var5 = 0;
           }
@@ -268,7 +268,7 @@ final class te {
         }
     }
 
-    final static RgbSprite a(int param0, int param1, int[] param2, int param3, int param4, double param5) {
+    final static RgbSprite buildNoiseTexture(int param0, int param1, int[] param2, int param3, int param4, double param5) {
         int var10 = 0;
         int var11 = 0;
         int var12 = 0;
@@ -277,11 +277,11 @@ final class te {
         int[] var8 = var7.field_B;
         int var9 = 0;
         if (field_a == null) {
-          te.b();
+          ProceduralTextureGenerator.initializeNoiseLattice();
         }
         for (var10 = 0; var10 < param1; var10++) {
           for (var11 = 0; var11 < param0; var11++) {
-            var12 = param3 + (int)((double)param4 * te.c(var11, var10, param5));
+            var12 = param3 + (int)((double)param4 * ProceduralTextureGenerator.sampleOctaveNoise2D(var11, var10, param5));
             if (var12 < 0) {
               var12 = 0;
             }
@@ -296,11 +296,11 @@ final class te {
         return var7;
     }
 
-    private final static double b(int param0) {
+    private final static double getNoiseLatticeValue1D(int param0) {
         return field_a[param0 & 1023];
     }
 
-    final static void b() {
+    final static void initializeNoiseLattice() {
         int var2 = 0;
         int var0 = 1024;
         field_a = new double[var0];
@@ -310,21 +310,21 @@ final class te {
         }
     }
 
-    private final static double a(double param0, double param1, double param2) {
+    private final static double interpolateNoise3D(double param0, double param1, double param2) {
         int var6 = (int)param0;
         int var7 = (int)param1;
         int var8 = (int)param2;
         double var9 = param0 - (double)var6;
         double var11 = param1 - (double)var7;
         double var13 = param2 - (double)var8;
-        double var15 = te.a(var6, var7, var8);
-        double var17 = te.a(var6 + 1, var7, var8);
-        double var19 = te.a(var6, var7 + 1, var8);
-        double var21 = te.a(var6 + 1, var7 + 1, var8);
-        double var23 = te.a(var6, var7, var8 + 1);
-        double var25 = te.a(var6 + 1, var7, var8 + 1);
-        double var27 = te.a(var6, var7 + 1, var8 + 1);
-        double var29 = te.a(var6 + 1, var7 + 1, var8 + 1);
+        double var15 = ProceduralTextureGenerator.getNoiseLatticeValue3D(var6, var7, var8);
+        double var17 = ProceduralTextureGenerator.getNoiseLatticeValue3D(var6 + 1, var7, var8);
+        double var19 = ProceduralTextureGenerator.getNoiseLatticeValue3D(var6, var7 + 1, var8);
+        double var21 = ProceduralTextureGenerator.getNoiseLatticeValue3D(var6 + 1, var7 + 1, var8);
+        double var23 = ProceduralTextureGenerator.getNoiseLatticeValue3D(var6, var7, var8 + 1);
+        double var25 = ProceduralTextureGenerator.getNoiseLatticeValue3D(var6 + 1, var7, var8 + 1);
+        double var27 = ProceduralTextureGenerator.getNoiseLatticeValue3D(var6, var7 + 1, var8 + 1);
+        double var29 = ProceduralTextureGenerator.getNoiseLatticeValue3D(var6 + 1, var7 + 1, var8 + 1);
         double var31 = var15 + (var17 - var15) * var9;
         double var33 = var19 + (var21 - var19) * var9;
         double var35 = var23 + (var25 - var23) * var9;
@@ -334,26 +334,26 @@ final class te {
         return var39 + (var41 - var39) * var13;
     }
 
-    private final static double a(int param0, int param1, int param2) {
+    private final static double getNoiseLatticeValue3D(int param0, int param1, int param2) {
         int var3 = param0 + param1 * 47 + param2 * 19;
         return field_a[var3 & 1023];
     }
 
-    private final static double a(double param0, double param1) {
+    private final static double interpolateNoise2D(double param0, double param1) {
         int var4 = (int)param0;
         double var5 = param0 - (double)var4;
         int var7 = (int)param1;
         double var8 = param1 - (double)var7;
-        double var10 = te.a(var4, var7);
-        double var12 = te.a(var4 + 1, var7);
-        double var14 = te.a(var4, var7 + 1);
-        double var16 = te.a(var4 + 1, var7 + 1);
+        double var10 = ProceduralTextureGenerator.getNoiseLatticeValue2D(var4, var7);
+        double var12 = ProceduralTextureGenerator.getNoiseLatticeValue2D(var4 + 1, var7);
+        double var14 = ProceduralTextureGenerator.getNoiseLatticeValue2D(var4, var7 + 1);
+        double var16 = ProceduralTextureGenerator.getNoiseLatticeValue2D(var4 + 1, var7 + 1);
         double var18 = var10 + (var12 - var10) * var5;
         double var20 = var14 + (var16 - var14) * var5;
         return var18 + (var20 - var18) * var8;
     }
 
-    private final static double a(int param0, int param1) {
+    private final static double getNoiseLatticeValue2D(int param0, int param1) {
         int var2 = param0 + param1 * 47;
         return field_a[var2 & 1023];
     }

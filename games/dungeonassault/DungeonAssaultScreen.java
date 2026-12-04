@@ -312,7 +312,7 @@ abstract class DungeonAssaultScreen {
           var3++;
           param2[incrementValue$2] = var8Lifetime2;
         }
-        var8Lifetime3 = DungeonAssaultScreen.a(var7, param0.field_n.field_o, nf.field_x, ue.field_i[3]);
+        var8Lifetime3 = DungeonAssaultScreen.a(var7, param0.field_n.field_o, QuickChatPhraseDefinition.field_x, ue.field_i[3]);
         if (var8Lifetime3 != null) {
           incrementValue$3 = var3;
           var3++;
@@ -430,7 +430,7 @@ abstract class DungeonAssaultScreen {
           var7++;
         }
         var6 = 10000 + var11 * var11 + var7 * var7;
-        var17 = 160 + (int)(64.0 * (1.0 + te.a(mo.field_a)));
+        var17 = 160 + (int)(64.0 * (1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a)));
         if (var17 > 256) {
           var17 = 256;
         }
@@ -440,7 +440,7 @@ abstract class DungeonAssaultScreen {
           var8 = var6;
           var9 = var15;
           while (var9 < 0) {
-            var12 = dd.a(var8, false);
+            var12 = HorizontalScrollbar.integerSquareRoot(var8, false);
             var19 = var26[var5];
             var20 = (byte)(var19 >> 16);
             var21 = (byte)(var19 >> 8);
@@ -521,7 +521,7 @@ abstract class DungeonAssaultScreen {
           }
         }
         jh.b();
-        int[] var11 = te.b(640, 480, 0.125);
+        int[] var11 = ProceduralTextureGenerator.buildNoiseNormalMap(640, 480, 0.125);
         this.field_e = new NormalMappedSprite(var3, var11);
         field_m = new int[307200];
         int var7 = 0;
@@ -557,8 +557,8 @@ abstract class DungeonAssaultScreen {
         int var3;
         int var4;
         AnimatedTooltipDisplay var5;
-        if (hj.field_S != -1) {
-          field_f = hj.field_S << 16;
+        if (RaiderSelectionWidget.field_S != -1) {
+          field_f = RaiderSelectionWidget.field_S << 16;
           field_l = eh.field_h << 16;
         }
         var2 = field_f - field_n;
@@ -575,8 +575,8 @@ abstract class DungeonAssaultScreen {
           field_a = field_a * 14 >> 4;
           field_j = field_j * 14 >> 4;
         }
-        field_n = field_n + (int)(1048576.0 * te.a(mo.field_a));
-        field_c = field_c + (int)(1048576.0 * te.a(mo.field_a ^ 773223));
+        field_n = field_n + (int)(1048576.0 * ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a));
+        field_c = field_c + (int)(1048576.0 * ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a ^ 773223));
         field_n = field_n + field_a;
         field_c = field_c + field_j;
         if (this.field_b != null) {
@@ -871,7 +871,7 @@ abstract class DungeonAssaultScreen {
           var2++;
         }
         var1 = 10000 + var6 * var6 + var2 * var2;
-        var13 = 160 + (int)(64.0 * (1.0 + te.a(mo.field_a)));
+        var13 = 160 + (int)(64.0 * (1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a)));
         if (var13 > 256) {
           var13 = 256;
         }
@@ -880,7 +880,7 @@ abstract class DungeonAssaultScreen {
           var3 = var1;
           var4 = var11;
           while (var4 < 0) {
-            var7 = dd.a(var3, false);
+            var7 = HorizontalScrollbar.integerSquareRoot(var3, false);
             var14 = var21[var0];
             var15 = (byte)(var14 >> 16);
             var16 = (byte)(var14 >> 8);

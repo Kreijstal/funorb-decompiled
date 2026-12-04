@@ -4,7 +4,7 @@
 abstract class LoginCredentials {
     static RgbSprite field_h;
     static lh field_a;
-    static gd field_b;
+    static DungeonImageButton field_b;
     static volatile int field_g;
     static ad field_c;
     static int[] field_e;

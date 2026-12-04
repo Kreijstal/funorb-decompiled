@@ -1299,11 +1299,11 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("tutorial_welcome2,0", param1);
                 if (null != var2) {
-                  nf.field_C[0] = dj.a(var2, false);
+                  QuickChatPhraseDefinition.field_C[0] = dj.a(var2, false);
                 }
                 var2 = gm.a("tutorial_welcome2,1", false);
                 if (null != var2) {
-                  nf.field_C[1] = dj.a(var2, false);
+                  QuickChatPhraseDefinition.field_C[1] = dj.a(var2, false);
                 }
                 var2 = gm.a("tutorial_raiding1,1", param1);
                 if (null != var2) {
@@ -1347,7 +1347,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("tutorial_rooms2,1", param1);
                 if (var2 != null) {
-                  np.field_C[1] = dj.a(var2, false);
+                  DungeonWidgetContainer.field_C[1] = dj.a(var2, false);
                 }
                 var2 = gm.a("tutorial_firstroom1a,0", param1);
                 if (var2 != null) {
@@ -1431,11 +1431,11 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("tutorial_victory,0", false);
                 if (var2 != null) {
-                  hj.field_O[0] = dj.a(var2, param1);
+                  RaiderSelectionWidget.field_O[0] = dj.a(var2, param1);
                 }
                 var2 = gm.a("tutorial_victory,1", false);
                 if (var2 != null) {
-                  hj.field_O[1] = dj.a(var2, false);
+                  RaiderSelectionWidget.field_O[1] = dj.a(var2, false);
                 }
                 var2 = gm.a("tutorial_defeat,0", false);
                 if (var2 != null) {
@@ -1677,7 +1677,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("black_knight", param1);
                 if (var2 != null) {
-                  ro.field_m = dj.a(var2, false);
+                  RaidSetupAndResultsDialog.field_m = dj.a(var2, false);
                 }
                 var2 = gm.a("minotaur", false);
                 if (var2 != null) {
@@ -1749,7 +1749,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("bottomless_pit", false);
                 if (null != var2) {
-                  dd.field_z = dj.a(var2, false);
+                  HorizontalScrollbar.field_z = dj.a(var2, false);
                 }
                 var2 = gm.a("crusher", false);
                 if (null != var2) {
@@ -1889,7 +1889,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("desc_mercenary_knight", false);
                 if (null != var2) {
-                  hj.field_ab = dj.a(var2, param1);
+                  RaiderSelectionWidget.field_ab = dj.a(var2, param1);
                 }
                 var2 = gm.a("desc_priest", false);
                 if (null != var2) {
@@ -1941,7 +1941,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("desc_zealot", false);
                 if (var2 != null) {
-                  pk.field_q = dj.a(var2, false);
+                  DungeonConfirmationDialog.field_q = dj.a(var2, false);
                 }
                 var2 = gm.a("desc_dark_elf_assassin", false);
                 if (var2 != null) {
@@ -2153,7 +2153,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("tip_bottomless_pit", param1);
                 if (var2 != null) {
-                  nf.field_w = dj.a(var2, param1);
+                  QuickChatPhraseDefinition.field_w = dj.a(var2, param1);
                 }
                 var2 = gm.a("tip_lethal", param1);
                 if (var2 != null) {
@@ -2321,11 +2321,11 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("ability_glamour,0", false);
                 if (null != var2) {
-                  hj.field_P[0] = dj.a(var2, param1);
+                  RaiderSelectionWidget.field_P[0] = dj.a(var2, param1);
                 }
                 var2 = gm.a("ability_glamour,1", false);
                 if (null != var2) {
-                  hj.field_P[1] = dj.a(var2, false);
+                  RaiderSelectionWidget.field_P[1] = dj.a(var2, false);
                 }
                 var2 = gm.a("ability_intimidate,0", param1);
                 if (null != var2) {
@@ -2361,11 +2361,11 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("ability_armoured,0", false);
                 if (var2 != null) {
-                  np.field_z[0] = dj.a(var2, param1);
+                  DungeonWidgetContainer.field_z[0] = dj.a(var2, param1);
                 }
                 var2 = gm.a("ability_armoured,1", param1);
                 if (var2 != null) {
-                  np.field_z[1] = dj.a(var2, false);
+                  DungeonWidgetContainer.field_z[1] = dj.a(var2, false);
                 }
                 var2 = gm.a("ability_fireimmunity,0", false);
                 if (null != var2) {
@@ -3127,7 +3127,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_continue", false);
                 if (var2 != null) {
-                  hj.field_X = dj.a(var2, param1);
+                  RaiderSelectionWidget.field_X = dj.a(var2, param1);
                 }
                 var2 = gm.a("text_dungeon_assault", false);
                 if (var2 != null) {
@@ -3351,7 +3351,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_buy", false);
                 if (null != var2) {
-                  bg.field_x = dj.a(var2, false);
+                  RenownRankingsScreen.field_x = dj.a(var2, false);
                 }
                 var2 = gm.a("text_orb_warning", false);
                 if (var2 != null) {
@@ -3367,7 +3367,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_charging_hint_one", false);
                 if (null != var2) {
-                  oc.field_v = dj.a(var2, param1);
+                  RaidEncounterDialog.field_v = dj.a(var2, param1);
                 }
                 var2 = gm.a("text_dungeon_reset", false);
                 if (null != var2) {
@@ -3509,7 +3509,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_raider_avoided_guardian", false);
                 if (null != var2) {
-                  np.field_G = dj.a(var2, param1);
+                  DungeonWidgetContainer.field_G = dj.a(var2, param1);
                 }
                 var2 = gm.a("text_monster_wins", param1);
                 if (var2 != null) {
@@ -3617,7 +3617,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_sneak", param1);
                 if (var2 != null) {
-                  nf.field_x = dj.a(var2, false);
+                  QuickChatPhraseDefinition.field_x = dj.a(var2, false);
                 }
                 var2 = gm.a("text_snare", false);
                 if (null != var2) {
@@ -3693,7 +3693,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_raider", param1);
                 if (null != var2) {
-                  gg.field_e = dj.a(var2, false);
+                  ScreenPoint.field_e = dj.a(var2, false);
                 }
                 var2 = gm.a("text_monster", false);
                 if (var2 != null) {

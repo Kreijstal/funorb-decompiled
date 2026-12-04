@@ -11,7 +11,7 @@ final class ka {
         if (param0 != 1) {
           ka.resetStaticState((byte) 39);
         }
-        nf.field_y = -1;
+        QuickChatPhraseDefinition.field_y = -1;
         MusicPatchEnvelope.field_k = true;
         ScrollableWidgetContainer var4 = eh.field_o;
         ScrollableWidgetContainer var5 = var4;

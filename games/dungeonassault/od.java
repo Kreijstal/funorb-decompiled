@@ -51,7 +51,7 @@ final class od {
             a.field_i = -1;
           } else {
             if (DequeWidgetContainer.field_G != -1) {
-              var1 = -DequeWidgetContainer.field_G + hj.field_S;
+              var1 = -DequeWidgetContainer.field_G + RaiderSelectionWidget.field_S;
               var2 = eh.field_h - a.field_i;
               DefaultTextWidgetRenderer.field_p = DefaultTextWidgetRenderer.field_p + var1;
               ScrollableWidgetContainer.field_P = ScrollableWidgetContainer.field_P + var2;
@@ -64,7 +64,7 @@ final class od {
               if (ScrollableWidgetContainer.field_P < 0) {
                 ScrollableWidgetContainer.field_P = 0;
               }
-              DequeWidgetContainer.field_G = hj.field_S;
+              DequeWidgetContainer.field_G = RaiderSelectionWidget.field_S;
               if (480 < ScrollableWidgetContainer.field_P) {
                 ScrollableWidgetContainer.field_P = 480;
               }
@@ -74,7 +74,7 @@ final class od {
               a.field_i = -1;
             }
           }
-          if (!VerticalScrollbar.c(eh.field_h, hj.field_S, (byte) 120)) {
+          if (!VerticalScrollbar.c(eh.field_h, RaiderSelectionWidget.field_S, (byte) 120)) {
             return false;
           }
           if (no.field_d != 0 &&
@@ -169,7 +169,7 @@ final class od {
             a.field_i = -1;
           } else {
             if (DequeWidgetContainer.field_G != -1) {
-              var1Lifetime1 = -DequeWidgetContainer.field_G + hj.field_S;
+              var1Lifetime1 = -DequeWidgetContainer.field_G + RaiderSelectionWidget.field_S;
               var2Lifetime1 = eh.field_h - a.field_i;
               DefaultTextWidgetRenderer.field_p = DefaultTextWidgetRenderer.field_p + var1Lifetime1;
               ScrollableWidgetContainer.field_P = ScrollableWidgetContainer.field_P + var2Lifetime1;
@@ -182,7 +182,7 @@ final class od {
               if (ScrollableWidgetContainer.field_P < 0) {
                 ScrollableWidgetContainer.field_P = 0;
               }
-              DequeWidgetContainer.field_G = hj.field_S;
+              DequeWidgetContainer.field_G = RaiderSelectionWidget.field_S;
               if (480 < ScrollableWidgetContainer.field_P) {
                 ScrollableWidgetContainer.field_P = 480;
               }
@@ -192,7 +192,7 @@ final class od {
               a.field_i = -1;
             }
           }
-          if (!VerticalScrollbar.c(eh.field_h, hj.field_S, (byte) 120)) {
+          if (!VerticalScrollbar.c(eh.field_h, RaiderSelectionWidget.field_S, (byte) 120)) {
             return false;
           }
           if (no.field_d != 0 &&
@@ -292,7 +292,7 @@ final class od {
           a.field_i = -1;
         } else {
           if (DequeWidgetContainer.field_G != -1) {
-            var1Lifetime2 = -DequeWidgetContainer.field_G + hj.field_S;
+            var1Lifetime2 = -DequeWidgetContainer.field_G + RaiderSelectionWidget.field_S;
             var2Lifetime2 = eh.field_h - a.field_i;
             DefaultTextWidgetRenderer.field_p = DefaultTextWidgetRenderer.field_p + var1Lifetime2;
             ScrollableWidgetContainer.field_P = ScrollableWidgetContainer.field_P + var2Lifetime2;
@@ -305,7 +305,7 @@ final class od {
             if (ScrollableWidgetContainer.field_P < 0) {
               ScrollableWidgetContainer.field_P = 0;
             }
-            DequeWidgetContainer.field_G = hj.field_S;
+            DequeWidgetContainer.field_G = RaiderSelectionWidget.field_S;
             if (480 < ScrollableWidgetContainer.field_P) {
               ScrollableWidgetContainer.field_P = 480;
             }
@@ -315,7 +315,7 @@ final class od {
             a.field_i = -1;
           }
         }
-        if (!VerticalScrollbar.c(eh.field_h, hj.field_S, (byte) 120)) {
+        if (!VerticalScrollbar.c(eh.field_h, RaiderSelectionWidget.field_S, (byte) 120)) {
           return false;
         }
         if (no.field_d != 0 &&

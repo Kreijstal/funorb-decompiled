@@ -15,22 +15,22 @@ final class mm extends IntrusiveNode {
     static String field_j;
     int field_p;
 
-    final static di a(PacketBuffer param0, boolean param1) {
-        di var2 = null;
+    final static RenownRankingEntry a(PacketBuffer param0, boolean param1) {
+        RenownRankingEntry var2 = null;
         RuntimeException var2_ref = null;
         PacketBuffer var3 = null;
-        di stackIn_3_0 = null;
+        RenownRankingEntry stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = new di();
+          var2 = new RenownRankingEntry();
           if (param1) {
             var3 = (PacketBuffer) null;
             mm.a((PacketBuffer) null, false);
           }
-          var2.a(param0, -1);
+          var2.readRenownRankingEntry(param0, -1);
           stackIn_3_0 = var2;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

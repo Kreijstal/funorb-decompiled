@@ -222,7 +222,7 @@ final class PcmOutputWorker implements Runnable {
           TextHotspotBounds.field_j = param4;
           oh.field_t = param3;
           om.field_d = param5;
-          gd.field_G = param0;
+          DungeonImageButton.field_G = param0;
           RaiderDefinition.field_q = param2;
           if (param1 != -40) {
             field_c = (String) null;

@@ -667,7 +667,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          var5_int = this.containsPointer(hj.field_S, param0, param1, -1, eh.field_h) ? 1 : 0;
+          var5_int = this.containsPointer(RaiderSelectionWidget.field_S, param0, param1, -1, eh.field_h) ? 1 : 0;
           if (!param3) {
             return;
           }
@@ -728,7 +728,7 @@ class UiWidget extends IntrusiveNode {
           if (param3) {
             if (0 != CombatState.field_r &&
               var5 != 0) {
-              this.handleWheel(param2, param0, hj.field_S, CombatState.field_r, eh.field_h, this, (byte) -84);
+              this.handleWheel(param2, param0, RaiderSelectionWidget.field_S, CombatState.field_r, eh.field_h, this, (byte) -84);
             }
             if (no.field_d != 0) {
               if (!this.pointerPressed(this, no.field_d, AchievementIconEntry.field_k, param2, SoundCache.field_c, (byte) 0, param0)) {
@@ -752,7 +752,7 @@ class UiWidget extends IntrusiveNode {
               ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
               return param3;
             }
-            this.pointerReleased(param0, true, eh.field_h, this, param2, hj.field_S);
+            this.pointerReleased(param0, true, eh.field_h, this, param2, RaiderSelectionWidget.field_S);
             var8 = ah.field_b;
             var6 = var8;
             if (var8 != null) {
@@ -803,7 +803,7 @@ class UiWidget extends IntrusiveNode {
                 ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
                 return param3;
               }
-              this.pointerReleased(param0, true, eh.field_h, this, param2, hj.field_S);
+              this.pointerReleased(param0, true, eh.field_h, this, param2, RaiderSelectionWidget.field_S);
               var11 = ah.field_b;
               if (var11 != null) {
                 if (var11.field_n instanceof WidgetDropListener) {
@@ -815,7 +815,7 @@ class UiWidget extends IntrusiveNode {
               ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
               return param3;
             }
-            this.handleWheel(param2, param0, hj.field_S, CombatState.field_r, eh.field_h, this, (byte) -84);
+            this.handleWheel(param2, param0, RaiderSelectionWidget.field_S, CombatState.field_r, eh.field_h, this, (byte) -84);
           }
           if (no.field_d != 0) {
             if (this.pointerPressed(this, no.field_d, AchievementIconEntry.field_k, param2, SoundCache.field_c, (byte) 0, param0)) {
@@ -833,7 +833,7 @@ class UiWidget extends IntrusiveNode {
                 ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
                 return param3;
               }
-              this.pointerReleased(param0, true, eh.field_h, this, param2, hj.field_S);
+              this.pointerReleased(param0, true, eh.field_h, this, param2, RaiderSelectionWidget.field_S);
               var16 = ah.field_b;
               if (var16 != null) {
                 if (var16.field_n instanceof WidgetDropListener) {
@@ -856,7 +856,7 @@ class UiWidget extends IntrusiveNode {
             ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
             return param3;
           }
-          this.pointerReleased(param0, true, eh.field_h, this, param2, hj.field_S);
+          this.pointerReleased(param0, true, eh.field_h, this, param2, RaiderSelectionWidget.field_S);
           var21 = ah.field_b;
           if (var21 != null) {
             if (var21.field_n instanceof WidgetDropListener) {
@@ -881,7 +881,7 @@ class UiWidget extends IntrusiveNode {
               }
               if (0 == la.field_g &&
                 oe.field_i != 0) {
-                this.pointerReleased(param0, true, eh.field_h, this, param2, hj.field_S);
+                this.pointerReleased(param0, true, eh.field_h, this, param2, RaiderSelectionWidget.field_S);
                 var28 = ah.field_b;
                 if (var28 != null) {
                   if (var28.field_n instanceof WidgetDropListener) {
@@ -894,7 +894,7 @@ class UiWidget extends IntrusiveNode {
               ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
               return param3;
             }
-            this.handleWheel(param2, param0, hj.field_S, CombatState.field_r, eh.field_h, this, (byte) -84);
+            this.handleWheel(param2, param0, RaiderSelectionWidget.field_S, CombatState.field_r, eh.field_h, this, (byte) -84);
           }
           regionExit1: {
             if (no.field_d != 0) {
@@ -907,7 +907,7 @@ class UiWidget extends IntrusiveNode {
                     param3 = false;
                     if (0 == la.field_g &&
                       oe.field_i != 0) {
-                      this.pointerReleased(param0, true, eh.field_h, this, param2, hj.field_S);
+                      this.pointerReleased(param0, true, eh.field_h, this, param2, RaiderSelectionWidget.field_S);
                       var29 = ah.field_b;
                       if (var29 != null) {
                         if (var29.field_n instanceof WidgetDropListener) {
@@ -923,7 +923,7 @@ class UiWidget extends IntrusiveNode {
             }
             if (0 == la.field_g &&
               oe.field_i != 0) {
-              this.pointerReleased(param0, true, eh.field_h, this, param2, hj.field_S);
+              this.pointerReleased(param0, true, eh.field_h, this, param2, RaiderSelectionWidget.field_S);
               var30 = ah.field_b;
               if (var30 != null) {
                 if (var30.field_n instanceof WidgetDropListener) {
@@ -954,7 +954,7 @@ class UiWidget extends IntrusiveNode {
           return param3;
         }
         if (0 != CombatState.field_r) {
-          this.handleWheel(param2, param0, hj.field_S, CombatState.field_r, eh.field_h, this, (byte) -84);
+          this.handleWheel(param2, param0, RaiderSelectionWidget.field_S, CombatState.field_r, eh.field_h, this, (byte) -84);
         }
         if (no.field_d != 0) {
           if (this.pointerPressed(this, no.field_d, AchievementIconEntry.field_k, param2, SoundCache.field_c, (byte) 0, param0)) {
@@ -972,7 +972,7 @@ class UiWidget extends IntrusiveNode {
               ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
               return param3;
             }
-            this.pointerReleased(param0, true, eh.field_h, this, param2, hj.field_S);
+            this.pointerReleased(param0, true, eh.field_h, this, param2, RaiderSelectionWidget.field_S);
             var24 = ah.field_b;
             var6Lifetime1 = var24;
             if (var24 != null) {
@@ -996,7 +996,7 @@ class UiWidget extends IntrusiveNode {
           ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
           return param3;
         }
-        this.pointerReleased(param0, true, eh.field_h, this, param2, hj.field_S);
+        this.pointerReleased(param0, true, eh.field_h, this, param2, RaiderSelectionWidget.field_S);
         var26 = ah.field_b;
         if (var26 != null) {
           if (var26.field_n instanceof WidgetDropListener) {

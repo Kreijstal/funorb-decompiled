@@ -157,7 +157,7 @@ final class lh {
           }
           var5[4] = (RgbSprite) ((Object) var19);
           var4.a(4, (byte) -115).a((byte) -110, true).a(var5, true);
-          var4.a(5, (byte) -86).a(hj.a(0, 65793, (byte) 123, 0, 0), true).a((byte) -116, true).a(-7695, -1);
+          var4.a(5, (byte) -86).a(RaiderSelectionWidget.a(0, 65793, (byte) 123, 0, 0), true).a((byte) -116, true).a(-7695, -1);
           this.field_o = (WidgetRenderer) ((Object) var4);
           var7 = new an(var4, true);
           var7.field_f = 0;

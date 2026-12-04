@@ -169,11 +169,11 @@ class InteractiveWidget extends UiWidget {
             if (la.field_g == this.field_y) {
               return;
             }
-            if (this.containsPointer(hj.field_S, param0, param1, -1, eh.field_h) &&
+            if (this.containsPointer(RaiderSelectionWidget.field_S, param0, param1, -1, eh.field_h) &&
               0 == la.field_g) {
-              this.activateFromInput(-param1 + eh.field_h, this.field_y, 1, -param0 + hj.field_S);
+              this.activateFromInput(-param1 + eh.field_h, this.field_y, 1, -param0 + RaiderSelectionWidget.field_S);
             }
-            this.pointerReleased(param1, true, eh.field_h, param2, param0, hj.field_S);
+            this.pointerReleased(param1, true, eh.field_h, param2, param0, RaiderSelectionWidget.field_S);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -35,7 +35,7 @@ final class d {
         Exception var6 = null;
         int var7 = 0;
         CipherPacketBuffer var8 = null;
-        nf var9 = null;
+        QuickChatPhraseDefinition var9 = null;
         var7 = DungeonAssault.field_K;
         if (param1 <= 40) {
           d.a(-103, -28, 93, -59, false);
@@ -46,12 +46,12 @@ final class d {
         stackIn_5_0 = ((128 & var3) != 0);
         ac.field_l = stackIn_5_0;
         SpriteAnimationPlayer.field_j = var8.readUnsignedByte(true);
-        gg.field_d = var8.readLong((byte) 69);
+        ScreenPoint.field_d = var8.readLong((byte) 69);
         if (GzipDecompressor.field_a != 2) {
-          di.field_d = 0;
+          RenownRankingEntry.field_d = 0;
           ce.field_w = 0;
         } else {
-          di.field_d = var8.readUnsignedShort(0);
+          RenownRankingEntry.field_d = var8.readUnsignedShort(0);
           ce.field_w = var8.readUnsignedMedium(-114);
         }
         stackIn_11_0 = (var8.readUnsignedByte(true) != 1) ? 0 : 1;
@@ -78,8 +78,8 @@ final class d {
         }
         var5 = var8.readUnsignedShort(0);
         try {
-          var9 = fm.field_f.a(var5, -19256);
-          AnimatedTooltipDisplay.field_t = var9.c((byte) -122);
+          var9 = fm.field_f.getQuickChatPhrase(var5, -19256);
+          AnimatedTooltipDisplay.field_t = var9.getQuickChatPhrasePreview((byte) -122);
           if (tk.field_v.equals(CrossfadingMidiPcmStream.field_u)) {
             stackIn_24_0 = null;
           } else {

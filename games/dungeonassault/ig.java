@@ -14,7 +14,7 @@ final class ig {
         im.field_b.a(param1, false);
     }
 
-    final static void a(String[] args, byte param1) {
+    final static void carryTextColorAcrossLines(String[] args, byte param1) {
         int var4 = 0;
         int var2_int = 0;
         int var3 = 0;
@@ -67,7 +67,7 @@ final class ig {
         }
     }
 
-    final static void c(int param0) {
+    final static void lowerSoundVolumeOneStep(int param0) {
         int var1 = 0;
         if (param0 <= -25) {
           if (oo.field_d <= 32) {
@@ -95,17 +95,17 @@ final class ig {
     final static int b(int param0) {
         int var1 = 0;
         int var2 = 0;
-        if (null == dd.field_E) {
+        if (null == HorizontalScrollbar.field_E) {
           if (param0 == 31131) {
             return 0;
           }
           field_a = 4;
           return 0;
         }
-        if (dd.field_E.field_w) {
+        if (HorizontalScrollbar.field_E.field_w) {
           var1 = MusicPatchEnvelope.field_l + 20;
           var2 = var1 - 452;
-          return var2 * dd.field_E.field_F / dd.field_E.field_G;
+          return var2 * HorizontalScrollbar.field_E.field_F / HorizontalScrollbar.field_E.field_G;
         }
         if (param0 == 31131) {
           return 0;

@@ -153,7 +153,7 @@ final class qh {
           }
           if (null == MusicPatchEnvelope.field_q) {
             if (null != TextLineMetrics.field_l) {
-              TextLineMetrics.field_l.drawParagraph(bg.field_t, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+              TextLineMetrics.field_l.drawParagraph(RenownRankingsScreen.field_t, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
@@ -162,7 +162,7 @@ final class qh {
           var7Lifetime1 = var6;
           if (var6 == null) {
             if (TextLineMetrics.field_l != null) {
-              TextLineMetrics.field_l.drawParagraph(bg.field_t, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+              TextLineMetrics.field_l.drawParagraph(RenownRankingsScreen.field_t, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
           } else {
             var6.draw(245, 199);

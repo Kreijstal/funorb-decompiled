@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-class gd extends DungeonWidget {
+class DungeonImageButton extends DungeonWidget {
     RgbSprite field_K;
     nn field_M;
     RgbSprite field_H;
@@ -20,7 +20,7 @@ class gd extends DungeonWidget {
     boolean field_B;
     RgbSprite field_N;
 
-    private gd(RgbSprite param0, RgbSprite param1, RgbSprite param2, RgbSprite param3, RgbSprite param4, int param5, int param6, int param7) {
+    private DungeonImageButton(RgbSprite param0, RgbSprite param1, RgbSprite param2, RgbSprite param3, RgbSprite param4, int param5, int param6, int param7) {
         super(param5, param6, param0.field_y, param0.field_v, param7);
         try {
           this.field_H = param3;
@@ -72,7 +72,7 @@ class gd extends DungeonWidget {
             return;
           }
           var13 = (cf) null;
-          gd.a(31, (cf) null);
+          DungeonImageButton.playDungeonSoundEffect(31, (cf) null);
           return;
         }
         if (this.field_B) {
@@ -95,7 +95,7 @@ class gd extends DungeonWidget {
             var9 = var8;
             this.field_H.drawWithOpacity(var4, var5, 4 * var9);
           }
-          var10 = (int)((double)var9 * (2.0 + te.c(mo.field_a, 1, 0.125)));
+          var10 = (int)((double)var9 * (2.0 + ProceduralTextureGenerator.sampleOctaveNoise2D(mo.field_a, 1, 0.125)));
           if (var10 < 0) {
             var10 = 0;
           }
@@ -104,7 +104,7 @@ class gd extends DungeonWidget {
             return;
           }
           var13Lifetime1 = (cf) null;
-          gd.a(31, (cf) null);
+          DungeonImageButton.playDungeonSoundEffect(31, (cf) null);
           return;
         }
         if (0 < var8) {
@@ -116,7 +116,7 @@ class gd extends DungeonWidget {
             var9Lifetime1 = var8;
             this.field_H.drawWithOpacity(var4, var5, 4 * var9Lifetime1);
           }
-          var10Lifetime1 = (int)((double)var9Lifetime1 * (2.0 + te.c(mo.field_a, 1, 0.125)));
+          var10Lifetime1 = (int)((double)var9Lifetime1 * (2.0 + ProceduralTextureGenerator.sampleOctaveNoise2D(mo.field_a, 1, 0.125)));
           if (var10Lifetime1 < 0) {
             var10Lifetime1 = 0;
           }
@@ -125,7 +125,7 @@ class gd extends DungeonWidget {
             return;
           }
           var13Lifetime2 = (cf) null;
-          gd.a(31, (cf) null);
+          DungeonImageButton.playDungeonSoundEffect(31, (cf) null);
           return;
         }
         if (this != ProgressDialog.field_ob) {
@@ -148,7 +148,7 @@ class gd extends DungeonWidget {
             this.field_z.draw(var4, var5);
             var10Lifetime2 = var7Lifetime1;
           }
-          var11 = (int)((double)var10Lifetime2 * (te.c(mo.field_a, 1, 0.125) + 2.0));
+          var11 = (int)((double)var10Lifetime2 * (ProceduralTextureGenerator.sampleOctaveNoise2D(mo.field_a, 1, 0.125) + 2.0));
           if (var11 < 0) {
             var11 = 0;
           }
@@ -157,7 +157,7 @@ class gd extends DungeonWidget {
             return;
           }
           var13Lifetime3 = (cf) null;
-          gd.a(31, (cf) null);
+          DungeonImageButton.playDungeonSoundEffect(31, (cf) null);
           return;
         }
         if (0 >= var8Lifetime1) {
@@ -166,7 +166,7 @@ class gd extends DungeonWidget {
             return;
           }
           var13Lifetime4 = (cf) null;
-          gd.a(31, (cf) null);
+          DungeonImageButton.playDungeonSoundEffect(31, (cf) null);
           return;
         }
         if (this != ProgressDialog.field_ob) {
@@ -177,7 +177,7 @@ class gd extends DungeonWidget {
           this.field_z.draw(var4, var5);
           var10Lifetime3 = var7Lifetime1;
         }
-        var11Lifetime1 = (int)((double)var10Lifetime3 * (te.c(mo.field_a, 1, 0.125) + 2.0));
+        var11Lifetime1 = (int)((double)var10Lifetime3 * (ProceduralTextureGenerator.sampleOctaveNoise2D(mo.field_a, 1, 0.125) + 2.0));
         if (var11Lifetime1 < 0) {
           var11Lifetime1 = 0;
         }
@@ -186,11 +186,11 @@ class gd extends DungeonWidget {
           return;
         }
         var13Lifetime5 = (cf) null;
-        gd.a(31, (cf) null);
+        DungeonImageButton.playDungeonSoundEffect(31, (cf) null);
         return;
     }
 
-    final static o a(int param0, cf param1) {
+    final static o playDungeonSoundEffect(int param0, cf param1) {
         fa var2 = null;
         RuntimeException var2_ref = null;
         cf var3 = null;
@@ -202,7 +202,7 @@ class gd extends DungeonWidget {
         try {
           if (param0 != 64) {
             var3 = (cf) null;
-            gd.a(119, (cf) null);
+            DungeonImageButton.playDungeonSoundEffect(119, (cf) null);
           }
           var2 = cf.a(100, param1.field_e, param1.field_a);
           stackIn_3_0 = new o(var2, param1.field_a);
@@ -226,8 +226,8 @@ class gd extends DungeonWidget {
         if (fc.a(mn.field_b, (byte) -123)) {
           bf.field_f[mn.field_b].releaseScreenResources();
         }
-        gd.a(64, MouseInput.field_f);
-        te.b();
+        DungeonImageButton.playDungeonSoundEffect(64, MouseInput.field_f);
+        ProceduralTextureGenerator.initializeNoiseLattice();
         DiskArchiveRequest.field_G = new vj(0, param1, 640, 480, 64);
         mn.field_b = param2;
         Bzip2State.field_z = param2;
@@ -364,12 +364,12 @@ class gd extends DungeonWidget {
         this.field_M.a(this, -256);
     }
 
-    gd(int param0, int param1, int param2, int param3, int param4) {
+    DungeonImageButton(int param0, int param1, int param2, int param3, int param4) {
         super(param0, param1, param2, param3, param4);
         this.field_F = true;
     }
 
-    gd(RgbSprite param0, RgbSprite param1, RgbSprite param2, RgbSprite param3, RgbSprite param4, int param5, int param6) {
+    DungeonImageButton(RgbSprite param0, RgbSprite param1, RgbSprite param2, RgbSprite param3, RgbSprite param4, int param5, int param6) {
         this(param0, param1, param2, param3, param4, param5, param6, 0);
     }
 
@@ -382,11 +382,11 @@ class gd extends DungeonWidget {
           field_G = null;
           return;
         }
-        gd.a(-53, 48, -37, false);
+        DungeonImageButton.a(-53, 48, -37, false);
         field_G = null;
     }
 
-    final void a(RgbSprite param0, RgbSprite param1, RgbSprite param2, RgbSprite param3, byte param4, RgbSprite param5) {
+    final void setButtonStateSprites(RgbSprite param0, RgbSprite param1, RgbSprite param2, RgbSprite param3, byte param4, RgbSprite param5) {
         this.a(true, param1);
         this.field_H = param0;
         this.field_z = param3;

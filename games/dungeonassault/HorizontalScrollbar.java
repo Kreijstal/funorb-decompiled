@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dd extends DungeonWidget {
-    static dd field_E;
+final class HorizontalScrollbar extends DungeonWidget {
+    static HorizontalScrollbar field_E;
     static String field_z;
     static int[] field_A;
     static int[] field_C;
@@ -19,9 +19,9 @@ final class dd extends DungeonWidget {
         this.field_D = -20 + param1;
     }
 
-    final static int a(int param0, boolean param1) {
+    final static int integerSquareRoot(int param0, boolean param1) {
         if (param1) {
-          dd.a(44, true);
+          HorizontalScrollbar.integerSquareRoot(44, true);
         }
         if (param0 < 65536) {
           if (param0 < 256) {
@@ -69,7 +69,7 @@ final class dd extends DungeonWidget {
         field_A = null;
         field_C = null;
         if (param0 != -40) {
-          field_E = (dd) null;
+          field_E = (HorizontalScrollbar) null;
         }
         field_E = null;
         field_z = null;
@@ -108,7 +108,7 @@ final class dd extends DungeonWidget {
         GrowableIntArray.a(var5, bl.field_o, var4, (byte) 99);
         GrowableIntArray.a(this.field_D + var5 + 10, DungeonRaidScreen.field_S, var4, (byte) 99);
         for (var6 = 0; var6 < 7; var6++) {
-          te.a(var4 + 11, var6 + var5 + 6, -2 + this.field_D, DialogMessagePane.field_M);
+          ProceduralTextureGenerator.drawHorizontalNoiseLine(var4 + 11, var6 + var5 + 6, -2 + this.field_D, DialogMessagePane.field_M);
         }
         for (var6Lifetime1 = 0; var6Lifetime1 < 3; var6Lifetime1++) {
           DungeonAssaultScreen.a(11 + var4, var5 + 5 - var6Lifetime1, -2 + this.field_D, 0, 64 * (-var6Lifetime1 + 3));
@@ -212,7 +212,7 @@ final class dd extends DungeonWidget {
         }
     }
 
-    dd(int param0, int param1, int param2, int param3, int param4, int param5) {
+    HorizontalScrollbar(int param0, int param1, int param2, int param3, int param4, int param5) {
         super(param0, param1, param3, 19, param2);
         this.field_F = param5;
         this.field_G = param4;

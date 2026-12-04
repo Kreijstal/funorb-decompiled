@@ -28,42 +28,42 @@ final class AchievementIconEntry extends IntrusiveNode {
         if (var4 == 2) {
           var4 = param2 ? 1 : 0;
           stackIn_34_0 = (ve.a(false)) ? 12 : 0;
-          gd.a(stackIn_34_0, 0, -1, var4 != 0);
+          DungeonImageButton.a(stackIn_34_0, 0, -1, var4 != 0);
         } else {
           if (var4 == 4) {
             var4 = param2 ? 1 : 0;
-            gd.a(Bzip2State.field_z, 0, 3, var4 != 0);
+            DungeonImageButton.a(Bzip2State.field_z, 0, 3, var4 != 0);
           } else {
             if (var4 == 9) {
               var4 = param2 ? 1 : 0;
-              gd.a(Bzip2State.field_z, 0, 0, var4 != 0);
+              DungeonImageButton.a(Bzip2State.field_z, 0, 0, var4 != 0);
             } else {
               if (var4 == 17) {
                 var4 = param2 ? 1 : 0;
-                gd.a(Bzip2State.field_z, 0, 12, var4 != 0);
+                DungeonImageButton.a(Bzip2State.field_z, 0, 12, var4 != 0);
                 IntrusiveNodeHashTable.field_a = true;
               } else {
                 if (var4 == 5) {
                   var4 = param2 ? 1 : 0;
-                  gd.a(Bzip2State.field_z, 0, 4, var4 != 0);
+                  DungeonImageButton.a(Bzip2State.field_z, 0, 4, var4 != 0);
                 } else {
                   if (var4 == 6) {
                     var4 = param2 ? 1 : 0;
-                    gd.a(Bzip2State.field_z, 0, 5, var4 != 0);
+                    DungeonImageButton.a(Bzip2State.field_z, 0, 5, var4 != 0);
                   } else {
                     if (var4 == 15) {
                       var4 = param2 ? 1 : 0;
-                      gd.a(Bzip2State.field_z, 0, 8, var4 != 0);
+                      DungeonImageButton.a(Bzip2State.field_z, 0, 8, var4 != 0);
                     } else {
                       if (7 != var4) {
                         if (var4 == 10) {
                           var4 = g.field_Hb;
                           var5 = param2 ? 1 : 0;
-                          gd.a(Bzip2State.field_z, 0, var4, var5 != 0);
+                          DungeonImageButton.a(Bzip2State.field_z, 0, var4, var5 != 0);
                         } else {
                           if (3 == var4) {
                             var4 = param2 ? 1 : 0;
-                            gd.a(Bzip2State.field_z, 0, 2, var4 != 0);
+                            DungeonImageButton.a(Bzip2State.field_z, 0, 2, var4 != 0);
                           } else {
                             if (var4 != 13 &&
                               14 != var4) {
@@ -100,7 +100,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                                         } else {
                                           if (var4 != 20) {
                                             if (var4 == 21) {
-                                              gd.a(Bzip2State.field_z, 0, 13, false);
+                                              DungeonImageButton.a(Bzip2State.field_z, 0, 13, false);
                                             } else {
                                               if (var4 == 22) {
                                                 if (ak.field_o[0] <= gm.field_d.field_m) {
@@ -123,9 +123,9 @@ final class AchievementIconEntry extends IntrusiveNode {
                                           } else {
                                             if (!ScrollableWidgetContainer.c(true)) {
                                               stackIn_67_0 = (!ve.a(false)) ? 0 : 12;
-                                              gd.a(stackIn_67_0, 0, -3, false);
+                                              DungeonImageButton.a(stackIn_67_0, 0, -3, false);
                                             } else {
-                                              bf.field_f[Bzip2State.field_z].field_b = (DungeonModalDialog) ((Object) new pk(ub.field_k.toUpperCase(), ub.field_r, uo.field_e.toUpperCase(), hj.field_X, 0));
+                                              bf.field_f[Bzip2State.field_z].field_b = (DungeonModalDialog) ((Object) new DungeonConfirmationDialog(ub.field_k.toUpperCase(), ub.field_r, uo.field_e.toUpperCase(), RaiderSelectionWidget.field_X, 0));
                                             }
                                           }
                                         }
@@ -153,7 +153,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                       } else {
                         IntrusiveDeque.a(20631, 0);
                         var4 = param2 ? 1 : 0;
-                        gd.a(Bzip2State.field_z, 0, 7, var4 != 0);
+                        DungeonImageButton.a(Bzip2State.field_z, 0, 7, var4 != 0);
                       }
                     }
                   }
@@ -295,12 +295,12 @@ final class AchievementIconEntry extends IntrusiveNode {
               wf.field_x > am.field_g &&
               eh.field_h > var3 &&
               DelegatingCanvas.field_c.field_v + var3 > eh.field_h) {
-              if (hj.field_S > 269 - DelegatingCanvas.field_c.field_y &&
-                269 > hj.field_S) {
+              if (RaiderSelectionWidget.field_S > 269 - DelegatingCanvas.field_c.field_y &&
+                269 > RaiderSelectionWidget.field_S) {
                 wf.field_x = am.field_g;
               }
-              if (hj.field_S > 586 &&
-                hj.field_S < 586 + DelegatingCanvas.field_c.field_y) {
+              if (RaiderSelectionWidget.field_S > 586 &&
+                RaiderSelectionWidget.field_S < 586 + DelegatingCanvas.field_c.field_y) {
                 wf.field_x = am.field_g;
               }
             }
@@ -308,7 +308,7 @@ final class AchievementIconEntry extends IntrusiveNode {
           if (!param0) {
             return 0;
           }
-          o.field_i.updatePointerSelection(param1 ^ 7718, f.a(SoundCache.field_c, field_k, param1 ^ -19), f.a(hj.field_S, eh.field_h, 1));
+          o.field_i.updatePointerSelection(param1 ^ 7718, f.a(SoundCache.field_c, field_k, param1 ^ -19), f.a(RaiderSelectionWidget.field_S, eh.field_h, 1));
           if (o.field_i.isActivationRequested(50)) {
             if (o.field_i.field_b == 0) {
               stackIn_64_0 = 3;

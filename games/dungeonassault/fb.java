@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class fb {
-    static di[] field_d;
+    static RenownRankingEntry[] field_d;
     static String field_b;
     static long field_c;
     static IndexedSprite field_f;

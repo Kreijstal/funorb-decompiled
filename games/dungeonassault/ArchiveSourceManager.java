@@ -27,7 +27,7 @@ final class ArchiveSourceManager {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = DraggableWidgetContainer.b(param0, param1.length);
-          stackIn_1_0 = gd.a(64, param1[var2_int]);
+          stackIn_1_0 = DungeonImageButton.playDungeonSoundEffect(64, param1[var2_int]);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -45,7 +45,7 @@ final class IntHashTable {
         int var3;
         var3 = DungeonAssault.field_K;
         jj.b((byte) -103);
-        var1 = SoundCache.findAchievementIconAt(hj.field_S, (byte) -98, eh.field_h);
+        var1 = SoundCache.findAchievementIconAt(RaiderSelectionWidget.field_S, (byte) -98, eh.field_h);
         if (var1 != ak.field_n) {
           ak.field_n = var1;
           if (var1 == -1) {

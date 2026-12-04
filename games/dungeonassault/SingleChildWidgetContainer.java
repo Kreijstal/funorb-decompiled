@@ -468,7 +468,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
             regionExit1: {
               if (uj.a(param2, 37, 5) == 0 &&
                 me.field_g[var4].field_a == 0) {
-                var5 = nf.a(a.field_o, var4, (byte) 121);
+                var5 = QuickChatPhraseDefinition.a(a.field_o, var4, (byte) 121);
                 var12 = var5;
                 var11 = var12;
                 var10 = var11;

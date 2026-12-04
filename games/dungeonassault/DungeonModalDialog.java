@@ -11,7 +11,7 @@ class DungeonModalDialog {
     static String[] field_c;
     int field_k;
     int field_a;
-    static gd field_h;
+    static DungeonImageButton field_h;
     int field_i;
     NormalMappedSprite field_l;
 
@@ -70,9 +70,9 @@ class DungeonModalDialog {
         for (var3_int = 0; 64 > var3_int; var3_int++) {
           var7[var3_int] = mp.bitwiseOr(-2147483648, 65793 * (24 + var3_int));
         }
-        RgbSprite var3 = te.a(this.field_a, this.field_i, var7, 16, 8, 0.125);
+        RgbSprite var3 = ProceduralTextureGenerator.buildNoiseTexture(this.field_a, this.field_i, var7, 16, 8, 0.125);
         if (param0 == 37) {
-          var4 = te.b(this.field_a, this.field_i, 0.125);
+          var4 = ProceduralTextureGenerator.buildNoiseNormalMap(this.field_a, this.field_i, 0.125);
           var5 = new RgbSprite(0, 0);
           var5.field_v = this.field_i;
           var5.field_B = var4;

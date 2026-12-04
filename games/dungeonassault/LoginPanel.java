@@ -210,7 +210,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             stackIn_10_0 = var3;
             return stackIn_10_0;
           }
-          stackIn_8_0 = gg.copyBytes((byte) -92, var3);
+          stackIn_8_0 = ScreenPoint.copyBytes((byte) -92, var3);
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -313,7 +313,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             }
           } else {
             this.field_U = new InteractiveWidget(ByteArrayPoolSupport.field_a, (WidgetEventListener) null);
-            this.field_K = new InteractiveWidget(db.field_u, (WidgetEventListener) null);
+            this.field_K = new InteractiveWidget(DungeonOverviewScreen.field_u, (WidgetEventListener) null);
             this.field_O.field_B = false;
           }
           this.field_O.field_o = (WidgetRenderer) ((Object) new mc(10000536));
@@ -328,7 +328,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           this.field_O.field_i = DungeonWidget.field_y;
           if (this.field_V != null) {
-            this.field_V.field_i = hj.field_U;
+            this.field_V.field_i = RaiderSelectionWidget.field_U;
           }
           if (!this.field_X) {
             if (this.field_M) {
@@ -338,7 +338,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               this.field_K.field_o = (WidgetRenderer) ((Object) new oa());
             }
           } else {
-            this.field_K.field_i = gd.field_D;
+            this.field_K.field_i = DungeonImageButton.field_D;
           }
           this.field_v = 15;
           var7 = MusicPatchNode.field_C;
@@ -346,11 +346,11 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_v = this.field_v + (5 + var7.textHeight(this.field_S, -40 + this.field_x, var7.field_H));
           }
           var8 = cp.field_T;
-          var9 = gb.readRememberedLoginMethod(DebouncedFieldValidator.c(true), -119);
+          var9 = QuickChatPhraseRepository.readRememberedLoginMethod(DebouncedFieldValidator.c(true), -119);
           if (ba.field_e == var9) {
             var8 = me.field_e;
           } else {
-            if (var9 == gg.field_c) {
+            if (var9 == ScreenPoint.field_c) {
               var8 = ContentTransitionDialog.field_ub;
             }
           }
@@ -358,7 +358,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           var12 = dupTemp$0;
           this.addChild((byte) -54, dupTemp$0);
           this.field_v = this.field_v + (((UiWidget) ((Object) var12)).field_s + 5);
-          dupTemp$1 = new LabeledWidgetContainer(10, this.field_v, -20 + this.field_x, 25, this.field_R, false, 80, 3, var7, 16777215, fk.field_r);
+          dupTemp$1 = new LabeledWidgetContainer(10, this.field_v, -20 + this.field_x, 25, this.field_R, false, 80, 3, var7, 16777215, DungeonLoginDialog.field_r);
           var13 = dupTemp$1;
           this.addChild((byte) -54, dupTemp$1);
           this.field_U.field_n = (WidgetEventListener) (this);

@@ -1327,7 +1327,7 @@ final class CombatState {
 
     final int[] getConnectedNeighborTiles(byte param0, int param1) {
         int var3 = -77 % ((param0 - 41) / 40);
-        return nf.a(this.field_v, param1, (byte) 123);
+        return QuickChatPhraseDefinition.a(this.field_v, param1, (byte) 123);
     }
 
     private final void applyRoomFailureEffects(byte param0, int param1, boolean param2) {

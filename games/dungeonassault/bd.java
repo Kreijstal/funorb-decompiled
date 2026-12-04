@@ -46,7 +46,7 @@ final class bd extends DungeonTooltip {
         }
         var8 = stackIn_3_0;
         if (var8 != null) {
-          var6 = var6 + (var8.length + 1) * db.field_v.field_H;
+          var6 = var6 + (var8.length + 1) * DungeonOverviewScreen.field_v.field_H;
         }
         if (null != this.field_d) {
           stackIn_9_0 = this.field_d.field_i;
@@ -64,11 +64,11 @@ final class bd extends DungeonTooltip {
         }
         var9Lifetime1 = stackIn_13_0 & stackIn_15_1;
         if (var9Lifetime1 != 0) {
-          var6 = var6 + 2 * db.field_v.field_H;
+          var6 = var6 + 2 * DungeonOverviewScreen.field_v.field_H;
         }
         var10 = new RgbSprite(param1, var6);
         var10.bindAsRenderTarget();
-        db.field_v.drawCentred(this.field_h.field_z.toUpperCase(), param1 >> 1, var7, 16777215, -1);
+        DungeonOverviewScreen.field_v.drawCentred(this.field_h.field_z.toUpperCase(), param1 >> 1, var7, 16777215, -1);
         var7 = var7 + la.field_b.field_H * 2;
         if (!param0) {
           var16 = (AnimatedTooltipDisplay) null;
@@ -83,14 +83,14 @@ final class bd extends DungeonTooltip {
         if (var9Lifetime1 != 0) {
           var7 = var7 + la.field_b.field_H;
           if (2 == this.field_h.field_g) {
-            db.field_v.drawCentred(rb.field_K, param1 >> 1, var7, 16711680, -1);
+            DungeonOverviewScreen.field_v.drawCentred(rb.field_K, param1 >> 1, var7, 16711680, -1);
           } else {
             if (this.field_h.field_g != 1) {
               if (3 == this.field_h.field_g) {
-                db.field_v.drawCentred(lf.field_m, param1 >> 1, var7, 16711680, -1);
+                DungeonOverviewScreen.field_v.drawCentred(lf.field_m, param1 >> 1, var7, 16711680, -1);
               }
             } else {
-              db.field_v.drawCentred(gm.field_a, param1 >> 1, var7, 16711680, -1);
+              DungeonOverviewScreen.field_v.drawCentred(gm.field_a, param1 >> 1, var7, 16711680, -1);
             }
           }
           var7 = var7 + la.field_b.field_H;
@@ -102,9 +102,9 @@ final class bd extends DungeonTooltip {
           var12Lifetime1 = var17;
           while (var17 < var20.length) {
             var21 = var20[var17];
-            var14 = db.field_v.stringWidth(var21.field_b) + 24;
+            var14 = DungeonOverviewScreen.field_v.stringWidth(var21.field_b) + 24;
             var21.field_c.drawGrayModulated(-var14 + param1 >> 1, -(-var21.field_c.field_v + la.field_b.field_H * 3 >> 1) + var7, var21.field_a);
-            db.field_v.drawString(InteractiveWidget.field_H.substituteNamedPlaceholders(var21.field_b, (byte) -48), 24 + (-var14 + param1 >> 1), var7, var21.field_a, -1);
+            DungeonOverviewScreen.field_v.drawString(InteractiveWidget.field_H.substituteNamedPlaceholders(var21.field_b, (byte) -48), 24 + (-var14 + param1 >> 1), var7, var21.field_a, -1);
             var7 = var7 + la.field_b.field_H;
             var17++;
           }
@@ -150,26 +150,26 @@ final class bd extends DungeonTooltip {
           var4_ref_String = StandardContentDialog.substituteIndexedPlaceholders(new String[]{this.field_h.field_z.toUpperCase()}, "<col=178B8B><%0></col>", 30496);
           var11 = InteractiveWidget.field_H.substituteNamedPlaceholders(StandardContentDialog.substituteIndexedPlaceholders(new String[]{var4_ref_String}, var2, 30496), (byte) -48);
           var2 = var11;
-          var3 = jn.a(var11, new int[]{200}, -122, db.field_v);
+          var3 = jn.a(var11, new int[]{200}, -122, DungeonOverviewScreen.field_v);
         }
-        stackIn_8_0 = db.field_v.field_H;
+        stackIn_8_0 = DungeonOverviewScreen.field_v.field_H;
         if (var2 == null) {
           stackIn_9_1 = 1;
         } else {
           stackIn_9_1 = 2 + java.lang.reflect.Array.getLength(var3);
         }
-        var4 = stackIn_8_0 * stackIn_9_1 + db.field_v.field_E;
+        var4 = stackIn_8_0 * stackIn_9_1 + DungeonOverviewScreen.field_v.field_E;
         var5 = new RgbSprite(200, var4);
         var5.bindAsRenderTarget();
-        var6 = db.field_v.field_H;
-        db.field_v.drawCentred(this.field_h.field_z, 100, var6, 16777215, -1);
-        var6 = var6 + db.field_v.field_H;
+        var6 = DungeonOverviewScreen.field_v.field_H;
+        DungeonOverviewScreen.field_v.drawCentred(this.field_h.field_z, 100, var6, 16777215, -1);
+        var6 = var6 + DungeonOverviewScreen.field_v.field_H;
         if (var2 != null) {
           var7_ref = (Object[]) var3;
           for (var8 = 0; var7_ref.length > var8; var8++) {
             var9 = var7_ref[var8];
-            var6 = var6 + db.field_v.field_H;
-            db.field_v.drawCentred((String) (var9), 100, var6, 16777215, -1);
+            var6 = var6 + DungeonOverviewScreen.field_v.field_H;
+            DungeonOverviewScreen.field_v.drawCentred((String) (var9), 100, var6, 16777215, -1);
           }
         }
         jh.b();

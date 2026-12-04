@@ -3,7 +3,7 @@
  */
 final class nn extends IntrusiveNode {
     static String field_k;
-    gd field_l;
+    DungeonImageButton field_l;
     private IntrusiveDeque field_m;
     private boolean field_i;
     static int[] field_j;
@@ -32,7 +32,7 @@ final class nn extends IntrusiveNode {
         this.field_i = param0 ? true : false;
     }
 
-    final void a(gd param0, int param1) {
+    final void a(DungeonImageButton param0, int param1) {
         ie var3 = null;
         int var4 = 0;
         RuntimeException stackIn_14_0 = null;
@@ -44,7 +44,7 @@ final class nn extends IntrusiveNode {
         try {
           var3 = (ie) (this.field_m.beginBackward(-24172));
           if (param1 != -256) {
-            this.field_l = (gd) null;
+            this.field_l = (DungeonImageButton) null;
           }
           while (var3 != null) {
             var3.field_m.field_m = mo.field_a - 256;
@@ -74,7 +74,7 @@ final class nn extends IntrusiveNode {
         }
     }
 
-    private final void b(gd param0, int param1) {
+    private final void b(DungeonImageButton param0, int param1) {
         ie var3 = null;
         int var4 = DungeonAssault.field_K;
         try {
@@ -97,7 +97,7 @@ final class nn extends IntrusiveNode {
         }
     }
 
-    final void a(gd param0, byte param1) {
+    final void a(DungeonImageButton param0, byte param1) {
         ie var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -122,7 +122,7 @@ final class nn extends IntrusiveNode {
           if (param1 == -20) {
             return;
           }
-          this.field_l = (gd) null;
+          this.field_l = (DungeonImageButton) null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -147,7 +147,7 @@ final class nn extends IntrusiveNode {
         nn.clearStaticReferences((byte) 94);
     }
 
-    final void a(byte param0, gd param1) {
+    final void a(byte param0, DungeonImageButton param1) {
         ie var3 = null;
         int var5 = DungeonAssault.field_K;
         if (!this.field_i) {

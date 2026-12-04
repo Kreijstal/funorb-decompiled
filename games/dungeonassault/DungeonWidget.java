@@ -284,7 +284,7 @@ abstract class DungeonWidget extends IntrusiveNode {
               var6.position = 0;
               VerticalScrollbar.field_A = no.field_c;
               ProxyAuthenticationRequiredException.field_f = !param1 ? -1 : -2;
-              oc.field_E = !param1 ? -1 : -2;
+              RaidEncounterDialog.field_E = !param1 ? -1 : -2;
               SpriteGeometry.field_C = !param1 ? -1 : -2;
               AccountRegistrationPanel.a(MouseInput.field_g, ac.field_B, ByteArrayPoolSupport.field_b, 119, SpriteGeometry.field_D);
               op.a(0, -1);

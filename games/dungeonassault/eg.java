@@ -315,7 +315,7 @@ final class eg {
             var5 = (IntrusiveDeque) null;
             eg.a((IntrusiveDeque) null, true);
           }
-          var6 = to.a(hj.field_S, eh.field_h, param0, 0);
+          var6 = to.a(RaiderSelectionWidget.field_S, eh.field_h, param0, 0);
           var2 = var6;
           if (ProgressDialog.field_ob != var6) {
             if (null != ProgressDialog.field_ob) {
@@ -331,33 +331,33 @@ final class eg {
           if (!decompiledSharedTail0) {
             if (la.field_g == 1) {
               SocketConnector.field_h = SocketConnector.field_h + 1;
-              if (np.field_M == null) {
-                var3 = (rn.field_a - eh.field_h) * (rn.field_a - eh.field_h) + (-hj.field_S + kp.field_c) * (-hj.field_S + kp.field_c);
+              if (DungeonWidgetContainer.field_M == null) {
+                var3 = (rn.field_a - eh.field_h) * (rn.field_a - eh.field_h) + (-RaiderSelectionWidget.field_S + kp.field_c) * (-RaiderSelectionWidget.field_S + kp.field_c);
                 if (var3 > 5 &&
                   5 < SocketConnector.field_h) {
-                  np.field_M = pa.field_c;
+                  DungeonWidgetContainer.field_M = pa.field_c;
                 }
               }
-              decompiledFrameRemainder0 = (null != np.field_M);
+              decompiledFrameRemainder0 = (null != DungeonWidgetContainer.field_M);
               if (decompiledFrameRemainder0) {
-                np.field_M.d(-np.field_M.field_t + hj.field_S, 128, -np.field_M.field_i + eh.field_h);
+                DungeonWidgetContainer.field_M.d(-DungeonWidgetContainer.field_M.field_t + RaiderSelectionWidget.field_S, 128, -DungeonWidgetContainer.field_M.field_i + eh.field_h);
                 decompiledFrameRemainder0 = (var4 != 0);
               }
             }
             if (decompiledFrameRemainder0) {
-              if (np.field_M != null &&
+              if (DungeonWidgetContainer.field_M != null &&
                 SocketConnector.field_h >= 5) {
                 DefaultTextWidgetRenderer.field_s = null;
               } else {
                 DefaultTextWidgetRenderer.field_s = pa.field_c;
                 if (null != DefaultTextWidgetRenderer.field_s) {
-                  DefaultTextWidgetRenderer.field_s.a(-DefaultTextWidgetRenderer.field_s.field_i + eh.field_h, (byte) -98, -DefaultTextWidgetRenderer.field_s.field_t + hj.field_S);
+                  DefaultTextWidgetRenderer.field_s.a(-DefaultTextWidgetRenderer.field_s.field_i + eh.field_h, (byte) -98, -DefaultTextWidgetRenderer.field_s.field_t + RaiderSelectionWidget.field_S);
                   if (var4 != 0) {
                     DefaultTextWidgetRenderer.field_s = null;
                   }
                 }
               }
-              np.field_M = null;
+              DungeonWidgetContainer.field_M = null;
               pa.field_c = null;
               decompiledSharedTail0 = (var4 != 0);
             }

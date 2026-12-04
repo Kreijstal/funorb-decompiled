@@ -53,8 +53,8 @@ final class sh {
         RuntimeException var2_ref = null;
         try {
           var2 = bf.field_f[2].field_b;
-          if (var2 instanceof fk) {
-            ((fk) (var2)).a(param1, 83);
+          if (var2 instanceof DungeonLoginDialog) {
+            ((DungeonLoginDialog) (var2)).a(param1, 83);
           }
           if (param0 != 27886) {
             field_a = (RgbSprite) null;

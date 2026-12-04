@@ -208,7 +208,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(-1, 6824, DisplayNameSelectionPanel.field_O);
               } else {
                 var5.addActionButton(11, 6824, oh.field_b);
-                var5.addActionButton(17, 6824, db.field_u);
+                var5.addActionButton(17, 6824, DungeonOverviewScreen.field_u);
               }
             }
             if (param0.statusCode != 3) {

@@ -3,7 +3,7 @@
  */
 final class am {
     static int field_e;
-    static gd field_f;
+    static DungeonImageButton field_f;
     static int field_d;
     static int field_c;
     static int field_g;

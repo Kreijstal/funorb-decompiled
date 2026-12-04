@@ -26,17 +26,17 @@ abstract class ModalDialog extends DequeWidgetContainer {
           super.drawWidget(param0, param1, param2 ^ 0, param3);
           return;
         }
-        if (np.field_F == null ||
-          !(this.field_x <= np.field_F.field_y) ||
-          !(np.field_F.field_v >= this.field_s)) {
-          np.field_F = new RgbSprite(this.field_x, this.field_s);
+        if (DungeonWidgetContainer.field_F == null ||
+          !(this.field_x <= DungeonWidgetContainer.field_F.field_y) ||
+          !(DungeonWidgetContainer.field_F.field_v >= this.field_s)) {
+          DungeonWidgetContainer.field_F = new RgbSprite(this.field_x, this.field_s);
         }
-        UiWidget.a(np.field_F, (byte) -102);
+        UiWidget.a(DungeonWidgetContainer.field_F, (byte) -102);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(0, 0, false);
         super.drawWidget(param0, -param1 - this.field_q, param2, -this.field_v - param3);
         CachedArchiveSource.c(true);
-        np.field_F.drawWithOpacity(param1 + this.field_q, param3 + this.field_v, this.field_U);
+        DungeonWidgetContainer.field_F.drawWithOpacity(param1 + this.field_q, param3 + this.field_v, this.field_U);
     }
 
     final void setCenteredSize(int param0, int param1, int param2) {

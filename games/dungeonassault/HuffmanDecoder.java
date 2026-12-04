@@ -341,7 +341,7 @@ final class HuffmanDecoder {
         }
     }
 
-    final static void mergeLeaderboardPage(int param0, int param1, byte param2, boolean param3, di[] param4) {
+    final static void mergeLeaderboardPage(int param0, int param1, byte param2, boolean param3, RenownRankingEntry[] param4) {
         int var7 = 0;
         RuntimeException stackIn_35_0 = null;
         StringBuilder stackIn_35_1 = null;
@@ -362,7 +362,7 @@ final class HuffmanDecoder {
             hi.field_c.field_H = 9;
           }
           if (fb.field_d == null) {
-            fb.field_d = new di[10];
+            fb.field_d = new RenownRankingEntry[10];
           }
           if (param2 != 22) {
             return;
@@ -403,7 +403,7 @@ final class HuffmanDecoder {
           if (var5_intLifetime1 == 0) {
             MenuScreen.field_y = -1;
           }
-          gg.a((byte) -84);
+          ScreenPoint.updateSelectedRaidTarget((byte) -84);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -425,7 +425,7 @@ final class HuffmanDecoder {
     }
 
     /* Full JVM integer arguments; original narrow signature preserved. */
-    final static void mergeLeaderboardPageWithIntGuard(int param0, int param1, int param2, boolean param3, di[] param4) {
+    final static void mergeLeaderboardPageWithIntGuard(int param0, int param1, int param2, boolean param3, RenownRankingEntry[] param4) {
         int var7 = 0;
         RuntimeException stackIn_35_0 = null;
         StringBuilder stackIn_35_1 = null;
@@ -446,7 +446,7 @@ final class HuffmanDecoder {
             hi.field_c.field_H = 9;
           }
           if (fb.field_d == null) {
-            fb.field_d = new di[10];
+            fb.field_d = new RenownRankingEntry[10];
           }
           if (param2 != 22) {
             return;
@@ -487,7 +487,7 @@ final class HuffmanDecoder {
           if (var5_intLifetime1 == 0) {
             MenuScreen.field_y = -1;
           }
-          gg.a((byte) -84);
+          ScreenPoint.updateSelectedRaidTarget((byte) -84);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

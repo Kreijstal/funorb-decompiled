@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fk extends DungeonModalDialog {
+final class DungeonLoginDialog extends DungeonModalDialog {
     private RgbSprite field_m;
     private RgbSprite field_u;
     private RgbSprite field_n;
@@ -153,7 +153,7 @@ final class fk extends DungeonModalDialog {
         }
         DungeonAssaultScreen.drawRaiderStatBars(50 + this.field_k, this.field_j + 136, (Raider) (var5), 0);
         if (var5 != null) {
-          db.field_v.drawParagraph(((Raider) (var5)).field_n.field_F.toUpperCase(), 45 + this.field_k, this.field_j + 62, 139, 58, 16777215, -1, 1, 1, db.field_v.field_H);
+          DungeonOverviewScreen.field_v.drawParagraph(((Raider) (var5)).field_n.field_F.toUpperCase(), 45 + this.field_k, this.field_j + 62, 139, 58, 16777215, -1, 1, 1, DungeonOverviewScreen.field_v.field_H);
         }
     }
 
@@ -173,7 +173,7 @@ final class fk extends DungeonModalDialog {
         var5 = DungeonAssault.field_K;
         this.field_q = -1;
         super.a(param0);
-        this.field_q = this.b(hj.field_S, 27403, eh.field_h);
+        this.field_q = this.b(RaiderSelectionWidget.field_S, 27403, eh.field_h);
         if (DefaultTextWidgetRenderer.field_s == this.field_p) {
           this.a(true, (byte) 22);
         } else {
@@ -191,7 +191,7 @@ final class fk extends DungeonModalDialog {
                       if (var3.field_b.field_n == var3.field_b.field_i) {
                         var3.field_b.playOnceThenIdle(62, var3.field_n.field_u);
                         if (var3.field_n.field_p != null) {
-                          gd.a(64, var3.field_n.field_p);
+                          DungeonImageButton.playDungeonSoundEffect(64, var3.field_n.field_p);
                         }
                       }
                     }
@@ -217,7 +217,7 @@ final class fk extends DungeonModalDialog {
                   qd.field_c[var4.field_j]) {
                   var4.field_b.playOnceThenIdle(62, var4.field_n.field_t);
                   if (var4.field_n.field_p != null) {
-                    gd.a(64, var4.field_n.field_p);
+                    DungeonImageButton.playDungeonSoundEffect(64, var4.field_n.field_p);
                   }
                 }
               }
@@ -372,7 +372,7 @@ final class fk extends DungeonModalDialog {
             if (gm.field_d.field_a[var2] != null) {
               gm.field_d.field_a[var2].field_b.drawAnimation(60, var6 + 6, (byte) 102, var5 + 6, 60);
               DungeonAssaultScreen.drawRaiderStatusIndicators(72 + (var5 - 4), -4 + (var6 + 72), 3, gm.field_d.field_a[var2], 0);
-              var7 = (int)(64.0 * (te.c(mo.field_a, 10273 * var2, 0.015625) + 2.0));
+              var7 = (int)(64.0 * (ProceduralTextureGenerator.sampleOctaveNoise2D(mo.field_a, 10273 * var2, 0.015625) + 2.0));
               if (var7 < 0) {
                 var7 = 0;
               }
@@ -448,7 +448,7 @@ final class fk extends DungeonModalDialog {
         jh.b();
     }
 
-    fk(String param0, int param1) {
+    DungeonLoginDialog(String param0, int param1) {
         super(40, 40, 560, 380);
         rh discarded$0 = null;
         rh discarded$1 = null;

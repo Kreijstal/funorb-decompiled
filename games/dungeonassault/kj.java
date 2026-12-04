@@ -37,7 +37,7 @@ final class kj extends IntrusiveNode {
             return stackIn_8_0;
           }
           if (param1) {
-            stackIn_13_0 = gg.copyBytes((byte) 49, param2);
+            stackIn_13_0 = ScreenPoint.copyBytes((byte) 49, param2);
             return stackIn_13_0;
           }
           stackIn_11_0 = (byte[]) (param2);

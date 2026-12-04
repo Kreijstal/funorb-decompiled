@@ -200,8 +200,8 @@ final class IsometricDungeonViewport implements DungeonViewport {
                   var7 = 0;
                   break;
                 }
-                var5_array[var7] = hj.a((byte) 113, 12582912, var3_int, ArchiveSourceManager.field_d[var7]);
-                var6[var7] = hj.a((byte) 127, 65793, var3_int, AccountRegistrationPanel.field_P[var7]);
+                var5_array[var7] = RaiderSelectionWidget.blendRgbColors((byte) 113, 12582912, var3_int, ArchiveSourceManager.field_d[var7]);
+                var6[var7] = RaiderSelectionWidget.blendRgbColors((byte) 127, 65793, var3_int, AccountRegistrationPanel.field_P[var7]);
                 var7++;
               } while (var11 == 0);
               while (true) {
@@ -583,11 +583,11 @@ final class IsometricDungeonViewport implements DungeonViewport {
         }
     }
 
-    public final gg getTileScreenPosition(int param0, int param1) {
+    public final ScreenPoint getTileScreenPosition(int param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
-        gg stackIn_4_0 = null;
+        ScreenPoint stackIn_4_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = param0 % 7;
@@ -595,7 +595,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
           if (param1 != -15390) {
             this.a(-20, -18, 83, -99, 20, -65);
           }
-          stackIn_4_0 = new gg(-192 + (32 * (var3_int + var4) + this.field_q), 168 + (24 * (var4 - var3_int) + this.field_l));
+          stackIn_4_0 = new ScreenPoint(-192 + (32 * (var3_int + var4) + this.field_q), 168 + (24 * (var4 - var3_int) + this.field_l));
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1595,7 +1595,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
           } else {
             var3_int = 256;
           }
-          var3_int = (int)((double)var3_int + 48.0 * te.c(param1, mo.field_a, 0.03125));
+          var3_int = (int)((double)var3_int + 48.0 * ProceduralTextureGenerator.sampleOctaveNoise2D(param1, mo.field_a, 0.03125));
           if (param0 > -1) {
             this.field_n = (int[]) null;
           }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gg {
+final class ScreenPoint {
     static ba field_c;
     static long field_d;
     int field_b;
@@ -10,7 +10,7 @@ final class gg {
     static int[] field_a;
     static int[] field_g;
 
-    final static void a(byte param0) {
+    final static void updateSelectedRaidTarget(byte param0) {
         pp stackIn_3_0 = null;
         boolean stackIn_4_1 = false;
         pp stackIn_8_0 = null;
@@ -94,7 +94,7 @@ final class gg {
         field_g = null;
     }
 
-    final static void a(byte param0, String param1, String param2) {
+    final static void replaceLoginPanel(byte param0, String param1, String param2) {
         RuntimeException var3 = null;
         byte[] var4 = null;
         RuntimeException stackIn_8_0 = null;
@@ -113,7 +113,7 @@ final class gg {
             return;
           }
           var4 = (byte[]) null;
-          gg.copyBytes((byte) -64, (byte[]) null);
+          ScreenPoint.copyBytes((byte) -64, (byte[]) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -166,7 +166,7 @@ final class gg {
         }
     }
 
-    final static void b(int param0) {
+    final static void returnToLoginForm(int param0) {
         String var1 = null;
         if (!MenuScreen.field_t) {
           throw new IllegalStateException();
@@ -184,7 +184,7 @@ final class gg {
         }
     }
 
-    gg(int param0, int param1) {
+    ScreenPoint(int param0, int param1) {
         this.field_b = param1;
         this.field_f = param0;
     }

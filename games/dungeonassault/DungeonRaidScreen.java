@@ -21,7 +21,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
     private Raider field_y;
     private boolean field_v;
     private int field_C;
-    private hj[] field_z;
+    private RaiderSelectionWidget[] field_z;
     private String field_W;
     private int[] field_U;
     private boolean field_Q;
@@ -125,7 +125,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             this.setRaidMessage(rl.field_c, -8963);
             return;
           }
-          this.a(param1, true);
+          this.playRaiderActionSound(param1, true);
           this.a(var4, 114);
           this.field_y = null;
           return;
@@ -143,7 +143,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
     }
 
-    final static void b(byte param0) {
+    final static void serviceAudioAndPruneFinishedSounds(byte param0) {
         fa var1 = null;
         int var2 = DungeonAssault.field_K;
         fa var1Lifetime1;
@@ -195,7 +195,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             param1.field_c.playOnceThenIdle(29, param1.field_h.field_u);
           }
           if (null != param1.field_h.field_x) {
-            gd.a(64, param1.field_h.field_x);
+            DungeonImageButton.playDungeonSoundEffect(64, param1.field_h.field_x);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -281,7 +281,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         return;
     }
 
-    private final void i(int param0) {
+    private final void revealRaidEntranceAndShowSetup(int param0) {
         if (!this.field_Y.field_p.isBitSet(24, (byte) 115)) {
           this.resetDungeonTileAnimation(false, 24);
         }
@@ -289,14 +289,14 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         this.field_Y.setCombatMode(false, 64);
         int var2 = 72 / ((param0 - 17) / 53);
         this.setRaidMessage(SocketConnector.field_c, -8963);
-        this.field_b = (DungeonModalDialog) ((Object) new ro(this));
+        this.field_b = (DungeonModalDialog) ((Object) new RaidSetupAndResultsDialog(this));
     }
 
     public static void clearRaidScreenGlobals(int param0) {
         field_A = null;
         field_F = null;
         if (param0 != 10) {
-          DungeonRaidScreen.b((byte) -114);
+          DungeonRaidScreen.serviceAudioAndPruneFinishedSounds((byte) -114);
         }
         field_V = null;
         field_S = null;
@@ -308,7 +308,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             param0.field_c.startAnimation(li.field_h, param0.field_h.field_m, -10872);
           }
           if (null != param0.field_h.field_p) {
-            gd.a(64, param0.field_h.field_p);
+            DungeonImageButton.playDungeonSoundEffect(64, param0.field_h.field_p);
           }
           int var3_int = 51 % ((param1 + 47) / 49);
         } catch (RuntimeException runtimeException) {
@@ -327,7 +327,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         super.initializeScreen(param0);
         bl.a((byte) 98);
         for (var2_int = 0; var2_int < 6; var2_int++) {
-          np.field_I[var2_int] = 110 - la.field_b.field_H * (var2_int * 4) / 3;
+          DungeonWidgetContainer.field_I[var2_int] = 110 - la.field_b.field_H * (var2_int * 4) / 3;
         }
         jh.a(this.field_e);
         DungeonRaidScreen.a(this.field_e, 0, 0, 640, 480, 320, 240);
@@ -368,7 +368,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
     }
 
-    private final void a(Raider param0, boolean param1) {
+    private final void playRaiderActionSound(Raider param0, boolean param1) {
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -376,7 +376,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         RuntimeException var3 = null;
         try {
           if (null != param0.field_n.field_a) {
-            gd.a(64, param0.field_n.field_a);
+            DungeonImageButton.playDungeonSoundEffect(64, param0.field_n.field_a);
           }
           if (!param1) {
             this.field_B = (IntrusiveDeque) null;
@@ -397,7 +397,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
     }
 
     private final void e(byte param0) {
-        ro var3 = null;
+        RaidSetupAndResultsDialog var3 = null;
         ib.c(-107);
         int var2 = -56 % ((-42 - param0) / 52);
         if (this.field_Y.field_g == 1) {
@@ -405,8 +405,8 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         } else {
           if (this.field_Y.field_g == 4 ||
             this.field_Y.field_g == 3) {
-            gd.a(64, ef.field_d);
-            var3 = new ro(this);
+            DungeonImageButton.playDungeonSoundEffect(64, ef.field_d);
+            var3 = new RaidSetupAndResultsDialog(this);
             var3.d(2);
             this.field_b = (DungeonModalDialog) ((Object) var3);
           }
@@ -490,7 +490,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           }
           ((SpriteAnimationPlayer) (Object) stackIn_2_0).startAnimation(stackIn_3_1, param2.field_n.field_v, -10872);
           if (null != param2.field_n.field_g) {
-            gd.a(64, param2.field_n.field_g);
+            DungeonImageButton.playDungeonSoundEffect(64, param2.field_n.field_g);
           }
           if (param0 != 0) {
             DungeonRaidScreen.clearRaidScreenGlobals(-1);
@@ -586,7 +586,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             this.field_Y.field_h[var4_int] = var11;
             var12.field_c = new SpriteAnimationPlayer(var12.field_h.field_d);
             var8_int = param1.readUnsignedByte(true);
-            this.a(var8_int, -31959, var4_int);
+            this.revealRoomConnections(var8_int, -31959, var4_int);
           }
           if (!this.field_Y.field_p.isBitSet(var4_int, (byte) 77)) {
             this.resetDungeonTileAnimation(false, var4_int);
@@ -683,7 +683,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
 
     final void updateScreen(boolean param0) {
         int var3 = 0;
-        hj stackIn_33_0 = null;
+        RaiderSelectionWidget stackIn_33_0 = null;
         boolean stackIn_34_1 = false;
         pp stackIn_39_0 = null;
         boolean stackIn_40_1 = false;
@@ -695,11 +695,11 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         boolean stackIn_54_1 = false;
         boolean stackIn_62_1 = false;
         boolean stackIn_67_1 = false;
-        hj[] var2;
+        RaiderSelectionWidget[] var2;
         PacketBuffer var3_ref_ec;
-        hj var4;
+        RaiderSelectionWidget var4;
         int var5;
-        hj[] var6;
+        RaiderSelectionWidget[] var6;
         DungeonStatAllocationDialog var7;
         var5 = DungeonAssault.field_K;
         super.updateScreen(param0);
@@ -727,7 +727,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
         if (this.field_b != null &&
           this.field_b.field_d) {
-          if (this.field_b instanceof ro) {
+          if (this.field_b instanceof RaidSetupAndResultsDialog) {
             this.field_b.c(-123);
             AchievementIconEntry.a(11, -1, true, -62);
           } else {
@@ -740,7 +740,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                 var3_ref_ec.writeByte(6, this.field_y.field_j);
                 var3_ref_ec.writeByte(6, this.field_y.field_e);
                 var3_ref_ec.writeByte(6, this.field_y.field_g);
-                this.a(this.field_y, true);
+                this.playRaiderActionSound(this.field_y, true);
                 this.a(var3_ref_ec, 118);
               }
             }
@@ -802,7 +802,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         try {
           if (param0.field_h != null &&
             null != param0.field_h.field_a) {
-            gd.a(64, param0.field_h.field_a);
+            DungeonImageButton.playDungeonSoundEffect(64, param0.field_h.field_a);
           }
           this.f((byte) -128);
           if (param1 < 32) {
@@ -891,10 +891,10 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             this.field_u = var3;
           }
         }
-        this.field_s = this.field_R.getTileIndexAtPosition(hj.field_S, param0 + 19089, eh.field_h);
+        this.field_s = this.field_R.getTileIndexAtPosition(RaiderSelectionWidget.field_S, param0 + 19089, eh.field_h);
         if (DefaultTextWidgetRenderer.field_s != null) {
           if (this.field_J == DefaultTextWidgetRenderer.field_s) {
-            gd.a(Bzip2State.field_z, param0 - 2, 1, false);
+            DungeonImageButton.a(Bzip2State.field_z, param0 - 2, 1, false);
           }
           if (this.field_K == DefaultTextWidgetRenderer.field_s) {
             AchievementIconEntry.a(11, -1, true, -23);
@@ -926,14 +926,14 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             this.field_Y.canUseRaiderAbility(param0 - 2, this.field_Y.field_u)) {
             this.a((byte) -94, this.field_Y.field_u);
           }
-          if (DefaultTextWidgetRenderer.field_s instanceof hj) {
-            var18 = ((hj) (DefaultTextWidgetRenderer.field_s)).field_V;
+          if (DefaultTextWidgetRenderer.field_s instanceof RaiderSelectionWidget) {
+            var18 = ((RaiderSelectionWidget) (DefaultTextWidgetRenderer.field_s)).field_V;
             var2 = var18;
             if (this.field_y == null &&
               var18 != null && (this.field_Y.field_k != 4 ||
               !ByteArrayPoolSupport.field_g) && (var18.field_o & 6) == 0 && (this.field_Y.field_k == 8 ||
               this.field_Y.field_k == 4)) {
-              this.b((byte) 119, var18);
+              this.selectActiveRaider((byte) 119, var18);
               this.setRaidMessage(pi.field_g, param0 - 8965);
               this.m(param0 ^ 94);
               gh.a(2, 11);
@@ -1133,8 +1133,8 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                 var12 = param1.readUnsignedByte(true);
                 this.field_Y.field_h[var7] = var9_ref_ai;
                 this.field_Y.field_h[var8_int] = var11;
-                this.a(var10, -31959, var7);
-                this.a(var12, -31959, var8_int);
+                this.revealRoomConnections(var10, -31959, var7);
+                this.revealRoomConnections(var12, -31959, var8_int);
               }
               if (!this.field_Y.field_p.isBitSet(var7, (byte) 71)) {
                 this.resetDungeonTileAnimation(false, var7);
@@ -1163,7 +1163,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
               var17.field_b.startAnimation(li.field_h, var17.field_n.field_l, -10872);
               param1.position = var6;
               if (null != var17.field_n.field_g) {
-                gd.a(64, var17.field_n.field_g);
+                DungeonImageButton.playDungeonSoundEffect(64, var17.field_n.field_g);
               }
               var4.field_b = new SpriteAnimationPlayer(var15.field_n.field_e, var15.field_n.field_t, ModalDialog.field_M);
             }
@@ -1175,7 +1175,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
               var8.field_c = new SpriteAnimationPlayer(var8.field_h.field_d);
               var9 = param1.readUnsignedByte(true);
               this.field_Y.field_h[var7] = var8;
-              this.a(var9, -31959, var7);
+              this.revealRoomConnections(var9, -31959, var7);
             }
             if (!this.field_Y.field_p.isBitSet(var7, (byte) 93)) {
               this.resetDungeonTileAnimation(false, var7);
@@ -1233,7 +1233,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         try {
           param0.field_b.startAnimation(li.field_h, param0.field_n.field_l, -10872);
           if (param0.field_n.field_g != null) {
-            gd.a(64, param0.field_n.field_g);
+            DungeonImageButton.playDungeonSoundEffect(64, param0.field_n.field_g);
           }
           if (param1 > -120) {
             String var4 = (String) null;
@@ -1257,7 +1257,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         int var2Lifetime1;
         var4 = DungeonAssault.field_K;
         if (13 == mm.field_t) {
-          gd.a(Bzip2State.field_z, 0, 1, false);
+          DungeonImageButton.a(Bzip2State.field_z, 0, 1, false);
         } else {
           if (DualLinkNode.field_k) {
             if (this.field_Y.field_u != null &&
@@ -1282,7 +1282,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
               if (var2 != var3_int) {
                 this.field_Y.field_A[var1] = new Raider(var1, var3_int);
                 this.field_Y.field_A[var1].field_b = new SpriteAnimationPlayer(this.field_Y.field_A[var1].field_n.field_e);
-                this.b((byte) 47, this.field_Y.field_A[var1]);
+                this.selectActiveRaider((byte) 47, this.field_Y.field_A[var1]);
               }
             }
             if (this.field_u != -1 &&
@@ -1331,7 +1331,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             if (null == param1.field_n.field_p) {
               return;
             }
-            gd.a(64, param1.field_n.field_p);
+            DungeonImageButton.playDungeonSoundEffect(64, param1.field_n.field_p);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1369,7 +1369,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         if (param0 != 1) {
           field_F = (String) null;
         }
-        gd.a(64, ef.field_d);
+        DungeonImageButton.playDungeonSoundEffect(64, ef.field_d);
         var3 = 0;
         for (var4 = 0; var4 < 4; var4++) {
           if ((param1 & 1 << var4) != 0) {
@@ -1495,7 +1495,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             var6.writeByte(6, this.field_G);
           }
           if (var7 != 0) {
-            this.a(param0, true);
+            this.playRaiderActionSound(param0, true);
             this.a(var6, 110);
             this.refreshRaidPhaseMessage(27989);
           }
@@ -1520,7 +1520,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
     }
 
-    private final void b(byte param0, Raider param1) {
+    private final void selectActiveRaider(byte param0, Raider param1) {
         String[] var3 = null;
         String var4 = null;
         String[] var5 = null;
@@ -1532,7 +1532,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         try {
           this.field_Y.field_u = param1;
           this.b(2, param1);
-          MenuSelectionInput.field_a = jn.a(this.field_Y.field_u.field_n.field_F.toUpperCase(), np.field_I, -73, la.field_b);
+          MenuSelectionInput.field_a = jn.a(this.field_Y.field_u.field_n.field_F.toUpperCase(), DungeonWidgetContainer.field_I, -73, la.field_b);
           if (this.field_Y.field_u.field_n.field_s != -1) {
             var5 = this.field_Y.field_u.field_n.field_d;
             var3 = var5;
@@ -1601,7 +1601,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           this.a((byte) -110, var5, true);
           if (this.field_Y.field_h[this.field_Y.field_B].field_a == 2) {
             if (!ByteArrayPoolSupport.field_g) {
-              this.i(94);
+              this.revealRaidEntranceAndShowSetup(94);
             } else {
               gh.a(17, 11);
             }
@@ -1648,7 +1648,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         this.field_q.showTooltipSprite(var7, 0, true, 116, -var7.field_v + this.field_q.field_y >> 1);
     }
 
-    private final void a(int param0, int param1, int param2) {
+    private final void revealRoomConnections(int param0, int param1, int param2) {
         if (param1 != -31959) {
           this.releaseScreenResources();
         }
@@ -1974,7 +1974,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         if (var16 != null) {
           DungeonRaidScreen.drawDungeonTilePreview(518, 57, var16);
           if (var16 != ac.field_n) {
-            ig.field_b = jn.a(var16.field_h.field_z.toUpperCase(), np.field_I, -122, la.field_b);
+            ig.field_b = jn.a(var16.field_h.field_z.toUpperCase(), DungeonWidgetContainer.field_I, -122, la.field_b);
             ac.field_n = var16;
           }
           var5 = 85;
@@ -2075,7 +2075,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         if (ByteArrayPoolSupport.field_g) {
           EmailValidationError.a(0);
         }
-        if (hj.field_S != -1) {
+        if (RaiderSelectionWidget.field_S != -1) {
           if (!this.f(true)) {
           }
           oh.a((byte) 17);
@@ -2096,7 +2096,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         var4 = DungeonAssault.field_K;
         if (this.field_w) {
           ac.field_B.writeCipheredByte((byte) -101, 62);
-          if (nf.field_A) {
+          if (QuickChatPhraseDefinition.field_A) {
             return;
           }
         }
@@ -2106,19 +2106,19 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
         if (ByteArrayPoolSupport.field_g &&
           kd.field_c == 17) {
-          gd.a(0, param0 ^ 17158, 4, param1);
+          DungeonImageButton.a(0, param0 ^ 17158, 4, param1);
         } else {
           if (DungeonTooltip.hasNonzeroOption(param0 ^ -17159, GrowableIntArray.field_e)) {
             var3 = param1 ? 1 : 0;
             stackIn_19_0 = (ve.a(false)) ? 12 : 0;
-            gd.a(stackIn_19_0, 0, 9, var3 != 0);
+            DungeonImageButton.a(stackIn_19_0, 0, 9, var3 != 0);
           } else {
             if (!ve.a(false)) {
               var3 = param1 ? 1 : 0;
               stackIn_15_0 = (ve.a(false)) ? 12 : 0;
-              gd.a(stackIn_15_0, param0 ^ 17158, 0, var3 != 0);
+              DungeonImageButton.a(stackIn_15_0, param0 ^ 17158, 0, var3 != 0);
             } else {
-              gd.a(0, 0, 12, param1);
+              DungeonImageButton.a(0, 0, 12, param1);
             }
           }
         }
@@ -2244,7 +2244,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         int stackIn_65_1 = 0;
         Object var2;
         int var3;
-        gg var4_ref_gg;
+        ScreenPoint var4_ref_gg;
         int var4;
         int var5;
         int var4Lifetime1;
@@ -2255,8 +2255,8 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           return false;
         }
         var2 = null;
-        if (ProgressDialog.field_ob instanceof hj) {
-          var2 = ((hj) (ProgressDialog.field_ob)).field_V;
+        if (ProgressDialog.field_ob instanceof RaiderSelectionWidget) {
+          var2 = ((RaiderSelectionWidget) (ProgressDialog.field_ob)).field_V;
         }
         var3 = this.field_y.field_n.field_s;
         if (!param0) {
@@ -2282,9 +2282,9 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
               var4 = 0;
             }
             if (var4 != 0) {
-              fj.field_d[0].draw(hj.field_S - 16, eh.field_h - 16);
+              fj.field_d[0].draw(RaiderSelectionWidget.field_S - 16, eh.field_h - 16);
             } else {
-              fj.field_d[1].draw(hj.field_S - 16, eh.field_h - 16);
+              fj.field_d[1].draw(RaiderSelectionWidget.field_S - 16, eh.field_h - 16);
             }
             return true;
           }
@@ -2305,9 +2305,9 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
               var4Lifetime2 = 0;
             }
             if (var4Lifetime2 == 0) {
-              fj.field_d[1].draw(hj.field_S - 16, eh.field_h - 16);
+              fj.field_d[1].draw(RaiderSelectionWidget.field_S - 16, eh.field_h - 16);
             } else {
-              fj.field_d[0].draw(-16 + hj.field_S, -16 + eh.field_h);
+              fj.field_d[0].draw(-16 + RaiderSelectionWidget.field_S, -16 + eh.field_h);
             }
             return true;
           }
@@ -2335,9 +2335,9 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             }
             var4Lifetime1Lifetime1 = stackIn_64_0 & stackIn_65_1;
             if (var4Lifetime1Lifetime1 == 0) {
-              bf.field_e[1].draw(-16 + hj.field_S, -16 + eh.field_h);
+              bf.field_e[1].draw(-16 + RaiderSelectionWidget.field_S, -16 + eh.field_h);
             } else {
-              bf.field_e[0].draw(-16 + hj.field_S, eh.field_h - 16);
+              bf.field_e[0].draw(-16 + RaiderSelectionWidget.field_S, eh.field_h - 16);
             }
             return true;
           }
@@ -2345,20 +2345,20 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             this.field_G == -1) {
             if ((((Raider) (var2)).field_o & 4) != 0 &&
               ((Raider) (var2)).field_g > 0) {
-              AccountNameAvailabilityValidator.field_r.draw(hj.field_S - 16, eh.field_h - 16);
+              AccountNameAvailabilityValidator.field_r.draw(RaiderSelectionWidget.field_S - 16, eh.field_h - 16);
             } else {
-              AccountNameAvailabilityValidator.field_r.drawSilhouette(-16 + hj.field_S, eh.field_h - 16, 4210752);
+              AccountNameAvailabilityValidator.field_r.drawSilhouette(-16 + RaiderSelectionWidget.field_S, eh.field_h - 16, 4210752);
             }
             return true;
           }
           if (var3 == ob.field_Zb &&
             this.field_G == -1 &&
-            hj.field_S != -1) {
+            RaiderSelectionWidget.field_S != -1) {
             if (var2 != this.field_y &&
               (((Raider) (var2)).field_o & 6) == 0) {
-              bf.field_e[0].draw(-16 + hj.field_S, -16 + eh.field_h);
+              bf.field_e[0].draw(-16 + RaiderSelectionWidget.field_S, -16 + eh.field_h);
             } else {
-              bf.field_e[1].draw(hj.field_S - 16, -16 + eh.field_h);
+              bf.field_e[1].draw(RaiderSelectionWidget.field_S - 16, -16 + eh.field_h);
             }
             return true;
           }
@@ -2393,7 +2393,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           this.field_Y.field_o = ((PacketBuffer) ((Object) var2)).readUnsignedMedium(-118);
           this.field_Y.field_y = ((PacketBuffer) ((Object) var2)).readUnsignedMedium(-97);
           this.field_Y.field_l = ((PacketBuffer) ((Object) var2)).readUnsignedMedium(-119);
-          this.i(104);
+          this.revealRaidEntranceAndShowSetup(104);
           return true;
         }
         if (hc.field_c == 68) {
@@ -2411,9 +2411,9 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
     final void c(byte param0) {
         this.setRaidMessage(StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_C)}, ProgressDialog.field_qb, 30496), -8963);
         if (param0 >= -107) {
-          DungeonRaidScreen.b((byte) 51);
+          DungeonRaidScreen.serviceAudioAndPruneFinishedSounds((byte) 51);
         }
-        gd.a(64, EmailFormatValidator.field_n);
+        DungeonImageButton.playDungeonSoundEffect(64, EmailFormatValidator.field_n);
         this.e((byte) -119);
     }
 
@@ -2536,10 +2536,10 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
     }
 
     private final void a(boolean param0, PacketBuffer param1, int param2) {
-        ro dupTemp$3 = null;
+        RaidSetupAndResultsDialog dupTemp$3 = null;
         int var4_int = 0;
         int var5 = 0;
-        ro var6 = null;
+        RaidSetupAndResultsDialog var6 = null;
         int var7 = 0;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
@@ -2551,10 +2551,10 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           var4_int = 18 % ((71 - param2) / 49);
           this.field_C = param1.readUnsignedShort(0);
           var5 = param1.readUnsignedByte(true);
-          if (this.field_b instanceof ro) {
-            var6 = (ro) (this.field_b);
+          if (this.field_b instanceof RaidSetupAndResultsDialog) {
+            var6 = (RaidSetupAndResultsDialog) (this.field_b);
           } else {
-            dupTemp$3 = new ro(this);
+            dupTemp$3 = new RaidSetupAndResultsDialog(this);
             var6 = dupTemp$3;
             this.field_b = (DungeonModalDialog) ((Object) dupTemp$3);
           }
@@ -2685,11 +2685,11 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         this.field_K = ValidationStatusWidget.a(476 + (-jm.field_i.field_y + 164 >> 1), 8 + (32 - jm.field_i.field_v >> 1), IntrusiveNode.field_c, jm.field_i, -109, FullscreenNoticeType.field_a);
         var3 = 424;
         this.field_M = new nn(false);
-        this.field_z = new hj[4];
+        this.field_z = new RaiderSelectionWidget[4];
         for (var4 = 0; 4 > var4; var4++) {
           if (null != this.field_Y.field_A[var4]) {
-            this.field_z[var4] = new hj(this.field_Y, this.field_Y.field_A[var4], 10 + 42 * var4, var3);
-            this.field_M.a((gd) (this.field_z[var4]), (byte) -20);
+            this.field_z[var4] = new RaiderSelectionWidget(this.field_Y, this.field_Y.field_A[var4], 10 + 42 * var4, var3);
+            this.field_M.a((DungeonImageButton) (this.field_z[var4]), (byte) -20);
             this.field_p.addFirst(this.field_z[var4], false);
           }
         }
@@ -2755,16 +2755,16 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           if (var6.field_h.field_g == 1) {
             if (36864 != var5_int) {
               if (20480 == var5_int) {
-                var9 = new oc(var7, var6, true, ba.field_d);
+                var9 = new RaidEncounterDialog(var7, var6, true, ba.field_d);
               } else {
                 if (0 != (var5_int & 2048)) {
-                  var9 = new oc(var7, var6, false, vb.field_a);
+                  var9 = new RaidEncounterDialog(var7, var6, false, vb.field_a);
                 } else {
-                  var9 = new oc(var7, var6, false, GrowableIntArray.field_c);
+                  var9 = new RaidEncounterDialog(var7, var6, false, GrowableIntArray.field_c);
                 }
               }
             } else {
-              var9 = new oc(var7, var6, true, UsernameLoginCredentials.field_l);
+              var9 = new RaidEncounterDialog(var7, var6, true, UsernameLoginCredentials.field_l);
             }
           } else {
             if (2 == var6.field_h.field_g) {
@@ -2772,7 +2772,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
               var8Lifetime1 = stackIn_17_0;
               if (var6.field_h.a((byte) -54, 7) &&
                 var8Lifetime1 != 0) {
-                var9 = new oc(var7, var6, false, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var6.field_h.field_z}, DirectByteStorage.field_i, 30496));
+                var9 = new RaidEncounterDialog(var7, var6, false, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var6.field_h.field_z}, DirectByteStorage.field_i, 30496));
                 decompiledFrameRemainder0 = false;
               }
               else {
@@ -2797,12 +2797,12 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                 if (var6.field_h.a((byte) -74, 3) &&
                   (var5_int & 16384) == 0) {
                   if ((4096 & var5_int) != 0) {
-                    var9 = new oc(var7, var6, true, var10 + " " + fc.field_e);
+                    var9 = new RaidEncounterDialog(var7, var6, true, var10 + " " + fc.field_e);
                   } else {
                     if ((var5_int & 2048) == 0) {
-                      var9 = new oc(var7, var6, false, var10 + " " + GrowableIntArray.field_c);
+                      var9 = new RaidEncounterDialog(var7, var6, false, var10 + " " + GrowableIntArray.field_c);
                     } else {
-                      var9 = new oc(var7, var6, false, var10 + " " + vb.field_a);
+                      var9 = new RaidEncounterDialog(var7, var6, false, var10 + " " + vb.field_a);
                     }
                   }
                   decompiledFrameRemainder0 = false;
@@ -2810,7 +2810,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                 else {
                   if (var6.field_h.a((byte) -107, 15) &&
                     0 == (16384 & var5_int)) {
-                    var9 = new oc(var7, var6, true, var10 + " " + qj.field_d);
+                    var9 = new RaidEncounterDialog(var7, var6, true, var10 + " " + qj.field_d);
                     decompiledFrameRemainder0 = false;
                   }
                   else {
@@ -2846,7 +2846,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                           var10 = var19;
                           if (var13 <= 0 &&
                             var12 != 0) {
-                            var9 = new oc(var7, var6, true, var19 + " " + RegistrationAgreementPane.field_K);
+                            var9 = new RaidEncounterDialog(var7, var6, true, var19 + " " + RegistrationAgreementPane.field_K);
                             decompiledFrameCompleted2 = false;
                             break;
                           }
@@ -2858,7 +2858,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                           }
                           if (var13 == 0 &&
                             var12 != 0) {
-                            var9 = new oc(var7, var6, true, var10 + " " + IsometricDungeonViewport.field_p);
+                            var9 = new RaidEncounterDialog(var7, var6, true, var10 + " " + IsometricDungeonViewport.field_p);
                             decompiledFrameCompleted1 = false;
                             break;
                           }
@@ -2872,7 +2872,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                       }
                       if (var13 <= 0 &&
                         var12 == 0) {
-                        var9 = new oc(var7, var6, false, var10 + " " + RaiderDefinition.field_i);
+                        var9 = new RaidEncounterDialog(var7, var6, false, var10 + " " + RaiderDefinition.field_i);
                         decompiledFrameCompleted0 = false;
                         break;
                       }
@@ -2889,15 +2889,15 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
               if (var6.field_h.field_g == 3) {
                 if (var6.field_h.a((byte) -122, 10)) {
                   if (var5_int == 36864) {
-                    var9 = new oc(var7, var6, true, np.field_G);
+                    var9 = new RaidEncounterDialog(var7, var6, true, DungeonWidgetContainer.field_G);
                   } else {
-                    var9 = new oc(var7, var6, false, ah.field_a);
+                    var9 = new RaidEncounterDialog(var7, var6, false, ah.field_a);
                   }
                 } else {
                   if (var5_int != 36864) {
-                    var9 = new oc(var7, var6, false, ResourceArchive.field_b);
+                    var9 = new RaidEncounterDialog(var7, var6, false, ResourceArchive.field_b);
                   } else {
-                    var9 = new oc(var7, var6, true, AwtRasterBuffer.field_c);
+                    var9 = new RaidEncounterDialog(var7, var6, true, AwtRasterBuffer.field_c);
                   }
                 }
               } else {
@@ -2912,11 +2912,11 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             }
             stackIn_95_0 = var9;
             stackIn_96_1 = (param0);
-            ((oc) (stackIn_95_0)).field_t = stackIn_96_1;
-            ((oc) (var9)).field_B = var5_int;
+            ((RaidEncounterDialog) (stackIn_95_0)).field_t = stackIn_96_1;
+            ((RaidEncounterDialog) (var9)).field_B = var5_int;
             this.field_b = (DungeonModalDialog) (var9);
-            ((oc) (var9)).field_w = this;
-            ((oc) (var9)).field_q = param2;
+            ((RaidEncounterDialog) (var9)).field_w = this;
+            ((RaidEncounterDialog) (var9)).field_q = param2;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -3064,7 +3064,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             }
           }
           if (this.field_Y.field_u != null) {
-            this.b((byte) 70, this.field_Y.field_u);
+            this.selectActiveRaider((byte) 70, this.field_Y.field_u);
           }
           for (var4Lifetime2 = 0; var4Lifetime2 < 49; var4Lifetime2++) {
             if (this.field_Y.field_p.isBitSet(var4Lifetime2, (byte) 96)) {

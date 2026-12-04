@@ -424,7 +424,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         try {
           var4 = (pm) (li.field_a.beginBackward(-24172));
           while (var4 != null) {
-            ro.a(var4, param0, param1 + 236);
+            RaidSetupAndResultsDialog.a(var4, param0, param1 + 236);
             var4 = (pm) (li.field_a.nextBackward(4));
           }
           if (param1 != -112) {

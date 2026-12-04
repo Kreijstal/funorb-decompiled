@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class u extends gd {
+final class u extends DungeonImageButton {
     static ad field_U;
     static cf[] field_T;
     static int field_P;
@@ -76,8 +76,8 @@ final class u extends gd {
           var19 = this.field_Q.field_F;
           var4 = var19;
           var5 = ib.a(this.field_Q, 918);
-          var6 = jn.a(var19, new int[]{140, 88}, -78, db.field_v);
-          var7 = var6.length * db.field_v.field_H + la.field_b.field_H + 42;
+          var6 = jn.a(var19, new int[]{140, 88}, -78, DungeonOverviewScreen.field_v);
+          var7 = var6.length * DungeonOverviewScreen.field_v.field_H + la.field_b.field_H + 42;
           if (0 >= pb.field_G) {
             stackIn_7_0 = (0 != (1 & this.field_Q.field_x)) ? 1 : 0;
           } else {
@@ -142,7 +142,7 @@ final class u extends gd {
           jh.b();
           var16 = rb.a(16, var12, 255, (byte) 99);
           var17 = rb.a(16, var12, 16711680, (byte) -128);
-          this.a(var12, var11, var17, var13, (byte) 106, var16);
+          this.setButtonStateSprites(var12, var11, var17, var13, (byte) 106, var16);
           this.field_n = (DungeonTooltip) ((Object) new fc(this.field_Q));
           if (var10 == 0) {
             return;

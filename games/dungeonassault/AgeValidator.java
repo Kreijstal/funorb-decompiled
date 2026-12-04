@@ -253,7 +253,7 @@ final class AgeValidator extends TextFieldValidator {
           var1[ob.field_Ob] = an.field_F;
           var1[ob.field_Qb] = ob.field_oc;
           var1[ob.field_Lb] = sp.field_g;
-          var1[ob.field_mc] = np.field_z;
+          var1[ob.field_mc] = DungeonWidgetContainer.field_z;
           var1[ob.field_dc] = li.field_f;
           var1[ob.field_Vb] = vb.field_b;
           var1[ob.field_Zb] = ob.field_Rb;
@@ -261,7 +261,7 @@ final class AgeValidator extends TextFieldValidator {
           var1[ob.field_Sb] = vc.field_d;
           var1[ob.field_Ib] = lg.field_d;
           var1[ob.field_Gb] = HuffmanDecoder.field_d;
-          var1[ob.field_pc] = hj.field_P;
+          var1[ob.field_pc] = RaiderSelectionWidget.field_P;
           var1[ob.field_gc] = ModalDialog.field_N;
           var1[ob.field_bc] = BoundedRandomAccessFile.field_f;
           var1[ob.field_ec] = pm.field_k;
@@ -350,7 +350,7 @@ final class AgeValidator extends TextFieldValidator {
             hp.field_b[7].field_G = var4Lifetime6;
           }
           var3_ref_StringLifetime7 = jl.field_b;
-          var4Lifetime7 = hj.field_ab;
+          var4Lifetime7 = RaiderSelectionWidget.field_ab;
           if (null != hp.field_b[8]) {
             hp.field_b[8].field_G = var4Lifetime7;
             hp.field_b[8].field_F = var3_ref_StringLifetime7;
@@ -428,7 +428,7 @@ final class AgeValidator extends TextFieldValidator {
             hp.field_b[20].field_G = var4Lifetime19;
           }
           var3_ref_StringLifetime20 = bo.field_Mb;
-          var4Lifetime20 = pk.field_q;
+          var4Lifetime20 = DungeonConfirmationDialog.field_q;
           if (hp.field_b[21] != null) {
             hp.field_b[21].field_F = var3_ref_StringLifetime20;
             hp.field_b[21].field_G = var4Lifetime20;
@@ -463,7 +463,7 @@ final class AgeValidator extends TextFieldValidator {
             hp.field_b[26].field_F = var3_ref_StringLifetime25;
             hp.field_b[26].field_G = var4Lifetime25;
           }
-          var3_ref_StringLifetime26 = ro.field_m;
+          var3_ref_StringLifetime26 = RaidSetupAndResultsDialog.field_m;
           var4Lifetime26 = DelegatingCanvas.field_l;
           if (hp.field_b[27] != null) {
             hp.field_b[27].field_G = var4Lifetime26;
@@ -594,9 +594,9 @@ final class AgeValidator extends TextFieldValidator {
             gh.field_i[9].field_z = var3_ref_StringLifetime43;
             gh.field_i[9].field_o = var5Lifetime9;
           }
-          var3_ref_StringLifetime44 = dd.field_z;
+          var3_ref_StringLifetime44 = HorizontalScrollbar.field_z;
           var4Lifetime44 = fa.field_k;
-          var5Lifetime10 = nf.field_w;
+          var5Lifetime10 = QuickChatPhraseDefinition.field_w;
           if (gh.field_i[10] != null) {
             gh.field_i[10].field_z = var3_ref_StringLifetime44;
             gh.field_i[10].field_t = var4Lifetime44;
@@ -851,7 +851,7 @@ final class AgeValidator extends TextFieldValidator {
           InteractiveWidget.field_H.a("<col=FF0000>" + qk.field_d + "</col>", -111, "attack");
           InteractiveWidget.field_H.a("<col=0A7500>" + dj.field_c + "</col>", param0 + 23590, "defence");
           InteractiveWidget.field_H.a("<col=21634A>" + pm.field_n + "</col>", -114, "dodge");
-          InteractiveWidget.field_H.a("<col=00A7D2>" + nf.field_x + "</col>", 59, "sneak");
+          InteractiveWidget.field_H.a("<col=00A7D2>" + QuickChatPhraseDefinition.field_x + "</col>", 59, "sneak");
           InteractiveWidget.field_H.a("<col=9F70CF>" + BufferedSocket.field_a + "</col>", 93, "snare");
           InteractiveWidget.field_H.a("<col=7B633A>" + eg.field_f + "</col>", 116, "detect");
           InteractiveWidget.field_H.a(lh.field_b, -114, "charge");
@@ -860,7 +860,7 @@ final class AgeValidator extends TextFieldValidator {
           InteractiveWidget.field_H.a(PasswordValidator.field_m, 69, "useskill");
           InteractiveWidget.field_H.a("<img=1>", 104, "command");
           InteractiveWidget.field_H.a("<col=FF0000>", -117, "highlight");
-          InteractiveWidget.field_H.a(ClientException.a(gg.field_e, -1), param0 ^ 23494, "raider");
+          InteractiveWidget.field_H.a(ClientException.a(ScreenPoint.field_e, -1), param0 ^ 23494, "raider");
           InteractiveWidget.field_H.a(ClientException.a(AccountRequestState.field_a, param0 ^ 23486), -107, "monster");
           InteractiveWidget.field_H.a(ClientException.a(DungeonAssault.field_H, -1), 74, "trap");
           InteractiveWidget.field_H.a(ClientException.a(DisplayMode.field_e, -1), -106, "guardian");
@@ -1253,15 +1253,15 @@ final class AgeValidator extends TextFieldValidator {
                 DungeonTooltip.field_b[me.field_f].draw(269, 340);
                 return;
               }
-              if (hj.field_S > -DelegatingCanvas.field_c.field_y + 269 &&
-                hj.field_S < 269) {
+              if (RaiderSelectionWidget.field_S > -DelegatingCanvas.field_c.field_y + 269 &&
+                RaiderSelectionWidget.field_S < 269) {
                 DelegatingCanvas.field_c.drawAdditive(269 - DelegatingCanvas.field_c.field_E - 1, var2Lifetime4 - 1, var3Lifetime5);
                 DelegatingCanvas.field_c.drawAdditive(-DelegatingCanvas.field_c.field_E + 269 + 1, -1 + var2Lifetime4, var3Lifetime5);
                 DelegatingCanvas.field_c.drawAdditive(-DelegatingCanvas.field_c.field_E + 269 - 1, 1 + var2Lifetime4, var3Lifetime5);
                 DelegatingCanvas.field_c.drawAdditive(269 - DelegatingCanvas.field_c.field_E + 1, 1 + var2Lifetime4, var3Lifetime5);
               } else {
-                if (hj.field_S > 586 &&
-                  DelegatingCanvas.field_c.field_y + 586 > hj.field_S) {
+                if (RaiderSelectionWidget.field_S > 586 &&
+                  DelegatingCanvas.field_c.field_y + 586 > RaiderSelectionWidget.field_S) {
                   al.field_j.drawAdditive(585, -1 + var2Lifetime4, var3Lifetime5);
                   al.field_j.drawAdditive(587, var2Lifetime4 - 1, var3Lifetime5);
                   al.field_j.drawAdditive(585, 1 + var2Lifetime4, var3Lifetime5);

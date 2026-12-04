@@ -542,7 +542,7 @@ class ok extends ko {
         if (la.field_g == 0) {
           this.field_I = 0;
         }
-        stackIn_33_1 = (!im.field_a) && (hj.field_S >= SoftwareRasterizer.field_j) && (SoftwareRasterizer.field_h > hj.field_S) && (eh.field_h >= SoftwareRasterizer.field_f) && (SoftwareRasterizer.field_e > eh.field_h);
+        stackIn_33_1 = (!im.field_a) && (RaiderSelectionWidget.field_S >= SoftwareRasterizer.field_j) && (SoftwareRasterizer.field_h > RaiderSelectionWidget.field_S) && (eh.field_h >= SoftwareRasterizer.field_f) && (SoftwareRasterizer.field_e > eh.field_h);
         this.field_V = stackIn_33_1;
         stackIn_38_1 = (this.field_V) && (la.field_g == this.field_I) && (param4);
         this.field_hb = stackIn_38_1;
@@ -562,7 +562,7 @@ class ok extends ko {
         SoftwareRasterizer.setClip(var8, var9, var10, var11);
         if (this.field_I != 0 &&
           this.field_bb) {
-          this.field_gb = -param1 - this.field_db + hj.field_S;
+          this.field_gb = -param1 - this.field_db + RaiderSelectionWidget.field_S;
           this.field_D = -param3 + (eh.field_h - this.field_N);
           if (0 > this.field_gb) {
             this.field_gb = 0;

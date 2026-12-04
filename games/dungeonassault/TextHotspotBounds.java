@@ -143,7 +143,7 @@ final class TextHotspotBounds extends IntrusiveNode {
               if (d.field_g.field_b == var4) {
                 stackIn_46_0 = om.field_d;
               } else {
-                stackIn_46_0 = gd.field_G;
+                stackIn_46_0 = DungeonImageButton.field_G;
               }
               var9 = stackIn_46_0;
               var1_int = var1_int + field_j;

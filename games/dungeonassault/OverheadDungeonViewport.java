@@ -22,10 +22,10 @@ final class OverheadDungeonViewport implements DungeonViewport {
         RuntimeException decompiledCaughtException = null;
         var4 = DungeonAssault.field_K;
         try {
-          var1_int = gg.field_a[0];
+          var1_int = ScreenPoint.field_a[0];
           var2 = 1;
-          while (gg.field_a.length > var2) {
-            var3 = gg.field_a[var2];
+          while (ScreenPoint.field_a.length > var2) {
+            var3 = ScreenPoint.field_a[var2];
             ArrayBlockSupport.copyIntRange(ContentTransitionDialog.field_yb, var2 << 4, ContentTransitionDialog.field_yb, var1_int, var3);
             var1_int = var1_int + var3;
             var2++;
@@ -99,13 +99,13 @@ final class OverheadDungeonViewport implements DungeonViewport {
         }
     }
 
-    public final gg getTileScreenPosition(int param0, int param1) {
+    public final ScreenPoint getTileScreenPosition(int param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
-        gg stackIn_4_0 = null;
+        ScreenPoint stackIn_4_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = bl.field_d[3].field_y;
@@ -115,7 +115,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
           if (param1 != -15390) {
             this.field_a = 43;
           }
-          stackIn_4_0 = new gg(var5 * var4 + (this.field_a + var3_int) + 16, var6 * var4 + var3_int + (this.field_d + 16));
+          stackIn_4_0 = new ScreenPoint(var5 * var4 + (this.field_a + var3_int) + 16, var6 * var4 + var3_int + (this.field_d + 16));
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

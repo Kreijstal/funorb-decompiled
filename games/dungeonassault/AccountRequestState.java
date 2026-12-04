@@ -53,7 +53,7 @@ final class AccountRequestState {
           if (gh.field_f) {
             ik.field_e.releaseScreenResources();
             gh.field_f = false;
-            nf.field_A = false;
+            QuickChatPhraseDefinition.field_A = false;
             ik.field_e = null;
           }
           if (IntrusiveNodeHashTable.field_a) {

@@ -45,20 +45,20 @@ final class jg {
 
     final static ba[] b(byte param0) {
         if (param0 == 24) {
-          return new ba[]{ba.field_e, gg.field_c, rl.field_j};
+          return new ba[]{ba.field_e, ScreenPoint.field_c, rl.field_j};
         }
         field_a = (ef) null;
-        return new ba[]{ba.field_e, gg.field_c, rl.field_j};
+        return new ba[]{ba.field_e, ScreenPoint.field_c, rl.field_j};
     }
 
     final static boolean a(boolean param0, int param1, int param2, int param3, int param4) {
         if (param0) {
           return false;
         }
-        if (param1 > hj.field_S) {
+        if (param1 > RaiderSelectionWidget.field_S) {
           return false;
         }
-        if (hj.field_S >= param3 + param1) {
+        if (RaiderSelectionWidget.field_S >= param3 + param1) {
           return false;
         }
         if (param4 > eh.field_h) {

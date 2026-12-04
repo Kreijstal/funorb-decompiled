@@ -31,9 +31,9 @@ final class up {
         int var3Lifetime1;
         int var4Lifetime1;
         jn.field_n.a(100, false);
-        if (hj.field_S != -1) {
+        if (RaiderSelectionWidget.field_S != -1) {
           DungeonAssaultScreen.field_l = eh.field_h << 16;
-          DungeonAssaultScreen.field_f = hj.field_S << 16;
+          DungeonAssaultScreen.field_f = RaiderSelectionWidget.field_S << 16;
           var1 = -DungeonAssaultScreen.field_n + DungeonAssaultScreen.field_f;
           var2 = DungeonAssaultScreen.field_l - DungeonAssaultScreen.field_c;
           var3 = MidiPcmStream.a(true, (var2 >> 12) * (var2 >> 12) + (var1 >> 12) * (var1 >> 12)) >> 6;
@@ -48,9 +48,9 @@ final class up {
             DungeonAssaultScreen.field_j = 14 * DungeonAssaultScreen.field_j >> 4;
             DungeonAssaultScreen.field_a = DungeonAssaultScreen.field_a * 14 >> 4;
           }
-          DungeonAssaultScreen.field_n = DungeonAssaultScreen.field_n + (int)(1048576.0 * te.a(mo.field_a));
+          DungeonAssaultScreen.field_n = DungeonAssaultScreen.field_n + (int)(1048576.0 * ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a));
           var4 = 100 / ((param0 - 46) / 52);
-          DungeonAssaultScreen.field_c = DungeonAssaultScreen.field_c + (int)(te.a(mo.field_a ^ 773223) * 1048576.0);
+          DungeonAssaultScreen.field_c = DungeonAssaultScreen.field_c + (int)(ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a ^ 773223) * 1048576.0);
           DungeonAssaultScreen.field_c = DungeonAssaultScreen.field_c + DungeonAssaultScreen.field_j;
           DungeonAssaultScreen.field_n = DungeonAssaultScreen.field_n + DungeonAssaultScreen.field_a;
           return;
@@ -69,9 +69,9 @@ final class up {
           DungeonAssaultScreen.field_j = 14 * DungeonAssaultScreen.field_j >> 4;
           DungeonAssaultScreen.field_a = DungeonAssaultScreen.field_a * 14 >> 4;
         }
-        DungeonAssaultScreen.field_n = DungeonAssaultScreen.field_n + (int)(1048576.0 * te.a(mo.field_a));
+        DungeonAssaultScreen.field_n = DungeonAssaultScreen.field_n + (int)(1048576.0 * ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a));
         var4Lifetime1 = 100 / ((param0 - 46) / 52);
-        DungeonAssaultScreen.field_c = DungeonAssaultScreen.field_c + (int)(te.a(mo.field_a ^ 773223) * 1048576.0);
+        DungeonAssaultScreen.field_c = DungeonAssaultScreen.field_c + (int)(ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a ^ 773223) * 1048576.0);
         DungeonAssaultScreen.field_c = DungeonAssaultScreen.field_c + DungeonAssaultScreen.field_j;
         DungeonAssaultScreen.field_n = DungeonAssaultScreen.field_n + DungeonAssaultScreen.field_a;
     }

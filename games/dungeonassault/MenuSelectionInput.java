@@ -444,7 +444,7 @@ final class MenuSelectionInput {
           if (AccountNameAvailabilityValidator.field_t == 2) {
             d.field_g.initializeSelection(false, param0, -1, -1);
           } else {
-            d.field_g.initializeSelection(false, param0, 0, EmailValidationError.a(-776726687, hj.field_S, eh.field_h));
+            d.field_g.initializeSelection(false, param0, 0, EmailValidationError.a(-776726687, RaiderSelectionWidget.field_S, eh.field_h));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

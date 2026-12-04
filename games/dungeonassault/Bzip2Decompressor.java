@@ -49,7 +49,7 @@ final class Bzip2Decompressor {
         var3 = param0.field_b;
         var4 = param0.field_L;
         var5 = param0.field_c;
-        var15 = hj.field_W;
+        var15 = RaiderSelectionWidget.field_W;
         var14 = var15;
         var6 = var14;
         var7 = param0.field_t;
@@ -151,7 +151,7 @@ final class Bzip2Decompressor {
         param0.field_b = var3;
         param0.field_L = var4;
         param0.field_c = var5;
-        hj.field_W = var6;
+        RaiderSelectionWidget.field_W = var6;
         param0.field_t = var7;
         param0.field_G = var8;
         param0.field_a = var9;
@@ -227,8 +227,8 @@ final class Bzip2Decompressor {
         var24 = null;
         var25 = null;
         param0.field_o = 1;
-        if (hj.field_W == null) {
-          hj.field_W = new int[param0.field_o * 100000];
+        if (RaiderSelectionWidget.field_W == null) {
+          RaiderSelectionWidget.field_W = new int[param0.field_o * 100000];
         }
         var26 = 1;
         while (true) {
@@ -399,14 +399,14 @@ final class Bzip2Decompressor {
                 param0.field_i[var4] = param0.field_i[var4] + param0.field_i[var4 - 1];
               }
               for (var4 = 0; var4 < var14; var4++) {
-                var1 = (byte)(hj.field_W[var4] & 255);
+                var1 = (byte)(RaiderSelectionWidget.field_W[var4] & 255);
                 dupTemp$1 = param0.field_i[var1 & 255];
-                hj.field_W[dupTemp$1] = hj.field_W[dupTemp$1] | var4 << 8;
+                RaiderSelectionWidget.field_W[dupTemp$1] = RaiderSelectionWidget.field_W[dupTemp$1] | var4 << 8;
                 param0.field_i[var1 & 255] = param0.field_i[var1 & 255] + 1;
               }
-              param0.field_t = hj.field_W[param0.field_I] >> 8;
+              param0.field_t = RaiderSelectionWidget.field_W[param0.field_I] >> 8;
               param0.field_L = 0;
-              param0.field_t = hj.field_W[param0.field_t];
+              param0.field_t = RaiderSelectionWidget.field_W[param0.field_t];
               param0.field_c = (byte)(param0.field_t & 255);
               param0.field_t = param0.field_t >> 8;
               param0.field_L = param0.field_L + 1;
@@ -470,7 +470,7 @@ final class Bzip2Decompressor {
               }
               dupTemp$0 = param0.field_C[var1 & 255] & 255;
               param0.field_s[dupTemp$0] = param0.field_s[dupTemp$0] + 1;
-              hj.field_W[var14] = param0.field_C[var1 & 255] & 255;
+              RaiderSelectionWidget.field_W[var14] = param0.field_C[var1 & 255] & 255;
               var14++;
               if (var12 == 0) {
                 var11++;
@@ -527,7 +527,7 @@ final class Bzip2Decompressor {
             var1 = param0.field_C[param0.field_y[param0.field_m[0]] & 255];
             param0.field_s[var1 & 255] = param0.field_s[var1 & 255] + var15;
             while (var15 > 0) {
-              hj.field_W[var14] = var1 & 255;
+              RaiderSelectionWidget.field_W[var14] = var1 & 255;
               var14++;
               var15--;
             }

@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class ScrollableWidgetContainer extends np {
+final class ScrollableWidgetContainer extends DungeonWidgetContainer {
     private VerticalScrollbar field_T;
     static String field_R;
     private int field_S;

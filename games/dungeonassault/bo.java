@@ -69,13 +69,13 @@ final class bo extends ok {
         if (PacketBuffer.field_k != null) {
           PacketBuffer.loadGameInterfaceText(PacketBuffer.field_k, false);
           PacketBuffer.field_k = null;
-          nf.d(0);
+          QuickChatPhraseDefinition.resetFrameTimingHistory(0);
           SecondaryNodeDequeIterator.field_i = MidiNoteMask.a(3, (byte) 34);
           mi.field_e = MidiNoteMask.a(4, (byte) 34);
-          hj.field_Z = bg.a(true, 9, false, false, true);
-          np.field_A = MidiNoteMask.a(10, (byte) 34);
-          ImageProducerRasterBuffer.field_p = bg.a(true, 11, false, false, true);
-          sb.field_a = bg.a(true, 12, false, false, true);
+          RaiderSelectionWidget.field_Z = RenownRankingsScreen.a(true, 9, false, false, true);
+          DungeonWidgetContainer.field_A = MidiNoteMask.a(10, (byte) 34);
+          ImageProducerRasterBuffer.field_p = RenownRankingsScreen.a(true, 11, false, false, true);
+          sb.field_a = RenownRankingsScreen.a(true, 12, false, false, true);
           GuestPlayConfirmationForm.field_W = MidiNoteMask.a(13, (byte) 34);
           DualLinkNode.field_r = MidiNoteMask.a(14, (byte) 34);
           AsyncUrlDownload.field_k = MidiNoteMask.a(15, (byte) 34);
@@ -85,14 +85,14 @@ final class bo extends ok {
           MatchingFieldValidator.field_s.a(AnimatedTooltipDisplay.field_w, "basic", qk.field_c, StripedProgressWidget.field_I, -108);
           MatchingFieldValidator.field_s.a(AnimatedTooltipDisplay.field_w, "lobby", qk.field_c, StripedProgressWidget.field_I, -110);
           MatchingFieldValidator.field_s.a(AnimatedTooltipDisplay.field_w, "lobby", qk.field_c, gh.field_c, -83);
-          MatchingFieldValidator.field_s.a(qk.field_c, 237, AnimatedTooltipDisplay.field_w, hj.field_Z);
+          MatchingFieldValidator.field_s.a(qk.field_c, 237, AnimatedTooltipDisplay.field_w, RaiderSelectionWidget.field_Z);
           MatchingFieldValidator.field_s.a(qk.field_c, 237, AnimatedTooltipDisplay.field_w, sb.field_a);
           MatchingFieldValidator.field_s.a(StripedProgressWidget.field_L, 237, nb.field_b, ImageProducerRasterBuffer.field_p);
           MatchingFieldValidator.field_s.a(mp.field_c, "roman20", ModalDialog.field_L, StripedProgressWidget.field_I, -109);
           MatchingFieldValidator.field_s.a(mp.field_c, "roman20", ModalDialog.field_L, gh.field_c, -101);
           MatchingFieldValidator.field_s.a(mp.field_c, "roman12", ModalDialog.field_L, StripedProgressWidget.field_I, -93);
           MatchingFieldValidator.field_s.a(mp.field_c, "roman12", ModalDialog.field_L, gh.field_c, -128);
-          MatchingFieldValidator.field_s.a(ModalDialog.field_L, 237, mp.field_c, np.field_A);
+          MatchingFieldValidator.field_s.a(ModalDialog.field_L, 237, mp.field_c, DungeonWidgetContainer.field_A);
           MatchingFieldValidator.field_s.a(wo.field_h, 237, rl.field_k, GuestPlayConfirmationForm.field_W);
           MatchingFieldValidator.field_s.a(wo.field_h, 237, rl.field_k, DualLinkNode.field_r);
           MatchingFieldValidator.field_s.a(SecondaryNodeDequeIterator.field_f, 237, LabeledWidgetContainer.field_P, AsyncUrlDownload.field_k);
@@ -103,10 +103,10 @@ final class bo extends ok {
         }
         SecondaryNodeDequeIterator.field_i = MidiNoteMask.a(3, (byte) 34);
         mi.field_e = MidiNoteMask.a(4, (byte) 34);
-        hj.field_Z = bg.a(true, 9, false, false, true);
-        np.field_A = MidiNoteMask.a(10, (byte) 34);
-        ImageProducerRasterBuffer.field_p = bg.a(true, 11, false, false, true);
-        sb.field_a = bg.a(true, 12, false, false, true);
+        RaiderSelectionWidget.field_Z = RenownRankingsScreen.a(true, 9, false, false, true);
+        DungeonWidgetContainer.field_A = MidiNoteMask.a(10, (byte) 34);
+        ImageProducerRasterBuffer.field_p = RenownRankingsScreen.a(true, 11, false, false, true);
+        sb.field_a = RenownRankingsScreen.a(true, 12, false, false, true);
         GuestPlayConfirmationForm.field_W = MidiNoteMask.a(13, (byte) 34);
         DualLinkNode.field_r = MidiNoteMask.a(14, (byte) 34);
         AsyncUrlDownload.field_k = MidiNoteMask.a(15, (byte) 34);
@@ -116,14 +116,14 @@ final class bo extends ok {
         MatchingFieldValidator.field_s.a(AnimatedTooltipDisplay.field_w, "basic", qk.field_c, StripedProgressWidget.field_I, -108);
         MatchingFieldValidator.field_s.a(AnimatedTooltipDisplay.field_w, "lobby", qk.field_c, StripedProgressWidget.field_I, -110);
         MatchingFieldValidator.field_s.a(AnimatedTooltipDisplay.field_w, "lobby", qk.field_c, gh.field_c, -83);
-        MatchingFieldValidator.field_s.a(qk.field_c, 237, AnimatedTooltipDisplay.field_w, hj.field_Z);
+        MatchingFieldValidator.field_s.a(qk.field_c, 237, AnimatedTooltipDisplay.field_w, RaiderSelectionWidget.field_Z);
         MatchingFieldValidator.field_s.a(qk.field_c, 237, AnimatedTooltipDisplay.field_w, sb.field_a);
         MatchingFieldValidator.field_s.a(StripedProgressWidget.field_L, 237, nb.field_b, ImageProducerRasterBuffer.field_p);
         MatchingFieldValidator.field_s.a(mp.field_c, "roman20", ModalDialog.field_L, StripedProgressWidget.field_I, -109);
         MatchingFieldValidator.field_s.a(mp.field_c, "roman20", ModalDialog.field_L, gh.field_c, -101);
         MatchingFieldValidator.field_s.a(mp.field_c, "roman12", ModalDialog.field_L, StripedProgressWidget.field_I, -93);
         MatchingFieldValidator.field_s.a(mp.field_c, "roman12", ModalDialog.field_L, gh.field_c, -128);
-        MatchingFieldValidator.field_s.a(ModalDialog.field_L, 237, mp.field_c, np.field_A);
+        MatchingFieldValidator.field_s.a(ModalDialog.field_L, 237, mp.field_c, DungeonWidgetContainer.field_A);
         MatchingFieldValidator.field_s.a(wo.field_h, 237, rl.field_k, GuestPlayConfirmationForm.field_W);
         MatchingFieldValidator.field_s.a(wo.field_h, 237, rl.field_k, DualLinkNode.field_r);
         MatchingFieldValidator.field_s.a(SecondaryNodeDequeIterator.field_f, 237, LabeledWidgetContainer.field_P, AsyncUrlDownload.field_k);
@@ -147,7 +147,7 @@ final class bo extends ok {
     }
 
     final static void g(int param0) {
-        mc.a((byte) 86, 8, gb.field_e);
+        mc.a((byte) 86, 8, QuickChatPhraseRepository.field_e);
         if (param0 != 1) {
           field_Gb = (String[]) null;
           if (ve.a(false)) {

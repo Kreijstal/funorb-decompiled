@@ -5,7 +5,7 @@ final class cd {
     private String field_a;
     static boolean field_b;
     static IntrusiveDeque field_g;
-    static gd field_d;
+    static DungeonImageButton field_d;
     private boolean field_c;
     static String field_h;
     static int field_e;

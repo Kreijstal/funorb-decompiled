@@ -114,7 +114,7 @@ final class VerticalScrollbar extends DungeonWidget {
           if (param0 != 5189) {
             VerticalScrollbar.c(66, -39, (byte) -110);
           }
-          fk.reloadAppletPage(param0 ^ 5137, param1);
+          DungeonLoginDialog.reloadAppletPage(param0 ^ 5137, param1);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "pd.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -144,7 +144,7 @@ final class VerticalScrollbar extends DungeonWidget {
         GrowableIntArray.a(var5, AchievementIconEntry.field_q, var4, (byte) 99);
         GrowableIntArray.a(this.field_F + var5 + 10, TextTooltip.field_f, var4, (byte) 99);
         for (var6 = 0; var6 < 7; var6++) {
-          te.b(var6 + (6 + var4), var5 + 11, this.field_F - 2, DialogMessagePane.field_M);
+          ProceduralTextureGenerator.drawVerticalNoiseLine(var6 + (6 + var4), var5 + 11, this.field_F - 2, DialogMessagePane.field_M);
         }
         for (var6Lifetime1 = 0; var6Lifetime1 < 3; var6Lifetime1++) {
           DungeonAssaultScreen.b(-var6Lifetime1 + var4 + 5, 11 + var5, this.field_F - 2, 0, 192 - var6Lifetime1 * 64);

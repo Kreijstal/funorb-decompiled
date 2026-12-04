@@ -2,14 +2,14 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ie extends IntrusiveNode {
-    gd field_m;
+    DungeonImageButton field_m;
     static int[] field_k;
     static RgbSprite field_l;
     static RgbSprite field_i;
     static String field_n;
     static String[] field_j;
 
-    ie(gd param0) {
+    ie(DungeonImageButton param0) {
         try {
           this.field_m = param0;
         } catch (RuntimeException runtimeException) {

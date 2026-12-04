@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class np extends DungeonWidget {
+class DungeonWidgetContainer extends DungeonWidget {
     static String field_G;
     static String[] field_z;
     static DungeonWidget field_M;
@@ -72,7 +72,7 @@ class np extends DungeonWidget {
         }
     }
 
-    final static String b(int param0, int param1) {
+    final static String formatDungeonTimestamp(int param0, int param1) {
         if (param0 != 3) {
           field_F = (RgbSprite) null;
           return k.a((byte) -122, 3, 3, param1);
@@ -82,9 +82,9 @@ class np extends DungeonWidget {
 
     final static void d(byte param0) {
         String var2 = (String) null;
-        gg.a((byte) -92, (String) null, AgeValidator.field_m);
+        ScreenPoint.replaceLoginPanel((byte) -92, (String) null, AgeValidator.field_m);
         if (param0 < 45) {
-          np.b(25, 106);
+          DungeonWidgetContainer.formatDungeonTimestamp(25, 106);
         }
     }
 
@@ -128,7 +128,7 @@ class np extends DungeonWidget {
         }
     }
 
-    np(int param0, int param1, int param2, int param3) {
+    DungeonWidgetContainer(int param0, int param1, int param2, int param3) {
         super(param0, param1, param2, param3, 0);
         this.field_N = true;
     }
@@ -378,7 +378,7 @@ class np extends DungeonWidget {
           return (DungeonWidget) (this);
         }
         var7 = (java.applet.Applet) null;
-        np.setAppletStartupMarker((byte) 33, (java.applet.Applet) null);
+        DungeonWidgetContainer.setAppletStartupMarker((byte) 33, (java.applet.Applet) null);
         if (this.field_J == null) {
           return (DungeonWidget) (this);
         }

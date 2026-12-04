@@ -6,7 +6,7 @@ final class fm {
     static IntrusiveDeque field_b;
     private fm field_c;
     static int[] field_h;
-    static gb field_f;
+    static QuickChatPhraseRepository field_f;
     static String field_l;
     static String field_j;
     static String field_d;
@@ -71,7 +71,7 @@ final class fm {
           return le.field_d;
         }
         if (17 == param1) {
-          return gd.field_A;
+          return DungeonImageButton.field_A;
         }
         if (param1 == 18) {
           return df.field_e;
@@ -157,8 +157,8 @@ final class fm {
             for (var5 = 0; var5 < 64; var5++) {
               var4[var5] = mp.bitwiseOr(65793 * (var5 + 24), -2147483648);
             }
-            var5_ref_cn = te.a(param1, param2, var4, 16, 8, 0.125);
-            StripedProgressWidget.field_E = new NormalMappedSprite(var5_ref_cn, te.b(param1, param2, 0.125));
+            var5_ref_cn = ProceduralTextureGenerator.buildNoiseTexture(param1, param2, var4, 16, 8, 0.125);
+            StripedProgressWidget.field_E = new NormalMappedSprite(var5_ref_cn, ProceduralTextureGenerator.buildNoiseNormalMap(param1, param2, 0.125));
           }
           var4_int = -(param1 / 2) + 320;
           var5Lifetime1 = -(param2 / 2) + 240;
@@ -241,7 +241,7 @@ final class fm {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 > -55) {
-            field_f = (gb) null;
+            field_f = (QuickChatPhraseRepository) null;
           }
           var2_int = param0.readUnsignedByte(true);
           stackIn_5_0 = (var2_int == 1) ? 1 : 0;

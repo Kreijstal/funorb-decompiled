@@ -40,12 +40,12 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             if (var4 == 45) {
               if (var3 == 0 ||
                 var3 == var2_int - 1) {
-                stackIn_16_0 = np.field_E;
+                stackIn_16_0 = DungeonWidgetContainer.field_E;
                 return stackIn_16_0;
               }
             } else {
               if (qj.field_b.indexOf(var4) == -1) {
-                stackIn_20_0 = np.field_E;
+                stackIn_20_0 = DungeonWidgetContainer.field_E;
                 return stackIn_20_0;
               }
             }

@@ -735,7 +735,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("loading", 97);
                 if (var2 != null) {
-                  bg.field_t = dj.a(var2, false);
+                  RenownRankingsScreen.field_t = dj.a(var2, false);
                 }
                 var2 = rp.a("offline", 48);
                 if (null != var2) {
@@ -1087,7 +1087,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("invaliduserorpass", 86);
                 if (var2 != null) {
-                  fk.field_s = dj.a(var2, false);
+                  DungeonLoginDialog.field_s = dj.a(var2, false);
                 }
                 var2 = rp.a("pleasetryagain", 61);
                 if (null != var2) {
@@ -1205,15 +1205,15 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("quittowebsite", param0 + 27163);
                 if (var2 != null) {
-                  db.field_u = dj.a(var2, false);
+                  DungeonOverviewScreen.field_u = dj.a(var2, false);
                 }
                 var2 = rp.a("connectionrestored", 100);
                 if (var2 != null) {
-                  gd.field_J = dj.a(var2, false);
+                  DungeonImageButton.field_J = dj.a(var2, false);
                 }
                 var2 = rp.a("warning_ifyouquit", 108);
                 if (null != var2) {
-                  gd.field_D = dj.a(var2, false);
+                  DungeonImageButton.field_D = dj.a(var2, false);
                 }
                 var2 = rp.a("warning_ifyouquitorleavepage", 121);
                 if (var2 != null) {
@@ -1469,7 +1469,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("create_password", 56);
                 if (null != var2) {
-                  fk.field_r = dj.a(var2, false);
+                  DungeonLoginDialog.field_r = dj.a(var2, false);
                 }
                 var2 = rp.a("create_password_confirm", 85);
                 if (var2 != null) {
@@ -1561,7 +1561,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("login_create_tooltip", 122);
                 if (null != var2) {
-                  hj.field_U = dj.a(var2, false);
+                  RaiderSelectionWidget.field_U = dj.a(var2, false);
                 }
                 var2 = rp.a("login_justplay_tooltip", 123);
                 if (null != var2) {
@@ -1673,7 +1673,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("create_alert_passrepeated", param0 ^ -27058);
                 if (var2 != null) {
-                  di.field_k = dj.a(var2, false);
+                  RenownRankingEntry.field_k = dj.a(var2, false);
                 }
                 var2 = rp.a("create_alert_passlength", param0 + 27138);
                 if (null != var2) {
@@ -3333,7 +3333,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var6 = (this.field_s >> 1) + (this.field_v + param3);
           var8 = this.field_M.getValidationStatus((byte) -127);
           if (ub.field_s == var8 ||
-            oc.field_A == var8) {
+            RaidEncounterDialog.field_A == var8) {
             var7 = sl.field_c[0];
             var9 = var7.field_E << 1;
             var10 = var7.field_G << 1;

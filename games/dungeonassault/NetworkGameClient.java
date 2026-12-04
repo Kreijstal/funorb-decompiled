@@ -197,7 +197,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             CrossfadingMidiPcmStream.a(7, (byte) -112);
           }
           if (CombatState.field_w[8]) {
-            hj.g(-59);
+            RaiderSelectionWidget.g(-59);
           }
         }
         return var2;
@@ -404,7 +404,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   BufferedRandomAccessFile.a(!param0);
                 }
               } else {
-                pk.d(126);
+                DungeonConfirmationDialog.d(126);
               }
             }
           } else {
@@ -496,7 +496,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   AccountNameAvailabilityValidator.field_n = 10;
                   AsyncUrlDownload.field_l = false;
                 } else {
-                  nf.a(var5_intLifetime2, true, SocketArchiveNetworkClient.field_v);
+                  QuickChatPhraseDefinition.a(var5_intLifetime2, true, SocketArchiveNetworkClient.field_v);
                   SocketArchiveNetworkClient.field_v = null;
                 }
               }
@@ -532,7 +532,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             ac.field_B.writeCipheredByte((byte) -90, 17);
           }
           if (var4 == 11) {
-            fk.reloadAppletPage(84, DebouncedFieldValidator.c(true));
+            DungeonLoginDialog.reloadAppletPage(84, DebouncedFieldValidator.c(true));
           }
           if (var4 == 12) {
             oe.a(ao.a(-21), DebouncedFieldValidator.c(true), (byte) 94);
@@ -643,7 +643,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             this.field_v = false;
             AsyncUrlDownload.a(122);
             TextLayout.a(param1 + 73);
-            nf.a(2, true, ResizableModalDialog.field_V);
+            QuickChatPhraseDefinition.a(2, true, ResizableModalDialog.field_V);
             DelegatingCanvas.a((byte) -105);
             DefaultTextWidgetRenderer.field_c = true;
             EmailValidationError.field_a = 15000L + kd.correctedCurrentTimeMillis(-2456);
@@ -672,20 +672,20 @@ abstract class NetworkGameClient extends GameAppletShell {
               TextLayout.a(param1 + 73);
               if (3 != gm.field_c) {
                 if (gm.field_c == 4) {
-                  nf.a(256, true, OverheadDungeonViewport.field_e);
+                  QuickChatPhraseDefinition.a(256, true, OverheadDungeonViewport.field_e);
                 } else {
                   if (gm.field_c == 2) {
-                    nf.a(256, true, ul.field_b);
+                    QuickChatPhraseDefinition.a(256, true, ul.field_b);
                   } else {
                     if (gm.field_c != 5) {
-                      nf.a(256, true, ClientException.field_b);
+                      QuickChatPhraseDefinition.a(256, true, ClientException.field_b);
                     } else {
-                      nf.a(5, true, ScrollableWidgetContainer.field_W);
+                      QuickChatPhraseDefinition.a(5, true, ScrollableWidgetContainer.field_W);
                     }
                   }
                 }
               } else {
-                nf.a(256, true, InteractiveWidget.field_D);
+                QuickChatPhraseDefinition.a(256, true, InteractiveWidget.field_D);
               }
               DefaultTextWidgetRenderer.field_c = true;
             }
@@ -746,7 +746,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               if (GuestPlayConfirmationForm.field_U.tryLoadGroupByName(false, "")) {
                 ValidationStatusIcon.loadSharedInterfaceText(param1 ^ 27014, GuestPlayConfirmationForm.field_U);
                 GuestPlayConfirmationForm.field_U = null;
-                nf.d(0);
+                QuickChatPhraseDefinition.resetFrameTimingHistory(0);
               }
             } else {
               GuestPlayConfirmationForm.field_U = null;
@@ -761,15 +761,15 @@ abstract class NetworkGameClient extends GameAppletShell {
           fl.a(-43, ib.field_b)) {
           jm.a(false);
           am.b(112);
-          IsometricDungeonViewport.field_e = bg.field_t;
+          IsometricDungeonViewport.field_e = RenownRankingsScreen.field_t;
           oj.field_b = false;
           RaiderDefinition.initializeGameUiAssets(param1 ^ -8099, InstructionsScreen.field_u, ib.field_b, ld.field_g, GameAppletShell.field_b);
-          if (np.field_D ||
+          if (DungeonWidgetContainer.field_D ||
             null != mi.field_d) {
             stackIn_102_0 = 8192;
-            stackIn_103_1 = !(np.field_D);
+            stackIn_103_1 = !(DungeonWidgetContainer.field_D);
             stackIn_105_2 = mi.field_d;
-            stackIn_106_3 = !(np.field_D);
+            stackIn_106_3 = !(DungeonWidgetContainer.field_D);
             BufferedRandomAccessFile.a(stackIn_102_0, stackIn_103_1, stackIn_105_2, stackIn_106_3);
           }
           if (f.field_d) {
@@ -784,7 +784,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           InstructionsScreen.field_u = null;
           GameAppletShell.field_b = null;
           qj.a((java.applet.Applet) (this), (byte) 89);
-          nf.d(0);
+          QuickChatPhraseDefinition.resetFrameTimingHistory(0);
           dk.field_c = 10;
         }
         if (dk.field_c == 10) {
@@ -855,7 +855,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             this.showErrorPage((byte) -112, "reconnect");
           }
           TextLayout.a(-1);
-          nf.a(var2, true, SocketArchiveNetworkClient.field_v);
+          QuickChatPhraseDefinition.a(var2, true, SocketArchiveNetworkClient.field_v);
           DefaultTextWidgetRenderer.field_c = true;
           EmailValidationError.field_a = 15000L + kd.correctedCurrentTimeMillis(-2456);
           return var2;

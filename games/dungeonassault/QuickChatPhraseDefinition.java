@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nf extends DualLinkNode {
+final class QuickChatPhraseDefinition extends DualLinkNode {
     int[] field_D;
     static String field_w;
     static int field_y;
@@ -15,7 +15,7 @@ final class nf extends DualLinkNode {
 
     public static void e(byte param0) {
         if (param0 < 83) {
-          nf.d(-70);
+          QuickChatPhraseDefinition.resetFrameTimingHistory(-70);
         }
         field_w = null;
         field_C = null;
@@ -23,7 +23,7 @@ final class nf extends DualLinkNode {
         field_x = null;
     }
 
-    final static void d(int param0) {
+    final static void resetFrameTimingHistory(int param0) {
         int var1_int = 0;
         int var2 = DungeonAssault.field_K;
         int var1_intLifetime1;
@@ -41,7 +41,7 @@ final class nf extends DualLinkNode {
         }
     }
 
-    final String c(byte param0) {
+    final String getQuickChatPhrasePreview(byte param0) {
         int var3 = 0;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -53,7 +53,7 @@ final class nf extends DualLinkNode {
         }
         if (param0 >= -65) {
           CharSequence[] var5 = (CharSequence[]) null;
-          nf.a((CharSequence[]) null, (byte) 85);
+          QuickChatPhraseDefinition.joinCharSequences((CharSequence[]) null, (byte) 85);
         }
         StringBuilder discarded$0 = var6.append(this.field_z[0]);
         for (var3 = 1; this.field_z.length > var3; var3++) {
@@ -63,7 +63,7 @@ final class nf extends DualLinkNode {
         return var2.toString();
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void decodeQuickChatPhrase(PacketBuffer param0, int param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_8_0 = null;
@@ -81,7 +81,7 @@ final class nf extends DualLinkNode {
             if (var3_int == 0) {
               return;
             }
-            this.a(param0, 32768, var3_int);
+            this.decodeQuickChatPhraseField(param0, 32768, var3_int);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -97,7 +97,7 @@ final class nf extends DualLinkNode {
         }
     }
 
-    final void d(byte param0) {
+    final void markLinkedQuickChatPhrasesGlobal(byte param0) {
         int var2 = 0;
         int var3 = DungeonAssault.field_K;
         if (param0 > -4) {
@@ -174,7 +174,7 @@ final class nf extends DualLinkNode {
         }
     }
 
-    private final void a(PacketBuffer param0, int param1, int param2) {
+    private final void decodeQuickChatPhraseField(PacketBuffer param0, int param1, int param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_23_0 = null;
@@ -222,7 +222,7 @@ final class nf extends DualLinkNode {
             }
           }
           if (param1 != 32768) {
-            this.d((byte) 59);
+            this.markLinkedQuickChatPhrasesGlobal((byte) 59);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -254,7 +254,7 @@ final class nf extends DualLinkNode {
             if (param0 == 8) {
               param0 = 2;
               if (!MenuScreen.field_t) {
-                param2 = fk.field_s;
+                param2 = DungeonLoginDialog.field_s;
               } else {
                 param2 = d.field_b;
               }
@@ -298,10 +298,10 @@ final class nf extends DualLinkNode {
         }
     }
 
-    nf() {
+    QuickChatPhraseDefinition() {
     }
 
-    final static String a(CharSequence[] param0, byte param1) {
+    final static String joinCharSequences(CharSequence[] param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String stackIn_1_0 = null;

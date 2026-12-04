@@ -309,7 +309,7 @@ abstract class TextLayout {
             }
             var1_int = 1;
           }
-          RaiderDefinition.field_h.updatePointerSelection(-7734, ProgressDialog.c(AchievementIconEntry.field_k, param0 ^ 2118074, SoundCache.field_c), ProgressDialog.c(eh.field_h, 2113632, hj.field_S));
+          RaiderDefinition.field_h.updatePointerSelection(-7734, ProgressDialog.c(AchievementIconEntry.field_k, param0 ^ 2118074, SoundCache.field_c), ProgressDialog.c(eh.field_h, 2113632, RaiderSelectionWidget.field_S));
           if (RaiderDefinition.field_h.isActivationRequested(param0 - 4689)) {
             var1_int = 1;
           }

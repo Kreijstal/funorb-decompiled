@@ -105,7 +105,7 @@ final class jn implements WidgetRenderer {
           for (var6 = 0; var6 < var4_int; var6++) {
             var9[var6] = new String(wk.field_a[var6]);
           }
-          ig.a(var10, (byte) -121);
+          ig.carryTextColorAcrossLines(var10, (byte) -121);
           stackIn_15_0 = var5;
           return stackIn_15_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {

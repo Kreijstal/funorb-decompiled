@@ -37,14 +37,14 @@ class DualLinkNode extends IntrusiveNode {
         try {
           var5_int = 0;
           while (true) {
-            if (gg.field_a.length <= var5_int) {
+            if (ScreenPoint.field_a.length <= var5_int) {
               if (param2) {
                 return;
               }
               field_j = (String[]) null;
               return;
             }
-            param0 = gg.field_a[var5_int];
+            param0 = ScreenPoint.field_a[var5_int];
             var6 = var5_int << 4;
             while (true) {
               incrementValue$0 = param0;
@@ -85,18 +85,18 @@ class DualLinkNode extends IntrusiveNode {
     final static void a(int param0) {
         ModalDialog.field_K = new fm(InteractiveWidget.field_H);
         le.field_b = new gn[25][];
-        le.field_b[0] = SoundCache.a(-27711, new String[][]{RichTextWidget.field_J, nf.field_C});
+        le.field_b[0] = SoundCache.a(-27711, new String[][]{RichTextWidget.field_J, QuickChatPhraseDefinition.field_C});
         le.field_b[1] = SoundCache.a(-27711, new String[][]{rl.field_e, DiskArchiveRequest.field_J});
         int var1 = -50 % ((30 - param0) / 40);
         le.field_b[2] = SoundCache.a(-27711, new String[][]{DungeonBuilderScreen.field_J, ArchiveSourceManager.field_f, KeyboardInput.field_a, RaiderDefinition.field_y});
-        le.field_b[3] = SoundCache.a(-27711, new String[][]{pp.field_E, np.field_C});
+        le.field_b[3] = SoundCache.a(-27711, new String[][]{pp.field_E, DungeonWidgetContainer.field_C});
         le.field_b[4] = SoundCache.a(-27711, new String[][]{eg.field_b, MusicPatchNode.field_q, PlayerDungeonProfile.field_d, le.field_c});
         le.field_b[5] = SoundCache.a(-27711, new String[][]{ViewportSizingController.field_m, MusicPatchNode.field_q, ka.field_d});
         le.field_b[6] = SoundCache.a(-27711, new String[][]{rl.field_i, PlayerDungeonProfile.field_d, le.field_c});
         le.field_b[7] = SoundCache.a(-27711, new String[][]{SocketArchiveNetworkClient.field_C, MusicPatchNode.field_F, MouseWheelInput.field_f, field_j});
         le.field_b[8] = SoundCache.a(-27711, new String[][]{ArchiveNetworkClient.field_t, ka.field_d});
         le.field_b[9] = SoundCache.a(-27711, new String[][]{eh.field_e, PcmOutputWorker.field_f});
-        le.field_b[10] = SoundCache.a(-27711, new String[][]{hj.field_O});
+        le.field_b[10] = SoundCache.a(-27711, new String[][]{RaiderSelectionWidget.field_O});
         le.field_b[11] = SoundCache.a(-27711, new String[][]{FullscreenFocusCanvas.field_j});
         le.field_b[12] = SoundCache.a(-27711, new String[][]{EditableTextField.field_S});
         le.field_b[13] = SoundCache.a(-27711, new String[][]{ProxyAuthenticationRequiredException.field_c});
@@ -258,7 +258,7 @@ class DualLinkNode extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         var5 = DungeonAssault.field_K;
         try {
-          if (fk.field_v == null) {
+          if (DungeonLoginDialog.field_v == null) {
             return null;
           }
           if (param0 == null) {
@@ -272,7 +272,7 @@ class DualLinkNode extends IntrusiveNode {
           if (var2 == null) {
             return null;
           }
-          var3 = (bo) (fk.field_v.a((byte) 125, (long)var2.hashCode()));
+          var3 = (bo) (DungeonLoginDialog.field_v.a((byte) 125, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_Hb);
             var4 = jm.a((byte) 59, var7);
@@ -280,7 +280,7 @@ class DualLinkNode extends IntrusiveNode {
               stackIn_16_0 = var3;
               return stackIn_16_0;
             }
-            var3 = (bo) (fk.field_v.c((byte) 5));
+            var3 = (bo) (DungeonLoginDialog.field_v.c((byte) 5));
           }
           if (param1 == -47) {
             return null;

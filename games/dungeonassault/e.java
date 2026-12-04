@@ -32,12 +32,12 @@ final class e extends DungeonTooltip {
         int var3 = 0;
         RgbSprite var5 = null;
         if (this.field_m != null) {
-          var2 = db.field_v.stringWidth(this.field_m);
-          var3 = db.field_v.field_H + db.field_v.field_E;
+          var2 = DungeonOverviewScreen.field_v.stringWidth(this.field_m);
+          var3 = DungeonOverviewScreen.field_v.field_H + DungeonOverviewScreen.field_v.field_E;
           int var4 = 87 % ((param0 + 58) / 35);
           var5 = new RgbSprite(var2, var3);
           jh.a(var5);
-          db.field_v.drawString(this.field_m, 0, db.field_v.field_H, 16777215, -1);
+          DungeonOverviewScreen.field_v.drawString(this.field_m, 0, DungeonOverviewScreen.field_v.field_H, 16777215, -1);
           jh.b();
           return var5;
         }

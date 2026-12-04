@@ -35,9 +35,9 @@ final class ProgressDialog extends ResizableModalDialog {
           }
           var4 = DungeonTooltip.field_c;
           while (StripedProgressWidget.field_K.length > var3_int) {
-            var5 = dd.field_A[var3_int];
+            var5 = HorizontalScrollbar.field_A[var3_int];
             if (var5 < 0) {
-              var4 = var4 + gb.field_a;
+              var4 = var4 + QuickChatPhraseRepository.field_a;
             } else {
               var6 = rb.measureSelectedFontTextWidthWithIntGuard(120, true, StripedProgressWidget.field_K[var3_int]);
               var7 = -(var6 >> 1) + ArchiveIndex.field_e;

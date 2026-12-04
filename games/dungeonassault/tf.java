@@ -30,14 +30,14 @@ final class tf {
             g.a(InstructionsScreen.getActiveCanvas(false), param1 - 1041774190);
             IntHashTable.b(9);
             GuestPlayConfirmationForm.field_W = null;
-            nf.d(0);
+            QuickChatPhraseDefinition.resetFrameTimingHistory(0);
             return false;
           }
           if (null != DualLinkNode.field_r) {
             SocketArchiveNetworkClient.a(param1 - 1041792311, 75.0f, i.field_s);
             g.a(InstructionsScreen.getActiveCanvas(false), param1 ^ 1041775506);
             DualLinkNode.field_r = null;
-            nf.d(0);
+            QuickChatPhraseDefinition.resetFrameTimingHistory(0);
             return false;
           }
           if (null != bl.field_t) {
@@ -46,17 +46,17 @@ final class tf {
             mi.a(-114);
             AsyncUrlDownload.field_k = null;
             bl.field_t = null;
-            nf.d(0);
+            QuickChatPhraseDefinition.resetFrameTimingHistory(0);
             return false;
           }
-          if (null != np.field_A) {
+          if (null != DungeonWidgetContainer.field_A) {
             SocketArchiveNetworkClient.a(param1 ^ 1041792331, 84.0f, ib.field_i);
             g.a(InstructionsScreen.getActiveCanvas(false), 18131);
             sl.a((byte) -97, param0);
             bl.c((byte) -101);
             gh.field_c = null;
-            np.field_A = null;
-            nf.d(param1 - 1041792321);
+            DungeonWidgetContainer.field_A = null;
+            QuickChatPhraseDefinition.resetFrameTimingHistory(param1 - 1041792321);
             return false;
           }
           if (ImageProducerRasterBuffer.field_p != null) {
@@ -64,7 +64,7 @@ final class tf {
             g.a(InstructionsScreen.getActiveCanvas(false), param1 ^ 1041775506);
             ArchiveRequest.c((byte) 117);
             ImageProducerRasterBuffer.field_p = null;
-            nf.d(0);
+            QuickChatPhraseDefinition.resetFrameTimingHistory(0);
             return false;
           }
           if (SecondaryNodeDequeIterator.field_i == null) {
@@ -72,7 +72,7 @@ final class tf {
           }
           df.a((byte) 11, new HuffmanDecoder(SecondaryNodeDequeIterator.field_i.getFileByName("", "huffman", (byte) -110)));
           SecondaryNodeDequeIterator.field_i = null;
-          nf.d(0);
+          QuickChatPhraseDefinition.resetFrameTimingHistory(0);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -128,7 +128,7 @@ final class tf {
           var8 = var7;
           var8.bindAsRenderTarget();
           this.field_a.drawString(this.field_f, 0, this.field_a.field_H, 16777215, -1);
-          this.field_b = te.a(this.field_i, this.field_d, this.field_h, 32, 32, 0.125);
+          this.field_b = ProceduralTextureGenerator.buildNoiseTexture(this.field_i, this.field_d, this.field_h, 32, 32, 0.125);
           for (var5 = 0; var5 < this.field_b.field_B.length; var5++) {
             if (var7.field_B[var5] != 0) {
               if (this.field_b.field_B[var5] == 0) {
@@ -138,7 +138,7 @@ final class tf {
               this.field_b.field_B[var5] = 0;
             }
           }
-          this.field_c = dd.a((byte) -112, 4, var8);
+          this.field_c = HorizontalScrollbar.a((byte) -112, 4, var8);
           jh.b();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

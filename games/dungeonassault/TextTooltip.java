@@ -129,19 +129,19 @@ final class TextTooltip extends DungeonTooltip {
           return null;
         }
         jh.c();
-        String[] var12 = jn.a(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_d, (byte) -48), new int[]{200}, -63, db.field_v);
+        String[] var12 = jn.a(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_d, (byte) -48), new int[]{200}, -63, DungeonOverviewScreen.field_v);
         String[] var2 = var12;
         int var3 = var12.length;
-        int var4 = db.field_v.field_E + db.field_v.field_H * var3;
-        int var5 = db.field_v.field_H;
+        int var4 = DungeonOverviewScreen.field_v.field_E + DungeonOverviewScreen.field_v.field_H * var3;
+        int var5 = DungeonOverviewScreen.field_v.field_H;
         RgbSprite var6 = new RgbSprite(200, var4);
         int var7 = -48 / ((param0 + 58) / 35);
         var6.bindAsRenderTarget();
         String[] var8 = var12;
         for (var9 = 0; var8.length > var9; var9++) {
           var10 = var8[var9];
-          db.field_v.drawCentred(var10, 100, var5, 16777215, -1);
-          var5 = var5 + db.field_v.field_H;
+          DungeonOverviewScreen.field_v.drawCentred(var10, 100, var5, 16777215, -1);
+          var5 = var5 + DungeonOverviewScreen.field_v.field_H;
         }
         jh.b();
         return var6;
@@ -176,7 +176,7 @@ final class TextTooltip extends DungeonTooltip {
         }
         var7.bindAsRenderTarget();
         if (null != this.field_e) {
-          db.field_v.drawCentred(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_e, (byte) -48), param1 >> 1, var6, 16777215, -1);
+          DungeonOverviewScreen.field_v.drawCentred(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_e, (byte) -48), param1 >> 1, var6, 16777215, -1);
           var6 = var6 + la.field_b.field_H * 2;
         }
         String[] var8 = var12;

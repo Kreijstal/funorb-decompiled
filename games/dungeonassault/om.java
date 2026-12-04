@@ -94,13 +94,13 @@ final class om {
           if (bl.field_j != null) {
             return true;
           }
-          if (!hj.field_Z.tryLoadGroupByName(false, "benefits")) {
+          if (!RaiderSelectionWidget.field_Z.tryLoadGroupByName(false, "benefits")) {
             return false;
           }
-          bl.field_j = oh.a(hj.field_Z, "benefits", 11091, "members_benefits_borders");
-          DungeonWidget.field_s = oh.a(hj.field_Z, "benefits", 11091, "members_benefits_price");
+          bl.field_j = oh.a(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_borders");
+          DungeonWidget.field_s = oh.a(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_price");
           var1_int = -103 / ((param0 - 15) / 37);
-          sh.field_a = oh.a(hj.field_Z, "benefits", 11091, "members_benefits_logo");
+          sh.field_a = oh.a(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_logo");
           g.field_Gb = new RgbSprite[4];
           g.field_Gb[0] = rc.a("", sb.field_a, "mb_da_thumbs_01.jpg", (byte) 71);
           g.field_Gb[1] = rc.a("", sb.field_a, "mb_da_thumbs_02.jpg", (byte) 71);

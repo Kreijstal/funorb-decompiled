@@ -95,8 +95,8 @@ final class bl {
         int var14Lifetime2;
         int var14Lifetime3;
         try {
-          MusicPatch.field_l = ah.a(np.field_A, 200, "smallfont", "", hj.field_Z);
-          db.field_v = ah.a(np.field_A, 200, "roman12bold", "", hj.field_Z);
+          MusicPatch.field_l = ah.a(DungeonWidgetContainer.field_A, 200, "smallfont", "", RaiderSelectionWidget.field_Z);
+          DungeonOverviewScreen.field_v = ah.a(DungeonWidgetContainer.field_A, 200, "roman12bold", "", RaiderSelectionWidget.field_Z);
           df.field_c = rc.a("", sb.field_a, "main_center", (byte) 71);
           dm.field_d = new RgbSprite[3];
           IterableNodeHashTable.field_f = new RgbSprite[3];
@@ -106,50 +106,50 @@ final class bl {
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 3; var1_intLifetime1++) {
             IterableNodeHashTable.field_f[var1_intLifetime1] = rc.a("", sb.field_a, "main_right_0" + (var1_intLifetime1 + 1), (byte) 71);
           }
-          ArchiveIndex.field_p = oh.a(hj.field_Z, "", 11091, "menu_block");
-          MusicPatchEnvelope.field_j = oh.a(hj.field_Z, "", 11091, "menu_button");
-          le.field_f = oh.a(hj.field_Z, "", 11091, "menu_moss_top_left");
-          e.field_j = oh.a(hj.field_Z, "", 11091, "menu_moss_top_right");
-          CipherPacketBuffer.field_w = oh.a(hj.field_Z, "", 11091, "menu_moss_1");
-          oj.field_a = oh.a(hj.field_Z, "", 11091, "menu_moss_2");
-          oh.a(hj.field_Z, "", 11091, "menu_moss_bottom");
-          am.field_a = oh.a(hj.field_Z, "", 11091, "menu_chain_frame");
-          lf.field_x = oh.a(hj.field_Z, "", 11091, "menu_chain_ext");
-          lf.field_n = oh.a(hj.field_Z, "", 11091, "menu_chain_line");
-          ContentTransitionDialog.field_Ab = oh.a(hj.field_Z, "", 11091, "menu_chain");
-          AccountNameAvailabilityValidator.field_m = ByteArrayPoolSupport.a(hj.field_Z, "", "cursor", -49);
+          ArchiveIndex.field_p = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_block");
+          MusicPatchEnvelope.field_j = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_button");
+          le.field_f = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_moss_top_left");
+          e.field_j = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_moss_top_right");
+          CipherPacketBuffer.field_w = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_moss_1");
+          oj.field_a = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_moss_2");
+          oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_moss_bottom");
+          am.field_a = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_chain_frame");
+          lf.field_x = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_chain_ext");
+          lf.field_n = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_chain_line");
+          ContentTransitionDialog.field_Ab = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_chain");
+          AccountNameAvailabilityValidator.field_m = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "cursor", -49);
           jg.field_c = new RgbSprite[AccountNameAvailabilityValidator.field_m.length];
           for (var1_intLifetime2 = 0; AccountNameAvailabilityValidator.field_m.length > var1_intLifetime2; var1_intLifetime2++) {
             jg.field_c[var1_intLifetime2] = rb.a(8, AccountNameAvailabilityValidator.field_m[var1_intLifetime2], 16711680, (byte) 124);
           }
-          bf.field_d = oh.a(hj.field_Z, "", 11091, "smoke");
-          bo.field_Kb = oh.a(hj.field_Z, "", 11091, "scrollbar_top");
-          IntroSequenceScreen.field_y = oh.a(hj.field_Z, "", 11091, "scrollbar_bottom");
-          qh.field_q = oh.a(hj.field_Z, "", 11091, "scrollbar_slider");
+          bf.field_d = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "smoke");
+          bo.field_Kb = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "scrollbar_top");
+          IntroSequenceScreen.field_y = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "scrollbar_bottom");
+          qh.field_q = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "scrollbar_slider");
           ValidationStatusWidget.field_W = bo.field_Kb.copy();
           ValidationStatusWidget.field_W.rotateCounterclockwise();
           Bzip2State.field_x = IntroSequenceScreen.field_y.copy();
           Bzip2State.field_x.rotateCounterclockwise();
           ml.field_a = qh.field_q.copy();
           ml.field_a.rotateCounterclockwise();
-          AchievementIconEntry.field_q = dd.a((byte) -112, 4, bo.field_Kb);
-          TextTooltip.field_f = dd.a((byte) -112, 4, IntroSequenceScreen.field_y);
-          ModalDialogHost.field_G = dd.a((byte) -112, 4, qh.field_q);
-          field_o = dd.a((byte) -112, 4, ValidationStatusWidget.field_W);
-          DungeonRaidScreen.field_S = dd.a((byte) -112, 4, Bzip2State.field_x);
-          im.field_m = dd.a((byte) -112, 4, ml.field_a);
-          var19 = oh.a(hj.field_Z, "", 11091, "cracked_bar");
+          AchievementIconEntry.field_q = HorizontalScrollbar.a((byte) -112, 4, bo.field_Kb);
+          TextTooltip.field_f = HorizontalScrollbar.a((byte) -112, 4, IntroSequenceScreen.field_y);
+          ModalDialogHost.field_G = HorizontalScrollbar.a((byte) -112, 4, qh.field_q);
+          field_o = HorizontalScrollbar.a((byte) -112, 4, ValidationStatusWidget.field_W);
+          DungeonRaidScreen.field_S = HorizontalScrollbar.a((byte) -112, 4, Bzip2State.field_x);
+          im.field_m = HorizontalScrollbar.a((byte) -112, 4, ml.field_a);
+          var19 = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "cracked_bar");
           var2 = var19.copy();
           var2.rotateClockwise();
-          var3 = oh.a(hj.field_Z, "", 11091, "cracked_bar_endcap");
+          var3 = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "cracked_bar_endcap");
           var4 = var3.copy();
           var4.rotateClockwise();
-          ad.field_e = NormalMappedSprite.a(hj.field_Z, "", "interface_crescent");
-          oe.field_m = NormalMappedSprite.a(hj.field_Z, "", "interface_dragon");
-          pi.field_b = oh.a(hj.field_Z, "", 11091, "interface_lattice");
-          jm.field_i = oh.a(hj.field_Z, "", 11091, "button_152");
-          oh.a(hj.field_Z, "", 11091, "button_252");
-          gh.field_g = ByteArrayPoolSupport.a(hj.field_Z, "", "strategy_buttons", -98);
+          ad.field_e = NormalMappedSprite.a(RaiderSelectionWidget.field_Z, "", "interface_crescent");
+          oe.field_m = NormalMappedSprite.a(RaiderSelectionWidget.field_Z, "", "interface_dragon");
+          pi.field_b = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "interface_lattice");
+          jm.field_i = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "button_152");
+          oh.a(RaiderSelectionWidget.field_Z, "", 11091, "button_252");
+          gh.field_g = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "strategy_buttons", -98);
           jh.c();
           var5 = var19.field_y;
           var6 = var19.field_v;
@@ -207,7 +207,7 @@ final class bl {
             }
           }
           ac.field_w = new NormalMappedSprite(var4, var10);
-          PacketBuffer.field_j = ArchiveProvider.a(15322, "achievements_large", "", hj.field_Z);
+          PacketBuffer.field_j = ArchiveProvider.a(15322, "achievements_large", "", RaiderSelectionWidget.field_Z);
           IntrusiveDeque.a(97, f.field_a);
           IntrusiveDeque.a(98, PlayerDungeonProfile.field_o);
           cf.field_f = new RgbSprite(32, 32);
@@ -215,12 +215,12 @@ final class bl {
           PlayerDungeonProfile.field_o.drawDownscaledAreaAveraged(0, 0, 32, 32);
           jh.b();
           PlayerDungeonProfile.field_o = null;
-          nb.field_d = oh.a(hj.field_Z, "", 11091, "base");
-          var11 = ByteArrayPoolSupport.a(hj.field_Z, "", "room_icons", -66);
-          HuffmanDecoder.field_b = ByteArrayPoolSupport.a(hj.field_Z, "", "room_icons_2d", -105);
-          field_d = ByteArrayPoolSupport.a(hj.field_Z, "", "wall_icons_2d", -84);
-          ri.field_d = ByteArrayPoolSupport.a(hj.field_Z, "", "walls", -127);
-          mc.field_w = ByteArrayPoolSupport.a(hj.field_Z, "", "room_floors", -78);
+          nb.field_d = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "base");
+          var11 = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "room_icons", -66);
+          HuffmanDecoder.field_b = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "room_icons_2d", -105);
+          field_d = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "wall_icons_2d", -84);
+          ri.field_d = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "walls", -127);
+          mc.field_w = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "room_floors", -78);
           var20 = mc.field_w;
           for (var13_int = 0; var13_int < var20.length; var13_int++) {
             var14_ref_cn = var20[var13_int];
@@ -229,7 +229,7 @@ final class bl {
             var14_ref_cn.field_A = 18;
           }
           i.field_r = wk.a(var11, 0);
-          var21 = oh.a(hj.field_Z, "", 11091, "room_monster");
+          var21 = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "room_monster");
           for (var13_intLifetime1 = 0; var13_intLifetime1 < 38; var13_intLifetime1++) {
             if (null != gh.field_i[var13_intLifetime1] &&
               gh.field_i[var13_intLifetime1].field_g == 2) {
@@ -237,21 +237,21 @@ final class bl {
             }
           }
           i.field_r[0] = mc.field_w[0];
-          i.field_r[2] = oh.a(hj.field_Z, "", 11091, "room_gold");
-          i.field_r[4] = oh.a(hj.field_Z, "", 11091, "room_pit");
-          i.field_r[5] = oh.a(hj.field_Z, "", 11091, "room_snakes");
-          i.field_r[6] = oh.a(hj.field_Z, "", 11091, "room_nails");
-          i.field_r[7] = oh.a(hj.field_Z, "", 11091, "room_hiddenpit");
-          i.field_r[8] = oh.a(hj.field_Z, "", 11091, "room_teleport");
-          i.field_r[9] = oh.a(hj.field_Z, "", 11091, "room_hiddennails");
-          i.field_r[10] = oh.a(hj.field_Z, "", 11091, "room_pit");
-          i.field_r[11] = oh.a(hj.field_Z, "", 11091, "room_crusher");
-          i.field_r[12] = oh.a(hj.field_Z, "", 11091, "room_crossbow");
-          i.field_r[14] = oh.a(hj.field_Z, "", 11091, "room_gas");
-          i.field_r[36] = oh.a(hj.field_Z, "", 11091, "room_hallofglass");
-          sn.field_c = ByteArrayPoolSupport.a(hj.field_Z, "", "torches", -86);
+          i.field_r[2] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "room_gold");
+          i.field_r[4] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "room_pit");
+          i.field_r[5] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "room_snakes");
+          i.field_r[6] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "room_nails");
+          i.field_r[7] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "room_hiddenpit");
+          i.field_r[8] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "room_teleport");
+          i.field_r[9] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "room_hiddennails");
+          i.field_r[10] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "room_pit");
+          i.field_r[11] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "room_crusher");
+          i.field_r[12] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "room_crossbow");
+          i.field_r[14] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "room_gas");
+          i.field_r[36] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "room_hallofglass");
+          sn.field_c = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "torches", -86);
           AccountRegistrationPanel.i(112);
-          mf.field_b = ByteArrayPoolSupport.a(hj.field_Z, "", "doormasks", -49);
+          mf.field_b = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "doormasks", -49);
           jh.c();
           ua.field_b = new NormalMappedSprite[6];
           for (var13_intLifetime2 = 0; var13_intLifetime2 < 6; var13_intLifetime2++) {
@@ -267,66 +267,66 @@ final class bl {
             ua.field_b[var13_intLifetime2] = new NormalMappedSprite(var22Lifetime1, var15_ref_cn);
           }
           jh.b();
-          jc.field_c = oh.a(hj.field_Z, "pieces", 11091, "piece_baeserker");
+          jc.field_c = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_baeserker");
           if (param0 > -21) {
             bl.a(false, -71, -26);
           }
-          f.field_f = oh.a(hj.field_Z, "pieces", 11091, "piece_banshee");
-          EmailFormatValidator.field_m = oh.a(hj.field_Z, "pieces", 11091, "piece_bat");
-          GuestPlayConfirmationForm.field_R = oh.a(hj.field_Z, "pieces", 11091, "piece_beastman");
-          ld.field_d = oh.a(hj.field_Z, "pieces", 11091, "piece_blackknight");
-          InteractiveWidget.field_G = oh.a(hj.field_Z, "pieces", 11091, "piece_blade_construct");
-          DualLinkNode.field_q = oh.a(hj.field_Z, "pieces", 11091, "piece_darkelf");
-          PlayerDungeonProfile.field_v = oh.a(hj.field_Z, "pieces", 11091, "piece_demon");
-          fp.field_b = oh.a(hj.field_Z, "pieces", 11091, "piece_dryhad");
-          DropTargetWidgetContainer.field_F = oh.a(hj.field_Z, "pieces", 11091, "piece_dwarf");
-          ie.field_i = oh.a(hj.field_Z, "pieces", 11091, "piece_enchantress");
-          LoginCredentials.field_h = oh.a(hj.field_Z, "pieces", 11091, "piece_goblin_cleaver");
-          ValidationStatusWidget.field_I = oh.a(hj.field_Z, "pieces", 11091, "piece_goblin_club");
-          jl.field_c = oh.a(hj.field_Z, "pieces", 11091, "piece_goblin_scout");
-          ViewportSizingController.field_h = oh.a(hj.field_Z, "pieces", 11091, "piece_hellbeast");
-          fl.field_j = oh.a(hj.field_Z, "pieces", 11091, "piece_imp");
-          ub.field_j = oh.a(hj.field_Z, "pieces", 11091, "piece_merc");
-          fn.field_o = oh.a(hj.field_Z, "pieces", 11091, "piece_minotaur");
-          g.field_Ib = oh.a(hj.field_Z, "pieces", 11091, "piece_necromancer");
-          df.field_e = oh.a(hj.field_Z, "pieces", 11091, "piece_northman");
-          ef.field_e = oh.a(hj.field_Z, "pieces", 11091, "piece_ogre");
-          ImageProducerRasterBuffer.field_k = oh.a(hj.field_Z, "pieces", 11091, "piece_ork_blademaster");
-          IsometricDungeonViewport.field_o = oh.a(hj.field_Z, "pieces", 11091, "piece_ork_mace");
-          le.field_d = oh.a(hj.field_Z, "pieces", 11091, "piece_ork_shaman");
-          oo.field_c = oh.a(hj.field_Z, "pieces", 11091, "piece_pitdemon");
-          cg.field_b = oh.a(hj.field_Z, "pieces", 11091, "piece_priest");
-          UiWidget.field_z = oh.a(hj.field_Z, "pieces", 11091, "piece_rat");
-          DequeWidgetContainer.field_H = oh.a(hj.field_Z, "pieces", 11091, "piece_rotworm");
-          sp.field_a = oh.a(hj.field_Z, "pieces", 11091, "piece_saurus_imp");
-          qd.field_d = oh.a(hj.field_Z, "pieces", 11091, "piece_saurus_spawn");
-          na.field_A = oh.a(hj.field_Z, "pieces", 11091, "piece_saurus_warrior");
-          dk.field_b = oh.a(hj.field_Z, "pieces", 11091, "piece_skeleton");
-          n.field_b = oh.a(hj.field_Z, "pieces", 11091, "piece_snake");
-          DefaultTextWidgetRenderer.field_o = oh.a(hj.field_Z, "pieces", 11091, "piece_spectre");
-          IconLabelTooltip.field_f = oh.a(hj.field_Z, "pieces", 11091, "piece_spider");
-          DungeonAssault.field_I = oh.a(hj.field_Z, "pieces", 11091, "piece_spy");
-          DebouncedFieldValidator.field_c = oh.a(hj.field_Z, "pieces", 11091, "piece_thief");
-          sp.field_d = oh.a(hj.field_Z, "pieces", 11091, "piece_troglodyte");
-          gd.field_A = oh.a(hj.field_Z, "pieces", 11091, "piece_troll");
-          RaiderDefinition.field_E = oh.a(hj.field_Z, "pieces", 11091, "piece_vampire");
-          NetworkGameClient.field_D = oh.a(hj.field_Z, "pieces", 11091, "piece_witch");
-          up.field_b = oh.a(hj.field_Z, "pieces", 11091, "piece_zealot");
-          gd.field_E = oh.a(hj.field_Z, "", 11091, "stat_attack");
-          jj.field_b = oh.a(hj.field_Z, "", 11091, "stat_defence");
-          ProxyAuthenticationRequiredException.field_d = oh.a(hj.field_Z, "", 11091, "stat_dodge");
-          pk.field_o = oh.a(hj.field_Z, "", 11091, "stat_sneak");
-          tb.field_c = oh.a(hj.field_Z, "", 11091, "stat_snare");
-          kd.field_f = oh.a(hj.field_Z, "", 11091, "stat_detect");
-          uj.field_c = oh.a(hj.field_Z, "", 11091, "stat_renown");
-          ue.field_i = ByteArrayPoolSupport.a(hj.field_Z, "", "modifier_icons", -80);
-          oh.a(hj.field_Z, "", 11091, "dead_icon");
-          DungeonWidget.field_k = oh.a(hj.field_Z, "", 11091, "youarehere");
-          fj.field_d = ByteArrayPoolSupport.a(hj.field_Z, "", "spy_icon", -70);
-          bf.field_e = ByteArrayPoolSupport.a(hj.field_Z, "", "sac_icon", -44);
-          AccountNameAvailabilityValidator.field_r = oh.a(hj.field_Z, "", 11091, "revive_icon");
-          hj.field_T = oh.a(hj.field_Z, "", 11091, "menu_locked");
-          n.field_e = pa.a((byte) -103, hj.field_Z, "", "ingot");
+          f.field_f = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_banshee");
+          EmailFormatValidator.field_m = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_bat");
+          GuestPlayConfirmationForm.field_R = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_beastman");
+          ld.field_d = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_blackknight");
+          InteractiveWidget.field_G = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_blade_construct");
+          DualLinkNode.field_q = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_darkelf");
+          PlayerDungeonProfile.field_v = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_demon");
+          fp.field_b = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_dryhad");
+          DropTargetWidgetContainer.field_F = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_dwarf");
+          ie.field_i = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_enchantress");
+          LoginCredentials.field_h = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_goblin_cleaver");
+          ValidationStatusWidget.field_I = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_goblin_club");
+          jl.field_c = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_goblin_scout");
+          ViewportSizingController.field_h = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_hellbeast");
+          fl.field_j = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_imp");
+          ub.field_j = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_merc");
+          fn.field_o = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_minotaur");
+          g.field_Ib = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_necromancer");
+          df.field_e = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_northman");
+          ef.field_e = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_ogre");
+          ImageProducerRasterBuffer.field_k = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_ork_blademaster");
+          IsometricDungeonViewport.field_o = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_ork_mace");
+          le.field_d = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_ork_shaman");
+          oo.field_c = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_pitdemon");
+          cg.field_b = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_priest");
+          UiWidget.field_z = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_rat");
+          DequeWidgetContainer.field_H = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_rotworm");
+          sp.field_a = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_saurus_imp");
+          qd.field_d = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_saurus_spawn");
+          na.field_A = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_saurus_warrior");
+          dk.field_b = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_skeleton");
+          n.field_b = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_snake");
+          DefaultTextWidgetRenderer.field_o = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_spectre");
+          IconLabelTooltip.field_f = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_spider");
+          DungeonAssault.field_I = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_spy");
+          DebouncedFieldValidator.field_c = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_thief");
+          sp.field_d = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_troglodyte");
+          DungeonImageButton.field_A = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_troll");
+          RaiderDefinition.field_E = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_vampire");
+          NetworkGameClient.field_D = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_witch");
+          up.field_b = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_zealot");
+          DungeonImageButton.field_E = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "stat_attack");
+          jj.field_b = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "stat_defence");
+          ProxyAuthenticationRequiredException.field_d = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "stat_dodge");
+          DungeonConfirmationDialog.field_o = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "stat_sneak");
+          tb.field_c = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "stat_snare");
+          kd.field_f = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "stat_detect");
+          uj.field_c = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "stat_renown");
+          ue.field_i = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "modifier_icons", -80);
+          oh.a(RaiderSelectionWidget.field_Z, "", 11091, "dead_icon");
+          DungeonWidget.field_k = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "youarehere");
+          fj.field_d = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "spy_icon", -70);
+          bf.field_e = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "sac_icon", -44);
+          AccountNameAvailabilityValidator.field_r = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "revive_icon");
+          RaiderSelectionWidget.field_T = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_locked");
+          n.field_e = pa.a((byte) -103, RaiderSelectionWidget.field_Z, "", "ingot");
           tb.field_a = n.field_e.copyFlippedHorizontal();
           fb.field_f = n.field_e.copy();
           for (var13_intLifetime3 = 0; var13_intLifetime3 < 2; var13_intLifetime3++) {
@@ -365,24 +365,24 @@ final class bl {
           i.field_v.rotateClockwise();
           IterableNodeHashTable.field_i = i.field_v.copy();
           IterableNodeHashTable.field_i.rotateClockwise();
-          DungeonAssaultScreen.setStatBarIcons(gd.field_E, jj.field_b, ProxyAuthenticationRequiredException.field_d, pk.field_o, tb.field_c, kd.field_f);
-          ao.field_n = oh.a(hj.field_Z, "", 11091, "scroll_top");
-          rn.field_c = oh.a(hj.field_Z, "", 11091, "scroll_bottom");
-          field_s = oh.a(hj.field_Z, "", 11091, "scroll_tile");
+          DungeonAssaultScreen.setStatBarIcons(DungeonImageButton.field_E, jj.field_b, ProxyAuthenticationRequiredException.field_d, DungeonConfirmationDialog.field_o, tb.field_c, kd.field_f);
+          ao.field_n = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "scroll_top");
+          rn.field_c = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "scroll_bottom");
+          field_s = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "scroll_tile");
           li.field_l = new RgbSprite[9];
-          li.field_l[0] = oh.a(hj.field_Z, "", 11091, "scroll_top_left");
-          li.field_l[1] = oh.a(hj.field_Z, "", 11091, "scroll_top_centre");
-          li.field_l[2] = oh.a(hj.field_Z, "", 11091, "scroll_top_right");
-          li.field_l[3] = oh.a(hj.field_Z, "", 11091, "scroll_centre_left");
+          li.field_l[0] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "scroll_top_left");
+          li.field_l[1] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "scroll_top_centre");
+          li.field_l[2] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "scroll_top_right");
+          li.field_l[3] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "scroll_centre_left");
           li.field_l[4] = new RgbSprite(li.field_l[0].field_y, li.field_l[0].field_v);
           li.field_l[4].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c, 13619075);
           k.field_h.setAsRasterTarget(true);
-          li.field_l[5] = oh.a(hj.field_Z, "", 11091, "scroll_centre_right");
-          li.field_l[6] = oh.a(hj.field_Z, "", 11091, "scroll_bottom_left");
-          li.field_l[7] = oh.a(hj.field_Z, "", 11091, "scroll_bottom_centre");
-          li.field_l[8] = oh.a(hj.field_Z, "", 11091, "scroll_bottom_right");
-          GameAppletShell.field_a = oh.a(hj.field_Z, "", 11091, "small_button");
+          li.field_l[5] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "scroll_centre_right");
+          li.field_l[6] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "scroll_bottom_left");
+          li.field_l[7] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "scroll_bottom_centre");
+          li.field_l[8] = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "scroll_bottom_right");
+          GameAppletShell.field_a = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "small_button");
           jn.field_n = new lg(327680, 1310720, 327680, 327680, 65536, 32768, 49152, 24576, 0, -4096, 100, 50);
           var13 = new int[256];
           for (var14 = 0; var14 < 64; var14++) {
@@ -402,7 +402,7 @@ final class bl {
           bf.field_m = new tf(IntrusiveNode.field_c, DisplayNameSelectionPanel.field_K, RegistrationAgreementPane.field_M);
           kd.field_e = new tf[ie.field_j.length];
           for (var14Lifetime3 = 0; var14Lifetime3 < ie.field_j.length; var14Lifetime3++) {
-            kd.field_e[var14Lifetime3] = new tf(db.field_v, ie.field_j[var14Lifetime3], RegistrationAgreementPane.field_M);
+            kd.field_e[var14Lifetime3] = new tf(DungeonOverviewScreen.field_v, ie.field_j[var14Lifetime3], RegistrationAgreementPane.field_M);
           }
           discarded$1 = new RgbSprite(SoftwareRasterizer.field_i, SoftwareRasterizer.field_c);
         } catch (RuntimeException runtimeException) {
@@ -427,7 +427,7 @@ final class bl {
             } else {
               ub.field_o = fb.field_g;
             }
-            ub.field_o = nf.a(new CharSequence[]{(CharSequence) ((Object) ub.field_o), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ArchiveProvider.field_b)}, (byte) 34);
+            ub.field_o = QuickChatPhraseDefinition.joinCharSequences(new CharSequence[]{(CharSequence) ((Object) ub.field_o), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ArchiveProvider.field_b)}, (byte) 34);
           }
           a.field_n.closeDialog((byte) 79);
           LoginCredentials.a(true);

@@ -57,7 +57,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             }
           } else {
             var6.addActionButton(11, 6824, oh.field_b);
-            var6.addActionButton(17, param0 - 20065, db.field_u);
+            var6.addActionButton(17, param0 - 20065, DungeonOverviewScreen.field_u);
           }
           if (param2 != 3) {
             if (4 == param2) {
@@ -132,24 +132,24 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           this.handleKey((UiWidget) null, 'ﾷ', 86, (byte) -102);
           this.field_T = false;
           if (this.field_Mb) {
-            gg.b(0);
+            ScreenPoint.returnToLoginForm(0);
             return;
           }
           if (this.field_Gb) {
-            np.d((byte) 95);
+            DungeonWidgetContainer.d((byte) 95);
             return;
           }
           return;
         }
         this.field_T = false;
         if (this.field_Mb) {
-          gg.b(0);
+          ScreenPoint.returnToLoginForm(0);
           return;
         }
         if (!this.field_Gb) {
           return;
         }
-        np.d((byte) 95);
+        DungeonWidgetContainer.d((byte) 95);
     }
 
     public static void releaseDeclaredStaticReferences(int param0) {
@@ -211,7 +211,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
 
     final void showConnectionFailure(int param0) {
         this.field_Bb.setColours(param0, (byte) 94, 2121792);
-        DialogMessagePane var2 = new DialogMessagePane(this, this.field_Cb, gd.field_J);
+        DialogMessagePane var2 = new DialogMessagePane(this, this.field_Cb, DungeonImageButton.field_J);
         var2.addActionButton(15, 6824, me.field_c);
         this.replaceContent(param0 - 4210751, var2);
     }
@@ -230,7 +230,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         try {
           if (mm.field_q == -1 &&
             EmailLoginCredentials.field_m == -1) {
-            mm.field_q = hj.field_S;
+            mm.field_q = RaiderSelectionWidget.field_S;
             EmailLoginCredentials.field_m = eh.field_h;
           }
           boolean decompiledFrameRemainder0 = true;

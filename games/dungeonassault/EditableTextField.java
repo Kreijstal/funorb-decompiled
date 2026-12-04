@@ -363,7 +363,7 @@ class EditableTextField extends InteractiveWidget {
           if (!(this.field_o instanceof TextWidgetRenderer)) {
             return false;
           }
-          var9_int = ((TextWidgetRenderer) ((Object) this.field_o)).findTextOffsetAtScreenPosition(16, param6, hj.field_S, param3, (UiWidget) (this), eh.field_h);
+          var9_int = ((TextWidgetRenderer) ((Object) this.field_o)).findTextOffsetAtScreenPosition(16, param6, RaiderSelectionWidget.field_S, param3, (UiWidget) (this), eh.field_h);
           if (var9_int != -1) {
             stackIn_7_1 = var9_int;
           } else {
@@ -532,7 +532,7 @@ class EditableTextField extends InteractiveWidget {
           if (1 == this.field_y) {
             if (this.field_o instanceof TextWidgetRenderer) {
               var5 = (TextWidgetRenderer) ((Object) this.field_o);
-              var6 = var5.findTextOffsetAtScreenPosition(16, param1, hj.field_S, param0, (UiWidget) (this), eh.field_h);
+              var6 = var5.findTextOffsetAtScreenPosition(16, param1, RaiderSelectionWidget.field_S, param0, (UiWidget) (this), eh.field_h);
               if (-1 != var6) {
                 if (this.field_N &&
                   var6 < this.field_R &&
@@ -585,7 +585,7 @@ class EditableTextField extends InteractiveWidget {
           }
           var2 = var9.readUnsignedByte(true);
           if (var2 == 0) {
-            var8 = (ub) (bg.field_s.beginBackward(-24172));
+            var8 = (ub) (RenownRankingsScreen.field_s.beginBackward(-24172));
             if (var8 == null) {
               AsyncUrlDownload.a(-86);
               return;
@@ -711,7 +711,7 @@ class EditableTextField extends InteractiveWidget {
           ConfirmedEmailAvailabilityValidator.field_o = new RgbSprite[9];
           if (1 != hc.field_d) {
             if (hc.field_d != 2) {
-              ResizableModalDialog.field_db = dd.field_C;
+              ResizableModalDialog.field_db = HorizontalScrollbar.field_C;
             } else {
               ResizableModalDialog.field_db = na.field_G;
             }
@@ -738,7 +738,7 @@ class EditableTextField extends InteractiveWidget {
           }
           jh.b();
           sg.field_b = rc.a("", sb.field_a, "logo.jpg", (byte) 71);
-          ro.field_B = true;
+          RaidSetupAndResultsDialog.field_B = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

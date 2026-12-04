@@ -55,10 +55,10 @@ final class rp {
           jh.b();
           var7_intLifetime1 = 0;
           while (var7_intLifetime1 < param5.length) {
-            te.a(-1 + param3, param6 - 1, 2 + param1, param5[var7_intLifetime1]);
-            te.b(-1 + param3, param6, param4, param5[var7_intLifetime1]);
-            te.a(param3 - 1, param6 + param4, 2 + param1, param5[var7_intLifetime1]);
-            te.b(param1 + param3, param6, param4, param5[var7_intLifetime1]);
+            ProceduralTextureGenerator.drawHorizontalNoiseLine(-1 + param3, param6 - 1, 2 + param1, param5[var7_intLifetime1]);
+            ProceduralTextureGenerator.drawVerticalNoiseLine(-1 + param3, param6, param4, param5[var7_intLifetime1]);
+            ProceduralTextureGenerator.drawHorizontalNoiseLine(param3 - 1, param6 + param4, 2 + param1, param5[var7_intLifetime1]);
+            ProceduralTextureGenerator.drawVerticalNoiseLine(param1 + param3, param6, param4, param5[var7_intLifetime1]);
             var7_intLifetime1 = var7_intLifetime1 + param0;
             param6--;
             param4 += 2;

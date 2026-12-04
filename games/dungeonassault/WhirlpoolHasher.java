@@ -283,10 +283,10 @@ final class WhirlpoolHasher {
           if (param0 != 8) {
             WhirlpoolHasher.clearStaticReferences((byte) -74);
           }
-          var2 = bg.field_s.beginBackward(param0 - 24180);
+          var2 = RenownRankingsScreen.field_s.beginBackward(param0 - 24180);
           while (var2 != null) {
             hp.a(param1, (byte) 110);
-            var2 = bg.field_s.nextBackward(param0 ^ 12);
+            var2 = RenownRankingsScreen.field_s.nextBackward(param0 ^ 12);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

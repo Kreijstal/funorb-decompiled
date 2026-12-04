@@ -144,7 +144,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var18 = (String) null;
             ValidationStatusWidget.a(9, 109, (BitmapFont) null, (RgbSprite) null, 59, (String) null);
           }
-          var9 = te.a(var6_int, var7, ag.field_c, 32, 32, 0.125);
+          var9 = ProceduralTextureGenerator.buildNoiseTexture(var6_int, var7, ag.field_c, 32, 32, 0.125);
           for (var10_int = 0; var9.field_B.length > var10_int; var10_int++) {
             if (0 == var8.field_B[var10_int]) {
               var9.field_B[var10_int] = 0;
@@ -153,7 +153,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10 = rb.a(16, var8, 16776960, (byte) 100);
           var11 = -var8.field_y + param3.field_y >> 1;
           var12 = param3.field_v - var8.field_v >> 1;
-          var13 = dd.a((byte) -112, 4, var9);
+          var13 = HorizontalScrollbar.a((byte) -112, 4, var9);
           var14 = param3.copy();
           var14.bindAsRenderTarget();
           GrowableIntArray.a(var12, var13, var11, (byte) 99);
@@ -239,7 +239,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var13 = DungeonAssault.field_K;
               var6 = this.field_T.getValidationStatus((byte) -116);
               if (ub.field_s != var6 &&
-                var6 != oc.field_A) {
+                var6 != RaidEncounterDialog.field_A) {
                 var5 = this.field_T.getValidationMessage(true);
                 if (var5 == null) {
                   var5 = this.field_Z;
@@ -265,7 +265,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var9 = this.field_q + param1;
         var10 = var8.getTextOriginY((byte) 64, param3, (UiWidget) (this)) + (var8.getTextLayout(-2, (UiWidget) (this)).getLayoutHeight(263) >> 1);
         if (ub.field_s != var6Lifetime1 &&
-          oc.field_A != var6Lifetime1) {
+          RaidEncounterDialog.field_A != var6Lifetime1) {
           if (var6Lifetime1 == VerticalScrollbar.field_J) {
             var15 = sl.field_c[2];
             var15.drawAdditive(var9, var10 - (var15.field_v >> 1), 256);

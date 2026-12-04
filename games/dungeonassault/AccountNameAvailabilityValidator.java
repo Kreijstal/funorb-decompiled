@@ -174,7 +174,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               this.nameAvailable = var3.success;
               this.checkedName = param0;
             } else {
-              stackIn_9_0 = oc.field_A;
+              stackIn_9_0 = RaidEncounterDialog.field_A;
               return stackIn_9_0;
             }
           }

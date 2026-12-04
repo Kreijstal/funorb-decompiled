@@ -16,14 +16,14 @@ abstract class ResizableModalDialog extends ModalDialog {
     static String field_W;
     static String field_eb;
 
-    final static gd a(int param0, int param1, int param2, RgbSprite param3, nn param4) {
+    final static DungeonImageButton a(int param0, int param1, int param2, RgbSprite param3, nn param4) {
         RgbSprite var5 = null;
         RuntimeException var5_ref = null;
         RgbSprite var6 = null;
         RgbSprite var7 = null;
         RgbSprite var8 = null;
-        gd var9 = null;
-        gd stackIn_3_0 = null;
+        DungeonImageButton var9 = null;
+        DungeonImageButton stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -34,11 +34,11 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (param1 <= 82) {
             field_hb = (ad) null;
           }
-          var5 = fk.a((byte) 36, param3, 192, 12690143);
+          var5 = DungeonLoginDialog.a((byte) 36, param3, 192, 12690143);
           var6 = rb.a(16, var5, 255, (byte) -53);
-          var7 = fk.a((byte) 36, param3, 192, 16744448);
+          var7 = DungeonLoginDialog.a((byte) 36, param3, 192, 16744448);
           var8 = rb.a(16, var7, 16711680, (byte) 92);
-          var9 = new gd(param3, var5, var6, var7, var8, param0, param2);
+          var9 = new DungeonImageButton(param3, var5, var6, var7, var8, param0, param2);
           param4.a(var9, (byte) -20);
           stackIn_3_0 = var9;
           return stackIn_3_0;
@@ -118,7 +118,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           var6 = (RgbSprite) null;
           ResizableModalDialog.a((RgbSprite) null, -120);
         }
-        var7 = "(" + ProxyAuthenticationRequiredException.field_f + " " + oc.field_E + " " + SpriteGeometry.field_C + ") " + hc.field_c;
+        var7 = "(" + ProxyAuthenticationRequiredException.field_f + " " + RaidEncounterDialog.field_E + " " + SpriteGeometry.field_C + ") " + hc.field_c;
         var1 = var7;
         if (0 < nj.field_b) {
           var1 = var7 + ":";
@@ -372,7 +372,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
         bl.field_e.draw(this.field_x + param1 - 90, param0 + 10);
         jm.a(param1 + 5, this.field_x - 10, gn.field_i, 0, 35 + param0);
-        jm.a(param1, this.field_x, di.field_l, 0, this.field_s + param0 - 22);
+        jm.a(param1, this.field_x, RenownRankingEntry.field_l, 0, this.field_s + param0 - 22);
         var6Lifetime2 = 127;
         var4Lifetime2 = this.field_s - 79;
         var5Lifetime2 = 169;

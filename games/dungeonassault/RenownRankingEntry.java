@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class di {
+final class RenownRankingEntry {
     String field_g;
     int field_h;
     int field_a;
@@ -36,7 +36,7 @@ final class di {
           }
           if (param1 != -1) {
             var8 = (int[]) null;
-            di.a((int[]) null, -88);
+            RenownRankingEntry.a((int[]) null, -88);
           }
           var2_long = kd.correctedCurrentTimeMillis(-2456);
           if (pm.field_p != 0 &&
@@ -50,8 +50,8 @@ final class di {
               for (var5_int = 0; var5_int < nj.field_b; var5_int++) {
                 IntHashTable.field_c.payload[var5_int] = var4_ref_ao.field_m[var5_int];
               }
-              ProxyAuthenticationRequiredException.field_f = oc.field_E;
-              oc.field_E = SpriteGeometry.field_C;
+              ProxyAuthenticationRequiredException.field_f = RaidEncounterDialog.field_E;
+              RaidEncounterDialog.field_E = SpriteGeometry.field_C;
               SpriteGeometry.field_C = hc.field_c;
               hc.field_c = var4_ref_ao.field_j;
               return true;
@@ -71,8 +71,8 @@ final class di {
               return false;
             }
             if (pm.field_p == 0) {
-              ProxyAuthenticationRequiredException.field_f = oc.field_E;
-              oc.field_E = SpriteGeometry.field_C;
+              ProxyAuthenticationRequiredException.field_f = RaidEncounterDialog.field_E;
+              RaidEncounterDialog.field_E = SpriteGeometry.field_C;
               SpriteGeometry.field_C = hc.field_c;
               hc.field_c = pp.field_J;
               pp.field_J = -1;
@@ -106,12 +106,12 @@ final class di {
         }
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void readRenownRankingEntry(PacketBuffer param0, int param1) {
         try {
           this.field_i = param0.readPrefixedString(-21030);
           if (param1 != -1) {
             PacketBuffer var4 = (PacketBuffer) null;
-            this.a((PacketBuffer) null, -21);
+            this.readRenownRankingEntry((PacketBuffer) null, -21);
           }
           this.field_g = param0.readPrefixedString(-21030);
           this.field_c = param0.readPrefixedString(-21030);

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class hi {
-    static gd field_a;
+    static DungeonImageButton field_a;
     static fb field_b;
     static VerticalScrollbar field_c;
 

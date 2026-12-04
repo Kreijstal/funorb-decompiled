@@ -42,7 +42,7 @@ final class mi {
           var7 = new RgbSprite(var5_int, var6);
           var7.bindAsRenderTarget();
           param2.drawString(param1, 0, param2.field_H, 16760960, -1);
-          var8 = te.a(var5_int, var6, ag.field_c, 32, 32, 0.125);
+          var8 = ProceduralTextureGenerator.buildNoiseTexture(var5_int, var6, ag.field_c, 32, 32, 0.125);
           for (var9_int = 0; var8.field_B.length > var9_int; var9_int++) {
             if (var7.field_B[var9_int] == 0) {
               var8.field_B[var9_int] = 0;
@@ -54,7 +54,7 @@ final class mi {
           }
           var10 = -var7.field_y + param4.field_y >> 1;
           var11 = -var7.field_v + param4.field_v >> 1;
-          var12 = dd.a((byte) -112, 4, var8);
+          var12 = HorizontalScrollbar.a((byte) -112, 4, var8);
           var13 = param4.copy();
           var13.bindAsRenderTarget();
           GrowableIntArray.a(var11, var12, var10, (byte) 99);
@@ -130,7 +130,7 @@ final class mi {
           kj.field_o = dk.a(89, 1, "da_raid_win");
           ArchiveIndex.field_b = dk.a(131, 1, "da_raid_lose");
           gl.field_Ib = dk.a(200, 1, "da_stressing_music");
-          dd.field_B = dk.a(100, 1, "da_defeat_monster");
+          HorizontalScrollbar.field_B = dk.a(100, 1, "da_defeat_monster");
           FullscreenFocusCanvas.field_b.field_A.releasePatchSampleIds(-50);
           ProxySocketConnector.field_k = null;
           return;
@@ -139,7 +139,7 @@ final class mi {
         kj.field_o = dk.a(89, 1, "da_raid_win");
         ArchiveIndex.field_b = dk.a(131, 1, "da_raid_lose");
         gl.field_Ib = dk.a(200, 1, "da_stressing_music");
-        dd.field_B = dk.a(100, 1, "da_defeat_monster");
+        HorizontalScrollbar.field_B = dk.a(100, 1, "da_defeat_monster");
         FullscreenFocusCanvas.field_b.field_A.releasePatchSampleIds(-50);
         ProxySocketConnector.field_k = null;
     }

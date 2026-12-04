@@ -117,13 +117,13 @@ final class oh implements WidgetRenderer {
           if (DebouncedFieldValidator.field_e != ByteStorage.field_e) {
             MusicPatchEnvelope.field_f = DebouncedFieldValidator.field_e.b((byte) -114);
             if (MusicPatchEnvelope.field_f != null) {
-              uo.field_a = dd.a((byte) -112, 8, MusicPatchEnvelope.field_f);
+              uo.field_a = HorizontalScrollbar.a((byte) -112, 8, MusicPatchEnvelope.field_f);
             }
           }
           if (null != MusicPatchEnvelope.field_f) {
             var1 = MusicPatchEnvelope.field_f.field_y;
             var2 = MusicPatchEnvelope.field_f.field_v;
-            var3 = hj.field_S;
+            var3 = RaiderSelectionWidget.field_S;
             if (var1 + var3 > 640) {
               var3 = var3 - var1;
             }

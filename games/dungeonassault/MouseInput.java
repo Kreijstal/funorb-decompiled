@@ -143,7 +143,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
 
     final static void b(int param0) {
         MusicPatchEnvelope.field_k = false;
-        nf.field_y = param0;
+        QuickChatPhraseDefinition.field_y = param0;
         eh.field_o.field_N = true;
         ScrollableWidgetContainer var4 = eh.field_o;
         ScrollableWidgetContainer var5 = var4;
@@ -159,7 +159,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         }
         param1 = param1 & 127;
         if (wh.field_a <= param1) {
-          return gg.field_g.length > param1 - wh.field_a ? true : false;
+          return ScreenPoint.field_g.length > param1 - wh.field_a ? true : false;
         }
         if (param1 >= cp.field_R) {
           return -cp.field_R + param1 < SecondaryNodeDequeIterator.field_j.length ? true : false;

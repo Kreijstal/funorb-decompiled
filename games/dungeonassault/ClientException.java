@@ -85,8 +85,8 @@ final class ClientException extends RuntimeException {
                       } else {
                         stackIn_30_0 = var15 << -var7;
                       }
-                      var16 = -stackIn_30_0 + (gg.field_a.length - 1);
-                      var17 = gg.field_a[var16];
+                      var16 = -stackIn_30_0 + (ScreenPoint.field_a.length - 1);
+                      var17 = ScreenPoint.field_a[var16];
                       while (true) {
                         if (0 != var17 >> 4) {
                           var16--;
@@ -96,14 +96,14 @@ final class ClientException extends RuntimeException {
                             System.err.println("Out of range!");
                             break;
                           }
-                          var17 = gg.field_a[var16];
+                          var17 = ScreenPoint.field_a[var16];
                           continue;
                         }
                         stackIn_41_0Lifetime1 = var17;
                         stackIn_41_1Lifetime1 = var16 << 4;
                         var18 = stackIn_41_0Lifetime1 + stackIn_41_1Lifetime1;
                         ContentTransitionDialog.field_yb[var18] = var8;
-                        gg.field_a[var16] = 1 + var17;
+                        ScreenPoint.field_a[var16] = 1 + var17;
                         if (param4.field_w > 0 &&
                           null != param4.field_y) {
                           dupTemp$0 = param4.field_y[var8];

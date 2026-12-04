@@ -18,7 +18,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     final void updatePointer(int param0, int param1, UiWidget param2, boolean param3) {
         try {
           super.updatePointer(param0, param1, param2, param3);
-          this.field_U = -this.field_q + hj.field_S - param0;
+          this.field_U = -this.field_q + RaiderSelectionWidget.field_S - param0;
           if (!param3) {
             FieldValidator var6 = (FieldValidator) null;
             this.setFieldValidator((FieldValidator) null, -106);
@@ -61,7 +61,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             return null;
           }
           if (this.field_i != null) {
-            vj.a((byte) 121, eh.field_h, -this.field_U + (this.field_x + hj.field_S));
+            vj.a((byte) 121, eh.field_h, -this.field_U + (this.field_x + RaiderSelectionWidget.field_S));
             return this.field_i;
           }
           return null;
@@ -70,7 +70,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (this.field_i != null) {
-          vj.a((byte) 121, eh.field_h, -this.field_U + (this.field_x + hj.field_S));
+          vj.a((byte) 121, eh.field_h, -this.field_U + (this.field_x + RaiderSelectionWidget.field_S));
           return this.field_i;
         }
         return null;

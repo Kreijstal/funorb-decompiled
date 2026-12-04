@@ -255,7 +255,7 @@ class RichTextWidget extends InteractiveWidget {
               VerticalScrollbar.field_A = ArchiveProvider.field_c;
               if (MatchingFieldValidator.field_n.b(65) != pe.field_j) {
                 if (MatchingFieldValidator.field_n.b(-104) == MidiPcmStream.field_w) {
-                  gg.field_c.rememberLoginMethod(64, DebouncedFieldValidator.c(true));
+                  ScreenPoint.field_c.rememberLoginMethod(64, DebouncedFieldValidator.c(true));
                 }
               } else {
                 ba.field_e.rememberLoginMethod(64, DebouncedFieldValidator.c(true));
@@ -389,7 +389,7 @@ class RichTextWidget extends InteractiveWidget {
           super.updatePointer(param0, param1, param2, param3);
           this.field_O = null;
           if (this.field_u) {
-            var5_int = -this.field_q + (hj.field_S - param0);
+            var5_int = -this.field_q + (RaiderSelectionWidget.field_S - param0);
             var6 = -param1 + eh.field_h - this.field_v;
             this.field_O = this.findHotspotAt(var5_int, var6, true);
           }

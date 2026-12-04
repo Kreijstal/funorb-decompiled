@@ -10732,17 +10732,17 @@
       "inputTreeSha256": "a6866d170544a3b4d483af393ac4c47c7809a1595df38d037ce257334e659b17",
       "sources": {
         "files": 387,
-        "sha256": "97c8f7c570054fcb6557be4731ca39026e38120a4fa3dffd802e40ba00a78743"
+        "sha256": "313df1914b9396a0b105feecc94e2e9d3773d87a75cd3ced9a2ac502161319db"
       },
       "dictionary": {
         "path": "decompilation/dungeonassault-naming.json",
-        "sha256": "5b9d7835169fb8ab6f4b105d20d7925b13c6e0148f3e4de3776c49708a8d00d2"
+        "sha256": "ac3c0dcfd9460de0d8b032be55c8d0dcb749cb9e56a6ad7a8b02980a5005c442"
       },
       "readingGuide": {
         "path": "games/dungeonassault/README.md",
-        "sha256": "df54cd8ae57ffb6a340917148e06eaa84cc1f318ea56e104d155250776847458"
+        "sha256": "0d15379eed86fb1a7d9ecde98dc75844187cc7fcdd3ec6e8094ab12e48e80902"
       },
-      "rulesSha256": "e390fe7542c184c4be37a2ff08972be4b35fd7ae0e7e007023b8e38cb5dcf366",
+      "rulesSha256": "c93ff48825ef417d9c369d5a8cb049135483de202daae29046d46d78db9b81f2",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -12186,7 +12186,7 @@
         },
         "publishedSources": {
           "files": 387,
-          "sha256": "97c8f7c570054fcb6557be4731ca39026e38120a4fa3dffd802e40ba00a78743"
+          "sha256": "313df1914b9396a0b105feecc94e2e9d3773d87a75cd3ced9a2ac502161319db"
         }
       },
       "escapevector": {

@@ -114,7 +114,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
             this.b(param1, -118);
           }
           this.field_v.drawAdditive(var10, var9, 64);
-          var12 = (int)((1.0 + te.a(mo.field_a)) * 128.0);
+          var12 = (int)((1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a)) * 128.0);
           if (0 > var12) {
             var12 = 0;
           }
@@ -136,7 +136,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
           !param0) {
           while (ProxySocketConnector.b((byte) 47)) {
             if (mm.field_t == 13) {
-              gd.a(LoginCredentials.field_f, 0, LoginCredentials.field_f, false);
+              DungeonImageButton.a(LoginCredentials.field_f, 0, LoginCredentials.field_f, false);
               continue;
             }
             this.handleScreenKeyPress();
@@ -145,7 +145,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
             }
             this.b(false, 240, ProgressMessageDialog.field_Jb.field_b);
           }
-          ProgressMessageDialog.field_Jb.updatePointerSelection(-7734, this.findInstructionsMenuItemAt(AchievementIconEntry.field_k, (byte) 116, SoundCache.field_c), this.findInstructionsMenuItemAt(eh.field_h, (byte) 116, hj.field_S));
+          ProgressMessageDialog.field_Jb.updatePointerSelection(-7734, this.findInstructionsMenuItemAt(AchievementIconEntry.field_k, (byte) 116, SoundCache.field_c), this.findInstructionsMenuItemAt(eh.field_h, (byte) 116, RaiderSelectionWidget.field_S));
           if (-1 != ProgressMessageDialog.field_Jb.field_b) {
             this.b(true, 240, ProgressMessageDialog.field_Jb.field_b);
           }
@@ -162,7 +162,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         if (ProgressMessageDialog.field_Jb.field_b != -1) {
           var2 = ProgressMessageDialog.field_Jb.field_b;
         }
-        ProgressMessageDialog.field_Jb.initializeSelection(false, param0, var2, this.findInstructionsMenuItemAt(eh.field_h, (byte) 116, hj.field_S));
+        ProgressMessageDialog.field_Jb.initializeSelection(false, param0, var2, this.findInstructionsMenuItemAt(eh.field_h, (byte) 116, RaiderSelectionWidget.field_S));
         this.field_D = new rh(58, 394, 80, 160, 255, 197376, 240);
         this.field_s = new rh(580, 394, 80, 160, 255, 197376, 240);
         this.field_w = new tf[ProgressMessageDialog.field_Jb.field_i];
@@ -604,7 +604,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
             this.b(param1, -114);
           }
           this.field_v.drawAdditive(var10, var9, 64);
-          var12 = (int)(128.0 * (1.0 + te.a(mo.field_a)));
+          var12 = (int)(128.0 * (1.0 + ProceduralTextureGenerator.sampleOctaveNoise1D(mo.field_a)));
           if (var12 < 0) {
             var12 = 0;
           }

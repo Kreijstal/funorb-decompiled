@@ -652,17 +652,17 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         java.awt.Insets var6 = null;
         try {
           var2_long = kd.correctedCurrentTimeMillis(-2456);
-          var4 = SecondaryNodeDequeIterator.field_b[np.field_K];
+          var4 = SecondaryNodeDequeIterator.field_b[DungeonWidgetContainer.field_K];
           if (param0 != -68) {
             this.field_i = false;
           }
-          SecondaryNodeDequeIterator.field_b[np.field_K] = var2_long;
+          SecondaryNodeDequeIterator.field_b[DungeonWidgetContainer.field_K] = var2_long;
           if (var4 != 0L &&
             var2_long > var4) {
             var6_int = (int)(var2_long - var4);
             bc.field_a = (32000 + (var6_int >> 1)) / var6_int;
           }
-          np.field_K = 31 & np.field_K + 1;
+          DungeonWidgetContainer.field_K = 31 & DungeonWidgetContainer.field_K + 1;
           fieldTemp$1 = sb.field_b;
           sb.field_b = sb.field_b + 1;
           if (fieldTemp$1 > 50) {

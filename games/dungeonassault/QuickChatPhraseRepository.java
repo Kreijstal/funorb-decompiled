@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gb {
+final class QuickChatPhraseRepository {
     static int[] field_e;
     private ResourceArchive field_d;
     static int field_a;
     private ResourceArchive field_b;
     private eg field_c;
 
-    final nf a(int param0, int param1) {
+    final QuickChatPhraseDefinition getQuickChatPhrase(int param0, int param1) {
         byte[] var4 = null;
-        nf var3 = (nf) (this.field_c.a(-70, (long)param0));
+        QuickChatPhraseDefinition var3 = (QuickChatPhraseDefinition) (this.field_c.a(-70, (long)param0));
         if (var3 != null) {
           return var3;
         }
@@ -20,14 +20,14 @@ final class gb {
           var4 = this.field_d.getFile(5, 1, param0 & 32767);
         }
         if (param1 != -19256) {
-          return (nf) null;
+          return (QuickChatPhraseDefinition) null;
         }
-        var3 = new nf();
+        var3 = new QuickChatPhraseDefinition();
         if (var4 != null) {
-          var3.a(new PacketBuffer(var4), param1 + 19255);
+          var3.decodeQuickChatPhrase(new PacketBuffer(var4), param1 + 19255);
         }
         if (32768 <= param0) {
-          var3.d((byte) -74);
+          var3.markLinkedQuickChatPhrasesGlobal((byte) -74);
         }
         this.field_c.a(true, var3, (long)param0);
         return var3;
@@ -57,7 +57,7 @@ final class gb {
           }
           if (param1 >= -74) {
             var7 = (java.applet.Applet) null;
-            gb.readRememberedLoginMethod((java.applet.Applet) null, 18);
+            QuickChatPhraseRepository.readRememberedLoginMethod((java.applet.Applet) null, 18);
           }
           var3 = jg.b((byte) 24);
           for (var4 = 0; var4 < var3.length; var4++) {
@@ -90,7 +90,7 @@ final class gb {
         }
     }
 
-    private gb() throws Throwable {
+    private QuickChatPhraseRepository() throws Throwable {
         throw new Error();
     }
 
