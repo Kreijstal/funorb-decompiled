@@ -57,7 +57,7 @@ final class IntrusiveDeque {
         }
     }
 
-    final static int a(String param0, int param1, PacketBuffer param2) {
+    final static int writeHuffmanCompressedString(String param0, int param1, PacketBuffer param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         byte[] var4 = null;

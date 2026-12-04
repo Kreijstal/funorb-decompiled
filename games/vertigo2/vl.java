@@ -83,8 +83,8 @@ final class vl {
             !(param1 <= IntrusiveNode.field_g.length)) {
             IntrusiveNode.field_g = new int[2 * param1];
           }
-          if (null != ub.field_p &&
-            param1 <= ub.field_p.length) {
+          if (null != LevelScoreSubmission.field_p &&
+            param1 <= LevelScoreSubmission.field_p.length) {
             if (null == jf.field_N) {
               jf.field_N = new int[param1 * 2];
               if (null == hm.field_A ||
@@ -159,7 +159,7 @@ final class vl {
             f.field_y = 2147483647;
             return;
           }
-          ub.field_p = new int[2 * param1];
+          LevelScoreSubmission.field_p = new int[2 * param1];
           if (null == jf.field_N ||
             !(jf.field_N.length >= param1)) {
             jf.field_N = new int[param1 * 2];
@@ -182,8 +182,8 @@ final class vl {
               !(param1 <= IntrusiveNode.field_g.length)) {
               IntrusiveNode.field_g = new int[2 * param1];
             }
-            if (null != ub.field_p &&
-              param1 <= ub.field_p.length) {
+            if (null != LevelScoreSubmission.field_p &&
+              param1 <= LevelScoreSubmission.field_p.length) {
               if (null == jf.field_N) {
                 jf.field_N = new int[param1 * 2];
                 if (null == hm.field_A ||
@@ -258,7 +258,7 @@ final class vl {
               f.field_y = 2147483647;
               return;
             }
-            ub.field_p = new int[2 * param1];
+            LevelScoreSubmission.field_p = new int[2 * param1];
             if (null == jf.field_N ||
               !(jf.field_N.length >= param1)) {
               jf.field_N = new int[param1 * 2];
@@ -281,8 +281,8 @@ final class vl {
               !(param1 <= IntrusiveNode.field_g.length)) {
               IntrusiveNode.field_g = new int[2 * param1];
             }
-            if (null != ub.field_p &&
-              param1 <= ub.field_p.length) {
+            if (null != LevelScoreSubmission.field_p &&
+              param1 <= LevelScoreSubmission.field_p.length) {
               if (null == jf.field_N) {
                 jf.field_N = new int[param1 * 2];
                 if (null == hm.field_A) {
@@ -368,7 +368,7 @@ final class vl {
               f.field_y = 2147483647;
               return;
             }
-            ub.field_p = new int[2 * param1];
+            LevelScoreSubmission.field_p = new int[2 * param1];
             if (null == jf.field_N ||
               !(jf.field_N.length >= param1)) {
               jf.field_N = new int[param1 * 2];

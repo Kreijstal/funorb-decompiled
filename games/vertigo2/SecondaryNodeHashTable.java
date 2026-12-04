@@ -13,7 +13,7 @@ final class SecondaryNodeHashTable {
     private DualLinkNode iterationCursor;
     private DualLinkNode[] buckets;
 
-    final static void a(int param0, boolean param1, String param2) {
+    final static void showLoginProgressDialog(int param0, boolean param1, String param2) {
         try {
           bf.field_a = param1;
           PacketBuffer.field_t = true;

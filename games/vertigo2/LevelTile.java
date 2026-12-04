@@ -53,21 +53,21 @@ class LevelTile extends LevelRenderable {
             if (this.field_p != 7) {
               if (this.field_p == 26 ||
                 25 == this.field_p) {
-                this.field_n.a(wi.field_d[4], (byte) 100);
+                this.field_n.a(EmailAndPasswordLoginRequest.field_d[4], (byte) 100);
                 this.field_f = 4;
                 decompiledFrameRemainder0 = (var4 != 0);
               }
               if ((decompiledFrameRemainder0) &&
                 (this.field_p == 28)) {
-                this.field_n.a(wi.field_d[5], (byte) 103);
+                this.field_n.a(EmailAndPasswordLoginRequest.field_d[5], (byte) 103);
                 this.field_f = 5;
                 if (var4 != 0) {
-                  this.field_n.a(wi.field_d[3], (byte) 126);
+                  this.field_n.a(EmailAndPasswordLoginRequest.field_d[3], (byte) 126);
                   this.field_f = 3;
                 }
               }
             } else {
-              this.field_n.a(wi.field_d[3], (byte) 126);
+              this.field_n.a(EmailAndPasswordLoginRequest.field_d[3], (byte) 126);
               this.field_f = 3;
             }
           }
@@ -177,7 +177,7 @@ class LevelTile extends LevelRenderable {
             this.startFanStopAnimation(34);
           }
           var6_int = this.field_p;
-          if (wi.field_j.length <= var6_int) {
+          if (EmailAndPasswordLoginRequest.field_j.length <= var6_int) {
             return;
           }
           if (this.field_p == 22 &&
@@ -190,7 +190,7 @@ class LevelTile extends LevelRenderable {
             stackIn_19_0 = RichTextWidget.field_L;
           }
           var7 = stackIn_19_0;
-          var8 = wi.field_j[var6_int][var7];
+          var8 = EmailAndPasswordLoginRequest.field_j[var6_int][var7];
           if (null == var8) {
             return;
           }
@@ -206,7 +206,7 @@ class LevelTile extends LevelRenderable {
           var9 = null;
           if (!this.field_i) {
             if (this.field_p == 10) {
-              stackIn_49_0 = wi.field_j;
+              stackIn_49_0 = EmailAndPasswordLoginRequest.field_j;
               if (param2) {
                 stackIn_50_1 = 27;
               } else {
@@ -215,7 +215,7 @@ class LevelTile extends LevelRenderable {
               var9 = stackIn_49_0[stackIn_50_1][var7];
             } else {
               if (5 == this.field_p) {
-                stackIn_44_0 = wi.field_j;
+                stackIn_44_0 = EmailAndPasswordLoginRequest.field_j;
                 if (!param2) {
                   stackIn_45_1 = 4;
                 } else {
@@ -225,15 +225,15 @@ class LevelTile extends LevelRenderable {
               } else {
                 if (this.field_p != 30) {
                   if (this.field_p == 29) {
-                    var9 = wi.field_j[4][var7];
+                    var9 = EmailAndPasswordLoginRequest.field_j[4][var7];
                   }
                 } else {
-                  var9 = wi.field_j[3][var7];
+                  var9 = EmailAndPasswordLoginRequest.field_j[3][var7];
                 }
               }
             }
           } else {
-            var9 = wi.field_j[27][var7];
+            var9 = EmailAndPasswordLoginRequest.field_j[27][var7];
           }
           if (null != var9 &&
             param1[1] < this.field_s) {
@@ -483,19 +483,19 @@ class LevelTile extends LevelRenderable {
                 25 == this.field_p) &&
                 (var3_int != 26 &&
                 var3_int != 25)) {
-                this.field_n.a(wi.field_d[4], (byte) 120);
+                this.field_n.a(EmailAndPasswordLoginRequest.field_d[4], (byte) 120);
                 decompiledFrameRemainder0 = (var4 != 0);
               }
               if ((decompiledFrameRemainder0) &&
                 (28 == this.field_p) &&
                 (28 != var3_int)) {
-                this.field_n.a(wi.field_d[5], (byte) 55);
+                this.field_n.a(EmailAndPasswordLoginRequest.field_d[5], (byte) 55);
                 if (var4 != 0) {
-                  this.field_n.a(wi.field_d[3], (byte) 70);
+                  this.field_n.a(EmailAndPasswordLoginRequest.field_d[3], (byte) 70);
                 }
               }
             } else {
-              this.field_n.a(wi.field_d[3], (byte) 70);
+              this.field_n.a(EmailAndPasswordLoginRequest.field_d[3], (byte) 70);
             }
           }
           this.field_d = param0.field_d;
@@ -549,7 +549,7 @@ class LevelTile extends LevelRenderable {
           }
           if (this.field_f == 2) {
             this.field_f = 1;
-            this.field_n.a(wi.field_d[1], (byte) 86);
+            this.field_n.a(EmailAndPasswordLoginRequest.field_d[1], (byte) 86);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -579,12 +579,12 @@ class LevelTile extends LevelRenderable {
                   this.field_f = -1;
                   if (Vertigo2.field_L) {
                     this.field_f = 2;
-                    this.field_n.a(wi.field_d[2], (byte) 67);
+                    this.field_n.a(EmailAndPasswordLoginRequest.field_d[2], (byte) 67);
                   }
                 }
               } else {
                 this.field_f = 2;
-                this.field_n.a(wi.field_d[2], (byte) 67);
+                this.field_n.a(EmailAndPasswordLoginRequest.field_d[2], (byte) 67);
               }
             }
           }
@@ -612,7 +612,7 @@ class LevelTile extends LevelRenderable {
           }
           if (this.field_f == -1) {
             this.field_f = 0;
-            this.field_n.a(wi.field_d[0], (byte) 76);
+            this.field_n.a(EmailAndPasswordLoginRequest.field_d[0], (byte) 76);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

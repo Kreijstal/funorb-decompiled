@@ -12,7 +12,7 @@ final class km extends DualLinkNode {
         try {
           ArchiveIndex.field_u = param3;
           SecondaryNodeHashTable.field_e = param0;
-          SecondaryNodeHashTable.a(31820, param1, gn.field_a);
+          SecondaryNodeHashTable.showLoginProgressDialog(31820, param1, LobbyAndLoginResources.field_a);
           if (!param2) {
             km.h(-35);
           }
@@ -42,7 +42,7 @@ final class km extends DualLinkNode {
 
     final static void i(int param0) {
         int var1 = (DraggableWidgetContainer.field_G - 640) / 2;
-        int var2 = ld.field_b * ld.field_b;
+        int var2 = GameOptionUnlockResources.field_b * GameOptionUnlockResources.field_b;
         int var3 = var2 - ArchiveRequest.field_y * ArchiveRequest.field_y;
         ca.field_h.a(param0 - 100, 199, SoftwareRasterizer.field_j - 214, 90, -(var3 * 199 / var2) + var1);
         ud.field_A.a(80, 438, -124 + SoftwareRasterizer.field_j, 0, 438 * var3 / var2 + (var1 + param0));

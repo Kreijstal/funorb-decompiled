@@ -17,7 +17,7 @@ final class ap {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          vm.attachKeyboardListeners((java.awt.Component) ((Object) param0), 11631);
+          CanvasInputAndViewportState.attachKeyboardListeners((java.awt.Component) ((Object) param0), 11631);
           if (param1 != -8228) {
             ap.a((byte) -14);
           }

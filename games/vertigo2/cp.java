@@ -45,7 +45,7 @@ final class cp {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (InteractiveWidget.a(param1, param0 - 62)) {
+          if (InteractiveWidget.isAsciiAlphanumeric(param1, param0 - 62)) {
             return true;
           }
           if (param0 != 64) {
@@ -85,7 +85,7 @@ final class cp {
           return;
         }
         Vertigo2.a(dc.field_L, (byte) -35);
-        dc.field_L.a(gi.field_s, 30210);
+        dc.field_L.leaveFullscreen(gi.field_s, 30210);
         dc.field_L = null;
         if (param0 <= 122) {
           field_a = (String) null;

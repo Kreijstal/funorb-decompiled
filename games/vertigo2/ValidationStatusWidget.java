@@ -95,18 +95,18 @@ final class ValidationStatusWidget extends RichTextWidget {
             var12 = var20.field_B << 1;
             if (null == this.field_bb) {
               this.field_bb = new Sprite(var11, var12);
-              TextLineMetrics.a(this.field_bb, (byte) -94);
+              TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
             } else {
               if (this.field_bb.field_y < var11) {
                 this.field_bb = new Sprite(var11, var12);
-                TextLineMetrics.a(this.field_bb, (byte) -94);
+                TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
               } else {
                 if (var12 <= this.field_bb.field_t) {
-                  TextLineMetrics.a(this.field_bb, (byte) -94);
+                  TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
                   SoftwareRasterizer.clearRaster();
                 } else {
                   this.field_bb = new Sprite(var11, var12);
-                  TextLineMetrics.a(this.field_bb, (byte) -94);
+                  TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
                 }
               }
             }
@@ -134,11 +134,11 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (null != this.field_bb &&
             this.field_bb.field_y >= var11Lifetime4 &&
             var12Lifetime4 <= this.field_bb.field_t) {
-            TextLineMetrics.a(this.field_bb, (byte) -94);
+            TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
             SoftwareRasterizer.clearRaster();
           } else {
             this.field_bb = new Sprite(var11Lifetime4, var12Lifetime4);
-            TextLineMetrics.a(this.field_bb, (byte) -94);
+            TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
           }
           var19.drawRotatedAbout(112, 144, var19.field_x << 4, var19.field_B << 4, -this.field_Y << 10, 4096);
           ln.d(-28558);
@@ -162,18 +162,18 @@ final class ValidationStatusWidget extends RichTextWidget {
             var12Lifetime1 = var26.field_B << 1;
             if (null == this.field_bb) {
               this.field_bb = new Sprite(var11Lifetime1, var12Lifetime1);
-              TextLineMetrics.a(this.field_bb, (byte) -94);
+              TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
             } else {
               if (this.field_bb.field_y < var11Lifetime1) {
                 this.field_bb = new Sprite(var11Lifetime1, var12Lifetime1);
-                TextLineMetrics.a(this.field_bb, (byte) -94);
+                TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
               } else {
                 if (var12Lifetime1 <= this.field_bb.field_t) {
-                  TextLineMetrics.a(this.field_bb, (byte) -94);
+                  TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
                   SoftwareRasterizer.clearRaster();
                 } else {
                   this.field_bb = new Sprite(var11Lifetime1, var12Lifetime1);
-                  TextLineMetrics.a(this.field_bb, (byte) -94);
+                  TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
                 }
               }
             }
@@ -201,11 +201,11 @@ final class ValidationStatusWidget extends RichTextWidget {
           if (null != this.field_bb &&
             this.field_bb.field_y >= var11Lifetime1Lifetime1 &&
             var12Lifetime1Lifetime1 <= this.field_bb.field_t) {
-            TextLineMetrics.a(this.field_bb, (byte) -94);
+            TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
             SoftwareRasterizer.clearRaster();
           } else {
             this.field_bb = new Sprite(var11Lifetime1Lifetime1, var12Lifetime1Lifetime1);
-            TextLineMetrics.a(this.field_bb, (byte) -94);
+            TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
           }
           var25.drawRotatedAbout(112, 144, var25.field_x << 4, var25.field_B << 4, -this.field_Y << 10, 4096);
           ln.d(-28558);
@@ -231,17 +231,17 @@ final class ValidationStatusWidget extends RichTextWidget {
           var12Lifetime2 = var31.field_B << 1;
           if (null == this.field_bb) {
             this.field_bb = new Sprite(var11Lifetime2, var12Lifetime2);
-            TextLineMetrics.a(this.field_bb, (byte) -94);
+            TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
           } else {
             if (this.field_bb.field_y < var11Lifetime2) {
               this.field_bb = new Sprite(var11Lifetime2, var12Lifetime2);
-              TextLineMetrics.a(this.field_bb, (byte) -94);
+              TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
             } else {
               if (var12Lifetime2 > this.field_bb.field_t) {
                 this.field_bb = new Sprite(var11Lifetime2, var12Lifetime2);
-                TextLineMetrics.a(this.field_bb, (byte) -94);
+                TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
               } else {
-                TextLineMetrics.a(this.field_bb, (byte) -94);
+                TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
                 SoftwareRasterizer.clearRaster();
               }
             }
@@ -270,11 +270,11 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (null != this.field_bb &&
           this.field_bb.field_y >= var11Lifetime3 &&
           var12Lifetime3 <= this.field_bb.field_t) {
-          TextLineMetrics.a(this.field_bb, (byte) -94);
+          TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
           SoftwareRasterizer.clearRaster();
         } else {
           this.field_bb = new Sprite(var11Lifetime3, var12Lifetime3);
-          TextLineMetrics.a(this.field_bb, (byte) -94);
+          TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
         }
         var30.drawRotatedAbout(112, 144, var30.field_x << 4, var30.field_B << 4, -this.field_Y << 10, 4096);
         ln.d(-28558);

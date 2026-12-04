@@ -119,7 +119,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return var1;
     }
 
-    final static int a(int param0, CharSequence param1, byte param2) {
+    final static int parseIntegerInRadix(int param0, CharSequence param1, byte param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_1_0 = 0;

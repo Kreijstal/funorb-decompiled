@@ -6,7 +6,7 @@ class wh extends TextureOperator {
     static String field_B;
     static String field_A;
     static IndexedSprite[] field_F;
-    static ri field_D;
+    static MatchResultsRequest field_D;
     int field_C;
     int[] field_y;
     int field_z;
@@ -155,7 +155,7 @@ class wh extends TextureOperator {
           return true;
         }
         if (param0 != 25562) {
-          field_D = (ri) null;
+          field_D = (MatchResultsRequest) null;
         }
         if (this.field_E >= 0) {
           var2 = 0 > b.field_i ? i.a(nk.field_Hb, this.field_E) : i.a(nk.field_Hb, b.field_i, this.field_E);

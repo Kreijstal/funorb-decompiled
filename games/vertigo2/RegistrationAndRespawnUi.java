@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jd {
+final class RegistrationAndRespawnUi {
     static String field_a;
     static String field_b;
     static String field_c;
     static int field_d;
 
-    final static qj a(boolean param0) {
+    final static AccountFormValue getAccountFieldSubmission(boolean param0) {
         String var1 = null;
         String var1Lifetime1;
         if (!param0) {
@@ -16,15 +16,15 @@ final class jd {
             0 <= var1.indexOf('@')) {
             var1 = "";
           }
-          return new qj(hr.h(-104), IsaacCipher.b((byte) -119));
+          return new AccountFormValue(hr.h(-104), IsaacCipher.b((byte) -119));
         }
-        jd.clearStaticReferences(13);
+        RegistrationAndRespawnUi.clearStaticReferences(13);
         var1Lifetime1 = hr.h(-101);
         if (var1Lifetime1 != null &&
           0 <= var1Lifetime1.indexOf('@')) {
           var1Lifetime1 = "";
         }
-        return new qj(hr.h(-104), IsaacCipher.b((byte) -119));
+        return new AccountFormValue(hr.h(-104), IsaacCipher.b((byte) -119));
     }
 
     public static void clearStaticReferences(int param0) {

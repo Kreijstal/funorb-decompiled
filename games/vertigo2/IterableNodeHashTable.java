@@ -13,9 +13,9 @@ final class IterableNodeHashTable implements Iterable {
     static UiPanel field_a;
     static UiPanel field_b;
 
-    final static int b(boolean param0) {
+    final static int getTargetFrameRate(boolean param0) {
         if (!param0) {
-          IterableNodeHashTable.b(false);
+          IterableNodeHashTable.getTargetFrameRate(false);
         }
         return (int)(1000000000L / RichTextLayout.field_w);
     }
@@ -115,7 +115,7 @@ final class IterableNodeHashTable implements Iterable {
           param1.next = var5.next;
           param1.next.previous = param1;
           if (param2 <= 74) {
-            IterableNodeHashTable.b(false);
+            IterableNodeHashTable.getTargetFrameRate(false);
           }
           param1.previous.next = param1;
           param1.key = param0;

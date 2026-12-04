@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sq {
+final class LobbyRosterAndAchievementLabels {
     static Sprite[] field_a;
     static boolean field_c;
     static int field_e;
@@ -11,7 +11,7 @@ final class sq {
     public static void a(int param0) {
         field_d = null;
         if (param0 != 26371) {
-          sq.a((byte) 120);
+          LobbyRosterAndAchievementLabels.a((byte) 120);
           field_a = null;
           return;
         }

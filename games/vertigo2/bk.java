@@ -50,7 +50,7 @@ final class bk {
               var5 = DiskCacheWorker.field_c;
             } else {
               if (var4 == kg.field_G.selectedIndex) {
-                var5 = vm.field_b;
+                var5 = CanvasInputAndViewportState.field_b;
               } else {
                 var5 = vg.field_d;
               }
@@ -59,7 +59,7 @@ final class bk {
             stackIn_12_0 = 127;
             stackIn_12_1 = var6;
             stackIn_13_2 = !(0 > var4);
-            var7 = RadialSelectorWidget.a(stackIn_12_0, stackIn_12_1, stackIn_13_2);
+            var7 = RadialSelectorWidget.measureSelectedFontTextWidth(stackIn_12_0, stackIn_12_1, stackIn_13_2);
             var8 = -(var7 >> 1) + ni.field_a;
             if (0 <= var4) {
               var2 = var2 + vo.field_y;
@@ -79,7 +79,7 @@ final class bk {
               var2 = var2 + (ml.field_v + vo.field_y + eb.field_h);
             } else {
               oc.field_s.drawString(var6, var8, jm.field_G + var2, var5, -1);
-              var2 = var2 + cd.field_a;
+              var2 = var2 + ResignationAndConnectionState.field_a;
             }
           }
           return;
@@ -113,7 +113,7 @@ final class bk {
             bk.a(-14, -96, (Archive) null, 39);
           }
           if (hq.a(124, param0, param1, param2)) {
-            stackIn_6_0 = IsaacCipher.c(param3 + 2846);
+            stackIn_6_0 = IsaacCipher.createSpritesFromDecodedPixels(param3 + 2846);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;

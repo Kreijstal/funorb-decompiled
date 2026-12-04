@@ -48,7 +48,7 @@ final class gh {
           if (param0 != 12) {
             field_a = 13;
           }
-          if (vm.a(param2, param1, 19466, param3)) {
+          if (CanvasInputAndViewportState.a(param2, param1, 19466, param3)) {
             return true;
           }
           return false;
@@ -60,7 +60,7 @@ final class gh {
           if (param0 != 12) {
             field_a = 13;
           }
-          if (vm.a(param2, param1, 19466, param3)) {
+          if (CanvasInputAndViewportState.a(param2, param1, 19466, param3)) {
             return true;
           }
           return false;
@@ -74,13 +74,13 @@ final class gh {
           return true;
         }
         if (param0 == 12) {
-          if (vm.a(param2, param1, 19466, param3)) {
+          if (CanvasInputAndViewportState.a(param2, param1, 19466, param3)) {
             return true;
           }
           return false;
         }
         field_a = 13;
-        if (!vm.a(param2, param1, 19466, param3)) {
+        if (!CanvasInputAndViewportState.a(param2, param1, 19466, param3)) {
           return false;
         }
         return true;
@@ -138,7 +138,7 @@ final class gh {
             var14 = kb.field_d[1];
             var20Lifetime3 = var14;
             var20Lifetime4 = var14;
-            var13 = mo.field_i;
+            var13 = LobbyAndChatMessages.field_i;
             var12.field_n.a(var13, var14, 12, -77);
             var15 = un.field_Lb;
             var17 = kb.field_d[2];
@@ -172,7 +172,7 @@ final class gh {
             var30.field_n.a(var31, var32, 12, -128);
             var33 = un.field_Lb;
             var35 = kb.field_d[2];
-            var34 = mo.field_d;
+            var34 = LobbyAndChatMessages.field_d;
             var33.field_n.a(var34, var35, 13, -62);
           }
           var36 = un.field_Lb;
@@ -203,14 +203,14 @@ final class gh {
             pd.a(-1, param3, 1048576, param2, param0);
           }
           if (null != qc.field_v) {
-            var4_ref = ri.field_r;
+            var4_ref = MatchResultsRequest.field_r;
             synchronized (var4_ref) {
               qc.field_v.setChannelGain(param3, -1, (byte) -61);
               if (param0 == fo.field_e) {
                 return;
               }
               qc.field_v.stopPlayback(true);
-              ri.field_r.flushAndMarkDrainCheck();
+              MatchResultsRequest.field_r.flushAndMarkDrainCheck();
               fo.field_e = param0;
               if (null != fo.field_e) {
                 qc.field_v.playTrack(-15, fo.field_e, param2);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gn {
+final class LobbyAndLoginResources {
     static UiPanel field_f;
     static String field_e;
     static boolean field_d;
@@ -19,7 +19,7 @@ final class gn {
         field_a = null;
     }
 
-    final static java.awt.Canvas a(int param0) {
+    final static java.awt.Canvas getActiveGameCanvas(int param0) {
         if (param0 != -22798) {
           return (java.awt.Canvas) null;
         }

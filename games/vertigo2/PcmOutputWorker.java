@@ -82,7 +82,7 @@ final class PcmOutputWorker implements Runnable {
           }
         } catch (Exception exception) {
           String var6 = (String) null;
-          HuffmanCodec.a((Throwable) ((Object) exception), (String) null, 0);
+          HuffmanCodec.reportClientError((Throwable) ((Object) exception), (String) null, 0);
         } finally {
           this.field_b = false;
         }
@@ -101,10 +101,10 @@ final class PcmOutputWorker implements Runnable {
             jc.a(-14499, param0, var4);
             var4 = (nf) (ki.field_a.nextBackward(71));
           }
-          var2 = mo.field_h.beginBackward((byte) 100);
+          var2 = LobbyAndChatMessages.field_h.beginBackward((byte) 100);
           while (var2 != null) {
             hm.d(0, param0);
-            var2 = mo.field_h.nextBackward(41);
+            var2 = LobbyAndChatMessages.field_h.nextBackward(41);
           }
           if (param1 != 2) {
             field_e = (wp) null;
@@ -125,7 +125,7 @@ final class PcmOutputWorker implements Runnable {
         field_f = null;
     }
 
-    final static void a(int param0) {
+    final static void layoutLobbyAndGamePanels(int param0) {
         DraggableWidgetContainer.field_G = SoftwareRasterizer.field_e;
         om.field_D = SoftwareRasterizer.field_j;
         km.i(202);
@@ -133,17 +133,17 @@ final class PcmOutputWorker implements Runnable {
         bf.field_c.a(86, MouseWheelInput.field_k.field_Fb, Archive.field_f, 0, 0);
         int var1 = 2 + Archive.field_f;
         BufferedRandomAccessFile.field_j.a(94, MouseWheelInput.field_k.field_Fb, MouseWheelInput.field_k.field_db - (MidiPcmStream.field_S ? var1 : 0), !MidiPcmStream.field_S ? 0 : var1, 0);
-        po.b((byte) -52);
+        PauseMenuResources.layoutPauseMenuPanels((byte) -52);
         DirectByteStorage.field_j.a(123, ca.field_h.field_Fb, 40, ca.field_h.field_db - 40, 0);
         qn.field_s.a(121, ud.field_A.field_Fb, 30, 0, 0);
         ja.field_b.a(115, ud.field_A.field_Fb, -30 + (-2 + ud.field_A.field_db - 40), 30, 0);
-        po.field_a.a(72, 68, 30, 5, 5);
+        PauseMenuResources.field_a.a(72, 68, 30, 5, 5);
         mn.field_n.a(82, 78, 30, 5, 75);
         ve.field_f.a(73, 48, 30, 5, 155);
         int var2 = 52 / ((param0 - 27) / 42);
         ok.field_b.a(78, 48, 30, 5, 205);
         int var3 = !MidiPcmStream.field_S ? 200 : 250;
-        tp.field_Nb.a(98, 363 - var3, 30, 5, var3 + 5);
+        SocialListPlayerRow.field_Nb.a(98, 363 - var3, 30, 5, var3 + 5);
         MouseInputHandler.field_b.a(72, -365 + (-5 + (ud.field_A.field_Fb - 5)), 30, 5, 370);
         CachedArchiveSource.field_v.a(37, 2, GrowableIntArray.field_k, -5 + (ja.field_b.field_db - 5 - 32), 5, ja.field_b.field_Fb - 10, 3124);
         int var4 = (ud.field_A.field_Fb + 2) / 2;

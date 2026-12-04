@@ -291,7 +291,7 @@ final class hr extends TextureOperator {
         if (this.field_E == 2) {
           this.b((byte) 125);
         }
-        CachedArchiveSource.d((byte) 66);
+        CachedArchiveSource.initializeRasterTrigTables((byte) 66);
         this.g(1);
         if (param0 > -98) {
           hr.h(104);

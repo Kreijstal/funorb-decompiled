@@ -104,7 +104,7 @@ final class ag {
         if (param0 != 49) {
           ag.b(-63);
         }
-        return sq.field_c;
+        return LobbyRosterAndAchievementLabels.field_c;
     }
 
     static {

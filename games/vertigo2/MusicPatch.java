@@ -25,7 +25,7 @@ final class MusicPatch extends IntrusiveNode {
         rc.field_d = null;
     }
 
-    final static boolean a(int param0, byte param1) {
+    final static boolean hasSelectedMenuIndex(int param0, byte param1) {
         if (param1 != -94) {
           MusicPatch.a((byte) 42);
         }
@@ -110,7 +110,7 @@ final class MusicPatch extends IntrusiveNode {
         field_y = null;
         field_A = null;
         if (param0 != -1216) {
-          MusicPatch.a(-62, (byte) -35);
+          MusicPatch.hasSelectedMenuIndex(-62, (byte) -35);
         }
         field_s = null;
         field_x = null;

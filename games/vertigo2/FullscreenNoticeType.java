@@ -25,13 +25,13 @@ final class FullscreenNoticeType {
         throw new IllegalStateException();
     }
 
-    final static void a(byte param0, int param1) {
+    final static void initializeLobbyPlayerSlots(byte param0, int param1) {
         AlphaWidgetContainer.field_I = new int[3];
         field_b = param1;
-        eo.field_l = new tn[param1 * 15];
-        no.field_d = 0;
+        RetryAndFullscreenState.field_l = new tn[param1 * 15];
+        MultiplayerLobbyState.field_d = 0;
         if (param0 > -71) {
-          FullscreenNoticeType.a((byte) -33, -122);
+          FullscreenNoticeType.initializeLobbyPlayerSlots((byte) -33, -122);
         }
     }
 

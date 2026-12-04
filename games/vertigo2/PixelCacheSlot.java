@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fd extends IntrusiveNode {
+final class PixelCacheSlot extends IntrusiveNode {
     int field_r;
     static int[] field_t;
     static String field_o;
@@ -10,7 +10,7 @@ final class fd extends IntrusiveNode {
     static String field_p;
     static byte[] field_q;
 
-    fd(int param0, int param1) {
+    PixelCacheSlot(int param0, int param1) {
         this.field_n = param1;
         this.field_r = param0;
     }

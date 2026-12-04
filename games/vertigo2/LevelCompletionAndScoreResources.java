@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class kc {
+final class LevelCompletionAndScoreResources {
     static java.util.zip.CRC32 field_d;
     static String field_c;
     static MusicTrack field_b;

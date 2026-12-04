@@ -42,10 +42,10 @@ final class in {
           if (null != gd.field_j) {
             BlastDebrisBatch.layoutLobbyPanels(param8 ^ -66, false);
           } else {
-            if (sj.field_d != null) {
+            if (MultiplayerRejectionOverlayState.field_d != null) {
               BlastDebrisBatch.layoutLobbyPanels(0, true);
             } else {
-              PcmOutputWorker.a(-127);
+              PcmOutputWorker.layoutLobbyAndGamePanels(-127);
             }
           }
         }
@@ -87,16 +87,16 @@ final class in {
     final static void a(byte param0, int param1) {
         int var3 = 0;
         int var4 = 0;
-        ub var5 = null;
+        LevelScoreSubmission var5 = null;
         be var6 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var4 = Vertigo2.field_L ? 1 : 0;
         try {
-          var5 = (ub) (LoginPanel.field_Q.beginBackward((byte) 100));
+          var5 = (LevelScoreSubmission) (LoginPanel.field_Q.beginBackward((byte) 100));
           while (var5 != null) {
             he.a(param1, var5, -27011);
-            var5 = (ub) (LoginPanel.field_Q.nextBackward(113));
+            var5 = (LevelScoreSubmission) (LoginPanel.field_Q.nextBackward(113));
           }
           var3 = 52 % ((-5 - param0) / 37);
           var6 = (be) (AnimationSkeleton.field_v.beginBackward((byte) 100));
@@ -136,19 +136,19 @@ final class in {
           for (var2_int = 0; var2_int < 3; var2_int++) {
             AlphaWidgetContainer.field_I[var2_int] = 0;
           }
-          for (var2_intLifetime1 = 0; no.field_d > var2_intLifetime1; var2_intLifetime1++) {
-            if (param0.field_s == eo.field_l[var2_intLifetime1].field_s) {
-              dupTemp$3 = eo.field_l[var2_intLifetime1].a((byte) -128);
+          for (var2_intLifetime1 = 0; MultiplayerLobbyState.field_d > var2_intLifetime1; var2_intLifetime1++) {
+            if (param0.field_s == RetryAndFullscreenState.field_l[var2_intLifetime1].field_s) {
+              dupTemp$3 = RetryAndFullscreenState.field_l[var2_intLifetime1].a((byte) -128);
               AlphaWidgetContainer.field_I[dupTemp$3] = AlphaWidgetContainer.field_I[dupTemp$3] + 1;
             }
           }
           dupTemp$0 = param0.a((byte) 110);
           AlphaWidgetContainer.field_I[dupTemp$0] = AlphaWidgetContainer.field_I[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
-          for (var3 = 0; no.field_d > var3; var3++) {
+          for (var3 = 0; MultiplayerLobbyState.field_d > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
-            if (eo.field_l[var3].field_s == param0.field_s) {
-              var4 = eo.field_l[var3].a((byte) 77);
+            if (RetryAndFullscreenState.field_l[var3].field_s == param0.field_s) {
+              var4 = RetryAndFullscreenState.field_l[var3].a((byte) 77);
               if (AlphaWidgetContainer.field_I[var4] > FullscreenNoticeType.field_b) {
                 AlphaWidgetContainer.field_I[var4] = AlphaWidgetContainer.field_I[var4] - 1;
                 decompiledFrameRemainder0 = false;
@@ -157,13 +157,13 @@ final class in {
             if (decompiledFrameRemainder0) {
               incrementValue$2 = var2_intLifetime2;
               var2_intLifetime2++;
-              eo.field_l[incrementValue$2] = eo.field_l[var3];
+              RetryAndFullscreenState.field_l[incrementValue$2] = RetryAndFullscreenState.field_l[var3];
             }
           }
-          no.field_d = var2_intLifetime2;
-          fieldTemp$1 = no.field_d;
-          no.field_d = no.field_d + 1;
-          eo.field_l[fieldTemp$1] = param0;
+          MultiplayerLobbyState.field_d = var2_intLifetime2;
+          fieldTemp$1 = MultiplayerLobbyState.field_d;
+          MultiplayerLobbyState.field_d = MultiplayerLobbyState.field_d + 1;
+          RetryAndFullscreenState.field_l[fieldTemp$1] = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

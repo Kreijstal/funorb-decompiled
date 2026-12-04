@@ -8,7 +8,7 @@ final class mr {
     final static void b(boolean param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
-        var1 = as.field_b;
+        var1 = PlayerContextMenuResources.field_b;
         synchronized (var1) {
           SecondaryNodeDequeIterator.field_a = SecondaryNodeDequeIterator.field_a + 1;
           q.field_v = DisplayMode.field_f;
@@ -16,10 +16,10 @@ final class mr {
           gb.field_d = ca.field_c;
           PlayerState.field_s = ej.field_f;
           ej.field_f = param0;
-          kf.field_c = kc.field_a;
+          kf.field_c = LevelCompletionAndScoreResources.field_a;
           ModalDialogHost.field_N = hn.field_o;
-          no.field_e = NodeHashTableIterator.field_e;
-          kc.field_a = 0;
+          MultiplayerLobbyState.field_e = NodeHashTableIterator.field_e;
+          LevelCompletionAndScoreResources.field_a = 0;
         }
     }
 
@@ -163,7 +163,7 @@ final class mr {
     }
 
     final static void a(boolean param0) {
-        CrossfadingMidiPcmStream.setAppletStartupMarker(LoginPanel.e((byte) 99), 11514);
+        CrossfadingMidiPcmStream.setAppletStartupMarker(LoginPanel.getActiveApplet((byte) 99), 11514);
         if (param0) {
           field_a = (Boolean) null;
         }

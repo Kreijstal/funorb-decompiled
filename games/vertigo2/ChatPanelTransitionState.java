@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ci {
+final class ChatPanelTransitionState {
     static int field_a;
     static int field_b;
     static String field_c;
@@ -10,7 +10,7 @@ final class ci {
     public static void clearStaticReferences(int param0) {
         field_c = null;
         if (param0 != 64) {
-          ci.clearStaticReferences(16);
+          ChatPanelTransitionState.clearStaticReferences(16);
         }
     }
 

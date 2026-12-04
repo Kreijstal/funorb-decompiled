@@ -170,9 +170,9 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (param0 != 3) {
             AccountNameAvailabilityValidator.g(98);
           }
-          param1.addMouseListener(as.field_b);
-          param1.addMouseMotionListener(as.field_b);
-          param1.addFocusListener(as.field_b);
+          param1.addMouseListener(PlayerContextMenuResources.field_b);
+          param1.addMouseMotionListener(PlayerContextMenuResources.field_b);
+          param1.addFocusListener(PlayerContextMenuResources.field_b);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "hk.R(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

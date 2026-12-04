@@ -85,7 +85,7 @@ final class ha {
           gm.field_c[4] = IntHashTable.field_g;
           gm.field_c[3] = ve.field_b;
           BufferedRandomAccessFile.field_j = new UiPanel(0L, (UiPanel) null);
-          hr.field_C = new UiPanel((long)param9, MidiPcmStream.field_t, kc.field_c);
+          hr.field_C = new UiPanel((long)param9, MidiPcmStream.field_t, LevelCompletionAndScoreResources.field_c);
           ArchiveRequest.field_v = new UiPanel(0L, MouseInputHandler.field_a, f.field_D);
           ja.field_f = new od(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, ol.field_H);
           BufferedRandomAccessFile.field_j.b(hr.field_C, 118);
@@ -103,11 +103,11 @@ final class ha {
           DirectByteStorage.field_j = new UiPanel(0L, ByteArrayPoolSupport.field_b, RichTextLayout.field_x.toUpperCase());
           qn.field_s = new UiPanel(0L, j.field_q, MouseWheelInput.field_j.toUpperCase());
           ja.field_b = new UiPanel(0L, dj.field_b);
-          po.field_a = new UiPanel(0L, MidiPcmStream.field_t, MusicPatchNode.field_u);
+          PauseMenuResources.field_a = new UiPanel(0L, MidiPcmStream.field_t, MusicPatchNode.field_u);
           mn.field_n = new UiPanel(0L, kl.field_Ib, he.field_B);
           ve.field_f = new UiPanel(0L, kl.field_Ib, MenuSelectionCursor.field_h);
           ok.field_b = new UiPanel(0L, kl.field_Ib, SecondaryNodeHashTable.field_j);
-          tp.field_Nb = new UiPanel(0L, kl.field_Ib, eq.field_C);
+          SocialListPlayerRow.field_Nb = new UiPanel(0L, kl.field_Ib, eq.field_C);
           MouseInputHandler.field_b = new UiPanel(0L, MouseInputHandler.field_a, fm.field_a);
           CachedArchiveSource.field_v = new od(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, ol.field_H);
           b.field_h = new UiPanel(0L, SpriteState.field_u, ja.field_c.toUpperCase());
@@ -129,13 +129,13 @@ final class ha {
           ud.field_A = new UiPanel(0L, (UiPanel) null);
           ud.field_A.b(qn.field_s, 123);
           ud.field_A.b(ja.field_b, 125);
-          ja.field_b.b(po.field_a, param9 + 124);
+          ja.field_b.b(PauseMenuResources.field_a, param9 + 124);
           ja.field_b.b(mn.field_n, 120);
           ja.field_b.b(ve.field_f, param9 ^ 121);
           if (MidiPcmStream.field_S) {
             ja.field_b.b(ok.field_b, 125);
           }
-          ja.field_b.b(tp.field_Nb, 122);
+          ja.field_b.b(SocialListPlayerRow.field_Nb, 122);
           ja.field_b.b(MouseInputHandler.field_b, 120);
           ja.field_b.b(CachedArchiveSource.field_v, 123);
           if (MidiPcmStream.field_S) {
@@ -145,7 +145,7 @@ final class ha {
           DialogMessagePane.field_I = new UiPanel(0L, AccountRequestState.field_b);
           DialogMessagePane.field_I.field_ab = 0;
           DialogMessagePane.field_I.field_O = 1;
-          gb.field_c = new UiPanel(0L, ub.field_t, bm.field_y.toUpperCase());
+          gb.field_c = new UiPanel(0L, LevelScoreSubmission.field_t, bm.field_y.toUpperCase());
           oc.field_v = new UiPanel(0L, PlayerAvatarRenderer.field_D);
           oc.field_v.b(DialogMessagePane.field_I, 118);
           oc.field_v.b(gb.field_c, 119);
@@ -157,7 +157,7 @@ final class ha {
           DebouncedFieldValidator.field_g = new UiPanel(0L, (UiPanel) null);
           nb.field_D = new UiPanel(0L, AccountRequestState.field_b);
           nb.field_D.field_O = 1;
-          uc.field_a = new UiPanel(0L, MidiPcmStream.field_t, kc.field_c);
+          uc.field_a = new UiPanel(0L, MidiPcmStream.field_t, LevelCompletionAndScoreResources.field_c);
           eq.field_z = new UiPanel(0L, MouseInputHandler.field_a, f.field_D);
           vd.field_d = new od(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, ol.field_H);
           DebouncedFieldValidator.field_g.b(nb.field_D, 118);
@@ -168,8 +168,8 @@ final class ha {
           DebouncedFieldValidator.field_g.b(vd.field_d, 124);
           DisplayNameSelectionPanel.field_G = new UiPanel(0L, ByteArrayPoolSupport.field_b, pb.field_a.toUpperCase());
           ud.field_x = new UiPanel(0L, j.field_q);
-          fd.field_s = new UiPanel(0L, dj.field_b);
-          pc.field_b = new UiPanel(0L, gn.field_f, me.field_c.toUpperCase());
+          PixelCacheSlot.field_s = new UiPanel(0L, dj.field_b);
+          pc.field_b = new UiPanel(0L, LobbyAndLoginResources.field_f, GameOptionsAndLoadingMessages.field_c.toUpperCase());
           IterableNodeHashTable.field_h = new UiPanel[4 + param7];
           LabeledWidgetContainer.field_S = new nk[param7 + 4][];
           IterableNodeHashTable.field_h[0] = new UiPanel(0L, fm.field_e, PlayerState.field_b);
@@ -246,16 +246,16 @@ final class ha {
           var17.field_O = 1;
           lb.field_c = new UiPanel(0L, (UiPanel) null);
           lb.field_c.b(ud.field_x, 120);
-          lb.field_c.b(fd.field_s, 118);
-          fd.field_s.b(pc.field_b, 121);
+          lb.field_c.b(PixelCacheSlot.field_s, 118);
+          PixelCacheSlot.field_s.b(pc.field_b, 121);
           for (var18Lifetime2 = 0; 4 + param7 > var18Lifetime2; var18Lifetime2++) {
             if ((1 != var18Lifetime2 ||
               !(rc.field_a.length < 2)) && (var18Lifetime2 != 3 ||
               !(ResizableModalDialog.field_O <= 1))) {
-              fd.field_s.b(IterableNodeHashTable.field_h[var18Lifetime2], param9 + 121);
+              PixelCacheSlot.field_s.b(IterableNodeHashTable.field_h[var18Lifetime2], param9 + 121);
               for (var19 = 0; LabeledWidgetContainer.field_S[var18Lifetime2].length > var19; var19++) {
                 if (LabeledWidgetContainer.field_S[var18Lifetime2][var19] != null) {
-                  fd.field_s.b(LabeledWidgetContainer.field_S[var18Lifetime2][var19], 123);
+                  PixelCacheSlot.field_s.b(LabeledWidgetContainer.field_S[var18Lifetime2][var19], 123);
                 }
               }
             }
@@ -264,7 +264,7 @@ final class ha {
           lb.field_c.b(hd.field_g, 123);
           lb.field_c.b(kk.field_f, 118);
           he.field_x = new UiPanel(0L, TextureOperator.field_s, eh.field_g.toUpperCase());
-          Vertigo2.field_M = new UiPanel(0L, ub.field_t, DateInputWidget.field_I.toUpperCase());
+          Vertigo2.field_M = new UiPanel(0L, LevelScoreSubmission.field_t, DateInputWidget.field_I.toUpperCase());
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

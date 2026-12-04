@@ -30,7 +30,7 @@ class IntrusiveNode {
         }
     }
 
-    final static ve a(int param0, int param1) {
+    final static ve findGameModeById(int param0, int param1) {
         int var3 = 0;
         ve[] var2;
         int var4;
@@ -39,7 +39,7 @@ class IntrusiveNode {
         if (param1 >= -21) {
           field_g = (int[]) null;
         }
-        var5 = GzipDecompressor.a(-15922);
+        var5 = GzipDecompressor.getRegisteredGameModes(-15922);
         var2 = var5;
         for (var3 = 0; var3 < var5.length; var3++) {
           if (var5[var3].field_e == param0) {

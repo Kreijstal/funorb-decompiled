@@ -26,11 +26,11 @@ final class vo extends DefaultTextWidgetRenderer {
             var6 = null;
             var7 = null;
             if (null != or.field_f.field_o) {
-              ad.field_g = new BufferedRandomAccessFile(or.field_f.field_o, 5200, 0);
+              MultiplayerStatusMessages.field_g = new BufferedRandomAccessFile(or.field_f.field_o, 5200, 0);
               or.field_f.field_o = null;
-              var6 = new SectorCacheStore(255, ad.field_g, new BufferedRandomAccessFile(or.field_f.field_r, 12000, 0), 2097152);
+              var6 = new SectorCacheStore(255, MultiplayerStatusMessages.field_g, new BufferedRandomAccessFile(or.field_f.field_r, 12000, 0), 2097152);
             }
-            if (ad.field_g != null) {
+            if (MultiplayerStatusMessages.field_g != null) {
               if (null == ProxyAuthenticationRequiredException.field_g) {
                 ProxyAuthenticationRequiredException.field_g = new BufferedRandomAccessFile[or.field_f.field_n.length];
               }
@@ -38,7 +38,7 @@ final class vo extends DefaultTextWidgetRenderer {
                 ProxyAuthenticationRequiredException.field_g[param3] = new BufferedRandomAccessFile(or.field_f.field_n[param3], 12000, 0);
                 or.field_f.field_n[param3] = null;
               }
-              var7 = new SectorCacheStore(param3, ad.field_g, ProxyAuthenticationRequiredException.field_g[param3], 2097152);
+              var7 = new SectorCacheStore(param3, MultiplayerStatusMessages.field_g, ProxyAuthenticationRequiredException.field_g[param3], 2097152);
             }
             var8 = pd.field_c.getOrCreateArchiveSource(18162, (SectorCacheStore) (var6), param0, param3, (SectorCacheStore) (var7));
             if (param4) {
@@ -75,15 +75,15 @@ final class vo extends DefaultTextWidgetRenderer {
         field_C = null;
     }
 
-    final static tp a(String param0, int param1) {
+    final static SocialListPlayerRow a(String param0, int param1) {
         String var2 = null;
-        tp var3 = null;
+        SocialListPlayerRow var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
         Object stackIn_12_0 = null;
-        tp stackIn_19_0 = null;
+        SocialListPlayerRow stackIn_19_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -107,9 +107,9 @@ final class vo extends DefaultTextWidgetRenderer {
           var2 = rc.a(var6, 320);
           if (var2 == null) {
             stackIn_12_0 = null;
-            return (tp) (stackIn_12_0);
+            return (SocialListPlayerRow) (stackIn_12_0);
           }
-          var3 = (tp) (se.field_A.get(3661, (long)var2.hashCode()));
+          var3 = (SocialListPlayerRow) (se.field_A.get(3661, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_Mb);
             var4 = rc.a(var7, param1 + 320);
@@ -117,7 +117,7 @@ final class vo extends DefaultTextWidgetRenderer {
               stackIn_19_0 = var3;
               return stackIn_19_0;
             }
-            var3 = (tp) (se.field_A.nextWithSameKey(-121));
+            var3 = (SocialListPlayerRow) (se.field_A.nextWithSameKey(-121));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

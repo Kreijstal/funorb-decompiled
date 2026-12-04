@@ -52,8 +52,8 @@ final class mj {
           bs.a(param9, -52);
           ha.a(param0, param6, param5, param12, param8, param7, param15, param18, param3, param17 + 23161, param10, param13, param4, param11, param9);
           ti.a(param14, param9, 4, param2);
-          sq.a((byte) 13);
-          DisplayNameSelectionPanel.c(false);
+          LobbyRosterAndAchievementLabels.a((byte) 13);
+          DisplayNameSelectionPanel.initializeGameViewPanels(false);
           MusicPatchEnvelope.a(26780);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -229,7 +229,7 @@ final class mj {
           if (param2 <= 0) {
             throw new IllegalArgumentException();
           }
-          if (NumericDateInputWidget.b((byte) -75, param2)) {
+          if (NumericDateInputWidget.isZeroOrSingleBitSet((byte) -75, param2)) {
             stackIn_8_0 = (int)(((long)param1.nextInt() & 4294967295L) * (long)param2 >> 32);
             return stackIn_8_0;
           }
@@ -237,7 +237,7 @@ final class mj {
           do {
             var4 = param1.nextInt();
           } while (var4 >= var3_int);
-          stackIn_13_0 = ProxyAuthenticationRequiredException.a(57, var4, param2);
+          stackIn_13_0 = ProxyAuthenticationRequiredException.floorMod(57, var4, param2);
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

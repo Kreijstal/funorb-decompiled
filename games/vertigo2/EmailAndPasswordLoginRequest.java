@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wi extends v {
+final class EmailAndPasswordLoginRequest extends LoginCredentialRequest {
     private String field_e;
     static SoftwareModelMesh[][] field_j;
     static int field_f;
@@ -37,7 +37,7 @@ final class wi extends v {
         }
     }
 
-    wi(String param0, String param1) {
+    EmailAndPasswordLoginRequest(String param0, String param1) {
         try {
           this.field_i = param1;
           this.field_e = param0;

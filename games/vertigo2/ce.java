@@ -60,7 +60,7 @@ final class ce {
         }
         dupTemp$2 = gk.correctedCurrentTimeMillis(99);
         bm.field_H = dupTemp$2;
-        gn.field_b = dupTemp$2;
+        LobbyAndLoginResources.field_b = dupTemp$2;
         var2 = 67 % ((param0 - 60) / 39);
         if (1 != PlayerAvatarRenderer.field_q.status) {
         }

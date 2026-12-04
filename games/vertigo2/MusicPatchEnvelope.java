@@ -19,7 +19,7 @@ final class MusicPatchEnvelope {
     static String field_m;
     int field_f;
 
-    final static void a(int param0, long param1, java.applet.Applet param2, String param3, String param4) {
+    final static void writeAppletCookie(int param0, long param1, java.applet.Applet param2, String param3, String param4) {
         try {
           RuntimeException stackIn_11_0 = null;
           StringBuilder stackIn_11_1 = null;
@@ -102,7 +102,7 @@ final class MusicPatchEnvelope {
         nn.a(1, NetworkArchiveRequest.field_G, Archive.field_f, GrowableIntArray.field_k, kb.field_d[0].field_x, NanoFrameTimer.field_k);
     }
 
-    final static String a(int param0, boolean param1, boolean param2, int param3) {
+    final static String formatElapsedGameTime(int param0, boolean param1, boolean param2, int param3) {
         String var8 = null;
         String var9 = null;
         String var10 = null;

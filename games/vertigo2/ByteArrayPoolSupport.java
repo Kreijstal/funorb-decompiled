@@ -44,8 +44,8 @@ final class ByteArrayPoolSupport {
     }
 
     final static void c(int param0) {
-        if (hm.field_F != 0 - sq.field_e &&
-          -sq.field_e + 250 == hm.field_F) {
+        if (hm.field_F != 0 - LobbyRosterAndAchievementLabels.field_e &&
+          -LobbyRosterAndAchievementLabels.field_e + 250 == hm.field_F) {
         }
         int var1 = 60 / ((param0 + 6) / 39);
         hm.field_F = hm.field_F + 1;

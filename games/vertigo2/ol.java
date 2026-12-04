@@ -26,7 +26,7 @@ final class ol extends TextureOperator {
     private int field_F;
 
     final static void a(int param0, boolean param1, int param2, int param3) {
-        ri.b(param1, 30834);
+        MatchResultsRequest.b(param1, 30834);
         if (param3 <= 23) {
           field_B = 0;
         }

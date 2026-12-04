@@ -56,9 +56,9 @@ final class vd {
         int[] var5 = null;
         int var6 = 0;
         int var7 = Vertigo2.field_L ? 1 : 0;
-        Sprite[] var1 = new Sprite[eo.field_m];
+        Sprite[] var1 = new Sprite[RetryAndFullscreenState.field_m];
         if (param0 == 76) {
-          for (var2 = 0; eo.field_m > var2; var2++) {
+          for (var2 = 0; RetryAndFullscreenState.field_m > var2; var2++) {
             var3 = mh.field_c[var2] * vi.field_w[var2];
             var4 = se.field_y[var2];
             var5 = new int[var3];

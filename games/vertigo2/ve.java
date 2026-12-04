@@ -89,7 +89,7 @@ final class ve {
               var12.field_n.a(var13, 16, 0);
             } else {
               var10 = un.field_Lb;
-              var11 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, as.field_f, -113);
+              var11 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, PlayerContextMenuResources.field_f, -113);
               var10.field_n.a(var11, 15, 0);
             }
           }
@@ -98,7 +98,7 @@ final class ve {
             field_b = (String) null;
           }
           var5 = ModalDialogHost.field_N;
-          var6 = no.field_e;
+          var6 = MultiplayerLobbyState.field_e;
           var14.field_n.c(0, var6, -1220, var5, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

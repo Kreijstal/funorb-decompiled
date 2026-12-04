@@ -13,7 +13,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static int field_c;
     static int field_f;
 
-    final static int a(int param0, int param1, int param2) {
+    final static int floorMod(int param0, int param1, int param2) {
         int var3 = param1 >> 31 & -1 + param2;
         if (param0 >= 32) {
           return var3 + (param1 + (param1 >>> 31)) % param2;
@@ -38,7 +38,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
 
     final static void a(byte param0, boolean param1) {
         if (NumericDateInputWidget.field_S != null) {
-          WidgetWrapper.a(NumericDateInputWidget.field_S, false);
+          WidgetWrapper.drawPointerTooltip(NumericDateInputWidget.field_S, false);
         }
         if (null != un.field_Lb) {
           un.field_Lb.a(param1, -64);

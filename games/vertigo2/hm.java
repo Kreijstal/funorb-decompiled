@@ -41,8 +41,8 @@ final class hm extends TextureOperator {
             return stackIn_2_0;
           }
           var4 = var9.readInt(true);
-          if (0 <= var4 && (0 == eo.field_j ||
-            !(var4 > eo.field_j))) {
+          if (0 <= var4 && (0 == RetryAndFullscreenState.field_j ||
+            !(var4 > RetryAndFullscreenState.field_j))) {
             if (0 == var3) {
               var13 = new byte[var4];
               var11 = var13;
@@ -52,8 +52,8 @@ final class hm extends TextureOperator {
               return stackIn_24_0;
             }
             var5_int = var9.readInt(true);
-            if (var5_int >= 0 && (eo.field_j == 0 ||
-              !(eo.field_j < var5_int))) {
+            if (var5_int >= 0 && (RetryAndFullscreenState.field_j == 0 ||
+              !(RetryAndFullscreenState.field_j < var5_int))) {
               var12 = new byte[var5_int];
               var10 = var12;
               var6 = var10;
@@ -447,7 +447,7 @@ final class hm extends TextureOperator {
 
     final static hq a(int param0, boolean param1) {
         hq var2 = new hq();
-        mo.field_h.addFirst(var2, !param1 ? true : false);
+        LobbyAndChatMessages.field_h.addFirst(var2, !param1 ? true : false);
         if (!param1) {
           field_C = (int[]) null;
         }
@@ -497,7 +497,7 @@ final class hm extends TextureOperator {
             if (var15 > 255) {
               var15 = 255;
             }
-            var16 = tl.field_b[((1 + var15) * var15 >> 1) + var14] & 255;
+            var16 = RulesHelpResources.field_b[((1 + var15) * var15 >> 1) + var14] & 255;
             var5 = var12 * var16 >> 8;
             var6 = var16 * 4096 >> 8;
             var4 = var13 * var16 >> 8;

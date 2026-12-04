@@ -50,7 +50,7 @@ final class mn extends IntrusiveNode {
               if (NumericDateInputWidget.field_P > 0) {
                 NumericDateInputWidget.field_P = NumericDateInputWidget.field_P - 1;
               } else {
-                if (ld.field_b > mp.field_b) {
+                if (GameOptionUnlockResources.field_b > mp.field_b) {
                   if (0 == mp.field_b) {
                     PacketBuffer.buildLobbyPanels(false, false);
                   }
@@ -61,12 +61,12 @@ final class mn extends IntrusiveNode {
               ArchiveRequest.field_y = ArchiveRequest.field_y - 1;
             }
           } else {
-            if (sj.field_d != null) {
+            if (MultiplayerRejectionOverlayState.field_d != null) {
               if (ArchiveRequest.field_y <= 0) {
                 if (0 < mp.field_b) {
                   mp.field_b = mp.field_b - 1;
                 } else {
-                  if (NumericDateInputWidget.field_P < ld.field_b) {
+                  if (NumericDateInputWidget.field_P < GameOptionUnlockResources.field_b) {
                     if (NumericDateInputWidget.field_P == 0) {
                       PacketBuffer.buildLobbyPanels(true, false);
                     }
@@ -80,9 +80,9 @@ final class mn extends IntrusiveNode {
               BufferedRandomAccessFile.field_g = false;
               if (0 >= NumericDateInputWidget.field_P) {
                 if (0 >= mp.field_b) {
-                  if (ArchiveRequest.field_y < ld.field_b) {
+                  if (ArchiveRequest.field_y < GameOptionUnlockResources.field_b) {
                     if (ArchiveRequest.field_y == 0) {
-                      DisplayNameSelectionPanel.c(false);
+                      DisplayNameSelectionPanel.initializeGameViewPanels(false);
                     }
                     ArchiveRequest.field_y = ArchiveRequest.field_y + 1;
                   }
@@ -337,7 +337,7 @@ final class mn extends IntrusiveNode {
 
     final static void b(int param0, int param1) {
         if (rr.field_z[param1]) {
-          SocketArchiveNetworkClient.a(85, rr.field_B[param1]);
+          SocketArchiveNetworkClient.stopLoopingSample(85, rr.field_B[param1]);
           rr.field_z[param1] = false;
         }
         if (param0 != 6) {

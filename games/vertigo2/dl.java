@@ -105,7 +105,7 @@ final class dl {
 
     final static void a(int param0, int param1) {
         int var3 = 0;
-        ri var4 = null;
+        MatchResultsRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Vertigo2.field_L ? 1 : 0;
@@ -113,10 +113,10 @@ final class dl {
           if (param0 != -5996) {
             dl.clearStaticReferences((byte) -91);
           }
-          var4 = (ri) (LoginPanel.field_M.beginBackward((byte) 100));
+          var4 = (MatchResultsRequest) (LoginPanel.field_M.beginBackward((byte) 100));
           while (var4 != null) {
             DelegatingCanvas.a(param1, var4, param0 + 5996);
-            var4 = (ri) (LoginPanel.field_M.nextBackward(42));
+            var4 = (MatchResultsRequest) (LoginPanel.field_M.nextBackward(42));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

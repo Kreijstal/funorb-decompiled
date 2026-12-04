@@ -163,15 +163,15 @@ final class uo {
             var13 = 0;
             if (null == var12.field_M) {
               var14 = param1 | param0;
-              var12.field_rc = new UiPanel(0L, tm.field_b);
+              var12.field_rc = new UiPanel(0L, PlayerListAndMusicLoadingResources.field_b);
               var12.b(var12.field_rc, param6 + 120);
               var12.field_rc.field_O = 1;
               var12.field_Vb = new UiPanel(0L, IterableNodeHashTable.field_b);
               var12.b(var12.field_Vb, 124);
-              var12.field_cc = new UiPanel(0L, tm.field_b);
+              var12.field_cc = new UiPanel(0L, PlayerListAndMusicLoadingResources.field_b);
               var12.b(var12.field_cc, 124);
               var12.field_cc.field_R = 0;
-              var12.field_ac = new UiPanel(0L, tm.field_b);
+              var12.field_ac = new UiPanel(0L, PlayerListAndMusicLoadingResources.field_b);
               var12.b(var12.field_ac, param6 + 124);
               var12.field_ac.field_R = 0;
               var12.field_gc = new UiPanel(0L, IterableNodeHashTable.field_b);
@@ -184,7 +184,7 @@ final class uo {
               if (MidiPcmStream.field_S) {
                 stackIn_12_1 = null;
                 stackIn_12_2 = null;
-                stackIn_12_4 = tm.field_b;
+                stackIn_12_4 = PlayerListAndMusicLoadingResources.field_b;
               } else {
                 stackIn_12_1 = null;
                 stackIn_12_2 = null;
@@ -230,7 +230,7 @@ final class uo {
               if (!MidiPcmStream.field_S) {
                 stackIn_29_1 = null;
                 stackIn_29_2 = null;
-                stackIn_29_4 = tm.field_b;
+                stackIn_29_4 = PlayerListAndMusicLoadingResources.field_b;
               } else {
                 stackIn_29_1 = null;
                 stackIn_29_2 = null;
@@ -248,7 +248,7 @@ final class uo {
               var12.field_Rb = new UiPanel(0L, AccountRequestState.field_b);
               var12.b(var12.field_Rb, param6 + 125);
               var12.i(-2147483648);
-              var12.field_nc = new UiPanel(0L, sc.field_c);
+              var12.field_nc = new UiPanel(0L, YawTransformConfiguration.field_c);
               var12.b(var12.field_nc, param6 ^ 122);
               var13 = 1;
             }
@@ -333,7 +333,7 @@ final class uo {
                 if (0 > var12.field_Yb) {
                   if (var12.field_vc && (var12.field_dc ||
                     var12.field_Sb)) {
-                    var12.field_nc.field_S = mo.field_e;
+                    var12.field_nc.field_S = LobbyAndChatMessages.field_e;
                     decompiledFrameRemainder1 = false;
                   }
                   else {
@@ -357,7 +357,7 @@ final class uo {
                   decompiledFrameRemainder1 = false;
                 }
                 else {
-                  var12.field_nc.field_S = mo.field_e;
+                  var12.field_nc.field_S = LobbyAndChatMessages.field_e;
                 }
               }
               if (var12.field_nc.field_S == null) {
@@ -535,7 +535,7 @@ final class uo {
               } else {
                 var34 = gm.field_c[var12.field_Ub];
               }
-              NumericDateInputWidget.field_S = gn.field_c + " - " + var34;
+              NumericDateInputWidget.field_S = LobbyAndLoginResources.field_c + " - " + var34;
             }
             if (var12.field_Kb.field_pb) {
               if (!var12.field_Tb) {
@@ -560,7 +560,7 @@ final class uo {
             }
             if (var12.field_wc.field_pb) {
               if (var12.field_xc == 2) {
-                stackIn_167_0 = n.field_c;
+                stackIn_167_0 = SpectatorOverlayResources.field_c;
               } else {
                 stackIn_167_0 = in.field_e;
               }

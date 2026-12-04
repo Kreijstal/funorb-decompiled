@@ -60,7 +60,7 @@ final class jn {
         StandardContentDialog.a(ir.field_e, 8, param0 ^ 126);
         StandardContentDialog.a(aa.field_Jb, 13, 80);
         if (!mm.b(-12942)) {
-          StandardContentDialog.a(po.field_c, 18, 127);
+          StandardContentDialog.a(PauseMenuResources.field_c, 18, 127);
         }
     }
 
@@ -124,7 +124,7 @@ final class jn {
     final static void a(int param0, int param1, java.awt.Component param2, int param3, boolean param4, int param5, MidiPcmStream param6, PlatformTaskDispatcher param7) {
         try {
           AudioOutput.configureAudio(param0, param4, 10);
-          ri.field_r = AudioOutput.createOutput(param7, param2, 0, param3);
+          MatchResultsRequest.field_r = AudioOutput.createOutput(param7, param2, 0, param3);
           mh.field_d = AudioOutput.createOutput(param7, param2, 1, param1);
           MouseWheelInput.field_g = new PcmStreamMixer();
           wp.field_a = param1 * 1000 / param0;
@@ -134,7 +134,7 @@ final class jn {
           if (param5 != 18246) {
             field_c = 51;
           }
-          ri.field_r.setRootStream(qc.field_v);
+          MatchResultsRequest.field_r.setRootStream(qc.field_v);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "jn.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + (param7 != null ? "{...}" : "null") + ')');
         }

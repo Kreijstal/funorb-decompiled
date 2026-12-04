@@ -173,7 +173,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         }
     }
 
-    final static String a(String param0, byte param1, Archive param2, String param3, String param4) {
+    final static String formatArchiveGroupLoadingProgress(String param0, byte param1, Archive param2, String param3, String param4) {
         RuntimeException var5 = null;
         String var6 = null;
         String stackIn_4_0 = null;
@@ -191,7 +191,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           if (param1 < 34) {
             var6 = (String) null;
-            FullscreenStatusDialog.a((String) null, (byte) -120, (Archive) null, (String) null, (String) null);
+            FullscreenStatusDialog.formatArchiveGroupLoadingProgress((String) null, (byte) -120, (Archive) null, (String) null, (String) null);
           }
           if (param2.ensureIndexLoaded(0)) {
             stackIn_6_0 = param3 + " - " + param2.getGroupLoadPercentByName(param4, 0) + "%";

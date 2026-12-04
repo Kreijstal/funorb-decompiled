@@ -24,7 +24,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
 
     private final void submitDisplayName(int param0) {
         if (param0 >= -92) {
-          DisplayNameSelectionPanel.c(false);
+          DisplayNameSelectionPanel.initializeGameViewPanels(false);
           if (!this.canSubmitDisplayName(-76)) {
             return;
           }
@@ -37,7 +37,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         ArchiveSourceManager.a(this.field_H.text, (byte) -70);
     }
 
-    final static void c(boolean param0) {
+    final static void initializeGameViewPanels(boolean param0) {
         MouseWheelInput.field_k = new UiPanel(0L, (UiPanel) null);
         if (MidiPcmStream.field_S) {
           MouseWheelInput.field_k.b(bf.field_c, 121);
@@ -48,12 +48,12 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
           ca.field_h = new UiPanel(0L, (UiPanel) null);
           ca.field_h.b(qo.field_D.field_b, 123);
           ca.field_h.b(DirectByteStorage.field_j, 123);
-          PcmOutputWorker.a(98);
+          PcmOutputWorker.layoutLobbyAndGamePanels(98);
           return;
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearDisplayNamePanelResources(byte param0) {
         field_G = null;
         if (param0 < -106) {
           field_O = null;

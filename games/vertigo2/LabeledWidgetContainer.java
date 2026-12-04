@@ -95,7 +95,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
         this.field_K.drawParagraph(this.field_U, this.field_Q + var7 + var5, var6 + this.field_Q, -this.field_Q + this.field_I, -(2 * this.field_Q) + this.height, this.field_P, -1, !this.field_H ? 2 : 0, 1, this.field_K.field_z);
     }
 
-    final static void a(int param0, boolean param1, float param2, String param3) {
+    final static void showClientLoadingProgress(int param0, boolean param1, float param2, String param3) {
         if (null == bb.field_F) {
           bb.field_F = new ProgressDialog(AccountServiceResult.field_e, SocketArchiveNetworkClient.field_t);
           AccountServiceResult.field_e.showDialog(bb.field_F, 0);
@@ -570,12 +570,12 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                       }
                     }
                     if (var14 != 0) {
-                      var22 = ld.field_c;
+                      var22 = GameOptionUnlockResources.field_c;
                       if (0 < var15 &&
-                        null != ck.field_H &&
-                        var15 <= ck.field_H.length &&
-                        ck.field_H[var15 - 1] != null) {
-                        var22 = ck.field_H[var15 - 1][0];
+                        null != ToggleButton.field_H &&
+                        var15 <= ToggleButton.field_H.length &&
+                        ToggleButton.field_H[var15 - 1] != null) {
+                        var22 = ToggleButton.field_H[var15 - 1][0];
                       }
                       if (var21 == null) {
                         var21 = var22;
@@ -687,7 +687,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
         }
     }
 
-    public static void h(int param0) {
+    public static void clearLobbySettingsWidgets(int param0) {
         field_L = null;
         field_G = null;
         field_R = null;

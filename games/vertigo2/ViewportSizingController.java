@@ -42,7 +42,7 @@ final class ViewportSizingController {
           if (param0 != 16671) {
             return;
           }
-          if (ci.field_a < this.field_e) {
+          if (ChatPanelTransitionState.field_a < this.field_e) {
             this.field_b = false;
           } else {
             this.applyAdaptiveSize((byte) -128);
@@ -105,9 +105,9 @@ final class ViewportSizingController {
           }
           var3 = null;
           var4 = null;
-          if (null != v.field_b &&
-            !v.field_b.equals(param0.getParameter("settings"))) {
-            var3 = v.field_b;
+          if (null != LoginCredentialRequest.field_b &&
+            !LoginCredentialRequest.field_b.equals(param0.getParameter("settings"))) {
+            var3 = LoginCredentialRequest.field_b;
             var4 = var3;
             var4 = var3;
           }
@@ -289,7 +289,7 @@ final class ViewportSizingController {
     final boolean canUseAdaptiveSize(boolean param0) {
         if (param0) {
           this.updateViewport(41);
-          if (this.field_e > ci.field_a) {
+          if (this.field_e > ChatPanelTransitionState.field_a) {
             return false;
           }
           if (q.field_y > 0) {
@@ -297,7 +297,7 @@ final class ViewportSizingController {
           }
           return false;
         }
-        if (this.field_e > ci.field_a) {
+        if (this.field_e > ChatPanelTransitionState.field_a) {
           return false;
         }
         if (q.field_y > 0) {

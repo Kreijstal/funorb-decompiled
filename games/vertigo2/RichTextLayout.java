@@ -49,7 +49,7 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean isFullscreenOrDisplayFlagSet(int param0) {
         int var1 = -92 / ((param0 - 49) / 40);
         return dc.field_L != null ? true : MenuSelectionCursor.field_g;
     }

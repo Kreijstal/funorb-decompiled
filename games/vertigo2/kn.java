@@ -30,14 +30,14 @@ final class kn implements WidgetListener {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        ck var11 = null;
+        ToggleButton var11 = null;
         try {
-          if (param3 instanceof ck) {
+          if (param3 instanceof ToggleButton) {
             stackIn_3_0 = (UiWidget) (param3);
           } else {
             stackIn_3_0 = null;
           }
-          var11 = (ck) (stackIn_3_0);
+          var11 = (ToggleButton) (stackIn_3_0);
           if (var11 != null) {
             param0 = param0 & var11.field_F;
           }

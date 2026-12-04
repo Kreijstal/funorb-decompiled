@@ -134,7 +134,7 @@ final class MovingLevelTile extends LevelTile {
           if (param0 != -30) {
             this.field_A = -31;
           }
-          var8 = wi.field_j[var6_int][var7];
+          var8 = EmailAndPasswordLoginRequest.field_j[var6_int][var7];
           if (var8 == null) {
             return;
           }
@@ -155,7 +155,7 @@ final class MovingLevelTile extends LevelTile {
             var6_int == 5 ||
             this.field_i) {
             if (var6_int == 10) {
-              stackIn_37_0 = wi.field_j;
+              stackIn_37_0 = EmailAndPasswordLoginRequest.field_j;
               if (param2) {
                 stackIn_38_1 = 27;
               } else {
@@ -165,12 +165,12 @@ final class MovingLevelTile extends LevelTile {
             } else {
               if (var6_int != 5) {
                 if (this.field_i) {
-                  var9 = wi.field_j[27][var7];
+                  var9 = EmailAndPasswordLoginRequest.field_j[27][var7];
                 } else {
                   var9 = null;
                 }
               } else {
-                stackIn_30_0 = wi.field_j;
+                stackIn_30_0 = EmailAndPasswordLoginRequest.field_j;
                 if (!param2) {
                   stackIn_31_1 = 4;
                 } else {

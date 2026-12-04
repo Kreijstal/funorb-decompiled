@@ -149,7 +149,7 @@ final class gj extends TextureOperator {
         LevelRenderer.field_n = param3;
         vl.field_c = 0;
         RegistrationAgreementPane.field_O = param2;
-        if (MusicPatch.a(LevelRenderer.field_n, (byte) -94)) {
+        if (MusicPatch.hasSelectedMenuIndex(LevelRenderer.field_n, (byte) -94)) {
           var4 = 0;
           if (LevelRenderer.field_n == 13 ||
             LevelRenderer.field_n == 19) {
@@ -609,7 +609,7 @@ final class gj extends TextureOperator {
               if (var9 < 1) {
                 var9 = 1;
               }
-              var8.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var9)}, me.field_a, param3 ^ 89);
+              var8.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var9)}, GameOptionsAndLoadingMessages.field_a, param3 ^ 89);
             }
             nb.field_D.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(gd.field_j.field_Qb), Integer.toString(gd.field_j.field_uc)}, DiskArchiveRequest.field_I, 9);
           }

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class wl {
-    final static void a(boolean param0, boolean param1, byte param2, int param3, v param4) {
+    final static void a(boolean param0, boolean param1, byte param2, int param3, LoginCredentialRequest param4) {
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;
         String stackIn_28_2 = null;
@@ -51,7 +51,7 @@ final class wl {
             var6 = var6 | 16;
           }
           uh.field_Wb.writeByte(var6, -127);
-          var7 = Bzip2State.readSavedAppletSettings(LoginPanel.e((byte) 66), (byte) 114);
+          var7 = Bzip2State.readSavedAppletSettings(LoginPanel.getActiveApplet((byte) 66), (byte) 114);
           if (null == var7) {
             var7 = "";
           }

@@ -516,7 +516,7 @@ class UiPanel extends fh {
 
     final void a(int param0, boolean param1) {
         gi.field_o = !param1 ? true : false;
-        sj.field_e = !param1 ? true : false;
+        MultiplayerRejectionOverlayState.field_e = !param1 ? true : false;
         this.a(param0 ^ 1074455266, param0, 0, SoftwareRasterizer.field_j, true, SoftwareRasterizer.field_e);
     }
 
@@ -681,18 +681,18 @@ class UiPanel extends fh {
         var11 = SoftwareRasterizer.field_c;
         SoftwareRasterizer.intersectClip(this.field_ob, this.field_C, this.field_Fb + this.field_ob, this.field_C + this.field_db);
         var12 = 0;
-        if (!sj.field_e &&
+        if (!MultiplayerRejectionOverlayState.field_e &&
           param4 &&
           kf.field_c != 0 &&
           ModalDialogHost.field_N >= SoftwareRasterizer.field_d &&
           ModalDialogHost.field_N < SoftwareRasterizer.field_i &&
-          no.field_e >= SoftwareRasterizer.field_f &&
-          no.field_e < SoftwareRasterizer.field_c) {
+          MultiplayerLobbyState.field_e >= SoftwareRasterizer.field_f &&
+          MultiplayerLobbyState.field_e < SoftwareRasterizer.field_c) {
           this.field_tb = kf.field_c;
           this.field_ub = -this.field_ob + ModalDialogHost.field_N;
           var12 = 1;
           this.field_xb = kf.field_c;
-          this.field_fb = -this.field_C + no.field_e;
+          this.field_fb = -this.field_C + MultiplayerLobbyState.field_e;
         } else {
           this.field_tb = 0;
           if (kf.field_c != 0) {
@@ -714,7 +714,7 @@ class UiPanel extends fh {
           }
         }
         if (var12 != 0) {
-          sj.field_e = true;
+          MultiplayerRejectionOverlayState.field_e = true;
         }
         if (this.field_G) {
           gi.field_o = true;

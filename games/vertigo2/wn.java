@@ -289,7 +289,7 @@ final class wn {
             jn.field_g = new SecondaryNodeHashTable(64);
           }
           vj.field_d = param2.field_M;
-          tm.field_a = param1.field_M;
+          PlayerListAndMusicLoadingResources.field_a = param1.field_M;
           lh.a((byte) -22);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "wn.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
@@ -388,7 +388,7 @@ final class wn {
         }
     }
 
-    final static int a(boolean param0, int param1, qj param2, int param3, String param4, boolean param5, qj param6) {
+    final static int a(boolean param0, int param1, AccountFormValue param2, int param3, String param4, boolean param5, AccountFormValue param6) {
         int var12 = 0;
         int stackIn_5_0 = 0;
         PacketBuffer stackIn_16_0 = null;
@@ -426,8 +426,8 @@ final class wn {
         int var9Lifetime3;
         var13 = Vertigo2.field_L ? 1 : 0;
         try {
-          var14 = param2.a(param0);
-          var8 = param6.a(param0);
+          var14 = param2.getSubmittedText(param0);
+          var8 = param6.getSubmittedText(param0);
           if (lo.field_k == null &&
             !ce.a((byte) 116, false)) {
             stackIn_5_0 = -1;
@@ -442,7 +442,7 @@ final class wn {
               UiWidget.field_x.writeInt(j.field_r.nextInt(), 0);
               stackIn_16_0 = UiWidget.field_x;
               stackIn_16_1 = 684868900;
-              if (!param2.a(113)) {
+              if (!param2.shouldSubmitText(113)) {
                 stackIn_17_2 = "";
               } else {
                 stackIn_17_2 = var14;
@@ -450,7 +450,7 @@ final class wn {
               ((PacketBuffer) (Object) stackIn_16_0).writeCircumfixedString(stackIn_16_1, stackIn_17_2);
               stackIn_19_0 = UiWidget.field_x;
               stackIn_19_1 = 684868900;
-              if (param6.a(75)) {
+              if (param6.shouldSubmitText(75)) {
                 stackIn_20_2 = var8;
               } else {
                 stackIn_20_2 = "";
@@ -479,7 +479,7 @@ final class wn {
               uh.field_Wb.writeByte(18, -93);
               uh.field_Wb.position = uh.field_Wb.position + 2;
               var10 = uh.field_Wb.position;
-              var11_ref_String = Bzip2State.readSavedAppletSettings(LoginPanel.e((byte) 74), (byte) 114);
+              var11_ref_String = Bzip2State.readSavedAppletSettings(LoginPanel.getActiveApplet((byte) 74), (byte) 114);
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
@@ -500,10 +500,10 @@ final class wn {
               AgeValidator.field_m = new String[-100 + var9Lifetime1];
             } else {
               if (248 == var9Lifetime1) {
-                CrossfadingMidiPcmStream.setAppletStartupMarker(LoginPanel.e((byte) -77), 11514);
+                CrossfadingMidiPcmStream.setAppletStartupMarker(LoginPanel.getActiveApplet((byte) -77), 11514);
                 nk.field_Kb = BirthDateChatEnableForm.field_K;
                 rm.b((byte) 117);
-                gn.field_d = false;
+                LobbyAndLoginResources.field_d = false;
                 stackIn_30_0 = var9Lifetime1;
                 return stackIn_30_0;
               }
@@ -529,7 +529,7 @@ final class wn {
                   AgeValidator.field_m[var12] = SoundCache.field_f.readCircumfixedString(true);
                 }
                 rm.b((byte) -106);
-                gn.field_d = false;
+                LobbyAndLoginResources.field_d = false;
                 stackIn_44_0 = 100 + var11;
                 return stackIn_44_0;
               }
@@ -542,28 +542,28 @@ final class wn {
             } else {
               var9_ref_String = SoundCache.field_f.readNullableString(-116);
               if (var9_ref_String != null) {
-                be.writeAppletSettingsCookie(var9_ref_String, -1, LoginPanel.e((byte) 106));
+                be.writeAppletSettingsCookie(var9_ref_String, -1, LoginPanel.getActiveApplet((byte) 106));
               }
             }
             rm.b((byte) 95);
-            gn.field_d = false;
+            LobbyAndLoginResources.field_d = false;
             stackIn_55_0 = lc.field_f;
             return stackIn_55_0;
           }
           if (null == lo.field_k) {
-            if (gn.field_d) {
-              if (DraggableWidgetContainer.b(false) <= 30000L) {
+            if (LobbyAndLoginResources.field_d) {
+              if (DraggableWidgetContainer.getElapsedConnectionMillis(false) <= 30000L) {
                 nk.field_Kb = ba.field_c;
               } else {
                 nk.field_Kb = tf.field_m;
               }
-              gn.field_d = false;
+              LobbyAndLoginResources.field_d = false;
               stackIn_63_0 = 249;
               return stackIn_63_0;
             }
             var9Lifetime3 = DisplayMode.field_d;
             DisplayMode.field_d = DisplayNameSelectionPanel.field_P;
-            gn.field_d = true;
+            LobbyAndLoginResources.field_d = true;
             DisplayNameSelectionPanel.field_P = var9Lifetime3;
           }
           stackIn_66_0 = -1;

@@ -131,7 +131,7 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAsciiAlphanumeric(char param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_22_0 = false;
         RuntimeException decompiledCaughtException = null;
@@ -234,7 +234,7 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static void a(int param0) {
+    final static void readSocialListUpdate(int param0) {
         int fieldTemp$1 = 0;
         int fieldTemp$0 = 0;
         int stackIn_14_0 = 0;
@@ -247,15 +247,15 @@ class InteractiveWidget extends UiWidget {
         String var4_ref_String = null;
         int var4 = 0;
         String var5 = null;
-        tp var6 = null;
-        tp var7 = null;
+        SocialListPlayerRow var6 = null;
+        SocialListPlayerRow var7 = null;
         String var7_ref = null;
         String var8 = null;
         int var9 = 0;
         Object var3Lifetime1;
         String var4_ref_StringLifetime1;
         String var5Lifetime1;
-        tp var6Lifetime1;
+        SocialListPlayerRow var6Lifetime1;
         var9 = Vertigo2.field_L ? 1 : 0;
         try {
           if (param0 <= 10) {
@@ -291,7 +291,7 @@ class InteractiveWidget extends UiWidget {
               }
             }
             if (null == var6) {
-              var6 = new tp();
+              var6 = new SocialListPlayerRow();
               jn.field_g.put(var6, (long)var8.hashCode(), 98);
               fieldTemp$1 = vd.field_a;
               vd.field_a = vd.field_a + 1;
@@ -317,7 +317,7 @@ class InteractiveWidget extends UiWidget {
               return;
             }
             if (var2 != 4) {
-              HuffmanCodec.a((Throwable) null, "F1: " + or.a(118), 0);
+              HuffmanCodec.reportClientError((Throwable) null, "F1: " + or.a(118), 0);
               rm.b((byte) -57);
               return;
             }
@@ -330,7 +330,7 @@ class InteractiveWidget extends UiWidget {
           }
           if (se.field_A == null) {
             se.field_A = new SecondaryNodeHashTable(128);
-            sq.field_b = 0;
+            LobbyRosterAndAchievementLabels.field_b = 0;
           }
           var3Lifetime1 = var1.readString(128);
           if (((String) (var3Lifetime1)).equals("")) {
@@ -346,12 +346,12 @@ class InteractiveWidget extends UiWidget {
             }
           }
           if (var6Lifetime1 == null) {
-            var6Lifetime1 = new tp();
+            var6Lifetime1 = new SocialListPlayerRow();
             se.field_A.put(var6Lifetime1, (long)rc.a((CharSequence) ((Object) var4_ref_StringLifetime1), 320).hashCode(), -111);
-            fieldTemp$0 = sq.field_b;
-            sq.field_b = sq.field_b + 1;
+            fieldTemp$0 = LobbyRosterAndAchievementLabels.field_b;
+            LobbyRosterAndAchievementLabels.field_b = LobbyRosterAndAchievementLabels.field_b + 1;
             var6Lifetime1.field_Pb = fieldTemp$0;
-            tm.field_a.addFirst(var6Lifetime1, false);
+            PlayerListAndMusicLoadingResources.field_a.addFirst(var6Lifetime1, false);
           }
           if (var3Lifetime1 != null) {
             var3Lifetime1 = ((String) (var3Lifetime1)).intern();
@@ -360,10 +360,10 @@ class InteractiveWidget extends UiWidget {
           var6Lifetime1.field_Mb = var4_ref_StringLifetime1;
           var6Lifetime1.field_Lb = (String) (var3Lifetime1);
           var6Lifetime1.unlink(2);
-          var7 = (tp) (tm.field_a.beginBackward((byte) 100));
+          var7 = (SocialListPlayerRow) (PlayerListAndMusicLoadingResources.field_a.beginBackward((byte) 100));
           while (var7 != null) {
             if (md.a(1308, var7, var6Lifetime1)) {
-              var7 = (tp) (tm.field_a.nextBackward(50));
+              var7 = (SocialListPlayerRow) (PlayerListAndMusicLoadingResources.field_a.nextBackward(50));
               if (var9 == 0) {
                 continue;
               }
@@ -376,7 +376,7 @@ class InteractiveWidget extends UiWidget {
               return;
             }
           }
-          tm.field_a.addFirst(var6Lifetime1, false);
+          PlayerListAndMusicLoadingResources.field_a.addFirst(var6Lifetime1, false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -512,7 +512,7 @@ class InteractiveWidget extends UiWidget {
             this.pointerReleased(param3, (byte) 46, param1, param2, PacketBuffer.field_n, gb.field_d);
           }
           if (param0 < 6) {
-            InteractiveWidget.a('ﾬ', -84);
+            InteractiveWidget.isAsciiAlphanumeric('ﾬ', -84);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class po {
+final class PauseMenuResources {
     static Archive field_e;
     static int[] field_c;
     static String field_b;
     static String field_d;
     static UiPanel field_a;
 
-    final static void b(byte param0) {
+    final static void layoutPauseMenuPanels(byte param0) {
         if (param0 == -52) {
           hr.field_C.a(110, -(!MidiPcmStream.field_S ? 0 : 40 + (2 + GrowableIntArray.field_k + 2)) + BufferedRandomAccessFile.field_j.field_Fb, 18, 0, 0);
           ArchiveRequest.field_v.a(103, 42 + GrowableIntArray.field_k, 18, 0, -40 + (-2 + (-GrowableIntArray.field_k + BufferedRandomAccessFile.field_j.field_Fb)));

@@ -198,7 +198,7 @@ final class bp extends TextureOperator {
     }
 
     final void a(int param0) {
-        CachedArchiveSource.d((byte) 67);
+        CachedArchiveSource.initializeRasterTrigTables((byte) 67);
         if (param0 >= -98) {
           this.field_D = 10;
         }

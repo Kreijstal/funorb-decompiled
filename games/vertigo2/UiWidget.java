@@ -139,7 +139,7 @@ class UiWidget extends IntrusiveNode {
               var5 != 0) {
               this.handleWheel(PacketBuffer.field_n, uo.field_h, param3, param0, gb.field_d, (byte) -122, this);
               if (kf.field_c != 0) {
-                if (!this.pointerPressed(ModalDialogHost.field_N, param3, param0, this, kf.field_c, (byte) -125, no.field_e)) {
+                if (!this.pointerPressed(ModalDialogHost.field_N, param3, param0, this, kf.field_c, (byte) -125, MultiplayerLobbyState.field_e)) {
                   this.blur((byte) 2);
                   if (var7 != 0) {
                     param1 = false;
@@ -150,7 +150,7 @@ class UiWidget extends IntrusiveNode {
               }
             } else {
               if (kf.field_c != 0) {
-                if (this.pointerPressed(ModalDialogHost.field_N, param3, param0, this, kf.field_c, (byte) -125, no.field_e)) {
+                if (this.pointerPressed(ModalDialogHost.field_N, param3, param0, this, kf.field_c, (byte) -125, MultiplayerLobbyState.field_e)) {
                   param1 = false;
                 } else {
                   if (var5 != 0) {
@@ -593,7 +593,7 @@ class UiWidget extends IntrusiveNode {
               stackIn_32_0 = compareLongs(param3.field_r, param1.field_w[param0][var6]);
               if (var8 == 0) {
                 if (stackIn_32_0 == 0 &&
-                  PasswordValidator.a(param1.field_x[param0][var6], true)) {
+                  PasswordValidator.isCurrentPlayerName(param1.field_x[param0][var6], true)) {
                   var7 = 0;
                   while (true) {
                     if (var7 < var4_int) {

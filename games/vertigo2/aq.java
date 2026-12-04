@@ -6,7 +6,7 @@ final class aq {
     private int[][] field_k;
     private int field_e;
     private int field_a;
-    private fd[] field_c;
+    private PixelCacheSlot[] field_c;
     static int[] field_d;
     private int field_g;
     static String field_b;
@@ -56,11 +56,11 @@ final class aq {
         boolean stackIn_4_1 = false;
         boolean stackIn_16_1 = false;
         int var3;
-        fd var4;
-        fd var5;
+        PixelCacheSlot var4;
+        PixelCacheSlot var5;
         int var6;
-        fd var5Lifetime1;
-        fd var5Lifetime2;
+        PixelCacheSlot var5Lifetime1;
+        PixelCacheSlot var5Lifetime2;
         var6 = Vertigo2.field_L ? 1 : 0;
         var3 = 28 % ((param1 - 6) / 48);
         if (this.field_h == this.field_g) {
@@ -83,12 +83,12 @@ final class aq {
         } else {
           this.field_i = true;
           if (this.field_h <= this.field_e) {
-            var5Lifetime2 = (fd) (this.field_j.beginForward((byte) -127));
-            var4 = new fd(param0, var5Lifetime2.field_n);
+            var5Lifetime2 = (PixelCacheSlot) (this.field_j.beginForward((byte) -127));
+            var4 = new PixelCacheSlot(param0, var5Lifetime2.field_n);
             this.field_c[var5Lifetime2.field_r] = null;
             var5Lifetime2.unlink(2);
           } else {
-            var4 = new fd(param0, this.field_e);
+            var4 = new PixelCacheSlot(param0, this.field_e);
             this.field_e = this.field_e + 1;
           }
           this.field_c[param0] = var4;
@@ -136,7 +136,7 @@ final class aq {
         this.field_i = false;
         this.field_h = param0;
         this.field_g = param1;
-        this.field_c = new fd[this.field_g];
+        this.field_c = new PixelCacheSlot[this.field_g];
         this.field_k = new int[this.field_h][param2];
     }
 

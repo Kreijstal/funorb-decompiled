@@ -66,10 +66,10 @@ final class md extends TextureOperator {
           int[] var3 = (int[]) null;
           md.a(-83, -41, (int[]) null, 88, -98);
         }
-        CachedArchiveSource.d((byte) 71);
+        CachedArchiveSource.initializeRasterTrigTables((byte) 71);
     }
 
-    final static boolean a(int param0, tp param1, tp param2) {
+    final static boolean a(int param0, SocialListPlayerRow param1, SocialListPlayerRow param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -187,7 +187,7 @@ final class md extends TextureOperator {
         int var25;
         int var26;
         int var27;
-        tp var28;
+        SocialListPlayerRow var28;
         int[][] var32;
         int var16Lifetime1;
         int var16Lifetime2;
@@ -195,8 +195,8 @@ final class md extends TextureOperator {
         int var17Lifetime2;
         var27 = Vertigo2.field_L ? 1 : 0;
         if (param1 <= 91) {
-          var28 = (tp) null;
-          md.a(55, (tp) null, (tp) null);
+          var28 = (SocialListPlayerRow) null;
+          md.a(55, (SocialListPlayerRow) null, (SocialListPlayerRow) null);
         }
         var3 = this.field_x.a(param0, (byte) 110);
         if (this.field_x.field_i) {

@@ -57,12 +57,12 @@ final class jk {
         field_b = (SoundCache) null;
     }
 
-    final static void a(int param0, byte param1, ub param2) {
+    final static void a(int param0, byte param1, LevelScoreSubmission param2) {
         try {
           LoginPanel.field_Q.addFirst(param2, false);
           if (param1 != 44) {
-            ub var4 = (ub) null;
-            jk.a(-25, (byte) -73, (ub) null);
+            LevelScoreSubmission var4 = (LevelScoreSubmission) null;
+            jk.a(-25, (byte) -73, (LevelScoreSubmission) null);
           }
           he.a(param0, param2, param1 ^ -27055);
         } catch (RuntimeException runtimeException) {

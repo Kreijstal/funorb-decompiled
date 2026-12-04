@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ub extends IntrusiveNode {
+final class LevelScoreSubmission extends IntrusiveNode {
     int field_s;
     int field_q;
     int field_o;
@@ -19,7 +19,7 @@ final class ub extends IntrusiveNode {
         field_p = null;
     }
 
-    ub(int param0, int param1, int param2, int param3, int param4, int param5) {
+    LevelScoreSubmission(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.field_q = param1;
         this.field_r = param4;
         this.field_o = param3;

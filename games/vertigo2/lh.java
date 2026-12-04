@@ -43,9 +43,9 @@ final class lh {
           if (param0 != -22) {
             field_a = (String) null;
           }
-          sq.field_b = 0;
+          LobbyRosterAndAchievementLabels.field_b = 0;
           vd.field_a = 0;
-          tm.field_a.clear(0);
+          PlayerListAndMusicLoadingResources.field_a.clear(0);
           vj.field_d.clear(0);
           var1 = se.field_A.first(-125);
           while (var1 != null) {

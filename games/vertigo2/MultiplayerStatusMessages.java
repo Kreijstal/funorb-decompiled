@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ad {
+final class MultiplayerStatusMessages {
     static boolean field_h;
     static UiPanel field_e;
     static UiPanel field_f;

@@ -93,7 +93,7 @@ final class GameplayScreen {
           uh.field_Wb.writeInt(this.field_D.field_l[this.field_B].field_H, param1 ^ param1);
           uh.field_Wb.writeInt(mc.field_e, param1 ^ -24066);
           uh.field_Wb.writeInt(RichTextLayout.field_l, param1 + 24066);
-          uh.field_Wb.writeInt(ci.field_b, param1 ^ -24066);
+          uh.field_Wb.writeInt(ChatPanelTransitionState.field_b, param1 ^ -24066);
           uh.field_Wb.writeInt(MatchSession.field_k, 0);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "tr.J(" + param0 + ',' + param1 + ')');
@@ -303,27 +303,27 @@ final class GameplayScreen {
               switch (var5) {
                 case 1:
                   mc.field_e = mc.field_e - RichTextLayout.field_l;
-                  ci.field_b = ci.field_b - 1;
+                  ChatPanelTransitionState.field_b = ChatPanelTransitionState.field_b - 1;
                   if (var12 == 0) {
                     break;
                   }
                   break;
                 case 2:
-                  mc.field_e = mc.field_e + ci.field_b;
+                  mc.field_e = mc.field_e + ChatPanelTransitionState.field_b;
                   RichTextLayout.field_l = RichTextLayout.field_l + 1;
                   if (var12 == 0) {
                     break;
                   }
                   break;
                 case 3:
-                  ci.field_b = ci.field_b + 1;
+                  ChatPanelTransitionState.field_b = ChatPanelTransitionState.field_b + 1;
                   mc.field_e = mc.field_e + RichTextLayout.field_l;
                   if (var12 == 0) {
                     break;
                   }
                   break;
                 case 5:
-                  ci.field_b = ci.field_b + 1;
+                  ChatPanelTransitionState.field_b = ChatPanelTransitionState.field_b + 1;
                   MatchSession.field_k = MatchSession.field_k + RichTextLayout.field_l;
                   if (var12 == 0) {
                     break;
@@ -332,24 +332,24 @@ final class GameplayScreen {
                   break;
                 case 7:
                   MatchSession.field_k = MatchSession.field_k - RichTextLayout.field_l;
-                  ci.field_b = ci.field_b - 1;
+                  ChatPanelTransitionState.field_b = ChatPanelTransitionState.field_b - 1;
                   if (var12 == 0) {
                     break;
                   }
                 case 6:
-                  MatchSession.field_k = MatchSession.field_k - ci.field_b;
+                  MatchSession.field_k = MatchSession.field_k - ChatPanelTransitionState.field_b;
                   RichTextLayout.field_l = RichTextLayout.field_l - 1;
                   if (var12 == 0) {
                     break;
                   }
                 case 4:
-                  MatchSession.field_k = MatchSession.field_k + ci.field_b;
+                  MatchSession.field_k = MatchSession.field_k + ChatPanelTransitionState.field_b;
                   RichTextLayout.field_l = RichTextLayout.field_l + 1;
                   if (var12 == 0) {
                     break;
                   }
                 case 0:
-                  mc.field_e = mc.field_e - ci.field_b;
+                  mc.field_e = mc.field_e - ChatPanelTransitionState.field_b;
                   RichTextLayout.field_l = RichTextLayout.field_l - 1;
                   break;
               }
@@ -567,14 +567,14 @@ final class GameplayScreen {
                 }
                 switch (var7) {
                   case 0:
-                    mc.field_e = mc.field_e - ci.field_b;
+                    mc.field_e = mc.field_e - ChatPanelTransitionState.field_b;
                     RichTextLayout.field_l = RichTextLayout.field_l - 1;
                     if (var12 == 0) {
                       break;
                     }
                     break;
                   case 5:
-                    ci.field_b = ci.field_b + 1;
+                    ChatPanelTransitionState.field_b = ChatPanelTransitionState.field_b + 1;
                     MatchSession.field_k = MatchSession.field_k + RichTextLayout.field_l;
                     if (var12 == 0) {
                       break;
@@ -582,7 +582,7 @@ final class GameplayScreen {
                     break;
                   case 6:
                     RichTextLayout.field_l = RichTextLayout.field_l - 1;
-                    MatchSession.field_k = MatchSession.field_k - ci.field_b;
+                    MatchSession.field_k = MatchSession.field_k - ChatPanelTransitionState.field_b;
                     if (var12 == 0) {
                       break;
                     }
@@ -590,30 +590,30 @@ final class GameplayScreen {
                     break;
                   case 7:
                     MatchSession.field_k = MatchSession.field_k - RichTextLayout.field_l;
-                    ci.field_b = ci.field_b - 1;
+                    ChatPanelTransitionState.field_b = ChatPanelTransitionState.field_b - 1;
                     if (var12 == 0) {
                       break;
                     }
                   case 4:
-                    MatchSession.field_k = MatchSession.field_k + ci.field_b;
+                    MatchSession.field_k = MatchSession.field_k + ChatPanelTransitionState.field_b;
                     RichTextLayout.field_l = RichTextLayout.field_l + 1;
                     if (var12 == 0) {
                       break;
                     }
                   case 3:
-                    ci.field_b = ci.field_b + 1;
+                    ChatPanelTransitionState.field_b = ChatPanelTransitionState.field_b + 1;
                     mc.field_e = mc.field_e + RichTextLayout.field_l;
                     if (var12 == 0) {
                       break;
                     }
                   case 2:
                     RichTextLayout.field_l = RichTextLayout.field_l + 1;
-                    mc.field_e = mc.field_e + ci.field_b;
+                    mc.field_e = mc.field_e + ChatPanelTransitionState.field_b;
                     if (var12 == 0) {
                       break;
                     }
                   case 1:
-                    ci.field_b = ci.field_b - 1;
+                    ChatPanelTransitionState.field_b = ChatPanelTransitionState.field_b - 1;
                     mc.field_e = mc.field_e - RichTextLayout.field_l;
                     break;
                 }
@@ -756,12 +756,12 @@ final class GameplayScreen {
           }
           if (this.field_o) {
             j.field_p = ol.field_D;
-            if (!eo.field_o) {
+            if (!RetryAndFullscreenState.field_o) {
               if (1 < wg.field_g) {
                 j.field_p = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(wg.field_g)}, RadialSelectorWidget.field_P, -127);
                 if (var12 != 0) {
                   if (wg.field_g == 1) {
-                    j.field_p = ci.field_c;
+                    j.field_p = ChatPanelTransitionState.field_c;
                     j.field_p = bl.field_q;
                   } else {
                     j.field_p = bl.field_q;
@@ -769,7 +769,7 @@ final class GameplayScreen {
                 }
               } else {
                 if (wg.field_g == 1) {
-                  j.field_p = ci.field_c;
+                  j.field_p = ChatPanelTransitionState.field_c;
                   if (var12 != 0) {
                     j.field_p = bl.field_q;
                   }
@@ -801,9 +801,9 @@ final class GameplayScreen {
           }
           if (1 == kf.field_c &&
             hj.field_g) {
-            stackIn_607_0 = !(eo.field_o);
-            eo.field_o = stackIn_607_0;
-            if (eo.field_o) {
+            stackIn_607_0 = !(RetryAndFullscreenState.field_o);
+            RetryAndFullscreenState.field_o = stackIn_607_0;
+            if (RetryAndFullscreenState.field_o) {
               wg.field_g = 0;
             }
           }
@@ -849,7 +849,7 @@ final class GameplayScreen {
               }
             }
             if (this.field_D.field_r.getSimulationPhase(9979) == 1) {
-              mo.a(true);
+              LobbyAndChatMessages.a(true);
             }
           }
           if (param0 <= 45) {
@@ -1261,20 +1261,20 @@ final class GameplayScreen {
               switch (var4) {
                 case 1:
                   mc.field_e = mc.field_e - RichTextLayout.field_l;
-                  ci.field_b = ci.field_b - 1;
+                  ChatPanelTransitionState.field_b = ChatPanelTransitionState.field_b - 1;
                   if (var8 == 0) {
                     break;
                   }
                   break;
                 case 2:
                   RichTextLayout.field_l = RichTextLayout.field_l + 1;
-                  mc.field_e = mc.field_e + ci.field_b;
+                  mc.field_e = mc.field_e + ChatPanelTransitionState.field_b;
                   if (var8 == 0) {
                     break;
                   }
                   break;
                 case 3:
-                  ci.field_b = ci.field_b + 1;
+                  ChatPanelTransitionState.field_b = ChatPanelTransitionState.field_b + 1;
                   mc.field_e = mc.field_e + RichTextLayout.field_l;
                   if (var8 == 0) {
                     break;
@@ -1282,13 +1282,13 @@ final class GameplayScreen {
                   break;
                 case 4:
                   RichTextLayout.field_l = RichTextLayout.field_l + 1;
-                  MatchSession.field_k = MatchSession.field_k + ci.field_b;
+                  MatchSession.field_k = MatchSession.field_k + ChatPanelTransitionState.field_b;
                   if (var8 == 0) {
                     break;
                   }
                   break;
                 case 5:
-                  ci.field_b = ci.field_b + 1;
+                  ChatPanelTransitionState.field_b = ChatPanelTransitionState.field_b + 1;
                   MatchSession.field_k = MatchSession.field_k + RichTextLayout.field_l;
                   if (var8 == 0) {
                     break;
@@ -1297,18 +1297,18 @@ final class GameplayScreen {
                   break;
                 case 7:
                   MatchSession.field_k = MatchSession.field_k - RichTextLayout.field_l;
-                  ci.field_b = ci.field_b - 1;
+                  ChatPanelTransitionState.field_b = ChatPanelTransitionState.field_b - 1;
                   if (var8 == 0) {
                     break;
                   }
                 case 6:
                   RichTextLayout.field_l = RichTextLayout.field_l - 1;
-                  MatchSession.field_k = MatchSession.field_k - ci.field_b;
+                  MatchSession.field_k = MatchSession.field_k - ChatPanelTransitionState.field_b;
                   if (var8 == 0) {
                     break;
                   }
                 case 0:
-                  mc.field_e = mc.field_e - ci.field_b;
+                  mc.field_e = mc.field_e - ChatPanelTransitionState.field_b;
                   RichTextLayout.field_l = RichTextLayout.field_l - 1;
                   break;
               }
@@ -1420,7 +1420,7 @@ final class GameplayScreen {
           if (this.field_B < 0 &&
             1 == this.field_D.field_r.getSimulationPhase(9979)) {
             if (s.field_y == DebouncedFieldValidator.field_f &&
-              !eo.field_o ||
+              !RetryAndFullscreenState.field_o ||
               LevelRenderer.field_t == DebouncedFieldValidator.field_f) {
               if (!this.field_G.isFocusTransitionActive(true)) {
                 var2_int = this.field_n;
@@ -1430,7 +1430,7 @@ final class GameplayScreen {
                 }
                 this.field_G.startFocusTransition((byte) -17, var2_int, this.field_n);
                 if ((var8 != 0) && ((StandardContentDialog.field_gb == DebouncedFieldValidator.field_f &&
-                  !eo.field_o ||
+                  !RetryAndFullscreenState.field_o ||
                   DebouncedFieldValidator.field_f == od.field_Mb) && !this.field_G.isFocusTransitionActive(true))) {
                   var2_int = this.field_n;
                   this.field_n = this.field_n + 1;
@@ -1442,7 +1442,7 @@ final class GameplayScreen {
               }
             } else {
               if ((StandardContentDialog.field_gb == DebouncedFieldValidator.field_f &&
-                !eo.field_o ||
+                !RetryAndFullscreenState.field_o ||
                 DebouncedFieldValidator.field_f == od.field_Mb) && !this.field_G.isFocusTransitionActive(true)) {
                 var2_int = this.field_n;
                 this.field_n = this.field_n + 1;
@@ -1453,7 +1453,7 @@ final class GameplayScreen {
               }
             }
           }
-          if (this.field_o && (eo.field_o ||
+          if (this.field_o && (RetryAndFullscreenState.field_o ||
             0 <= this.field_B)) {
             if ((!(0 > this.field_B)) &&
               (!MouseWheelInput.field_a) &&
@@ -1498,7 +1498,7 @@ final class GameplayScreen {
           if (this.field_A &&
             DebouncedFieldValidator.field_f == 59 &&
             this.field_D.field_j == 3) {
-            ci.field_b = 0;
+            ChatPanelTransitionState.field_b = 0;
             mc.field_e = 0;
             MatchSession.field_k = 0;
             RichTextLayout.field_l = 0;
@@ -1860,13 +1860,13 @@ final class GameplayScreen {
                       if ((decompiledFrameRemainder4) &&
                         (decompiledFrameRemainder4 = (0 != (this.field_D.field_d & 1 << var7_intLifetime1) ||
                         var14 != 0))) {
-                        var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{var8_ref_String}, mo.field_c, -120);
+                        var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{var8_ref_String}, LobbyAndChatMessages.field_c, -120);
                       }
                     }
                   } else if (this.field_i) {
-                    var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{var8_ref_String}, me.field_d, param1 ^ 19);
+                    var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{var8_ref_String}, GameOptionsAndLoadingMessages.field_d, param1 ^ 19);
                   } else {
-                    var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{var8_ref_String}, gn.field_e, 9);
+                    var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{var8_ref_String}, LobbyAndLoginResources.field_e, 9);
                   }
                 } else if ((1 << var7_intLifetime1 & this.field_D.field_t) != 0) {
                   if (this.field_i) {
@@ -1879,10 +1879,10 @@ final class GameplayScreen {
                   if ((decompiledFrameRemainder4) &&
                     (decompiledFrameRemainder4 = (0 != (this.field_D.field_d & 1 << var7_intLifetime1) ||
                     var14 != 0))) {
-                    var8_ref_String = rb.field_b;
+                    var8_ref_String = EllipsePrimitiveDecoder.field_b;
                   }
                 } else {
-                  var8_ref_String = cd.field_c;
+                  var8_ref_String = ResignationAndConnectionState.field_c;
                 }
                 if (decompiledFrameRemainder4) {
                   DefaultTextWidgetRenderer.field_s.a(616, param1 ^ 65, 16777215, var7_intLifetime1 * 14 + 140, -1, var8_ref_String);
@@ -2011,7 +2011,7 @@ final class GameplayScreen {
                 this.field_a.a(this.field_M, 20, (byte) 51, var8Lifetime2Lifetime1, 30);
               }
             }
-            DefaultTextWidgetRenderer.b(127);
+            DefaultTextWidgetRenderer.drawKeyboardHelpOverlay(127);
             return;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -2066,7 +2066,7 @@ final class GameplayScreen {
           MatchSession.field_k = 1986;
           mc.field_e = 1951;
           RichTextLayout.field_l = 1954;
-          ci.field_b = 1982;
+          ChatPanelTransitionState.field_b = 1982;
           ProxySocketConnector.field_e = 5180;
           RichTextWidget.field_R = 617;
           c.field_h = 9170;

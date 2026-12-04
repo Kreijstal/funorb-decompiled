@@ -34,7 +34,7 @@ final class or {
     }
 
     final static void b(byte param0) {
-        IntrusiveDeque.field_b = new np(PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, fr.field_a, ja.field_e);
+        IntrusiveDeque.field_b = new np(PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, ja.field_e);
         if (param0 <= 76) {
           or.b(-8);
         }
@@ -46,13 +46,13 @@ final class or {
         if (param0 == 4) {
           un.field_Ib = true;
           AccountServiceResult.field_e.closeAllDialogs(0);
-          SecondaryNodeHashTable.a(param0 + 31816, false, wp.field_c);
+          SecondaryNodeHashTable.showLoginProgressDialog(param0 + 31816, false, wp.field_c);
           return;
         }
         field_l = (String) null;
         un.field_Ib = true;
         AccountServiceResult.field_e.closeAllDialogs(0);
-        SecondaryNodeHashTable.a(param0 + 31816, false, wp.field_c);
+        SecondaryNodeHashTable.showLoginProgressDialog(param0 + 31816, false, wp.field_c);
     }
 
     final static String a(int param0) {
@@ -175,8 +175,8 @@ final class or {
           kh.a((byte) -32);
           AccountServiceResult.field_e.closeAllDialogs(param2 - 65536);
           eb.field_d = new LoginPanel(ArchiveIndex.field_u, (String) null, ArchiveNetworkClient.field_e, param3, param1);
-          n.field_b = new StandardContentDialog(AccountServiceResult.field_e, eb.field_d);
-          AccountServiceResult.field_e.showDialog(n.field_b, 0);
+          SpectatorOverlayResources.field_b = new StandardContentDialog(AccountServiceResult.field_e, eb.field_d);
+          AccountServiceResult.field_e.showDialog(SpectatorOverlayResources.field_b, 0);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "or.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
@@ -247,16 +247,16 @@ final class or {
         field_f = null;
     }
 
-    final static tp a(int param0, String param1) {
+    final static SocialListPlayerRow a(int param0, String param1) {
         String var2 = null;
-        tp var3 = null;
+        SocialListPlayerRow var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
         Object stackIn_3_0 = null;
-        tp stackIn_6_0 = null;
-        tp stackIn_19_0 = null;
+        SocialListPlayerRow stackIn_6_0 = null;
+        SocialListPlayerRow stackIn_19_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -266,10 +266,10 @@ final class or {
         try {
           if (jn.field_g == null) {
             stackIn_3_0 = null;
-            return (tp) (stackIn_3_0);
+            return (SocialListPlayerRow) (stackIn_3_0);
           }
           if (param0 <= 54) {
-            stackIn_6_0 = (tp) null;
+            stackIn_6_0 = (SocialListPlayerRow) null;
             return stackIn_6_0;
           }
           var6 = (CharSequence) ((Object) param1);
@@ -277,7 +277,7 @@ final class or {
           if (var2 == null) {
             var2 = param1;
           }
-          var3 = (tp) (jn.field_g.get(3661, (long)var2.hashCode()));
+          var3 = (SocialListPlayerRow) (jn.field_g.get(3661, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_Mb);
             var4 = rc.a(var7, 320);
@@ -288,7 +288,7 @@ final class or {
               stackIn_19_0 = var3;
               return stackIn_19_0;
             }
-            var3 = (tp) (jn.field_g.nextWithSameKey(-122));
+            var3 = (SocialListPlayerRow) (jn.field_g.nextWithSameKey(-122));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

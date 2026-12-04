@@ -231,7 +231,7 @@ final class MidiPcmStream extends PcmStream {
         Throwable decompiledCaughtException = null;
         RuntimeException var6_ref = null;
         try {
-          var6 = ri.field_r;
+          var6 = MatchResultsRequest.field_r;
           synchronized (var6) {
             var7 = 50 / ((param2 + 61) / 62);
             if (fo.field_e == param3) {
@@ -474,7 +474,7 @@ final class MidiPcmStream extends PcmStream {
           return ib.field_b;
         }
         if (!HuffmanCodec.field_b.tryLoadGroupByName("commonui", 0)) {
-          return me.field_b + " - " + HuffmanCodec.field_b.getGroupLoadPercentByName("commonui", 0) + "%";
+          return GameOptionsAndLoadingMessages.field_b + " - " + HuffmanCodec.field_b.getGroupLoadPercentByName("commonui", 0) + "%";
         }
         if (!la.field_e.ensureIndexLoaded(0)) {
           return ByteArrayPoolSupport.field_a;

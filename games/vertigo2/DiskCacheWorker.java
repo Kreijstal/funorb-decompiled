@@ -107,7 +107,7 @@ final class DiskCacheWorker implements Runnable {
               decompiledCaughtException = decompiledCaughtParameter1;
               var2_ref = (Exception) (Object) decompiledCaughtException;
               var6 = (String) null;
-              HuffmanCodec.a((Throwable) ((Object) var2_ref), (String) null, 0);
+              HuffmanCodec.reportClientError((Throwable) ((Object) var2_ref), (String) null, 0);
               var7.field_z = false;
             }
           }
@@ -187,16 +187,16 @@ final class DiskCacheWorker implements Runnable {
 
     final static void a(PcmStreamMixer param0, int param1, int param2, Archive param3) {
         try {
-          sq.field_e = param2 * IterableNodeHashTable.b(true) / 1000;
+          LobbyRosterAndAchievementLabels.field_e = param2 * IterableNodeHashTable.getTargetFrameRate(true) / 1000;
           BlastDebrisModel.preloadLogoVorbisAudio(param3, 56);
-          IntrusiveNodeHashTable.a(param3, (byte) -85);
-          RadialSelectorWidget.a(param1 - 1513236, param3);
+          IntrusiveNodeHashTable.loadAnimatedLogoScene(param3, (byte) -85);
+          RadialSelectorWidget.loadFinalFrameLayers(param1 - 1513236, param3);
           uc.a((byte) 73);
           bs.a((byte) -12);
           if (param1 != 1513239) {
             field_f = 65;
           }
-          hm.field_F = -sq.field_e + 0;
+          hm.field_F = -LobbyRosterAndAchievementLabels.field_e + 0;
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "t.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
@@ -210,7 +210,7 @@ final class DiskCacheWorker implements Runnable {
         hq.field_r = param2;
         jm.field_G = param3;
         ml.field_v = param0;
-        cd.field_a = param1;
+        ResignationAndConnectionState.field_a = param1;
     }
 
     final DiskArchiveRequest readNow(boolean param0, SectorCacheStore param1, int param2) {
@@ -412,7 +412,7 @@ final class DiskCacheWorker implements Runnable {
         int var7_intLifetime3;
         var18 = Vertigo2.field_L ? 1 : 0;
         try {
-          var20 = WidgetWrapper.a((byte) -39, "crowns", "lobby", param3);
+          var20 = WidgetWrapper.loadIndexedSpriteGroupByName((byte) -39, "crowns", "lobby", param3);
           var5 = var20;
           eh.field_e = var20.length;
           if (param0 != null) {
@@ -486,8 +486,8 @@ final class DiskCacheWorker implements Runnable {
           eh.field_a = new UiPanel(0L, (UiPanel) null);
           eh.field_a.field_Db = tn.a("closebutton", param3, -82, "lobby");
           eh.field_a.field_W = tn.a("closebutton_mouseover", param3, -90, "lobby");
-          gn.field_f = new UiPanel(0L, var8);
-          gn.field_f.field_Bb = ml.a((byte) -13, 3815994, true, 2039583, 40, true);
+          LobbyAndLoginResources.field_f = new UiPanel(0L, var8);
+          LobbyAndLoginResources.field_f.field_Bb = ml.a((byte) -13, 3815994, true, 2039583, 40, true);
           MidiPcmStream.field_t = new UiPanel(0L, var10);
           MidiPcmStream.field_t.field_R = 2;
           MidiPcmStream.field_t.field_Bb = ml.a((byte) -13, 3815994, true, 2039583, 30, false);
@@ -518,8 +518,8 @@ final class DiskCacheWorker implements Runnable {
           fm.field_e = new UiPanel(0L, AccountRequestState.field_b);
           fm.field_e.field_Bb = ml.a((byte) -13, 1513239, false, 1513239, 16, false);
           fm.field_e.field_R = 2;
-          tm.field_b = new UiPanel(0L, RichTextWidget.field_N);
-          tm.field_b.a(ja.field_e, -46);
+          PlayerListAndMusicLoadingResources.field_b = new UiPanel(0L, RichTextWidget.field_N);
+          PlayerListAndMusicLoadingResources.field_b.a(ja.field_e, -46);
           IterableNodeHashTable.field_b = new UiPanel(0L, fm.field_e);
           IterableNodeHashTable.field_b.a(ja.field_e, -104);
           var16 = gk.a(param3, "lobby", "button_mouseover", true);
@@ -570,14 +570,14 @@ final class DiskCacheWorker implements Runnable {
           SpriteState.field_u.field_O = 1;
           SpriteState.field_u.field_Y = 1;
           SpriteState.field_u.field_Cb = 1;
-          ub.field_t = new UiPanel(0L, SpriteState.field_u);
+          LevelScoreSubmission.field_t = new UiPanel(0L, SpriteState.field_u);
           CachedArchiveSource.field_e = new UiPanel(0L, ja.field_e);
           CachedArchiveSource.field_e.field_Cb = 1;
           CachedArchiveSource.field_e.field_O = 1;
           CachedArchiveSource.field_e.field_Y = 1;
           CachedArchiveSource.field_e.field_Gb = 1;
           CachedArchiveSource.field_e.field_bb = 1;
-          sc.field_c = new UiPanel(0L, CachedArchiveSource.field_e);
+          YawTransformConfiguration.field_c = new UiPanel(0L, CachedArchiveSource.field_e);
           gh.field_b = new UiPanel(0L, CachedArchiveSource.field_e);
           ByteArrayPoolSupport.field_b = new UiPanel(0L, SpriteState.field_u);
           ip.field_a = new UiPanel(0L, CachedArchiveSource.field_e);
@@ -594,9 +594,9 @@ final class DiskCacheWorker implements Runnable {
           stackIn_34_3 = "smallbutton_disabled";
           stackIn_35_4 = !(param4);
           stackIn_34_0.field_gb = hq.a(gk.a(stackIn_34_1, stackIn_34_2, stackIn_34_3, stackIn_35_4), 202);
-          ub.field_t.field_Bb = hq.a(gk.a(param3, "lobby", "mediumbutton", true), 202);
-          ub.field_t.field_Q = hq.a(gk.a(param3, "lobby", "mediumbutton_mouseover", true), 202);
-          ub.field_t.field_cb = hq.a(gk.a(param3, "lobby", "mediumbutton_mouseheld", true), 202);
+          LevelScoreSubmission.field_t.field_Bb = hq.a(gk.a(param3, "lobby", "mediumbutton", true), 202);
+          LevelScoreSubmission.field_t.field_Q = hq.a(gk.a(param3, "lobby", "mediumbutton_mouseover", true), 202);
+          LevelScoreSubmission.field_t.field_cb = hq.a(gk.a(param3, "lobby", "mediumbutton_mouseheld", true), 202);
           SpriteState.field_u.field_Bb = hq.a(gk.a(param3, "lobby", "bigbutton", true), 202);
           SpriteState.field_u.field_Q = hq.a(gk.a(param3, "lobby", "bigbutton_mouseover", true), 202);
           stackIn_37_0 = SpriteState.field_u;
@@ -606,14 +606,14 @@ final class DiskCacheWorker implements Runnable {
           stackIn_38_4 = !(param4);
           stackIn_37_0.field_cb = hq.a(gk.a(stackIn_37_1, stackIn_37_2, stackIn_37_3, stackIn_38_4), 202);
           SpriteState.field_u.field_gb = hq.a(gk.a(param3, "lobby", "bigbutton_disabled", true), 202);
-          sc.field_c.field_Bb = hq.a(gk.a(param3, "lobby", "greenbutton", true), 202);
-          stackIn_40_0 = sc.field_c;
+          YawTransformConfiguration.field_c.field_Bb = hq.a(gk.a(param3, "lobby", "greenbutton", true), 202);
+          stackIn_40_0 = YawTransformConfiguration.field_c;
           stackIn_40_1 = (Archive) (param3);
           stackIn_40_2 = "lobby";
           stackIn_40_3 = "greenbutton_mouseover";
           stackIn_41_4 = !(param4);
           stackIn_40_0.field_Q = hq.a(gk.a(stackIn_40_1, stackIn_40_2, stackIn_40_3, stackIn_41_4), 202);
-          stackIn_43_0 = sc.field_c;
+          stackIn_43_0 = YawTransformConfiguration.field_c;
           stackIn_43_1 = (Archive) (param3);
           stackIn_43_2 = "lobby";
           stackIn_43_3 = "greenbutton_mouseheld";
@@ -667,33 +667,33 @@ final class DiskCacheWorker implements Runnable {
           stackIn_58_2 = "checkbox";
           stackIn_59_3 = !(param4);
           var17 = gk.a(stackIn_58_0, stackIn_58_1, stackIn_58_2, stackIn_59_3);
-          fr.field_a = new sm(0L, var17[1], var17[0], 1, ja.field_e, (String) null);
+          LoopingGameSoundController.field_a = new sm(0L, var17[1], var17[0], 1, ja.field_e, (String) null);
           tb.field_a = new UiPanel(0L, (UiPanel) null);
           tb.field_a.field_Bb = DialogMessagePane.a(tn.a("slideregion", param3, -90, "lobby"), -27140);
           tb.field_a.field_Q = DialogMessagePane.a(tn.a("slideregion_mouseover", param3, -95, "lobby"), -27140);
           tb.field_a.field_cb = DialogMessagePane.a(tn.a("slideregion_mouseheld", param3, -77, "lobby"), -27140);
           tb.field_a.field_gb = DialogMessagePane.a(tn.a("slideregion_disabled", param3, -89, "lobby"), -27140);
-          sj.field_c = new UiPanel(0L, (UiPanel) null);
-          sj.field_c.field_Bb = hq.a(gk.a(param3, "lobby", "dragbar", true), 202);
-          stackIn_61_0 = sj.field_c;
+          MultiplayerRejectionOverlayState.field_c = new UiPanel(0L, (UiPanel) null);
+          MultiplayerRejectionOverlayState.field_c.field_Bb = hq.a(gk.a(param3, "lobby", "dragbar", true), 202);
+          stackIn_61_0 = MultiplayerRejectionOverlayState.field_c;
           stackIn_61_1 = (Archive) (param3);
           stackIn_61_2 = "lobby";
           stackIn_61_3 = "dragbar_mouseover";
           stackIn_62_4 = !(param4);
           stackIn_61_0.field_Q = hq.a(gk.a(stackIn_61_1, stackIn_61_2, stackIn_61_3, stackIn_62_4), 202);
-          sj.field_c.field_cb = hq.a(gk.a(param3, "lobby", "dragbar_mouseheld", true), 202);
-          sj.field_c.field_gb = hq.a(gk.a(param3, "lobby", "dragbar_disabled", true), 202);
-          ad.field_e = new UiPanel(0L, (UiPanel) null);
-          ad.field_e.field_Db = tn.a("upbutton", param3, -73, "lobby");
-          ad.field_e.field_W = tn.a("upbutton_mouseover", param3, -107, "lobby");
-          ad.field_e.field_Ab = tn.a("upbutton_mouseheld", param3, -100, "lobby");
-          ad.field_e.field_I = tn.a("upbutton_disabled", param3, -80, "lobby");
+          MultiplayerRejectionOverlayState.field_c.field_cb = hq.a(gk.a(param3, "lobby", "dragbar_mouseheld", true), 202);
+          MultiplayerRejectionOverlayState.field_c.field_gb = hq.a(gk.a(param3, "lobby", "dragbar_disabled", true), 202);
+          MultiplayerStatusMessages.field_e = new UiPanel(0L, (UiPanel) null);
+          MultiplayerStatusMessages.field_e.field_Db = tn.a("upbutton", param3, -73, "lobby");
+          MultiplayerStatusMessages.field_e.field_W = tn.a("upbutton_mouseover", param3, -107, "lobby");
+          MultiplayerStatusMessages.field_e.field_Ab = tn.a("upbutton_mouseheld", param3, -100, "lobby");
+          MultiplayerStatusMessages.field_e.field_I = tn.a("upbutton_disabled", param3, -80, "lobby");
           lc.field_e = new UiPanel(0L, (UiPanel) null);
           lc.field_e.field_Db = tn.a("downbutton", param3, -101, "lobby");
           lc.field_e.field_W = tn.a("downbutton_mouseover", param3, -77, "lobby");
           lc.field_e.field_Ab = tn.a("downbutton_mouseheld", param3, -114, "lobby");
           lc.field_e.field_I = tn.a("downbutton_disabled", param3, -99, "lobby");
-          ol.field_H = new ie(0L, ad.field_e, lc.field_e, tb.field_a, sj.field_c);
+          ol.field_H = new ie(0L, MultiplayerStatusMessages.field_e, lc.field_e, tb.field_a, MultiplayerRejectionOverlayState.field_c);
           pb.field_b = new dm(0L, (UiPanel) null, ua.field_c, ol.field_H, CachedArchiveSource.field_e, (String) null, (String) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

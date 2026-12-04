@@ -70,12 +70,12 @@ abstract class TextLayout {
         return stackIn_6_0;
     }
 
-    public static void c(byte param0) {
+    public static void clearMenuLabelResources(byte param0) {
         field_d = null;
         field_f = null;
         field_h = (long[][]) null;
         if (param0 != 76) {
-          TextLayout.a((byte) 24);
+          TextLayout.initializeMenuActionLabels((byte) 24);
         }
         field_a = null;
         field_b = null;
@@ -119,7 +119,7 @@ abstract class TextLayout {
         return -1;
     }
 
-    final static void a(byte param0) {
+    final static void initializeMenuActionLabels(byte param0) {
         if (RichTextLayout.field_q != null) {
           return;
         }
@@ -130,13 +130,13 @@ abstract class TextLayout {
         RichTextLayout.field_q[11] = fn.field_B;
         RichTextLayout.field_q[3] = ClientException.field_c;
         RichTextLayout.field_q[5] = AccountCreationResultPanel.field_vb;
-        RichTextLayout.field_q[6] = mo.field_b;
+        RichTextLayout.field_q[6] = LobbyAndChatMessages.field_b;
         RichTextLayout.field_q[13] = pb.field_a;
-        RichTextLayout.field_q[1] = no.field_a;
+        RichTextLayout.field_q[1] = MultiplayerLobbyState.field_a;
         RichTextLayout.field_q[4] = rr.field_A;
         RichTextLayout.field_q[7] = ArchiveRequest.field_x;
         RichTextLayout.field_q[0] = DialogMessagePane.field_E;
-        RichTextLayout.field_q[22] = rb.field_a;
+        RichTextLayout.field_q[22] = EllipsePrimitiveDecoder.field_a;
         RichTextLayout.field_q[16] = bq.field_G[2];
         RichTextLayout.field_q[20] = RichTextWidget.field_H;
         RichTextLayout.field_q[33] = gm.field_a;
@@ -146,7 +146,7 @@ abstract class TextLayout {
           return;
         }
         RichTextLayout.field_q[31] = vo.field_v;
-        RichTextLayout.field_q[19] = ld.field_a;
+        RichTextLayout.field_q[19] = GameOptionUnlockResources.field_a;
         RichTextLayout.field_q[24] = AccountRegistrationPanel.field_K;
         RichTextLayout.field_q[26] = nn.field_p + RegistrationAgreementPane.field_F[1];
         RichTextLayout.field_q[34] = ByteStorage.field_b;
@@ -166,15 +166,15 @@ abstract class TextLayout {
         AnimationSkeleton.field_q[7] = AccountCreationResultPanel.field_vb.toLowerCase();
         AnimationSkeleton.field_q[17] = RichTextLayout.field_q[29].toLowerCase();
         AnimationSkeleton.field_q[18] = RichTextLayout.field_q[29].toLowerCase();
-        AnimationSkeleton.field_q[8] = rb.field_a.toLowerCase();
-        AnimationSkeleton.field_q[9] = rb.field_a.toLowerCase();
+        AnimationSkeleton.field_q[8] = EllipsePrimitiveDecoder.field_a.toLowerCase();
+        AnimationSkeleton.field_q[9] = EllipsePrimitiveDecoder.field_a.toLowerCase();
         AnimationSkeleton.field_q[6] = rr.field_A.toLowerCase();
         AnimationSkeleton.field_q[5] = ClientException.field_c.toLowerCase();
-        AnimationSkeleton.field_q[1] = po.field_d.toLowerCase();
-        AnimationSkeleton.field_q[2] = po.field_d.toLowerCase();
-        AnimationSkeleton.field_q[22] = po.field_d.toLowerCase();
-        AnimationSkeleton.field_q[4] = po.field_d.toLowerCase();
-        AnimationSkeleton.field_q[3] = po.field_d.toLowerCase();
+        AnimationSkeleton.field_q[1] = PauseMenuResources.field_d.toLowerCase();
+        AnimationSkeleton.field_q[2] = PauseMenuResources.field_d.toLowerCase();
+        AnimationSkeleton.field_q[22] = PauseMenuResources.field_d.toLowerCase();
+        AnimationSkeleton.field_q[4] = PauseMenuResources.field_d.toLowerCase();
+        AnimationSkeleton.field_q[3] = PauseMenuResources.field_d.toLowerCase();
         AnimationSkeleton.field_q[13] = DiskCacheWorker.field_i.toLowerCase();
         AnimationSkeleton.field_q[15] = ByteStorage.field_e.toLowerCase();
         AnimationSkeleton.field_q[14] = ValidationStatusIcon.field_I.toLowerCase();
@@ -185,7 +185,7 @@ abstract class TextLayout {
         td.field_l[6] = ValidationStatusIcon.field_I;
         td.field_l[0] = SecondaryNodeDeque.field_c;
         td.field_l[8] = DialogMessagePane.field_G;
-        td.field_l[4] = ri.field_z;
+        td.field_l[4] = MatchResultsRequest.field_z;
         td.field_l[10] = rp.field_d;
         ValidationStatusWidget.field_U = new String[10];
         td.field_l[2] = or.field_l;

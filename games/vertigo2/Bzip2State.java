@@ -116,10 +116,10 @@ final class Bzip2State {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = decompiledCaughtException;
             }
-            if (null == v.field_b) {
+            if (null == LoginCredentialRequest.field_b) {
               return param0.getParameter("settings");
             }
-            stackIn_16_0 = v.field_b;
+            stackIn_16_0 = LoginCredentialRequest.field_b;
             return stackIn_16_0;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

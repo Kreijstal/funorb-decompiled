@@ -173,7 +173,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean a(String param0, boolean param1) {
+    final static boolean isCurrentPlayerName(String param0, boolean param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -200,14 +200,14 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    public static void g(int param0) {
+    public static void clearPasswordValidatorResources(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
           field_m = null;
           field_q = null;
           if (param0 != 3) {
-            PasswordValidator.g(-122);
+            PasswordValidator.clearPasswordValidatorResources(-122);
           }
           field_o = null;
           return;
@@ -423,7 +423,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("mu_invite_withdrawn", false);
                 if (null != var2) {
-                  ad.field_d = in.a(0, var2);
+                  MultiplayerStatusMessages.field_d = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("mu_request_declined", false);
                 if (var2 != null) {
@@ -439,7 +439,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("mu_lobby_name", false);
                 if (null != var2) {
-                  kc.field_c = in.a(param0 ^ 0, var2);
+                  LevelCompletionAndScoreResources.field_c = in.a(param0 ^ 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("mu_lobby_rating", false);
                 if (var2 != null) {
@@ -503,7 +503,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("mu_options", false);
                 if (null != var2) {
-                  me.field_c = in.a(0, var2);
+                  GameOptionsAndLoadingMessages.field_c = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("mu_options_whocanjoin", false);
                 if (null != var2) {
@@ -559,7 +559,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("send_pm_to_x", false);
                 if (null != var2) {
-                  sc.field_b = in.a(0, var2);
+                  YawTransformConfiguration.field_b = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("send_qc_to_x", false);
                 if (null != var2) {
@@ -583,7 +583,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("join_request_xs_game", false);
                 if (null != var2) {
-                  qj.field_a = in.a(param0 + 0, var2);
+                  AccountFormValue.field_a = in.a(param0 + 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("join_withdraw_request_xs_game", false);
                 if (null != var2) {
@@ -603,7 +603,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("mu_gameopt_reject_x_from_game", false);
                 if (null != var2) {
-                  sj.field_a = in.a(param0 ^ 0, var2);
+                  MultiplayerRejectionOverlayState.field_a = in.a(param0 ^ 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("mu_gameopt_invite_x_to_game", false);
                 if (var2 != null) {
@@ -611,7 +611,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("report_x_for_abuse", false);
                 if (null != var2) {
-                  as.field_c = in.a(0, var2);
+                  PlayerContextMenuResources.field_c = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("unable_to_send_message_password_a", false);
                 if (null != var2) {
@@ -631,7 +631,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("mu_chat_lobby_friends", false);
                 if (var2 != null) {
-                  mo.field_i = in.a(0, var2);
+                  LobbyAndChatMessages.field_i = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("mu_chat_lobby_hide", false);
                 if (null != var2) {
@@ -667,7 +667,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("mu_chat_invisible_and_silent_mode", false);
                 if (null != var2) {
-                  mo.field_d = in.a(0, var2);
+                  LobbyAndChatMessages.field_d = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("you_have_been_removed_from_xs_game", false);
                 if (var2 != null) {
@@ -699,7 +699,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("searching_for_opponents_plural", false);
                 if (null != var2) {
-                  mo.field_g = in.a(0, var2);
+                  LobbyAndChatMessages.field_g = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("find_opponent_singular", false);
                 if (var2 != null) {
@@ -747,7 +747,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("game_options_changed", false);
                 if (null != var2) {
-                  me.field_a = in.a(0, var2);
+                  GameOptionsAndLoadingMessages.field_a = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("players_x_of_y", false);
                 if (null != var2) {
@@ -755,11 +755,11 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("message_lobby", false);
                 if (var2 != null) {
-                  ck.field_K = in.a(param0 ^ 0, var2);
+                  ToggleButton.field_K = in.a(param0 ^ 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("quickchat_lobby", false);
                 if (null != var2) {
-                  ri.field_x = in.a(0, var2);
+                  MatchResultsRequest.field_x = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("message_game", false);
                 if (var2 != null) {
@@ -811,7 +811,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("status_join", false);
                 if (var2 != null) {
-                  mo.field_e = in.a(0, var2);
+                  LobbyAndChatMessages.field_e = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("status_private", false);
                 if (null != var2) {
@@ -835,7 +835,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("who_can_join", false);
                 if (var2 != null) {
-                  gn.field_c = in.a(0, var2);
+                  LobbyAndLoginResources.field_c = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("you_can_join", false);
                 if (var2 != null) {
@@ -851,7 +851,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("you_can_spectate", false);
                 if (var2 != null) {
-                  n.field_c = in.a(0, var2);
+                  SpectatorOverlayResources.field_c = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("you_can_not_spectate", false);
                 if (var2 != null) {
@@ -867,7 +867,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("show_players_in_xs_game", false);
                 if (null != var2) {
-                  as.field_f = in.a(0, var2);
+                  PlayerContextMenuResources.field_f = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("connecting_to_friend_server_twoline", false);
                 if (var2 != null) {
@@ -907,7 +907,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("reportabuse", false);
                 if (var2 != null) {
-                  ad.field_c = in.a(0, var2);
+                  MultiplayerStatusMessages.field_c = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("presstabtochat", false);
                 if (null != var2) {
@@ -1003,7 +1003,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("gameopt_notunlocked", false);
                 if (var2 != null) {
-                  ld.field_c = in.a(param0 + 0, var2);
+                  GameOptionUnlockResources.field_c = in.a(param0 + 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("gameopt_cannotbecombined1", false);
                 if (null != var2) {
@@ -1135,7 +1135,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("ra_explanation", false);
                 if (null != var2) {
-                  tl.field_a = in.a(param0 ^ 0, var2);
+                  RulesHelpResources.field_a = in.a(param0 ^ 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("rule_pillar_0", false);
                 if (null != var2) {
@@ -1265,7 +1265,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("justplay", false);
                 if (var2 != null) {
-                  fd.field_o = in.a(0, var2);
+                  PixelCacheSlot.field_o = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("justplay_excl", false);
                 if (var2 != null) {
@@ -1297,7 +1297,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("logging_in", false);
                 if (null != var2) {
-                  gn.field_a = in.a(0, var2);
+                  LobbyAndLoginResources.field_a = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("reconnect", false);
                 if (null != var2) {
@@ -1321,7 +1321,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("connectionlost_withreason", false);
                 if (var2 != null) {
-                  ri.field_o = in.a(param0 + 0, var2);
+                  MatchResultsRequest.field_o = in.a(param0 + 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("passwordverificationrequired", false);
                 if (null != var2) {
@@ -1345,7 +1345,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("quittowebsite", false);
                 if (var2 != null) {
-                  jd.field_b = in.a(0, var2);
+                  RegistrationAndRespawnUi.field_b = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("connectionrestored", false);
                 if (var2 != null) {
@@ -1625,7 +1625,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("create_age", false);
                 if (var2 != null) {
-                  po.field_b = in.a(0, var2);
+                  PauseMenuResources.field_b = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("create_u13_email", false);
                 if (var2 != null) {
@@ -1653,7 +1653,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("create_suggestions", false);
                 if (var2 != null) {
-                  jd.field_a = in.a(0, var2);
+                  RegistrationAndRespawnUi.field_a = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("create_more_suggestions", false);
                 if (var2 != null) {
@@ -1805,7 +1805,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("create_alert_doublespace", false);
                 if (var2 != null) {
-                  mo.field_a = in.a(0, var2);
+                  LobbyAndChatMessages.field_a = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("create_alert_passchars", false);
                 if (var2 != null) {
@@ -1981,7 +1981,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("waitingfor_music", false);
                 if (var2 != null) {
-                  tm.field_c = in.a(param0 + 0, var2);
+                  PlayerListAndMusicLoadingResources.field_c = in.a(param0 + 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("waitingfor_instruments", false);
                 if (null != var2) {
@@ -2009,7 +2009,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("loading_graphics", false);
                 if (null != var2) {
-                  me.field_b = in.a(0, var2);
+                  GameOptionsAndLoadingMessages.field_b = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("loading_models", false);
                 if (null != var2) {
@@ -2105,7 +2105,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("fullscreen", false);
                 if (var2 != null) {
-                  mo.field_b = in.a(0, var2);
+                  LobbyAndChatMessages.field_b = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("screensize", false);
                 if (var2 != null) {
@@ -2121,7 +2121,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("achievements", false);
                 if (null != var2) {
-                  rb.field_a = in.a(0, var2);
+                  EllipsePrimitiveDecoder.field_a = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("achievementsthisgame", false);
                 if (null != var2) {
@@ -2139,7 +2139,7 @@ final class PasswordValidator extends TextFieldValidator {
             void loadMatchDisplayAndMembershipText() throws java.lang.RuntimeException {
                 var2 = ArchiveNetworkClient.a("quit", false);
                 if (null != var2) {
-                  ld.field_a = in.a(0, var2);
+                  GameOptionUnlockResources.field_a = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("login_createaccount", false);
                 if (null != var2) {
@@ -2167,7 +2167,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("pausemenu", false);
                 if (var2 != null) {
-                  po.field_d = in.a(param0 + 0, var2);
+                  PauseMenuResources.field_d = in.a(param0 + 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("optionsmenu_notpaused", false);
                 if (var2 != null) {
@@ -2263,7 +2263,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("entermultiplayerlobby", false);
                 if (null != var2) {
-                  no.field_a = in.a(param0 ^ 0, var2);
+                  MultiplayerLobbyState.field_a = in.a(param0 ^ 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("singleplayergame", false);
                 if (var2 != null) {
@@ -2571,15 +2571,15 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("mp_x_wantstodraw", false);
                 if (null != var2) {
-                  mo.field_c = in.a(0, var2);
+                  LobbyAndChatMessages.field_c = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("mp_x_offersrematch", false);
                 if (var2 != null) {
-                  gn.field_e = in.a(param0 + 0, var2);
+                  LobbyAndLoginResources.field_e = in.a(param0 + 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("mp_x_offersrematch_unrated", false);
                 if (null != var2) {
-                  me.field_d = in.a(param0 + 0, var2);
+                  GameOptionsAndLoadingMessages.field_d = in.a(param0 + 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("mp_youofferrematch", false);
                 if (var2 != null) {
@@ -2594,11 +2594,11 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("mp_youofferdraw", false);
                 if (null != var2) {
-                  rb.field_b = in.a(0, var2);
+                  EllipsePrimitiveDecoder.field_b = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("mp_youresigned", false);
                 if (null != var2) {
-                  cd.field_c = in.a(0, var2);
+                  ResignationAndConnectionState.field_c = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("mp_youresigned_rematch", false);
                 if (var2 != null) {
@@ -2658,7 +2658,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("mp_showchat_unread1", false);
                 if (var2 != null) {
-                  ci.field_c = in.a(0, var2);
+                  ChatPanelTransitionState.field_c = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("mp_showchat_unread2", false);
                 if (null != var2) {
@@ -2730,11 +2730,11 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("keychar_the_character_under_questionmark", false);
                 if (var2 != null) {
-                  v.field_c = mn.decodeCp1252Byte(var2[0], -115);
+                  LoginCredentialRequest.field_c = mn.decodeCp1252Byte(var2[0], -115);
                 }
                 var2 = ArchiveNetworkClient.a("rating_noratings", false);
                 if (null != var2) {
-                  sq.field_d = in.a(0, var2);
+                  LobbyRosterAndAchievementLabels.field_d = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("rating_rating", false);
                 if (null != var2) {
@@ -2754,7 +2754,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("rating_drawn", false);
                 if (null != var2) {
-                  sc.field_a = in.a(0, var2);
+                  YawTransformConfiguration.field_a = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("benefits_fullscreen", false);
                 if (null != var2) {
@@ -2914,7 +2914,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("fs_button_tryagain", false);
                 if (null != var2) {
-                  eo.field_n = in.a(param0 ^ 0, var2);
+                  RetryAndFullscreenState.field_n = in.a(param0 ^ 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("graphics_ui_fs_countdown", false);
                 if (var2 != null) {

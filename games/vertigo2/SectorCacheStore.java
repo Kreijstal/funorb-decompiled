@@ -206,7 +206,7 @@ final class SectorCacheStore {
         }
     }
 
-    final static int b(int param0) {
+    final static int pollClientStartupServices(int param0) {
         int var1 = 15 / ((-32 - param0) / 63);
         pd.field_c.pollArchiveSources(115);
         if (kb.field_e.pollNetwork(-3599)) {

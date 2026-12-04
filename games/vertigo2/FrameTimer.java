@@ -12,13 +12,13 @@ abstract class FrameTimer {
 
     final static void a(byte param0, int param1, int param2, int param3) {
         if (param0 < -46) {
-          vm.field_b = param2;
+          CanvasInputAndViewportState.field_b = param2;
           DiskCacheWorker.field_c = param1;
           vg.field_d = param3;
           return;
         }
         field_c = (java.awt.Image) null;
-        vm.field_b = param2;
+        CanvasInputAndViewportState.field_b = param2;
         DiskCacheWorker.field_c = param1;
         vg.field_d = param3;
     }
@@ -85,7 +85,7 @@ abstract class FrameTimer {
               return stackIn_20_0;
             }
             var6 = var4[var5];
-            var7 = MusicPatchNode.a(var6, true);
+            var7 = MusicPatchNode.validateDomainLabel(var6, true);
             if (var7 == null) {
               var5++;
               continue;

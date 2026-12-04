@@ -47,7 +47,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               bk.field_f = 0;
               gh.field_a = param4;
               AccountNameAvailabilityValidator.field_m = param4;
-              nh.field_h = LoginPanel.e((byte) -106);
+              nh.field_h = LoginPanel.getActiveApplet((byte) -106);
               if (param1 < 8) {
                 return;
               }
@@ -67,7 +67,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8_ref = decompiledCaughtException;
-              HuffmanCodec.a(var8_ref, (String) null, 0);
+              HuffmanCodec.reportClientError(var8_ref, (String) null, 0);
               this.showErrorPage(0, "crash");
             }
             return;
@@ -103,7 +103,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_19_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (eo.field_k != null) {
+          if (RetryAndFullscreenState.field_k != null) {
             stackIn_4_0 = null;
             return (String) (stackIn_4_0);
           }
@@ -135,7 +135,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          sj.field_b = true;
+          MultiplayerRejectionOverlayState.field_b = true;
           uh.field_sc = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -200,7 +200,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             this.field_f = true;
             System.out.println("error_game_" + param1);
             try {
-              JavaScriptBridge.callWithoutArguments(LoginPanel.e((byte) -121), false, "loggedout");
+              JavaScriptBridge.callWithoutArguments(LoginPanel.getActiveApplet((byte) -121), false, "loggedout");
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
@@ -291,7 +291,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           }
           var7 = this;
           synchronized (var7) {
-            MenuSelectionCursor.field_g = sj.field_b;
+            MenuSelectionCursor.field_g = MultiplayerRejectionOverlayState.field_b;
           }
           this.updateClient(69);
           return;
@@ -365,8 +365,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           }
           boolean decompiledFrameRemainder0 = true;
           if (lo.field_j == null) {
-            if (null != eo.field_k) {
-              var2 = eo.field_k;
+            if (null != RetryAndFullscreenState.field_k) {
+              var2 = RetryAndFullscreenState.field_k;
               decompiledFrameRemainder0 = (var4 != 0);
             }
             if (decompiledFrameRemainder0) {
@@ -394,8 +394,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F));
           DisplayNameSelectionPanel.field_F.setSize(op.field_c, gh.field_a);
           DisplayNameSelectionPanel.field_F.setVisible(true);
-          if (var2 == eo.field_k) {
-            var3 = eo.field_k.getInsets();
+          if (var2 == RetryAndFullscreenState.field_k) {
+            var3 = RetryAndFullscreenState.field_k.getInsets();
             DisplayNameSelectionPanel.field_F.setLocation(bk.field_f + var3.left, var3.top + to.field_e);
             if (var4 != 0) {
               DisplayNameSelectionPanel.field_F.setLocation(bk.field_f, to.field_e);
@@ -405,7 +405,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           }
           DisplayNameSelectionPanel.field_F.addFocusListener((java.awt.event.FocusListener) (this));
           DisplayNameSelectionPanel.field_F.requestFocus();
-          sj.field_b = true;
+          MultiplayerRejectionOverlayState.field_b = true;
           MenuSelectionCursor.field_g = true;
           uh.field_sc = true;
           WidgetWrapper.field_F = false;
@@ -423,7 +423,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
 
     public final java.net.URL getCodeBase() {
         RuntimeException var1;
-        if (eo.field_k != null) {
+        if (RetryAndFullscreenState.field_k != null) {
           return null;
         }
         if (DefaultTextWidgetRenderer.field_o != null &&
@@ -701,7 +701,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         java.net.URL stackIn_12_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != eo.field_k) {
+          if (null != RetryAndFullscreenState.field_k) {
             stackIn_4_0 = null;
             return (java.net.URL) (stackIn_4_0);
           }
@@ -726,7 +726,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          sj.field_b = false;
+          MultiplayerRejectionOverlayState.field_b = false;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -793,7 +793,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             }
           }
           this.clearClientResources((byte) 108);
-          if (null != eo.field_k) {
+          if (null != RetryAndFullscreenState.field_k) {
             try {
               System.exit(0);
             } catch (java.lang.Throwable decompiledCaughtParameter3) {
@@ -879,9 +879,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             uh.field_sc = true;
             DisplayNameSelectionPanel.field_F.setSize(op.field_c, gh.field_a);
             DisplayNameSelectionPanel.field_F.setVisible(true);
-            if (eo.field_k != null &&
+            if (RetryAndFullscreenState.field_k != null &&
               null == lo.field_j) {
-              var6 = eo.field_k.getInsets();
+              var6 = RetryAndFullscreenState.field_k.getInsets();
               DisplayNameSelectionPanel.field_F.setLocation(bk.field_f + var6.left, var6.top + to.field_e);
               if (Vertigo2.field_L) {
                 DisplayNameSelectionPanel.field_F.setLocation(bk.field_f, to.field_e);
@@ -1048,7 +1048,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              HuffmanCodec.a((Throwable) (var1), (String) null, 0);
+              HuffmanCodec.reportClientError((Throwable) (var1), (String) null, 0);
               this.showErrorPage(0, "crash");
             }
             this.shutdownApplet((byte) -53, true);
@@ -1072,7 +1072,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         java.applet.AppletContext stackIn_12_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (eo.field_k != null) {
+          if (RetryAndFullscreenState.field_k != null) {
             stackIn_4_0 = null;
             return (java.applet.AppletContext) (stackIn_4_0);
           }

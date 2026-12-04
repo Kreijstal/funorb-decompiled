@@ -126,7 +126,7 @@ abstract class WidgetWrapper extends UiWidget implements WidgetContainerMarker {
         return null;
     }
 
-    final static void a(String param0, boolean param1) {
+    final static void drawPointerTooltip(String param0, boolean param1) {
         int var2_int = 0;
         int var3 = 0;
         int var4 = 0;
@@ -199,7 +199,7 @@ abstract class WidgetWrapper extends UiWidget implements WidgetContainerMarker {
           super.updatePointer((byte) 112, param1, param2, param3);
           if (param0 <= 6) {
             var6 = (String) null;
-            WidgetWrapper.a((String) null, false);
+            WidgetWrapper.drawPointerTooltip((String) null, false);
           }
           if (null == this.field_C) {
             return;
@@ -418,7 +418,7 @@ abstract class WidgetWrapper extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static IndexedSprite[] a(byte param0, String param1, String param2, Archive param3) {
+    final static IndexedSprite[] loadIndexedSpriteGroupByName(byte param0, String param1, String param2, Archive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -579,14 +579,14 @@ abstract class WidgetWrapper extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    public static void e(byte param0) {
+    public static void clearWidgetWrapperResources(byte param0) {
         if (param0 < -95) {
           field_E = null;
           field_D = null;
           return;
         }
         String var2 = (String) null;
-        WidgetWrapper.a((String) null, false);
+        WidgetWrapper.drawPointerTooltip((String) null, false);
         field_E = null;
         field_D = null;
     }

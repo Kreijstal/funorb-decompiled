@@ -40,7 +40,7 @@ final class aa extends UiPanel {
         }
         int var5 = TextureOperator.field_r;
         if (var5 > 0) {
-          if (v.field_c == var5) {
+          if (LoginCredentialRequest.field_c == var5) {
             var5 = 63;
           }
           for (var6 = 0; this.field_Hb.length > var6; var6++) {
@@ -98,7 +98,7 @@ final class aa extends UiPanel {
           var12 = "</col>";
           for (var13 = 0; var13 < this.field_Tb; var13++) {
             if (0 < this.field_Hb[var13]) {
-              param6[var13] = var11 + RandomAccessCacheFile.a(0, this.field_Hb[var13]).toUpperCase() + ": " + var12 + param6[var13];
+              param6[var13] = var11 + RandomAccessCacheFile.characterToString(0, this.field_Hb[var13]).toUpperCase() + ": " + var12 + param6[var13];
             }
             var14 = null;
             if (this.field_Wb[var13] != null ||

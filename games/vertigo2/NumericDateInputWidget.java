@@ -89,15 +89,15 @@ final class NumericDateInputWidget extends DateInputWidget {
         }
     }
 
-    final static boolean e(byte param0) {
+    final static boolean hasAppletStartupMarker(byte param0) {
         if (param0 > -88) {
           field_M = (HuffmanCodec) null;
-          return pp.isAppletStartupMarkerSet(LoginPanel.e((byte) -124), 0);
+          return pp.isAppletStartupMarkerSet(LoginPanel.getActiveApplet((byte) -124), 0);
         }
-        return pp.isAppletStartupMarkerSet(LoginPanel.e((byte) -124), 0);
+        return pp.isAppletStartupMarkerSet(LoginPanel.getActiveApplet((byte) -124), 0);
     }
 
-    final static boolean b(byte param0, int param1) {
+    final static boolean isZeroOrSingleBitSet(byte param0, int param1) {
         if (param0 <= -27) {
           return param1 == (-param1 & param1) ? true : false;
         }
@@ -110,7 +110,7 @@ final class NumericDateInputWidget extends DateInputWidget {
         int stackIn_3_0 = 0;
         Throwable decompiledCaughtException = null;
         if (param0) {
-          NumericDateInputWidget.b((byte) 90, -57);
+          NumericDateInputWidget.isZeroOrSingleBitSet((byte) 90, -57);
         }
         try {
           stackIn_3_0 = Integer.parseInt(this.field_R.text);
@@ -149,7 +149,7 @@ final class NumericDateInputWidget extends DateInputWidget {
             tc.field_b = tc.field_b + (TextLayout.field_g.field_d - ce.field_b);
             ce.field_b = TextLayout.field_g.field_d;
           }
-          if (ld.field_b > TextFieldValidator.field_i) {
+          if (GameOptionUnlockResources.field_b > TextFieldValidator.field_i) {
             TextFieldValidator.field_i = TextFieldValidator.field_i + 1;
           }
           if (TextFieldValidator.field_i <= 0) {
@@ -176,7 +176,7 @@ final class NumericDateInputWidget extends DateInputWidget {
             }
           }
           if (ea.field_c.field_tb != 0) {
-            up.field_z = new cb(ea.field_c.field_ob, ea.field_c.field_C, ea.field_c.field_Fb, ea.field_c.field_db, param2, PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, fr.field_a, ja.field_e, (String) null, 0L);
+            up.field_z = new cb(ea.field_c.field_ob, ea.field_c.field_C, ea.field_c.field_Fb, ea.field_c.field_db, param2, PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, ja.field_e, (String) null, 0L);
           }
           var9 = qr.a(NetworkArchiveRequest.field_G, 55, param1, Archive.field_f);
           if (var9 != null) {

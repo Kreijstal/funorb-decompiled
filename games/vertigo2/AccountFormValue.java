@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qj {
+final class AccountFormValue {
     private String field_e;
     static int field_c;
     static String field_a;
     private boolean field_d;
     static int[] field_b;
 
-    qj(String param0, boolean param1) {
+    AccountFormValue(String param0, boolean param1) {
         RuntimeException var3 = null;
         boolean stackIn_6_1 = false;
         RuntimeException stackIn_11_0 = null;
@@ -41,14 +41,14 @@ final class qj {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean shouldSubmitText(int param0) {
         if (param0 <= 57) {
           return false;
         }
         return this.field_d;
     }
 
-    final String a(boolean param0) {
+    final String getSubmittedText(boolean param0) {
         if (param0) {
           this.field_e = (String) null;
           return this.field_e;
@@ -64,7 +64,7 @@ final class qj {
         field_a = null;
     }
 
-    qj(String param0) {
+    AccountFormValue(String param0) {
         this(param0, false);
     }
 

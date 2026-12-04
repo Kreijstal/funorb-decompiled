@@ -16,7 +16,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
     static int field_H;
     static String field_R;
 
-    final static int a(int param0, String param1, boolean param2) {
+    final static int measureSelectedFontTextWidth(int param0, String param1, boolean param2) {
         RuntimeException var3 = null;
         int stackIn_4_0 = 0;
         int stackIn_6_0 = 0;
@@ -48,7 +48,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         }
     }
 
-    final static void a(int param0, Archive param1) {
+    final static void loadFinalFrameLayers(int param0, Archive param1) {
         Sprite var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -103,7 +103,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           if (!super.pointerPressed(param0, param1, param2, param3, param4, (byte) -119, param6)) {
             if (param5 > -107) {
               var13 = (Archive) null;
-              RadialSelectorWidget.a(41, (Archive) null);
+              RadialSelectorWidget.loadFinalFrameLayers(41, (Archive) null);
             }
             return false;
           }

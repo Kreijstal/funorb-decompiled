@@ -112,7 +112,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         }
     }
 
-    final static java.applet.Applet e(byte param0) {
+    final static java.applet.Applet getActiveApplet(byte param0) {
         int var1 = 8 % ((6 - param0) / 58);
         if (null != DefaultTextWidgetRenderer.field_o) {
           return DefaultTextWidgetRenderer.field_o;
@@ -134,10 +134,10 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         super.drawWidget(param0, param1, param2, param3);
     }
 
-    public static void a(byte param0) {
+    public static void clearLoginPanelResources(byte param0) {
         field_M = null;
         if (param0 != -103) {
-          LoginPanel.e((byte) 61);
+          LoginPanel.getActiveApplet((byte) 61);
         }
         field_Q = null;
         field_I = null;
@@ -194,7 +194,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           this.field_O = (EditableTextField) ((Object) new ValidatedTextField("", (WidgetEventListener) (this), 20));
           if (this.field_N) {
             this.field_J = new InteractiveWidget(bk.field_d, (WidgetEventListener) null);
-            this.field_G = new InteractiveWidget(jd.field_b, (WidgetEventListener) null);
+            this.field_G = new InteractiveWidget(RegistrationAndRespawnUi.field_b, (WidgetEventListener) null);
             this.field_H.field_F = false;
           } else {
             this.field_J = new InteractiveWidget(wp.field_d, (WidgetEventListener) null);
@@ -207,7 +207,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             } else {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
-              stackIn_18_3 = fd.field_o;
+              stackIn_18_3 = PixelCacheSlot.field_o;
             }
             this.field_G = new InteractiveWidget(stackIn_18_3, (WidgetEventListener) null);
             if (this.field_S) {
@@ -244,7 +244,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.y = this.y + (5 + var7.textHeight(this.field_P, this.width - 40, var7.field_z));
           }
           var8 = FullscreenNoticeType.field_a;
-          var9 = kf.readRememberedLoginMethod((byte) -100, LoginPanel.e((byte) -52));
+          var9 = kf.readRememberedLoginMethod((byte) -100, LoginPanel.getActiveApplet((byte) -52));
           if (IntrusiveNode.field_j == var9) {
             var8 = la.field_c;
           } else {
@@ -354,7 +354,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                 }
               }
             } else {
-              ArchiveIndex.b((byte) -104);
+              ArchiveIndex.showRegistrationPanel((byte) -104);
             }
           }
           return;

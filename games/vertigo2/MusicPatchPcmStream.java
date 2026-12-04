@@ -37,7 +37,7 @@ final class MusicPatchPcmStream extends PcmStream {
           BirthDateChatEnableForm.field_L = new UiPanel(0L, (UiPanel) null);
           if (param2 == null) {
             var10 = (Throwable) null;
-            HuffmanCodec.a((Throwable) null, "QC1", 0);
+            HuffmanCodec.reportClientError((Throwable) null, "QC1", 0);
             return;
           }
           param2.field_b = false;
@@ -47,13 +47,13 @@ final class MusicPatchPcmStream extends PcmStream {
           var4 = ResizableModalDialog.e((byte) -113);
           if (var4 == null) {
             var11 = (Throwable) null;
-            HuffmanCodec.a((Throwable) null, "QC2", 0);
+            HuffmanCodec.reportClientError((Throwable) null, "QC2", 0);
             return;
           }
           MusicPatchNode.a(var4, 97);
-          mp.field_g = DiskArchiveRequest.a(5138823, 0, 1513239, 2245737, 4020342, 1513239, 1127256, (BitmapFont) null, 65793, 65793, param1 ^ 94, 65793, 8947848);
-          fo.field_c = DiskArchiveRequest.a(0, 16764006, 0, 0, 0, 0, 0, param0, 0, 0, 88, 0, 0);
-          DefaultTextWidgetRenderer.field_h = DiskArchiveRequest.a(0, 16777215, 0, 0, 0, 0, 0, param0, 0, 0, 125, 0, 0);
+          mp.field_g = DiskArchiveRequest.createWidgetColorTheme(5138823, 0, 1513239, 2245737, 4020342, 1513239, 1127256, (BitmapFont) null, 65793, 65793, param1 ^ 94, 65793, 8947848);
+          fo.field_c = DiskArchiveRequest.createWidgetColorTheme(0, 16764006, 0, 0, 0, 0, 0, param0, 0, 0, 88, 0, 0);
+          DefaultTextWidgetRenderer.field_h = DiskArchiveRequest.createWidgetColorTheme(0, 16777215, 0, 0, 0, 0, 0, param0, 0, 0, 125, 0, 0);
           var5 = SoftwareRasterizer.field_e;
           var6 = SoftwareRasterizer.field_j;
           var15 = SoftwareRasterizer.field_l;
@@ -389,7 +389,7 @@ final class MusicPatchPcmStream extends PcmStream {
             stackIn_25_0 = 121;
             stackIn_25_1 = MusicPatch.field_y[var9Lifetime1];
             stackIn_26_2 = !(ClientException.field_f[var9Lifetime1] < 0);
-            var10Lifetime1 = RadialSelectorWidget.a(stackIn_25_0, stackIn_25_1, stackIn_26_2);
+            var10Lifetime1 = RadialSelectorWidget.measureSelectedFontTextWidth(stackIn_25_0, stackIn_25_1, stackIn_26_2);
             if (ClientException.field_f[var9Lifetime1] != -1) {
               var10Lifetime1 = var10Lifetime1 + hc.field_a * 2;
             }
@@ -405,7 +405,7 @@ final class MusicPatchPcmStream extends PcmStream {
             if (ClientException.field_f[var9Lifetime2] >= 0) {
               stackIn_37_1 = ml.field_v;
             } else {
-              stackIn_37_1 = cd.field_a;
+              stackIn_37_1 = ResignationAndConnectionState.field_a;
             }
             sf.field_d = stackIn_36_0 + stackIn_37_1;
           }

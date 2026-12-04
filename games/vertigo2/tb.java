@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class tb implements ka {
+class tb implements TextureSource {
     private int field_f;
     private Archive field_i;
     static String field_c;
@@ -23,7 +23,7 @@ class tb implements ka {
         if (param0 != -9718) {
           tb.clearStaticReferences(26);
         }
-        return this.g(param0 ^ -28760, param2).a(this.field_e, (double)param1, param3, this.field_g[param2].field_i, param5, 27127, param4, (ka) (this));
+        return this.g(param0 ^ -28760, param2).a(this.field_e, (double)param1, param3, this.field_g[param2].field_i, param5, 27127, param4, (TextureSource) (this));
     }
 
     he g(int param0, int param1) {
@@ -50,7 +50,7 @@ class tb implements ka {
         if (param0 != 0) {
           field_d = (Sprite) null;
         }
-        stackIn_6_0 = (var3 != null) && (var3.a(this.field_e, (ka) (this), param0 ^ 0));
+        stackIn_6_0 = (var3 != null) && (var3.a(this.field_e, (TextureSource) (this), param0 ^ 0));
         return stackIn_6_0;
     }
 

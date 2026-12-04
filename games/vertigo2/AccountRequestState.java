@@ -95,7 +95,7 @@ final class AccountRequestState {
           }
           while (var1_int < rr.field_B.length) {
             if (rr.field_z[var1_int]) {
-              SocketArchiveNetworkClient.a(88, rr.field_B[var1_int]);
+              SocketArchiveNetworkClient.stopLoopingSample(88, rr.field_B[var1_int]);
               rr.field_z[var1_int] = false;
             }
             var1_int++;
@@ -249,12 +249,12 @@ final class AccountRequestState {
 
     final static void detachMouseListeners(java.awt.Component param0, int param1) {
         try {
-          param0.removeMouseListener(as.field_b);
-          param0.removeMouseMotionListener(as.field_b);
+          param0.removeMouseListener(PlayerContextMenuResources.field_b);
+          param0.removeMouseMotionListener(PlayerContextMenuResources.field_b);
           if (param1 < 31) {
             field_d = (String) null;
           }
-          param0.removeFocusListener(as.field_b);
+          param0.removeFocusListener(PlayerContextMenuResources.field_b);
           DisplayMode.field_f = 0;
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ee.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

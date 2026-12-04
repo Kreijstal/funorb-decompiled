@@ -41,7 +41,7 @@ final class p {
             for (var7 = 0; var6 > var7; var7++) {
               var9[var7] = ((PacketBuffer) ((Object) var5)).readInt(true);
             }
-            var14 = (hq) (mo.field_h.beginBackward((byte) 100));
+            var14 = (hq) (LobbyAndChatMessages.field_h.beginBackward((byte) 100));
             if (var14 == null) {
               rm.b((byte) 88);
               return;
@@ -62,11 +62,11 @@ final class p {
             return;
           }
           if (var2 != 2) {
-            HuffmanCodec.a((Throwable) null, "A1: " + or.a(117), 0);
+            HuffmanCodec.reportClientError((Throwable) null, "A1: " + or.a(117), 0);
             rm.b((byte) 89);
             return;
           }
-          var15 = (hq) (mo.field_h.beginBackward((byte) 100));
+          var15 = (hq) (LobbyAndChatMessages.field_h.beginBackward((byte) 100));
           if (var15 == null) {
             rm.b((byte) 100);
             return;

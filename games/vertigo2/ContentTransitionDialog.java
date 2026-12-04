@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ContentTransitionDialog extends ResizableModalDialog {
-    private sq field_cb;
+    private LobbyRosterAndAchievementLabels field_cb;
     private int field_eb;
     private int field_Y;
     private AlphaWidgetContainer field_bb;
@@ -41,7 +41,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         this.field_bb.field_J = 0;
     }
 
-    final static CoverageBitmapFont a(Archive param0, int param1, Archive param2, String param3, String param4) {
+    final static CoverageBitmapFont loadBitmapFontByName(Archive param0, int param1, Archive param2, String param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;

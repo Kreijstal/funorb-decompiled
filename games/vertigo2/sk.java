@@ -11,9 +11,9 @@ final class sk {
     static boolean field_g;
 
     final static int a(String param0, int param1, int param2, int param3, String param4, String param5, boolean param6) {
-        qj var7 = null;
+        AccountFormValue var7 = null;
         RuntimeException var7_ref = null;
-        qj var8 = null;
+        AccountFormValue var8 = null;
         String var9 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -25,12 +25,12 @@ final class sk {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var7 = new qj(param4);
+          var7 = new AccountFormValue(param4);
           if (param1 != -1) {
             var9 = (String) null;
             sk.a((String) null, -93, -32, -91, (String) null, (String) null, true);
           }
-          var8 = new qj(param5);
+          var8 = new AccountFormValue(param5);
           stackIn_3_0 = wn.a(false, param2, var7, param3, param0, param6, var8);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

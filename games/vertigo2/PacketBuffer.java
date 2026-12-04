@@ -167,7 +167,7 @@ class PacketBuffer extends IntrusiveNode {
         return (255 & this.payload[-1 + this.position]) + ((this.payload[-3 + this.position] & 255) << 16) + ((this.payload[this.position - 4] << 24 & -16777216) + (65280 & this.payload[this.position - 2] << 8));
     }
 
-    final static Sprite a(int param0, int param1, boolean param2) {
+    final static Sprite createSolidSquareSprite(int param0, int param1, boolean param2) {
         int var5 = Vertigo2.field_L ? 1 : 0;
         Sprite var3 = new Sprite(param1, param1);
         int var4 = 0;

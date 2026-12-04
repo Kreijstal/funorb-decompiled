@@ -911,7 +911,7 @@ final class LevelSimulation {
                         this.field_e = 7;
                         if (!this.field_C &&
                           param4) {
-                          DraggableWidgetContainer.a(1, 250, 28, 0);
+                          DraggableWidgetContainer.playIndexedGameSample(1, 250, 28, 0);
                         }
                       }
                     } else {
@@ -961,7 +961,7 @@ final class LevelSimulation {
                     this.field_e = 7;
                     if (!this.field_C &&
                       param4) {
-                      DraggableWidgetContainer.a(1, 250, 28, 0);
+                      DraggableWidgetContainer.playIndexedGameSample(1, 250, 28, 0);
                     }
                     this.field_n = 0;
                   }
@@ -1057,12 +1057,12 @@ final class LevelSimulation {
             if (var8 == 0) {
               mn.b(6, 1);
             } else {
-              fr.a(1, 83);
+              LoopingGameSoundController.startLoopingSampleIfInactive(1, 83);
             }
             if (var7Lifetime1 == 0) {
               mn.b(param2 ^ 134, 0);
             } else {
-              fr.a(0, 127);
+              LoopingGameSoundController.startLoopingSampleIfInactive(0, 127);
             }
           }
           for (var9Lifetime1 = 0; var9Lifetime1 < this.field_t; var9Lifetime1++) {
@@ -1295,7 +1295,7 @@ final class LevelSimulation {
             mc.field_e = 1951;
             MatchSession.field_k = 1986 + var4;
             RichTextLayout.field_l = 1954;
-            ci.field_b = 1982;
+            ChatPanelTransitionState.field_b = 1982;
             var4Lifetime1 = this.field_f[var3_int].field_W;
             gi.field_u = var4Lifetime1 + 8768;
             ProxySocketConnector.field_e = 5180;
@@ -2469,8 +2469,8 @@ final class LevelSimulation {
             this.field_f[var5Lifetime3].resetPlayerPhase((byte) -82);
           }
           if (!this.field_C) {
-            DraggableWidgetContainer.a(1, 250, 28, 0);
-            MidiPcmStream.a(false, 12, (byte) 56, kc.field_b, false, 12);
+            DraggableWidgetContainer.playIndexedGameSample(1, 250, 28, 0);
+            MidiPcmStream.a(false, 12, (byte) 56, LevelCompletionAndScoreResources.field_b, false, 12);
           }
           return -2;
         }

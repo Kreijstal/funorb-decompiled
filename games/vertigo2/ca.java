@@ -52,11 +52,11 @@ final class ca {
         Sprite[] var7 = new Sprite[9];
         Sprite[] var4 = var7;
         if (param0 <= -73) {
-          var7[0] = PacketBuffer.a(param3, param2, false);
+          var7[0] = PacketBuffer.createSolidSquareSprite(param3, param2, false);
           for (var5 = 1; var5 < 9; var5++) {
             var7[var5] = var7[0];
           }
-          var4[4] = PacketBuffer.a(param1, 64, false);
+          var4[4] = PacketBuffer.createSolidSquareSprite(param1, 64, false);
           return var4;
         }
         return (Sprite[]) null;

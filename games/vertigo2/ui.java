@@ -234,7 +234,7 @@ final class ui {
           var1 = null;
           var2 = null;
           if (field_g == 0 &&
-            null != sj.field_d) {
+            null != MultiplayerRejectionOverlayState.field_d) {
             var2 = w.field_E;
           }
           if (2 == field_g &&
@@ -284,9 +284,9 @@ final class ui {
                 }
                 if (gd.field_j != null) {
                   boolean decompiledSharedTail0 = (!(ViewportSizingController.field_t) ||
-                    null == v.field_a);
+                    null == LoginCredentialRequest.field_a);
                   if (!decompiledSharedTail0) {
-                    var4 = "[" + v.field_a + "] ";
+                    var4 = "[" + LoginCredentialRequest.field_a + "] ";
                     decompiledSharedTail0 = (var10 != 0);
                   }
                   if (decompiledSharedTail0) {

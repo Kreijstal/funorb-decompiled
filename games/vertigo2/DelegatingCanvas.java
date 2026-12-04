@@ -58,7 +58,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static void a(int param0, ri param1, int param2) {
+    final static void a(int param0, MatchResultsRequest param1, int param2) {
         BitPacketBuffer var3 = null;
         RuntimeException var3_ref = null;
         RuntimeException stackIn_5_0 = null;

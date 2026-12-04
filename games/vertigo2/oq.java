@@ -149,7 +149,7 @@ final class oq extends qc {
             }
             if (var3_int != 0) {
               if (un.field_Ib) {
-                param1 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, ri.field_o, -128);
+                param1 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, MatchResultsRequest.field_o, -128);
               }
               if (bf.field_a) {
                 param1 = LevelRenderer.field_m;

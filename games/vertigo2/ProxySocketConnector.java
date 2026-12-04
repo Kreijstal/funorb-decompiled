@@ -116,7 +116,7 @@ final class ProxySocketConnector extends SocketConnector {
         return this.openDirectSocket((byte) -39);
     }
 
-    final static void a(String param0, String param1, byte param2) {
+    final static void replaceLoginPanel(String param0, String param1, byte param2) {
         if (param2 != 33) {
           return;
         }
@@ -125,7 +125,7 @@ final class ProxySocketConnector extends SocketConnector {
             BirthDateValidator.field_l.closeDialog((byte) 64);
           }
           eb.field_d = new LoginPanel(param1, param0, false, true, true);
-          n.field_b.replaceContent(false, eb.field_d);
+          SpectatorOverlayResources.field_b.replaceContent(false, eb.field_d);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "aj.I(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -349,11 +349,11 @@ final class ProxySocketConnector extends SocketConnector {
         this.field_g = java.net.ProxySelector.getDefault();
     }
 
-    final static void a(boolean param0, float param1, String param2) {
+    final static void setClientLoadingProgress(boolean param0, float param1, String param2) {
         try {
           if (param0) {
             String var4 = (String) null;
-            ProxySocketConnector.a(false, -0.6848612427711487f, (String) null);
+            ProxySocketConnector.setClientLoadingProgress(false, -0.6848612427711487f, (String) null);
           }
           InteractiveWidget.field_C = param1;
           IntrusiveNode.field_h = param2;

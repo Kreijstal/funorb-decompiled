@@ -61,7 +61,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             stackIn_6_0 = ce.field_d;
             return stackIn_6_0;
           }
-          if (PasswordValidator.a(param2, true)) {
+          if (PasswordValidator.isCurrentPlayerName(param2, true)) {
             stackIn_10_0 = Vertigo2.field_K;
             return stackIn_10_0;
           }
@@ -69,12 +69,12 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             stackIn_13_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, nh.field_n, 4);
             return stackIn_13_0;
           }
-          if (sq.field_b >= 100 &&
+          if (LobbyRosterAndAchievementLabels.field_b >= 100 &&
             0 >= q.field_y) {
             stackIn_17_0 = wh.field_B;
             return stackIn_17_0;
           }
-          if (200 <= sq.field_b) {
+          if (200 <= LobbyRosterAndAchievementLabels.field_b) {
             stackIn_20_0 = wh.field_B;
             return stackIn_20_0;
           }
@@ -184,10 +184,10 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           hm.field_C = param0.field_u;
           or.field_e = param0.field_i;
           pd.field_a = param0.field_D;
-          kc.field_e = param0.field_X;
+          LevelCompletionAndScoreResources.field_e = param0.field_X;
           StandardContentDialog.field_hb = param9.field_C;
           qp.field_g = param0.field_N;
-          vm.field_a = param0.field_o;
+          CanvasInputAndViewportState.field_a = param0.field_o;
           MouseInputHandler.field_c = param0.field_A;
           hn.field_s = param9.field_X;
           vf.field_y = param9.field_i;
@@ -206,12 +206,12 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           StandardContentDialog.field_jb = param9.field_N;
           DiskArchiveRequest.a(param2.field_w, param2.field_C, param6, param2.field_u, param2.field_N, (byte[]) null, param2.field_A, param2.field_bb, param2.field_D, param2.field_i, param2.field_X, param2.field_L, param2.field_E, param4, param2.field_T, param8, param7, param2.field_k, param2.field_o, -92, (Model) null, param5, param3, param2.field_a);
           param0.field_u = hm.field_C;
-          param0.field_X = kc.field_e;
+          param0.field_X = LevelCompletionAndScoreResources.field_e;
           param0.field_E = TextFieldValidator.field_k;
           param0.field_L = ValidatedTextField.field_T;
           param0.field_N = qp.field_g;
           param0.field_w = eb.field_b;
-          param0.field_T = jd.field_d;
+          param0.field_T = RegistrationAndRespawnUi.field_d;
           param0.field_C = AccountNameAvailabilityValidator.field_q;
           param0.field_W = PasswordValidator.field_n;
           param0.field_i = or.field_e;
@@ -219,7 +219,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           param0.field_bb = IntrusiveDequeCursor.field_d;
           param0.field_D = pd.field_a;
           param0.field_a = MusicPatch.field_s;
-          param0.field_o = vm.field_a;
+          param0.field_o = CanvasInputAndViewportState.field_a;
           param0.field_k = kh.field_c;
           if (param1 >= -19) {
             return;
@@ -235,7 +235,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           param9.field_k = lf.field_z;
           param9.field_i = vf.field_y;
           param9.field_L = qn.field_u;
-          param9.field_T = no.field_b;
+          param9.field_T = MultiplayerLobbyState.field_b;
           param9.field_W = vo.field_x;
           param9.field_w = rm.field_y;
           param9.field_E = GameKeyHandler.field_e;

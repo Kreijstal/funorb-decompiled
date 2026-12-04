@@ -137,7 +137,7 @@ final class wb extends TextureOperator {
           return false;
         }
         var2 = 65 / ((param1 - 54) / 56);
-        if (InteractiveWidget.a(param0, 2)) {
+        if (InteractiveWidget.isAsciiAlphanumeric(param0, 2)) {
           return true;
         }
         if (45 != param0 &&
@@ -243,7 +243,7 @@ final class wb extends TextureOperator {
         if (param0 >= -98) {
           return;
         }
-        CachedArchiveSource.d((byte) 37);
+        CachedArchiveSource.initializeRasterTrigTables((byte) 37);
     }
 
     public static void clearStaticReferences(byte param0) {

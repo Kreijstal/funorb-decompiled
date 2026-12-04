@@ -420,7 +420,7 @@ final class IntHashTable {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean scheduleLoginRetry(int param0) {
         if (param0 != 0) {
           field_e = 43L;
         }
@@ -432,7 +432,7 @@ final class IntHashTable {
     final static void a(byte param0) {
         MusicPatchNode.field_r = false;
         if (param0 <= 92) {
-          IntHashTable.b(-21);
+          IntHashTable.scheduleLoginRetry(-21);
         }
         hj.field_b = SoundCache.field_f.readUnsignedByte(-11) == 0 ? true : false;
     }

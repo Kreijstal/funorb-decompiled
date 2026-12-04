@@ -9,14 +9,14 @@ abstract class ModalDialog extends WidgetContainer {
     private int field_G;
     static int field_F;
 
-    final static void k(int param0) {
-        if (null != ri.field_r) {
-          ri.field_r.dispose();
+    final static void disposeAudioOutputs(int param0) {
+        if (null != MatchResultsRequest.field_r) {
+          MatchResultsRequest.field_r.dispose();
           if (null != mh.field_d) {
             mh.field_d.dispose();
           }
           if (param0 != 8) {
-            ModalDialog.b(false, 116);
+            ModalDialog.notifyAppletResize(false, 116);
             return;
           }
           return;
@@ -27,7 +27,7 @@ abstract class ModalDialog extends WidgetContainer {
         if (param0 == 8) {
           return;
         }
-        ModalDialog.b(false, 116);
+        ModalDialog.notifyAppletResize(false, 116);
     }
 
     abstract void drawDialogBackground(byte param0, int param1, int param2);
@@ -46,7 +46,7 @@ abstract class ModalDialog extends WidgetContainer {
         }
         if (se.field_C == null) {
           se.field_C = new Sprite(this.width, this.height);
-          TextLineMetrics.a(se.field_C, (byte) -94);
+          TextLineMetrics.bindSpriteAsRasterTarget(se.field_C, (byte) -94);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground((byte) -128, 0, 0);
           super.drawWidget(param0, param1, -this.x - param2, -this.y - param3);
@@ -56,7 +56,7 @@ abstract class ModalDialog extends WidgetContainer {
         }
         if (this.width > se.field_C.field_y) {
           se.field_C = new Sprite(this.width, this.height);
-          TextLineMetrics.a(se.field_C, (byte) -94);
+          TextLineMetrics.bindSpriteAsRasterTarget(se.field_C, (byte) -94);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground((byte) -128, 0, 0);
           super.drawWidget(param0, param1, -this.x - param2, -this.y - param3);
@@ -66,7 +66,7 @@ abstract class ModalDialog extends WidgetContainer {
         }
         if (this.height > se.field_C.field_t) {
           se.field_C = new Sprite(this.width, this.height);
-          TextLineMetrics.a(se.field_C, (byte) -94);
+          TextLineMetrics.bindSpriteAsRasterTarget(se.field_C, (byte) -94);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground((byte) -128, 0, 0);
           super.drawWidget(param0, param1, -this.x - param2, -this.y - param3);
@@ -74,7 +74,7 @@ abstract class ModalDialog extends WidgetContainer {
           se.field_C.drawWithOpacity(this.x + param2, this.y + param3, this.field_G);
           return;
         }
-        TextLineMetrics.a(se.field_C, (byte) -94);
+        TextLineMetrics.bindSpriteAsRasterTarget(se.field_C, (byte) -94);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground((byte) -128, 0, 0);
         super.drawWidget(param0, param1, -this.x - param2, -this.y - param3);
@@ -90,15 +90,15 @@ abstract class ModalDialog extends WidgetContainer {
         return this.field_I ? this != this.field_H.getTopOpenDialog(0) ? 0 : 256 : 0;
     }
 
-    final static void b(boolean param0, int param1) {
+    final static void notifyAppletResize(boolean param0, int param1) {
         try {
           Throwable decompiledCaughtException = null;
           Throwable var2 = null;
           if (param0) {
-            ModalDialog.k(-53);
+            ModalDialog.disposeAudioOutputs(-53);
           }
           try {
-            JavaScriptBridge.callWithArguments((byte) 49, "resizing", LoginPanel.e((byte) 71), new Object[]{new Integer(param1)});
+            JavaScriptBridge.callWithArguments((byte) 49, "resizing", LoginPanel.getActiveApplet((byte) 71), new Object[]{new Integer(param1)});
           } catch (java.lang.Throwable decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = decompiledCaughtException;
@@ -166,7 +166,7 @@ abstract class ModalDialog extends WidgetContainer {
           this.setBounds(false, gi.field_m - param1 >> 1, BufferedRandomAccessFile.field_h - param2 >> 1, param2, param1);
           return;
         }
-        ModalDialog.k(-40);
+        ModalDialog.disposeAudioOutputs(-40);
         this.setBounds(false, gi.field_m - param1 >> 1, BufferedRandomAccessFile.field_h - param2 >> 1, param2, param1);
     }
 

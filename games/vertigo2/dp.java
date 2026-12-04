@@ -197,7 +197,7 @@ final class dp extends TextureOperator {
                   }
                   if (var5 >= 2 &&
                     !param2) {
-                    stackIn_30_0 = mo.field_a;
+                    stackIn_30_0 = LobbyAndChatMessages.field_a;
                     return stackIn_30_0;
                   }
                 }
@@ -306,9 +306,9 @@ final class dp extends TextureOperator {
         }
     }
 
-    final static v a(String param0, String param1, byte param2, boolean param3, long param4) {
+    final static LoginCredentialRequest a(String param0, String param1, byte param2, boolean param3, long param4) {
         RuntimeException var6 = null;
-        wi stackIn_3_0 = null;
+        EmailAndPasswordLoginRequest stackIn_3_0 = null;
         nd stackIn_7_0 = null;
         c stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
@@ -320,18 +320,18 @@ final class dp extends TextureOperator {
         try {
           if (0L == param4 &&
             param1 != null) {
-            stackIn_3_0 = new wi(param1, param0);
-            return (v) ((Object) stackIn_3_0);
+            stackIn_3_0 = new EmailAndPasswordLoginRequest(param1, param0);
+            return (LoginCredentialRequest) ((Object) stackIn_3_0);
           }
           if (param3) {
             stackIn_7_0 = new nd(param4, param0);
-            return (v) ((Object) stackIn_7_0);
+            return (LoginCredentialRequest) ((Object) stackIn_7_0);
           }
           if (param2 != -7) {
             dp.b((byte) 42);
           }
           stackIn_11_0 = new c(param4, param0);
-          return (v) ((Object) stackIn_11_0);
+          return (LoginCredentialRequest) ((Object) stackIn_11_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;

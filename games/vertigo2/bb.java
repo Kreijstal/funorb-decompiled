@@ -199,8 +199,8 @@ final class bb extends TextureOperator {
         }
         if (param1.field_o != 0 ||
           param1.field_m != 0) {
-          for (var2_int = 0; var2_int < no.field_d; var2_int++) {
-            var3 = eo.field_l[var2_int];
+          for (var2_int = 0; var2_int < MultiplayerLobbyState.field_d; var2_int++) {
+            var3 = RetryAndFullscreenState.field_l[var2_int];
             if (var3.field_s == 2 &&
               param1.field_o == var3.field_o &&
               param1.field_m == var3.field_m) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class mo {
+class LobbyAndChatMessages {
     static String field_b;
     static String field_d;
     static String field_c;
@@ -39,7 +39,7 @@ class mo {
           var1_int = 55;
           var2 = 0;
           if (!param0) {
-            mo.clearStaticReferences(38);
+            LobbyAndChatMessages.clearStaticReferences(38);
           }
           while (ArchiveRequest.field_A.length > var2) {
             var3 = ArchiveNetworkClient.field_c.stringWidth(ArchiveRequest.field_A[var2]);

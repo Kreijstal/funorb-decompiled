@@ -110,7 +110,7 @@ final class nr extends tb implements TextureProvider {
           if (decompiledFrameRemainder1) {
             stackIn_16_4 = true;
           }
-          return ((ta) (Object) stackIn_14_0).a((ka) (this), stackIn_14_2, stackIn_14_3, stackIn_16_4);
+          return ((ta) (Object) stackIn_14_0).a((TextureSource) (this), stackIn_14_2, stackIn_14_3, stackIn_16_4);
         }
         field_p = (IntrusiveDeque) null;
         var4Lifetime1 = this.a(param1, (byte) 79);
@@ -135,7 +135,7 @@ final class nr extends tb implements TextureProvider {
         if (decompiledFrameRemainder0) {
           stackIn_7_4 = true;
         }
-        return ((ta) (Object) stackIn_5_0).a((ka) (this), stackIn_5_2, stackIn_5_3, stackIn_7_4);
+        return ((ta) (Object) stackIn_5_0).a((TextureSource) (this), stackIn_5_2, stackIn_5_3, stackIn_7_4);
     }
 
     public static void b(byte param0) {
@@ -216,18 +216,18 @@ final class nr extends tb implements TextureProvider {
     final static Sprite[] a(int param0, int param1, int param2, int param3, int param4) {
         Sprite[] var6 = new Sprite[9];
         Sprite[] var5 = var6;
-        Sprite dupTemp$0 = PacketBuffer.a(param3, param1, false);
+        Sprite dupTemp$0 = PacketBuffer.createSolidSquareSprite(param3, param1, false);
         var6[6] = dupTemp$0;
         var5[3] = dupTemp$0;
         var5[2] = dupTemp$0;
         var5[1] = dupTemp$0;
         var5[0] = dupTemp$0;
-        Sprite dupTemp$1 = PacketBuffer.a(param2, param1, false);
+        Sprite dupTemp$1 = PacketBuffer.createSolidSquareSprite(param2, param1, false);
         var6[8] = dupTemp$1;
         var5[7] = dupTemp$1;
         var5[5] = dupTemp$1;
         if (param0 != 0) {
-          var6[4] = PacketBuffer.a(param0, 64, false);
+          var6[4] = PacketBuffer.createSolidSquareSprite(param0, 64, false);
         }
         if (param4 <= -24) {
           return var5;

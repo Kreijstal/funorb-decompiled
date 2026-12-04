@@ -27,7 +27,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     private long field_o;
     private boolean field_f;
 
-    final static void d(byte param0) {
+    final static void initializeRasterTrigTables(byte param0) {
         double var2 = 0.0;
         int var1_int = 0;
         int var4 = Vertigo2.field_L ? 1 : 0;
@@ -430,9 +430,9 @@ final class CachedArchiveSource extends ArchiveProvider {
           try {
             if (var6 != null &&
               var19.length > 2) {
-              kc.field_d.reset();
-              kc.field_d.update(var6, 0, -2 + var19.length);
-              var7_int = (int)kc.field_d.getValue();
+              LevelCompletionAndScoreResources.field_d.reset();
+              LevelCompletionAndScoreResources.field_d.update(var6, 0, -2 + var19.length);
+              var7_int = (int)LevelCompletionAndScoreResources.field_d.getValue();
               if (this.field_x.field_j[param2] != var7_int) {
                 throw new RuntimeException();
               }
@@ -478,9 +478,9 @@ final class CachedArchiveSource extends ArchiveProvider {
         try {
           if (var6 != null &&
             var19.length > 2) {
-            kc.field_d.reset();
-            kc.field_d.update(var6, 0, var19.length - 2);
-            var7_int = (int)kc.field_d.getValue();
+            LevelCompletionAndScoreResources.field_d.reset();
+            LevelCompletionAndScoreResources.field_d.update(var6, 0, var19.length - 2);
+            var7_int = (int)LevelCompletionAndScoreResources.field_d.getValue();
             if (this.field_x.field_j[param2] != var7_int) {
               throw new RuntimeException();
             }

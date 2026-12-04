@@ -75,15 +75,15 @@ final class sm extends UiPanel {
         }
         String var1 = AnimationSkeleton.getSuggestedLoginName(0);
         eb.field_d = new LoginPanel(var1, (String) null, true, false, false);
-        AccountServiceResult.field_e.showDialog(n.field_b, 0);
+        AccountServiceResult.field_e.showDialog(SpectatorOverlayResources.field_b, 0);
         if (param0 == -14284) {
-          n.field_b.replaceContent(false, eb.field_d);
-          n.field_b.finishResize((byte) -23);
+          SpectatorOverlayResources.field_b.replaceContent(false, eb.field_d);
+          SpectatorOverlayResources.field_b.finishResize((byte) -23);
           return;
         }
         sm.k(8);
-        n.field_b.replaceContent(false, eb.field_d);
-        n.field_b.finishResize((byte) -23);
+        SpectatorOverlayResources.field_b.replaceContent(false, eb.field_d);
+        SpectatorOverlayResources.field_b.finishResize((byte) -23);
     }
 
     public static void clearStaticReferences(byte param0) {

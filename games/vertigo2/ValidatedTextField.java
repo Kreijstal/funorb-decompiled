@@ -114,7 +114,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             stackIn_3_0 = or.field_a;
             return stackIn_3_0;
           }
-          if (PasswordValidator.a(param0, true)) {
+          if (PasswordValidator.isCurrentPlayerName(param0, true)) {
             stackIn_6_0 = Vertigo2.field_K;
             return stackIn_6_0;
           }

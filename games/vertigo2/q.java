@@ -118,7 +118,7 @@ final class q extends DualLinkNode {
                 this.field_A = new int[var4_int][];
                 for (var5 = 0; var4_int > var5; var5++) {
                   var6 = param0.readUnsignedShort((byte) -11);
-                  var7 = IntrusiveNode.a(var6, -72);
+                  var7 = IntrusiveNode.findGameModeById(var6, -72);
                   if (var7 != null) {
                     this.field_C[var5] = var6;
                     array$0 = new int[var7.field_c];

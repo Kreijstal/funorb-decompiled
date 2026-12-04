@@ -308,7 +308,7 @@ final class LevelRenderer {
           } else {
             qr.field_l.a(this.field_s.field_e, 28580);
           }
-          sc.a(true, ProxyAuthenticationRequiredException.field_f);
+          YawTransformConfiguration.setYawTransform(true, ProxyAuthenticationRequiredException.field_f);
           var6Lifetime1 = this.field_s.field_e[0];
           var7 = this.field_s.field_e[2];
           var8Lifetime1 = this.field_s.field_e[1];
@@ -756,7 +756,7 @@ final class LevelRenderer {
           } else {
             RegistrationAgreementPane.field_N.drawOpaque(0, 0);
           }
-          sc.a(param3, ProxyAuthenticationRequiredException.field_f);
+          YawTransformConfiguration.setYawTransform(param3, ProxyAuthenticationRequiredException.field_f);
           var13Lifetime1 = param4.getSimulationPhase(9979);
           if (var13Lifetime1 == 4) {
             var14 = 255 * param4.field_n / 200;
@@ -1172,7 +1172,7 @@ final class LevelRenderer {
                         var29_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(-var28 + 100), MusicPatchPcmStream.field_x}, MusicPatchNode.field_L, -13);
                         ea.field_d[2].draw(320 - ea.field_d[2].field_x / 2, 70);
                       } else {
-                        var29_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var28), MusicPatchPcmStream.field_A}, ad.field_b, -118);
+                        var29_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var28), MusicPatchPcmStream.field_A}, MultiplayerStatusMessages.field_b, -118);
                         ea.field_d[3].draw(320 - ea.field_d[3].field_x / 2, 70);
                       }
                     } else {
@@ -1181,7 +1181,7 @@ final class LevelRenderer {
                     }
                   } else {
                     if (param8 != 0) {
-                      var29_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(-var28 + 100), MusicPatchPcmStream.field_x}, ad.field_b, 47);
+                      var29_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(-var28 + 100), MusicPatchPcmStream.field_x}, MultiplayerStatusMessages.field_b, 47);
                       ea.field_d[3].draw(-(ea.field_d[3].field_x / 2) + 320, 70);
                     } else {
                       var29_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var28), MusicPatchPcmStream.field_A}, MusicPatchNode.field_L, -126);
@@ -1224,7 +1224,7 @@ final class LevelRenderer {
                 }
                 DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 52, -1, 20, GameplayScreen.field_e, 35);
                 if (param4.field_I > 0) {
-                  var40 = Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-121, true, false, param4.field_I)}, mc.field_f, -3);
+                  var40 = Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-121, true, false, param4.field_I)}, mc.field_f, -3);
                   var29 = DefaultTextWidgetRenderer.field_s.a(1, var40);
                   FullscreenFocusCanvas.a(false, -20 - var29 + 640, var29, 60);
                   var30 = 16777215;
@@ -1473,7 +1473,7 @@ final class LevelRenderer {
             } else {
               qr.field_l.a(this.field_s.field_e, 28580);
             }
-            sc.a(true, ProxyAuthenticationRequiredException.field_f);
+            YawTransformConfiguration.setYawTransform(true, ProxyAuthenticationRequiredException.field_f);
           }
           var7Lifetime1 = this.field_s.field_e[0];
           var8 = this.field_s.field_e[2];

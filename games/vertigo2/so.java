@@ -34,7 +34,7 @@ final class so extends TextureOperator {
           gd.field_j = null;
           qc.field_w = new byte[(FullscreenStatusDialog.field_Z + 7) / 8];
           qn.field_q = false;
-          sj.field_d = null;
+          MultiplayerRejectionOverlayState.field_d = null;
           var10_int = 0;
           for (var11 = 0; ArchiveSourceManager.field_c.length > var11; var11++) {
             var10_int = var10_int + (255 & ArchiveSourceManager.field_c[var11]);
@@ -65,7 +65,7 @@ final class so extends TextureOperator {
           }
           kq.field_Rb = param0.field_M;
           kq.field_Rb.clear(0);
-          ck.field_I = new SecondaryNodeHashTable(param9);
+          ToggleButton.field_I = new SecondaryNodeHashTable(param9);
           lp.field_D = param2;
           Archive.field_h = 0L;
           return;

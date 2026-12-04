@@ -20,7 +20,7 @@ final class fo {
           wh.field_D = null;
         }
         if (this.field_b == 5) {
-          as.field_e = null;
+          PlayerContextMenuResources.field_e = null;
         }
     }
 
@@ -38,7 +38,7 @@ final class fo {
           for (var5 = 0; param1.field_l.length > var5; var5++) {
             if ((1 << var5 & param1.field_u) != 0) {
               if (var5 == param0) {
-                var4 = cd.field_c;
+                var4 = ResignationAndConnectionState.field_c;
               } else {
                 var4 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1.field_w[var5]}, ca.field_e, param2 - 27609);
               }
@@ -143,7 +143,7 @@ final class fo {
             }
             gj.a((byte) 116, false, LevelRenderer.field_n, -1);
           }
-          this.field_a.updatePointerSelection((byte) -29, this.a(31, PacketBuffer.field_n, gb.field_d), this.a(121, ModalDialogHost.field_N, no.field_e));
+          this.field_a.updatePointerSelection((byte) -29, this.a(31, PacketBuffer.field_n, gb.field_d), this.a(121, ModalDialogHost.field_N, MultiplayerLobbyState.field_e));
           if (this.field_a.selectedIndex != -1) {
             this.b(this.field_a.selectedIndex, true, 404);
           }
@@ -163,9 +163,9 @@ final class fo {
               }
               if (0 <= FullscreenFocusCanvas.field_d.field_t) {
                 if (DiskCacheWorker.field_l >= FullscreenFocusCanvas.field_d.field_t &&
-                  wi.field_f != FullscreenFocusCanvas.field_d.field_t) {
+                  EmailAndPasswordLoginRequest.field_f != FullscreenFocusCanvas.field_d.field_t) {
                   lb.field_d.loadLevel((byte) 99, FullscreenFocusCanvas.field_d.field_t, kn.field_h[0][FullscreenFocusCanvas.field_d.field_t]);
-                  wi.field_f = FullscreenFocusCanvas.field_d.field_t;
+                  EmailAndPasswordLoginRequest.field_f = FullscreenFocusCanvas.field_d.field_t;
                   gm.a(29, (byte) -55);
                 }
                 if (tf.field_l != null &&
@@ -199,9 +199,9 @@ final class fo {
                 }
                 if (ap.field_d.field_t >= 0) {
                   if (ap.field_d.field_t <= var2Lifetime1 &&
-                    ap.field_d.field_t != wi.field_f) {
+                    ap.field_d.field_t != EmailAndPasswordLoginRequest.field_f) {
                     TextLineMetrics.field_b.loadLevel((byte) 74, ap.field_d.field_t, kn.field_h[0][ap.field_d.field_t]);
-                    wi.field_f = ap.field_d.field_t;
+                    EmailAndPasswordLoginRequest.field_f = ap.field_d.field_t;
                     gm.a(29, (byte) -55);
                   }
                   if (tf.field_l != null &&
@@ -283,7 +283,7 @@ final class fo {
         int var3 = 54 % ((param1 + 46) / 59);
         ConfirmedEmailAvailabilityValidator.field_q = this.a(param0, PacketBuffer.field_n, (byte) 121, gb.field_d);
         if (kf.field_c == 1) {
-          var4 = this.a(param0, ModalDialogHost.field_N, (byte) 119, no.field_e);
+          var4 = this.a(param0, ModalDialogHost.field_N, (byte) 119, MultiplayerLobbyState.field_e);
           if (qc.field_t == var4) {
             qc.field_t = -1;
           } else {
@@ -323,9 +323,9 @@ final class fo {
         boolean decompiledFrameRemainder0 = true;
         if (fm.field_d < SocketConnector.field_c[GameKeyHandler.field_d]) {
           DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 120, -1, 180, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + GameKeyHandler.field_d)}, fa.field_r, -123), 210);
-          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-36, true, false, fm.field_d)}, AlphaWidgetContainer.field_L, -121), 460, 240, 16777215, -1);
-          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-99, true, false, (int) SocketConnector.field_c[GameKeyHandler.field_d])}, or.field_g, -20), 460, 260, 16777215, -1);
-          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-65, true, false, -fm.field_d + SocketConnector.field_c[GameKeyHandler.field_d])}, to.field_f, -120), 460, 280, 65280, -1);
+          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-36, true, false, fm.field_d)}, AlphaWidgetContainer.field_L, -121), 460, 240, 16777215, -1);
+          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-99, true, false, (int) SocketConnector.field_c[GameKeyHandler.field_d])}, or.field_g, -20), 460, 260, 16777215, -1);
+          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-65, true, false, -fm.field_d + SocketConnector.field_c[GameKeyHandler.field_d])}, to.field_f, -120), 460, 280, 65280, -1);
           if (te.field_B[GameKeyHandler.field_d] < fm.field_d) {
             if (fm.field_d <= sf.field_e[GameKeyHandler.field_d]) {
               if (SocketConnector.field_c[GameKeyHandler.field_d] > sf.field_e[GameKeyHandler.field_d]) {
@@ -365,9 +365,9 @@ final class fo {
           }
         } else {
           DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 124, -1, 180, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + GameKeyHandler.field_d)}, Bzip2State.field_k, -11), 210);
-          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-89, true, false, fm.field_d)}, AlphaWidgetContainer.field_L, -127), 460, 240, 16777215, -1);
-          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-72, true, false, (int) SocketConnector.field_c[GameKeyHandler.field_d])}, he.field_t, 62), 460, 260, 16777215, -1);
-          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-48, true, false, fm.field_d - SocketConnector.field_c[GameKeyHandler.field_d])}, ValidationStatusIcon.field_K, 39), 460, 280, 16711680, -1);
+          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-89, true, false, fm.field_d)}, AlphaWidgetContainer.field_L, -127), 460, 240, 16777215, -1);
+          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-72, true, false, (int) SocketConnector.field_c[GameKeyHandler.field_d])}, he.field_t, 62), 460, 260, 16777215, -1);
+          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-48, true, false, fm.field_d - SocketConnector.field_c[GameKeyHandler.field_d])}, ValidationStatusIcon.field_K, 39), 460, 280, 16711680, -1);
           ArchiveNetworkClient.field_c.drawString(HuffmanCodec.field_c, 180, 240, 16777215, -1);
           if (SocketConnector.field_c[GameKeyHandler.field_d] <= te.field_B[GameKeyHandler.field_d]) {
             MouseWheelInput.field_c.drawOpaque(208, 256);
@@ -587,11 +587,11 @@ final class fo {
             DefaultTextWidgetRenderer.field_s.a(var4 + var5, -32, 16777215, var6, -1, Integer.toString(param1.getLocalTilesPainted(-89)));
             var6 += 20;
             DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 90, -1, var4, km.field_u, var6);
-            DefaultTextWidgetRenderer.field_s.a(var5 + var4, param0 ^ -53, 16777215, var6, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-39, false, false, param1.field_q)}, tn.field_g, param0 + 22));
+            DefaultTextWidgetRenderer.field_s.a(var5 + var4, param0 ^ -53, 16777215, var6, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-39, false, false, param1.field_q)}, tn.field_g, param0 + 22));
             var6 += 20;
           } else {
             DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 67, -1, var4, bs.field_Vb, var6);
-            DefaultTextWidgetRenderer.field_s.a(var5 + var4, param0 ^ -72, 16777215, var6, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-37, false, false, param1.field_q)}, tn.field_g, -117));
+            DefaultTextWidgetRenderer.field_s.a(var5 + var4, param0 ^ -72, 16777215, var6, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-37, false, false, param1.field_q)}, tn.field_g, -117));
             var6 += 20;
           }
           MusicPatchPcmStream.a(-var7 + var6 + (DefaultTextWidgetRenderer.field_s.field_c + DefaultTextWidgetRenderer.field_s.field_j), 220, var7 - (DefaultTextWidgetRenderer.field_s.field_j + DefaultTextWidgetRenderer.field_s.field_c + var3_int), var4 - var3_int * 2, -110, 200);
@@ -760,10 +760,10 @@ final class fo {
                   22 != LevelRenderer.field_n) {
                   var5 = j.field_o;
                 } else {
-                  var5 = po.field_d;
+                  var5 = PauseMenuResources.field_d;
                 }
               } else {
-                var5 = po.field_d;
+                var5 = PauseMenuResources.field_d;
               }
             }
             decompiledFrameRemainder0 = false;
@@ -803,7 +803,7 @@ final class fo {
           vl.field_k == 0) ||
           18 == var4 &&
           vl.field_k == 1) {
-          var12 = sq.field_a;
+          var12 = LobbyRosterAndAchievementLabels.field_a;
         }
         var13 = var12[2].field_y + var12[0].field_y;
         var14 = (-var13 + var11) / var12[param2].field_y;
@@ -859,7 +859,7 @@ final class fo {
         SoftwareRasterizer.drawRectangleBorder(var10, -5 + var9, 121, 10, 2, 1);
         var19 = or.field_b;
         if (param1) {
-          var19 = cd.field_b;
+          var19 = ResignationAndConnectionState.field_b;
         }
         var19.draw(var10 + var18 - 2, -2 + (-(var19.field_t / 2) + var9));
         return;
@@ -892,13 +892,13 @@ final class fo {
           RegistrationAgreementPane.field_J = on.a(1, 3, 10, (byte) 71, 2);
         }
         var2 = 2;
-        var4 = MusicPatchEnvelope.a(-120, false, true, 1500000);
+        var4 = MusicPatchEnvelope.formatElapsedGameTime(-120, false, true, 1500000);
         var3 = var4;
         var4Lifetime1 = var3;
         var3Lifetime1 = var4Lifetime1;
         jq.a(63, 332, 270, 274, 150);
         DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 76, -1, 348, ni.field_c, DefaultTextWidgetRenderer.field_s.field_j + 280);
-        DefaultTextWidgetRenderer.field_s.a(580, -34, 16777215, DefaultTextWidgetRenderer.field_s.field_j + 280, -1, mo.field_f);
+        DefaultTextWidgetRenderer.field_s.a(580, -34, 16777215, DefaultTextWidgetRenderer.field_s.field_j + 280, -1, LobbyAndChatMessages.field_f);
         if (RegistrationAgreementPane.field_J.field_s) {
           if (RegistrationAgreementPane.field_J.field_x != null) {
             var3Lifetime2 = ValidationStatusWidget.field_V;
@@ -914,7 +914,7 @@ final class fo {
                 var10 = -var15[var8];
                 ArchiveNetworkClient.field_c.drawRightAligned(1 + var8 + ". ", 360, var7, var9, -1);
                 ArchiveNetworkClient.field_c.drawString(var5_ref_String__[var8], 360, var7, var9, -1);
-                ArchiveNetworkClient.field_c.drawRightAligned(MusicPatchEnvelope.a(-53, false, true, var10), 580, var7, var9, -1);
+                ArchiveNetworkClient.field_c.drawRightAligned(MusicPatchEnvelope.formatElapsedGameTime(-53, false, true, var10), 580, var7, var9, -1);
                 var4Lifetime1 = "";
                 var3Lifetime2 = "";
               }
@@ -1120,8 +1120,8 @@ final class fo {
         stackIn_3_0 = (nf.field_v != 4) ? 0 : 1;
         var3 = stackIn_3_0;
         if (var3 == 0) {
-          if (as.field_e == null) {
-            as.field_e = on.a(1, 3, 10, (byte) 109, 0);
+          if (PlayerContextMenuResources.field_e == null) {
+            PlayerContextMenuResources.field_e = on.a(1, 3, 10, (byte) 109, 0);
           }
           if (var3 != 0 &&
             null == RegistrationAgreementPane.field_J) {
@@ -1133,7 +1133,7 @@ final class fo {
           }
         }
         if (var3 == 0) {
-          stackIn_15_0 = as.field_e;
+          stackIn_15_0 = PlayerContextMenuResources.field_e;
         } else {
           stackIn_15_0 = RegistrationAgreementPane.field_J;
         }
@@ -1155,7 +1155,7 @@ final class fo {
               stackIn_22_4 = DefaultTextWidgetRenderer.field_s.field_j + 120;
               stackIn_22_5 = -1;
               if (var3 != 0) {
-                stackIn_23_6 = mo.field_f;
+                stackIn_23_6 = LobbyAndChatMessages.field_f;
               } else {
                 stackIn_23_6 = dl.field_a;
               }
@@ -1178,7 +1178,7 @@ final class fo {
                   ArchiveNetworkClient.field_c.drawString(var6_ref_String__[var10], 60, var8, var11, -1);
                   var13Lifetime2 = Integer.toString(var12);
                   if (var3 != 0) {
-                    var13Lifetime2 = MusicPatchEnvelope.a(-127, false, true, -var12);
+                    var13Lifetime2 = MusicPatchEnvelope.formatElapsedGameTime(-127, false, true, -var12);
                   }
                   ArchiveNetworkClient.field_c.drawRightAligned(var13Lifetime2, 360, var8, var11, -1);
                   var2 = "";
@@ -1640,7 +1640,7 @@ final class fo {
                                 }
                                 if (var8 == 19) {
                                   if (!(!this.field_a.isActivationRequested(84))) {
-                                    sf.openQuitPage(LoginPanel.e((byte) -95), -115);
+                                    sf.openQuitPage(LoginPanel.getActiveApplet((byte) -95), -115);
                                   }
                                   break regionExit1;
                                 }
@@ -1790,14 +1790,14 @@ final class fo {
                       if (null != SocketConnector.field_c &&
                         ap.field_d.field_t >= 0 &&
                         ap.field_d.field_t < 50) {
-                        ArchiveNetworkClient.field_c.drawCentred(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-49, true, false, var2)}, AlphaWidgetContainer.field_L, ~param0), 404, 125, 16777215, -1);
+                        ArchiveNetworkClient.field_c.drawCentred(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-49, true, false, var2)}, AlphaWidgetContainer.field_L, ~param0), 404, 125, 16777215, -1);
                       }
                       MouseWheelInput.field_c.drawScaled(350, 140, 28, 26);
-                      ArchiveNetworkClient.field_c.drawString(MusicPatchEnvelope.a(-42, false, false, te.field_B[ap.field_d.field_t]), 390, 160, 16777215, -1);
+                      ArchiveNetworkClient.field_c.drawString(MusicPatchEnvelope.formatElapsedGameTime(-42, false, false, te.field_B[ap.field_d.field_t]), 390, 160, 16777215, -1);
                       kq.field_Kb.drawScaled(350, 175, 28, 26);
-                      ArchiveNetworkClient.field_c.drawString(MusicPatchEnvelope.a(param0 + 1, false, false, sf.field_e[ap.field_d.field_t]), 390, 195, 16777215, -1);
+                      ArchiveNetworkClient.field_c.drawString(MusicPatchEnvelope.formatElapsedGameTime(param0 + 1, false, false, sf.field_e[ap.field_d.field_t]), 390, 195, 16777215, -1);
                       hh.field_a.drawScaled(350, 210, 28, 26);
-                      ArchiveNetworkClient.field_c.drawString(MusicPatchEnvelope.a(-88, false, false, bp.field_E[ap.field_d.field_t]), 390, 230, 16777215, -1);
+                      ArchiveNetworkClient.field_c.drawString(MusicPatchEnvelope.formatElapsedGameTime(-88, false, false, bp.field_E[ap.field_d.field_t]), 390, 230, 16777215, -1);
                     }
                     this.e(-14189);
                   } else {
@@ -1931,20 +1931,20 @@ final class fo {
           DefaultTextWidgetRenderer.field_s.a(IntrusiveNodeHashTable.field_h, var3, -1, RichTextWidget.field_K[1], var2 - 10, 2);
           DefaultTextWidgetRenderer.field_s.a(oq.field_D, var3, -1, RichTextWidget.field_K[2], var2 - 10, 2);
           DefaultTextWidgetRenderer.field_s.a(to.field_b, var3, -1, RichTextWidget.field_K[3], -10 + var2, 2);
-          DefaultTextWidgetRenderer.field_s.a(sc.field_a, var3, -1, RichTextWidget.field_K[4], -10 + var2, 2);
+          DefaultTextWidgetRenderer.field_s.a(YawTransformConfiguration.field_a, var3, -1, RichTextWidget.field_K[4], -10 + var2, 2);
           var2 = 150 + ArchiveNetworkClient.field_c.field_z;
           if (!wh.field_D.field_v) {
             var4 = b.field_f;
           } else {
             if (wh.field_D.field_t != null) {
-              var4 = sq.field_d;
+              var4 = LobbyRosterAndAchievementLabels.field_d;
               var5 = wh.field_D.field_t[vl.field_k];
               var6 = wh.field_D.field_q[vl.field_k];
               var7 = 0;
               for (var8 = 0; var8 < 10; var8++) {
                 if (null != var5[var8]) {
                   var3Lifetime1 = 16777215;
-                  if (PasswordValidator.a(var5[var8], param0)) {
+                  if (PasswordValidator.isCurrentPlayerName(var5[var8], param0)) {
                     var7 = 1;
                     var3Lifetime1 = 15637810;
                   }

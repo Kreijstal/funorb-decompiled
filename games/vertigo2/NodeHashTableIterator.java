@@ -7,7 +7,7 @@ final class NodeHashTableIterator implements Iterator {
     static boolean field_g;
     private IntrusiveNode field_i;
     private IterableNodeHashTable field_a;
-    static sq field_f;
+    static LobbyRosterAndAchievementLabels field_f;
     private IntrusiveNode field_c;
     private int field_b;
     static tj field_h;
@@ -177,7 +177,7 @@ final class NodeHashTableIterator implements Iterator {
           var3 = 0;
         }
         if (ui.field_g == 0 &&
-          null != sj.field_d) {
+          null != MultiplayerRejectionOverlayState.field_d) {
           var3 = 0;
         }
         if (ui.field_g == 2 &&
@@ -272,7 +272,7 @@ final class NodeHashTableIterator implements Iterator {
                 }
                 return true;
               }
-              if (null == v.field_a) {
+              if (null == LoginCredentialRequest.field_a) {
                 var29 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{gd.field_j.field_Nb}, ie.field_Rb, -112) + "] ";
                 var30 = var29 + var19 + ": ";
                 var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var30);
@@ -281,7 +281,7 @@ final class NodeHashTableIterator implements Iterator {
                 }
                 return true;
               }
-              var7 = "[" + v.field_a + "] ";
+              var7 = "[" + LoginCredentialRequest.field_a + "] ";
               var33Lifetime1 = var7 + var19 + ": ";
               var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var33Lifetime1);
               if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) > var5Lifetime1) {
@@ -301,7 +301,7 @@ final class NodeHashTableIterator implements Iterator {
               }
               return true;
             }
-            if (null == v.field_a) {
+            if (null == LoginCredentialRequest.field_a) {
               var34 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{gd.field_j.field_Nb}, ie.field_Rb, -112) + "] ";
               var35 = var34 + var19 + ": ";
               var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var35);
@@ -310,7 +310,7 @@ final class NodeHashTableIterator implements Iterator {
               }
               return true;
             }
-            var7 = "[" + v.field_a + "] ";
+            var7 = "[" + LoginCredentialRequest.field_a + "] ";
           }
           var38 = var7 + var19 + ": ";
           var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var38);
@@ -355,7 +355,7 @@ final class NodeHashTableIterator implements Iterator {
 
     static {
         field_g = false;
-        field_f = new sq();
+        field_f = new LobbyRosterAndAchievementLabels();
         field_e = 0;
         field_h = new tj();
         field_d = -1;

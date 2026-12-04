@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sj {
+final class MultiplayerRejectionOverlayState {
     static volatile boolean field_b;
     static UiPanel field_c;
     static uh field_d;

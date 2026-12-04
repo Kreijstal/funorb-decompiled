@@ -44,12 +44,12 @@ final class ea {
         if (param0 <= 102) {
           ea.b((byte) 112);
         }
-        if (as.field_b == null) {
+        if (PlayerContextMenuResources.field_b == null) {
           return;
         }
-        var1 = as.field_b;
+        var1 = PlayerContextMenuResources.field_b;
         synchronized (var1) {
-          as.field_b = null;
+          PlayerContextMenuResources.field_b = null;
         }
     }
 

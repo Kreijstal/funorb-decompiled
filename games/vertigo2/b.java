@@ -26,7 +26,7 @@ final class b {
         String var4 = null;
         int var4_int = 0;
         RuntimeException var4_ref = null;
-        tp var5 = null;
+        SocialListPlayerRow var5 = null;
         int var6 = 0;
         String var7 = null;
         try {
@@ -52,7 +52,7 @@ final class b {
               if (!ak.a(-89, this.field_k) &&
                 !MusicPatchNode.field_r) {
                 if (!hj.field_b) {
-                  this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, sc.field_b, -116), 8, 0);
+                  this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, YawTransformConfiguration.field_b, -116), 8, 0);
                 }
                 this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, hh.field_d, 76), 18, 0);
                 if (param0 != null) {
@@ -128,7 +128,7 @@ final class b {
                 return;
               }
               if (!var5.field_kc) {
-                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, qj.field_a, -117), 2, 0);
+                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, AccountFormValue.field_a, -117), 2, 0);
                 if (!var5.field_qc) {
                   if (param0 != 2) {
                     this.field_j = 36;
@@ -144,7 +144,7 @@ final class b {
                 return;
               }
               if (var5.field_dc) {
-                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, qj.field_a, -117), 2, 0);
+                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, AccountFormValue.field_a, -117), 2, 0);
                 if (!var5.field_qc) {
                   if (param0 != 2) {
                     this.field_j = 36;
@@ -208,7 +208,7 @@ final class b {
           this.field_o != RadialSelectorWidget.field_N) {
           var3 = this.a(true);
           String var2 = var3;
-          this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, as.field_c, -121), 17, 0);
+          this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, PlayerContextMenuResources.field_c, -121), 17, 0);
         }
         if (param0 == -24634) {
           return;
@@ -243,7 +243,7 @@ final class b {
             if (mf.field_b == 0) {
               this.field_n.a(gm.field_b, 12, 0);
             }
-            this.field_n.a(mo.field_d, 13, 0);
+            this.field_n.a(LobbyAndChatMessages.field_d, 13, 0);
           }
           if (param0) {
             return;
@@ -269,7 +269,7 @@ final class b {
         if (param1 != 17) {
           return false;
         }
-        up.field_z = new cb(this.field_l.field_ob, this.field_l.field_C, this.field_l.field_Fb, this.field_l.field_db, param2, PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, fr.field_a, ja.field_e, this.field_k, this.field_o);
+        up.field_z = new cb(this.field_l.field_ob, this.field_l.field_C, this.field_l.field_Fb, this.field_l.field_db, param2, PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, ja.field_e, this.field_k, this.field_o);
         return true;
     }
 
@@ -536,7 +536,7 @@ final class b {
                   this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, pp.field_v, -118), 0, 0);
                 } else {
                   this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, te.field_y, param0 ^ 9), 0, param0 + 0);
-                  this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, sj.field_a, -7), 1, 0);
+                  this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, MultiplayerRejectionOverlayState.field_a, -7), 1, 0);
                 }
               }
             }

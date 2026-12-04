@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class rb {
+abstract class EllipsePrimitiveDecoder {
     static String field_b;
     static String field_a;
 
@@ -13,7 +13,7 @@ abstract class rb {
         }
     }
 
-    final static pl a(byte param0, PacketBuffer param1) {
+    final static pl decodeEllipsePrimitive(byte param0, PacketBuffer param1) {
         RuntimeException var2 = null;
         pl stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

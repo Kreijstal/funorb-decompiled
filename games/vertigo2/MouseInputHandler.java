@@ -9,7 +9,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void mouseEntered(java.awt.event.MouseEvent param0) {
         try {
-          if (null != as.field_b) {
+          if (null != PlayerContextMenuResources.field_b) {
             SecondaryNodeDequeIterator.field_a = 0;
             ja.field_h = param0.getX();
             ca.field_c = param0.getY();
@@ -27,7 +27,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null == as.field_b) {
+          if (null == PlayerContextMenuResources.field_b) {
             return;
           }
           SecondaryNodeDequeIterator.field_a = 0;
@@ -51,7 +51,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
-          if (as.field_b != null) {
+          if (PlayerContextMenuResources.field_b != null) {
             DisplayMode.field_f = 0;
           }
         } catch (RuntimeException runtimeException) {
@@ -67,16 +67,16 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (as.field_b != null) {
+          if (PlayerContextMenuResources.field_b != null) {
             SecondaryNodeDequeIterator.field_a = 0;
             hn.field_o = param0.getX();
             NodeHashTableIterator.field_e = param0.getY();
             gk.correctedCurrentTimeMillis(85);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
-              kc.field_a = 1;
+              LevelCompletionAndScoreResources.field_a = 1;
               DisplayMode.field_f = 1;
             } else {
-              kc.field_a = 2;
+              LevelCompletionAndScoreResources.field_a = 2;
               DisplayMode.field_f = 2;
             }
             var2_int = param0.getModifiers();
@@ -153,7 +153,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (as.field_b == null) {
+          if (PlayerContextMenuResources.field_b == null) {
             return;
           }
           SecondaryNodeDequeIterator.field_a = 0;
@@ -186,7 +186,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (as.field_b != null) {
+          if (PlayerContextMenuResources.field_b != null) {
             SecondaryNodeDequeIterator.field_a = 0;
             DisplayMode.field_f = 0;
             ej.field_f = true;
@@ -224,7 +224,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (as.field_b == null) {
+          if (PlayerContextMenuResources.field_b == null) {
             return;
           }
           SecondaryNodeDequeIterator.field_a = 0;

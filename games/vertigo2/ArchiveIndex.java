@@ -25,9 +25,9 @@ final class ArchiveIndex {
     private int[][] field_i;
     int field_o;
 
-    final static void b(byte param0) {
+    final static void showRegistrationPanel(byte param0) {
         vd.field_b = new AccountRegistrationPanel();
-        n.field_b.replaceContent(false, vd.field_b);
+        SpectatorOverlayResources.field_b.replaceContent(false, vd.field_b);
         if (param0 != -104) {
           field_b = 45;
         }
@@ -255,7 +255,7 @@ final class ArchiveIndex {
         kq.b(-69, param0);
         ProxyAuthenticationRequiredException.a((byte) 53, param0);
         if (param1 != 11182) {
-          ArchiveIndex.b((byte) 54);
+          ArchiveIndex.showRegistrationPanel((byte) 54);
         }
     }
 

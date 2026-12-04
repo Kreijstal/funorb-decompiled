@@ -15,7 +15,7 @@ final class RandomAccessCacheFile {
     static la field_c;
     static String field_b;
 
-    final static String a(int param0, char param1) {
+    final static String characterToString(int param0, char param1) {
         if (param0 != 0) {
           RandomAccessCacheFile.clearStaticReferences(true);
         }

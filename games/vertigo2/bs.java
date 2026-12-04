@@ -165,7 +165,7 @@ final class bs extends UiPanel {
             bs.b((byte) 18);
           }
           var1 = new Sprite(540, 140);
-          TextLineMetrics.a(var1, (byte) -94);
+          TextLineMetrics.bindSpriteAsRasterTarget(var1, (byte) -94);
           TriangleRasterizer.useRasterClip();
           SoftwareRasterizer.clearRaster();
           hm.field_F = 0;
@@ -190,18 +190,18 @@ final class bs extends UiPanel {
           qr.field_q = tn.a("display_name_changed", param0, -99, "basic");
           h.field_D = new dm(0L, pb.field_b, StripedProgressWidget.field_J, nf.field_o);
           RadialSelectorWidget.field_O = new dm(0L, pb.field_b, RichTextLayout.field_s, eq.field_B);
-          wi.field_g = new UiPanel(0L, (UiPanel) null);
+          EmailAndPasswordLoginRequest.field_g = new UiPanel(0L, (UiPanel) null);
           IterableNodeHashTable.field_a = new UiPanel(0L, AccountRequestState.field_b);
           IterableNodeHashTable.field_a.field_O = 1;
           int var2_int = -113 % ((param1 - 32) / 50);
-          LevelTile.field_q = new UiPanel(0L, MidiPcmStream.field_t, kc.field_c);
+          LevelTile.field_q = new UiPanel(0L, MidiPcmStream.field_t, LevelCompletionAndScoreResources.field_c);
           DefaultTextWidgetRenderer.field_f = new UiPanel(0L, MouseInputHandler.field_a, BlastDebrisBatch.field_i);
           PlayerAvatarRenderer.field_k = new UiPanel(0L, ja.field_e);
-          wi.field_g.b(IterableNodeHashTable.field_a, 118);
-          wi.field_g.b(LevelTile.field_q, 127);
-          wi.field_g.b(DefaultTextWidgetRenderer.field_f, 127);
-          wi.field_g.b(h.field_D, 118);
-          wi.field_g.b(PlayerAvatarRenderer.field_k, 118);
+          EmailAndPasswordLoginRequest.field_g.b(IterableNodeHashTable.field_a, 118);
+          EmailAndPasswordLoginRequest.field_g.b(LevelTile.field_q, 127);
+          EmailAndPasswordLoginRequest.field_g.b(DefaultTextWidgetRenderer.field_f, 127);
+          EmailAndPasswordLoginRequest.field_g.b(h.field_D, 118);
+          EmailAndPasswordLoginRequest.field_g.b(PlayerAvatarRenderer.field_k, 118);
           h.field_D.field_Lb.field_Lb.a(AccountRequestState.field_b, -34);
           h.field_D.field_Lb.field_Lb.field_ab = 1;
           var3 = h.field_D.field_Lb.field_Lb;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tp extends UiPanel {
+final class SocialListPlayerRow extends UiPanel {
     UiPanel field_Kb;
     String field_Hb;
     String field_Lb;
@@ -20,7 +20,7 @@ final class tp extends UiPanel {
         field_Nb = null;
     }
 
-    tp() {
+    SocialListPlayerRow() {
         super(0L, (UiPanel) null);
     }
 

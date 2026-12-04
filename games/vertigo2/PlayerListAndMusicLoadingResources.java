@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tm {
+final class PlayerListAndMusicLoadingResources {
     static IntrusiveDeque field_a;
     static String field_c;
     static UiPanel field_b;

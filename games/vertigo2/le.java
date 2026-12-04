@@ -43,7 +43,7 @@ final class le {
         be var4 = null;
         int var4_int = 0;
         int var5 = 0;
-        ub var5_ref_ub = null;
+        LevelScoreSubmission var5_ref_ub = null;
         int[] var6 = null;
         int var8 = 0;
         BitPacketBuffer var9 = null;
@@ -78,16 +78,16 @@ final class le {
             return;
           }
           if (var2 != 1) {
-            HuffmanCodec.a((Throwable) null, "LR1: " + or.a(119), 0);
+            HuffmanCodec.reportClientError((Throwable) null, "LR1: " + or.a(119), 0);
             rm.b((byte) -30);
             return;
           }
           var4_int = var9.readSignedSmart(-3084);
-          var5_ref_ub = (ub) (LoginPanel.field_Q.beginBackward((byte) 100));
+          var5_ref_ub = (LevelScoreSubmission) (LoginPanel.field_Q.beginBackward((byte) 100));
           while (var5_ref_ub != null) {
             if (var5_ref_ub.field_u != var3 ||
               var4_int != var5_ref_ub.field_q) {
-              var5_ref_ub = (ub) (LoginPanel.field_Q.nextBackward(82));
+              var5_ref_ub = (LevelScoreSubmission) (LoginPanel.field_Q.nextBackward(82));
               continue;
             }
             break;

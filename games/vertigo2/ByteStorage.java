@@ -177,7 +177,7 @@ abstract class ByteStorage {
                 }
                 else {
                   rm.b((byte) -11);
-                  gn.field_d = false;
+                  LobbyAndLoginResources.field_d = false;
                   stackIn_31_0 = var6_intLifetime1;
                   return stackIn_31_0;
                 }
@@ -228,27 +228,27 @@ abstract class ByteStorage {
               rc.field_b = SoundCache.field_f.readUnsignedByte(-11);
               ProxyAuthenticationRequiredException.field_d = bm.field_I;
               if (qn.field_y.a((byte) -83) == lb.field_e) {
-                IntrusiveNode.field_j.rememberLoginMethod(LoginPanel.e((byte) -93), (byte) -121);
+                IntrusiveNode.field_j.rememberLoginMethod(LoginPanel.getActiveApplet((byte) -93), (byte) -121);
               } else {
                 if (qn.field_y.a((byte) -83) == MatchingFieldValidator.field_n) {
-                  la.field_i.rememberLoginMethod(LoginPanel.e((byte) 116), (byte) -99);
+                  la.field_i.rememberLoginMethod(LoginPanel.getActiveApplet((byte) 116), (byte) -99);
                 }
               }
-              gn.field_d = false;
+              LobbyAndLoginResources.field_d = false;
               if (var6 != null) {
-                be.writeAppletSettingsCookie(var6, -1, LoginPanel.e((byte) -67));
+                be.writeAppletSettingsCookie(var6, -1, LoginPanel.getActiveApplet((byte) -67));
               }
               if (q.field_y <= 0 &&
                 !BirthDateValidator.field_m) {
                 try {
-                  JavaScriptBridge.callWithoutArguments(LoginPanel.e((byte) 127), false, "unzap");
+                  JavaScriptBridge.callWithoutArguments(LoginPanel.getActiveApplet((byte) 127), false, "unzap");
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments((byte) -63, "zap", LoginPanel.e((byte) -117), new Object[]{eq.decodeBase37DisplayName(0, tn.field_p)});
+                  JavaScriptBridge.callWithArguments((byte) -63, "zap", LoginPanel.getActiveApplet((byte) -117), new Object[]{eq.decodeBase37DisplayName(0, tn.field_p)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
@@ -273,8 +273,8 @@ abstract class ByteStorage {
               dl.b((byte) 103)) {
               rm.b((byte) 119);
               if (7 == lc.field_f &&
-                !gn.field_d) {
-                gn.field_d = true;
+                !LobbyAndLoginResources.field_d) {
+                LobbyAndLoginResources.field_d = true;
                 stackIn_95_0 = -1;
                 return stackIn_95_0;
               }
@@ -282,25 +282,25 @@ abstract class ByteStorage {
                 lc.field_f = 3;
               }
               nk.field_Kb = SoundCache.field_f.readString(128);
-              gn.field_d = false;
+              LobbyAndLoginResources.field_d = false;
               stackIn_93_0 = lc.field_f;
               return stackIn_93_0;
             }
             if (lo.field_k == null) {
-              if (gn.field_d) {
-                if (30000L < DraggableWidgetContainer.b(false)) {
+              if (LobbyAndLoginResources.field_d) {
+                if (30000L < DraggableWidgetContainer.getElapsedConnectionMillis(false)) {
                   nk.field_Kb = tf.field_m;
                 } else {
                   nk.field_Kb = ba.field_c;
                 }
-                gn.field_d = false;
+                LobbyAndLoginResources.field_d = false;
                 stackIn_104_0 = 3;
                 return stackIn_104_0;
               }
               var6_intLifetime2 = DisplayMode.field_d;
               DisplayMode.field_d = DisplayNameSelectionPanel.field_P;
               DisplayNameSelectionPanel.field_P = var6_intLifetime2;
-              gn.field_d = true;
+              LobbyAndLoginResources.field_d = true;
             }
             stackIn_106_0 = -1;
             return stackIn_106_0;

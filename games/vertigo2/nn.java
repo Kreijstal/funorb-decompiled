@@ -31,8 +31,8 @@ final class nn extends IntrusiveNode {
         var14 = Vertigo2.field_L ? 1 : 0;
         try {
           var6_int = param3 + (2 + (485 + (param1 + 8))) + 8;
-          ad.field_f.a(89, var6_int - 6, -6 + td.field_c.field_db, 3, 3);
-          var7 = -5 + ad.field_f.field_db;
+          MultiplayerStatusMessages.field_f.a(89, var6_int - 6, -6 + td.field_c.field_db, 3, 3);
+          var7 = -5 + MultiplayerStatusMessages.field_f.field_db;
           bp.field_C.a(94, 485 + param1 + (2 + param3), param2, var7 - param2, 5);
           dj.field_d.a(115, -param1 + bp.field_C.field_Fb - ui.field_b.field_Fb, param2, 0, param1);
           var7 = var7 - (2 + param2);

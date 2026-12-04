@@ -75,7 +75,7 @@ final class tn {
         if (param2 != 55) {
           field_p = -63L;
         }
-        vm.field_c = param1;
+        CanvasInputAndViewportState.field_c = param1;
         s.field_u = param0;
     }
 
@@ -257,7 +257,7 @@ final class tn {
     }
 
     tn(boolean param0) {
-        this.field_k = ad.field_a;
+        this.field_k = MultiplayerStatusMessages.field_a;
         this.field_l = ResizableModalDialog.field_U;
         this.field_q = tj.field_b;
         if (param0) {
@@ -270,9 +270,9 @@ final class tn {
         this.field_m = qf.field_a;
         this.field_b = FrameTimer.field_a;
         this.field_n = cb.field_Ib;
-        this.field_a = fd.field_p;
+        this.field_a = PixelCacheSlot.field_p;
         this.field_d = tj.field_a;
-        this.field_o = ck.field_J;
+        this.field_o = ToggleButton.field_J;
     }
 
     tn(int param0, String param1, int param2, String param3, String param4) {

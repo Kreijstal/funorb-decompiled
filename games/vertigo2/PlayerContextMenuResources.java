@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class as {
+final class PlayerContextMenuResources {
     static BufferedRandomAccessFile field_d;
     static String field_f;
     static String field_c;
@@ -21,7 +21,7 @@ final class as {
         field_a = null;
     }
 
-    final static Boolean b(int param0) {
+    final static Boolean takePendingAccountCheckResult(int param0) {
         if (param0 != -599) {
           return (Boolean) null;
         }

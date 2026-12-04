@@ -35,7 +35,7 @@ final class ej {
     final void rememberLoginMethod(java.applet.Applet param0, byte param1) {
         try {
           int var3_int = 121 / ((-13 - param1) / 47);
-          MusicPatchEnvelope.a(-11, 31536000L, param0, this.field_a, "jagex-last-login-method");
+          MusicPatchEnvelope.writeAppletCookie(-11, 31536000L, param0, this.field_a, "jagex-last-login-method");
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ej.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

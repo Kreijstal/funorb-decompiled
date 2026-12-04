@@ -144,7 +144,7 @@ final class lm extends TextureOperator {
         if (hm.field_F > 200) {
           var5 = (250 - hm.field_F << 8) / 50;
         }
-        TextLineMetrics.a(n.field_a, (byte) -94);
+        TextLineMetrics.bindSpriteAsRasterTarget(SpectatorOverlayResources.field_a, (byte) -94);
         TriangleRasterizer.useRasterClip();
         SoftwareRasterizer.clearRaster();
         bq.h(-125);
@@ -153,7 +153,7 @@ final class lm extends TextureOperator {
         }
         ln.d(-28558);
         if (150 > hm.field_F) {
-          n.field_a.drawHalfSize(var3, var4);
+          SpectatorOverlayResources.field_a.drawHalfSize(var3, var4);
         } else {
           qn.field_r.drawWithOpacity(15 + var3, var4 + 10, var5);
         }

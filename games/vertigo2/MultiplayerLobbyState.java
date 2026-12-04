@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class no {
+final class MultiplayerLobbyState {
     static int field_c;
     static int field_e;
     static int field_d;

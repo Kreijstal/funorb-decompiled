@@ -11,7 +11,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         super(0, 0, 476, 225, (WidgetListener) null);
         this.field_F = new InteractiveWidget(TextHotspotBounds.field_r, (WidgetEventListener) null);
         this.field_E = new InteractiveWidget(tc.field_a, (WidgetEventListener) null);
-        this.field_H = new InteractiveWidget(fd.field_o, (WidgetEventListener) null);
+        this.field_H = new InteractiveWidget(PixelCacheSlot.field_o, (WidgetEventListener) null);
         vo var1 = new vo();
         this.field_F.listener = (WidgetListener) ((Object) var1);
         this.field_E.listener = (WidgetListener) ((Object) var1);
@@ -82,7 +82,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         try {
           if (this.field_E != param1) {
             if (param1 == this.field_F) {
-              ArchiveIndex.b((byte) -104);
+              ArchiveIndex.showRegistrationPanel((byte) -104);
             } else {
               if (param1 == this.field_H) {
                 AlphaWidgetContainer.i(0);

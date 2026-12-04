@@ -12,7 +12,7 @@ final class he extends DualLinkNode {
     private TextureOperator field_A;
     static int[] field_u;
 
-    final int[] a(Archive param0, double param1, boolean param2, boolean param3, int param4, int param5, int param6, ka param7) {
+    final int[] a(Archive param0, double param1, boolean param2, boolean param3, int param4, int param5, int param6, TextureSource param7) {
         int var10_int = 0;
         int var19 = 0;
         int[] stackIn_43_0 = null;
@@ -168,7 +168,7 @@ final class he extends DualLinkNode {
         return 0 != (param1 & 2) ? true : false;
     }
 
-    final static void a(int param0, ub param1, int param2) {
+    final static void a(int param0, LevelScoreSubmission param1, int param2) {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {
@@ -193,7 +193,7 @@ final class he extends DualLinkNode {
         }
     }
 
-    final boolean a(Archive param0, ka param1, int param2) {
+    final boolean a(Archive param0, TextureSource param1, int param2) {
         int var4_int = 0;
         int var5 = 0;
         RuntimeException stackIn_26_0 = null;

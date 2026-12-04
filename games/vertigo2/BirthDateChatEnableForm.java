@@ -80,7 +80,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         RuntimeException var3 = null;
         IntrusiveDeque var4 = null;
         Object var5 = null;
-        tp var6 = null;
+        SocialListPlayerRow var6 = null;
         int var7 = 0;
         int var8 = 0;
         int var9 = 0;
@@ -114,7 +114,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           RadialSelectorWidget.field_O.field_Lb.field_Lb.field_S = null;
           RadialSelectorWidget.field_O.field_lb = true;
           var5 = null;
-          var6 = (tp) (var4.beginBackward((byte) 100));
+          var6 = (SocialListPlayerRow) (var4.beginBackward((byte) 100));
           while (var6 != null) {
             var7 = 0;
             if (var6.field_M == null) {
@@ -173,11 +173,11 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
               var16.field_n.a(var13_ref_String, 7, 0);
               var17 = un.field_Lb;
               var13 = ModalDialogHost.field_N;
-              var14 = no.field_e;
+              var14 = MultiplayerLobbyState.field_e;
               var17.field_n.c(0, var14, -1220, var13, 0);
             }
             var5 = var6;
-            var6 = (tp) (var4.nextBackward(75));
+            var6 = (SocialListPlayerRow) (var4.nextBackward(75));
           }
           if (RadialSelectorWidget.field_O.field_Hb.field_tb != 0) {
             rc.field_d = new un(RadialSelectorWidget.field_O.field_Hb.field_ob, RadialSelectorWidget.field_O.field_Hb.field_C, RadialSelectorWidget.field_O.field_Hb.field_Fb, RadialSelectorWidget.field_O.field_Hb.field_db, DualLinkNode.field_r, vf.field_B, AccountRequestState.field_b, AccountRequestState.field_b);

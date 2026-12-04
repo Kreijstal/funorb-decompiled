@@ -351,12 +351,12 @@ final class ie extends UiPanel {
         var19Lifetime3.field_wb = 0;
     }
 
-    final static qj q(int param0) {
+    final static AccountFormValue q(int param0) {
         if (param0 == 20) {
-          return new qj(eb.a(-1), ln.c(132199140));
+          return new AccountFormValue(eb.a(-1), ln.c(132199140));
         }
         ie.clearStaticReferences(-87);
-        return new qj(eb.a(-1), ln.c(132199140));
+        return new AccountFormValue(eb.a(-1), ln.c(132199140));
     }
 
     final static void b(int param0, boolean param1) {
@@ -365,7 +365,7 @@ final class ie extends UiPanel {
         }
         e.a(param1, (byte) -128);
         if (null != NumericDateInputWidget.field_S) {
-          WidgetWrapper.a(NumericDateInputWidget.field_S, false);
+          WidgetWrapper.drawPointerTooltip(NumericDateInputWidget.field_S, false);
         }
     }
 

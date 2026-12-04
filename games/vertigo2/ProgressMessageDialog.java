@@ -258,7 +258,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
 
     final void closeDialog(byte param0) {
         if (param0 < 55) {
-          ProgressMessageDialog.g((byte) 127);
+          ProgressMessageDialog.openInitialLoginProgress((byte) 127);
         }
         if (!this.field_I) {
           return;
@@ -290,7 +290,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         try {
           var6_int = 0 % ((param2 + 63) / 51);
           if (!this.field_kb) {
-            gg.a("tochangedisplayname.ws", true, LoginPanel.e((byte) 77));
+            gg.a("tochangedisplayname.ws", true, LoginPanel.getActiveApplet((byte) 77));
           } else {
             DialogMessagePane.b(-14, 3);
             this.closeDialog((byte) 93);
@@ -355,7 +355,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             }
           } else {
             var6.addActionButton(jb.field_A, 11, -66);
-            var6.addActionButton(jd.field_b, 17, -60);
+            var6.addActionButton(RegistrationAndRespawnUi.field_b, 17, -60);
           }
           if (3 != param0) {
             if (param0 != 4) {
@@ -388,7 +388,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static void g(byte param0) {
+    final static void openInitialLoginProgress(byte param0) {
         km.a(DateInputWidget.field_H, true, true, AccountRegistrationPanel.field_S);
         int var1 = 68 % ((-79 - param0) / 44);
         bf.field_a = true;

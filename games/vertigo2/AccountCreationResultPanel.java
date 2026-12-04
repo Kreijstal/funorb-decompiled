@@ -84,7 +84,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         field_rb = null;
     }
 
-    final static boolean q(int param0) {
+    final static boolean isGameConnectionInActiveState(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 <= 59) {
           field_rb = (String) null;
@@ -96,7 +96,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     final void showAccountCreationConnectionFailure(int param0) {
         this.showAccountCreationResult(fn.createAccountErrorResult(248, true, DateInputWidget.field_J), true, -120);
         if (param0 != 16614) {
-          AccountCreationResultPanel.q(56);
+          AccountCreationResultPanel.isGameConnectionInActiveState(56);
         }
     }
 
@@ -156,7 +156,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(ap.field_f, -1, -61);
               } else {
                 var5.addActionButton(jb.field_A, 11, -123);
-                var5.addActionButton(jd.field_b, 17, -50);
+                var5.addActionButton(RegistrationAndRespawnUi.field_b, 17, -50);
               }
             } else {
               var5.addListenerButton(vi.field_x, (WidgetEventListener) (this), -116);
@@ -208,7 +208,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return;
         }
         try {
-          ProgressMessageDialog.g((byte) -127);
+          ProgressMessageDialog.openInitialLoginProgress((byte) -127);
           this.closeDialog((byte) 57);
           int var6_int = 112 % ((-63 - param2) / 51);
         } catch (RuntimeException runtimeException) {

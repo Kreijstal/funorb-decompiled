@@ -43,7 +43,7 @@ final class mp {
         if (param2 != 19297) {
           mp.a(-127, -8);
         }
-        int var3 = null != sj.field_d ? 1 : 0;
+        int var3 = null != MultiplayerRejectionOverlayState.field_d ? 1 : 0;
         if (DebouncedFieldValidator.field_f == 9) {
           if (!RasterBuffer.a(1, DelegatingCanvas.field_a, uo.field_d, jo.field_b, ProgressMessageDialog.field_lb)) {
             if (DebouncedFieldValidator.field_f == 10) {

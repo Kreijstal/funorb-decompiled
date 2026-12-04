@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ah extends mo {
+class ah extends LobbyAndChatMessages {
     static String field_j;
     static int field_l;
     static String field_k;
@@ -58,7 +58,7 @@ class ah extends mo {
                 this.var4 = 0;
             }
             void loadAchievementsGameOptionsAndTutorialTips() throws java.lang.RuntimeException {
-                po.field_e = param1;
+                PauseMenuResources.field_e = param1;
                 var2 = en.a((byte) -21, "text_game_name");
                 if (var2 != null) {
                   in.a(0, var2);
@@ -1200,7 +1200,7 @@ class ah extends mo {
                 }
                 var2 = en.a((byte) -97, "PENALTY");
                 if (var2 != null) {
-                  jd.field_c = in.a(0, var2);
+                  RegistrationAndRespawnUi.field_c = in.a(0, var2);
                 }
                 var2 = en.a((byte) -85, "GAMECOMPLETE");
                 if (var2 != null) {
@@ -1236,7 +1236,7 @@ class ah extends mo {
                 }
                 var2 = en.a((byte) -59, "YOULOST");
                 if (null != var2) {
-                  ad.field_b = in.a(0, var2);
+                  MultiplayerStatusMessages.field_b = in.a(0, var2);
                 }
                 var2 = en.a((byte) -91, "YOUDREW");
                 if (var2 != null) {
@@ -1260,7 +1260,7 @@ class ah extends mo {
                 }
                 var2 = en.a((byte) -22, "YOUDREWDEATHMATCH");
                 if (var2 != null) {
-                  ri.field_z = in.a(0, var2);
+                  MatchResultsRequest.field_z = in.a(0, var2);
                 }
                 var2 = en.a((byte) -21, "SCORESXTOY_DEATHMATCH");
                 if (null != var2) {
@@ -1432,7 +1432,7 @@ class ah extends mo {
                 }
                 var2 = en.a((byte) -104, "TIMEATTACK_TOTALTIME");
                 if (var2 != null) {
-                  mo.field_f = in.a(0, var2);
+                  LobbyAndChatMessages.field_f = in.a(0, var2);
                 }
                 var2 = en.a((byte) -78, "TIMEATTACK_UNLOCKLEVEL_MESSAGE");
                 if (var2 != null) {
@@ -1523,7 +1523,7 @@ class ah extends mo {
                   RegistrationAgreementPane.field_F[1] = in.a(0, var2);
                 }
                 var2 = en.a((byte) -83, "keycode_debughelp");
-                po.field_e = null;
+                PauseMenuResources.field_e = null;
                 if (null != var2) {
                   NetworkArchiveRequest.field_C = 255 & var2[0];
                 }

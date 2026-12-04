@@ -184,10 +184,10 @@ final class LevelCamera {
             if (param1 < 113) {
               field_r = false;
             }
-            if (null != as.field_d) {
+            if (null != PlayerContextMenuResources.field_d) {
               try {
-                as.field_d.seek(-23669, 0L);
-                as.field_d.readFully(0, var6);
+                PlayerContextMenuResources.field_d.seek(-23669, 0L);
+                PlayerContextMenuResources.field_d.readFully(0, var6);
                 for (var3_int = 0; var3_int < 24; var3_int++) {
                   if (var6[var3_int] == 0) {
                     continue;

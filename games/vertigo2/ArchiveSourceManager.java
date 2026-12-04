@@ -108,7 +108,7 @@ final class ArchiveSourceManager {
           return;
         }
         try {
-          SecondaryNodeHashTable.a(31820, false, gn.field_a);
+          SecondaryNodeHashTable.showLoginProgressDialog(31820, false, LobbyAndLoginResources.field_a);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "kr.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -117,8 +117,8 @@ final class ArchiveSourceManager {
     final static IndexedSprite[] a(byte param0) {
         int var2 = 0;
         int var3 = Vertigo2.field_L ? 1 : 0;
-        IndexedSprite[] var1 = new IndexedSprite[eo.field_m];
-        for (var2 = 0; eo.field_m > var2; var2++) {
+        IndexedSprite[] var1 = new IndexedSprite[RetryAndFullscreenState.field_m];
+        for (var2 = 0; RetryAndFullscreenState.field_m > var2; var2++) {
           var1[var2] = new IndexedSprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[var2], pc.field_a[var2], mh.field_c[var2], vi.field_w[var2], se.field_y[var2], in.field_c);
         }
         la.a((byte) 17);

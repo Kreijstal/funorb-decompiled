@@ -50,14 +50,14 @@ final class nd extends c {
           if (param0.field_s == 0 &&
             !ja.a(param1 ^ -32193) &&
             gd.field_j == null &&
-            sj.field_d == null) {
+            MultiplayerRejectionOverlayState.field_d == null) {
             if (!hj.field_b) {
               var5 = un.field_Lb;
-              var6 = ck.field_K;
+              var6 = ToggleButton.field_K;
               var5.field_n.a(var6, 14, param1 ^ 32192);
             }
             var7 = un.field_Lb;
-            var8 = ri.field_x;
+            var8 = MatchResultsRequest.field_x;
             var7.field_n.a(var8, 20, 0);
           }
           if (param0.field_s == 1 &&
@@ -83,7 +83,7 @@ final class nd extends c {
           un.field_Lb.a(true, param0);
           var13 = un.field_Lb;
           var3 = ModalDialogHost.field_N;
-          var4 = no.field_e;
+          var4 = MultiplayerLobbyState.field_e;
           var13.field_n.c(0, var4, -1220, var3, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

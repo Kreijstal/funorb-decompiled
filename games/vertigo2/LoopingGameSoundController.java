@@ -1,15 +1,15 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fr {
+final class LoopingGameSoundController {
     static sm field_a;
 
-    final static void a(int param0, int param1) {
+    final static void startLoopingSampleIfInactive(int param0, int param1) {
         if (!rr.field_z[param0]) {
-          ResizableModalDialog.a(rr.field_B[param0], -84);
+          ResizableModalDialog.addSampleToSoundMixer(rr.field_B[param0], -84);
           rr.field_z[param0] = true;
           if (param1 < 58) {
-            fr.a(116, -22);
+            LoopingGameSoundController.startLoopingSampleIfInactive(116, -22);
             return;
           }
           return;
@@ -17,7 +17,7 @@ final class fr {
         if (param1 >= 58) {
           return;
         }
-        fr.a(116, -22);
+        LoopingGameSoundController.startLoopingSampleIfInactive(116, -22);
     }
 
     public static void clearStaticReferences(boolean param0) {

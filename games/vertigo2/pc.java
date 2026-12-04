@@ -73,20 +73,20 @@ final class pc {
           if (param0 < 50) {
             var2 = (Object) null;
             pc.extractBytes((byte) 93, true, (Object) null);
-            n.field_b.replaceContent(false, MatchSession.field_m);
+            SpectatorOverlayResources.field_b.replaceContent(false, MatchSession.field_m);
             return;
           }
-          n.field_b.replaceContent(false, MatchSession.field_m);
+          SpectatorOverlayResources.field_b.replaceContent(false, MatchSession.field_m);
           return;
         }
         MatchSession.field_m = new DisplayNameSelectionPanel();
         if (param0 >= 50) {
-          n.field_b.replaceContent(false, MatchSession.field_m);
+          SpectatorOverlayResources.field_b.replaceContent(false, MatchSession.field_m);
           return;
         }
         var2Lifetime1 = (Object) null;
         pc.extractBytes((byte) 93, true, (Object) null);
-        n.field_b.replaceContent(false, MatchSession.field_m);
+        SpectatorOverlayResources.field_b.replaceContent(false, MatchSession.field_m);
     }
 
     final static void clearStaticReferences(byte param0) {

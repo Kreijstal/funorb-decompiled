@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vm {
+final class CanvasInputAndViewportState {
     static int field_b;
     static int field_c;
     static int[] field_a;
@@ -10,7 +10,7 @@ final class vm {
         try {
           param0.setFocusTraversalKeysEnabled(false);
           if (param1 != 11631) {
-            vm.resetStaticState(-6);
+            CanvasInputAndViewportState.resetStaticState(-6);
           }
           param0.addKeyListener(kb.field_a);
           param0.addFocusListener(kb.field_a);

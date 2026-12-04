@@ -199,7 +199,7 @@ final class PlayerState {
           this.field_J != 7) {
           var19 = DefaultTextWidgetRenderer.field_s;
           if (6 == this.field_J) {
-            var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_t / 50)}, jd.field_c, -18);
+            var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_t / 50)}, RegistrationAndRespawnUi.field_c, -18);
             var19.a(var8_ref_String, 16777215, -1, 320, 240, 2);
             return;
           }
@@ -260,7 +260,7 @@ final class PlayerState {
             var13_ref_String = Integer.toString(param5);
             var11 = Vertigo2.substituteIndexedPlaceholders(new String[]{var18, var13_ref_String}, kb.field_f, 3);
             if (this.field_R) {
-              wi.field_j[30][0].drawPerspective(0, 2047 - Math.abs((2 * this.field_D & 511) - 255), 0, 0, -270, -75, 500, 0L);
+              EmailAndPasswordLoginRequest.field_j[30][0].drawPerspective(0, 2047 - Math.abs((2 * this.field_D & 511) - 255), 0, 0, -270, -75, 500, 0L);
             }
           }
           if (param1 != param0) {
@@ -269,7 +269,7 @@ final class PlayerState {
             DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 109, -1, -var12 + 620, var11, -2 + DefaultTextWidgetRenderer.field_s.field_k + 16);
           }
           if (0 < this.field_H) {
-            var21 = Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.a(-126, true, false, this.field_H)}, mc.field_f, -114);
+            var21 = Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-126, true, false, this.field_H)}, mc.field_f, -114);
             var13Lifetime1 = DefaultTextWidgetRenderer.field_s.a(1, var21);
             FullscreenFocusCanvas.a(false, -var13Lifetime1 + 620, var13Lifetime1, 10);
             DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 61, -1, -var13Lifetime1 + 620, var21, DefaultTextWidgetRenderer.field_s.field_k + 16 - 2);
@@ -587,7 +587,7 @@ final class PlayerState {
                           if (0 == this.field_Y &&
                             !this.field_i &&
                             param3) {
-                            DraggableWidgetContainer.a(param5 - 18112, 500, 26, 0);
+                            DraggableWidgetContainer.playIndexedGameSample(param5 - 18112, 500, 26, 0);
                           }
                           if (param4 == 2) {
                             return 1;
@@ -633,7 +633,7 @@ final class PlayerState {
                       if (this.field_Y == 0 &&
                         !this.field_i &&
                         param3) {
-                        DraggableWidgetContainer.a(1, 500, 26, 0);
+                        DraggableWidgetContainer.playIndexedGameSample(1, 500, 26, 0);
                       }
                       if (param4 == 1) {
                         return 2;
@@ -726,7 +726,7 @@ final class PlayerState {
           PlayerState.appendPlayerMatchStats(36, -58, true, -105, -9, -63);
         }
         IntrusiveNode.field_g[BlastEffectRenderer.field_i] = param4;
-        ub.field_p[BlastEffectRenderer.field_i] = param1;
+        LevelScoreSubmission.field_p[BlastEffectRenderer.field_i] = param1;
         jf.field_N[BlastEffectRenderer.field_i] = param5;
         int var6 = param5 + param1 + param4;
         int var7 = var6 != 0 ? 1000 * param4 / var6 : 0;

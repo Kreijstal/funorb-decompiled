@@ -4,7 +4,7 @@
 final class SoundCache {
     static int field_d;
     private IntrusiveNodeHashTable field_e;
-    static sq field_g;
+    static LobbyRosterAndAchievementLabels field_g;
     static BitPacketBuffer field_f;
     private Archive field_h;
     private Archive field_b;
@@ -26,12 +26,12 @@ final class SoundCache {
         if (param1 == 1342181375) {
           return qn.field_t[var4];
         }
-        field_g = (sq) null;
+        field_g = (LobbyRosterAndAchievementLabels) null;
         return qn.field_t[var4];
     }
 
     final static void a(int param0) {
-        if (sq.field_c) {
+        if (LobbyRosterAndAchievementLabels.field_c) {
           LabeledWidgetContainer.field_O = true;
           BufferedSocket.a((byte) 52, true);
           int var1 = 39 % ((param0 - 88) / 32);
@@ -50,7 +50,7 @@ final class SoundCache {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -31980) {
-            field_g = (sq) null;
+            field_g = (LobbyRosterAndAchievementLabels) null;
           }
           stackIn_5_0 = (param0.readBits((byte) -109, 1) == 1);
           return stackIn_5_0;
@@ -147,7 +147,7 @@ final class SoundCache {
     public static void clearStaticReferences(byte param0) {
         field_f = null;
         if (param0 != 76) {
-          field_g = (sq) null;
+          field_g = (LobbyRosterAndAchievementLabels) null;
           field_g = null;
           return;
         }
@@ -366,6 +366,6 @@ final class SoundCache {
     }
 
     static {
-        field_g = new sq();
+        field_g = new LobbyRosterAndAchievementLabels();
     }
 }

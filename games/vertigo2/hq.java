@@ -51,7 +51,7 @@ final class hq extends IntrusiveNode {
     final static void b(int param0, int param1) {
         int var4 = 0;
         int var2 = (DraggableWidgetContainer.field_G - 640) / 2;
-        int var3 = ld.field_b * ld.field_b;
+        int var3 = GameOptionUnlockResources.field_b * GameOptionUnlockResources.field_b;
         int var4Lifetime1;
         if (param1 < -126) {
           var4 = var3 - param0 * param0;

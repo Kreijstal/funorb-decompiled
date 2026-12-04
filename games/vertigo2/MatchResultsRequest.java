@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ri extends IntrusiveNode {
+final class MatchResultsRequest extends IntrusiveNode {
     int field_p;
     String[][] field_t;
     int field_s;
@@ -43,7 +43,7 @@ final class ri extends IntrusiveNode {
         field_z = (String) null;
     }
 
-    ri() {
+    MatchResultsRequest() {
     }
 
     static {

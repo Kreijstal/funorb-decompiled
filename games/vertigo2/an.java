@@ -198,7 +198,7 @@ final class an {
         var12 = Vertigo2.field_L ? 1 : 0;
         try {
           hq.b(NumericDateInputWidget.field_P, -128);
-          if (sj.field_d != null) {
+          if (MultiplayerRejectionOverlayState.field_d != null) {
             fo.field_f.field_db = 0;
             var15 = fo.field_f;
             var17 = var15;
@@ -275,7 +275,7 @@ final class an {
                   mn.field_t[var13] = false;
                   var13++;
                 }
-                uq.a(sj.field_d, ol.field_A, 20473, 0, -1, -1, -1, true);
+                uq.a(MultiplayerRejectionOverlayState.field_d, ol.field_A, 20473, 0, -1, -1, -1, true);
                 if (!(fn.field_z < 2) &&
                   UiPanel.field_eb[12]) {
                   gd.field_r = true;
@@ -313,7 +313,7 @@ final class an {
               if (var8 == 0) {
                 stackIn_25_0 = ValidationStatusIcon.field_J;
               } else {
-                stackIn_25_0 = mo.field_g;
+                stackIn_25_0 = LobbyAndChatMessages.field_g;
               }
               var16 = stackIn_25_0;
               var9 = var16;
@@ -349,7 +349,7 @@ final class an {
           stackIn_84_2 = (param2) && (!param0) && (BufferedRandomAccessFile.field_g);
           ((UiPanel) (Object) stackIn_83_0).a(stackIn_83_1, stackIn_84_2);
           IterableNodeHashTable.field_e.field_b.k(0);
-          if (null != sj.field_d) {
+          if (null != MultiplayerRejectionOverlayState.field_d) {
             if (DisplayNameSelectionPanel.field_G.field_tb != 0) {
               hc.a(-74, param3);
             }
@@ -360,7 +360,7 @@ final class an {
                 ea.a(param3, true);
               }
             }
-            LabeledWidgetContainer.a(false, param3, true, sj.field_d);
+            LabeledWidgetContainer.a(false, param3, true, MultiplayerRejectionOverlayState.field_d);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -437,7 +437,7 @@ final class an {
     final static Sprite[] a(int param0, int param1) {
         Sprite[] var3 = new Sprite[9];
         Sprite[] var2 = var3;
-        var3[4] = PacketBuffer.a(param1, 64, false);
+        var3[4] = PacketBuffer.createSolidSquareSprite(param1, 64, false);
         if (param0 > -63) {
           field_c = true;
         }
@@ -455,7 +455,7 @@ final class an {
           if (hn.field_w == 11) {
             pc.clearStaticReferences((byte) -111);
           }
-          LabeledWidgetContainer.a(param0 + 1244, DiskArchiveRequest.field_E, InteractiveWidget.field_C, IntrusiveNode.field_h);
+          LabeledWidgetContainer.showClientLoadingProgress(param0 + 1244, DiskArchiveRequest.field_E, InteractiveWidget.field_C, IntrusiveNode.field_h);
           ByteStorage.drawRasterToCanvas(0, (byte) -99, param1, 0);
           if (param0 != -1243) {
             var3 = (String) null;
@@ -522,7 +522,7 @@ final class an {
           RegistrationAgreementPane.field_N.drawOpaque(0, 0);
         }
         if (LevelCamera.field_r) {
-          RasterBuffer.a(this.field_d, (byte) -48);
+          RasterBuffer.checkOptionArrayGuard(this.field_d, (byte) -48);
           var13 = sf.field_b;
           var2 = var13;
           var3 = sf.field_b.field_y << 4;

@@ -83,7 +83,7 @@ final class ModalDialogHost extends WidgetWrapper {
 
     final static void f(byte param0) {
         String var2 = (String) null;
-        ProxySocketConnector.a((String) null, "", (byte) 33);
+        ProxySocketConnector.replaceLoginPanel((String) null, "", (byte) 33);
         if (param0 != -1) {
           ModalDialogHost.f((byte) -45);
         }

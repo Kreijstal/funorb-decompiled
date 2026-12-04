@@ -31,7 +31,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         try {
           var6_int = -34 % ((-63 - param2) / 51);
           if (this.field_P == param1) {
-            ProgressMessageDialog.g((byte) -123);
+            ProgressMessageDialog.openInitialLoginProgress((byte) -123);
             this.field_E.closeDialog((byte) 114);
           }
           return;
@@ -56,8 +56,8 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           RegistrationAgreementPane.b((byte) -108, -114);
         }
         tc.field_b = param1;
-        if (ld.field_b != TextFieldValidator.field_i) {
-          var2 = ld.field_b * ld.field_b;
+        if (GameOptionUnlockResources.field_b != TextFieldValidator.field_i) {
+          var2 = GameOptionUnlockResources.field_b * GameOptionUnlockResources.field_b;
           var3 = var2 - TextFieldValidator.field_i * TextFieldValidator.field_i;
           param1 = param1 + (-param1 + ce.field_b) * var3 / var2;
         }

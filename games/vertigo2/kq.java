@@ -205,12 +205,12 @@ final class kq extends UiPanel {
         field_Ub = null;
     }
 
-    final static v a(boolean param0, String param1, int param2, String param3) {
+    final static LoginCredentialRequest a(boolean param0, String param1, int param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
         CharSequence var7 = null;
-        v stackIn_4_0 = null;
+        LoginCredentialRequest stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;

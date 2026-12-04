@@ -79,9 +79,9 @@ abstract class qc extends DualLinkNode {
           }
           boolean decompiledFrameRemainder0 = true;
           if (param0 != null) {
-            decompiledFrameRemainder0 = !(param0.equals(as.field_a));
+            decompiledFrameRemainder0 = !(param0.equals(PlayerContextMenuResources.field_a));
           } else {
-            decompiledFrameRemainder0 = (null == as.field_a);
+            decompiledFrameRemainder0 = (null == PlayerContextMenuResources.field_a);
           }
           if (decompiledFrameRemainder0) {
             if (!MusicPatchEnvelope.field_o) {
@@ -117,7 +117,7 @@ abstract class qc extends DualLinkNode {
             hn.field_n = ek.field_E;
             ContentTransitionDialog.field_db = or.field_c;
           }
-          as.field_a = param0;
+          PlayerContextMenuResources.field_a = param0;
           if (!MusicPatchEnvelope.field_o &&
             qf.field_b < ProxySocketConnector.field_h &&
             PlayerState.field_s) {

@@ -110,10 +110,10 @@ final class ec extends TextureOperator {
     final void a(int param0) {
         if (param0 >= -98) {
           ec.clearStaticReferences((byte) 102);
-          CachedArchiveSource.d((byte) 106);
+          CachedArchiveSource.initializeRasterTrigTables((byte) 106);
           return;
         }
-        CachedArchiveSource.d((byte) 106);
+        CachedArchiveSource.initializeRasterTrigTables((byte) 106);
     }
 
     final void a(byte param0, int param1, PacketBuffer param2) {

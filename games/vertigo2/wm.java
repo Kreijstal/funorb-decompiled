@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class wm extends mo {
+class wm extends LobbyAndChatMessages {
     static jn field_k;
     static int[] field_j;
 

@@ -91,7 +91,7 @@ final class qo extends TextureOperator {
                     this.field_z[var4_int] = (jq) ((Object) td.a(false, param2));
                   } else {
                     if (var6 == 3) {
-                      this.field_z[var4_int] = (jq) ((Object) rb.a((byte) 104, param2));
+                      this.field_z[var4_int] = (jq) ((Object) EllipsePrimitiveDecoder.decodeEllipsePrimitive((byte) 104, param2));
                     }
                   }
                 }
@@ -155,7 +155,7 @@ final class qo extends TextureOperator {
           }
           var3_int = StripedProgressWidget.field_M;
           var4 = aa.field_Vb;
-          eo.a(0, param1);
+          RetryAndFullscreenState.setSoftwareRasterTarget(0, param1);
           ec.a(CrossfadingMidiPcmStream.field_x, 0, rm.field_z, 0, (byte) -16);
           if (this.field_z != null) {
             for (var5 = 0; this.field_z.length > var5; var5++) {

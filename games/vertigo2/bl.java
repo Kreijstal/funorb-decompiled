@@ -189,7 +189,7 @@ final class bl extends l {
                 mn.field_q[var5] = MovingLevelTile.field_w[var5];
               }
               mn.field_q[var4 - 3] = "";
-              mn.field_q[var4 - 2] = eo.field_n;
+              mn.field_q[var4 - 2] = RetryAndFullscreenState.field_n;
               gd.field_s[-2 + var4] = 0;
               gi.field_n[0] = 3;
               mn.field_q[-1 + var4] = ValidationStatusIcon.field_N;
@@ -317,8 +317,8 @@ final class bl extends l {
             }
           }
           jp.field_o = ve.field_d.itemCount * (qc.field_z + MusicPatch.field_z << 1);
-          sg.field_d = -(var3_intLifetime1 >> 1) + vm.field_c;
-          c.field_e = -(var3_intLifetime1 >> 1) + var3_intLifetime1 + vm.field_c;
+          sg.field_d = -(var3_intLifetime1 >> 1) + CanvasInputAndViewportState.field_c;
+          c.field_e = -(var3_intLifetime1 >> 1) + var3_intLifetime1 + CanvasInputAndViewportState.field_c;
           for (var4Lifetime2 = 0; var4Lifetime2 < mn.field_q.length; var4Lifetime2++) {
             stackIn_115_0 = jp.field_o;
             if (0 <= gd.field_s[var4Lifetime2]) {
@@ -338,7 +338,7 @@ final class bl extends l {
               var5Lifetime3 = var5Lifetime3 + gd.field_k;
             } else {
               var7Lifetime2 = uc.a(mn.field_q[var4Lifetime3], true, false);
-              var8Lifetime1 = -(var7Lifetime2 >> 1) + vm.field_c;
+              var8Lifetime1 = -(var7Lifetime2 >> 1) + CanvasInputAndViewportState.field_c;
               var5Lifetime3 = var5Lifetime3 + MusicPatch.field_z;
               vi.field_C[var4Lifetime3] = new int[4];
               vi.field_C[var4Lifetime3][0] = -MusicPatchEnvelope.field_l + var8Lifetime1;
@@ -472,7 +472,7 @@ final class bl extends l {
             var7_ref_er__ = mn.field_o;
             if (var3 != this.field_t) {
               if (!this.field_y[var3]) {
-                var7_ref_er__ = sq.field_a;
+                var7_ref_er__ = LobbyRosterAndAchievementLabels.field_a;
               }
             } else {
               var7_ref_er__ = ln.field_b;

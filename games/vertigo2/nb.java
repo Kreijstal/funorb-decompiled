@@ -7,7 +7,7 @@ final class nb extends TextureOperator {
     static String field_E;
     private int field_C;
     static UiPanel field_D;
-    static fd field_F;
+    static PixelCacheSlot field_F;
     static ve field_B;
     static String field_y;
 
@@ -144,30 +144,30 @@ final class nb extends TextureOperator {
         MusicPatchPcmStream.field_u = var8.readUnsignedByte(-11);
         FrameTimer.field_a = var8.readLong(-31016);
         if (ln.field_c == 2) {
-          ck.field_J = var8.readUnsignedShort((byte) -11);
+          ToggleButton.field_J = var8.readUnsignedShort((byte) -11);
           qf.field_a = var8.readUnsignedMedium(0);
         } else {
-          ck.field_J = 0;
+          ToggleButton.field_J = 0;
           qf.field_a = 0;
         }
         stackIn_11_0 = (var8.readUnsignedByte(-11) != 1) ? 0 : 1;
         var4 = stackIn_11_0;
         ResizableModalDialog.field_U = var8.readString(128);
         if (var4 == 0) {
-          fd.field_p = ResizableModalDialog.field_U;
+          PixelCacheSlot.field_p = ResizableModalDialog.field_U;
         } else {
-          fd.field_p = var8.readString(128);
+          PixelCacheSlot.field_p = var8.readString(128);
         }
         if (ln.field_c == 1) {
           tj.field_b = var8.readUnsignedShort((byte) -11);
-          ad.field_a = var8.readString(128);
+          MultiplayerStatusMessages.field_a = var8.readString(128);
         } else {
           if (ln.field_c == 4) {
             tj.field_b = var8.readUnsignedShort((byte) -11);
-            ad.field_a = var8.readString(128);
+            MultiplayerStatusMessages.field_a = var8.readString(128);
           } else {
             tj.field_b = 0;
-            ad.field_a = null;
+            MultiplayerStatusMessages.field_a = null;
           }
         }
         if (!param0) {
@@ -178,7 +178,7 @@ final class nb extends TextureOperator {
           try {
             var9 = wm.field_k.a(1, var5);
             tj.field_a = var9.h(33);
-            if (fd.field_p.equals(ValidationStatusWidget.field_V)) {
+            if (PixelCacheSlot.field_p.equals(ValidationStatusWidget.field_V)) {
               stackIn_24_0 = null;
             } else {
               stackIn_24_0 = var9.field_w;
@@ -187,7 +187,7 @@ final class nb extends TextureOperator {
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var6 = (Exception) (Object) decompiledCaughtException;
-            HuffmanCodec.a((Throwable) ((Object) var6), "CC1", 0);
+            HuffmanCodec.reportClientError((Throwable) ((Object) var6), "CC1", 0);
             ModalDialogHost.field_P = null;
             tj.field_a = null;
           }
@@ -265,8 +265,8 @@ final class nb extends TextureOperator {
               var3 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{param0.field_k}, ie.field_Rb, -117) + "] ";
             }
             if (param0.field_s == 4 &&
-              v.field_a != null) {
-              var3 = "[" + v.field_a + "] ";
+              LoginCredentialRequest.field_a != null) {
+              var3 = "[" + LoginCredentialRequest.field_a + "] ";
             }
             if (param0.field_s == 3) {
               var3 = "[#" + param0.field_k + "] ";
@@ -420,7 +420,7 @@ final class nb extends TextureOperator {
     static {
         field_E = "Select mode";
         field_z = true;
-        field_F = new fd(0, 0);
+        field_F = new PixelCacheSlot(0, 0);
         field_B = new ve(15, 0, 1, 0);
     }
 }

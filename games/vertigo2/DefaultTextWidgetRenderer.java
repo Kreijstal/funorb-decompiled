@@ -22,7 +22,7 @@ class DefaultTextWidgetRenderer implements WidgetListener, TextWidgetRenderer {
     int field_k;
     BitmapFont field_l;
 
-    final static void b(int param0) {
+    final static void drawKeyboardHelpOverlay(int param0) {
         int var5 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
@@ -170,16 +170,16 @@ class DefaultTextWidgetRenderer implements WidgetListener, TextWidgetRenderer {
           if (hn.field_w < 10) {
             return false;
           }
-          if (!sq.field_c) {
-            return !AccountCreationResultPanel.q(95) ? true : false;
+          if (!LobbyRosterAndAchievementLabels.field_c) {
+            return !AccountCreationResultPanel.isGameConnectionInActiveState(95) ? true : false;
           }
           return false;
         }
         if (hn.field_w < 10) {
           return false;
         }
-        if (!sq.field_c) {
-          return !AccountCreationResultPanel.q(95) ? true : false;
+        if (!LobbyRosterAndAchievementLabels.field_c) {
+          return !AccountCreationResultPanel.isGameConnectionInActiveState(95) ? true : false;
         }
         return false;
     }

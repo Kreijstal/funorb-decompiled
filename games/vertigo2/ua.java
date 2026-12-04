@@ -85,10 +85,10 @@ final class ua {
           return;
         }
         try {
-          for (var1_int = 0; var1_int < no.field_d; var1_int++) {
-            eo.field_l[var1_int] = null;
+          for (var1_int = 0; var1_int < MultiplayerLobbyState.field_d; var1_int++) {
+            RetryAndFullscreenState.field_l[var1_int] = null;
           }
-          no.field_d = 0;
+          MultiplayerLobbyState.field_d = 0;
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ua.C(" + param0 + ')');
         }

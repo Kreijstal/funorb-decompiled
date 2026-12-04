@@ -62,13 +62,13 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     }
 
     final static java.awt.Container a(byte param0) {
-        if (eo.field_k != null) {
-          return (java.awt.Container) ((Object) eo.field_k);
+        if (RetryAndFullscreenState.field_k != null) {
+          return (java.awt.Container) ((Object) RetryAndFullscreenState.field_k);
         }
         if (param0 <= 83) {
           CrossfadingMidiPcmStream.a((byte) -30);
         }
-        return (java.awt.Container) ((Object) LoginPanel.e((byte) 116));
+        return (java.awt.Container) ((Object) LoginPanel.getActiveApplet((byte) 116));
     }
 
     public static void e(int param0) {
@@ -376,7 +376,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         try {
           var3 = "rvnadlm";
           var4 = -1L;
-          MusicPatchEnvelope.a(-11, var4, param0, var3, var2);
+          MusicPatchEnvelope.writeAppletCookie(-11, var4, param0, var3, var2);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "fk.P(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -479,9 +479,9 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               var4 = var4 + gd.field_k;
             } else {
               var6 = uc.a(mn.field_q[var3_int], true, false);
-              var7 = -(var6 >> 1) + vm.field_c;
+              var7 = -(var6 >> 1) + CanvasInputAndViewportState.field_c;
               var4 = var4 + MusicPatch.field_z;
-              if (MusicPatchNode.a(GameShell.field_z + (qc.field_z << 1), var4, param0, param2, (byte) 17, var7 - MusicPatchEnvelope.field_l, (MusicPatchEnvelope.field_l << 1) + var6)) {
+              if (MusicPatchNode.containsPointInRectangle(GameShell.field_z + (qc.field_z << 1), var4, param0, param2, (byte) 17, var7 - MusicPatchEnvelope.field_l, (MusicPatchEnvelope.field_l << 1) + var6)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }

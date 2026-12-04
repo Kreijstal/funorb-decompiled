@@ -97,7 +97,7 @@ final class be extends IntrusiveNode {
           String var5Lifetime5;
           String var5Lifetime6;
           try {
-            v.field_b = param0;
+            LoginCredentialRequest.field_b = param0;
             try {
               var6 = param2.getParameter("cookieprefix");
               var5 = var6;

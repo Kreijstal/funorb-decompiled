@@ -16,7 +16,7 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static String c(int param0) {
+    final static String getCurrentPlayerNameOrEmpty(int param0) {
         if (param0 != -15381) {
           field_g = false;
           if (ValidationStatusWidget.field_V == null) {
@@ -30,7 +30,7 @@ final class DirectByteStorage extends ByteStorage {
         return ValidationStatusWidget.field_V;
     }
 
-    final static void d(int param0) {
+    final static void closeClientServices(int param0) {
         try {
           int var1_int = 0;
           Throwable decompiledCaughtException = null;
@@ -49,9 +49,9 @@ final class DirectByteStorage extends ByteStorage {
             if (null != ap.field_a) {
               ap.field_a.shutdown(-82);
             }
-            if (null != ad.field_g) {
+            if (null != MultiplayerStatusMessages.field_g) {
               try {
-                ad.field_g.close(-22473);
+                MultiplayerStatusMessages.field_g.close(-22473);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var1 = (IOException) (Object) decompiledCaughtException;

@@ -44,7 +44,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           ln.d(-28558);
           if (SoftwareRasterizer.field_d <= param0 + this.field_I.field_y) {
-            TextLineMetrics.a(this.field_Q, (byte) -94);
+            TextLineMetrics.bindSpriteAsRasterTarget(this.field_Q, (byte) -94);
             param1.draw(-this.field_P, 0);
             param1.draw(-this.field_P + 2 * this.field_O, 0);
             this.field_E.drawMultiply(0, 0);
@@ -52,7 +52,7 @@ final class StripedProgressWidget extends UiWidget {
             this.field_Q.draw(param0, param3);
           }
           if (var5_int - this.field_I.field_y <= SoftwareRasterizer.field_i) {
-            TextLineMetrics.a(this.field_Q, (byte) -94);
+            TextLineMetrics.bindSpriteAsRasterTarget(this.field_Q, (byte) -94);
             for (var7 = this.field_P + (this.width - this.field_I.field_y); 2 * this.field_O < var7; var7 = var7 - 2 * this.field_O) {
             }
             param1.draw(-var7, 0);
@@ -84,8 +84,8 @@ final class StripedProgressWidget extends UiWidget {
         }
         wj.b(76);
         ea.b((byte) 111);
-        DirectByteStorage.d(65);
-        if (cd.b(-27440)) {
+        DirectByteStorage.closeClientServices(65);
+        if (ResignationAndConnectionState.b(-27440)) {
           uh.field_Wb.writeCipheredByte(1, param0 ^ -1733144137);
           lf.d(61, 0);
         }
@@ -128,16 +128,16 @@ final class StripedProgressWidget extends UiWidget {
           while (var3_int < MusicPatch.field_y.length) {
             var5 = ClientException.field_f[var3_int];
             if (var5 >= 0) {
-              var6 = RadialSelectorWidget.a(120, MusicPatch.field_y[var3_int], true);
+              var6 = RadialSelectorWidget.measureSelectedFontTextWidth(120, MusicPatch.field_y[var3_int], true);
               var7 = -(var6 >> 1) + ni.field_a;
               var4 = var4 + vo.field_y;
-              if (MusicPatchNode.a(ml.field_v + (eb.field_h << 1), var4, param0, param2, (byte) 45, -hc.field_a + var7, (hc.field_a << 1) + var6)) {
+              if (MusicPatchNode.containsPointInRectangle(ml.field_v + (eb.field_h << 1), var4, param0, param2, (byte) 45, -hc.field_a + var7, (hc.field_a << 1) + var6)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }
               var4 = var4 + ((eb.field_h << 1) + vo.field_y + ml.field_v);
             } else {
-              var4 = var4 + cd.field_a;
+              var4 = var4 + ResignationAndConnectionState.field_a;
             }
             var3_int++;
           }
@@ -178,7 +178,7 @@ final class StripedProgressWidget extends UiWidget {
         int var8Lifetime1;
         int var9Lifetime1;
         int var12Lifetime1;
-        TextLineMetrics.a(var14, (byte) -94);
+        TextLineMetrics.bindSpriteAsRasterTarget(var14, (byte) -94);
         int var5 = this.height >> 1;
         int var6 = 0;
         if (param2 <= 27) {
@@ -256,7 +256,7 @@ final class StripedProgressWidget extends UiWidget {
         }
         int var2 = this.height >> 1;
         Sprite var3 = new Sprite(var2, this.height);
-        TextLineMetrics.a(var3, (byte) -94);
+        TextLineMetrics.bindSpriteAsRasterTarget(var3, (byte) -94);
         for (var4 = 0; var4 < this.height; var4++) {
           for (var5 = 0; var2 > var5; var5++) {
             var6 = (double)var5 * (double)var5 / (double)(var4 * (this.height - var4));
@@ -332,12 +332,12 @@ final class StripedProgressWidget extends UiWidget {
           if (param3 != -57) {
             field_L = (String) null;
           }
-          bl.field_N = (BitmapFont) ((Object) ContentTransitionDialog.a(param1, 12, param0, "commonui", "arezzo12"));
-          qc.field_x = (BitmapFont) ((Object) ContentTransitionDialog.a(param1, param3 ^ -53, param0, "commonui", "arezzo14"));
-          sg.field_a = (BitmapFont) ((Object) ContentTransitionDialog.a(param1, param3 ^ -53, param0, "commonui", "arezzo14bold"));
+          bl.field_N = (BitmapFont) ((Object) ContentTransitionDialog.loadBitmapFontByName(param1, 12, param0, "commonui", "arezzo12"));
+          qc.field_x = (BitmapFont) ((Object) ContentTransitionDialog.loadBitmapFontByName(param1, param3 ^ -53, param0, "commonui", "arezzo14"));
+          sg.field_a = (BitmapFont) ((Object) ContentTransitionDialog.loadBitmapFontByName(param1, param3 ^ -53, param0, "commonui", "arezzo14bold"));
           var17 = new Sprite(param2.getFileByName("button.gif", "", 0), (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F));
           vl.a(0, "commonui", param1, "dropdown");
-          var5 = WidgetWrapper.a((byte) -39, "screen_options", "commonui", param1);
+          var5 = WidgetWrapper.loadIndexedSpriteGroupByName((byte) -39, "screen_options", "commonui", param1);
           ProxyAuthenticationRequiredException.field_e = new IndexedSprite[4];
           wh.field_F = new IndexedSprite[4];
           Archive.field_k = new IndexedSprite[4];

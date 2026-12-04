@@ -80,7 +80,7 @@ abstract class LevelRenderable {
           var9 = new AccountCreationResultPanel(AccountServiceResult.field_e, param6);
           var7 = var9;
           AccountServiceResult.field_e.showDialog(var9, 0);
-          if (NumericDateInputWidget.e((byte) -94)) {
+          if (NumericDateInputWidget.hasAppletStartupMarker((byte) -94)) {
             var9.showAccountCreationConnectionFailure(16614);
             return true;
           }

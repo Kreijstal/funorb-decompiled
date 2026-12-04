@@ -27,11 +27,11 @@ final class ClientException extends RuntimeException {
         }
         stackIn_9_0 = ca.field_h;
         stackIn_9_1 = param0 ^ 0;
-        stackIn_10_2 = (param3) && (!param2) && (!ce.field_c) && (null == gd.field_j) && (sj.field_d == null);
+        stackIn_10_2 = (param3) && (!param2) && (!ce.field_c) && (null == gd.field_j) && (MultiplayerRejectionOverlayState.field_d == null);
         ((UiPanel) (Object) stackIn_9_0).a(stackIn_9_1, stackIn_10_2);
         stackIn_16_0 = ud.field_A;
         stackIn_16_1 = 0;
-        stackIn_17_2 = (param3) && (!param2) && (!ce.field_c) && (gd.field_j == null) && (null == sj.field_d);
+        stackIn_17_2 = (param3) && (!param2) && (!ce.field_c) && (gd.field_j == null) && (null == MultiplayerRejectionOverlayState.field_d);
         ((UiPanel) (Object) stackIn_16_0).a(stackIn_16_1, stackIn_17_2);
         stackIn_21_0 = oc.field_v;
         stackIn_21_1 = 0;
@@ -202,7 +202,7 @@ final class ClientException extends RuntimeException {
             if (null == var13.field_M) {
               var13.field_Sb = new UiPanel(0L, IterableNodeHashTable.field_b);
               var13.b(var13.field_Sb, 125);
-              var13.field_Nb = new UiPanel(0L, tm.field_b);
+              var13.field_Nb = new UiPanel(0L, PlayerListAndMusicLoadingResources.field_b);
               if (MidiPcmStream.field_S) {
                 var13.b(var13.field_Nb, 120);
               }
@@ -210,7 +210,7 @@ final class ClientException extends RuntimeException {
               var13.field_Qb = new UiPanel(0L, AccountRequestState.field_b);
               var13.b(var13.field_Qb, 122);
               var13.i(-2147483648);
-              var13.field_Tb = new UiPanel(0L, sc.field_c);
+              var13.field_Tb = new UiPanel(0L, YawTransformConfiguration.field_c);
               var13.b(var13.field_Tb, 123);
               var13.field_Lb = new UiPanel(0L, gh.field_b);
               var13.b(var13.field_Lb, 122);
@@ -368,7 +368,7 @@ final class ClientException extends RuntimeException {
                 if (var13.field_Lb.field_tb != 0) {
                   PacketBuffer.writeLongPayloadPacket(var13.field_Pb, param4, (byte) -128);
                 } else {
-                  tj.a(ModalDialogHost.field_N, 0, param1, var13, false, 0, no.field_e);
+                  tj.a(ModalDialogHost.field_N, 0, param1, var13, false, 0, MultiplayerLobbyState.field_e);
                 }
               } else {
                 ui.a(var13.field_Pb, param4, (byte) 99);
@@ -399,10 +399,10 @@ final class ClientException extends RuntimeException {
                         var26_int = ib.a(var8 & ~var13.field_Kb, (byte) 79);
                         var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, qn.field_o, -22);
                         if (0 < var26_int &&
-                          ck.field_H != null &&
-                          ck.field_H.length >= var26_int &&
-                          null != ck.field_H[var26_int - 1]) {
-                          var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, ck.field_H[-1 + var26_int][2], 49);
+                          ToggleButton.field_H != null &&
+                          ToggleButton.field_H.length >= var26_int &&
+                          null != ToggleButton.field_H[var26_int - 1]) {
+                          var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, ToggleButton.field_H[-1 + var26_int][2], 49);
                         }
                       }
                     }
@@ -431,10 +431,10 @@ final class ClientException extends RuntimeException {
                         var26_int = ib.a(~var13.field_Kb & var8, (byte) 79);
                         var25Lifetime2 = fm.field_f;
                         if (var26_int > 0 &&
-                          null != ck.field_H &&
-                          ck.field_H.length >= var26_int &&
-                          ck.field_H[var26_int - 1] != null) {
-                          var25Lifetime2 = ck.field_H[var26_int - 1][1];
+                          null != ToggleButton.field_H &&
+                          ToggleButton.field_H.length >= var26_int &&
+                          ToggleButton.field_H[var26_int - 1] != null) {
+                          var25Lifetime2 = ToggleButton.field_H[var26_int - 1][1];
                         }
                       }
                     } else {

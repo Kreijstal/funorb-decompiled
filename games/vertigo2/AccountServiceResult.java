@@ -25,12 +25,12 @@ final class AccountServiceResult {
         field_d = null;
     }
 
-    final static void a(HuffmanCodec param0, byte param1) {
+    final static void setChatHuffmanCodec(HuffmanCodec param0, byte param1) {
         try {
           NumericDateInputWidget.field_M = param0;
           if (param1 < 97) {
             HuffmanCodec var3 = (HuffmanCodec) null;
-            AccountServiceResult.a((HuffmanCodec) null, (byte) -110);
+            AccountServiceResult.setChatHuffmanCodec((HuffmanCodec) null, (byte) -110);
           }
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ch.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

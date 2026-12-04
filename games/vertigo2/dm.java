@@ -161,7 +161,7 @@ final class dm extends UiPanel {
                     var12++;
                   }
                   if (var21 != null &&
-                    PasswordValidator.a(var21, true)) {
+                    PasswordValidator.isCurrentPlayerName(var21, true)) {
                     var8[1][var13] = ValidationStatusWidget.field_V;
                     var9[1][var13] = null;
                     var10[1][var13] = var22;
@@ -213,7 +213,7 @@ final class dm extends UiPanel {
             var6_ref_vi.unlink(param0 ^ 2);
             return;
           }
-          HuffmanCodec.a((Throwable) null, "HS1: " + or.a(param0 + 121), 0);
+          HuffmanCodec.reportClientError((Throwable) null, "HS1: " + or.a(param0 + 121), 0);
           rm.b((byte) 5);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

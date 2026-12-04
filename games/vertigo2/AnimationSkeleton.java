@@ -10,21 +10,21 @@ final class AnimationSkeleton extends IntrusiveNode {
     int field_x;
     int[] field_u;
     static String[] field_t;
-    static ub field_y;
+    static LevelScoreSubmission field_y;
     static int[] field_w;
     static String[] field_q;
     static int field_s;
 
-    final static ri requestHighScoreTable(int param0, int param1, byte param2, int param3) {
+    final static MatchResultsRequest requestHighScoreTable(int param0, int param1, byte param2, int param3) {
         int var5 = Vertigo2.field_L ? 1 : 0;
-        ri var4 = (ri) (LoginPanel.field_M.beginBackward((byte) 100));
+        MatchResultsRequest var4 = (MatchResultsRequest) (LoginPanel.field_M.beginBackward((byte) 100));
         while (var4 != null) {
           if (var4.field_w == param0) {
             return var4;
           }
-          var4 = (ri) (LoginPanel.field_M.nextBackward(96));
+          var4 = (MatchResultsRequest) (LoginPanel.field_M.nextBackward(96));
         }
-        var4 = new ri();
+        var4 = new MatchResultsRequest();
         var4.field_n = param1;
         var4.field_w = param0;
         LoginPanel.field_M.addFirst(var4, false);
@@ -66,7 +66,7 @@ final class AnimationSkeleton extends IntrusiveNode {
           var1 = eb.field_d.getAccountIdentifier(param0 ^ 5607);
         }
         if (var1.length() == 0) {
-          var1 = DirectByteStorage.c(-15381);
+          var1 = DirectByteStorage.getCurrentPlayerNameOrEmpty(-15381);
         }
         if (var1.length() == 0) {
           var1 = ByteStorage.field_a;

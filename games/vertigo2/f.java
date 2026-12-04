@@ -43,7 +43,7 @@ final class f extends TextureOperator {
             ArchiveIndex.field_d = param0;
             if (null != ArchiveSourceManager.field_g.field_k) {
               try {
-                as.field_d = new BufferedRandomAccessFile(ArchiveSourceManager.field_g.field_k, 64, 0);
+                PlayerContextMenuResources.field_d = new BufferedRandomAccessFile(ArchiveSourceManager.field_g.field_k, 64, 0);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var15 = (IOException) (Object) decompiledCaughtException;

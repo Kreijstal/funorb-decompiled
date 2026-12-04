@@ -14,7 +14,7 @@ final class pf {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = 65 / ((-27 - param0) / 52);
-          stackIn_1_0 = ResizableModalDialog.a(SamplePlaybackStream.createForPlaybackRate(param1, 100, param2), -124);
+          stackIn_1_0 = ResizableModalDialog.addSampleToSoundMixer(SamplePlaybackStream.createForPlaybackRate(param1, 100, param2), -124);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -30,13 +30,13 @@ final class pf {
         }
     }
 
-    final static tp a(boolean param0, boolean param1, int param2) {
+    final static SocialListPlayerRow a(boolean param0, boolean param1, int param2) {
         od stackIn_4_0;
         int stackIn_4_1;
         int stackIn_4_2;
         boolean stackIn_4_3;
         boolean stackIn_5_4 = false;
-        tp stackIn_12_0 = null;
+        SocialListPlayerRow stackIn_12_0 = null;
         UiPanel stackIn_37_0 = null;
         String stackIn_38_1 = null;
         UiPanel stackIn_41_0 = null;
@@ -44,13 +44,13 @@ final class pf {
         int stackIn_46_0 = 0;
         Object stackIn_101_0 = null;
         RuntimeException decompiledCaughtException = null;
-        tp stackOut_11_0;
+        SocialListPlayerRow stackOut_11_0;
         int var3_int = 0;
         RuntimeException var3 = null;
         IntrusiveDeque var4 = null;
         Object var5 = null;
         Object var6 = null;
-        tp var7 = null;
+        SocialListPlayerRow var7 = null;
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
@@ -80,11 +80,11 @@ final class pf {
           boolean decompiledFrameCompleted0 = true;
           var5 = null;
           if (ba.field_d == 2) {
-            wi.field_g.field_lb = true;
+            EmailAndPasswordLoginRequest.field_g.field_lb = true;
             IterableNodeHashTable.field_a.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{ClientException.field_d}, IntHashTable.field_a, 0);
             h.field_D.field_Lb.field_Lb.field_S = null;
             var6 = null;
-            var7 = (tp) (var4.beginBackward((byte) 100));
+            var7 = (SocialListPlayerRow) (var4.beginBackward((byte) 100));
             while (var7 != null) {
               var8 = 0;
               stackOut_11_0 = var7;
@@ -97,7 +97,7 @@ final class pf {
               if (stackIn_12_0.field_M == null) {
                 var7.field_Jb = new UiPanel(0L, IterableNodeHashTable.field_b);
                 var7.b(var7.field_Jb, 119);
-                var7.field_Kb = new UiPanel(0L, tm.field_b);
+                var7.field_Kb = new UiPanel(0L, PlayerListAndMusicLoadingResources.field_b);
                 var7.b(var7.field_Kb, 126);
                 var7.field_Ob = new UiPanel(0L, IterableNodeHashTable.field_b);
                 var7.b(var7.field_Ob, 125);
@@ -175,7 +175,7 @@ final class pf {
                     !MusicPatchNode.field_r) {
                     if (!hj.field_b) {
                       var17 = un.field_Lb;
-                      var18 = Vertigo2.substituteIndexedPlaceholders(new String[]{var16}, sc.field_b, -23);
+                      var18 = Vertigo2.substituteIndexedPlaceholders(new String[]{var16}, YawTransformConfiguration.field_b, -23);
                       var17.field_n.a(var18, 8, 0);
                     }
                     var17Lifetime1 = un.field_Lb;
@@ -190,7 +190,7 @@ final class pf {
               } else {
                 NumericDateInputWidget.field_S = var7.field_Ib;
               }
-              var7 = (tp) (var4.nextBackward(122));
+              var7 = (SocialListPlayerRow) (var4.nextBackward(122));
             }
             if (decompiledFrameCompleted0) {
               if (h.field_D.field_Hb.field_tb != 0) {
@@ -203,7 +203,7 @@ final class pf {
               }
             }
           } else {
-            wi.field_g.field_lb = false;
+            EmailAndPasswordLoginRequest.field_g.field_lb = false;
             IterableNodeHashTable.field_a.field_S = b.field_f;
             if (ba.field_d != 1) {
               h.field_D.field_Lb.field_Lb.field_S = mq.field_t;
@@ -218,7 +218,7 @@ final class pf {
           if (decompiledFrameCompleted0) {
             stackIn_101_0 = var5;
           }
-          return (tp) (stackIn_101_0);
+          return (SocialListPlayerRow) (stackIn_101_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;

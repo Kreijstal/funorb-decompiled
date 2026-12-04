@@ -336,7 +336,7 @@ final class HuffmanCodec {
         var3 = Vertigo2.field_L ? 1 : 0;
         if (param1 >= -113) {
           var4 = (String) null;
-          HuffmanCodec.a((Throwable) null, (String) null, -71);
+          HuffmanCodec.reportClientError((Throwable) null, (String) null, -71);
         }
         {
           if ((param0 <= 0 ||
@@ -511,7 +511,7 @@ final class HuffmanCodec {
         }
     }
 
-    final static void a(Throwable param0, String param1, int param2) {
+    final static void reportClientError(Throwable param0, String param1, int param2) {
         try {
           PlatformTaskDispatcher stackIn_14_0;
           int stackIn_14_1;

@@ -364,8 +364,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             return false;
           }
         }
-        var4 = jf.field_N[param1] + IntrusiveNode.field_g[param1] + ub.field_p[param1];
-        var5 = jf.field_N[param3] + IntrusiveNode.field_g[param3] + ub.field_p[param3];
+        var4 = jf.field_N[param1] + IntrusiveNode.field_g[param1] + LevelScoreSubmission.field_p[param1];
+        var5 = jf.field_N[param3] + IntrusiveNode.field_g[param3] + LevelScoreSubmission.field_p[param3];
         if (var5 > var4) {
           return true;
         }
@@ -421,7 +421,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         this.field_l = (byte)(int)(1.0 + Math.random() * 255.0);
     }
 
-    final static void a(int param0, SamplePlaybackStream param1) {
+    final static void stopLoopingSample(int param0, SamplePlaybackStream param1) {
         if (param0 <= 76) {
           return;
         }

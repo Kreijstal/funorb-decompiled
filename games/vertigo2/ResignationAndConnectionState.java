@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cd {
+final class ResignationAndConnectionState {
     static Sprite field_b;
     static String field_c;
     static int field_a;
@@ -9,7 +9,7 @@ final class cd {
     public static void a(int param0) {
         field_b = null;
         if (param0 <= 63) {
-          cd.b(44);
+          ResignationAndConnectionState.b(44);
           field_c = null;
           return;
         }

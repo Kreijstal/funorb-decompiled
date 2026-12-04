@@ -232,7 +232,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
         return null;
     }
 
-    final static void h(int param0) {
+    final static void serviceClientAudio(int param0) {
         gg var1 = null;
         int var2 = 0;
         boolean stackIn_19_0 = false;
@@ -241,7 +241,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
         gg var1Lifetime1;
         var2 = Vertigo2.field_L ? 1 : 0;
         try {
-          ri.field_r.serviceOutput();
+          MatchResultsRequest.field_r.serviceOutput();
           mh.field_d.serviceOutput();
           eh.field_c = eh.field_c - 1;
           if (eh.field_c == param0) {

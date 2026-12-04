@@ -19,7 +19,7 @@ final class IsaacCipher {
         return bf.field_b == ArrayWidgetContainer.field_F ? true : false;
     }
 
-    final static Sprite[] c(int param0) {
+    final static Sprite[] createSpritesFromDecodedPixels(int param0) {
         int var7 = 0;
         int var8 = 0;
         Sprite[] var1;
@@ -38,10 +38,10 @@ final class IsaacCipher {
         byte[] var22;
         int[] var23;
         var9 = Vertigo2.field_L ? 1 : 0;
-        var1 = new Sprite[eo.field_m];
+        var1 = new Sprite[RetryAndFullscreenState.field_m];
         var2 = 0;
         var3 = -51 / ((param0 - 55) / 61);
-        while (var2 < eo.field_m) {
+        while (var2 < RetryAndFullscreenState.field_m) {
           var4 = vi.field_w[var2] * mh.field_c[var2];
           var22 = se.field_y[var2];
           if (!vl.field_j[var2]) {

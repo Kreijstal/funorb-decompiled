@@ -48,8 +48,8 @@ final class qr extends jq {
         var4 = null;
         var5 = 0;
         var6 = 0;
-        for (var7 = no.field_d - 1; 0 <= var7; var7--) {
-          var8_ref_tn = eo.field_l[var7];
+        for (var7 = MultiplayerLobbyState.field_d - 1; 0 <= var7; var7--) {
+          var8_ref_tn = RetryAndFullscreenState.field_l[var7];
           var9 = 0;
           if (!MusicPatchNode.field_r &&
             FullscreenNoticeType.field_b > var5) {
@@ -81,8 +81,8 @@ final class qr extends jq {
           }
         }
         var7Lifetime1 = 0;
-        for (var8 = 0; var8 < no.field_d; var8++) {
-          var9_ref_tn = eo.field_l[var8];
+        for (var8 = 0; var8 < MultiplayerLobbyState.field_d; var8++) {
+          var9_ref_tn = RetryAndFullscreenState.field_l[var8];
           if (null != var9_ref_tn.field_e) {
             LabeledWidgetContainer.field_R.field_Nb.b(var9_ref_tn.field_e, 127);
             var9_ref_tn.field_e.a(73, var9_ref_tn.field_e.j(-21391), param3, var7Lifetime1, param0);

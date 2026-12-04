@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class me {
+final class GameOptionsAndLoadingMessages {
     static String field_c;
     static String field_a;
     static String field_b;
@@ -13,7 +13,7 @@ final class me {
         field_c = null;
         field_b = null;
         if (param0 != 6457) {
-          me.clearStaticReferences(-87);
+          GameOptionsAndLoadingMessages.clearStaticReferences(-87);
           field_d = null;
           return;
         }

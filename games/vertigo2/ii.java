@@ -186,7 +186,7 @@ final class ii extends TextureOperator {
           qf.field_b = 0;
           MusicPatchEnvelope.field_o = false;
           ContentTransitionDialog.field_db = -1;
-          as.field_a = null;
+          PlayerContextMenuResources.field_a = null;
           hn.field_n = -1;
           return;
         }
@@ -194,7 +194,7 @@ final class ii extends TextureOperator {
         qf.field_b = 0;
         MusicPatchEnvelope.field_o = false;
         ContentTransitionDialog.field_db = -1;
-        as.field_a = null;
+        PlayerContextMenuResources.field_a = null;
         hn.field_n = -1;
     }
 

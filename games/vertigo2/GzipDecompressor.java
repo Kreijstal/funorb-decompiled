@@ -9,14 +9,14 @@ final class GzipDecompressor {
     static Sprite field_c;
     static String field_b;
 
-    final static void a(boolean param0) {
+    final static void clearMultiplayerSessionUi(boolean param0) {
         RuntimeException var1 = null;
         int var2 = 0;
         bs var3 = null;
         RuntimeException decompiledCaughtException = null;
         var2 = Vertigo2.field_L ? 1 : 0;
         try {
-          sj.field_d = null;
+          MultiplayerRejectionOverlayState.field_d = null;
           gd.field_j = null;
           qn.field_q = param0;
           if (AccountRegistrationPanel.field_J != null) {
@@ -33,7 +33,7 @@ final class GzipDecompressor {
             kq.field_Rb.clear(0);
             kq.field_Rb = null;
           }
-          ck.field_I = null;
+          ToggleButton.field_I = null;
           if (null == GameShell.field_l) {
             return;
           }
@@ -67,7 +67,7 @@ final class GzipDecompressor {
         field_b = null;
     }
 
-    final static ve[] a(int param0) {
+    final static ve[] getRegisteredGameModes(int param0) {
         if (param0 != -15922) {
           return (ve[]) null;
         }

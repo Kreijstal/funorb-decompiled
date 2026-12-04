@@ -26,10 +26,10 @@ final class g {
         try {
           Exception var1 = null;
           Throwable decompiledCaughtException = null;
-          if (null != as.field_d) {
+          if (null != PlayerContextMenuResources.field_d) {
             try {
-              as.field_d.seek(-23669, 0L);
-              as.field_d.write(param0 ^ 0, 24, SoundCache.field_f.position, SoundCache.field_f.payload);
+              PlayerContextMenuResources.field_d.seek(-23669, 0L);
+              PlayerContextMenuResources.field_d.write(param0 ^ 0, 24, SoundCache.field_f.position, SoundCache.field_f.payload);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var1 = (Exception) (Object) decompiledCaughtException;
@@ -98,7 +98,7 @@ final class g {
         if (lc.field_b == LevelRenderer.field_n) {
           return;
         }
-        if (MusicPatch.a(lc.field_b, (byte) -94)) {
+        if (MusicPatch.hasSelectedMenuIndex(lc.field_b, (byte) -94)) {
           fh.field_y[lc.field_b].c(20);
           SectorCacheStore.field_g = lc.field_d;
           vl.field_c = 0;
@@ -232,7 +232,7 @@ final class g {
               }
               if (sk.field_g) {
                 ki.a((byte) -107);
-                GzipDecompressor.a(false);
+                GzipDecompressor.clearMultiplayerSessionUi(false);
                 lh.a((byte) -22);
                 sk.field_g = false;
               }
@@ -263,7 +263,7 @@ final class g {
                   return;
                 }
                 ki.a((byte) -107);
-                GzipDecompressor.a(false);
+                GzipDecompressor.clearMultiplayerSessionUi(false);
                 lh.a((byte) -22);
                 sk.field_g = false;
                 return;
@@ -280,7 +280,7 @@ final class g {
             }
             if (sk.field_g) {
               ki.a((byte) -107);
-              GzipDecompressor.a(false);
+              GzipDecompressor.clearMultiplayerSessionUi(false);
               lh.a((byte) -22);
               sk.field_g = false;
             }
@@ -321,7 +321,7 @@ final class g {
               }
               if (sk.field_g) {
                 ki.a((byte) -107);
-                GzipDecompressor.a(false);
+                GzipDecompressor.clearMultiplayerSessionUi(false);
                 lh.a((byte) -22);
                 sk.field_g = false;
               }
@@ -371,7 +371,7 @@ final class g {
                 return;
               }
               ki.a((byte) -107);
-              GzipDecompressor.a(false);
+              GzipDecompressor.clearMultiplayerSessionUi(false);
               lh.a((byte) -22);
               sk.field_g = false;
               return;
@@ -382,7 +382,7 @@ final class g {
                 return;
               }
               ki.a((byte) -107);
-              GzipDecompressor.a(false);
+              GzipDecompressor.clearMultiplayerSessionUi(false);
               lh.a((byte) -22);
               sk.field_g = false;
               return;
@@ -400,7 +400,7 @@ final class g {
         }
         if (sk.field_g) {
           ki.a((byte) -107);
-          GzipDecompressor.a(false);
+          GzipDecompressor.clearMultiplayerSessionUi(false);
           lh.a((byte) -22);
           sk.field_g = false;
         }

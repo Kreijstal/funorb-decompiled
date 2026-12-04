@@ -28,7 +28,7 @@ final class MusicPatchNode extends IntrusiveNode {
     int field_D;
     int field_v;
 
-    final static wp a(String param0, boolean param1) {
+    final static wp validateDomainLabel(String param0, boolean param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
@@ -119,7 +119,7 @@ final class MusicPatchNode extends IntrusiveNode {
         field_t = null;
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3, byte param4, int param5, int param6) {
+    final static boolean containsPointInRectangle(int param0, int param1, int param2, int param3, byte param4, int param5, int param6) {
         boolean stackIn_8_0 = false;
         if (param4 <= 10) {
           field_t = (String) null;

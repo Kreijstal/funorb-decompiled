@@ -14,7 +14,7 @@ final class TextLineMetrics {
         int stackIn_7_0 = 0;
         if (param0 != 6586) {
           var3 = (Sprite) null;
-          TextLineMetrics.a((Sprite) null, (byte) 110);
+          TextLineMetrics.bindSpriteAsRasterTarget((Sprite) null, (byte) 110);
         }
         if (this.field_c != null &&
           this.field_c.length != 0) {
@@ -46,13 +46,13 @@ final class TextLineMetrics {
         return this.field_c.length - 1;
     }
 
-    public static void a(boolean param0) {
+    public static void clearTextLayoutResources(boolean param0) {
         field_b = null;
         field_e = null;
         field_a = null;
         if (param0) {
           Sprite var2 = (Sprite) null;
-          TextLineMetrics.a((Sprite) null, (byte) -50);
+          TextLineMetrics.bindSpriteAsRasterTarget((Sprite) null, (byte) -50);
         }
     }
 
@@ -62,7 +62,7 @@ final class TextLineMetrics {
         this.field_c = new int[param2 + 1];
     }
 
-    final static void a(Sprite param0, byte param1) {
+    final static void bindSpriteAsRasterTarget(Sprite param0, byte param1) {
         if (param1 != -94) {
           return;
         }

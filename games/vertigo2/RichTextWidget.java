@@ -261,7 +261,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearRichTextWidgetResources(byte param0) {
         field_H = null;
         field_K = null;
         if (param0 != -53) {

@@ -24,12 +24,12 @@ abstract class RasterBuffer {
         String stackIn_20_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
-        tp var4_ref_tp = null;
+        SocialListPlayerRow var4_ref_tp = null;
         int var4 = 0;
         BitPacketBuffer var5 = null;
         int var6 = 0;
         int var7 = 0;
-        tp var8 = null;
+        SocialListPlayerRow var8 = null;
         CharSequence var9 = null;
         var7 = Vertigo2.field_L ? 1 : 0;
         try {
@@ -47,9 +47,9 @@ abstract class RasterBuffer {
             stackIn_10_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, tq.field_a, 26);
             return stackIn_10_0;
           }
-          tm.field_a.beginBackwardFrom(var8, (byte) -50);
+          PlayerListAndMusicLoadingResources.field_a.beginBackwardFrom(var8, (byte) -50);
           while (true) {
-            var4_ref_tp = (tp) (tm.field_a.nextBackward(125));
+            var4_ref_tp = (SocialListPlayerRow) (PlayerListAndMusicLoadingResources.field_a.nextBackward(125));
             if (var4_ref_tp != null) {
               var4_ref_tp.field_Pb = var4_ref_tp.field_Pb - 1;
               continue;
@@ -59,7 +59,7 @@ abstract class RasterBuffer {
           var8.unlink(2);
           var4 = 114 % ((param0 - 24) / 54);
           var8.unlinkSecondary(-102);
-          sq.field_b = sq.field_b - 1;
+          LobbyRosterAndAchievementLabels.field_b = LobbyRosterAndAchievementLabels.field_b - 1;
           var5 = uh.field_Wb;
           var5.writeCipheredByte(param1, 120);
           var5.position = var5.position + 1;
@@ -96,7 +96,7 @@ abstract class RasterBuffer {
         field_c = null;
     }
 
-    final static void a(int[] param0, byte param1) {
+    final static void checkOptionArrayGuard(int[] param0, byte param1) {
         try {
           if (param1 != -48) {
             field_g = (String) null;

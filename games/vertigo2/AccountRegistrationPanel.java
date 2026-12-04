@@ -3,13 +3,13 @@
  */
 final class AccountRegistrationPanel extends WidgetContainer implements TextHotspotListener, WidgetActivationListener, NameSuggestionListener {
     private ValidatedTextField field_L;
-    private ck field_R;
+    private ToggleButton field_R;
     private ValidatedTextField field_F;
     NameSuggestionsPanel field_V;
     static String field_K;
     static String field_S;
     private ValidatedTextField field_Q;
-    static ka field_P;
+    static TextureSource field_P;
     static int field_M;
     private ValidatedTextField field_T;
     private ValidatedTextField field_H;
@@ -315,7 +315,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_Q = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_T = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_R = new ck("", (WidgetEventListener) null, var1 != 0);
+        this.field_R = new ToggleButton("", (WidgetEventListener) null, var1 != 0);
         this.field_I = new InteractiveWidget(DiskArchiveRequest.field_K, (WidgetEventListener) null);
         this.field_O = new InteractiveWidget(tc.field_a, (WidgetEventListener) null);
         this.field_H.field_q = BlastDebrisBatch.field_d;
@@ -350,7 +350,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         var3 = var3 + this.addLabeledField(uc.field_c, 125, this.field_U, 170, var3);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(ag.field_c, this.field_Q, var3, ln.field_a, 0, 170));
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(LevelTile.field_m, this.field_H, var3, GameShell.field_q, 0, 170) + 5);
-        var3 = var3 + this.addLabeledFieldWithValidationIcon(po.field_b, 170, this.field_T, var3, 268);
+        var3 = var3 + this.addLabeledFieldWithValidationIcon(PauseMenuResources.field_b, 170, this.field_T, var3, 268);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.width - 90, 25, this.field_R, true, -120 + this.width, 5, bl.field_N, 11579568, FullscreenNoticeType.field_d);
         this.addChild((byte) 88, var4);
         var3 = var3 + var4.height;
@@ -479,7 +479,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           var9.field_v = (WidgetEventListener) (this);
           this.addChild((byte) -110, var9);
           if (param0 != 27557) {
-            this.field_R = (ck) null;
+            this.field_R = (ToggleButton) null;
           }
           stackIn_3_0 = var9.height + var10.height;
           return stackIn_3_0;

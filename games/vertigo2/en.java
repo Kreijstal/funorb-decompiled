@@ -76,7 +76,7 @@ final class en {
           if (param0 > -6) {
             en.clearStaticReferences(25);
           }
-          stackIn_3_0 = po.field_e.getFileByName("", param1, 0);
+          stackIn_3_0 = PauseMenuResources.field_e.getFileByName("", param1, 0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -106,7 +106,7 @@ final class en {
         BitPacketBuffer var5 = null;
         int var6 = 0;
         int var7 = 0;
-        tp var8 = null;
+        SocialListPlayerRow var8 = null;
         CharSequence var9 = null;
         String stackIn_3_0 = null;
         String stackIn_7_0 = null;

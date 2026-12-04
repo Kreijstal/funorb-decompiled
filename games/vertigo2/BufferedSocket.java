@@ -118,7 +118,7 @@ final class BufferedSocket implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter4;
             var1_ref = (Exception) (Object) decompiledCaughtException;
             var7 = (String) null;
-            HuffmanCodec.a((Throwable) ((Object) var1_ref), (String) null, 0);
+            HuffmanCodec.reportClientError((Throwable) ((Object) var1_ref), (String) null, 0);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -135,7 +135,7 @@ final class BufferedSocket implements Runnable {
             return;
           }
           if (param0 != 0) {
-            BufferedSocket.a(79, 67);
+            BufferedSocket.openClientResourceArchive(79, 67);
           }
           synchronized (this) {
             this.field_c = true;
@@ -215,7 +215,7 @@ final class BufferedSocket implements Runnable {
     final static void a(byte param0, boolean param1) {
         ak.a(false, param1, 3);
         if (param0 != 52) {
-          BufferedSocket.a(-23, -49);
+          BufferedSocket.openClientResourceArchive(-23, -49);
         }
     }
 
@@ -283,7 +283,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static Archive a(int param0, int param1) {
+    final static Archive openClientResourceArchive(int param0, int param1) {
         if (param1 <= 122) {
           field_d = true;
         }

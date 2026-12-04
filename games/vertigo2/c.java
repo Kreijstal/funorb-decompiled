@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-class c extends v {
+class c extends LoginCredentialRequest {
     private long field_g;
     static String field_i;
     static String field_f;
@@ -69,7 +69,7 @@ class c extends v {
                 var2_int = -SoundCache.field_f.position + param0;
               }
               lo.field_k.readFully(SoundCache.field_f.payload, false, var2_int, SoundCache.field_f.position);
-              gn.field_b = gk.correctedCurrentTimeMillis(89);
+              LobbyAndLoginResources.field_b = gk.correctedCurrentTimeMillis(89);
               SoundCache.field_f.position = SoundCache.field_f.position + var2_int;
               if (param0 > SoundCache.field_f.position) {
                 return false;
@@ -80,7 +80,7 @@ class c extends v {
             if (var2_int < 0) {
               rm.b((byte) 94);
             } else {
-              if (DraggableWidgetContainer.b(false) > 30000L) {
+              if (DraggableWidgetContainer.getElapsedConnectionMillis(false) > 30000L) {
                 rm.b((byte) 94);
               }
             }
@@ -259,7 +259,7 @@ class c extends v {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        ri var3 = null;
+        MatchResultsRequest var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -285,10 +285,10 @@ class c extends v {
           if (param0 != 4) {
             return;
           }
-          var3 = (ri) (LoginPanel.field_M.beginBackward((byte) 100));
+          var3 = (MatchResultsRequest) (LoginPanel.field_M.beginBackward((byte) 100));
           while (var3 != null) {
             if (var3.field_w != var2) {
-              var3 = (ri) (LoginPanel.field_M.nextBackward(94));
+              var3 = (MatchResultsRequest) (LoginPanel.field_M.nextBackward(94));
               continue;
             }
             break;
@@ -332,10 +332,10 @@ class c extends v {
               var6[0][var10] = Vertigo2.field_I[var11];
               var7[0][var10 * 4] = on.field_e[var11];
               var7[0][4 * var10 + 1] = IntrusiveNode.field_g[var11];
-              var7[0][2 + 4 * var10] = ub.field_p[var11];
+              var7[0][2 + 4 * var10] = LevelScoreSubmission.field_p[var11];
               var7[0][4 * var10 + 3] = jf.field_N[var11];
-              if (PasswordValidator.a(Vertigo2.field_I[var11], true) &&
-                ub.field_p[var11] + IntrusiveNode.field_g[var11] + jf.field_N[var11] == 0) {
+              if (PasswordValidator.isCurrentPlayerName(Vertigo2.field_I[var11], true) &&
+                LevelScoreSubmission.field_p[var11] + IntrusiveNode.field_g[var11] + jf.field_N[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -350,10 +350,10 @@ class c extends v {
               var6[1][var14] = Vertigo2.field_I[var11Lifetime1];
               var7[1][4 * var14] = on.field_e[var11Lifetime1];
               var7[1][1 + var14 * 4] = IntrusiveNode.field_g[var11Lifetime1];
-              var7[1][var14 * 4 + 2] = ub.field_p[var11Lifetime1];
+              var7[1][var14 * 4 + 2] = LevelScoreSubmission.field_p[var11Lifetime1];
               var7[1][3 + 4 * var14] = jf.field_N[var11Lifetime1];
-              if (PasswordValidator.a(Vertigo2.field_I[var11Lifetime1], true) &&
-                0 == jf.field_N[var11Lifetime1] + ub.field_p[var11Lifetime1] + IntrusiveNode.field_g[var11Lifetime1]) {
+              if (PasswordValidator.isCurrentPlayerName(Vertigo2.field_I[var11Lifetime1], true) &&
+                0 == jf.field_N[var11Lifetime1] + LevelScoreSubmission.field_p[var11Lifetime1] + IntrusiveNode.field_g[var11Lifetime1]) {
                 var6[1][var14] = null;
                 var14--;
               }

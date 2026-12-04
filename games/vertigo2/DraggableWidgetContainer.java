@@ -23,7 +23,7 @@ final class DraggableWidgetContainer extends WidgetWrapper {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void playIndexedGameSample(int param0, int param1, int param2, int param3) {
         pf.a((byte) -88, on.field_b[param2][param3], param1);
         if (param0 != 1) {
           DraggableWidgetContainer.a(105, 55, -99, true, (String) null, 34L);
@@ -203,11 +203,11 @@ final class DraggableWidgetContainer extends WidgetWrapper {
         }
     }
 
-    final static long b(boolean param0) {
+    final static long getElapsedConnectionMillis(boolean param0) {
         if (param0) {
           return 5L;
         }
-        return gk.correctedCurrentTimeMillis(57) - gn.field_b;
+        return gk.correctedCurrentTimeMillis(57) - LobbyAndLoginResources.field_b;
     }
 
     final static void a(int param0, int param1, int param2, boolean param3, String param4, long param5) {
@@ -217,7 +217,7 @@ final class DraggableWidgetContainer extends WidgetWrapper {
           uh.field_Wb.position = uh.field_Wb.position + 1;
           var7_int = uh.field_Wb.position;
           if (param2 != 0) {
-            DraggableWidgetContainer.a(-61, -1, -60, -41);
+            DraggableWidgetContainer.playIndexedGameSample(-61, -1, -60, -41);
           }
           uh.field_Wb.writeLong((byte) -119, param5);
           uh.field_Wb.writeString((byte) 0, param4);

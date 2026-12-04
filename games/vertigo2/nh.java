@@ -6,7 +6,7 @@ final class nh extends jq {
     private int field_q;
     static String[] field_l;
     private int field_k;
-    static sq field_m;
+    static LobbyRosterAndAchievementLabels field_m;
     private int field_o;
     static String field_i;
     static String field_n;
@@ -101,7 +101,7 @@ final class nh extends jq {
 
     static {
         field_l = new String[]{"Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"};
-        field_m = new sq();
+        field_m = new LobbyRosterAndAchievementLabels();
         field_i = "2 players compete to paint as much of the map as possible in their own colour - either purple or blue. In this mode you can only pick up your own colour of paint and any paint you pick up is immediately replaced. Also note that you can't paint the blocks that the paint pots are on. When the time limit is reached, the player with the most blocks of their colour is victorious.";
         field_n = "<%0> is already on your friend list.";
         field_r = new ba();

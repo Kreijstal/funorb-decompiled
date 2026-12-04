@@ -62,7 +62,7 @@ final class tf extends wm {
           if (param3 == null) {
             var9.writeShort(param5, -1783);
           } else {
-            IntrusiveDeque.a(param3, 7937, var9);
+            IntrusiveDeque.writeHuffmanCompressedString(param3, 7937, var9);
           }
           var9.patchByteLength((byte) 100, -var7 + var9.position);
         } catch (RuntimeException runtimeException) {

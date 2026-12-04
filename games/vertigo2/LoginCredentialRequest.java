@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class v {
+abstract class LoginCredentialRequest {
     static char field_c;
     static String field_a;
     static String field_b;

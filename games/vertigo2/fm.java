@@ -93,14 +93,14 @@ final class fm {
           }
           var16[4] = var12;
           td.field_c = new UiPanel(0L, param6);
-          ad.field_f = new UiPanel(0L, param0);
-          td.field_c.b(ad.field_f, param4 - 12771);
+          MultiplayerStatusMessages.field_f = new UiPanel(0L, param0);
+          td.field_c.b(MultiplayerStatusMessages.field_f, param4 - 12771);
           var17 = new UiPanel(0L, (UiPanel) null);
           var17.field_M = new IntrusiveDeque();
           LabeledWidgetContainer.field_R = new od(0L, var17, param1, param3);
-          ad.field_f.b(LabeledWidgetContainer.field_R, 119);
+          MultiplayerStatusMessages.field_f.b(LabeledWidgetContainer.field_R, 119);
           bp.field_C = new UiPanel(0L, param11);
-          ad.field_f.b(bp.field_C, 125);
+          MultiplayerStatusMessages.field_f.b(bp.field_C, 125);
           dj.field_d = new UiPanel(0L, param8);
           dj.field_d.field_z = GameKeyHandler.field_f;
           bp.field_C.b(dj.field_d, 120);
@@ -155,9 +155,9 @@ final class fm {
           }
           if (decompiledNaturalLoopExit0) {
             ea.field_c = new UiPanel(0L, param10);
-            ea.field_c.field_S = ad.field_c;
+            ea.field_c.field_S = MultiplayerStatusMessages.field_c;
             td.field_c.b(ea.field_c, param4 - 12774);
-            stackIn_34_0 = AccountCreationResultPanel.q(76) ? 1 : 0;
+            stackIn_34_0 = AccountCreationResultPanel.isGameConnectionInActiveState(76) ? 1 : 0;
           }
           if (stackIn_34_0 != 0 &&
             !MusicPatchNode.field_r) {

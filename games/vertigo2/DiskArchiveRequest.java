@@ -185,8 +185,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
           var25 = Archive.field_c;
           var26 = wb.field_E;
           var27 = ba.field_e;
-          no.field_b = 0;
-          jd.field_d = 0;
+          MultiplayerLobbyState.field_b = 0;
+          RegistrationAndRespawnUi.field_d = 0;
           rm.field_y = 0;
           eb.field_b = 0;
           var28 = la.field_d;
@@ -196,10 +196,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
             MouseInputHandler.field_c = new int[100 + param14];
             AccountNameAvailabilityValidator.field_q = new int[param14 + 100];
           }
-          if (vm.field_a == null ||
-            !(vm.field_a.length >= param0)) {
+          if (CanvasInputAndViewportState.field_a == null ||
+            !(CanvasInputAndViewportState.field_a.length >= param0)) {
             hm.field_C = new int[param0 + 100];
-            vm.field_a = new int[100 + param0];
+            CanvasInputAndViewportState.field_a = new int[100 + param0];
             MusicPatch.field_s = new int[100 + param0];
           }
           var29 = -113 / ((-19 - param19) / 47);
@@ -207,7 +207,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
             !(param0 <= or.field_e.length))) {
             IntrusiveDequeCursor.field_d = new int[100 + param0];
             or.field_e = new int[100 + param0];
-            kc.field_e = new int[100 + param0];
+            LevelCompletionAndScoreResources.field_e = new int[100 + param0];
           }
           if (lf.field_z == null ||
             !(param14 <= lf.field_z.length)) {
@@ -277,19 +277,19 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 var34 = fieldTemp$0;
                 var35 = var24[var40];
                 if (var35 < 0) {
-                  fieldTemp$1 = jd.field_d;
-                  jd.field_d = jd.field_d + 1;
+                  fieldTemp$1 = RegistrationAndRespawnUi.field_d;
+                  RegistrationAndRespawnUi.field_d = RegistrationAndRespawnUi.field_d + 1;
                   var35 = fieldTemp$1;
                   var24[var40] = fieldTemp$1;
                   kh.field_c[var35] = var43;
                   AccountNameAvailabilityValidator.field_q[var35] = var44;
                   MouseInputHandler.field_c[var35] = var45;
                 }
-                vm.field_a[var34] = var35;
+                CanvasInputAndViewportState.field_a[var34] = var35;
                 var35 = var24[var41];
                 if (var35 < 0) {
-                  fieldTemp$2 = jd.field_d;
-                  jd.field_d = jd.field_d + 1;
+                  fieldTemp$2 = RegistrationAndRespawnUi.field_d;
+                  RegistrationAndRespawnUi.field_d = RegistrationAndRespawnUi.field_d + 1;
                   var35 = fieldTemp$2;
                   var24[var41] = fieldTemp$2;
                   kh.field_c[var35] = var46;
@@ -299,8 +299,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 MusicPatch.field_s[var34] = var35;
                 var35 = var24[var42];
                 if (var35 < 0) {
-                  fieldTemp$3 = jd.field_d;
-                  jd.field_d = jd.field_d + 1;
+                  fieldTemp$3 = RegistrationAndRespawnUi.field_d;
+                  RegistrationAndRespawnUi.field_d = RegistrationAndRespawnUi.field_d + 1;
                   var35 = fieldTemp$3;
                   var24[var42] = fieldTemp$3;
                   kh.field_c[var35] = var49;
@@ -310,35 +310,35 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 hm.field_C[var34] = var35;
                 if (param9 != null) {
                   or.field_e[var34] = param9[var39];
-                  kc.field_e[var34] = param10[var39];
+                  LevelCompletionAndScoreResources.field_e[var34] = param10[var39];
                   IntrusiveDequeCursor.field_d[var34] = param7[var39];
                 }
                 var27[var34] = var39;
               } else if ((-var54 | (-var53 | -var52)) < 0) {
                 if (kh.field_c.length < (param14 + var30 + 4)) {
                   var55 = new int[param14 + var30 + 104];
-                  ArrayBlockSupport.copyIntRange(kh.field_c, 0, var55, 0, jd.field_d);
+                  ArrayBlockSupport.copyIntRange(kh.field_c, 0, var55, 0, RegistrationAndRespawnUi.field_d);
                   kh.field_c = var55;
                   var55Lifetime4 = new int[var30 + param14 + 104];
-                  ArrayBlockSupport.copyIntRange(AccountNameAvailabilityValidator.field_q, 0, var55Lifetime4, 0, jd.field_d);
+                  ArrayBlockSupport.copyIntRange(AccountNameAvailabilityValidator.field_q, 0, var55Lifetime4, 0, RegistrationAndRespawnUi.field_d);
                   AccountNameAvailabilityValidator.field_q = var55Lifetime4;
                   var55Lifetime5 = new int[104 + param14 + var30];
-                  ArrayBlockSupport.copyIntRange(MouseInputHandler.field_c, 0, var55Lifetime5, 0, jd.field_d);
+                  ArrayBlockSupport.copyIntRange(MouseInputHandler.field_c, 0, var55Lifetime5, 0, RegistrationAndRespawnUi.field_d);
                   MouseInputHandler.field_c = var55Lifetime5;
                 }
                 if (4 + param14 + var32 > lf.field_z.length) {
                   var55Lifetime1 = new int[param14 - (-var32 - 104)];
-                  ArrayBlockSupport.copyIntRange(lf.field_z, 0, var55Lifetime1, 0, no.field_b);
+                  ArrayBlockSupport.copyIntRange(lf.field_z, 0, var55Lifetime1, 0, MultiplayerLobbyState.field_b);
                   lf.field_z = var55Lifetime1;
                   var55Lifetime1Lifetime1 = new int[var32 + param14 + 104];
-                  ArrayBlockSupport.copyIntRange(StandardContentDialog.field_hb, 0, var55Lifetime1Lifetime1, 0, no.field_b);
+                  ArrayBlockSupport.copyIntRange(StandardContentDialog.field_hb, 0, var55Lifetime1Lifetime1, 0, MultiplayerLobbyState.field_b);
                   StandardContentDialog.field_hb = var55Lifetime1Lifetime1;
                   var55Lifetime1Lifetime2 = new int[104 + (var32 + param14)];
-                  ArrayBlockSupport.copyIntRange(MovingLevelTile.field_z, 0, var55Lifetime1Lifetime2, 0, no.field_b);
+                  ArrayBlockSupport.copyIntRange(MovingLevelTile.field_z, 0, var55Lifetime1Lifetime2, 0, MultiplayerLobbyState.field_b);
                   MovingLevelTile.field_z = var55Lifetime1Lifetime2;
                 }
-                var56 = jd.field_d;
-                var57 = no.field_b;
+                var56 = RegistrationAndRespawnUi.field_d;
+                var57 = MultiplayerLobbyState.field_b;
                 var58 = 0;
                 var59 = 0;
                 if (null == param5) {
@@ -538,13 +538,13 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   var26[12 + var59] = var63Lifetime2;
                   var59++;
                 }
-                var30 = var30 + (var56 - jd.field_d);
-                jd.field_d = var56;
+                var30 = var30 + (var56 - RegistrationAndRespawnUi.field_d);
+                RegistrationAndRespawnUi.field_d = var56;
                 var34 = eb.field_b;
-                if ((param0 + (var31 + var58) - 2) > vm.field_a.length) {
+                if ((param0 + (var31 + var58) - 2) > CanvasInputAndViewportState.field_a.length) {
                   var55Lifetime2 = new int[var58 + var31 + (param0 + 98)];
-                  ArrayBlockSupport.copyIntRange(vm.field_a, 0, var55Lifetime2, 0, var34);
-                  vm.field_a = var55Lifetime2;
+                  ArrayBlockSupport.copyIntRange(CanvasInputAndViewportState.field_a, 0, var55Lifetime2, 0, var34);
+                  CanvasInputAndViewportState.field_a = var55Lifetime2;
                   var55Lifetime2Lifetime1 = new int[98 + (var58 + var31) + param0];
                   ArrayBlockSupport.copyIntRange(MusicPatch.field_s, 0, var55Lifetime2Lifetime1, 0, var34);
                   MusicPatch.field_s = var55Lifetime2Lifetime1;
@@ -556,14 +556,14 @@ final class DiskArchiveRequest extends ArchiveRequest {
                     ArrayBlockSupport.copyIntRange(or.field_e, 0, var55Lifetime2Lifetime3, 0, var34);
                     or.field_e = var55Lifetime2Lifetime3;
                     var55Lifetime2Lifetime3 = new int[98 + param0 + var31 + var58];
-                    ArrayBlockSupport.copyIntRange(kc.field_e, 0, var55Lifetime2Lifetime3, 0, var34);
-                    kc.field_e = var55Lifetime2Lifetime3;
+                    ArrayBlockSupport.copyIntRange(LevelCompletionAndScoreResources.field_e, 0, var55Lifetime2Lifetime3, 0, var34);
+                    LevelCompletionAndScoreResources.field_e = var55Lifetime2Lifetime3;
                     var55Lifetime2Lifetime3 = new int[var58 + var31 + param0 + 98];
                     ArrayBlockSupport.copyIntRange(IntrusiveDequeCursor.field_d, 0, var55Lifetime2Lifetime3, 0, var34);
                     IntrusiveDequeCursor.field_d = var55Lifetime2Lifetime3;
                   }
                 }
-                vm.field_a[var34] = var26[0];
+                CanvasInputAndViewportState.field_a[var34] = var26[0];
                 MusicPatch.field_s[var34] = var26[1];
                 hm.field_C[var34] = var26[2];
                 if (param9 != null) {
@@ -572,19 +572,19 @@ final class DiskArchiveRequest extends ArchiveRequest {
                     IntrusiveDequeCursor.field_d[var34] = var38;
                   } else {
                     or.field_e[var34] = var26[8];
-                    kc.field_e[var34] = var26[9];
+                    LevelCompletionAndScoreResources.field_e[var34] = var26[9];
                     IntrusiveDequeCursor.field_d[var34] = var26[10];
                   }
                 }
                 var27[var34++] = var39;
                 if (var58 == 4) {
-                  vm.field_a[var34] = var26[2];
+                  CanvasInputAndViewportState.field_a[var34] = var26[2];
                   MusicPatch.field_s[var34] = var26[3];
                   hm.field_C[var34] = var26[0];
                   if (null != param9) {
                     if (var65 != 0) {
                       or.field_e[var34] = var26[10];
-                      kc.field_e[var34] = var26[11];
+                      LevelCompletionAndScoreResources.field_e[var34] = var26[11];
                       IntrusiveDequeCursor.field_d[var34] = var26[8];
                     } else {
                       or.field_e[var34] = var36;
@@ -594,10 +594,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   var27[var34++] = var39;
                   var31++;
                 }
-                var32 = var32 + (var57 - no.field_b);
+                var32 = var32 + (var57 - MultiplayerLobbyState.field_b);
                 eb.field_b = var34;
                 var34 = rm.field_y;
-                no.field_b = var57;
+                MultiplayerLobbyState.field_b = var57;
                 if ((var59 + (param0 + var33 - 2)) > b.field_m.length) {
                   var55Lifetime3 = new int[98 + (param0 + var33) + var59];
                   ArrayBlockSupport.copyIntRange(b.field_m, 0, var55Lifetime3, 0, var34);
@@ -658,8 +658,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 var34 = fieldTemp$20;
                 var35 = var25[var40];
                 if (var35 < 0) {
-                  fieldTemp$21 = no.field_b;
-                  no.field_b = no.field_b + 1;
+                  fieldTemp$21 = MultiplayerLobbyState.field_b;
+                  MultiplayerLobbyState.field_b = MultiplayerLobbyState.field_b + 1;
                   var35 = fieldTemp$21;
                   var25[var40] = fieldTemp$21;
                   lf.field_z[var35] = var43;
@@ -669,8 +669,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 b.field_m[var34] = var35;
                 var35 = var25[var41];
                 if (0 > var35) {
-                  fieldTemp$22 = no.field_b;
-                  no.field_b = no.field_b + 1;
+                  fieldTemp$22 = MultiplayerLobbyState.field_b;
+                  MultiplayerLobbyState.field_b = MultiplayerLobbyState.field_b + 1;
                   var35 = fieldTemp$22;
                   var25[var41] = fieldTemp$22;
                   lf.field_z[var35] = var46;
@@ -680,8 +680,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 tf.field_p[var34] = var35;
                 var35 = var25[var42];
                 if (var35 < 0) {
-                  fieldTemp$23 = no.field_b;
-                  no.field_b = no.field_b + 1;
+                  fieldTemp$23 = MultiplayerLobbyState.field_b;
+                  MultiplayerLobbyState.field_b = MultiplayerLobbyState.field_b + 1;
                   var35 = fieldTemp$23;
                   var25[var42] = fieldTemp$23;
                   lf.field_z[var35] = var49;
@@ -702,10 +702,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
             break;
           }
           if (decompiledNaturalLoopExit0) {
-            PasswordValidator.field_n = jd.field_d;
+            PasswordValidator.field_n = RegistrationAndRespawnUi.field_d;
             qn.field_u = param11;
             ValidatedTextField.field_T = param11;
-            vo.field_x = no.field_b;
+            vo.field_x = MultiplayerLobbyState.field_b;
             stackIn_259_0 = -1;
           }
           if (stackIn_259_0 > ~param11) {
@@ -734,8 +734,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
                       var34 = param20.field_M[var39Lifetime1];
                       var35Lifetime1 = var24[var34];
                       if (var35Lifetime1 < 0) {
-                        fieldTemp$25 = jd.field_d;
-                        jd.field_d = jd.field_d + 1;
+                        fieldTemp$25 = RegistrationAndRespawnUi.field_d;
+                        RegistrationAndRespawnUi.field_d = RegistrationAndRespawnUi.field_d + 1;
                         var35Lifetime1 = fieldTemp$25;
                         var24[var34] = fieldTemp$25;
                         kh.field_c[var35Lifetime1] = param17[var34];
@@ -745,8 +745,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
                       qn.field_p.field_M[var39Lifetime1] = (short)var35Lifetime1;
                       var35Lifetime1 = var25[var34];
                       if (var35Lifetime1 < 0) {
-                        fieldTemp$26 = no.field_b;
-                        no.field_b = no.field_b + 1;
+                        fieldTemp$26 = MultiplayerLobbyState.field_b;
+                        MultiplayerLobbyState.field_b = MultiplayerLobbyState.field_b + 1;
                         var35Lifetime1 = fieldTemp$26;
                         var25[var34] = fieldTemp$26;
                         lf.field_z[var35Lifetime1] = param17[var34];
@@ -757,8 +757,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
                       var34 = param20.field_P[var39Lifetime1];
                       var35Lifetime1 = var24[var34];
                       if (var35Lifetime1 < 0) {
-                        fieldTemp$27 = jd.field_d;
-                        jd.field_d = jd.field_d + 1;
+                        fieldTemp$27 = RegistrationAndRespawnUi.field_d;
+                        RegistrationAndRespawnUi.field_d = RegistrationAndRespawnUi.field_d + 1;
                         var35Lifetime1 = fieldTemp$27;
                         var24[var34] = fieldTemp$27;
                         kh.field_c[var35Lifetime1] = param17[var34];
@@ -768,8 +768,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
                       qn.field_p.field_P[var39Lifetime1] = (short)var35Lifetime1;
                       var35Lifetime1 = var25[var34];
                       if (var35Lifetime1 < 0) {
-                        fieldTemp$28 = no.field_b;
-                        no.field_b = no.field_b + 1;
+                        fieldTemp$28 = MultiplayerLobbyState.field_b;
+                        MultiplayerLobbyState.field_b = MultiplayerLobbyState.field_b + 1;
                         var35Lifetime1 = fieldTemp$28;
                         var25[var34] = fieldTemp$28;
                         lf.field_z[var35Lifetime1] = param17[var34];
@@ -780,8 +780,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
                       var34 = param20.field_F[var39Lifetime1];
                       var35Lifetime1 = var24[var34];
                       if (0 > var35Lifetime1) {
-                        fieldTemp$29 = jd.field_d;
-                        jd.field_d = jd.field_d + 1;
+                        fieldTemp$29 = RegistrationAndRespawnUi.field_d;
+                        RegistrationAndRespawnUi.field_d = RegistrationAndRespawnUi.field_d + 1;
                         var35Lifetime1 = fieldTemp$29;
                         var24[var34] = fieldTemp$29;
                         kh.field_c[var35Lifetime1] = param17[var34];
@@ -791,8 +791,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
                       qn.field_p.field_F[var39Lifetime1] = (short)var35Lifetime1;
                       var35Lifetime1 = var25[var34];
                       if (var35Lifetime1 < 0) {
-                        fieldTemp$30 = no.field_b;
-                        no.field_b = no.field_b + 1;
+                        fieldTemp$30 = MultiplayerLobbyState.field_b;
+                        MultiplayerLobbyState.field_b = MultiplayerLobbyState.field_b + 1;
                         var35Lifetime1 = fieldTemp$30;
                         var25[var34] = fieldTemp$30;
                         lf.field_z[var35Lifetime1] = param17[var34];
@@ -867,8 +867,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 return;
               }
               if (0 > var35Lifetime1Lifetime1) {
-                fieldTemp$42 = jd.field_d;
-                jd.field_d = jd.field_d + 1;
+                fieldTemp$42 = RegistrationAndRespawnUi.field_d;
+                RegistrationAndRespawnUi.field_d = RegistrationAndRespawnUi.field_d + 1;
                 var35Lifetime1Lifetime1 = fieldTemp$42;
                 var24[var34] = fieldTemp$42;
                 kh.field_c[var35Lifetime1Lifetime1] = param17[var34];
@@ -878,8 +878,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
               qp.field_g[var39Lifetime1Lifetime1] = var35Lifetime1Lifetime1;
               var35Lifetime1Lifetime1 = var25[var34];
               if (0 > var35Lifetime1Lifetime1) {
-                fieldTemp$43 = no.field_b;
-                no.field_b = no.field_b + 1;
+                fieldTemp$43 = MultiplayerLobbyState.field_b;
+                MultiplayerLobbyState.field_b = MultiplayerLobbyState.field_b + 1;
                 var35Lifetime1Lifetime1 = fieldTemp$43;
                 var25[var34] = fieldTemp$43;
                 lf.field_z[var35Lifetime1Lifetime1] = param17[var34];
@@ -890,8 +890,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
               var34 = param8[var39Lifetime1Lifetime1];
               var35Lifetime1Lifetime1 = var24[var34];
               if (var35Lifetime1Lifetime1 < 0) {
-                fieldTemp$44 = jd.field_d;
-                jd.field_d = jd.field_d + 1;
+                fieldTemp$44 = RegistrationAndRespawnUi.field_d;
+                RegistrationAndRespawnUi.field_d = RegistrationAndRespawnUi.field_d + 1;
                 var35Lifetime1Lifetime1 = fieldTemp$44;
                 var24[var34] = fieldTemp$44;
                 kh.field_c[var35Lifetime1Lifetime1] = param17[var34];
@@ -901,8 +901,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
               pd.field_a[var39Lifetime1Lifetime1] = var35Lifetime1Lifetime1;
               var35Lifetime1Lifetime1 = var25[var34];
               if (var35Lifetime1Lifetime1 < 0) {
-                fieldTemp$45 = no.field_b;
-                no.field_b = no.field_b + 1;
+                fieldTemp$45 = MultiplayerLobbyState.field_b;
+                MultiplayerLobbyState.field_b = MultiplayerLobbyState.field_b + 1;
                 var35Lifetime1Lifetime1 = fieldTemp$45;
                 var25[var34] = fieldTemp$45;
                 lf.field_z[var35Lifetime1Lifetime1] = param17[var34];
@@ -913,8 +913,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
               var34 = param12[var39Lifetime1Lifetime1];
               var35Lifetime1Lifetime1 = var24[var34];
               if (0 > var35Lifetime1Lifetime1) {
-                fieldTemp$46 = jd.field_d;
-                jd.field_d = jd.field_d + 1;
+                fieldTemp$46 = RegistrationAndRespawnUi.field_d;
+                RegistrationAndRespawnUi.field_d = RegistrationAndRespawnUi.field_d + 1;
                 var35Lifetime1Lifetime1 = fieldTemp$46;
                 var24[var34] = fieldTemp$46;
                 kh.field_c[var35Lifetime1Lifetime1] = param17[var34];
@@ -924,8 +924,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
               TextFieldValidator.field_k[var39Lifetime1Lifetime1] = var35Lifetime1Lifetime1;
               var35Lifetime1Lifetime1 = var25[var34];
               if (var35Lifetime1Lifetime1 < 0) {
-                fieldTemp$47 = no.field_b;
-                no.field_b = no.field_b + 1;
+                fieldTemp$47 = MultiplayerLobbyState.field_b;
+                MultiplayerLobbyState.field_b = MultiplayerLobbyState.field_b + 1;
                 var35Lifetime1Lifetime1 = fieldTemp$47;
                 var25[var34] = fieldTemp$47;
                 lf.field_z[var35Lifetime1Lifetime1] = param17[var34];
@@ -1051,7 +1051,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static UiPanel a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, BitmapFont param7, int param8, int param9, int param10, int param11, int param12) {
+    final static UiPanel createWidgetColorTheme(int param0, int param1, int param2, int param3, int param4, int param5, int param6, BitmapFont param7, int param8, int param9, int param10, int param11, int param12) {
         UiPanel var13 = null;
         RuntimeException var13_ref = null;
         UiPanel stackIn_4_0 = null;
@@ -1087,14 +1087,14 @@ final class DiskArchiveRequest extends ArchiveRequest {
         }
     }
 
-    public static void j(int param0) {
+    public static void clearRenderScratchReferences(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {
           field_I = null;
           field_J = null;
           if (param0 > -120) {
-            DiskArchiveRequest.a(57, -73, 44, 92, 52, -107, 58, (BitmapFont) null, -88, 65, 75, 44, 36);
+            DiskArchiveRequest.createWidgetColorTheme(57, -73, 44, 92, 52, -107, 58, (BitmapFont) null, -88, 65, 75, 44, 36);
           }
           field_G = null;
           field_K = null;

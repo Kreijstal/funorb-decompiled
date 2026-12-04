@@ -23,7 +23,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
         }
     }
 
-    final static boolean a(boolean param0, CharSequence param1, byte param2) {
+    final static boolean isValidDisplayName(boolean param0, CharSequence param1, byte param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

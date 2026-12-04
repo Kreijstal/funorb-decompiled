@@ -117,7 +117,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
           var2Lifetime1 = var3;
           var3.field_c = rr.field_D;
           var3.field_o = lf.field_A[6];
-          var2Lifetime1.field_D = qj.field_b;
+          var2Lifetime1.field_D = AccountFormValue.field_b;
           var2Lifetime1.clearGeometryCaches();
           return var2Lifetime1;
         }
@@ -499,7 +499,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
                     break;
                   case 9:
                     this.requestAvatarAnimation(17, (byte) -36);
-                    DraggableWidgetContainer.a(1, 500, 10, 1);
+                    DraggableWidgetContainer.playIndexedGameSample(1, 500, 10, 1);
                     var5 = 1;
                     break;
                   case 2:
@@ -537,7 +537,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
                 if (!this.field_y) {
                   mn.b(6, 2);
                 } else {
-                  fr.a(2, 76);
+                  LoopingGameSoundController.startLoopingSampleIfInactive(2, 76);
                 }
                 var6 = param0.getSignedPaintRemaining(-1);
                 if (this.field_l != 20 &&

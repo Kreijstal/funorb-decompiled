@@ -16,7 +16,7 @@ final class sg {
           field_d = -110;
         }
         String var2 = (String) null;
-        ProxySocketConnector.a((String) null, AccountRegistrationPanel.field_S, (byte) 33);
+        ProxySocketConnector.replaceLoginPanel((String) null, AccountRegistrationPanel.field_S, (byte) 33);
     }
 
     public static void a(byte param0) {
@@ -220,7 +220,7 @@ final class sg {
         if (param0 != 81) {
           return;
         }
-        n.field_b.replaceContent(false, new GuestPlayConfirmationForm());
+        SpectatorOverlayResources.field_b.replaceContent(false, new GuestPlayConfirmationForm());
     }
 
     static {

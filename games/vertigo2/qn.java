@@ -10,7 +10,7 @@ final class qn extends IntrusiveNode {
     static String field_v;
     static boolean field_q;
     static int field_u;
-    static v field_y;
+    static LoginCredentialRequest field_y;
     static int field_w;
     static Sprite field_r;
     static String[] field_t;

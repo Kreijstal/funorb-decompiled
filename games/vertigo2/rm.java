@@ -50,7 +50,7 @@ final class rm extends TextureOperator {
     }
 
     final static boolean a(byte param0, long param1, String param2) {
-        tp var4 = null;
+        SocialListPlayerRow var4 = null;
         RuntimeException var4_ref = null;
         boolean stackIn_11_0 = false;
         RuntimeException stackIn_14_0 = null;

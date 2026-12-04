@@ -31,7 +31,7 @@ final class IntrusiveNodeHashTable {
         }
     }
 
-    final static void a(Archive param0, byte param1) {
+    final static void loadAnimatedLogoScene(Archive param0, byte param1) {
         int var3 = 0;
         int var4 = 0;
         jp var5 = null;
@@ -107,12 +107,12 @@ final class IntrusiveNodeHashTable {
         int fieldTemp$0 = 0;
         IntrusiveNode var2;
         int var3;
-        qj var4;
+        AccountFormValue var4;
         IntrusiveNode var5;
         var3 = Vertigo2.field_L ? 1 : 0;
         if (param0 >= -9) {
-          var4 = (qj) null;
-          IntrusiveNodeHashTable.a((qj) null, (qj) null, (byte) -49);
+          var4 = (AccountFormValue) null;
+          IntrusiveNodeHashTable.a((AccountFormValue) null, (AccountFormValue) null, (byte) -49);
         }
         if (this.field_i > 0 &&
           this.field_c != this.field_e[-1 + this.field_i]) {
@@ -133,7 +133,7 @@ final class IntrusiveNodeHashTable {
         return var2;
     }
 
-    final static int a(qj param0, qj param1, byte param2) {
+    final static int a(AccountFormValue param0, AccountFormValue param1, byte param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         String var4 = null;

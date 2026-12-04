@@ -260,7 +260,7 @@ final class cb extends UiPanel {
             this.field_Lb.field_A = 11184810;
             this.field_Lb.field_O = 1;
             this.field_Nb.b(this.field_Lb, 118);
-            this.field_Jb = new UiPanel(0L, param8, tl.field_a);
+            this.field_Jb = new UiPanel(0L, param8, RulesHelpResources.field_a);
             this.field_Jb.field_O = 1;
             this.field_Jb.field_A = 11184810;
             this.field_Nb.b(this.field_Jb, 125);

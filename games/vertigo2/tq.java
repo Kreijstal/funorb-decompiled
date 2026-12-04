@@ -286,7 +286,7 @@ final class tq {
                     var7 = eq.a(var3_longLifetime2, (byte) 89);
                     if (var7 == null) {
                       var7 = new bs(var26, var27, var3_longLifetime2);
-                      ck.field_I.put(var7, var3_longLifetime2, param0 - 1);
+                      ToggleButton.field_I.put(var7, var3_longLifetime2, param0 - 1);
                       gd.field_j.field_Qb = gd.field_j.field_Qb + 1;
                     }
                     var7.field_Rb = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) -11);
@@ -340,7 +340,7 @@ final class tq {
                     RadialSelectorWidget.field_N = ((PacketBuffer) ((Object) var1)).readLong(param0 ^ 31078);
                     return;
                   }
-                  HuffmanCodec.a((Throwable) null, "L1: " + or.a(param0 + 181), 0);
+                  HuffmanCodec.reportClientError((Throwable) null, "L1: " + or.a(param0 + 181), 0);
                   rm.b((byte) -115);
                   return;
                 }
@@ -426,10 +426,10 @@ final class tq {
           }
           if (var2 != 2 &&
             var2 != 3) {
-            sj.field_d = null;
+            MultiplayerRejectionOverlayState.field_d = null;
           } else {
-            if (sj.field_d == null) {
-              sj.field_d = new uh(ol.field_A);
+            if (MultiplayerRejectionOverlayState.field_d == null) {
+              MultiplayerRejectionOverlayState.field_d = new uh(ol.field_A);
             }
           }
           if (var2 != 3) {

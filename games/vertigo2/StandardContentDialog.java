@@ -25,7 +25,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
     }
 
-    public static void m(int param0) {
+    public static void clearDialogResourceReferences(int param0) {
         field_ib = null;
         field_jb = null;
         if (param0 == 11840) {

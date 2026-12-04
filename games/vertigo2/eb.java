@@ -102,7 +102,7 @@ final class eb {
             stackIn_40_0 = var6;
             stackIn_41_1 = !(0 > var4);
             var7Lifetime1 = uc.a(stackIn_40_0, stackIn_41_1, false);
-            var8Lifetime1 = vm.field_c - (var7Lifetime1 >> 1);
+            var8Lifetime1 = CanvasInputAndViewportState.field_c - (var7Lifetime1 >> 1);
             if (0 <= var4) {
               if (var4 == ve.field_d.selectedIndex) {
                 stackIn_45_0 = mq.field_v;

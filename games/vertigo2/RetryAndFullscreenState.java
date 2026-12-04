@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eo extends mo {
+final class RetryAndFullscreenState extends LobbyAndChatMessages {
     static int field_j;
     static tn[] field_l;
     static int field_m;
@@ -9,7 +9,7 @@ final class eo extends mo {
     static java.awt.Frame field_k;
     static String field_n;
 
-    final static void a(int param0, int[][] param1) {
+    final static void setSoftwareRasterTarget(int param0, int[][] param1) {
         if (param0 != 0) {
           return;
         }
