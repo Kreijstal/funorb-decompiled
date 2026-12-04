@@ -123,19 +123,19 @@ final class ll {
             if (!param1) {
               cn.field_d = null;
               td.field_c = null;
-              bq.field_i = ce.b((byte) -126);
-              if (bq.field_i == null) {
-                bq.field_i = ConfirmedEmailAvailabilityValidator.field_l;
+              EmailLoginCredentials.field_i = ce.b((byte) -126);
+              if (EmailLoginCredentials.field_i == null) {
+                EmailLoginCredentials.field_i = ConfirmedEmailAvailabilityValidator.field_l;
               }
             } else {
               cn.field_d = ConfirmedEmailAvailabilityValidator.field_l;
-              bq.field_i = ConfirmedEmailAvailabilityValidator.field_l;
+              EmailLoginCredentials.field_i = ConfirmedEmailAvailabilityValidator.field_l;
               td.field_c = ce.b((byte) -125);
               if (null != td.field_c) {
                 ca.field_j = -60;
                 Spider.i(22075);
               } else {
-                td.field_c = bq.field_i;
+                td.field_c = EmailLoginCredentials.field_i;
                 ca.field_j = -60;
                 Spider.i(22075);
               }

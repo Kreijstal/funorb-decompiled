@@ -22,7 +22,7 @@ final class MainMenu extends FrontendMenu {
 
     final void f(int param0) {
         int var2_int = 0;
-        ik dupTemp$0 = null;
+        MenuControl dupTemp$0 = null;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -52,7 +52,7 @@ final class MainMenu extends FrontendMenu {
 
     final void a(int param0, boolean param1) {
         int stackIn_16_0 = 0;
-        ik stackIn_20_0 = null;
+        MenuControl stackIn_20_0 = null;
         boolean stackIn_21_1 = false;
         int stackIn_26_0 = 0;
         int stackIn_30_0 = 0;
@@ -92,14 +92,14 @@ final class MainMenu extends FrontendMenu {
             }
             stackIn_20_0 = this.field_d[var6];
             stackIn_21_1 = (var6 == this.field_b.field_c);
-            ((ik) (Object) stackIn_20_0).a(stackIn_21_1, var7, 1);
+            ((MenuControl) (Object) stackIn_20_0).drawMenuControl(stackIn_21_1, var7, 1);
           }
           stackIn_26_0 = (5 != this.field_b.field_c) ? 12640511 : 16777215;
           var6Lifetime1 = stackIn_26_0;
           this.a(this.field_d[5], var6Lifetime1, KeyTile.field_m, true);
           stackIn_30_0 = (this.field_b.field_c == 6) ? 16777215 : 12640511;
           var6Lifetime2 = stackIn_30_0;
-          this.a(this.field_d[6], var6Lifetime2, qd.field_r, true);
+          this.a(this.field_d[6], var6Lifetime2, StrongCacheEntry.field_r, true);
           stackIn_34_0 = (this.field_b.field_c == 7) ? 16777215 : 12640511;
           var6Lifetime3 = stackIn_34_0;
           if (MembershipBenefitsMenu.field_h >= 2 &&
@@ -183,7 +183,7 @@ final class MainMenu extends FrontendMenu {
               TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, KeyTile.field_m * 96, 8192);
             }
             if (var2_int == 6 &&
-              var3Lifetime1 != qd.field_r) {
+              var3Lifetime1 != StrongCacheEntry.field_r) {
               ia.a(-658435066, var3Lifetime1);
             }
           } else {
@@ -194,22 +194,22 @@ final class MainMenu extends FrontendMenu {
           }
           if (var2_int == 6 &&
             this.field_b.isLeftPressed(96) &&
-            0 < qd.field_r) {
-            ia.a(-658435066, -8 + qd.field_r);
+            0 < StrongCacheEntry.field_r) {
+            ia.a(-658435066, -8 + StrongCacheEntry.field_r);
           }
           if (var2_int == 6 &&
             this.field_b.isRightPressed(77) &&
-            qd.field_r < 64) {
-            ia.a(-658435066, 8 + qd.field_r);
+            StrongCacheEntry.field_r < 64) {
+            ia.a(-658435066, 8 + StrongCacheEntry.field_r);
           }
           if (var2_int == 6 &&
             this.field_b.isHomePressed(true) &&
-            qd.field_r > 0) {
+            StrongCacheEntry.field_r > 0) {
             ia.a(-658435066, 0);
           }
           if (var2_int == 6 &&
             this.field_b.isEndPressed(-19741) &&
-            qd.field_r < 64) {
+            StrongCacheEntry.field_r < 64) {
             ia.a(-658435066, 64);
           }
           if (var2_int == 7 &&
@@ -261,9 +261,9 @@ final class MainMenu extends FrontendMenu {
     }
 
     private final void a(int param0, byte param1) {
-        ik dupTemp$0 = null;
+        MenuControl dupTemp$0 = null;
         int var3_int = 0;
-        ik dupTemp$1 = null;
+        MenuControl dupTemp$1 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -319,7 +319,7 @@ final class MainMenu extends FrontendMenu {
 
     final void a(byte param0, int param1) {
         int var3_int = 0;
-        ik dupTemp$0 = null;
+        MenuControl dupTemp$0 = null;
         int var4 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3 = null;
@@ -385,7 +385,7 @@ final class MainMenu extends FrontendMenu {
         }
     }
 
-    private final void a(ik param0, int param1, int param2, boolean param3) {
+    private final void a(MenuControl param0, int param1, int param2, boolean param3) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -477,7 +477,7 @@ final class MainMenu extends FrontendMenu {
 
     private final void d(int param0) {
         int var2_int = 0;
-        ik dupTemp$4 = null;
+        MenuControl dupTemp$4 = null;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -556,8 +556,8 @@ final class MainMenu extends FrontendMenu {
         int incrementValue$12 = 0;
         int incrementValue$13 = 0;
         int incrementValue$14 = 0;
-        mh dupTemp$15 = null;
-        mh dupTemp$16 = null;
+        TextMenuButton dupTemp$15 = null;
+        TextMenuButton dupTemp$16 = null;
         int incrementValue$17 = 0;
         int incrementValue$18 = 0;
         int incrementValue$19 = 0;
@@ -582,69 +582,69 @@ final class MainMenu extends FrontendMenu {
         this.field_i = 0;
         this.field_s = new int[12];
         try {
-          this.field_d = new ik[12];
+          this.field_d = new MenuControl[12];
           var1_int = 0;
           var2 = 95;
           incrementValue$10 = var1_int;
           var1_int++;
-          this.field_d[incrementValue$10] = (ik) ((Object) new mh(690, var2, 180, AsyncUrlDownload.field_n, 2));
+          this.field_d[incrementValue$10] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, AsyncUrlDownload.field_n, 2));
           var2 += 26;
           var2 += 10;
           incrementValue$11 = var1_int;
           var1_int++;
-          this.field_d[incrementValue$11] = (ik) ((Object) new mh(690, var2, 180, rh.field_d, 2));
+          this.field_d[incrementValue$11] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, rh.field_d, 2));
           var2 += 26;
           incrementValue$12 = var1_int;
           var1_int++;
-          this.field_d[incrementValue$12] = (ik) ((Object) new mh(690, var2, 180, DebouncedFieldValidator.field_e, 2));
+          this.field_d[incrementValue$12] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, DebouncedFieldValidator.field_e, 2));
           var2 += 26;
           incrementValue$13 = var1_int;
           var1_int++;
-          this.field_d[incrementValue$13] = (ik) ((Object) new mh(690, var2, 180, ResultScenePhase.field_c, 2));
+          this.field_d[incrementValue$13] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, ResultScenePhase.field_c, 2));
           var2 += 26;
           incrementValue$14 = var1_int;
           var1_int++;
-          this.field_d[incrementValue$14] = (ik) ((Object) new mh(690, var2, 180, b.field_d, 2));
+          this.field_d[incrementValue$14] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, WeightedLruCache.field_d, 2));
           var2 += 26;
           var2 += 10;
-          var3 = go.field_l.stringWidth(fa.field_m);
+          var3 = go.field_l.stringWidth(EncodedNameLoginCredentials.field_m);
           var4 = go.field_l.stringWidth(cc.field_b);
           var5 = var3;
           if (var4 > var5) {
             var5 = var4;
           }
           this.field_r = (-79 + (var5 + 180)) / 2;
-          this.field_d[var1_int] = (ik) ((Object) new mh(690, var2, 180, fa.field_m, 0));
+          this.field_d[var1_int] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, EncodedNameLoginCredentials.field_m, 0));
           var2 += 26;
-          dupTemp$15 = (mh) (this.field_d[var1_int]);
+          dupTemp$15 = (TextMenuButton) (this.field_d[var1_int]);
           dupTemp$15.field_k = dupTemp$15.field_k + (-var3 + this.field_r);
           var1_int++;
-          this.field_d[var1_int] = (ik) ((Object) new mh(690, var2, 180, cc.field_b, 0));
+          this.field_d[var1_int] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, cc.field_b, 0));
           var2 += 26;
-          dupTemp$16 = (mh) (this.field_d[var1_int]);
+          dupTemp$16 = (TextMenuButton) (this.field_d[var1_int]);
           dupTemp$16.field_k = dupTemp$16.field_k + (-var4 + this.field_r);
           var1_int++;
-          this.field_d[var1_int] = (ik) ((Object) new mh(690, var2, 180, vl.field_e, 2));
+          this.field_d[var1_int] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, vl.field_e, 2));
           var2 += 26;
           var1_int++;
           var2 += 10;
           incrementValue$17 = var1_int;
           var1_int++;
-          this.field_d[incrementValue$17] = (ik) ((Object) new mh(690, var2, 180, MusicPatchEnvelope.field_h, 2));
+          this.field_d[incrementValue$17] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, MusicPatchEnvelope.field_h, 2));
           var2 += 26;
           incrementValue$18 = var1_int;
           var1_int++;
-          this.field_d[incrementValue$18] = (ik) ((Object) new mh(690, var2, 180, PlayerTileEntity.field_G, 2));
+          this.field_d[incrementValue$18] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, PlayerTileEntity.field_G, 2));
           var2 += 26;
           var2 += 10;
           incrementValue$19 = var1_int;
           var1_int++;
-          this.field_d[incrementValue$19] = (ik) ((Object) new mh(690, var2, 180, nk.field_n, 2));
+          this.field_d[incrementValue$19] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, nk.field_n, 2));
           var2 += 26;
           var2 += 10;
           incrementValue$20 = var1_int;
           var1_int++;
-          this.field_d[incrementValue$20] = (ik) ((Object) new mh(690, var2, 180, AccountRegistrationPanel.field_C, 2));
+          this.field_d[incrementValue$20] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, AccountRegistrationPanel.field_C, 2));
           var2 += 26;
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 12; var1_intLifetime1++) {
             this.field_s[var1_intLifetime1] = this.field_d[var1_intLifetime1].field_d;

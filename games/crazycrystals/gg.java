@@ -44,7 +44,7 @@ final class gg {
             stackIn_2_0 = (PlayerTileAnimation) null;
             return stackIn_2_0;
           }
-          if (param2 instanceof qf) {
+          if (param2 instanceof FallingTileEntity) {
             vl.field_f.a(128, 12 * param0.field_A + param0.field_o * param0.field_m, 12 * param0.field_t + param0.field_s * param0.field_m, 0, (byte) -111);
             stackIn_20_0 = new el(param0, 20);
             return (PlayerTileAnimation) ((Object) stackIn_20_0);
@@ -58,7 +58,7 @@ final class gg {
             stackIn_9_0 = new qo(param0, (Spider) (param2));
             return (PlayerTileAnimation) ((Object) stackIn_9_0);
           }
-          if (param2 instanceof ig) {
+          if (param2 instanceof ExplosionTileOverlay) {
             CrystalTile.field_p.a(128, 12 * param0.field_A + param0.field_m * param0.field_o, param0.field_t * 12 + param0.field_m * param0.field_s, 0, (byte) -111);
             stackIn_12_0 = new uo(param0);
             return (PlayerTileAnimation) ((Object) stackIn_12_0);

@@ -55,7 +55,7 @@ final class KeyTile extends TileOverlay implements Cloneable {
           if (param0 != 23525) {
             this.drawTileForeground(-112, 33, -8, true, -15, -44);
           }
-          stackIn_3_0 = PacketBuffer.a(e.field_a, param1, new KeyTile(this.field_p, new FloorTile(-1)), (byte) -83, qd.field_p);
+          stackIn_3_0 = PacketBuffer.a(e.field_a, param1, new KeyTile(this.field_p, new FloorTile(-1)), (byte) -83, StrongCacheEntry.field_p);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -150,7 +150,7 @@ final class KeyTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final void c(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    final void advanceOverlayAnimation(int param0, int param1, PuzzleTile[][] param2, int param3) {
         byte[] var6 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -216,7 +216,7 @@ final class KeyTile extends TileOverlay implements Cloneable {
           var9 = 0;
           for (var10 = 1; -1 + param6.length > var10; var10++) {
             for (var11_int = 1; var11_int < -1 + param6[0].length; var11_int++) {
-              var9 = var9 + param6[var10][var11_int].a(-9352, var11_int, var10, var15, this.field_p);
+              var9 = var9 + param6[var10][var11_int].unlockMatchingSafe(-9352, var11_int, var10, var15, this.field_p);
             }
           }
           if (param4 >= -87) {
@@ -247,7 +247,7 @@ final class KeyTile extends TileOverlay implements Cloneable {
               mb.field_g = mb.field_g + 300;
               fn.field_j = fn.field_j + 350;
               LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 20;
-              b.field_a = b.field_a + 10;
+              WeightedLruCache.field_a = WeightedLruCache.field_a + 10;
               je.field_j = je.field_j + 10;
               fp.field_a = fp.field_a + 20;
               mb.field_g = mb.field_g + 10;
@@ -263,7 +263,7 @@ final class KeyTile extends TileOverlay implements Cloneable {
               fn.field_j = fn.field_j + wd.field_j;
               LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 40;
               fp.field_a = fp.field_a + 40;
-              b.field_a = b.field_a + 20;
+              WeightedLruCache.field_a = WeightedLruCache.field_a + 20;
               je.field_j = je.field_j + 20;
             }
           }

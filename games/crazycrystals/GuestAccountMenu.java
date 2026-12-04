@@ -36,7 +36,7 @@ final class GuestAccountMenu extends FrontendMenu {
         int stackIn_83_4 = 0;
         BinaryBitmapFont stackIn_85_0 = null;
         String stackIn_86_1 = null;
-        ik stackIn_106_0 = null;
+        MenuControl stackIn_106_0 = null;
         boolean stackIn_107_1 = false;
         int stackIn_110_2 = 0;
         int var2;
@@ -222,7 +222,7 @@ final class GuestAccountMenu extends FrontendMenu {
             } else {
               stackIn_110_2 = 12640511;
             }
-            ((ik) (Object) stackIn_106_0).a(stackIn_107_1, stackIn_110_2, 1);
+            ((MenuControl) (Object) stackIn_106_0).drawMenuControl(stackIn_107_1, stackIn_110_2, 1);
           }
         }
         return;
@@ -347,14 +347,14 @@ final class GuestAccountMenu extends FrontendMenu {
           this.field_h = this.field_h - var8;
           this.field_q = this.field_q - var8;
         }
-        this.field_d = new ik[3];
+        this.field_d = new MenuControl[3];
         if (rc.a(-29)) {
-          this.field_d[0] = (ik) ((Object) new mh(200, var4, 240, AccountServiceResult.field_a, 2));
+          this.field_d[0] = (MenuControl) ((Object) new TextMenuButton(200, var4, 240, AccountServiceResult.field_a, 2));
         }
         if (null != this.field_t) {
-          this.field_d[1] = (ik) ((Object) new mh(200, var5, 240, gm.field_b, 2));
+          this.field_d[1] = (MenuControl) ((Object) new TextMenuButton(200, var5, 240, gm.field_b, 2));
         }
-        this.field_d[2] = (ik) ((Object) new mh(200, var6, 240, ag.field_a, 2));
+        this.field_d[2] = (MenuControl) ((Object) new TextMenuButton(200, var6, 240, ag.field_a, 2));
         return;
     }
 

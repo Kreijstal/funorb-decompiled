@@ -111,7 +111,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               LaserBeamTile.e((byte) 109);
             }
           } else {
-            ib.e(-16);
+            WeightedCacheEntry.e(-16);
           }
           return;
         }
@@ -285,7 +285,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         tp.field_b = param5;
         kj.field_b = param6;
         TileScoreTallyStep.field_e = param0;
-        ik.field_e = param4;
+        MenuControl.field_e = param4;
         this.initializePacketLengths(false);
         qo.c((byte) 107);
         int var10 = -98 % ((-48 - param2) / 38);
@@ -300,7 +300,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var4 = -1 + rk.field_b;
         byte[] var5 = new byte[var4];
         ConfirmedEmailAvailabilityValidator.field_n.readCipheredBytes(var4, 0, 29712, var5);
-        ec.a(var3 != 0, fa.a((byte) -70, var5), le.b((byte) -20), (byte) -17);
+        ec.a(var3 != 0, EncodedNameLoginCredentials.a((byte) -70, var5), le.b((byte) -20), (byte) -17);
     }
 
     private final void readAppletParameters(int param0, int param1, String param2, int param3, byte param4) {
@@ -618,7 +618,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             tp.field_h != null) {
             stackIn_103_0 = !(BallCountStep.field_j);
             stackIn_106_1 = !(BallCountStep.field_j);
-            fa.a(stackIn_103_0, stackIn_106_1, tp.field_h, true);
+            EncodedNameLoginCredentials.a(stackIn_103_0, stackIn_106_1, tp.field_h, true);
           }
           if (PacketBuffer.field_j) {
             hf.a(4);
@@ -641,7 +641,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (FirstCrystalCountStep.field_j == 10) {
           if (0 != SecondCrystalRevealStep.field_g) {
-            ak.field_f = Spider.openDiscardingResourceArchive(ik.field_e, param1 - 15113);
+            ak.field_f = Spider.openDiscardingResourceArchive(MenuControl.field_e, param1 - 15113);
           }
           FirstCrystalCountStep.field_j = 11;
         }

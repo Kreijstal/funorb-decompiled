@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class fa extends mg {
+class EncodedNameLoginCredentials extends LoginCredentials {
     static String field_m;
     static String field_i;
     static String field_k;
@@ -26,7 +26,7 @@ class fa extends mg {
           MouseInputHandler.a(126, param13, param3);
           if (!param2) {
             var18 = (RgbSprite[]) null;
-            fa.a((BitmapFont) null, (BitmapFont) null, true, false, 27, -22, 78, -62, -125, 77, (RgbSprite[]) null, (RgbSprite[]) null, -82, -3, -91, -105, 37);
+            EncodedNameLoginCredentials.a((BitmapFont) null, (BitmapFont) null, true, false, 27, -22, 78, -62, -125, 77, (RgbSprite[]) null, (RgbSprite[]) null, -82, -3, -91, -105, 37);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -61,7 +61,7 @@ class fa extends mg {
         }
     }
 
-    wh a(int param0) {
+    wh getLoginRequestType(int param0) {
         if (param0 != 0) {
           return (wh) null;
         }
@@ -104,7 +104,7 @@ class fa extends mg {
         field_m = null;
     }
 
-    final void a(PacketBuffer param0, byte param1) {
+    final void writeLoginCredentials(PacketBuffer param0, byte param1) {
         try {
           if (param1 < 94) {
             field_m = (String) null;
@@ -120,7 +120,7 @@ class fa extends mg {
         try {
           if (!param3) {
             RgbSprite[] var5 = (RgbSprite[]) null;
-            fa.a((BitmapFont) null, (BitmapFont) null, true, false, 27, -113, -121, 67, 2, -38, (RgbSprite[]) null, (RgbSprite[]) null, 66, -114, 40, 57, 65);
+            EncodedNameLoginCredentials.a((BitmapFont) null, (BitmapFont) null, true, false, 27, -113, -121, 67, 2, -38, (RgbSprite[]) null, (RgbSprite[]) null, 66, -114, 40, 57, 65);
           }
           MusicPatchNode.e(-125);
           qe.field_g.closeAllDialogs((byte) -100);
@@ -132,7 +132,7 @@ class fa extends mg {
         }
     }
 
-    fa(long param0, String param1) {
+    EncodedNameLoginCredentials(long param0, String param1) {
         try {
           this.field_j = param0;
           this.field_l = param1;

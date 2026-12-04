@@ -475,8 +475,8 @@ final class LaserBeamTile extends TileOverlay {
         }
     }
 
-    final PuzzleTile c(int param0) {
-        PuzzleTile discarded$0 = super.c(param0);
+    final PuzzleTile removeTemporaryLaserLayers(int param0) {
+        PuzzleTile discarded$0 = super.removeTemporaryLaserLayers(param0);
         return this.field_l;
     }
 
@@ -531,7 +531,7 @@ final class LaserBeamTile extends TileOverlay {
         }
     }
 
-    final void c(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    final void advanceOverlayAnimation(int param0, int param1, PuzzleTile[][] param2, int param3) {
         try {
           LoginPanel.field_N.a(16, param3 * 12, 12 * param0, 60, (byte) -111);
           if (param1 != 0) {

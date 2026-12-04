@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ig extends TileOverlay {
+class ExplosionTileOverlay extends TileOverlay {
     private RgbSprite[] field_o;
     private boolean field_r;
     static String field_p;
@@ -248,7 +248,7 @@ class ig extends TileOverlay {
         return this.field_r ? 0 : this.field_l.getTileSupportFlags(true, param1);
     }
 
-    ig(PuzzleTile param0, RgbSprite[] param1, PuzzleTile param2, boolean param3) {
+    ExplosionTileOverlay(PuzzleTile param0, RgbSprite[] param1, PuzzleTile param2, boolean param3) {
         super(param2);
         this.field_n = 0;
         try {
@@ -310,7 +310,7 @@ class ig extends TileOverlay {
         field_p = null;
         field_q = null;
         if (param0 != 24) {
-          ig.clearStaticReferences(108);
+          ExplosionTileOverlay.clearStaticReferences(108);
           field_m = null;
           return;
         }

@@ -35,7 +35,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
     final static void a(String param0, boolean param1, String param2, boolean param3) {
         try {
           DialogMessagePane.field_G = param0;
-          ig.field_p = param2;
+          ExplosionTileOverlay.field_p = param2;
           FrameTimer.a(AccountNameAvailabilityValidator.field_i, param1, -13);
           if (param3) {
             String var5 = (String) null;

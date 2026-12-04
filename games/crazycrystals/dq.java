@@ -64,7 +64,7 @@ final class dq extends InteractiveWidget {
     }
 
     final static void a(int param0) {
-        DraggableWidgetContainer.a(true, tm.field_d, 480, 480, bq.field_i[1], 0, bq.field_i[2], 0, (byte) -32, bq.field_i[0]);
+        DraggableWidgetContainer.a(true, tm.field_d, 480, 480, EmailLoginCredentials.field_i[1], 0, EmailLoginCredentials.field_i[2], 0, (byte) -32, EmailLoginCredentials.field_i[0]);
         if (param0 != -26477) {
           byte[] var2 = (byte[]) null;
           dq.a(44, (byte[]) null);

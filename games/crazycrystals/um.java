@@ -27,7 +27,7 @@ abstract class um extends TileScoreTallyStep {
           if (param2 < 74) {
             field_f = 41;
           }
-          BouncyBall.a(param1, 12, qd.field_r, param0);
+          BouncyBall.a(param1, 12, StrongCacheEntry.field_r, param0);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "um.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

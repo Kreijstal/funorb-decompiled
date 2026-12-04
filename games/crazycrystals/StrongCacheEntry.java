@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qd extends ib {
+final class StrongCacheEntry extends WeightedCacheEntry {
     static String field_p;
     static boolean field_q;
     private Object field_o;
@@ -21,11 +21,11 @@ final class qd extends ib {
           ByteArrayPoolSupport.field_b = 100 * param1 / 150;
           return;
         }
-        qd.a(-106, -80);
+        StrongCacheEntry.a(-106, -80);
         ByteArrayPoolSupport.field_b = 100 * param1 / 150;
     }
 
-    qd(Object param0, int param1) {
+    StrongCacheEntry(Object param0, int param1) {
         super(param1);
         try {
           this.field_o = param0;
@@ -34,7 +34,7 @@ final class qd extends ib {
         }
     }
 
-    final boolean h(int param0) {
+    final boolean isSoftCacheEntry(int param0) {
         if (param0 != -964) {
           field_q = true;
           return false;
@@ -42,7 +42,7 @@ final class qd extends ib {
         return false;
     }
 
-    final Object f(int param0) {
+    final Object getCachedValue(int param0) {
         if (param0 != -18088) {
           return (Object) null;
         }

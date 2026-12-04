@@ -7,7 +7,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
     private int field_m;
     static int field_o;
 
-    final void c(boolean param0, boolean param1) {
+    final void initializeOverlayForBoard(boolean param0, boolean param1) {
         if (!param0) {
           ResourceArchive var4 = (ResourceArchive) null;
           CrystalTile.loadArchiveSpriteArray(false, -77, (ResourceArchive) null, -90);
@@ -117,7 +117,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
         return 12;
     }
 
-    final void c(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    final void advanceOverlayAnimation(int param0, int param1, PuzzleTile[][] param2, int param3) {
         RuntimeException var5 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -171,7 +171,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
             ProxyAuthenticationRequiredException.field_c = 1;
           }
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 16;
-          b.field_a = b.field_a - 8;
+          WeightedLruCache.field_a = WeightedLruCache.field_a - 8;
           if (param4 > -87) {
             CrystalTile.clearStaticReferences(-96);
           }
@@ -230,7 +230,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final int d(byte param0) {
+    final int getOverlayCompletionMask(byte param0) {
         if (param0 >= -40) {
           this.getTileSupportFlags(true, true);
           return -2;
@@ -272,7 +272,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
           if (param0 != 23525) {
             field_o = -68;
           }
-          stackIn_3_0 = PacketBuffer.a(Bomb.field_y, param1, new CrystalTile(new FloorTile(-1), this.field_n), (byte) -83, fa.field_k);
+          stackIn_3_0 = PacketBuffer.a(Bomb.field_y, param1, new CrystalTile(new FloorTile(-1), this.field_n), (byte) -83, EncodedNameLoginCredentials.field_k);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

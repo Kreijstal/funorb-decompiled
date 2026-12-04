@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bq extends mg {
+final class EmailLoginCredentials extends LoginCredentials {
     private String field_k;
     static double[] field_i;
     private String field_j;
 
-    final wh a(int param0) {
+    final wh getLoginRequestType(int param0) {
         if (param0 != 0) {
           this.field_j = (String) null;
           return of.field_C;
@@ -22,7 +22,7 @@ final class bq extends mg {
         field_i = (double[]) null;
     }
 
-    bq(String param0, String param1) {
+    EmailLoginCredentials(String param0, String param1) {
         try {
           this.field_j = param0;
           this.field_k = param1;
@@ -31,10 +31,10 @@ final class bq extends mg {
         }
     }
 
-    final void a(PacketBuffer param0, byte param1) {
+    final void writeLoginCredentials(PacketBuffer param0, byte param1) {
         try {
           if (param1 < 94) {
-            bq.a((byte) -15);
+            EmailLoginCredentials.a((byte) -15);
           }
           param0.writePrefixedString(this.field_j, (byte) -105);
           param0.writeBase38String(-16614, this.field_k);

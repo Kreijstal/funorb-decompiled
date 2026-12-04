@@ -44,7 +44,7 @@ final class tf {
         }
     }
 
-    final static void a(boolean param0, byte param1, mg param2, int param3, boolean param4) {
+    final static void a(boolean param0, byte param1, LoginCredentials param2, int param3, boolean param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -65,7 +65,7 @@ final class tf {
           SectorCacheStore.field_c.writeInt(WallTile.field_r[3], -16384);
           lo.a(param1 - 51, SectorCacheStore.field_c);
           SectorCacheStore.field_c.writeShort(-161478600, param3);
-          param2.a(SectorCacheStore.field_c, (byte) 124);
+          param2.writeLoginCredentials(SectorCacheStore.field_c, (byte) 124);
           tp.field_f.position = 0;
           if (!param0) {
             tp.field_f.writeByte(true, 16);

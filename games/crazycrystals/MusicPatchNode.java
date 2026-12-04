@@ -67,7 +67,7 @@ final class MusicPatchNode extends IntrusiveNode {
           if (!ji.f(250)) {
             SoftwareRasterizer.clearRaster();
             AwtRasterBuffer.a(240, param2 ^ -72, 320);
-            bq.drawRasterToCanvas(param1, 0, 0, 4);
+            EmailLoginCredentials.drawRasterToCanvas(param1, 0, 0, 4);
             return;
           }
           if (0 != hp.field_s) {
@@ -75,7 +75,7 @@ final class MusicPatchNode extends IntrusiveNode {
             return;
           }
           AccountRegistrationPanel.a(param0, (byte) 107, false);
-          bq.drawRasterToCanvas(param1, 0, 0, 4);
+          EmailLoginCredentials.drawRasterToCanvas(param1, 0, 0, 4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

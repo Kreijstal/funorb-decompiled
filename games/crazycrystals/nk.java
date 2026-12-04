@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class nk extends ik {
+class nk extends MenuControl {
     static String field_m;
     static String[] field_h;
     static PcmSample field_j;
@@ -10,12 +10,12 @@ class nk extends ik {
     static String field_k;
     static String field_n;
 
-    void a(boolean param0, int param1, int param2) {
+    void drawMenuControl(boolean param0, int param1, int param2) {
         if (param2 == 1) {
           go.field_l.drawString(this.field_i, this.field_a, 15 + this.field_d, param1, -1);
           return;
         }
-        this.a(true, 102, -32);
+        this.drawMenuControl(true, 102, -32);
         go.field_l.drawString(this.field_i, this.field_a, 15 + this.field_d, param1, -1);
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class mg {
+abstract class LoginCredentials {
     static RgbSprite[] field_b;
     static String field_h;
     static PcmSample field_d;
@@ -11,9 +11,9 @@ abstract class mg {
     static ResourceArchive field_g;
     static String field_f;
 
-    abstract void a(PacketBuffer param0, byte param1);
+    abstract void writeLoginCredentials(PacketBuffer param0, byte param1);
 
-    abstract wh a(int param0);
+    abstract wh getLoginRequestType(int param0);
 
     public static void resetStaticState(int param0) {
         if (param0 < -86) {
@@ -55,7 +55,7 @@ abstract class mg {
             StickyBall.field_v[9] = 12;
           }
           if (param0 >= -99) {
-            mg.resetStaticState(-23);
+            LoginCredentials.resetStaticState(-23);
           }
           for (var2_int = 0; var2_int < 4; var2_int++) {
             if (null == le.field_g[var2_int]) {

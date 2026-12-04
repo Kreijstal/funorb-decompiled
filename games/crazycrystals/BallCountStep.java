@@ -77,7 +77,7 @@ final class BallCountStep extends nf {
                 BallCountStep.releaseDeclaredStaticReferences(-48);
               }
               if (null == ModalDialogHost.field_z[0]) {
-                ModalDialogHost.field_z[0] = b.a(0, (InputStream) ((Object) new ByteArrayInputStream(ba.field_k.getFileByName(7693, "tutorial.ccl", ""))), qp.field_g);
+                ModalDialogHost.field_z[0] = WeightedLruCache.a(0, (InputStream) ((Object) new ByteArrayInputStream(ba.field_k.getFileByName(7693, "tutorial.ccl", ""))), qp.field_g);
                 vp.a(125);
               }
               if (mo.field_l > 0) {
@@ -92,17 +92,17 @@ final class BallCountStep extends nf {
                   if (var1 == null) {
                     return;
                   }
-                  ModalDialogHost.field_z[1] = b.a(oe.bitwiseXor(param0, -9762), (InputStream) ((Object) new ByteArrayInputStream(mg.field_g.getFileByNameWithKeys(false, var7, "puzzle1p.ccl", ""))), MirrorTile.field_r);
-                  ModalDialogHost.field_z[2] = b.a(0, (InputStream) ((Object) new ByteArrayInputStream(mg.field_g.getFileByNameWithKeys(false, var7, "puzzle2p.ccl", ""))), GameCanvas.field_e);
-                  ModalDialogHost.field_z[3] = b.a(param0 + 9762, (InputStream) ((Object) new ByteArrayInputStream(mg.field_g.getFileByNameWithKeys(false, var7, "puzzle3p.ccl", ""))), ArchiveIndex.field_c);
-                  ModalDialogHost.field_z[4] = b.a(0, (InputStream) ((Object) new ByteArrayInputStream(mg.field_g.getFileByNameWithKeys(false, var7, "arcade1p.ccl", ""))), FloatingScoreLabel.field_k);
+                  ModalDialogHost.field_z[1] = WeightedLruCache.a(oe.bitwiseXor(param0, -9762), (InputStream) ((Object) new ByteArrayInputStream(LoginCredentials.field_g.getFileByNameWithKeys(false, var7, "puzzle1p.ccl", ""))), MirrorTile.field_r);
+                  ModalDialogHost.field_z[2] = WeightedLruCache.a(0, (InputStream) ((Object) new ByteArrayInputStream(LoginCredentials.field_g.getFileByNameWithKeys(false, var7, "puzzle2p.ccl", ""))), GameCanvas.field_e);
+                  ModalDialogHost.field_z[3] = WeightedLruCache.a(param0 + 9762, (InputStream) ((Object) new ByteArrayInputStream(LoginCredentials.field_g.getFileByNameWithKeys(false, var7, "puzzle3p.ccl", ""))), ArchiveIndex.field_c);
+                  ModalDialogHost.field_z[4] = WeightedLruCache.a(0, (InputStream) ((Object) new ByteArrayInputStream(LoginCredentials.field_g.getFileByNameWithKeys(false, var7, "arcade1p.ccl", ""))), FloatingScoreLabel.field_k);
                   pd.field_f = null;
-                  mg.field_g = null;
+                  LoginCredentials.field_g = null;
                   vp.a(105);
                 }
               } else {
                 if (ModalDialogHost.field_z[1] == null) {
-                  ModalDialogHost.field_z[1] = b.a(0, (InputStream) ((Object) new ByteArrayInputStream(ba.field_k.getFileByName(7693, "puzzle1p.ccl", ""))), MirrorTile.field_r);
+                  ModalDialogHost.field_z[1] = WeightedLruCache.a(0, (InputStream) ((Object) new ByteArrayInputStream(ba.field_k.getFileByName(7693, "puzzle1p.ccl", ""))), MirrorTile.field_r);
                   vp.a(param0 ^ -9800);
                 }
               }

@@ -114,7 +114,7 @@ abstract class rl extends TileScoreTallyStep {
         if (param0 == 26) {
           je.field_j = DisplayNameSelectionPanel.field_F;
           LevelProgressUpdate.field_h = sm.field_f;
-          b.field_a = MusicPatchPcmStream.field_n;
+          WeightedLruCache.field_a = MusicPatchPcmStream.field_n;
           fp.field_a = LabeledWidgetContainer.field_F;
           var3 = param2;
           mb.field_g = mb.field_g + var3;

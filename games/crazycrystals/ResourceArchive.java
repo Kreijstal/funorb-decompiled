@@ -399,7 +399,7 @@ final class ResourceArchive {
             var9 = ResultScenePhase.extractBytes((byte) 110, false, this.field_h[param0]);
           }
           try {
-            var36 = b.decompressArchiveContainer(var9, -1);
+            var36 = WeightedLruCache.decompressArchiveContainer(var9, -1);
             var27 = var36;
             var23 = var27;
             var43 = var23;

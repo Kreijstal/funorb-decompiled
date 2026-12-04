@@ -3,7 +3,7 @@
  */
 abstract class FrontendMenu {
     MenuSelectionInput field_b;
-    ik[] field_d;
+    MenuControl[] field_d;
     static int field_a;
     static boolean field_c;
 
@@ -65,7 +65,7 @@ abstract class FrontendMenu {
           return;
         }
         for (var2 = 0; var2 < this.field_d.length; var2++) {
-          this.field_d[var2].a(this.field_b.field_c == var2 ? true : false, this.field_b.field_c != var2 ? 12640511 : 16777215, 1);
+          this.field_d[var2].drawMenuControl(this.field_b.field_c == var2 ? true : false, this.field_b.field_c != var2 ? 12640511 : 16777215, 1);
         }
     }
 
@@ -78,7 +78,7 @@ abstract class FrontendMenu {
         KeyboardInputHandler.a(-1);
         ub.b(0);
         IntrusiveNodeHashTable.a((byte) -127);
-        if (b.b(0)) {
+        if (WeightedLruCache.b(0)) {
           tp.field_f.writeCipheredByte(8, 1);
           ak.a(0, (byte) -48);
         }
@@ -141,7 +141,7 @@ abstract class FrontendMenu {
           if (!ge.b(-120)) {
             this.a((byte) 62);
             if (param0) {
-              this.field_d = (ik[]) null;
+              this.field_d = (MenuControl[]) null;
             }
             return;
           }

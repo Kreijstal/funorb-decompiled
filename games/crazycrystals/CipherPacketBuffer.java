@@ -126,7 +126,7 @@ final class CipherPacketBuffer extends PacketBuffer {
                 var9[var6][var7] = (PuzzleTile) (param4[0][0].clone());
               }
               var9[var6][var7].initializeTilePlacement(393989, var6, var7, var9);
-              var9[var6][var7].b(true, param1);
+              var9[var6][var7].initializeBoardTile(true, param1);
             }
           }
           var7Lifetime1 = 116 % ((param3 - 8) / 32);

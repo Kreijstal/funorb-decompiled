@@ -38,7 +38,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         field_z = (int[][]) null;
     }
 
-    final PuzzleTile e(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    final PuzzleTile resolveEntityTileHazard(int param0, int param1, PuzzleTile[][] param2, int param3) {
         PuzzleTile stackIn_16_0 = null;
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
@@ -77,17 +77,17 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
               fp.field_a = fp.field_a + 256;
               je.field_j = je.field_j + 128;
               LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 256;
-              b.field_a = b.field_a + 128;
+              WeightedLruCache.field_a = WeightedLruCache.field_a + 128;
               ua.field_a.a(256, param1 * 12, 12 * param0, 0, (byte) -111);
               this.field_B = false;
               var6.field_j = (PositionedTileEntity) (this);
-              stackIn_16_0 = this.a(param2, param0, (PuzzleTile) (this), 11460, param1);
+              stackIn_16_0 = this.removeEntityFromTile(param2, param0, (PuzzleTile) (this), 11460, param1);
               return stackIn_16_0;
             }
             break;
           }
           if (param3 < 120) {
-            this.e(-51, 45, (PuzzleTile[][]) null, -88);
+            this.resolveEntityTileHazard(-51, 45, (PuzzleTile[][]) null, -88);
           }
           return (PuzzleTile) (this);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -104,7 +104,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final void a(int param0, DataInputStream param1, int param2, byte param3, int param4) throws IOException {
+    final void readOverlayTileData(int param0, DataInputStream param1, int param2, byte param3, int param4) throws IOException {
         int var6_int = 0;
         int var7 = 0;
         try {
@@ -482,7 +482,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final void a(int param0, PuzzleTile[][] param1, int param2, int param3) {
+    final void initializeOverlayPosition(int param0, PuzzleTile[][] param1, int param2, int param3) {
         try {
           if (param0 != -35) {
             this.field_w = 37;
@@ -521,7 +521,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final boolean g(int param0) {
+    final boolean passesWebUpdatesToUnderlyingTile(int param0) {
         if (param0 != 0) {
           CharSequence var3 = (CharSequence) null;
           StickyBall.a((CharSequence) null, (byte) 26);
@@ -542,7 +542,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         SoftwareRasterizer.addRadialGlow(var16 * var14 + var9, (int)(4.0 * (double)param1) * param2 + (var11 + var15), param3 << 1, 15, PuzzleTile.field_c);
     }
 
-    final PuzzleTile a(PuzzleTile[][] param0, int param1, PuzzleTile param2, int param3, int param4) {
+    final PuzzleTile removeEntityFromTile(PuzzleTile[][] param0, int param1, PuzzleTile param2, int param3, int param4) {
         int var7 = 0;
         PuzzleTile stackIn_14_0 = null;
         PuzzleTile stackIn_16_0 = null;
@@ -570,14 +570,14 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
                   mb.field_g = mb.field_g - 50;
                   mb.field_g = mb.field_g - ArchiveNetworkClient.field_l;
                   wd.field_j = wd.field_j - 1;
-                  b.field_a = b.field_a - 1;
+                  WeightedLruCache.field_a = WeightedLruCache.field_a - 1;
                   je.field_j = je.field_j - 1;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 1;
                   fp.field_a = fp.field_a - 2;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 40;
                   je.field_j = je.field_j + 20;
                   fp.field_a = fp.field_a + 40;
-                  b.field_a = b.field_a + 20;
+                  WeightedLruCache.field_a = WeightedLruCache.field_a + 20;
                   if (BoundedRandomAccessFile.field_e == 0) {
                     ProxyAuthenticationRequiredException.field_d = ProxyAuthenticationRequiredException.field_d | 1 << var7;
                   }
@@ -653,7 +653,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         return mk.field_a;
     }
 
-    final void c(boolean param0, boolean param1) {
+    final void initializeOverlayForBoard(boolean param0, boolean param1) {
         RgbSprite discarded$0 = null;
         if (!param0) {
           discarded$0 = this.i(-72);
@@ -664,7 +664,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         BoundedRandomAccessFile.field_e = BoundedRandomAccessFile.field_e + 1;
     }
 
-    final PuzzleTile a(OffsetEntityTile param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
+    final PuzzleTile finishEntityMove(OffsetEntityTile param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
         RuntimeException var8 = null;
         PuzzleTile stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -678,7 +678,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           if (param4 != 17512) {
             this.field_B = true;
           }
-          stackIn_3_0 = super.a(param0, param1, param2, param3, 17512, param5, param6);
+          stackIn_3_0 = super.finishEntityMove(param0, param1, param2, param3, 17512, param5, param6);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -731,7 +731,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         try {
           StandardContentDialog.field_db.a(64, param4 * 12, param1 * 12, 60, (byte) -111);
           if (param2) {
-            this.e(22, 29, (PuzzleTile[][]) null, 20);
+            this.resolveEntityTileHazard(22, 29, (PuzzleTile[][]) null, 20);
           }
           stackIn_3_0 = super.beginEntityMove(param0, param1, false, param3, param4, param5);
           return stackIn_3_0;

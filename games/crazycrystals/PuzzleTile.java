@@ -13,7 +13,7 @@ abstract class PuzzleTile {
     static String field_f;
     static String field_e;
 
-    void a(PuzzleTile[][] param0, int param1, int param2, int param3) {
+    void runTileInteractionStep(PuzzleTile[][] param0, int param1, int param2, int param3) {
         try {
           if (param3 >= -8) {
             hj var6 = (hj) null;
@@ -52,17 +52,17 @@ abstract class PuzzleTile {
         }
     }
 
-    void a(PlayerTileEntity param0, int param1) {
+    void onPlayerStandingOnTile(PlayerTileEntity param0, int param1) {
         try {
           if (param1 < 126) {
-            this.b(true, false);
+            this.initializeBoardTile(true, false);
           }
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "f.LB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    PuzzleTile c(int param0) {
+    PuzzleTile removeTemporaryLaserLayers(int param0) {
         if (param0 != -1) {
           field_c = (int[]) null;
         }
@@ -71,7 +71,7 @@ abstract class PuzzleTile {
 
     abstract int getTileSupportFlags(boolean param0, boolean param1);
 
-    void a(int param0, boolean param1, int param2, int param3, int param4, int param5) {
+    void drawTileInInset(int param0, boolean param1, int param2, int param3, int param4, int param5) {
         if (param0 >= -104) {
           field_e = (String) null;
         }
@@ -206,7 +206,7 @@ abstract class PuzzleTile {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param5 != -87) {
-            this.a(49, (PuzzleTile[][]) null, true, -64);
+            this.prepareTileForNextTick(49, (PuzzleTile[][]) null, true, -64);
           }
           return this;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -282,7 +282,7 @@ abstract class PuzzleTile {
           if (param0 == -21) {
             return false;
           }
-          this.c(7);
+          this.removeTemporaryLaserLayers(7);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -304,7 +304,7 @@ abstract class PuzzleTile {
         }
     }
 
-    int a(int param0, int param1, int param2, PlayerTileEntity param3, int param4) {
+    int unlockMatchingSafe(int param0, int param1, int param2, PlayerTileEntity param3, int param4) {
         RuntimeException var6 = null;
         hj var7 = null;
         int stackIn_3_0 = 0;
@@ -436,14 +436,14 @@ abstract class PuzzleTile {
         }
     }
 
-    int a(byte param0) {
+    int getTileTerrainTheme(byte param0) {
         if (param0 >= -34) {
           return -14;
         }
         return -1;
     }
 
-    PuzzleTile a(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    PuzzleTile advanceBoardTile(int param0, int param1, PuzzleTile[][] param2, int param3) {
         RuntimeException var5 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -477,7 +477,7 @@ abstract class PuzzleTile {
 
     abstract void drawTile(int param0, int param1, int param2, boolean param3, int param4, int param5);
 
-    PuzzleTile a(int param0, PuzzleTile[][] param1, boolean param2, int param3) {
+    PuzzleTile prepareTileForNextTick(int param0, PuzzleTile[][] param1, boolean param2, int param3) {
         RuntimeException var5 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -502,14 +502,14 @@ abstract class PuzzleTile {
         }
     }
 
-    int d(int param0) {
+    int getBoardCompletionMask(int param0) {
         if (param0 >= -77) {
           this.setTileVariant(-77, 99);
         }
         return -1;
     }
 
-    void a(boolean param0, int param1, boolean param2, int param3, int param4, int param5) {
+    void drawUnderlyingTile(boolean param0, int param1, boolean param2, int param3, int param4, int param5) {
         this.drawTile(param3, 102, param5, param0, param1, param4);
         if (param2) {
           field_h = (String[]) null;
@@ -561,7 +561,7 @@ abstract class PuzzleTile {
         this.field_a = 0;
     }
 
-    abstract void a(int param0, int param1, int param2);
+    abstract void playTileFootstepSound(int param0, int param1, int param2);
 
     boolean canReceiveLaserBeam(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
         RuntimeException var4 = null;
@@ -654,7 +654,7 @@ abstract class PuzzleTile {
         return false;
     }
 
-    void b(boolean param0, boolean param1) {
+    void initializeBoardTile(boolean param0, boolean param1) {
         if (!param0) {
           this.field_b = -80;
         }

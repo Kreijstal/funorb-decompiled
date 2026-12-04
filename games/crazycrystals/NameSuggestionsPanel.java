@@ -105,35 +105,35 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           var4 = fn.a(param0 ^ -31742, param1) ? 1 : 0;
           var5 = new ModelMesh();
           var5.field_n = (short)param1.readBits((byte) -87, 16);
-          var5.field_L = mh.a((byte) -2, param1, 16, var5.field_L);
+          var5.field_L = TextMenuButton.a((byte) -2, param1, 16, var5.field_L);
           if (param0 != -31741) {
             field_z = (String) null;
           }
-          var5.field_G = mh.a((byte) -2, param1, 16, var5.field_G);
-          var5.field_b = mh.a((byte) -2, param1, 16, var5.field_b);
+          var5.field_G = TextMenuButton.a((byte) -2, param1, 16, var5.field_G);
+          var5.field_b = TextMenuButton.a((byte) -2, param1, 16, var5.field_b);
           var5.field_I = (short)param1.readBits((byte) -56, 16);
-          var5.field_K = mh.a((byte) -2, param1, 16, var5.field_K);
-          var5.field_g = mh.a((byte) -2, param1, 16, var5.field_g);
-          var5.field_c = mh.a((byte) -2, param1, 16, var5.field_c);
+          var5.field_K = TextMenuButton.a((byte) -2, param1, 16, var5.field_K);
+          var5.field_g = TextMenuButton.a((byte) -2, param1, 16, var5.field_g);
+          var5.field_c = TextMenuButton.a((byte) -2, param1, 16, var5.field_c);
           if (var3 != 0) {
             var5.field_D = (short)param1.readBits((byte) -73, 16);
-            var5.field_a = mh.a((byte) -2, param1, 16, var5.field_a);
-            var5.field_N = mh.a((byte) -2, param1, 16, var5.field_N);
-            var5.field_u = mh.a((byte) -2, param1, 16, var5.field_u);
-            var5.field_A = mh.a((byte) -2, param1, 16, var5.field_A);
-            var5.field_v = mh.a((byte) -2, param1, 16, var5.field_v);
-            var5.field_R = mh.a((byte) -2, param1, 16, var5.field_R);
+            var5.field_a = TextMenuButton.a((byte) -2, param1, 16, var5.field_a);
+            var5.field_N = TextMenuButton.a((byte) -2, param1, 16, var5.field_N);
+            var5.field_u = TextMenuButton.a((byte) -2, param1, 16, var5.field_u);
+            var5.field_A = TextMenuButton.a((byte) -2, param1, 16, var5.field_A);
+            var5.field_v = TextMenuButton.a((byte) -2, param1, 16, var5.field_v);
+            var5.field_R = TextMenuButton.a((byte) -2, param1, 16, var5.field_R);
           }
           if (var4 != 0) {
             param1.readBits((byte) -94, 16);
-            var5.field_l = mh.a((byte) -2, param1, 16, var5.field_l);
-            var5.field_r = mh.a((byte) -2, param1, 16, var5.field_r);
-            var5.field_J = mh.a((byte) -2, param1, 16, var5.field_J);
-            var5.field_k = mh.a((byte) -2, param1, 16, var5.field_k);
-            var5.field_w = mh.a((byte) -2, param1, 16, var5.field_w);
+            var5.field_l = TextMenuButton.a((byte) -2, param1, 16, var5.field_l);
+            var5.field_r = TextMenuButton.a((byte) -2, param1, 16, var5.field_r);
+            var5.field_J = TextMenuButton.a((byte) -2, param1, 16, var5.field_J);
+            var5.field_k = TextMenuButton.a((byte) -2, param1, 16, var5.field_k);
+            var5.field_w = TextMenuButton.a((byte) -2, param1, 16, var5.field_w);
           }
           if (fn.a(1, param1)) {
-            var5.field_B = mh.a((byte) -2, param1, 16, var5.field_B);
+            var5.field_B = TextMenuButton.a((byte) -2, param1, 16, var5.field_B);
           }
           if (fn.a(param0 ^ -31742, param1)) {
             var5.field_o = Bomb.a(16, 2048, param1, var5.field_o);

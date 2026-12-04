@@ -75,7 +75,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final void a(PuzzleTile[][] param0, int param1, int param2, boolean param3) {
+    final void updateOverlayInteractions(PuzzleTile[][] param0, int param1, int param2, boolean param3) {
         try {
           this.field_p = this.field_x;
           this.field_r = this.field_t;
@@ -139,7 +139,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
 
     final PuzzleTile applyBombBlast(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
         RuntimeException var7 = null;
-        ig stackIn_7_0 = null;
+        ExplosionTileOverlay stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -157,14 +157,14 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
           fp.field_a = fp.field_a + 32;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 32;
           je.field_j = je.field_j + 16;
-          b.field_a = b.field_a + 16;
+          WeightedLruCache.field_a = WeightedLruCache.field_a + 16;
           fn.field_j = fn.field_j + 16;
           mb.field_g = mb.field_g + 16;
           if (param5 != -87) {
             this.field_x = -110;
           }
           FullscreenFocusCanvas.field_c.a(32, param2 * 12, 12 * param1, 0, (byte) -111);
-          stackIn_7_0 = new ig(param0, param4, (PuzzleTile) (this), false);
+          stackIn_7_0 = new ExplosionTileOverlay(param0, param4, (PuzzleTile) (this), false);
           return (PuzzleTile) ((Object) stackIn_7_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -215,7 +215,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
             }
             this.field_x = param1;
             this.field_u = param6;
-            b.field_a = b.field_a + 20;
+            WeightedLruCache.field_a = WeightedLruCache.field_a + 20;
             fp.field_a = fp.field_a + 40;
             je.field_j = je.field_j + 20;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 40;
@@ -273,7 +273,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final void a(PlayerTileEntity param0, int param1) {
+    final void onPlayerStandingOnTile(PlayerTileEntity param0, int param1) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -533,7 +533,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final void a(int param0, PuzzleTile[][] param1, int param2, int param3) {
+    final void initializeOverlayPosition(int param0, PuzzleTile[][] param1, int param2, int param3) {
         this.field_s = param3 & 3;
         if (param0 != -35) {
           return;
@@ -634,7 +634,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
             ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
             fp.field_a = fp.field_a + 2;
             je.field_j = je.field_j + 1;
-            b.field_a = b.field_a + 1;
+            WeightedLruCache.field_a = WeightedLruCache.field_a + 1;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 2;
             param0[param1][param3 - 1].receiveSpiderWebPropagation(120, this.field_p, 0, param0, this.field_w, param1, 1, param3 - 1);
             param0[param1][param3 + 1].receiveSpiderWebPropagation(95, this.field_p, 0, param0, this.field_w, param1, -1, 1 + param3);

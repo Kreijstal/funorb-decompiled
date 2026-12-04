@@ -41,9 +41,9 @@ final class mm {
         int var6 = 0;
         int var2 = 0;
         int var7 = CrazyCrystals.field_B;
-        RgbSprite[] var1 = new RgbSprite[mg.field_a];
+        RgbSprite[] var1 = new RgbSprite[LoginCredentials.field_a];
         int var2Lifetime1;
-        for (var2 = 0; var2 < mg.field_a; var2++) {
+        for (var2 = 0; var2 < LoginCredentials.field_a; var2++) {
           var3 = uo.field_l[var2] * je.field_c[var2];
           var10 = ui.field_c[var2];
           var11 = new int[var3];

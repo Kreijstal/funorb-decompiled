@@ -119,7 +119,7 @@ final class ia extends ScoreModifier {
           param1 = 0;
           if (param0 == -658435066) {
             PlayerTileEntity.field_x.setMasterVolume(-20562, param1 * lc.field_d >> 6);
-            qd.field_r = param1;
+            StrongCacheEntry.field_r = param1;
             return;
           }
           return;
@@ -129,7 +129,7 @@ final class ia extends ScoreModifier {
         }
         if (param0 == -658435066) {
           PlayerTileEntity.field_x.setMasterVolume(-20562, param1 * lc.field_d >> 6);
-          qd.field_r = param1;
+          StrongCacheEntry.field_r = param1;
           return;
         }
     }

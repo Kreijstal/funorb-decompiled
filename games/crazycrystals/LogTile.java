@@ -93,7 +93,7 @@ final class LogTile extends TileOverlay implements Cloneable {
 
     final PuzzleTile applyBombBlast(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
         RuntimeException var7 = null;
-        ig stackIn_3_0 = null;
+        ExplosionTileOverlay stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -106,12 +106,12 @@ final class LogTile extends TileOverlay implements Cloneable {
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 24;
           fp.field_a = fp.field_a + 24;
           je.field_j = je.field_j + 12;
-          b.field_a = b.field_a + 12;
+          WeightedLruCache.field_a = WeightedLruCache.field_a + 12;
           if (param5 != -87) {
             field_m = -6L;
           }
           cn.field_e.a(64, 12 * param2, 12 * param1, 0, (byte) -111);
-          stackIn_3_0 = new ig(param0, bd.field_n, this.field_l, true);
+          stackIn_3_0 = new ExplosionTileOverlay(param0, bd.field_n, this.field_l, true);
           return (PuzzleTile) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

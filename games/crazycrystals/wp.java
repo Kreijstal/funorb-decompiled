@@ -42,7 +42,7 @@ final class wp {
               }
               var3 = var3 + param1;
             }
-            qf.a(var3, param2 - 21861);
+            FallingTileEntity.a(var3, param2 - 21861);
             var7 = ca.a("%3a", param2 - 21862, var3, ":");
             var8 = ca.a("%40", 0, var7, "@");
             var9 = ca.a("%26", 0, var8, "&");

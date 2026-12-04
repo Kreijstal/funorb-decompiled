@@ -149,7 +149,7 @@ final class fe extends ResultScenePhase {
         EditableTextField.field_B = new am(RawPcmStream.createForPlaybackRate(nk.field_j, 100, 0));
         ua.field_a = new am(RawPcmStream.createForPlaybackRate(BallCountStep.field_i, 100, 0));
         TeleportTile.field_n = new am(RawPcmStream.createForPlaybackRate(aq.field_t, 100, 0));
-        tm.field_f = new am(RawPcmStream.createForPlaybackRate(qf.field_w, 100, 0));
+        tm.field_f = new am(RawPcmStream.createForPlaybackRate(FallingTileEntity.field_w, 100, 0));
         for (var1_int = 0; var1_int < 4; var1_int++) {
           il.field_h[var1_int] = new am(RawPcmStream.createForPlaybackRate(TextHotspotBounds.field_i[var1_int], 100, 0));
         }
@@ -159,7 +159,7 @@ final class fe extends ResultScenePhase {
         try {
           AccountServiceResult.field_e = new am(RawPcmStream.createForPlaybackRate(SpiderRevealStep.field_p, 100, 0));
           td.field_e = new am(RawPcmStream.createForPlaybackRate(SpiderCountStep.field_l, 100, 0));
-          AwtRasterBuffer.field_a = new am(RawPcmStream.createForPlaybackRate(mg.field_d, 100, 0));
+          AwtRasterBuffer.field_a = new am(RawPcmStream.createForPlaybackRate(LoginCredentials.field_d, 100, 0));
           dn.field_d = new am(RawPcmStream.createForPlaybackRate(ValidationStatusWidget.field_H, 100, 0));
           wp.field_b = new am(RawPcmStream.createForPlaybackRate(cf.field_f, 100, 0));
           SoundCache.field_h = new am(RawPcmStream.createForPlaybackRate(lm.field_a, 100, 0));

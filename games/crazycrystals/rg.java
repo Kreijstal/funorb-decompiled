@@ -80,7 +80,7 @@ final class rg {
           return;
         }
         try {
-          qd.field_q = false;
+          StrongCacheEntry.field_q = false;
           if (SectorCacheStore.field_a != null &&
             SectorCacheStore.field_a.field_C) {
             if (param1 != 8) {
@@ -99,7 +99,7 @@ final class rg {
               BouncyBall.f((byte) -10);
             }
             if (var3_int != 0) {
-              if (qd.field_q) {
+              if (StrongCacheEntry.field_q) {
                 param0 = AgeValidator.substituteIndexedPlaceholders(new String[]{param0}, am.field_a, param2 + 260);
               }
               if (ContentTransitionDialog.field_U) {

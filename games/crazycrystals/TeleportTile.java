@@ -16,7 +16,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
     static int field_m;
     int field_o;
 
-    final PuzzleTile a(int param0, PuzzleTile[][] param1, boolean param2, int param3) {
+    final PuzzleTile prepareTileForNextTick(int param0, PuzzleTile[][] param1, boolean param2, int param3) {
         RuntimeException var5 = null;
         boolean stackIn_3_1 = false;
         RuntimeException stackIn_7_0 = null;
@@ -41,7 +41,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final void c(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    final void advanceOverlayAnimation(int param0, int param1, PuzzleTile[][] param2, int param3) {
         try {
           if (param1 != 0) {
             PlayerTileEntity var6 = (PlayerTileEntity) null;
@@ -280,7 +280,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 16736352) {
-            this.c(16, -22, (PuzzleTile[][]) null, 4);
+            this.advanceOverlayAnimation(16, -22, (PuzzleTile[][]) null, 4);
           }
           stackIn_3_0 = this.field_l.canEntityMoveIntoTile(16736352, param1, param2, param3, param4, param5, param6, param7);
           return stackIn_3_0;
@@ -341,7 +341,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final void a(int param0, PuzzleTile[][] param1, int param2, int param3) {
+    final void initializeOverlayPosition(int param0, PuzzleTile[][] param1, int param2, int param3) {
         try {
           this.field_s = FrontendMenu.a(48, -(param3 * param3) + param2 * param2, 119);
           if (param0 != -35) {
@@ -352,7 +352,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final void a(int param0, DataInputStream param1, int param2, byte param3, int param4) throws IOException {
+    final void readOverlayTileData(int param0, DataInputStream param1, int param2, byte param3, int param4) throws IOException {
         RuntimeException var6 = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -383,7 +383,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
     final PuzzleTile applyBombBlast(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
         RuntimeException var7 = null;
         PuzzleTile stackIn_6_0 = null;
-        ig stackIn_8_0 = null;
+        ExplosionTileOverlay stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -401,7 +401,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
             return stackIn_6_0;
           }
           FullscreenFocusCanvas.field_c.a(32, param2 * 12, 12 * param1, 0, (byte) -111);
-          stackIn_8_0 = new ig(param0, param4, (PuzzleTile) (this), false);
+          stackIn_8_0 = new ExplosionTileOverlay(param0, param4, (PuzzleTile) (this), false);
           return (PuzzleTile) ((Object) stackIn_8_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

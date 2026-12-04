@@ -57,20 +57,20 @@ final class HoleTile extends PuzzleTile implements Cloneable {
         if (param2 != 24) {
           kj.field_a[this.field_i].drawScaled(param5, param4, 2 * param2, param0 * 2);
           if (null != this.field_j) {
-            this.field_j.a(param0, param5, param2, param4, true);
+            this.field_j.drawEntityInHole(param0, param5, param2, param4, true);
             qc.field_f[this.field_i].drawScaled(param5, param4, 2 * param2, 2 * param0);
           }
         } else {
           if (param0 == 24) {
             kj.field_a[this.field_i].drawOpaque(param5, param4);
             if (null != this.field_j) {
-              this.field_j.a(param0, param5, param2, param4, true);
+              this.field_j.drawEntityInHole(param0, param5, param2, param4, true);
               qc.field_f[this.field_i].draw(param5, param4);
             }
           } else {
             kj.field_a[this.field_i].drawScaled(param5, param4, 2 * param2, param0 * 2);
             if (null != this.field_j) {
-              this.field_j.a(param0, param5, param2, param4, true);
+              this.field_j.drawEntityInHole(param0, param5, param2, param4, true);
               qc.field_f[this.field_i].drawScaled(param5, param4, 2 * param2, 2 * param0);
             }
           }
@@ -191,11 +191,11 @@ final class HoleTile extends PuzzleTile implements Cloneable {
           }
           var3 = new HoleTile(this.field_i);
           if (null == this.field_j) {
-            stackIn_5_0 = PacketBuffer.a(mg.field_h, param1, var3, (byte) -83, LevelLostEntrancePhase.field_e);
+            stackIn_5_0 = PacketBuffer.a(LoginCredentials.field_h, param1, var3, (byte) -83, LevelLostEntrancePhase.field_e);
             return stackIn_5_0;
           }
           var3.field_j = (PositionedTileEntity) (this.field_j.clone());
-          stackIn_7_0 = PacketBuffer.a(mg.field_h, param1, var3, (byte) -83, GameAppletShell.field_j);
+          stackIn_7_0 = PacketBuffer.a(LoginCredentials.field_h, param1, var3, (byte) -83, GameAppletShell.field_j);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -252,7 +252,7 @@ final class HoleTile extends PuzzleTile implements Cloneable {
     final PuzzleTile applyBombBlast(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
         RuntimeException var7 = null;
         PuzzleTile stackIn_2_0 = null;
-        ig stackIn_8_0 = null;
+        ExplosionTileOverlay stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -270,7 +270,7 @@ final class HoleTile extends PuzzleTile implements Cloneable {
             return (PuzzleTile) (this);
           }
           FullscreenFocusCanvas.field_c.a(32, 12 * param2, 12 * param1, 0, (byte) -111);
-          stackIn_8_0 = new ig(param0, param4, (PuzzleTile) (this), false);
+          stackIn_8_0 = new ExplosionTileOverlay(param0, param4, (PuzzleTile) (this), false);
           return (PuzzleTile) ((Object) stackIn_8_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -298,7 +298,7 @@ final class HoleTile extends PuzzleTile implements Cloneable {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void playTileFootstepSound(int param0, int param1, int param2) {
         if (null != this.field_j) {
           AccountServiceResult.field_e.a(128, param2, param1, 60, (byte) -111);
         }

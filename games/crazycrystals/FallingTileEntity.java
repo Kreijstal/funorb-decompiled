@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class qf extends PositionedTileEntity {
+abstract class FallingTileEntity extends PositionedTileEntity {
     static PcmSample field_w;
     boolean field_u;
     private boolean field_v;
@@ -47,7 +47,7 @@ abstract class qf extends PositionedTileEntity {
         wm.a(var4Lifetime1, param0, fl.field_a, param3, 480, 0, 30, 80, 0);
     }
 
-    boolean c(PuzzleTile[][] param0, int param1, byte param2, int param3) {
+    boolean continueAfterLandingImpact(PuzzleTile[][] param0, int param1, byte param2, int param3) {
         RuntimeException var5 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -72,7 +72,7 @@ abstract class qf extends PositionedTileEntity {
         }
     }
 
-    final boolean g(int param0) {
+    final boolean passesWebUpdatesToUnderlyingTile(int param0) {
         if (param0 != 0) {
           this.field_v = false;
           return false;
@@ -112,7 +112,7 @@ abstract class qf extends PositionedTileEntity {
             this.field_l.copyTileAttribution((byte) 89, param2[1 + param1][param3]);
           } else {
             this.field_v = false;
-            stackIn_8_0 = (!this.c(param2, param1, (byte) -31, param3)) ? 0 : 1;
+            stackIn_8_0 = (!this.continueAfterLandingImpact(param2, param1, (byte) -31, param3)) ? 0 : 1;
             var6 = stackIn_8_0;
             param2[1 + param1][param3] = param2[param1 + 1][param3].onFallingObjectImpact(1 + param1, param3, param2, (PuzzleTile) (this), (byte) 12);
             this.copyTileAttribution((byte) 122, param2[1 + param1][param3]);
@@ -120,7 +120,7 @@ abstract class qf extends PositionedTileEntity {
             je.field_j = je.field_j - 1;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 2;
             fp.field_a = fp.field_a - 2;
-            b.field_a = b.field_a - 1;
+            WeightedLruCache.field_a = WeightedLruCache.field_a - 1;
             mb.field_g = mb.field_g - ArchiveNetworkClient.field_l;
             wd.field_j = wd.field_j - 1;
             if (var6 != 0) {
@@ -166,13 +166,13 @@ abstract class qf extends PositionedTileEntity {
     final static void a(String param0, int param1) {
         System.out.println("Error: " + ca.a("\n", 0, param0, "%0a"));
         if (param1 != 1) {
-          qf.h(77);
+          FallingTileEntity.h(77);
         }
     }
 
     final int getEntitySupportFlags(boolean param0, int param1) {
         if (param1 != 0) {
-          qf.h(24);
+          FallingTileEntity.h(24);
           if (this.field_s == 0) {
             return 12;
           }
@@ -218,7 +218,7 @@ abstract class qf extends PositionedTileEntity {
         }
     }
 
-    qf(PuzzleTile param0) {
+    FallingTileEntity(PuzzleTile param0) {
         super(param0);
         this.field_v = false;
         try {
@@ -228,7 +228,7 @@ abstract class qf extends PositionedTileEntity {
         }
     }
 
-    boolean a(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, PlayerTileEntity param5, int param6) {
+    boolean canPlayerPushRestingEntity(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         String var9 = null;
         boolean stackIn_9_0 = false;
@@ -244,7 +244,7 @@ abstract class qf extends PositionedTileEntity {
           }
           if (param1 != -1) {
             var9 = (String) null;
-            qf.a((String) null, 3);
+            FallingTileEntity.a((String) null, 3);
           }
           stackIn_9_0 = ((1 & param3[param2][2 * param4 + param6].getTileSupportFlags(true, false)) != 0);
           return stackIn_9_0;
@@ -279,7 +279,7 @@ abstract class qf extends PositionedTileEntity {
         try {
           var1_int = EditableTextField.field_J[0];
           if (param0 != -30693) {
-            qf.clearDeclaredStaticReferences((byte) 69);
+            FallingTileEntity.clearDeclaredStaticReferences((byte) 69);
           }
           for (var2 = 1; EditableTextField.field_J.length > var2; var2++) {
             var3 = EditableTextField.field_J[var2];
@@ -371,7 +371,7 @@ abstract class qf extends PositionedTileEntity {
         try {
           mb.field_g = mb.field_g + ArchiveNetworkClient.field_l;
           wd.field_j = wd.field_j + 1;
-          b.field_a = b.field_a - 2;
+          WeightedLruCache.field_a = WeightedLruCache.field_a - 2;
           je.field_j = je.field_j - 2;
           fp.field_a = fp.field_a - 4;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 4;
@@ -394,7 +394,7 @@ abstract class qf extends PositionedTileEntity {
         }
     }
 
-    final PuzzleTile a(OffsetEntityTile param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
+    final PuzzleTile finishEntityMove(OffsetEntityTile param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
         RuntimeException var8 = null;
         PuzzleTile stackIn_5_0 = null;
         RuntimeException stackIn_8_0 = null;
@@ -410,7 +410,7 @@ abstract class qf extends PositionedTileEntity {
           if (1 == param5) {
             this.field_v = true;
           }
-          stackIn_5_0 = super.a(param0, param1, param2, param3, 17512, param5, param6);
+          stackIn_5_0 = super.finishEntityMove(param0, param1, param2, param3, 17512, param5, param6);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -511,7 +511,7 @@ abstract class qf extends PositionedTileEntity {
         }
     }
 
-    final PuzzleTile a(int param0, int param1, PuzzleTile[][] param2, int param3, int param4, int param5, PositionedTileEntity param6) {
+    final PuzzleTile onMovingEntityCollision(int param0, int param1, PuzzleTile[][] param2, int param3, int param4, int param5, PositionedTileEntity param6) {
         RuntimeException var8 = null;
         am stackIn_6_0 = null;
         RuntimeException stackIn_11_0 = null;
@@ -522,12 +522,12 @@ abstract class qf extends PositionedTileEntity {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 != -31135) {
-            qf.clearDeclaredStaticReferences((byte) 15);
+            FallingTileEntity.clearDeclaredStaticReferences((byte) 15);
           }
           if (0 == (this.field_o | this.field_s)) {
             fp.field_a = fp.field_a + 10;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 10;
-            b.field_a = b.field_a + 5;
+            WeightedLruCache.field_a = WeightedLruCache.field_a + 5;
             je.field_j = je.field_j + 5;
             mb.field_g = mb.field_g + 12;
             fn.field_j = fn.field_j + 12;

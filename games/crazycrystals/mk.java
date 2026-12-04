@@ -3,7 +3,7 @@
  */
 final class mk {
     static LoginPanel field_b;
-    static mg field_c;
+    static LoginCredentials field_c;
     static RgbSprite field_a;
 
     public final String toString() {
@@ -76,7 +76,7 @@ final class mk {
           }
           var6 = new StringBuilder(var5);
           if (param0 < 62) {
-            field_c = (mg) null;
+            field_c = (LoginCredentials) null;
           }
           for (var7 = param2; var7 < var4_int; var7++) {
             var8 = param1[var7];

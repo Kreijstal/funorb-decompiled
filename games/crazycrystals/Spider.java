@@ -15,7 +15,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
     static int field_v;
     static RgbSprite[] field_x;
 
-    final boolean a(LaserTraceCursor param0, boolean param1, PuzzleTile[][] param2) {
+    final boolean canLaserInteractWithEntity(LaserTraceCursor param0, boolean param1, PuzzleTile[][] param2) {
         RuntimeException var4 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -103,7 +103,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 23525) {
-            this.e(115, 40, (PuzzleTile[][]) null, -25);
+            this.resolveEntityTileHazard(115, 40, (PuzzleTile[][]) null, -25);
           }
           stackIn_3_0 = PacketBuffer.a(ec.field_n, param1, new Spider(new FloorTile(-1), true), (byte) -83, GrowableIntArray.field_c);
           return stackIn_3_0;
@@ -129,7 +129,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         return var2;
     }
 
-    final void a(int param0, PuzzleTile[][] param1, int param2, int param3) {
+    final void initializeOverlayPosition(int param0, PuzzleTile[][] param1, int param2, int param3) {
         try {
           this.field_t = param2;
           this.field_u = param3;
@@ -141,7 +141,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final PuzzleTile e(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    final PuzzleTile resolveEntityTileHazard(int param0, int param1, PuzzleTile[][] param2, int param3) {
         PuzzleTile var5 = null;
         int var6 = 0;
         PuzzleTile stackIn_5_0 = null;
@@ -158,7 +158,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           }
           while (true) {
             if (var5 instanceof LaserBeamTile) {
-              stackIn_5_0 = this.a(param2, param0, (PuzzleTile) (this), 11460, param1);
+              stackIn_5_0 = this.removeEntityFromTile(param2, param0, (PuzzleTile) (this), 11460, param1);
               return stackIn_5_0;
             }
             if (var5 instanceof TileOverlay) {
@@ -191,7 +191,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         return jf.field_a;
     }
 
-    final PuzzleTile a(OffsetEntityTile param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
+    final PuzzleTile finishEntityMove(OffsetEntityTile param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
         RuntimeException var8 = null;
         PuzzleTile stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -204,7 +204,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           je.field_j = je.field_j + 20;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 40;
           fp.field_a = fp.field_a + 40;
-          b.field_a = b.field_a + 20;
+          WeightedLruCache.field_a = WeightedLruCache.field_a + 20;
           this.field_t = param6;
           if (param4 != 17512) {
             Spider.e((byte) -65);
@@ -212,7 +212,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           mb.field_g = mb.field_g - 10;
           fn.field_j = fn.field_j - 10;
           this.field_u = param3;
-          stackIn_3_0 = super.a(param0, param1, param2, param3, 17512, param5, param6);
+          stackIn_3_0 = super.finishEntityMove(param0, param1, param2, param3, 17512, param5, param6);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -253,7 +253,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         try {
           var5 = this;
           if (param1 > -74) {
-            this.e(18, 7, (PuzzleTile[][]) null, -101);
+            this.resolveEntityTileHazard(18, 7, (PuzzleTile[][]) null, -101);
           }
           if (param2 &&
             this.field_p >= 2 * this.field_m) {
@@ -281,7 +281,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final PuzzleTile a(PuzzleTile[][] param0, PuzzleTile param1, int param2, int param3, boolean param4) {
+    final PuzzleTile onMovingEntityLaserHit(PuzzleTile[][] param0, PuzzleTile param1, int param2, int param3, boolean param4) {
         RuntimeException var6 = null;
         PuzzleTile stackIn_2_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -386,7 +386,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         var8 = CrazyCrystals.field_B;
         if (param5 != 4261) {
           var9 = (PuzzleTile) null;
-          this.a((PuzzleTile[][]) null, (PuzzleTile) null, -83, 121, true);
+          this.onMovingEntityLaserHit((PuzzleTile[][]) null, (PuzzleTile) null, -83, 121, true);
         }
         if (0 != this.field_m) {
           if (this.field_B) {
@@ -527,7 +527,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         ia.field_g = (int)(Math.sqrt(var7Lifetime1) * 12.0);
     }
 
-    final void c(boolean param0, boolean param1) {
+    final void initializeOverlayForBoard(boolean param0, boolean param1) {
         if (param1) {
           return;
         }
@@ -553,7 +553,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final PuzzleTile a(PuzzleTile[][] param0, int param1, PuzzleTile param2, int param3, int param4) {
+    final PuzzleTile removeEntityFromTile(PuzzleTile[][] param0, int param1, PuzzleTile param2, int param3, int param4) {
         int var7_int = 0;
         vh dupTemp$0 = null;
         PuzzleTile stackIn_16_0 = null;
@@ -583,13 +583,13 @@ final class Spider extends PositionedTileEntity implements Cloneable {
                   dupTemp$0 = q.field_a[var7_int];
                   dupTemp$0.field_d = dupTemp$0.field_d + 1;
                   fp.field_a = fp.field_a + 5;
-                  b.field_a = b.field_a + 2;
+                  WeightedLruCache.field_a = WeightedLruCache.field_a + 2;
                   je.field_j = je.field_j + 2;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 5;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 4;
                   fp.field_a = fp.field_a + 4;
                   je.field_j = je.field_j + 2;
-                  b.field_a = b.field_a + 2;
+                  WeightedLruCache.field_a = WeightedLruCache.field_a + 2;
                   mb.field_g = mb.field_g + 400;
                   fn.field_j = fn.field_j + 500;
                   fn.field_j = fn.field_j + 20;
@@ -604,8 +604,8 @@ final class Spider extends PositionedTileEntity implements Cloneable {
               ModalDialogHost.field_B = ModalDialogHost.field_B | 8;
             }
           }
-          if (!(param2 instanceof qf) &&
-            !(param2 instanceof ig)) {
+          if (!(param2 instanceof FallingTileEntity) &&
+            !(param2 instanceof ExplosionTileOverlay)) {
             if (param3 != 11460) {
               stackIn_19_0 = (PuzzleTile) null;
               return stackIn_19_0;
@@ -653,7 +653,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final void c(int param0, int param1, int param2) {
+    final void setEntityBoardPosition(int param0, int param1, int param2) {
         this.field_u = param2;
         if (param1 != -5) {
           return;
@@ -721,7 +721,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final PuzzleTile a(int param0, int param1, PuzzleTile[][] param2, int param3, int param4, int param5, PositionedTileEntity param6) {
+    final PuzzleTile onMovingEntityCollision(int param0, int param1, PuzzleTile[][] param2, int param3, int param4, int param5, PositionedTileEntity param6) {
         RuntimeException var8 = null;
         PuzzleTile stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
@@ -737,7 +737,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           if (param3 != -31135) {
             this.updateRestingEntity(78, -21, (PuzzleTile[][]) null, 71);
           }
-          b.field_a = b.field_a + 1;
+          WeightedLruCache.field_a = WeightedLruCache.field_a + 1;
           fp.field_a = fp.field_a + 2;
           je.field_j = je.field_j + 1;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 2;

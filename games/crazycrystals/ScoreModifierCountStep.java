@@ -99,7 +99,7 @@ final class ScoreModifierCountStep extends hk {
         AnimatedScoreTallyPhase var8 = null;
         ScoreModifier var9 = null;
         try {
-          var9 = (ScoreModifier) (vm.field_j[param0].elementAt(ib.field_l[param0]));
+          var9 = (ScoreModifier) (vm.field_j[param0].elementAt(WeightedCacheEntry.field_l[param0]));
           var5 = (18 + (16384 * HighscoreCategoryMenu.field_l[param0] + 73728)) / 37;
           if (var9.field_e < 0) {
             this.field_l = this.field_l + 1;
@@ -121,7 +121,7 @@ final class ScoreModifierCountStep extends hk {
           var7 = var6;
           mb.field_g = mb.field_g - var7;
           pd.field_g[param0] = pd.field_g[param0] + var6;
-          ib.field_l[param0] = ib.field_l[param0] + 1;
+          WeightedCacheEntry.field_l[param0] = WeightedCacheEntry.field_l[param0] + 1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

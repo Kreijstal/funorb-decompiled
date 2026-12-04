@@ -96,7 +96,7 @@ final class ca extends IntrusiveNode {
         int var7;
         rc.field_b[SecondaryNodeDeque.field_c] = param3;
         wp.field_d[SecondaryNodeDeque.field_c] = SecondaryNodeDeque.field_c;
-        mh.field_l[SecondaryNodeDeque.field_c] = param2;
+        TextMenuButton.field_l[SecondaryNodeDeque.field_c] = param2;
         if (param2 >= GuestPlayConfirmationForm.field_F) {
           if (param2 <= uo.field_m) {
             MusicPatch.field_l[SecondaryNodeDeque.field_c] = param0;

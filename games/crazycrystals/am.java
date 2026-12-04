@@ -304,8 +304,8 @@ final class am {
             var6_int = 1;
           }
           if (var6_int == 0) {
-            var8Lifetime2 = (int)(bq.field_i[0] / bq.field_i[2] * 6.0 - 5.5);
-            var9Lifetime1 = (int)(6.0 * (bq.field_i[1] / bq.field_i[2]) - 5.5);
+            var8Lifetime2 = (int)(EmailLoginCredentials.field_i[0] / EmailLoginCredentials.field_i[2] * 6.0 - 5.5);
+            var9Lifetime1 = (int)(6.0 * (EmailLoginCredentials.field_i[1] / EmailLoginCredentials.field_i[2]) - 5.5);
             this.a(param3, param1, var8Lifetime2, param0, param2, -125, var9Lifetime1);
           }
         } else {

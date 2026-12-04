@@ -167,7 +167,7 @@ final class MirrorTile extends TileOverlay implements Cloneable {
         var9 = 0;
         var10 = 0;
         if (this.field_m != 1) {
-          var11 = ig.field_q;
+          var11 = ExplosionTileOverlay.field_q;
         } else {
           var11 = nf.field_g;
         }

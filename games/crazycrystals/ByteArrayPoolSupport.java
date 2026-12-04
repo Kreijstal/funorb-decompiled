@@ -48,34 +48,34 @@ final class ByteArrayPoolSupport {
           var16 = new PacketBuffer(param0);
           var17 = var16;
           var17.position = -2 + param0.length;
-          mg.field_a = var17.readUnsignedShort((byte) -7);
-          MouseWheelInput.field_a = new int[mg.field_a];
-          uo.field_k = new int[mg.field_a];
-          PacketBuffer.field_g = new byte[mg.field_a][];
-          rh.field_a = new boolean[mg.field_a];
-          je.field_c = new int[mg.field_a];
-          ui.field_c = new byte[mg.field_a][];
-          uo.field_l = new int[mg.field_a];
-          var17.position = param0.length - (7 + mg.field_a * 8);
+          LoginCredentials.field_a = var17.readUnsignedShort((byte) -7);
+          MouseWheelInput.field_a = new int[LoginCredentials.field_a];
+          uo.field_k = new int[LoginCredentials.field_a];
+          PacketBuffer.field_g = new byte[LoginCredentials.field_a][];
+          rh.field_a = new boolean[LoginCredentials.field_a];
+          je.field_c = new int[LoginCredentials.field_a];
+          ui.field_c = new byte[LoginCredentials.field_a][];
+          uo.field_l = new int[LoginCredentials.field_a];
+          var17.position = param0.length - (7 + LoginCredentials.field_a * 8);
           SecondaryIntrusiveDeque.field_c = var17.readUnsignedShort((byte) -7);
           if (!param1) {
             ByteArrayPoolSupport.acquireByteArray((byte) 24, 15);
           }
           bo.field_o = var17.readUnsignedShort((byte) -7);
           var3 = (255 & var17.readUnsignedByte(255)) + 1;
-          for (var4 = 0; mg.field_a > var4; var4++) {
+          for (var4 = 0; LoginCredentials.field_a > var4; var4++) {
             uo.field_k[var4] = var16.readUnsignedShort((byte) -7);
           }
-          for (var4Lifetime1 = 0; mg.field_a > var4Lifetime1; var4Lifetime1++) {
+          for (var4Lifetime1 = 0; LoginCredentials.field_a > var4Lifetime1; var4Lifetime1++) {
             MouseWheelInput.field_a[var4Lifetime1] = var17.readUnsignedShort((byte) -7);
           }
-          for (var4Lifetime2 = 0; mg.field_a > var4Lifetime2; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; LoginCredentials.field_a > var4Lifetime2; var4Lifetime2++) {
             uo.field_l[var4Lifetime2] = var17.readUnsignedShort((byte) -7);
           }
-          for (var4Lifetime3 = 0; var4Lifetime3 < mg.field_a; var4Lifetime3++) {
+          for (var4Lifetime3 = 0; var4Lifetime3 < LoginCredentials.field_a; var4Lifetime3++) {
             je.field_c[var4Lifetime3] = var17.readUnsignedShort((byte) -7);
           }
-          var17.position = -(mg.field_a * 8) - 7 + (param0.length - var3 * 3 + 3);
+          var17.position = -(LoginCredentials.field_a * 8) - 7 + (param0.length - var3 * 3 + 3);
           BouncyBall.field_z = new int[var3];
           for (var4Lifetime4 = 1; var3 > var4Lifetime4; var4Lifetime4++) {
             BouncyBall.field_z[var4Lifetime4] = var17.readUnsignedMedium(false);
@@ -84,7 +84,7 @@ final class ByteArrayPoolSupport {
             }
           }
           var17.position = 0;
-          for (var4Lifetime5 = 0; mg.field_a > var4Lifetime5; var4Lifetime5++) {
+          for (var4Lifetime5 = 0; LoginCredentials.field_a > var4Lifetime5; var4Lifetime5++) {
             var5 = uo.field_l[var4Lifetime5];
             var6 = je.field_c[var4Lifetime5];
             var7 = var5 * var6;
@@ -220,6 +220,6 @@ final class ByteArrayPoolSupport {
     }
 
     static {
-        qd.a(-82, 50);
+        StrongCacheEntry.a(-82, 50);
     }
 }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class ik {
+abstract class MenuControl {
     int field_a;
     int field_b;
     static int field_e;
@@ -44,7 +44,7 @@ abstract class ik {
           }
           if (param1 != -76) {
             var10 = (String) null;
-            ik.a((String) null, (byte) 127, 'ﾸ');
+            MenuControl.a((String) null, (byte) 127, 'ﾸ');
           }
           var4[var3_int] = param0.substring(var6);
           stackIn_10_0 = var4;
@@ -75,13 +75,13 @@ abstract class ik {
     final boolean a(int param0) {
         boolean stackIn_8_0 = false;
         if (param0 >= -59) {
-          this.a(false, -29, -81);
+          this.drawMenuControl(false, -29, -81);
         }
         stackIn_8_0 = (this.field_a <= to.field_a) && (to.field_a < this.field_b + this.field_a) && (ProfileDataRequest.field_h >= this.field_d) && (this.field_d + this.field_c > ProfileDataRequest.field_h);
         return stackIn_8_0;
     }
 
-    abstract void a(boolean param0, int param1, int param2);
+    abstract void drawMenuControl(boolean param0, int param1, int param2);
 
     public static void resetStaticState(byte param0) {
         if (param0 <= 99) {

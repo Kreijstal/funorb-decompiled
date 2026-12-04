@@ -23,7 +23,7 @@ final class uf {
           if (~this.field_g == ~BoundedRandomAccessFile.field_i) {
             return 1;
           }
-          if (mh.field_h == 2 &&
+          if (TextMenuButton.field_h == 2 &&
             HighscoreCategoryMenu.a((byte) -126, this.field_b)) {
             return 1;
           }
@@ -38,7 +38,7 @@ final class uf {
         if (~this.field_g == ~BoundedRandomAccessFile.field_i) {
           return 1;
         }
-        if (mh.field_h == 2 &&
+        if (TextMenuButton.field_h == 2 &&
           HighscoreCategoryMenu.a((byte) -126, this.field_b)) {
           return 1;
         }

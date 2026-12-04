@@ -304,14 +304,14 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           }
           if (var2 != 1) {
             if (var2 == 2) {
-              if (1 == mh.field_h) {
-                mh.field_h = 2;
+              if (1 == TextMenuButton.field_h) {
+                TextMenuButton.field_h = 2;
               }
               return;
             }
             if (var2 == 3) {
-              if (2 == mh.field_h) {
-                mh.field_h = 1;
+              if (2 == TextMenuButton.field_h) {
+                TextMenuButton.field_h = 1;
               }
               return;
             }
@@ -320,7 +320,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               jj.a(4);
               return;
             }
-            mh.field_h = 1;
+            TextMenuButton.field_h = 1;
             var3 = var1.readString(111);
             NameSuggestionsPanel.field_z = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(255);

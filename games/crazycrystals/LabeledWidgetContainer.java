@@ -34,9 +34,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           if (param2) {
             field_E = -34;
           }
-          if (null == mh.field_l ||
-            !(mh.field_l.length >= param0)) {
-            mh.field_l = new int[param0 * 2];
+          if (null == TextMenuButton.field_l ||
+            !(TextMenuButton.field_l.length >= param0)) {
+            TextMenuButton.field_l = new int[param0 * 2];
           }
           if (MusicPatch.field_l == null ||
             !(param0 <= MusicPatch.field_l.length)) {
@@ -95,9 +95,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             if (param2) {
               field_E = -34;
             }
-            if (null == mh.field_l ||
-              !(mh.field_l.length >= param0)) {
-              mh.field_l = new int[param0 * 2];
+            if (null == TextMenuButton.field_l ||
+              !(TextMenuButton.field_l.length >= param0)) {
+              TextMenuButton.field_l = new int[param0 * 2];
             }
             if (MusicPatch.field_l == null ||
               !(param0 <= MusicPatch.field_l.length)) {
@@ -156,9 +156,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             if (param2) {
               field_E = -34;
             }
-            if (null == mh.field_l ||
-              !(mh.field_l.length >= param0)) {
-              mh.field_l = new int[param0 * 2];
+            if (null == TextMenuButton.field_l ||
+              !(TextMenuButton.field_l.length >= param0)) {
+              TextMenuButton.field_l = new int[param0 * 2];
             }
             if (MusicPatch.field_l == null ||
               !(param0 <= MusicPatch.field_l.length)) {

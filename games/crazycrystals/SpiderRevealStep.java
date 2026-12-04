@@ -106,11 +106,11 @@ final class SpiderRevealStep extends rd {
         return (ScoreTallyStep) ((Object) new ScoreModifierRevealStep());
     }
 
-    final static mg a(int param0, boolean param1, long param2, String param3, String param4) {
+    final static LoginCredentials a(int param0, boolean param1, long param2, String param3, String param4) {
         RuntimeException var6 = null;
         uh stackIn_5_0 = null;
-        bq stackIn_7_0 = null;
-        fa stackIn_11_0 = null;
+        EmailLoginCredentials stackIn_7_0 = null;
+        EncodedNameLoginCredentials stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -120,18 +120,18 @@ final class SpiderRevealStep extends rd {
         try {
           if (param2 == 0L &&
             param4 != null) {
-            stackIn_7_0 = new bq(param4, param3);
-            return (mg) ((Object) stackIn_7_0);
+            stackIn_7_0 = new EmailLoginCredentials(param4, param3);
+            return (LoginCredentials) ((Object) stackIn_7_0);
           }
           if (param1) {
             stackIn_5_0 = new uh(param2, param3);
-            return (mg) ((Object) stackIn_5_0);
+            return (LoginCredentials) ((Object) stackIn_5_0);
           }
           if (param0 != 0) {
             field_o = (ModelMesh[]) null;
           }
-          stackIn_11_0 = new fa(param2, param3);
-          return (mg) ((Object) stackIn_11_0);
+          stackIn_11_0 = new EncodedNameLoginCredentials(param2, param3);
+          return (LoginCredentials) ((Object) stackIn_11_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;

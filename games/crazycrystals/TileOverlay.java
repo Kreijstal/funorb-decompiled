@@ -20,16 +20,16 @@ abstract class TileOverlay extends PuzzleTile {
         }
     }
 
-    final void b(boolean param0, boolean param1) {
-        this.c(param0, param1);
-        this.field_l.b(true, param1);
+    final void initializeBoardTile(boolean param0, boolean param1) {
+        this.initializeOverlayForBoard(param0, param1);
+        this.field_l.initializeBoardTile(true, param1);
     }
 
-    final void a(boolean param0, int param1, boolean param2, int param3, int param4, int param5) {
-        this.field_l.a(param0, param1, param2, param3, param4, param5);
+    final void drawUnderlyingTile(boolean param0, int param1, boolean param2, int param3, int param4, int param5) {
+        this.field_l.drawUnderlyingTile(param0, param1, param2, param3, param4, param5);
     }
 
-    void c(boolean param0, boolean param1) {
+    void initializeOverlayForBoard(boolean param0, boolean param1) {
         if (!param0) {
           field_i = (IndexedSprite[]) null;
         }
@@ -116,7 +116,7 @@ abstract class TileOverlay extends PuzzleTile {
         }
     }
 
-    int d(byte param0) {
+    int getOverlayCompletionMask(byte param0) {
         if (param0 > -40) {
           this.updateTileOverlay((PuzzleTile[][]) null, -105, (byte) 127, 83);
           return -1;
@@ -137,13 +137,13 @@ abstract class TileOverlay extends PuzzleTile {
         }
         try {
           this.field_l = AnimatedResultScene.decodePuzzleTile(param0, param1, param4 + 36, param2, param3);
-          this.a(param1, param3, param2, (byte) -78, param0);
+          this.readOverlayTileData(param1, param3, param2, (byte) -78, param0);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "pn.BC(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 
-    void a(PuzzleTile[][] param0, int param1, int param2, boolean param3) {
+    void updateOverlayInteractions(PuzzleTile[][] param0, int param1, int param2, boolean param3) {
         try {
           if (param3) {
             field_i = (IndexedSprite[]) null;
@@ -153,7 +153,7 @@ abstract class TileOverlay extends PuzzleTile {
         }
     }
 
-    void a(int param0, DataInputStream param1, int param2, byte param3, int param4) throws IOException {
+    void readOverlayTileData(int param0, DataInputStream param1, int param2, byte param3, int param4) throws IOException {
         RuntimeException var6 = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -203,19 +203,19 @@ abstract class TileOverlay extends PuzzleTile {
         }
     }
 
-    void a(PlayerTileEntity param0, int param1) {
+    void onPlayerStandingOnTile(PlayerTileEntity param0, int param1) {
         try {
           if (param1 <= 126) {
             field_i = (IndexedSprite[]) null;
           }
-          this.field_l.a(param0, 127);
+          this.field_l.onPlayerStandingOnTile(param0, 127);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "pn.LB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final void a(PuzzleTile[][] param0, int param1, int param2, int param3) {
-        this.field_l.a(param0, param1, param2, -93);
+    final void runTileInteractionStep(PuzzleTile[][] param0, int param1, int param2, int param3) {
+        this.field_l.runTileInteractionStep(param0, param1, param2, -93);
         if (this.field_j) {
           return;
         }
@@ -223,7 +223,7 @@ abstract class TileOverlay extends PuzzleTile {
           if (param3 > -8) {
             field_i = (IndexedSprite[]) null;
           }
-          this.a(param0, param1, param2, false);
+          this.updateOverlayInteractions(param0, param1, param2, false);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "pn.IB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
@@ -235,19 +235,19 @@ abstract class TileOverlay extends PuzzleTile {
         return var1;
     }
 
-    final void a(int param0, boolean param1, int param2, int param3, int param4, int param5) {
-        this.field_l.a(-116, param1, param2, param3, param4, param5);
+    final void drawTileInInset(int param0, boolean param1, int param2, int param3, int param4, int param5) {
+        this.field_l.drawTileInInset(-116, param1, param2, param3, param4, param5);
         this.drawTileForeground(-94, param2, param5, param1, param3, param4);
         if (param0 > -104) {
-          this.a(-25, -57, 24);
+          this.playTileFootstepSound(-25, -57, 24);
         }
     }
 
-    final void a(int param0, int param1, int param2) {
-        this.field_l.a(param0, param1, param2);
+    final void playTileFootstepSound(int param0, int param1, int param2) {
+        this.field_l.playTileFootstepSound(param0, param1, param2);
     }
 
-    void a(int param0, PuzzleTile[][] param1, int param2, int param3) {
+    void initializeOverlayPosition(int param0, PuzzleTile[][] param1, int param2, int param3) {
         try {
           if (param0 != -35) {
             this.field_j = false;
@@ -263,18 +263,18 @@ abstract class TileOverlay extends PuzzleTile {
           return;
         }
         try {
-          this.a(-35, param3, param2, param1);
+          this.initializeOverlayPosition(-35, param3, param2, param1);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "pn.UB(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final int d(int param0) {
+    final int getBoardCompletionMask(int param0) {
         if (param0 <= -77) {
-          return this.field_l.d(-79) & this.d((byte) -50);
+          return this.field_l.getBoardCompletionMask(-79) & this.getOverlayCompletionMask((byte) -50);
         }
-        this.a(-116, (PuzzleTile[][]) null, true, 66);
-        return this.field_l.d(-79) & this.d((byte) -50);
+        this.prepareTileForNextTick(-116, (PuzzleTile[][]) null, true, 66);
+        return this.field_l.getBoardCompletionMask(-79) & this.getOverlayCompletionMask((byte) -50);
     }
 
     final void refreshTileBoardState(int param0, int param1, PuzzleTile[][] param2, int param3) {
@@ -283,13 +283,13 @@ abstract class TileOverlay extends PuzzleTile {
           if (param0 < 24) {
             this.receiveSpiderWebPropagation(-115, -9, -27, (PuzzleTile[][]) null, -113, -120, -81, -14);
           }
-          this.c(param1, 0, param2, param3);
+          this.advanceOverlayAnimation(param1, 0, param2, param3);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "pn.CC(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
-    PuzzleTile a(int param0, PuzzleTile[][] param1, boolean param2, int param3) {
+    PuzzleTile prepareTileForNextTick(int param0, PuzzleTile[][] param1, boolean param2, int param3) {
         RuntimeException var5 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
@@ -298,7 +298,7 @@ abstract class TileOverlay extends PuzzleTile {
         try {
           this.field_j = false;
           this.field_k = false;
-          this.field_l = this.field_l.a(param0, param1, param2, param3);
+          this.field_l = this.field_l.prepareTileForNextTick(param0, param1, param2, param3);
           return (PuzzleTile) (this);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -316,7 +316,7 @@ abstract class TileOverlay extends PuzzleTile {
 
     abstract void drawTileForeground(int param0, int param1, int param2, boolean param3, int param4, int param5);
 
-    final int a(int param0, int param1, int param2, PlayerTileEntity param3, int param4) {
+    final int unlockMatchingSafe(int param0, int param1, int param2, PlayerTileEntity param3, int param4) {
         RuntimeException var6 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -327,7 +327,7 @@ abstract class TileOverlay extends PuzzleTile {
           if (param0 != -9352) {
             this.receiveSpiderWebSpread(103, (byte) 60, 20);
           }
-          stackIn_3_0 = this.field_l.a(-9352, param1, param2, param3, param4);
+          stackIn_3_0 = this.field_l.unlockMatchingSafe(-9352, param1, param2, param3, param4);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -343,7 +343,7 @@ abstract class TileOverlay extends PuzzleTile {
         }
     }
 
-    final PuzzleTile a(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    final PuzzleTile advanceBoardTile(int param0, int param1, PuzzleTile[][] param2, int param3) {
         RuntimeException var5 = null;
         PuzzleTile stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
@@ -351,9 +351,9 @@ abstract class TileOverlay extends PuzzleTile {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          this.field_l = this.field_l.a(110, param1, param2, param3);
+          this.field_l = this.field_l.advanceBoardTile(110, param1, param2, param3);
           if (param0 <= 106) {
-            this.a(-114, (PuzzleTile[][]) null, false, 61);
+            this.prepareTileForNextTick(-114, (PuzzleTile[][]) null, false, 61);
           }
           if (!this.field_j &&
             !this.field_k) {
@@ -381,8 +381,8 @@ abstract class TileOverlay extends PuzzleTile {
         this.drawTileForeground(-9, param2, param0, param3, param5, param4);
     }
 
-    PuzzleTile c(int param0) {
-        this.field_l = this.field_l.c(param0);
+    PuzzleTile removeTemporaryLaserLayers(int param0) {
+        this.field_l = this.field_l.removeTemporaryLaserLayers(param0);
         return (PuzzleTile) (this);
     }
 
@@ -399,7 +399,7 @@ abstract class TileOverlay extends PuzzleTile {
         return (PuzzleTile) (this);
     }
 
-    void c(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    void advanceOverlayAnimation(int param0, int param1, PuzzleTile[][] param2, int param3) {
         try {
           if (param1 != 0) {
             this.receiveSpiderWebSpread(3, (byte) -106, -30);

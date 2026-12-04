@@ -205,17 +205,17 @@ final class LevelSelectionMenu extends FrontendMenu {
           if (jk.field_g[param3] < jk.field_g[param0]) {
             return false;
           }
-          if (mh.field_l[param0] < mh.field_l[param3]) {
+          if (TextMenuButton.field_l[param0] < TextMenuButton.field_l[param3]) {
             return true;
           }
-          if (mh.field_l[param3] < mh.field_l[param0]) {
+          if (TextMenuButton.field_l[param3] < TextMenuButton.field_l[param0]) {
             return false;
           }
         } else {
-          if (mh.field_l[param3] > mh.field_l[param0]) {
+          if (TextMenuButton.field_l[param3] > TextMenuButton.field_l[param0]) {
             return true;
           }
-          if (mh.field_l[param3] < mh.field_l[param0]) {
+          if (TextMenuButton.field_l[param3] < TextMenuButton.field_l[param0]) {
             return false;
           }
           if (jk.field_g[param0] < jk.field_g[param3]) {
@@ -339,7 +339,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         }
         SoftwareRasterizer.resetClip();
         if (StripedProgressWidget.field_x == 20) {
-          go.field_l.drawRightAligned(b.field_b, 611, 54, 16777215, -1);
+          go.field_l.drawRightAligned(WeightedLruCache.field_b, 611, 54, 16777215, -1);
           SoftwareRasterizer.fillRectangle(383, 60, 228, 2, 12640511);
           this.b(this.field_m, 22370, this.field_d.length);
         }
@@ -701,8 +701,8 @@ final class LevelSelectionMenu extends FrontendMenu {
 
     final void updateMenu(boolean param0) {
         int discarded$0 = 0;
-        ik dupTemp$1 = null;
-        ik dupTemp$2 = null;
+        MenuControl dupTemp$1 = null;
+        MenuControl dupTemp$2 = null;
         int stackIn_41_1 = 0;
         int stackIn_59_1 = 0;
         int var2;
@@ -1192,7 +1192,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         this.d(24902);
         this.field_b.field_c = -1;
         var9 = ModalDialogHost.field_z[this.field_r];
-        this.field_d = new ik[5 + this.field_m];
+        this.field_d = new MenuControl[5 + this.field_m];
         for (var3 = 0; this.field_m > var3; var3++) {
           var4 = sm.field_h;
           if (this.f(var3, 4)) {
@@ -1236,22 +1236,22 @@ final class LevelSelectionMenu extends FrontendMenu {
               var7Lifetime5 = CipherPacketBuffer.field_t[3];
             }
           }
-          this.field_d[var3] = (ik) ((Object) new an(-go.field_l.stringWidth(var12) + 410, this.b(var3, -15), var6 + var4, 0, (String) (var7Lifetime5)));
+          this.field_d[var3] = (MenuControl) ((Object) new an(-go.field_l.stringWidth(var12) + 410, this.b(var3, -15), var6 + var4, 0, (String) (var7Lifetime5)));
         }
         if (rc.a(-98)) {
-          this.field_d[this.field_m] = (ik) ((Object) new mh(380, 398, 240, mh.field_m, 2));
-          this.field_d[1 + this.field_m] = (ik) ((Object) new mh(380, 424, 240, AccountServiceResult.field_a, 2));
+          this.field_d[this.field_m] = (MenuControl) ((Object) new TextMenuButton(380, 398, 240, TextMenuButton.field_m, 2));
+          this.field_d[1 + this.field_m] = (MenuControl) ((Object) new TextMenuButton(380, 424, 240, AccountServiceResult.field_a, 2));
         } else {
-          this.field_d[this.field_m] = (ik) ((Object) new mh(380, 424, 240, mh.field_m, 2));
+          this.field_d[this.field_m] = (MenuControl) ((Object) new TextMenuButton(380, 424, 240, TextMenuButton.field_m, 2));
         }
-        this.field_d[2 + this.field_m] = (ik) ((Object) new mh(380, 450, 240, ag.field_a, 2));
-        this.field_d[this.field_m + 3] = (ik) ((Object) new wd(600, 200, 30, 30, param0));
-        this.field_d[4 + this.field_m] = (ik) ((Object) new wd(600, 250, 30, 30, true));
+        this.field_d[2 + this.field_m] = (MenuControl) ((Object) new TextMenuButton(380, 450, 240, ag.field_a, 2));
+        this.field_d[this.field_m + 3] = (MenuControl) ((Object) new wd(600, 200, 30, 30, param0));
+        this.field_d[4 + this.field_m] = (MenuControl) ((Object) new wd(600, 250, 30, 30, true));
     }
 
     private final void b(int param0, int param1, int param2) {
         int var4 = 0;
-        ik stackIn_44_0 = null;
+        MenuControl stackIn_44_0 = null;
         boolean stackIn_45_1 = false;
         int var5;
         int var6;
@@ -1285,7 +1285,7 @@ final class LevelSelectionMenu extends FrontendMenu {
             }
             stackIn_44_0 = this.field_d[var4];
             stackIn_45_1 = (16777215 == var5);
-            ((ik) (Object) stackIn_44_0).a(stackIn_45_1, var5, 1);
+            ((MenuControl) (Object) stackIn_44_0).drawMenuControl(stackIn_45_1, var5, 1);
           }
         }
     }

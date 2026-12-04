@@ -92,7 +92,7 @@ final class tg {
             var61 = var45.field_o;
             ScoreModifier.bucketModelFaceIndices(-17512, 0, var61, to.field_b, 0);
           } else {
-            qf.h(-30693);
+            FallingTileEntity.h(-30693);
           }
           var55 = new int[param6.field_D];
           var50 = var55;
@@ -209,7 +209,7 @@ final class tg {
               var37 = var37 + 65793 * var31;
               var39 = 1191117055 & var35 * var30 >>> 8 | var30 * var36 >>> 8 & 1845559040;
               var39 = var39 + 65793 * var33;
-              b.a((var38 & 65480) >> 8, var22, var24, var27, var38 & 255, 255 & var39, var26, var39 >> 16, var37 >> 16, var38 >> 16, 44, var25, 255 & var37, var23, (65374 & var39) >> 8, (var37 & 65471) >> 8);
+              WeightedLruCache.a((var38 & 65480) >> 8, var22, var24, var27, var38 & 255, 255 & var39, var26, var39 >> 16, var37 >> 16, var38 >> 16, 44, var25, 255 & var37, var23, (65374 & var39) >> 8, (var37 & 65471) >> 8);
             }
             var44++;
           }

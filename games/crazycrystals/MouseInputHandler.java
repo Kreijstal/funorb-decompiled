@@ -179,7 +179,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           }
           OffsetEntityTile.a(param5, param8, 107, param18);
           mo.a(param20, param3, param4, param0, (byte) -16);
-          mh.a(param7, -20, param1);
+          TextMenuButton.a(param7, -20, param1);
           PuzzleTile.a(param16, param15, param17, param13, param14, (byte) 104);
           AccountRequestState.a(param6, param12, 250, param9);
           KeyboardInputHandler.a(param11, (byte) 118, param10, param19);
@@ -375,7 +375,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               je.field_i[var5] = NetworkGameClient.field_y[var5];
             }
             je.field_i[var4 - 3] = "";
-            je.field_i[-2 + var4] = ig.field_m;
+            je.field_i[-2 + var4] = ExplosionTileOverlay.field_m;
             ub.field_b[-2 + var4] = 0;
             sn.field_a[0] = 4;
             je.field_i[var4 - 1] = qo.field_o;
@@ -400,7 +400,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           } else if (am.field_g != 2) {
             if (3 == am.field_g) {
               if (ResultScene.field_a.privilegedTasksEnabled) {
-                var3_int = IntHashTable.a(ec.field_m, ib.field_m, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+                var3_int = IntHashTable.a(ec.field_m, WeightedCacheEntry.field_m, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
               } else {
                 var3_int = IntHashTable.a(ec.field_m, FullscreenStatusDialog.field_U, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
               }

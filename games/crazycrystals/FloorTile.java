@@ -10,7 +10,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
     static int field_m;
     static String field_l;
 
-    final void b(boolean param0, boolean param1) {
+    final void initializeBoardTile(boolean param0, boolean param1) {
         if (!param0) {
           return;
         }
@@ -39,7 +39,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
         return true;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void playTileFootstepSound(int param0, int param1, int param2) {
         il.field_h[this.field_o].a(128, param2, param1, 60, (byte) -111);
         if (param0 != -29660) {
           PositionedTileEntity var5 = (PositionedTileEntity) null;
@@ -160,7 +160,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
 
     final PuzzleTile applyBombBlast(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
         RuntimeException var7 = null;
-        ig stackIn_7_0 = null;
+        ExplosionTileOverlay stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -177,7 +177,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
           if (param5 != -87) {
             field_l = (String) null;
           }
-          b.field_a = b.field_a - 1;
+          WeightedLruCache.field_a = WeightedLruCache.field_a - 1;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 2;
           fp.field_a = fp.field_a - 2;
           je.field_j = je.field_j - 1;
@@ -185,7 +185,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
             return (PuzzleTile) (this);
           }
           FullscreenFocusCanvas.field_c.a(32, param2 * 12, param1 * 12, 0, (byte) -111);
-          stackIn_7_0 = new ig(param0, param4, (PuzzleTile) (this), false);
+          stackIn_7_0 = new ExplosionTileOverlay(param0, param4, (PuzzleTile) (this), false);
           return (PuzzleTile) ((Object) stackIn_7_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -223,7 +223,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 16736352) {
-            this.b(false, true);
+            this.initializeBoardTile(false, true);
           }
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -74,7 +74,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           var7.setLoopCount(-1);
           aa.field_a = new am(var7);
           NameSuggestionsPanel.field_F = je.field_j;
-          ValidationStatusIcon.field_F = b.field_a;
+          ValidationStatusIcon.field_F = WeightedLruCache.field_a;
           fl.field_g = fp.field_a;
           int var2 = 110 % ((param0 - 27) / 50);
           sm.field_e = LevelProgressUpdate.field_h;
@@ -154,7 +154,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               }
               var5.addActionButton(ValidationStatusIcon.field_C, (byte) -124, 9);
             } else {
-              var5.addActionButton(ik.field_f, (byte) -124, 7);
+              var5.addActionButton(MenuControl.field_f, (byte) -124, 7);
             }
           }
           this.replaceContent((UiWidget) (var5), (byte) -50);

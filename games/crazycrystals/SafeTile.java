@@ -12,19 +12,19 @@ final class SafeTile extends PuzzleTile implements Cloneable {
         try {
           this.field_j.refreshTileBoardState(101, param1, param2, param3);
           if (param0 <= 24) {
-            this.a((byte) 0);
+            this.getTileTerrainTheme((byte) 0);
           }
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ep.CC(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
-    final int d(int param0) {
+    final int getBoardCompletionMask(int param0) {
         if (param0 >= -77) {
           this.field_k = 30;
-          return this.field_j.d(-82);
+          return this.field_j.getBoardCompletionMask(-82);
         }
-        return this.field_j.d(-82);
+        return this.field_j.getBoardCompletionMask(-82);
     }
 
     final static boolean isAsciiLetter(char param0, byte param1) {
@@ -123,7 +123,7 @@ final class SafeTile extends PuzzleTile implements Cloneable {
           if (param4 == -35) {
             return;
           }
-          this.a((byte) 87);
+          this.getTileTerrainTheme((byte) 87);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -139,7 +139,7 @@ final class SafeTile extends PuzzleTile implements Cloneable {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void playTileFootstepSound(int param0, int param1, int param2) {
         if (param0 != -29660) {
           this.field_i = -116;
         }
@@ -152,19 +152,19 @@ final class SafeTile extends PuzzleTile implements Cloneable {
         return lg.field_b;
     }
 
-    final void b(boolean param0, boolean param1) {
-        this.field_j.b(param0, param1);
+    final void initializeBoardTile(boolean param0, boolean param1) {
+        this.field_j.initializeBoardTile(param0, param1);
     }
 
-    final int a(byte param0) {
+    final int getTileTerrainTheme(byte param0) {
         if (param0 > -34) {
           this.field_i = -99;
-          return this.field_j.a((byte) -39);
+          return this.field_j.getTileTerrainTheme((byte) -39);
         }
-        return this.field_j.a((byte) -39);
+        return this.field_j.getTileTerrainTheme((byte) -39);
     }
 
-    final int a(int param0, int param1, int param2, PlayerTileEntity param3, int param4) {
+    final int unlockMatchingSafe(int param0, int param1, int param2, PlayerTileEntity param3, int param4) {
         RuntimeException var6 = null;
         int stackIn_3_0 = 0;
         int stackIn_7_0 = 0;
@@ -180,7 +180,7 @@ final class SafeTile extends PuzzleTile implements Cloneable {
             fp.field_a = fp.field_a + 2;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 2;
             je.field_j = je.field_j + 1;
-            b.field_a = b.field_a + 1;
+            WeightedLruCache.field_a = WeightedLruCache.field_a + 1;
             fn.field_j = fn.field_j + ArchiveNetworkClient.field_l;
             wd.field_j = wd.field_j - 1;
             pm.field_b.a(128, param1 * 12, 12 * param2, 0, (byte) -111);
@@ -194,7 +194,7 @@ final class SafeTile extends PuzzleTile implements Cloneable {
             stackIn_7_0 = 0;
             return stackIn_7_0;
           }
-          this.d(-6);
+          this.getBoardCompletionMask(-6);
           return 0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -240,7 +240,7 @@ final class SafeTile extends PuzzleTile implements Cloneable {
         int var8Lifetime6;
         int var8Lifetime1Lifetime1;
         int var8Lifetime1Lifetime2;
-        this.field_j.a(param3, param4, false, param0, param5, param2);
+        this.field_j.drawUnderlyingTile(param3, param4, false, param0, param5, param2);
         int var7 = param3 ? 18 : this.field_i;
         if (24 != param2) {
           if (var7 <= 1) {
@@ -257,7 +257,7 @@ final class SafeTile extends PuzzleTile implements Cloneable {
             return;
           }
           if (param0 > var9) {
-            this.field_j.a(-128, param3, param2 - var8Lifetime5, param5 + var8Lifetime5, param4 + var9, param0 - var9);
+            this.field_j.drawTileInInset(-128, param3, param2 - var8Lifetime5, param5 + var8Lifetime5, param4 + var9, param0 - var9);
             IntHashTable.field_b[var7 / 2].drawGrayModulatedScaled(param5, param4 - param0, 2 * param2, 3 * param0, PuzzleTile.field_g[this.field_k]);
             var8Lifetime5 = 32 % ((param1 + 70) / 33);
             return;
@@ -281,7 +281,7 @@ final class SafeTile extends PuzzleTile implements Cloneable {
             return;
           }
           if (param0 > var9Lifetime1) {
-            this.field_j.a(-128, param3, param2 - var8Lifetime1Lifetime1, param5 + var8Lifetime1Lifetime1, param4 + var9Lifetime1, param0 - var9Lifetime1);
+            this.field_j.drawTileInInset(-128, param3, param2 - var8Lifetime1Lifetime1, param5 + var8Lifetime1Lifetime1, param4 + var9Lifetime1, param0 - var9Lifetime1);
             IntHashTable.field_b[var7 / 2].drawGrayModulatedScaled(param5, param4 - param0, 2 * param2, 3 * param0, PuzzleTile.field_g[this.field_k]);
             var8Lifetime1Lifetime1 = 32 % ((param1 + 70) / 33);
             return;
@@ -304,7 +304,7 @@ final class SafeTile extends PuzzleTile implements Cloneable {
           return;
         }
         if (param0 > var9Lifetime2) {
-          this.field_j.a(-125, param3, param2 - var8Lifetime3, var8Lifetime3 + param5, param4 + var9Lifetime2, param0 - var9Lifetime2);
+          this.field_j.drawTileInInset(-125, param3, param2 - var8Lifetime3, var8Lifetime3 + param5, param4 + var9Lifetime2, param0 - var9Lifetime2);
           IntHashTable.field_b[var7 / 2].drawGrayModulated(param5, param4 - param0, PuzzleTile.field_g[this.field_k]);
           var8Lifetime3 = 32 % ((param1 + 70) / 33);
           return;
@@ -340,7 +340,7 @@ final class SafeTile extends PuzzleTile implements Cloneable {
         }
     }
 
-    final PuzzleTile a(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    final PuzzleTile advanceBoardTile(int param0, int param1, PuzzleTile[][] param2, int param3) {
         RuntimeException var5 = null;
         PuzzleTile stackIn_2_0 = null;
         PuzzleTile stackIn_7_0 = null;

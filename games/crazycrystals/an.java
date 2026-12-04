@@ -36,7 +36,7 @@ final class an extends nk {
         }
     }
 
-    final void a(boolean param0, int param1, int param2) {
+    final void drawMenuControl(boolean param0, int param1, int param2) {
         if (param2 == 1) {
           wn.a(param2 ^ -2, param1, this.field_a, this.field_i, this.field_d, this.field_c);
           if (this.field_p != null) {

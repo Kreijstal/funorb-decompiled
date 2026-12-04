@@ -179,7 +179,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
               go.field_l.drawRightAligned(Integer.toString(pd.field_g[var2]), -37 + (HighscoreCategoryMenu.field_l[var2] + 9) * 15, -255 + (0 + jj.field_b) + 480, 16760896, -1);
             }
             if (!vh.field_a) {
-              for (var5 = ib.field_l[var2]; LevelLostScene.field_i[var2] > var5; var5++) {
+              for (var5 = WeightedCacheEntry.field_l[var2]; LevelLostScene.field_i[var2] > var5; var5++) {
                 var6 = (ScoreModifier) (vm.field_j[var2].elementAt(var5));
                 an.field_q.drawString(var6.field_a, -37 + HighscoreCategoryMenu.field_l[var2] * 15, 252 + (jj.field_b - 255) + 15 * (var5 + TextHotspotBounds.field_m[var2]), var4, -1);
                 stackIn_20_0 = an.field_q;
@@ -261,7 +261,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
         int var4Lifetime1;
         this.field_g = 0;
         bp.field_b = new Vector();
-        TextLayout.field_d.playSampleWithPan(wc.field_q, 100, 128 * qd.field_r, 8192);
+        TextLayout.field_d.playSampleWithPan(wc.field_q, 100, 128 * StrongCacheEntry.field_r, 8192);
         var2 = 31;
         var3 = 11;
         if (SecondCrystalRevealStep.field_g != 1) {
@@ -426,7 +426,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
         var4 = stackIn_17_0;
         vm.field_j = new Vector[LaserBeamTile.field_n.length];
         TextHotspotBounds.field_m = new int[LaserBeamTile.field_n.length];
-        ib.field_l = new int[LaserBeamTile.field_n.length];
+        WeightedCacheEntry.field_l = new int[LaserBeamTile.field_n.length];
         LevelLostScene.field_i = new int[LaserBeamTile.field_n.length];
         for (var5Lifetime1 = 0; var5Lifetime1 < vm.field_j.length; var5Lifetime1++) {
           vm.field_j[var5Lifetime1] = new Vector();

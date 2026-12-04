@@ -41,8 +41,8 @@ final class KeyCountStep extends pd {
         byte[] var21;
         int[] var22;
         var8 = CrazyCrystals.field_B;
-        var1 = new RgbSprite[mg.field_a];
-        for (var2 = param0; var2 < mg.field_a; var2++) {
+        var1 = new RgbSprite[LoginCredentials.field_a];
+        for (var2 = param0; var2 < LoginCredentials.field_a; var2++) {
           var3 = je.field_c[var2] * uo.field_l[var2];
           var21 = ui.field_c[var2];
           if (!rh.field_a[var2]) {

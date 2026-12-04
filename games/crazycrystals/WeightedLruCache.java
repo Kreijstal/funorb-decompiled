@@ -4,7 +4,7 @@
 import java.io.*;
 import java.util.*;
 
-final class b {
+final class WeightedLruCache {
     static int field_a;
     private SecondaryNodeDeque field_c;
     private int field_f;
@@ -13,7 +13,7 @@ final class b {
     static String field_d;
     private int field_g;
 
-    private final void a(int param0, ib param1) {
+    private final void a(int param0, WeightedCacheEntry param1) {
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -149,29 +149,29 @@ final class b {
     }
 
     final Object a(int param0, long param1) {
-        qd var6 = null;
-        ib var7 = (ib) (this.field_e.get(param1, -114));
+        StrongCacheEntry var6 = null;
+        WeightedCacheEntry var7 = (WeightedCacheEntry) (this.field_e.get(param1, -114));
         if (var7 == null) {
           return null;
         }
         if (param0 < 83) {
           field_b = (String) null;
         }
-        Object var5 = var7.f(-18088);
+        Object var5 = var7.getCachedValue(-18088);
         if (var5 == null) {
           var7.unlink(false);
           var7.unlinkSecondary(1);
           this.field_g = this.field_g + var7.field_n;
           return null;
         }
-        if (!var7.h(-964)) {
+        if (!var7.isSoftCacheEntry(-964)) {
           this.field_c.addLast((byte) 8, var7);
           var7.field_k = 0L;
         } else {
-          var6 = new qd(var5, var7.field_n);
+          var6 = new StrongCacheEntry(var5, var7.field_n);
           this.field_e.put(var7.field_e, (byte) 42, var6);
           this.field_c.addLast((byte) 124, var6);
-          ((ib) ((Object) var6)).field_k = 0L;
+          ((WeightedCacheEntry) ((Object) var6)).field_k = 0L;
           var7.unlink(false);
           var7.unlinkSecondary(1);
         }
@@ -179,8 +179,8 @@ final class b {
     }
 
     private final void a(Object param0, int param1, byte param2, long param3) {
-        ib var6 = null;
-        qd var6_ref = null;
+        WeightedCacheEntry var6 = null;
+        StrongCacheEntry var6_ref = null;
         int var7 = CrazyCrystals.field_B;
         try {
           if (param2 < 46) {
@@ -192,13 +192,13 @@ final class b {
           this.a(param3, -70);
           this.field_g = this.field_g - param1;
           while (this.field_g < 0) {
-            var6 = (ib) (this.field_c.removeFirst(30244));
+            var6 = (WeightedCacheEntry) (this.field_c.removeFirst(30244));
             this.a(66, var6);
           }
-          var6_ref = new qd(param0, param1);
+          var6_ref = new StrongCacheEntry(param0, param1);
           this.field_e.put(param3, (byte) 42, var6_ref);
           this.field_c.addLast((byte) 119, var6_ref);
-          ((ib) ((Object) var6_ref)).field_k = 0L;
+          ((WeightedCacheEntry) ((Object) var6_ref)).field_k = 0L;
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "b.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
@@ -208,7 +208,7 @@ final class b {
         int var17;
         var17 = CrazyCrystals.field_B;
         if (param10 != 44) {
-          b.clearStaticReferences(127);
+          WeightedLruCache.clearStaticReferences(127);
         }
         if (param11 <= param13) {
           if (param3 <= param13) {
@@ -310,10 +310,10 @@ final class b {
     }
 
     private final void a(long param0, int param1) {
-        ib var4 = (ib) (this.field_e.get(param0, -117));
+        WeightedCacheEntry var4 = (WeightedCacheEntry) (this.field_e.get(param0, -117));
         this.a(98, var4);
         if (param1 > -66) {
-          b.a(6, -67, 121, -107, 106, -115, -66, 114, 26, -103, -124, 35, 74, -126, 34, 60);
+          WeightedLruCache.a(6, -67, 121, -107, 106, -115, -66, 114, 26, -103, -124, 35, 74, -126, 34, 60);
         }
     }
 
@@ -325,7 +325,7 @@ final class b {
         }
     }
 
-    private b() throws Throwable {
+    private WeightedLruCache() throws Throwable {
         throw new Error();
     }
 

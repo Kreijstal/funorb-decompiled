@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class ib extends DualLinkNode {
+abstract class WeightedCacheEntry extends DualLinkNode {
     static String field_m;
     int field_n;
     static int[] field_l;
@@ -29,11 +29,11 @@ abstract class ib extends DualLinkNode {
         jj.a(4);
     }
 
-    abstract Object f(int param0);
+    abstract Object getCachedValue(int param0);
 
-    abstract boolean h(int param0);
+    abstract boolean isSoftCacheEntry(int param0);
 
-    ib(int param0) {
+    WeightedCacheEntry(int param0) {
         this.field_n = param0;
     }
 

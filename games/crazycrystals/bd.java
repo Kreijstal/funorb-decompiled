@@ -19,7 +19,7 @@ class bd extends DualLinkNode {
             if (var2 <= var3) {
               if (var2 > uo.field_o) {
                 fl.field_g = fp.field_a;
-                ValidationStatusIcon.field_F = b.field_a;
+                ValidationStatusIcon.field_F = WeightedLruCache.field_a;
                 sm.field_e = LevelProgressUpdate.field_h;
                 NameSuggestionsPanel.field_F = je.field_j;
                 ll.a(-105, true, param1);
@@ -39,7 +39,7 @@ class bd extends DualLinkNode {
         }
         if (var2 > uo.field_o) {
           fl.field_g = fp.field_a;
-          ValidationStatusIcon.field_F = b.field_a;
+          ValidationStatusIcon.field_F = WeightedLruCache.field_a;
           sm.field_e = LevelProgressUpdate.field_h;
           NameSuggestionsPanel.field_F = je.field_j;
           ll.a(-105, true, param1);
@@ -68,7 +68,7 @@ class bd extends DualLinkNode {
     final static void a(ResourceArchive param0, byte[] param1, IndexedSprite[] param2, int param3) {
         try {
           EditableTextField.field_L = param0;
-          ValidationStatusWidget.field_I[16] = mh.field_j;
+          ValidationStatusWidget.field_I[16] = TextMenuButton.field_j;
           if (param3 != 8) {
             bd.a((byte) -64, false);
           }

@@ -47,7 +47,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             stackIn_6_0 = ResourceArchive.decodeLegacyUtf8((byte) 109, var4);
             return stackIn_6_0;
           }
-          stackIn_4_0 = fa.a((byte) -80, var4);
+          stackIn_4_0 = EncodedNameLoginCredentials.a((byte) -80, var4);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

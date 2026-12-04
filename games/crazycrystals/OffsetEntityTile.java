@@ -74,7 +74,7 @@ final class OffsetEntityTile extends TileOverlay {
           ec.field_m = param0;
           int var4_int = 37 / ((param2 - 58) / 47);
           BouncyBall.field_F = param1;
-          mh.a(SoftwareRasterizer.field_l / 2, -20, SoftwareRasterizer.field_d / 2);
+          TextMenuButton.a(SoftwareRasterizer.field_l / 2, -20, SoftwareRasterizer.field_d / 2);
           mo.a(param0.field_u + param0.field_A, param1.field_A, param0.field_A, param1.field_A + param1.field_u, (byte) -16);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "sl.BA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
@@ -159,7 +159,7 @@ final class OffsetEntityTile extends TileOverlay {
         RuntimeException decompiledCaughtException = null;
         PuzzleTile var7 = null;
         RuntimeException var7_ref = null;
-        ig var8 = null;
+        ExplosionTileOverlay var8 = null;
         PuzzleTile var9 = null;
         int var10 = 0;
         var10 = CrazyCrystals.field_B;
@@ -187,12 +187,12 @@ final class OffsetEntityTile extends TileOverlay {
             stackIn_11_6 = (RgbSprite[]) (param4);
           }
           this.field_l = ((PuzzleTile) (Object) stackIn_10_1).applyBombBlast(stackIn_10_2, stackIn_10_3, stackIn_10_4, stackIn_10_5, stackIn_11_6, param5);
-          if (this.field_o.a((byte) 42, param3, param0)) {
+          if (this.field_o.handleDestructiveTileHit((byte) 42, param3, param0)) {
             return (PuzzleTile) (this);
           }
           cn.field_e.a(64, param2 * 12, 12 * param1, 0, (byte) -111);
-          var8 = new ig(param0, bd.field_n, this.field_l, true);
-          var9 = this.field_o.a(param3, -this.field_o.field_s + param1, var8, 11460, param2 - this.field_o.field_o);
+          var8 = new ExplosionTileOverlay(param0, bd.field_n, this.field_l, true);
+          var9 = this.field_o.removeEntityFromTile(param3, -this.field_o.field_s + param1, var8, 11460, param2 - this.field_o.field_o);
           this.field_l = (PuzzleTile) ((Object) var8);
           if (var9 == this.field_o) {
             return (PuzzleTile) (this);
@@ -248,7 +248,7 @@ final class OffsetEntityTile extends TileOverlay {
             var5 = super.applyLaserBeam(param0, (byte) -89, param2, param3);
           }
           if (param2) {
-            var6 = this.field_o.a(param3, param0.field_a, param0.field_c, param0.field_b, true);
+            var6 = this.field_o.onMovingEntityLaserHit(param3, param0.field_a, param0.field_c, param0.field_b, true);
             if (this.field_o != var6) {
               this.a(param0.field_c, param0.field_b, param3, 12, var6);
               stackIn_8_0 = this.field_l;
@@ -423,7 +423,7 @@ final class OffsetEntityTile extends TileOverlay {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var9 = null;
         try {
-          if (this.field_o.g(0)) {
+          if (this.field_o.passesWebUpdatesToUnderlyingTile(0)) {
             this.field_l.receiveSpiderWebPropagation(126, param1, param2, param3, param4, param5, param6, param7);
           }
           if (param0 <= 92) {
@@ -468,7 +468,7 @@ final class OffsetEntityTile extends TileOverlay {
           if (this.field_o.field_o != -param2 ||
             -param0 != this.field_o.field_s ||
             !(this.field_o.field_p * param1.field_p > param1.field_p * this.field_o.field_m + this.field_o.field_p * param1.field_m)) {
-            var10 = this.field_o.a(param0, param2 + param5 - this.field_o.field_o, param6, -31135, -this.field_o.field_s + (param0 + param3), param2, param1);
+            var10 = this.field_o.onMovingEntityCollision(param0, param2 + param5 - this.field_o.field_o, param6, -31135, -this.field_o.field_s + (param0 + param3), param2, param1);
             if (this.field_o != var10) {
               this.a(param3 + param0, param5 + param2, param6, 12, var10);
               stackIn_13_0 = this.field_l;
@@ -501,7 +501,7 @@ final class OffsetEntityTile extends TileOverlay {
         if (param1 != -110) {
           return (PuzzleTile) null;
         }
-        if (this.field_o.g(0)) {
+        if (this.field_o.passesWebUpdatesToUnderlyingTile(0)) {
           this.field_l = this.field_l.receiveSpiderWebSpread(param0, (byte) -110, param2);
         }
         return (PuzzleTile) (this);
@@ -531,7 +531,7 @@ final class OffsetEntityTile extends TileOverlay {
           if (param0) {
             field_q = -108;
           }
-          stackIn_6_0 = (this.field_o.a(param2, true, param1)) && (this.field_l.canReceiveLaserBeam(param0, param1, param2));
+          stackIn_6_0 = (this.field_o.canLaserInteractWithEntity(param2, true, param1)) && (this.field_l.canReceiveLaserBeam(param0, param1, param2));
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -560,7 +560,7 @@ final class OffsetEntityTile extends TileOverlay {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          if (this.field_o.g(0)) {
+          if (this.field_o.passesWebUpdatesToUnderlyingTile(0)) {
             this.field_l.propagateSpiderWebMaturity(param0, param1, (byte) 40, param3);
           }
           if (param2 != 40) {

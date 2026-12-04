@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uh extends fa {
+final class uh extends EncodedNameLoginCredentials {
     static MenuOverlay field_p;
     static RgbSprite field_q;
     static String field_o;
@@ -157,9 +157,9 @@ final class uh extends fa {
         }
     }
 
-    final wh a(int param0) {
+    final wh getLoginRequestType(int param0) {
         if (param0 != 0) {
-          this.a(106);
+          this.getLoginRequestType(106);
           return PositionedTileEntity.field_q;
         }
         return PositionedTileEntity.field_q;

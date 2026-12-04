@@ -243,9 +243,9 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         String stackIn_38_1 = null;
         BinaryBitmapFont stackIn_46_0 = null;
         String stackIn_47_1 = null;
-        ik stackIn_57_0 = null;
+        MenuControl stackIn_57_0 = null;
         int stackIn_58_1 = 0;
-        ik stackIn_61_0 = null;
+        MenuControl stackIn_61_0 = null;
         int stackIn_61_1 = 0;
         int stackIn_64_2 = 0;
         int var2;
@@ -377,9 +377,9 @@ final class HighscoreCategoryMenu extends FrontendMenu {
               } else {
                 stackIn_64_2 = 12640511;
               }
-              ((ik) (Object) stackIn_61_0).a(stackIn_61_1 != 0, stackIn_64_2, 1);
+              ((MenuControl) (Object) stackIn_61_0).drawMenuControl(stackIn_61_1 != 0, stackIn_64_2, 1);
             } else {
-              ((ik) (Object) stackIn_57_0).a(stackIn_58_1 != 0, 16777215, 1);
+              ((MenuControl) (Object) stackIn_57_0).drawMenuControl(stackIn_58_1 != 0, 16777215, 1);
             }
           }
           var15++;
@@ -393,7 +393,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
-        this.field_d = new ik[5];
+        this.field_d = new MenuControl[5];
         if (param0 != 136) {
           HighscoreCategoryMenu.clearStaticReferences((byte) -42);
         }
@@ -404,16 +404,16 @@ final class HighscoreCategoryMenu extends FrontendMenu {
           var4 = go.field_l.stringWidth(EditableTextField.field_Q[2]);
           var5 = 60 + (var2 + 60 + var3 + var4);
           var6 = (640 - var5) / 2;
-          this.field_d[0] = (ik) ((Object) new mh(var6, 417, EditableTextField.field_Q[0], 0));
+          this.field_d[0] = (MenuControl) ((Object) new TextMenuButton(var6, 417, EditableTextField.field_Q[0], 0));
           var6 = var6 + (var2 + 60);
-          this.field_d[1] = (ik) ((Object) new mh(var6, 417, EditableTextField.field_Q[1], 0));
+          this.field_d[1] = (MenuControl) ((Object) new TextMenuButton(var6, 417, EditableTextField.field_Q[1], 0));
           var6 = var6 + (var3 + 60);
-          this.field_d[2] = (ik) ((Object) new mh(var6, 417, EditableTextField.field_Q[2], 0));
+          this.field_d[2] = (MenuControl) ((Object) new TextMenuButton(var6, 417, EditableTextField.field_Q[2], 0));
         } else {
           this.field_r = el.field_f;
-          this.field_d[3] = (ik) ((Object) new mh(200, 417, 240, AccountServiceResult.field_a, 2));
+          this.field_d[3] = (MenuControl) ((Object) new TextMenuButton(200, 417, 240, AccountServiceResult.field_a, 2));
         }
-        this.field_d[4] = (ik) ((Object) new mh(200, 450, 240, ag.field_a, 2));
+        this.field_d[4] = (MenuControl) ((Object) new TextMenuButton(200, 450, 240, ag.field_a, 2));
     }
 
     static {

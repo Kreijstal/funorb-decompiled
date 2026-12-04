@@ -90,9 +90,9 @@ final class hp extends IntrusiveNode {
         }
         if (param0 != 5) {
           field_m = (int[]) null;
-          return ig.field_p;
+          return ExplosionTileOverlay.field_p;
         }
-        return ig.field_p;
+        return ExplosionTileOverlay.field_p;
     }
 
     hp(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6) {

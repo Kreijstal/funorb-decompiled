@@ -16,7 +16,7 @@ final class WallTile extends bo implements Cloneable {
         this(param0, param1, new FloorTile(param0));
     }
 
-    final int a(byte param0) {
+    final int getTileTerrainTheme(byte param0) {
         if (param0 > -34) {
           return 118;
         }
@@ -59,7 +59,7 @@ final class WallTile extends bo implements Cloneable {
               if (!param3) {
                 stackIn_23_0 = jk.field_g[var12];
               } else {
-                stackIn_23_0 = mh.field_l[var12];
+                stackIn_23_0 = TextMenuButton.field_l[var12];
               }
               var13 = stackIn_23_0;
               if (var13 <= var7_int) {
@@ -150,11 +150,11 @@ final class WallTile extends bo implements Cloneable {
     final void setTileVariant(int param0, int param1) {
         this.field_u = param0;
         if (param1 < 61) {
-          this.c(false, false);
+          this.initializeOverlayForBoard(false, false);
         }
     }
 
-    final void c(boolean param0, boolean param1) {
+    final void initializeOverlayForBoard(boolean param0, boolean param1) {
         int var3 = 0;
         int var4 = 0;
         if (!param0) {

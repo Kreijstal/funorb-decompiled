@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mh extends ik {
+final class TextMenuButton extends MenuControl {
     static String field_m;
     static int[] field_l;
     static String field_j;
@@ -9,7 +9,7 @@ final class mh extends ik {
     private String field_i;
     int field_k;
 
-    final void a(boolean param0, int param1, int param2) {
+    final void drawMenuControl(boolean param0, int param1, int param2) {
         il.a(this.field_c, param0, this.field_d, this.field_a, this.field_b, false);
         int var4 = 0;
         if (param1 == 16777215) {
@@ -27,7 +27,7 @@ final class mh extends ik {
     final static void a(byte param0, String param1, String param2) {
         try {
           if (param0 != 1) {
-            mh.resetStaticState(-13);
+            TextMenuButton.resetStaticState(-13);
           }
           SecondaryNodeDequeIterator.a(param1, false, param2, false);
         } catch (RuntimeException runtimeException) {
@@ -106,7 +106,7 @@ final class mh extends ik {
         }
     }
 
-    mh(int param0, int param1, String param2, int param3) {
+    TextMenuButton(int param0, int param1, String param2, int param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -141,7 +141,7 @@ final class mh extends ik {
         }
     }
 
-    mh(int param0, int param1, int param2, String param3, int param4) {
+    TextMenuButton(int param0, int param1, int param2, String param3, int param4) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -179,7 +179,7 @@ final class mh extends ik {
     final static void a(int param0, int param1, int param2) {
         if (param1 != -20) {
           short[] var4 = (short[]) null;
-          mh.a((byte) -79, (CipherPacketBuffer) null, 13, (short[]) null);
+          TextMenuButton.a((byte) -79, (CipherPacketBuffer) null, 13, (short[]) null);
         }
         ViewportSizingController.field_b = param0;
         SpiderRevealStep.field_n = param2;

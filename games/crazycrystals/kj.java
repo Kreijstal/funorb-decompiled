@@ -21,7 +21,7 @@ final class kj {
         HighscoreCategoryMenu.field_l = null;
         pd.field_g = null;
         LevelLostScene.field_i = null;
-        ib.field_l = null;
+        WeightedCacheEntry.field_l = null;
         TextHotspotBounds.field_m = null;
         if (param0 <= 16) {
           return;

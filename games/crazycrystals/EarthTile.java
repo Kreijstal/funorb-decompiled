@@ -6,7 +6,7 @@ final class EarthTile extends bo implements Cloneable {
     static int field_q;
     static RgbSprite field_p;
 
-    final void c(boolean param0, boolean param1) {
+    final void initializeOverlayForBoard(boolean param0, boolean param1) {
         if (!param0) {
           return;
         }
@@ -158,7 +158,7 @@ final class EarthTile extends bo implements Cloneable {
 
     final PuzzleTile applyBombBlast(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
         RuntimeException var7 = null;
-        ig stackIn_3_0 = null;
+        ExplosionTileOverlay stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -172,12 +172,12 @@ final class EarthTile extends bo implements Cloneable {
             this.field_r = 127;
           }
           je.field_j = je.field_j + 64;
-          b.field_a = b.field_a + 64;
+          WeightedLruCache.field_a = WeightedLruCache.field_a + 64;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 128;
           fp.field_a = fp.field_a + 128;
           cn.field_e.a(64, param2 * 12, 12 * param1, 0, (byte) -111);
           this.field_l.copyTileAttribution((byte) 108, param0);
-          stackIn_3_0 = new ig(param0, bd.field_n, this.field_l, true);
+          stackIn_3_0 = new ExplosionTileOverlay(param0, bd.field_n, this.field_l, true);
           return (PuzzleTile) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

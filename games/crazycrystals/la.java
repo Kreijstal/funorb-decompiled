@@ -128,7 +128,7 @@ final class la {
             var2Lifetime1 = SoftwareRasterizer.field_l;
             var3Lifetime1 = SoftwareRasterizer.field_d;
             SoftwareRasterizer.saveClip(SpriteGeometry.field_m);
-            var14 = AgeValidator.substituteIndexedPlaceholders(new String[]{qf.field_t[IntHashTable.field_d]}, Bzip2State.field_C, 3);
+            var14 = AgeValidator.substituteIndexedPlaceholders(new String[]{FallingTileEntity.field_t[IntHashTable.field_d]}, Bzip2State.field_C, 3);
             var5 = ra.field_c.maxLineWidth(var14, wn.field_c);
             var6Lifetime1 = ra.field_c.textHeight(var14, wn.field_c, ra.field_c.field_u + ra.field_c.field_o);
             var7Lifetime1 = (wn.field_c - var5) / 2 + SecondaryIntrusiveDeque.field_e;
@@ -225,8 +225,8 @@ final class la {
             mb.field_b = null;
           }
           SoftwareRasterizer.saveClip(SpriteGeometry.field_m);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, ScoreTallyStep.field_a, mg.field_e);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, ScoreTallyStep.field_a, mg.field_e);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, ScoreTallyStep.field_a, LoginCredentials.field_e);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, ScoreTallyStep.field_a, LoginCredentials.field_e);
           if (null != so.field_d) {
             so.field_d.draw(0, 0);
           }
@@ -271,7 +271,7 @@ final class la {
             stackIn_56_0 = kb.field_a;
             stackIn_56_1 = -1;
             stackIn_57_2 = (AwtRasterBuffer.field_f.field_c == 0);
-            qf.a(stackIn_56_0, stackIn_56_1, stackIn_57_2, RadialSelectorWidget.field_F);
+            FallingTileEntity.a(stackIn_56_0, stackIn_56_1, stackIn_57_2, RadialSelectorWidget.field_F);
           }
           if (null != SecondCrystalCountStep.field_h &&
             null != fl.field_a) {
@@ -283,7 +283,7 @@ final class la {
             stackIn_65_0 = gf.field_a;
             stackIn_65_1 = -1;
             stackIn_66_2 = (AwtRasterBuffer.field_f.field_c == 1);
-            qf.a(stackIn_65_0, stackIn_65_1, stackIn_66_2, CipherPacketBuffer.field_q);
+            FallingTileEntity.a(stackIn_65_0, stackIn_65_1, stackIn_66_2, CipherPacketBuffer.field_q);
           }
           if (null != DisplayNameSelectionPanel.field_H) {
             var1_int = 357 - DisplayNameSelectionPanel.field_H.field_o / 2;

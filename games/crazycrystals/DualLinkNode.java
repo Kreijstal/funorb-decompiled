@@ -65,17 +65,17 @@ class DualLinkNode extends IntrusiveNode {
         try {
           for (var4_int = -2 - param2 + param3.length; 1 + param2 <= var4_int; var4_int--) {
             for (var5 = 1 + param0; -1 - param0 + param3[0].length > var5; var5++) {
-              param3[var4_int][var5] = param3[var4_int][var5].a(110, var4_int, param3, var5);
+              param3[var4_int][var5] = param3[var4_int][var5].advanceBoardTile(110, var4_int, param3, var5);
             }
           }
           for (var4_intLifetime1 = param3.length - param2 + param1; var4_intLifetime1 >= 1 + param2; var4_intLifetime1--) {
             for (var5Lifetime1 = param0 + 1; var5Lifetime1 < param3[0].length - param0 - 1; var5Lifetime1++) {
-              param3[var4_intLifetime1][var5Lifetime1].a(param3, var5Lifetime1, var4_intLifetime1, -100);
+              param3[var4_intLifetime1][var5Lifetime1].runTileInteractionStep(param3, var5Lifetime1, var4_intLifetime1, -100);
             }
           }
           for (var4_intLifetime2 = param2 + 1; var4_intLifetime2 < -1 - param2 + param3.length; var4_intLifetime2++) {
             for (var5Lifetime2 = 1 + param0; param3[0].length - param0 - 1 > var5Lifetime2; var5Lifetime2++) {
-              param3[var4_intLifetime2][var5Lifetime2] = param3[var4_intLifetime2][var5Lifetime2].a(var4_intLifetime2, param3, false, var5Lifetime2).c(-1);
+              param3[var4_intLifetime2][var5Lifetime2] = param3[var4_intLifetime2][var5Lifetime2].prepareTileForNextTick(var4_intLifetime2, param3, false, var5Lifetime2).removeTemporaryLaserLayers(-1);
             }
           }
           LevelCompleteScene.updateSpecialTileNeighbors(param2, param3, param0, true, 1);

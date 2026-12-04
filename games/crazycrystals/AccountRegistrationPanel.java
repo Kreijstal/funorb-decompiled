@@ -354,7 +354,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (var5 == null) {
             var5 = (MusicTrack) (WhirlpoolHasher.field_a.findByKey(var3_long, 0));
             if (var5 == null) {
-              var5 = MusicTrack.load(mg.field_c, param1, "");
+              var5 = MusicTrack.load(LoginCredentials.field_c, param1, "");
               if (var5 == null) {
                 stackIn_4_0 = null;
                 return (MusicTrack) (stackIn_4_0);

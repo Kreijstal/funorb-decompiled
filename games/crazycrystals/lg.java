@@ -5,7 +5,7 @@ final class lg {
     private ResourceArchive field_a;
     private ResourceArchive field_c;
     static String field_e;
-    private b field_d;
+    private WeightedLruCache field_d;
     static int field_b;
 
     final static void a(int param0) {
@@ -56,7 +56,7 @@ final class lg {
             this.field_d.a(var5, 1, (long)param1);
             return var5;
           }
-          this.field_d = (b) null;
+          this.field_d = (WeightedLruCache) null;
           if (param1 >= 32768) {
             var5.a((byte) -90);
             this.field_d.a(var5, 1, (long)param1);
@@ -66,7 +66,7 @@ final class lg {
           return var5;
         }
         if (param0 <= 21) {
-          this.field_d = (b) null;
+          this.field_d = (WeightedLruCache) null;
           if (param1 < 32768) {
             this.field_d.a(var5, 1, (long)param1);
             return var5;

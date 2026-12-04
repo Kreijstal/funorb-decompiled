@@ -50,7 +50,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (MatchingFieldValidator.b(param0) ||
           !(0 >= this.field_J.field_o.length()) &&
           !(this.field_z.field_o.length() <= 0)) {
-          mh.a((byte) 1, this.field_J.field_o, this.field_z.field_o);
+          TextMenuButton.a((byte) 1, this.field_J.field_o, this.field_z.field_o);
         }
     }
 
@@ -117,7 +117,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           field_N = (am) null;
         }
         String var4 = (String) null;
-        fa.a(param1, param2, (String) null, true);
+        EncodedNameLoginCredentials.a(param1, param2, (String) null, true);
     }
 
     final String getAccountIdentifier(int param0) {
@@ -158,7 +158,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         ConfirmedEmailAvailabilityValidator.field_l = null;
         vh.field_a = false;
         tm.field_d = (PuzzleTile[][]) null;
-        bq.field_i = null;
+        EmailLoginCredentials.field_i = null;
         LevelLostScene.field_m = false;
         gm.field_c = null;
         td.field_c = null;

@@ -48,7 +48,7 @@ final class cc {
           }
           ScoreTallyStep.field_a = param3;
           UiWidget.field_n = param0;
-          mg.field_e = param5;
+          LoginCredentials.field_e = param5;
           NetworkArchiveRequest.field_v = new RgbSprite[param4.length];
           for (var7 = 0; var7 < param4.length; var7++) {
             NetworkArchiveRequest.field_v[var7] = new RgbSprite(317, 34);

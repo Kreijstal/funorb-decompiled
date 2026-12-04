@@ -33,7 +33,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_4_0 = rl.field_f;
             return stackIn_4_0;
           }
-          stackIn_2_0 = mg.field_f;
+          stackIn_2_0 = LoginCredentials.field_f;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

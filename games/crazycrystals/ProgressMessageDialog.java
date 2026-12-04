@@ -94,7 +94,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               }
             }
           } else {
-            var6.addActionButton(ik.field_f, (byte) -124, 7);
+            var6.addActionButton(MenuControl.field_f, (byte) -124, 7);
           }
           this.replaceContent((UiWidget) (var6), (byte) -50);
           return;

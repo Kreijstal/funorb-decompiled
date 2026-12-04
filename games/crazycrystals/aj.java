@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aj extends ig {
+final class aj extends ExplosionTileOverlay {
     static int field_t;
     static PuzzleTile field_s;
 
@@ -62,7 +62,7 @@ final class aj extends ig {
         }
     }
 
-    final void c(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    final void advanceOverlayAnimation(int param0, int param1, PuzzleTile[][] param2, int param3) {
         try {
           param2[param0][param3] = this.updateTileOverlay(param2, param0, (byte) -118, param3);
           if (param1 != 0) {

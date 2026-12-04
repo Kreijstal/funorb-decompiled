@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wd extends ik {
+final class wd extends MenuControl {
     private boolean field_i;
     static String field_h;
     static int field_j;
@@ -36,7 +36,7 @@ final class wd extends ik {
         this.field_b = param2;
     }
 
-    final void a(boolean param0, int param1, int param2) {
+    final void drawMenuControl(boolean param0, int param1, int param2) {
         il.a(this.field_c, param0, this.field_d, this.field_a, this.field_b, false);
         this.a(0, this.field_d, param2 + 1, this.field_a - 1);
         this.a(0, this.field_d, 2, param2 + this.field_a);

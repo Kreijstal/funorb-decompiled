@@ -66,7 +66,7 @@ final class jj {
               }
               tp.field_f.position = 0;
               tp.field_f.writeByte(true, 14);
-              tp.field_f.writeByte(true, mk.field_c.a(0).field_b);
+              tp.field_f.writeByte(true, mk.field_c.getLoginRequestType(0).field_b);
               ak.a(-1, (byte) -48);
               ScoreTallyRevealPhase.field_k = of.field_F;
             }
@@ -151,10 +151,10 @@ final class jj {
               ArchiveProvider.field_b = fe.a(60136, var11);
               ProgressDialog.field_V = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               ScoreTallyRevealPhase.field_k = LevelCompleteEntrancePhase.field_h;
-              if (mk.field_c.a(0) == of.field_C) {
+              if (mk.field_c.getLoginRequestType(0) == of.field_C) {
                 gg.field_d.rememberLoginMethod(1, le.b((byte) -20));
               } else {
-                if (mk.field_c.a(0) == uo.field_n) {
+                if (mk.field_c.getLoginRequestType(0) == uo.field_n) {
                   wp.field_c.rememberLoginMethod(1, le.b((byte) -20));
                 }
               }

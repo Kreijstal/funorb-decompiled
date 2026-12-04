@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class RockTile extends qf implements Cloneable {
+final class RockTile extends FallingTileEntity implements Cloneable {
     static PcmSample field_x;
     static RgbSprite[] field_y;
 
@@ -106,7 +106,7 @@ final class RockTile extends qf implements Cloneable {
         }
     }
 
-    final boolean c(PuzzleTile[][] param0, int param1, byte param2, int param3) {
+    final boolean continueAfterLandingImpact(PuzzleTile[][] param0, int param1, byte param2, int param3) {
         RuntimeException var5 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -120,7 +120,7 @@ final class RockTile extends qf implements Cloneable {
           mb.field_g = mb.field_g - 5;
           fp.field_a = fp.field_a + 10;
           je.field_j = je.field_j + 5;
-          b.field_a = b.field_a + 5;
+          WeightedLruCache.field_a = WeightedLruCache.field_a + 5;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 10;
           AwtRasterBuffer.field_a.a(64, 12 * param3, param1 * 12, 0, (byte) -111);
           return false;

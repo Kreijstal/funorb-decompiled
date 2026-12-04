@@ -71,7 +71,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = CrazyCrystals.field_B;
         try {
-          var18 = new PacketBuffer(b.decompressArchiveContainer(param1, -1));
+          var18 = new PacketBuffer(WeightedLruCache.decompressArchiveContainer(param1, -1));
           var4 = var18.readUnsignedByte(255);
           if (var4 >= 5 &&
             var4 <= 7) {

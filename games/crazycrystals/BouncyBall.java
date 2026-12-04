@@ -66,7 +66,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
             fn.field_j = fn.field_j + 1;
             mb.field_g = mb.field_g + 1;
             ((MirrorTile) (var8)).field_o = this;
-            b.field_a = b.field_a + 20;
+            WeightedLruCache.field_a = WeightedLruCache.field_a + 20;
             je.field_j = je.field_j + 20;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 40;
             fp.field_a = fp.field_a + 40;
@@ -106,7 +106,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         int var7 = 100 / ((param4 + 50) / 33);
     }
 
-    final PuzzleTile a(PuzzleTile[][] param0, int param1, PuzzleTile param2, int param3, int param4) {
+    final PuzzleTile removeEntityFromTile(PuzzleTile[][] param0, int param1, PuzzleTile param2, int param3, int param4) {
         int var7 = 0;
         PuzzleTile stackIn_15_0 = null;
         PuzzleTile stackIn_23_0 = null;
@@ -129,7 +129,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
               for (var7 = 0; var7 < 3; var7++) {
                 if ((1 << var7 & var6_int) != 0) {
                   q.field_a[var7].a(false, (byte) -128);
-                  b.field_a = b.field_a - 1;
+                  WeightedLruCache.field_a = WeightedLruCache.field_a - 1;
                   je.field_j = je.field_j - 1;
                   fp.field_a = fp.field_a - 2;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 1;
@@ -137,7 +137,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
                   fn.field_j = fn.field_j - 5;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 6;
                   fp.field_a = fp.field_a + 6;
-                  b.field_a = b.field_a + 3;
+                  WeightedLruCache.field_a = WeightedLruCache.field_a + 3;
                   je.field_j = je.field_j + 3;
                   mb.field_g = mb.field_g + wd.field_j;
                   ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l + 1;
@@ -154,7 +154,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
             stackIn_15_0 = (PuzzleTile) null;
             return stackIn_15_0;
           }
-          this.b(param4, param1, -663, param0);
+          this.onLeavingTileSupport(param4, param1, -663, param0);
           var6 = param0[param1 + this.field_s][this.field_o + param4];
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var6 instanceof MirrorTile))) {
@@ -168,7 +168,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
             ((MirrorTile) (var6)).field_p = null;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 40;
             fp.field_a = fp.field_a + 40;
-            b.field_a = b.field_a + 20;
+            WeightedLruCache.field_a = WeightedLruCache.field_a + 20;
             je.field_j = je.field_j + 20;
           }
           stackIn_23_0 = this.field_l;
@@ -193,7 +193,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final void a(int param0, PuzzleTile[][] param1, int param2, int param3) {
+    final void initializeOverlayPosition(int param0, PuzzleTile[][] param1, int param2, int param3) {
         try {
           if (param0 != -35) {
             TileInspectionEntry var6 = (TileInspectionEntry) null;
@@ -432,7 +432,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final PuzzleTile a(OffsetEntityTile param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
+    final PuzzleTile finishEntityMove(OffsetEntityTile param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
         RuntimeException var8 = null;
         PuzzleTile stackIn_2_0 = null;
         PuzzleTile stackIn_4_0 = null;
@@ -446,7 +446,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           this.field_u = (38 + (this.field_u + 12 * (this.field_G + this.field_x))) % 38;
           this.field_D = param0.field_p;
           if (param4 == 17512) {
-            stackIn_4_0 = super.a(param0, param1, param2, param3, 17512, param5, param6);
+            stackIn_4_0 = super.finishEntityMove(param0, param1, param2, param3, 17512, param5, param6);
             return stackIn_4_0;
           }
           stackIn_2_0 = (PuzzleTile) null;
@@ -521,7 +521,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
 
     final void drawPositionedEntity(boolean param0, int param1, int param2, int param3, int param4, int param5) {
         if (param5 != 4261) {
-          this.g(3);
+          this.passesWebUpdatesToUnderlyingTile(3);
         }
         if (this.field_v) {
           this.b(param3, false, param2, param4, -5, param1);
@@ -653,7 +653,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         return;
     }
 
-    final void a(int param0, DataInputStream param1, int param2, byte param3, int param4) throws IOException {
+    final void readOverlayTileData(int param0, DataInputStream param1, int param2, byte param3, int param4) throws IOException {
         int var6_int = 0;
         try {
           if (param3 >= -69) {
@@ -674,16 +674,16 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final boolean g(int param0) {
+    final boolean passesWebUpdatesToUnderlyingTile(int param0) {
         if (param0 != 0) {
           PuzzleTile var3 = (PuzzleTile) null;
-          this.a((PuzzleTile[][]) null, -81, (PuzzleTile) null, 72, -60);
+          this.removeEntityFromTile((PuzzleTile[][]) null, -81, (PuzzleTile) null, 72, -60);
           return false;
         }
         return false;
     }
 
-    final void c(boolean param0, boolean param1) {
+    final void initializeOverlayForBoard(boolean param0, boolean param1) {
         if (!param0) {
           BouncyBall.clearDeclaredStaticReferences(-98);
         }
@@ -693,7 +693,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         BoundedRandomAccessFile.field_e = BoundedRandomAccessFile.field_e + 1;
     }
 
-    final void b(int param0, int param1, int param2, PuzzleTile[][] param3) {
+    final void onLeavingTileSupport(int param0, int param1, int param2, PuzzleTile[][] param3) {
         PuzzleTile var5 = null;
         int var6 = 0;
         RuntimeException stackIn_12_0 = null;
@@ -734,7 +734,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final PuzzleTile e(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    final PuzzleTile resolveEntityTileHazard(int param0, int param1, PuzzleTile[][] param2, int param3) {
         PuzzleTile var5 = null;
         HoleTile var6 = null;
         int var7 = 0;
@@ -761,7 +761,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
               ua.field_a.a(256, param1 * 12, param0 * 12, 0, (byte) -111);
               var6.field_j = (PositionedTileEntity) (this);
               this.field_v = false;
-              stackIn_5_0 = this.a(param2, param0, (PuzzleTile) (this), 11460, param1);
+              stackIn_5_0 = this.removeEntityFromTile(param2, param0, (PuzzleTile) (this), 11460, param1);
               return stackIn_5_0;
             }
           }

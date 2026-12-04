@@ -37,7 +37,7 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
             try {
               var2 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param0, "getcookies", 16));
-              var4 = ik.a(var3, (byte) -76, ';');
+              var4 = MenuControl.a(var3, (byte) -76, ';');
               if (param1 > -39) {
                 LevelLostEntrancePhase.decodePuzzleLaunch(-13, true);
               }

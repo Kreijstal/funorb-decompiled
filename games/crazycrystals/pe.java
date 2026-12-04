@@ -96,7 +96,7 @@ final class pe extends IntrusiveNode {
             while (var9 < var8) {
               var11 = wp.field_d[var9];
               var6[0][var10] = AlphaWidgetContainer.field_A[var11];
-              var18[0][var10 * 4] = mh.field_l[var11];
+              var18[0][var10 * 4] = TextMenuButton.field_l[var11];
               var18[0][1 + var10 * 4] = MusicPatch.field_l[var11];
               var18[0][2 + var10 * 4] = BufferedSocket.field_i[var11];
               var18[0][3 + var10 * 4] = StickyBall.field_u[var11];
@@ -114,7 +114,7 @@ final class pe extends IntrusiveNode {
             while (var8 > var9Lifetime1) {
               var11Lifetime1 = wp.field_d[var9Lifetime1 + var5];
               var6[1][var13] = AlphaWidgetContainer.field_A[var11Lifetime1];
-              var18[1][4 * var13] = mh.field_l[var11Lifetime1];
+              var18[1][4 * var13] = TextMenuButton.field_l[var11Lifetime1];
               var18[1][var13 * 4 + 1] = MusicPatch.field_l[var11Lifetime1];
               var18[1][var13 * 4 + 2] = BufferedSocket.field_i[var11Lifetime1];
               var18[1][4 * var13 + 3] = StickyBall.field_u[var11Lifetime1];

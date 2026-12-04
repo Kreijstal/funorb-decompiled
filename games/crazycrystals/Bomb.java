@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class Bomb extends qf implements Cloneable {
+final class Bomb extends FallingTileEntity implements Cloneable {
     private int field_z;
     private boolean field_B;
     static PcmSample field_x;
@@ -12,7 +12,7 @@ final class Bomb extends qf implements Cloneable {
     private int field_F;
     static String field_y;
 
-    final void c(boolean param0, boolean param1) {
+    final void initializeOverlayForBoard(boolean param0, boolean param1) {
         if (param1) {
           return;
         }
@@ -105,7 +105,7 @@ final class Bomb extends qf implements Cloneable {
 
     private final PuzzleTile g(int param0, int param1, PuzzleTile[][] param2, int param3) {
         vh dupTemp$1 = null;
-        ig stackIn_14_0 = null;
+        ExplosionTileOverlay stackIn_14_0 = null;
         PuzzleTile[] stackIn_18_0 = null;
         int stackIn_18_1 = 0;
         PuzzleTile stackIn_18_2 = null;
@@ -382,7 +382,7 @@ final class Bomb extends qf implements Cloneable {
                             /* Inlined CFG state: 13. */
                             {
                                 FullscreenFocusCanvas.field_c.a(64, param1 * 12, param0 * 12, 0, (byte) -111);
-                                stackIn_14_0 = new ig((PuzzleTile) (this), bd.field_n, this.field_l, false);
+                                stackIn_14_0 = new ExplosionTileOverlay((PuzzleTile) (this), bd.field_n, this.field_l, false);
                                 statePc = 14;
                                 continue scanLoop1;
                             }
@@ -1122,7 +1122,7 @@ final class Bomb extends qf implements Cloneable {
         }
     }
 
-    final boolean a(LaserTraceCursor param0, boolean param1, PuzzleTile[][] param2) {
+    final boolean canLaserInteractWithEntity(LaserTraceCursor param0, boolean param1, PuzzleTile[][] param2) {
         RuntimeException var4 = null;
         boolean stackIn_3_1 = false;
         RuntimeException stackIn_7_0 = null;
@@ -1156,7 +1156,7 @@ final class Bomb extends qf implements Cloneable {
         }
     }
 
-    final PuzzleTile e(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    final PuzzleTile resolveEntityTileHazard(int param0, int param1, PuzzleTile[][] param2, int param3) {
         RuntimeException var5 = null;
         PuzzleTile stackIn_2_0 = null;
         PuzzleTile stackIn_5_0 = null;
@@ -1172,7 +1172,7 @@ final class Bomb extends qf implements Cloneable {
             stackIn_5_0 = (PuzzleTile) null;
             return stackIn_5_0;
           }
-          b.field_a = b.field_a - 3;
+          WeightedLruCache.field_a = WeightedLruCache.field_a - 3;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 6;
           je.field_j = je.field_j - 3;
           fp.field_a = fp.field_a - 6;
@@ -1192,7 +1192,7 @@ final class Bomb extends qf implements Cloneable {
         }
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, PuzzleTile param2) {
+    final boolean handleDestructiveTileHit(byte param0, PuzzleTile[][] param1, PuzzleTile param2) {
         RuntimeException var4 = null;
         PlayerTileEntity var5 = null;
         RuntimeException stackIn_8_0 = null;
@@ -1204,14 +1204,14 @@ final class Bomb extends qf implements Cloneable {
         try {
           if (param0 != 42) {
             var5 = (PlayerTileEntity) null;
-            this.a(96, -108, 70, (PuzzleTile[][]) null, -76, (PlayerTileEntity) null, -124);
+            this.canPlayerPushRestingEntity(96, -108, 70, (PuzzleTile[][]) null, -76, (PlayerTileEntity) null, -124);
           }
           if (0 != this.field_z) {
             return true;
           }
           this.field_z = 2;
           this.copyTileAttribution((byte) 63, param2);
-          b.field_a = b.field_a - 4;
+          WeightedLruCache.field_a = WeightedLruCache.field_a - 4;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 8;
           fp.field_a = fp.field_a - 8;
           je.field_j = je.field_j - 4;
@@ -1238,7 +1238,7 @@ final class Bomb extends qf implements Cloneable {
         }
     }
 
-    final void a(int param0, PuzzleTile[][] param1, int param2, int param3) {
+    final void initializeOverlayPosition(int param0, PuzzleTile[][] param1, int param2, int param3) {
         try {
           this.field_F = (3 * param2 + 5 * param3) % 64;
           if (param0 != -35) {
@@ -1249,7 +1249,7 @@ final class Bomb extends qf implements Cloneable {
         }
     }
 
-    final boolean c(PuzzleTile[][] param0, int param1, byte param2, int param3) {
+    final boolean continueAfterLandingImpact(PuzzleTile[][] param0, int param1, byte param2, int param3) {
         RuntimeException var5 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -1261,7 +1261,7 @@ final class Bomb extends qf implements Cloneable {
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 20;
           fp.field_a = fp.field_a + 20;
           je.field_j = je.field_j + 10;
-          b.field_a = b.field_a + 10;
+          WeightedLruCache.field_a = WeightedLruCache.field_a + 10;
           if (param2 > 0) {
             field_x = (PcmSample) null;
           }
@@ -1298,7 +1298,7 @@ final class Bomb extends qf implements Cloneable {
         return new int[]{0, 0, 0, var6, 0, var5, var7, var4, -var8, -var9, var3, var10};
     }
 
-    final void c(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    final void advanceOverlayAnimation(int param0, int param1, PuzzleTile[][] param2, int param3) {
         if (param1 != 0) {
           return;
         }
@@ -1309,7 +1309,7 @@ final class Bomb extends qf implements Cloneable {
         }
     }
 
-    final boolean a(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, PlayerTileEntity param5, int param6) {
+    final boolean canPlayerPushRestingEntity(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_9_0 = null;
@@ -1325,7 +1325,7 @@ final class Bomb extends qf implements Cloneable {
           if (this.field_B) {
             return false;
           }
-          stackIn_4_0 = super.a(param0, -1, param2, param3, param4, param5, param6);
+          stackIn_4_0 = super.canPlayerPushRestingEntity(param0, -1, param2, param3, param4, param5, param6);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

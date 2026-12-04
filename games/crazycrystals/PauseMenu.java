@@ -72,7 +72,7 @@ final class PauseMenu extends MenuOverlay {
               if (param2 != 2) {
                 if (param2 == 3) {
                   ScoreTallyRevealPhase.field_m.drawRightAligned(cc.field_b, this.field_g, param1 + 17, var9, -1);
-                  ak.a((byte) 61, this.field_g, param1, qd.field_r, var5_int);
+                  ak.a((byte) 61, this.field_g, param1, StrongCacheEntry.field_r, var5_int);
                 } else {
                   if (ScoreModifierCountStep.field_k != param2) {
                     if (param2 == rk.field_g) {
@@ -101,7 +101,7 @@ final class PauseMenu extends MenuOverlay {
                   }
                 }
               } else {
-                ScoreTallyRevealPhase.field_m.drawRightAligned(fa.field_m, this.field_g, param1 + 17, var9, -1);
+                ScoreTallyRevealPhase.field_m.drawRightAligned(EncodedNameLoginCredentials.field_m, this.field_g, param1 + 17, var9, -1);
                 ak.a((byte) 61, this.field_g, param1, KeyTile.field_m, var5_int);
               }
             } else {
@@ -190,19 +190,19 @@ final class PauseMenu extends MenuOverlay {
           }
           if (3 == this.field_e.field_c) {
             if (this.field_e.isLeftPressed(96) &&
-              qd.field_r > 0) {
-              ia.a(-658435066, -8 + qd.field_r);
+              StrongCacheEntry.field_r > 0) {
+              ia.a(-658435066, -8 + StrongCacheEntry.field_r);
             }
             if (this.field_e.isRightPressed(107) &&
-              qd.field_r < 64) {
-              ia.a(-658435066, 8 + qd.field_r);
+              StrongCacheEntry.field_r < 64) {
+              ia.a(-658435066, 8 + StrongCacheEntry.field_r);
             }
             if (this.field_e.isHomePressed(true) &&
-              0 < qd.field_r) {
+              0 < StrongCacheEntry.field_r) {
               ia.a(-658435066, 0);
             }
             if (this.field_e.isEndPressed(-19741) &&
-              qd.field_r < 64) {
+              StrongCacheEntry.field_r < 64) {
               ia.a(-658435066, 64);
             }
             if (this.field_e.isPointerHeld(-1)) {
@@ -214,7 +214,7 @@ final class PauseMenu extends MenuOverlay {
               } else {
                 var2_intLifetime1 = 0;
               }
-              if (qd.field_r != var2_intLifetime1) {
+              if (StrongCacheEntry.field_r != var2_intLifetime1) {
                 ia.a(-658435066, var2_intLifetime1);
               }
             }
@@ -294,7 +294,7 @@ final class PauseMenu extends MenuOverlay {
           ScoreTallyRevealPhase.field_n = -(PasswordValidator.field_p * 26 / 2) + 241;
           this.field_e = new MenuSelectionInput(PasswordValidator.field_p);
           this.field_e.resetPointerSelection(-1, param0, this.field_e.findOptionAt((byte) -24, 26, ScoreModifierCountStep.field_i, 325, ScoreTallyRevealPhase.field_n, 157, IsaacRandom.field_h));
-          var2_int = go.field_l.stringWidth(fa.field_m);
+          var2_int = go.field_l.stringWidth(EncodedNameLoginCredentials.field_m);
           var3 = go.field_l.stringWidth(cc.field_b);
           if (var3 > var2_int) {
             var2_int = var3;

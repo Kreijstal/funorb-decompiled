@@ -165,7 +165,7 @@ final class mp extends DualLinkNode {
             return;
           }
           if (param0 == 1) {
-            this.field_l = ik.a(param1.readString(110), (byte) -76, '<');
+            this.field_l = MenuControl.a(param1.readString(110), (byte) -76, '<');
           } else {
             if (param0 == 2) {
               var4_int = param1.readUnsignedByte(255);

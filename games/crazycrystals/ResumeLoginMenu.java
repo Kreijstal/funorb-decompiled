@@ -141,7 +141,7 @@ final class ResumeLoginMenu extends FrontendMenu {
             this.field_f.c(-1);
             super.updateMenu(param0);
           } else {
-            bq.a((byte) -12);
+            EmailLoginCredentials.a((byte) -12);
             if (null != this.field_i) {
               this.field_i.d(136);
             }
@@ -169,10 +169,10 @@ final class ResumeLoginMenu extends FrontendMenu {
         try {
           this.field_i = param0;
           this.field_f = param1;
-          this.field_d = new ik[2];
+          this.field_d = new MenuControl[2];
           this.field_b.field_c = -1;
-          this.field_d[0] = (ik) ((Object) new mh(320, 190, AccountServiceResult.field_a, 2));
-          this.field_d[1] = (ik) ((Object) new mh(320, 295, fk.field_y, 2));
+          this.field_d[0] = (MenuControl) ((Object) new TextMenuButton(320, 190, AccountServiceResult.field_a, 2));
+          this.field_d[1] = (MenuControl) ((Object) new TextMenuButton(320, 295, fk.field_y, 2));
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "nc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
