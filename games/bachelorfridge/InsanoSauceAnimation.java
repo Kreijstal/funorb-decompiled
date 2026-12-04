@@ -55,7 +55,7 @@ final class InsanoSauceAnimation extends EventAnimation {
         }
     }
 
-    private final void e(byte param0) {
+    private final void applyInsanoSauceEventAnimations(byte param0) {
         CreatureActor var5 = null;
         int var6 = BachelorFridge.field_y;
         BattleCreature var7 = this.field_w.creature.resolveCreature(param0 + 9, this.screen.field_h);
@@ -73,7 +73,7 @@ final class InsanoSauceAnimation extends EventAnimation {
           var5 = var3.target.resolveCreatureView(-27449, this.screen);
           var5.playAnimation(-1, 6);
           if (var3 instanceof DamageEffect) {
-            ((DamageEffect) (var3)).a((byte) 74, var7, this.screen.field_h, this.field_w.field_q[var4]);
+            ((DamageEffect) (var3)).applyDamageAndStatusToCreature((byte) 74, var7, this.screen.field_h, this.field_w.field_q[var4]);
           } else {
             var3.apply(var7, this.screen.field_h, 12);
           }
@@ -92,7 +92,7 @@ final class InsanoSauceAnimation extends EventAnimation {
         }
     }
 
-    private final void e(int param0) {
+    private final void applyInsanoSauceImpact(int param0) {
         int var12 = 0;
         int var13 = 0;
         ColoredTilePulseEffect discarded$0 = null;
@@ -118,7 +118,7 @@ final class InsanoSauceAnimation extends EventAnimation {
         }
         var3 = this.screen.field_h;
         var4 = this.field_w.creature.resolveCreature(102, this.screen.field_h);
-        var21 = this.field_w.a(0, -19, this.screen.field_h, var4);
+        var21 = this.field_w.createInsanoSauceAreaPattern(0, -19, this.screen.field_h, var4);
         var6 = this.field_w.field_r;
         var7 = this.field_w.field_s;
         var8 = 17;
@@ -148,8 +148,8 @@ final class InsanoSauceAnimation extends EventAnimation {
         this.field_l = this.field_l - 1;
         if (fieldTemp$0 >= 0) {
           if (this.field_l == 25) {
-            this.e(-128);
-            this.e((byte) 35);
+            this.applyInsanoSauceImpact(-128);
+            this.applyInsanoSauceEventAnimations((byte) 35);
           }
           return false;
         }

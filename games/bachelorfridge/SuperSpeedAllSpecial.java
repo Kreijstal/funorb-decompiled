@@ -4,7 +4,7 @@
 final class SuperSpeedAllSpecial extends SpecialOrder {
     static String field_p;
 
-    final static TargetedAttackEvent a(PacketBuffer param0, int param1, byte param2) {
+    final static TargetedAttackEvent decodeTargetedAttackEvent(PacketBuffer param0, int param1, byte param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         TargetedAttackEvent stackIn_1_0 = null;
@@ -35,7 +35,7 @@ final class SuperSpeedAllSpecial extends SpecialOrder {
           param1.field_o = new char[]{(char)63};
           if (param0 != 0) {
             PacketBuffer var3 = (PacketBuffer) null;
-            SuperSpeedAllSpecial.a((PacketBuffer) null, 9, (byte) 2);
+            SuperSpeedAllSpecial.decodeTargetedAttackEvent((PacketBuffer) null, 9, (byte) 2);
           }
           param1.field_q = new int[]{-1};
         } catch (RuntimeException runtimeException) {
@@ -50,7 +50,7 @@ final class SuperSpeedAllSpecial extends SpecialOrder {
         field_p = null;
     }
 
-    final static void b(int param0) {
+    final static void clearGuestLoginPromptFlag(int param0) {
         CreaturePartAnimationPose.field_f = false;
         int var1 = 50 % ((param0 + 71) / 47);
     }

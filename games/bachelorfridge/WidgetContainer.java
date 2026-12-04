@@ -158,7 +158,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         int var3 = 0;
         int var4 = 0;
         if (null != HslAdjustOperator.field_n) {
-          var3 = HslAdjustOperator.field_n.a(param1, true);
+          var3 = HslAdjustOperator.field_n.updateAndPollReportAction(param1, true);
           if (var3 != -2) {
             if (var3 != -1) {
               var4 = HslAdjustOperator.field_n.isReportDetailsPanelExpanded(0) ? 1 : 0;

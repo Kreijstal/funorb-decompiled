@@ -60,7 +60,7 @@ final class ConsumeCreatureRemainsEffect extends EventEffect {
         }
     }
 
-    final static void d(byte param0) {
+    final static void clearBoardSelectionIndices(byte param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;

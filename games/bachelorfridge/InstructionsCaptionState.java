@@ -4,7 +4,7 @@
 final class InstructionsCaptionState extends LobbySpectateAndArchiveState {
     static String field_l;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, Sprite[] param5, int param6, int param7, BitmapFont param8, int param9, int param10, Sprite[] param11, int param12, Sprite[] param13, BitmapFont param14, int param15, int param16, int param17, int param18, int param19, int param20) {
+    final static void configureInterfaceThemeFromFrames(int param0, int param1, int param2, int param3, int param4, Sprite[] param5, int param6, int param7, BitmapFont param8, int param9, int param10, Sprite[] param11, int param12, Sprite[] param13, BitmapFont param14, int param15, int param16, int param17, int param18, int param19, int param20) {
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -20,10 +20,10 @@ final class InstructionsCaptionState extends LobbySpectateAndArchiveState {
         RuntimeException var21 = null;
         BitmapFont var22 = null;
         try {
-          DreamsSpecial.a(new InterfaceFrameSprites(param5), param14, param7, new InterfaceFrameSprites(param13), param9, param16, param6, param15, true, param2, param1, param8, new InterfaceFrameSprites(param11), param18, param12, param10, param20, param3, param4, param19, param0);
+          DreamsSpecial.configureInterfaceTheme(new InterfaceFrameSprites(param5), param14, param7, new InterfaceFrameSprites(param13), param9, param16, param6, param15, true, param2, param1, param8, new InterfaceFrameSprites(param11), param18, param12, param10, param20, param3, param4, param19, param0);
           if (param17 != 256) {
             var22 = (BitmapFont) null;
-            InstructionsCaptionState.a(-16, -38, -63, 72, 88, (Sprite[]) null, -28, -64, (BitmapFont) null, 105, -128, (Sprite[]) null, 110, (Sprite[]) null, (BitmapFont) null, -76, 31, -87, 88, -62, 81);
+            InstructionsCaptionState.configureInterfaceThemeFromFrames(-16, -38, -63, 72, 88, (Sprite[]) null, -28, -64, (BitmapFont) null, 105, -128, (Sprite[]) null, 110, (Sprite[]) null, (BitmapFont) null, -76, 31, -87, 88, -62, 81);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -217,7 +217,7 @@ final class InstructionsCaptionState extends LobbySpectateAndArchiveState {
         field_l = null;
         if (param0 != 63) {
           BitmapFont var2 = (BitmapFont) null;
-          InstructionsCaptionState.a(52, 15, 22, -43, 103, (Sprite[]) null, -109, 112, (BitmapFont) null, 123, 80, (Sprite[]) null, 125, (Sprite[]) null, (BitmapFont) null, 89, -55, 32, -96, 61, 68);
+          InstructionsCaptionState.configureInterfaceThemeFromFrames(52, 15, 22, -43, 103, (Sprite[]) null, -109, 112, (BitmapFont) null, 123, 80, (Sprite[]) null, 125, (Sprite[]) null, (BitmapFont) null, 89, -55, 32, -96, 61, 68);
         }
     }
 

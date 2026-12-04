@@ -117,10 +117,10 @@ final class SpriteTileOperator extends SpriteSampleOperator {
             GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 0, -16306);
             var3 = TextInputWidget.field_E[var2_int][3];
             var4 = TextInputWidget.field_E[var2_int][16];
-            var5 = BattleSoundAndDisarmState.a(var2_int, (byte) -98, 1);
+            var5 = BattleSoundAndDisarmState.lookupCatalogCategoryOrAny(var2_int, (byte) -98, 1);
             var6 = ClientSurfaceAndLobbyLabels.lookupCatalogTextIndex(var2_int, -114, 2);
             var7 = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 9, -16306);
-            var8 = ClanLabelAndArtworkState.b(28427, var2_int) ? 1 : 0;
+            var8 = ClanLabelAndArtworkState.isCreatureCatalogFlagEnabled(28427, var2_int) ? 1 : 0;
             ChangeCreatureStatOrHealthEffect.registerFoodDefinition(var8 != 0, var4, var3, var5, var7, var6, var6, 29052);
           }
           return;

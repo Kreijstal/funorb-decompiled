@@ -34,7 +34,7 @@ final class ActorAnimation extends AnimationNode {
         UpdateConnectionMessages.field_d.layoutQuickChatMenu((byte) -120, param3, param3, param1 - FullHealAnimation.field_x, param1, param4);
     }
 
-    private final void a(int param0, byte param1, int param2, BattleScreen param3) {
+    private final void configureActorAnimationState(int param0, byte param1, int param2, BattleScreen param3) {
         try {
           this.field_k = param0;
           this.field_n = param3;
@@ -72,7 +72,7 @@ final class ActorAnimation extends AnimationNode {
           return;
         }
         BattleScreen var7 = (BattleScreen) null;
-        this.a(34, (byte) 123, -56, (BattleScreen) null);
+        this.configureActorAnimationState(34, (byte) 123, -56, (BattleScreen) null);
         var2Lifetime1 = DiveBomberAnimation.nextIntBelowBound(2, this.field_n.field_h.field_w, -2147483648) == 1 ? -1 : 1;
         CurvePoint var8 = new CurvePoint(this.field_t, this.field_o);
         CurvePoint var9 = new CurvePoint((int)((double)var2Lifetime1 * ((double)this.field_v * 0.2) + (double)this.field_t), (int)((double)this.field_o - (double)var2Lifetime1 * (0.2 * (double)this.field_r)));
@@ -120,7 +120,7 @@ final class ActorAnimation extends AnimationNode {
         try {
           var4_int = -(128 * (param1 - param2) >> 1) + 256;
           var5 = -(64 * (param2 + param1) >> 1) + 208;
-          this.a(var4_int, (byte) -107, var5, param0);
+          this.configureActorAnimationState(var4_int, (byte) -107, var5, param0);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "taa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

@@ -34,7 +34,7 @@ final class NumericDateInputWidget extends DateInputWidget {
         }
     }
 
-    final static void a(int param0, int param1, int param2, Sprite param3, int param4, int[] param5) {
+    final static void drawGradientThroughSpriteMask(int param0, int param1, int param2, Sprite param3, int param4, int[] param5) {
         int var7 = 0;
         int var9 = 0;
         RuntimeException stackIn_14_0 = null;
@@ -58,7 +58,7 @@ final class NumericDateInputWidget extends DateInputWidget {
             var8 = param5[param5.length * var7 / param3.field_p];
             for (var9 = 0; var9 < param0; var9++) {
               if (param3.field_v[var6_int] >= 0) {
-                AirstrikeEvent.a(param1 + var9, -1898743704, var8, var7 + param4, param3.field_v[var6_int] & 255);
+                AirstrikeEvent.blendPixelWithinClip(param1 + var9, -1898743704, var8, var7 + param4, param3.field_v[var6_int] & 255);
               }
               var6_int++;
             }
@@ -102,7 +102,7 @@ final class NumericDateInputWidget extends DateInputWidget {
         }
     }
 
-    final static void n(int param0) {
+    final static void initializeMoveSelectionButtons(int param0) {
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;

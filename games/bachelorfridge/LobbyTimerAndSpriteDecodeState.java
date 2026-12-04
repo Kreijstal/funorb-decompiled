@@ -115,12 +115,12 @@ final class LobbyTimerAndSpriteDecodeState {
         }
         CreaturePartAnimationReference.releaseStatics(-18073);
         if (!param0) {
-          LobbyTimerAndSpriteDecodeState.a(28);
+          LobbyTimerAndSpriteDecodeState.readChatAvailabilityFlags(28);
         }
         return (Sprite) (var3);
     }
 
-    final static void a(int param0) {
+    final static void readChatAvailabilityFlags(int param0) {
         if (param0 < 70) {
           return;
         }

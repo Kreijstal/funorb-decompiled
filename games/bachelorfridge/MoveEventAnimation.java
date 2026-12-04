@@ -44,13 +44,13 @@ final class MoveEventAnimation extends MovementAnimation {
           if (28 == param0.statusId) {
             var4_int = 20;
           }
-          this.field_q = MoveAnimationTimingAndSessionType.a(57, this.field_C, var4_int, this.field_r);
+          this.field_q = MoveAnimationTimingAndSessionType.getMoveAnimationDuration(57, this.field_C, var4_int, this.field_r);
           this.field_z = this.field_q;
           if (param2 != -3670) {
             field_A = (String[]) null;
           }
           if (param1) {
-            this.field_q = this.field_q + MoveAnimationTimingAndSessionType.a(57, this.field_C, var4_int, 1);
+            this.field_q = this.field_q + MoveAnimationTimingAndSessionType.getMoveAnimationDuration(57, this.field_C, var4_int, 1);
           }
           if (this.field_z != 0) {
             return;
@@ -198,7 +198,7 @@ final class MoveEventAnimation extends MovementAnimation {
           this.field_B = false;
         }
         var3.field_s.field_s = this.field_k;
-        if (!AlphaWidgetContainer.a((byte) -124, this.field_C)) {
+        if (!AlphaWidgetContainer.isStandardTargetLayer((byte) -124, this.field_C)) {
           return;
         }
         if (var3.field_s.isCarryingFlag((byte) 85)) {
@@ -243,7 +243,7 @@ final class MoveEventAnimation extends MovementAnimation {
           if (this.field_C == 0) {
             this.field_t = 1;
           } else {
-            if (AlphaWidgetContainer.a((byte) -49, this.field_C)) {
+            if (AlphaWidgetContainer.isStandardTargetLayer((byte) -49, this.field_C)) {
               this.field_t = 3;
             } else {
               this.field_B = true;
@@ -279,11 +279,11 @@ final class MoveEventAnimation extends MovementAnimation {
         field_x = null;
         field_y = null;
         if (param0 != 28766) {
-          MoveEventAnimation.e(-13);
+          MoveEventAnimation.layoutFoodBasketIcons(-13);
         }
     }
 
-    final static void e(int param0) {
+    final static void layoutFoodBasketIcons(int param0) {
         int var1_int = 0;
         FoodBasketIconWidget var2 = null;
         int var3 = 0;

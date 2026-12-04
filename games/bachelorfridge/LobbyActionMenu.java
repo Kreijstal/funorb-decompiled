@@ -60,7 +60,7 @@ final class LobbyActionMenu extends UiComponent {
           return;
         }
         if (var7 == 0) {
-          CreatureOrder.a(param1, param4, (byte) -20, param5, param3);
+          CreatureOrder.fillClippedHorizontalRasterSpan(param1, param4, (byte) -20, param5, param3);
           return;
         }
         var12 = (var7 << 12) / var6;
@@ -111,7 +111,7 @@ final class LobbyActionMenu extends UiComponent {
         return;
     }
 
-    final static void a(Sprite[][] param0, int param1, ResourceArchive param2, int param3, String[] param4, byte[] param5, byte[] param6, String[][] param7, String[] param8, boolean param9, int param10, String[] param11, Sprite[][] param12, int[] param13, String[][] param14) {
+    final static void configureLobbyScreens(Sprite[][] param0, int param1, ResourceArchive param2, int param3, String[] param4, byte[] param5, byte[] param6, String[][] param7, String[] param8, boolean param9, int param10, String[] param11, Sprite[][] param12, int[] param13, String[][] param14) {
         LobbyOptionWidget[] array$0 = null;
         LobbyOptionWidget[] array$1 = null;
         LobbyOptionWidget[] array$2 = null;
@@ -495,11 +495,11 @@ final class LobbyActionMenu extends UiComponent {
         }
         var6 = var6 + this.field_Eb * 2;
         var7Lifetime1 = this.field_Bb + this.field_wb * this.field_yb + this.field_Bb;
-        var8Lifetime1 = ResetAnimation.a(param0, var6, param2, -21264);
+        var8Lifetime1 = ResetAnimation.clampHorizontalPanelPosition(param0, var6, param2, -21264);
         if (param1) {
           this.layoutActionMenu(-23, true, -68, 36, -73);
         }
-        var9 = TextureLine.a(var7Lifetime1, param4, (byte) 119, param3);
+        var9 = TextureLine.clampVerticalPanelPosition(var7Lifetime1, param4, (byte) 119, param3);
         this.setBounds(var7Lifetime1, 31407, var6, var8Lifetime1, var9);
         for (var10 = 0; var10 < this.field_yb; var10++) {
           this.field_Gb[var10].layoutOptionRow(var6 - 2 * this.field_Eb, this.field_xb, this.field_wb, this.field_Eb, this.field_vb, (byte) -123, var10 * this.field_wb + this.field_Bb);
@@ -552,7 +552,7 @@ final class LobbyActionMenu extends UiComponent {
           this.field_Ab = -1;
         }
         if (param0 != 0) {
-          LobbyActionMenu.a((Sprite[][]) null, -30, (ResourceArchive) null, -6, (String[]) null, (byte[]) null, (byte[]) null, (String[][]) null, (String[]) null, true, 101, (String[]) null, (Sprite[][]) null, (int[]) null, (String[][]) null);
+          LobbyActionMenu.configureLobbyScreens((Sprite[][]) null, -30, (ResourceArchive) null, -6, (String[]) null, (byte[]) null, (byte[]) null, (String[][]) null, (String[]) null, true, 101, (String[]) null, (Sprite[][]) null, (int[]) null, (String[][]) null);
         }
         return true;
     }

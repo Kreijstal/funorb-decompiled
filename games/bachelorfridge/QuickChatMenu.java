@@ -141,7 +141,7 @@ final class QuickChatMenu extends UiComponent {
         this.positionAnimatedMenuRows(12, false);
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3) {
+    final static boolean handleChatInputKeys(int param0, int param1, int param2, int param3) {
         if (param2 >= -82) {
           field_wb = (IndexedSprite) null;
         }
@@ -158,7 +158,7 @@ final class QuickChatMenu extends UiComponent {
             return CachedRasterTextureProvider.handleQuickChatKey(103, param0, param1);
           }
           if (TileSpriteParticleAnimation.field_k == 80) {
-            if (!PlaceCreatureEffect.d((byte) 23)) {
+            if (!PlaceCreatureEffect.canEnterFreeTextChat((byte) 23)) {
               return false;
             }
             CreatureSpriteRenderer.field_q = true;
@@ -166,10 +166,10 @@ final class QuickChatMenu extends UiComponent {
           }
           return false;
         }
-        if (!PlaceCreatureEffect.d((byte) 64)) {
+        if (!PlaceCreatureEffect.canEnterFreeTextChat((byte) 64)) {
           return false;
         }
-        int var4 = GzipDecompressor.a(param3, 1, param0) ? 1 : 0;
+        int var4 = GzipDecompressor.handleChatComposerTextKey(param3, 1, param0) ? 1 : 0;
         if (TileSpriteParticleAnimation.field_k == 80 ||
           TileSpriteParticleAnimation.field_k == 84) {
           var4 = 1;

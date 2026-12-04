@@ -42,7 +42,7 @@ abstract class EventAnimation extends AnimationNode {
         field_j = null;
     }
 
-    final void a(int param0, int param1, CreatureActor param2, int param3) {
+    final void applyMatchingBattleEventAnimations(int param0, int param1, CreatureActor param2, int param3) {
         int stackIn_11_0 = 0;
         RuntimeException stackIn_32_0 = null;
         StringBuilder stackIn_32_1 = null;
@@ -134,7 +134,7 @@ abstract class EventAnimation extends AnimationNode {
           this.field_n = param1.creature.resolveCreatureView(-27449, this.screen);
           this.field_m = new ActorAnimation(this.screen, this.field_n);
           this.addChild(27799, this.field_m);
-          this.field_n.queueFloatingCreatureText(16776960, 119, DebouncedFieldValidator.a(param1, true));
+          this.field_n.queueFloatingCreatureText(16776960, 119, DebouncedFieldValidator.getSpecialMoveLabel(param1, true));
           this.field_l = 100;
           if (param1.field_p) {
             this.field_n.queueFloatingCreatureText(16761024, 111, PerlinNoiseOperator.field_o);

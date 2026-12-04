@@ -35,7 +35,7 @@ final class FlirtAnimation extends EventAnimation {
             return false;
           }
           MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 18);
-          this.g(-1);
+          this.applyFlirtEventAnimations(-1);
           return false;
         }
         int var2 = 100 % ((71 - param0) / 47);
@@ -120,7 +120,7 @@ final class FlirtAnimation extends EventAnimation {
         }
     }
 
-    private final void g(int param0) {
+    private final void applyFlirtEventAnimations(int param0) {
         EventEffect var3;
         OrbitingCreatureHighlight var5;
         int var6;

@@ -44,7 +44,7 @@ final class ShuffleAnimation extends EventAnimation {
           if (var2 == 0) {
             return false;
           }
-          this.d(0);
+          this.resetShuffledCreatureAnimationProgress(0);
           return true;
         }
         if (!this.field_w) {
@@ -69,12 +69,12 @@ final class ShuffleAnimation extends EventAnimation {
         if (var2Lifetime1 == 0) {
           return false;
         }
-        this.e(2147483647);
+        this.applyShuffleTileEntries(2147483647);
         var2Lifetime2 = 108 % ((71 - param0) / 47);
         return false;
     }
 
-    private final void d(int param0) {
+    private final void resetShuffledCreatureAnimationProgress(int param0) {
         int var3 = 0;
         CreatureActor var4 = null;
         int var5 = BachelorFridge.field_y;
@@ -163,7 +163,7 @@ final class ShuffleAnimation extends EventAnimation {
           }
           SleepEvent.openPlayerContextMenu(stackIn_3_0, (int[]) null, param0.field_a, param0.field_e, param0.field_g, param0.field_p, -113, (VerticalScrollPane) null, param0.field_h);
           if (param0.field_p == 0 &&
-            !CreaturePartAnimationSequence.a(-75) &&
+            !CreaturePartAnimationSequence.isDefaultChatComposerActive(-75) &&
             SnowAnimation.field_w == null &&
             EffectBatch.field_n == null) {
             if (!ToggleBoxPainter.field_j) {
@@ -176,7 +176,7 @@ final class ShuffleAnimation extends EventAnimation {
             var8.field_a.addTextAction(var9, true, 20);
           }
           if (param0.field_p == 1 &&
-            !CreaturePartAnimationSequence.a(125) &&
+            !CreaturePartAnimationSequence.isDefaultChatComposerActive(125) &&
             null != SnowAnimation.field_w &&
             param0.field_d == SnowAnimation.field_w.getLobbyGameId((byte) -106)) {
             if (!ToggleBoxPainter.field_j) {
@@ -216,7 +216,7 @@ final class ShuffleAnimation extends EventAnimation {
         }
     }
 
-    private final void e(int param0) {
+    private final void applyShuffleTileEntries(int param0) {
         CreatureActor var4 = null;
         int var5 = BachelorFridge.field_y;
         BattleCreature var2 = this.field_x.creature.resolveCreature(107, this.screen.field_h);
@@ -224,7 +224,7 @@ final class ShuffleAnimation extends EventAnimation {
           return;
         }
         if (param0 != 2147483647) {
-          this.e(-47);
+          this.applyShuffleTileEntries(-47);
         }
         PlaceCreatureEffect var3 = (PlaceCreatureEffect) (this.field_x.effects.beginForward((byte) 90));
         while (var3 != null) {

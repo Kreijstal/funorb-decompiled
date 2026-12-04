@@ -103,12 +103,12 @@ final class DiveBomberAnimation extends EventAnimation {
         if (param0 <= 44) {
           field_x = 70;
         }
-        String var1 = StatisticsBoundsAndArchiveErrors.a(true);
+        String var1 = StatisticsBoundsAndArchiveErrors.getAccountCredentialIdentifier(true);
         if (var1 != null &&
           !(var1.indexOf('@') < 0)) {
           var1 = "";
         }
-        return new AccountRequestField(StatisticsBoundsAndArchiveErrors.a(true), SleepAnimation.isGuestMode(1071140296));
+        return new AccountRequestField(StatisticsBoundsAndArchiveErrors.getAccountCredentialIdentifier(true), SleepAnimation.isGuestMode(1071140296));
     }
 
     final static void drawCurrentTutorialHighlights(boolean param0) {

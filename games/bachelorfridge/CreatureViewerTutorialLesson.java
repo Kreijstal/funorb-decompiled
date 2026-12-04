@@ -65,7 +65,7 @@ final class CreatureViewerTutorialLesson extends TutorialLesson {
             param0 == 16) {
             this.recordTutorialStep(1);
             this.showTutorialTip(98);
-            ConsumeCreatureRemainsEffect.d((byte) 120);
+            ConsumeCreatureRemainsEffect.clearBoardSelectionIndices((byte) 120);
             return;
           }
           if (this.field_e == 1 &&
@@ -100,7 +100,7 @@ final class CreatureViewerTutorialLesson extends TutorialLesson {
               param0 == 16) {
               this.recordTutorialStep(1);
               this.showTutorialTip(98);
-              ConsumeCreatureRemainsEffect.d((byte) 120);
+              ConsumeCreatureRemainsEffect.clearBoardSelectionIndices((byte) 120);
               return;
             }
             if (this.field_e != 1) {
@@ -174,7 +174,7 @@ final class CreatureViewerTutorialLesson extends TutorialLesson {
             if (param0 == 16) {
               this.recordTutorialStep(1);
               this.showTutorialTip(98);
-              ConsumeCreatureRemainsEffect.d((byte) 120);
+              ConsumeCreatureRemainsEffect.clearBoardSelectionIndices((byte) 120);
               return;
             }
             if (this.field_e != 1) {

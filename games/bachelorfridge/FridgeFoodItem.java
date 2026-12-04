@@ -57,10 +57,10 @@ final class FridgeFoodItem {
           } else {
             PerlinNoiseOperator.field_y[this.field_e].draw(param1 + (16 + this.field_p), -22 + this.field_j);
             if (256 - (this.field_b >> 2) > 0) {
-              FoodMouldRenderer.a(this.field_j - 22, PerlinNoiseOperator.field_y[this.field_e], -(this.field_b >> 2) + 256, this.field_k, EmailLoginLabelState.field_d, this.field_q, -26512, param1 + this.field_p + 16);
+              FoodMouldRenderer.copyMaskedFoodMouldPixels(this.field_j - 22, PerlinNoiseOperator.field_y[this.field_e], -(this.field_b >> 2) + 256, this.field_k, EmailLoginLabelState.field_d, this.field_q, -26512, param1 + this.field_p + 16);
             }
             if (0 < -(this.field_b >> 1) + 256) {
-              FoodMouldRenderer.a(-22 + this.field_j, PerlinNoiseOperator.field_y[this.field_e], -(this.field_b >> 1) + 256, this.field_k, SauceOfFlameAnimation.field_y, this.field_q, -26512, param1 + (16 + this.field_p));
+              FoodMouldRenderer.copyMaskedFoodMouldPixels(-22 + this.field_j, PerlinNoiseOperator.field_y[this.field_e], -(this.field_b >> 1) + 256, this.field_k, SauceOfFlameAnimation.field_y, this.field_q, -26512, param1 + (16 + this.field_p));
             }
           }
         } else {

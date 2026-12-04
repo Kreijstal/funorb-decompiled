@@ -1278,7 +1278,7 @@ final class BattleState {
           while (var4Lifetime1 != null) {
             var5 = CreaturePartAnimationReference.findMoveDefinitionById(120, var4Lifetime1.moveId);
             if (2 == var5.kind &&
-              AlphaWidgetContainer.a((byte) 121, var5.field_j) &&
+              AlphaWidgetContainer.isStandardTargetLayer((byte) 121, var5.field_j) &&
               var5.field_l == var3Lifetime1) {
               this.field_P.addLast(var4Lifetime1, true);
             }
@@ -1429,7 +1429,7 @@ final class BattleState {
           param1 >= 0 &&
           param0 < this.width &&
           param1 < this.height) {
-          return DiveBomberEvent.c(23745, this.tiles[param0][param1].terrain);
+          return DiveBomberEvent.isTerrainTraversable(23745, this.tiles[param0][param1].terrain);
         }
         return false;
     }
@@ -1663,7 +1663,7 @@ final class BattleState {
                   var14 >= 0 &&
                   var14 < this.height) {
                   var15 = this.tiles[var13][var14];
-                  if (DiveBomberEvent.c(23745, var15.terrain) &&
+                  if (DiveBomberEvent.isTerrainTraversable(23745, var15.terrain) &&
                     20 != var15.terrain &&
                     var15.terrain != 23 &&
                     var15.terrain != 24 &&
@@ -3247,7 +3247,7 @@ final class BattleState {
           this.field_m = param4;
           this.field_J = MembershipBenefitsPriceSpriteState.field_d[this.field_m];
           this.field_y = param5;
-          this.field_L = FloodSpecial.a(0, this.playerCount, this.field_o, this.field_k, AccountRequestState.field_a);
+          this.field_L = FloodSpecial.chooseRandomMatchingArenaLayout(0, this.playerCount, this.field_o, this.field_k, AccountRequestState.field_a);
           this.field_D = this.field_L.field_g;
           if (null == this.field_L) {
             throw new RuntimeException();

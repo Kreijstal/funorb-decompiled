@@ -112,7 +112,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_10_0;
           }
           var6 = 24 / ((param0 + 8) / 45);
-          if (StartFloodEffect.a(-124, var5)) {
+          if (StartFloodEffect.hasUniformCharacters(-124, var5)) {
             stackIn_13_0 = HorizontalGradientOperator.field_k;
             return stackIn_13_0;
           }

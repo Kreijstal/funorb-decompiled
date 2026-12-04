@@ -144,7 +144,7 @@ final class ArenaTileAndRatedAccessState extends TileEffect {
         if (param0 < 21) {
           this.field_g = (IntrusiveDeque) null;
         }
-        FridgeTutorialAndAssetState.a(-126, this.field_f, this.field_e.field_h.field_w, this.field_g);
+        FridgeTutorialAndAssetState.updateBattleEffectParticles(-126, this.field_f, this.field_e.field_h.field_w, this.field_g);
         return false;
     }
 

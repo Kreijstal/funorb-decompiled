@@ -4,14 +4,14 @@
 final class WhiteNoiseOperator extends TextureOperator {
     static Sprite field_k;
 
-    final static void d(int param0) {
+    final static void leaveFridgeAndSave(int param0) {
         if (SliderTickRenderer.field_h) {
           return;
         }
         TeleportAnimation.requestFridgeSave(-116);
         FridgeViewProgressState.field_c = -3;
         if (!AccountRequestState.field_a) {
-          StatusEffectInfo.a(true);
+          StatusEffectInfo.refreshActiveClientScreen(true);
           OrbitingCreatureHighlight.field_h = false;
           FramedMessageDialog.switchClientScreenMode(true, -4, true);
           if (param0 >= 115) {
@@ -20,7 +20,7 @@ final class WhiteNoiseOperator extends TextureOperator {
           }
           return;
         }
-        ReportReasonDialog.h(-28716);
+        ReportReasonDialog.initializeBattleInterface(-28716);
         if (param0 >= 115) {
           Crc32Table.handleCurrentTutorialEvent(18, (byte) 117);
           return;
@@ -48,7 +48,7 @@ final class WhiteNoiseOperator extends TextureOperator {
 
     public static void releaseStatics(boolean param0) {
         if (param0) {
-          WhiteNoiseOperator.d(42);
+          WhiteNoiseOperator.leaveFridgeAndSave(42);
           field_k = null;
           return;
         }

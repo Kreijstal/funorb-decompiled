@@ -75,7 +75,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         return (LobbyPlayerEntry) (CachedRasterTextureProvider.field_i.findFirstByKey(param0, (byte) -87));
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void incrementPendingFoodPurchase(int param0, int param1, int param2) {
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;

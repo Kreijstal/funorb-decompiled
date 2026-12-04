@@ -19,7 +19,7 @@ final class FlirtEvent extends SpecialEvent {
         }
     }
 
-    final static void e(int param0) {
+    final static void clearLobbyState(int param0) {
         RuntimeException var1 = null;
         int var2 = 0;
         LobbyPlayerEntry var3 = null;
@@ -84,7 +84,7 @@ final class FlirtEvent extends SpecialEvent {
 
     public static void releaseStatics(int param0) {
         if (param0 >= -96) {
-          FlirtEvent.e(-82);
+          FlirtEvent.clearLobbyState(-82);
           field_r = null;
           field_t = null;
           return;

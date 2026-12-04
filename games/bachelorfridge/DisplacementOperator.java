@@ -194,7 +194,7 @@ final class DisplacementOperator extends TextureOperator {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2_int = StripedProgressWidget.d(AgeValidator.field_i, -257, BananarangSpecial.field_r);
+          var2_int = StripedProgressWidget.selectProgressTier(AgeValidator.field_i, -257, BananarangSpecial.field_r);
           if (var2_int == 1) {
             param1 = "<img=0>" + param1;
           }

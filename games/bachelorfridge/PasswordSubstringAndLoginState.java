@@ -7,7 +7,7 @@ final class PasswordSubstringAndLoginState {
     static boolean field_c;
     static String[] field_a;
 
-    final static boolean a(int param0) {
+    final static boolean isMenuOverlayVisible(int param0) {
         if (param0 != 23864) {
           field_a = (String[]) null;
           return LobbyConnectionMessages.field_n;
@@ -28,7 +28,7 @@ final class PasswordSubstringAndLoginState {
         try {
           var3 = ArchiveNetworkClient.reverseString(param1, (byte) 113);
           if (param0 > -23) {
-            PasswordSubstringAndLoginState.a(69);
+            PasswordSubstringAndLoginState.isMenuOverlayVisible(69);
           }
           if (param2.indexOf(param1) == -1 &&
             param2.indexOf(var3) == -1) {

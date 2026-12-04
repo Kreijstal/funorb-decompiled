@@ -24,7 +24,7 @@ final class ResetAnimation extends EventAnimation {
             throw new IllegalArgumentException("");
           }
           if (param0 != 3) {
-            ResetAnimation.a(-85, -83, -101, -96);
+            ResetAnimation.clampHorizontalPanelPosition(-85, -83, -101, -96);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -86,7 +86,7 @@ final class ResetAnimation extends EventAnimation {
         field_v = null;
     }
 
-    final static int a(int param0, int param1, int param2, int param3) {
+    final static int clampHorizontalPanelPosition(int param0, int param1, int param2, int param3) {
         if (!(SoftwareRasterizer.field_i < param1 + param2)) {
           return param2;
         }
@@ -94,7 +94,7 @@ final class ResetAnimation extends EventAnimation {
           return -param1 + (param0 + param2);
         }
         if (param3 != -21264) {
-          ResetAnimation.a(-72, -7, -102, 104);
+          ResetAnimation.clampHorizontalPanelPosition(-72, -7, -102, 104);
         }
         return SoftwareRasterizer.field_i - param1;
     }

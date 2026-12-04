@@ -190,7 +190,7 @@ final class BananarangSpecial extends SpecialOrder {
         }
     }
 
-    final static EventEffect b(int param0, PacketBuffer param1) {
+    final static EventEffect decodeClearCreatureStatusEffect(int param0, PacketBuffer param1) {
         CreatureRef var2 = null;
         RuntimeException var2_ref = null;
         ClearCreatureStatusEffect stackIn_3_0 = null;
@@ -200,7 +200,7 @@ final class BananarangSpecial extends SpecialOrder {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 16866) {
-            BananarangSpecial.b(20);
+            BananarangSpecial.refreshLobbyPopupIfVisible(20);
           }
           var2 = CreatureReferenceAndRemovalState.readPackedCreatureReference(param1, (byte) 74);
           stackIn_3_0 = new ClearCreatureStatusEffect(var2);
@@ -219,11 +219,11 @@ final class BananarangSpecial extends SpecialOrder {
         }
     }
 
-    final static void b(int param0) {
-        if (!PasswordSubstringAndLoginState.a(23864)) {
+    final static void refreshLobbyPopupIfVisible(int param0) {
+        if (!PasswordSubstringAndLoginState.isMenuOverlayVisible(23864)) {
           return;
         }
-        StartFloodEffect.a(param0, param0 - 3, false);
+        StartFloodEffect.openMenuOverlayPage(param0, param0 - 3, false);
     }
 
     public static void releaseStatics(int param0) {

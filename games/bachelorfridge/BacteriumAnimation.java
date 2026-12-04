@@ -41,7 +41,7 @@ class BacteriumAnimation extends IntrusiveNode {
         }
     }
 
-    final static void a(boolean param0, boolean param1) {
+    final static void layoutLobbyPanels(boolean param0, boolean param1) {
         int var6 = 0;
         int var11 = 0;
         int stackIn_6_0 = 0;

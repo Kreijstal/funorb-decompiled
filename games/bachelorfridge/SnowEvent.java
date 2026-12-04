@@ -37,7 +37,7 @@ final class SnowEvent extends SpecialEvent {
         }
     }
 
-    final static boolean e(int param0) {
+    final static boolean hasPreviousChatPanel(int param0) {
         if (param0 == -1375) {
           return null != CreatureSpriteRenderer.field_C ? true : false;
         }
@@ -85,7 +85,7 @@ final class SnowEvent extends SpecialEvent {
 
     public static void releaseStatics(byte param0) {
         if (param0 < 26) {
-          SnowEvent.e(29);
+          SnowEvent.hasPreviousChatPanel(29);
           field_t = null;
           field_q = null;
           return;

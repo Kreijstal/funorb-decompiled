@@ -4,7 +4,7 @@
 class UiNode extends DualLinkNode {
     static volatile int field_n;
 
-    final static Sprite a(byte param0, int param1, int param2, int param3, int param4) {
+    final static Sprite buildGradientControlSprite(byte param0, int param1, int param2, int param3, int param4) {
         int var6;
         int var7;
         int var8;
@@ -46,7 +46,7 @@ class UiNode extends DualLinkNode {
           }
         }
         if (param0 != 119) {
-          UiNode.a((byte) -3, -17, -90, -4, -52);
+          UiNode.buildGradientControlSprite((byte) -3, -17, -90, -4, -52);
         }
         for (var7Lifetime1 = 0; param4 >> 1 > var7Lifetime1; var7Lifetime1++) {
           var8Lifetime1 = (-(var7Lifetime1 * 32 / param4) + 128) * 65793;

@@ -15,7 +15,7 @@ final class TimedSpriteParticle extends BattleParticle {
             SectorCacheStore.field_d[var1_int] = 0L;
           }
           if (param0 != 32) {
-            TimedSpriteParticle.d((byte) 3);
+            TimedSpriteParticle.getIgnorePanelContent((byte) 3);
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
             BananarangAnimation.field_C[var1_intLifetime1] = 0L;
@@ -34,7 +34,7 @@ final class TimedSpriteParticle extends BattleParticle {
         this.field_s = param4;
     }
 
-    final static UiComponent d(byte param0) {
+    final static UiComponent getIgnorePanelContent(byte param0) {
         if (param0 != -104) {
           TimedSpriteParticle.resetFrameTimingAndHistory(-95);
         }

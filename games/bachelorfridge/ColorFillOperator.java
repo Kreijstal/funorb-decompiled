@@ -75,7 +75,7 @@ final class ColorFillOperator extends TextureOperator {
         return var3;
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void updateLobbyUiPanels(byte param0, boolean param1) {
         int var2;
         int stackIn_8_0 = 0;
         boolean stackIn_13_0 = false;
@@ -87,10 +87,10 @@ final class ColorFillOperator extends TextureOperator {
         boolean stackIn_16_6 = false;
         TextLineMetrics.tickLobbyListEntries((byte) 5);
         if (param0 != 122) {
-          ColorFillOperator.a((byte) 49, false);
+          ColorFillOperator.updateLobbyUiPanels((byte) 49, false);
         }
         if (SnowAnimation.field_w != null) {
-          stackIn_8_0 = (WidgetWrapper.a(SnowAnimation.field_w.field_Rb, param0 - 120)) ? 1 : 0;
+          stackIn_8_0 = (WidgetWrapper.hasMultipleMenuOptions(SnowAnimation.field_w.field_Rb, param0 - 120)) ? 1 : 0;
         } else {
           stackIn_8_0 = 0;
         }

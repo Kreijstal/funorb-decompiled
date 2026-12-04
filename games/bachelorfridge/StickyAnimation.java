@@ -7,7 +7,7 @@ final class StickyAnimation extends EventAnimation {
     static Sprite field_x;
     static int field_v;
 
-    private final void d(int param0) {
+    private final void applyStickyImpact(int param0) {
         int var11 = 0;
         int var12 = 0;
         ColoredTilePulseEffect discarded$0 = null;
@@ -31,7 +31,7 @@ final class StickyAnimation extends EventAnimation {
         var2 = var16_ref;
         var3 = this.screen.field_h;
         this.field_w.creature.resolveCreature(param0 + 46, this.screen.field_h);
-        var20 = this.field_w.e((byte) -18);
+        var20 = this.field_w.createStickyAreaPattern((byte) -18);
         var5 = this.field_w.field_r;
         var6 = this.field_w.field_q;
         var7 = param0;
@@ -90,7 +90,7 @@ final class StickyAnimation extends EventAnimation {
         }
         if (this.field_l == 75) {
           MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 57);
-          this.d(17);
+          this.applyStickyImpact(17);
         }
         return false;
     }

@@ -111,7 +111,7 @@ class SpriteSampleOperator extends TextureOperator {
         this.field_n = null;
     }
 
-    final static void a(int param0, boolean param1, String param2, int param3, boolean param4) {
+    final static void showLoginPromptMenu(int param0, boolean param1, String param2, int param3, boolean param4) {
         String stackIn_4_0 = null;
         boolean stackIn_25_0 = false;
         boolean stackIn_26_1 = false;
@@ -144,7 +144,7 @@ class SpriteSampleOperator extends TextureOperator {
           }
           var6 = stackIn_4_0;
           if (~PetAttackAnimation.field_w == param3) {
-            var7 = DirectionalCreatureParticleSweep.a(StartupArchiveState.field_b, 480, var11, RasterBuffer.field_a, 127);
+            var7 = DirectionalCreatureParticleSweep.wrapOverlayText(StartupArchiveState.field_b, 480, var11, RasterBuffer.field_a, 127);
             var8 = var7 + 3;
             MessageMenuActionCodes.field_l = new int[var8];
             FrameAndConfirmButtonPainter.field_a = new String[var8];
@@ -166,7 +166,7 @@ class SpriteSampleOperator extends TextureOperator {
             if (1 != PetAttackAnimation.field_w) {
               throw new IllegalArgumentException();
             }
-            var7 = DirectionalCreatureParticleSweep.a(StartupArchiveState.field_b, 480, var11, RasterBuffer.field_a, -118);
+            var7 = DirectionalCreatureParticleSweep.wrapOverlayText(StartupArchiveState.field_b, 480, var11, RasterBuffer.field_a, -118);
             var8 = var7 + 2;
             MessageMenuActionCodes.field_l = new int[var8];
             FrameAndConfirmButtonPainter.field_a = new String[var8];

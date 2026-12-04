@@ -10,7 +10,7 @@ final class NoEffectSpecialEvent extends SpecialEvent {
         try {
           if (param0 > -12) {
             CharSequence var4 = (CharSequence) null;
-            NoEffectSpecialEvent.a((byte) 95, (CharSequence) null);
+            NoEffectSpecialEvent.hashText31((byte) 95, (CharSequence) null);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ew.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -256,7 +256,7 @@ final class NoEffectSpecialEvent extends SpecialEvent {
         var5Lifetime1 = 13 % ((param2 + 26) / 40);
     }
 
-    final static long a(byte param0, CharSequence param1) {
+    final static long hashText31(byte param0, CharSequence param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

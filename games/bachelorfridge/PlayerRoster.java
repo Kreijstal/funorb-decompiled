@@ -54,7 +54,7 @@ final class PlayerRoster {
             }
             var2 = 1;
           }
-          ShoppingBagTutorialLesson.field_o.updatePointerSelection(SetFriendlyEffect.a(PointerXState.field_a, QuickChatCategoryDefinition.field_r, -126), -122, SetFriendlyEffect.a(CreatureProfileDialog.field_p, PointerYAndBoardTileState.field_m, -125));
+          ShoppingBagTutorialLesson.field_o.updatePointerSelection(SetFriendlyEffect.findMenuOptionAtPoint(PointerXState.field_a, QuickChatCategoryDefinition.field_r, -126), -122, SetFriendlyEffect.findMenuOptionAtPoint(CreatureProfileDialog.field_p, PointerYAndBoardTileState.field_m, -125));
           if (ShoppingBagTutorialLesson.field_o.isSelectionActivated(0)) {
             var1_int = 1;
           }
@@ -77,7 +77,7 @@ final class PlayerRoster {
             var4 = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) - LoginPanel.field_P;
             var6 = (int)((10999L - var4) / 1000L);
             if (var6 <= 0) {
-              StartFloodEffect.a(5, 1, true);
+              StartFloodEffect.openMenuOverlayPage(5, 1, true);
               var3 = 2;
             }
           }

@@ -77,7 +77,7 @@ final class RefreshingEvent extends SpecialEvent {
         super(param0, param1);
     }
 
-    final static EventEffect b(PacketBuffer param0, int param1) {
+    final static EventEffect decodePlaceCreatureEffect(PacketBuffer param0, int param1) {
         CreatureRef var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;

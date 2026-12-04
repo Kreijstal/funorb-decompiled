@@ -18,7 +18,7 @@ final class FullHealSpecial extends SpecialOrder {
         field_p = null;
     }
 
-    final static void a(byte param0, Sprite param1) {
+    final static void padSpriteToFourPixelAlignment(byte param0, Sprite param1) {
         int var7 = 0;
         int var8 = 0;
         int incrementValue$0 = 0;
@@ -43,7 +43,7 @@ final class FullHealSpecial extends SpecialOrder {
           var2_int = (param1.field_t & 3) + param1.field_q;
           if (param0 != -33) {
             var10 = (Sprite) null;
-            FullHealSpecial.a((byte) -45, (Sprite) null);
+            FullHealSpecial.padSpriteToFourPixelAlignment((byte) -45, (Sprite) null);
           }
           var3 = param1.field_p + (3 & param1.field_u);
           var2_int = -(3 & var2_int) + (4 + var2_int);

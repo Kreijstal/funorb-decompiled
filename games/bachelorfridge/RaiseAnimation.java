@@ -6,7 +6,7 @@ final class RaiseAnimation extends EventAnimation {
     private RaiseEvent field_w;
     private ActorAnimation field_v;
 
-    private final void b(boolean param0) {
+    private final void applyRaiseEventAnimations(boolean param0) {
         CreatureActor var6 = null;
         CreatureActor var7 = null;
         EventEffect var3_ref = null;
@@ -44,11 +44,11 @@ final class RaiseAnimation extends EventAnimation {
         }
     }
 
-    final static int a(int param0, int param1, int param2, boolean param3) {
+    final static int pollAccountDialogAction(int param0, int param1, int param2, boolean param3) {
         if (param0 == 8192) {
           return RemoveDefeatedCreatureEffect.pollAccountUiActions(param0 ^ 8193);
         }
-        RaiseAnimation.a(-21, 118, 114, true);
+        RaiseAnimation.pollAccountDialogAction(-21, 118, 114, true);
         return RemoveDefeatedCreatureEffect.pollAccountUiActions(param0 ^ 8193);
     }
 
@@ -62,7 +62,7 @@ final class RaiseAnimation extends EventAnimation {
         }
         if (this.field_l == 100) {
           MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 46);
-          this.b(true);
+          this.applyRaiseEventAnimations(true);
         }
         int fieldTemp$0 = this.field_l - 1;
         this.field_l = this.field_l - 1;

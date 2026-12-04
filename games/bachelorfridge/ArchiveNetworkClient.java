@@ -33,7 +33,7 @@ abstract class ArchiveNetworkClient {
           var2_int = param0.length();
           var3 = new char[var2_int];
           if (param1 < 102) {
-            ArchiveNetworkClient.a(false, -62, 51, (PackedCreatureMesh) null, true);
+            ArchiveNetworkClient.bucketVisibleMeshFacesByDepth(false, -62, 51, (PackedCreatureMesh) null, true);
           }
           var4 = 0;
           while (var4 < var2_int) {
@@ -118,7 +118,7 @@ abstract class ArchiveNetworkClient {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2, PackedCreatureMesh param3, boolean param4) {
+    final static void bucketVisibleMeshFacesByDepth(boolean param0, int param1, int param2, PackedCreatureMesh param3, boolean param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_13_0 = false;
         int stackIn_29_0 = 0;

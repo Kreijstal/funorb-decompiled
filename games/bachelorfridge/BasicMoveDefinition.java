@@ -25,7 +25,7 @@ final class BasicMoveDefinition extends MoveDefinition {
         }
     }
 
-    final boolean c(int param0) {
+    final boolean canAffectLevitatingCreature(int param0) {
         if (param0 != 27863) {
           this.field_w = 20;
           if (1 == this.field_p) {

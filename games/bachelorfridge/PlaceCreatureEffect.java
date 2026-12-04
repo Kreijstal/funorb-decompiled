@@ -35,14 +35,14 @@ final class PlaceCreatureEffect extends EventEffect {
         }
     }
 
-    final static boolean d(byte param0) {
+    final static boolean canEnterFreeTextChat(byte param0) {
         if (param0 <= 9) {
           return false;
         }
         return !ToggleBoxPainter.field_j ? true : false;
     }
 
-    final static void a(byte param0, int param1, Sprite param2, int[] param3, int param4, int param5, Sprite param6) {
+    final static void blendSpriteEdgesIntoRaster(byte param0, int param1, Sprite param2, int[] param3, int param4, int param5, Sprite param6) {
         int incrementValue$0 = 0;
         RuntimeException stackIn_40_0 = null;
         StringBuilder stackIn_40_1 = null;
@@ -119,7 +119,7 @@ final class PlaceCreatureEffect extends EventEffect {
               var13 = var13 | 65280 & ((65280 & var9Lifetime1) >> 8) * var11;
               var13 = var13 | (65280 & var11 * (255 & var9Lifetime1)) >> 8;
               if (param6.field_v[var7_intLifetime1] >= 0) {
-                AirstrikeEvent.a(param4 + var10Lifetime1, -1898743704, var13, var8Lifetime1 + param5, var12);
+                AirstrikeEvent.blendPixelWithinClip(param4 + var10Lifetime1, -1898743704, var13, var8Lifetime1 + param5, var12);
               }
               var7_intLifetime1++;
             }

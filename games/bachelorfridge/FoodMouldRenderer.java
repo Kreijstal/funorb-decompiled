@@ -8,7 +8,7 @@ final class FoodMouldRenderer {
         UiComponent.field_s = true;
     }
 
-    final static void a(int param0, Sprite param1, int param2, int param3, Sprite param4, int param5, int param6, int param7) {
+    final static void copyMaskedFoodMouldPixels(int param0, Sprite param1, int param2, int param3, Sprite param4, int param5, int param6, int param7) {
         int var8_int = 0;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;

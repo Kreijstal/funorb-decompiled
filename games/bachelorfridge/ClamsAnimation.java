@@ -33,7 +33,7 @@ final class ClamsAnimation extends EventAnimation {
         }
     }
 
-    private final void f(int param0) {
+    private final void applyClamsImpact(int param0) {
         int var4 = 0;
         ColoredTilePulseEffect discarded$0 = null;
         SpecialMoveDefinition var2;
@@ -82,7 +82,7 @@ final class ClamsAnimation extends EventAnimation {
         this.field_l = this.field_l - 1;
         if (0 <= fieldTemp$0) {
           if (this.field_l == 25) {
-            this.f(0);
+            this.applyClamsImpact(0);
             this.applyClamsEffects(6);
             return false;
           }

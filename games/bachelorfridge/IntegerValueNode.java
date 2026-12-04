@@ -7,7 +7,7 @@ final class IntegerValueNode extends IntrusiveNode {
     static String field_g;
     static InputValidationResult field_f;
 
-    final static void a(int param0, String param1) {
+    final static void updateTooltipState(int param0, String param1) {
         int stackIn_19_0 = 0;
         RuntimeException stackIn_43_0 = null;
         StringBuilder stackIn_43_1 = null;

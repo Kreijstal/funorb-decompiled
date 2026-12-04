@@ -46,7 +46,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         return null;
     }
 
-    final static String a(SpecialEvent param0, boolean param1) {
+    final static String getSpecialMoveLabel(SpecialEvent param0, boolean param1) {
         SpecialMoveDefinition var2 = null;
         RuntimeException var2_ref = null;
         String stackIn_2_0 = null;

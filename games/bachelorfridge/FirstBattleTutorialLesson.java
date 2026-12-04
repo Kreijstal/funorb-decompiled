@@ -45,7 +45,7 @@ final class FirstBattleTutorialLesson extends TutorialLesson {
           QuickChatPhraseArchive.field_b = true;
           return;
         }
-        if (!FullHealAnimation.e(37)) {
+        if (!FullHealAnimation.canEnterReconnectFlow(37)) {
           ProceduralTextureMetadata.openAccountLoginDialog(true);
           DirectionalCreatureParticleBurst.field_j = 11;
           QuickChatPhraseArchive.field_b = true;

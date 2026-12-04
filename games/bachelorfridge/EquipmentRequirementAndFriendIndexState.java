@@ -18,7 +18,7 @@ final class EquipmentRequirementAndFriendIndexState extends LobbySpectateAndArch
         field_l = null;
     }
 
-    final static int a(int param0, int param1, boolean param2) {
+    final static int findMembershipButtonAt(int param0, int param1, boolean param2) {
         if (null == BacteriumHorizontalSlideAnimation.field_o) {
           return -1;
         }

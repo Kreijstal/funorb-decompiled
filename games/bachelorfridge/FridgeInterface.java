@@ -99,7 +99,7 @@ final class FridgeInterface {
           if (param0 != 11) {
             this.field_q = (CreatureProfileDialog) null;
           }
-          LobbyPlayerPanelAndNoiseState.a(CreatureBounceAnimation.field_m, (byte) 58);
+          LobbyPlayerPanelAndNoiseState.updateFridgeProfileAvailabilityFlags(CreatureBounceAnimation.field_m, (byte) 58);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "saa.H(" + param0 + ')');
         }
@@ -429,7 +429,7 @@ final class FridgeInterface {
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          CreatureReadyMessageState.a(param0, param1);
+          CreatureReadyMessageState.writeFridgeStateUpdate(param0, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -517,7 +517,7 @@ final class FridgeInterface {
         try {
           if (param1) {
             if (AccountRequestState.field_a) {
-              ClearPendingPetAttackEffect.a(74);
+              ClearPendingPetAttackEffect.updateTutorialAndBattleResults(74);
             }
             if (!this.field_i &&
               this.field_s == null) {
@@ -738,13 +738,13 @@ final class FridgeInterface {
           TeleportAnimation.requestFridgeSave(-122);
           CranberryAnimation.playFridgeSaveSound((byte) 90);
           if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
-            if (!CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
+            if (!CreaturePartAnimationSequence.hasEnabledOption(false, TextureLine.field_i)) {
               FramedMessageDialog.switchClientScreenMode(true, 0, param0);
             } else {
               FramedMessageDialog.switchClientScreenMode(!param1, 9, param0);
             }
           } else {
-            if (CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
+            if (CreaturePartAnimationSequence.hasEnabledOption(false, TextureLine.field_i)) {
               FramedMessageDialog.switchClientScreenMode(!param1, 8, param0);
             } else {
               FramedMessageDialog.switchClientScreenMode(!param1, 0, param0);

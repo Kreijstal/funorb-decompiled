@@ -28,7 +28,7 @@ final class ActiveBattleScreenState {
         ClientCanvasLayoutState.field_b.addChildComponent(param0 - 1, ArchiveIndex.field_q);
         ArchiveIndex.field_q.addChildComponent(-1, CreatureMovementDefinition.field_o);
         ArchiveIndex.field_q.addChildComponent(-1, FloatingNotice.field_h);
-        BacteriumAnimation.a(param1, true);
+        BacteriumAnimation.layoutLobbyPanels(param1, true);
     }
 
     final static boolean hasAllowedDisplayNameCharacters(boolean param0, int param1, CharSequence param2) {
@@ -41,7 +41,7 @@ final class ActiveBattleScreenState {
         RuntimeException decompiledCaughtException = null;
         var4 = BachelorFridge.field_y;
         try {
-          if (!DamageTileEffect.a(param0, (byte) 125, param2)) {
+          if (!DamageTileEffect.hasValidDisplayNameStructure(param0, (byte) 125, param2)) {
             return false;
           }
           for (var3_int = 0; var3_int < param2.length(); var3_int++) {

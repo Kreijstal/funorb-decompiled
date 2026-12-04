@@ -14,8 +14,8 @@ final class BattleResultsMenu extends GameMenuScreen {
         CreatureActor var4;
         int var5;
         var5 = BachelorFridge.field_y;
-        if (!PasswordEmailWarningState.a(true)) {
-          ClearPendingPetAttackEffect.a(61);
+        if (!PasswordEmailWarningState.isTutorialAdvanceUnblocked(true)) {
+          ClearPendingPetAttackEffect.updateTutorialAndBattleResults(61);
         }
         if (EmailValidationError.field_a != null) {
           var2 = EmailValidationError.field_a;
@@ -228,7 +228,7 @@ final class BattleResultsMenu extends GameMenuScreen {
           this.drawResultCreaturePortraits(0);
         }
         this.drawEnabledMenuButtons(true);
-        if (!PasswordEmailWarningState.a(true)) {
+        if (!PasswordEmailWarningState.isTutorialAdvanceUnblocked(true)) {
           DiveBomberAnimation.drawCurrentTutorialHighlights(true);
         }
     }

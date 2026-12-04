@@ -114,7 +114,7 @@ final class IncomingSpecial extends SpecialOrder {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, byte param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
+    final static void rasterizeBlendedRgbTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int[] param7, byte param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;
@@ -173,7 +173,7 @@ final class IncomingSpecial extends SpecialOrder {
               return;
             }
             if (param8 != -68) {
-              IncomingSpecial.a(28, -88, 0, -108, 107, -93, 5, (int[]) null, (byte) 90, -118, -41, -89, 64, -56, 104, 76, -106);
+              IncomingSpecial.rasterizeBlendedRgbTriangle(28, -88, 0, -108, 107, -93, 5, (int[]) null, (byte) 90, -118, -41, -89, 64, -56, 104, 76, -106);
             }
             var34 = param4 - param3;
             if (param3 == param9) {
@@ -319,14 +319,14 @@ final class IncomingSpecial extends SpecialOrder {
                         var38 = -1 + (-var37 + TriangleRasterizer.field_o);
                       }
                       if (var37 < 0) {
-                        MandelbrotOperator.a(-(var39 * var37) + var21, var39, 92, var36Lifetime2, param7, var29 - var41 * var37, -(var40 * var37) + var25, var38 + var37, var40, var41);
+                        MandelbrotOperator.blendInterpolatedRgbSpan(-(var39 * var37) + var21, var39, 92, var36Lifetime2, param7, var29 - var41 * var37, -(var40 * var37) + var25, var38 + var37, var40, var41);
                       } else {
-                        MandelbrotOperator.a(var21, var39, 120, var36Lifetime2 + var37, param7, var29, var25, var38, var40, var41);
+                        MandelbrotOperator.blendInterpolatedRgbSpan(var21, var39, 120, var36Lifetime2 + var37, param7, var29, var25, var38, var40, var41);
                       }
                     } else {
                       if (var37 >= 0 &&
                         TriangleRasterizer.field_o > var37) {
-                        MandelbrotOperator.a(var21, 0, 91, var36Lifetime2 + var37, param7, var29, var25, var38, 0, 0);
+                        MandelbrotOperator.blendInterpolatedRgbSpan(var21, 0, 91, var36Lifetime2 + var37, param7, var29, var25, var38, 0, 0);
                       }
                     }
                   }
@@ -406,14 +406,14 @@ final class IncomingSpecial extends SpecialOrder {
                     var37Lifetime1 = -var36Lifetime1 + TriangleRasterizer.field_o - 1;
                   }
                   if (var36Lifetime1 < 0) {
-                    MandelbrotOperator.a(-(var38Lifetime1 * var36Lifetime1) + var21, var38Lifetime1, 97, var35Lifetime1, param7, var29 - var40Lifetime1 * var36Lifetime1, -(var36Lifetime1 * var39Lifetime1) + var25, var37Lifetime1 + var36Lifetime1, var39Lifetime1, var40Lifetime1);
+                    MandelbrotOperator.blendInterpolatedRgbSpan(-(var38Lifetime1 * var36Lifetime1) + var21, var38Lifetime1, 97, var35Lifetime1, param7, var29 - var40Lifetime1 * var36Lifetime1, -(var36Lifetime1 * var39Lifetime1) + var25, var37Lifetime1 + var36Lifetime1, var39Lifetime1, var40Lifetime1);
                   } else {
-                    MandelbrotOperator.a(var21, var38Lifetime1, 123, var36Lifetime1 + var35Lifetime1, param7, var29, var25, var37Lifetime1, var39Lifetime1, var40Lifetime1);
+                    MandelbrotOperator.blendInterpolatedRgbSpan(var21, var38Lifetime1, 123, var36Lifetime1 + var35Lifetime1, param7, var29, var25, var37Lifetime1, var39Lifetime1, var40Lifetime1);
                   }
                 } else {
                   if (var36Lifetime1 >= 0 &&
                     var36Lifetime1 < TriangleRasterizer.field_o) {
-                    MandelbrotOperator.a(var21, 0, 78, var36Lifetime1 + var35Lifetime1, param7, var29, var25, var37Lifetime1, 0, 0);
+                    MandelbrotOperator.blendInterpolatedRgbSpan(var21, 0, 78, var36Lifetime1 + var35Lifetime1, param7, var29, var25, var37Lifetime1, 0, 0);
                   }
                 }
               }
@@ -448,7 +448,7 @@ final class IncomingSpecial extends SpecialOrder {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int[] param3, int param4, int param5, int param6, int param7, int[] param8, int param9, int param10, int param11, int param12) {
+    final static void blitSpriteWithIntensityBlend(int param0, int param1, int param2, int[] param3, int param4, int param5, int param6, int param7, int[] param8, int param9, int param10, int param11, int param12) {
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -516,7 +516,7 @@ final class IncomingSpecial extends SpecialOrder {
         field_q = null;
         if (param0 != -19353) {
           int[] var2 = (int[]) null;
-          IncomingSpecial.a(-88, 87, 19, (int[]) null, -13, 60, -25, 60, (int[]) null, -102, 66, -4, 77);
+          IncomingSpecial.blitSpriteWithIntensityBlend(-88, 87, 19, (int[]) null, -13, 60, -25, 60, (int[]) null, -102, 66, -4, 77);
         }
         field_p = null;
     }

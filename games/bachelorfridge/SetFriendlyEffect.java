@@ -6,7 +6,7 @@ final class SetFriendlyEffect extends EventEffect {
     static Sprite field_k;
     static String field_i;
 
-    final static int a(int param0, int param1, int param2) {
+    final static int findMenuOptionAtPoint(int param0, int param1, int param2) {
         int var3_int = 0;
         int var4 = 0;
         int var5 = 0;
@@ -109,7 +109,7 @@ final class SetFriendlyEffect extends EventEffect {
           LobbyMenuButtonStyleState.drawDialogOverlay(param0 + 1, param1, true);
           return;
         }
-        SetFriendlyEffect.a(-108, -62, 102);
+        SetFriendlyEffect.findMenuOptionAtPoint(-108, -62, 102);
         LobbyMenuButtonStyleState.drawDialogOverlay(param0 + 1, param1, true);
     }
 
@@ -123,7 +123,7 @@ final class SetFriendlyEffect extends EventEffect {
           LobbyMenuButtonStyleState.drawDialogOverlay(param0 + 1, param1, true);
           return;
         }
-        SetFriendlyEffect.a(-108, -62, 102);
+        SetFriendlyEffect.findMenuOptionAtPoint(-108, -62, 102);
         LobbyMenuButtonStyleState.drawDialogOverlay(param0 + 1, param1, true);
     }
 }

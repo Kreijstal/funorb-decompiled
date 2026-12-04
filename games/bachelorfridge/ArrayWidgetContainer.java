@@ -576,7 +576,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
         }
     }
 
-    final static Sprite a(IndexedSprite param0, int param1, Sprite param2, int param3, int param4) {
+    final static Sprite buildFramedSprite(IndexedSprite param0, int param1, Sprite param2, int param3, int param4) {
         int var6 = 0;
         int var8 = 0;
         Sprite stackIn_16_0 = null;

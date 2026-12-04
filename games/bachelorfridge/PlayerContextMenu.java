@@ -120,7 +120,7 @@ final class PlayerContextMenu {
         if (null != this.field_j &&
           this.field_e != LabeledWidgetContainer.field_F &&
           SnowAnimation.field_w != null &&
-          ZombiesEvent.d(-117)) {
+          ZombiesEvent.isLobbyGameSetupPanelOpen(-117)) {
           var7 = TileSpriteParticleAnimation.lookupLobbyProfileById(this.field_e, false);
           var4 = ImageProducerRasterBuffer.findLobbyPlayerById(this.field_e, 28791);
           var5 = this.getTargetDisplayName(8510);
@@ -190,7 +190,7 @@ final class PlayerContextMenu {
             if (2 != param0) {
               if (param0 != 3) {
                 if (param0 == 10) {
-                  CreatureOrder.a(param2, this.field_k, false);
+                  CreatureOrder.writeLobbyGameSelectionRequest(param2, this.field_k, false);
                 } else {
                   if (param0 != 15) {
                     if (param0 != 16) {
@@ -202,7 +202,7 @@ final class PlayerContextMenu {
                   }
                 }
               } else {
-                ChargeAttackAnimation.a(param2, this.field_k, param1 - 10959);
+                ChargeAttackAnimation.writeLeaveLobbyGameRequest(param2, this.field_k, param1 - 10959);
               }
             } else {
               FridgeDirtLevelState.writeSpectateLobbyGameRequest(false, param2, this.field_k);
@@ -408,14 +408,14 @@ final class PlayerContextMenu {
         }
         var4 = null;
         if (param1 == 4) {
-          var4_ref = InterfaceFrameSprites.a(-26181, param0, this.field_j);
+          var4_ref = InterfaceFrameSprites.getSocialActionValidationError(-26181, param0, this.field_j);
         } else {
           if (param1 != 5) {
             if (param1 != 6) {
               if (param1 != 7) {
                 return false;
               }
-              var4_ref = DreamsSpecial.a(2, this.field_j, this.field_f, param0);
+              var4_ref = DreamsSpecial.removeIgnoredPlayer(2, this.field_j, this.field_f, param0);
             } else {
               var4_ref = RisingBeamAnimation.requestAddIgnoredPlayer(this.field_j, (byte) -80, param0);
             }

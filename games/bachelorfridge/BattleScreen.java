@@ -368,7 +368,7 @@ final class BattleScreen extends BattleScreenBase {
         if (0 == this.field_h.field_A &&
           0 == this.field_K) {
           if (this.field_n >= 0) {
-            this.field_y.a(65793);
+            this.field_y.drawCreatureSelectionPanel(65793);
           } else {
             NoEffectSpecialEvent.field_r.draw(120, 100);
             TileCaptureFlash.field_g.drawParagraph(BagAndTileDropSprites.field_b, 230, 160, 200, 200, 16777215, -1, 1, 0, 14);
@@ -772,7 +772,7 @@ final class BattleScreen extends BattleScreenBase {
           return;
         }
         if (AccountRequestState.field_a) {
-          ClearPendingPetAttackEffect.a(69);
+          ClearPendingPetAttackEffect.updateTutorialAndBattleResults(69);
         }
         if (this.field_e.field_a) {
           this.field_p = this.field_p - 1;
@@ -791,7 +791,7 @@ final class BattleScreen extends BattleScreenBase {
             this.field_A = null;
           }
           if (this.field_n >= 0) {
-            this.field_y.a((byte) 108);
+            this.field_y.updateCreatureSelectionPanel((byte) 108);
           }
         } else {
           if (this.field_h.field_r &&
@@ -974,7 +974,7 @@ final class BattleScreen extends BattleScreenBase {
           this.createBattleControls(28, (CreatureProfile[]) null);
         }
         var4 = (SpecialMoveDefinition) (WhirlpoolDigest.field_e[this.field_Z.moveId]);
-        if (var4.c(0) == 0) {
+        if (var4.getSpecialRangeCategory(0) == 0) {
           if (var4.field_j != 130) {
             return true;
           }
@@ -982,8 +982,8 @@ final class BattleScreen extends BattleScreenBase {
           return stackIn_32_0;
         }
         boolean decompiledFrameRemainder0 = true;
-        if (var4.c(0) != 1) {
-          if (var4.c(0) == 3) {
+        if (var4.getSpecialRangeCategory(0) != 1) {
+          if (var4.getSpecialRangeCategory(0) == 3) {
             if (93 == var4.field_j &&
               this.field_h.getCreatureAt(this.field_N, this.field_H, -123) != null &&
               this.field_h.getCreatureAt(this.field_N, this.field_H, 127).field_A) {
@@ -994,7 +994,7 @@ final class BattleScreen extends BattleScreenBase {
             }
             return false;
           }
-          if (var4.c(0) == 2) {
+          if (var4.getSpecialRangeCategory(0) == 2) {
             if (this.field_N == this.field_P.field_s.tileX + 1 &&
               this.field_P.field_s.tileY == this.field_H) {
               return true;
@@ -1521,7 +1521,7 @@ final class BattleScreen extends BattleScreenBase {
         }
         Sprite var2 = new Sprite(640, 480);
         OhNoSpecial.copyRasterPixelsToSprite(480, 640, var2, 0, (byte) 124, 0);
-        AccountServiceResult.a(var2, this, (byte) -111);
+        AccountServiceResult.showActiveArenaBattle(var2, this, (byte) -111);
         OrbitingCreatureHighlight.field_h = false;
         FramedMessageDialog.switchClientScreenMode(true, 3, false);
     }
@@ -1756,7 +1756,7 @@ final class BattleScreen extends BattleScreenBase {
             this.field_P.queueFloatingCreatureText(16776960, param0 ^ 16777086, var7.name);
           }
           this.field_Z = (CreatureOrder) ((Object) new SpecialOrder(var3.field_j, this.field_P.field_s, var4 != 0));
-          if (var3.e(-2)) {
+          if (var3.hasConfiguredSpecialRange(-2)) {
             this.field_w = true;
           } else {
             this.queueSelectedOrder(-1);
@@ -1853,7 +1853,7 @@ final class BattleScreen extends BattleScreenBase {
           if (this.isValidSpecialTarget(param0 + 19)) {
             var6 = null;
             var7 = (SpecialMoveDefinition) (WhirlpoolDigest.field_e[this.field_Z.moveId]);
-            if (var7.c(0) == 3) {
+            if (var7.getSpecialRangeCategory(0) == 3) {
               var6 = this.field_h.tiles[this.field_N][this.field_H].occupant;
               if (var7.field_j == 93) {
                 var6 = this.field_h.getCreatureAt(this.field_N, this.field_H, param0 + 19);
@@ -2287,7 +2287,7 @@ final class BattleScreen extends BattleScreenBase {
             !this.field_h.tiles[var3.field_s.tileX][var3.field_s.tileY].field_i) {
             var4 = var4 >> 1;
           }
-          if (AlphaWidgetContainer.a((byte) 100, var10.moveId)) {
+          if (AlphaWidgetContainer.isStandardTargetLayer((byte) 100, var10.moveId)) {
             var4 = var4 << 1;
             var4 = var4 + var5.field_l;
           }
@@ -2537,7 +2537,7 @@ final class BattleScreen extends BattleScreenBase {
               SoftwareRasterizer.darkenRectangle(0, 0, 640, 480);
               var3 = new Sprite(640, 480);
               OhNoSpecial.copyRasterPixelsToSprite(480, 640, var3, 0, (byte) -90, 0);
-              AccountServiceResult.a(var3, this, (byte) -111);
+              AccountServiceResult.showActiveArenaBattle(var3, this, (byte) -111);
               OrbitingCreatureHighlight.field_h = false;
               var2 = 3;
             }

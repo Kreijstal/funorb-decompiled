@@ -53,7 +53,7 @@ final class ArenaBasicsTutorialLesson extends TutorialLesson {
                 if (this.field_e == 1) {
                   MartyrAnimation.field_x = true;
                 }
-                if (PasswordEmailWarningState.a(true) &&
+                if (PasswordEmailWarningState.isTutorialAdvanceUnblocked(true) &&
                   this.isLessonComplete((byte) 95)) {
                   ShieldSpecial.advanceFridgeTutorialLesson(23621);
                 }
@@ -80,7 +80,7 @@ final class ArenaBasicsTutorialLesson extends TutorialLesson {
                 if (this.field_e == 1) {
                   MartyrAnimation.field_x = true;
                 }
-                if (PasswordEmailWarningState.a(true) &&
+                if (PasswordEmailWarningState.isTutorialAdvanceUnblocked(true) &&
                   this.isLessonComplete((byte) 95)) {
                   ShieldSpecial.advanceFridgeTutorialLesson(23621);
                   if (param1 != 73) {
@@ -107,7 +107,7 @@ final class ArenaBasicsTutorialLesson extends TutorialLesson {
                   if (this.field_e == 1) {
                     MartyrAnimation.field_x = true;
                   }
-                  if (PasswordEmailWarningState.a(true) &&
+                  if (PasswordEmailWarningState.isTutorialAdvanceUnblocked(true) &&
                     this.isLessonComplete((byte) 95)) {
                     ShieldSpecial.advanceFridgeTutorialLesson(23621);
                   }
@@ -129,7 +129,7 @@ final class ArenaBasicsTutorialLesson extends TutorialLesson {
                     if (this.field_e == 1) {
                       MartyrAnimation.field_x = true;
                     }
-                    if (PasswordEmailWarningState.a(true) &&
+                    if (PasswordEmailWarningState.isTutorialAdvanceUnblocked(true) &&
                       this.isLessonComplete((byte) 95)) {
                       ShieldSpecial.advanceFridgeTutorialLesson(23621);
                     }

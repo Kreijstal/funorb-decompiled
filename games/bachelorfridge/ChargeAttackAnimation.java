@@ -8,11 +8,11 @@ final class ChargeAttackAnimation extends CreatureAttackAnimation {
 
     final void finishAttackAnimation(int param0) {
         if (param0 < 16) {
-          ChargeAttackAnimation.a(-101, 125, -52);
+          ChargeAttackAnimation.writeLeaveLobbyGameRequest(-101, 125, -52);
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void writeLeaveLobbyGameRequest(int param0, int param1, int param2) {
         BitPacketBuffer var3 = null;
         if (param2 == 1) {
           var3 = StandardContentDialog.field_fb;

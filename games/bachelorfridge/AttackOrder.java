@@ -236,7 +236,7 @@ final class AttackOrder extends CreatureOrder {
             var6 = ShuffleAnimation.findValidChargeDistance(this.field_j, (byte) 118, var10.tileY, var7 != 0, var6, var10, var10.tileX, param0);
             var5 = new ChargeAttackEvent(this.moveId, this.creature, this.field_j, false, false, false, var6);
             while (var6 > this.field_k) {
-              this.a(104, ((AttackEvent) (var5)).field_o, param0);
+              this.buildAttackOrderEffects(104, ((AttackEvent) (var5)).field_o, param0);
               this.field_k = this.field_k + 1;
             }
           }
@@ -251,7 +251,7 @@ final class AttackOrder extends CreatureOrder {
           if (var5 == null) {
             var5 = this.createTypedAttackEvent(false, false, false, -279);
           }
-          this.a(param1 ^ 94, ((AttackEvent) (var5)).field_o, param0);
+          this.buildAttackOrderEffects(param1 ^ 94, ((AttackEvent) (var5)).field_o, param0);
           stackIn_36_0 = var5;
           return (CreatureEvent) (stackIn_36_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -268,7 +268,7 @@ final class AttackOrder extends CreatureOrder {
         }
     }
 
-    private final void a(int param0, IntrusiveDeque param1, BattleState param2) {
+    private final void buildAttackOrderEffects(int param0, IntrusiveDeque param1, BattleState param2) {
         int var17 = 0;
         int stackIn_6_0 = 0;
         int[] stackIn_25_0 = null;
@@ -418,7 +418,7 @@ final class AttackOrder extends CreatureOrder {
                           var23 = 0;
                         }
                         if (var21.statusId == 32 &&
-                          !var29.c(27863)) {
+                          !var29.canAffectLevitatingCreature(27863)) {
                           var23 = 0;
                         }
                         var24 = ArchiveDiskCacheWorkerState.field_b[var29.field_c][var21.field_o.field_k.field_b];
@@ -438,7 +438,7 @@ final class AttackOrder extends CreatureOrder {
                         }
                         var25 = stackIn_121_0;
                         if (var21.statusId == 32 &&
-                          !var29.c(27863)) {
+                          !var29.canAffectLevitatingCreature(27863)) {
                           var25 = 0;
                         }
                         var26 = new DamageEffect(new CreatureRef(var21), var22 != 0, var24, var23, var25);
@@ -537,7 +537,7 @@ final class AttackOrder extends CreatureOrder {
         }
     }
 
-    final static void c(byte param0) {
+    final static void updateBattleTurnControlLabel(byte param0) {
         int var2;
         byte[] var3;
         var2 = BachelorFridge.field_y;

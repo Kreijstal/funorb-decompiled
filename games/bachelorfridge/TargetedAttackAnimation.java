@@ -7,7 +7,7 @@ final class TargetedAttackAnimation extends CreatureAttackAnimation {
     private BattleScreen field_p;
     private TargetedAttackEvent field_o;
 
-    final static BattleUpdate a(PacketBuffer param0, byte param1) {
+    final static BattleUpdate decodeSpecialBattleEvent(PacketBuffer param0, byte param1) {
         SnowEvent stackIn_79_0 = null;
         SuperSpeedEvent stackIn_81_0 = null;
         SleepEvent stackIn_83_0 = null;
@@ -298,22 +298,22 @@ final class TargetedAttackAnimation extends CreatureAttackAnimation {
         var17 = BachelorFridge.field_y;
         if (param7 <= param1) {
           if (param11 > param1) {
-            IncomingSpecial.a(param4, param15, param10, param7, param11, param2, param0, SoftwareRasterizer.field_e, (byte) -68, param1, param6, param3, param9, param12, param13, param5, param8);
+            IncomingSpecial.rasterizeBlendedRgbTriangle(param4, param15, param10, param7, param11, param2, param0, SoftwareRasterizer.field_e, (byte) -68, param1, param6, param3, param9, param12, param13, param5, param8);
           } else {
             if (param11 <= param7) {
-              IncomingSpecial.a(param3, param8, param5, param11, param1, param4, param13, SoftwareRasterizer.field_e, (byte) -68, param7, param15, param2, param10, param0, param12, param9, param6);
+              IncomingSpecial.rasterizeBlendedRgbTriangle(param3, param8, param5, param11, param1, param4, param13, SoftwareRasterizer.field_e, (byte) -68, param7, param15, param2, param10, param0, param12, param9, param6);
             } else {
-              IncomingSpecial.a(param2, param8, param9, param7, param1, param4, param13, SoftwareRasterizer.field_e, (byte) -68, param11, param6, param3, param10, param12, param0, param5, param15);
+              IncomingSpecial.rasterizeBlendedRgbTriangle(param2, param8, param9, param7, param1, param4, param13, SoftwareRasterizer.field_e, (byte) -68, param11, param6, param3, param10, param12, param0, param5, param15);
             }
           }
         } else {
           if (param7 < param11) {
-            IncomingSpecial.a(param3, param15, param5, param1, param11, param2, param0, SoftwareRasterizer.field_e, (byte) -68, param7, param8, param4, param9, param13, param12, param10, param6);
+            IncomingSpecial.rasterizeBlendedRgbTriangle(param3, param15, param5, param1, param11, param2, param0, SoftwareRasterizer.field_e, (byte) -68, param7, param8, param4, param9, param13, param12, param10, param6);
           } else {
             if (param1 < param11) {
-              IncomingSpecial.a(param2, param6, param9, param1, param7, param3, param12, SoftwareRasterizer.field_e, (byte) -68, param11, param8, param4, param5, param13, param0, param10, param15);
+              IncomingSpecial.rasterizeBlendedRgbTriangle(param2, param6, param9, param1, param7, param3, param12, SoftwareRasterizer.field_e, (byte) -68, param11, param8, param4, param5, param13, param0, param10, param15);
             } else {
-              IncomingSpecial.a(param4, param6, param10, param11, param7, param3, param12, SoftwareRasterizer.field_e, (byte) -68, param1, param15, param2, param5, param0, param13, param9, param8);
+              IncomingSpecial.rasterizeBlendedRgbTriangle(param4, param6, param10, param11, param7, param3, param12, SoftwareRasterizer.field_e, (byte) -68, param1, param15, param2, param5, param0, param13, param9, param8);
             }
           }
         }

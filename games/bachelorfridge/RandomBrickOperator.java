@@ -184,7 +184,7 @@ final class RandomBrickOperator extends TextureOperator {
                               var35 = Math.min(var29_int, var37);
                             }
                           }
-                          this.a(var4, var7 + var34, -1, var21, -var34 + var35, -var33 + var22, var33);
+                          this.drawRandomizedBeveledBrick(var4, var7 + var34, -1, var21, -var34 + var35, -var33 + var22, var33);
                         }
                         var39++;
                       }
@@ -217,11 +217,11 @@ final class RandomBrickOperator extends TextureOperator {
               var44[0] = var8;
               var26[2] = var24 + var22;
               var44[1] = var25;
-              this.a(var47, var6 + var8, -1, var21, var23, var24, var22);
+              this.drawRandomizedBeveledBrick(var47, var6 + var8, -1, var21, var23, var24, var22);
               var8 = var25;
               continue;
             }
-            this.a(var47, var8 + var6, -1, var21, var23, var24, var22);
+            this.drawRandomizedBeveledBrick(var47, var8 + var6, -1, var21, var23, var24, var22);
             if (var10 != 0) {
               break;
             }
@@ -270,7 +270,7 @@ final class RandomBrickOperator extends TextureOperator {
         return var3;
     }
 
-    private final void a(int[][] param0, int param1, int param2, Random param3, int param4, int param5, int param6) {
+    private final void drawRandomizedBeveledBrick(int[][] param0, int param1, int param2, Random param3, int param4, int param5, int param6) {
         int var17 = 0;
         int dupTemp$0 = 0;
         int dupTemp$1 = 0;

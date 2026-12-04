@@ -48,9 +48,9 @@ final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
           }
           SuperSpeedAllSpecial.makeQuickChatPlaceholder(0, var4);
           var13 = (BitmapFont) null;
-          SingleButtonNoticeDialog.field_k = RisingStatusIconEffect.a(1513239, 1513239, 0, 1127256, 65793, 8947848, -24, (BitmapFont) null, 4020342, 2245737, 5138823, 65793, 65793);
-          RestoreOriginalTileChange.field_p = RisingStatusIconEffect.a(0, 0, 16764006, 0, 0, 0, -24, param0, 0, 0, 0, 0, 0);
-          DirectionalCreatureParticleBurst.field_i = RisingStatusIconEffect.a(0, 0, 16777215, 0, 0, 0, -24, param0, 0, 0, 0, 0, 0);
+          SingleButtonNoticeDialog.field_k = RisingStatusIconEffect.createStyledLobbyButton(1513239, 1513239, 0, 1127256, 65793, 8947848, -24, (BitmapFont) null, 4020342, 2245737, 5138823, 65793, 65793);
+          RestoreOriginalTileChange.field_p = RisingStatusIconEffect.createStyledLobbyButton(0, 0, 16764006, 0, 0, 0, -24, param0, 0, 0, 0, 0, 0);
+          DirectionalCreatureParticleBurst.field_i = RisingStatusIconEffect.createStyledLobbyButton(0, 0, 16777215, 0, 0, 0, -24, param0, 0, 0, 0, 0, 0);
           var5 = SoftwareRasterizer.field_i;
           var6 = SoftwareRasterizer.field_c;
           var17 = SoftwareRasterizer.field_e;

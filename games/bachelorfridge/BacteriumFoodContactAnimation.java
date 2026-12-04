@@ -9,7 +9,7 @@ final class BacteriumFoodContactAnimation extends BacteriumAnimation {
         int var1 = 11 % ((param0 - 15) / 60);
     }
 
-    final static void a(byte param0, int param1) {
+    final static void initializeCreatureTable(byte param0, int param1) {
         int var2;
         int var3;
         var3 = BachelorFridge.field_y;

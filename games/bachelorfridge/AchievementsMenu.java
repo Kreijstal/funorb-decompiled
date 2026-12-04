@@ -308,7 +308,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
           ScoringTileFlash.pushSpriteRasterTarget(param0 ^ 18958, var4);
           this.getAchievementIcon(121, param1).drawQuarterSize(0, 0);
           StartupArchiveState.restoreRasterState(109);
-          this.field_q[param1] = SlowAllSpecial.a(var4, var3, false, 255, 91, 8);
+          this.field_q[param1] = SlowAllSpecial.buildPaddedSpriteEffect(var4, var3, false, 255, 91, 8);
         }
         if (param0 != 18958) {
           this.field_q = (Sprite[]) null;

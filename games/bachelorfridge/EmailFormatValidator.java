@@ -9,7 +9,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6, int[] param7, int param8, int param9) {
+    final static void blitGradientThroughMask(int param0, int param1, int param2, int param3, int param4, int param5, int[] param6, int[] param7, int param8, int param9) {
         int var12 = 0;
         int incrementValue$2 = 0;
         int incrementValue$4 = 0;
@@ -134,21 +134,21 @@ final class EmailFormatValidator extends TextFieldValidator {
         if (param2 > param4) {
           if (param7 <= param2) {
             if (param7 <= param4) {
-              DisableEvent.a(param2, param6, (byte) -79, SoftwareRasterizer.field_e, param7, param4, param3, param5, param1);
+              DisableEvent.rasterizeHalfBlendedFlatTriangle(param2, param6, (byte) -79, SoftwareRasterizer.field_e, param7, param4, param3, param5, param1);
             } else {
-              DisableEvent.a(param2, param5, (byte) -99, SoftwareRasterizer.field_e, param4, param7, param3, param6, param1);
+              DisableEvent.rasterizeHalfBlendedFlatTriangle(param2, param5, (byte) -99, SoftwareRasterizer.field_e, param4, param7, param3, param6, param1);
             }
           } else {
-            DisableEvent.a(param7, param5, (byte) -73, SoftwareRasterizer.field_e, param4, param2, param3, param1, param6);
+            DisableEvent.rasterizeHalfBlendedFlatTriangle(param7, param5, (byte) -73, SoftwareRasterizer.field_e, param4, param2, param3, param1, param6);
           }
         } else {
           if (param7 > param4) {
-            DisableEvent.a(param7, param1, (byte) -115, SoftwareRasterizer.field_e, param2, param4, param3, param5, param6);
+            DisableEvent.rasterizeHalfBlendedFlatTriangle(param7, param1, (byte) -115, SoftwareRasterizer.field_e, param2, param4, param3, param5, param6);
           } else {
             if (param7 > param2) {
-              DisableEvent.a(param4, param1, (byte) -93, SoftwareRasterizer.field_e, param2, param7, param3, param6, param5);
+              DisableEvent.rasterizeHalfBlendedFlatTriangle(param4, param1, (byte) -93, SoftwareRasterizer.field_e, param2, param7, param3, param6, param5);
             } else {
-              DisableEvent.a(param4, param6, (byte) -105, SoftwareRasterizer.field_e, param7, param2, param3, param1, param5);
+              DisableEvent.rasterizeHalfBlendedFlatTriangle(param4, param6, (byte) -105, SoftwareRasterizer.field_e, param7, param2, param3, param1, param5);
             }
           }
         }
@@ -168,7 +168,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         if (param0 < 20) {
           field_g = (String) null;
         }
-        int var1 = BomberTileDropAnimation.d((byte) 89);
+        int var1 = BomberTileDropAnimation.getDateSelectorMenuHeight((byte) 89);
         int var2 = DateInputCounterState.getDateInputCounter((byte) -74);
         DraggableWidgetContainer.field_I.drawFrame((LabeledWidgetContainer.field_I << 1) + var2, 9, -TransformedCreatureSpriteBank.field_j + StatusEffectInfo.field_a, GasCloudSpecial.field_q - LabeledWidgetContainer.field_I, (TransformedCreatureSpriteBank.field_j << 1) + var1);
         ArchiveProceduralTextureProvider.drawCenteredMenuEntries(true);

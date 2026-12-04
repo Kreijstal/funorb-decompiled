@@ -4,7 +4,7 @@
 final class SpiltMilkSpecial extends SpecialOrder {
     static QuickChatParameterType field_p;
 
-    final static void c(byte param0) {
+    final static void writeLobbyServiceResetRequest(byte param0) {
         StandardContentDialog.field_fb.writeCipheredByte(95, (byte) 104);
         if (param0 != -69) {
           LobbyGameRosterEntry var2 = (LobbyGameRosterEntry) null;

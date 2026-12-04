@@ -206,7 +206,7 @@ class CreatureProfile extends IntrusiveNode {
             CreatureProfile.releaseStatics((byte) 75);
           }
           var3 = (BasicMoveDefinition) (param0);
-          stackIn_8_0 = (var3.c(27863)) ? 3 : 2;
+          stackIn_8_0 = (var3.canAffectLevitatingCreature(27863)) ? 3 : 2;
           var4 = stackIn_8_0;
           stackIn_9_0 = FridgeFoodItem.field_c[this.field_k[var4]] / 100.0;
           return stackIn_9_0;

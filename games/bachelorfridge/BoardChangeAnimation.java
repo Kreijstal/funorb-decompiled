@@ -45,7 +45,7 @@ final class BoardChangeAnimation extends AnimationNode {
         }
     }
 
-    final static void a(int param0, boolean param1, int param2, int param3, int param4, LobbyGameRosterEntry param5, int param6, int param7) {
+    final static void searchAllowedGameOptions(int param0, boolean param1, int param2, int param3, int param4, LobbyGameRosterEntry param5, int param6, int param7) {
         LobbyOptionWidget[][] stackIn_36_0 = null;
         int stackIn_37_1 = 0;
         int stackIn_55_0 = 0;
@@ -198,7 +198,7 @@ final class BoardChangeAnimation extends AnimationNode {
                   } else {
                     RestoreBaseTileFlags.field_o[param4] = (byte)var11;
                   }
-                  BoardChangeAnimation.a(param0, param1, -93, param3, param4 + 1, param5, param6, param7);
+                  BoardChangeAnimation.searchAllowedGameOptions(param0, param1, -93, param3, param4 + 1, param5, param6, param7);
                   if (ShieldSpecial.field_q) {
                     return;
                   }
@@ -237,7 +237,7 @@ final class BoardChangeAnimation extends AnimationNode {
               }
               if (var12 != 0) {
                 var10Lifetime1 = 1;
-                BoardChangeAnimation.a(param0, param1, -73, param3, param4 + 1, param5, param6, param7);
+                BoardChangeAnimation.searchAllowedGameOptions(param0, param1, -73, param3, param4 + 1, param5, param6, param7);
               }
               if (ShieldSpecial.field_q) {
                 return;

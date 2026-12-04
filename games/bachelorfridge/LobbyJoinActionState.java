@@ -22,7 +22,7 @@ final class LobbyJoinActionState extends LobbySpectateAndArchiveState {
         var1.unlink(false);
     }
 
-    final static void a(int param0, byte[] param1, int param2) {
+    final static void readRgbPalette(int param0, byte[] param1, int param2) {
         int incrementValue$1 = 0;
         int var3_int = 0;
         int[] var4 = null;

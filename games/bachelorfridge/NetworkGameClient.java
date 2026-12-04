@@ -111,20 +111,20 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (ViewportSizingController.field_l) {
           return -1;
         }
-        var2 = AccountLoginExchange.pollGameLoginHandshake(this.field_o, QuickChatPhraseArchive.getLoginPassword(true), 28, true, StatisticsBoundsAndArchiveErrors.a(true), this.field_p);
+        var2 = AccountLoginExchange.pollGameLoginHandshake(this.field_o, QuickChatPhraseArchive.getLoginPassword(true), 28, true, StatisticsBoundsAndArchiveErrors.getAccountCredentialIdentifier(true), this.field_p);
         if (var2 == -1) {
           return -1;
         }
         if (var2 == 0) {
           if (11 == DirectionalCreatureParticleBurst.field_j &&
             AttackUpAllAnimation.field_x == 0) {
-            BacteriumVerticalStepAnimation.b(118);
+            BacteriumVerticalStepAnimation.showAccountConnectionResult(118);
           }
         } else {
           if (1 == var2) {
             if (11 == DirectionalCreatureParticleBurst.field_j &&
               AttackUpAllAnimation.field_x == 0) {
-              BacteriumVerticalStepAnimation.b(118);
+              BacteriumVerticalStepAnimation.showAccountConnectionResult(118);
             }
           } else {
             if (!CreatureSpriteRenderer.field_f) {
@@ -199,7 +199,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             AttackUpAllAnimation.field_x == 0 &&
             DirectionalCreatureParticleBurst.field_j == 11 &&
             !FlirtAnimation.canPollAccountLoginFlow(11154)) {
-            BacteriumVerticalStepAnimation.b(121);
+            BacteriumVerticalStepAnimation.showAccountConnectionResult(121);
           }
           if (AttackUpAllAnimation.field_x != -1 &&
             AttackUpAllAnimation.field_x != 0) {
@@ -424,7 +424,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                       this.handleOpenUrlPacket(10);
                       break regionExit1;
                     case 18:
-                      LobbyTimerAndSpriteDecodeState.a(118);
+                      LobbyTimerAndSpriteDecodeState.readChatAvailabilityFlags(118);
                       break regionExit1;
                     default:
                       SpiltMilkEvent.reportClientError(1, "MGS1: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -113), (Throwable) null);
@@ -447,7 +447,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 InsanoSauceSpecial.handleCommonPacketFour(-64);
                 break;
               case 3:
-                DateInputWidget.l(-71);
+                DateInputWidget.handleAchievementResponsePacket(-71);
                 break;
               case 2:
                 FridgeScreen.handleHighScoreResponse((byte) -60);
@@ -520,7 +520,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           int var5Lifetime2;
           int var5Lifetime3;
           var9 = BachelorFridge.field_y;
-          var4 = RaiseAnimation.a(8192, GameStartedAndIgnoreListState.field_a, SetMoveSlotCooldownEffect.field_k, param0);
+          var4 = RaiseAnimation.pollAccountDialogAction(8192, GameStartedAndIgnoreListState.field_a, SetMoveSlotCooldownEffect.field_k, param0);
           if (var4 == 0) {
             throw new IllegalStateException();
           }
@@ -537,7 +537,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 2) {
-            var5Lifetime1 = CurvePoint.pollAccountCreation(SlidingFoodIcon.getPendingRegistrationAge((byte) -89), (byte) 53, StatisticsBoundsAndArchiveErrors.a(true), QuickChatCategoryDefinition.getAccountCreationCheckboxValue(-24457), AccountNameAvailabilityValidator.getLoginIdentifierForCurrentFlow(21240), this.field_p, QuickChatPhraseArchive.getLoginPassword(true));
+            var5Lifetime1 = CurvePoint.pollAccountCreation(SlidingFoodIcon.getPendingRegistrationAge((byte) -89), (byte) 53, StatisticsBoundsAndArchiveErrors.getAccountCredentialIdentifier(true), QuickChatCategoryDefinition.getAccountCreationCheckboxValue(-24457), AccountNameAvailabilityValidator.getLoginIdentifierForCurrentFlow(21240), this.field_p, QuickChatPhraseArchive.getLoginPassword(true));
             if (var5Lifetime1 != -1) {
               PetAttackAnimation.publishAccountCreationResult(true, var5Lifetime1, CreatureSpriteParticleEmitter.field_m, WidgetContainer.field_B);
               CreatureSpriteParticleEmitter.field_m = null;
@@ -551,14 +551,14 @@ abstract class NetworkGameClient extends GameAppletShell {
               StatisticsBoundsAndArchiveErrors.resetArchiveConnectionErrors(false);
             }
             if (!param2) {
-              var5Lifetime2 = AccountLoginExchange.pollGameLoginHandshake(this.field_o, QuickChatPhraseArchive.getLoginPassword(true), 5, false, StatisticsBoundsAndArchiveErrors.a(true), this.field_p);
+              var5Lifetime2 = AccountLoginExchange.pollGameLoginHandshake(this.field_o, QuickChatPhraseArchive.getLoginPassword(true), 5, false, StatisticsBoundsAndArchiveErrors.getAccountCredentialIdentifier(true), this.field_p);
               if (var5Lifetime2 != -1) {
                 if (var5Lifetime2 != 0) {
                   EdgeCreatureDefeatChange.showAccountDialogResult(CreatureSpriteParticleEmitter.field_m, -11, var5Lifetime2);
                   CreatureSpriteParticleEmitter.field_m = null;
                 } else {
                   ShuffleAnimation.field_v = DefaultWidgetRenderer.field_a;
-                  BacteriumVerticalStepAnimation.b(-122);
+                  BacteriumVerticalStepAnimation.showAccountConnectionResult(-122);
                   ChatPasswordWarningState.field_c = false;
                   DirectionalCreatureParticleBurst.field_j = 10;
                 }
@@ -779,14 +779,14 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var3;
         boolean stackIn_10_1 = false;
         var3 = BachelorFridge.field_y;
-        if (CubicBezierCurve.a((byte) 110)) {
+        if (CubicBezierCurve.canAccessAccountMenu((byte) 110)) {
           stackIn_10_1 = (GameOptionValueList.field_c != null);
           discarded$7 = this.processAccountUiActions(stackIn_10_1, -89, false);
         } else {
           if (SuperSpeedAllEvent.field_r >= 10) {
             if (CreatureActor.hasStartupAnimationElapsed((byte) 38)) {
               if (DirectionalCreatureParticleBurst.field_j != 0) {
-                TileParticleBurst.a((byte) -118, GameStartedAndIgnoreListState.field_a);
+                TileParticleBurst.pollAndDiscardAccountDialogAction((byte) -118, GameStartedAndIgnoreListState.field_a);
               } else {
                 discarded$8 = this.processAccountUiActions(false, 113, false);
               }

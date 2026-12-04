@@ -72,7 +72,7 @@ final class TwoAxisScrollPane extends UiComponent {
     }
 
     TwoAxisScrollPane(String param0, UiComponent param1, UiComponent param2, AxisScrollbar param3) {
-        this(NoEffectSpecialEvent.a((byte) 8, (CharSequence) ((Object) param0)), param1, param2, param3);
+        this(NoEffectSpecialEvent.hashText31((byte) 8, (CharSequence) ((Object) param0)), param1, param2, param3);
     }
 
     final void layoutTwoAxisScrollPane(int param0, int param1, boolean param2, int param3, int param4, int param5, int param6) {

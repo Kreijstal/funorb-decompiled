@@ -276,7 +276,7 @@ class BoardTile {
         if (param0 > -24) {
           return false;
         }
-        return DiveBomberEvent.c(23745, this.terrain);
+        return DiveBomberEvent.isTerrainTraversable(23745, this.terrain);
     }
 
     final boolean isStandardPowerupTile(int param0) {

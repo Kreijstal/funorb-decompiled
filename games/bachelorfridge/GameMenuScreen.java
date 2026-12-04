@@ -218,7 +218,7 @@ class GameMenuScreen {
                 }
                 Crc32Table.handleCurrentTutorialEvent(32, (byte) 121);
                 RasterBuffer.playBattleSound(7, param1 ^ 29576);
-                ImageProducerRasterBuffer.a(param1 - 28204, var2.field_Cb, 1);
+                ImageProducerRasterBuffer.incrementPendingFoodPurchase(param1 - 28204, var2.field_Cb, 1);
               }
               var2 = (FridgeFoodListTile) (FridgeFoodListState.field_b.children.nextForward(0));
               continue;
@@ -237,7 +237,7 @@ class GameMenuScreen {
             if (IntrusiveNode.field_a.field_R == 1) {
               if (!(ArenaBasicsTutorialLesson.field_n <= CreatureBounceAnimation.field_m.field_a) ||
                 !(LoginBufferAndProfileNoticeState.field_d > 0) ||
-                !DisableEvent.c(false)) {
+                !DisableEvent.canApplyPendingFoodCountChanges(false)) {
                 RasterBuffer.playBattleSound(32, 7758);
                 if (var3 == 0) {
                   break regionExit1;
@@ -272,14 +272,14 @@ class GameMenuScreen {
               }
               if (decompiledSharedTail0) {
                 LobbyChatEntry.field_f.applyLocalFoodPurchase(FoodBasketItemList.field_d, 50);
-                LinkWidgetRenderer.a((byte) -107, true);
+                LinkWidgetRenderer.closeFridgeAndResetPendingState((byte) -107, true);
               }
               Crc32Table.handleCurrentTutorialEvent(33, (byte) 98);
             }
           }
           CrossedSineBandsOperator.field_l.updateComponentTreeInput(19842, true);
           if (CrossedSineBandsOperator.field_l.field_R == 1) {
-            StatusEffectInfo.a(true);
+            StatusEffectInfo.refreshActiveClientScreen(true);
             OrbitingCreatureHighlight.field_h = true;
             FramedMessageDialog.switchClientScreenMode(true, -3, true);
           }
@@ -355,7 +355,7 @@ class GameMenuScreen {
             BananarangAnimation.field_Q = 8;
             FoodListSelectionState.initializeFridgeFoodList(103);
           }
-          WelcomeTutorialLesson.e((byte) -87);
+          WelcomeTutorialLesson.updateFoodPurchaseAnimations((byte) -87);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -398,7 +398,7 @@ class GameMenuScreen {
         if (param0 != 10) {
           field_f = (String) null;
         }
-        int var2 = CreaturePartAnimationSequence.a(false, TextureLine.field_i) ? 1 : 0;
+        int var2 = CreaturePartAnimationSequence.hasEnabledOption(false, TextureLine.field_i) ? 1 : 0;
         String var3 = TextureLine.field_j;
         var3 = var3 + " " + BoardChange.replaceCharacter((byte) 75, FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{CreaturePartAnimationPose.field_c}, ResetSpecial.getAlternateClickHint((byte) -48, false, false, var2 != 0)), '#', "<br><br>");
         LinkTextWidget.field_D.drawParagraph(var3, 80, 200, 480, 300, 3518976, -1, 1, 0, 30);
@@ -566,7 +566,7 @@ class GameMenuScreen {
                 if (CreatureBounceAnimation.field_m != null &&
                   !CreatureBounceAnimation.field_m.hasCompletedFridgeTutorial((byte) 118)) {
                   if (!AttackUpAllAnimation.isAccountBackActionPending(param0 ^ 29947)) {
-                    SpiltMilkSpecial.c((byte) -69);
+                    SpiltMilkSpecial.writeLobbyServiceResetRequest((byte) -69);
                   }
                   CreatureBounceAnimation.field_m.resetToDefaultProfile(27185);
                 }
@@ -1069,7 +1069,7 @@ class GameMenuScreen {
                 break regionExit1;
               }
               if (null == GameOptionValueList.field_c) {
-                AccountDialogAndTextJoinState.a(param2, false);
+                AccountDialogAndTextJoinState.resetAccountDialogTheme(param2, false);
                 if (var9 == 0) {
                   break regionExit2;
                 }
@@ -1107,7 +1107,7 @@ class GameMenuScreen {
                 break regionExit1;
               }
               if (!AttackUpAllAnimation.isAccountBackActionPending(param0 - 29881)) {
-                SpiltMilkSpecial.c((byte) -69);
+                SpiltMilkSpecial.writeLobbyServiceResetRequest((byte) -69);
               }
               CreatureBounceAnimation.field_m.resetToDefaultProfile(param0 ^ -27157);
               if (var9 == 0) {
@@ -1329,7 +1329,7 @@ class GameMenuScreen {
           field_d = (IndexedSprite) null;
         }
         if (DirectionalCreatureSpriteReveal.field_n) {
-          CreatureOrder.a(11, 0, false);
+          CreatureOrder.writeLobbyGameSelectionRequest(11, 0, false);
         }
     }
 
@@ -1941,7 +1941,7 @@ class GameMenuScreen {
           }
         }
         var20 = PassiveMoveDefinition.interpolateRgbGradient(var12, 32, param2 + 16763049, var13);
-        LobbyOptionWidget.a(true, var20, var5, var10, false, var9 + LinkTextWidget.field_D.field_u);
+        LobbyOptionWidget.renderMessageLineToSprite(true, var20, var5, var10, false, var9 + LinkTextWidget.field_D.field_u);
         if (20 == var4Lifetime1 ||
           var4Lifetime1 == 21) {
           var10 = var10 + CreatureAttackAnimation.field_n;
@@ -2087,11 +2087,11 @@ class GameMenuScreen {
           if (!MembershipBenefitsAssets.ensureMembershipBenefitsAssetsLoaded(40)) {
             return;
           }
-          TextLinkRegion.d((byte) -112);
+          TextLinkRegion.loadMembershipInterfaceAssets((byte) -112);
           return;
         }
         if (this.field_b == 12) {
-          FishRainSpecial.a(true, 36);
+          FishRainSpecial.drawFridgeFoodList(true, 36);
           return;
         }
         if (this.field_b != 6) {

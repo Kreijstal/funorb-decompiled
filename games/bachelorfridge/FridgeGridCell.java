@@ -135,7 +135,7 @@ final class FridgeGridCell {
         field_b = null;
     }
 
-    final boolean a(boolean param0, FridgeFoodItem param1) {
+    final boolean placeFoodOnFridgeTile(boolean param0, FridgeFoodItem param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;

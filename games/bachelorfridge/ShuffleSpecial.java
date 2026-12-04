@@ -56,7 +56,7 @@ final class ShuffleSpecial extends SpecialOrder {
           var6 = 0;
           for (var7_int = 0; param0.playerCount > var7_int; var7_int++) {
             for (var8_int = 0; 7 > var8_int; var8_int++) {
-              if (this.a(param0.rosters[var7_int].field_b[var8_int], -8, param0)) {
+              if (this.isEligibleCreatureForShuffle(param0.rosters[var7_int].field_b[var8_int], -8, param0)) {
                 var5[var6] = new int[]{param0.rosters[var7_int].field_b[var8_int].tileX, param0.rosters[var7_int].field_b[var8_int].tileY};
                 var6++;
               }
@@ -87,7 +87,7 @@ final class ShuffleSpecial extends SpecialOrder {
             var14 = 0;
             var10Lifetime1 = var14;
             while (var14 < 7) {
-              if (this.a(param0.rosters[var9Lifetime1].field_b[var14], -8, param0)) {
+              if (this.isEligibleCreatureForShuffle(param0.rosters[var9Lifetime1].field_b[var14], -8, param0)) {
                 var4.effects.addLast(new PlaceCreatureEffect(new CreatureRef(param0.rosters[var9Lifetime1].field_b[var14]), var5[var19[var6Lifetime1]][0], var5[var19[var6Lifetime1]][1]), true);
                 var6Lifetime1++;
               }
@@ -111,7 +111,7 @@ final class ShuffleSpecial extends SpecialOrder {
         }
     }
 
-    private final boolean a(BattleCreature param0, int param1, BattleState param2) {
+    private final boolean isEligibleCreatureForShuffle(BattleCreature param0, int param1, BattleState param2) {
         RuntimeException var4 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;

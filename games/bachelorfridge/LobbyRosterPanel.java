@@ -87,11 +87,11 @@ final class LobbyRosterPanel extends UiComponent {
           return 0;
         }
         if (param1 == -26684) {
-          return TimedAreaAttackAnimation.a(-64, var2);
+          return TimedAreaAttackAnimation.getPcmSampleDurationTicks(-64, var2);
         }
         CharSequence var3 = (CharSequence) null;
         LobbyRosterPanel.canAppendDisplayNameCharacter((CharSequence) null, 'H', (byte) -6);
-        return TimedAreaAttackAnimation.a(-64, var2);
+        return TimedAreaAttackAnimation.getPcmSampleDurationTicks(-64, var2);
     }
 
     final void layoutPanelContentAndFooter(byte param0, int param1, int param2, int param3) {
@@ -128,70 +128,70 @@ final class LobbyRosterPanel extends UiComponent {
           return;
         }
         if (DualLinkNode.field_l > param4) {
-          ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
+          ResetEvent.drawClippedCubicBezierCurve(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
         if (SnowAnimation.field_x < param4) {
-          ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
+          ResetEvent.drawClippedCubicBezierCurve(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
         if (param5 < DualLinkNode.field_l) {
-          ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
+          ResetEvent.drawClippedCubicBezierCurve(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
         if (param5 > SnowAnimation.field_x) {
-          ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
+          ResetEvent.drawClippedCubicBezierCurve(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
         if (param6 < DualLinkNode.field_l) {
-          ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
+          ResetEvent.drawClippedCubicBezierCurve(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
         if (SnowAnimation.field_x < param6) {
-          ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
+          ResetEvent.drawClippedCubicBezierCurve(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
         if (param8 < DualLinkNode.field_l) {
-          ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
+          ResetEvent.drawClippedCubicBezierCurve(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
         if (SnowAnimation.field_x < param8) {
-          ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
+          ResetEvent.drawClippedCubicBezierCurve(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
         if (SpriteTileOperator.field_q > param0) {
-          ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
+          ResetEvent.drawClippedCubicBezierCurve(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
         if (param0 > GreenCreatureParticleBurst.field_n) {
-          ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
+          ResetEvent.drawClippedCubicBezierCurve(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
         if (SpriteTileOperator.field_q > param3) {
-          ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
+          ResetEvent.drawClippedCubicBezierCurve(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
         if (GreenCreatureParticleBurst.field_n < param3) {
-          ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
+          ResetEvent.drawClippedCubicBezierCurve(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
         if (param7 < SpriteTileOperator.field_q) {
-          ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
+          ResetEvent.drawClippedCubicBezierCurve(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
         if (param7 > GreenCreatureParticleBurst.field_n) {
-          ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
+          ResetEvent.drawClippedCubicBezierCurve(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
         if (SpriteTileOperator.field_q > param2) {
-          ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
+          ResetEvent.drawClippedCubicBezierCurve(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
         if (GreenCreatureParticleBurst.field_n < param2) {
-          ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
+          ResetEvent.drawClippedCubicBezierCurve(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
-        LobbyRatingAndInvitePrompts.a(param2, param5, param7, param0, 123, param4, param6, param3, param9, param8);
+        LobbyRatingAndInvitePrompts.drawInterpolatedRasterLine(param2, param5, param7, param0, 123, param4, param6, param3, param9, param8);
     }
 
     final void setPanelBoundsAndLayout(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {

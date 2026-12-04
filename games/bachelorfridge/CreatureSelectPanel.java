@@ -10,7 +10,7 @@ final class CreatureSelectPanel {
     private CreatureActor[] field_b;
     private int field_c;
 
-    final void a(int param0) {
+    final void drawCreatureSelectionPanel(int param0) {
         String stackIn_17_0 = null;
         BinaryBitmapFont stackIn_22_0;
         String stackIn_22_1;
@@ -89,7 +89,7 @@ final class CreatureSelectPanel {
         WidgetWrapper.field_z.drawParagraph(MembershipBenefitsPriceSpriteState.field_e, 300, 340, 300, 100, 65793, -1, 1, 0, 14);
     }
 
-    final void a(byte param0) {
+    final void updateCreatureSelectionPanel(byte param0) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -181,7 +181,7 @@ final class CreatureSelectPanel {
         int var5Lifetime1Lifetime1;
         var6 = BachelorFridge.field_y;
         if (param0 <= 69) {
-          this.a(-49);
+          this.drawCreatureSelectionPanel(-49);
         }
         var7 = this.field_b;
         var3 = 0;

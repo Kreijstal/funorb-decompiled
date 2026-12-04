@@ -43,7 +43,7 @@ final class SauceOfFlameSpecial extends SpecialOrder {
           if (param1 != 3) {
             field_p = -22;
           }
-          var22 = var4.a(param0, 0, -95, var18);
+          var22 = var4.createSauceOfFlameAreaPattern(param0, 0, -95, var18);
           var6 = 17;
           var7 = 17;
           var8 = var6 - 1 >> 1;

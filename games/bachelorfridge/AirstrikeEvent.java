@@ -49,7 +49,7 @@ final class AirstrikeEvent extends SpecialEvent {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void blendPixelWithinClip(int param0, int param1, int param2, int param3, int param4) {
         int var6 = 0;
         int var7 = 0;
         if (param0 < SoftwareRasterizer.field_f) {

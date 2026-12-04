@@ -103,7 +103,7 @@ final class FishRainSpecial extends SpecialOrder {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void drawFridgeFoodList(boolean param0, int param1) {
         int var2_int = 0;
         BinaryBitmapFont stackIn_15_0;
         String stackIn_15_1;
@@ -176,7 +176,7 @@ final class FishRainSpecial extends SpecialOrder {
           DefaultWidgetRenderer.field_b.draw(412, 441);
           ClamsAnimation.field_y.draw(598, 166);
           DefaultWidgetRenderer.field_b.draw(598, 271);
-          if (!PasswordEmailWarningState.a(true)) {
+          if (!PasswordEmailWarningState.isTutorialAdvanceUnblocked(true)) {
             DiveBomberAnimation.drawCurrentTutorialHighlights(true);
           }
           return;
@@ -191,7 +191,7 @@ final class FishRainSpecial extends SpecialOrder {
         field_s = null;
         field_q = null;
         if (param0 > -23) {
-          FishRainSpecial.a(false, -54);
+          FishRainSpecial.drawFridgeFoodList(false, -54);
         }
         field_r = null;
         field_p = null;

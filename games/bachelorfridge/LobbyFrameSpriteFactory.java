@@ -45,7 +45,7 @@ final class LobbyFrameSpriteFactory extends BirthMonthSelector {
         return (Sprite[]) null;
     }
 
-    final static boolean b(byte param0) {
+    final static boolean isGuestLoginPromptActive(byte param0) {
         if (param0 >= -98) {
           LobbyFrameSpriteFactory.createCreatureStatusVisual(-97, false);
           return CreaturePartAnimationPose.field_f;

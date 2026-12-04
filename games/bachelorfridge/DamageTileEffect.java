@@ -26,7 +26,7 @@ final class DamageTileEffect extends EventEffect {
         System.out.println("Error: " + BrickPatternOperator.replaceSubstringOccurrences(-19384, param1, "%0a", "\n"));
     }
 
-    final static boolean a(boolean param0, byte param1, CharSequence param2) {
+    final static boolean hasValidDisplayNameStructure(boolean param0, byte param1, CharSequence param2) {
         int var7 = 0;
         RuntimeException stackIn_37_0 = null;
         StringBuilder stackIn_37_1 = null;

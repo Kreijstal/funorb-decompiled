@@ -66,7 +66,7 @@ final class SlowAllAnimation extends EventAnimation {
             return true;
           }
           if (75 == this.field_l) {
-            this.c(false);
+            this.applySlowAllBattleEvents(false);
           }
           return false;
         }
@@ -81,11 +81,11 @@ final class SlowAllAnimation extends EventAnimation {
         if (75 != this.field_l) {
           return false;
         }
-        this.c(false);
+        this.applySlowAllBattleEvents(false);
         return false;
     }
 
-    private final void c(boolean param0) {
+    private final void applySlowAllBattleEvents(boolean param0) {
         Object var3;
         DamageEffect var3_ref;
         int var5;

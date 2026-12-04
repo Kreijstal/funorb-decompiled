@@ -85,7 +85,7 @@ final class FridgeViewProgressState {
         int var1 = 31 % ((-6 - param0) / 38);
     }
 
-    final static String a(CharSequence param0, int param1) {
+    final static String getDisplayNameValidationError(CharSequence param0, int param1) {
         RuntimeException var2 = null;
         String var3 = null;
         String stackIn_3_0 = null;

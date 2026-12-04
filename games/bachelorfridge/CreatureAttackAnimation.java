@@ -103,9 +103,9 @@ class CreatureAttackAnimation extends AnimationNode {
                 }
                 var8_int = this.field_k.field_q;
                 if (this instanceof TargetedAttackAnimation) {
-                  var8_int = MouseInputHandler.a(var16, var3, (byte) 104);
+                  var8_int = MouseInputHandler.getDominantDirectionBetweenCreatures(var16, var3, (byte) 104);
                 }
-                var17 = ((DamageEffect) (var4_ref)).a(this.field_k.creature.resolveCreatureView(-27449, this.field_l), this.field_l, false, var8_int);
+                var17 = ((DamageEffect) (var4_ref)).applyDamageToCreatureView(this.field_k.creature.resolveCreatureView(-27449, this.field_l), this.field_l, false, var8_int);
                 if (var17 != null) {
                   this.addChild(27799, var17);
                 }
@@ -147,7 +147,7 @@ class CreatureAttackAnimation extends AnimationNode {
                   var5_ref.field_u != 46 &&
                   23 != var5_ref.field_u &&
                   var5_ref.field_u != 20 && (var18.field_s.statusId != 32 ||
-                  var5_ref.c(27863))) {
+                  var5_ref.canAffectLevitatingCreature(27863))) {
                   if (!var18.field_s.isCarryingFlag((byte) 85)) {
                     var18.queueFloatingCreatureText(24831, 14, CreatureStatusEffectEntry.field_g[var5_ref.field_u]);
                     if (LobbyActionMenu.field_zb[var5_ref.field_u].field_i != -1 &&
@@ -250,21 +250,21 @@ class CreatureAttackAnimation extends AnimationNode {
             CreatureProfileDialog.playMoveSound(var8_ref.field_n, -101);
           }
           if (this.field_j == 25 &&
-            !this.field_k.d((byte) -70)) {
+            !this.field_k.isAttackAnimationComplete((byte) -70)) {
             this.applyAttackVisualEffects((byte) -111);
           }
           if (this.field_j == 25 &&
-            !this.field_k.d((byte) -73)) {
+            !this.field_k.isAttackAnimationComplete((byte) -73)) {
             this.highlightAttackArea(87);
           }
           if (15 == this.field_j &&
-            !this.field_k.d((byte) -112) &&
+            !this.field_k.isAttackAnimationComplete((byte) -112) &&
             4 == var8_ref.field_r) {
             this.field_l.field_fb.addLast(new GreenCreatureParticleBurst(this.field_l, var5), true);
           }
           boolean decompiledFrameRemainder0 = true;
           if (this.field_j == 35 &&
-            !this.field_k.d((byte) -81)) {
+            !this.field_k.isAttackAnimationComplete((byte) -81)) {
             if (this.field_k.moveId != 31 &&
               this.field_k.moveId != 32 &&
               this.field_k.moveId != 33) {
@@ -286,11 +286,11 @@ class CreatureAttackAnimation extends AnimationNode {
             }
           }
           if (this.field_j < 25 &&
-            !this.field_k.d((byte) -53)) {
+            !this.field_k.isAttackAnimationComplete((byte) -53)) {
             this.restoreTargetRestingPoses(-32);
           }
           if (50 == this.field_j) {
-            if (this.field_k.d((byte) -120)) {
+            if (this.field_k.isAttackAnimationComplete((byte) -120)) {
               return false;
             }
             var5.playAnimation(-1, var8_ref.field_o);

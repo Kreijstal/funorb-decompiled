@@ -24,7 +24,7 @@ final class SauceOfFlameAnimation extends EventAnimation {
         }
     }
 
-    private final void f(byte param0) {
+    private final void applySauceOfFlameImpact(byte param0) {
         int var12 = 0;
         int var13 = 0;
         RisingBeamAnimation discarded$0 = null;
@@ -51,7 +51,7 @@ final class SauceOfFlameAnimation extends EventAnimation {
         if (param0 > -56) {
           field_v = (IndexedSprite[][]) null;
         }
-        var21 = this.field_z.a(this.screen.field_h, 0, -99, var4);
+        var21 = this.field_z.createSauceOfFlameAreaPattern(this.screen.field_h, 0, -99, var4);
         var6 = this.field_z.field_s;
         var7 = this.field_z.field_q;
         var8 = 17;
@@ -81,7 +81,7 @@ final class SauceOfFlameAnimation extends EventAnimation {
         this.field_l = this.field_l - 1;
         if (fieldTemp$0 >= 0) {
           if (this.field_l == 25) {
-            this.f((byte) -124);
+            this.applySauceOfFlameImpact((byte) -124);
             this.queueSauceOfFlameImpactAnimations((byte) 69);
           }
           return false;

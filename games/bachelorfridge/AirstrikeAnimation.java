@@ -299,7 +299,7 @@ final class AirstrikeAnimation extends EventAnimation {
                 }
                 var5Lifetime1 = null;
                 if (GzipDecompressor.field_f == 0) {
-                  var5Lifetime1 = InterfaceFrameSprites.a(-26181, param1, var4);
+                  var5Lifetime1 = InterfaceFrameSprites.getSocialActionValidationError(-26181, param1, var4);
                 }
                 if (GzipDecompressor.field_f == 1) {
                   var5Lifetime1 = RadialSelectorPainter.removeFriendByName(param1, var4, -75);
@@ -308,7 +308,7 @@ final class AirstrikeAnimation extends EventAnimation {
                   var5Lifetime1 = RisingBeamAnimation.requestAddIgnoredPlayer(var4, (byte) -80, param1);
                 }
                 if (GzipDecompressor.field_f == 3) {
-                  var5Lifetime1 = DreamsSpecial.a(2, var4, var4, param1);
+                  var5Lifetime1 = DreamsSpecial.removeIgnoredPlayer(2, var4, var4, param1);
                 }
                 if (var5Lifetime1 != null) {
                   String var6 = (String) null;

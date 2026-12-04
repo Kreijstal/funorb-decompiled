@@ -26,7 +26,7 @@ final class InvincibleSpecial extends SpecialOrder {
         return var1;
     }
 
-    final static int[] c(int param0) {
+    final static int[] getCurrentTutorialHighlightCells(int param0) {
         if (ChangeAllCreaturesHealthEffect.isFridgeTutorialComplete((byte) 80)) {
           return null;
         }

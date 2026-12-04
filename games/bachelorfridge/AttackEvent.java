@@ -256,12 +256,12 @@ class AttackEvent extends CreatureEvent {
                 }
               }
               if (!(this instanceof TargetedAttackEvent)) {
-                ((DamageEffect) (var4)).a((byte) -66, var10, param0, this.field_q);
+                ((DamageEffect) (var4)).applyDamageAndStatusToCreature((byte) -66, var10, param0, this.field_q);
                 var4 = (EventEffect) (this.field_o.nextForward(0));
                 continue;
               }
-              var7 = MouseInputHandler.a(var6_ref_aga, var10, (byte) 104);
-              ((DamageEffect) (var4)).a((byte) -21, var10, param0, var7);
+              var7 = MouseInputHandler.getDominantDirectionBetweenCreatures(var6_ref_aga, var10, (byte) 104);
+              ((DamageEffect) (var4)).applyDamageAndStatusToCreature((byte) -21, var10, param0, var7);
               var4 = (EventEffect) (this.field_o.nextForward(0));
             }
           }
@@ -280,7 +280,7 @@ class AttackEvent extends CreatureEvent {
         }
     }
 
-    final boolean d(byte param0) {
+    final boolean isAttackAnimationComplete(byte param0) {
         if (param0 >= -20) {
           this.field_s = false;
           if (this.field_r) {

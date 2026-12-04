@@ -23,7 +23,7 @@ class MoveDefinition {
         field_d = null;
     }
 
-    final boolean a(int param0) {
+    final boolean isSpecialMove(int param0) {
         int var2 = -107 % ((param0 + 79) / 38);
         return this.kind == 4 ? true : false;
     }

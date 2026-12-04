@@ -7,7 +7,7 @@ final class MoveCreatureEffect extends EventEffect {
     static String field_j;
     int field_l;
 
-    final static void a(byte[] param0, byte param1) {
+    final static void decodeMenuPageLayoutCatalog(byte[] param0, byte param1) {
         int var2_int = 0;
         int var5 = 0;
         int var3 = 0;
@@ -29,7 +29,7 @@ final class MoveCreatureEffect extends EventEffect {
             var3 = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 0, -16306);
             var4 = new int[15];
             for (var5 = 0; var4.length > var5; var5++) {
-              var4[var5] = SocketArchiveNetworkClient.a(var5 + 2, (byte) 107, var2_int);
+              var4[var5] = SocketArchiveNetworkClient.lookupMenuLayoutCatalogValue(var5 + 2, (byte) 107, var2_int);
             }
             HailSpecial.defineMenuPageLayout(var4, var3, 0);
           }

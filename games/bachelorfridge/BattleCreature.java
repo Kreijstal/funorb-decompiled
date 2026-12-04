@@ -85,7 +85,7 @@ final class BattleCreature extends CreatureProfile {
     }
 
     final static void initializeTutorialPanels(boolean param0) {
-        int[] var1 = InvincibleSpecial.c(106);
+        int[] var1 = InvincibleSpecial.getCurrentTutorialHighlightCells(106);
         if (param0) {
           return;
         }
@@ -396,7 +396,7 @@ final class BattleCreature extends CreatureProfile {
             this.setCooldownForMoveSlot(-35, -54);
           }
           var4 = this.findMoveSlot(param0, (byte) -113);
-          if (var3.a(-125)) {
+          if (var3.isSpecialMove(-125)) {
             this.field_K[var4] = 2 + var3.field_g;
             if (BachelorFridge.field_y == 0) {
               return;
@@ -1250,7 +1250,7 @@ final class BattleCreature extends CreatureProfile {
           if (32 == this.statusId) {
             return true;
           }
-          stackIn_15_0 = DiveBomberEvent.c(23745, param0);
+          stackIn_15_0 = DiveBomberEvent.isTerrainTraversable(23745, param0);
           return stackIn_15_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

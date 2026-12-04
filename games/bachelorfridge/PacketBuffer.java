@@ -590,7 +590,7 @@ class PacketBuffer extends IntrusiveNode {
         int var3 = -126 / ((26 - param0) / 50);
     }
 
-    final static void a(int param0, Sprite param1, int param2, byte param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int[] param11, int param12, int[] param13, int param14, int param15, int param16) {
+    final static void blitTransformedSpriteRegion(int param0, Sprite param1, int param2, byte param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int[] param11, int param12, int[] param13, int param14, int param15, int param16) {
         int stackIn_70_0 = 0;
         int stackIn_75_0 = 0;
         int stackIn_84_0 = 0;

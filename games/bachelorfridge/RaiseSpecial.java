@@ -6,7 +6,7 @@ final class RaiseSpecial extends SpecialOrder {
     static int field_p;
     static String field_r;
 
-    final static void a(QueuedByteAndShortPacket param0, boolean param1, int param2) {
+    final static void writeQueuedLookupQuery(QueuedByteAndShortPacket param0, boolean param1, int param2) {
         BitPacketBuffer var3 = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;

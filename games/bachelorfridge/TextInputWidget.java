@@ -104,7 +104,7 @@ class TextInputWidget extends InteractiveWidget {
         ((TextFieldListener) (this.listener)).onTextChanged(this, (byte) 63);
     }
 
-    final static Sprite a(byte param0, Sprite param1) {
+    final static Sprite padSpriteAndAddOutline(byte param0, Sprite param1) {
         RuntimeException var2 = null;
         Sprite stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

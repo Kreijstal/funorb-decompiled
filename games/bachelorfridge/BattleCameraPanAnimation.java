@@ -91,7 +91,7 @@ final class BattleCameraPanAnimation extends AnimationNode {
           dupTemp$1 = FridgeCreature.loadCreaturePartSprites(param0, 4, "hat");
           EdgeCreatureDefeatChange.field_m = dupTemp$1;
           CreatureArtworkAndCatalogState.field_l[0] = dupTemp$1;
-          TeleportSpecial.a(0, CreatureArtworkAndCatalogState.field_l[0]);
+          TeleportSpecial.padAndOutlineSpriteFrames(0, CreatureArtworkAndCatalogState.field_l[0]);
           TransformedCreatureSpriteBank.field_k[0] = SocketArchiveNetworkClient.buildHalfSizeEffectFrames(EdgeCreatureDefeatChange.field_m, false);
           dupTemp$2 = FridgeCreature.loadCreaturePartSprites(param0, 4, "right_eye");
           BattleVictoryWarningAndAssets.field_d = dupTemp$2;
@@ -108,7 +108,7 @@ final class BattleCameraPanAnimation extends AnimationNode {
           dupTemp$5 = FridgeCreature.loadCreaturePartSprites(param0, 4, "left_hand");
           MembershipBenefitsCaptionState.field_d = dupTemp$5;
           CreatureArtworkAndCatalogState.field_l[5] = dupTemp$5;
-          TeleportSpecial.a(0, CreatureArtworkAndCatalogState.field_l[5]);
+          TeleportSpecial.padAndOutlineSpriteFrames(0, CreatureArtworkAndCatalogState.field_l[5]);
           TransformedCreatureSpriteBank.field_k[5] = SocketArchiveNetworkClient.buildHalfSizeEffectFrames(MembershipBenefitsCaptionState.field_d, false);
           dupTemp$6 = FridgeCreature.loadCreaturePartSprites(param0, 4, "torso");
           BoardChange.field_f = dupTemp$6;
@@ -117,12 +117,12 @@ final class BattleCameraPanAnimation extends AnimationNode {
           dupTemp$7 = FridgeCreature.loadCreaturePartSprites(param0, 4, "right_hand");
           ValidationStatusWidget.field_P = dupTemp$7;
           CreatureArtworkAndCatalogState.field_l[4] = dupTemp$7;
-          TeleportSpecial.a(0, CreatureArtworkAndCatalogState.field_l[4]);
+          TeleportSpecial.padAndOutlineSpriteFrames(0, CreatureArtworkAndCatalogState.field_l[4]);
           TransformedCreatureSpriteBank.field_k[4] = SocketArchiveNetworkClient.buildHalfSizeEffectFrames(ValidationStatusWidget.field_P, false);
           dupTemp$8 = FridgeCreature.loadCreaturePartSprites(param0, 4, "left_foot");
           MembershipAccentColorState.field_m = dupTemp$8;
           CreatureArtworkAndCatalogState.field_l[7] = dupTemp$8;
-          TeleportSpecial.a(0, CreatureArtworkAndCatalogState.field_l[7]);
+          TeleportSpecial.padAndOutlineSpriteFrames(0, CreatureArtworkAndCatalogState.field_l[7]);
           TransformedCreatureSpriteBank.field_k[7] = SocketArchiveNetworkClient.buildHalfSizeEffectFrames(MembershipAccentColorState.field_m, param1);
           dupTemp$9 = FridgeCreature.loadCreaturePartSprites(param0, 4, "body");
           RatedGameAndSuddenDeathLabels.field_c = dupTemp$9;
@@ -131,7 +131,7 @@ final class BattleCameraPanAnimation extends AnimationNode {
           dupTemp$10 = FridgeCreature.loadCreaturePartSprites(param0, 4, "right_foot");
           LobbyListAndActionState.field_h = dupTemp$10;
           CreatureArtworkAndCatalogState.field_l[6] = dupTemp$10;
-          TeleportSpecial.a(0, CreatureArtworkAndCatalogState.field_l[6]);
+          TeleportSpecial.padAndOutlineSpriteFrames(0, CreatureArtworkAndCatalogState.field_l[6]);
           TransformedCreatureSpriteBank.field_k[6] = SocketArchiveNetworkClient.buildHalfSizeEffectFrames(LobbyListAndActionState.field_h, param1);
           dupTemp$11 = FoodDefinitionTableState.buildFoodIconPaletteVariant(8, (byte) -74);
           RisingStatusIconEffect.field_g = dupTemp$11;
@@ -158,7 +158,7 @@ final class BattleCameraPanAnimation extends AnimationNode {
           Sprite[] var2 = var6;
           for (var3 = 0; var6.length > var3; var3++) {
             var4 = var6[var3];
-            GasCloudEvent.a((byte) -62, var4);
+            GasCloudEvent.trimTransparentSpriteBorders((byte) -62, var4);
           }
           StartupUiAndReportTextState.field_c = BagpipeSpecial.loadFirstIndexedSpriteByName(param0, -1, "basic", "rank_star");
           ByteStorage.field_e = FullHealEvent.loadFirstColorSpriteByName("generic_slime_bg", param0, "basic", (byte) -26);

@@ -11,7 +11,7 @@ final class FullHealAnimation extends EventAnimation {
     static String field_w;
     static int field_x;
 
-    final static boolean e(int param0) {
+    final static boolean canEnterReconnectFlow(int param0) {
         if (param0 != 37) {
           field_B = (ResourceArchive) null;
           return true;

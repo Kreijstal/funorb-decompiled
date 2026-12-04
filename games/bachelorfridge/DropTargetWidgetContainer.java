@@ -66,7 +66,7 @@ final class DropTargetWidgetContainer extends WidgetWrapper {
         }
     }
 
-    final static boolean a(int param0, SocialContactListRow param1, SocialContactListRow param2) {
+    final static boolean contactSortsAfter(int param0, SocialContactListRow param1, SocialContactListRow param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_19_0 = null;

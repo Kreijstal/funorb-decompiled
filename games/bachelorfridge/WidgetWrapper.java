@@ -22,7 +22,7 @@ abstract class WidgetWrapper extends UiWidget implements WidgetContainerMarker {
 
     public static void releaseStatics(int param0) {
         if (param0 != -81) {
-          WidgetWrapper.a(-77, 73);
+          WidgetWrapper.hasMultipleMenuOptions(-77, 73);
         }
         field_y = null;
         field_B = null;
@@ -83,7 +83,7 @@ abstract class WidgetWrapper extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean hasMultipleMenuOptions(int param0, int param1) {
         if (param1 != 2) {
           field_y = (String) null;
         }

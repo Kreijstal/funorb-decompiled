@@ -40,7 +40,7 @@ final class ClanLabelAndArtworkState {
         return false;
     }
 
-    final static boolean b(int param0, int param1) {
+    final static boolean isCreatureCatalogFlagEnabled(int param0, int param1) {
         String var2 = null;
         String var2Lifetime1;
         if (param0 != 28427) {

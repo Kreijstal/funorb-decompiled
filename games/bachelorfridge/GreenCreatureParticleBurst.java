@@ -61,7 +61,7 @@ final class GreenCreatureParticleBurst extends CreatureOverlayEffect {
     }
 
     final void drawCreatureOverlay(int param0, int param1, int param2) {
-        MeshObject.a(param0, 20, 65280, (byte) -101, param2, this.field_j);
+        MeshObject.drawBoardParticlesWithOpacity(param0, 20, 65280, (byte) -101, param2, this.field_j);
         if (param1 != 25415) {
           this.field_j = (IntrusiveDeque) null;
         }

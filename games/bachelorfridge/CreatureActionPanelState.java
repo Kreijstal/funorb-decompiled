@@ -9,7 +9,7 @@ final class CreatureActionPanelState extends LobbySpectateAndArchiveState {
     static IndexedSprite[] field_l;
     static int field_q;
 
-    final static void a(Sprite param0, Sprite param1, Sprite param2, IndexedSprite param3, int param4, Sprite param5, byte param6) {
+    final static void composeTintedCreatureSprite(Sprite param0, Sprite param1, Sprite param2, IndexedSprite param3, int param4, Sprite param5, byte param6) {
         int incrementValue$2 = 0;
         int incrementValue$1 = 0;
         int incrementValue$0 = 0;

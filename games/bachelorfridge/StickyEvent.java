@@ -51,7 +51,7 @@ final class StickyEvent extends SpecialEvent {
         }
     }
 
-    final int[][] e(byte param0) {
+    final int[][] createStickyAreaPattern(byte param0) {
         int[][] var2 = null;
         RuntimeException var2_ref = null;
         int[][] stackIn_4_0 = null;
@@ -104,7 +104,7 @@ final class StickyEvent extends SpecialEvent {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 5) {
-            this.e((byte) 21);
+            this.createStickyAreaPattern((byte) 21);
           }
           stackIn_4_0 = new StickyAnimation(param1, this);
           return (AnimationNode) ((Object) stackIn_4_0);
@@ -3239,7 +3239,7 @@ final class StickyEvent extends SpecialEvent {
         try {
           var3_int = 16 / ((12 - param1) / 35);
           this.creature.resolveCreature(19, param0);
-          param0.applyTerrainToTileMask(0, this.field_r, this.field_q, true, this.e((byte) -18), 30);
+          param0.applyTerrainToTileMask(0, this.field_r, this.field_q, true, this.createStickyAreaPattern((byte) -18), 30);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

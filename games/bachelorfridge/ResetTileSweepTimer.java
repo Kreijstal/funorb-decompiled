@@ -32,7 +32,7 @@ final class ResetTileSweepTimer extends BoardChange {
         }
     }
 
-    final static void a(int param0) {
+    final static void closeChatComposerAndRestoreHeader(int param0) {
         BacteriumHorizontalStepAnimation.field_p = null;
         FridgeFoodGroup.field_b = null;
         CreatureSpriteRenderer.field_q = true;

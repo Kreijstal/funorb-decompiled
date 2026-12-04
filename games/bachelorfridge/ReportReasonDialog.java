@@ -17,7 +17,7 @@ final class ReportReasonDialog extends UiComponent {
     private UiComponent field_xb;
     private StringBuilder field_Cb;
 
-    final int a(boolean param0, boolean param1) {
+    final int updateAndPollReportAction(boolean param0, boolean param1) {
         int var3 = 0;
         StackedReportNoticeWidget stackIn_7_0 = null;
         boolean stackIn_8_1 = false;
@@ -159,7 +159,7 @@ final class ReportReasonDialog extends UiComponent {
         return this.field_Cb.toString();
     }
 
-    final static void h(int param0) {
+    final static void initializeBattleInterface(int param0) {
         BananarangAnimation.releaseBattleSpriteBanks(17035);
         TargetedAttackEvent.loadSharedStatisticsPanelAssets(true, IterableNodeHashTable.field_a);
         LobbyChatEntry.field_f = null;
@@ -170,7 +170,7 @@ final class ReportReasonDialog extends UiComponent {
         int var5 = 3;
         String[] var6 = new String[]{CreatureRemovalConfirmationDialog.field_l};
         if (param0 != -28716) {
-          ReportReasonDialog.h(-43);
+          ReportReasonDialog.initializeBattleInterface(-43);
         }
         int var7 = 0;
         BattleState var8 = new BattleState(var1, var2, var3, var4, var5, var6);
@@ -180,8 +180,8 @@ final class ReportReasonDialog extends UiComponent {
         BattleScreen var11 = new BattleScreen(var8, var7, var10, false);
         FridgeViewProgressState.field_c = 0;
         ActiveBattleScreenState.field_c = var11;
-        AttackOrder.c((byte) -124);
-        CreatureReferenceAndRemovalState.a((byte) 78);
+        AttackOrder.updateBattleTurnControlLabel((byte) -124);
+        CreatureReferenceAndRemovalState.updateBattleReadyLabel((byte) 78);
         ClientModeAndKeyboardState.field_m = -1;
         OrbitingCreatureHighlight.field_h = true;
         ArmPetAttackEffect.playIndexedClientMusicTrack((byte) 58, var2);
@@ -436,8 +436,8 @@ final class ReportReasonDialog extends UiComponent {
             this.field_Ab.field_eb = FridgePlayerProfile.createRoundedPanelBorderSprites(11579568, 3, this.field_Ab.field_p, 8421504, 2105376, (byte) 17);
             var23 = var19 + 13 + 13;
             var24 = 10 + (24 + var22 + var17Lifetime5);
-            var25 = ResetAnimation.a(param2, var23, param0, -21264);
-            var26 = TextureLine.a(var24, param1, (byte) 127, param3);
+            var25 = ResetAnimation.clampHorizontalPanelPosition(param2, var23, param0, -21264);
+            var26 = TextureLine.clampVerticalPanelPosition(var24, param1, (byte) 127, param3);
             this.setBounds(var24, 31407, var23, var25, var26);
             return;
           }
@@ -454,8 +454,8 @@ final class ReportReasonDialog extends UiComponent {
           this.field_Ab.field_eb = FridgePlayerProfile.createRoundedPanelBorderSprites(11579568, 3, this.field_Ab.field_p, 8421504, 2105376, (byte) 17);
           var18Lifetime1 = 13 + var15_int + 13;
           var19Lifetime1 = 34 + var16Lifetime1;
-          var20Lifetime1 = ResetAnimation.a(param2, var18Lifetime1, param0, -21264);
-          var21Lifetime1 = TextureLine.a(var19Lifetime1, param1, (byte) 124, param3);
+          var20Lifetime1 = ResetAnimation.clampHorizontalPanelPosition(param2, var18Lifetime1, param0, -21264);
+          var21Lifetime1 = TextureLine.clampVerticalPanelPosition(var19Lifetime1, param1, (byte) 124, param3);
           this.setBounds(var19Lifetime1, 31407, var18Lifetime1, var20Lifetime1, var21Lifetime1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -71,7 +71,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         return super.snapDialogAnimation(-79);
     }
 
-    final static void b(boolean param0, int param1, int param2, int param3) {
+    final static void drawLobbyChatPanel(boolean param0, int param1, int param2, int param3) {
         if (param3 < 13) {
           return;
         }

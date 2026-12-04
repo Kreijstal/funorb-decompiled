@@ -29,12 +29,12 @@ final class ArenaBoardLayout extends IntrusiveNode {
           StopFloodEffect.field_i != SoftwareRasterizer.field_c) && (SoftwareRasterizer.field_c == ProgressDialog.field_U.field_f &&
           SoftwareRasterizer.field_i == ProgressDialog.field_U.field_b)) {
           if (SnowAnimation.field_w != null) {
-            BacteriumAnimation.a(false, true);
+            BacteriumAnimation.layoutLobbyPanels(false, true);
           } else {
             if (null == EffectBatch.field_n) {
               ParticleRandomAndLobbyLayoutState.layoutLobbyMainPanel((byte) -6);
             } else {
-              BacteriumAnimation.a(true, true);
+              BacteriumAnimation.layoutLobbyPanels(true, true);
             }
           }
         }
@@ -50,10 +50,10 @@ final class ArenaBoardLayout extends IntrusiveNode {
         VerticalScrollbar.field_yb.field_L = BattleEffectParticle.field_g.field_L;
         VerticalScrollbar.field_yb.field_N = param5;
         if (0 < CreatureActionPanelState.field_p) {
-          MusicVolumeAndLocalizedStartupState.a(true, param6, param4, param9);
+          MusicVolumeAndLocalizedStartupState.updateLobbyGameSetupPanel(true, param6, param4, param9);
         }
         if (FridgeFontState.field_m > 0) {
-          CreaturePoseEffect.a(param0, param6, param9, param4, (byte) -51);
+          CreaturePoseEffect.updateLobbyTabPanel(param0, param6, param9, param4, (byte) -51);
         }
         if (ArchiveProceduralTextureProvider.field_e &&
           SnowAnimation.field_w.field_Pb <= SnowAnimation.field_w.field_Rb) {
@@ -63,10 +63,10 @@ final class ArenaBoardLayout extends IntrusiveNode {
         } else {
           LocalizedTextResources.field_m.field_wb.field_Z = null;
           CreatureMovementDefinition.field_o.field_u = true;
-          CreatureSpriteParticleEmitter.a(LocalizedTextResources.field_m, param4, 0, param8, param1);
+          CreatureSpriteParticleEmitter.updateLobbyPlayerList(LocalizedTextResources.field_m, param4, 0, param8, param1);
         }
-        GasCloudAnimation.a(param7, param8, -6, param1, param2, param4, param3);
-        CreatureSpriteParticleEmitter.a(SnowEvent.field_q, param4, 0, param8, param1);
+        GasCloudAnimation.updateLobbyRosterPanel(param7, param8, -6, param1, param2, param4, param3);
+        CreatureSpriteParticleEmitter.updateLobbyPlayerList(SnowEvent.field_q, param4, 0, param8, param1);
         MoveEventAnimation.field_v = MoveEventAnimation.field_v + 1;
     }
 
@@ -115,7 +115,7 @@ final class ArenaBoardLayout extends IntrusiveNode {
         }
     }
 
-    final boolean a(int param0, int param1) {
+    final boolean matchesRequiredArenaLayoutConditions(int param0, int param1) {
         int var3;
         int var5;
         int var4;
@@ -262,7 +262,7 @@ final class ArenaBoardLayout extends IntrusiveNode {
         }
     }
 
-    final boolean a(boolean param0, int param1, int param2, int param3, int param4) {
+    final boolean matchesArenaLayoutSelection(boolean param0, int param1, int param2, int param3, int param4) {
         if (this.field_i &&
           param0) {
           return true;

@@ -13,11 +13,11 @@ final class InterfaceSpriteBounds {
     final static void updatePanelOverlays(int param0, int param1, byte param2, boolean param3) {
         PasswordValidator.closeDismissedPanelOverlay(param3, -90);
         if (param2 <= -9) {
-          TimedAreaAttackAnimation.a(5, param1, param0, param3);
+          TimedAreaAttackAnimation.updateQuickChatOverlayInput(5, param1, param0, param3);
           return;
         }
         field_e = (Sprite) null;
-        TimedAreaAttackAnimation.a(5, param1, param0, param3);
+        TimedAreaAttackAnimation.updateQuickChatOverlayInput(5, param1, param0, param3);
     }
 
     final static UiComponent getIgnoreListContentWidget(byte param0) {

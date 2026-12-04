@@ -14,7 +14,7 @@ final class PasswordEmailWarningState {
         }
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean isTutorialAdvanceUnblocked(boolean param0) {
         if (!param0) {
           field_b = (String) null;
           return !EmailLoginLabelState.field_b ? true : false;

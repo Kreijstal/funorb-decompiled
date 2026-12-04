@@ -134,7 +134,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         return null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4) {
+    final static void fillClippedCircleSpans(int param0, int param1, int param2, int param3, byte param4) {
         RuntimeException decompiledCaughtException = null;
         int var5_int = 0;
         RuntimeException var5 = null;

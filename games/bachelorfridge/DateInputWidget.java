@@ -24,7 +24,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
         }
     }
 
-    final static void l(int param0) {
+    final static void handleAchievementResponsePacket(int param0) {
         int var8 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;

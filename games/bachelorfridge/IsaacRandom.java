@@ -52,7 +52,7 @@ final class IsaacRandom {
         }
     }
 
-    final static void a(int param0, byte param1) {
+    final static void writeTutorialProgressPacket(int param0, byte param1) {
         if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
           return;
         }
@@ -222,7 +222,7 @@ final class IsaacRandom {
 
     public static void clearIsaacClassSharedAssets(byte param0) {
         if (param0 >= -41) {
-          IsaacRandom.a(35, (byte) -68);
+          IsaacRandom.writeTutorialProgressPacket(35, (byte) -68);
         }
         field_h = null;
         field_g = null;

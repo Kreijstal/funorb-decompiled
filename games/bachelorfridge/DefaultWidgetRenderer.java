@@ -455,7 +455,7 @@ class DefaultWidgetRenderer implements WidgetRenderer, WidgetMetrics {
         if (param0 != 8) {
           return;
         }
-        IsaacRandom.a(param1, (byte) -89);
+        IsaacRandom.writeTutorialProgressPacket(param1, (byte) -89);
     }
 
     private final void drawText(int param0, int param1, int param2, int param3, UiWidget param4, int param5, int param6, int param7) {

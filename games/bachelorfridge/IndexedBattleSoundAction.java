@@ -71,7 +71,7 @@ final class IndexedBattleSoundAction extends AnimationNode {
               if (null == var8_ref_gs.field_h) {
                 DualLinkNodeHashTable.field_b = DualLinkNodeHashTable.field_b + 1;
               }
-              var10 = DirectionalCreatureParticleTrail.a(var8_ref_gs, (byte) -118);
+              var10 = DirectionalCreatureParticleTrail.formatChatMessagePrefix(var8_ref_gs, (byte) -118);
               var11 = var10 + BitmapFont.escapeMarkup(var8_ref_gs.field_n);
               var12 = WidgetRenderStyle.getChatMessageColor(false, var8_ref_gs);
               var8_ref_gs.field_h = new UiComponent(0L, BacteriumTimedPoseAnimation.field_l, var11);

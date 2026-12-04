@@ -126,7 +126,7 @@ final class InsanoSauceEvent extends SpecialEvent {
         RuntimeException decompiledCaughtException = null;
         try {
           param4 = param4 - (FullscreenNoticeType.field_b.stringWidth(param0) >> 1);
-          ChargeAttackEvent.a(!param5, param2, param1, param0, param4, param3);
+          ChargeAttackEvent.renderCenteredMessageArtwork(!param5, param2, param1, param0, param4, param3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -142,7 +142,7 @@ final class InsanoSauceEvent extends SpecialEvent {
         }
     }
 
-    final int[][] a(int param0, int param1, BattleState param2, BattleCreature param3) {
+    final int[][] createInsanoSauceAreaPattern(int param0, int param1, BattleState param2, BattleCreature param3) {
         int[][] var5 = null;
         RuntimeException var5_ref = null;
         int var6 = 0;
@@ -234,7 +234,7 @@ final class InsanoSauceEvent extends SpecialEvent {
             if (!(var6 instanceof DamageEffect)) {
               var6.apply(var3, param0, 12);
             } else {
-              ((DamageEffect) (var6)).a((byte) -67, var3, param0, this.field_q[var4]);
+              ((DamageEffect) (var6)).applyDamageAndStatusToCreature((byte) -67, var3, param0, this.field_q[var4]);
             }
             var6 = (EventEffect) (this.effects.nextForward(0));
             var4++;

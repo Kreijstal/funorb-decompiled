@@ -5,7 +5,7 @@ final class StampedeEvent extends SpecialEvent {
     int field_r;
     static Sprite[] field_q;
 
-    final int b(BattleState param0, int param1) {
+    final int getStampedeDistanceToBoardEdge(BattleState param0, int param1) {
         BattleCreature var3 = null;
         RuntimeException var3_ref = null;
         int stackIn_2_0 = 0;
@@ -180,7 +180,7 @@ final class StampedeEvent extends SpecialEvent {
     final void applySpecialEvent(BattleState param0, int param1) {
         try {
           this.applySpecialEventUpdates(param0, (byte) -2);
-          this.creature.resolveCreature(79, param0).moveInDirection(false, this.b(param0, -1), this.field_r);
+          this.creature.resolveCreature(79, param0).moveInDirection(false, this.getStampedeDistanceToBoardEdge(param0, -1), this.field_r);
           int var3_int = 118 / ((param1 - 12) / 35);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "oo.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

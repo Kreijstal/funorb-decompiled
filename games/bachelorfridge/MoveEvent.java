@@ -66,7 +66,7 @@ final class MoveEvent extends CreatureEvent {
         }
     }
 
-    final static EventEffect b(PacketBuffer param0, int param1) {
+    final static EventEffect decodeSetTileTerrainEffect(PacketBuffer param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -80,7 +80,7 @@ final class MoveEvent extends CreatureEvent {
         try {
           if (param1 < 33) {
             var5 = (PacketBuffer) null;
-            MoveEvent.b((PacketBuffer) null, -113);
+            MoveEvent.decodeSetTileTerrainEffect((PacketBuffer) null, -113);
           }
           var2_int = param0.readUnsignedByte(16711935);
           var3 = param0.readUnsignedByte(16711935);
@@ -108,7 +108,7 @@ final class MoveEvent extends CreatureEvent {
           var3.applyMoveCooldown(this.moveId, (byte) -104);
           var3.moveInDirection(param1, this.field_n, this.field_p);
           var3.field_s = this.field_p;
-          if (AlphaWidgetContainer.a((byte) 109, this.moveId) &&
+          if (AlphaWidgetContainer.isStandardTargetLayer((byte) 109, this.moveId) &&
             !var3.isCarryingFlag((byte) 85) &&
             33 != var3.statusId &&
             var3.statusId != 31) {

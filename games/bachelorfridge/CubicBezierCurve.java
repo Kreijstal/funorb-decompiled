@@ -22,7 +22,7 @@ final class CubicBezierCurve {
         return new CurvePoint((int)Math.round(var6), (int)Math.round(var8));
     }
 
-    final static boolean a(byte param0) {
+    final static boolean canAccessAccountMenu(byte param0) {
         if (param0 != 110) {
           return true;
         }
@@ -87,7 +87,7 @@ final class CubicBezierCurve {
     public static void clearBezierCurveSharedReference(int param0) {
         field_c = null;
         if (param0 != 25354) {
-          CubicBezierCurve.a((byte) 11);
+          CubicBezierCurve.canAccessAccountMenu((byte) 11);
         }
     }
 

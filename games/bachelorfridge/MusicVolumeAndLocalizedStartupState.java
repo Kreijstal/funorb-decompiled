@@ -20,7 +20,7 @@ final class MusicVolumeAndLocalizedStartupState {
         field_b = null;
     }
 
-    final static void a(boolean param0, boolean param1, int param2, boolean param3) {
+    final static void updateLobbyGameSetupPanel(boolean param0, boolean param1, int param2, boolean param3) {
         int stackIn_5_0 = 0;
         boolean stackIn_6_1 = false;
         int stackIn_16_0 = 0;
@@ -146,7 +146,7 @@ final class MusicVolumeAndLocalizedStartupState {
                   EmailUpdateMessages.field_b[var13] = false;
                   var13++;
                 }
-                BoardChangeAnimation.a(0, true, -81, -1, -1, EffectBatch.field_n, -1, CreatureActionPanelState.field_q);
+                BoardChangeAnimation.searchAllowedGameOptions(0, true, -81, -1, -1, EffectBatch.field_n, -1, CreatureActionPanelState.field_q);
                 if (!(2 > BananarangSpecial.field_r) &&
                   InvincibleEvent.field_q[12]) {
                   ShieldSpecial.field_q = true;
@@ -221,16 +221,16 @@ final class MusicVolumeAndLocalizedStartupState {
           BitPacketBuffer.field_n.field_a.updateSelectedTab(18632);
           if (null != EffectBatch.field_n) {
             if (IndexedGameOptionWidget.field_wb.field_R != 0) {
-              HslAdjustOperator.b(-22908, param2);
+              HslAdjustOperator.writeNumberedGameServiceRequest(-22908, param2);
             }
             if (PlaceCreatureEffect.field_j.field_R != 0) {
               if (ChargeAttackEvent.field_y) {
                 TBomberSpecial.writeNumberedGameServiceRequest(54, param2);
               } else {
-                HomingMissileSpecial.a(param2, (byte) -124);
+                HomingMissileSpecial.writeClientSettingsPayload(param2, (byte) -124);
               }
             }
-            DetonateTimedTileChange.a(false, EffectBatch.field_n, param2, true);
+            DetonateTimedTileChange.updateLobbyGameOptionControls(false, EffectBatch.field_n, param2, true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

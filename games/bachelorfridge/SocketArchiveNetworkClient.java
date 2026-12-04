@@ -232,7 +232,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           this.field_q.close((byte) 122);
         }
         if (param0 != 20) {
-          SocketArchiveNetworkClient.a(80, (byte) 57, -71);
+          SocketArchiveNetworkClient.lookupMenuLayoutCatalogValue(80, (byte) 57, -71);
         }
     }
 
@@ -379,7 +379,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     public SocketArchiveNetworkClient() {
     }
 
-    final static int a(int param0, byte param1, int param2) {
+    final static int lookupMenuLayoutCatalogValue(int param0, byte param1, int param2) {
         String var3 = TextInputWidget.field_E[param2][param0];
         var3 = var3.trim();
         var3 = var3.toLowerCase();

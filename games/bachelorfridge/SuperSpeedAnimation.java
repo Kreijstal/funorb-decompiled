@@ -6,7 +6,7 @@ final class SuperSpeedAnimation extends EventAnimation {
     static String field_x;
     static int field_v;
 
-    private final void b(boolean param0) {
+    private final void applySuperSpeedEvents(boolean param0) {
         BattleCreature var2;
         DamageEffect var3;
         int var5;
@@ -72,7 +72,7 @@ final class SuperSpeedAnimation extends EventAnimation {
             return false;
           }
           MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 3);
-          this.b(false);
+          this.applySuperSpeedEvents(false);
           return false;
         }
         this.checkSuperSpeedAnimationGuard(15642);

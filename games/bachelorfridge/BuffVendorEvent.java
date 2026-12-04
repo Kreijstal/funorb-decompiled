@@ -17,7 +17,7 @@ final class BuffVendorEvent extends SpecialEvent {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 5) {
-            BuffVendorEvent.d((byte) 14);
+            BuffVendorEvent.writeInitialSessionRequest((byte) 14);
           }
           stackIn_3_0 = new BuffVendorAnimation(param1, this, this.field_p);
           return (AnimationNode) ((Object) stackIn_3_0);
@@ -78,7 +78,7 @@ final class BuffVendorEvent extends SpecialEvent {
         }
     }
 
-    final static void d(byte param0) {
+    final static void writeInitialSessionRequest(byte param0) {
         if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
           return;
         }
@@ -86,7 +86,7 @@ final class BuffVendorEvent extends SpecialEvent {
           StandardContentDialog.field_fb.writeCipheredByte(64, (byte) 123);
           return;
         }
-        BuffVendorEvent.d((byte) 87);
+        BuffVendorEvent.writeInitialSessionRequest((byte) 87);
         StandardContentDialog.field_fb.writeCipheredByte(64, (byte) 123);
     }
 

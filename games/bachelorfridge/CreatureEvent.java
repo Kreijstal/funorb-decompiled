@@ -21,7 +21,7 @@ abstract class CreatureEvent extends BattleUpdate {
         try {
           if (param0 > -12) {
             LobbyGameRosterEntry var4 = (LobbyGameRosterEntry) null;
-            CreatureEvent.a((String) null, false, -42, (LobbyGameRosterEntry) null);
+            CreatureEvent.openLobbyGameContextMenu((String) null, false, -42, (LobbyGameRosterEntry) null);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ii.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -120,7 +120,7 @@ abstract class CreatureEvent extends BattleUpdate {
         this(param0, param1.readUnsignedShort((byte) 100), CreatureReferenceAndRemovalState.readPackedCreatureReference(param1, (byte) 21));
     }
 
-    final static void a(String param0, boolean param1, int param2, LobbyGameRosterEntry param3) {
+    final static void openLobbyGameContextMenu(String param0, boolean param1, int param2, LobbyGameRosterEntry param3) {
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;

@@ -727,7 +727,7 @@ final class CreatureProfileDialog {
           this.field_u = new UiComponent("confirm", BananarangEvent.field_v, 470, 320, TileCaptureFlash.field_g.stringWidth(MembershipBenefitsAssets.field_l) + 40, 40, MembershipBenefitsAssets.field_l);
           SleepAnimation.field_w = new GameOptionButton[5];
           MatchResultCreatureEntry.field_g = new GameOptionButton[15];
-          NumericDateInputWidget.n(1);
+          NumericDateInputWidget.initializeMoveSelectionButtons(1);
           var8 = new Sprite(350, 80);
           var8.bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, 330, 30, 5667119);

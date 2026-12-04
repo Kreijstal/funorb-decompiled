@@ -5,7 +5,7 @@ final class MoveAnimationTimingAndSessionType {
     static int field_a;
     private static String field_z;
 
-    final static int a(int param0, int param1, int param2, int param3) {
+    final static int getMoveAnimationDuration(int param0, int param1, int param2, int param3) {
         MoveDefinition var4 = CreaturePartAnimationReference.findMoveDefinitionById(-101, param1);
         if (!(var4 instanceof BasicMoveDefinition)) {
           if (param0 != 57) {

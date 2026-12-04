@@ -4,7 +4,7 @@
 final class StatisticsBoundsAndArchiveErrors {
     static int field_a;
 
-    final static String a(boolean param0) {
+    final static String getAccountCredentialIdentifier(boolean param0) {
         if (!param0) {
           field_a = 2;
           if (StopFloodEffect.field_j == FridgeScreen.field_p) {

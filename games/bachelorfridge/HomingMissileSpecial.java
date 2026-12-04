@@ -29,7 +29,7 @@ final class HomingMissileSpecial extends SpecialOrder {
         field_p = null;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void writeClientSettingsPayload(int param0, byte param1) {
         int var3 = 0;
         BitPacketBuffer var2 = StandardContentDialog.field_fb;
         int var3Lifetime1;

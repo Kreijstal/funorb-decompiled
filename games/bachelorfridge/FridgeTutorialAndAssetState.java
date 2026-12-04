@@ -123,7 +123,7 @@ final class FridgeTutorialAndAssetState extends LobbySpectateAndArchiveState {
         }
     }
 
-    final static void a(int param0, int param1, Random param2, IntrusiveDeque param3) {
+    final static void updateBattleEffectParticles(int param0, int param1, Random param2, IntrusiveDeque param3) {
         int fieldTemp$0 = 0;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;

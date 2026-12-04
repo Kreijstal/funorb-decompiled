@@ -40,7 +40,7 @@ final class NoisePermutationCacheEntry extends DualLinkNode {
         }
     }
 
-    final static void g(int param0) {
+    final static void initializeStartupMeshScene(int param0) {
         TriangleRasterizer.field_d = false;
         TriangleRasterizer.rebuildPaletteWithGamma(1.0f);
         if (param0 > -127) {

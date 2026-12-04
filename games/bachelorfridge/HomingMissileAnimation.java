@@ -21,7 +21,7 @@ final class HomingMissileAnimation extends EventAnimation {
         field_E = null;
         field_x = null;
         if (param0 >= -91) {
-          HomingMissileAnimation.a(-64, -126, 88, (byte) 79);
+          HomingMissileAnimation.handleChatKeyInput(-64, -126, 88, (byte) 79);
         }
     }
 
@@ -74,13 +74,13 @@ final class HomingMissileAnimation extends EventAnimation {
         }
         fieldTemp$1 = this.field_D;
         this.field_D = this.field_D + 1;
-        this.a(-1, fieldTemp$1);
+        this.placeHomingMissileImpactTiles(-1, fieldTemp$1);
         this.field_l = this.field_l + 30;
         var2 = 96 % ((71 - param0) / 47);
         return false;
     }
 
-    private final void a(int param0, int param1) {
+    private final void placeHomingMissileImpactTiles(int param0, int param1) {
         int var9 = 0;
         int var10 = 0;
         int stackIn_19_0 = 0;
@@ -129,7 +129,7 @@ final class HomingMissileAnimation extends EventAnimation {
                   var14 = new CartoonExplosionAnimation(this.screen, var11, var12);
                 }
                 ((TileEffect) (var14)).attachTileEffect(param0 + 1);
-                this.a(var11, var12, var6, param0 + 1);
+                this.applyMatchingBattleEventAnimations(var11, var12, var6, param0 + 1);
               }
             }
           }
@@ -138,7 +138,7 @@ final class HomingMissileAnimation extends EventAnimation {
 
     private final void checkHomingMissileAnimationGuard(int param0) {
         if (param0 != 14481) {
-          this.a(-47, -111);
+          this.placeHomingMissileImpactTiles(-47, -111);
         }
     }
 
@@ -180,11 +180,11 @@ final class HomingMissileAnimation extends EventAnimation {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2, byte param3) {
+    final static boolean handleChatKeyInput(int param0, int param1, int param2, byte param3) {
         if (param3 > -80) {
-          HomingMissileAnimation.a(22, 90, 31, (byte) -58);
+          HomingMissileAnimation.handleChatKeyInput(22, 90, 31, (byte) -58);
         }
-        return QuickChatMenu.a(param1, param2, -106, param0);
+        return QuickChatMenu.handleChatInputKeys(param1, param2, -106, param0);
     }
 
     HomingMissileAnimation(BattleScreen param0, HomingMissileEvent param1) {

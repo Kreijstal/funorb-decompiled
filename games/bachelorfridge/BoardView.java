@@ -1065,7 +1065,7 @@ final class BoardView {
             if (var12 != 0) {
               var14.flipHorizontal();
             }
-            var17 = ArrayWidgetContainer.a(this.field_k.field_b[93], 8533, var14, -60 + var13, 0);
+            var17 = ArrayWidgetContainer.buildFramedSprite(this.field_k.field_b[93], 8533, var14, -60 + var13, 0);
             var15 = AlternateUsernameCredentials.field_i;
             AlternateUsernameCredentials.field_i = var17;
             var9.drawCreatureSpriteForTransform(0, 2048, 2048, (byte) 123, false, 255, var5, var4_int);
@@ -1353,7 +1353,7 @@ final class BoardView {
         int var3 = 0;
         int var4 = BachelorFridge.field_y;
         int var3Lifetime1;
-        this.field_p = UiNode.a((byte) 119, 3, 3, 127, 64);
+        this.field_p = UiNode.buildGradientControlSprite((byte) 119, 3, 3, 127, 64);
         this.field_o = new Sprite(128, 64);
         this.field_o.bindAsRenderTarget();
         this.field_u = new Sprite(128, 64);
@@ -1955,7 +1955,7 @@ final class BoardView {
           var11_int = 0;
           var13 = var36.field_s.getBaseMovementRange((byte) 122);
           var14_ref_tv = (CreatureMovementDefinition) (WhirlpoolDigest.field_e[this.field_i.field_Z.moveId]);
-          if (AlphaWidgetContainer.a((byte) 109, this.field_i.field_Z.moveId)) {
+          if (AlphaWidgetContainer.isStandardTargetLayer((byte) 109, this.field_i.field_Z.moveId)) {
             var13 = var13 << 1;
             var13 = var13 + var14_ref_tv.field_l;
           }
@@ -2148,9 +2148,9 @@ final class BoardView {
         if (var36 != null &&
           this.field_i.field_w) {
           var46_ref = (SpecialMoveDefinition) (WhirlpoolDigest.field_e[this.field_i.field_Z.moveId]);
-          if (0 != var46_ref.c(0)) {
-            if (2 != var46_ref.c(param0 ^ -32095)) {
-              if (3 == var46_ref.c(0)) {
+          if (0 != var46_ref.getSpecialRangeCategory(0)) {
+            if (2 != var46_ref.getSpecialRangeCategory(param0 ^ -32095)) {
+              if (3 == var46_ref.getSpecialRangeCategory(0)) {
                 if (this.field_q != -1 &&
                   -1 != this.field_r &&
                   null != this.field_i.field_h.tiles[this.field_q][this.field_r].occupant) {

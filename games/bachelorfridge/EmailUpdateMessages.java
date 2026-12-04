@@ -17,7 +17,7 @@ final class EmailUpdateMessages {
 
     final static void playClientMusicTrack(int param0, MusicTrack param1) {
         try {
-          LinkWidgetRenderer.a(param1, true, (byte) 73);
+          LinkWidgetRenderer.playClientMusicAtFullVolume(param1, true, (byte) 73);
           if (param0 != 26219) {
             EmailUpdateMessages.releaseStatics(101);
           }

@@ -157,8 +157,8 @@ final class BananarangAnimation extends EventAnimation {
         }
         this.field_O = this.field_K;
         this.field_I = this.field_G;
-        if (this.d(-44)) {
-          this.a(this.field_K, this.field_G, this.field_R, 0);
+        if (this.advanceBananarangProjectile(-44)) {
+          this.applyMatchingBattleEventAnimations(this.field_K, this.field_G, this.field_R, 0);
           this.field_L = this.field_L + 6;
           var3Lifetime1 = (-this.field_O + this.field_K << 16) * (-this.field_L + 6) / 6 + (this.field_O << 16);
           var4Lifetime1 = (-this.field_L + 6) * (-this.field_I + this.field_G << 16) / 6 + (this.field_I << 16);
@@ -238,7 +238,7 @@ final class BananarangAnimation extends EventAnimation {
         field_A = null;
     }
 
-    private final boolean d(int param0) {
+    private final boolean advanceBananarangProjectile(int param0) {
         int var2;
         int var3;
         int var2Lifetime1;

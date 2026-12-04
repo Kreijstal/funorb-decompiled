@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class SlowAllSpecial extends SpecialOrder {
-    final static Sprite a(Sprite param0, int[] param1, boolean param2, int param3, int param4, int param5) {
+    final static Sprite buildPaddedSpriteEffect(Sprite param0, int[] param1, boolean param2, int param3, int param4, int param5) {
         int var14 = 0;
         int var18 = 0;
         int var19 = 0;
@@ -159,11 +159,11 @@ final class SlowAllSpecial extends SpecialOrder {
         }
     }
 
-    final static void b(int param0) {
+    final static void refreshDialogAndFridgeState(int param0) {
         AttackUpAllAnimation.refreshDialogAndFridgeProgress(18);
         if (param0 < 79) {
           int[] var2 = (int[]) null;
-          SlowAllSpecial.a((Sprite) null, (int[]) null, false, -80, -115, 44);
+          SlowAllSpecial.buildPaddedSpriteEffect((Sprite) null, (int[]) null, false, -80, -115, 44);
         }
     }
 

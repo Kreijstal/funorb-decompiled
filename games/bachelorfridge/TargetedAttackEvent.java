@@ -197,7 +197,7 @@ final class TargetedAttackEvent extends AttackEvent {
           for (var6_intLifetime6 = 0; FontColorPalette.field_b.length > var6_intLifetime6; var6_intLifetime6++) {
             BacteriumFoodContactAnimation.field_j[var6_intLifetime6] = (Sprite) ((Object) ((ArgbSprite) (FontColorPalette.field_b[var6_intLifetime6])).copyArgb());
             BacteriumFoodContactAnimation.field_j[var6_intLifetime6].flipHorizontal();
-            GasCloudEvent.a((byte) -92, BacteriumFoodContactAnimation.field_j[var6_intLifetime6]);
+            GasCloudEvent.trimTransparentSpriteBorders((byte) -92, BacteriumFoodContactAnimation.field_j[var6_intLifetime6]);
           }
           OrbitingCreatureHighlight.field_g = FullHealEvent.loadFirstColorSpriteByName("hp_meter", param1, "basic", (byte) -11);
           FridgeRoutePlanner.field_k = FullHealEvent.loadFirstColorSpriteByName("status_frame", param1, "basic", (byte) 64);

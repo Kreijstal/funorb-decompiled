@@ -87,11 +87,11 @@ final class TBomberAnimation extends EventAnimation {
           }
           var2_int = param1.readUnsignedByte(16711935);
           if (1 == var2_int) {
-            stackIn_4_0 = AccountNameValidation.a(param1, -127);
+            stackIn_4_0 = AccountNameValidation.decodeDamageEffect(param1, -127);
             return stackIn_4_0;
           }
           if (var2_int == 2) {
-            stackIn_51_0 = RefreshingEvent.b(param1, -119);
+            stackIn_51_0 = RefreshingEvent.decodePlaceCreatureEffect(param1, -119);
             return stackIn_51_0;
           }
           if (var2_int == 3) {
@@ -111,11 +111,11 @@ final class TBomberAnimation extends EventAnimation {
             return stackIn_49_0;
           }
           if (var2_int == 7) {
-            stackIn_47_0 = WhirlpoolDigest.a(param1, (byte) 120);
+            stackIn_47_0 = WhirlpoolDigest.decodeDisableMoveSlotEffect(param1, (byte) 120);
             return stackIn_47_0;
           }
           if (var2_int == 8) {
-            stackIn_19_0 = TextFieldValidator.a(param1, param0 - 93);
+            stackIn_19_0 = TextFieldValidator.decodeSnowEffect(param1, param0 - 93);
             return stackIn_19_0;
           }
           if (var2_int == 9) {
@@ -123,7 +123,7 @@ final class TBomberAnimation extends EventAnimation {
             return stackIn_45_0;
           }
           if (10 == var2_int) {
-            stackIn_23_0 = DualLinkNode.a(param1, -4479);
+            stackIn_23_0 = DualLinkNode.decodeRemoveDefeatedCreatureEffect(param1, -4479);
             return stackIn_23_0;
           }
           if (var2_int == 11) {
@@ -131,7 +131,7 @@ final class TBomberAnimation extends EventAnimation {
             return stackIn_43_0;
           }
           if (12 == var2_int) {
-            stackIn_41_0 = OhNoEvent.b((byte) -121, param1);
+            stackIn_41_0 = OhNoEvent.decodeClearTileFlagEffect((byte) -121, param1);
             return stackIn_41_0;
           }
           if (var2_int == 13) {
@@ -143,11 +143,11 @@ final class TBomberAnimation extends EventAnimation {
             return stackIn_37_0;
           }
           if (var2_int == 15) {
-            stackIn_35_0 = MoveEvent.b(param1, 85);
+            stackIn_35_0 = MoveEvent.decodeSetTileTerrainEffect(param1, 85);
             return stackIn_35_0;
           }
           if (16 == var2_int) {
-            stackIn_33_0 = SectorCacheStore.a(59, param1);
+            stackIn_33_0 = SectorCacheStore.decodeConsumeCreatureRemainsEffect(59, param1);
             return stackIn_33_0;
           }
           stackIn_31_0 = null;

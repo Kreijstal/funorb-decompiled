@@ -27,7 +27,7 @@ final class ClearPendingPetAttackEffect extends EventEffect {
     ClearPendingPetAttackEffect() {
     }
 
-    final static void a(int param0) {
+    final static void updateTutorialAndBattleResults(int param0) {
         if (null != GameChatAndStarterMenuState.field_l &&
           EmailLoginLabelState.field_b) {
           GameChatAndStarterMenuState.field_l.updateBoardMessageInput(-47);

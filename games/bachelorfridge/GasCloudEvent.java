@@ -176,7 +176,7 @@ final class GasCloudEvent extends SpecialEvent {
         }
     }
 
-    final static Sprite a(byte param0, Sprite param1) {
+    final static Sprite trimTransparentSpriteBorders(byte param0, Sprite param1) {
         int var13 = 0;
         int var14 = 0;
         Sprite stackIn_36_0 = null;

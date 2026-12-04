@@ -6,7 +6,7 @@ final class DisableEvent extends SpecialEvent {
     static String field_r;
     private CreatureRef field_q;
 
-    final static void a(int param0, int param1, byte param2, int[] param3, int param4, int param5, int param6, int param7, int param8) {
+    final static void rasterizeHalfBlendedFlatTriangle(int param0, int param1, byte param2, int[] param3, int param4, int param5, int param6, int param7, int param8) {
         RuntimeException stackIn_77_0 = null;
         StringBuilder stackIn_77_1 = null;
         String stackIn_78_2 = null;
@@ -289,7 +289,7 @@ final class DisableEvent extends SpecialEvent {
         }
     }
 
-    final static boolean c(boolean param0) {
+    final static boolean canApplyPendingFoodCountChanges(boolean param0) {
         PendingFoodItemCount var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;

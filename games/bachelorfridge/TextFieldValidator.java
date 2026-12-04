@@ -95,7 +95,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final static EventEffect a(PacketBuffer param0, int param1) {
+    final static EventEffect decodeSnowEffect(PacketBuffer param0, int param1) {
         RuntimeException var2 = null;
         PacketBuffer var3 = null;
         SnowEffect stackIn_3_0 = null;
@@ -106,7 +106,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         try {
           if (param1 != 9) {
             var3 = (PacketBuffer) null;
-            TextFieldValidator.a((PacketBuffer) null, 85);
+            TextFieldValidator.decodeSnowEffect((PacketBuffer) null, 85);
           }
           stackIn_3_0 = new SnowEffect();
           return (EventEffect) ((Object) stackIn_3_0);

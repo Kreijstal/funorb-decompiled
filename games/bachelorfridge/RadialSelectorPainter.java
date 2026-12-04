@@ -220,7 +220,7 @@ final class RadialSelectorPainter implements WidgetRenderer {
         var6 = BachelorFridge.field_y;
         try {
           var10 = (CharSequence) ((Object) param1);
-          if (!HazmatSpecial.a(0, var10)) {
+          if (!HazmatSpecial.isValidDisplayName(0, var10)) {
             stackIn_4_0 = CreatureProfileDialog.field_f;
             return stackIn_4_0;
           }

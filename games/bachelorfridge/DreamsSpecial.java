@@ -5,7 +5,7 @@ final class DreamsSpecial extends SpecialOrder {
     static int field_p;
     static int field_q;
 
-    final static void a(InterfaceFrameSprites param0, BitmapFont param1, int param2, InterfaceFrameSprites param3, int param4, int param5, int param6, int param7, boolean param8, int param9, int param10, BitmapFont param11, InterfaceFrameSprites param12, int param13, int param14, int param15, int param16, int param17, int param18, int param19, int param20) {
+    final static void configureInterfaceTheme(InterfaceFrameSprites param0, BitmapFont param1, int param2, InterfaceFrameSprites param3, int param4, int param5, int param6, int param7, boolean param8, int param9, int param10, BitmapFont param11, InterfaceFrameSprites param12, int param13, int param14, int param15, int param16, int param17, int param18, int param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -24,7 +24,7 @@ final class DreamsSpecial extends SpecialOrder {
           if (!param8) {
             field_p = -92;
           }
-          StampedeSpecial.a(param7, param10, 3, param9, param17);
+          StampedeSpecial.configureOverlayTextColors(param7, param10, 3, param9, param17);
           FoodBasketItemList.setTooltipAnchor(param15, param2, (byte) -115);
           ShieldAnimation.configureOverlayFrames(param0, param3, param18, param4, param13, (byte) 85);
           EmailLoginLabelState.configureMenuFrame((byte) -50, param5, param6, param12);
@@ -104,7 +104,7 @@ final class DreamsSpecial extends SpecialOrder {
         super(param0, param1);
     }
 
-    final static String a(int param0, String param1, String param2, int param3) {
+    final static String removeIgnoredPlayer(int param0, String param1, String param2, int param3) {
         RuntimeException var4 = null;
         BitPacketBuffer var5 = null;
         int var6 = 0;
@@ -122,7 +122,7 @@ final class DreamsSpecial extends SpecialOrder {
         RuntimeException decompiledCaughtException = null;
         try {
           var8 = (CharSequence) ((Object) param1);
-          if (!HazmatSpecial.a(0, var8)) {
+          if (!HazmatSpecial.isValidDisplayName(0, var8)) {
             stackIn_3_0 = CreatureProfileDialog.field_f;
             return stackIn_3_0;
           }

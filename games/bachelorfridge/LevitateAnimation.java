@@ -16,7 +16,7 @@ final class LevitateAnimation extends EventAnimation {
         field_v = null;
     }
 
-    private final void e(int param0) {
+    private final void applyLevitateBattleEvents(int param0) {
         DamageEffect var3;
         int var5;
         BattleCreature var6;
@@ -53,7 +53,7 @@ final class LevitateAnimation extends EventAnimation {
         if (param0 == 7) {
           return;
         }
-        this.e(48);
+        this.applyLevitateBattleEvents(48);
     }
 
     final boolean isFinished(byte param0) {
@@ -62,7 +62,7 @@ final class LevitateAnimation extends EventAnimation {
         if (fieldTemp$0 >= 0) {
           if (this.field_l == 25) {
             MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 33);
-            this.e(-23403);
+            this.applyLevitateBattleEvents(-23403);
             return false;
           }
           return false;

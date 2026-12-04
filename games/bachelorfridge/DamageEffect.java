@@ -12,7 +12,7 @@ final class DamageEffect extends EventEffect {
           if (param2 != 12) {
             this.field_l = -27;
           }
-          this.a((byte) -27, param0, param1, 0);
+          this.applyDamageAndStatusToCreature((byte) -27, param0, param1, 0);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "iv.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -37,7 +37,7 @@ final class DamageEffect extends EventEffect {
         }
     }
 
-    final AnimationNode a(CreatureActor param0, BattleScreen param1, boolean param2, int param3) {
+    final AnimationNode applyDamageToCreatureView(CreatureActor param0, BattleScreen param1, boolean param2, int param3) {
         AnimationNode discarded$0 = null;
         Object stackIn_48_0 = null;
         RuntimeException stackIn_51_0 = null;
@@ -60,7 +60,7 @@ final class DamageEffect extends EventEffect {
           var7 = this.target.resolveCreature(120, var11);
           if (param2) {
             var9 = (BattleScreen) null;
-            discarded$0 = this.a(-99, (byte) -20, (CreatureActor) null, -42, (BattleScreen) null);
+            discarded$0 = this.createDamageKnockbackAnimation(-99, (byte) -20, (CreatureActor) null, -42, (BattleScreen) null);
           }
           var8 = null;
           if (var7.hasStatus(13, (byte) -91)) {
@@ -85,16 +85,16 @@ final class DamageEffect extends EventEffect {
           }
           if (!var7.hasStatus(32, (byte) -117)) {
             if (this.field_k == 15) {
-              var8 = this.a(1, (byte) -13, param0, param3, param1);
+              var8 = this.createDamageKnockbackAnimation(1, (byte) -13, param0, param3, param1);
             }
             if (this.field_k == 45) {
-              var8 = this.a(2, (byte) -13, param0, param3, param1);
+              var8 = this.createDamageKnockbackAnimation(2, (byte) -13, param0, param3, param1);
             }
             if (this.field_k == 46) {
-              var8 = this.a(3, (byte) -13, param0, param3, param1);
+              var8 = this.createDamageKnockbackAnimation(3, (byte) -13, param0, param3, param1);
             }
             if (23 == this.field_k) {
-              var8 = this.a(-1, (byte) -13, param0, param3, param1);
+              var8 = this.createDamageKnockbackAnimation(-1, (byte) -13, param0, param3, param1);
             }
           }
           if (this.field_k == 48) {
@@ -258,7 +258,7 @@ final class DamageEffect extends EventEffect {
                 return stackIn_33_0;
               }
               if (var9Lifetime1 == 99) {
-                CreatureEvent.pollIncomingBytes(FridgeFoodInstructionText.d((byte) -125), param0 ^ -15);
+                CreatureEvent.pollIncomingBytes(FridgeFoodInstructionText.getValidationFlagLength((byte) -125), param0 ^ -15);
                 MatchResultBattleUpdate.field_l = new Boolean(RisingStatusIconEffect.readBooleanByte((byte) 112, BrickPatternOperator.field_m));
                 BrickPatternOperator.field_m.position = 0;
               } else {
@@ -351,7 +351,7 @@ final class DamageEffect extends EventEffect {
         }
     }
 
-    final void a(byte param0, BattleCreature param1, BattleState param2, int param3) {
+    final void applyDamageAndStatusToCreature(byte param0, BattleCreature param1, BattleState param2, int param3) {
         RuntimeException stackIn_93_0 = null;
         StringBuilder stackIn_93_1 = null;
         String stackIn_94_2 = null;
@@ -513,7 +513,7 @@ final class DamageEffect extends EventEffect {
         ActorAnimation.layoutQuickChatOverlay(5, AxisScrollbar.field_Bb, 91, -24 + QuickChatPhraseDefinition.field_p, LobbyTabPanel.field_d, 0, 640);
     }
 
-    private final AnimationNode a(int param0, byte param1, CreatureActor param2, int param3, BattleScreen param4) {
+    private final AnimationNode createDamageKnockbackAnimation(int param0, byte param1, CreatureActor param2, int param3, BattleScreen param4) {
         RuntimeException var6 = null;
         int var7 = 0;
         BattleState var8 = null;

@@ -21,13 +21,13 @@ final class LoginRetryGate extends LobbySpectateAndArchiveState {
           if (20 > SuperSpeedAllEvent.field_r) {
             return true;
           }
-          if (!CubicBezierCurve.a((byte) 110)) {
+          if (!CubicBezierCurve.canAccessAccountMenu((byte) 110)) {
             return true;
           }
           if (ChargeAttackAnimation.field_o <= 0) {
             return false;
           }
-          if (!FullHealAnimation.e(37)) {
+          if (!FullHealAnimation.canEnterReconnectFlow(37)) {
             return true;
           }
           return false;
@@ -35,13 +35,13 @@ final class LoginRetryGate extends LobbySpectateAndArchiveState {
         if (20 > SuperSpeedAllEvent.field_r) {
           return true;
         }
-        if (!CubicBezierCurve.a((byte) 110)) {
+        if (!CubicBezierCurve.canAccessAccountMenu((byte) 110)) {
           return true;
         }
         if (ChargeAttackAnimation.field_o <= 0) {
           return false;
         }
-        if (!FullHealAnimation.e(37)) {
+        if (!FullHealAnimation.canEnterReconnectFlow(37)) {
           return true;
         }
         return false;

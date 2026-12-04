@@ -78,7 +78,7 @@ final class SauceOfFlameEvent extends SpecialEvent {
         }
     }
 
-    final int[][] a(BattleState param0, int param1, int param2, BattleCreature param3) {
+    final int[][] createSauceOfFlameAreaPattern(BattleState param0, int param1, int param2, BattleCreature param3) {
         int[][] var5 = null;
         RuntimeException var5_ref = null;
         BattleScreen var6 = null;

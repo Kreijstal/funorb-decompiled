@@ -161,7 +161,7 @@ final class AxisScrollbar extends UiComponent {
     }
 
     AxisScrollbar(String param0, UiComponent param1, Sprite param2, Sprite param3, UiComponent param4, UiComponent param5, boolean param6) {
-        this(NoEffectSpecialEvent.a((byte) 8, (CharSequence) ((Object) param0)), param1, param2, param3, param4, param5, param6);
+        this(NoEffectSpecialEvent.hashText31((byte) 8, (CharSequence) ((Object) param0)), param1, param2, param3, param4, param5, param6);
     }
 
     final boolean isThumbHeld(byte param0) {

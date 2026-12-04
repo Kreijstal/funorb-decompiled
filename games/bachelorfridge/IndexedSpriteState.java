@@ -14,7 +14,7 @@ abstract class IndexedSpriteState {
 
     abstract void drawWithOpacity(int param0, int param1, int param2);
 
-    final static void a(int param0) {
+    final static void initializeLocalizedMenuLabels(int param0) {
         if (null != ArenaBoardLayout.field_k) {
           return;
         }

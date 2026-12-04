@@ -186,7 +186,7 @@ final class WhirlpoolDigest {
         }
     }
 
-    final static EventEffect a(PacketBuffer param0, byte param1) {
+    final static EventEffect decodeDisableMoveSlotEffect(PacketBuffer param0, byte param1) {
         CreatureRef var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -299,7 +299,7 @@ final class WhirlpoolDigest {
           param2 + param0 <= GreenCreatureParticleBurst.field_n) {
           ScavengerAnimation.fillUnclippedCircleWithBorder((byte) -60, param0, param3, param2, param4, param5, param1);
         } else {
-          BufferedSocket.a(param2, param3, 170, param1, param0, param4, param5);
+          BufferedSocket.fillClippedBorderedCircle(param2, param3, 170, param1, param0, param4, param5);
         }
     }
 

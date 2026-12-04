@@ -21,11 +21,11 @@ abstract class TextureShape {
           return;
         }
         PacketBuffer var2 = (PacketBuffer) null;
-        TextureShape.a(-98, (PacketBuffer) null);
+        TextureShape.decodeChangeHealthAndStatusEffect(-98, (PacketBuffer) null);
         field_c = null;
     }
 
-    final static EventEffect a(int param0, PacketBuffer param1) {
+    final static EventEffect decodeChangeHealthAndStatusEffect(int param0, PacketBuffer param1) {
         CreatureRef var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;

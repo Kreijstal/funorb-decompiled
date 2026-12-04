@@ -145,14 +145,14 @@ final class EmbossOperator extends TextureOperator {
     public static void clearEmbossOperatorSharedAssets(byte param0) {
         if (param0 < 75) {
           Sprite var2 = (Sprite) null;
-          EmbossOperator.a(-79, (byte) 41, 48, -26, -58, (Sprite) null);
+          EmbossOperator.drawSpriteIntensityMask(-79, (byte) 41, 48, -26, -58, (Sprite) null);
         }
         field_k = null;
         field_n = null;
         field_m = null;
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, int param4, Sprite param5) {
+    final static void drawSpriteIntensityMask(int param0, byte param1, int param2, int param3, int param4, Sprite param5) {
         int var7 = 0;
         int var8 = 0;
         int var6_int = 0;
@@ -172,7 +172,7 @@ final class EmbossOperator extends TextureOperator {
           for (var7 = 0; var7 < param5.field_p; var7++) {
             for (var8 = 0; var8 < param2; var8++) {
               if (param5.field_v[var6_int] > 0) {
-                AirstrikeEvent.a(param3 + var8, param1 - 1898743715, param0, param4 + var7, 255 & param5.field_v[var6_int]);
+                AirstrikeEvent.blendPixelWithinClip(param3 + var8, param1 - 1898743715, param0, param4 + var7, 255 & param5.field_v[var6_int]);
               }
               var6_int++;
             }
@@ -276,7 +276,7 @@ final class EmbossOperator extends TextureOperator {
     final void finishDecoding(byte param0) {
         if (param0 != -68) {
           Sprite var3 = (Sprite) null;
-          EmbossOperator.a(90, (byte) 41, -54, -20, 63, (Sprite) null);
+          EmbossOperator.drawSpriteIntensityMask(90, (byte) 41, -54, -20, 63, (Sprite) null);
         }
         this.computeEmbossLightDirection((byte) -97);
     }

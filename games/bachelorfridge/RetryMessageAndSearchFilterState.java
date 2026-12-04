@@ -14,7 +14,7 @@ class RetryMessageAndSearchFilterState {
         try {
           var4 = (QueuedByteAndShortPacket) (ResetSpecial.field_s.beginForward((byte) 90));
           while (var4 != null) {
-            RaiseSpecial.a(var4, true, param1);
+            RaiseSpecial.writeQueuedLookupQuery(var4, true, param1);
             var4 = (QueuedByteAndShortPacket) (ResetSpecial.field_s.nextForward(0));
           }
           if (param0 < -16) {

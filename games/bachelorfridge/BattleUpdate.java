@@ -10,7 +10,7 @@ abstract class BattleUpdate extends IntrusiveNode {
 
     abstract void write(PacketBuffer param0, int param1);
 
-    final static boolean b(boolean param0) {
+    final static boolean hasPendingAccountNavigation(boolean param0) {
         if (!param0) {
           BattleUpdate.recordArchiveConnectionFailure(47, 23);
           if (!GameSocketState.field_a) {

@@ -168,7 +168,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
               var3.field_H = var4;
               if (0 == var3.field_A) {
                 var14 = (Sprite) null;
-                AccountServiceResult.a((Sprite) null, (BattleScreen) (var1), (byte) -111);
+                AccountServiceResult.showActiveArenaBattle((Sprite) null, (BattleScreen) (var1), (byte) -111);
                 OrbitingCreatureHighlight.field_h = false;
                 FramedMessageDialog.switchClientScreenMode(true, 3, false);
               }
@@ -177,7 +177,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
             if (IncomingGamePacketState.field_a == 63) {
               ((BattleScreen) (var1)).field_h.field_h = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               if (PasswordSubstringAndLoginState.field_d) {
-                CreatureReferenceAndRemovalState.a((byte) 120);
+                CreatureReferenceAndRemovalState.updateBattleReadyLabel((byte) 120);
               }
               return true;
             }
@@ -192,7 +192,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
             if (IncomingGamePacketState.field_a == 66) {
               ((BattleScreen) (var1)).field_h.field_f = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               if (PasswordSubstringAndLoginState.field_d) {
-                AttackOrder.c((byte) -109);
+                AttackOrder.updateBattleTurnControlLabel((byte) -109);
               }
               return true;
             }
@@ -201,7 +201,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
             }
             ((BattleScreen) (var1)).field_V = BrickPatternOperator.field_m.readUnsignedByte(16711935);
             if (PasswordSubstringAndLoginState.field_d) {
-              AttackOrder.c((byte) -122);
+              AttackOrder.updateBattleTurnControlLabel((byte) -122);
             }
             return true;
           }
@@ -245,8 +245,8 @@ final class CrossedSineBandsOperator extends TextureOperator {
           if (IncomingGamePacketState.field_a == 57) {
             PasswordSubstringAndLoginState.field_d = true;
             ActiveBattleScreenState.field_c = var11;
-            AttackOrder.c((byte) -119);
-            CreatureReferenceAndRemovalState.a((byte) 122);
+            AttackOrder.updateBattleTurnControlLabel((byte) -119);
+            CreatureReferenceAndRemovalState.updateBattleReadyLabel((byte) 122);
             TabbedWidgetContainer.initializeChatComposer((byte) -12);
           } else {
             UiComponent.field_fb = var11;

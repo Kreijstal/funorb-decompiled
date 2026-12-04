@@ -77,7 +77,7 @@ final class SlowAllEvent extends SpecialEvent {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2, int param3) {
+    final static void writeFridgeFoodPlacementRequest(boolean param0, int param1, int param2, int param3) {
         if (param0) {
           SlowAllEvent.readIncomingPacketString(-51);
           if (!AttackUpAllAnimation.isAccountBackActionPending(-29919)) {

@@ -46,7 +46,7 @@ final class ResetEvent extends SpecialEvent {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    final static void drawClippedCubicBezierCurve(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         int var24 = 0;
         RuntimeException runtimeException = null;
         int var10_int = 0;

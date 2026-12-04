@@ -163,7 +163,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static int a(BattleCreature param0, BattleCreature param1, byte param2) {
+    final static int getDominantDirectionBetweenCreatures(BattleCreature param0, BattleCreature param1, byte param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

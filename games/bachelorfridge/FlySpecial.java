@@ -77,7 +77,7 @@ final class FlySpecial extends SpecialOrder {
         int var3 = -72 / ((-21 - param2) / 58);
     }
 
-    final static void a(ResourceArchive param0, byte param1) {
+    final static void loadMoveAndCreatureCatalogs(ResourceArchive param0, byte param1) {
         byte[] var13 = null;
         byte[] var8 = null;
         byte[] var4 = null;
@@ -115,14 +115,14 @@ final class FlySpecial extends SpecialOrder {
             field_t = (String) null;
           }
           TextInputWidget.field_E = CreatureArtworkAndCatalogState.readStringTable(false, var9);
-          ProgressDialog.a(true, var13);
+          ProgressDialog.decodeMoveDefinitionCatalog(true, var13);
           var14 = param0.getFileByName((byte) 123, "UnlockTable.csv", "");
           var10 = var14;
           var5 = var10;
           var2Lifetime1 = var5;
           WidgetTheme.buildCaseInsensitiveNameIndex((byte) -104);
-          MoveCreatureEffect.a(var14, (byte) 22);
-          FramedMessageDialog.a(-92);
+          MoveCreatureEffect.decodeMenuPageLayoutCatalog(var14, (byte) 22);
+          FramedMessageDialog.initializeCatalogCategoryIndex(-92);
           var15 = param0.getFileByName((byte) 123, "UnlockerTable.csv", "");
           var11 = var15;
           var6 = var11;

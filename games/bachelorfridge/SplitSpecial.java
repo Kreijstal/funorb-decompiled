@@ -30,7 +30,7 @@ final class SplitSpecial extends SpecialOrder {
         }
     }
 
-    final static SocialContactListRow b(int param0, int param1, boolean param2) {
+    final static SocialContactListRow updateAndPickLobbyContact(int param0, int param1, boolean param2) {
         SocialContactListRow stackIn_3_0 = null;
         VerticalScrollPane stackIn_7_0;
         int stackIn_7_1;

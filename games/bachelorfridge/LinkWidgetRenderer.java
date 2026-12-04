@@ -101,7 +101,7 @@ final class LinkWidgetRenderer implements WidgetRenderer {
         }
     }
 
-    final static void a(MusicTrack param0, boolean param1, byte param2) {
+    final static void playClientMusicAtFullVolume(MusicTrack param0, boolean param1, byte param2) {
         try {
           StripeOperator.changeClientMusicTrack(-1, param0, param1, 256);
           if (param2 != 73) {
@@ -124,14 +124,14 @@ final class LinkWidgetRenderer implements WidgetRenderer {
         field_b = null;
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void closeFridgeAndResetPendingState(byte param0, boolean param1) {
         int var2 = -19 / ((9 - param0) / 54);
         if (param1) {
           FoodBasketItemList.field_d = new IntrusiveDeque();
           CreatureBounceAnimation.field_m.field_a = CreatureBounceAnimation.field_m.field_a - ArenaBasicsTutorialLesson.field_n;
           ArenaBasicsTutorialLesson.field_n = 0;
           LoginBufferAndProfileNoticeState.field_d = 0;
-          StatusEffectInfo.a(true);
+          StatusEffectInfo.refreshActiveClientScreen(true);
           FramedMessageDialog.switchClientScreenMode(true, -3, true);
           LobbyChatEntry.field_f.copyFridgeIdToSaveState(-65);
         }

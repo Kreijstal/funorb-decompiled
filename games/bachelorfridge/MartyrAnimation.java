@@ -6,12 +6,12 @@ final class MartyrAnimation extends EventAnimation {
     static String field_v;
     private MartyrEvent field_w;
 
-    private final void d(int param0) {
+    private final void checkMartyrAnimationGuard(int param0) {
         if (param0 < -60) {
           return;
         }
         FridgeCreature var3 = (FridgeCreature) null;
-        MartyrAnimation.a(-28, -56, 3, (FridgeCreature) null, 27);
+        MartyrAnimation.writeFridgeCreaturePlacementRequest(-28, -56, 3, (FridgeCreature) null, 27);
     }
 
     public static void resetStaticState(int param0) {
@@ -22,7 +22,7 @@ final class MartyrAnimation extends EventAnimation {
         field_x = false;
     }
 
-    private final void e(byte param0) {
+    private final void applyMartyrBattleEvents(byte param0) {
         BattleCreature var2;
         DamageEffect var3;
         int var5;
@@ -55,7 +55,7 @@ final class MartyrAnimation extends EventAnimation {
         }
     }
 
-    final static void a(int param0, int param1, int param2, FridgeCreature param3, int param4) {
+    final static void writeFridgeCreaturePlacementRequest(int param0, int param1, int param2, FridgeCreature param3, int param4) {
         int var5_int = 0;
         if (AttackUpAllAnimation.isAccountBackActionPending(param0 - 33828)) {
           return;
@@ -87,14 +87,14 @@ final class MartyrAnimation extends EventAnimation {
         int fieldTemp$0 = this.field_l - 1;
         this.field_l = this.field_l - 1;
         if (fieldTemp$0 < 0) {
-          this.d(-108);
+          this.checkMartyrAnimationGuard(-108);
           return true;
         }
         if (this.field_l != 25) {
           return false;
         }
         MartyrAnimation.playIndexedSoundEffect(34, (byte) -101);
-        this.e((byte) 120);
+        this.applyMartyrBattleEvents((byte) 120);
         return false;
     }
 

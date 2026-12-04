@@ -46,7 +46,7 @@ final class ShapeRasterState {
         }
     }
 
-    final static CreatureProfile[] a(byte param0, PacketBuffer param1) {
+    final static CreatureProfile[] readFridgeFoodInventory(byte param0, PacketBuffer param1) {
         int var3 = 0;
         CreatureProfile[] var2 = null;
         RuntimeException var2_ref = null;
@@ -67,7 +67,7 @@ final class ShapeRasterState {
           }
           if (param0 != 124) {
             var5 = (PacketBuffer) null;
-            ShapeRasterState.a((byte) -37, (PacketBuffer) null);
+            ShapeRasterState.readFridgeFoodInventory((byte) -37, (PacketBuffer) null);
           }
           stackIn_7_0 = var2;
           return stackIn_7_0;

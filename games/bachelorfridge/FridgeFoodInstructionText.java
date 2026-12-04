@@ -18,7 +18,7 @@ final class FridgeFoodInstructionText extends LobbySpectateAndArchiveState {
         }
     }
 
-    final static int d(byte param0) {
+    final static int getValidationFlagLength(byte param0) {
         if (param0 > -64) {
           field_p = (String[]) null;
           return 1;

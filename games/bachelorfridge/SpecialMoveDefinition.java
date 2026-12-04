@@ -9,7 +9,7 @@ final class SpecialMoveDefinition extends MoveDefinition {
     static String field_r;
     int field_q;
 
-    final boolean e(int param0) {
+    final boolean hasConfiguredSpecialRange(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != -2) {
           this.field_p = -128;
@@ -32,7 +32,7 @@ final class SpecialMoveDefinition extends MoveDefinition {
         }
     }
 
-    final int c(int param0) {
+    final int getSpecialRangeCategory(int param0) {
         if (param0 != 0) {
           field_r = (String) null;
         }
@@ -45,7 +45,7 @@ final class SpecialMoveDefinition extends MoveDefinition {
         }
         if (this.field_p != 1 ||
           1 != this.field_n) {
-          if (this.c((byte) -96)) {
+          if (this.isUnboundedSpecialRange((byte) -96)) {
             return 0;
           }
           throw new IllegalStateException("This special doesn't have a defined range. Fix it.");
@@ -122,7 +122,7 @@ final class SpecialMoveDefinition extends MoveDefinition {
         }
     }
 
-    private final boolean c(byte param0) {
+    private final boolean isUnboundedSpecialRange(byte param0) {
         boolean stackIn_6_0 = false;
         if (param0 != -96) {
           field_r = (String) null;

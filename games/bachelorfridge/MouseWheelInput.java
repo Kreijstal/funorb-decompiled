@@ -9,7 +9,7 @@ abstract class MouseWheelInput {
     static String field_b;
     static Sprite field_a;
 
-    final static int a(int param0) {
+    final static int pollArchiveSocketHandshake(int param0) {
         try {
           int stackIn_13_0 = 0;
           int stackIn_23_0 = 0;

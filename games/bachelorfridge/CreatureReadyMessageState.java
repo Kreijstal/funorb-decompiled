@@ -113,7 +113,7 @@ final class CreatureReadyMessageState {
           DamageEffect.layoutChatPanelTransition(false);
           if (param1 < 45) {
             var8 = (IntrusiveDeque) null;
-            CreatureReadyMessageState.a(true, (IntrusiveDeque) null);
+            CreatureReadyMessageState.writeFridgeStateUpdate(true, (IntrusiveDeque) null);
           }
           SoundCache.field_a.updateComponentTreeInput(19842, param2);
           if (BirthMonthSelector.field_d != null) {
@@ -153,7 +153,7 @@ final class CreatureReadyMessageState {
         }
     }
 
-    final static void a(boolean param0, IntrusiveDeque param1) {
+    final static void writeFridgeStateUpdate(boolean param0, IntrusiveDeque param1) {
         int var2_int = 0;
         int var3 = 0;
         PendingFoodItemCount var4 = null;

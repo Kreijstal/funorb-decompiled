@@ -31,7 +31,7 @@ abstract class MeshObject {
         }
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4, IntrusiveDeque param5) {
+    final static void drawBoardParticlesWithOpacity(int param0, int param1, int param2, byte param3, int param4, IntrusiveDeque param5) {
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -117,7 +117,7 @@ abstract class MeshObject {
           return;
         }
         IntrusiveDeque var2 = (IntrusiveDeque) null;
-        MeshObject.a(83, -61, 60, (byte) -114, 105, (IntrusiveDeque) null);
+        MeshObject.drawBoardParticlesWithOpacity(83, -61, 60, (byte) -114, 105, (IntrusiveDeque) null);
     }
 
     static {

@@ -75,7 +75,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         return this.field_v.position * 100 / (-this.field_s + this.field_v.payload.length);
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4, String param5, int param6, int param7, int param8) {
+    final static void layoutChatComposerHeader(int param0, int param1, int param2, byte param3, int param4, String param5, int param6, int param7, int param8) {
         int var9_int = 0;
         int var10 = 0;
         int var11 = 0;
@@ -168,7 +168,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
     NetworkArchiveRequest() {
     }
 
-    final static String a(int param0, String param1, int param2) {
+    final static String getLocalizedLoginError(int param0, String param1, int param2) {
         RuntimeException var3 = null;
         String var4 = null;
         String stackIn_3_0 = null;
@@ -190,7 +190,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           }
           if (param2 >= -75) {
             var4 = (String) null;
-            NetworkArchiveRequest.a(1, -126, -56, (byte) -48, -64, (String) null, -14, 77, -120);
+            NetworkArchiveRequest.layoutChatComposerHeader(1, -126, -56, (byte) -48, -64, (String) null, -14, 77, -120);
           }
           if (param0 == 6) {
             stackIn_9_0 = QuarterWaveTrigTable.field_c;

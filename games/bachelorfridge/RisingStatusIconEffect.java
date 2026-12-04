@@ -7,7 +7,7 @@ final class RisingStatusIconEffect extends TileEffect {
     private int field_i;
     private int field_h;
 
-    final static UiComponent a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, BitmapFont param7, int param8, int param9, int param10, int param11, int param12) {
+    final static UiComponent createStyledLobbyButton(int param0, int param1, int param2, int param3, int param4, int param5, int param6, BitmapFont param7, int param8, int param9, int param10, int param11, int param12) {
         UiComponent var13 = null;
         RuntimeException var13_ref = null;
         UiComponent stackIn_3_0 = null;
@@ -51,7 +51,7 @@ final class RisingStatusIconEffect extends TileEffect {
           return fieldTemp$0 < 64 ? false : true;
         }
         BitmapFont var3 = (BitmapFont) null;
-        RisingStatusIconEffect.a(96, -29, 54, -43, 95, 72, 56, (BitmapFont) null, -23, -63, 97, 106, -33);
+        RisingStatusIconEffect.createStyledLobbyButton(96, -29, 54, -43, 95, 72, 56, (BitmapFont) null, -23, -63, 97, 106, -33);
         int fieldTemp$1 = this.field_i + 1;
         this.field_i = this.field_i + 1;
         if (fieldTemp$1 >= 64) {

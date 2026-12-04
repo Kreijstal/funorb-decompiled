@@ -26,7 +26,7 @@ final class AccountServiceResult {
         field_i = null;
     }
 
-    final static void a(Sprite param0, BattleScreen param1, byte param2) {
+    final static void showActiveArenaBattle(Sprite param0, BattleScreen param1, byte param2) {
         int var5 = 0;
         int var4 = 0;
         boolean stackIn_6_0 = false;
@@ -51,7 +51,7 @@ final class AccountServiceResult {
           EmailValidationError.field_a = LobbySpectateAndArchiveState.field_j.field_G;
           if (param2 != -111) {
             var8 = (BattleScreen) null;
-            AccountServiceResult.a((Sprite) null, (BattleScreen) null, (byte) 68);
+            AccountServiceResult.showActiveArenaBattle((Sprite) null, (BattleScreen) null, (byte) 68);
           }
           var3_int = LobbySpectateAndArchiveState.field_j.field_h.field_b;
           stackIn_6_0 = (var3_int == LobbySpectateAndArchiveState.field_j.field_n);
@@ -77,7 +77,7 @@ final class AccountServiceResult {
                 DraggableWidgetContainer.field_F = DraggableWidgetContainer.field_F + 1;
               }
             }
-            AttackOrder.c((byte) -117);
+            AttackOrder.updateBattleTurnControlLabel((byte) -117);
           } else {
             DraggableWidgetContainer.field_F = 0;
           }
@@ -89,9 +89,9 @@ final class AccountServiceResult {
           }
           KeyboardSnapshotUpdater.calculateRightAlignedColumnBounds(stackIn_27_0, stackIn_28_1);
           if (FridgeFoodTutorialLesson.field_m) {
-            LinkWidgetRenderer.a(FridgePlayerProfile.field_d, false, (byte) 73);
+            LinkWidgetRenderer.playClientMusicAtFullVolume(FridgePlayerProfile.field_d, false, (byte) 73);
           } else {
-            LinkWidgetRenderer.a(ByteStorage.field_h, false, (byte) 73);
+            LinkWidgetRenderer.playClientMusicAtFullVolume(ByteStorage.field_h, false, (byte) 73);
           }
           UiWidget.field_g = false;
           return;

@@ -117,7 +117,7 @@ class SpecialOrder extends CreatureOrder {
           this.createEvent((BattleState) null, 56);
         }
         SpecialMoveDefinition var2 = (SpecialMoveDefinition) (WhirlpoolDigest.field_e[this.moveId]);
-        return var2.c(0) == 3 ? true : false;
+        return var2.getSpecialRangeCategory(0) == 3 ? true : false;
     }
 
     SpecialOrder(int param0, BattleCreature param1, boolean param2) {

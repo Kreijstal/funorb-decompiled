@@ -14,7 +14,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
         this.field_j = 3;
     }
 
-    private final void a(BoardChangeAnimation param0, int param1, int param2, byte param3) {
+    private final void applyDamageAtTile(BoardChangeAnimation param0, int param1, int param2, byte param3) {
         BattleScreen var8 = param0.field_o;
         if (param3 != 83) {
           field_r = -32;
@@ -40,7 +40,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
         }
     }
 
-    private final void a(byte param0, int param1, int param2, BattleState param3) {
+    private final void applyTileCreatureDamage(byte param0, int param1, int param2, BattleState param3) {
         BattleCreature var5 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
@@ -87,18 +87,18 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
 
     final void applyToBattle(boolean param0, BattleState param1) {
         try {
-          this.a((byte) -116, this.field_o, this.field_n, param1);
-          this.a((byte) -116, this.field_o, -1 + this.field_n, param1);
-          this.a((byte) -116, this.field_o, 1 + this.field_n, param1);
-          this.a((byte) -116, this.field_o - 1, this.field_n, param1);
-          this.a((byte) -116, this.field_o + 1, this.field_n, param1);
+          this.applyTileCreatureDamage((byte) -116, this.field_o, this.field_n, param1);
+          this.applyTileCreatureDamage((byte) -116, this.field_o, -1 + this.field_n, param1);
+          this.applyTileCreatureDamage((byte) -116, this.field_o, 1 + this.field_n, param1);
+          this.applyTileCreatureDamage((byte) -116, this.field_o - 1, this.field_n, param1);
+          this.applyTileCreatureDamage((byte) -116, this.field_o + 1, this.field_n, param1);
           super.applyToBattle(param0, param1);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "wp.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void a(boolean param0, LobbyGameRosterEntry param1, int param2, boolean param3) {
+    final static void updateLobbyGameOptionControls(boolean param0, LobbyGameRosterEntry param1, int param2, boolean param3) {
         LobbyOptionWidget dupTemp$0 = null;
         int var17_int = 0;
         int var24 = 0;
@@ -207,7 +207,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
             stackIn_12_0 = (ChargeAttackEvent.field_y) ? 0 : 1;
             var4_int = stackIn_12_0;
           } else {
-            if (ZombiesEvent.d(-122)) {
+            if (ZombiesEvent.isLobbyGameSetupPanelOpen(-122)) {
               stackIn_8_0 = (!param1.field_Zb) ? 1 : 0;
             } else {
               stackIn_8_0 = 0;
@@ -254,7 +254,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
               stackIn_41_0.field_t = stackIn_42_1;
             }
             if (PointerYAndBoardTileState.field_n[0][2].field_E) {
-              if (!ZombiesEvent.d(-117)) {
+              if (!ZombiesEvent.isLobbyGameSetupPanelOpen(-117)) {
                 MusicPatchPcmStream.field_m = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{SnowAnimation.field_w.field_Jb}, WelcomeTutorialLesson.field_o);
               } else {
                 MusicPatchPcmStream.field_m = BacteriumVerticalSlideAnimation.field_p;
@@ -502,7 +502,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                 for (var17_int = 0; var17_int < var7; var17_int++) {
                   EmailUpdateMessages.field_b[var17_int] = false;
                 }
-                BoardChangeAnimation.a(0, param3, -96, var9, -1, param1, -1, var7);
+                BoardChangeAnimation.searchAllowedGameOptions(0, param3, -96, var9, -1, param1, -1, var7);
                 if (2 <= BananarangSpecial.field_r &&
                   InvincibleEvent.field_q[12]) {
                   ShieldSpecial.field_q = true;
@@ -732,11 +732,11 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
             param0.addChild(27799, new IndexedBattleSoundAction(60, 128));
           }
           param0.addChild(27799, new TileEffectAnimation(new CartoonExplosionAnimation(var5, this.field_n, this.field_o)));
-          this.a(param0, this.field_o, this.field_n, (byte) 83);
-          this.a(param0, this.field_o, -1 + this.field_n, (byte) 83);
-          this.a(param0, this.field_o, this.field_n + 1, (byte) 83);
-          this.a(param0, this.field_o - 1, this.field_n, (byte) 83);
-          this.a(param0, 1 + this.field_o, this.field_n, (byte) 83);
+          this.applyDamageAtTile(param0, this.field_o, this.field_n, (byte) 83);
+          this.applyDamageAtTile(param0, this.field_o, -1 + this.field_n, (byte) 83);
+          this.applyDamageAtTile(param0, this.field_o, this.field_n + 1, (byte) 83);
+          this.applyDamageAtTile(param0, this.field_o - 1, this.field_n, (byte) 83);
+          this.applyDamageAtTile(param0, 1 + this.field_o, this.field_n, (byte) 83);
           super.applyToBattle(false, var5.field_h);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

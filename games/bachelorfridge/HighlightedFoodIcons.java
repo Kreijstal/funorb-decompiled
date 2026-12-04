@@ -95,7 +95,7 @@ final class HighlightedFoodIcons {
                   }
                 }
               }
-              if (SnowEvent.e(param0 ^ -1373)) {
+              if (SnowEvent.hasPreviousChatPanel(param0 ^ -1373)) {
                 stackIn_58_0 = ": ";
               } else {
                 stackIn_58_0 = "<img=3>: ";
@@ -116,7 +116,7 @@ final class HighlightedFoodIcons {
                 var4 = "<col=999999>" + var4 + CreatureStatusEffectEntry.field_h + "</col>";
               }
               var9 = PerlinNoiseOperator.field_r.stringWidth(var4);
-              if (!SnowEvent.e(param0 - 1377)) {
+              if (!SnowEvent.hasPreviousChatPanel(param0 - 1377)) {
                 if (HailAnimation.field_A.field_T &&
                   -HailAnimation.field_A.field_D + CreatureProfileDialog.field_p < var9) {
                   if (AlphaWidgetContainer.field_I) {

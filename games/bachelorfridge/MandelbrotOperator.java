@@ -10,7 +10,7 @@ final class MandelbrotOperator extends TextureOperator {
     private int field_k;
     static String field_n;
 
-    final static void a(int param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7, int param8, int param9) {
+    final static void blendInterpolatedRgbSpan(int param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7, int param8, int param9) {
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;

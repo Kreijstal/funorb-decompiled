@@ -6,7 +6,7 @@ final class FishRainAnimation extends EventAnimation {
     private ActorAnimation field_w;
     private FishRainEvent field_x;
 
-    private final void e(int param0) {
+    private final void applyFishRainBattleEvents(int param0) {
         Object var3;
         EventEffect var3_ref;
         int var5;
@@ -33,7 +33,7 @@ final class FishRainAnimation extends EventAnimation {
           }
           return;
         }
-        this.f(104);
+        this.refreshFishRainEffects(104);
         var6 = this.field_x.creature.resolveCreature(8, this.screen.field_h);
         if (var6.isDown(-79)) {
           return;
@@ -59,14 +59,14 @@ final class FishRainAnimation extends EventAnimation {
           return false;
         }
         if (!this.field_v) {
-          this.d(-1);
+          this.placeFishRainTileEffects(-1);
           this.field_v = true;
         }
         int var2 = 93 / ((71 - param0) / 47);
         int fieldTemp$0 = this.field_l - 1;
         this.field_l = this.field_l - 1;
         if (fieldTemp$0 < 0) {
-          this.f(-1);
+          this.refreshFishRainEffects(-1);
           return true;
         }
         return false;
@@ -83,7 +83,7 @@ final class FishRainAnimation extends EventAnimation {
         }
     }
 
-    private final void d(int param0) {
+    private final void placeFishRainTileEffects(int param0) {
         int var3;
         int var4;
         int var5;
@@ -126,13 +126,13 @@ final class FishRainAnimation extends EventAnimation {
         }
     }
 
-    private final void f(int param0) {
+    private final void refreshFishRainEffects(int param0) {
         if (param0 != -1) {
-          this.d(-112);
-          this.e(75);
+          this.placeFishRainTileEffects(-112);
+          this.applyFishRainBattleEvents(75);
           return;
         }
-        this.e(75);
+        this.applyFishRainBattleEvents(75);
     }
 
     static {

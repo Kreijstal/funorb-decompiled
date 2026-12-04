@@ -99,7 +99,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static void a(boolean param0, byte[] param1) {
+    final static void decodeMoveDefinitionCatalog(boolean param0, byte[] param1) {
         int stackIn_7_0 = 0;
         boolean stackIn_8_1 = false;
         RuntimeException stackIn_20_0 = null;
@@ -150,17 +150,17 @@ final class ProgressDialog extends ResizableModalDialog {
               if (2 != var6) {
                 if (var6 == 4) {
                   var11 = TabbedWidgetContainer.lookupCreatureFamilyId(var2_int, false);
-                  var12 = BomberTileDropAnimation.a(var2_int, (byte) 65);
+                  var12 = BomberTileDropAnimation.lookupCatalogAbilityIndex(var2_int, (byte) 65);
                   var13 = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 8, -16306);
                   var14 = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 9, -16306);
                   var15 = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 10, -16306);
-                  var16 = SmallFoodCategoryIcons.a(13, 207, var2_int);
+                  var16 = SmallFoodCategoryIcons.lookupCatalogValueByName(13, 207, var2_int);
                   var8 = CurvePoint.lookupFoodCatalogColumn16((byte) -113, var2_int);
                   ClamsEvent.registerExtendedMoveDefinition(var15, var10, var12, var16, var11, var3, -52, var14, var13, var8, var9, var4, var5);
                 } else {
                   if (var6 == 3) {
                     var11 = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 10, -16306);
-                    var12 = BomberTileDropAnimation.a(var2_int, (byte) -53);
+                    var12 = BomberTileDropAnimation.lookupCatalogAbilityIndex(var2_int, (byte) -53);
                     IncomingAnimation.registerThirdCategoryMoveDefinition(var9, var3, 12635, var7, var8, var11, var4, var5, var12);
                   }
                 }
@@ -172,13 +172,13 @@ final class ProgressDialog extends ResizableModalDialog {
               stackIn_7_0 = var2_int;
               stackIn_8_1 = !(param0);
               var12 = TabbedWidgetContainer.lookupCreatureFamilyId(stackIn_7_0, stackIn_8_1);
-              var13 = BomberTileDropAnimation.a(var2_int, (byte) 64);
+              var13 = BomberTileDropAnimation.lookupCatalogAbilityIndex(var2_int, (byte) 64);
               var14 = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 8, -16306);
               var15 = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 9, -16306);
               var16 = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 10, -16306);
               var17 = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 11, -16306);
               var18 = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 12, -16306);
-              var19 = SmallFoodCategoryIcons.a(13, 207, var2_int);
+              var19 = SmallFoodCategoryIcons.lookupCatalogValueByName(13, 207, var2_int);
               var20 = TileFlameAndSharedArtwork.lookupCatalogNameIndex(-74, var2_int);
               var21 = PasswordValidator.lookupCreatureCatalogColumn19(var2_int, (byte) 83);
               TileOperator.registerTimedMoveDefinition(var7, var4, var16, var15, var5, var19, var10, var13, var20, var21, var14, var12, var6, var8, var11, var9, var17, var3, var18, -4313);

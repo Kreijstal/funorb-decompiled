@@ -18,7 +18,7 @@ final class MoveOrder extends CreatureOrder {
         }
     }
 
-    private final int a(byte param0, BattleState param1) {
+    private final int calculateCreatureMoveDistance(byte param0, BattleState param1) {
         int stackIn_3_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_14_0 = 0;
@@ -105,7 +105,7 @@ final class MoveOrder extends CreatureOrder {
         super(2, param0, new CreatureRef(param1));
     }
 
-    final static void a(int param0, int param1, int[] param2, int[] param3, int param4) {
+    final static void sortPairedIntRange(int param0, int param1, int[] param2, int[] param3, int param4) {
         int var10 = 0;
         int stackIn_5_0 = 0;
         RuntimeException stackIn_18_0 = null;
@@ -150,8 +150,8 @@ final class MoveOrder extends CreatureOrder {
             param2[var6] = var7;
             param3[param0] = param3[var6];
             param3[var6] = var8;
-            MoveOrder.a(-1 + var6, -30111, param2, param3, param4);
-            MoveOrder.a(param0, -30111, param2, param3, 1 + var6);
+            MoveOrder.sortPairedIntRange(-1 + var6, -30111, param2, param3, param4);
+            MoveOrder.sortPairedIntRange(param0, -30111, param2, param3, 1 + var6);
           }
           if (param1 != -30111) {
             field_k = false;
@@ -228,7 +228,7 @@ final class MoveOrder extends CreatureOrder {
             this.field_i = 1 + DiveBomberAnimation.nextIntBelowBound(4, param0.field_w, -2147483648);
           }
           var13.field_s = this.field_i;
-          this.field_l = this.a((byte) -97, param0);
+          this.field_l = this.calculateCreatureMoveDistance((byte) -97, param0);
           if (this.field_l == 0) {
             stackIn_20_0 = this.createMoveEvent(25683, 0, true);
             return (CreatureEvent) ((Object) stackIn_20_0);

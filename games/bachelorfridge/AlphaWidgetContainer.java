@@ -160,7 +160,7 @@ final class AlphaWidgetContainer extends WidgetWrapper {
         }
     }
 
-    final static boolean a(byte param0, int param1) {
+    final static boolean isStandardTargetLayer(byte param0, int param1) {
         int var2;
         boolean stackIn_6_0 = false;
         var2 = 84 / ((param0 - 27) / 55);
@@ -223,7 +223,7 @@ final class AlphaWidgetContainer extends WidgetWrapper {
         field_C = null;
         field_G = null;
         if (param0 != 2) {
-          AlphaWidgetContainer.a((byte) 76, 20);
+          AlphaWidgetContainer.isStandardTargetLayer((byte) 76, 20);
         }
         field_D = null;
     }

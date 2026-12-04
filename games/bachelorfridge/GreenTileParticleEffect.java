@@ -37,7 +37,7 @@ final class GreenTileParticleEffect extends TileEffect {
           if (SuperSpeedAllEvent.field_r >= 10) {
             if (!CreatureActor.hasStartupAnimationElapsed((byte) 27)) {
               SoftwareRasterizer.clear();
-              IndentedTextBuilder.a(240, false, 320);
+              IndentedTextBuilder.drawStartupLogoAnimation(240, false, 320);
               IncomingEvent.drawRasterToCanvas(0, -83, param1, 0);
             } else {
               if (0 == DirectionalCreatureParticleBurst.field_j) {

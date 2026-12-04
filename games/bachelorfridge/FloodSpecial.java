@@ -6,7 +6,7 @@ import java.util.*;
 final class FloodSpecial extends SpecialOrder {
     static boolean field_p;
 
-    final static ArenaBoardLayout a(int param0, int param1, int param2, int param3, boolean param4) {
+    final static ArenaBoardLayout chooseRandomMatchingArenaLayout(int param0, int param1, int param2, int param3, boolean param4) {
         int var6;
         int var10;
         IntrusiveDeque var11;
@@ -19,8 +19,8 @@ final class FloodSpecial extends SpecialOrder {
         var11 = new IntrusiveDeque();
         var12 = var11;
         for (var6 = 0; var6 < BananarangEvent.field_u; var6++) {
-          if (StatusEffectInfo.field_g[var6].a(param4, param1, param2, param3, param0 ^ -2581) &&
-            StatusEffectInfo.field_g[var6].a(param0 + 0, param2)) {
+          if (StatusEffectInfo.field_g[var6].matchesArenaLayoutSelection(param4, param1, param2, param3, param0 ^ -2581) &&
+            StatusEffectInfo.field_g[var6].matchesRequiredArenaLayoutConditions(param0 + 0, param2)) {
             var11.addLast(StatusEffectInfo.field_g[var6], true);
           }
         }

@@ -23,7 +23,7 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
           field_x = null;
           return;
         }
-        TimedAreaAttackAnimation.a(117, -79, -10, false);
+        TimedAreaAttackAnimation.updateQuickChatOverlayInput(117, -79, -10, false);
         field_u = null;
         field_x = null;
     }
@@ -79,13 +79,13 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
               if (this.field_q != 63) {
                 return false;
               }
-              if (this.field_k.d((byte) -90)) {
+              if (this.field_k.isAttackAnimationComplete((byte) -90)) {
                 return false;
               }
               var4.playAnimation(-1, var6_ref.field_o);
               return false;
             }
-            if (!this.field_k.d((byte) -75)) {
+            if (!this.field_k.isAttackAnimationComplete((byte) -75)) {
               this.highlightAttackArea(-76);
             }
             if (this.field_q < 25) {
@@ -94,19 +94,19 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
             if (this.field_q != 63) {
               return false;
             }
-            if (!this.field_k.d((byte) -90)) {
+            if (!this.field_k.isAttackAnimationComplete((byte) -90)) {
               var4.playAnimation(-1, var6_ref.field_o);
               return false;
             }
             return false;
           }
           if (15 == this.field_q) {
-            if (this.field_k.d((byte) -75)) {
+            if (this.field_k.isAttackAnimationComplete((byte) -75)) {
               if (this.field_q < 25) {
                 this.restoreTargetRestingPoses(-32);
               }
               if (this.field_q == 63 &&
-                !this.field_k.d((byte) -90)) {
+                !this.field_k.isAttackAnimationComplete((byte) -90)) {
                 var4.playAnimation(-1, var6_ref.field_o);
                 return false;
               }
@@ -118,7 +118,7 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
             this.restoreTargetRestingPoses(-32);
           }
           if (this.field_q == 63 &&
-            !this.field_k.d((byte) -90)) {
+            !this.field_k.isAttackAnimationComplete((byte) -90)) {
             var4.playAnimation(-1, var6_ref.field_o);
             return false;
           }
@@ -128,7 +128,7 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
         return true;
     }
 
-    final static int a(int param0, PcmSample param1) {
+    final static int getPcmSampleDurationTicks(int param0, PcmSample param1) {
         RuntimeException var2 = null;
         int stackIn_2_0 = 0;
         int stackIn_6_0 = 0;
@@ -162,7 +162,7 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
         }
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3) {
+    final static void updateQuickChatOverlayInput(int param0, int param1, int param2, boolean param3) {
         int var4;
         int var5;
         int var4Lifetime1;

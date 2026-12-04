@@ -7,7 +7,7 @@ final class ZombiesAnimation extends EventAnimation {
     static String field_x;
     static String field_w;
 
-    private final void f(byte param0) {
+    private final void applyZombieBattleEvents(byte param0) {
         EventEffect var3_ref = null;
         CreatureActor var7 = null;
         Object var3 = null;
@@ -63,7 +63,7 @@ final class ZombiesAnimation extends EventAnimation {
         this.field_l = this.field_l - 1;
         if (fieldTemp$0 >= 0) {
           if (this.field_l == 25) {
-            this.f((byte) -109);
+            this.applyZombieBattleEvents((byte) -109);
             return false;
           }
           return false;

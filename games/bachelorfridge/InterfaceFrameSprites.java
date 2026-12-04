@@ -13,7 +13,7 @@ final class InterfaceFrameSprites {
           return;
         }
         String var7 = (String) null;
-        InterfaceFrameSprites.a(26, 32, (String) null);
+        InterfaceFrameSprites.getSocialActionValidationError(26, 32, (String) null);
         FridgeViewProgressState.drawNineSliceFrame(param4, param2, (byte) 108, param0, this.field_c, param3);
     }
 
@@ -55,7 +55,7 @@ final class InterfaceFrameSprites {
         return param0 & 255;
     }
 
-    final static String a(int param0, int param1, String param2) {
+    final static String getSocialActionValidationError(int param0, int param1, String param2) {
         String stackIn_2_0 = null;
         String stackIn_5_0 = null;
         String stackIn_8_0 = null;
@@ -74,7 +74,7 @@ final class InterfaceFrameSprites {
         CharSequence var6 = null;
         try {
           var6 = (CharSequence) ((Object) param2);
-          if (!HazmatSpecial.a(0, var6)) {
+          if (!HazmatSpecial.isValidDisplayName(0, var6)) {
             stackIn_2_0 = CreatureProfileDialog.field_f;
             return stackIn_2_0;
           }

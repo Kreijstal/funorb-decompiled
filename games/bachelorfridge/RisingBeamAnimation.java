@@ -43,7 +43,7 @@ final class RisingBeamAnimation extends TileEffect {
         RuntimeException decompiledCaughtException = null;
         try {
           var6 = (CharSequence) ((Object) param0);
-          if (!HazmatSpecial.a(0, var6)) {
+          if (!HazmatSpecial.isValidDisplayName(0, var6)) {
             stackIn_3_0 = CreatureProfileDialog.field_f;
             return stackIn_3_0;
           }

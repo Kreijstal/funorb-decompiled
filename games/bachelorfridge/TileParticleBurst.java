@@ -759,7 +759,7 @@ final class TileParticleBurst extends TileEffect {
         field_k = -103;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void pollAndDiscardAccountDialogAction(byte param0, int param1) {
         RemoveDefeatedCreatureEffect.pollAccountUiActions(param0 ^ -117);
         if (param0 == -118) {
           return;

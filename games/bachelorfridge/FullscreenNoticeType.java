@@ -19,7 +19,7 @@ final class FullscreenNoticeType {
         }
     }
 
-    final static void a(int param0) {
+    final static void initializeShuffledProgressMessageOrder(int param0) {
         int fieldTemp$0 = 0;
         int stackIn_21_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -108,7 +108,7 @@ final class FullscreenNoticeType {
               var9 = CreatureStatusVisual.decodeSavedFridgeScreen(0, BrickPatternOperator.field_m);
               var1 = var9;
               var2_ref_int__ = SnowSpecial.readFoodInventoryCounts(true, BrickPatternOperator.field_m);
-              var3_ref_rk__ = ShapeRasterState.a((byte) 124, BrickPatternOperator.field_m);
+              var3_ref_rk__ = ShapeRasterState.readFridgeFoodInventory((byte) 124, BrickPatternOperator.field_m);
               CreatureBounceAnimation.field_m.field_e = var9;
               CreatureBounceAnimation.field_m.field_f = var2_ref_int__;
               CreatureBounceAnimation.field_m.field_i = var3_ref_rk__;
@@ -127,7 +127,7 @@ final class FullscreenNoticeType {
               var6[BrickPatternOperator.field_m.readUnsignedByte(16711935)] = BrickPatternOperator.field_m.readUnsignedByte(16711935);
             }
             CreatureBounceAnimation.field_m.field_f = var2_ref_int__Lifetime1;
-            LinkWidgetRenderer.a((byte) -111, var1_int != 0);
+            LinkWidgetRenderer.closeFridgeAndResetPendingState((byte) -111, var1_int != 0);
             if (var1_int != 0) {
               LobbyChatEntry.field_f.refreshFoodStockFromSave(11);
             }

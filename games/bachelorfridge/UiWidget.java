@@ -136,7 +136,7 @@ class UiWidget extends IntrusiveNode {
             if (param3 != 6381) {
               this.draw((byte) -90, -84, 109, 31);
             }
-            IntegerValueNode.a(param3 - 6496, this.getTooltip((byte) 16));
+            IntegerValueNode.updateTooltipState(param3 - 6496, this.getTooltip((byte) 16));
             return param0;
           }
           if (FoodListSelectionState.field_c == 0) {
@@ -144,7 +144,7 @@ class UiWidget extends IntrusiveNode {
             if (param3 != 6381) {
               this.draw((byte) -90, -84, 109, 31);
             }
-            IntegerValueNode.a(param3 - 6496, this.getTooltip((byte) 16));
+            IntegerValueNode.updateTooltipState(param3 - 6496, this.getTooltip((byte) 16));
             return param0;
           }
           this.blur(31);
@@ -153,7 +153,7 @@ class UiWidget extends IntrusiveNode {
             if (param3 != 6381) {
               this.draw((byte) -90, -84, 109, 31);
             }
-            IntegerValueNode.a(param3 - 6496, this.getTooltip((byte) 16));
+            IntegerValueNode.updateTooltipState(param3 - 6496, this.getTooltip((byte) 16));
             return param0;
           }
         }
@@ -190,7 +190,7 @@ class UiWidget extends IntrusiveNode {
                   if (param3 != 6381) {
                     this.draw((byte) -90, -84, 109, 31);
                   }
-                  IntegerValueNode.a(param3 - 6496, this.getTooltip((byte) 16));
+                  IntegerValueNode.updateTooltipState(param3 - 6496, this.getTooltip((byte) 16));
                   return param0;
                 }
               }
@@ -198,7 +198,7 @@ class UiWidget extends IntrusiveNode {
               if (param3 != 6381) {
                 this.draw((byte) -90, -84, 109, 31);
               }
-              IntegerValueNode.a(param3 - 6496, this.getTooltip((byte) 16));
+              IntegerValueNode.updateTooltipState(param3 - 6496, this.getTooltip((byte) 16));
               return param0;
             }
           }
@@ -217,7 +217,7 @@ class UiWidget extends IntrusiveNode {
                 if (param3 != 6381) {
                   this.draw((byte) -90, -84, 109, 31);
                 }
-                IntegerValueNode.a(param3 - 6496, this.getTooltip((byte) 16));
+                IntegerValueNode.updateTooltipState(param3 - 6496, this.getTooltip((byte) 16));
                 return param0;
               }
             }
@@ -235,7 +235,7 @@ class UiWidget extends IntrusiveNode {
                 if (param3 != 6381) {
                   this.draw((byte) -90, -84, 109, 31);
                 }
-                IntegerValueNode.a(param3 - 6496, this.getTooltip((byte) 16));
+                IntegerValueNode.updateTooltipState(param3 - 6496, this.getTooltip((byte) 16));
                 return param0;
               }
             }
@@ -245,7 +245,7 @@ class UiWidget extends IntrusiveNode {
         if (param3 != 6381) {
           this.draw((byte) -90, -84, 109, 31);
         }
-        IntegerValueNode.a(param3 - 6496, this.getTooltip((byte) 16));
+        IntegerValueNode.updateTooltipState(param3 - 6496, this.getTooltip((byte) 16));
         return param0;
     }
 

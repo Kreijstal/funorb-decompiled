@@ -20,7 +20,7 @@ final class BoardEdgeTile extends BoardTile {
           if (ClientModeAndKeyboardState.containsNonAlphanumericCharacters(param0, (byte) 63)) {
             return false;
           }
-          if (StartFloodEffect.a(41, param0)) {
+          if (StartFloodEffect.hasUniformCharacters(41, param0)) {
             return false;
           }
           if (InsanoSauceSpecial.hasInvalidPasswordLength(15, param0)) {

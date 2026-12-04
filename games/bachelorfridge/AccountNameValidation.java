@@ -24,7 +24,7 @@ final class AccountNameValidation {
         return this.field_e;
     }
 
-    final static EventEffect a(PacketBuffer param0, int param1) {
+    final static EventEffect decodeDamageEffect(PacketBuffer param0, int param1) {
         CreatureRef var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -43,7 +43,7 @@ final class AccountNameValidation {
         try {
           if (param1 > -126) {
             var8 = (PacketBuffer) null;
-            AccountNameValidation.a((PacketBuffer) null, -83);
+            AccountNameValidation.decodeDamageEffect((PacketBuffer) null, -83);
           }
           var2 = CreatureReferenceAndRemovalState.readPackedCreatureReference(param0, (byte) 123);
           var3 = param0.readUnsignedShort((byte) 126);
@@ -91,7 +91,7 @@ final class AccountNameValidation {
     final boolean isAccountNameAvailable(int param0) {
         if (param0 != -7750) {
           PacketBuffer var3 = (PacketBuffer) null;
-          AccountNameValidation.a((PacketBuffer) null, 124);
+          AccountNameValidation.decodeDamageEffect((PacketBuffer) null, 124);
           return this.field_a;
         }
         return this.field_a;

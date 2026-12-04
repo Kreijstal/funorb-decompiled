@@ -100,7 +100,7 @@ final class OhNoEvent extends SpecialEvent {
           return;
         }
         PacketBuffer var2 = (PacketBuffer) null;
-        OhNoEvent.b((byte) 59, (PacketBuffer) null);
+        OhNoEvent.decodeClearTileFlagEffect((byte) 59, (PacketBuffer) null);
         DelegatingCanvas.field_c = null;
         FreezerAssetLoader.field_l = null;
         CurryArenaTheme.field_g = null;
@@ -140,7 +140,7 @@ final class OhNoEvent extends SpecialEvent {
         }
     }
 
-    final static EventEffect b(byte param0, PacketBuffer param1) {
+    final static EventEffect decodeClearTileFlagEffect(byte param0, PacketBuffer param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

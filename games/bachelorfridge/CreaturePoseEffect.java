@@ -9,7 +9,7 @@ final class CreaturePoseEffect extends EventEffect {
 
     public static void clearCreaturePoseSharedAssets(int param0) {
         if (param0 != -15947) {
-          CreaturePoseEffect.a(true, true, true, 49, (byte) 86);
+          CreaturePoseEffect.updateLobbyTabPanel(true, true, true, 49, (byte) 86);
         }
         field_j = null;
         field_l = null;
@@ -36,7 +36,7 @@ final class CreaturePoseEffect extends EventEffect {
         }
     }
 
-    final static void a(boolean param0, boolean param1, boolean param2, int param3, byte param4) {
+    final static void updateLobbyTabPanel(boolean param0, boolean param1, boolean param2, int param3, byte param4) {
         UiComponent stackIn_20_0 = null;
         boolean stackIn_21_1 = false;
         int stackIn_36_0 = 0;
@@ -113,7 +113,7 @@ final class CreaturePoseEffect extends EventEffect {
             VerticalScrollbar.field_yb.field_p = 0;
             var7 = VerticalScrollbar.field_yb;
             var7.field_sb = 0;
-            if (!ZombiesEvent.d(-119)) {
+            if (!ZombiesEvent.isLobbyGameSetupPanelOpen(-119)) {
               var9_ref_String = SnowAnimation.field_w.field_Jb;
               GzipDecompressor.field_a.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var9_ref_String}, HomingMissileSpecial.field_r).toUpperCase();
               VerticalScrollbar.field_yb.setBounds(40, 31407, CreatureFoodSlotEntry.field_g.field_sb, 0, -40 + CreatureFoodSlotEntry.field_g.field_p);
@@ -457,7 +457,7 @@ final class CreaturePoseEffect extends EventEffect {
           BitPacketBuffer.field_n.field_a.updateSelectedTab(18632);
           if (null != SnowAnimation.field_w) {
             if (0 != IndexedGameOptionWidget.field_wb.field_R) {
-              ChargeAttackAnimation.a(param3, SnowAnimation.field_w.getLobbyGameId((byte) -62), 1);
+              ChargeAttackAnimation.writeLeaveLobbyGameRequest(param3, SnowAnimation.field_w.getLobbyGameId((byte) -62), 1);
             }
             if (PlayerContextMenu.field_i.field_R != 0) {
               ArchiveProceduralTextureProvider.field_e = true;
@@ -468,7 +468,7 @@ final class CreaturePoseEffect extends EventEffect {
             if (0 != FloatingNotice.field_h.field_R) {
               ArchiveProceduralTextureProvider.field_e = false;
             }
-            DetonateTimedTileChange.a(false, SnowAnimation.field_w, param3, false);
+            DetonateTimedTileChange.updateLobbyGameOptionControls(false, SnowAnimation.field_w, param3, false);
           }
           var5_int = -73 / ((param4 - 27) / 42);
           return;

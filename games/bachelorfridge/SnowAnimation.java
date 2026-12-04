@@ -186,7 +186,7 @@ final class SnowAnimation extends EventAnimation {
         if (fieldTemp$0 >= 0) {
           if (this.field_l == 25) {
             this.screen.field_s.field_F = 0;
-            this.e((byte) -85);
+            this.placeSnowTileEffects((byte) -85);
             this.applySnowEffects(-1);
             return false;
           }
@@ -197,7 +197,7 @@ final class SnowAnimation extends EventAnimation {
         return true;
     }
 
-    private final void e(byte param0) {
+    private final void placeSnowTileEffects(byte param0) {
         int var10 = 0;
         int var11 = 0;
         int var4;

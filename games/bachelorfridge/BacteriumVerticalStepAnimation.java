@@ -141,7 +141,7 @@ final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
         }
     }
 
-    final static void b(int param0) {
+    final static void showAccountConnectionResult(int param0) {
         int var1;
         int var2;
         int var3;

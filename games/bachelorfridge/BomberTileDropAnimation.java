@@ -72,7 +72,7 @@ final class BomberTileDropAnimation extends TileEffect {
         field_f = null;
     }
 
-    final static int a(int param0, byte param1) {
+    final static int lookupCatalogAbilityIndex(int param0, byte param1) {
         int var3 = 70 % ((18 - param1) / 42);
         String var2 = TextInputWidget.field_E[param0][7];
         var2 = var2.trim();
@@ -101,7 +101,7 @@ final class BomberTileDropAnimation extends TileEffect {
         return false;
     }
 
-    final static int d(byte param0) {
+    final static int getDateSelectorMenuHeight(byte param0) {
         if (param0 != 89) {
           field_f = (String) null;
           return BattleScreenBase.field_b - StatusEffectInfo.field_a;

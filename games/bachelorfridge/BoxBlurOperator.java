@@ -168,7 +168,7 @@ final class BoxBlurOperator extends TextureOperator {
         return var3;
     }
 
-    final static void a(BitmapFont param0, TextLineMetrics param1, int param2, byte param3, String param4) {
+    final static void computeJustifiedCaretPositions(BitmapFont param0, TextLineMetrics param1, int param2, byte param3, String param4) {
         int var7 = 0;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;

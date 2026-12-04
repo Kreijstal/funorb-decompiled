@@ -8,7 +8,7 @@ final class CreaturePartAnimationSequence {
     static String field_c;
     private CreaturePoseInterpolator field_e;
 
-    final static boolean a(int param0) {
+    final static boolean isDefaultChatComposerActive(int param0) {
         if (!CreatureSpriteRenderer.field_q) {
           return false;
         }
@@ -100,7 +100,7 @@ final class CreaturePartAnimationSequence {
         return true;
     }
 
-    final static boolean a(boolean param0, int[] param1) {
+    final static boolean hasEnabledOption(boolean param0, int[] param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

@@ -69,7 +69,7 @@ final class StampedeSpecial extends SpecialOrder {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void configureOverlayTextColors(int param0, int param1, int param2, int param3, int param4) {
         if (param2 != 3) {
           field_r = (String) null;
         }

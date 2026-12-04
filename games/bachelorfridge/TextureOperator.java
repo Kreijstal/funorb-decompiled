@@ -15,7 +15,7 @@ abstract class TextureOperator extends IntrusiveNode {
         throw new IllegalStateException("This operation does not have a monochrome output");
     }
 
-    final static EventEffect a(boolean param0, PacketBuffer param1) {
+    final static EventEffect decodeSetMoveSlotCooldownEffect(boolean param0, PacketBuffer param1) {
         CreatureRef var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -138,7 +138,7 @@ abstract class TextureOperator extends IntrusiveNode {
         try {
           if (param0 != -71) {
             PacketBuffer var5 = (PacketBuffer) null;
-            TextureOperator.a(false, (PacketBuffer) null);
+            TextureOperator.decodeSetMoveSlotCooldownEffect(false, (PacketBuffer) null);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "k.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');

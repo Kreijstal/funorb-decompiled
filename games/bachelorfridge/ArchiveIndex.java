@@ -22,8 +22,8 @@ final class ArchiveIndex {
     static int field_k;
     private int[] field_s;
 
-    final static void a(int param0) {
-        GasCloudSpecial.c((byte) 73);
+    final static void resetFridgeTransitionState(int param0) {
+        GasCloudSpecial.closeChatComposer((byte) 73);
         if (param0 >= -127) {
           field_k = 18;
         }
@@ -86,7 +86,7 @@ final class ArchiveIndex {
               this.field_r = 0;
             }
             if (param0 != 27062) {
-              ArchiveIndex.a(12);
+              ArchiveIndex.resetFridgeTransitionState(12);
             }
             var5 = var17.readUnsignedByte(16711935);
             stackIn_13_0 = ((1 & var5) == 0) ? 0 : 1;

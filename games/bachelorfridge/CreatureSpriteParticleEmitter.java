@@ -8,7 +8,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
     private IntrusiveDeque field_j;
     private Sprite[] field_i;
 
-    final static void a(VerticalScrollPane param0, int param1, int param2, boolean param3, int param4) {
+    final static void updateLobbyPlayerList(VerticalScrollPane param0, int param1, int param2, boolean param3, int param4) {
         int var27_int = 0;
         VerticalScrollPane stackIn_40_0;
         int stackIn_40_1;
@@ -232,7 +232,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
               }
               var25_int = 0;
               if (null != SnowAnimation.field_w &&
-                ZombiesEvent.d(-118) &&
+                ZombiesEvent.isLobbyGameSetupPanelOpen(-118) &&
                 LabeledWidgetContainer.field_F != var12.field_Eb) {
                 if (var12.field_Fb.field_Z != null) {
                   var26 = var12.field_Fb.measurePreferredWidth(-1) + AxisScrollbar.field_Bb * 2;
@@ -277,7 +277,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
               }
               var19 = var19 + LeaderboardRequestAndNoticeState.field_h;
             }
-            var23 = GzipDecompressor.a(var20, var12.field_yb, -1);
+            var23 = GzipDecompressor.formatLobbyPlayerStatusMessage(var20, var12.field_yb, -1);
             var24 = var23;
             var30 = var24;
             var25 = var30;
@@ -436,7 +436,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   }
                 }
                 if (SnowEvent.field_q == param0 &&
-                  ZombiesEvent.d(param2 - 124)) {
+                  ZombiesEvent.isLobbyGameSetupPanelOpen(param2 - 124)) {
                   if (var26Lifetime1 != 0) {
                     var24Lifetime2 = var34 + "<br>" + TileTargetIndicator.field_h + (String) (var25);
                   } else {
@@ -450,7 +450,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   }
                 }
                 if (SnowEvent.field_q == param0 &&
-                  !ZombiesEvent.d(-121)) {
+                  !ZombiesEvent.isLobbyGameSetupPanelOpen(-121)) {
                   var27 = SnowAnimation.field_w.field_Jb;
                   var24Lifetime2 = (String) (var24Lifetime2) + "<br>" + FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var27}, RangeOperator.field_m);
                 }

@@ -5,7 +5,7 @@ final class OhNoAnimation extends EventAnimation {
     static AccountRequestState field_w;
     private OhNoEvent field_v;
 
-    private final void f(int param0) {
+    private final void applyOhNoImpact(int param0) {
         SpecialMoveDefinition var4 = (SpecialMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(103, this.field_v.moveId));
         var4 = var4;
         this.field_v.creature.resolveCreature(19, this.screen.field_h);
@@ -36,7 +36,7 @@ final class OhNoAnimation extends EventAnimation {
           return true;
         }
         if (this.field_l == 25) {
-          this.f(-1);
+          this.applyOhNoImpact(-1);
           return false;
         }
         return false;

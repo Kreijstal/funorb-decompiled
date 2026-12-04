@@ -88,7 +88,7 @@ final class ZombiesEvent extends SpecialEvent {
         }
     }
 
-    final static boolean d(int param0) {
+    final static boolean isLobbyGameSetupPanelOpen(int param0) {
         if (param0 < -116) {
           return SnowAnimation.field_w.field_Sb == LabeledWidgetContainer.field_F ? true : false;
         }

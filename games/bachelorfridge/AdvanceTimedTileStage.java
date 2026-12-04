@@ -19,7 +19,7 @@ final class AdvanceTimedTileStage extends BoardChange {
         field_o = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, Sprite param5, int[] param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int[] param16) {
+    final static void blitRotatedScaledSprite(int param0, int param1, int param2, int param3, int param4, Sprite param5, int[] param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int[] param16) {
         int stackIn_66_0 = 0;
         int stackIn_72_0 = 0;
         int stackIn_80_0 = 0;

@@ -10,7 +10,7 @@ final class MassPoisonAnimation extends EventAnimation {
         field_w = null;
     }
 
-    private final void e(int param0) {
+    private final void applyMassPoisonBattleEvents(int param0) {
         BattleCreature var7 = null;
         CreatureActor var8 = null;
         CreatureActor var10 = null;
@@ -62,7 +62,7 @@ final class MassPoisonAnimation extends EventAnimation {
           return false;
         }
         MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 35);
-        this.e(1);
+        this.applyMassPoisonBattleEvents(1);
         return false;
     }
 

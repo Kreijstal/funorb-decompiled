@@ -15,7 +15,7 @@ final class StartupStatusTranslations extends LobbySpectateAndArchiveState {
         field_m = null;
     }
 
-    final static void a(int param0, int param1, Sprite param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawClippedSpriteRegion(int param0, int param1, Sprite param2, int param3, int param4, int param5, int param6, int param7) {
         int var16 = 0;
         int var17 = 0;
         RuntimeException stackIn_43_0 = null;

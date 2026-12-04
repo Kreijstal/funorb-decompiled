@@ -8,7 +8,7 @@ abstract class CreatureOrder extends IntrusiveNode {
 
     abstract CreatureEvent createEvent(BattleState param0, int param1);
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4) {
+    final static void fillClippedHorizontalRasterSpan(int param0, int param1, byte param2, int param3, int param4) {
         int var5 = -51 % ((-79 - param2) / 46);
         if (param3 < SpriteTileOperator.field_q) {
           return;
@@ -31,7 +31,7 @@ abstract class CreatureOrder extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, boolean param2) {
+    final static void writeLobbyGameSelectionRequest(int param0, int param1, boolean param2) {
         BitPacketBuffer var3 = StandardContentDialog.field_fb;
         var3.writeCipheredByte(param0, (byte) 119);
         var3.writeByte(3, 0);
@@ -40,7 +40,7 @@ abstract class CreatureOrder extends IntrusiveNode {
         if (!param2) {
           return;
         }
-        CreatureOrder.a(-72, -127, false);
+        CreatureOrder.writeLobbyGameSelectionRequest(-72, -127, false);
     }
 
     public final String toString() {

@@ -243,7 +243,7 @@ final class SmallFoodCategoryIcons {
         return '_';
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int lookupCatalogValueByName(int param0, int param1, int param2) {
         String var3 = TextInputWidget.field_E[param2][param0];
         var3 = var3.trim();
         var3 = var3.toLowerCase();

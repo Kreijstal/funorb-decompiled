@@ -13,7 +13,7 @@ final class WelcomeTutorialLesson extends TutorialLesson {
         field_m = null;
         field_n = null;
         if (param0 >= -54) {
-          WelcomeTutorialLesson.e((byte) -49);
+          WelcomeTutorialLesson.updateFoodPurchaseAnimations((byte) -49);
         }
     }
 
@@ -56,7 +56,7 @@ final class WelcomeTutorialLesson extends TutorialLesson {
 
     final void drawTutorialHighlights(byte param0) {
         if (param0 <= 103) {
-          WelcomeTutorialLesson.e((byte) -22);
+          WelcomeTutorialLesson.updateFoodPurchaseAnimations((byte) -22);
         }
     }
 
@@ -83,7 +83,7 @@ final class WelcomeTutorialLesson extends TutorialLesson {
         this.field_c = new int[][]{new int[]{160, 180}, new int[]{160, 180}};
     }
 
-    final static void e(byte param0) {
+    final static void updateFoodPurchaseAnimations(byte param0) {
         FoodBasketIconWidget var1 = null;
         int var2 = BachelorFridge.field_y;
         try {
@@ -105,7 +105,7 @@ final class WelcomeTutorialLesson extends TutorialLesson {
               var1 = (FoodBasketIconWidget) (FoodBasketWidgetState.field_b.children.nextForward(0));
             }
           }
-          MoveEventAnimation.e(20434);
+          MoveEventAnimation.layoutFoodBasketIcons(20434);
           MeshObject.resetPendingFoodItemCounts(-119);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "wa.F(" + param0 + ')');

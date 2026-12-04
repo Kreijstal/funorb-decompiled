@@ -61,7 +61,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
         }
     }
 
-    final static void a(IntrusiveDeque param0, int param1, int param2, int param3) {
+    final static void drawRisingEffectParticles(IntrusiveDeque param0, int param1, int param2, int param3) {
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;

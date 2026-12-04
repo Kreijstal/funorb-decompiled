@@ -82,7 +82,7 @@ final class LobbyOptionWidget extends UiComponent {
           if (param1 >= -90) {
             LobbyOptionWidget.packRasterColorChannels(11, (byte) 124, -90, -102);
           }
-          PacketBuffer.a(0, param6, 0, (byte) -4, 0, param0, param7, 0, param2, 0, param4, SoftwareRasterizer.field_e, param5, param6.field_v, param3, param8, 0);
+          PacketBuffer.blitTransformedSpriteRegion(0, param6, 0, (byte) -4, 0, param0, param7, 0, param2, 0, param4, SoftwareRasterizer.field_e, param5, param6.field_v, param3, param8, 0);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gna.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }
@@ -167,7 +167,7 @@ final class LobbyOptionWidget extends UiComponent {
         }
     }
 
-    final static void a(boolean param0, int[] param1, String param2, int param3, boolean param4, int param5) {
+    final static void renderMessageLineToSprite(boolean param0, int[] param1, String param2, int param3, boolean param4, int param5) {
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -206,10 +206,10 @@ final class LobbyOptionWidget extends UiComponent {
               LobbyOptionWidget.refreshFridgeSurfaceSprites((byte) -62);
             }
             if (param0) {
-              PlaceCreatureEffect.a((byte) -63, var9, ArchiveLoadingStep.field_c, param1, param3, param5, MouseWheelInput.field_a);
+              PlaceCreatureEffect.blendSpriteEdgesIntoRaster((byte) -63, var9, ArchiveLoadingStep.field_c, param1, param3, param5, MouseWheelInput.field_a);
               return;
             }
-            NumericDateInputWidget.a(var9, param3, 0, MouseWheelInput.field_a, param5, param1);
+            NumericDateInputWidget.drawGradientThroughSpriteMask(var9, param3, 0, MouseWheelInput.field_a, param5, param1);
             return;
           }
           return;

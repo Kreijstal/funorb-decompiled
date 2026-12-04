@@ -55,8 +55,8 @@ final class OneAnimation extends EventAnimation {
 
     private final void resetOneAnimationPose(byte param0) {
         if (param0 == 49) {
-          this.d(6);
-          this.f((byte) 107);
+          this.applyOneMovementEvents(6);
+          this.applyOneBattleEvents((byte) 107);
           this.field_F.field_o = 0;
           this.field_F.field_k = 0;
           this.field_F.field_r = 0;
@@ -157,7 +157,7 @@ final class OneAnimation extends EventAnimation {
         return true;
     }
 
-    private final void d(int param0) {
+    private final void applyOneMovementEvents(int param0) {
         EventEffect var3;
         CreatureActor var4;
         MoveCreatureEffect var5;
@@ -189,7 +189,7 @@ final class OneAnimation extends EventAnimation {
         }
     }
 
-    private final void f(byte param0) {
+    private final void applyOneBattleEvents(byte param0) {
         EventEffect var3 = null;
         CreatureActor var4 = null;
         int var5 = BachelorFridge.field_y;

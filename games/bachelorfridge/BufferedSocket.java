@@ -37,7 +37,7 @@ final class BufferedSocket implements Runnable {
 
     final void checkWriteError(byte param0) throws IOException {
         if (param0 != 34) {
-          BufferedSocket.a(100, 22, -76, 55, -23, -24, -104);
+          BufferedSocket.fillClippedBorderedCircle(100, 22, -76, 55, -23, -24, -104);
         }
         if (this.field_g) {
           return;
@@ -244,7 +244,7 @@ final class BufferedSocket implements Runnable {
         field_h = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void fillClippedBorderedCircle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int stackIn_38_0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var7_int = 0;
@@ -290,7 +290,7 @@ final class BufferedSocket implements Runnable {
           }
           var9 = param4;
           if (param2 != 170) {
-            BufferedSocket.a(-84, 121, -44, 18, 93, 118, -63);
+            BufferedSocket.fillClippedBorderedCircle(-84, 121, -44, 18, 93, 118, -63);
           }
           var10 = -param4;
           var11 = var8;

@@ -8,7 +8,7 @@ final class BattleSoundAndDisarmState {
     static Random field_a;
     static PcmSampleStream field_b;
 
-    final static int a(int param0, byte param1, int param2) {
+    final static int lookupCatalogCategoryOrAny(int param0, byte param1, int param2) {
         String var3 = TextInputWidget.field_E[param0][param2];
         var3 = var3.trim();
         int var4 = -84 % ((-28 - param1) / 46);
@@ -24,7 +24,7 @@ final class BattleSoundAndDisarmState {
         field_c = null;
         field_b = null;
         if (param0 < 67) {
-          BattleSoundAndDisarmState.a(65, (byte) -106, 41);
+          BattleSoundAndDisarmState.lookupCatalogCategoryOrAny(65, (byte) -106, 41);
         }
     }
 

@@ -170,7 +170,7 @@ final class BrickPatternOperator extends TextureOperator {
         }
     }
 
-    final static BattleUpdate a(PacketBuffer param0, int param1) {
+    final static BattleUpdate decodeTypedAttackEvent(PacketBuffer param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         BattleUpdate stackIn_2_0 = null;
@@ -188,11 +188,11 @@ final class BrickPatternOperator extends TextureOperator {
           }
           var2_int = param0.readUnsignedShort((byte) 64);
           if (3 == ((BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(103, var2_int))).field_p) {
-            stackIn_6_0 = MonochromeFillOperator.a(param0, 4096, var2_int);
+            stackIn_6_0 = MonochromeFillOperator.decodeChargeAttackEvent(param0, 4096, var2_int);
             return (BattleUpdate) ((Object) stackIn_6_0);
           }
           if (((BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(118, var2_int))).field_p == 2) {
-            stackIn_10_0 = SuperSpeedAllSpecial.a(param0, var2_int, (byte) -116);
+            stackIn_10_0 = SuperSpeedAllSpecial.decodeTargetedAttackEvent(param0, var2_int, (byte) -116);
             return (BattleUpdate) ((Object) stackIn_10_0);
           }
           stackIn_12_0 = new AttackEvent(var2_int, param0);

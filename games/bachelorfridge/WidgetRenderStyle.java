@@ -28,7 +28,7 @@ final class WidgetRenderStyle {
         if (ToggleBoxPainter.field_j) {
           return false;
         }
-        return GzipDecompressor.a(param2, 1, param1);
+        return GzipDecompressor.handleChatComposerTextKey(param2, 1, param1);
     }
 
     final void copyStyleTo(int param0, WidgetRenderStyle param1) {
@@ -543,7 +543,7 @@ final class WidgetRenderStyle {
           }
           var5 = (LeaderboardRequestAndNoticeState) (ModalDialogHost.field_C.beginForward((byte) 90));
           while (var5 != null) {
-            FoodBasketIconWidget.a(93, var5, param0);
+            FoodBasketIconWidget.writeProgressQueryPacket(93, var5, param0);
             var5 = (LeaderboardRequestAndNoticeState) (ModalDialogHost.field_C.nextForward(0));
           }
           return;

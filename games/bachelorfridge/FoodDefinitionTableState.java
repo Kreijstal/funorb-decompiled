@@ -10,7 +10,7 @@ final class FoodDefinitionTableState extends IntrusiveNode {
     static long field_l;
     static CreatureTableEntry[] field_h;
 
-    final static void a(int param0, Sprite param1, int param2, int param3, boolean param4, Sprite param5, int param6) {
+    final static void drawRasterFrameWithMask(int param0, Sprite param1, int param2, int param3, boolean param4, Sprite param5, int param6) {
         int incrementValue$0 = 0;
         RuntimeException stackIn_41_0 = null;
         StringBuilder stackIn_41_1 = null;
@@ -85,7 +85,7 @@ final class FoodDefinitionTableState extends IntrusiveNode {
               var12 = var12 | 65280 & var10Lifetime1 * ((param3 & 65280) >> 8);
               var12 = var12 | var10Lifetime1 * (255 & param3) >> 8 & 255;
               if (0 <= param1.field_v[var7_intLifetime1]) {
-                AirstrikeEvent.a(var9Lifetime1 + param0, -1898743704, var12, var8Lifetime1 + param6, var11);
+                AirstrikeEvent.blendPixelWithinClip(var9Lifetime1 + param0, -1898743704, var12, var8Lifetime1 + param6, var11);
               }
               var7_intLifetime1++;
             }

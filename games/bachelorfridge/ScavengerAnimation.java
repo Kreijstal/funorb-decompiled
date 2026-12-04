@@ -12,7 +12,7 @@ final class ScavengerAnimation extends EventAnimation {
         this.field_l = this.field_l - 1;
         if (0 <= fieldTemp$0) {
           if (this.field_l == 25) {
-            this.e((byte) 94);
+            this.applyScavengerBattleEvents((byte) 94);
           }
           if (this.field_l != 45) {
             return false;
@@ -31,7 +31,7 @@ final class ScavengerAnimation extends EventAnimation {
         }
     }
 
-    private final void e(byte param0) {
+    private final void applyScavengerBattleEvents(byte param0) {
         EventEffect var3 = null;
         int var4 = BachelorFridge.field_y;
         BattleCreature var2 = this.field_v.creature.resolveCreature(73, this.screen.field_h);

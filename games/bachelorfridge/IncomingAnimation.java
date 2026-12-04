@@ -135,7 +135,7 @@ final class IncomingAnimation extends EventAnimation {
         }
         fieldTemp$1 = this.field_A;
         this.field_A = this.field_A + 1;
-        this.a(fieldTemp$1, true);
+        this.placeIncomingImpactEffects(fieldTemp$1, true);
         this.field_l = this.field_l + 30;
         var2 = 89 % ((param0 - 71) / 47);
         return false;
@@ -157,7 +157,7 @@ final class IncomingAnimation extends EventAnimation {
         }
     }
 
-    private final void a(int param0, boolean param1) {
+    private final void placeIncomingImpactEffects(int param0, boolean param1) {
         int var8 = 0;
         int var9 = 0;
         int stackIn_21_0 = 0;
@@ -207,7 +207,7 @@ final class IncomingAnimation extends EventAnimation {
                   var13 = new CartoonExplosionAnimation(this.screen, var10, var11);
                 }
                 ((TileEffect) (var13)).attachTileEffect(0);
-                this.a(var10, var11, var6, 0);
+                this.applyMatchingBattleEventAnimations(var10, var11, var6, 0);
               }
             }
           }

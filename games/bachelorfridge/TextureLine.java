@@ -20,7 +20,7 @@ final class TextureLine extends TextureShape {
         }
     }
 
-    final static int a(int param0, int param1, byte param2, int param3) {
+    final static int clampVerticalPanelPosition(int param0, int param1, byte param2, int param3) {
         if (!(param1 + (param3 + param0) > SoftwareRasterizer.field_c)) {
           return param3 + param1;
         }
@@ -48,7 +48,7 @@ final class TextureLine extends TextureShape {
           field_g = null;
           return;
         }
-        TextureLine.a(56, 107, (byte) -3, 87);
+        TextureLine.clampVerticalPanelPosition(56, 107, (byte) -3, 87);
         field_g = null;
     }
 

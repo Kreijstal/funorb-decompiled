@@ -254,7 +254,7 @@ final class HslAdjustOperator extends TextureOperator {
         }
     }
 
-    final static void b(int param0, int param1) {
+    final static void writeNumberedGameServiceRequest(int param0, int param1) {
         BitPacketBuffer var2 = StandardContentDialog.field_fb;
         var2.writeCipheredByte(param1, (byte) 109);
         var2.writeByte(1, 0);
@@ -280,7 +280,7 @@ final class HslAdjustOperator extends TextureOperator {
         int[] var31;
         var12 = BachelorFridge.field_y;
         if (param0) {
-          HslAdjustOperator.b(86, -47);
+          HslAdjustOperator.writeNumberedGameServiceRequest(86, -47);
         }
         var20 = this.field_h.getColorRow(param1, -858);
         var15 = var20;

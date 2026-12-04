@@ -47,7 +47,7 @@ final class CreatureReferenceAndRemovalState {
         field_b = null;
     }
 
-    final static void a(byte param0) {
+    final static void updateBattleReadyLabel(byte param0) {
         int var2 = BachelorFridge.field_y;
         if ((ActiveBattleScreenState.field_c.field_h.field_h & 1 << ActiveBattleScreenState.field_c.field_n) != 0) {
           ArenaBoardLayout.field_k[10] = ClampOperator.field_k;

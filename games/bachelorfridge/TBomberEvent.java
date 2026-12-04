@@ -80,7 +80,7 @@ final class TBomberEvent extends SpecialEvent {
             var2 = 0;
             if (CloseButtonSpriteState.field_l == null &&
               BattleSoundAndArtworkState.field_e) {
-              StartFloodEffect.a(var2, param1 ^ 3, param0);
+              StartFloodEffect.openMenuOverlayPage(var2, param1 ^ 3, param0);
             }
             if (param1 == 2) {
               return;
@@ -105,7 +105,7 @@ final class TBomberEvent extends SpecialEvent {
         }
         if (CloseButtonSpriteState.field_l == null &&
           BattleSoundAndArtworkState.field_e) {
-          StartFloodEffect.a(var2, param1 ^ 3, param0);
+          StartFloodEffect.openMenuOverlayPage(var2, param1 ^ 3, param0);
         }
         if (param1 == 2) {
           return;

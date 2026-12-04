@@ -98,7 +98,7 @@ abstract class MatchResultCreatureEntry extends IntrusiveNode {
         String var6_ref_String = null;
         int var6 = 0;
         int var7 = 0;
-        SocialContactListRow var3 = SplitSpecial.b(0, param0, param1);
+        SocialContactListRow var3 = SplitSpecial.updateAndPickLobbyContact(0, param0, param1);
         int var4 = 6 / ((-4 - param2) / 36);
         PlayerContextMenu var5Lifetime1;
         if (var3 != null) {
@@ -111,7 +111,7 @@ abstract class MatchResultCreatureEntry extends IntrusiveNode {
           var7 = QuickChatCategoryDefinition.field_r;
           var5Lifetime1.field_a.layoutActionMenu(0, false, var6, 0, var7);
         }
-        FridgeControlsTutorialLesson.a(param1, param0, -115);
+        FridgeControlsTutorialLesson.updateIgnoreListPanel(param1, param0, -115);
     }
 
     public static void releaseStatics(byte param0) {

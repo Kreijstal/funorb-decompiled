@@ -143,7 +143,7 @@ final class StampedeAnimation extends EventAnimation {
             MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 56);
           }
           var5 = var3 / this.field_D + 1;
-          this.a(var5, 41);
+          this.queueStampedePathTiles(var5, 41);
         }
         this.field_B.field_r = var3 * this.field_y / this.field_D;
         this.field_B.field_o = var3 * this.field_E / this.field_D;
@@ -161,7 +161,7 @@ final class StampedeAnimation extends EventAnimation {
             this.field_v.addLast(new CreatureBounceAnimation(var4), true);
           }
         }
-        this.a(param2, param1, this.field_B, 0);
+        this.applyMatchingBattleEventAnimations(param2, param1, this.field_B, 0);
     }
 
     public static void releaseStatics(int param0) {
@@ -171,7 +171,7 @@ final class StampedeAnimation extends EventAnimation {
         }
     }
 
-    private final void a(int param0, int param1) {
+    private final void queueStampedePathTiles(int param0, int param1) {
         int var3;
         int var4;
         int var5;
@@ -236,7 +236,7 @@ final class StampedeAnimation extends EventAnimation {
           } else {
             this.field_E = -65536;
           }
-          this.field_x = this.field_z.b(this.screen.field_h, -1);
+          this.field_x = this.field_z.getStampedeDistanceToBoardEdge(this.screen.field_h, -1);
           this.field_l = this.field_l + this.field_x * this.field_D;
           this.field_v = new IntrusiveDeque();
           return;

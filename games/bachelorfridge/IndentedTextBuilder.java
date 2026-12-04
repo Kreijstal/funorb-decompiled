@@ -57,7 +57,7 @@ final class IndentedTextBuilder {
         return this.field_c.toString();
     }
 
-    final static void a(int param0, boolean param1, int param2) {
+    final static void drawStartupLogoAnimation(int param0, boolean param1, int param2) {
         int var3;
         int var4;
         int var5;

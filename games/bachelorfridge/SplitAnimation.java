@@ -102,11 +102,11 @@ final class SplitAnimation extends EventAnimation {
             return stackIn_6_0;
           }
           if (var2_int == 1) {
-            stackIn_10_0 = BrickPatternOperator.a(param0, 104);
+            stackIn_10_0 = BrickPatternOperator.decodeTypedAttackEvent(param0, 104);
             return stackIn_10_0;
           }
           if (var2_int == 4) {
-            stackIn_14_0 = TargetedAttackAnimation.a(param0, (byte) 119);
+            stackIn_14_0 = TargetedAttackAnimation.decodeSpecialBattleEvent(param0, (byte) 119);
             return stackIn_14_0;
           }
           if (param1 != -50) {

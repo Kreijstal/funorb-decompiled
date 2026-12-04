@@ -513,7 +513,7 @@ final class FridgeScreen {
                   this.field_j == null)) {
                   RasterBuffer.playBattleSound(0, 7758);
                   this.field_m.addLast(new FridgeCreature(new CreatureProfile(CreaturePartTransform.field_a[this.field_i[var3][var4].field_f.field_e]), var3, var4, this.field_i), true);
-                  MartyrAnimation.a(3909, var3, this.field_i[var3][var4].field_f.field_e, (FridgeCreature) (this.field_m.beginBackward(6)), var4);
+                  MartyrAnimation.writeFridgeCreaturePlacementRequest(3909, var3, this.field_i[var3][var4].field_f.field_e, (FridgeCreature) (this.field_m.beginBackward(6)), var4);
                   Crc32Table.handleCurrentTutorialEvent(9, (byte) 99);
                   this.field_q.addLast(new FridgeStainPlacement(this.field_i[var3][var4].field_f.field_p, this.field_i[var3][var4].field_f.field_j, DiveBomberAnimation.nextIntBelowBound(6, BattleSoundAndDisarmState.field_a, -2147483648)), true);
                   this.field_i[var3][var4].field_f.field_a = false;
@@ -562,7 +562,7 @@ final class FridgeScreen {
           boolean decompiledFrameRemainder0 = true;
           if (!this.field_m.isEmpty(12917) && (!AttackUpAllAnimation.isAccountBackActionPending(-29919) ||
             AccountRequestState.field_a)) {
-            WhiteNoiseOperator.d(123);
+            WhiteNoiseOperator.leaveFridgeAndSave(123);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -586,7 +586,7 @@ final class FridgeScreen {
           Crc32Table.handleCurrentTutorialEvent(30, (byte) -35);
           FoodBasketInterface.initializeFoodBasketInterface(true, (byte) 99, 0);
           IndexedBattleSoundAction.createFoodListViewport(37);
-          StatusEffectInfo.a(true);
+          StatusEffectInfo.refreshActiveClientScreen(true);
           OrbitingCreatureHighlight.field_h = false;
           FramedMessageDialog.switchClientScreenMode(true, 12, true);
         }
@@ -860,9 +860,9 @@ final class FridgeScreen {
           }
           if (this.field_i[var5][var6].field_f == null ||
             !this.field_i[var5][var6].field_f.field_a) {
-            SlowAllEvent.a(false, param3, var5, var6);
+            SlowAllEvent.writeFridgeFoodPlacementRequest(false, param3, var5, var6);
           }
-          return this.field_i[var5][var6].a(false, var7);
+          return this.field_i[var5][var6].placeFoodOnFridgeTile(false, var7);
         }
         return false;
     }

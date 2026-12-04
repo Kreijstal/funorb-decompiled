@@ -12,7 +12,7 @@ final class StatusEffectInfo {
     String name;
     String description;
 
-    final static void a(boolean param0) {
+    final static void refreshActiveClientScreen(boolean param0) {
         RuntimeException decompiledCaughtException = null;
         int[] var1 = null;
         RuntimeException var1_ref = null;
@@ -77,7 +77,7 @@ final class StatusEffectInfo {
           }
           if (LabeledWidgetContainer.field_D) {
             FirstBattleTutorialLesson.clearOpenClientDialogs((byte) -109);
-            FlirtEvent.e(46);
+            FlirtEvent.clearLobbyState(46);
             DualLinkNode.clearSocialLists(106);
             LabeledWidgetContainer.field_D = false;
           }
@@ -120,7 +120,7 @@ final class StatusEffectInfo {
 
     final static ResourceArchive createClientResourceArchive(int param0, boolean param1, int param2, boolean param3, int param4) {
         if (param2 != 0) {
-          StatusEffectInfo.a(false);
+          StatusEffectInfo.refreshActiveClientScreen(false);
         }
         return CachedResourceArchiveFactory.createCachedResourceArchive(param3, 2097152, false, param0, param1, param4);
     }

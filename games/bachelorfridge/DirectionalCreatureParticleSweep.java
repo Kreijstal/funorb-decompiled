@@ -91,14 +91,14 @@ final class DirectionalCreatureParticleSweep extends CreatureOverlayEffect {
     }
 
     final void drawCreatureOverlay(int param0, int param1, int param2) {
-        ChangeCreatureStatOrHealthEffect.a(this.field_n, param2, param0, param1 ^ -28638);
+        ChangeCreatureStatOrHealthEffect.drawRisingEffectParticles(this.field_n, param2, param0, param1 ^ -28638);
         if (param1 != 25415) {
           BitmapFont var5 = (BitmapFont) null;
-          DirectionalCreatureParticleSweep.a((String[]) null, 124, (String) null, (BitmapFont) null, 98);
+          DirectionalCreatureParticleSweep.wrapOverlayText((String[]) null, 124, (String) null, (BitmapFont) null, 98);
         }
     }
 
-    final static int a(String[] args, int param1, String param2, BitmapFont param3, int param4) {
+    final static int wrapOverlayText(String[] args, int param1, String param2, BitmapFont param3, int param4) {
         int var10 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -221,7 +221,7 @@ final class DirectionalCreatureParticleSweep extends CreatureOverlayEffect {
             this.field_n.addLast(var6, true);
           }
         }
-        ChatDisplayGroupCounts.a(this.field_g, this.field_f, this.field_n, this.field_j, -72, this.field_i);
+        ChatDisplayGroupCounts.updateParticleList(this.field_g, this.field_f, this.field_n, this.field_j, -72, this.field_i);
         if (param0 >= 0) {
           return false;
         }

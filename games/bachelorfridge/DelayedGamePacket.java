@@ -50,7 +50,7 @@ final class DelayedGamePacket extends IntrusiveNode {
         }
     }
 
-    final static void c(byte param0) {
+    final static void pollAccountStateRefresh(byte param0) {
         RuntimeException decompiledCaughtException = null;
         int[] var1 = null;
         RuntimeException var1_ref = null;
@@ -106,10 +106,10 @@ final class DelayedGamePacket extends IntrusiveNode {
             DelayedGamePacket.copySpriteWithTransparentMask((Sprite) null, (byte) 34);
           }
           if (GameSocketState.field_a) {
-            SlowAllSpecial.b(115);
+            SlowAllSpecial.refreshDialogAndFridgeState(115);
             TBomberAnimation.registerMultiplayerClientScreens(-122);
             if (OhNoEvent.field_s == 8 &&
-              !CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
+              !CreaturePartAnimationSequence.hasEnabledOption(false, TextureLine.field_i)) {
               FramedMessageDialog.switchClientScreenMode(true, 0, false);
               return;
             }

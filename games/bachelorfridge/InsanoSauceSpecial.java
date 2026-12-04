@@ -209,7 +209,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
           var4 = new InsanoSauceEvent(this.moveId, new CreatureRef(var18));
           var4.field_s = this.field_n;
           var4.field_r = this.field_k;
-          var22 = var4.a(0, -77, param0, var18);
+          var22 = var4.createInsanoSauceAreaPattern(0, -77, param0, var18);
           var6 = 17;
           var7 = 17;
           var8 = -1 + var6 >> 1;

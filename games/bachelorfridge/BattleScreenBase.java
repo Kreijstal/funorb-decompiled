@@ -97,7 +97,7 @@ class BattleScreenBase {
     final void leaveBattleView(int param0, boolean param1) {
         int var4 = BachelorFridge.field_y;
         if (0 == FridgeViewProgressState.field_c) {
-          if (CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
+          if (CreaturePartAnimationSequence.hasEnabledOption(false, TextureLine.field_i)) {
             FramedMessageDialog.switchClientScreenMode(true, 8, param1);
             if (param0 != 8) {
               this.field_a = true;

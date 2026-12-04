@@ -108,7 +108,7 @@ final class TileDamageParticleCloud extends TileEffect {
           return "";
         }
         if (param0 >= -24) {
-          TileDamageParticleCloud.a(false);
+          TileDamageParticleCloud.initializeFridgeCheckoutPanel(false);
           return CreatureViewerTutorialLesson.field_l;
         }
         return CreatureViewerTutorialLesson.field_l;
@@ -162,7 +162,7 @@ final class TileDamageParticleCloud extends TileEffect {
         return this.field_h.isEmpty(12917);
     }
 
-    final static void a(boolean param0) {
+    final static void initializeFridgeCheckoutPanel(boolean param0) {
         UiComponent var3 = FridgeRouteNode.createStyledWidget(5222712, 9883516, 5222712, (byte) -121, TileCaptureFlash.field_g, 9883516, 16777215, 9883516);
         UiComponent var4 = var3;
         var4.field_Y = 1;

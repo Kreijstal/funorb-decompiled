@@ -11,7 +11,7 @@ final class GzipDecompressor {
     static Sprite field_b;
     static int field_f;
 
-    final static boolean a(int param0, int param1, int param2) {
+    final static boolean handleChatComposerTextKey(int param0, int param1, int param2) {
         StringBuilder discarded$0 = null;
         int var3;
         String var4_ref_String;
@@ -360,7 +360,7 @@ final class GzipDecompressor {
     private GzipDecompressor(int param0, int param1, int param2) {
     }
 
-    final static String a(String param0, int param1, int param2) {
+    final static String formatLobbyPlayerStatusMessage(String param0, int param1, int param2) {
         String stackIn_3_0 = null;
         String stackIn_7_0 = null;
         String stackIn_10_0 = null;

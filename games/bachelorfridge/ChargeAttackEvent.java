@@ -84,7 +84,7 @@ final class ChargeAttackEvent extends AttackEvent {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2, String param3, int param4, boolean param5) {
+    final static void renderCenteredMessageArtwork(boolean param0, int param1, int param2, String param3, int param4, boolean param5) {
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -122,10 +122,10 @@ final class ChargeAttackEvent extends AttackEvent {
             SoftwareRasterizer.setTarget(var12, var7, var8);
             HomingMissileEvent.restoreSavedRasterClipBounds((byte) 69);
             if (param5) {
-              FoodDefinitionTableState.a(param4, MouseWheelInput.field_a, var9, param1, true, ArchiveLoadingStep.field_c, param2);
+              FoodDefinitionTableState.drawRasterFrameWithMask(param4, MouseWheelInput.field_a, var9, param1, true, ArchiveLoadingStep.field_c, param2);
               return;
             }
-            EmbossOperator.a(param1, (byte) 11, var9, param4, param2, MouseWheelInput.field_a);
+            EmbossOperator.drawSpriteIntensityMask(param1, (byte) 11, var9, param4, param2, MouseWheelInput.field_a);
             return;
           }
           return;
@@ -185,7 +185,7 @@ final class ChargeAttackEvent extends AttackEvent {
         }
     }
 
-    final static void a(ResourceArchive param0, int param1) {
+    final static void loadArenaLayoutManifest(ResourceArchive param0, int param1) {
         ArenaBoardLayout incrementValue$0 = null;
         int incrementValue$1 = 0;
         ArenaBoardLayout stackIn_9_0 = null;
@@ -209,7 +209,7 @@ final class ChargeAttackEvent extends AttackEvent {
           var2_int = param0.getGroupId("", false);
           if (param1 != 15) {
             var10 = (String) null;
-            ChargeAttackEvent.a(false, -81, -123, (String) null, 28, false);
+            ChargeAttackEvent.renderCenteredMessageArtwork(false, -81, -123, (String) null, 28, false);
           }
           var3 = new FridgeLevelManifest(param0.getFileByName((byte) 123, "", "manifest"));
           BananarangEvent.field_u = var3.field_c;
@@ -258,7 +258,7 @@ final class ChargeAttackEvent extends AttackEvent {
         try {
           if (param0 >= -12) {
             var4 = (String) null;
-            ChargeAttackEvent.a(false, -33, 20, (String) null, -110, true);
+            ChargeAttackEvent.renderCenteredMessageArtwork(false, -33, 20, (String) null, -110, true);
           }
           super.writeEventData((byte) -95, param1);
           if (this.field_n) {

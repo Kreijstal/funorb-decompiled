@@ -121,7 +121,7 @@ final class GasCloudAnimation extends EventAnimation {
         var4 = new PrintWriter((Writer) ((Object) var15));
         param1.printStackTrace(var4);
         if (param0 <= 92) {
-          GasCloudAnimation.a(false, true, 92, -95, -6, -4, -5);
+          GasCloudAnimation.updateLobbyRosterPanel(false, true, 92, -95, -6, -4, -5);
         }
         var4.close();
         var5 = var15.toString();
@@ -179,7 +179,7 @@ final class GasCloudAnimation extends EventAnimation {
         }
     }
 
-    final static void a(boolean param0, boolean param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void updateLobbyRosterPanel(boolean param0, boolean param1, int param2, int param3, int param4, int param5, int param6) {
         int var19_int = 0;
         int var23_int = 0;
         UiComponent dupTemp$0 = null;
@@ -639,7 +639,7 @@ final class GasCloudAnimation extends EventAnimation {
                 var32 = var32 + LeaderboardRequestAndNoticeState.field_h;
               }
             }
-            var34 = NetworkArchiveRequest.a(var13.field_ec, var33, -83);
+            var34 = NetworkArchiveRequest.getLocalizedLoginError(var13.field_ec, var33, -83);
             if (var34 != null) {
               var35_intLifetime1 = var13.field_ac.field_jb.lineCount(var34, -AxisScrollbar.field_Bb + (var13.field_sb - AxisScrollbar.field_Bb));
               var13.field_ac.field_Z = var34;
@@ -712,12 +712,12 @@ final class GasCloudAnimation extends EventAnimation {
             if (0 != var13.field_R &&
               !var13.isUnlinkedLobbyGame(73)) {
               if (var13.field_Ub.field_R == 0) {
-                CreatureEvent.a(var33, param0, -3, var13);
+                CreatureEvent.openLobbyGameContextMenu(var33, param0, -3, var13);
               } else {
                 if (var13.field_Zb && (!var13.field_Fb ||
                   !var13.field_zb &&
                   !var13.field_Wb)) {
-                  CreatureOrder.a(param5, var13.getLobbyGameId((byte) -91), false);
+                  CreatureOrder.writeLobbyGameSelectionRequest(param5, var13.getLobbyGameId((byte) -91), false);
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -764,7 +764,7 @@ final class GasCloudAnimation extends EventAnimation {
         }
     }
 
-    final static void a(int param0, IndexedSprite[] param1, ResourceArchive param2, ResourceArchive param3, int[] param4) {
+    final static void loadLobbyInterfaceArtwork(int param0, IndexedSprite[] param1, ResourceArchive param2, ResourceArchive param3, int[] param4) {
         Sprite[] dupTemp$0 = null;
         Sprite[] dupTemp$1 = null;
         Sprite[] dupTemp$2 = null;
@@ -958,7 +958,7 @@ final class GasCloudAnimation extends EventAnimation {
           LobbyEntryStyleAndIconState.field_a = new UiComponent(0L, TextureShape.field_b);
           if (param0 != 30869) {
             var19 = (int[]) null;
-            GasCloudAnimation.a(93, (IndexedSprite[]) null, (ResourceArchive) null, (ResourceArchive) null, (int[]) null);
+            GasCloudAnimation.loadLobbyInterfaceArtwork(93, (IndexedSprite[]) null, (ResourceArchive) null, (ResourceArchive) null, (int[]) null);
           }
           CreaturePartTransform.field_f = new UiComponent(0L, SleepingStatusVisual.field_k);
           TileDamageParticleCloud.field_i = new UiComponent(0L, SleepingStatusVisual.field_k);

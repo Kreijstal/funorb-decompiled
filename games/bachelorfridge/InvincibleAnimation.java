@@ -19,14 +19,14 @@ final class InvincibleAnimation extends EventAnimation {
             return false;
           }
           MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 31);
-          this.d(15084);
+          this.applyInvincibilityEvents(15084);
           return false;
         }
         this.checkInvincibleAnimationGuard((byte) -61);
         return true;
     }
 
-    private final void d(int param0) {
+    private final void applyInvincibilityEvents(int param0) {
         Object var3;
         DamageEffect var3_ref;
         int var5;

@@ -143,12 +143,12 @@ final class SectorCacheStore {
         field_b = null;
         if (param0 != 255) {
           PacketBuffer var2 = (PacketBuffer) null;
-          SectorCacheStore.a(-123, (PacketBuffer) null);
+          SectorCacheStore.decodeConsumeCreatureRemainsEffect(-123, (PacketBuffer) null);
         }
         field_d = null;
     }
 
-    final static EventEffect a(int param0, PacketBuffer param1) {
+    final static EventEffect decodeConsumeCreatureRemainsEffect(int param0, PacketBuffer param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         ConsumeCreatureRemainsEffect stackIn_1_0 = null;

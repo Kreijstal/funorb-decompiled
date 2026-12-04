@@ -77,7 +77,7 @@ final class HazmatSpecial extends SpecialOrder {
         }
     }
 
-    final static boolean a(int param0, CharSequence param1) {
+    final static boolean isValidDisplayName(int param0, CharSequence param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -87,7 +87,7 @@ final class HazmatSpecial extends SpecialOrder {
         RuntimeException decompiledCaughtException = null;
         var3 = BachelorFridge.field_y;
         try {
-          if (!DamageTileEffect.a(true, (byte) -85, param1)) {
+          if (!DamageTileEffect.hasValidDisplayNameStructure(true, (byte) -85, param1)) {
             return false;
           }
           for (var2_int = param0; var2_int < param1.length(); var2_int++) {

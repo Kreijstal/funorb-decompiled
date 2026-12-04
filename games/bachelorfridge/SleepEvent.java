@@ -94,7 +94,7 @@ final class SleepEvent extends SpecialEvent {
         }
     }
 
-    final int[][] a(int param0, byte param1, BattleCreature param2, BattleState param3) {
+    final int[][] getEmptySleepAreaPattern(int param0, byte param1, BattleCreature param2, BattleState param3) {
         RuntimeException var5 = null;
         PacketBuffer var6 = null;
         int[][] stackIn_3_0 = null;

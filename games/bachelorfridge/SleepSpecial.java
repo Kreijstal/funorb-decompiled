@@ -25,7 +25,7 @@ final class SleepSpecial extends SpecialOrder {
           var11 = this.creature.resolveCreature(68, param0);
           var4 = new SleepEvent(this.moveId, new CreatureRef(var11));
           var4.field_q = this.field_i;
-          var4.a(this.field_i, (byte) 106, var11, param0);
+          var4.getEmptySleepAreaPattern(this.field_i, (byte) 106, var11, param0);
           var5 = var11.tileX;
           if (param1 != 3) {
             stackIn_3_0 = (CreatureEvent) null;

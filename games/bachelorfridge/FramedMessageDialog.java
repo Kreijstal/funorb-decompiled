@@ -42,7 +42,7 @@ class FramedMessageDialog {
         }
     }
 
-    final static void a(int param0) {
+    final static void initializeCatalogCategoryIndex(int param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;

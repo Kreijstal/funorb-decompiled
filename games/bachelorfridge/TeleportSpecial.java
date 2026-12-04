@@ -26,7 +26,7 @@ final class TeleportSpecial extends SpecialOrder {
         field_p = null;
     }
 
-    final static void a(int param0, Sprite[] param1) {
+    final static void padAndOutlineSpriteFrames(int param0, Sprite[] param1) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException stackIn_7_0 = null;
@@ -37,7 +37,7 @@ final class TeleportSpecial extends SpecialOrder {
         var3 = BachelorFridge.field_y;
         try {
           for (var2_int = param0; var2_int < param1.length; var2_int++) {
-            TextInputWidget.a((byte) 54, param1[var2_int]);
+            TextInputWidget.padSpriteAndAddOutline((byte) 54, param1[var2_int]);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

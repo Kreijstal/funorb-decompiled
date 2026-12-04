@@ -63,7 +63,7 @@ final class MonochromeFillOperator extends TextureOperator {
         return var4Lifetime1;
     }
 
-    final static ChargeAttackEvent a(PacketBuffer param0, int param1, int param2) {
+    final static ChargeAttackEvent decodeChargeAttackEvent(PacketBuffer param0, int param1, int param2) {
         RuntimeException var3 = null;
         PacketBuffer var4 = null;
         ChargeAttackEvent stackIn_3_0 = null;
@@ -74,7 +74,7 @@ final class MonochromeFillOperator extends TextureOperator {
         try {
           if (param1 != 4096) {
             var4 = (PacketBuffer) null;
-            MonochromeFillOperator.a((PacketBuffer) null, -110, 53);
+            MonochromeFillOperator.decodeChargeAttackEvent((PacketBuffer) null, -110, 53);
           }
           stackIn_3_0 = new ChargeAttackEvent(param2, param0);
           return stackIn_3_0;

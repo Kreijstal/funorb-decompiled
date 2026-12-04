@@ -6,7 +6,7 @@ final class FoodBasketWidgetState {
     static String field_c;
     static UiComponent field_b;
 
-    final static void a(int[] param0, int param1, Sprite param2, int param3, int param4, int param5, int param6, int param7, int[] param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
+    final static void drawAffineTransformedSprite(int[] param0, int param1, Sprite param2, int param3, int param4, int param5, int param6, int param7, int[] param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, int param16) {
         int stackIn_67_0 = 0;
         int stackIn_73_0 = 0;
         int stackIn_80_0 = 0;

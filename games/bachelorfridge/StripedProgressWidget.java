@@ -40,7 +40,7 @@ final class StripedProgressWidget extends UiWidget {
           DirectionalCreatureParticleTrail.pushAndIntersectRasterClip(-this.field_N.field_q + var5_int, (byte) -99, param0, param1 + this.field_N.field_q, this.height + param0);
           var6 = param1 - this.field_C;
           if (param2 != 2) {
-            StripedProgressWidget.d(12, 87, 19);
+            StripedProgressWidget.selectProgressTier(12, 87, 19);
           }
           while (var6 < var5_int) {
             param3.draw(var6, param0);
@@ -88,7 +88,7 @@ final class StripedProgressWidget extends UiWidget {
         this.field_y = param2;
         this.refreshTextures(param0 ^ 1705304811);
         if (param0 != 1705304705) {
-          StripedProgressWidget.d(49, -4, 45);
+          StripedProgressWidget.selectProgressTier(49, -4, 45);
         }
     }
 
@@ -115,7 +115,7 @@ final class StripedProgressWidget extends UiWidget {
             }
           }
           if (param3 != 20) {
-            StripedProgressWidget.d(13, 12, 21);
+            StripedProgressWidget.selectProgressTier(13, 12, 21);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -175,7 +175,7 @@ final class StripedProgressWidget extends UiWidget {
         ScoringTileFlash.pushSpriteRasterTarget(0, var14);
         int var5 = this.height >> 1;
         if (param2 > -13) {
-          StripedProgressWidget.d(117, -107, -102);
+          StripedProgressWidget.selectProgressTier(117, -107, -102);
         }
         for (var6 = 0; var6 < this.height; var6++) {
           var7 = (var6 >> 1) * (-1 + this.field_J * 2) % (2 * this.field_J);
@@ -205,7 +205,7 @@ final class StripedProgressWidget extends UiWidget {
         this.field_D = new Sprite[]{this.createStripeTexture(this.field_y, this.field_O, -47), this.createStripeTexture(this.field_L, this.field_G, -126)};
         this.field_N = this.createCapMask(5);
         if (param0 <= 92) {
-          StripedProgressWidget.d(84, 78, 72);
+          StripedProgressWidget.selectProgressTier(84, 78, 72);
         }
         this.field_z = this.field_N.copyFlippedHorizontal();
         this.field_H = new Sprite(this.height >> 1, this.height);
@@ -235,7 +235,7 @@ final class StripedProgressWidget extends UiWidget {
         this.setBounds(param0, param3, (byte) 59, param2, param1);
     }
 
-    final static int d(int param0, int param1, int param2) {
+    final static int selectProgressTier(int param0, int param1, int param2) {
         if (param1 != -257) {
           field_A = (Sprite[]) null;
         }

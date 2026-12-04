@@ -55,7 +55,7 @@ class DualLinkNode extends IntrusiveNode {
         return false;
     }
 
-    final static EventEffect a(PacketBuffer param0, int param1) {
+    final static EventEffect decodeRemoveDefeatedCreatureEffect(PacketBuffer param0, int param1) {
         CreatureRef var2 = null;
         RuntimeException var2_ref = null;
         RemoveDefeatedCreatureEffect stackIn_3_0 = null;

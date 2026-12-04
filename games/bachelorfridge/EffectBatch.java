@@ -130,7 +130,7 @@ final class EffectBatch extends BattleUpdate {
             }
             var3 = param0.readUnsignedByte(16711935);
             if (var3 == 1) {
-              this.field_m.addLast(TextureShape.a(-44, param0), true);
+              this.field_m.addLast(TextureShape.decodeChangeHealthAndStatusEffect(-44, param0), true);
               continue;
             }
             if (var3 == 2) {
@@ -138,7 +138,7 @@ final class EffectBatch extends BattleUpdate {
               continue;
             }
             if (var3 == 3) {
-              this.field_m.addLast(BananarangSpecial.b(16866, param0), true);
+              this.field_m.addLast(BananarangSpecial.decodeClearCreatureStatusEffect(16866, param0), true);
               continue;
             }
             if (var3 == 4) {
@@ -146,11 +146,11 @@ final class EffectBatch extends BattleUpdate {
               continue;
             }
             if (5 == var3) {
-              this.field_m.addLast(TextureOperator.a(false, param0), true);
+              this.field_m.addLast(TextureOperator.decodeSetMoveSlotCooldownEffect(false, param0), true);
               continue;
             }
             if (var3 == 6) {
-              this.field_m.addLast(DualLinkNode.a(param0, -4479), true);
+              this.field_m.addLast(DualLinkNode.decodeRemoveDefeatedCreatureEffect(param0, -4479), true);
               continue;
             }
             if (var3 != 7) {

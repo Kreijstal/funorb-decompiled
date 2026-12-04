@@ -36,7 +36,7 @@ abstract class ByteStorage {
         field_f = null;
     }
 
-    final static int a(String param0, PacketBuffer param1, int param2) {
+    final static int writeCompressedChatText(String param0, PacketBuffer param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         byte[] var4 = null;

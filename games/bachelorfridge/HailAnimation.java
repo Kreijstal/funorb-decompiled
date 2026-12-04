@@ -34,7 +34,7 @@ final class HailAnimation extends EventAnimation {
     }
 
     private final void finishHailAnimation(boolean param0) {
-        this.f((byte) -125);
+        this.applyHailBattleEvents((byte) -125);
         if (!param0) {
           field_A = (UiComponent) null;
         }
@@ -125,7 +125,7 @@ final class HailAnimation extends EventAnimation {
         }
     }
 
-    private final void f(byte param0) {
+    private final void applyHailBattleEvents(byte param0) {
         CreatureActor var4 = null;
         int var5 = BachelorFridge.field_y;
         BattleCreature var2 = this.field_z.creature.resolveCreature(param0 + 178, this.screen.field_h);

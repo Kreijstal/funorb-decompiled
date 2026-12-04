@@ -49,7 +49,7 @@ final class CreaturePoseAnimation extends AnimationNode {
             FoodDefinitionTableState.field_i.field_g >= 0) {
             var2 = MembershipBenefitsPriceSpriteState.field_a[FoodDefinitionTableState.field_i.field_g];
             if (2 == var2) {
-              SuperSpeedAllSpecial.b(param0 - 16);
+              SuperSpeedAllSpecial.clearGuestLoginPromptFlag(param0 - 16);
             }
           }
           if (param0 != 2) {

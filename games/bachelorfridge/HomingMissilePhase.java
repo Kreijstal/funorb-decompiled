@@ -19,7 +19,7 @@ final class HomingMissilePhase {
         field_b = null;
     }
 
-    final static void a(boolean param0, int param1, boolean param2, byte param3) {
+    final static void drawClientModeOverlays(boolean param0, int param1, boolean param2, byte param3) {
         int var5 = BachelorFridge.field_y;
         if (param1 == -1) {
           BoardChange.refreshLobbyAndBattleOverlays(param0, true);

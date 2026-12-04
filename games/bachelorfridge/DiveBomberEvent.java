@@ -92,7 +92,7 @@ final class DiveBomberEvent extends SpecialEvent {
         return var2Lifetime1;
     }
 
-    final static boolean c(int param0, int param1) {
+    final static boolean isTerrainTraversable(int param0, int param1) {
         if (param1 == 22) {
           return false;
         }
@@ -124,7 +124,7 @@ final class DiveBomberEvent extends SpecialEvent {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 5) {
-            DiveBomberEvent.c(17, -17);
+            DiveBomberEvent.isTerrainTraversable(17, -17);
           }
           stackIn_3_0 = new DiveBomberAnimation(param1, this);
           return (AnimationNode) ((Object) stackIn_3_0);

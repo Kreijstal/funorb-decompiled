@@ -75,7 +75,7 @@ final class CreatureFeedingTutorialLesson extends TutorialLesson {
             }
             this.recordTutorialStep(param1 ^ 72);
             this.hideTutorialTip((byte) 112);
-            if (PasswordEmailWarningState.a(true) &&
+            if (PasswordEmailWarningState.isTutorialAdvanceUnblocked(true) &&
               this.isLessonComplete((byte) 95)) {
               ShieldSpecial.advanceFridgeTutorialLesson(param1 + 23548);
             }

@@ -81,11 +81,11 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
           this.showTutorialTip(param1 ^ 39);
         }
         if (param1 != 73) {
-          FridgeControlsTutorialLesson.a(false, 111, 23);
+          FridgeControlsTutorialLesson.updateIgnoreListPanel(false, 111, 23);
         }
     }
 
-    final static void a(boolean param0, int param1, int param2) {
+    final static void updateIgnoreListPanel(boolean param0, int param1, int param2) {
         VerticalScrollPane stackIn_3_0;
         int stackIn_3_1;
         int stackIn_3_2;
@@ -285,7 +285,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
         var7 = BachelorFridge.field_y;
         try {
           if (param1 <= 45) {
-            FridgeControlsTutorialLesson.a(false, -57, -18);
+            FridgeControlsTutorialLesson.updateIgnoreListPanel(false, -57, -18);
           }
           param0.readUnsignedByte(16711935);
           var2_int = param0.readUnsignedByte(16711935);

@@ -25,7 +25,7 @@ final class SleepAnimation extends EventAnimation {
         return stackIn_8_0;
     }
 
-    private final void d(int param0) {
+    private final void applySleepEventAnimations(int param0) {
         CreatureActor var4 = null;
         int var5 = BachelorFridge.field_y;
         BattleCreature var2 = this.field_x.creature.resolveCreature(74, this.screen.field_h);
@@ -68,7 +68,7 @@ final class SleepAnimation extends EventAnimation {
         if (fieldTemp$0 >= 0) {
           if (this.field_l == 25) {
             MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 52);
-            this.d(-10649);
+            this.applySleepEventAnimations(-10649);
           }
           return false;
         }
