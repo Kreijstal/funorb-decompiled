@@ -57,7 +57,7 @@ abstract class SpriteState extends DualLinkNode {
         if (ChatPacketAndOverlaySupport.hasActiveChatOverlay((byte) 117)) {
           param1 = false;
         }
-        InteractiveWidget.a(69, param1);
+        InteractiveWidget.drawLobbyPanelOverlays(69, param1);
         EditableTextField.drawQuickChatMenuOverlay(param0);
     }
 

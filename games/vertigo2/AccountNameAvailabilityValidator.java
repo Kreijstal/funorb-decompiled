@@ -63,7 +63,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, byte param1, int param2) {
+    final static void sendJoinRoomRequest(int param0, byte param1, int param2) {
         BitPacketBuffer var3 = LobbyRoom.field_Wb;
         var3.writeCipheredByte(param0, param1 ^ 75);
         if (param1 == 60) {

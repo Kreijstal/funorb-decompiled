@@ -265,7 +265,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_I = false;
         if (this.field_ib) {
-          ToggleOptionWidget.k(-14284);
+          ToggleOptionWidget.showLoginForAccountCreation(-14284);
         } else {
           if (this.field_jb) {
             VertexNormalAccumulator.reopenLoginWithSavedIdentifier(3);

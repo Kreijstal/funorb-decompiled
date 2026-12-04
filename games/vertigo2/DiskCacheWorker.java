@@ -52,7 +52,7 @@ final class DiskCacheWorker implements Runnable {
     public static void clearFullscreenDialogAndText(boolean param0) {
         if (param0) {
           Archive var2 = (Archive) null;
-          DiskCacheWorker.a((PcmStreamMixer) null, 44, 108, (Archive) null);
+          DiskCacheWorker.initializeStartupLogoResources((PcmStreamMixer) null, 44, 108, (Archive) null);
         }
         field_n = null;
         field_m = null;
@@ -126,7 +126,7 @@ final class DiskCacheWorker implements Runnable {
           }
           if (param0 > -8) {
             Archive var4 = (Archive) null;
-            DiskCacheWorker.a((PcmStreamMixer) null, 6, 3, (Archive) null);
+            DiskCacheWorker.initializeStartupLogoResources((PcmStreamMixer) null, 6, 3, (Archive) null);
           }
           try {
             this.field_h.join();
@@ -148,7 +148,7 @@ final class DiskCacheWorker implements Runnable {
           return;
         }
         if (null == AudioAndDisplayState.field_e) {
-          AudioAndDisplayState.field_e = BumpLightingTextureFilter.a(4, true);
+          AudioAndDisplayState.field_e = BumpLightingTextureFilter.queueCampaignProgressRequest(4, true);
         }
         if (null == LobbyPlayerRow.field_Xb) {
           LobbyPlayerRow.field_Xb = BrickPatternTextureFilter.queueIntegerArrayRequest(106, 5, 0, 1);
@@ -176,7 +176,7 @@ final class DiskCacheWorker implements Runnable {
         if (ResizableModalDialog.field_V &&
           DisplayNameSuggestionSupport.field_h) {
           GameHelpAndAccountText.resetClientLoginWidgets(468713154);
-          QuickChatPhraseArchive.a(param0 ^ 41);
+          QuickChatPhraseArchive.initializeLobbyActionShortcuts(param0 ^ 41);
           if (SpriteSheetDecoder.field_b == 9 &&
             TextureDrawingPrimitive.field_e == 0) {
             SpriteSheetDecoder.field_b = 5;
@@ -185,7 +185,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static void a(PcmStreamMixer param0, int param1, int param2, Archive param3) {
+    final static void initializeStartupLogoResources(PcmStreamMixer param0, int param1, int param2, Archive param3) {
         try {
           LobbyRosterAndAchievementLabels.field_e = param2 * IterableNodeHashTable.getTargetFrameRate(true) / 1000;
           BlastDebrisModel.preloadLogoVorbisAudio(param3, 56);
@@ -202,7 +202,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4) {
+    final static void setLobbyThemeLayoutMetrics(int param0, int param1, int param2, int param3, byte param4) {
         if (param4 < 26) {
           Archive var6 = (Archive) null;
           DiskCacheWorker.loadLobbyInterfaceSprites((IndexedSprite[]) null, (int[]) null, (Archive) null, (Archive) null, false);

@@ -29,7 +29,7 @@ abstract class ArchiveNetworkClient {
 
     abstract void attachSocket(Object param0, boolean param1, int param2);
 
-    final static void a(int param0, int param1, int param2, double param3, double param4) {
+    final static void configureDirectionalPacketDelays(int param0, int param1, int param2, double param3, double param4) {
         IntrusiveDeque discarded$20 = null;
         IntrusiveDeque discarded$19 = null;
         IntrusiveDeque discarded$18 = null;

@@ -106,13 +106,13 @@ final class LabeledWidgetContainer extends WidgetWrapper {
         }
         try {
           SoftwareRasterizer.clearRaster();
-          SpriteWidthsAndLobbySetup.a(true, false);
+          SpriteWidthsAndLobbySetup.resetLoginPanelInputBounds(true, false);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "mg.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void a(boolean param0, int param1, boolean param2, LobbyRoom param3) {
+    final static void updateLobbyGameOptionControls(boolean param0, int param1, boolean param2, LobbyRoom param3) {
         IconLabelWidget dupTemp$0 = null;
         int var17_int = 0;
         int var24 = 0;
@@ -697,7 +697,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
         field_N = null;
         if (param0 != 2) {
           LobbyRoom var2 = (LobbyRoom) null;
-          LabeledWidgetContainer.a(true, 49, false, (LobbyRoom) null);
+          LabeledWidgetContainer.updateLobbyGameOptionControls(true, 49, false, (LobbyRoom) null);
         }
         field_T = null;
     }

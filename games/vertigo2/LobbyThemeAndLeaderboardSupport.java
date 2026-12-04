@@ -8,14 +8,14 @@ final class LobbyThemeAndLeaderboardSupport {
     static SoftwareModelMesh field_a;
     static int field_c;
 
-    final static boolean a(byte param0, int param1) {
+    final static boolean isGameOptionEnabled(byte param0, int param1) {
         if (-1 == param1) {
           return true;
         }
         if (param0 <= -68) {
           return (ServerReplyDispatcher.field_c & 1 << param1) != 0 ? true : false;
         }
-        LobbyThemeAndLeaderboardSupport.a((byte) 50, 2);
+        LobbyThemeAndLeaderboardSupport.isGameOptionEnabled((byte) 50, 2);
         return (ServerReplyDispatcher.field_c & 1 << param1) != 0 ? true : false;
     }
 
@@ -35,11 +35,11 @@ final class LobbyThemeAndLeaderboardSupport {
         RuntimeException var20 = null;
         try {
           if (param10 != 24) {
-            LobbyThemeAndLeaderboardSupport.a((byte) 31, -11);
+            LobbyThemeAndLeaderboardSupport.isGameOptionEnabled((byte) 31, -11);
           }
           OutgoingPlayerInputQueue.field_f = param0;
           ReflectionCheckRequest.field_s = param15;
-          DiskCacheWorker.a(param17, param3, param4, param18, (byte) 89);
+          DiskCacheWorker.setLobbyThemeLayoutMetrics(param17, param3, param4, param18, (byte) 89);
           MonochromeImageRowCache.checkLobbyThemeInitializationGuard(param12, (byte) -122, param19, param9);
           QuickChatAndAccountResources.configureMenuFrameLayout((byte) 107, param6, param2, param1, param7, param8);
           DateInputWidget.configureMenuAnchor(param11, param16, (byte) 122);
@@ -119,7 +119,7 @@ final class LobbyThemeAndLeaderboardSupport {
         return (LeaderboardRequest) null;
     }
 
-    final static void a(int param0) {
+    final static void dismissQuickChatMenu(int param0) {
         if (BufferedSocket.field_a) {
           LinearRemapTextureFilter.closeQuickChatMenu(0);
           if (param0 != 9110) {

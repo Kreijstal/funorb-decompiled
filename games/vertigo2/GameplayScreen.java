@@ -84,7 +84,7 @@ final class GameplayScreen {
         }
     }
 
-    final void b(int param0, int param1) {
+    final void sendTimeAttackCompletion(int param0, int param1) {
         try {
           LobbyRoom.field_Wb.writeCipheredByte(64, 122);
           LobbyRoom.field_Wb.writeByte(22, 119);
@@ -100,7 +100,7 @@ final class GameplayScreen {
         }
     }
 
-    final void b(int param0) {
+    final void sendRematchRequest(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
@@ -119,7 +119,7 @@ final class GameplayScreen {
         }
     }
 
-    final void b(boolean param0) {
+    final void sendResignRequest(boolean param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
@@ -152,7 +152,7 @@ final class GameplayScreen {
         }
     }
 
-    final void a(boolean param0, boolean param1) {
+    final void updateGameplayInputAndSimulation(boolean param0, boolean param1) {
         LevelRenderer stackIn_469_0 = null;
         LevelSimulation stackIn_469_1 = null;
         int stackIn_469_2 = 0;
@@ -719,7 +719,7 @@ final class GameplayScreen {
             }
             if (this.field_D.hasReachedLevelLimit(-3317)) {
               if (this.field_D.field_j != 3) {
-                LobbyAndRasterUtilities.field_d.a(2, false);
+                LobbyAndRasterUtilities.field_d.leaveGameAndSelectResultsScreen(2, false);
                 SpriteSheetDecoder.field_d = false;
                 AnimatedMenuBackdrop.field_c = true;
                 if (var12 != 0) {
@@ -849,7 +849,7 @@ final class GameplayScreen {
               }
             }
             if (this.field_D.field_r.getSimulationPhase(9979) == 1) {
-              LobbyAndChatMessages.a(true);
+              LobbyAndChatMessages.drawNamedGameOverlayStrips(true);
             }
           }
           if (param0 <= 45) {
@@ -863,7 +863,7 @@ final class GameplayScreen {
         }
     }
 
-    final void a(int param0) {
+    final void sendDrawOfferAction(int param0) {
         int var2_int = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
@@ -926,7 +926,7 @@ final class GameplayScreen {
         }
     }
 
-    final void a(int param0, boolean param1) {
+    final void leaveGameAndSelectResultsScreen(int param0, boolean param1) {
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
@@ -1115,7 +1115,7 @@ final class GameplayScreen {
         }
     }
 
-    final void a(byte param0) {
+    final void handleGameplayKeyEvent(byte param0) {
         PlayerState dupTemp$0 = null;
         boolean stackIn_214_0 = false;
         int stackIn_235_0 = 0;
@@ -1409,10 +1409,10 @@ final class GameplayScreen {
                     break;
                   }
                   if (var8 != 0) {
-                    ColorImageRowEntry.a(false);
+                    ColorImageRowEntry.buildRendererBrightnessPalettes(false);
                   }
                 } else {
-                  ColorImageRowEntry.a(false);
+                  ColorImageRowEntry.buildRendererBrightnessPalettes(false);
                 }
               }
             }
@@ -1579,12 +1579,12 @@ final class GameplayScreen {
                       }
                     }
                     if (decompiledFrameRemainder3) {
-                      MouseSnapshotSupport.a((byte) -68);
+                      MouseSnapshotSupport.toggleDebugAnimationOverride((byte) -68);
                       if (var8 == 0) {
                         return;
                       }
                     }
-                    ContextMenuWidget.a((byte) -40);
+                    ContextMenuWidget.resetDebugAnimationOverride((byte) -40);
                     if (var8 == 0) {
                       return;
                     }
@@ -1594,7 +1594,7 @@ final class GameplayScreen {
                     return;
                   }
                 }
-                ArchiveNetworkClient.a(param0 ^ -116, 0, 0, MouseWheelInput.field_e, PlayerState.field_S);
+                ArchiveNetworkClient.configureDirectionalPacketDelays(param0 ^ -116, 0, 0, MouseWheelInput.field_e, PlayerState.field_S);
                 if (var8 == 0) {
                   return;
                 }
@@ -1623,7 +1623,7 @@ final class GameplayScreen {
         try {
           this.field_D.applySimulationSnapshot(param0, (byte) 102);
           if (param1 < 99) {
-            this.b(-118, -59);
+            this.sendTimeAttackCompletion(-118, -59);
           }
           this.field_g = false;
           return;

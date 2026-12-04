@@ -355,12 +355,12 @@ final class AnimatedMenuBackdrop {
             }
             if (0 != OutgoingPlayerInputQueue.field_g.field_tb) {
               if (!EmailLocalPartValidation.field_q) {
-                AccountRegistrationPanel.b(-128, param3);
+                AccountRegistrationPanel.sendRatedMatchSearchOptions(-128, param3);
               } else {
                 GameOverlayResources.sendCancelRatedMatchSearch(param3, true);
               }
             }
-            LabeledWidgetContainer.a(false, param3, true, MultiplayerRejectionOverlayState.field_d);
+            LabeledWidgetContainer.updateLobbyGameOptionControls(false, param3, true, MultiplayerRejectionOverlayState.field_d);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

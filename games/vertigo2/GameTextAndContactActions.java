@@ -101,7 +101,7 @@ final class GameTextAndContactActions {
         field_b = null;
     }
 
-    final static String a(String param0, byte param1, String param2, int param3) {
+    final static String removePlayerFromIgnoreList(String param0, byte param1, String param2, int param3) {
         RuntimeException var4 = null;
         BitPacketBuffer var5 = null;
         int var6 = 0;

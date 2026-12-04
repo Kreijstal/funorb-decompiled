@@ -423,7 +423,7 @@ final class GameMenuScreen {
         }
         var5 = stackIn_3_0;
         if (param0 != ~(4096 & var5) ||
-          LobbyThemeAndLeaderboardSupport.a((byte) -85, 0)) {
+          LobbyThemeAndLeaderboardSupport.isGameOptionEnabled((byte) -85, 0)) {
           var3 -= 20;
         }
         var6 = 0;
@@ -436,7 +436,7 @@ final class GameMenuScreen {
                 break regionExit1;
               }
               if (var7 == 12 &&
-                !LobbyThemeAndLeaderboardSupport.a((byte) -104, 0)) {
+                !LobbyThemeAndLeaderboardSupport.isGameOptionEnabled((byte) -104, 0)) {
                 break regionExit1;
               }
               var8_ref_er = IntrusiveDequeCursor.field_b;
@@ -1056,7 +1056,7 @@ final class GameMenuScreen {
           return 107;
         }
         if (0 != (4096 & var7) ||
-          LobbyThemeAndLeaderboardSupport.a((byte) -69, 0)) {
+          LobbyThemeAndLeaderboardSupport.isGameOptionEnabled((byte) -69, 0)) {
           var5 -= 20;
         }
         var8 = 0;
@@ -1064,7 +1064,7 @@ final class GameMenuScreen {
           if (0 != (var7 & 1 << var9) ||
             !param0 &&
             (var9 != 12 ||
-            LobbyThemeAndLeaderboardSupport.a((byte) -71, 0))) {
+            LobbyThemeAndLeaderboardSupport.isGameOptionEnabled((byte) -71, 0))) {
             if (param1 >= var5 &&
               param1 <= 32 + var5 &&
               var6 <= param3 &&
@@ -1524,7 +1524,7 @@ final class GameMenuScreen {
                       if (var8 != 9) {
                         if (var8 == 10) {
                           if (!(!this.field_a.isActivationRequested(84))) {
-                            LobbyAndRasterUtilities.field_d.a(-101);
+                            LobbyAndRasterUtilities.field_d.sendDrawOfferAction(-101);
                             var8 = param2 ? 1 : 0;
                             MaskBlendTextureFilter.requestGameMenuTransition((byte) 94, var8 != 0, LevelRenderer.field_n, -1);
                           }
@@ -1543,14 +1543,14 @@ final class GameMenuScreen {
                                 var13 = stackIn_201_0;
                                 var8_ref_tr = var13;
                                 if (var13.field_D.field_j == 0) {
-                                  var13.a(2, param2);
+                                  var13.leaveGameAndSelectResultsScreen(2, param2);
                                   AnimatedMenuBackdrop.field_c = true;
                                   SpriteSheetDecoder.field_d = false;
                                   break regionExit1;
                                 }
                                 if (var13.field_D.field_j == 3) {
                                   SpriteWidthsAndLobbySetup.field_a = false;
-                                  var13.a(2, param2);
+                                  var13.leaveGameAndSelectResultsScreen(2, param2);
                                   SpriteSheetDecoder.field_d = false;
                                   AnimatedMenuBackdrop.field_c = true;
                                   var9Lifetime1 = param2 ? 1 : 0;
@@ -1669,26 +1669,26 @@ final class GameMenuScreen {
                                 MaskBlendTextureFilter.requestGameMenuTransition((byte) 92, var8 != 0, LevelRenderer.field_n, -5);
                               }
                               if (!(!PacketBuffer.field_q)) {
-                                LobbyPlayerRow.a(11, (byte) -47, 0);
+                                LobbyPlayerRow.sendSpectateGameRequest(11, (byte) -47, 0);
                               }
                             }
                             break regionExit1;
                           }
                           if (this.field_a.isActivationRequested(84)) {
-                            LobbyAndRasterUtilities.field_d.b(-27588);
+                            LobbyAndRasterUtilities.field_d.sendRematchRequest(-27588);
                             var8 = param2 ? 1 : 0;
                             MaskBlendTextureFilter.requestGameMenuTransition((byte) -57, var8 != 0, LevelRenderer.field_n, -1);
                           }
                         } else {
                           if (this.field_a.isActivationRequested(84)) {
-                            LobbyAndRasterUtilities.field_d.b(true);
+                            LobbyAndRasterUtilities.field_d.sendResignRequest(true);
                             var8 = param2 ? 1 : 0;
                             MaskBlendTextureFilter.requestGameMenuTransition((byte) -84, var8 != 0, LevelRenderer.field_n, -1);
                           }
                         }
                       } else {
                         if (this.field_a.isActivationRequested(84)) {
-                          LobbyAndRasterUtilities.field_d.a(2, param2);
+                          LobbyAndRasterUtilities.field_d.leaveGameAndSelectResultsScreen(2, param2);
                           AnimatedMenuBackdrop.field_c = true;
                           SpriteSheetDecoder.field_d = false;
                         }

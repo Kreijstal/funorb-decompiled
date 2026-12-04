@@ -281,7 +281,7 @@ final class FixedPointTrigAndRasterSupport {
             VertexNormalAccumulator.rasterizeClippedBorderedEllipse(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
             return;
           }
-          StartupProgressAndChatButton.a(param3, param0, param5, (byte) -45, param6, param7, param2, param1);
+          StartupProgressAndChatButton.fillInBoundsBorderedEllipse(param3, param0, param5, (byte) -45, param6, param7, param2, param1);
           return;
         }
         if (param0 - param7 < CanvasInputAndMusicPatchSupport.field_e) {
@@ -300,7 +300,7 @@ final class FixedPointTrigAndRasterSupport {
           VertexNormalAccumulator.rasterizeClippedBorderedEllipse(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
           return;
         }
-        StartupProgressAndChatButton.a(param3, param0, param5, (byte) -45, param6, param7, param2, param1);
+        StartupProgressAndChatButton.fillInBoundsBorderedEllipse(param3, param0, param5, (byte) -45, param6, param7, param2, param1);
     }
 
     static {

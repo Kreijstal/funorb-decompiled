@@ -24,7 +24,7 @@ final class LobbyPlayerRow extends UiPanel {
     int field_Rb;
     long field_Pb;
 
-    final boolean isLobbyActionUnavailable(int param0) {
+    final boolean isUnlinkedLobbyPlayer(int param0) {
         if (param0 != 15) {
           this.field_Nb = (UiPanel) null;
         }
@@ -219,7 +219,7 @@ final class LobbyPlayerRow extends UiPanel {
         CharSequence var5 = null;
         try {
           if (param0 != 1) {
-            LobbyPlayerRow.a(6, (byte) -63, 124);
+            LobbyPlayerRow.sendSpectateGameRequest(6, (byte) -63, 124);
           }
           this.field_Wb = param1;
           this.field_bc = param2;
@@ -230,7 +230,7 @@ final class LobbyPlayerRow extends UiPanel {
         }
     }
 
-    final static void a(int param0, byte param1, int param2) {
+    final static void sendSpectateGameRequest(int param0, byte param1, int param2) {
         BitPacketBuffer var3 = LobbyRoom.field_Wb;
         var3.writeCipheredByte(param0, param1 ^ -89);
         if (param1 != -47) {

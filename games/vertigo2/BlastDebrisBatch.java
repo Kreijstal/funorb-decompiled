@@ -28,7 +28,7 @@ final class BlastDebrisBatch {
         String var5_ref_String = null;
         int var5 = 0;
         int var6 = 0;
-        SocialListPlayerRow var3 = ContactListInput.a(false, param1, param2);
+        SocialListPlayerRow var3 = ContactListInput.updateFriendListRows(false, param1, param2);
         PlayerContextMenu var4Lifetime1;
         if (var3 != null) {
           ContactNamePrompt.field_Lb.addPlayerRoomActions(0, false);
@@ -43,7 +43,7 @@ final class BlastDebrisBatch {
         if (param0 != 24285) {
           field_i = (String) null;
         }
-        BirthDateChatEnableForm.a(param1, -127, param2);
+        BirthDateChatEnableForm.updateIgnoreListRows(param1, -127, param2);
     }
 
     final void addDebrisModel(int param0, int param1, int param2, int param3, int param4) {

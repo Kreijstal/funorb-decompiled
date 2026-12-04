@@ -109,7 +109,7 @@ final class ByteArrayPoolSupport {
               var1.field_Ub = var1.field_Ub - 1;
               if (var1.field_Ub == 0) {
                 var1.field_Hb = 0;
-                if (var1.isLobbyActionUnavailable(15)) {
+                if (var1.isUnlinkedLobbyPlayer(15)) {
                   var1.unlink(param0 + 61);
                 }
               }
@@ -125,7 +125,7 @@ final class ByteArrayPoolSupport {
               var1_ref.field_ic = var1_ref.field_ic - 1;
               if (0 == var1_ref.field_ic) {
                 var1_ref.field_Lb = 0;
-                if (var1_ref.k(param0 ^ -4082)) {
+                if (var1_ref.isUnlinkedLobbyRoom(param0 ^ -4082)) {
                   var1_ref.unlink(2);
                 }
               }
@@ -141,7 +141,7 @@ final class ByteArrayPoolSupport {
             var1Lifetime1.field_Ub = var1Lifetime1.field_Ub - 1;
             if (0 == var1Lifetime1.field_Ub) {
               var1Lifetime1.field_Hb = 0;
-              if (var1Lifetime1.isLobbyActionUnavailable(param0 ^ -54)) {
+              if (var1Lifetime1.isUnlinkedLobbyPlayer(param0 ^ -54)) {
                 var1Lifetime1.unlink(2);
               }
             }

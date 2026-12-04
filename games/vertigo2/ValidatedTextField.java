@@ -92,7 +92,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         return param0;
     }
 
-    final static String a(String param0, int param1, int param2) {
+    final static String addPlayerToIgnoreList(String param0, int param1, int param2) {
         RuntimeException var3 = null;
         int var4 = 0;
         BitPacketBuffer var5 = null;

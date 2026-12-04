@@ -30,7 +30,7 @@ final class GrayscaleAverageTextureFilter extends TextureOperator {
           var7 = -param1;
           RasterSpanAndClientResources.fillRasterSpan(-126, -param1 + param4, HighscoreSummaryRow.field_e[param0], param1 + param4, param3);
           if (param2 != -78) {
-            GrayscaleAverageTextureFilter.h(-101);
+            GrayscaleAverageTextureFilter.shouldUpdateFocusedLobbyInput(-101);
           }
           var8 = -1;
           while (var6 > var5_int) {
@@ -63,7 +63,7 @@ final class GrayscaleAverageTextureFilter extends TextureOperator {
     }
 
     final static void configurePacketDelaySimulation(int param0, int param1, int param2) {
-        ArchiveNetworkClient.a(-1, param2, param2, (double)param1, (double)param1);
+        ArchiveNetworkClient.configureDirectionalPacketDelays(-1, param2, param2, (double)param1, (double)param1);
         if (param0 <= 80) {
           GrayscaleAverageTextureFilter.configurePacketDelaySimulation(-49, -25, 24);
         }
@@ -140,7 +140,7 @@ final class GrayscaleAverageTextureFilter extends TextureOperator {
         }
     }
 
-    final static boolean h(int param0) {
+    final static boolean shouldUpdateFocusedLobbyInput(int param0) {
         int var1 = 23 % ((-79 - param0) / 37);
         if (!RichTextLayout.isFullscreenOrDisplayFlagSet(-24)) {
           return false;

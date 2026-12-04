@@ -920,7 +920,7 @@ final class LevelSimulation {
                           if (this.field_w != 2) {
                             return true;
                           }
-                          if (LobbyThemeAndLeaderboardSupport.a((byte) -90, 0)) {
+                          if (LobbyThemeAndLeaderboardSupport.isGameOptionEnabled((byte) -90, 0)) {
                             this.placeSkullOnPaintedTile(true, (byte) 79);
                           }
                         }
@@ -936,7 +936,7 @@ final class LevelSimulation {
                       this.field_n > 10 &&
                       TextureDrawingPrimitive.getKeyboardIdleTicks((byte) 29) < 10) {
                       if (this.field_w == 0) {
-                        LobbyAndRasterUtilities.field_d.a(2, false);
+                        LobbyAndRasterUtilities.field_d.leaveGameAndSelectResultsScreen(2, false);
                         SpriteSheetDecoder.field_d = false;
                         AnimatedMenuBackdrop.field_c = true;
                       } else {
@@ -946,7 +946,7 @@ final class LevelSimulation {
                           }
                         } else {
                           if (PacketBuffer.field_q) {
-                            LobbyPlayerRow.a(11, (byte) -47, 0);
+                            LobbyPlayerRow.sendSpectateGameRequest(11, (byte) -47, 0);
                           }
                         }
                       }
@@ -1005,7 +1005,7 @@ final class LevelSimulation {
               param3[0] = 0;
               this.field_e = 1;
               if (param0 &&
-                LobbyThemeAndLeaderboardSupport.a((byte) -105, 0) &&
+                LobbyThemeAndLeaderboardSupport.isGameOptionEnabled((byte) -105, 0) &&
                 this.field_w == 2) {
                 if (null != this.field_r) {
                   this.field_r.clear(0);
@@ -1055,12 +1055,12 @@ final class LevelSimulation {
           if (!this.field_C &&
             param4) {
             if (var8 == 0) {
-              ColorImageRowEntry.b(6, 1);
+              ColorImageRowEntry.stopLoopingGameSound(6, 1);
             } else {
               LoopingGameSoundController.startLoopingSampleIfInactive(1, 83);
             }
             if (var7Lifetime1 == 0) {
-              ColorImageRowEntry.b(param2 ^ 134, 0);
+              ColorImageRowEntry.stopLoopingGameSound(param2 ^ 134, 0);
             } else {
               LoopingGameSoundController.startLoopingSampleIfInactive(0, 127);
             }
@@ -1119,7 +1119,7 @@ final class LevelSimulation {
                 var10_ref_wo.updateMovementInput((byte) 68, 0);
               } else {
                 var10_ref_wo.updateMovementInput((byte) 86, GuestPlayConfirmationForm.decodePlayerInputAction(var11Lifetime2, (byte) -115));
-                if (ProceduralTextureGraph.a((byte) -100, var11Lifetime2)) {
+                if (ProceduralTextureGraph.hasDynamiteAction((byte) -100, var11Lifetime2)) {
                   var10_ref_wo.tryUseDynamite((byte) -122);
                 }
               }
@@ -1166,7 +1166,7 @@ final class LevelSimulation {
                   this.field_e = 5;
                 } else {
                   if (param0 &&
-                    LobbyThemeAndLeaderboardSupport.a((byte) -110, 0) &&
+                    LobbyThemeAndLeaderboardSupport.isGameOptionEnabled((byte) -110, 0) &&
                     var10_ref_wo.hasSkullMarker((byte) 102)) {
                     var10_ref_wo.clearSkullMarker(param2 - 133);
                     this.placeSkullOnPaintedTile(true, (byte) 76);

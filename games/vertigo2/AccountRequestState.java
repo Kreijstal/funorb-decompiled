@@ -77,12 +77,12 @@ final class AccountRequestState {
         field_d = null;
         field_b = null;
         if (param0 != 0) {
-          AccountRequestState.a(111);
+          AccountRequestState.stopAllLoopingGameSounds(111);
         }
         field_a = null;
     }
 
-    final static void a(int param0) {
+    final static void stopAllLoopingGameSounds(int param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -240,7 +240,7 @@ final class AccountRequestState {
           SoftwareRasterizer.darkenRectangleHalf(IterableNodeHashTable.field_e.field_b.field_wb, IterableNodeHashTable.field_e.field_b.field_N, IterableNodeHashTable.field_e.field_b.field_Fb, IterableNodeHashTable.field_e.field_b.field_db);
           IterableNodeHashTable.field_e.field_b.drawWidgetAtYOffset(param1, param0 ^ 8);
         }
-        ImageProducerRasterBuffer.a(param1, 78);
+        ImageProducerRasterBuffer.drawChatPanelAndAgePrompt(param1, 78);
     }
 
     public final String toString() {

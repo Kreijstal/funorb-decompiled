@@ -33,7 +33,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         return this.field_J.payload;
     }
 
-    final static String a(int param0, int param1, String param2) {
+    final static String addPlayerToFriendList(int param0, int param1, String param2) {
         String stackIn_2_0 = null;
         String stackIn_6_0 = null;
         String stackIn_10_0 = null;
@@ -151,7 +151,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static void a(SoftwareModelMesh param0, byte param1, SoftwareModelMesh param2, int param3, int param4, int param5, int param6, int param7, int param8, SoftwareModelMesh param9) {
+    final static void splitModelMeshesAcrossPlane(SoftwareModelMesh param0, byte param1, SoftwareModelMesh param2, int param3, int param4, int param5, int param6, int param7, int param8, SoftwareModelMesh param9) {
         byte fieldTemp$0 = 0;
         RuntimeException stackIn_86_0 = null;
         StringBuilder stackIn_86_1 = null;
@@ -204,7 +204,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           AccountNameAvailabilityValidator.field_q = param0.field_C;
           GameKeyHandler.field_e = param9.field_E;
           StandardContentDialog.field_jb = param9.field_N;
-          DiskArchiveRequest.a(param2.field_w, param2.field_C, param6, param2.field_u, param2.field_N, (byte[]) null, param2.field_A, param2.field_bb, param2.field_D, param2.field_i, param2.field_X, param2.field_L, param2.field_E, param4, param2.field_T, param8, param7, param2.field_k, param2.field_o, -92, (Model) null, param5, param3, param2.field_a);
+          DiskArchiveRequest.splitMeshGeometryAcrossPlane(param2.field_w, param2.field_C, param6, param2.field_u, param2.field_N, (byte[]) null, param2.field_A, param2.field_bb, param2.field_D, param2.field_i, param2.field_X, param2.field_L, param2.field_E, param4, param2.field_T, param8, param7, param2.field_k, param2.field_o, -92, (Model) null, param5, param3, param2.field_a);
           param0.field_u = BumpLightingTextureFilter.field_C;
           param0.field_X = LevelCompletionAndScoreResources.field_e;
           param0.field_E = TextFieldValidator.field_k;

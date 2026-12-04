@@ -27,7 +27,7 @@ class LobbyAndChatMessages {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void drawNamedGameOverlayStrips(boolean param0) {
         int var1_int = 0;
         int var2 = 0;
         int var3 = 0;

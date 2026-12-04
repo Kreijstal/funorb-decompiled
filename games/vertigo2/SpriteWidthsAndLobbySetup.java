@@ -33,16 +33,16 @@ final class SpriteWidthsAndLobbySetup {
             }
             var5 = null;
             if (AccountNameAvailabilityValidator.field_n == 0) {
-              var5 = NetworkArchiveRequest.a(-113, param2, var4);
+              var5 = NetworkArchiveRequest.addPlayerToFriendList(-113, param2, var4);
             }
             if (AccountNameAvailabilityValidator.field_n == 1) {
-              var5 = RasterBuffer.a((byte) 96, param2, var4);
+              var5 = RasterBuffer.removePlayerFromFriendList((byte) 96, param2, var4);
             }
             if (2 == AccountNameAvailabilityValidator.field_n) {
-              var5 = ValidatedTextField.a(var4, param2, 100);
+              var5 = ValidatedTextField.addPlayerToIgnoreList(var4, param2, 100);
             }
             if (AccountNameAvailabilityValidator.field_n == 3) {
-              var5 = GameTextAndContactActions.a(var4, (byte) -108, var4, param2);
+              var5 = GameTextAndContactActions.removePlayerFromIgnoreList(var4, (byte) -108, var4, param2);
             }
             if (var5 == null) {
               PlayerNameAndMenuSupport.field_d = null;
@@ -75,7 +75,7 @@ final class SpriteWidthsAndLobbySetup {
         }
     }
 
-    final static void a(boolean param0, boolean param1) {
+    final static void resetLoginPanelInputBounds(boolean param0, boolean param1) {
         if (param1) {
           field_c = (int[]) null;
           AccountServiceResult.field_e.drawAllLayers(0, 86, 0);

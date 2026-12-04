@@ -75,7 +75,7 @@ final class LobbyTabLayout {
         }
     }
 
-    final static void a(java.applet.Applet param0, byte param1) {
+    final static void clearSessionCookieAndReload(java.applet.Applet param0, byte param1) {
         if (param1 != 80) {
           return;
         }

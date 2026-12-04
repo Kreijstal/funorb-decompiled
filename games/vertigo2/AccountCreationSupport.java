@@ -31,7 +31,7 @@ final class AccountCreationSupport {
             AccountCreationSupport.pollAccountCreationWithTextInputs((String) null, -93, -32, -91, (String) null, (String) null, true);
           }
           var8 = new AccountFormValue(param5);
-          stackIn_3_0 = RasterTextOverlay.a(false, param2, var7, param3, param0, param6, var8);
+          stackIn_3_0 = RasterTextOverlay.pollAccountCreationProtocol(false, param2, var7, param3, param0, param6, var8);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -277,18 +277,18 @@ final class ColorGradientTextureFilter extends TextureOperator {
           this.loadGradientPreset(1, (byte) 59);
           if (param0 > -98) {
             field_E = (PlayerState[]) null;
-            this.g(2);
+            this.buildGradientColorLookupTable(2);
             return;
           }
-          this.g(2);
+          this.buildGradientColorLookupTable(2);
           return;
         }
         if (param0 <= -98) {
-          this.g(2);
+          this.buildGradientColorLookupTable(2);
           return;
         }
         field_E = (PlayerState[]) null;
-        this.g(2);
+        this.buildGradientColorLookupTable(2);
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -351,7 +351,7 @@ final class ColorGradientTextureFilter extends TextureOperator {
         }
     }
 
-    private final void g(int param0) {
+    private final void buildGradientColorLookupTable(int param0) {
         int var2;
         int var3;
         int var4;

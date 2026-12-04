@@ -14,7 +14,7 @@ abstract class RasterBuffer {
 
     abstract void drawImage(java.awt.Graphics param0, int param1, int param2, int param3);
 
-    final static String a(byte param0, int param1, String param2) {
+    final static String removePlayerFromFriendList(byte param0, int param1, String param2) {
         String stackIn_3_0 = null;
         String stackIn_7_0 = null;
         String stackIn_10_0 = null;

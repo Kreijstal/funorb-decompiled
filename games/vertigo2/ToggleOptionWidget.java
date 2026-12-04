@@ -15,7 +15,7 @@ final class ToggleOptionWidget extends UiPanel {
         if (param1 == 0) {
           return param0 + this.field_Hb.measurePreferredWidth(-21391) + this.field_Jb.measurePreferredWidth(-21391);
         }
-        ToggleOptionWidget.k(61);
+        ToggleOptionWidget.showLoginForAccountCreation(61);
         return param0 + this.field_Hb.measurePreferredWidth(-21391) + this.field_Jb.measurePreferredWidth(-21391);
     }
 
@@ -66,7 +66,7 @@ final class ToggleOptionWidget extends UiPanel {
         }
     }
 
-    final static void k(int param0) {
+    final static void showLoginForAccountCreation(int param0) {
         if (!ArchiveNetworkClient.field_e) {
           throw new IllegalStateException();
         }
@@ -81,7 +81,7 @@ final class ToggleOptionWidget extends UiPanel {
           SpectatorOverlayResources.field_b.finishResize((byte) -23);
           return;
         }
-        ToggleOptionWidget.k(8);
+        ToggleOptionWidget.showLoginForAccountCreation(8);
         SpectatorOverlayResources.field_b.replaceContent(false, LoginDialogState.field_d);
         SpectatorOverlayResources.field_b.finishResize((byte) -23);
     }

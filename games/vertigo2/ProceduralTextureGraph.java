@@ -161,7 +161,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
         field_t = null;
     }
 
-    final static boolean a(byte param0, int param1) {
+    final static boolean hasDynamiteAction(byte param0, int param1) {
         if (param0 > -72) {
           return true;
         }
@@ -179,7 +179,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
           var5.writeByte(1, 117);
           var5.writeByte(param1.field_u, -71);
           if (param2 != -27011) {
-            ProceduralTextureGraph.a((byte) -108, 124);
+            ProceduralTextureGraph.hasDynamiteAction((byte) -108, 124);
           }
           var5.writeSignedSmart(param1.field_q, (byte) -124);
           var5.writeInt(param1.field_s, 0);

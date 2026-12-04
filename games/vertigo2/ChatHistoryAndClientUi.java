@@ -54,7 +54,7 @@ final class ChatHistoryAndClientUi {
         } else {
           TextFieldStyle.field_w = LobbyThemeAndLeaderboardSupport.field_c;
         }
-        ColorImageRowEntry.b(param9, -127);
+        ColorImageRowEntry.advanceLobbyPanelTransitions(param9, -127);
         if (ArchiveRequest.field_y > 0) {
           ClientException.updateLobbyMatchButtons(0, param5, param9, param3);
         }

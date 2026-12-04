@@ -159,7 +159,7 @@ final class IntrusiveDequeCursor {
         field_d = null;
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean usesGameplayScreenRenderer(int param0, int param1) {
         boolean stackIn_12_0 = false;
         boolean stackIn_38_0 = false;
         boolean stackIn_48_0 = false;

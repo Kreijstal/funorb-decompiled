@@ -156,7 +156,7 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
         }
         int var6 = param0 * this.field_p >> 12;
         int var7 = this.field_r * param0 >> 12;
-        TextFieldStyle.a(this.field_g, var4, var7, var6, var5, -109);
+        TextFieldStyle.fillClippedSolidRectangle(this.field_g, var4, var7, var6, var5, -109);
     }
 
     final void drawScaledFillAndOutline(int param0, byte param1, int param2) {

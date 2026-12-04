@@ -216,7 +216,7 @@ final class VertexNormalAccumulator {
         }
     }
 
-    final static void b(byte param0) {
+    final static void showGuestPlayConfirmation(byte param0) {
         if (param0 != 81) {
           return;
         }

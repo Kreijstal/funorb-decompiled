@@ -103,7 +103,7 @@ final class PcmOutputWorker implements Runnable {
           }
           var2 = LobbyAndChatMessages.field_h.beginBackward((byte) 100);
           while (var2 != null) {
-            BumpLightingTextureFilter.d(0, param0);
+            BumpLightingTextureFilter.sendCampaignProgressRequest(0, param0);
             var2 = LobbyAndChatMessages.field_h.nextBackward(41);
           }
           if (param1 != 2) {

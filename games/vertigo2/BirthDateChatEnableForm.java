@@ -66,7 +66,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         this.refreshLayout(-128);
     }
 
-    final static void a(boolean param0, int param1, int param2) {
+    final static void updateIgnoreListRows(boolean param0, int param1, int param2) {
         ScrollableWidgetPane stackIn_3_0;
         int stackIn_3_1;
         int stackIn_3_2;

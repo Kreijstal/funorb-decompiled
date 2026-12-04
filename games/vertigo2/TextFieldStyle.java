@@ -32,7 +32,7 @@ class TextFieldStyle extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void fillClippedSolidRectangle(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var6;
         var6 = 44 / ((param5 + 43) / 56);
         if (param1 >= CanvasInputAndMusicPatchSupport.field_e &&
@@ -60,7 +60,7 @@ class TextFieldStyle extends DefaultTextWidgetRenderer {
         Sprite var13 = null;
         Sprite var14 = null;
         if (param0 != -13) {
-          TextFieldStyle.a(34, -51, 103, 63, -22, 15);
+          TextFieldStyle.fillClippedSolidRectangle(34, -51, 103, 63, -22, 15);
         }
         int[] var16 = SoftwareRasterizer.field_l;
         int[] var15 = var16;

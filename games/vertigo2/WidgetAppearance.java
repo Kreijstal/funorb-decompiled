@@ -42,7 +42,7 @@ final class WidgetAppearance {
         }
     }
 
-    final WidgetAppearance a(boolean param0, int param1) {
+    final WidgetAppearance setApplyWidgetBounds(boolean param0, int param1) {
         if (param1 > -80) {
           field_c = (byte[]) null;
         }

@@ -205,8 +205,8 @@ final class ClientWidgetTheme {
             var16.field_F[var7_int] = 1077952576;
           }
           var5[4] = (Sprite) ((Object) var18);
-          var4.createWidgetStateAppearance(4, 6216).a(true, -107).setFrameSprites(param1 ^ 127, var5);
-          var4.createWidgetStateAppearance(5, 6216).setFrameSprites(-114, MenuProjectionAndPointerState.createBeveledWidgetFrame(0, 65793, 0, param1 ^ -28292, 0)).a(true, param1 ^ 90).setTextColor((byte) -68, -1);
+          var4.createWidgetStateAppearance(4, 6216).setApplyWidgetBounds(true, -107).setFrameSprites(param1 ^ 127, var5);
+          var4.createWidgetStateAppearance(5, 6216).setFrameSprites(-114, MenuProjectionAndPointerState.createBeveledWidgetFrame(0, 65793, 0, param1 ^ -28292, 0)).setApplyWidgetBounds(true, param1 ^ 90).setTextColor((byte) -68, -1);
           this.field_p = (WidgetListener) ((Object) var4);
           var6 = new StatefulWidgetRenderer(var4, true);
           var6.field_m = 0;
@@ -220,7 +220,7 @@ final class ClientWidgetTheme {
           var8 = new StatefulWidgetRenderer();
           var17.copyStyleTo(16777215, var8);
           var8.createWidgetStateAppearance(0, param1 + 6218).setFrameSprites(param1 - 119, DomainValidationStatus.getCachedSpriteFrames(7829367, (byte) 118, 10066329, 15658734)).setTextColor((byte) -57, 1118481).setTextShadowColor(-1, -101);
-          var8.createWidgetStateAppearance(4, 6216).a(true, param1 - 91).setFrameSprites(-117, var5);
+          var8.createWidgetStateAppearance(4, 6216).setApplyWidgetBounds(true, param1 - 91).setFrameSprites(-117, var5);
           this.field_c = (WidgetListener) ((Object) var8);
           var9 = new Sprite[9];
           var10 = new Sprite[9];

@@ -459,7 +459,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
                 scanLoop3: while (true) {
                   boolean decompiledFrameRemainder0 = true;
                   if (var18_ref != null) {
-                    stackOut_107_0 = var18_ref.isLobbyActionUnavailable(param3 + 15);
+                    stackOut_107_0 = var18_ref.isUnlinkedLobbyPlayer(param3 + 15);
                     stackIn_126_0 = stackOut_107_0 ? 1 : 0;
                     stackIn_108_0 = stackOut_107_0;
                     if (var19 != 0) {
@@ -639,7 +639,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
             if (Vertigo2.field_M.field_tb != 0) {
               BufferedRandomAccessFile.field_g = false;
             }
-            LabeledWidgetContainer.a(false, param1, false, BezierTexturePrimitive.field_j);
+            LabeledWidgetContainer.updateLobbyGameOptionControls(false, param1, false, BezierTexturePrimitive.field_j);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

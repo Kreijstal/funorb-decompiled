@@ -25,7 +25,7 @@ final class ColorImageRowEntry extends IntrusiveNode {
         }
     }
 
-    final static void b(boolean param0, int param1) {
+    final static void advanceLobbyPanelTransitions(boolean param0, int param1) {
         int var3;
         var3 = Vertigo2.field_L ? 1 : 0;
         if (param0 ||
@@ -100,7 +100,7 @@ final class ColorImageRowEntry extends IntrusiveNode {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void buildRendererBrightnessPalettes(boolean param0) {
         RuntimeException decompiledCaughtException = null;
         float var1_float = 0.0f;
         RuntimeException var1 = null;
@@ -324,7 +324,7 @@ final class ColorImageRowEntry extends IntrusiveNode {
             }
           }
           if (param0) {
-            ColorImageRowEntry.b(false, 65);
+            ColorImageRowEntry.advanceLobbyPanelTransitions(false, 65);
           }
           TriangleRasterizer.useRasterClip();
           return;
@@ -335,13 +335,13 @@ final class ColorImageRowEntry extends IntrusiveNode {
         }
     }
 
-    final static void b(int param0, int param1) {
+    final static void stopLoopingGameSound(int param0, int param1) {
         if (KaleidoscopeTextureFilter.field_z[param1]) {
           SocketArchiveNetworkClient.stopLoopingSample(85, KaleidoscopeTextureFilter.field_B[param1]);
           KaleidoscopeTextureFilter.field_z[param1] = false;
         }
         if (param0 != 6) {
-          ColorImageRowEntry.b(true, -91);
+          ColorImageRowEntry.advanceLobbyPanelTransitions(true, -91);
         }
     }
 

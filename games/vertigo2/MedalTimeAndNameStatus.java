@@ -18,7 +18,7 @@ final class MedalTimeAndNameStatus {
         field_c = null;
     }
 
-    final static boolean a(int param0) {
+    final static boolean pollMasterArchiveIndex(int param0) {
         if (param0 == 1) {
           return MusicTransitionSupport.field_c.loadMasterIndex(-83);
         }

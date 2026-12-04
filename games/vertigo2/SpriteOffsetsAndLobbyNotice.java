@@ -64,7 +64,7 @@ final class SpriteOffsetsAndLobbyNotice {
         field_c = null;
     }
 
-    final static void a(byte param0) {
+    final static void showAccountNameDialog(byte param0) {
         Object var2 = null;
         Object var2Lifetime1;
         if (BirthDateValidator.field_l != null) {

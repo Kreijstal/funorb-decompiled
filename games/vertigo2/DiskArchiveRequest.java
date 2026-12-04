@@ -12,7 +12,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     byte[] field_L;
     static String field_K;
 
-    final static void a(int param0, int[] param1, int param2, int[] param3, int[] param4, byte[] param5, int[] param6, int[] param7, int[] param8, int[] param9, int[] param10, int param11, int[] param12, int param13, int param14, int param15, int param16, int[] param17, int[] param18, int param19, Model param20, int param21, int param22, int[] param23) {
+    final static void splitMeshGeometryAcrossPlane(int param0, int[] param1, int param2, int[] param3, int[] param4, byte[] param5, int[] param6, int[] param7, int[] param8, int[] param9, int[] param10, int param11, int[] param12, int param13, int param14, int param15, int param16, int[] param17, int[] param18, int param19, Model param20, int param21, int param22, int[] param23) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int fieldTemp$2 = 0;
@@ -1061,7 +1061,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param10 < 68) {
-            DiskArchiveRequest.a(-57, (int[]) null, 62, (int[]) null, (int[]) null, (byte[]) null, (int[]) null, (int[]) null, (int[]) null, (int[]) null, (int[]) null, -30, (int[]) null, 85, 74, -104, -52, (int[]) null, (int[]) null, -25, (Model) null, -20, 0, (int[]) null);
+            DiskArchiveRequest.splitMeshGeometryAcrossPlane(-57, (int[]) null, 62, (int[]) null, (int[]) null, (byte[]) null, (int[]) null, (int[]) null, (int[]) null, (int[]) null, (int[]) null, -30, (int[]) null, 85, 74, -104, -52, (int[]) null, (int[]) null, -25, (Model) null, -20, 0, (int[]) null);
           }
           var13 = new UiPanel(0L, (UiPanel) null);
           var13.field_Bb = CrossfadingMidiPcmStream.createThinSolidFrame(-127, param5, param9);

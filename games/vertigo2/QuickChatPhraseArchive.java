@@ -54,12 +54,12 @@ final class QuickChatPhraseArchive {
         }
     }
 
-    final static void a(int param0) {
+    final static void initializeLobbyActionShortcuts(int param0) {
         StandardContentDialog.createGameMenuScreens(NanoFrameTimer.field_e, param0, param0 ^ 82);
         StandardContentDialog.createGameMenuScreens(DiskArchiveRequest.field_G, 6, 86);
         StandardContentDialog.createGameMenuScreens(PacketDelayAndLobbyResources.field_e, 8, param0 ^ 126);
         StandardContentDialog.createGameMenuScreens(QuickChatMenu.field_Jb, 13, 80);
-        if (!HighscoreAndChatSupport.b(-12942)) {
+        if (!HighscoreAndChatSupport.usesGuestOrFreeAccountMode(-12942)) {
           StandardContentDialog.createGameMenuScreens(PauseMenuResources.field_c, 18, 127);
         }
     }

@@ -224,7 +224,7 @@ final class LobbyInitializationAndMath {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 >= -101) {
-            LobbyInitializationAndMath.a((byte) -110);
+            LobbyInitializationAndMath.openPublicChatComposer((byte) -110);
           }
           if (param2 <= 0) {
             throw new IllegalArgumentException();
@@ -300,7 +300,7 @@ final class LobbyInitializationAndMath {
         field_c = null;
     }
 
-    final static void a(byte param0) {
+    final static void openPublicChatComposer(byte param0) {
         TextureMaterialProperties.field_g = 0;
         if (param0 != 4) {
           byte[] var2 = (byte[]) null;

@@ -60,7 +60,7 @@ final class LoginPacketAndMeshSupport {
             LobbyRoom.field_Wb.writeCircumfixedString(684868900, CharacterAnimationSequence.field_g);
           }
           var8 = -1 % ((param2 - 22) / 34);
-          StatefulWidgetRenderer.a(ColorGradientTextureFilter.field_H, LobbyRoom.field_Wb, ConstantMonochromeTextureFilter.field_E, 12, UiWidget.field_x);
+          StatefulWidgetRenderer.appendEncryptedPacketPayload(ColorGradientTextureFilter.field_H, LobbyRoom.field_Wb, ConstantMonochromeTextureFilter.field_E, 12, UiWidget.field_x);
           LobbyRoom.field_Wb.patchShortLength((byte) -116, LobbyRoom.field_Wb.position - var5_int);
           HorizontalGradientTextureFilter.flushGamePacketsAndSendKeepalive(50, -1);
           return;
@@ -121,7 +121,7 @@ final class LoginPacketAndMeshSupport {
           var5_int = InteractiveWidget.bitLength(-110, 3 * (-param2 + param4));
           var6 = param2 * 3;
           var7 = -10 + var5_int;
-          Bzip2State.a(256);
+          Bzip2State.clearMeshDepthBucketCounts(256);
           if (param0.field_G > 0 &&
             null != param0.field_x) {
             CharacterAnimationSequence.clearMeshPriorityBucketCounts(59);

@@ -23,7 +23,7 @@ final class MouseSnapshotSupport {
         }
     }
 
-    final static void a(byte param0) {
+    final static void toggleDebugAnimationOverride(byte param0) {
         if (BrickPatternTextureFilter.field_B != 1) {
           BrickPatternTextureFilter.field_B = 1;
           if (param0 > -40) {
@@ -162,7 +162,7 @@ final class MouseSnapshotSupport {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void markAccountAppletRestart(boolean param0) {
         CrossfadingMidiPcmStream.setAppletStartupMarker(LoginPanel.getActiveApplet((byte) 99), 11514);
         if (param0) {
           field_a = (Boolean) null;

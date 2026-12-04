@@ -249,7 +249,7 @@ final class TextureMaterialProperties {
             }
             if (BufferedSocket.field_a) {
               ByteStorage.postLocalChatMessage((byte) -114, (String) (var2), 2, (String) null, 0, (String) null);
-              LobbyThemeAndLeaderboardSupport.a(9110);
+              LobbyThemeAndLeaderboardSupport.dismissQuickChatMenu(9110);
             }
           }
           if (null == var2 &&

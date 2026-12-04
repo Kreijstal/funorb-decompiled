@@ -16,7 +16,7 @@ final class RegistrationAndRespawnUi {
             0 <= var1.indexOf('@')) {
             var1 = "";
           }
-          return new AccountFormValue(CurveTextureFilter.getLoginFormAccountName(-104), IsaacCipher.b((byte) -119));
+          return new AccountFormValue(CurveTextureFilter.getLoginFormAccountName(-104), IsaacCipher.isAccountNameValidationPending((byte) -119));
         }
         RegistrationAndRespawnUi.clearStaticReferences(13);
         var1Lifetime1 = CurveTextureFilter.getLoginFormAccountName(-101);
@@ -24,7 +24,7 @@ final class RegistrationAndRespawnUi {
           0 <= var1Lifetime1.indexOf('@')) {
           var1Lifetime1 = "";
         }
-        return new AccountFormValue(CurveTextureFilter.getLoginFormAccountName(-104), IsaacCipher.b((byte) -119));
+        return new AccountFormValue(CurveTextureFilter.getLoginFormAccountName(-104), IsaacCipher.isAccountNameValidationPending((byte) -119));
     }
 
     public static void clearStaticReferences(int param0) {

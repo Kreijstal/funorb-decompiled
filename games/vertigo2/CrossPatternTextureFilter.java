@@ -11,7 +11,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
     static QuickChatParameterType field_B;
     static String field_y;
 
-    final static void a(int param0, BitmapFont param1, BitmapFont param2, byte param3) {
+    final static void configureClientNoticeFonts(int param0, BitmapFont param1, BitmapFont param2, byte param3) {
         try {
           NineSliceRenderer.field_c = param0;
           SpriteLookupAndChatRateLimit.field_c = param2;
@@ -345,7 +345,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
           }
           var2 = ArithmeticCombineTextureFilter.field_C.beginBackward((byte) 100);
           while (var2 != null) {
-            NineSliceFrame.a(param0, 98);
+            NineSliceFrame.sendEmptyClientRequest(param0, 98);
             var2 = ArithmeticCombineTextureFilter.field_C.nextBackward(36);
           }
           if (param1 != -2) {
@@ -413,7 +413,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
         field_B = null;
         if (param0 != 0) {
           BitmapFont var2 = (BitmapFont) null;
-          CrossPatternTextureFilter.a(102, (BitmapFont) null, (BitmapFont) null, (byte) 77);
+          CrossPatternTextureFilter.configureClientNoticeFonts(102, (BitmapFont) null, (BitmapFont) null, (byte) 77);
         }
     }
 

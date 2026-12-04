@@ -21,7 +21,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static void switchActiveNoticeToPauseMenu(int param0) {
+    final static void showFullscreenFocusProblemNotice(int param0) {
         if (!FractalNoiseTextureFilter.isAccountCreationPromptActive(0)) {
           return;
         }

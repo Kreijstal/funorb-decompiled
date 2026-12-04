@@ -327,7 +327,7 @@ final class QuickChatCategoryArchive {
             var12.field_Fb = CachedArchiveSource.field_v.field_Nb.field_Fb;
             var31 = 0;
             var32 = var12.field_Nb;
-            if (!var12.k(param6 + 4043)) {
+            if (!var12.isUnlinkedLobbyRoom(param6 + 4043)) {
               boolean decompiledFrameRemainder1 = true;
               if (var12.field_kc) {
                 if (0 > var12.field_Yb) {
@@ -568,16 +568,16 @@ final class QuickChatCategoryArchive {
             }
             boolean decompiledFrameRemainder0 = true;
             if (var12.field_tb != 0 &&
-              !var12.k(4043)) {
+              !var12.isUnlinkedLobbyRoom(4043)) {
               if (var12.field_nc.field_tb != 0) {
                 if (var12.field_kc && (!var12.field_vc ||
                   !var12.field_dc &&
                   !var12.field_Sb)) {
-                  LobbyPlayerRow.a(param2, (byte) -47, var12.getLobbyRoomId((byte) -38));
+                  LobbyPlayerRow.sendSpectateGameRequest(param2, (byte) -47, var12.getLobbyRoomId((byte) -38));
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  AccountNameAvailabilityValidator.a(param2, (byte) 60, var12.getLobbyRoomId((byte) -38));
+                  AccountNameAvailabilityValidator.sendJoinRoomRequest(param2, (byte) 60, var12.getLobbyRoomId((byte) -38));
                 }
               } else {
                 QuickChatParameterType.openLobbyRoomContextMenu((byte) 117, var12, var32, param4);

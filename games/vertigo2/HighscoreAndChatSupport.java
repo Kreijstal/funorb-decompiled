@@ -93,9 +93,9 @@ final class HighscoreAndChatSupport {
         return new int[8];
     }
 
-    final static boolean b(int param0) {
+    final static boolean usesGuestOrFreeAccountMode(int param0) {
         if (param0 != -12942) {
-          HighscoreAndChatSupport.b(-83);
+          HighscoreAndChatSupport.usesGuestOrFreeAccountMode(-83);
           if (!QuickChatMenuBuilder.isGuestMode(49)) {
             return QuickChatPhraseDefinition.field_y <= 0 ? true : false;
           }

@@ -387,7 +387,7 @@ final class IrregularBrickTextureFilter extends TextureOperator {
                               var35 = StripedProgressWidget.field_M;
                             }
                           }
-                          this.a(var22 - var33, (byte) -35, var21, var33, var4, var35 - var34, var34 + var7);
+                          this.drawRandomizedTextureBlock(var22 - var33, (byte) -35, var21, var33, var4, var35 - var34, var34 + var7);
                         }
                       }
                     }
@@ -418,11 +418,11 @@ final class IrregularBrickTextureFilter extends TextureOperator {
               var26[2] = var22 + var24;
               var43[0] = var8;
               var43[1] = var25;
-              this.a(var24, (byte) -35, var21, var22, var4, var23, var8 + var6);
+              this.drawRandomizedTextureBlock(var24, (byte) -35, var21, var22, var4, var23, var8 + var6);
               var8 = var25;
               continue;
             }
-            this.a(var24, (byte) -35, var21, var22, var4, var23, var8 + var6);
+            this.drawRandomizedTextureBlock(var24, (byte) -35, var21, var22, var4, var23, var8 + var6);
             if (var10 != 0) {
               break;
             }
@@ -478,7 +478,7 @@ final class IrregularBrickTextureFilter extends TextureOperator {
         }
     }
 
-    private final void a(int param0, byte param1, Random param2, int param3, int[][] param4, int param5, int param6) {
+    private final void drawRandomizedTextureBlock(int param0, byte param1, Random param2, int param3, int[][] param4, int param5, int param6) {
         int var17 = 0;
         int dupTemp$1 = 0;
         int dupTemp$0 = 0;

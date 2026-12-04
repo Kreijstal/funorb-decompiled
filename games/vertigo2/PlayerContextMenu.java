@@ -300,7 +300,7 @@ final class PlayerContextMenu {
           return true;
         }
         if (14 == param1) {
-          LobbyInitializationAndMath.a((byte) 4);
+          LobbyInitializationAndMath.openPublicChatComposer((byte) 4);
           return true;
         }
         if (param1 == 20) {
@@ -399,7 +399,7 @@ final class PlayerContextMenu {
         String var14;
         var4 = null;
         if (param1 == 4) {
-          var5 = NetworkArchiveRequest.a(-96, param0, this.field_k);
+          var5 = NetworkArchiveRequest.addPlayerToFriendList(-96, param0, this.field_k);
           if (var5 == null) {
             if (param2 == 0) {
               return true;
@@ -415,7 +415,7 @@ final class PlayerContextMenu {
           return true;
         }
         if (param1 == 5) {
-          var9 = RasterBuffer.a((byte) -41, param0, this.field_k);
+          var9 = RasterBuffer.removePlayerFromFriendList((byte) -41, param0, this.field_k);
           if (var9 == null) {
             if (param2 == 0) {
               return true;
@@ -431,7 +431,7 @@ final class PlayerContextMenu {
           return true;
         }
         if (param1 == 6) {
-          var13 = ValidatedTextField.a(this.field_k, param0, 100);
+          var13 = ValidatedTextField.addPlayerToIgnoreList(this.field_k, param0, 100);
           if (var13 == null) {
             if (param2 == 0) {
               return true;
@@ -449,7 +449,7 @@ final class PlayerContextMenu {
         if (param1 != 7) {
           return false;
         }
-        var14 = GameTextAndContactActions.a(this.field_k, (byte) 67, this.field_e, param0);
+        var14 = GameTextAndContactActions.removePlayerFromIgnoreList(this.field_k, (byte) 67, this.field_e, param0);
         if (var14 == null) {
           if (param2 == 0) {
             return true;
@@ -564,7 +564,7 @@ final class PlayerContextMenu {
           return true;
         }
         if (param0 == 2) {
-          AccountNameAvailabilityValidator.a(param1, (byte) 60, this.field_j);
+          AccountNameAvailabilityValidator.sendJoinRoomRequest(param1, (byte) 60, this.field_j);
           return true;
         }
         if (param0 == 3) {
@@ -572,17 +572,17 @@ final class PlayerContextMenu {
           return true;
         }
         if (param0 == 10) {
-          LobbyPlayerRow.a(param1, (byte) -47, this.field_j);
+          LobbyPlayerRow.sendSpectateGameRequest(param1, (byte) -47, this.field_j);
           return true;
         }
         if (param0 == 15) {
-          QueuedPlayerSlot.a(param1, this.field_j, true);
+          QueuedPlayerSlot.setExpandedLobbyRoomPlayers(param1, this.field_j, true);
           return true;
         }
         if (16 != param0) {
           return false;
         }
-        QueuedPlayerSlot.a(param1, 0, true);
+        QueuedPlayerSlot.setExpandedLobbyRoomPlayers(param1, 0, true);
         return true;
     }
 

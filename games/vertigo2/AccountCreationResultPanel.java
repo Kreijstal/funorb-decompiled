@@ -135,7 +135,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param0.message;
               if (param0.statusCode == 248) {
                 if (!param1) {
-                  MouseSnapshotSupport.a(false);
+                  MouseSnapshotSupport.markAccountAppletRestart(false);
                 }
                 this.field_ub = true;
                 var4 = DateInputWidget.field_J;

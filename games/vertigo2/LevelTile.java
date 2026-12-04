@@ -389,11 +389,11 @@ class LevelTile extends LevelRenderable {
             var13.field_T = 0;
             var14.field_w = 0;
             if (var8 + var6 > 128) {
-              NetworkArchiveRequest.a(GameTextAndContactActions.field_a, (byte) -25, var5, 0, 0, 128 - var6 - (var8 - var8), 0, -1, 0, LobbyThemeAndLeaderboardSupport.field_a);
+              NetworkArchiveRequest.splitModelMeshesAcrossPlane(GameTextAndContactActions.field_a, (byte) -25, var5, 0, 0, 128 - var6 - (var8 - var8), 0, -1, 0, LobbyThemeAndLeaderboardSupport.field_a);
               AccountServiceResult.field_c.appendMesh(GameTextAndContactActions.field_a);
               if (var16 != 0) {
                 if (var6 - var8 < 0) {
-                  NetworkArchiveRequest.a(GameTextAndContactActions.field_a, (byte) -113, var5, 0, 0, -var8 + (var8 - var6), 0, 1, 0, LobbyThemeAndLeaderboardSupport.field_a);
+                  NetworkArchiveRequest.splitModelMeshesAcrossPlane(GameTextAndContactActions.field_a, (byte) -113, var5, 0, 0, -var8 + (var8 - var6), 0, 1, 0, LobbyThemeAndLeaderboardSupport.field_a);
                   AccountServiceResult.field_c.appendMesh(GameTextAndContactActions.field_a);
                   AccountServiceResult.field_c.appendMesh(var5);
                 } else {
@@ -402,7 +402,7 @@ class LevelTile extends LevelRenderable {
               }
             } else {
               if (var6 - var8 < 0) {
-                NetworkArchiveRequest.a(GameTextAndContactActions.field_a, (byte) -113, var5, 0, 0, -var8 + (var8 - var6), 0, 1, 0, LobbyThemeAndLeaderboardSupport.field_a);
+                NetworkArchiveRequest.splitModelMeshesAcrossPlane(GameTextAndContactActions.field_a, (byte) -113, var5, 0, 0, -var8 + (var8 - var6), 0, 1, 0, LobbyThemeAndLeaderboardSupport.field_a);
                 AccountServiceResult.field_c.appendMesh(GameTextAndContactActions.field_a);
                 if (var16 != 0) {
                   AccountServiceResult.field_c.appendMesh(var5);
@@ -413,13 +413,13 @@ class LevelTile extends LevelRenderable {
             }
             if (var8 + var7 <= 128) {
               if (!(-var8 + var7 >= 0)) {
-                NetworkArchiveRequest.a(GameTextAndContactActions.field_a, (byte) -93, AccountServiceResult.field_c, 0, -var8 + var8 - var7, 0, 0, 0, 1, LobbyThemeAndLeaderboardSupport.field_a);
+                NetworkArchiveRequest.splitModelMeshesAcrossPlane(GameTextAndContactActions.field_a, (byte) -93, AccountServiceResult.field_c, 0, -var8 + var8 - var7, 0, 0, 0, 1, LobbyThemeAndLeaderboardSupport.field_a);
                 if (var16 != 0) {
-                  NetworkArchiveRequest.a(GameTextAndContactActions.field_a, (byte) -66, AccountServiceResult.field_c, 0, var8 - var8 - var7 + 128, 0, 0, 0, -1, LobbyThemeAndLeaderboardSupport.field_a);
+                  NetworkArchiveRequest.splitModelMeshesAcrossPlane(GameTextAndContactActions.field_a, (byte) -66, AccountServiceResult.field_c, 0, var8 - var8 - var7 + 128, 0, 0, 0, -1, LobbyThemeAndLeaderboardSupport.field_a);
                 }
               }
             } else {
-              NetworkArchiveRequest.a(GameTextAndContactActions.field_a, (byte) -66, AccountServiceResult.field_c, 0, var8 - var8 - var7 + 128, 0, 0, 0, -1, LobbyThemeAndLeaderboardSupport.field_a);
+              NetworkArchiveRequest.splitModelMeshesAcrossPlane(GameTextAndContactActions.field_a, (byte) -66, AccountServiceResult.field_c, 0, var8 - var8 - var7 + 128, 0, 0, 0, -1, LobbyThemeAndLeaderboardSupport.field_a);
             }
             boolean decompiledFrameCompleted0 = true;
             if (PendingIntegerArrayRequest.field_q) {

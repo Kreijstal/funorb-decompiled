@@ -78,7 +78,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         }
     }
 
-    final static void h(int param0) {
+    final static void requestQuitToWebsite(int param0) {
         if (param0 > -96) {
           return;
         }

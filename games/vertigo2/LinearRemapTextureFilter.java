@@ -32,7 +32,7 @@ final class LinearRemapTextureFilter extends TextureOperator {
           param1 + param0 <= WidgetContainer.field_D) {
           PlayerNameAndMenuSupport.fillInBoundsEllipse(param4, param2, param0, param1, param5, (byte) -126);
         } else {
-          StatefulWidgetRenderer.a(false, param0, param2, param4, param1, param5);
+          StatefulWidgetRenderer.rasterizeClippedSolidEllipse(false, param0, param2, param4, param1, param5);
         }
         if (param3 <= 85) {
           field_y = (String) null;

@@ -26,14 +26,14 @@ final class CanvasInputAndViewportState {
         if (BufferedSocket.field_a) {
           return SecondaryNodeDequeIterator.handleQuickChatMenuKey(31077, param0, param3);
         }
-        if (NineSliceFrame.a(param3, param0, param2 ^ 1899)) {
+        if (NineSliceFrame.handleChatComposerCommandKey(param3, param0, param2 ^ 1899)) {
           return true;
         }
         if (param2 != 19466) {
           return true;
         }
         if (!AudioAndDisplayState.field_b) {
-          return NodeHashTableIterator.a(param0, param1, 69);
+          return NodeHashTableIterator.handleChatComposerTextKey(param0, param1, 69);
         }
         return false;
     }

@@ -388,7 +388,7 @@ final class RasterTextOverlay {
         }
     }
 
-    final static int a(boolean param0, int param1, AccountFormValue param2, int param3, String param4, boolean param5, AccountFormValue param6) {
+    final static int pollAccountCreationProtocol(boolean param0, int param1, AccountFormValue param2, int param3, String param4, boolean param5, AccountFormValue param6) {
         int var12 = 0;
         int stackIn_5_0 = 0;
         PacketBuffer stackIn_16_0 = null;
@@ -459,7 +459,7 @@ final class RasterTextOverlay {
               LobbyRoom.field_Wb.writeByte(16, -53);
               LobbyRoom.field_Wb.position = LobbyRoom.field_Wb.position + 1;
               var9 = LobbyRoom.field_Wb.position;
-              StatefulWidgetRenderer.a(ColorGradientTextureFilter.field_H, LobbyRoom.field_Wb, ConstantMonochromeTextureFilter.field_E, 12, UiWidget.field_x);
+              StatefulWidgetRenderer.appendEncryptedPacketPayload(ColorGradientTextureFilter.field_H, LobbyRoom.field_Wb, ConstantMonochromeTextureFilter.field_E, 12, UiWidget.field_x);
               LobbyRoom.field_Wb.patchByteLength((byte) -97, LobbyRoom.field_Wb.position - var9);
             } else {
               var9 = 0;
@@ -484,7 +484,7 @@ final class RasterTextOverlay {
                 var11_ref_String = "";
               }
               LobbyRoom.field_Wb.writeString((byte) 0, var11_ref_String);
-              StatefulWidgetRenderer.a(ColorGradientTextureFilter.field_H, LobbyRoom.field_Wb, ConstantMonochromeTextureFilter.field_E, 12, UiWidget.field_x);
+              StatefulWidgetRenderer.appendEncryptedPacketPayload(ColorGradientTextureFilter.field_H, LobbyRoom.field_Wb, ConstantMonochromeTextureFilter.field_E, 12, UiWidget.field_x);
               LobbyRoom.field_Wb.patchShortLength((byte) -120, -var10 + LobbyRoom.field_Wb.position);
             }
             HorizontalGradientTextureFilter.flushGamePacketsAndSendKeepalive(106, -1);

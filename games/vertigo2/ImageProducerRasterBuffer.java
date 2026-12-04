@@ -60,7 +60,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void drawChatPanelAndAgePrompt(boolean param0, int param1) {
         if (param1 < 53) {
           return;
         }

@@ -21,7 +21,7 @@ final class ContextMenuWidget extends UiPanel {
     private int field_Hb;
     private IconLabelWidget[] field_Wb;
 
-    final static void a(byte param0) {
+    final static void resetDebugAnimationOverride(byte param0) {
         if (BrickPatternTextureFilter.field_B != 0) {
           BrickPatternTextureFilter.field_B = 0;
         } else {
@@ -200,7 +200,7 @@ final class ContextMenuWidget extends UiPanel {
         field_Kb = null;
         field_Lb = null;
         if (param0 < 110) {
-          ContextMenuWidget.a((byte) -85);
+          ContextMenuWidget.resetDebugAnimationOverride((byte) -85);
         }
         field_Ub = null;
     }

@@ -18,7 +18,7 @@ final class StartupLogoLightingResources {
     }
 
     final static void updateClientPanelStack(byte param0, boolean param1) {
-        VerticalScrollbar.b(20983, param1);
+        VerticalScrollbar.drawChatWithMessageTooltip(20983, param1);
         if (param0 >= 97) {
           return;
         }
@@ -98,7 +98,7 @@ final class StartupLogoLightingResources {
 
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void updateClientPanelStackWithIntGuard(int param0, boolean param1) {
-        VerticalScrollbar.b(20983, param1);
+        VerticalScrollbar.drawChatWithMessageTooltip(20983, param1);
         if (param0 >= 97) {
           return;
         }

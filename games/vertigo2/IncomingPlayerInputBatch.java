@@ -260,7 +260,7 @@ final class IncomingPlayerInputBatch extends IntrusiveNode {
           if (var3 != -2) {
             if (-1 != var3) {
               var4 = WeaveTextureFilter.field_z.isReportMuteSelected(22719) ? 1 : 0;
-              DraggableWidgetContainer.a(param2, var3, 0, var4 != 0, WeaveTextureFilter.field_z.getReportedPlayerName(4), WeaveTextureFilter.field_z.field_Kb);
+              DraggableWidgetContainer.sendPlayerReportPacket(param2, var3, 0, var4 != 0, WeaveTextureFilter.field_z.getReportedPlayerName(4), WeaveTextureFilter.field_z.field_Kb);
             }
             WeaveTextureFilter.field_z = null;
             BirthDateChatEnableForm.closeClientContextMenu(30);

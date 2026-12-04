@@ -24,7 +24,7 @@ abstract class ByteStorage {
         }
         ChatPanelSetup.field_d = param1;
         GameKeyHandler.field_d = param0;
-        LobbyAndRasterUtilities.field_d.b(param0, -24066);
+        LobbyAndRasterUtilities.field_d.sendTimeAttackCompletion(param0, -24066);
     }
 
     abstract void setBytes(byte[] param0, boolean param1);

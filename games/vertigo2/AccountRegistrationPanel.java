@@ -25,7 +25,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         boolean discarded$0 = false;
         try {
           if (this.field_O == param1) {
-            VertexNormalAccumulator.b((byte) 81);
+            VertexNormalAccumulator.showGuestPlayConfirmation((byte) 81);
           } else {
             if (param1 == this.field_I) {
               discarded$0 = this.submitRegistration((byte) 14);
@@ -259,13 +259,13 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         if (param0 == -6551) {
           return true;
         }
-        AccountRegistrationPanel.b(-8, -69);
+        AccountRegistrationPanel.sendRatedMatchSearchOptions(-8, -69);
         return true;
     }
 
     private final String getLinkCloseMarkup(int param0) {
         if (param0 != 10000536) {
-          AccountRegistrationPanel.b(8, -116);
+          AccountRegistrationPanel.sendRatedMatchSearchOptions(8, -116);
           return "</col></u>";
         }
         return "</col></u>";
@@ -377,7 +377,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.setBounds(false, 0, 0, var6 + (var3 + 55), 496);
     }
 
-    final static void b(int param0, int param1) {
+    final static void sendRatedMatchSearchOptions(int param0, int param1) {
         BitPacketBuffer var2 = LobbyRoom.field_Wb;
         var2.writeCipheredByte(param1, 120);
         var2.position = var2.position + 1;
@@ -391,7 +391,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           var2.patchByteLength((byte) 24, var2.position - var3);
           return;
         }
-        AccountRegistrationPanel.b(102, 66);
+        AccountRegistrationPanel.sendRatedMatchSearchOptions(102, 66);
         var2.writeByte(FractalNoiseTextureFilter.field_y, 106);
         var2.writeBytes(0, -10140, SharedPanelAndClientSettingsResources.field_a, SharedPanelAndClientSettingsResources.field_a.length);
         var2.patchByteLength((byte) 24, var2.position - var3);

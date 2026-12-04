@@ -128,14 +128,14 @@ final class ArchiveSourceManager {
         return var1;
     }
 
-    final static void a(int param0) {
+    final static void measureAudioOptionLabels(int param0) {
         GameShell.field_x = DefaultTextWidgetRenderer.field_s.measureTextWidth(1, RichTextLayout.field_q[20]);
         int var1 = DefaultTextWidgetRenderer.field_s.measureTextWidth(1, RichTextLayout.field_q[21]);
         if (!(GameShell.field_x >= var1)) {
           GameShell.field_x = var1;
         }
         if (param0 != -3645) {
-          ArchiveSourceManager.a(85);
+          ArchiveSourceManager.measureAudioOptionLabels(85);
         }
     }
 

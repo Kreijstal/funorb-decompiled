@@ -207,7 +207,7 @@ final class NormalMapTextureFilter extends TextureOperator {
               BirthDateValidationStatus.field_g[var18] = BirthDateValidationStatus.field_g[var18] + LevelTile.field_j[var15][var18];
             }
             MeshProjectionAndLobbyResources.projectMeshVerticesForDrawing(BirthDateValidationStatus.field_g, (byte) -53, false, false, true, ChatPacketAndOverlaySupport.field_o, var17);
-            MeshRasterAndLobbyResources.a(var12Lifetime1, var8Lifetime1, var13Lifetime1, var17, var7Lifetime1, var14, var9Lifetime1, 73);
+            MeshRasterAndLobbyResources.drawLitStartupMeshFaces(var12Lifetime1, var8Lifetime1, var13Lifetime1, var17, var7Lifetime1, var14, var9Lifetime1, 73);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -66,7 +66,7 @@ final class AccountServiceResult {
           if (!BufferedRandomAccessFile.isUnrestrictedChatAvailable(-1)) {
             return false;
           }
-          stackIn_54_0 = (!NodeHashTableIterator.a(param0, param3, 78)) ? 0 : 1;
+          stackIn_54_0 = (!NodeHashTableIterator.handleChatComposerTextKey(param0, param3, 78)) ? 0 : 1;
           var4 = stackIn_54_0;
           if (DebouncedFieldValidator.field_f == 80 ||
             DebouncedFieldValidator.field_f == 84) {
@@ -95,7 +95,7 @@ final class AccountServiceResult {
           if (!BufferedRandomAccessFile.isUnrestrictedChatAvailable(-1)) {
             return false;
           }
-          stackIn_23_0 = (!NodeHashTableIterator.a(param0, param3, 78)) ? 0 : 1;
+          stackIn_23_0 = (!NodeHashTableIterator.handleChatComposerTextKey(param0, param3, 78)) ? 0 : 1;
           var4 = stackIn_23_0;
           if (DebouncedFieldValidator.field_f == 80) {
             MouseWheelInput.field_a = false;

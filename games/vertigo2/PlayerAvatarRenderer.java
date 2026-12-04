@@ -535,7 +535,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
               }
               if (var5 == 0) {
                 if (!this.field_y) {
-                  ColorImageRowEntry.b(6, 2);
+                  ColorImageRowEntry.stopLoopingGameSound(6, 2);
                 } else {
                   LoopingGameSoundController.startLoopingSampleIfInactive(2, 76);
                 }
@@ -635,7 +635,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
             this.field_h = HighscoreSummaryRow.field_a[11][this.field_m];
             return;
           }
-          ColorImageRowEntry.b(6, 2);
+          ColorImageRowEntry.stopLoopingGameSound(6, 2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

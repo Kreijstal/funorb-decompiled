@@ -359,7 +359,7 @@ final class VerticalScrollbar extends UiPanel {
         return new AccountFormValue(LoginDialogState.getCurrentLoginIdentifier(-1), LobbyAndRasterUtilities.isAccountTextValidationPending(132199140));
     }
 
-    final static void b(int param0, boolean param1) {
+    final static void drawChatWithMessageTooltip(int param0, boolean param1) {
         if (param0 != 20983) {
           return;
         }

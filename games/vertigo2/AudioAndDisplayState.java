@@ -23,7 +23,7 @@ final class AudioAndDisplayState {
         }
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void updateInGameLobbyAndPlayerMenus(int param0, boolean param1) {
         int stackIn_3_0;
         int stackIn_3_1;
         int stackIn_3_2;
@@ -78,7 +78,7 @@ final class AudioAndDisplayState {
           stackIn_9_11 = (LevelRenderer.field_b) || (PacketBuffer.field_q);
           HashNoiseTextureFilter.updateLobbyInterfaceWithIntGuard(stackIn_3_0, stackIn_3_1, stackIn_3_2 != 0, stackIn_3_3, stackIn_3_4, stackIn_4_5, stackIn_7_6, stackIn_7_7, stackIn_7_8, stackIn_7_9, stackIn_7_10, stackIn_9_11);
         } else {
-          if (LobbyPreviewResources.a(-3, BezierTexturePrimitive.field_j.field_Qb)) {
+          if (LobbyPreviewResources.isTwoPlayerRoom(-3, BezierTexturePrimitive.field_j.field_Qb)) {
             var2 = 1;
             stackIn_44_0 = 109;
             stackIn_44_1 = 13;
@@ -141,7 +141,7 @@ final class AudioAndDisplayState {
         field_e = null;
         field_f = null;
         if (param0 > -122) {
-          AudioAndDisplayState.a(-5, false);
+          AudioAndDisplayState.updateInGameLobbyAndPlayerMenus(-5, false);
         }
     }
 

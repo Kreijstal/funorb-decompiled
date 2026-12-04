@@ -315,7 +315,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
     final void finishTextureConfiguration(int param0) {
         this.updateTextureLightDirection(4096);
         if (param0 >= -98) {
-          BumpLightingTextureFilter.g(40);
+          BumpLightingTextureFilter.showPendingRoomRemovalNotice(40);
         }
     }
 
@@ -359,7 +359,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
         }
     }
 
-    final static void g(int param0) {
+    final static void showPendingRoomRemovalNotice(int param0) {
         String var3 = null;
         if (param0 < 9) {
           int[] var2 = (int[]) null;
@@ -424,7 +424,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
         }
     }
 
-    final static void d(int param0, int param1) {
+    final static void sendCampaignProgressRequest(int param0, int param1) {
         BitPacketBuffer var2 = LobbyRoom.field_Wb;
         var2.writeCipheredByte(param1, param0 + 120);
         if (param0 != 0) {
@@ -438,20 +438,20 @@ final class BumpLightingTextureFilter extends TextureOperator {
         field_z = null;
         field_H = null;
         if (!param0) {
-          BumpLightingTextureFilter.g(-111);
+          BumpLightingTextureFilter.showPendingRoomRemovalNotice(-111);
         }
         field_B = null;
         field_C = null;
         field_A = null;
     }
 
-    final static SpriteSheetLoader a(int param0, boolean param1) {
+    final static SpriteSheetLoader queueCampaignProgressRequest(int param0, boolean param1) {
         SpriteSheetLoader var2 = new SpriteSheetLoader();
         LobbyAndChatMessages.field_h.addFirst(var2, !param1 ? true : false);
         if (!param1) {
           field_C = (int[]) null;
         }
-        BumpLightingTextureFilter.d(0, param0);
+        BumpLightingTextureFilter.sendCampaignProgressRequest(0, param0);
         return var2;
     }
 
@@ -508,7 +508,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
           }
         }
         if (param1 <= 91) {
-          BumpLightingTextureFilter.d(-50, 65);
+          BumpLightingTextureFilter.sendCampaignProgressRequest(-50, 65);
         }
         return var18;
     }

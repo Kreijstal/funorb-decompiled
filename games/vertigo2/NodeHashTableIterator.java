@@ -132,7 +132,7 @@ final class NodeHashTableIterator implements Iterator {
         return var1;
     }
 
-    final static boolean a(int param0, int param1, int param2) {
+    final static boolean handleChatComposerTextKey(int param0, int param1, int param2) {
         StringBuilder discarded$0 = null;
         int var3;
         int var4;

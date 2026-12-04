@@ -9,7 +9,7 @@ final class FlipTextureFilter extends TextureOperator {
     static boolean field_C;
     static String field_A;
 
-    final static void g(int param0) {
+    final static void checkStartupFlagGuard(int param0) {
         if (param0 != 1) {
           field_E = true;
         }

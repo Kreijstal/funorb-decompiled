@@ -14,7 +14,7 @@ final class IsaacCipher {
     static String[] field_h;
     private int field_d;
 
-    final static boolean b(byte param0) {
+    final static boolean isAccountNameValidationPending(byte param0) {
         int var1 = -29 % ((param0 + 65) / 52);
         return LoginFlowResources.field_b == ArrayWidgetContainer.field_F ? true : false;
     }

@@ -30,7 +30,7 @@ final class ContactListInput {
         }
     }
 
-    final static SocialListPlayerRow a(boolean param0, boolean param1, int param2) {
+    final static SocialListPlayerRow updateFriendListRows(boolean param0, boolean param1, int param2) {
         ScrollableWidgetPane stackIn_4_0;
         int stackIn_4_1;
         int stackIn_4_2;
@@ -75,7 +75,7 @@ final class ContactListInput {
           var3_int = ((ScrollableWidgetPane) (Object) stackIn_4_0).layoutContentAndPollScroll(stackIn_4_1, stackIn_4_2, stackIn_4_3, stackIn_5_4, -5, 2 + Archive.field_f) ? 1 : 0;
           var4 = ExternalTextureFilter.field_D.field_Mb.field_M;
           if (param0) {
-            ContactListInput.a(true, true, 108);
+            ContactListInput.updateFriendListRows(true, true, 108);
           }
           boolean decompiledFrameCompleted0 = true;
           var5 = null;

@@ -344,12 +344,12 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             if (param1 != this.field_K) {
               if (this.field_G == param1) {
                 if (this.field_N) {
-                  ArchiveRequest.h(-128);
+                  ArchiveRequest.requestQuitToWebsite(-128);
                 } else {
                   if (this.field_R) {
-                    VertexNormalAccumulator.b((byte) 81);
+                    VertexNormalAccumulator.showGuestPlayConfirmation((byte) 81);
                   } else {
-                    StrongCacheEntry.a(true);
+                    StrongCacheEntry.showConnectingAccountAction(true);
                   }
                 }
               }

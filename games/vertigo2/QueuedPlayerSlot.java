@@ -28,7 +28,7 @@ final class QueuedPlayerSlot extends IntrusiveNode {
         field_s = null;
     }
 
-    final static void a(int param0, int param1, boolean param2) {
+    final static void setExpandedLobbyRoomPlayers(int param0, int param1, boolean param2) {
         LobbyRoom var6 = null;
         LobbyRoom var7 = null;
         BitPacketBuffer var4 = null;
@@ -48,7 +48,7 @@ final class QueuedPlayerSlot extends IntrusiveNode {
         if (param2) {
           return;
         }
-        QueuedPlayerSlot.a(-112, 53, true);
+        QueuedPlayerSlot.setExpandedLobbyRoomPlayers(-112, 53, true);
     }
 
     static {

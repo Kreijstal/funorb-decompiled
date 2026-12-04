@@ -11,7 +11,7 @@ final class ContactNamePrompt extends UiPanel {
     private int field_Ob;
     static PlayerContextMenu field_Lb;
 
-    private final boolean l(int param0) {
+    private final boolean handleContactNameKey(int param0) {
         StringBuilder discarded$15 = null;
         StringBuilder discarded$16 = null;
         StringBuilder discarded$17 = null;
@@ -58,7 +58,7 @@ final class ContactNamePrompt extends UiPanel {
                 }
               }
               if (param0 != 1) {
-                discarded$18 = this.l(-66);
+                discarded$18 = this.handleContactNameKey(-66);
               }
               if (84 == DebouncedFieldValidator.field_f) {
                 if (0 >= this.field_Kb.length()) {
@@ -77,7 +77,7 @@ final class ContactNamePrompt extends UiPanel {
             if (ReflectionCheckRequest.isAsciiLetter((char) var2, (byte) -109)) {
               discarded$19 = this.field_Kb.append((char) var2);
               if (param0 != 1) {
-                discarded$20 = this.l(-66);
+                discarded$20 = this.handleContactNameKey(-66);
               }
               if (84 == DebouncedFieldValidator.field_f) {
                 if (0 >= this.field_Kb.length()) {
@@ -95,7 +95,7 @@ final class ContactNamePrompt extends UiPanel {
             if (ArchiveProvider.isAsciiDigit(false, (char) var2)) {
               discarded$21 = this.field_Kb.append((char) var2);
               if (param0 != 1) {
-                discarded$22 = this.l(-66);
+                discarded$22 = this.handleContactNameKey(-66);
               }
               if (84 == DebouncedFieldValidator.field_f) {
                 if (0 >= this.field_Kb.length()) {
@@ -112,7 +112,7 @@ final class ContactNamePrompt extends UiPanel {
             }
           }
           if (param0 != 1) {
-            discarded$23 = this.l(-66);
+            discarded$23 = this.handleContactNameKey(-66);
             if (84 == DebouncedFieldValidator.field_f) {
               if (0 >= this.field_Kb.length()) {
                 this.field_Ob = 1;
@@ -157,7 +157,7 @@ final class ContactNamePrompt extends UiPanel {
             }
             return true;
           }
-          discarded$14 = this.l(-66);
+          discarded$14 = this.handleContactNameKey(-66);
           if (84 == DebouncedFieldValidator.field_f) {
             if (0 >= this.field_Kb.length()) {
               this.field_Ob = 1;
@@ -179,7 +179,7 @@ final class ContactNamePrompt extends UiPanel {
           if (ReflectionCheckRequest.isAsciiLetter((char) var2Lifetime1, (byte) -109)) {
             discarded$9 = this.field_Kb.append((char) var2Lifetime1);
             if (param0 != 1) {
-              discarded$10 = this.l(-66);
+              discarded$10 = this.handleContactNameKey(-66);
             }
             if (84 == DebouncedFieldValidator.field_f) {
               if (0 >= this.field_Kb.length()) {
@@ -197,7 +197,7 @@ final class ContactNamePrompt extends UiPanel {
           if (ArchiveProvider.isAsciiDigit(false, (char) var2Lifetime1)) {
             discarded$12 = this.field_Kb.append((char) var2Lifetime1);
             if (param0 != 1) {
-              discarded$13 = this.l(-66);
+              discarded$13 = this.handleContactNameKey(-66);
             }
             if (84 == DebouncedFieldValidator.field_f) {
               if (0 >= this.field_Kb.length()) {
@@ -213,7 +213,7 @@ final class ContactNamePrompt extends UiPanel {
             return true;
           }
           if (param0 != 1) {
-            discarded$11 = this.l(-66);
+            discarded$11 = this.handleContactNameKey(-66);
             if (84 == DebouncedFieldValidator.field_f) {
               if (0 >= this.field_Kb.length()) {
                 this.field_Ob = 1;
@@ -250,7 +250,7 @@ final class ContactNamePrompt extends UiPanel {
             }
           }
           if (param0 != 1) {
-            discarded$8 = this.l(-66);
+            discarded$8 = this.handleContactNameKey(-66);
           }
           if (84 == DebouncedFieldValidator.field_f) {
             if (0 >= this.field_Kb.length()) {
@@ -268,7 +268,7 @@ final class ContactNamePrompt extends UiPanel {
         if (ReflectionCheckRequest.isAsciiLetter((char) var2Lifetime1, (byte) -109)) {
           discarded$0 = this.field_Kb.append((char) var2Lifetime1);
           if (param0 != 1) {
-            discarded$1 = this.l(-66);
+            discarded$1 = this.handleContactNameKey(-66);
           }
           if (84 == DebouncedFieldValidator.field_f) {
             if (0 >= this.field_Kb.length()) {
@@ -286,7 +286,7 @@ final class ContactNamePrompt extends UiPanel {
         if (ArchiveProvider.isAsciiDigit(false, (char) var2Lifetime1)) {
           discarded$2 = this.field_Kb.append((char) var2Lifetime1);
           if (param0 != 1) {
-            discarded$3 = this.l(-66);
+            discarded$3 = this.handleContactNameKey(-66);
             if (84 == DebouncedFieldValidator.field_f) {
               if (0 >= this.field_Kb.length()) {
                 this.field_Ob = 1;
@@ -327,7 +327,7 @@ final class ContactNamePrompt extends UiPanel {
           }
           return true;
         }
-        discarded$4 = this.l(-66);
+        discarded$4 = this.handleContactNameKey(-66);
         if (84 == DebouncedFieldValidator.field_f) {
           if (0 >= this.field_Kb.length()) {
             this.field_Ob = 1;
@@ -495,7 +495,7 @@ final class ContactNamePrompt extends UiPanel {
           if (PlayerNameAndMenuSupport.field_d == null) {
             return false;
           }
-          if (PlayerNameAndMenuSupport.field_d.l(1)) {
+          if (PlayerNameAndMenuSupport.field_d.handleContactNameKey(1)) {
             return true;
           }
           return false;
@@ -503,7 +503,7 @@ final class ContactNamePrompt extends UiPanel {
         if (PlayerNameAndMenuSupport.field_d == null) {
           return false;
         }
-        if (PlayerNameAndMenuSupport.field_d.l(1)) {
+        if (PlayerNameAndMenuSupport.field_d.handleContactNameKey(1)) {
           return true;
         }
         return false;

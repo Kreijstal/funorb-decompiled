@@ -559,7 +559,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         if (param1 != ~MouseClickAndLobbyFrameState.field_c &&
           var4 == 0) {
           param0 = false;
-          LobbyThemeAndLeaderboardSupport.a(9110);
+          LobbyThemeAndLeaderboardSupport.dismissQuickChatMenu(9110);
         }
         if (param0) {
           TextureOperator.field_n.processPickedMenuOptions(param2, 538, param3);

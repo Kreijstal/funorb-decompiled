@@ -293,7 +293,7 @@ final class MatchSession {
             if (-1 != var5Lifetime3 &&
               this.field_j == 2 &&
               this.field_B &&
-              LobbyThemeAndLeaderboardSupport.a((byte) -121, 0) &&
+              LobbyThemeAndLeaderboardSupport.isGameOptionEnabled((byte) -121, 0) &&
               this.field_l[var5Lifetime3].hasSkullMarker((byte) 72)) {
             }
             if (this.hasReachedLevelLimit(-3317)) {

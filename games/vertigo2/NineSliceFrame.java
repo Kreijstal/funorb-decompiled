@@ -23,7 +23,7 @@ final class NineSliceFrame {
     final void drawFrame(int param0, int param1, int param2, int param3, int param4) {
         NineSliceRenderer.drawNineSliceFrame(param0, param2, (byte) 116, this.field_e, param3, param1);
         if (param4 > -55) {
-          NineSliceFrame.a(-42, 20);
+          NineSliceFrame.sendEmptyClientRequest(-42, 20);
         }
     }
 
@@ -35,13 +35,13 @@ final class NineSliceFrame {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2) {
+    final static boolean handleChatComposerCommandKey(int param0, int param1, int param2) {
         String var4 = null;
         String var4Lifetime1;
         String var4Lifetime2;
         String var4Lifetime1Lifetime1;
         if (param2 != 19297) {
-          NineSliceFrame.a(-127, -8);
+          NineSliceFrame.sendEmptyClientRequest(-127, -8);
         }
         int var3 = null != MultiplayerRejectionOverlayState.field_d ? 1 : 0;
         if (DebouncedFieldValidator.field_f == 9) {
@@ -121,7 +121,7 @@ final class NineSliceFrame {
         return false;
     }
 
-    final static void a(int param0, int param1) {
+    final static void sendEmptyClientRequest(int param0, int param1) {
         BitPacketBuffer var2 = null;
         BitPacketBuffer var2Lifetime1;
         if (param1 > 17) {
@@ -131,7 +131,7 @@ final class NineSliceFrame {
           var2.writeByte(0, 99);
           return;
         }
-        NineSliceFrame.a(-79, -52);
+        NineSliceFrame.sendEmptyClientRequest(-79, -52);
         var2Lifetime1 = LobbyRoom.field_Wb;
         var2Lifetime1.writeCipheredByte(param0, 118);
         var2Lifetime1.writeByte(1, 112);

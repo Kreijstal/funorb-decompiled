@@ -17,7 +17,7 @@ final class StartupProgressAndChatButton {
         }
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4, int param5, int param6, int param7) {
+    final static void fillInBoundsBorderedEllipse(int param0, int param1, int param2, byte param3, int param4, int param5, int param6, int param7) {
         int var8_int = 0;
         int var9 = 0;
         int var10 = 0;

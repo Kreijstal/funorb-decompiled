@@ -29,7 +29,7 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void drawLobbyPanelOverlays(int param0, boolean param1) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {

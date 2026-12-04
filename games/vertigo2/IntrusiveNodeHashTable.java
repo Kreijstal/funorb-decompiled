@@ -147,7 +147,7 @@ final class IntrusiveNodeHashTable {
         try {
           var3_int = -22 / ((-54 - param2) / 34);
           var4 = (String) null;
-          stackIn_1_0 = RasterTextOverlay.a(false, 0, param0, 0, (String) null, false, param1);
+          stackIn_1_0 = RasterTextOverlay.pollAccountCreationProtocol(false, 0, param0, 0, (String) null, false, param1);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

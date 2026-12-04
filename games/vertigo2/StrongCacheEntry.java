@@ -19,7 +19,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void showConnectingAccountAction(boolean param0) {
         DialogMessagePane.setPendingAccountAction(-14, 4);
         if (!param0) {
           CharSequence[] var2 = (CharSequence[]) null;
@@ -144,7 +144,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             }
             var3_int = 1;
             if (param2 == 10) {
-              SpriteOffsetsAndLobbyNotice.a((byte) 83);
+              SpriteOffsetsAndLobbyNotice.showAccountNameDialog((byte) 83);
               var3_int = 0;
             }
             if (var3_int != 0) {

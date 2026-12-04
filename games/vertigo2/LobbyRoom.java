@@ -68,9 +68,9 @@ final class LobbyRoom extends UiPanel {
         this.field_fc = new byte[param0];
     }
 
-    final boolean k(int param0) {
+    final boolean isUnlinkedLobbyRoom(int param0) {
         if (param0 != 4043) {
-          this.k(22);
+          this.isUnlinkedLobbyRoom(22);
         }
         return !this.isSecondaryLinked(param0 ^ -3977) ? true : false;
     }

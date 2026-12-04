@@ -27,7 +27,7 @@ final class MeshRasterAndLobbyResources {
         SecondaryNodeDeque.field_a = param1;
     }
 
-    final static void a(int param0, int param1, int param2, SoftwareMesh param3, int param4, int param5, int param6, int param7) {
+    final static void drawLitStartupMeshFaces(int param0, int param1, int param2, SoftwareMesh param3, int param4, int param5, int param6, int param7) {
         int stackIn_17_0 = 0;
         int[] stackIn_19_0 = null;
         int stackIn_20_1 = 0;

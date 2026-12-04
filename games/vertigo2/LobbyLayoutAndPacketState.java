@@ -101,13 +101,13 @@ final class LobbyLayoutAndPacketState {
               stackIn_77_0 = 0;
             }
             var2 = stackIn_77_0;
-            stackIn_82_0 = (param0) && (GrayscaleAverageTextureFilter.h(param1 + 16109)) && (var2 == 0);
+            stackIn_82_0 = (param0) && (GrayscaleAverageTextureFilter.shouldUpdateFocusedLobbyInput(param1 + 16109)) && (var2 == 0);
             ArchiveIndex.drawLobbyInterface(stackIn_82_0, 11182);
             if (var2 == 0) {
               return;
             }
             stackIn_87_0 = 100;
-            stackIn_88_1 = (param0) && (GrayscaleAverageTextureFilter.h(-121));
+            stackIn_88_1 = (param0) && (GrayscaleAverageTextureFilter.shouldUpdateFocusedLobbyInput(-121));
             StartupLogoLightingResources.updateClientPanelStackWithIntGuard(stackIn_87_0, stackIn_88_1);
           }
           return;
@@ -126,16 +126,16 @@ final class LobbyLayoutAndPacketState {
             ArchiveIndex.drawLobbyInterface(false, 11182);
             if (var2Lifetime1 != 0) {
               stackIn_17_0 = 100;
-              stackIn_18_1 = (param0) && (GrayscaleAverageTextureFilter.h(-121));
+              stackIn_18_1 = (param0) && (GrayscaleAverageTextureFilter.shouldUpdateFocusedLobbyInput(-121));
               StartupLogoLightingResources.updateClientPanelStackWithIntGuard(stackIn_17_0, stackIn_18_1);
             }
             return;
           }
-          if (!GrayscaleAverageTextureFilter.h(param1 + 16109)) {
+          if (!GrayscaleAverageTextureFilter.shouldUpdateFocusedLobbyInput(param1 + 16109)) {
             ArchiveIndex.drawLobbyInterface(false, 11182);
             if (var2Lifetime1 != 0) {
               stackIn_27_0 = 100;
-              stackIn_28_1 = (param0) && (GrayscaleAverageTextureFilter.h(-121));
+              stackIn_28_1 = (param0) && (GrayscaleAverageTextureFilter.shouldUpdateFocusedLobbyInput(-121));
               StartupLogoLightingResources.updateClientPanelStackWithIntGuard(stackIn_27_0, stackIn_28_1);
             }
             return;
@@ -143,30 +143,30 @@ final class LobbyLayoutAndPacketState {
           ArchiveIndex.drawLobbyInterface((var2Lifetime1 == 0), 11182);
           if (var2Lifetime1 != 0) {
             stackIn_39_0 = 100;
-            stackIn_40_1 = (param0) && (GrayscaleAverageTextureFilter.h(-121));
+            stackIn_40_1 = (param0) && (GrayscaleAverageTextureFilter.shouldUpdateFocusedLobbyInput(-121));
             StartupLogoLightingResources.updateClientPanelStackWithIntGuard(stackIn_39_0, stackIn_40_1);
           }
           return;
         }
         if (!MouseWheelInput.field_a) {
           var2Lifetime2 = 0;
-          stackIn_48_0 = (param0) && (GrayscaleAverageTextureFilter.h(param1 + 16109)) && (var2Lifetime2 == 0);
+          stackIn_48_0 = (param0) && (GrayscaleAverageTextureFilter.shouldUpdateFocusedLobbyInput(param1 + 16109)) && (var2Lifetime2 == 0);
           ArchiveIndex.drawLobbyInterface(stackIn_48_0, 11182);
           if (var2Lifetime2 != 0) {
             stackIn_53_0 = 100;
-            stackIn_54_1 = (param0) && (GrayscaleAverageTextureFilter.h(-121));
+            stackIn_54_1 = (param0) && (GrayscaleAverageTextureFilter.shouldUpdateFocusedLobbyInput(-121));
             StartupLogoLightingResources.updateClientPanelStackWithIntGuard(stackIn_53_0, stackIn_54_1);
           }
           return;
         }
         var2Lifetime3 = 1;
-        stackIn_61_0 = (param0) && (GrayscaleAverageTextureFilter.h(param1 + 16109)) && (var2Lifetime3 == 0);
+        stackIn_61_0 = (param0) && (GrayscaleAverageTextureFilter.shouldUpdateFocusedLobbyInput(param1 + 16109)) && (var2Lifetime3 == 0);
         ArchiveIndex.drawLobbyInterface(stackIn_61_0, 11182);
         if (var2Lifetime3 == 0) {
           return;
         }
         stackIn_66_0 = 100;
-        stackIn_67_1 = (param0) && (GrayscaleAverageTextureFilter.h(-121));
+        stackIn_67_1 = (param0) && (GrayscaleAverageTextureFilter.shouldUpdateFocusedLobbyInput(-121));
         StartupLogoLightingResources.updateClientPanelStackWithIntGuard(stackIn_66_0, stackIn_67_1);
     }
 

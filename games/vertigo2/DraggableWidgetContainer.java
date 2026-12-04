@@ -26,7 +26,7 @@ final class DraggableWidgetContainer extends WidgetWrapper {
     final static void playIndexedGameSample(int param0, int param1, int param2, int param3) {
         ContactListInput.playSoundEffectAtRate((byte) -88, LobbyThemeAndLeaderboardSupport.field_b[param2][param3], param1);
         if (param0 != 1) {
-          DraggableWidgetContainer.a(105, 55, -99, true, (String) null, 34L);
+          DraggableWidgetContainer.sendPlayerReportPacket(105, 55, -99, true, (String) null, 34L);
         }
     }
 
@@ -210,7 +210,7 @@ final class DraggableWidgetContainer extends WidgetWrapper {
         return SpriteArchiveAndClientClock.correctedCurrentTimeMillis(57) - LobbyAndLoginResources.field_b;
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3, String param4, long param5) {
+    final static void sendPlayerReportPacket(int param0, int param1, int param2, boolean param3, String param4, long param5) {
         int var7_int = 0;
         try {
           LobbyRoom.field_Wb.writeCipheredByte(param0, 127);

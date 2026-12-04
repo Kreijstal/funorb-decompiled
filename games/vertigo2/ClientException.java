@@ -256,7 +256,7 @@ final class ClientException extends RuntimeException {
             }
             boolean decompiledFrameRemainder0 = true;
             var13.field_Sb.field_S = var21;
-            if (!var13.isLobbyActionUnavailable(15)) {
+            if (!var13.isUnlinkedLobbyPlayer(15)) {
               var24_int = 16764006;
               var25_int = 16777215;
               if (var5_int != 0 &&
@@ -363,7 +363,7 @@ final class ClientException extends RuntimeException {
               param1.field_Nb.positionWidgetBelow((byte) 8, (UiPanel) (var11), var13, 2);
             }
             if (0 != var13.field_tb &&
-              !var13.isLobbyActionUnavailable(15)) {
+              !var13.isUnlinkedLobbyPlayer(15)) {
               if (var13.field_Tb.field_tb == 0) {
                 if (var13.field_Lb.field_tb != 0) {
                   PacketBuffer.writeLongPayloadPacket(var13.field_Pb, param4, (byte) -128);
@@ -376,7 +376,7 @@ final class ClientException extends RuntimeException {
             }
             var11 = var13;
             if (var13.field_G) {
-              if (var13.isLobbyActionUnavailable(15)) {
+              if (var13.isUnlinkedLobbyPlayer(15)) {
                 var13 = (LobbyPlayerRow) (var10.nextBackward(84));
                 continue;
               }

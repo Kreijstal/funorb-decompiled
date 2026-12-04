@@ -28,7 +28,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void rasterizeClippedSolidEllipse(boolean param0, int param1, int param2, int param3, int param4, int param5) {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;
@@ -129,7 +129,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void updateRematchActionLabel(boolean param0) {
         int var2;
         var2 = Vertigo2.field_L ? 1 : 0;
         if (!param0) {
@@ -239,11 +239,11 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(java.math.BigInteger param0, PacketBuffer param1, java.math.BigInteger param2, int param3, PacketBuffer param4) {
+    final static void appendEncryptedPacketPayload(java.math.BigInteger param0, PacketBuffer param1, java.math.BigInteger param2, int param3, PacketBuffer param4) {
         try {
           if (param3 != 12) {
             PacketBuffer var6 = (PacketBuffer) null;
-            StatefulWidgetRenderer.a((java.math.BigInteger) null, (PacketBuffer) null, (java.math.BigInteger) null, 66, (PacketBuffer) null);
+            StatefulWidgetRenderer.appendEncryptedPacketPayload((java.math.BigInteger) null, (PacketBuffer) null, (java.math.BigInteger) null, 66, (PacketBuffer) null);
           }
           AccountPacketAndNumericSupport.writeEncryptedAccountPayload(param2, param0, param4.payload, 0, param4.position, (byte) 63, param1);
         } catch (RuntimeException runtimeException) {
@@ -411,9 +411,9 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
         RuntimeException var21 = null;
         try {
           if (param10 <= 14) {
-            StatefulWidgetRenderer.a(true, -13, -58, 72, 60, -124);
+            StatefulWidgetRenderer.rasterizeClippedSolidEllipse(true, -13, -58, 72, 60, -124);
           }
-          CrossPatternTextureFilter.a(param11, param3, param15, (byte) -99);
+          CrossPatternTextureFilter.configureClientNoticeFonts(param11, param3, param15, (byte) -99);
           ViewportSizingController.setSceneViewportBounds(param13, (byte) 77, param14, param5, param18);
           ChatMessage.setMenuTextAnchor(param20, param8, 55);
           RoomPlayerListAndSpriteSupport.configureNoticeFrameStyles(param4, param9, 1516482162, param17, param12, param1);

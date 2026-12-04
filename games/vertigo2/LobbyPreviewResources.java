@@ -7,7 +7,7 @@ final class LobbyPreviewResources {
     static Sprite[][] field_d;
     static int[] field_c;
 
-    final static boolean a(int param0, int param1) {
+    final static boolean isTwoPlayerRoom(int param0, int param1) {
         if (param0 == -3) {
           return param1 == 2 ? true : false;
         }

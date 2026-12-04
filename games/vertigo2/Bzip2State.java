@@ -40,7 +40,7 @@ final class Bzip2State {
     byte[] field_c;
     byte[] field_j;
 
-    final static void a(int param0) {
+    final static void clearMeshDepthBucketCounts(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
