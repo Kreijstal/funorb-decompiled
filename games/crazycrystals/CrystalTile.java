@@ -36,8 +36,8 @@ final class CrystalTile extends TileOverlay implements Cloneable {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (gm.a(param2, param3, param0, param1)) {
-            stackIn_4_0 = KeyCountStep.c(0);
+          if (gm.decodeArchivedSpriteSheet(param2, param3, param0, param1)) {
+            stackIn_4_0 = KeyCountStep.createDecodedRgbOrArgbSprites(0);
             return stackIn_4_0;
           }
           stackIn_2_0 = null;

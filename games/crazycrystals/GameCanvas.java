@@ -58,9 +58,9 @@ final class GameCanvas extends java.awt.Canvas {
             ResourceArchive var6 = (ResourceArchive) null;
             GameCanvas.a((byte) 43, (ResourceArchive) null, false, (ResourceArchive) null, (ResourceArchive) null);
           }
-          gk.field_e = lc.a("", (byte) 51);
-          gk.field_e.a(106, false);
-          e.a(4, param1, param4, param3);
+          gk.field_e = lc.createNameAvailabilityCheck("", (byte) 51);
+          gk.field_e.completeNameAvailabilityCheck(106, false);
+          NameAvailabilityCheck.a(4, param1, param4, param3);
           hm.a(-3121);
           sg.field_b = SocketConnector.field_e;
           lc.field_c = SocketConnector.field_e;

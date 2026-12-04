@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fk extends DefaultTextWidgetRenderer {
+final class StyledWidgetRenderer extends DefaultTextWidgetRenderer {
     static int field_u;
     static int field_v;
     static String field_q;
     static String field_t;
     static PcmSample[] field_x;
-    private pm field_w;
+    private WidgetStateStyle field_w;
     static int field_s;
     static String field_y;
-    private pm[] field_r;
+    private WidgetStateStyle[] field_r;
 
     public static void clearStaticReferences(int param0) {
         field_t = null;
@@ -22,16 +22,16 @@ final class fk extends DefaultTextWidgetRenderer {
         }
     }
 
-    fk(fk param0, boolean param1) {
+    StyledWidgetRenderer(StyledWidgetRenderer param0, boolean param1) {
         this();
         try {
-          param0.a(this, 6, param1);
+          param0.copyStateStylesTo(this, 6, param1);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "fk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final static ce a(boolean param0, String param1) {
+    final static ce findContactByDisplayName(boolean param0, String param1) {
         String var2 = null;
         ce var3 = null;
         String var4 = null;
@@ -84,24 +84,24 @@ final class fk extends DefaultTextWidgetRenderer {
         }
     }
 
-    public fk() {
-        this.field_r = new pm[6];
-        this.field_w = new pm();
-        pm dupTemp$0 = new pm();
+    public StyledWidgetRenderer() {
+        this.field_r = new WidgetStateStyle[6];
+        this.field_w = new WidgetStateStyle();
+        WidgetStateStyle dupTemp$0 = new WidgetStateStyle();
         this.field_r[0] = dupTemp$0;
-        pm var1 = dupTemp$0;
-        var1.a(0);
+        WidgetStateStyle var1 = dupTemp$0;
+        var1.resetAppearance(0);
     }
 
-    final void a(int param0, int param1, RgbSprite[] param2) {
+    final void setStateFrameSprites(int param0, int param1, RgbSprite[] param2) {
         int var4_int = 0;
         try {
           var4_int = param0;
           if (this.field_r[var4_int] == null) {
-            this.field_r[var4_int] = new pm();
+            this.field_r[var4_int] = new WidgetStateStyle();
           }
           if (param1 != 0) {
-            this.field_r = (pm[]) null;
+            this.field_r = (WidgetStateStyle[]) null;
           }
           this.field_r[param0].field_k = param2;
         } catch (RuntimeException runtimeException) {
@@ -109,12 +109,12 @@ final class fk extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(RgbSprite[] param0, int param1) {
+    final void setFrameSpritesForStates(RgbSprite[] param0, int param1) {
         int var4 = 0;
-        pm[] var3 = null;
-        pm var5 = null;
+        WidgetStateStyle[] var3 = null;
+        WidgetStateStyle var5 = null;
         int var6 = 0;
-        pm[] var7 = null;
+        WidgetStateStyle[] var7 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -145,18 +145,18 @@ final class fk extends DefaultTextWidgetRenderer {
         }
     }
 
-    private final void a(fk param0, int param1, boolean param2) {
+    private final void copyStateStylesTo(StyledWidgetRenderer param0, int param1, boolean param2) {
         int var4_int = 0;
-        pm dupTemp$0 = null;
-        pm stackIn_10_0 = null;
-        pm stackIn_11_1 = null;
+        WidgetStateStyle dupTemp$0 = null;
+        WidgetStateStyle stackIn_10_0 = null;
+        WidgetStateStyle stackIn_11_1 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
-        pm var5 = null;
-        pm var6 = null;
+        WidgetStateStyle var5 = null;
+        WidgetStateStyle var6 = null;
         int var7 = 0;
         var7 = CrazyCrystals.field_B;
         try {
@@ -173,13 +173,13 @@ final class fk extends DefaultTextWidgetRenderer {
                 var6 = param0.field_r[var4_int];
                 stackIn_10_0 = var5;
                 if (var6 == null) {
-                  dupTemp$0 = new pm();
+                  dupTemp$0 = new WidgetStateStyle();
                   param0.field_r[var4_int] = dupTemp$0;
                   stackIn_11_1 = dupTemp$0;
                 } else {
                   stackIn_11_1 = var6;
                 }
-                ((pm) (Object) stackIn_10_0).a(stackIn_11_1, -127);
+                ((WidgetStateStyle) (Object) stackIn_10_0).copyStyleTo(stackIn_11_1, -127);
               }
             }
             return;
@@ -200,12 +200,12 @@ final class fk extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(RgbSprite param0, int param1) {
+    final void setContentSpriteForStates(RgbSprite param0, int param1) {
         int var4 = 0;
-        pm[] var3 = null;
-        pm var5 = null;
+        WidgetStateStyle[] var3 = null;
+        WidgetStateStyle var5 = null;
         int var6 = 0;
-        pm[] var7 = null;
+        WidgetStateStyle[] var7 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -214,7 +214,7 @@ final class fk extends DefaultTextWidgetRenderer {
         var6 = CrazyCrystals.field_B;
         try {
           if (param1 != -13869) {
-            this.a((byte) 78, -108);
+            this.createStateStyle((byte) 78, -108);
           }
           var7 = this.field_r;
           var3 = var7;
@@ -239,9 +239,9 @@ final class fk extends DefaultTextWidgetRenderer {
         }
     }
 
-    final pm a(byte param0, int param1) {
+    final WidgetStateStyle createStateStyle(byte param0, int param1) {
         int var3 = 2 / ((param0 + 73) / 46);
-        pm dupTemp$0 = new pm();
+        WidgetStateStyle dupTemp$0 = new WidgetStateStyle();
         this.field_r[param1] = dupTemp$0;
         return dupTemp$0;
     }
@@ -253,13 +253,13 @@ final class fk extends DefaultTextWidgetRenderer {
         String stackIn_36_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var6 = null;
-        pm var7 = null;
-        pm var9 = null;
+        WidgetStateStyle var7 = null;
+        WidgetStateStyle var9 = null;
         InteractiveWidget var10 = null;
-        pm var11 = null;
-        pm var12 = null;
-        pm var13 = null;
-        pm var14 = null;
+        WidgetStateStyle var11 = null;
+        WidgetStateStyle var12 = null;
+        WidgetStateStyle var13 = null;
+        WidgetStateStyle var14 = null;
         try {
           if (param1) {
             return;
@@ -275,24 +275,24 @@ final class fk extends DefaultTextWidgetRenderer {
             param4 = param4 & var10.field_x;
           }
           var7 = this.field_r[0];
-          this.field_w.a(0);
-          var7.a(this, param0, -101, param3, param2, this.field_w);
+          this.field_w.resetAppearance(0);
+          var7.applyStyleOverrides(this, param0, -101, param3, param2, this.field_w);
           if (var10 != null) {
             if (var10.field_A) {
               var11 = this.field_r[1];
               if (var11 != null) {
-                var11.a(this, param0, -49, param3, param2, this.field_w);
+                var11.applyStyleOverrides(this, param0, -49, param3, param2, this.field_w);
               }
             }
             if (var10.field_m) {
               var12 = this.field_r[3];
               if (var10.field_s != 0 &&
                 var12 != null) {
-                var12.a(this, param0, -73, param3, param2, this.field_w);
+                var12.applyStyleOverrides(this, param0, -73, param3, param2, this.field_w);
               } else {
                 var9 = this.field_r[2];
                 if (var9 != null) {
-                  var9.a(this, param0, -39, param3, param2, this.field_w);
+                  var9.applyStyleOverrides(this, param0, -39, param3, param2, this.field_w);
                 }
               }
             }
@@ -300,16 +300,16 @@ final class fk extends DefaultTextWidgetRenderer {
           if (param3.isFocused(-122)) {
             var13 = this.field_r[5];
             if (var13 != null) {
-              var13.a(this, param0, -106, param3, param2, this.field_w);
+              var13.applyStyleOverrides(this, param0, -106, param3, param2, this.field_w);
             }
           }
           if (!param4) {
             var14 = this.field_r[4];
             if (var14 != null) {
-              var14.a(this, param0, 16, param3, param2, this.field_w);
+              var14.applyStyleOverrides(this, param0, 16, param3, param2, this.field_w);
             }
           }
-          this.field_w.a(this, param2, param3, param0, 36);
+          this.field_w.drawWidgetAppearance(this, param2, param3, param0, 36);
           lg.a(1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -57,10 +57,10 @@ abstract class rl extends TileScoreTallyStep {
         int var1 = -1 % ((57 - param0) / 63);
     }
 
-    final static nd c(int param0) {
+    final static TooltipRenderer c(int param0) {
         if (null == PauseMenu.field_i) {
-          PauseMenu.field_i = new nd();
-          PauseMenu.field_i.a(AsyncUrlDownload.field_h, false);
+          PauseMenu.field_i = new TooltipRenderer();
+          PauseMenu.field_i.initializeTooltipAndWidgetStyles(AsyncUrlDownload.field_h, false);
           PauseMenu.field_i.field_l = 6;
           PauseMenu.field_i.field_g = 5;
           PauseMenu.field_i.field_c = 7697781;
@@ -72,12 +72,12 @@ abstract class rl extends TileScoreTallyStep {
           if (param0 == -9918) {
             return PauseMenu.field_i;
           }
-          return (nd) null;
+          return (TooltipRenderer) null;
         }
         if (param0 == -9918) {
           return PauseMenu.field_i;
         }
-        return (nd) null;
+        return (TooltipRenderer) null;
     }
 
     final static int c(byte param0) {

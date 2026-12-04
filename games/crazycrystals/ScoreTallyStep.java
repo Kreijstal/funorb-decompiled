@@ -44,7 +44,7 @@ abstract class ScoreTallyStep {
 
     final static void a(int param0, PlatformTaskDispatcher param1, int param2, int param3, int param4, int param5, String param6, int param7, int param8) {
         try {
-          fk.field_v = param5;
+          StyledWidgetRenderer.field_v = param5;
           em.field_g = param6;
           WallTile.field_x = param8;
           EarthTile.field_q = param2;

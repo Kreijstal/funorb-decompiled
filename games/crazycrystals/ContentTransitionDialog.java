@@ -262,12 +262,12 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               var9.setColor(java.awt.Color.white);
               var9.drawString(param0, var7 + (304 - 6 * param0.length()) / 2, 22 + var8);
             }
-            if (nd.field_o == null) {
+            if (TooltipRenderer.field_o == null) {
               return;
             }
             var9.setFont(KeyRevealStep.field_i);
             var9.setColor(java.awt.Color.white);
-            var9.drawString(nd.field_o, SocketArchiveNetworkClient.field_r / 2 - 6 * nd.field_o.length() / 2, rh.field_f / 2 - 26);
+            var9.drawString(TooltipRenderer.field_o, SocketArchiveNetworkClient.field_r / 2 - 6 * TooltipRenderer.field_o.length() / 2, rh.field_f / 2 - 26);
             return;
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

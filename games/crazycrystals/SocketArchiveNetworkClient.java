@@ -279,14 +279,14 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               var1.readString(110);
             }
             stackIn_22_0 = !param0;
-            var5 = fk.a(stackIn_22_0, var4_ref_String);
+            var5 = StyledWidgetRenderer.findContactByDisplayName(stackIn_22_0, var4_ref_String);
             var6 = var1.readString(122);
             var7 = fe.a(60136, (CharSequence) ((Object) var4_ref_String));
             if (var7 == null) {
               var7 = var4_ref_String;
             }
             if (null == var5) {
-              var5 = fk.a(true, var6);
+              var5 = StyledWidgetRenderer.findContactByDisplayName(true, var6);
               if (var5 != null) {
                 vl.field_d.a(var5, (long)var7.hashCode(), (byte) 125);
               }

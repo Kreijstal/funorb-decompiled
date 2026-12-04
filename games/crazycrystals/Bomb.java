@@ -466,7 +466,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
                                                 stackIn_23_4 = stackIn_22_4;
                                                 stackIn_23_5 = stackIn_22_5;
                                                 stackIn_23_6 = stackIn_22_6;
-                                                stackIn_23_7 = hj.field_b;
+                                                stackIn_23_7 = NineSliceFrame.field_b;
                                                 statePc = 23;
                                                 continue scanLoop1;
                                             }

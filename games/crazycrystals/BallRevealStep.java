@@ -112,11 +112,11 @@ final class BallRevealStep extends nf {
           return dg.field_a;
         }
         int var1 = 17 % ((param0 + 79) / 38);
-        if (!gk.field_e.b(-67)) {
-          return gk.field_e.a(120);
+        if (!gk.field_e.isComplete(-67)) {
+          return gk.field_e.getCheckedName(120);
         }
         if (sg.field_b == ResultScenePhase.field_b) {
-          return gk.field_e.a(124);
+          return gk.field_e.getCheckedName(124);
         }
         return DialogMessagePane.field_G;
     }

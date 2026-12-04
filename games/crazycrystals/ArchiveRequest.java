@@ -75,8 +75,8 @@ abstract class ArchiveRequest extends DualLinkNode {
           var9 = var23 * param0[5] + (var21 * param0[3] + var22 * param0[4]) >> 16 - DebouncedFieldValidator.field_c;
           var11 = param0[9] * var21 + (param0[10] * var22 + var23 * param0[11]) >> 16;
           var10 = var23 * param0[8] + param0[6] * var21 + var22 * param0[7] >> 16 - DebouncedFieldValidator.field_c;
-          var21 = nb.field_h;
-          var22 = nb.field_f;
+          var21 = RasterViewport.field_h;
+          var22 = RasterViewport.field_f;
           var23 = 0;
           scanLoop1: while (true) {
             if (var23 < param1.field_n) {
@@ -228,7 +228,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         this.field_n = true;
     }
 
-    final static RgbSprite[] a(int param0, int param1, ResourceArchive param2, int param3) {
+    final static RgbSprite[] loadRgbSpriteFramesById(int param0, int param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
         Object stackIn_5_0 = null;
         RgbSprite[] stackIn_7_0 = null;
@@ -240,7 +240,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           if (param3 <= 53) {
             ArchiveRequest.a((byte) 54);
           }
-          if (gm.a(param2, param0, true, param1)) {
+          if (gm.decodeArchivedSpriteSheet(param2, param0, true, param1)) {
             stackIn_7_0 = mm.a(71);
             return stackIn_7_0;
           }
@@ -318,7 +318,7 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     abstract int getProgressPercent(byte param0);
 
-    final static RgbSprite a(String param0, ResourceArchive param1, int param2, String param3) {
+    final static RgbSprite loadNamedRgbSprite(String param0, ResourceArchive param1, int param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -339,7 +339,7 @@ abstract class ArchiveRequest extends DualLinkNode {
             return stackIn_2_0;
           }
           var5 = param1.getFileIdByName(-2862, param0, var4_int);
-          stackIn_4_0 = sj.a(var5, var4_int, param1, 28);
+          stackIn_4_0 = sj.loadFirstRgbSpriteById(var5, var4_int, param1, 28);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

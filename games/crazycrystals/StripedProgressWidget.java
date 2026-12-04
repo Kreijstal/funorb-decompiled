@@ -101,7 +101,7 @@ final class StripedProgressWidget extends UiWidget {
             if (2 == MenuSelectionInput.field_e) {
               so.field_c = new BufferedSocket((java.net.Socket) (AgeValidator.field_k.result), cc.field_a);
               var2 = new PacketBuffer(13);
-              EmailFormatValidator.a(EarthTile.field_q, WallTile.field_x, 12, var2, fk.field_v);
+              EmailFormatValidator.a(EarthTile.field_q, WallTile.field_x, 12, var2, StyledWidgetRenderer.field_v);
               var2.writeByte(true, 15);
               var2.writeInt(WhirlpoolHasher.field_e, -16384);
               so.field_c.queueWrite(0, 114, var2.payload, 13);

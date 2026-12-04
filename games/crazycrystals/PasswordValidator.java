@@ -181,7 +181,7 @@ final class PasswordValidator extends TextFieldValidator {
           }
           var6 = -39 % ((41 - param1) / 49);
           if (qc.isRepeatedCharacterString(var5, -121)) {
-            stackIn_11_0 = fk.field_q;
+            stackIn_11_0 = StyledWidgetRenderer.field_q;
             return stackIn_11_0;
           }
           if (this.containsEmailComponent(param0, false)) {

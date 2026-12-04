@@ -49,7 +49,7 @@ final class ResumeLoginMenu extends FrontendMenu {
         stackIn_17_1 = 0;
         stackIn_17_2 = true;
         stackIn_18_3 = (this.field_i == null) ? false : true;
-        var5 = hj.a(stackIn_15_0, stackIn_17_1, stackIn_17_2, stackIn_18_3);
+        var5 = NineSliceFrame.getLoginRequiredPromptLine(stackIn_15_0, stackIn_17_1, stackIn_17_2, stackIn_18_3);
         var6 = go.field_l.stringWidth(var11);
         var7 = go.field_l.stringWidth(var3);
         if (var7 > var6) {
@@ -66,7 +66,7 @@ final class ResumeLoginMenu extends FrontendMenu {
         var8 = -(var6 / 2) + 290;
         var9 = 640 - var8;
         var10 = var8 + this.field_j * (-var8 + var9) * this.field_j / 400;
-        IndexedSpriteState.a(var8, PasswordValidator.field_o, 110, 260, (byte) -71, -var8 + var10);
+        IndexedSpriteState.drawTranslucentMenuBackdrop(var8, PasswordValidator.field_o, 110, 260, (byte) -71, -var8 + var10);
         SoftwareRasterizer.fillRectangleAlpha(var8 + param0, 118, var10 - var8 - 16, 244, 0, 192);
         if (0 != this.field_f.field_f) {
           return;
@@ -172,7 +172,7 @@ final class ResumeLoginMenu extends FrontendMenu {
           this.field_d = new MenuControl[2];
           this.field_b.field_c = -1;
           this.field_d[0] = (MenuControl) ((Object) new TextMenuButton(320, 190, AccountServiceResult.field_a, 2));
-          this.field_d[1] = (MenuControl) ((Object) new TextMenuButton(320, 295, fk.field_y, 2));
+          this.field_d[1] = (MenuControl) ((Object) new TextMenuButton(320, 295, StyledWidgetRenderer.field_y, 2));
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "nc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

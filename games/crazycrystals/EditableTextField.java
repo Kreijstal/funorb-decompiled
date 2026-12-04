@@ -533,7 +533,7 @@ class EditableTextField extends InteractiveWidget {
             stackIn_14_0 = 1;
             return stackIn_14_0;
           }
-          if (!gk.field_e.b(param0 - 75)) {
+          if (!gk.field_e.isComplete(param0 - 75)) {
             stackIn_17_0 = 1;
             return stackIn_17_0;
           }

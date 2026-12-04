@@ -8,10 +8,10 @@ abstract class FrameTimer {
     static String field_a;
     static int[] field_b;
 
-    final static e a(String param0, int param1) {
+    final static NameAvailabilityCheck getOrReplaceNameAvailabilityCheck(String param0, int param1) {
         RuntimeException var2 = null;
         CipherPacketBuffer var3 = null;
-        e stackIn_7_0 = null;
+        NameAvailabilityCheck stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -21,9 +21,9 @@ abstract class FrameTimer {
             var3 = (CipherPacketBuffer) null;
             FrameTimer.a((CipherPacketBuffer) null, -96);
           }
-          if (gk.field_e.b(param1 ^ -28494) &&
-            !param0.equals(gk.field_e.a(125))) {
-            gk.field_e = lc.a(param0, (byte) 51);
+          if (gk.field_e.isComplete(param1 ^ -28494) &&
+            !param0.equals(gk.field_e.getCheckedName(125))) {
+            gk.field_e = lc.createNameAvailabilityCheck(param0, (byte) 51);
           }
           stackIn_7_0 = gk.field_e;
           return stackIn_7_0;

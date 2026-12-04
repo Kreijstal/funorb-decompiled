@@ -78,7 +78,7 @@ final class SafeTile extends PuzzleTile implements Cloneable {
             SafeTile.c((byte) -89);
           }
           var5 = param0.getFileIdByName(-2862, param1, var4_int);
-          stackIn_3_0 = DisplayNameSelectionPanel.a(false, var4_int, param0, var5);
+          stackIn_3_0 = DisplayNameSelectionPanel.loadIndexedSpriteFramesById(false, var4_int, param0, var5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -183,7 +183,7 @@ final class SafeTile extends PuzzleTile implements Cloneable {
             WeightedLruCache.field_a = WeightedLruCache.field_a + 1;
             fn.field_j = fn.field_j + ArchiveNetworkClient.field_l;
             wd.field_j = wd.field_j - 1;
-            pm.field_b.a(128, param1 * 12, 12 * param2, 0, (byte) -111);
+            WidgetStateStyle.field_b.a(128, param1 * 12, 12 * param2, 0, (byte) -111);
             this.field_i = 1;
             this.copyTileAttribution((byte) 74, param3);
             this.field_j.copyTileAttribution((byte) 87, param3);

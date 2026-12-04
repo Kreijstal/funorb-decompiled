@@ -39,7 +39,7 @@ class UiWidget extends IntrusiveNode {
         }
         var5 = SpriteGeometry.a((byte) 6);
         if (var5 != null) {
-          pi.field_j.a(var5, 3370, DiskCacheWorker.field_b, RichTextWidget.field_G);
+          pi.field_j.drawTooltip(var5, 3370, DiskCacheWorker.field_b, RichTextWidget.field_G);
         }
         var6 = 8 % ((param0 - 66) / 48);
     }
@@ -480,7 +480,7 @@ class UiWidget extends IntrusiveNode {
         if (param1) {
           return true;
         }
-        ia.a((byte) -47, this.getTooltipText((byte) -54));
+        ia.updateTooltipState((byte) -47, this.getTooltipText((byte) -54));
         return param2;
     }
 

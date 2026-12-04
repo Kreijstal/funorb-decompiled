@@ -182,7 +182,7 @@ final class IntHashTable {
           if (param0 != 28297) {
             field_d = -9;
           }
-          if (gm.a(param3, param2, true, param1)) {
+          if (gm.decodeArchivedSpriteSheet(param3, param2, true, param1)) {
             return ScoreTallyCountPhase.d(-128);
           }
           return null;

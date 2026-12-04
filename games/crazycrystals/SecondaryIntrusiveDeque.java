@@ -59,7 +59,7 @@ final class SecondaryIntrusiveDeque {
         if (param0 >= -95) {
           return true;
         }
-        return !gk.field_e.b(-45) ? true : false;
+        return !gk.field_e.isComplete(-45) ? true : false;
     }
 
     final DualLinkNode d(int param0) {

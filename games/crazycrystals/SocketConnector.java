@@ -1105,7 +1105,7 @@ abstract class SocketConnector {
           }
           var2Lifetime196 = LevelProgressUpdate.loadRootArchiveFile("key_name", 1);
           if (null != var2Lifetime196) {
-            e.field_a = EncodedNameLoginCredentials.a((byte) -127, var2Lifetime196);
+            NameAvailabilityCheck.field_a = EncodedNameLoginCredentials.a((byte) -127, var2Lifetime196);
           }
           var2Lifetime197 = LevelProgressUpdate.loadRootArchiveFile("key_information", 1);
           if (var2Lifetime197 != null) {

@@ -183,7 +183,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static IndexedSprite[] a(boolean param0, int param1, ResourceArchive param2, int param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesById(boolean param0, int param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
         IndexedSprite[] stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -191,7 +191,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!gm.a(param2, param3, true, param1)) {
+          if (!gm.decodeArchivedSpriteSheet(param2, param3, true, param1)) {
             return null;
           }
           if (param0) {

@@ -199,8 +199,8 @@ final class ByteArrayPoolSupport {
           DropTargetWidgetContainer.field_z > 0) {
           fieldTemp$3 = DropTargetWidgetContainer.field_z - 1;
           DropTargetWidgetContainer.field_z = DropTargetWidgetContainer.field_z - 1;
-          var2_ref_byte__Lifetime2 = oc.field_a[fieldTemp$3];
-          oc.field_a[DropTargetWidgetContainer.field_z] = null;
+          var2_ref_byte__Lifetime2 = NineSliceRenderer.field_a[fieldTemp$3];
+          NineSliceRenderer.field_a[DropTargetWidgetContainer.field_z] = null;
           return var2_ref_byte__Lifetime2;
         }
         if (null != lp.field_a) {

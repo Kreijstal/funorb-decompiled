@@ -19,11 +19,11 @@ final class ve extends DefaultTextWidgetRenderer {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!gm.a(param1, param2, true, param4)) {
+          if (!gm.decodeArchivedSpriteSheet(param1, param2, true, param4)) {
             return null;
           }
           if (param0 >= 53) {
-            stackIn_7_0 = dq.a(-18289, param3.getFile(param2, 0, param4));
+            stackIn_7_0 = dq.createDecodedCoverageFont(-18289, param3.getFile(param2, 0, param4));
             return stackIn_7_0;
           }
           stackIn_5_0 = (CoverageBitmapFont) null;

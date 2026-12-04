@@ -66,7 +66,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     }
 
     final oi getValidationStatus(String param0, byte param1) {
-        e var3 = null;
+        NameAvailabilityCheck var3 = null;
         RuntimeException var3_ref = null;
         oi stackIn_3_0 = null;
         oi stackIn_7_0 = null;
@@ -81,13 +81,13 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (!param0.equals(this.field_p)) {
-            var3 = FrameTimer.a(param0, 28515);
-            if (!var3.b(param1 ^ 82)) {
+            var3 = FrameTimer.getOrReplaceNameAvailabilityCheck(param0, 28515);
+            if (!var3.isComplete(param1 ^ 82)) {
               stackIn_7_0 = ec.field_h;
               return stackIn_7_0;
             }
             this.field_p = param0;
-            this.field_q = var3.a((byte) 47);
+            this.field_q = var3.isNameAvailable((byte) 47);
           }
           if (this.field_q) {
             stackIn_12_0 = GzipDecompressor.field_b;

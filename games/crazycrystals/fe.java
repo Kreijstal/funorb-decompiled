@@ -144,8 +144,8 @@ final class fe extends ResultScenePhase {
     final static void b(int param0) {
         int var1_int = 0;
         int var2 = CrazyCrystals.field_B;
-        sc.field_i[0] = new am(RawPcmStream.createForPlaybackRate(fk.field_x[0], 100, 0));
-        sc.field_i[1] = new am(RawPcmStream.createForPlaybackRate(fk.field_x[1], 100, 0));
+        sc.field_i[0] = new am(RawPcmStream.createForPlaybackRate(StyledWidgetRenderer.field_x[0], 100, 0));
+        sc.field_i[1] = new am(RawPcmStream.createForPlaybackRate(StyledWidgetRenderer.field_x[1], 100, 0));
         EditableTextField.field_B = new am(RawPcmStream.createForPlaybackRate(nk.field_j, 100, 0));
         ua.field_a = new am(RawPcmStream.createForPlaybackRate(BallCountStep.field_i, 100, 0));
         TeleportTile.field_n = new am(RawPcmStream.createForPlaybackRate(aq.field_t, 100, 0));
@@ -163,7 +163,7 @@ final class fe extends ResultScenePhase {
           dn.field_d = new am(RawPcmStream.createForPlaybackRate(ValidationStatusWidget.field_H, 100, 0));
           wp.field_b = new am(RawPcmStream.createForPlaybackRate(cf.field_f, 100, 0));
           SoundCache.field_h = new am(RawPcmStream.createForPlaybackRate(lm.field_a, 100, 0));
-          pm.field_b = new am(RawPcmStream.createForPlaybackRate(jc.field_a, 100, 0));
+          WidgetStateStyle.field_b = new am(RawPcmStream.createForPlaybackRate(jc.field_a, 100, 0));
           so.field_g = new am(RawPcmStream.createForPlaybackRate(ViewportSizingController.field_e, 100, 0));
           fn.field_h = new am(RawPcmStream.createForPlaybackRate(gk.field_j, 100, 0));
           FullscreenFocusCanvas.field_c = new am(RawPcmStream.createForPlaybackRate(MouseWheelInput.field_k, (int)(Math.random() * 11.0) + 95, 0));
@@ -175,7 +175,7 @@ final class fe extends ResultScenePhase {
           ScoreModifier.field_f = new am(RawPcmStream.createForPlaybackRate(tg.field_c, 100, 0));
           DraggableWidgetContainer.field_E = new am(RawPcmStream.createForPlaybackRate(ProxyAuthenticationRequiredException.field_b, 100, 0));
           LaserHubTile.field_q = new am(RawPcmStream.createForPlaybackRate(EditableTextField.field_H, 100, 0));
-          e.b((byte) -122);
+          NameAvailabilityCheck.b((byte) -122);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "fe.G(" + param0 + ')');
         }

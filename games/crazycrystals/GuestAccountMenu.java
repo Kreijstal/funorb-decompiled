@@ -73,7 +73,7 @@ final class GuestAccountMenu extends FrontendMenu {
         }
         var3 = stackIn_5_0;
         var4 = this.field_l;
-        IndexedSpriteState.a(30, PasswordValidator.field_o, var3, var4 - var3, (byte) -71, -30 + var2);
+        IndexedSpriteState.drawTranslucentMenuBackdrop(30, PasswordValidator.field_o, var3, var4 - var3, (byte) -71, -30 + var2);
         SoftwareRasterizer.fillRectangleAlpha(38, var3 + 8, -46 + var2, -16 + (var4 - var3), 0, 192);
         if (this.field_g.field_f != 0) {
           return;
@@ -88,7 +88,7 @@ final class GuestAccountMenu extends FrontendMenu {
           go.field_l.drawCentred(PcmOutputWorker.field_a, 320, this.field_v - 5, 16777215, -1);
         }
         var5 = this.field_o;
-        var6 = fk.field_s;
+        var6 = StyledWidgetRenderer.field_s;
         var7 = this.c((byte) -55);
         var8 = 304 - 20 * (-1 + var7 / 2);
         if (this.field_n) {
@@ -306,7 +306,7 @@ final class GuestAccountMenu extends FrontendMenu {
           this.field_e = var2;
           var2 += 25;
         }
-        var3 = fk.field_s;
+        var3 = StyledWidgetRenderer.field_s;
         if (this.field_n) {
           var3 = InteractiveWidget.field_y;
         }
@@ -419,7 +419,7 @@ final class GuestAccountMenu extends FrontendMenu {
             if (!ge.b(-26)) {
               this.a((byte) 95);
               if (0 != WallTile.field_v) {
-                var2 = fk.field_s;
+                var2 = StyledWidgetRenderer.field_s;
                 var3 = this.c((byte) -117);
                 var4 = 304 - var3 / 2 * 20 + 20;
                 if (this.field_n) {
@@ -583,7 +583,7 @@ final class GuestAccountMenu extends FrontendMenu {
         if (param1 != -92) {
           discarded$0 = this.c((byte) 0);
         }
-        if ((fk.field_s & 1 << param0) != 0) {
+        if ((StyledWidgetRenderer.field_s & 1 << param0) != 0) {
           return true;
         }
         if (kf.field_e[param0] == -1) {

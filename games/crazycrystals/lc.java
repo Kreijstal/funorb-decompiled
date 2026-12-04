@@ -94,9 +94,9 @@ final class lc {
         }
     }
 
-    final static e a(String param0, byte param1) {
+    final static NameAvailabilityCheck createNameAvailabilityCheck(String param0, byte param1) {
         RuntimeException var2 = null;
-        e stackIn_3_0 = null;
+        NameAvailabilityCheck stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -105,7 +105,7 @@ final class lc {
           if (param1 != 51) {
             field_d = 49;
           }
-          stackIn_3_0 = new e(param0);
+          stackIn_3_0 = new NameAvailabilityCheck(param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

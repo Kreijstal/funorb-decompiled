@@ -18,7 +18,7 @@ final class wd extends MenuControl {
         }
         MusicPatch.field_q = param3;
         FloorTile.field_m = param4;
-        oc.field_b = param2;
+        NineSliceRenderer.field_b = param2;
     }
 
     public static void resetStaticState(int param0) {

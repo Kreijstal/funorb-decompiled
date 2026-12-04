@@ -112,7 +112,7 @@ final class MusicPatchNode extends IntrusiveNode {
         field_h = null;
     }
 
-    final static BinaryBitmapFont a(int param0, int param1, int param2, ResourceArchive param3, ResourceArchive param4) {
+    final static BinaryBitmapFont loadBinaryBitmapFontById(int param0, int param1, int param2, ResourceArchive param3, ResourceArchive param4) {
         RuntimeException var5 = null;
         BinaryBitmapFont stackIn_5_0 = null;
         BinaryBitmapFont stackIn_7_0 = null;
@@ -123,7 +123,7 @@ final class MusicPatchNode extends IntrusiveNode {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!gm.a(param3, param1, true, param0)) {
+          if (!gm.decodeArchivedSpriteSheet(param3, param1, true, param0)) {
             return null;
           }
           if (param2 == -11) {

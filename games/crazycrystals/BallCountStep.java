@@ -150,10 +150,10 @@ final class BallCountStep extends nf {
                 NetworkGameClient.field_p = BufferedRandomAccessFile.a((byte) 121, 4);
               }
               if (NetworkGameClient.field_p.field_k) {
-                fk.field_s = NetworkGameClient.field_p.field_f;
-                InteractiveWidget.field_y = InteractiveWidget.field_y & ~fk.field_s;
+                StyledWidgetRenderer.field_s = NetworkGameClient.field_p.field_f;
+                InteractiveWidget.field_y = InteractiveWidget.field_y & ~StyledWidgetRenderer.field_s;
                 BouncyBall.field_y = true;
-                fk.field_s = fk.field_s + InteractiveWidget.field_y;
+                StyledWidgetRenderer.field_s = StyledWidgetRenderer.field_s + InteractiveWidget.field_y;
                 NetworkGameClient.field_p = null;
                 return;
               }

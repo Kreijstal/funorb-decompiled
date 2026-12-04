@@ -18,7 +18,7 @@ final class fh extends ScoreModifier {
         int var1_intLifetime1;
         var4 = CrazyCrystals.field_B;
         try {
-          nb.b();
+          RasterViewport.syncRasterClip();
           if (!param0) {
             return;
           }

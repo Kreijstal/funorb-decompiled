@@ -54,7 +54,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         if (param0 != 2047) {
           ProxyAuthenticationRequiredException.a(11);
         }
-        return nb.field_c[2047 & param1];
+        return RasterViewport.field_c[2047 & param1];
     }
 
     static {

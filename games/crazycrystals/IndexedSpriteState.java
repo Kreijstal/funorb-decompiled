@@ -93,7 +93,7 @@ abstract class IndexedSpriteState {
         }
     }
 
-    final static BinaryBitmapFont a(int param0, IndexedSprite[] param1, byte[] param2) {
+    final static BinaryBitmapFont createBitmapFontFromGlyphSprites(int param0, IndexedSprite[] param1, byte[] param2) {
         int var8 = 0;
         BinaryBitmapFont stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
@@ -179,7 +179,7 @@ abstract class IndexedSpriteState {
         }
     }
 
-    final static void a(int param0, RgbSprite[] param1, int param2, int param3, byte param4, int param5) {
+    final static void drawTranslucentMenuBackdrop(int param0, RgbSprite[] param1, int param2, int param3, byte param4, int param5) {
         try {
           qc.a(192, param2, param3, param1, param0, param5, 2);
           if (param4 != -71) {

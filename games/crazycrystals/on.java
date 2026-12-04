@@ -14,7 +14,7 @@ final class on {
         try {
           var1 = new RgbSprite(540, 140);
           em.a((byte) 38, var1);
-          nb.b();
+          RasterViewport.syncRasterClip();
           SoftwareRasterizer.clearRaster();
           sn.field_c = 0;
           LevelCompleteScene.drawModelsInDepthOrder((byte) -67);

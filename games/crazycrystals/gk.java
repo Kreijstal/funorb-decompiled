@@ -4,7 +4,7 @@
 final class gk implements WidgetRenderer {
     private int field_f;
     private int field_b;
-    static e field_e;
+    static NameAvailabilityCheck field_e;
     static PcmSample field_j;
     static RgbSprite[] field_d;
     private int field_i;

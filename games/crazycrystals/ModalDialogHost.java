@@ -181,7 +181,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         }
     }
 
-    final static IndexedSprite a(int[] param0, int param1, IndexedSprite param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(int[] param0, int param1, IndexedSprite param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;

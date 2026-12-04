@@ -34,10 +34,10 @@ final class AccountServiceResult {
             NameSuggestionsPanel.a(param0, (byte) -99, var4);
             var4 = (ca) (FullscreenStatusDialog.field_Q.nextForward(false));
           }
-          var2 = pm.field_c.beginForward(32073);
+          var2 = WidgetStateStyle.field_c.beginForward(32073);
           while (var2 != null) {
             FirstCrystalCountStep.b(2, param0);
-            var2 = pm.field_c.nextForward(param1);
+            var2 = WidgetStateStyle.field_c.nextForward(param1);
           }
           if (!param1) {
             return;

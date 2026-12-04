@@ -23,7 +23,7 @@ final class KeyCountStep extends pd {
         return (ScoreTallyStep) ((Object) new SpiderCountStep());
     }
 
-    final static RgbSprite[] c(int param0) {
+    final static RgbSprite[] createDecodedRgbOrArgbSprites(int param0) {
         int var2 = 0;
         int var6 = 0;
         int var7 = 0;

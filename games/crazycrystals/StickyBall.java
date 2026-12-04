@@ -195,15 +195,15 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         var42 = CrazyCrystals.field_B;
         try {
           if (0 <= param4 &&
-            param2 < nb.field_b) {
+            param2 < RasterViewport.field_b) {
             if (param0 < 0 &&
               param13 < 0 &&
               0 > param6) {
               return;
             }
-            if (param0 >= nb.field_d &&
-              nb.field_d <= param13 &&
-              nb.field_d <= param6) {
+            if (param0 >= RasterViewport.field_d &&
+              RasterViewport.field_d <= param13 &&
+              RasterViewport.field_d <= param6) {
               return;
             }
             if (param14 != 2) {
@@ -340,17 +340,17 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var36Lifetime2 = nb.field_a[param2];
+                var36Lifetime2 = RasterViewport.field_a[param2];
                 while (param2 < param8) {
                   var37 = var17_int >> 16;
-                  if (var37 < nb.field_d) {
+                  if (var37 < RasterViewport.field_d) {
                     var38 = (var18 >> 16) - (var17_int >> 16);
                     if (var38 != 0) {
                       var39 = (var22 - var21) / var38;
                       var40 = (-var25 + var26) / var38;
                       var41 = (-var29 + var30) / var38;
-                      if (var37 + var38 >= nb.field_d) {
-                        var38 = -1 + nb.field_d - var37;
+                      if (var37 + var38 >= RasterViewport.field_d) {
+                        var38 = -1 + RasterViewport.field_d - var37;
                       }
                       if (var37 < 0) {
                         w.a(-(var39 * var37) + var21, (byte) -52, param15, var40, -(var37 * var40) + var25, var41, var39, var29 - var41 * var37, var37 + var38, var36Lifetime2);
@@ -359,13 +359,13 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
                       }
                     } else {
                       if (var37 >= 0 &&
-                        var37 < nb.field_d) {
+                        var37 < RasterViewport.field_d) {
                         w.a(var21, (byte) -52, param15, 0, var25, 0, 0, var29, var38, var37 + var36Lifetime2);
                       }
                     }
                   }
                   param2++;
-                  if (nb.field_b <= param2) {
+                  if (RasterViewport.field_b <= param2) {
                     return;
                   }
                   var30 = var30 + var32;
@@ -427,22 +427,22 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
               var26 = var26 + var28 * param2;
               param2 = 0;
             }
-            var35Lifetime1 = nb.field_a[param2];
+            var35Lifetime1 = RasterViewport.field_a[param2];
             while (param4 > param2) {
               var36Lifetime1 = var17_int >> 16;
-              if (var36Lifetime1 < nb.field_d) {
+              if (var36Lifetime1 < RasterViewport.field_d) {
                 var37Lifetime1 = (var18 >> 16) - (var17_int >> 16);
                 if (var37Lifetime1 == 0) {
                   if (var36Lifetime1 >= 0 &&
-                    var36Lifetime1 < nb.field_d) {
+                    var36Lifetime1 < RasterViewport.field_d) {
                     w.a(var21, (byte) -52, param15, 0, var25, 0, 0, var29, var37Lifetime1, var35Lifetime1 + var36Lifetime1);
                   }
                 } else {
                   var38Lifetime1 = (-var21 + var22) / var37Lifetime1;
                   var39Lifetime1 = (-var25 + var26) / var37Lifetime1;
                   var40Lifetime1 = (var30 - var29) / var37Lifetime1;
-                  if (var36Lifetime1 + var37Lifetime1 >= nb.field_d) {
-                    var37Lifetime1 = nb.field_d + (-var36Lifetime1 - 1);
+                  if (var36Lifetime1 + var37Lifetime1 >= RasterViewport.field_d) {
+                    var37Lifetime1 = RasterViewport.field_d + (-var36Lifetime1 - 1);
                   }
                   if (var36Lifetime1 < 0) {
                     w.a(var21 - var36Lifetime1 * var38Lifetime1, (byte) -52, param15, var39Lifetime1, -(var39Lifetime1 * var36Lifetime1) + var25, var40Lifetime1, var38Lifetime1, -(var36Lifetime1 * var40Lifetime1) + var29, var37Lifetime1 + var36Lifetime1, var35Lifetime1);
@@ -452,7 +452,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
                 }
               }
               param2++;
-              if (nb.field_b <= param2) {
+              if (RasterViewport.field_b <= param2) {
                 return;
               }
               var30 = var30 + var32;

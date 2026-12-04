@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pm {
+final class WidgetStateStyle {
     private boolean field_g;
     static IntrusiveDeque field_c;
     RgbSprite[] field_k;
@@ -14,9 +14,9 @@ final class pm {
     RgbSprite field_h;
     private int field_f;
 
-    final pm c(int param0, int param1) {
+    final WidgetStateStyle setHorizontalContentOffset(int param0, int param1) {
         if (param0 >= -89) {
-          this.a(-37);
+          this.resetAppearance(-37);
           this.field_i = param1;
           return this;
         }
@@ -47,7 +47,7 @@ final class pm {
         }
     }
 
-    final pm a(int param0, int param1) {
+    final WidgetStateStyle setTextShadowColor(int param0, int param1) {
         if (param1 != 0) {
           field_b = (am) null;
           this.field_f = param0;
@@ -57,15 +57,15 @@ final class pm {
         return this;
     }
 
-    final pm a(boolean param0, boolean param1) {
+    final WidgetStateStyle setResetBeforeApplying(boolean param0, boolean param1) {
         this.field_g = param1 ? true : false;
         if (param0) {
-          return (pm) null;
+          return (WidgetStateStyle) null;
         }
         return this;
     }
 
-    final void a(int param0) {
+    final void resetAppearance(int param0) {
         this.field_i = param0;
         this.field_e = 256;
         this.field_a = 0;
@@ -78,23 +78,23 @@ final class pm {
     public static void clearStaticReferences(byte param0) {
         field_c = null;
         if (param0 <= 25) {
-          pm.clearStaticReferences((byte) -63);
+          WidgetStateStyle.clearStaticReferences((byte) -63);
           field_b = null;
           return;
         }
         field_b = null;
     }
 
-    final pm a(int param0, RgbSprite[] param1) {
+    final WidgetStateStyle setFrameSprites(int param0, RgbSprite[] param1) {
         RuntimeException var3 = null;
-        pm stackIn_2_0 = null;
+        WidgetStateStyle stackIn_2_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= 6) {
-            stackIn_2_0 = (pm) null;
+            stackIn_2_0 = (WidgetStateStyle) null;
             return stackIn_2_0;
           }
           this.field_k = param1;
@@ -113,7 +113,7 @@ final class pm {
         }
     }
 
-    final void a(fk param0, int param1, UiWidget param2, int param3, int param4) {
+    final void drawWidgetAppearance(StyledWidgetRenderer param0, int param1, UiWidget param2, int param3, int param4) {
         BitmapFont stackIn_20_0;
         String stackIn_20_1;
         int stackIn_20_2;
@@ -139,7 +139,7 @@ final class pm {
         int var7 = 0;
         int var7Lifetime1;
         try {
-          oc.a(this.field_k, param2.field_f, param2.field_j + param3, param1 + param2.field_r, param2.field_g, -67);
+          NineSliceRenderer.drawNineSlice(this.field_k, param2.field_f, param2.field_j + param3, param1 + param2.field_r, param2.field_g, -67);
           if (null != this.field_h) {
             var6_int = this.field_i + (param2.field_r + param1);
             if (param0.field_i == 1) {
@@ -212,7 +212,7 @@ final class pm {
         }
     }
 
-    final pm d(int param0, int param1) {
+    final WidgetStateStyle setVerticalContentOffset(int param0, int param1) {
         this.field_j = param1;
         if (param0 > -44) {
           this.field_h = (RgbSprite) null;
@@ -221,7 +221,7 @@ final class pm {
         return this;
     }
 
-    final void a(pm param0, int param1) {
+    final void copyStyleTo(WidgetStateStyle param0, int param1) {
         try {
           param0.field_a = this.field_a;
           param0.field_f = this.field_f;
@@ -239,7 +239,7 @@ final class pm {
         }
     }
 
-    final void a(fk param0, int param1, int param2, UiWidget param3, int param4, pm param5) {
+    final void applyStyleOverrides(StyledWidgetRenderer param0, int param1, int param2, UiWidget param3, int param4, WidgetStateStyle param5) {
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -253,8 +253,8 @@ final class pm {
         try {
           var7_int = 16 / ((72 - param2) / 54);
           if (this.field_g) {
-            param5.a(param0, param4, param3, param1, 62);
-            param5.a(0);
+            param5.drawWidgetAppearance(param0, param4, param3, param1, 62);
+            param5.resetAppearance(0);
           }
           if (-1 <= this.field_f) {
             param5.field_f = this.field_f;
@@ -305,7 +305,7 @@ final class pm {
         }
     }
 
-    final pm b(int param0, int param1) {
+    final WidgetStateStyle setTextColor(int param0, int param1) {
         this.field_a = param0;
         if (param1 > -19) {
           this.field_g = true;
@@ -314,7 +314,7 @@ final class pm {
         return this;
     }
 
-    pm() {
+    WidgetStateStyle() {
         this.field_g = false;
         this.field_e = -2147483648;
         this.field_k = null;

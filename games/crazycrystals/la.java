@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class la {
-    static hj field_a;
+    static NineSliceFrame field_a;
 
     public static void a(int param0) {
         field_a = null;
@@ -71,13 +71,13 @@ final class la {
             MusicPatchPcmStream.field_m != null &&
             MusicPatchPcmStream.field_m.ensureIndexLoaded((byte) 102) &&
             MusicPatchPcmStream.field_m.tryLoadGroupByName(-20402, "benefits")) {
-            so.field_d = ArchiveRequest.a("headline", DraggableWidgetContainer.field_H, 10, "benefits");
-            uh.field_q = ArchiveRequest.a("blurbpane", DraggableWidgetContainer.field_H, 10, "benefits");
-            SecondCrystalCountStep.field_h = ArchiveRequest.a("button", DraggableWidgetContainer.field_H, 10, "benefits");
-            EditableTextField.field_E = ArchiveRequest.a("signup_text", DraggableWidgetContainer.field_H, 10, "benefits");
-            el.field_g = ArchiveRequest.a("menu_text", DraggableWidgetContainer.field_H, 10, "benefits");
-            fl.field_a = ArchiveRequest.a("button_frame", DraggableWidgetContainer.field_H, 10, "benefits");
-            DisplayNameSelectionPanel.field_H = ArchiveRequest.a("arrow", DraggableWidgetContainer.field_H, 10, "benefits");
+            so.field_d = ArchiveRequest.loadNamedRgbSprite("headline", DraggableWidgetContainer.field_H, 10, "benefits");
+            uh.field_q = ArchiveRequest.loadNamedRgbSprite("blurbpane", DraggableWidgetContainer.field_H, 10, "benefits");
+            SecondCrystalCountStep.field_h = ArchiveRequest.loadNamedRgbSprite("button", DraggableWidgetContainer.field_H, 10, "benefits");
+            EditableTextField.field_E = ArchiveRequest.loadNamedRgbSprite("signup_text", DraggableWidgetContainer.field_H, 10, "benefits");
+            el.field_g = ArchiveRequest.loadNamedRgbSprite("menu_text", DraggableWidgetContainer.field_H, 10, "benefits");
+            fl.field_a = ArchiveRequest.loadNamedRgbSprite("button_frame", DraggableWidgetContainer.field_H, 10, "benefits");
+            DisplayNameSelectionPanel.field_H = ArchiveRequest.loadNamedRgbSprite("arrow", DraggableWidgetContainer.field_H, 10, "benefits");
             ra.field_c = (BitmapFont) ((Object) hp.a(MusicPatchPcmStream.field_m, 0, "large_font", DraggableWidgetContainer.field_H, "benefits"));
             SpiderRevealStep.field_k = (BitmapFont) ((Object) hp.a(MusicPatchPcmStream.field_m, 0, "small_font", DraggableWidgetContainer.field_H, "benefits"));
             var28 = SoftwareRasterizer.field_i;
@@ -132,7 +132,7 @@ final class la {
             var5 = ra.field_c.maxLineWidth(var14, wn.field_c);
             var6Lifetime1 = ra.field_c.textHeight(var14, wn.field_c, ra.field_c.field_u + ra.field_c.field_o);
             var7Lifetime1 = (wn.field_c - var5) / 2 + SecondaryIntrusiveDeque.field_e;
-            var8 = fk.field_u + (-var6Lifetime1 + sc.field_h) / 2;
+            var8 = StyledWidgetRenderer.field_u + (-var6Lifetime1 + sc.field_h) / 2;
             var5 += 6;
             var7Lifetime1 -= 3;
             var8 -= 3;
@@ -162,7 +162,7 @@ final class la {
               MouseInputHandler.field_c.field_t = MouseInputHandler.field_c.field_t + var9_intLifetime2;
               MouseInputHandler.field_c.field_o = MouseInputHandler.field_c.field_o + var9_intLifetime2 * 2;
               ProgressDialog.field_U = ProgressDialog.field_U - var9_intLifetime2;
-              fk.field_u = fk.field_u + var9_intLifetime2;
+              StyledWidgetRenderer.field_u = StyledWidgetRenderer.field_u + var9_intLifetime2;
             }
             if (MouseInputHandler.field_c.field_o < var8 + var6Lifetime1) {
               var9_intLifetime3 = -MouseInputHandler.field_c.field_o + var8 + var6Lifetime1;
@@ -170,13 +170,13 @@ final class la {
               MouseInputHandler.field_c.field_t = MouseInputHandler.field_c.field_t + var9_intLifetime3;
               var6Lifetime1 = var6Lifetime1 + 2 * var9_intLifetime3;
               var8 = var8 + var9_intLifetime3;
-              fk.field_u = fk.field_u + var9_intLifetime3;
+              StyledWidgetRenderer.field_u = StyledWidgetRenderer.field_u + var9_intLifetime3;
               MouseInputHandler.field_c.field_o = MouseInputHandler.field_c.field_o + var9_intLifetime3 * 2;
             }
             MouseInputHandler.field_c.normalizeCanvas();
             var9 = new RgbSprite(MouseInputHandler.field_c.field_n, MouseInputHandler.field_c.field_o);
             var9.bindAsRenderTarget();
-            ra.field_c.drawParagraph(var14, SecondaryIntrusiveDeque.field_e, fk.field_u, wn.field_c, sc.field_h, 16777215, -1, 1, 1, ra.field_c.field_u + ra.field_c.field_o);
+            ra.field_c.drawParagraph(var14, SecondaryIntrusiveDeque.field_e, StyledWidgetRenderer.field_u, wn.field_c, sc.field_h, 16777215, -1, 1, 1, ra.field_c.field_u + ra.field_c.field_o);
             hb.a(3, var9.field_o, 0, var9.field_n, var9, -42, 1, 0);
             MouseInputHandler.field_c.bindAsRenderTarget();
             var9.draw(0, 0);
@@ -234,7 +234,7 @@ final class la {
             uh.field_q.draw(0, 0);
           }
           if (param0 > -45) {
-            field_a = (hj) null;
+            field_a = (NineSliceFrame) null;
           }
           ArchiveRequest.field_o.draw(0, 0);
           if (null != em.field_m) {

@@ -20,7 +20,7 @@ abstract class hk extends ScoreTallyStep {
         try {
           var4 = (LevelProgressUpdate) (TextLayout.field_b.beginForward(32073));
           while (var4 != null) {
-            pm.a(param1, var4, (byte) 71);
+            WidgetStateStyle.a(param1, var4, (byte) 71);
             var4 = (LevelProgressUpdate) (TextLayout.field_b.nextForward(false));
           }
           if (param0 != 5) {

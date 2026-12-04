@@ -15,7 +15,7 @@ final class rc {
     }
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
-        if ((fk.field_s & 1 << param5) != 0) {
+        if ((StyledWidgetRenderer.field_s & 1 << param5) != 0) {
           return;
         }
         ca var7 = new ca(param5, param3, param1, param2, param4, param6);
@@ -24,7 +24,7 @@ final class rc {
         } else {
           so.field_h.addLast(0, var7);
         }
-        fk.field_s = fk.field_s + (param0 << param5);
+        StyledWidgetRenderer.field_s = StyledWidgetRenderer.field_s + (param0 << param5);
         InteractiveWidget.field_y = InteractiveWidget.field_y + (1 << param5);
         ge.field_c = ge.field_c + (1 << param5);
     }

@@ -41,7 +41,7 @@ final class le extends ScoreModifier {
             for (var7 = 0; var7 < var6; var7++) {
               var9[var7] = ((PacketBuffer) ((Object) var5)).readInt((byte) -75);
             }
-            var15 = (ProfileDataRequest) (pm.field_c.beginForward(32073));
+            var15 = (ProfileDataRequest) (WidgetStateStyle.field_c.beginForward(32073));
             if (var15 == null) {
               jj.a(4);
               return;
@@ -61,7 +61,7 @@ final class le extends ScoreModifier {
             var11.unlink(false);
           } else {
             if (var2 == 2) {
-              var13 = (ProfileDataRequest) (pm.field_c.beginForward(param0 ^ 18166));
+              var13 = (ProfileDataRequest) (WidgetStateStyle.field_c.beginForward(param0 ^ 18166));
               if (var13 == null) {
                 jj.a(param0 - 15291);
                 return;

@@ -141,7 +141,7 @@ final class MainMenu extends FrontendMenu {
             if (KeyTile.field_m < 0) {
               KeyTile.field_m = 0;
             }
-            TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * KeyTile.field_m, 8192);
+            TextLayout.field_d.playSampleWithPan(StyledWidgetRenderer.field_x[0], 100, 96 * KeyTile.field_m, 8192);
           }
           if (var2_int == 5 &&
             this.field_b.isRightPressed(108) &&
@@ -150,7 +150,7 @@ final class MainMenu extends FrontendMenu {
             if (64 < KeyTile.field_m) {
               KeyTile.field_m = 64;
             }
-            TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, KeyTile.field_m * 96, 8192);
+            TextLayout.field_d.playSampleWithPan(StyledWidgetRenderer.field_x[0], 100, KeyTile.field_m * 96, 8192);
           }
           if (var2_int == 5 &&
             this.field_b.isHomePressed(true) &&
@@ -161,7 +161,7 @@ final class MainMenu extends FrontendMenu {
             this.field_b.isEndPressed(-19741) &&
             64 > KeyTile.field_m) {
             KeyTile.field_m = 64;
-            TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, KeyTile.field_m * 96, 8192);
+            TextLayout.field_d.playSampleWithPan(StyledWidgetRenderer.field_x[0], 100, KeyTile.field_m * 96, 8192);
           }
           if (param0 < 99) {
             this.field_f = -116;
@@ -180,7 +180,7 @@ final class MainMenu extends FrontendMenu {
             if (var2_int == 5 && (var3Lifetime1 != KeyTile.field_m ||
               this.field_b.isClickOrConfirmRequested(true))) {
               KeyTile.field_m = var3Lifetime1;
-              TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, KeyTile.field_m * 96, 8192);
+              TextLayout.field_d.playSampleWithPan(StyledWidgetRenderer.field_x[0], 100, KeyTile.field_m * 96, 8192);
             }
             if (var2_int == 6 &&
               var3Lifetime1 != StrongCacheEntry.field_r) {
@@ -189,7 +189,7 @@ final class MainMenu extends FrontendMenu {
           } else {
             if (5 == var2_int &&
               this.field_b.isClickOrConfirmRequested(true)) {
-              TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * KeyTile.field_m, 8192);
+              TextLayout.field_d.playSampleWithPan(StyledWidgetRenderer.field_x[0], 100, 96 * KeyTile.field_m, 8192);
             }
           }
           if (var2_int == 6 &&

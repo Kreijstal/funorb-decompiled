@@ -96,7 +96,7 @@ final class wp {
         String stackIn_33_0 = null;
         int stackIn_38_0 = 0;
         boolean stackIn_39_1 = false;
-        hj stackIn_44_0 = null;
+        NineSliceFrame stackIn_44_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -107,7 +107,7 @@ final class wp {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        hj var9 = null;
+        NineSliceFrame var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
@@ -186,7 +186,7 @@ final class wp {
               var9 = stackIn_44_0;
               var1_int = var1_int + MouseInputHandler.field_a;
               if (var9 != null) {
-                var9.a(-to.field_d + var8Lifetime1, 2, var1_int, (SoundCache.field_c << 1) + BouncyBall.field_w, var7Lifetime1 + (to.field_d << 1));
+                var9.drawFrame(-to.field_d + var8Lifetime1, 2, var1_int, (SoundCache.field_c << 1) + BouncyBall.field_w, var7Lifetime1 + (to.field_d << 1));
               }
               var1_int = var1_int + SoundCache.field_c;
             }

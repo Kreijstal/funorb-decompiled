@@ -1549,7 +1549,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("login", 5236);
                 if (var2 != null) {
-                  e.field_b = EncodedNameLoginCredentials.a((byte) -108, var2);
+                  NameAvailabilityCheck.field_b = EncodedNameLoginCredentials.a((byte) -108, var2);
                 }
                 var2 = WhirlpoolHasher.a("goback", 5236);
                 if (null != var2) {
@@ -2089,7 +2089,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("create_alert_passrepeated", 5236);
                 if (null != var2) {
-                  fk.field_q = EncodedNameLoginCredentials.a((byte) -65, var2);
+                  StyledWidgetRenderer.field_q = EncodedNameLoginCredentials.a((byte) -65, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_alert_passlength", 5236);
                 if (var2 != null) {
@@ -2499,7 +2499,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("endgame", 5236);
                 if (null != var2) {
-                  nd.field_k = EncodedNameLoginCredentials.a((byte) -75, var2);
+                  TooltipRenderer.field_k = EncodedNameLoginCredentials.a((byte) -75, var2);
                 }
                 var2 = WhirlpoolHasher.a("endtutorial", 5236);
                 if (null != var2) {
@@ -2511,7 +2511,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("on", 5236);
                 if (var2 != null) {
-                  fk.field_t = EncodedNameLoginCredentials.a((byte) -75, var2);
+                  StyledWidgetRenderer.field_t = EncodedNameLoginCredentials.a((byte) -75, var2);
                 }
                 var2 = WhirlpoolHasher.a("off", 5236);
                 if (null != var2) {
@@ -3388,7 +3388,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("discard", 5236);
                 if (null != var2) {
-                  fk.field_y = EncodedNameLoginCredentials.a((byte) -65, var2);
+                  StyledWidgetRenderer.field_y = EncodedNameLoginCredentials.a((byte) -65, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin4,1", 5236);
                 if (null != var2) {

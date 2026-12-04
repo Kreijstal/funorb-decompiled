@@ -51,7 +51,7 @@ abstract class AwtRasterBuffer {
             var5 = (-sn.field_c + 250 << 8) / 50;
           }
           em.a((byte) 38, rk.field_a);
-          nb.b();
+          RasterViewport.syncRasterClip();
           SoftwareRasterizer.clearRaster();
           LevelCompleteScene.drawModelsInDepthOrder((byte) -67);
           if (var5 < 256) {
@@ -111,7 +111,7 @@ abstract class AwtRasterBuffer {
           var5Lifetime1 = (-sn.field_c + 250 << 8) / 50;
         }
         em.a((byte) 38, rk.field_a);
-        nb.b();
+        RasterViewport.syncRasterClip();
         SoftwareRasterizer.clearRaster();
         LevelCompleteScene.drawModelsInDepthOrder((byte) -67);
         if (var5Lifetime1 < 256) {

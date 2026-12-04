@@ -24,7 +24,7 @@ final class ia extends ScoreModifier {
         return 0;
     }
 
-    final static void a(byte param0, String param1) {
+    final static void updateTooltipState(byte param0, String param1) {
         int stackIn_20_0 = 0;
         RuntimeException stackIn_46_0 = null;
         StringBuilder stackIn_46_1 = null;
@@ -142,7 +142,7 @@ final class ia extends ScoreModifier {
         field_h = null;
         if (!param0) {
           String var2 = (String) null;
-          ia.a((byte) -77, (String) null);
+          ia.updateTooltipState((byte) -77, (String) null);
         }
     }
 

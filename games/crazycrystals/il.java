@@ -207,7 +207,7 @@ final class il extends ResultScenePhase {
         if (param1) {
           var6 = DirectByteStorage.field_c;
         }
-        IndexedSpriteState.a(param3, var6, param2, param0, (byte) -71, param4);
+        IndexedSpriteState.drawTranslucentMenuBackdrop(param3, var6, param2, param0, (byte) -71, param4);
     }
 
     static {

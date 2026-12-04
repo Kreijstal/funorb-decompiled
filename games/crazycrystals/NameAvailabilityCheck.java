@@ -1,21 +1,21 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class e {
+final class NameAvailabilityCheck {
     private boolean field_d;
     private String field_e;
     private boolean field_c;
     static String field_a;
     static String field_b;
 
-    final boolean a(byte param0) {
+    final boolean isNameAvailable(byte param0) {
         if (param0 != 47) {
-          this.a(81);
+          this.getCheckedName(81);
         }
         return this.field_c;
     }
 
-    final void a(int param0, boolean param1) {
+    final void completeNameAvailabilityCheck(int param0, boolean param1) {
         this.field_d = true;
         int var3 = -32 % ((32 - param0) / 45);
         this.field_c = param1 ? true : false;
@@ -39,7 +39,7 @@ final class e {
         field_b = null;
         if (param0) {
           ResourceArchive var2 = (ResourceArchive) null;
-          e.a(-15, (ResourceArchive) null, (ResourceArchive) null, (ResourceArchive) null);
+          NameAvailabilityCheck.a(-15, (ResourceArchive) null, (ResourceArchive) null, (ResourceArchive) null);
         }
     }
 
@@ -60,7 +60,7 @@ final class e {
         }
     }
 
-    final boolean b(int param0) {
+    final boolean isComplete(int param0) {
         if (param0 > -9) {
           field_a = (String) null;
         }
@@ -86,10 +86,10 @@ final class e {
         int var8Lifetime1;
         int var9Lifetime1;
         try {
-          gk.field_d = FullscreenNoticeType.a(param0 - 5, "frame_top", "commonui", param2);
-          lm.field_g = FullscreenNoticeType.a(-1, "frame_bottom", "commonui", param2);
-          PauseMenu.field_f = ArchiveRequest.a("jagex_logo_grey", param2, 10, "commonui");
-          ValidationStatusIcon.field_B = FullscreenNoticeType.a(-1, "button", "commonui", param2);
+          gk.field_d = FullscreenNoticeType.loadNamedRgbSprites(param0 - 5, "frame_top", "commonui", param2);
+          lm.field_g = FullscreenNoticeType.loadNamedRgbSprites(-1, "frame_bottom", "commonui", param2);
+          PauseMenu.field_f = ArchiveRequest.loadNamedRgbSprite("jagex_logo_grey", param2, 10, "commonui");
+          ValidationStatusIcon.field_B = FullscreenNoticeType.loadNamedRgbSprites(-1, "button", "commonui", param2);
           ao.field_b = LevelProgressUpdate.loadNamedSpriteSet("validation", "commonui", param2, false);
           ba.field_i = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo12", 17153));
           AsyncUrlDownload.field_h = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo14", 17153));
@@ -116,7 +116,7 @@ final class e {
             var14 = var6[var9];
             IndexedSprite[] var10 = var14;
             for (var11_int = 0; var11_int < var14.length; var11_int++) {
-              var14[var11_int] = ModalDialogHost.a(var19[var11_int], 120, var5[var9]);
+              var14[var11_int] = ModalDialogHost.copyIndexedSpriteWithPalette(var19[var11_int], 120, var5[var9]);
             }
           }
           var9Lifetime1 = var17.field_u;
@@ -140,7 +140,7 @@ final class e {
         }
     }
 
-    e(String param0) {
+    NameAvailabilityCheck(String param0) {
         this.field_c = false;
         this.field_d = false;
         try {
@@ -150,7 +150,7 @@ final class e {
         }
     }
 
-    final String a(int param0) {
+    final String getCheckedName(int param0) {
         if (param0 <= 118) {
           field_b = (String) null;
         }

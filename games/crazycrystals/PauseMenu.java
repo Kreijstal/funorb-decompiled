@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class PauseMenu extends MenuOverlay {
-    static nd field_i;
+    static TooltipRenderer field_i;
     static RgbSprite field_f;
     private int field_g;
     private MenuSelectionInput field_e;
@@ -77,7 +77,7 @@ final class PauseMenu extends MenuOverlay {
                   if (ScoreModifierCountStep.field_k != param2) {
                     if (param2 == rk.field_g) {
                       var10 = ScoreTallyRevealPhase.field_m.stringWidth(q.field_d);
-                      var11 = ScoreTallyRevealPhase.field_m.stringWidth(fk.field_t);
+                      var11 = ScoreTallyRevealPhase.field_m.stringWidth(StyledWidgetRenderer.field_t);
                       var12 = ScoreTallyRevealPhase.field_m.stringWidth(LoginPanel.field_D);
                       if (var12 > var11) {
                         var11 = var12;
@@ -86,14 +86,14 @@ final class PauseMenu extends MenuOverlay {
                       ScoreTallyRevealPhase.field_m.drawRightAligned(q.field_d, var13, 17 + param1, var9, -1);
                       stackIn_34_0 = ScoreTallyRevealPhase.field_m;
                       if (MouseWheelInput.field_j) {
-                        stackIn_35_1 = fk.field_t;
+                        stackIn_35_1 = StyledWidgetRenderer.field_t;
                       } else {
                         stackIn_35_1 = LoginPanel.field_D;
                       }
                       ((PalettedBitmapFont) (Object) stackIn_34_0).drawString(stackIn_35_1, var13, param1 + 17, var9, -1);
                     } else {
                       if (sj.field_c == param2) {
-                        ScoreTallyRevealPhase.field_m.drawCentred(nd.field_k, 240, 17 + param1, var9, -1);
+                        ScoreTallyRevealPhase.field_m.drawCentred(TooltipRenderer.field_k, 240, 17 + param1, var9, -1);
                       }
                     }
                   } else {
@@ -148,7 +148,7 @@ final class PauseMenu extends MenuOverlay {
               if (KeyTile.field_m < 0) {
                 KeyTile.field_m = 0;
               }
-              TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * KeyTile.field_m, 8192);
+              TextLayout.field_d.playSampleWithPan(StyledWidgetRenderer.field_x[0], 100, 96 * KeyTile.field_m, 8192);
             }
             if (this.field_e.isRightPressed(125) &&
               KeyTile.field_m < 64) {
@@ -156,17 +156,17 @@ final class PauseMenu extends MenuOverlay {
               if (64 < KeyTile.field_m) {
                 KeyTile.field_m = 64;
               }
-              TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, KeyTile.field_m * 96, 8192);
+              TextLayout.field_d.playSampleWithPan(StyledWidgetRenderer.field_x[0], 100, KeyTile.field_m * 96, 8192);
             }
             if (this.field_e.isHomePressed(true) &&
               KeyTile.field_m > 0) {
               KeyTile.field_m = 0;
-              TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * KeyTile.field_m, 8192);
+              TextLayout.field_d.playSampleWithPan(StyledWidgetRenderer.field_x[0], 100, 96 * KeyTile.field_m, 8192);
             }
             if (this.field_e.isEndPressed(-19741) &&
               KeyTile.field_m < 64) {
               KeyTile.field_m = 64;
-              TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * KeyTile.field_m, 8192);
+              TextLayout.field_d.playSampleWithPan(StyledWidgetRenderer.field_x[0], 100, 96 * KeyTile.field_m, 8192);
             }
             if (this.field_e.isPointerHeld(param0 ^ -70)) {
               var2_int = -6 - this.field_g + ScoreModifierCountStep.field_i;
@@ -180,11 +180,11 @@ final class PauseMenu extends MenuOverlay {
               if (this.field_e.isClickOrConfirmRequested(true) ||
                 var2_int != KeyTile.field_m) {
                 KeyTile.field_m = var2_int;
-                TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * KeyTile.field_m, 8192);
+                TextLayout.field_d.playSampleWithPan(StyledWidgetRenderer.field_x[0], 100, 96 * KeyTile.field_m, 8192);
               }
             } else {
               if (this.field_e.isClickOrConfirmRequested(true)) {
-                TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * KeyTile.field_m, 8192);
+                TextLayout.field_d.playSampleWithPan(StyledWidgetRenderer.field_x[0], 100, 96 * KeyTile.field_m, 8192);
               }
             }
           }

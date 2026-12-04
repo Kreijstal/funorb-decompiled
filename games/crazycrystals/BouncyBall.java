@@ -852,8 +852,8 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           wp.field_b = null;
           SoundCache.field_h.a((byte) -91);
           SoundCache.field_h = null;
-          pm.field_b.a((byte) -87);
-          pm.field_b = null;
+          WidgetStateStyle.field_b.a((byte) -87);
+          WidgetStateStyle.field_b = null;
           so.field_g.a((byte) -118);
           so.field_g = null;
           fn.field_h.a((byte) -75);

@@ -153,8 +153,8 @@ final class am {
         int var8 = 0;
         var8 = CrazyCrystals.field_B;
         try {
-          ge.field_d = ArchiveRequest.a("menuback", param0, 10, "");
-          CachedArchiveSource.field_m = ArchiveRequest.a("menulogo", param0, 10, "");
+          ge.field_d = ArchiveRequest.loadNamedRgbSprite("menuback", param0, 10, "");
+          CachedArchiveSource.field_m = ArchiveRequest.loadNamedRgbSprite("menulogo", param0, 10, "");
           me.field_b = CachedArchiveSource.field_m.field_n / 2 - CachedArchiveSource.field_m.field_v;
           kf.field_c = CachedArchiveSource.field_m.field_n / 2 - CachedArchiveSource.field_m.field_v;
           var3_int = -30 + CachedArchiveSource.field_m.field_o;

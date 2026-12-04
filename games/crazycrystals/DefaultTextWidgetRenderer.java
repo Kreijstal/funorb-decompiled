@@ -386,7 +386,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             var11 = this.getTextOriginY(param4, (byte) 50, param2) + Math.max(0, var8.field_f);
             var12 = this.getTextOriginY(param4, (byte) 50, param2) + Math.min(this.getTextAreaHeight(param1 ^ 27340, param2), Math.min(var8.field_b, var14.field_h.length > var7 + 1 ? var13.field_h[var7 + 1].field_f : var8.field_b));
             qp.a(param2.field_r + param3, param4 - (-param2.field_j - param2.field_f), param2.field_g + (param2.field_r + param3), (byte) 73, param4 + param2.field_j);
-            pi.field_j.a(var11, false, this.field_e, var10, var10, var12);
+            pi.field_j.drawLine(var11, false, this.field_e, var10, var10, var12);
             lg.a(param1 - 27309);
           }
         } catch (RuntimeException runtimeException) {
@@ -495,7 +495,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
                 }
               }
               var15 = stackIn_19_0;
-              pi.field_j.a(this.getUnalignedTextOriginX(param2, var14, 123, param1), var13.field_b, param1.field_k + (param1.field_j + (param5 + this.field_n) + var13.field_f), this.field_b, this.field_b >>> 24, var15 - var14, (byte) 11);
+              pi.field_j.fillAlphaRectangle(this.getUnalignedTextOriginX(param2, var14, 123, param1), var13.field_b, param1.field_k + (param1.field_j + (param5 + this.field_n) + var13.field_f), this.field_b, this.field_b >>> 24, var15 - var14, (byte) 11);
             }
             lg.a(1);
             return;

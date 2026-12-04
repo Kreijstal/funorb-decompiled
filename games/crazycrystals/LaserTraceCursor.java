@@ -19,7 +19,7 @@ final class LaserTraceCursor {
     }
 
     final static void publishAccountValidationResult(byte param0, boolean param1) {
-        gk.field_e.a(-33, param1);
+        gk.field_e.completeNameAvailabilityCheck(-33, param1);
         if (param0 != -34) {
           LaserTraceCursor.clearLaserCursorGlobals((byte) -72);
         }

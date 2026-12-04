@@ -5,7 +5,7 @@ final class pi extends IntrusiveNode {
     PlatformTask[] field_m;
     int[] field_n;
     int field_i;
-    static nd field_j;
+    static TooltipRenderer field_j;
     int[] field_f;
     int field_l;
     PlatformTask[] field_k;

@@ -23,7 +23,7 @@ final class sj {
         try {
           if (param2 <= 101) {
             var4 = (ResourceArchive) null;
-            sj.a(42, -122, (ResourceArchive) null, 40);
+            sj.loadFirstRgbSpriteById(42, -122, (ResourceArchive) null, 40);
           }
           var3 = new ProxySocketConnector();
           ((SocketConnector) ((Object) var3)).field_d = param0;
@@ -55,14 +55,14 @@ final class sj {
           field_f = param3;
           ProgressDialog.field_U = param1;
           sc.field_h = param5;
-          fk.field_u = param6;
+          StyledWidgetRenderer.field_u = param6;
           SecondaryIntrusiveDeque.field_e = param2;
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "sj.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
     }
 
-    final static RgbSprite a(int param0, int param1, ResourceArchive param2, int param3) {
+    final static RgbSprite loadFirstRgbSpriteById(int param0, int param1, ResourceArchive param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
@@ -73,7 +73,7 @@ final class sj {
         RuntimeException decompiledCaughtException = null;
         try {
           var4_int = 13 % ((-38 - param3) / 55);
-          if (gm.a(param2, param0, true, param1)) {
+          if (gm.decodeArchivedSpriteSheet(param2, param0, true, param1)) {
             stackIn_4_0 = tn.createFirstRgbSprite(true);
             return stackIn_4_0;
           }
@@ -107,7 +107,7 @@ final class sj {
         field_b = null;
         if (param0 != 21732) {
           ResourceArchive var2 = (ResourceArchive) null;
-          sj.a(-71, -36, (ResourceArchive) null, -87);
+          sj.loadFirstRgbSpriteById(-71, -36, (ResourceArchive) null, -87);
         }
     }
 

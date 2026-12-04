@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nb {
+final class RasterViewport {
     static int[] field_c;
     static int field_h;
     static int field_f;
@@ -20,15 +20,15 @@ final class nb {
         field_i = null;
     }
 
-    final static void b() {
-        nb.a(SoftwareRasterizer.field_c, SoftwareRasterizer.field_b, SoftwareRasterizer.field_g, SoftwareRasterizer.field_j);
+    final static void syncRasterClip() {
+        RasterViewport.setViewportBounds(SoftwareRasterizer.field_c, SoftwareRasterizer.field_b, SoftwareRasterizer.field_g, SoftwareRasterizer.field_j);
     }
 
-    private final static void a(int param0, int param1, int param2, int param3) {
+    private final static void setViewportBounds(int param0, int param1, int param2, int param3) {
         int var5 = 0;
         field_d = param2 - param0;
         field_b = param3 - param1;
-        nb.a();
+        RasterViewport.updateViewportCenter();
         if (field_a.length < field_b) {
           field_a = new int[ScoreTallyStep.roundUpPowerOfTwo(field_b, (byte) -99)];
         }
@@ -39,7 +39,7 @@ final class nb {
         }
     }
 
-    private final static void a() {
+    private final static void updateViewportCenter() {
         field_h = field_d / 2;
         field_f = field_b / 2;
     }

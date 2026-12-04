@@ -53,15 +53,15 @@ final class qp extends IntrusiveNode {
         var19 = CrazyCrystals.field_B;
         try {
           if (0 <= param3 &&
-            param5 < nb.field_b) {
+            param5 < RasterViewport.field_b) {
             if (param7 < 0 &&
               param1 < 0 &&
               0 > param2) {
               return;
             }
-            if (param7 >= nb.field_d &&
-              nb.field_d <= param1 &&
-              nb.field_d <= param2) {
+            if (param7 >= RasterViewport.field_d &&
+              RasterViewport.field_d <= param1 &&
+              RasterViewport.field_d <= param2) {
               return;
             }
             if (param0 != 99) {
@@ -126,19 +126,19 @@ final class qp extends IntrusiveNode {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var16Lifetime2 = nb.field_a[param5];
+                var16Lifetime2 = RasterViewport.field_a[param5];
                 while (param5 < param8) {
                   var17 = var9_int >> 16;
-                  if (nb.field_d > var17) {
+                  if (RasterViewport.field_d > var17) {
                     var18 = -(var9_int >> 16) + (var10 >> 16);
                     if (var18 == 0) {
                       if (0 <= var17 &&
-                        nb.field_d > var17) {
+                        RasterViewport.field_d > var17) {
                         ui.a(param4, var18, param6, -109, var16Lifetime2 + var17);
                       }
                     } else {
-                      if (var18 + var17 >= nb.field_d) {
-                        var18 = -1 + nb.field_d - var17;
+                      if (var18 + var17 >= RasterViewport.field_d) {
+                        var18 = -1 + RasterViewport.field_d - var17;
                       }
                       if (0 <= var17) {
                         ui.a(param4, var18, param6, param0 ^ -59, var17 + var16Lifetime2);
@@ -148,7 +148,7 @@ final class qp extends IntrusiveNode {
                     }
                   }
                   param5++;
-                  if (param5 >= nb.field_b) {
+                  if (param5 >= RasterViewport.field_b) {
                     return;
                   }
                   var16Lifetime2 = var16Lifetime2 + SoftwareRasterizer.field_l;
@@ -177,19 +177,19 @@ final class qp extends IntrusiveNode {
               var9_int = var9_int + var11 * param5;
               param5 = 0;
             }
-            var15Lifetime1 = nb.field_a[param5];
+            var15Lifetime1 = RasterViewport.field_a[param5];
             while (param3 > param5) {
               var16Lifetime1 = var9_int >> 16;
-              if (var16Lifetime1 < nb.field_d) {
+              if (var16Lifetime1 < RasterViewport.field_d) {
                 var17Lifetime1 = -(var9_int >> 16) + (var10 >> 16);
                 if (var17Lifetime1 == 0) {
                   if (var16Lifetime1 >= 0 &&
-                    nb.field_d > var16Lifetime1) {
+                    RasterViewport.field_d > var16Lifetime1) {
                     ui.a(param4, var17Lifetime1, param6, -122, var16Lifetime1 + var15Lifetime1);
                   }
                 } else {
-                  if (nb.field_d <= var17Lifetime1 + var16Lifetime1) {
-                    var17Lifetime1 = nb.field_d - (var16Lifetime1 + 1);
+                  if (RasterViewport.field_d <= var17Lifetime1 + var16Lifetime1) {
+                    var17Lifetime1 = RasterViewport.field_d - (var16Lifetime1 + 1);
                   }
                   if (var16Lifetime1 >= 0) {
                     ui.a(param4, var17Lifetime1, param6, -107, var16Lifetime1 + var15Lifetime1);
@@ -199,7 +199,7 @@ final class qp extends IntrusiveNode {
                 }
               }
               param5++;
-              if (nb.field_b <= param5) {
+              if (RasterViewport.field_b <= param5) {
                 return;
               }
               var15Lifetime1 = var15Lifetime1 + SoftwareRasterizer.field_l;

@@ -108,7 +108,7 @@ final class ll {
             w.field_f = var7;
             var8 = 4 + (var5Lifetime1 - 2) / 2;
             ia.field_i = var8;
-            pm.field_d = 0;
+            WidgetStateStyle.field_d = 0;
             to.field_c = 0;
             BoundedRandomAccessFile.field_e = 0;
             gm.field_c = new int[2];

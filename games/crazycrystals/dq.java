@@ -67,7 +67,7 @@ final class dq extends InteractiveWidget {
         DraggableWidgetContainer.a(true, tm.field_d, 480, 480, EmailLoginCredentials.field_i[1], 0, EmailLoginCredentials.field_i[2], 0, (byte) -32, EmailLoginCredentials.field_i[0]);
         if (param0 != -26477) {
           byte[] var2 = (byte[]) null;
-          dq.a(44, (byte[]) null);
+          dq.createDecodedCoverageFont(44, (byte[]) null);
           if (ModalDialog.field_D != null) {
             ModalDialog.field_D.drawResultScene(-1771219320);
             return;
@@ -133,7 +133,7 @@ final class dq extends InteractiveWidget {
         return this.field_B.size(true);
     }
 
-    final static CoverageBitmapFont a(int param0, byte[] param1) {
+    final static CoverageBitmapFont createDecodedCoverageFont(int param0, byte[] param1) {
         CoverageBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;
@@ -200,7 +200,7 @@ final class dq extends InteractiveWidget {
           if (!super.pointerPressed(param0, param1, param2, param3, param4, param5, param6)) {
             if (param3) {
               var15 = (byte[]) null;
-              dq.a(116, (byte[]) null);
+              dq.createDecodedCoverageFont(116, (byte[]) null);
             }
             return false;
           }

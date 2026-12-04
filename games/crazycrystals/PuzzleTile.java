@@ -16,8 +16,8 @@ abstract class PuzzleTile {
     void runTileInteractionStep(PuzzleTile[][] param0, int param1, int param2, int param3) {
         try {
           if (param3 >= -8) {
-            hj var6 = (hj) null;
-            PuzzleTile.a(-95, (hj) null, -94, (hj) null, -123, (byte) -100);
+            NineSliceFrame var6 = (NineSliceFrame) null;
+            PuzzleTile.a(-95, (NineSliceFrame) null, -94, (NineSliceFrame) null, -123, (byte) -100);
           }
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "f.IB(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
@@ -178,8 +178,8 @@ abstract class PuzzleTile {
         field_e = null;
         field_h = null;
         if (param0 != 100) {
-          hj var2 = (hj) null;
-          PuzzleTile.a(38, (hj) null, 75, (hj) null, -18, (byte) 62);
+          NineSliceFrame var2 = (NineSliceFrame) null;
+          PuzzleTile.a(38, (NineSliceFrame) null, 75, (NineSliceFrame) null, -18, (byte) 62);
         }
         field_f = null;
         field_d = null;
@@ -306,7 +306,7 @@ abstract class PuzzleTile {
 
     int unlockMatchingSafe(int param0, int param1, int param2, PlayerTileEntity param3, int param4) {
         RuntimeException var6 = null;
-        hj var7 = null;
+        NineSliceFrame var7 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -314,8 +314,8 @@ abstract class PuzzleTile {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -9352) {
-            var7 = (hj) null;
-            PuzzleTile.a(38, (hj) null, 80, (hj) null, -43, (byte) -37);
+            var7 = (NineSliceFrame) null;
+            PuzzleTile.a(38, (NineSliceFrame) null, 80, (NineSliceFrame) null, -43, (byte) -37);
           }
           stackIn_3_0 = 0;
           return stackIn_3_0;
@@ -634,7 +634,7 @@ abstract class PuzzleTile {
         }
     }
 
-    final static void a(int param0, hj param1, int param2, hj param3, int param4, byte param5) {
+    final static void a(int param0, NineSliceFrame param1, int param2, NineSliceFrame param3, int param4, byte param5) {
         try {
           int var6_int = -80 % ((param5 - 59) / 44);
           SoundCache.field_c = param4;

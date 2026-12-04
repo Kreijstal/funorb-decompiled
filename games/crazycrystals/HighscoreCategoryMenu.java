@@ -273,7 +273,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         var2 = BouncyBall.field_B * (580 * BouncyBall.field_B) / 400 + 30;
         stackIn_6_0 = (!this.field_q) ? 110 : 80;
         var3 = stackIn_6_0;
-        IndexedSpriteState.a(30, PasswordValidator.field_o, var3, -var3 + 407, (byte) -71, -30 + var2);
+        IndexedSpriteState.drawTranslucentMenuBackdrop(30, PasswordValidator.field_o, var3, -var3 + 407, (byte) -71, -30 + var2);
         SoftwareRasterizer.fillRectangleAlpha(38, param0 + var3, var2 - 46, -var3 + 407 - 16, 0, 192);
         if (this.field_g.field_f != 0) {
           return;
@@ -343,10 +343,10 @@ final class HighscoreCategoryMenu extends FrontendMenu {
               go.field_l.drawString(je.field_g, 100, 366, 16777215, -1);
               go.field_l.drawRightAligned(Integer.toString(MusicPatch.field_q + 1), 340, 366, 16777215, -1);
               stackIn_46_0 = go.field_l;
-              if (this.field_t - 1 == oc.field_b) {
+              if (this.field_t - 1 == NineSliceRenderer.field_b) {
                 stackIn_47_1 = WhirlpoolHasher.field_d;
               } else {
-                stackIn_47_1 = Integer.toString(1 + oc.field_b);
+                stackIn_47_1 = Integer.toString(1 + NineSliceRenderer.field_b);
               }
               ((BinaryBitmapFont) (Object) stackIn_46_0).drawRightAligned(stackIn_47_1, 440, 366, 16777215, -1);
               go.field_l.drawRightAligned(Integer.toString(FloorTile.field_m), 560, 366, 16777215, -1);

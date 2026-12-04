@@ -5,7 +5,7 @@ import java.util.*;
 
 final class ScoreModifierCountStep extends hk {
     private int field_m;
-    static hj field_h;
+    static NineSliceFrame field_h;
     static boolean field_f;
     static String field_g;
     private int field_l;
@@ -56,7 +56,7 @@ final class ScoreModifierCountStep extends hk {
               }
             } else {
               if (SecondaryNodeDequeIterator.field_c[var4_int] != "") {
-                ValidatedTextField.field_R = FullscreenNoticeType.a(-1, "sprites_player_" + SecondaryNodeDequeIterator.field_c[var4_int], "", param3);
+                ValidatedTextField.field_R = FullscreenNoticeType.loadNamedRgbSprites(-1, "sprites_player_" + SecondaryNodeDequeIterator.field_c[var4_int], "", param3);
               }
               for (var5 = 0; var5 < KeyRevealStep.field_j[var4_int]; var5++) {
                 vj.field_a[var4_int][var5] = ValidatedTextField.field_R[KeyboardInputHandler.field_a[var4_int] + var5];

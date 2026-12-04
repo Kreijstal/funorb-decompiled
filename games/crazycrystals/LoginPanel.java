@@ -256,7 +256,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_G = new InteractiveWidget(dn.field_c, (WidgetEventListener) null);
             this.field_J.field_x = false;
           } else {
-            this.field_M = new InteractiveWidget(e.field_b, (WidgetEventListener) null);
+            this.field_M = new InteractiveWidget(NameAvailabilityCheck.field_b, (WidgetEventListener) null);
             stackIn_17_1 = null;
             stackIn_17_2 = null;
             if (this.field_A) {

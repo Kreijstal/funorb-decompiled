@@ -59,7 +59,7 @@ final class gm {
         field_b = null;
     }
 
-    final static boolean a(ResourceArchive param0, int param1, boolean param2, int param3) {
+    final static boolean decodeArchivedSpriteSheet(ResourceArchive param0, int param1, boolean param2, int param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         byte[] var5 = null;

@@ -4,7 +4,7 @@
 final class qo extends el {
     private int field_l;
     static String field_p;
-    static hj field_k;
+    static NineSliceFrame field_k;
     static String field_i;
     private Spider field_j;
     private int field_n;

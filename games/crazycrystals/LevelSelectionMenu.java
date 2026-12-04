@@ -274,7 +274,7 @@ final class LevelSelectionMenu extends FrontendMenu {
           }
         }
         var2 = StripedProgressWidget.field_x * (336 * StripedProgressWidget.field_x) / 400 - 16;
-        IndexedSpriteState.a(23, PasswordValidator.field_o, 122, 336, (byte) -71, 16 + var2);
+        IndexedSpriteState.drawTranslucentMenuBackdrop(23, PasswordValidator.field_o, 122, 336, (byte) -71, 16 + var2);
         if (var2 < 0) {
           var2 = 0;
         }

@@ -533,10 +533,10 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         }
         if (!param0) {
           Spider.i(-117);
-          pm.field_d = pm.field_d + 1;
+          WidgetStateStyle.field_d = WidgetStateStyle.field_d + 1;
           return;
         }
-        pm.field_d = pm.field_d + 1;
+        WidgetStateStyle.field_d = WidgetStateStyle.field_d + 1;
     }
 
     Spider(PuzzleTile param0, boolean param1) {
@@ -575,7 +575,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         var8 = CrazyCrystals.field_B;
         try {
           if (null == ModalDialog.field_D) {
-            pm.field_d = pm.field_d - 1;
+            WidgetStateStyle.field_d = WidgetStateStyle.field_d - 1;
             if (param2 != null) {
               var6_int = param2.getAttributedPlayerMask(false);
               for (var7_int = 0; var7_int < 3; var7_int++) {
@@ -594,7 +594,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
                   fn.field_j = fn.field_j + 500;
                   fn.field_j = fn.field_j + 20;
                   mb.field_g = mb.field_g + 20;
-                  if (pm.field_d == 0) {
+                  if (WidgetStateStyle.field_d == 0) {
                     ModalDialogHost.field_B = ModalDialogHost.field_B | 1 << var7_int;
                   }
                   wd.field_j = wd.field_j + 1;
