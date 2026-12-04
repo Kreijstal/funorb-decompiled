@@ -25,7 +25,7 @@ final class WidgetStateStyle {
     }
 
     final static void writeLevelProgressUpdate(int param0, LevelProgressUpdate param1, byte param2) {
-        CipherPacketBuffer var5 = tp.field_f;
+        CipherPacketBuffer var5 = HighScoreNameEntry.field_f;
         var5.writeCipheredByte(8, param0);
         var5.position = var5.position + 1;
         int var4 = var5.position;
@@ -43,7 +43,7 @@ final class WidgetStateStyle {
           var5.appendCrc32(var4, (byte) -58);
           var5.backpatchByteLength((byte) 48, var5.position - var4);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "pm.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "pm.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -109,7 +109,7 @@ final class WidgetStateStyle {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -208,7 +208,7 @@ final class WidgetStateStyle {
           } else {
             stackIn_35_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -235,7 +235,7 @@ final class WidgetStateStyle {
           param0.field_i = this.field_i;
           param0.field_g = this.field_g;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "pm.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "pm.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -301,7 +301,7 @@ final class WidgetStateStyle {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
         }
     }
 

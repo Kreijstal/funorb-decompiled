@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class q {
+final class PlayerResultState {
     static String field_d;
     static PlayerLevelStatistics[] field_a;
     static RgbSprite[] field_b;
@@ -32,7 +32,7 @@ final class q {
         field_b = null;
         field_c = null;
         if (param0 != -3591) {
-          q.clearStaticReferences(18);
+          PlayerResultState.clearStaticReferences(18);
         }
     }
 

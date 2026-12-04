@@ -49,7 +49,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           super.updatePointer(param0, -115, param2, param3);
           this.field_P = -param3 - this.field_r + ScoreModifierCountStep.field_i;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "sd.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "sd.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -60,7 +60,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         try {
           this.field_S = param1;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "sd.V(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "sd.V(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

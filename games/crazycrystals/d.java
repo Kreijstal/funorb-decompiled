@@ -36,7 +36,7 @@ final class d {
           try {
             ScoreModifierTallyStep.updateBrowserNavigationLinks(1, param0);
           } catch (RuntimeException runtimeException) {
-            throw dn.wrapClientException((Throwable) ((Object) runtimeException), "d.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "d.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

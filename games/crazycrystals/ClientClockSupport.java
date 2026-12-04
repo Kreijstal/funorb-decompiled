@@ -3,12 +3,12 @@
  */
 import java.io.*;
 
-final class lo {
+final class ClientClockSupport {
     static ResourceArchive field_a;
     static String[] field_c;
     static hp field_b;
 
-    final static boolean a(String param0, int param1) {
+    final static boolean containsNonAsciiAlphanumeric(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -40,11 +40,11 @@ final class lo {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final static void a(int param0, PacketBuffer param1) {
+    final static void appendCachedClientSeed(int param0, PacketBuffer param1) {
         try {
           int var4 = 0;
           byte[] var2 = null;
@@ -101,7 +101,7 @@ final class lo {
             } else {
               stackIn_20_2 = "{...}";
             }
-            throw dn.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

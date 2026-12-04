@@ -25,22 +25,22 @@ final class HighScoreTableRequest extends IntrusiveNode {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
-          if (null != oi.field_c && (param0 < 0 ||
+          if (null != FieldValidationState.field_c && (param0 < 0 ||
             LevelCompleteEntrancePhase.field_h == ScoreTallyRevealPhase.field_k)) {
-            if (tp.field_f.position == 0 &&
-              (10000L + QuickChatPhrase.field_p) < lo.correctedCurrentTimeMillis((byte) -118)) {
-              tp.field_f.writeCipheredByte(8, param0);
+            if (HighScoreNameEntry.field_f.position == 0 &&
+              (10000L + QuickChatPhrase.field_p) < ClientClockSupport.correctedCurrentTimeMillis((byte) -118)) {
+              HighScoreNameEntry.field_f.writeCipheredByte(8, param0);
             }
-            if (tp.field_f.position > 0) {
+            if (HighScoreNameEntry.field_f.position > 0) {
               try {
-                oi.field_c.queueWrite(0, param1 ^ -116, tp.field_f.payload, tp.field_f.position);
-                QuickChatPhrase.field_p = lo.correctedCurrentTimeMillis((byte) 90);
+                FieldValidationState.field_c.queueWrite(0, param1 ^ -116, HighScoreNameEntry.field_f.payload, HighScoreNameEntry.field_f.position);
+                QuickChatPhrase.field_p = ClientClockSupport.correctedCurrentTimeMillis((byte) 90);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                jj.a(4);
+                GameLoginHandshake.closeGameSocket(4);
               }
-              tp.field_f.position = 0;
+              HighScoreNameEntry.field_f.position = 0;
             }
             if (param1 == -48) {
               return;
@@ -48,7 +48,7 @@ final class HighScoreTableRequest extends IntrusiveNode {
             HighScoreTableRequest.drawVolumeTrack((byte) -60, 78, 70, 24, -99);
             return;
           }
-          tp.field_f.position = 0;
+          HighScoreNameEntry.field_f.position = 0;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {

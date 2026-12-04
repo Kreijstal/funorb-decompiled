@@ -37,7 +37,7 @@ abstract class FrameTimer {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -53,7 +53,7 @@ abstract class FrameTimer {
           }
           LastCrystalBonus.field_g.showDialog(-3264, SectorCacheStore.field_a);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ke.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ke.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -280,7 +280,7 @@ abstract class FrameTimer {
             } else {
               stackIn_70_2 = "{...}";
             }
-            throw dn.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(',').append(param1).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_69_0), ((StringBuilder) (Object) stackIn_69_1).append(stackIn_70_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

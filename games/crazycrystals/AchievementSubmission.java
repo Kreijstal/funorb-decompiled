@@ -83,7 +83,7 @@ final class AchievementSubmission extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var5), "ca.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var5), "ca.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -95,7 +95,7 @@ final class AchievementSubmission extends IntrusiveNode {
         int var6;
         int var7;
         rc.field_b[SecondaryNodeDeque.field_c] = param3;
-        wp.field_d[SecondaryNodeDeque.field_c] = SecondaryNodeDeque.field_c;
+        ClientErrorReporter.field_d[SecondaryNodeDeque.field_c] = SecondaryNodeDeque.field_c;
         TextMenuButton.field_l[SecondaryNodeDeque.field_c] = param2;
         if (param2 >= GuestPlayConfirmationForm.field_F) {
           if (param2 <= PlayerExplosionAnimation.field_m) {

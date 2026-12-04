@@ -27,7 +27,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           this.field_j = param0;
           this.field_k = param1;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "bq.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "bq.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -39,7 +39,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           param0.writePrefixedString(this.field_j, (byte) -105);
           param0.writeBase38String(-16614, this.field_k);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "bq.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "bq.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -76,7 +76,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -88,8 +88,8 @@ final class EmailLoginCredentials extends LoginCredentials {
         RuntimeException var1_ref = null;
         var2 = CrazyCrystals.field_B;
         try {
-          if (lo.field_b != null) {
-            BombClearingBonus.queueAndWriteScoreSubmission(3, 43, lo.field_b);
+          if (ClientClockSupport.field_b != null) {
+            BombClearingBonus.queueAndWriteScoreSubmission(3, 43, ClientClockSupport.field_b);
           }
           while (true) {
             var3 = (AchievementSubmission) (so.field_h.removeFirst(0));
@@ -115,7 +115,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1_ref), "bq.F(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1_ref), "bq.F(" + param0 + ')');
         }
     }
 

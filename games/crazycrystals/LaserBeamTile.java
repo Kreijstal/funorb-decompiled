@@ -43,7 +43,7 @@ final class LaserBeamTile extends TileOverlay {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param5).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -95,7 +95,7 @@ final class LaserBeamTile extends TileOverlay {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -129,7 +129,7 @@ final class LaserBeamTile extends TileOverlay {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -142,7 +142,7 @@ final class LaserBeamTile extends TileOverlay {
           }
           this.copyTileAttribution((byte) 92, param1);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ma.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ma.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -177,11 +177,11 @@ final class LaserBeamTile extends TileOverlay {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param6).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param6).append(')').toString());
         }
     }
 
-    final static void e(byte param0) {
+    final static void readHighScoreResponse(byte param0) {
         int var8_int = 0;
         String[][] dupTemp$0 = null;
         long[][] dupTemp$1 = null;
@@ -239,7 +239,7 @@ final class LaserBeamTile extends TileOverlay {
               break;
             }
             if (var4 == null) {
-              jj.a(4);
+              GameLoginHandshake.closeGameSocket(4);
               return;
             }
             var5 = var27.readUnsignedByte(255);
@@ -338,20 +338,20 @@ final class LaserBeamTile extends TileOverlay {
               break;
             }
             if (var6_ref_hp == null) {
-              jj.a(4);
+              GameLoginHandshake.closeGameSocket(4);
               return;
             }
             var6_ref_hp.field_i = var4_long;
             var6_ref_hp.unlink(false);
             return;
           }
-          wp.a((Throwable) null, "HS1: " + IntrusiveNodeHashTable.a(-1815), 21862);
-          jj.a(4);
+          ClientErrorReporter.reportClientError((Throwable) null, "HS1: " + IntrusiveNodeHashTable.a(-1815), 21862);
+          GameLoginHandshake.closeGameSocket(4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1), "ma.U(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "ma.U(" + param0 + ')');
         }
     }
 
@@ -385,7 +385,7 @@ final class LaserBeamTile extends TileOverlay {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -420,7 +420,7 @@ final class LaserBeamTile extends TileOverlay {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param7).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -462,7 +462,7 @@ final class LaserBeamTile extends TileOverlay {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -471,7 +471,7 @@ final class LaserBeamTile extends TileOverlay {
         try {
           param2.field_a = this;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ma.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ma.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -510,7 +510,7 @@ final class LaserBeamTile extends TileOverlay {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -539,7 +539,7 @@ final class LaserBeamTile extends TileOverlay {
             this.applyBombBlast((PuzzleTile) null, 106, -41, (PuzzleTile[][]) null, (RgbSprite[]) null, (byte) -23);
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ma.W(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ma.W(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 

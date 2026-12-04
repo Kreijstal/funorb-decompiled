@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tp {
+final class HighScoreNameEntry {
     String field_a;
     static char[] field_i;
     boolean field_j;
@@ -21,7 +21,7 @@ final class tp {
         field_f = null;
         field_c = null;
         if (param0 != 7566) {
-          tp.clearStaticReferences(-88);
+          HighScoreNameEntry.clearStaticReferences(-88);
         }
     }
 

@@ -8,9 +8,9 @@ final class PcmOutputWorker implements Runnable {
     static String field_a;
     volatile boolean field_d;
 
-    final static QuickChatParameterType[] a(int param0) {
+    final static QuickChatParameterType[] getQuickChatParameterTypes(int param0) {
         int var1 = -121 % ((param0 + 40) / 41);
-        return new QuickChatParameterType[]{KeyCountStep.field_j, DequeWidgetContainer.field_x, cc.field_c, ArchiveLoadTask.field_e, jl.field_g, Bzip2State.field_g, ValidationStatusIcon.field_E, cm.field_a, OffsetSparkBurstOverlay.field_q, CipherPacketBuffer.field_u, vg.field_a, qj.field_a, cn.field_b, SectorCacheStore.field_f};
+        return new QuickChatParameterType[]{KeyCountStep.field_j, DequeWidgetContainer.field_x, cc.field_c, ArchiveLoadTask.field_e, ClientSessionPacketSupport.field_g, Bzip2State.field_g, ValidationStatusIcon.field_E, cm.field_a, OffsetSparkBurstOverlay.field_q, CipherPacketBuffer.field_u, vg.field_a, StickyBallSpriteState.field_a, cn.field_b, SectorCacheStore.field_f};
     }
 
     PcmOutputWorker() {
@@ -45,7 +45,7 @@ final class PcmOutputWorker implements Runnable {
           }
         } catch (Exception exception) {
           String var5 = (String) null;
-          wp.a((Throwable) ((Object) exception), (String) null, 21862);
+          ClientErrorReporter.reportClientError((Throwable) ((Object) exception), (String) null, 21862);
         } finally {
           this.field_b = false;
         }

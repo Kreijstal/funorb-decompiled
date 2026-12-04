@@ -42,7 +42,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -77,7 +77,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -161,7 +161,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
         }
     }
 
@@ -225,7 +225,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
         }
     }
 
@@ -236,7 +236,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           return;
         }
         try {
-          var5 = tp.field_f;
+          var5 = HighScoreNameEntry.field_f;
           var5.writeCipheredByte(8, param0);
           var5.position = var5.position + 1;
           var4 = var5.position;
@@ -250,7 +250,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           var5.appendCrc32(var4, (byte) -79);
           var5.backpatchByteLength((byte) 61, -var4 + var5.position);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "nh.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "nh.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -283,7 +283,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         try {
           this.field_E = param0;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "nh.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "nh.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -335,7 +335,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
         }
     }
 

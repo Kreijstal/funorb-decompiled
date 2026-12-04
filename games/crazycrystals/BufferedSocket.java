@@ -68,12 +68,12 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param3).append(')').toString());
         }
     }
 
     final static void writeHighScoreTableRequest(HighScoreTableRequest param0, int param1, boolean param2) {
-        CipherPacketBuffer var3 = tp.field_f;
+        CipherPacketBuffer var3 = HighScoreNameEntry.field_f;
         if (param2) {
           return;
         }
@@ -85,7 +85,7 @@ final class BufferedSocket implements Runnable {
           var3.writeByte(true, param0.field_h);
           var3.writeByte(!param2 ? true : false, param0.field_j);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "j.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "j.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -247,7 +247,7 @@ final class BufferedSocket implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter4;
             var1_ref = (Exception) (Object) decompiledCaughtException;
             var7 = (String) null;
-            wp.a((Throwable) ((Object) var1_ref), (String) null, 21862);
+            ClientErrorReporter.reportClientError((Throwable) ((Object) var1_ref), (String) null, 21862);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -296,7 +296,7 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -333,14 +333,14 @@ final class BufferedSocket implements Runnable {
           this.field_e = this.field_c.getOutputStream();
           this.field_d = param2;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "j.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "j.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
     final static boolean c(byte param0) {
         MusicPatchPcmStream.field_j = true;
         if (param0 == -23) {
-          CachedArchiveSource.field_e = lo.correctedCurrentTimeMillis((byte) 81) + 15000L;
+          CachedArchiveSource.field_e = ClientClockSupport.correctedCurrentTimeMillis((byte) 81) + 15000L;
           return hp.field_s == 11 ? true : false;
         }
         return false;

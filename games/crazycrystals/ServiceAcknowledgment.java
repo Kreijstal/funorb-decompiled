@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qp extends IntrusiveNode {
+final class ServiceAcknowledgment extends IntrusiveNode {
     int field_h;
     static PcmSample field_i;
     static boolean field_f;
@@ -11,11 +11,11 @@ final class qp extends IntrusiveNode {
         hd.pushRasterState(false);
         SoftwareRasterizer.intersectClip(param0, param4, param2, param1);
         if (param3 != 73) {
-          qp.a(90, 81, -14, (byte) -52, 17);
+          ServiceAcknowledgment.a(90, 81, -14, (byte) -52, 17);
         }
     }
 
-    private qp() throws Throwable {
+    private ServiceAcknowledgment() throws Throwable {
         throw new Error();
     }
 
@@ -134,16 +134,16 @@ final class qp extends IntrusiveNode {
                     if (var18 == 0) {
                       if (0 <= var17 &&
                         RasterViewport.field_d > var17) {
-                        ui.a(param4, var18, param6, -109, var16Lifetime2 + var17);
+                        DecodedSpritePixels.a(param4, var18, param6, -109, var16Lifetime2 + var17);
                       }
                     } else {
                       if (var18 + var17 >= RasterViewport.field_d) {
                         var18 = -1 + RasterViewport.field_d - var17;
                       }
                       if (0 <= var17) {
-                        ui.a(param4, var18, param6, param0 ^ -59, var17 + var16Lifetime2);
+                        DecodedSpritePixels.a(param4, var18, param6, param0 ^ -59, var17 + var16Lifetime2);
                       } else {
-                        ui.a(param4, var17 + var18, param6, -39, var16Lifetime2);
+                        DecodedSpritePixels.a(param4, var17 + var18, param6, -39, var16Lifetime2);
                       }
                     }
                   }
@@ -185,16 +185,16 @@ final class qp extends IntrusiveNode {
                 if (var17Lifetime1 == 0) {
                   if (var16Lifetime1 >= 0 &&
                     RasterViewport.field_d > var16Lifetime1) {
-                    ui.a(param4, var17Lifetime1, param6, -122, var16Lifetime1 + var15Lifetime1);
+                    DecodedSpritePixels.a(param4, var17Lifetime1, param6, -122, var16Lifetime1 + var15Lifetime1);
                   }
                 } else {
                   if (RasterViewport.field_d <= var17Lifetime1 + var16Lifetime1) {
                     var17Lifetime1 = RasterViewport.field_d - (var16Lifetime1 + 1);
                   }
                   if (var16Lifetime1 >= 0) {
-                    ui.a(param4, var17Lifetime1, param6, -107, var16Lifetime1 + var15Lifetime1);
+                    DecodedSpritePixels.a(param4, var17Lifetime1, param6, -107, var16Lifetime1 + var15Lifetime1);
                   } else {
-                    ui.a(param4, var16Lifetime1 + var17Lifetime1, param6, -47, var15Lifetime1);
+                    DecodedSpritePixels.a(param4, var16Lifetime1 + var17Lifetime1, param6, -47, var15Lifetime1);
                   }
                 }
               }
@@ -219,7 +219,7 @@ final class qp extends IntrusiveNode {
           } else {
             stackIn_82_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_81_0), ((StringBuilder) (Object) stackIn_81_1).append(stackIn_82_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_81_0), ((StringBuilder) (Object) stackIn_81_1).append(stackIn_82_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 

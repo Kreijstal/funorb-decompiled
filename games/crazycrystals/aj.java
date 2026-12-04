@@ -10,7 +10,7 @@ final class aj extends ExplosionTileOverlay {
         try {
           this.field_j = false;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "aj.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "aj.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -58,7 +58,7 @@ final class aj extends ExplosionTileOverlay {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -69,7 +69,7 @@ final class aj extends ExplosionTileOverlay {
             field_t = -100;
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "aj.W(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "aj.W(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -118,7 +118,7 @@ final class aj extends ExplosionTileOverlay {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 
@@ -127,7 +127,7 @@ final class aj extends ExplosionTileOverlay {
         if (FirstCrystalCountStep.field_j < 20) {
           return true;
         }
-        if (!kf.b(47)) {
+        if (!kf.isStartupUiReady(47)) {
           return true;
         }
         if (0 >= ProgressDialog.field_V) {

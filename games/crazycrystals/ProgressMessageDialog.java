@@ -35,7 +35,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -67,7 +67,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var4 = var6;
           if (param0 == 5) {
             var6.addActionButton(PacketBuffer.field_i, (byte) -124, 11);
-            var6.addActionButton(dn.field_c, (byte) -124, 17);
+            var6.addActionButton(ClientExceptionSupport.field_c, (byte) -124, 17);
           } else {
             if (param0 == 256) {
               var6.addListenerButton(BombClearingBonus.field_l, (WidgetEventListener) (this), 98);
@@ -108,7 +108,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(')').toString());
         }
     }
 
@@ -140,7 +140,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           }
           SecondCrystalRevealStep.a(new LaserTraceCursor(param0, param3, 0, 1), param1, param2, (byte) 113);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "na.JA(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "na.JA(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -154,7 +154,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         try {
           var6_int = -78 / ((param0 - 83) / 36);
           if (!this.field_gb) {
-            vo.a(31251, "tochangedisplayname.ws", FirstTryBonus.getActiveApplet((byte) -20));
+            vo.openAppletRelativePage(31251, "tochangedisplayname.ws", FirstTryBonus.getActiveApplet((byte) -20));
             return;
           }
           rc.setPendingAccountMenuAction(-25537, 3);
@@ -170,7 +170,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -186,7 +186,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           this.field_cb.field_H = true;
           this.addChild(this.field_cb, -117);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "na.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "na.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -217,7 +217,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(')').toString());
         }
     }
 

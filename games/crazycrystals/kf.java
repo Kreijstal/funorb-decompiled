@@ -23,7 +23,7 @@ final class kf {
         field_f = null;
     }
 
-    final static boolean b(int param0) {
+    final static boolean isStartupUiReady(int param0) {
         int var1;
         boolean stackIn_4_0 = false;
         var1 = -84 / ((-37 - param0) / 38);

@@ -42,7 +42,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -85,7 +85,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -119,7 +119,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           this.addChild(this.field_C, 94);
           this.setBounds(var3 + (55 + var5), 0, 0, 300, (byte) -52);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ph.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ph.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -148,20 +148,20 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
     final static void a(int param0, byte param1, int param2, AnimatedScoreTallyPhase param3) {
         try {
           KeyTallyStep.field_g[param2] = KeyTallyStep.field_g[param2] + param0;
-          bp.field_b.addElement(new FloatingScoreLabel(param3.field_j * 15 + (-30 + HighscoreCategoryMenu.field_l[param2] * 15), -15 + 15 * param3.field_g, Integer.toString(param0)));
+          TallyAnimationData.field_b.addElement(new FloatingScoreLabel(param3.field_j * 15 + (-30 + HighscoreCategoryMenu.field_l[param2] * 15), -15 + 15 * param3.field_g, Integer.toString(param0)));
           if (param1 != 107) {
             AnimatedScoreTallyPhase var5 = (AnimatedScoreTallyPhase) null;
             RegistrationAgreementPane.a(67, (byte) 78, -61, (AnimatedScoreTallyPhase) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ph.E(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ph.E(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

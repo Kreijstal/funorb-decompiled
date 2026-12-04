@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class bp {
+final class TallyAnimationData {
     static PcmSample field_a;
     static int[] field_c;
     static Vector field_b;
@@ -21,7 +21,7 @@ final class bp {
         field_b = null;
     }
 
-    final static int a(int param0) {
+    final static int getAccountCreationAge(int param0) {
         if (param0 != 6) {
           return -98;
         }

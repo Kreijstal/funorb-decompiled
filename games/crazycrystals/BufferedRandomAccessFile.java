@@ -164,7 +164,7 @@ final class BufferedRandomAccessFile {
           } else {
             stackIn_64_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_63_0), ((StringBuilder) (Object) stackIn_63_1).append(stackIn_64_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_63_0), ((StringBuilder) (Object) stackIn_63_1).append(stackIn_64_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -224,7 +224,7 @@ final class BufferedRandomAccessFile {
         try {
           this.readFully((byte) 106, param0, 0, param0.length);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "qa.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "qa.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -280,13 +280,13 @@ final class BufferedRandomAccessFile {
         return this.field_d;
     }
 
-    final static ProfileDataRequest a(byte param0, int param1) {
+    final static ProfileDataRequest queueProfileDataRequest(byte param0, int param1) {
         ProfileDataRequest var2 = new ProfileDataRequest();
         if (param0 != 121) {
           field_h = (String) null;
         }
         WidgetStateStyle.field_c.addLast(0, var2);
-        FirstCrystalCountStep.b(param0 ^ 123, param1);
+        FirstCrystalCountStep.writeProfileDataRequest(param0 ^ 123, param1);
         return var2;
     }
 
@@ -304,7 +304,7 @@ final class BufferedRandomAccessFile {
           this.field_b = new byte[param1];
           this.field_g = 0L;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "qa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "qa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -408,7 +408,7 @@ final class BufferedRandomAccessFile {
           } else {
             stackIn_54_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_53_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_53_0), ((StringBuilder) (Object) stackIn_53_1).append(stackIn_54_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -416,7 +416,7 @@ final class BufferedRandomAccessFile {
         field_h = null;
         field_i = null;
         if (param0 != -6142) {
-          BufferedRandomAccessFile.a((byte) -3, -85);
+          BufferedRandomAccessFile.queueProfileDataRequest((byte) -3, -85);
         }
     }
 

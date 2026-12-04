@@ -37,7 +37,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2), "fo.A(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "fo.A(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -186,7 +186,7 @@ final class TextHotspotBounds extends IntrusiveNode {
           } else {
             stackIn_76_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -195,7 +195,7 @@ final class TextHotspotBounds extends IntrusiveNode {
           LoginMethodToken.field_b = param1;
           int var2_int = 84 / ((-64 - param0) / 41);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "fo.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "fo.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -222,8 +222,8 @@ final class TextHotspotBounds extends IntrusiveNode {
           if (null == AccountRegistrationPanel.a(false, "menu", (byte) 19)) {
             return;
           }
-          for (var1_int = param0; hf.field_b.length > var1_int; var1_int++) {
-            if (AccountRegistrationPanel.a(false, hf.field_b[var1_int], (byte) -110) == null) {
+          for (var1_int = param0; LevelMusicCatalog.field_b.length > var1_int; var1_int++) {
+            if (AccountRegistrationPanel.a(false, LevelMusicCatalog.field_b[var1_int], (byte) -110) == null) {
               return;
             }
           }
@@ -231,7 +231,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = (RuntimeException) (Object) decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1_ref), "fo.C(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1_ref), "fo.C(" + param0 + ')');
         }
     }
 

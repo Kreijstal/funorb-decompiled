@@ -38,7 +38,7 @@ final class SpiderClearingBonus extends ScoreModifier {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1), "fh.D(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "fh.D(" + param0 + ')');
         }
     }
 
@@ -53,19 +53,19 @@ final class SpiderClearingBonus extends ScoreModifier {
         if (!param0) {
           field_j = (String) null;
           if (0L == param1 % 10L) {
-            g.sleepIgnoringInterrupts((byte) -98, -1L + param1);
-            g.sleepIgnoringInterrupts((byte) 6, 1L);
+            ThreadSleepSupport.sleepIgnoringInterrupts((byte) -98, -1L + param1);
+            ThreadSleepSupport.sleepIgnoringInterrupts((byte) 6, 1L);
           } else {
-            g.sleepIgnoringInterrupts((byte) 112, param1);
+            ThreadSleepSupport.sleepIgnoringInterrupts((byte) 112, param1);
             return;
           }
           return;
         }
         if (0L == param1 % 10L) {
-          g.sleepIgnoringInterrupts((byte) -98, -1L + param1);
-          g.sleepIgnoringInterrupts((byte) 6, 1L);
+          ThreadSleepSupport.sleepIgnoringInterrupts((byte) -98, -1L + param1);
+          ThreadSleepSupport.sleepIgnoringInterrupts((byte) 6, 1L);
         } else {
-          g.sleepIgnoringInterrupts((byte) 112, param1);
+          ThreadSleepSupport.sleepIgnoringInterrupts((byte) 112, param1);
           return;
         }
     }

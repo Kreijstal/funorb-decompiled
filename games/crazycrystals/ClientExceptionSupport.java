@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dn {
+final class ClientExceptionSupport {
     static SpatialSoundEffect field_d;
     static int[] field_a;
     static String field_c;

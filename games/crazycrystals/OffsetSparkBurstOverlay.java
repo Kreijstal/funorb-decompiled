@@ -27,7 +27,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
           if (param1 != 0) {
             OffsetSparkBurstOverlay.createFirstRgbSprite(false);
           }
-          var2 = new BinaryBitmapFont(param0, PlayerExplosionAnimation.field_k, MouseWheelInput.field_a, PlayerExplosionAnimation.field_l, je.field_c, ui.field_c);
+          var2 = new BinaryBitmapFont(param0, PlayerExplosionAnimation.field_k, MouseWheelInput.field_a, PlayerExplosionAnimation.field_l, je.field_c, DecodedSpritePixels.field_c);
           TextLinkRenderer.clearDecodedSpriteData(2188450);
           stackIn_6_0 = var2;
           return stackIn_6_0;
@@ -41,7 +41,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -73,7 +73,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -107,7 +107,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param6).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -143,7 +143,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param7).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -176,7 +176,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -227,7 +227,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -238,17 +238,17 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
           this.field_n = param2;
           this.field_p = param1;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "tn.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "tn.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
     final static void e(byte param0) {
         if (hp.field_s == 10) {
-          qp.a((byte) 102);
+          ServiceAcknowledgment.a((byte) 102);
           hp.field_s = 11;
         } else {
           if (!AchievementSubmission.a((byte) 72)) {
-            qp.a((byte) 102);
+            ServiceAcknowledgment.a((byte) 102);
             hp.field_s = 11;
           }
         }
@@ -291,7 +291,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
         RgbSprite var4 = null;
         int var5 = CrazyCrystals.field_B;
         int var1 = je.field_c[0] * PlayerExplosionAnimation.field_l[0];
-        byte[] var7 = ui.field_c[0];
+        byte[] var7 = DecodedSpritePixels.field_c[0];
         int[] var3 = new int[var1];
         RgbSprite var4Lifetime1;
         int var4_intLifetime1;
@@ -347,7 +347,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param5).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param5).append(')').toString());
         }
     }
 

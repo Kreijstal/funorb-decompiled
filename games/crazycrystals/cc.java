@@ -54,7 +54,7 @@ final class cc {
             NetworkArchiveRequest.field_v[var7] = new RgbSprite(317, 34);
           }
           var7Lifetime1 = 16 % ((param2 - 5) / 62);
-          hf.field_c = param4;
+          LevelMusicCatalog.field_c = param4;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -72,7 +72,7 @@ final class cc {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param5).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param5).append(')').toString());
         }
     }
 

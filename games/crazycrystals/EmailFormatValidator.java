@@ -14,7 +14,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           param3.writeShort(-161478600, param4);
           param3.writeByte(true, param1);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "hn.E(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "hn.E(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 
@@ -45,17 +45,17 @@ final class EmailFormatValidator extends TextFieldValidator {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final oi getValidationStatus(String param0, byte param1) {
+    final FieldValidationState getValidationStatus(String param0, byte param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
-        oi stackIn_6_0 = null;
-        oi stackIn_9_0 = null;
-        oi stackIn_11_0 = null;
+        FieldValidationState stackIn_6_0 = null;
+        FieldValidationState stackIn_9_0 = null;
+        FieldValidationState stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -71,7 +71,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_11_0 = GzipDecompressor.field_b;
             return stackIn_11_0;
           }
-          stackIn_9_0 = (oi) null;
+          stackIn_9_0 = (FieldValidationState) null;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -83,7 +83,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
         }
     }
 

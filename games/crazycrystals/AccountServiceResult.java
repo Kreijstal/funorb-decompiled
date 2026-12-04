@@ -36,7 +36,7 @@ final class AccountServiceResult {
           }
           var2 = WidgetStateStyle.field_c.beginForward(32073);
           while (var2 != null) {
-            FirstCrystalCountStep.b(2, param0);
+            FirstCrystalCountStep.writeProfileDataRequest(2, param0);
             var2 = WidgetStateStyle.field_c.nextForward(param1);
           }
           if (!param1) {
@@ -47,7 +47,7 @@ final class AccountServiceResult {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2_ref), "si.A(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2_ref), "si.A(" + param0 + ',' + param1 + ')');
         }
     }
 

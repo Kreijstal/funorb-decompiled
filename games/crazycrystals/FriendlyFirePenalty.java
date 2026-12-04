@@ -18,7 +18,7 @@ final class FriendlyFirePenalty extends ScoreModifier {
         try {
           WallTile.a(GuestPlayConfirmationForm.field_F, param0, SecondaryNodeDeque.field_c, true, PlayerExplosionAnimation.field_m, (byte) 119, 0);
           for (var2_int = 0; SecondaryNodeDeque.field_c > var2_int; var2_int++) {
-            wp.field_d[var2_int + param0] = var2_int;
+            ClientErrorReporter.field_d[var2_int + param0] = var2_int;
           }
           if (param1 != 240) {
             return;
@@ -31,7 +31,7 @@ final class FriendlyFirePenalty extends ScoreModifier {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2), "go.C(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "go.C(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -47,7 +47,7 @@ final class FriendlyFirePenalty extends ScoreModifier {
 
     final int countPlayerApplications(int param0, byte param1) {
         int var3 = 45 % ((55 - param1) / 50);
-        return q.field_a[param0].field_l;
+        return PlayerResultState.field_a[param0].field_l;
     }
 
     FriendlyFirePenalty(String param0, int param1, int param2, int param3) {
@@ -85,7 +85,7 @@ final class FriendlyFirePenalty extends ScoreModifier {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1_ref), "go.B(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1_ref), "go.B(" + param0 + ')');
         }
     }
 
@@ -142,7 +142,7 @@ final class FriendlyFirePenalty extends ScoreModifier {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var3), "go.E(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var3), "go.E(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 

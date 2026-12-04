@@ -31,7 +31,7 @@ final class FadeOutTallyBoardPhase extends ResultScenePhase {
         try {
           this.field_f = param0;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "fe.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "fe.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -40,8 +40,8 @@ final class FadeOutTallyBoardPhase extends ResultScenePhase {
         DualLinkNode.a(0, param0, 0, FloatingScoreLabel.field_a);
         TileInspectionEntry.field_k = 0;
         if (!(this.field_f.field_o > this.field_i)) {
-          jj.field_b = jj.field_b - (~jj.field_b >> 3);
-          if (!(this.field_f.field_n > jj.field_b)) {
+          GameLoginHandshake.field_b = GameLoginHandshake.field_b - (~GameLoginHandshake.field_b >> 3);
+          if (!(this.field_f.field_n > GameLoginHandshake.field_b)) {
             FloatingScoreLabel.field_a = (PuzzleTile[][]) null;
             hc.a(true, false);
             return null;
@@ -127,7 +127,7 @@ final class FadeOutTallyBoardPhase extends ResultScenePhase {
           } else {
             stackIn_35_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(')').toString());
         }
     }
 
@@ -160,15 +160,15 @@ final class FadeOutTallyBoardPhase extends ResultScenePhase {
           AccountServiceResult.field_e = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(SpiderRevealStep.field_p, 100, 0));
           StartupProgressState.field_e = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(SpiderCountStep.field_l, 100, 0));
           AwtRasterBuffer.field_a = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(LoginCredentials.field_d, 100, 0));
-          dn.field_d = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ValidationStatusWidget.field_H, 100, 0));
-          wp.field_b = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(cf.field_f, 100, 0));
+          ClientExceptionSupport.field_d = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ValidationStatusWidget.field_H, 100, 0));
+          ClientErrorReporter.field_b = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(cf.field_f, 100, 0));
           SoundCache.field_h = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ArchiveLoadTask.field_a, 100, 0));
           WidgetStateStyle.field_b = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(jc.field_a, 100, 0));
           so.field_g = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ViewportSizingController.field_e, 100, 0));
           BallClearingBonus.field_h = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(RadialSelectorRenderer.field_j, 100, 0));
           FullscreenFocusCanvas.field_c = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(MouseWheelInput.field_k, (int)(Math.random() * 11.0) + 95, 0));
           cn.field_e = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(DefaultTextWidgetRenderer.field_d, 95 + (int)(Math.random() * 11.0), 0));
-          jj.field_c = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(LevelMenuRow.field_s, 100, 0));
+          GameLoginHandshake.field_c = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(LevelMenuRow.field_s, 100, 0));
           HighscoreCategoryMenu.field_n = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ScoreModifierRevealStep.field_m, 100, 0));
           MouseInputHandler.field_d = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ModalDialog.field_z, 100, 0));
           MembershipBenefitsMenu.field_g = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(AccountCreationResultPanel.field_nb, 100, 0));
@@ -177,7 +177,7 @@ final class FadeOutTallyBoardPhase extends ResultScenePhase {
           LaserHubTile.field_q = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(EditableTextField.field_H, 100, 0));
           NameAvailabilityCheck.initializePlayerDeathSoundPlayers((byte) -122);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "fe.G(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "fe.G(" + param0 + ')');
         }
     }
 

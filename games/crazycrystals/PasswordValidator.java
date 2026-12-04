@@ -77,7 +77,7 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -91,7 +91,7 @@ final class PasswordValidator extends TextFieldValidator {
         String stackIn_32_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (lo.a(param2, 59)) {
+          if (ClientClockSupport.containsNonAsciiAlphanumeric(param2, 59)) {
             return false;
           }
           if (BombTallyStep.isRepeatedCharacterString(param2, -122)) {
@@ -104,7 +104,7 @@ final class PasswordValidator extends TextFieldValidator {
             return true;
           }
           var3_int = 94 / ((param0 + 31) / 58);
-          if (wp.a(param2, -1, param1)) {
+          if (ClientErrorReporter.a(param2, -1, param1)) {
             return false;
           }
           if (MarkedValueWidget.containsTextOrReverseIgnoringUnderscores(param2, -83, param1)) {
@@ -130,7 +130,7 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(')').toString());
         }
     }
 
@@ -140,7 +140,7 @@ final class PasswordValidator extends TextFieldValidator {
           this.field_r = param2;
           this.field_j = param1;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "jn.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "jn.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -175,7 +175,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_5_0 = MarkedValueWidget.field_G;
             return stackIn_5_0;
           }
-          if (lo.a(var5, 52)) {
+          if (ClientClockSupport.containsNonAsciiAlphanumeric(var5, 52)) {
             stackIn_8_0 = ScoreTallyStep.field_c;
             return stackIn_8_0;
           }
@@ -192,8 +192,8 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_29_0 = OffsetEntityTile.field_u;
             return stackIn_29_0;
           }
-          if (wp.a(var5, -1, var7)) {
-            stackIn_19_0 = tp.field_d;
+          if (ClientErrorReporter.a(var5, -1, var7)) {
+            stackIn_19_0 = HighScoreNameEntry.field_d;
             return stackIn_19_0;
           }
           if (MarkedValueWidget.containsTextOrReverseIgnoringUnderscores(var5, -65, var7)) {
@@ -203,7 +203,7 @@ final class PasswordValidator extends TextFieldValidator {
           if (!tf.a(81, var5, var7)) {
             return MarkedValueWidget.field_G;
           }
-          stackIn_27_0 = tp.field_d;
+          stackIn_27_0 = HighScoreNameEntry.field_d;
           return stackIn_27_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -215,19 +215,19 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param1).append(')').toString());
         }
     }
 
-    final oi getValidationStatus(String param0, byte param1) {
+    final FieldValidationState getValidationStatus(String param0, byte param1) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
         String var5 = null;
-        oi stackIn_4_0 = null;
-        oi stackIn_8_0 = null;
-        oi stackIn_11_0 = null;
-        oi stackIn_13_0 = null;
+        FieldValidationState stackIn_4_0 = null;
+        FieldValidationState stackIn_8_0 = null;
+        FieldValidationState stackIn_11_0 = null;
+        FieldValidationState stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -263,7 +263,7 @@ final class PasswordValidator extends TextFieldValidator {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(')').toString());
         }
     }
 

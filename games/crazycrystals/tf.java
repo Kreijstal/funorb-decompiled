@@ -40,7 +40,7 @@ final class tf {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -63,19 +63,19 @@ final class tf {
           SectorCacheStore.field_c.writeInt(WallTile.field_r[1], -16384);
           SectorCacheStore.field_c.writeInt(WallTile.field_r[2], param1 - 16459);
           SectorCacheStore.field_c.writeInt(WallTile.field_r[3], -16384);
-          lo.a(param1 - 51, SectorCacheStore.field_c);
+          ClientClockSupport.appendCachedClientSeed(param1 - 51, SectorCacheStore.field_c);
           SectorCacheStore.field_c.writeShort(-161478600, param3);
           param2.writeLoginCredentials(SectorCacheStore.field_c, (byte) 124);
-          tp.field_f.position = 0;
+          HighScoreNameEntry.field_f.position = 0;
           if (!param0) {
-            tp.field_f.writeByte(true, 16);
+            HighScoreNameEntry.field_f.writeByte(true, 16);
           } else {
-            tp.field_f.writeByte(true, 18);
+            HighScoreNameEntry.field_f.writeByte(true, 18);
           }
-          tp.field_f.position = tp.field_f.position + 2;
-          var5_int = tp.field_f.position;
-          tp.field_f.writeInt(TextLayout.field_g, -16384);
-          tp.field_f.writeLong(LogTile.field_m, (byte) 13);
+          HighScoreNameEntry.field_f.position = HighScoreNameEntry.field_f.position + 2;
+          var5_int = HighScoreNameEntry.field_f.position;
+          HighScoreNameEntry.field_f.writeInt(TextLayout.field_g, -16384);
+          HighScoreNameEntry.field_f.writeLong(LogTile.field_m, (byte) 13);
           var6 = 0;
           if (fj.field_d) {
             var6 = var6 | 1;
@@ -89,7 +89,7 @@ final class tf {
           if (NetworkArchiveRequest.field_r != null) {
             var6 = var6 | 16;
           }
-          tp.field_f.writeByte(true, var6);
+          HighScoreNameEntry.field_f.writeByte(true, var6);
           var7 = DiskArchiveRequest.readSavedAppletSettings(FirstTryBonus.getActiveApplet((byte) -20), -28697);
           if (param1 != 75) {
             field_a = (String) null;
@@ -97,12 +97,12 @@ final class tf {
           if (var7 == null) {
             var7 = "";
           }
-          tp.field_f.writeString(var7, (byte) -23);
+          HighScoreNameEntry.field_f.writeString(var7, (byte) -23);
           if (null != NetworkArchiveRequest.field_r) {
-            tp.field_f.writePrefixedString(NetworkArchiveRequest.field_r, (byte) -117);
+            HighScoreNameEntry.field_f.writePrefixedString(NetworkArchiveRequest.field_r, (byte) -117);
           }
-          tg.appendEncryptedLoginPayload(SectorCacheStore.field_c, tp.field_f, FullscreenStatusDialog.field_S, -107, ArchiveLoadTask.field_j);
-          tp.field_f.backpatchShortLength(977272835, -var5_int + tp.field_f.position);
+          tg.appendEncryptedLoginPayload(SectorCacheStore.field_c, HighScoreNameEntry.field_f, FullscreenStatusDialog.field_S, -107, ArchiveLoadTask.field_j);
+          HighScoreNameEntry.field_f.backpatchShortLength(977272835, -var5_int + HighScoreNameEntry.field_f.position);
           HighScoreTableRequest.flushGameConnectionOutput(-1, (byte) -48);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -115,7 +115,7 @@ final class tf {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 

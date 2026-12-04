@@ -54,7 +54,7 @@ final class ByteArrayPoolSupport {
           PacketBuffer.field_g = new byte[LoginCredentials.field_a][];
           AccountFormValue.field_a = new boolean[LoginCredentials.field_a];
           je.field_c = new int[LoginCredentials.field_a];
-          ui.field_c = new byte[LoginCredentials.field_a][];
+          DecodedSpritePixels.field_c = new byte[LoginCredentials.field_a][];
           PlayerExplosionAnimation.field_l = new int[LoginCredentials.field_a];
           var17.position = param0.length - (7 + LoginCredentials.field_a * 8);
           SecondaryIntrusiveDeque.field_c = var17.readUnsignedShort((byte) -7);
@@ -91,7 +91,7 @@ final class ByteArrayPoolSupport {
             var20 = new byte[var7];
             var18 = var20;
             var8 = var18;
-            ui.field_c[var4Lifetime5] = var20;
+            DecodedSpritePixels.field_c[var4Lifetime5] = var20;
             var21 = new byte[var7];
             var19 = var21;
             var9 = var19;
@@ -152,7 +152,7 @@ final class ByteArrayPoolSupport {
           } else {
             stackIn_55_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_54_0), ((StringBuilder) (Object) stackIn_54_1).append(stackIn_55_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_54_0), ((StringBuilder) (Object) stackIn_54_1).append(stackIn_55_2).append(',').append(param1).append(')').toString());
         }
     }
 

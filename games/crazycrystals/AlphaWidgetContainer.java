@@ -46,7 +46,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         if (param1 > -24) {
           return;
         }
-        ge.field_a = RadialSelectorRenderer.field_k[param0];
+        QueuedKeyboardEvents.field_a = RadialSelectorRenderer.field_k[param0];
     }
 
     AlphaWidgetContainer(UiWidget param0) {
@@ -56,7 +56,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
           this.field_w = param0;
           this.field_z = 256;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "th.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "th.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -9,12 +9,12 @@ final class ScrollArrowButton extends MenuControl {
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var7 = param2 - param3;
         int var8 = var7 + (param2 + param4 * 100) * 100;
-        lo.field_b = new hp(param6, param1, BallClearingBonus.field_j, LoginMethodToken.field_g, field_j, ArchiveNetworkClient.field_l, new int[]{var8});
+        ClientClockSupport.field_b = new hp(param6, param1, BallClearingBonus.field_j, LoginMethodToken.field_g, field_j, ArchiveNetworkClient.field_l, new int[]{var8});
         if (param0 > -74) {
           field_h = (String) null;
         }
         if (!rc.isOfflinePlayActive(-53)) {
-          BombClearingBonus.queueAndWriteScoreSubmission(3, 51, lo.field_b);
+          BombClearingBonus.queueAndWriteScoreSubmission(3, 51, ClientClockSupport.field_b);
         }
         MusicPatch.field_q = param3;
         FloorTile.field_m = param4;
@@ -49,7 +49,7 @@ final class ScrollArrowButton extends MenuControl {
         if (param0 != -1322) {
           field_j = 104;
         }
-        return -MidiPcmStream.field_y + lo.correctedCurrentTimeMillis((byte) 82);
+        return -MidiPcmStream.field_y + ClientClockSupport.correctedCurrentTimeMillis((byte) 82);
     }
 
     private final void drawArrowGlyph(int param0, int param1, int param2, int param3) {

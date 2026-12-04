@@ -67,7 +67,7 @@ final class LaserTraceCursor {
           field_f = (RgbSprite[]) null;
           if ((var4 | -this.field_e) < 0) {
             if ((-this.field_g | var3) >= 0) {
-              var5 = jl.field_b;
+              var5 = ClientSessionPacketSupport.field_b;
               this.field_g = var3;
               this.field_e = var4;
               return var5;
@@ -90,7 +90,7 @@ final class LaserTraceCursor {
         }
         if ((var4 | -this.field_e) < 0) {
           if ((-this.field_g | var3) >= 0) {
-            var5Lifetime1 = jl.field_b;
+            var5Lifetime1 = ClientSessionPacketSupport.field_b;
             this.field_g = var3;
             this.field_e = var4;
             return var5Lifetime1;

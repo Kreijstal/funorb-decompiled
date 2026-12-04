@@ -41,7 +41,7 @@ class AudioOutput {
           if (this.field_n) {
             return;
           }
-          var1 = lo.correctedCurrentTimeMillis((byte) -46);
+          var1 = ClientClockSupport.correctedCurrentTimeMillis((byte) -46);
           try {
             if (var1 > this.field_k + 6000L) {
               this.field_k = var1 - 6000L;
@@ -49,7 +49,7 @@ class AudioOutput {
             while (var1 > this.field_k + 5000L) {
               this.skipFrames(256);
               this.field_k = this.field_k + (long)(256000 / field_m);
-              var1 = lo.correctedCurrentTimeMillis((byte) 119);
+              var1 = ClientClockSupport.correctedCurrentTimeMillis((byte) 119);
             }
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
@@ -171,7 +171,7 @@ class AudioOutput {
             this.flushDevice();
           } catch (Exception exception) {
             this.closeDevice();
-            this.field_g = lo.correctedCurrentTimeMillis((byte) -29) + 2000L;
+            this.field_g = ClientClockSupport.correctedCurrentTimeMillis((byte) -29) + 2000L;
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -353,7 +353,7 @@ class AudioOutput {
         if (this.field_h != null) {
           this.field_h.mixInto(param0, 0, param1);
         }
-        this.field_k = lo.correctedCurrentTimeMillis((byte) -90);
+        this.field_k = ClientClockSupport.correctedCurrentTimeMillis((byte) -90);
     }
 
     final static AudioOutput createOutput(PlatformTaskDispatcher param0, java.awt.Component param1, int param2, int param3) {
@@ -423,7 +423,7 @@ class AudioOutput {
     AudioOutput() {
         this.field_n = false;
         this.field_s = 32;
-        this.field_k = lo.correctedCurrentTimeMillis((byte) 79);
+        this.field_k = ClientClockSupport.correctedCurrentTimeMillis((byte) 79);
         this.field_j = 0;
         this.field_a = new PcmStream[8];
         this.field_t = 0L;

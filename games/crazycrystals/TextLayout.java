@@ -64,7 +64,7 @@ abstract class TextLayout {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -90,7 +90,7 @@ abstract class TextLayout {
           CheckboxWidget.field_D = CheckboxWidget.field_D + (var2_intLifetime2 >> 1);
           DialogMessagePane.field_I = DialogMessagePane.field_I + param1.readUnsignedShort((byte) -7);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "tb.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "tb.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -105,7 +105,7 @@ abstract class TextLayout {
             String var7 = (String) null;
             TextLayout.a(114, true, 91, -82, (String) null);
           }
-          var8 = tp.field_f;
+          var8 = HighScoreNameEntry.field_f;
           var9 = var8;
           var9.writeCipheredByte(8, param0);
           var9.position = var9.position + 1;
@@ -125,7 +125,7 @@ abstract class TextLayout {
           var9.appendCrc32(var4, (byte) -75);
           var9.backpatchByteLength((byte) 68, var9.position - var4);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "tb.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "tb.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -167,7 +167,7 @@ abstract class TextLayout {
           LevelMenuRow.field_q.drawString(param4, param3, 1 + param0, 0, -1);
           LevelMenuRow.field_q.drawString(param4, param3, param0, param2, -1);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "tb.G(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "tb.G(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -289,7 +289,7 @@ abstract class TextLayout {
         try {
           var1_int = 0;
           var2 = 0;
-          while (ge.b(-42)) {
+          while (QueuedKeyboardEvents.pollKeyboardEvent(-42)) {
             DefaultTextWidgetRenderer.field_l.handleVerticalNavigation(0);
             if (DefaultTextWidgetRenderer.field_l.isClickOrConfirmRequested(true)) {
               var1_int = 1;
@@ -319,7 +319,7 @@ abstract class TextLayout {
           }
           if (0 == var3 &&
             SpatialSoundEffect.field_g == 2) {
-            var4 = lo.correctedCurrentTimeMillis((byte) -67) - RasterClipSnapshot.field_d;
+            var4 = ClientClockSupport.correctedCurrentTimeMillis((byte) -67) - RasterClipSnapshot.field_d;
             var6 = (int)((10999L - var4) / 1000L);
             if (0 >= var6) {
               var3 = 2;
@@ -331,7 +331,7 @@ abstract class TextLayout {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1), "tb.H(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "tb.H(" + param0 + ')');
         }
     }
 

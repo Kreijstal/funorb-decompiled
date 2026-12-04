@@ -11,13 +11,13 @@ final class cf {
     static java.awt.Color field_e;
     static PcmSample field_d;
 
-    final static QuickChatParameterType a(int param0, int param1) {
+    final static QuickChatParameterType findQuickChatParameterType(int param0, int param1) {
         int var3 = 0;
         QuickChatParameterType[] var2;
         int var4;
         QuickChatParameterType[] var5;
         var4 = CrazyCrystals.field_B;
-        var5 = PcmOutputWorker.a(58);
+        var5 = PcmOutputWorker.getQuickChatParameterTypes(58);
         var2 = var5;
         if (param1 <= 117) {
           return (QuickChatParameterType) null;
@@ -40,7 +40,7 @@ final class cf {
         field_a = null;
         field_c = null;
         if (param0 != 0) {
-          cf.a(-12, -56);
+          cf.findQuickChatParameterType(-12, -56);
         }
     }
 

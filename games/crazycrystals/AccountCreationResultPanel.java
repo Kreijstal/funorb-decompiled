@@ -57,9 +57,9 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           uh.field_n = false;
           LevelLostScene.field_m = true;
           FriendlyFirePenalty.field_i = false;
-          q.field_a = new PlayerLevelStatistics[3];
+          PlayerResultState.field_a = new PlayerLevelStatistics[3];
           for (var1_int = 0; var1_int < 3; var1_int++) {
-            q.field_a[var1_int] = new PlayerLevelStatistics();
+            PlayerResultState.field_a[var1_int] = new PlayerLevelStatistics();
           }
           var4 = RawPcmStream.createForPlaybackRate(RasterClipSnapshot.field_a, 100, 0);
           var4.setLoopCount(-1);
@@ -78,11 +78,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           CheckboxRenderer.field_g = fp.field_a;
           int var2 = 110 % ((param0 - 27) / 50);
           AdvanceLevelAfterTallyPhase.field_e = LevelProgressUpdate.field_h;
-          ll.a(-84, true, true);
+          ll.resetAndStartCurrentLevel(-84, true, true);
           NetworkArchiveRequest.field_y = 0;
           FrontendMenu.field_c = true;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "sa.T(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "sa.T(" + param0 + ')');
         }
     }
 
@@ -91,7 +91,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         try {
           this.field_pb = param1;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "sa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "sa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -114,7 +114,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param2.message;
               if (param2.statusCode == 248) {
                 if (!param1) {
-                  ge.a((byte) -62);
+                  QueuedKeyboardEvents.a((byte) -62);
                 }
                 this.field_ob = true;
                 var4 = on.field_c;
@@ -144,7 +144,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(cf.field_h, (byte) -124, -1);
               } else {
                 var5.addActionButton(PacketBuffer.field_i, (byte) -124, 11);
-                var5.addActionButton(dn.field_c, (byte) -124, 17);
+                var5.addActionButton(ClientExceptionSupport.field_c, (byte) -124, 17);
               }
             }
             if (param2.statusCode != 3) {
@@ -169,7 +169,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_33_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
         }
     }
 
@@ -183,7 +183,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           this.closeDialog((byte) -121);
           int var6_int = 62 / ((param0 - 83) / 36);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "sa.BA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "sa.BA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 

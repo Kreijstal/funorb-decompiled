@@ -28,7 +28,7 @@ final class LaserHubTile extends bo implements Cloneable {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -55,9 +55,9 @@ final class LaserHubTile extends bo implements Cloneable {
         return 0;
     }
 
-    final static void queuePuzzleLaunch(int param0, uf param1) {
+    final static void queuePuzzleLaunch(int param0, GameChatMessage param1) {
         int var2_int = 0;
-        uf var3 = null;
+        GameChatMessage var3 = null;
         int var4 = 0;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
@@ -71,7 +71,7 @@ final class LaserHubTile extends bo implements Cloneable {
           }
           if (~param1.field_d != param0 ||
             param1.field_l != 0) {
-            for (var2_int = 0; var2_int < jl.field_d; var2_int++) {
+            for (var2_int = 0; var2_int < ClientSessionPacketSupport.field_d; var2_int++) {
               var3 = ModalDialogHost.field_D[var2_int];
               if (var3.field_f == 2 &&
                 param1.field_d == var3.field_d &&
@@ -82,7 +82,7 @@ final class LaserHubTile extends bo implements Cloneable {
           }
           if (null != param1.field_k) {
           }
-          kj.a(param1, (byte) 36);
+          kj.appendBoundedChatHistory(param1, (byte) 36);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -94,7 +94,7 @@ final class LaserHubTile extends bo implements Cloneable {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 

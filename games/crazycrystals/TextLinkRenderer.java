@@ -14,7 +14,7 @@ final class TextLinkRenderer implements WidgetRenderer {
 
     final static void clearDecodedSpriteData(int param0) {
         MouseWheelInput.field_a = null;
-        ui.field_c = (byte[][]) null;
+        DecodedSpritePixels.field_c = (byte[][]) null;
         if (param0 != 2188450) {
           return;
         }
@@ -24,7 +24,7 @@ final class TextLinkRenderer implements WidgetRenderer {
           BouncyBall.field_z = null;
           PlayerExplosionAnimation.field_k = null;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ok.A(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ok.A(" + param0 + ')');
         }
     }
 
@@ -87,10 +87,10 @@ final class TextLinkRenderer implements WidgetRenderer {
             stackIn_11_0 = stackOut_10_0;
             if (var20 == 0) {
               if (stackIn_11_0) {
-                var13 = dn.field_a[var10];
+                var13 = ClientExceptionSupport.field_a[var10];
                 var14 = DisplayNameSelectionPanel.field_E[var10];
-                var15 = dn.field_a[var11] - var13;
-                var16 = dn.field_a[var12] - var13;
+                var15 = ClientExceptionSupport.field_a[var11] - var13;
+                var16 = ClientExceptionSupport.field_a[var12] - var13;
                 var17 = -var14 + DisplayNameSelectionPanel.field_E[var11];
                 var18 = DisplayNameSelectionPanel.field_E[var12] - var14;
               }
@@ -172,7 +172,7 @@ final class TextLinkRenderer implements WidgetRenderer {
           } else {
             stackIn_60_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_59_0), ((StringBuilder) (Object) stackIn_59_1).append(stackIn_60_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_59_0), ((StringBuilder) (Object) stackIn_59_1).append(stackIn_60_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -188,7 +188,7 @@ final class TextLinkRenderer implements WidgetRenderer {
           field_i = null;
           field_a = null;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ok.D(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ok.D(" + param0 + ')');
         }
     }
 
@@ -198,7 +198,7 @@ final class TextLinkRenderer implements WidgetRenderer {
           this.field_f = 1;
           this.field_d = 1;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ok.<init>()");
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ok.<init>()");
         }
     }
 
@@ -223,7 +223,7 @@ final class TextLinkRenderer implements WidgetRenderer {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -291,7 +291,7 @@ final class TextLinkRenderer implements WidgetRenderer {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param4).append(')').toString());
         }
     }
 

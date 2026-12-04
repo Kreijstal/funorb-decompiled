@@ -7,10 +7,10 @@ final class rk {
     static int field_g;
     static RgbSprite field_a;
     static String field_f;
-    static oi field_c;
+    static FieldValidationState field_c;
     static int field_b;
 
-    final static void a(String[] args, int param1) {
+    final static void publishAccountNameSuggestions(String[] args, int param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -38,7 +38,7 @@ final class rk {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -52,7 +52,7 @@ final class rk {
         field_f = null;
     }
 
-    final static void a(int param0) {
+    final static void openOfflineLoginAtStage(int param0) {
         if (!BoundedRandomAccessFile.field_c) {
           throw new IllegalStateException();
         }
@@ -66,6 +66,6 @@ final class rk {
         field_e = "Waiting for sound effects";
         field_a = new RgbSprite(540, 140);
         field_f = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
-        field_c = new oi();
+        field_c = new FieldValidationState();
     }
 }

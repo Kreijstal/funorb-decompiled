@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class AnimatedScoreTallyPhase extends ResultScenePhase {
-    static oi field_h;
+    static FieldValidationState field_h;
     int field_f;
     ScoreTallyStep field_e;
     int field_g;
@@ -148,7 +148,7 @@ abstract class AnimatedScoreTallyPhase extends ResultScenePhase {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw dn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -165,11 +165,11 @@ abstract class AnimatedScoreTallyPhase extends ResultScenePhase {
           this.field_e = param0;
           param0.startTallyStep((byte) 19, this);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ta.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ta.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
     static {
-        field_h = new oi();
+        field_h = new FieldValidationState();
     }
 }

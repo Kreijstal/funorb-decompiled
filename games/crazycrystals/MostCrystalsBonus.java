@@ -17,7 +17,7 @@ final class MostCrystalsBonus extends ScoreModifier {
           int var3 = 105 / ((55 - param1) / 50);
           var4 = 0;
           for (var5 = 0; 2 > var5; var5++) {
-            var4 = var4 + q.field_a[param0].field_e[var5];
+            var4 = var4 + PlayerResultState.field_a[param0].field_e[var5];
           }
           return var4 != this.field_b ? 0 : 1;
         }
@@ -110,7 +110,7 @@ final class MostCrystalsBonus extends ScoreModifier {
           } else {
             stackIn_47_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_46_0), ((StringBuilder) (Object) stackIn_46_1).append(stackIn_47_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_46_0), ((StringBuilder) (Object) stackIn_46_1).append(stackIn_47_2).append(')').toString());
         }
     }
 

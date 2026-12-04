@@ -64,7 +64,7 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
             } else {
               stackIn_23_2 = "{...}";
             }
-            throw dn.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -74,18 +74,18 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
     }
 
     final ResultScenePhase updatePhase(int param0) {
-        jj.field_b = jj.field_b + 16;
-        if (!(jj.field_b >= 0)) {
+        GameLoginHandshake.field_b = GameLoginHandshake.field_b + 16;
+        if (!(GameLoginHandshake.field_b >= 0)) {
           return (ResultScenePhase) (this);
         }
         if (param0 != -2) {
           this.field_f = (LevelLostScene) null;
         }
-        jj.field_b = 0;
+        GameLoginHandshake.field_b = 0;
         return (ResultScenePhase) ((Object) new DelayedGamePhase(30, new FadeOutTallyBoardPhase(this.field_f)));
     }
 
-    final static uf decodePuzzleLaunch(int param0, boolean param1) {
+    final static GameChatMessage decodePuzzleLaunch(int param0, boolean param1) {
         boolean stackIn_3_0 = false;
         int stackIn_9_0 = 0;
         int[] stackIn_24_0 = null;
@@ -153,12 +153,12 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var6 = (Exception) (Object) decompiledCaughtException;
-            wp.a((Throwable) ((Object) var6), "CC1", 21862);
+            ClientErrorReporter.reportClientError((Throwable) ((Object) var6), "CC1", 21862);
             PlayerTileAnimation.field_b = null;
             so.field_f = null;
           }
         }
-        return new uf(param1);
+        return new GameChatMessage(param1);
     }
 
     public static void clearHoleTutorialText(int param0) {
@@ -173,7 +173,7 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
         try {
           this.field_f = param0;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "hl.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "hl.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

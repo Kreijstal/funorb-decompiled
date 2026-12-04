@@ -32,7 +32,7 @@ abstract class ScoreTallyStep {
             field_a = 19;
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "pb.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "pb.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -55,11 +55,11 @@ abstract class ScoreTallyStep {
           if (param4 != 1843275042) {
             field_b = (String) null;
           }
-          oi.field_d = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
+          FieldValidationState.field_d = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           hc.field_a = new DiskCacheWorker(param1);
-          GrowableIntArray.field_d = new ArchiveSourceManager(oi.field_d, hc.field_a);
+          GrowableIntArray.field_d = new ArchiveSourceManager(FieldValidationState.field_d, hc.field_a);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "pb.S(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "pb.S(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }
     }
 

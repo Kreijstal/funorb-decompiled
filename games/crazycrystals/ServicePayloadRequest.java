@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class w extends IntrusiveNode {
+final class ServicePayloadRequest extends IntrusiveNode {
     static int field_f;
     static int field_g;
 
@@ -57,13 +57,13 @@ final class w extends IntrusiveNode {
             } else {
               stackIn_11_2 = "{...}";
             }
-            throw dn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(',').append(param9).append(')').toString());
           }
           param8--;
         }
     }
 
-    private w() throws Throwable {
+    private ServicePayloadRequest() throws Throwable {
         throw new Error();
     }
 
@@ -130,7 +130,7 @@ final class w extends IntrusiveNode {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(')').toString());
         }
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hf {
+final class LevelMusicCatalog {
     static String[] field_c;
     static int field_a;
     static String[] field_b;
@@ -13,7 +13,7 @@ final class hf {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 4) {
-          hf.clearStaticReferences(-106);
+          LevelMusicCatalog.clearStaticReferences(-106);
           field_c = null;
           field_b = null;
           return;

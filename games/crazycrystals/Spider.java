@@ -44,7 +44,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -74,7 +74,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -117,7 +117,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -137,7 +137,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
             this.field_w = false;
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "mi.KC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "mi.KC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -179,7 +179,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -230,7 +230,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -277,7 +277,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) (stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) (stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -315,7 +315,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -358,7 +358,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -405,9 +405,9 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         }
         if (24 != param2) {
           if (this.field_z != null) {
-            vj.field_a[18][this.field_z.field_B >> MenuOverlay.field_c[16]].drawGrayModulatedScaled(param1, param4 - param3, param2, param3 * 3, LevelCompleteEntrancePhase.field_f[this.field_z.field_u]);
+            PlayerAnimationSprites.field_a[18][this.field_z.field_B >> MenuOverlay.field_c[16]].drawGrayModulatedScaled(param1, param4 - param3, param2, param3 * 3, LevelCompleteEntrancePhase.field_f[this.field_z.field_u]);
             if (null != this.field_C) {
-              vj.field_a[19][this.field_C.field_B >> MenuOverlay.field_c[17]].drawGrayModulatedScaled(param2 + param1, -param3 + param4, param2, 3 * param3, LevelCompleteEntrancePhase.field_f[this.field_C.field_u]);
+              PlayerAnimationSprites.field_a[19][this.field_C.field_B >> MenuOverlay.field_c[17]].drawGrayModulatedScaled(param2 + param1, -param3 + param4, param2, 3 * param3, LevelCompleteEntrancePhase.field_f[this.field_C.field_u]);
             }
             if (this.field_B) {
               stackIn_31_0 = RadialSelectorWidget.field_H;
@@ -438,7 +438,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
             var7Lifetime1Lifetime1.drawScaled(param1, -param3 + param4, 2 * param2, param3 * 3);
             return;
           }
-          vj.field_a[19][this.field_C.field_B >> MenuOverlay.field_c[17]].drawGrayModulatedScaled(param2 + param1, -param3 + param4, param2, 3 * param3, LevelCompleteEntrancePhase.field_f[this.field_C.field_u]);
+          PlayerAnimationSprites.field_a[19][this.field_C.field_B >> MenuOverlay.field_c[17]].drawGrayModulatedScaled(param2 + param1, -param3 + param4, param2, 3 * param3, LevelCompleteEntrancePhase.field_f[this.field_C.field_u]);
           if (this.field_B) {
             stackIn_48_0 = RadialSelectorWidget.field_H;
           } else {
@@ -455,10 +455,10 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         }
         if (param3 != 24) {
           if (this.field_z != null) {
-            vj.field_a[18][this.field_z.field_B >> MenuOverlay.field_c[16]].drawGrayModulatedScaled(param1, param4 - param3, param2, param3 * 3, LevelCompleteEntrancePhase.field_f[this.field_z.field_u]);
+            PlayerAnimationSprites.field_a[18][this.field_z.field_B >> MenuOverlay.field_c[16]].drawGrayModulatedScaled(param1, param4 - param3, param2, param3 * 3, LevelCompleteEntrancePhase.field_f[this.field_z.field_u]);
           }
           if (null != this.field_C) {
-            vj.field_a[19][this.field_C.field_B >> MenuOverlay.field_c[17]].drawGrayModulatedScaled(param2 + param1, -param3 + param4, param2, 3 * param3, LevelCompleteEntrancePhase.field_f[this.field_C.field_u]);
+            PlayerAnimationSprites.field_a[19][this.field_C.field_B >> MenuOverlay.field_c[17]].drawGrayModulatedScaled(param2 + param1, -param3 + param4, param2, 3 * param3, LevelCompleteEntrancePhase.field_f[this.field_C.field_u]);
           }
           if (this.field_B) {
             stackIn_20_0 = RadialSelectorWidget.field_H;
@@ -475,9 +475,9 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           return;
         }
         if (null != this.field_z) {
-          vj.field_a[18][this.field_z.field_B >> MenuOverlay.field_c[16]].drawGrayModulated(param1, -param3 + param4, LevelCompleteEntrancePhase.field_f[this.field_z.field_u]);
+          PlayerAnimationSprites.field_a[18][this.field_z.field_B >> MenuOverlay.field_c[16]].drawGrayModulated(param1, -param3 + param4, LevelCompleteEntrancePhase.field_f[this.field_z.field_u]);
           if (null != this.field_C) {
-            vj.field_a[19][this.field_C.field_B >> MenuOverlay.field_c[17]].drawGrayModulated(param1 + param2, param4 - param3, LevelCompleteEntrancePhase.field_f[this.field_C.field_u]);
+            PlayerAnimationSprites.field_a[19][this.field_C.field_B >> MenuOverlay.field_c[17]].drawGrayModulated(param1 + param2, param4 - param3, LevelCompleteEntrancePhase.field_f[this.field_C.field_u]);
           }
           if (this.field_B) {
             stackIn_60_0 = RadialSelectorWidget.field_H;
@@ -494,7 +494,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
             }
             var7Lifetime3 = stackIn_69_0;
           } else {
-            vj.field_a[19][this.field_C.field_B >> MenuOverlay.field_c[17]].drawGrayModulated(param1 + param2, param4 - param3, LevelCompleteEntrancePhase.field_f[this.field_C.field_u]);
+            PlayerAnimationSprites.field_a[19][this.field_C.field_B >> MenuOverlay.field_c[17]].drawGrayModulated(param1 + param2, param4 - param3, LevelCompleteEntrancePhase.field_f[this.field_C.field_u]);
             if (this.field_B) {
               stackIn_77_0 = RadialSelectorWidget.field_H;
             } else {
@@ -549,7 +549,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         try {
           this.field_B = param1 ? true : false;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "mi.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "mi.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -580,7 +580,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
               var6_int = param2.getAttributedPlayerMask(false);
               for (var7_int = 0; var7_int < 3; var7_int++) {
                 if ((var6_int & 1 << var7_int) != 0) {
-                  dupTemp$0 = q.field_a[var7_int];
+                  dupTemp$0 = PlayerResultState.field_a[var7_int];
                   dupTemp$0.field_d = dupTemp$0.field_d + 1;
                   fp.field_a = fp.field_a + 5;
                   WeightedLruCache.field_a = WeightedLruCache.field_a + 2;
@@ -630,7 +630,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
             stackIn_27_0 = var7;
             return (PuzzleTile) ((Object) stackIn_27_0);
           }
-          wp.field_b.accumulateSpatialSound(256, this.field_o * this.field_m + 12 * param4, this.field_m * this.field_s + param1 * 12, 0, (byte) -111);
+          ClientErrorReporter.field_b.accumulateSpatialSound(256, this.field_o * this.field_m + 12 * param4, this.field_m * this.field_s + param1 * 12, 0, (byte) -111);
           stackIn_16_0 = this.field_l;
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -649,7 +649,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -717,7 +717,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -759,7 +759,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 

@@ -75,7 +75,7 @@ final class BombClearingBonus extends ScoreModifier {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
         }
     }
 
@@ -85,7 +85,7 @@ final class BombClearingBonus extends ScoreModifier {
           FrameTimer.a(AccountNameAvailabilityValidator.field_i, false, -13);
           int var2_int = 119 % ((param0 - 6) / 49);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ba.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ba.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -101,7 +101,7 @@ final class BombClearingBonus extends ScoreModifier {
         if (param0 != -29513) {
           return (PcmStreamMixer) null;
         }
-        return hb.field_l;
+        return RankingTableRequest.field_l;
     }
 
     public static void clearStaticReferences(int param0) {
@@ -128,7 +128,7 @@ final class BombClearingBonus extends ScoreModifier {
           cf.field_c.addLast(0, param2);
           TextLayout.a(param0, param2, (byte) -123);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ba.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ba.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

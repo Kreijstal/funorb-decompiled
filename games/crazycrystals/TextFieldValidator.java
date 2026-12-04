@@ -25,9 +25,9 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return this.getValidationMessage(this.field_h.field_o, 114);
     }
 
-    final oi evaluateValidationStatus(int param0) {
+    final FieldValidationState evaluateValidationStatus(int param0) {
         if (param0 != 51) {
-          return (oi) null;
+          return (FieldValidationState) null;
         }
         return this.getValidationStatus(this.field_h.field_o, (byte) -122);
     }
@@ -41,19 +41,19 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         if (param1 > -99) {
           TextFieldValidator.a(-41, (byte) -4);
           TeleportTile.field_m = CrazyCrystals.field_D;
-          oi.field_d.field_j = oi.field_d.field_j + 1;
+          FieldValidationState.field_d.field_j = FieldValidationState.field_d.field_j + 1;
           CrazyCrystals.field_D = var2;
           if (param0 == 51) {
-            oi.field_d.field_p = 2;
-            if (oi.field_d.field_j < 2) {
-              if (oi.field_d.field_j < 2) {
-                if (4 > oi.field_d.field_j) {
+            FieldValidationState.field_d.field_p = 2;
+            if (FieldValidationState.field_d.field_j < 2) {
+              if (FieldValidationState.field_d.field_j < 2) {
+                if (4 > FieldValidationState.field_d.field_j) {
                   return -1;
                 }
                 return 1;
               }
               if (param0 != 50) {
-                if (4 <= oi.field_d.field_j) {
+                if (4 <= FieldValidationState.field_d.field_j) {
                   return 1;
                 }
                 return -1;
@@ -61,11 +61,11 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
               return 5;
             }
             if (param0 != 51) {
-              if (oi.field_d.field_j >= 2 &&
+              if (FieldValidationState.field_d.field_j >= 2 &&
                 param0 == 50) {
                 return 5;
               }
-              if (4 <= oi.field_d.field_j) {
+              if (4 <= FieldValidationState.field_d.field_j) {
                 return 1;
               }
               return -1;
@@ -73,46 +73,46 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
             return 2;
           }
           if (50 != param0) {
-            oi.field_d.field_p = 1;
-            if (oi.field_d.field_j < 2) {
-              if (oi.field_d.field_j >= 2 &&
+            FieldValidationState.field_d.field_p = 1;
+            if (FieldValidationState.field_d.field_j < 2) {
+              if (FieldValidationState.field_d.field_j >= 2 &&
                 param0 == 50) {
                 return 5;
               }
-              if (4 <= oi.field_d.field_j) {
+              if (4 <= FieldValidationState.field_d.field_j) {
                 return 1;
               }
               return -1;
             }
             if (param0 != 51) {
-              if (oi.field_d.field_j >= 2 &&
+              if (FieldValidationState.field_d.field_j >= 2 &&
                 param0 == 50) {
                 return 5;
               }
-              if (4 <= oi.field_d.field_j) {
+              if (4 <= FieldValidationState.field_d.field_j) {
                 return 1;
               }
               return -1;
             }
             return 2;
           }
-          oi.field_d.field_p = 5;
-          if (oi.field_d.field_j < 2) {
-            if (oi.field_d.field_j >= 2 &&
+          FieldValidationState.field_d.field_p = 5;
+          if (FieldValidationState.field_d.field_j < 2) {
+            if (FieldValidationState.field_d.field_j >= 2 &&
               param0 == 50) {
               return 5;
             }
-            if (4 <= oi.field_d.field_j) {
+            if (4 <= FieldValidationState.field_d.field_j) {
               return 1;
             }
             return -1;
           }
           if (param0 != 51) {
-            if (oi.field_d.field_j >= 2 &&
+            if (FieldValidationState.field_d.field_j >= 2 &&
               param0 == 50) {
               return 5;
             }
-            if (4 <= oi.field_d.field_j) {
+            if (4 <= FieldValidationState.field_d.field_j) {
               return 1;
             }
             return -1;
@@ -120,48 +120,48 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           return 2;
         }
         TeleportTile.field_m = CrazyCrystals.field_D;
-        oi.field_d.field_j = oi.field_d.field_j + 1;
+        FieldValidationState.field_d.field_j = FieldValidationState.field_d.field_j + 1;
         CrazyCrystals.field_D = var2;
         if (param0 == 51) {
-          oi.field_d.field_p = 2;
-          if (oi.field_d.field_j >= 2 &&
+          FieldValidationState.field_d.field_p = 2;
+          if (FieldValidationState.field_d.field_j >= 2 &&
             param0 == 51) {
             return 2;
           }
-          if (oi.field_d.field_j >= 2 &&
+          if (FieldValidationState.field_d.field_j >= 2 &&
             param0 == 50) {
             return 5;
           }
-          if (4 <= oi.field_d.field_j) {
+          if (4 <= FieldValidationState.field_d.field_j) {
             return 1;
           }
           return -1;
         }
         if (50 != param0) {
-          oi.field_d.field_p = 1;
-          if (oi.field_d.field_j >= 2 &&
+          FieldValidationState.field_d.field_p = 1;
+          if (FieldValidationState.field_d.field_j >= 2 &&
             param0 == 51) {
             return 2;
           }
-          if (oi.field_d.field_j >= 2 &&
+          if (FieldValidationState.field_d.field_j >= 2 &&
             param0 == 50) {
             return 5;
           }
-          if (4 <= oi.field_d.field_j) {
+          if (4 <= FieldValidationState.field_d.field_j) {
             return 1;
           }
           return -1;
         }
-        oi.field_d.field_p = 5;
-        if (oi.field_d.field_j >= 2 &&
+        FieldValidationState.field_d.field_p = 5;
+        if (FieldValidationState.field_d.field_j >= 2 &&
           param0 == 51) {
           return 2;
         }
-        if (oi.field_d.field_j >= 2 &&
+        if (FieldValidationState.field_d.field_j >= 2 &&
           param0 == 50) {
           return 5;
         }
-        if (4 <= oi.field_d.field_j) {
+        if (4 <= FieldValidationState.field_d.field_j) {
           return 1;
         }
         return -1;
@@ -187,13 +187,13 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return true;
     }
 
-    abstract oi getValidationStatus(String param0, byte param1);
+    abstract FieldValidationState getValidationStatus(String param0, byte param1);
 
     public final void onTextSubmitted(int param0, EditableTextField param1) {
         try {
           int var3_int = -104 / ((param0 + 20) / 46);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "se.U(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "se.U(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -201,7 +201,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         try {
           this.field_h = param0;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "se.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "se.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -229,7 +229,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 

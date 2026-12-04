@@ -140,7 +140,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
         }
         if (this.field_t &&
-          this.field_c <= lo.correctedCurrentTimeMillis((byte) 110)) {
+          this.field_c <= ClientClockSupport.correctedCurrentTimeMillis((byte) 110)) {
           var2_ref_wl = (ArchiveRequest) (this.field_g.first((byte) -92));
           while (var2_ref_wl != null) {
             if (!var2_ref_wl.field_n) {
@@ -155,7 +155,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
             var2_ref_wl = (ArchiveRequest) (this.field_g.next(105));
           }
-          this.field_c = 1000L + lo.correctedCurrentTimeMillis((byte) -30);
+          this.field_c = 1000L + ClientClockSupport.correctedCurrentTimeMillis((byte) -30);
         }
         var2Lifetime1 = -100 / ((param0 + 13) / 37);
     }
@@ -203,7 +203,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -575,7 +575,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           if (param1 != 64) {
             return false;
           }
-          var2_long = lo.correctedCurrentTimeMillis((byte) -98);
+          var2_long = ClientClockSupport.correctedCurrentTimeMillis((byte) -98);
           if (0 != IntrusiveDeque.field_d &&
             AdvanceLevelAfterTallyPhase.field_i < 0) {
             var4_ref_mo = (DelayedIncomingPacket) (SoundCache.field_i.beginForward(32073));
@@ -604,7 +604,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_44_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(',').append(param1).append(')').toString());
         }
         stackIn_21_0 = AdvanceLevelAfterTallyPhase.field_i;
         try {
@@ -654,7 +654,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_44_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -743,7 +743,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 

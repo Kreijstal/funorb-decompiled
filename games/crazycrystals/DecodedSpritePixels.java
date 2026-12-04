@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ui {
+final class DecodedSpritePixels {
     static int field_a;
     static byte[][] field_c;
     static String field_b;
@@ -44,7 +44,7 @@ final class ui {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -55,14 +55,14 @@ final class ui {
           return;
         }
         int[] var2 = (int[]) null;
-        ui.a((int[]) null, 61, 21, -49, 90);
+        DecodedSpritePixels.a((int[]) null, 61, 21, -49, 90);
         field_c = (byte[][]) null;
         field_b = null;
     }
 
     final static int b(byte param0) {
         if (param0 > -62) {
-          ui.clearSpriteDecoderSharedReferences((byte) -27);
+          DecodedSpritePixels.clearSpriteDecoderSharedReferences((byte) -27);
           return 1;
         }
         return 1;

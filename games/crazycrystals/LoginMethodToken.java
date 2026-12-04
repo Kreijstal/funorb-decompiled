@@ -15,7 +15,7 @@ final class LoginMethodToken {
           FullscreenStatusDialog.field_Q.addLast(param2, param0);
           NameSuggestionsPanel.writeAchievementSubmission(param1, (byte) -94, param0);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "mb.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "mb.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -26,10 +26,10 @@ final class LoginMethodToken {
     final static void attachKeyboardListeners(boolean param0, java.awt.Component param1) {
         try {
           param1.setFocusTraversalKeysEnabled(param0);
-          param1.addKeyListener(uf.field_c);
-          param1.addFocusListener(uf.field_c);
+          param1.addKeyListener(GameChatMessage.field_c);
+          param1.addFocusListener(GameChatMessage.field_c);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "mb.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "mb.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -58,7 +58,7 @@ final class LoginMethodToken {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -66,7 +66,7 @@ final class LoginMethodToken {
         try {
           this.field_e = param0;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "mb.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "mb.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -82,12 +82,12 @@ final class LoginMethodToken {
 
     final void rememberLoginMethod(int param0, java.applet.Applet param1) {
         try {
-          ModalDialog.a(param1, 31536000L, "jagex-last-login-method", param0 - 53, this.field_e);
+          ModalDialog.writeBrowserCookie(param1, 31536000L, "jagex-last-login-method", param0 - 53, this.field_e);
           if (param0 != 1) {
             this.field_e = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "mb.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "mb.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

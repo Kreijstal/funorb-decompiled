@@ -44,7 +44,7 @@ final class KeyCountStep extends KeyTallyStep {
         var1 = new RgbSprite[LoginCredentials.field_a];
         for (var2 = param0; var2 < LoginCredentials.field_a; var2++) {
           var3 = je.field_c[var2] * PlayerExplosionAnimation.field_l[var2];
-          var21 = ui.field_c[var2];
+          var21 = DecodedSpritePixels.field_c[var2];
           if (!AccountFormValue.field_a[var2]) {
             var10 = new int[var3];
             var22 = var10;
@@ -107,7 +107,7 @@ final class KeyCountStep extends KeyTallyStep {
         }
         param2 = param2 + param3;
         while (param2 > param3) {
-          KeyTallyStep.field_g[param1] = KeyTallyStep.field_g[param1] + (4 > q.field_a[LaserBeamTile.field_n[param1]].field_c[param3] ? 50 : 100);
+          KeyTallyStep.field_g[param1] = KeyTallyStep.field_g[param1] + (4 > PlayerResultState.field_a[LaserBeamTile.field_n[param1]].field_c[param3] ? 50 : 100);
           param3++;
         }
     }
@@ -133,7 +133,7 @@ final class KeyCountStep extends KeyTallyStep {
           }
           this.field_k = this.field_k + param3;
           this.field_h = this.field_h + 1;
-          stackIn_6_0 = (q.field_a[LaserBeamTile.field_n[param1]].field_c[param2] < 4) ? 50 : 100;
+          stackIn_6_0 = (PlayerResultState.field_a[LaserBeamTile.field_n[param1]].field_c[param2] < 4) ? 50 : 100;
           RegistrationAgreementPane.a(stackIn_6_0, (byte) 107, param1, param4);
           stackIn_7_0 = IsaacRandom.field_g;
           return stackIn_7_0;
@@ -147,7 +147,7 @@ final class KeyCountStep extends KeyTallyStep {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 

@@ -91,7 +91,7 @@ final class ArchiveSourceManager {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 
@@ -114,7 +114,7 @@ final class ArchiveSourceManager {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          var3 = tp.field_f;
+          var3 = HighScoreNameEntry.field_f;
           var3.writeCipheredByte(8, param0);
           var3.writeByte(true, 2);
           var3.writeByte(true, 0);
@@ -133,20 +133,20 @@ final class ArchiveSourceManager {
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param2).append(')').toString());
         }
     }
 
-    final static void a(int param0) {
+    final static void readServiceReply(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        qp var4_ref_qp = null;
+        ServiceAcknowledgment var4_ref_qp = null;
         Object var5 = null;
         int var6 = 0;
-        w var8 = null;
+        ServicePayloadRequest var8 = null;
         CipherPacketBuffer var9 = null;
         byte[] var13 = null;
         var6 = CrazyCrystals.field_B;
@@ -157,9 +157,9 @@ final class ArchiveSourceManager {
           var9 = ConfirmedEmailAvailabilityValidator.field_n;
           var2 = var9.readUnsignedByte(255);
           if (var2 == 0) {
-            var8 = (w) (je.field_a.beginForward(32073));
+            var8 = (ServicePayloadRequest) (je.field_a.beginForward(32073));
             if (var8 == null) {
-              jj.a(4);
+              GameLoginHandshake.closeGameSocket(4);
               return;
             }
             var4 = var9.readUnsignedByte(255);
@@ -171,36 +171,36 @@ final class ArchiveSourceManager {
             }
             var9.position = var9.position + 4;
             if (!var9.verifyCrc32(-99)) {
-              jj.a(4);
+              GameLoginHandshake.closeGameSocket(4);
               return;
             }
             var8.unlink(false);
           } else {
             if (var2 == 1) {
               var3 = var9.readInt((byte) -114);
-              var4_ref_qp = (qp) (oi.field_a.beginForward(32073));
+              var4_ref_qp = (ServiceAcknowledgment) (FieldValidationState.field_a.beginForward(32073));
               while (var4_ref_qp != null) {
                 if (var3 != var4_ref_qp.field_h) {
-                  var4_ref_qp = (qp) (oi.field_a.nextForward(false));
+                  var4_ref_qp = (ServiceAcknowledgment) (FieldValidationState.field_a.nextForward(false));
                   continue;
                 }
                 break;
               }
               if (var4_ref_qp == null) {
-                jj.a(4);
+                GameLoginHandshake.closeGameSocket(4);
                 return;
               }
               var4_ref_qp.unlink(false);
               return;
             }
-            wp.a((Throwable) null, "A1: " + IntrusiveNodeHashTable.a(-1815), 21862);
-            jj.a(4);
+            ClientErrorReporter.reportClientError((Throwable) null, "A1: " + IntrusiveNodeHashTable.a(-1815), 21862);
+            GameLoginHandshake.closeGameSocket(4);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1), "pk.D(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "pk.D(" + param0 + ')');
         }
     }
 
@@ -311,7 +311,7 @@ final class ArchiveSourceManager {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 

@@ -63,11 +63,11 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
             if (var6.field_j == null) {
               if (PlayerLevelStatistics.field_a &&
                 PlayerExplosionAnimation.field_o == 4) {
-                if (w.field_f + 2 == param1 &&
+                if (ServicePayloadRequest.field_f + 2 == param1 &&
                   12 + MostCrystalsBonus.field_i == param0) {
                   ProxyAuthenticationRequiredException.field_c = 1;
                 }
-                if (w.field_f + 2 == param1 &&
+                if (ServicePayloadRequest.field_f + 2 == param1 &&
                   MostCrystalsBonus.field_i + 27 == param0) {
                   ProxyAuthenticationRequiredException.field_c = 2;
                 }
@@ -100,7 +100,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -118,7 +118,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           this.field_y = var7 * -this.field_t;
           this.field_x = this.field_C * var7;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "cd.JC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "cd.JC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -128,13 +128,13 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         }
         if (param2 == 24 &&
           param3 == 24) {
-          qj.field_b.draw(param1, -param3 + param4);
+          StickyBallSpriteState.field_b.draw(param1, -param3 + param4);
           if (param0) {
             this.getHorizontalStickyBallSprite(param5 - 4261).draw(param1, param4 - param3);
             this.getVerticalStickyBallSprite(0).draw(param1, param4 - param3);
           }
         } else {
-          qj.field_b.drawScaled(param1, param4 - param3, param2 * 2, 3 * param3);
+          StickyBallSpriteState.field_b.drawScaled(param1, param4 - param3, param2 * 2, 3 * param3);
           if (param0) {
             this.getHorizontalStickyBallSprite(0).drawScaled(param1, -param3 + param4, 2 * param2, 3 * param3);
             this.getVerticalStickyBallSprite(param5 ^ 4261).drawScaled(param1, param4 - param3, 2 * param2, 3 * param3);
@@ -353,14 +353,14 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
                         var38 = -1 + RasterViewport.field_d - var37;
                       }
                       if (var37 < 0) {
-                        w.a(-(var39 * var37) + var21, (byte) -52, param15, var40, -(var37 * var40) + var25, var41, var39, var29 - var41 * var37, var37 + var38, var36Lifetime2);
+                        ServicePayloadRequest.a(-(var39 * var37) + var21, (byte) -52, param15, var40, -(var37 * var40) + var25, var41, var39, var29 - var41 * var37, var37 + var38, var36Lifetime2);
                       } else {
-                        w.a(var21, (byte) -52, param15, var40, var25, var41, var39, var29, var38, var37 + var36Lifetime2);
+                        ServicePayloadRequest.a(var21, (byte) -52, param15, var40, var25, var41, var39, var29, var38, var37 + var36Lifetime2);
                       }
                     } else {
                       if (var37 >= 0 &&
                         var37 < RasterViewport.field_d) {
-                        w.a(var21, (byte) -52, param15, 0, var25, 0, 0, var29, var38, var37 + var36Lifetime2);
+                        ServicePayloadRequest.a(var21, (byte) -52, param15, 0, var25, 0, 0, var29, var38, var37 + var36Lifetime2);
                       }
                     }
                   }
@@ -435,7 +435,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
                 if (var37Lifetime1 == 0) {
                   if (var36Lifetime1 >= 0 &&
                     var36Lifetime1 < RasterViewport.field_d) {
-                    w.a(var21, (byte) -52, param15, 0, var25, 0, 0, var29, var37Lifetime1, var35Lifetime1 + var36Lifetime1);
+                    ServicePayloadRequest.a(var21, (byte) -52, param15, 0, var25, 0, 0, var29, var37Lifetime1, var35Lifetime1 + var36Lifetime1);
                   }
                 } else {
                   var38Lifetime1 = (-var21 + var22) / var37Lifetime1;
@@ -445,9 +445,9 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
                     var37Lifetime1 = RasterViewport.field_d + (-var36Lifetime1 - 1);
                   }
                   if (var36Lifetime1 < 0) {
-                    w.a(var21 - var36Lifetime1 * var38Lifetime1, (byte) -52, param15, var39Lifetime1, -(var39Lifetime1 * var36Lifetime1) + var25, var40Lifetime1, var38Lifetime1, -(var36Lifetime1 * var40Lifetime1) + var29, var37Lifetime1 + var36Lifetime1, var35Lifetime1);
+                    ServicePayloadRequest.a(var21 - var36Lifetime1 * var38Lifetime1, (byte) -52, param15, var39Lifetime1, -(var39Lifetime1 * var36Lifetime1) + var25, var40Lifetime1, var38Lifetime1, -(var36Lifetime1 * var40Lifetime1) + var29, var37Lifetime1 + var36Lifetime1, var35Lifetime1);
                   } else {
-                    w.a(var21, (byte) -52, param15, var39Lifetime1, var25, var40Lifetime1, var38Lifetime1, var29, var37Lifetime1, var35Lifetime1 + var36Lifetime1);
+                    ServicePayloadRequest.a(var21, (byte) -52, param15, var39Lifetime1, var25, var40Lifetime1, var38Lifetime1, var29, var37Lifetime1, var35Lifetime1 + var36Lifetime1);
                   }
                 }
               }
@@ -478,7 +478,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_79_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_78_0), ((StringBuilder) (Object) stackIn_78_1).append(stackIn_79_2).append(',').append(param16).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_78_0), ((StringBuilder) (Object) stackIn_78_1).append(stackIn_79_2).append(',').append(param16).append(')').toString());
         }
     }
 
@@ -488,7 +488,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
             this.field_w = 37;
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "cd.KC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "cd.KC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -517,7 +517,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -563,7 +563,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
               var6_int = param2.getAttributedPlayerMask(false);
               for (var7 = 0; 3 > var7; var7++) {
                 if (0 != (1 << var7 & var6_int)) {
-                  q.field_a[var7].appendResultFlag(true, (byte) -125);
+                  PlayerResultState.field_a[var7].appendResultFlag(true, (byte) -125);
                   LoginMethodToken.field_g = LoginMethodToken.field_g + 250;
                   BallClearingBonus.field_j = BallClearingBonus.field_j + 300;
                   BallClearingBonus.field_j = BallClearingBonus.field_j - 50;
@@ -607,7 +607,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -636,7 +636,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -696,7 +696,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -708,13 +708,13 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           this.field_x = param3;
           this.field_C = param2;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "cd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "cd.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
     final static void resetArchiveConnectionRetryCounters(byte param0) {
-        oi.field_d.field_j = 0;
-        oi.field_d.field_p = 0;
+        FieldValidationState.field_d.field_j = 0;
+        FieldValidationState.field_d.field_p = 0;
         if (param0 > -29) {
           CharSequence var2 = (CharSequence) null;
           StickyBall.isDecimalInteger((CharSequence) null, (byte) 43);
@@ -745,7 +745,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -800,7 +800,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -829,7 +829,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

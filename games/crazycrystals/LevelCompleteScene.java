@@ -113,7 +113,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1), "ja.H(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "ja.H(" + param0 + ')');
         }
     }
 
@@ -142,7 +142,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
             field_h = (RgbSprite[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ja.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ja.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -161,39 +161,39 @@ final class LevelCompleteScene extends AnimatedResultScene {
         int var2Lifetime1;
         var7 = CrazyCrystals.field_B;
         this.drawResultBoard(7.5, true);
-        if (jj.field_b >= 0) {
+        if (GameLoginHandshake.field_b >= 0) {
           for (var2 = 0; var2 < LaserBeamTile.field_n.length; var2++) {
-            if (q.field_a[LaserBeamTile.field_n[var2]].field_h) {
+            if (PlayerResultState.field_a[LaserBeamTile.field_n[var2]].field_h) {
               stackIn_7_0 = DialogMessagePane.field_A;
             } else {
-              stackIn_7_0 = vj.field_a[11][this.field_g >> 2];
+              stackIn_7_0 = PlayerAnimationSprites.field_a[11][this.field_g >> 2];
             }
             var8 = stackIn_7_0;
             var3 = var8;
             var4 = LevelCompleteEntrancePhase.field_f[LaserBeamTile.field_n[var2]];
-            var8.drawGrayModulated(-37 + 15 * HighscoreCategoryMenu.field_l[var2], -37 + (240 + jj.field_b) + 0 - 24, var4);
-            if (q.field_a[LaserBeamTile.field_n[var2]].field_i != 0) {
-              FriendlyFirePenalty.field_l.drawRightAligned(Integer.toString(q.field_a[LaserBeamTile.field_n[var2]].field_i), 15 * (HighscoreCategoryMenu.field_l[var2] + 9) - 37, 460 + (0 + jj.field_b - 255), var4, -1);
+            var8.drawGrayModulated(-37 + 15 * HighscoreCategoryMenu.field_l[var2], -37 + (240 + GameLoginHandshake.field_b) + 0 - 24, var4);
+            if (PlayerResultState.field_a[LaserBeamTile.field_n[var2]].field_i != 0) {
+              FriendlyFirePenalty.field_l.drawRightAligned(Integer.toString(PlayerResultState.field_a[LaserBeamTile.field_n[var2]].field_i), 15 * (HighscoreCategoryMenu.field_l[var2] + 9) - 37, 460 + (0 + GameLoginHandshake.field_b - 255), var4, -1);
             }
             if (0 != KeyTallyStep.field_g[var2]) {
-              FriendlyFirePenalty.field_l.drawRightAligned(Integer.toString(KeyTallyStep.field_g[var2]), -37 + (HighscoreCategoryMenu.field_l[var2] + 9) * 15, -255 + (0 + jj.field_b) + 480, 16760896, -1);
+              FriendlyFirePenalty.field_l.drawRightAligned(Integer.toString(KeyTallyStep.field_g[var2]), -37 + (HighscoreCategoryMenu.field_l[var2] + 9) * 15, -255 + (0 + GameLoginHandshake.field_b) + 480, 16760896, -1);
             }
             if (!PlayerLevelStatistics.field_a) {
               for (var5 = WeightedCacheEntry.field_l[var2]; LevelLostScene.field_i[var2] > var5; var5++) {
                 var6 = (ScoreModifier) (ArchiveLoadingProgress.field_j[var2].elementAt(var5));
-                LevelMenuRow.field_q.drawString(var6.field_a, -37 + HighscoreCategoryMenu.field_l[var2] * 15, 252 + (jj.field_b - 255) + 15 * (var5 + TextHotspotBounds.field_m[var2]), var4, -1);
+                LevelMenuRow.field_q.drawString(var6.field_a, -37 + HighscoreCategoryMenu.field_l[var2] * 15, 252 + (GameLoginHandshake.field_b - 255) + 15 * (var5 + TextHotspotBounds.field_m[var2]), var4, -1);
                 stackIn_20_0 = LevelMenuRow.field_q;
                 if (var6.field_e == 0) {
                   stackIn_21_1 = "<times>2";
                 } else {
                   stackIn_21_1 = Integer.toString(var6.field_e);
                 }
-                ((BinaryBitmapFont) (Object) stackIn_20_0).drawRightAligned(stackIn_21_1, 135 + (15 * HighscoreCategoryMenu.field_l[var2] - 37), -15 + (jj.field_b + (TextHotspotBounds.field_m[var2] + var5) * 15 + 12), 16760896, -1);
+                ((BinaryBitmapFont) (Object) stackIn_20_0).drawRightAligned(stackIn_21_1, 135 + (15 * HighscoreCategoryMenu.field_l[var2] - 37), -15 + (GameLoginHandshake.field_b + (TextHotspotBounds.field_m[var2] + var5) * 15 + 12), 16760896, -1);
               }
             }
           }
-          for (var2Lifetime1 = 0; bp.field_b.size() > var2Lifetime1; var2Lifetime1++) {
-            var9 = (FloatingScoreLabel) (bp.field_b.elementAt(var2Lifetime1));
+          for (var2Lifetime1 = 0; TallyAnimationData.field_b.size() > var2Lifetime1; var2Lifetime1++) {
+            var9 = (FloatingScoreLabel) (TallyAnimationData.field_b.elementAt(var2Lifetime1));
             var9.drawScoreLabel((byte) 35);
           }
         }
@@ -234,7 +234,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -260,7 +260,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
         int var6Lifetime1;
         int var4Lifetime1;
         this.field_g = 0;
-        bp.field_b = new Vector();
+        TallyAnimationData.field_b = new Vector();
         TextLayout.field_d.playSampleWithPan(BorderedTextFieldRenderer.field_q, 100, 128 * StrongCacheEntry.field_r, 8192);
         var2 = 31;
         var3 = 11;
@@ -281,7 +281,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
         FloatingScoreLabel.field_a = ProfileDataRequest.buildAsciiTileBoard(37, -27919, var3 + 2, var1, 37 - var2 >> 1, 35);
         var4 = 0;
         for (var5 = 0; var5 < 3; var5++) {
-          if (q.field_a[var5].field_b) {
+          if (PlayerResultState.field_a[var5].field_b) {
             var4++;
           }
         }
@@ -290,7 +290,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
         LaserBeamTile.field_n = new int[var4];
         var4Lifetime1 = 0;
         for (var5Lifetime1 = 0; var5Lifetime1 < 3; var5Lifetime1++) {
-          if (q.field_a[var5Lifetime1].field_b) {
+          if (PlayerResultState.field_a[var5Lifetime1].field_b) {
             incrementValue$0 = var4Lifetime1;
             var4Lifetime1++;
             LaserBeamTile.field_n[incrementValue$0] = var5Lifetime1;
@@ -317,7 +317,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
           FloatingScoreLabel.field_a[17][2 + HighscoreCategoryMenu.field_l[var8]] = aj.field_s;
           var8++;
         }
-        jj.field_b = (int)Math.floor(-172.5);
+        GameLoginHandshake.field_b = (int)Math.floor(-172.5);
         this.field_c = (ResultScenePhase) ((Object) new LevelCompleteEntrancePhase());
     }
 
@@ -326,7 +326,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
         if (param0 != -1) {
           this.field_g = 31;
         }
-        kj.a((byte) 37);
+        kj.clearScoreTallyTemporaryData((byte) 37);
     }
 
     private final void buildPlayerBonusBreakdowns(int param0) {
@@ -365,11 +365,11 @@ final class LevelCompleteScene extends AnimatedResultScene {
         var2 = 0;
         var3 = 0;
         for (var4_int = 0; var4_int < 3; var4_int++) {
-          if (q.field_a[var4_int].field_b) {
+          if (PlayerResultState.field_a[var4_int].field_b) {
             var2++;
             var5 = 0;
             for (var6 = 0; 2 > var6; var6++) {
-              var5 = var5 + q.field_a[var4_int].field_e[var6];
+              var5 = var5 + PlayerResultState.field_a[var4_int].field_e[var6];
             }
             if (var3 < var5) {
               var3 = var5;
@@ -447,17 +447,17 @@ final class LevelCompleteScene extends AnimatedResultScene {
         if (param0 != -39) {
           this.disposeResultScene(-27);
         }
-        if (jj.field_b >= 0) {
+        if (GameLoginHandshake.field_b >= 0) {
           this.field_g = this.field_g + 1;
-          if (bp.field_c[11] << 2 <= this.field_g) {
+          if (TallyAnimationData.field_c[11] << 2 <= this.field_g) {
             this.field_g = KeyRevealStep.field_j[11] << 2;
           }
         }
         var2 = 0;
-        while (bp.field_b.size() > var2) {
-          var3 = (FloatingScoreLabel) (bp.field_b.elementAt(var2));
+        while (TallyAnimationData.field_b.size() > var2) {
+          var3 = (FloatingScoreLabel) (TallyAnimationData.field_b.elementAt(var2));
           if (!var3.updateScoreLabel(-49)) {
-            bp.field_b.removeElementAt(var2);
+            TallyAnimationData.field_b.removeElementAt(var2);
             continue;
           }
           var2++;

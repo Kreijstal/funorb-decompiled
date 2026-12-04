@@ -13,7 +13,7 @@ final class vo {
         field_a = null;
     }
 
-    final static void a(int param0, String param1, java.applet.Applet param2) {
+    final static void openAppletRelativePage(int param0, String param1, java.applet.Applet param2) {
         try {
           java.net.URL var3 = null;
           RuntimeException var3_ref = null;
@@ -55,7 +55,7 @@ final class vo {
             } else {
               stackIn_12_2 = "{...}";
             }
-            throw dn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

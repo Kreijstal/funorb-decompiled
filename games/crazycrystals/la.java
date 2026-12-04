@@ -87,7 +87,7 @@ final class la {
             var11 = new RgbSprite(4 + DisplayNameSelectionPanel.field_H.field_l, 4 + DisplayNameSelectionPanel.field_H.field_u);
             var11.bindAsRenderTarget();
             DisplayNameSelectionPanel.field_H.drawGrayModulated(2, 2, UiWidget.field_n);
-            hb.a(2, var11.field_u, 0, var11.field_l, var11, -46, 1, 0);
+            RankingTableRequest.a(2, var11.field_u, 0, var11.field_l, var11, -46, 1, 0);
             DisplayNameSelectionPanel.field_H = var11;
             FullscreenNoticeType.field_a = DisplayNameSelectionPanel.field_H.copyMirroredHorizontally();
             var12 = new RgbSprite(195, 221);
@@ -99,15 +99,15 @@ final class la {
             SpiderRevealStep.field_k.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{fp.field_b}, MirrorTile.field_s, 3), var6, 130, 16777215, -1);
             HuffmanDecoder.field_c.drawCentred(NanoFrameTimer.field_f, var6, 180, 16777215, -1);
             SpiderRevealStep.field_k.drawCentred(IntrusiveNode.field_c, var6, 200, 16777215, -1);
-            hb.a(3, var12.field_u, 0, var12.field_l, var12, -35, 1, 0);
+            RankingTableRequest.a(3, var12.field_u, 0, var12.field_l, var12, -35, 1, 0);
             uh.field_q.bindAsRenderTarget();
             var12.draw(-uh.field_q.field_v + 18, -uh.field_q.field_t + 241);
-            for (var7 = 0; var7 < hf.field_c.length; var7++) {
+            for (var7 = 0; var7 < LevelMusicCatalog.field_c.length; var7++) {
               NetworkArchiveRequest.field_v[var7].bindAsRenderTarget();
-              SpiderRevealStep.field_k.drawParagraph(hf.field_c[var7], 3, 3, NetworkArchiveRequest.field_v[var7].field_l - 6, -6 + NetworkArchiveRequest.field_v[var7].field_u, UiWidget.field_n, -1, 1, 1, SpiderRevealStep.field_k.field_u + SpiderRevealStep.field_k.field_o);
-              hb.a(3, NetworkArchiveRequest.field_v[var7].field_u, 0, NetworkArchiveRequest.field_v[var7].field_l, NetworkArchiveRequest.field_v[var7], -76, 1, 0);
+              SpiderRevealStep.field_k.drawParagraph(LevelMusicCatalog.field_c[var7], 3, 3, NetworkArchiveRequest.field_v[var7].field_l - 6, -6 + NetworkArchiveRequest.field_v[var7].field_u, UiWidget.field_n, -1, 1, 1, SpiderRevealStep.field_k.field_u + SpiderRevealStep.field_k.field_o);
+              RankingTableRequest.a(3, NetworkArchiveRequest.field_v[var7].field_u, 0, NetworkArchiveRequest.field_v[var7].field_l, NetworkArchiveRequest.field_v[var7], -76, 1, 0);
             }
-            hf.field_c = null;
+            LevelMusicCatalog.field_c = null;
             FloorTile.field_n = EditableTextField.field_E.copy();
             FloorTile.field_n.bindAsRenderTarget();
             ne.a(0, SoftwareRasterizer.field_l, -102, 64, 0, 2 * SoftwareRasterizer.field_d / 3);
@@ -177,7 +177,7 @@ final class la {
             var9 = new RgbSprite(MouseInputHandler.field_c.field_n, MouseInputHandler.field_c.field_o);
             var9.bindAsRenderTarget();
             HuffmanDecoder.field_c.drawParagraph(var14, SecondaryIntrusiveDeque.field_e, StyledWidgetRenderer.field_u, CheckboxIconRenderer.field_c, CampaignKeyRequest.field_h, 16777215, -1, 1, 1, HuffmanDecoder.field_c.field_u + HuffmanDecoder.field_c.field_o);
-            hb.a(3, var9.field_o, 0, var9.field_n, var9, -42, 1, 0);
+            RankingTableRequest.a(3, var9.field_o, 0, var9.field_n, var9, -42, 1, 0);
             MouseInputHandler.field_c.bindAsRenderTarget();
             var9.draw(0, 0);
             PlayerElectrocutionAnimation.field_m = new RgbSprite(640, 480);
@@ -199,7 +199,7 @@ final class la {
             BouncyBall.field_A = null;
             var16.bindAsRenderTarget();
             SpiderRevealStep.field_k.drawParagraph(var17, 3, 3, var16.field_l - 6, var16.field_u - 6, 16777215, -1, 0, 1, SpiderRevealStep.field_k.field_o + SpiderRevealStep.field_k.field_u);
-            hb.a(3, var16.field_u, 0, var16.field_l, var16, -38, 1, 0);
+            RankingTableRequest.a(3, var16.field_u, 0, var16.field_l, var16, -38, 1, 0);
             ArchiveRequest.field_o.bindAsRenderTarget();
             var16.draw(-ArchiveRequest.field_o.field_v + 199, -ArchiveRequest.field_o.field_t + 83);
             SoftwareRasterizer.setRasterBuffer(var30, var2Lifetime2, var3Lifetime2);
@@ -217,7 +217,7 @@ final class la {
             var7Lifetime2 = 20 + (var6Lifetime2 + LoginMethodToken.field_b.field_n);
             ArchiveRequest.field_o.bindAsRenderTarget();
             SpiderRevealStep.field_k.drawString(fp.field_d, var7Lifetime2 - ArchiveRequest.field_o.field_v, -ArchiveRequest.field_o.field_t + 155 + SpiderRevealStep.field_k.field_o + SpiderRevealStep.field_k.field_u, 16777215, -1);
-            hb.a(3, 50, 155 - ArchiveRequest.field_o.field_t, var4, ArchiveRequest.field_o, -91, 1, -ArchiveRequest.field_o.field_v + var7Lifetime2 - 4);
+            RankingTableRequest.a(3, 50, 155 - ArchiveRequest.field_o.field_t, var4, ArchiveRequest.field_o, -91, 1, -ArchiveRequest.field_o.field_v + var7Lifetime2 - 4);
             var8Lifetime1 = 155 - ArchiveRequest.field_o.field_t - (-SpiderRevealStep.field_k.field_o + (LoginMethodToken.field_b.field_o - 3 - SpiderRevealStep.field_k.field_u)) / 2;
             LoginMethodToken.field_b.draw(var6Lifetime2 - ArchiveRequest.field_o.field_v, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var31, var2Lifetime3, var3Lifetime3);
@@ -320,7 +320,7 @@ final class la {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1_ref), "la.A(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1_ref), "la.A(" + param0 + ')');
         }
     }
 

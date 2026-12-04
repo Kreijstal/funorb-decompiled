@@ -21,14 +21,14 @@ abstract class FirstCrystalTallyStep extends TileScoreTallyStep {
         int var3 = 0;
         var3 = CrazyCrystals.field_B;
         try {
-          var1 = tp.field_f;
+          var1 = HighScoreNameEntry.field_f;
           while (cn.b(114)) {
             var1.writeCipheredByte(param0 ^ 8, 8);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
             FrameTimer.a(var1, -9129);
-            tp.field_f.backpatchByteLength((byte) 47, var1.position - var2);
+            HighScoreNameEntry.field_f.backpatchByteLength((byte) 47, var1.position - var2);
           }
           if (param0 == 0) {
             return;
@@ -38,7 +38,7 @@ abstract class FirstCrystalTallyStep extends TileScoreTallyStep {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1_ref), "rl.K(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1_ref), "rl.K(" + param0 + ')');
         }
     }
 
@@ -90,16 +90,16 @@ abstract class FirstCrystalTallyStep extends TileScoreTallyStep {
 
     final int getPlayerTallyItemCount(int param0, int param1) {
         if (param0 == 1843275042) {
-          return q.field_a[LaserBeamTile.field_n[param1]].field_e[0];
+          return PlayerResultState.field_a[LaserBeamTile.field_n[param1]].field_e[0];
         }
         FirstCrystalTallyStep.sampleFixedPointSine(117, (byte) -122);
-        return q.field_a[LaserBeamTile.field_n[param1]].field_e[0];
+        return PlayerResultState.field_a[LaserBeamTile.field_n[param1]].field_e[0];
     }
 
     final static void startSelectedLevel(byte param0, int param1, int param2) {
         int var3 = 0;
         InteractiveWidget.field_y = 0;
-        lo.field_b = null;
+        ClientClockSupport.field_b = null;
         rc.field_a = ModalDialogHost.field_z[param1];
         CrystalTile.field_o = param1;
         if (param1 == 0) {

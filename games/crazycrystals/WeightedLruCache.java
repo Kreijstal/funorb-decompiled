@@ -39,7 +39,7 @@ final class WeightedLruCache {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -144,7 +144,7 @@ final class WeightedLruCache {
           } else {
             stackIn_34_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_33_1).append(stackIn_34_2).append(')').toString());
         }
     }
 
@@ -200,7 +200,7 @@ final class WeightedLruCache {
           this.field_c.addLast((byte) 119, var6_ref);
           ((WeightedCacheEntry) ((Object) var6_ref)).field_k = 0L;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "b.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "b.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -238,7 +238,7 @@ final class WeightedLruCache {
         if (param0 != 0) {
           field_a = -27;
         }
-        stackIn_6_0 = (null != oi.field_c) && (ScoreTallyRevealPhase.field_k.allowsGameServiceRequests(-2));
+        stackIn_6_0 = (null != FieldValidationState.field_c) && (ScoreTallyRevealPhase.field_k.allowsGameServiceRequests(-2));
         return stackIn_6_0;
     }
 
@@ -265,8 +265,8 @@ final class WeightedLruCache {
           var9 = new PacketBuffer(param0);
           var3 = var9.readUnsignedByte(255);
           var4 = var9.readInt((byte) 127);
-          if (param1 >= ~var4 && (0 == w.field_g ||
-            !(w.field_g < var4))) {
+          if (param1 >= ~var4 && (0 == ServicePayloadRequest.field_g ||
+            !(ServicePayloadRequest.field_g < var4))) {
             if (var3 == 0) {
               var12 = new byte[var4];
               var10 = var12;
@@ -276,8 +276,8 @@ final class WeightedLruCache {
               return stackIn_7_0;
             }
             var5 = var9.readInt((byte) 126);
-            if (var5 >= 0 && (w.field_g == 0 ||
-              !(w.field_g < var5))) {
+            if (var5 >= 0 && (ServicePayloadRequest.field_g == 0 ||
+              !(ServicePayloadRequest.field_g < var5))) {
               var13 = new byte[var5];
               var11 = var13;
               var6 = var11;
@@ -305,7 +305,7 @@ final class WeightedLruCache {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -321,7 +321,7 @@ final class WeightedLruCache {
         try {
           this.insertWeightedEntry(param0, param1, (byte) 60, param2);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "b.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "b.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

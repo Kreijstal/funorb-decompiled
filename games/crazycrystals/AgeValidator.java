@@ -10,15 +10,15 @@ final class AgeValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final oi getValidationStatus(String param0, byte param1) {
+    final FieldValidationState getValidationStatus(String param0, byte param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         CharSequence var4 = null;
         CharSequence var5 = null;
-        oi stackIn_2_0 = null;
-        oi stackIn_7_0 = null;
-        oi stackIn_10_0 = null;
-        oi stackIn_12_0 = null;
+        FieldValidationState stackIn_2_0 = null;
+        FieldValidationState stackIn_7_0 = null;
+        FieldValidationState stackIn_10_0 = null;
+        FieldValidationState stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -37,7 +37,7 @@ final class AgeValidator extends TextFieldValidator {
               stackIn_12_0 = GzipDecompressor.field_b;
               return stackIn_12_0;
             }
-            stackIn_10_0 = (oi) null;
+            stackIn_10_0 = (FieldValidationState) null;
             return stackIn_10_0;
           }
           stackIn_7_0 = rk.field_c;
@@ -52,7 +52,7 @@ final class AgeValidator extends TextFieldValidator {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -175,7 +175,7 @@ final class AgeValidator extends TextFieldValidator {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -206,7 +206,7 @@ final class AgeValidator extends TextFieldValidator {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -328,7 +328,7 @@ final class AgeValidator extends TextFieldValidator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var5), "ci.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var5), "ci.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 

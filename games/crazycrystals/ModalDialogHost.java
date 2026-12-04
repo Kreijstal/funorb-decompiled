@@ -10,7 +10,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     static int[] field_C;
     static int field_B;
     private IntrusiveDeque field_A;
-    static uf[] field_D;
+    static GameChatMessage[] field_D;
 
     final void snapAndPruneDialogs(int param0) {
         int var4 = CrazyCrystals.field_B;
@@ -161,7 +161,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -171,7 +171,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           this.field_i.paintWidget(param0, false, param2, (UiWidget) (this), true);
         }
         if (param1 > -12) {
-          field_D = (uf[]) null;
+          field_D = (GameChatMessage[]) null;
         }
         IntrusiveDequeIterator var5 = new IntrusiveDequeIterator(this.field_A);
         UiWidget var6 = (UiWidget) (var5.beginBackward(107));
@@ -221,7 +221,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 

@@ -35,7 +35,7 @@ abstract class ScoreModifierTallyStep extends ScoreTallyStep {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2), "hk.J(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "hk.J(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -54,7 +54,7 @@ abstract class ScoreModifierTallyStep extends ScoreTallyStep {
           }
           param1.field_g = param1.field_g + 1;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "hk.O(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "hk.O(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -113,7 +113,7 @@ abstract class ScoreModifierTallyStep extends ScoreTallyStep {
             } else {
               stackIn_7_2 = "{...}";
             }
-            throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

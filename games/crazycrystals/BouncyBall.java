@@ -43,7 +43,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
               }
               break;
             }
-            jj.field_c.accumulateSpatialSound(128, (param5 + param4) * 12, (param3 + param1) * 12, 60, (byte) -111);
+            GameLoginHandshake.field_c.accumulateSpatialSound(128, (param5 + param4) * 12, (param3 + param1) * 12, 60, (byte) -111);
             ((MirrorTile) (var8)).field_p = this;
             var10.field_p = false;
             BallClearingBonus.field_j = BallClearingBonus.field_j - 5;
@@ -83,7 +83,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -128,7 +128,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
               var6_int = param2.getAttributedPlayerMask(false);
               for (var7 = 0; var7 < 3; var7++) {
                 if ((1 << var7 & var6_int) != 0) {
-                  q.field_a[var7].appendResultFlag(false, (byte) -128);
+                  PlayerResultState.field_a[var7].appendResultFlag(false, (byte) -128);
                   WeightedLruCache.field_a = WeightedLruCache.field_a - 1;
                   je.field_j = je.field_j - 1;
                   fp.field_a = fp.field_a - 2;
@@ -189,7 +189,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_30_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_29_1).append(stackIn_30_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -200,7 +200,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
             this.showTileTooltip(49, (TileInspectionEntry) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "gh.KC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "gh.KC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -302,7 +302,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -320,10 +320,10 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         TileInspectionEntry var9 = null;
         var8 = CrazyCrystals.field_B;
         try {
-          if (ge.field_c == 0) {
+          if (QueuedKeyboardEvents.field_c == 0) {
             return;
           }
-          var1_int = mm.countSetBits(ge.field_c, (byte) -120);
+          var1_int = mm.countSetBits(QueuedKeyboardEvents.field_c, (byte) -120);
           if (param0 != -10935) {
             return;
           }
@@ -346,7 +346,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
             var2 = null;
           }
           for (var3 = 0; var3 < 17; var3++) {
-            if ((ge.field_c & 1 << var3) != 0) {
+            if ((QueuedKeyboardEvents.field_c & 1 << var3) != 0) {
               var4 = KeyboardInputHandler.field_b[var3];
               var5 = MouseWheelInput.field_e[var3];
               var6 = AgeValidator.substituteIndexedPlaceholders(new String[]{LevelMenuRow.field_o[var3]}, CheckboxIconRenderer.field_a, 3);
@@ -362,12 +362,12 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
               var2 = var7;
             }
           }
-          ge.field_c = 0;
+          QueuedKeyboardEvents.field_c = 0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1), "gh.FC(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "gh.FC(" + param0 + ')');
         }
     }
 
@@ -378,7 +378,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           this.field_G = param1;
           this.field_x = param2;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "gh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "gh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -428,7 +428,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -467,7 +467,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -515,7 +515,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) (stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) (stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -577,7 +577,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -614,7 +614,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -663,7 +663,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           this.field_G = DelayedIncomingPacket.field_h[var6_int];
           this.field_x = ProgressDialog.field_S[var6_int];
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "gh.JC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "gh.JC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -730,7 +730,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -779,7 +779,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -846,10 +846,10 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           StartupProgressState.field_e = null;
           AwtRasterBuffer.field_a.applySpatialMix((byte) -82);
           AwtRasterBuffer.field_a = null;
-          dn.field_d.applySpatialMix((byte) -87);
-          dn.field_d = null;
-          wp.field_b.applySpatialMix((byte) -91);
-          wp.field_b = null;
+          ClientExceptionSupport.field_d.applySpatialMix((byte) -87);
+          ClientExceptionSupport.field_d = null;
+          ClientErrorReporter.field_b.applySpatialMix((byte) -91);
+          ClientErrorReporter.field_b = null;
           SoundCache.field_h.applySpatialMix((byte) -91);
           SoundCache.field_h = null;
           WidgetStateStyle.field_b.applySpatialMix((byte) -87);
@@ -862,8 +862,8 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           FullscreenFocusCanvas.field_c = null;
           cn.field_e.applySpatialMix((byte) -64);
           cn.field_e = null;
-          jj.field_c.applySpatialMix((byte) -30);
-          jj.field_c = null;
+          GameLoginHandshake.field_c.applySpatialMix((byte) -30);
+          GameLoginHandshake.field_c = null;
           HighscoreCategoryMenu.field_n.applySpatialMix((byte) -32);
           HighscoreCategoryMenu.field_n = null;
           MouseInputHandler.field_d.applySpatialMix((byte) -14);
@@ -882,7 +882,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           aa.field_a.applySpatialMix((byte) -94);
           KeyCountStep.b(false);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "gh.GC(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "gh.GC(" + param0 + ')');
         }
     }
 

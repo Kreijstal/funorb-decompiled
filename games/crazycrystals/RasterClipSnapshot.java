@@ -15,7 +15,7 @@ final class RasterClipSnapshot {
         int var3 = CrazyCrystals.field_B;
         IndexedSprite[] var1 = new IndexedSprite[LoginCredentials.field_a];
         for (var2 = 0; var2 < LoginCredentials.field_a; var2++) {
-          var1[var2] = new IndexedSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, PlayerExplosionAnimation.field_k[var2], MouseWheelInput.field_a[var2], PlayerExplosionAnimation.field_l[var2], je.field_c[var2], ui.field_c[var2], BouncyBall.field_z);
+          var1[var2] = new IndexedSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, PlayerExplosionAnimation.field_k[var2], MouseWheelInput.field_a[var2], PlayerExplosionAnimation.field_l[var2], je.field_c[var2], DecodedSpritePixels.field_c[var2], BouncyBall.field_z);
         }
         if (param0 >= -44) {
           RasterClipSnapshot.clearStaticReferences(97);
@@ -77,7 +77,7 @@ final class RasterClipSnapshot {
           param2.drawAdditive(param3 + 1, param1 + 1, param7);
           SoftwareRasterizer.restoreClip(SpriteGeometry.field_m);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "wm.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "wm.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
     }
 

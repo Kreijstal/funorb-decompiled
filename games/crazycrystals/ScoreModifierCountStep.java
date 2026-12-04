@@ -36,33 +36,33 @@ final class ScoreModifierCountStep extends ScoreModifierTallyStep {
         var6 = CrazyCrystals.field_B;
         try {
           if (param2 == 0) {
-            if (null != vj.field_a) {
+            if (null != PlayerAnimationSprites.field_a) {
               return false;
             }
-            vj.field_a = new RgbSprite[23][];
+            PlayerAnimationSprites.field_a = new RgbSprite[23][];
           }
           var4_int = 23 * param2 >> 2;
-          if (vj.field_a[var4_int] != null) {
+          if (PlayerAnimationSprites.field_a[var4_int] != null) {
             return false;
           }
-          StartupProgressState.setStartupLoadingStatus((float)param1, oi.field_b, false);
+          StartupProgressState.setStartupLoadingStatus((float)param1, FieldValidationState.field_b, false);
           FadeOutTallyBoardPhase.field_g.renderClientFrame(param0 - 9384);
           while (var4_int < 23 * (1 + param2) >> 2) {
-            array$0 = new RgbSprite[bp.field_c[var4_int]];
-            vj.field_a[var4_int] = array$0;
+            array$0 = new RgbSprite[TallyAnimationData.field_c[var4_int]];
+            PlayerAnimationSprites.field_a[var4_int] = array$0;
             if (SecondaryNodeDequeIterator.field_c[var4_int] == null) {
-              for (var5 = 0; var5 < bp.field_c[var4_int]; var5++) {
-                vj.field_a[var4_int][var5] = vj.field_a[var4_int - 1][var5].copyMirroredHorizontally();
+              for (var5 = 0; var5 < TallyAnimationData.field_c[var4_int]; var5++) {
+                PlayerAnimationSprites.field_a[var4_int][var5] = PlayerAnimationSprites.field_a[var4_int - 1][var5].copyMirroredHorizontally();
               }
             } else {
               if (SecondaryNodeDequeIterator.field_c[var4_int] != "") {
                 ValidatedTextField.field_R = FullscreenNoticeType.loadNamedRgbSprites(-1, "sprites_player_" + SecondaryNodeDequeIterator.field_c[var4_int], "", param3);
               }
               for (var5 = 0; var5 < KeyRevealStep.field_j[var4_int]; var5++) {
-                vj.field_a[var4_int][var5] = ValidatedTextField.field_R[KeyboardInputHandler.field_a[var4_int] + var5];
+                PlayerAnimationSprites.field_a[var4_int][var5] = ValidatedTextField.field_R[KeyboardInputHandler.field_a[var4_int] + var5];
               }
-              while (bp.field_c[var4_int] > var5) {
-                vj.field_a[var4_int][var5] = ValidatedTextField.field_R[var5 + (KeyboardInputHandler.field_a[var4_int] + oe.field_c[var4_int])];
+              while (TallyAnimationData.field_c[var4_int] > var5) {
+                PlayerAnimationSprites.field_a[var4_int][var5] = ValidatedTextField.field_R[var5 + (KeyboardInputHandler.field_a[var4_int] + oe.field_c[var4_int])];
                 var5++;
               }
             }
@@ -82,7 +82,7 @@ final class ScoreModifierCountStep extends ScoreModifierTallyStep {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(')').toString());
         }
     }
 
@@ -133,7 +133,7 @@ final class ScoreModifierCountStep extends ScoreModifierTallyStep {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -145,7 +145,7 @@ final class ScoreModifierCountStep extends ScoreModifierTallyStep {
           this.field_p = this.field_p + 1;
         }
         if (this.field_l > 0) {
-          TextLayout.field_d.playSampleWithPan(bp.field_a, 100, KeyTile.field_m * 128, this.field_j / this.field_l);
+          TextLayout.field_d.playSampleWithPan(TallyAnimationData.field_a, 100, KeyTile.field_m * 128, this.field_j / this.field_l);
           this.field_l = 0;
           this.field_j = 0;
         }

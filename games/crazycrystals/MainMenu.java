@@ -46,7 +46,7 @@ final class MainMenu extends FrontendMenu {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2), "re.M(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "re.M(" + param0 + ')');
         }
     }
 
@@ -113,7 +113,7 @@ final class MainMenu extends FrontendMenu {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3_ref = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var3_ref), "re.C(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var3_ref), "re.C(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -130,7 +130,7 @@ final class MainMenu extends FrontendMenu {
           if (var2_int >= 0 &&
             var2_int <= 4 &&
             this.field_b.isClickOrConfirmRequested(true)) {
-            var3 = jl.field_c[var2_int];
+            var3 = ClientSessionPacketSupport.field_c[var2_int];
             MouseInputHandler.field_b = (FrontendMenu) ((Object) new LevelSelectionMenu(this, var2_int, this.field_d[var2_int].field_d, var3));
             return true;
           }
@@ -237,14 +237,14 @@ final class MainMenu extends FrontendMenu {
             if (!this.field_b.isClickOrConfirmRequested(true)) {
               return false;
             }
-            q.a(false);
+            PlayerResultState.a(false);
             AnimatedScoreTallyPhase.openQuitPage(FirstTryBonus.getActiveApplet((byte) -20), 19);
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2), "re.A(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "re.A(" + param0 + ')');
         }
     }
 
@@ -256,7 +256,7 @@ final class MainMenu extends FrontendMenu {
           this.drawMenuBackground(79);
           this.drawMenuItems(-1, false);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "re.B(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "re.B(" + param0 + ')');
         }
     }
 
@@ -291,7 +291,7 @@ final class MainMenu extends FrontendMenu {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var3), "re.P(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var3), "re.P(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -313,7 +313,7 @@ final class MainMenu extends FrontendMenu {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var4), "re.H(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var4), "re.H(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -340,7 +340,7 @@ final class MainMenu extends FrontendMenu {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var3), "re.F(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var3), "re.F(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -357,7 +357,7 @@ final class MainMenu extends FrontendMenu {
         try {
           this.field_u = param0;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "re.E(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "re.E(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -381,7 +381,7 @@ final class MainMenu extends FrontendMenu {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2), "re.J(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "re.J(" + param0 + ')');
         }
     }
 
@@ -407,7 +407,7 @@ final class MainMenu extends FrontendMenu {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -457,7 +457,7 @@ final class MainMenu extends FrontendMenu {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
         }
     }
 
@@ -471,7 +471,7 @@ final class MainMenu extends FrontendMenu {
           field_n = null;
           int var1_int = 10 / ((param0 + 7) / 62);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "re.O(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "re.O(" + param0 + ')');
         }
     }
 
@@ -500,7 +500,7 @@ final class MainMenu extends FrontendMenu {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2), "re.N(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "re.N(" + param0 + ')');
         }
     }
 
@@ -516,7 +516,7 @@ final class MainMenu extends FrontendMenu {
           if (MembershipBenefitsMenu.field_h >= 2 &&
             MusicPatchEnvelope.field_k[12]) {
             for (var2_int = 0; var2_int < 5; var2_int++) {
-              FrameTimer.field_b[var2_int] = jl.field_c[var2_int];
+              FrameTimer.field_b[var2_int] = ClientSessionPacketSupport.field_c[var2_int];
             }
             ll.field_a = "All levels considered reached - free player restrictions may apply";
           }
@@ -525,7 +525,7 @@ final class MainMenu extends FrontendMenu {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2), "re.D(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "re.D(" + param0 + ')');
         }
     }
 
@@ -534,9 +534,9 @@ final class MainMenu extends FrontendMenu {
         RuntimeException var2 = null;
         try {
           if (0 < this.field_f) {
-            ge.field_d.drawWithIntensity(0, 0, -((this.field_f << 7) / 20) + 256);
+            QueuedKeyboardEvents.field_d.drawWithIntensity(0, 0, -((this.field_f << 7) / 20) + 256);
           } else {
-            ge.field_d.drawOpaque(0, 0);
+            QueuedKeyboardEvents.field_d.drawOpaque(0, 0);
           }
           if (param0 < 11) {
             this.field_m = 118;
@@ -545,7 +545,7 @@ final class MainMenu extends FrontendMenu {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2), "re.G(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "re.G(" + param0 + ')');
         }
     }
 
@@ -662,7 +662,7 @@ final class MainMenu extends FrontendMenu {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1), "re.<init>()");
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "re.<init>()");
         }
     }
 
@@ -685,7 +685,7 @@ final class MainMenu extends FrontendMenu {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2), "re.I(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "re.I(" + param0 + ')');
         }
     }
 

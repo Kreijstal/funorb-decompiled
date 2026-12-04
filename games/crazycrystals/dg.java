@@ -488,7 +488,7 @@ final class dg {
     }
 
     final static void a(byte param0) {
-        lo.field_b = null;
+        ClientClockSupport.field_b = null;
         SurvivalBonus.field_l.clear(22800);
         FrameTimer.field_b[CrystalTile.field_o] = 0;
         so.field_h.clear(22800);

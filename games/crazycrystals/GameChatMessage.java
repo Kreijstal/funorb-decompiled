@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uf {
+final class GameChatMessage {
     int field_d;
     private boolean field_j;
     static boolean[] field_i;
@@ -15,7 +15,7 @@ final class uf {
     private long field_g;
     static KeyboardInputHandler field_c;
 
-    final int a(boolean param0) {
+    final int getChatDisplayPriority(boolean param0) {
         if (this.field_j) {
           return 2;
         }
@@ -53,11 +53,11 @@ final class uf {
         field_c = null;
         field_e = null;
         if (param0 != 0) {
-          uf.clearStaticReferences(-25);
+          GameChatMessage.clearStaticReferences(-25);
         }
     }
 
-    uf(boolean param0) {
+    GameChatMessage(boolean param0) {
         this.field_a = FullscreenFocusCanvas.field_b;
         this.field_l = AchievementSubmission.field_m;
         if (!param0) {

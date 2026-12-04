@@ -4,7 +4,7 @@
 final class ClientContextException extends RuntimeException {
     String field_a;
     Throwable field_c;
-    static tp[] field_d;
+    static HighScoreNameEntry[] field_d;
     static int[] field_b;
 
     final static int a(int param0) {
@@ -27,7 +27,7 @@ final class ClientContextException extends RuntimeException {
         this.field_c = param0;
     }
 
-    final static void b(int param0) {
+    final static void clearSharedMouseHandler(int param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
@@ -44,9 +44,9 @@ final class ClientContextException extends RuntimeException {
 
     static {
         int var0 = 0;
-        field_d = new tp[255];
+        field_d = new HighScoreNameEntry[255];
         for (var0 = 0; field_d.length > var0; var0++) {
-          field_d[var0] = new tp();
+          field_d[var0] = new HighScoreNameEntry();
         }
     }
 }

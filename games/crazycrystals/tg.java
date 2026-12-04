@@ -21,7 +21,7 @@ final class tg {
           SoftwareRasterizer.clearRaster();
           d.a((byte) -75, true);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "tg.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "tg.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -167,11 +167,11 @@ final class tg {
               stackIn_40_0 = null;
             }
             var21 = stackIn_40_0;
-            var22 = dn.field_a[var15Lifetime1];
+            var22 = ClientExceptionSupport.field_a[var15Lifetime1];
             var23 = DisplayNameSelectionPanel.field_E[var15Lifetime1];
-            var24 = dn.field_a[var16];
+            var24 = ClientExceptionSupport.field_a[var16];
             var25 = DisplayNameSelectionPanel.field_E[var16];
-            var26 = dn.field_a[var17];
+            var26 = ClientExceptionSupport.field_a[var17];
             var27 = DisplayNameSelectionPanel.field_E[var17];
             if (var18 == var19 &&
               var20 == var19) {
@@ -224,7 +224,7 @@ final class tg {
           } else {
             stackIn_56_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(',').append(param7).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -241,12 +241,12 @@ final class tg {
 
     final static void appendEncryptedLoginPayload(PacketBuffer param0, PacketBuffer param1, java.math.BigInteger param2, int param3, java.math.BigInteger param4) {
         try {
-          jl.a(0, param1, param0.payload, param2, param0.position, param4, 4);
+          ClientSessionPacketSupport.writeHybridEncryptedPayload(0, param1, param0.payload, param2, param0.position, param4, 4);
           if (param3 >= -102) {
             field_d = (char[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "tg.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "tg.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 

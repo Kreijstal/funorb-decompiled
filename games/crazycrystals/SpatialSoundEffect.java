@@ -153,7 +153,7 @@ final class SpatialSoundEffect {
         int var8 = 0;
         var8 = CrazyCrystals.field_B;
         try {
-          ge.field_d = ArchiveRequest.loadNamedRgbSprite("menuback", param0, 10, "");
+          QueuedKeyboardEvents.field_d = ArchiveRequest.loadNamedRgbSprite("menuback", param0, 10, "");
           CachedArchiveSource.field_m = ArchiveRequest.loadNamedRgbSprite("menulogo", param0, 10, "");
           me.field_b = CachedArchiveSource.field_m.field_n / 2 - CachedArchiveSource.field_m.field_v;
           kf.field_c = CachedArchiveSource.field_m.field_n / 2 - CachedArchiveSource.field_m.field_v;
@@ -213,7 +213,7 @@ final class SpatialSoundEffect {
           } else {
             stackIn_38_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param2).append(')').toString());
         }
         stackIn_29_0 = Spider.field_A;
         try {
@@ -240,7 +240,7 @@ final class SpatialSoundEffect {
           } else {
             stackIn_38_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -254,7 +254,7 @@ final class SpatialSoundEffect {
           on.buildStartupLogoGlowSprite(-85);
           sn.field_c = param1 - lc.field_a;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "am.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "am.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -326,7 +326,7 @@ final class SpatialSoundEffect {
         try {
           this.field_d = param0;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "am.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "am.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

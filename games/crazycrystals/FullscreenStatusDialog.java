@@ -14,16 +14,16 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           }
           int var6_int = 52 / ((param0 - 83) / 36);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "gn.BA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "gn.BA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
     final static void f(boolean param0) {
-        jl.field_a = null;
+        ClientSessionPacketSupport.field_a = null;
         OffsetEntityTile.field_r = null;
         SpiderTallyStep.field_h = param0 ? true : false;
         ne.field_a = null;
-        lo.field_c = null;
+        ClientClockSupport.field_c = null;
     }
 
     public static void clearStaticReferences(boolean param0) {
@@ -78,7 +78,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -112,7 +112,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (ModalDialog.field_A == param1) {
               this.field_f = this.field_f + 10;
               var3 = NameSuggestionsPanel.field_C;
-              if (jl.a(100)) {
+              if (ClientSessionPacketSupport.isGameServiceReady(100)) {
                 var3 = CipherPacketBuffer.field_n;
                 this.field_f = this.field_f + 20;
               }
@@ -148,7 +148,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) (stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) (stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 

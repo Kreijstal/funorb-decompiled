@@ -112,7 +112,7 @@ final class LevelSelectionMenu extends FrontendMenu {
           this.field_r = param1;
           this.rebuildLevelList(false);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "da.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "da.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -190,7 +190,7 @@ final class LevelSelectionMenu extends FrontendMenu {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -671,7 +671,7 @@ final class LevelSelectionMenu extends FrontendMenu {
                 return stackIn_62_0;
               }
             }
-            while (ge.b(-83)) {
+            while (QueuedKeyboardEvents.pollKeyboardEvent(-83)) {
               AwtRasterBuffer.field_f.handleArrowNavigation(0, (byte) 104);
               if (AwtRasterBuffer.field_f.isClickOrConfirmRequested(true)) {
                 if (AwtRasterBuffer.field_f.field_c == 0) {
@@ -695,7 +695,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2), "da.AA(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "da.AA(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -745,7 +745,7 @@ final class LevelSelectionMenu extends FrontendMenu {
             return;
           }
           if (!this.field_q) {
-            rk.a(0);
+            rk.openOfflineLoginAtStage(0);
             this.field_b.resetPointerSelection(-1, true, -1);
             this.field_q = true;
             return;
@@ -763,7 +763,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         if (!this.field_b.isPointerHeld(-1)) {
           this.field_j = this.field_j + 3 * CheckboxWidget.field_H;
           this.clampLevelScroll(17832);
-          while (ge.b(-35)) {
+          while (QueuedKeyboardEvents.pollKeyboardEvent(-35)) {
             if (WallTile.field_q == 80) {
               if (this.field_m > this.field_b.field_c &&
                 this.field_e >= 0) {
@@ -1052,7 +1052,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         try {
           MouseWheelInput.field_d.replaceContent((UiWidget) (GameConnectionStage.field_b), (byte) -50);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "da.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "da.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

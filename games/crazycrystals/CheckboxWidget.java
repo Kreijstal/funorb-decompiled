@@ -43,7 +43,7 @@ final class CheckboxWidget extends InteractiveWidget {
         try {
           BorderedTextFieldRenderer.field_q = VorbisSample.loadByName(param2, "initialset", "level-complete").decodeAllToPcm();
           MainMenu.field_h = VorbisSample.loadByName(param2, "initialset", "crystal1-appear").decodeAllToPcm();
-          jj.field_a = VorbisSample.loadByName(param2, "initialset", "crystal2-appear").decodeAllToPcm();
+          GameLoginHandshake.field_a = VorbisSample.loadByName(param2, "initialset", "crystal2-appear").decodeAllToPcm();
           TeleportTile.field_p = VorbisSample.loadByName(param2, "initialset", "bomb-appear").decodeAllToPcm();
           lp.field_b = VorbisSample.loadByName(param2, "initialset", "ball-appear").decodeAllToPcm();
           SpiderCountStep.field_m = VorbisSample.loadByName(param2, "initialset", "key-appear").decodeAllToPcm();
@@ -52,7 +52,7 @@ final class CheckboxWidget extends InteractiveWidget {
             d.field_b[var3_int] = VorbisSample.loadByName(param2, "initialset", "bonus" + var3_int + "-appear").decodeAllToPcm();
           }
           Bomb.field_x = VorbisSample.loadByName(param2, "initialset", "penalty-appear").decodeAllToPcm();
-          qp.field_i = VorbisSample.loadByName(param2, "initialset", "crystal1-disappear").decodeAllToPcm();
+          ServiceAcknowledgment.field_i = VorbisSample.loadByName(param2, "initialset", "crystal1-disappear").decodeAllToPcm();
           StandardContentDialog.field_cb = VorbisSample.loadByName(param2, "initialset", "crystal2-disappear").decodeAllToPcm();
           cf.field_d = VorbisSample.loadByName(param2, "initialset", "ball-disappear").decodeAllToPcm();
           HoleTile.field_l = VorbisSample.loadByName(param2, "initialset", "key-disappear").decodeAllToPcm();
@@ -63,9 +63,9 @@ final class CheckboxWidget extends InteractiveWidget {
           for (var3_intLifetime1 = 0; 7 > var3_intLifetime1; var3_intLifetime1++) {
             DraggableWidgetContainer.field_L[var3_intLifetime1] = VorbisSample.loadByName(param2, "initialset", "bonus" + var3_intLifetime1 + "-disappear").decodeAllToPcm();
           }
-          bp.field_a = VorbisSample.loadByName(param2, "initialset", "penalty-disappear").decodeAllToPcm();
+          TallyAnimationData.field_a = VorbisSample.loadByName(param2, "initialset", "penalty-disappear").decodeAllToPcm();
           je.field_f = SynthesizedSoundEffect.loadByName(param0, "initialset", "score-count").toPcmSample();
-          dn.field_e = VorbisSample.loadByName(param2, "initialset", "score-end").decodeAllToPcm();
+          ClientExceptionSupport.field_e = VorbisSample.loadByName(param2, "initialset", "score-end").decodeAllToPcm();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -83,7 +83,7 @@ final class CheckboxWidget extends InteractiveWidget {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -92,7 +92,7 @@ final class CheckboxWidget extends InteractiveWidget {
         try {
           this.field_A = param2 ? true : false;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "of.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "of.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -101,7 +101,7 @@ final class CheckboxWidget extends InteractiveWidget {
         try {
           this.field_i = ReflectionCheckRequest.field_j.field_i;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "of.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "of.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -110,7 +110,7 @@ final class CheckboxWidget extends InteractiveWidget {
         if (param0 != 0) {
           return true;
         }
-        stackIn_6_0 = (oi.field_c != null) && (ScoreTallyRevealPhase.field_k == LevelCompleteEntrancePhase.field_h);
+        stackIn_6_0 = (FieldValidationState.field_c != null) && (ScoreTallyRevealPhase.field_k == LevelCompleteEntrancePhase.field_h);
         return stackIn_6_0;
     }
 
@@ -128,7 +128,7 @@ final class CheckboxWidget extends InteractiveWidget {
         try {
           this.field_i = ReflectionCheckRequest.field_j.field_i;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "of.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "of.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

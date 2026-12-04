@@ -394,7 +394,7 @@ final class GuestAccountMenu extends FrontendMenu {
               return;
             }
             if (!this.field_k) {
-              rk.a(0);
+              rk.openOfflineLoginAtStage(0);
               this.field_b.resetPointerSelection(-1, true, -1);
               this.field_k = true;
               return;
@@ -416,7 +416,7 @@ final class GuestAccountMenu extends FrontendMenu {
             return;
           }
           do {
-            if (!ge.b(-26)) {
+            if (!QueuedKeyboardEvents.pollKeyboardEvent(-26)) {
               this.a((byte) 95);
               if (0 != WallTile.field_v) {
                 var2 = StyledWidgetRenderer.field_s;
@@ -534,7 +534,7 @@ final class GuestAccountMenu extends FrontendMenu {
           this.field_b.field_c = -1;
           this.b(false);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "vn.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "vn.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -569,7 +569,7 @@ final class GuestAccountMenu extends FrontendMenu {
             } else {
               stackIn_7_2 = "{...}";
             }
-            throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

@@ -22,7 +22,7 @@ final class BallRevealStep extends BallTallyStep {
             return stackIn_2_0;
           }
           this.field_h = this.field_h + 1;
-          if (q.field_a[LaserBeamTile.field_n[param1]].getResultFlag((byte) 105, param2)) {
+          if (PlayerResultState.field_a[LaserBeamTile.field_n[param1]].getResultFlag((byte) 105, param2)) {
             stackIn_6_0 = new StickyBall(IsaacRandom.field_g, 0, 0, 0, 0);
           } else {
             stackIn_6_0 = new BouncyBall(IsaacRandom.field_g, 0, 0);
@@ -38,7 +38,7 @@ final class BallRevealStep extends BallTallyStep {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -88,7 +88,7 @@ final class BallRevealStep extends BallTallyStep {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 

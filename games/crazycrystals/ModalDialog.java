@@ -17,7 +17,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         return (UiWidget) (this);
     }
 
-    final static void a(java.applet.Applet param0, long param1, String param2, int param3, String param4) {
+    final static void writeBrowserCookie(java.applet.Applet param0, long param1, String param2, int param3, String param4) {
         try {
           RuntimeException stackIn_9_0 = null;
           StringBuilder stackIn_9_1 = null;
@@ -49,7 +49,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
               if (0L > param1) {
                 var8Lifetime4 = var10 + "; Discard;";
               } else {
-                var8Lifetime4 = var10 + "; Expires=" + AdvanceLevelAfterTallyPhase.formatCookieExpiryDate(lo.correctedCurrentTimeMillis((byte) -25) + param1 * 1000L, (byte) 121) + "; Max-Age=" + param1;
+                var8Lifetime4 = var10 + "; Expires=" + AdvanceLevelAfterTallyPhase.formatCookieExpiryDate(ClientClockSupport.correctedCurrentTimeMillis((byte) -25) + param1 * 1000L, (byte) 121) + "; Max-Age=" + param1;
               }
               JavaScriptBridge.evaluate("document.cookie=\"" + var8Lifetime4 + "\"", param0, (byte) -79);
               return;
@@ -80,7 +80,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             } else {
               stackIn_16_2 = "{...}";
             }
-            throw dn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -97,7 +97,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           return;
         }
         String var2 = (String) null;
-        ModalDialog.a((java.applet.Applet) null, 11L, (String) null, 125, (String) null);
+        ModalDialog.writeBrowserCookie((java.applet.Applet) null, 11L, (String) null, 125, (String) null);
         field_z = null;
         field_A = null;
     }
@@ -128,7 +128,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             var3 = param0.substring(0, var2_int);
             if (param1 > -67) {
               var6 = (String) null;
-              ModalDialog.a((java.applet.Applet) null, -12L, (String) null, -98, (String) null);
+              ModalDialog.writeBrowserCookie((java.applet.Applet) null, -12L, (String) null, -98, (String) null);
             }
             var4 = param0.substring(var2_int + 1);
             var5 = MouseWheelInput.validateEmailLocalPart(var3, true);
@@ -151,7 +151,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -169,7 +169,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           this.field_E = param0;
           this.field_B = 0;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ab.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ab.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

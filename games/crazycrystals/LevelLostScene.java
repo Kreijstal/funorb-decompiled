@@ -60,7 +60,7 @@ final class LevelLostScene extends AnimatedResultScene {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -101,7 +101,7 @@ final class LevelLostScene extends AnimatedResultScene {
         String[] var4 = null;
         String[] var5 = null;
         dg.setTargetFrameRate(false, 60);
-        TextLayout.field_d.playSampleWithPan(hb.field_k, 100, 128 * StrongCacheEntry.field_r, 8192);
+        TextLayout.field_d.playSampleWithPan(RankingTableRequest.field_k, 100, 128 * StrongCacheEntry.field_r, 8192);
         if (SecondCrystalRevealStep.field_g == 1) {
           var3 = new String[]{"     @   @@@ @ @ @@@ @       ", "     @   @   @ @ @   @       ", "     @   @   @ @ @   @       ", "     @   @@  @ @ @@  @       ", "     @   @    @  @   @       ", "     @   @    @  @   @       ", "     @@@ @@@  @  @@@ @@@     ", "                             ", "@ @ @@ @@@ @  @@@ @@@ @@ @  @", "@ @ @  @ @ @  @ @ @ @ @  @@ @", "@ @ @  @ @ @  @ @ @ @ @  @@ @", "@ @ @@ @@  @  @ @ @@  @@ @ @@", " @  @  @ @ @  @ @ @ @ @  @ @@", " @  @  @ @ @  @ @ @ @ @  @  @", " @  @@ @ @ @@ @@@ @ @ @@ @  @"};
           this.field_g = 35;
@@ -112,7 +112,7 @@ final class LevelLostScene extends AnimatedResultScene {
           this.field_j = 3;
           this.field_n = (int)Math.ceil(this.field_l * (double)this.field_h * 0.5 - (double)(-7 + this.field_h) * this.field_l + 240.0);
           FloatingScoreLabel.field_a = ProfileDataRequest.buildAsciiTileBoard(this.field_g, -27919, this.field_k, var3, this.field_j, this.field_h);
-          jj.field_b = (int)Math.floor(-240.0 + (-((double)this.field_k * this.field_l) + this.field_l * (double)this.field_h * 0.5));
+          GameLoginHandshake.field_b = (int)Math.floor(-240.0 + (-((double)this.field_k * this.field_l) + this.field_l * (double)this.field_h * 0.5));
           this.field_c = (ResultScenePhase) ((Object) new LevelLostEntrancePhase(this));
           return;
         }
@@ -127,7 +127,7 @@ final class LevelLostScene extends AnimatedResultScene {
             this.field_k = 15;
             this.field_n = (int)Math.ceil(this.field_l * (double)this.field_h * 0.5 - (double)(-7 + this.field_h) * this.field_l + 240.0);
             FloatingScoreLabel.field_a = ProfileDataRequest.buildAsciiTileBoard(this.field_g, -27919, this.field_k, var4, this.field_j, this.field_h);
-            jj.field_b = (int)Math.floor(-240.0 + (-((double)this.field_k * this.field_l) + this.field_l * (double)this.field_h * 0.5));
+            GameLoginHandshake.field_b = (int)Math.floor(-240.0 + (-((double)this.field_k * this.field_l) + this.field_l * (double)this.field_h * 0.5));
             this.field_c = (ResultScenePhase) ((Object) new LevelLostEntrancePhase(this));
             return;
           }
@@ -140,7 +140,7 @@ final class LevelLostScene extends AnimatedResultScene {
           this.field_o = 30;
           this.field_n = (int)Math.ceil(this.field_l * (double)this.field_h * 0.5 - (double)(-7 + this.field_h) * this.field_l + 240.0);
           FloatingScoreLabel.field_a = ProfileDataRequest.buildAsciiTileBoard(this.field_g, -27919, this.field_k, var5, this.field_j, this.field_h);
-          jj.field_b = (int)Math.floor(-240.0 + (-((double)this.field_k * this.field_l) + this.field_l * (double)this.field_h * 0.5));
+          GameLoginHandshake.field_b = (int)Math.floor(-240.0 + (-((double)this.field_k * this.field_l) + this.field_l * (double)this.field_h * 0.5));
           this.field_c = (ResultScenePhase) ((Object) new LevelLostEntrancePhase(this));
           return;
         }
@@ -153,7 +153,7 @@ final class LevelLostScene extends AnimatedResultScene {
         String[] var6 = new String[]{"@  @ @@@ @ @ @@@  @  @ @", "@@ @  @  @ @ @   @ @ @ @", "@ @@  @  @ @ @@  @@@ @ @", "@  @  @   @  @   @ @ @ @", "@  @ @@@  @  @@@ @ @ @@@", "                        ", "  @@@ @@@ @@@@ @@  @ @  ", "  @ @ @   @  @ @ @ @ @  ", "  @@@ @@  @@@  @ @ @ @  ", "  @   @   @  @ @ @ @ @  ", "  @   @@@ @  @ @@  @@@  "};
         this.field_n = (int)Math.ceil(this.field_l * (double)this.field_h * 0.5 - (double)(-7 + this.field_h) * this.field_l + 240.0);
         FloatingScoreLabel.field_a = ProfileDataRequest.buildAsciiTileBoard(this.field_g, -27919, this.field_k, var6, this.field_j, this.field_h);
-        jj.field_b = (int)Math.floor(-240.0 + (-((double)this.field_k * this.field_l) + this.field_l * (double)this.field_h * 0.5));
+        GameLoginHandshake.field_b = (int)Math.floor(-240.0 + (-((double)this.field_k * this.field_l) + this.field_l * (double)this.field_h * 0.5));
         this.field_c = (ResultScenePhase) ((Object) new LevelLostEntrancePhase(this));
     }
 

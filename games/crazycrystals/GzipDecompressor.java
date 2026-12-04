@@ -5,7 +5,7 @@ import java.util.*;
 
 final class GzipDecompressor {
     private java.util.zip.Inflater field_c;
-    static oi field_b;
+    static FieldValidationState field_b;
     static int field_a;
     static String field_d;
 
@@ -31,7 +31,7 @@ final class GzipDecompressor {
           try {
             this.field_c.reset();
           } catch (RuntimeException runtimeException) {
-            throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ih.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ih.B(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -85,7 +85,7 @@ final class GzipDecompressor {
           if (param0 == -20) {
             return;
           }
-          field_b = (oi) null;
+          field_b = (FieldValidationState) null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -97,12 +97,12 @@ final class GzipDecompressor {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
         }
     }
 
     static {
-        field_b = new oi();
+        field_b = new FieldValidationState();
         field_d = "Orb points: ";
         field_a = 50;
     }

@@ -39,7 +39,7 @@ final class SpiderRevealStep extends SpiderTallyStep {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -87,7 +87,7 @@ final class SpiderRevealStep extends SpiderTallyStep {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -148,7 +148,7 @@ final class SpiderRevealStep extends SpiderTallyStep {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 
@@ -177,7 +177,7 @@ final class SpiderRevealStep extends SpiderTallyStep {
           if (!SecondaryNodeDeque.field_e.ensureIndexLoaded((byte) 102)) {
             return ModelMesh.field_h;
           }
-          return ge.field_a;
+          return QueuedKeyboardEvents.field_a;
         }
         if (!MembershipBenefitsMenu.field_k.ensureIndexLoaded((byte) 102)) {
           return MainMenu.field_n;
@@ -197,7 +197,7 @@ final class SpiderRevealStep extends SpiderTallyStep {
         if (!FullscreenFocusCanvas.field_a.tryLoadAllGroups(false)) {
           return ResultScenePhase.field_a + " - " + FullscreenFocusCanvas.field_a.getArchiveLoadPercent(3492) + "%";
         }
-        return wp.field_a;
+        return ClientErrorReporter.field_a;
     }
 
     static {

@@ -61,12 +61,12 @@ final class ScoreTransferStep extends ResultScenePhase {
           var8 = (131072 + (HighscoreCategoryMenu.field_l[var5_int] * 16384 + 18)) / 37;
           if (var6 >= var7Lifetime2) {
             if (-var6 <= var7Lifetime2) {
-              dupTemp$0 = q.field_a[LaserBeamTile.field_n[var5_int]];
+              dupTemp$0 = PlayerResultState.field_a[LaserBeamTile.field_n[var5_int]];
               dupTemp$0.field_i = dupTemp$0.field_i + var7Lifetime2;
               var7Lifetime2 = 0;
             } else {
               var4++;
-              dupTemp$1 = q.field_a[LaserBeamTile.field_n[var5_int]];
+              dupTemp$1 = PlayerResultState.field_a[LaserBeamTile.field_n[var5_int]];
               dupTemp$1.field_i = dupTemp$1.field_i - var6;
               var3 = var3 + var8;
               var7Lifetime2 = var7Lifetime2 + var6;
@@ -77,7 +77,7 @@ final class ScoreTransferStep extends ResultScenePhase {
             }
           } else {
             var3 = var3 + var8;
-            dupTemp$2 = q.field_a[LaserBeamTile.field_n[var5_int]];
+            dupTemp$2 = PlayerResultState.field_a[LaserBeamTile.field_n[var5_int]];
             dupTemp$2.field_i = dupTemp$2.field_i + var6;
             var7Lifetime2 = var7Lifetime2 - var6;
             var4++;
@@ -106,10 +106,10 @@ final class ScoreTransferStep extends ResultScenePhase {
           return (ResultScenePhase) (this);
         }
         TextLayout.field_d.removeChildStream(this.field_g);
-        TextLayout.field_d.playSampleWithPan(dn.field_e, 100, 128 * KeyTile.field_m, 8192);
+        TextLayout.field_d.playSampleWithPan(ClientExceptionSupport.field_e, 100, 128 * KeyTile.field_m, 8192);
         var5 = new WallTile(-1, 1);
         for (var6Lifetime2 = 0; var6Lifetime2 < KeyTallyStep.field_g.length; var6Lifetime2++) {
-          var7Lifetime1 = q.field_a[LaserBeamTile.field_n[var6Lifetime2]].field_i;
+          var7Lifetime1 = PlayerResultState.field_a[LaserBeamTile.field_n[var6Lifetime2]].field_i;
           var8Lifetime1 = 0;
           while (var7Lifetime1 > 0) {
             var7Lifetime1 = var7Lifetime1 / 10;
@@ -133,7 +133,7 @@ final class ScoreTransferStep extends ResultScenePhase {
         int var3Lifetime1;
         if (PlayerExplosionAnimation.field_o <= FrameTimer.field_b[CrystalTile.field_o] &&
           !(CrystalTile.field_o < 1)) {
-          var3 = q.field_a[LaserBeamTile.field_n[param1]].field_i;
+          var3 = PlayerResultState.field_a[LaserBeamTile.field_n[param1]].field_i;
           if (1000 <= var3) {
             rc.recordAchievementUnlock(1, BallClearingBonus.field_j, LoginMethodToken.field_g, 247, ScrollArrowButton.field_j, 8, ArchiveNetworkClient.field_l);
           }
@@ -178,7 +178,7 @@ final class ScoreTransferStep extends ResultScenePhase {
           ScoreTransferStep.drawMenuButtonFrame(44, true, -68, -50, 65, false);
         }
         while (KeyTallyStep.field_g.length > var2) {
-          dupTemp$0 = q.field_a[LaserBeamTile.field_n[var2]];
+          dupTemp$0 = PlayerResultState.field_a[LaserBeamTile.field_n[var2]];
           dupTemp$0.field_i = dupTemp$0.field_i + KeyTallyStep.field_g[var2];
           this.checkPlayerScoreAchievements((byte) -94, var2);
           var2++;

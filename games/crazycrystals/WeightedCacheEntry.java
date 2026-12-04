@@ -26,7 +26,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
           var1.unlink(false);
           return;
         }
-        jj.a(4);
+        GameLoginHandshake.closeGameSocket(4);
     }
 
     abstract Object getCachedValue(int param0);

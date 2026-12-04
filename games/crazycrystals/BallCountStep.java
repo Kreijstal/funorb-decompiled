@@ -38,7 +38,7 @@ final class BallCountStep extends BallTallyStep {
             return stackIn_2_0;
           }
           this.field_h = this.field_h + 1;
-          stackIn_6_0 = (!q.field_a[LaserBeamTile.field_n[param1]].getResultFlag((byte) 107, param2)) ? 25 : 50;
+          stackIn_6_0 = (!PlayerResultState.field_a[LaserBeamTile.field_n[param1]].getResultFlag((byte) 107, param2)) ? 25 : 50;
           RegistrationAgreementPane.a(stackIn_6_0, (byte) 107, param1, param4);
           stackIn_7_0 = IsaacRandom.field_g;
           return stackIn_7_0;
@@ -52,7 +52,7 @@ final class BallCountStep extends BallTallyStep {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -77,13 +77,13 @@ final class BallCountStep extends BallTallyStep {
                 BallCountStep.releaseDeclaredStaticReferences(-48);
               }
               if (null == ModalDialogHost.field_z[0]) {
-                ModalDialogHost.field_z[0] = WeightedLruCache.readCampaignLevels(0, (InputStream) ((Object) new ByteArrayInputStream(BombClearingBonus.field_k.getFileByName(7693, "tutorial.ccl", ""))), qp.field_g);
+                ModalDialogHost.field_z[0] = WeightedLruCache.readCampaignLevels(0, (InputStream) ((Object) new ByteArrayInputStream(BombClearingBonus.field_k.getFileByName(7693, "tutorial.ccl", ""))), ServiceAcknowledgment.field_g);
                 SecondaryIntrusiveHashTable.resetFrameTimingHistory(125);
               }
               if (DelayedIncomingPacket.field_l > 0) {
                 if (null == ModalDialogHost.field_z[2]) {
                   if (KeyTallyStep.field_f == null) {
-                    KeyTallyStep.field_f = w.queueCampaignKeyRequest(param0 + 9762, 0, 2, 5);
+                    KeyTallyStep.field_f = ServicePayloadRequest.queueCampaignKeyRequest(param0 + 9762, 0, 2, 5);
                   }
                   var7 = KeyTallyStep.field_f.field_j;
                   var6 = var7;
@@ -147,7 +147,7 @@ final class BallCountStep extends BallTallyStep {
                 return;
               }
               if (null == NetworkGameClient.field_p) {
-                NetworkGameClient.field_p = BufferedRandomAccessFile.a((byte) 121, 4);
+                NetworkGameClient.field_p = BufferedRandomAccessFile.queueProfileDataRequest((byte) 121, 4);
               }
               if (NetworkGameClient.field_p.field_k) {
                 StyledWidgetRenderer.field_s = NetworkGameClient.field_p.field_f;
@@ -162,7 +162,7 @@ final class BallCountStep extends BallTallyStep {
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
             var1_ref2 = (RuntimeException) (Object) decompiledCaughtException;
-            throw dn.wrapClientException((Throwable) ((Object) var1_ref2), "uk.J(" + param0 + ')');
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1_ref2), "uk.J(" + param0 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -190,7 +190,7 @@ final class BallCountStep extends BallTallyStep {
           field_j = false;
         }
         while (param2 > param3) {
-          KeyTallyStep.field_g[param1] = KeyTallyStep.field_g[param1] + (q.field_a[LaserBeamTile.field_n[param1]].getResultFlag((byte) 92, param3) ? 50 : 25);
+          KeyTallyStep.field_g[param1] = KeyTallyStep.field_g[param1] + (PlayerResultState.field_a[LaserBeamTile.field_n[param1]].getResultFlag((byte) 92, param3) ? 50 : 25);
           param3++;
         }
     }
@@ -241,7 +241,7 @@ final class BallCountStep extends BallTallyStep {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 

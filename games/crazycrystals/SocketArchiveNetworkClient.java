@@ -29,7 +29,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
           decompiledCaughtException = decompiledCaughtParameter1;
           var2_ref = (RuntimeException) (Object) decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2_ref), "ap.J(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2_ref), "ap.J(" + param0 + ')');
         }
     }
 
@@ -119,7 +119,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
             }
             this.field_c = 0;
-            this.field_e = lo.correctedCurrentTimeMillis((byte) -33);
+            this.field_e = ClientClockSupport.correctedCurrentTimeMillis((byte) -33);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter3) {
             decompiledCaughtException = decompiledCaughtParameter3;
@@ -131,7 +131,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             } else {
               stackIn_44_2 = "{...}";
             }
-            throw dn.wrapClientException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(',').append(param2).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(',').append(param2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -184,7 +184,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           } catch (java.lang.RuntimeException decompiledCaughtParameter2) {
             decompiledCaughtException = decompiledCaughtParameter2;
             var3 = (RuntimeException) (Object) decompiledCaughtException;
-            throw dn.wrapClientException((Throwable) ((Object) var3), "ap.K(" + param0 + ',' + param1 + ')');
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var3), "ap.K(" + param0 + ',' + param1 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -228,7 +228,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           } catch (java.lang.RuntimeException decompiledCaughtParameter2) {
             decompiledCaughtException = decompiledCaughtParameter2;
             var2 = (RuntimeException) (Object) decompiledCaughtException;
-            throw dn.wrapClientException((Throwable) ((Object) var2), "ap.L(" + param0 + ')');
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "ap.L(" + param0 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -237,7 +237,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void readContactListUpdate(boolean param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int stackIn_14_0 = 0;
@@ -263,7 +263,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         var8 = CrazyCrystals.field_B;
         try {
           if (param0) {
-            SocketArchiveNetworkClient.a(true);
+            SocketArchiveNetworkClient.readContactListUpdate(true);
           }
           var1 = ConfirmedEmailAvailabilityValidator.field_n;
           var2 = var1.readUnsignedByte(255);
@@ -297,7 +297,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               fieldTemp$0 = LevelLostEntrancePhase.field_h;
               LevelLostEntrancePhase.field_h = LevelLostEntrancePhase.field_h + 1;
               var5.field_db = fieldTemp$0;
-              g.field_b.addLast(0, var5);
+              ThreadSleepSupport.field_b.addLast(0, var5);
             }
             var5.field_fb = var4_ref_String;
             return;
@@ -316,8 +316,8 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               return;
             }
             if (4 != var2) {
-              wp.a((Throwable) null, "F1: " + IntrusiveNodeHashTable.a(-1815), 21862);
-              jj.a(4);
+              ClientErrorReporter.reportClientError((Throwable) null, "F1: " + IntrusiveNodeHashTable.a(-1815), 21862);
+              GameLoginHandshake.closeGameSocket(4);
               return;
             }
             TextMenuButton.field_h = 1;
@@ -337,9 +337,9 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           }
           var4_ref_StringLifetime1 = var1.readString(119);
           var5_ref = var1.readString(123);
-          var6_ref = rg.a(var4_ref_StringLifetime1, (byte) -3);
+          var6_ref = rg.findFriendByName(var4_ref_StringLifetime1, (byte) -3);
           if (null == var6_ref) {
-            var6_ref = rg.a(var5_ref, (byte) -1);
+            var6_ref = rg.findFriendByName(var5_ref, (byte) -1);
             if (var6_ref != null) {
               me.field_f.put(var6_ref, (long)FadeOutTallyBoardPhase.normalizeDisplayName(60136, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), (byte) 92);
             }
@@ -365,7 +365,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               stackIn_67_0 = var6_ref;
               decompiledFrameRemainder0 = (var8 == 0);
               if ((decompiledFrameRemainder0) &&
-                (ll.a(stackIn_67_0, 0, var7_ref))) {
+                (ll.sortsAfterContact(stackIn_67_0, 0, var7_ref))) {
                 var7_ref = (ContactListEntry) (df.field_b.nextForward(false));
                 continue;
               }
@@ -387,7 +387,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1_ref), "ap.M(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1_ref), "ap.M(" + param0 + ')');
         }
     }
 
@@ -426,7 +426,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           var16 = CrazyCrystals.field_B;
           try {
             if (this.field_q != null) {
-              var2_long = lo.correctedCurrentTimeMillis((byte) 95);
+              var2_long = ClientClockSupport.correctedCurrentTimeMillis((byte) 95);
               var4 = (int)(-this.field_e + var2_long);
               if (var4 > 200) {
                 var4 = 200;
@@ -699,7 +699,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           } catch (java.lang.RuntimeException decompiledCaughtParameter3) {
             decompiledCaughtException = decompiledCaughtParameter3;
             var2_ref2 = (RuntimeException) (Object) decompiledCaughtException;
-            throw dn.wrapClientException((Throwable) ((Object) var2_ref2), "ap.E(" + param0 + ')');
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2_ref2), "ap.E(" + param0 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -721,7 +721,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2), "ap.G(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "ap.G(" + param0 + ')');
         }
     }
 

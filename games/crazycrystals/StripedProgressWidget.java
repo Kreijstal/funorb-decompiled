@@ -75,11 +75,11 @@ final class StripedProgressWidget extends UiWidget {
           if (param0 != 1) {
             return -110;
           }
-          if (oi.field_d.field_j >= 4) {
-            if (oi.field_d.field_p == -1) {
+          if (FieldValidationState.field_d.field_j >= 4) {
+            if (FieldValidationState.field_d.field_p == -1) {
               return 3;
             }
-            if (oi.field_d.field_p == -2) {
+            if (FieldValidationState.field_d.field_p == -2) {
               return 4;
             }
             return 1;
@@ -106,7 +106,7 @@ final class StripedProgressWidget extends UiWidget {
               var2.writeInt(WhirlpoolHasher.field_e, -16384);
               so.field_c.queueWrite(0, 114, var2.payload, 13);
               MenuSelectionInput.field_e = MenuSelectionInput.field_e + 1;
-              TextFieldValidator.field_f = lo.correctedCurrentTimeMillis((byte) 114) + 30000L;
+              TextFieldValidator.field_f = ClientClockSupport.correctedCurrentTimeMillis((byte) 114) + 30000L;
             }
             if (MenuSelectionInput.field_e == 3) {
               if (so.field_c.availableBytes(0) > 0) {
@@ -117,7 +117,7 @@ final class StripedProgressWidget extends UiWidget {
                 }
                 MenuSelectionInput.field_e = MenuSelectionInput.field_e + 1;
               } else {
-                if (lo.correctedCurrentTimeMillis((byte) -49) > TextFieldValidator.field_f) {
+                if (ClientClockSupport.correctedCurrentTimeMillis((byte) -49) > TextFieldValidator.field_f) {
                   stackIn_26_0 = TextFieldValidator.a(-2, (byte) -103);
                   return stackIn_26_0;
                 }
@@ -126,7 +126,7 @@ final class StripedProgressWidget extends UiWidget {
             if (MenuSelectionInput.field_e != 4) {
               return -1;
             }
-            oi.field_d.attachSocket(MidiNoteMask.field_h, so.field_c, false);
+            FieldValidationState.field_d.attachSocket(MidiNoteMask.field_h, so.field_c, false);
             MenuSelectionInput.field_e = 0;
             so.field_c = null;
             AgeValidator.field_k = null;
@@ -154,7 +154,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           int var5_int = -58 / ((param1 + 50) / 59);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "co.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "co.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -209,7 +209,7 @@ final class StripedProgressWidget extends UiWidget {
         var8 = CrazyCrystals.field_B;
         try {
           var5_int = this.field_g + param3;
-          qp.a(this.field_z.field_l + param3, this.field_f + param2, var5_int - this.field_z.field_l, (byte) 73, param2);
+          ServiceAcknowledgment.a(this.field_z.field_l + param3, this.field_f + param2, var5_int - this.field_z.field_l, (byte) 73, param2);
           if (param0 <= 0) {
             this.setBounds(-15, -31, 68, -69, (byte) -1);
           }
@@ -247,7 +247,7 @@ final class StripedProgressWidget extends UiWidget {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -262,7 +262,7 @@ final class StripedProgressWidget extends UiWidget {
           return;
         }
         if (this.field_A < 65536) {
-          qp.a((this.field_A * this.field_g >> 16) + var5, this.field_f + var6, var5 + this.field_g, (byte) 73, var6);
+          ServiceAcknowledgment.a((this.field_A * this.field_g >> 16) + var5, this.field_f + var6, var5 + this.field_g, (byte) 73, var6);
           this.drawStripeTexture((byte) 119, this.field_y[1], var6, var5);
           QuickChatPhraseRepository.popRasterState(1);
         }
@@ -301,7 +301,7 @@ final class StripedProgressWidget extends UiWidget {
         if (PlayerExplosionAnimation.field_o != 0) {
           if (PlayerExplosionAnimation.field_o == 1) {
             WhirlpoolHasher.a(LaserBeamTile.field_o, var4, 1, (byte) -53, 1);
-            WhirlpoolHasher.a(dn.field_b, var4, 9, (byte) 89, 9);
+            WhirlpoolHasher.a(ClientExceptionSupport.field_b, var4, 9, (byte) 89, 9);
             aj.a(32293, CipherPacketBuffer.field_k[1], var4, 12, 9, ProxySocketConnector.field_f);
             WhirlpoolHasher.a(BallClearingBonus.field_g, var4, 14, (byte) 116, 14);
           } else {
@@ -312,7 +312,7 @@ final class StripedProgressWidget extends UiWidget {
                 WhirlpoolHasher.a(EmailValidationError.field_b, var4, 13, (byte) 101, 13);
                 WhirlpoolHasher.a(MeshMaterial.field_a, var4, 19, (byte) -57, 19);
               } else {
-                WhirlpoolHasher.a(g.field_a, var4, 3, (byte) 119, 3);
+                WhirlpoolHasher.a(ThreadSleepSupport.field_a, var4, 3, (byte) 119, 3);
                 WhirlpoolHasher.a(hc.field_c, var4, 3, (byte) -71, 6);
                 aj.a(32293, CipherPacketBuffer.field_k[0], var4, 9, 9, DraggableWidgetContainer.field_M);
                 aj.a(32293, CipherPacketBuffer.field_k[1], var4, 13, 12, SpatialSoundEffect.field_f);

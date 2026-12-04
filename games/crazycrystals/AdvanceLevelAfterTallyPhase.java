@@ -106,7 +106,7 @@ final class AdvanceLevelAfterTallyPhase extends ResultScenePhase {
           } else {
             stackIn_37_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_36_0), ((StringBuilder) (Object) stackIn_36_1).append(stackIn_37_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_36_0), ((StringBuilder) (Object) stackIn_36_1).append(stackIn_37_2).append(')').toString());
         }
     }
 
@@ -142,7 +142,7 @@ final class AdvanceLevelAfterTallyPhase extends ResultScenePhase {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
         }
     }
 
@@ -156,11 +156,11 @@ final class AdvanceLevelAfterTallyPhase extends ResultScenePhase {
         DualLinkNode.a(0, param0, 0, FloatingScoreLabel.field_a);
         TileInspectionEntry.field_k = 0;
         if (this.field_g >= 60) {
-          jj.field_b = jj.field_b - (~jj.field_b >> 3);
-          if (jj.field_b >= FloatingScoreLabel.field_l) {
+          GameLoginHandshake.field_b = GameLoginHandshake.field_b - (~GameLoginHandshake.field_b >> 3);
+          if (GameLoginHandshake.field_b >= FloatingScoreLabel.field_l) {
             FloatingScoreLabel.field_a = (PuzzleTile[][]) null;
             bd.advanceToNextLevel((byte) 35, true);
-            kj.a((byte) 91);
+            kj.clearScoreTallyTemporaryData((byte) 91);
             return null;
           }
         }
@@ -171,7 +171,7 @@ final class AdvanceLevelAfterTallyPhase extends ResultScenePhase {
     final ResultScenePhase fastForwardPhase(byte param0) {
         FloatingScoreLabel.field_a = (PuzzleTile[][]) null;
         bd.advanceToNextLevel((byte) 35, false);
-        kj.a((byte) 36);
+        kj.clearScoreTallyTemporaryData((byte) 36);
         if (param0 == -90) {
           return null;
         }

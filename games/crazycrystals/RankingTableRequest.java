@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hb extends IntrusiveNode {
+final class RankingTableRequest extends IntrusiveNode {
     static String field_i;
     static PcmStreamMixer field_l;
     static AudioOutput field_h;
@@ -108,7 +108,7 @@ final class hb extends IntrusiveNode {
           } else {
             stackIn_46_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_45_0), ((StringBuilder) (Object) stackIn_45_1).append(stackIn_46_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_45_0), ((StringBuilder) (Object) stackIn_45_1).append(stackIn_46_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -122,7 +122,7 @@ final class hb extends IntrusiveNode {
         }
     }
 
-    private hb() throws Throwable {
+    private RankingTableRequest() throws Throwable {
         throw new Error();
     }
 

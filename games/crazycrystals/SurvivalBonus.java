@@ -7,7 +7,7 @@ final class SurvivalBonus extends ScoreModifier {
     static int[] field_i;
     static boolean field_g;
     static SpatialSoundEffect field_k;
-    static oi field_h;
+    static FieldValidationState field_h;
     static BitmapFont field_m;
     static RgbSprite[] field_j;
 
@@ -38,7 +38,7 @@ final class SurvivalBonus extends ScoreModifier {
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4 = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              wp.a((Throwable) null, "MGR1: " + param1, 21862);
+              ClientErrorReporter.reportClientError((Throwable) null, "MGR1: " + param1, 21862);
               return;
             }
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -57,7 +57,7 @@ final class SurvivalBonus extends ScoreModifier {
             } else {
               stackIn_14_2 = "{...}";
             }
-            throw dn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param3).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -88,7 +88,7 @@ final class SurvivalBonus extends ScoreModifier {
         if (this.field_c <= 1) {
           return 0;
         }
-        if (!q.field_a[param0].field_h) {
+        if (!PlayerResultState.field_a[param0].field_h) {
           return 1;
         }
         return 0;
@@ -98,6 +98,6 @@ final class SurvivalBonus extends ScoreModifier {
         field_i = new int[4];
         field_n = "Spider";
         field_l = new IntrusiveDeque();
-        field_h = new oi();
+        field_h = new FieldValidationState();
     }
 }

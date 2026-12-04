@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oi {
+final class FieldValidationState {
     static String field_b;
     static IntrusiveDeque field_a;
     static BufferedSocket field_c;

@@ -128,7 +128,7 @@ final class ResumeLoginMenu extends FrontendMenu {
           return;
         }
         if (!this.field_h) {
-          rk.a(0);
+          rk.openOfflineLoginAtStage(0);
           this.field_b.resetPointerSelection(-1, true, -1);
           this.field_h = true;
         } else {
@@ -174,7 +174,7 @@ final class ResumeLoginMenu extends FrontendMenu {
           this.field_d[0] = (MenuControl) ((Object) new TextMenuButton(320, 190, AccountServiceResult.field_a, 2));
           this.field_d[1] = (MenuControl) ((Object) new TextMenuButton(320, 295, StyledWidgetRenderer.field_y, 2));
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "nc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "nc.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

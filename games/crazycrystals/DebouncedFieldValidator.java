@@ -12,7 +12,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput((byte) -41)) {
           return null;
         }
-        if (lo.correctedCurrentTimeMillis((byte) -72) < (350L + this.field_b)) {
+        if (ClientClockSupport.correctedCurrentTimeMillis((byte) -72) < (350L + this.field_b)) {
           return null;
         }
         if (param0 == -16774) {
@@ -22,21 +22,21 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         return this.evaluateValidationMessage(false);
     }
 
-    public final oi getValidationStatus(byte param0) {
+    public final FieldValidationState getValidationStatus(byte param0) {
         if (param0 != 45) {
-          return (oi) null;
+          return (FieldValidationState) null;
         }
         if (this.hasMissingInput((byte) -41)) {
           return RasterStateSnapshot.field_p;
         }
-        if ((this.field_b + 350L) <= lo.correctedCurrentTimeMillis((byte) 84)) {
+        if ((this.field_b + 350L) <= ClientClockSupport.correctedCurrentTimeMillis((byte) 84)) {
           return this.evaluateValidationStatus(51);
         }
         return AnimatedScoreTallyPhase.field_h;
     }
 
     public final void recordInputChange(byte param0) {
-        this.field_b = lo.correctedCurrentTimeMillis((byte) 76);
+        this.field_b = ClientClockSupport.correctedCurrentTimeMillis((byte) 76);
         if (param0 != 78) {
           field_e = (String) null;
         }
@@ -53,7 +53,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         field_a = null;
     }
 
-    abstract oi evaluateValidationStatus(int param0);
+    abstract FieldValidationState evaluateValidationStatus(int param0);
 
     abstract String evaluateValidationMessage(boolean param0);
 

@@ -55,7 +55,7 @@ final class WallTile extends bo implements Cloneable {
             var9 = param4;
             var10 = param0;
             for (var11 = param6; var11 < param2; var11++) {
-              var12 = wp.field_d[var11];
+              var12 = ClientErrorReporter.field_d[var11];
               if (!param3) {
                 stackIn_23_0 = PlayerSparkBurstAnimation.field_g[var12];
               } else {
@@ -67,10 +67,10 @@ final class WallTile extends bo implements Cloneable {
                   var10 = var13;
                 }
               } else {
-                wp.field_d[var11] = wp.field_d[var8];
+                ClientErrorReporter.field_d[var11] = ClientErrorReporter.field_d[var8];
                 incrementValue$0 = var8;
                 var8++;
-                wp.field_d[incrementValue$0] = var12;
+                ClientErrorReporter.field_d[incrementValue$0] = var12;
                 if (var9 > var13) {
                   var9 = var13;
                 }
@@ -82,11 +82,11 @@ final class WallTile extends bo implements Cloneable {
           }
           for (var7_intLifetime1 = -1 + param2; param6 < var7_intLifetime1; var7_intLifetime1--) {
             for (var8Lifetime1 = param6; var7_intLifetime1 > var8Lifetime1; var8Lifetime1++) {
-              var9Lifetime1 = wp.field_d[var8Lifetime1];
-              var10Lifetime1 = wp.field_d[var8Lifetime1 + 1];
+              var9Lifetime1 = ClientErrorReporter.field_d[var8Lifetime1];
+              var10Lifetime1 = ClientErrorReporter.field_d[var8Lifetime1 + 1];
               if (LevelSelectionMenu.rankingEntryPrecedes(var9Lifetime1, (byte) 52, param3, var10Lifetime1)) {
-                wp.field_d[var8Lifetime1] = var10Lifetime1;
-                wp.field_d[var8Lifetime1 + 1] = var9Lifetime1;
+                ClientErrorReporter.field_d[var8Lifetime1] = var10Lifetime1;
+                ClientErrorReporter.field_d[var8Lifetime1 + 1] = var9Lifetime1;
               }
             }
           }
@@ -94,7 +94,7 @@ final class WallTile extends bo implements Cloneable {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var7), "pj.K(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var7), "pj.K(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
@@ -143,7 +143,7 @@ final class WallTile extends bo implements Cloneable {
           this.field_s = param1;
           this.field_u = param0;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "pj.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "pj.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

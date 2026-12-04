@@ -99,16 +99,16 @@ final class ArchiveLoadingProgress {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
     final static LoginMethodToken[] getLoginMethodTokens(byte param0) {
         if (param0 > 51) {
-          return new LoginMethodToken[]{gg.field_d, wp.field_c, je.field_b};
+          return new LoginMethodToken[]{gg.field_d, ClientErrorReporter.field_c, je.field_b};
         }
         ArchiveLoadingProgress.clearArchiveProgressSharedReferences((byte) -80);
-        return new LoginMethodToken[]{gg.field_d, wp.field_c, je.field_b};
+        return new LoginMethodToken[]{gg.field_d, ClientErrorReporter.field_c, je.field_b};
     }
 
     private final void updateDisplayedLoadProgress(ArchiveLoadTask param0, int param1, int param2) {
@@ -137,7 +137,7 @@ final class ArchiveLoadingProgress {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -180,7 +180,7 @@ final class ArchiveLoadingProgress {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 }

@@ -21,7 +21,7 @@ final class KeyRevealStep extends KeyTallyStep {
           if (param0) {
             this.playQueuedTallySounds((byte) 104);
           }
-          stackIn_3_0 = new KeyTile(3 & q.field_a[LaserBeamTile.field_n[param1]].field_c[param2], IsaacRandom.field_g);
+          stackIn_3_0 = new KeyTile(3 & PlayerResultState.field_a[LaserBeamTile.field_n[param1]].field_c[param2], IsaacRandom.field_g);
           return (PuzzleTile) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -33,7 +33,7 @@ final class KeyRevealStep extends KeyTallyStep {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

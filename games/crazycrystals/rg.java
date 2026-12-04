@@ -6,7 +6,7 @@ final class rg {
     static String field_c;
     static int[] field_a;
 
-    final static ContactListEntry a(String param0, byte param1) {
+    final static ContactListEntry findFriendByName(String param0, byte param1) {
         String var2 = null;
         ContactListEntry var3 = null;
         int var4 = 0;
@@ -60,7 +60,7 @@ final class rg {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -73,7 +73,7 @@ final class rg {
         }
     }
 
-    final static void a(String param0, int param1, int param2) {
+    final static void handleGameLoginResult(String param0, int param1, int param2) {
         int var3_int = 0;
         InheritableUiStyle.field_t = false;
         if (param2 != -257) {
@@ -116,7 +116,7 @@ final class rg {
             }
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "rg.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "rg.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

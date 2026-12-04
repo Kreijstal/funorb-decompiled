@@ -34,7 +34,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
           this.field_h = param1;
           this.d(136);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "m.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "m.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -75,7 +75,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
             return;
           }
           if (!this.field_o) {
-            rk.a(0);
+            rk.openOfflineLoginAtStage(0);
             this.field_b.resetPointerSelection(-1, true, -1);
             this.field_o = true;
             return;
@@ -94,7 +94,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         }
         this.field_g.decreaseBackgroundFade(-1);
         do {
-          if (!ge.b(-59)) {
+          if (!QueuedKeyboardEvents.pollKeyboardEvent(-59)) {
             this.a((byte) 118);
             return;
           }
@@ -216,7 +216,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= -72) {
-            stackIn_6_0 = (null != rg.a(param1, (byte) 120));
+            stackIn_6_0 = (null != rg.findFriendByName(param1, (byte) 120));
             return stackIn_6_0;
           }
           return true;
@@ -230,7 +230,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -292,7 +292,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
           FriendlyFirePenalty.field_l.drawCentred(this.field_j, 320, 106, 16777215, -1);
         }
         var4 = CrazyCrystals.field_C;
-        var5 = DisplayNameSelectionPanel.a(DisplayMode.field_c, param0 ^ 119, this.field_k, lo.field_b);
+        var5 = DisplayNameSelectionPanel.a(DisplayMode.field_c, param0 ^ 119, this.field_k, ClientClockSupport.field_b);
         FriendlyFirePenalty.field_l.drawString(GuestPlayConfirmationForm.field_G, 100, 136, 16760896, -1);
         FriendlyFirePenalty.field_l.drawRightAligned(GuestAccountMenu.field_m, 340, 136, 16760896, -1);
         FriendlyFirePenalty.field_l.drawRightAligned(tg.field_a, 440, 136, 16760896, -1);
@@ -338,8 +338,8 @@ final class HighscoreCategoryMenu extends FrontendMenu {
               var4 = FrameTimer.field_a;
             }
             if (var5 < 0 &&
-              null != lo.field_b &&
-              lo.field_b.field_k == this.field_k.field_g) {
+              null != ClientClockSupport.field_b &&
+              ClientClockSupport.field_b.field_k == this.field_k.field_g) {
               FriendlyFirePenalty.field_l.drawString(je.field_g, 100, 366, 16777215, -1);
               FriendlyFirePenalty.field_l.drawRightAligned(Integer.toString(MusicPatch.field_q + 1), 340, 366, 16777215, -1);
               stackIn_46_0 = FriendlyFirePenalty.field_l;
@@ -352,7 +352,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
               FriendlyFirePenalty.field_l.drawRightAligned(Integer.toString(FloorTile.field_m), 560, 366, 16777215, -1);
             }
           } else {
-            var4 = wp.field_a;
+            var4 = ClientErrorReporter.field_a;
           }
         }
         if (null != var4) {

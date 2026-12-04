@@ -16,7 +16,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             ArchiveRequest.field_m = true;
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "a.mouseEntered(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "a.mouseEntered(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -32,7 +32,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             PasswordFieldRenderer.field_s = 0;
             FloatingScoreLabel.field_g = param0.getX();
             ValidationStatusIcon.field_I = param0.getY();
-            lo.correctedCurrentTimeMillis((byte) -57);
+            ClientClockSupport.correctedCurrentTimeMillis((byte) -57);
             if (javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               AlphaWidgetContainer.field_y = 2;
               MenuOverlay.field_b = 2;
@@ -63,7 +63,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -91,7 +91,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -104,7 +104,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             ArchiveRequest.field_m = true;
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "a.mouseMoved(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "a.mouseMoved(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -117,7 +117,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             ArchiveRequest.field_m = true;
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "a.mouseDragged(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "a.mouseDragged(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -155,7 +155,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -218,7 +218,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param16).append(',').append(param17).append(',').append(param18).append(',').append(param19).append(',').append(param20).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param16).append(',').append(param17).append(',').append(param18).append(',').append(param19).append(',').append(param20).append(')').toString());
         }
     }
 
@@ -256,7 +256,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -310,7 +310,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
         }
     }
 
@@ -470,10 +470,10 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             if (var4 == -1) {
               throw new IllegalStateException();
             }
-            jl.field_a = new String[var4];
-            ArrayBlockSupport.copyObjectRange(NetworkGameClient.field_y, 0, jl.field_a, 0, var4);
-            lo.field_c = new String[-1 + var3_int - var4];
-            ArrayBlockSupport.copyObjectRange(NetworkGameClient.field_y, 1 + var4, lo.field_c, 0, -1 + (-var4 + var3_int));
+            ClientSessionPacketSupport.field_a = new String[var4];
+            ArrayBlockSupport.copyObjectRange(NetworkGameClient.field_y, 0, ClientSessionPacketSupport.field_a, 0, var4);
+            ClientClockSupport.field_c = new String[-1 + var3_int - var4];
+            ArrayBlockSupport.copyObjectRange(NetworkGameClient.field_y, 1 + var4, ClientClockSupport.field_c, 0, -1 + (-var4 + var3_int));
             var3_int = IntHashTable.wrapTextToBalancedLines(SurvivalBonus.field_m, AgeValidator.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, ModelMesh.field_t, 3), -27815, LoginPanel.field_L, NetworkGameClient.field_y);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
@@ -490,14 +490,14 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             ArrayBlockSupport.copyObjectRange(NetworkGameClient.field_y, 0, OffsetEntityTile.field_r, 0, var4);
             ne.field_a = new String[-var4 + (var3_int - 1)];
             ArrayBlockSupport.copyObjectRange(NetworkGameClient.field_y, 1 + var4, ne.field_a, 0, -1 + (-var4 + var3_int));
-            if (jl.field_a.length < OffsetEntityTile.field_r.length) {
+            if (ClientSessionPacketSupport.field_a.length < OffsetEntityTile.field_r.length) {
               stackIn_59_0 = OffsetEntityTile.field_r.length;
             } else {
-              stackIn_59_0 = jl.field_a.length;
+              stackIn_59_0 = ClientSessionPacketSupport.field_a.length;
             }
             var5 = stackIn_59_0;
-            if (lo.field_c.length >= ne.field_a.length) {
-              stackIn_62_0 = lo.field_c.length;
+            if (ClientClockSupport.field_c.length >= ne.field_a.length) {
+              stackIn_62_0 = ClientClockSupport.field_c.length;
             } else {
               stackIn_62_0 = ne.field_a.length;
             }
@@ -543,7 +543,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               }
               stackIn_74_0[stackIn_74_1] = stackIn_77_2;
             }
-            RasterClipSnapshot.field_d = lo.correctedCurrentTimeMillis((byte) -60);
+            RasterClipSnapshot.field_d = ClientClockSupport.correctedCurrentTimeMillis((byte) -60);
           }
           DefaultTextWidgetRenderer.field_l.field_b = sn.field_a.length;
           var3_intLifetime1 = 0;
@@ -556,7 +556,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             }
           }
           if (SpatialSoundEffect.field_g == 2) {
-            var10 = jl.field_a;
+            var10 = ClientSessionPacketSupport.field_a;
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var5Lifetime2 < var10.length; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
@@ -565,7 +565,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
                 var3_intLifetime1 = var7Lifetime1;
               }
             }
-            var4_ref_String__Lifetime1 = lo.field_c;
+            var4_ref_String__Lifetime1 = ClientClockSupport.field_c;
             for (var5Lifetime2Lifetime1 = 0; var5Lifetime2Lifetime1 < var4_ref_String__Lifetime1.length; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
               var7Lifetime1Lifetime1 = ArchiveLoadingProgress.measureSelectedFontTextWidthWithIntGuard(-113, false, var12);
@@ -619,7 +619,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var3), "a.C(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var3), "a.C(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -629,7 +629,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             param0.consume();
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "a.mouseClicked(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "a.mouseClicked(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

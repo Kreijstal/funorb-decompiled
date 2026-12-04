@@ -28,7 +28,7 @@ final class mm {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -45,7 +45,7 @@ final class mm {
         int var2Lifetime1;
         for (var2 = 0; var2 < LoginCredentials.field_a; var2++) {
           var3 = PlayerExplosionAnimation.field_l[var2] * je.field_c[var2];
-          var10 = ui.field_c[var2];
+          var10 = DecodedSpritePixels.field_c[var2];
           var11 = new int[var3];
           var9 = var11;
           var5 = var9;

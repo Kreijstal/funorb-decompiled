@@ -43,7 +43,7 @@ final class FirstTryBonus extends ScoreModifier {
             }
             var15 = (ProfileDataRequest) (WidgetStateStyle.field_c.beginForward(32073));
             if (var15 == null) {
-              jj.a(4);
+              GameLoginHandshake.closeGameSocket(4);
               return;
             }
             var15.field_k = true;
@@ -55,7 +55,7 @@ final class FirstTryBonus extends ScoreModifier {
           if (var2 == 1) {
             var11 = (AchievementSubmission) (FullscreenStatusDialog.field_Q.beginForward(param0 ^ 18166));
             if (var11 == null) {
-              jj.a(4);
+              GameLoginHandshake.closeGameSocket(4);
               return;
             }
             var11.unlink(false);
@@ -63,7 +63,7 @@ final class FirstTryBonus extends ScoreModifier {
             if (var2 == 2) {
               var13 = (ProfileDataRequest) (WidgetStateStyle.field_c.beginForward(param0 ^ 18166));
               if (var13 == null) {
-                jj.a(param0 - 15291);
+                GameLoginHandshake.closeGameSocket(param0 - 15291);
                 return;
               }
               var13.field_g = ArchiveRequest.a((byte) -117);
@@ -71,15 +71,15 @@ final class FirstTryBonus extends ScoreModifier {
               var13.field_f = var13.field_g[0];
               var13.unlink(false);
             } else {
-              wp.a((Throwable) null, "A1: " + IntrusiveNodeHashTable.a(-1815), 21862);
-              jj.a(4);
+              ClientErrorReporter.reportClientError((Throwable) null, "A1: " + IntrusiveNodeHashTable.a(-1815), 21862);
+              GameLoginHandshake.closeGameSocket(4);
             }
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1), "le.B(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "le.B(" + param0 + ')');
         }
     }
 

@@ -3,13 +3,13 @@
  */
 import java.io.*;
 
-final class wp {
+final class ClientErrorReporter {
     static String field_a;
     static LoginMethodToken field_c;
     static SpatialSoundEffect field_b;
     static int[] field_d;
 
-    final static void a(Throwable param0, String param1, int param2) {
+    final static void reportClientError(Throwable param0, String param1, int param2) {
         try {
           PlatformTaskDispatcher stackIn_11_0;
           int stackIn_11_1;
@@ -116,7 +116,7 @@ final class wp {
           var1_int = SpiderWebTile.field_n;
           var2 = 0;
           if (2 == SpatialSoundEffect.field_g) {
-            var3_long = -RasterClipSnapshot.field_d + lo.correctedCurrentTimeMillis((byte) 122);
+            var3_long = -RasterClipSnapshot.field_d + ClientClockSupport.correctedCurrentTimeMillis((byte) 122);
             var2 = (int)((-var3_long + 10999L) / 1000L);
             if (0 > var2) {
               var2 = 0;
@@ -139,22 +139,22 @@ final class wp {
             var6 = je.field_i[var3];
             if (SpatialSoundEffect.field_g == 2 &&
               var2 == 1) {
-              if (OffsetEntityTile.field_r.length <= jl.field_a.length) {
-                stackIn_18_0 = jl.field_a.length;
+              if (OffsetEntityTile.field_r.length <= ClientSessionPacketSupport.field_a.length) {
+                stackIn_18_0 = ClientSessionPacketSupport.field_a.length;
               } else {
                 stackIn_18_0 = OffsetEntityTile.field_r.length;
               }
               var7 = stackIn_18_0;
-              if (lo.field_c.length >= ne.field_a.length) {
-                stackIn_21_0 = lo.field_c.length;
+              if (ClientClockSupport.field_c.length >= ne.field_a.length) {
+                stackIn_21_0 = ClientClockSupport.field_c.length;
               } else {
                 stackIn_21_0 = ne.field_a.length;
               }
               var8 = stackIn_21_0;
               if (var3 >= 6 &&
                 var3 < 6 + var7) {
-                if (jl.field_a.length + (var3 - 6 - var7) >= 0) {
-                  stackIn_26_0 = jl.field_a[var3 - 6 + jl.field_a.length - var7];
+                if (ClientSessionPacketSupport.field_a.length + (var3 - 6 - var7) >= 0) {
+                  stackIn_26_0 = ClientSessionPacketSupport.field_a[var3 - 6 + ClientSessionPacketSupport.field_a.length - var7];
                 } else {
                   stackIn_26_0 = "";
                 }
@@ -162,10 +162,10 @@ final class wp {
               }
               if (var3 >= 7 + var7 &&
                 var8 + (var7 + 7) > var3) {
-                if (lo.field_c.length <= -var7 + (-7 + var3)) {
+                if (ClientClockSupport.field_c.length <= -var7 + (-7 + var3)) {
                   stackIn_33_0 = "";
                 } else {
-                  stackIn_33_0 = lo.field_c[-var7 - 7 + var3];
+                  stackIn_33_0 = ClientClockSupport.field_c[-var7 - 7 + var3];
                 }
                 var6 = stackIn_33_0;
               }
@@ -202,7 +202,7 @@ final class wp {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1), "wp.A(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "wp.A(" + param0 + ')');
         }
     }
 
@@ -242,7 +242,7 @@ final class wp {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 

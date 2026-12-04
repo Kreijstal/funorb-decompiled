@@ -41,7 +41,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -53,7 +53,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             field_P = (AccountRequestState) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "io.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "io.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -78,12 +78,12 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_L = param0;
           this.setBounds(param5, param2, param3, param4, (byte) -52);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "io.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "io.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
     final void drawWidget(int param0, byte param1, int param2, int param3) {
-        oi var6;
+        FieldValidationState var6;
         int var9;
         int var10;
         int var13;
@@ -160,10 +160,10 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var11Lifetime2Lifetime1;
         int var12Lifetime1Lifetime1;
         int var12Lifetime2Lifetime1;
-        oi var6Lifetime1;
-        oi var6Lifetime2;
-        oi var6Lifetime3;
-        oi var6Lifetime1Lifetime1;
+        FieldValidationState var6Lifetime1;
+        FieldValidationState var6Lifetime2;
+        FieldValidationState var6Lifetime3;
+        FieldValidationState var6Lifetime1Lifetime1;
         var18 = null;
         var22 = null;
         var27 = null;
@@ -553,7 +553,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -563,7 +563,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           this.field_E = this.field_E + 1;
           super.updatePointer(param0, 72, param2, param3);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "io.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "io.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 

@@ -11,22 +11,22 @@ abstract class ResultScene {
           boolean decompiledRegionSelector0 = false;
           Throwable decompiledCaughtException = null;
           try {
-            if (vj.field_b == null) {
-              vj.field_b = gf.field_b.requestDirectSocket(FadeOutTallyBoardPhase.field_j, false, df.field_a);
+            if (PlayerAnimationSprites.field_b == null) {
+              PlayerAnimationSprites.field_b = gf.field_b.requestDirectSocket(FadeOutTallyBoardPhase.field_j, false, df.field_a);
             }
-            if (vj.field_b.status == 0) {
+            if (PlayerAnimationSprites.field_b.status == 0) {
               return false;
             }
             if (param0 != -19) {
               field_a = (PlatformTaskDispatcher) null;
             }
-            long dupTemp$1 = lo.correctedCurrentTimeMillis((byte) -29);
+            long dupTemp$1 = ClientClockSupport.correctedCurrentTimeMillis((byte) -29);
             QuickChatPhrase.field_p = dupTemp$1;
             MidiPcmStream.field_y = dupTemp$1;
-            if (vj.field_b.status == 1) {
+            if (PlayerAnimationSprites.field_b.status == 1) {
               try {
-                oi.field_c = new BufferedSocket((java.net.Socket) (vj.field_b.result), gf.field_b);
-                tp.field_f.position = 0;
+                FieldValidationState.field_c = new BufferedSocket((java.net.Socket) (PlayerAnimationSprites.field_b.result), gf.field_b);
+                HighScoreNameEntry.field_f.position = 0;
                 CipherPacketBuffer var2 = ConfirmedEmailAvailabilityValidator.field_n;
                 var2.position = 0;
                 int stackIn_14_0 = (!param1) ? -1 : -2;
@@ -34,27 +34,27 @@ abstract class ResultScene {
                 PositionedTileEntity.field_n = stackIn_14_0;
                 Bzip2State.field_u = stackIn_14_0;
                 ScoreTallyRevealPhase.field_k = cf.field_a;
-                EmailFormatValidator.a(SpriteGeometry.field_r, GuestAccountMenu.field_f, 12, (PacketBuffer) ((Object) tp.field_f), ProgressDialog.field_T);
+                EmailFormatValidator.a(SpriteGeometry.field_r, GuestAccountMenu.field_f, 12, (PacketBuffer) ((Object) HighScoreNameEntry.field_f), ProgressDialog.field_T);
                 HighScoreTableRequest.flushGameConnectionOutput(-1, (byte) -48);
                 decompiledRegionSelector0 = false;
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 IOException iOException = (IOException) (Object) decompiledCaughtException;
-                ScoreTallyRevealPhase.field_k = tp.field_c;
+                ScoreTallyRevealPhase.field_k = HighScoreNameEntry.field_c;
                 decompiledRegionSelector0 = !(CrazyCrystals.field_B == 0);
               }
               if (decompiledRegionSelector0) {
-                ScoreTallyRevealPhase.field_k = tp.field_c;
+                ScoreTallyRevealPhase.field_k = HighScoreNameEntry.field_c;
               }
             } else {
-              ScoreTallyRevealPhase.field_k = tp.field_c;
+              ScoreTallyRevealPhase.field_k = HighScoreNameEntry.field_c;
             }
-            vj.field_b = null;
+            PlayerAnimationSprites.field_b = null;
             return true;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
             RuntimeException var2_ref = (RuntimeException) (Object) decompiledCaughtException;
-            throw dn.wrapClientException((Throwable) ((Object) var2_ref), "te.D(" + param0 + ',' + param1 + ')');
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2_ref), "te.D(" + param0 + ',' + param1 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -71,7 +71,7 @@ abstract class ResultScene {
         try {
           SecondCrystalTallyStep.setBoardMusicTrack(0, (String) null, (byte) 120);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "te.<init>()");
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "te.<init>()");
         }
     }
 
@@ -81,7 +81,7 @@ abstract class ResultScene {
             field_a = (PlatformTaskDispatcher) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "te.B(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "te.B(" + param0 + ')');
         }
     }
 
@@ -140,7 +140,7 @@ abstract class ResultScene {
           } else {
             stackIn_38_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_29_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(')').toString());
         }
     }
 
@@ -149,7 +149,7 @@ abstract class ResultScene {
           int var1_int = 127 % ((param0 - 26) / 59);
           field_a = null;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "te.A(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "te.A(" + param0 + ')');
         }
     }
 

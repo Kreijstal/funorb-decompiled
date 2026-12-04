@@ -11,7 +11,7 @@ abstract class BombTallyStep extends TileScoreTallyStep {
         if (RegistrationAgreementPane.field_E == null) {
           MarkedValueWidget.a(-32056, param0);
         } else {
-          q.a(false);
+          PlayerResultState.a(false);
         }
         if (param1 != 0) {
           RgbSprite[] var3 = (RgbSprite[]) null;
@@ -63,7 +63,7 @@ abstract class BombTallyStep extends TileScoreTallyStep {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -71,7 +71,7 @@ abstract class BombTallyStep extends TileScoreTallyStep {
         if (param0 != 1843275042) {
           field_g = (String[]) null;
         }
-        return q.field_a[LaserBeamTile.field_n[param1]].field_g;
+        return PlayerResultState.field_a[LaserBeamTile.field_n[param1]].field_g;
     }
 
     int getTallyStepDelay(byte param0, boolean param1) {
@@ -240,7 +240,7 @@ abstract class BombTallyStep extends TileScoreTallyStep {
           } else {
             stackIn_79_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_78_0), ((StringBuilder) (Object) stackIn_78_1).append(stackIn_79_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_78_0), ((StringBuilder) (Object) stackIn_78_1).append(stackIn_79_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 

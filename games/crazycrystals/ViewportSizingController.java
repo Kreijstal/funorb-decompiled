@@ -86,7 +86,7 @@ final class ViewportSizingController {
             }
           }
           if (this.field_h > 0) {
-            ui.field_a = (this.field_h - SocketArchiveNetworkClient.field_r) / 2;
+            DecodedSpritePixels.field_a = (this.field_h - SocketArchiveNetworkClient.field_r) / 2;
           }
           return;
         }
@@ -144,7 +144,7 @@ final class ViewportSizingController {
           }
         }
         if (this.field_h > 0) {
-          ui.field_a = (this.field_h - SocketArchiveNetworkClient.field_r) / 2;
+          DecodedSpritePixels.field_a = (this.field_h - SocketArchiveNetworkClient.field_r) / 2;
         }
         return;
     }
@@ -211,10 +211,10 @@ final class ViewportSizingController {
           }
         }
         if (SocketArchiveNetworkClient.field_r < this.field_h) {
-          ui.field_a = (-SocketArchiveNetworkClient.field_r + this.field_h) / 2;
+          DecodedSpritePixels.field_a = (-SocketArchiveNetworkClient.field_r + this.field_h) / 2;
         } else {
           if (0 < this.field_h) {
-            ui.field_a = 0;
+            DecodedSpritePixels.field_a = 0;
           }
         }
         if (this.field_r == SocketArchiveNetworkClient.field_r &&

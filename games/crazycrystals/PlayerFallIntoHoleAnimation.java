@@ -25,9 +25,9 @@ final class PlayerFallIntoHoleAnimation extends PlayerTileAnimation {
           if (this.field_i < 48) {
             if (24 == param1 &&
               24 == param2) {
-              vj.field_a[4 + (1 ^ this.field_j)][this.field_i % 12].drawGrayModulatedScaled(param5, -param2 + param6, 2 * param1, 3 * param2, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
+              PlayerAnimationSprites.field_a[4 + (1 ^ this.field_j)][this.field_i % 12].drawGrayModulatedScaled(param5, -param2 + param6, 2 * param1, 3 * param2, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
             } else {
-              vj.field_a[4 + (this.field_j ^ 1)][this.field_i % 12].drawGrayModulated(param5, param6 - param2, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
+              PlayerAnimationSprites.field_a[4 + (this.field_j ^ 1)][this.field_i % 12].drawGrayModulated(param5, param6 - param2, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
             }
           } else {
             var8 = (72 - this.field_i) * param1 / 24;
@@ -54,7 +54,7 @@ final class PlayerFallIntoHoleAnimation extends PlayerTileAnimation {
             if (var14 == null) {
               return;
             }
-            vj.field_a[(1 ^ this.field_j) + 4][this.field_i % 12].drawGrayModulatedScaled(var9, var11, var8 * 2, 3 * var10, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
+            PlayerAnimationSprites.field_a[(1 ^ this.field_j) + 4][this.field_i % 12].drawGrayModulatedScaled(var9, var11, var8 * 2, 3 * var10, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
             var14.restoreClip((byte) -99);
             if (param4) {
               for (var15 = param2 + param6; var15 < param6 + 2 * param2; var15++) {
@@ -65,9 +65,9 @@ final class PlayerFallIntoHoleAnimation extends PlayerTileAnimation {
         } else {
           if (param1 == 24 &&
             param2 == 24) {
-            vj.field_a[4 + this.field_j][0].drawGrayModulated(param5, param6 - param2, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
+            PlayerAnimationSprites.field_a[4 + this.field_j][0].drawGrayModulated(param5, param6 - param2, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
           } else {
-            vj.field_a[4 + this.field_j][0].drawGrayModulatedScaled(param5, -param2 + param6, 2 * param1, param2 * 3, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
+            PlayerAnimationSprites.field_a[4 + this.field_j][0].drawGrayModulatedScaled(param5, -param2 + param6, 2 * param1, param2 * 3, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
           }
         }
         if (param3 > -59) {
@@ -111,7 +111,7 @@ final class PlayerFallIntoHoleAnimation extends PlayerTileAnimation {
           this.field_j = param0.field_w & 3;
           this.field_h = (HoleTile) (var3);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "nl.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "nl.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -125,7 +125,7 @@ final class PlayerFallIntoHoleAnimation extends PlayerTileAnimation {
           var2 = VorbisSample.loadByName(param0, "jagex logo2.packvorbis", "");
           var2.decodeAllToPcm();
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "nl.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "nl.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

@@ -8,7 +8,7 @@ final class FirstCrystalCountStep extends FirstCrystalTallyStep {
 
     final ScoreTallyStep nextTallyStep(byte param0) {
         if (param0 > -127) {
-          FirstCrystalCountStep.b(68, -24);
+          FirstCrystalCountStep.writeProfileDataRequest(68, -24);
           return (ScoreTallyStep) ((Object) new BombCountStep());
         }
         return (ScoreTallyStep) ((Object) new BombCountStep());
@@ -61,12 +61,12 @@ final class FirstCrystalCountStep extends FirstCrystalTallyStep {
     final void applyRemainingTallyPoints(boolean param0, int param1, int param2, int param3) {
         KeyTallyStep.field_g[param1] = KeyTallyStep.field_g[param1] + 10 * param2;
         if (!param0) {
-          FirstCrystalCountStep.b(43, -88);
+          FirstCrystalCountStep.writeProfileDataRequest(43, -88);
         }
     }
 
-    final static void b(int param0, int param1) {
-        CipherPacketBuffer var2 = tp.field_f;
+    final static void writeProfileDataRequest(int param0, int param1) {
+        CipherPacketBuffer var2 = HighScoreNameEntry.field_f;
         var2.writeCipheredByte(param0 ^ 10, param1);
         var2.writeByte(true, 1);
         var2.writeByte(true, param0);
@@ -89,7 +89,7 @@ final class FirstCrystalCountStep extends FirstCrystalTallyStep {
             return stackIn_2_0;
           }
           var7 = (int)(100.0 * Math.pow(2.0, (double)var6_int / 12.0));
-          TextLayout.field_d.playSampleWithPan(qp.field_i, var7, 48 * KeyTile.field_m, param3);
+          TextLayout.field_d.playSampleWithPan(ServiceAcknowledgment.field_i, var7, 48 * KeyTile.field_m, param3);
           RegistrationAgreementPane.a(10, (byte) 107, param1, param4);
           stackIn_4_0 = IsaacRandom.field_g;
           return stackIn_4_0;
@@ -103,7 +103,7 @@ final class FirstCrystalCountStep extends FirstCrystalTallyStep {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 

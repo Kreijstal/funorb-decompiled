@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vj {
+final class PlayerAnimationSprites {
     static RgbSprite[][] field_a;
     static PlatformTask field_b;
     static String field_c;
@@ -12,7 +12,7 @@ final class vj {
         field_c = null;
         field_a = (RgbSprite[][]) null;
         if (param0 != 26988) {
-          vj.clearStaticReferences(-88);
+          PlayerAnimationSprites.clearStaticReferences(-88);
         }
     }
 

@@ -84,7 +84,7 @@ final class QuickChatPhrase extends DualLinkNode {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -118,7 +118,7 @@ final class QuickChatPhrase extends DualLinkNode {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -179,7 +179,7 @@ final class QuickChatPhrase extends DualLinkNode {
               this.field_n = new int[var4_int][];
               for (var5 = 0; var4_int > var5; var5++) {
                 var6 = param1.readUnsignedShort((byte) -7);
-                var7 = cf.a(var6, 123);
+                var7 = cf.findQuickChatParameterType(var6, 123);
                 if (var7 != null) {
                   this.field_m[var5] = var6;
                   array$0 = new int[var7.field_a];
@@ -206,7 +206,7 @@ final class QuickChatPhrase extends DualLinkNode {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param2).append(')').toString());
         }
     }
 

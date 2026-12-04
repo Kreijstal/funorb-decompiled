@@ -14,7 +14,7 @@ abstract class AnimatedResultScene extends ResultScene {
           this.updateResultScene((byte) 13);
         }
         SoftwareRasterizer.fillRectangleAlpha(0, 0, 480, 480, 0, CampaignLevel.field_g);
-        DraggableWidgetContainer.drawBoardTiles(false, FloatingScoreLabel.field_a, 480, 480, (double)(-jj.field_b) + (double)FloatingScoreLabel.field_a.length * param0, 0, param0, 0, (byte) -32, param0 * (double)FloatingScoreLabel.field_a[0].length);
+        DraggableWidgetContainer.drawBoardTiles(false, FloatingScoreLabel.field_a, 480, 480, (double)(-GameLoginHandshake.field_b) + (double)FloatingScoreLabel.field_a.length * param0, 0, param0, 0, (byte) -32, param0 * (double)FloatingScoreLabel.field_a[0].length);
     }
 
     public static void clearDeclaredStaticReferences(int param0) {
@@ -77,12 +77,12 @@ abstract class AnimatedResultScene extends ResultScene {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
     AnimatedResultScene() {
-        jj.field_b = 0;
+        GameLoginHandshake.field_b = 0;
         CampaignLevel.field_g = 0;
     }
 

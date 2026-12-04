@@ -22,7 +22,7 @@ class bd extends DualLinkNode {
                 ValidationStatusIcon.field_F = WeightedLruCache.field_a;
                 AdvanceLevelAfterTallyPhase.field_e = LevelProgressUpdate.field_h;
                 NameSuggestionsPanel.field_F = je.field_j;
-                ll.a(-105, true, param1);
+                ll.resetAndStartCurrentLevel(-105, true, param1);
                 FrontendMenu.field_c = true;
                 return;
               }
@@ -42,7 +42,7 @@ class bd extends DualLinkNode {
           ValidationStatusIcon.field_F = WeightedLruCache.field_a;
           AdvanceLevelAfterTallyPhase.field_e = LevelProgressUpdate.field_h;
           NameSuggestionsPanel.field_F = je.field_j;
-          ll.a(-105, true, param1);
+          ll.resetAndStartCurrentLevel(-105, true, param1);
           FrontendMenu.field_c = true;
           return;
         }
@@ -75,7 +75,7 @@ class bd extends DualLinkNode {
           ValidationStatusWidget.field_I[17] = SpiderCountStep.field_j;
           cc.a(8438015, FadeOutTallyBoardPhase.field_g, (byte) -121, 2121856, ValidationStatusWidget.field_I, 192);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "bd.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "bd.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 

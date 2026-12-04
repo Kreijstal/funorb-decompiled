@@ -52,13 +52,13 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               !(param0 <= PlayerSparkBurstAnimation.field_g.length)) {
               PlayerSparkBurstAnimation.field_g = new int[2 * param0];
             }
-            if (wp.field_d == null ||
-              !(wp.field_d.length >= param1 + param0)) {
-              wp.field_d = new int[(param0 + param1) * 2];
+            if (ClientErrorReporter.field_d == null ||
+              !(ClientErrorReporter.field_d.length >= param1 + param0)) {
+              ClientErrorReporter.field_d = new int[(param0 + param1) * 2];
             }
-            if (qj.field_c == null ||
-              !(param0 <= qj.field_c.length)) {
-              qj.field_c = new boolean[param0 * 2];
+            if (StickyBallSpriteState.field_c == null ||
+              !(param0 <= StickyBallSpriteState.field_c.length)) {
+              StickyBallSpriteState.field_c = new boolean[param0 * 2];
             }
           } else {
             if (StickyBall.field_u.length >= param0) {
@@ -66,13 +66,13 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 !(param0 <= PlayerSparkBurstAnimation.field_g.length)) {
                 PlayerSparkBurstAnimation.field_g = new int[2 * param0];
               }
-              if (wp.field_d == null ||
-                !(wp.field_d.length >= param1 + param0)) {
-                wp.field_d = new int[(param0 + param1) * 2];
+              if (ClientErrorReporter.field_d == null ||
+                !(ClientErrorReporter.field_d.length >= param1 + param0)) {
+                ClientErrorReporter.field_d = new int[(param0 + param1) * 2];
               }
-              if (qj.field_c == null ||
-                !(param0 <= qj.field_c.length)) {
-                qj.field_c = new boolean[param0 * 2];
+              if (StickyBallSpriteState.field_c == null ||
+                !(param0 <= StickyBallSpriteState.field_c.length)) {
+                StickyBallSpriteState.field_c = new boolean[param0 * 2];
               }
             } else {
               StickyBall.field_u = new int[2 * param0];
@@ -80,13 +80,13 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 !(param0 <= PlayerSparkBurstAnimation.field_g.length)) {
                 PlayerSparkBurstAnimation.field_g = new int[2 * param0];
               }
-              if (wp.field_d == null ||
-                !(wp.field_d.length >= param1 + param0)) {
-                wp.field_d = new int[(param0 + param1) * 2];
+              if (ClientErrorReporter.field_d == null ||
+                !(ClientErrorReporter.field_d.length >= param1 + param0)) {
+                ClientErrorReporter.field_d = new int[(param0 + param1) * 2];
               }
-              if (qj.field_c == null ||
-                !(param0 <= qj.field_c.length)) {
-                qj.field_c = new boolean[param0 * 2];
+              if (StickyBallSpriteState.field_c == null ||
+                !(param0 <= StickyBallSpriteState.field_c.length)) {
+                StickyBallSpriteState.field_c = new boolean[param0 * 2];
               }
             }
           }
@@ -113,13 +113,13 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 !(param0 <= PlayerSparkBurstAnimation.field_g.length)) {
                 PlayerSparkBurstAnimation.field_g = new int[2 * param0];
               }
-              if (wp.field_d == null ||
-                !(wp.field_d.length >= param1 + param0)) {
-                wp.field_d = new int[(param0 + param1) * 2];
+              if (ClientErrorReporter.field_d == null ||
+                !(ClientErrorReporter.field_d.length >= param1 + param0)) {
+                ClientErrorReporter.field_d = new int[(param0 + param1) * 2];
               }
-              if (qj.field_c == null ||
-                !(param0 <= qj.field_c.length)) {
-                qj.field_c = new boolean[param0 * 2];
+              if (StickyBallSpriteState.field_c == null ||
+                !(param0 <= StickyBallSpriteState.field_c.length)) {
+                StickyBallSpriteState.field_c = new boolean[param0 * 2];
               }
             } else {
               if (StickyBall.field_u.length >= param0) {
@@ -127,13 +127,13 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                   !(param0 <= PlayerSparkBurstAnimation.field_g.length)) {
                   PlayerSparkBurstAnimation.field_g = new int[2 * param0];
                 }
-                if (wp.field_d == null ||
-                  !(wp.field_d.length >= param1 + param0)) {
-                  wp.field_d = new int[(param0 + param1) * 2];
+                if (ClientErrorReporter.field_d == null ||
+                  !(ClientErrorReporter.field_d.length >= param1 + param0)) {
+                  ClientErrorReporter.field_d = new int[(param0 + param1) * 2];
                 }
-                if (qj.field_c == null ||
-                  !(param0 <= qj.field_c.length)) {
-                  qj.field_c = new boolean[param0 * 2];
+                if (StickyBallSpriteState.field_c == null ||
+                  !(param0 <= StickyBallSpriteState.field_c.length)) {
+                  StickyBallSpriteState.field_c = new boolean[param0 * 2];
                 }
               } else {
                 StickyBall.field_u = new int[2 * param0];
@@ -141,13 +141,13 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                   !(param0 <= PlayerSparkBurstAnimation.field_g.length)) {
                   PlayerSparkBurstAnimation.field_g = new int[2 * param0];
                 }
-                if (wp.field_d == null ||
-                  !(wp.field_d.length >= param1 + param0)) {
-                  wp.field_d = new int[(param0 + param1) * 2];
+                if (ClientErrorReporter.field_d == null ||
+                  !(ClientErrorReporter.field_d.length >= param1 + param0)) {
+                  ClientErrorReporter.field_d = new int[(param0 + param1) * 2];
                 }
-                if (qj.field_c == null ||
-                  !(param0 <= qj.field_c.length)) {
-                  qj.field_c = new boolean[param0 * 2];
+                if (StickyBallSpriteState.field_c == null ||
+                  !(param0 <= StickyBallSpriteState.field_c.length)) {
+                  StickyBallSpriteState.field_c = new boolean[param0 * 2];
                 }
               }
             }
@@ -174,15 +174,15 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 !(param0 <= PlayerSparkBurstAnimation.field_g.length)) {
                 PlayerSparkBurstAnimation.field_g = new int[2 * param0];
               }
-              if (wp.field_d == null ||
-                !(wp.field_d.length >= param1 + param0)) {
-                wp.field_d = new int[(param0 + param1) * 2];
+              if (ClientErrorReporter.field_d == null ||
+                !(ClientErrorReporter.field_d.length >= param1 + param0)) {
+                ClientErrorReporter.field_d = new int[(param0 + param1) * 2];
               }
-              if (qj.field_c == null) {
-                qj.field_c = new boolean[param0 * 2];
+              if (StickyBallSpriteState.field_c == null) {
+                StickyBallSpriteState.field_c = new boolean[param0 * 2];
               } else {
-                if (param0 > qj.field_c.length) {
-                  qj.field_c = new boolean[param0 * 2];
+                if (param0 > StickyBallSpriteState.field_c.length) {
+                  StickyBallSpriteState.field_c = new boolean[param0 * 2];
                 }
               }
             } else {
@@ -191,13 +191,13 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                   !(param0 <= PlayerSparkBurstAnimation.field_g.length)) {
                   PlayerSparkBurstAnimation.field_g = new int[2 * param0];
                 }
-                if (wp.field_d == null ||
-                  !(wp.field_d.length >= param1 + param0)) {
-                  wp.field_d = new int[(param0 + param1) * 2];
+                if (ClientErrorReporter.field_d == null ||
+                  !(ClientErrorReporter.field_d.length >= param1 + param0)) {
+                  ClientErrorReporter.field_d = new int[(param0 + param1) * 2];
                 }
-                if (qj.field_c == null ||
-                  !(param0 <= qj.field_c.length)) {
-                  qj.field_c = new boolean[param0 * 2];
+                if (StickyBallSpriteState.field_c == null ||
+                  !(param0 <= StickyBallSpriteState.field_c.length)) {
+                  StickyBallSpriteState.field_c = new boolean[param0 * 2];
                 }
               } else {
                 StickyBall.field_u = new int[2 * param0];
@@ -205,25 +205,25 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                   !(param0 <= PlayerSparkBurstAnimation.field_g.length)) {
                   PlayerSparkBurstAnimation.field_g = new int[2 * param0];
                 }
-                if (wp.field_d == null) {
-                  wp.field_d = new int[(param0 + param1) * 2];
-                  if (qj.field_c == null ||
-                    !(param0 <= qj.field_c.length)) {
-                    qj.field_c = new boolean[param0 * 2];
+                if (ClientErrorReporter.field_d == null) {
+                  ClientErrorReporter.field_d = new int[(param0 + param1) * 2];
+                  if (StickyBallSpriteState.field_c == null ||
+                    !(param0 <= StickyBallSpriteState.field_c.length)) {
+                    StickyBallSpriteState.field_c = new boolean[param0 * 2];
                   }
                 } else {
-                  if (wp.field_d.length < param1 + param0) {
-                    wp.field_d = new int[(param0 + param1) * 2];
-                    if (qj.field_c == null ||
-                      !(param0 <= qj.field_c.length)) {
-                      qj.field_c = new boolean[param0 * 2];
+                  if (ClientErrorReporter.field_d.length < param1 + param0) {
+                    ClientErrorReporter.field_d = new int[(param0 + param1) * 2];
+                    if (StickyBallSpriteState.field_c == null ||
+                      !(param0 <= StickyBallSpriteState.field_c.length)) {
+                      StickyBallSpriteState.field_c = new boolean[param0 * 2];
                     }
                   } else {
-                    if (qj.field_c == null) {
-                      qj.field_c = new boolean[param0 * 2];
+                    if (StickyBallSpriteState.field_c == null) {
+                      StickyBallSpriteState.field_c = new boolean[param0 * 2];
                     } else {
-                      if (param0 > qj.field_c.length) {
-                        qj.field_c = new boolean[param0 * 2];
+                      if (param0 > StickyBallSpriteState.field_c.length) {
+                        StickyBallSpriteState.field_c = new boolean[param0 * 2];
                       }
                     }
                   }
@@ -319,7 +319,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 

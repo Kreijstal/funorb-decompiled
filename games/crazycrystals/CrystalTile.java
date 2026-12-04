@@ -52,7 +52,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -88,7 +88,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param6).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -98,7 +98,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
         try {
           this.field_n = param1;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "jo.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "jo.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -143,7 +143,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -166,7 +166,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
           LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
           if (PlayerLevelStatistics.field_a &&
             1 == PlayerExplosionAnimation.field_o &&
-            param5 + param2 == 6 + w.field_f &&
+            param5 + param2 == 6 + ServicePayloadRequest.field_f &&
             9 + MostCrystalsBonus.field_i == param3 + param0) {
             ProxyAuthenticationRequiredException.field_c = 1;
           }
@@ -184,7 +184,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
           var10 = (PlayerTileEntity) (param1);
           var11 = var10;
           if (null == ModalDialog.field_D) {
-            dupTemp$0 = q.field_a[var10.field_u].field_e;
+            dupTemp$0 = PlayerResultState.field_a[var10.field_u].field_e;
             dupTemp$0[this.field_n] = dupTemp$0[this.field_n] + 1;
             if (IntrusiveDequeIterator.field_e > MouseWheelInput.field_b) {
               FirstCrystalTallyStep.field_h = 1 << var11.field_u;
@@ -219,7 +219,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 
@@ -257,7 +257,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
             this.field_m = -82;
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "jo.HA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "jo.HA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 
@@ -284,7 +284,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

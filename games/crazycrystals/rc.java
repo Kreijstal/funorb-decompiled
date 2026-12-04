@@ -26,7 +26,7 @@ final class rc {
         }
         StyledWidgetRenderer.field_s = StyledWidgetRenderer.field_s + (param0 << param5);
         InteractiveWidget.field_y = InteractiveWidget.field_y + (1 << param5);
-        ge.field_c = ge.field_c + (1 << param5);
+        QueuedKeyboardEvents.field_c = QueuedKeyboardEvents.field_c + (1 << param5);
     }
 
     public static void clearStaticReferences(boolean param0) {

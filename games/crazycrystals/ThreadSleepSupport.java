@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class g {
+final class ThreadSleepSupport {
     static String field_a;
     static String field_c;
     static IntrusiveDeque field_b;

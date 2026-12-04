@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ge {
+final class QueuedKeyboardEvents {
     static int field_c;
     static RgbSprite field_d;
     static String field_a;
@@ -19,13 +19,13 @@ final class ge {
         field_a = null;
     }
 
-    final static boolean b(int param0) {
+    final static boolean pollKeyboardEvent(int param0) {
         Object var1 = null;
         Object var1_ref = null;
         Throwable var2 = null;
         boolean stackIn_7_0 = false;
         Throwable decompiledCaughtException = null;
-        var1_ref = uf.field_c;
+        var1_ref = GameChatMessage.field_c;
         synchronized (var1_ref) {
           if (WhirlpoolHasher.field_g == StartupProgressState.field_d) {
             return false;
@@ -34,7 +34,7 @@ final class ge {
             field_a = (String) null;
           }
           WallTile.field_q = MainMenu.field_o[StartupProgressState.field_d];
-          LaserHubTile.field_p = tp.field_i[StartupProgressState.field_d];
+          LaserHubTile.field_p = HighScoreNameEntry.field_i[StartupProgressState.field_d];
           StartupProgressState.field_d = StartupProgressState.field_d + 1 & 127;
           stackIn_7_0 = true;
         }
@@ -44,7 +44,7 @@ final class ge {
     final static void a(byte param0) {
         TeleportTile.setAppletStartupMarker(1148, FirstTryBonus.getActiveApplet((byte) -20));
         if (param0 > -3) {
-          ge.a((byte) -27);
+          QueuedKeyboardEvents.a((byte) -27);
         }
     }
 

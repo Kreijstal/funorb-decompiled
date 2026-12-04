@@ -21,7 +21,7 @@ final class ao {
         int var5 = 0;
         var4 = CrazyCrystals.field_B;
         try {
-          var1 = uf.field_c;
+          var1 = GameChatMessage.field_c;
           synchronized (var1) {
             StartupProgressState.field_d = WhirlpoolHasher.field_g;
             RasterClipManager.field_a = RasterClipManager.field_a + 1;
@@ -53,7 +53,7 @@ final class ao {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = (RuntimeException) (Object) decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1_ref), "ao.C(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1_ref), "ao.C(" + param0 + ')');
         }
     }
 

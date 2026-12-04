@@ -8,17 +8,17 @@ final class LevelCompleteEntrancePhase extends ResultScenePhase {
     static PacketBuffer field_e;
 
     final ResultScenePhase updatePhase(int param0) {
-        jj.field_b = jj.field_b + 16;
+        GameLoginHandshake.field_b = GameLoginHandshake.field_b + 16;
         if (param0 != -2) {
           this.updatePhase(-85);
-          if (jj.field_b >= 0) {
-            jj.field_b = 0;
+          if (GameLoginHandshake.field_b >= 0) {
+            GameLoginHandshake.field_b = 0;
             return (ResultScenePhase) ((Object) new DelayedGamePhase(60, !PlayerLevelStatistics.field_a ? new ScoreTallyRevealPhase() : new AdvanceLevelAfterTallyPhase()));
           }
           return (ResultScenePhase) (this);
         }
-        if (jj.field_b >= 0) {
-          jj.field_b = 0;
+        if (GameLoginHandshake.field_b >= 0) {
+          GameLoginHandshake.field_b = 0;
           return (ResultScenePhase) ((Object) new DelayedGamePhase(60, !PlayerLevelStatistics.field_a ? new ScoreTallyRevealPhase() : new AdvanceLevelAfterTallyPhase()));
         }
         return (ResultScenePhase) (this);

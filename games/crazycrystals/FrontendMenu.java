@@ -54,7 +54,7 @@ abstract class FrontendMenu {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2), "ue.U(" + param0 + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "ue.U(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -69,20 +69,20 @@ abstract class FrontendMenu {
         }
     }
 
-    final static void b(byte param0) {
+    final static void shutdownClientServices(byte param0) {
         int var1 = -92 / ((param0 + 58) / 41);
         AccountNameAvailabilityValidator.e((byte) -23);
         if (null != DialogMessagePane.field_D) {
           PlayerTileEntity.detachCanvasInputListeners(-65, DialogMessagePane.field_D);
         }
-        KeyboardInputHandler.a(-1);
-        ClientContextException.b(0);
+        KeyboardInputHandler.clearSharedKeyboardHandler(-1);
+        ClientContextException.clearSharedMouseHandler(0);
         IntrusiveNodeHashTable.closeArchiveAndCacheServices((byte) -127);
         if (WeightedLruCache.hasReadyGameConnection(0)) {
-          tp.field_f.writeCipheredByte(8, 1);
+          HighScoreNameEntry.field_f.writeCipheredByte(8, 1);
           HighScoreTableRequest.flushGameConnectionOutput(0, (byte) -48);
         }
-        jj.a(4);
+        GameLoginHandshake.closeGameSocket(4);
     }
 
     final void a(boolean param0, int param1) {
@@ -138,7 +138,7 @@ abstract class FrontendMenu {
         int var3;
         var3 = CrazyCrystals.field_B;
         do {
-          if (!ge.b(-120)) {
+          if (!QueuedKeyboardEvents.pollKeyboardEvent(-120)) {
             this.a((byte) 62);
             if (param0) {
               this.field_d = (MenuControl[]) null;

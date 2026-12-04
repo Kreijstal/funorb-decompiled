@@ -54,7 +54,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -64,7 +64,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
           this.field_f = param0;
           MarkedValueWidgetRenderer.a(0, param1);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "rb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "rb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -89,7 +89,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
               var3.bindAsRenderTarget();
               CachedArchiveSource.field_m.drawDownscaledAreaAveraged(3, 3, CachedArchiveSource.field_m.field_n / 3, CachedArchiveSource.field_m.field_o / 3);
               MusicPatch.field_o.setAsRasterTarget(6945);
-              hb.a(3, var3.field_o, 0, var3.field_n, var3, -126, 1, 0);
+              RankingTableRequest.a(3, var3.field_o, 0, var3.field_n, var3, -126, 1, 0);
               TextHotspotBounds.a(param0 ^ -12, var3);
               tf.field_c = true;
               SecondaryIntrusiveHashTable.resetFrameTimingHistory(107);
@@ -132,7 +132,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
         }
         var2 = LevelSelectionMenu.updateMembershipSlides(true, true);
         if (3 == var2) {
-          q.a(param0);
+          PlayerResultState.a(param0);
           on.openSubscriptionPage(95, FirstTryBonus.getActiveApplet((byte) -20));
         }
         if (var2 == 1) {

@@ -394,7 +394,7 @@ abstract class ByteStorage {
               var6Lifetime1 = 0;
               while (true) {
                 if (var6Lifetime1 < 3) {
-                  stackOut_260_0 = q.field_a[var6Lifetime1].field_b;
+                  stackOut_260_0 = PlayerResultState.field_a[var6Lifetime1].field_b;
                   stackIn_268_0 = stackOut_260_0 ? 1 : 0;
                   stackIn_261_0 = stackOut_260_0;
                   if (var11 == 0) {
@@ -415,7 +415,7 @@ abstract class ByteStorage {
                 if (var11 != 0) {
                   return;
                 }
-                if (q.field_a[var7Lifetime1].field_b) {
+                if (PlayerResultState.field_a[var7Lifetime1].field_b) {
                   boolean decompiledFrameRemainder2 = true;
                   if (null == oe.field_a[var7Lifetime1]) {
                     var8 = ScoreModifierCountStep.field_o.size();
@@ -438,13 +438,13 @@ abstract class ByteStorage {
                     decompiledFrameRemainder2 = false;
                   }
                   else {
-                    vj.field_a[3][(SecondaryIntrusiveDeque.field_d >> 2) % bp.field_c[3]].drawGrayModulated(var6Lifetime1, 48, LevelCompleteEntrancePhase.field_f[var7Lifetime1]);
+                    PlayerAnimationSprites.field_a[3][(SecondaryIntrusiveDeque.field_d >> 2) % TallyAnimationData.field_c[3]].drawGrayModulated(var6Lifetime1, 48, LevelCompleteEntrancePhase.field_f[var7Lifetime1]);
                     RasterClipManager.field_b[var7Lifetime1].draw(-(RasterClipManager.field_b[var7Lifetime1].field_n / 2) + (24 + var6Lifetime1), 110);
                   }
-                  stackIn_293_0Lifetime1 = ~q.field_a[var7Lifetime1].field_i;
+                  stackIn_293_0Lifetime1 = ~PlayerResultState.field_a[var7Lifetime1].field_i;
                   stackIn_293_1Lifetime1 = -1;
                   if (stackIn_293_0Lifetime1 < stackIn_293_1Lifetime1) {
-                    LevelMenuRow.field_q.drawCentred(Integer.toString(q.field_a[var7Lifetime1].field_i), 23 + var6Lifetime1, 160, LevelCompleteEntrancePhase.field_f[var7Lifetime1], -1);
+                    LevelMenuRow.field_q.drawCentred(Integer.toString(PlayerResultState.field_a[var7Lifetime1].field_i), 23 + var6Lifetime1, 160, LevelCompleteEntrancePhase.field_f[var7Lifetime1], -1);
                   }
                   var6Lifetime1 += 52;
                 }
@@ -477,7 +477,7 @@ abstract class ByteStorage {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1), "qb.C(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "qb.C(" + param0 + ')');
         }
     }
 
@@ -486,7 +486,7 @@ abstract class ByteStorage {
           field_b = null;
           int var1_int = 107 / ((param0 + 36) / 38);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "qb.A(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "qb.A(" + param0 + ')');
         }
     }
 
@@ -1621,7 +1621,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("quittowebsite", 5236);
                 if (null != var2) {
-                  dn.field_c = EncodedNameLoginCredentials.decodeCp1252Text((byte) -121, var2);
+                  ClientExceptionSupport.field_c = EncodedNameLoginCredentials.decodeCp1252Text((byte) -121, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("connectionrestored", 5236);
                 if (null != var2) {
@@ -1901,7 +1901,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("create_age", 5236);
                 if (null != var2) {
-                  ui.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -119, var2);
+                  DecodedSpritePixels.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -119, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("create_u13_email", 5236);
                 if (null != var2) {
@@ -2097,7 +2097,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("create_alert_passcontainsname", 5236);
                 if (null != var2) {
-                  tp.field_d = EncodedNameLoginCredentials.decodeCp1252Text((byte) -104, var2);
+                  HighScoreNameEntry.field_d = EncodedNameLoginCredentials.decodeCp1252Text((byte) -104, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("create_alert_passcontainsemail", 5236);
                 if (null != var2) {
@@ -2257,7 +2257,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("waitingfor_music", 5236);
                 if (null != var2) {
-                  jl.field_f = EncodedNameLoginCredentials.decodeCp1252Text((byte) -78, var2);
+                  ClientSessionPacketSupport.field_f = EncodedNameLoginCredentials.decodeCp1252Text((byte) -78, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("waitingfor_instruments", 5236);
                 if (null != var2) {
@@ -2265,7 +2265,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("waitingfor_levels", 5236);
                 if (null != var2) {
-                  vj.field_c = EncodedNameLoginCredentials.decodeCp1252Text((byte) -72, var2);
+                  PlayerAnimationSprites.field_c = EncodedNameLoginCredentials.decodeCp1252Text((byte) -72, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("waitingfor_extradata", 5236);
                 if (null != var2) {
@@ -2329,7 +2329,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("unpacking_graphics", 5236);
                 if (null != var2) {
-                  oi.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -117, var2);
+                  FieldValidationState.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -117, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("unpacking_models", 5236);
                 if (var2 != null) {
@@ -2507,7 +2507,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("ok", 5236);
                 if (var2 != null) {
-                  hb.field_i = EncodedNameLoginCredentials.decodeCp1252Text((byte) -119, var2);
+                  RankingTableRequest.field_i = EncodedNameLoginCredentials.decodeCp1252Text((byte) -119, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("on", 5236);
                 if (var2 != null) {
@@ -3302,7 +3302,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("pleasewait_dotdotdot", 5236);
                 if (var2 != null) {
-                  wp.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -113, var2);
+                  ClientErrorReporter.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -113, var2);
                 }
                 var2 = WhirlpoolHasher.readLocalizedTextResource("serviceunavailable", 5236);
                 if (null != var2) {
@@ -3529,7 +3529,7 @@ abstract class ByteStorage {
                   } else {
                     stackIn_2591_2 = "{...}";
                   }
-                  throw dn.wrapClientException((Throwable) ((Object) stackIn_2590_0), ((StringBuilder) (Object) stackIn_2590_1).append(stackIn_2591_2).append(',').append(param1).append(')').toString());
+                  throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_2590_0), ((StringBuilder) (Object) stackIn_2590_1).append(stackIn_2591_2).append(',').append(param1).append(')').toString());
                 }
                 if (var3 != 0) {
                   var4 = GameAppletShell.field_e;

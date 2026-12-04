@@ -17,7 +17,7 @@ abstract class SocketConnector {
           field_b = null;
           int var1_int = -108 % ((59 - param0) / 53);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "tl.D(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "tl.D(" + param0 + ')');
         }
     }
 
@@ -315,7 +315,7 @@ abstract class SocketConnector {
         byte[] var2Lifetime284;
         var3 = CrazyCrystals.field_B;
         try {
-          ge.field_b = param1;
+          QueuedKeyboardEvents.field_b = param1;
           var2 = LevelProgressUpdate.loadRootArchiveFile("gamename", 1);
           if (null != var2) {
             LabeledWidgetContainer.field_G = EncodedNameLoginCredentials.decodeCp1252Text((byte) -100, var2);
@@ -374,27 +374,27 @@ abstract class SocketConnector {
           }
           var2Lifetime14 = LevelProgressUpdate.loadRootArchiveFile("tilevariations", 1);
           if (var2Lifetime14 != null) {
-            q.field_d = EncodedNameLoginCredentials.decodeCp1252Text((byte) -69, var2Lifetime14);
+            PlayerResultState.field_d = EncodedNameLoginCredentials.decodeCp1252Text((byte) -69, var2Lifetime14);
           }
           var2Lifetime15 = LevelProgressUpdate.loadRootArchiveFile("tutorial_levelnames,0", 1);
           if (var2Lifetime15 != null) {
-            qp.field_g[0] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -127, var2Lifetime15);
+            ServiceAcknowledgment.field_g[0] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -127, var2Lifetime15);
           }
           var2Lifetime16 = LevelProgressUpdate.loadRootArchiveFile("tutorial_levelnames,1", 1);
           if (null != var2Lifetime16) {
-            qp.field_g[1] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -105, var2Lifetime16);
+            ServiceAcknowledgment.field_g[1] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -105, var2Lifetime16);
           }
           var2Lifetime17 = LevelProgressUpdate.loadRootArchiveFile("tutorial_levelnames,2", 1);
           if (var2Lifetime17 != null) {
-            qp.field_g[2] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -94, var2Lifetime17);
+            ServiceAcknowledgment.field_g[2] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -94, var2Lifetime17);
           }
           var2Lifetime18 = LevelProgressUpdate.loadRootArchiveFile("tutorial_levelnames,3", 1);
           if (var2Lifetime18 != null) {
-            qp.field_g[3] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -123, var2Lifetime18);
+            ServiceAcknowledgment.field_g[3] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -123, var2Lifetime18);
           }
           var2Lifetime19 = LevelProgressUpdate.loadRootArchiveFile("tutorial_levelnames,4", 1);
           if (null != var2Lifetime19) {
-            qp.field_g[4] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -87, var2Lifetime19);
+            ServiceAcknowledgment.field_g[4] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -87, var2Lifetime19);
           }
           var2Lifetime20 = LevelProgressUpdate.loadRootArchiveFile("puzzle1p_levelnames,0", 1);
           if (var2Lifetime20 != null) {
@@ -1153,19 +1153,19 @@ abstract class SocketConnector {
           }
           var2Lifetime208 = LevelProgressUpdate.loadRootArchiveFile("player_name_single", 1);
           if (null != var2Lifetime208) {
-            g.field_c = EncodedNameLoginCredentials.decodeCp1252Text((byte) -108, var2Lifetime208);
+            ThreadSleepSupport.field_c = EncodedNameLoginCredentials.decodeCp1252Text((byte) -108, var2Lifetime208);
           }
           var2Lifetime209 = LevelProgressUpdate.loadRootArchiveFile("player_name_multi,0", 1);
           if (var2Lifetime209 != null) {
-            q.field_c[0] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -120, var2Lifetime209);
+            PlayerResultState.field_c[0] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -120, var2Lifetime209);
           }
           var2Lifetime210 = LevelProgressUpdate.loadRootArchiveFile("player_name_multi,1", 1);
           if (var2Lifetime210 != null) {
-            q.field_c[1] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -95, var2Lifetime210);
+            PlayerResultState.field_c[1] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -95, var2Lifetime210);
           }
           var2Lifetime211 = LevelProgressUpdate.loadRootArchiveFile("player_name_multi,2", 1);
           if (null != var2Lifetime211) {
-            q.field_c[2] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -112, var2Lifetime211);
+            PlayerResultState.field_c[2] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -112, var2Lifetime211);
           }
           var2Lifetime212 = LevelProgressUpdate.loadRootArchiveFile("player_whomessage_single", 1);
           if (var2Lifetime212 != null) {
@@ -1313,7 +1313,7 @@ abstract class SocketConnector {
           }
           var2Lifetime248 = LevelProgressUpdate.loadRootArchiveFile("tutorial_2_9", 1);
           if (var2Lifetime248 != null) {
-            dn.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -128, var2Lifetime248);
+            ClientExceptionSupport.field_b = EncodedNameLoginCredentials.decodeCp1252Text((byte) -128, var2Lifetime248);
           }
           var2Lifetime249 = LevelProgressUpdate.loadRootArchiveFile("tutorial_2_12", 1);
           if (null != var2Lifetime249) {
@@ -1365,7 +1365,7 @@ abstract class SocketConnector {
           }
           var2Lifetime261 = LevelProgressUpdate.loadRootArchiveFile("tutorial_5_3", 1);
           if (null != var2Lifetime261) {
-            g.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -67, var2Lifetime261);
+            ThreadSleepSupport.field_a = EncodedNameLoginCredentials.decodeCp1252Text((byte) -67, var2Lifetime261);
           }
           var2Lifetime262 = LevelProgressUpdate.loadRootArchiveFile("tutorial_5_6", 1);
           if (var2Lifetime262 != null) {
@@ -1459,7 +1459,7 @@ abstract class SocketConnector {
           if (null != var2Lifetime284) {
             ValidationStatusWidget.field_I[18] = EncodedNameLoginCredentials.decodeCp1252Text((byte) -108, var2Lifetime284);
           }
-          ge.field_b = null;
+          QueuedKeyboardEvents.field_b = null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
@@ -1470,7 +1470,7 @@ abstract class SocketConnector {
           } else {
             stackIn_1008_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_1007_0), ((StringBuilder) (Object) stackIn_1007_1).append(stackIn_1008_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_1007_0), ((StringBuilder) (Object) stackIn_1007_1).append(stackIn_1008_2).append(')').toString());
         }
         if (GameAppletShell.field_e != 0) {
           var3++;
@@ -1492,7 +1492,7 @@ abstract class SocketConnector {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2), "tl.B(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "tl.B(" + param0 + ')');
         }
     }
 

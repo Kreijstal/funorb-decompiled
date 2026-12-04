@@ -223,7 +223,7 @@ final class AsyncUrlDownload implements Runnable {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -268,13 +268,13 @@ final class AsyncUrlDownload implements Runnable {
           }
           var14 = param0.getValue((byte) -108);
           var8 = param4.getValue((byte) -108);
-          if (null == oi.field_c &&
+          if (null == FieldValidationState.field_c &&
             !ResultScene.pollLoginConnection((byte) -19, false)) {
             stackIn_7_0 = -1;
             return stackIn_7_0;
           }
           if (ScoreTallyRevealPhase.field_k == cf.field_a) {
-            tp.field_f.position = 0;
+            HighScoreNameEntry.field_f.position = 0;
             LevelCompleteScene.field_f = null;
             if (param2 != null) {
               var9 = 0;
@@ -291,16 +291,16 @@ final class AsyncUrlDownload implements Runnable {
               SectorCacheStore.field_c.writeShort(-161478600, param3);
               SectorCacheStore.field_c.writeByte(true, param6);
               SectorCacheStore.field_c.writeByte(true, var9);
-              tp.field_f.writeByte(true, 18);
-              tp.field_f.position = tp.field_f.position + 2;
-              var10 = tp.field_f.position;
+              HighScoreNameEntry.field_f.writeByte(true, 18);
+              HighScoreNameEntry.field_f.position = HighScoreNameEntry.field_f.position + 2;
+              var10 = HighScoreNameEntry.field_f.position;
               var11_ref_String = DiskArchiveRequest.readSavedAppletSettings(FirstTryBonus.getActiveApplet((byte) -20), -28697);
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
-              tp.field_f.writeString(var11_ref_String, (byte) -23);
-              tg.appendEncryptedLoginPayload(SectorCacheStore.field_c, tp.field_f, FullscreenStatusDialog.field_S, -105, ArchiveLoadTask.field_j);
-              tp.field_f.backpatchShortLength(977272835, -var10 + tp.field_f.position);
+              HighScoreNameEntry.field_f.writeString(var11_ref_String, (byte) -23);
+              tg.appendEncryptedLoginPayload(SectorCacheStore.field_c, HighScoreNameEntry.field_f, FullscreenStatusDialog.field_S, -105, ArchiveLoadTask.field_j);
+              HighScoreNameEntry.field_f.backpatchShortLength(977272835, -var10 + HighScoreNameEntry.field_f.position);
             } else {
               SectorCacheStore.field_c.position = 0;
               SectorCacheStore.field_c.writeInt(DequeWidgetContainer.field_w.nextInt(), -16384);
@@ -319,11 +319,11 @@ final class AsyncUrlDownload implements Runnable {
                 stackIn_17_1 = "";
               }
               ((PacketBuffer) (Object) stackIn_16_0).writePrefixedString(stackIn_17_1, (byte) -115);
-              tp.field_f.writeByte(true, 16);
-              tp.field_f.position = tp.field_f.position + 1;
-              var9 = tp.field_f.position;
-              tg.appendEncryptedLoginPayload(SectorCacheStore.field_c, tp.field_f, FullscreenStatusDialog.field_S, -122, ArchiveLoadTask.field_j);
-              tp.field_f.backpatchByteLength((byte) 46, tp.field_f.position - var9);
+              HighScoreNameEntry.field_f.writeByte(true, 16);
+              HighScoreNameEntry.field_f.position = HighScoreNameEntry.field_f.position + 1;
+              var9 = HighScoreNameEntry.field_f.position;
+              tg.appendEncryptedLoginPayload(SectorCacheStore.field_c, HighScoreNameEntry.field_f, FullscreenStatusDialog.field_S, -122, ArchiveLoadTask.field_j);
+              HighScoreNameEntry.field_f.backpatchByteLength((byte) 46, HighScoreNameEntry.field_f.position - var9);
             }
             HighScoreTableRequest.flushGameConnectionOutput(-1, (byte) -48);
             ScoreTallyRevealPhase.field_k = FloorTile.field_k;
@@ -340,7 +340,7 @@ final class AsyncUrlDownload implements Runnable {
               if (248 == var9Lifetime1) {
                 TeleportTile.setAppletStartupMarker(1148, FirstTryBonus.getActiveApplet((byte) -20));
                 MainMenu.field_j = bo.field_m;
-                jj.a(4);
+                GameLoginHandshake.closeGameSocket(4);
                 SurvivalBonus.field_g = false;
                 stackIn_33_0 = var9Lifetime1;
                 return stackIn_33_0;
@@ -350,7 +350,7 @@ final class AsyncUrlDownload implements Runnable {
                 rk.field_b = -1;
                 ScoreTallyRevealPhase.field_k = kf.field_b;
               } else {
-                PlayerTileEntity.tryReadGameConnectionBytes(ui.b((byte) -123), (byte) 75);
+                PlayerTileEntity.tryReadGameConnectionBytes(DecodedSpritePixels.b((byte) -123), (byte) 75);
                 LevelCompleteScene.field_f = new Boolean(MeshMaterial.readBooleanByte(ConfirmedEmailAvailabilityValidator.field_n, -2));
                 ConfirmedEmailAvailabilityValidator.field_n.position = 0;
               }
@@ -366,7 +366,7 @@ final class AsyncUrlDownload implements Runnable {
                 for (var12 = 0; var12 < var11; var12++) {
                   ScoreTallyRevealPhase.field_o[var12] = ConfirmedEmailAvailabilityValidator.field_n.readPrefixedString(93);
                 }
-                jj.a(4);
+                GameLoginHandshake.closeGameSocket(4);
                 SurvivalBonus.field_g = false;
                 stackIn_46_0 = 100 + var11;
                 return stackIn_46_0;
@@ -383,12 +383,12 @@ final class AsyncUrlDownload implements Runnable {
                 WhirlpoolHasher.writeAppletSettingsCookie(-72, var9_ref_String, FirstTryBonus.getActiveApplet((byte) -20));
               }
             }
-            jj.a(4);
+            GameLoginHandshake.closeGameSocket(4);
             SurvivalBonus.field_g = false;
             stackIn_56_0 = FullscreenNoticeType.field_b;
             return stackIn_56_0;
           }
-          if (null == oi.field_c) {
+          if (null == FieldValidationState.field_c) {
             if (SurvivalBonus.field_g) {
               if (30000L >= ScrollArrowButton.getMillisSinceGameSocketRead(-1322)) {
                 MainMenu.field_j = MainMenu.field_k;
@@ -428,7 +428,7 @@ final class AsyncUrlDownload implements Runnable {
           } else {
             stackIn_77_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_70_0), ((StringBuilder) (Object) stackIn_76_1).append(stackIn_77_2).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_70_0), ((StringBuilder) (Object) stackIn_76_1).append(stackIn_77_2).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -438,7 +438,7 @@ final class AsyncUrlDownload implements Runnable {
           this.field_i = param1;
           this.field_k = new PacketBuffer(param2);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ai.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ai.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

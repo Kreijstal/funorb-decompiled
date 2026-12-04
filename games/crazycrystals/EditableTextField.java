@@ -133,7 +133,7 @@ class EditableTextField extends InteractiveWidget {
         if (this.field_N != this.field_D) {
           var9.paintSelection((byte) 71, (UiWidget) (this), param2, this.field_D, this.field_N, param0);
         }
-        var6 = lo.correctedCurrentTimeMillis((byte) -83);
+        var6 = ClientClockSupport.correctedCurrentTimeMillis((byte) -83);
         if ((-this.field_K + var6) % 1000L >= 500L) {
           if (param1 <= -12) {
             return;
@@ -230,7 +230,7 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -258,7 +258,7 @@ class EditableTextField extends InteractiveWidget {
             stackIn_6_1 = var8_int;
           }
           this.moveCaret(stackIn_6_1, true);
-          var8_long = lo.correctedCurrentTimeMillis((byte) 77);
+          var8_long = ClientClockSupport.correctedCurrentTimeMillis((byte) 77);
           stackIn_9_1 = !(250L <= -this.field_C + var8_long);
           this.field_M = stackIn_9_1;
           if (this.field_M) {
@@ -282,7 +282,7 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -296,7 +296,7 @@ class EditableTextField extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          this.field_K = lo.correctedCurrentTimeMillis((byte) -116);
+          this.field_K = ClientClockSupport.correctedCurrentTimeMillis((byte) -116);
           if (60 != param3 &&
             param3 != 62) {
             if (param3 >= 32 &&
@@ -416,7 +416,7 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_80_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_79_0), ((StringBuilder) (Object) stackIn_79_1).append(stackIn_80_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_79_0), ((StringBuilder) (Object) stackIn_79_1).append(stackIn_80_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -493,11 +493,11 @@ class EditableTextField extends InteractiveWidget {
                 this.field_N = var6;
               }
             }
-            this.field_K = lo.correctedCurrentTimeMillis((byte) 98);
+            this.field_K = ClientClockSupport.correctedCurrentTimeMillis((byte) 98);
           }
           int var5_int = 26 / ((param1 + 50) / 59);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ga.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ga.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -516,7 +516,7 @@ class EditableTextField extends InteractiveWidget {
         try {
           LastCrystalBonus.field_g.processPointerInput(PositionedTileEntity.field_r, false, true, cn.field_a);
           LastCrystalBonus.field_g.advanceDialogs(false);
-          while (ge.b(-31)) {
+          while (QueuedKeyboardEvents.pollKeyboardEvent(-31)) {
             LastCrystalBonus.field_g.processKeyInput(WallTile.field_q, false, LaserHubTile.field_p);
           }
           if (MusicPatchNode.field_g != -1) {
@@ -549,7 +549,7 @@ class EditableTextField extends InteractiveWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1), "ga.F(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "ga.F(" + param0 + ')');
         }
     }
 
@@ -689,7 +689,7 @@ class EditableTextField extends InteractiveWidget {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -714,9 +714,9 @@ class EditableTextField extends InteractiveWidget {
           this.field_I = param2;
           this.setText(true, -115, param0);
           this.field_G = true;
-          this.field_K = lo.correctedCurrentTimeMillis((byte) -91);
+          this.field_K = ClientClockSupport.correctedCurrentTimeMillis((byte) -91);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ga.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ga.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

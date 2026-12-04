@@ -93,7 +93,7 @@ final class LastCrystalBonus extends ScoreModifier {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -151,7 +151,7 @@ final class LastCrystalBonus extends ScoreModifier {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw dn.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -172,7 +172,7 @@ final class LastCrystalBonus extends ScoreModifier {
           RuntimeException var15_ref = null;
           try {
             ConfirmedEmailAvailabilityValidator.field_n = new CipherPacketBuffer(param6);
-            tp.field_f = new CipherPacketBuffer(param4);
+            HighScoreNameEntry.field_f = new CipherPacketBuffer(param4);
             ScoreTallyRevealPhase.field_l = param13;
             gf.field_b = param3;
             ProgressDialog.field_T = param8;
@@ -214,7 +214,7 @@ final class LastCrystalBonus extends ScoreModifier {
             } else {
               stackIn_19_2 = "{...}";
             }
-            throw dn.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

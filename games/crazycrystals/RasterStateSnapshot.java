@@ -6,7 +6,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
     int[] field_k;
     int field_m;
     int field_l;
-    static oi field_p;
+    static FieldValidationState field_p;
     int field_g;
     int field_j;
     int field_o;
@@ -27,7 +27,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
             RasterStateSnapshot.clearDeclaredStaticReferences(-95);
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "pe.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "pe.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 
@@ -35,7 +35,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        hb var3 = null;
+        RankingTableRequest var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -56,16 +56,16 @@ final class RasterStateSnapshot extends IntrusiveNode {
         try {
           var14 = ConfirmedEmailAvailabilityValidator.field_n;
           var2 = var14.readUnsignedByte(255);
-          var3 = (hb) (ArchiveLoadingProgress.field_g.beginForward(32073));
+          var3 = (RankingTableRequest) (ArchiveLoadingProgress.field_g.beginForward(32073));
           while (var3 != null) {
             if (var3.field_f != var2) {
-              var3 = (hb) (ArchiveLoadingProgress.field_g.nextForward(false));
+              var3 = (RankingTableRequest) (ArchiveLoadingProgress.field_g.nextForward(false));
               continue;
             }
             break;
           }
           if (var3 == null) {
-            jj.a(4);
+            GameLoginHandshake.closeGameSocket(4);
             return;
           }
           var4 = var14.readUnsignedByte(255);
@@ -94,7 +94,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
             var9 = 0;
             var10 = 0;
             while (var9 < var8) {
-              var11 = wp.field_d[var9];
+              var11 = ClientErrorReporter.field_d[var9];
               var6[0][var10] = AlphaWidgetContainer.field_A[var11];
               var18[0][var10 * 4] = TextMenuButton.field_l[var11];
               var18[0][1 + var10 * 4] = MusicPatch.field_l[var11];
@@ -112,7 +112,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
             var13 = 0;
             var10Lifetime1 = var13;
             while (var8 > var9Lifetime1) {
-              var11Lifetime1 = wp.field_d[var9Lifetime1 + var5];
+              var11Lifetime1 = ClientErrorReporter.field_d[var9Lifetime1 + var5];
               var6[1][var13] = AlphaWidgetContainer.field_A[var11Lifetime1];
               var18[1][4 * var13] = TextMenuButton.field_l[var11Lifetime1];
               var18[1][var13 * 4 + 1] = MusicPatch.field_l[var11Lifetime1];
@@ -134,7 +134,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var1), "pe.A(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var1), "pe.A(" + param0 + ')');
         }
     }
 
@@ -153,6 +153,6 @@ final class RasterStateSnapshot extends IntrusiveNode {
     static {
         field_n = " (taster)";
         field_i = -1;
-        field_p = new oi();
+        field_p = new FieldValidationState();
     }
 }

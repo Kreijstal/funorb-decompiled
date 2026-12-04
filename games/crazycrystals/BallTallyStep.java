@@ -15,10 +15,10 @@ abstract class BallTallyStep extends TileScoreTallyStep {
 
     final int getPlayerTallyItemCount(int param0, int param1) {
         if (param0 == 1843275042) {
-          return q.field_a[LaserBeamTile.field_n[param1]].field_j;
+          return PlayerResultState.field_a[LaserBeamTile.field_n[param1]].field_j;
         }
         field_f = false;
-        return q.field_a[LaserBeamTile.field_n[param1]].field_j;
+        return PlayerResultState.field_a[LaserBeamTile.field_n[param1]].field_j;
     }
 
     BallTallyStep() {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jl {
+final class ClientSessionPacketSupport {
     static QuickChatParameterType field_g;
     static String[] field_a;
     static String field_f;
@@ -10,7 +10,7 @@ final class jl {
     static int field_d;
     static AsyncUrlDownload field_e;
 
-    final static boolean a(int param0) {
+    final static boolean isGameServiceReady(int param0) {
         if (param0 != 100) {
           return false;
         }
@@ -31,11 +31,11 @@ final class jl {
         field_g = null;
         field_a = null;
         if (param0 >= -70) {
-          jl.a(110);
+          ClientSessionPacketSupport.isGameServiceReady(110);
         }
     }
 
-    final static void a(int param0, PacketBuffer param1, byte[] param2, java.math.BigInteger param3, int param4, java.math.BigInteger param5, int param6) {
+    final static void writeHybridEncryptedPayload(int param0, PacketBuffer param1, byte[] param2, java.math.BigInteger param3, int param4, java.math.BigInteger param5, int param6) {
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -120,11 +120,11 @@ final class jl {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param6).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param6).append(')').toString());
         }
     }
 
-    final static void b(int param0) {
+    final static void storeReceivedClientSeed(int param0) {
         try {
           Exception var1 = null;
           int decompiledRegionSelector0 = 0;

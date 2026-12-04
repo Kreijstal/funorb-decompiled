@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qj {
+final class StickyBallSpriteState {
     static RgbSprite field_b;
     static QuickChatParameterType field_a;
     static boolean[] field_c;
@@ -11,7 +11,7 @@ final class qj {
         field_a = null;
         field_c = null;
         if (param0 != 13) {
-          qj.clearStaticReferences(-91);
+          StickyBallSpriteState.clearStaticReferences(-91);
           field_b = null;
           return;
         }

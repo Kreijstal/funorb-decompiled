@@ -12,7 +12,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         int var2_int = 0;
         int var3 = 0;
         try {
-          if (null != uf.field_c) {
+          if (null != GameChatMessage.field_c) {
             var2_int = param0.getKeyChar();
             if (var2_int != 0 &&
               65535 != var2_int &&
@@ -20,24 +20,24 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               var3 = 127 & LabeledWidgetContainer.field_A + 1;
               if (var3 != StartupProgressState.field_d) {
                 MainMenu.field_o[LabeledWidgetContainer.field_A] = -1;
-                tp.field_i[LabeledWidgetContainer.field_A] = (char)var2_int;
+                HighScoreNameEntry.field_i[LabeledWidgetContainer.field_A] = (char)var2_int;
                 LabeledWidgetContainer.field_A = var3;
               }
             }
           }
           param0.consume();
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "vf.keyTyped(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "vf.keyTyped(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
-          if (uf.field_c != null) {
+          if (GameChatMessage.field_c != null) {
             bo.field_n = -1;
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "vf.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "vf.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -49,7 +49,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != uf.field_c) {
+          if (null != GameChatMessage.field_c) {
             RasterClipManager.field_a = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
@@ -79,18 +79,18 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
-    final static void a(int param0) {
+    final static void clearSharedKeyboardHandler(int param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
-        if (uf.field_c != null) {
-          var1 = uf.field_c;
+        if (GameChatMessage.field_c != null) {
+          var1 = GameChatMessage.field_c;
           synchronized (var1) {
-            uf.field_c = null;
+            GameChatMessage.field_c = null;
           }
         }
         if (param0 != -1) {
@@ -108,7 +108,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         int var3 = 0;
         int var3Lifetime1;
         try {
-          if (uf.field_c == null) {
+          if (GameChatMessage.field_c == null) {
             return;
           }
           RasterClipManager.field_a = 0;
@@ -134,7 +134,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             var3 = LabeledWidgetContainer.field_A + 1 & 127;
             if (var3 != StartupProgressState.field_d) {
               MainMenu.field_o[LabeledWidgetContainer.field_A] = var2_int;
-              tp.field_i[LabeledWidgetContainer.field_A] = (char)0;
+              HighScoreNameEntry.field_i[LabeledWidgetContainer.field_A] = (char)0;
               LabeledWidgetContainer.field_A = var3;
             }
           }
@@ -156,7 +156,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
         }
     }
 
@@ -172,7 +172,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
     public static void clearKeyboardSupportReferences(byte param0) {
         field_e = null;
         if (param0 != -117) {
-          KeyboardInputHandler.a(-34);
+          KeyboardInputHandler.clearSharedKeyboardHandler(-34);
           field_a = null;
           field_b = null;
           return;

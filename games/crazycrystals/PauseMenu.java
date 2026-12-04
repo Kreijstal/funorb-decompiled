@@ -20,7 +20,7 @@ final class PauseMenu extends MenuOverlay {
             PauseMenu.clearPauseMenuAssets(105);
           }
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "p.E(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "p.E(" + param0 + ')');
         }
     }
 
@@ -33,7 +33,7 @@ final class PauseMenu extends MenuOverlay {
           this.field_e.updatePointerSelectionFromBounds(157, ScoreTallyRevealPhase.field_n, 26, (byte) 76, 325);
           discarded$0 = this.applyPauseMenuSelection((byte) 69);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "p.C(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "p.C(" + param0 + ')');
         }
     }
 
@@ -76,14 +76,14 @@ final class PauseMenu extends MenuOverlay {
                 } else {
                   if (ScoreModifierCountStep.field_k != param2) {
                     if (param2 == rk.field_g) {
-                      var10 = ScoreTallyRevealPhase.field_m.stringWidth(q.field_d);
+                      var10 = ScoreTallyRevealPhase.field_m.stringWidth(PlayerResultState.field_d);
                       var11 = ScoreTallyRevealPhase.field_m.stringWidth(StyledWidgetRenderer.field_t);
                       var12 = ScoreTallyRevealPhase.field_m.stringWidth(LoginPanel.field_D);
                       if (var12 > var11) {
                         var11 = var12;
                       }
                       var13 = 240 + (var10 - var11) / 2;
-                      ScoreTallyRevealPhase.field_m.drawRightAligned(q.field_d, var13, 17 + param1, var9, -1);
+                      ScoreTallyRevealPhase.field_m.drawRightAligned(PlayerResultState.field_d, var13, 17 + param1, var9, -1);
                       stackIn_34_0 = ScoreTallyRevealPhase.field_m;
                       if (MouseWheelInput.field_j) {
                         stackIn_35_1 = StyledWidgetRenderer.field_t;
@@ -114,7 +114,7 @@ final class PauseMenu extends MenuOverlay {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var5), "p.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var5), "p.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -242,7 +242,7 @@ final class PauseMenu extends MenuOverlay {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2), "p.B(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "p.B(" + param0 + ')');
         }
     }
 
@@ -264,7 +264,7 @@ final class PauseMenu extends MenuOverlay {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2), "p.F(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "p.F(" + param0 + ')');
         }
     }
 
@@ -304,7 +304,7 @@ final class PauseMenu extends MenuOverlay {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2), "p.<init>(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "p.<init>(" + param0 + ')');
         }
     }
 
@@ -343,7 +343,7 @@ final class PauseMenu extends MenuOverlay {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw dn.wrapClientException((Throwable) ((Object) var2), "p.D(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var2), "p.D(" + param0 + ')');
         }
     }
 

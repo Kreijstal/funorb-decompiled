@@ -28,7 +28,7 @@ abstract class KeyTallyStep extends TileScoreTallyStep {
         if (param0 != 1843275042) {
           return 68;
         }
-        return q.field_a[LaserBeamTile.field_n[param1]].field_m;
+        return PlayerResultState.field_a[LaserBeamTile.field_n[param1]].field_m;
     }
 
     static {

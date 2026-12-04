@@ -9,11 +9,11 @@ abstract class SpiderTallyStep extends TileScoreTallyStep {
 
     final int getPlayerTallyItemCount(int param0, int param1) {
         if (param0 == 1843275042) {
-          return q.field_a[LaserBeamTile.field_n[param1]].field_d;
+          return PlayerResultState.field_a[LaserBeamTile.field_n[param1]].field_d;
         }
         String var4 = (String) null;
         SpiderTallyStep.validateEmailDomain(false, (String) null);
-        return q.field_a[LaserBeamTile.field_n[param1]].field_d;
+        return PlayerResultState.field_a[LaserBeamTile.field_n[param1]].field_d;
     }
 
     final static EmailValidationError validateEmailDomain(boolean param0, String param1) {
@@ -61,7 +61,7 @@ abstract class SpiderTallyStep extends TileScoreTallyStep {
               return stackIn_20_0;
             }
             var6 = var4[var5];
-            var7 = w.validateEmailDomainLabel((byte) -44, var6);
+            var7 = ServicePayloadRequest.validateEmailDomainLabel((byte) -44, var6);
             if (var7 == null) {
               var5++;
               continue;
@@ -80,7 +80,7 @@ abstract class SpiderTallyStep extends TileScoreTallyStep {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
         }
     }
 
@@ -157,7 +157,7 @@ abstract class SpiderTallyStep extends TileScoreTallyStep {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(',').append(param1).append(')').toString());
         }
     }
 

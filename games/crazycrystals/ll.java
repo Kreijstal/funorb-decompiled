@@ -6,7 +6,7 @@ import java.util.*;
 final class ll {
     static String field_a;
 
-    final static boolean a(ContactListEntry param0, int param1, ContactListEntry param2) {
+    final static boolean sortsAfterContact(ContactListEntry param0, int param1, ContactListEntry param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -21,7 +21,7 @@ final class ll {
         try {
           if (param1 != 0) {
             var5 = (ContactListEntry) null;
-            ll.a((ContactListEntry) null, -78, (ContactListEntry) null);
+            ll.sortsAfterContact((ContactListEntry) null, -78, (ContactListEntry) null);
           }
           var3_int = -param2.field_db + param0.field_db;
           if (NameSuggestionsPanel.field_z != param0.field_cb) {
@@ -55,11 +55,11 @@ final class ll {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 
-    final static void a(int param0, boolean param1, boolean param2) {
+    final static void resetAndStartCurrentLevel(int param0, boolean param1, boolean param2) {
         try {
           RuntimeException decompiledCaughtException = null;
           RuntimeException var3 = null;
@@ -100,12 +100,12 @@ final class ll {
             IntrusiveDequeIterator.field_e = 0;
             SecondaryIntrusiveDeque.field_d = 0;
             for (var5 = 0; var5 < 3; var5++) {
-              q.field_a[var5].resetLevelStatistics((byte) 118);
+              PlayerResultState.field_a[var5].resetLevelStatistics((byte) 118);
             }
             var5Lifetime1 = -3 + var4[0].length;
             var6 = -3 + var4.length;
             var7 = (var6 - 2) / 2 + 4;
-            w.field_f = var7;
+            ServicePayloadRequest.field_f = var7;
             var8 = 4 + (var5Lifetime1 - 2) / 2;
             MostCrystalsBonus.field_i = var8;
             WidgetStateStyle.field_d = 0;
@@ -115,8 +115,8 @@ final class ll {
             IntrusiveDequeIterator.field_d = CipherPacketBuffer.copyPuzzleTilesWithBorder(var8, false, var7, -93, var4);
             AccountNameAvailabilityValidator.a(var8, -8383, var7, IntrusiveDequeIterator.field_d);
             if (null == SpiderRevealStep.field_q ||
-              !SpiderRevealStep.field_q.equals(hf.field_b[var10.field_d])) {
-              SecondCrystalTallyStep.setBoardMusicTrack(FloatingScoreLabel.field_j[var10.field_d], hf.field_b[var10.field_d], (byte) 80);
+              !SpiderRevealStep.field_q.equals(LevelMusicCatalog.field_b[var10.field_d])) {
+              SecondCrystalTallyStep.setBoardMusicTrack(FloatingScoreLabel.field_j[var10.field_d], LevelMusicCatalog.field_b[var10.field_d], (byte) 80);
             }
             ResizableModalDialog.field_O = 0;
             ConfirmedEmailAvailabilityValidator.field_l = TileInspectionEntry.calculateBoardOverviewCamera(45, var8, var7);
@@ -142,7 +142,7 @@ final class ll {
             }
             CipherPacketBuffer.field_k[2] = 0;
             CipherPacketBuffer.field_k[1] = 0;
-            qp.field_f = false;
+            ServiceAcknowledgment.field_f = false;
             DelayedIncomingPacket.field_f = 0;
             ProxyAuthenticationRequiredException.field_c = 0;
             CipherPacketBuffer.field_k[0] = 32;
@@ -150,7 +150,7 @@ final class ll {
           } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var3 = decompiledCaughtException;
-            throw dn.wrapClientException((Throwable) ((Object) var3), "ll.A(" + param0 + ',' + param1 + ',' + param2 + ')');
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) var3), "ll.A(" + param0 + ',' + param1 + ',' + param2 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

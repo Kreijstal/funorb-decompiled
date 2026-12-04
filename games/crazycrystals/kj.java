@@ -16,8 +16,8 @@ final class kj {
         field_c = null;
     }
 
-    final static void a(byte param0) {
-        bp.field_b = null;
+    final static void clearScoreTallyTemporaryData(byte param0) {
+        TallyAnimationData.field_b = null;
         HighscoreCategoryMenu.field_l = null;
         KeyTallyStep.field_g = null;
         LevelLostScene.field_i = null;
@@ -30,7 +30,7 @@ final class kj {
         ArchiveLoadingProgress.field_j = null;
     }
 
-    final static void a(uf param0, byte param1) {
+    final static void appendBoundedChatHistory(GameChatMessage param0, byte param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -54,19 +54,19 @@ final class kj {
           for (var2_int = 0; var2_int < 3; var2_int++) {
             ScoreModifierRevealStep.field_j[var2_int] = 0;
           }
-          for (var2_intLifetime1 = 0; jl.field_d > var2_intLifetime1; var2_intLifetime1++) {
+          for (var2_intLifetime1 = 0; ClientSessionPacketSupport.field_d > var2_intLifetime1; var2_intLifetime1++) {
             if (ModalDialogHost.field_D[var2_intLifetime1].field_f == param0.field_f) {
-              dupTemp$3 = ModalDialogHost.field_D[var2_intLifetime1].a(true);
+              dupTemp$3 = ModalDialogHost.field_D[var2_intLifetime1].getChatDisplayPriority(true);
               ScoreModifierRevealStep.field_j[dupTemp$3] = ScoreModifierRevealStep.field_j[dupTemp$3] + 1;
             }
           }
-          dupTemp$0 = param0.a(true);
+          dupTemp$0 = param0.getChatDisplayPriority(true);
           ScoreModifierRevealStep.field_j[dupTemp$0] = ScoreModifierRevealStep.field_j[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
-          for (var3 = 0; jl.field_d > var3; var3++) {
+          for (var3 = 0; ClientSessionPacketSupport.field_d > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_f == ModalDialogHost.field_D[var3].field_f) {
-              var4 = ModalDialogHost.field_D[var3].a(true);
+              var4 = ModalDialogHost.field_D[var3].getChatDisplayPriority(true);
               if (Bomb.field_A < ScoreModifierRevealStep.field_j[var4]) {
                 ScoreModifierRevealStep.field_j[var4] = ScoreModifierRevealStep.field_j[var4] - 1;
                 decompiledFrameRemainder0 = false;
@@ -78,9 +78,9 @@ final class kj {
               ModalDialogHost.field_D[incrementValue$2] = ModalDialogHost.field_D[var3];
             }
           }
-          jl.field_d = var2_intLifetime2;
-          fieldTemp$1 = jl.field_d;
-          jl.field_d = jl.field_d + 1;
+          ClientSessionPacketSupport.field_d = var2_intLifetime2;
+          fieldTemp$1 = ClientSessionPacketSupport.field_d;
+          ClientSessionPacketSupport.field_d = ClientSessionPacketSupport.field_d + 1;
           ModalDialogHost.field_D[fieldTemp$1] = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -93,7 +93,7 @@ final class kj {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(')').toString());
         }
     }
 

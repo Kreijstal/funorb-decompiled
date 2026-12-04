@@ -1,22 +1,22 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jj {
+final class GameLoginHandshake {
     static int field_b;
     static SpatialSoundEffect field_c;
     static PcmSample field_a;
 
-    final static void a(int param0) {
-        if (oi.field_c != null) {
-          oi.field_c.close((byte) -118);
-          oi.field_c = null;
+    final static void closeGameSocket(int param0) {
+        if (FieldValidationState.field_c != null) {
+          FieldValidationState.field_c.close((byte) -118);
+          FieldValidationState.field_c = null;
         }
         if (param0 != 4) {
           field_a = (PcmSample) null;
         }
     }
 
-    final static int a(String param0, boolean param1, String param2, int param3, boolean param4, boolean param5) {
+    final static int pollGameLoginHandshake(String param0, boolean param1, String param2, int param3, boolean param4, boolean param5) {
         try {
           int stackIn_4_0 = 0;
           CipherPacketBuffer stackIn_24_0 = null;
@@ -49,7 +49,7 @@ final class jj {
           int var8Lifetime1;
           var9 = CrazyCrystals.field_B;
           try {
-            if (oi.field_c == null &&
+            if (FieldValidationState.field_c == null &&
               !ResultScene.pollLoginConnection((byte) -19, param4)) {
               stackIn_4_0 = -1;
               return stackIn_4_0;
@@ -64,9 +64,9 @@ final class jj {
               } else {
                 GameConnectionStage.field_c = TileScoreTallyStep.a(false, param0, param1, param2);
               }
-              tp.field_f.position = 0;
-              tp.field_f.writeByte(true, 14);
-              tp.field_f.writeByte(true, GameConnectionStage.field_c.getLoginRequestType(0).field_b);
+              HighScoreNameEntry.field_f.position = 0;
+              HighScoreNameEntry.field_f.writeByte(true, 14);
+              HighScoreNameEntry.field_f.writeByte(true, GameConnectionStage.field_c.getLoginRequestType(0).field_b);
               HighScoreTableRequest.flushGameConnectionOutput(-1, (byte) -48);
               ScoreTallyRevealPhase.field_k = CheckboxWidget.field_F;
             }
@@ -106,7 +106,7 @@ final class jj {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  jj.a(4);
+                  GameLoginHandshake.closeGameSocket(4);
                   SurvivalBonus.field_g = false;
                   stackIn_34_0 = var6_intLifetime1;
                   return stackIn_34_0;
@@ -126,7 +126,7 @@ final class jj {
               var6 = ConfirmedEmailAvailabilityValidator.field_n.readNullableString(0);
               var7 = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               if ((var7 & 1) != 0) {
-                jl.b(65);
+                ClientSessionPacketSupport.storeReceivedClientSeed(65);
               }
               if (!param4) {
                 stackIn_45_0 = ((4 & var7) != 0);
@@ -155,7 +155,7 @@ final class jj {
                 gg.field_d.rememberLoginMethod(1, FirstTryBonus.getActiveApplet((byte) -20));
               } else {
                 if (GameConnectionStage.field_c.getLoginRequestType(0) == PlayerExplosionAnimation.field_n) {
-                  wp.field_c.rememberLoginMethod(1, FirstTryBonus.getActiveApplet((byte) -20));
+                  ClientErrorReporter.field_c.rememberLoginMethod(1, FirstTryBonus.getActiveApplet((byte) -20));
                 }
               }
               SurvivalBonus.field_g = false;
@@ -181,7 +181,7 @@ final class jj {
               if (DelayedIncomingPacket.field_l > 0) {
                 fj.field_d = true;
               }
-              tp.field_f.setCipherSeed(WallTile.field_r, true);
+              HighScoreNameEntry.field_f.setCipherSeed(WallTile.field_r, true);
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
                 WallTile.field_r[var8Lifetime1] = WallTile.field_r[var8Lifetime1] + 50;
               }
@@ -191,7 +191,7 @@ final class jj {
             }
             if (GameCanvas.field_a == ScoreTallyRevealPhase.field_k &&
               ModalDialogHost.f((byte) 60)) {
-              jj.a(4);
+              GameLoginHandshake.closeGameSocket(4);
               if (FullscreenNoticeType.field_b == 7 &&
                 !SurvivalBonus.field_g) {
                 SurvivalBonus.field_g = true;
@@ -206,7 +206,7 @@ final class jj {
               stackIn_85_0 = FullscreenNoticeType.field_b;
               return stackIn_85_0;
             }
-            if (oi.field_c == null) {
+            if (FieldValidationState.field_c == null) {
               if (SurvivalBonus.field_g) {
                 if (30000L < ScrollArrowButton.getMillisSinceGameSocketRead(-1322)) {
                   MainMenu.field_j = MouseWheelInput.field_f;
@@ -240,7 +240,7 @@ final class jj {
             } else {
               stackIn_104_2 = "{...}";
             }
-            throw dn.wrapClientException((Throwable) ((Object) stackIn_100_0), ((StringBuilder) (Object) stackIn_103_1).append(stackIn_104_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+            throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_100_0), ((StringBuilder) (Object) stackIn_103_1).append(stackIn_104_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

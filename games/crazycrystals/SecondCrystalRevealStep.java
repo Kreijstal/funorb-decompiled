@@ -35,7 +35,7 @@ final class SecondCrystalRevealStep extends SecondCrystalTallyStep {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -79,12 +79,12 @@ final class SecondCrystalRevealStep extends SecondCrystalTallyStep {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
         }
     }
 
     final void playQueuedTallySounds(byte param0) {
-        TextLayout.field_d.playSampleWithPan(jj.field_a, 100, this.field_i * (48 * KeyTile.field_m), this.field_h / this.field_i);
+        TextLayout.field_d.playSampleWithPan(GameLoginHandshake.field_a, 100, this.field_i * (48 * KeyTile.field_m), this.field_h / this.field_i);
         int var2 = -101 % ((29 - param0) / 42);
         this.field_i = 0;
         this.field_h = 0;

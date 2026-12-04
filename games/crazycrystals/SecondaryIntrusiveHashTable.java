@@ -51,7 +51,7 @@ final class SecondaryIntrusiveHashTable {
           param0.field_k = param1;
           param0.field_j.field_g = param0;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "vp.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "vp.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -101,9 +101,9 @@ final class SecondaryIntrusiveHashTable {
           return;
         }
         try {
-          hf.field_a = 0;
+          LevelMusicCatalog.field_a = 0;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "vp.C(" + param0 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "vp.C(" + param0 + ')');
         }
     }
 

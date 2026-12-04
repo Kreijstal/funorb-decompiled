@@ -31,7 +31,7 @@ final class PlayerSparkBurstAnimation extends PlayerTileAnimation {
         try {
           this.field_i = new SparkBurstTileOverlay((PuzzleTile) null, 0, 0);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "jk.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "jk.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

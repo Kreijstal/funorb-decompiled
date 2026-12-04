@@ -19,7 +19,7 @@ final class hc {
         WeightedLruCache.field_a = ValidationStatusIcon.field_F;
         fp.field_a = CheckboxRenderer.field_g;
         je.field_j = NameSuggestionsPanel.field_F;
-        ll.a(-94, param0, false);
+        ll.resetAndStartCurrentLevel(-94, param0, false);
         FrontendMenu.field_c = param1 ? true : false;
     }
 

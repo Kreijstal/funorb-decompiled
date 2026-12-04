@@ -59,7 +59,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -69,7 +69,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           int var5_int = -82 % ((param1 + 50) / 59);
           super.updatePointer(param0, -121, param2, param3);
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "sb.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "sb.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -95,7 +95,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw dn.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -105,9 +105,9 @@ final class ValidationStatusIcon extends InteractiveWidget {
             ResourceArchive var3 = (ResourceArchive) null;
             ValidationStatusIcon.loadLevelLostSound((ResourceArchive) null, 6);
           }
-          hb.field_k = VorbisSample.loadByName(param0, "initialset", "level-lost").decodeAllToPcm();
+          RankingTableRequest.field_k = VorbisSample.loadByName(param0, "initialset", "level-lost").decodeAllToPcm();
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "sb.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "sb.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -128,14 +128,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
         try {
           this.field_H = param0;
         } catch (RuntimeException runtimeException) {
-          throw dn.wrapClientException((Throwable) ((Object) runtimeException), "sb.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "sb.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
     final void drawWidget(int param0, byte param1, int param2, int param3) {
         int var5;
         int var6;
-        oi var8;
+        FieldValidationState var8;
         int var9;
         int var10;
         int var11;
@@ -151,7 +151,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int var9Lifetime2;
         int var10Lifetime1;
         int var10Lifetime2;
-        oi var8Lifetime1;
+        FieldValidationState var8Lifetime1;
         var11 = CrazyCrystals.field_B;
         super.drawWidget(param0, (byte) -110, param2, param3);
         if (param3 != 0) {

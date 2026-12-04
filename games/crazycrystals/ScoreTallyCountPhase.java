@@ -13,7 +13,7 @@ final class ScoreTallyCountPhase extends AnimatedScoreTallyPhase {
     final static IndexedSprite takeFirstDecodedIndexedSprite(int param0) {
         IndexedSprite var1 = null;
         if (param0 <= -33) {
-          var1 = new IndexedSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, PlayerExplosionAnimation.field_k[0], MouseWheelInput.field_a[0], PlayerExplosionAnimation.field_l[0], je.field_c[0], ui.field_c[0], BouncyBall.field_z);
+          var1 = new IndexedSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, PlayerExplosionAnimation.field_k[0], MouseWheelInput.field_a[0], PlayerExplosionAnimation.field_l[0], je.field_c[0], DecodedSpritePixels.field_c[0], BouncyBall.field_z);
           TextLinkRenderer.clearDecodedSpriteData(2188450);
           return var1;
         }
