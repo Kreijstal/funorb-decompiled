@@ -52,7 +52,7 @@ final class SafeTile extends PuzzleTile implements Cloneable {
         return true;
     }
 
-    final int a(boolean param0, boolean param1) {
+    final int getTileSupportFlags(boolean param0, boolean param1) {
         if (!param0) {
           return -79;
         }

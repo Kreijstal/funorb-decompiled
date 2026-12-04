@@ -21,7 +21,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         try {
           this.field_j = true;
           if (param4 != 17512) {
-            this.a(-19, -65, -62, (PuzzleTile[][]) null, 68, 12, 92, -106);
+            this.receiveSpiderWebPropagation(-19, -65, -62, (PuzzleTile[][]) null, 68, 12, 92, -106);
           }
           return (PuzzleTile) (this);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -44,7 +44,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         }
     }
 
-    final PuzzleTile a(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
+    final PuzzleTile applyBombBlast(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
         PuzzleTile var7 = null;
         int var9 = 0;
         Object stackIn_9_0;
@@ -84,12 +84,12 @@ abstract class PositionedTileEntity extends TileOverlay {
           stackIn_9_3 = param1;
           stackIn_9_4 = param2;
           stackIn_9_5 = (PuzzleTile[][]) (param3);
-          if (!this.b((byte) 97)) {
+          if (!this.allowsBombBlastThrough((byte) 97)) {
             stackIn_10_6 = null;
           } else {
             stackIn_10_6 = (RgbSprite[]) (param4);
           }
-          this.field_l = ((PuzzleTile) (Object) stackIn_9_1).a(stackIn_9_2, stackIn_9_3, stackIn_9_4, stackIn_9_5, stackIn_10_6, param5);
+          this.field_l = ((PuzzleTile) (Object) stackIn_9_1).applyBombBlast(stackIn_9_2, stackIn_9_3, stackIn_9_4, stackIn_9_5, stackIn_10_6, param5);
           if (this.a((byte) 42, param3, param0)) {
             return (PuzzleTile) (this);
           }
@@ -197,7 +197,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         }
     }
 
-    abstract void a(boolean param0, int param1, int param2, int param3, int param4, int param5);
+    abstract void drawPositionedEntity(boolean param0, int param1, int param2, int param3, int param4, int param5);
 
     void c(int param0, int param1, int param2) {
         if (param1 != -5) {
@@ -245,7 +245,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         }
     }
 
-    final PuzzleTile a(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
+    final PuzzleTile onEntityEnteringTile(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
         RuntimeException var8 = null;
         PuzzleTile stackIn_2_0 = null;
         PuzzleTile stackIn_8_0 = null;
@@ -256,7 +256,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         String stackIn_17_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          this.field_l = this.field_l.a(param0, param1, param2, param3, (byte) -91, param5, param6);
+          this.field_l = this.field_l.onEntityEnteringTile(param0, param1, param2, param3, (byte) -91, param5, param6);
           if (param4 > -87) {
             stackIn_2_0 = (PuzzleTile) null;
             return stackIn_2_0;
@@ -296,7 +296,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         return true;
     }
 
-    PuzzleTile a(LaserTraceCursor param0, byte param1, boolean param2, PuzzleTile[][] param3) {
+    PuzzleTile applyLaserBeam(LaserTraceCursor param0, byte param1, boolean param2, PuzzleTile[][] param3) {
         RuntimeException var5 = null;
         PuzzleTile stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -307,13 +307,13 @@ abstract class PositionedTileEntity extends TileOverlay {
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.field_s > 0) {
-            this.field_l = this.field_l.a(param0, (byte) -101, param2, param3);
+            this.field_l = this.field_l.applyLaserBeam(param0, (byte) -101, param2, param3);
             return (PuzzleTile) (this);
           }
           if (param1 > -74) {
             this.field_p = -83;
           }
-          stackIn_6_0 = super.a(param0, (byte) -108, param2, param3);
+          stackIn_6_0 = super.applyLaserBeam(param0, (byte) -108, param2, param3);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -335,7 +335,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         }
     }
 
-    boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
+    boolean canEntityMoveIntoTile(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         boolean stackIn_9_0 = false;
         boolean stackIn_11_0 = false;
@@ -346,7 +346,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         String stackIn_20_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!this.field_l.a(param0, param1, param2, param3, param4, param5, param6, param7)) {
+          if (!this.field_l.canEntityMoveIntoTile(param0, param1, param2, param3, param4, param5, param6, param7)) {
             return false;
           }
           if (this.field_o == param7 &&
@@ -380,7 +380,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         }
     }
 
-    abstract int a(boolean param0, int param1);
+    abstract int getEntitySupportFlags(boolean param0, int param1);
 
     public static void clearStaticReferences(int param0) {
         if (param0 != -1) {
@@ -514,7 +514,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         }
     }
 
-    PuzzleTile b(PuzzleTile[][] param0, int param1, byte param2, int param3) {
+    PuzzleTile updateTileOverlay(PuzzleTile[][] param0, int param1, byte param2, int param3) {
         Object stackIn_4_0 = null;
         PuzzleTile stackIn_9_0 = null;
         fm stackIn_32_0 = null;
@@ -590,7 +590,7 @@ abstract class PositionedTileEntity extends TileOverlay {
                 param0[0].length > var8 &&
                 var9 >= 0 &&
                 var9 < param0.length) {
-                if (param0[var9][var8].e(-4128)) {
+                if (param0[var9][var8].canReceiveTeleport(-4128)) {
                   mb.field_g = mb.field_g + 10;
                   fn.field_j = fn.field_j + 10;
                   fp.field_a = fp.field_a + 20;
@@ -735,7 +735,7 @@ abstract class PositionedTileEntity extends TileOverlay {
             if (this.field_m == 0) {
               this.field_m = this.field_m + 1;
             }
-            param1[param0 + this.field_s][this.field_o + param3] = param1[this.field_s + param0][this.field_o + param3].a(this.field_s, this, this.field_o, param0, (byte) -91, param3, param1);
+            param1[param0 + this.field_s][this.field_o + param3] = param1[this.field_s + param0][this.field_o + param3].onEntityEnteringTile(this.field_s, this, this.field_o, param0, (byte) -91, param3, param1);
           }
           if (!param2) {
             stackIn_9_0 = super.a(param0, param1, false, param3);
@@ -830,7 +830,7 @@ abstract class PositionedTileEntity extends TileOverlay {
               }
               break;
             }
-            this.f(1, param2, param0, param1);
+            this.updateRestingEntity(1, param2, param0, param1);
             if ((this.field_s | this.field_o) != 0) {
               var5 = param0[param2 + this.field_s][this.field_o + param1];
               while (!(var5 instanceof ig)) {
@@ -933,7 +933,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         }
     }
 
-    final void a(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, int param5, int param6, int param7) {
+    final void receiveSpiderWebPropagation(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, int param5, int param6, int param7) {
         PositionedTileEntity var10 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -942,7 +942,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         RuntimeException var9 = null;
         try {
           if (this.g(0)) {
-            this.field_l.a(97, param1, param2, param3, param4, param5, param6, param7);
+            this.field_l.receiveSpiderWebPropagation(97, param1, param2, param3, param4, param5, param6, param7);
           }
           if (param0 <= 92) {
             var10 = (PositionedTileEntity) null;
@@ -963,7 +963,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         }
     }
 
-    final void a(PuzzleTile[][] param0, int param1, byte param2, int param3) {
+    final void propagateSpiderWebMaturity(PuzzleTile[][] param0, int param1, byte param2, int param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -974,7 +974,7 @@ abstract class PositionedTileEntity extends TileOverlay {
             this.b(0, 110, -35, (PuzzleTile[][]) null);
           }
           if (this.g(0)) {
-            this.field_l.a(param0, param1, (byte) 40, param3);
+            this.field_l.propagateSpiderWebMaturity(param0, param1, (byte) 40, param3);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1002,13 +1002,13 @@ abstract class PositionedTileEntity extends TileOverlay {
         if (var8 != null) {
           var9 = 2 * this.field_m * param1 / this.field_p;
           var10 = param2 * (this.field_m * 2) / this.field_p;
-          this.a(param3, var9 * this.field_o + param4, param1, param2, param5 + this.field_s * var10, 4261);
+          this.drawPositionedEntity(param3, var9 * this.field_o + param4, param1, param2, param5 + this.field_s * var10, 4261);
           var8.a((byte) -35);
           return;
         }
     }
 
-    final boolean a(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
+    final boolean canReceiveLaserBeam(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
         RuntimeException var4 = null;
         LaserTraceCursor stackIn_5_1 = null;
         boolean stackIn_6_2 = false;
@@ -1025,7 +1025,7 @@ abstract class PositionedTileEntity extends TileOverlay {
           }
           stackIn_5_1 = (LaserTraceCursor) (param2);
           stackIn_6_2 = !(param0);
-          stackIn_10_0 = (this.a(stackIn_5_1, stackIn_6_2, param1)) && (this.field_l.a(false, param1, param2));
+          stackIn_10_0 = (this.a(stackIn_5_1, stackIn_6_2, param1)) && (this.field_l.canReceiveLaserBeam(false, param1, param2));
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1048,7 +1048,7 @@ abstract class PositionedTileEntity extends TileOverlay {
     }
 
     void a(int param0, int param1, int param2, int param3, boolean param4) {
-        this.a(false, param1, param2, param0, param0 + param3, 4261);
+        this.drawPositionedEntity(false, param1, param2, param0, param0 + param3, 4261);
         if (!param4) {
           field_q = (wh) null;
         }
@@ -1059,7 +1059,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         this.field_p = 12;
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
+    final boolean canPlayerMoveIntoTile(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         boolean stackIn_10_0 = false;
         boolean stackIn_12_0 = false;
@@ -1070,7 +1070,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         String stackIn_21_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!this.field_l.a(param0, param1, param2, param3, param4, param5, param6)) {
+          if (!this.field_l.canPlayerMoveIntoTile(param0, param1, param2, param3, param4, param5, param6)) {
             return false;
           }
           if (this.field_o == param6 &&
@@ -1104,7 +1104,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         }
     }
 
-    void f(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    void updateRestingEntity(int param0, int param1, PuzzleTile[][] param2, int param3) {
         try {
           if (param0 != 1) {
             this.g(113);
@@ -1114,9 +1114,9 @@ abstract class PositionedTileEntity extends TileOverlay {
         }
     }
 
-    final PuzzleTile a(int param0, byte param1, int param2) {
+    final PuzzleTile receiveSpiderWebSpread(int param0, byte param1, int param2) {
         if (this.g(param1 ^ -110)) {
-          this.field_l = this.field_l.a(param0, (byte) -110, param2);
+          this.field_l = this.field_l.receiveSpiderWebSpread(param0, (byte) -110, param2);
         }
         if (param1 == -110) {
           return (PuzzleTile) (this);
@@ -1136,7 +1136,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         var6 = CrazyCrystals.field_B;
         try {
           if (param3 <= 58) {
-            this.b((PuzzleTile[][]) null, 70, (byte) 75, -111);
+            this.updateTileOverlay((PuzzleTile[][]) null, 70, (byte) 75, -111);
           }
           var5 = param2[param0 + this.field_s][this.field_o + param1];
           while (true) {
@@ -1161,7 +1161,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         }
     }
 
-    OffsetEntityTile a(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
+    OffsetEntityTile beginEntityMove(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
         OffsetEntityTile var7 = null;
         RuntimeException var7_ref = null;
         OffsetEntityTile var8 = null;
@@ -1181,7 +1181,7 @@ abstract class PositionedTileEntity extends TileOverlay {
           }
           this.field_s = param3;
           this.field_o = param5;
-          param0[param3 + param1][param4 + param5] = param0[param3 + param1][param5 + param4].a(param3, this, param5, param1, (byte) -110, param4, param0);
+          param0[param3 + param1][param4 + param5] = param0[param3 + param1][param5 + param4].onEntityEnteringTile(param3, this, param5, param1, (byte) -110, param4, param0);
           var8 = new OffsetEntityTile(this, param0[param1 + param3][param4 + param5]);
           var7 = var8;
           param0[param3 + param1][param5 + param4] = var8.e((byte) -8);
@@ -1201,12 +1201,12 @@ abstract class PositionedTileEntity extends TileOverlay {
         }
     }
 
-    final int a(boolean param0, boolean param1) {
-        int var3 = this.a(param1, 0);
+    final int getTileSupportFlags(boolean param0, boolean param1) {
+        int var3 = this.getEntitySupportFlags(param1, 0);
         if (0 != (2 & var3)) {
           var3 = var3 | 12;
         }
-        int var4 = this.field_l.a(param0, param1);
+        int var4 = this.field_l.getTileSupportFlags(param0, param1);
         if (!param0) {
           this.b(-122, 54, -56, (PuzzleTile[][]) null);
         }

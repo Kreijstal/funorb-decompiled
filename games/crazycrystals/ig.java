@@ -9,7 +9,7 @@ class ig extends TileOverlay {
     static String field_m;
     static RgbSprite field_q;
 
-    final boolean a(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
+    final boolean canReceiveLaserBeam(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
         RuntimeException var4 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -25,7 +25,7 @@ class ig extends TileOverlay {
           if (this.field_r) {
             stackIn_5_0 = false;
           } else {
-            stackIn_5_0 = this.field_l.a(param0, param1, param2);
+            stackIn_5_0 = this.field_l.canReceiveLaserBeam(param0, param1, param2);
           }
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -48,7 +48,7 @@ class ig extends TileOverlay {
         }
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
+    final boolean canEntityMoveIntoTile(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         boolean stackIn_5_0 = false;
         RuntimeException stackIn_8_0 = null;
@@ -62,7 +62,7 @@ class ig extends TileOverlay {
             field_m = (String) null;
           }
           if (!this.field_r) {
-            stackIn_5_0 = this.field_l.a(16736352, param1, param2, param3, param4, param5, param6, param7);
+            stackIn_5_0 = this.field_l.canEntityMoveIntoTile(16736352, param1, param2, param3, param4, param5, param6, param7);
           } else {
             stackIn_5_0 = false;
           }
@@ -87,7 +87,7 @@ class ig extends TileOverlay {
         }
     }
 
-    final PuzzleTile b(PuzzleTile[][] param0, int param1, byte param2, int param3) {
+    final PuzzleTile updateTileOverlay(PuzzleTile[][] param0, int param1, byte param2, int param3) {
         int var5_int = 0;
         RuntimeException var5 = null;
         PuzzleTile stackIn_5_0 = null;
@@ -124,7 +124,7 @@ class ig extends TileOverlay {
         }
     }
 
-    final PuzzleTile a(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
+    final PuzzleTile applyBombBlast(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
         RuntimeException var7 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -136,7 +136,7 @@ class ig extends TileOverlay {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!this.field_r) {
-            this.field_l = this.field_l.a(param0, param1, param2, param3, param4, (byte) -87);
+            this.field_l = this.field_l.applyBombBlast(param0, param1, param2, param3, param4, (byte) -87);
           }
           if (param5 != -87) {
             field_m = (String) null;
@@ -168,7 +168,7 @@ class ig extends TileOverlay {
         }
     }
 
-    final PuzzleTile a(int param0, int param1, PuzzleTile[][] param2, PuzzleTile param3, byte param4) {
+    final PuzzleTile onFallingObjectImpact(int param0, int param1, PuzzleTile[][] param2, PuzzleTile param3, byte param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         RuntimeException stackIn_4_0 = null;
@@ -178,7 +178,7 @@ class ig extends TileOverlay {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          this.field_l = this.field_l.a(param0, param1, param2, param3, (byte) 119);
+          this.field_l = this.field_l.onFallingObjectImpact(param0, param1, param2, param3, (byte) 119);
           var6_int = 47 % ((param4 - 73) / 42);
           return (PuzzleTile) (this);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -201,7 +201,7 @@ class ig extends TileOverlay {
         }
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
+    final boolean canPlayerMoveIntoTile(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;
@@ -217,7 +217,7 @@ class ig extends TileOverlay {
           if (this.field_r) {
             stackIn_6_0 = false;
           } else {
-            stackIn_6_0 = this.field_l.a((byte) -21, param1, param2, param3, param4, param5, param6);
+            stackIn_6_0 = this.field_l.canPlayerMoveIntoTile((byte) -21, param1, param2, param3, param4, param5, param6);
           }
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -240,12 +240,12 @@ class ig extends TileOverlay {
         }
     }
 
-    final int a(boolean param0, boolean param1) {
+    final int getTileSupportFlags(boolean param0, boolean param1) {
         if (param0) {
-          return this.field_r ? 0 : this.field_l.a(true, param1);
+          return this.field_r ? 0 : this.field_l.getTileSupportFlags(true, param1);
         }
         this.field_n = -26;
-        return this.field_r ? 0 : this.field_l.a(true, param1);
+        return this.field_r ? 0 : this.field_l.getTileSupportFlags(true, param1);
     }
 
     ig(PuzzleTile param0, RgbSprite[] param1, PuzzleTile param2, boolean param3) {
@@ -261,7 +261,7 @@ class ig extends TileOverlay {
         }
     }
 
-    final PuzzleTile a(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
+    final PuzzleTile onEntityEnteringTile(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
         RuntimeException var8 = null;
         PuzzleTile stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -271,11 +271,11 @@ class ig extends TileOverlay {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          this.field_l = this.field_l.a(param0, param1, param2, param3, (byte) -113, param5, param6);
+          this.field_l = this.field_l.onEntityEnteringTile(param0, param1, param2, param3, (byte) -113, param5, param6);
           if (param4 >= -87) {
             field_p = (String) null;
           }
-          stackIn_3_0 = super.a(param0, param1, param2, param3, (byte) -121, param5, param6);
+          stackIn_3_0 = super.onEntityEnteringTile(param0, param1, param2, param3, (byte) -121, param5, param6);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -297,13 +297,13 @@ class ig extends TileOverlay {
         }
     }
 
-    final boolean b(byte param0) {
+    final boolean allowsBombBlastThrough(byte param0) {
         if (param0 >= 43) {
-          return this.field_r ? false : this.field_l.b((byte) 83);
+          return this.field_r ? false : this.field_l.allowsBombBlastThrough((byte) 83);
         }
         LaserTraceCursor var3 = (LaserTraceCursor) null;
-        this.a(false, (PuzzleTile[][]) null, (LaserTraceCursor) null);
-        return this.field_r ? false : this.field_l.b((byte) 83);
+        this.canReceiveLaserBeam(false, (PuzzleTile[][]) null, (LaserTraceCursor) null);
+        return this.field_r ? false : this.field_l.allowsBombBlastThrough((byte) 83);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -317,12 +317,12 @@ class ig extends TileOverlay {
         field_m = null;
     }
 
-    final boolean e(int param0) {
+    final boolean canReceiveTeleport(int param0) {
         if (param0 == -4128) {
-          return !this.field_r ? this.field_l.e(-4128) : false;
+          return !this.field_r ? this.field_l.canReceiveTeleport(-4128) : false;
         }
         field_m = (String) null;
-        return !this.field_r ? this.field_l.e(-4128) : false;
+        return !this.field_r ? this.field_l.canReceiveTeleport(-4128) : false;
     }
 
     final void drawTileForeground(int param0, int param1, int param2, boolean param3, int param4, int param5) {

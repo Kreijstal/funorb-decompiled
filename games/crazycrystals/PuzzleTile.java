@@ -69,7 +69,7 @@ abstract class PuzzleTile {
         return this;
     }
 
-    abstract int a(boolean param0, boolean param1);
+    abstract int getTileSupportFlags(boolean param0, boolean param1);
 
     void a(int param0, boolean param1, int param2, int param3, int param4, int param5) {
         if (param0 >= -104) {
@@ -77,14 +77,14 @@ abstract class PuzzleTile {
         }
     }
 
-    PuzzleTile a(int param0, byte param1, int param2) {
+    PuzzleTile receiveSpiderWebSpread(int param0, byte param1, int param2) {
         if (param1 != -110) {
           field_c = (int[]) null;
         }
         return this;
     }
 
-    PuzzleTile a(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
+    PuzzleTile onEntityEnteringTile(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
         RuntimeException var8 = null;
         PuzzleTile stackIn_2_0 = null;
         RuntimeException stackIn_7_0 = null;
@@ -194,7 +194,7 @@ abstract class PuzzleTile {
         return this.field_a;
     }
 
-    PuzzleTile a(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
+    PuzzleTile applyBombBlast(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
         RuntimeException var7 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -263,14 +263,14 @@ abstract class PuzzleTile {
     void refreshTileBoardState(int param0, int param1, PuzzleTile[][] param2, int param3) {
         try {
           if (param0 <= 24) {
-            this.a(87, (PositionedTileEntity) null, -85, 69, (byte) 5, 44, (PuzzleTile[][]) null);
+            this.onEntityEnteringTile(87, (PositionedTileEntity) null, -85, 69, (byte) 5, 44, (PuzzleTile[][]) null);
           }
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "f.CC(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
-    boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
+    boolean canPlayerMoveIntoTile(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -333,7 +333,7 @@ abstract class PuzzleTile {
         }
     }
 
-    void a(PuzzleTile[][] param0, int param1, byte param2, int param3) {
+    void propagateSpiderWebMaturity(PuzzleTile[][] param0, int param1, byte param2, int param3) {
         try {
           if (param2 != 40) {
             this.getAttributedPlayerMask(false);
@@ -343,7 +343,7 @@ abstract class PuzzleTile {
         }
     }
 
-    void a(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, int param5, int param6, int param7) {
+    void receiveSpiderWebPropagation(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, int param5, int param6, int param7) {
         try {
           if (param0 <= 92) {
             this.field_a = -55;
@@ -356,7 +356,7 @@ abstract class PuzzleTile {
     void initializeTilePlacement(int param0, int param1, int param2, PuzzleTile[][] param3) {
         try {
           if (param0 != 393989) {
-            this.a(44, (byte) 18, -111);
+            this.receiveSpiderWebSpread(44, (byte) 18, -111);
           }
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "f.UB(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
@@ -384,7 +384,7 @@ abstract class PuzzleTile {
         }
     }
 
-    boolean b(byte param0) {
+    boolean allowsBombBlastThrough(byte param0) {
         if (param0 < 43) {
           field_f = (String) null;
           return false;
@@ -485,7 +485,7 @@ abstract class PuzzleTile {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2) {
-            this.a(55, -78, -114, (PuzzleTile[][]) null, 74, 39, 101, 81);
+            this.receiveSpiderWebPropagation(55, -78, -114, (PuzzleTile[][]) null, 74, 39, 101, 81);
           }
           return this;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -518,11 +518,11 @@ abstract class PuzzleTile {
 
     void setTileVariant(int param0, int param1) {
         if (param1 < 61) {
-          this.a(22, (PositionedTileEntity) null, 62, 110, (byte) -119, -24, (PuzzleTile[][]) null);
+          this.onEntityEnteringTile(22, (PositionedTileEntity) null, 62, 110, (byte) -119, -24, (PuzzleTile[][]) null);
         }
     }
 
-    boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
+    boolean canEntityMoveIntoTile(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -534,7 +534,7 @@ abstract class PuzzleTile {
           if (param0 == 16736352) {
             return false;
           }
-          this.a((LaserTraceCursor) null, (byte) -122, true, (PuzzleTile[][]) null);
+          this.applyLaserBeam((LaserTraceCursor) null, (byte) -122, true, (PuzzleTile[][]) null);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -563,7 +563,7 @@ abstract class PuzzleTile {
 
     abstract void a(int param0, int param1, int param2);
 
-    boolean a(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
+    boolean canReceiveLaserBeam(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
         RuntimeException var4 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -597,7 +597,7 @@ abstract class PuzzleTile {
         }
     }
 
-    PuzzleTile a(LaserTraceCursor param0, byte param1, boolean param2, PuzzleTile[][] param3) {
+    PuzzleTile applyLaserBeam(LaserTraceCursor param0, byte param1, boolean param2, PuzzleTile[][] param3) {
         RuntimeException var5 = null;
         PuzzleTile stackIn_2_0 = null;
         LaserBeamTile stackIn_4_0 = null;
@@ -647,7 +647,7 @@ abstract class PuzzleTile {
         }
     }
 
-    boolean e(int param0) {
+    boolean canReceiveTeleport(int param0) {
         if (param0 != -4128) {
           return false;
         }
@@ -660,7 +660,7 @@ abstract class PuzzleTile {
         }
     }
 
-    PuzzleTile a(int param0, int param1, PuzzleTile[][] param2, PuzzleTile param3, byte param4) {
+    PuzzleTile onFallingObjectImpact(int param0, int param1, PuzzleTile[][] param2, PuzzleTile param3, byte param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         RuntimeException stackIn_4_0 = null;

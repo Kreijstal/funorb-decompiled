@@ -36,7 +36,7 @@ final class KeyTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final PuzzleTile a(int param0, byte param1, int param2) {
+    final PuzzleTile receiveSpiderWebSpread(int param0, byte param1, int param2) {
         if (param1 != -110) {
           TileInspectionEntry var5 = (TileInspectionEntry) null;
           this.showTileTooltip(-70, (TileInspectionEntry) null);
@@ -71,14 +71,14 @@ final class KeyTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final int a(boolean param0, boolean param1) {
+    final int getTileSupportFlags(boolean param0, boolean param1) {
         if (!param0) {
           return -86;
         }
         return 12;
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
+    final boolean canPlayerMoveIntoTile(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -90,7 +90,7 @@ final class KeyTile extends TileOverlay implements Cloneable {
           if (param0 == -21) {
             return true;
           }
-          this.a(true, false);
+          this.getTileSupportFlags(true, false);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -140,7 +140,7 @@ final class KeyTile extends TileOverlay implements Cloneable {
         this.field_p = param0;
     }
 
-    final void a(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, int param5, int param6, int param7) {
+    final void receiveSpiderWebPropagation(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, int param5, int param6, int param7) {
         try {
           if (param0 < 92) {
             this.field_p = 78;
@@ -188,7 +188,7 @@ final class KeyTile extends TileOverlay implements Cloneable {
         field_n = null;
     }
 
-    final PuzzleTile a(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
+    final PuzzleTile onEntityEnteringTile(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
         int var11_int = 0;
         vh dupTemp$0 = null;
         int fieldTemp$1 = 0;
@@ -268,7 +268,7 @@ final class KeyTile extends TileOverlay implements Cloneable {
             }
           }
           this.field_l.recordTileAttribution(1 << var15.field_u, true, tm.field_e);
-          stackIn_20_0 = this.field_l.a(param0, param1, param2, param3, (byte) -93, param5, param6);
+          stackIn_20_0 = this.field_l.onEntityEnteringTile(param0, param1, param2, param3, (byte) -93, param5, param6);
           return stackIn_20_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

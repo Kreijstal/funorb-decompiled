@@ -16,14 +16,14 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
     private transient int field_q;
     private transient int field_x;
 
-    final boolean b(byte param0) {
+    final boolean allowsBombBlastThrough(byte param0) {
         if (param0 < 43) {
           return false;
         }
         return true;
     }
 
-    final PuzzleTile a(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
+    final PuzzleTile onEntityEnteringTile(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
         RuntimeException var8 = null;
         PuzzleTile stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -33,11 +33,11 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          this.field_l = this.field_l.a(param0, param1, param2, param3, (byte) -108, param5, param6);
+          this.field_l = this.field_l.onEntityEnteringTile(param0, param1, param2, param3, (byte) -108, param5, param6);
           if (param4 >= -87) {
-            this.a(52, (byte) 78, 42);
+            this.receiveSpiderWebSpread(52, (byte) 78, 42);
           }
-          stackIn_3_0 = super.a(param0, param1, param2, param3, (byte) -108, param5, param6);
+          stackIn_3_0 = super.onEntityEnteringTile(param0, param1, param2, param3, (byte) -108, param5, param6);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -81,10 +81,10 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
           this.field_r = this.field_t;
           this.field_t = param3 ? true : false;
           if (this.field_y) {
-            param0[param2][-1 + param1] = param0[param2][-1 + param1].a(param2, (byte) -110, -1 + param1);
-            param0[param2][param1 + 1] = param0[param2][1 + param1].a(param2, (byte) -110, 1 + param1);
-            param0[param2 - 1][param1] = param0[param2 - 1][param1].a(-1 + param2, (byte) -110, param1);
-            param0[param2 + 1][param1] = param0[param2 + 1][param1].a(param2 + 1, (byte) -110, param1);
+            param0[param2][-1 + param1] = param0[param2][-1 + param1].receiveSpiderWebSpread(param2, (byte) -110, -1 + param1);
+            param0[param2][param1 + 1] = param0[param2][1 + param1].receiveSpiderWebSpread(param2, (byte) -110, 1 + param1);
+            param0[param2 - 1][param1] = param0[param2 - 1][param1].receiveSpiderWebSpread(-1 + param2, (byte) -110, param1);
+            param0[param2 + 1][param1] = param0[param2 + 1][param1].receiveSpiderWebSpread(param2 + 1, (byte) -110, param1);
             this.field_y = false;
           }
         } catch (RuntimeException runtimeException) {
@@ -92,7 +92,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final PuzzleTile a(int param0, byte param1, int param2) {
+    final PuzzleTile receiveSpiderWebSpread(int param0, byte param1, int param2) {
         if (param1 != -110) {
           return (PuzzleTile) null;
         }
@@ -102,7 +102,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         return (PuzzleTile) (this);
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
+    final boolean canEntityMoveIntoTile(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -115,7 +115,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
           if (param0 != 16736352) {
             field_m = (String[]) null;
           }
-          stackIn_3_0 = this.field_l.a(16736352, param1, param2, param3, param4, param5, param6, param7);
+          stackIn_3_0 = this.field_l.canEntityMoveIntoTile(16736352, param1, param2, param3, param4, param5, param6, param7);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -137,7 +137,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final PuzzleTile a(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
+    final PuzzleTile applyBombBlast(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
         RuntimeException var7 = null;
         ig stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
@@ -199,7 +199,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final void a(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, int param5, int param6, int param7) {
+    final void receiveSpiderWebPropagation(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, int param5, int param6, int param7) {
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -238,7 +238,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final boolean a(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
+    final boolean canReceiveLaserBeam(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
         RuntimeException var4 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -249,7 +249,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            stackIn_4_0 = this.field_l.a(false, param1, param2);
+            stackIn_4_0 = this.field_l.canReceiveLaserBeam(false, param1, param2);
             return stackIn_4_0;
           }
           return false;
@@ -305,7 +305,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final void a(PuzzleTile[][] param0, int param1, byte param2, int param3) {
+    final void propagateSpiderWebMaturity(PuzzleTile[][] param0, int param1, byte param2, int param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -315,13 +315,13 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
           if (!this.field_y &&
             this.field_q >= 256) {
             this.field_y = true;
-            param0[param3][param1 - 1].a(param0, -1 + param1, (byte) 40, param3);
-            param0[param3][param1 + 1].a(param0, param1 + 1, (byte) 40, param3);
-            param0[param3 - 1][param1].a(param0, param1, (byte) 40, param3 - 1);
-            param0[param3 + 1][param1].a(param0, param1, (byte) 40, 1 + param3);
+            param0[param3][param1 - 1].propagateSpiderWebMaturity(param0, -1 + param1, (byte) 40, param3);
+            param0[param3][param1 + 1].propagateSpiderWebMaturity(param0, param1 + 1, (byte) 40, param3);
+            param0[param3 - 1][param1].propagateSpiderWebMaturity(param0, param1, (byte) 40, param3 - 1);
+            param0[param3 + 1][param1].propagateSpiderWebMaturity(param0, param1, (byte) 40, 1 + param3);
           }
           if (param2 != 40) {
-            this.a(-67, (PositionedTileEntity) null, -94, -97, (byte) 87, 72, (PuzzleTile[][]) null);
+            this.onEntityEnteringTile(-67, (PositionedTileEntity) null, -94, -97, (byte) 87, 72, (PuzzleTile[][]) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -390,7 +390,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
+    final boolean canPlayerMoveIntoTile(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -403,7 +403,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
           if (param0 != -21) {
             this.field_r = true;
           }
-          stackIn_3_0 = this.field_l.a((byte) -21, param1, param2, param3, param4, param5, param6);
+          stackIn_3_0 = this.field_l.canPlayerMoveIntoTile((byte) -21, param1, param2, param3, param4, param5, param6);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -572,18 +572,18 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         var8 = 76 % ((74 - param0) / 41);
     }
 
-    final boolean e(int param0) {
+    final boolean canReceiveTeleport(int param0) {
         if (param0 != -4128) {
           return false;
         }
-        return this.field_l.e(-4128);
+        return this.field_l.canReceiveTeleport(-4128);
     }
 
-    final int a(boolean param0, boolean param1) {
+    final int getTileSupportFlags(boolean param0, boolean param1) {
         if (!param0) {
           return 88;
         }
-        return this.field_l.a(true, param1);
+        return this.field_l.getTileSupportFlags(true, param1);
     }
 
     final TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
@@ -620,7 +620,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final PuzzleTile b(PuzzleTile[][] param0, int param1, byte param2, int param3) {
+    final PuzzleTile updateTileOverlay(PuzzleTile[][] param0, int param1, byte param2, int param3) {
         int var5_int = 0;
         RuntimeException var5 = null;
         RuntimeException stackIn_6_0 = null;
@@ -636,10 +636,10 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
             je.field_j = je.field_j + 1;
             b.field_a = b.field_a + 1;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 2;
-            param0[param1][param3 - 1].a(120, this.field_p, 0, param0, this.field_w, param1, 1, param3 - 1);
-            param0[param1][param3 + 1].a(95, this.field_p, 0, param0, this.field_w, param1, -1, 1 + param3);
-            param0[param1 - 1][param3].a(115, this.field_p, 1, param0, this.field_w, -1 + param1, 0, param3);
-            param0[param1 + 1][param3].a(94, this.field_p, -1, param0, this.field_w, param1 + 1, 0, param3);
+            param0[param1][param3 - 1].receiveSpiderWebPropagation(120, this.field_p, 0, param0, this.field_w, param1, 1, param3 - 1);
+            param0[param1][param3 + 1].receiveSpiderWebPropagation(95, this.field_p, 0, param0, this.field_w, param1, -1, 1 + param3);
+            param0[param1 - 1][param3].receiveSpiderWebPropagation(115, this.field_p, 1, param0, this.field_w, -1 + param1, 0, param3);
+            param0[param1 + 1][param3].receiveSpiderWebPropagation(94, this.field_p, -1, param0, this.field_w, param1 + 1, 0, param3);
           }
           return (PuzzleTile) (this);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -36,7 +36,7 @@ final class EarthTile extends bo implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 23525) {
-            this.a(-78, (PositionedTileEntity) null, 7, -88, (byte) 87, 74, (PuzzleTile[][]) null);
+            this.onEntityEnteringTile(-78, (PositionedTileEntity) null, 7, -88, (byte) 87, 74, (PuzzleTile[][]) null);
           }
           stackIn_3_0 = PacketBuffer.a(dq.field_H, param1, new EarthTile(new FloorTile(-1)), (byte) -83, IndexedSpriteState.field_b);
           return stackIn_3_0;
@@ -54,7 +54,7 @@ final class EarthTile extends bo implements Cloneable {
         }
     }
 
-    final PuzzleTile a(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
+    final PuzzleTile onEntityEnteringTile(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
         RuntimeException var8 = null;
         PlayerTileEntity var9 = null;
         PuzzleTile stackIn_3_0 = null;
@@ -67,7 +67,7 @@ final class EarthTile extends bo implements Cloneable {
         try {
           fn.field_j = fn.field_j - 3;
           if (param4 > -87) {
-            this.a(-12, (PositionedTileEntity) null, -116, -77, (byte) 28, -29, (PuzzleTile[][]) null);
+            this.onEntityEnteringTile(-12, (PositionedTileEntity) null, -116, -77, (byte) 28, -29, (PuzzleTile[][]) null);
           }
           mb.field_g = mb.field_g - 3;
           wd.field_j = wd.field_j - 1;
@@ -75,7 +75,7 @@ final class EarthTile extends bo implements Cloneable {
           tm.field_f.a(32, (param5 + param2) * 12, (param3 + param0) * 12, 60, (byte) -111);
           var9 = (PlayerTileEntity) (param1);
           this.field_l.recordTileAttribution(1 << var9.field_u, true, tm.field_e);
-          stackIn_3_0 = this.field_l.a(param0, param1, param2, param3, (byte) -98, param5, param6);
+          stackIn_3_0 = this.field_l.onEntityEnteringTile(param0, param1, param2, param3, (byte) -98, param5, param6);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -97,7 +97,7 @@ final class EarthTile extends bo implements Cloneable {
         }
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
+    final boolean canPlayerMoveIntoTile(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -144,7 +144,7 @@ final class EarthTile extends bo implements Cloneable {
         NanoFrameTimer.field_o[MouseWheelInput.field_j ? this.field_r : 0].drawScaled(param4, param5 - param2, param1 * 2, param2 * 3);
     }
 
-    final int a(boolean param0, boolean param1) {
+    final int getTileSupportFlags(boolean param0, boolean param1) {
         if (!param0) {
           field_q = 34;
           return 0;
@@ -156,7 +156,7 @@ final class EarthTile extends bo implements Cloneable {
         super(param0);
     }
 
-    final PuzzleTile a(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
+    final PuzzleTile applyBombBlast(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
         RuntimeException var7 = null;
         ig stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

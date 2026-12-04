@@ -23,7 +23,7 @@ final class Bomb extends qf implements Cloneable {
         to.field_c = to.field_c + 1;
     }
 
-    final void f(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    final void updateRestingEntity(int param0, int param1, PuzzleTile[][] param2, int param3) {
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -41,7 +41,7 @@ final class Bomb extends qf implements Cloneable {
           }
           if (0 == this.field_z &&
             !this.field_B) {
-            super.f(1, param1, param2, param3);
+            super.updateRestingEntity(1, param1, param2, param3);
             return;
           }
           return;
@@ -59,7 +59,7 @@ final class Bomb extends qf implements Cloneable {
         }
     }
 
-    final void a(boolean param0, int param1, int param2, int param3, int param4, int param5) {
+    final void drawPositionedEntity(boolean param0, int param1, int param2, int param3, int param4, int param5) {
         double var7_double;
         int var7;
         int var8;
@@ -393,7 +393,7 @@ final class Bomb extends qf implements Cloneable {
                                 {
                                 }
                                 {
-                                    var5 = this.field_l.a((PuzzleTile) (this), param0, param1, param2, ba.field_g, (byte) -87).a((PuzzleTile) (this), param0, param1, param2, ModelMesh.field_i, (byte) -87);
+                                    var5 = this.field_l.applyBombBlast((PuzzleTile) (this), param0, param1, param2, ba.field_g, (byte) -87).applyBombBlast((PuzzleTile) (this), param0, param1, param2, ModelMesh.field_i, (byte) -87);
                                     var6 = 1;
                                     statePc = 16;
                                     continue scanLoop1;
@@ -420,7 +420,7 @@ final class Bomb extends qf implements Cloneable {
                         } else {
                             /* Inlined CFG state: 17. */
                             {
-                                var7 = param2[param0][param1 - var6].b((byte) 98) ? 1 : 0;
+                                var7 = param2[param0][param1 - var6].allowsBombBlastThrough((byte) 98) ? 1 : 0;
                                 stackIn_20_0 = param2[param0];
                                 stackIn_18_0 = stackIn_20_0;
                                 stackIn_20_1 = -var6 + param1;
@@ -535,7 +535,7 @@ final class Bomb extends qf implements Cloneable {
                 }
                 case 23: {
                     try {
-                        stackIn_23_0[stackIn_23_1] = ((PuzzleTile) (Object) stackIn_23_2).a((PuzzleTile) (this), stackIn_23_4, stackIn_23_5, stackIn_23_6, stackIn_23_7, (byte) -87);
+                        stackIn_23_0[stackIn_23_1] = ((PuzzleTile) (Object) stackIn_23_2).applyBombBlast((PuzzleTile) (this), stackIn_23_4, stackIn_23_5, stackIn_23_6, stackIn_23_7, (byte) -87);
                         if (var7 == 0) {
                             statePc = 25;
                             continue scanLoop1;
@@ -578,7 +578,7 @@ final class Bomb extends qf implements Cloneable {
                         } else {
                             /* Inlined CFG state: 27. */
                             {
-                                var7 = param2[param0][param1 + var6].b((byte) 97) ? 1 : 0;
+                                var7 = param2[param0][param1 + var6].allowsBombBlastThrough((byte) 97) ? 1 : 0;
                                 stackIn_30_0 = param2[param0];
                                 stackIn_28_0 = stackIn_30_0;
                                 stackIn_30_1 = var6 + param1;
@@ -693,7 +693,7 @@ final class Bomb extends qf implements Cloneable {
                 }
                 case 33: {
                     try {
-                        stackIn_33_0[stackIn_33_1] = ((PuzzleTile) (Object) stackIn_33_2).a((PuzzleTile) (this), stackIn_33_4, stackIn_33_5, stackIn_33_6, stackIn_33_7, (byte) -87);
+                        stackIn_33_0[stackIn_33_1] = ((PuzzleTile) (Object) stackIn_33_2).applyBombBlast((PuzzleTile) (this), stackIn_33_4, stackIn_33_5, stackIn_33_6, stackIn_33_7, (byte) -87);
                         if (var7 != 0) {
                             /* Inlined CFG state: 35. */
                             {
@@ -739,7 +739,7 @@ final class Bomb extends qf implements Cloneable {
                         } else {
                             /* Inlined CFG state: 38. */
                             {
-                                var7 = param2[param0 - var6][param1].b((byte) 112) ? 1 : 0;
+                                var7 = param2[param0 - var6][param1].allowsBombBlastThrough((byte) 112) ? 1 : 0;
                                 stackIn_40_0 = param2[-var6 + param0];
                                 stackIn_39_0 = stackIn_40_0;
                                 stackIn_40_1 = param1;
@@ -796,7 +796,7 @@ final class Bomb extends qf implements Cloneable {
                 }
                 case 41: {
                     try {
-                        stackIn_41_0[stackIn_41_1] = ((PuzzleTile) (Object) stackIn_41_2).a((PuzzleTile) (this), stackIn_41_4, stackIn_41_5, stackIn_41_6, stackIn_41_7, (byte) -87);
+                        stackIn_41_0[stackIn_41_1] = ((PuzzleTile) (Object) stackIn_41_2).applyBombBlast((PuzzleTile) (this), stackIn_41_4, stackIn_41_5, stackIn_41_6, stackIn_41_7, (byte) -87);
                         if (var7 != 0) {
                             /* Inlined CFG state: 43. */
                             {
@@ -842,7 +842,7 @@ final class Bomb extends qf implements Cloneable {
                         } else {
                             /* Inlined CFG state: 46. */
                             {
-                                var7 = param2[var6 + param0][param1].b((byte) 58) ? 1 : 0;
+                                var7 = param2[var6 + param0][param1].allowsBombBlastThrough((byte) 58) ? 1 : 0;
                                 stackIn_48_0 = param2[var6 + param0];
                                 stackIn_47_0 = stackIn_48_0;
                                 stackIn_48_1 = param1;
@@ -918,7 +918,7 @@ final class Bomb extends qf implements Cloneable {
                 }
                 case 49: {
                     try {
-                        stackIn_49_0[stackIn_49_1] = ((PuzzleTile) (Object) stackIn_49_2).a((PuzzleTile) (this), stackIn_49_4, stackIn_49_5, stackIn_49_6, stackIn_49_7, (byte) -87);
+                        stackIn_49_0[stackIn_49_1] = ((PuzzleTile) (Object) stackIn_49_2).applyBombBlast((PuzzleTile) (this), stackIn_49_4, stackIn_49_5, stackIn_49_6, stackIn_49_7, (byte) -87);
                         if (var7 != 0) {
                             /* Inlined CFG state: 51. */
                             {
@@ -1075,10 +1075,10 @@ final class Bomb extends qf implements Cloneable {
         }
     }
 
-    final boolean b(byte param0) {
+    final boolean allowsBombBlastThrough(byte param0) {
         if (param0 <= 43) {
           PuzzleTile var3 = (PuzzleTile) null;
-          this.a(-108, 119, (PuzzleTile[][]) null, (PuzzleTile) null, (byte) -39);
+          this.onFallingObjectImpact(-108, 119, (PuzzleTile[][]) null, (PuzzleTile) null, (byte) -39);
         }
         return this.field_B;
     }
@@ -1347,7 +1347,7 @@ final class Bomb extends qf implements Cloneable {
         }
     }
 
-    final PuzzleTile a(int param0, int param1, PuzzleTile[][] param2, PuzzleTile param3, byte param4) {
+    final PuzzleTile onFallingObjectImpact(int param0, int param1, PuzzleTile[][] param2, PuzzleTile param3, byte param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         RuntimeException stackIn_4_0 = null;

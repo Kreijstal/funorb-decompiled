@@ -18,7 +18,7 @@ final class HoleTile extends PuzzleTile implements Cloneable {
         field_l = null;
     }
 
-    final boolean a(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
+    final boolean canReceiveLaserBeam(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
         RuntimeException var4 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -78,7 +78,7 @@ final class HoleTile extends PuzzleTile implements Cloneable {
         var7 = 8 / ((-70 - param1) / 33);
     }
 
-    final int a(boolean param0, boolean param1) {
+    final int getTileSupportFlags(boolean param0, boolean param1) {
         if (!param0) {
           field_k = (RgbSprite) null;
           return 3;
@@ -86,21 +86,21 @@ final class HoleTile extends PuzzleTile implements Cloneable {
         return 3;
     }
 
-    final PuzzleTile a(int param0, byte param1, int param2) {
+    final PuzzleTile receiveSpiderWebSpread(int param0, byte param1, int param2) {
         if (param1 != -110) {
           return (PuzzleTile) null;
         }
-        return new SpiderWebTile(param2, param0, (PuzzleTile) (this)).a(param0, (byte) -110, param2);
+        return new SpiderWebTile(param2, param0, (PuzzleTile) (this)).receiveSpiderWebSpread(param0, (byte) -110, param2);
     }
 
-    final boolean e(int param0) {
+    final boolean canReceiveTeleport(int param0) {
         if (param0 != -4128) {
           return false;
         }
         return true;
     }
 
-    final boolean b(byte param0) {
+    final boolean allowsBombBlastThrough(byte param0) {
         if (param0 <= 43) {
           this.field_i = 114;
           return true;
@@ -116,7 +116,7 @@ final class HoleTile extends PuzzleTile implements Cloneable {
         return DisplayNameSelectionPanel.a(param2, param4 + 86, param0, param1, false, param3);
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
+    final boolean canPlayerMoveIntoTile(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -211,7 +211,7 @@ final class HoleTile extends PuzzleTile implements Cloneable {
         }
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
+    final boolean canEntityMoveIntoTile(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -249,7 +249,7 @@ final class HoleTile extends PuzzleTile implements Cloneable {
         this(0);
     }
 
-    final PuzzleTile a(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
+    final PuzzleTile applyBombBlast(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
         RuntimeException var7 = null;
         PuzzleTile stackIn_2_0 = null;
         ig stackIn_8_0 = null;
@@ -306,7 +306,7 @@ final class HoleTile extends PuzzleTile implements Cloneable {
           return;
         }
         LaserTraceCursor var5 = (LaserTraceCursor) null;
-        this.a(false, (PuzzleTile[][]) null, (LaserTraceCursor) null);
+        this.canReceiveLaserBeam(false, (PuzzleTile[][]) null, (LaserTraceCursor) null);
     }
 
     final void setTileVariant(int param0, int param1) {

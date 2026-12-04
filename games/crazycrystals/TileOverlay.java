@@ -9,9 +9,9 @@ abstract class TileOverlay extends PuzzleTile {
     boolean field_k;
     static IndexedSprite[] field_i;
 
-    void a(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, int param5, int param6, int param7) {
+    void receiveSpiderWebPropagation(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, int param5, int param6, int param7) {
         try {
-          this.field_l.a(99, param1, param2, param3, param4, param5, param6, param7);
+          this.field_l.receiveSpiderWebPropagation(99, param1, param2, param3, param4, param5, param6, param7);
           if (param0 < 92) {
             field_i = (IndexedSprite[]) null;
           }
@@ -118,7 +118,7 @@ abstract class TileOverlay extends PuzzleTile {
 
     int d(byte param0) {
         if (param0 > -40) {
-          this.b((PuzzleTile[][]) null, -105, (byte) 127, 83);
+          this.updateTileOverlay((PuzzleTile[][]) null, -105, (byte) 127, 83);
           return -1;
         }
         return -1;
@@ -179,7 +179,7 @@ abstract class TileOverlay extends PuzzleTile {
         }
     }
 
-    PuzzleTile b(PuzzleTile[][] param0, int param1, byte param2, int param3) {
+    PuzzleTile updateTileOverlay(PuzzleTile[][] param0, int param1, byte param2, int param3) {
         int var5_int = 0;
         RuntimeException var5 = null;
         RuntimeException stackIn_4_0 = null;
@@ -281,7 +281,7 @@ abstract class TileOverlay extends PuzzleTile {
         try {
           this.field_l.refreshTileBoardState(127, param1, param2, param3);
           if (param0 < 24) {
-            this.a(-115, -9, -27, (PuzzleTile[][]) null, -113, -120, -81, -14);
+            this.receiveSpiderWebPropagation(-115, -9, -27, (PuzzleTile[][]) null, -113, -120, -81, -14);
           }
           this.c(param1, 0, param2, param3);
         } catch (RuntimeException runtimeException) {
@@ -325,7 +325,7 @@ abstract class TileOverlay extends PuzzleTile {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -9352) {
-            this.a(103, (byte) 60, 20);
+            this.receiveSpiderWebSpread(103, (byte) 60, 20);
           }
           stackIn_3_0 = this.field_l.a(-9352, param1, param2, param3, param4);
           return stackIn_3_0;
@@ -357,7 +357,7 @@ abstract class TileOverlay extends PuzzleTile {
           }
           if (!this.field_j &&
             !this.field_k) {
-            stackIn_8_0 = this.b(param2, param1, (byte) -98, param3);
+            stackIn_8_0 = this.updateTileOverlay(param2, param1, (byte) -98, param3);
             return stackIn_8_0;
           }
           return (PuzzleTile) (this);
@@ -386,23 +386,23 @@ abstract class TileOverlay extends PuzzleTile {
         return (PuzzleTile) (this);
     }
 
-    void a(PuzzleTile[][] param0, int param1, byte param2, int param3) {
+    void propagateSpiderWebMaturity(PuzzleTile[][] param0, int param1, byte param2, int param3) {
         try {
-          this.field_l.a(param0, param1, param2, param3);
+          this.field_l.propagateSpiderWebMaturity(param0, param1, param2, param3);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "pn.EA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
-    PuzzleTile a(int param0, byte param1, int param2) {
-        this.field_l = this.field_l.a(param0, param1, param2);
+    PuzzleTile receiveSpiderWebSpread(int param0, byte param1, int param2) {
+        this.field_l = this.field_l.receiveSpiderWebSpread(param0, param1, param2);
         return (PuzzleTile) (this);
     }
 
     void c(int param0, int param1, PuzzleTile[][] param2, int param3) {
         try {
           if (param1 != 0) {
-            this.a(3, (byte) -106, -30);
+            this.receiveSpiderWebSpread(3, (byte) -106, -30);
           }
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "pn.W(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');

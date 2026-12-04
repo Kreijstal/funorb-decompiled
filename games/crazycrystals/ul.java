@@ -52,8 +52,8 @@ final class ul extends um {
         try {
           while (true) {
             param0.advanceOneTile(120);
-            if (param2[param0.field_c][param0.field_b].a(false, param2, param0)) {
-              param2[param0.field_c][param0.field_b] = param2[param0.field_c][param0.field_b].a(param0, (byte) -119, param1, param2);
+            if (param2[param0.field_c][param0.field_b].canReceiveLaserBeam(false, param2, param0)) {
+              param2[param0.field_c][param0.field_b] = param2[param0.field_c][param0.field_b].applyLaserBeam(param0, (byte) -119, param1, param2);
               continue;
             }
             break;

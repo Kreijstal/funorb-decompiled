@@ -10,7 +10,7 @@ final class jk extends fb {
     final fb a(int param0) {
         int var2 = 81 / ((param0 - 36) / 62);
         PuzzleTile[][] var3 = (PuzzleTile[][]) null;
-        if (null != this.field_i.b((PuzzleTile[][]) null, 0, (byte) 28, 0)) {
+        if (null != this.field_i.updateTileOverlay((PuzzleTile[][]) null, 0, (byte) 28, 0)) {
           return (fb) (this);
         }
         return null;

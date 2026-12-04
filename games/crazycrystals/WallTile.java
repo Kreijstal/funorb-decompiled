@@ -125,7 +125,7 @@ final class WallTile extends bo implements Cloneable {
         }
     }
 
-    final int a(boolean param0, boolean param1) {
+    final int getTileSupportFlags(boolean param0, boolean param1) {
         if (!param0) {
           return 97;
         }

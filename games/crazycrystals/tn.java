@@ -45,7 +45,7 @@ final class tn extends TileOverlay {
         }
     }
 
-    final PuzzleTile a(int param0, int param1, PuzzleTile[][] param2, PuzzleTile param3, byte param4) {
+    final PuzzleTile onFallingObjectImpact(int param0, int param1, PuzzleTile[][] param2, PuzzleTile param3, byte param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         RuntimeException stackIn_4_0 = null;
@@ -77,7 +77,7 @@ final class tn extends TileOverlay {
         }
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
+    final boolean canPlayerMoveIntoTile(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -111,7 +111,7 @@ final class tn extends TileOverlay {
         }
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
+    final boolean canEntityMoveIntoTile(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         PuzzleTile var10 = null;
         RuntimeException stackIn_6_0 = null;
@@ -125,7 +125,7 @@ final class tn extends TileOverlay {
             return true;
           }
           var10 = (PuzzleTile) null;
-          this.a(62, 22, (PuzzleTile[][]) null, (PuzzleTile) null, (byte) 49);
+          this.onFallingObjectImpact(62, 22, (PuzzleTile[][]) null, (PuzzleTile) null, (byte) 49);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -147,7 +147,7 @@ final class tn extends TileOverlay {
         }
     }
 
-    final boolean a(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
+    final boolean canReceiveLaserBeam(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
         RuntimeException var4 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -180,7 +180,7 @@ final class tn extends TileOverlay {
         }
     }
 
-    final int a(boolean param0, boolean param1) {
+    final int getTileSupportFlags(boolean param0, boolean param1) {
         if (!param0) {
           field_m = (String) null;
           return 3;
@@ -201,7 +201,7 @@ final class tn extends TileOverlay {
         field_q = null;
     }
 
-    final PuzzleTile b(PuzzleTile[][] param0, int param1, byte param2, int param3) {
+    final PuzzleTile updateTileOverlay(PuzzleTile[][] param0, int param1, byte param2, int param3) {
         int var5_int = 0;
         RuntimeException var5 = null;
         Object stackIn_3_0 = null;
@@ -258,7 +258,7 @@ final class tn extends TileOverlay {
         nf.field_f = true;
     }
 
-    final boolean b(byte param0) {
+    final boolean allowsBombBlastThrough(byte param0) {
         if (param0 <= 43) {
           tn.clearStaticReferences(91);
           return true;
@@ -279,7 +279,7 @@ final class tn extends TileOverlay {
         this.field_p.a(this.field_r, param2, param1, this.field_n, param5, 5461, param4);
     }
 
-    final boolean e(int param0) {
+    final boolean canReceiveTeleport(int param0) {
         if (param0 != -4128) {
           return false;
         }
@@ -312,7 +312,7 @@ final class tn extends TileOverlay {
         return var4Lifetime1;
     }
 
-    final PuzzleTile a(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
+    final PuzzleTile applyBombBlast(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
         RuntimeException var7 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
@@ -323,7 +323,7 @@ final class tn extends TileOverlay {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          this.field_l = this.field_l.a(param0, param1, param2, param3, param4, param5);
+          this.field_l = this.field_l.applyBombBlast(param0, param1, param2, param3, param4, param5);
           return (PuzzleTile) (this);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

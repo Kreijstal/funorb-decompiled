@@ -47,7 +47,7 @@ final class LaserHubTile extends bo implements Cloneable {
         }
     }
 
-    final int a(boolean param0, boolean param1) {
+    final int getTileSupportFlags(boolean param0, boolean param1) {
         if (!param0) {
           field_q = (am) null;
           return 0;

@@ -12,7 +12,7 @@ abstract class bo extends TileOverlay {
         return var1;
     }
 
-    final void a(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, int param5, int param6, int param7) {
+    final void receiveSpiderWebPropagation(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, int param5, int param6, int param7) {
         try {
           if (param0 < 92) {
             this.clone();
@@ -22,7 +22,7 @@ abstract class bo extends TileOverlay {
         }
     }
 
-    final PuzzleTile a(int param0, byte param1, int param2) {
+    final PuzzleTile receiveSpiderWebSpread(int param0, byte param1, int param2) {
         if (param1 != -110) {
           java.awt.Frame var5 = (java.awt.Frame) null;
           bo.exitFullscreenFrame((PlatformTaskDispatcher) null, (java.awt.Frame) null, -60);

@@ -122,7 +122,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final void a(boolean param0, int param1, int param2, int param3, int param4, int param5) {
+    final void drawPositionedEntity(boolean param0, int param1, int param2, int param3, int param4, int param5) {
         if (this.field_B) {
           this.a(0.0, param3, 1, param2, param4, -72, param1);
         }
@@ -721,7 +721,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final OffsetEntityTile a(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
+    final OffsetEntityTile beginEntityMove(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
         RuntimeException var7 = null;
         OffsetEntityTile stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -733,7 +733,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           if (param2) {
             this.e(22, 29, (PuzzleTile[][]) null, 20);
           }
-          stackIn_3_0 = super.a(param0, param1, false, param3, param4, param5);
+          stackIn_3_0 = super.beginEntityMove(param0, param1, false, param3, param4, param5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -749,7 +749,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final void f(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    final void updateRestingEntity(int param0, int param1, PuzzleTile[][] param2, int param3) {
         int var7 = 0;
         int var5_int = 0;
         int var6 = 0;
@@ -774,9 +774,9 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
             this.field_x = -119;
           }
           for (var7 = 0; 5 > var7; var7++) {
-            if (param2[this.field_C + param1][param3 + this.field_t].a(16736352, param2, false, this.field_C, param1, param3, (PositionedTileEntity) (this), this.field_t)) {
+            if (param2[this.field_C + param1][param3 + this.field_t].canEntityMoveIntoTile(16736352, param2, false, this.field_C, param1, param3, (PositionedTileEntity) (this), this.field_t)) {
               this.field_B = true;
-              this.a(param2, param1, false, this.field_C, param3, this.field_t);
+              this.beginEntityMove(param2, param1, false, this.field_C, param3, this.field_t);
               return;
             }
             fn.field_j = fn.field_j - ArchiveNetworkClient.field_l;
@@ -804,7 +804,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final PuzzleTile b(PuzzleTile[][] param0, int param1, byte param2, int param3) {
+    final PuzzleTile updateTileOverlay(PuzzleTile[][] param0, int param1, byte param2, int param3) {
         int var5_int = 0;
         RuntimeException var5 = null;
         PuzzleTile stackIn_4_0 = null;
@@ -817,7 +817,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           if ((this.field_o | this.field_s) != 0) {
             StandardContentDialog.field_db.a(64, 12 * param3 + this.field_m * this.field_o, 12 * param1 + this.field_s * this.field_m, 60, (byte) -111);
           }
-          stackIn_4_0 = super.b(param0, param1, (byte) -109, param3);
+          stackIn_4_0 = super.updateTileOverlay(param0, param1, (byte) -109, param3);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -833,7 +833,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final int a(boolean param0, int param1) {
+    final int getEntitySupportFlags(boolean param0, int param1) {
         if (param1 != 0) {
           field_v = (int[]) null;
         }

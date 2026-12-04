@@ -8,7 +8,7 @@ final class LaserBeamTile extends TileOverlay {
     static EmailValidationError field_m;
     private RgbSprite field_q;
 
-    final PuzzleTile a(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
+    final PuzzleTile applyBombBlast(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
         RuntimeException var7 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
@@ -19,7 +19,7 @@ final class LaserBeamTile extends TileOverlay {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          this.field_l = this.field_l.a(param0, param1, param2, param3, param4, param5);
+          this.field_l = this.field_l.applyBombBlast(param0, param1, param2, param3, param4, param5);
           return (PuzzleTile) (this);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -58,14 +58,14 @@ final class LaserBeamTile extends TileOverlay {
         var7 = 85 % ((param0 - 74) / 41);
     }
 
-    final int a(boolean param0, boolean param1) {
+    final int getTileSupportFlags(boolean param0, boolean param1) {
         if (!param0) {
           field_n = (int[]) null;
         }
-        return this.field_l.a(param0, param1);
+        return this.field_l.getTileSupportFlags(param0, param1);
     }
 
-    final PuzzleTile a(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
+    final PuzzleTile onEntityEnteringTile(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
         RuntimeException var8 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -74,7 +74,7 @@ final class LaserBeamTile extends TileOverlay {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          this.field_l = this.field_l.a(param0, param1, param2, param3, (byte) -126, param5, param6);
+          this.field_l = this.field_l.onEntityEnteringTile(param0, param1, param2, param3, (byte) -126, param5, param6);
           if (param4 >= -87) {
             field_n = (int[]) null;
           }
@@ -99,7 +99,7 @@ final class LaserBeamTile extends TileOverlay {
         }
     }
 
-    final PuzzleTile a(int param0, int param1, PuzzleTile[][] param2, PuzzleTile param3, byte param4) {
+    final PuzzleTile onFallingObjectImpact(int param0, int param1, PuzzleTile[][] param2, PuzzleTile param3, byte param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         PuzzleTile stackIn_1_0 = null;
@@ -111,7 +111,7 @@ final class LaserBeamTile extends TileOverlay {
         RuntimeException decompiledCaughtException = null;
         try {
           var6_int = 9 / ((73 - param4) / 42);
-          stackIn_1_0 = this.field_l.a(param0, param1, param2, param3, (byte) 123);
+          stackIn_1_0 = this.field_l.onFallingObjectImpact(param0, param1, param2, param3, (byte) 123);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -146,7 +146,7 @@ final class LaserBeamTile extends TileOverlay {
         }
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
+    final boolean canPlayerMoveIntoTile(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -159,7 +159,7 @@ final class LaserBeamTile extends TileOverlay {
           if (param0 != -21) {
             field_p = (ResourceArchive) null;
           }
-          stackIn_3_0 = this.field_l.a((byte) -21, param1, param2, param3, param4, param5, param6);
+          stackIn_3_0 = this.field_l.canPlayerMoveIntoTile((byte) -21, param1, param2, param3, param4, param5, param6);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -389,7 +389,7 @@ final class LaserBeamTile extends TileOverlay {
         }
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
+    final boolean canEntityMoveIntoTile(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -400,7 +400,7 @@ final class LaserBeamTile extends TileOverlay {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 16736352) {
-            stackIn_4_0 = this.field_l.a(16736352, param1, param2, param3, param4, param5, param6, param7);
+            stackIn_4_0 = this.field_l.canEntityMoveIntoTile(16736352, param1, param2, param3, param4, param5, param6, param7);
             return stackIn_4_0;
           }
           return true;
@@ -424,14 +424,14 @@ final class LaserBeamTile extends TileOverlay {
         }
     }
 
-    final boolean b(byte param0) {
+    final boolean allowsBombBlastThrough(byte param0) {
         if (param0 < 43) {
           return false;
         }
-        return this.field_l.b((byte) 82);
+        return this.field_l.allowsBombBlastThrough((byte) 82);
     }
 
-    final boolean a(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
+    final boolean canReceiveLaserBeam(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
         RuntimeException var4 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -442,7 +442,7 @@ final class LaserBeamTile extends TileOverlay {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            stackIn_4_0 = this.field_l.a(false, param1, param2);
+            stackIn_4_0 = this.field_l.canReceiveLaserBeam(false, param1, param2);
             return stackIn_4_0;
           }
           return true;
@@ -480,7 +480,7 @@ final class LaserBeamTile extends TileOverlay {
         return this.field_l;
     }
 
-    final PuzzleTile a(LaserTraceCursor param0, byte param1, boolean param2, PuzzleTile[][] param3) {
+    final PuzzleTile applyLaserBeam(LaserTraceCursor param0, byte param1, boolean param2, PuzzleTile[][] param3) {
         RuntimeException var5 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -489,7 +489,7 @@ final class LaserBeamTile extends TileOverlay {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          this.field_l = this.field_l.a(param0, (byte) -94, param2, param3);
+          this.field_l = this.field_l.applyLaserBeam(param0, (byte) -94, param2, param3);
           if (param1 > -74) {
             field_n = (int[]) null;
           }
@@ -514,11 +514,11 @@ final class LaserBeamTile extends TileOverlay {
         }
     }
 
-    final boolean e(int param0) {
+    final boolean canReceiveTeleport(int param0) {
         if (param0 != -4128) {
           field_n = (int[]) null;
         }
-        return this.field_l.e(-4128);
+        return this.field_l.canReceiveTeleport(-4128);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -536,7 +536,7 @@ final class LaserBeamTile extends TileOverlay {
           LoginPanel.field_N.a(16, param3 * 12, 12 * param0, 60, (byte) -111);
           if (param1 != 0) {
             RgbSprite[] var6 = (RgbSprite[]) null;
-            this.a((PuzzleTile) null, 106, -41, (PuzzleTile[][]) null, (RgbSprite[]) null, (byte) -23);
+            this.applyBombBlast((PuzzleTile) null, 106, -41, (PuzzleTile[][]) null, (RgbSprite[]) null, (byte) -23);
           }
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ma.W(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');

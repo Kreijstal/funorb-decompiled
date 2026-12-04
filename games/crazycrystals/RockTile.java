@@ -5,7 +5,7 @@ final class RockTile extends qf implements Cloneable {
     static PcmSample field_x;
     static RgbSprite[] field_y;
 
-    final void a(boolean param0, int param1, int param2, int param3, int param4, int param5) {
+    final void drawPositionedEntity(boolean param0, int param1, int param2, int param3, int param4, int param5) {
         int var7 = 0;
         int var8 = 0;
         int var9 = 0;
@@ -45,7 +45,7 @@ final class RockTile extends qf implements Cloneable {
         }
     }
 
-    final OffsetEntityTile a(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
+    final OffsetEntityTile beginEntityMove(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
         RuntimeException var7 = null;
         OffsetEntityTile stackIn_4_0 = null;
         OffsetEntityTile stackIn_6_0 = null;
@@ -58,7 +58,7 @@ final class RockTile extends qf implements Cloneable {
             fp.field_c.a(64, param4 * 12, 12 * param1, 0, (byte) -111);
           }
           if (!param2) {
-            stackIn_6_0 = super.a(param0, param1, false, param3, param4, param5);
+            stackIn_6_0 = super.beginEntityMove(param0, param1, false, param3, param4, param5);
             return stackIn_6_0;
           }
           stackIn_4_0 = (OffsetEntityTile) null;
@@ -138,7 +138,7 @@ final class RockTile extends qf implements Cloneable {
         }
     }
 
-    final PuzzleTile b(PuzzleTile[][] param0, int param1, byte param2, int param3) {
+    final PuzzleTile updateTileOverlay(PuzzleTile[][] param0, int param1, byte param2, int param3) {
         int var5_int = 0;
         RuntimeException var5 = null;
         PuzzleTile stackIn_4_0 = null;
@@ -151,7 +151,7 @@ final class RockTile extends qf implements Cloneable {
             fp.field_c.a(64, this.field_o * this.field_m + param3 * 12, this.field_m * this.field_s + param1 * 12, 0, (byte) -111);
           }
           var5_int = -102 % ((-43 - param2) / 51);
-          stackIn_4_0 = super.b(param0, param1, (byte) -105, param3);
+          stackIn_4_0 = super.updateTileOverlay(param0, param1, (byte) -105, param3);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

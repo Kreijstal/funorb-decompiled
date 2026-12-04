@@ -12,7 +12,7 @@ final class MirrorTile extends TileOverlay implements Cloneable {
     static String field_s;
     static RgbSprite field_q;
 
-    final PuzzleTile a(LaserTraceCursor param0, byte param1, boolean param2, PuzzleTile[][] param3) {
+    final PuzzleTile applyLaserBeam(LaserTraceCursor param0, byte param1, boolean param2, PuzzleTile[][] param3) {
         RgbSprite var5 = null;
         RuntimeException var5_ref = null;
         LaserBeamTile stackIn_3_0 = null;
@@ -57,16 +57,16 @@ final class MirrorTile extends TileOverlay implements Cloneable {
         int var8 = 2 * (param0 * this.field_o.field_m) / this.field_o.field_p;
         int var9 = 2 * this.field_o.field_m * param5 / this.field_o.field_p;
         if (param1 < -38) {
-          this.field_o.a(param4, this.field_o.field_o * var8 + param2, param0, param5, param3 + this.field_o.field_s * var9, 4261);
+          this.field_o.drawPositionedEntity(param4, this.field_o.field_o * var8 + param2, param0, param5, param3 + this.field_o.field_s * var9, 4261);
           var10.a((byte) -84);
           return;
         }
         this.field_o = (BouncyBall) null;
-        this.field_o.a(param4, this.field_o.field_o * var8 + param2, param0, param5, param3 + this.field_o.field_s * var9, 4261);
+        this.field_o.drawPositionedEntity(param4, this.field_o.field_o * var8 + param2, param0, param5, param3 + this.field_o.field_s * var9, 4261);
         var10.a((byte) -84);
     }
 
-    final boolean a(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
+    final boolean canReceiveLaserBeam(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
         RuntimeException var4 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -547,7 +547,7 @@ final class MirrorTile extends TileOverlay implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 23525) {
-            this.a(-44, -106, 68, (PuzzleTile[][]) null, 106, 20, 110, -87);
+            this.receiveSpiderWebPropagation(-44, -106, 68, (PuzzleTile[][]) null, 106, 20, 110, -87);
           }
           stackIn_3_0 = PacketBuffer.a(sn.field_b, param1, new MirrorTile(this.field_m, new FloorTile(-1)), (byte) -83, DisplayNameSelectionPanel.field_z);
           return stackIn_3_0;
@@ -565,7 +565,7 @@ final class MirrorTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final PuzzleTile a(int param0, byte param1, int param2) {
+    final PuzzleTile receiveSpiderWebSpread(int param0, byte param1, int param2) {
         if (param1 != -110) {
           field_u = (RgbSprite[]) null;
           return (PuzzleTile) (this);
@@ -573,17 +573,17 @@ final class MirrorTile extends TileOverlay implements Cloneable {
         return (PuzzleTile) (this);
     }
 
-    final void a(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, int param5, int param6, int param7) {
+    final void receiveSpiderWebPropagation(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, int param5, int param6, int param7) {
         try {
           if (param0 <= 92) {
-            this.a(-61, (byte) -122, 116);
+            this.receiveSpiderWebSpread(-61, (byte) -122, 116);
           }
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ro.HA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 
-    final int a(boolean param0, boolean param1) {
+    final int getTileSupportFlags(boolean param0, boolean param1) {
         if (param0) {
           return this.field_m != 1 ? 4 : 8;
         }
@@ -598,7 +598,7 @@ final class MirrorTile extends TileOverlay implements Cloneable {
         if (var10 != null) {
           var8 = param2 * ((-this.field_p.field_p + this.field_p.field_m) * param1) / this.field_p.field_p;
           var9 = param4 * ((-this.field_p.field_p + this.field_p.field_m) * 2) / this.field_p.field_p;
-          this.field_p.a(param0, this.field_p.field_o * var8 + param5, param1, param4, param3 + var9 * this.field_p.field_s, param2 + 4259);
+          this.field_p.drawPositionedEntity(param0, this.field_p.field_o * var8 + param5, param1, param4, param3 + var9 * this.field_p.field_s, param2 + 4259);
           var10.a((byte) -16);
           return;
         }
@@ -615,7 +615,7 @@ final class MirrorTile extends TileOverlay implements Cloneable {
         field_u = null;
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
+    final boolean canEntityMoveIntoTile(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;

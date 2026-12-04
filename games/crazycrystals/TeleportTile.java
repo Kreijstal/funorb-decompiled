@@ -45,7 +45,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
         try {
           if (param1 != 0) {
             PlayerTileEntity var6 = (PlayerTileEntity) null;
-            this.a((byte) 80, (PuzzleTile[][]) null, -107, 58, -4, (PlayerTileEntity) null, -78);
+            this.canPlayerMoveIntoTile((byte) 80, (PuzzleTile[][]) null, -107, 58, -4, (PlayerTileEntity) null, -78);
           }
           this.field_s = (this.field_s + 1) % 48;
         } catch (RuntimeException runtimeException) {
@@ -53,11 +53,11 @@ final class TeleportTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final int a(boolean param0, boolean param1) {
+    final int getTileSupportFlags(boolean param0, boolean param1) {
         if (!param0) {
           return -53;
         }
-        return this.field_l.a(true, param1);
+        return this.field_l.getTileSupportFlags(true, param1);
     }
 
     final static void setAppletStartupMarker(int param0, java.applet.Applet param1) {
@@ -96,7 +96,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
         try {
           if (param0 != 23525) {
             var4 = (LaserTraceCursor) null;
-            this.a(true, (PuzzleTile[][]) null, (LaserTraceCursor) null);
+            this.canReceiveLaserBeam(true, (PuzzleTile[][]) null, (LaserTraceCursor) null);
           }
           stackIn_3_0 = PacketBuffer.a(PuzzleTile.field_f, param1, new TeleportTile(new FloorTile(-1), 0, 0), (byte) -83, MenuSelectionInput.field_d);
           return stackIn_3_0;
@@ -121,19 +121,19 @@ final class TeleportTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final boolean b(byte param0) {
+    final boolean allowsBombBlastThrough(byte param0) {
         if (param0 <= 43) {
           field_r = (String) null;
-          return this.field_l.b((byte) 126);
+          return this.field_l.allowsBombBlastThrough((byte) 126);
         }
-        return this.field_l.b((byte) 126);
+        return this.field_l.allowsBombBlastThrough((byte) 126);
     }
 
-    final boolean e(int param0) {
+    final boolean canReceiveTeleport(int param0) {
         if (param0 != -4128) {
           return true;
         }
-        return !this.field_t ? this.field_l.e(-4128) : false;
+        return !this.field_t ? this.field_l.canReceiveTeleport(-4128) : false;
     }
 
     final void drawTileForeground(int param0, int param1, int param2, boolean param3, int param4, int param5) {
@@ -211,7 +211,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
+    final boolean canPlayerMoveIntoTile(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -224,7 +224,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
           if (param0 != -21) {
             field_q = (String) null;
           }
-          stackIn_3_0 = this.field_l.a((byte) -21, param1, param2, param3, param4, param5, param6);
+          stackIn_3_0 = this.field_l.canPlayerMoveIntoTile((byte) -21, param1, param2, param3, param4, param5, param6);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -269,7 +269,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
         field_q = null;
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
+    final boolean canEntityMoveIntoTile(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -282,7 +282,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
           if (param0 != 16736352) {
             this.c(16, -22, (PuzzleTile[][]) null, 4);
           }
-          stackIn_3_0 = this.field_l.a(16736352, param1, param2, param3, param4, param5, param6, param7);
+          stackIn_3_0 = this.field_l.canEntityMoveIntoTile(16736352, param1, param2, param3, param4, param5, param6, param7);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -304,7 +304,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final boolean a(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
+    final boolean canReceiveLaserBeam(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
         RuntimeException var4 = null;
         PlayerTileEntity var5 = null;
         boolean stackIn_3_0 = false;
@@ -317,9 +317,9 @@ final class TeleportTile extends TileOverlay implements Cloneable {
         try {
           if (param0) {
             var5 = (PlayerTileEntity) null;
-            this.a((byte) -102, (PuzzleTile[][]) null, -49, 42, 122, (PlayerTileEntity) null, 48);
+            this.canPlayerMoveIntoTile((byte) -102, (PuzzleTile[][]) null, -49, 42, 122, (PlayerTileEntity) null, 48);
           }
-          stackIn_3_0 = this.field_l.a(false, param1, param2);
+          stackIn_3_0 = this.field_l.canReceiveLaserBeam(false, param1, param2);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -380,7 +380,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final PuzzleTile a(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
+    final PuzzleTile applyBombBlast(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
         RuntimeException var7 = null;
         PuzzleTile stackIn_6_0 = null;
         ig stackIn_8_0 = null;

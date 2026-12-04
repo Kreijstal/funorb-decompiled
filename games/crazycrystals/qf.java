@@ -80,7 +80,7 @@ abstract class qf extends PositionedTileEntity {
         return false;
     }
 
-    void f(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    void updateRestingEntity(int param0, int param1, PuzzleTile[][] param2, int param3) {
         int stackIn_8_0 = 0;
         int stackIn_16_0 = 0;
         int stackIn_19_0 = 0;
@@ -99,12 +99,12 @@ abstract class qf extends PositionedTileEntity {
         var8 = CrazyCrystals.field_B;
         try {
           this.field_u = false;
-          var5_int = param2[param1 + 1][param3].a(true, false);
+          var5_int = param2[param1 + 1][param3].getTileSupportFlags(true, false);
           if (param0 != 1) {
             return;
           }
           if ((var5_int & 2) != 0) {
-            this.a(param2, param1, false, 1, param3, 0);
+            this.beginEntityMove(param2, param1, false, 1, param3, 0);
             return;
           }
           if (!this.field_v) {
@@ -114,7 +114,7 @@ abstract class qf extends PositionedTileEntity {
             this.field_v = false;
             stackIn_8_0 = (!this.c(param2, param1, (byte) -31, param3)) ? 0 : 1;
             var6 = stackIn_8_0;
-            param2[1 + param1][param3] = param2[param1 + 1][param3].a(1 + param1, param3, param2, (PuzzleTile) (this), (byte) 12);
+            param2[1 + param1][param3] = param2[param1 + 1][param3].onFallingObjectImpact(1 + param1, param3, param2, (PuzzleTile) (this), (byte) 12);
             this.copyTileAttribution((byte) 122, param2[1 + param1][param3]);
             this.field_l.copyTileAttribution((byte) 121, param2[1 + param1][param3]);
             je.field_j = je.field_j - 1;
@@ -140,11 +140,11 @@ abstract class qf extends PositionedTileEntity {
             var7 = stackIn_30_0;
           }
           if (var7 != 0) {
-            this.a(param2, param1, false, 0, param3, 1);
+            this.beginEntityMove(param2, param1, false, 0, param3, 1);
             return;
           }
           if (var6Lifetime1 != 0) {
-            this.a(param2, param1, false, 0, param3, -1);
+            this.beginEntityMove(param2, param1, false, 0, param3, -1);
             return;
           }
           this.field_u = this.a((byte) 68, param1, param3, param2);
@@ -170,7 +170,7 @@ abstract class qf extends PositionedTileEntity {
         }
     }
 
-    final int a(boolean param0, int param1) {
+    final int getEntitySupportFlags(boolean param0, int param1) {
         if (param1 != 0) {
           qf.h(24);
           if (this.field_s == 0) {
@@ -197,10 +197,10 @@ abstract class qf extends PositionedTileEntity {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if ((1 & param3[param1][param2].a(true, true)) == 0) {
+          if ((1 & param3[param1][param2].getTileSupportFlags(true, true)) == 0) {
             return false;
           }
-          if ((2 & param3[param1 + 1][param2].a(true, true)) != param0) {
+          if ((2 & param3[param1 + 1][param2].getTileSupportFlags(true, true)) != param0) {
             return true;
           }
           return false;
@@ -246,7 +246,7 @@ abstract class qf extends PositionedTileEntity {
             var9 = (String) null;
             qf.a((String) null, 3);
           }
-          stackIn_9_0 = ((1 & param3[param2][2 * param4 + param6].a(true, false)) != 0);
+          stackIn_9_0 = ((1 & param3[param2][2 * param4 + param6].getTileSupportFlags(true, false)) != 0);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -318,7 +318,7 @@ abstract class qf extends PositionedTileEntity {
           if (param0 != 68) {
             return true;
           }
-          var5_int = param3[param1 + 1][param2].a(true, true);
+          var5_int = param3[param1 + 1][param2].getTileSupportFlags(true, true);
           if (0 != (var5_int & 2)) {
             return true;
           }
@@ -360,7 +360,7 @@ abstract class qf extends PositionedTileEntity {
         field_w = null;
     }
 
-    OffsetEntityTile a(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
+    OffsetEntityTile beginEntityMove(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
         RuntimeException var7 = null;
         boolean stackIn_3_1 = false;
         OffsetEntityTile stackIn_4_0 = null;
@@ -378,7 +378,7 @@ abstract class qf extends PositionedTileEntity {
           stackIn_3_1 = (param2);
           this.field_v = stackIn_3_1;
           this.field_u = false;
-          stackIn_4_0 = super.a(param0, param1, false, param3, param4, param5);
+          stackIn_4_0 = super.beginEntityMove(param0, param1, false, param3, param4, param5);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -456,9 +456,9 @@ abstract class qf extends PositionedTileEntity {
           if (param1 != 94) {
             return false;
           }
-          stackIn_6_0 = (0 != (param2[param3][param0].a(true, false) & 1)) ? 0 : 1;
+          stackIn_6_0 = (0 != (param2[param3][param0].getTileSupportFlags(true, false) & 1)) ? 0 : 1;
           var5_int = stackIn_6_0;
-          stackIn_9_0 = ((2 & param2[param3 + 1][param0].a(true, false)) != 0) ? 0 : 1;
+          stackIn_9_0 = ((2 & param2[param3 + 1][param0].getTileSupportFlags(true, false)) != 0) ? 0 : 1;
           var6 = stackIn_9_0;
           if (var5_int != 0 &&
             var6 != 0) {
@@ -539,7 +539,7 @@ abstract class qf extends PositionedTileEntity {
             ((am) (Object) stackIn_6_0).a(128, 12 * param1, param4 * 12, 60, (byte) -111);
             this.copyTileAttribution((byte) 111, param6);
             this.field_l.copyTileAttribution((byte) 83, param6);
-            this.a(param2, param4, false, param0, param1, param5);
+            this.beginEntityMove(param2, param4, false, param0, param1, param5);
           }
           return (PuzzleTile) (this);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

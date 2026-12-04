@@ -36,7 +36,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final OffsetEntityTile a(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
+    final OffsetEntityTile beginEntityMove(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
         RuntimeException var7 = null;
         int stackIn_11_1 = 0;
         OffsetEntityTile stackIn_13_0 = null;
@@ -65,7 +65,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
           }
           this.d(stackIn_11_1, 1, -9634);
           if (!param2) {
-            stackIn_15_0 = super.a(param0, param1, false, param3, param4, param5);
+            stackIn_15_0 = super.beginEntityMove(param0, param1, false, param3, param4, param5);
             return stackIn_15_0;
           }
           stackIn_13_0 = (OffsetEntityTile) null;
@@ -159,10 +159,10 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
           if (0 == var6.field_x) {
             return false;
           }
-          if (param3[param1 - 1][param0].a(16736352, param3, true, -1, param1, param0, var6, 0)) {
+          if (param3[param1 - 1][param0].canEntityMoveIntoTile(16736352, param3, true, -1, param1, param0, var6, 0)) {
             return false;
           }
-          if (!param3[param1 + 1][param0].a(16736352, param3, true, 1, param1, param0, var6, 0)) {
+          if (!param3[param1 + 1][param0].canEntityMoveIntoTile(16736352, param3, true, 1, param1, param0, var6, 0)) {
             return true;
           }
           return false;
@@ -180,7 +180,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final PuzzleTile b(PuzzleTile[][] param0, int param1, byte param2, int param3) {
+    final PuzzleTile updateTileOverlay(PuzzleTile[][] param0, int param1, byte param2, int param3) {
         int var10 = 0;
         PuzzleTile stackIn_35_0 = null;
         RuntimeException stackIn_38_0 = null;
@@ -214,7 +214,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
             if (this.field_F < 180) {
               this.a((byte) -128, param0);
               var5_int = -1 / ((-43 - param2) / 51);
-              return super.b(param0, param1, (byte) 43, param3);
+              return super.updateTileOverlay(param0, param1, (byte) 43, param3);
             }
             var5 = this.g(param1, param3 - 1, param0, 98);
             var6 = this.g(param1, 1 + param3, param0, 109);
@@ -253,7 +253,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
           }
           this.a((byte) -128, param0);
           var5_intLifetime1 = -1 / ((-43 - param2) / 51);
-          stackIn_35_0 = super.b(param0, param1, (byte) 43, param3);
+          stackIn_35_0 = super.updateTileOverlay(param0, param1, (byte) 43, param3);
           return stackIn_35_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -269,7 +269,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
+    final boolean canEntityMoveIntoTile(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -280,7 +280,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 16736352) {
-            stackIn_4_0 = this.field_l.a(param0 + 0, param1, param2, param3, param4, param5, param6, param7);
+            stackIn_4_0 = this.field_l.canEntityMoveIntoTile(param0 + 0, param1, param2, param3, param4, param5, param6, param7);
             return stackIn_4_0;
           }
           return true;
@@ -304,17 +304,17 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final boolean b(byte param0) {
+    final boolean allowsBombBlastThrough(byte param0) {
         if (param0 < 43) {
           return false;
         }
-        return this.field_l.b((byte) 53);
+        return this.field_l.allowsBombBlastThrough((byte) 53);
     }
 
     final void d(int param0, int param1, int param2) {
         if (param2 != -9634) {
           PositionedTileEntity var5 = (PositionedTileEntity) null;
-          this.a(-45, (PuzzleTile[][]) null, false, -6, 34, -108, (PositionedTileEntity) null, -128);
+          this.canEntityMoveIntoTile(-45, (PuzzleTile[][]) null, false, -6, 34, -108, (PositionedTileEntity) null, -128);
         }
         this.e((byte) -126);
         this.field_F = 0;
@@ -407,7 +407,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final void a(boolean param0, int param1, int param2, int param3, int param4, int param5) {
+    final void drawPositionedEntity(boolean param0, int param1, int param2, int param3, int param4, int param5) {
         int var8;
         var8 = CrazyCrystals.field_B;
         if (this.field_I == null) {
@@ -421,7 +421,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
           this.field_I.a(false, param2, param3, (byte) -107, false, param1, param4);
         }
         if (param5 != 4261) {
-          this.a(false, -26, -116, 104, 89, -124);
+          this.drawPositionedEntity(false, -26, -116, 104, 89, -124);
         }
     }
 
@@ -492,7 +492,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final void f(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    final void updateRestingEntity(int param0, int param1, PuzzleTile[][] param2, int param3) {
         RuntimeException stackIn_47_0 = null;
         StringBuilder stackIn_47_1 = null;
         String stackIn_48_2 = null;
@@ -504,7 +504,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         var7 = CrazyCrystals.field_B;
         try {
           if (param0 != 1) {
-            this.f(101, -113, (PuzzleTile[][]) null, -55);
+            this.updateRestingEntity(101, -113, (PuzzleTile[][]) null, -55);
           }
           var5_int = 0;
           var6 = 0;
@@ -541,23 +541,23 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
             }
           }
           if (0 > var5_int &&
-            param2[param1][-1 + param3].a((byte) -21, param2, param3, 0, param1, this, -1)) {
-            this.a(param2, param1, false, 0, param3, -1);
+            param2[param1][-1 + param3].canPlayerMoveIntoTile((byte) -21, param2, param3, 0, param1, this, -1)) {
+            this.beginEntityMove(param2, param1, false, 0, param3, -1);
             return;
           }
           if (var5_int > 0 &&
-            param2[param1][param3 + 1].a((byte) -21, param2, param3, 0, param1, this, 1)) {
-            this.a(param2, param1, false, 0, param3, 1);
+            param2[param1][param3 + 1].canPlayerMoveIntoTile((byte) -21, param2, param3, 0, param1, this, 1)) {
+            this.beginEntityMove(param2, param1, false, 0, param3, 1);
             return;
           }
           if (var6 < 0 &&
-            param2[-1 + param1][param3].a((byte) -21, param2, param3, -1, param1, this, 0)) {
-            this.a(param2, param1, false, -1, param3, 0);
+            param2[-1 + param1][param3].canPlayerMoveIntoTile((byte) -21, param2, param3, -1, param1, this, 0)) {
+            this.beginEntityMove(param2, param1, false, -1, param3, 0);
             return;
           }
           if (var6 > 0 &&
-            param2[1 + param1][param3].a((byte) -21, param2, param3, 1, param1, this, 0)) {
-            this.a(param2, param1, false, 1, param3, 0);
+            param2[1 + param1][param3].canPlayerMoveIntoTile((byte) -21, param2, param3, 1, param1, this, 0)) {
+            this.beginEntityMove(param2, param1, false, 1, param3, 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -623,7 +623,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
           if (param0 != 42) {
             this.a((PuzzleTile[][]) null, -104, 91, false);
           }
-          if (!this.field_l.b((byte) 66)) {
+          if (!this.field_l.allowsBombBlastThrough((byte) 66)) {
             return false;
           }
           this.a(param1, this.field_t, new ig(param2, (RgbSprite[]) null, (PuzzleTile) null, false), param0 + 11418, this.field_A);
@@ -922,7 +922,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final PuzzleTile a(int param0, int param1, PuzzleTile[][] param2, PuzzleTile param3, byte param4) {
+    final PuzzleTile onFallingObjectImpact(int param0, int param1, PuzzleTile[][] param2, PuzzleTile param3, byte param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         PuzzleTile stackIn_1_0 = null;
@@ -962,7 +962,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final int a(boolean param0, int param1) {
+    final int getEntitySupportFlags(boolean param0, int param1) {
         boolean discarded$0 = false;
         if (param0) {
           return 3;
@@ -1111,7 +1111,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         return tm.field_e;
     }
 
-    final PuzzleTile a(LaserTraceCursor param0, byte param1, boolean param2, PuzzleTile[][] param3) {
+    final PuzzleTile applyLaserBeam(LaserTraceCursor param0, byte param1, boolean param2, PuzzleTile[][] param3) {
         Object var5 = null;
         LaserBeamTile stackIn_7_0 = null;
         Object stackIn_10_0 = null;
@@ -1122,7 +1122,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 >= -74) {
-            this.f(115, -99, (PuzzleTile[][]) null, -6);
+            this.updateRestingEntity(115, -99, (PuzzleTile[][]) null, -6);
           }
           var5 = this;
           if (param2 &&
@@ -1238,7 +1238,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         var4 = CrazyCrystals.field_B;
         try {
           if (param0 >= -110) {
-            this.a((PuzzleTile[][]) null, 107, true, -13, -41, 97);
+            this.beginEntityMove((PuzzleTile[][]) null, 107, true, -13, -41, 97);
           }
           var3_int = this.field_w;
           if (var3_int != 4 &&

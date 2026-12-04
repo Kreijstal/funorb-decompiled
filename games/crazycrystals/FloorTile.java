@@ -31,7 +31,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
         }
     }
 
-    final boolean b(byte param0) {
+    final boolean allowsBombBlastThrough(byte param0) {
         if (param0 < 43) {
           this.drawTile(-45, 64, -4, false, -34, -102);
           return true;
@@ -43,7 +43,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
         il.field_h[this.field_o].a(128, param2, param1, 60, (byte) -111);
         if (param0 != -29660) {
           PositionedTileEntity var5 = (PositionedTileEntity) null;
-          this.a(18, (PuzzleTile[][]) null, true, 111, -32, -11, (PositionedTileEntity) null, 78);
+          this.canEntityMoveIntoTile(18, (PuzzleTile[][]) null, true, 111, -32, -11, (PositionedTileEntity) null, 78);
         }
     }
 
@@ -103,7 +103,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
         }
     }
 
-    final boolean e(int param0) {
+    final boolean canReceiveTeleport(int param0) {
         if (param0 != -4128) {
           field_j = 58;
           return true;
@@ -136,7 +136,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
         var8 = -39 % ((-70 - param1) / 33);
     }
 
-    final int a(boolean param0, boolean param1) {
+    final int getTileSupportFlags(boolean param0, boolean param1) {
         if (!param0) {
           this.field_o = 69;
           return 3;
@@ -148,17 +148,17 @@ final class FloorTile extends PuzzleTile implements Cloneable {
         this(0);
     }
 
-    final PuzzleTile a(int param0, byte param1, int param2) {
+    final PuzzleTile receiveSpiderWebSpread(int param0, byte param1, int param2) {
         wd.field_j = wd.field_j - 1;
         fn.field_j = fn.field_j + ArchiveNetworkClient.field_l;
         if (param1 == -110) {
-          return new SpiderWebTile(param2, param0, (PuzzleTile) (this)).a(param0, (byte) -110, param2);
+          return new SpiderWebTile(param2, param0, (PuzzleTile) (this)).receiveSpiderWebSpread(param0, (byte) -110, param2);
         }
         FloorTile.resetStaticState(true);
-        return new SpiderWebTile(param2, param0, (PuzzleTile) (this)).a(param0, (byte) -110, param2);
+        return new SpiderWebTile(param2, param0, (PuzzleTile) (this)).receiveSpiderWebSpread(param0, (byte) -110, param2);
     }
 
-    final PuzzleTile a(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
+    final PuzzleTile applyBombBlast(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
         RuntimeException var7 = null;
         ig stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
@@ -213,7 +213,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
         }
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
+    final boolean canEntityMoveIntoTile(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -246,7 +246,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
         }
     }
 
-    final boolean a(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
+    final boolean canReceiveLaserBeam(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
         RuntimeException var4 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -290,7 +290,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
         field_k = null;
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
+    final boolean canPlayerMoveIntoTile(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         RgbSprite[] var9 = null;
         RuntimeException stackIn_6_0 = null;
@@ -304,7 +304,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
             return true;
           }
           var9 = (RgbSprite[]) null;
-          this.a((PuzzleTile) null, 35, 9, (PuzzleTile[][]) null, (RgbSprite[]) null, (byte) -34);
+          this.applyBombBlast((PuzzleTile) null, 35, 9, (PuzzleTile[][]) null, (RgbSprite[]) null, (byte) -34);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

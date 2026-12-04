@@ -19,7 +19,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
     static int field_B;
     static int[] field_z;
 
-    final OffsetEntityTile a(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
+    final OffsetEntityTile beginEntityMove(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
         OffsetEntityTile stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
@@ -32,7 +32,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         OffsetEntityTile var10 = null;
         var9 = CrazyCrystals.field_B;
         try {
-          var10 = super.a(param0, param1, param2, param3, param4, param5);
+          var10 = super.beginEntityMove(param0, param1, param2, param3, param4, param5);
           var7 = var10;
           var8 = param0[param1 + param3][param4 + param5];
           while (true) {
@@ -204,7 +204,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final void f(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    final void updateRestingEntity(int param0, int param1, PuzzleTile[][] param2, int param3) {
         RuntimeException stackIn_31_0 = null;
         StringBuilder stackIn_31_1 = null;
         String stackIn_32_2 = null;
@@ -242,7 +242,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
                 }
                 this.field_G = var8;
                 this.field_x = var9;
-                if (!param2[this.field_x + param1][this.field_G + param3].a(16736352, param2, true, this.field_x, param1, param3, (PositionedTileEntity) (this), this.field_G)) {
+                if (!param2[this.field_x + param1][this.field_G + param3].canEntityMoveIntoTile(16736352, param2, true, this.field_x, param1, param3, (PositionedTileEntity) (this), this.field_G)) {
                   this.copyTileAttribution((byte) 73, param2[param1 + this.field_x][param3 + this.field_G]);
                   this.field_x = -this.field_x;
                   this.field_G = -this.field_G;
@@ -253,7 +253,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
               }
               var6_ref_ro.copyTileAttribution((byte) 127, (PuzzleTile) (this));
               this.field_v = true;
-              this.a(param2, param1, false, this.field_x, param3, this.field_G);
+              this.beginEntityMove(param2, param1, false, this.field_x, param3, this.field_G);
               mb.field_g = mb.field_g + ArchiveNetworkClient.field_l;
               wd.field_j = wd.field_j + 1;
               return;
@@ -274,7 +274,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
             if (var7Lifetime1 >= 2) {
               return;
             }
-            if (!param2[param1 + this.field_x][param3 + this.field_G].a(16736352, param2, true, this.field_x, param1, param3, (PositionedTileEntity) (this), this.field_G)) {
+            if (!param2[param1 + this.field_x][param3 + this.field_G].canEntityMoveIntoTile(16736352, param2, true, this.field_x, param1, param3, (PositionedTileEntity) (this), this.field_G)) {
               this.copyTileAttribution((byte) 62, param2[this.field_x + param1][this.field_G + param3]);
               this.field_x = -this.field_x;
               var6 = 1;
@@ -290,7 +290,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           mb.field_g = mb.field_g + ArchiveNetworkClient.field_l;
           wd.field_j = wd.field_j + 1;
           this.field_v = true;
-          this.a(param2, param1, false, this.field_x, param3, this.field_G);
+          this.beginEntityMove(param2, param1, false, this.field_x, param3, this.field_G);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -382,9 +382,9 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final int a(boolean param0, int param1) {
+    final int getEntitySupportFlags(boolean param0, int param1) {
         if (param1 != 0) {
-          this.a(true, 46);
+          this.getEntitySupportFlags(true, 46);
         }
         return 12;
     }
@@ -519,7 +519,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final void a(boolean param0, int param1, int param2, int param3, int param4, int param5) {
+    final void drawPositionedEntity(boolean param0, int param1, int param2, int param3, int param4, int param5) {
         if (param5 != 4261) {
           this.g(3);
         }
@@ -717,7 +717,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
             break;
           }
           if (param2 != -663) {
-            this.f(99, -94, (PuzzleTile[][]) null, -15);
+            this.updateRestingEntity(99, -94, (PuzzleTile[][]) null, -15);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
