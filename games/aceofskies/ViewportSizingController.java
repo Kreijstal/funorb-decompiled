@@ -240,7 +240,7 @@ final class ViewportSizingController {
           OpenGlTextureCombineMode.field_c = param3;
           ej.field_a = param2;
           TextLayout.field_a = param5;
-          u.field_g = param1;
+          HardwareAnimatedVolumeEffect.field_g = param1;
           ud.field_g = param4;
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "ef.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');

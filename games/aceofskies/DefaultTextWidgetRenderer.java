@@ -291,7 +291,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               if (param3) {
                 stackIn_25_0 = DualLinkDequeIterator.field_c[var12];
               } else {
-                stackIn_25_0 = ai.field_a[var12];
+                stackIn_25_0 = NoisePlaneSampler.field_a[var12];
               }
               int var13 = stackIn_25_0;
               if (var13 > var7_int) {

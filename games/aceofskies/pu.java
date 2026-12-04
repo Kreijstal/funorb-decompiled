@@ -18,7 +18,7 @@ final class pu {
               AceOfSkies.field_J = false;
               var3_int = true;
             }
-            oj.drawStartupProgressBar(qn.b(-115), OpenGlWaterFogVertexEffect.field_h, param0 ^ 153, MenuScreen.a((byte) 68), (var3_int));
+            HardwareNormalCubeMapEffect.drawStartupProgressBar(qn.b(-115), OpenGlWaterFogVertexEffect.field_h, param0 ^ 153, MenuScreen.a((byte) 68), (var3_int));
           } else if (!uk.a((byte) -5)) {
             SoftwareRasterizer.clearFramebuffer();
             qa.a(240, (byte) -4, 320);

@@ -20,7 +20,7 @@ final class OpenGlPbuffer extends DualLinkNode {
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
-        OpenGlPbuffer.createHardwareOpenGlRenderer(110, (d) null, (java.awt.Canvas) null, (ResourceArchive) null, 56);
+        OpenGlPbuffer.createHardwareOpenGlRenderer(110, (TextureProvider) null, (java.awt.Canvas) null, (ResourceArchive) null, 56);
         field_r = null;
     }
 
@@ -31,7 +31,7 @@ final class OpenGlPbuffer extends DualLinkNode {
         return new cd(ve.a(true), oh.a((byte) 114));
     }
 
-    final static GraphicsRenderer createHardwareOpenGlRenderer(int param0, d param1, java.awt.Canvas param2, ResourceArchive param3, int param4) {
+    final static GraphicsRenderer createHardwareOpenGlRenderer(int param0, TextureProvider param1, java.awt.Canvas param2, ResourceArchive param3, int param4) {
         String stackIn_14_2 = null;
         String stackIn_17_2 = null;
         String stackIn_20_2 = null;
@@ -85,7 +85,7 @@ final class OpenGlPbuffer extends DualLinkNode {
         String stackIn_20_2 = null;
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          nb.field_c = uk.field_j;
+          OpenGlEffectTextureData.field_c = uk.field_j;
           if (param0 <= 119) {
             field_o = (Sprite) null;
           }

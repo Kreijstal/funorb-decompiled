@@ -55,7 +55,7 @@ final class sn {
             int var6_int = param0.indexOf("<%", var5);
             if (var6_int >= 0) {
               for (var5 = var6_int + 2; var5 < var3_int; var5++) {
-                if (oj.isAsciiDigit(param0.charAt(var5), (byte) -45)) {
+                if (HardwareNormalCubeMapEffect.isAsciiDigit(param0.charAt(var5), (byte) -45)) {
                   continue;
                 }
                 break;
@@ -92,7 +92,7 @@ final class sn {
             }
             int stackIn_20_0 = 2 + var8Lifetime1;
             for (var5Lifetime1 = stackIn_20_0; var3_int > var5Lifetime1; var5Lifetime1++) {
-              if (oj.isAsciiDigit(param0.charAt(var5Lifetime1), (byte) -116)) {
+              if (HardwareNormalCubeMapEffect.isAsciiDigit(param0.charAt(var5Lifetime1), (byte) -116)) {
                 continue;
               }
               break;

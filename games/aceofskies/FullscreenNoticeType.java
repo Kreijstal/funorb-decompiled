@@ -15,7 +15,7 @@ final class FullscreenNoticeType {
         return null != jf.field_a ? true : OpenGlRendererNativeHeap.field_e;
     }
 
-    final static GraphicsRenderer a(java.awt.Canvas param0, byte param1, int param2, d param3) {
+    final static GraphicsRenderer a(java.awt.Canvas param0, byte param1, int param2, TextureProvider param3) {
         String stackIn_7_2 = null;
         String stackIn_10_2 = null;
         try {

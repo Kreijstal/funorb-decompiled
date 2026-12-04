@@ -60,7 +60,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           !(na.field_b.height >= this.field_n)) {
           na.field_b = new Sprite(this.field_q, this.field_n);
         }
-        ProxySocketConnector.a(na.field_b, -14492);
+        ProxySocketConnector.bindSpriteAsRasterTarget(na.field_b, -14492);
         SoftwareRasterizer.clearFramebuffer();
         this.drawDialogBackground(false, 0, 0);
         super.drawWidget((byte) 87, param1, -this.field_h - param2, -this.field_p - param3);

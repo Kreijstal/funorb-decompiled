@@ -54,7 +54,7 @@ final class OpenGlReflectionCubeMapEffect extends OpenGlMaterialEffect {
     }
 
     final void enableEffect(boolean param0, boolean param1) {
-        q var3 = this.field_a.c(true);
+        LegacyOpenGlCubeTexture var3 = this.field_a.c(true);
         if (param0) {
           return;
         }

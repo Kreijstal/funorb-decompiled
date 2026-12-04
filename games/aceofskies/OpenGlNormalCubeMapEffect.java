@@ -7,7 +7,7 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
     private si field_i;
     static double field_g;
     private boolean field_h;
-    private q[] field_d;
+    private LegacyOpenGlCubeTexture[] field_d;
 
     final void bindEffectTexture(int param0, int param1, rt param2) {
         try {
@@ -151,10 +151,10 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
                 var9++;
               }
             }
-            this.field_d = new q[3];
-            this.field_d[0] = new q(this.field_a, 6406, 64, false, var27, 6406);
-            this.field_d[1] = new q(this.field_a, 6406, 64, false, var28, 6406);
-            this.field_d[2] = new q(this.field_a, 6406, 64, false, var29, 6406);
+            this.field_d = new LegacyOpenGlCubeTexture[3];
+            this.field_d[0] = new LegacyOpenGlCubeTexture(this.field_a, 6406, 64, false, var27, 6406);
+            this.field_d[1] = new LegacyOpenGlCubeTexture(this.field_a, 6406, 64, false, var28, 6406);
+            this.field_d[2] = new LegacyOpenGlCubeTexture(this.field_a, 6406, 64, false, var29, 6406);
             this.d((byte) -57);
             return;
           }

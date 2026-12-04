@@ -29,7 +29,7 @@ final class qn {
           return TextLineMetrics.field_j;
         }
         if (!oi.field_a.tryLoadGroupByName("commonui", -14012)) {
-          return lm.field_b + " - " + oi.field_a.getGroupLoadPercentByName("commonui", (byte) -79) + "%";
+          return HardwareQuadBuffers.field_b + " - " + oi.field_a.getGroupLoadPercentByName("commonui", (byte) -79) + "%";
         }
         if (!uj.field_b.ensureIndexLoaded((byte) -21)) {
           return OpenGlAnimatedTextureProgramEffect.field_g;
@@ -37,14 +37,14 @@ final class qn {
         if (!uj.field_b.tryLoadGroupByName("commonui", -14012)) {
           return ks.field_c + " - " + uj.field_b.getGroupLoadPercentByName("commonui", (byte) -79) + "%";
         }
-        if (!cf.field_f.ensureIndexLoaded((byte) 106)) {
+        if (!HardwareUnlitEffect.field_f.ensureIndexLoaded((byte) 106)) {
           return Bzip2State.field_I;
         }
         if (param0 >= -88) {
           qn.clearStaticReferences(82);
         }
-        if (!cf.field_f.tryLoadAllGroups(0)) {
-          return RenderStateStack.field_g + " - " + cf.field_f.getArchiveLoadPercent(-82) + "%";
+        if (!HardwareUnlitEffect.field_f.tryLoadAllGroups(0)) {
+          return RenderStateStack.field_g + " - " + HardwareUnlitEffect.field_f.getArchiveLoadPercent(-82) + "%";
         }
         return jr.field_r;
     }

@@ -195,11 +195,11 @@ final class qk {
     }
 
     final static void a(byte param0) {
-        wo var1 = (wo) (pu.field_b.removeLast(param0 + 4187));
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (pu.field_b.removeLast(param0 + 4187));
         if (var1 == null) {
-          var1 = new wo();
+          var1 = new RasterStateSnapshot();
         }
-        var1.a(SoftwareRasterizer.stride, 251, SoftwareRasterizer.framebufferHeight, SoftwareRasterizer.clipTop, SoftwareRasterizer.clipLeft, SoftwareRasterizer.clipBottom, SoftwareRasterizer.framebuffer, SoftwareRasterizer.clipRight);
+        var1.captureRasterState(SoftwareRasterizer.stride, 251, SoftwareRasterizer.framebufferHeight, SoftwareRasterizer.clipTop, SoftwareRasterizer.clipLeft, SoftwareRasterizer.clipBottom, SoftwareRasterizer.framebuffer, SoftwareRasterizer.clipRight);
         RenderStateStack.field_i.addLast(104, var1);
         if (param0 != -92) {
           field_e = (AccountRegistrationPanel) null;

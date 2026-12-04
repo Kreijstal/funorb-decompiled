@@ -34,31 +34,31 @@ final class HardwareRenderSprite extends RenderSprite {
     final static void b(int param0) {
         if (param0 != 1) {
           field_c = (String) null;
-          if (it.field_c == -BufferElementType.field_k + 0) {
-            it.field_c = it.field_c + 1;
+          if (SoftwareRendererThreadContext.field_c == -BufferElementType.field_k + 0) {
+            SoftwareRendererThreadContext.field_c = SoftwareRendererThreadContext.field_c + 1;
             return;
           }
-          if (250 - BufferElementType.field_k == it.field_c) {
-            it.field_c = it.field_c + 1;
+          if (250 - BufferElementType.field_k == SoftwareRendererThreadContext.field_c) {
+            SoftwareRendererThreadContext.field_c = SoftwareRendererThreadContext.field_c + 1;
             return;
           }
-          it.field_c = it.field_c + 1;
+          SoftwareRendererThreadContext.field_c = SoftwareRendererThreadContext.field_c + 1;
           return;
         }
-        if (it.field_c == -BufferElementType.field_k + 0) {
-          it.field_c = it.field_c + 1;
+        if (SoftwareRendererThreadContext.field_c == -BufferElementType.field_k + 0) {
+          SoftwareRendererThreadContext.field_c = SoftwareRendererThreadContext.field_c + 1;
           return;
         }
-        if (250 - BufferElementType.field_k == it.field_c) {
-          it.field_c = it.field_c + 1;
+        if (250 - BufferElementType.field_k == SoftwareRendererThreadContext.field_c) {
+          SoftwareRendererThreadContext.field_c = SoftwareRendererThreadContext.field_c + 1;
           return;
         }
-        it.field_c = it.field_c + 1;
+        SoftwareRendererThreadContext.field_c = SoftwareRendererThreadContext.field_c + 1;
     }
 
     final void a(float param0, float param1, float param2, float param3, float param4, float param5, int param6, int param7, int param8, int param9) {
-        ec var27 = this.field_e.y(-125);
-        ec var12 = this.field_e.d(12343);
+        AffineTransform3D var27 = this.field_e.y(-125);
+        AffineTransform3D var12 = this.field_e.d(12343);
         HardwareTexture2D stackIn_4_0 = this.field_g;
         if (this.field_f) {
           ((HardwareTexture2D) (Object) stackIn_4_0).a(jp.field_a, -31662);
@@ -72,7 +72,7 @@ final class HardwareRenderSprite extends RenderSprite {
         this.field_e.r((byte) 112);
         this.field_e.a(this.field_g, -9135);
         this.field_e.e(true, param8);
-        this.field_e.b(param6, false);
+        this.field_e.setTextureCombineMode(param6, false);
         this.field_e.a((byte) 124, 1, GameKeyHandler.field_a);
         this.field_e.a(GameKeyHandler.field_a, 1, 0);
         this.field_e.a((byte) -74, param7);
@@ -98,13 +98,13 @@ final class HardwareRenderSprite extends RenderSprite {
           param3 = param3 + var24 + var20;
           param5 = var22 + param5 + var26;
         }
-        var27.a(-9596, 0.0f, -param0 + param4, 1.0f, -param0 + param2, 0.0f, 0.0f, -param1 + param5, 0.0f, param3 - param1);
-        var27.b(param1, (byte) -128, 0.0f, param0);
-        var12.b(this.field_g.a((float)this.field_l, (byte) -32), this.field_g.a(112, (float)this.field_k), 1.0f, 32);
-        this.field_e.a(tr.field_a, (byte) 103);
+        var27.setLinearComponents(-9596, 0.0f, -param0 + param4, 1.0f, -param0 + param2, 0.0f, 0.0f, -param1 + param5, 0.0f, param3 - param1);
+        var27.translate(param1, (byte) -128, 0.0f, param0);
+        var12.setScale(this.field_g.a((float)this.field_l, (byte) -32), this.field_g.a(112, (float)this.field_k), 1.0f, 32);
+        this.field_e.setActiveTextureTransformMode(tr.field_a, (byte) 103);
         this.field_e.q((byte) 83);
         this.field_e.s(2);
-        this.field_e.f(-21041);
+        this.field_e.resetActiveTextureTransform(-21041);
         this.field_e.a((byte) 118, 1, ArchiveNetworkClient.field_i);
         this.field_e.a(ArchiveNetworkClient.field_i, 1, 0);
     }
@@ -115,8 +115,8 @@ final class HardwareRenderSprite extends RenderSprite {
 
     final void drawScaled(int x, int y, int destinationWidth, int destinationHeight, int param4, int param5, int param6, int param7) {
         ke stackIn_5_1 = null;
-        ec var11 = this.field_e.y(-118);
-        ec var10 = this.field_e.d(12343);
+        AffineTransform3D var11 = this.field_e.y(-118);
+        AffineTransform3D var10 = this.field_e.d(12343);
         HardwareTexture2D stackIn_4_0 = this.field_g;
         if (!this.field_f &&
           !this.field_i &&
@@ -129,23 +129,23 @@ final class HardwareRenderSprite extends RenderSprite {
         this.field_e.r((byte) 107);
         this.field_e.a(this.field_g, -9135);
         this.field_e.e(true, param6);
-        this.field_e.b(param4, false);
+        this.field_e.setTextureCombineMode(param4, false);
         this.field_e.a((byte) 124, 1, GameKeyHandler.field_a);
         this.field_e.a(GameKeyHandler.field_a, 1, 0);
         this.field_e.a((byte) -74, param5);
-        var10.b(this.field_g.a((float)this.field_l, (byte) -32), this.field_g.a(84, (float)this.field_k), 1.0f, -82);
+        var10.setScale(this.field_g.a((float)this.field_l, (byte) -32), this.field_g.a(84, (float)this.field_k), 1.0f, -82);
         if (this.field_j) {
           destinationWidth = destinationWidth * this.field_k / this.getFullWidth();
           destinationHeight = destinationHeight * this.field_l / this.getFullHeight();
           x = x + this.field_a * destinationWidth / this.field_k;
           y = y + this.field_h * destinationHeight / this.field_l;
         }
-        var11.b((float)destinationHeight, (float)destinationWidth, 0.0f, 68);
-        var11.a(y, x, 0, -120);
-        this.field_e.a(tr.field_a, (byte) -111);
+        var11.setScale((float)destinationHeight, (float)destinationWidth, 0.0f, 68);
+        var11.translateByIntegers(y, x, 0, -120);
+        this.field_e.setActiveTextureTransformMode(tr.field_a, (byte) -111);
         this.field_e.q((byte) 119);
         this.field_e.s(2);
-        this.field_e.f(-21041);
+        this.field_e.resetActiveTextureTransform(-21041);
         this.field_e.a((byte) 120, 1, ArchiveNetworkClient.field_i);
         this.field_e.a(ArchiveNetworkClient.field_i, 1, 0);
     }
@@ -155,25 +155,25 @@ final class HardwareRenderSprite extends RenderSprite {
     }
 
     final void drawBlended(int x, int y, int blendMode, int argb, int param4) {
-        ec var8 = this.field_e.y(-112);
-        ec var7 = this.field_e.d(12343);
+        AffineTransform3D var8 = this.field_e.y(-112);
+        AffineTransform3D var7 = this.field_e.d(12343);
         y = y + this.field_h;
         x = x + this.field_a;
         this.field_g.a(jp.field_a, -31662);
         this.field_e.r((byte) 117);
         this.field_e.a(this.field_g, -9135);
         this.field_e.e(true, param4);
-        this.field_e.b(blendMode, false);
+        this.field_e.setTextureCombineMode(blendMode, false);
         this.field_e.a((byte) 120, 1, GameKeyHandler.field_a);
         this.field_e.a(GameKeyHandler.field_a, 1, 0);
         this.field_e.a((byte) -74, argb);
-        var8.b((float)this.field_l, (float)this.field_k, 0.0f, -83);
-        var8.a(y, x, 0, 124);
-        var7.b(this.field_g.a((float)this.field_l, (byte) -32), this.field_g.a(118, (float)this.field_k), 1.0f, -94);
-        this.field_e.a(tr.field_a, (byte) 55);
+        var8.setScale((float)this.field_l, (float)this.field_k, 0.0f, -83);
+        var8.translateByIntegers(y, x, 0, 124);
+        var7.setScale(this.field_g.a((float)this.field_l, (byte) -32), this.field_g.a(118, (float)this.field_k), 1.0f, -94);
+        this.field_e.setActiveTextureTransformMode(tr.field_a, (byte) 55);
         this.field_e.q((byte) 73);
         this.field_e.s(2);
-        this.field_e.f(-21041);
+        this.field_e.resetActiveTextureTransform(-21041);
         this.field_e.a((byte) 126, 1, ArchiveNetworkClient.field_i);
         this.field_e.a(ArchiveNetworkClient.field_i, 1, 0);
     }

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class tq extends fa {
-    pl[] field_g;
+    PackedVertexAttributeLayout[] field_g;
     static byte[][] field_f;
     static IntrusiveDeque pendingScoreSubmissions;
     static kq field_i;
@@ -37,7 +37,7 @@ final class tq extends fa {
           tq.b(false);
         }
         GlyphMask.menuScreens[4] = new MenuScreen(4);
-        za.registerMenuLayout(32, new int[]{8, 9, 10, 21, 5, 20}, 400, 30, 2, 468, (byte) 120);
+        GraphicsMemoryHeap.registerMenuLayout(32, new int[]{8, 9, 10, 21, 5, 20}, 400, 30, 2, 468, (byte) 120);
         GlyphMask.menuScreens[2] = new MenuScreen(2);
         if (qr.field_a <= 0) {
           TextLineMetrics.returnMenuId = 0;
@@ -52,9 +52,9 @@ final class tq extends fa {
           return;
         }
         if (RadialSelectorWidget.a(pt.field_b, (byte) 75)) {
-          za.registerMenuLayout(32, new int[]{1, 12, 13, 4, 3, 7}, 180, 170, 1, 470, (byte) 121);
+          GraphicsMemoryHeap.registerMenuLayout(32, new int[]{1, 12, 13, 4, 3, 7}, 180, 170, 1, 470, (byte) 121);
           GlyphMask.menuScreens[1] = new MenuScreen(1);
-          za.registerMenuLayout(32, new int[]{12, 13, 4, 5}, 180, 170, 7, 470, (byte) 87);
+          GraphicsMemoryHeap.registerMenuLayout(32, new int[]{12, 13, 4, 5}, 180, 170, 7, 470, (byte) 87);
           GlyphMask.menuScreens[7] = new MenuScreen(7);
         }
         TextLineMetrics.returnMenuId = 0;
@@ -68,7 +68,7 @@ final class tq extends fa {
         }
     }
 
-    tq(pl[] param0) {
+    tq(PackedVertexAttributeLayout[] param0) {
         try {
           this.field_g = param0;
         } catch (RuntimeException runtimeException) {

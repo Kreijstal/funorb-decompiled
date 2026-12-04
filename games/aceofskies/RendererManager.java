@@ -7,7 +7,7 @@ final class RendererManager {
     private vu field_e;
     static int field_f;
     static int field_c;
-    private d field_b;
+    private TextureProvider field_b;
     private sn[] field_g;
 
     public static void clearStaticReferences(boolean param0) {
@@ -32,7 +32,7 @@ final class RendererManager {
             this.a(param0, 91);
           }
           if (null != this.field_e) {
-            this.field_e.field_c.b((int)(-this.field_e.field_a + kh.correctedCurrentTimeMillis(-104)));
+            this.field_e.field_c.advanceRendererTime((int)(-this.field_e.field_a + kh.correctedCurrentTimeMillis(-104)));
           }
           if (this.field_e != null && (var3 == null ||
             this.field_e.field_c != var3.field_c)) {
@@ -112,7 +112,7 @@ final class RendererManager {
         }
     }
 
-    RendererManager(int param0, int param1, d param2) {
+    RendererManager(int param0, int param1, TextureProvider param2) {
         this(RendererBitmapFont.a(param0, 1), ProxySocketConnector.a(param1, (byte) 118), param2, pt.field_b, IntrusiveDequeCursor.a(false));
     }
 
@@ -275,8 +275,8 @@ final class RendererManager {
                         var3 = this.field_e.a((byte) 38);
                         this.field_e.field_c.a(-9);
                       }
-                      if (var8.field_c.b()) {
-                        var8.field_c.a(var8.field_c.c(100663296));
+                      if (var8.field_c.supportsGraphicsHeaps()) {
+                        var8.field_c.selectGraphicsHeap(var8.field_c.createGraphicsHeap(100663296));
                       }
                       if (var3 == null) {
                         var8.field_a = kh.correctedCurrentTimeMillis(-75);
@@ -355,7 +355,7 @@ final class RendererManager {
         return this.field_e.field_c;
     }
 
-    private RendererManager(ResourceArchive param0, ResourceArchive param1, d param2, SystemTaskService param3, sn[] param4) {
+    private RendererManager(ResourceArchive param0, ResourceArchive param1, TextureProvider param2, SystemTaskService param3, sn[] param4) {
         this.field_d = false;
         try {
           oi.field_d = param0;

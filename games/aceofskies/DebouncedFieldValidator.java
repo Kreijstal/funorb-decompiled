@@ -73,7 +73,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
             InstrumentPatch.field_m.field_z) {
             if (param1 != 8) {
             } else {
-              if (!nf.field_a) {
+              if (!TextureCoordinateGenerationMode.field_a) {
                 param2 = id.field_e;
               } else {
                 param2 = jr.field_p;
@@ -90,7 +90,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
               if (IntKeyLookup.field_a) {
                 param2 = sn.substituteIndexedPlaceholders(LabeledWidgetContainer.field_v, 107, new String[]{param2});
               }
-              if (ae.field_f) {
+              if (HardwareTextureFallbackEffect.field_f) {
                 param2 = sl.field_n;
               }
               InstrumentPatch.field_m.showResult((byte) -117, param1, param2);
@@ -99,7 +99,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
               if (10 == param1) {
                 return;
               }
-              if (!nf.field_a) {
+              if (!TextureCoordinateGenerationMode.field_a) {
                 OpenGlMaterialEffectManager.field_b.clearCredentials(310);
                 return;
               }

@@ -13,7 +13,7 @@ final class ul extends sl {
           for (int var2_int = 0; var2_int < param0.length(); var2_int++) {
             int var3 = param0.charAt(var2_int);
             if (!IndexedSpriteState.a((char) var3, 63) &&
-              !oj.isAsciiDigit((char) var3, (byte) -15)) {
+              !HardwareNormalCubeMapEffect.isAsciiDigit((char) var3, (byte) -15)) {
               return true;
             }
           }

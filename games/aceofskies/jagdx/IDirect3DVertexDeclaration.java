@@ -4,7 +4,7 @@
 package jagdx;
 
 public class IDirect3DVertexDeclaration extends jaclib.peer.IUnknown {
-    IDirect3DVertexDeclaration(jaclib.peer.qt param0) {
+    IDirect3DVertexDeclaration(jaclib.peer.PeerReferenceTracker param0) {
         super(param0);
     }
 }

@@ -9,7 +9,7 @@ final class ms {
 
     final void b(byte param0) {
         if (this.field_b != null) {
-          this.field_b.a(4665);
+          this.field_b.releaseBuffer(4665);
           if (param0 != 29) {
             this.field_b = (HardwareIndexBuffer) null;
             return;

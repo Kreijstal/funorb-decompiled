@@ -224,12 +224,12 @@ final class HardwareAtlasBitmapFont extends RendererBitmapFont {
           this.field_f.a((byte) 122, 0, GameKeyHandler.field_a);
           this.field_f.a((byte) -74, color);
         }
-        ec var6 = this.field_f.y(-108);
-        var6.a(0, (byte) 106, x, y);
+        AffineTransform3D var6 = this.field_f.y(-108);
+        var6.setIntegerTranslation(0, (byte) 106, x, y);
         this.field_f.q((byte) 57);
         this.field_f.a(1, this.field_h, 0);
         this.field_f.a(this.field_f.field_Eb, (byte) 75);
-        this.field_f.a(true, OpenGlCubeTexture.field_j, 2, glyph * 4);
+        this.field_f.drawPrimitives(true, OpenGlCubeTexture.field_j, 2, glyph * 4);
         if (this.field_g ||
           shadowPass) {
           this.field_f.a((byte) 118, 0, CipherPacketBuffer.field_p);

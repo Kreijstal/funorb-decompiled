@@ -51,7 +51,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_w = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(oi.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, qo.field_b.maxAscent, -1, 2147483647, true);
-        UiWidget var2 = new UiWidget(ta.field_f, var1, (WidgetEventListener) null);
+        UiWidget var2 = new UiWidget(HardwareReflectionCubeMapEffect.field_f, var1, (WidgetEventListener) null);
         this.field_v = new InteractiveWidget(SmokeParticle.field_k, (WidgetEventListener) null);
         this.field_y = new InteractiveWidget(dd.field_d, (WidgetEventListener) null);
         this.field_w.field_k = ht.field_e;

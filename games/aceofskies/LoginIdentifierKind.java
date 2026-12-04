@@ -57,7 +57,7 @@ final class LoginIdentifierKind {
             }
             ud.a(var4, var5, 2);
             for (int var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
-              ju.a(965924047, var15);
+              LegacyOpenGlTexture1D.a(965924047, var15);
               if (var6_intLifetime1 != 0) {
                 FlightBody.a(BoundedRandomAccessFile.field_c, var6_intLifetime1, 54, tj.field_o, ld.field_a, HighscoreNameEntry.field_b);
               } else {
@@ -75,10 +75,10 @@ final class LoginIdentifierKind {
               var6[0][var10] = SoftCacheReference.field_t[var11];
               var19[0][var10 * 4] = DualLinkDequeIterator.field_c[var11];
               var19[0][1 + var10 * 4] = DraggableWidgetContainer.field_C[var11];
-              var19[0][var10 * 4 + 2] = qd.field_p[var11];
+              var19[0][var10 * 4 + 2] = TurbulenceNoiseVolume.field_p[var11];
               var19[0][3 + 4 * var10] = dd.field_c[var11];
               if (OpenGlVolumeTextureData.isCurrentPlayerName(SoftCacheReference.field_t[var11], (byte) -6) &&
-                qd.field_p[var11] + (DraggableWidgetContainer.field_C[var11] + dd.field_c[var11]) == 0) {
+                TurbulenceNoiseVolume.field_p[var11] + (DraggableWidgetContainer.field_C[var11] + dd.field_c[var11]) == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -93,10 +93,10 @@ final class LoginIdentifierKind {
               var6[1][var14] = SoftCacheReference.field_t[var11Lifetime1];
               var19[1][var14 * 4] = DualLinkDequeIterator.field_c[var11Lifetime1];
               var19[1][var14 * 4 + 1] = DraggableWidgetContainer.field_C[var11Lifetime1];
-              var19[1][2 + var14 * 4] = qd.field_p[var11Lifetime1];
+              var19[1][2 + var14 * 4] = TurbulenceNoiseVolume.field_p[var11Lifetime1];
               var19[1][3 + var14 * 4] = dd.field_c[var11Lifetime1];
               if (OpenGlVolumeTextureData.isCurrentPlayerName(SoftCacheReference.field_t[var11Lifetime1], (byte) -6) &&
-                DraggableWidgetContainer.field_C[var11Lifetime1] + qd.field_p[var11Lifetime1] + dd.field_c[var11Lifetime1] == 0) {
+                DraggableWidgetContainer.field_C[var11Lifetime1] + TurbulenceNoiseVolume.field_p[var11Lifetime1] + dd.field_c[var11Lifetime1] == 0) {
                 var6[1][var14] = null;
                 var14--;
               }

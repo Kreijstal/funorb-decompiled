@@ -89,7 +89,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             if (param1.statusCode == 3) {
               var5.addActionButton(7, (byte) -103, lu.field_a);
             } else if (param1.statusCode == 6) {
-              var5.addActionButton(9, (byte) -41, ao.field_d);
+              var5.addActionButton(9, (byte) -41, RendererTransform.field_d);
             }
           }
           this.replaceContent(var5, -30244);

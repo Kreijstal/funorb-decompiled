@@ -28,9 +28,9 @@ final class of {
         if (param1 > -17) {
           of.a(111);
         }
-        int var4 = u.a(-123, param2);
+        int var4 = HardwareAnimatedVolumeEffect.a(-123, param2);
         int var5 = tg.sampleFixedPointSine(param0, -4097);
-        int var6 = u.a(-116, param0);
+        int var6 = HardwareAnimatedVolumeEffect.a(-116, param0);
         int var7 = (int)((long)var5 * (long)var3 >> 16);
         int var8 = (int)((long)var3 * (long)var6 >> 16);
         int var9 = (int)((long)var5 * (long)var4 >> 16);

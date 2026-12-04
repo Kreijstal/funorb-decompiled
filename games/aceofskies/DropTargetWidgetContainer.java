@@ -99,7 +99,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             var5.field_u = OpenGlBuffer.a(param0, var5.field_u, param1 + 14, 16);
           }
           if (GuestPlayConfirmationForm.a(83, param0)) {
-            var5.field_x = ao.a(param0, var5.field_x, true, 16);
+            var5.field_x = RendererTransform.a(param0, var5.field_x, true, 16);
             int var6 = 0;
             for (int var7 = 0; var7 < var5.field_x.length; var7++) {
               if (var6 < (var5.field_x[var7] & 255)) {

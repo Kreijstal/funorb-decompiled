@@ -7,7 +7,7 @@ final class OpenGlNormalMapGenerator {
     static int highscoreMode;
     private OpenGlRendererShaderProgram field_b;
 
-    final boolean generateNormalMapSlices(byte param0, sr param1, sr param2, float param3) {
+    final boolean generateNormalMapSlices(byte param0, LegacyOpenGlTexture3D param1, LegacyOpenGlTexture3D param2, float param3) {
         String stackIn_15_2 = null;
         String stackIn_18_2 = null;
         int var11 = AceOfSkies.obfuscationControl ? 1 : 0;

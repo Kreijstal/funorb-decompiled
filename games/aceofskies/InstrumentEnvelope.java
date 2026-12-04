@@ -33,7 +33,7 @@ final class InstrumentEnvelope {
           CipherPacketBuffer var13 = IntKeyLookup.incomingPacket;
           int var2 = var13.readUnsignedByte(121);
           if (var2 == 0) {
-            int[] var11 = fu.a(true);
+            int[] var11 = OpenGlVertexBufferObject.allocateReplyValues(true);
             int[] var17 = var11;
             int[] var15 = var17;
             int[] var3 = var15;
@@ -68,7 +68,7 @@ final class InstrumentEnvelope {
               te.b(true);
               return;
             }
-            var14.field_f = fu.a(true);
+            var14.field_f = OpenGlVertexBufferObject.allocateReplyValues(true);
             var14.field_g = true;
             var14.field_e = var14.field_f[0];
             var14.unlink(-125);

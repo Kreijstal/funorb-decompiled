@@ -130,7 +130,7 @@ final class NodeHashTableIterator implements Iterator {
           qa.keySpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "keys");
           CipherPacketBuffer.fontSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "fontalpha");
           AlphaWidgetContainer.gameFontMetrics = tg.a(fontMetricsArchive, 8191, "", "font");
-          q.bigFontSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "bigfontalpha");
+          LegacyOpenGlCubeTexture.bigFontSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "bigfontalpha");
           kn.bigFontMetrics = tg.a(fontMetricsArchive, 8191, "", "bigfont");
           nc.titleFontSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "titlefontalpha");
           ImageProducerRasterBuffer.titleFontMetrics = tg.a(fontMetricsArchive, 8191, "", "titlefont");
@@ -138,7 +138,7 @@ final class NodeHashTableIterator implements Iterator {
           LoginIdentifierKind.brassFrameSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "brassframe");
           vl.brassButtonSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "brassbutton");
           qk.brassSliderSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "brassslider");
-          ol.powerchuteSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "powerchutes");
+          SeededGradientNoiseSampler.powerchuteSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "powerchutes");
           nu.powerIconSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "powericons");
           tt.powerBulbSpriteData = new SpriteData[2];
           tt.powerBulbSpriteData[0] = SpriteData.loadFirstFrame(gameSpriteArchive, "aceofskies", "glassbulb");

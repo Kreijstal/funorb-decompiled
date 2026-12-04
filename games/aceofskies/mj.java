@@ -14,8 +14,8 @@ final class mj {
         GraphicsRenderer var4 = param1.field_c;
         GraphicsRenderer var3 = var4;
         var4.setClip(this.field_c[0], this.field_c[1], this.field_c[2], this.field_c[3]);
-        var4.DA(this.field_d[0], this.field_d[1], this.field_d[2], this.field_d[3]);
-        var3.f(this.field_f, this.field_g);
+        var4.setProjectionParameters(this.field_d[0], this.field_d[1], this.field_d[2], this.field_d[3]);
+        var3.setDepthRange(this.field_f, this.field_g);
         if (!param0) {
           return;
         }
@@ -29,13 +29,13 @@ final class mj {
     final void a(vu param0, boolean param1) {
         GraphicsRenderer var3 = param0.field_c;
         var3.getClip(this.field_c);
-        this.field_d = var3.Y();
+        this.field_d = var3.getProjectionParameters();
         if (param1) {
           return;
         }
         try {
-          this.field_f = var3.i();
-          this.field_g = var3.XA();
+          this.field_f = var3.getNearClipDistance();
+          this.field_g = var3.getFarClipDistance();
           this.field_e = param0.field_a;
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "mj.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -53,7 +53,7 @@ final class mj {
             return stackIn_2_0;
           }
           cd var8 = new cd(param3);
-          int stackIn_4_0 = u.a(var8, param2, param5, param4, param1 ^ -120, param6, var7);
+          int stackIn_4_0 = HardwareAnimatedVolumeEffect.a(var8, param2, param5, param4, param1 ^ -120, param6, var7);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

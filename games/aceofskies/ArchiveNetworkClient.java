@@ -90,7 +90,7 @@ abstract class ArchiveNetworkClient {
     abstract void resetAfterValidationFailure(byte param0);
 
     final static void a(int param0) {
-        if (!nf.field_a) {
+        if (!TextureCoordinateGenerationMode.field_a) {
           throw new IllegalStateException();
         }
         if (InstrumentPatch.field_m != null) {

@@ -25,7 +25,7 @@ final class OpenGlFoamWaterReflectionEffect extends OpenGlMaterialEffect {
         if (param0) {
           return;
         }
-        q var3 = this.field_a.c(true);
+        LegacyOpenGlCubeTexture var3 = this.field_a.c(true);
         if (!this.field_e) {
           return;
         }
@@ -49,7 +49,7 @@ final class OpenGlFoamWaterReflectionEffect extends OpenGlMaterialEffect {
 
     final static LoginIdentifierKind[] d(byte param0) {
         int var1 = -108 / ((param0 + 76) / 50);
-        return new LoginIdentifierKind[]{ViewportSizingController.field_k, lp.field_f, NetworkGameClient.field_t};
+        return new LoginIdentifierKind[]{ViewportSizingController.field_k, FramePresentationException.field_f, NetworkGameClient.field_t};
     }
 
     final void disableEffect(byte param0) {

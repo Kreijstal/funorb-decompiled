@@ -7,7 +7,7 @@ final class OpenGlShaderObject {
     static int pressedMouseButton;
     static boolean[] field_f;
     private HardwareOpenGlRenderer field_e;
-    static ia field_g;
+    static PrimitiveTopology field_g;
     static String field_b;
 
     final static java.net.URL rewriteAppletUrlContext(java.net.URL param0, String param1, String param2, int param3, int param4) {
@@ -154,7 +154,7 @@ final class OpenGlShaderObject {
         pressedMouseButton = 0;
         field_a = "Player";
         field_f = new boolean[8];
-        field_g = new ia();
+        field_g = new PrimitiveTopology();
         field_b = "Password: ";
     }
 }

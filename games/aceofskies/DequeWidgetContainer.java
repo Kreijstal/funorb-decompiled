@@ -342,7 +342,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (80 != var7) {
             return false;
           }
-          if (lp.heldKeys[81]) {
+          if (FramePresentationException.heldKeys[81]) {
             stackIn_15_0 = this.focusPreviousChild(param3, -107);
           } else {
             stackIn_15_0 = this.focusNextChild(80, param3);

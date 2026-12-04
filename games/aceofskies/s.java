@@ -26,7 +26,7 @@ final class s {
           this.field_l > 0) {
           return 2;
         }
-        if (~this.field_c == ~lr.field_v) {
+        if (~this.field_c == ~OpaqueRidgedNoiseVolume.field_v) {
           return 1;
         }
         if (eo.field_a != 2) {

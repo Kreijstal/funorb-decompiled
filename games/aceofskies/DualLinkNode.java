@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class DualLinkNode extends IntrusiveNode {
-    static ia field_m;
+    static PrimitiveTopology field_m;
     DualLinkNode previousSecondaryNode;
     long secondaryKey;
     static String[] field_g;
@@ -42,7 +42,7 @@ class DualLinkNode extends IntrusiveNode {
 
     static {
         field_g = new String[]{"lightning1_1", "lightning2_2", "thunder_short1"};
-        field_m = new ia();
+        field_m = new PrimitiveTopology();
         field_k = new String[]{"speed_upgrade", "gun_upgrade", "turn_upgrade", "armour_upgrade1", "extralife_upgrade", "wingman_upgrade", "multiplier_upgrade"};
     }
 }

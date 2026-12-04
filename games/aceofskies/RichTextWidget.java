@@ -91,7 +91,7 @@ class RichTextWidget extends InteractiveWidget {
           this.field_z = null;
           if (this.field_g) {
             int var5_int = ic.field_b - (param3 + this.field_p);
-            int var6 = -this.field_h + (cf.field_g - param2);
+            int var6 = -this.field_h + (HardwareUnlitEffect.field_g - param2);
             this.field_z = this.findHotspotAt(var6, 0, var5_int);
           }
           if (param0 < 13) {

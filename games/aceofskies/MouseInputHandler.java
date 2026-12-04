@@ -63,9 +63,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
           if (null != ho.field_b) {
-            oj.field_g = 0;
+            HardwareNormalCubeMapEffect.field_g = 0;
             sj.field_a = -1;
-            qd.field_m = -1;
+            TurbulenceNoiseVolume.field_m = -1;
             si.field_b = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -148,7 +148,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_11_2 = null;
         try {
           if (null != ho.field_b) {
-            oj.field_g = 0;
+            HardwareNormalCubeMapEffect.field_g = 0;
             AccountNameAvailabilityValidator.field_g = 0;
             si.field_b = true;
             int var2_int = param0.getModifiers();
@@ -189,7 +189,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_14_2 = null;
         try {
           if (ho.field_b != null) {
-            oj.field_g = 0;
+            HardwareNormalCubeMapEffect.field_g = 0;
             kg.field_a = param0.getX();
             SteeringMode.field_e = param0.getY();
             kh.correctedCurrentTimeMillis(-125);
@@ -235,7 +235,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (ModalDialog.field_x.a(false) &&
             !param1.equals(ModalDialog.field_x.b(2))) {
-            ModalDialog.field_x = od.a(param1, 60);
+            ModalDialog.field_x = OpenGlRidgedNoiseVolume.a(param1, 60);
           }
           int var2_int = 98 / ((param0 + 53) / 49);
           id stackIn_4_0 = ModalDialog.field_x;
@@ -279,9 +279,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         String stackIn_7_2 = null;
         try {
           if (ho.field_b != null) {
-            oj.field_g = 0;
+            HardwareNormalCubeMapEffect.field_g = 0;
             sj.field_a = param0.getX();
-            qd.field_m = param0.getY();
+            TurbulenceNoiseVolume.field_m = param0.getY();
             si.field_b = true;
           }
           return;
@@ -302,9 +302,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseEntered(java.awt.event.MouseEvent param0) {
         try {
           if (ho.field_b != null) {
-            oj.field_g = 0;
+            HardwareNormalCubeMapEffect.field_g = 0;
             sj.field_a = param0.getX();
-            qd.field_m = param0.getY();
+            TurbulenceNoiseVolume.field_m = param0.getY();
             si.field_b = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -315,9 +315,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseDragged(java.awt.event.MouseEvent param0) {
         try {
           if (ho.field_b != null) {
-            oj.field_g = 0;
+            HardwareNormalCubeMapEffect.field_g = 0;
             sj.field_a = param0.getX();
-            qd.field_m = param0.getY();
+            TurbulenceNoiseVolume.field_m = param0.getY();
             si.field_b = true;
           }
         } catch (RuntimeException runtimeException) {

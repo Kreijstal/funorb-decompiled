@@ -24,15 +24,15 @@ class ou extends DualLinkNode {
           String var4 = vu.normalizePlayerName(127, param1);
           if (var4 != null &&
             1 <= var4.length()) {
-            if (!za.a((byte) 117, var4.charAt(0)) &&
-              !za.a((byte) 117, var4.charAt(-1 + var4.length()))) {
+            if (!GraphicsMemoryHeap.a((byte) 117, var4.charAt(0)) &&
+              !GraphicsMemoryHeap.a((byte) 117, var4.charAt(-1 + var4.length()))) {
               if (param0 != 19069) {
                 return true;
               }
               int var5 = 0;
               for (int var6 = 0; var6 < param1.length(); var6++) {
                 int var7 = param1.charAt(var6);
-                if (za.a((byte) 117, (char) var7)) {
+                if (GraphicsMemoryHeap.a((byte) 117, (char) var7)) {
                   var5++;
                 } else {
                   var5 = 0;

@@ -14,7 +14,7 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
     private boolean field_h;
     private HardwareTexture2D field_n;
 
-    final void a(boolean param0) {
+    final void disableEffect(boolean param0) {
         this.field_b.a(1, (byte) 116);
         this.field_b.a((HardwareTexture) null, -9135);
         this.field_b.a(ru.field_a, param0, ru.field_a);
@@ -47,7 +47,7 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
 
     private final void h(int param0) {
         int var2 = this.field_b.n((byte) -103);
-        ec var3 = this.field_b.t(-11198);
+        AffineTransform3D var3 = this.field_b.getViewTransform(-11198);
         if (this.field_f) {
           jaggl.OpenGL.glBindProgramARB(34336, var2 == 2147483647 ? this.field_g.field_d : this.field_j.field_d);
         } else {
@@ -56,25 +56,25 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
         jaggl.OpenGL.glEnable(34336);
         if (param0 == -23521) {
           this.field_h = true;
-          var3.a(0.0f, -1.0f, this.field_l, 0.0f, (float)var2, 11);
+          var3.transformPlane(0.0f, -1.0f, this.field_l, 0.0f, (float)var2, 11);
           jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 1, this.field_l[0], this.field_l[1], this.field_l[2], this.field_l[3]);
-          this.a(10);
+          this.updateEffectFogParameters(10);
           return;
         }
         field_m = (eg) null;
         this.field_h = true;
-        var3.a(0.0f, -1.0f, this.field_l, 0.0f, (float)var2, 11);
+        var3.transformPlane(0.0f, -1.0f, this.field_l, 0.0f, (float)var2, 11);
         jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 1, this.field_l[0], this.field_l[1], this.field_l[2], this.field_l[3]);
-        this.a(10);
+        this.updateEffectFogParameters(10);
     }
 
-    final void a(boolean param0, boolean param1) {
+    final void refreshEffectState(boolean param0, boolean param1) {
         if (param0) {
           this.field_o = (OpenGlAssemblyProgram) null;
         }
     }
 
-    final boolean e(int param0) {
+    final boolean isEffectSupported(int param0) {
         if (param0 != 3) {
           return true;
         }
@@ -142,13 +142,13 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
         field_m = null;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void updateEffectParameters(int param0, int param1, int param2) {
         if (param0 != 1786747298) {
           this.field_g = (OpenGlAssemblyProgram) null;
         }
     }
 
-    final void a(int param0, int param1, HardwareTexture param2) {
+    final void bindEffectTexture(int param0, int param1, HardwareTexture param2) {
         String stackIn_14_2 = null;
         try {
           if (param1 <= 66) {
@@ -161,14 +161,14 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
               this.field_i = false;
             }
             this.field_b.a(param2, -9135);
-            this.field_b.b(param0, false);
+            this.field_b.setTextureCombineMode(param0, false);
             return;
           }
           if (this.field_i) {
             return;
           }
           this.field_b.a(this.field_b.field_Kb, -9135);
-          this.field_b.b(1, false);
+          this.field_b.setTextureCombineMode(1, false);
           this.field_b.a((byte) 118, 0, ArchiveNetworkClient.field_i);
           this.field_b.a(ArchiveNetworkClient.field_i, 0, 0);
           this.field_i = true;
@@ -194,17 +194,17 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
         fk.field_a = (byte[][]) null;
         ee.field_e = null;
         if (param0 == 1) {
-          lg.field_j = null;
+          RidgedNoiseVolume.field_j = null;
           return;
         }
         field_m = (eg) null;
-        lg.field_j = null;
+        RidgedNoiseVolume.field_j = null;
     }
 
-    final void a(int param0) {
+    final void updateEffectFogParameters(int param0) {
         if (this.field_h) {
-          int var2 = this.field_b.XA();
-          int var3 = this.field_b.i();
+          int var2 = this.field_b.getFarClipDistance();
+          int var3 = this.field_b.getNearClipDistance();
           float var4 = (float)var2 - 0.125f * (float)(-var3 + var2);
           float var5 = (float)var2 - (float)(-var3 + var2) * 0.25f;
           jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 0, var5, var4, 1.0f / (float)this.field_b.j((byte) 5), (float)this.field_b.H(param0 ^ 111) / 255.0f);
@@ -218,7 +218,7 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
         OpenGlUnderwaterEffect.clearStaticReferences(-79);
     }
 
-    final void a(boolean param0, byte param1) {
+    final void enableEffect(boolean param0, byte param1) {
         if (param1 > 2) {
           this.field_f = param0 ? true : false;
           this.field_b.a(1, (byte) 81);

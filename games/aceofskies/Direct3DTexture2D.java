@@ -50,7 +50,7 @@ final class Direct3DTexture2D extends Direct3DTexture implements HardwareTexture
         }
         jagdx.PixelBuffer var13 = this.field_c.field_Ec;
         int var10 = this.field_i.LockRect(0, 0, 0, param2, param3, 0, var13);
-        if (jagdx.gf.a((byte) 111, var10)) {
+        if (jagdx.HResult.succeeded((byte) 111, var10)) {
           if (param7 == 0) {
             param7 = param2;
           }
@@ -59,19 +59,19 @@ final class Direct3DTexture2D extends Direct3DTexture implements HardwareTexture
           int var11 = var13.getRowPitch();
           if (var11 != param2) {
             for (int var12 = 0; param3 > var12; var12++) {
-              var13.a(param5, param6 + param7 * var12, var11 * var12, param2);
+              var13.putBytes(param5, param6 + param7 * var12, var11 * var12, param2);
             }
             this.field_i.UnlockRect(0);
             return;
           }
           if (param2 != param7) {
             for (int var12Lifetime1 = 0; param3 > var12Lifetime1; var12Lifetime1++) {
-              var13.a(param5, param6 + param7 * var12Lifetime1, var11 * var12Lifetime1, param2);
+              var13.putBytes(param5, param6 + param7 * var12Lifetime1, var11 * var12Lifetime1, param2);
             }
             this.field_i.UnlockRect(0);
             return;
           }
-          var13.a(param5, param6, 0, param2 * param3);
+          var13.putBytes(param5, param6, 0, param2 * param3);
           this.field_i.UnlockRect(0);
         }
     }
@@ -97,7 +97,7 @@ final class Direct3DTexture2D extends Direct3DTexture implements HardwareTexture
         return this.field_h;
     }
 
-    final jagdx.IDirect3DBaseTexture b(int param0) {
+    final jagdx.IDirect3DBaseTexture getDirect3DTextureHandle(int param0) {
         if (param0 < 87) {
           this.field_j = false;
           return (jagdx.IDirect3DBaseTexture) ((Object) this.field_i);
@@ -164,7 +164,7 @@ final class Direct3DTexture2D extends Direct3DTexture implements HardwareTexture
         }
         jagdx.PixelBuffer var12 = this.field_c.field_Ec;
         int var9 = this.field_i.LockRect(0, 0, 0, param1, param2, 0, var12);
-        if (!jagdx.gf.a((byte) 104, var9)) {
+        if (!jagdx.HResult.succeeded((byte) 104, var9)) {
           return;
         }
         if (0 == param6) {

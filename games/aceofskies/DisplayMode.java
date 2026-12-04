@@ -20,21 +20,21 @@ final class DisplayMode {
 
     final static boolean a(int param0) {
         if (~ArchiveRequest.field_s == param0) {
-          if (!wo.a(1, true)) {
+          if (!RasterStateSnapshot.a(1, true)) {
             return false;
           }
           ArchiveRequest.field_s = IntKeyLookup.incomingPacket.readUnsignedByte(43);
           IntKeyLookup.incomingPacket.position = 0;
         }
         if (ArchiveRequest.field_s == -2) {
-          if (wo.a(2, true)) {
+          if (RasterStateSnapshot.a(2, true)) {
             ArchiveRequest.field_s = IntKeyLookup.incomingPacket.readUnsignedShort((byte) 0);
             IntKeyLookup.incomingPacket.position = 0;
-            return wo.a(ArchiveRequest.field_s, true);
+            return RasterStateSnapshot.a(ArchiveRequest.field_s, true);
           }
           return false;
         }
-        return wo.a(ArchiveRequest.field_s, true);
+        return RasterStateSnapshot.a(ArchiveRequest.field_s, true);
     }
 
     static {

@@ -5,15 +5,15 @@ final class OpenGlEnvironmentWaterEffect extends RenderEffect {
     static OpenGlTextureCombineMode field_j;
     private OpenGlShaderProgram field_h;
     private boolean field_i;
-    private em field_f;
+    private HardwareWaterTextureResources field_f;
     private boolean field_g;
 
-    final void a(int param0, int param1, HardwareTexture param2) {
+    final void bindEffectTexture(int param0, int param1, HardwareTexture param2) {
         String stackIn_9_2 = null;
         try {
           if (!this.field_i) {
             this.field_b.a(param2, -9135);
-            this.field_b.b(param0, false);
+            this.field_b.setTextureCombineMode(param0, false);
           }
           if (param1 > 66) {
             return;
@@ -34,9 +34,9 @@ final class OpenGlEnvironmentWaterEffect extends RenderEffect {
         }
     }
 
-    final void a(boolean param0, boolean param1) {
+    final void refreshEffectState(boolean param0, boolean param1) {
         if (param0) {
-          this.a(true);
+          this.disableEffect(true);
         }
     }
 
@@ -49,7 +49,7 @@ final class OpenGlEnvironmentWaterEffect extends RenderEffect {
         field_j = null;
     }
 
-    OpenGlEnvironmentWaterEffect(HardwareOpenGlRenderer param0, ResourceArchive param1, em param2) {
+    OpenGlEnvironmentWaterEffect(HardwareOpenGlRenderer param0, ResourceArchive param1, HardwareWaterTextureResources param2) {
         super(param0);
         String stackIn_17_2 = null;
         String stackIn_20_2 = null;
@@ -72,7 +72,7 @@ final class OpenGlEnvironmentWaterEffect extends RenderEffect {
           OpenGlShaderObject var4 = var6;
           OpenGlShaderObject var5 = RendererManager.a((byte) 29, 35632, param1.getFileByName("gl", (byte) -71, "environment_mapped_water_f"), param0);
           this.field_h = OpenGlAssemblyProgram.linkShaderProgram(0, param0, new OpenGlShaderObject[]{var6, var5});
-          boolean stackIn_12_1 = (null != this.field_h) && (this.field_f.a(0));
+          boolean stackIn_12_1 = (null != this.field_h) && (this.field_f.ensureWaterNormalVolume(0));
           this.field_g = stackIn_12_1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -101,7 +101,7 @@ final class OpenGlEnvironmentWaterEffect extends RenderEffect {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void updateEffectParameters(int param0, int param1, int param2) {
         if (param0 == 1786747298) {
           if (this.field_i) {
             int var4 = 1 << (param1 & 3);
@@ -130,7 +130,7 @@ final class OpenGlEnvironmentWaterEffect extends RenderEffect {
         }
     }
 
-    final boolean e(int param0) {
+    final boolean isEffectSupported(int param0) {
         if (param0 != 3) {
           this.field_h = (OpenGlShaderProgram) null;
           return this.field_g;
@@ -138,7 +138,7 @@ final class OpenGlEnvironmentWaterEffect extends RenderEffect {
         return this.field_g;
     }
 
-    final void a(boolean param0, byte param1) {
+    final void enableEffect(boolean param0, byte param1) {
         if (param1 < 2) {
           field_j = (OpenGlTextureCombineMode) null;
           HardwareCubeTexture var3 = this.field_b.O(29190);
@@ -182,7 +182,7 @@ final class OpenGlEnvironmentWaterEffect extends RenderEffect {
         }
     }
 
-    final void a(boolean param0) {
+    final void disableEffect(boolean param0) {
         if (this.field_i) {
           this.field_b.a(1, (byte) 52);
           this.field_b.a((HardwareTexture) null, -9135);
@@ -192,7 +192,7 @@ final class OpenGlEnvironmentWaterEffect extends RenderEffect {
           this.field_i = false;
           if (!param0) {
             HardwareTexture var3 = (HardwareTexture) null;
-            this.a(87, -111, (HardwareTexture) null);
+            this.bindEffectTexture(87, -111, (HardwareTexture) null);
             return;
           }
           return;
@@ -201,7 +201,7 @@ final class OpenGlEnvironmentWaterEffect extends RenderEffect {
           return;
         }
         HardwareTexture var3Lifetime1 = (HardwareTexture) null;
-        this.a(87, -111, (HardwareTexture) null);
+        this.bindEffectTexture(87, -111, (HardwareTexture) null);
     }
 
     static {

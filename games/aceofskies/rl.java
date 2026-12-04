@@ -144,18 +144,18 @@ final class rl {
     }
 
     final static void a(byte param0) {
-        gg.b((byte) -98);
+        FixedPointNoiseVolumeGenerator.b((byte) -98);
         IntKeyLookup.field_a = true;
         if (param0 == 0) {
-          nf.field_a = true;
+          TextureCoordinateGenerationMode.field_a = true;
           AgeValidator.field_f.closeAllDialogs((byte) 89);
-          OpenGlBuffer.a(wo.field_e, false, (byte) 104);
+          OpenGlBuffer.a(RasterStateSnapshot.field_e, false, (byte) 104);
           return;
         }
         rl.a(-83, (byte) 35);
-        nf.field_a = true;
+        TextureCoordinateGenerationMode.field_a = true;
         AgeValidator.field_f.closeAllDialogs((byte) 89);
-        OpenGlBuffer.a(wo.field_e, false, (byte) 104);
+        OpenGlBuffer.a(RasterStateSnapshot.field_e, false, (byte) 104);
     }
 
     private rl(int param0, int param1, BufferElementType param2) {

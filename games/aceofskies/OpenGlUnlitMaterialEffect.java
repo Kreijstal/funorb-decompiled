@@ -63,7 +63,7 @@ final class OpenGlUnlitMaterialEffect extends OpenGlMaterialEffect {
         }
     }
 
-    final static int a(nf param0, boolean param1) {
+    final static int a(TextureCoordinateGenerationMode param0, boolean param1) {
         String stackIn_15_2 = null;
         try {
           if (param0 == OpenGlAnimatedDepthTextureEffect.field_g) {

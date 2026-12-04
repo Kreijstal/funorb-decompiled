@@ -3,10 +3,10 @@
  */
 package jagdx;
 
-public class D3DLIGHT extends jaclib.peer.nd {
+public class D3DLIGHT extends jaclib.peer.NativeHeapPeer {
     public final native void SetDiffuse(float param0, float param1, float param2, float param3);
 
-    public D3DLIGHT(jaclib.peer.qt param0) {
+    public D3DLIGHT(jaclib.peer.PeerReferenceTracker param0) {
         super(param0);
         this.Init();
     }

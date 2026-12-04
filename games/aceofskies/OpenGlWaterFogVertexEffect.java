@@ -10,7 +10,7 @@ final class OpenGlWaterFogVertexEffect extends OpenGlMaterialEffect {
     private uf field_m;
     private boolean field_e;
     static boolean field_k;
-    private nr field_l;
+    private LegacyOpenGlTexture2D field_l;
     private uf field_d;
     private boolean field_f;
 
@@ -71,8 +71,8 @@ final class OpenGlWaterFogVertexEffect extends OpenGlMaterialEffect {
     private final void c(byte param0) {
         int var2 = 42 / ((-30 - param0) / 51);
         if (this.field_e) {
-          int var3 = this.field_a.XA();
-          int var4 = this.field_a.i();
+          int var3 = this.field_a.getFarClipDistance();
+          int var4 = this.field_a.getNearClipDistance();
           float var5 = (float)var3 - (float)(-var4 + var3) * 0.125f;
           float var6 = (float)var3 - 0.25f * (float)(-var4 + var3);
           jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 0, var6, var5, 1.0f / (float)this.field_a.field_U, (float)this.field_a.field_Lb / 255.0f);
@@ -114,7 +114,7 @@ final class OpenGlWaterFogVertexEffect extends OpenGlMaterialEffect {
             this.field_f = false;
             return;
           }
-          this.field_l = new nr(param0, 3553, 6406, 2, 1, false, new byte[]{(byte) 0, (byte)-1}, 6406, false);
+          this.field_l = new LegacyOpenGlTexture2D(param0, 3553, 6406, 2, 1, false, new byte[]{(byte) 0, (byte)-1}, 6406, false);
           this.field_l.a(false, 11779, false);
           this.field_f = true;
           return;

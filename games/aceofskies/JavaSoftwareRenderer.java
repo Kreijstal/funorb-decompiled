@@ -18,7 +18,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
     int field_w;
     int field_z;
     private int field_j;
-    private it[] field_e;
+    private SoftwareRendererThreadContext[] field_e;
     int field_f;
     private int field_v;
     int field_k;
@@ -34,7 +34,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
     private int field_s;
     private static String field_H;
 
-    private final it a(Runnable param0) {
+    private final SoftwareRendererThreadContext findContextForRunnable(Runnable param0) {
         for (int var2 = 0; var2 < this.field_A; var2++) {
           if (this.field_e[var2].field_a == param0) {
             return this.field_e[var2];
@@ -43,11 +43,11 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         return null;
     }
 
-    final int i() {
+    final int getNearClipDistance() {
         return this.field_d;
     }
 
-    final void e() {
+    final void copyFrontBufferToBack() {
     }
 
     private final void b(java.awt.Canvas param0, int param1, int param2) {
@@ -77,7 +77,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         }
     }
 
-    final int[] Y() {
+    final int[] getProjectionParameters() {
         return new int[]{this.field_G, this.field_i, this.field_r, this.field_j};
     }
 
@@ -93,17 +93,17 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         }
     }
 
-    final void b(int param0) {
+    final void advanceRendererTime(int param0) {
         int var2 = param0 - this.field_B;
         Object var3 = this.field_F.firstCachedValue((byte) -16);
         while (var3 != null) {
-          ui var4 = (ui) (var3);
+          ScrollingSoftwareTexture var4 = (ScrollingSoftwareTexture) (var3);
           if (var4.field_e) {
             var4.field_i = var4.field_i + var2;
             int var5 = var4.field_i / 20;
             if (var5 > 0) {
-              uh var6 = this.field_a.a(false, var4.field_h);
-              var4.a(var6.field_n * var2 * 50 / 1000, var6.field_j * var2 * 50 / 1000);
+              uh var6 = this.field_a.getTextureMetadata(false, var4.field_h);
+              var4.scrollTexturePixels(var6.field_n * var2 * 50 / 1000, var6.field_j * var2 * 50 / 1000);
               var4.field_i = var4.field_i - var5 * 20;
             }
             var4.field_e = false;
@@ -290,7 +290,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         }
     }
 
-    private JavaSoftwareRenderer(d param0) {
+    private JavaSoftwareRenderer(TextureProvider param0) {
         super(param0);
         this.field_h = false;
         this.field_y = false;
@@ -327,10 +327,10 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         this.f();
     }
 
-    final void a(za param0) {
+    final void selectGraphicsHeap(GraphicsMemoryHeap param0) {
     }
 
-    final za c(int param0) {
+    final GraphicsMemoryHeap createGraphicsHeap(int param0) {
         return null;
     }
 
@@ -515,13 +515,13 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
 
     private final void f(int param0) {
         this.field_A = param0;
-        this.field_e = new it[this.field_A];
+        this.field_e = new SoftwareRendererThreadContext[this.field_A];
         for (int var2 = 0; var2 < this.field_A; var2++) {
-          this.field_e[var2] = new it(this);
+          this.field_e[var2] = new SoftwareRendererThreadContext(this);
         }
     }
 
-    final void b(int param0, int param1) throws lp {
+    final void presentFrameAt(int param0, int param1) throws FramePresentationException {
         if (this.field_l == null ||
           this.field_p == null) {
           throw new IllegalStateException(field_H);
@@ -554,7 +554,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         this.f();
     }
 
-    final boolean b() {
+    final boolean supportsGraphicsHeaps() {
         return false;
     }
 
@@ -641,7 +641,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         }
     }
 
-    final void DA(int param0, int param1, int param2, int param3) {
+    final void setProjectionParameters(int param0, int param1, int param2, int param3) {
         this.field_G = param0;
         this.field_i = param1;
         this.field_r = param2;
@@ -649,8 +649,8 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         this.f();
     }
 
-    final void f(int param0, int param1) {
-        it discarded$0 = this.a((Runnable) ((Object) Thread.currentThread()));
+    final void setDepthRange(int param0, int param1) {
+        SoftwareRendererThreadContext discarded$0 = this.findContextForRunnable((Runnable) ((Object) Thread.currentThread()));
         this.field_d = param0;
         this.field_o = param1;
     }
@@ -739,13 +739,13 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
 
     private final void g() {
         for (int var1 = 0; var1 < this.field_A; var1++) {
-          this.field_e[var1].a(false);
+          this.field_e[var1].resetContextRasterScratch(false);
         }
         this.resetClip();
     }
 
     private final void d(int param0) {
-        this.field_e[param0].a((Runnable) ((Object) Thread.currentThread()), 6);
+        this.field_e[param0].setContextOwner((Runnable) ((Object) Thread.currentThread()), 6);
     }
 
     final void intersectClip(int left, int top, int right, int bottom) {
@@ -810,11 +810,11 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         }
     }
 
-    final int XA() {
+    final int getFarClipDistance() {
         return this.field_o;
     }
 
-    JavaSoftwareRenderer(java.awt.Canvas param0, d param1, int param2, int param3) {
+    JavaSoftwareRenderer(java.awt.Canvas param0, TextureProvider param1, int param2, int param3) {
         this(param1);
         try {
           this.b(param0, param2, param3);
@@ -826,7 +826,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         }
     }
 
-    final boolean d() {
+    final boolean supportsFloatingPointTextures() {
         return false;
     }
 
@@ -841,7 +841,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         bounds[3] = this.field_D;
     }
 
-    final void c() {
+    final void releaseRendererResources() {
         if (this.field_h) {
           RendererBitmapFont.a(121, false, true);
           this.field_h = false;

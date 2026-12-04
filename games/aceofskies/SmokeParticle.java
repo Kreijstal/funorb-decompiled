@@ -114,8 +114,8 @@ final class SmokeParticle extends FlightBody {
         int var10 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           int var7_int = AccountRequestState.roundUpToMultipleOfEight(param4, -70);
-          if (null == lp.field_b) {
-            lp.field_b = new java.security.SecureRandom();
+          if (null == FramePresentationException.field_b) {
+            FramePresentationException.field_b = new java.security.SecureRandom();
           }
           int[] var13 = new int[4];
           int[] var12 = var13;
@@ -124,7 +124,7 @@ final class SmokeParticle extends FlightBody {
             SmokeParticle.a((byte) 115, false);
           }
           for (int var9 = 0; var9 < 4; var9++) {
-            var8[var9] = lp.field_b.nextInt();
+            var8[var9] = FramePresentationException.field_b.nextInt();
           }
           if (DualLinkNode.field_l == null ||
             !(var7_int <= DualLinkNode.field_l.payload.length)) {

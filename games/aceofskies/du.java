@@ -14,12 +14,12 @@ final class du extends PacketBuffer {
           op.a(20786, param3);
           hn.a(param3, true);
           tr.a(param3, (byte) -88);
-          lp.a(false);
+          FramePresentationException.a(false);
           if (param1 <= 17) {
             field_l = (OpenGlTextureCombineMode) null;
           }
           OpenGlRendererShader.b(540);
-          it.field_c = 0 - BufferElementType.field_k;
+          SoftwareRendererThreadContext.field_c = 0 - BufferElementType.field_k;
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "du.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

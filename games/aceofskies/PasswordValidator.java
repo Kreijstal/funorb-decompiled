@@ -23,9 +23,9 @@ final class PasswordValidator extends TextFieldValidator {
     final static boolean e(int param0) {
         if (param0 != 31574) {
           field_f = (String) null;
-          return nf.field_a;
+          return TextureCoordinateGenerationMode.field_a;
         }
-        return nf.field_a;
+        return TextureCoordinateGenerationMode.field_a;
     }
 
     final static String c(byte param0) {
@@ -123,10 +123,10 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_20_0;
           }
           if (var6.length() <= 0) {
-            String stackIn_23_0 = lk.field_g;
+            String stackIn_23_0 = OpenGlVertexArrayBuffer.field_g;
             return stackIn_23_0;
           }
-          if (ol.a(var6, -128, var5)) {
+          if (SeededGradientNoiseSampler.a(var6, -128, var5)) {
             String stackIn_27_0 = mr.field_a;
             return stackIn_27_0;
           }

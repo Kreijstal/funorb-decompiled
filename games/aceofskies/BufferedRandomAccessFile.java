@@ -12,7 +12,7 @@ final class BufferedRandomAccessFile {
     private byte[] field_n;
     private long field_d;
     private long field_l;
-    static ia field_i;
+    static PrimitiveTopology field_i;
     private int field_c;
     private int field_a;
     static GameAppletShell field_f;
@@ -310,7 +310,7 @@ final class BufferedRandomAccessFile {
     public static void clearStaticReferences(int param0) {
         field_o = null;
         if (param0 != 0) {
-          field_i = (ia) null;
+          field_i = (PrimitiveTopology) null;
         }
         field_i = null;
         playerDefinition = null;
@@ -396,7 +396,7 @@ final class BufferedRandomAccessFile {
 
     static {
         field_o = "Email is valid";
-        field_i = new ia();
+        field_i = new PrimitiveTopology();
         field_f = null;
         playerDefinition = new AircraftDefinition(2.0, 15, 0, 100, 2, 6.0, 12.0, 16, 0);
     }

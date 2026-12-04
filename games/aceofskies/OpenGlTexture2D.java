@@ -332,7 +332,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         try {
           int var5_int = NameSuggestionsPanel.bitLength((byte) 103, (-param0 + param3) * 3);
           int var6 = param0 * 3;
-          pl.a(0);
+          PackedVertexAttributeLayout.a(0);
           if (param2 >= -60) {
             OpenGlTexture2D.a(-54, (wu) null, (byte) -49, -81, true);
           }
@@ -362,11 +362,11 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
               }
               if (!stackIn_13_0 ||
                 !(-(var16 * var15) + var14 * var17 >= 0)) {
-                int var12Lifetime1 = lp.field_d[var9];
+                int var12Lifetime1 = FramePresentationException.field_d[var9];
                 if (var12Lifetime1 != -2147483648) {
-                  int var13Lifetime1 = lp.field_d[var10];
+                  int var13Lifetime1 = FramePresentationException.field_d[var10];
                   if (var13Lifetime1 != -2147483648) {
-                    var14 = lp.field_d[var11];
+                    var14 = FramePresentationException.field_d[var11];
                     if (-2147483648 != var14) {
                       var15 = -var6 + var13Lifetime1 + (var12Lifetime1 + var14);
                       int stackIn_33_0 = -1;

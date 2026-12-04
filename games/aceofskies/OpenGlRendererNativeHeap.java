@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class OpenGlRendererNativeHeap extends za {
+final class OpenGlRendererNativeHeap extends GraphicsMemoryHeap {
     static int field_f;
     jaclib.memory.heap.NativeHeap field_g;
     static boolean field_e;
@@ -19,7 +19,7 @@ final class OpenGlRendererNativeHeap extends za {
           if (param0 < 33) {
             field_e = false;
           }
-          byte[] stackIn_3_0 = q.field_q.getFileByName("", (byte) -71, param1);
+          byte[] stackIn_3_0 = LegacyOpenGlCubeTexture.field_q.getFileByName("", (byte) -71, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

@@ -12,8 +12,8 @@ final class OpenGlVertexBuffer extends OpenGlBuffer implements HardwareVertexBuf
         return super.finishBufferWrite(this.field_a.field_Fc, (byte) -115);
     }
 
-    public final void a(int param0) {
-        super.a(param0 + 0);
+    public final void releaseBuffer(int param0) {
+        super.releaseBuffer(param0 + 0);
         if (param0 != 4665) {
           this.a((byte) 95);
         }
@@ -84,11 +84,11 @@ final class OpenGlVertexBuffer extends OpenGlBuffer implements HardwareVertexBuf
 
     final static void a(boolean param0, ResourceArchive param1, ResourceArchive param2, boolean param3, ResourceArchive param4) {
         try {
-          ModalDialog.field_x = od.a("", 66);
+          ModalDialog.field_x = OpenGlRidgedNoiseVolume.a("", 66);
           ModalDialog.field_x.a(param0, false);
           kg.a(4, param2, param4, param1);
           SoftwareScanlineMask.initializeLoginUi(-8129);
-          nb.field_c = DiskCacheWorker.field_h;
+          OpenGlEffectTextureData.field_c = DiskCacheWorker.field_h;
           ht.field_k = DiskCacheWorker.field_h;
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "cg.R(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');

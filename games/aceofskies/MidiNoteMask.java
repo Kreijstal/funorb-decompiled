@@ -67,2986 +67,2986 @@ final class MidiNoteMask extends IntrusiveNode {
             }
             void loadLoginLobbyAndChatText() throws java.lang.RuntimeException {
                 te.field_f = param1;
-                var2 = lr.a(4688, "loginm3");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "loginm3");
                 if (null != var2) {
                   DisplayMode.field_c = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "loginm2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "loginm2");
                 if (var2 != null) {
                   jf.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "loginm1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "loginm1");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "idlemessage20min");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "idlemessage20min");
                 if (null != var2) {
                   oi.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "error_js5crc");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "error_js5crc");
                 if (null != var2) {
                   PasswordValidator.field_f = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "error_js5io");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "error_js5io");
                 if (var2 != null) {
                   vi.field_n = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "error_js5connect_full");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "error_js5connect_full");
                 if (null != var2) {
                   Bullet.field_k = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "error_js5connect");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "error_js5connect");
                 if (null != var2) {
                   rt.field_g = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "login_gameupdated");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "login_gameupdated");
                 if (null != var2) {
                   ut.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_unable");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_unable");
                 if (null != var2) {
-                  wo.field_h = UiWidget.a(0, var2);
+                  RasterStateSnapshot.field_h = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_ineligible");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_ineligible");
                 if (var2 != null) {
                   rl.field_i = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "usernameprompt");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "usernameprompt");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "passwordprompt");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "passwordprompt");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "andagainprompt");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "andagainprompt");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "ticketing_read");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "ticketing_read");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "ticketing_ignore");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "ticketing_ignore");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "ticketing_oneunread");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "ticketing_oneunread");
                 if (var2 != null) {
                   qk.field_f = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "ticketing_xunread");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "ticketing_xunread");
                 if (var2 != null) {
                   MusicPatchPcmStream.field_n = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "ticketing_gotowebsite");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "ticketing_gotowebsite");
                 if (null != var2) {
                   OpenGlReflectionCubeMapEffect.field_f = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "ticketing_waitingformessages");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "ticketing_waitingformessages");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_on");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_on");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_friends");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_friends");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_off");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_off");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_lobby");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_lobby");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_public");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_public");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_ignore");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_ignore");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_tips");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_tips");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_game");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_private");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_private");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_x_entered_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_x_entered_game");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_x_joined_your_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_x_joined_your_game");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_x_entered_other_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_x_entered_other_game");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_x_left_lobby");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_x_left_lobby");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_x_lost_con");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_x_lost_con");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_x_cannot_join_full");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_x_cannot_join_full");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_x_cannot_join_inprogress");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_x_cannot_join_inprogress");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_x_declined_invite");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_x_declined_invite");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_x_withdrew_request");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_x_withdrew_request");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_x_removed");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_x_removed");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_x_dropped_out");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_x_dropped_out");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_entered_other_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_entered_other_game");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_game_is_full");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_game_is_full");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_game_has_started");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_game_has_started");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_you_declined_invite");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_you_declined_invite");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_invite_withdrawn");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_invite_withdrawn");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_request_declined");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_request_declined");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_request_withdrawn");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_request_withdrawn");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_all_players_have_left");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_all_players_have_left");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_lobby_name");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_lobby_name");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_lobby_rating");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_lobby_rating");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_lobby_friend_add");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_lobby_friend_add");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_lobby_friend_rm");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_lobby_friend_rm");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_lobby_name_add");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_lobby_name_add");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_lobby_name_rm");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_lobby_name_rm");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_lobby_location");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_lobby_location");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_gamelist_all_games");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_gamelist_all_games");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_gamelist_status");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_gamelist_status");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_gamelist_owner");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_gamelist_owner");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_gamelist_players");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_gamelist_players");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_gamelist_avg_rating");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_gamelist_avg_rating");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_gamelist_options");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_gamelist_options");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_gamelist_elapsed_time");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_gamelist_elapsed_time");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_play_rated");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_play_rated");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_create_unrated");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_create_unrated");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_options");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_options");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_options_whocanjoin");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_options_whocanjoin");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_options_players");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_options_players");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_options_dontmind");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_options_dontmind");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_options_allow_spectate");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_options_allow_spectate");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_options_ratedgametype");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_options_ratedgametype");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "yes");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "yes");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "no");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "no");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_invite_players");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_invite_players");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "close");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "close");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "add_x_to_friends");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "add_x_to_friends");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "add_x_to_ignore");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "add_x_to_ignore");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rm_x_from_friends");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rm_x_from_friends");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rm_x_from_ignore");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rm_x_from_ignore");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "send_pm_to_x");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "send_pm_to_x");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "send_qc_to_x");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "send_qc_to_x");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "send_pm");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "send_pm");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "invite_accept_xs_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "invite_accept_xs_game");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "invite_decline_xs_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "invite_decline_xs_game");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "join_xs_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "join_xs_game");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "join_request_xs_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "join_request_xs_game");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "join_withdraw_request_xs_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "join_withdraw_request_xs_game");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_gameopt_kick_x_from_this_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_gameopt_kick_x_from_this_game");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_gameopt_withdraw_invite_to_x");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_gameopt_withdraw_invite_to_x");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_gameopt_accept_x_into_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_gameopt_accept_x_into_game");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_gameopt_reject_x_from_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_gameopt_reject_x_from_game");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_gameopt_invite_x_to_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_gameopt_invite_x_to_game");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "report_x_for_abuse");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "report_x_for_abuse");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unable_to_send_message_password_a");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unable_to_send_message_password_a");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unable_to_send_message_password_b");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unable_to_send_message_password_b");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_lobby_show_all");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_lobby_show_all");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_lobby_friends_only");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_lobby_friends_only");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_lobby_friends");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_lobby_friends");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_lobby_hide");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_lobby_hide");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_game_show_all");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_game_show_all");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_game_friends_only");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_game_friends_only");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_game_friends");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_game_friends");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_game_hide");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_game_hide");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_pm_show_all");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_pm_show_all");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_pm_friends_only");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_pm_friends_only");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_pm_friends");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_pm_friends");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mu_chat_invisible_and_silent_mode");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mu_chat_invisible_and_silent_mode");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "you_have_been_removed_from_xs_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "you_have_been_removed_from_xs_game");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "your_rating_is_x");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "your_rating_is_x");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "you_are_on_x_server");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "you_are_on_x_server");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rated_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rated_game");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unrated_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unrated_game");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rated_game_tips");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rated_game_tips");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "searching_for_opponent_singular");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "searching_for_opponent_singular");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "searching_for_opponents_plural");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "searching_for_opponents_plural");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "find_opponent_singular");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "find_opponent_singular");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "find_opponents_plural");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "find_opponents_plural");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rated_game_tips_setup_singular");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rated_game_tips_setup_singular");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rated_game_tips_setup_plural");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rated_game_tips_setup_plural");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "waiting_to_start_hint");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "waiting_to_start_hint");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "your_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "your_game");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "game_full");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "game_full");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "join_requests_one");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "join_requests_one");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "join_requests_many");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "join_requests_many");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "xs_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "xs_game");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "waiting_for_x_to_start_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "waiting_for_x_to_start_game");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "game_options_changed");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "game_options_changed");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "players_x_of_y");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "players_x_of_y");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "message_lobby");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "message_lobby");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quickchat_lobby");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quickchat_lobby");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "message_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "message_game");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "message_team");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "message_team");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quickchat_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quickchat_game");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "kick");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "kick");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "inviting_x");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "inviting_x");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "x_wants_to_join");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "x_wants_to_join");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "accept");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "accept");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reject");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reject");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "invite");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "invite");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "status_concluded");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "status_concluded");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "status_spectate");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "status_spectate");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "status_playing");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "status_playing");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "status_join");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "status_join");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "status_private");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "status_private");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "status_full");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "status_full");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "players_in_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "players_in_game");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "you_are_invited_to_xs_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "you_are_invited_to_xs_game");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "asking_to_join_xs_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "asking_to_join_xs_game");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "who_can_join");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "who_can_join");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "you_can_join");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "you_can_join");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "you_can_ask_to_join");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "you_can_ask_to_join");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "you_cannot_join_in_progress");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "you_cannot_join_in_progress");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "you_can_spectate");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "you_can_spectate");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "you_can_not_spectate");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "you_can_not_spectate");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "spectate_xs_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "spectate_xs_game");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "hide_players_in_xs_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "hide_players_in_xs_game");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "show_players_in_xs_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "show_players_in_xs_game");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "connecting_to_friend_server_twoline");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "connecting_to_friend_server_twoline");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "loading");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "loading");
                 if (var2 != null) {
                   AccountNameAvailabilityValidator.field_e = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "offline");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "offline");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "multiconst_invite_only");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "multiconst_invite_only");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "multiconst_clan");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "multiconst_clan");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "multiconst_friends");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "multiconst_friends");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "multiconst_similar_rating");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "multiconst_similar_rating");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "multiconst_open");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "multiconst_open");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "no_options_available");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "no_options_available");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reportabuse");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reportabuse");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "presstabtochat");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "presstabtochat");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "pressf10toquickchat");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "pressf10toquickchat");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "dob_chatdisabled");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "dob_chatdisabled");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "dob_enterforchat");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "dob_enterforchat");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "tab_hidechattemporarily");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "tab_hidechattemporarily");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "esc_cancelprivatemessage");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "esc_cancelprivatemessage");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "esc_cancelthisline");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "esc_cancelthisline");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "privatequickchat_from_x");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "privatequickchat_from_x");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "privatequickchat_to_x");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "privatequickchat_to_x");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "privatechat_blankarea_explanation");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "privatechat_blankarea_explanation");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "publicchat_unavailable_ratedgame");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "publicchat_unavailable_ratedgame");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "privatechat_friend_offline");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "privatechat_friend_offline");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "privatechat_friend_notlisted");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "privatechat_friend_notlisted");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "chatviewscrolledup");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "chatviewscrolledup");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "thisisrunescapeclan");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "thisisrunescapeclan");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "thisisrunescapeclan_notowner");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "thisisrunescapeclan_notowner");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "runescapeclan");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "runescapeclan");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rated_membersonly");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rated_membersonly");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_membersonly");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_membersonly");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_1moreratedgame");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_1moreratedgame");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_moreratedgames");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_moreratedgames");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_needrating");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_needrating");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_unratedonly");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_unratedonly");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_notunlocked");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_notunlocked");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_cannotbecombined1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_cannotbecombined1");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_cannotbecombined2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_cannotbecombined2");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_playernotmember");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_playernotmember");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_younotmember");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_younotmember");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_playerneedsrating");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_playerneedsrating");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_youneedrating");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_youneedrating");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_playerneedsratedgames");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_playerneedsratedgames");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_youneedratedgames");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_youneedratedgames");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_playerneeds1ratedgame");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_playerneeds1ratedgame");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_youneed1ratedgame");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_youneed1ratedgame");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_playerhasntunlocked");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_playerhasntunlocked");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_youhaventunlocked");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_youhaventunlocked");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_trychanging1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_trychanging1");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_trychanging2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_trychanging2");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_needchanging1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_needchanging1");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_needchanging2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_needchanging2");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_mightchange");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_mightchange");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_playersdontqualify");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_playersdontqualify");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_playersdontqualify_selectgametab");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_playersdontqualify_selectgametab");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_unselectedoptions");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_unselectedoptions");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_pleaseselectoption1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_pleaseselectoption1");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_pleaseselectoption2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_pleaseselectoption2");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_badnumplayers");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_badnumplayers");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_inviteplayers_or_trychanging1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_inviteplayers_or_trychanging1");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_inviteplayers_or_trychanging2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_inviteplayers_or_trychanging2");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_novalidcombos");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_novalidcombos");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameopt_pleasetrychanging");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameopt_pleasetrychanging");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "ra_title");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "ra_title");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "ra_mutethisplayer");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "ra_mutethisplayer");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "ra_suggestmute");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "ra_suggestmute");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "ra_intro");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "ra_intro");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "ra_intro_no_name");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "ra_intro_no_name");
                 if (param0 > -7) {
                   basePlayerDefinition = (AircraftDefinition) null;
                 }
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "ra_explanation");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "ra_explanation");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rule_pillar_0");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rule_pillar_0");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rule_0_0");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rule_0_0");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rule_0_1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rule_0_1");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rule_0_2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rule_0_2");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rule_0_3");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rule_0_3");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rule_0_4");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rule_0_4");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rule_0_5");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rule_0_5");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rule_pillar_1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rule_pillar_1");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rule_1_0");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rule_1_0");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rule_1_1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rule_1_1");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rule_1_2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rule_1_2");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rule_1_3");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rule_1_3");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rule_1_4");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rule_1_4");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rule_pillar_2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rule_pillar_2");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rule_2_0");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rule_2_0");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rule_2_1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rule_2_1");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rule_2_2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rule_2_2");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "createafreeaccount");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "createafreeaccount");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "cancel");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "cancel");
                 if (null != var2) {
                   dd.field_d = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "pleaselogintoplay");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "pleaselogintoplay");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "pleaselogin");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "pleaselogin");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "pleaselogin_member");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "pleaselogin_member");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "invaliduserorpass");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "invaliduserorpass");
                 if (var2 != null) {
                   id.field_e = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "pleasetryagain");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "pleasetryagain");
                 if (null != var2) {
                   sl.field_n = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "pleasereenterpass");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "pleasereenterpass");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "playfreeversion");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "playfreeversion");
                 if (var2 != null) {
                   OpenGlVolumeTexture.field_n = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reloadgame");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reloadgame");
                 if (var2 != null) {
                   ln.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "toserverlist");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "toserverlist");
                 if (var2 != null) {
                   lu.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "tocustomersupport");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "tocustomersupport");
                 if (null != var2) {
-                  ao.field_d = UiWidget.a(0, var2);
+                  RendererTransform.field_d = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "changedisplayname");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "changedisplayname");
                 if (var2 != null) {
                   AgeValidator.field_g = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "returntohomepage");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "returntohomepage");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "justplay");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "justplay");
                 if (null != var2) {
                   nu.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "justplay_excl");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "justplay_excl");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "login");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "login");
                 if (var2 != null) {
                   ms.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "goback");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "goback");
                 if (var2 != null) {
                   Aircraft.field_s = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "otheroptions");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "otheroptions");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "proceed");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "proceed");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "connectingtoserver");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "connectingtoserver");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "pleasewait");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "pleasewait");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "logging_in");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "logging_in");
                 if (var2 != null) {
-                  ec.field_o = UiWidget.a(0, var2);
+                  AffineTransform3D.field_o = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reconnect");
-                if (var2 != null) {
-                  UiWidget.a(0, var2);
-                }
-                var2 = lr.a(4688, "backtoerror");
-                if (null != var2) {
-                  UiWidget.a(0, var2);
-                }
-                var2 = lr.a(4688, "pleasecheckinternet");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "attemptingtoreconnect");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "backtoerror");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "connectionlost_reconnecting");
-                if (null != var2) {
-                  wo.field_e = UiWidget.a(0, var2);
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "pleasecheckinternet");
+                if (var2 != null) {
+                  UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "connectionlost_withreason");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "attemptingtoreconnect");
+                if (null != var2) {
+                  UiWidget.a(0, var2);
+                }
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "connectionlost_reconnecting");
+                if (null != var2) {
+                  RasterStateSnapshot.field_e = UiWidget.a(0, var2);
+                }
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "connectionlost_withreason");
             }
             void loadAccountFormsAndLoadingText() throws java.lang.RuntimeException {
                 if (null != var2) {
                   LabeledWidgetContainer.field_v = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "passwordverificationrequired");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "passwordverificationrequired");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "invalidpass");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "invalidpass");
                 if (null != var2) {
                   jr.field_p = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "retry");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "retry");
                 if (var2 != null) {
                   DraggableWidgetContainer.field_z = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "back");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "back");
                 if (var2 != null) {
                   Bullet.field_j = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "exitfullscreenmode");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "exitfullscreenmode");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quittowebsite");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quittowebsite");
                 if (var2 != null) {
                   SoftCacheReference.field_s = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "connectionrestored");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "connectionrestored");
                 if (null != var2) {
                   NameSuggestionsPanel.field_x = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "warning_ifyouquit");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "warning_ifyouquit");
                 if (var2 != null) {
                   WeightedObjectCache.field_d = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "warning_ifyouquitorleavepage");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "warning_ifyouquitorleavepage");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "resubscribe_withoutlosing_fs");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "resubscribe_withoutlosing_fs");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "resubscribe_withoutlosing");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "resubscribe_withoutlosing");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "customersupport_withoutlosing_fs");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "customersupport_withoutlosing_fs");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "customersupport_withoutlosing");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "customersupport_withoutlosing");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "js5help_withoutlosing_fs");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "js5help_withoutlosing_fs");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "js5help_withoutlosing");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "js5help_withoutlosing");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "checkinternet_withoutlosing_fs");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "checkinternet_withoutlosing_fs");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "checkinternet_withoutlosing");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "checkinternet_withoutlosing");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_intro");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_intro");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_sameaccounttip_unnamed");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_sameaccounttip_unnamed");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "dateofbirthprompt");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "dateofbirthprompt");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fetchingcountrylist");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fetchingcountrylist");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "countryprompt");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "countryprompt");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "countrylisterror");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "countrylisterror");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "theonlypersonalquestions");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "theonlypersonalquestions");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_submittingdata");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_submittingdata");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "check");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "check");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_pleasechooseausername");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_pleasechooseausername");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_usernameblurb");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_usernameblurb");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "checkingavailability");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "checkingavailability");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "checking");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "checking");
                 if (null != var2) {
                   MatchingFieldValidator.field_g = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_namealreadytaken");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_namealreadytaken");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_sameaccounttip_named");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_sameaccounttip_named");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_nosuggestions");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_nosuggestions");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alternativelygoback");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alternativelygoback");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_available");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_available");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_willnowshowtermsandconditions");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_willnowshowtermsandconditions");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fetchingterms");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fetchingterms");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "termserror");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "termserror");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_iagree");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_iagree");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_idisagree");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_idisagree");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_pleasescrolldowntoaccept");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_pleasescrolldowntoaccept");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_linkaddress");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_linkaddress");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "openinpopupwindow");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "openinpopupwindow");
                 if (null != var2) {
                   m.field_g = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create");
                 if (null != var2) {
                   mg.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_pleasechooseapassword");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_pleasechooseapassword");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_passwordblurb");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_passwordblurb");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_nevergivepassword");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_nevergivepassword");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "creatingyouraccount");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "creatingyouraccount");
                 if (null != var2) {
                   pg.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_youmustaccept");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_youmustaccept");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_passwordsdifferent");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_passwordsdifferent");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_success");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_success");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "day");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "day");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "month");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "month");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "year");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "year");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "monthnames,0");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "monthnames,0");
                 if (var2 != null) {
                   CachedArchiveProvider.field_f[0] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "monthnames,1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "monthnames,1");
                 if (var2 != null) {
                   CachedArchiveProvider.field_f[1] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "monthnames,2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "monthnames,2");
                 if (var2 != null) {
                   CachedArchiveProvider.field_f[2] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "monthnames,3");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "monthnames,3");
                 if (null != var2) {
                   CachedArchiveProvider.field_f[3] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "monthnames,4");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "monthnames,4");
                 if (null != var2) {
                   CachedArchiveProvider.field_f[4] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "monthnames,5");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "monthnames,5");
                 if (null != var2) {
                   CachedArchiveProvider.field_f[5] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "monthnames,6");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "monthnames,6");
                 if (var2 != null) {
                   CachedArchiveProvider.field_f[6] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "monthnames,7");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "monthnames,7");
                 if (null != var2) {
                   CachedArchiveProvider.field_f[7] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "monthnames,8");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "monthnames,8");
                 if (var2 != null) {
                   CachedArchiveProvider.field_f[8] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "monthnames,9");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "monthnames,9");
                 if (var2 != null) {
                   CachedArchiveProvider.field_f[9] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "monthnames,10");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "monthnames,10");
                 if (var2 != null) {
                   CachedArchiveProvider.field_f[10] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "monthnames,11");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "monthnames,11");
                 if (null != var2) {
                   CachedArchiveProvider.field_f[11] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_welcome");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_welcome");
                 if (null != var2) {
                   HardwareOpenGlRenderer.field_Mc = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_u13_welcome");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_u13_welcome");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_createanaccount");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_createanaccount");
                 if (var2 != null) {
                   SteeringMode.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_username");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_username");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_displayname");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_displayname");
                 if (var2 != null) {
                   SecondaryKeyHashTable.field_g = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_password");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_password");
                 if (var2 != null) {
                   OpenGlShaderObject.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_password_confirm");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_password_confirm");
                 if (var2 != null) {
                   nq.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_email");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_email");
                 if (null != var2) {
-                  ah.field_r = UiWidget.a(0, var2);
+                  HardwareTurbulenceVolume.field_r = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_email_confirm");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_email_confirm");
                 if (var2 != null) {
                   lj.field_e = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_age");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_age");
                 if (null != var2) {
                   dd.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_u13_email");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_u13_email");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_u13_email_confirm");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_u13_email_confirm");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_dob");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_dob");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_country");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_country");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alternatives_header");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alternatives_header");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alternatives_select");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alternatives_select");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_suggestions");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_suggestions");
                 if (null != var2) {
-                  r.field_o = UiWidget.a(0, var2);
+                  NativeResourceNodeBase.field_o = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_more_suggestions");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_more_suggestions");
                 if (null != var2) {
                   InteractiveWidget.field_r = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_select_alternative");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_select_alternative");
                 if (null != var2) {
                   HardwareOpenGlRenderer.field_wc = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_optin_news");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_optin_news");
                 if (null != var2) {
                   OpenGlTextureCombineMode.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_agreeterms");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_agreeterms");
                 if (null != var2) {
                   we.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_u13terms");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_u13terms");
                 if (null != var2) {
                   cd.field_c = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "login_username_email");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "login_username_email");
                 if (null != var2) {
                   ValidatedTextField.field_J = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "login_username");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "login_username");
                 if (var2 != null) {
                   OpenGlShaderProgram.field_e = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "login_email");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "login_email");
                 if (var2 != null) {
                   CurrentAppletReference.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "login_username_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "login_username_tooltip");
                 if (var2 != null) {
-                  ae.field_g = UiWidget.a(0, var2);
+                  HardwareTextureFallbackEffect.field_g = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "login_password_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "login_password_tooltip");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "login_login_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "login_login_tooltip");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "login_create_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "login_create_tooltip");
                 if (var2 != null) {
                   cl.field_db = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "login_justplay_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "login_justplay_tooltip");
                 if (var2 != null) {
                   td.field_c = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "login_back_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "login_back_tooltip");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "login_no_displayname");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "login_no_displayname");
                 if (var2 != null) {
-                  ta.field_f = UiWidget.a(0, var2);
+                  HardwareReflectionCubeMapEffect.field_f = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_username_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_username_tooltip");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_username_hint");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_username_hint");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_displayname_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_displayname_tooltip");
                 if (var2 != null) {
                   ht.field_e = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_displayname_hint");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_displayname_hint");
                 if (null != var2) {
                   sc.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_password_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_password_tooltip");
                 if (null != var2) {
                   ln.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_password_hint");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_password_hint");
                 if (var2 != null) {
                   tj.field_n = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_password_confirm_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_password_confirm_tooltip");
                 if (var2 != null) {
                   nc.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_email_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_email_tooltip");
                 if (null != var2) {
                   AgeValidator.field_e = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_email_confirm_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_email_confirm_tooltip");
                 if (var2 != null) {
-                  ol.field_f = UiWidget.a(0, var2);
+                  SeededGradientNoiseSampler.field_f = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_age_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_age_tooltip");
                 if (null != var2) {
                   MatchingFieldValidator.field_h = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_optin_news_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_optin_news_tooltip");
                 if (null != var2) {
-                  ai.field_b = UiWidget.a(0, var2);
+                  NoisePlaneSampler.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_u13_email_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_u13_email_tooltip");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_u13_email_confirm_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_u13_email_confirm_tooltip");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_dob_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_dob_tooltip");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_country_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_country_tooltip");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_optin_tooltip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_optin_tooltip");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_continue");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_continue");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_username_unavailable");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_username_unavailable");
                 if (null != var2) {
                   HudMessage.field_e = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_username_available");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_username_available");
                 if (var2 != null) {
                   DiskCacheWorker.field_k = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alert_namelength");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_namelength");
                 if (var2 != null) {
                   rn.field_c = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alert_namechars");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_namechars");
                 if (var2 != null) {
                   wi.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alert_nameleadingspace");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_nameleadingspace");
                 if (null != var2) {
                   TextureComponentLayout.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alert_doublespace");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_doublespace");
                 if (null != var2) {
                   DialogMessagePane.field_u = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alert_passchars");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_passchars");
                 if (var2 != null) {
                   ConfirmedEmailAvailabilityValidator.field_g = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alert_passrepeated");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_passrepeated");
                 if (var2 != null) {
                   OpenGlVolumeTexture.field_j = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alert_passlength");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_passlength");
                 if (var2 != null) {
                   TextLineMetrics.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alert_passcontainsname");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_passcontainsname");
                 if (null != var2) {
                   mr.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alert_passcontainsemail");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_passcontainsemail");
                 if (null != var2) {
                   fj.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alert_passcontainsname_partial");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_passcontainsname_partial");
                 if (var2 != null) {
                   qa.field_c = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alert_checkname");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_checkname");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alert_invalidemail");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_invalidemail");
                 if (null != var2) {
                   OpenGlVolumeTextureData.field_e = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alert_email_unavailable");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_email_unavailable");
                 if (null != var2) {
                   DiskCacheWorker.field_i = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alert_invaliddate");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_invaliddate");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alert_invalidage");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_invalidage");
                 if (null != var2) {
                   ContentTransitionDialog.field_L = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alert_yearrange");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_yearrange");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_alert_mismatch");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_mismatch");
                 if (null != var2) {
                   HardwareRenderSprite.field_c = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_passwordvalid");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_passwordvalid");
                 if (null != var2) {
-                  lk.field_g = UiWidget.a(0, var2);
+                  OpenGlVertexArrayBuffer.field_g = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_emailvalid");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_emailvalid");
                 if (null != var2) {
                   BufferedRandomAccessFile.field_o = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "create_account_success");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "create_account_success");
                 if (null != var2) {
                   GlyphMask.field_d = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "invalid_name");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "invalid_name");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "cannot_add_yourself");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "cannot_add_yourself");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unable_to_add_friend");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unable_to_add_friend");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unable_to_add_ignore");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unable_to_add_ignore");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unable_to_delete_friend");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unable_to_delete_friend");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unable_to_delete_ignore");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unable_to_delete_ignore");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "friendlistfull");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "friendlistfull");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "friendlistdupe");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "friendlistdupe");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "friendnotfound");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "friendnotfound");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "ignorelistfull");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "ignorelistfull");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "ignorelistdupe");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "ignorelistdupe");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "ignorenotfound");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "ignorenotfound");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "removeignorefirst");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "removeignorefirst");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "removefriendfirst");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "removefriendfirst");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "enterfriend_add");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "enterfriend_add");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "enterfriend_del");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "enterfriend_del");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "enterignore_add");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "enterignore_add");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "enterignore_del");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "enterignore_del");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "text_removed_from_game");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "text_removed_from_game");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "text_lobby_pleaselogin_free");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "text_lobby_pleaselogin_free");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "opengl");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "opengl");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "sse");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "sse");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "purejava");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "purejava");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "waitingfor_graphics");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "waitingfor_graphics");
                 if (null != var2) {
                   TextLineMetrics.field_j = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "waitingfor_models");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "waitingfor_models");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "waitingfor_fonts");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "waitingfor_fonts");
                 if (var2 != null) {
                   OpenGlAnimatedTextureProgramEffect.field_g = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "waitingfor_soundeffects");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "waitingfor_soundeffects");
                 if (var2 != null) {
                   pr.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "waitingfor_music");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "waitingfor_music");
                 if (null != var2) {
                   MouseInputHandler.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "waitingfor_instruments");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "waitingfor_instruments");
                 if (var2 != null) {
                   fn.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "waitingfor_levels");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "waitingfor_levels");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "waitingfor_extradata");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "waitingfor_extradata");
                 if (null != var2) {
                   Bzip2State.field_I = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "waitingfor_languages");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "waitingfor_languages");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "waitingfor_textures");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "waitingfor_textures");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "waitingfor_animations");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "waitingfor_animations");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "loading_graphics");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "loading_graphics");
                 if (null != var2) {
-                  lm.field_b = UiWidget.a(0, var2);
+                  HardwareQuadBuffers.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "loading_models");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "loading_models");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "loading_fonts");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "loading_fonts");
                 if (var2 != null) {
                   ks.field_c = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "loading_soundeffects");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "loading_soundeffects");
                 if (null != var2) {
                   ResourceArchive.field_c = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "loading_music");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "loading_music");
                 if (var2 != null) {
                   GzipInflater.field_c = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "loading_instruments");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "loading_instruments");
                 if (var2 != null) {
                   ff.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "loading_levels");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "loading_levels");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "loading_extradata");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "loading_extradata");
                 if (null != var2) {
                   RenderStateStack.field_g = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "loading_languages");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "loading_languages");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "loading_textures");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "loading_textures");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "loading_animations");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "loading_animations");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unpacking_graphics");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unpacking_graphics");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unpacking_models");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unpacking_models");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unpacking_soundeffects");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unpacking_soundeffects");
                 if (var2 != null) {
                   SecondaryNodeDeque.field_c = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unpacking_music");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unpacking_music");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unpacking_levels");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unpacking_levels");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unpacking_languages");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unpacking_languages");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unpacking_animations");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unpacking_animations");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unpacking_toolkit");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unpacking_toolkit");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "instructions");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "instructions");
                 if (var2 != null) {
                   me.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "tutorial");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "tutorial");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "playtutorial");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "playtutorial");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "sound_colon");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "sound_colon");
                 if (var2 != null) {
                   ByteStorage.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "music_colon");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "music_colon");
                 if (null != var2) {
                   NetworkGameClient.field_C = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fullscreen");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fullscreen");
                 if (var2 != null) {
                   DiskCacheWorker.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "screensize");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "screensize");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "highscores");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "highscores");
                 if (null != var2) {
-                  od.field_v = UiWidget.a(0, var2);
+                  OpenGlRidgedNoiseVolume.field_v = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rankings");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rankings");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "achievements");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "achievements");
                 if (var2 != null) {
                   so.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "achievementsthisgame");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "achievementsthisgame");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "achievementsthissession");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "achievementsthissession");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "watchintroduction");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "watchintroduction");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quit");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quit");
                 if (var2 != null) {
                   OpenGlReflectionCubeMapEffect.field_h = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "login_createaccount");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "login_createaccount");
                 if (var2 != null) {
                   iu.field_e = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "tohighscores");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "tohighscores");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "returntomainmenu");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "returntomainmenu");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "returntopausemenu");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "returntopausemenu");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "returntooptionsmenu_notpaused");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "returntooptionsmenu_notpaused");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mainmenu");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mainmenu");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "pausemenu");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "pausemenu");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "optionsmenu_notpaused");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "optionsmenu_notpaused");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "menu");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "menu");
                 if (var2 != null) {
                   ViewportSizingController.field_i = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "selectlevel");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "selectlevel");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "nextlevel");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "nextlevel");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "startgame");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "startgame");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "newgame");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "newgame");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "resumegame");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "resumegame");
                 if (null != var2) {
                   s.field_h = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "resumetutorial");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "resumetutorial");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "skip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "skip");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "skiptutorial");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "skiptutorial");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "skipending");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "skipending");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "restartlevel");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "restartlevel");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "endtest");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "endtest");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "endgame");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "endgame");
                 if (var2 != null) {
                   ic.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "endtutorial");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "endtutorial");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "ok");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "ok");
                 if (null != var2) {
                   SmokeParticle.field_k = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "on");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "on");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "off");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "off");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "previous");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "previous");
                 if (null != var2) {
                   so.field_c = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "prev");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "prev");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "next");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "next");
                 if (null != var2) {
                   ve.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_colon");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_colon");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "hotseatmultiplayer");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "hotseatmultiplayer");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "entermultiplayerlobby");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "entermultiplayerlobby");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "singleplayergame");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "singleplayergame");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "returntogame");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "returntogame");
                 if (null != var2) {
                   ArchiveRequest.field_o = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "endgameresign");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "endgameresign");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "offerdraw");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "offerdraw");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "canceldraw");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "canceldraw");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "acceptdraw");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "acceptdraw");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "resign");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "resign");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "returntolobby");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "returntolobby");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "cont");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "cont");
                 if (null != var2) {
                   mq.field_i = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "continue_spectating");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "continue_spectating");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "messages");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "messages");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_fastest");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_fastest");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_medium");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_medium");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_best");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_best");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_directx");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_directx");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_opengl");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_opengl");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_java");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_java");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_quality_high");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_quality_high");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_quality_low");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_quality_low");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_mode");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_mode");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_quality");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_quality");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mode");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mode");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quality");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quality");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "keys");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "keys");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "objective");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "objective");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
             }
             void loadMatchDisplayAndMembershipText() throws java.lang.RuntimeException {
-                var2 = lr.a(4688, "currentobjective");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "currentobjective");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "pressescforpausemenu");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "pressescforpausemenu");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "pressescforpausemenuortoskiptutorial");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "pressescforpausemenuortoskiptutorial");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "pressescforoptionsmenu_doesntpause");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "pressescforoptionsmenu_doesntpause");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "pressescforoptionsmenu_doesntpause_short");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "pressescforoptionsmenu_doesntpause_short");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "powerups");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "powerups");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "latestlevel_suffix");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "latestlevel_suffix");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unreachedlevel_name");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unreachedlevel_name");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unreachedlevel_cannotplayreason");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unreachedlevel_cannotplayreason");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unreachedlevel_cannotplayreason_shorter");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unreachedlevel_cannotplayreason_shorter");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unreachedworld_cannotplayreason");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unreachedworld_cannotplayreason");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "memberslevel_name");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "memberslevel_name");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "memberslevel_cannotplayreason");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "memberslevel_cannotplayreason");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "membersworld_cannotplayreason");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "membersworld_cannotplayreason");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unreachedlevel_createtip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unreachedlevel_createtip");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unreachedlevel_createtip_line1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unreachedlevel_createtip_line1");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unreachedlevel_createtip_line2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unreachedlevel_createtip_line2");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "unreachedlevel_logintip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "unreachedlevel_logintip");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "memberslevel_logintip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "memberslevel_logintip");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "displayname_none");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "displayname_none");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "levelxofy1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "levelxofy1");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "levelxofy2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "levelxofy2");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "levelxofy");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "levelxofy");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "ingame_level");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "ingame_level");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mouseoveranicon");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mouseoveranicon");
                 if (null != var2) {
                   sl.field_q = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "notyetachieved");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "notyetachieved");
                 if (var2 != null) {
                   SocketConnector.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "achieved");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "achieved");
                 if (var2 != null) {
                   RenderEffect.field_d = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "orbpoints");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "orbpoints");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "orbcoins");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "orbcoins");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "orbpoints_colon");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "orbpoints_colon");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "orbcoins_colon");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "orbcoins_colon");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "achieved_colon_description");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "achieved_colon_description");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "secretachievement");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "secretachievement");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "no_highscores");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "no_highscores");
                 if (var2 != null) {
                   IndexedSpriteState.field_g = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "hs_name");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "hs_name");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "hs_level");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "hs_level");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "hs_fromlevel");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "hs_fromlevel");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "hs_tolevel");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "hs_tolevel");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "hs_score");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "hs_score");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "hs_end");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "hs_end");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "ingame_score");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "ingame_score");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "score_colon");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "score_colon");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_leavegame");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_leavegame");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_offerrematch");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_offerrematch");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_offerrematch_unrated");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_offerrematch_unrated");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_acceptrematch");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_acceptrematch");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_acceptrematch_unrated");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_acceptrematch_unrated");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_cancelrematch");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_cancelrematch");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_cancelrematch_unrated");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_cancelrematch_unrated");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_rematchnewgame");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_rematchnewgame");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_rematchnewgame_unrated");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_rematchnewgame_unrated");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_x_wantstodraw");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_x_wantstodraw");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_x_offersrematch");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_x_offersrematch");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_x_offersrematch_unrated");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_x_offersrematch_unrated");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_youofferrematch");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_youofferrematch");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_youofferrematch_unrated");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_youofferrematch_unrated");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_youofferdraw");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_youofferdraw");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_youresigned");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_youresigned");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_youresigned_rematch");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_youresigned_rematch");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_x_hasresignedandleft");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_x_hasresignedandleft");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_x_hasresigned_rematch");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_x_hasresigned_rematch");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_x_hasresigned");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_x_hasresigned");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_x_hasleft");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_x_hasleft");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_x_haswon");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_x_haswon");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_youhavewon");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_youhavewon");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_gamedrawn");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_gamedrawn");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_timeremaining");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_timeremaining");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_x_turn");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_x_turn");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_yourturn");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_yourturn");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "gameover");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "gameover");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_hidechat");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_hidechat");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_showchat_nounread");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_showchat_nounread");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_showchat_unread1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_showchat_unread1");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mp_showchat_unread2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mp_showchat_unread2");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "click_to_quickchat");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "click_to_quickchat");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "autorespond");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "autorespond");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quickchat_help");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quickchat_help");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quickchat_help_title");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quickchat_help_title");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quickchat_shortcut_help,0");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quickchat_shortcut_help,0");
                 if (var2 != null) {
-                  em.field_c[0] = UiWidget.a(0, var2);
+                  HardwareWaterTextureResources.field_c[0] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quickchat_shortcut_help,1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quickchat_shortcut_help,1");
                 if (null != var2) {
-                  em.field_c[1] = UiWidget.a(0, var2);
+                  HardwareWaterTextureResources.field_c[1] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quickchat_shortcut_help,2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quickchat_shortcut_help,2");
                 if (var2 != null) {
-                  em.field_c[2] = UiWidget.a(0, var2);
+                  HardwareWaterTextureResources.field_c[2] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quickchat_shortcut_help,3");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quickchat_shortcut_help,3");
                 if (var2 != null) {
-                  em.field_c[3] = UiWidget.a(0, var2);
+                  HardwareWaterTextureResources.field_c[3] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quickchat_shortcut_help,4");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quickchat_shortcut_help,4");
                 if (null != var2) {
-                  em.field_c[4] = UiWidget.a(0, var2);
+                  HardwareWaterTextureResources.field_c[4] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quickchat_shortcut_help,5");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quickchat_shortcut_help,5");
                 if (var2 != null) {
-                  em.field_c[5] = UiWidget.a(0, var2);
+                  HardwareWaterTextureResources.field_c[5] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quickchat_shortcut_keys,0");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quickchat_shortcut_keys,0");
                 if (null != var2) {
                   ByteStorage.field_b[0] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quickchat_shortcut_keys,1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quickchat_shortcut_keys,1");
                 if (var2 != null) {
                   ByteStorage.field_b[1] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quickchat_shortcut_keys,2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quickchat_shortcut_keys,2");
                 if (null != var2) {
                   ByteStorage.field_b[2] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quickchat_shortcut_keys,3");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quickchat_shortcut_keys,3");
                 if (var2 != null) {
                   ByteStorage.field_b[3] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quickchat_shortcut_keys,4");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quickchat_shortcut_keys,4");
                 if (var2 != null) {
                   ByteStorage.field_b[4] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "quickchat_shortcut_keys,5");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "quickchat_shortcut_keys,5");
                 if (null != var2) {
                   ByteStorage.field_b[5] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "keychar_the_character_under_questionmark");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "keychar_the_character_under_questionmark");
                 if (var2 != null) {
                   IntKeyLookup.decodeCp1252Byte(var2[0], 29337);
                 }
-                var2 = lr.a(4688, "rating_noratings");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rating_noratings");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rating_rating");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rating_rating");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rating_played");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rating_played");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rating_won");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rating_won");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rating_lost");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rating_lost");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rating_drawn");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rating_drawn");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "benefits_fullscreen");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "benefits_fullscreen");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "benefits_noadverts");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "benefits_noadverts");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "benefits_price");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "benefits_price");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "members_expansion_benefits,0");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "members_expansion_benefits,0");
                 if (null != var2) {
                   OpenGlMaterialEffectManager.field_c[0] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "members_expansion_benefits,1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "members_expansion_benefits,1");
                 if (var2 != null) {
                   OpenGlMaterialEffectManager.field_c[1] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "members_expansion_benefits,2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "members_expansion_benefits,2");
                 if (null != var2) {
                   OpenGlMaterialEffectManager.field_c[2] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "members_expansion_price_top");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "members_expansion_price_top");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "members_expansion_price_bottom");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "members_expansion_price_bottom");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reconnect_lost_seq,0");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_lost_seq,0");
                 if (null != var2) {
                   uf.field_b[0] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reconnect_lost_seq,1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_lost_seq,1");
                 if (var2 != null) {
                   uf.field_b[1] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reconnect_lost_seq,2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_lost_seq,2");
                 if (null != var2) {
                   uf.field_b[2] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reconnect_lost_seq,3");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_lost_seq,3");
                 if (null != var2) {
                   uf.field_b[3] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reconnect_lost");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_lost");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reconnect_restored");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_restored");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reconnect_please_check");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_please_check");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reconnect_wait");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_wait");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reconnect_retry");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_retry");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reconnect_resume");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_resume");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reconnect_or");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_or");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reconnect_exitfs");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_exitfs");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reconnect_exitfs_quit");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_exitfs_quit");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reconnect_quit");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_quit");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reconnect_check_fs");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_check_fs");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "reconnect_check_nonfs");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_check_nonfs");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fs_accept_beforeaccept");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_accept_beforeaccept");
                 if (var2 != null) {
                   MouseWheelInput.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fs_button_accept");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_button_accept");
                 if (var2 != null) {
                   du.field_n = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fs_accept_afteraccept");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_accept_afteraccept");
                 if (var2 != null) {
                   DiskCacheWorker.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fs_button_cancel");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_button_cancel");
                 if (null != var2) {
                   vl.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fs_accept_aftercancel");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_accept_aftercancel");
                 if (var2 != null) {
                   DebouncedFieldValidator.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fs_accept_countdown_sing");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_accept_countdown_sing");
                 if (null != var2) {
                   OpenGlAnimatedDepthTextureEffect.field_i = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fs_accept_countdown_pl");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_accept_countdown_pl");
                 if (null != var2) {
                   InstrumentEnvelope.field_d = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fs_nonmember");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_nonmember");
                 if (null != var2) {
                   StandardContentDialog.field_V = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fs_button_close");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_button_close");
                 if (var2 != null) {
                   OpenGlReflectionCubeMapEffect.field_e = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fs_button_members");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_button_members");
                 if (null != var2) {
                   rj.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fs_unavailable");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_unavailable");
                 if (null != var2) {
                   SocketConnector.field_c = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fs_unavailable_try_signed_applet");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_unavailable_try_signed_applet");
                 if (null != var2) {
                   ht.field_h = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fs_focus");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_focus");
                 if (null != var2) {
                   tt.field_b = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fs_focus_or_resolution");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_focus_or_resolution");
                 if (null != var2) {
                   CachedArchiveBytes.field_o = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fs_timeout");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_timeout");
                 if (null != var2) {
                   ur.field_c = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "fs_button_tryagain");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_button_tryagain");
                 if (null != var2) {
                   lj.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_ui_fs_countdown");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_ui_fs_countdown");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mb_caption_title");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mb_caption_title");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mb_including_gamename");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mb_including_gamename");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mb_full_access_1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mb_full_access_1");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mb_full_access_2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mb_full_access_2");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mb_achievement_count_1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mb_achievement_count_1");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mb_achievement_count_2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mb_achievement_count_2");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mb_exclusive_1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mb_exclusive_1");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mb_exclusive_2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mb_exclusive_2");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "me_extra_benefits");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "me_extra_benefits");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "hs_friend_tip");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "hs_friend_tip");
                 if (var2 != null) {
                   BoundedRandomAccessFile.field_f = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "hs_friend_tip_multi");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "hs_friend_tip_multi");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "hs_mode_name,0");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "hs_mode_name,0");
                 if (var2 != null) {
                   tq.field_e[0] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "hs_mode_name,1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "hs_mode_name,1");
                 if (null != var2) {
                   tq.field_e[1] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "hs_mode_name,2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "hs_mode_name,2");
                 if (var2 != null) {
                   tq.field_e[2] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rating_mode_name,0");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rating_mode_name,0");
                 if (null != var2) {
                   HardwareRendererNativeHeap.field_f[0] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rating_mode_name,1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rating_mode_name,1");
                 if (var2 != null) {
                   HardwareRendererNativeHeap.field_f[1] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rating_mode_long_name,0");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rating_mode_long_name,0");
                 if (var2 != null) {
                   MenuScreen.field_f[0] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "rating_mode_long_name,1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "rating_mode_long_name,1");
                 if (var2 != null) {
                   MenuScreen.field_f[1] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_config_fixed_size");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_config_fixed_size");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_config_resizable");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_config_resizable");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_config_fullscreen");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_config_fullscreen");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_config_done");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_config_done");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_config_apply");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_config_apply");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_config_title");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_config_title");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_config_instruction");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_config_instruction");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "graphics_config_need_memory");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_config_need_memory");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "pleasewait_dotdotdot");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "pleasewait_dotdotdot");
                 if (null != var2) {
                   jr.field_r = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "serviceunavailable");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "serviceunavailable");
                 if (var2 != null) {
                   ul.field_t = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "createtouse");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "createtouse");
                 if (var2 != null) {
                   bt.field_c = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "achievementsoffline");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "achievementsoffline");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "warning");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "warning");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "DEFAULT_PLAYER_NAME");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "DEFAULT_PLAYER_NAME");
                 if (var2 != null) {
                   OpenGlShaderObject.field_a = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin1");
                 if (null != var2) {
-                  gg.field_i = UiWidget.a(0, var2);
+                  FixedPointNoiseVolumeGenerator.field_i = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin2,1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin2,1");
                 if (var2 != null) {
                   AccountRegistrationPanel.field_G[1] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin2,2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin2,2");
                 if (var2 != null) {
                   AccountRegistrationPanel.field_G[2] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin2,3");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin2,3");
                 if (null != var2) {
                   AccountRegistrationPanel.field_G[3] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin2,4");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin2,4");
                 if (var2 != null) {
                   AccountRegistrationPanel.field_G[4] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin2,5");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin2,5");
                 if (null != var2) {
                   AccountRegistrationPanel.field_G[5] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin2,6");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin2,6");
                 if (var2 != null) {
                   AccountRegistrationPanel.field_G[6] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin2,7");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin2,7");
                 if (var2 != null) {
                   AccountRegistrationPanel.field_G[7] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin3,1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin3,1");
                 if (null != var2) {
                   PacketBuffer.field_i[1] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin3,2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin3,2");
                 if (null != var2) {
                   PacketBuffer.field_i[2] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin3,3");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin3,3");
                 if (null != var2) {
                   PacketBuffer.field_i[3] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin3,4");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin3,4");
                 if (var2 != null) {
                   PacketBuffer.field_i[4] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin3,5");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin3,5");
                 if (var2 != null) {
                   PacketBuffer.field_i[5] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin3,6");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin3,6");
                 if (var2 != null) {
                   PacketBuffer.field_i[6] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin3,7");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin3,7");
                 if (var2 != null) {
                   PacketBuffer.field_i[7] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "discard");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "discard");
                 if (var2 != null) {
-                  q.field_l = UiWidget.a(0, var2);
+                  LegacyOpenGlCubeTexture.field_l = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin4,1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin4,1");
                 if (null != var2) {
                   qh.field_a[1] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin4,2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin4,2");
                 if (var2 != null) {
                   qh.field_a[2] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin4,3");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin4,3");
                 if (var2 != null) {
                   qh.field_a[3] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin4,4");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin4,4");
                 if (null != var2) {
                   qh.field_a[4] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin4,5");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin4,5");
                 if (null != var2) {
                   qh.field_a[5] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin4,6");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin4,6");
                 if (null != var2) {
                   qh.field_a[6] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin4,7");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin4,7");
                 if (var2 != null) {
                   qh.field_a[7] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin_notloggedin");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin_notloggedin");
                 if (null != var2) {
                   UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin_alternate,1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin_alternate,1");
                 if (null != var2) {
                   DropTargetWidgetContainer.field_v[1] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin_alternate,2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin_alternate,2");
                 if (var2 != null) {
                   DropTargetWidgetContainer.field_v[2] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin_alternate,3");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin_alternate,3");
                 if (null != var2) {
                   DropTargetWidgetContainer.field_v[3] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin_alternate,4");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin_alternate,4");
                 if (var2 != null) {
                   DropTargetWidgetContainer.field_v[4] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin_alternate,5");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin_alternate,5");
                 if (null != var2) {
                   DropTargetWidgetContainer.field_v[5] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin_alternate,6");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin_alternate,6");
                 if (null != var2) {
                   DropTargetWidgetContainer.field_v[6] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "mustlogin_alternate,7");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin_alternate,7");
                 if (var2 != null) {
                   DropTargetWidgetContainer.field_v[7] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "subscription_cost_monthly,0");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "subscription_cost_monthly,0");
                 if (var2 != null) {
                   BufferedSocket.field_l[0] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "subscription_cost_monthly,1");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "subscription_cost_monthly,1");
                 if (null != var2) {
                   BufferedSocket.field_l[1] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "subscription_cost_monthly,2");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "subscription_cost_monthly,2");
                 if (null != var2) {
                   BufferedSocket.field_l[2] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "subscription_cost_monthly,3");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "subscription_cost_monthly,3");
                 if (var2 != null) {
                   BufferedSocket.field_l[3] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "subscription_cost_monthly,4");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "subscription_cost_monthly,4");
                 if (var2 != null) {
                   BufferedSocket.field_l[4] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "subscription_cost_monthly,5");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "subscription_cost_monthly,5");
                 if (var2 != null) {
                   BufferedSocket.field_l[5] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "subscription_cost_monthly,6");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "subscription_cost_monthly,6");
                 if (var2 != null) {
                   BufferedSocket.field_l[6] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "subscription_cost_monthly,7");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "subscription_cost_monthly,7");
                 if (null != var2) {
                   BufferedSocket.field_l[7] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "subscription_cost_monthly,8");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "subscription_cost_monthly,8");
                 if (var2 != null) {
                   BufferedSocket.field_l[8] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "subscription_cost_monthly,9");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "subscription_cost_monthly,9");
                 if (null != var2) {
                   BufferedSocket.field_l[9] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "subscription_cost_monthly,10");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "subscription_cost_monthly,10");
                 if (var2 != null) {
                   BufferedSocket.field_l[10] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "subscription_cost_monthly,11");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "subscription_cost_monthly,11");
                 if (var2 != null) {
                   BufferedSocket.field_l[11] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "subscription_cost_monthly,12");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "subscription_cost_monthly,12");
                 if (null != var2) {
                   BufferedSocket.field_l[12] = UiWidget.a(0, var2);
                 }
-                var2 = lr.a(4688, "sentence_separator");
+                var2 = OpaqueRidgedNoiseVolume.a(4688, "sentence_separator");
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }

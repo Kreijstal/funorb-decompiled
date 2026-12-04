@@ -45,7 +45,7 @@ final class si {
 
     final static void c(boolean param0) {
         kh.field_a = param0 ? true : false;
-        za.registerMenuLayout(34, new int[]{0, 19, 3, 22, 2, 14, 11}, 220, 210, 0, 430, (byte) -67);
+        GraphicsMemoryHeap.registerMenuLayout(34, new int[]{0, 19, 3, 22, 2, 14, 11}, 220, 210, 0, 430, (byte) -67);
         GlyphMask.menuScreens[0] = new MenuScreen(0);
     }
 

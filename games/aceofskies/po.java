@@ -15,7 +15,7 @@ final class po extends ka {
 
     final static void a(fp param0, byte param1, int param2) {
         try {
-          CipherPacketBuffer var3 = q.outgoingPacket;
+          CipherPacketBuffer var3 = LegacyOpenGlCubeTexture.outgoingPacket;
           var3.writeCipheredOpcode(127, param2);
           if (param1 < 19) {
             activeMenuId = -122;
@@ -187,7 +187,7 @@ final class po extends ka {
             this.field_c = new am(OpenGlRenderbuffer.a((byte) 117, this.field_g, this.field_d));
           }
           if (param3 ||
-            ta.a(this.field_g, this.field_d, (byte) 91)) {
+            HardwareReflectionCubeMapEffect.hasMaterialFlag2048(this.field_g, this.field_d, (byte) 91)) {
             this.field_b = new am(ReflectionCheckQueueAndPalette.a(22847, this.field_d, this.field_g));
           }
           if (param3 ||

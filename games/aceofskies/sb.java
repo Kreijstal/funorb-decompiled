@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class sb {
-    private d field_d;
+    private TextureProvider field_d;
     private WeightedObjectCache field_b;
     static IntrusiveDeque field_c;
     private HardwareRenderer field_a;
@@ -14,10 +14,10 @@ final class sb {
         if (var3 != null) {
           return (HardwareTexture2D) (var3);
         }
-        if (!this.field_d.a(param1, -3804)) {
+        if (!this.field_d.isTextureReady(param1, -3804)) {
           return null;
         }
-        uh var5 = this.field_d.a(false, param1);
+        uh var5 = this.field_d.getTextureMetadata(false, param1);
         if (!var5.field_o) {
           stackIn_8_0 = this.field_a.field_kc;
         } else {
@@ -26,7 +26,7 @@ final class sb {
         int var6 = stackIn_8_0;
         if (!var5.field_i) {
           if (var5.field_q == 2) {
-            int[] var7_array = this.field_d.a(param1, -10805, var6, false, 0.699999988079071f, var6);
+            int[] var7_array = this.field_d.loadPixels(param1, -10805, var6, false, 0.699999988079071f, var6);
             HardwareRenderer stackIn_14_0 = this.field_a;
             int[] stackIn_14_1 = var7_array;
             int stackIn_14_2 = var6;
@@ -42,7 +42,7 @@ final class sb {
             return var13;
           }
           if (!sj.a((int) var5.field_c, (byte) -109)) {
-            int[] var7_arrayLifetime4 = this.field_d.a(param1, -10805, var6, false, 0.699999988079071f, var6);
+            int[] var7_arrayLifetime4 = this.field_d.loadPixels(param1, -10805, var6, false, 0.699999988079071f, var6);
             HardwareRenderer stackIn_20_0 = this.field_a;
             int[] stackIn_20_1 = var7_arrayLifetime4;
             int stackIn_20_2 = var6;
@@ -57,7 +57,7 @@ final class sb {
             }
             return var14;
           }
-          int[] var7_arrayLifetime5 = this.field_d.a(var6, param1, (byte) -18, true, var6, 0.699999988079071f);
+          int[] var7_arrayLifetime5 = this.field_d.loadPixels(var6, param1, (byte) -18, true, var6, 0.699999988079071f);
           HardwareRenderer stackIn_26_0 = this.field_a;
           int[] stackIn_26_1 = var7_arrayLifetime5;
           int stackIn_26_2 = var6;
@@ -73,8 +73,8 @@ final class sb {
           sb.a((byte[][]) null, 68, 35, (int[]) null, (int[]) null, (byte[][]) null, 64, (byte[]) null);
           return var4;
         }
-        if (this.field_a.d()) {
-          float[] var12 = this.field_d.a(var6, false, param1, 0.699999988079071f, var6, true);
+        if (this.field_a.supportsFloatingPointTextures()) {
+          float[] var12 = this.field_d.loadFloatPixels(var6, false, param1, 0.699999988079071f, var6, true);
           float[] var11 = var12;
           float[] var10 = var11;
           float[] var7 = var10;
@@ -91,7 +91,7 @@ final class sb {
           return var22;
         }
         if (var5.field_q == 2) {
-          int[] var7_arrayLifetime1 = this.field_d.a(param1, -10805, var6, false, 0.699999988079071f, var6);
+          int[] var7_arrayLifetime1 = this.field_d.loadPixels(param1, -10805, var6, false, 0.699999988079071f, var6);
           HardwareRenderer stackIn_37_0 = this.field_a;
           int[] stackIn_37_1 = var7_arrayLifetime1;
           int stackIn_37_2 = var6;
@@ -109,7 +109,7 @@ final class sb {
           return var19;
         }
         if (sj.a((int) var5.field_c, (byte) -109)) {
-          int[] var7_arrayLifetime2 = this.field_d.a(var6, param1, (byte) -18, true, var6, 0.699999988079071f);
+          int[] var7_arrayLifetime2 = this.field_d.loadPixels(var6, param1, (byte) -18, true, var6, 0.699999988079071f);
           HardwareRenderer stackIn_51_0 = this.field_a;
           int[] stackIn_51_1 = var7_arrayLifetime2;
           int stackIn_51_2 = var6;
@@ -126,7 +126,7 @@ final class sb {
           sb.a((byte[][]) null, 68, 35, (int[]) null, (int[]) null, (byte[][]) null, 64, (byte[]) null);
           return var21;
         }
-        int[] var7_arrayLifetime3 = this.field_d.a(param1, -10805, var6, false, 0.699999988079071f, var6);
+        int[] var7_arrayLifetime3 = this.field_d.loadPixels(param1, -10805, var6, false, 0.699999988079071f, var6);
         HardwareRenderer stackIn_44_0 = this.field_a;
         int[] stackIn_44_1 = var7_arrayLifetime3;
         int stackIn_44_2 = var6;
@@ -274,7 +274,7 @@ final class sb {
         sb.a(-47, (Vector2) null, (Vector2) null);
     }
 
-    sb(HardwareRenderer param0, d param1) {
+    sb(HardwareRenderer param0, TextureProvider param1) {
         this.field_b = new WeightedObjectCache(256);
         try {
           this.field_d = param1;

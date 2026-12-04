@@ -20,9 +20,9 @@ abstract class PeerReference extends java.lang.ref.WeakReference {
         return var2;
     }
 
-    PeerReference(jaclib.peer.Peer param0, jaclib.peer.qt param1) {
+    PeerReference(jaclib.peer.Peer param0, jaclib.peer.PeerReferenceTracker param1) {
         super(param0, param1.a);
-        param1.b(this, -19676);
+        param1.trackPeerReference(this, -19676);
     }
 
     final void setPeer(long param0) {

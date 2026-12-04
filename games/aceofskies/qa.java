@@ -30,7 +30,7 @@ final class qa {
         try {
           int var1_int = pt.field_a;
           int var2 = 0;
-          if (2 == ol.field_c) {
+          if (2 == SeededGradientNoiseSampler.field_c) {
             long var3_long = kh.correctedCurrentTimeMillis(-71) - PacketBuffer.field_e;
             var2 = (int)((10999L - var3_long) / 1000L);
             if (var2 < 0) {
@@ -47,7 +47,7 @@ final class qa {
               var5 = hn.field_a;
             }
             String var6 = OpenGlReflectionCubeMapEffect.field_g[var3];
-            if (ol.field_c == 2 &&
+            if (SeededGradientNoiseSampler.field_c == 2 &&
               var2 == 1) {
               if (SecondaryKeyHashTable.field_a.length >= RadialSelectorWidget.field_z.length) {
                 stackIn_21_0 = SecondaryKeyHashTable.field_a.length;
@@ -93,17 +93,17 @@ final class qa {
               if (pr.field_b.selectedIndex != var4) {
                 stackIn_47_0 = ej.field_a;
               } else {
-                stackIn_47_0 = u.field_g;
+                stackIn_47_0 = HardwareAnimatedVolumeEffect.field_g;
               }
               mg var9 = stackIn_47_0;
               if (var9 != null) {
-                var9.a(-652, (ud.field_g << 1) + var7Lifetime1, lp.field_h + (OpenGlTextureCombineMode.field_c << 1), var1_int, -ud.field_g + var8Lifetime1);
+                var9.a(-652, (ud.field_g << 1) + var7Lifetime1, FramePresentationException.field_h + (OpenGlTextureCombineMode.field_c << 1), var1_int, -ud.field_g + var8Lifetime1);
               }
               var1_int = var1_int + OpenGlTextureCombineMode.field_c;
             }
             if (var4 >= 0) {
               FlightSession.field_e.drawText(var6, var8Lifetime1, ke.field_b + var1_int, var5, -1);
-              var1_int = var1_int + (TextLayout.field_a + OpenGlTextureCombineMode.field_c + lp.field_h);
+              var1_int = var1_int + (TextLayout.field_a + OpenGlTextureCombineMode.field_c + FramePresentationException.field_h);
             } else {
               nh.field_c.drawText(var6, var8Lifetime1, FrameTimer.field_b + var1_int, var5, -1);
               var1_int = var1_int + LoginPanel.field_u;
@@ -125,26 +125,26 @@ final class qa {
         int var7Lifetime10;
         int var7Lifetime2Lifetime2;
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
-        if (0 > it.field_c) {
+        if (0 > SoftwareRendererThreadContext.field_c) {
           return;
         }
         int var3 = -135 + param2;
         int var4 = -35 + param0;
         int var5 = 256;
-        if (it.field_c < 75) {
-          var5 = (it.field_c << 8) / 75;
+        if (SoftwareRendererThreadContext.field_c < 75) {
+          var5 = (SoftwareRendererThreadContext.field_c << 8) / 75;
         }
-        if (it.field_c > 200) {
-          var5 = (250 - it.field_c << 8) / 50;
+        if (SoftwareRendererThreadContext.field_c > 200) {
+          var5 = (250 - SoftwareRendererThreadContext.field_c << 8) / 50;
         }
-        ProxySocketConnector.a(AccountRegistrationPanel.field_v, -14492);
-        re.a();
+        ProxySocketConnector.bindSpriteAsRasterTarget(AccountRegistrationPanel.field_v, -14492);
+        TriangleRasterViewport.syncViewportFromRasterClip();
         SoftwareRasterizer.clearFramebuffer();
         OpenGlFramebuffer.e((byte) -124);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.stride, SoftwareRasterizer.framebufferHeight, 0, -var5 + 256);
           sl.c(2765);
-          if (it.field_c < 150) {
+          if (SoftwareRendererThreadContext.field_c < 150) {
             AccountRegistrationPanel.field_v.drawHalfSize(var3, var4);
           } else {
             HighscoreNameEntry.field_d.drawWithOpacity(var3 + 15, var4 + 10, var5);
@@ -152,10 +152,10 @@ final class qa {
           if (param1 != -4) {
             qa.b(109);
           }
-          int var6 = it.field_c - 125;
+          int var6 = SoftwareRendererThreadContext.field_c - 125;
           if (0 < var6) {
             if (var6 >= 50) {
-              var6 = -140 + it.field_c;
+              var6 = -140 + SoftwareRendererThreadContext.field_c;
               if (var6 > 0) {
                 int var7 = 256;
                 if (var6 < 20) {
@@ -175,7 +175,7 @@ final class qa {
               ProgressMessageDialog.field_W.drawAdditive(var3, var4, var7Lifetime10);
             }
           }
-          int var6Lifetime5 = -140 + it.field_c;
+          int var6Lifetime5 = -140 + SoftwareRendererThreadContext.field_c;
           if (var6Lifetime5 > 0) {
             int var7Lifetime9 = 256;
             if (var6Lifetime5 < 20) {
@@ -186,12 +186,12 @@ final class qa {
           return;
         }
         sl.c(2765);
-        if (it.field_c >= 150) {
+        if (SoftwareRendererThreadContext.field_c >= 150) {
           HighscoreNameEntry.field_d.drawWithOpacity(var3 + 15, var4 + 10, var5);
           if (param1 != -4) {
             qa.b(109);
           }
-          int var6Lifetime1 = it.field_c - 125;
+          int var6Lifetime1 = SoftwareRendererThreadContext.field_c - 125;
           if (0 < var6Lifetime1 &&
             var6Lifetime1 < 50) {
             if (20 > var6Lifetime1) {
@@ -204,7 +204,7 @@ final class qa {
               ProgressMessageDialog.field_W.drawAdditive(var3, var4, var7Lifetime1);
             }
           }
-          int var6Lifetime1Lifetime1 = -140 + it.field_c;
+          int var6Lifetime1Lifetime1 = -140 + SoftwareRendererThreadContext.field_c;
           if (var6Lifetime1Lifetime1 > 0) {
             int var7Lifetime1Lifetime1 = 256;
             if (var6Lifetime1Lifetime1 < 20) {
@@ -216,10 +216,10 @@ final class qa {
         }
         AccountRegistrationPanel.field_v.drawHalfSize(var3, var4);
         if (param1 == -4) {
-          int var6Lifetime2 = it.field_c - 125;
+          int var6Lifetime2 = SoftwareRendererThreadContext.field_c - 125;
           if (0 < var6Lifetime2) {
             if (var6Lifetime2 >= 50) {
-              var6Lifetime2 = -140 + it.field_c;
+              var6Lifetime2 = -140 + SoftwareRendererThreadContext.field_c;
               if (var6Lifetime2 > 0) {
                 int var7Lifetime2 = 256;
                 if (var6Lifetime2 < 20) {
@@ -239,7 +239,7 @@ final class qa {
               ProgressMessageDialog.field_W.drawAdditive(var3, var4, var7Lifetime2Lifetime2);
             }
           }
-          int var6Lifetime2Lifetime1 = -140 + it.field_c;
+          int var6Lifetime2Lifetime1 = -140 + SoftwareRendererThreadContext.field_c;
           if (var6Lifetime2Lifetime1 > 0) {
             int var7Lifetime2Lifetime1 = 256;
             if (var6Lifetime2Lifetime1 < 20) {
@@ -250,9 +250,9 @@ final class qa {
           return;
         }
         qa.b(109);
-        int var6Lifetime3 = it.field_c - 125;
+        int var6Lifetime3 = SoftwareRendererThreadContext.field_c - 125;
         if (0 >= var6Lifetime3) {
-          var6Lifetime3 = -140 + it.field_c;
+          var6Lifetime3 = -140 + SoftwareRendererThreadContext.field_c;
           if (var6Lifetime3 > 0) {
             int var7Lifetime3 = 256;
             if (var6Lifetime3 < 20) {
@@ -263,7 +263,7 @@ final class qa {
           return;
         }
         if (var6Lifetime3 >= 50) {
-          var6Lifetime3 = -140 + it.field_c;
+          var6Lifetime3 = -140 + SoftwareRendererThreadContext.field_c;
           if (var6Lifetime3 > 0) {
             int var7Lifetime4 = 256;
             if (var6Lifetime3 < 20) {
@@ -276,7 +276,7 @@ final class qa {
         if (20 > var6Lifetime3) {
           int var7Lifetime5 = var6Lifetime3 * 256 / 20;
           ProgressMessageDialog.field_W.drawAdditive(var3, var4, var7Lifetime5);
-          var6Lifetime3 = -140 + it.field_c;
+          var6Lifetime3 = -140 + SoftwareRendererThreadContext.field_c;
           if (var6Lifetime3 > 0) {
             int var7Lifetime5Lifetime1 = 256;
             if (var6Lifetime3 < 20) {
@@ -288,7 +288,7 @@ final class qa {
         }
         if (var6Lifetime3 < 30) {
           ProgressMessageDialog.field_W.drawAdditive(var3, var4, 256);
-          var6Lifetime3 = -140 + it.field_c;
+          var6Lifetime3 = -140 + SoftwareRendererThreadContext.field_c;
           if (var6Lifetime3 > 0) {
             int var7Lifetime6 = 256;
             if (var6Lifetime3 < 20) {
@@ -300,7 +300,7 @@ final class qa {
         }
         int var7Lifetime7 = (12800 - var6Lifetime3 * 256) / 20;
         ProgressMessageDialog.field_W.drawAdditive(var3, var4, var7Lifetime7);
-        int var6Lifetime4 = -140 + it.field_c;
+        int var6Lifetime4 = -140 + SoftwareRendererThreadContext.field_c;
         if (var6Lifetime4 > 0) {
           int var7Lifetime8 = 256;
           if (var6Lifetime4 < 20) {

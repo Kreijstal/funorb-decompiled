@@ -58,8 +58,8 @@ final class OpenGlIndexBuffer extends OpenGlBuffer implements HardwareIndexBuffe
         return super.finishBufferWrite(this.field_a.field_Qc, (byte) -115);
     }
 
-    public final void a(int param0) {
-        super.a(param0);
+    public final void releaseBuffer(int param0) {
+        super.releaseBuffer(param0);
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -151,7 +151,7 @@ final class OpenGlIndexBuffer extends OpenGlBuffer implements HardwareIndexBuffe
         if (param0 != -37) {
           return -16;
         }
-        return oj.field_g;
+        return HardwareNormalCubeMapEffect.field_g;
     }
 
     static {

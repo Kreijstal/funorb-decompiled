@@ -5,13 +5,13 @@ final class Direct3DTransparentWaterEffect extends RenderEffect {
     private HardwareDirect3DRenderer field_g;
     private static float[] field_h;
     private jagdx.IDirect3DVertexShader field_f;
-    private em field_i;
+    private HardwareWaterTextureResources field_i;
 
-    final void b(byte param0) {
+    final void updateEffectModelView(byte param0) {
         if (null != this.field_f) {
           jagdx.IDirect3DDevice var2 = this.field_g.field_Rc;
-          ec var3 = this.field_g.v((byte) 56);
-          var2.a(0, var3.c(field_h, param0 ^ 74));
+          AffineTransform3D var3 = this.field_g.getModelViewTransform((byte) 56);
+          var2.a(0, var3.writeRowMajorMatrix(field_h, param0 ^ 74));
         }
         if (param0 == -25) {
           return;
@@ -19,19 +19,19 @@ final class Direct3DTransparentWaterEffect extends RenderEffect {
         this.field_f = (jagdx.IDirect3DVertexShader) null;
     }
 
-    final void b(int param0) {
+    final void updateEffectRenderMode(int param0) {
         if (null != this.field_f) {
           jagdx.IDirect3DDevice var2 = this.field_g.field_Rc;
-          ec var3 = this.field_g.v((byte) -80);
-          var2.a(0, var3.c(field_h, -72));
+          AffineTransform3D var3 = this.field_g.getModelViewTransform((byte) -80);
+          var2.a(0, var3.writeRowMajorMatrix(field_h, -72));
         }
         if (param0 <= -117) {
           return;
         }
-        this.a(true);
+        this.disableEffect(true);
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void updateEffectParameters(int param0, int param1, int param2) {
         jagdx.IDirect3DDevice var4 = this.field_g.field_Rc;
         if (this.field_i.field_e) {
           float var5_float = (float)(this.field_b.field_r % 4000) / 4000.0f;
@@ -45,15 +45,15 @@ final class Direct3DTransparentWaterEffect extends RenderEffect {
         if (param0 == 1786747298) {
           return;
         }
-        this.a(71);
+        this.updateEffectFogParameters(71);
     }
 
-    final void d(int param0) {
+    final void updateEffectTextureTransform(int param0) {
         if (param0 == 18580) {
           if (this.field_f != null) {
             jagdx.IDirect3DDevice var2 = this.field_g.field_Rc;
-            ec var3 = this.field_b.J(param0 - 18494);
-            var3.a(false, field_h);
+            AffineTransform3D var3 = this.field_b.getActiveTextureTransform(param0 - 18494);
+            var3.writeFirstTwoRows(false, field_h);
             field_h[7] = field_h[7] * 0.25f;
             field_h[3] = field_h[3] * 0.25f;
             field_h[1] = field_h[1] * 0.25f;
@@ -68,30 +68,30 @@ final class Direct3DTransparentWaterEffect extends RenderEffect {
         }
     }
 
-    final void a(boolean param0, byte param1) {
+    final void enableEffect(boolean param0, byte param1) {
         this.field_b.a((byte) 127, 0, CipherPacketBuffer.field_p);
         this.field_b.a((byte) 122, 1, GameKeyHandler.field_a);
         this.field_b.a(false, 2, true, SoftwareDepthBuffer.field_b, true);
         this.field_b.d(false, -113);
         this.field_g.a(this.field_f, 5243);
-        this.b((byte) -25);
-        this.d(18580);
-        this.c(404277666);
-        this.a(10);
+        this.updateEffectModelView((byte) -25);
+        this.updateEffectTextureTransform(18580);
+        this.updateEffectProjection(404277666);
+        this.updateEffectFogParameters(10);
         if (param1 <= 2) {
           this.field_g = (HardwareDirect3DRenderer) null;
         }
     }
 
-    final void a(boolean param0, boolean param1) {
+    final void refreshEffectState(boolean param0, boolean param1) {
         this.field_b.a(du.field_l, !param0 ? true : false, OpenGlEnvironmentWaterEffect.field_j);
         if (param0) {
-          this.a(true, (byte) -77);
+          this.enableEffect(true, (byte) -77);
           return;
         }
     }
 
-    final void a(int param0) {
+    final void updateEffectFogParameters(int param0) {
         if (param0 == 10) {
           if (null == this.field_f) {
           } else {
@@ -110,12 +110,12 @@ final class Direct3DTransparentWaterEffect extends RenderEffect {
         }
     }
 
-    Direct3DTransparentWaterEffect(HardwareDirect3DRenderer param0, ResourceArchive param1, em param2) {
+    Direct3DTransparentWaterEffect(HardwareDirect3DRenderer param0, ResourceArchive param1, HardwareWaterTextureResources param2) {
         super(param0);
         this.field_g = param0;
         this.field_i = param2;
         if (param1 != null &&
-          this.field_i.b(false) &&
+          this.field_i.hasWaterNoiseTextures(false) &&
           (65535 & this.field_g.field_Bc.VertexShaderVersion) >= 257) {
           this.field_f = this.field_g.field_Rc.b(param1.getFileByName("dx", (byte) -71, "transparent_water"));
         } else {
@@ -123,7 +123,7 @@ final class Direct3DTransparentWaterEffect extends RenderEffect {
         }
     }
 
-    final void a(boolean param0) {
+    final void disableEffect(boolean param0) {
         this.field_g.a((jagdx.IDirect3DVertexShader) null, 5243);
         this.field_b.a((byte) 119, 0, CipherPacketBuffer.field_p);
         this.field_b.a((byte) 123, 1, SoftwareDepthBuffer.field_b);
@@ -131,7 +131,7 @@ final class Direct3DTransparentWaterEffect extends RenderEffect {
         this.field_b.d(param0, -121);
     }
 
-    final void c(int param0) {
+    final void updateEffectProjection(int param0) {
         if (this.field_f != null) {
           jagdx.IDirect3DDevice var2 = this.field_g.field_Rc;
           var2.a(4, this.field_b.a(12, field_h));
@@ -139,16 +139,16 @@ final class Direct3DTransparentWaterEffect extends RenderEffect {
         if (param0 == 404277666) {
           return;
         }
-        this.a(false);
+        this.disableEffect(false);
     }
 
-    final void a(int param0, int param1, HardwareTexture param2) {
+    final void bindEffectTexture(int param0, int param1, HardwareTexture param2) {
         if (param1 < 66) {
-          this.field_i = (em) null;
+          this.field_i = (HardwareWaterTextureResources) null;
         }
     }
 
-    final boolean e(int param0) {
+    final boolean isEffectSupported(int param0) {
         if (param0 != 3) {
           return false;
         }

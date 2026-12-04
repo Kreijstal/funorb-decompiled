@@ -8,7 +8,7 @@ abstract class Direct3DTexture {
     BufferElementType field_d;
     boolean field_b;
 
-    abstract jagdx.IDirect3DBaseTexture b(int param0);
+    abstract jagdx.IDirect3DBaseTexture getDirect3DTextureHandle(int param0);
 
     void a(ke param0, int param1) {
         if (param1 != -31662) {

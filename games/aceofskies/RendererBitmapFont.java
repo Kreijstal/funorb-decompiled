@@ -107,9 +107,9 @@ abstract class RendererBitmapFont {
             } else if (tag.equals("shad")) {
               SecondaryKeyHashTable.rendererCurrentShadowColor = MouseWheelInput.rendererCurrentTextColor & -16777216;
             } else if (tag.equals("/shad")) {
-              SecondaryKeyHashTable.rendererCurrentShadowColor = em.rendererDefaultShadowColor;
+              SecondaryKeyHashTable.rendererCurrentShadowColor = HardwareWaterTextureResources.rendererDefaultShadowColor;
             } else if (tag.equals("br")) {
-              this.resetTextStyle(em.rendererDefaultShadowColor, -1, FrameTimer.rendererDefaultTextColor);
+              this.resetTextStyle(HardwareWaterTextureResources.rendererDefaultShadowColor, -1, FrameTimer.rendererDefaultTextColor);
             }
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
@@ -316,7 +316,7 @@ abstract class RendererBitmapFont {
           int var12 = text.length();
           for (int var13 = 0; var13 < var12; var13++) {
             boolean decompiledFrameRemainder0 = true;
-            int var14 = (char)(255 & ae.encodeCp1252Character(text.charAt(var13), 56));
+            int var14 = (char)(255 & HardwareTextureFallbackEffect.encodeCp1252Character(text.charAt(var13), 56));
             if (var14 != 60) {
               if (var14 == 62 &&
                 -1 != var10_int) {
@@ -501,7 +501,7 @@ abstract class RendererBitmapFont {
         if (shadowColor == -1) {
           shadowColor = 0;
         }
-        em.rendererDefaultShadowColor = shadowColor;
+        HardwareWaterTextureResources.rendererDefaultShadowColor = shadowColor;
         SecondaryKeyHashTable.rendererCurrentShadowColor = shadowColor;
     }
 

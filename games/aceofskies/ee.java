@@ -90,7 +90,7 @@ abstract class ee extends or {
         }
     }
 
-    abstract q b(byte param0);
+    abstract LegacyOpenGlCubeTexture b(byte param0);
 
     final static byte[] a(boolean param0, File param1) {
         String stackIn_7_2 = null;

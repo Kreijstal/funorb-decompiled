@@ -36,7 +36,7 @@ final class WhirlpoolHasher {
             int var4Lifetime1 = 0;
             int var5 = 56;
             while (var4Lifetime1 < 8) {
-              this.field_a[var3Lifetime1] = ArchiveNetworkClient.bitwiseXor(this.field_a[var3Lifetime1], aj.field_t[var4Lifetime1][pg.bitwiseAnd((int)(this.field_f[pg.bitwiseAnd(var3Lifetime1 - var4Lifetime1, 7)] >>> var5), 255)]);
+              this.field_a[var3Lifetime1] = ArchiveNetworkClient.bitwiseXor(this.field_a[var3Lifetime1], OpenGlTurbulenceVolume.field_t[var4Lifetime1][pg.bitwiseAnd((int)(this.field_f[pg.bitwiseAnd(var3Lifetime1 - var4Lifetime1, 7)] >>> var5), 255)]);
               var5 -= 8;
               var4Lifetime1++;
             }
@@ -44,13 +44,13 @@ final class WhirlpoolHasher {
           for (int var3Lifetime1Lifetime1 = 0; var3Lifetime1Lifetime1 < 8; var3Lifetime1Lifetime1++) {
             this.field_f[var3Lifetime1Lifetime1] = this.field_a[var3Lifetime1Lifetime1];
           }
-          this.field_f[0] = ArchiveNetworkClient.bitwiseXor(this.field_f[0], aj.field_w[var2Lifetime2]);
+          this.field_f[0] = ArchiveNetworkClient.bitwiseXor(this.field_f[0], OpenGlTurbulenceVolume.field_w[var2Lifetime2]);
           for (int var3Lifetime1Lifetime2 = 0; 8 > var3Lifetime1Lifetime2; var3Lifetime1Lifetime2++) {
             this.field_a[var3Lifetime1Lifetime2] = this.field_f[var3Lifetime1Lifetime2];
             int var4Lifetime1Lifetime1 = 0;
             int var5Lifetime1 = 56;
             while (var4Lifetime1Lifetime1 < 8) {
-              this.field_a[var3Lifetime1Lifetime2] = ArchiveNetworkClient.bitwiseXor(this.field_a[var3Lifetime1Lifetime2], aj.field_t[var4Lifetime1Lifetime1][pg.bitwiseAnd(255, (int)(this.field_k[pg.bitwiseAnd(-var4Lifetime1Lifetime1 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1))]);
+              this.field_a[var3Lifetime1Lifetime2] = ArchiveNetworkClient.bitwiseXor(this.field_a[var3Lifetime1Lifetime2], OpenGlTurbulenceVolume.field_t[var4Lifetime1Lifetime1][pg.bitwiseAnd(255, (int)(this.field_k[pg.bitwiseAnd(-var4Lifetime1Lifetime1 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1))]);
               var5Lifetime1 -= 8;
               var4Lifetime1Lifetime1++;
             }
@@ -296,6 +296,6 @@ final class WhirlpoolHasher {
 
     static {
         field_b = new char[]{(char)91, (char)93, (char)35};
-        nb.a(10536, 50);
+        OpenGlEffectTextureData.a(10536, 50);
     }
 }

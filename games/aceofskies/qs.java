@@ -15,7 +15,7 @@ final class qs {
           if (OpenGlRectangleTexture.field_k == -1 &&
             RegistrationAgreementPane.field_v == -1) {
             OpenGlRectangleTexture.field_k = ic.field_b;
-            RegistrationAgreementPane.field_v = cf.field_g;
+            RegistrationAgreementPane.field_v = HardwareUnlitEffect.field_g;
           }
           boolean decompiledFrameRemainder0 = true;
           if (param1 == null) {

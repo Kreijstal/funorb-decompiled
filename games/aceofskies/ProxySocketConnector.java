@@ -72,7 +72,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static void a(Sprite param0, int param1) {
+    final static void bindSpriteAsRasterTarget(Sprite param0, int param1) {
         qk.a((byte) -92);
         if (param1 != -14492) {
           return;

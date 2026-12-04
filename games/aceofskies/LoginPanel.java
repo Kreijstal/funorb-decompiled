@@ -372,7 +372,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (null != this.field_z) {
             this.field_z.field_e = (WidgetRenderer) ((Object) var6);
           }
-          this.field_v.field_k = ae.field_g;
+          this.field_v.field_k = HardwareTextureFallbackEffect.field_g;
           if (null != this.field_w) {
             this.field_w.field_e = (WidgetRenderer) ((Object) var6);
           }
@@ -396,7 +396,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           LoginIdentifierKind var9 = IterableNodeHashTable.readRememberedLoginMethod(17123, EditableTextField.m(125));
           if (ViewportSizingController.field_k == var9) {
             var8 = CurrentAppletReference.field_b;
-          } else if (lp.field_f == var9) {
+          } else if (FramePresentationException.field_f == var9) {
             var8 = OpenGlShaderProgram.field_e;
           }
           LabeledWidgetContainer dupTemp$0 = new LabeledWidgetContainer(10, this.field_h, -20 + this.field_q, 25, this.field_v, false, 80, 3, var7, 16777215, var8);

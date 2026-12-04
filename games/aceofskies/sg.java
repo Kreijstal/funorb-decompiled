@@ -11,7 +11,7 @@ final class sg {
           if (param1 != -92) {
             sg.clearStaticReferences((byte) -18);
           }
-          CipherPacketBuffer var3 = q.outgoingPacket;
+          CipherPacketBuffer var3 = LegacyOpenGlCubeTexture.outgoingPacket;
           var3.writeCipheredOpcode(param1 ^ -33, param0);
           var3.writeByte(param1 - 1336879868, param2.field_l);
           var3.writeByte(-1336879960, param2.field_f);
@@ -23,9 +23,9 @@ final class sg {
     final static boolean a(int param0) {
         if (param0 <= 107) {
           sg.clearStaticReferences((byte) 52);
-          return om.field_c.loadMasterIndex(117);
+          return OpenGlClientVertexSource.field_c.loadMasterIndex(117);
         }
-        return om.field_c.loadMasterIndex(117);
+        return OpenGlClientVertexSource.field_c.loadMasterIndex(117);
     }
 
     public static void clearStaticReferences(byte param0) {

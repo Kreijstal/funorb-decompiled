@@ -13,10 +13,10 @@ final class OpenGlRendererShader {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           Sprite var1 = new Sprite(param0, 140);
-          ProxySocketConnector.a(var1, param0 - 15032);
-          re.a();
+          ProxySocketConnector.bindSpriteAsRasterTarget(var1, param0 - 15032);
+          TriangleRasterViewport.syncViewportFromRasterClip();
           SoftwareRasterizer.clearFramebuffer();
-          it.field_c = 0;
+          SoftwareRendererThreadContext.field_c = 0;
           OpenGlFramebuffer.e((byte) -128);
           Sprite var2 = var1.copy();
           for (int var3 = 0; var3 < 15; var3++) {

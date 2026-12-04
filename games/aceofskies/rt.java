@@ -107,15 +107,15 @@ abstract class rt implements FramebufferAttachment {
             var2 = (SoundPlayback) (di.activeSoundPlaybacks.next((byte) 103));
           }
           int var3 = -52 % ((-46 - param1) / 52);
-          if (null != ao.field_c) {
-            SoundPlayback var2Lifetime1 = (SoundPlayback) (ao.field_c.first(268435455));
+          if (null != RendererTransform.field_c) {
+            SoundPlayback var2Lifetime1 = (SoundPlayback) (RendererTransform.field_c.first(268435455));
             while (var2Lifetime1 != null) {
               if (var2Lifetime1.field_i.isLinked((byte) 82)) {
                 var2Lifetime1.field_g.setVolume(128 + var2Lifetime1.field_h * gn.field_a >> 8);
               } else {
                 var2Lifetime1.unlink(-125);
               }
-              var2Lifetime1 = (SoundPlayback) (ao.field_c.next((byte) 103));
+              var2Lifetime1 = (SoundPlayback) (RendererTransform.field_c.next((byte) 103));
             }
             return;
           }

@@ -230,7 +230,7 @@ class UiWidget extends IntrusiveNode {
         int stackIn_5_1 = 0;
         String stackIn_17_2 = null;
         try {
-          boolean var5_int = (this.containsPointer(cf.field_g, param2, -98, param3, ic.field_b));
+          boolean var5_int = (this.containsPointer(HardwareUnlitEffect.field_g, param2, -98, param3, ic.field_b));
           if (param0 <= 13) {
             this.processPointerInput(117, true, 91, true);
           }
@@ -402,7 +402,7 @@ class UiWidget extends IntrusiveNode {
               qs.a(-6939, this.getTooltipText((byte) -123));
               return param3;
             }
-            this.pointerReleased(param2, param0, cf.field_g, ic.field_b, this, (byte) 91);
+            this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, ic.field_b, this, (byte) 91);
             DraggableWidgetContainer var7 = mm.field_a;
             if (var7 != null) {
               if (var7.field_o instanceof WidgetDropListener) {
@@ -428,7 +428,7 @@ class UiWidget extends IntrusiveNode {
               qs.a(-6939, this.getTooltipText((byte) -123));
               return param3;
             }
-            this.pointerReleased(param2, param0, cf.field_g, ic.field_b, this, (byte) 91);
+            this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, ic.field_b, this, (byte) 91);
             DraggableWidgetContainer var8 = mm.field_a;
             if (var8 != null) {
               if (var8.field_o instanceof WidgetDropListener) {
@@ -450,7 +450,7 @@ class UiWidget extends IntrusiveNode {
             qs.a(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
-          this.pointerReleased(param2, param0, cf.field_g, ic.field_b, this, (byte) 91);
+          this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, ic.field_b, this, (byte) 91);
           DraggableWidgetContainer var9 = mm.field_a;
           DraggableWidgetContainer var6 = var9;
           if (var9 != null) {
@@ -465,7 +465,7 @@ class UiWidget extends IntrusiveNode {
         }
         if (var5) {
           Object stackIn_49_0 = this;
-          int stackIn_49_1 = cf.field_g;
+          int stackIn_49_1 = HardwareUnlitEffect.field_g;
           int stackIn_49_2 = ic.field_b;
           int stackIn_49_3 = nh.field_e;
           int stackIn_49_4 = param2;
@@ -493,7 +493,7 @@ class UiWidget extends IntrusiveNode {
             qs.a(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
-          this.pointerReleased(param2, param0, cf.field_g, ic.field_b, this, (byte) 91);
+          this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, ic.field_b, this, (byte) 91);
           DraggableWidgetContainer var10 = mm.field_a;
           DraggableWidgetContainer var6Lifetime1 = var10;
           if (var10 != null) {
@@ -520,7 +520,7 @@ class UiWidget extends IntrusiveNode {
             qs.a(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
-          this.pointerReleased(param2, param0, cf.field_g, ic.field_b, this, (byte) 91);
+          this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, ic.field_b, this, (byte) 91);
           DraggableWidgetContainer var12 = mm.field_a;
           if (var12 != null) {
             if (var12.field_o instanceof WidgetDropListener) {
@@ -542,7 +542,7 @@ class UiWidget extends IntrusiveNode {
           qs.a(-6939, this.getTooltipText((byte) -123));
           return param3;
         }
-        this.pointerReleased(param2, param0, cf.field_g, ic.field_b, this, (byte) 91);
+        this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, ic.field_b, this, (byte) 91);
         DraggableWidgetContainer var13 = mm.field_a;
         if (var13 != null) {
           if (var13.field_o instanceof WidgetDropListener) {

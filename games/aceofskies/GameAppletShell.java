@@ -206,7 +206,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             field_o = (pt) null;
           }
           fj.playerDisplayName = IntKeyLookup.incomingPacket.readNullTerminatedText(-17883);
-          cf.normalizedPlayerName = vu.normalizePlayerName(125, (CharSequence) ((Object) fj.playerDisplayName));
+          HardwareUnlitEffect.normalizedPlayerName = vu.normalizePlayerName(125, (CharSequence) ((Object) fj.playerDisplayName));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -528,7 +528,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var2.startsWith("1.6.0_")) {
                     var3 = 6;
                     while (var3 < var2.length()) {
-                      stackIn_68_0 = oj.isAsciiDigit(var2.charAt(var3), (byte) -2);
+                      stackIn_68_0 = HardwareNormalCubeMapEffect.isAsciiDigit(var2.charAt(var3), (byte) -2);
                       if (var5) {
                         decompiledFrameCompleted0 = false;
                         break;
@@ -600,7 +600,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 OpenGlCubeTexture.recordMaximumHeapMegabytes(34069);
                 this.b(-14829);
-                cl.field_fb = qd.a((java.awt.Component) ((Object) OpenGlFoamWaterReflectionEffect.field_f), true, ArchiveIndex.field_h, td.field_b);
+                cl.field_fb = TurbulenceNoiseVolume.createMouseWheelHandler((java.awt.Component) ((Object) OpenGlFoamWaterReflectionEffect.field_f), true, ArchiveIndex.field_h, td.field_b);
                 this.initializeClient(28060);
                 OpenGlShaderProgram.field_c = OpenGlAnimatedDepthTextureEffect.c(8194);
                 do {

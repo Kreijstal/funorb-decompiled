@@ -218,7 +218,7 @@ final class MusicPatchPcmStream extends PcmStream {
         if (param0 == 1) {
           StripedProgressWidget.field_t = false;
           uf.field_e = null;
-          if (nf.field_a) {
+          if (TextureCoordinateGenerationMode.field_a) {
             InstrumentPatch.field_m.showConnectionFailure(88);
             return;
           }
@@ -229,7 +229,7 @@ final class MusicPatchPcmStream extends PcmStream {
             } else {
               uf.field_e = sn.substituteIndexedPlaceholders(field_n, 121, new String[]{Integer.toString(var1)});
             }
-            uf.field_e = od.a(new CharSequence[]{(CharSequence) ((Object) uf.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) OpenGlReflectionCubeMapEffect.field_f)}, 3);
+            uf.field_e = OpenGlRidgedNoiseVolume.a(new CharSequence[]{(CharSequence) ((Object) uf.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) OpenGlReflectionCubeMapEffect.field_f)}, 3);
           }
           InstrumentPatch.field_m.closeDialog((byte) 127);
           SoftwareScanlineMask.showLoadingPanel(98);
@@ -238,7 +238,7 @@ final class MusicPatchPcmStream extends PcmStream {
         field_n = (String) null;
         StripedProgressWidget.field_t = false;
         uf.field_e = null;
-        if (nf.field_a) {
+        if (TextureCoordinateGenerationMode.field_a) {
           InstrumentPatch.field_m.showConnectionFailure(88);
         } else {
           var1 = ArchiveNetworkClient.field_c;
@@ -248,7 +248,7 @@ final class MusicPatchPcmStream extends PcmStream {
             } else {
               uf.field_e = sn.substituteIndexedPlaceholders(field_n, 121, new String[]{Integer.toString(var1)});
             }
-            uf.field_e = od.a(new CharSequence[]{(CharSequence) ((Object) uf.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) OpenGlReflectionCubeMapEffect.field_f)}, 3);
+            uf.field_e = OpenGlRidgedNoiseVolume.a(new CharSequence[]{(CharSequence) ((Object) uf.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) OpenGlReflectionCubeMapEffect.field_f)}, 3);
           }
           InstrumentPatch.field_m.closeDialog((byte) 127);
           SoftwareScanlineMask.showLoadingPanel(98);

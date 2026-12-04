@@ -40,10 +40,10 @@ final class ScoreSubmission extends IntrusiveNode {
             OpenGlBuffer.counterPanelSprites = new RenderSprite[OpenGlTextureCache.counterPanelSpriteData.length];
             OpenGlRendererShaderProgram.scoreDigitSprites = new RenderSprite[ValidationStatusWidget.scoreDigitSpriteData.length];
             ConfirmedEmailAvailabilityValidator.gaugeSprites = new RenderSprite[ArchiveIndex.gaugeSpriteData.length][];
-            Pickup.powerchuteSprites = new RenderSprite[ol.powerchuteSpriteData.length];
+            Pickup.powerchuteSprites = new RenderSprite[SeededGradientNoiseSampler.powerchuteSpriteData.length];
             po.powerIconSprites = new RenderSprite[nu.powerIconSpriteData.length];
             TextLineMetrics.scorchSprites = new RenderSprite[gn.scorchSpriteData.length];
-            ec.radarSprites = new RenderSprite[FlightBody.radarSpriteData.length];
+            AffineTransform3D.radarSprites = new RenderSprite[FlightBody.radarSpriteData.length];
             SoftCacheReference.brassButtonSprites = new RenderSprite[vl.brassButtonSpriteData.length];
             CipherPacketBuffer.brassSliderSprites = new RenderSprite[qk.brassSliderSpriteData.length];
             ko.brassFrameSprites = new RenderSprite[LoginIdentifierKind.brassFrameSpriteData.length];
@@ -73,8 +73,8 @@ final class ScoreSubmission extends IntrusiveNode {
           for (int var2Lifetime5 = 0; ud.explosionSpriteData.length > var2Lifetime5; var2Lifetime5++) {
             SectorCacheStore.explosionSprites[var2Lifetime5] = var6.createSprite(ud.explosionSpriteData[var2Lifetime5], false);
           }
-          for (int var2Lifetime6 = 0; ol.powerchuteSpriteData.length > var2Lifetime6; var2Lifetime6++) {
-            Pickup.powerchuteSprites[var2Lifetime6] = var6.createSprite(ol.powerchuteSpriteData[var2Lifetime6], false);
+          for (int var2Lifetime6 = 0; SeededGradientNoiseSampler.powerchuteSpriteData.length > var2Lifetime6; var2Lifetime6++) {
+            Pickup.powerchuteSprites[var2Lifetime6] = var6.createSprite(SeededGradientNoiseSampler.powerchuteSpriteData[var2Lifetime6], false);
           }
           for (int var2Lifetime7 = 0; nu.powerIconSpriteData.length > var2Lifetime7; var2Lifetime7++) {
             po.powerIconSprites[var2Lifetime7] = var6.createSprite(nu.powerIconSpriteData[var2Lifetime7], false);
@@ -83,7 +83,7 @@ final class ScoreSubmission extends IntrusiveNode {
             TextLineMetrics.scorchSprites[var2Lifetime8] = var6.createSprite(gn.scorchSpriteData[var2Lifetime8], false);
           }
           for (int var2Lifetime9 = 0; FlightBody.radarSpriteData.length > var2Lifetime9; var2Lifetime9++) {
-            ec.radarSprites[var2Lifetime9] = var6.createSprite(FlightBody.radarSpriteData[var2Lifetime9], false);
+            AffineTransform3D.radarSprites[var2Lifetime9] = var6.createSprite(FlightBody.radarSpriteData[var2Lifetime9], false);
           }
           int var2Lifetime10 = 0;
           if (obfuscationGuard <= 38) {
@@ -128,7 +128,7 @@ final class ScoreSubmission extends IntrusiveNode {
           }
           AccountNameAvailabilityValidator.titleImage = var6.createSprite(BoundedRandomAccessFile.titleImageData, false);
           OpenGlTextureMask.bulletSprite = var6.createSprite(RendererManager.bulletSpriteData, false);
-          se.bigGameFont = var6.createFont(kn.bigFontMetrics, q.bigFontSpriteData, true);
+          se.bigGameFont = var6.createFont(kn.bigFontMetrics, LegacyOpenGlCubeTexture.bigFontSpriteData, true);
           kn.titleFont = var6.createFont(ImageProducerRasterBuffer.titleFontMetrics, nc.titleFontSpriteData, true);
           PacketBuffer.gameFont = var6.createFont(AlphaWidgetContainer.gameFontMetrics, CipherPacketBuffer.fontSpriteData, true);
           for (int var2Lifetime20 = 0; BufferElementType.achievementSpriteData.length > var2Lifetime20; var2Lifetime20++) {
@@ -138,7 +138,7 @@ final class ScoreSubmission extends IntrusiveNode {
             RenderSprite[] stackIn_78_0 = RegistrationAgreementPane.medalSprites;
             stackIn_78_0[var2Lifetime21] = var6.createSprite(ByteStorage.medalSpriteData[var2Lifetime21], false);
           }
-          lg.coinSprite = var6.createSprite(vl.coinSpriteData, false);
+          RidgedNoiseVolume.coinSprite = var6.createSprite(vl.coinSpriteData, false);
           ut.lockedSprite = var6.createSprite(SecondaryKeyHashTable.lockedSpriteData, false);
           InstrumentEnvelope.unachievedSprite = var6.createSprite(HighscoreQuery.unachievedSpriteData, false);
           return;

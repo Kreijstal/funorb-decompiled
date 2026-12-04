@@ -13,14 +13,14 @@ final class GzipInflater {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           int var1_int = -36 % ((-50 - param0) / 48);
-          CipherPacketBuffer var2 = q.outgoingPacket;
+          CipherPacketBuffer var2 = LegacyOpenGlCubeTexture.outgoingPacket;
           while (sa.a(true)) {
             var2.writeCipheredOpcode(65, 8);
             int fieldTemp$0 = var2.position + 1;
             var2.position = var2.position + 1;
             int var3 = fieldTemp$0;
             ReflectionAndCountryListState.writeReflectionCheckResults(var2, 24732);
-            q.outgoingPacket.patchByteLength(var2.position - var3, (byte) 118);
+            LegacyOpenGlCubeTexture.outgoingPacket.patchByteLength(var2.position - var3, (byte) 118);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

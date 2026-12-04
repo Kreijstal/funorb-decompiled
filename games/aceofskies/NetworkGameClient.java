@@ -29,7 +29,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             throw new IllegalStateException();
           }
           if (var4 == 1) {
-            int var5_int = ReflectionCheckRequest.a(OpenGlPbuffer.snapshotLoginIdentifier((byte) -46), (byte) 127, ju.e(123));
+            int var5_int = ReflectionCheckRequest.a(OpenGlPbuffer.snapshotLoginIdentifier((byte) -46), (byte) 127, LegacyOpenGlTexture1D.e(123));
             if (-1 != var5_int) {
               OpenGlPbuffer.completeAccountCreation(param0 + 115, HardwareRenderSprite.field_m, var5_int, OpenGlWaterReflectionEffect.field_j);
               HardwareRenderSprite.field_m = null;
@@ -96,7 +96,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             SoftwareFramebuffer.openSupportWebsite(61, EditableTextField.m(param0 + 119));
           }
           if (var4 == 10) {
-            q.outgoingPacket.writeCipheredOpcode(100, 17);
+            LegacyOpenGlCubeTexture.outgoingPacket.writeCipheredOpcode(100, 17);
           }
           if (var4 == 11) {
             DialogMessagePane.reloadAppletPage((byte) 124, EditableTextField.m(107));
@@ -158,7 +158,7 @@ abstract class NetworkGameClient extends GameAppletShell {
     }
 
     private final void readSessionCookieUpdate(byte param0) {
-        String var2 = pl.b(111);
+        String var2 = PackedVertexAttributeLayout.b(111);
         rr.writeAppletSessionCookie(var2, (byte) -108, EditableTextField.m(108));
         int var3 = 64 % ((56 - param0) / 61);
     }
@@ -276,7 +276,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             OpenGlShaderProgram.resendQueuedRequests((byte) -117, 2);
           }
           if (PasswordValidator.field_e[2]) {
-            pl.resendPendingHighscores(3, 0);
+            PackedVertexAttributeLayout.resendPendingHighscores(3, 0);
           }
           if (PasswordValidator.field_e[3]) {
             so.a(4, (byte) -39);
@@ -384,7 +384,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         cd.a(OpenGlFoamWaterReflectionEffect.field_f, 42);
         SocketArchiveNetworkClient.field_r = param0;
         ks.field_a = param7;
-        ju.field_m = param5;
+        LegacyOpenGlTexture1D.field_m = param5;
         SoftCacheReference.field_q = param3;
         uk.field_e = param4;
         this.initializePacketLengths(-1);
@@ -402,13 +402,13 @@ abstract class NetworkGameClient extends GameAppletShell {
 
     final void serviceFramework(boolean param0, byte param1) {
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
-        if (aj.field_s != null) {
+        if (OpenGlTurbulenceVolume.field_s != null) {
           if (jf.field_a == null) {
             java.awt.Container var6 = MenuScreen.b((byte) 127);
             java.awt.Dimension var4 = var6.getSize();
-            aj.field_s.setRequestedSize(0, var4.width, var4.height);
+            OpenGlTurbulenceVolume.field_s.setRequestedSize(0, var4.width, var4.height);
           }
-          aj.field_s.updateViewport(59);
+          OpenGlTurbulenceVolume.field_s.updateViewport(59);
         }
         Vector2.a(0);
         fb.a(92);
@@ -503,11 +503,11 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (SectorCacheStore.field_c == 1) {
           if (fb.field_e != 0) {
-            OpenGlAnimatedDepthTextureEffect.field_h = GrowableIntArray.a(-86, ju.field_m);
+            OpenGlAnimatedDepthTextureEffect.field_h = GrowableIntArray.a(-86, LegacyOpenGlTexture1D.field_m);
           }
           oi.field_a = OpenGlWaterReflectionEffect.a(false, 1, true, false, uk.field_e);
           uj.field_b = OpenGlWaterReflectionEffect.a(false, 1, true, false, ks.field_a);
-          cf.field_f = OpenGlWaterReflectionEffect.a(false, 1, true, false, SoftCacheReference.field_q);
+          HardwareUnlitEffect.field_f = OpenGlWaterReflectionEffect.a(false, 1, true, false, SoftCacheReference.field_q);
           CachedArchiveProvider.sharedFontMetricsArchive = uj.field_b;
           SectorCacheStore.field_c = 2;
           DraggableWidgetContainer.sharedSpriteArchive = oi.field_a;
@@ -528,13 +528,13 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (3 == SectorCacheStore.field_c &&
-          bu.areStartupUiAssetsReady(uj.field_b, cf.field_f, oi.field_a, false) &&
-          BufferedRandomAccessFile.a((byte) 15, cf.field_f)) {
+          bu.areStartupUiAssetsReady(uj.field_b, HardwareUnlitEffect.field_f, oi.field_a, false) &&
+          BufferedRandomAccessFile.a((byte) 15, HardwareUnlitEffect.field_f)) {
           ArchiveIndex.a(true);
-          om.c(5665);
+          OpenGlClientVertexSource.c(5665);
           nq.field_a = false;
           AccountRequestState.loadingMessage = AccountNameAvailabilityValidator.field_e;
-          OpenGlVertexBuffer.a(false, uj.field_b, oi.field_a, te.field_h, cf.field_f);
+          OpenGlVertexBuffer.a(false, uj.field_b, oi.field_a, te.field_h, HardwareUnlitEffect.field_f);
           if (OpenGlCubeTexture.field_i ||
             CachedArchiveProvider.field_k != null) {
             boolean stackIn_100_0 = !(OpenGlCubeTexture.field_i);
@@ -549,10 +549,10 @@ abstract class NetworkGameClient extends GameAppletShell {
             rt.field_h = RasterBuffer.c((byte) -101);
             TextLineMetrics.field_c = OpenGlFoamWaterReflectionEffect.b(15);
           }
-          du.a(TextLineMetrics.field_c, 37, rt.field_h, cf.field_f);
+          du.a(TextLineMetrics.field_c, 37, rt.field_h, HardwareUnlitEffect.field_f);
           oi.field_a = null;
           uj.field_b = null;
-          cf.field_f = null;
+          HardwareUnlitEffect.field_f = null;
           WhirlpoolHasher.a((java.applet.Applet) (this), 17337);
           te.resetFrameTiming(67);
           SectorCacheStore.field_c = 10;
@@ -661,7 +661,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           } else if (7 == var2) {
             this.readSessionCookieUpdate((byte) -94);
           } else if (var2 == 8) {
-            ae.a(ArchiveRequest.field_s, IntKeyLookup.incomingPacket, false, pt.field_b);
+            HardwareTextureFallbackEffect.a(ArchiveRequest.field_s, IntKeyLookup.incomingPacket, false, pt.field_b);
           } else if (var2 == 16) {
             GameAppletShell.a(true);
           } else {

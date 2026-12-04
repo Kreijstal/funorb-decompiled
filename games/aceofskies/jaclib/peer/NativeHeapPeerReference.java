@@ -4,7 +4,7 @@
 package jaclib.peer;
 
 class NativeHeapPeerReference extends jaclib.peer.PeerReference {
-    NativeHeapPeerReference(jaclib.peer.nd param0, jaclib.peer.qt param1) {
+    NativeHeapPeerReference(jaclib.peer.NativeHeapPeer param0, jaclib.peer.PeerReferenceTracker param1) {
         super(param0, param1);
     }
 

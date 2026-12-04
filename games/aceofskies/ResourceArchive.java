@@ -5,7 +5,7 @@ final class ResourceArchive {
     private ArchiveIndex index;
     private Object[][] unpackedFiles;
     private Object[] packedGroups;
-    static nf field_g;
+    static TextureCoordinateGenerationMode field_g;
     private ArchiveProvider provider;
     private int fileRetentionMode;
     private boolean discardPackedGroups;
@@ -233,7 +233,7 @@ final class ResourceArchive {
     public static void clearStaticReferences(byte param0) {
         field_c = null;
         if (param0 != -73) {
-          field_g = (nf) null;
+          field_g = (TextureCoordinateGenerationMode) null;
         }
         field_g = null;
     }
@@ -763,7 +763,7 @@ final class ResourceArchive {
     }
 
     static {
-        field_g = new nf();
+        field_g = new TextureCoordinateGenerationMode();
         field_c = "Loading sound effects";
     }
 }

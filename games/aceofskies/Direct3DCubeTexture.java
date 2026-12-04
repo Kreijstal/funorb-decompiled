@@ -16,7 +16,7 @@ final class Direct3DCubeTexture extends Direct3DTexture implements HardwareCubeT
         super.a(param0, param1);
     }
 
-    final jagdx.IDirect3DBaseTexture b(int param0) {
+    final jagdx.IDirect3DBaseTexture getDirect3DTextureHandle(int param0) {
         if (param0 < 87) {
           this.a((byte) -105);
         }
@@ -50,7 +50,7 @@ final class Direct3DCubeTexture extends Direct3DTexture implements HardwareCubeT
         jagdx.PixelBuffer var11 = var10;
         for (int var6 = 0; 6 > var6; var6++) {
           int var7 = this.field_f.LockRect(var6, 0, 0, 0, this.field_g, this.field_g, 0, var11);
-          if (jagdx.gf.a((byte) 86, var7)) {
+          if (jagdx.HResult.succeeded((byte) 86, var7)) {
             int var8 = var11.getRowPitch();
             if (4 * this.field_g != var8) {
               for (int var9 = 0; var9 < this.field_g; var9++) {

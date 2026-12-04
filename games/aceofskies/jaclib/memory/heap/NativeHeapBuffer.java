@@ -14,7 +14,7 @@ public final class NativeHeapBuffer implements jaclib.memory.Buffer, jaclib.memo
         this.c();
     }
 
-    public final synchronized void a(byte[] param0, int param1, int param2, int param3) {
+    public final synchronized void putBytes(byte[] param0, int param1, int param2, int param3) {
         if (((!this.b() ? 1 : 0) | (param0 == null ? 1 : 0) | (param1 < 0 ? 1 : 0) | (param3 + param1 > param0.length ? 1 : 0) | (0 > param2 ? 1 : 0) | (this.c < param3 + param2 ? 1 : 0)) != 0) {
           throw new RuntimeException();
         }

@@ -227,11 +227,11 @@ class InteractiveWidget extends UiWidget {
           super.updatePointer((byte) 115, param1, param2, param3);
           if (this.field_i != 0 &&
             vu.heldMouseButton != this.field_i) {
-            if (this.containsPointer(cf.field_g, param2, -41, param3, ic.field_b) &&
+            if (this.containsPointer(HardwareUnlitEffect.field_g, param2, -41, param3, ic.field_b) &&
               0 == vu.heldMouseButton) {
-              this.activateFromInput(0, -param3 + ic.field_b, this.field_i, -param2 + cf.field_g);
+              this.activateFromInput(0, -param3 + ic.field_b, this.field_i, -param2 + HardwareUnlitEffect.field_g);
             }
-            this.pointerReleased(param3, param2, cf.field_g, ic.field_b, param1, (byte) 91);
+            this.pointerReleased(param3, param2, HardwareUnlitEffect.field_g, ic.field_b, param1, (byte) 91);
           }
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "mi.S(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');

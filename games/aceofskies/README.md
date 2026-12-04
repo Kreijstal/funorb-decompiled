@@ -2,7 +2,9 @@
 
 This directory is the single published Java tree. The scripts and reviewed rules live in dekobloko-work/readable; the current reverse dictionary is ../../decompilation/aceofskies-naming.json.
 
-This pass names 309 reviewed classes in 545 source files. Unresolved roles keep their original names; renamed names have no opaque suffix.
+This pass names 360 reviewed classes in 545 source files. Unresolved roles keep their original names; renamed names have no opaque suffix.
+
+The native namespace check restores original JVM identifiers in a separate JAR, including the reviewed reflective class names. It verifies all 359 native declarations and checks JVM linkage without initializing the game. Run `node readable/aceofskies-native-namespace.mjs --output NEW_DIRECTORY` from the workflow repository to reproduce the JAR. Use the pinned ASM dependencies in `readable/native-namespace/dependencies.json`, with the same Maven cache setup documented in `readable/native-namespace/README.md`.
 
 Start at `AceOfSkies.advanceGame` → `FlightSession.advanceSession`. `startGame` creates the player and pools; its flag selects the literal arcade mode. `renderSession` draws through `GraphicsRenderer`. `Aircraft` retains its definition, target, pursuing aircraft, firing request and temporary weapon. `FlightBody` and `Vector2` expose the flight arithmetic. `Bullet`, `Pickup`, `SmokeParticle` and `ScreenParticle` are distinct pools.
 

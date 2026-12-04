@@ -144,7 +144,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         try {
           se.field_a = param3;
           ImageProducerRasterBuffer.field_i = param2;
-          OpenGlBuffer.a(ec.field_o, param1, (byte) -101);
+          OpenGlBuffer.a(AffineTransform3D.field_o, param1, (byte) -101);
           if (param0 != 1) {
             field_w = (int[]) null;
           }

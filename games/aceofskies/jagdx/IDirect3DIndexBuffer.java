@@ -14,7 +14,7 @@ public class IDirect3DIndexBuffer extends jaclib.peer.IUnknown {
 
     private final native boolean _Update(long param0, int param1, int param2);
 
-    IDirect3DIndexBuffer(jaclib.peer.qt param0) {
+    IDirect3DIndexBuffer(jaclib.peer.PeerReferenceTracker param0) {
         super(param0);
     }
 }

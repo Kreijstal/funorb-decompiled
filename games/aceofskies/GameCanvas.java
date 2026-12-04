@@ -22,7 +22,7 @@ final class GameCanvas extends java.awt.Canvas {
             String var3 = (String) null;
             GameCanvas.a(true, (String) null);
           }
-          OpenGlBuffer.a(ec.field_o, false, (byte) 82);
+          OpenGlBuffer.a(AffineTransform3D.field_o, false, (byte) 82);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "gj.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

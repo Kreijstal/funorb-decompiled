@@ -42,8 +42,8 @@ final class jr extends DualLinkNode {
           SingleChildWidgetContainer.field_t = var18.readUnsignedShort((byte) 0);
           ji.field_b = new int[SingleChildWidgetContainer.field_t];
           FullscreenNoticeType.field_a = new int[SingleChildWidgetContainer.field_t];
-          q.field_k = new boolean[SingleChildWidgetContainer.field_t];
-          lg.field_j = new int[SingleChildWidgetContainer.field_t];
+          LegacyOpenGlCubeTexture.field_k = new boolean[SingleChildWidgetContainer.field_t];
+          RidgedNoiseVolume.field_j = new int[SingleChildWidgetContainer.field_t];
           ql.field_p = new byte[SingleChildWidgetContainer.field_t][];
           fk.field_a = new byte[SingleChildWidgetContainer.field_t][];
           ee.field_e = new int[SingleChildWidgetContainer.field_t];
@@ -55,7 +55,7 @@ final class jr extends DualLinkNode {
             FullscreenNoticeType.field_a[var4] = var17.readUnsignedShort((byte) 0);
           }
           for (int var4Lifetime1 = 0; var4Lifetime1 < SingleChildWidgetContainer.field_t; var4Lifetime1++) {
-            lg.field_j[var4Lifetime1] = var18.readUnsignedShort((byte) 0);
+            RidgedNoiseVolume.field_j[var4Lifetime1] = var18.readUnsignedShort((byte) 0);
           }
           if (param1 != 7148) {
             byte[] var16 = (byte[]) null;
@@ -123,7 +123,7 @@ final class jr extends DualLinkNode {
                 }
               }
             }
-            q.field_k[var4Lifetime5] = (var10);
+            LegacyOpenGlCubeTexture.field_k[var4Lifetime5] = (var10);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

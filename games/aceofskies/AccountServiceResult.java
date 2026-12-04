@@ -11,7 +11,7 @@ final class AccountServiceResult {
     boolean field_d;
     int statusCode;
 
-    final static void a(float param0, float param1, int param2, float param3, float param4, int param5, byte[] param6, int param7, int param8, float param9, int param10, int param11, ai param12) {
+    final static void a(float param0, float param1, int param2, float param3, float param4, int param5, byte[] param6, int param7, int param8, float param9, int param10, int param11, NoisePlaneSampler param12) {
         String stackIn_7_2 = null;
         String stackIn_10_2 = null;
         try {
@@ -61,24 +61,24 @@ final class AccountServiceResult {
             if (param0 >= -12) {
               AccountServiceResult.a(36, 96);
             }
-            if (q.outgoingPacket.position == 0 &&
+            if (LegacyOpenGlCubeTexture.outgoingPacket.position == 0 &&
               10000L + TextLineMetrics.field_e < kh.correctedCurrentTimeMillis(-64)) {
-              q.outgoingPacket.writeCipheredOpcode(44, param1);
+              LegacyOpenGlCubeTexture.outgoingPacket.writeCipheredOpcode(44, param1);
             }
-            if (0 < q.outgoingPacket.position) {
+            if (0 < LegacyOpenGlCubeTexture.outgoingPacket.position) {
               try {
-                MidiNote.field_l.enqueueWrite(q.outgoingPacket.position, 0, 76, q.outgoingPacket.payload);
+                MidiNote.field_l.enqueueWrite(LegacyOpenGlCubeTexture.outgoingPacket.position, 0, 76, LegacyOpenGlCubeTexture.outgoingPacket.payload);
                 TextLineMetrics.field_e = kh.correctedCurrentTimeMillis(-84);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 Throwable decompiledCaughtException = decompiledCaughtParameter0;
                 IOException iOException = (IOException) (Object) decompiledCaughtException;
                 te.b(true);
               }
-              q.outgoingPacket.position = 0;
+              LegacyOpenGlCubeTexture.outgoingPacket.position = 0;
             }
             return;
           }
-          q.outgoingPacket.position = 0;
+          LegacyOpenGlCubeTexture.outgoingPacket.position = 0;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {

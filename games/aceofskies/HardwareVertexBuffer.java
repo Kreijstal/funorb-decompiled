@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 interface HardwareVertexBuffer extends HardwareBuffer {
-    public abstract void a(int param0);
+    public abstract void releaseBuffer(int param0);
 
     public abstract jaclib.memory.Buffer a(boolean param0, byte param1);
 

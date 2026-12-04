@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class b {
-    static nf field_b;
+    static TextureCoordinateGenerationMode field_b;
     static BitmapFont field_c;
     static int field_a;
 
@@ -11,7 +11,7 @@ final class b {
         try {
           int var2_int = param1.readUnsignedByte(119);
           if (!param0) {
-            field_b = (nf) null;
+            field_b = (TextureCoordinateGenerationMode) null;
           }
           boolean stackIn_5_0 = !(var2_int != 1);
           boolean var3 = stackIn_5_0;
@@ -64,7 +64,7 @@ final class b {
     }
 
     static {
-        field_b = new nf();
+        field_b = new TextureCoordinateGenerationMode();
         field_a = 2;
     }
 }

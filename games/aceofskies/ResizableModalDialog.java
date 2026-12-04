@@ -5,7 +5,7 @@ abstract class ResizableModalDialog extends ModalDialog {
     private int field_B;
     private int field_H;
     private int field_I;
-    static nf field_A;
+    static TextureCoordinateGenerationMode field_A;
     private int field_E;
     static String field_C;
     private int field_G;
@@ -83,8 +83,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           var7Lifetime1++;
         }
         eo.field_b.draw(-90 + (param1 + this.field_q), param2 + 10);
-        cf.a(ArchiveProvider.field_c, param1 + 5, (byte) -121, 35 + param2, this.field_q - 10);
-        cf.a(HighscoreQuery.field_k, param1, (byte) -114, this.field_n + param2 - 22, this.field_q);
+        HardwareUnlitEffect.drawTiledHorizontalStrip(ArchiveProvider.field_c, param1 + 5, (byte) -121, 35 + param2, this.field_q - 10);
+        HardwareUnlitEffect.drawTiledHorizontalStrip(HighscoreQuery.field_k, param1, (byte) -114, this.field_n + param2 - 22, this.field_q);
         int var4Lifetime2 = this.field_n - 79;
         int var6Lifetime2 = 127;
         int var5Lifetime2 = 169;
@@ -151,7 +151,7 @@ abstract class ResizableModalDialog extends ModalDialog {
 
     public static void clearStaticReferences(boolean param0) {
         if (!param0) {
-          field_A = (nf) null;
+          field_A = (TextureCoordinateGenerationMode) null;
         }
         field_F = null;
         field_A = null;
@@ -196,6 +196,6 @@ abstract class ResizableModalDialog extends ModalDialog {
 
     static {
         field_C = "menu_select";
-        field_A = new nf();
+        field_A = new TextureCoordinateGenerationMode();
     }
 }

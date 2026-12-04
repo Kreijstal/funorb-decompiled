@@ -3,8 +3,8 @@
  */
 package jagdx;
 
-public class VertexElementCollection extends jaclib.peer.nd {
-    public VertexElementCollection(jaclib.peer.qt param0) {
+public class VertexElementCollection extends jaclib.peer.NativeHeapPeer {
+    public VertexElementCollection(jaclib.peer.PeerReferenceTracker param0) {
         super(param0);
         this.init();
     }

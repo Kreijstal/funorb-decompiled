@@ -14,7 +14,7 @@ public class IDirect3DVertexBuffer extends jaclib.peer.IUnknown {
         return super.a();
     }
 
-    IDirect3DVertexBuffer(jaclib.peer.qt param0) {
+    IDirect3DVertexBuffer(jaclib.peer.PeerReferenceTracker param0) {
         super(param0);
     }
 }

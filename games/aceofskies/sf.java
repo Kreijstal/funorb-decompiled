@@ -52,7 +52,7 @@ abstract class sf extends IntrusiveNode {
 
     final static ej[] d(byte param0) {
         if (param0 >= 52) {
-          return new ej[]{ModalDialog.field_v, FlightBody.field_c, ReflectionCheckQueueAndPalette.field_a, pg.field_d, qe.field_e, HudMessage.field_g, ej.field_b, ValidationStatusWidget.field_C, op.field_b, qd.field_n, OpenGlScrollingTextureEffect.field_e, NetworkGameClient.field_H, IterableNodeHashTable.field_b, InstrumentPatch.field_j};
+          return new ej[]{ModalDialog.field_v, FlightBody.field_c, ReflectionCheckQueueAndPalette.field_a, pg.field_d, qe.field_e, HudMessage.field_g, ej.field_b, ValidationStatusWidget.field_C, op.field_b, TurbulenceNoiseVolume.field_n, OpenGlScrollingTextureEffect.field_e, NetworkGameClient.field_H, IterableNodeHashTable.field_b, InstrumentPatch.field_j};
         }
         return (ej[]) null;
     }

@@ -114,7 +114,7 @@ final class OpenGlWaterReflectionEffect extends OpenGlMaterialEffect {
     }
 
     final void enableEffect(boolean param0, boolean param1) {
-        q var3 = this.field_a.c(!param0 ? true : false);
+        LegacyOpenGlCubeTexture var3 = this.field_a.c(!param0 ? true : false);
         if (this.field_f &&
           var3 != null) {
           this.field_a.a(false, 1);

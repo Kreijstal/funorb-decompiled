@@ -11,7 +11,7 @@ final class SoftwareDepthBuffer implements DepthBuffer {
     static RenderSprite[] keySprites;
 
     final static void writeAchievementSubmission(int param0, int param1, AchievementSubmission param2) {
-        CipherPacketBuffer var5 = q.outgoingPacket;
+        CipherPacketBuffer var5 = LegacyOpenGlCubeTexture.outgoingPacket;
         var5.writeCipheredOpcode(43, param0);
         var5.position = var5.position + 1;
         int var4 = var5.position;
@@ -94,7 +94,7 @@ final class SoftwareDepthBuffer implements DepthBuffer {
     final static void writeScoreSubmission(int firstScoreIndex, int opcode, ScoreSubmission submission) {
         int obfuscationControl = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          CipherPacketBuffer packet = q.outgoingPacket;
+          CipherPacketBuffer packet = LegacyOpenGlCubeTexture.outgoingPacket;
           CipherPacketBuffer packetAlias = packet;
           packetAlias.writeCipheredOpcode(52, opcode);
           packetAlias.position = packetAlias.position + 1;

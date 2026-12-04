@@ -166,8 +166,8 @@ final class ql extends ud {
         if (0 >= qr.field_a) {
           var2 = (!RadialSelectorWidget.b(true)) ? 1 : 0;
         } else {
-          if (aj.field_s != null) {
-            jf.field_a = aj.field_s.enterFullscreen((byte) -111);
+          if (OpenGlTurbulenceVolume.field_s != null) {
+            jf.field_a = OpenGlTurbulenceVolume.field_s.enterFullscreen((byte) -111);
             te.a(2, 64);
           } else {
             jf.field_a = uj.a(pt.field_b, 0, 640, 0, 0, 480);
@@ -179,8 +179,8 @@ final class ql extends ud {
             var2 = 3;
           }
         }
-        if (null == aj.field_s &&
-          ta.field_h) {
+        if (null == OpenGlTurbulenceVolume.field_s &&
+          HardwareReflectionCubeMapEffect.field_h) {
           MenuScreen.a((byte) -119, var2, param1);
         }
     }

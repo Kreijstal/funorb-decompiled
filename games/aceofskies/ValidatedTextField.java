@@ -112,7 +112,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (this.field_k != null) {
-          WeightedObjectCache.a(true, this.field_q + (-this.field_M + ic.field_b), cf.field_g);
+          WeightedObjectCache.a(true, this.field_q + (-this.field_M + ic.field_b), HardwareUnlitEffect.field_g);
           return this.field_k;
         }
         return null;

@@ -11,7 +11,7 @@ final class SoftwareFramebuffer implements Framebuffer {
     static String[] field_a;
 
     final static int pollJs5Connection(int param0) {
-        om.field_c.pollArchiveSources((byte) 95);
+        OpenGlClientVertexSource.field_c.pollArchiveSources((byte) 95);
         if (ul.field_r.pollNetwork(param0 + param0)) {
           return 0;
         }
@@ -111,14 +111,14 @@ final class SoftwareFramebuffer implements Framebuffer {
 
     final static void writeAchievementStateRequest(int param0, int param1) {
         if (param1 == 0) {
-          CipherPacketBuffer var2 = q.outgoingPacket;
+          CipherPacketBuffer var2 = LegacyOpenGlCubeTexture.outgoingPacket;
           var2.writeCipheredOpcode(109, param0);
           var2.writeByte(param1 - 1336879960, 1);
           var2.writeByte(-1336879960, 2);
           return;
         }
         field_e = true;
-        CipherPacketBuffer var2Lifetime1 = q.outgoingPacket;
+        CipherPacketBuffer var2Lifetime1 = LegacyOpenGlCubeTexture.outgoingPacket;
         var2Lifetime1.writeCipheredOpcode(109, param0);
         var2Lifetime1.writeByte(param1 - 1336879960, 1);
         var2Lifetime1.writeByte(-1336879960, 2);
@@ -135,7 +135,7 @@ final class SoftwareFramebuffer implements Framebuffer {
         String stackIn_9_2 = null;
         String stackIn_12_2 = null;
         try {
-          param0 = lm.replaceCharacter('_', -128, param0, "");
+          param0 = HardwareQuadBuffers.replaceCharacter('_', -128, param0, "");
           String var3 = IntrusiveNodeHashTable.a(param0, 0);
           int var4 = -32 % ((param2 + 6) / 63);
           boolean stackIn_5_0 = (param1.indexOf(param0) != -1) || (-1 != param1.indexOf(var3));

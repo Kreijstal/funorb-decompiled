@@ -7,7 +7,7 @@ class EditableTextField extends InteractiveWidget {
     private int field_A;
     private long field_E;
     private boolean field_G;
-    static ia field_x;
+    static PrimitiveTopology field_x;
     private int field_B;
     private boolean field_y;
     private int field_D;
@@ -66,7 +66,7 @@ class EditableTextField extends InteractiveWidget {
               if (param1 == 96) {
                 if (this.field_B > 0) {
                   int stackIn_58_1 = 120;
-                  if (lp.heldKeys[82]) {
+                  if (FramePresentationException.heldKeys[82]) {
                     stackIn_59_2 = this.findPreviousWordBoundary((byte) 76);
                   } else {
                     stackIn_59_2 = -1 + this.field_B;
@@ -87,24 +87,24 @@ class EditableTextField extends InteractiveWidget {
                   this.submitText(-1);
                   return true;
                 }
-                if (lp.heldKeys[82] &&
+                if (FramePresentationException.heldKeys[82] &&
                   param1 == 65) {
                   this.cutSelection(true);
                   return true;
                 }
-                if (lp.heldKeys[82] &&
+                if (FramePresentationException.heldKeys[82] &&
                   param1 == 66) {
                   this.copySelection(-116);
                   return true;
                 }
-                if (lp.heldKeys[82] &&
+                if (FramePresentationException.heldKeys[82] &&
                   67 == param1) {
                   this.pasteClipboardText(-1);
                   return true;
                 }
               } else if (this.field_B < this.field_f.length()) {
                 int stackIn_52_1 = 53;
-                if (!lp.heldKeys[82]) {
+                if (!FramePresentationException.heldKeys[82]) {
                   stackIn_53_2 = 1 + this.field_B;
                 } else {
                   stackIn_53_2 = this.findNextWordBoundary(0);
@@ -395,13 +395,13 @@ class EditableTextField extends InteractiveWidget {
     private final void moveCaret(byte param0, int param1) {
         this.field_B = param1;
         if (param0 > 30) {
-          if (!lp.heldKeys[81]) {
+          if (!FramePresentationException.heldKeys[81]) {
             this.field_D = this.field_B;
           }
           return;
         }
         this.field_F = 35L;
-        if (!lp.heldKeys[81]) {
+        if (!FramePresentationException.heldKeys[81]) {
           this.field_D = this.field_B;
         }
     }
@@ -416,7 +416,7 @@ class EditableTextField extends InteractiveWidget {
           if (this.field_i == 1) {
             if (this.field_e instanceof TextWidgetRenderer) {
               TextWidgetRenderer var7 = (TextWidgetRenderer) ((Object) this.field_e);
-              int var6 = var7.findTextOffsetAtScreenPosition((UiWidget) (this), param3, param2, cf.field_g, 3, ic.field_b);
+              int var6 = var7.findTextOffsetAtScreenPosition((UiWidget) (this), param3, param2, HardwareUnlitEffect.field_g, 3, ic.field_b);
               if (-1 != var6) {
                 if (this.field_G && var6 < this.field_A &&
                   var6 > this.field_D) {
@@ -558,7 +558,7 @@ class EditableTextField extends InteractiveWidget {
           if (!(this.field_e instanceof TextWidgetRenderer)) {
             return false;
           }
-          int var8_int = ((TextWidgetRenderer) ((Object) this.field_e)).findTextOffsetAtScreenPosition((UiWidget) (this), param1, param4, cf.field_g, param0 - 31, ic.field_b);
+          int var8_int = ((TextWidgetRenderer) ((Object) this.field_e)).findTextOffsetAtScreenPosition((UiWidget) (this), param1, param4, HardwareUnlitEffect.field_g, param0 - 31, ic.field_b);
           int stackIn_6_1 = 82;
           stackIn_7_2 = (var8_int == -1) ? (0) : (var8_int);
           this.moveCaret((byte) stackIn_6_1, stackIn_7_2);
@@ -591,7 +591,7 @@ class EditableTextField extends InteractiveWidget {
     }
 
     static {
-        field_x = new ia();
+        field_x = new PrimitiveTopology();
         field_w = new int[4];
     }
 }

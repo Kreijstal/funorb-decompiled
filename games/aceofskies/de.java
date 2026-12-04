@@ -86,7 +86,7 @@ final class de implements WidgetRenderer {
             int stackIn_13_0 = 3;
             return stackIn_13_0;
           }
-          if (AccountCreationResultPanel.field_fb == nb.field_c) {
+          if (AccountCreationResultPanel.field_fb == OpenGlEffectTextureData.field_c) {
             int stackIn_17_0 = 1;
             return stackIn_17_0;
           }

@@ -85,7 +85,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
         BitmapFont var5 = qo.field_b;
         if (null != this.field_v) {
-          var5.drawParagraph(r.field_o, param3 + this.field_p, this.field_h + param2, this.field_q, 20, 16777215, -1, 0, 0, var5.maxDescent + var5.maxAscent);
+          var5.drawParagraph(NativeResourceNodeBase.field_o, param3 + this.field_p, this.field_h + param2, this.field_q, 20, 16777215, -1, 0, 0, var5.maxDescent + var5.maxAscent);
         }
         if (param0 >= 64) {
           return;
@@ -103,7 +103,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             int var3_int = param0.length;
             this.field_v = new String[var3_int];
             for (int var4_int = 0; var3_int > var4_int; var4_int++) {
-              this.field_v[var4_int] = ju.a(0, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
+              this.field_v[var4_int] = LegacyOpenGlTexture1D.a(0, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
             }
             wg var4 = new wg(qo.field_b, 0, 1);
             this.field_t = new InteractiveWidget[var3_int + 1];

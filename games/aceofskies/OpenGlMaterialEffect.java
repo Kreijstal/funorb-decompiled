@@ -56,14 +56,14 @@ abstract class OpenGlMaterialEffect {
         if (param2 < -52) {
           ke.field_b = param3;
           FrameTimer.field_b = param4;
-          lp.field_h = param0;
+          FramePresentationException.field_h = param0;
           return;
         }
         GraphicsRenderer var6 = (GraphicsRenderer) null;
         OpenGlMaterialEffect.a(-76, (GraphicsRenderer) null);
         ke.field_b = param3;
         FrameTimer.field_b = param4;
-        lp.field_h = param0;
+        FramePresentationException.field_h = param0;
     }
 
     abstract void enableEffect(boolean param0, boolean param1);
@@ -92,10 +92,10 @@ abstract class OpenGlMaterialEffect {
           OpenGlNormalMapGenerator.field_d = param5;
           uk.field_g = param6;
           AlphaWidgetContainer.field_x = param1;
-          ah.field_s = param0;
+          HardwareTurbulenceVolume.field_s = param0;
           ul.field_r = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           ConfirmedEmailAvailabilityValidator.field_m = new DiskCacheWorker(param5);
-          om.field_c = new ArchiveSourceManager(ul.field_r, ConfirmedEmailAvailabilityValidator.field_m);
+          OpenGlClientVertexSource.field_c = new ArchiveSourceManager(ul.field_r, ConfirmedEmailAvailabilityValidator.field_m);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "hh.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }

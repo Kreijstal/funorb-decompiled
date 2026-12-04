@@ -20,14 +20,14 @@ final class vu {
           int var2_int = 0;
           int var3 = displayName.length();
           while (var3 > var2_int) {
-            if (za.a((byte) 117, displayName.charAt(var2_int))) {
+            if (GraphicsMemoryHeap.a((byte) 117, displayName.charAt(var2_int))) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var2_int < var3) {
-            if (za.a((byte) 117, displayName.charAt(var3 - 1))) {
+            if (GraphicsMemoryHeap.a((byte) 117, displayName.charAt(var3 - 1))) {
               var3--;
               continue;
             }
@@ -47,7 +47,7 @@ final class vu {
           StringBuilder var5 = new StringBuilder(var4);
           for (int var6 = var2_int; var3 > var6; var6++) {
             int var7 = displayName.charAt(var6);
-            if (jk.a((char) var7, -26024)) {
+            if (OpenGlDynamicVertexResources.isAllowedPlayerNameCharacter((char) var7, -26024)) {
               int var8 = rr.normalizeAccountNameCharacter((char) var7, (byte) -70);
               if (var8 != 0) {
                 StringBuilder discarded$0 = var5.append((char) var8);

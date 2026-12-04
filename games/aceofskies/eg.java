@@ -59,9 +59,9 @@ final class eg {
           int var9 = param1[4] * var22Lifetime1 + (var21Lifetime1 * param1[3] + var23Lifetime1 * param1[5]) >> -OpenGlRendererNativeHeap.field_f + 16;
           int var11 = param1[9] * var21Lifetime1 + var22Lifetime1 * param1[10] + var23Lifetime1 * param1[11] >> 16;
           int var10 = var23Lifetime1 * param1[8] + var21Lifetime1 * param1[6] + var22Lifetime1 * param1[7] >> -OpenGlRendererNativeHeap.field_f + 16;
-          int var21Lifetime2 = re.field_d;
+          int var21Lifetime2 = TriangleRasterViewport.field_d;
           int var23Lifetime2 = -97 % ((-16 - param2) / 59);
-          int var22Lifetime2 = re.field_e;
+          int var22Lifetime2 = TriangleRasterViewport.field_e;
           int var24Lifetime1 = 0;
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
@@ -85,7 +85,7 @@ final class eg {
                 if (stackIn_57_0 <= stackIn_57_1) {
                   StrongCacheReference.field_t[var24Lifetime1] = var28Lifetime1 / var30 + var21Lifetime2;
                   OpenGlIndexBuffer.field_t[var24Lifetime1] = var22Lifetime2 + var29Lifetime1 / var30;
-                  lp.field_d[var24Lifetime1] = var30;
+                  FramePresentationException.field_d[var24Lifetime1] = var30;
                   if (var7_int > var30) {
                     var7_int = var30;
                   }
@@ -93,7 +93,7 @@ final class eg {
                     var8 = var30;
                   }
                 } else {
-                  lp.field_d[var24Lifetime1] = -2147483648;
+                  FramePresentationException.field_d[var24Lifetime1] = -2147483648;
                 }
                 if (param4) {
                   wu.field_c[var24Lifetime1] = var28Lifetime1 >> OpenGlRendererNativeHeap.field_f;
@@ -125,14 +125,14 @@ final class eg {
                   var25Lifetime1Lifetime1 = param0.field_Q[var24Lifetime1];
                   var26Lifetime1Lifetime1 = param0.field_e[var24Lifetime1];
                   var27Lifetime1Lifetime1 = param0.field_j[var24Lifetime1];
-                  ec.field_m[var24Lifetime1] = (var18 * var27Lifetime1Lifetime1 + (var15 * var26Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var12) >> 16) + var9;
+                  AffineTransform3D.field_m[var24Lifetime1] = (var18 * var27Lifetime1Lifetime1 + (var15 * var26Lifetime1Lifetime1 + var25Lifetime1Lifetime1 * var12) >> 16) + var9;
                   DiskCacheWorker.field_g[var24Lifetime1] = (var27Lifetime1Lifetime1 * var19 + (var26Lifetime1Lifetime1 * var16 + var25Lifetime1Lifetime1 * var13) >> 16) + var10;
                   TextFieldValidator.field_d[var24Lifetime1] = (var25Lifetime1Lifetime1 * var14 + var17 * var26Lifetime1Lifetime1 + var20 * var27Lifetime1Lifetime1 >> 16) + var11;
                   var25Lifetime1Lifetime1 = param0.field_i[var24Lifetime1];
                   var26Lifetime1Lifetime1 = param0.field_M[var24Lifetime1];
                   var27Lifetime1Lifetime1 = param0.field_a[var24Lifetime1];
                   wc.field_a[var24Lifetime1] = (var18 * var27Lifetime1Lifetime1 + (var26Lifetime1Lifetime1 * var15 + var12 * var25Lifetime1Lifetime1) >> 16) + var9;
-                  lp.field_e[var24Lifetime1] = var10 + (var26Lifetime1Lifetime1 * var16 + var13 * var25Lifetime1Lifetime1 + var27Lifetime1Lifetime1 * var19 >> 16);
+                  FramePresentationException.field_e[var24Lifetime1] = var10 + (var26Lifetime1Lifetime1 * var16 + var13 * var25Lifetime1Lifetime1 + var27Lifetime1Lifetime1 * var19 >> 16);
                   MidiPcmStream.field_i[var24Lifetime1] = (var27Lifetime1Lifetime1 * var20 + var25Lifetime1Lifetime1 * var14 + var26Lifetime1Lifetime1 * var17 >> 16) + var11;
                   var24Lifetime1++;
                   if (var31) {

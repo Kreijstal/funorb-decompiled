@@ -13,7 +13,7 @@ abstract class ka {
             var1 = OpenGlMaterialEffectManager.field_b.getAccountIdentifier(false);
           }
           if (var1.length() == 0) {
-            var1 = ec.b((byte) -128);
+            var1 = AffineTransform3D.b((byte) -128);
           }
           if (var1.length() == 0) {
             var1 = OpenGlShaderObject.field_a;
@@ -26,7 +26,7 @@ abstract class ka {
           var1Lifetime1 = OpenGlMaterialEffectManager.field_b.getAccountIdentifier(false);
         }
         if (var1Lifetime1.length() == 0) {
-          var1Lifetime1 = ec.b((byte) -128);
+          var1Lifetime1 = AffineTransform3D.b((byte) -128);
         }
         if (var1Lifetime1.length() == 0) {
           var1Lifetime1 = OpenGlShaderObject.field_a;
@@ -51,7 +51,7 @@ abstract class ka {
           }
           var2_long = kh.correctedCurrentTimeMillis(-125);
           if (tj.field_m != 0 &&
-            0 > ec.field_g) {
+            0 > AffineTransform3D.field_g) {
             m var4_ref_m = (m) (ProgressMessageDialog.field_T.first(268435455));
             if (var4_ref_m != null &&
               var2_long > var4_ref_m.field_e) {
@@ -80,17 +80,17 @@ abstract class ka {
           }
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(')').toString());
         }
-        int stackIn_19_0 = ec.field_g;
+        int stackIn_19_0 = AffineTransform3D.field_g;
         try {
           while (true) {
             if (stackIn_19_0 < 0) {
               IntKeyLookup.incomingPacket.position = 0;
-              if (!wo.a(1, true)) {
+              if (!RasterStateSnapshot.a(1, true)) {
                 return false;
               }
-              ec.field_g = IntKeyLookup.incomingPacket.readCipheredOpcode((byte) -53);
+              AffineTransform3D.field_g = IntKeyLookup.incomingPacket.readCipheredOpcode((byte) -53);
               IntKeyLookup.incomingPacket.position = 0;
-              ArchiveRequest.field_s = param1[ec.field_g];
+              ArchiveRequest.field_s = param1[AffineTransform3D.field_g];
             }
             if (!DisplayMode.a(0)) {
               return false;
@@ -99,8 +99,8 @@ abstract class ka {
               ScoreSubmission.field_l = kg.field_b;
               kg.field_b = AlphaWidgetContainer.field_w;
               AlphaWidgetContainer.field_w = qs.field_b;
-              qs.field_b = ec.field_g;
-              ec.field_g = -1;
+              qs.field_b = AffineTransform3D.field_g;
+              AffineTransform3D.field_g = -1;
               return true;
             }
             int var4 = tj.field_m;
@@ -110,13 +110,13 @@ abstract class ka {
                 var4 = 0;
               }
             }
-            m var5 = new m((long)var4 + var2_long, ec.field_g, new byte[ArchiveRequest.field_s]);
+            m var5 = new m((long)var4 + var2_long, AffineTransform3D.field_g, new byte[ArchiveRequest.field_s]);
             for (int var6 = 0; ArchiveRequest.field_s > var6; var6++) {
               var5.field_h[var6] = IntKeyLookup.incomingPacket.payload[var6];
             }
             ProgressMessageDialog.field_T.addLast(88, var5);
-            ec.field_g = -1;
-            stackIn_19_0 = ec.field_g;
+            AffineTransform3D.field_g = -1;
+            stackIn_19_0 = AffineTransform3D.field_g;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
           decompiledCaughtException = decompiledCaughtParameter1;
@@ -142,7 +142,7 @@ abstract class ka {
             if (param0 != -31808) {
               return;
             }
-            q.outgoingPacket = new CipherPacketBuffer(param3);
+            LegacyOpenGlCubeTexture.outgoingPacket = new CipherPacketBuffer(param3);
             ca.field_h = param4;
             MidiNoteMask.field_g = param11;
             HighscoreNameEntry.field_a = param5;
@@ -199,24 +199,24 @@ abstract class ka {
     }
 
     final static sa b(byte param0) {
-        if (ao.field_b == null) {
-          ao.field_b = new sa();
-          ao.field_b.a(qo.field_b, 3);
-          ao.field_b.field_o = 0;
-          ao.field_b.field_i = 14;
-          ao.field_b.field_d = 7697781;
-          ao.field_b.field_l = 4;
-          ao.field_b.field_j = 2763306;
-          ao.field_b.field_e = 5;
-          ao.field_b.field_f = 6;
-          ao.field_b.field_b = oi.field_c;
+        if (RendererTransform.field_b == null) {
+          RendererTransform.field_b = new sa();
+          RendererTransform.field_b.a(qo.field_b, 3);
+          RendererTransform.field_b.field_o = 0;
+          RendererTransform.field_b.field_i = 14;
+          RendererTransform.field_b.field_d = 7697781;
+          RendererTransform.field_b.field_l = 4;
+          RendererTransform.field_b.field_j = 2763306;
+          RendererTransform.field_b.field_e = 5;
+          RendererTransform.field_b.field_f = 6;
+          RendererTransform.field_b.field_b = oi.field_c;
           if (param0 > 98) {
-            return ao.field_b;
+            return RendererTransform.field_b;
           }
           return (sa) null;
         }
         if (param0 > 98) {
-          return ao.field_b;
+          return RendererTransform.field_b;
         }
         return (sa) null;
     }

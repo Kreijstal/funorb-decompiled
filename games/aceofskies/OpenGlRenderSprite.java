@@ -11,7 +11,7 @@ final class OpenGlRenderSprite extends RenderSprite {
     private boolean field_e;
     private int field_c;
     private int field_d;
-    static ia field_h;
+    static PrimitiveTopology field_h;
     static int[] field_l;
     static int rendererSpaceExpansionQ8;
 
@@ -299,19 +299,19 @@ final class OpenGlRenderSprite extends RenderSprite {
         int var19 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param1 >= 0 &&
-            re.field_f > param6) {
+            TriangleRasterViewport.field_f > param6) {
             if (param4 < 0 &&
               param0 < 0 &&
               param2 < 0) {
               return;
             }
-            if (re.field_b <= param4 &&
-              re.field_b <= param0 &&
-              param2 >= re.field_b) {
+            if (TriangleRasterViewport.field_b <= param4 &&
+              TriangleRasterViewport.field_b <= param0 &&
+              param2 >= TriangleRasterViewport.field_b) {
               return;
             }
             if (param3 != 14250) {
-              field_h = (ia) null;
+              field_h = (PrimitiveTopology) null;
             }
             int var14 = -param6 + param1;
             if (param7 == param6) {
@@ -372,14 +372,14 @@ final class OpenGlRenderSprite extends RenderSprite {
                 }
               }
               if (decompiledFrameRemainder0) {
-                int var16Lifetime2 = re.field_i[param6];
+                int var16Lifetime2 = TriangleRasterViewport.field_i[param6];
                 while (param6 < param7) {
                   int var17 = var9_int >> 16;
-                  if (re.field_b > var17) {
+                  if (TriangleRasterViewport.field_b > var17) {
                     int var18 = -(var9_int >> 16) + (var10 >> 16);
                     if (var18 != 0) {
-                      if (var18 + var17 >= re.field_b) {
-                        var18 = -1 + (re.field_b - var17);
+                      if (var18 + var17 >= TriangleRasterViewport.field_b) {
+                        var18 = -1 + (TriangleRasterViewport.field_b - var17);
                       }
                       if (var17 >= 0) {
                         ut.a(var18, (byte) -96, param5, param8, var17 + var16Lifetime2);
@@ -387,12 +387,12 @@ final class OpenGlRenderSprite extends RenderSprite {
                         ut.a(var18 + var17, (byte) -96, param5, param8, var16Lifetime2);
                       }
                     } else if (var17 >= 0 &&
-                      re.field_b > var17) {
+                      TriangleRasterViewport.field_b > var17) {
                       ut.a(var18, (byte) -96, param5, param8, var17 + var16Lifetime2);
                     }
                   }
                   param6++;
-                  if (re.field_f <= param6) {
+                  if (TriangleRasterViewport.field_f <= param6) {
                     return;
                   }
                   var9_int = var9_int + var11;
@@ -421,14 +421,14 @@ final class OpenGlRenderSprite extends RenderSprite {
               var9_int = var9_int + var11 * param6;
               param6 = 0;
             }
-            int var15Lifetime1 = re.field_i[param6];
+            int var15Lifetime1 = TriangleRasterViewport.field_i[param6];
             while (param1 > param6) {
               int var16Lifetime1 = var9_int >> 16;
-              if (var16Lifetime1 < re.field_b) {
+              if (var16Lifetime1 < TriangleRasterViewport.field_b) {
                 int var17Lifetime1 = -(var9_int >> 16) + (var10 >> 16);
                 if (var17Lifetime1 != 0) {
-                  if (var16Lifetime1 + var17Lifetime1 >= re.field_b) {
-                    var17Lifetime1 = -1 + (-var16Lifetime1 + re.field_b);
+                  if (var16Lifetime1 + var17Lifetime1 >= TriangleRasterViewport.field_b) {
+                    var17Lifetime1 = -1 + (-var16Lifetime1 + TriangleRasterViewport.field_b);
                   }
                   if (var16Lifetime1 >= 0) {
                     ut.a(var17Lifetime1, (byte) -96, param5, param8, var16Lifetime1 + var15Lifetime1);
@@ -436,12 +436,12 @@ final class OpenGlRenderSprite extends RenderSprite {
                     ut.a(var17Lifetime1 + var16Lifetime1, (byte) -96, param5, param8, var15Lifetime1);
                   }
                 } else if (var16Lifetime1 >= 0 &&
-                  re.field_b > var16Lifetime1) {
+                  TriangleRasterViewport.field_b > var16Lifetime1) {
                   ut.a(var17Lifetime1, (byte) -96, param5, param8, var16Lifetime1 + var15Lifetime1);
                 }
               }
               param6++;
-              if (re.field_f <= param6) {
+              if (TriangleRasterViewport.field_f <= param6) {
                 return;
               }
               var10 = var10 + var12;
@@ -481,7 +481,7 @@ final class OpenGlRenderSprite extends RenderSprite {
     }
 
     static {
-        field_h = new ia();
+        field_h = new PrimitiveTopology();
         field_l = new int[8192];
         rendererSpaceExpansionQ8 = 0;
     }

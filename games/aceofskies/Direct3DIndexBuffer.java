@@ -20,7 +20,7 @@ final class Direct3DIndexBuffer implements HardwareIndexBuffer {
           if (this.locked) {
             return null;
           }
-          if (jagdx.gf.a((byte) 94, this.buffer.Lock(0, this.allocatedSize, param0 ? 8192 : 0, this.renderer.field_vc))) {
+          if (jagdx.HResult.succeeded((byte) 94, this.buffer.Lock(0, this.allocatedSize, param0 ? 8192 : 0, this.renderer.field_vc))) {
             this.locked = true;
             return (jaclib.memory.Buffer) ((Object) this.renderer.field_vc);
           }
@@ -33,7 +33,7 @@ final class Direct3DIndexBuffer implements HardwareIndexBuffer {
         if (this.locked) {
           return null;
         }
-        if (jagdx.gf.a((byte) 94, this.buffer.Lock(0, this.allocatedSize, param0 ? 8192 : 0, this.renderer.field_vc))) {
+        if (jagdx.HResult.succeeded((byte) 94, this.buffer.Lock(0, this.allocatedSize, param0 ? 8192 : 0, this.renderer.field_vc))) {
           this.locked = true;
           return (jaclib.memory.Buffer) ((Object) this.renderer.field_vc);
         }
@@ -45,7 +45,7 @@ final class Direct3DIndexBuffer implements HardwareIndexBuffer {
         if (!this.locked) {
           return false;
         }
-        if (jagdx.gf.a((byte) 72, this.buffer.Unlock())) {
+        if (jagdx.HResult.succeeded((byte) 72, this.buffer.Unlock())) {
           this.locked = false;
           return true;
         }
@@ -83,7 +83,7 @@ final class Direct3DIndexBuffer implements HardwareIndexBuffer {
         this.requestedSize = -21;
     }
 
-    public final void a(int param0) {
+    public final void releaseBuffer(int param0) {
         if (null != this.buffer) {
           this.buffer.a(1618);
           this.buffer = null;

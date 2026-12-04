@@ -7,7 +7,7 @@ final class Direct3DVolumeTexture extends Direct3DTexture implements HardwareVol
     private jagdx.IDirect3DVolumeTexture field_g;
     private int field_h;
 
-    final jagdx.IDirect3DBaseTexture b(int param0) {
+    final jagdx.IDirect3DBaseTexture getDirect3DTextureHandle(int param0) {
         if (param0 <= 87) {
           this.a((byte) 104);
           return (jagdx.IDirect3DBaseTexture) ((Object) this.field_g);
@@ -23,7 +23,7 @@ final class Direct3DVolumeTexture extends Direct3DTexture implements HardwareVol
         this.field_g = this.field_c.field_Rc.a(param2, param3, param4, 1, 0, HardwareDirect3DRenderer.a(param1, this.field_d, false), 1);
         jagdx.PixelBuffer var15 = this.field_c.field_Ec;
         int var8 = this.field_g.LockBox(0, 0, 0, 0, param2, param3, param4, 0, var15);
-        if (jagdx.gf.a((byte) 64, var8)) {
+        if (jagdx.HResult.succeeded((byte) 64, var8)) {
           int var9 = this.field_e.field_b * this.field_i;
           int var10 = var9 * this.field_h;
           int var11 = var15.getSlicePitch();
@@ -31,20 +31,20 @@ final class Direct3DVolumeTexture extends Direct3DTexture implements HardwareVol
             int var12 = var15.getRowPitch();
             if (var9 == var12) {
               for (int var13 = 0; this.field_f > var13; var13++) {
-                var15.a(param5, var10 * var13, var11 * var13, var10);
+                var15.putBytes(param5, var10 * var13, var11 * var13, var10);
               }
               this.field_g.UnlockBox(0);
               return;
             }
             for (int var13Lifetime1 = 0; this.field_f > var13Lifetime1; var13Lifetime1++) {
               for (int var14 = 0; this.field_h > var14; var14++) {
-                var15.a(param5, var10 * var13Lifetime1 + var9 * var14, var12 * var14 + var11 * var13Lifetime1, var9);
+                var15.putBytes(param5, var10 * var13Lifetime1 + var9 * var14, var12 * var14 + var11 * var13Lifetime1, var9);
               }
             }
             this.field_g.UnlockBox(0);
             return;
           }
-          var15.a(param5, 0, 0, this.field_f * this.field_h * var9);
+          var15.putBytes(param5, 0, 0, this.field_f * this.field_h * var9);
           this.field_g.UnlockBox(0);
         }
     }
@@ -52,7 +52,7 @@ final class Direct3DVolumeTexture extends Direct3DTexture implements HardwareVol
     public final void a(byte param0) {
         this.field_c.a(param0 + 66, this);
         if (param0 != -50) {
-          this.b(15);
+          this.getDirect3DTextureHandle(15);
         }
     }
 

@@ -20,7 +20,7 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
         int var3 = 86 / ((-73 - param0) / 32);
         jagdx.IDirect3DDevice var4 = this.field_j.field_Rc;
         int var5 = this.field_b.n((byte) -104);
-        ec var6 = this.field_b.t(-11198);
+        AffineTransform3D var6 = this.field_b.getViewTransform(-11198);
         if (!this.field_q) {
           var2 = var5 == 2147483647 ? this.field_g : this.field_p;
         } else {
@@ -30,44 +30,44 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
           this.field_f = var2;
           this.field_j.a(var2, 5243);
           this.f(-48);
-          this.c(404277666);
-          this.d(18580);
-          this.b((byte) -25);
-          this.b(-127);
-          this.a(10);
+          this.updateEffectProjection(404277666);
+          this.updateEffectTextureTransform(18580);
+          this.updateEffectModelView((byte) -25);
+          this.updateEffectRenderMode(-127);
+          this.updateEffectFogParameters(10);
         }
-        var6.a(0.0f, -1.0f, field_o, 0.0f, (float)var5, 11);
+        var6.transformPlane(0.0f, -1.0f, field_o, 0.0f, (float)var5, 11);
         var4.a(12, field_o);
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void updateEffectParameters(int param0, int param1, int param2) {
         if (param0 != 1786747298) {
           field_o = (float[]) null;
         }
     }
 
-    final void b(byte param0) {
+    final void updateEffectModelView(byte param0) {
         if (param0 == -25) {
           if (this.field_f != null) {
             jagdx.IDirect3DDevice var2 = this.field_j.field_Rc;
-            ec var3 = this.field_j.v((byte) 68);
-            var2.a(0, var3.c(field_m, 78));
+            AffineTransform3D var3 = this.field_j.getModelViewTransform((byte) 68);
+            var2.a(0, var3.writeRowMajorMatrix(field_m, 78));
           }
           return;
         }
-        this.a(77, -13, -23);
+        this.updateEffectParameters(77, -13, -23);
         if (this.field_f != null) {
           jagdx.IDirect3DDevice var2Lifetime1 = this.field_j.field_Rc;
-          ec var3Lifetime1 = this.field_j.v((byte) 68);
-          var2Lifetime1.a(0, var3Lifetime1.c(field_m, 78));
+          AffineTransform3D var3Lifetime1 = this.field_j.getModelViewTransform((byte) 68);
+          var2Lifetime1.a(0, var3Lifetime1.writeRowMajorMatrix(field_m, 78));
         }
     }
 
-    final void a(int param0) {
+    final void updateEffectFogParameters(int param0) {
         if (null != this.field_f) {
           jagdx.IDirect3DDevice var2 = this.field_j.field_Rc;
-          int var3 = this.field_b.XA();
-          int var4 = this.field_b.i();
+          int var3 = this.field_b.getFarClipDistance();
+          int var4 = this.field_b.getNearClipDistance();
           float var5 = (float)var3 - 0.125f * (float)(-var4 + var3);
           float var6 = (float)var3 - 0.25f * (float)(var3 - var4);
           var2.b(10, var6, 1.0f / (-var6 + var5), var5, 1.0f / (-var5 + (float)var3));
@@ -77,14 +77,14 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
         if (param0 == 10) {
           return;
         }
-        this.a(122, 20, -87);
+        this.updateEffectParameters(122, 20, -87);
     }
 
-    final void b(int param0) {
+    final void updateEffectRenderMode(int param0) {
         if (this.field_f != null) {
           jagdx.IDirect3DDevice var2 = this.field_j.field_Rc;
-          ec var3 = this.field_j.v((byte) -83);
-          var2.a(0, var3.c(field_m, 59));
+          AffineTransform3D var3 = this.field_j.getModelViewTransform((byte) -83);
+          var2.a(0, var3.writeRowMajorMatrix(field_m, 59));
         }
         if (param0 < -117) {
           return;
@@ -120,13 +120,13 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
         }
     }
 
-    final void a(boolean param0, boolean param1) {
+    final void refreshEffectState(boolean param0, boolean param1) {
         if (param0) {
           this.field_h = true;
         }
     }
 
-    final void a(boolean param0, byte param1) {
+    final void enableEffect(boolean param0, byte param1) {
         this.field_q = param0 ? true : false;
         if (param1 >= 2) {
           this.field_b.a(1, (byte) 123);
@@ -150,7 +150,7 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
         this.c((byte) -111);
     }
 
-    final void a(int param0, int param1, HardwareTexture param2) {
+    final void bindEffectTexture(int param0, int param1, HardwareTexture param2) {
         if (param2 != null) {
           if (this.field_h) {
             this.field_b.a((byte) 118, 0, CipherPacketBuffer.field_p);
@@ -158,7 +158,7 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
             this.field_h = false;
           }
           this.field_b.a(param2, -9135);
-          this.field_b.b(param0, false);
+          this.field_b.setTextureCombineMode(param0, false);
           if (param1 < 66) {
             this.field_h = true;
             return;
@@ -173,7 +173,7 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
           return;
         }
         this.field_b.a(this.field_b.field_Kb, -9135);
-        this.field_b.b(1, false);
+        this.field_b.setTextureCombineMode(1, false);
         this.field_b.a((byte) 118, 0, ArchiveNetworkClient.field_i);
         this.field_b.a(ArchiveNetworkClient.field_i, 0, 0);
         this.field_h = true;
@@ -183,7 +183,7 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
         this.field_h = true;
     }
 
-    final void a(boolean param0) {
+    final void disableEffect(boolean param0) {
         this.field_b.a(1, (byte) 114);
         this.field_b.a((HardwareTexture) null, -9135);
         this.field_b.a(ru.field_a, param0, ru.field_a);
@@ -230,11 +230,11 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
         this.field_f = null;
     }
 
-    final void d(int param0) {
+    final void updateEffectTextureTransform(int param0) {
         if (this.field_f != null) {
           jagdx.IDirect3DDevice var2 = this.field_j.field_Rc;
-          ec var3 = this.field_b.J(-120);
-          var2.SetVertexShaderConstantF(8, var3.a(false, field_m), 2);
+          AffineTransform3D var3 = this.field_b.getActiveTextureTransform(-120);
+          var2.SetVertexShaderConstantF(8, var3.writeFirstTwoRows(false, field_m), 2);
         }
         if (param0 == 18580) {
           return;
@@ -245,21 +245,21 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
     private final void f(int param0) {
         if (this.field_f != null &&
           this.field_q) {
-          ec var4 = this.field_b.f(false);
-          ec var2_ref_ec = var4;
+          AffineTransform3D var4 = this.field_b.f(false);
+          AffineTransform3D var2_ref_ec = var4;
           jagdx.IDirect3DDevice var3 = this.field_j.field_Rc;
           var3.b(13, this.field_b.field_g * this.field_b.field_Wb, this.field_b.field_rb * this.field_b.field_Wb, this.field_b.field_Hb * this.field_b.field_Wb, 1.0f);
           var3.b(14, this.field_b.field_fb * this.field_b.field_g, this.field_b.field_fb * this.field_b.field_rb, this.field_b.field_fb * this.field_b.field_Hb, 1.0f);
           var3.b(16, this.field_b.field_g * this.field_b.field_ub, this.field_b.field_rb * this.field_b.field_ub, this.field_b.field_Hb * this.field_b.field_ub, 1.0f);
-          var4.a(this.field_b.field_Jb[1], field_o, -11232, this.field_b.field_Jb[2], this.field_b.field_Jb[0]);
+          var4.transformDirection(this.field_b.field_Jb[1], field_o, -11232, this.field_b.field_Jb[2], this.field_b.field_Jb[0]);
           var3.SetVertexShaderConstantF(15, field_o, 1);
-          var4.a(this.field_b.field_Gb[1], field_o, -11232, this.field_b.field_Gb[2], this.field_b.field_Gb[0]);
+          var4.transformDirection(this.field_b.field_Gb[1], field_o, -11232, this.field_b.field_Gb[2], this.field_b.field_Gb[0]);
           var3.SetVertexShaderConstantF(17, field_o, 1);
         }
         int var2 = -25 / ((param0 + 87) / 36);
     }
 
-    final void c(int param0) {
+    final void updateEffectProjection(int param0) {
         if (param0 == 404277666) {
           if (this.field_f != null) {
             jagdx.IDirect3DDevice var2 = this.field_j.field_Rc;
@@ -269,9 +269,9 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
         }
     }
 
-    final boolean e(int param0) {
+    final boolean isEffectSupported(int param0) {
         if (param0 != 3) {
-          this.a(-128, -51, 116);
+          this.updateEffectParameters(-128, -51, 116);
           return this.field_n;
         }
         return this.field_n;

@@ -10,25 +10,25 @@ abstract class RenderEffect {
     static boolean field_c;
     static int field_a;
 
-    abstract void a(boolean param0);
+    abstract void disableEffect(boolean param0);
 
-    abstract void a(boolean param0, boolean param1);
+    abstract void refreshEffectState(boolean param0, boolean param1);
 
-    void d(int param0) {
+    void updateEffectTextureTransform(int param0) {
         if (param0 != 18580) {
-          this.c(-55);
+          this.updateEffectProjection(-55);
         }
     }
 
-    void b(int param0) {
+    void updateEffectRenderMode(int param0) {
         if (param0 > -117) {
           field_e = (Hashtable) null;
         }
     }
 
-    abstract boolean e(int param0);
+    abstract boolean isEffectSupported(int param0);
 
-    abstract void a(int param0, int param1, HardwareTexture param2);
+    abstract void bindEffectTexture(int param0, int param1, HardwareTexture param2);
 
     public static void clearDeclaredStaticReferences(byte param0) {
         field_e = null;
@@ -36,15 +36,15 @@ abstract class RenderEffect {
         field_d = null;
     }
 
-    void c(int param0) {
+    void updateEffectProjection(int param0) {
         if (param0 != 404277666) {
           field_e = (Hashtable) null;
         }
     }
 
-    abstract void a(int param0, int param1, int param2);
+    abstract void updateEffectParameters(int param0, int param1, int param2);
 
-    abstract void a(boolean param0, byte param1);
+    abstract void enableEffect(boolean param0, byte param1);
 
     final static DisplayMode[] enumerateDisplayModes(SystemTaskService param0, int param1) {
         String stackIn_22_2 = null;
@@ -94,16 +94,16 @@ abstract class RenderEffect {
         }
     }
 
-    void a(int param0) {
+    void updateEffectFogParameters(int param0) {
         if (param0 != 10) {
           field_a = -26;
         }
     }
 
-    void b(byte param0) {
+    void updateEffectModelView(byte param0) {
         if (param0 != -25) {
           HardwareTexture var3 = (HardwareTexture) null;
-          this.a(98, 67, (HardwareTexture) null);
+          this.bindEffectTexture(98, 67, (HardwareTexture) null);
         }
     }
 

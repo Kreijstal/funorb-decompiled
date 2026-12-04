@@ -9,13 +9,13 @@ final class SoftwareScanlineMask extends GlyphMask {
 
     final static void showLoadingPanel(int param0) {
         AgeValidator.field_f.closeAllDialogs((byte) 116);
-        if (fu.field_d != null) {
-          AgeValidator.field_f.showDialog(fu.field_d, 0);
+        if (OpenGlVertexBufferObject.field_d != null) {
+          AgeValidator.field_f.showDialog(OpenGlVertexBufferObject.field_d, 0);
           int var1 = -46 / ((11 - param0) / 46);
           return;
         }
-        fu.field_d = new ProgressDialog(AgeValidator.field_f, uf.field_e);
-        AgeValidator.field_f.showDialog(fu.field_d, 0);
+        OpenGlVertexBufferObject.field_d = new ProgressDialog(AgeValidator.field_f, uf.field_e);
+        AgeValidator.field_f.showDialog(OpenGlVertexBufferObject.field_d, 0);
         int var1Lifetime1 = -46 / ((11 - param0) / 46);
     }
 

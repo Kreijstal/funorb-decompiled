@@ -47,8 +47,8 @@ final class tt {
         pg.a(jf.field_a, param0 ^ -32631);
         jf.field_a.a((byte) 87, pt.field_b);
         jf.field_a = null;
-        if (null != aj.field_s) {
-          aj.field_s.restoreWindowedSize(1);
+        if (null != OpenGlTurbulenceVolume.field_s) {
+          OpenGlTurbulenceVolume.field_s.restoreWindowedSize(1);
           if (param0 != -32546) {
             powerBulbSpriteData = (SpriteData[]) null;
             OpenGlFoamWaterReflectionEffect.field_f.requestFocus();

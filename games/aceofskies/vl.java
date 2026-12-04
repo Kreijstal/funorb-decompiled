@@ -17,7 +17,7 @@ final class vl {
           SingleChildWidgetContainer.h(param0 ^ -26318);
           SectorCacheStore.c(-18535);
           if (je.a(false)) {
-            q.outgoingPacket.writeCipheredOpcode(54, 1);
+            LegacyOpenGlCubeTexture.outgoingPacket.writeCipheredOpcode(54, 1);
             AccountServiceResult.a(param0 + 26270, 0);
             te.b(true);
             return;
@@ -32,7 +32,7 @@ final class vl {
           te.b(true);
           return;
         }
-        q.outgoingPacket.writeCipheredOpcode(54, 1);
+        LegacyOpenGlCubeTexture.outgoingPacket.writeCipheredOpcode(54, 1);
         AccountServiceResult.a(param0 + 26270, 0);
         te.b(true);
     }

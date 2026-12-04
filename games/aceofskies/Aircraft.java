@@ -45,15 +45,15 @@ final class Aircraft extends FlightBody {
         int var42 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param0 >= 0 &&
-            re.field_f > param15) {
+            TriangleRasterViewport.field_f > param15) {
             if (0 > param4 &&
               param8 < 0 &&
               param10 < 0) {
               return;
             }
-            if (param4 >= re.field_b &&
-              param8 >= re.field_b &&
-              re.field_b <= param10) {
+            if (param4 >= TriangleRasterViewport.field_b &&
+              param8 >= TriangleRasterViewport.field_b &&
+              TriangleRasterViewport.field_b <= param10) {
               return;
             }
             int var34 = -param15 + param0;
@@ -118,17 +118,17 @@ final class Aircraft extends FlightBody {
                 }
               }
               if (decompiledFrameRemainder0) {
-                int var36Lifetime2 = re.field_i[param15];
+                int var36Lifetime2 = TriangleRasterViewport.field_i[param15];
                 while (param14 > param15) {
                   int var37 = var17_int >> 16;
-                  if (var37 < re.field_b) {
+                  if (var37 < TriangleRasterViewport.field_b) {
                     int var38 = -(var17_int >> 16) + (var18 >> 16);
                     if (var38 != 0) {
                       int var39 = (var22 - var21) / var38;
                       int var40 = (-var25 + var26) / var38;
                       int var41 = (-var29 + var30) / var38;
-                      if (re.field_b <= var38 + var37) {
-                        var38 = -var37 + re.field_b - 1;
+                      if (TriangleRasterViewport.field_b <= var38 + var37) {
+                        var38 = -var37 + TriangleRasterViewport.field_b - 1;
                       }
                       if (0 > var37) {
                         s.a((byte) 118, var21 - var37 * var39, -(var41 * var37) + var29, param5, var41, var40, var37 + var38, var36Lifetime2, var39, var25 - var40 * var37);
@@ -136,12 +136,12 @@ final class Aircraft extends FlightBody {
                         s.a((byte) 118, var21, var29, param5, var41, var40, var38, var37 + var36Lifetime2, var39, var25);
                       }
                     } else if (var37 >= 0 &&
-                      re.field_b > var37) {
+                      TriangleRasterViewport.field_b > var37) {
                       s.a((byte) 118, var21, var29, param5, 0, 0, var38, var37 + var36Lifetime2, 0, var25);
                     }
                   }
                   param15++;
-                  if (re.field_f <= param15) {
+                  if (TriangleRasterViewport.field_f <= param15) {
                     return;
                   }
                   var25 = var25 + var27;
@@ -275,17 +275,17 @@ final class Aircraft extends FlightBody {
               var17_int = var17_int + param15 * var19;
               param15 = 0;
             }
-            int var35Lifetime1 = re.field_i[param15];
+            int var35Lifetime1 = TriangleRasterViewport.field_i[param15];
             while (param15 < param0) {
               int var36Lifetime1 = var17_int >> 16;
-              if (re.field_b > var36Lifetime1) {
+              if (TriangleRasterViewport.field_b > var36Lifetime1) {
                 int var37Lifetime1 = -(var17_int >> 16) + (var18 >> 16);
                 if (0 != var37Lifetime1) {
                   int var38Lifetime1 = (var22 - var21) / var37Lifetime1;
                   int var39Lifetime1 = (-var25 + var26) / var37Lifetime1;
                   int var40Lifetime1 = (var30 - var29) / var37Lifetime1;
-                  if (re.field_b <= var36Lifetime1 + var37Lifetime1) {
-                    var37Lifetime1 = -1 - var36Lifetime1 + re.field_b;
+                  if (TriangleRasterViewport.field_b <= var36Lifetime1 + var37Lifetime1) {
+                    var37Lifetime1 = -1 - var36Lifetime1 + TriangleRasterViewport.field_b;
                   }
                   if (var36Lifetime1 < 0) {
                     s.a((byte) 118, -(var38Lifetime1 * var36Lifetime1) + var21, var29 - var40Lifetime1 * var36Lifetime1, param5, var40Lifetime1, var39Lifetime1, var36Lifetime1 + var37Lifetime1, var35Lifetime1, var38Lifetime1, var25 - var36Lifetime1 * var39Lifetime1);
@@ -293,12 +293,12 @@ final class Aircraft extends FlightBody {
                     s.a((byte) 118, var21, var29, param5, var40Lifetime1, var39Lifetime1, var37Lifetime1, var36Lifetime1 + var35Lifetime1, var38Lifetime1, var25);
                   }
                 } else if (var36Lifetime1 >= 0 &&
-                  var36Lifetime1 < re.field_b) {
+                  var36Lifetime1 < TriangleRasterViewport.field_b) {
                   s.a((byte) 118, var21, var29, param5, 0, 0, var37Lifetime1, var36Lifetime1 + var35Lifetime1, 0, var25);
                 }
               }
               param15++;
-              if (re.field_f <= param15) {
+              if (TriangleRasterViewport.field_f <= param15) {
                 return;
               }
               var21 = var21 + var23;

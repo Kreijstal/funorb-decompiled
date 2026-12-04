@@ -18,16 +18,16 @@ final class NativeSoftwareRenderContext implements NativeResource {
 
     NativeSoftwareRenderContext(NativeSoftwareRenderer param0, int param1, int param2) {
         this.field_a = param0;
-        i discarded$0 = new i(this.field_a);
-        i discarded$1 = new i(this.field_a);
-        i discarded$2 = new i(this.field_a);
-        i discarded$3 = new i(this.field_a);
-        i discarded$4 = new i(this.field_a);
-        i discarded$5 = new i(this.field_a);
-        i discarded$6 = new i(this.field_a);
-        i discarded$7 = new i(this.field_a);
-        i discarded$8 = new i(this.field_a);
-        i discarded$9 = new i(this.field_a);
+        NativeToolkitModel discarded$0 = new NativeToolkitModel(this.field_a);
+        NativeToolkitModel discarded$1 = new NativeToolkitModel(this.field_a);
+        NativeToolkitModel discarded$2 = new NativeToolkitModel(this.field_a);
+        NativeToolkitModel discarded$3 = new NativeToolkitModel(this.field_a);
+        NativeToolkitModel discarded$4 = new NativeToolkitModel(this.field_a);
+        NativeToolkitModel discarded$5 = new NativeToolkitModel(this.field_a);
+        NativeToolkitModel discarded$6 = new NativeToolkitModel(this.field_a);
+        NativeToolkitModel discarded$7 = new NativeToolkitModel(this.field_a);
+        NativeToolkitModel discarded$8 = new NativeToolkitModel(this.field_a);
+        NativeToolkitModel discarded$9 = new NativeToolkitModel(this.field_a);
         this.initializeNative(this.field_nativeid, param0, param1, param2);
     }
 

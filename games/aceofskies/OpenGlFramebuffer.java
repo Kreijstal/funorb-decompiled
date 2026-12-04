@@ -20,7 +20,7 @@ final class OpenGlFramebuffer implements up {
         this.field_c = this.getActiveFramebufferTarget(-15395);
     }
 
-    private final void attachTextureImageWithDimensions(int param0, int param1, int param2, nr param3) {
+    private final void attachTextureImageWithDimensions(int param0, int param1, int param2, LegacyOpenGlTexture2D param3) {
         String stackIn_13_2 = null;
         try {
           if (-1 == this.field_c) {
@@ -78,15 +78,15 @@ final class OpenGlFramebuffer implements up {
           int var3Lifetime1 = MouseWheelInput.field_e[9] >> 8;
           int var4 = MouseWheelInput.field_e[10] >> 8;
           int var5Lifetime1 = MouseWheelInput.field_e[11] >> 8;
-          int var6Lifetime1 = it.field_c << 4;
+          int var6Lifetime1 = SoftwareRendererThreadContext.field_c << 4;
           int var7Lifetime1 = 0;
           int var8Lifetime1 = tg.sampleFixedPointSine(var6Lifetime1, -4097) >> 8;
-          int var9Lifetime1 = u.a(-108, var6Lifetime1) >> 8;
+          int var9Lifetime1 = HardwareAnimatedVolumeEffect.a(-108, var6Lifetime1) >> 8;
           if (ic.field_b != -1 &&
-            -1 != cf.field_g) {
+            -1 != HardwareUnlitEffect.field_g) {
             var7Lifetime1 = -320 + ic.field_b;
             var9Lifetime1 = -128;
-            var8Lifetime1 = 240 - cf.field_g;
+            var8Lifetime1 = 240 - HardwareUnlitEffect.field_g;
           }
           double var10 = 256.0 / Math.sqrt((double)(var7Lifetime1 * var7Lifetime1 + var8Lifetime1 * var8Lifetime1 + var9Lifetime1 * var9Lifetime1));
           var8Lifetime1 = (int)((double)var8Lifetime1 * var10);
@@ -114,7 +114,7 @@ final class OpenGlFramebuffer implements up {
             wu var17 = NetworkArchiveRequest.field_y[var16];
             kg.a(0, var16);
             for (int var18 = 0; 3 > var18; var18++) {
-              PacketBuffer.field_k[var18] = PacketBuffer.field_k[var18] + ia.field_a[var15][var18];
+              PacketBuffer.field_k[var18] = PacketBuffer.field_k[var18] + PrimitiveTopology.field_a[var15][var18];
             }
             eg.a(var17, MouseWheelInput.field_e, 45, true, false, PacketBuffer.field_k, false);
             DraggableWidgetContainer.a(var14, var8Lifetime1, var13Lifetime1, var12Lifetime1, var9Lifetime1, 255, var7Lifetime1, var17);
@@ -129,7 +129,7 @@ final class OpenGlFramebuffer implements up {
 
     final void detachAttachment(int param0, byte param1) {
         if (null != this.field_g[param0]) {
-          this.field_g[param0].a((byte) 11);
+          this.field_g[param0].detachFramebufferAttachment((byte) 11);
         }
         if (param1 > -17) {
           this.field_f = -115;
@@ -172,7 +172,7 @@ final class OpenGlFramebuffer implements up {
         this.field_c = this.getActiveFramebufferTarget(-15395);
     }
 
-    final void attachTextureImage(int param0, nr param1, int param2) {
+    final void attachTextureImage(int param0, LegacyOpenGlTexture2D param1, int param2) {
         if (param2 != -5531) {
           return;
         }

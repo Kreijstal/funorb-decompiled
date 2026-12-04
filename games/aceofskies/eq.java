@@ -11,7 +11,7 @@ abstract class eq extends IntrusiveNode {
         try {
           uk var4 = (uk) (v.field_b.first(268435455));
           while (var4 != null) {
-            od.a(param1, (byte) -76, var4);
+            OpenGlRidgedNoiseVolume.a(param1, (byte) -76, var4);
             var4 = (uk) (v.field_b.next((byte) 103));
           }
           if (param0 < 107) {
@@ -19,7 +19,7 @@ abstract class eq extends IntrusiveNode {
           }
           oh var5 = (oh) (CachedArchiveProvider.field_r.first(268435455));
           while (var5 != null) {
-            ae.a(var5, param1, (byte) -15);
+            HardwareTextureFallbackEffect.a(var5, param1, (byte) -15);
             var5 = (oh) (CachedArchiveProvider.field_r.next((byte) 103));
           }
           return;

@@ -14,7 +14,7 @@ final class hn {
           int var3 = var10.readUnsignedByte(-63);
           var10.beginBitAccess(91);
           GameCanvas.field_a = st.a(param1, var10);
-          ia.field_a = new int[var3][];
+          PrimitiveTopology.field_a = new int[var3][];
           NetworkArchiveRequest.field_y = new wu[var3];
           for (int var4 = 0; var3 > var4; var4++) {
             NetworkArchiveRequest.field_y[var4] = DropTargetWidgetContainer.a(var8, (byte) -14);
@@ -27,7 +27,7 @@ final class hn {
             var5.a(6, 1, 6, 6, false);
             var5.b(32767);
             int[] var6 = new int[]{var5.field_b + var5.field_N >> 1, var5.field_h + var5.field_J >> 1, var5.field_A + var5.field_s >> 1};
-            ia.field_a[var9] = var6;
+            PrimitiveTopology.field_a[var9] = var6;
             var5.a(-var6[0], 95, -var6[1], -var6[2]);
             var9++;
           }
@@ -47,7 +47,7 @@ final class hn {
     }
 
     final static void a(int param0, int param1) {
-        CipherPacketBuffer var2 = q.outgoingPacket;
+        CipherPacketBuffer var2 = LegacyOpenGlCubeTexture.outgoingPacket;
         var2.writeCipheredOpcode(111, param1);
         var2.writeByte(-1336879960, 1);
         var2.writeByte(-1336879960, param0);

@@ -266,11 +266,11 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_w = new InteractiveWidget(Aircraft.field_s, (WidgetEventListener) null);
         this.field_D.field_k = ht.field_e;
         this.field_E.field_k = AgeValidator.field_e;
-        this.field_u.field_k = ol.field_f;
+        this.field_u.field_k = SeededGradientNoiseSampler.field_f;
         this.field_y.field_k = ln.field_b;
         this.field_F.field_k = nc.field_b;
         this.field_x.field_k = MatchingFieldValidator.field_h;
-        this.field_z.field_k = ai.field_b;
+        this.field_z.field_k = NoisePlaneSampler.field_b;
         this.field_D.setFieldValidator(new AccountNameAvailabilityValidator(this.field_D), 1472);
         this.field_E.setFieldValidator(new EmailFormatValidator(this.field_E), 1472);
         this.field_u.setFieldValidator(new ConfirmedEmailAvailabilityValidator(this.field_u, this.field_E), 1472);
@@ -291,7 +291,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_y.field_e = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = sn.substituteIndexedPlaceholders(we.field_b, 107, new String[]{this.getLinkOpenMarkup(-99), this.getLinkCloseMarkup(-111)});
         int var3 = 20;
-        var3 = var3 + this.addLabeledField(var3, ah.field_r, this.field_E, -1, 170);
+        var3 = var3 + this.addLabeledField(var3, HardwareTurbulenceVolume.field_r, this.field_E, -1, 170);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage("", var3, this.field_u, (byte) -100, 170, 20, lj.field_e) + 5);
         var3 = var3 + this.addLabeledField(var3, OpenGlShaderObject.field_b, this.field_y, -1, 170);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(nq.field_b, var3, this.field_F, tj.field_n, -2791, 170));

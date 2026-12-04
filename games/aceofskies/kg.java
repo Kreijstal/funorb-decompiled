@@ -57,7 +57,7 @@ final class kg {
           ArchiveProvider.field_c = MouseWheelInput.a((byte) 3, param1, "commonui", "frame_top");
           HighscoreQuery.field_k = MouseWheelInput.a((byte) 3, param1, "commonui", "frame_bottom");
           eo.field_b = OpenGlAnimatedDepthTextureEffect.a(param1, "jagex_logo_grey", "commonui", 1);
-          u.field_i = MouseWheelInput.a((byte) 3, param1, "commonui", "button");
+          HardwareAnimatedVolumeEffect.field_i = MouseWheelInput.a((byte) 3, param1, "commonui", "button");
           LoginIdentifierKind.field_c = tj.a("validation", "commonui", 1, param1);
           oi.field_c = (BitmapFont) ((Object) OpenGlTextureCombineMode.a(param3, -119, param1, "arezzo12", "commonui"));
           qo.field_b = (BitmapFont) ((Object) OpenGlTextureCombineMode.a(param3, -104, param1, "arezzo14", "commonui"));
@@ -102,7 +102,7 @@ final class kg {
           var12.makeRasterTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
           sl.c(param0 + 2761);
-          u.field_i = new Sprite[]{var15, var12, var11};
+          HardwareAnimatedVolumeEffect.field_i = new Sprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "kg.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
@@ -111,7 +111,7 @@ final class kg {
     final static void a(int param0, int param1) {
         int var6 = AceOfSkies.obfuscationControl ? 1 : 0;
         int var2 = param0;
-        int var3 = it.field_c;
+        int var3 = SoftwareRendererThreadContext.field_c;
         if (!(var3 >= 5)) {
           var2 = var3 * (var3 * 8192) / 1100;
         } else if (var3 < 105) {

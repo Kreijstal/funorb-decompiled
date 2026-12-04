@@ -18,7 +18,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
         try {
           int var3_int = 126 % ((-44 - param1) / 37);
           String var4 = (String) null;
-          int stackIn_1_0 = u.a(param0, 0, (String) null, false, -107, 0, param2);
+          int stackIn_1_0 = HardwareAnimatedVolumeEffect.a(param0, 0, (String) null, false, -107, 0, param2);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

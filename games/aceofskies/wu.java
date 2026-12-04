@@ -213,7 +213,7 @@ final class wu {
     final static void a(int param0, ResourceArchive param1) {
         String stackIn_313_2 = null;
         try {
-          q.field_q = param1;
+          LegacyOpenGlCubeTexture.field_q = param1;
           byte[] var2 = OpenGlRendererNativeHeap.a(83, "gamename");
           if (null != var2) {
             UiWidget.a(0, var2);
@@ -240,7 +240,7 @@ final class wu {
           }
           byte[] var2Lifetime6 = OpenGlRendererNativeHeap.a(97, "wavetitle");
           if (var2Lifetime6 != null) {
-            ao.field_a = UiWidget.a(0, var2Lifetime6);
+            RendererTransform.field_a = UiWidget.a(0, var2Lifetime6);
           }
           byte[] var2Lifetime7 = OpenGlRendererNativeHeap.a(47, "nametitle");
           if (var2Lifetime7 != null) {
@@ -272,7 +272,7 @@ final class wu {
           }
           byte[] var2Lifetime14 = OpenGlRendererNativeHeap.a(73, "orbpoints");
           if (var2Lifetime14 != null) {
-            jk.field_c = UiWidget.a(0, var2Lifetime14);
+            OpenGlDynamicVertexResources.field_c = UiWidget.a(0, var2Lifetime14);
           }
           byte[] var2Lifetime15 = OpenGlRendererNativeHeap.a(96, "achievethisgame");
           if (var2Lifetime15 != null) {
@@ -532,40 +532,40 @@ final class wu {
           }
           byte[] var2Lifetime79 = OpenGlRendererNativeHeap.a(118, "purchasemessages,0");
           if (null != var2Lifetime79) {
-            ae.upgradeLabels[0] = UiWidget.a(0, var2Lifetime79);
+            HardwareTextureFallbackEffect.upgradeLabels[0] = UiWidget.a(0, var2Lifetime79);
           }
           byte[] var2Lifetime80 = OpenGlRendererNativeHeap.a(97, "purchasemessages,1");
           if (var2Lifetime80 != null) {
-            ae.upgradeLabels[1] = UiWidget.a(0, var2Lifetime80);
+            HardwareTextureFallbackEffect.upgradeLabels[1] = UiWidget.a(0, var2Lifetime80);
           }
           byte[] var2Lifetime81 = OpenGlRendererNativeHeap.a(72, "purchasemessages,2");
           if (null != var2Lifetime81) {
-            ae.upgradeLabels[2] = UiWidget.a(0, var2Lifetime81);
+            HardwareTextureFallbackEffect.upgradeLabels[2] = UiWidget.a(0, var2Lifetime81);
           }
           if (param0 >= -35) {
             wu.a(true);
           }
           byte[] var2Lifetime82 = OpenGlRendererNativeHeap.a(80, "purchasemessages,3");
           if (null != var2Lifetime82) {
-            ae.upgradeLabels[3] = UiWidget.a(0, var2Lifetime82);
+            HardwareTextureFallbackEffect.upgradeLabels[3] = UiWidget.a(0, var2Lifetime82);
           }
           byte[] var2Lifetime83 = OpenGlRendererNativeHeap.a(48, "purchasemessages,4");
           if (var2Lifetime83 != null) {
-            ae.upgradeLabels[4] = UiWidget.a(0, var2Lifetime83);
+            HardwareTextureFallbackEffect.upgradeLabels[4] = UiWidget.a(0, var2Lifetime83);
           }
           byte[] var2Lifetime84 = OpenGlRendererNativeHeap.a(122, "purchasemessages,5");
           if (null != var2Lifetime84) {
-            ae.upgradeLabels[5] = UiWidget.a(0, var2Lifetime84);
+            HardwareTextureFallbackEffect.upgradeLabels[5] = UiWidget.a(0, var2Lifetime84);
           }
           byte[] var2Lifetime85 = OpenGlRendererNativeHeap.a(109, "purchasemessages,6");
           if (var2Lifetime85 != null) {
-            ae.upgradeLabels[6] = UiWidget.a(0, var2Lifetime85);
+            HardwareTextureFallbackEffect.upgradeLabels[6] = UiWidget.a(0, var2Lifetime85);
           }
           byte[] var2Lifetime86 = OpenGlRendererNativeHeap.a(85, "arcadeunlocked");
           if (null != var2Lifetime86) {
             DequeWidgetContainer.field_r = UiWidget.a(0, var2Lifetime86);
           }
-          q.field_q = null;
+          LegacyOpenGlCubeTexture.field_q = null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

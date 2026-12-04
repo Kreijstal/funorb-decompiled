@@ -236,7 +236,7 @@ final class WeightedObjectCache {
     final static int getGlPixelFormat(TextureComponentLayout param0, int param1) {
         String stackIn_25_2 = null;
         try {
-          if (param0 == wo.field_n) {
+          if (param0 == RasterStateSnapshot.field_n) {
             int stackIn_18_0 = 6407;
             return stackIn_18_0;
           }
@@ -256,7 +256,7 @@ final class WeightedObjectCache {
             int stackIn_10_0 = 6410;
             return stackIn_10_0;
           }
-          if (aj.field_r == param0) {
+          if (OpenGlTurbulenceVolume.field_r == param0) {
             int stackIn_14_0 = 6145;
             return stackIn_14_0;
           }

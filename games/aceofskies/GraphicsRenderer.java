@@ -4,18 +4,18 @@
 abstract class GraphicsRenderer {
     static of field_b;
     int field_c;
-    d field_a;
+    TextureProvider field_a;
 
-    final void e(int param0) throws lp {
-        this.b(0, 0);
+    final void e(int param0) throws FramePresentationException {
+        this.presentFrameAt(0, 0);
         if (param0 >= -3) {
           field_b = (of) null;
         }
     }
 
-    abstract void e();
+    abstract void copyFrontBufferToBack();
 
-    private final static GraphicsRenderer a(java.awt.Canvas param0, int param1, d param2, int param3, byte param4) {
+    private final static GraphicsRenderer a(java.awt.Canvas param0, int param1, TextureProvider param2, int param3, byte param4) {
         String stackIn_5_2 = null;
         String stackIn_8_2 = null;
         try {
@@ -42,7 +42,7 @@ abstract class GraphicsRenderer {
         }
     }
 
-    abstract int i();
+    abstract int getNearClipDistance();
 
     final void drawRectOutlineAlpha(int argb, int height, int y, int width, int x, int obfuscationGuard) {
         if (obfuscationGuard != 3105) {
@@ -53,9 +53,9 @@ abstract class GraphicsRenderer {
 
     abstract void drawLine(int x1, int y1, int x2, int y2, int argb, int blendMode);
 
-    abstract void f(int param0, int param1);
+    abstract void setDepthRange(int param0, int param1);
 
-    final synchronized static GraphicsRenderer a(int param0, ResourceArchive param1, int param2, java.awt.Canvas param3, int param4, int param5, int param6, d param7) {
+    final synchronized static GraphicsRenderer a(int param0, ResourceArchive param1, int param2, java.awt.Canvas param3, int param4, int param5, int param6, TextureProvider param7) {
         String stackIn_20_2 = null;
         String stackIn_23_2 = null;
         String stackIn_26_2 = null;
@@ -79,7 +79,7 @@ abstract class GraphicsRenderer {
           if (param2 != 3) {
             throw new IllegalArgumentException("UM");
           }
-          GraphicsRenderer stackIn_15_0 = mn.a((byte) 1, param4, param3, param1, param7);
+          GraphicsRenderer stackIn_15_0 = Direct3DRendererFactory.createDirect3DRenderer((byte) 1, param4, param3, param1, param7);
           return stackIn_15_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -111,13 +111,13 @@ abstract class GraphicsRenderer {
 
     abstract void bindFramebuffer(Framebuffer param0);
 
-    abstract int[] Y();
+    abstract int[] getProjectionParameters();
 
-    abstract boolean b();
+    abstract boolean supportsGraphicsHeaps();
 
     abstract void fillRect(int x, int y, int width, int height, int argb, int blendMode);
 
-    abstract void a(za param0);
+    abstract void selectGraphicsHeap(GraphicsMemoryHeap param0);
 
     abstract void restoreDefaultFramebuffer();
 
@@ -129,7 +129,7 @@ abstract class GraphicsRenderer {
 
     abstract RendererBitmapFont createFont(BitmapFontMetrics metrics, SpriteData[] glyphSprites, boolean param2);
 
-    abstract void DA(int param0, int param1, int param2, int param3);
+    abstract void setProjectionParameters(int param0, int param1, int param2, int param3);
 
     abstract void drawRectOutline(int x, int y, int width, int height, int argb, int blendMode);
 
@@ -138,9 +138,9 @@ abstract class GraphicsRenderer {
     final void a(int param0) {
         OpenGlShaderObject.field_f[this.field_c] = false;
         if (param0 != -9) {
-          this.d();
+          this.supportsFloatingPointTextures();
         }
-        this.c();
+        this.releaseRendererResources();
     }
 
     final RenderSprite a(int param0, int param1, int[] param2, int param3, int param4, int param5) {
@@ -215,7 +215,7 @@ abstract class GraphicsRenderer {
         }
     }
 
-    abstract void c();
+    abstract void releaseRendererResources();
 
     public static void clearStaticReferences(boolean param0) {
         if (!param0) {
@@ -224,9 +224,9 @@ abstract class GraphicsRenderer {
         field_b = null;
     }
 
-    abstract int XA();
+    abstract int getFarClipDistance();
 
-    abstract za c(int param0);
+    abstract GraphicsMemoryHeap createGraphicsHeap(int param0);
 
     abstract void drawHorizontalLine(int x, int y, int length, int argb, int blendMode);
 
@@ -234,9 +234,9 @@ abstract class GraphicsRenderer {
         this.a(-9);
     }
 
-    abstract void b(int param0);
+    abstract void advanceRendererTime(int param0);
 
-    abstract void b(int param0, int param1) throws lp;
+    abstract void presentFrameAt(int param0, int param1) throws FramePresentationException;
 
     void bindSpriteTarget(RenderSprite param0, boolean param1) {
         try {
@@ -248,16 +248,16 @@ abstract class GraphicsRenderer {
 
     abstract RenderSprite createSprite(SpriteData data, boolean preferIndexed);
 
-    abstract boolean d();
+    abstract boolean supportsFloatingPointTextures();
 
     final void fillRectAlpha(int height, int width, int y, int obfuscationGuard, int argb, int x) {
         this.fillRect(x, y, width, height, argb, 1);
         if (obfuscationGuard != -5782) {
-          this.XA();
+          this.getFarClipDistance();
         }
     }
 
-    GraphicsRenderer(d param0) {
+    GraphicsRenderer(TextureProvider param0) {
         try {
           this.field_a = param0;
           int var2_int = -1;

@@ -3,10 +3,10 @@
  */
 final class OpenGlTransparentWaterEffect extends RenderEffect {
     private HardwareOpenGlRenderer field_f;
-    private em field_g;
+    private HardwareWaterTextureResources field_g;
     private OpenGlAssemblyProgram field_h;
 
-    final void a(int param0, int param1, HardwareTexture param2) {
+    final void bindEffectTexture(int param0, int param1, HardwareTexture param2) {
         try {
           if (param1 <= 66) {
             this.field_f = (HardwareOpenGlRenderer) null;
@@ -16,23 +16,23 @@ final class OpenGlTransparentWaterEffect extends RenderEffect {
         }
     }
 
-    final void a(boolean param0, boolean param1) {
+    final void refreshEffectState(boolean param0, boolean param1) {
         this.field_b.a(Bzip2State.field_C, true, OpenGlEnvironmentWaterEffect.field_j);
         if (param0) {
-          this.e(-33);
+          this.isEffectSupported(-33);
         }
     }
 
-    final void a(boolean param0, byte param1) {
+    final void enableEffect(boolean param0, byte param1) {
         jaggl.OpenGL.glBindProgramARB(34336, this.field_h.field_d);
         jaggl.OpenGL.glEnable(34336);
         this.field_b.a((byte) 125, 0, ArchiveNetworkClient.field_i);
         if (param1 <= 2) {
-          this.e(51);
+          this.isEffectSupported(51);
         }
     }
 
-    final void a(boolean param0) {
+    final void disableEffect(boolean param0) {
         if (param0) {
           this.field_b.a((byte) 125, 0, CipherPacketBuffer.field_p);
           jaggl.OpenGL.glBindProgramARB(34336, 0);
@@ -40,14 +40,14 @@ final class OpenGlTransparentWaterEffect extends RenderEffect {
           jaggl.OpenGL.glDisable(34336);
           return;
         }
-        this.field_g = (em) null;
+        this.field_g = (HardwareWaterTextureResources) null;
         this.field_b.a((byte) 125, 0, CipherPacketBuffer.field_p);
         jaggl.OpenGL.glBindProgramARB(34336, 0);
         jaggl.OpenGL.glDisable(34820);
         jaggl.OpenGL.glDisable(34336);
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void updateEffectParameters(int param0, int param1, int param2) {
         if (param0 == 1786747298) {
           if (!this.field_g.field_e) {
             int var4_int = 16 * (this.field_b.field_r % 4000) / 4000;
@@ -81,7 +81,7 @@ final class OpenGlTransparentWaterEffect extends RenderEffect {
           return;
         }
         DraggableWidgetContainer.field_D = DraggableWidgetContainer.field_D | var3;
-        r.field_n = r.field_n | var3;
+        NativeResourceNodeBase.field_n = NativeResourceNodeBase.field_n | var3;
         MenuScreen.field_g.addLast(92, new iq(param2));
         if (!tt.field_a) {
           sb.field_c.addLast(param1 + 6, new AchievementSubmission(param2, param0, NetworkGameClient.field_x, RenderStateStack.field_h, se.field_b, GzipInflater.field_a - or.score));
@@ -99,7 +99,7 @@ final class OpenGlTransparentWaterEffect extends RenderEffect {
         si.c(true);
     }
 
-    OpenGlTransparentWaterEffect(HardwareOpenGlRenderer param0, ResourceArchive param1, em param2) {
+    OpenGlTransparentWaterEffect(HardwareOpenGlRenderer param0, ResourceArchive param1, HardwareWaterTextureResources param2) {
         super(param0);
         String stackIn_10_2 = null;
         String stackIn_13_2 = null;
@@ -108,7 +108,7 @@ final class OpenGlTransparentWaterEffect extends RenderEffect {
           this.field_g = param2;
           this.field_f = param0;
           if (param1 != null &&
-            this.field_g.b(false) &&
+            this.field_g.hasWaterNoiseTextures(false) &&
             this.field_f.field_Vc) {
             this.field_h = SoftwareDepthBuffer.createAssemblyProgram(true, 34336, param1.getFileByName("gl", (byte) -71, "transparent_water"), this.field_f);
             return;
@@ -141,7 +141,7 @@ final class OpenGlTransparentWaterEffect extends RenderEffect {
         }
     }
 
-    final boolean e(int param0) {
+    final boolean isEffectSupported(int param0) {
         if (param0 == 3) {
           return null != this.field_h ? true : false;
         }

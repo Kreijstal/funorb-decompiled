@@ -21,7 +21,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
     private int field_g;
     private lu field_pc;
     int field_Ab;
-    private jk field_q;
+    private OpenGlDynamicVertexResources field_q;
     private OpenGlMaterialEffectManager field_vb;
     private hp field_yb;
     int field_Hb;
@@ -74,7 +74,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
     private int field_Bb;
     private boolean field_xb;
     private boolean field_ac;
-    private fq field_gb;
+    private OpenGlVertexSource field_gb;
     private boolean field_tc;
     private boolean field_p;
     boolean field_v;
@@ -101,7 +101,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
     private int field_kb;
     private int field_Ib;
     boolean field_Cc;
-    nr field_Vb;
+    LegacyOpenGlTexture2D field_Vb;
     private boolean field_vc;
     float field_wb;
     boolean field_J;
@@ -126,7 +126,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
     int field_tb;
     boolean field_Nb;
     private boolean field_M;
-    private fq field_Qb;
+    private OpenGlVertexSource field_Qb;
     private boolean field_qc;
     private float field_Zb;
     boolean field_A;
@@ -199,7 +199,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    final void f(int param0, int param1) {
+    final void setDepthRange(int param0, int param1) {
         if (param0 != this.field_db ||
           this.field_Ob != param1) {
           this.field_db = param0;
@@ -279,7 +279,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    OpenGlRenderer(java.awt.Canvas param0, d param1, int param2) {
+    OpenGlRenderer(java.awt.Canvas param0, TextureProvider param1, int param2) {
         super(param1);
         int stackIn_12_1 = 0;
         String stackIn_64_2 = null;
@@ -291,7 +291,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         Object var20 = null;
         this.field_R = new Hashtable();
         this.field_Ab = 128;
-        this.field_q = new jk();
+        this.field_q = new OpenGlDynamicVertexResources();
         tj discarded$0 = new tj();
         tj discarded$1 = new tj();
         this.field_S = false;
@@ -470,13 +470,13 @@ final class OpenGlRenderer extends GraphicsRenderer {
             this.field_vb = new OpenGlMaterialEffectManager(this);
             this.f((byte) -66);
             this.s(-11103);
-            this.e();
+            this.copyFrontBufferToBack();
             return;
           } catch (java.lang.Throwable decompiledCaughtParameter2) {
             decompiledCaughtException = decompiledCaughtParameter2;
             Throwable var4 = decompiledCaughtException;
             var4.printStackTrace();
-            this.c();
+            this.releaseRendererResources();
             throw new RuntimeException("");
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter3) {
@@ -585,7 +585,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         this.v(0);
     }
 
-    final q c(boolean param0) {
+    final LegacyOpenGlCubeTexture c(boolean param0) {
         if (!param0) {
           this.a(108, (byte) -128);
         }
@@ -681,7 +681,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         jaggl.OpenGL.glViewport(this.field_wc, this.field_T, this.field_ec, this.field_bb);
     }
 
-    final void a(za param0) {
+    final void selectGraphicsHeap(GraphicsMemoryHeap param0) {
         String stackIn_10_2 = null;
         try {
           this.field_mb = ((OpenGlRendererNativeHeap) (param0)).field_g;
@@ -731,9 +731,9 @@ final class OpenGlRenderer extends GraphicsRenderer {
               var3.a((byte) 60, 0.0f);
             }
             this.field_gb = this.a((byte) -49, 20, var3.payload, var3.position, false);
-            hl discarded$2 = new hl(this.field_gb, 5126, 3, 0);
-            hl discarded$3 = new hl(this.field_gb, 5126, 2, 12);
-            this.field_q.a((byte) 102, this);
+            OpenGlVertexAttributeDescription discarded$2 = new OpenGlVertexAttributeDescription(this.field_gb, 5126, 3, 0);
+            OpenGlVertexAttributeDescription discarded$3 = new OpenGlVertexAttributeDescription(this.field_gb, 5126, 2, 12);
+            this.field_q.allocateDynamicVertexBuffer((byte) 102, this);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -845,7 +845,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
           int var9 = stackIn_14_0;
           if (param1 >= 0) {
             var5 = this.field_X.getOrCreateOpenGlTexture(param1, (byte) 14);
-            uh var10 = this.field_a.a(false, param1);
+            uh var10 = this.field_a.getTextureMetadata(false, param1);
             if (0 == var10.field_n &&
               0 == var10.field_j) {
               this.q(67);
@@ -1111,7 +1111,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         field_Kb = null;
     }
 
-    final void a(byte param0, fq param1) {
+    final void a(byte param0, OpenGlVertexSource param1) {
         String stackIn_11_2 = null;
         try {
           if (param0 != -120) {
@@ -1119,7 +1119,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
           }
           if (this.field_Qb != param1) {
             if (this.field_M) {
-              jaggl.OpenGL.glBindBufferARB(34962, param1.a(param0 + 6650));
+              jaggl.OpenGL.glBindBufferARB(34962, param1.getBufferObjectId(param0 + 6650));
             }
             this.field_Qb = param1;
           }
@@ -1144,8 +1144,8 @@ final class OpenGlRenderer extends GraphicsRenderer {
           this.b((byte) -67);
         }
         if (param0 != -126) {
-          fq var4 = (fq) null;
-          this.a((byte) -46, (fq) null);
+          OpenGlVertexSource var4 = (OpenGlVertexSource) null;
+          this.a((byte) -46, (OpenGlVertexSource) null);
         }
     }
 
@@ -1209,11 +1209,11 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    final int XA() {
+    final int getFarClipDistance() {
         return this.field_Ob;
     }
 
-    final void DA(int param0, int param1, int param2, int param3) {
+    final void setProjectionParameters(int param0, int param1, int param2, int param3) {
         this.field_jc = param1;
         this.field_ub = param2;
         this.field_mc = param3;
@@ -1227,7 +1227,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    final synchronized void b(int param0) {
+    final synchronized void advanceRendererTime(int param0) {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         param0 = param0 & 2147483647;
         int var2 = 0;
@@ -1395,7 +1395,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    final void c() {
+    final void releaseRendererResources() {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         IntrusiveNode var1 = this.field_jb.first(268435455);
         while (var1 != null) {
@@ -1530,7 +1530,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
               return 1;
             }
             if (param0 != -32334) {
-              this.field_Vb = (nr) null;
+              this.field_Vb = (LegacyOpenGlTexture2D) null;
             }
             throw new IllegalArgumentException("");
           }
@@ -1613,19 +1613,19 @@ final class OpenGlRenderer extends GraphicsRenderer {
         this.i(121);
     }
 
-    final fq a(byte param0, int param1, byte[] param2, int param3, boolean param4) {
+    final OpenGlVertexSource a(byte param0, int param1, byte[] param2, int param3, boolean param4) {
         String stackIn_14_2 = null;
         try {
           if (this.field_M && (!param4 ||
             this.field_xb)) {
-            lk stackIn_5_0 = new lk(this, param1, param2, param3, param4);
-            return (fq) ((Object) stackIn_5_0);
+            OpenGlVertexArrayBuffer stackIn_5_0 = new OpenGlVertexArrayBuffer(this, param1, param2, param3, param4);
+            return (OpenGlVertexSource) ((Object) stackIn_5_0);
           }
           if (param0 == -49) {
-            om stackIn_10_0 = new om(this, param1, param2, param3);
-            return (fq) ((Object) stackIn_10_0);
+            OpenGlClientVertexSource stackIn_10_0 = new OpenGlClientVertexSource(this, param1, param2, param3);
+            return (OpenGlVertexSource) ((Object) stackIn_10_0);
           }
-          fq stackIn_8_0 = (fq) null;
+          OpenGlVertexSource stackIn_8_0 = (OpenGlVertexSource) null;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -1727,7 +1727,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    final void b(int param0, int param1) throws lp {
+    final void presentFrameAt(int param0, int param1) throws FramePresentationException {
         try {
           this.field_kc.swapBuffers();
         } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -1855,7 +1855,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    final boolean b() {
+    final boolean supportsGraphicsHeaps() {
         return true;
     }
 
@@ -1873,14 +1873,14 @@ final class OpenGlRenderer extends GraphicsRenderer {
     final void a(int param0, int param1, int param2, byte param3) {
         jaggl.OpenGL.glTexEnvi(8960, 34184 + param2, param1);
         if (param3 <= 74) {
-          this.field_gb = (fq) null;
+          this.field_gb = (OpenGlVertexSource) null;
         }
         jaggl.OpenGL.glTexEnvi(8960, param2 + 34200, param0);
     }
 
     final synchronized void a(byte param0, int param1, int param2) {
         if (param0 != -126) {
-          this.c(27);
+          this.createGraphicsHeap(27);
         }
         iq var4 = new iq(param1);
         var4.key = (long)param2;
@@ -1901,7 +1901,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
     }
 
-    final boolean d() {
+    final boolean supportsFloatingPointTextures() {
         return this.field_yb != null && this.field_yb.a(-118);
     }
 
@@ -1910,7 +1910,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         jaggl.OpenGL.glTexEnvi(8960, 34192 + param3, param1);
     }
 
-    final void e() {
+    final void copyFrontBufferToBack() {
         if (!this.field_Eb) {
           return;
         }
@@ -2061,11 +2061,11 @@ final class OpenGlRenderer extends GraphicsRenderer {
           this.field_O = this.field_O & -32;
         }
         if (param0) {
-          this.c();
+          this.releaseRendererResources();
         }
     }
 
-    final int[] Y() {
+    final int[] getProjectionParameters() {
         return new int[]{this.field_Ib, this.field_jc, this.field_ub, this.field_mc};
     }
 
@@ -2103,7 +2103,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         }
         this.p(-98);
         if (param0 != -11103) {
-          this.f(-17, -62);
+          this.setDepthRange(-17, -62);
         }
         this.l(24643);
     }
@@ -2257,7 +2257,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
         return null;
     }
 
-    final int i() {
+    final int getNearClipDistance() {
         return this.field_db;
     }
 
@@ -2269,30 +2269,30 @@ final class OpenGlRenderer extends GraphicsRenderer {
         int var2 = 39 % ((param0 + 31) / 58);
     }
 
-    final za c(int param0) {
+    final GraphicsMemoryHeap createGraphicsHeap(int param0) {
         OpenGlRendererNativeHeap var2 = new OpenGlRendererNativeHeap(param0);
         this.field_jb.addLast(87, var2);
-        return (za) ((Object) var2);
+        return (GraphicsMemoryHeap) ((Object) var2);
     }
 
     private final void x(int param0) {
         this.field_bc = new rt[this.field_Xb];
-        this.field_Vb = new nr(this, 3553, 6408, 1, 1);
-        nr discarded$0 = new nr(this, 3553, 6408, 1, 1);
-        nr discarded$3 = new nr(this, 3553, 6408, 1, 1);
+        this.field_Vb = new LegacyOpenGlTexture2D(this, 3553, 6408, 1, 1);
+        LegacyOpenGlTexture2D discarded$0 = new LegacyOpenGlTexture2D(this, 3553, 6408, 1, 1);
+        LegacyOpenGlTexture2D discarded$3 = new LegacyOpenGlTexture2D(this, 3553, 6408, 1, 1);
         if (param0 != -26394) {
           this.field_Bc = false;
         }
-        nb discarded$4 = new nb(this);
-        nb discarded$5 = new nb(this);
-        nb discarded$6 = new nb(this);
-        nb discarded$7 = new nb(this);
-        nb discarded$8 = new nb(this);
-        nb discarded$9 = new nb(this);
-        nb discarded$10 = new nb(this);
-        nb discarded$11 = new nb(this);
-        nb discarded$12 = new nb(this);
-        nb discarded$16 = new nb(this);
+        OpenGlEffectTextureData discarded$4 = new OpenGlEffectTextureData(this);
+        OpenGlEffectTextureData discarded$5 = new OpenGlEffectTextureData(this);
+        OpenGlEffectTextureData discarded$6 = new OpenGlEffectTextureData(this);
+        OpenGlEffectTextureData discarded$7 = new OpenGlEffectTextureData(this);
+        OpenGlEffectTextureData discarded$8 = new OpenGlEffectTextureData(this);
+        OpenGlEffectTextureData discarded$9 = new OpenGlEffectTextureData(this);
+        OpenGlEffectTextureData discarded$10 = new OpenGlEffectTextureData(this);
+        OpenGlEffectTextureData discarded$11 = new OpenGlEffectTextureData(this);
+        OpenGlEffectTextureData discarded$12 = new OpenGlEffectTextureData(this);
+        OpenGlEffectTextureData discarded$16 = new OpenGlEffectTextureData(this);
         if (this.field_A) {
           this.field_o = new OpenGlFramebuffer(this);
           OpenGlFramebuffer discarded$17 = new OpenGlFramebuffer(this);

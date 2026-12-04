@@ -59,7 +59,7 @@ final class BufferElementType {
         if (AccountCreationResultPanel.field_fb == ht.field_k) {
           return BoundedRandomAccessFile.field_g;
         }
-        if (nb.field_c == AccountCreationResultPanel.field_fb) {
+        if (OpenGlEffectTextureData.field_c == AccountCreationResultPanel.field_fb) {
           return OpenGlBuffer.field_j;
         }
         if (param0 != 4) {

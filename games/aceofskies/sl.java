@@ -23,7 +23,7 @@ class sl extends DefaultTextWidgetRenderer {
         if (param0 != 2765) {
           return;
         }
-        wo var1 = (wo) (RenderStateStack.field_i.removeLast(4095));
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (RenderStateStack.field_i.removeLast(4095));
         if (var1 == null) {
           throw new IllegalStateException();
         }

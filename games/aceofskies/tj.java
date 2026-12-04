@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tj extends ao {
+final class tj extends RendererTransform {
     static String field_n;
     private float field_r;
     private float field_s;
@@ -118,9 +118,9 @@ final class tj extends ao {
         wu.field_l = null;
         EditableTextField.field_z = 0;
         int var2 = RendererManager.field_f;
-        RendererManager.field_f = ah.field_s;
+        RendererManager.field_f = HardwareTurbulenceVolume.field_s;
         ul.field_r.field_j = ul.field_r.field_j + 1;
-        ah.field_s = var2;
+        HardwareTurbulenceVolume.field_s = var2;
         if (param1 == 51) {
           ul.field_r.field_e = 2;
           int var3 = 97 / ((17 - param0) / 62);

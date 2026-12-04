@@ -52,7 +52,7 @@ final class Bullet extends FlightBody {
 
     final static void requestMenu(byte obfuscationGuard, int screenId, boolean pointerSelection) {
         int var3 = -50 % ((-21 - obfuscationGuard) / 51);
-        ec.menuTransitionTicks = 0;
+        AffineTransform3D.menuTransitionTicks = 0;
         OpenGlFoamWaterReflectionEffect.nextMenuId = screenId;
         if (!(OpenGlFoamWaterReflectionEffect.nextMenuId < 0)) {
           GlyphMask.menuScreens[OpenGlFoamWaterReflectionEffect.nextMenuId].open(pointerSelection, 1);

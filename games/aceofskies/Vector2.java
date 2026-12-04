@@ -204,7 +204,7 @@ final class Vector2 {
             KeyboardEventReadIndex.field_a = ModalDialogHost.field_u;
             if (param0 > fb.field_a) {
               for (var2 = 0; var2 < 112; var2++) {
-                lp.heldKeys[var2] = false;
+                FramePresentationException.heldKeys[var2] = false;
               }
               fb.field_a = MenuInputState.field_h;
             } else {
@@ -212,10 +212,10 @@ final class Vector2 {
                 var2 = RendererBitmapFont.field_b[MenuInputState.field_h];
                 MenuInputState.field_h = 127 & MenuInputState.field_h + 1;
                 if (var2 < 0) {
-                  lp.heldKeys[~var2] = false;
+                  FramePresentationException.heldKeys[~var2] = false;
                   continue;
                 }
-                lp.heldKeys[var2] = true;
+                FramePresentationException.heldKeys[var2] = true;
               }
             }
             ModalDialogHost.field_u = SpriteState.field_w;

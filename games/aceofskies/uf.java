@@ -12,10 +12,10 @@ final class uf {
         if (param0) {
           return true;
         }
-        if (aj.field_s == null) {
+        if (OpenGlTurbulenceVolume.field_s == null) {
           return false;
         }
-        if (!aj.field_s.canUseAdaptiveSize(false)) {
+        if (!OpenGlTurbulenceVolume.field_s.canUseAdaptiveSize(false)) {
           return false;
         }
         return true;

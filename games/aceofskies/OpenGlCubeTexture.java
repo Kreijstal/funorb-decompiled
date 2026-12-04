@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class OpenGlCubeTexture extends OpenGlTexture implements HardwareCubeTexture {
-    static ia field_j;
+    static PrimitiveTopology field_j;
     static boolean field_i;
 
     public final void a(ke param0, int param1) {
@@ -101,6 +101,6 @@ final class OpenGlCubeTexture extends OpenGlTexture implements HardwareCubeTextu
 
     static {
         field_i = false;
-        field_j = new ia();
+        field_j = new PrimitiveTopology();
     }
 }

@@ -307,7 +307,7 @@ abstract class OpenGlTexture implements HardwareTexture {
           this.getGlInternalTextureFormat(true);
         }
         if (this.field_c == BufferElementType.field_h) {
-          if (wo.field_n == this.field_h) {
+          if (RasterStateSnapshot.field_n == this.field_h) {
             return 6407;
           }
           if (IterableNodeHashTable.field_g == this.field_h) {
@@ -322,11 +322,11 @@ abstract class OpenGlTexture implements HardwareTexture {
           if (this.field_h == OpenGlMaterialEffect.field_c) {
             return 6410;
           }
-          if (this.field_h == aj.field_r) {
+          if (this.field_h == OpenGlTurbulenceVolume.field_r) {
             return 6145;
           }
         } else if (this.field_c == BufferElementType.field_d) {
-          if (this.field_h == wo.field_n) {
+          if (this.field_h == RasterStateSnapshot.field_n) {
             return 34843;
           }
           if (this.field_h == IterableNodeHashTable.field_g) {
@@ -341,11 +341,11 @@ abstract class OpenGlTexture implements HardwareTexture {
           if (OpenGlMaterialEffect.field_c == this.field_h) {
             return 34847;
           }
-          if (this.field_h == aj.field_r) {
+          if (this.field_h == OpenGlTurbulenceVolume.field_r) {
             return 6145;
           }
         } else if (this.field_c == BufferElementType.field_i) {
-          if (this.field_h == wo.field_n) {
+          if (this.field_h == RasterStateSnapshot.field_n) {
             return 34837;
           }
           if (IterableNodeHashTable.field_g == this.field_h) {
@@ -360,7 +360,7 @@ abstract class OpenGlTexture implements HardwareTexture {
           if (OpenGlMaterialEffect.field_c == this.field_h) {
             return 34841;
           }
-          if (this.field_h == aj.field_r) {
+          if (this.field_h == OpenGlTurbulenceVolume.field_r) {
             return 6145;
           }
         }

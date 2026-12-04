@@ -50,7 +50,7 @@ public final class Stream {
           return;
         }
         if (this.d + this.b <= this.a) {
-          this.c.a(this.e, 0, this.d, this.b);
+          this.c.putBytes(this.e, 0, this.d, this.b);
           this.d = this.d + this.b;
           this.b = 0;
           return;

@@ -4,14 +4,14 @@
 public class dxVertexLayout extends fa {
     jagdx.IDirect3DVertexDeclaration field_d;
 
-    dxVertexLayout(HardwareDirect3DRenderer param0, pl[] param1) {
+    dxVertexLayout(HardwareDirect3DRenderer param0, PackedVertexAttributeLayout[] param1) {
         jagdx.VertexElementCollection var10 = new jagdx.VertexElementCollection(param0.field_Ic);
         int var4 = 0;
         for (int var5 = 0; param1.length > var5; var5++) {
           int var6 = 0;
-          pl var7 = param1[var5];
-          for (int var8 = 0; var8 < var7.a((byte) 90); var8++) {
-            rl var9 = var7.b(var8, -128);
+          PackedVertexAttributeLayout var7 = param1[var5];
+          for (int var8 = 0; var8 < var7.getVertexAttributeCount((byte) 90); var8++) {
+            rl var9 = var7.getVertexAttribute(var8, -128);
             if (rl.field_b == var9) {
               var10.addElement(var5, 2, 0, 0, 0, var6);
             } else if (var9 == rl.field_m) {

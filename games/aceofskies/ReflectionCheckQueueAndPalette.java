@@ -10,14 +10,14 @@ final class ReflectionCheckQueueAndPalette {
         if (OpenGlBuffer.menuActions[0] != null) {
           return false;
         }
-        za.registerMenuLayout(34, new int[]{0, 3, 22, 2, 14, 11}, 220, 210, 0, 430, (byte) -64);
-        za.registerMenuLayout(32, new int[]{1, 12, 13, 3, 7}, 160, 170, 1, 470, (byte) 107);
-        za.registerMenuLayout(32, new int[]{15, 5}, 400, 200, 2, 440, (byte) 106);
-        za.registerMenuLayout(32, new int[]{18, 6, 17}, 430, 170, 3, 470, (byte) -103);
-        za.registerMenuLayout(32, new int[]{15, 5}, 400, 260, 4, 512, (byte) -42);
-        za.registerMenuLayout(32, new int[]{2, 5}, 400, 260, 5, 498, (byte) -64);
-        za.registerMenuLayout(32, new int[]{15, 16}, 200, 110, 6, 530, (byte) -65);
-        za.registerMenuLayout(32, new int[]{12, 13, 5}, 240, 170, 7, 470, (byte) 119);
+        GraphicsMemoryHeap.registerMenuLayout(34, new int[]{0, 3, 22, 2, 14, 11}, 220, 210, 0, 430, (byte) -64);
+        GraphicsMemoryHeap.registerMenuLayout(32, new int[]{1, 12, 13, 3, 7}, 160, 170, 1, 470, (byte) 107);
+        GraphicsMemoryHeap.registerMenuLayout(32, new int[]{15, 5}, 400, 200, 2, 440, (byte) 106);
+        GraphicsMemoryHeap.registerMenuLayout(32, new int[]{18, 6, 17}, 430, 170, 3, 470, (byte) -103);
+        GraphicsMemoryHeap.registerMenuLayout(32, new int[]{15, 5}, 400, 260, 4, 512, (byte) -42);
+        GraphicsMemoryHeap.registerMenuLayout(32, new int[]{2, 5}, 400, 260, 5, 498, (byte) -64);
+        GraphicsMemoryHeap.registerMenuLayout(32, new int[]{15, 16}, 200, 110, 6, 530, (byte) -65);
+        GraphicsMemoryHeap.registerMenuLayout(32, new int[]{12, 13, 5}, 240, 170, 7, 470, (byte) 119);
         FullscreenStatusDialog.field_K = kn.bigFontMetrics.measureTextWidth((byte) 94, du.menuActionLabels[12]);
         int var1 = kn.bigFontMetrics.measureTextWidth((byte) 94, du.menuActionLabels[13]);
         if (FullscreenStatusDialog.field_K < var1) {
@@ -51,7 +51,7 @@ final class ReflectionCheckQueueAndPalette {
         if (param0 != 22847) {
           field_b = (int[]) null;
         }
-        return InteractiveWidget.b(param1, param2, 22547) & ta.a(param2, param1, (byte) 82);
+        return InteractiveWidget.b(param1, param2, 22547) & HardwareReflectionCubeMapEffect.hasMaterialFlag2048(param2, param1, (byte) 82);
     }
 
     public static void clearStaticReferences(byte param0) {

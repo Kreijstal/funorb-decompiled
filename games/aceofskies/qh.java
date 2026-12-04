@@ -5,14 +5,14 @@ final class qh {
     static String field_b;
     static String[] field_a;
 
-    final static void a(int param0, ai param1, int param2, float param3, float param4, float param5, float param6, int param7, int param8, byte[] param9, float param10, int param11, int param12, int param13) {
+    final static void a(int param0, NoisePlaneSampler param1, int param2, float param3, float param4, float param5, float param6, int param7, int param8, byte[] param9, float param10, int param11, int param12, int param13) {
         String stackIn_15_2 = null;
         String stackIn_18_2 = null;
         try {
           int var14_int = param13 * param12;
           float[] var23 = new float[var14_int];
           for (int var16 = 0; var16 < param2; var16++) {
-            param1.a(param11, 127.0f * param10, param13, param5 / (float)param8, param8, -79, param3 / (float)param13, param6 / (float)param12, 0, var23, param12);
+            param1.sampleNoisePlane(param11, 127.0f * param10, param13, param5 / (float)param8, param8, -79, param3 / (float)param13, param6 / (float)param12, 0, var23, param12);
             int var17 = param7;
             for (int var18 = 0; var18 < var14_int; var18++) {
               param9[var17] = (byte)(int)((float)param9[var17] + var23[var18]);

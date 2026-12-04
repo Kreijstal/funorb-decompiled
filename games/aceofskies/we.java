@@ -21,13 +21,13 @@ final class we {
               }
               var1 = (SoundPlayback) (di.activeSoundPlaybacks.next((byte) 103));
             }
-            if (null != ao.field_c) {
-              SoundPlayback var1Lifetime1 = (SoundPlayback) (ao.field_c.first(268435455));
+            if (null != RendererTransform.field_c) {
+              SoundPlayback var1Lifetime1 = (SoundPlayback) (RendererTransform.field_c.first(268435455));
               while (var1Lifetime1 != null) {
                 if (!var1Lifetime1.field_i.isLinked((byte) 105)) {
                   var1Lifetime1.unlink(-123);
                 }
-                var1Lifetime1 = (SoundPlayback) (ao.field_c.next((byte) 103));
+                var1Lifetime1 = (SoundPlayback) (RendererTransform.field_c.next((byte) 103));
               }
             }
           }

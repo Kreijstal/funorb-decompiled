@@ -44,9 +44,9 @@ abstract class ud extends IntrusiveNode {
             !(DraggableWidgetContainer.field_C.length >= param0)) {
             DraggableWidgetContainer.field_C = new int[param0 * 2];
           }
-          if (null == qd.field_p ||
-            !(qd.field_p.length >= param0)) {
-            qd.field_p = new int[param0 * 2];
+          if (null == TurbulenceNoiseVolume.field_p ||
+            !(TurbulenceNoiseVolume.field_p.length >= param0)) {
+            TurbulenceNoiseVolume.field_p = new int[param0 * 2];
           }
           if (null == dd.field_c ||
             !(param0 <= dd.field_c.length)) {
@@ -55,9 +55,9 @@ abstract class ud extends IntrusiveNode {
           if (param2 != 2) {
             return;
           }
-          if (ai.field_a == null ||
-            !(param0 <= ai.field_a.length)) {
-            ai.field_a = new int[param0 * 2];
+          if (NoisePlaneSampler.field_a == null ||
+            !(param0 <= NoisePlaneSampler.field_a.length)) {
+            NoisePlaneSampler.field_a = new int[param0 * 2];
           }
           if (uf.field_d == null ||
             !(param1 + param0 <= uf.field_d.length)) {
@@ -78,9 +78,9 @@ abstract class ud extends IntrusiveNode {
           DualLinkDequeIterator.field_c = new int[2 * param0];
           if (null == DraggableWidgetContainer.field_C) {
             DraggableWidgetContainer.field_C = new int[param0 * 2];
-            if (null == qd.field_p ||
-              !(qd.field_p.length >= param0)) {
-              qd.field_p = new int[param0 * 2];
+            if (null == TurbulenceNoiseVolume.field_p ||
+              !(TurbulenceNoiseVolume.field_p.length >= param0)) {
+              TurbulenceNoiseVolume.field_p = new int[param0 * 2];
             }
             if (null == dd.field_c ||
               !(param0 <= dd.field_c.length)) {
@@ -89,9 +89,9 @@ abstract class ud extends IntrusiveNode {
             if (param2 != 2) {
               return;
             }
-            if (ai.field_a == null ||
-              !(param0 <= ai.field_a.length)) {
-              ai.field_a = new int[param0 * 2];
+            if (NoisePlaneSampler.field_a == null ||
+              !(param0 <= NoisePlaneSampler.field_a.length)) {
+              NoisePlaneSampler.field_a = new int[param0 * 2];
             }
             if (uf.field_d == null ||
               !(param1 + param0 <= uf.field_d.length)) {
@@ -103,9 +103,9 @@ abstract class ud extends IntrusiveNode {
             }
           } else if (DraggableWidgetContainer.field_C.length < param0) {
             DraggableWidgetContainer.field_C = new int[param0 * 2];
-            if (null == qd.field_p ||
-              !(qd.field_p.length >= param0)) {
-              qd.field_p = new int[param0 * 2];
+            if (null == TurbulenceNoiseVolume.field_p ||
+              !(TurbulenceNoiseVolume.field_p.length >= param0)) {
+              TurbulenceNoiseVolume.field_p = new int[param0 * 2];
             }
             if (null == dd.field_c ||
               !(param0 <= dd.field_c.length)) {
@@ -114,9 +114,9 @@ abstract class ud extends IntrusiveNode {
             if (param2 != 2) {
               return;
             }
-            if (ai.field_a == null ||
-              !(param0 <= ai.field_a.length)) {
-              ai.field_a = new int[param0 * 2];
+            if (NoisePlaneSampler.field_a == null ||
+              !(param0 <= NoisePlaneSampler.field_a.length)) {
+              NoisePlaneSampler.field_a = new int[param0 * 2];
             }
             if (uf.field_d == null ||
               !(param1 + param0 <= uf.field_d.length)) {
@@ -127,9 +127,9 @@ abstract class ud extends IntrusiveNode {
               sg.field_a = new boolean[2 * param0];
             }
           } else {
-            if (null == qd.field_p ||
-              !(qd.field_p.length >= param0)) {
-              qd.field_p = new int[param0 * 2];
+            if (null == TurbulenceNoiseVolume.field_p ||
+              !(TurbulenceNoiseVolume.field_p.length >= param0)) {
+              TurbulenceNoiseVolume.field_p = new int[param0 * 2];
             }
             if (null == dd.field_c ||
               !(param0 <= dd.field_c.length)) {
@@ -138,9 +138,9 @@ abstract class ud extends IntrusiveNode {
             if (param2 != 2) {
               return;
             }
-            if (ai.field_a == null ||
-              !(param0 <= ai.field_a.length)) {
-              ai.field_a = new int[param0 * 2];
+            if (NoisePlaneSampler.field_a == null ||
+              !(param0 <= NoisePlaneSampler.field_a.length)) {
+              NoisePlaneSampler.field_a = new int[param0 * 2];
             }
             if (uf.field_d == null ||
               !(param1 + param0 <= uf.field_d.length)) {
@@ -158,9 +158,9 @@ abstract class ud extends IntrusiveNode {
             !(DraggableWidgetContainer.field_C.length >= param0)) {
             DraggableWidgetContainer.field_C = new int[param0 * 2];
           }
-          if (null == qd.field_p ||
-            !(qd.field_p.length >= param0)) {
-            qd.field_p = new int[param0 * 2];
+          if (null == TurbulenceNoiseVolume.field_p ||
+            !(TurbulenceNoiseVolume.field_p.length >= param0)) {
+            TurbulenceNoiseVolume.field_p = new int[param0 * 2];
           }
           if (null == dd.field_c ||
             !(param0 <= dd.field_c.length)) {
@@ -169,9 +169,9 @@ abstract class ud extends IntrusiveNode {
           if (param2 != 2) {
             return;
           }
-          if (ai.field_a == null ||
-            !(param0 <= ai.field_a.length)) {
-            ai.field_a = new int[param0 * 2];
+          if (NoisePlaneSampler.field_a == null ||
+            !(param0 <= NoisePlaneSampler.field_a.length)) {
+            NoisePlaneSampler.field_a = new int[param0 * 2];
           }
           if (uf.field_d == null) {
             uf.field_d = new int[2 * (param1 + param0)];
@@ -193,9 +193,9 @@ abstract class ud extends IntrusiveNode {
         } else {
           if (null == DraggableWidgetContainer.field_C) {
             DraggableWidgetContainer.field_C = new int[param0 * 2];
-            if (null == qd.field_p ||
-              !(qd.field_p.length >= param0)) {
-              qd.field_p = new int[param0 * 2];
+            if (null == TurbulenceNoiseVolume.field_p ||
+              !(TurbulenceNoiseVolume.field_p.length >= param0)) {
+              TurbulenceNoiseVolume.field_p = new int[param0 * 2];
             }
             if (null == dd.field_c ||
               !(param0 <= dd.field_c.length)) {
@@ -204,18 +204,18 @@ abstract class ud extends IntrusiveNode {
             if (param2 != 2) {
               return;
             }
-            if (ai.field_a == null ||
-              !(param0 <= ai.field_a.length)) {
-              ai.field_a = new int[param0 * 2];
+            if (NoisePlaneSampler.field_a == null ||
+              !(param0 <= NoisePlaneSampler.field_a.length)) {
+              NoisePlaneSampler.field_a = new int[param0 * 2];
             }
             if (uf.field_d == null ||
               !(param1 + param0 <= uf.field_d.length)) {
               uf.field_d = new int[2 * (param1 + param0)];
             }
           } else if (DraggableWidgetContainer.field_C.length >= param0) {
-            if (null == qd.field_p ||
-              !(qd.field_p.length >= param0)) {
-              qd.field_p = new int[param0 * 2];
+            if (null == TurbulenceNoiseVolume.field_p ||
+              !(TurbulenceNoiseVolume.field_p.length >= param0)) {
+              TurbulenceNoiseVolume.field_p = new int[param0 * 2];
             }
             if (null == dd.field_c ||
               !(param0 <= dd.field_c.length)) {
@@ -224,9 +224,9 @@ abstract class ud extends IntrusiveNode {
             if (param2 != 2) {
               return;
             }
-            if (ai.field_a == null ||
-              !(param0 <= ai.field_a.length)) {
-              ai.field_a = new int[param0 * 2];
+            if (NoisePlaneSampler.field_a == null ||
+              !(param0 <= NoisePlaneSampler.field_a.length)) {
+              NoisePlaneSampler.field_a = new int[param0 * 2];
             }
             if (uf.field_d == null ||
               !(param1 + param0 <= uf.field_d.length)) {
@@ -234,9 +234,9 @@ abstract class ud extends IntrusiveNode {
             }
           } else {
             DraggableWidgetContainer.field_C = new int[param0 * 2];
-            if (null == qd.field_p ||
-              !(qd.field_p.length >= param0)) {
-              qd.field_p = new int[param0 * 2];
+            if (null == TurbulenceNoiseVolume.field_p ||
+              !(TurbulenceNoiseVolume.field_p.length >= param0)) {
+              TurbulenceNoiseVolume.field_p = new int[param0 * 2];
             }
             if (null == dd.field_c ||
               !(param0 <= dd.field_c.length)) {
@@ -245,9 +245,9 @@ abstract class ud extends IntrusiveNode {
             if (param2 != 2) {
               return;
             }
-            if (ai.field_a == null ||
-              !(param0 <= ai.field_a.length)) {
-              ai.field_a = new int[param0 * 2];
+            if (NoisePlaneSampler.field_a == null ||
+              !(param0 <= NoisePlaneSampler.field_a.length)) {
+              NoisePlaneSampler.field_a = new int[param0 * 2];
             }
             if (uf.field_d == null ||
               !(param1 + param0 <= uf.field_d.length)) {

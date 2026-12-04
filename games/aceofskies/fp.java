@@ -26,14 +26,14 @@ final class fp extends IntrusiveNode {
             try {
               MidiNote.field_l = new BufferedSocket((java.net.Socket) (MenuInputState.field_b.result), ConfirmedEmailAvailabilityValidator.field_j);
               CipherPacketBuffer var4 = IntKeyLookup.incomingPacket;
-              q.outgoingPacket.position = 0;
+              LegacyOpenGlCubeTexture.outgoingPacket.position = 0;
               var4.position = 0;
               int stackIn_11_0 = (!param1) ? -1 : -2;
               ScoreSubmission.field_l = stackIn_11_0;
               kg.field_b = stackIn_11_0;
               AlphaWidgetContainer.field_w = stackIn_11_0;
               ca.field_f = qa.field_b;
-              tr.a(q.outgoingPacket, ut.field_a, id.field_d, ko.field_f, 0);
+              tr.a(LegacyOpenGlCubeTexture.outgoingPacket, ut.field_a, id.field_d, ko.field_f, 0);
               AccountServiceResult.a(-34, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               Throwable decompiledCaughtException = decompiledCaughtParameter0;

@@ -28,7 +28,7 @@ final class se {
           if (var2 == 0) {
             if (HardwareRendererNativeHeap.field_g == null) {
               HardwareRendererNativeHeap.field_g = new SecondaryKeyHashTable(128);
-              hl.field_a = 0;
+              OpenGlVertexAttributeDescription.field_a = 0;
             }
             boolean stackIn_15_0 = !(1 != var1.readUnsignedByte(-60));
             boolean var3_int = stackIn_15_0;
@@ -51,8 +51,8 @@ final class se {
             if (var5 == null) {
               var5 = new cl();
               HardwareRendererNativeHeap.field_g.put(var5, (long)var7.hashCode(), (byte) 56);
-              int fieldTemp$0 = hl.field_a;
-              hl.field_a = hl.field_a + 1;
+              int fieldTemp$0 = OpenGlVertexAttributeDescription.field_a;
+              OpenGlVertexAttributeDescription.field_a = OpenGlVertexAttributeDescription.field_a + 1;
               var5.field_cb = fieldTemp$0;
               nh.field_d.addLast(75, var5);
             }
@@ -81,12 +81,12 @@ final class se {
             Object var3 = var1.readNullTerminatedText(-17883);
             ul.field_s = ((String) (var3)).intern();
             int var4 = var1.readUnsignedByte(-46);
-            lg.a(var4, 2);
+            RidgedNoiseVolume.a(var4, 2);
             return;
           }
           if (null == RasterBuffer.field_a) {
             RasterBuffer.field_a = new SecondaryKeyHashTable(128);
-            wo.field_o = 0;
+            RasterStateSnapshot.field_o = 0;
           }
           Object var3Lifetime1 = var1.readNullTerminatedText(-17883);
           if (((String) (var3Lifetime1)).equals("")) {
@@ -104,8 +104,8 @@ final class se {
           if (var6_ref == null) {
             var6_ref = new cl();
             RasterBuffer.field_a.put(var6_ref, (long)vu.normalizePlayerName(126, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), (byte) 56);
-            int fieldTemp$1 = wo.field_o;
-            wo.field_o = wo.field_o + 1;
+            int fieldTemp$1 = RasterStateSnapshot.field_o;
+            RasterStateSnapshot.field_o = RasterStateSnapshot.field_o + 1;
             var6_ref.field_cb = fieldTemp$1;
             SoundPlayback.field_f.addLast(71, var6_ref);
           }

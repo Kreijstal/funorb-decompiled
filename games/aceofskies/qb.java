@@ -59,7 +59,7 @@ final class qb extends DefaultTextWidgetRenderer {
     private qb(int param0, int param1, int param2) {
         this.field_q = param0;
         this.field_n = param2;
-        this.field_r = u.field_i;
+        this.field_r = HardwareAnimatedVolumeEffect.field_i;
         this.field_p = param1;
         this.field_i = b.field_c;
     }

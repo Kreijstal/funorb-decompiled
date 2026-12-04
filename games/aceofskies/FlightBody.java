@@ -201,7 +201,7 @@ class FlightBody {
             nh.field_a = param5;
           }
           DraggableWidgetContainer.field_C[DiskArchiveRequest.field_w] = param4;
-          qd.field_p[DiskArchiveRequest.field_w] = param0;
+          TurbulenceNoiseVolume.field_p[DiskArchiveRequest.field_w] = param0;
           dd.field_c[DiskArchiveRequest.field_w] = param3;
           int var6 = param0 + param4 + param3;
           if (0 == var6) {
@@ -210,7 +210,7 @@ class FlightBody {
             stackIn_25_0 = param4 * 1000 / var6;
           }
           int var7 = stackIn_25_0;
-          ai.field_a[DiskArchiveRequest.field_w] = var7;
+          NoisePlaneSampler.field_a[DiskArchiveRequest.field_w] = var7;
           if (nh.field_a > var7) {
             nh.field_a = var7;
           }
@@ -226,7 +226,7 @@ class FlightBody {
           nh.field_a = param5;
         }
         DraggableWidgetContainer.field_C[DiskArchiveRequest.field_w] = param4;
-        qd.field_p[DiskArchiveRequest.field_w] = param0;
+        TurbulenceNoiseVolume.field_p[DiskArchiveRequest.field_w] = param0;
         dd.field_c[DiskArchiveRequest.field_w] = param3;
         int var6Lifetime1 = param0 + param4 + param3;
         if (0 == var6Lifetime1) {
@@ -235,7 +235,7 @@ class FlightBody {
           stackIn_10_0 = param4 * 1000 / var6Lifetime1;
         }
         int var7Lifetime1 = stackIn_10_0;
-        ai.field_a[DiskArchiveRequest.field_w] = var7Lifetime1;
+        NoisePlaneSampler.field_a[DiskArchiveRequest.field_w] = var7Lifetime1;
         if (nh.field_a > var7Lifetime1) {
           nh.field_a = var7Lifetime1;
         }

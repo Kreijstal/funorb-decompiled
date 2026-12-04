@@ -65,7 +65,7 @@ final class bu {
           if (param2.length() == 0) {
             return true;
           }
-          if (ol.a(param2, -124, param1)) {
+          if (SeededGradientNoiseSampler.a(param2, -124, param1)) {
             return false;
           }
           if (NanoFrameTimer.a(param1, param2, (byte) 52)) {

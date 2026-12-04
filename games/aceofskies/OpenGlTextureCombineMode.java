@@ -60,8 +60,8 @@ final class OpenGlTextureCombineMode {
           AgeValidator.field_f.snapAndPruneDialogs(0);
         }
         int var1 = -41 % ((param0 + 56) / 53);
-        if (null != fu.field_d) {
-          fu.field_d.freezeNormalProgressAnimation(-116);
+        if (null != OpenGlVertexBufferObject.field_d) {
+          OpenGlVertexBufferObject.field_d.freezeNormalProgressAnimation(-116);
         }
         RenderStateSnapshot.resetTooltip(0);
     }

@@ -155,7 +155,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           } else if (param1 == 4) {
             var7.addActionButton(8, (byte) 101, OpenGlVolumeTexture.field_n);
           } else if (param1 == 6) {
-            var7.addActionButton(9, (byte) -124, ao.field_d);
+            var7.addActionButton(9, (byte) -124, RendererTransform.field_d);
           } else if (param1 == 9) {
             var7.addListenerButton((WidgetEventListener) (this), 17547, AgeValidator.field_g);
           }

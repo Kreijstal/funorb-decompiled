@@ -38,7 +38,7 @@ final class qq {
         du.menuActionLabels[4] = DiskCacheWorker.field_b;
         du.menuActionLabels[11] = OpenGlReflectionCubeMapEffect.field_h;
         du.menuActionLabels[0] = HighscoreNameEntry.field_c;
-        du.menuActionLabels[16] = q.field_l;
+        du.menuActionLabels[16] = LegacyOpenGlCubeTexture.field_l;
         du.menuActionLabels[1] = s.field_h;
         du.menuActionLabels[12] = ByteStorage.field_a;
         du.menuActionLabels[6] = ViewportSizingController.field_i;
@@ -48,7 +48,7 @@ final class qq {
         du.menuActionLabels[7] = ic.field_a;
         du.menuActionLabels[3] = me.field_a;
         du.menuActionLabels[13] = NetworkGameClient.field_C;
-        du.menuActionLabels[2] = od.field_v;
+        du.menuActionLabels[2] = OpenGlRidgedNoiseVolume.field_v;
         du.menuActionLabels[17] = ve.field_a;
         du.menuActionLabels[19] = iu.field_f;
         du.menuActionLabels[8] = tq.field_e[0];

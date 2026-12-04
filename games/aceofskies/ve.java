@@ -14,12 +14,12 @@ final class ve {
         }
         if (!param0) {
           ve.a((byte) -55, 101);
-          if (AccountCreationResultPanel.field_fb == nb.field_c) {
+          if (AccountCreationResultPanel.field_fb == OpenGlEffectTextureData.field_c) {
             return ModalDialog.field_x.b(2);
           }
           return se.field_a;
         }
-        if (AccountCreationResultPanel.field_fb == nb.field_c) {
+        if (AccountCreationResultPanel.field_fb == OpenGlEffectTextureData.field_c) {
           return ModalDialog.field_x.b(2);
         }
         return se.field_a;

@@ -4,9 +4,9 @@
 package jagdx;
 
 public class IDirect3D extends jaclib.peer.IUnknown {
-    private jaclib.peer.qt a;
+    private jaclib.peer.PeerReferenceTracker a;
 
-    private IDirect3D(jaclib.peer.qt param0) {
+    private IDirect3D(jaclib.peer.PeerReferenceTracker param0) {
         super(param0);
         this.a = param0;
     }
@@ -24,19 +24,19 @@ public class IDirect3D extends jaclib.peer.IUnknown {
     public final jagdx.IDirect3DDevice a(int param0, int param1, java.awt.Canvas param2, int param3, jagdx.D3DPRESENT_PARAMETERS param4) {
         jagdx.IDirect3DDevice var6 = new jagdx.IDirect3DDevice(this.a);
         int var7 = this._CreateDevice(param0, param1, param2, param3, param4, var6);
-        if (!jagdx.gf.a(-1, var7)) {
+        if (!jagdx.HResult.failed(-1, var7)) {
           return var6;
         }
-        throw new jagdx.ie(String.valueOf(var7));
+        throw new jagdx.Direct3DException(String.valueOf(var7));
     }
 
     public final native int CheckDepthStencilMatch(int param0, int param1, int param2, int param3, int param4);
 
-    public final static jagdx.IDirect3D a(int param0, jaclib.peer.qt param1) {
+    public final static jagdx.IDirect3D a(int param0, jaclib.peer.PeerReferenceTracker param1) {
         jagdx.IDirect3D var2 = new jagdx.IDirect3D(param1);
         int var3 = jagdx.IDirect3D._Direct3DCreate(param0, var2);
-        if (jagdx.gf.a(-1, var3)) {
-          throw new jagdx.ie(String.valueOf(var3));
+        if (jagdx.HResult.failed(-1, var3)) {
+          throw new jagdx.Direct3DException(String.valueOf(var3));
         }
         return var2;
     }
@@ -52,9 +52,9 @@ public class IDirect3D extends jaclib.peer.IUnknown {
     public final jagdx.D3DCAPS a(int param0, int param1) {
         jagdx.D3DCAPS var3 = new jagdx.D3DCAPS();
         int var4 = this._GetDeviceCaps(param0, param1, var3);
-        if (!jagdx.gf.a(-1, var4)) {
+        if (!jagdx.HResult.failed(-1, var4)) {
           return var3;
         }
-        throw new jagdx.ie(String.valueOf(var4));
+        throw new jagdx.Direct3DException(String.valueOf(var4));
     }
 }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class HardwareRendererNativeHeap extends za {
+final class HardwareRendererNativeHeap extends GraphicsMemoryHeap {
     jaclib.memory.heap.NativeHeap field_h;
     static SecondaryKeyHashTable field_g;
     static int[] field_i;

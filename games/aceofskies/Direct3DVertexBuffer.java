@@ -41,7 +41,7 @@ final class Direct3DVertexBuffer implements HardwareVertexBuffer {
         return stackIn_18_0;
     }
 
-    public final void a(int param0) {
+    public final void releaseBuffer(int param0) {
         if (null != this.buffer) {
           this.buffer.a(1618);
           this.buffer = null;
@@ -66,7 +66,7 @@ final class Direct3DVertexBuffer implements HardwareVertexBuffer {
 
     public final boolean a(byte param0) {
         if (this.locked) {
-          if (jagdx.gf.a((byte) 73, this.buffer.Unlock())) {
+          if (jagdx.HResult.succeeded((byte) 73, this.buffer.Unlock())) {
             this.locked = false;
             return true;
           }
@@ -87,7 +87,7 @@ final class Direct3DVertexBuffer implements HardwareVertexBuffer {
         }
         param0 = param0 & this.dynamic;
         if (!this.locked) {
-          if (jagdx.gf.a((byte) 124, this.buffer.Lock(0, this.allocatedSize, param0 ? 8192 : 0, this.renderer.field_vc))) {
+          if (jagdx.HResult.succeeded((byte) 124, this.buffer.Lock(0, this.allocatedSize, param0 ? 8192 : 0, this.renderer.field_vc))) {
             this.locked = true;
             return (jaclib.memory.Buffer) ((Object) this.renderer.field_vc);
           }

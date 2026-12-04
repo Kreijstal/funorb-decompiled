@@ -99,7 +99,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             fa.field_b = sc.a(false, 4);
           }
           if (fa.field_b.field_g) {
-            r.field_n = r.field_n & ~fa.field_b.field_e;
+            NativeResourceNodeBase.field_n = NativeResourceNodeBase.field_n & ~fa.field_b.field_e;
             DraggableWidgetContainer.field_D = DraggableWidgetContainer.field_D | fa.field_b.field_e;
             InstrumentPatch.field_p = true;
             fa.field_b = null;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class OpenGlSpriteTexture extends nr {
+final class OpenGlSpriteTexture extends LegacyOpenGlTexture2D {
     int field_q;
     int field_o;
     float field_r;

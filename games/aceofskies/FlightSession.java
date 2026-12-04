@@ -808,7 +808,7 @@ final class FlightSession {
         boolean var5 = (AceOfSkies.obfuscationControl);
         try {
           this.alternateMusicActive = false;
-          lm.a(40, tg.musicTracks[1], true, (byte) -58);
+          HardwareQuadBuffers.a(40, tg.musicTracks[1], true, (byte) -58);
           this.gameMusic = DualLinkNode.field_e.field_s;
           this.musicLayerPresetIndex = 0;
           this.setMusicLayersImmediately(11154);
@@ -841,7 +841,7 @@ final class FlightSession {
           BufferedRandomAccessFile.playerDefinition.maximumHitPoints = MidiNoteMask.basePlayerDefinition.maximumHitPoints;
           this.displayedScore = 0;
           BufferedRandomAccessFile.playerDefinition.fireInterval = MidiNoteMask.basePlayerDefinition.fireInterval;
-          r.field_n = 0;
+          NativeResourceNodeBase.field_n = 0;
           this.speedUpgradeLevel = 0;
           this.displayedMultiplier = 1;
           BufferedRandomAccessFile.playerDefinition.heatReduction = MidiNoteMask.basePlayerDefinition.heatReduction;
@@ -1067,7 +1067,7 @@ final class FlightSession {
               if (var6 < 1) {
                 return;
               }
-              RenderStateStack.playRandomSample(lp.field_g, var6, 23187);
+              RenderStateStack.playRandomSample(FramePresentationException.field_g, var6, 23187);
               this.removeBullet(42, var3_int);
               var3_int--;
             }
@@ -1399,7 +1399,7 @@ final class FlightSession {
               return;
             }
             if (this.debugControlsEnabled &&
-              lp.heldKeys[81]) {
+              FramePresentationException.heldKeys[81]) {
               if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 5) {
                 tt.field_a = true;
                 this.manualMusicLayers = false;
@@ -1480,7 +1480,7 @@ final class FlightSession {
               }
               if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 49) {
                 tt.field_a = true;
-                int discarded$1 = this.spawnAircraft((byte) -123, ju.field_k, 1, 0);
+                int discarded$1 = this.spawnAircraft((byte) -123, LegacyOpenGlTexture1D.field_k, 1, 0);
               }
               if (OpenGlAnimatedTextureProgramEffect.lastKeyCode == 41) {
                 tt.field_a = true;
@@ -2000,7 +2000,7 @@ final class FlightSession {
                           if (OpenGlIndexBuffer.field_u == waveAircraft.definition) {
                             var9++;
                           }
-                          if (ju.field_k == waveAircraft.definition) {
+                          if (LegacyOpenGlTexture1D.field_k == waveAircraft.definition) {
                             var5Lifetime1++;
                           }
                           var4++;
@@ -2016,7 +2016,7 @@ final class FlightSession {
                         if (var9 > 0 &&
                           !this.alternateMusicActive) {
                           this.alternateMusicActive = true;
-                          lm.a(20, tg.musicTracks[2], true, (byte) -106);
+                          HardwareQuadBuffers.a(20, tg.musicTracks[2], true, (byte) -106);
                           int var10_int = 0;
                           while (var10_int < 16) {
                             DualLinkNode.field_e.field_s.setChannelGain((byte) -119, 256, var10_int);
@@ -2031,7 +2031,7 @@ final class FlightSession {
                         if (decompiledFrameRemainder0 && decompiledFrameCompleted5 && (var9 == 0 &&
                           this.alternateMusicActive)) {
                           this.alternateMusicActive = false;
-                          lm.a(20, tg.musicTracks[1], true, (byte) 115);
+                          HardwareQuadBuffers.a(20, tg.musicTracks[1], true, (byte) 115);
                           this.setMusicLayersImmediately(11154);
                         }
                         if (~var4 != ~var5Lifetime1) {
@@ -2152,7 +2152,7 @@ final class FlightSession {
                   if (decompiledFrameRemainder1) {
                     if (5 > var4 &&
                       (2 & DraggableWidgetContainer.field_D) != 0) {
-                      int discarded$3 = this.spawnAircraft((byte) 116, ju.field_k, 1, 0);
+                      int discarded$3 = this.spawnAircraft((byte) 116, LegacyOpenGlTexture1D.field_k, 1, 0);
                       decompiledFrameRemainder1 = ((obfuscationControl));
                     }
                     if (decompiledFrameRemainder1) {
@@ -2786,23 +2786,23 @@ final class FlightSession {
               int var3_int = this.computeSpatialVolume(this.playerAircraft.position, 200, aircraft.position);
               if (var3_int > 0) {
                 if (OpenGlIndexBuffer.field_u == aircraft.definition) {
-                  gg.a(kn.field_c[5], var3_int, -27227);
+                  FixedPointNoiseVolumeGenerator.a(kn.field_c[5], var3_int, -27227);
                   if (var4) {
                     if (ModalDialog.field_y == aircraft.definition) {
-                      gg.a(kn.field_c[3], var3_int, -27227);
-                      gg.a(kn.field_c[qq.a(20, 3)], var3_int, -27227);
+                      FixedPointNoiseVolumeGenerator.a(kn.field_c[3], var3_int, -27227);
+                      FixedPointNoiseVolumeGenerator.a(kn.field_c[qq.a(20, 3)], var3_int, -27227);
                     } else {
-                      gg.a(kn.field_c[qq.a(20, 3)], var3_int, -27227);
+                      FixedPointNoiseVolumeGenerator.a(kn.field_c[qq.a(20, 3)], var3_int, -27227);
                     }
                   }
                 } else {
                   boolean decompiledSharedTail0 = (ModalDialog.field_y != aircraft.definition);
                   if (!decompiledSharedTail0) {
-                    gg.a(kn.field_c[3], var3_int, -27227);
+                    FixedPointNoiseVolumeGenerator.a(kn.field_c[3], var3_int, -27227);
                     decompiledSharedTail0 = ((var4));
                   }
                   if (decompiledSharedTail0) {
-                    gg.a(kn.field_c[qq.a(20, 3)], var3_int, -27227);
+                    FixedPointNoiseVolumeGenerator.a(kn.field_c[qq.a(20, 3)], var3_int, -27227);
                   }
                 }
               }
@@ -2856,7 +2856,7 @@ final class FlightSession {
             ql.activeHighscoreQuery = null;
             int stackIn_19_0 = (!this.arcadeMode) ? 0 : 1;
             OpenGlNormalMapGenerator.highscoreMode = stackIn_19_0;
-            if (0 == r.field_n) {
+            if (0 == NativeResourceNodeBase.field_n) {
               Bullet.requestMenu((byte) -105, 2, screenFlag);
               decompiledFrameRemainder0 = ((var5));
             }
@@ -2879,7 +2879,7 @@ final class FlightSession {
           } else {
             Bullet.requestMenu((byte) -86, 0, screenFlag);
           }
-          lm.a(40, tg.musicTracks[0], true, (byte) -84);
+          HardwareQuadBuffers.a(40, tg.musicTracks[0], true, (byte) -84);
           int var4_int = 0;
           while (var4_int < 16) {
             DualLinkNode.field_e.field_s.setChannelGain((byte) -126, 256, var4_int);
@@ -2905,9 +2905,9 @@ final class FlightSession {
         try {
           int var4_int = -insetOffset + 64;
           int var5 = -64 + NetworkArchiveRequest.field_w + insetOffset;
-          ec.radarSprites[0].draw(3 - insetOffset, insetOffset + (-126 + NetworkArchiveRequest.field_w));
+          AffineTransform3D.radarSprites[0].draw(3 - insetOffset, insetOffset + (-126 + NetworkArchiveRequest.field_w));
           int var6 = 7 * -this.simulationTick & 511;
-          ec.radarSprites[1].a((float)var4_int, (float)var5, 4096, 65536 * var6 / 511);
+          AffineTransform3D.radarSprites[1].a((float)var4_int, (float)var5, 4096, 65536 * var6 / 511);
           if (obfuscationGuard != 16711935) {
             return;
           }
@@ -2966,7 +2966,7 @@ final class FlightSession {
                           decompiledFrameRemainder0 = ((var18));
                         }
                         if (decompiledFrameRemainder0) {
-                          if (var9_ref_md.definition != ju.field_k) {
+                          if (var9_ref_md.definition != LegacyOpenGlTexture1D.field_k) {
                             if (var9_ref_md.definition == OpenGlIndexBuffer.field_u) {
                               var14 = 5;
                               var15 = var12 << 24 | 65535;
@@ -3209,7 +3209,7 @@ final class FlightSession {
             OpenGlTransparentWaterEffect.a(251, (byte) 111, 4);
           }
           boolean decompiledFrameCompleted0 = true;
-          this.queueTimedHudMessage(50, (byte) -86, 65280, ae.upgradeLabels[upgradeCode]);
+          this.queueTimedHudMessage(50, (byte) -86, 65280, HardwareTextureFallbackEffect.upgradeLabels[upgradeCode]);
           if (!this.arcadeMode) {
             int particleIndex = 0;
             while (particleIndex < 80) {
@@ -3240,8 +3240,8 @@ final class FlightSession {
           }
           this.controlTick = this.controlTick + 1;
           if (!this.attractMode) {
-            if (lp.heldKeys[96] &&
-              !lp.heldKeys[97]) {
+            if (FramePresentationException.heldKeys[96] &&
+              !FramePresentationException.heldKeys[97]) {
               this.playerAircraft.turn(this.playerAircraft.definition.turnRate, (byte) 25);
               this.playerAircraft.bankOffset = this.playerAircraft.bankOffset + 2;
               if (16 < this.playerAircraft.bankOffset) {
@@ -3266,8 +3266,8 @@ final class FlightSession {
               }
               this.leftHeldLastTick = false;
             }
-            if (lp.heldKeys[97] &&
-              !lp.heldKeys[96]) {
+            if (FramePresentationException.heldKeys[97] &&
+              !FramePresentationException.heldKeys[96]) {
               this.playerAircraft.turn(-this.playerAircraft.definition.turnRate, (byte) 25);
               this.playerAircraft.bankOffset = this.playerAircraft.bankOffset - 2;
               if (this.playerAircraft.bankOffset < -16) {
@@ -3292,8 +3292,8 @@ final class FlightSession {
               }
               this.rightHeldLastTick = false;
             }
-            if (!lp.heldKeys[83] &&
-              !lp.heldKeys[82]) {
+            if (!FramePresentationException.heldKeys[83] &&
+              !FramePresentationException.heldKeys[82]) {
               this.overheatFireLatch = false;
               if (obfuscationControl) {
                 boolean stackIn_67_1 = this.overheatFireLatch;
@@ -3703,7 +3703,7 @@ final class FlightSession {
     final static boolean d(int param0) {
         try {
           if (param0 <= -56) {
-            boolean stackIn_7_0 = (nb.field_c == AccountCreationResultPanel.field_fb);
+            boolean stackIn_7_0 = (OpenGlEffectTextureData.field_c == AccountCreationResultPanel.field_fb);
             return stackIn_7_0;
           }
           return false;
@@ -3740,7 +3740,7 @@ final class FlightSession {
           }
           if (selectedType == 4 &&
             !obfuscationControl) {
-            AircraftDefinition stackIn_40_0 = ju.field_k;
+            AircraftDefinition stackIn_40_0 = LegacyOpenGlTexture1D.field_k;
             return stackIn_40_0;
           }
           if (selectedType == 5) {
@@ -3939,7 +3939,7 @@ final class FlightSession {
             remainingPickupBudget = this.spawnAircraft((byte) -128, OpenGlIndexBuffer.field_u, waveComposition[5], remainingPickupBudget);
           }
           if (waveComposition[4] > 0) {
-            remainingPickupBudget = this.spawnAircraft((byte) -118, ju.field_k, waveComposition[4], remainingPickupBudget);
+            remainingPickupBudget = this.spawnAircraft((byte) -118, LegacyOpenGlTexture1D.field_k, waveComposition[4], remainingPickupBudget);
           }
           if (waveComposition[3] > 0) {
             int stackIn_20_1 = -127;

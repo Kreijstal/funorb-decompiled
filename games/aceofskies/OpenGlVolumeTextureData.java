@@ -20,23 +20,23 @@ final class OpenGlVolumeTextureData {
 
     final static void initializeOpenGlVolumeTextureData(int param0) {
         if (OpenGlRenderer.field_r == null) {
-          lr var1 = new lr();
-          byte[] var3 = var1.a(128, 128, (byte) -120, 16);
+          OpaqueRidgedNoiseVolume var1 = new OpaqueRidgedNoiseVolume();
+          byte[] var3 = var1.buildOpaqueRidgedVolume(128, 128, (byte) -120, 16);
           OpenGlRenderer.field_r = sf.a(false, -137, var3);
         }
         if (param0 <= -50) {
-          if (null == lg.field_l) {
-            ah var1_ref = new ah();
-            byte[] var4 = var1_ref.a(128, 16, 128, (byte) 118);
-            lg.field_l = sf.a(false, -137, var4);
+          if (null == RidgedNoiseVolume.field_l) {
+            HardwareTurbulenceVolume var1_ref = new HardwareTurbulenceVolume();
+            byte[] var4 = var1_ref.buildPackedTurbulenceVolume(128, 16, 128, (byte) 118);
+            RidgedNoiseVolume.field_l = sf.a(false, -137, var4);
           }
           return;
         }
         field_e = (String) null;
-        if (null == lg.field_l) {
-          ah var1_refLifetime1 = new ah();
-          byte[] var4Lifetime1 = var1_refLifetime1.a(128, 16, 128, (byte) 118);
-          lg.field_l = sf.a(false, -137, var4Lifetime1);
+        if (null == RidgedNoiseVolume.field_l) {
+          HardwareTurbulenceVolume var1_refLifetime1 = new HardwareTurbulenceVolume();
+          byte[] var4Lifetime1 = var1_refLifetime1.buildPackedTurbulenceVolume(128, 16, 128, (byte) 118);
+          RidgedNoiseVolume.field_l = sf.a(false, -137, var4Lifetime1);
         }
     }
 
@@ -47,7 +47,7 @@ final class OpenGlVolumeTextureData {
             field_c = (String) null;
           }
           CharSequence var3 = (CharSequence) ((Object) displayName);
-          boolean stackIn_3_0 = cf.normalizedPlayerName.equals(vu.normalizePlayerName(127, var3));
+          boolean stackIn_3_0 = HardwareUnlitEffect.normalizedPlayerName.equals(vu.normalizePlayerName(127, var3));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

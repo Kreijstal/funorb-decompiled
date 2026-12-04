@@ -30,7 +30,7 @@ final class OpenGlRenderbuffer extends DualLinkNode implements FramebufferAttach
         return (wc.a((byte) -101, param1, param2) | DiskCacheWorker.a(param1, param2, (byte) -84) | qh.a(param1, param2, (byte) -3)) & tt.a(param1, true, param2);
     }
 
-    public final void a(byte param0) {
+    public final void detachFramebufferAttachment(byte param0) {
         jaggl.OpenGL.glFramebufferRenderbufferEXT(this.field_n, this.field_q, 36161, 0);
         this.field_q = -1;
         this.field_n = -1;

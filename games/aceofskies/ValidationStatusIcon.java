@@ -68,11 +68,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (ms.field_c != null &&
           ms.field_c.width >= var9 &&
           var10 <= ms.field_c.height) {
-          ProxySocketConnector.a(ms.field_c, -14492);
+          ProxySocketConnector.bindSpriteAsRasterTarget(ms.field_c, -14492);
           SoftwareRasterizer.clearFramebuffer();
         } else {
           ms.field_c = new Sprite(var9, var10);
-          ProxySocketConnector.a(ms.field_c, -14492);
+          ProxySocketConnector.bindSpriteAsRasterTarget(ms.field_c, -14492);
         }
         var15.drawRotatedAbout(112, 144, var15.fullWidth << 4, var15.fullHeight << 4, -this.field_y << 10, 4096);
         sl.c(2765);
@@ -123,26 +123,26 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 String var10 = (String) null;
                 AccountRequestState.field_a = WhirlpoolHasher.a(false, (String) null, param4, OpenGlTextureCombineMode.field_b, true);
               }
-              q.outgoingPacket.position = 0;
-              q.outgoingPacket.writeByte(param2 - 1336879960, 14);
-              q.outgoingPacket.writeByte(-1336879960, AccountRequestState.field_a.a(param2 ^ -69).field_c);
+              LegacyOpenGlCubeTexture.outgoingPacket.position = 0;
+              LegacyOpenGlCubeTexture.outgoingPacket.writeByte(param2 - 1336879960, 14);
+              LegacyOpenGlCubeTexture.outgoingPacket.writeByte(-1336879960, AccountRequestState.field_a.a(param2 ^ -69).field_c);
               AccountServiceResult.a(param2 - 21, -1);
               ca.field_f = pg.field_a;
             }
             if (ca.field_f == pg.field_a &&
-              wo.a(1, true)) {
+              RasterStateSnapshot.a(1, true)) {
               int var6_int = IntKeyLookup.incomingPacket.readUnsignedByte(117);
               if (0 == var6_int) {
                 ca.field_f = qo.field_a;
               } else {
-                ca.field_f = aj.field_u;
+                ca.field_f = OpenGlTurbulenceVolume.field_u;
                 qs.field_b = var6_int;
                 ArchiveRequest.field_s = -1;
               }
               IntKeyLookup.incomingPacket.position = 0;
             }
             if (qo.field_a == ca.field_f &&
-              wo.a(8, true)) {
+              RasterStateSnapshot.a(8, true)) {
               of.field_a = IntKeyLookup.incomingPacket.readLong((byte) 90);
               IntKeyLookup.incomingPacket.position = 0;
               AceOfSkies.a(param0, param5, AccountRequestState.field_a, param3, -12209);
@@ -150,7 +150,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
             boolean decompiledFrameRemainder0 = true;
             if (ca.field_f == CacheReference.field_o &&
-              wo.a(1, true)) {
+              RasterStateSnapshot.a(1, true)) {
               int var6_intLifetime1 = IntKeyLookup.incomingPacket.readUnsignedByte(param2 ^ 63);
               fb.field_b = null;
               qs.field_b = var6_intLifetime1;
@@ -158,7 +158,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               if (var6_intLifetime1 != 0 &&
                 var6_intLifetime1 != 1) {
                 if (8 != var6_intLifetime1) {
-                  ca.field_f = aj.field_u;
+                  ca.field_f = OpenGlTurbulenceVolume.field_u;
                   ArchiveRequest.field_s = -1;
                   decompiledFrameRemainder0 = false;
                 }
@@ -205,13 +205,13 @@ final class ValidationStatusIcon extends InteractiveWidget {
               }
               fj.playerDisplayName = IntKeyLookup.incomingPacket.readNullTerminatedText(-17883);
               CharSequence var12 = (CharSequence) ((Object) fj.playerDisplayName);
-              cf.normalizedPlayerName = vu.normalizePlayerName(param2 ^ 127, var12);
+              HardwareUnlitEffect.normalizedPlayerName = vu.normalizePlayerName(param2 ^ 127, var12);
               ArchiveNetworkClient.field_c = IntKeyLookup.incomingPacket.readUnsignedByte(param2 ^ -95);
               ca.field_f = ArchiveSourceManager.field_e;
               if (AccountRequestState.field_a.a(-78) == SteeringMode.field_a) {
                 ViewportSizingController.field_k.rememberLoginMethod(EditableTextField.m(param2 + 113), (byte) 125);
               } else if (AccountRequestState.field_a.a(-87) == ds.field_e) {
-                lp.field_f.rememberLoginMethod(EditableTextField.m(111), (byte) 8);
+                FramePresentationException.field_f.rememberLoginMethod(EditableTextField.m(111), (byte) 8);
               }
               ld.field_d = false;
               if (var11 != null) {
@@ -236,7 +236,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               if (qr.field_a > 0) {
                 te.field_h = true;
               }
-              q.outgoingPacket.initializeOpcodeCipher(true, EditableTextField.field_w);
+              LegacyOpenGlCubeTexture.outgoingPacket.initializeOpcodeCipher(true, EditableTextField.field_w);
               for (int var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
                 EditableTextField.field_w[var8Lifetime1] = EditableTextField.field_w[var8Lifetime1] + 50;
               }
@@ -247,7 +247,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             if (param2 != 0) {
               field_x = (qr) null;
             }
-            if (ca.field_f == aj.field_u &&
+            if (ca.field_f == OpenGlTurbulenceVolume.field_u &&
               DisplayMode.a(0)) {
               te.b(true);
               if (qs.field_b == 7 &&

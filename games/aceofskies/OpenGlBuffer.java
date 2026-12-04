@@ -189,7 +189,7 @@ abstract class OpenGlBuffer implements HardwareBuffer {
         this.field_n = param1;
     }
 
-    void a(int param0) {
+    void releaseBuffer(int param0) {
         if (this.field_k > 0) {
           this.field_a.a(this.field_n, 9841, this.field_k);
           this.field_k = -1;
@@ -200,7 +200,7 @@ abstract class OpenGlBuffer implements HardwareBuffer {
     }
 
     protected final void finalize() throws Throwable {
-        this.a(4665);
+        this.releaseBuffer(4665);
         super.finalize();
     }
 
@@ -233,7 +233,7 @@ abstract class OpenGlBuffer implements HardwareBuffer {
     }
 
     final static void c(int param0) {
-        oj.setAppletStartupMarker(param0 ^ 26099, EditableTextField.m(124));
+        HardwareNormalCubeMapEffect.setAppletStartupMarker(param0 ^ 26099, EditableTextField.m(124));
         if (param0 != 0) {
           short[] var2 = (short[]) null;
           OpenGlBuffer.a((CipherPacketBuffer) null, (short[]) null, 101, 22);
@@ -243,9 +243,9 @@ abstract class OpenGlBuffer implements HardwareBuffer {
     final static void a(String param0, boolean param1, byte param2) {
         try {
           int var3_int = 117 % ((16 - param2) / 58);
-          ae.field_f = param1 ? true : false;
+          HardwareTextureFallbackEffect.field_f = param1 ? true : false;
           StripedProgressWidget.field_t = true;
-          InstrumentPatch.field_m = new ProgressMessageDialog(AgeValidator.field_f, b.field_c, param0, nf.field_a, ae.field_f);
+          InstrumentPatch.field_m = new ProgressMessageDialog(AgeValidator.field_f, b.field_c, param0, TextureCoordinateGenerationMode.field_a, HardwareTextureFallbackEffect.field_f);
           AgeValidator.field_f.showDialog(InstrumentPatch.field_m, 0);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "ua.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
@@ -268,7 +268,7 @@ abstract class OpenGlBuffer implements HardwareBuffer {
         field_c = new float[]{0.0f, -1.0f, 0.0f, 0.0f};
         field_h = new int[4096];
         for (int var0 = 0; var0 < 4096; var0++) {
-          field_h[var0] = it.a(var0, -1);
+          field_h[var0] = SoftwareRendererThreadContext.smoothNoiseCoordinate(var0, -1);
         }
         field_d = new GameKeyHandler();
         menuActions = new int[8][];

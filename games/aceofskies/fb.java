@@ -12,10 +12,10 @@ final class fb {
         Throwable decompiledCaughtException = null;
         Object var1 = ho.field_b;
         synchronized (var1) {
-          oj.field_g = oj.field_g + 1;
+          HardwareNormalCubeMapEffect.field_g = HardwareNormalCubeMapEffect.field_g + 1;
           vu.heldMouseButton = AccountNameAvailabilityValidator.field_g;
           ic.field_b = sj.field_a;
-          cf.field_g = qd.field_m;
+          HardwareUnlitEffect.field_g = TurbulenceNoiseVolume.field_m;
           MatchingFieldValidator.pointerMoved = si.field_b;
           si.field_b = false;
           OpenGlShaderObject.pressedMouseButton = me.field_b;

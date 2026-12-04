@@ -29,12 +29,12 @@ final class ProxyAuthenticationRequiredException extends IOException {
             String var4 = vu.normalizePlayerName(param2 + 104, param0);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!za.a((byte) 117, var4.charAt(0)) &&
-                !za.a((byte) 117, var4.charAt(-1 + var4.length()))) {
+              if (!GraphicsMemoryHeap.a((byte) 117, var4.charAt(0)) &&
+                !GraphicsMemoryHeap.a((byte) 117, var4.charAt(-1 + var4.length()))) {
                 int var5 = 0;
                 for (int var6 = 0; param0.length() > var6; var6++) {
                   int var7 = param0.charAt(var6);
-                  if (!za.a((byte) 117, (char) var7)) {
+                  if (!GraphicsMemoryHeap.a((byte) 117, (char) var7)) {
                     var5 = 0;
                   } else {
                     var5++;

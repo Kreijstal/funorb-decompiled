@@ -5,8 +5,8 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
     static DefaultTextWidgetRenderer field_j;
     private qe field_f;
     static ResourceArchive field_h;
-    private ju field_d;
-    static nf field_g;
+    private LegacyOpenGlTexture1D field_d;
+    static TextureCoordinateGenerationMode field_g;
     private si field_e;
     static String field_i;
 
@@ -35,7 +35,7 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
         String stackIn_13_2 = null;
         try {
           if (param3 != 1) {
-            field_g = (nf) null;
+            field_g = (TextureCoordinateGenerationMode) null;
           }
           int var4_int = param0.getGroupIdByName(param2, 0);
           int var5 = param0.getFileIdByName(-122, var4_int, param1);
@@ -157,7 +157,7 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
         try {
           this.field_f = param1;
           this.c((byte) 118);
-          this.field_d = new ju(this.field_a, 6406, 2, new byte[]{(byte) 0, (byte)-1}, 6406);
+          this.field_d = new LegacyOpenGlTexture1D(this.field_a, 6406, 2, new byte[]{(byte) 0, (byte)-1}, 6406);
           this.field_d.b(false, false);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "ij.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -294,7 +294,7 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
     }
 
     static {
-        field_g = new nf();
+        field_g = new TextureCoordinateGenerationMode();
         field_i = "If you do nothing the game will revert to normal view in <%0> second.";
     }
 }

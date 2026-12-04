@@ -34,7 +34,7 @@ final class AircraftDefinition {
         if (id.field_f == this) {
           return lj.aircraftEngineSamples[4];
         }
-        if (ju.field_k == this) {
+        if (LegacyOpenGlTexture1D.field_k == this) {
           return lj.aircraftEngineSamples[5];
         }
         if (this != OpenGlIndexBuffer.field_u) {
@@ -71,7 +71,7 @@ final class AircraftDefinition {
           if (id.field_f == this) {
             return hr.aircraftSprites[7];
           }
-          if (ju.field_k == this) {
+          if (LegacyOpenGlTexture1D.field_k == this) {
             return hr.aircraftSprites[5];
           }
           if (this == OpenGlIndexBuffer.field_u) {
@@ -88,7 +88,7 @@ final class AircraftDefinition {
         if (id.field_f == this) {
           return hr.aircraftSprites[7];
         }
-        if (ju.field_k == this) {
+        if (LegacyOpenGlTexture1D.field_k == this) {
           return hr.aircraftSprites[5];
         }
         if (this == OpenGlIndexBuffer.field_u) {

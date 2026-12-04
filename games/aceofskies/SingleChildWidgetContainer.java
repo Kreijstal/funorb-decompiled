@@ -23,7 +23,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         UiWidget var2 = this.field_s;
         if (param0 != 0) {
           java.awt.Canvas var3 = (java.awt.Canvas) null;
-          SingleChildWidgetContainer.a(6, (d) null, (java.awt.Canvas) null, 19, -80);
+          SingleChildWidgetContainer.a(6, (TextureProvider) null, (java.awt.Canvas) null, 19, -80);
         }
         if (var2 == null) {
           return null;
@@ -156,7 +156,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           if (var6 != 80) {
             return false;
           }
-          if (!lp.heldKeys[81]) {
+          if (!FramePresentationException.heldKeys[81]) {
             stackIn_11_0 = this.focusNextChild(-98, param3);
           } else {
             stackIn_11_0 = this.focusPreviousChild((byte) -112, param3);
@@ -289,7 +289,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static GraphicsRenderer a(int param0, d param1, java.awt.Canvas param2, int param3, int param4) {
+    final static GraphicsRenderer a(int param0, TextureProvider param1, java.awt.Canvas param2, int param3, int param4) {
         String stackIn_7_2 = null;
         String stackIn_10_2 = null;
         try {

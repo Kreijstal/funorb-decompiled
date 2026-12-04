@@ -17,7 +17,7 @@ final class uk extends IntrusiveNode {
         if (param0 != -5) {
           return true;
         }
-        return 250 < it.field_c ? true : false;
+        return 250 < SoftwareRendererThreadContext.field_c ? true : false;
     }
 
     public static void resetStaticState(int param0) {

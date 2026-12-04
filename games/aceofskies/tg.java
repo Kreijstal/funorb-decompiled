@@ -48,9 +48,9 @@ final class tg {
     final static int sampleFixedPointSine(int param0, int param1) {
         param0 = param0 & 8191;
         if (~param0 > param1) {
-          return 2048 <= param0 ? lp.field_c[-param0 + 4096] : lp.field_c[param0];
+          return 2048 <= param0 ? FramePresentationException.field_c[-param0 + 4096] : FramePresentationException.field_c[param0];
         }
-        return param0 >= 6144 ? -lp.field_c[-param0 + 8192] : -lp.field_c[-4096 + param0];
+        return param0 >= 6144 ? -FramePresentationException.field_c[-param0 + 8192] : -FramePresentationException.field_c[-4096 + param0];
     }
 
     final static boolean a(int param0) {

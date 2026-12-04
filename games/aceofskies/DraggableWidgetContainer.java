@@ -56,18 +56,18 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if (param0 != 2147483647) {
             DraggableWidgetContainer.resetDeclaredStaticState(-34);
           }
-          if (nb.field_c == AccountCreationResultPanel.field_fb) {
+          if (OpenGlEffectTextureData.field_c == AccountCreationResultPanel.field_fb) {
             return null;
           }
-          if (uk.field_j == nb.field_c &&
+          if (uk.field_j == OpenGlEffectTextureData.field_c &&
             param1.equals(OpenGlBuffer.field_j)) {
-            nb.field_c = DiskCacheWorker.field_h;
+            OpenGlEffectTextureData.field_c = DiskCacheWorker.field_h;
             AccountServiceResult stackIn_8_0 = GameAppletShell.field_l;
             return stackIn_8_0;
           }
           GameAppletShell.field_l = null;
           OpenGlBuffer.field_j = param1;
-          nb.field_c = AccountCreationResultPanel.field_fb;
+          OpenGlEffectTextureData.field_c = AccountCreationResultPanel.field_fb;
           Object stackIn_10_0 = null;
           return (AccountServiceResult) (stackIn_10_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -153,7 +153,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             ((InteractiveWidget) (this.field_s)).field_u) &&
             this.field_i == 1) {
             var5_int = -param3 + (-this.field_B + ic.field_b);
-            int var6 = -param2 + cf.field_g - this.field_A;
+            int var6 = -param2 + HardwareUnlitEffect.field_g - this.field_A;
             if (this.field_p != var5_int ||
               var6 != this.field_h) {
               this.field_h = var6;
@@ -239,7 +239,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if (var45.field_x != null &&
             1 < var45.field_f) {
             byte[] var61 = var45.field_x;
-            nr.a(IterableDualLinkDeque.field_a, false, var61, 0, 0);
+            LegacyOpenGlTexture2D.a(IterableDualLinkDeque.field_a, false, var61, 0, 0);
           } else {
             PcmOutputWorker.a(true);
           }
@@ -265,7 +265,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             }
             int var14Lifetime2 = stackIn_14_0;
             int var15 = var64[var13] * param0 + var62[var13] * param2 + param3 * var63[var13] >> 8;
-            int[] stackIn_16_0 = em.field_b;
+            int[] stackIn_16_0 = HardwareWaterTextureResources.field_b;
             stackIn_17_1 = (var15 < 0) ? (-var15) : (var15);
             int var15Lifetime2 = stackIn_16_0[stackIn_17_1];
             var14Lifetime2 = (256 - var15Lifetime2) * var14Lifetime2 >>> 8;
@@ -352,7 +352,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
               int var39 = (var30 * var36 & 16711894) >>> 8 | (var35 * var30 & -16711830) >>> 8;
               var38 = var38 + 65793 * var32;
               var39 = var39 + 65793 * var33;
-              pl.a(var37 & 255, var23, var22, var24, var27, 255 & var37 >> 8, var38 >> 8 & 255, var39 >> 16, var25, var39 & 255, var37 >> 16, 255 & var38, (var39 & 65506) >> 8, var38 >> 16, var26, false);
+              PackedVertexAttributeLayout.a(var37 & 255, var23, var22, var24, var27, 255 & var37 >> 8, var38 >> 8 & 255, var39 >> 16, var25, var39 & 255, var37 >> 16, 255 & var38, (var39 & 65506) >> 8, var38 >> 16, var26, false);
             }
             var44++;
           }

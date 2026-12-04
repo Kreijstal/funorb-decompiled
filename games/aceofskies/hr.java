@@ -21,9 +21,9 @@ abstract class hr extends or {
 
     final static void a(boolean param0, String param1, boolean param2, byte param3) {
         try {
-          gg.b((byte) -98);
+          FixedPointNoiseVolumeGenerator.b((byte) -98);
           AgeValidator.field_f.closeAllDialogs((byte) 74);
-          OpenGlMaterialEffectManager.field_b = new LoginPanel(se.field_a, (String) null, nf.field_a, param2, param0);
+          OpenGlMaterialEffectManager.field_b = new LoginPanel(se.field_a, (String) null, TextureCoordinateGenerationMode.field_a, param2, param0);
           ClientException.field_d = new StandardContentDialog(AgeValidator.field_f, OpenGlMaterialEffectManager.field_b);
           if (param3 != -61) {
             String var5 = (String) null;
@@ -35,7 +35,7 @@ abstract class hr extends or {
         }
     }
 
-    final static GraphicsRenderer a(ResourceArchive param0, d param1, int param2, int param3, java.awt.Canvas param4, int param5) {
+    final static GraphicsRenderer a(ResourceArchive param0, TextureProvider param1, int param2, int param3, java.awt.Canvas param4, int param5) {
         String stackIn_7_2 = null;
         String stackIn_10_2 = null;
         String stackIn_13_2 = null;
@@ -80,13 +80,13 @@ abstract class hr extends or {
         try {
           if (param1 != 0) {
             java.awt.Canvas var5 = (java.awt.Canvas) null;
-            hr.a((ResourceArchive) null, (d) null, -124, -29, (java.awt.Canvas) null, -9);
+            hr.a((ResourceArchive) null, (TextureProvider) null, -124, -29, (java.awt.Canvas) null, -9);
           }
-          if (null == fu.field_d) {
-            fu.field_d = new ProgressDialog(AgeValidator.field_f, uf.field_e);
-            AgeValidator.field_f.showDialog(fu.field_d, 0);
+          if (null == OpenGlVertexBufferObject.field_d) {
+            OpenGlVertexBufferObject.field_d = new ProgressDialog(AgeValidator.field_f, uf.field_e);
+            AgeValidator.field_f.showDialog(OpenGlVertexBufferObject.field_d, 0);
           }
-          fu.field_d.setProgress(param2, -111, param3, param0);
+          OpenGlVertexBufferObject.field_d.setProgress(param2, -111, param3, param0);
           SoftwareRasterizer.clearFramebuffer();
           si.a(true, -32106);
         } catch (RuntimeException runtimeException) {

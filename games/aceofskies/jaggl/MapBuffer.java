@@ -24,11 +24,11 @@ public class MapBuffer extends jaclib.memory.NativeBuffer {
     public MapBuffer() {
     }
 
-    public final void a(byte[] param0, int param1, int param2, int param3) {
+    public final void putBytes(byte[] param0, int param1, int param2, int param3) {
         if (0 == this.c) {
           throw new RuntimeException();
         }
-        super.a(param0, param1, param2, param3);
+        super.putBytes(param0, param1, param2, param3);
     }
 
     public final boolean a(int param0, int param1, int param2) {
