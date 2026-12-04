@@ -96,7 +96,7 @@ final class WidgetAppearance {
         String var8 = null;
         var6 = Vertigo2.field_L ? 1 : 0;
         try {
-          if (null != ha.field_a) {
+          if (null != LoadingProgressBar.field_a) {
             return;
           }
           MouseWheelInput.field_a = false;
@@ -104,19 +104,19 @@ final class WidgetAppearance {
             var5 = ah.field_k;
           } else {
             if (hj.field_b) {
-              var5 = qn.field_v;
+              var5 = EmailLocalPartValidation.field_v;
             } else {
               var5 = kl.field_Nb;
             }
           }
           var8 = (String) null;
           ir.setChatHeaderText((String) null, MatchSession.field_p, var5, 0, 0);
-          ha.field_a = SharedPanelAndClientSettingsResources.field_d;
+          LoadingProgressBar.field_a = SharedPanelAndClientSettingsResources.field_d;
           MaskBlendTextureFilter.field_z = TextureMaterialProperties.field_b;
           SharedPanelAndClientSettingsResources.field_d.field_B = ((QuickChatHelpPanel.field_Ib.field_B & 16711422) >> 1) + MatchSession.field_p - (8355711 & MatchSession.field_p >> 1);
           SharedPanelAndClientSettingsResources.field_d.field_H = -((16711423 & MatchSession.field_p) >> 1) + MatchSession.field_p + ((16711422 & QuickChatHelpPanel.field_Ib.field_H) >> 1);
           SharedPanelAndClientSettingsResources.field_d.field_K = MatchSession.field_p - (((16711422 & MatchSession.field_p) >> 1) - (QuickChatHelpPanel.field_Ib.field_K >> 1 & 8355711));
-          gk.field_c = new UiPanel(0L, param1);
+          SpriteArchiveAndClientClock.field_c = new UiPanel(0L, param1);
           PlayerAvatarRenderer.field_j = new UiPanel(0L, param2);
           IrregularBrickTextureFilter.field_F = new UiPanel(0L, (UiPanel) null);
           if (param0 != 12899) {
@@ -131,8 +131,8 @@ final class WidgetAppearance {
           SamplePlaybackEntry.field_o.addChildWidget(TextureMaterialProperties.field_b, 125);
           kk.field_a = new UiPanel(0L, QuickChatHelpPanel.field_Ib, AccountCreationResultPanel.field_rb);
           ConfirmedEmailAvailabilityValidator.field_s = new UiPanel(0L, QuickChatHelpPanel.field_Ib);
-          gk.field_c.addChildWidget(PlayerAvatarRenderer.field_j, 127);
-          gk.field_c.addChildWidget(IrregularBrickTextureFilter.field_F, 123);
+          SpriteArchiveAndClientClock.field_c.addChildWidget(PlayerAvatarRenderer.field_j, 127);
+          SpriteArchiveAndClientClock.field_c.addChildWidget(IrregularBrickTextureFilter.field_F, 123);
           IrregularBrickTextureFilter.field_F.addChildWidget(SamplePlaybackEntry.field_o, param0 ^ 12824);
           IrregularBrickTextureFilter.field_F.addChildWidget(kk.field_a, param0 - 12774);
           IrregularBrickTextureFilter.field_F.addChildWidget(ConfirmedEmailAvailabilityValidator.field_s, 127);
@@ -194,7 +194,7 @@ final class WidgetAppearance {
         RuntimeException var6_ref = null;
         int var7 = 0;
         try {
-          bc.a(param0.height, param0.y + param3, (byte) 127, this.field_m, param0.width, param1 + param0.x);
+          NineSliceRenderer.drawNineSliceFrame(param0.height, param0.y + param3, (byte) 127, this.field_m, param0.width, param1 + param0.x);
           if (param2 != 1) {
             this.setVerticalContentOffset(-54, -91);
           }
@@ -316,7 +316,7 @@ final class WidgetAppearance {
     }
 
     final static void drawChatComposerPanel(boolean param0, byte param1) {
-        gk.field_c.drawWidgetAtYOffset(param0, 0);
+        SpriteArchiveAndClientClock.field_c.drawWidgetAtYOffset(param0, 0);
         if (param1 > -124) {
           Object var3 = (Object) null;
           WidgetAppearance.postAwtWakeupEvent((PlatformTaskDispatcher) null, (Object) null, -43);

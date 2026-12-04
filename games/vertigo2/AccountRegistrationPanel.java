@@ -334,11 +334,11 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_I.field_F = false;
         this.field_I.listener = (WidgetListener) ((Object) new vo());
         this.field_O.listener = (WidgetListener) ((Object) new jc());
-        this.field_H.listener = (WidgetListener) ((Object) new ml(10000536));
-        ml dupTemp$0 = new ml(10000536);
+        this.field_H.listener = (WidgetListener) ((Object) new TextFieldStyle(10000536));
+        TextFieldStyle dupTemp$0 = new TextFieldStyle(10000536);
         this.field_L.listener = (WidgetListener) ((Object) dupTemp$0);
         this.field_F.listener = (WidgetListener) ((Object) dupTemp$0);
-        this.field_T.listener = (WidgetListener) ((Object) new ml(10000536));
+        this.field_T.listener = (WidgetListener) ((Object) new TextFieldStyle(10000536));
         this.field_R.listener = (WidgetListener) ((Object) new kb());
         om dupTemp$1 = new om(10000536);
         this.field_Q.listener = (WidgetListener) ((Object) dupTemp$1);
@@ -357,8 +357,8 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(WeightedCacheEntry.field_x, 0, 0, 0, 0, 16777215, -1, 0, 0, WeightedCacheEntry.field_x.field_z, -1, 2147483647, true);
         this.field_N = new RichTextWidget(var2, var5);
         this.field_N.field_q = "";
-        this.field_N.setHotspotTooltip(0, 0, fm.field_c);
-        this.field_N.setHotspotTooltip(1, 0, fm.field_c);
+        this.field_N.setHotspotTooltip(0, 0, ChatPanelSetup.field_c);
+        this.field_N.setHotspotTooltip(1, 0, ChatPanelSetup.field_c);
         this.field_N.field_v = (WidgetEventListener) (this);
         this.field_N.setTextBounds(46, var3, (byte) 119, this.width - 90);
         var3 = var3 + (15 + this.field_N.height);
@@ -378,7 +378,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
     }
 
     final static void b(int param0, int param1) {
-        BitPacketBuffer var2 = uh.field_Wb;
+        BitPacketBuffer var2 = LobbyRoom.field_Wb;
         var2.writeCipheredByte(param1, 120);
         var2.position = var2.position + 1;
         int var3 = var2.position;

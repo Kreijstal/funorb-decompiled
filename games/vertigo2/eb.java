@@ -7,7 +7,7 @@ final class eb {
     static String field_a;
     static int field_e;
     static int[] field_f;
-    static mc field_c;
+    static ClientWidgetTheme field_c;
     static int field_b;
     static String field_i;
     static int field_h;
@@ -41,7 +41,7 @@ final class eb {
           var1_int = be.field_t;
           var2 = 0;
           if (TextFieldValidator.field_j == 2) {
-            var3_long = gk.correctedCurrentTimeMillis(95) - ValidationStatusWidget.field_cb;
+            var3_long = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(95) - ValidationStatusWidget.field_cb;
             var2 = (int)((-var3_long + 10999L) / 1000L);
             if (var2 < 0) {
               var2 = 0;
@@ -120,7 +120,7 @@ final class eb {
               gb.field_b.drawString(var6, var8Lifetime1, var1_int + GrowableIntArray.field_g, var5, -1);
               var1_int = var1_int + (GameShell.field_z + MusicPatch.field_z + WeightedCacheEntry.field_z);
             } else {
-              mf.field_c.drawString(var6, var8Lifetime1, MaskBlendTextureFilter.field_y + var1_int, var5, -1);
+              SpriteLookupAndChatRateLimit.field_c.drawString(var6, var8Lifetime1, MaskBlendTextureFilter.field_y + var1_int, var5, -1);
               var1_int = var1_int + BezierTexturePrimitive.field_k;
             }
           }

@@ -102,7 +102,7 @@ final class bl extends l {
           ModalDialog.field_J = true;
           TextFieldValidator.field_j = param1;
           if (0 == TextFieldValidator.field_j) {
-            var3_int = CellularNoiseTextureFilter.a(bc.field_c, RectangleTexturePrimitive.field_o, (byte) 101, MovingLevelTile.field_w, mf.field_c);
+            var3_int = CellularNoiseTextureFilter.wrapBalancedText(NineSliceRenderer.field_c, RectangleTexturePrimitive.field_o, (byte) 101, MovingLevelTile.field_w, SpriteLookupAndChatRateLimit.field_c);
             var4 = 3 + var3_int;
             BezierTexturePrimitive.field_s = new int[var4];
             mn.field_q = new String[var4];
@@ -121,7 +121,7 @@ final class bl extends l {
             BezierTexturePrimitive.field_s[var4 - 1] = 1;
             gi.field_n[1] = 5;
           } else if (TextFieldValidator.field_j == 1) {
-            var3_int = CellularNoiseTextureFilter.a(bc.field_c, RectangleTexturePrimitive.field_o, (byte) 33, MovingLevelTile.field_w, mf.field_c);
+            var3_int = CellularNoiseTextureFilter.wrapBalancedText(NineSliceRenderer.field_c, RectangleTexturePrimitive.field_o, (byte) 33, MovingLevelTile.field_w, SpriteLookupAndChatRateLimit.field_c);
             var4 = var3_int + 2;
             BezierTexturePrimitive.field_s = new int[var4];
             mn.field_q = new String[var4];
@@ -139,9 +139,9 @@ final class bl extends l {
           } else if (2 != TextFieldValidator.field_j) {
             if (TextFieldValidator.field_j == 3) {
               if (!gi.field_s.privilegedTasksEnabled) {
-                var3_int = CellularNoiseTextureFilter.a(bc.field_c, NumericDateInputWidget.field_U, (byte) 110, MovingLevelTile.field_w, mf.field_c);
+                var3_int = CellularNoiseTextureFilter.wrapBalancedText(NineSliceRenderer.field_c, NumericDateInputWidget.field_U, (byte) 110, MovingLevelTile.field_w, SpriteLookupAndChatRateLimit.field_c);
               } else {
-                var3_int = CellularNoiseTextureFilter.a(bc.field_c, ArchiveNetworkClient.field_p, (byte) 91, MovingLevelTile.field_w, mf.field_c);
+                var3_int = CellularNoiseTextureFilter.wrapBalancedText(NineSliceRenderer.field_c, ArchiveNetworkClient.field_p, (byte) 91, MovingLevelTile.field_w, SpriteLookupAndChatRateLimit.field_c);
               }
               var4 = 2 + var3_int;
               BezierTexturePrimitive.field_s = new int[var4];
@@ -158,7 +158,7 @@ final class bl extends l {
               BezierTexturePrimitive.field_s[-1 + var4] = 0;
               gi.field_n[0] = 5;
             } else if (TextFieldValidator.field_j == 4) {
-              var3_int = CellularNoiseTextureFilter.a(bc.field_c, LobbyConnectionState.field_a, (byte) 50, MovingLevelTile.field_w, mf.field_c);
+              var3_int = CellularNoiseTextureFilter.wrapBalancedText(NineSliceRenderer.field_c, LobbyConnectionState.field_a, (byte) 50, MovingLevelTile.field_w, SpriteLookupAndChatRateLimit.field_c);
               var4 = 2 + var3_int;
               BezierTexturePrimitive.field_s = new int[var4];
               mn.field_q = new String[var4];
@@ -177,7 +177,7 @@ final class bl extends l {
               if (TextFieldValidator.field_j != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = CellularNoiseTextureFilter.a(bc.field_c, VerticalGradientTextureFilter.field_D, (byte) 28, MovingLevelTile.field_w, mf.field_c);
+              var3_int = CellularNoiseTextureFilter.wrapBalancedText(NineSliceRenderer.field_c, VerticalGradientTextureFilter.field_D, (byte) 28, MovingLevelTile.field_w, SpriteLookupAndChatRateLimit.field_c);
               var4 = 3 + var3_int;
               mn.field_q = new String[var4];
               BezierTexturePrimitive.field_s = new int[var4];
@@ -197,7 +197,7 @@ final class bl extends l {
               gi.field_n[1] = 5;
             }
           } else {
-            var3_int = CellularNoiseTextureFilter.a(bc.field_c, Vertigo2.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, bc.field_a, -112), (byte) 36, MovingLevelTile.field_w, mf.field_c);
+            var3_int = CellularNoiseTextureFilter.wrapBalancedText(NineSliceRenderer.field_c, Vertigo2.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, NineSliceRenderer.field_a, -112), (byte) 36, MovingLevelTile.field_w, SpriteLookupAndChatRateLimit.field_c);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(MovingLevelTile.field_w[var5])) {
@@ -213,7 +213,7 @@ final class bl extends l {
             ArrayBlockSupport.copyObjectRange(MovingLevelTile.field_w, 0, jo.field_g, 0, var4);
             field_z = new String[var3_int - var4 - 1];
             ArrayBlockSupport.copyObjectRange(MovingLevelTile.field_w, 1 + var4, field_z, 0, -1 - var4 + var3_int);
-            var3_int = CellularNoiseTextureFilter.a(bc.field_c, Vertigo2.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, TextLayout.field_f, -113), (byte) 102, MovingLevelTile.field_w, mf.field_c);
+            var3_int = CellularNoiseTextureFilter.wrapBalancedText(NineSliceRenderer.field_c, Vertigo2.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, TextLayout.field_f, -113), (byte) 102, MovingLevelTile.field_w, SpriteLookupAndChatRateLimit.field_c);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(MovingLevelTile.field_w[var5])) {
@@ -282,7 +282,7 @@ final class bl extends l {
               }
               stackIn_44_0[stackIn_44_1] = stackIn_47_2;
             }
-            ValidationStatusWidget.field_cb = gk.correctedCurrentTimeMillis(95);
+            ValidationStatusWidget.field_cb = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(95);
           }
           QuickChatParameterType.field_d.itemCount = gi.field_n.length;
           var3_intLifetime1 = 0;
@@ -316,19 +316,19 @@ final class bl extends l {
               }
             }
           }
-          jp.field_o = QuickChatParameterType.field_d.itemCount * (WeightedCacheEntry.field_z + MusicPatch.field_z << 1);
+          SoftwareMesh.field_o = QuickChatParameterType.field_d.itemCount * (WeightedCacheEntry.field_z + MusicPatch.field_z << 1);
           sg.field_d = -(var3_intLifetime1 >> 1) + CanvasInputAndViewportState.field_c;
           AccountNameLoginRequest.field_e = -(var3_intLifetime1 >> 1) + var3_intLifetime1 + CanvasInputAndViewportState.field_c;
           for (var4Lifetime2 = 0; var4Lifetime2 < mn.field_q.length; var4Lifetime2++) {
-            stackIn_115_0 = jp.field_o;
+            stackIn_115_0 = SoftwareMesh.field_o;
             if (0 <= BezierTexturePrimitive.field_s[var4Lifetime2]) {
               stackIn_116_1 = GameShell.field_z;
             } else {
               stackIn_116_1 = BezierTexturePrimitive.field_k;
             }
-            jp.field_o = stackIn_115_0 + stackIn_116_1;
+            SoftwareMesh.field_o = stackIn_115_0 + stackIn_116_1;
           }
-          be.field_t = -(jp.field_o >> 1) + LeaderboardRequest.field_u;
+          be.field_t = -(SoftwareMesh.field_o >> 1) + LeaderboardRequest.field_u;
           CampaignScoreSubmission.field_C = new int[mn.field_q.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = be.field_t;

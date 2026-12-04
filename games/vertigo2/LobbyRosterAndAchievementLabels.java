@@ -35,7 +35,7 @@ final class LobbyRosterAndAchievementLabels {
         AchievementLabelsAndKeyboardState.field_c[11] = VerticalScrollbar.field_Sb;
         AchievementLabelsAndKeyboardState.field_c[5] = TextLayout.field_a;
         AchievementLabelsAndKeyboardState.field_c[7] = EmailFormatValidator.field_l;
-        AchievementLabelsAndKeyboardState.field_c[param0] = jp.field_j;
+        AchievementLabelsAndKeyboardState.field_c[param0] = SoftwareMesh.field_j;
         AchievementLabelsAndKeyboardState.field_c[15] = IncomingPlayerInputBatch.field_x;
         AchievementLabelsAndKeyboardState.field_c[20] = CurveTextureFilter.field_z;
     }

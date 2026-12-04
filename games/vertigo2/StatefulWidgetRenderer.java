@@ -222,18 +222,18 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
     }
 
     final static void initializePunctuationKeyMappings(int param0) {
-        gk.field_a[44] = 71;
-        gk.field_a[91] = 42;
-        gk.field_a[59] = 57;
-        gk.field_a[222] = 58;
-        gk.field_a[520] = 59;
-        gk.field_a[192] = 28;
-        gk.field_a[92] = 74;
-        gk.field_a[46] = 72;
-        gk.field_a[45] = 26;
-        gk.field_a[93] = 43;
-        gk.field_a[47] = 73;
-        gk.field_a[61] = 27;
+        SpriteArchiveAndClientClock.field_a[44] = 71;
+        SpriteArchiveAndClientClock.field_a[91] = 42;
+        SpriteArchiveAndClientClock.field_a[59] = 57;
+        SpriteArchiveAndClientClock.field_a[222] = 58;
+        SpriteArchiveAndClientClock.field_a[520] = 59;
+        SpriteArchiveAndClientClock.field_a[192] = 28;
+        SpriteArchiveAndClientClock.field_a[92] = 74;
+        SpriteArchiveAndClientClock.field_a[46] = 72;
+        SpriteArchiveAndClientClock.field_a[45] = 26;
+        SpriteArchiveAndClientClock.field_a[93] = 43;
+        SpriteArchiveAndClientClock.field_a[47] = 73;
+        SpriteArchiveAndClientClock.field_a[61] = 27;
         if (param0 != 1) {
           StatefulWidgetRenderer.initializePunctuationKeyMappings(-54);
         }
@@ -415,7 +415,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           }
           CrossPatternTextureFilter.a(param11, param3, param15, (byte) -99);
           ViewportSizingController.setSceneViewportBounds(param13, (byte) 77, param14, param5, param18);
-          tn.a(param20, param8, 55);
+          ChatMessage.a(param20, param8, 55);
           vd.a(param4, param9, 1516482162, param17, param12, param1);
           GameplayScreen.a(param2, param0, param19, -25220);
           pb.a((byte) -26, param7, param16, param6);

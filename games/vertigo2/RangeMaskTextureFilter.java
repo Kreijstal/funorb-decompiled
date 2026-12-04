@@ -14,7 +14,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
     static String field_J;
     static String field_D;
 
-    final static void a(long param0, int param1, int param2, PlatformTaskDispatcher param3, int param4, int param5, int param6, int param7, boolean param8, int param9, boolean param10, String param11, int param12, int param13) {
+    final static void configureClientNetwork(long param0, int param1, int param2, PlatformTaskDispatcher param3, int param4, int param5, int param6, int param7, boolean param8, int param9, boolean param10, String param11, int param12, int param13) {
         try {
           RuntimeException stackIn_16_0 = null;
           StringBuilder stackIn_16_1 = null;
@@ -26,7 +26,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
           RuntimeException var15_ref = null;
           try {
             SoundCache.field_f = new BitPacketBuffer(param12);
-            uh.field_Wb = new BitPacketBuffer(param2);
+            LobbyRoom.field_Wb = new BitPacketBuffer(param2);
             ArchiveSourceManager.field_g = param3;
             DisplayMode.field_d = param6;
             EllipseTexturePrimitive.field_i = param8;
@@ -110,13 +110,13 @@ final class RangeMaskTextureFilter extends TextureOperator {
           }
           if (MouseWheelInput.field_a) {
             ca.a(param1, param4, param6, param4, 20, param0, param5, 126, param3);
-            gk.field_c.layoutWidgetInRaster(0, param7);
+            SpriteArchiveAndClientClock.field_c.layoutWidgetInRaster(0, param7);
             if (param7) {
               if (0 != kk.field_a.field_tb) {
                 MouseWheelInput.field_a = false;
               }
               if (ConfirmedEmailAvailabilityValidator.field_s.field_tb != 0) {
-                SpriteState.h(0);
+                SpriteState.resetChatTextInput(0);
                 MouseWheelInput.field_a = false;
                 return;
               }
@@ -186,7 +186,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
               var2.writeInt(MatchingFieldValidator.field_q, 0);
               HashNoiseTextureFilter.field_y.enqueueWrite(0, 13, 127, var2.payload);
               MusicPatch.field_t = MusicPatch.field_t + 1;
-              IntHashTable.field_e = 30000L + gk.correctedCurrentTimeMillis(param0 + 60);
+              IntHashTable.field_e = 30000L + SpriteArchiveAndClientClock.correctedCurrentTimeMillis(param0 + 60);
             }
             if (MusicPatch.field_t == 3) {
               if (HashNoiseTextureFilter.field_y.availableBytes(15166) > 0) {
@@ -197,7 +197,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
                 }
                 MusicPatch.field_t = MusicPatch.field_t + 1;
               } else {
-                if (IntHashTable.field_e < gk.correctedCurrentTimeMillis(param0 + 75)) {
+                if (IntHashTable.field_e < SpriteArchiveAndClientClock.correctedCurrentTimeMillis(param0 + 75)) {
                   stackIn_26_0 = EllipseTexturePrimitive.a((byte) 11, -2);
                   return stackIn_26_0;
                 }
@@ -275,7 +275,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
           }
           JaggrabClient.field_d.processPointerInput(DraggableWidgetContainer.field_I, true, (byte) 115, NameSuggestionsPanel.field_N);
           JaggrabClient.field_d.advanceDialogs(0);
-          while (NodeHashTableIterator.a(false)) {
+          while (NodeHashTableIterator.pollKeyEvent(false)) {
             JaggrabClient.field_d.processKeyInput(-122, DebouncedFieldValidator.field_f, TextureOperator.field_r);
           }
           return;

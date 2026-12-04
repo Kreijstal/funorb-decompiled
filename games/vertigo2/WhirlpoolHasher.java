@@ -220,7 +220,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (var2 < 8) {
-          this.field_c[var2] = GameApplet.bitXorLong(j.bitwiseAnd((long)this.field_a[var3 + 7], 255L), GameApplet.bitXorLong(GameApplet.bitXorLong(j.bitwiseAnd((long)this.field_a[5 + var3], 255L) << 16, GameApplet.bitXorLong(j.bitwiseAnd(4278190080L, (long)this.field_a[4 + var3] << 24), GameApplet.bitXorLong(j.bitwiseAnd((long)this.field_a[var3 + 3] << 32, 1095216660480L), GameApplet.bitXorLong(GameApplet.bitXorLong(j.bitwiseAnd(71776119061217280L, (long)this.field_a[1 + var3] << 48), (long)this.field_a[var3] << 56), j.bitwiseAnd((long)this.field_a[var3 + 2], 255L) << 40)))), j.bitwiseAnd(255L, (long)this.field_a[var3 + 6]) << 8));
+          this.field_c[var2] = GameApplet.bitXorLong(IncomingGamePacketReader.bitwiseAnd((long)this.field_a[var3 + 7], 255L), GameApplet.bitXorLong(GameApplet.bitXorLong(IncomingGamePacketReader.bitwiseAnd((long)this.field_a[5 + var3], 255L) << 16, GameApplet.bitXorLong(IncomingGamePacketReader.bitwiseAnd(4278190080L, (long)this.field_a[4 + var3] << 24), GameApplet.bitXorLong(IncomingGamePacketReader.bitwiseAnd((long)this.field_a[var3 + 3] << 32, 1095216660480L), GameApplet.bitXorLong(GameApplet.bitXorLong(IncomingGamePacketReader.bitwiseAnd(71776119061217280L, (long)this.field_a[1 + var3] << 48), (long)this.field_a[var3] << 56), IncomingGamePacketReader.bitwiseAnd((long)this.field_a[var3 + 2], 255L) << 40)))), IncomingGamePacketReader.bitwiseAnd(255L, (long)this.field_a[var3 + 6]) << 8));
           var3 += 8;
           var2++;
         }

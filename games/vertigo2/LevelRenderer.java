@@ -8,7 +8,7 @@ final class LevelRenderer {
     static int field_n;
     static int field_t;
     private LevelCamera field_s;
-    private ha field_f;
+    private LoadingProgressBar field_f;
     private float field_p;
     private int field_l;
     static boolean field_b;
@@ -476,7 +476,7 @@ final class LevelRenderer {
           this.field_g[var2].expireBlastEffect(-96);
         }
         if (param0 < 115) {
-          this.field_f = (ha) null;
+          this.field_f = (LoadingProgressBar) null;
         }
     }
 
@@ -1224,7 +1224,7 @@ final class LevelRenderer {
                 }
                 DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 52, -1, 20, GameplayScreen.field_e, 35);
                 if (param4.field_I > 0) {
-                  var40 = Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-121, true, false, param4.field_I)}, mc.field_f, -3);
+                  var40 = Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-121, true, false, param4.field_I)}, ClientWidgetTheme.field_f, -3);
                   var29 = DefaultTextWidgetRenderer.field_s.measureTextWidth(1, var40);
                   FullscreenFocusCanvas.a(false, -20 - var29 + 640, var29, 60);
                   var30 = 16777215;
@@ -1713,7 +1713,7 @@ final class LevelRenderer {
             this.field_g[var4_intLifetime5] = new BlastEffectRenderer();
           }
           this.field_p = 1.100000023841858f;
-          this.field_f = new ha(0, 100, 0);
+          this.field_f = new LoadingProgressBar(0, 100, 0);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "am.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

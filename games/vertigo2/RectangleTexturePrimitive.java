@@ -23,7 +23,7 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
         this.field_p = param1;
     }
 
-    final static tn a(int param0, int param1, int param2, int param3) {
+    final static ChatMessage a(int param0, int param1, int param2, int param3) {
         Object stackIn_40_0 = null;
         UiPanel stackIn_40_1 = null;
         boolean stackIn_48_0 = false;
@@ -32,9 +32,9 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
         int var6;
         int var7;
         int var8;
-        tn var8_ref_tn;
+        ChatMessage var8_ref_tn;
         int var9;
-        tn var9_ref_tn;
+        ChatMessage var9_ref_tn;
         int var10_int;
         String var10;
         String var11;
@@ -54,8 +54,8 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
           if (!MusicPatchNode.field_r &&
             FullscreenNoticeType.field_b > var5) {
             var10_int = ArchiveProvider.getChatChannelVisibility(0, var8_ref_tn.field_s);
-            if (var8_ref_tn.a((byte) 44) >= var10_int && (var8_ref_tn.field_n ||
-              !UiWidget.b(var8_ref_tn.field_a, 113))) {
+            if (var8_ref_tn.getChatRetentionPriority((byte) 44) >= var10_int && (var8_ref_tn.field_n ||
+              !UiWidget.hasIgnoredPlayerWithName(var8_ref_tn.field_a, 113))) {
               var9 = 1;
             }
           }
@@ -94,7 +94,7 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
         }
         var8Lifetime1 = -var7Lifetime1 - (-var6 - LabeledWidgetContainer.field_R.field_Nb.field_kb - LabeledWidgetContainer.field_R.field_Nb.field_db);
         if (param1 < 4) {
-          return (tn) null;
+          return (ChatMessage) null;
         }
         LabeledWidgetContainer.field_R.field_Nb.field_db = LabeledWidgetContainer.field_R.field_Nb.field_db - var8Lifetime1;
         LabeledWidgetContainer.field_R.field_Nb.field_N = LabeledWidgetContainer.field_R.field_Nb.field_N + var8Lifetime1;
@@ -110,7 +110,7 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
         LabeledWidgetContainer.field_R.field_Nb.field_kb = var7Lifetime1 - LabeledWidgetContainer.field_R.field_Nb.field_db;
         if (MouseWheelInput.field_a) {
           stackIn_40_0 = null;
-          stackIn_40_1 = gk.field_c;
+          stackIn_40_1 = SpriteArchiveAndClientClock.field_c;
           if (stackIn_40_0 != stackIn_40_1) {
             CrossPatternTextureFilter.field_z = true;
           }
@@ -122,7 +122,7 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
         LabeledWidgetContainer.field_R.scrollContentByInput(param3, true, -1, param2 * 2 * param3);
         stackIn_48_0 = (LabeledWidgetContainer.field_R.field_Nb.field_L + LabeledWidgetContainer.field_R.field_Nb.field_N == var9Lifetime1);
         CrossPatternTextureFilter.field_z = stackIn_48_0;
-        return (tn) (var4);
+        return (ChatMessage) (var4);
     }
 
     final void drawScaledOutline(int param0, int param1, int param2) {
@@ -156,7 +156,7 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
         }
         int var6 = param0 * this.field_p >> 12;
         int var7 = this.field_r * param0 >> 12;
-        ml.a(this.field_g, var4, var7, var6, var5, -109);
+        TextFieldStyle.a(this.field_g, var4, var7, var6, var5, -109);
     }
 
     final void drawScaledFillAndOutline(int param0, byte param1, int param2) {

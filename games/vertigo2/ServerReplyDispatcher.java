@@ -12,7 +12,7 @@ final class ServerReplyDispatcher {
     final static void dispatchServerReply(byte param0) {
         RuntimeException var1 = null;
         int var2 = 0;
-        j var3_ref_j = null;
+        IncomingGamePacketReader var3_ref_j = null;
         int var3 = 0;
         int var4_int = 0;
         hn var4 = null;
@@ -29,7 +29,7 @@ final class ServerReplyDispatcher {
           var8 = SoundCache.field_f;
           var2 = var8.readUnsignedByte(-11);
           if (var2 == 0) {
-            var3_ref_j = (j) (ArithmeticCombineTextureFilter.field_C.beginBackward((byte) 100));
+            var3_ref_j = (IncomingGamePacketReader) (ArithmeticCombineTextureFilter.field_C.beginBackward((byte) 100));
             if (var3_ref_j == null) {
               TileTextureFilter.b((byte) -61);
               return;

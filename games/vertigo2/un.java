@@ -371,7 +371,7 @@ final class un extends UiPanel {
           return this.field_Ob;
         }
         while (true) {
-          if (!NodeHashTableIterator.a(false)) {
+          if (!NodeHashTableIterator.pollKeyEvent(false)) {
             this.field_Jb.field_S = this.field_Kb.toString();
             if (!param0) {
               return this.field_Ob;

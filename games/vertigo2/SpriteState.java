@@ -19,7 +19,7 @@ abstract class SpriteState extends DualLinkNode {
 
     abstract void drawScaled(int param0, int param1, int param2, int param3);
 
-    final static void h(int param0) {
+    final static void resetChatTextInput(int param0) {
         field_D.setLength(param0);
         TextureMaterialProperties.field_g = 0;
     }

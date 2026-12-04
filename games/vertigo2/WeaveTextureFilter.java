@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class WeaveTextureFilter extends TextureOperator {
-    static cb field_z;
+    static AbuseReportDialog field_z;
     private int field_E;
     private int field_C;
     static String field_D;

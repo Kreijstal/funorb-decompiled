@@ -75,7 +75,7 @@ final class RotationQuaternion {
         String var1Lifetime3;
         var5 = Vertigo2.field_L ? 1 : 0;
         if (param0 >= 112) {
-          var15 = "(" + NodeHashTableIterator.field_d + " " + HslAdjustmentTextureFilter.field_G + " " + FullscreenAndNameEntrySupport.field_c + ") " + lc.field_f;
+          var15 = "(" + NodeHashTableIterator.field_d + " " + HslAdjustmentTextureFilter.field_G + " " + FullscreenAndNameEntrySupport.field_c + ") " + SpriteSheetDecoder.field_f;
           var1 = var15;
           if (ca.field_b <= 0) {
             return var1;
@@ -102,7 +102,7 @@ final class RotationQuaternion {
           return var1Lifetime3;
         }
         field_n = (String[]) null;
-        var9 = "(" + NodeHashTableIterator.field_d + " " + HslAdjustmentTextureFilter.field_G + " " + FullscreenAndNameEntrySupport.field_c + ") " + lc.field_f;
+        var9 = "(" + NodeHashTableIterator.field_d + " " + HslAdjustmentTextureFilter.field_G + " " + FullscreenAndNameEntrySupport.field_c + ") " + SpriteSheetDecoder.field_f;
         var1Lifetime1 = var9;
         if (ca.field_b <= 0) {
           return var1Lifetime1;

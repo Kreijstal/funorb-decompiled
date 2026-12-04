@@ -4,7 +4,7 @@
 final class MultiplayerRejectionOverlayState {
     static volatile boolean field_b;
     static UiPanel field_c;
-    static uh field_d;
+    static LobbyRoom field_d;
     static boolean field_e;
     static String field_a;
     private static String field_z;

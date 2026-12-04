@@ -65,7 +65,7 @@ final class ViewportSizingController {
 
     final static void writeLobbySettingsUpdate(int param0, int param1) {
         int var4 = 0;
-        BitPacketBuffer var2 = uh.field_Wb;
+        BitPacketBuffer var2 = LobbyRoom.field_Wb;
         int var4Lifetime1;
         var2.writeCipheredByte(param1, 126);
         var2.position = var2.position + 1;

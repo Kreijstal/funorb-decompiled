@@ -12,7 +12,7 @@ final class CampaignScoreSubmission extends IntrusiveNode {
     int[] field_o;
     int field_y;
     int field_q;
-    static tj field_D;
+    static ConnectionPhase field_D;
     static int[] field_w;
     static String field_s;
     static int[][] field_C;
@@ -119,7 +119,7 @@ final class CampaignScoreSubmission extends IntrusiveNode {
           }
           field_z[var2] = var0;
         }
-        field_D = new tj();
+        field_D = new ConnectionPhase();
         field_B = "Detail: ";
         field_x = "Continue";
         field_s = "Kick <%0> from this game";

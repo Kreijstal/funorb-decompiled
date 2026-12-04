@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class uh extends UiPanel {
+final class LobbyRoom extends UiPanel {
     UiPanel field_pc;
     UiPanel[] field_Zb;
     int field_uc;
@@ -52,7 +52,7 @@ final class uh extends UiPanel {
         AlphaWidgetContainer.field_K.setTime(new Date(param1));
         int var3 = AlphaWidgetContainer.field_K.get(7);
         if (param0 != -66) {
-          uh.clearStaticReferences((byte) 22);
+          LobbyRoom.clearStaticReferences((byte) 22);
         }
         int var4 = AlphaWidgetContainer.field_K.get(5);
         int var5 = AlphaWidgetContainer.field_K.get(2);
@@ -63,7 +63,7 @@ final class uh extends UiPanel {
         return RadialSelectorWidget.field_Q[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + LineTexturePrimitive.field_l[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 
-    uh(int param0) {
+    LobbyRoom(int param0) {
         super(0L, (UiPanel) null);
         this.field_fc = new byte[param0];
     }
@@ -75,7 +75,7 @@ final class uh extends UiPanel {
         return !this.isSecondaryLinked(param0 ^ -3977) ? true : false;
     }
 
-    final static void a(boolean param0, Sprite param1) {
+    final static void alignSpriteCanvasToFourPixels(boolean param0, Sprite param1) {
         int var7 = 0;
         int var8 = 0;
         int incrementValue$0 = 0;
@@ -114,7 +114,7 @@ final class uh extends UiPanel {
             var6 = var6 + (-param1.field_y + var2_int);
           }
           if (param0) {
-            uh.formatCookieExpiryDate((byte) 113, 97L);
+            LobbyRoom.formatCookieExpiryDate((byte) 113, 97L);
           }
           param1.field_z = param1.field_z & -4;
           param1.field_t = var3;
@@ -136,7 +136,7 @@ final class uh extends UiPanel {
         }
     }
 
-    final boolean a(boolean param0, uh param1) {
+    final boolean sortsBeforeLobbyRoom(boolean param0, LobbyRoom param1) {
         int stackIn_6_0 = 0;
         int stackIn_12_0 = 0;
         int stackIn_15_0 = 0;
@@ -208,7 +208,7 @@ final class uh extends UiPanel {
             return stackIn_40_0;
           }
           if (!param0) {
-            uh.clearStaticReferences((byte) -114);
+            LobbyRoom.clearStaticReferences((byte) -114);
           }
           if (!this.field_kc) {
             stackIn_47_0 = !(this.field_Pb >= param1.field_Pb);

@@ -210,7 +210,7 @@ final class BlastDebrisBatch {
           PasswordValidator.field_m.setBoundsAndResetScroll(param0 ^ 81, 360, -20 + (-124 + SoftwareRasterizer.field_j), 10, SoftwareRasterizer.field_e - 360 >> 1);
           ProceduralTextureGraph.field_x.setBoundsAndResetScroll(77, PasswordValidator.field_m.field_Fb, 24, 0, 0);
           ValidationStatusIcon.field_P.setBoundsAndResetScroll(116, PasswordValidator.field_m.field_Fb, -24 + PasswordValidator.field_m.field_db, 24, 0);
-          ValidationStatusIcon.field_P.field_Bb = vl.a(ValidationStatusIcon.field_P.field_db, 3, 0, 1, 11579568, 8421504);
+          ValidationStatusIcon.field_P.field_Bb = vl.createGradientNineSliceFrame(ValidationStatusIcon.field_P.field_db, 3, 0, 1, 11579568, 8421504);
           BufferedRandomAccessFile.field_j.setBoundsAndResetScroll(99, ValidationStatusIcon.field_P.field_Fb - 10, -2 + (ValidationStatusIcon.field_P.field_db - 34), 5, 5);
           Vertigo2.field_M.setBoundsAndResetScroll(74, 80, 24, -5 + (ValidationStatusIcon.field_P.field_db - 24), (-80 + ValidationStatusIcon.field_P.field_Fb) / 2);
           PauseMenuResources.layoutPauseMenuPanels((byte) -52);

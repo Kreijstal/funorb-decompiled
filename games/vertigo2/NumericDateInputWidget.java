@@ -7,7 +7,7 @@ final class NumericDateInputWidget extends DateInputWidget {
     private EditableTextField field_T;
     static String field_S;
     private EditableTextField field_N;
-    static tj field_O;
+    static ConnectionPhase field_O;
     static String field_U;
     static int field_P;
     static HuffmanCodec field_M;
@@ -127,7 +127,7 @@ final class NumericDateInputWidget extends DateInputWidget {
         field_O = null;
         field_M = null;
         if (param0) {
-          field_O = (tj) null;
+          field_O = (ConnectionPhase) null;
           field_S = null;
           return;
         }
@@ -142,7 +142,7 @@ final class NumericDateInputWidget extends DateInputWidget {
         int var6 = 0;
         int var7 = 0;
         String var8 = null;
-        tn var9 = null;
+        ChatMessage var9 = null;
         var7 = Vertigo2.field_L ? 1 : 0;
         try {
           if (ce.field_b != TextLayout.field_g.field_d) {
@@ -176,7 +176,7 @@ final class NumericDateInputWidget extends DateInputWidget {
             }
           }
           if (GameOverlayResources.field_c.field_tb != 0) {
-            WeaveTextureFilter.field_z = new cb(GameOverlayResources.field_c.field_ob, GameOverlayResources.field_c.field_C, GameOverlayResources.field_c.field_Fb, GameOverlayResources.field_c.field_db, param2, PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, ja.field_e, (String) null, 0L);
+            WeaveTextureFilter.field_z = new AbuseReportDialog(GameOverlayResources.field_c.field_ob, GameOverlayResources.field_c.field_C, GameOverlayResources.field_c.field_Fb, GameOverlayResources.field_c.field_db, param2, PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, ja.field_e, (String) null, 0L);
           }
           var9 = RectangleTexturePrimitive.a(NetworkArchiveRequest.field_G, 55, param1, Archive.field_f);
           if (var9 != null) {
@@ -283,6 +283,6 @@ final class NumericDateInputWidget extends DateInputWidget {
 
     static {
         field_U = "Unfortunately your configuration doesn't support fullscreen mode. You could try restarting your browser and using the signed applet.";
-        field_O = new tj();
+        field_O = new ConnectionPhase();
     }
 }

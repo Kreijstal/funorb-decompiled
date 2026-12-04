@@ -263,7 +263,7 @@ final class MatchSession {
             if (var5Lifetime1 == 0) {
               field_k = field_k + 1;
             } else {
-              mc.field_e = mc.field_e + 1;
+              ClientWidgetTheme.field_e = ClientWidgetTheme.field_e + 1;
             }
             dupTemp$0 = this.field_l[0];
             dupTemp$0.field_H = dupTemp$0.field_H + 1;

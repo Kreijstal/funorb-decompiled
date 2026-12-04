@@ -70,13 +70,13 @@ final class AccountTextValidationRequest {
               }
               var9 = stackIn_18_0;
               if (var9 != null) {
-                var9.a(ml.field_v + (eb.field_h << 1), -AppletNavigationSupport.field_a + var8, var2, (AppletNavigationSupport.field_a << 1) + var7, -59);
+                var9.a(TextFieldStyle.field_v + (eb.field_h << 1), -AppletNavigationSupport.field_a + var8, var2, (AppletNavigationSupport.field_a << 1) + var7, -59);
               }
               var2 = var2 + eb.field_h;
             }
             if (var4 >= 0) {
               OutgoingPlayerInputQueue.field_f.drawString(var6, var8, SpriteSheetLoader.field_r + var2, var5, -1);
-              var2 = var2 + (ml.field_v + vo.field_y + eb.field_h);
+              var2 = var2 + (TextFieldStyle.field_v + vo.field_y + eb.field_h);
             } else {
               oc.field_s.drawString(var6, var8, ColorGradientTextureFilter.field_G + var2, var5, -1);
               var2 = var2 + ResignationAndConnectionState.field_a;

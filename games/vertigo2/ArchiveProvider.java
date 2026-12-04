@@ -33,7 +33,7 @@ abstract class ArchiveProvider {
           var2 = ConfirmedEmailAvailabilityValidator.field_p;
         }
         if (param1 == 2) {
-          var2 = mf.field_b;
+          var2 = SpriteLookupAndChatRateLimit.field_b;
         }
         return var2;
     }

@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class j extends IntrusiveNode {
+final class IncomingGamePacketReader extends IntrusiveNode {
     static String field_s;
     static CampaignScoreSubmission field_n;
     static String field_o;
@@ -11,7 +11,7 @@ final class j extends IntrusiveNode {
     static Random field_r;
     static UiPanel field_q;
 
-    private j() throws Throwable {
+    private IncomingGamePacketReader() throws Throwable {
         throw new Error();
     }
 
@@ -28,7 +28,7 @@ final class j extends IntrusiveNode {
         }
     }
 
-    final static boolean a(int param0, int[] param1) {
+    final static boolean pollIncomingGamePacket(int param0, int[] param1) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException stackIn_40_0 = null;
@@ -49,7 +49,7 @@ final class j extends IntrusiveNode {
           if (param0 != 0) {
             return true;
           }
-          var2_long = gk.correctedCurrentTimeMillis(109);
+          var2_long = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(109);
           if (ir.field_d != 0 &&
             GrayscaleAverageTextureFilter.field_A < 0) {
             var4_ref_hl = (DelayedIncomingPacket) (LeaderboardRequest.field_t.beginBackward((byte) 100));
@@ -63,8 +63,8 @@ final class j extends IntrusiveNode {
               }
               NodeHashTableIterator.field_d = HslAdjustmentTextureFilter.field_G;
               HslAdjustmentTextureFilter.field_G = FullscreenAndNameEntrySupport.field_c;
-              FullscreenAndNameEntrySupport.field_c = lc.field_f;
-              lc.field_f = var4_ref_hl.field_r;
+              FullscreenAndNameEntrySupport.field_c = SpriteSheetDecoder.field_f;
+              SpriteSheetDecoder.field_f = var4_ref_hl.field_r;
               return true;
             }
           }
@@ -84,8 +84,8 @@ final class j extends IntrusiveNode {
             if (ir.field_d == 0) {
               NodeHashTableIterator.field_d = HslAdjustmentTextureFilter.field_G;
               HslAdjustmentTextureFilter.field_G = FullscreenAndNameEntrySupport.field_c;
-              FullscreenAndNameEntrySupport.field_c = lc.field_f;
-              lc.field_f = GrayscaleAverageTextureFilter.field_A;
+              FullscreenAndNameEntrySupport.field_c = SpriteSheetDecoder.field_f;
+              SpriteSheetDecoder.field_f = GrayscaleAverageTextureFilter.field_A;
               GrayscaleAverageTextureFilter.field_A = -1;
               return true;
             }

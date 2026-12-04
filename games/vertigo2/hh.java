@@ -7,7 +7,7 @@ final class hh {
     static PacketBuffer field_b;
     static boolean field_c;
 
-    final static void a(int param0, QuickChatMenu param1) {
+    final static void showQuickChatMenu(int param0, QuickChatMenu param1) {
         if (param1 == null) {
           return;
         }
@@ -15,7 +15,7 @@ final class hh {
           TextureOperator.field_n = param1;
           BirthDateChatEnableForm.field_L.field_M.clear(0);
           if (param0 >= -17) {
-            hh.a(76, 115, true);
+            hh.buildFixedPointRotationMatrix(76, 115, true);
           }
           BirthDateChatEnableForm.field_L.addChildWidget(TextureOperator.field_n, 121);
           BufferedSocket.field_a = true;
@@ -84,7 +84,7 @@ final class hh {
         }
     }
 
-    final static int[] a(int param0, int param1, boolean param2) {
+    final static int[] buildFixedPointRotationMatrix(int param0, int param1, boolean param2) {
         int var7 = 0;
         int var8 = 0;
         int var9 = 0;

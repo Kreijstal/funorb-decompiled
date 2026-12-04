@@ -10,7 +10,7 @@ final class CellularNoiseTextureFilter extends TextureOperator {
     static boolean field_B;
     static Model[] field_J;
     static String field_M;
-    static mc field_P;
+    static ClientWidgetTheme field_P;
     static long field_F;
     static FullscreenFocusCanvas field_L;
     static String field_K;
@@ -286,7 +286,7 @@ final class CellularNoiseTextureFilter extends TextureOperator {
         field_M = null;
         if (param0 <= 28) {
           BitmapFont var2 = (BitmapFont) null;
-          CellularNoiseTextureFilter.a(-55, (String) null, (byte) -15, (String[]) null, (BitmapFont) null);
+          CellularNoiseTextureFilter.wrapBalancedText(-55, (String) null, (byte) -15, (String[]) null, (BitmapFont) null);
         }
     }
 
@@ -299,7 +299,7 @@ final class CellularNoiseTextureFilter extends TextureOperator {
         this.field_D = new short[512];
         if (this.field_H > 0) {
           for (var3 = 0; 512 > var3; var3++) {
-            this.field_D[var3] = (short)mj.a(-118, var5, this.field_H);
+            this.field_D[var3] = (short)mj.nextBoundedRandomInt(-118, var5, this.field_H);
           }
         }
         var3Lifetime1 = -101 / ((83 - param0) / 42);
@@ -317,7 +317,7 @@ final class CellularNoiseTextureFilter extends TextureOperator {
         this.field_y = 5;
     }
 
-    final static int a(int param0, String param1, byte param2, String[] param3, BitmapFont param4) {
+    final static int wrapBalancedText(int param0, String param1, byte param2, String[] param3, BitmapFont param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -418,7 +418,7 @@ final class CellularNoiseTextureFilter extends TextureOperator {
         this.b((byte) -111);
         if (param0 >= -98) {
           BitmapFont var3 = (BitmapFont) null;
-          CellularNoiseTextureFilter.a(-24, (String) null, (byte) -105, (String[]) null, (BitmapFont) null);
+          CellularNoiseTextureFilter.wrapBalancedText(-24, (String) null, (byte) -105, (String[]) null, (BitmapFont) null);
         }
     }
 

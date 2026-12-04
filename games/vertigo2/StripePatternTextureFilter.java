@@ -147,12 +147,12 @@ final class StripePatternTextureFilter extends TextureOperator {
     final void finishTextureConfiguration(int param0) {
         if (param0 > -98) {
           CharSequence var3 = (CharSequence) null;
-          StripePatternTextureFilter.a((CharSequence) null, true, false);
+          StripePatternTextureFilter.getDisplayNameFormatError((CharSequence) null, true, false);
         }
         this.g(4096);
     }
 
-    final static String a(CharSequence param0, boolean param1, boolean param2) {
+    final static String getDisplayNameFormatError(CharSequence param0, boolean param1, boolean param2) {
         int var6 = 0;
         String stackIn_3_0 = null;
         String stackIn_8_0 = null;
@@ -261,7 +261,7 @@ final class StripePatternTextureFilter extends TextureOperator {
         this.field_D[this.field_z] = this.field_D[0] + param0;
     }
 
-    final static void b(byte param0) {
+    final static void snapshotKeyboardInput(byte param0) {
         Object var1 = null;
         int var2 = 0;
         int var4 = 0;
@@ -328,7 +328,7 @@ final class StripePatternTextureFilter extends TextureOperator {
             return (LoginCredentialRequest) ((Object) stackIn_7_0);
           }
           if (param2 != -7) {
-            StripePatternTextureFilter.b((byte) 42);
+            StripePatternTextureFilter.snapshotKeyboardInput((byte) 42);
           }
           stackIn_11_0 = new AccountNameLoginRequest(param4, param0);
           return (LoginCredentialRequest) ((Object) stackIn_11_0);

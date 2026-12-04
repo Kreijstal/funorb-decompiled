@@ -161,7 +161,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_2_0 = (BirthDateValidationStatus) null;
             return stackIn_2_0;
           }
-          stackIn_6_0 = (null != BrickPatternTextureFilter.a(param1, param0 - 6674)) ? 0 : 1;
+          stackIn_6_0 = (null != BrickPatternTextureFilter.validateEmailAddress(param1, param0 - 6674)) ? 0 : 1;
           var3_int = stackIn_6_0;
           if (var3_int != 0) {
             stackIn_10_0 = GuestPlayConfirmationForm.field_G;

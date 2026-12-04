@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tn {
+final class ChatMessage {
     String field_k;
     int field_h;
     boolean field_n;
@@ -22,7 +22,7 @@ final class tn {
     UiPanel field_e;
     int field_o;
 
-    final static Sprite a(String param0, Archive param1, int param2, String param3) {
+    final static Sprite loadFirstRgbSpriteByName(String param0, Archive param1, int param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -79,7 +79,7 @@ final class tn {
         LeaderboardRequest.field_u = param0;
     }
 
-    final int a(byte param0) {
+    final int getChatRetentionPriority(byte param0) {
         int var2;
         var2 = 31 / ((-37 - param0) / 43);
         if (!this.field_n && (this.field_s != 2 ||
@@ -88,7 +88,7 @@ final class tn {
             return 1;
           }
           if (BirthDateValidationStatus.field_d == 2 &&
-            AccountNameLoginRequest.a(this.field_a, (byte) -49)) {
+            AccountNameLoginRequest.hasFriendWithName(this.field_a, (byte) -49)) {
             return 1;
           }
           return 0;
@@ -256,10 +256,10 @@ final class tn {
         field_g = null;
     }
 
-    tn(boolean param0) {
+    ChatMessage(boolean param0) {
         this.field_k = MultiplayerStatusMessages.field_a;
         this.field_l = ResizableModalDialog.field_U;
-        this.field_q = tj.field_b;
+        this.field_q = ConnectionPhase.field_b;
         if (param0) {
           this.field_f = ModalDialogHost.field_P;
         } else {
@@ -269,13 +269,13 @@ final class tn {
         this.field_h = MusicPatchPcmStream.field_u;
         this.field_m = TextureFilterFactory.field_a;
         this.field_b = FrameTimer.field_a;
-        this.field_n = cb.field_Ib;
+        this.field_n = AbuseReportDialog.field_Ib;
         this.field_a = PixelCacheSlot.field_p;
-        this.field_d = tj.field_a;
+        this.field_d = ConnectionPhase.field_a;
         this.field_o = ToggleButton.field_J;
     }
 
-    tn(int param0, String param1, int param2, String param3, String param4) {
+    ChatMessage(int param0, String param1, int param2, String param3, String param4) {
         try {
           this.field_a = param1;
           this.field_f = null;

@@ -128,7 +128,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           if (param2 < 76) {
             field_G = (BirthDateValidationStatus) null;
           }
-          if (!RasterBuffer.a(1, param4, param1, param3, param0)) {
+          if (!RasterBuffer.canOpenQuickChatOptions(1, param4, param1, param3, param0)) {
             return false;
           }
           if (param3 == 1) {
@@ -140,7 +140,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           sm.field_Kb = rc.a(var7, 320);
           VerticalScrollbar.field_Nb = param4;
           var6 = QuickChatMenuBuilder.buildQuickChatPhraseMenu(GameMenuScreen.field_c, mp.field_g, 40, param0, DefaultTextWidgetRenderer.field_h);
-          hh.a(-42, var6);
+          hh.showQuickChatMenu(-42, var6);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

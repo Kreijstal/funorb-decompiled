@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sk {
+final class AccountCreationSupport {
     static String field_c;
     static int field_b;
     static String[] field_f;
@@ -10,7 +10,7 @@ final class sk {
     static int field_e;
     static boolean field_g;
 
-    final static int a(String param0, int param1, int param2, int param3, String param4, String param5, boolean param6) {
+    final static int pollAccountCreationWithTextInputs(String param0, int param1, int param2, int param3, String param4, String param5, boolean param6) {
         AccountFormValue var7 = null;
         RuntimeException var7_ref = null;
         AccountFormValue var8 = null;
@@ -28,7 +28,7 @@ final class sk {
           var7 = new AccountFormValue(param4);
           if (param1 != -1) {
             var9 = (String) null;
-            sk.a((String) null, -93, -32, -91, (String) null, (String) null, true);
+            AccountCreationSupport.pollAccountCreationWithTextInputs((String) null, -93, -32, -91, (String) null, (String) null, true);
           }
           var8 = new AccountFormValue(param5);
           stackIn_3_0 = RasterTextOverlay.a(false, param2, var7, param3, param0, param6, var8);

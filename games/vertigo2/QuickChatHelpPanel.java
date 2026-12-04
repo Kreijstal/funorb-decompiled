@@ -97,7 +97,7 @@ final class QuickChatHelpPanel extends UiPanel {
           this.field_Hb.setBoundsAndResetScroll(84, 15, 15, 5, var17.field_Fb - 20);
           var8.setBoundsAndResetScroll(87, this.field_Fb, this.field_db - var17.field_db, var17.field_db, 0);
           var9.setBoundsAndResetScroll(83, this.field_Fb, 15, 20, 0);
-          var8.field_Bb = vl.a(var8.field_db, 3, 0, 2105376, 11579568, 8421504);
+          var8.field_Bb = vl.createGradientNineSliceFrame(var8.field_db, 3, 0, 2105376, 11579568, 8421504);
           var17.addChildWidget(this.field_Hb, 124);
           var8.addChildWidget(var9, 127);
           this.addChildWidget(var17, 121);

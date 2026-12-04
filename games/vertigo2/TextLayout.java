@@ -148,7 +148,7 @@ abstract class TextLayout {
         RichTextLayout.field_q[31] = vo.field_v;
         RichTextLayout.field_q[19] = GameOptionUnlockResources.field_a;
         RichTextLayout.field_q[24] = AccountRegistrationPanel.field_K;
-        RichTextLayout.field_q[26] = nn.field_p + RegistrationAgreementPane.field_F[1];
+        RichTextLayout.field_q[26] = RasterStateSnapshot.field_p + RegistrationAgreementPane.field_F[1];
         RichTextLayout.field_q[34] = ByteStorage.field_b;
         RichTextLayout.field_q[35] = ChatHistoryAndClientUi.field_a;
         RichTextLayout.field_q[25] = RegistrationAgreementPane.field_F[0] + SelectiveColorScaleTextureFilter.field_y;
@@ -320,7 +320,7 @@ abstract class TextLayout {
         field_d[0] = 0L;
         for (var0 = 1; 10 >= var0; var0++) {
             var1 = (-1 + var0) * 8;
-            field_d[var0] = GameApplet.bitXorLong(GameApplet.bitXorLong(GameApplet.bitXorLong(GameApplet.bitXorLong(GameApplet.bitXorLong(GameApplet.bitXorLong(GameApplet.bitXorLong(j.bitwiseAnd(71776119061217280L, field_h[1][var1 + 1]), j.bitwiseAnd(-72057594037927936L, field_h[0][var1])), j.bitwiseAnd(field_h[2][var1 + 2], 280375465082880L)), j.bitwiseAnd(field_h[3][var1 + 3], 1095216660480L)), j.bitwiseAnd(4278190080L, field_h[4][var1 + 4])), j.bitwiseAnd(16711680L, field_h[5][5 + var1])), j.bitwiseAnd(65280L, field_h[6][6 + var1])), j.bitwiseAnd(255L, field_h[7][7 + var1]));
+            field_d[var0] = GameApplet.bitXorLong(GameApplet.bitXorLong(GameApplet.bitXorLong(GameApplet.bitXorLong(GameApplet.bitXorLong(GameApplet.bitXorLong(GameApplet.bitXorLong(IncomingGamePacketReader.bitwiseAnd(71776119061217280L, field_h[1][var1 + 1]), IncomingGamePacketReader.bitwiseAnd(-72057594037927936L, field_h[0][var1])), IncomingGamePacketReader.bitwiseAnd(field_h[2][var1 + 2], 280375465082880L)), IncomingGamePacketReader.bitwiseAnd(field_h[3][var1 + 3], 1095216660480L)), IncomingGamePacketReader.bitwiseAnd(4278190080L, field_h[4][var1 + 4])), IncomingGamePacketReader.bitwiseAnd(16711680L, field_h[5][5 + var1])), IncomingGamePacketReader.bitwiseAnd(65280L, field_h[6][6 + var1])), IncomingGamePacketReader.bitwiseAnd(255L, field_h[7][7 + var1]));
         }
         field_b = null;
     }

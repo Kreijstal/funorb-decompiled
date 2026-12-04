@@ -42,7 +42,7 @@ abstract class RasterBuffer {
             stackIn_7_0 = ConfirmedEmailAvailabilityValidator.field_o;
             return stackIn_7_0;
           }
-          var8 = vo.a(param2, 0);
+          var8 = vo.findFriendByName(param2, 0);
           if (var8 == null) {
             stackIn_10_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, tq.field_a, 26);
             return stackIn_10_0;
@@ -60,7 +60,7 @@ abstract class RasterBuffer {
           var4 = 114 % ((param0 - 24) / 54);
           var8.unlinkSecondary(-102);
           LobbyRosterAndAchievementLabels.field_b = LobbyRosterAndAchievementLabels.field_b - 1;
-          var5 = uh.field_Wb;
+          var5 = LobbyRoom.field_Wb;
           var5.writeCipheredByte(param1, 120);
           var5.position = var5.position + 1;
           var6 = var5.position;
@@ -111,7 +111,7 @@ abstract class RasterBuffer {
         int var2 = -99 / ((param0 + 92) / 32);
     }
 
-    final static boolean a(int param0, long param1, String param2, int param3, int[] param4) {
+    final static boolean canOpenQuickChatOptions(int param0, long param1, String param2, int param3, int[] param4) {
         RuntimeException var6 = null;
         boolean stackIn_8_0 = false;
         RuntimeException stackIn_11_0 = null;
@@ -126,7 +126,7 @@ abstract class RasterBuffer {
           }
           boolean decompiledFrameRemainder0 = true;
           if (param4 != null && (param3 != 2 ||
-            TileTextureFilter.a((byte) -125, param1, param2))) {
+            TileTextureFilter.isOnlineFriendOrRoomPlayer((byte) -125, param1, param2))) {
             stackIn_8_0 = true;
             decompiledFrameRemainder0 = false;
           }

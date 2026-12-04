@@ -52,7 +52,7 @@ final class FractalNoiseTextureFilter extends TextureOperator {
         int var1 = GameOptionUnlockResources.field_b * GameOptionUnlockResources.field_b;
         int var2 = -(TextFieldValidator.field_i * TextFieldValidator.field_i) + var1;
         int var3 = var2 * (-ChatPanelAndBackButtonResources.field_b + ce.field_b) / var1 + ChatPanelAndBackButtonResources.field_b;
-        td.field_c.setBoundsAndResetScroll(82, 640, 120, var3, ml.field_w);
+        td.field_c.setBoundsAndResetScroll(82, 640, 120, var3, TextFieldStyle.field_w);
         int var4 = 65 % ((param0 + 14) / 47);
         ProxyAuthenticationRequiredException.a(640, Archive.field_j, 0, ce.field_b - 24, -4803, NetworkArchiveRequest.field_G, 5);
     }
@@ -423,7 +423,7 @@ final class FractalNoiseTextureFilter extends TextureOperator {
         }
     }
 
-    final static boolean h(int param0) {
+    final static boolean isAccountCreationPromptActive(int param0) {
         int var1 = -55 % ((51 - param0) / 47);
         return ModalDialog.field_J;
     }

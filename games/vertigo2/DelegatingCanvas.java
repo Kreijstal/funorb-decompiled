@@ -10,19 +10,19 @@ final class DelegatingCanvas extends java.awt.Canvas {
     static double field_f;
 
     final static void a(byte param0) {
-        nn var1 = (nn) (QuickChatMenuBuilder.field_b.removeFirst((byte) 92));
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (QuickChatMenuBuilder.field_b.removeFirst((byte) 92));
         if (var1 == null) {
-          var1 = new nn();
+          var1 = new RasterStateSnapshot();
         }
         if (param0 < -12) {
-          var1.a(SoftwareRasterizer.field_d, SoftwareRasterizer.field_c, SoftwareRasterizer.field_f, SoftwareRasterizer.field_i, SoftwareRasterizer.field_l, -550, SoftwareRasterizer.field_j, SoftwareRasterizer.field_e);
+          var1.captureRasterState(SoftwareRasterizer.field_d, SoftwareRasterizer.field_c, SoftwareRasterizer.field_f, SoftwareRasterizer.field_i, SoftwareRasterizer.field_l, -550, SoftwareRasterizer.field_j, SoftwareRasterizer.field_e);
           gi.field_v.addFirst(var1, false);
           return;
         }
     }
 
     final static void a(int param0) {
-        if (!FractalNoiseTextureFilter.h(0)) {
+        if (!FractalNoiseTextureFilter.isAccountCreationPromptActive(0)) {
           return;
         }
         if (param0 >= 64) {
@@ -66,7 +66,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = uh.field_Wb;
+          var3 = LobbyRoom.field_Wb;
           var3.writeCipheredByte(param0, 120);
           var3.writeByte(param1.field_w, param2 + 96);
           var3.writeByte(param1.field_n, 103);

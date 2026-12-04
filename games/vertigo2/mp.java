@@ -21,7 +21,7 @@ final class mp {
     }
 
     final void a(int param0, int param1, int param2, int param3, int param4) {
-        bc.a(param0, param2, (byte) 116, this.field_e, param3, param1);
+        NineSliceRenderer.drawNineSliceFrame(param0, param2, (byte) 116, this.field_e, param3, param1);
         if (param4 > -55) {
           mp.a(-42, 20);
         }
@@ -45,7 +45,7 @@ final class mp {
         }
         int var3 = null != MultiplayerRejectionOverlayState.field_d ? 1 : 0;
         if (DebouncedFieldValidator.field_f == 9) {
-          if (!RasterBuffer.a(1, DelegatingCanvas.field_a, QuickChatCategoryArchive.field_d, jo.field_b, ProgressMessageDialog.field_lb)) {
+          if (!RasterBuffer.canOpenQuickChatOptions(1, DelegatingCanvas.field_a, QuickChatCategoryArchive.field_d, jo.field_b, ProgressMessageDialog.field_lb)) {
             if (DebouncedFieldValidator.field_f == 10) {
               if (var3 != 0) {
                 return false;
@@ -60,21 +60,21 @@ final class mp {
               return false;
             }
             if (ModalDialog.field_E == 2 &&
-              !TileTextureFilter.a((byte) -126, BirthDateValidationStatus.field_a, FullscreenFocusCanvas.field_b)) {
+              !TileTextureFilter.isOnlineFriendOrRoomPlayer((byte) -126, BirthDateValidationStatus.field_a, FullscreenFocusCanvas.field_b)) {
               return false;
             }
             if (ModalDialog.field_E != 2) {
               if (var3 != 0) {
                 return false;
               }
-              if (mf.b(-6390)) {
+              if (SpriteLookupAndChatRateLimit.tryAcquireChatSendSlot(-6390)) {
                 var4 = (String) null;
                 ChatPacketAndOverlaySupport.writeChatMessagePacket(ModalDialog.field_E, FullscreenFocusCanvas.field_b, -84, (String) null, param0, CanvasInputAndMusicPatchSupport.field_c);
                 return true;
               }
               return true;
             }
-            if (!mf.b(-6390)) {
+            if (!SpriteLookupAndChatRateLimit.tryAcquireChatSendSlot(-6390)) {
               return true;
             }
             var4Lifetime2 = (String) null;
@@ -99,12 +99,12 @@ final class mp {
         if (DebouncedFieldValidator.field_f == 11 &&
           ArchiveIndex.field_m) {
           if (ModalDialog.field_E == 2 &&
-            !TileTextureFilter.a((byte) -126, BirthDateValidationStatus.field_a, FullscreenFocusCanvas.field_b)) {
+            !TileTextureFilter.isOnlineFriendOrRoomPlayer((byte) -126, BirthDateValidationStatus.field_a, FullscreenFocusCanvas.field_b)) {
             return false;
           }
           if (ModalDialog.field_E != 2) {
             if (var3 == 0) {
-              if (mf.b(-6390)) {
+              if (SpriteLookupAndChatRateLimit.tryAcquireChatSendSlot(-6390)) {
                 var4Lifetime1 = (String) null;
                 ChatPacketAndOverlaySupport.writeChatMessagePacket(ModalDialog.field_E, FullscreenFocusCanvas.field_b, -84, (String) null, param0, CanvasInputAndMusicPatchSupport.field_c);
               }
@@ -112,7 +112,7 @@ final class mp {
             }
             return false;
           }
-          if (mf.b(-6390)) {
+          if (SpriteLookupAndChatRateLimit.tryAcquireChatSendSlot(-6390)) {
             var4Lifetime1Lifetime1 = (String) null;
             ChatPacketAndOverlaySupport.writeChatMessagePacket(ModalDialog.field_E, FullscreenFocusCanvas.field_b, -84, (String) null, param0, CanvasInputAndMusicPatchSupport.field_c);
           }
@@ -125,14 +125,14 @@ final class mp {
         BitPacketBuffer var2 = null;
         BitPacketBuffer var2Lifetime1;
         if (param1 > 17) {
-          var2 = uh.field_Wb;
+          var2 = LobbyRoom.field_Wb;
           var2.writeCipheredByte(param0, 118);
           var2.writeByte(1, 112);
           var2.writeByte(0, 99);
           return;
         }
         mp.a(-79, -52);
-        var2Lifetime1 = uh.field_Wb;
+        var2Lifetime1 = LobbyRoom.field_Wb;
         var2Lifetime1.writeCipheredByte(param0, 118);
         var2Lifetime1.writeByte(1, 112);
         var2Lifetime1.writeByte(0, 99);

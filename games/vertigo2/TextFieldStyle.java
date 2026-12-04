@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-class ml extends DefaultTextWidgetRenderer {
+class TextFieldStyle extends DefaultTextWidgetRenderer {
     static Archive field_u;
     static int field_v;
     static String field_A;
@@ -13,11 +13,11 @@ class ml extends DefaultTextWidgetRenderer {
     static Archive field_y;
     static int field_z;
 
-    ml(int param0) {
+    TextFieldStyle(int param0) {
         this(WeightedCacheEntry.field_x, param0);
     }
 
-    ml(BitmapFont param0, int param1) {
+    TextFieldStyle(BitmapFont param0, int param1) {
         super(param0, 4, 2, 2, 2, param1, -1, 0, 1, param0.field_z, -1, 2147483647, false);
     }
 
@@ -56,11 +56,11 @@ class ml extends DefaultTextWidgetRenderer {
         field_y = null;
     }
 
-    final static Sprite[] a(byte param0, int param1, boolean param2, int param3, int param4, boolean param5) {
+    final static Sprite[] createGradientPanelSprites(byte param0, int param1, boolean param2, int param3, int param4, boolean param5) {
         Sprite var13 = null;
         Sprite var14 = null;
         if (param0 != -13) {
-          ml.a(34, -51, 103, 63, -22, 15);
+          TextFieldStyle.a(34, -51, 103, 63, -22, 15);
         }
         int[] var16 = SoftwareRasterizer.field_l;
         int[] var15 = var16;

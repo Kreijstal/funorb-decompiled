@@ -146,7 +146,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             var3_int = param0.length;
             this.field_E = new String[var3_int];
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
-              this.field_E[var4_int] = vj.a((CharSequence) ((Object) param0[var4_int]), (byte) 8).replace(' ', ' ');
+              this.field_E[var4_int] = vj.canonicalizeDisplayName((CharSequence) ((Object) param0[var4_int]), (byte) 8).replace(' ', ' ');
             }
             var4 = new jc(WeightedCacheEntry.field_x, 0, 1);
             if (param1 != -1546) {
@@ -213,28 +213,28 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
         field_H = new int[23];
         field_I = new int[23];
         field_Q = new boolean[23];
-        tj.a(new int[]{34, 1, 5, 29, 4, 3, 22, 19}, 600, 36, 360, (byte) -116, 0, 175);
-        tj.a(new int[]{2, 20, 21, 30, 5, 9}, 440, 36, 200, (byte) -118, 12, 175);
-        tj.a(new int[]{2, 35, 31, 5, 9}, 460, 36, 180, (byte) -96, 1, 180);
-        tj.a(new int[]{2, 31, 5, 10, 11, 13}, 460, 36, 180, (byte) -95, 2, 180);
-        tj.a(new int[]{2, 31, 5, 13}, 460, 36, 180, (byte) -105, 22, 180);
-        tj.a(new int[]{2, 31, 5, 12, 13}, 460, 36, 180, (byte) -65, 3, 180);
-        tj.a(new int[]{2, 31, 5, 13}, 460, 36, 180, (byte) -69, 4, 180);
-        tj.a(new int[]{23, 7}, 632, 36, 392, (byte) -120, 5, 115);
+        ConnectionPhase.defineStandardMenuLayout(new int[]{34, 1, 5, 29, 4, 3, 22, 19}, 600, 36, 360, (byte) -116, 0, 175);
+        ConnectionPhase.defineStandardMenuLayout(new int[]{2, 20, 21, 30, 5, 9}, 440, 36, 200, (byte) -118, 12, 175);
+        ConnectionPhase.defineStandardMenuLayout(new int[]{2, 35, 31, 5, 9}, 460, 36, 180, (byte) -96, 1, 180);
+        ConnectionPhase.defineStandardMenuLayout(new int[]{2, 31, 5, 10, 11, 13}, 460, 36, 180, (byte) -95, 2, 180);
+        ConnectionPhase.defineStandardMenuLayout(new int[]{2, 31, 5, 13}, 460, 36, 180, (byte) -105, 22, 180);
+        ConnectionPhase.defineStandardMenuLayout(new int[]{2, 31, 5, 12, 13}, 460, 36, 180, (byte) -65, 3, 180);
+        ConnectionPhase.defineStandardMenuLayout(new int[]{2, 31, 5, 13}, 460, 36, 180, (byte) -69, 4, 180);
+        ConnectionPhase.defineStandardMenuLayout(new int[]{23, 7}, 632, 36, 392, (byte) -120, 5, 115);
         DisplayMode.a(430, 192, (byte) 83, 220, new int[]{23, 8}, 620, 6);
         DisplayMode.a(430, 150, (byte) 124, 320, new int[]{25, 26, 8}, 620, 7);
-        tj.a(new int[]{23, 7}, 440, 30, 200, (byte) -110, 8, 320);
+        ConnectionPhase.defineStandardMenuLayout(new int[]{23, 7}, 440, 30, 200, (byte) -110, 8, 320);
         DisplayMode.a(430, 150, (byte) 84, 245, new int[]{3, 7}, 620, 9);
-        tj.a(new int[]{23, 24}, 440, 100, 200, (byte) -86, 10, 240);
-        tj.a(new int[]{7}, 460, 30, 180, (byte) -119, 11, 400);
+        ConnectionPhase.defineStandardMenuLayout(new int[]{23, 24}, 440, 100, 200, (byte) -86, 10, 240);
+        ConnectionPhase.defineStandardMenuLayout(new int[]{7}, 460, 30, 180, (byte) -119, 11, 400);
         DisplayMode.a(430, 300, (byte) 126, 20, new int[]{7, 28, 23}, 620, 13);
-        tj.a(new int[]{27}, 440, 30, 200, (byte) -80, 14, 400);
-        tj.a(new int[]{27}, 440, 30, 200, (byte) -110, 15, 400);
-        tj.a(new int[]{27}, 440, 30, 200, (byte) -91, 20, 400);
-        tj.a(new int[]{27}, 440, 30, 200, (byte) -117, 16, 400);
-        tj.a(new int[]{20, 21, 6, 30, 8}, 440, 36, 200, (byte) -84, 17, 175);
-        tj.a(new int[]{20, 21, 30, 8}, 440, 36, 200, (byte) -116, 18, 175);
+        ConnectionPhase.defineStandardMenuLayout(new int[]{27}, 440, 30, 200, (byte) -80, 14, 400);
+        ConnectionPhase.defineStandardMenuLayout(new int[]{27}, 440, 30, 200, (byte) -110, 15, 400);
+        ConnectionPhase.defineStandardMenuLayout(new int[]{27}, 440, 30, 200, (byte) -91, 20, 400);
+        ConnectionPhase.defineStandardMenuLayout(new int[]{27}, 440, 30, 200, (byte) -117, 16, 400);
+        ConnectionPhase.defineStandardMenuLayout(new int[]{20, 21, 6, 30, 8}, 440, 36, 200, (byte) -84, 17, 175);
+        ConnectionPhase.defineStandardMenuLayout(new int[]{20, 21, 30, 8}, 440, 36, 200, (byte) -116, 18, 175);
         DisplayMode.a(430, 300, (byte) 81, 20, new int[]{7, 33}, 620, 19);
-        tj.a(new int[]{0, 32, 7}, 440, 36, 200, (byte) -127, 21, 210);
+        ConnectionPhase.defineStandardMenuLayout(new int[]{0, 32, 7}, 440, 36, 200, (byte) -127, 21, 210);
     }
 }

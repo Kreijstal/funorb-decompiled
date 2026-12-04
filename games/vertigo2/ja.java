@@ -43,7 +43,7 @@ final class ja {
           for (var4 = 0; var4 < var2_int; var4++) {
             var5 = param0.charAt(var4);
             if (var4 == 0) {
-              var5 = jp.a(true, (char) var5);
+              var5 = SoftwareMesh.toTitleCasePreservingSpecialLetters(true, (char) var5);
             } else {
               var5 = Character.toLowerCase((char) var5);
             }

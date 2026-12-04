@@ -18,7 +18,7 @@ final class GzipDecompressor {
         try {
           MultiplayerRejectionOverlayState.field_d = null;
           BezierTexturePrimitive.field_j = null;
-          qn.field_q = param0;
+          EmailLocalPartValidation.field_q = param0;
           if (AccountRegistrationPanel.field_J != null) {
             AccountRegistrationPanel.field_J.clear(0);
             AccountRegistrationPanel.field_J = null;

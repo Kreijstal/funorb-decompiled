@@ -35,8 +35,8 @@ final class PlayerContextMenu {
             2 == BirthDateValidationStatus.field_d)) {
             var7 = this.getTargetDisplayName(true);
             var4 = var7;
-            var5 = vo.a(this.field_k, 0);
-            var6 = UiWidget.b(this.field_k, 100) ? 1 : 0;
+            var5 = vo.findFriendByName(this.field_k, 0);
+            var6 = UiWidget.hasIgnoredPlayerWithName(this.field_k, 100) ? 1 : 0;
             if (var5 == null &&
               var6 == 0) {
               this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, LobbyAndRasterUtilities.field_e, 69), 4, 0);
@@ -92,7 +92,7 @@ final class PlayerContextMenu {
           this.field_j = 36;
           return;
         }
-        uh var5 = LobbyAndRasterUtilities.findLobbyGameById(0, this.field_j);
+        LobbyRoom var5 = LobbyAndRasterUtilities.findLobbyGameById(0, this.field_j);
         if (var5 != null) {
           var3 = var5.field_Nb;
           if (!var5.field_Sb) {
@@ -216,7 +216,7 @@ final class PlayerContextMenu {
         field_f = (String) null;
     }
 
-    final void addChatVisibilityActions(boolean param0, tn param1) {
+    final void addChatVisibilityActions(boolean param0, ChatMessage param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
@@ -240,7 +240,7 @@ final class PlayerContextMenu {
             this.field_n.addTextMenuAction(ResizableModalDialog.field_P, 13, 0);
           }
           if (param1.field_s == 2) {
-            if (mf.field_b == 0) {
+            if (SpriteLookupAndChatRateLimit.field_b == 0) {
               this.field_n.addTextMenuAction(gm.field_b, 12, 0);
             }
             this.field_n.addTextMenuAction(LobbyAndChatMessages.field_d, 13, 0);
@@ -269,7 +269,7 @@ final class PlayerContextMenu {
         if (param1 != 17) {
           return false;
         }
-        WeaveTextureFilter.field_z = new cb(this.field_l.field_ob, this.field_l.field_C, this.field_l.field_Fb, this.field_l.field_db, param2, PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, ja.field_e, this.field_k, this.field_o);
+        WeaveTextureFilter.field_z = new AbuseReportDialog(this.field_l.field_ob, this.field_l.field_C, this.field_l.field_Fb, this.field_l.field_db, param2, PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, ja.field_e, this.field_k, this.field_o);
         return true;
     }
 

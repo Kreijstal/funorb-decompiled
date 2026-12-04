@@ -122,7 +122,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             stackIn_10_0 = jf.field_J;
             return stackIn_10_0;
           }
-          if (UiWidget.b(param0, 109)) {
+          if (UiWidget.hasIgnoredPlayerWithName(param0, 109)) {
             stackIn_13_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param0}, RasterBuffer.field_f, 55);
             return stackIn_13_0;
           }
@@ -130,11 +130,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             stackIn_17_0 = eb.field_i;
             return stackIn_17_0;
           }
-          if (AccountNameLoginRequest.a(param0, (byte) -116)) {
+          if (AccountNameLoginRequest.hasFriendWithName(param0, (byte) -116)) {
             stackIn_21_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param0}, DiagonalWaveTextureFilter.field_C, -4);
             return stackIn_21_0;
           }
-          var5 = uh.field_Wb;
+          var5 = LobbyRoom.field_Wb;
           var5.writeCipheredByte(param1, 127);
           var5.position = var5.position + 1;
           var4 = var5.position;

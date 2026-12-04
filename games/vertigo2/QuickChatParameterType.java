@@ -56,7 +56,7 @@ final class QuickChatParameterType {
         throw new IllegalStateException();
     }
 
-    final static void a(byte param0, uh param1, String param2, boolean param3) {
+    final static void a(byte param0, LobbyRoom param1, String param2, boolean param3) {
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;

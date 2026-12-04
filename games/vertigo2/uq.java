@@ -17,7 +17,7 @@ final class uq {
         field_b = null;
     }
 
-    final static void a(uh param0, int param1, int param2, int param3, int param4, int param5, int param6, boolean param7) {
+    final static void a(LobbyRoom param0, int param1, int param2, int param3, int param4, int param5, int param6, boolean param7) {
         nk[][] stackIn_32_0 = null;
         int stackIn_33_1 = 0;
         int stackIn_52_0 = 0;

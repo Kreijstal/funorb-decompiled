@@ -128,7 +128,7 @@ final class jc implements WidgetListener {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {
-          var5 = uh.field_Wb;
+          var5 = LobbyRoom.field_Wb;
           var5.writeCipheredByte(param1, param0 ^ -14553);
           var5.position = var5.position + 1;
           var4 = var5.position;

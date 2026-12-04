@@ -4,7 +4,7 @@
 final class LinearRemapTextureFilter extends TextureOperator {
     private int field_F;
     private int field_C;
-    static tj field_I;
+    static ConnectionPhase field_I;
     private int field_z;
     static String field_A;
     static long field_H;
@@ -146,7 +146,7 @@ final class LinearRemapTextureFilter extends TextureOperator {
           TextureOperator.field_n.resetMenuSelection((byte) 34);
         }
         if (TextureMaterialProperties.field_g != param0) {
-          SpriteState.h(0);
+          SpriteState.resetChatTextInput(0);
         }
         FullscreenStatusDialog.field_Y = 0;
     }
@@ -176,7 +176,7 @@ final class LinearRemapTextureFilter extends TextureOperator {
     }
 
     static {
-        field_I = new tj();
+        field_I = new ConnectionPhase();
         field_A = "You are offering a rematch.";
         field_D = "Loading levels";
         field_G = new int[12][65536];

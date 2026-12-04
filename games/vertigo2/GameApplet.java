@@ -41,7 +41,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               }
               StrongCacheEntry.field_I = param3;
               op.field_c = param5;
-              lc.field_a = param5;
+              SpriteSheetDecoder.field_a = param5;
               ValidationStatusWidget.field_T = this;
               ServerReplyDispatcher.field_e = 0;
               AccountTextValidationRequest.field_f = 0;
@@ -136,7 +136,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         RuntimeException decompiledCaughtException = null;
         try {
           MultiplayerRejectionOverlayState.field_b = true;
-          uh.field_sc = true;
+          LobbyRoom.field_sc = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -161,7 +161,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (ValidationStatusWidget.field_T == this &&
             !NodeHashTableIterator.field_g) {
-            HorizontalGradientTextureFilter.field_B = gk.correctedCurrentTimeMillis(52);
+            HorizontalGradientTextureFilter.field_B = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(52);
             ArrayWidgetContainer.sleepMillis(true, 5000L);
             mr.field_b = null;
             this.shutdownApplet((byte) -53, false);
@@ -281,7 +281,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         Throwable decompiledCaughtException = null;
         Object var7 = null;
         try {
-          var2_long = gk.correctedCurrentTimeMillis(50);
+          var2_long = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(50);
           var4 = OutgoingPlayerInputQueue.field_d[NanoFrameTimer.field_d];
           OutgoingPlayerInputQueue.field_d[NanoFrameTimer.field_d] = var2_long;
           NanoFrameTimer.field_d = NanoFrameTimer.field_d + 1 & 31;
@@ -407,9 +407,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           DisplayNameSelectionPanel.field_F.requestFocus();
           MultiplayerRejectionOverlayState.field_b = true;
           MenuSelectionCursor.field_g = true;
-          uh.field_sc = true;
+          LobbyRoom.field_sc = true;
           WidgetWrapper.field_F = false;
-          nf.field_x = gk.correctedCurrentTimeMillis(89);
+          nf.field_x = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(89);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -441,7 +441,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (ValidationStatusWidget.field_T == this &&
             !NodeHashTableIterator.field_g) {
-            HorizontalGradientTextureFilter.field_B = 4000L + gk.correctedCurrentTimeMillis(113);
+            HorizontalGradientTextureFilter.field_B = 4000L + SpriteArchiveAndClientClock.correctedCurrentTimeMillis(113);
             return;
           }
           return;
@@ -820,12 +820,12 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (ValidationStatusWidget.field_T == this &&
             !NodeHashTableIterator.field_g) {
-            uh.field_sc = true;
+            LobbyRoom.field_sc = true;
             if (FlipTextureFilter.field_E &&
-              gk.correctedCurrentTimeMillis(88) - nf.field_x > 1000L) {
+              SpriteArchiveAndClientClock.correctedCurrentTimeMillis(88) - nf.field_x > 1000L) {
               var2 = param0.getClipBounds();
               if (null != var2) {
-                if (lc.field_a > var2.width) {
+                if (SpriteSheetDecoder.field_a > var2.width) {
                   return;
                 }
                 if (var2.height < AccountNameAvailabilityValidator.field_m) {
@@ -863,7 +863,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         int var6_int = 0;
         java.awt.Insets var6 = null;
         try {
-          var2_long = gk.correctedCurrentTimeMillis(param0 ^ 91);
+          var2_long = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(param0 ^ 91);
           var4 = l.field_b[eb.field_e];
           l.field_b[eb.field_e] = var2_long;
           eb.field_e = param0 & eb.field_e + 1;
@@ -876,7 +876,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           CachedNoisePermutation.field_x = CachedNoisePermutation.field_x + 1;
           if (fieldTemp$1 > 50) {
             CachedNoisePermutation.field_x = CachedNoisePermutation.field_x - 50;
-            uh.field_sc = true;
+            LobbyRoom.field_sc = true;
             DisplayNameSelectionPanel.field_F.setSize(op.field_c, gh.field_a);
             DisplayNameSelectionPanel.field_F.setVisible(true);
             if (RetryAndFullscreenState.field_k != null &&
@@ -1016,13 +1016,13 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 nf.recordMaximumHeapMegabytes(true);
                 this.recreateGameCanvas((byte) -57);
-                TextLayout.field_g = nn.createComponentRasterBuffer(gh.field_a, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F), true, op.field_c);
+                TextLayout.field_g = RasterStateSnapshot.createComponentRasterBuffer(gh.field_a, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F), true, op.field_c);
                 this.initializeClient(255);
                 IsaacCipher.field_i = bl.createGameClock(true);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (HorizontalGradientTextureFilter.field_B != 0L) {
-                    stackIn_101_0 = compareLongs(~gk.correctedCurrentTimeMillis(73), ~HorizontalGradientTextureFilter.field_B);
+                    stackIn_101_0 = compareLongs(~SpriteArchiveAndClientClock.correctedCurrentTimeMillis(73), ~HorizontalGradientTextureFilter.field_B);
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_101_0 <= 0)) {

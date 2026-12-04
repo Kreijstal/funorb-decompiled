@@ -4,7 +4,7 @@
 import java.io.*;
 
 final class ProxyAuthenticationRequiredException extends IOException {
-    static tj field_d;
+    static ConnectionPhase field_d;
     static boolean field_b;
     static String field_h;
     static IndexedSprite[] field_e;

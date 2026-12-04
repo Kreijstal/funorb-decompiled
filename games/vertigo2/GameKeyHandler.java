@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event.FocusListener {
-    static jp[] field_b;
+    static SoftwareMesh[] field_b;
     static String field_c;
     static DomainValidationStatus field_a;
     static int field_d;
@@ -34,8 +34,8 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             HighscoreAndChatSupport.field_a = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              gk.field_a.length > var2_int) {
-              var2_int = gk.field_a[var2_int] & -129;
+              SpriteArchiveAndClientClock.field_a.length > var2_int) {
+              var2_int = SpriteArchiveAndClientClock.field_a[var2_int] & -129;
             } else {
               var2_int = -1;
             }
@@ -113,8 +113,8 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           HighscoreAndChatSupport.field_a = 0;
           var2_int = param0.getKeyCode();
           if (var2_int >= 0 &&
-            var2_int < gk.field_a.length) {
-            var2_int = gk.field_a[var2_int];
+            var2_int < SpriteArchiveAndClientClock.field_a.length) {
+            var2_int = SpriteArchiveAndClientClock.field_a[var2_int];
             if ((128 & var2_int) != 0) {
               var2_int = -1;
             }

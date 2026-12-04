@@ -207,23 +207,23 @@ final class DraggableWidgetContainer extends WidgetWrapper {
         if (param0) {
           return 5L;
         }
-        return gk.correctedCurrentTimeMillis(57) - LobbyAndLoginResources.field_b;
+        return SpriteArchiveAndClientClock.correctedCurrentTimeMillis(57) - LobbyAndLoginResources.field_b;
     }
 
     final static void a(int param0, int param1, int param2, boolean param3, String param4, long param5) {
         int var7_int = 0;
         try {
-          uh.field_Wb.writeCipheredByte(param0, 127);
-          uh.field_Wb.position = uh.field_Wb.position + 1;
-          var7_int = uh.field_Wb.position;
+          LobbyRoom.field_Wb.writeCipheredByte(param0, 127);
+          LobbyRoom.field_Wb.position = LobbyRoom.field_Wb.position + 1;
+          var7_int = LobbyRoom.field_Wb.position;
           if (param2 != 0) {
             DraggableWidgetContainer.playIndexedGameSample(-61, -1, -60, -41);
           }
-          uh.field_Wb.writeLong((byte) -119, param5);
-          uh.field_Wb.writeString((byte) 0, param4);
-          uh.field_Wb.writeByte(param1, -75);
-          uh.field_Wb.writeByte(param3 ? 1 : 0, 112);
-          uh.field_Wb.patchByteLength((byte) -125, uh.field_Wb.position - var7_int);
+          LobbyRoom.field_Wb.writeLong((byte) -119, param5);
+          LobbyRoom.field_Wb.writeString((byte) 0, param4);
+          LobbyRoom.field_Wb.writeByte(param1, -75);
+          LobbyRoom.field_Wb.writeByte(param3 ? 1 : 0, 112);
+          LobbyRoom.field_Wb.patchByteLength((byte) -125, LobbyRoom.field_Wb.position - var7_int);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "qg.EA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
         }

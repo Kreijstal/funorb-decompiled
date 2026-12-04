@@ -13,13 +13,13 @@ final class CrossPatternTextureFilter extends TextureOperator {
 
     final static void a(int param0, BitmapFont param1, BitmapFont param2, byte param3) {
         try {
-          bc.field_c = param0;
-          mf.field_c = param2;
+          NineSliceRenderer.field_c = param0;
+          SpriteLookupAndChatRateLimit.field_c = param2;
           gb.field_b = param1;
           if (param3 >= -56) {
             field_A = (String) null;
           }
-          tn.a(SoftwareRasterizer.field_j / 2, SoftwareRasterizer.field_e / 2, 55);
+          ChatMessage.a(SoftwareRasterizer.field_j / 2, SoftwareRasterizer.field_e / 2, 55);
           ViewportSizingController.setSceneViewportBounds(param1.field_M + param1.field_t, (byte) 92, param2.field_M + param2.field_t, param1.field_t, param2.field_t);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "nb.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
@@ -37,15 +37,15 @@ final class CrossPatternTextureFilter extends TextureOperator {
         int var6;
         int var7;
         int var8;
-        tn var9;
+        ChatMessage var9;
         int[] var10;
         int[] var11;
         int[] var12;
         int[] var10Lifetime1;
         var8 = Vertigo2.field_L ? 1 : 0;
         if (param1 < 91) {
-          var9 = (tn) null;
-          CrossPatternTextureFilter.a((tn) null, 86);
+          var9 = (ChatMessage) null;
+          CrossPatternTextureFilter.a((ChatMessage) null, 86);
         }
         var12 = this.field_x.a(param0, (byte) -72);
         var11 = var12;
@@ -118,7 +118,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
         return var10Lifetime1;
     }
 
-    final static tn a(boolean param0, byte param1) {
+    final static ChatMessage a(boolean param0, byte param1) {
         boolean stackIn_5_0 = false;
         int stackIn_11_0 = 0;
         int[] stackIn_24_0 = null;
@@ -140,7 +140,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
         var3 = var8.readUnsignedByte(-11);
         LobbyAndRasterUtilities.field_c = 127 & var3;
         stackIn_5_0 = (0 != (var3 & 128));
-        cb.field_Ib = stackIn_5_0;
+        AbuseReportDialog.field_Ib = stackIn_5_0;
         MusicPatchPcmStream.field_u = var8.readUnsignedByte(-11);
         FrameTimer.field_a = var8.readLong(-31016);
         if (LobbyAndRasterUtilities.field_c == 2) {
@@ -159,25 +159,25 @@ final class CrossPatternTextureFilter extends TextureOperator {
           PixelCacheSlot.field_p = var8.readString(128);
         }
         if (LobbyAndRasterUtilities.field_c == 1) {
-          tj.field_b = var8.readUnsignedShort((byte) -11);
+          ConnectionPhase.field_b = var8.readUnsignedShort((byte) -11);
           MultiplayerStatusMessages.field_a = var8.readString(128);
         } else {
           if (LobbyAndRasterUtilities.field_c == 4) {
-            tj.field_b = var8.readUnsignedShort((byte) -11);
+            ConnectionPhase.field_b = var8.readUnsignedShort((byte) -11);
             MultiplayerStatusMessages.field_a = var8.readString(128);
           } else {
-            tj.field_b = 0;
+            ConnectionPhase.field_b = 0;
             MultiplayerStatusMessages.field_a = null;
           }
         }
         if (!param0) {
-          tj.field_a = hh.readHuffmanCompressedText((byte) -123, 80, var8);
+          ConnectionPhase.field_a = hh.readHuffmanCompressedText((byte) -123, 80, var8);
           ModalDialogHost.field_P = null;
         } else {
           var5 = var8.readUnsignedShort((byte) -11);
           try {
             var9 = wm.field_k.getQuickChatPhrase(1, var5);
-            tj.field_a = var9.formatPhraseTemplate(33);
+            ConnectionPhase.field_a = var9.formatPhraseTemplate(33);
             if (PixelCacheSlot.field_p.equals(ValidationStatusWidget.field_V)) {
               stackIn_24_0 = null;
             } else {
@@ -189,17 +189,17 @@ final class CrossPatternTextureFilter extends TextureOperator {
             var6 = (Exception) (Object) decompiledCaughtException;
             HuffmanCodec.reportClientError((Throwable) ((Object) var6), "CC1", 0);
             ModalDialogHost.field_P = null;
-            tj.field_a = null;
+            ConnectionPhase.field_a = null;
           }
         }
-        return new tn(param0);
+        return new ChatMessage(param0);
     }
 
     final static void h(int param0) {
         if (param0 != -14829) {
           CrossPatternTextureFilter.createMouseWheelInput(-116);
         }
-        hh.a(-20, ValidationStatusIcon.field_H);
+        hh.showQuickChatMenu(-20, ValidationStatusIcon.field_H);
     }
 
     final static MouseWheelInput createMouseWheelInput(int param0) {
@@ -225,7 +225,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
         }
     }
 
-    final static String a(tn param0, int param1) {
+    final static String a(ChatMessage param0, int param1) {
         String stackIn_9_0 = null;
         String stackIn_34_0 = null;
         Object stackIn_37_0 = null;

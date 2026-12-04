@@ -129,7 +129,7 @@ abstract class SocketConnector {
 
     abstract java.net.Socket openSocket(int param0) throws IOException;
 
-    final static AccountTextValidationRequest a(String param0, boolean param1) {
+    final static AccountTextValidationRequest getOrRefreshAccountValidation(String param0, boolean param1) {
         RuntimeException var2 = null;
         String var3 = null;
         AccountTextValidationRequest stackIn_6_0 = null;
@@ -140,7 +140,7 @@ abstract class SocketConnector {
         try {
           if (param1) {
             var3 = (String) null;
-            SocketConnector.a((String) null, true);
+            SocketConnector.getOrRefreshAccountValidation((String) null, true);
           }
           if (DisplayMode.field_c.isValidationComplete((byte) -82) &&
             !param0.equals(DisplayMode.field_c.getValidationText((byte) 105))) {

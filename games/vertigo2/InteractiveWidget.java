@@ -338,9 +338,9 @@ class InteractiveWidget extends UiWidget {
           }
           var4_ref_StringLifetime1 = var1.readString(128);
           var5Lifetime1 = var1.readString(128);
-          var6Lifetime1 = vo.a(var4_ref_StringLifetime1, 0);
+          var6Lifetime1 = vo.findFriendByName(var4_ref_StringLifetime1, 0);
           if (var6Lifetime1 == null) {
-            var6Lifetime1 = vo.a(var5Lifetime1, 0);
+            var6Lifetime1 = vo.findFriendByName(var5Lifetime1, 0);
             if (null != var6Lifetime1) {
               SlopeMagnitudeTextureFilter.field_A.put(var6Lifetime1, (long)rc.a((CharSequence) ((Object) var4_ref_StringLifetime1), 320).hashCode(), -107);
             }
@@ -362,7 +362,7 @@ class InteractiveWidget extends UiWidget {
           var6Lifetime1.unlink(2);
           var7 = (SocialListPlayerRow) (PlayerListAndMusicLoadingResources.field_a.beginBackward((byte) 100));
           while (var7 != null) {
-            if (RandomLineTextureFilter.a(1308, var7, var6Lifetime1)) {
+            if (RandomLineTextureFilter.sortsAfterSocialListPlayer(1308, var7, var6Lifetime1)) {
               var7 = (SocialListPlayerRow) (PlayerListAndMusicLoadingResources.field_a.nextBackward(50));
               if (var9 == 0) {
                 continue;

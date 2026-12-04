@@ -28,7 +28,7 @@ final class FullscreenNoticeType {
     final static void initializeChatHistory(byte param0, int param1) {
         AlphaWidgetContainer.field_I = new int[3];
         field_b = param1;
-        RetryAndFullscreenState.field_l = new tn[param1 * 15];
+        RetryAndFullscreenState.field_l = new ChatMessage[param1 * 15];
         MultiplayerLobbyState.field_d = 0;
         if (param0 > -71) {
           FullscreenNoticeType.initializeChatHistory((byte) -33, -122);

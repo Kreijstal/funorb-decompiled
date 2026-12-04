@@ -8,11 +8,11 @@ final class RandomAccessCacheFile {
     static int field_h;
     private long field_a;
     private long field_e;
-    static tj field_f;
+    static ConnectionPhase field_f;
     static QuickChatParameterType field_g;
     static ArgbSprite field_j;
     static byte[] field_i;
-    static la field_c;
+    static FixedCapacityNodeCache field_c;
     static String field_b;
 
     final static String characterToString(int param0, char param1) {
@@ -125,7 +125,7 @@ final class RandomAccessCacheFile {
         field_i = null;
         field_b = null;
         if (param0) {
-          field_c = (la) null;
+          field_c = (FixedCapacityNodeCache) null;
         }
         field_j = null;
     }
@@ -141,13 +141,13 @@ final class RandomAccessCacheFile {
     static {
         int var0 = 0;
         field_h = 0;
-        field_f = new tj();
+        field_f = new ConnectionPhase();
         field_g = new QuickChatParameterType(10, 2, 2, 0);
         field_i = new byte[4096];
         for (var0 = 0; var0 < 4096; var0++) {
           field_i[var0] = (byte)-56;
         }
         field_b = "You cannot chat to <%0> because <%0> is not in your friend list.";
-        field_c = new la(16);
+        field_c = new FixedCapacityNodeCache(16);
     }
 }

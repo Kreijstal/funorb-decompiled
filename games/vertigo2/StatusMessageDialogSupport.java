@@ -28,7 +28,7 @@ class StatusMessageDialogSupport extends DualLinkNode {
           }
           var5 = -(var4 / 2) + 7 + (-110 + var3 / 2);
           oc.field_v.setBoundsAndResetScroll(77, 320, -120 + var3 - var5 * 2, var5, (-320 + var2_int) / 2);
-          oc.field_v.field_Bb = vl.a(oc.field_v.field_db, 3, 0, 2105376, 11579568, 8421504);
+          oc.field_v.field_Bb = vl.createGradientNineSliceFrame(oc.field_v.field_db, 3, 0, 2105376, 11579568, 8421504);
           DialogMessagePane.field_I.setBoundsAndResetScroll(125, -48 + oc.field_v.field_Fb, -20 + (oc.field_v.field_db - 24), 16, 24);
           gb.field_c.setBoundsAndResetScroll(79, 80, 24, -44 + oc.field_v.field_db, 120);
         } catch (RuntimeException runtimeException) {

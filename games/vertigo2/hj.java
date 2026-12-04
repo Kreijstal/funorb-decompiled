@@ -3,7 +3,7 @@
  */
 final class hj {
     static tq field_a;
-    static tj field_f;
+    static ConnectionPhase field_f;
     static int field_c;
     static boolean field_g;
     static SpriteSheetLoader field_e;
@@ -16,8 +16,8 @@ final class hj {
           WeightedCacheEntry.field_v.setMasterVolume(-82, param0);
         }
         if (param1 > 121) {
-          if (null != jp.field_n) {
-            jp.field_n.setVolume(param0, (byte) -50);
+          if (null != SoftwareMesh.field_n) {
+            SoftwareMesh.field_n.setVolume(param0, (byte) -50);
           }
           return;
         }
@@ -94,7 +94,7 @@ final class hj {
             stackIn_50_11 = (LevelRenderer.field_b) || (PacketBuffer.field_q);
             HashNoiseTextureFilter.updateLobbyInterfaceWithIntGuard(stackIn_44_0, stackIn_44_1, stackIn_44_2 != 0, stackIn_44_3, stackIn_44_4, stackIn_45_5, stackIn_48_6, stackIn_48_7, stackIn_48_8, stackIn_48_9, stackIn_48_10, stackIn_50_11);
             if (AgeValidator.field_p) {
-              uh.field_Wb.writeCipheredByte(57, 123);
+              LobbyRoom.field_Wb.writeCipheredByte(57, 123);
               AgeValidator.field_p = false;
             }
             if (param0 != 1726) {
@@ -103,7 +103,7 @@ final class hj {
             if (!LevelCamera.field_v) {
               return;
             }
-            uh.field_Wb.writeCipheredByte(10, 122);
+            LobbyRoom.field_Wb.writeCipheredByte(10, 122);
             LevelCamera.field_v = false;
             return;
           }
@@ -123,7 +123,7 @@ final class hj {
           HashNoiseTextureFilter.updateLobbyInterfaceWithIntGuard(stackIn_24_0, stackIn_24_1, stackIn_24_2 != 0, stackIn_24_3, stackIn_24_4, stackIn_25_5, stackIn_28_6, stackIn_28_7, stackIn_28_8, stackIn_28_9, stackIn_28_10, stackIn_30_11);
         }
         if (AgeValidator.field_p) {
-          uh.field_Wb.writeCipheredByte(57, 123);
+          LobbyRoom.field_Wb.writeCipheredByte(57, 123);
           AgeValidator.field_p = false;
         }
         if (param0 != 1726) {
@@ -132,7 +132,7 @@ final class hj {
         if (!LevelCamera.field_v) {
           return;
         }
-        uh.field_Wb.writeCipheredByte(10, 122);
+        LobbyRoom.field_Wb.writeCipheredByte(10, 122);
         LevelCamera.field_v = false;
     }
 
@@ -147,6 +147,6 @@ final class hj {
 
     static {
         field_a = new tq(0);
-        field_f = new tj();
+        field_f = new ConnectionPhase();
     }
 }

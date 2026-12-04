@@ -50,7 +50,7 @@ final class mj {
           }
           DiskCacheWorker.a(param1, param16, param19, param9, false);
           LobbyPlayerRow.initializeSocialListPanels(param9, -52);
-          ha.a(param0, param6, param5, param12, param8, param7, param15, param18, param3, param17 + 23161, param10, param13, param4, param11, param9);
+          LoadingProgressBar.initializeLobbyGamePanels(param0, param6, param5, param12, param8, param7, param15, param18, param3, param17 + 23161, param10, param13, param4, param11, param9);
           ti.a(param14, param9, 4, param2);
           LobbyRosterAndAchievementLabels.a((byte) 13);
           DisplayNameSelectionPanel.initializeGameViewPanels(false);
@@ -212,7 +212,7 @@ final class mj {
         }
     }
 
-    final static int a(int param0, Random param1, int param2) {
+    final static int nextBoundedRandomInt(int param0, Random param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

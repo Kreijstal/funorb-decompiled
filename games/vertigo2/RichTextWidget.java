@@ -34,15 +34,15 @@ class RichTextWidget extends InteractiveWidget {
 
     boolean takeFocus(byte param0, UiWidget param1) {
         RuntimeException var3 = null;
-        qn var4 = null;
+        EmailLocalPartValidation var4 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 116) {
-            var4 = (qn) null;
-            RichTextWidget.a(-65, (byte) 81, (qn) null);
+            var4 = (EmailLocalPartValidation) null;
+            RichTextWidget.a(-65, (byte) 81, (EmailLocalPartValidation) null);
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -248,10 +248,10 @@ class RichTextWidget extends InteractiveWidget {
         this.rebuildHotspotBounds((byte) -127);
     }
 
-    final static void a(int param0, byte param1, qn param2) {
+    final static void a(int param0, byte param1, EmailLocalPartValidation param2) {
         BitPacketBuffer var3 = null;
         try {
-          var3 = uh.field_Wb;
+          var3 = LobbyRoom.field_Wb;
           var3.writeCipheredByte(param0, 125);
           int var4 = -75 % ((param1 + 70) / 44);
           var3.writeByte(param2.field_n, 125);

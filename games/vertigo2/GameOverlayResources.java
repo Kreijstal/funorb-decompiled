@@ -27,7 +27,7 @@ final class GameOverlayResources {
     }
 
     final static void a(int param0, boolean param1) {
-        BitPacketBuffer var2 = uh.field_Wb;
+        BitPacketBuffer var2 = LobbyRoom.field_Wb;
         var2.writeCipheredByte(param0, 122);
         var2.writeByte(1, -99);
         var2.writeByte(3, 98);

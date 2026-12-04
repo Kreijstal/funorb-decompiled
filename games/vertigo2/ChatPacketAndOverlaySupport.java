@@ -49,7 +49,7 @@ final class ChatPacketAndOverlaySupport extends wm {
         BitPacketBuffer var9 = null;
         int var7 = 0;
         try {
-          var9 = uh.field_Wb;
+          var9 = LobbyRoom.field_Wb;
           BitPacketBuffer var6 = var9;
           var9.writeCipheredByte(param4, 122);
           var9.position = var9.position + 1;

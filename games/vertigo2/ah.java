@@ -7,7 +7,7 @@ class ah extends LobbyAndChatMessages {
     static String field_k;
 
     final static void a(byte param0, int param1) {
-        BitPacketBuffer var2 = uh.field_Wb;
+        BitPacketBuffer var2 = LobbyRoom.field_Wb;
         var2.writeCipheredByte(param1, 124);
         if (param0 != -50) {
           return;
@@ -1272,7 +1272,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -70, "YOUCOMPLETEDCOOP");
                 if (null != var2) {
-                  uh.field_lc = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  LobbyRoom.field_lc = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -73, "YOUFAILEDCOOP");
                 if (var2 != null) {
@@ -1308,7 +1308,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -31, "SECONDS");
                 if (var2 != null) {
-                  tn.field_g = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  ChatMessage.field_g = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -44, "YOUDDIED");
                 if (var2 != null) {
@@ -1332,7 +1332,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -50, "SPECTATORESULTDRAW");
                 if (null != var2) {
-                  jp.field_u = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  SoftwareMesh.field_u = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -55, "PURPLE");
                 if (null != var2) {
@@ -1372,7 +1372,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -33, "INGAME_TIME");
                 if (null != var2) {
-                  mc.field_f = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  ClientWidgetTheme.field_f = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -124, "GAMEOVER");
                 if (var2 != null) {
@@ -1440,7 +1440,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -123, "STARTINGGAME");
                 if (null != var2) {
-                  j.field_o = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  IncomingGamePacketReader.field_o = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = en.readNamedGameTextResource((byte) -103, "keycode_backwards");
                 if (null != var2) {
@@ -1468,7 +1468,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -107, "keycode_turnleft");
                 if (var2 != null) {
-                  tn.field_c = var2[0] & 255;
+                  ChatMessage.field_c = var2[0] & 255;
                 }
                 var2 = en.readNamedGameTextResource((byte) -98, "keycode_turnright");
                 if (var2 != null) {
@@ -1500,7 +1500,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.readNamedGameTextResource((byte) -65, "keycode_turnleft_classic");
                 if (var2 != null) {
-                  bc.field_b = 255 & var2[0];
+                  NineSliceRenderer.field_b = 255 & var2[0];
                 }
                 var2 = en.readNamedGameTextResource((byte) -72, "keycode_turnright_classic");
                 if (null != var2) {

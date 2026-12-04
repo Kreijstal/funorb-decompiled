@@ -3,7 +3,7 @@
  */
 final class RetryAndFullscreenState extends LobbyAndChatMessages {
     static int field_j;
-    static tn[] field_l;
+    static ChatMessage[] field_l;
     static int field_m;
     static boolean field_o;
     static java.awt.Frame field_k;

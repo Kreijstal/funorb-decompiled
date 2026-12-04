@@ -13,7 +13,7 @@ final class ColorGradientTextureFilter extends TextureOperator {
     static int field_G;
 
     final static void d(int param0, int param1) {
-        BitPacketBuffer var2 = uh.field_Wb;
+        BitPacketBuffer var2 = LobbyRoom.field_Wb;
         var2.writeCipheredByte(param1, 119);
         var2.writeByte(2, param0 ^ 108);
         var2.writeByte(4, 101);
@@ -511,7 +511,7 @@ final class ColorGradientTextureFilter extends TextureOperator {
         this.field_z = new int[257];
     }
 
-    final static boolean a(CharSequence param0, int param1, boolean param2) {
+    final static boolean isValidAccountName(CharSequence param0, int param1, boolean param2) {
         int var6 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;

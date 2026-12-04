@@ -545,13 +545,13 @@ final class HuffmanCodec {
               var3 = var3 + param1;
             }
             ir.a(-8957, var3);
-            var7 = mr.a(":", (byte) -48, "%3a", var3);
-            var8 = mr.a("@", (byte) -48, "%40", var7);
+            var7 = mr.replaceAllOccurrences(":", (byte) -48, "%3a", var3);
+            var8 = mr.replaceAllOccurrences("@", (byte) -48, "%40", var7);
             if (param2 != 0) {
               return;
             }
-            var9 = mr.a("&", (byte) -48, "%26", var8);
-            var10 = mr.a("#", (byte) -48, "%23", var9);
+            var9 = mr.replaceAllOccurrences("&", (byte) -48, "%26", var8);
+            var10 = mr.replaceAllOccurrences("#", (byte) -48, "%23", var9);
             if (null == LineTexturePrimitive.field_h) {
               return;
             }

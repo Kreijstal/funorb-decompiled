@@ -116,7 +116,7 @@ final class td implements WidgetListener {
         field_c = null;
     }
 
-    final static Sprite a(int param0) {
+    final static Sprite createFirstDecodedRgbOrArgbSprite(int param0) {
         int var5_int = 0;
         int var6 = 0;
         int var1;
@@ -150,7 +150,7 @@ final class td implements WidgetListener {
           }
           var3 = new ArgbSprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[0], pc.field_a[0], mh.field_c[0], CampaignScoreSubmission.field_w[0], var13);
         }
-        la.a((byte) 37);
+        FixedCapacityNodeCache.clearDecodedSpriteScratch((byte) 37);
         return (Sprite) (var3);
     }
 

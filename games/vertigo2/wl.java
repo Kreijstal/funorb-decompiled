@@ -13,8 +13,8 @@ final class wl {
         String var7 = null;
         int var8 = 0;
         try {
-          ProceduralTextureGraph.field_u[0] = j.field_r.nextInt();
-          ProceduralTextureGraph.field_u[1] = j.field_r.nextInt();
+          ProceduralTextureGraph.field_u[0] = IncomingGamePacketReader.field_r.nextInt();
+          ProceduralTextureGraph.field_u[1] = IncomingGamePacketReader.field_r.nextInt();
           ProceduralTextureGraph.field_u[2] = (int)(CellularNoiseTextureFilter.field_F >> 32);
           UiWidget.field_x.position = 0;
           ProceduralTextureGraph.field_u[3] = (int)CellularNoiseTextureFilter.field_F;
@@ -25,18 +25,18 @@ final class wl {
           LevelCamera.writeRandomDatBytes(UiWidget.field_x, 117);
           UiWidget.field_x.writeShort(param3, -1783);
           param4.writeCredentials(UiWidget.field_x, 47);
-          uh.field_Wb.position = 0;
+          LobbyRoom.field_Wb.position = 0;
           if (param0) {
-            uh.field_Wb.writeByte(18, 95);
+            LobbyRoom.field_Wb.writeByte(18, 95);
           }
           if (!param0 ||
             Vertigo2.field_L) {
-            uh.field_Wb.writeByte(16, 78);
+            LobbyRoom.field_Wb.writeByte(16, 78);
           }
-          uh.field_Wb.position = uh.field_Wb.position + 2;
-          var5_int = uh.field_Wb.position;
-          uh.field_Wb.writeInt(ng.field_c, 0);
-          uh.field_Wb.writeLong((byte) -116, ArchiveIndex.field_d);
+          LobbyRoom.field_Wb.position = LobbyRoom.field_Wb.position + 2;
+          var5_int = LobbyRoom.field_Wb.position;
+          LobbyRoom.field_Wb.writeInt(ng.field_c, 0);
+          LobbyRoom.field_Wb.writeLong((byte) -116, ArchiveIndex.field_d);
           var6 = 0;
           if (EllipseTexturePrimitive.field_i) {
             var6 = var6 | 1;
@@ -50,18 +50,18 @@ final class wl {
           if (go.field_g != null) {
             var6 = var6 | 16;
           }
-          uh.field_Wb.writeByte(var6, -127);
+          LobbyRoom.field_Wb.writeByte(var6, -127);
           var7 = Bzip2State.readSavedAppletSettings(LoginPanel.getActiveApplet((byte) 66), (byte) 114);
           if (null == var7) {
             var7 = "";
           }
-          uh.field_Wb.writeString((byte) 0, var7);
+          LobbyRoom.field_Wb.writeString((byte) 0, var7);
           if (go.field_g != null) {
-            uh.field_Wb.writeCircumfixedString(684868900, go.field_g);
+            LobbyRoom.field_Wb.writeCircumfixedString(684868900, go.field_g);
           }
           var8 = -1 % ((param2 - 22) / 34);
-          StatefulWidgetRenderer.a(ColorGradientTextureFilter.field_H, uh.field_Wb, ConstantMonochromeTextureFilter.field_E, 12, UiWidget.field_x);
-          uh.field_Wb.patchShortLength((byte) -116, uh.field_Wb.position - var5_int);
+          StatefulWidgetRenderer.a(ColorGradientTextureFilter.field_H, LobbyRoom.field_Wb, ConstantMonochromeTextureFilter.field_E, 12, UiWidget.field_x);
+          LobbyRoom.field_Wb.patchShortLength((byte) -116, LobbyRoom.field_Wb.position - var5_int);
           HorizontalGradientTextureFilter.d(50, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -78,7 +78,7 @@ final class wl {
         }
     }
 
-    final static void a(jp param0, boolean param1, int param2, int param3, int param4) {
+    final static void a(SoftwareMesh param0, boolean param1, int param2, int param3, int param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_13_0 = false;
         int stackIn_24_0 = 0;
@@ -139,11 +139,11 @@ final class wl {
             if (var19 == 0) {
               if (stackIn_13_0) {
                 var12 = IntrusiveDeque.field_a[var9];
-                var13 = ml.field_t[var9];
+                var13 = TextFieldStyle.field_t[var9];
                 var14 = IntrusiveDeque.field_a[var10] - var12;
                 var15 = -var12 + IntrusiveDeque.field_a[var11];
-                var16 = -var13 + ml.field_t[var10];
-                var17 = ml.field_t[var11] - var13;
+                var16 = -var13 + TextFieldStyle.field_t[var10];
+                var17 = TextFieldStyle.field_t[var11] - var13;
               }
               if (!stackIn_13_0 ||
                 -(var15 * var16) + var14 * var17 < 0) {

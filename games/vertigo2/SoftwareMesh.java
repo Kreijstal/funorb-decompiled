@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jp {
+final class SoftwareMesh {
     static String field_u;
     static CrossfadingMidiPcmStream field_n;
     short[] field_Q;
@@ -114,25 +114,25 @@ final class jp {
         this.field_k = var7;
     }
 
-    final static char a(boolean param0, char param1) {
+    final static char toTitleCasePreservingSpecialLetters(boolean param0, char param1) {
         if (param1 != 181 &&
           param1 != 402) {
           if (!param0) {
-            jp.a(true, 'f');
+            SoftwareMesh.toTitleCasePreservingSpecialLetters(true, 'f');
           }
           return Character.toTitleCase(param1);
         }
         return param1;
     }
 
-    private final void b(boolean param0) {
+    private final void invalidateVertexBounds(boolean param0) {
         this.field_i = false;
         if (!param0) {
           this.field_O = (short[]) null;
         }
     }
 
-    final void a(int param0, byte param1, int param2, int param3, int param4) {
+    final void scaleVertices(int param0, byte param1, int param2, int param3, int param4) {
         int var6 = 0;
         int var8 = Vertigo2.field_L ? 1 : 0;
         for (var6 = 0; this.field_F > var6; var6++) {
@@ -141,10 +141,10 @@ final class jp {
           this.field_m[var6] = (short)(this.field_m[var6] * param3 / param4);
         }
         int var7 = -7 / ((-70 - param1) / 45);
-        this.b(true);
+        this.invalidateVertexBounds(true);
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void translateVertices(int param0, int param1, int param2, int param3) {
         int var6 = 0;
         int var7 = Vertigo2.field_L ? 1 : 0;
         int var5 = -72 % ((param3 - 67) / 57);
@@ -153,10 +153,10 @@ final class jp {
           this.field_r[var6] = (short)(this.field_r[var6] + param0);
           this.field_m[var6] = (short)(this.field_m[var6] + param1);
         }
-        this.b(true);
+        this.invalidateVertexBounds(true);
     }
 
-    jp() {
+    SoftwareMesh() {
         this.field_i = false;
         this.field_G = (byte) 0;
     }

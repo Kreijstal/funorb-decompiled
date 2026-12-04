@@ -29,7 +29,7 @@ final class PcmOutputWorker implements Runnable {
         var9 = Vertigo2.field_L ? 1 : 0;
         try {
           var10 = (CharSequence) ((Object) param2);
-          var3_int = gb.a((byte) -49, param1, var10);
+          var3_int = gb.countCharacterOccurrences((byte) -49, param1, var10);
           if (param0 != -9) {
             stackIn_3_0 = (String[]) null;
             return stackIn_3_0;
@@ -135,7 +135,7 @@ final class PcmOutputWorker implements Runnable {
         BufferedRandomAccessFile.field_j.setBoundsAndResetScroll(94, MouseWheelInput.field_k.field_Fb, MouseWheelInput.field_k.field_db - (MidiPcmStream.field_S ? var1 : 0), !MidiPcmStream.field_S ? 0 : var1, 0);
         PauseMenuResources.layoutPauseMenuPanels((byte) -52);
         DirectByteStorage.field_j.setBoundsAndResetScroll(123, ca.field_h.field_Fb, 40, ca.field_h.field_db - 40, 0);
-        qn.field_s.setBoundsAndResetScroll(121, QuickChatCategoryDefinition.field_A.field_Fb, 30, 0, 0);
+        EmailLocalPartValidation.field_s.setBoundsAndResetScroll(121, QuickChatCategoryDefinition.field_A.field_Fb, 30, 0, 0);
         ja.field_b.setBoundsAndResetScroll(115, QuickChatCategoryDefinition.field_A.field_Fb, -30 + (-2 + QuickChatCategoryDefinition.field_A.field_db - 40), 30, 0);
         PauseMenuResources.field_a.setBoundsAndResetScroll(72, 68, 30, 5, 5);
         mn.field_n.setBoundsAndResetScroll(82, 78, 30, 5, 75);
@@ -151,7 +151,7 @@ final class PcmOutputWorker implements Runnable {
         if (!MidiPcmStream.field_S) {
           var4 = 0;
         }
-        la.field_f.setBoundsAndResetScroll(74, QuickChatCategoryDefinition.field_A.field_Fb - var4, 40, -40 + QuickChatCategoryDefinition.field_A.field_db, var4);
+        FixedCapacityNodeCache.field_f.setBoundsAndResetScroll(74, QuickChatCategoryDefinition.field_A.field_Fb - var4, 40, -40 + QuickChatCategoryDefinition.field_A.field_db, var4);
     }
 
     PcmOutputWorker() {

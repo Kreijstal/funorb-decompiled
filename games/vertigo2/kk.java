@@ -73,7 +73,7 @@ final class kk {
         byte[] var11;
         int var5Lifetime1;
         var9 = Vertigo2.field_L ? 1 : 0;
-        var2 = (CachedNoisePermutation) (RandomAccessCacheFile.field_c.a((long)param0, false));
+        var2 = (CachedNoisePermutation) (RandomAccessCacheFile.field_c.findAndTouchNode((long)param0, false));
         if (var2 == null) {
           var11 = new byte[512];
           var10 = var11;
@@ -84,14 +84,14 @@ final class kk {
           }
           for (var5Lifetime1 = 0; var5Lifetime1 < 255; var5Lifetime1++) {
             var6 = -var5Lifetime1 + 255;
-            var7 = mj.a(-116, var4, var6);
+            var7 = mj.nextBoundedRandomInt(-116, var4, var6);
             var8 = var11[var7];
             var3[var7] = var11[var6];
             var3[511 - var5Lifetime1] = (byte) var8;
             var3[var6] = (byte) var8;
           }
           var2 = new CachedNoisePermutation(var11);
-          RandomAccessCacheFile.field_c.a(-1, var2, (long)param0);
+          RandomAccessCacheFile.field_c.cacheNode(-1, var2, (long)param0);
         }
         if (param1 != 38) {
           kk.a((byte) 22);
@@ -110,7 +110,7 @@ final class kk {
     }
 
     final static void a(byte param0) {
-        SoundCache.field_a = gk.correctedCurrentTimeMillis(53);
+        SoundCache.field_a = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(53);
         if (param0 != 43) {
           kk.a(-94, (byte) -26);
         }
@@ -167,14 +167,14 @@ final class kk {
           kk.a(117, (byte) 117);
         }
         field_a = null;
-        gk.field_c = null;
-        if (null != ha.field_a) {
-          SharedPanelAndClientSettingsResources.field_d = ha.field_a;
+        SpriteArchiveAndClientClock.field_c = null;
+        if (null != LoadingProgressBar.field_a) {
+          SharedPanelAndClientSettingsResources.field_d = LoadingProgressBar.field_a;
           TextureMaterialProperties.field_b = MaskBlendTextureFilter.field_z;
           SharedPanelAndClientSettingsResources.field_d.field_B = -1;
           SharedPanelAndClientSettingsResources.field_d.field_H = -1;
           MaskBlendTextureFilter.field_z = null;
-          ha.field_a = null;
+          LoadingProgressBar.field_a = null;
         }
         SamplePlaybackEntry.field_o = null;
         PlayerAvatarRenderer.field_j = null;

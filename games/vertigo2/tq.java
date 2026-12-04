@@ -99,37 +99,37 @@ final class tq {
         int var3 = 0;
         long var3_long = 0L;
         LobbyPlayerRow var3_ref_bs = null;
-        uh var4 = null;
+        LobbyRoom var4 = null;
         int var4_int = 0;
         int var5 = 0;
-        uh var6 = null;
+        LobbyRoom var6 = null;
         LobbyPlayerRow var7 = null;
         int var8 = 0;
         LobbyPlayerRow var8_ref_bs = null;
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
-        uh var13 = null;
+        LobbyRoom var13 = null;
         LobbyPlayerRow var14 = null;
-        uh var15 = null;
+        LobbyRoom var15 = null;
         Object var16 = null;
         Object var17 = null;
         Object var18 = null;
-        uh var18_ref = null;
+        LobbyRoom var18_ref = null;
         String var19 = null;
         String var20 = null;
         String var21 = null;
         LobbyPlayerRow var22 = null;
         LobbyPlayerRow var23 = null;
-        uh var24 = null;
+        LobbyRoom var24 = null;
         LobbyPlayerRow var25 = null;
         String var26 = null;
         String var27 = null;
         LobbyPlayerRow var28 = null;
         LobbyPlayerRow var29 = null;
         Object var30 = null;
-        uh var31 = null;
-        uh var32 = null;
+        LobbyRoom var31 = null;
+        LobbyRoom var32 = null;
         LobbyPlayerRow var33 = null;
         LobbyPlayerRow var3_ref_bsLifetime1;
         int var3Lifetime1;
@@ -177,7 +177,7 @@ final class tq {
                 var8_ref_bs = new LobbyPlayerRow(var20, var21, var3_long);
                 GameShell.field_l.put(var8_ref_bs, var3_long, 61);
               }
-              var8_ref_bs.field_Jb = gk.correctedCurrentTimeMillis(53) - (long)((PacketBuffer) ((Object) var1)).readInt(true);
+              var8_ref_bs.field_Jb = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(53) - (long)((PacketBuffer) ((Object) var1)).readInt(true);
               var8_ref_bs.field_Rb = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) -11);
               var10 = ((PacketBuffer) ((Object) var1)).readVarInt(false);
               var8_ref_bs.field_Mb = var10 >> 1;
@@ -221,9 +221,9 @@ final class tq {
             }
             if (var2 == 8) {
               var3 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) -11);
-              var4 = (uh) (LobbyConnectionState.field_b.get(3661, (long)var3));
+              var4 = (LobbyRoom) (LobbyConnectionState.field_b.get(3661, (long)var3));
               if (var4 == null) {
-                var4 = new uh(BrickPatternTextureFilter.field_A);
+                var4 = new LobbyRoom(BrickPatternTextureFilter.field_A);
                 LobbyConnectionState.field_b.put(var4, (long)var3, 45);
               }
               MidiNoteMask.a(var4, true, var1, true);
@@ -233,7 +233,7 @@ final class tq {
             if (9 == var2) {
               var3Lifetime4 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) -11);
               var4_int = ((PacketBuffer) ((Object) var1)).readUnsignedByte(-11);
-              var32 = (uh) (LobbyConnectionState.field_b.get(3661, (long)var3Lifetime4));
+              var32 = (LobbyRoom) (LobbyConnectionState.field_b.get(3661, (long)var3Lifetime4));
               if (var32 == null) {
                 return;
               }
@@ -247,11 +247,11 @@ final class tq {
               return;
             }
             if (var2 == 10) {
-              var31 = (uh) (CachedMaterialTextureSource.field_p.beginBackward((byte) 100));
+              var31 = (LobbyRoom) (CachedMaterialTextureSource.field_p.beginBackward((byte) 100));
               while (var31 != null) {
                 var31.unlink(2);
                 var31.unlinkSecondary(-103);
-                var31 = (uh) (CachedMaterialTextureSource.field_p.nextBackward(49));
+                var31 = (LobbyRoom) (CachedMaterialTextureSource.field_p.nextBackward(49));
               }
               return;
             }
@@ -260,7 +260,7 @@ final class tq {
               if (var2 == 13) {
                 var3Lifetime5 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) -11);
                 var4_intLifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(-11);
-                var15 = (uh) (LobbyConnectionState.field_b.get(3661, (long)var3Lifetime5));
+                var15 = (LobbyRoom) (LobbyConnectionState.field_b.get(3661, (long)var3Lifetime5));
                 if (var15 == null) {
                   return;
                 }
@@ -328,12 +328,12 @@ final class tq {
                       Archive.field_h = 0L;
                       return;
                     }
-                    Archive.field_h = (long)var3Lifetime5 + gk.correctedCurrentTimeMillis(102);
+                    Archive.field_h = (long)var3Lifetime5 + SpriteArchiveAndClientClock.correctedCurrentTimeMillis(102);
                     return;
                   }
                   if (var2 == 22) {
                     rp.field_a = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) -11);
-                    qn.field_w = ((PacketBuffer) ((Object) var1)).readVarInt(false);
+                    EmailLocalPartValidation.field_w = ((PacketBuffer) ((Object) var1)).readVarInt(false);
                     return;
                   }
                   if (var2 == 23) {
@@ -380,7 +380,7 @@ final class tq {
               return;
             }
             var3Lifetime6 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) -11);
-            var18_ref = (uh) (LobbyConnectionState.field_b.get(param0 ^ -3597, (long)var3Lifetime6));
+            var18_ref = (LobbyRoom) (LobbyConnectionState.field_b.get(param0 ^ -3597, (long)var3Lifetime6));
             var24 = var18_ref;
             if (var24 != null) {
               if (var2 != 11) {
@@ -417,7 +417,7 @@ final class tq {
           }
           if (4 == var2) {
             var3Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) -11);
-            BezierTexturePrimitive.field_j = new uh(BrickPatternTextureFilter.field_A);
+            BezierTexturePrimitive.field_j = new LobbyRoom(BrickPatternTextureFilter.field_A);
             BezierTexturePrimitive.field_j.setSecondaryKey(-1, (long)var3Lifetime1);
             MidiNoteMask.a(BezierTexturePrimitive.field_j, true, var1, false);
             Archive.field_h = 0L;
@@ -429,14 +429,14 @@ final class tq {
             MultiplayerRejectionOverlayState.field_d = null;
           } else {
             if (MultiplayerRejectionOverlayState.field_d == null) {
-              MultiplayerRejectionOverlayState.field_d = new uh(BrickPatternTextureFilter.field_A);
+              MultiplayerRejectionOverlayState.field_d = new LobbyRoom(BrickPatternTextureFilter.field_A);
             }
           }
           if (var2 != 3) {
-            qn.field_q = false;
+            EmailLocalPartValidation.field_q = false;
             return;
           }
-          qn.field_q = true;
+          EmailLocalPartValidation.field_q = true;
           for (var3Lifetime2 = 0; WeightedCacheEntry.field_w.length > var3Lifetime2; var3Lifetime2++) {
             WeightedCacheEntry.field_w[var3Lifetime2] = ((PacketBuffer) ((Object) var1)).readSignedByte(114);
           }

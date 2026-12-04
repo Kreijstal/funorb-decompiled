@@ -22,8 +22,8 @@ final class DisplacementTextureFilter extends TextureOperator {
         try {
           if (10 > WeightedCacheEntry.field_A) {
             var3_int = 0;
-            if (uh.field_sc) {
-              uh.field_sc = false;
+            if (LobbyRoom.field_sc) {
+              LobbyRoom.field_sc = false;
               var3_int = 1;
             }
             tq.drawStartupProgressBar(LevelSimulation.field_M, var3_int != 0, MidiPcmStream.h(2), (byte) -128, ScrollableWidgetPane.getStartupLoadingPercent((byte) -18));

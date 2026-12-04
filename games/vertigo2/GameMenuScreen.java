@@ -80,7 +80,7 @@ final class GameMenuScreen {
         var4 = Vertigo2.field_L ? 1 : 0;
         if (!ProxyAuthenticationRequiredException.field_b &&
           !FlipTextureFilter.field_C) {
-          while (NodeHashTableIterator.a(false)) {
+          while (NodeHashTableIterator.pollKeyEvent(false)) {
             if (DebouncedFieldValidator.field_f != 13) {
               this.applyMenuKeyEvent((byte) 106);
               if (-1 == this.field_a.selectedIndex) {
@@ -136,7 +136,7 @@ final class GameMenuScreen {
               }
               if (this.field_b == 11) {
                 AnimatedMenuBackdrop.field_c = true;
-                lc.field_d = false;
+                SpriteSheetDecoder.field_d = false;
               }
               MaskBlendTextureFilter.requestGameMenuTransition((byte) 116, false, LevelRenderer.field_n, 0);
               continue;
@@ -185,9 +185,9 @@ final class GameMenuScreen {
             } else {
               if ((this.field_b == 19)) {
                 if (!mh.field_a) {
-                  uh.field_Wb.writeCipheredByte(64, 123);
-                  uh.field_Wb.writeByte(1, 107);
-                  uh.field_Wb.writeByte(0, 101);
+                  LobbyRoom.field_Wb.writeCipheredByte(64, 123);
+                  LobbyRoom.field_Wb.writeByte(1, 107);
+                  LobbyRoom.field_Wb.writeByte(0, 101);
                   mh.field_a = true;
                 }
                 var2Lifetime1 = DiskCacheWorker.field_l;
@@ -250,7 +250,7 @@ final class GameMenuScreen {
           if (var5.getLevelIndex(-6133) >= kn.field_h[1].length - 1) {
             DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(NetworkArchiveRequest.field_I, 16777215, -1, 320, 380, param0 ^ 382);
           } else {
-            DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + var5.getLevelIndex(-6133))}, uh.field_lc, 105), 16777215, -1, 320, 380, 2);
+            DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + var5.getLevelIndex(-6133))}, LobbyRoom.field_lc, 105), 16777215, -1, 320, 380, 2);
           }
         }
         this.drawMatchOutcomeCaption(var3, var5, 27670);
@@ -321,13 +321,13 @@ final class GameMenuScreen {
           return;
         }
         boolean decompiledFrameRemainder0 = true;
-        if (fm.field_d < SocketConnector.field_c[GameKeyHandler.field_d]) {
+        if (ChatPanelSetup.field_d < SocketConnector.field_c[GameKeyHandler.field_d]) {
           DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 120, -1, 180, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + GameKeyHandler.field_d)}, QueuedPlayerSlot.field_r, -123), 210);
-          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-36, true, false, fm.field_d)}, AlphaWidgetContainer.field_L, -121), 460, 240, 16777215, -1);
+          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-36, true, false, ChatPanelSetup.field_d)}, AlphaWidgetContainer.field_L, -121), 460, 240, 16777215, -1);
           ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-99, true, false, (int) SocketConnector.field_c[GameKeyHandler.field_d])}, RotationQuaternion.field_g, -20), 460, 260, 16777215, -1);
-          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-65, true, false, -fm.field_d + SocketConnector.field_c[GameKeyHandler.field_d])}, ServerReplyDispatcher.field_f, -120), 460, 280, 65280, -1);
-          if (ConstantColorTextureFilter.field_B[GameKeyHandler.field_d] < fm.field_d) {
-            if (fm.field_d <= sf.field_e[GameKeyHandler.field_d]) {
+          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-65, true, false, -ChatPanelSetup.field_d + SocketConnector.field_c[GameKeyHandler.field_d])}, ServerReplyDispatcher.field_f, -120), 460, 280, 65280, -1);
+          if (ConstantColorTextureFilter.field_B[GameKeyHandler.field_d] < ChatPanelSetup.field_d) {
+            if (ChatPanelSetup.field_d <= sf.field_e[GameKeyHandler.field_d]) {
               if (SocketConnector.field_c[GameKeyHandler.field_d] > sf.field_e[GameKeyHandler.field_d]) {
                 ArchiveNetworkClient.field_c.drawString(OutgoingPlayerInputQueue.field_h, 180, 240, 16777215, -1);
                 ContextMenuWidget.field_Kb.drawOpaque(208, 256);
@@ -340,7 +340,7 @@ final class GameMenuScreen {
               decompiledFrameRemainder0 = false;
             }
             else {
-              if (DisplacementTextureFilter.field_E[GameKeyHandler.field_d] < fm.field_d) {
+              if (DisplacementTextureFilter.field_E[GameKeyHandler.field_d] < ChatPanelSetup.field_d) {
                 var2Lifetime2 = -24 % ((33 - param0) / 60);
                 decompiledFrameRemainder0 = false;
               }
@@ -365,9 +365,9 @@ final class GameMenuScreen {
           }
         } else {
           DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 124, -1, 180, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + GameKeyHandler.field_d)}, Bzip2State.field_k, -11), 210);
-          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-89, true, false, fm.field_d)}, AlphaWidgetContainer.field_L, -127), 460, 240, 16777215, -1);
+          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-89, true, false, ChatPanelSetup.field_d)}, AlphaWidgetContainer.field_L, -127), 460, 240, 16777215, -1);
           ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-72, true, false, (int) SocketConnector.field_c[GameKeyHandler.field_d])}, ProceduralTextureGraph.field_t, 62), 460, 260, 16777215, -1);
-          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-48, true, false, fm.field_d - SocketConnector.field_c[GameKeyHandler.field_d])}, ValidationStatusIcon.field_K, 39), 460, 280, 16711680, -1);
+          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-48, true, false, ChatPanelSetup.field_d - SocketConnector.field_c[GameKeyHandler.field_d])}, ValidationStatusIcon.field_K, 39), 460, 280, 16711680, -1);
           ArchiveNetworkClient.field_c.drawString(HuffmanCodec.field_c, 180, 240, 16777215, -1);
           if (SocketConnector.field_c[GameKeyHandler.field_d] <= ConstantColorTextureFilter.field_B[GameKeyHandler.field_d]) {
             MouseWheelInput.field_c.drawOpaque(208, 256);
@@ -417,7 +417,7 @@ final class GameMenuScreen {
         var3 = 84;
         var4 = 130;
         if (!param1) {
-          stackIn_3_0 = ml.field_z;
+          stackIn_3_0 = TextFieldStyle.field_z;
         } else {
           stackIn_3_0 = TextureDrawingPrimitive.field_e;
         }
@@ -587,11 +587,11 @@ final class GameMenuScreen {
             DefaultTextWidgetRenderer.field_s.renderRightAlignedText(var4 + var5, -32, 16777215, var6, -1, Integer.toString(param1.getLocalTilesPainted(-89)));
             var6 += 20;
             DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 90, -1, var4, CachedNoisePermutation.field_u, var6);
-            DefaultTextWidgetRenderer.field_s.renderRightAlignedText(var5 + var4, param0 ^ -53, 16777215, var6, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-39, false, false, param1.field_q)}, tn.field_g, param0 + 22));
+            DefaultTextWidgetRenderer.field_s.renderRightAlignedText(var5 + var4, param0 ^ -53, 16777215, var6, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-39, false, false, param1.field_q)}, ChatMessage.field_g, param0 + 22));
             var6 += 20;
           } else {
             DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 67, -1, var4, LobbyPlayerRow.field_Vb, var6);
-            DefaultTextWidgetRenderer.field_s.renderRightAlignedText(var5 + var4, param0 ^ -72, 16777215, var6, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-37, false, false, param1.field_q)}, tn.field_g, -117));
+            DefaultTextWidgetRenderer.field_s.renderRightAlignedText(var5 + var4, param0 ^ -72, 16777215, var6, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-37, false, false, param1.field_q)}, ChatMessage.field_g, -117));
             var6 += 20;
           }
           MusicPatchPcmStream.a(-var7 + var6 + (DefaultTextWidgetRenderer.field_s.field_c + DefaultTextWidgetRenderer.field_s.field_j), 220, var7 - (DefaultTextWidgetRenderer.field_s.field_j + DefaultTextWidgetRenderer.field_s.field_c + var3_int), var4 - var3_int * 2, -110, 200);
@@ -758,7 +758,7 @@ final class GameMenuScreen {
                   LevelRenderer.field_n != 4 &&
                   22 != RegistrationAgreementPane.field_O &&
                   22 != LevelRenderer.field_n) {
-                  var5 = j.field_o;
+                  var5 = IncomingGamePacketReader.field_o;
                 } else {
                   var5 = PauseMenuResources.field_d;
                 }
@@ -1011,7 +1011,7 @@ final class GameMenuScreen {
               if (var7.getWinningPlayerIndex((byte) 115) == 1) {
                 DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, Vertigo2.field_D, 1), 16777215, -1, 320, 340, 2);
               } else {
-                DefaultTextWidgetRenderer.field_s.renderWrappedTextToOverlay(1, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{var4, var5}, jp.field_u, param0 ^ -17), 80, 340, 40, 1, 560, 0, 16777215);
+                DefaultTextWidgetRenderer.field_s.renderWrappedTextToOverlay(1, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{var4, var5}, SoftwareMesh.field_u, param0 ^ -17), 80, 340, 40, 1, 560, 0, 16777215);
               }
             }
           } else {
@@ -1047,7 +1047,7 @@ final class GameMenuScreen {
         var5 = 84;
         var6 = 130;
         if (!param0) {
-          stackIn_3_0 = ml.field_z;
+          stackIn_3_0 = TextFieldStyle.field_z;
         } else {
           stackIn_3_0 = TextureDrawingPrimitive.field_e;
         }
@@ -1166,7 +1166,7 @@ final class GameMenuScreen {
               var6_ref_String__ = var4.field_x[var5];
               var18 = var4.field_n[var5];
               var8 = 50 + (ArchiveNetworkClient.field_c.field_z + 110);
-              var9 = UiWidget.a(var5, var4, -1, uh.field_Xb);
+              var9 = UiWidget.a(var5, var4, -1, LobbyRoom.field_Xb);
               for (var10 = 0; 10 > var10; var10++) {
                 if (var6_ref_String__[var10] != null) {
                   var11 = 16777215;
@@ -1185,11 +1185,11 @@ final class GameMenuScreen {
                 }
                 var8 += 23;
               }
-              if (((uh.field_Xb != null)) &&
+              if (((LobbyRoom.field_Xb != null)) &&
                 (!(0 <= var9)) &&
                 ((var3 == 0))) {
                 var8 += 4;
-                var10Lifetime1 = uh.field_Xb.field_o[0];
+                var10Lifetime1 = LobbyRoom.field_Xb.field_o[0];
                 ArchiveNetworkClient.field_c.drawString(ValidationStatusWidget.field_V, 60, var8, 15637810, -1);
                 ArchiveNetworkClient.field_c.drawRightAligned(Integer.toString(var10Lifetime1), 360, var8, 15637810, -1);
               }
@@ -1369,7 +1369,7 @@ final class GameMenuScreen {
                     if (this.field_b == 11) {
                       MouseWheelInput.field_a = false;
                       AnimatedMenuBackdrop.field_c = true;
-                      lc.field_d = false;
+                      SpriteSheetDecoder.field_d = false;
                     }
                     var8 = param2 ? 1 : 0;
                     MaskBlendTextureFilter.requestGameMenuTransition((byte) -74, var8 != 0, LevelRenderer.field_n, 0);
@@ -1545,13 +1545,13 @@ final class GameMenuScreen {
                                 if (var13.field_D.field_j == 0) {
                                   var13.a(2, param2);
                                   AnimatedMenuBackdrop.field_c = true;
-                                  lc.field_d = false;
+                                  SpriteSheetDecoder.field_d = false;
                                   break regionExit1;
                                 }
                                 if (var13.field_D.field_j == 3) {
                                   mh.field_a = false;
                                   var13.a(2, param2);
-                                  lc.field_d = false;
+                                  SpriteSheetDecoder.field_d = false;
                                   AnimatedMenuBackdrop.field_c = true;
                                   var9Lifetime1 = param2 ? 1 : 0;
                                   MaskBlendTextureFilter.requestGameMenuTransition((byte) -124, var9Lifetime1 != 0, LevelRenderer.field_n, 19);
@@ -1690,7 +1690,7 @@ final class GameMenuScreen {
                         if (this.field_a.isActivationRequested(84)) {
                           LobbyAndRasterUtilities.field_d.a(2, param2);
                           AnimatedMenuBackdrop.field_c = true;
-                          lc.field_d = false;
+                          SpriteSheetDecoder.field_d = false;
                         }
                       }
                     }

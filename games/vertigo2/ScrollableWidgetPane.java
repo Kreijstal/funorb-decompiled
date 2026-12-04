@@ -43,10 +43,10 @@ final class ScrollableWidgetPane extends UiPanel {
           if (!HuffmanCodec.field_b.tryLoadGroupByName("commonui", 0)) {
             return 40;
           }
-          if (!la.field_e.ensureIndexLoaded(0)) {
+          if (!FixedCapacityNodeCache.field_e.ensureIndexLoaded(0)) {
             return 50;
           }
-          if (!la.field_e.tryLoadGroupByName("commonui", 0)) {
+          if (!FixedCapacityNodeCache.field_e.tryLoadGroupByName("commonui", 0)) {
             return 60;
           }
           if (!kb.field_b.ensureIndexLoaded(0)) {
@@ -73,10 +73,10 @@ final class ScrollableWidgetPane extends UiPanel {
           if (!HuffmanCodec.field_b.tryLoadGroupByName("commonui", 0)) {
             return 57;
           }
-          if (!la.field_e.ensureIndexLoaded(0)) {
+          if (!FixedCapacityNodeCache.field_e.ensureIndexLoaded(0)) {
             return 71;
           }
-          if (!la.field_e.tryLoadGroupByName("commonui", 0)) {
+          if (!FixedCapacityNodeCache.field_e.tryLoadGroupByName("commonui", 0)) {
             return 80;
           }
           if (!kb.field_b.ensureIndexLoaded(0)) {

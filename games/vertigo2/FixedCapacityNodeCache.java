@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class la {
+final class FixedCapacityNodeCache {
     private DualLinkNode field_b;
     static int[] field_d;
     static SavedLoginMethod field_i;
@@ -13,7 +13,7 @@ final class la {
     private IntrusiveNodeHashTable field_g;
     private int field_j;
 
-    final DualLinkNode a(long param0, boolean param1) {
+    final DualLinkNode findAndTouchNode(long param0, boolean param1) {
         DualLinkNode var4 = (DualLinkNode) (this.field_g.findByKey(param0, (byte) 64));
         if (param1) {
           field_i = (SavedLoginMethod) null;
@@ -30,11 +30,11 @@ final class la {
         return var4;
     }
 
-    final static void a(String param0, String param1, int param2) {
+    final static void configureLoginEndpointFromText(String param0, String param1, int param2) {
         try {
           CachedNoisePermutation.configureLoginEndpoint(param1, false, true, param0);
           if (param2 != 26806) {
-            la.clearStaticReferences(true);
+            FixedCapacityNodeCache.clearStaticReferences(true);
           }
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "la.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
@@ -44,7 +44,7 @@ final class la {
     final static void a(int param0, boolean param1, byte param2, int param3) {
         ViewportAndTextDrawing.a(param0, param3, param2 ^ -10, param1);
         if (param2 != -120) {
-          la.a(-64, false, (byte) -93, -119);
+          FixedCapacityNodeCache.a(-64, false, (byte) -93, -119);
         }
     }
 
@@ -65,7 +65,7 @@ final class la {
         field_a = null;
     }
 
-    final void a(int param0, DualLinkNode param1, long param2) {
+    final void cacheNode(int param0, DualLinkNode param1, long param2) {
         RuntimeException runtimeException = null;
         DualLinkNode var5 = null;
         RuntimeException stackIn_8_0 = null;
@@ -102,7 +102,7 @@ final class la {
         }
     }
 
-    final static void a(byte param0) {
+    final static void clearDecodedSpriteScratch(byte param0) {
         ChatHistoryAndClientUi.field_c = null;
         if (param0 > 14) {
           CampaignScoreSubmission.field_w = null;
@@ -112,7 +112,7 @@ final class la {
           mh.field_c = null;
           return;
         }
-        la.a((byte) 27);
+        FixedCapacityNodeCache.clearDecodedSpriteScratch((byte) 27);
         CampaignScoreSubmission.field_w = null;
         SlopeMagnitudeTextureFilter.field_y = (byte[][]) null;
         pc.field_a = null;
@@ -120,7 +120,7 @@ final class la {
         mh.field_c = null;
     }
 
-    la(int param0) {
+    FixedCapacityNodeCache(int param0) {
         int var2 = 0;
         this.field_b = new DualLinkNode();
         this.field_h = new DualLinkNodeDeque();

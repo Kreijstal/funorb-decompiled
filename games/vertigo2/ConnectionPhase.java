@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tj {
+final class ConnectionPhase {
     static int field_b;
     static boolean field_c;
     static String field_a;
@@ -51,7 +51,7 @@ final class tj {
         throw new IllegalStateException();
     }
 
-    final boolean a(byte param0) {
+    final boolean isLoginOrSessionPhase(byte param0) {
         if (param0 <= 34) {
           return true;
         }
@@ -103,7 +103,7 @@ final class tj {
             return;
           }
           var12 = (LobbyPlayerRow) null;
-          tj.a(57, -125, (ScrollableWidgetPane) null, (LobbyPlayerRow) null, true, 20, -118);
+          ConnectionPhase.a(57, -125, (ScrollableWidgetPane) null, (LobbyPlayerRow) null, true, 20, -118);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -125,7 +125,7 @@ final class tj {
         }
     }
 
-    final static void a(int[] param0, int param1, int param2, int param3, byte param4, int param5, int param6) {
+    final static void defineStandardMenuLayout(int[] param0, int param1, int param2, int param3, byte param4, int param5, int param6) {
         try {
           if (param4 > -42) {
             field_b = -104;

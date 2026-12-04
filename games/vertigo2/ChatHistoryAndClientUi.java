@@ -50,9 +50,9 @@ final class ChatHistoryAndClientUi {
           }
         }
         if (!param9) {
-          ml.field_w = (DraggableWidgetContainer.field_G - 640) / 2;
+          TextFieldStyle.field_w = (DraggableWidgetContainer.field_G - 640) / 2;
         } else {
-          ml.field_w = on.field_c;
+          TextFieldStyle.field_w = on.field_c;
         }
         mn.b(param9, -127);
         if (ArchiveRequest.field_y > 0) {
@@ -112,7 +112,7 @@ final class ChatHistoryAndClientUi {
         }
     }
 
-    final static void appendBoundedChatHistory(tn param0, int param1) {
+    final static void appendBoundedChatHistory(ChatMessage param0, int param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;
@@ -138,17 +138,17 @@ final class ChatHistoryAndClientUi {
           }
           for (var2_intLifetime1 = 0; MultiplayerLobbyState.field_d > var2_intLifetime1; var2_intLifetime1++) {
             if (param0.field_s == RetryAndFullscreenState.field_l[var2_intLifetime1].field_s) {
-              dupTemp$3 = RetryAndFullscreenState.field_l[var2_intLifetime1].a((byte) -128);
+              dupTemp$3 = RetryAndFullscreenState.field_l[var2_intLifetime1].getChatRetentionPriority((byte) -128);
               AlphaWidgetContainer.field_I[dupTemp$3] = AlphaWidgetContainer.field_I[dupTemp$3] + 1;
             }
           }
-          dupTemp$0 = param0.a((byte) 110);
+          dupTemp$0 = param0.getChatRetentionPriority((byte) 110);
           AlphaWidgetContainer.field_I[dupTemp$0] = AlphaWidgetContainer.field_I[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; MultiplayerLobbyState.field_d > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (RetryAndFullscreenState.field_l[var3].field_s == param0.field_s) {
-              var4 = RetryAndFullscreenState.field_l[var3].a((byte) 77);
+              var4 = RetryAndFullscreenState.field_l[var3].getChatRetentionPriority((byte) 77);
               if (AlphaWidgetContainer.field_I[var4] > FullscreenNoticeType.field_b) {
                 AlphaWidgetContainer.field_I[var4] = AlphaWidgetContainer.field_I[var4] - 1;
                 decompiledFrameRemainder0 = false;
@@ -208,15 +208,15 @@ final class ChatHistoryAndClientUi {
 
     final static void a(int param0, int param1) {
         int var3 = 0;
-        qn var4 = null;
+        EmailLocalPartValidation var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = Vertigo2.field_L ? 1 : 0;
         try {
-          var4 = (qn) (ConstantColorTextureFilter.field_z.beginBackward((byte) 100));
+          var4 = (EmailLocalPartValidation) (ConstantColorTextureFilter.field_z.beginBackward((byte) 100));
           while (var4 != null) {
             RichTextWidget.a(param1, (byte) -4, var4);
-            var4 = (qn) (ConstantColorTextureFilter.field_z.nextBackward(42));
+            var4 = (EmailLocalPartValidation) (ConstantColorTextureFilter.field_z.nextBackward(42));
           }
           if (param0 >= -97) {
             field_a = (String) null;

@@ -172,7 +172,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
         BitPacketBuffer var5 = null;
         int var4 = 0;
         try {
-          var5 = uh.field_Wb;
+          var5 = LobbyRoom.field_Wb;
           var5.writeCipheredByte(param0, 118);
           var5.position = var5.position + 1;
           var4 = var5.position;

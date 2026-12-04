@@ -49,7 +49,7 @@ final class TileTextureFilter extends TextureOperator {
         return var3;
     }
 
-    final static boolean a(byte param0, long param1, String param2) {
+    final static boolean isOnlineFriendOrRoomPlayer(byte param0, long param1, String param2) {
         SocialListPlayerRow var4 = null;
         RuntimeException var4_ref = null;
         boolean stackIn_11_0 = false;
@@ -58,7 +58,7 @@ final class TileTextureFilter extends TextureOperator {
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var4 = vo.a(param2, 0);
+          var4 = vo.findFriendByName(param2, 0);
           if (var4 != null &&
             null != var4.field_Lb) {
             return true;

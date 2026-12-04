@@ -10,7 +10,7 @@ final class NodeHashTableIterator implements Iterator {
     static LobbyRosterAndAchievementLabels field_f;
     private IntrusiveNode field_c;
     private int field_b;
-    static tj field_h;
+    static ConnectionPhase field_h;
     static volatile int field_e;
     static int field_d;
 
@@ -22,7 +22,7 @@ final class NodeHashTableIterator implements Iterator {
         this.field_c = null;
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean pollKeyEvent(boolean param0) {
         Object var1 = null;
         Throwable var2 = null;
         boolean stackIn_8_0 = false;
@@ -77,7 +77,7 @@ final class NodeHashTableIterator implements Iterator {
 
     final static boolean a(byte param0) {
         if (param0 > -41) {
-          NodeHashTableIterator.a(false);
+          NodeHashTableIterator.pollKeyEvent(false);
           if (JaggrabClient.field_d == null) {
             return false;
           }
@@ -173,7 +173,7 @@ final class NodeHashTableIterator implements Iterator {
         }
         var3 = 1;
         if (!CrossPatternTextureFilter.field_z &&
-          null == gk.field_c) {
+          null == SpriteArchiveAndClientClock.field_c) {
           var3 = 0;
         }
         if (TextureMaterialProperties.field_g == 0 &&
@@ -187,7 +187,7 @@ final class NodeHashTableIterator implements Iterator {
         if (DebouncedFieldValidator.field_f == 84) {
           if (var3 != 0) {
             if (0 >= SpriteState.field_D.length()) {
-              SpriteState.h(0);
+              SpriteState.resetChatTextInput(0);
             } else {
               var4_ref_String = SpriteState.field_D.toString();
               if (!RasterTextOverlay.containsCurrentPasswordIgnoringCase(var4_ref_String, 0)) {
@@ -200,7 +200,7 @@ final class NodeHashTableIterator implements Iterator {
                   SecondaryNodeDequeIterator.a(var5, 1, param0, (byte) 118);
                 }
                 ChatPacketAndOverlaySupport.writeChatMessagePacket(TextureMaterialProperties.field_g, GameOverlayResources.field_b, -117, var4_ref_String, param1, -1);
-                SpriteState.h(0);
+                SpriteState.resetChatTextInput(0);
               } else {
                 var13 = (String) null;
                 var12 = (String) null;
@@ -208,12 +208,12 @@ final class NodeHashTableIterator implements Iterator {
                 var15 = (String) null;
                 var14 = (String) null;
                 ByteStorage.a((byte) -7, AccountServiceResult.field_f, 2, (String) null, 0, (String) null);
-                SpriteState.h(0);
+                SpriteState.resetChatTextInput(0);
               }
             }
           } else {
             if (TextureMaterialProperties.field_g != 0) {
-              SpriteState.h(0);
+              SpriteState.resetChatTextInput(0);
             }
           }
           return true;
@@ -316,7 +316,7 @@ final class NodeHashTableIterator implements Iterator {
           var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var38);
         } else {
           var40 = (CharSequence) ((Object) GameOverlayResources.field_b);
-          var18 = Vertigo2.substituteIndexedPlaceholders(new String[]{vj.a(var40, (byte) 8)}, BoxBlurTextureFilter.field_B, -117);
+          var18 = Vertigo2.substituteIndexedPlaceholders(new String[]{vj.canonicalizeDisplayName(var40, (byte) 8)}, BoxBlurTextureFilter.field_B, -117);
           var8 = Vertigo2.substituteIndexedPlaceholders(new String[]{var16}, DateInputWidget.field_L, 15);
           var9 = GameKeyHandler.field_f.stringWidth(var18);
           var10 = GameKeyHandler.field_f.stringWidth(var8);
@@ -357,7 +357,7 @@ final class NodeHashTableIterator implements Iterator {
         field_g = false;
         field_f = new LobbyRosterAndAchievementLabels();
         field_e = 0;
-        field_h = new tj();
+        field_h = new ConnectionPhase();
         field_d = -1;
     }
 }

@@ -54,7 +54,7 @@ final class g {
     }
 
     final static void b(boolean param0) {
-        qn var1 = (qn) (ConstantColorTextureFilter.field_z.beginBackward((byte) 100));
+        EmailLocalPartValidation var1 = (EmailLocalPartValidation) (ConstantColorTextureFilter.field_z.beginBackward((byte) 100));
         if (var1 == null) {
           TileTextureFilter.b((byte) 85);
           return;
@@ -95,15 +95,15 @@ final class g {
         int var2;
         int var3;
         var3 = Vertigo2.field_L ? 1 : 0;
-        if (lc.field_b == LevelRenderer.field_n) {
+        if (SpriteSheetDecoder.field_b == LevelRenderer.field_n) {
           return;
         }
-        if (MusicPatch.hasSelectedMenuIndex(lc.field_b, (byte) -94)) {
-          StatusMessageDialogSupport.field_y[lc.field_b].clearLeaderboardDataOnLeave(20);
-          SectorCacheStore.field_g = lc.field_d;
+        if (MusicPatch.hasSelectedMenuIndex(SpriteSheetDecoder.field_b, (byte) -94)) {
+          StatusMessageDialogSupport.field_y[SpriteSheetDecoder.field_b].clearLeaderboardDataOnLeave(20);
+          SectorCacheStore.field_g = SpriteSheetDecoder.field_d;
           vl.field_c = 0;
-          lc.field_b = LevelRenderer.field_n;
-          if (lc.field_b == -1) {
+          SpriteSheetDecoder.field_b = LevelRenderer.field_n;
+          if (SpriteSheetDecoder.field_b == -1) {
             var1 = 0;
             var2 = 0;
             if (null != LobbyAndRasterUtilities.field_d) {
@@ -121,7 +121,7 @@ final class g {
               MidiPcmStream.a(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
             }
           } else {
-            if (1 == lc.field_b) {
+            if (1 == SpriteSheetDecoder.field_b) {
               var1 = 0;
               var2 = 0;
               if (null != LobbyAndRasterUtilities.field_d) {
@@ -139,11 +139,11 @@ final class g {
                 MidiPcmStream.a(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
               }
             } else {
-              if (2 != lc.field_b &&
-                lc.field_b != 22 &&
-                3 != lc.field_b &&
-                lc.field_b != 4 &&
-                lc.field_b != 18) {
+              if (2 != SpriteSheetDecoder.field_b &&
+                SpriteSheetDecoder.field_b != 22 &&
+                3 != SpriteSheetDecoder.field_b &&
+                SpriteSheetDecoder.field_b != 4 &&
+                SpriteSheetDecoder.field_b != 18) {
                 MidiPcmStream.a(false, 12, (byte) -128, op.field_d, true, 12);
               } else {
                 var1 = 0;
@@ -174,27 +174,27 @@ final class g {
             g.a((byte) 107);
           }
           if (SectorCacheStore.field_f) {
-            j.field_n = null;
+            IncomingGamePacketReader.field_n = null;
             AnimationSkeleton.field_y = null;
-            uh.field_Xb = null;
+            LobbyRoom.field_Xb = null;
             ProgressDialog.field_eb.clear(0);
-            ml.field_z = 0;
+            TextFieldStyle.field_z = 0;
             TextureDrawingPrimitive.field_e = 0;
             DiskCacheWorker.field_l = 0;
             WidgetWrapper.field_D.clear(0);
             SectorCacheStore.field_f = false;
           }
         } else {
-          SectorCacheStore.field_g = lc.field_d;
+          SectorCacheStore.field_g = SpriteSheetDecoder.field_d;
           vl.field_c = 0;
-          lc.field_b = LevelRenderer.field_n;
-          if (lc.field_b != -1 &&
-            1 != lc.field_b &&
-            2 != lc.field_b &&
-            lc.field_b != 22 &&
-            3 != lc.field_b &&
-            lc.field_b != 4) {
-            if (lc.field_b == 18) {
+          SpriteSheetDecoder.field_b = LevelRenderer.field_n;
+          if (SpriteSheetDecoder.field_b != -1 &&
+            1 != SpriteSheetDecoder.field_b &&
+            2 != SpriteSheetDecoder.field_b &&
+            SpriteSheetDecoder.field_b != 22 &&
+            3 != SpriteSheetDecoder.field_b &&
+            SpriteSheetDecoder.field_b != 4) {
+            if (SpriteSheetDecoder.field_b == 18) {
               var1 = 0;
               var2 = 0;
               if (null != LobbyAndRasterUtilities.field_d) {
@@ -220,21 +220,21 @@ final class g {
                 g.a((byte) 107);
               }
               if (SectorCacheStore.field_f) {
-                j.field_n = null;
+                IncomingGamePacketReader.field_n = null;
                 AnimationSkeleton.field_y = null;
-                uh.field_Xb = null;
+                LobbyRoom.field_Xb = null;
                 ProgressDialog.field_eb.clear(0);
-                ml.field_z = 0;
+                TextFieldStyle.field_z = 0;
                 TextureDrawingPrimitive.field_e = 0;
                 DiskCacheWorker.field_l = 0;
                 WidgetWrapper.field_D.clear(0);
                 SectorCacheStore.field_f = false;
               }
-              if (sk.field_g) {
+              if (AccountCreationSupport.field_g) {
                 RasterSpanAndClientResources.a((byte) -107);
                 GzipDecompressor.clearMultiplayerSessionUi(false);
                 LobbyConnectionState.clearLobbySessionState((byte) -22);
-                sk.field_g = false;
+                AccountCreationSupport.field_g = false;
               }
               return;
             }
@@ -247,11 +247,11 @@ final class g {
             if (param0 != 7) {
               g.a((byte) 107);
               if (SectorCacheStore.field_f) {
-                j.field_n = null;
+                IncomingGamePacketReader.field_n = null;
                 AnimationSkeleton.field_y = null;
-                uh.field_Xb = null;
+                LobbyRoom.field_Xb = null;
                 ProgressDialog.field_eb.clear(0);
-                ml.field_z = 0;
+                TextFieldStyle.field_z = 0;
                 TextureDrawingPrimitive.field_e = 0;
                 DiskCacheWorker.field_l = 0;
                 WidgetWrapper.field_D.clear(0);
@@ -259,30 +259,30 @@ final class g {
               }
             } else {
               if (!SectorCacheStore.field_f) {
-                if (!sk.field_g) {
+                if (!AccountCreationSupport.field_g) {
                   return;
                 }
                 RasterSpanAndClientResources.a((byte) -107);
                 GzipDecompressor.clearMultiplayerSessionUi(false);
                 LobbyConnectionState.clearLobbySessionState((byte) -22);
-                sk.field_g = false;
+                AccountCreationSupport.field_g = false;
                 return;
               }
-              j.field_n = null;
+              IncomingGamePacketReader.field_n = null;
               AnimationSkeleton.field_y = null;
-              uh.field_Xb = null;
+              LobbyRoom.field_Xb = null;
               ProgressDialog.field_eb.clear(0);
-              ml.field_z = 0;
+              TextFieldStyle.field_z = 0;
               TextureDrawingPrimitive.field_e = 0;
               DiskCacheWorker.field_l = 0;
               WidgetWrapper.field_D.clear(0);
               SectorCacheStore.field_f = false;
             }
-            if (sk.field_g) {
+            if (AccountCreationSupport.field_g) {
               RasterSpanAndClientResources.a((byte) -107);
               GzipDecompressor.clearMultiplayerSessionUi(false);
               LobbyConnectionState.clearLobbySessionState((byte) -22);
-              sk.field_g = false;
+              AccountCreationSupport.field_g = false;
             }
             return;
           }
@@ -309,21 +309,21 @@ final class g {
                 g.a((byte) 107);
               }
               if (SectorCacheStore.field_f) {
-                j.field_n = null;
+                IncomingGamePacketReader.field_n = null;
                 AnimationSkeleton.field_y = null;
-                uh.field_Xb = null;
+                LobbyRoom.field_Xb = null;
                 ProgressDialog.field_eb.clear(0);
-                ml.field_z = 0;
+                TextFieldStyle.field_z = 0;
                 TextureDrawingPrimitive.field_e = 0;
                 DiskCacheWorker.field_l = 0;
                 WidgetWrapper.field_D.clear(0);
                 SectorCacheStore.field_f = false;
               }
-              if (sk.field_g) {
+              if (AccountCreationSupport.field_g) {
                 RasterSpanAndClientResources.a((byte) -107);
                 GzipDecompressor.clearMultiplayerSessionUi(false);
                 LobbyConnectionState.clearLobbySessionState((byte) -22);
-                sk.field_g = false;
+                AccountCreationSupport.field_g = false;
               }
               return;
             }
@@ -339,11 +339,11 @@ final class g {
               g.a((byte) 107);
             }
             if (SectorCacheStore.field_f) {
-              j.field_n = null;
+              IncomingGamePacketReader.field_n = null;
               AnimationSkeleton.field_y = null;
-              uh.field_Xb = null;
+              LobbyRoom.field_Xb = null;
               ProgressDialog.field_eb.clear(0);
-              ml.field_z = 0;
+              TextFieldStyle.field_z = 0;
               TextureDrawingPrimitive.field_e = 0;
               DiskCacheWorker.field_l = 0;
               WidgetWrapper.field_D.clear(0);
@@ -357,52 +357,52 @@ final class g {
             }
             if (param0 == 7) {
               if (SectorCacheStore.field_f) {
-                j.field_n = null;
+                IncomingGamePacketReader.field_n = null;
                 AnimationSkeleton.field_y = null;
-                uh.field_Xb = null;
+                LobbyRoom.field_Xb = null;
                 ProgressDialog.field_eb.clear(0);
-                ml.field_z = 0;
+                TextFieldStyle.field_z = 0;
                 TextureDrawingPrimitive.field_e = 0;
                 DiskCacheWorker.field_l = 0;
                 WidgetWrapper.field_D.clear(0);
                 SectorCacheStore.field_f = false;
               }
-              if (!sk.field_g) {
+              if (!AccountCreationSupport.field_g) {
                 return;
               }
               RasterSpanAndClientResources.a((byte) -107);
               GzipDecompressor.clearMultiplayerSessionUi(false);
               LobbyConnectionState.clearLobbySessionState((byte) -22);
-              sk.field_g = false;
+              AccountCreationSupport.field_g = false;
               return;
             }
             g.a((byte) 107);
             if (!SectorCacheStore.field_f) {
-              if (!sk.field_g) {
+              if (!AccountCreationSupport.field_g) {
                 return;
               }
               RasterSpanAndClientResources.a((byte) -107);
               GzipDecompressor.clearMultiplayerSessionUi(false);
               LobbyConnectionState.clearLobbySessionState((byte) -22);
-              sk.field_g = false;
+              AccountCreationSupport.field_g = false;
               return;
             }
-            j.field_n = null;
+            IncomingGamePacketReader.field_n = null;
             AnimationSkeleton.field_y = null;
-            uh.field_Xb = null;
+            LobbyRoom.field_Xb = null;
             ProgressDialog.field_eb.clear(0);
-            ml.field_z = 0;
+            TextFieldStyle.field_z = 0;
             TextureDrawingPrimitive.field_e = 0;
             DiskCacheWorker.field_l = 0;
             WidgetWrapper.field_D.clear(0);
             SectorCacheStore.field_f = false;
           }
         }
-        if (sk.field_g) {
+        if (AccountCreationSupport.field_g) {
           RasterSpanAndClientResources.a((byte) -107);
           GzipDecompressor.clearMultiplayerSessionUi(false);
           LobbyConnectionState.clearLobbySessionState((byte) -22);
-          sk.field_g = false;
+          AccountCreationSupport.field_g = false;
         }
     }
 

@@ -12,19 +12,19 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    final static void a(uh param0, boolean param1, PacketBuffer param2, boolean param3) {
+    final static void a(LobbyRoom param0, boolean param1, PacketBuffer param2, boolean param3) {
         int var8 = 0;
-        uh stackIn_8_0 = null;
+        LobbyRoom stackIn_8_0 = null;
         boolean stackIn_9_1 = false;
-        uh stackIn_11_0 = null;
+        LobbyRoom stackIn_11_0 = null;
         int stackIn_12_1 = 0;
-        uh stackIn_14_0 = null;
+        LobbyRoom stackIn_14_0 = null;
         boolean stackIn_15_1 = false;
-        uh stackIn_18_0 = null;
+        LobbyRoom stackIn_18_0 = null;
         boolean stackIn_19_1 = false;
-        uh stackIn_21_0 = null;
+        LobbyRoom stackIn_21_0 = null;
         boolean stackIn_22_1 = false;
-        uh stackIn_24_0 = null;
+        LobbyRoom stackIn_24_0 = null;
         boolean stackIn_25_1 = false;
         int stackIn_28_0 = 0;
         int stackIn_31_0 = 0;
@@ -51,26 +51,26 @@ final class MidiNoteMask extends IntrusiveNode {
             return;
           }
           var4_int = param2.readUnsignedByte(-11);
-          stackIn_8_0 = (uh) (param0);
+          stackIn_8_0 = (LobbyRoom) (param0);
           stackIn_9_1 = ((var4_int & 128) != 0);
           stackIn_8_0.field_Mb = stackIn_9_1;
-          stackIn_11_0 = (uh) (param0);
+          stackIn_11_0 = (LobbyRoom) (param0);
           if ((var4_int & 16) != 0) {
             stackIn_12_1 = 2;
           } else {
             stackIn_12_1 = 1;
           }
           stackIn_11_0.field_xc = stackIn_12_1;
-          stackIn_14_0 = (uh) (param0);
+          stackIn_14_0 = (LobbyRoom) (param0);
           stackIn_15_1 = ((var4_int & 32) != 0);
           stackIn_14_0.field_Tb = stackIn_15_1;
-          stackIn_18_0 = (uh) (param0);
+          stackIn_18_0 = (LobbyRoom) (param0);
           stackIn_19_1 = (param0.field_Mb) && (param0.field_uc > param0.field_Qb);
           stackIn_18_0.field_dc = stackIn_19_1;
-          stackIn_21_0 = (uh) (param0);
+          stackIn_21_0 = (LobbyRoom) (param0);
           stackIn_22_1 = ((var4_int & 8) != 0);
           stackIn_21_0.field_vc = stackIn_22_1;
-          stackIn_24_0 = (uh) (param0);
+          stackIn_24_0 = (LobbyRoom) (param0);
           stackIn_25_1 = (0 != (var4_int & 64));
           stackIn_24_0.field_kc = stackIn_25_1;
           stackIn_28_0 = ((4 & var4_int) == 0) ? 0 : 1;
@@ -79,7 +79,7 @@ final class MidiNoteMask extends IntrusiveNode {
           stackIn_31_0 = ((2 & var4_int) == 0) ? 0 : 1;
           var6 = stackIn_31_0;
           param0.field_tc = param2.readUnsignedShort((byte) -11);
-          param0.field_Pb = gk.correctedCurrentTimeMillis(94) - (long)param2.readInt(param1);
+          param0.field_Pb = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(94) - (long)param2.readInt(param1);
           if (var5 != 0) {
             param0.field_Yb = param2.readInt(true);
           } else {

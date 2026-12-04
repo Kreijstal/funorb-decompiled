@@ -56,7 +56,7 @@ final class MusicPatchNode extends IntrusiveNode {
           }
           if (!param1) {
             var6 = (QuickChatCategoryDefinition) null;
-            MusicPatchNode.a((QuickChatCategoryDefinition) null, 53);
+            MusicPatchNode.initializeQuickChatHelpShortcut((QuickChatCategoryDefinition) null, 53);
           }
           for (var3 = 0; var3 < var2_int; var3++) {
             var4 = param0.charAt(var3);
@@ -98,7 +98,7 @@ final class MusicPatchNode extends IntrusiveNode {
         this.field_K = null;
     }
 
-    final static void a(QuickChatCategoryDefinition param0, int param1) {
+    final static void initializeQuickChatHelpShortcut(QuickChatCategoryDefinition param0, int param1) {
         param0.field_z = new int[]{-1};
         if (param1 <= 82) {
           return;

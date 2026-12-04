@@ -50,15 +50,15 @@ final class MusicPatchPcmStream extends PcmStream {
             HuffmanCodec.reportClientError((Throwable) null, "QC2", 0);
             return;
           }
-          MusicPatchNode.a(var4, 97);
+          MusicPatchNode.initializeQuickChatHelpShortcut(var4, 97);
           mp.field_g = DiskArchiveRequest.createWidgetColorTheme(5138823, 0, 1513239, 2245737, 4020342, 1513239, 1127256, (BitmapFont) null, 65793, 65793, param1 ^ 94, 65793, 8947848);
           GameMenuScreen.field_c = DiskArchiveRequest.createWidgetColorTheme(0, 16764006, 0, 0, 0, 0, 0, param0, 0, 0, 88, 0, 0);
           DefaultTextWidgetRenderer.field_h = DiskArchiveRequest.createWidgetColorTheme(0, 16777215, 0, 0, 0, 0, 0, param0, 0, 0, 125, 0, 0);
           var5 = SoftwareRasterizer.field_e;
           var6 = SoftwareRasterizer.field_j;
           var15 = SoftwareRasterizer.field_l;
-          fm.field_g = new Sprite(10, 14);
-          fm.field_g.bindAsRenderTarget();
+          ChatPanelSetup.field_g = new Sprite(10, 14);
+          ChatPanelSetup.field_g.bindAsRenderTarget();
           for (var8 = param1; var8 < 7; var8++) {
             SoftwareRasterizer.drawVerticalLine(var8, 1 + var8, -(var8 << 1) + 14, 16777215);
           }
@@ -107,7 +107,7 @@ final class MusicPatchPcmStream extends PcmStream {
           }
           var4_int = param0.getGroupIdByName((byte) 120, param2);
           var5 = param0.getFileIdByName(var4_int, param1, 96);
-          stackIn_4_0 = mf.a(param0, var5, (byte) -94, var4_int);
+          stackIn_4_0 = SpriteLookupAndChatRateLimit.loadFirstRgbOrArgbSpriteById(param0, var5, (byte) -94, var4_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -345,7 +345,7 @@ final class MusicPatchPcmStream extends PcmStream {
           }
           var6 = stackIn_4_0;
           if (CurveTextureFilter.field_D == 0) {
-            var8 = CellularNoiseTextureFilter.a(480, var12, (byte) 79, RotationQuaternion.field_n, oc.field_s);
+            var8 = CellularNoiseTextureFilter.wrapBalancedText(480, var12, (byte) 79, RotationQuaternion.field_n, oc.field_s);
             var9 = 3 + var8;
             MusicPatch.field_y = new String[var9];
             ClientException.field_f = new int[var9];
@@ -367,7 +367,7 @@ final class MusicPatchPcmStream extends PcmStream {
             if (CurveTextureFilter.field_D != 1) {
               throw new IllegalArgumentException();
             }
-            var8 = CellularNoiseTextureFilter.a(480, var12, (byte) 99, RotationQuaternion.field_n, oc.field_s);
+            var8 = CellularNoiseTextureFilter.wrapBalancedText(480, var12, (byte) 99, RotationQuaternion.field_n, oc.field_s);
             var9 = 2 + var8;
             MusicPatch.field_y = new String[var9];
             ClientException.field_f = new int[var9];
@@ -403,7 +403,7 @@ final class MusicPatchPcmStream extends PcmStream {
           for (var9Lifetime2 = 0; var9Lifetime2 < MusicPatch.field_y.length; var9Lifetime2++) {
             stackIn_36_0 = sf.field_d;
             if (ClientException.field_f[var9Lifetime2] >= 0) {
-              stackIn_37_1 = ml.field_v;
+              stackIn_37_1 = TextFieldStyle.field_v;
             } else {
               stackIn_37_1 = ResignationAndConnectionState.field_a;
             }

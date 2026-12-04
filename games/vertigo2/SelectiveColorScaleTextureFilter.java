@@ -190,9 +190,9 @@ final class SelectiveColorScaleTextureFilter extends TextureOperator {
         }
     }
 
-    final static void a(boolean param0, tn param1) {
+    final static void a(boolean param0, ChatMessage param1) {
         int var2_int = 0;
-        tn var3 = null;
+        ChatMessage var3 = null;
         int var4 = Vertigo2.field_L ? 1 : 0;
         if (null == param1.field_d) {
           return;

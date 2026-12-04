@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lc {
+final class SpriteSheetDecoder {
     static boolean field_d;
     static int field_b;
     static String field_c;
@@ -10,7 +10,7 @@ final class lc {
     static double field_g;
     static int field_f;
 
-    final static void a(int param0, byte[] param1) {
+    final static void decodeIndexedSpriteSheet(int param0, byte[] param1) {
         byte dupTemp$1 = 0;
         byte dupTemp$0 = 0;
         int stackIn_24_0 = 0;

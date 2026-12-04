@@ -121,7 +121,7 @@ final class ArchiveSourceManager {
         for (var2 = 0; RetryAndFullscreenState.field_m > var2; var2++) {
           var1[var2] = new IndexedSprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[var2], pc.field_a[var2], mh.field_c[var2], CampaignScoreSubmission.field_w[var2], SlopeMagnitudeTextureFilter.field_y[var2], ChatHistoryAndClientUi.field_c);
         }
-        la.a((byte) 17);
+        FixedCapacityNodeCache.clearDecodedSpriteScratch((byte) 17);
         if (param0 >= -19) {
           ArchiveSourceManager.a((byte) 26);
         }

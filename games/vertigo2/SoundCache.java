@@ -24,10 +24,10 @@ final class SoundCache {
           var4++;
         }
         if (param1 == 1342181375) {
-          return qn.field_t[var4];
+          return EmailLocalPartValidation.field_t[var4];
         }
         field_g = (LobbyRosterAndAchievementLabels) null;
-        return qn.field_t[var4];
+        return EmailLocalPartValidation.field_t[var4];
     }
 
     final static void a(int param0) {

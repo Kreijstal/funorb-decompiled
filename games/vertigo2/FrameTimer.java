@@ -25,7 +25,7 @@ abstract class FrameTimer {
 
     abstract int advanceTicks(boolean param0, long param1);
 
-    final static void a(int param0, int param1, int param2, long param3, String param4) {
+    final static void recordPendingQuickChatSelection(int param0, int param1, int param2, long param3, String param4) {
         ModalDialog.field_E = param0;
         FullscreenFocusCanvas.field_b = param4;
         if (param1 != -3) {
@@ -40,7 +40,7 @@ abstract class FrameTimer {
         }
     }
 
-    final static DomainValidationStatus a(String param0, byte param1) {
+    final static DomainValidationStatus validateEmailDomain(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
@@ -110,11 +110,11 @@ abstract class FrameTimer {
 
     final static Archive a(int param0, boolean param1, boolean param2, boolean param3, int param4) {
         if (!param3) {
-          return vo.a(false, 124, param4, param0, param1, param2);
+          return vo.createCachedResourceArchive(false, 124, param4, param0, param1, param2);
         }
         String var6 = (String) null;
-        FrameTimer.a(66, -15, -123, 95L, (String) null);
-        return vo.a(false, 124, param4, param0, param1, param2);
+        FrameTimer.recordPendingQuickChatSelection(66, -15, -123, 95L, (String) null);
+        return vo.createCachedResourceArchive(false, 124, param4, param0, param1, param2);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -135,7 +135,7 @@ abstract class FrameTimer {
         try {
           if (param1 != 46) {
             var3 = (String) null;
-            FrameTimer.a((String) null, (byte) -93);
+            FrameTimer.validateEmailDomain((String) null, (byte) -93);
           }
           stackIn_3_0 = new BezierTexturePrimitive(param0.readSignedShort(2), param0.readSignedShort(2), param0.readSignedShort(param1 - 44), param0.readSignedShort(2), param0.readSignedShort(2), param0.readSignedShort(2), param0.readSignedShort(2), param0.readSignedShort(param1 ^ 44), param0.readUnsignedMedium(0), param0.readUnsignedByte(param1 - 57));
           return stackIn_3_0;

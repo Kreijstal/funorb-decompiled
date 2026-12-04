@@ -22,7 +22,7 @@ final class vl {
         }
     }
 
-    final static IndexedSprite a(int param0, String param1, Archive param2, String param3) {
+    final static IndexedSprite loadIndexedSpriteByName(int param0, String param1, Archive param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -41,7 +41,7 @@ final class vl {
             field_b = (String) null;
           }
           var5 = param2.getFileIdByName(var4_int, param3, 126);
-          stackIn_3_0 = SpriteImageTextureFilter.a(param2, 4080, var5, var4_int);
+          stackIn_3_0 = SpriteImageTextureFilter.loadFirstIndexedSpriteById(param2, 4080, var5, var4_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -423,7 +423,7 @@ final class vl {
         ti.c(-95);
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static Sprite[] createGradientNineSliceFrame(int param0, int param1, int param2, int param3, int param4, int param5) {
         Sprite var16 = null;
         int[] var18 = SoftwareRasterizer.field_l;
         int[] var17 = var18;

@@ -5,7 +5,7 @@ class ArchiveTextureSource implements TextureSource {
     private int field_f;
     private Archive field_i;
     static String field_c;
-    private la field_h;
+    private FixedCapacityNodeCache field_h;
     private TextureMaterialProperties[] field_g;
     static boolean field_b;
     private Archive field_e;
@@ -27,7 +27,7 @@ class ArchiveTextureSource implements TextureSource {
     }
 
     ProceduralTextureGraph getTextureDefinition(int param0, int param1) {
-        DualLinkNode var3 = this.field_h.a((long)param1, false);
+        DualLinkNode var3 = this.field_h.findAndTouchNode((long)param1, false);
         if (var3 != null) {
           return (ProceduralTextureGraph) (var3);
         }
@@ -39,7 +39,7 @@ class ArchiveTextureSource implements TextureSource {
           return null;
         }
         ProceduralTextureGraph var5 = new ProceduralTextureGraph(new PacketBuffer(var4));
-        this.field_h.a(-1, var5, (long)param1);
+        this.field_h.cacheNode(-1, var5, (long)param1);
         return var5;
     }
 
@@ -58,7 +58,7 @@ class ArchiveTextureSource implements TextureSource {
         if (param0 <= 112) {
           ArchiveTextureSource.a((byte) 109);
         }
-        return ha.field_a != null ? true : false;
+        return LoadingProgressBar.field_a != null ? true : false;
     }
 
     public static void clearStaticReferences(int param0) {
@@ -107,7 +107,7 @@ class ArchiveTextureSource implements TextureSource {
         int var5Lifetime17;
         int var5Lifetime18;
         int var5Lifetime19;
-        this.field_h = new la(256);
+        this.field_h = new FixedCapacityNodeCache(256);
         try {
           this.field_e = param2;
           this.field_i = param1;

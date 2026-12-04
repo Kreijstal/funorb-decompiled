@@ -317,7 +317,7 @@ final class ProxySocketConnector extends SocketConnector {
     final static void a(int param0, int param1, CampaignScoreSubmission param2) {
         int var5 = 0;
         int var6 = Vertigo2.field_L ? 1 : 0;
-        BitPacketBuffer var7 = uh.field_Wb;
+        BitPacketBuffer var7 = LobbyRoom.field_Wb;
         BitPacketBuffer var8 = var7;
         var8.writeCipheredByte(param0, 120);
         var8.position = var8.position + 1;

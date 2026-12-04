@@ -10,7 +10,7 @@ final class LobbyConnectionState {
 
     final static void writePendingConnectionRequest(int param0, hn param1, byte param2) {
         int var4 = 0;
-        BitPacketBuffer var5 = uh.field_Wb;
+        BitPacketBuffer var5 = LobbyRoom.field_Wb;
         var5.writeCipheredByte(param0, 120);
         var5.position = var5.position + 1;
         if (param2 != 81) {

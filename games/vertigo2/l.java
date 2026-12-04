@@ -172,14 +172,14 @@ abstract class l {
           if (param0 < 109) {
             return;
           }
-          var1 = uh.field_Wb;
+          var1 = LobbyRoom.field_Wb;
           while (GameShell.l(7)) {
             var1.writeCipheredByte(8, 118);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            ml.a(var1, (byte) -25);
-            uh.field_Wb.patchByteLength((byte) 15, var1.position - var2);
+            TextFieldStyle.a(var1, (byte) -25);
+            LobbyRoom.field_Wb.patchByteLength((byte) 15, var1.position - var2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

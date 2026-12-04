@@ -9,11 +9,11 @@ final class BezierTexturePrimitive extends TextureDrawingPrimitive {
     private int field_i;
     private int field_p;
     private int field_q;
-    static tj field_l;
+    static ConnectionPhase field_l;
     private int field_o;
     static int[] field_s;
     static int field_k;
-    static uh field_j;
+    static LobbyRoom field_j;
     static boolean field_r;
 
     final static void a(int param0, boolean param1) {
@@ -86,6 +86,6 @@ final class BezierTexturePrimitive extends TextureDrawingPrimitive {
     }
 
     static {
-        field_l = new tj();
+        field_l = new ConnectionPhase();
     }
 }

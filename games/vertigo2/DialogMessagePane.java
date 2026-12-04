@@ -97,7 +97,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         field_E = null;
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean hasUniformCharacters(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -132,7 +132,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         }
     }
 
-    final static String a(byte param0, int param1, char param2) {
+    final static String repeatCharacter(byte param0, int param1, char param2) {
         int var4 = 0;
         int var5 = Vertigo2.field_L ? 1 : 0;
         char[] var6 = new char[param1];

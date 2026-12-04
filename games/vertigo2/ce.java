@@ -58,7 +58,7 @@ final class ce {
         if (PlayerAvatarRenderer.field_q.status == 0) {
           return false;
         }
-        dupTemp$2 = gk.correctedCurrentTimeMillis(99);
+        dupTemp$2 = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(99);
         LinearRemapTextureFilter.field_H = dupTemp$2;
         LobbyAndLoginResources.field_b = dupTemp$2;
         var2 = 67 % ((param0 - 60) / 39);
@@ -69,7 +69,7 @@ final class ce {
         return true;
     }
 
-    final static String a(byte param0, boolean param1, CharSequence param2) {
+    final static String getDisplayNameCharacterError(byte param0, boolean param1, CharSequence param2) {
         String var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
@@ -83,7 +83,7 @@ final class ce {
         RuntimeException decompiledCaughtException = null;
         var5 = Vertigo2.field_L ? 1 : 0;
         try {
-          var3 = StripePatternTextureFilter.a(param2, false, param1);
+          var3 = StripePatternTextureFilter.getDisplayNameFormatError(param2, false, param1);
           if (var3 != null) {
             stackIn_3_0 = var3;
             return stackIn_3_0;
@@ -120,8 +120,8 @@ final class ce {
         }
     }
 
-    final static void a(boolean param0, uh param1) {
-        uh var2 = null;
+    final static void a(boolean param0, LobbyRoom param1) {
+        LobbyRoom var2 = null;
         int var3 = 0;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -134,10 +134,10 @@ final class ce {
           if (!param0) {
             field_b = -90;
           }
-          var2 = (uh) (CachedMaterialTextureSource.field_p.beginBackward((byte) 100));
+          var2 = (LobbyRoom) (CachedMaterialTextureSource.field_p.beginBackward((byte) 100));
           while (var2 != null) {
-            if (var2.a(true, param1)) {
-              var2 = (uh) (CachedMaterialTextureSource.field_p.nextBackward(25));
+            if (var2.sortsBeforeLobbyRoom(true, param1)) {
+              var2 = (LobbyRoom) (CachedMaterialTextureSource.field_p.nextBackward(25));
               continue;
             }
             break;

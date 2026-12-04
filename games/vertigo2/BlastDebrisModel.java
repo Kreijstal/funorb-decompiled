@@ -168,7 +168,7 @@ final class BlastDebrisModel extends LevelRenderable {
         RuntimeException decompiledCaughtException = null;
         var4 = Vertigo2.field_L ? 1 : 0;
         try {
-          if (!ColorGradientTextureFilter.a(param1, 0, true)) {
+          if (!ColorGradientTextureFilter.isValidAccountName(param1, 0, true)) {
             return false;
           }
           var2_int = 0;

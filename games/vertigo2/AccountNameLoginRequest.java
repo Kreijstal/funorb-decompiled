@@ -11,7 +11,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
     static int field_h;
     static int field_e;
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean hasFriendWithName(String param0, byte param1) {
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;
@@ -20,7 +20,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 <= -43) {
-            stackIn_6_0 = (null != vo.a(param0, 0));
+            stackIn_6_0 = (null != vo.findFriendByName(param0, 0));
             return stackIn_6_0;
           }
           return true;
@@ -69,7 +69,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
                 var2_int = -SoundCache.field_f.position + param0;
               }
               WeightedObjectCache.field_k.readFully(SoundCache.field_f.payload, false, var2_int, SoundCache.field_f.position);
-              LobbyAndLoginResources.field_b = gk.correctedCurrentTimeMillis(89);
+              LobbyAndLoginResources.field_b = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(89);
               SoundCache.field_f.position = SoundCache.field_f.position + var2_int;
               if (param0 > SoundCache.field_f.position) {
                 return false;
@@ -175,7 +175,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
           var4 = 1;
           var5 = 1;
         }
-        BirthDateValidationStatus.field_g = hh.a(var5 * var2, var4 * var2, false);
+        BirthDateValidationStatus.field_g = hh.buildFixedPointRotationMatrix(var5 * var2, var4 * var2, false);
     }
 
     public static void clearSharedClientText(int param0) {

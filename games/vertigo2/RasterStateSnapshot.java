@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nn extends IntrusiveNode {
+final class RasterStateSnapshot extends IntrusiveNode {
     int field_u;
     int[] field_n;
-    static tj field_w;
+    static ConnectionPhase field_w;
     int field_r;
     int field_o;
     int field_v;
@@ -15,7 +15,7 @@ final class nn extends IntrusiveNode {
     int field_q;
     static int[] field_s;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void layoutChatPanelWidgets(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var6_int = 0;
         int var7 = 0;
         int var8 = 0;
@@ -85,7 +85,7 @@ final class nn extends IntrusiveNode {
         field_w = null;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7) {
+    final void captureRasterState(int param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7) {
         try {
           this.field_u = param3;
           this.field_q = param0;
@@ -118,7 +118,7 @@ final class nn extends IntrusiveNode {
           try {
             try {
               if (!param2) {
-                nn.clearStaticReferences(-77);
+                RasterStateSnapshot.clearStaticReferences(-77);
               }
               var4 = Class.forName("BufferedImageRasterBuffer");
               var5 = (RasterBuffer) (var4.newInstance());
@@ -152,12 +152,12 @@ final class nn extends IntrusiveNode {
         }
     }
 
-    nn() {
+    RasterStateSnapshot() {
     }
 
     static {
         field_t = new String[]{"£3.20", "€4.25", "US$ 5.00", "Can$ 4.95", "Aus$ 6.50", "Krn 29.95", "", "Rp 160", "Rng 17.95", "NZ$ 7.95", "SG$ 6.95", "Krn 44.95", "R$ 7,00"};
-        field_w = new tj();
+        field_w = new ConnectionPhase();
         field_p = "Next";
         field_s = new int[]{60, 60, 60, 90, 90, 90, 90, 90, 90, 105, 105, 60, 90, 90, 90, 105, 105, 90, 105, 105, 90, 90, 90, 120, 90, 105, 105, 90, 90, 90, 105, 105, 90, 90, 90, 90, 105, 105, 105, 90};
     }

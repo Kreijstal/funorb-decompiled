@@ -26,7 +26,7 @@ final class JaggrabClient implements Runnable {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -68 % ((param1 - 30) / 50);
-          stackIn_1_0 = tn.canParseIntInRadix(10, true, param0, -128);
+          stackIn_1_0 = ChatMessage.canParseIntInRadix(10, true, param0, -128);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

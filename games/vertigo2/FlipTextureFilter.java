@@ -192,7 +192,7 @@ final class FlipTextureFilter extends TextureOperator {
         return var3;
     }
 
-    final static void a(int param0, int param1, int param2, Sprite[] param3, int param4) {
+    final static void drawHorizontalThreeSlice(int param0, int param1, int param2, Sprite[] param3, int param4) {
         RuntimeException runtimeException = null;
         int var5_int = 0;
         int var6 = 0;

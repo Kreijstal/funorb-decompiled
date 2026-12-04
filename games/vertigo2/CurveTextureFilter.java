@@ -32,10 +32,10 @@ final class CurveTextureFilter extends TextureOperator {
         RuntimeException var2 = null;
         var3 = Vertigo2.field_L ? 1 : 0;
         try {
-          var4 = (CampaignScoreSubmission) (mc.field_i.beginBackward((byte) 100));
+          var4 = (CampaignScoreSubmission) (ClientWidgetTheme.field_i.beginBackward((byte) 100));
           while (var4 != null) {
             ProxySocketConnector.a(param0, 126, var4);
-            var4 = (CampaignScoreSubmission) (mc.field_i.nextBackward(40));
+            var4 = (CampaignScoreSubmission) (ClientWidgetTheme.field_i.nextBackward(40));
           }
           var5 = (LeaderboardRequest) (ModelAnimationPlayer.field_i.beginBackward((byte) 100));
           while (var5 != null) {
@@ -73,7 +73,7 @@ final class CurveTextureFilter extends TextureOperator {
         if (param0 <= 25) {
           CurveTextureFilter.i(55);
         }
-        return mf.field_b + ((TileTextureFilter.field_B << 4) + (ConfirmedEmailAvailabilityValidator.field_p << 2));
+        return SpriteLookupAndChatRateLimit.field_b + ((TileTextureFilter.field_B << 4) + (ConfirmedEmailAvailabilityValidator.field_p << 2));
     }
 
     final int[] getMonochromeRow(int param0, int param1) {

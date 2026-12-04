@@ -115,7 +115,7 @@ final class NormalMapTextureFilter extends TextureOperator {
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
-        jp var4_ref_jp = null;
+        SoftwareMesh var4_ref_jp = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -129,7 +129,7 @@ final class NormalMapTextureFilter extends TextureOperator {
         int var13 = 0;
         int var14 = 0;
         int var16 = 0;
-        jp var17 = null;
+        SoftwareMesh var17 = null;
         int var19 = 0;
         int[] var20 = null;
         int[] var21 = null;

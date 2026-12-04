@@ -13,10 +13,10 @@ final class QuickChatCategoryArchive {
     static byte[][] field_f;
     static String field_j;
 
-    final static mc a(int param0) {
+    final static ClientWidgetTheme a(int param0) {
         if (null == CellularNoiseTextureFilter.field_P) {
-          CellularNoiseTextureFilter.field_P = new mc();
-          CellularNoiseTextureFilter.field_P.a(WeightedCacheEntry.field_x, -2);
+          CellularNoiseTextureFilter.field_P = new ClientWidgetTheme();
+          CellularNoiseTextureFilter.field_P.initializeDefaultWidgetTheme(WeightedCacheEntry.field_x, -2);
           CellularNoiseTextureFilter.field_P.field_l = 5;
           CellularNoiseTextureFilter.field_P.field_n = bl.field_N;
           CellularNoiseTextureFilter.field_P.field_o = 14;
@@ -53,14 +53,14 @@ final class QuickChatCategoryArchive {
         int stackIn_3_2;
         boolean stackIn_3_3;
         boolean stackIn_4_4 = false;
-        uh stackIn_11_0;
+        LobbyRoom stackIn_11_0;
         UiPanel stackIn_11_1;
         UiPanel stackIn_11_2;
         long stackIn_11_3;
         UiPanel stackIn_12_1 = null;
         UiPanel stackIn_12_2 = null;
         UiPanel stackIn_12_4 = null;
-        uh stackIn_28_0;
+        LobbyRoom stackIn_28_0;
         UiPanel stackIn_28_1;
         UiPanel stackIn_28_2;
         long stackIn_28_3;
@@ -83,7 +83,7 @@ final class QuickChatCategoryArchive {
         IntrusiveDeque var8 = null;
         long var9 = 0L;
         Object var11 = null;
-        uh var12 = null;
+        LobbyRoom var12 = null;
         int var13 = 0;
         int var14 = 0;
         UiPanel var18 = null;
@@ -153,12 +153,12 @@ final class QuickChatCategoryArchive {
           stackIn_4_4 = (AlphaWidgetContainer.field_M == CachedArchiveSource.field_v);
           var7_int = ((ScrollableWidgetPane) (Object) stackIn_3_0).layoutContentAndPollScroll(stackIn_3_1, stackIn_3_2, stackIn_3_3, stackIn_4_4, -56, (Archive.field_f + 2) * 2) ? 1 : 0;
           var8 = CachedArchiveSource.field_v.field_Nb.field_M;
-          var9 = gk.correctedCurrentTimeMillis(param6 + 109);
+          var9 = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(param6 + 109);
           var11 = null;
           if (param6 != 0) {
             return;
           }
-          var12 = (uh) (var8.beginBackward((byte) 100));
+          var12 = (LobbyRoom) (var8.beginBackward((byte) 100));
           while (var12 != null) {
             var13 = 0;
             if (null == var12.field_M) {
@@ -583,7 +583,7 @@ final class QuickChatCategoryArchive {
                 QuickChatParameterType.a((byte) 117, var12, var32, param4);
               }
             }
-            var12 = (uh) (var8.nextBackward(param6 ^ 61));
+            var12 = (LobbyRoom) (var8.nextBackward(param6 ^ 61));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

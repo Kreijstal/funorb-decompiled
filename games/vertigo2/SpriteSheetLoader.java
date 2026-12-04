@@ -25,7 +25,7 @@ final class SpriteSheetLoader extends IntrusiveNode {
           if (var5 == null) {
             return false;
           }
-          lc.a(59, var5);
+          SpriteSheetDecoder.decodeIndexedSpriteSheet(59, var5);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

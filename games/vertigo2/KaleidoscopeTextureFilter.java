@@ -13,7 +13,7 @@ final class KaleidoscopeTextureFilter extends TextureOperator {
         super(1, false);
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String normalizeAsciiAccountName(int param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -80,49 +80,49 @@ final class KaleidoscopeTextureFilter extends TextureOperator {
         var6 = (float)Math.atan2((double)(-2048 + var4), (double)(var5 - param0));
         if ((double)var6 >= -3.141592653589793 &&
           (double)var6 <= -2.356194490192345) {
-          tn.field_j = param1;
+          ChatMessage.field_j = param1;
           LevelSimulation.field_c = param2;
         } else if ((double)var6 <= -1.5707963267948966 &&
           -2.356194490192345 <= (double)var6) {
           LevelSimulation.field_c = param1;
-          tn.field_j = param2;
+          ChatMessage.field_j = param2;
         } else if (-0.7853981633974483 >= (double)var6 &&
           -1.5707963267948966 <= (double)var6) {
-          tn.field_j = StripedProgressWidget.field_M - param2;
+          ChatMessage.field_j = StripedProgressWidget.field_M - param2;
           LevelSimulation.field_c = param1;
         } else if (0.0f >= var6 &&
           (double)var6 >= -0.7853981633974483) {
-          tn.field_j = param1;
+          ChatMessage.field_j = param1;
           LevelSimulation.field_c = QuickChatMenu.field_Vb - param2;
         } else if (var6 >= 0.0f &&
           0.7853981633974483 >= (double)var6) {
           LevelSimulation.field_c = QuickChatMenu.field_Vb - param2;
-          tn.field_j = -param1 + StripedProgressWidget.field_M;
+          ChatMessage.field_j = -param1 + StripedProgressWidget.field_M;
         } else if ((double)var6 >= 0.7853981633974483 &&
           (double)var6 <= 1.5707963267948966) {
-          tn.field_j = StripedProgressWidget.field_M - param2;
+          ChatMessage.field_j = StripedProgressWidget.field_M - param2;
           LevelSimulation.field_c = -param1 + QuickChatMenu.field_Vb;
         } else {
           if ((double)var6 >= 1.5707963267948966) {
             if ((double)var6 <= 2.356194490192345) {
-              tn.field_j = param2;
+              ChatMessage.field_j = param2;
               LevelSimulation.field_c = QuickChatMenu.field_Vb - param1;
             } else {
               if (2.356194490192345 <= (double)var6 &&
                 (double)var6 <= 3.141592653589793) {
-                tn.field_j = StripedProgressWidget.field_M - param1;
+                ChatMessage.field_j = StripedProgressWidget.field_M - param1;
                 LevelSimulation.field_c = param2;
               }
             }
           } else {
             if (2.356194490192345 <= (double)var6 &&
               (double)var6 <= 3.141592653589793) {
-              tn.field_j = StripedProgressWidget.field_M - param1;
+              ChatMessage.field_j = StripedProgressWidget.field_M - param1;
               LevelSimulation.field_c = param2;
             }
           }
         }
-        tn.field_j = tn.field_j & TileTextureFilter.field_z;
+        ChatMessage.field_j = ChatMessage.field_j & TileTextureFilter.field_z;
         LevelSimulation.field_c = LevelSimulation.field_c & CrossfadingMidiPcmStream.field_x;
     }
 
@@ -180,7 +180,7 @@ final class KaleidoscopeTextureFilter extends TextureOperator {
           for (var4 = 0; var4 < StripedProgressWidget.field_M; var4++) {
             this.d(2048, var4, param0);
             var5 = this.getInputMonochromeRow(0, -1, LevelSimulation.field_c);
-            var7[var4] = var5[tn.field_j];
+            var7[var4] = var5[ChatMessage.field_j];
           }
         }
         return var3;
@@ -207,9 +207,9 @@ final class KaleidoscopeTextureFilter extends TextureOperator {
           for (var7 = 0; var7 < StripedProgressWidget.field_M; var7++) {
             this.d(param0 ^ -1732, var7, param1);
             var14 = this.getInputColorRow(0, param0 ^ -3777, LevelSimulation.field_c);
-            var4[var7] = var14[0][tn.field_j];
-            var5[var7] = var14[1][tn.field_j];
-            var6[var7] = var14[2][tn.field_j];
+            var4[var7] = var14[0][ChatMessage.field_j];
+            var5[var7] = var14[1][ChatMessage.field_j];
+            var6[var7] = var14[2][ChatMessage.field_j];
           }
         }
         return var10;

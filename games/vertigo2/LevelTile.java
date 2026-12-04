@@ -49,7 +49,7 @@ class LevelTile extends LevelRenderable {
           boolean decompiledFrameRemainder0 = true;
           this.field_i = stackIn_26_1;
           this.field_f = -1;
-          if (!tj.field_c) {
+          if (!ConnectionPhase.field_c) {
             if (this.field_p != 7) {
               if (this.field_p == 26 ||
                 25 == this.field_p) {
@@ -475,7 +475,7 @@ class LevelTile extends LevelRenderable {
           this.field_g = param0.field_g;
           var3_int = this.field_p;
           this.field_p = param0.field_p;
-          if (!tj.field_c) {
+          if (!ConnectionPhase.field_c) {
             this.field_n.copyAnimationPlaybackFrom(param0.field_n, (byte) 64);
             if (7 != this.field_p ||
               var3_int == 7) {
@@ -541,7 +541,7 @@ class LevelTile extends LevelRenderable {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (tj.field_c) {
+          if (ConnectionPhase.field_c) {
             return;
           }
           if (param0 != 0) {
@@ -570,7 +570,7 @@ class LevelTile extends LevelRenderable {
           if (this.field_k > 255) {
             this.field_k = (short) 0;
           }
-          if (!tj.field_c) {
+          if (!ConnectionPhase.field_c) {
             this.field_n.tickAnimation(-660903963);
             if (this.field_n.isAnimationFinished(param0 ^ -7643)) {
               if (this.field_f != 0 &&
@@ -607,7 +607,7 @@ class LevelTile extends LevelRenderable {
           if (param0) {
             this.field_g = 61;
           }
-          if (tj.field_c) {
+          if (ConnectionPhase.field_c) {
             return;
           }
           if (this.field_f == -1) {
@@ -652,7 +652,7 @@ class LevelTile extends LevelRenderable {
           this.field_h = MatchSession.floorDivideByPositive(this.field_l, false, 128);
           this.field_r = MatchSession.floorDivideByPositive(this.field_g, false, 128);
           this.field_o = MatchSession.floorDivideByPositive(this.field_s, false, 240);
-          if (!tj.field_c) {
+          if (!ConnectionPhase.field_c) {
             this.field_n = new ModelAnimationPlayer();
           }
           this.setTileTypeAndAnimation((byte) -122, param0);
@@ -671,7 +671,7 @@ class LevelTile extends LevelRenderable {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!tj.field_c) {
+          if (!ConnectionPhase.field_c) {
             this.field_n = new ModelAnimationPlayer();
           }
           this.copyTileStateFrom(param0, -106);

@@ -219,7 +219,7 @@ final class LevelSimulation {
           }
           if (2 == this.field_w) {
             param2.readUnsignedByte(-11);
-            this.field_I = nn.field_s[param1] * 50;
+            this.field_I = RasterStateSnapshot.field_s[param1] * 50;
           }
           this.field_t = 0;
           this.field_h = -2147483648;
@@ -937,11 +937,11 @@ final class LevelSimulation {
                       TextureDrawingPrimitive.getKeyboardIdleTicks((byte) 29) < 10) {
                       if (this.field_w == 0) {
                         LobbyAndRasterUtilities.field_d.a(2, false);
-                        lc.field_d = false;
+                        SpriteSheetDecoder.field_d = false;
                         AnimatedMenuBackdrop.field_c = true;
                       } else {
                         if (LevelRenderer.field_b) {
-                          if (lc.field_b == LevelRenderer.field_n) {
+                          if (SpriteSheetDecoder.field_b == LevelRenderer.field_n) {
                             MaskBlendTextureFilter.requestGameMenuTransition((byte) 102, false, LevelRenderer.field_n, 15);
                           }
                         } else {
@@ -1292,7 +1292,7 @@ final class LevelSimulation {
           while (var3_int < this.field_f.length) {
             this.field_f[var3_int].copyPlayerStateFrom(param1.field_f[var3_int], 16777215);
             var4 = this.field_f[var3_int].field_H;
-            mc.field_e = 1951;
+            ClientWidgetTheme.field_e = 1951;
             MatchSession.field_k = 1986 + var4;
             RichTextLayout.field_l = 1954;
             ChatPanelTransitionState.field_b = 1982;
@@ -2302,12 +2302,12 @@ final class LevelSimulation {
     }
 
     private final BlastDebrisBatch beginParticleEffect(boolean param0) {
-        if (sk.field_e == th.field_e.length - 1) {
+        if (AccountCreationSupport.field_e == th.field_e.length - 1) {
           return th.field_e[0];
         }
         BlastDebrisBatch[] fieldTemp$0 = th.field_e;
-        int fieldTemp$1 = sk.field_e + 1;
-        sk.field_e = sk.field_e + 1;
+        int fieldTemp$1 = AccountCreationSupport.field_e + 1;
+        AccountCreationSupport.field_e = AccountCreationSupport.field_e + 1;
         BlastDebrisBatch var2 = fieldTemp$0[fieldTemp$1];
         var2.clearDebrisModels(-28233);
         if (param0) {
@@ -2562,11 +2562,11 @@ final class LevelSimulation {
 
     final BlastDebrisBatch popParticleEffect(byte param0) {
         int var2 = 8 / ((param0 - 8) / 57);
-        if (sk.field_e == -1) {
+        if (AccountCreationSupport.field_e == -1) {
           return null;
         }
-        BlastDebrisBatch var3 = th.field_e[sk.field_e];
-        sk.field_e = sk.field_e - 1;
+        BlastDebrisBatch var3 = th.field_e[AccountCreationSupport.field_e];
+        AccountCreationSupport.field_e = AccountCreationSupport.field_e - 1;
         return var3;
     }
 

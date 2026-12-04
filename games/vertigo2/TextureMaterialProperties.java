@@ -197,7 +197,7 @@ final class TextureMaterialProperties {
         int var5 = 0;
         RuntimeException decompiledCaughtException = null;
         try {
-          var4 = uh.field_Wb;
+          var4 = LobbyRoom.field_Wb;
           var4.writeCipheredByte(param1, 124);
           var4.position = var4.position + 1;
           var5 = var4.position;
@@ -239,7 +239,7 @@ final class TextureMaterialProperties {
           }
           if (2 == field_g &&
             !ByteStorage.a((byte) 127)) {
-            if (!AccountNameLoginRequest.a(sm.field_Kb, (byte) -125)) {
+            if (!AccountNameLoginRequest.hasFriendWithName(sm.field_Kb, (byte) -125)) {
               var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{GameOverlayResources.field_b}, RandomAccessCacheFile.field_b, param0 ^ 410);
               if (var10 != 0) {
                 var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{GameOverlayResources.field_b}, ShapeDrawingTextureFilter.field_E, 91);
@@ -254,7 +254,7 @@ final class TextureMaterialProperties {
           }
           if (null == var2 &&
             !CrossPatternTextureFilter.field_z &&
-            null == gk.field_c) {
+            null == SpriteArchiveAndClientClock.field_c) {
             var2 = AgeValidator.field_l;
           }
           if (param0 != -485) {

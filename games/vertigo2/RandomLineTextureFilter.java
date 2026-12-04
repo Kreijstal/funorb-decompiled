@@ -69,7 +69,7 @@ final class RandomLineTextureFilter extends TextureOperator {
         CachedArchiveSource.initializeRasterTrigTables((byte) 71);
     }
 
-    final static boolean a(int param0, SocialListPlayerRow param1, SocialListPlayerRow param2) {
+    final static boolean sortsAfterSocialListPlayer(int param0, SocialListPlayerRow param1, SocialListPlayerRow param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -196,7 +196,7 @@ final class RandomLineTextureFilter extends TextureOperator {
         var27 = Vertigo2.field_L ? 1 : 0;
         if (param1 <= 91) {
           var28 = (SocialListPlayerRow) null;
-          RandomLineTextureFilter.a(55, (SocialListPlayerRow) null, (SocialListPlayerRow) null);
+          RandomLineTextureFilter.sortsAfterSocialListPlayer(55, (SocialListPlayerRow) null, (SocialListPlayerRow) null);
         }
         var3 = this.field_x.a(param0, (byte) 110);
         if (this.field_x.field_i) {
@@ -207,12 +207,12 @@ final class RandomLineTextureFilter extends TextureOperator {
             if (this.field_z <= 0) {
               stackIn_8_0 = this.field_A;
             } else {
-              stackIn_8_0 = this.field_A + (mj.a(-110, var6, this.field_z) - var4);
+              stackIn_8_0 = this.field_A + (mj.nextBoundedRandomInt(-110, var6, this.field_z) - var4);
             }
             var8 = stackIn_8_0;
             var8 = var8 >> 4 & 255;
-            var9 = mj.a(-106, var6, StripedProgressWidget.field_M);
-            var10 = mj.a(-128, var6, QuickChatMenu.field_Vb);
+            var9 = mj.nextBoundedRandomInt(-106, var6, StripedProgressWidget.field_M);
+            var10 = mj.nextBoundedRandomInt(-128, var6, QuickChatMenu.field_Vb);
             var11 = (JaggrabClient.field_b[var8] * this.field_B >> 12) + var9;
             var12 = var10 + (this.field_B * eh.field_b[var8] >> 12);
             var13 = -var10 + var12;
@@ -248,7 +248,7 @@ final class RandomLineTextureFilter extends TextureOperator {
               var18 = var12 - var10;
               var19 = -var17Lifetime2 / 2;
               var20 = 2048 / var17Lifetime2;
-              var21 = -(mj.a(-107, var6, 4096) >> 2) + 1024;
+              var21 = -(mj.nextBoundedRandomInt(-107, var6, 4096) >> 2) + 1024;
               stackIn_28_0 = (var10 >= var12) ? -1 : 1;
               var22 = stackIn_28_0;
               if (var18 < 0) {

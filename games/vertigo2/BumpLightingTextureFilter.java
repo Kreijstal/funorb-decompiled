@@ -425,7 +425,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
     }
 
     final static void d(int param0, int param1) {
-        BitPacketBuffer var2 = uh.field_Wb;
+        BitPacketBuffer var2 = LobbyRoom.field_Wb;
         var2.writeCipheredByte(param1, param0 + 120);
         if (param0 != 0) {
           field_F = -89;

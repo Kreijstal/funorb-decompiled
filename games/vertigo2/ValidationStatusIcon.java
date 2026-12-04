@@ -366,7 +366,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         try {
           var1_int = 0;
           var2 = 0;
-          while (NodeHashTableIterator.a(false)) {
+          while (NodeHashTableIterator.pollKeyEvent(false)) {
             QuickChatParameterType.field_d.handleVerticalNavigation((byte) 81);
             if (QuickChatParameterType.field_d.isActivationRequested(84)) {
               var1_int = 1;
@@ -401,7 +401,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           }
           if (var3 == 0 &&
             2 == TextFieldValidator.field_j) {
-            var4 = -ValidationStatusWidget.field_cb + gk.correctedCurrentTimeMillis(52);
+            var4 = -ValidationStatusWidget.field_cb + SpriteArchiveAndClientClock.correctedCurrentTimeMillis(52);
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (var6 <= 0) {
               var3 = 2;

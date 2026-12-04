@@ -16,7 +16,7 @@ final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
         field_j = null;
     }
 
-    final static void a(tn param0, int param1) {
+    final static void a(ChatMessage param0, int param1) {
         Object stackIn_2_0 = null;
         int stackIn_2_1 = 0;
         int stackIn_2_2 = 0;

@@ -112,7 +112,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
         }
     }
 
-    final static void a(boolean param0, int param1, boolean param2, uh param3) {
+    final static void a(boolean param0, int param1, boolean param2, LobbyRoom param3) {
         nk dupTemp$0 = null;
         int var17_int = 0;
         int var24 = 0;
@@ -216,7 +216,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
         var26 = Vertigo2.field_L ? 1 : 0;
         try {
           if (param2) {
-            stackIn_12_0 = (qn.field_q) ? 0 : 1;
+            stackIn_12_0 = (EmailLocalPartValidation.field_q) ? 0 : 1;
             var4_int = stackIn_12_0;
           } else {
             if (LevelCamera.isLocalPlayerLobbyHost(false)) {
@@ -248,7 +248,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
             }
             if (field_S[0][2].field_G) {
               if (LevelCamera.isLocalPlayerLobbyHost(false)) {
-                NumericDateInputWidget.field_S = qn.field_z;
+                NumericDateInputWidget.field_S = EmailLocalPartValidation.field_z;
               } else {
                 NumericDateInputWidget.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, WidgetAppearance.field_e, 77);
               }
@@ -437,7 +437,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                     var10 = 1;
                   }
                   if (0 < var16Lifetime2 &&
-                    qn.field_w < var16Lifetime2) {
+                    EmailLocalPartValidation.field_w < var16Lifetime2) {
                     var11 = 1;
                   }
                 }
@@ -481,7 +481,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
               if (var16Lifetime1 == 0 &&
                 var9 >= 0 &&
                 FullscreenStatusDialog.field_W != null && (!param2 ||
-                !qn.field_q)) {
+                !EmailLocalPartValidation.field_q)) {
                 ng.field_a = false;
                 if (null == WidgetAppearance.field_c) {
                   mn.field_t = new boolean[BrickPatternTextureFilter.field_A];
@@ -552,7 +552,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                 if (var13 == 0) {
                   if (var10 == 0) {
                     if (var11 != 0) {
-                      var22_int = SectorCacheStore.field_e[var7][var9] - qn.field_w;
+                      var22_int = SectorCacheStore.field_e[var7][var9] - EmailLocalPartValidation.field_w;
                       if (var22_int == 1) {
                         var21 = ColorGradientTextureFilter.field_D;
                       } else {
@@ -560,7 +560,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                       }
                     }
                     if (var12 != 0) {
-                      var31 = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(rp.field_a), Integer.toString(ConstantColorTextureFilter.field_D[var7][var9])}, mf.field_a, -120);
+                      var31 = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(rp.field_a), Integer.toString(ConstantColorTextureFilter.field_D[var7][var9])}, SpriteLookupAndChatRateLimit.field_a, -120);
                       var21 = var31;
                       var21 = var31;
                       if (var21 == null) {
@@ -696,8 +696,8 @@ final class LabeledWidgetContainer extends WidgetWrapper {
         field_S = (nk[][]) null;
         field_N = null;
         if (param0 != 2) {
-          uh var2 = (uh) null;
-          LabeledWidgetContainer.a(true, 49, false, (uh) null);
+          LobbyRoom var2 = (LobbyRoom) null;
+          LabeledWidgetContainer.a(true, 49, false, (LobbyRoom) null);
         }
         field_T = null;
     }

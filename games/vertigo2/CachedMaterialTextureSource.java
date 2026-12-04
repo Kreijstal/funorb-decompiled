@@ -8,7 +8,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
     private boolean field_k;
     static char[] field_o;
     private int field_l;
-    private la field_n;
+    private FixedCapacityNodeCache field_n;
     static IntrusiveDeque field_p;
 
     final static void a(boolean param0, MidiPcmStream param1, int param2, PlatformTaskDispatcher param3, int param4, java.awt.Component param5) {
@@ -36,7 +36,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
     }
 
     final static void a(int param0, int param1, CampaignScoreSubmission param2) {
-        mc.field_i.addFirst(param2, false);
+        ClientWidgetTheme.field_i.addFirst(param2, false);
         if (param1 != -22754) {
           return;
         }
@@ -48,7 +48,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
     }
 
     private final CachedTextureMaterial getCachedMaterial(int param0, byte param1) {
-        CachedTextureMaterial var3 = (CachedTextureMaterial) (this.field_n.a((long)param0, false));
+        CachedTextureMaterial var3 = (CachedTextureMaterial) (this.field_n.findAndTouchNode((long)param0, false));
         if (var3 != null) {
           return var3;
         }
@@ -57,14 +57,14 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
           this.getTexturePixels(1.1444469690322876f, -2, -78);
           if (var4 != null) {
             var3 = new CachedTextureMaterial(new PacketBuffer(var4));
-            this.field_n.a(-1, var3, (long)param0);
+            this.field_n.cacheNode(-1, var3, (long)param0);
             return var3;
           }
           return null;
         }
         if (var4 != null) {
           var3 = new CachedTextureMaterial(new PacketBuffer(var4));
-          this.field_n.a(-1, var3, (long)param0);
+          this.field_n.cacheNode(-1, var3, (long)param0);
           return var3;
         }
         return null;
@@ -245,7 +245,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
           this.field_m = param2;
           this.field_j = param0;
           this.field_l = param3;
-          this.field_n = new la(this.field_l);
+          this.field_n = new FixedCapacityNodeCache(this.field_l);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "nr.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
@@ -257,19 +257,19 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
         int var4Lifetime1;
         UiWidget.field_x.position = 0;
         UiWidget.field_x.writeByte(12, 105);
-        UiWidget.field_x.writeInt(j.field_r.nextInt(), param0 - 115);
-        UiWidget.field_x.writeInt(j.field_r.nextInt(), 0);
+        UiWidget.field_x.writeInt(IncomingGamePacketReader.field_r.nextInt(), param0 - 115);
+        UiWidget.field_x.writeInt(IncomingGamePacketReader.field_r.nextInt(), 0);
         if (param0 == 115) {
           UiWidget.field_x.writeByte(param2, 101);
           UiWidget.field_x.writeByte(param3, -67);
           UiWidget.field_x.writeShort(param1, param0 ^ -1670);
           UiWidget.field_x.writeRsaBlock(ConstantMonochromeTextureFilter.field_E, ColorGradientTextureFilter.field_H, 9157);
-          uh.field_Wb.writeCipheredByte(18, param0 + 5);
-          fieldTemp$0 = uh.field_Wb.position + 1;
-          uh.field_Wb.position = uh.field_Wb.position + 1;
+          LobbyRoom.field_Wb.writeCipheredByte(18, param0 + 5);
+          fieldTemp$0 = LobbyRoom.field_Wb.position + 1;
+          LobbyRoom.field_Wb.position = LobbyRoom.field_Wb.position + 1;
           var4 = fieldTemp$0;
-          uh.field_Wb.writeBytes(0, -10140, UiWidget.field_x.payload, UiWidget.field_x.position);
-          uh.field_Wb.patchByteLength((byte) -95, -var4 + uh.field_Wb.position);
+          LobbyRoom.field_Wb.writeBytes(0, -10140, UiWidget.field_x.payload, UiWidget.field_x.position);
+          LobbyRoom.field_Wb.patchByteLength((byte) -95, -var4 + LobbyRoom.field_Wb.position);
           return;
         }
         CachedMaterialTextureSource.a(-111, -84, -8, -110, 72);
@@ -277,12 +277,12 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
         UiWidget.field_x.writeByte(param3, -67);
         UiWidget.field_x.writeShort(param1, param0 ^ -1670);
         UiWidget.field_x.writeRsaBlock(ConstantMonochromeTextureFilter.field_E, ColorGradientTextureFilter.field_H, 9157);
-        uh.field_Wb.writeCipheredByte(18, param0 + 5);
-        int fieldTemp$1 = uh.field_Wb.position + 1;
-        uh.field_Wb.position = uh.field_Wb.position + 1;
+        LobbyRoom.field_Wb.writeCipheredByte(18, param0 + 5);
+        int fieldTemp$1 = LobbyRoom.field_Wb.position + 1;
+        LobbyRoom.field_Wb.position = LobbyRoom.field_Wb.position + 1;
         var4Lifetime1 = fieldTemp$1;
-        uh.field_Wb.writeBytes(0, -10140, UiWidget.field_x.payload, UiWidget.field_x.position);
-        uh.field_Wb.patchByteLength((byte) -95, -var4Lifetime1 + uh.field_Wb.position);
+        LobbyRoom.field_Wb.writeBytes(0, -10140, UiWidget.field_x.payload, UiWidget.field_x.position);
+        LobbyRoom.field_Wb.patchByteLength((byte) -95, -var4Lifetime1 + LobbyRoom.field_Wb.position);
     }
 
     static {

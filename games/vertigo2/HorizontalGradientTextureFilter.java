@@ -36,27 +36,27 @@ final class HorizontalGradientTextureFilter extends TextureOperator {
           Throwable decompiledCaughtException = null;
           if (WeightedObjectCache.field_k != null && (0 > param1 ||
             LinearRemapTextureFilter.field_I == ProxyAuthenticationRequiredException.field_d)) {
-            if (0 == uh.field_Wb.position &&
-              (10000L + LinearRemapTextureFilter.field_H) < gk.correctedCurrentTimeMillis(55)) {
-              uh.field_Wb.writeCipheredByte(param1, 121);
+            if (0 == LobbyRoom.field_Wb.position &&
+              (10000L + LinearRemapTextureFilter.field_H) < SpriteArchiveAndClientClock.correctedCurrentTimeMillis(55)) {
+              LobbyRoom.field_Wb.writeCipheredByte(param1, 121);
             }
             if (param0 <= 37) {
               HorizontalGradientTextureFilter.g(-114);
             }
-            if (uh.field_Wb.position > 0) {
+            if (LobbyRoom.field_Wb.position > 0) {
               try {
-                WeightedObjectCache.field_k.enqueueWrite(0, uh.field_Wb.position, -93, uh.field_Wb.payload);
-                LinearRemapTextureFilter.field_H = gk.correctedCurrentTimeMillis(48);
+                WeightedObjectCache.field_k.enqueueWrite(0, LobbyRoom.field_Wb.position, -93, LobbyRoom.field_Wb.payload);
+                LinearRemapTextureFilter.field_H = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(48);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
                 TileTextureFilter.b((byte) 115);
               }
-              uh.field_Wb.position = 0;
+              LobbyRoom.field_Wb.position = 0;
             }
             return;
           }
-          uh.field_Wb.position = 0;
+          LobbyRoom.field_Wb.position = 0;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
         } catch (Throwable decompiledCheckedException) {

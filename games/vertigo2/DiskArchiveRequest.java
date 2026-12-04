@@ -176,7 +176,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
             !(2 * param0 <= BirthDateValidationStatus.field_e.length)) {
             var24_intLifetime1 = 100 + 2 * param0;
             BirthDateValidationStatus.field_e = new int[var24_intLifetime1];
-            la.field_d = new int[var24_intLifetime1];
+            FixedCapacityNodeCache.field_d = new int[var24_intLifetime1];
           }
           var24 = IntHashTable.field_c;
           if (DiagonalWaveTextureFilter.field_E == null) {
@@ -189,7 +189,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
           RegistrationAndRespawnUi.field_d = 0;
           TileTextureFilter.field_y = 0;
           eb.field_b = 0;
-          var28 = la.field_d;
+          var28 = FixedCapacityNodeCache.field_d;
           if (null == LobbyPreviewResources.field_c ||
             !(param14 <= LobbyPreviewResources.field_c.length)) {
             LobbyPreviewResources.field_c = new int[param14 + 100];
@@ -703,7 +703,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
           }
           if (decompiledNaturalLoopExit0) {
             PasswordValidator.field_n = RegistrationAndRespawnUi.field_d;
-            qn.field_u = param11;
+            EmailLocalPartValidation.field_u = param11;
             ValidatedTextField.field_T = param11;
             vo.field_x = MultiplayerLobbyState.field_b;
             stackIn_259_0 = -1;
@@ -712,12 +712,12 @@ final class DiskArchiveRequest extends ArchiveRequest {
             if (null != param20) {
               fieldTemp$24 = param20.field_E;
               PlayerAvatarRenderer.field_A.field_E = param20.field_E;
-              qn.field_p.field_E = fieldTemp$24;
-              if (qn.field_p.field_M == null ||
-                !(param11 <= qn.field_p.field_M.length)) {
-                qn.field_p.field_F = new short[param11];
-                qn.field_p.field_P = new short[param11];
-                qn.field_p.field_M = new short[param11];
+              EmailLocalPartValidation.field_p.field_E = fieldTemp$24;
+              if (EmailLocalPartValidation.field_p.field_M == null ||
+                !(param11 <= EmailLocalPartValidation.field_p.field_M.length)) {
+                EmailLocalPartValidation.field_p.field_F = new short[param11];
+                EmailLocalPartValidation.field_p.field_P = new short[param11];
+                EmailLocalPartValidation.field_p.field_M = new short[param11];
               }
               if (null == PlayerAvatarRenderer.field_A.field_M ||
                 !(param11 <= PlayerAvatarRenderer.field_A.field_M.length)) {
@@ -742,7 +742,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                         AccountNameAvailabilityValidator.field_q[var35Lifetime1] = param1[var34];
                         MouseInputHandler.field_c[var35Lifetime1] = param6[var34];
                       }
-                      qn.field_p.field_M[var39Lifetime1] = (short)var35Lifetime1;
+                      EmailLocalPartValidation.field_p.field_M[var39Lifetime1] = (short)var35Lifetime1;
                       var35Lifetime1 = var25[var34];
                       if (var35Lifetime1 < 0) {
                         fieldTemp$26 = MultiplayerLobbyState.field_b;
@@ -765,7 +765,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                         AccountNameAvailabilityValidator.field_q[var35Lifetime1] = param1[var34];
                         MouseInputHandler.field_c[var35Lifetime1] = param6[var34];
                       }
-                      qn.field_p.field_P[var39Lifetime1] = (short)var35Lifetime1;
+                      EmailLocalPartValidation.field_p.field_P[var39Lifetime1] = (short)var35Lifetime1;
                       var35Lifetime1 = var25[var34];
                       if (var35Lifetime1 < 0) {
                         fieldTemp$28 = MultiplayerLobbyState.field_b;
@@ -788,7 +788,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                         AccountNameAvailabilityValidator.field_q[var35Lifetime1] = param1[var34];
                         MouseInputHandler.field_c[var35Lifetime1] = param6[var34];
                       }
-                      qn.field_p.field_F[var39Lifetime1] = (short)var35Lifetime1;
+                      EmailLocalPartValidation.field_p.field_F[var39Lifetime1] = (short)var35Lifetime1;
                       var35Lifetime1 = var25[var34];
                       if (var35Lifetime1 < 0) {
                         fieldTemp$30 = MultiplayerLobbyState.field_b;
@@ -803,13 +803,13 @@ final class DiskArchiveRequest extends ArchiveRequest {
                     } else {
                       dupTemp$31 = param20.field_M[var39Lifetime1];
                       PlayerAvatarRenderer.field_A.field_M[var39Lifetime1] = dupTemp$31;
-                      qn.field_p.field_M[var39Lifetime1] = dupTemp$31;
+                      EmailLocalPartValidation.field_p.field_M[var39Lifetime1] = dupTemp$31;
                       dupTemp$32 = param20.field_P[var39Lifetime1];
                       PlayerAvatarRenderer.field_A.field_P[var39Lifetime1] = dupTemp$32;
-                      qn.field_p.field_P[var39Lifetime1] = dupTemp$32;
+                      EmailLocalPartValidation.field_p.field_P[var39Lifetime1] = dupTemp$32;
                       dupTemp$33 = param20.field_F[var39Lifetime1];
                       PlayerAvatarRenderer.field_A.field_F[var39Lifetime1] = dupTemp$33;
-                      qn.field_p.field_F[var39Lifetime1] = dupTemp$33;
+                      EmailLocalPartValidation.field_p.field_F[var39Lifetime1] = dupTemp$33;
                     }
                     var39Lifetime1++;
                     continue;
@@ -817,26 +817,26 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 } else {
                   fieldTemp$34 = param20.field_a;
                   PlayerAvatarRenderer.field_A.field_a = param20.field_a;
-                  qn.field_p.field_a = fieldTemp$34;
+                  EmailLocalPartValidation.field_p.field_a = fieldTemp$34;
                   fieldTemp$35 = param20.field_m;
                   PlayerAvatarRenderer.field_A.field_m = param20.field_m;
-                  qn.field_p.field_m = fieldTemp$35;
+                  EmailLocalPartValidation.field_p.field_m = fieldTemp$35;
                   fieldTemp$36 = param20.field_I;
                   PlayerAvatarRenderer.field_A.field_I = param20.field_I;
-                  qn.field_p.field_I = fieldTemp$36;
+                  EmailLocalPartValidation.field_p.field_I = fieldTemp$36;
                   fieldTemp$37 = param20.field_h;
                   PlayerAvatarRenderer.field_A.field_h = param20.field_h;
-                  qn.field_p.field_h = fieldTemp$37;
+                  EmailLocalPartValidation.field_p.field_h = fieldTemp$37;
                   fieldTemp$38 = param20.field_t;
                   PlayerAvatarRenderer.field_A.field_t = param20.field_t;
-                  qn.field_p.field_t = fieldTemp$38;
+                  EmailLocalPartValidation.field_p.field_t = fieldTemp$38;
                   fieldTemp$39 = param20.field_b;
                   PlayerAvatarRenderer.field_A.field_b = param20.field_b;
-                  qn.field_p.field_b = fieldTemp$39;
+                  EmailLocalPartValidation.field_p.field_b = fieldTemp$39;
                   fieldTemp$40 = param20.field_J;
                   PlayerAvatarRenderer.field_A.field_J = param20.field_J;
-                  qn.field_p.field_J = fieldTemp$40;
-                  stackIn_312_0 = qn.field_p;
+                  EmailLocalPartValidation.field_p.field_J = fieldTemp$40;
+                  stackIn_312_0 = EmailLocalPartValidation.field_p;
                 }
                 break;
               }

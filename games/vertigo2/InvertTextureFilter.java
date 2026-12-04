@@ -10,7 +10,7 @@ final class InvertTextureFilter extends TextureOperator {
         super(1, false);
     }
 
-    final static void a(UiPanel param0, int param1, int param2, int param3, UiPanel param4, byte[] param5, UiPanel param6, int param7, int param8, int param9) {
+    final static void initializeLobbyCollections(UiPanel param0, int param1, int param2, int param3, UiPanel param4, byte[] param5, UiPanel param6, int param7, int param8, int param9) {
         int var11 = 0;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
@@ -33,7 +33,7 @@ final class InvertTextureFilter extends TextureOperator {
           BrickPatternTextureFilter.field_A = param5.length;
           BezierTexturePrimitive.field_j = null;
           WeightedCacheEntry.field_w = new byte[(FullscreenStatusDialog.field_Z + 7) / 8];
-          qn.field_q = false;
+          EmailLocalPartValidation.field_q = false;
           MultiplayerRejectionOverlayState.field_d = null;
           var10_int = 0;
           for (var11 = 0; ArchiveSourceManager.field_c.length > var11; var11++) {
@@ -53,7 +53,7 @@ final class InvertTextureFilter extends TextureOperator {
           ValidatedTextField.field_Q = 0;
           rp.field_a = -1;
           kk.field_j = 0;
-          qn.field_w = -1;
+          EmailLocalPartValidation.field_w = -1;
           if (param4.field_M == null) {
             param4.field_M = new IntrusiveDeque();
           }
@@ -148,7 +148,7 @@ final class InvertTextureFilter extends TextureOperator {
             return;
           }
           var5 = (UiPanel) null;
-          InvertTextureFilter.a((UiPanel) null, 27, 57, 9, (UiPanel) null, (byte[]) null, (UiPanel) null, 16, -49, -71);
+          InvertTextureFilter.initializeLobbyCollections((UiPanel) null, 27, 57, 9, (UiPanel) null, (byte[]) null, (UiPanel) null, 16, -49, -71);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -5,7 +5,7 @@ final class mr {
     static Boolean field_a;
     static PlatformTaskDispatcher field_b;
 
-    final static void b(boolean param0) {
+    final static void snapshotMouseInput(boolean param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         var1 = PlayerContextMenuResources.field_b;
@@ -43,7 +43,7 @@ final class mr {
         field_a = null;
         field_b = null;
         if (!param0) {
-          mr.b(false);
+          mr.snapshotMouseInput(false);
         }
     }
 
@@ -169,7 +169,7 @@ final class mr {
         }
     }
 
-    final static String a(String param0, byte param1, String param2, String param3) {
+    final static String replaceAllOccurrences(String param0, byte param1, String param2, String param3) {
         int var4 = 0;
         int var5 = Vertigo2.field_L ? 1 : 0;
         if (param1 == -48) {

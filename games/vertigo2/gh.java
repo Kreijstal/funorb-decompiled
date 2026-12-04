@@ -199,7 +199,7 @@ final class gh {
         Object var4_ref = null;
         RuntimeException var4_ref2 = null;
         try {
-          if (jp.field_n != null) {
+          if (SoftwareMesh.field_n != null) {
             pd.a(-1, param3, 1048576, param2, param0);
           }
           if (null != WeightedCacheEntry.field_v) {

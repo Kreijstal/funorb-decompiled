@@ -64,7 +64,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     }
 
     final static void a(int param0, byte param1, int param2) {
-        BitPacketBuffer var3 = uh.field_Wb;
+        BitPacketBuffer var3 = LobbyRoom.field_Wb;
         var3.writeCipheredByte(param0, param1 ^ 75);
         if (param1 == 60) {
           var3.writeByte(3, 91);
@@ -96,7 +96,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             field_o = (UiPanel) null;
           }
           var5 = (CharSequence) ((Object) param1);
-          var3 = gm.a((byte) 92, var5);
+          var3 = gm.getAccountNameValidationError((byte) 92, var5);
           if (var3 != null) {
             stackIn_4_0 = var3;
             return stackIn_4_0;
@@ -149,9 +149,9 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     final static int a(boolean param0) {
         if (!param0) {
           field_m = 2;
-          return jp.field_o;
+          return SoftwareMesh.field_o;
         }
-        return jp.field_o;
+        return SoftwareMesh.field_o;
     }
 
     public static void clearWidgetAndLayoutReferences(byte param0) {

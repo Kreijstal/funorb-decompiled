@@ -205,8 +205,8 @@ final class PlayerState {
           }
           if (2 != param0 &&
             3 != param0) {
-            tn.field_i.draw(10, 10);
-            DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 75, -1, tn.field_i.field_x + 15, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_ab)}, MenuSelectionCursor.field_k, 109), 10 + (DefaultTextWidgetRenderer.field_s.field_k + 10));
+            ChatMessage.field_i.draw(10, 10);
+            DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 75, -1, ChatMessage.field_i.field_x + 15, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_ab)}, MenuSelectionCursor.field_k, 109), 10 + (DefaultTextWidgetRenderer.field_s.field_k + 10));
           }
           var8 = td.field_c.field_C;
           var9 = 0;
@@ -269,7 +269,7 @@ final class PlayerState {
             DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 109, -1, -var12 + 620, var11, -2 + DefaultTextWidgetRenderer.field_s.field_k + 16);
           }
           if (0 < this.field_H) {
-            var21 = Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-126, true, false, this.field_H)}, mc.field_f, -114);
+            var21 = Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-126, true, false, this.field_H)}, ClientWidgetTheme.field_f, -114);
             var13Lifetime1 = DefaultTextWidgetRenderer.field_s.measureTextWidth(1, var21);
             FullscreenFocusCanvas.a(false, -var13Lifetime1 + 620, var13Lifetime1, 10);
             DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 61, -1, -var13Lifetime1 + 620, var21, DefaultTextWidgetRenderer.field_s.field_k + 16 - 2);

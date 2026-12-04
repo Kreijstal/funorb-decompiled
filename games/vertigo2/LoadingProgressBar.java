@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ha {
+final class LoadingProgressBar {
     private Sprite field_e;
     private Sprite field_c;
     int field_d;
     private int field_b;
     static UiPanel field_a;
 
-    final static void a(int param0, Sprite[][] param1, int param2, String[][] param3, Sprite[][] param4, String[] param5, String[] param6, int param7, String[][] param8, int param9, int[] param10, String[] param11, byte[] param12, byte[] param13, Archive param14) {
+    final static void initializeLobbyGamePanels(int param0, Sprite[][] param1, int param2, String[][] param3, Sprite[][] param4, String[] param5, String[] param6, int param7, String[][] param8, int param9, int[] param10, String[] param11, byte[] param12, byte[] param13, Archive param14) {
         nk[] array$0 = null;
         nk[] array$1 = null;
         nk[] array$2 = null;
@@ -74,10 +74,10 @@ final class ha {
           rc.field_a = param10;
           SecondaryNodeHashTable.field_c = param13;
           ResizableModalDialog.field_O = param0;
-          SocketArchiveNetworkClient.field_r = gk.a(param14, "lobby", "gameprivacy", true);
-          DisplayNameSelectionPanel.field_I = gk.a(param14, "lobby", "ratedgame", true);
-          mj.field_c = gk.a(param14, "lobby", "opentome", true);
-          sf.field_a = gk.a(param14, "lobby", "allowspectators", true);
+          SocketArchiveNetworkClient.field_r = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param14, "lobby", "gameprivacy", true);
+          DisplayNameSelectionPanel.field_I = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param14, "lobby", "ratedgame", true);
+          mj.field_c = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param14, "lobby", "opentome", true);
+          sf.field_a = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param14, "lobby", "allowspectators", true);
           gm.field_c = new String[5];
           gm.field_c[1] = DiskCacheWorker.field_k;
           gm.field_c[0] = StatusMessageDialogSupport.field_x;
@@ -101,14 +101,14 @@ final class ha {
           LoginFlowResources.field_c = new UiPanel(0L, AccountRequestState.field_b);
           LoginFlowResources.field_c.field_O = 1;
           DirectByteStorage.field_j = new UiPanel(0L, ByteArrayPoolSupport.field_b, RichTextLayout.field_x.toUpperCase());
-          qn.field_s = new UiPanel(0L, j.field_q, MouseWheelInput.field_j.toUpperCase());
+          EmailLocalPartValidation.field_s = new UiPanel(0L, IncomingGamePacketReader.field_q, MouseWheelInput.field_j.toUpperCase());
           ja.field_b = new UiPanel(0L, SharedPanelAndClientSettingsResources.field_b);
           PauseMenuResources.field_a = new UiPanel(0L, MidiPcmStream.field_t, MusicPatchNode.field_u);
           mn.field_n = new UiPanel(0L, kl.field_Ib, ProceduralTextureGraph.field_B);
           QuickChatParameterType.field_f = new UiPanel(0L, kl.field_Ib, MenuSelectionCursor.field_h);
           GamePanelPresentation.field_b = new UiPanel(0L, kl.field_Ib, SecondaryNodeHashTable.field_j);
           SocialListPlayerRow.field_Nb = new UiPanel(0L, kl.field_Ib, ClampTextureFilter.field_C);
-          MouseInputHandler.field_b = new UiPanel(0L, MouseInputHandler.field_a, fm.field_a);
+          MouseInputHandler.field_b = new UiPanel(0L, MouseInputHandler.field_a, ChatPanelSetup.field_a);
           CachedArchiveSource.field_v = new ScrollableWidgetPane(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, BrickPatternTextureFilter.field_H);
           PlayerContextMenu.field_h = new UiPanel(0L, SpriteState.field_u, ja.field_c.toUpperCase());
           PlayerContextMenu.field_h.field_lb = MidiPcmStream.field_S;
@@ -125,9 +125,9 @@ final class ha {
             stackIn_7_1 = null;
             stackIn_7_4 = ColorGradientTextureFilter.field_C;
           }
-          la.field_f = new UiPanel(stackIn_6_2, stackIn_6_3, ((String) (Object) stackIn_7_4).toUpperCase());
+          FixedCapacityNodeCache.field_f = new UiPanel(stackIn_6_2, stackIn_6_3, ((String) (Object) stackIn_7_4).toUpperCase());
           QuickChatCategoryDefinition.field_A = new UiPanel(0L, (UiPanel) null);
-          QuickChatCategoryDefinition.field_A.addChildWidget(qn.field_s, 123);
+          QuickChatCategoryDefinition.field_A.addChildWidget(EmailLocalPartValidation.field_s, 123);
           QuickChatCategoryDefinition.field_A.addChildWidget(ja.field_b, 125);
           ja.field_b.addChildWidget(PauseMenuResources.field_a, param9 + 124);
           ja.field_b.addChildWidget(mn.field_n, 120);
@@ -141,7 +141,7 @@ final class ha {
           if (MidiPcmStream.field_S) {
             QuickChatCategoryDefinition.field_A.addChildWidget(PlayerContextMenu.field_h, 118);
           }
-          QuickChatCategoryDefinition.field_A.addChildWidget(la.field_f, param9 + 123);
+          QuickChatCategoryDefinition.field_A.addChildWidget(FixedCapacityNodeCache.field_f, param9 + 123);
           DialogMessagePane.field_I = new UiPanel(0L, AccountRequestState.field_b);
           DialogMessagePane.field_I.field_ab = 0;
           DialogMessagePane.field_I.field_O = 1;
@@ -167,18 +167,18 @@ final class ha {
           }
           DebouncedFieldValidator.field_g.addChildWidget(vd.field_d, 124);
           DisplayNameSelectionPanel.field_G = new UiPanel(0L, ByteArrayPoolSupport.field_b, pb.field_a.toUpperCase());
-          QuickChatCategoryDefinition.field_x = new UiPanel(0L, j.field_q);
+          QuickChatCategoryDefinition.field_x = new UiPanel(0L, IncomingGamePacketReader.field_q);
           PixelCacheSlot.field_s = new UiPanel(0L, SharedPanelAndClientSettingsResources.field_b);
           pc.field_b = new UiPanel(0L, LobbyAndLoginResources.field_f, GameOptionsAndLoadingMessages.field_c.toUpperCase());
           IterableNodeHashTable.field_h = new UiPanel[4 + param7];
           LabeledWidgetContainer.field_S = new nk[param7 + 4][];
-          IterableNodeHashTable.field_h[0] = new UiPanel(0L, fm.field_e, PlayerState.field_b);
+          IterableNodeHashTable.field_h[0] = new UiPanel(0L, ChatPanelSetup.field_e, PlayerState.field_b);
           LabeledWidgetContainer.field_S[0] = new nk[6];
           for (var17_int = 0; var17_int < 5; var17_int++) {
             LabeledWidgetContainer.field_S[0][1 + var17_int] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, SocketArchiveNetworkClient.field_r[var17_int], gm.field_c[var17_int]);
           }
           if (rc.field_a.length >= 2) {
-            IterableNodeHashTable.field_h[1] = new UiPanel(0L, fm.field_e, MusicPatchPcmStream.field_v);
+            IterableNodeHashTable.field_h[1] = new UiPanel(0L, ChatPanelSetup.field_e, MusicPatchPcmStream.field_v);
             array$0 = new nk[rc.field_a.length + 1];
             LabeledWidgetContainer.field_S[1] = array$0;
             LabeledWidgetContainer.field_S[1][0] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, IncomingPlayerInputBatch.field_r);
@@ -186,10 +186,10 @@ final class ha {
               LabeledWidgetContainer.field_S[1][var17_intLifetime1 + 1] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, Integer.toString(rc.field_a[var17_intLifetime1]));
             }
           }
-          IterableNodeHashTable.field_h[2] = new UiPanel(0L, fm.field_e, ChatHistoryAndClientUi.field_f);
+          IterableNodeHashTable.field_h[2] = new UiPanel(0L, ChatPanelSetup.field_e, ChatHistoryAndClientUi.field_f);
           LabeledWidgetContainer.field_S[2] = new nk[]{new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, IncomingPlayerInputBatch.field_r), new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, sf.field_a[0], nf.field_w), new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, sf.field_a[1], ProxyAuthenticationRequiredException.field_h)};
           if (ResizableModalDialog.field_O > 1) {
-            IterableNodeHashTable.field_h[3] = new UiPanel(0L, fm.field_e, ArrayWidgetContainer.field_H);
+            IterableNodeHashTable.field_h[3] = new UiPanel(0L, ChatPanelSetup.field_e, ArrayWidgetContainer.field_H);
             array$1 = new nk[1 + ResizableModalDialog.field_O];
             LabeledWidgetContainer.field_S[3] = array$1;
             LabeledWidgetContainer.field_S[3][0] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, IncomingPlayerInputBatch.field_r);
@@ -198,7 +198,7 @@ final class ha {
             }
           }
           for (var17_intLifetime3 = 0; var17_intLifetime3 < param7; var17_intLifetime3++) {
-            IterableNodeHashTable.field_h[var17_intLifetime3 + 4] = new UiPanel(0L, fm.field_e, RandomLineTextureFilter.field_C[var17_intLifetime3]);
+            IterableNodeHashTable.field_h[var17_intLifetime3 + 4] = new UiPanel(0L, ChatPanelSetup.field_e, RandomLineTextureFilter.field_C[var17_intLifetime3]);
             array$2 = new nk[PlayerContextMenu.bitwiseAnd((int) StrongCacheEntry.field_G[var17_intLifetime3], 255) + 1];
             LabeledWidgetContainer.field_S[var17_intLifetime3 + 4] = array$2;
             LabeledWidgetContainer.field_S[4 + var17_intLifetime3][0] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, IncomingPlayerInputBatch.field_r);
@@ -368,7 +368,7 @@ final class ha {
         }
     }
 
-    ha(int param0, int param1, int param2) {
+    LoadingProgressBar(int param0, int param1, int param2) {
         this.field_d = param2;
         this.field_b = param1;
     }
@@ -376,7 +376,7 @@ final class ha {
     public static void clearStaticReferences(byte param0) {
         field_a = null;
         if (param0 > -101) {
-          ha.clearStaticReferences((byte) 61);
+          LoadingProgressBar.clearStaticReferences((byte) 61);
         }
     }
 
@@ -420,7 +420,7 @@ final class ha {
         this.field_e.bindAsRenderTarget();
         SoftwareRasterizer.fillCircle(param2 + var7, var7 + param4, -3 + var7, 4027280);
         if (!param1) {
-          ha.clearStaticReferences((byte) -33);
+          LoadingProgressBar.clearStaticReferences((byte) -33);
         }
         SoftwareRasterizer.fillRectangle(param2 + 9, param4, -18 + param0, param3, 4027280);
         SoftwareRasterizer.fillCircle(-15 + param0 + param2, var7 + param4, -2 + (-1 + var7), 4027280);

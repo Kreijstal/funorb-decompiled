@@ -61,7 +61,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           var3 = var2 - TextFieldValidator.field_i * TextFieldValidator.field_i;
           param1 = param1 + (-param1 + ce.field_b) * var3 / var2;
         }
-        td.field_c.setBoundsAndResetScroll(91, 640, 120, param1, ml.field_w);
+        td.field_c.setBoundsAndResetScroll(91, 640, 120, param1, TextFieldStyle.field_w);
         ProxyAuthenticationRequiredException.a(640, Archive.field_j, 0, -24 + ce.field_b, param0 - 4880, NetworkArchiveRequest.field_G, 5);
     }
 
@@ -81,8 +81,8 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           var4 = new DefaultTextWidgetRenderer(WeightedCacheEntry.field_x, 0, 0, 0, 0, 16777215, -1, 3, 0, WeightedCacheEntry.field_x.field_z, -1, 2147483647, true);
           this.field_L = new RichTextWidget(var7, var4);
           this.field_L.field_q = "";
-          this.field_L.setHotspotTooltip(0, 0, fm.field_c);
-          this.field_L.setHotspotTooltip(1, 0, fm.field_c);
+          this.field_L.setHotspotTooltip(0, 0, ChatPanelSetup.field_c);
+          this.field_L.setHotspotTooltip(1, 0, ChatPanelSetup.field_c);
           this.field_L.field_v = (WidgetEventListener) (this);
           this.field_L.width = -40 + this.width;
           this.field_L.setTextBounds(26, var3, (byte) 119, -40 + this.width);

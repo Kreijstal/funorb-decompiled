@@ -22,7 +22,7 @@ final class LobbyAndRasterUtilities {
         }
     }
 
-    final static boolean c(int param0) {
+    final static boolean isAccountTextValidationPending(int param0) {
         if (param0 != 132199140) {
           return true;
         }
@@ -52,16 +52,16 @@ final class LobbyAndRasterUtilities {
         }
     }
 
-    final static uh findLobbyGameById(int param0, int param1) {
+    final static LobbyRoom findLobbyGameById(int param0, int param1) {
         if (param0 == 0) {
-          return null != LobbyConnectionState.field_b ? (uh) (LobbyConnectionState.field_b.get(param0 + 3661, (long)param1)) : null;
+          return null != LobbyConnectionState.field_b ? (LobbyRoom) (LobbyConnectionState.field_b.get(param0 + 3661, (long)param1)) : null;
         }
         LobbyAndRasterUtilities.restoreRasterState(29);
-        return null != LobbyConnectionState.field_b ? (uh) (LobbyConnectionState.field_b.get(param0 + 3661, (long)param1)) : null;
+        return null != LobbyConnectionState.field_b ? (LobbyRoom) (LobbyConnectionState.field_b.get(param0 + 3661, (long)param1)) : null;
     }
 
     final static void restoreRasterState(int param0) {
-        nn var1 = (nn) (gi.field_v.removeFirst((byte) 92));
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (gi.field_v.removeFirst((byte) 92));
         if (param0 != -28558) {
           LobbyAndRasterUtilities.findLobbyGameById(101, 106);
           if (var1 == null) {

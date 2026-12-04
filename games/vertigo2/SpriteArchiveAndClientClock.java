@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gk {
+final class SpriteArchiveAndClientClock {
     static String field_b;
     static int[] field_a;
     static UiPanel field_c;
 
-    final static Sprite[] a(Archive param0, String param1, String param2, boolean param3) {
+    final static Sprite[] loadRgbSpriteFramesByName(Archive param0, String param1, String param2, boolean param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;

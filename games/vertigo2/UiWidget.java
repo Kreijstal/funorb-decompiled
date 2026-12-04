@@ -348,7 +348,7 @@ class UiWidget extends IntrusiveNode {
         }
         var6 = ti.a((byte) -52);
         if (var6 != null) {
-          eb.field_c.a(var6, -48, hn.field_n, ContentTransitionDialog.field_db);
+          eb.field_c.drawTooltip(var6, -48, hn.field_n, ContentTransitionDialog.field_db);
         }
     }
 
@@ -523,7 +523,7 @@ class UiWidget extends IntrusiveNode {
         field_z = null;
     }
 
-    final static boolean b(String param0, int param1) {
+    final static boolean hasIgnoredPlayerWithName(String param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;

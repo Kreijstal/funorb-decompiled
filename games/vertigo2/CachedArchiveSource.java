@@ -237,7 +237,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           this.prefetchAllGroups((byte) 81);
         }
         if (this.field_f &&
-          gk.correctedCurrentTimeMillis(85) >= this.field_o) {
+          SpriteArchiveAndClientClock.correctedCurrentTimeMillis(85) >= this.field_o) {
           var2 = (ArchiveRequest) (this.field_q.first(0));
           while (var2 != null) {
             if (!var2.field_z) {
@@ -252,7 +252,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
             var2 = (ArchiveRequest) (this.field_q.next(-86));
           }
-          this.field_o = 1000L + gk.correctedCurrentTimeMillis(127);
+          this.field_o = 1000L + SpriteArchiveAndClientClock.correctedCurrentTimeMillis(127);
         }
     }
 

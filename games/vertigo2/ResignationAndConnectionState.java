@@ -23,7 +23,7 @@ final class ResignationAndConnectionState {
         if (null == WeightedObjectCache.field_k) {
           return false;
         }
-        if (!ProxyAuthenticationRequiredException.field_d.a((byte) 125)) {
+        if (!ProxyAuthenticationRequiredException.field_d.isLoginOrSessionPhase((byte) 125)) {
           return false;
         }
         return true;

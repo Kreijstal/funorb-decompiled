@@ -197,10 +197,10 @@ final class dm extends UiPanel {
           if (var2 == 1) {
             var3Lifetime1 = var27.readUnsignedShort((byte) -11);
             var4_long = var27.readLong(-31016);
-            var6_ref_vi = (CampaignScoreSubmission) (mc.field_i.beginBackward((byte) 100));
+            var6_ref_vi = (CampaignScoreSubmission) (ClientWidgetTheme.field_i.beginBackward((byte) 100));
             while (var6_ref_vi != null) {
               if (var3Lifetime1 != var6_ref_vi.field_u) {
-                var6_ref_vi = (CampaignScoreSubmission) (mc.field_i.nextBackward(param0 + 62));
+                var6_ref_vi = (CampaignScoreSubmission) (ClientWidgetTheme.field_i.nextBackward(param0 + 62));
                 continue;
               }
               break;

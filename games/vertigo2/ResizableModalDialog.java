@@ -65,7 +65,7 @@ abstract class ResizableModalDialog extends ModalDialog {
             return stackIn_2_0;
           }
           var2 = new SamplePlaybackEntry(param0, param0);
-          fm.field_b.addFirst(var2, false);
+          ChatPanelSetup.field_b.addFirst(var2, false);
           MouseWheelInput.field_g.addChildStream(param0);
           stackIn_4_0 = var2;
           return stackIn_4_0;
@@ -195,8 +195,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           var8Lifetime1++;
         }
         ShapeDrawingTextureFilter.field_y.draw(-90 + (param1 + this.width), 10 + param2);
-        FlipTextureFilter.a(1, this.width - 10, param1 + 5, LevelSimulation.field_a, param2 + 35);
-        FlipTextureFilter.a(1, this.width, param1, RasterSpanAndClientResources.field_b, -22 + (this.height + param2));
+        FlipTextureFilter.drawHorizontalThreeSlice(1, this.width - 10, param1 + 5, LevelSimulation.field_a, param2 + 35);
+        FlipTextureFilter.drawHorizontalThreeSlice(1, this.width, param1, RasterSpanAndClientResources.field_b, -22 + (this.height + param2));
         var4Lifetime2 = -79 + this.height;
         var5Lifetime2 = 169;
         var6Lifetime2 = 127;

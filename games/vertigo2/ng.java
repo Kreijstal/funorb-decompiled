@@ -10,7 +10,7 @@ final class ng {
         field_b = null;
         if (param0 != 16952) {
           BitPacketBuffer var2 = (BitPacketBuffer) null;
-          ng.a((byte) 5, (BitPacketBuffer) null);
+          ng.decodePackedMeshMaterials((byte) 5, (BitPacketBuffer) null);
         }
     }
 
@@ -21,7 +21,7 @@ final class ng {
         }
     }
 
-    final static uq[] a(byte param0, BitPacketBuffer param1) {
+    final static uq[] decodePackedMeshMaterials(byte param0, BitPacketBuffer param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

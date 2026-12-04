@@ -39,7 +39,7 @@ final class RasterTextOverlay {
         if (param0 != -2618) {
           field_i = (String) null;
         }
-        ha.a((byte) 112);
+        LoadingProgressBar.a((byte) 112);
     }
 
     final void renderTextToOverlay(int param0, byte param1, int param2, int param3, String param4, int param5) {
@@ -433,13 +433,13 @@ final class RasterTextOverlay {
             stackIn_5_0 = -1;
             return stackIn_5_0;
           }
-          if (nn.field_w == ProxyAuthenticationRequiredException.field_d) {
+          if (RasterStateSnapshot.field_w == ProxyAuthenticationRequiredException.field_d) {
             mr.field_a = null;
-            uh.field_Wb.position = 0;
+            LobbyRoom.field_Wb.position = 0;
             if (param4 == null) {
               UiWidget.field_x.position = 0;
-              UiWidget.field_x.writeInt(j.field_r.nextInt(), 0);
-              UiWidget.field_x.writeInt(j.field_r.nextInt(), 0);
+              UiWidget.field_x.writeInt(IncomingGamePacketReader.field_r.nextInt(), 0);
+              UiWidget.field_x.writeInt(IncomingGamePacketReader.field_r.nextInt(), 0);
               stackIn_16_0 = UiWidget.field_x;
               stackIn_16_1 = 684868900;
               if (!param2.shouldSubmitText(113)) {
@@ -456,36 +456,36 @@ final class RasterTextOverlay {
                 stackIn_20_2 = "";
               }
               ((PacketBuffer) (Object) stackIn_19_0).writeCircumfixedString(stackIn_19_1, stackIn_20_2);
-              uh.field_Wb.writeByte(16, -53);
-              uh.field_Wb.position = uh.field_Wb.position + 1;
-              var9 = uh.field_Wb.position;
-              StatefulWidgetRenderer.a(ColorGradientTextureFilter.field_H, uh.field_Wb, ConstantMonochromeTextureFilter.field_E, 12, UiWidget.field_x);
-              uh.field_Wb.patchByteLength((byte) -97, uh.field_Wb.position - var9);
+              LobbyRoom.field_Wb.writeByte(16, -53);
+              LobbyRoom.field_Wb.position = LobbyRoom.field_Wb.position + 1;
+              var9 = LobbyRoom.field_Wb.position;
+              StatefulWidgetRenderer.a(ColorGradientTextureFilter.field_H, LobbyRoom.field_Wb, ConstantMonochromeTextureFilter.field_E, 12, UiWidget.field_x);
+              LobbyRoom.field_Wb.patchByteLength((byte) -97, LobbyRoom.field_Wb.position - var9);
             } else {
               var9 = 0;
               if (param5) {
                 var9 = var9 | 1;
               }
               UiWidget.field_x.position = 0;
-              UiWidget.field_x.writeInt(j.field_r.nextInt(), 0);
-              UiWidget.field_x.writeInt(j.field_r.nextInt(), 0);
+              UiWidget.field_x.writeInt(IncomingGamePacketReader.field_r.nextInt(), 0);
+              UiWidget.field_x.writeInt(IncomingGamePacketReader.field_r.nextInt(), 0);
               UiWidget.field_x.writeCircumfixedString(684868900, var14);
               UiWidget.field_x.writeCircumfixedString(684868900, var8);
               var15 = (CharSequence) ((Object) param4);
-              UiWidget.field_x.writeCircumfixedString(684868900, KaleidoscopeTextureFilter.a(-99, var15));
+              UiWidget.field_x.writeCircumfixedString(684868900, KaleidoscopeTextureFilter.normalizeAsciiAccountName(-99, var15));
               UiWidget.field_x.writeShort(param1, -1783);
               UiWidget.field_x.writeByte(param3, 80);
               UiWidget.field_x.writeByte(var9, 100);
-              uh.field_Wb.writeByte(18, -93);
-              uh.field_Wb.position = uh.field_Wb.position + 2;
-              var10 = uh.field_Wb.position;
+              LobbyRoom.field_Wb.writeByte(18, -93);
+              LobbyRoom.field_Wb.position = LobbyRoom.field_Wb.position + 2;
+              var10 = LobbyRoom.field_Wb.position;
               var11_ref_String = Bzip2State.readSavedAppletSettings(LoginPanel.getActiveApplet((byte) 74), (byte) 114);
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
-              uh.field_Wb.writeString((byte) 0, var11_ref_String);
-              StatefulWidgetRenderer.a(ColorGradientTextureFilter.field_H, uh.field_Wb, ConstantMonochromeTextureFilter.field_E, 12, UiWidget.field_x);
-              uh.field_Wb.patchShortLength((byte) -120, -var10 + uh.field_Wb.position);
+              LobbyRoom.field_Wb.writeString((byte) 0, var11_ref_String);
+              StatefulWidgetRenderer.a(ColorGradientTextureFilter.field_H, LobbyRoom.field_Wb, ConstantMonochromeTextureFilter.field_E, 12, UiWidget.field_x);
+              LobbyRoom.field_Wb.patchShortLength((byte) -120, -var10 + LobbyRoom.field_Wb.position);
             }
             HorizontalGradientTextureFilter.d(106, -1);
             ProxyAuthenticationRequiredException.field_d = SecondaryNodeHashTable.field_b;
@@ -508,7 +508,7 @@ final class RasterTextOverlay {
                 return stackIn_30_0;
               }
               if (99 != var9Lifetime1) {
-                lc.field_f = var9Lifetime1;
+                SpriteSheetDecoder.field_f = var9Lifetime1;
                 ProxyAuthenticationRequiredException.field_d = NumericDateInputWidget.field_O;
                 ca.field_b = -1;
               } else {
@@ -537,7 +537,7 @@ final class RasterTextOverlay {
           }
           if (ProxyAuthenticationRequiredException.field_d == NumericDateInputWidget.field_O &&
             dl.b((byte) -72)) {
-            if (255 != lc.field_f) {
+            if (255 != SpriteSheetDecoder.field_f) {
               nk.field_Kb = SoundCache.field_f.readString(128);
             } else {
               var9_ref_String = SoundCache.field_f.readNullableString(-116);
@@ -547,7 +547,7 @@ final class RasterTextOverlay {
             }
             TileTextureFilter.b((byte) 95);
             LobbyAndLoginResources.field_d = false;
-            stackIn_55_0 = lc.field_f;
+            stackIn_55_0 = SpriteSheetDecoder.field_f;
             return stackIn_55_0;
           }
           if (null == WeightedObjectCache.field_k) {

@@ -57,7 +57,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             return stackIn_3_0;
           }
           AccountServiceResult.field_e.advanceDialogs(0);
-          while (NodeHashTableIterator.a(false)) {
+          while (NodeHashTableIterator.pollKeyEvent(false)) {
             AccountServiceResult.field_e.processKeyInput(param0 - 93, DebouncedFieldValidator.field_f, TextureOperator.field_r);
           }
           if (ModalDialog.field_F != -1) {
@@ -103,14 +103,14 @@ final class TextHotspotBounds extends IntrusiveNode {
         try {
           var2_int = -36 % ((-24 - param0) / 47);
           DelegatingCanvas.field_e = param1;
-          var3 = (SamplePlaybackEntry) (fm.field_b.beginBackward((byte) 100));
+          var3 = (SamplePlaybackEntry) (ChatPanelSetup.field_b.beginBackward((byte) 100));
           while (var3 != null) {
             if (!var3.field_q.isLinked(99)) {
               var3.unlink(2);
             } else {
               var3.field_r.setVolume(128 + var3.field_p * DelegatingCanvas.field_e >> 8);
             }
-            var3 = (SamplePlaybackEntry) (fm.field_b.nextBackward(117));
+            var3 = (SamplePlaybackEntry) (ChatPanelSetup.field_b.nextBackward(117));
           }
           if (TextLayout.field_b != null) {
             var3Lifetime1 = (SamplePlaybackEntry) (TextLayout.field_b.beginBackward((byte) 100));

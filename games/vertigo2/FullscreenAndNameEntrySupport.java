@@ -11,7 +11,7 @@ final class FullscreenAndNameEntrySupport {
         if (WeightedCacheEntry.field_A < 20) {
           return true;
         }
-        if (!ArchiveNetworkClient.c((byte) -38)) {
+        if (!ArchiveNetworkClient.isClientStartupReady((byte) -38)) {
           return true;
         }
         if (0 >= rc.field_b) {

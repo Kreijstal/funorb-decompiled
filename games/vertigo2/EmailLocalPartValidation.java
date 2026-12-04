@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qn extends IntrusiveNode {
+final class EmailLocalPartValidation extends IntrusiveNode {
     int field_n;
     static Model field_p;
     static String field_z;
@@ -123,7 +123,7 @@ final class qn extends IntrusiveNode {
         }
     }
 
-    private qn() throws Throwable {
+    private EmailLocalPartValidation() throws Throwable {
         throw new Error();
     }
 

@@ -57,13 +57,13 @@ final class RadialSelectorWidget extends InteractiveWidget {
           var3 = var2.field_y;
           var4 = var2.field_t;
           DelegatingCanvas.a((byte) -31);
-          qn.field_r = new Sprite(var3, param0 * var4 / 4);
-          qn.field_r.bindAsRenderTarget();
+          EmailLocalPartValidation.field_r = new Sprite(var3, param0 * var4 / 4);
+          EmailLocalPartValidation.field_r.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          ValidationStatusIcon.field_O = new Sprite(var3, -qn.field_r.field_t + var4);
+          ValidationStatusIcon.field_O = new Sprite(var3, -EmailLocalPartValidation.field_r.field_t + var4);
           ValidationStatusIcon.field_O.bindAsRenderTarget();
-          var2.drawOpaque(0, -qn.field_r.field_t);
-          ValidationStatusIcon.field_O.field_z = qn.field_r.field_t;
+          var2.drawOpaque(0, -EmailLocalPartValidation.field_r.field_t);
+          ValidationStatusIcon.field_O.field_z = EmailLocalPartValidation.field_r.field_t;
           LobbyAndRasterUtilities.restoreRasterState(-28558);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ao.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

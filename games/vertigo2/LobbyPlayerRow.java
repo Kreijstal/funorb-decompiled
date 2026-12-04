@@ -187,7 +187,7 @@ final class LobbyPlayerRow extends UiPanel {
         UiPanel var3 = null;
         UiPanel var4 = null;
         try {
-          RectangleTexturePrimitive.field_q = tn.a("display_name_changed", param0, -99, "basic");
+          RectangleTexturePrimitive.field_q = ChatMessage.loadFirstRgbSpriteByName("display_name_changed", param0, -99, "basic");
           ExternalTextureFilter.field_D = new dm(0L, pb.field_b, StripedProgressWidget.field_J, nf.field_o);
           RadialSelectorWidget.field_O = new dm(0L, pb.field_b, RichTextLayout.field_s, ClampTextureFilter.field_B);
           EmailAndPasswordLoginRequest.field_g = new UiPanel(0L, (UiPanel) null);
@@ -231,7 +231,7 @@ final class LobbyPlayerRow extends UiPanel {
     }
 
     final static void a(int param0, byte param1, int param2) {
-        BitPacketBuffer var3 = uh.field_Wb;
+        BitPacketBuffer var3 = LobbyRoom.field_Wb;
         var3.writeCipheredByte(param0, param1 ^ -89);
         if (param1 != -47) {
           return;

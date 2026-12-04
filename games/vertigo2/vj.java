@@ -69,12 +69,12 @@ final class vj {
         field_e = null;
         if (param0 != -11590) {
           CharSequence var2 = (CharSequence) null;
-          vj.a((CharSequence) null, (byte) 1);
+          vj.canonicalizeDisplayName((CharSequence) null, (byte) 1);
           return;
         }
     }
 
-    final static String a(CharSequence param0, byte param1) {
+    final static String canonicalizeDisplayName(CharSequence param0, byte param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         CharSequence var3 = null;
@@ -86,7 +86,7 @@ final class vj {
         try {
           if (param1 != 8) {
             var3 = (CharSequence) null;
-            vj.a((CharSequence) null, (byte) -56);
+            vj.canonicalizeDisplayName((CharSequence) null, (byte) -56);
           }
           var2 = ClampTextureFilter.decodeBase37DisplayName(0, ContextMenuWidget.encodeBase37AccountName((byte) 85, param0));
           if (var2 == null) {

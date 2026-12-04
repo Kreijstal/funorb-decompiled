@@ -7,9 +7,9 @@ final class BoxBlurTextureFilter extends TextureOperator {
     static String field_y;
     private int field_z;
 
-    final static jp a(BitPacketBuffer param0, boolean param1) {
+    final static SoftwareMesh a(BitPacketBuffer param0, boolean param1) {
         int var7 = 0;
-        jp stackIn_25_0 = null;
+        SoftwareMesh stackIn_25_0 = null;
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
         String stackIn_29_2 = null;
@@ -18,7 +18,7 @@ final class BoxBlurTextureFilter extends TextureOperator {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        jp var5 = null;
+        SoftwareMesh var5 = null;
         int var6 = 0;
         int var8 = 0;
         var8 = Vertigo2.field_L ? 1 : 0;
@@ -32,7 +32,7 @@ final class BoxBlurTextureFilter extends TextureOperator {
           }
           var3 = SoundCache.readBitFlag(param0, -31980) ? 1 : 0;
           var4 = SoundCache.readBitFlag(param0, -31980) ? 1 : 0;
-          var5 = new jp();
+          var5 = new SoftwareMesh();
           var5.field_F = (short)param0.readBits((byte) -96, 16);
           var5.field_I = AccountRequestState.a(param0, -126, 16, var5.field_I);
           var5.field_r = AccountRequestState.a(param0, -92, 16, var5.field_r);

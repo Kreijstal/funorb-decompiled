@@ -33,7 +33,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
         RuntimeException decompiledCaughtException = null;
         var4 = Vertigo2.field_L ? 1 : 0;
         try {
-          if (!ColorGradientTextureFilter.a(param1, param2 ^ -99, param0)) {
+          if (!ColorGradientTextureFilter.isValidAccountName(param1, param2 ^ -99, param0)) {
             return false;
           }
           if (param2 != -99) {

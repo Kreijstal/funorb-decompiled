@@ -27,7 +27,7 @@ final class pb {
         SecondaryNodeDeque.field_a = param1;
     }
 
-    final static void a(int param0, int param1, int param2, jp param3, int param4, int param5, int param6, int param7) {
+    final static void a(int param0, int param1, int param2, SoftwareMesh param3, int param4, int param5, int param6, int param7) {
         int stackIn_17_0 = 0;
         int[] stackIn_19_0 = null;
         int stackIn_20_1 = 0;
@@ -72,7 +72,7 @@ final class pb {
         int var39 = 0;
         int var40 = 0;
         int[] var41 = null;
-        jp var44 = null;
+        SoftwareMesh var44 = null;
         int[] var49 = null;
         int[] var54 = null;
         byte[] var60 = null;
@@ -167,11 +167,11 @@ final class pb {
             }
             var21 = stackIn_40_0;
             var22 = IntrusiveDeque.field_a[var15Lifetime1];
-            var23 = ml.field_t[var15Lifetime1];
+            var23 = TextFieldStyle.field_t[var15Lifetime1];
             var24 = IntrusiveDeque.field_a[var16];
-            var25 = ml.field_t[var16];
+            var25 = TextFieldStyle.field_t[var16];
             var26 = IntrusiveDeque.field_a[var17];
-            var27 = ml.field_t[var17];
+            var27 = TextFieldStyle.field_t[var17];
             if (var18 == var19 &&
               var20 == var19) {
               var28 = var54[var18];

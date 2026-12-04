@@ -6,7 +6,7 @@ final class gm {
     static String[] field_c;
     static String field_a;
 
-    final static String a(byte param0, CharSequence param1) {
+    final static String getAccountNameValidationError(byte param0, CharSequence param1) {
         RuntimeException var2 = null;
         String var3 = null;
         String stackIn_3_0 = null;
@@ -19,7 +19,7 @@ final class gm {
             var3 = (String) null;
             gm.containsNameOrReverseIgnoringUnderscores(112, (String) null, (String) null);
           }
-          stackIn_3_0 = ce.a((byte) -119, false, param1);
+          stackIn_3_0 = ce.getDisplayNameCharacterError((byte) -119, false, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -99,10 +99,10 @@ final class gm {
 
     final static SavedLoginMethod[] a(int param0) {
         if (param0 == 7554) {
-          return new SavedLoginMethod[]{IntrusiveNode.field_j, la.field_i, DisplayNameSelectionPanel.field_N};
+          return new SavedLoginMethod[]{IntrusiveNode.field_j, FixedCapacityNodeCache.field_i, DisplayNameSelectionPanel.field_N};
         }
         field_a = (String) null;
-        return new SavedLoginMethod[]{IntrusiveNode.field_j, la.field_i, DisplayNameSelectionPanel.field_N};
+        return new SavedLoginMethod[]{IntrusiveNode.field_j, FixedCapacityNodeCache.field_i, DisplayNameSelectionPanel.field_N};
     }
 
     final static void openSupportPage(java.applet.Applet param0, byte param1) {

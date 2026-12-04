@@ -351,12 +351,12 @@ final class VerticalScrollbar extends UiPanel {
         var19Lifetime3.field_wb = 0;
     }
 
-    final static AccountFormValue q(int param0) {
+    final static AccountFormValue createCurrentLoginIdentifier(int param0) {
         if (param0 == 20) {
-          return new AccountFormValue(eb.a(-1), LobbyAndRasterUtilities.c(132199140));
+          return new AccountFormValue(eb.a(-1), LobbyAndRasterUtilities.isAccountTextValidationPending(132199140));
         }
         VerticalScrollbar.clearStaticReferences(-87);
-        return new AccountFormValue(eb.a(-1), LobbyAndRasterUtilities.c(132199140));
+        return new AccountFormValue(eb.a(-1), LobbyAndRasterUtilities.isAccountTextValidationPending(132199140));
     }
 
     final static void b(int param0, boolean param1) {
@@ -472,7 +472,7 @@ final class VerticalScrollbar extends UiPanel {
 
     final boolean pollPageDown(int param0) {
         if (param0 != -22155) {
-          VerticalScrollbar.q(-71);
+          VerticalScrollbar.createCurrentLoginIdentifier(-71);
         }
         if (this.field_Ob.field_tb != 0) {
           this.field_Jb = 20;

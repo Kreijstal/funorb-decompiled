@@ -3,7 +3,7 @@
  */
 final class ir {
     static BirthDateValidationStatus field_a;
-    static tj field_c;
+    static ConnectionPhase field_c;
     static int field_d;
     static int[] field_e;
     static String field_b;
@@ -83,20 +83,20 @@ final class ir {
         if (!(TileTextureFilter.field_B <= 2)) {
           TileTextureFilter.field_B = 2;
         }
-        mf.field_b = param0 & 3;
+        SpriteLookupAndChatRateLimit.field_b = param0 & 3;
         if (2 < ConfirmedEmailAvailabilityValidator.field_p) {
           ConfirmedEmailAvailabilityValidator.field_p = 2;
           if (param1 == -65) {
-            if (mf.field_b <= 2) {
+            if (SpriteLookupAndChatRateLimit.field_b <= 2) {
               return;
             }
-            mf.field_b = 2;
+            SpriteLookupAndChatRateLimit.field_b = 2;
             return;
           }
           var3 = (Archive) null;
           ir.areStartupUiAssetsReady(50, (Archive) null, (Archive) null, (Archive) null);
-          if (mf.field_b > 2) {
-            mf.field_b = 2;
+          if (SpriteLookupAndChatRateLimit.field_b > 2) {
+            SpriteLookupAndChatRateLimit.field_b = 2;
             return;
           }
           return;
@@ -104,25 +104,25 @@ final class ir {
         if (param1 != -65) {
           var3Lifetime1 = (Archive) null;
           ir.areStartupUiAssetsReady(50, (Archive) null, (Archive) null, (Archive) null);
-          if (mf.field_b <= 2) {
+          if (SpriteLookupAndChatRateLimit.field_b <= 2) {
             return;
           }
-          mf.field_b = 2;
+          SpriteLookupAndChatRateLimit.field_b = 2;
           return;
         }
-        if (mf.field_b <= 2) {
+        if (SpriteLookupAndChatRateLimit.field_b <= 2) {
           return;
         }
-        mf.field_b = 2;
+        SpriteLookupAndChatRateLimit.field_b = 2;
     }
 
     final static void a(int param0, String param1) {
         if (param0 == -8957) {
-          System.out.println("Error: " + mr.a("%0a", (byte) -48, "\n", param1));
+          System.out.println("Error: " + mr.replaceAllOccurrences("%0a", (byte) -48, "\n", param1));
           return;
         }
-        field_c = (tj) null;
-        System.out.println("Error: " + mr.a("%0a", (byte) -48, "\n", param1));
+        field_c = (ConnectionPhase) null;
+        System.out.println("Error: " + mr.replaceAllOccurrences("%0a", (byte) -48, "\n", param1));
     }
 
     final static void setChatHeaderText(String param0, int param1, String param2, int param3, int param4) {
@@ -145,7 +145,7 @@ final class ir {
 
     static {
         field_a = new BirthDateValidationStatus();
-        field_c = new tj();
+        field_c = new ConnectionPhase();
         field_e = new int[]{7};
         field_f = 16777215;
         field_d = 0;

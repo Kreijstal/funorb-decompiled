@@ -108,7 +108,7 @@ final class AccountServiceResult {
           }
         }
         if (DebouncedFieldValidator.field_f == 13) {
-          SpriteState.h(0);
+          SpriteState.resetChatTextInput(0);
           var4 = 1;
           MouseWheelInput.field_a = false;
         }

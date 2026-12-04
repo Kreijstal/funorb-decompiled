@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cb extends UiPanel {
+final class AbuseReportDialog extends UiPanel {
     private UiPanel field_Lb;
     private UiPanel field_Jb;
     private UiPanel field_Sb;
@@ -16,7 +16,7 @@ final class cb extends UiPanel {
     private StringBuilder field_Mb;
     long field_Kb;
 
-    private final int a(int param0, UiPanel param1, String param2, int param3, int param4, UiPanel param5) {
+    private final int appendReportTextRow(int param0, UiPanel param1, String param2, int param3, int param4, UiPanel param5) {
         UiPanel var7 = null;
         RuntimeException var7_ref = null;
         int stackIn_1_0 = 0;
@@ -178,7 +178,7 @@ final class cb extends UiPanel {
         return true;
     }
 
-    cb(int param0, int param1, int param2, int param3, int param4, UiPanel param5, UiPanel param6, UiPanel param7, UiPanel param8, sm param9, UiPanel param10, String param11, long param12) {
+    AbuseReportDialog(int param0, int param1, int param2, int param3, int param4, UiPanel param5, UiPanel param6, UiPanel param7, UiPanel param8, sm param9, UiPanel param10, String param11, long param12) {
         super(0L, param5);
         StringBuilder discarded$0 = null;
         Object stackIn_6_0;
@@ -268,7 +268,7 @@ final class cb extends UiPanel {
             this.field_Sb.field_A = 16764006;
             this.field_Nb.addChildWidget(this.field_Sb, 126);
             this.field_Sb.field_J = "|";
-            if (!(uh.field_oc < 5) ||
+            if (!(LobbyRoom.field_oc < 5) ||
               !(HashNoiseTextureFilter.field_z < 2)) {
               regionExit1: {
                 stackIn_6_0 = this;
@@ -276,7 +276,7 @@ final class cb extends UiPanel {
                 stackIn_6_2 = null;
                 stackIn_6_3 = 0L;
                 stackIn_6_4 = (sm) (param9);
-                if (uh.field_oc < 7) {
+                if (LobbyRoom.field_oc < 7) {
                   stackIn_7_0 = this;
                   stackIn_6_0Lifetime1 = stackIn_7_0;
                   if (HashNoiseTextureFilter.field_z < 2) {
@@ -319,7 +319,7 @@ final class cb extends UiPanel {
               discarded$0 = this.field_Mb.append(param11);
             }
             var16Lifetime2 = 0;
-            var17 = param6.field_z.stringWidth(sk.field_c);
+            var17 = param6.field_z.stringWidth(AccountCreationSupport.field_c);
             if (var17 > var16Lifetime2) {
               var16Lifetime2 = var17;
             }
@@ -345,7 +345,7 @@ final class cb extends UiPanel {
             var17Lifetime5 = 0;
             var18Lifetime2 = 0;
             var18Lifetime3 = 0;
-            var18Lifetime3 = this.a(var18Lifetime3, var28[0], sk.field_c, var16Lifetime2, 0, param6);
+            var18Lifetime3 = this.appendReportTextRow(var18Lifetime3, var28[0], AccountCreationSupport.field_c, var16Lifetime2, 0, param6);
             var18Lifetime3 = this.a(var16Lifetime2, 116, this.field_Qb[6], var18Lifetime3, var28[0]);
             var18Lifetime3 = this.a(var16Lifetime2, 117, this.field_Qb[9], var18Lifetime3, var28[0]);
             var18Lifetime3 = this.a(var16Lifetime2, 119, this.field_Qb[5], var18Lifetime3, var28[0]);
@@ -356,7 +356,7 @@ final class cb extends UiPanel {
               var17Lifetime5 = var18Lifetime3;
             }
             var18Lifetime4 = 0;
-            var18Lifetime4 = this.a(var18Lifetime4, var28[1], LobbyConnectionState.field_e, var16Lifetime2, 0, param6);
+            var18Lifetime4 = this.appendReportTextRow(var18Lifetime4, var28[1], LobbyConnectionState.field_e, var16Lifetime2, 0, param6);
             var18Lifetime4 = this.a(var16Lifetime2, 107, this.field_Qb[16], var18Lifetime4, var28[1]);
             var18Lifetime4 = this.a(var16Lifetime2, 122, this.field_Qb[17], var18Lifetime4, var28[1]);
             var18Lifetime4 = this.a(var16Lifetime2, 110, this.field_Qb[18], var18Lifetime4, var28[1]);
@@ -366,7 +366,7 @@ final class cb extends UiPanel {
               var17Lifetime5 = var18Lifetime4;
             }
             var18Lifetime5 = 0;
-            var18Lifetime5 = this.a(var18Lifetime5, var28[2], DelayedIncomingPacket.field_o, var16Lifetime2, 0, param6);
+            var18Lifetime5 = this.appendReportTextRow(var18Lifetime5, var28[2], DelayedIncomingPacket.field_o, var16Lifetime2, 0, param6);
             var18Lifetime5 = this.a(var16Lifetime2, 114, this.field_Qb[13], var18Lifetime5, var28[2]);
             var18Lifetime5 = this.a(var16Lifetime2, 112, this.field_Qb[21], var18Lifetime5, var28[2]);
             var18Lifetime5 = this.a(var16Lifetime2, 107, this.field_Qb[11], var18Lifetime5, var28[2]);
@@ -403,7 +403,7 @@ final class cb extends UiPanel {
             var28[2].setBoundsAndResetScroll(94, var16Lifetime2, var17Lifetime5, var21, 39 + 2 * var16Lifetime2);
             var22 = var21;
             this.field_Nb.setBoundsAndResetScroll(87, 13 - (-var19 - 13), 10 + var22 + var17Lifetime5, 24, 0);
-            this.field_Nb.field_Bb = vl.a(this.field_Nb.field_db, 3, 0, 2105376, 11579568, 8421504);
+            this.field_Nb.field_Bb = vl.createGradientNineSliceFrame(this.field_Nb.field_db, 3, 0, 2105376, 11579568, 8421504);
             var23 = 13 + var19 + 13;
             var24 = var17Lifetime5 + (24 + var22) + 10;
             var25 = jf.a(var23, param2, param0, 1);
@@ -421,7 +421,7 @@ final class cb extends UiPanel {
           this.field_Lb.setBoundsAndResetScroll(115, var15_int, var17Lifetime1 * Archive.field_f, var16Lifetime1, 13);
           var16Lifetime1 = var16Lifetime1 + Archive.field_f * var17Lifetime1;
           this.field_Nb.setBoundsAndResetScroll(109, 13 + (var15_int + 13), var16Lifetime1 + 10, 24, 0);
-          this.field_Nb.field_Bb = vl.a(this.field_Nb.field_db, 3, 0, 2105376, 11579568, 8421504);
+          this.field_Nb.field_Bb = vl.createGradientNineSliceFrame(this.field_Nb.field_db, 3, 0, 2105376, 11579568, 8421504);
           var18Lifetime1 = 13 + (var15_int + 13);
           var19Lifetime1 = var16Lifetime1 + 34;
           var20Lifetime1 = jf.a(var18Lifetime1, param2, param0, 1);
@@ -481,7 +481,7 @@ final class cb extends UiPanel {
     public static void clearDeclaredStaticReferences(boolean param0) {
         field_Pb = null;
         if (param0) {
-          cb.clearDeclaredStaticReferences(false);
+          AbuseReportDialog.clearDeclaredStaticReferences(false);
         }
     }
 

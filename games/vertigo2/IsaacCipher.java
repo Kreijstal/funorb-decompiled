@@ -66,7 +66,7 @@ final class IsaacCipher {
           }
           var2++;
         }
-        la.a((byte) 50);
+        FixedCapacityNodeCache.clearDecodedSpriteScratch((byte) 50);
         return var1;
     }
 

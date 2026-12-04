@@ -130,14 +130,14 @@ final class en {
           }
           var8 = RotationQuaternion.findIgnoredPlayerByName(90, param2);
           if (var8 == null) {
-            stackIn_11_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, jp.field_R, -114);
+            stackIn_11_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, SoftwareMesh.field_R, -114);
             return stackIn_11_0;
           }
           var8.unlink(2);
           var8.unlinkSecondary(-124);
           vd.field_a = vd.field_a - 1;
           var6 = 97 % ((param1 + 39) / 55);
-          var5 = uh.field_Wb;
+          var5 = LobbyRoom.field_Wb;
           var5.writeCipheredByte(param3, 120);
           var5.position = var5.position + 1;
           var7 = var5.position;

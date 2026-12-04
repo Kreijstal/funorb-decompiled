@@ -476,11 +476,11 @@ final class MidiPcmStream extends PcmStream {
         if (!HuffmanCodec.field_b.tryLoadGroupByName("commonui", 0)) {
           return GameOptionsAndLoadingMessages.field_b + " - " + HuffmanCodec.field_b.getGroupLoadPercentByName("commonui", 0) + "%";
         }
-        if (!la.field_e.ensureIndexLoaded(0)) {
+        if (!FixedCapacityNodeCache.field_e.ensureIndexLoaded(0)) {
           return ByteArrayPoolSupport.field_a;
         }
-        if (!la.field_e.tryLoadGroupByName("commonui", param0 - 2)) {
-          return vd.field_c + " - " + la.field_e.getGroupLoadPercentByName("commonui", 0) + "%";
+        if (!FixedCapacityNodeCache.field_e.tryLoadGroupByName("commonui", param0 - 2)) {
+          return vd.field_c + " - " + FixedCapacityNodeCache.field_e.getGroupLoadPercentByName("commonui", 0) + "%";
         }
         if (!kb.field_b.ensureIndexLoaded(0)) {
           return vj.field_a;

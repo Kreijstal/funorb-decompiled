@@ -239,7 +239,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         this.field_L.field_F = false;
         this.field_L.listener = (WidgetListener) ((Object) new vo());
         this.field_M.listener = (WidgetListener) ((Object) new jc());
-        this.field_H.listener = (WidgetListener) ((Object) new ml(10000536));
+        this.field_H.listener = (WidgetListener) ((Object) new TextFieldStyle(10000536));
         int var3 = 20;
         int var4 = 4;
         int var5 = 200;

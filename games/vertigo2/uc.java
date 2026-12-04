@@ -38,7 +38,7 @@ final class uc {
             field_a = (UiPanel) null;
           }
           if (!param1) {
-            stackIn_6_0 = mf.field_c.stringWidth(param0);
+            stackIn_6_0 = SpriteLookupAndChatRateLimit.field_c.stringWidth(param0);
             return stackIn_6_0;
           }
           stackIn_4_0 = gb.field_b.stringWidth(param0);
@@ -57,7 +57,7 @@ final class uc {
         }
     }
 
-    final static void a(byte param0) {
+    final static void initializeLogoSpecularLookup(byte param0) {
         int var1_int = 0;
         double var2 = 0.0;
         int var4 = 0;

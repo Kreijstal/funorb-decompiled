@@ -9,7 +9,7 @@ final class SavedLoginMethod {
     static byte[][] field_c;
     static String field_d;
 
-    final static Sprite a(byte param0) {
+    final static Sprite createFirstDecodedRgbSprite(byte param0) {
         int var5_int = 0;
         int var6 = Vertigo2.field_L ? 1 : 0;
         int var1 = 110 / ((param0 - 43) / 32);
@@ -20,7 +20,7 @@ final class SavedLoginMethod {
           var4[var5_int] = ChatHistoryAndClientUi.field_c[PlayerContextMenu.bitwiseAnd(255, (int) var3[var5_int])];
         }
         Sprite var5 = new Sprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[0], pc.field_a[0], mh.field_c[0], CampaignScoreSubmission.field_w[0], var4);
-        la.a((byte) 17);
+        FixedCapacityNodeCache.clearDecodedSpriteScratch((byte) 17);
         return var5;
     }
 

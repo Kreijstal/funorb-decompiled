@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mf {
+final class SpriteLookupAndChatRateLimit {
     static BitmapFont field_c;
     static int field_b;
     static String field_a;
 
     public static void clearFontAndCaption(int param0) {
         if (param0 != 9000) {
-          mf.b(-34);
+          SpriteLookupAndChatRateLimit.tryAcquireChatSendSlot(-34);
           field_a = null;
           field_c = null;
           return;
@@ -17,7 +17,7 @@ final class mf {
         field_c = null;
     }
 
-    final static Sprite a(Archive param0, int param1, byte param2, int param3) {
+    final static Sprite loadFirstRgbOrArgbSpriteById(Archive param0, int param1, byte param2, int param3) {
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
         Sprite stackIn_5_0 = null;
@@ -32,7 +32,7 @@ final class mf {
             return (Sprite) (stackIn_2_0);
           }
           if (param2 <= -72) {
-            stackIn_7_0 = td.a(4205);
+            stackIn_7_0 = td.createFirstDecodedRgbOrArgbSprite(4205);
             return stackIn_7_0;
           }
           stackIn_5_0 = (Sprite) null;
@@ -51,7 +51,7 @@ final class mf {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean tryAcquireChatSendSlot(int param0) {
         long var1;
         long var3;
         int var5;
@@ -61,7 +61,7 @@ final class mf {
         int var5Lifetime1;
         var6 = Vertigo2.field_L ? 1 : 0;
         if (param0 == -6390) {
-          var1 = gk.correctedCurrentTimeMillis(param0 ^ -6287);
+          var1 = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(param0 ^ -6287);
           var3 = -SoundCache.field_a + var1;
           if (var3 > 30000L) {
             IntrusiveDeque.field_d = 0;
@@ -88,7 +88,7 @@ final class mf {
           return true;
         }
         field_b = -111;
-        var1Lifetime1 = gk.correctedCurrentTimeMillis(param0 ^ -6287);
+        var1Lifetime1 = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(param0 ^ -6287);
         var3Lifetime1 = -SoundCache.field_a + var1Lifetime1;
         if (var3Lifetime1 > 30000L) {
           IntrusiveDeque.field_d = 0;

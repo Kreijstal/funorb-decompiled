@@ -11,7 +11,7 @@ class SpriteImageTextureFilter extends TextureOperator {
     int[] field_y;
     int field_z;
 
-    final static IndexedSprite a(Archive param0, int param1, int param2, int param3) {
+    final static IndexedSprite loadFirstIndexedSpriteById(Archive param0, int param1, int param2, int param3) {
         RuntimeException var4 = null;
         Archive var5 = null;
         RuntimeException stackIn_8_0 = null;
@@ -21,10 +21,10 @@ class SpriteImageTextureFilter extends TextureOperator {
         try {
           if (param1 != 4080) {
             var5 = (Archive) null;
-            SpriteImageTextureFilter.a((Archive) null, 40, -33, -13);
+            SpriteImageTextureFilter.loadFirstIndexedSpriteById((Archive) null, 40, -33, -13);
           }
           if (SpriteSheetLoader.decodeSpriteSheetFromArchive(124, param3, param2, param0)) {
-            return mc.a((byte) 9);
+            return ClientWidgetTheme.createFirstDecodedIndexedSprite((byte) 9);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

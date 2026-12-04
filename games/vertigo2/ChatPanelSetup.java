@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fm {
+final class ChatPanelSetup {
     static String field_h;
     static UiPanel field_e;
     static IntrusiveDeque field_b;
@@ -28,7 +28,7 @@ final class fm {
         }
     }
 
-    final static void a(UiPanel param0, UiPanel param1, UiPanel param2, VerticalScrollbar param3, int param4, BitmapFont param5, UiPanel param6, boolean param7, UiPanel param8, UiPanel param9, UiPanel param10, UiPanel param11) {
+    final static void initializeChatWidgets(UiPanel param0, UiPanel param1, UiPanel param2, VerticalScrollbar param3, int param4, BitmapFont param5, UiPanel param6, boolean param7, UiPanel param8, UiPanel param9, UiPanel param10, UiPanel param11) {
         String stackIn_16_0 = null;
         int stackIn_34_0 = 0;
         RuntimeException stackIn_44_0 = null;
@@ -89,7 +89,7 @@ final class fm {
           var14[5] = 7368816;
           var16 = new Sprite[9];
           if (param4 != 12895) {
-            fm.a((UiPanel) null, (UiPanel) null, (UiPanel) null, (VerticalScrollbar) null, -50, (BitmapFont) null, (UiPanel) null, false, (UiPanel) null, (UiPanel) null, (UiPanel) null, (UiPanel) null);
+            ChatPanelSetup.initializeChatWidgets((UiPanel) null, (UiPanel) null, (UiPanel) null, (VerticalScrollbar) null, -50, (BitmapFont) null, (UiPanel) null, false, (UiPanel) null, (UiPanel) null, (UiPanel) null, (UiPanel) null);
           }
           var16[4] = var12;
           td.field_c = new UiPanel(0L, param6);

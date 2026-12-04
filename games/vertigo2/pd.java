@@ -18,7 +18,7 @@ final class pd {
         String stackIn_9_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          stackIn_2_0 = jp.field_n;
+          stackIn_2_0 = SoftwareMesh.field_n;
           stackIn_2_1 = (MusicTrack) (param4);
           stackIn_2_2 = param2;
           stackIn_2_3 = 1000000;

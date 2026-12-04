@@ -21,7 +21,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         if (BlastDebrisModel.isReconnectLoginActive((byte) 6) ||
           !(this.field_H.text.length() <= 0) &&
           !(this.field_O.text.length() <= 0)) {
-          la.a(this.field_H.text, this.field_O.text, 26806);
+          FixedCapacityNodeCache.configureLoginEndpointFromText(this.field_H.text, this.field_O.text, 26806);
         }
         if (param0 >= -86) {
           this.field_S = false;
@@ -214,7 +214,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
               this.field_K = new InteractiveWidget(TextHotspotBounds.field_r, (WidgetEventListener) (this));
             }
           }
-          this.field_H.listener = (WidgetListener) ((Object) new ml(10000536));
+          this.field_H.listener = (WidgetListener) ((Object) new TextFieldStyle(10000536));
           this.field_O.listener = (WidgetListener) ((Object) new om(10000536));
           var6 = new vo();
           this.field_J.listener = (WidgetListener) ((Object) var6);
@@ -229,7 +229,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_K.field_q = QuickChatAndAccountResources.field_h;
           }
           if (this.field_N) {
-            this.field_G.field_q = fm.field_h;
+            this.field_G.field_q = ChatPanelSetup.field_h;
           } else {
             if (!this.field_R) {
               this.field_G.listener = (WidgetListener) ((Object) new jc());
@@ -246,9 +246,9 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           var8 = FullscreenNoticeType.field_a;
           var9 = kf.readRememberedLoginMethod((byte) -100, LoginPanel.getActiveApplet((byte) -52));
           if (IntrusiveNode.field_j == var9) {
-            var8 = la.field_c;
+            var8 = FixedCapacityNodeCache.field_c;
           } else {
-            if (var9 == la.field_i) {
+            if (var9 == FixedCapacityNodeCache.field_i) {
               var8 = VerticalGradientTextureFilter.field_A;
             }
           }

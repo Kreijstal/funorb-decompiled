@@ -51,7 +51,7 @@ final class AnimatedMenuBackdrop {
         int var16Lifetime3;
         var18 = Vertigo2.field_L ? 1 : 0;
         try {
-          var19 = la.field_a;
+          var19 = FixedCapacityNodeCache.field_a;
           var3 = 64 + (var19.field_z + var19.field_M);
           var4 = 64 + var19.stringWidth(param1);
           var5 = var4;
@@ -243,7 +243,7 @@ final class AnimatedMenuBackdrop {
               }
             }
             OutgoingPlayerInputQueue.field_g.field_lb = true;
-            if (!qn.field_q) {
+            if (!EmailLocalPartValidation.field_q) {
               stackIn_36_0 = OutgoingPlayerInputQueue.field_g;
               if (var8 == 0) {
                 stackIn_37_1 = MatchSession.field_o;
@@ -354,7 +354,7 @@ final class AnimatedMenuBackdrop {
               AppletNavigationSupport.a(-74, param3);
             }
             if (0 != OutgoingPlayerInputQueue.field_g.field_tb) {
-              if (!qn.field_q) {
+              if (!EmailLocalPartValidation.field_q) {
                 AccountRegistrationPanel.b(-128, param3);
               } else {
                 GameOverlayResources.a(param3, true);
@@ -512,7 +512,7 @@ final class AnimatedMenuBackdrop {
         int var10;
         ArgbSprite var13;
         var12 = Vertigo2.field_L ? 1 : 0;
-        this.field_i.setFromAxisAngle((byte) 40, lc.field_g, 0.0, 0.0, 1.0);
+        this.field_i.setFromAxisAngle((byte) 40, SpriteSheetDecoder.field_g, 0.0, 0.0, 1.0);
         this.field_b.setFromAxisAngle((byte) 40, IndexedSpriteState.field_j, (double)param0, 1.0, 0.0);
         this.field_i.multiplyAndNormalizeQuaternion(this.field_b, 55);
         this.field_i.writeFixedPointRotationMatrix(this.field_d, -9);
@@ -707,7 +707,7 @@ final class AnimatedMenuBackdrop {
     }
 
     final void advanceBackdropRotation(int param0) {
-        lc.field_g = lc.field_g + 0.000625;
+        SpriteSheetDecoder.field_g = SpriteSheetDecoder.field_g + 0.000625;
         if (param0 != 8) {
           return;
         }

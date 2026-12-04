@@ -16,7 +16,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0 != 18340) {
           return;
         }
-        this.field_e = gk.correctedCurrentTimeMillis(57);
+        this.field_e = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(57);
     }
 
     final static byte[] whirlpoolDigest(int param0, byte param1, int param2, byte[] param3) {
@@ -80,7 +80,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(param0 + 14972)) {
           return null;
         }
-        if (gk.correctedCurrentTimeMillis(88) < this.field_e + 350L) {
+        if (SpriteArchiveAndClientClock.correctedCurrentTimeMillis(88) < this.field_e + 350L) {
           return null;
         }
         return this.evaluateValidationMessage(param0 ^ 27232);
@@ -116,7 +116,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0 != -23996) {
           field_d = (int[]) null;
         }
-        if (gk.correctedCurrentTimeMillis(54) < (350L + this.field_e)) {
+        if (SpriteArchiveAndClientClock.correctedCurrentTimeMillis(54) < (350L + this.field_e)) {
           return ArchiveNetworkClient.field_n;
         }
         return this.evaluateValidationStatus((byte) 76);

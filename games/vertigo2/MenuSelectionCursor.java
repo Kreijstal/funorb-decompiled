@@ -101,7 +101,7 @@ final class MenuSelectionCursor {
             this.field_a = kf.field_c;
             this.selectedIndex = param2;
             this.field_f = true;
-            this.field_d = uh.field_mc;
+            this.field_d = LobbyRoom.field_mc;
           }
           if (this.field_l != 0 &&
             QuickChatPhraseDefinition.field_v != 0) {
@@ -264,7 +264,7 @@ final class MenuSelectionCursor {
         this.field_a = kf.field_c;
         this.selectedIndex = param2;
         this.field_f = true;
-        this.field_d = uh.field_mc;
+        this.field_d = LobbyRoom.field_mc;
         if (this.field_l == 0) {
           if (kf.field_c == 0 &&
             QuickChatPhraseDefinition.field_v == 0) {

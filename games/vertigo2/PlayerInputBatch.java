@@ -212,8 +212,8 @@ final class PlayerInputBatch extends IntrusiveNode {
 
     PlayerInputBatch(int param0, int param1) {
         this.field_s = param1;
-        short fieldTemp$0 = sk.field_a;
-        sk.field_a = (short)(sk.field_a + 1);
+        short fieldTemp$0 = AccountCreationSupport.field_a;
+        AccountCreationSupport.field_a = (short)(AccountCreationSupport.field_a + 1);
         this.field_q = fieldTemp$0 % 255;
         this.allocatePlayerInputBuffer(-7307);
     }

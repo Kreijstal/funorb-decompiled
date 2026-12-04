@@ -57,10 +57,10 @@ final class SecondaryNodeDequeIterator implements Iterator {
         if (2 != param0) {
           return;
         }
-        if (param1 == mf.field_b) {
+        if (param1 == SpriteLookupAndChatRateLimit.field_b) {
           return;
         }
-        mf.field_b = param1;
+        SpriteLookupAndChatRateLimit.field_b = param1;
         CellularNoiseTextureFilter.field_B = true;
         ColorGradientTextureFilter.d(1, param2);
     }

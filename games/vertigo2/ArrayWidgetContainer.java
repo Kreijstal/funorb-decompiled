@@ -246,12 +246,12 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
           eh.field_c = eh.field_c - 1;
           if (eh.field_c == param0) {
             eh.field_c = 200;
-            var1 = (SamplePlaybackEntry) (fm.field_b.beginBackward((byte) 100));
+            var1 = (SamplePlaybackEntry) (ChatPanelSetup.field_b.beginBackward((byte) 100));
             while (var1 != null) {
               if (!var1.field_q.isLinked(param0 + 91)) {
                 var1.unlink(2);
               }
-              var1 = (SamplePlaybackEntry) (fm.field_b.nextBackward(104));
+              var1 = (SamplePlaybackEntry) (ChatPanelSetup.field_b.nextBackward(104));
             }
             if (TextLayout.field_b != null) {
               var1Lifetime1 = (SamplePlaybackEntry) (TextLayout.field_b.beginBackward((byte) 100));

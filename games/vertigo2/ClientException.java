@@ -47,7 +47,7 @@ final class ClientException extends RuntimeException {
           UiPanel.field_eb[12])) {
           ah.a((byte) -50, param1);
         }
-        if (la.field_f.field_tb != 0) {
+        if (FixedCapacityNodeCache.field_f.field_tb != 0) {
           if (rc.field_a.length == 1 &&
             VerticalGradientTextureFilter.field_z != rc.field_a[0]) {
             VerticalGradientTextureFilter.field_z = rc.field_a[0];
@@ -293,7 +293,7 @@ final class ClientException extends RuntimeException {
                     var13.field_Tb.field_S = ti.field_a;
                   }
                 } else {
-                  var13.field_Sb.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, gk.field_b, 112);
+                  var13.field_Sb.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, SpriteArchiveAndClientClock.field_b, 112);
                   var13.field_Lb.field_S = mp.field_c;
                 }
               }
@@ -368,7 +368,7 @@ final class ClientException extends RuntimeException {
                 if (var13.field_Lb.field_tb != 0) {
                   PacketBuffer.writeLongPayloadPacket(var13.field_Pb, param4, (byte) -128);
                 } else {
-                  tj.a(ModalDialogHost.field_N, 0, param1, var13, false, 0, MultiplayerLobbyState.field_e);
+                  ConnectionPhase.a(ModalDialogHost.field_N, 0, param1, var13, false, 0, MultiplayerLobbyState.field_e);
                 }
               } else {
                 TextureMaterialProperties.a(var13.field_Pb, param4, (byte) 99);
@@ -397,7 +397,7 @@ final class ClientException extends RuntimeException {
                     } else {
                       if (0 != (~var13.field_Kb & var8)) {
                         var26_int = BitAndTextureDimensions.highestOneBit(var8 & ~var13.field_Kb, (byte) 79);
-                        var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, qn.field_o, -22);
+                        var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, EmailLocalPartValidation.field_o, -22);
                         if (0 < var26_int &&
                           ToggleButton.field_H != null &&
                           ToggleButton.field_H.length >= var26_int &&
@@ -429,7 +429,7 @@ final class ClientException extends RuntimeException {
                     if (var6 <= var13.field_Rb) {
                       if (0 != (var8 & ~var13.field_Kb)) {
                         var26_int = BitAndTextureDimensions.highestOneBit(~var13.field_Kb & var8, (byte) 79);
-                        var25Lifetime2 = fm.field_f;
+                        var25Lifetime2 = ChatPanelSetup.field_f;
                         if (var26_int > 0 &&
                           null != ToggleButton.field_H &&
                           ToggleButton.field_H.length >= var26_int &&

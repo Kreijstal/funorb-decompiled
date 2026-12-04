@@ -38,8 +38,8 @@ final class ti {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
         try {
-          fm.a(RasterBuffer.field_a, fm.field_e, ca.field_f, BrickPatternTextureFilter.field_H, 12895, kb.field_c, MusicPatchPcmStream.field_t, param0, AccountRequestState.field_b, ja.field_e, ip.field_a, RichTextWidget.field_N);
-          kb.field_d = gk.a(param1, "lobby", "chatfilter", true);
+          ChatPanelSetup.initializeChatWidgets(RasterBuffer.field_a, ChatPanelSetup.field_e, ca.field_f, BrickPatternTextureFilter.field_H, 12895, kb.field_c, MusicPatchPcmStream.field_t, param0, AccountRequestState.field_b, ja.field_e, ip.field_a, RichTextWidget.field_N);
+          kb.field_d = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param1, "lobby", "chatfilter", true);
           BirthDateValidationStatus.field_f[1] = QuickChatCategoryArchive.field_j;
           BirthDateValidationStatus.field_f[2] = BitmapFontAndDateSupport.field_a;
           if (param2 != 4) {
@@ -149,7 +149,7 @@ final class ti {
         }
     }
 
-    final static void a(int[] param0, byte param1, boolean param2, boolean param3, boolean param4, int[] param5, jp param6) {
+    final static void a(int[] param0, byte param1, boolean param2, boolean param3, boolean param4, int[] param5, SoftwareMesh param6) {
         int stackIn_62_0 = 0;
         int stackIn_62_1 = 0;
         RuntimeException stackIn_72_0 = null;
@@ -247,7 +247,7 @@ final class ti {
               }
               if (stackIn_62_0 <= stackIn_62_1) {
                 IntrusiveDeque.field_a[var23] = var27 / var29 + var21;
-                ml.field_t[var23] = var22 + var28 / var29;
+                TextFieldStyle.field_t[var23] = var22 + var28 / var29;
                 TextHotspotBounds.field_v[var23] = var29;
                 if (var8 < var29) {
                   var8 = var29;

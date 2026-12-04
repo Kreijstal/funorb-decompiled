@@ -64,7 +64,7 @@ final class OutgoingPlayerInputQueue {
         PlayerInputBatch var3;
         int var4;
         var4 = Vertigo2.field_L ? 1 : 0;
-        var2 = uh.field_Wb;
+        var2 = LobbyRoom.field_Wb;
         if (param0) {
           return;
         }

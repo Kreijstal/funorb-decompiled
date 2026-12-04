@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mc {
+final class ClientWidgetTheme {
     int field_a;
     int field_l;
     WidgetListener field_p;
@@ -21,7 +21,7 @@ final class mc {
     WidgetListener field_h;
     WidgetListener field_q;
 
-    private final void a(String param0, int param1, byte param2, int param3) {
+    private final void drawWrappedTooltip(String param0, int param1, byte param2, int param3) {
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
         String stackIn_29_2 = null;
@@ -102,7 +102,7 @@ final class mc {
         }
     }
 
-    private final void a(int param0, String param1, int param2, byte param3) {
+    private final void drawSingleLineTooltip(int param0, String param1, int param2, byte param3) {
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -152,7 +152,7 @@ final class mc {
         }
     }
 
-    final void a(BitmapFont param0, int param1) {
+    final void initializeDefaultWidgetTheme(BitmapFont param0, int param1) {
         DefaultTextWidgetRenderer var17 = null;
         StatefulWidgetRenderer var4 = null;
         Sprite[] var5 = null;
@@ -251,30 +251,30 @@ final class mc {
         }
     }
 
-    final void a(int param0, byte param1, int param2, int param3, int param4, int param5, int param6) {
+    final void fillTranslucentRectangle(int param0, byte param1, int param2, int param3, int param4, int param5, int param6) {
         if (param1 > -68) {
-          this.a(-70, 47, -40, -101, 33, 6);
+          this.drawSolidLine(-70, 47, -40, -101, 33, 6);
         }
         SoftwareRasterizer.fillRectangleAlpha(param5, param2, param6, param0, param3, param4);
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final void drawSolidLine(int param0, int param1, int param2, int param3, int param4, int param5) {
         SoftwareRasterizer.drawLine(param3, param4, param0, param1, param2);
         if (param5 < 79) {
-          mc.a((byte) -78);
+          ClientWidgetTheme.createFirstDecodedIndexedSprite((byte) -78);
         }
     }
 
-    final static IndexedSprite a(byte param0) {
+    final static IndexedSprite createFirstDecodedIndexedSprite(byte param0) {
         IndexedSprite var1 = new IndexedSprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[0], pc.field_a[0], mh.field_c[0], CampaignScoreSubmission.field_w[0], SlopeMagnitudeTextureFilter.field_y[0], ChatHistoryAndClientUi.field_c);
         if (param0 != 9) {
           return (IndexedSprite) null;
         }
-        la.a((byte) 116);
+        FixedCapacityNodeCache.clearDecodedSpriteScratch((byte) 116);
         return var1;
     }
 
-    final void a(String param0, int param1, int param2, int param3) {
+    final void drawTooltip(String param0, int param1, int param2, int param3) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -282,9 +282,9 @@ final class mc {
         RuntimeException var5 = null;
         try {
           if (!this.field_k) {
-            this.a(param2, param0, param3, (byte) 116);
+            this.drawSingleLineTooltip(param2, param0, param3, (byte) 116);
           } else {
-            this.a(param0, param2, (byte) 100, param3);
+            this.drawWrappedTooltip(param0, param2, (byte) 100, param3);
           }
           if (param1 >= -1) {
             this.field_n = (BitmapFont) null;
@@ -304,7 +304,7 @@ final class mc {
         }
     }
 
-    public mc() {
+    public ClientWidgetTheme() {
         this.field_k = true;
     }
 

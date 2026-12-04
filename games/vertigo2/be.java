@@ -12,7 +12,7 @@ final class be extends IntrusiveNode {
     static String field_s;
     int[] field_o;
 
-    final static void a(int param0, Sprite[] param1, int param2, int param3, int param4, int param5, int param6, int param7, Sprite[] param8, int param9, Sprite[] param10, int param11, BitmapFont param12, int param13, int param14) {
+    final static void configureThemeFromFontMetrics(int param0, Sprite[] param1, int param2, int param3, int param4, int param5, int param6, int param7, Sprite[] param8, int param9, Sprite[] param10, int param11, BitmapFont param12, int param13, int param14) {
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -69,7 +69,7 @@ final class be extends IntrusiveNode {
         if (param1 != 83) {
           return -74;
         }
-        return mj.a(-109, ChatHistoryAndClientUi.field_b, param0);
+        return mj.nextBoundedRandomInt(-109, ChatHistoryAndClientUi.field_b, param0);
     }
 
     public static void clearSharedCacheAndText(int param0) {
@@ -111,7 +111,7 @@ final class be extends IntrusiveNode {
               if (param1 == ~param0.length()) {
                 var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               } else {
-                var5Lifetime6 = var7 + "; Expires=" + uh.formatCookieExpiryDate((byte) -66, 94608000000L + gk.correctedCurrentTimeMillis(53)) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var7 + "; Expires=" + LobbyRoom.formatCookieExpiryDate((byte) -66, 94608000000L + SpriteArchiveAndClientClock.correctedCurrentTimeMillis(53)) + "; Max-Age=" + 94608000L;
               }
               JavaScriptBridge.evaluate(param2, "document.cookie=\"" + var5Lifetime6 + "\"", (byte) 124);
             } catch (Throwable throwable) {

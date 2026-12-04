@@ -30,7 +30,7 @@ final class VerticalGradientTextureFilter extends TextureOperator {
             stackIn_5_0 = (CoverageBitmapFont) null;
             return stackIn_5_0;
           }
-          la.a((byte) 123);
+          FixedCapacityNodeCache.clearDecodedSpriteScratch((byte) 123);
           stackIn_7_0 = var2;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -71,7 +71,7 @@ final class VerticalGradientTextureFilter extends TextureOperator {
         return var4Lifetime1;
     }
 
-    final static BinaryBitmapFont a(Archive param0, Archive param1, String param2, String param3, int param4) {
+    final static BinaryBitmapFont loadCoverageBitmapFontByName(Archive param0, Archive param1, String param2, String param3, int param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -90,11 +90,11 @@ final class VerticalGradientTextureFilter extends TextureOperator {
         try {
           if (param4 <= 101) {
             var7 = (String) null;
-            VerticalGradientTextureFilter.a((Archive) null, (Archive) null, (String) null, (String) null, 73);
+            VerticalGradientTextureFilter.loadCoverageBitmapFontByName((Archive) null, (Archive) null, (String) null, (String) null, 73);
           }
           var5_int = param1.getGroupIdByName((byte) 118, param3);
           var6 = param1.getFileIdByName(var5_int, param2, 113);
-          stackIn_3_0 = SecondaryNodeHashTable.a(var5_int, param1, param0, var6, (byte) 70);
+          stackIn_3_0 = SecondaryNodeHashTable.loadCoverageBitmapFontById(var5_int, param1, param0, var6, (byte) 70);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -170,7 +170,7 @@ final class VerticalGradientTextureFilter extends TextureOperator {
         RuntimeException var4 = null;
         var6 = Vertigo2.field_L ? 1 : 0;
         try {
-          tj.field_c = false;
+          ConnectionPhase.field_c = false;
           CachedArchiveSource.a(param2, param1, 121);
           var8 = new AnimationFrameSet(0);
           while (!var8.loadAnimationFrames((byte) 70)) {
@@ -258,7 +258,7 @@ final class VerticalGradientTextureFilter extends TextureOperator {
           if (ByteArrayPoolSupport.a(-121, param0)) {
             return false;
           }
-          if (DialogMessagePane.a(param2 ^ 288, param0)) {
+          if (DialogMessagePane.hasUniformCharacters(param2 ^ 288, param0)) {
             return false;
           }
           if (LineTexturePrimitive.hasInvalidPasswordLength(param0, (byte) -113)) {
@@ -267,7 +267,7 @@ final class VerticalGradientTextureFilter extends TextureOperator {
           if (param1.length() == param2) {
             return true;
           }
-          if (tj.containsTextOrReverse(-22697, param0, param1)) {
+          if (ConnectionPhase.containsTextOrReverse(-22697, param0, param1)) {
             return false;
           }
           if (DelayedIncomingPacket.containsTextOrReverseIgnoringUnderscores((byte) -99, param1, param0)) {

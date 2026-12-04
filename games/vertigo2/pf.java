@@ -208,10 +208,10 @@ final class pf {
             if (BirthDateValidationStatus.field_d != 1) {
               ExternalTextureFilter.field_D.field_Lb.field_Lb.field_S = StatefulWidgetRenderer.field_t;
               if (var19 != 0) {
-                ExternalTextureFilter.field_D.field_Lb.field_Lb.field_S = tn.field_r;
+                ExternalTextureFilter.field_D.field_Lb.field_Lb.field_S = ChatMessage.field_r;
               }
             } else {
-              ExternalTextureFilter.field_D.field_Lb.field_Lb.field_S = tn.field_r;
+              ExternalTextureFilter.field_D.field_Lb.field_Lb.field_S = ChatMessage.field_r;
             }
             DelegatingCanvas.a(0, ExternalTextureFilter.field_D.field_Mb);
           }

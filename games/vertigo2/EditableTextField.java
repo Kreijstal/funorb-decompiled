@@ -40,7 +40,7 @@ class EditableTextField extends InteractiveWidget {
         }
         var5 = (TextWidgetRenderer) ((Object) this.listener);
         if (this.field_K == this.field_L) {
-          var6 = gk.correctedCurrentTimeMillis(126);
+          var6 = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(126);
           if (500L > (var6 - this.field_M) % 1000L) {
             var5.paintCaret(-94, this.field_K, param2, (UiWidget) (this), param3);
           }
@@ -51,7 +51,7 @@ class EditableTextField extends InteractiveWidget {
           return;
         }
         var5.paintSelection((UiWidget) (this), this.field_K, param0, this.field_L, param3, param2);
-        var6Lifetime1 = gk.correctedCurrentTimeMillis(126);
+        var6Lifetime1 = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(126);
         if (500L > (var6Lifetime1 - this.field_M) % 1000L) {
           var5.paintCaret(-94, this.field_K, param2, (UiWidget) (this), param3);
         }
@@ -335,7 +335,7 @@ class EditableTextField extends InteractiveWidget {
               stackIn_7_1 = var8_int;
             }
             this.moveCaret(stackIn_7_1, (byte) -126);
-            var8_long = gk.correctedCurrentTimeMillis(44);
+            var8_long = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(44);
             stackIn_10_1 = !(-this.field_H + var8_long >= 250L);
             this.field_I = stackIn_10_1;
             if (this.field_I) {
@@ -394,7 +394,7 @@ class EditableTextField extends InteractiveWidget {
               this.field_K = var6;
             }
           }
-          this.field_M = gk.correctedCurrentTimeMillis(57);
+          this.field_M = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(57);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -423,7 +423,7 @@ class EditableTextField extends InteractiveWidget {
           if (param1 != 13) {
             this.field_O = -111;
           }
-          this.field_M = gk.correctedCurrentTimeMillis(77);
+          this.field_M = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(77);
           if (param0 == 60) {
             return false;
           }
@@ -572,7 +572,7 @@ class EditableTextField extends InteractiveWidget {
           this.field_N = param2;
           this.setText(param0, -103, true);
           this.field_J = true;
-          this.field_M = gk.correctedCurrentTimeMillis(117);
+          this.field_M = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(117);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "kp.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

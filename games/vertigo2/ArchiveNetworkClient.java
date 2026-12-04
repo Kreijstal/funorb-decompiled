@@ -168,7 +168,7 @@ abstract class ArchiveNetworkClient {
         PlayerState.field_S = param4;
     }
 
-    final static boolean c(byte param0) {
+    final static boolean isClientStartupReady(byte param0) {
         if (param0 >= -28) {
           return false;
         }

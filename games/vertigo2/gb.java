@@ -16,7 +16,7 @@ final class gb {
         return TextureMaterialProperties.a(1, 1, param4, param1, param0, 1, 5, param2, 3);
     }
 
-    final static int a(byte param0, char param1, CharSequence param2) {
+    final static int countCharacterOccurrences(byte param0, char param1, CharSequence param2) {
         int var5 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;

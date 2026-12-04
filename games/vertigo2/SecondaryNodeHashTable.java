@@ -5,7 +5,7 @@ final class SecondaryNodeHashTable {
     private DualLinkNode lookupCursor;
     static String field_j;
     static byte[] field_c;
-    static tj field_b;
+    static ConnectionPhase field_b;
     private long lookupKey;
     static String field_e;
     private int iterationBucketIndex;
@@ -124,7 +124,7 @@ final class SecondaryNodeHashTable {
         return var29;
     }
 
-    final static BinaryBitmapFont a(int param0, Archive param1, Archive param2, int param3, byte param4) {
+    final static BinaryBitmapFont loadCoverageBitmapFontById(int param0, Archive param1, Archive param2, int param3, byte param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         Object stackIn_2_0 = null;
@@ -242,6 +242,6 @@ final class SecondaryNodeHashTable {
 
     static {
         field_j = "Average rating";
-        field_b = new tj();
+        field_b = new ConnectionPhase();
     }
 }

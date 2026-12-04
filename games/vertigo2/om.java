@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class om extends ml {
+final class om extends TextFieldStyle {
     static int field_B;
     static int field_D;
     static String field_C;
@@ -37,7 +37,7 @@ final class om extends ml {
           if (param0 != -90) {
             field_D = -38;
           }
-          stackIn_3_0 = DialogMessagePane.a((byte) -95, param1.text.length(), '*');
+          stackIn_3_0 = DialogMessagePane.repeatCharacter((byte) -95, param1.text.length(), '*');
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -86,7 +86,7 @@ final class StripedProgressWidget extends UiWidget {
         GameOverlayResources.b((byte) 111);
         DirectByteStorage.closeClientServices(65);
         if (ResignationAndConnectionState.b(-27440)) {
-          uh.field_Wb.writeCipheredByte(1, param0 ^ -1733144137);
+          LobbyRoom.field_Wb.writeCipheredByte(1, param0 ^ -1733144137);
           HorizontalGradientTextureFilter.d(61, 0);
         }
         TileTextureFilter.b((byte) 86);
@@ -131,11 +131,11 @@ final class StripedProgressWidget extends UiWidget {
               var6 = RadialSelectorWidget.measureSelectedFontTextWidth(120, MusicPatch.field_y[var3_int], true);
               var7 = -(var6 >> 1) + QuickChatAndAccountResources.field_a;
               var4 = var4 + vo.field_y;
-              if (MusicPatchNode.containsPointInRectangle(ml.field_v + (eb.field_h << 1), var4, param0, param2, (byte) 45, -AppletNavigationSupport.field_a + var7, (AppletNavigationSupport.field_a << 1) + var6)) {
+              if (MusicPatchNode.containsPointInRectangle(TextFieldStyle.field_v + (eb.field_h << 1), var4, param0, param2, (byte) 45, -AppletNavigationSupport.field_a + var7, (AppletNavigationSupport.field_a << 1) + var6)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }
-              var4 = var4 + ((eb.field_h << 1) + vo.field_y + ml.field_v);
+              var4 = var4 + ((eb.field_h << 1) + vo.field_y + TextFieldStyle.field_v);
             } else {
               var4 = var4 + ResignationAndConnectionState.field_a;
             }
@@ -324,10 +324,10 @@ final class StripedProgressWidget extends UiWidget {
         int var8Lifetime1;
         int var9Lifetime1;
         try {
-          LevelSimulation.field_a = gk.a(param1, "commonui", "frame_top", true);
-          RasterSpanAndClientResources.field_b = gk.a(param1, "commonui", "frame_bottom", true);
-          ShapeDrawingTextureFilter.field_y = tn.a("jagex_logo_grey", param1, param3 - 38, "commonui");
-          QuickChatPhraseDefinition.field_z = gk.a(param1, "commonui", "button", true);
+          LevelSimulation.field_a = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param1, "commonui", "frame_top", true);
+          RasterSpanAndClientResources.field_b = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param1, "commonui", "frame_bottom", true);
+          ShapeDrawingTextureFilter.field_y = ChatMessage.loadFirstRgbSpriteByName("jagex_logo_grey", param1, param3 - 38, "commonui");
+          QuickChatPhraseDefinition.field_z = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param1, "commonui", "button", true);
           QuickChatPhraseArchive.field_b = BitPacketBuffer.loadSpriteFramesByName("validation", param1, (byte) 34, "commonui");
           if (param3 != -57) {
             field_L = (String) null;
@@ -336,7 +336,7 @@ final class StripedProgressWidget extends UiWidget {
           WeightedCacheEntry.field_x = (BitmapFont) ((Object) ContentTransitionDialog.loadBitmapFontByName(param1, param3 ^ -53, param0, "commonui", "arezzo14"));
           sg.field_a = (BitmapFont) ((Object) ContentTransitionDialog.loadBitmapFontByName(param1, param3 ^ -53, param0, "commonui", "arezzo14bold"));
           var17 = new Sprite(param2.getFileByName("button.gif", "", 0), (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F));
-          vl.a(0, "commonui", param1, "dropdown");
+          vl.loadIndexedSpriteByName(0, "commonui", param1, "dropdown");
           var5 = WidgetWrapper.loadIndexedSpriteGroupByName((byte) -39, "screen_options", "commonui", param1);
           ProxyAuthenticationRequiredException.field_e = new IndexedSprite[4];
           SpriteImageTextureFilter.field_F = new IndexedSprite[4];

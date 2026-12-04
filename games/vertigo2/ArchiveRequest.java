@@ -29,14 +29,14 @@ abstract class ArchiveRequest extends DualLinkNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 == 3) {
-            stackIn_3_0 = j.field_s;
+            stackIn_3_0 = IncomingGamePacketReader.field_s;
             return stackIn_3_0;
           }
           if (param0 != -27) {
             field_A = (String[]) null;
           }
           if (param2 == 6) {
-            stackIn_9_0 = sk.field_d;
+            stackIn_9_0 = AccountCreationSupport.field_d;
             return stackIn_9_0;
           }
           if (7 == param2) {

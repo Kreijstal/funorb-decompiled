@@ -6,7 +6,7 @@ final class HighscoreAndChatSupport {
     static volatile int field_a;
 
     final static void writeHighscoreQuery(int param0, LeaderboardRequest param1, byte param2) {
-        BitPacketBuffer var3 = uh.field_Wb;
+        BitPacketBuffer var3 = LobbyRoom.field_Wb;
         if (param2 != 108) {
           return;
         }
@@ -25,12 +25,12 @@ final class HighscoreAndChatSupport {
     public static void clearSharedCaption(byte param0) {
         field_b = null;
         if (param0 < 104) {
-          tn var2 = (tn) null;
-          HighscoreAndChatSupport.getChatMessageColor((tn) null, -99);
+          ChatMessage var2 = (ChatMessage) null;
+          HighscoreAndChatSupport.getChatMessageColor((ChatMessage) null, -99);
         }
     }
 
-    final static int getChatMessageColor(tn param0, int param1) {
+    final static int getChatMessageColor(ChatMessage param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         int stackIn_15_0 = 0;

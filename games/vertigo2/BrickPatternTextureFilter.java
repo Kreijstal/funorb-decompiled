@@ -33,7 +33,7 @@ final class BrickPatternTextureFilter extends TextureOperator {
         WidgetContainer.b(param1, -1, param0, param2);
     }
 
-    final static DomainValidationStatus a(String param0, int param1) {
+    final static DomainValidationStatus validateEmailAddress(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
@@ -58,12 +58,12 @@ final class BrickPatternTextureFilter extends TextureOperator {
             var3 = param0.substring(0, var2_int);
             if (param1 != -6675) {
               var6 = (String) null;
-              BrickPatternTextureFilter.a((String) null, -122);
+              BrickPatternTextureFilter.validateEmailAddress((String) null, -122);
             }
             var4 = param0.substring(var2_int + 1);
-            var5 = qn.validateEmailLocalPart(var3, 0);
+            var5 = EmailLocalPartValidation.validateEmailLocalPart(var3, 0);
             if (var5 == null) {
-              return FrameTimer.a(var4, (byte) -77);
+              return FrameTimer.validateEmailDomain(var4, (byte) -77);
             }
             stackIn_14_0 = var5;
             return stackIn_14_0;
@@ -128,7 +128,7 @@ final class BrickPatternTextureFilter extends TextureOperator {
         for (var5 = 0; var5 < this.field_R; var5++) {
           if (var5 > 0) {
             var6 = this.field_F;
-            var7 = (-2048 + mj.a(-119, var11, 4096)) * this.field_y >> 12;
+            var7 = (-2048 + mj.nextBoundedRandomInt(-119, var11, 4096)) * this.field_y >> 12;
             var6 = var6 + (var7 * var4 >> 12);
             this.field_M[var5] = this.field_M[-1 + var5] + var6;
           }
@@ -136,11 +136,11 @@ final class BrickPatternTextureFilter extends TextureOperator {
           for (var6Lifetime1 = 0; this.field_C > var6Lifetime1; var6Lifetime1++) {
             if (var6Lifetime1 > 0) {
               var7Lifetime1 = this.field_G;
-              var8 = (-2048 + mj.a(-104, var11, 4096)) * this.field_N >> 12;
+              var8 = (-2048 + mj.nextBoundedRandomInt(-104, var11, 4096)) * this.field_N >> 12;
               var7Lifetime1 = var7Lifetime1 + (var3 * var8 >> 12);
               this.field_O[var5][var6Lifetime1] = this.field_O[var5][-1 + var6Lifetime1] + var7Lifetime1;
             }
-            this.field_P[var5][var6Lifetime1] = this.field_Q <= 0 ? 4096 : -mj.a(-105, var10, this.field_Q) + 4096;
+            this.field_P[var5][var6Lifetime1] = this.field_Q <= 0 ? 4096 : -mj.nextBoundedRandomInt(-105, var10, this.field_Q) + 4096;
           }
           this.field_O[var5][this.field_C] = 4096;
         }

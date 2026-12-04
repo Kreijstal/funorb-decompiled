@@ -97,7 +97,7 @@ final class ByteArrayPoolSupport {
     final static void a(byte param0) {
         RuntimeException decompiledCaughtException = null;
         LobbyPlayerRow var1 = null;
-        uh var1_ref = null;
+        LobbyRoom var1_ref = null;
         RuntimeException var1_ref2 = null;
         int var2 = 0;
         LobbyPlayerRow var1Lifetime1;
@@ -119,7 +119,7 @@ final class ByteArrayPoolSupport {
           if (param0 != -59) {
             field_a = (String) null;
           }
-          var1_ref = (uh) (CachedMaterialTextureSource.field_p.beginBackward((byte) 100));
+          var1_ref = (LobbyRoom) (CachedMaterialTextureSource.field_p.beginBackward((byte) 100));
           while (var1_ref != null) {
             if (var1_ref.field_ic > 0) {
               var1_ref.field_ic = var1_ref.field_ic - 1;
@@ -130,7 +130,7 @@ final class ByteArrayPoolSupport {
                 }
               }
             }
-            var1_ref = (uh) (CachedMaterialTextureSource.field_p.nextBackward(47));
+            var1_ref = (LobbyRoom) (CachedMaterialTextureSource.field_p.nextBackward(47));
           }
           var1Lifetime1 = (LobbyPlayerRow) (ContextMenuWidget.field_Rb.beginBackward((byte) 100));
           while (var1Lifetime1 != null) {

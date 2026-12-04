@@ -13,7 +13,7 @@ final class dl {
         field_c = null;
     }
 
-    final static void a(int param0, String[] param1, String param2, int param3) {
+    final static void setAccountCreationResponse(int param0, String[] param1, String param2, int param3) {
         RuntimeException var4 = null;
         int var5 = 0;
         int stackIn_6_0 = 0;

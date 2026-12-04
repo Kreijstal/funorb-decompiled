@@ -14,7 +14,7 @@ final class vo extends DefaultTextWidgetRenderer {
     static String field_v;
     private Sprite[] field_w;
 
-    final static Archive a(boolean param0, int param1, int param2, int param3, boolean param4, boolean param5) {
+    final static Archive createCachedResourceArchive(boolean param0, int param1, int param2, int param3, boolean param4, boolean param5) {
         try {
           Object var6 = null;
           Object var7 = null;
@@ -46,7 +46,7 @@ final class vo extends DefaultTextWidgetRenderer {
             }
             if (param1 < 116) {
               var9 = (String) null;
-              vo.a((String) null, 52);
+              vo.findFriendByName((String) null, 52);
             }
             stackIn_17_0 = new Archive(var8, param5, param2);
             return stackIn_17_0;
@@ -75,7 +75,7 @@ final class vo extends DefaultTextWidgetRenderer {
         field_C = null;
     }
 
-    final static SocialListPlayerRow a(String param0, int param1) {
+    final static SocialListPlayerRow findFriendByName(String param0, int param1) {
         String var2 = null;
         SocialListPlayerRow var3 = null;
         String var4 = null;

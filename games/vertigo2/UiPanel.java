@@ -391,9 +391,9 @@ class UiPanel extends StatusMessageDialogSupport {
         var22 = var19 + this.field_hb;
         var23 = this.field_rb + var20;
         if (this.field_jb) {
-          bc.a(param9, param3, (byte) 102, var16, param1, param4);
+          NineSliceRenderer.drawNineSliceFrame(param9, param3, (byte) 102, var16, param1, param4);
         } else {
-          bc.a(this.field_db, this.field_C, (byte) 82, var16, this.field_Fb, this.field_ob);
+          NineSliceRenderer.drawNineSliceFrame(this.field_db, this.field_C, (byte) 82, var16, this.field_Fb, this.field_ob);
         }
         if (var17 != null) {
           var24_int = this.field_ob + var22;
@@ -774,7 +774,7 @@ class UiPanel extends StatusMessageDialogSupport {
             UiPanel.loadFirstRgbSpriteById(0, (Archive) null, (byte) 109, 59);
           }
           if (SpriteSheetLoader.decodeSpriteSheetFromArchive(124, param3, param0, param1)) {
-            stackIn_6_0 = SavedLoginMethod.a((byte) 89);
+            stackIn_6_0 = SavedLoginMethod.createFirstDecodedRgbSprite((byte) 89);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;

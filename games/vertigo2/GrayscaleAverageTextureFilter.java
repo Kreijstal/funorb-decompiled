@@ -123,7 +123,7 @@ final class GrayscaleAverageTextureFilter extends TextureOperator {
             field_B = -85;
           }
           var2 = new BinaryBitmapFont(param0, ca.field_a, pc.field_a, mh.field_c, CampaignScoreSubmission.field_w, SlopeMagnitudeTextureFilter.field_y);
-          la.a((byte) 113);
+          FixedCapacityNodeCache.clearDecodedSpriteScratch((byte) 113);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -65,7 +65,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             stackIn_10_0 = Vertigo2.field_K;
             return stackIn_10_0;
           }
-          if (AccountNameLoginRequest.a(param2, (byte) -108)) {
+          if (AccountNameLoginRequest.hasFriendWithName(param2, (byte) -108)) {
             stackIn_13_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, LineTexturePrimitive.field_n, 4);
             return stackIn_13_0;
           }
@@ -78,11 +78,11 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             stackIn_20_0 = SpriteImageTextureFilter.field_B;
             return stackIn_20_0;
           }
-          if (UiWidget.b(param2, 101)) {
+          if (UiWidget.hasIgnoredPlayerWithName(param2, 101)) {
             stackIn_24_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, p.field_a, 6);
             return stackIn_24_0;
           }
-          var5 = uh.field_Wb;
+          var5 = LobbyRoom.field_Wb;
           var5.writeCipheredByte(param1, 127);
           if (param0 > -38) {
             stackIn_27_0 = (String) null;
@@ -234,7 +234,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           param9.field_N = StandardContentDialog.field_jb;
           param9.field_k = HorizontalGradientTextureFilter.field_z;
           param9.field_i = ArithmeticCombineTextureFilter.field_y;
-          param9.field_L = qn.field_u;
+          param9.field_L = EmailLocalPartValidation.field_u;
           param9.field_T = MultiplayerLobbyState.field_b;
           param9.field_W = vo.field_x;
           param9.field_w = TileTextureFilter.field_y;
@@ -253,7 +253,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               param0.field_H[var10_int] = param2.field_H[BirthDateValidationStatus.field_e[var10_int]];
             }
             for (var10_intLifetime5 = 0; param9.field_w > var10_intLifetime5; var10_intLifetime5++) {
-              param9.field_H[var10_intLifetime5] = param2.field_H[la.field_d[var10_intLifetime5]];
+              param9.field_H[var10_intLifetime5] = param2.field_H[FixedCapacityNodeCache.field_d[var10_intLifetime5]];
             }
           } else {
             var10 = param0;
@@ -276,7 +276,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               param0.field_R[var10_intLifetime1] = param2.field_R[BirthDateValidationStatus.field_e[var10_intLifetime1]];
             }
             for (var10_intLifetime1Lifetime1 = 0; var10_intLifetime1Lifetime1 < param9.field_w; var10_intLifetime1Lifetime1++) {
-              param9.field_R[var10_intLifetime1Lifetime1] = param2.field_R[la.field_d[var10_intLifetime1Lifetime1]];
+              param9.field_R[var10_intLifetime1Lifetime1] = param2.field_R[FixedCapacityNodeCache.field_d[var10_intLifetime1Lifetime1]];
             }
           } else {
             param9.field_R = null;
@@ -296,7 +296,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               param0.field_eb[var10_intLifetime2] = param2.field_eb[BirthDateValidationStatus.field_e[var10_intLifetime2]];
             }
             for (var10_intLifetime2Lifetime1 = 0; var10_intLifetime2Lifetime1 < param9.field_w; var10_intLifetime2Lifetime1++) {
-              param9.field_eb[var10_intLifetime2Lifetime1] = param2.field_eb[la.field_d[var10_intLifetime2Lifetime1]];
+              param9.field_eb[var10_intLifetime2Lifetime1] = param2.field_eb[FixedCapacityNodeCache.field_d[var10_intLifetime2Lifetime1]];
             }
           } else {
             var10Lifetime2 = param0;
@@ -316,7 +316,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               param0.field_F[var10_intLifetime3] = param2.field_F[BirthDateValidationStatus.field_e[var10_intLifetime3]];
             }
             for (var10_intLifetime3Lifetime1 = 0; var10_intLifetime3Lifetime1 < param9.field_w; var10_intLifetime3Lifetime1++) {
-              param9.field_F[var10_intLifetime3Lifetime1] = param2.field_F[la.field_d[var10_intLifetime3Lifetime1]];
+              param9.field_F[var10_intLifetime3Lifetime1] = param2.field_F[FixedCapacityNodeCache.field_d[var10_intLifetime3Lifetime1]];
             }
           } else {
             param9.field_F = null;
@@ -336,7 +336,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               param0.field_d[var10_intLifetime4] = param2.field_d[BirthDateValidationStatus.field_e[var10_intLifetime4]];
             }
             for (var10_intLifetime4Lifetime1 = 0; param9.field_w > var10_intLifetime4Lifetime1; var10_intLifetime4Lifetime1++) {
-              param9.field_d[var10_intLifetime4Lifetime1] = param2.field_d[la.field_d[var10_intLifetime4Lifetime1]];
+              param9.field_d[var10_intLifetime4Lifetime1] = param2.field_d[FixedCapacityNodeCache.field_d[var10_intLifetime4Lifetime1]];
             }
             return;
           }

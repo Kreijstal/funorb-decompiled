@@ -487,7 +487,7 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final static void writeLongPayloadPacket(long param0, int param1, byte param2) {
-        BitPacketBuffer var4 = uh.field_Wb;
+        BitPacketBuffer var4 = LobbyRoom.field_Wb;
         var4.writeCipheredByte(param1, 127);
         var4.position = var4.position + 1;
         int var5 = var4.position;

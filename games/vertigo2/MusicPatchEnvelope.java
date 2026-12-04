@@ -50,7 +50,7 @@ final class MusicPatchEnvelope {
               var7Lifetime2 = var9;
               var7Lifetime3 = var9;
               if (param1 >= 0L) {
-                var7Lifetime4 = var9 + "; Expires=" + uh.formatCookieExpiryDate((byte) -66, param1 * 1000L + gk.correctedCurrentTimeMillis(param0 ^ -95)) + "; Max-Age=" + param1;
+                var7Lifetime4 = var9 + "; Expires=" + LobbyRoom.formatCookieExpiryDate((byte) -66, param1 * 1000L + SpriteArchiveAndClientClock.correctedCurrentTimeMillis(param0 ^ -95)) + "; Max-Age=" + param1;
               } else {
                 var7Lifetime4 = var9 + "; Discard;";
               }
@@ -95,11 +95,11 @@ final class MusicPatchEnvelope {
     final static void a(int param0) {
         FractalNoiseTextureFilter.c((byte) 76);
         if (param0 == 26780) {
-          nn.a(1, NetworkArchiveRequest.field_G, Archive.field_f, GrowableIntArray.field_k, kb.field_d[0].field_x, NanoFrameTimer.field_k);
+          RasterStateSnapshot.layoutChatPanelWidgets(1, NetworkArchiveRequest.field_G, Archive.field_f, GrowableIntArray.field_k, kb.field_d[0].field_x, NanoFrameTimer.field_k);
           return;
         }
         field_o = false;
-        nn.a(1, NetworkArchiveRequest.field_G, Archive.field_f, GrowableIntArray.field_k, kb.field_d[0].field_x, NanoFrameTimer.field_k);
+        RasterStateSnapshot.layoutChatPanelWidgets(1, NetworkArchiveRequest.field_G, Archive.field_f, GrowableIntArray.field_k, kb.field_d[0].field_x, NanoFrameTimer.field_k);
     }
 
     final static String formatElapsedGameTime(int param0, boolean param1, boolean param2, int param3) {

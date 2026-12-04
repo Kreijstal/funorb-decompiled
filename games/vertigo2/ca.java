@@ -22,7 +22,7 @@ final class ca {
         try {
           PlayerAvatarRenderer.field_j.field_S = param6;
           if (2 != TextureMaterialProperties.field_g) {
-            ConfirmedEmailAvailabilityValidator.field_s.field_S = ml.field_x;
+            ConfirmedEmailAvailabilityValidator.field_s.field_S = TextFieldStyle.field_x;
           } else {
             ConfirmedEmailAvailabilityValidator.field_s.field_S = IntrusiveDeque.field_c;
           }
@@ -38,9 +38,9 @@ final class ca {
           PlayerAvatarRenderer.field_j.setBoundsAndResetScroll(121, var9_int, param4, 0, 0);
           var12 = 5 + var10 + param1;
           IrregularBrickTextureFilter.field_F.setBoundsAndResetScroll(120, var9_int, var12, param4, 0);
-          IrregularBrickTextureFilter.field_F.field_Bb = vl.a(IrregularBrickTextureFilter.field_F.field_db, 3, 0, 2105376, 11579568, 8421504);
+          IrregularBrickTextureFilter.field_F.field_Bb = vl.createGradientNineSliceFrame(IrregularBrickTextureFilter.field_F.field_db, 3, 0, 2105376, 11579568, 8421504);
           var12 = var12 + param4;
-          gk.field_c.setBoundsAndResetScroll(72, var9_int, var12, param0 - var12 / 2, -(var9_int / 2) + param5);
+          SpriteArchiveAndClientClock.field_c.setBoundsAndResetScroll(72, var9_int, var12, param0 - var12 / 2, -(var9_int / 2) + param5);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ca.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }
@@ -92,7 +92,7 @@ final class ca {
         if (null == AccountCreationResultPanel.field_pb) {
           DefaultTextWidgetRenderer.field_s.compositePendingTextOverlay(119);
           if (SectorCacheStore.field_g) {
-            if (!lc.field_d) {
+            if (!SpriteSheetDecoder.field_d) {
               return;
             }
             if (LevelRenderer.field_b) {
@@ -117,7 +117,7 @@ final class ca {
         if (!SectorCacheStore.field_g) {
           return;
         }
-        if (!lc.field_d) {
+        if (!SpriteSheetDecoder.field_d) {
           return;
         }
         if (!LevelRenderer.field_b) {
