@@ -35,7 +35,7 @@ final class DisplayNameAvailabilityCheck {
     }
 
     final static void a(int param0, int param1, byte param2, int param3) {
-        if (!a.field_o.isBitSet(param3, (byte) 99)) {
+        if (!IntegerListNode.field_o.isBitSet(param3, (byte) 99)) {
           return;
         }
         if (al.field_o.isBitSet(param1, (byte) 118)) {
@@ -44,11 +44,11 @@ final class DisplayNameAvailabilityCheck {
         AccountCreationResultPanel.field_Sb[param1] = param0;
         al.field_o.setBit(param1, -128);
         if (param2 > 65) {
-          ContentTransitionDialog.field_ob.addFirst(new a(param1), false);
+          ContentTransitionDialog.field_ob.addFirst(new IntegerListNode(param1), false);
           return;
         }
         field_a = (String) null;
-        ContentTransitionDialog.field_ob.addFirst(new a(param1), false);
+        ContentTransitionDialog.field_ob.addFirst(new IntegerListNode(param1), false);
     }
 
     final boolean hasCompleted(int param0) {

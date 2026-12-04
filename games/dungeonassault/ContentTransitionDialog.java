@@ -20,7 +20,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_vb;
     static int[] field_yb;
     static String field_zb;
-    static pp field_mb;
+    static MultiStateSpriteButton field_mb;
 
     private final void installContent(UiWidget param0, byte param1) {
         try {

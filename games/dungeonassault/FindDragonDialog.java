@@ -2,10 +2,10 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class FindDragonDialog extends DungeonModalDialog {
-    private pp field_n;
+    private MultiStateSpriteButton field_n;
     static SpriteAnimation field_v;
     static long field_s;
-    private pp field_r;
+    private MultiStateSpriteButton field_r;
     static int field_p;
     static String[] field_q;
     static String field_m;

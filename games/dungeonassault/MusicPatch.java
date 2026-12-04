@@ -221,7 +221,7 @@ final class MusicPatch extends IntrusiveNode {
         try {
           var5_int = param1.getGroupIdByName(param4, param3 + 1000);
           var6 = param1.getFileIdByName(param3, param2, var5_int);
-          stackIn_1_0 = ef.a(param3 + 61, var5_int, param1, var6, param0);
+          stackIn_1_0 = ConnectionStage.a(param3 + 61, var5_int, param1, var6, param0);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

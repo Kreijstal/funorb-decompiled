@@ -11,25 +11,25 @@ abstract class FrameTimer {
           field_b = (String) null;
           if (0 > param0) {
             if (-65536 <= param0) {
-              return -ib.field_g[-param0 >> 5];
+              return -DungeonGridDimensions.field_g[-param0 >> 5];
             }
-            return ib.field_g[134217728 / -param0] - 2048;
+            return DungeonGridDimensions.field_g[134217728 / -param0] - 2048;
           }
           if (param0 <= 65536) {
-            return ib.field_g[param0 >> 5];
+            return DungeonGridDimensions.field_g[param0 >> 5];
           }
-          return -ib.field_g[134217728 / param0] + 2048;
+          return -DungeonGridDimensions.field_g[134217728 / param0] + 2048;
         }
         if (0 > param0) {
           if (-65536 <= param0) {
-            return -ib.field_g[-param0 >> 5];
+            return -DungeonGridDimensions.field_g[-param0 >> 5];
           }
-          return ib.field_g[134217728 / -param0] - 2048;
+          return DungeonGridDimensions.field_g[134217728 / -param0] - 2048;
         }
         if (param0 <= 65536) {
-          return ib.field_g[param0 >> 5];
+          return DungeonGridDimensions.field_g[param0 >> 5];
         }
-        return -ib.field_g[134217728 / param0] + 2048;
+        return -DungeonGridDimensions.field_g[134217728 / param0] + 2048;
     }
 
     final static void a(int param0, int param1, String[] param2, String param3) {
@@ -96,7 +96,7 @@ abstract class FrameTimer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == -1704798751) {
-            stackIn_4_0 = ib.getAdjustedRaiderRecruitmentCost(param1, 918) >> 1;
+            stackIn_4_0 = DungeonGridDimensions.getAdjustedRaiderRecruitmentCost(param1, 918) >> 1;
             return stackIn_4_0;
           }
           stackIn_2_0 = 54;
@@ -119,7 +119,7 @@ abstract class FrameTimer {
 
     final static void a(int[] param0, int param1, int param2, byte param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10) {
         try {
-          hp.field_b[param4] = new RaiderDefinition(param4, param1, param7, param5, param2, param6, param9, param8, param10, param0);
+          RaiderTypeDefinitions.field_b[param4] = new RaiderDefinition(param4, param1, param7, param5, param2, param6, param9, param8, param10, param0);
           if (param3 != 33) {
             String var12 = (String) null;
             FrameTimer.a(86, 102, (String[]) null, (String) null);

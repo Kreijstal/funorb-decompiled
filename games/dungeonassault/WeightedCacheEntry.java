@@ -10,7 +10,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
     static String field_D;
     static String[] field_z;
     static String field_B;
-    static pp field_w;
+    static MultiStateSpriteButton field_w;
 
     abstract boolean requiresPromotionOnAccess(byte param0);
 

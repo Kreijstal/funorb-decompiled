@@ -48,7 +48,7 @@ final class MusicPatchNode extends IntrusiveNode {
         try {
           FullscreenFocusCanvas.field_i = param0;
           DiskArchiveRequest.field_C = param3;
-          gh.a(23321, sl.field_a, param2);
+          DungeonRoomDefinitions.a(23321, sl.field_a, param2);
           if (param1 > -31) {
             field_q = (String[]) null;
           }
@@ -87,7 +87,7 @@ final class MusicPatchNode extends IntrusiveNode {
           if (param3 < 68) {
             field_z = -40;
           }
-          RaiderDetailsTooltip.a(new qk(param5), param0, param6, param20, param9, param4, param15, param19, param8, param13, param10, new qk(param16), param1, param2, 124, param14, param7, new qk(param12), param11, param18, param17);
+          RaiderDetailsTooltip.a(new SpriteFrameSkin(param5), param0, param6, param20, param9, param4, param15, param19, param8, param13, param10, new SpriteFrameSkin(param16), param1, param2, 124, param14, param7, new SpriteFrameSkin(param12), param11, param18, param17);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

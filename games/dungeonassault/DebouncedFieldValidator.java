@@ -16,12 +16,12 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
         if (!param0) {
           this.field_b = 122L;
-          if ((350L + this.field_b) <= kd.correctedCurrentTimeMillis(-2456)) {
+          if ((350L + this.field_b) <= DungeonAssetInitialization.correctedCurrentTimeMillis(-2456)) {
             return this.evaluateValidationMessage(63);
           }
           return null;
         }
-        if ((350L + this.field_b) <= kd.correctedCurrentTimeMillis(-2456)) {
+        if ((350L + this.field_b) <= DungeonAssetInitialization.correctedCurrentTimeMillis(-2456)) {
           return this.evaluateValidationMessage(63);
         }
         return null;
@@ -49,7 +49,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(-51)) {
           return BufferedRandomAccessFile.field_g;
         }
-        if (!((350L + this.field_b) <= kd.correctedCurrentTimeMillis(-2456))) {
+        if (!((350L + this.field_b) <= DungeonAssetInitialization.correctedCurrentTimeMillis(-2456))) {
           return ub.field_s;
         }
         if (param0 <= -91) {
@@ -78,7 +78,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     }
 
     public final void recordInputChange(int param0) {
-        this.field_b = kd.correctedCurrentTimeMillis(-2456);
+        this.field_b = DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
         if (param0 != 2899) {
           DebouncedFieldValidator.clearStaticReferences(6);
         }
@@ -89,20 +89,20 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         int var1Lifetime1;
         if (param0 < 34) {
           field_c = (RgbSprite) null;
-          if (oo.field_d >= 224) {
+          if (SoundEffectVolumeSettings.field_d >= 224) {
             OverheadDungeonViewport.d(-93, 256);
             return;
           }
-          var1 = oo.field_d % 32;
-          OverheadDungeonViewport.d(-105, -var1 + (32 + oo.field_d));
+          var1 = SoundEffectVolumeSettings.field_d % 32;
+          OverheadDungeonViewport.d(-105, -var1 + (32 + SoundEffectVolumeSettings.field_d));
           return;
         }
-        if (oo.field_d >= 224) {
+        if (SoundEffectVolumeSettings.field_d >= 224) {
           OverheadDungeonViewport.d(-93, 256);
           return;
         }
-        var1Lifetime1 = oo.field_d % 32;
-        OverheadDungeonViewport.d(-105, -var1Lifetime1 + (32 + oo.field_d));
+        var1Lifetime1 = SoundEffectVolumeSettings.field_d % 32;
+        OverheadDungeonViewport.d(-105, -var1Lifetime1 + (32 + SoundEffectVolumeSettings.field_d));
     }
 
     abstract String evaluateValidationMessage(int param0);

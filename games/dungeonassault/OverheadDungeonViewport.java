@@ -329,7 +329,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
                 } else {
                   var11 = qj.field_c[var6];
                   if (var11 == null) {
-                    var11 = gm.field_d.field_L[var6];
+                    var11 = DungeonProfileState.field_d.field_L[var6];
                   }
                 }
                 var12Lifetime2 = var11.field_a;
@@ -570,7 +570,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
                     var15 != 0) {
                     if (((var14 == 0)) &&
                       ((var15 != 0))) {
-                      i.field_v.draw(-1 + (var9 + (var6 - i.field_v.field_y >> 1)), (-i.field_v.field_v - 4 >> 1) + (var4_int + var10));
+                      SavedRasterState.field_v.draw(-1 + (var9 + (var6 - SavedRasterState.field_v.field_y >> 1)), (-SavedRasterState.field_v.field_v - 4 >> 1) + (var4_int + var10));
                     }
                     decompiledFrameRemainder0 = false;
                   }
@@ -690,7 +690,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
           var5 = 32 + var4_int;
           var6 = var4_int + var5 * 7;
           if (null == param0) {
-            this.field_f = gm.field_d.field_k;
+            this.field_f = DungeonProfileState.field_d.field_k;
             this.field_j = null;
             if (var13 != 0) {
               this.field_j = param0.field_Y;
@@ -778,7 +778,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
         boolean stackIn_19_0Lifetime1;
         var4 = DungeonAssault.field_K;
         try {
-          oo.field_d = param1;
+          SoundEffectVolumeSettings.field_d = param1;
           var2 = (SoundEffectHandle) (IntroSequenceScreen.field_v.beginBackward(-24172));
           var3 = -72 / ((param0 + 32) / 61);
           while (var2 != null) {
@@ -788,7 +788,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
                 if (!stackIn_19_0) {
                   var2.unlink(false);
                 }
-                var2.field_n.setVolume(128 + oo.field_d * var2.field_l >> 8);
+                var2.field_n.setVolume(128 + SoundEffectVolumeSettings.field_d * var2.field_l >> 8);
                 var2 = (SoundEffectHandle) (DraggableWidgetContainer.field_F.nextBackward(4));
                 return;
               }
@@ -798,7 +798,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
             }
             if (stackIn_19_0 ||
               var4 != 0) {
-              var2.field_n.setVolume(oo.field_d * var2.field_l + 128 >> 8);
+              var2.field_n.setVolume(SoundEffectVolumeSettings.field_d * var2.field_l + 128 >> 8);
             }
             var2 = (SoundEffectHandle) (IntroSequenceScreen.field_v.nextBackward(4));
             if (var4 == 0) {
@@ -816,7 +816,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
               if (!stackIn_19_0Lifetime1) {
                 var2Lifetime1.unlink(false);
               } else {
-                var2Lifetime1.field_n.setVolume(128 + oo.field_d * var2Lifetime1.field_l >> 8);
+                var2Lifetime1.field_n.setVolume(128 + SoundEffectVolumeSettings.field_d * var2Lifetime1.field_l >> 8);
               }
               var2Lifetime1 = (SoundEffectHandle) (DraggableWidgetContainer.field_F.nextBackward(4));
             }

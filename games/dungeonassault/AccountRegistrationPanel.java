@@ -9,7 +9,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private InteractiveWidget field_V;
     private ValidatedTextField field_S;
     static SpriteAnimation[] field_M;
-    private rb field_T;
+    private CheckboxWidget field_T;
     private ValidatedTextField field_R;
     private ValidatedTextField field_L;
     private ValidatedTextField field_O;
@@ -333,7 +333,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
         int var2 = -1;
         if (param0 != -124) {
-          this.field_T = (rb) null;
+          this.field_T = (CheckboxWidget) null;
         }
         try {
           var2 = Integer.parseInt(this.field_S.field_w);
@@ -439,9 +439,9 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_L = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_S = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
-        this.field_T = new rb("", (WidgetEventListener) null, var1 != 0);
-        this.field_N = new InteractiveWidget(ef.field_a, (WidgetEventListener) null);
-        this.field_V = new InteractiveWidget(pp.field_I, (WidgetEventListener) null);
+        this.field_T = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
+        this.field_N = new InteractiveWidget(ConnectionStage.field_a, (WidgetEventListener) null);
+        this.field_V = new InteractiveWidget(MultiStateSpriteButton.field_I, (WidgetEventListener) null);
         this.field_R.field_i = ByteStorage.field_d;
         this.field_O.field_i = MasteryOrbWidget.field_Q;
         this.field_U.field_i = PcmOutputWorker.field_c;
@@ -456,21 +456,21 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_L.setFieldValidator(new MatchingFieldValidator(this.field_L, this.field_K), 10508);
         this.field_S.setFieldValidator(new AgeValidator(this.field_S), 10508);
         this.field_N.field_B = false;
-        this.field_N.field_o = (WidgetRenderer) ((Object) new na());
-        this.field_V.field_o = (WidgetRenderer) ((Object) new oa());
-        this.field_R.field_o = (WidgetRenderer) ((Object) new mc(10000536));
-        mc dupTemp$0 = new mc(10000536);
+        this.field_N.field_o = (WidgetRenderer) ((Object) new SkinnedButtonRenderer());
+        this.field_V.field_o = (WidgetRenderer) ((Object) new TextLinkRenderer());
+        this.field_R.field_o = (WidgetRenderer) ((Object) new TextFieldRenderer(10000536));
+        TextFieldRenderer dupTemp$0 = new TextFieldRenderer(10000536);
         this.field_U.field_o = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_O.field_o = (WidgetRenderer) ((Object) dupTemp$0);
-        this.field_S.field_o = (WidgetRenderer) ((Object) new mc(10000536));
-        this.field_T.field_o = (WidgetRenderer) ((Object) new dk());
-        ic dupTemp$1 = new ic(10000536);
+        this.field_S.field_o = (WidgetRenderer) ((Object) new TextFieldRenderer(10000536));
+        this.field_T.field_o = (WidgetRenderer) ((Object) new CheckboxRenderer());
+        PasswordFieldRenderer dupTemp$1 = new PasswordFieldRenderer(10000536);
         this.field_L.field_o = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_K.field_o = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup((byte) -47), this.getLinkCloseMarkup((byte) -115)}, MenuSelectionInput.field_h, 30496);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(3, mp.field_b, this.field_O, var3, 170);
-        var3 = var3 + (this.addLabeledFieldWithValidationMessage(-96, var3, hp.field_a, "", 170, this.field_U, 20) + 5);
+        var3 = var3 + (this.addLabeledFieldWithValidationMessage(-96, var3, RaiderTypeDefinitions.field_a, "", 170, this.field_U, 20) + 5);
         var3 = var3 + this.addLabeledField(3, RaidPartySelectionDialog.field_r, this.field_K, var3, 170);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(qj.field_a, this.field_L, -126, td.field_b, 170, var3));
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(WeightedCacheEntry.field_B, this.field_R, -123, StateStyledWidget.field_z, 170, var3));

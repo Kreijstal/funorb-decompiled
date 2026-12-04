@@ -248,9 +248,9 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         RuntimeException var3 = null;
         try {
           AgeValidator.field_s = false;
-          cd.field_b = false;
-          if (a.field_n != null &&
-            a.field_n.field_T) {
+          LoginIdentifier.field_b = false;
+          if (IntegerListNode.field_n != null &&
+            IntegerListNode.field_n.field_T) {
             if (param0 == 8) {
               param0 = 2;
               if (!MenuScreen.field_t) {
@@ -272,7 +272,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               if (jd.field_l) {
                 param2 = MusicPatch.field_t;
               }
-              a.field_n.showResult(26889, param2, param0);
+              IntegerListNode.field_n.showResult(26889, param2, param0);
             }
             if (param0 != 256 &&
               param0 != 10 &&
@@ -311,7 +311,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = 116 / ((param1 + 62) / 53);
-          stackIn_1_0 = ef.joinTextRange(0, 39, param0, param0.length);
+          stackIn_1_0 = ConnectionStage.joinTextRange(0, 39, param0, param0.length);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

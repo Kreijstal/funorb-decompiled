@@ -214,7 +214,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               if (!param6) {
                 stackIn_24_0 = TextHotspotBounds.field_n[var12];
               } else {
-                stackIn_24_0 = i.field_t[var12];
+                stackIn_24_0 = SavedRasterState.field_t[var12];
               }
               var13 = stackIn_24_0;
               if (var7_int < var13) {
@@ -445,7 +445,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
           if (var6 != 80) {
             return false;
           }
-          if (qk.field_e[81]) {
+          if (SpriteFrameSkin.field_e[81]) {
             stackIn_15_0 = this.focusPreviousChild(param0, (byte) 71);
           } else {
             stackIn_15_0 = this.focusNextChild((byte) -5, param0);

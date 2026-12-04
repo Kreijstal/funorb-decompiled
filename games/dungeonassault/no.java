@@ -6,7 +6,7 @@ final class no {
     static int field_a;
     static int field_d;
     static String field_b;
-    static ef field_c;
+    static ConnectionStage field_c;
     private static String field_z;
 
     public static void resetStaticState(byte param0) {
@@ -24,6 +24,6 @@ final class no {
         field_e = "You stole from this dragon recently, and they are <%0> more likely to wake if you attempt to do so again!<br>It will be safe to raid here again after: <%1>.<br><br>Do you wish to proceed?";
         field_a = 0;
         field_b = "Once a human knight, now so warped by chaos that his humanity has gone. He wields a wickedly sharp battleaxe and a shield with a blood-red chaos symbol on it. His ornate armour is adorned with the heads of his enemies.";
-        field_c = new ef();
+        field_c = new ConnectionStage();
     }
 }

@@ -9,7 +9,7 @@ final class kj extends IntrusiveNode {
     int field_j;
     static String field_k;
     static String field_i;
-    static wh field_o;
+    static VolumeAdjustedMusicTrack field_o;
 
     final static Object storeBytes(boolean param0, boolean param1, byte[] param2) {
         DirectByteStorage var3 = null;
@@ -63,7 +63,7 @@ final class kj extends IntrusiveNode {
         RuntimeException var2 = null;
         var3 = DungeonAssault.field_K;
         try {
-          DequeWidgetContainer.a(SectorCacheStore.field_d, (byte) 93, ib.field_e, param1, param0, SoundCache.field_d, true);
+          DequeWidgetContainer.a(SectorCacheStore.field_d, (byte) 93, DungeonGridDimensions.field_e, param1, param0, SoundCache.field_d, true);
           for (var2_int = 0; var2_int < SoundCache.field_d; var2_int++) {
             WhirlpoolHasher.field_k[param0 + var2_int] = var2_int;
           }

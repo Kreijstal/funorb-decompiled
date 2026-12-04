@@ -247,7 +247,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         try {
           this.field_O = param0;
           this.field_N = new InteractiveWidget(gl.field_Jb, (WidgetEventListener) null);
-          this.field_N.field_o = (WidgetRenderer) ((Object) new na());
+          this.field_N.field_o = (WidgetRenderer) ((Object) new SkinnedButtonRenderer());
           var7 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(120), this.getAgreementLinkClosingTag(115)}, nj.field_a, 30496);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(MusicPatchNode.field_C, 0, 0, 0, 0, 16777215, -1, 3, 0, MusicPatchNode.field_C.field_H, -1, 2147483647, true);
@@ -275,6 +275,6 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         field_T = new QuickChatParameterType(10, 2, 2, 0);
         field_K = "Raider escapes!";
         field_S = "Hoard";
-        field_M = rb.b(12632256, 8421504, 64);
+        field_M = CheckboxWidget.b(12632256, 8421504, 64);
     }
 }

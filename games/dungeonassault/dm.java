@@ -36,10 +36,10 @@ final class dm {
         return var1;
     }
 
-    final static void a(IntrusiveDeque param0, int[] param1, int param2, int param3, int param4, int param5) {
-        a var6 = null;
+    final static void queueReachableRoomAtDistance(IntrusiveDeque param0, int[] param1, int param2, int param3, int param4, int param5) {
+        IntegerListNode var6 = null;
         RuntimeException var6_ref = null;
-        a var7 = null;
+        IntegerListNode var7 = null;
         int var8 = 0;
         int var9 = 0;
         RuntimeException stackIn_16_0 = null;
@@ -50,22 +50,22 @@ final class dm {
         RuntimeException decompiledCaughtException = null;
         var9 = DungeonAssault.field_K;
         try {
-          if (!bo.field_Jb.isBitSet(param5, (byte) 97)) {
+          if (!SocialContactNode.field_Jb.isBitSet(param5, (byte) 97)) {
             return;
           }
           if (param2 > param1[param4]) {
             return;
           }
           param1[param4] = param2;
-          var6 = new a(param4);
-          var7 = (a) (param0.beginBackward(-24172));
+          var6 = new IntegerListNode(param4);
+          var7 = (IntegerListNode) (param0.beginBackward(-24172));
           var8 = -120 / ((74 - param3) / 46);
           while (var7 != null) {
             if (param1[var7.field_j] <= param2) {
-              var7 = (a) (param0.nextBackward(4));
+              var7 = (IntegerListNode) (param0.nextBackward(4));
               continue;
             }
-            so.insertAdjacentNodeWithIntGuard(60, var7, var6);
+            IntrusiveListLinking.insertAdjacentNodeWithIntGuard(60, var7, var6);
             break;
           }
           if (var7 != null) {

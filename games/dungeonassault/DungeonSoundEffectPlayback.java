@@ -64,7 +64,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
     }
 
     final static void loadRoomEncounterAnimations(int param0, String param1, int param2) {
-        DungeonRoomType var3 = gh.field_i[param2];
+        DungeonRoomType var3 = DungeonRoomDefinitions.field_i[param2];
         if (param0 != 11404) {
           return;
         }
@@ -127,7 +127,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
             return true;
           }
           param2 = param2 & 127;
-          if (wh.field_a <= param2) {
+          if (VolumeAdjustedMusicTrack.field_a <= param2) {
             return false;
           }
           if (param2 >= RoomConstructionOptionWidget.field_R) {
@@ -142,8 +142,8 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
             var8 = (int[]) null;
             DungeonSoundEffectPlayback.blitSpriteWithOpacity(52, -4, (int[]) null, -63, (int[]) null, -53, -87, 107, -97, 7, 14);
           }
-          if (gn.field_d <= param2) {
-            stackIn_28_0 = !(TextHotspotBounds.field_s[param2 - gn.field_d] > param3.field_z);
+          if (TutorialMessagePage.field_d <= param2) {
+            stackIn_28_0 = !(TextHotspotBounds.field_s[param2 - TutorialMessagePage.field_d] > param3.field_z);
             return stackIn_28_0;
           }
           if (uf.field_a > param2) {

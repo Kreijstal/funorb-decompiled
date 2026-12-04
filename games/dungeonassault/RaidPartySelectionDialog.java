@@ -5,12 +5,12 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
     private RgbSprite field_m;
     private RgbSprite field_u;
     private RgbSprite field_n;
-    private pp field_p;
+    private MultiStateSpriteButton field_p;
     private int field_t;
     static DualLinkHashTable field_v;
     static String field_s;
     private int field_q;
-    private pp field_o;
+    private MultiStateSpriteButton field_o;
     static String field_r;
     private String field_w;
 
@@ -29,7 +29,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
             return;
           }
           for (var3_int = 0; var3_int < 8; var3_int++) {
-            var4 = gm.field_d.field_a[var3_int];
+            var4 = DungeonProfileState.field_d.field_a[var3_int];
             if ((var4 == null ||
               255 == var4.field_p) && (null != qd.field_c &&
               qd.field_c[var3_int])) {
@@ -40,7 +40,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
               if (var4.field_p != 255) {
                 var4.field_b = new SpriteAnimationPlayer(var4.field_n.field_e);
               } else {
-                var4.field_b = new SpriteAnimationPlayer(k.field_c);
+                var4.field_b = new SpriteAnimationPlayer(TextTemplateBinding.field_c);
               }
             }
           }
@@ -97,7 +97,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
         }
     }
 
-    final static void a(byte param0, wh param1) {
+    final static void a(byte param0, VolumeAdjustedMusicTrack param1) {
         if (param1 == null) {
           IndexedSpriteState.transitionToMusicTrack(param0 ^ 13, true, (MusicTrack) null, 64, 0);
           return;
@@ -149,7 +149,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
         this.drawRaidPartyPortraits(-64);
         var5 = null;
         if (-1 != this.field_q) {
-          var5 = gm.field_d.field_a[this.field_q];
+          var5 = DungeonProfileState.field_d.field_a[this.field_q];
         }
         DungeonAssaultScreen.drawRaiderStatBars(50 + this.field_k, this.field_j + 136, (Raider) (var5), 0);
         if (var5 != null) {
@@ -162,7 +162,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
         String stackIn_19_0 = null;
         int stackIn_19_1 = 0;
         boolean stackIn_20_2 = false;
-        pp stackIn_39_0 = null;
+        MultiStateSpriteButton stackIn_39_0 = null;
         boolean stackIn_40_1 = false;
         int var2;
         Raider[] var2_ref_hb__;
@@ -181,7 +181,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
             if (no.field_d != 0) {
               var2 = this.findRaiderSlotAt(SoundCache.field_c, 27403, AchievementIconEntry.field_k);
               if (-1 != var2) {
-                var3 = gm.field_d.field_a[var2];
+                var3 = DungeonProfileState.field_d.field_a[var2];
                 if (var3 != null &&
                   255 != var3.field_p) {
                   if (!qd.field_c[var2]) {
@@ -209,7 +209,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
           } else {
             if (0 < AlphaWidgetContainer.field_J &&
               AlphaWidgetContainer.field_J <= 4) {
-              var6 = gm.field_d.field_a;
+              var6 = DungeonProfileState.field_d.field_a;
               var2_ref_hb__ = var6;
               for (var3_int = 0; var6.length > var3_int; var3_int++) {
                 var4 = var6[var3_int];
@@ -224,7 +224,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
               stackIn_19_0 = this.field_w;
               stackIn_19_1 = this.field_t;
               stackIn_20_2 = !(param0);
-              mc.a(stackIn_19_0, stackIn_19_1, stackIn_20_2, qd.field_c);
+              TextFieldRenderer.a(stackIn_19_0, stackIn_19_1, stackIn_20_2, qd.field_c);
             }
           }
         }
@@ -369,9 +369,9 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
           while (var4 < 4) {
             var5 = 83 * var4 + this.field_k + 199;
             var6 = 86 * var3 + (this.field_j + 57);
-            if (gm.field_d.field_a[var2] != null) {
-              gm.field_d.field_a[var2].field_b.drawAnimation(60, var6 + 6, (byte) 102, var5 + 6, 60);
-              DungeonAssaultScreen.drawRaiderStatusIndicators(72 + (var5 - 4), -4 + (var6 + 72), 3, gm.field_d.field_a[var2], 0);
+            if (DungeonProfileState.field_d.field_a[var2] != null) {
+              DungeonProfileState.field_d.field_a[var2].field_b.drawAnimation(60, var6 + 6, (byte) 102, var5 + 6, 60);
+              DungeonAssaultScreen.drawRaiderStatusIndicators(72 + (var5 - 4), -4 + (var6 + 72), 3, DungeonProfileState.field_d.field_a[var2], 0);
               var7 = (int)(64.0 * (ProceduralTextureGenerator.sampleOctaveNoise2D(mo.field_a, 10273 * var2, 0.015625) + 2.0));
               if (var7 < 0) {
                 var7 = 0;
@@ -392,10 +392,10 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
         var4Lifetime1 = 227 + this.field_j;
         for (var5Lifetime1 = 0; var5Lifetime1 < 8; var5Lifetime1++) {
           if (qd.field_c[var5Lifetime1] &&
-            null != gm.field_d.field_a[var5Lifetime1]) {
-            stackIn_30_0 = gm.field_d.field_a[var5Lifetime1];
+            null != DungeonProfileState.field_d.field_a[var5Lifetime1]) {
+            stackIn_30_0 = DungeonProfileState.field_d.field_a[var5Lifetime1];
             ((SpriteAnimationPlayer) (Object) stackIn_30_0.field_b).drawAnimation(84, 6 + var4Lifetime1, (byte) 102, 6 + var3Lifetime1, 84);
-            DungeonAssaultScreen.drawRaiderStatusIndicators(var3Lifetime1 + 96 - 4, var4Lifetime1 + 96 - 4, 3, gm.field_d.field_a[var5Lifetime1], 0);
+            DungeonAssaultScreen.drawRaiderStatusIndicators(var3Lifetime1 + 96 - 4, var4Lifetime1 + 96 - 4, 3, DungeonProfileState.field_d.field_a[var5Lifetime1], 0);
             var3Lifetime1 += 130;
           }
         }
@@ -410,7 +410,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
         var6 = DungeonAssault.field_K;
         super.advanceDialogAnimation((byte) 44);
         var2 = -25 % ((-34 - param0) / 57);
-        var3 = gm.field_d.field_a;
+        var3 = DungeonProfileState.field_d.field_a;
         for (var4 = 0; var4 < var3.length; var4++) {
           var5 = var3[var4];
           if (var5 != null) {

@@ -23,15 +23,15 @@ final class fo {
         int[] var5 = null;
         int var6 = 0;
         int var7 = DungeonAssault.field_K;
-        RgbSprite[] var1 = new RgbSprite[dk.field_d];
-        for (var2 = param0; var2 < dk.field_d; var2++) {
-          var3 = jn.field_k[var2] * jc.field_f[var2];
+        RgbSprite[] var1 = new RgbSprite[CheckboxRenderer.field_d];
+        for (var2 = param0; var2 < CheckboxRenderer.field_d; var2++) {
+          var3 = DialControlRenderer.field_k[var2] * jc.field_f[var2];
           var4 = ub.field_q[var2];
           var5 = new int[var3];
           for (var6 = 0; var6 < var3; var6++) {
             var5[var6] = uo.field_b[nb.bitwiseAnd(255, (int) var4[var6])];
           }
-          var1[var2] = new RgbSprite(FindDragonDialog.field_x, DualLinkHashTable.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], jc.field_f[var2], jn.field_k[var2], var5);
+          var1[var2] = new RgbSprite(FindDragonDialog.field_x, DualLinkHashTable.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], jc.field_f[var2], DialControlRenderer.field_k[var2], var5);
         }
         sb.a(500);
         return var1;
@@ -43,22 +43,22 @@ final class fo {
         if (param0 >= -124) {
           field_c = (int[]) null;
         }
-        if (param1 < ib.field_d * (-1 + ib.field_j)) {
-          var2 = ib.field_j * (param1 / (-1 + ib.field_j)) + param1 % (-1 + ib.field_j);
+        if (param1 < DungeonGridDimensions.field_d * (-1 + DungeonGridDimensions.field_j)) {
+          var2 = DungeonGridDimensions.field_j * (param1 / (-1 + DungeonGridDimensions.field_j)) + param1 % (-1 + DungeonGridDimensions.field_j);
           var3 = 1 + var2;
         } else {
-          var2 = -(ib.field_d * (-1 + ib.field_j)) + param1;
-          var3 = var2 + ib.field_j;
+          var2 = -(DungeonGridDimensions.field_d * (-1 + DungeonGridDimensions.field_j)) + param1;
+          var3 = var2 + DungeonGridDimensions.field_j;
         }
         int var4 = ue.field_j[var2];
         int var5 = ue.field_j[var3];
         if (var5 != var4) {
-          bo.field_Jb.setBit(param1, -116);
+          SocialContactNode.field_Jb.setBit(param1, -116);
           UiWidget.a(var5, (byte) -113, var4);
         }
     }
 
     static {
-        field_c = rb.b(16777215, 8421504, 64);
+        field_c = CheckboxWidget.b(16777215, 8421504, 64);
     }
 }

@@ -65,7 +65,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
         String var17_ref_StringLifetime1;
         var19 = DungeonAssault.field_K;
         NormalMappedRenderTargetStack.saveRenderTarget();
-        var21 = jn.a(this.field_k.field_G, new int[]{param1}, -102, ChatMessage.field_b);
+        var21 = DialControlRenderer.a(this.field_k.field_G, new int[]{param1}, -102, ChatMessage.field_b);
         var3 = var21;
         var4 = null;
         var5 = null;
@@ -100,9 +100,9 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
           var22 = this.field_k.field_d;
           var16_ref_String = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var22[0]}, SoundCache.field_g, 30496);
           var17_ref_String = InteractiveWidget.field_H.substituteNamedPlaceholders(StandardContentDialog.substituteIndexedPlaceholders(new String[]{var14_ref_String}, var22[1], 30496), (byte) -48);
-          var24 = jn.a(var16_ref_String, new int[]{param1}, -118, ChatMessage.field_b);
+          var24 = DialControlRenderer.a(var16_ref_String, new int[]{param1}, -118, ChatMessage.field_b);
           var4 = var24;
-          var23 = jn.a(var17_ref_String, new int[]{param1}, -75, ChatMessage.field_b);
+          var23 = DialControlRenderer.a(var17_ref_String, new int[]{param1}, -75, ChatMessage.field_b);
           var5 = var23;
           var9 = var9 + ChatMessage.field_b.field_H * (var23.length + (var24.length + 2));
           if (var11 != 0) {
@@ -114,8 +114,8 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
           var25 = this.field_k.field_D[var14];
           var17_ref_StringLifetime1 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var25[0]}, EditableTextField.field_J, 30496);
           var18_ref_String = InteractiveWidget.field_H.substituteNamedPlaceholders(StandardContentDialog.substituteIndexedPlaceholders(new String[]{var15_ref_String}, var25[1], 30496), (byte) -48);
-          var6[var14] = jn.a(var17_ref_StringLifetime1, new int[]{param1}, -80, ChatMessage.field_b);
-          var7[var14] = jn.a(var18_ref_String, new int[]{param1}, IntrusiveDeque.bitwiseXor(param0, -16777100), ChatMessage.field_b);
+          var6[var14] = DialControlRenderer.a(var17_ref_StringLifetime1, new int[]{param1}, -80, ChatMessage.field_b);
+          var7[var14] = DialControlRenderer.a(var18_ref_String, new int[]{param1}, IntrusiveDeque.bitwiseXor(param0, -16777100), ChatMessage.field_b);
           var9 = var9 + (2 + var6[var14].length + var7[var14].length) * ChatMessage.field_b.field_H;
         }
         if (var12 != 0) {
@@ -234,7 +234,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
           var13 = this.field_k.field_C;
           var14 = var13[0];
           var15 = InteractiveWidget.field_H.substituteNamedPlaceholders(StandardContentDialog.substituteIndexedPlaceholders(new String[]{var6_ref_String}, var13[1], 30496), (byte) -48);
-          var16 = jn.a("<col=178B8B>" + var14 + "</col> - " + var15, new int[]{200}, -94, DungeonOverviewScreen.field_v);
+          var16 = DialControlRenderer.a("<col=178B8B>" + var14 + "</col> - " + var15, new int[]{200}, -94, DungeonOverviewScreen.field_v);
           var2 = var16;
           var4 = var4 + DungeonOverviewScreen.field_v.field_H * (1 + var16.length);
         }
@@ -243,7 +243,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
           var17 = this.field_k.field_k[var6];
           var18 = var17[0];
           var19 = InteractiveWidget.field_H.substituteNamedPlaceholders(StandardContentDialog.substituteIndexedPlaceholders(new String[]{var7_ref_String}, var17[1], 30496), (byte) -48);
-          var3[var6] = jn.a("<col=FF8000>" + var18 + "</col> - " + var19, new int[]{200}, -95, DungeonOverviewScreen.field_v);
+          var3[var6] = DialControlRenderer.a("<col=FF8000>" + var18 + "</col> - " + var19, new int[]{200}, -95, DungeonOverviewScreen.field_v);
           var4 = var4 + DungeonOverviewScreen.field_v.field_H * (1 + var3[var6].length);
         }
         RgbSprite var20 = new RgbSprite(200, var4);
@@ -283,7 +283,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
         field_j = null;
     }
 
-    final static void a(qk param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, qk param11, int param12, int param13, int param14, int param15, BitmapFont param16, qk param17, int param18, BitmapFont param19, int param20) {
+    final static void a(SpriteFrameSkin param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, SpriteFrameSkin param11, int param12, int param13, int param14, int param15, BitmapFont param16, SpriteFrameSkin param17, int param18, BitmapFont param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;

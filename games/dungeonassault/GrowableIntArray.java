@@ -138,7 +138,7 @@ final class GrowableIntArray {
           }
           if (var7 > 0 &&
             var6 > 0) {
-            SecondaryNodeDequeIterator.a(var4_int, 0, (byte) 104, var6, var9, param1.field_B, var5, var7, SoftwareRasterizer.field_b, var8);
+            SecondaryNodeDequeIterator.darkenRgbWithSpriteMask(var4_int, 0, (byte) 104, var6, var9, param1.field_B, var5, var7, SoftwareRasterizer.field_b, var8);
             return;
           }
           return;
@@ -229,7 +229,7 @@ final class GrowableIntArray {
             ArchiveSourceManager.field_i = CombatState.field_x;
             if (0 > GuestPlayConfirmationForm.field_M) {
               for (var2 = 0; var2 < 112; var2++) {
-                qk.field_e[var2] = false;
+                SpriteFrameSkin.field_e[var2] = false;
               }
               GuestPlayConfirmationForm.field_M = dl.field_b;
             } else {
@@ -237,10 +237,10 @@ final class GrowableIntArray {
                 var2 = RaiderRecruitmentScreen.field_r[dl.field_b];
                 dl.field_b = 127 & dl.field_b + 1;
                 if (0 <= var2) {
-                  qk.field_e[var2] = true;
+                  SpriteFrameSkin.field_e[var2] = true;
                   continue;
                 }
-                qk.field_e[~var2] = false;
+                SpriteFrameSkin.field_e[~var2] = false;
               }
             }
             if (param0 <= 28) {

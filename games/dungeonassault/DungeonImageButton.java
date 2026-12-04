@@ -10,7 +10,7 @@ class DungeonImageButton extends DungeonWidget {
     int field_C;
     static String field_D;
     static String field_J;
-    static qk field_G;
+    static SpriteFrameSkin field_G;
     static RgbSprite field_A;
     RgbSprite field_z;
     RgbSprite field_I;
@@ -46,7 +46,7 @@ class DungeonImageButton extends DungeonWidget {
         int var10;
         int var11;
         int var12;
-        cf var13;
+        SoundEffect var13;
         int var7Lifetime1;
         int var8Lifetime1;
         int var9Lifetime1;
@@ -55,11 +55,11 @@ class DungeonImageButton extends DungeonWidget {
         int var10Lifetime2;
         int var10Lifetime3;
         int var11Lifetime1;
-        cf var13Lifetime1;
-        cf var13Lifetime2;
-        cf var13Lifetime3;
-        cf var13Lifetime4;
-        cf var13Lifetime5;
+        SoundEffect var13Lifetime1;
+        SoundEffect var13Lifetime2;
+        SoundEffect var13Lifetime3;
+        SoundEffect var13Lifetime4;
+        SoundEffect var13Lifetime5;
         var12 = DungeonAssault.field_K;
         if (!this.field_F) {
           return;
@@ -71,8 +71,8 @@ class DungeonImageButton extends DungeonWidget {
           if (param1 == 8187) {
             return;
           }
-          var13 = (cf) null;
-          DungeonImageButton.playDungeonSoundEffect(31, (cf) null);
+          var13 = (SoundEffect) null;
+          DungeonImageButton.playDungeonSoundEffect(31, (SoundEffect) null);
           return;
         }
         if (this.field_B) {
@@ -103,8 +103,8 @@ class DungeonImageButton extends DungeonWidget {
           if (param1 == 8187) {
             return;
           }
-          var13Lifetime1 = (cf) null;
-          DungeonImageButton.playDungeonSoundEffect(31, (cf) null);
+          var13Lifetime1 = (SoundEffect) null;
+          DungeonImageButton.playDungeonSoundEffect(31, (SoundEffect) null);
           return;
         }
         if (0 < var8) {
@@ -124,8 +124,8 @@ class DungeonImageButton extends DungeonWidget {
           if (param1 == 8187) {
             return;
           }
-          var13Lifetime2 = (cf) null;
-          DungeonImageButton.playDungeonSoundEffect(31, (cf) null);
+          var13Lifetime2 = (SoundEffect) null;
+          DungeonImageButton.playDungeonSoundEffect(31, (SoundEffect) null);
           return;
         }
         if (this != ProgressDialog.field_ob) {
@@ -156,8 +156,8 @@ class DungeonImageButton extends DungeonWidget {
           if (param1 == 8187) {
             return;
           }
-          var13Lifetime3 = (cf) null;
-          DungeonImageButton.playDungeonSoundEffect(31, (cf) null);
+          var13Lifetime3 = (SoundEffect) null;
+          DungeonImageButton.playDungeonSoundEffect(31, (SoundEffect) null);
           return;
         }
         if (0 >= var8Lifetime1) {
@@ -165,8 +165,8 @@ class DungeonImageButton extends DungeonWidget {
           if (param1 == 8187) {
             return;
           }
-          var13Lifetime4 = (cf) null;
-          DungeonImageButton.playDungeonSoundEffect(31, (cf) null);
+          var13Lifetime4 = (SoundEffect) null;
+          DungeonImageButton.playDungeonSoundEffect(31, (SoundEffect) null);
           return;
         }
         if (this != ProgressDialog.field_ob) {
@@ -185,15 +185,15 @@ class DungeonImageButton extends DungeonWidget {
         if (param1 == 8187) {
           return;
         }
-        var13Lifetime5 = (cf) null;
-        DungeonImageButton.playDungeonSoundEffect(31, (cf) null);
+        var13Lifetime5 = (SoundEffect) null;
+        DungeonImageButton.playDungeonSoundEffect(31, (SoundEffect) null);
         return;
     }
 
-    final static DungeonSoundEffectPlayback playDungeonSoundEffect(int param0, cf param1) {
+    final static DungeonSoundEffectPlayback playDungeonSoundEffect(int param0, SoundEffect param1) {
         SoundEffectHandle var2 = null;
         RuntimeException var2_ref = null;
-        cf var3 = null;
+        SoundEffect var3 = null;
         DungeonSoundEffectPlayback stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -201,10 +201,10 @@ class DungeonImageButton extends DungeonWidget {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 64) {
-            var3 = (cf) null;
-            DungeonImageButton.playDungeonSoundEffect(119, (cf) null);
+            var3 = (SoundEffect) null;
+            DungeonImageButton.playDungeonSoundEffect(119, (SoundEffect) null);
           }
-          var2 = cf.a(100, param1.field_e, param1.field_a);
+          var2 = SoundEffect.playSoundEffectSample(100, param1.field_e, param1.field_a);
           stackIn_3_0 = new DungeonSoundEffectPlayback(var2, param1.field_a);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -301,7 +301,7 @@ class DungeonImageButton extends DungeonWidget {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param1) {
-            field_G = (qk) null;
+            field_G = (SpriteFrameSkin) null;
           }
           var2_int = uj.a(param0, 37, RaiderDefinition.field_j);
           var3 = ProxyAuthenticationRequiredException.field_e[var2_int];

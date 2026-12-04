@@ -172,7 +172,7 @@ final class TriangleMesh {
             if (var7Lifetime2 != null) {
               var2_int = WeightedCacheEntry.field_x * (var7Lifetime2.field_E + 60) / am.field_g;
               var3 = -30 + var2_int;
-              if (!oo.field_a) {
+              if (!SoundEffectVolumeSettings.field_a) {
                 IndexedParticleEmitter.a((var7Lifetime2.field_E - var3) * 256 / 30, 65280, var3 * -256 / 30, 199, 245, var7Lifetime2);
               } else {
                 IndexedParticleEmitter.a(-256 * var3 / 30, param0 + 65035, (-var3 + var7Lifetime2.field_E) * 256 / 30, 199, 245, var7Lifetime2);
@@ -283,7 +283,7 @@ final class TriangleMesh {
         this.field_a = var4;
     }
 
-    final static int a(boolean param0, cd param1, cd param2) {
+    final static int a(boolean param0, LoginIdentifier param1, LoginIdentifier param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;

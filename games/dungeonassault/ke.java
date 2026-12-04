@@ -22,7 +22,7 @@ final class ke {
     final static void snapshotPointerInput(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
-        var1 = ib.field_f;
+        var1 = DungeonGridDimensions.field_f;
         synchronized (var1) {
           ChatMessage.field_g = ua.field_a;
           RaiderDetailsTooltip.field_m = RaiderDetailsTooltip.field_m + 1;
@@ -37,13 +37,13 @@ final class ke {
         }
     }
 
-    final static pp a(int param0, byte param1, RgbSprite param2, int param3) {
+    final static MultiStateSpriteButton a(int param0, byte param1, RgbSprite param2, int param3) {
         RgbSprite var4 = null;
         RuntimeException var4_ref = null;
         RgbSprite var5 = null;
         RgbSprite var6 = null;
         RgbSprite var7 = null;
-        pp stackIn_3_0 = null;
+        MultiStateSpriteButton stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -61,9 +61,9 @@ final class ke {
           if (param1 > -108) {
             field_e = -70;
           }
-          var7 = rb.a(32, param2, 8421631, (byte) 117);
+          var7 = CheckboxWidget.a(32, param2, 8421631, (byte) 117);
           NormalMappedRenderTargetStack.restoreRenderTarget();
-          stackIn_3_0 = new pp(var4, var5, var6, var7, param3, param0);
+          stackIn_3_0 = new MultiStateSpriteButton(var4, var5, var6, var7, param3, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

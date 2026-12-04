@@ -84,37 +84,37 @@ class DualLinkNode extends IntrusiveNode {
 
     final static void initializeTutorialMessagePages(int param0) {
         ModalDialog.field_K = new TextTemplateVariables(InteractiveWidget.field_H);
-        le.field_b = new gn[25][];
-        le.field_b[0] = SoundCache.a(-27711, new String[][]{RichTextWidget.field_J, QuickChatPhraseDefinition.field_C});
-        le.field_b[1] = SoundCache.a(-27711, new String[][]{rl.field_e, DiskArchiveRequest.field_J});
+        DungeonTutorialPages.field_b = new TutorialMessagePage[25][];
+        DungeonTutorialPages.field_b[0] = SoundCache.a(-27711, new String[][]{RichTextWidget.field_J, QuickChatPhraseDefinition.field_C});
+        DungeonTutorialPages.field_b[1] = SoundCache.a(-27711, new String[][]{rl.field_e, DiskArchiveRequest.field_J});
         int var1 = -50 % ((30 - param0) / 40);
-        le.field_b[2] = SoundCache.a(-27711, new String[][]{DungeonBuilderScreen.field_J, ArchiveSourceManager.field_f, KeyboardInput.field_a, RaiderDefinition.field_y});
-        le.field_b[3] = SoundCache.a(-27711, new String[][]{pp.field_E, DungeonWidgetContainer.field_C});
-        le.field_b[4] = SoundCache.a(-27711, new String[][]{WeightedLruCache.field_b, MusicPatchNode.field_q, PlayerDungeonProfile.field_d, le.field_c});
-        le.field_b[5] = SoundCache.a(-27711, new String[][]{ViewportSizingController.field_m, MusicPatchNode.field_q, ka.field_d});
-        le.field_b[6] = SoundCache.a(-27711, new String[][]{rl.field_i, PlayerDungeonProfile.field_d, le.field_c});
-        le.field_b[7] = SoundCache.a(-27711, new String[][]{SocketArchiveNetworkClient.field_C, MusicPatchNode.field_F, MouseWheelInput.field_f, field_j});
-        le.field_b[8] = SoundCache.a(-27711, new String[][]{ArchiveNetworkClient.field_t, ka.field_d});
-        le.field_b[9] = SoundCache.a(-27711, new String[][]{SpriteAnimation.field_e, PcmOutputWorker.field_f});
-        le.field_b[10] = SoundCache.a(-27711, new String[][]{RaiderSelectionWidget.field_O});
-        le.field_b[11] = SoundCache.a(-27711, new String[][]{FullscreenFocusCanvas.field_j});
-        le.field_b[12] = SoundCache.a(-27711, new String[][]{EditableTextField.field_S});
-        le.field_b[13] = SoundCache.a(-27711, new String[][]{ProxyAuthenticationRequiredException.field_c});
-        le.field_b[14] = SoundCache.a(-27711, new String[][]{ProxySocketConnector.field_j});
-        le.field_b[15] = SoundCache.a(-27711, new String[][]{ArchiveProvider.field_e});
-        le.field_b[16] = SoundCache.a(-27711, new String[][]{AsyncUrlDownload.field_m});
-        le.field_b[17] = SoundCache.a(-27711, new String[][]{MidiPcmStream.field_M});
-        le.field_b[18] = SoundCache.a(-27711, new String[][]{TriangleMesh.field_E, LabeledWidgetContainer.field_O});
-        le.field_b[19] = SoundCache.a(-27711, new String[][]{TextLineMetrics.field_e, uo.field_g});
-        le.field_b[20] = SoundCache.a(-27711, new String[][]{DefaultTextWidgetRenderer.field_n, fj.field_a, k.field_a});
-        le.field_b[21] = SoundCache.a(-27711, new String[][]{rn.field_g});
-        le.field_b[22] = SoundCache.a(-27711, new String[][]{GameAppletShell.field_e});
-        le.field_b[23] = SoundCache.a(-27711, new String[][]{ArchiveRequest.field_A, qd.field_e, BufferedSocket.field_k, ByteStorage.field_b});
-        le.field_b[24] = SoundCache.a(-27711, new String[][]{SocketArchiveNetworkClient.field_A});
-        if (!(kd.field_c <= 25)) {
-          kd.field_c = 0;
+        DungeonTutorialPages.field_b[2] = SoundCache.a(-27711, new String[][]{DungeonBuilderScreen.field_J, ArchiveSourceManager.field_f, KeyboardInput.field_a, RaiderDefinition.field_y});
+        DungeonTutorialPages.field_b[3] = SoundCache.a(-27711, new String[][]{MultiStateSpriteButton.field_E, DungeonWidgetContainer.field_C});
+        DungeonTutorialPages.field_b[4] = SoundCache.a(-27711, new String[][]{WeightedLruCache.field_b, MusicPatchNode.field_q, PlayerDungeonProfile.field_d, DungeonTutorialPages.field_c});
+        DungeonTutorialPages.field_b[5] = SoundCache.a(-27711, new String[][]{ViewportSizingController.field_m, MusicPatchNode.field_q, ka.field_d});
+        DungeonTutorialPages.field_b[6] = SoundCache.a(-27711, new String[][]{rl.field_i, PlayerDungeonProfile.field_d, DungeonTutorialPages.field_c});
+        DungeonTutorialPages.field_b[7] = SoundCache.a(-27711, new String[][]{SocketArchiveNetworkClient.field_C, MusicPatchNode.field_F, MouseWheelInput.field_f, field_j});
+        DungeonTutorialPages.field_b[8] = SoundCache.a(-27711, new String[][]{ArchiveNetworkClient.field_t, ka.field_d});
+        DungeonTutorialPages.field_b[9] = SoundCache.a(-27711, new String[][]{SpriteAnimation.field_e, PcmOutputWorker.field_f});
+        DungeonTutorialPages.field_b[10] = SoundCache.a(-27711, new String[][]{RaiderSelectionWidget.field_O});
+        DungeonTutorialPages.field_b[11] = SoundCache.a(-27711, new String[][]{FullscreenFocusCanvas.field_j});
+        DungeonTutorialPages.field_b[12] = SoundCache.a(-27711, new String[][]{EditableTextField.field_S});
+        DungeonTutorialPages.field_b[13] = SoundCache.a(-27711, new String[][]{ProxyAuthenticationRequiredException.field_c});
+        DungeonTutorialPages.field_b[14] = SoundCache.a(-27711, new String[][]{ProxySocketConnector.field_j});
+        DungeonTutorialPages.field_b[15] = SoundCache.a(-27711, new String[][]{ArchiveProvider.field_e});
+        DungeonTutorialPages.field_b[16] = SoundCache.a(-27711, new String[][]{AsyncUrlDownload.field_m});
+        DungeonTutorialPages.field_b[17] = SoundCache.a(-27711, new String[][]{MidiPcmStream.field_M});
+        DungeonTutorialPages.field_b[18] = SoundCache.a(-27711, new String[][]{TriangleMesh.field_E, LabeledWidgetContainer.field_O});
+        DungeonTutorialPages.field_b[19] = SoundCache.a(-27711, new String[][]{TextLineMetrics.field_e, uo.field_g});
+        DungeonTutorialPages.field_b[20] = SoundCache.a(-27711, new String[][]{DefaultTextWidgetRenderer.field_n, fj.field_a, TextTemplateBinding.field_a});
+        DungeonTutorialPages.field_b[21] = SoundCache.a(-27711, new String[][]{rn.field_g});
+        DungeonTutorialPages.field_b[22] = SoundCache.a(-27711, new String[][]{GameAppletShell.field_e});
+        DungeonTutorialPages.field_b[23] = SoundCache.a(-27711, new String[][]{ArchiveRequest.field_A, qd.field_e, BufferedSocket.field_k, ByteStorage.field_b});
+        DungeonTutorialPages.field_b[24] = SoundCache.a(-27711, new String[][]{SocketArchiveNetworkClient.field_A});
+        if (!(DungeonAssetInitialization.field_c <= 25)) {
+          DungeonAssetInitialization.field_c = 0;
         }
-        uo.field_f = le.field_b[kd.field_c];
+        uo.field_f = DungeonTutorialPages.field_b[DungeonAssetInitialization.field_c];
         if (!(RaiderDetailsTooltip.field_d <= uo.field_f.length)) {
           RaiderDetailsTooltip.field_d = 0;
         }
@@ -242,15 +242,15 @@ class DualLinkNode extends IntrusiveNode {
         }
     }
 
-    final static bo findFriendByName(String param0, byte param1) {
+    final static SocialContactNode findFriendByName(String param0, byte param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
-        bo var3 = null;
+        SocialContactNode var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
-        bo stackIn_16_0 = null;
+        SocialContactNode stackIn_16_0 = null;
         Object stackIn_21_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
@@ -272,7 +272,7 @@ class DualLinkNode extends IntrusiveNode {
           if (var2 == null) {
             return null;
           }
-          var3 = (bo) (RaidPartySelectionDialog.field_v.findByKey((byte) 125, (long)var2.hashCode()));
+          var3 = (SocialContactNode) (RaidPartySelectionDialog.field_v.findByKey((byte) 125, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_Hb);
             var4 = jm.normalizeDisplayName((byte) 59, var7);
@@ -280,14 +280,14 @@ class DualLinkNode extends IntrusiveNode {
               stackIn_16_0 = var3;
               return stackIn_16_0;
             }
-            var3 = (bo) (RaidPartySelectionDialog.field_v.nextEntryWithMatchingKey((byte) 5));
+            var3 = (SocialContactNode) (RaidPartySelectionDialog.field_v.nextEntryWithMatchingKey((byte) 5));
           }
           if (param1 == -47) {
             return null;
           }
           DualLinkNode.clearDualLinkNodeStatics((byte) 52);
           stackIn_21_0 = null;
-          return (bo) (stackIn_21_0);
+          return (SocialContactNode) (stackIn_21_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;

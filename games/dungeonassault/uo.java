@@ -8,7 +8,7 @@ final class uo {
     static String[] field_g;
     static int[] field_b;
     static int[] field_c;
-    static gn[] field_f;
+    static TutorialMessagePage[] field_f;
     static String field_e;
     static RgbSprite field_a;
 
@@ -40,7 +40,7 @@ final class uo {
             uo.a(false, 29, true, -7, 35, false);
           }
           param1 = TextLineMetrics.replaceCharacter('_', param1, 3, "");
-          var3 = sh.a((byte) -121, param1);
+          var3 = sh.reverseText((byte) -121, param1);
           stackIn_7_0 = (param2.indexOf(param1) != -1) || (param2.indexOf(var3) != -1);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -160,14 +160,14 @@ final class uo {
               var6 = new SectorCacheStore(255, AnimatedTooltipDisplay.field_x, new BufferedRandomAccessFile(ByteArrayPoolSupport.field_f.field_q, 12000, 0), 2097152);
             }
             if (AnimatedTooltipDisplay.field_x != null) {
-              if (null == cf.field_c) {
-                cf.field_c = new BufferedRandomAccessFile[ByteArrayPoolSupport.field_f.field_v.length];
+              if (null == SoundEffect.field_c) {
+                SoundEffect.field_c = new BufferedRandomAccessFile[ByteArrayPoolSupport.field_f.field_v.length];
               }
-              if (null == cf.field_c[param3]) {
-                cf.field_c[param3] = new BufferedRandomAccessFile(ByteArrayPoolSupport.field_f.field_v[param3], 12000, 0);
+              if (null == SoundEffect.field_c[param3]) {
+                SoundEffect.field_c[param3] = new BufferedRandomAccessFile(ByteArrayPoolSupport.field_f.field_v[param3], 12000, 0);
                 ByteArrayPoolSupport.field_f.field_v[param3] = null;
               }
-              var7 = new SectorCacheStore(param3, AnimatedTooltipDisplay.field_x, cf.field_c[param3], 2097152);
+              var7 = new SectorCacheStore(param3, AnimatedTooltipDisplay.field_x, SoundEffect.field_c[param3], 2097152);
             }
             var8 = ArchiveLoadStep.field_r.getOrCreateArchiveSource(param5, 4210752, param3, (SectorCacheStore) (var6), (SectorCacheStore) (var7));
             if (param4 != 27847) {

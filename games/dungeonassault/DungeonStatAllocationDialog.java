@@ -2,9 +2,9 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class DungeonStatAllocationDialog extends DungeonModalDialog {
-    private pp field_m;
+    private MultiStateSpriteButton field_m;
     private String field_p;
-    private pp field_r;
+    private MultiStateSpriteButton field_r;
     boolean field_s;
     private int field_q;
     static int field_t;
@@ -41,7 +41,7 @@ final class DungeonStatAllocationDialog extends DungeonModalDialog {
           }
           SoftwareRasterizer.clearRaster();
           MouseWheelInput.field_d = 0;
-          SecondaryNodeDequeIterator.a(param0 ^ -439027613);
+          SecondaryNodeDequeIterator.drawStartupLogoMeshes(param0 ^ -439027613);
           var2 = var1.copy();
           for (var3 = 0; var3 < 15; var3++) {
             var2.drawSilhouette(-2, -2, 16777215);

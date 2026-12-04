@@ -236,7 +236,7 @@ abstract class DungeonAssaultScreen {
         if (param0 <= param1) {
           return null;
         }
-        return new StatusEffectIndicator(StandardContentDialog.substituteIndexedPlaceholders(new String[]{param2, Integer.toString(param0 - param1)}, so.field_a, 30496), param3, 65280);
+        return new StatusEffectIndicator(StandardContentDialog.substituteIndexedPlaceholders(new String[]{param2, Integer.toString(param0 - param1)}, IntrusiveListLinking.field_a, 30496), param3, 65280);
     }
 
     void releaseScreenResources() {
@@ -294,7 +294,7 @@ abstract class DungeonAssaultScreen {
         if (var7 < 0) {
           var7 = 0;
         }
-        var8 = DungeonAssaultScreen.createStatDifferenceIndicator(var4, param0.field_n.field_m, qk.field_d, ue.field_i[0]);
+        var8 = DungeonAssaultScreen.createStatDifferenceIndicator(var4, param0.field_n.field_m, SpriteFrameSkin.field_d, ue.field_i[0]);
         if (var8 != null) {
           incrementValue$0 = var3;
           var3++;
@@ -715,7 +715,7 @@ abstract class DungeonAssaultScreen {
         if (var6 < 0) {
           var6 = 0;
         }
-        var10 = DungeonAssaultScreen.createStatDifferenceIndicator(var6, param0.field_h.field_A, qk.field_d, ue.field_i[0]);
+        var10 = DungeonAssaultScreen.createStatDifferenceIndicator(var6, param0.field_h.field_A, SpriteFrameSkin.field_d, ue.field_i[0]);
         if (var10 != null) {
           incrementValue$0 = var5;
           var5++;

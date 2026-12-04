@@ -356,8 +356,8 @@ final class HuffmanDecoder {
         var8 = DungeonAssault.field_K;
         try {
           DropTargetWidgetContainer.field_G = false;
-          ao.field_o = param0;
-          hi.field_c.setScrollbarRange(4973, -10 + ao.field_o);
+          DeferredGamePacket.field_o = param0;
+          hi.field_c.setScrollbarRange(4973, -10 + DeferredGamePacket.field_o);
           if (9 < hi.field_c.field_H) {
             hi.field_c.field_H = 9;
           }
@@ -395,7 +395,7 @@ final class HuffmanDecoder {
           for (var6Lifetime1 = 0; param4.length > var6Lifetime1; var6Lifetime1++) {
             param4[var6Lifetime1].field_b = param1 + var6Lifetime1;
             fb.field_d[var6Lifetime1] = param4[var6Lifetime1];
-            if (le.a(TextFieldValidator.field_j, fb.field_d[var6Lifetime1].field_i, param2 ^ -127)) {
+            if (DungeonTutorialPages.haveSameNormalizedName(TextFieldValidator.field_j, fb.field_d[var6Lifetime1].field_i, param2 ^ -127)) {
               MenuScreen.field_y = var6Lifetime1 + vd.field_a;
               var5_intLifetime1 = 1;
             }
@@ -440,8 +440,8 @@ final class HuffmanDecoder {
         var8 = DungeonAssault.field_K;
         try {
           DropTargetWidgetContainer.field_G = false;
-          ao.field_o = param0;
-          hi.field_c.setScrollbarRange(4973, -10 + ao.field_o);
+          DeferredGamePacket.field_o = param0;
+          hi.field_c.setScrollbarRange(4973, -10 + DeferredGamePacket.field_o);
           if (9 < hi.field_c.field_H) {
             hi.field_c.field_H = 9;
           }
@@ -479,7 +479,7 @@ final class HuffmanDecoder {
           for (var6Lifetime1 = 0; param4.length > var6Lifetime1; var6Lifetime1++) {
             param4[var6Lifetime1].field_b = param1 + var6Lifetime1;
             fb.field_d[var6Lifetime1] = param4[var6Lifetime1];
-            if (le.a(TextFieldValidator.field_j, fb.field_d[var6Lifetime1].field_i, param2 ^ -127)) {
+            if (DungeonTutorialPages.haveSameNormalizedName(TextFieldValidator.field_j, fb.field_d[var6Lifetime1].field_i, param2 ^ -127)) {
               MenuScreen.field_y = var6Lifetime1 + vd.field_a;
               var5_intLifetime1 = 1;
             }

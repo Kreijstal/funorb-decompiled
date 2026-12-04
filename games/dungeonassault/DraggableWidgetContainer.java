@@ -244,7 +244,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
 
     final static void f(byte param0) {
         InsetIconLabelRenderer.field_s = 10;
-        jn.field_c = false;
+        DialControlRenderer.field_c = false;
         ke.field_b = vd.field_a;
         if (param0 != 100) {
           return;
@@ -257,16 +257,16 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if (IntHashTable.field_c.position >= param1) {
             return true;
           }
-          if (null == sp.field_c) {
+          if (null == GameSocketState.field_c) {
             return false;
           }
-          int var2_int = sp.field_c.availableBytes(0);
+          int var2_int = GameSocketState.field_c.availableBytes(0);
           if (0 < var2_int) {
             if (-IntHashTable.field_c.position + param1 < var2_int) {
               var2_int = -IntHashTable.field_c.position + param1;
             }
-            sp.field_c.readFully(IntHashTable.field_c.payload, false, var2_int, IntHashTable.field_c.position);
-            EmailFormatValidator.field_o = kd.correctedCurrentTimeMillis(param0 ^ 15127);
+            GameSocketState.field_c.readFully(IntHashTable.field_c.payload, false, var2_int, IntHashTable.field_c.position);
+            EmailFormatValidator.field_o = DungeonAssetInitialization.correctedCurrentTimeMillis(param0 ^ 15127);
             IntHashTable.field_c.position = IntHashTable.field_c.position + var2_int;
             if (!(param1 <= IntHashTable.field_c.position)) {
               return false;

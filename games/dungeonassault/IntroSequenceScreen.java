@@ -63,7 +63,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
         ModalDialog.field_O.field_ic.field_ob = ModalDialog.field_O.field_Tb.field_L.field_y;
         ModalDialog.field_O.field_Tb.field_ob = ModalDialog.field_O.field_Tb.field_L.field_y;
         ModalDialog.field_O.field_ob = ModalDialog.field_O.field_Tb.field_L.field_y;
-        ub.field_i = new TexturedTitleSprite(IntrusiveNode.field_c, var1, ag.field_c);
+        ub.field_i = new TexturedTitleSprite(IntrusiveNode.field_c, var1, MasteryOrbTheme.field_c);
         WidgetTreeNode.field_Y = new TexturedTitleSprite(IntrusiveNode.field_c, var1, ml.field_b);
         RaidSetupAndResultsDialog.field_B = false;
     }
@@ -115,8 +115,8 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
     }
 
     final void initializeScreen(boolean param0) {
-        wh var3 = (wh) null;
-        RaidPartySelectionDialog.a((byte) 121, (wh) null);
+        VolumeAdjustedMusicTrack var3 = (VolumeAdjustedMusicTrack) null;
+        RaidPartySelectionDialog.a((byte) 121, (VolumeAdjustedMusicTrack) null);
         OverheadDungeonViewport.field_g = 256;
         ub.field_p = 0;
     }
@@ -192,8 +192,8 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
         if (GuestPlayConfirmationForm.field_K.field_w < GuestPlayConfirmationForm.field_K.field_g) {
           for (var2 = 0; var2 < ResizableModalDialog.field_db.length; var2++) {
             if (ResizableModalDialog.field_db[var2] == GuestPlayConfirmationForm.field_K.field_w &&
-              var2 < u.field_T.length) {
-              DungeonImageButton.playDungeonSoundEffect(64, u.field_T[var2]);
+              var2 < RaiderTypeImageButton.field_T.length) {
+              DungeonImageButton.playDungeonSoundEffect(64, RaiderTypeImageButton.field_T[var2]);
             }
           }
           return;
@@ -294,7 +294,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
         GuestPlayConfirmationForm.field_K.field_w = 0;
         var57[4] = 3840;
         RegistrationAgreementPane.a(0.0f, 0.0f, -7788, 0.10000000149011612f, 0.0f);
-        t.a(1048576, jd.field_o, false, true);
+        t.transitionMusicWithVolume(1048576, jd.field_o, false, true);
     }
 
     final static void detachKeyboardInput(java.awt.Component param0, int param1) {

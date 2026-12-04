@@ -181,7 +181,7 @@ final class WidgetStyle {
     }
 
     final static AccountServiceResult pollAccountCreationResult(byte param0) {
-        if (sp.field_e == WhirlpoolHasher.field_i) {
+        if (GameSocketState.field_e == WhirlpoolHasher.field_i) {
           throw new IllegalStateException();
         }
         if (param0 != 80) {
@@ -190,7 +190,7 @@ final class WidgetStyle {
         if (WhirlpoolHasher.field_i != SecondaryNodeDeque.field_b) {
           return null;
         }
-        WhirlpoolHasher.field_i = sp.field_e;
+        WhirlpoolHasher.field_i = GameSocketState.field_e;
         return MouseInput.field_b;
     }
 

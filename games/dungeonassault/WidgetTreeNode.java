@@ -65,7 +65,7 @@ class WidgetTreeNode extends ko {
     static int field_z;
 
     final void a(int param0, boolean param1) {
-        im.field_a = !param1 ? true : false;
+        LinearSliderRenderer.field_a = !param1 ? true : false;
         CachedArchiveSource.field_i = !param1 ? true : false;
         this.updateWidgetTreeLayout(SoftwareRasterizer.field_c, 0, 7183, 0, true, SoftwareRasterizer.field_i);
         if (param0 != -2) {
@@ -284,8 +284,8 @@ class WidgetTreeNode extends ko {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != cd.field_f) {
-            cd.field_f.field_W.setNameSuggestions((byte) -104, param1);
+          if (null != LoginIdentifier.field_f) {
+            LoginIdentifier.field_f.field_W.setNameSuggestions((byte) -104, param1);
           }
           if (param0 != 2) {
             field_Y = (TexturedTitleSprite) null;
@@ -542,7 +542,7 @@ class WidgetTreeNode extends ko {
         if (ChatMessage.field_g == 0) {
           this.field_I = 0;
         }
-        stackIn_33_1 = (!im.field_a) && (RaiderSelectionWidget.field_S >= SoftwareRasterizer.field_j) && (SoftwareRasterizer.field_h > RaiderSelectionWidget.field_S) && (SpriteAnimation.field_h >= SoftwareRasterizer.field_f) && (SoftwareRasterizer.field_e > SpriteAnimation.field_h);
+        stackIn_33_1 = (!LinearSliderRenderer.field_a) && (RaiderSelectionWidget.field_S >= SoftwareRasterizer.field_j) && (SoftwareRasterizer.field_h > RaiderSelectionWidget.field_S) && (SpriteAnimation.field_h >= SoftwareRasterizer.field_f) && (SoftwareRasterizer.field_e > SpriteAnimation.field_h);
         this.field_V = stackIn_33_1;
         stackIn_38_1 = (this.field_V) && (ChatMessage.field_g == this.field_I) && (param4);
         this.field_hb = stackIn_38_1;
@@ -554,7 +554,7 @@ class WidgetTreeNode extends ko {
           }
         }
         if (this.field_V) {
-          im.field_a = true;
+          LinearSliderRenderer.field_a = true;
         }
         if (var12 != 0) {
           CachedArchiveSource.field_i = true;

@@ -18,23 +18,23 @@ final class ButtonGroupLink extends IntrusiveNode {
     }
 
     final static void a(int param0) {
-        i var1 = null;
-        i var1Lifetime1;
+        SavedRasterState var1 = null;
+        SavedRasterState var1Lifetime1;
         if (param0 >= 89) {
-          var1 = (i) (cd.field_g.removeFirst(0));
+          var1 = (SavedRasterState) (LoginIdentifier.field_g.removeFirst(0));
           if (var1 == null) {
-            var1 = new i();
+            var1 = new SavedRasterState();
           }
-          var1.a(SoftwareRasterizer.field_c, SoftwareRasterizer.field_e, SoftwareRasterizer.field_j, SoftwareRasterizer.field_f, SoftwareRasterizer.field_h, SoftwareRasterizer.field_i, false, SoftwareRasterizer.field_b);
+          var1.captureRasterState(SoftwareRasterizer.field_c, SoftwareRasterizer.field_e, SoftwareRasterizer.field_j, SoftwareRasterizer.field_f, SoftwareRasterizer.field_h, SoftwareRasterizer.field_i, false, SoftwareRasterizer.field_b);
           SecondaryNodeDequeIterator.field_e.addFirst(var1, false);
           return;
         }
         field_l = (RgbSprite) null;
-        var1Lifetime1 = (i) (cd.field_g.removeFirst(0));
+        var1Lifetime1 = (SavedRasterState) (LoginIdentifier.field_g.removeFirst(0));
         if (var1Lifetime1 == null) {
-          var1Lifetime1 = new i();
+          var1Lifetime1 = new SavedRasterState();
         }
-        var1Lifetime1.a(SoftwareRasterizer.field_c, SoftwareRasterizer.field_e, SoftwareRasterizer.field_j, SoftwareRasterizer.field_f, SoftwareRasterizer.field_h, SoftwareRasterizer.field_i, false, SoftwareRasterizer.field_b);
+        var1Lifetime1.captureRasterState(SoftwareRasterizer.field_c, SoftwareRasterizer.field_e, SoftwareRasterizer.field_j, SoftwareRasterizer.field_f, SoftwareRasterizer.field_h, SoftwareRasterizer.field_i, false, SoftwareRasterizer.field_b);
         SecondaryNodeDequeIterator.field_e.addFirst(var1Lifetime1, false);
     }
 

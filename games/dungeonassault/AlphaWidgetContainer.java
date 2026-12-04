@@ -3,7 +3,7 @@
  */
 final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     int field_H;
-    static ef field_G;
+    static ConnectionStage field_G;
     static String field_I;
     static int field_J;
     static int[] field_F;
@@ -67,7 +67,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
     }
 
     static {
-        field_G = new ef();
+        field_G = new ConnectionStage();
         field_I = "Saurus Warrior";
         field_F = new int[12];
     }

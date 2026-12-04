@@ -13,7 +13,7 @@ final class TextTemplateVariables {
     static int field_a;
     static int field_g;
     static int field_i;
-    private k field_k;
+    private TextTemplateBinding field_k;
 
     final static RgbSprite getDungeonEntitySprite(int param0, int param1) {
         if (param1 == 0) {
@@ -41,7 +41,7 @@ final class TextTemplateVariables {
           return GuestPlayConfirmationForm.field_R;
         }
         if (7 == param1) {
-          return sp.field_a;
+          return GameSocketState.field_a;
         }
         if (param1 == 8) {
           return ub.field_j;
@@ -59,22 +59,22 @@ final class TextTemplateVariables {
           return g.field_Ib;
         }
         if (param1 == 13) {
-          return ef.field_e;
+          return ConnectionStage.field_e;
         }
         if (param1 == 14) {
           return ButtonGroupLink.field_i;
         }
         if (param1 == 15) {
-          return na.field_A;
+          return SkinnedButtonRenderer.field_A;
         }
         if (param1 == 16) {
-          return le.field_d;
+          return DungeonTutorialPages.field_d;
         }
         if (17 == param1) {
           return DungeonImageButton.field_A;
         }
         if (param1 == 18) {
-          return df.field_e;
+          return LogoMeshDecoder.field_e;
         }
         if (param1 == 19) {
           return DropTargetWidgetContainer.field_F;
@@ -92,7 +92,7 @@ final class TextTemplateVariables {
           return jc.field_c;
         }
         if (param1 == 24) {
-          return ef.field_e;
+          return ConnectionStage.field_e;
         }
         if (25 == param1) {
           return DungeonAssault.field_I;
@@ -107,7 +107,7 @@ final class TextTemplateVariables {
           return ld.field_d;
         }
         if (33 == param1) {
-          return oo.field_c;
+          return SoundEffectVolumeSettings.field_c;
         }
         if (param1 == 34) {
           return fp.field_b;
@@ -175,25 +175,25 @@ final class TextTemplateVariables {
           var9 = 20;
           var10 = -var9 + var4_int;
           var11 = -var8 + var5Lifetime1;
-          var12 = -oe.field_m.field_d + (var9 + param1 + var4_int);
-          oe.field_m.draw(var10, var11);
+          var12 = -ReflectionCheckRequest.field_m.field_d + (var9 + param1 + var4_int);
+          ReflectionCheckRequest.field_m.draw(var10, var11);
           var13 = var5Lifetime1 - var8;
           if (param3 > -16) {
             return;
           }
-          oe.field_m.drawFlippedHorizontal(var12, var13);
-          jn.field_n.rasterizeParticles(486513968);
+          ReflectionCheckRequest.field_m.drawFlippedHorizontal(var12, var13);
+          DialControlRenderer.field_n.rasterizeParticles(486513968);
           var14 = 14;
           var15 = 37;
-          var16 = jn.field_n.field_j >> 16;
-          var17 = jn.field_n.field_t >> 16;
-          jn.field_n.field_v.draw(var10 + var15 - var17, var14 + var11 - var16);
+          var16 = DialControlRenderer.field_n.field_j >> 16;
+          var17 = DialControlRenderer.field_n.field_t >> 16;
+          DialControlRenderer.field_n.field_v.draw(var10 + var15 - var17, var14 + var11 - var16);
           var18 = var12;
-          var18 = var18 + oe.field_m.field_d;
-          var18 = var18 - jn.field_n.field_v.field_h;
+          var18 = var18 + ReflectionCheckRequest.field_m.field_d;
+          var18 = var18 - DialControlRenderer.field_n.field_v.field_h;
           var18 = var18 - var15;
           var18 = var18 + var17;
-          jn.field_n.field_v.drawFlippedHorizontal(var18, -var16 + (var14 + var13));
+          DialControlRenderer.field_n.field_v.drawFlippedHorizontal(var18, -var16 + (var14 + var13));
           if (param0 != null) {
             for (var19 = 0; param0.length > var19; var19++) {
               if (param0[var19] != null) {
@@ -267,7 +267,7 @@ final class TextTemplateVariables {
         if (param0 > -115) {
           field_i = 2;
         }
-        stackIn_6_0 = (null != na.field_D) && (na.field_D.getTopOpenDialog(32) != null);
+        stackIn_6_0 = (null != SkinnedButtonRenderer.field_D) && (SkinnedButtonRenderer.field_D.getTopOpenDialog(32) != null);
         return stackIn_6_0;
     }
 
@@ -322,7 +322,7 @@ final class TextTemplateVariables {
     }
 
     final String lookupTemplateVariable(String param0, int param1) {
-        k var3 = null;
+        TextTemplateBinding var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
         String stackIn_7_0 = null;
@@ -364,7 +364,7 @@ final class TextTemplateVariables {
     }
 
     final void setTemplateVariable(String param0, int param1, String param2) {
-        k var4 = null;
+        TextTemplateBinding var4 = null;
         int var5 = 0;
         int var6 = 0;
         RuntimeException stackIn_12_0 = null;
@@ -385,7 +385,7 @@ final class TextTemplateVariables {
             }
             var4 = var4.field_d;
           }
-          this.field_k = new k(param2, param0, this.field_k);
+          this.field_k = new TextTemplateBinding(param2, param0, this.field_k);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -81,11 +81,11 @@ final class PcmOutputWorker implements Runnable {
               var2.writeInt((byte) 63, ValidationStatusIcon.field_I);
               pe.field_l.queueWrite(var2.payload, false, 0, 13);
               RememberedLoginMethod.field_f = RememberedLoginMethod.field_f + 1;
-              FindDragonDialog.field_s = kd.correctedCurrentTimeMillis(param0 - 2456) + 30000L;
+              FindDragonDialog.field_s = DungeonAssetInitialization.correctedCurrentTimeMillis(param0 - 2456) + 30000L;
             }
             if (RememberedLoginMethod.field_f == 3) {
               if (0 >= pe.field_l.availableBytes(0)) {
-                if (kd.correctedCurrentTimeMillis(-2456) > FindDragonDialog.field_s) {
+                if (DungeonAssetInitialization.correctedCurrentTimeMillis(-2456) > FindDragonDialog.field_s) {
                   stackIn_29_0 = dl.a(param0 - 5, -2);
                   return stackIn_29_0;
                 }
@@ -217,7 +217,7 @@ final class PcmOutputWorker implements Runnable {
         }
     }
 
-    final static void a(qk param0, byte param1, int param2, int param3, int param4, qk param5) {
+    final static void a(SpriteFrameSkin param0, byte param1, int param2, int param3, int param4, SpriteFrameSkin param5) {
         try {
           TextHotspotBounds.field_j = param4;
           InsetIconLabelRenderer.field_t = param3;

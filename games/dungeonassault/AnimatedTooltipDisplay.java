@@ -3,7 +3,7 @@
  */
 final class AnimatedTooltipDisplay {
     private int field_m;
-    static cf[] field_v;
+    static SoundEffect[] field_v;
     private int field_d;
     private int field_s;
     static String field_h;
@@ -214,7 +214,7 @@ final class AnimatedTooltipDisplay {
         try {
           NormalMappedRenderTargetStack.saveRenderTarget();
           var6_int = -40 + this.field_b;
-          var7 = jn.a(param3, new int[]{var6_int}, -121, ChatMessage.field_b);
+          var7 = DialControlRenderer.a(param3, new int[]{var6_int}, -121, ChatMessage.field_b);
           var8 = var7.length;
           var9 = ChatMessage.field_b.field_E + var8 * ChatMessage.field_b.field_H;
           if (param1 != null) {

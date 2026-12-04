@@ -19,7 +19,7 @@ final class jc {
         int var7Lifetime2;
         var8 = DungeonAssault.field_K;
         try {
-          var6_int = wh.field_g.field_d;
+          var6_int = VolumeAdjustedMusicTrack.field_g.field_d;
           if (param3 == param4) {
             param2 = param2 + var6_int;
             param0 = param0 - var6_int;

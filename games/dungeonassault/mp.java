@@ -70,10 +70,10 @@ final class mp {
         }
     }
 
-    final static cf a(String param0, String param1, int param2, int param3) {
+    final static SoundEffect a(String param0, String param1, int param2, int param3) {
         RuntimeException var4 = null;
         int[] var5 = null;
-        cf stackIn_3_0 = null;
+        SoundEffect stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;

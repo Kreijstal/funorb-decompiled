@@ -30,29 +30,29 @@ final class od {
         int var1;
         int var2;
         int var3;
-        gn var4;
+        TutorialMessagePage var4;
         int var1Lifetime1;
         int var1Lifetime2;
         int var2Lifetime1;
         int var2Lifetime2;
-        gn var4Lifetime1;
-        gn var4Lifetime2;
-        gn var4Lifetime3;
-        gn var4Lifetime4;
-        gn var4Lifetime5;
-        gn var4Lifetime6;
-        gn var4Lifetime1Lifetime1;
-        gn var4Lifetime1Lifetime2;
-        gn var4Lifetime2Lifetime1;
+        TutorialMessagePage var4Lifetime1;
+        TutorialMessagePage var4Lifetime2;
+        TutorialMessagePage var4Lifetime3;
+        TutorialMessagePage var4Lifetime4;
+        TutorialMessagePage var4Lifetime5;
+        TutorialMessagePage var4Lifetime6;
+        TutorialMessagePage var4Lifetime1Lifetime1;
+        TutorialMessagePage var4Lifetime1Lifetime2;
+        TutorialMessagePage var4Lifetime2Lifetime1;
         var3 = DungeonAssault.field_K;
         if (null != DisplayNameSelectionPanel.field_L) {
           if (ChatMessage.field_g == 0) {
             DequeWidgetContainer.field_G = -1;
-            a.field_i = -1;
+            IntegerListNode.field_i = -1;
           } else {
             if (DequeWidgetContainer.field_G != -1) {
               var1 = -DequeWidgetContainer.field_G + RaiderSelectionWidget.field_S;
-              var2 = SpriteAnimation.field_h - a.field_i;
+              var2 = SpriteAnimation.field_h - IntegerListNode.field_i;
               DefaultTextWidgetRenderer.field_p = DefaultTextWidgetRenderer.field_p + var1;
               ScrollableWidgetContainer.field_P = ScrollableWidgetContainer.field_P + var2;
               if (DefaultTextWidgetRenderer.field_p < 0) {
@@ -68,10 +68,10 @@ final class od {
               if (480 < ScrollableWidgetContainer.field_P) {
                 ScrollableWidgetContainer.field_P = 480;
               }
-              a.field_i = SpriteAnimation.field_h;
+              IntegerListNode.field_i = SpriteAnimation.field_h;
             } else {
               DequeWidgetContainer.field_G = -1;
-              a.field_i = -1;
+              IntegerListNode.field_i = -1;
             }
           }
           if (!VerticalScrollbar.c(SpriteAnimation.field_h, RaiderSelectionWidget.field_S, (byte) 120)) {
@@ -80,18 +80,18 @@ final class od {
           if (no.field_d != 0 &&
             -1 == DequeWidgetContainer.field_G) {
             DequeWidgetContainer.field_G = SoundCache.field_c;
-            a.field_i = AchievementIconEntry.field_k;
+            IntegerListNode.field_i = AchievementIconEntry.field_k;
             if (param0 > -50) {
               field_b = (String[]) null;
             }
-            WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
+            WeightedLruCache.processWidgetPointerInput(MultiStateSpriteButton.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (IntroSlideshow.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A != DefaultTextWidgetRenderer.field_s) {
                   return true;
                 }
-                var4 = (gn) null;
-                KeyboardInput.a(false, 0, (gn) null);
+                var4 = (TutorialMessagePage) null;
+                KeyboardInput.a(false, 0, (TutorialMessagePage) null);
                 return true;
               }
               fieldTemp$14 = RaiderDetailsTooltip.field_d - 1;
@@ -112,12 +112,12 @@ final class od {
           }
           if (param0 > -50) {
             field_b = (String[]) null;
-            WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
+            WeightedLruCache.processWidgetPointerInput(MultiStateSpriteButton.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (IntroSlideshow.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
-                  var4Lifetime5 = (gn) null;
-                  KeyboardInput.a(false, 0, (gn) null);
+                  var4Lifetime5 = (TutorialMessagePage) null;
+                  KeyboardInput.a(false, 0, (TutorialMessagePage) null);
                 }
               } else {
                 fieldTemp$18 = RaiderDetailsTooltip.field_d - 1;
@@ -137,7 +137,7 @@ final class od {
             }
             return true;
           }
-          WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
+          WeightedLruCache.processWidgetPointerInput(MultiStateSpriteButton.field_K, true);
           if (PacketBuffer.field_n == DefaultTextWidgetRenderer.field_s) {
             fieldTemp$17 = RaiderDetailsTooltip.field_d + 1;
             RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
@@ -151,8 +151,8 @@ final class od {
             if (CachedArchiveSource.field_A != DefaultTextWidgetRenderer.field_s) {
               return true;
             }
-            var4Lifetime6 = (gn) null;
-            KeyboardInput.a(false, 0, (gn) null);
+            var4Lifetime6 = (TutorialMessagePage) null;
+            KeyboardInput.a(false, 0, (TutorialMessagePage) null);
             return true;
           }
           fieldTemp$16 = RaiderDetailsTooltip.field_d - 1;
@@ -163,14 +163,14 @@ final class od {
           KeyboardInput.a(true, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
           return true;
         }
-        if (null != jn.field_l) {
+        if (null != DialControlRenderer.field_l) {
           if (ChatMessage.field_g == 0) {
             DequeWidgetContainer.field_G = -1;
-            a.field_i = -1;
+            IntegerListNode.field_i = -1;
           } else {
             if (DequeWidgetContainer.field_G != -1) {
               var1Lifetime1 = -DequeWidgetContainer.field_G + RaiderSelectionWidget.field_S;
-              var2Lifetime1 = SpriteAnimation.field_h - a.field_i;
+              var2Lifetime1 = SpriteAnimation.field_h - IntegerListNode.field_i;
               DefaultTextWidgetRenderer.field_p = DefaultTextWidgetRenderer.field_p + var1Lifetime1;
               ScrollableWidgetContainer.field_P = ScrollableWidgetContainer.field_P + var2Lifetime1;
               if (DefaultTextWidgetRenderer.field_p < 0) {
@@ -186,10 +186,10 @@ final class od {
               if (480 < ScrollableWidgetContainer.field_P) {
                 ScrollableWidgetContainer.field_P = 480;
               }
-              a.field_i = SpriteAnimation.field_h;
+              IntegerListNode.field_i = SpriteAnimation.field_h;
             } else {
               DequeWidgetContainer.field_G = -1;
-              a.field_i = -1;
+              IntegerListNode.field_i = -1;
             }
           }
           if (!VerticalScrollbar.c(SpriteAnimation.field_h, RaiderSelectionWidget.field_S, (byte) 120)) {
@@ -198,16 +198,16 @@ final class od {
           if (no.field_d != 0 &&
             -1 == DequeWidgetContainer.field_G) {
             DequeWidgetContainer.field_G = SoundCache.field_c;
-            a.field_i = AchievementIconEntry.field_k;
+            IntegerListNode.field_i = AchievementIconEntry.field_k;
             if (param0 > -50) {
               field_b = (String[]) null;
             }
-            WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
+            WeightedLruCache.processWidgetPointerInput(MultiStateSpriteButton.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (IntroSlideshow.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
-                  var4Lifetime1 = (gn) null;
-                  KeyboardInput.a(false, 0, (gn) null);
+                  var4Lifetime1 = (TutorialMessagePage) null;
+                  KeyboardInput.a(false, 0, (TutorialMessagePage) null);
                 }
               } else {
                 fieldTemp$8 = RaiderDetailsTooltip.field_d - 1;
@@ -229,12 +229,12 @@ final class od {
           }
           if (param0 > -50) {
             field_b = (String[]) null;
-            WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
+            WeightedLruCache.processWidgetPointerInput(MultiStateSpriteButton.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (IntroSlideshow.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
-                  var4Lifetime1Lifetime1 = (gn) null;
-                  KeyboardInput.a(false, 0, (gn) null);
+                  var4Lifetime1Lifetime1 = (TutorialMessagePage) null;
+                  KeyboardInput.a(false, 0, (TutorialMessagePage) null);
                 }
               } else {
                 fieldTemp$12 = RaiderDetailsTooltip.field_d - 1;
@@ -254,7 +254,7 @@ final class od {
             }
             return true;
           }
-          WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
+          WeightedLruCache.processWidgetPointerInput(MultiStateSpriteButton.field_K, true);
           if (PacketBuffer.field_n == DefaultTextWidgetRenderer.field_s) {
             fieldTemp$11 = RaiderDetailsTooltip.field_d + 1;
             RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
@@ -268,8 +268,8 @@ final class od {
             if (CachedArchiveSource.field_A != DefaultTextWidgetRenderer.field_s) {
               return true;
             }
-            var4Lifetime1Lifetime2 = (gn) null;
-            KeyboardInput.a(false, 0, (gn) null);
+            var4Lifetime1Lifetime2 = (TutorialMessagePage) null;
+            KeyboardInput.a(false, 0, (TutorialMessagePage) null);
             return true;
           }
           fieldTemp$10 = RaiderDetailsTooltip.field_d - 1;
@@ -289,11 +289,11 @@ final class od {
         }
         if (ChatMessage.field_g == 0) {
           DequeWidgetContainer.field_G = -1;
-          a.field_i = -1;
+          IntegerListNode.field_i = -1;
         } else {
           if (DequeWidgetContainer.field_G != -1) {
             var1Lifetime2 = -DequeWidgetContainer.field_G + RaiderSelectionWidget.field_S;
-            var2Lifetime2 = SpriteAnimation.field_h - a.field_i;
+            var2Lifetime2 = SpriteAnimation.field_h - IntegerListNode.field_i;
             DefaultTextWidgetRenderer.field_p = DefaultTextWidgetRenderer.field_p + var1Lifetime2;
             ScrollableWidgetContainer.field_P = ScrollableWidgetContainer.field_P + var2Lifetime2;
             if (DefaultTextWidgetRenderer.field_p < 0) {
@@ -309,10 +309,10 @@ final class od {
             if (480 < ScrollableWidgetContainer.field_P) {
               ScrollableWidgetContainer.field_P = 480;
             }
-            a.field_i = SpriteAnimation.field_h;
+            IntegerListNode.field_i = SpriteAnimation.field_h;
           } else {
             DequeWidgetContainer.field_G = -1;
-            a.field_i = -1;
+            IntegerListNode.field_i = -1;
           }
         }
         if (!VerticalScrollbar.c(SpriteAnimation.field_h, RaiderSelectionWidget.field_S, (byte) 120)) {
@@ -321,15 +321,15 @@ final class od {
         if (no.field_d != 0 &&
           -1 == DequeWidgetContainer.field_G) {
           DequeWidgetContainer.field_G = SoundCache.field_c;
-          a.field_i = AchievementIconEntry.field_k;
+          IntegerListNode.field_i = AchievementIconEntry.field_k;
           if (param0 > -50) {
             field_b = (String[]) null;
-            WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
+            WeightedLruCache.processWidgetPointerInput(MultiStateSpriteButton.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (IntroSlideshow.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
-                  var4Lifetime2 = (gn) null;
-                  KeyboardInput.a(false, 0, (gn) null);
+                  var4Lifetime2 = (TutorialMessagePage) null;
+                  KeyboardInput.a(false, 0, (TutorialMessagePage) null);
                 }
               } else {
                 fieldTemp$2 = RaiderDetailsTooltip.field_d - 1;
@@ -349,7 +349,7 @@ final class od {
             }
             return true;
           }
-          WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
+          WeightedLruCache.processWidgetPointerInput(MultiStateSpriteButton.field_K, true);
           if (PacketBuffer.field_n == DefaultTextWidgetRenderer.field_s) {
             fieldTemp$1 = RaiderDetailsTooltip.field_d + 1;
             RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
@@ -363,8 +363,8 @@ final class od {
             if (CachedArchiveSource.field_A != DefaultTextWidgetRenderer.field_s) {
               return true;
             }
-            var4Lifetime2Lifetime1 = (gn) null;
-            KeyboardInput.a(false, 0, (gn) null);
+            var4Lifetime2Lifetime1 = (TutorialMessagePage) null;
+            KeyboardInput.a(false, 0, (TutorialMessagePage) null);
             return true;
           }
           fieldTemp$0 = RaiderDetailsTooltip.field_d - 1;
@@ -376,7 +376,7 @@ final class od {
           return true;
         }
         if (param0 <= -50) {
-          WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
+          WeightedLruCache.processWidgetPointerInput(MultiStateSpriteButton.field_K, true);
           if (PacketBuffer.field_n == DefaultTextWidgetRenderer.field_s) {
             fieldTemp$5 = RaiderDetailsTooltip.field_d + 1;
             RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
@@ -390,8 +390,8 @@ final class od {
             if (CachedArchiveSource.field_A != DefaultTextWidgetRenderer.field_s) {
               return true;
             }
-            var4Lifetime3 = (gn) null;
-            KeyboardInput.a(false, 0, (gn) null);
+            var4Lifetime3 = (TutorialMessagePage) null;
+            KeyboardInput.a(false, 0, (TutorialMessagePage) null);
             return true;
           }
           fieldTemp$4 = RaiderDetailsTooltip.field_d - 1;
@@ -403,7 +403,7 @@ final class od {
           return true;
         }
         field_b = (String[]) null;
-        WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
+        WeightedLruCache.processWidgetPointerInput(MultiStateSpriteButton.field_K, true);
         if (PacketBuffer.field_n == DefaultTextWidgetRenderer.field_s) {
           fieldTemp$7 = RaiderDetailsTooltip.field_d + 1;
           RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
@@ -417,8 +417,8 @@ final class od {
           if (CachedArchiveSource.field_A != DefaultTextWidgetRenderer.field_s) {
             return true;
           }
-          var4Lifetime4 = (gn) null;
-          KeyboardInput.a(false, 0, (gn) null);
+          var4Lifetime4 = (TutorialMessagePage) null;
+          KeyboardInput.a(false, 0, (TutorialMessagePage) null);
           return true;
         }
         fieldTemp$6 = RaiderDetailsTooltip.field_d - 1;

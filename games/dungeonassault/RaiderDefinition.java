@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class RaiderDefinition {
-    cf field_a;
+    SoundEffect field_a;
     SpriteAnimation field_u;
     int field_r;
     SpriteAnimation field_t;
@@ -27,9 +27,9 @@ final class RaiderDefinition {
     String field_G;
     String[] field_C;
     String[] field_d;
-    cf field_g;
+    SoundEffect field_g;
     String[][] field_k;
-    cf field_p;
+    SoundEffect field_p;
     static String field_n;
     SpriteAnimation field_e;
     static int field_q;
@@ -80,7 +80,7 @@ final class RaiderDefinition {
     }
 
     final static int measureStartupAssetLoadPercent(int param0) {
-        if (~dk.field_c > param0) {
+        if (~CheckboxRenderer.field_c > param0) {
           return 0;
         }
         if (hc.field_d != 0) {
@@ -107,10 +107,10 @@ final class RaiderDefinition {
           if (!GameAppletShell.field_b.tryLoadGroupByName(false, "commonui")) {
             return 80;
           }
-          if (!ib.field_b.ensureIndexLoaded(-14354)) {
+          if (!DungeonGridDimensions.field_b.ensureIndexLoaded(-14354)) {
             return 82;
           }
-          if (!ib.field_b.tryLoadAllGroups((byte) 59)) {
+          if (!DungeonGridDimensions.field_b.tryLoadAllGroups((byte) 59)) {
             return 86;
           }
         } else {
@@ -126,10 +126,10 @@ final class RaiderDefinition {
           if (!GameAppletShell.field_b.tryLoadGroupByName(false, "commonui")) {
             return 60;
           }
-          if (!ib.field_b.ensureIndexLoaded(-14354)) {
+          if (!DungeonGridDimensions.field_b.ensureIndexLoaded(-14354)) {
             return 70;
           }
-          if (!ib.field_b.tryLoadAllGroups((byte) 59)) {
+          if (!DungeonGridDimensions.field_b.tryLoadAllGroups((byte) 59)) {
             return 80;
           }
         }
@@ -150,15 +150,15 @@ final class RaiderDefinition {
 
     final static void initializeGameUiAssets(int param0, ResourceArchive param1, ResourceArchive param2, boolean param3, ResourceArchive param4) {
         try {
-          im.field_b = InsetIconLabelRenderer.createDisplayNameAvailabilityCheck("", -8);
-          im.field_b.finishAvailabilityCheck(false, false);
+          LinearSliderRenderer.field_b = InsetIconLabelRenderer.createDisplayNameAvailabilityCheck("", -8);
+          LinearSliderRenderer.field_b.finishAvailabilityCheck(false, false);
           DungeonBuilderScreen.loadCommonUiSprites(param2, 37, param4, param1);
           if (param0 != 8171) {
             RaiderDefinition.clearRaiderDefinitionGlobals((byte) 32);
           }
           qj.a((byte) 102);
-          SpriteAnimationPlayer.field_d = sp.field_e;
-          WhirlpoolHasher.field_i = sp.field_e;
+          SpriteAnimationPlayer.field_d = GameSocketState.field_e;
+          WhirlpoolHasher.field_i = GameSocketState.field_e;
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "h.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

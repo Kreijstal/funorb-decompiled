@@ -41,12 +41,12 @@ final class MusicPatchEnvelope {
             field_g = (FullscreenNoticeType) null;
           }
           NormalMappedRenderTargetStack.saveRenderTarget();
-          if (im.field_e == null) {
-            im.field_e = new RgbSprite(268, 268);
-            im.field_e.field_w = -8;
-            im.field_e.field_A = -8;
+          if (LinearSliderRenderer.field_e == null) {
+            LinearSliderRenderer.field_e = new RgbSprite(268, 268);
+            LinearSliderRenderer.field_e.field_w = -8;
+            LinearSliderRenderer.field_e.field_A = -8;
           }
-          im.field_e.bindAsRenderTarget();
+          LinearSliderRenderer.field_e.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
           var1_int = 0;
           for (var2 = 0; var2 < 7; var2++) {
@@ -55,7 +55,7 @@ final class MusicPatchEnvelope {
               var1_int++;
             }
           }
-          SoftwareRasterizer.blurRectangle(2, 2, 0, 0, im.field_e.field_y, im.field_e.field_v);
+          SoftwareRasterizer.blurRectangle(2, 2, 0, 0, LinearSliderRenderer.field_e.field_y, LinearSliderRenderer.field_e.field_v);
           NormalMappedRenderTargetStack.restoreRenderTarget();
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "of.B(" + param0 + ')');

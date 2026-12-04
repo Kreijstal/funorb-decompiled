@@ -15,14 +15,14 @@ final class mo {
 
     final static boolean b(int param0) {
         int var2 = 0;
-        oe var1 = null;
+        ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
         int var3 = 0;
-        oe var4 = null;
+        ReflectionCheckRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = DungeonAssault.field_K;
         try {
-          var4 = (oe) (RichTextLayout.field_k.beginBackward(-24172));
+          var4 = (ReflectionCheckRequest) (RichTextLayout.field_k.beginBackward(-24172));
           var1 = var4;
           if (var1 == null) {
             return false;

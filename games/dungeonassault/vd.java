@@ -24,7 +24,7 @@ final class vd {
         int var7Lifetime2;
         var8 = DungeonAssault.field_K;
         try {
-          var6_int = wh.field_g.field_d;
+          var6_int = VolumeAdjustedMusicTrack.field_g.field_d;
           if (2 == param3) {
             param0 = param0 - var6_int;
             param4 = param4 + var6_int;
@@ -44,10 +44,10 @@ final class vd {
           }
           NormalMappedRenderTargetStack.restoreRenderTarget();
           if (param3 == 2) {
-            wh.field_g.drawFlippedHorizontal(-var6_int + param4, param5);
+            VolumeAdjustedMusicTrack.field_g.drawFlippedHorizontal(-var6_int + param4, param5);
           }
           if (param1 == 2) {
-            wh.field_g.draw(param0 + param4, param5);
+            VolumeAdjustedMusicTrack.field_g.draw(param0 + param4, param5);
           }
           if (param3 == 1) {
             for (var7Lifetime1 = 0; 8 > var7Lifetime1; var7Lifetime1++) {

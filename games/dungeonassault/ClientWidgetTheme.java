@@ -114,8 +114,8 @@ final class ClientWidgetTheme {
         int var8_int = 0;
         StateStyledWidget var7 = null;
         StateStyledWidget var8 = null;
-        jn discarded$0 = null;
-        im discarded$1 = null;
+        DialControlRenderer discarded$0 = null;
+        LinearSliderRenderer discarded$1 = null;
         StateStyledWidget var9 = null;
         RgbSprite[] var10 = null;
         RgbSprite[] var11 = null;
@@ -166,8 +166,8 @@ final class ClientWidgetTheme {
           var8.setSharedFrameSprites(FullscreenFocusCanvas.a((byte) -64, 8947848), 0);
           var8.createStateStyle(1, (byte) -107).setFrameSprites(FullscreenFocusCanvas.a((byte) -93, 11184810), true).setTextColor(-7695, 2236962);
           this.field_q = (WidgetRenderer) ((Object) new InsetIconLabelRenderer(param1, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new jn(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          discarded$1 = new im(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
+          discarded$0 = new DialControlRenderer(param1, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          discarded$1 = new LinearSliderRenderer(param1, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var9 = new StateStyledWidget();
           var18.copyStyleTo((byte) 126, var9);
           var9.createStateStyle(0, (byte) -99).setFrameSprites(ArchiveNetworkClient.a(15658734, false, 10066329, 7829367), true).setTextColor(-7695, 1118481).setTextShadowColor(-1, 216);

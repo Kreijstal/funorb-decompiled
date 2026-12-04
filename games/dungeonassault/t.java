@@ -7,7 +7,7 @@ final class t {
     static String field_b;
     static String field_c;
 
-    final static void a(int param0, wh param1, boolean param2, boolean param3) {
+    final static void transitionMusicWithVolume(int param0, VolumeAdjustedMusicTrack param1, boolean param2, boolean param3) {
         if (param1 == null) {
           MusicTrack var5 = (MusicTrack) null;
           IndexedSpriteState.transitionToMusicTrack(86, param2, (MusicTrack) null, param0, 0);
@@ -25,11 +25,11 @@ final class t {
 
     final static void a(boolean param0, int param1) {
         if (param1 == 0) {
-          na.a(param0, param1 + 2591221, false);
+          SkinnedButtonRenderer.a(param0, param1 + 2591221, false);
           return;
         }
         t.a(true, 23);
-        na.a(param0, param1 + 2591221, false);
+        SkinnedButtonRenderer.a(param0, param1 + 2591221, false);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -39,8 +39,8 @@ final class t {
           field_b = null;
           return;
         }
-        wh var2 = (wh) null;
-        t.a(56, (wh) null, false, true);
+        VolumeAdjustedMusicTrack var2 = (VolumeAdjustedMusicTrack) null;
+        t.transitionMusicWithVolume(56, (VolumeAdjustedMusicTrack) null, false, true);
         field_c = null;
         field_b = null;
     }

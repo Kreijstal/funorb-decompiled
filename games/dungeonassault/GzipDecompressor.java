@@ -38,10 +38,10 @@ final class GzipDecompressor {
         int var8Lifetime1;
         var12 = DungeonAssault.field_K;
         try {
-          bo.field_Jb = new PackedBitSet(ib.field_l);
-          ProxyAuthenticationRequiredException.field_e = new int[ib.field_l];
+          SocialContactNode.field_Jb = new PackedBitSet(DungeonGridDimensions.field_l);
+          ProxyAuthenticationRequiredException.field_e = new int[DungeonGridDimensions.field_l];
           RaiderDefinition.field_j = 0;
-          for (var2_int = 0; var2_int < ib.field_l; var2_int++) {
+          for (var2_int = 0; var2_int < DungeonGridDimensions.field_l; var2_int++) {
             if (var2_int != 14 &&
               var2_int != 15 &&
               26 != var2_int &&
@@ -59,8 +59,8 @@ final class GzipDecompressor {
               ProxyAuthenticationRequiredException.field_e[fieldTemp$0] = var2_int;
             }
           }
-          ue.field_j = new int[ib.field_k];
-          for (var2_intLifetime1 = param0; ib.field_k > var2_intLifetime1; var2_intLifetime1++) {
+          ue.field_j = new int[DungeonGridDimensions.field_k];
+          for (var2_intLifetime1 = param0; DungeonGridDimensions.field_k > var2_intLifetime1; var2_intLifetime1++) {
             ue.field_j[var2_intLifetime1] = var2_intLifetime1;
           }
           while (RaiderDefinition.field_j > 0) {
@@ -73,25 +73,25 @@ final class GzipDecompressor {
           }
           if (0 != var2_intLifetime2) {
             if (0 == var3) {
-              bo.field_Jb.setBit(20, -111);
+              SocialContactNode.field_Jb.setBit(20, -111);
             }
           } else {
-            bo.field_Jb.setBit(20, -111);
+            SocialContactNode.field_Jb.setBit(20, -111);
           }
           if (1 != var2_intLifetime2) {
             if (1 == var3) {
-              bo.field_Jb.setBit(21, -90);
+              SocialContactNode.field_Jb.setBit(21, -90);
             }
           } else {
-            bo.field_Jb.setBit(21, -90);
+            SocialContactNode.field_Jb.setBit(21, -90);
           }
           if (var2_intLifetime2 == 2 ||
             var3 == 2) {
-            bo.field_Jb.setBit(59, -86);
+            SocialContactNode.field_Jb.setBit(59, -86);
           }
           if (3 == var2_intLifetime2 ||
             var3 == 3) {
-            bo.field_Jb.setBit(66, -70);
+            SocialContactNode.field_Jb.setBit(66, -70);
           }
           var4 = PacketBuffer.findDungeonRoomDistances(24, 5);
           for (var5 = 0; var5 < 4; var5++) {
@@ -100,25 +100,25 @@ final class GzipDecompressor {
             } else {
               if (1 != var5) {
                 if (var5 == 2) {
-                  stackIn_54_0 = ib.field_k - ib.field_j;
+                  stackIn_54_0 = DungeonGridDimensions.field_k - DungeonGridDimensions.field_j;
                 } else {
-                  stackIn_54_0 = -1 + ib.field_k;
+                  stackIn_54_0 = -1 + DungeonGridDimensions.field_k;
                 }
               } else {
-                stackIn_54_0 = -1 + ib.field_j;
+                stackIn_54_0 = -1 + DungeonGridDimensions.field_j;
               }
             }
             var6 = stackIn_54_0;
             var16 = PacketBuffer.findDungeonRoomDistances(var6, param0 ^ 5);
             var8 = 0;
             var9 = -1;
-            for (var10 = 1; ib.field_l > var10; var10++) {
+            for (var10 = 1; DungeonGridDimensions.field_l > var10; var10++) {
               if (var10 != 20 &&
                 var10 != 21 &&
                 var10 != 59 &&
                 var10 != 66 &&
                 10 <= MenuScreen.a(var10, 122, var16)) {
-                var11 = sh.a(param0 + 123, var10, var16);
+                var11 = sh.measureRoomDistanceDifferenceAcrossEdge(param0 + 123, var10, var16);
                 if (-1 == var9 ||
                   var8 < var11) {
                   var8 = var11;
@@ -127,19 +127,19 @@ final class GzipDecompressor {
               }
             }
             if (var9 != -1) {
-              bo.field_Jb.setBit(var9, -126);
+              SocialContactNode.field_Jb.setBit(var9, -126);
             }
           }
           while (true) {
             var5Lifetime1 = 4;
             var6Lifetime1 = -1;
-            for (var7 = 0; var7 < ib.field_l; var7++) {
+            for (var7 = 0; var7 < DungeonGridDimensions.field_l; var7++) {
               if (var7 != 20 &&
                 var7 != 21 &&
                 var7 != 59 &&
                 var7 != 66 &&
                 8 <= MenuScreen.a(var7, -127, var4)) {
-                var8Lifetime1 = sh.a(120, var7, var4);
+                var8Lifetime1 = sh.measureRoomDistanceDifferenceAcrossEdge(120, var7, var4);
                 if (var5Lifetime1 < var8Lifetime1) {
                   var6Lifetime1 = var7;
                   var5Lifetime1 = var8Lifetime1;
@@ -147,10 +147,10 @@ final class GzipDecompressor {
               }
             }
             if (var6Lifetime1 == -1) {
-              stackIn_103_0 = bo.field_Jb;
+              stackIn_103_0 = SocialContactNode.field_Jb;
               return stackIn_103_0;
             }
-            bo.field_Jb.setBit(var6Lifetime1, -88);
+            SocialContactNode.field_Jb.setBit(var6Lifetime1, -88);
             var4 = PacketBuffer.findDungeonRoomDistances(24, 5);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -182,7 +182,7 @@ final class GzipDecompressor {
           if (param1 >= -119) {
             field_c = 72;
           }
-          im.attachMouseListeners((java.awt.Component) ((Object) param0), (byte) 94);
+          LinearSliderRenderer.attachMouseListeners((java.awt.Component) ((Object) param0), (byte) 94);
           if (ViewportSizingController.field_j != null) {
             ViewportSizingController.field_j.attach((byte) 123, (java.awt.Component) ((Object) param0));
           }

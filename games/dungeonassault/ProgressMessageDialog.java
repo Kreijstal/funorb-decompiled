@@ -68,7 +68,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                   this.replaceContent(1, var6);
                   return;
                 }
-                var6.addListenerButton(df.field_a, (WidgetEventListener) (this), (byte) -97);
+                var6.addListenerButton(LogoMeshDecoder.field_a, (WidgetEventListener) (this), (byte) -97);
               } else {
                 var6.addActionButton(9, 6824, TextFieldValidator.field_i);
               }
@@ -189,7 +189,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             return;
           }
           if (!this.field_Db) {
-            oe.a("tochangedisplayname.ws", DebouncedFieldValidator.c(true), (byte) 96);
+            ReflectionCheckRequest.a("tochangedisplayname.ws", DebouncedFieldValidator.c(true), (byte) 96);
             return;
           }
           sn.a(param1 ^ 60, 3);

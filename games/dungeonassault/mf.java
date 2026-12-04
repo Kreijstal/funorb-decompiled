@@ -152,7 +152,7 @@ final class mf {
           }
           if (0 == var3 &&
             AccountNameAvailabilityValidator.field_t == 2) {
-            var4 = -GameAppletShell.field_d + kd.correctedCurrentTimeMillis(param0 ^ -9766);
+            var4 = -GameAppletShell.field_d + DungeonAssetInitialization.correctedCurrentTimeMillis(param0 ^ -9766);
             var6 = (int)((10999L - var4) / 1000L);
             if (var6 <= 0) {
               var3 = 2;
@@ -191,7 +191,7 @@ final class mf {
           if (param0 > -75) {
             return;
           }
-          if (10 <= dk.field_c) {
+          if (10 <= CheckboxRenderer.field_c) {
             if (TextLayout.a(true)) {
               if (AccountNameAvailabilityValidator.field_n == 0) {
                 mj.a(false, param1, false);
@@ -206,8 +206,8 @@ final class mf {
             }
           } else {
             var3_int = 0;
-            if (im.field_d) {
-              im.field_d = false;
+            if (LinearSliderRenderer.field_d) {
+              LinearSliderRenderer.field_d = false;
               var3_int = 1;
             }
             BufferedRandomAccessFile.drawStartupProgressBar(AsyncUrlDownload.b(-3), jc.field_d, var3_int != 0, (byte) 105, RaiderDefinition.measureStartupAssetLoadPercent(-3));

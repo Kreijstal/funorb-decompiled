@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class rp {
-    static ef field_d;
+    static ConnectionStage field_d;
     static byte[][] field_c;
     static String[] field_b;
     static String field_a;
@@ -15,7 +15,7 @@ final class rp {
         if (Character.isISOControl(param0)) {
           return false;
         }
-        if (pp.isAsciiLetterOrDigit(-111, param0)) {
+        if (MultiStateSpriteButton.isAsciiLetterOrDigit(-111, param0)) {
           return true;
         }
         if (param0 != 45 &&
@@ -81,8 +81,8 @@ final class rp {
     }
 
     final static void a(byte param0) {
-        if (null != a.field_n) {
-          a.field_n.closeDialog((byte) 73);
+        if (null != IntegerListNode.field_n) {
+          IntegerListNode.field_n.closeDialog((byte) 73);
         }
         if (param0 > -33) {
           String var2 = (String) null;
@@ -106,10 +106,10 @@ final class rp {
             }
             return true;
           }
-          stackIn_15_0 = (gm.field_d.field_m >= ak.field_o[0]) && (!MusicPatchEnvelope.field_k);
+          stackIn_15_0 = (DungeonProfileState.field_d.field_m >= ak.field_o[0]) && (!MusicPatchEnvelope.field_k);
           return stackIn_15_0;
         }
-        stackIn_9_0 = (null != gm.field_d) && (gm.field_d.field_K != 0);
+        stackIn_9_0 = (null != DungeonProfileState.field_d) && (DungeonProfileState.field_d.field_K != 0);
         return stackIn_9_0;
     }
 
@@ -155,7 +155,7 @@ final class rp {
     }
 
     static {
-        field_d = new ef();
+        field_d = new ConnectionStage();
         field_c = new byte[250][];
         field_b = new String[]{"Gift of the Trees", "Double target <%sneak> in the next room. (Single use)"};
         field_a = "Your <col=FF8000><%0></col> was caught and eaten.";

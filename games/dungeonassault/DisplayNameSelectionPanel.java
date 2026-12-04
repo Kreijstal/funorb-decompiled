@@ -9,7 +9,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     static String field_K;
     private ValidatedTextField field_R;
     static boolean[] field_Q;
-    static gn field_L;
+    static TutorialMessagePage field_L;
 
     private final boolean isFieldValid(FieldValidatorProvider param0, int param1) {
         FieldValidator var3 = null;
@@ -123,14 +123,14 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (im.field_b.hasCompleted(36) &&
-            !param1.equals(im.field_b.getCheckedName(-2085))) {
-            im.field_b = InsetIconLabelRenderer.createDisplayNameAvailabilityCheck(param1, -8);
+          if (LinearSliderRenderer.field_b.hasCompleted(36) &&
+            !param1.equals(LinearSliderRenderer.field_b.getCheckedName(-2085))) {
+            LinearSliderRenderer.field_b = InsetIconLabelRenderer.createDisplayNameAvailabilityCheck(param1, -8);
           }
           if (param0 >= -88) {
-            field_L = (gn) null;
+            field_L = (TutorialMessagePage) null;
           }
-          stackIn_7_0 = im.field_b;
+          stackIn_7_0 = LinearSliderRenderer.field_b;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -326,9 +326,9 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_R.field_i = ByteStorage.field_d;
         this.field_R.setFieldValidator(new AccountNameAvailabilityValidator(this.field_R), 10508);
         this.field_M.field_B = false;
-        this.field_M.field_o = (WidgetRenderer) ((Object) new na());
-        this.field_N.field_o = (WidgetRenderer) ((Object) new oa());
-        this.field_R.field_o = (WidgetRenderer) ((Object) new mc(10000536));
+        this.field_M.field_o = (WidgetRenderer) ((Object) new SkinnedButtonRenderer());
+        this.field_N.field_o = (WidgetRenderer) ((Object) new TextLinkRenderer());
+        this.field_R.field_o = (WidgetRenderer) ((Object) new TextFieldRenderer(10000536));
         int var3 = 20;
         int var4 = 4;
         int var5 = 200;
@@ -362,7 +362,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         try {
           AlphaWidgetContainer.a(param0, DungeonImageButton.field_E, 76, param3, param1.field_m, param4);
           if (param2 < 94) {
-            field_L = (gn) null;
+            field_L = (TutorialMessagePage) null;
           }
           AlphaWidgetContainer.a(40 + param0, jj.field_b, 66, param3, param1.field_r, param4);
           AlphaWidgetContainer.a(param0, ProxyAuthenticationRequiredException.field_d, 87, param3, param1.field_b, param4 + 18);
@@ -439,7 +439,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (param2 != 16777215) {
             field_O = (String) null;
           }
-          var3 = sh.a((byte) -122, param0);
+          var3 = sh.reverseText((byte) -122, param0);
           if (-1 != param1.indexOf(param0)) {
             return true;
           }

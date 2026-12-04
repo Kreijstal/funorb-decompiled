@@ -3,7 +3,7 @@
  */
 final class gl extends WidgetTreeNode {
     static String field_Jb;
-    static wh field_Ib;
+    static VolumeAdjustedMusicTrack field_Ib;
     static FullscreenNoticeType field_Gb;
     static String[] field_Kb;
     static String field_Hb;
@@ -24,7 +24,7 @@ final class gl extends WidgetTreeNode {
             return false;
           }
           param0 = TextLineMetrics.replaceCharacter('_', param0, 3, "");
-          var3 = sh.a((byte) -124, param2);
+          var3 = sh.reverseText((byte) -124, param2);
           stackIn_8_0 = (param0.indexOf(param2) != -1) || (param0.indexOf(var3) != -1);
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

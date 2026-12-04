@@ -67,7 +67,7 @@ final class am {
     }
 
     static {
-        mc.setScaledAnimationTiming(50, 150);
+        TextFieldRenderer.setScaledAnimationTiming(50, 150);
         field_b = new QuickChatParameterType(1, 2, 2, 0);
     }
 }

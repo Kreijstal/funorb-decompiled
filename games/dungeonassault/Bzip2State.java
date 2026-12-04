@@ -15,7 +15,7 @@ final class Bzip2State {
     byte[] field_g;
     byte[] field_G;
     byte[][] field_r;
-    static cf[] field_q;
+    static SoundEffect[] field_q;
     int[] field_s;
     static String field_k;
     int[][] field_f;

@@ -16,7 +16,7 @@ final class IntroSlideshow {
     int[] field_c;
     int field_g;
     private BitmapFont field_o;
-    static pp field_k;
+    static MultiStateSpriteButton field_k;
     static String field_b;
     int[] field_y;
     int[] field_a;
@@ -48,7 +48,7 @@ final class IntroSlideshow {
         AgeValidator.field_s = true;
         MenuScreen.field_t = true;
         IndexedParticleEmitter.field_w.closeAllDialogs(1);
-        gh.a(23321, ProxySocketConnector.field_o, false);
+        DungeonRoomDefinitions.a(23321, ProxySocketConnector.field_o, false);
     }
 
     private final int initializeSlideshowTimeline(RgbSprite[] param0, RgbSprite[] param1, int[] param2, BitmapFont param3, int param4, String[] param5, int param6) {

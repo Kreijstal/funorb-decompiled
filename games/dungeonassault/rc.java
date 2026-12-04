@@ -3,7 +3,7 @@
  */
 final class rc {
     static java.applet.Applet field_b;
-    private static qk field_a;
+    private static SpriteFrameSkin field_a;
 
     public static void clearStaticReferences(byte param0) {
         if (param0 != -127) {
@@ -73,7 +73,7 @@ final class rc {
 
     final static void b(int param0) {
         if (param0 <= 79) {
-          field_a = (qk) null;
+          field_a = (SpriteFrameSkin) null;
         }
         String var2 = (String) null;
         ScreenPoint.replaceLoginPanel((byte) -103, (String) null, "");
@@ -91,7 +91,7 @@ final class rc {
         int var3 = 0;
         int stackIn_10_0 = 0;
         boolean stackIn_11_1 = false;
-        qk stackIn_16_0 = null;
+        SpriteFrameSkin stackIn_16_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -101,7 +101,7 @@ final class rc {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        qk var9 = null;
+        SpriteFrameSkin var9 = null;
         int var10 = 0;
         var10 = DungeonAssault.field_K;
         try {
@@ -122,24 +122,24 @@ final class rc {
             var6 = StripedProgressWidget.field_K[var3];
             stackIn_10_0 = 107;
             stackIn_11_1 = !(var4 < 0);
-            var7 = rb.measureSelectedFontTextWidthWithIntGuard(stackIn_10_0, stackIn_11_1, var6);
+            var7 = CheckboxWidget.measureSelectedFontTextWidthWithIntGuard(stackIn_10_0, stackIn_11_1, var6);
             var8 = -(var7 >> 1) + ArchiveIndex.field_e;
             if (var4 >= 0) {
               var2 = var2 + SoundCache.field_j;
               if (var4 != RaiderDefinition.field_h.field_b) {
-                stackIn_16_0 = (qk) (field_a);
+                stackIn_16_0 = (SpriteFrameSkin) (field_a);
               } else {
                 stackIn_16_0 = MidiPcmStream.field_y;
               }
               var9 = stackIn_16_0;
               if (var9 != null) {
-                var9.a(var2, cd.field_e + (i.field_o << 1), var7 + (StateStyledWidget.field_w << 1), 112, var8 - StateStyledWidget.field_w);
+                var9.drawFrame(var2, LoginIdentifier.field_e + (SavedRasterState.field_o << 1), var7 + (StateStyledWidget.field_w << 1), 112, var8 - StateStyledWidget.field_w);
               }
-              var2 = var2 + i.field_o;
+              var2 = var2 + SavedRasterState.field_o;
             }
             if (var4 >= 0) {
               mp.field_a.drawString(var6, var8, AccountServiceResult.field_e + var2, var5, -1);
-              var2 = var2 + (cd.field_e + (i.field_o + SoundCache.field_j));
+              var2 = var2 + (LoginIdentifier.field_e + (SavedRasterState.field_o + SoundCache.field_j));
             } else {
               hc.field_e.drawString(var6, var8, var2 + SingleChildWidgetContainer.field_C, var5, -1);
               var2 = var2 + QuickChatPhraseRepository.field_a;

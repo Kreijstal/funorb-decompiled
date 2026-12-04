@@ -3,13 +3,13 @@
  */
 final class DungeonConfirmationDialog extends DungeonModalDialog {
     boolean field_r;
-    private pp field_n;
+    private MultiStateSpriteButton field_n;
     static RgbSprite field_o;
     int field_u;
     static String field_q;
     private String field_p;
     private String field_m;
-    private pp field_s;
+    private MultiStateSpriteButton field_s;
     static int field_t;
 
     DungeonConfirmationDialog(String param0, String param1, int param2) {
@@ -30,7 +30,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
     final static void a(int param0, String param1) {
         try {
           DungeonTileState.setPendingLoginPlayerName(param1, 14);
-          gh.a(23321, sl.field_a, false);
+          DungeonRoomDefinitions.a(23321, sl.field_a, false);
           if (param0 >= -1) {
             DungeonConfirmationDialog.d(79);
           }
@@ -149,8 +149,8 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
           vd.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
           jc.a(40, 80, 14, 1, 2, 1);
           jc.a(40, -88 + this.field_a, 14, 1, 2, 1);
-          oe.field_m.draw(8, 21);
-          oe.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
+          ReflectionCheckRequest.field_m.draw(8, 21);
+          ReflectionCheckRequest.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
           QuickChatParameterType.field_e.drawFlippedVertical(23, -38 + this.field_i);
           QuickChatParameterType.field_e.drawFlippedBothAxes(this.field_a - 39, this.field_i - 38);
           SingleChildWidgetContainer.a(this.field_p, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (36 + IntrusiveNode.field_c.field_H >> 1) + 14, IntrusiveNode.field_c);
@@ -177,8 +177,8 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
         vd.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
         jc.a(40, 80, 14, 1, 2, 1);
         jc.a(40, -88 + this.field_a, 14, 1, 2, 1);
-        oe.field_m.draw(8, 21);
-        oe.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
+        ReflectionCheckRequest.field_m.draw(8, 21);
+        ReflectionCheckRequest.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
         QuickChatParameterType.field_e.drawFlippedVertical(23, -38 + this.field_i);
         QuickChatParameterType.field_e.drawFlippedBothAxes(this.field_a - 39, this.field_i - 38);
         SingleChildWidgetContainer.a(this.field_p, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (36 + IntrusiveNode.field_c.field_H >> 1) + 14, IntrusiveNode.field_c);

@@ -5,7 +5,7 @@ import java.io.*;
 
 final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     static String field_z;
-    static ef field_B;
+    static ConnectionStage field_B;
     static String[] field_A;
     private BufferedSocket field_D;
     static String field_u;
@@ -25,7 +25,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         field_w = null;
         field_A = null;
         if (param0 < 0) {
-          field_B = (ef) null;
+          field_B = (ConnectionStage) null;
         }
         field_v = null;
     }
@@ -86,7 +86,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           NetworkArchiveRequest var2Lifetime1;
           var16 = DungeonAssault.field_K;
           if (null != this.field_D) {
-            var2_long = kd.correctedCurrentTimeMillis(-2456);
+            var2_long = DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
             var4 = (int)(-this.field_n + var2_long);
             this.field_n = var2_long;
             if (var4 > 200) {
@@ -398,7 +398,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
             }
             this.field_a = 0;
-            this.field_n = kd.correctedCurrentTimeMillis(-2456);
+            this.field_n = DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter3) {
             decompiledCaughtException = decompiledCaughtParameter3;
@@ -548,7 +548,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         field_A = new String[]{null, "After selecting your target, you now need to choose which <%raiders> will form the party to send out. Select up to four <%raiders> by <col=FF0000>left-clicking on them</col>, then <col=FF0000>click 'Raid' to continue</col>. Remember to take a selection of <%raiders> with skills to overcome any form of defence you might encounter."};
         field_u = "DUNGEON ASSAULT";
         field_C = new String[]{"Surprise", "There are other aspects to combat between raiders and monsters; first is the element of <%highlight>surprise</col>. If your raider succeeds in surprising the monster, it will be able to <%highlight>strike first</col> - coupled with a high <%attack> skill, your raider may be able to defeat the monster before it gets a chance to strike back."};
-        field_B = new ef();
+        field_B = new ConnectionStage();
         field_w = "Sort rooms by <%0>";
         field_y = new QuickChatParameterType(2, 4, 4, 0);
         field_x = "This password contains your email address, and would be easy to guess";

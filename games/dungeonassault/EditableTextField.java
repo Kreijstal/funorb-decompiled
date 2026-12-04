@@ -98,7 +98,7 @@ class EditableTextField extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          this.field_I = kd.correctedCurrentTimeMillis(-2456);
+          this.field_I = DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
           if (param3 < 55) {
             this.field_R = 21;
           }
@@ -157,7 +157,7 @@ class EditableTextField extends InteractiveWidget {
               }
               if (param2 == 96) {
                 if (0 < this.field_L) {
-                  if (qk.field_e[82]) {
+                  if (SpriteFrameSkin.field_e[82]) {
                     stackIn_47_1 = this.findPreviousWordBoundary(88);
                   } else {
                     stackIn_47_1 = this.field_L - 1;
@@ -168,7 +168,7 @@ class EditableTextField extends InteractiveWidget {
               } else {
                 if (97 == param2) {
                   if (this.field_L < this.field_w.length()) {
-                    if (!qk.field_e[82]) {
+                    if (!SpriteFrameSkin.field_e[82]) {
                       stackIn_41_1 = 1 + this.field_L;
                     } else {
                       stackIn_41_1 = this.findNextWordBoundary((byte) 116);
@@ -189,17 +189,17 @@ class EditableTextField extends InteractiveWidget {
                     this.submitText(32);
                     return true;
                   }
-                  if (qk.field_e[82] &&
+                  if (SpriteFrameSkin.field_e[82] &&
                     param2 == 65) {
                     this.cutSelection(0);
                     return true;
                   }
-                  if (qk.field_e[82] &&
+                  if (SpriteFrameSkin.field_e[82] &&
                     param2 == 66) {
                     this.copySelection((byte) -86);
                     return true;
                   }
-                  if (qk.field_e[82] &&
+                  if (SpriteFrameSkin.field_e[82] &&
                     67 == param2) {
                     this.pasteClipboardText(69);
                     return true;
@@ -370,7 +370,7 @@ class EditableTextField extends InteractiveWidget {
             stackIn_7_1 = 0;
           }
           this.moveCaret(stackIn_7_1, 6931);
-          var9 = kd.correctedCurrentTimeMillis(-2456);
+          var9 = DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
           stackIn_10_1 = !(-this.field_O + var9 >= 250L);
           this.field_N = stackIn_10_1;
           if (this.field_N) {
@@ -409,7 +409,7 @@ class EditableTextField extends InteractiveWidget {
             if (this.field_L != this.field_M) {
               var8.paintSelection(this.field_M, param1, param3, (UiWidget) (this), 33, this.field_L);
             }
-            var6 = kd.correctedCurrentTimeMillis(param2 - 2456);
+            var6 = DungeonAssetInitialization.correctedCurrentTimeMillis(param2 - 2456);
             if ((-this.field_I + var6) % 1000L < 500L) {
               var8.paintCaret((UiWidget) (this), this.field_L, param3, -1, param1);
             }
@@ -489,7 +489,7 @@ class EditableTextField extends InteractiveWidget {
         if (param1 != 6931) {
           field_P = false;
         }
-        if (!qk.field_e[81]) {
+        if (!SpriteFrameSkin.field_e[81]) {
           this.field_M = this.field_L;
         }
     }
@@ -542,7 +542,7 @@ class EditableTextField extends InteractiveWidget {
                 this.field_L = var6;
               }
             }
-            this.field_I = kd.correctedCurrentTimeMillis(-2456);
+            this.field_I = DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "rm.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
@@ -559,7 +559,7 @@ class EditableTextField extends InteractiveWidget {
           this.field_o = LoginCredentials.field_a.field_c;
           this.setText(param0, true, (byte) 57);
           this.field_Q = true;
-          this.field_I = kd.correctedCurrentTimeMillis(-2456);
+          this.field_I = DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "rm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -713,7 +713,7 @@ class EditableTextField extends InteractiveWidget {
             if (hc.field_d != 2) {
               ResizableModalDialog.field_db = HorizontalScrollbar.field_C;
             } else {
-              ResizableModalDialog.field_db = na.field_G;
+              ResizableModalDialog.field_db = SkinnedButtonRenderer.field_G;
             }
           } else {
             ResizableModalDialog.field_db = LoginCredentials.field_e;

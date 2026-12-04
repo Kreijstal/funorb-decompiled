@@ -76,11 +76,11 @@ final class ByteArrayPoolSupport {
 
     final static void a(int param0, String param1, int param2, int param3, int param4, int param5, String param6, String param7) {
         RaiderDefinition stackIn_5_0 = null;
-        cf stackIn_6_1 = null;
+        SoundEffect stackIn_6_1 = null;
         RaiderDefinition stackIn_8_0 = null;
-        cf stackIn_9_1 = null;
+        SoundEffect stackIn_9_1 = null;
         RaiderDefinition stackIn_13_0 = null;
-        cf stackIn_14_1 = null;
+        SoundEffect stackIn_14_1 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -93,7 +93,7 @@ final class ByteArrayPoolSupport {
         RuntimeException var8_ref = null;
         String var9 = null;
         try {
-          var8 = hp.field_b[param2];
+          var8 = RaiderTypeDefinitions.field_b[param2];
           if (var8 == null) {
             return;
           }

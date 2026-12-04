@@ -238,7 +238,7 @@ abstract class TextLayout {
           IntroSlideshow.a((byte) -86);
           AccountNameAvailabilityValidator.field_n = 11;
         }
-        u.field_O = true;
+        RaiderTypeImageButton.field_O = true;
     }
 
     final static LoginCredentials createLoginCredentials(String param0, boolean param1, long param2, boolean param3, String param4) {
@@ -349,7 +349,7 @@ abstract class TextLayout {
           return;
         }
         try {
-          gh.field_i[param3] = new DungeonRoomType(param3, param5, param7, param10, param6, param1, param2, param12, param4, param0, param11, param9);
+          DungeonRoomDefinitions.field_i[param3] = new DungeonRoomType(param3, param5, param7, param10, param6, param1, param2, param12, param4, param0, param11, param9);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "l.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + (param9 != null ? "{...}" : "null") + ',' + param10 + ',' + param11 + ',' + param12 + ')');
         }

@@ -8,10 +8,10 @@ final class ig {
     final static void a(int param0, boolean param1) {
         if (param0 >= -15) {
           field_b = (String[]) null;
-          im.field_b.finishAvailabilityCheck(param1, false);
+          LinearSliderRenderer.field_b.finishAvailabilityCheck(param1, false);
           return;
         }
-        im.field_b.finishAvailabilityCheck(param1, false);
+        LinearSliderRenderer.field_b.finishAvailabilityCheck(param1, false);
     }
 
     final static void carryTextColorAcrossLines(String[] args, byte param1) {
@@ -70,14 +70,14 @@ final class ig {
     final static void lowerSoundVolumeOneStep(int param0) {
         int var1 = 0;
         if (param0 <= -25) {
-          if (oo.field_d <= 32) {
+          if (SoundEffectVolumeSettings.field_d <= 32) {
             OverheadDungeonViewport.d(-110, 0);
           } else {
-            var1 = oo.field_d % 32;
+            var1 = SoundEffectVolumeSettings.field_d % 32;
             if (var1 == 0) {
               var1 = 32;
             }
-            OverheadDungeonViewport.d(62, -var1 + oo.field_d);
+            OverheadDungeonViewport.d(62, -var1 + SoundEffectVolumeSettings.field_d);
           }
           return;
         }

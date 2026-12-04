@@ -222,29 +222,29 @@ final class AgeValidator extends TextFieldValidator {
           DualLinkNode.field_m[5] = StripedProgressWidget.field_C.toUpperCase();
           DualLinkNode.field_m[6] = rl.field_a.toUpperCase();
           DualLinkNode.field_m[7] = ue.field_m.toUpperCase();
-          DualLinkNode.field_m[8] = kd.field_a.toUpperCase();
+          DualLinkNode.field_m[8] = DungeonAssetInitialization.field_a.toUpperCase();
           DualLinkNode.field_m[9] = wo.field_d.toUpperCase();
           DualLinkNode.field_m[10] = null;
           DualLinkNode.field_m[11] = vd.field_d.toUpperCase();
-          DualLinkNode.field_m[12] = cd.field_h.toUpperCase();
+          DualLinkNode.field_m[12] = LoginIdentifier.field_h.toUpperCase();
           DualLinkNode.field_m[13] = VerticalScrollbar.field_B.toUpperCase();
           DualLinkNode.field_m[14] = HuffmanDecoder.field_a.toUpperCase();
-          DualLinkNode.field_m[15] = ef.field_g.toUpperCase();
+          DualLinkNode.field_m[15] = ConnectionStage.field_g.toUpperCase();
           DualLinkNode.field_m[16] = uo.field_e.toUpperCase();
           DualLinkNode.field_m[17] = jg.field_e.toUpperCase();
           DualLinkNode.field_m[18] = PlayerDungeonProfile.field_E.toUpperCase();
           DualLinkNode.field_m[19] = ArchiveLoadStep.field_a.toUpperCase();
           DualLinkNode.field_m[20] = ub.field_k.toUpperCase();
           DualLinkNode.field_m[21] = ArchiveRequest.field_y.toUpperCase();
-          DualLinkNode.field_m[22] = ag.field_b.toUpperCase();
+          DualLinkNode.field_m[22] = MasteryOrbTheme.field_b.toUpperCase();
           DualLinkNode.field_m[23] = uj.field_e.toUpperCase();
           DualLinkNode.field_m[24] = SecondaryNodeDequeIterator.field_k.toUpperCase();
           DualLinkNode.field_m[26] = KeyboardInput.field_d.toUpperCase();
           DualLinkNode.field_m[25] = StateStyledWidget.field_y.toUpperCase();
-          DualLinkNode.field_m[27] = hk.field_a.toUpperCase();
+          DualLinkNode.field_m[27] = MeshRenderTables.field_a.toUpperCase();
           var1 = new String[ob.field_ac][];
-          var1[ob.field_fc] = bo.field_Gb;
-          var1[ob.field_hc] = ao.field_i;
+          var1[ob.field_fc] = SocialContactNode.field_Gb;
+          var1[ob.field_hc] = DeferredGamePacket.field_i;
           var1[ob.field_Mb] = DefaultTextWidgetRenderer.field_h;
           var1[ob.field_Wb] = DualLinkDeque.field_c;
           var1[ob.field_Nb] = jm.field_a;
@@ -252,12 +252,12 @@ final class AgeValidator extends TextFieldValidator {
           var1[ob.field_Hb] = qj.field_f;
           var1[ob.field_Ob] = StateStyledWidget.field_F;
           var1[ob.field_Qb] = ob.field_oc;
-          var1[ob.field_Lb] = sp.field_g;
+          var1[ob.field_Lb] = GameSocketState.field_g;
           var1[ob.field_mc] = DungeonWidgetContainer.field_z;
           var1[ob.field_dc] = li.field_f;
           var1[ob.field_Vb] = vb.field_b;
           var1[ob.field_Zb] = ob.field_Rb;
-          var1[ob.field_Jb] = oa.field_g;
+          var1[ob.field_Jb] = TextLinkRenderer.field_g;
           var1[ob.field_Sb] = vc.field_d;
           var1[ob.field_Ib] = IndexedParticleEmitter.field_d;
           var1[ob.field_Gb] = HuffmanDecoder.field_d;
@@ -271,7 +271,7 @@ final class AgeValidator extends TextFieldValidator {
           var2[ob.field_hc] = IntrusiveNode.field_f;
           var2[ob.field_Mb] = rp.field_f;
           var2[ob.field_Wb] = DropTargetWidgetContainer.field_H;
-          var2[ob.field_Nb] = hk.field_d;
+          var2[ob.field_Nb] = MeshRenderTables.field_d;
           var2[ob.field_jc] = mi.field_a;
           var2[ob.field_Hb] = al.field_i;
           var2[ob.field_Ob] = dm.field_e;
@@ -290,7 +290,7 @@ final class AgeValidator extends TextFieldValidator {
           var2[ob.field_bc] = LoginPanel.field_N;
           var2[ob.field_ec] = ua.field_c;
           var2[ob.field_Ub] = WeightedCacheEntry.field_z;
-          var9 = hp.field_b;
+          var9 = RaiderTypeDefinitions.field_b;
           for (var4_int = 0; var9.length > var4_int; var4_int++) {
             var10 = var9[var4_int];
             if (var10 != null) {
@@ -309,279 +309,279 @@ final class AgeValidator extends TextFieldValidator {
           }
           var3_ref_String = d.field_a;
           var4 = FullscreenStatusDialog.field_lb;
-          if (null != hp.field_b[1]) {
-            hp.field_b[1].field_F = var3_ref_String;
-            hp.field_b[1].field_G = var4;
+          if (null != RaiderTypeDefinitions.field_b[1]) {
+            RaiderTypeDefinitions.field_b[1].field_F = var3_ref_String;
+            RaiderTypeDefinitions.field_b[1].field_G = var4;
           }
           var3_ref_StringLifetime1 = ValidationStatusIcon.field_J;
-          var4Lifetime1 = a.field_p;
-          if (null != hp.field_b[2]) {
-            hp.field_b[2].field_G = var4Lifetime1;
-            hp.field_b[2].field_F = var3_ref_StringLifetime1;
+          var4Lifetime1 = IntegerListNode.field_p;
+          if (null != RaiderTypeDefinitions.field_b[2]) {
+            RaiderTypeDefinitions.field_b[2].field_G = var4Lifetime1;
+            RaiderTypeDefinitions.field_b[2].field_F = var3_ref_StringLifetime1;
           }
           var3_ref_StringLifetime2 = ub.field_l;
           var4Lifetime2 = mm.field_m;
-          if (hp.field_b[3] != null) {
-            hp.field_b[3].field_F = var3_ref_StringLifetime2;
-            hp.field_b[3].field_G = var4Lifetime2;
+          if (RaiderTypeDefinitions.field_b[3] != null) {
+            RaiderTypeDefinitions.field_b[3].field_F = var3_ref_StringLifetime2;
+            RaiderTypeDefinitions.field_b[3].field_G = var4Lifetime2;
           }
           var3_ref_StringLifetime3 = FrameTimer.field_a;
           var4Lifetime3 = TextTemplateVariables.field_d;
-          if (null != hp.field_b[4]) {
-            hp.field_b[4].field_G = var4Lifetime3;
-            hp.field_b[4].field_F = var3_ref_StringLifetime3;
+          if (null != RaiderTypeDefinitions.field_b[4]) {
+            RaiderTypeDefinitions.field_b[4].field_G = var4Lifetime3;
+            RaiderTypeDefinitions.field_b[4].field_F = var3_ref_StringLifetime3;
           }
           var3_ref_StringLifetime4 = ml.field_c;
           var4Lifetime4 = fj.field_c;
-          if (null != hp.field_b[5]) {
-            hp.field_b[5].field_F = var3_ref_StringLifetime4;
-            hp.field_b[5].field_G = var4Lifetime4;
+          if (null != RaiderTypeDefinitions.field_b[5]) {
+            RaiderTypeDefinitions.field_b[5].field_F = var3_ref_StringLifetime4;
+            RaiderTypeDefinitions.field_b[5].field_G = var4Lifetime4;
           }
           var3_ref_StringLifetime5 = DungeonAssault.field_J;
-          var4Lifetime5 = gh.field_j;
-          if (hp.field_b[6] != null) {
-            hp.field_b[6].field_G = var4Lifetime5;
-            hp.field_b[6].field_F = var3_ref_StringLifetime5;
+          var4Lifetime5 = DungeonRoomDefinitions.field_j;
+          if (RaiderTypeDefinitions.field_b[6] != null) {
+            RaiderTypeDefinitions.field_b[6].field_G = var4Lifetime5;
+            RaiderTypeDefinitions.field_b[6].field_F = var3_ref_StringLifetime5;
           }
           var3_ref_StringLifetime6 = fb.field_b;
           var4Lifetime6 = NetworkGameClient.field_t;
-          if (null != hp.field_b[7]) {
-            hp.field_b[7].field_F = var3_ref_StringLifetime6;
-            hp.field_b[7].field_G = var4Lifetime6;
+          if (null != RaiderTypeDefinitions.field_b[7]) {
+            RaiderTypeDefinitions.field_b[7].field_F = var3_ref_StringLifetime6;
+            RaiderTypeDefinitions.field_b[7].field_G = var4Lifetime6;
           }
           var3_ref_StringLifetime7 = jl.field_b;
           var4Lifetime7 = RaiderSelectionWidget.field_ab;
-          if (null != hp.field_b[8]) {
-            hp.field_b[8].field_G = var4Lifetime7;
-            hp.field_b[8].field_F = var3_ref_StringLifetime7;
+          if (null != RaiderTypeDefinitions.field_b[8]) {
+            RaiderTypeDefinitions.field_b[8].field_G = var4Lifetime7;
+            RaiderTypeDefinitions.field_b[8].field_F = var3_ref_StringLifetime7;
           }
           var3_ref_StringLifetime8 = StandardContentDialog.field_Cb;
           var4Lifetime8 = RaiderDetailsTooltip.field_h;
-          if (hp.field_b[9] != null) {
-            hp.field_b[9].field_G = var4Lifetime8;
-            hp.field_b[9].field_F = var3_ref_StringLifetime8;
+          if (RaiderTypeDefinitions.field_b[9] != null) {
+            RaiderTypeDefinitions.field_b[9].field_G = var4Lifetime8;
+            RaiderTypeDefinitions.field_b[9].field_F = var3_ref_StringLifetime8;
           }
           var3_ref_StringLifetime9 = Bzip2State.field_H;
           var4Lifetime9 = DualLinkHashTable.field_h;
-          if (hp.field_b[10] != null) {
-            hp.field_b[10].field_F = var3_ref_StringLifetime9;
-            hp.field_b[10].field_G = var4Lifetime9;
+          if (RaiderTypeDefinitions.field_b[10] != null) {
+            RaiderTypeDefinitions.field_b[10].field_F = var3_ref_StringLifetime9;
+            RaiderTypeDefinitions.field_b[10].field_G = var4Lifetime9;
           }
           var3_ref_StringLifetime10 = LoginPanel.field_W;
           var4Lifetime10 = StripedProgressWidget.field_Q;
-          if (hp.field_b[11] != null) {
-            hp.field_b[11].field_G = var4Lifetime10;
-            hp.field_b[11].field_F = var3_ref_StringLifetime10;
+          if (RaiderTypeDefinitions.field_b[11] != null) {
+            RaiderTypeDefinitions.field_b[11].field_G = var4Lifetime10;
+            RaiderTypeDefinitions.field_b[11].field_F = var3_ref_StringLifetime10;
           }
-          var3_ref_StringLifetime11 = df.field_g;
+          var3_ref_StringLifetime11 = LogoMeshDecoder.field_g;
           var4Lifetime11 = IndexedParticleEmitter.field_r;
-          if (hp.field_b[12] != null) {
-            hp.field_b[12].field_G = var4Lifetime11;
-            hp.field_b[12].field_F = var3_ref_StringLifetime11;
+          if (RaiderTypeDefinitions.field_b[12] != null) {
+            RaiderTypeDefinitions.field_b[12].field_G = var4Lifetime11;
+            RaiderTypeDefinitions.field_b[12].field_F = var3_ref_StringLifetime11;
           }
           var3_ref_StringLifetime12 = SaveChangesDialog.field_v;
           var4Lifetime12 = RememberedLoginMethod.field_a;
-          if (null != hp.field_b[13]) {
-            hp.field_b[13].field_F = var3_ref_StringLifetime12;
-            hp.field_b[13].field_G = var4Lifetime12;
+          if (null != RaiderTypeDefinitions.field_b[13]) {
+            RaiderTypeDefinitions.field_b[13].field_F = var3_ref_StringLifetime12;
+            RaiderTypeDefinitions.field_b[13].field_G = var4Lifetime12;
           }
           var3_ref_StringLifetime13 = WidgetTreeNode.field_jb;
-          var4Lifetime13 = a.field_l;
-          if (hp.field_b[14] != null) {
-            hp.field_b[14].field_G = var4Lifetime13;
-            hp.field_b[14].field_F = var3_ref_StringLifetime13;
+          var4Lifetime13 = IntegerListNode.field_l;
+          if (RaiderTypeDefinitions.field_b[14] != null) {
+            RaiderTypeDefinitions.field_b[14].field_G = var4Lifetime13;
+            RaiderTypeDefinitions.field_b[14].field_F = var3_ref_StringLifetime13;
           }
           var3_ref_StringLifetime14 = AlphaWidgetContainer.field_I;
-          var4Lifetime14 = df.field_f;
-          if (null != hp.field_b[15]) {
-            hp.field_b[15].field_F = var3_ref_StringLifetime14;
-            hp.field_b[15].field_G = var4Lifetime14;
+          var4Lifetime14 = LogoMeshDecoder.field_f;
+          if (null != RaiderTypeDefinitions.field_b[15]) {
+            RaiderTypeDefinitions.field_b[15].field_F = var3_ref_StringLifetime14;
+            RaiderTypeDefinitions.field_b[15].field_G = var4Lifetime14;
           }
           var3_ref_StringLifetime15 = ik.field_d;
           var4Lifetime15 = ik.field_c;
-          if (hp.field_b[16] != null) {
-            hp.field_b[16].field_G = var4Lifetime15;
-            hp.field_b[16].field_F = var3_ref_StringLifetime15;
+          if (RaiderTypeDefinitions.field_b[16] != null) {
+            RaiderTypeDefinitions.field_b[16].field_G = var4Lifetime15;
+            RaiderTypeDefinitions.field_b[16].field_F = var3_ref_StringLifetime15;
           }
           var3_ref_StringLifetime16 = ua.field_d;
           var4Lifetime16 = RaiderDefinition.field_n;
-          if (null != hp.field_b[17]) {
-            hp.field_b[17].field_F = var3_ref_StringLifetime16;
-            hp.field_b[17].field_G = var4Lifetime16;
+          if (null != RaiderTypeDefinitions.field_b[17]) {
+            RaiderTypeDefinitions.field_b[17].field_F = var3_ref_StringLifetime16;
+            RaiderTypeDefinitions.field_b[17].field_G = var4Lifetime16;
           }
-          var3_ref_StringLifetime17 = oa.field_i;
-          var4Lifetime17 = oe.field_p;
-          if (hp.field_b[18] != null) {
-            hp.field_b[18].field_G = var4Lifetime17;
-            hp.field_b[18].field_F = var3_ref_StringLifetime17;
+          var3_ref_StringLifetime17 = TextLinkRenderer.field_i;
+          var4Lifetime17 = ReflectionCheckRequest.field_p;
+          if (RaiderTypeDefinitions.field_b[18] != null) {
+            RaiderTypeDefinitions.field_b[18].field_G = var4Lifetime17;
+            RaiderTypeDefinitions.field_b[18].field_F = var3_ref_StringLifetime17;
           }
           var3_ref_StringLifetime18 = MenuSelectionInput.field_c;
           var4Lifetime18 = ta.field_h;
-          if (null != hp.field_b[19]) {
-            hp.field_b[19].field_F = var3_ref_StringLifetime18;
-            hp.field_b[19].field_G = var4Lifetime18;
+          if (null != RaiderTypeDefinitions.field_b[19]) {
+            RaiderTypeDefinitions.field_b[19].field_F = var3_ref_StringLifetime18;
+            RaiderTypeDefinitions.field_b[19].field_G = var4Lifetime18;
           }
           var3_ref_StringLifetime19 = DungeonSoundEffectPlayback.field_l;
           var4Lifetime19 = DungeonTileState.field_k;
-          if (null != hp.field_b[20]) {
-            hp.field_b[20].field_F = var3_ref_StringLifetime19;
-            hp.field_b[20].field_G = var4Lifetime19;
+          if (null != RaiderTypeDefinitions.field_b[20]) {
+            RaiderTypeDefinitions.field_b[20].field_F = var3_ref_StringLifetime19;
+            RaiderTypeDefinitions.field_b[20].field_G = var4Lifetime19;
           }
-          var3_ref_StringLifetime20 = bo.field_Mb;
+          var3_ref_StringLifetime20 = SocialContactNode.field_Mb;
           var4Lifetime20 = DungeonConfirmationDialog.field_q;
-          if (hp.field_b[21] != null) {
-            hp.field_b[21].field_F = var3_ref_StringLifetime20;
-            hp.field_b[21].field_G = var4Lifetime20;
+          if (RaiderTypeDefinitions.field_b[21] != null) {
+            RaiderTypeDefinitions.field_b[21].field_F = var3_ref_StringLifetime20;
+            RaiderTypeDefinitions.field_b[21].field_G = var4Lifetime20;
           }
           var3_ref_StringLifetime21 = op.field_b;
           var4Lifetime21 = field_r;
-          if (hp.field_b[22] != null) {
-            hp.field_b[22].field_F = var3_ref_StringLifetime21;
-            hp.field_b[22].field_G = var4Lifetime21;
+          if (RaiderTypeDefinitions.field_b[22] != null) {
+            RaiderTypeDefinitions.field_b[22].field_F = var3_ref_StringLifetime21;
+            RaiderTypeDefinitions.field_b[22].field_G = var4Lifetime21;
           }
           var3_ref_StringLifetime22 = SaveChangesDialog.field_p;
-          var4Lifetime22 = gh.field_b;
-          if (null != hp.field_b[23]) {
-            hp.field_b[23].field_G = var4Lifetime22;
-            hp.field_b[23].field_F = var3_ref_StringLifetime22;
+          var4Lifetime22 = DungeonRoomDefinitions.field_b;
+          if (null != RaiderTypeDefinitions.field_b[23]) {
+            RaiderTypeDefinitions.field_b[23].field_G = var4Lifetime22;
+            RaiderTypeDefinitions.field_b[23].field_F = var3_ref_StringLifetime22;
           }
-          var3_ref_StringLifetime23 = sp.field_f;
-          var4Lifetime23 = dk.field_a;
-          if (null != hp.field_b[24]) {
-            hp.field_b[24].field_G = var4Lifetime23;
-            hp.field_b[24].field_F = var3_ref_StringLifetime23;
+          var3_ref_StringLifetime23 = GameSocketState.field_f;
+          var4Lifetime23 = CheckboxRenderer.field_a;
+          if (null != RaiderTypeDefinitions.field_b[24]) {
+            RaiderTypeDefinitions.field_b[24].field_G = var4Lifetime23;
+            RaiderTypeDefinitions.field_b[24].field_F = var3_ref_StringLifetime23;
           }
-          var3_ref_StringLifetime24 = hp.field_d;
+          var3_ref_StringLifetime24 = RaiderTypeDefinitions.field_d;
           var4Lifetime24 = hc.field_g;
-          if (hp.field_b[25] != null) {
-            hp.field_b[25].field_G = var4Lifetime24;
-            hp.field_b[25].field_F = var3_ref_StringLifetime24;
+          if (RaiderTypeDefinitions.field_b[25] != null) {
+            RaiderTypeDefinitions.field_b[25].field_G = var4Lifetime24;
+            RaiderTypeDefinitions.field_b[25].field_F = var3_ref_StringLifetime24;
           }
           var3_ref_StringLifetime25 = mp.field_g;
           var4Lifetime25 = MarkerSliderWidget.field_M;
-          if (hp.field_b[26] != null) {
-            hp.field_b[26].field_F = var3_ref_StringLifetime25;
-            hp.field_b[26].field_G = var4Lifetime25;
+          if (RaiderTypeDefinitions.field_b[26] != null) {
+            RaiderTypeDefinitions.field_b[26].field_F = var3_ref_StringLifetime25;
+            RaiderTypeDefinitions.field_b[26].field_G = var4Lifetime25;
           }
           var3_ref_StringLifetime26 = RaidSetupAndResultsDialog.field_m;
           var4Lifetime26 = DelegatingCanvas.field_l;
-          if (hp.field_b[27] != null) {
-            hp.field_b[27].field_G = var4Lifetime26;
-            hp.field_b[27].field_F = var3_ref_StringLifetime26;
+          if (RaiderTypeDefinitions.field_b[27] != null) {
+            RaiderTypeDefinitions.field_b[27].field_G = var4Lifetime26;
+            RaiderTypeDefinitions.field_b[27].field_F = var3_ref_StringLifetime26;
           }
           var3_ref_StringLifetime27 = uf.field_c;
           var4Lifetime27 = jm.field_g;
-          if (null != hp.field_b[28]) {
-            hp.field_b[28].field_F = var3_ref_StringLifetime27;
-            hp.field_b[28].field_G = var4Lifetime27;
+          if (null != RaiderTypeDefinitions.field_b[28]) {
+            RaiderTypeDefinitions.field_b[28].field_F = var3_ref_StringLifetime27;
+            RaiderTypeDefinitions.field_b[28].field_G = var4Lifetime27;
           }
           var3_ref_StringLifetime28 = ImageProducerRasterBuffer.field_i;
           var4Lifetime28 = IterableNodeHashTable.field_c;
-          if (hp.field_b[29] != null) {
-            hp.field_b[29].field_G = var4Lifetime28;
-            hp.field_b[29].field_F = var3_ref_StringLifetime28;
+          if (RaiderTypeDefinitions.field_b[29] != null) {
+            RaiderTypeDefinitions.field_b[29].field_G = var4Lifetime28;
+            RaiderTypeDefinitions.field_b[29].field_F = var3_ref_StringLifetime28;
           }
           var3_ref_StringLifetime29 = PlainTextTooltip.field_k;
           var4Lifetime29 = kj.field_i;
-          if (hp.field_b[30] != null) {
-            hp.field_b[30].field_G = var4Lifetime29;
-            hp.field_b[30].field_F = var3_ref_StringLifetime29;
+          if (RaiderTypeDefinitions.field_b[30] != null) {
+            RaiderTypeDefinitions.field_b[30].field_G = var4Lifetime29;
+            RaiderTypeDefinitions.field_b[30].field_F = var3_ref_StringLifetime29;
           }
           var3_ref_StringLifetime30 = RaiderRecruitmentScreen.field_v;
           var4Lifetime30 = no.field_b;
-          if (null != hp.field_b[31]) {
-            hp.field_b[31].field_F = var3_ref_StringLifetime30;
-            hp.field_b[31].field_G = var4Lifetime30;
+          if (null != RaiderTypeDefinitions.field_b[31]) {
+            RaiderTypeDefinitions.field_b[31].field_F = var3_ref_StringLifetime30;
+            RaiderTypeDefinitions.field_b[31].field_G = var4Lifetime30;
           }
-          var3_ref_StringLifetime31 = gh.field_e;
-          var4Lifetime31 = oo.field_e;
-          if (null != hp.field_b[32]) {
-            hp.field_b[32].field_G = var4Lifetime31;
-            hp.field_b[32].field_F = var3_ref_StringLifetime31;
+          var3_ref_StringLifetime31 = DungeonRoomDefinitions.field_e;
+          var4Lifetime31 = SoundEffectVolumeSettings.field_e;
+          if (null != RaiderTypeDefinitions.field_b[32]) {
+            RaiderTypeDefinitions.field_b[32].field_G = var4Lifetime31;
+            RaiderTypeDefinitions.field_b[32].field_F = var3_ref_StringLifetime31;
           }
           var3_ref_StringLifetime32 = sg.field_f;
           var4Lifetime32 = AccountServiceResult.field_b;
-          if (null != hp.field_b[33]) {
-            hp.field_b[33].field_G = var4Lifetime32;
-            hp.field_b[33].field_F = var3_ref_StringLifetime32;
+          if (null != RaiderTypeDefinitions.field_b[33]) {
+            RaiderTypeDefinitions.field_b[33].field_G = var4Lifetime32;
+            RaiderTypeDefinitions.field_b[33].field_F = var3_ref_StringLifetime32;
           }
           var3_ref_StringLifetime33 = UiWidget.field_r;
           var4Lifetime33 = jd.field_n;
-          if (hp.field_b[34] != null) {
-            hp.field_b[34].field_F = var3_ref_StringLifetime33;
-            hp.field_b[34].field_G = var4Lifetime33;
+          if (RaiderTypeDefinitions.field_b[34] != null) {
+            RaiderTypeDefinitions.field_b[34].field_F = var3_ref_StringLifetime33;
+            RaiderTypeDefinitions.field_b[34].field_G = var4Lifetime33;
           }
-          var3_ref_StringLifetime34 = ic.field_A;
+          var3_ref_StringLifetime34 = PasswordFieldRenderer.field_A;
           var4Lifetime34 = ResourceArchive.field_a;
           var5 = (String) null;
-          if (gh.field_i[0] != null) {
-            gh.field_i[0].field_o = var5;
-            gh.field_i[0].field_z = var3_ref_StringLifetime34;
-            gh.field_i[0].field_t = var4Lifetime34;
+          if (DungeonRoomDefinitions.field_i[0] != null) {
+            DungeonRoomDefinitions.field_i[0].field_o = var5;
+            DungeonRoomDefinitions.field_i[0].field_z = var3_ref_StringLifetime34;
+            DungeonRoomDefinitions.field_i[0].field_t = var4Lifetime34;
           }
           var3_ref_StringLifetime35 = ButtonGroupLink.field_n;
           var4Lifetime35 = s.field_c;
           var5Lifetime1 = (String) null;
-          if (null != gh.field_i[1]) {
-            gh.field_i[1].field_z = var3_ref_StringLifetime35;
-            gh.field_i[1].field_t = var4Lifetime35;
-            gh.field_i[1].field_o = var5Lifetime1;
+          if (null != DungeonRoomDefinitions.field_i[1]) {
+            DungeonRoomDefinitions.field_i[1].field_z = var3_ref_StringLifetime35;
+            DungeonRoomDefinitions.field_i[1].field_t = var4Lifetime35;
+            DungeonRoomDefinitions.field_i[1].field_o = var5Lifetime1;
           }
           var3_ref_StringLifetime36 = RegistrationAgreementPane.field_S;
           var4Lifetime36 = (String) null;
           var5Lifetime2 = (String) null;
-          if (null != gh.field_i[2]) {
-            gh.field_i[2].field_o = var5Lifetime2;
-            gh.field_i[2].field_z = var3_ref_StringLifetime36;
-            gh.field_i[2].field_t = var4Lifetime36;
+          if (null != DungeonRoomDefinitions.field_i[2]) {
+            DungeonRoomDefinitions.field_i[2].field_o = var5Lifetime2;
+            DungeonRoomDefinitions.field_i[2].field_z = var3_ref_StringLifetime36;
+            DungeonRoomDefinitions.field_i[2].field_t = var4Lifetime36;
           }
           var3_ref_StringLifetime37 = ProgressDialog.field_mb;
           var4Lifetime37 = (String) null;
           var5Lifetime3 = (String) null;
-          if (null != gh.field_i[3]) {
-            gh.field_i[3].field_o = var5Lifetime3;
-            gh.field_i[3].field_t = var4Lifetime37;
-            gh.field_i[3].field_z = var3_ref_StringLifetime37;
+          if (null != DungeonRoomDefinitions.field_i[3]) {
+            DungeonRoomDefinitions.field_i[3].field_o = var5Lifetime3;
+            DungeonRoomDefinitions.field_i[3].field_t = var4Lifetime37;
+            DungeonRoomDefinitions.field_i[3].field_z = var3_ref_StringLifetime37;
           }
           var3_ref_StringLifetime38 = DungeonRaidScreen.field_F;
           var4Lifetime38 = SocketConnector.field_e;
           var5Lifetime4 = (String) null;
-          if (gh.field_i[4] != null) {
-            gh.field_i[4].field_o = var5Lifetime4;
-            gh.field_i[4].field_z = var3_ref_StringLifetime38;
-            gh.field_i[4].field_t = var4Lifetime38;
+          if (DungeonRoomDefinitions.field_i[4] != null) {
+            DungeonRoomDefinitions.field_i[4].field_o = var5Lifetime4;
+            DungeonRoomDefinitions.field_i[4].field_z = var3_ref_StringLifetime38;
+            DungeonRoomDefinitions.field_i[4].field_t = var4Lifetime38;
           }
           var3_ref_StringLifetime39 = FindDragonDialog.field_m;
           var4Lifetime39 = fj.field_b;
           var5Lifetime5 = (String) null;
-          if (null != gh.field_i[5]) {
-            gh.field_i[5].field_z = var3_ref_StringLifetime39;
-            gh.field_i[5].field_o = var5Lifetime5;
-            gh.field_i[5].field_t = var4Lifetime39;
+          if (null != DungeonRoomDefinitions.field_i[5]) {
+            DungeonRoomDefinitions.field_i[5].field_z = var3_ref_StringLifetime39;
+            DungeonRoomDefinitions.field_i[5].field_o = var5Lifetime5;
+            DungeonRoomDefinitions.field_i[5].field_t = var4Lifetime39;
           }
-          var3_ref_StringLifetime40 = i.field_w;
+          var3_ref_StringLifetime40 = SavedRasterState.field_w;
           var4Lifetime40 = fn.field_j;
-          var5Lifetime6 = gm.field_e;
-          if (gh.field_i[6] != null) {
-            gh.field_i[6].field_t = var4Lifetime40;
-            gh.field_i[6].field_z = var3_ref_StringLifetime40;
-            gh.field_i[6].field_o = var5Lifetime6;
+          var5Lifetime6 = DungeonProfileState.field_e;
+          if (DungeonRoomDefinitions.field_i[6] != null) {
+            DungeonRoomDefinitions.field_i[6].field_t = var4Lifetime40;
+            DungeonRoomDefinitions.field_i[6].field_z = var3_ref_StringLifetime40;
+            DungeonRoomDefinitions.field_i[6].field_o = var5Lifetime6;
           }
           var3_ref_StringLifetime41 = InsetIconLabelRenderer.field_q;
           var4Lifetime41 = RichTextWidget.field_L;
           var5Lifetime7 = (String) null;
-          if (null != gh.field_i[7]) {
-            gh.field_i[7].field_t = var4Lifetime41;
-            gh.field_i[7].field_z = var3_ref_StringLifetime41;
-            gh.field_i[7].field_o = var5Lifetime7;
+          if (null != DungeonRoomDefinitions.field_i[7]) {
+            DungeonRoomDefinitions.field_i[7].field_t = var4Lifetime41;
+            DungeonRoomDefinitions.field_i[7].field_z = var3_ref_StringLifetime41;
+            DungeonRoomDefinitions.field_i[7].field_o = var5Lifetime7;
           }
           var3_ref_StringLifetime42 = ld.field_h;
           var4Lifetime42 = to.field_f;
           var5Lifetime8 = FullscreenFocusCanvas.field_a;
-          if (null != gh.field_i[8]) {
-            gh.field_i[8].field_t = var4Lifetime42;
-            gh.field_i[8].field_o = var5Lifetime8;
-            gh.field_i[8].field_z = var3_ref_StringLifetime42;
+          if (null != DungeonRoomDefinitions.field_i[8]) {
+            DungeonRoomDefinitions.field_i[8].field_t = var4Lifetime42;
+            DungeonRoomDefinitions.field_i[8].field_o = var5Lifetime8;
+            DungeonRoomDefinitions.field_i[8].field_z = var3_ref_StringLifetime42;
           }
           var3_ref_StringLifetime43 = FullscreenStatusDialog.field_mb;
           if (param0 != -23487) {
@@ -589,238 +589,238 @@ final class AgeValidator extends TextFieldValidator {
           }
           var4Lifetime43 = LoginCredentials.field_j;
           var5Lifetime9 = dl.field_c;
-          if (gh.field_i[9] != null) {
-            gh.field_i[9].field_t = var4Lifetime43;
-            gh.field_i[9].field_z = var3_ref_StringLifetime43;
-            gh.field_i[9].field_o = var5Lifetime9;
+          if (DungeonRoomDefinitions.field_i[9] != null) {
+            DungeonRoomDefinitions.field_i[9].field_t = var4Lifetime43;
+            DungeonRoomDefinitions.field_i[9].field_z = var3_ref_StringLifetime43;
+            DungeonRoomDefinitions.field_i[9].field_o = var5Lifetime9;
           }
           var3_ref_StringLifetime44 = HorizontalScrollbar.field_z;
           var4Lifetime44 = SoundEffectHandle.field_k;
           var5Lifetime10 = QuickChatPhraseDefinition.field_w;
-          if (gh.field_i[10] != null) {
-            gh.field_i[10].field_z = var3_ref_StringLifetime44;
-            gh.field_i[10].field_t = var4Lifetime44;
-            gh.field_i[10].field_o = var5Lifetime10;
+          if (DungeonRoomDefinitions.field_i[10] != null) {
+            DungeonRoomDefinitions.field_i[10].field_z = var3_ref_StringLifetime44;
+            DungeonRoomDefinitions.field_i[10].field_t = var4Lifetime44;
+            DungeonRoomDefinitions.field_i[10].field_o = var5Lifetime10;
           }
           var3_ref_StringLifetime45 = DualLinkNode.field_u;
           var4Lifetime45 = dm.field_b;
           var5Lifetime11 = (String) null;
-          if (gh.field_i[11] != null) {
-            gh.field_i[11].field_z = var3_ref_StringLifetime45;
-            gh.field_i[11].field_o = var5Lifetime11;
-            gh.field_i[11].field_t = var4Lifetime45;
+          if (DungeonRoomDefinitions.field_i[11] != null) {
+            DungeonRoomDefinitions.field_i[11].field_z = var3_ref_StringLifetime45;
+            DungeonRoomDefinitions.field_i[11].field_o = var5Lifetime11;
+            DungeonRoomDefinitions.field_i[11].field_t = var4Lifetime45;
           }
           var3_ref_StringLifetime46 = LogoMeshMaterial.field_a;
           var4Lifetime46 = PlainTextTooltip.field_i;
           var5Lifetime12 = fb.field_e;
-          if (null != gh.field_i[12]) {
-            gh.field_i[12].field_z = var3_ref_StringLifetime46;
-            gh.field_i[12].field_t = var4Lifetime46;
-            gh.field_i[12].field_o = var5Lifetime12;
+          if (null != DungeonRoomDefinitions.field_i[12]) {
+            DungeonRoomDefinitions.field_i[12].field_z = var3_ref_StringLifetime46;
+            DungeonRoomDefinitions.field_i[12].field_t = var4Lifetime46;
+            DungeonRoomDefinitions.field_i[12].field_o = var5Lifetime12;
           }
           var3_ref_StringLifetime47 = NanoFrameTimer.field_o;
           var4Lifetime47 = nb.field_c;
           var5Lifetime13 = NodeHashTableIterator.field_e;
-          if (null != gh.field_i[13]) {
-            gh.field_i[13].field_o = var5Lifetime13;
-            gh.field_i[13].field_z = var3_ref_StringLifetime47;
-            gh.field_i[13].field_t = var4Lifetime47;
+          if (null != DungeonRoomDefinitions.field_i[13]) {
+            DungeonRoomDefinitions.field_i[13].field_o = var5Lifetime13;
+            DungeonRoomDefinitions.field_i[13].field_z = var3_ref_StringLifetime47;
+            DungeonRoomDefinitions.field_i[13].field_t = var4Lifetime47;
           }
           var3_ref_StringLifetime48 = ea.field_b;
           var4Lifetime48 = RoomConstructionOptionWidget.field_P;
           var5Lifetime14 = (String) null;
-          if (null != gh.field_i[14]) {
-            gh.field_i[14].field_o = var5Lifetime14;
-            gh.field_i[14].field_t = var4Lifetime48;
-            gh.field_i[14].field_z = var3_ref_StringLifetime48;
+          if (null != DungeonRoomDefinitions.field_i[14]) {
+            DungeonRoomDefinitions.field_i[14].field_o = var5Lifetime14;
+            DungeonRoomDefinitions.field_i[14].field_t = var4Lifetime48;
+            DungeonRoomDefinitions.field_i[14].field_z = var3_ref_StringLifetime48;
           }
           var3_ref_StringLifetime49 = RoomConstructionOptionWidget.field_O;
           var4Lifetime49 = CachedSpriteReference.field_b;
           var5Lifetime15 = (String) null;
-          if (null != gh.field_i[15]) {
-            gh.field_i[15].field_z = var3_ref_StringLifetime49;
-            gh.field_i[15].field_t = var4Lifetime49;
-            gh.field_i[15].field_o = var5Lifetime15;
+          if (null != DungeonRoomDefinitions.field_i[15]) {
+            DungeonRoomDefinitions.field_i[15].field_z = var3_ref_StringLifetime49;
+            DungeonRoomDefinitions.field_i[15].field_t = var4Lifetime49;
+            DungeonRoomDefinitions.field_i[15].field_o = var5Lifetime15;
           }
           var3_ref_StringLifetime50 = cb.field_c;
           var4Lifetime50 = ul.field_a;
           var5Lifetime16 = vc.field_a;
-          if (gh.field_i[16] != null) {
-            gh.field_i[16].field_o = var5Lifetime16;
-            gh.field_i[16].field_z = var3_ref_StringLifetime50;
-            gh.field_i[16].field_t = var4Lifetime50;
+          if (DungeonRoomDefinitions.field_i[16] != null) {
+            DungeonRoomDefinitions.field_i[16].field_o = var5Lifetime16;
+            DungeonRoomDefinitions.field_i[16].field_z = var3_ref_StringLifetime50;
+            DungeonRoomDefinitions.field_i[16].field_t = var4Lifetime50;
           }
           var3_ref_StringLifetime51 = AccountCreationResultPanel.field_Ub;
           var4Lifetime51 = rn.field_f;
           var5Lifetime17 = (String) null;
-          if (null != gh.field_i[17]) {
-            gh.field_i[17].field_t = var4Lifetime51;
-            gh.field_i[17].field_z = var3_ref_StringLifetime51;
-            gh.field_i[17].field_o = var5Lifetime17;
+          if (null != DungeonRoomDefinitions.field_i[17]) {
+            DungeonRoomDefinitions.field_i[17].field_t = var4Lifetime51;
+            DungeonRoomDefinitions.field_i[17].field_z = var3_ref_StringLifetime51;
+            DungeonRoomDefinitions.field_i[17].field_o = var5Lifetime17;
           }
           var3_ref_StringLifetime52 = ProgressDialog.field_rb;
           var4Lifetime52 = ke.field_a;
           var5Lifetime18 = (String) null;
-          if (gh.field_i[18] != null) {
-            gh.field_i[18].field_t = var4Lifetime52;
-            gh.field_i[18].field_z = var3_ref_StringLifetime52;
-            gh.field_i[18].field_o = var5Lifetime18;
+          if (DungeonRoomDefinitions.field_i[18] != null) {
+            DungeonRoomDefinitions.field_i[18].field_t = var4Lifetime52;
+            DungeonRoomDefinitions.field_i[18].field_z = var3_ref_StringLifetime52;
+            DungeonRoomDefinitions.field_i[18].field_o = var5Lifetime18;
           }
           var3_ref_StringLifetime53 = VerticalScrollbar.field_G;
           var4Lifetime53 = li.field_d;
           var5Lifetime19 = (String) null;
-          if (gh.field_i[19] != null) {
-            gh.field_i[19].field_z = var3_ref_StringLifetime53;
-            gh.field_i[19].field_o = var5Lifetime19;
-            gh.field_i[19].field_t = var4Lifetime53;
+          if (DungeonRoomDefinitions.field_i[19] != null) {
+            DungeonRoomDefinitions.field_i[19].field_z = var3_ref_StringLifetime53;
+            DungeonRoomDefinitions.field_i[19].field_o = var5Lifetime19;
+            DungeonRoomDefinitions.field_i[19].field_t = var4Lifetime53;
           }
           var3_ref_StringLifetime54 = MusicPatchPcmStream.field_p;
           var4Lifetime54 = ValidationStatusWidget.field_Y;
           var5Lifetime20 = PlayerDungeonProfile.field_x;
-          if (null != gh.field_i[20]) {
-            gh.field_i[20].field_t = var4Lifetime54;
-            gh.field_i[20].field_z = var3_ref_StringLifetime54;
-            gh.field_i[20].field_o = var5Lifetime20;
+          if (null != DungeonRoomDefinitions.field_i[20]) {
+            DungeonRoomDefinitions.field_i[20].field_t = var4Lifetime54;
+            DungeonRoomDefinitions.field_i[20].field_z = var3_ref_StringLifetime54;
+            DungeonRoomDefinitions.field_i[20].field_o = var5Lifetime20;
           }
           var3_ref_StringLifetime55 = NameSuggestionsPanel.field_P;
           var4Lifetime55 = bc.field_c;
           var5Lifetime21 = TextTemplateVariables.field_l;
-          if (null != gh.field_i[21]) {
-            gh.field_i[21].field_z = var3_ref_StringLifetime55;
-            gh.field_i[21].field_t = var4Lifetime55;
-            gh.field_i[21].field_o = var5Lifetime21;
+          if (null != DungeonRoomDefinitions.field_i[21]) {
+            DungeonRoomDefinitions.field_i[21].field_z = var3_ref_StringLifetime55;
+            DungeonRoomDefinitions.field_i[21].field_t = var4Lifetime55;
+            DungeonRoomDefinitions.field_i[21].field_o = var5Lifetime21;
           }
           var3_ref_StringLifetime56 = jj.field_a;
           var4Lifetime56 = TriangleMesh.field_D;
           var5Lifetime22 = ub.field_m;
-          if (null != gh.field_i[22]) {
-            gh.field_i[22].field_z = var3_ref_StringLifetime56;
-            gh.field_i[22].field_o = var5Lifetime22;
-            gh.field_i[22].field_t = var4Lifetime56;
+          if (null != DungeonRoomDefinitions.field_i[22]) {
+            DungeonRoomDefinitions.field_i[22].field_z = var3_ref_StringLifetime56;
+            DungeonRoomDefinitions.field_i[22].field_o = var5Lifetime22;
+            DungeonRoomDefinitions.field_i[22].field_t = var4Lifetime56;
           }
           var3_ref_StringLifetime57 = g.field_Kb;
           var4Lifetime57 = f.field_e;
           var5Lifetime23 = IndexedParticleEmitter.field_e;
-          if (null != gh.field_i[23]) {
-            gh.field_i[23].field_t = var4Lifetime57;
-            gh.field_i[23].field_z = var3_ref_StringLifetime57;
-            gh.field_i[23].field_o = var5Lifetime23;
+          if (null != DungeonRoomDefinitions.field_i[23]) {
+            DungeonRoomDefinitions.field_i[23].field_t = var4Lifetime57;
+            DungeonRoomDefinitions.field_i[23].field_z = var3_ref_StringLifetime57;
+            DungeonRoomDefinitions.field_i[23].field_o = var5Lifetime23;
           }
           var3_ref_StringLifetime58 = OverheadDungeonViewport.field_i;
           var4Lifetime58 = ScrollableWidgetContainer.field_R;
-          var5Lifetime24 = df.field_b;
-          if (gh.field_i[24] != null) {
-            gh.field_i[24].field_o = var5Lifetime24;
-            gh.field_i[24].field_z = var3_ref_StringLifetime58;
-            gh.field_i[24].field_t = var4Lifetime58;
+          var5Lifetime24 = LogoMeshDecoder.field_b;
+          if (DungeonRoomDefinitions.field_i[24] != null) {
+            DungeonRoomDefinitions.field_i[24].field_o = var5Lifetime24;
+            DungeonRoomDefinitions.field_i[24].field_z = var3_ref_StringLifetime58;
+            DungeonRoomDefinitions.field_i[24].field_t = var4Lifetime58;
           }
           var3_ref_StringLifetime59 = AccountCreationResultPanel.field_Vb;
           var4Lifetime59 = CachedArchiveSource.field_n;
           var5Lifetime25 = (String) null;
-          if (null != gh.field_i[25]) {
-            gh.field_i[25].field_z = var3_ref_StringLifetime59;
-            gh.field_i[25].field_o = var5Lifetime25;
-            gh.field_i[25].field_t = var4Lifetime59;
+          if (null != DungeonRoomDefinitions.field_i[25]) {
+            DungeonRoomDefinitions.field_i[25].field_z = var3_ref_StringLifetime59;
+            DungeonRoomDefinitions.field_i[25].field_o = var5Lifetime25;
+            DungeonRoomDefinitions.field_i[25].field_t = var4Lifetime59;
           }
           var3_ref_StringLifetime60 = WeightedCacheEntry.field_v;
           var4Lifetime60 = ProgressDialog.field_lb;
           var5Lifetime26 = ko.field_w;
-          if (gh.field_i[26] != null) {
-            gh.field_i[26].field_z = var3_ref_StringLifetime60;
-            gh.field_i[26].field_t = var4Lifetime60;
-            gh.field_i[26].field_o = var5Lifetime26;
+          if (DungeonRoomDefinitions.field_i[26] != null) {
+            DungeonRoomDefinitions.field_i[26].field_z = var3_ref_StringLifetime60;
+            DungeonRoomDefinitions.field_i[26].field_t = var4Lifetime60;
+            DungeonRoomDefinitions.field_i[26].field_o = var5Lifetime26;
           }
           var3_ref_StringLifetime61 = RaiderRecruitmentScreen.field_s;
           var4Lifetime61 = om.field_e;
           var5Lifetime27 = EmailFormatValidator.field_p;
-          if (gh.field_i[27] != null) {
-            gh.field_i[27].field_o = var5Lifetime27;
-            gh.field_i[27].field_z = var3_ref_StringLifetime61;
-            gh.field_i[27].field_t = var4Lifetime61;
+          if (DungeonRoomDefinitions.field_i[27] != null) {
+            DungeonRoomDefinitions.field_i[27].field_o = var5Lifetime27;
+            DungeonRoomDefinitions.field_i[27].field_z = var3_ref_StringLifetime61;
+            DungeonRoomDefinitions.field_i[27].field_t = var4Lifetime61;
           }
           var3_ref_StringLifetime62 = DiskCacheWorker.field_a;
           var4Lifetime62 = mj.field_c;
           var5Lifetime28 = MarkerSliderWidget.field_L;
-          if (gh.field_i[28] != null) {
-            gh.field_i[28].field_t = var4Lifetime62;
-            gh.field_i[28].field_z = var3_ref_StringLifetime62;
-            gh.field_i[28].field_o = var5Lifetime28;
+          if (DungeonRoomDefinitions.field_i[28] != null) {
+            DungeonRoomDefinitions.field_i[28].field_t = var4Lifetime62;
+            DungeonRoomDefinitions.field_i[28].field_z = var3_ref_StringLifetime62;
+            DungeonRoomDefinitions.field_i[28].field_o = var5Lifetime28;
           }
           var3_ref_StringLifetime63 = Raider.field_h;
           var4Lifetime63 = pe.field_k;
           var5Lifetime29 = (String) null;
-          if (gh.field_i[29] != null) {
-            gh.field_i[29].field_o = var5Lifetime29;
-            gh.field_i[29].field_z = var3_ref_StringLifetime63;
-            gh.field_i[29].field_t = var4Lifetime63;
+          if (DungeonRoomDefinitions.field_i[29] != null) {
+            DungeonRoomDefinitions.field_i[29].field_o = var5Lifetime29;
+            DungeonRoomDefinitions.field_i[29].field_z = var3_ref_StringLifetime63;
+            DungeonRoomDefinitions.field_i[29].field_t = var4Lifetime63;
           }
           var3_ref_StringLifetime64 = PacketBuffer.field_q;
           var4Lifetime64 = jm.field_d;
           var5Lifetime30 = (String) null;
-          if (gh.field_i[30] != null) {
-            gh.field_i[30].field_t = var4Lifetime64;
-            gh.field_i[30].field_z = var3_ref_StringLifetime64;
-            gh.field_i[30].field_o = var5Lifetime30;
+          if (DungeonRoomDefinitions.field_i[30] != null) {
+            DungeonRoomDefinitions.field_i[30].field_t = var4Lifetime64;
+            DungeonRoomDefinitions.field_i[30].field_z = var3_ref_StringLifetime64;
+            DungeonRoomDefinitions.field_i[30].field_o = var5Lifetime30;
           }
           var3_ref_StringLifetime65 = MusicPatch.field_i;
           var4Lifetime65 = ResizableModalDialog.field_eb;
           var5Lifetime31 = (String) null;
-          if (gh.field_i[31] != null) {
-            gh.field_i[31].field_o = var5Lifetime31;
-            gh.field_i[31].field_z = var3_ref_StringLifetime65;
-            gh.field_i[31].field_t = var4Lifetime65;
+          if (DungeonRoomDefinitions.field_i[31] != null) {
+            DungeonRoomDefinitions.field_i[31].field_o = var5Lifetime31;
+            DungeonRoomDefinitions.field_i[31].field_z = var3_ref_StringLifetime65;
+            DungeonRoomDefinitions.field_i[31].field_t = var4Lifetime65;
           }
           var3_ref_StringLifetime66 = ea.field_a;
           var4Lifetime66 = StateStyledWidget.field_x;
           var5Lifetime32 = DungeonTileState.field_b;
-          if (null != gh.field_i[32]) {
-            gh.field_i[32].field_t = var4Lifetime66;
-            gh.field_i[32].field_o = var5Lifetime32;
-            gh.field_i[32].field_z = var3_ref_StringLifetime66;
+          if (null != DungeonRoomDefinitions.field_i[32]) {
+            DungeonRoomDefinitions.field_i[32].field_t = var4Lifetime66;
+            DungeonRoomDefinitions.field_i[32].field_o = var5Lifetime32;
+            DungeonRoomDefinitions.field_i[32].field_z = var3_ref_StringLifetime66;
           }
           var3_ref_StringLifetime67 = ImageProducerRasterBuffer.field_q;
           var4Lifetime67 = LogoMeshMaterial.field_b;
           var5Lifetime33 = (String) null;
-          if (null != gh.field_i[33]) {
-            gh.field_i[33].field_t = var4Lifetime67;
-            gh.field_i[33].field_o = var5Lifetime33;
-            gh.field_i[33].field_z = var3_ref_StringLifetime67;
+          if (null != DungeonRoomDefinitions.field_i[33]) {
+            DungeonRoomDefinitions.field_i[33].field_t = var4Lifetime67;
+            DungeonRoomDefinitions.field_i[33].field_o = var5Lifetime33;
+            DungeonRoomDefinitions.field_i[33].field_z = var3_ref_StringLifetime67;
           }
           var3_ref_StringLifetime68 = FrameTimer.field_b;
           var4Lifetime68 = NanoFrameTimer.field_f;
           var5Lifetime34 = IntroSlideshow.field_b;
-          if (null != gh.field_i[34]) {
-            gh.field_i[34].field_o = var5Lifetime34;
-            gh.field_i[34].field_z = var3_ref_StringLifetime68;
-            gh.field_i[34].field_t = var4Lifetime68;
+          if (null != DungeonRoomDefinitions.field_i[34]) {
+            DungeonRoomDefinitions.field_i[34].field_o = var5Lifetime34;
+            DungeonRoomDefinitions.field_i[34].field_z = var3_ref_StringLifetime68;
+            DungeonRoomDefinitions.field_i[34].field_t = var4Lifetime68;
           }
           var3_ref_StringLifetime69 = mi.field_b;
           var4Lifetime69 = AccountCreationResultPanel.field_Nb;
           var5Lifetime35 = LoginCredentials.field_d;
-          if (null != gh.field_i[35]) {
-            gh.field_i[35].field_t = var4Lifetime69;
-            gh.field_i[35].field_o = var5Lifetime35;
-            gh.field_i[35].field_z = var3_ref_StringLifetime69;
+          if (null != DungeonRoomDefinitions.field_i[35]) {
+            DungeonRoomDefinitions.field_i[35].field_t = var4Lifetime69;
+            DungeonRoomDefinitions.field_i[35].field_o = var5Lifetime35;
+            DungeonRoomDefinitions.field_i[35].field_z = var3_ref_StringLifetime69;
           }
           var3_ref_StringLifetime70 = nj.field_d;
           var4Lifetime70 = TextLineMetrics.field_a;
           var5Lifetime36 = WeightedLruCache.field_g;
-          if (gh.field_i[36] != null) {
-            gh.field_i[36].field_o = var5Lifetime36;
-            gh.field_i[36].field_z = var3_ref_StringLifetime70;
-            gh.field_i[36].field_t = var4Lifetime70;
+          if (DungeonRoomDefinitions.field_i[36] != null) {
+            DungeonRoomDefinitions.field_i[36].field_o = var5Lifetime36;
+            DungeonRoomDefinitions.field_i[36].field_z = var3_ref_StringLifetime70;
+            DungeonRoomDefinitions.field_i[36].field_t = var4Lifetime70;
           }
           var3_ref_StringLifetime71 = DualLinkNode.field_s;
-          var4Lifetime71 = ic.field_z;
+          var4Lifetime71 = PasswordFieldRenderer.field_z;
           var5Lifetime37 = DequeWidgetContainer.field_J;
-          if (null != gh.field_i[37]) {
-            gh.field_i[37].field_z = var3_ref_StringLifetime71;
-            gh.field_i[37].field_t = var4Lifetime71;
-            gh.field_i[37].field_o = var5Lifetime37;
+          if (null != DungeonRoomDefinitions.field_i[37]) {
+            DungeonRoomDefinitions.field_i[37].field_z = var3_ref_StringLifetime71;
+            DungeonRoomDefinitions.field_i[37].field_t = var4Lifetime71;
+            DungeonRoomDefinitions.field_i[37].field_o = var5Lifetime37;
           }
           li.field_b[3] = TextLineMetrics.field_n;
           li.field_b[0] = FullscreenFocusCanvas.field_d;
-          li.field_b[2] = df.field_d;
+          li.field_b[2] = LogoMeshDecoder.field_d;
           li.field_b[1] = SocketArchiveNetworkClient.field_z;
           ByteStorage.field_a[1] = IsometricDungeonViewport.field_j;
           ByteStorage.field_a[0] = SingleChildWidgetContainer.field_E;
@@ -836,8 +836,8 @@ final class AgeValidator extends TextFieldValidator {
             DiskCacheWorker.field_e[DungeonWidget.field_l + uf.field_a + var3Lifetime1] = IsaacRandom.field_f[var3Lifetime1];
           }
           for (var3Lifetime2 = 0; var3Lifetime2 < TextHotspotBounds.field_s.length; var3Lifetime2++) {
-            DiskCacheWorker.field_e[gn.field_d + var3Lifetime2] = BufferedRandomAccessFile.field_m[var3Lifetime2];
-            DiskCacheWorker.field_e[var3Lifetime2 + (gn.field_d + DungeonWidget.field_l)] = DisplayMode.field_h[var3Lifetime2];
+            DiskCacheWorker.field_e[TutorialMessagePage.field_d + var3Lifetime2] = BufferedRandomAccessFile.field_m[var3Lifetime2];
+            DiskCacheWorker.field_e[var3Lifetime2 + (TutorialMessagePage.field_d + DungeonWidget.field_l)] = DisplayMode.field_h[var3Lifetime2];
           }
           for (var3Lifetime3 = 0; var3Lifetime3 < ArchiveLoadStep.field_n.length; var3Lifetime3++) {
             DiskCacheWorker.field_e[var3Lifetime3 + WidgetTreeNode.field_z] = nj.field_c[var3Lifetime3];
@@ -848,7 +848,7 @@ final class AgeValidator extends TextFieldValidator {
             DiskCacheWorker.field_e[var3Lifetime4 + (DungeonWidget.field_l + RoomConstructionOptionWidget.field_R)] = PackedBitSet.field_d[var3Lifetime4];
           }
           InteractiveWidget.field_H = new TextTemplateVariables();
-          InteractiveWidget.field_H.setTemplateVariable("<col=FF0000>" + qk.field_d + "</col>", -111, "attack");
+          InteractiveWidget.field_H.setTemplateVariable("<col=FF0000>" + SpriteFrameSkin.field_d + "</col>", -111, "attack");
           InteractiveWidget.field_H.setTemplateVariable("<col=0A7500>" + IntrusiveDequeCursor.field_c + "</col>", param0 + 23590, "defence");
           InteractiveWidget.field_H.setTemplateVariable("<col=21634A>" + pm.field_n + "</col>", -114, "dodge");
           InteractiveWidget.field_H.setTemplateVariable("<col=00A7D2>" + QuickChatPhraseDefinition.field_x + "</col>", 59, "sneak");
@@ -901,7 +901,7 @@ final class AgeValidator extends TextFieldValidator {
         try {
           RgbSprite[] var16 = (RgbSprite[]) null;
           MusicPatchNode.a(param2, param8, param0, 87, param4, param10, om.field_a, param11, 0, field_p, param1, param5, (RgbSprite[]) null, param13, param6, param3, param7, 480, param12, LogoMeshMaterial.field_c, param9);
-          ic.a(param14, -31425);
+          PasswordFieldRenderer.a(param14, -31425);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "he.F(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ',' + param9 + ',' + (param10 != null ? "{...}" : "null") + ',' + (param11 != null ? "{...}" : "null") + ',' + (param12 != null ? "{...}" : "null") + ',' + param13 + ',' + param14 + ')');
         }
@@ -1037,7 +1037,7 @@ final class AgeValidator extends TextFieldValidator {
             ContentTransitionDialog.field_pb.ensureIndexLoaded(-14354) &&
             ContentTransitionDialog.field_pb.tryLoadGroupByName(false, "benefits")) {
             GuestPlayConfirmationForm.field_Q = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "headline");
-            gn.field_c = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "blurbpane");
+            TutorialMessagePage.field_c = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "blurbpane");
             AsyncUrlDownload.field_i = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "button");
             DirectByteStorage.field_g = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "signup_text");
             IndexedParticleEmitter.field_u = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "menu_text");
@@ -1065,8 +1065,8 @@ final class AgeValidator extends TextFieldValidator {
             Bzip2State.field_e.drawCentred(ArchiveSourceManager.field_l, var6, 180, 16777215, -1);
             TextLineMetrics.field_l.drawCentred(cg.field_c, var6, 200, 16777215, -1);
             StripedProgressWidget.a(1, 3, var12.field_y, var12, 0, var12.field_v, 0, false);
-            gn.field_c.bindAsRenderTarget();
-            var12.draw(18 - gn.field_c.field_w, -gn.field_c.field_A + 241);
+            TutorialMessagePage.field_c.bindAsRenderTarget();
+            var12.draw(18 - TutorialMessagePage.field_c.field_w, -TutorialMessagePage.field_c.field_A + 241);
             for (var7 = 0; var7 < PacketBuffer.field_l.length; var7++) {
               DungeonTooltip.field_b[var7].bindAsRenderTarget();
               TextLineMetrics.field_l.drawParagraph(PacketBuffer.field_l[var7], 3, 3, DungeonTooltip.field_b[var7].field_y - 6, -6 + DungeonTooltip.field_b[var7].field_v, uj.field_d, -1, 1, 1, TextLineMetrics.field_l.field_H + TextLineMetrics.field_l.field_E);
@@ -1196,8 +1196,8 @@ final class AgeValidator extends TextFieldValidator {
           if (null != GuestPlayConfirmationForm.field_Q) {
             GuestPlayConfirmationForm.field_Q.draw(0, 0);
           }
-          if (gn.field_c != null) {
-            gn.field_c.draw(0, 0);
+          if (TutorialMessagePage.field_c != null) {
+            TutorialMessagePage.field_c.draw(0, 0);
           }
           ModalDialog.field_Q.draw(0, 0);
           if (IntroSequenceScreen.field_r != null) {
@@ -1229,7 +1229,7 @@ final class AgeValidator extends TextFieldValidator {
               var2_ref_cn.drawAdditive(-1, -1, var3Lifetime4);
             }
             stackIn_57_0 = (DungeonSoundEffectPlayback.field_i.field_b == 0);
-            cf.a(stackIn_57_0, ArchiveLoadQueue.field_h, 127, fo.field_b);
+            SoundEffect.a(stackIn_57_0, ArchiveLoadQueue.field_h, 127, fo.field_b);
           }
           if (AsyncUrlDownload.field_i != null &&
             null != MouseWheelInput.field_g) {
@@ -1239,7 +1239,7 @@ final class AgeValidator extends TextFieldValidator {
               jj.a(64, -971598481, 436, 392, 7 * AsyncUrlDownload.field_i.field_v / 12, -4 + AsyncUrlDownload.field_i.field_y);
             }
             stackIn_67_0 = (1 == DungeonSoundEffectPlayback.field_i.field_b);
-            cf.a(stackIn_67_0, EditableTextField.field_T, 126, mi.field_f);
+            SoundEffect.a(stackIn_67_0, EditableTextField.field_T, 126, mi.field_f);
           }
           if (DelegatingCanvas.field_c != null) {
             var2Lifetime4 = -(DelegatingCanvas.field_c.field_G / 2) + 357;

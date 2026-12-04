@@ -156,7 +156,7 @@ final class DungeonTileState {
 
     DungeonTileState(int param0) {
         this.field_a = param0;
-        this.field_h = gh.field_i[this.field_a];
+        this.field_h = DungeonRoomDefinitions.field_i[this.field_a];
         if (null != this.field_h) {
           this.field_m = this.field_h.field_C;
           this.field_o = this.field_h.field_r;

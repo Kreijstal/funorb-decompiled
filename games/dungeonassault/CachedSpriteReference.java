@@ -58,7 +58,7 @@ final class CachedSpriteReference {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (pp.isAsciiLetterOrDigit(-63, param1)) {
+          if (MultiStateSpriteButton.isAsciiLetterOrDigit(-63, param1)) {
             return true;
           }
           var8 = ArchiveLoadQueue.field_f;

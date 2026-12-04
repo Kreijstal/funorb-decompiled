@@ -2,18 +2,18 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class om {
-    static qk field_d;
+    static SpriteFrameSkin field_d;
     static int field_a;
-    static cf field_b;
+    static SoundEffect field_b;
     static java.math.BigInteger field_c;
     static String field_e;
 
-    final static cd a(boolean param0) {
+    final static LoginIdentifier a(boolean param0) {
         if (param0) {
-          return new cd(DiskArchiveRequest.e((byte) 92), f.a((byte) -75));
+          return new LoginIdentifier(DiskArchiveRequest.e((byte) 92), f.a((byte) -75));
         }
         om.b(-113);
-        return new cd(DiskArchiveRequest.e((byte) 92), f.a((byte) -75));
+        return new LoginIdentifier(DiskArchiveRequest.e((byte) 92), f.a((byte) -75));
     }
 
     final static boolean isAppletStartupMarkerSet(java.applet.Applet param0, int param1) {
@@ -111,7 +111,7 @@ final class om {
           }
           GrowableIntArray.a(ArchiveLoadStep.field_j, (byte) 51, RememberedLoginMethod.field_h);
           WeightedLruCache.a(80, 15, 16744576, 40, 5, DungeonWidget.field_s, 2, 40, -2400, IntrusiveNode.field_c, 80);
-          ib.a(-4, g.field_Gb);
+          DungeonGridDimensions.a(-4, g.field_Gb);
           IntrusiveNodeHashTable.a(123, sh.field_a);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

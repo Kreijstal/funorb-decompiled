@@ -30,7 +30,7 @@ final class DualLinkDeque {
         int var2Lifetime1;
         int var3Lifetime1;
         int var4Lifetime1;
-        jn.field_n.advanceParticles(100, false);
+        DialControlRenderer.field_n.advanceParticles(100, false);
         if (RaiderSelectionWidget.field_S != -1) {
           DungeonAssaultScreen.field_l = SpriteAnimation.field_h << 16;
           DungeonAssaultScreen.field_f = RaiderSelectionWidget.field_S << 16;

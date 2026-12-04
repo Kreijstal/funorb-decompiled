@@ -61,8 +61,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
         int var6 = 0;
         int var7 = 0;
         int var8 = 0;
-        int var2 = gm.field_d.field_J[this.field_O];
-        int var3 = gm.field_d.field_F[this.field_O];
+        int var2 = DungeonProfileState.field_d.field_J[this.field_O];
+        int var3 = DungeonProfileState.field_d.field_F[this.field_O];
         Object var4 = null;
         int var6Lifetime1;
         int var7Lifetime1;
@@ -115,8 +115,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
               this.field_H.field_A = this.field_x - var7 >> 1;
               this.field_z.field_w = 60;
               this.field_z.field_A = this.field_x - var7 >> 1;
-              this.field_I = rb.a(16, this.field_z, param0, (byte) -33);
-              this.field_N = rb.a(16, this.field_H, 16711680, (byte) -18);
+              this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
+              this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
               return;
             }
             DungeonOverviewScreen.field_v.drawString((String) (var4), 0, ChatMessage.field_b.field_H * 2, 8421504, -1);
@@ -133,8 +133,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
             this.field_H.field_A = this.field_x - var7 >> 1;
             this.field_z.field_w = 60;
             this.field_z.field_A = this.field_x - var7 >> 1;
-            this.field_I = rb.a(16, this.field_z, param0, (byte) -33);
-            this.field_N = rb.a(16, this.field_H, 16711680, (byte) -18);
+            this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
+            this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
             return;
           }
           if (!AchievementIconEntry.field_m[this.field_O]) {
@@ -168,8 +168,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
               this.field_H.field_A = this.field_x - var7Lifetime2 >> 1;
               this.field_z.field_w = 60;
               this.field_z.field_A = this.field_x - var7Lifetime2 >> 1;
-              this.field_I = rb.a(16, this.field_z, param0, (byte) -33);
-              this.field_N = rb.a(16, this.field_H, 16711680, (byte) -18);
+              this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
+              this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
               return;
             }
             DungeonOverviewScreen.field_v.drawString((String) (var4), 0, ChatMessage.field_b.field_H * 2, 8421504, -1);
@@ -186,8 +186,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
             this.field_H.field_A = this.field_x - var7Lifetime2 >> 1;
             this.field_z.field_w = 60;
             this.field_z.field_A = this.field_x - var7Lifetime2 >> 1;
-            this.field_I = rb.a(16, this.field_z, param0, (byte) -33);
-            this.field_N = rb.a(16, this.field_H, 16711680, (byte) -18);
+            this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
+            this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
             return;
           }
           if (var2 < 5) {
@@ -221,8 +221,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
               this.field_H.field_A = this.field_x - var7Lifetime3 >> 1;
               this.field_z.field_w = 60;
               this.field_z.field_A = this.field_x - var7Lifetime3 >> 1;
-              this.field_I = rb.a(16, this.field_z, param0, (byte) -33);
-              this.field_N = rb.a(16, this.field_H, 16711680, (byte) -18);
+              this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
+              this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
               return;
             }
             DungeonOverviewScreen.field_v.drawString((String) (var4), 0, ChatMessage.field_b.field_H * 2, 8421504, -1);
@@ -239,8 +239,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
             this.field_H.field_A = this.field_x - var7Lifetime3 >> 1;
             this.field_z.field_w = 60;
             this.field_z.field_A = this.field_x - var7Lifetime3 >> 1;
-            this.field_I = rb.a(16, this.field_z, param0, (byte) -33);
-            this.field_N = rb.a(16, this.field_H, 16711680, (byte) -18);
+            this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
+            this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
             return;
           }
           var14 = (String) (var4) + ", " + TriangleMesh.field_j;
@@ -274,8 +274,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
             this.field_H.field_A = this.field_x - var7Lifetime4 >> 1;
             this.field_z.field_w = 60;
             this.field_z.field_A = this.field_x - var7Lifetime4 >> 1;
-            this.field_I = rb.a(16, this.field_z, param0, (byte) -33);
-            this.field_N = rb.a(16, this.field_H, 16711680, (byte) -18);
+            this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
+            this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
             return;
           }
           DungeonOverviewScreen.field_v.drawString(var14, 0, ChatMessage.field_b.field_H * 2, 8421504, -1);
@@ -292,8 +292,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
           this.field_H.field_A = this.field_x - var7Lifetime4 >> 1;
           this.field_z.field_w = 60;
           this.field_z.field_A = this.field_x - var7Lifetime4 >> 1;
-          this.field_I = rb.a(16, this.field_z, param0, (byte) -33);
-          this.field_N = rb.a(16, this.field_H, 16711680, (byte) -18);
+          this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
+          this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
           return;
         }
         if (var3 != 0) {
@@ -329,8 +329,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
           this.field_H.field_A = this.field_x - var7Lifetime1 >> 1;
           this.field_z.field_w = 60;
           this.field_z.field_A = this.field_x - var7Lifetime1 >> 1;
-          this.field_I = rb.a(16, this.field_z, param0, (byte) -33);
-          this.field_N = rb.a(16, this.field_H, 16711680, (byte) -18);
+          this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
+          this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
           return;
         }
         DungeonOverviewScreen.field_v.drawString((String) (var4), 0, ChatMessage.field_b.field_H * 2, 8421504, -1);
@@ -347,8 +347,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
         this.field_H.field_A = this.field_x - var7Lifetime1 >> 1;
         this.field_z.field_w = 60;
         this.field_z.field_A = this.field_x - var7Lifetime1 >> 1;
-        this.field_I = rb.a(16, this.field_z, param0, (byte) -33);
-        this.field_N = rb.a(16, this.field_H, 16711680, (byte) -18);
+        this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
+        this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
     }
 
     final static String a(String param0, ResourceArchive param1, String param2, byte param3) {

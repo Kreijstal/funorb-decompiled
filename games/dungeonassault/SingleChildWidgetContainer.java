@@ -397,7 +397,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           }
           var5_int = param2;
           if (var5_int == 80) {
-            if (!qk.field_e[81]) {
+            if (!SpriteFrameSkin.field_e[81]) {
               stackIn_10_0 = this.focusNextChild(param0, (byte) 36);
             } else {
               stackIn_10_0 = this.focusPreviousChild(2, param0);
@@ -446,7 +446,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         var9 = DungeonAssault.field_K;
         try {
           DisplayNameAvailabilityCheck.field_g = new DungeonTileState[49];
-          a.field_o = param0;
+          IntegerListNode.field_o = param0;
           for (var3_int = 0; var3_int < 49; var3_int++) {
             DisplayNameAvailabilityCheck.field_g[var3_int] = new DungeonTileState(0);
           }
@@ -459,16 +459,16 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           mp.a(param2, CachedSpriteReference.field_d, -127, 6, 2);
           mp.a(param2, CachedSpriteReference.field_d, -127, 42, 2);
           mp.a(param2, CachedSpriteReference.field_d, -128, 48, 2);
-          mp.a(param2, oa.field_e, -128, 0, 1);
+          mp.a(param2, TextLinkRenderer.field_e, -128, 0, 1);
           var3_int = -91 % ((-10 - param1) / 37);
-          mp.a(param2, oa.field_e, -127, 6, 1);
-          mp.a(param2, oa.field_e, -128, 42, 1);
-          mp.a(param2, oa.field_e, -128, 48, 1);
+          mp.a(param2, TextLinkRenderer.field_e, -127, 6, 1);
+          mp.a(param2, TextLinkRenderer.field_e, -128, 42, 1);
+          mp.a(param2, TextLinkRenderer.field_e, -128, 48, 1);
           for (var4 = 0; var4 < 49; var4++) {
             regionExit1: {
               if (uj.a(param2, 37, 5) == 0 &&
                 DisplayNameAvailabilityCheck.field_g[var4].field_a == 0) {
-                var5 = QuickChatPhraseDefinition.a(a.field_o, var4, (byte) 121);
+                var5 = QuickChatPhraseDefinition.a(IntegerListNode.field_o, var4, (byte) 121);
                 var12 = var5;
                 var11 = var12;
                 var10 = var11;
@@ -489,7 +489,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
                   }
                 }
                 if (uj.a(param2, 37, 2) != 0) {
-                  var6 = oa.field_e;
+                  var6 = TextLinkRenderer.field_e;
                 } else {
                   var6 = CachedSpriteReference.field_d;
                 }

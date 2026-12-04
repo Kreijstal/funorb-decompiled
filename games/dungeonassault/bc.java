@@ -3,7 +3,7 @@
  */
 final class bc {
     static String field_c;
-    static cf field_b;
+    static SoundEffect field_b;
     static int field_a;
     private static String field_z;
 

@@ -100,11 +100,11 @@ final class MusicPatchPcmStream extends PcmStream {
     final static void a(int param0, int param1, int param2) {
         if (null == DialogMessagePane.field_Q) {
           DialogMessagePane.field_Q = new int[param2 * 2];
-          if (i.field_t == null) {
-            i.field_t = new int[param2 * 2];
+          if (SavedRasterState.field_t == null) {
+            SavedRasterState.field_t = new int[param2 * 2];
           } else {
-            if (param2 > i.field_t.length) {
-              i.field_t = new int[param2 * 2];
+            if (param2 > SavedRasterState.field_t.length) {
+              SavedRasterState.field_t = new int[param2 * 2];
             }
           }
           if (null == mf.field_d) {
@@ -182,11 +182,11 @@ final class MusicPatchPcmStream extends PcmStream {
           }
         } else {
           if (DialogMessagePane.field_Q.length >= param2) {
-            if (i.field_t == null) {
-              i.field_t = new int[param2 * 2];
+            if (SavedRasterState.field_t == null) {
+              SavedRasterState.field_t = new int[param2 * 2];
             } else {
-              if (param2 > i.field_t.length) {
-                i.field_t = new int[param2 * 2];
+              if (param2 > SavedRasterState.field_t.length) {
+                SavedRasterState.field_t = new int[param2 * 2];
               }
             }
             if (null == mf.field_d ||
@@ -258,11 +258,11 @@ final class MusicPatchPcmStream extends PcmStream {
             }
           } else {
             DialogMessagePane.field_Q = new int[param2 * 2];
-            if (i.field_t == null) {
-              i.field_t = new int[param2 * 2];
+            if (SavedRasterState.field_t == null) {
+              SavedRasterState.field_t = new int[param2 * 2];
             } else {
-              if (param2 > i.field_t.length) {
-                i.field_t = new int[param2 * 2];
+              if (param2 > SavedRasterState.field_t.length) {
+                SavedRasterState.field_t = new int[param2 * 2];
               }
             }
             if (null == mf.field_d ||
@@ -330,7 +330,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
         SectorCacheStore.field_d = -2147483648;
         n.field_d = -2147483648;
-        ib.field_e = 2147483647;
+        DungeonGridDimensions.field_e = 2147483647;
         SingleChildWidgetContainer.field_B = 2147483647;
         if (param0 != 31751) {
           MusicPatchPcmStream.a(59, -22, 8);

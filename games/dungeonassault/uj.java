@@ -140,7 +140,7 @@ final class uj {
 
     final static void a(DungeonTooltip param0, int param1) {
         try {
-          rb.field_O = param0;
+          CheckboxWidget.field_O = param0;
           if (param1 != 95) {
             field_a = (String) null;
           }

@@ -9,7 +9,7 @@ final class mi {
     static String field_b;
     static ResourceArchive field_e;
 
-    final static void updateTextButtonArtwork(pp param0, String param1, BitmapFont param2, int param3, RgbSprite param4) {
+    final static void updateTextButtonArtwork(MultiStateSpriteButton param0, String param1, BitmapFont param2, int param3, RgbSprite param4) {
         int var9_int = 0;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
@@ -42,13 +42,13 @@ final class mi {
           var7 = new RgbSprite(var5_int, var6);
           var7.bindAsRenderTarget();
           param2.drawString(param1, 0, param2.field_H, 16760960, -1);
-          var8 = ProceduralTextureGenerator.buildNoiseTexture(var5_int, var6, ag.field_c, 32, 32, 0.125);
+          var8 = ProceduralTextureGenerator.buildNoiseTexture(var5_int, var6, MasteryOrbTheme.field_c, 32, 32, 0.125);
           for (var9_int = 0; var8.field_B.length > var9_int; var9_int++) {
             if (var7.field_B[var9_int] == 0) {
               var8.field_B[var9_int] = 0;
             }
           }
-          var9 = rb.a(16, var7, 16776960, (byte) -38);
+          var9 = CheckboxWidget.a(16, var7, 16776960, (byte) -38);
           if (param3 != 13195) {
             field_c = (String) null;
           }
@@ -65,12 +65,12 @@ final class mi {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, param4.field_y, param4.field_v, 0, 160);
           var15 = param4.copy();
           var15.bindAsRenderTarget();
-          rb.a(8, var7, 12690143, (byte) -34).drawAdditive(var10, var11, 32);
+          CheckboxWidget.a(8, var7, 12690143, (byte) -34).drawAdditive(var10, var11, 32);
           var7.draw(var10, var11);
           var9.field_w = var9.field_w + var10;
           var9.field_A = var9.field_A + var11;
           NormalMappedRenderTargetStack.restoreRenderTarget();
-          param0.a(var13, var9, var15, var14, 31);
+          param0.setStateArtwork(var13, var9, var15, var14, 31);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -106,45 +106,45 @@ final class mi {
 
     final static void a(int param0, int param1, int param2, int param3, int param4) {
         if (param1 == 25570) {
-          ag.field_a = param4;
+          MasteryOrbTheme.field_a = param4;
           mj.field_g = param2;
-          i.field_n = param0;
+          SavedRasterState.field_n = param0;
           li.field_g = param3;
           return;
         }
         field_b = (String) null;
-        ag.field_a = param4;
+        MasteryOrbTheme.field_a = param4;
         mj.field_g = param2;
-        i.field_n = param0;
+        SavedRasterState.field_n = param0;
         li.field_g = param3;
     }
 
     final static void loadDungeonMusicTracks(int param0) {
-        SaveChangesDialog.field_w = dk.a(120, 1, "da_title3");
-        jd.field_o = dk.a(170, 1, "da_intro");
-        CipherPacketBuffer.field_u = dk.a(150, 1, "da_highscores");
-        gh.field_d = dk.a(110, 1, "da_ingame_battle");
+        SaveChangesDialog.field_w = CheckboxRenderer.loadMusicTrackWithVolume(120, 1, "da_title3");
+        jd.field_o = CheckboxRenderer.loadMusicTrackWithVolume(170, 1, "da_intro");
+        CipherPacketBuffer.field_u = CheckboxRenderer.loadMusicTrackWithVolume(150, 1, "da_highscores");
+        DungeonRoomDefinitions.field_d = CheckboxRenderer.loadMusicTrackWithVolume(110, 1, "da_ingame_battle");
         if (param0 >= -48) {
           field_b = (String) null;
-          g.field_Lb = dk.a(180, 1, "da_ingame_stealth");
-          kj.field_o = dk.a(89, 1, "da_raid_win");
-          ArchiveIndex.field_b = dk.a(131, 1, "da_raid_lose");
-          gl.field_Ib = dk.a(200, 1, "da_stressing_music");
-          HorizontalScrollbar.field_B = dk.a(100, 1, "da_defeat_monster");
+          g.field_Lb = CheckboxRenderer.loadMusicTrackWithVolume(180, 1, "da_ingame_stealth");
+          kj.field_o = CheckboxRenderer.loadMusicTrackWithVolume(89, 1, "da_raid_win");
+          ArchiveIndex.field_b = CheckboxRenderer.loadMusicTrackWithVolume(131, 1, "da_raid_lose");
+          gl.field_Ib = CheckboxRenderer.loadMusicTrackWithVolume(200, 1, "da_stressing_music");
+          HorizontalScrollbar.field_B = CheckboxRenderer.loadMusicTrackWithVolume(100, 1, "da_defeat_monster");
           FullscreenFocusCanvas.field_b.field_A.releasePatchSampleIds(-50);
           ProxySocketConnector.field_k = null;
           return;
         }
-        g.field_Lb = dk.a(180, 1, "da_ingame_stealth");
-        kj.field_o = dk.a(89, 1, "da_raid_win");
-        ArchiveIndex.field_b = dk.a(131, 1, "da_raid_lose");
-        gl.field_Ib = dk.a(200, 1, "da_stressing_music");
-        HorizontalScrollbar.field_B = dk.a(100, 1, "da_defeat_monster");
+        g.field_Lb = CheckboxRenderer.loadMusicTrackWithVolume(180, 1, "da_ingame_stealth");
+        kj.field_o = CheckboxRenderer.loadMusicTrackWithVolume(89, 1, "da_raid_win");
+        ArchiveIndex.field_b = CheckboxRenderer.loadMusicTrackWithVolume(131, 1, "da_raid_lose");
+        gl.field_Ib = CheckboxRenderer.loadMusicTrackWithVolume(200, 1, "da_stressing_music");
+        HorizontalScrollbar.field_B = CheckboxRenderer.loadMusicTrackWithVolume(100, 1, "da_defeat_monster");
         FullscreenFocusCanvas.field_b.field_A.releasePatchSampleIds(-50);
         ProxySocketConnector.field_k = null;
     }
 
-    final static void b(int param0) {
+    final static void increaseMusicVolumeStep(int param0) {
         int var1 = 0;
         if (DelegatingCanvas.field_d >= 224) {
           SocketConnector.a(256, false);

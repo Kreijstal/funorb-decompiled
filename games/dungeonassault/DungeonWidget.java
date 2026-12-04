@@ -165,7 +165,7 @@ abstract class DungeonWidget extends IntrusiveNode {
             stackIn_2_0 = null;
             return (CoverageBitmapFont) (stackIn_2_0);
           }
-          var2 = new CoverageBitmapFont(param0, MusicPatchPcmStream.field_t, RichTextLayout.field_g, jc.field_f, jn.field_k, uo.field_b, ub.field_q);
+          var2 = new CoverageBitmapFont(param0, MusicPatchPcmStream.field_t, RichTextLayout.field_g, jc.field_f, DialControlRenderer.field_k, uo.field_b, ub.field_q);
           if (param1 != 18118) {
             stackIn_5_0 = (CoverageBitmapFont) null;
             return stackIn_5_0;
@@ -270,14 +270,14 @@ abstract class DungeonWidget extends IntrusiveNode {
           if (0 == ImageProducerRasterBuffer.field_m.status) {
             return false;
           }
-          long dupTemp$0 = kd.correctedCurrentTimeMillis(-2456);
-          wh.field_e = dupTemp$0;
+          long dupTemp$0 = DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
+          VolumeAdjustedMusicTrack.field_e = dupTemp$0;
           EmailFormatValidator.field_o = dupTemp$0;
           if (ImageProducerRasterBuffer.field_m.status != 1) {
             VerticalScrollbar.field_A = SocketArchiveNetworkClient.field_B;
           } else {
             try {
-              sp.field_c = new BufferedSocket((java.net.Socket) (ImageProducerRasterBuffer.field_m.result), AlternateUsernameLoginCredentials.field_q);
+              GameSocketState.field_c = new BufferedSocket((java.net.Socket) (ImageProducerRasterBuffer.field_m.result), AlternateUsernameLoginCredentials.field_q);
               DungeonRoomType.field_B.position = 0;
               var5 = IntHashTable.field_c;
               var6 = var5;

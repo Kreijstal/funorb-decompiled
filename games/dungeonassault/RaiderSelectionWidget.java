@@ -44,7 +44,7 @@ final class RaiderSelectionWidget extends DungeonImageButton {
         var11 = new int[4];
         SoftwareRasterizer.saveClip(var11);
         SoftwareRasterizer.setClip(var4 + 5, 5 + var5, 40 + var4 - 5, 40 + var5 - 5);
-        if (k.field_c != this.field_V.field_b.field_n) {
+        if (TextTemplateBinding.field_c != this.field_V.field_b.field_n) {
           this.field_V.field_b.drawAnimation(60, var5, (byte) 102, -10 + var4, 60);
         } else {
           this.field_V.field_b.drawAnimation(40, var5, (byte) 102, var4, 40);
@@ -236,7 +236,7 @@ final class RaiderSelectionWidget extends DungeonImageButton {
             var7 = var14 - (param2.field_y >> 1);
             var5_intLifetime1 = var19 * param2.field_y + var14;
             for (var20 = var15; var20 < 0; var20++) {
-              var11 = 11 * u.a(var7, var8, true) >> 6;
+              var11 = 11 * RaiderTypeImageButton.a(var7, var8, true) >> 6;
               var9 = (int)(128.0 * (1.0 + ProceduralTextureGenerator.sampleOctaveNoise2D(mo.field_a + param2.hashCode(), var11, 0.0078125)));
               if (var9 > 0) {
                 var10 = param2.field_B[var5_intLifetime1];

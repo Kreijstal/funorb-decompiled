@@ -15,16 +15,16 @@ final class hc {
     final static boolean b(int param0) {
         if (param0 != 1) {
           hc.resetStaticState(-2);
-          if (!wh.field_d) {
+          if (!VolumeAdjustedMusicTrack.field_d) {
             return ScrollableWidgetContainer.c(true) ? true : false;
           }
-          if (null == gm.field_d) {
+          if (null == DungeonProfileState.field_d) {
             return ScrollableWidgetContainer.c(true) ? true : false;
           }
           return true;
         }
-        if (wh.field_d) {
-          if (null != gm.field_d) {
+        if (VolumeAdjustedMusicTrack.field_d) {
+          if (null != DungeonProfileState.field_d) {
             return true;
           }
           return ScrollableWidgetContainer.c(true) ? true : false;

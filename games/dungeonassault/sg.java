@@ -15,7 +15,7 @@ final class sg {
         }
         int var3 = TextLineMetrics.field_f[3][param2];
         if (var3 == 23) {
-          return ak.field_o[0] <= gm.field_d.field_m ? true : false;
+          return ak.field_o[0] <= DungeonProfileState.field_d.field_m ? true : false;
         }
         return true;
     }

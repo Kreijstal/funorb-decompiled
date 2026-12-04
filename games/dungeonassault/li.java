@@ -58,7 +58,7 @@ final class li {
             return (RgbSprite[]) (stackIn_2_0);
           }
           if (param3 == 4) {
-            stackIn_7_0 = ib.b(-10718);
+            stackIn_7_0 = DungeonGridDimensions.buildDecodedRgbSprites(-10718);
             return stackIn_7_0;
           }
           stackIn_5_0 = (RgbSprite[]) null;

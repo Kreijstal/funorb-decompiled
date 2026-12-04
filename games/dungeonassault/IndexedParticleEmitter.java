@@ -156,11 +156,11 @@ final class IndexedParticleEmitter {
     }
 
     final static void loadTrapRoomSound(int param0, int param1, String param2, int param3) {
-        cf dupTemp$0 = null;
+        SoundEffect dupTemp$0 = null;
         if (param0 != 63) {
           IndexedParticleEmitter.decodeCp1252Byte((byte) 23, 52);
         }
-        DungeonRoomType var4 = gh.field_i[param3];
+        DungeonRoomType var4 = DungeonRoomDefinitions.field_i[param3];
         if (var4 == null) {
           return;
         }

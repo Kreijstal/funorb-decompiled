@@ -24,7 +24,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             return stackIn_2_0;
           }
           if (param0) {
-            stackIn_7_0 = i.field_x.stringWidth(param1);
+            stackIn_7_0 = SavedRasterState.field_x.stringWidth(param1);
             return stackIn_7_0;
           }
           stackIn_5_0 = n.field_c.stringWidth(param1);
@@ -66,10 +66,10 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         }
     }
 
-    final static void a(boolean param0, int param1, gn param2) {
+    final static void a(boolean param0, int param1, TutorialMessagePage param2) {
         try {
           if (param2 != null) {
-            param2.a((byte) -117);
+            param2.refreshTutorialPageLayout((byte) -117);
           }
           FindDragonDialog.field_p = param1;
           DisplayNameSelectionPanel.field_L = param2;
@@ -284,7 +284,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         if (param0 != 4) {
           return -99;
         }
-        return jn.field_d;
+        return DialControlRenderer.field_d;
     }
 
     public final synchronized void keyPressed(java.awt.event.KeyEvent param0) {

@@ -298,9 +298,9 @@ final class AsyncUrlDownload implements Runnable {
     }
 
     final static void a(int param0) {
-        if (sp.field_c != null) {
-          sp.field_c.close(-6624);
-          sp.field_c = null;
+        if (GameSocketState.field_c != null) {
+          GameSocketState.field_c.close(-6624);
+          GameSocketState.field_c = null;
         }
         int var1 = 17 / ((param0 - 42) / 58);
     }
@@ -453,7 +453,7 @@ final class AsyncUrlDownload implements Runnable {
     }
 
     final static String b(int param0) {
-        if (~dk.field_c > param0) {
+        if (~CheckboxRenderer.field_c > param0) {
           return to.field_g;
         }
         if (GuestPlayConfirmationForm.field_U != null) {
@@ -463,7 +463,7 @@ final class AsyncUrlDownload implements Runnable {
           return DisplayMode.field_c;
         }
         if (!InstructionsScreen.field_u.ensureIndexLoaded(-14354)) {
-          return qk.field_c;
+          return SpriteFrameSkin.field_c;
         }
         if (!InstructionsScreen.field_u.tryLoadGroupByName(false, "commonui")) {
           return AnimatedTooltipDisplay.field_w + " - " + InstructionsScreen.field_u.getGroupLoadPercentByName("commonui", -1) + "%";
@@ -474,11 +474,11 @@ final class AsyncUrlDownload implements Runnable {
         if (!GameAppletShell.field_b.tryLoadGroupByName(false, "commonui")) {
           return mp.field_c + " - " + GameAppletShell.field_b.getGroupLoadPercentByName("commonui", param0 ^ 2) + "%";
         }
-        if (!ib.field_b.ensureIndexLoaded(param0 - 14351)) {
+        if (!DungeonGridDimensions.field_b.ensureIndexLoaded(param0 - 14351)) {
           return NanoFrameTimer.field_m;
         }
-        if (!ib.field_b.tryLoadAllGroups((byte) 59)) {
-          return kj.field_m + " - " + ib.field_b.getArchiveLoadPercent(100) + "%";
+        if (!DungeonGridDimensions.field_b.tryLoadAllGroups((byte) 59)) {
+          return kj.field_m + " - " + DungeonGridDimensions.field_b.getArchiveLoadPercent(100) + "%";
         }
         return DungeonBuilderScreen.field_K;
     }

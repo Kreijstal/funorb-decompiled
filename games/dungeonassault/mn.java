@@ -9,7 +9,7 @@ final class mn {
         return param0 ^ param1;
     }
 
-    final static void a(int param0, qk param1, int param2, int param3) {
+    final static void a(int param0, SpriteFrameSkin param1, int param2, int param3) {
         try {
           int var4_int = 6 % ((36 - param3) / 44);
         } catch (RuntimeException runtimeException) {

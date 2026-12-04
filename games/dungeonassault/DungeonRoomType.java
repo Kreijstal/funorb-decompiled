@@ -2,13 +2,13 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class DungeonRoomType {
-    cf field_a;
+    SoundEffect field_a;
     String field_o;
     int field_r;
     int field_c;
     int field_v;
     static int field_s;
-    cf field_p;
+    SoundEffect field_p;
     int field_j;
     SpriteAnimation field_d;
     boolean field_b;
@@ -31,7 +31,7 @@ final class DungeonRoomType {
     static boolean field_l;
     int field_y;
     int field_A;
-    cf field_x;
+    SoundEffect field_x;
 
     final int getRoomModifierValue(int param0, int param1) {
         int var3 = 0;
@@ -70,14 +70,14 @@ final class DungeonRoomType {
             String var4 = (String) null;
             throw new RuntimeException((String) null);
           }
-          if (gm.field_d == null) {
+          if (DungeonProfileState.field_d == null) {
             String var5 = (String) null;
             throw new RuntimeException((String) null);
           }
           if (param1 != 0) {
             field_n = (DungeonTileState) null;
           }
-          if (!gm.field_d.field_H) {
+          if (!DungeonProfileState.field_d.field_H) {
             field_B.writeCipheredByte((byte) -99, 58);
           }
           field_B.writeCipheredByte((byte) -114, 60);

@@ -37,9 +37,9 @@ final class InsetIconLabelRenderer implements WidgetRenderer {
             field_b = (String) null;
           }
           ContentTransitionDialog.field_ob.clear(-4);
-          ContentTransitionDialog.field_ob.addFirst(new a(24), false);
+          ContentTransitionDialog.field_ob.addFirst(new IntegerListNode(24), false);
           while (!ContentTransitionDialog.field_ob.isEmpty((byte) -88)) {
-            var2_int = ((a) (ContentTransitionDialog.field_ob.removeLast((byte) -124))).field_j;
+            var2_int = ((IntegerListNode) (ContentTransitionDialog.field_ob.removeLast((byte) -124))).field_j;
             if (DisplayNameAvailabilityCheck.field_g[var2_int].field_h.field_g == param0) {
               al.field_o.clearBit(var2_int, param1 + 24);
               continue;
@@ -113,7 +113,7 @@ final class InsetIconLabelRenderer implements WidgetRenderer {
         int var3 = 0;
         int var4 = 0;
         if (null != DebouncedFieldValidator.field_e &&
-          20 <= gn.field_h) {
+          20 <= TutorialMessagePage.field_h) {
           if (DebouncedFieldValidator.field_e != ByteStorage.field_e) {
             MusicPatchEnvelope.field_f = DebouncedFieldValidator.field_e.renderTooltipSprite((byte) -114);
             if (MusicPatchEnvelope.field_f != null) {
@@ -153,14 +153,14 @@ final class InsetIconLabelRenderer implements WidgetRenderer {
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        rb var11 = null;
+        CheckboxWidget var11 = null;
         try {
-          if (param1 instanceof rb) {
+          if (param1 instanceof CheckboxWidget) {
             stackIn_3_0 = (UiWidget) (param1);
           } else {
             stackIn_3_0 = null;
           }
-          var11 = (rb) (stackIn_3_0);
+          var11 = (CheckboxWidget) (stackIn_3_0);
           if (var11 != null) {
             param4 = param4 & var11.field_B;
           }

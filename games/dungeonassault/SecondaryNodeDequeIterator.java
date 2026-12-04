@@ -42,7 +42,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return param0 | param1;
     }
 
-    final static void a(int param0) {
+    final static void drawStartupLogoMeshes(int param0) {
         int var15 = 0;
         int var17_int = 0;
         int var18 = 0;
@@ -107,7 +107,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           var6Lifetime1 = MouseWheelInput.field_d << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = oj.sampleFixedPointSine(var6Lifetime1, (byte) 51) >> 8;
-          var9Lifetime1 = jg.a(8191, var6Lifetime1) >> 8;
+          var9Lifetime1 = jg.cosineWithAngleMask(8191, var6Lifetime1) >> 8;
           if (param0 != 439027688) {
             var20 = (String) null;
             SecondaryNodeDequeIterator.rejectNumericEmailDomainSuffix(-29, (String) null);
@@ -188,7 +188,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         try {
           var2_int = param1.length();
           if (param0 != -49) {
-            SecondaryNodeDequeIterator.a(51);
+            SecondaryNodeDequeIterator.drawStartupLogoMeshes(51);
           }
           for (var3 = 0; var2_int > var3; var3++) {
             var4 = param1.charAt(var3);
@@ -215,7 +215,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         }
     }
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4, int[] param5, int param6, int param7, int[] param8, int param9) {
+    final static void darkenRgbWithSpriteMask(int param0, int param1, byte param2, int param3, int param4, int[] param5, int param6, int param7, int[] param8, int param9) {
         int var12 = 0;
         int var13 = 0;
         int incrementValue$1 = 0;

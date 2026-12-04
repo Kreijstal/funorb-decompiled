@@ -39,14 +39,14 @@ final class ProgressDialog extends ResizableModalDialog {
             if (var5 < 0) {
               var4 = var4 + QuickChatPhraseRepository.field_a;
             } else {
-              var6 = rb.measureSelectedFontTextWidthWithIntGuard(120, true, StripedProgressWidget.field_K[var3_int]);
+              var6 = CheckboxWidget.measureSelectedFontTextWidthWithIntGuard(120, true, StripedProgressWidget.field_K[var3_int]);
               var7 = -(var6 >> 1) + ArchiveIndex.field_e;
               var4 = var4 + SoundCache.field_j;
-              if (PacketBuffer.containsPointInRectangle(var4, (i.field_o << 1) + cd.field_e, param2, (StateStyledWidget.field_w << 1) + var6, -StateStyledWidget.field_w + var7, param0, param1 - 2113557)) {
+              if (PacketBuffer.containsPointInRectangle(var4, (SavedRasterState.field_o << 1) + LoginIdentifier.field_e, param2, (StateStyledWidget.field_w << 1) + var6, -StateStyledWidget.field_w + var7, param0, param1 - 2113557)) {
                 stackIn_8_0 = var5;
                 return stackIn_8_0;
               }
-              var4 = var4 + (cd.field_e + (SoundCache.field_j + (i.field_o << 1)));
+              var4 = var4 + (LoginIdentifier.field_e + (SoundCache.field_j + (SavedRasterState.field_o << 1)));
             }
             var3_int++;
           }

@@ -401,7 +401,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
             param1 != 24) {
             var6_int = 0;
           }
-          i.field_r[var6_int].drawSilhouette(param4, param0 + 1, param3);
+          SavedRasterState.field_r[var6_int].drawSilhouette(param4, param0 + 1, param3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -655,7 +655,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
           if (null == this.field_h) {
             var10 = 256;
             var11 = 10066329;
-            if (gm.field_d.field_L[param2].field_a == 0) {
+            if (DungeonProfileState.field_d.field_L[param2].field_a == 0) {
               var10 = 128;
             }
             var6_int = var10 * (192 + ((16711680 & var11) >> 18)) / 255;
@@ -923,7 +923,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
           }
           boolean decompiledSharedTail0 = (null != this.field_h);
           if (!decompiledSharedTail0) {
-            var7 = gm.field_d.field_L[param2];
+            var7 = DungeonProfileState.field_d.field_L[param2];
             if (qj.field_c[param2] != null) {
               var7 = qj.field_c[param2];
             }
@@ -937,7 +937,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
           }
           if (var6 == 0 &&
             param2 != 24) {
-            this.drawRoomSpriteWithLighting(i.field_r[0], -32, param2, param0, param1 + 1);
+            this.drawRoomSpriteWithLighting(SavedRasterState.field_r[0], -32, param2, param0, param1 + 1);
             if (param2 > 6) {
               var7_int = param2 - 7;
               if (this.field_h.field_p.isBitSet(var7_int, (byte) 110) &&
@@ -974,12 +974,12 @@ final class IsometricDungeonViewport implements DungeonViewport {
           boolean decompiledFrameRemainder0 = true;
           if (var6 == 0) {
             if (var5_int != 0) {
-              i.field_r[var5_int].draw(param0, param1 + 1);
+              SavedRasterState.field_r[var5_int].draw(param0, param1 + 1);
               decompiledFrameRemainder0 = (var10 != 0);
             }
             if (decompiledFrameRemainder0) {
               var7_intLifetime1 = this.field_h.getTilePassageFlags(param2, 30813);
-              mc.field_w[var7_intLifetime1].draw(param0, 1 + param1);
+              TextFieldRenderer.field_w[var7_intLifetime1].draw(param0, 1 + param1);
             }
           }
           if ((decompiledFrameRemainder0) &&
@@ -987,12 +987,12 @@ final class IsometricDungeonViewport implements DungeonViewport {
             var10 != 0)) {
             if (var5_int == 0) {
               var7_intLifetime1Lifetime1 = this.getRoomDoorMask(false, param2);
-              this.drawRoomSpriteWithLighting(mc.field_w[var7_intLifetime1Lifetime1], -32, param2, param0, param1 - 7);
+              this.drawRoomSpriteWithLighting(TextFieldRenderer.field_w[var7_intLifetime1Lifetime1], -32, param2, param0, param1 - 7);
             }
             if (var5_int != 0 ||
               var10 != 0) {
-              this.drawRoomSpriteWithLighting(i.field_r[var5_int], -32, param2, param0, param1 + 1);
-              if (gh.field_i[var5_int].field_g == 2 && (this.field_h == null ||
+              this.drawRoomSpriteWithLighting(SavedRasterState.field_r[var5_int], -32, param2, param0, param1 + 1);
+              if (DungeonRoomDefinitions.field_i[var5_int].field_g == 2 && (this.field_h == null ||
                 !this.field_h.field_j.isBitSet(param2, (byte) 101))) {
                 var7_ref = AccountCreationResultPanel.a((byte) -70, var5_int);
                 if (var7_ref != null) {
@@ -1082,7 +1082,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
               }
             }
             if (~param2 == ~this.field_h.field_B &&
-              gh.field_i[var5_int].field_g != 2) {
+              DungeonRoomDefinitions.field_i[var5_int].field_g != 2) {
               var7_refLifetime1 = TextTemplateVariables.getDungeonEntitySprite(-29092, this.field_h.field_u.field_c);
               if (null != var7_refLifetime1) {
                 var7_refLifetime1.drawWithOpacity((64 - var7_refLifetime1.field_y >> 1) + param0, -var7_refLifetime1.field_v + param1 + 45, 80);
@@ -1618,7 +1618,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         try {
           this.field_l = -168 + param1;
           this.field_q = param0;
-          this.field_i = gm.field_d.field_k;
+          this.field_i = DungeonProfileState.field_d.field_k;
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "lj.<init>(" + param0 + ',' + param1 + ')');
         }

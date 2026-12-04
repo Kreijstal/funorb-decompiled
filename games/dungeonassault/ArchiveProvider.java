@@ -3,7 +3,7 @@
  */
 abstract class ArchiveProvider {
     static String field_d;
-    static ef field_c;
+    static ConnectionStage field_c;
     static int[][] field_a;
     static String[] field_e;
     static String field_b;
@@ -80,7 +80,7 @@ abstract class ArchiveProvider {
 
     static {
         field_d = "<col=8B8B2E>Flee</col>";
-        field_c = new ef();
+        field_c = new ConnectionStage();
         field_b = "Visit the Account Management section on the main site to view.";
         field_e = new String[]{"Special Abilities", "Some raiders, such as <%raidertype> possess a <%col_useskill>special ability</col>. You can find out what they are by reviewing the raider's description. When the raider's portrait in the party display is surrounded by a <%highlight>blue glow</col>, the ability is ready to use.<br><br><%command>Click the blue star symbol</col> at the bottom-right of the screen to employ it. Most abilities can only be used at specific times, and most can only be used once per raid.</col>"};
     }

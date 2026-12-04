@@ -1854,11 +1854,11 @@ final class CombatState {
         this.field_m.clearAllBits(1);
         this.field_b.clearAllBits(1);
         DiskArchiveRequest.field_I.clear(-4);
-        DiskArchiveRequest.field_I.addFirst(new a(param0), false);
+        DiskArchiveRequest.field_I.addFirst(new IntegerListNode(param0), false);
         this.field_m.setBit(param0, -63);
         var3 = 116 / ((10 - param1) / 60);
         while (!DiskArchiveRequest.field_I.isEmpty((byte) -69)) {
-          var4 = ((a) (DiskArchiveRequest.field_I.removeLast((byte) -124))).field_j;
+          var4 = ((IntegerListNode) (DiskArchiveRequest.field_I.removeLast((byte) -124))).field_j;
           if (var4 % 7 > 0) {
             this.visitReachableNeighborTile(DiskArchiveRequest.field_I, 49, var4 - 1, var4 - 1 - var4 / 7, true);
           }
@@ -2161,7 +2161,7 @@ final class CombatState {
               }
               this.field_b.setBit(param3, param1 - 175);
             } else {
-              param0.addFirst(new a(param2), false);
+              param0.addFirst(new IntegerListNode(param2), false);
             }
             return;
           }

@@ -273,7 +273,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        na var6 = null;
+        SkinnedButtonRenderer var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -305,7 +305,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             } else {
               stackIn_19_1 = null;
               stackIn_19_2 = null;
-              stackIn_19_3 = kd.field_b;
+              stackIn_19_3 = DungeonAssetInitialization.field_b;
             }
             this.field_K = new InteractiveWidget(stackIn_19_3, (WidgetEventListener) null);
             if (this.field_P) {
@@ -316,9 +316,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_K = new InteractiveWidget(DungeonOverviewScreen.field_u, (WidgetEventListener) null);
             this.field_O.field_B = false;
           }
-          this.field_O.field_o = (WidgetRenderer) ((Object) new mc(10000536));
-          this.field_R.field_o = (WidgetRenderer) ((Object) new ic(10000536));
-          var6 = new na();
+          this.field_O.field_o = (WidgetRenderer) ((Object) new TextFieldRenderer(10000536));
+          this.field_R.field_o = (WidgetRenderer) ((Object) new PasswordFieldRenderer(10000536));
+          var6 = new SkinnedButtonRenderer();
           this.field_U.field_o = (WidgetRenderer) ((Object) var6);
           if (null != this.field_K) {
             this.field_K.field_o = (WidgetRenderer) ((Object) var6);
@@ -333,9 +333,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (!this.field_X) {
             if (this.field_M) {
               this.field_K.field_i = InsetIconLabelRenderer.field_n;
-              this.field_K.field_o = (WidgetRenderer) ((Object) new oa());
+              this.field_K.field_o = (WidgetRenderer) ((Object) new TextLinkRenderer());
             } else {
-              this.field_K.field_o = (WidgetRenderer) ((Object) new oa());
+              this.field_K.field_o = (WidgetRenderer) ((Object) new TextLinkRenderer());
             }
           } else {
             this.field_K.field_i = DungeonImageButton.field_D;

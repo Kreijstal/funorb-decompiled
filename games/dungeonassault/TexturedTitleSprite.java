@@ -26,7 +26,7 @@ final class TexturedTitleSprite {
           }
           if (GuestPlayConfirmationForm.field_W != null) {
             InteractiveWidget.h(-116);
-            SocketArchiveNetworkClient.setLoadingStatus(10, 75.0f, i.field_s);
+            SocketArchiveNetworkClient.setLoadingStatus(10, 75.0f, SavedRasterState.field_s);
             g.a(InstructionsScreen.getActiveCanvas(false), param1 - 1041774190);
             IntHashTable.loadDungeonAudioEffects(9);
             GuestPlayConfirmationForm.field_W = null;
@@ -34,7 +34,7 @@ final class TexturedTitleSprite {
             return false;
           }
           if (null != DualLinkNode.field_r) {
-            SocketArchiveNetworkClient.setLoadingStatus(param1 - 1041792311, 75.0f, i.field_s);
+            SocketArchiveNetworkClient.setLoadingStatus(param1 - 1041792311, 75.0f, SavedRasterState.field_s);
             g.a(InstructionsScreen.getActiveCanvas(false), param1 ^ 1041775506);
             DualLinkNode.field_r = null;
             QuickChatPhraseDefinition.resetFrameTimingHistory(0);
@@ -50,11 +50,11 @@ final class TexturedTitleSprite {
             return false;
           }
           if (null != DungeonWidgetContainer.field_A) {
-            SocketArchiveNetworkClient.setLoadingStatus(param1 ^ 1041792331, 84.0f, ib.field_i);
+            SocketArchiveNetworkClient.setLoadingStatus(param1 ^ 1041792331, 84.0f, DungeonGridDimensions.field_i);
             g.a(InstructionsScreen.getActiveCanvas(false), 18131);
             sl.a((byte) -97, param0);
             ArchiveLoadStep.c((byte) -101);
-            gh.field_c = null;
+            DungeonRoomDefinitions.field_c = null;
             DungeonWidgetContainer.field_A = null;
             QuickChatPhraseDefinition.resetFrameTimingHistory(param1 - 1041792321);
             return false;
@@ -70,7 +70,7 @@ final class TexturedTitleSprite {
           if (SecondaryNodeDequeIterator.field_i == null) {
             return true;
           }
-          df.a((byte) 11, new HuffmanDecoder(SecondaryNodeDequeIterator.field_i.getFileByName("", "huffman", (byte) -110)));
+          LogoMeshDecoder.setChatHuffmanCodec((byte) 11, new HuffmanDecoder(SecondaryNodeDequeIterator.field_i.getFileByName("", "huffman", (byte) -110)));
           SecondaryNodeDequeIterator.field_i = null;
           QuickChatPhraseDefinition.resetFrameTimingHistory(0);
           return false;
@@ -179,7 +179,7 @@ final class TexturedTitleSprite {
     }
 
     static {
-        field_k = rb.b(8421504, 4210752, 64);
+        field_k = CheckboxWidget.b(8421504, 4210752, 64);
         field_g = "CLOSE";
     }
 }

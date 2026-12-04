@@ -129,7 +129,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
     }
 
     final static void a(byte param0) {
-        if (!ib.a((byte) 45)) {
+        if (!DungeonGridDimensions.a((byte) 45)) {
           return;
         }
         if (param0 >= -91) {
@@ -185,7 +185,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             return (BinaryBitmapFont) (stackIn_2_0);
           }
           var5_int = 12 / ((43 - param3) / 54);
-          stackIn_4_0 = wh.a(param0.getFile(5, param2, param4), (byte) -122);
+          stackIn_4_0 = VolumeAdjustedMusicTrack.decodeAlphaMaskFont(param0.getFile(5, param2, param4), (byte) -122);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -378,7 +378,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         var14 = DungeonAssault.field_K;
         try {
           boolean decompiledFrameRemainder0 = true;
-          d.a(param5.field_q + param3, param7 + (param5.field_v + param5.field_s), param5.field_q + param3 + param5.field_x, param5.field_v + param7, false);
+          d.pushRasterClip(param5.field_q + param3, param7 + (param5.field_v + param5.field_s), param5.field_q + param3 + param5.field_x, param5.field_v + param7, false);
           var9_int = this.getTextAreaWidth(4, param5);
           var11 = 62 / ((param0 - 50) / 41);
           var10 = this.getTextAreaHeight(-106, param5);
@@ -473,7 +473,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               stackIn_5_3 = var13.field_e[var7 + 1].field_m;
             }
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
-            d.a(param0.field_q + param4, param0.field_v + param2 + param0.field_s, param0.field_q + param4 + param0.field_x, param2 + param0.field_v, false);
+            d.pushRasterClip(param0.field_q + param4, param0.field_v + param2 + param0.field_s, param0.field_q + param4 + param0.field_x, param2 + param0.field_v, false);
             LoginCredentials.field_a.drawThemeLine(var10, var12, var11, var10, this.field_j, true);
             CachedArchiveSource.c(true);
           }
@@ -729,7 +729,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var11 = var8.getLineIndexForTextOffset(0, var9);
             var12 = var8.getLineIndexForTextOffset(0, var10);
-            d.a(param1 + param3.field_q, param2 + param3.field_v + param3.field_s, param1 + param3.field_q + param3.field_x, param2 + param3.field_v, false);
+            d.pushRasterClip(param1 + param3.field_q, param2 + param3.field_v + param3.field_s, param1 + param3.field_q + param3.field_x, param2 + param3.field_v, false);
             for (var13 = var11; var13 <= var12; var13++) {
               var14 = var8.field_e[var13];
               if (var13 == var11) {

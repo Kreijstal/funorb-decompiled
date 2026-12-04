@@ -452,12 +452,12 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static cf loadNamedSoundEffect(boolean param0, int param1, String param2) {
+    final static SoundEffect loadNamedSoundEffect(boolean param0, int param1, String param2) {
         PcmSample var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_2_0 = null;
-        cf stackIn_5_0 = null;
-        cf stackIn_7_0 = null;
+        SoundEffect stackIn_5_0 = null;
+        SoundEffect stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -466,13 +466,13 @@ final class BufferedRandomAccessFile {
           var3 = TextHotspotBounds.a(param2, -10396);
           if (var3 == null) {
             stackIn_2_0 = null;
-            return (cf) (stackIn_2_0);
+            return (SoundEffect) (stackIn_2_0);
           }
           if (!param0) {
-            stackIn_7_0 = new cf(var3, param1);
+            stackIn_7_0 = new SoundEffect(var3, param1);
             return stackIn_7_0;
           }
-          stackIn_5_0 = (cf) null;
+          stackIn_5_0 = (SoundEffect) null;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

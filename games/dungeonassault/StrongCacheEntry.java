@@ -174,7 +174,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
                   var24Lifetime1 = param4.field_u[var23Lifetime2];
                   var25Lifetime1 = param4.field_K[var23Lifetime2];
                   var26Lifetime1 = param4.field_l[var23Lifetime2];
-                  i.field_l[var23Lifetime2] = var9 + (var12 * var24Lifetime1 + var15 * var25Lifetime1 + var18 * var26Lifetime1 >> 16);
+                  SavedRasterState.field_l[var23Lifetime2] = var9 + (var12 * var24Lifetime1 + var15 * var25Lifetime1 + var18 * var26Lifetime1 >> 16);
                   ScreenWipeTransition.field_d[var23Lifetime2] = (var26Lifetime1 * var19 + var24Lifetime1 * var13 + var16 * var25Lifetime1 >> 16) + var10;
                   TextTemplateVariables.field_h[var23Lifetime2] = (var14 * var24Lifetime1 + var17 * var25Lifetime1 + var26Lifetime1 * var20 >> 16) + var11;
                   var23Lifetime2++;
@@ -195,7 +195,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
                 var17 = param6[11];
                 var18 = 0;
                 while (!(var18 >= param4.field_c)) {
-                  stackIn_62_0 = hk.field_c.length;
+                  stackIn_62_0 = MeshRenderTables.field_c.length;
                   stackIn_62_1 = var18;
                   if (var30 != 0) {
                     break scanLoop1;
@@ -206,7 +206,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
                   var19 = param4.field_d[var18];
                   var20 = param4.field_P[var18];
                   var21Lifetime2 = param4.field_v[var18];
-                  hk.field_c[var18] = var21Lifetime2 * var15 + (var19 * var9 + var20 * var12) >> 16;
+                  MeshRenderTables.field_c[var18] = var21Lifetime2 * var15 + (var19 * var9 + var20 * var12) >> 16;
                   DungeonBuilderScreen.field_x[var18] = var10 * var19 - (-(var20 * var13) - var21Lifetime2 * var16) >> 16;
                   BufferedRandomAccessFile.field_j[var18] = var11 * var19 + var20 * var14 + var17 * var21Lifetime2 >> 16;
                   var18++;

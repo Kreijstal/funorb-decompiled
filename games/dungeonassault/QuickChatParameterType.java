@@ -10,7 +10,7 @@ final class QuickChatParameterType {
 
     final static QuickChatParameterType[] listQuickChatParameterTypes(int param0) {
         if (param0 == 65280) {
-          return new QuickChatParameterType[]{LoginCredentials.field_c, am.field_b, SocketArchiveNetworkClient.field_y, DebouncedFieldValidator.field_d, kj.field_p, u.field_U, KeyboardInput.field_c, ib.field_h, RegistrationAgreementPane.field_T, FixedPointVector3.field_e, pm.field_l, ContentTransitionDialog.field_wb, ResizableModalDialog.field_hb, IndexedParticleEmitter.field_n};
+          return new QuickChatParameterType[]{LoginCredentials.field_c, am.field_b, SocketArchiveNetworkClient.field_y, DebouncedFieldValidator.field_d, kj.field_p, RaiderTypeImageButton.field_U, KeyboardInput.field_c, DungeonGridDimensions.field_h, RegistrationAgreementPane.field_T, FixedPointVector3.field_e, pm.field_l, ContentTransitionDialog.field_wb, ResizableModalDialog.field_hb, IndexedParticleEmitter.field_n};
         }
         return (QuickChatParameterType[]) null;
     }
@@ -147,7 +147,7 @@ final class QuickChatParameterType {
           if (null != var45.field_y &&
             1 < var45.field_w) {
             var61 = var45.field_y;
-            DualLinkNode.groupMeshFacesByPriority(0, var61, true, 0, hk.field_b);
+            DualLinkNode.groupMeshFacesByPriority(0, var61, true, 0, MeshRenderTables.field_b);
           } else {
             OverheadDungeonViewport.d(3);
           }
@@ -156,7 +156,7 @@ final class QuickChatParameterType {
           var41 = var50;
           var8 = var41;
           var65 = new int[param7.field_c];
-          var64 = hk.field_c;
+          var64 = MeshRenderTables.field_c;
           var63 = DungeonBuilderScreen.field_x;
           var62 = BufferedRandomAccessFile.field_j;
           for (var13 = 0; param7.field_c > var13; var13++) {
@@ -193,19 +193,19 @@ final class QuickChatParameterType {
             var15Lifetime1 = param7.field_A[var14Lifetime1];
             var16 = param7.field_x[var14Lifetime1];
             var17 = param7.field_N[var14Lifetime1];
-            if (param7.field_e[var14Lifetime1] >= hk.field_c.length) {
+            if (param7.field_e[var14Lifetime1] >= MeshRenderTables.field_c.length) {
               stackIn_24_0 = -1;
             } else {
               stackIn_24_0 = param7.field_e[var14Lifetime1];
             }
             var18 = stackIn_24_0;
-            if (hk.field_c.length <= param7.field_s[var14Lifetime1]) {
+            if (MeshRenderTables.field_c.length <= param7.field_s[var14Lifetime1]) {
               stackIn_27_0 = -1;
             } else {
               stackIn_27_0 = param7.field_s[var14Lifetime1];
             }
             var19 = stackIn_27_0;
-            if (param7.field_F[var14Lifetime1] < hk.field_c.length) {
+            if (param7.field_F[var14Lifetime1] < MeshRenderTables.field_c.length) {
               stackIn_30_0 = param7.field_F[var14Lifetime1];
             } else {
               stackIn_30_0 = -1;
@@ -241,7 +241,7 @@ final class QuickChatParameterType {
               var32 = var30 & 65280;
               var33 = var31 * var28 >>> 8 & -352386817 | (var32 * var28 & 16711692) >>> 8;
               var33 = var33 + 65793 * var29;
-              kd.drawHalfBlendedTriangle(var24, var22, var26, var23, 29108, 8355711 & var33 >> 1, var27, var25);
+              DungeonAssetInitialization.drawHalfBlendedTriangle(var24, var22, var26, var23, 29108, 8355711 & var33 >> 1, var27, var25);
             } else {
               var28 = var55[var18];
               var29 = var55[var19];

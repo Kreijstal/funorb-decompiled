@@ -16,10 +16,10 @@ final class FullscreenNoticeType {
         int var4Lifetime3;
         int var5Lifetime3;
         if (param1) {
-          if (i.field_t[param2] < i.field_t[param3]) {
+          if (SavedRasterState.field_t[param2] < SavedRasterState.field_t[param3]) {
             return true;
           }
-          if (i.field_t[param2] > i.field_t[param3]) {
+          if (SavedRasterState.field_t[param2] > SavedRasterState.field_t[param3]) {
             return false;
           }
           if (TextHotspotBounds.field_n[param2] < TextHotspotBounds.field_n[param3]) {
@@ -56,10 +56,10 @@ final class FullscreenNoticeType {
         if (TextHotspotBounds.field_n[param2] > TextHotspotBounds.field_n[param3]) {
           return false;
         }
-        if (i.field_t[param2] < i.field_t[param3]) {
+        if (SavedRasterState.field_t[param2] < SavedRasterState.field_t[param3]) {
           return true;
         }
-        if (i.field_t[param2] > i.field_t[param3]) {
+        if (SavedRasterState.field_t[param2] > SavedRasterState.field_t[param3]) {
           return false;
         }
         if (param0 == 2) {

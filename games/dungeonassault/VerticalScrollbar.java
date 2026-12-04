@@ -10,7 +10,7 @@ final class VerticalScrollbar extends DungeonWidget {
     int field_z;
     static String field_E;
     static String field_B;
-    static ef field_A;
+    static ConnectionStage field_A;
     static String field_G;
 
     final void handleWidgetMouseWheel(int param0, int param1) {
@@ -86,7 +86,7 @@ final class VerticalScrollbar extends DungeonWidget {
         RuntimeException var2 = null;
         try {
           IntroSequenceScreen.detachKeyboardInput((java.awt.Component) ((Object) param0), -1);
-          gn.detachMouseListeners((byte) 127, (java.awt.Component) ((Object) param0));
+          TutorialMessagePage.detachMouseListeners((byte) 127, (java.awt.Component) ((Object) param0));
           if (param1 != -32) {
             field_B = (String) null;
           }
@@ -153,7 +153,7 @@ final class VerticalScrollbar extends DungeonWidget {
         for (var6Lifetime2 = 1; -1 + this.field_F > var6Lifetime2; var6Lifetime2++) {
           DungeonAssaultScreen.blendHorizontalLine(var4 + 7, var5 + 10 + var6Lifetime2, 5, 0, -(var6Lifetime2 * 80 / this.field_F) + 144);
         }
-        bo.field_Kb.draw(var4, var5);
+        SocialContactNode.field_Kb.draw(var4, var5);
         if (param1 != 8187) {
           return;
         }

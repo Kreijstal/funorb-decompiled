@@ -18,7 +18,7 @@ final class sb {
         if (param0 == 500) {
           MusicPatchPcmStream.field_t = null;
           uo.field_b = null;
-          jn.field_k = null;
+          DialControlRenderer.field_k = null;
           jc.field_f = null;
           RichTextLayout.field_g = null;
           ub.field_q = (byte[][]) null;
@@ -27,7 +27,7 @@ final class sb {
         field_a = (ResourceArchive) null;
         MusicPatchPcmStream.field_t = null;
         uo.field_b = null;
-        jn.field_k = null;
+        DialControlRenderer.field_k = null;
         jc.field_f = null;
         RichTextLayout.field_g = null;
         ub.field_q = (byte[][]) null;

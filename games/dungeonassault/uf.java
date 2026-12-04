@@ -43,7 +43,7 @@ final class uf {
         RuntimeException var1_ref = null;
         var4 = DungeonAssault.field_K;
         try {
-          var5 = hk.field_b;
+          var5 = MeshRenderTables.field_b;
           var1 = var5;
           var2 = 0;
           if (param0 != 28) {

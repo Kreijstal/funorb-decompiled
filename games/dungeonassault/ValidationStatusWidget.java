@@ -100,16 +100,16 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     final static void a(int param0) {
-        cd.field_b = false;
+        LoginIdentifier.field_b = false;
         MenuScreen.field_t = false;
         sn.a(49, param0);
-        SpriteAnimationPlayer.field_d = sp.field_e;
-        WhirlpoolHasher.field_i = sp.field_e;
+        SpriteAnimationPlayer.field_d = GameSocketState.field_e;
+        WhirlpoolHasher.field_i = GameSocketState.field_e;
     }
 
-    final static pp a(int param0, int param1, BitmapFont param2, RgbSprite param3, int param4, String param5) {
+    final static MultiStateSpriteButton a(int param0, int param1, BitmapFont param2, RgbSprite param3, int param4, String param5) {
         int var10_int = 0;
-        pp stackIn_10_0 = null;
+        MultiStateSpriteButton stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -144,13 +144,13 @@ final class ValidationStatusWidget extends RichTextWidget {
             var18 = (String) null;
             ValidationStatusWidget.a(9, 109, (BitmapFont) null, (RgbSprite) null, 59, (String) null);
           }
-          var9 = ProceduralTextureGenerator.buildNoiseTexture(var6_int, var7, ag.field_c, 32, 32, 0.125);
+          var9 = ProceduralTextureGenerator.buildNoiseTexture(var6_int, var7, MasteryOrbTheme.field_c, 32, 32, 0.125);
           for (var10_int = 0; var9.field_B.length > var10_int; var10_int++) {
             if (0 == var8.field_B[var10_int]) {
               var9.field_B[var10_int] = 0;
             }
           }
-          var10 = rb.a(16, var8, 16776960, (byte) 100);
+          var10 = CheckboxWidget.a(16, var8, 16776960, (byte) 100);
           var11 = -var8.field_y + param3.field_y >> 1;
           var12 = param3.field_v - var8.field_v >> 1;
           var13 = HorizontalScrollbar.a((byte) -112, 4, var9);
@@ -165,12 +165,12 @@ final class ValidationStatusWidget extends RichTextWidget {
           var15.makeTransparentPixelsOpaque();
           var16 = param3.copy();
           var16.bindAsRenderTarget();
-          rb.a(8, var8, 12690143, (byte) -59).drawAdditive(var11, var12, 32);
+          CheckboxWidget.a(8, var8, 12690143, (byte) -59).drawAdditive(var11, var12, 32);
           var8.draw(var11, var12);
           var10.field_w = var10.field_w + var11;
           var10.field_A = var10.field_A + var12;
           NormalMappedRenderTargetStack.restoreRenderTarget();
-          stackIn_10_0 = new pp(var14, var15, var16, var10, param0, param1);
+          stackIn_10_0 = new MultiStateSpriteButton(var14, var15, var16, var10, param0, param1);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -333,34 +333,34 @@ final class ValidationStatusWidget extends RichTextWidget {
           var16 = new PacketBuffer(param1);
           var17 = var16;
           var17.position = -2 + param1.length;
-          dk.field_d = var17.readUnsignedShort(0);
-          jn.field_k = new int[dk.field_d];
-          ub.field_q = new byte[dk.field_d][];
-          DisplayNameSelectionPanel.field_Q = new boolean[dk.field_d];
-          MusicPatchPcmStream.field_t = new int[dk.field_d];
+          CheckboxRenderer.field_d = var17.readUnsignedShort(0);
+          DialControlRenderer.field_k = new int[CheckboxRenderer.field_d];
+          ub.field_q = new byte[CheckboxRenderer.field_d][];
+          DisplayNameSelectionPanel.field_Q = new boolean[CheckboxRenderer.field_d];
+          MusicPatchPcmStream.field_t = new int[CheckboxRenderer.field_d];
           if (param0 <= 59) {
             return;
           }
-          ModalDialog.field_P = new byte[dk.field_d][];
-          jc.field_f = new int[dk.field_d];
-          RichTextLayout.field_g = new int[dk.field_d];
-          var17.position = -7 + (param1.length - dk.field_d * 8);
+          ModalDialog.field_P = new byte[CheckboxRenderer.field_d][];
+          jc.field_f = new int[CheckboxRenderer.field_d];
+          RichTextLayout.field_g = new int[CheckboxRenderer.field_d];
+          var17.position = -7 + (param1.length - CheckboxRenderer.field_d * 8);
           FindDragonDialog.field_x = var17.readUnsignedShort(0);
           DualLinkHashTable.field_i = var17.readUnsignedShort(0);
           var3 = 1 + (255 & var17.readUnsignedByte(true));
-          for (var4 = 0; dk.field_d > var4; var4++) {
+          for (var4 = 0; CheckboxRenderer.field_d > var4; var4++) {
             MusicPatchPcmStream.field_t[var4] = var16.readUnsignedShort(0);
           }
-          for (var4Lifetime1 = 0; dk.field_d > var4Lifetime1; var4Lifetime1++) {
+          for (var4Lifetime1 = 0; CheckboxRenderer.field_d > var4Lifetime1; var4Lifetime1++) {
             RichTextLayout.field_g[var4Lifetime1] = var17.readUnsignedShort(0);
           }
-          for (var4Lifetime2 = 0; dk.field_d > var4Lifetime2; var4Lifetime2++) {
+          for (var4Lifetime2 = 0; CheckboxRenderer.field_d > var4Lifetime2; var4Lifetime2++) {
             jc.field_f[var4Lifetime2] = var17.readUnsignedShort(0);
           }
-          for (var4Lifetime3 = 0; var4Lifetime3 < dk.field_d; var4Lifetime3++) {
-            jn.field_k[var4Lifetime3] = var17.readUnsignedShort(0);
+          for (var4Lifetime3 = 0; var4Lifetime3 < CheckboxRenderer.field_d; var4Lifetime3++) {
+            DialControlRenderer.field_k[var4Lifetime3] = var17.readUnsignedShort(0);
           }
-          var17.position = -(3 * var3) + (-4 + param1.length - 8 * dk.field_d);
+          var17.position = -(3 * var3) + (-4 + param1.length - 8 * CheckboxRenderer.field_d);
           uo.field_b = new int[var3];
           for (var4Lifetime4 = 1; var4Lifetime4 < var3; var4Lifetime4++) {
             uo.field_b[var4Lifetime4] = var17.readUnsignedMedium(-114);
@@ -369,9 +369,9 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var17.position = 0;
-          for (var4Lifetime5 = 0; dk.field_d > var4Lifetime5; var4Lifetime5++) {
+          for (var4Lifetime5 = 0; CheckboxRenderer.field_d > var4Lifetime5; var4Lifetime5++) {
             var5 = jc.field_f[var4Lifetime5];
-            var6 = jn.field_k[var4Lifetime5];
+            var6 = DialControlRenderer.field_k[var4Lifetime5];
             var7 = var5 * var6;
             var20 = new byte[var7];
             var18 = var20;

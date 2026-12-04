@@ -99,7 +99,7 @@ final class ri {
 
     final static void requestDragonSearch(String param0, int param1) {
         try {
-          jn.field_c = true;
+          DialControlRenderer.field_c = true;
           TextFieldValidator.field_j = param0.trim();
           InsetIconLabelRenderer.field_s = 10;
           if (param1 >= -64) {

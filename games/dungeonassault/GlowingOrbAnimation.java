@@ -129,20 +129,20 @@ final class GlowingOrbAnimation {
         int var3 = 0;
         var4 = DungeonAssault.field_K;
         try {
-          SoftwareRasterizer.saveClip(kd.field_g);
+          SoftwareRasterizer.saveClip(DungeonAssetInitialization.field_g);
           SoftwareRasterizer.setClip(41, 48, 599, 416);
           if (!param0) {
-            for (var2_int = 41; var2_int < 599; var2_int = var2_int + df.field_c.field_E) {
-              df.field_c.drawOpaque(var2_int, 48);
+            for (var2_int = 41; var2_int < 599; var2_int = var2_int + LogoMeshDecoder.field_c.field_E) {
+              LogoMeshDecoder.field_c.drawOpaque(var2_int, 48);
             }
           } else {
             var2_int = DraggableWidgetContainer.b(0, 3);
             var3 = DraggableWidgetContainer.b(0, 3);
             dm.field_d[var2_int].drawOpaque(41, 48);
             IterableNodeHashTable.field_f[var3].drawOpaque(-IterableNodeHashTable.field_f[0].field_y + 599, 48);
-            df.field_c.drawOpaque(41 + dm.field_d[var2_int].field_y, 48);
+            LogoMeshDecoder.field_c.drawOpaque(41 + dm.field_d[var2_int].field_y, 48);
           }
-          SoftwareRasterizer.restoreClip(kd.field_g);
+          SoftwareRasterizer.restoreClip(DungeonAssetInitialization.field_g);
           AwtRasterBuffer.a(0, 640, 0, (byte) 80);
           AwtRasterBuffer.a(0, 640, 40, (byte) 46);
           ArchiveRequest.a(432, true, 33, -75, 48);
@@ -281,7 +281,7 @@ final class GlowingOrbAnimation {
             while (var8 > var9) {
               var11 = WhirlpoolHasher.field_k[var9];
               var6[0][var10] = ah.field_c[var11];
-              var19[0][var10 * 4] = i.field_t[var11];
+              var19[0][var10 * 4] = SavedRasterState.field_t[var11];
               var19[0][1 + var10 * 4] = mf.field_d[var11];
               var19[0][2 + var10 * 4] = IntrusiveNodeHashTable.field_m[var11];
               var19[0][4 * var10 + 3] = CrossfadingMidiPcmStream.field_w[var11];
@@ -299,7 +299,7 @@ final class GlowingOrbAnimation {
             while (var9Lifetime1 < var8) {
               var11Lifetime1 = WhirlpoolHasher.field_k[var9Lifetime1 + var5];
               var6[1][var14] = ah.field_c[var11Lifetime1];
-              var19[1][var14 * 4] = i.field_t[var11Lifetime1];
+              var19[1][var14 * 4] = SavedRasterState.field_t[var11Lifetime1];
               var19[1][4 * var14 + 1] = mf.field_d[var11Lifetime1];
               var19[1][4 * var14 + 2] = IntrusiveNodeHashTable.field_m[var11Lifetime1];
               var19[1][var14 * 4 + 3] = CrossfadingMidiPcmStream.field_w[var11Lifetime1];

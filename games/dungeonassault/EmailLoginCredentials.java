@@ -28,12 +28,12 @@ final class EmailLoginCredentials extends LoginCredentials {
         }
         if (param0 != -29455) {
           EmailLoginCredentials.a(32, (byte) 15);
-          if (im.field_b.hasCompleted(36)) {
+          if (LinearSliderRenderer.field_b.hasCompleted(36)) {
             return DiskArchiveRequest.field_C;
           }
           return GlowingOrbAnimation.field_o;
         }
-        if (im.field_b.hasCompleted(36)) {
+        if (LinearSliderRenderer.field_b.hasCompleted(36)) {
           return DiskArchiveRequest.field_C;
         }
         return GlowingOrbAnimation.field_o;
@@ -49,9 +49,9 @@ final class EmailLoginCredentials extends LoginCredentials {
     final static IndexedSprite[] buildDecodedIndexedSprites(int param0) {
         int var2 = 0;
         int var3 = DungeonAssault.field_K;
-        IndexedSprite[] var1 = new IndexedSprite[dk.field_d];
-        for (var2 = 0; dk.field_d > var2; var2++) {
-          var1[var2] = new IndexedSprite(FindDragonDialog.field_x, DualLinkHashTable.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], jc.field_f[var2], jn.field_k[var2], ub.field_q[var2], uo.field_b);
+        IndexedSprite[] var1 = new IndexedSprite[CheckboxRenderer.field_d];
+        for (var2 = 0; CheckboxRenderer.field_d > var2; var2++) {
+          var1[var2] = new IndexedSprite(FindDragonDialog.field_x, DualLinkHashTable.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], jc.field_f[var2], DialControlRenderer.field_k[var2], ub.field_q[var2], uo.field_b);
         }
         if (param0 <= -62) {
           sb.a(500);
@@ -69,12 +69,12 @@ final class EmailLoginCredentials extends LoginCredentials {
 
     final static void a(int param0, byte param1) {
         if (!ScrollableWidgetContainer.c(true)) {
-          if (!(param0 > gm.field_d.field_K)) {
+          if (!(param0 > DungeonProfileState.field_d.field_K)) {
             return;
           }
-          gm.field_d.field_K = param0;
+          DungeonProfileState.field_d.field_K = param0;
           DungeonRoomType.field_B.writeCipheredByte((byte) -78, 72);
-          DungeonRoomType.field_B.writeByte(6, gm.field_d.field_K);
+          DungeonRoomType.field_B.writeByte(6, DungeonProfileState.field_d.field_K);
         }
         if (param1 == -49) {
           return;

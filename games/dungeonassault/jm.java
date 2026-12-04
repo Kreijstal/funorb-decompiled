@@ -14,22 +14,22 @@ final class jm {
 
     final static void drawDungeonPlanDoorMarkers(int param0, int param1, int param2, int param3) {
         if (param1 % 7 != 0 &&
-          gm.field_d.field_k.isBitSet(-(param1 / 7) + (-1 + param1), (byte) 105)) {
+          DungeonProfileState.field_d.field_k.isBitSet(-(param1 / 7) + (-1 + param1), (byte) 105)) {
           WhirlpoolHasher.field_a[0].drawAdditive(param3, param0, 256);
         }
         if (param1 % 7 != 6 &&
-          gm.field_d.field_k.isBitSet(param1 - param1 / 7, (byte) 109)) {
+          DungeonProfileState.field_d.field_k.isBitSet(param1 - param1 / 7, (byte) 109)) {
           WhirlpoolHasher.field_a[2].drawAdditive(param3, param0, 256);
         }
         if (param2 != 3) {
           jm.drawDungeonPlanDoorMarkers(125, 94, 37, 21);
         }
         if (6 < param1 &&
-          gm.field_d.field_k.isBitSet(param1 + 35, (byte) 117)) {
+          DungeonProfileState.field_d.field_k.isBitSet(param1 + 35, (byte) 117)) {
           WhirlpoolHasher.field_a[1].drawAdditive(param3, param0, 256);
         }
         if (42 > param1 &&
-          gm.field_d.field_k.isBitSet(param1 + 42, (byte) 114)) {
+          DungeonProfileState.field_d.field_k.isBitSet(param1 + 42, (byte) 114)) {
           WhirlpoolHasher.field_a[3].drawAdditive(param3, param0, 256);
         }
     }
@@ -244,7 +244,7 @@ final class jm {
         if (ScrollableWidgetContainer.c(true)) {
           return;
         }
-        if (!jn.field_c) {
+        if (!DialControlRenderer.field_c) {
           DungeonRoomType.field_B.writeCipheredByte((byte) -80, 70);
           DungeonRoomType.field_B.writeMedium((byte) -106, ke.field_b);
           DungeonRoomType.field_B.writeByte(6, InsetIconLabelRenderer.field_s);

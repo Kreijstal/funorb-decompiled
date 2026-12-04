@@ -217,7 +217,7 @@ final class ob extends WidgetTreeNode {
         try {
           try {
             var4 = param2.getGraphics();
-            k.field_h.drawImage(param0, true, var4, param3);
+            TextTemplateBinding.field_h.drawImage(param0, true, var4, param3);
             var4.dispose();
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;

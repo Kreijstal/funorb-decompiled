@@ -328,12 +328,12 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
           Object var10 = null;
           ObjectInputStream var11 = null;
           int var12 = 0;
-          oe var13 = null;
+          ReflectionCheckRequest var13 = null;
           java.lang.reflect.Field var15 = null;
           Object var16 = null;
           Object var17 = null;
           java.lang.reflect.Field var17_ref = null;
-          oe var18 = null;
+          ReflectionCheckRequest var18 = null;
           java.lang.reflect.Field var19 = null;
           Object var21 = null;
           Object var22 = null;
@@ -348,7 +348,7 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
           var22 = null;
           var12 = DungeonAssault.field_K;
           try {
-            var13 = (oe) (RichTextLayout.field_k.beginBackward(-24172));
+            var13 = (ReflectionCheckRequest) (RichTextLayout.field_k.beginBackward(-24172));
             var18 = var13;
             if (var18 == null) {
               return;
@@ -508,14 +508,14 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         RgbSprite var6 = null;
         int var7 = 0;
         int var8 = 0;
-        int var5 = gm.field_d.field_L[param2].field_a;
+        int var5 = DungeonProfileState.field_d.field_L[param2].field_a;
         if (param3 >= -67) {
           field_P = -4;
         }
         if (null != qj.field_c[param2]) {
           var5 = qj.field_c[param2].field_a;
         }
-        if (gh.field_i[var5].field_g == 2) {
+        if (DungeonRoomDefinitions.field_i[var5].field_g == 2) {
           var6 = AccountCreationResultPanel.a((byte) -70, var5);
           if (var6 != null) {
             var7 = var6.field_E * 5 >> 3;

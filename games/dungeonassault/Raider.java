@@ -92,7 +92,7 @@ final class Raider {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          oe var18 = null;
+          ReflectionCheckRequest var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           String var21 = null;
@@ -100,7 +100,7 @@ final class Raider {
           int var13Lifetime1;
           var14 = DungeonAssault.field_K;
           try {
-            var18 = new oe();
+            var18 = new ReflectionCheckRequest();
             var18.field_q = param1.readUnsignedByte(true);
             var18.field_j = param1.readInt(-43);
             var18.field_o = new PlatformTask[var18.field_q];
@@ -293,7 +293,7 @@ final class Raider {
     Raider(int param0, int param1) {
         this.field_j = param0;
         this.field_c = param1;
-        this.field_n = hp.field_b[this.field_c];
+        this.field_n = RaiderTypeDefinitions.field_b[this.field_c];
         this.field_p = 0;
         this.field_o = 0;
         if (this.field_n != null) {

@@ -153,7 +153,7 @@ class RichTextWidget extends InteractiveWidget {
           int var8Lifetime1;
           var9 = DungeonAssault.field_K;
           try {
-            if (null == sp.field_c &&
+            if (null == GameSocketState.field_c &&
               !DungeonWidget.pollLoginSocketConnection((byte) 98, param4)) {
               stackIn_5_0 = -1;
               return stackIn_5_0;
@@ -213,13 +213,13 @@ class RichTextWidget extends InteractiveWidget {
               }
               if (decompiledFrameRemainder0) {
                 nj.field_b = -1;
-                VerticalScrollbar.field_A = k.field_e;
+                VerticalScrollbar.field_A = TextTemplateBinding.field_e;
               }
             }
             if (param2 <= 99) {
               field_N = (String[]) null;
             }
-            if (k.field_e == VerticalScrollbar.field_A &&
+            if (TextTemplateBinding.field_e == VerticalScrollbar.field_A &&
               AccountNameAvailabilityValidator.d((byte) -86)) {
               MusicPatchPcmStream.field_s = IntHashTable.field_c.readLong((byte) 53);
               ResourceArchive.field_k = IntHashTable.field_c.readUnsignedByte(true);
@@ -242,9 +242,9 @@ class RichTextWidget extends InteractiveWidget {
                 IntHashTable.field_c.readUnsignedByte(true);
                 IntHashTable.field_c.readUnsignedByte(true);
                 IntHashTable.field_c.readInt(-59);
-                ao.field_k = IntHashTable.field_c.readUnsignedShort(0);
-                CachedArchiveSource.field_q = new byte[ao.field_k];
-                for (var8 = 0; var8 < ao.field_k; var8++) {
+                DeferredGamePacket.field_k = IntHashTable.field_c.readUnsignedShort(0);
+                CachedArchiveSource.field_q = new byte[DeferredGamePacket.field_k];
+                for (var8 = 0; var8 < DeferredGamePacket.field_k; var8++) {
                   CachedArchiveSource.field_q[var8] = IntHashTable.field_c.readByte((byte) 2);
                 }
               }
@@ -308,7 +308,7 @@ class RichTextWidget extends InteractiveWidget {
               stackIn_87_0 = hc.field_c;
               return stackIn_87_0;
             }
-            if (null == sp.field_c) {
+            if (null == GameSocketState.field_c) {
               if (ResourceArchive.field_e) {
                 if (ClientException.a(123) <= 30000L) {
                   SocketArchiveNetworkClient.field_v = RaiderDetailsTooltip.field_l;

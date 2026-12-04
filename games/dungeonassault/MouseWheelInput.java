@@ -3,7 +3,7 @@
  */
 abstract class MouseWheelInput {
     static RgbSprite field_g;
-    static pp field_a;
+    static MultiStateSpriteButton field_a;
     static String[] field_f;
     static String[] field_b;
     static IntrusiveDeque field_e;

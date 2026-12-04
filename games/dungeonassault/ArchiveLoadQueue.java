@@ -178,7 +178,7 @@ final class ArchiveLoadQueue {
             stackIn_10_0 = var1_int;
             return stackIn_10_0;
           }
-          if (cd.field_b) {
+          if (LoginIdentifier.field_b) {
             stackIn_14_0 = 3;
             return stackIn_14_0;
           }
@@ -186,7 +186,7 @@ final class ArchiveLoadQueue {
             stackIn_17_0 = 1;
             return stackIn_17_0;
           }
-          if (!im.field_b.hasCompleted(36)) {
+          if (!LinearSliderRenderer.field_b.hasCompleted(36)) {
             stackIn_21_0 = 1;
             return stackIn_21_0;
           }

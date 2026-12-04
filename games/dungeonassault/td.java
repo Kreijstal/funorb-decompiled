@@ -40,7 +40,7 @@ final class td {
         String stackIn_26_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (WhirlpoolHasher.field_i != sp.field_e) {
+          if (WhirlpoolHasher.field_i != GameSocketState.field_e) {
             return false;
           }
           if (!param2) {

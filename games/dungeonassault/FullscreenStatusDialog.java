@@ -58,7 +58,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param2, param1);
-          var4.field_o = (WidgetRenderer) ((Object) new na());
+          var4.field_o = (WidgetRenderer) ((Object) new SkinnedButtonRenderer());
           var5 = this.field_s - 6;
           if (param0 != 26414) {
             this.field_kb = (InteractiveWidget) null;
@@ -112,7 +112,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 var3 = CachedArchiveSource.field_v;
               }
             } else {
-              if (param1 == mc.field_x) {
+              if (param1 == TextFieldRenderer.field_x) {
                 this.field_s = this.field_s + 30;
                 var3 = SecondaryNodeDequeIterator.field_g;
               }
@@ -125,7 +125,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.field_q = 0;
           var4.field_o = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(ta.field_e, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild((byte) -66, var4);
-          this.field_kb = this.createCloseButton(26414, (WidgetEventListener) (this), sp.field_b);
+          this.field_kb = this.createCloseButton(26414, (WidgetEventListener) (this), GameSocketState.field_b);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

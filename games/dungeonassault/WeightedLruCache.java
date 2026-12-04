@@ -61,11 +61,11 @@ final class WeightedLruCache {
 
     final static int getClientTicksPerSecond(int param0) {
         if (param0 == 1) {
-          return (int)(1000000000L / hk.field_e);
+          return (int)(1000000000L / MeshRenderTables.field_e);
         }
         String var2 = (String) null;
         WeightedLruCache.replaceLiteralText((String) null, (String) null, (String) null, false);
-        return (int)(1000000000L / hk.field_e);
+        return (int)(1000000000L / MeshRenderTables.field_e);
     }
 
     static long bitwiseAnd(long param0, long param1) {
@@ -228,7 +228,7 @@ final class WeightedLruCache {
         }
     }
 
-    final static boolean a(bo param0, int param1, bo param2) {
+    final static boolean a(SocialContactNode param0, int param1, SocialContactNode param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -244,7 +244,7 @@ final class WeightedLruCache {
             WeightedLruCache.recordMaximumHeapMegabytes(47);
           }
           var3_int = -param2.field_Ib + param0.field_Ib;
-          if (param0.field_Nb == gm.field_b) {
+          if (param0.field_Nb == DungeonProfileState.field_b) {
             var3_int -= 200;
             if ((var4 != 0) &&
               (param0.field_Nb == null)) {
@@ -255,7 +255,7 @@ final class WeightedLruCache {
               var3_int += 200;
             }
           }
-          if (param2.field_Nb != gm.field_b) {
+          if (param2.field_Nb != DungeonProfileState.field_b) {
             if (param2.field_Nb == null) {
               var3_int -= 200;
               if (var4 != 0) {

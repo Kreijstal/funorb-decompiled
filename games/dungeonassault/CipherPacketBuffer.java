@@ -7,7 +7,7 @@ final class CipherPacketBuffer extends PacketBuffer {
     static int field_s;
     private int field_t;
     static String field_x;
-    static wh field_u;
+    static VolumeAdjustedMusicTrack field_u;
 
     final void writeCipheredByte(byte param0, int param1) {
         int fieldTemp$0 = this.position;

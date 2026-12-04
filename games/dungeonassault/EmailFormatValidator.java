@@ -6,8 +6,8 @@ final class EmailFormatValidator extends TextFieldValidator {
     static String field_p;
     static RgbSprite field_m;
     static long field_o;
-    static cf field_n;
-    static u[] field_r;
+    static SoundEffect field_n;
+    static RaiderTypeImageButton[] field_r;
 
     final String getValidationMessage(byte param0, String param1) {
         RuntimeException var3 = null;
@@ -110,9 +110,9 @@ final class EmailFormatValidator extends TextFieldValidator {
     }
 
     final static int a(int param0, int param1, boolean param2, String param3, String param4, int param5, String param6) {
-        cd var7 = null;
+        LoginIdentifier var7 = null;
         RuntimeException var7_ref = null;
-        cd var8 = null;
+        LoginIdentifier var8 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -126,8 +126,8 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (param5 != 57) {
             field_q = (IntrusiveDeque) null;
           }
-          var7 = new cd(param4);
-          var8 = new cd(param6);
+          var7 = new LoginIdentifier(param4);
+          var8 = new LoginIdentifier(param6);
           stackIn_3_0 = op.a(var7, param0, param1, var8, param3, ~param5, param2);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

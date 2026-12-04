@@ -80,14 +80,14 @@ final class ResourceArchive {
         if (!param0) {
           field_a = (String) null;
         }
-        cd.field_f = new AccountRegistrationPanel();
-        ta.field_a.replaceContent(1, cd.field_f);
+        LoginIdentifier.field_f = new AccountRegistrationPanel();
+        ta.field_a.replaceContent(1, LoginIdentifier.field_f);
     }
 
     final static void initializeLogoAnimation(byte param0, ResourceArchive param1, PcmStreamMixer param2, int param3) {
         DefaultTextWidgetRenderer.field_b = WeightedLruCache.getClientTicksPerSecond(1) * param3 / 1000;
         DungeonRoomType.preloadStartupLogoAudio((byte) -125, param1);
-        kd.loadStartupLogoMeshesAndMaterials(31913, param1);
+        DungeonAssetInitialization.loadStartupLogoMeshesAndMaterials(31913, param1);
         ob.a((byte) -53, param1);
         InteractiveWidget.initializeLogoSpecularLookup((byte) 65);
         DungeonStatAllocationDialog.buildStartupLogoGlow((byte) -117);

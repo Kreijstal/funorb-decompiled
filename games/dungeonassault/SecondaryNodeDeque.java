@@ -61,7 +61,7 @@ final class SecondaryNodeDeque implements Iterable {
             ArchiveLoadStep.field_s.draw(var5, var6);
           }
           SoftwareRasterizer.restoreClip(var14);
-          ao.field_n.drawWithVerticalOpacityGradient(param1 + (-ao.field_n.field_E + 200 >> 1), -(ao.field_n.field_G >> 1) - 16 + param3, 500, 0);
+          DeferredGamePacket.field_n.drawWithVerticalOpacityGradient(param1 + (-DeferredGamePacket.field_n.field_E + 200 >> 1), -(DeferredGamePacket.field_n.field_G >> 1) - 16 + param3, 500, 0);
           rn.field_c.drawWithVerticalOpacityGradient((200 - rn.field_c.field_E >> 1) + param1, param2 + param3 + (20 - (rn.field_c.field_G >> 1)), 0, 500);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "dh.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
@@ -109,7 +109,7 @@ final class SecondaryNodeDeque implements Iterable {
     final static boolean a(byte param0) {
         if (param0 >= -46) {
           field_g = -126;
-          if (sp.field_c == null) {
+          if (GameSocketState.field_c == null) {
             return false;
           }
           if (VerticalScrollbar.field_A == ArchiveProvider.field_c) {
@@ -117,7 +117,7 @@ final class SecondaryNodeDeque implements Iterable {
           }
           return false;
         }
-        if (sp.field_c == null) {
+        if (GameSocketState.field_c == null) {
           return false;
         }
         if (VerticalScrollbar.field_A == ArchiveProvider.field_c) {

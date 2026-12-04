@@ -6,7 +6,7 @@ final class jd extends IntrusiveNode {
     int field_k;
     int field_m;
     static boolean field_l;
-    static wh field_o;
+    static VolumeAdjustedMusicTrack field_o;
     static String field_n;
     static String field_i;
 

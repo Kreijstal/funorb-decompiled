@@ -3,25 +3,25 @@
  */
 final class kp {
     static String field_d;
-    static ef field_b;
+    static ConnectionStage field_b;
     static int field_c;
     static int field_e;
     static int[] field_a;
 
     final static void a(int param0) {
-        ib.exitFullscreen(930);
+        DungeonGridDimensions.exitFullscreen(930);
         if (null != AwtRasterBuffer.field_h) {
           VerticalScrollbar.detachCanvasInputListeners(AwtRasterBuffer.field_h, -32);
           ContentTransitionDialog.i((byte) -32);
           LoginRequestType.clearGlobalPointerInputListener(52);
           UiWidget.closeArchiveAndCacheServices((byte) -99);
-          if (ef.b(0)) {
+          if (ConnectionStage.b(0)) {
             DungeonRoomType.field_B.writeCipheredByte((byte) -87, 1);
             op.a(0, 0);
           }
           AsyncUrlDownload.a(param0 - 72);
           if (param0 != 1) {
-            field_b = (ef) null;
+            field_b = (ConnectionStage) null;
             return;
           }
           return;
@@ -29,7 +29,7 @@ final class kp {
         ContentTransitionDialog.i((byte) -32);
         LoginRequestType.clearGlobalPointerInputListener(52);
         UiWidget.closeArchiveAndCacheServices((byte) -99);
-        if (ef.b(0)) {
+        if (ConnectionStage.b(0)) {
           DungeonRoomType.field_B.writeCipheredByte((byte) -87, 1);
           op.a(0, 0);
         }
@@ -37,7 +37,7 @@ final class kp {
         if (param0 == 1) {
           return;
         }
-        field_b = (ef) null;
+        field_b = (ConnectionStage) null;
     }
 
     public static void clearStaticReferences(int param0) {
@@ -51,6 +51,6 @@ final class kp {
 
     static {
         field_d = "You are not currently logged in to the game.";
-        field_b = new ef();
+        field_b = new ConnectionStage();
     }
 }

@@ -18,7 +18,7 @@ final class ml {
 
     static {
         field_z = "ml.A(";
-        field_b = rb.b(16760960, 12615744, 64);
+        field_b = CheckboxWidget.b(16760960, 12615744, 64);
         field_c = "Witch";
     }
 }

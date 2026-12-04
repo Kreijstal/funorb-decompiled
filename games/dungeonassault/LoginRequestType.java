@@ -21,10 +21,10 @@ final class LoginRequestType {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
-        if (ib.field_f != null) {
-          var1 = ib.field_f;
+        if (DungeonGridDimensions.field_f != null) {
+          var1 = DungeonGridDimensions.field_f;
           synchronized (var1) {
-            ib.field_f = null;
+            DungeonGridDimensions.field_f = null;
           }
         }
         if (param0 < 24) {

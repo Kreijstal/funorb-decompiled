@@ -365,13 +365,13 @@ final class SoundCache {
         }
     }
 
-    final static gn[] a(int param0, String[][] param1) {
+    final static TutorialMessagePage[] a(int param0, String[][] param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
-        gn[] var3 = null;
+        TutorialMessagePage[] var3 = null;
         int var5 = 0;
-        gn[] stackIn_7_0 = null;
+        TutorialMessagePage[] stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -379,9 +379,9 @@ final class SoundCache {
         var5 = DungeonAssault.field_K;
         try {
           var2_int = param1.length;
-          var3 = new gn[var2_int];
+          var3 = new TutorialMessagePage[var2_int];
           for (var4 = 0; var2_int > var4; var4++) {
-            var3[var4] = new gn(param1[var4][0], param1[var4][1]);
+            var3[var4] = new TutorialMessagePage(param1[var4][0], param1[var4][1]);
           }
           if (param0 != -27711) {
             field_h = (int[]) null;

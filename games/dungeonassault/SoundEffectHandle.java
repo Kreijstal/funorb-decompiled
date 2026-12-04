@@ -114,7 +114,7 @@ final class SoundEffectHandle extends IntrusiveNode {
     final void setEffectVolume(int param0, int param1) {
         int var3 = -119 / ((param1 + 68) / 41);
         this.field_l = param0;
-        this.field_n.setVolume(128 + oo.field_d * param0 >> 8);
+        this.field_n.setVolume(128 + SoundEffectVolumeSettings.field_d * param0 >> 8);
     }
 
     SoundEffectHandle(PcmSampleStream param0, IntrusiveNode param1) {
@@ -122,7 +122,7 @@ final class SoundEffectHandle extends IntrusiveNode {
           this.field_n = param0;
           this.field_l = param0.getTargetVolume();
           this.field_o = param1;
-          this.field_n.setVolume(oo.field_d * this.field_l + 128 >> 8);
+          this.field_n.setVolume(SoundEffectVolumeSettings.field_d * this.field_l + 128 >> 8);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "fa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

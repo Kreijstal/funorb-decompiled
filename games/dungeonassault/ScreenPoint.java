@@ -11,35 +11,35 @@ final class ScreenPoint {
     static int[] field_g;
 
     final static void updateSelectedRaidTarget(byte param0) {
-        pp stackIn_3_0 = null;
+        MultiStateSpriteButton stackIn_3_0 = null;
         boolean stackIn_4_1 = false;
-        pp stackIn_8_0 = null;
+        MultiStateSpriteButton stackIn_8_0 = null;
         boolean stackIn_9_1 = false;
-        pp stackIn_13_0 = null;
+        MultiStateSpriteButton stackIn_13_0 = null;
         boolean stackIn_14_1 = false;
-        pp stackIn_18_0 = null;
+        MultiStateSpriteButton stackIn_18_0 = null;
         boolean stackIn_19_1 = false;
-        pp stackIn_23_0 = null;
+        MultiStateSpriteButton stackIn_23_0 = null;
         boolean stackIn_24_1 = false;
-        pp stackIn_28_0 = null;
+        MultiStateSpriteButton stackIn_28_0 = null;
         boolean stackIn_29_1 = false;
-        pp stackIn_32_0 = null;
+        MultiStateSpriteButton stackIn_32_0 = null;
         boolean stackIn_33_1 = false;
         int var1;
         int var1Lifetime1;
         int var1Lifetime2;
-        k.field_b = null;
+        TextTemplateBinding.field_b = null;
         if (MenuScreen.field_y < 0) {
           var1 = 80 % ((-39 - param0) / 42);
           stackIn_3_0 = WeightedCacheEntry.field_w;
-          stackIn_4_1 = (null == k.field_b) ? false : true;
+          stackIn_4_1 = (null == TextTemplateBinding.field_b) ? false : true;
           stackIn_3_0.field_w = stackIn_4_1;
           return;
         }
-        if (MenuScreen.field_y >= ao.field_o) {
+        if (MenuScreen.field_y >= DeferredGamePacket.field_o) {
           var1Lifetime1 = 80 % ((-39 - param0) / 42);
           stackIn_8_0 = WeightedCacheEntry.field_w;
-          stackIn_9_1 = (null == k.field_b) ? false : true;
+          stackIn_9_1 = (null == TextTemplateBinding.field_b) ? false : true;
           stackIn_8_0.field_w = stackIn_9_1;
           return;
         }
@@ -47,31 +47,31 @@ final class ScreenPoint {
         if (var1Lifetime2 < 0) {
           var1Lifetime2 = 80 % ((-39 - param0) / 42);
           stackIn_13_0 = WeightedCacheEntry.field_w;
-          stackIn_14_1 = (null == k.field_b) ? false : true;
+          stackIn_14_1 = (null == TextTemplateBinding.field_b) ? false : true;
           stackIn_13_0.field_w = stackIn_14_1;
         } else {
           if (10 <= var1Lifetime2) {
             var1Lifetime2 = 80 % ((-39 - param0) / 42);
             stackIn_18_0 = WeightedCacheEntry.field_w;
-            stackIn_19_1 = (null == k.field_b) ? false : true;
+            stackIn_19_1 = (null == TextTemplateBinding.field_b) ? false : true;
             stackIn_18_0.field_w = stackIn_19_1;
           } else {
             if (null == fb.field_d[var1Lifetime2]) {
               var1Lifetime2 = 80 % ((-39 - param0) / 42);
               stackIn_23_0 = WeightedCacheEntry.field_w;
-              stackIn_24_1 = (null == k.field_b) ? false : true;
+              stackIn_24_1 = (null == TextTemplateBinding.field_b) ? false : true;
               stackIn_23_0.field_w = stackIn_24_1;
             } else {
               if (SpriteAnimation.matchesLocalDisplayName(true, fb.field_d[var1Lifetime2].field_i)) {
                 var1Lifetime2 = 80 % ((-39 - param0) / 42);
                 stackIn_32_0 = WeightedCacheEntry.field_w;
-                stackIn_33_1 = (null == k.field_b) ? false : true;
+                stackIn_33_1 = (null == TextTemplateBinding.field_b) ? false : true;
                 stackIn_32_0.field_w = stackIn_33_1;
               } else {
-                k.field_b = fb.field_d[var1Lifetime2].field_i;
+                TextTemplateBinding.field_b = fb.field_d[var1Lifetime2].field_i;
                 var1Lifetime2 = 80 % ((-39 - param0) / 42);
                 stackIn_28_0 = WeightedCacheEntry.field_w;
-                stackIn_29_1 = (null == k.field_b) ? false : true;
+                stackIn_29_1 = (null == TextTemplateBinding.field_b) ? false : true;
                 stackIn_28_0.field_w = stackIn_29_1;
               }
             }
@@ -104,8 +104,8 @@ final class ScreenPoint {
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != a.field_n) {
-            a.field_n.closeDialog((byte) 51);
+          if (null != IntegerListNode.field_n) {
+            IntegerListNode.field_n.closeDialog((byte) 51);
           }
           wo.field_e = new LoginPanel(param2, param1, false, true, true);
           ta.field_a.replaceContent(1, wo.field_e);
@@ -172,8 +172,8 @@ final class ScreenPoint {
           throw new IllegalStateException();
         }
         if (param0 == 0) {
-          if (a.field_n != null) {
-            a.field_n.closeDialog((byte) 56);
+          if (IntegerListNode.field_n != null) {
+            IntegerListNode.field_n.closeDialog((byte) 56);
           }
           var1 = dm.a(param0 + 121);
           wo.field_e = new LoginPanel(var1, (String) null, true, false, false);

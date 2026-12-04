@@ -13,7 +13,7 @@ final class ArchiveIndex {
     int[] field_q;
     int[] field_j;
     private int field_h;
-    static wh field_b;
+    static VolumeAdjustedMusicTrack field_b;
     int field_s;
     static int field_e;
     static RgbSprite field_p;

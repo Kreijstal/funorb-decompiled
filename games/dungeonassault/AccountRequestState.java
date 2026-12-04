@@ -50,9 +50,9 @@ final class AccountRequestState {
           if (param0 < 5) {
             AccountRequestState.clearStaticReferences(37);
           }
-          if (gh.field_f) {
+          if (DungeonRoomDefinitions.field_f) {
             ik.field_e.releaseScreenResources();
-            gh.field_f = false;
+            DungeonRoomDefinitions.field_f = false;
             QuickChatPhraseDefinition.field_A = false;
             ik.field_e = null;
           }

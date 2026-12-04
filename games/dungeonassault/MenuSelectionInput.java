@@ -208,7 +208,7 @@ final class MenuSelectionInput {
             DungeonRaidScreen.field_A[var4 - 2] = mn.field_a;
             to.field_c[var4 - 2] = 0;
             n.field_g[0] = 4;
-            DungeonRaidScreen.field_A[-1 + var4] = sp.field_b;
+            DungeonRaidScreen.field_A[-1 + var4] = GameSocketState.field_b;
             to.field_c[var4 - 1] = 1;
             n.field_g[1] = 5;
           } else if (AccountNameAvailabilityValidator.field_t == 1) {
@@ -224,12 +224,12 @@ final class MenuSelectionInput {
               DungeonRaidScreen.field_A[var5] = qj.field_e[var5];
             }
             DungeonRaidScreen.field_A[-2 + var4] = "";
-            DungeonRaidScreen.field_A[var4 - 1] = sp.field_b;
+            DungeonRaidScreen.field_A[var4 - 1] = GameSocketState.field_b;
             to.field_c[var4 - 1] = 0;
             n.field_g[0] = 5;
           } else if (AccountNameAvailabilityValidator.field_t != 2) {
             if (AccountNameAvailabilityValidator.field_t == 3) {
-              if (i.field_A.privilegedTasksEnabled) {
+              if (SavedRasterState.field_A.privilegedTasksEnabled) {
                 var3_int = KeyboardInput.wrapBalancedText(n.field_c, (byte) 120, qj.field_e, IntrusiveNodeHashTable.field_l, NanoFrameTimer.field_g);
               } else {
                 var3_int = KeyboardInput.wrapBalancedText(n.field_c, (byte) -46, qj.field_e, IntrusiveNodeHashTable.field_l, InsetIconLabelRenderer.field_a);
@@ -245,7 +245,7 @@ final class MenuSelectionInput {
                 DungeonRaidScreen.field_A[var5] = qj.field_e[var5];
               }
               DungeonRaidScreen.field_A[var4 - 2] = "";
-              DungeonRaidScreen.field_A[-1 + var4] = sp.field_b;
+              DungeonRaidScreen.field_A[-1 + var4] = GameSocketState.field_b;
               to.field_c[-1 + var4] = 0;
               n.field_g[0] = 5;
             } else if (AccountNameAvailabilityValidator.field_t == 4) {
@@ -261,7 +261,7 @@ final class MenuSelectionInput {
                 DungeonRaidScreen.field_A[var5] = qj.field_e[var5];
               }
               DungeonRaidScreen.field_A[var4 - 2] = "";
-              DungeonRaidScreen.field_A[var4 - 1] = sp.field_b;
+              DungeonRaidScreen.field_A[var4 - 1] = GameSocketState.field_b;
               to.field_c[var4 - 1] = 0;
               n.field_g[0] = 5;
             } else {
@@ -283,12 +283,12 @@ final class MenuSelectionInput {
               DungeonRaidScreen.field_A[-2 + var4] = RaiderDetailsTooltip.field_j;
               to.field_c[var4 - 2] = 0;
               n.field_g[0] = 3;
-              DungeonRaidScreen.field_A[-1 + var4] = sp.field_b;
+              DungeonRaidScreen.field_A[-1 + var4] = GameSocketState.field_b;
               to.field_c[-1 + var4] = 1;
               n.field_g[1] = 5;
             }
           } else {
-            var3_int = KeyboardInput.wrapBalancedText(n.field_c, (byte) 125, qj.field_e, IntrusiveNodeHashTable.field_l, StandardContentDialog.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, ef.field_b, param2 ^ -30497));
+            var3_int = KeyboardInput.wrapBalancedText(n.field_c, (byte) 125, qj.field_e, IntrusiveNodeHashTable.field_l, StandardContentDialog.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, ConnectionStage.field_b, param2 ^ -30497));
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(qj.field_e[var5])) {
@@ -344,7 +344,7 @@ final class MenuSelectionInput {
             DungeonRaidScreen.field_A[1] = IndexedParticleEmitter.field_l;
             DungeonRaidScreen.field_A[5] = "";
             n.field_g[0] = 5;
-            DungeonRaidScreen.field_A[2] = ef.field_c;
+            DungeonRaidScreen.field_A[2] = ConnectionStage.field_c;
             to.field_c[3] = 1;
             DungeonRaidScreen.field_A[3] = jg.field_d;
             n.field_g[1] = 2;
@@ -373,7 +373,7 @@ final class MenuSelectionInput {
               }
               stackIn_47_0[stackIn_47_1] = stackIn_50_2;
             }
-            GameAppletShell.field_d = kd.correctedCurrentTimeMillis(-2456);
+            GameAppletShell.field_d = DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
           }
           d.field_g.field_i = n.field_g.length;
           var3_intLifetime1 = 0;
@@ -409,18 +409,18 @@ final class MenuSelectionInput {
             }
           }
           d.field_e = PasswordValidator.field_r - (-var3_intLifetime1 + (var3_intLifetime1 >> 1));
-          jn.field_d = (TextHotspotBounds.field_j + RaiderDefinition.field_q << 1) * d.field_g.field_i;
+          DialControlRenderer.field_d = (TextHotspotBounds.field_j + RaiderDefinition.field_q << 1) * d.field_g.field_i;
           GlowingOrbAnimation.field_b = -(var3_intLifetime1 >> 1) + PasswordValidator.field_r;
           for (var4Lifetime2 = 0; DungeonRaidScreen.field_A.length > var4Lifetime2; var4Lifetime2++) {
-            stackIn_114_0 = jn.field_d;
+            stackIn_114_0 = DialControlRenderer.field_d;
             if (to.field_c[var4Lifetime2] < 0) {
-              stackIn_115_1 = ag.field_a;
+              stackIn_115_1 = MasteryOrbTheme.field_a;
             } else {
               stackIn_115_1 = mj.field_g;
             }
-            jn.field_d = stackIn_114_0 + stackIn_115_1;
+            DialControlRenderer.field_d = stackIn_114_0 + stackIn_115_1;
           }
-          jm.field_c = -(jn.field_d >> 1) + ArchiveLoadStep.field_p;
+          jm.field_c = -(DialControlRenderer.field_d >> 1) + ArchiveLoadStep.field_p;
           LabeledWidgetContainer.field_L = new int[DungeonRaidScreen.field_A.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = jm.field_c;
@@ -437,7 +437,7 @@ final class MenuSelectionInput {
               var5Lifetime3 = var5Lifetime3 + (mj.field_g + ((RaiderDefinition.field_q << 1) + TextHotspotBounds.field_j));
               LabeledWidgetContainer.field_L[var4Lifetime3][3] = (RaiderDefinition.field_q << 1) + mj.field_g;
             } else {
-              var5Lifetime3 = var5Lifetime3 + ag.field_a;
+              var5Lifetime3 = var5Lifetime3 + MasteryOrbTheme.field_a;
             }
             var4Lifetime3++;
           }

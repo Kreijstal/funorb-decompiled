@@ -107,7 +107,7 @@ final class ClientException extends RuntimeException {
                         if (param4.field_w > 0 &&
                           null != param4.field_y) {
                           dupTemp$0 = param4.field_y[var8];
-                          hk.field_b[dupTemp$0] = hk.field_b[dupTemp$0] + 1;
+                          MeshRenderTables.field_b[dupTemp$0] = MeshRenderTables.field_b[dupTemp$0] + 1;
                         }
                         EmailValidationError.field_c = EmailValidationError.field_c + 1;
                         break;
@@ -128,9 +128,9 @@ final class ClientException extends RuntimeException {
             param4.field_y != null) {
             var8Lifetime1 = 0;
             var9Lifetime1 = 0;
-            while (!(hk.field_b.length <= var9Lifetime1)) {
-              var10Lifetime1 = hk.field_b[var9Lifetime1];
-              hk.field_b[var9Lifetime1] = var8Lifetime1;
+            while (!(MeshRenderTables.field_b.length <= var9Lifetime1)) {
+              var10Lifetime1 = MeshRenderTables.field_b[var9Lifetime1];
+              MeshRenderTables.field_b[var9Lifetime1] = var8Lifetime1;
               var8Lifetime1 = var8Lifetime1 + var10Lifetime1;
               var9Lifetime1++;
               if (var19 != 0) {
@@ -163,7 +163,7 @@ final class ClientException extends RuntimeException {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 > 118) {
-            stackIn_4_0 = -EmailFormatValidator.field_o + kd.correctedCurrentTimeMillis(-2456);
+            stackIn_4_0 = -EmailFormatValidator.field_o + DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
             return stackIn_4_0;
           }
           stackIn_2_0 = 109L;
@@ -242,7 +242,7 @@ final class ClientException extends RuntimeException {
           if (null != VerticalScrollbar.field_E) {
             DungeonRoomType.field_B.writePrefixedString(2, VerticalScrollbar.field_E);
           }
-          MusicPatchEnvelope.a(DungeonRoomType.field_B, kd.field_d, om.field_c, (byte) -114, ta.field_c);
+          MusicPatchEnvelope.a(DungeonRoomType.field_B, DungeonAssetInitialization.field_d, om.field_c, (byte) -114, ta.field_c);
           DungeonRoomType.field_B.backpatchShortLength(-var5_int + DungeonRoomType.field_B.position, 1);
           op.a(0, -1);
           return;

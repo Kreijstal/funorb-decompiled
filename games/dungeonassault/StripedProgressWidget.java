@@ -95,7 +95,7 @@ final class StripedProgressWidget extends UiWidget {
         var8 = DungeonAssault.field_K;
         try {
           var5_int = param2 + this.field_x;
-          d.a(this.field_D.field_y + param2, this.field_s + param1, var5_int - this.field_D.field_y, param1, false);
+          d.pushRasterClip(this.field_D.field_y + param2, this.field_s + param1, var5_int - this.field_D.field_y, param1, false);
           var6 = param2 - this.field_O;
           var7 = -26 / ((-35 - param0) / 41);
           while (var5_int > var6) {
@@ -139,7 +139,7 @@ final class StripedProgressWidget extends UiWidget {
 
     final static boolean g(int param0) {
         int var1 = -39 % ((56 - param0) / 38);
-        return so.field_b != null ? true : false;
+        return IntrusiveListLinking.field_b != null ? true : false;
     }
 
     final void setBounds(int param0, int param1, int param2, int param3, int param4) {
@@ -290,7 +290,7 @@ final class StripedProgressWidget extends UiWidget {
         int var6 = param3 + this.field_v;
         this.drawStripeTexture(param2 ^ -97, var6, var5, this.field_M[param2]);
         if (this.field_S < 65536) {
-          d.a(var5 + (this.field_x * this.field_S >> 16), var6 + this.field_s, this.field_x + var5, var6, false);
+          d.pushRasterClip(var5 + (this.field_x * this.field_S >> 16), var6 + this.field_s, this.field_x + var5, var6, false);
           this.drawStripeTexture(-99, var6, var5, this.field_M[1]);
           CachedArchiveSource.c(true);
         }

@@ -28,7 +28,7 @@ final class AccountServiceResult {
           if (AccountNameAvailabilityValidator.field_n < 10) {
             return false;
           }
-          if (dk.field_c >= 13) {
+          if (CheckboxRenderer.field_c >= 13) {
             return true;
           }
           return false;
@@ -36,7 +36,7 @@ final class AccountServiceResult {
         if (AccountNameAvailabilityValidator.field_n < 10) {
           return false;
         }
-        if (dk.field_c >= 13) {
+        if (CheckboxRenderer.field_c >= 13) {
           return true;
         }
         return false;
@@ -63,7 +63,7 @@ final class AccountServiceResult {
           }
           if (SpriteAnimationPlayer.field_d == SecondaryNodeDeque.field_b &&
             param1.equals(GlowingOrbAnimation.field_o)) {
-            SpriteAnimationPlayer.field_d = sp.field_e;
+            SpriteAnimationPlayer.field_d = GameSocketState.field_e;
             stackIn_9_0 = DualLinkNode.field_p;
             return stackIn_9_0;
           }

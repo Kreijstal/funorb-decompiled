@@ -31,32 +31,32 @@ final class EmailValidationError {
             return;
           }
           SecondaryNodeDeque.a(32, ArchiveRequest.field_w, ProgressDialog.field_kb, MenuScreen.field_w);
-          SoftwareRasterizer.saveClip(ib.field_a);
+          SoftwareRasterizer.saveClip(DungeonGridDimensions.field_a);
           SoftwareRasterizer.setClip(ArchiveRequest.field_w, MenuScreen.field_w, ArchiveRequest.field_w + 200, ProgressDialog.field_kb + MenuScreen.field_w + 3);
           if (-1 == FindDragonDialog.field_p) {
-            bo.a(param0 ^ 5, DisplayNameSelectionPanel.field_L, MenuScreen.field_w, ArchiveRequest.field_w);
+            SocialContactNode.a(param0 ^ 5, DisplayNameSelectionPanel.field_L, MenuScreen.field_w, ArchiveRequest.field_w);
           } else {
             if (!ArchiveLoadStep.field_k) {
               var1_intLifetime1 = SoundEffectHandle.a((byte) 8, 0, -(20 + ui.field_a));
               if (DisplayNameSelectionPanel.field_L == null) {
                 var1_intLifetime1 = 0;
               }
-              bo.a(5, jn.field_l, var1_intLifetime1 + MenuScreen.field_w, ArchiveRequest.field_w);
-              bo.a(param0 ^ 5, DisplayNameSelectionPanel.field_L, 20 + (MenuScreen.field_w + var1_intLifetime1 + ui.field_a), ArchiveRequest.field_w);
+              SocialContactNode.a(5, DialControlRenderer.field_l, var1_intLifetime1 + MenuScreen.field_w, ArchiveRequest.field_w);
+              SocialContactNode.a(param0 ^ 5, DisplayNameSelectionPanel.field_L, 20 + (MenuScreen.field_w + var1_intLifetime1 + ui.field_a), ArchiveRequest.field_w);
             } else {
               var1_intLifetime1 = SoundEffectHandle.a((byte) -37, -(20 + hc.field_b), 0);
               if (null == DisplayNameSelectionPanel.field_L) {
                 var1_intLifetime1 = 0;
               }
-              bo.a(param0 ^ 5, DisplayNameSelectionPanel.field_L, var1_intLifetime1 + MenuScreen.field_w, ArchiveRequest.field_w);
-              bo.a(5, jn.field_l, 20 + MenuScreen.field_w - (-var1_intLifetime1 - hc.field_b), ArchiveRequest.field_w);
+              SocialContactNode.a(param0 ^ 5, DisplayNameSelectionPanel.field_L, var1_intLifetime1 + MenuScreen.field_w, ArchiveRequest.field_w);
+              SocialContactNode.a(5, DialControlRenderer.field_l, 20 + MenuScreen.field_w - (-var1_intLifetime1 - hc.field_b), ArchiveRequest.field_w);
             }
           }
-          SoftwareRasterizer.restoreClip(ib.field_a);
-          var3 = (DungeonWidget) (pp.field_K.beginBackward(param0 ^ -24172));
+          SoftwareRasterizer.restoreClip(DungeonGridDimensions.field_a);
+          var3 = (DungeonWidget) (MultiStateSpriteButton.field_K.beginBackward(param0 ^ -24172));
           while (var3 != null) {
             var3.drawWidgetAtHorizontalOffset(0);
-            var3 = (DungeonWidget) (pp.field_K.nextBackward(4));
+            var3 = (DungeonWidget) (MultiStateSpriteButton.field_K.nextBackward(4));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -96,7 +96,7 @@ final class EmailValidationError {
               }
               var4 = var4 + (mj.field_g + TextHotspotBounds.field_j + (RaiderDefinition.field_q << 1));
             } else {
-              var4 = var4 + ag.field_a;
+              var4 = var4 + MasteryOrbTheme.field_a;
             }
             var3_int++;
           }

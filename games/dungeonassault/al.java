@@ -81,7 +81,7 @@ final class al extends IntrusiveNode {
           IntrusiveNodeHashTable.a(param3.field_A, -1, param4, DungeonImageButton.field_E, param0, param1);
           IntrusiveNodeHashTable.a(param3.field_k, -1, param4, jj.field_b, 40 + param0, param1);
           IntrusiveNodeHashTable.a(param3.field_y, -1, param4, DualLinkHashTable.field_c, param0, 18 + param1);
-          IntrusiveNodeHashTable.a(param3.field_r, -1, param4, kd.field_f, param0 + 40, 18 + param1);
+          IntrusiveNodeHashTable.a(param3.field_r, -1, param4, DungeonAssetInitialization.field_f, param0 + 40, 18 + param1);
           if (param2) {
             al.clearStaticReferences((byte) -85);
           }

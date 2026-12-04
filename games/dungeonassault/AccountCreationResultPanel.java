@@ -110,7 +110,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var5Lifetime4 = var8;
               var5Lifetime5 = var8;
               if (0 != param1.length()) {
-                var5Lifetime6 = var8 + "; Expires=" + DungeonRaidScreen.formatTimestamp(94608000000L + kd.correctedCurrentTimeMillis(-2456), 42) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var8 + "; Expires=" + DungeonRaidScreen.formatTimestamp(94608000000L + DungeonAssetInitialization.correctedCurrentTimeMillis(-2456), 42) + "; Max-Age=" + 94608000L;
               } else {
                 var5Lifetime6 = var8 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               }
@@ -152,7 +152,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(InteractiveWidget param0, byte param1, int param2, int param3, int param4) {
         if (this.field_Wb) {
-          na.a(false, 2591221, true);
+          SkinnedButtonRenderer.a(false, 2591221, true);
           return;
         }
         try {
@@ -194,7 +194,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 if (!param2) {
                   li.a(-8);
                 }
-                var4 = im.field_l;
+                var4 = LinearSliderRenderer.field_l;
                 this.field_Wb = true;
               }
             }
@@ -243,7 +243,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     final void showAccountCreationConnectionFailure(int param0) {
         int var2 = -20 / ((param0 + 37) / 34);
-        this.showAccountCreationResult(DungeonBuilderScreen.createAccountErrorResult(248, im.field_l, -28323), true, true);
+        this.showAccountCreationResult(DungeonBuilderScreen.createAccountErrorResult(248, LinearSliderRenderer.field_l, -28323), true, true);
     }
 
     final static void k(byte param0) {
@@ -321,7 +321,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return DequeWidgetContainer.field_H;
         }
         if (param1 == 17) {
-          return sp.field_d;
+          return GameSocketState.field_d;
         }
         if (param1 == 18) {
           return n.field_b;
@@ -330,7 +330,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return IconLabelTooltip.field_f;
         }
         if (20 == param1) {
-          return dk.field_b;
+          return CheckboxRenderer.field_b;
         }
         if (21 == param1) {
           return null;
@@ -354,7 +354,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return f.field_f;
         }
         if (param1 == 31) {
-          return oo.field_c;
+          return SoundEffectVolumeSettings.field_c;
         }
         if (param0 != -70) {
           AccountCreationResultPanel.q(-42);

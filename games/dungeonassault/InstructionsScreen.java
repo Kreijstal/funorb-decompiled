@@ -221,8 +221,8 @@ final class InstructionsScreen extends DungeonAssaultScreen {
             this.drawInstructionOptionFrame(stackIn_9_1, -33, var2);
           }
         }
-        oe.field_m.draw(24, 383);
-        oe.field_m.drawFlippedHorizontal(560, 383);
+        ReflectionCheckRequest.field_m.draw(24, 383);
+        ReflectionCheckRequest.field_m.drawFlippedHorizontal(560, 383);
         if (!ByteArrayPoolSupport.field_e) {
           InstructionsScreen.applyScreenLighting();
         }
@@ -241,14 +241,14 @@ final class InstructionsScreen extends DungeonAssaultScreen {
             this.a(stackIn_22_1, stackIn_22_2, stackIn_23_3);
           }
         }
-        na.field_w.drawCentered(320, 25, 1699);
+        SkinnedButtonRenderer.field_w.drawCentered(320, 25, 1699);
         if (this.field_A == null ||
           this.field_A.field_f != ButtonGroupLink.field_j[mo.field_e]) {
-          this.field_A = new TexturedTitleSprite(IntrusiveNode.field_c, ButtonGroupLink.field_j[mo.field_e], ag.field_c);
+          this.field_A = new TexturedTitleSprite(IntrusiveNode.field_c, ButtonGroupLink.field_j[mo.field_e], MasteryOrbTheme.field_c);
         }
         this.field_A.drawAt(90, 32, 87);
         this.drawWrappedInstructionText(87, 3740, 200, DungeonTooltip.field_a[mo.field_e], 446, 125);
-        ArchiveLoadQueue.a(552, DropTargetWidgetContainer.a(mo.field_e, 77), IntrusiveNode.field_c, 366, ag.field_c, 31139);
+        ArchiveLoadQueue.a(552, DropTargetWidgetContainer.a(mo.field_e, 77), IntrusiveNode.field_c, 366, MasteryOrbTheme.field_c, 31139);
         if (ByteArrayPoolSupport.field_e) {
           this.field_z.renderDialogBackgroundBuffer((byte) -64);
           var2Lifetime2 = ProgressMessageDialog.field_Jb.field_i - 1;
@@ -329,9 +329,9 @@ final class InstructionsScreen extends DungeonAssaultScreen {
     }
 
     final static void loadGuardianRoomSound(int param0, int param1, String param2, int param3) {
-        cf dupTemp$0 = null;
+        SoundEffect dupTemp$0 = null;
         int var5 = 99 % ((3 - param1) / 34);
-        DungeonRoomType var4 = gh.field_i[param3];
+        DungeonRoomType var4 = DungeonRoomDefinitions.field_i[param3];
         if (var4 == null) {
           return;
         }
@@ -356,8 +356,8 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         NormalMappedRenderTargetStack.pushColorRenderTarget(var7);
         IntrusiveNode.field_c.drawString(var4, 0, IntrusiveNode.field_c.field_H, 16760960, -1);
         NormalMappedRenderTargetStack.restoreRenderTarget();
-        this.field_v = rb.a(8, var7, 16760960, (byte) 77);
-        this.field_C = rb.a(16, var7, 6307840, (byte) -105);
+        this.field_v = CheckboxWidget.a(8, var7, 16760960, (byte) 77);
+        this.field_C = CheckboxWidget.a(16, var7, 6307840, (byte) -105);
         this.field_y = param0;
     }
 
@@ -476,7 +476,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         RuntimeException var7_ref = null;
         var12 = DungeonAssault.field_K;
         try {
-          var7 = jn.a(param3, new int[]{param4}, param1 - 3847, ChatMessage.field_b);
+          var7 = DialControlRenderer.a(param3, new int[]{param4}, param1 - 3847, ChatMessage.field_b);
           if (param1 != 3740) {
             return;
           }

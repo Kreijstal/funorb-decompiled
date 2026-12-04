@@ -35,7 +35,7 @@ final class RoomDetailsTooltip extends DungeonTooltip {
         var15 = DungeonAssault.field_K;
         NormalMappedRenderTargetStack.saveRenderTarget();
         var3 = InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_h.field_t, (byte) -48);
-        var4 = jn.a(var3, new int[]{param1}, -98, ChatMessage.field_b);
+        var4 = DialControlRenderer.a(var3, new int[]{param1}, -98, ChatMessage.field_b);
         var5 = var4.length;
         var6 = (var5 + 2) * ChatMessage.field_b.field_H + ChatMessage.field_b.field_E;
         var7 = ChatMessage.field_b.field_H;
@@ -83,14 +83,14 @@ final class RoomDetailsTooltip extends DungeonTooltip {
         if (var9Lifetime1 != 0) {
           var7 = var7 + ChatMessage.field_b.field_H;
           if (2 == this.field_h.field_g) {
-            DungeonOverviewScreen.field_v.drawCentred(rb.field_K, param1 >> 1, var7, 16711680, -1);
+            DungeonOverviewScreen.field_v.drawCentred(CheckboxWidget.field_K, param1 >> 1, var7, 16711680, -1);
           } else {
             if (this.field_h.field_g != 1) {
               if (3 == this.field_h.field_g) {
                 DungeonOverviewScreen.field_v.drawCentred(SaveChangesDialog.field_m, param1 >> 1, var7, 16711680, -1);
               }
             } else {
-              DungeonOverviewScreen.field_v.drawCentred(gm.field_a, param1 >> 1, var7, 16711680, -1);
+              DungeonOverviewScreen.field_v.drawCentred(DungeonProfileState.field_a, param1 >> 1, var7, 16711680, -1);
             }
           }
           var7 = var7 + ChatMessage.field_b.field_H;
@@ -150,7 +150,7 @@ final class RoomDetailsTooltip extends DungeonTooltip {
           var4_ref_String = StandardContentDialog.substituteIndexedPlaceholders(new String[]{this.field_h.field_z.toUpperCase()}, "<col=178B8B><%0></col>", 30496);
           var11 = InteractiveWidget.field_H.substituteNamedPlaceholders(StandardContentDialog.substituteIndexedPlaceholders(new String[]{var4_ref_String}, var2, 30496), (byte) -48);
           var2 = var11;
-          var3 = jn.a(var11, new int[]{200}, -122, DungeonOverviewScreen.field_v);
+          var3 = DialControlRenderer.a(var11, new int[]{200}, -122, DungeonOverviewScreen.field_v);
         }
         stackIn_8_0 = DungeonOverviewScreen.field_v.field_H;
         if (var2 == null) {

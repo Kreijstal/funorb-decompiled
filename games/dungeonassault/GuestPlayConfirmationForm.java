@@ -21,9 +21,9 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     public GuestPlayConfirmationForm() {
         super(0, 0, 476, 225, (WidgetRenderer) null);
         this.field_V = new InteractiveWidget(BoundedRandomAccessFile.field_c, (WidgetEventListener) null);
-        this.field_Z = new InteractiveWidget(pp.field_I, (WidgetEventListener) null);
-        this.field_T = new InteractiveWidget(kd.field_b, (WidgetEventListener) null);
-        na var1 = new na();
+        this.field_Z = new InteractiveWidget(MultiStateSpriteButton.field_I, (WidgetEventListener) null);
+        this.field_T = new InteractiveWidget(DungeonAssetInitialization.field_b, (WidgetEventListener) null);
+        SkinnedButtonRenderer var1 = new SkinnedButtonRenderer();
         this.field_V.field_o = (WidgetRenderer) ((Object) var1);
         this.field_Z.field_o = (WidgetRenderer) ((Object) var1);
         this.field_T.field_o = (WidgetRenderer) ((Object) var1);
@@ -68,7 +68,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           if (param0 != this.field_T) {
             return;
           }
-          kd.a(param1 ^ 102);
+          DungeonAssetInitialization.a(param1 ^ 102);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

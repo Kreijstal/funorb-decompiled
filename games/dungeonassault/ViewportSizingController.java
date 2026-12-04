@@ -342,7 +342,7 @@ final class ViewportSizingController {
           return (FullscreenFocusCanvas) null;
         }
         FixedPointVector3.field_a = false;
-        FullscreenFocusCanvas var2 = gh.createFullscreenCanvas(0, -66, 0, this.field_w, i.field_A, this.field_u);
+        FullscreenFocusCanvas var2 = DungeonRoomDefinitions.createFullscreenCanvas(0, -66, 0, this.field_w, SavedRasterState.field_A, this.field_u);
         if (var2 != null) {
           return var2;
         }

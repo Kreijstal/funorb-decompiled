@@ -13,16 +13,16 @@ final class op {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
-          if (null != sp.field_c && (param1 < 0 ||
+          if (null != GameSocketState.field_c && (param1 < 0 ||
             VerticalScrollbar.field_A == ArchiveProvider.field_c)) {
             if (param0 == DungeonRoomType.field_B.position &&
-              kd.correctedCurrentTimeMillis(-2456) > 10000L + wh.field_e) {
+              DungeonAssetInitialization.correctedCurrentTimeMillis(-2456) > 10000L + VolumeAdjustedMusicTrack.field_e) {
               DungeonRoomType.field_B.writeCipheredByte((byte) -91, param1);
             }
             if (0 < DungeonRoomType.field_B.position) {
               try {
-                sp.field_c.queueWrite(DungeonRoomType.field_B.payload, false, 0, DungeonRoomType.field_B.position);
-                wh.field_e = kd.correctedCurrentTimeMillis(-2456);
+                GameSocketState.field_c.queueWrite(DungeonRoomType.field_B.payload, false, 0, DungeonRoomType.field_B.position);
+                VolumeAdjustedMusicTrack.field_e = DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
@@ -40,7 +40,7 @@ final class op {
         }
     }
 
-    final static int a(cd param0, int param1, int param2, cd param3, String param4, int param5, boolean param6) {
+    final static int a(LoginIdentifier param0, int param1, int param2, LoginIdentifier param3, String param4, int param5, boolean param6) {
         int var12 = 0;
         int stackIn_7_0 = 0;
         PacketBuffer stackIn_12_0 = null;
@@ -85,13 +85,13 @@ final class op {
           if (param5 > -47) {
             op.a(3, -113);
           }
-          var14 = param0.b(-1);
+          var14 = param0.getIdentifier(-1);
           var11_ref_String = var14;
           var11_ref_StringLifetime1 = var14;
-          var8 = param3.b(-1);
+          var8 = param3.getIdentifier(-1);
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
-          if (null == sp.field_c &&
+          if (null == GameSocketState.field_c &&
             !DungeonWidget.pollLoginSocketConnection((byte) 83, false)) {
             stackIn_7_0 = -1;
             return stackIn_7_0;
@@ -122,7 +122,7 @@ final class op {
                 var11_ref_StringLifetime4 = "";
               }
               DungeonRoomType.field_B.writeString(var11_ref_StringLifetime4, (byte) -20);
-              MusicPatchEnvelope.a(DungeonRoomType.field_B, kd.field_d, om.field_c, (byte) -120, ta.field_c);
+              MusicPatchEnvelope.a(DungeonRoomType.field_B, DungeonAssetInitialization.field_d, om.field_c, (byte) -120, ta.field_c);
               DungeonRoomType.field_B.backpatchShortLength(-var10 + DungeonRoomType.field_B.position, 1);
             } else {
               ta.field_c.position = 0;
@@ -130,7 +130,7 @@ final class op {
               ta.field_c.writeInt((byte) 63, ArchiveLoadStep.field_i.nextInt());
               stackIn_12_0 = ta.field_c;
               stackIn_12_1 = 2;
-              if (!param0.a((byte) -102)) {
+              if (!param0.shouldRememberIdentifier((byte) -102)) {
                 stackIn_13_2 = "";
               } else {
                 stackIn_13_2 = var14;
@@ -138,7 +138,7 @@ final class op {
               ((PacketBuffer) (Object) stackIn_12_0).writePrefixedString(stackIn_12_1, stackIn_13_2);
               stackIn_15_0 = ta.field_c;
               stackIn_15_1 = 2;
-              if (param3.a((byte) 123)) {
+              if (param3.shouldRememberIdentifier((byte) 123)) {
                 stackIn_16_2 = var8;
               } else {
                 stackIn_16_2 = "";
@@ -147,7 +147,7 @@ final class op {
               DungeonRoomType.field_B.writeByte(6, 16);
               DungeonRoomType.field_B.position = DungeonRoomType.field_B.position + 1;
               var9 = DungeonRoomType.field_B.position;
-              MusicPatchEnvelope.a(DungeonRoomType.field_B, kd.field_d, om.field_c, (byte) -116, ta.field_c);
+              MusicPatchEnvelope.a(DungeonRoomType.field_B, DungeonAssetInitialization.field_d, om.field_c, (byte) -116, ta.field_c);
               DungeonRoomType.field_B.backpatchByteLength(DungeonRoomType.field_B.position - var9, -1);
             }
             op.a(0, -1);
@@ -213,7 +213,7 @@ final class op {
             stackIn_54_0 = hc.field_c;
             return stackIn_54_0;
           }
-          if (null == sp.field_c) {
+          if (null == GameSocketState.field_c) {
             if (ResourceArchive.field_e) {
               if (30000L >= ClientException.a(119)) {
                 SocketArchiveNetworkClient.field_v = RaiderDetailsTooltip.field_l;

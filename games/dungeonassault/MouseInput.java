@@ -3,12 +3,12 @@
  */
 final class MouseInput implements java.awt.event.MouseListener, java.awt.event.MouseMotionListener, java.awt.event.FocusListener {
     static AccountServiceResult field_b;
-    static ef field_c;
+    static ConnectionStage field_c;
     static int field_g;
     static int field_a;
     static gl field_e;
     static char[] field_d;
-    static cf field_f;
+    static SoundEffect field_f;
 
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
@@ -21,11 +21,11 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ib.field_f != null) {
+          if (DungeonGridDimensions.field_f != null) {
             RaiderDetailsTooltip.field_m = 0;
             ak.field_k = param0.getX();
             NetworkArchiveRequest.field_C = param0.getY();
-            kd.correctedCurrentTimeMillis(-2456);
+            DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               PackedBitSet.field_g = 1;
               ua.field_a = 1;
@@ -68,7 +68,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ib.field_f == null) {
+          if (DungeonGridDimensions.field_f == null) {
             return;
           }
           RaiderDetailsTooltip.field_m = 0;
@@ -92,7 +92,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
 
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
-          if (ib.field_f != null) {
+          if (DungeonGridDimensions.field_f != null) {
             ua.field_a = 0;
           }
         } catch (RuntimeException runtimeException) {
@@ -102,7 +102,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
 
     public final synchronized void mouseDragged(java.awt.event.MouseEvent param0) {
         try {
-          if (ib.field_f != null) {
+          if (DungeonGridDimensions.field_f != null) {
             RaiderDetailsTooltip.field_m = 0;
             ProgressDialog.field_tb = param0.getX();
             IntrusiveDequeCursor.field_d = param0.getY();
@@ -130,7 +130,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
 
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
-          if (null != ib.field_f) {
+          if (null != DungeonGridDimensions.field_f) {
             RaiderDetailsTooltip.field_m = 0;
             ProgressDialog.field_tb = -1;
             IntrusiveDequeCursor.field_d = -1;
@@ -158,8 +158,8 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           return true;
         }
         param1 = param1 & 127;
-        if (wh.field_a <= param1) {
-          return ScreenPoint.field_g.length > param1 - wh.field_a ? true : false;
+        if (VolumeAdjustedMusicTrack.field_a <= param1) {
+          return ScreenPoint.field_g.length > param1 - VolumeAdjustedMusicTrack.field_a ? true : false;
         }
         if (param1 >= RoomConstructionOptionWidget.field_R) {
           return -RoomConstructionOptionWidget.field_R + param1 < SecondaryNodeDequeIterator.field_j.length ? true : false;
@@ -167,8 +167,8 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         if (param1 >= WidgetTreeNode.field_z) {
           return ArchiveLoadStep.field_n.length > -WidgetTreeNode.field_z + param1 ? true : false;
         }
-        if (!(gn.field_d > param1)) {
-          return -gn.field_d + param1 < TextHotspotBounds.field_s.length ? true : false;
+        if (!(TutorialMessagePage.field_d > param1)) {
+          return -TutorialMessagePage.field_d + param1 < TextHotspotBounds.field_s.length ? true : false;
         }
         if (param0 < 76) {
           return false;
@@ -200,7 +200,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null == ib.field_f) {
+          if (null == DungeonGridDimensions.field_f) {
             return;
           }
           RaiderDetailsTooltip.field_m = 0;
@@ -256,7 +256,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ib.field_f != null) {
+          if (DungeonGridDimensions.field_f != null) {
             RaiderDetailsTooltip.field_m = 0;
             ua.field_a = 0;
             IsometricDungeonViewport.field_g = true;
@@ -288,7 +288,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     }
 
     static {
-        field_c = new ef();
+        field_c = new ConnectionStage();
         field_d = new char[]{(char)8364, (char)0, (char)8218, (char)402, (char)8222, (char)8230, (char)8224, (char)8225, (char)710, (char)8240, (char)352, (char)8249, (char)338, (char)0, (char)381, (char)0, (char)0, (char)8216, (char)8217, (char)8220, (char)8221, (char)8226, (char)8211, (char)8212, (char)732, (char)8482, (char)353, (char)8250, (char)339, (char)0, (char)382, (char)376};
     }
 }

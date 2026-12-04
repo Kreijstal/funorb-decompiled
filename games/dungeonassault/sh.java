@@ -5,7 +5,7 @@ final class sh {
     static RgbSprite field_a;
     static String field_b;
 
-    final static String a(byte param0, String param1) {
+    final static String reverseText(byte param0, String param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -44,7 +44,7 @@ final class sh {
         }
     }
 
-    final static void a(int param0, PlayerDungeonProfile param1) {
+    final static void refreshRaidPartySelectionProfile(int param0, PlayerDungeonProfile param1) {
         DungeonModalDialog var2 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -74,14 +74,14 @@ final class sh {
         }
     }
 
-    final static cf[] a(int param0, String param1, int[] param2) {
+    final static SoundEffect[] loadNumberedSoundEffects(int param0, String param1, int[] param2) {
         int var5 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;
-        cf[] var4 = null;
+        SoundEffect[] var4 = null;
         int var6 = 0;
         PlayerDungeonProfile var7 = null;
-        cf[] stackIn_7_0 = null;
+        SoundEffect[] stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -91,13 +91,13 @@ final class sh {
         var6 = DungeonAssault.field_K;
         try {
           var3_int = param2.length;
-          var4 = new cf[var3_int];
+          var4 = new SoundEffect[var3_int];
           for (var5 = 0; var5 < var3_int; var5++) {
             var4[var5] = mp.a(Integer.toString(var5 + 1), param1, 0, param2[var5]);
           }
           if (param0 >= -55) {
             var7 = (PlayerDungeonProfile) null;
-            sh.a(-87, (PlayerDungeonProfile) null);
+            sh.refreshRaidPartySelectionProfile(-87, (PlayerDungeonProfile) null);
           }
           stackIn_7_0 = var4;
           return stackIn_7_0;
@@ -121,7 +121,7 @@ final class sh {
         }
     }
 
-    final static int a(int param0, int param1, int[] param2) {
+    final static int measureRoomDistanceDifferenceAcrossEdge(int param0, int param1, int[] param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -134,11 +134,11 @@ final class sh {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = 41 % ((param0 - 57) / 50);
-          if ((ib.field_j - 1) * ib.field_d <= param1) {
-            var3_int = param1 - (ib.field_j - 1) * ib.field_d;
-            var4 = ib.field_j + var3_int;
+          if ((DungeonGridDimensions.field_j - 1) * DungeonGridDimensions.field_d <= param1) {
+            var3_int = param1 - (DungeonGridDimensions.field_j - 1) * DungeonGridDimensions.field_d;
+            var4 = DungeonGridDimensions.field_j + var3_int;
           } else {
-            var3_int = param1 % (ib.field_j - 1) + ib.field_j * (param1 / (-1 + ib.field_j));
+            var3_int = param1 % (DungeonGridDimensions.field_j - 1) + DungeonGridDimensions.field_j * (param1 / (-1 + DungeonGridDimensions.field_j));
             var4 = var3_int + 1;
           }
           var6 = param2[var3_int] - param2[var4];

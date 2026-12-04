@@ -247,7 +247,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           if (param2 > -73) {
             this.drawWidget(-80, 42, 35, 65);
           }
-          var4.field_o = (WidgetRenderer) ((Object) new na());
+          var4.field_o = (WidgetRenderer) ((Object) new SkinnedButtonRenderer());
           var5 = this.field_s - 2;
           this.setBounds(0, this.field_x, 0, 0, this.field_s + 34);
           var4.setBounds(0, -14 + this.field_x, var5, 7, 30);

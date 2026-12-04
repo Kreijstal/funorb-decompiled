@@ -35,9 +35,9 @@ abstract class ResizableModalDialog extends ModalDialog {
             field_hb = (QuickChatParameterType) null;
           }
           var5 = RaidPartySelectionDialog.copyTintedSprite((byte) 36, param3, 192, 12690143);
-          var6 = rb.a(16, var5, 255, (byte) -53);
+          var6 = CheckboxWidget.a(16, var5, 255, (byte) -53);
           var7 = RaidPartySelectionDialog.copyTintedSprite((byte) 36, param3, 192, 16744448);
-          var8 = rb.a(16, var7, 16711680, (byte) 92);
+          var8 = CheckboxWidget.a(16, var7, 16711680, (byte) 92);
           var9 = new DungeonImageButton(param3, var5, var6, var7, var8, param0, param2);
           param4.addButtonToGroup(var9, (byte) -20);
           stackIn_3_0 = var9;
@@ -144,12 +144,12 @@ abstract class ResizableModalDialog extends ModalDialog {
         return var1;
     }
 
-    final static pp a(RgbSprite param0, int param1) {
+    final static MultiStateSpriteButton a(RgbSprite param0, int param1) {
         RgbSprite var2 = null;
         RuntimeException var2_ref = null;
         RgbSprite var3 = null;
         RgbSprite var4 = null;
-        pp stackIn_3_0 = null;
+        MultiStateSpriteButton stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -163,11 +163,11 @@ abstract class ResizableModalDialog extends ModalDialog {
           var3.bindAsRenderTarget();
           param0.drawSilhouette(0, 0, 8421504);
           NormalMappedRenderTargetStack.restoreRenderTarget();
-          var4 = rb.a(8, var2, 255, (byte) -116);
+          var4 = CheckboxWidget.a(8, var2, 255, (byte) -116);
           if (param1 <= 4) {
             field_hb = (QuickChatParameterType) null;
           }
-          stackIn_3_0 = new pp(param0, var3, var2, var4, 0, 30);
+          stackIn_3_0 = new MultiStateSpriteButton(param0, var3, var2, var4, 0, 30);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -231,7 +231,7 @@ abstract class ResizableModalDialog extends ModalDialog {
     }
 
     final static void a(int param0, int param1, int param2, int param3, String param4, String param5) {
-        DungeonRoomType var6 = gh.field_i[param1];
+        DungeonRoomType var6 = DungeonRoomDefinitions.field_i[param1];
         if (var6 == null) {
           return;
         }
@@ -371,7 +371,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           var8Lifetime1++;
         }
         ArchiveLoadStep.field_e.draw(this.field_x + param1 - 90, param0 + 10);
-        jm.drawHorizontalThreeSlice(param1 + 5, this.field_x - 10, gn.field_i, 0, 35 + param0);
+        jm.drawHorizontalThreeSlice(param1 + 5, this.field_x - 10, TutorialMessagePage.field_i, 0, 35 + param0);
         jm.drawHorizontalThreeSlice(param1, this.field_x, RenownRankingEntry.field_l, 0, this.field_s + param0 - 22);
         var6Lifetime2 = 127;
         var4Lifetime2 = this.field_s - 79;

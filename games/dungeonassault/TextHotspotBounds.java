@@ -60,7 +60,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         int stackIn_22_0 = 0;
         String stackIn_27_0 = null;
         String stackIn_34_0 = null;
-        qk stackIn_46_0 = null;
+        SpriteFrameSkin stackIn_46_0 = null;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -71,7 +71,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         String var6 = null;
         int var7 = 0;
         int var8 = 0;
-        qk var9 = null;
+        SpriteFrameSkin var9 = null;
         int var10 = 0;
         int var7Lifetime1;
         int var8Lifetime1;
@@ -83,7 +83,7 @@ final class TextHotspotBounds extends IntrusiveNode {
           var1_int = jm.field_c;
           var2 = 0;
           if (AccountNameAvailabilityValidator.field_t == 2) {
-            var3_long = -GameAppletShell.field_d + kd.correctedCurrentTimeMillis(-2456);
+            var3_long = -GameAppletShell.field_d + DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
             var2 = (int)((-var3_long + 10999L) / 1000L);
             if (var2 < 0) {
               var2 = 0;
@@ -148,15 +148,15 @@ final class TextHotspotBounds extends IntrusiveNode {
               var9 = stackIn_46_0;
               var1_int = var1_int + field_j;
               if (var9 != null) {
-                var9.a(var1_int, (RaiderDefinition.field_q << 1) + mj.field_g, (InsetIconLabelRenderer.field_t << 1) + var7Lifetime1, 112, var8Lifetime1 - InsetIconLabelRenderer.field_t);
+                var9.drawFrame(var1_int, (RaiderDefinition.field_q << 1) + mj.field_g, (InsetIconLabelRenderer.field_t << 1) + var7Lifetime1, 112, var8Lifetime1 - InsetIconLabelRenderer.field_t);
               }
               var1_int = var1_int + RaiderDefinition.field_q;
             }
             if (var4 < 0) {
               n.field_c.drawString(var6, var8Lifetime1, li.field_g + var1_int, var5, -1);
-              var1_int = var1_int + ag.field_a;
+              var1_int = var1_int + MasteryOrbTheme.field_a;
             } else {
-              i.field_x.drawString(var6, var8Lifetime1, i.field_n + var1_int, var5, -1);
+              SavedRasterState.field_x.drawString(var6, var8Lifetime1, SavedRasterState.field_n + var1_int, var5, -1);
               var1_int = var1_int + (field_j + RaiderDefinition.field_q + mj.field_g);
             }
           }

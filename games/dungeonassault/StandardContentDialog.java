@@ -23,14 +23,14 @@ final class StandardContentDialog extends ContentTransitionDialog {
           if (param0 != 59) {
             field_Db = (int[]) null;
           }
-          var5 = gm.field_d.field_L;
+          var5 = DungeonProfileState.field_d.field_L;
           DungeonTileState[] var1 = var5;
           for (var2 = 0; var2 < var5.length; var2++) {
             var3 = var5[var2];
             var3.field_c = new SpriteAnimationPlayer(var3.field_h.field_d);
           }
           PackedBitSet.field_c = null;
-          im.field_e = null;
+          LinearSliderRenderer.field_e = null;
           if (!gl.field_Lb) {
             AccountNameAvailabilityValidator.e(108);
             IntHashTable.c(8);
@@ -38,7 +38,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             li.b(-107);
             MusicPatchEnvelope.a(param0 ^ -98);
           }
-          df.b(16);
+          LogoMeshDecoder.refreshDungeonRoomSprites(16);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "jk.M(" + param0 + ')');
         }
@@ -174,7 +174,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         if (param0 <= 110) {
           return (String) null;
         }
-        return k.a((byte) -122, 1, 1, param1);
+        return TextTemplateBinding.a((byte) -122, 1, 1, param1);
     }
 
     static {

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class jg {
-    static ef field_a;
+    static ConnectionStage field_a;
     static String field_d;
     static RgbSprite[] field_c;
     static String field_b;
@@ -35,7 +35,7 @@ final class jg {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int cosineWithAngleMask(int param0, int param1) {
         param1 = param1 & param0;
         if (param1 >= 4096) {
           return param1 >= 6144 ? AccountCreationResultPanel.field_Tb[param1 - 6144] : -AccountCreationResultPanel.field_Tb[-param1 + 6144];
@@ -47,7 +47,7 @@ final class jg {
         if (param0 == 24) {
           return new RememberedLoginMethod[]{RememberedLoginMethod.field_e, ScreenPoint.field_c, rl.field_j};
         }
-        field_a = (ef) null;
+        field_a = (ConnectionStage) null;
         return new RememberedLoginMethod[]{RememberedLoginMethod.field_e, ScreenPoint.field_c, rl.field_j};
     }
 
@@ -86,7 +86,7 @@ final class jg {
     }
 
     static {
-        field_a = new ef();
+        field_a = new ConnectionStage();
         field_d = "Cancel";
         field_b = "Unfortunately there was a focus problem while setting fullscreen mode. You could try disabling any multiple monitor drivers or window enhancements, if you have any enabled.";
         field_e = "Discard";

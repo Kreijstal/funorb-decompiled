@@ -26,7 +26,7 @@ final class qj {
         int var1 = -31 / ((param0 + 45) / 35);
         LoginCredentials.field_a = ea.b(120);
         IndexedParticleEmitter.field_w = new ModalDialogHost();
-        na.a(true, 2591221, true);
+        SkinnedButtonRenderer.a(true, 2591221, true);
     }
 
     final static void a(java.applet.Applet param0, byte param1) {

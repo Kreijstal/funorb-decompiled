@@ -30,13 +30,13 @@ final class nb {
         if (param0 != 22) {
           return;
         }
-        if (wh.field_d) {
+        if (VolumeAdjustedMusicTrack.field_d) {
           return;
         }
-        wh.field_d = ModalDialog.field_S;
-        if (wh.field_d) {
+        VolumeAdjustedMusicTrack.field_d = ModalDialog.field_S;
+        if (VolumeAdjustedMusicTrack.field_d) {
           InteractiveWidget.h(94);
-          bo.g(1);
+          SocialContactNode.g(1);
         }
     }
 

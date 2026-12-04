@@ -41,7 +41,7 @@ abstract class IndexedSpriteState {
             IndexedSpriteState.transitionToMusicTrack(-66, true, (MusicTrack) null, -109, 2);
           }
           for (var5 = 0; var3 > var5; var5++) {
-            if (jl.a(param0, -125)) {
+            if (jl.readBooleanBit(param0, -125)) {
               var6 = new LogoMeshMaterial();
               param0.readBits(74, 24);
               param0.readBits(110, 24);

@@ -80,7 +80,7 @@ final class RoomConstructionOptionWidget extends DungeonImageButton {
           var19 = this.field_S.field_z;
           var4 = var19;
           var5 = this.field_S.field_c;
-          var6 = jn.a(var19, new int[]{140, 88}, -108, DungeonOverviewScreen.field_v);
+          var6 = DialControlRenderer.a(var19, new int[]{140, 88}, -108, DungeonOverviewScreen.field_v);
           var7 = DungeonOverviewScreen.field_v.field_H * var6.length + ChatMessage.field_b.field_H + 42;
           if (StrongCacheEntry.field_G <= 0) {
             stackIn_7_0 = ((this.field_S.field_j & 1) != 0) ? 1 : 0;
@@ -88,7 +88,7 @@ final class RoomConstructionOptionWidget extends DungeonImageButton {
             stackIn_7_0 = 0;
           }
           var8 = stackIn_7_0;
-          if (gm.field_d.field_e == 0) {
+          if (DungeonProfileState.field_d.field_e == 0) {
             stackIn_13_0 = ((this.field_S.field_j & 2) != 0) ? 1 : 0;
           } else {
             stackIn_13_0 = 0;
@@ -144,8 +144,8 @@ final class RoomConstructionOptionWidget extends DungeonImageButton {
           al.drawRoomStatIconsAndValues(52, var14, false, this.field_S, 12632256);
           rp.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
           NormalMappedRenderTargetStack.restoreRenderTarget();
-          var16 = rb.a(16, var12, 255, (byte) -95);
-          var17 = rb.a(16, var12, 16711680, (byte) -75);
+          var16 = CheckboxWidget.a(16, var12, 255, (byte) -95);
+          var17 = CheckboxWidget.a(16, var12, 16711680, (byte) -75);
           this.setButtonStateSprites(var12, var11, var17, var13, (byte) 126, var16);
           this.field_n = (DungeonTooltip) ((Object) new RoomDetailsTooltip(this.field_S));
           if (var10 != 0) {
@@ -256,15 +256,15 @@ final class RoomConstructionOptionWidget extends DungeonImageButton {
           if (!TextTemplateVariables.a((byte) -123)) {
             if (RegistrationAgreementPane.field_R != null &&
               RegistrationAgreementPane.field_R.focusLost) {
-              ib.exitFullscreen(930);
-              na.field_D.showDialog(new FullscreenStatusDialog(na.field_D, MusicPatchEnvelope.field_g), -1);
+              DungeonGridDimensions.exitFullscreen(930);
+              SkinnedButtonRenderer.field_D.showDialog(new FullscreenStatusDialog(SkinnedButtonRenderer.field_D, MusicPatchEnvelope.field_g), -1);
             }
             return;
           }
-          na.field_D.processPointerInput(am.field_e, (byte) 66, GrowableIntArray.field_d, true);
-          na.field_D.advanceDialogs(true);
+          SkinnedButtonRenderer.field_D.processPointerInput(am.field_e, (byte) 66, GrowableIntArray.field_d, true);
+          SkinnedButtonRenderer.field_D.advanceDialogs(true);
           while (ProxySocketConnector.b((byte) 47)) {
-            na.field_D.processKeyInput(param0 + 30335, mm.field_t, ob.field_Yb);
+            SkinnedButtonRenderer.field_D.processKeyInput(param0 + 30335, mm.field_t, ob.field_Yb);
           }
           if (param0 != -30208) {
             RoomConstructionOptionWidget.resetStaticState((byte) 49);

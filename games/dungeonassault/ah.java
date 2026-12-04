@@ -34,7 +34,7 @@ final class ah {
         UiWidget.pushSpriteRasterTarget(hc.field_a, (byte) -91);
         RasterProjectionViewport.syncRasterClip();
         SoftwareRasterizer.clearRaster();
-        SecondaryNodeDequeIterator.a(439027688);
+        SecondaryNodeDequeIterator.drawStartupLogoMeshes(439027688);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c, 0, 256 - var5);
         }

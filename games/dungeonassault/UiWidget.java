@@ -39,8 +39,8 @@ class UiWidget extends IntrusiveNode {
             if (Raider.field_a != null) {
               Raider.field_a.close(-1016);
             }
-            if (null != na.field_y) {
-              na.field_y.shutdown(-65);
+            if (null != SkinnedButtonRenderer.field_y) {
+              SkinnedButtonRenderer.field_y.shutdown(-65);
             }
             if (null != AnimatedTooltipDisplay.field_x) {
               try {
@@ -51,15 +51,15 @@ class UiWidget extends IntrusiveNode {
               }
             }
             var1_int = -105 / ((-8 - param0) / 61);
-            if (null != cf.field_c) {
+            if (null != SoundEffect.field_c) {
               var2 = 0;
-              while (cf.field_c.length > var2) {
+              while (SoundEffect.field_c.length > var2) {
                 if (var4 != 0) {
                   return;
                 }
-                if (null != cf.field_c[var2]) {
+                if (null != SoundEffect.field_c[var2]) {
                   try {
-                    cf.field_c[var2].close((byte) -42);
+                    SoundEffect.field_c[var2].close((byte) -42);
                   } catch (java.io.IOException decompiledCaughtParameter1) {
                     decompiledCaughtException = decompiledCaughtParameter1;
                     var3_ref = (IOException) (Object) decompiledCaughtException;
@@ -176,7 +176,7 @@ class UiWidget extends IntrusiveNode {
           if (param1 != -113) {
             UiWidget.writeBrowserCookie(true, (String) null, -94L, (java.applet.Applet) null, (String) null);
           }
-          while (ib.field_k > var3_int) {
+          while (DungeonGridDimensions.field_k > var3_int) {
             if (var4 != 0) {
               return;
             }
@@ -291,7 +291,7 @@ class UiWidget extends IntrusiveNode {
               }
               var7Lifetime2 = param1 + "=" + param4 + "; version=1; path=/; domain=" + var8;
               if (param2 >= 0L) {
-                var7Lifetime2 = var7Lifetime2 + "; Expires=" + DungeonRaidScreen.formatTimestamp(kd.correctedCurrentTimeMillis(-2456) + param2 * 1000L, -124) + "; Max-Age=" + param2;
+                var7Lifetime2 = var7Lifetime2 + "; Expires=" + DungeonRaidScreen.formatTimestamp(DungeonAssetInitialization.correctedCurrentTimeMillis(-2456) + param2 * 1000L, -124) + "; Max-Age=" + param2;
               }
               if (param2 < 0L ||
                 DungeonAssault.field_K != 0) {
@@ -743,12 +743,12 @@ class UiWidget extends IntrusiveNode {
               }
             }
             if (0 != ChatMessage.field_g) {
-              oe.field_i = ChatMessage.field_g;
+              ReflectionCheckRequest.field_i = ChatMessage.field_g;
               ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
               return param3;
             }
-            if (oe.field_i == 0) {
-              oe.field_i = ChatMessage.field_g;
+            if (ReflectionCheckRequest.field_i == 0) {
+              ReflectionCheckRequest.field_i = ChatMessage.field_g;
               ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
               return param3;
             }
@@ -761,23 +761,23 @@ class UiWidget extends IntrusiveNode {
               }
               ah.field_b = null;
             }
-            oe.field_i = ChatMessage.field_g;
+            ReflectionCheckRequest.field_i = ChatMessage.field_g;
             ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
             return param3;
           }
           if (var5 == 0) {
-            oe.field_i = ChatMessage.field_g;
+            ReflectionCheckRequest.field_i = ChatMessage.field_g;
             ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
             return param3;
           }
           if (no.field_d == 0) {
-            oe.field_i = ChatMessage.field_g;
+            ReflectionCheckRequest.field_i = ChatMessage.field_g;
             ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
             return param3;
           }
           this.blur(23);
           if (var7 == 0) {
-            oe.field_i = ChatMessage.field_g;
+            ReflectionCheckRequest.field_i = ChatMessage.field_g;
             ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
             return param3;
           }
@@ -794,12 +794,12 @@ class UiWidget extends IntrusiveNode {
                 }
               }
               if (0 != ChatMessage.field_g) {
-                oe.field_i = ChatMessage.field_g;
+                ReflectionCheckRequest.field_i = ChatMessage.field_g;
                 ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
                 return param3;
               }
-              if (oe.field_i == 0) {
-                oe.field_i = ChatMessage.field_g;
+              if (ReflectionCheckRequest.field_i == 0) {
+                ReflectionCheckRequest.field_i = ChatMessage.field_g;
                 ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
                 return param3;
               }
@@ -811,7 +811,7 @@ class UiWidget extends IntrusiveNode {
                 }
                 ah.field_b = null;
               }
-              oe.field_i = ChatMessage.field_g;
+              ReflectionCheckRequest.field_i = ChatMessage.field_g;
               ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
               return param3;
             }
@@ -824,12 +824,12 @@ class UiWidget extends IntrusiveNode {
               this.blur(127);
               param3 = false;
               if (0 != ChatMessage.field_g) {
-                oe.field_i = ChatMessage.field_g;
+                ReflectionCheckRequest.field_i = ChatMessage.field_g;
                 ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
                 return param3;
               }
-              if (oe.field_i == 0) {
-                oe.field_i = ChatMessage.field_g;
+              if (ReflectionCheckRequest.field_i == 0) {
+                ReflectionCheckRequest.field_i = ChatMessage.field_g;
                 ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
                 return param3;
               }
@@ -841,18 +841,18 @@ class UiWidget extends IntrusiveNode {
                 }
                 ah.field_b = null;
               }
-              oe.field_i = ChatMessage.field_g;
+              ReflectionCheckRequest.field_i = ChatMessage.field_g;
               ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
               return param3;
             }
           }
           if (0 != ChatMessage.field_g) {
-            oe.field_i = ChatMessage.field_g;
+            ReflectionCheckRequest.field_i = ChatMessage.field_g;
             ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
             return param3;
           }
-          if (oe.field_i == 0) {
-            oe.field_i = ChatMessage.field_g;
+          if (ReflectionCheckRequest.field_i == 0) {
+            ReflectionCheckRequest.field_i = ChatMessage.field_g;
             ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
             return param3;
           }
@@ -864,7 +864,7 @@ class UiWidget extends IntrusiveNode {
             }
             ah.field_b = null;
           }
-          oe.field_i = ChatMessage.field_g;
+          ReflectionCheckRequest.field_i = ChatMessage.field_g;
           ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
           return param3;
         }
@@ -880,7 +880,7 @@ class UiWidget extends IntrusiveNode {
                 }
               }
               if (0 == ChatMessage.field_g &&
-                oe.field_i != 0) {
+                ReflectionCheckRequest.field_i != 0) {
                 this.pointerReleased(param0, true, SpriteAnimation.field_h, this, param2, RaiderSelectionWidget.field_S);
                 var28 = ah.field_b;
                 if (var28 != null) {
@@ -890,7 +890,7 @@ class UiWidget extends IntrusiveNode {
                   ah.field_b = null;
                 }
               }
-              oe.field_i = ChatMessage.field_g;
+              ReflectionCheckRequest.field_i = ChatMessage.field_g;
               ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
               return param3;
             }
@@ -906,7 +906,7 @@ class UiWidget extends IntrusiveNode {
                   if (var7 != 0) {
                     param3 = false;
                     if (0 == ChatMessage.field_g &&
-                      oe.field_i != 0) {
+                      ReflectionCheckRequest.field_i != 0) {
                       this.pointerReleased(param0, true, SpriteAnimation.field_h, this, param2, RaiderSelectionWidget.field_S);
                       var29 = ah.field_b;
                       if (var29 != null) {
@@ -922,7 +922,7 @@ class UiWidget extends IntrusiveNode {
               }
             }
             if (0 == ChatMessage.field_g &&
-              oe.field_i != 0) {
+              ReflectionCheckRequest.field_i != 0) {
               this.pointerReleased(param0, true, SpriteAnimation.field_h, this, param2, RaiderSelectionWidget.field_S);
               var30 = ah.field_b;
               if (var30 != null) {
@@ -933,23 +933,23 @@ class UiWidget extends IntrusiveNode {
               }
             }
           }
-          oe.field_i = ChatMessage.field_g;
+          ReflectionCheckRequest.field_i = ChatMessage.field_g;
           ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
           return param3;
         }
         if (var5Lifetime1 == 0) {
-          oe.field_i = ChatMessage.field_g;
+          ReflectionCheckRequest.field_i = ChatMessage.field_g;
           ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
           return param3;
         }
         if (no.field_d == 0) {
-          oe.field_i = ChatMessage.field_g;
+          ReflectionCheckRequest.field_i = ChatMessage.field_g;
           ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
           return param3;
         }
         this.blur(23);
         if (var7 == 0) {
-          oe.field_i = ChatMessage.field_g;
+          ReflectionCheckRequest.field_i = ChatMessage.field_g;
           ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
           return param3;
         }
@@ -963,12 +963,12 @@ class UiWidget extends IntrusiveNode {
             this.blur(127);
             param3 = false;
             if (0 != ChatMessage.field_g) {
-              oe.field_i = ChatMessage.field_g;
+              ReflectionCheckRequest.field_i = ChatMessage.field_g;
               ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
               return param3;
             }
-            if (oe.field_i == 0) {
-              oe.field_i = ChatMessage.field_g;
+            if (ReflectionCheckRequest.field_i == 0) {
+              ReflectionCheckRequest.field_i = ChatMessage.field_g;
               ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
               return param3;
             }
@@ -981,18 +981,18 @@ class UiWidget extends IntrusiveNode {
               }
               ah.field_b = null;
             }
-            oe.field_i = ChatMessage.field_g;
+            ReflectionCheckRequest.field_i = ChatMessage.field_g;
             ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
             return param3;
           }
         }
         if (0 != ChatMessage.field_g) {
-          oe.field_i = ChatMessage.field_g;
+          ReflectionCheckRequest.field_i = ChatMessage.field_g;
           ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
           return param3;
         }
-        if (oe.field_i == 0) {
-          oe.field_i = ChatMessage.field_g;
+        if (ReflectionCheckRequest.field_i == 0) {
+          ReflectionCheckRequest.field_i = ChatMessage.field_g;
           ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
           return param3;
         }
@@ -1004,7 +1004,7 @@ class UiWidget extends IntrusiveNode {
           }
           ah.field_b = null;
         }
-        oe.field_i = ChatMessage.field_g;
+        ReflectionCheckRequest.field_i = ChatMessage.field_g;
         ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
         return param3;
     }

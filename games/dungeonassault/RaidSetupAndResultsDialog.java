@@ -10,7 +10,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
     static boolean field_B;
     private int field_z;
     private RgbSprite field_v;
-    private pp field_s;
+    private MultiStateSpriteButton field_s;
     private AnimatedTooltipDisplay field_w;
     private RgbSprite field_q;
     private SpriteAnimation field_y;
@@ -292,7 +292,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             return;
           }
           if (param2 != 9) {
-            this.field_s = (pp) null;
+            this.field_s = (MultiStateSpriteButton) null;
           }
           if (param4 < 16) {
             param0.drawAlpha(param3, (param4 << 2) + param1 - 64, param4 << 4);
@@ -334,7 +334,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         this.field_f.addFirst(this.field_s, false);
         this.field_y.clearAnimationFrameCaches((byte) -19);
         System.gc();
-        this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, bo.field_Lb, -10872);
+        this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, SocialContactNode.field_Lb, -10872);
         this.field_A = 0;
         if (param0 == 2) {
           this.showRaidResultMessage(true, 16711680, al.field_n);
@@ -417,8 +417,8 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           vd.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
           jc.a(40, 70, 14, 1, 2, 1);
           jc.a(40, this.field_a - 78, 14, 1, 2, 1);
-          oe.field_m.draw(8, 21);
-          oe.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
+          ReflectionCheckRequest.field_m.draw(8, 21);
+          ReflectionCheckRequest.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
           QuickChatParameterType.field_e.drawFlippedVertical(23, -38 + this.field_i);
           QuickChatParameterType.field_e.drawFlippedBothAxes(-39 + this.field_a, this.field_i - 38);
           SingleChildWidgetContainer.a(ak.field_p, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (36 + IntrusiveNode.field_c.field_H >> 1) + 14, IntrusiveNode.field_c);
@@ -437,8 +437,8 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         vd.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
         jc.a(40, 70, 14, 1, 2, 1);
         jc.a(40, this.field_a - 78, 14, 1, 2, 1);
-        oe.field_m.draw(8, 21);
-        oe.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
+        ReflectionCheckRequest.field_m.draw(8, 21);
+        ReflectionCheckRequest.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
         QuickChatParameterType.field_e.drawFlippedVertical(23, -38 + this.field_i);
         QuickChatParameterType.field_e.drawFlippedBothAxes(-39 + this.field_a, this.field_i - 38);
         SingleChildWidgetContainer.a(ak.field_p, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (36 + IntrusiveNode.field_c.field_H >> 1) + 14, IntrusiveNode.field_c);
@@ -460,7 +460,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           var4.clearAnimationFrameCaches((byte) -19);
           var3++;
         }
-        bo.field_Lb.clearAnimationFrameCaches((byte) -19);
+        SocialContactNode.field_Lb.clearAnimationFrameCaches((byte) -19);
         FindDragonDialog.field_v.clearAnimationFrameCaches((byte) -19);
         ImageProducerRasterBuffer.field_j.clearAnimationFrameCaches((byte) -19);
     }
@@ -480,7 +480,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           this.field_D = 0;
           var2_int = this.field_p.field_Y.field_o;
           this.field_n = new HorizontalScrollbar(40 + this.field_k, this.field_i + this.field_j - 118, 0, this.field_a - 80, var2_int, this.field_D);
-          t.a(64, gl.field_Ib, true, true);
+          t.transitionMusicWithVolume(64, gl.field_Ib, true, true);
           this.field_y = AccountRegistrationPanel.field_M[0];
           this.field_o = new SpriteAnimationPlayer(this.field_y);
           if (this.field_p.field_Y.field_l <= 0) {
@@ -521,13 +521,13 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         if (param0 > -86) {
           this.buildDialogBackground((byte) -86);
           this.field_f.addFirst(this.field_s, false);
-          bo.field_Lb.clearAnimationFrameCaches((byte) -19);
+          SocialContactNode.field_Lb.clearAnimationFrameCaches((byte) -19);
           this.field_t = 3;
           this.field_s.field_w = true;
           return;
         }
         this.field_f.addFirst(this.field_s, false);
-        bo.field_Lb.clearAnimationFrameCaches((byte) -19);
+        SocialContactNode.field_Lb.clearAnimationFrameCaches((byte) -19);
         this.field_t = 3;
         this.field_s.field_w = true;
     }
@@ -560,7 +560,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           this.field_v = new RgbSprite(var4_int, var5);
           NormalMappedRenderTargetStack.pushColorRenderTarget(this.field_v);
           IntrusiveNode.field_c.drawString(param0, 0, IntrusiveNode.field_c.field_H, param1, -1);
-          this.field_q = rb.a(16, this.field_v, param1, (byte) 86);
+          this.field_q = CheckboxWidget.a(16, this.field_v, param1, (byte) 86);
           this.field_v.addOutline(65793);
           NormalMappedRenderTargetStack.restoreRenderTarget();
         } catch (RuntimeException runtimeException) {
@@ -609,7 +609,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
                     this.field_A >= this.field_x) {
                     this.field_y.clearAnimationFrameCaches((byte) -19);
                     System.gc();
-                    this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, bo.field_Lb, -10872);
+                    this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, SocialContactNode.field_Lb, -10872);
                     this.field_t = 2;
                     this.field_s.field_w = true;
                     return;
@@ -629,7 +629,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
                 this.field_A >= this.field_x) {
                 this.field_y.clearAnimationFrameCaches((byte) -19);
                 System.gc();
-                this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, bo.field_Lb, -10872);
+                this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, SocialContactNode.field_Lb, -10872);
                 this.field_t = 2;
                 this.field_s.field_w = true;
                 return;
@@ -716,7 +716,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
               this.field_A >= this.field_x) {
               this.field_y.clearAnimationFrameCaches((byte) -19);
               System.gc();
-              this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, bo.field_Lb, -10872);
+              this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, SocialContactNode.field_Lb, -10872);
               this.field_t = 2;
               this.field_s.field_w = true;
               return;
@@ -823,7 +823,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         var14 = DungeonAssault.field_K;
         var6 = this.field_D;
         if (this.field_t == 5) {
-          DungeonOverviewScreen.field_v.drawParagraph(StandardContentDialog.substituteIndexedPlaceholders(new String[]{gh.a(this.field_p.field_Y.field_l, (byte) -120)}, PackedBitSet.field_e, 30496), 30 + param0, param1 - 20, param2 - 60, 40, 16777215, -1, 1, 1, ChatMessage.field_b.field_H);
+          DungeonOverviewScreen.field_v.drawParagraph(StandardContentDialog.substituteIndexedPlaceholders(new String[]{DungeonRoomDefinitions.formatSignedTenths(this.field_p.field_Y.field_l, (byte) -120)}, PackedBitSet.field_e, 30496), 30 + param0, param1 - 20, param2 - 60, 40, 16777215, -1, 1, 1, ChatMessage.field_b.field_H);
         } else {
           if (this.field_t != 0) {
             if (this.field_t != 4) {
@@ -839,28 +839,28 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             DungeonOverviewScreen.field_v.drawString(Integer.toString(this.field_D), var7, var8, this.field_r, -1);
             var8 = var8 + (2 + DungeonOverviewScreen.field_v.field_H);
             DungeonOverviewScreen.field_v.drawRightAligned(li.field_e, var7, var8, this.field_r, -1);
-            DungeonOverviewScreen.field_v.drawString((int)(0.5 + 100.0 * this.field_p.field_Y.calculateDragonWakeRisk(gm.field_d.field_N, this.field_D, 82)) + "%", var7, var8, this.field_r, -1);
+            DungeonOverviewScreen.field_v.drawString((int)(0.5 + 100.0 * this.field_p.field_Y.calculateDragonWakeRisk(DungeonProfileState.field_d.field_N, this.field_D, 82)) + "%", var7, var8, this.field_r, -1);
             var8 = var8 + (2 + DungeonOverviewScreen.field_v.field_H);
             if (var6 > this.field_p.field_Y.getMaximumHoardGoldToSteal(-82)) {
-              DungeonOverviewScreen.field_v.drawParagraph(oo.field_b, 30 + param0, -DungeonOverviewScreen.field_v.field_H + var8, param2 - 60, 30, this.field_r, -1, 1, 1, DungeonOverviewScreen.field_v.field_H);
+              DungeonOverviewScreen.field_v.drawParagraph(SoundEffectVolumeSettings.field_b, 30 + param0, -DungeonOverviewScreen.field_v.field_H + var8, param2 - 60, 30, this.field_r, -1, 1, 1, DungeonOverviewScreen.field_v.field_H);
             } else {
               if (var6 < 0) {
                 DungeonOverviewScreen.field_v.drawRightAligned(jc.field_a, var7, var8, this.field_r, -1);
-                DungeonOverviewScreen.field_v.drawString(gh.a(-var6, (byte) -123), var7, var8, this.field_r, -1);
+                DungeonOverviewScreen.field_v.drawString(DungeonRoomDefinitions.formatSignedTenths(-var6, (byte) -123), var7, var8, this.field_r, -1);
                 var8 = var8 + (2 + DungeonOverviewScreen.field_v.field_H);
               } else {
                 DungeonOverviewScreen.field_v.drawRightAligned(DungeonModalDialog.field_e, var7, var8, this.field_r, -1);
-                DungeonOverviewScreen.field_v.drawString(gh.a(var6, (byte) -122), var7, var8, this.field_r, -1);
+                DungeonOverviewScreen.field_v.drawString(DungeonRoomDefinitions.formatSignedTenths(var6, (byte) -122), var7, var8, this.field_r, -1);
                 var8 = var8 + (2 + DungeonOverviewScreen.field_v.field_H);
-                var9 = (double)gm.field_d.field_b / (double)gm.field_d.field_l;
+                var9 = (double)DungeonProfileState.field_d.field_b / (double)DungeonProfileState.field_d.field_l;
                 var11 = Math.sqrt(var9);
                 var13 = (int)Math.ceil((double)var6 * var11);
-                if (var13 > gm.field_d.field_b) {
-                  var13 = gm.field_d.field_b;
+                if (var13 > DungeonProfileState.field_d.field_b) {
+                  var13 = DungeonProfileState.field_d.field_b;
                 }
                 var6 = var6 - var13;
                 DungeonOverviewScreen.field_v.drawRightAligned(FullscreenStatusDialog.field_jb, var7, var8, this.field_r, -1);
-                DungeonOverviewScreen.field_v.drawString(gh.a(var6, (byte) -106), var7, var8, this.field_r, -1);
+                DungeonOverviewScreen.field_v.drawString(DungeonRoomDefinitions.formatSignedTenths(var6, (byte) -106), var7, var8, this.field_r, -1);
                 var8 = var8 + (DungeonOverviewScreen.field_v.field_H + 2);
               }
             }
@@ -888,12 +888,12 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
     private final void refreshRaidRiskFeedback(byte param0) {
         int stackIn_7_1 = 0;
         int stackIn_10_0 = 0;
-        pp stackIn_28_0 = null;
+        MultiStateSpriteButton stackIn_28_0 = null;
         boolean stackIn_30_1 = false;
         double var2;
         int var4;
         int var5;
-        var2 = this.field_p.field_Y.calculateDragonWakeRisk(gm.field_d.field_N, this.field_D, 69);
+        var2 = this.field_p.field_Y.calculateDragonWakeRisk(DungeonProfileState.field_d.field_N, this.field_D, 69);
         if (param0 > -52) {
           return;
         }
@@ -907,7 +907,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           stackIn_7_1 = 16711680;
         }
         this.field_r = stackIn_7_1;
-        stackIn_10_0 = (this.field_p.field_Y.calculateDragonWakeRisk(gm.field_d.field_N, 0, 53) != 1.0) ? 0 : 1;
+        stackIn_10_0 = (this.field_p.field_Y.calculateDragonWakeRisk(DungeonProfileState.field_d.field_N, 0, 53) != 1.0) ? 0 : 1;
         var4 = stackIn_10_0;
         stackIn_28_0 = this.field_s;
         boolean decompiledFrameRemainder0 = true;

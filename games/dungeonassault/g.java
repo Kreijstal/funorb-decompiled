@@ -4,7 +4,7 @@
 final class g extends WidgetTreeNode {
     static int field_Hb;
     static RgbSprite field_Ib;
-    static wh field_Lb;
+    static VolumeAdjustedMusicTrack field_Lb;
     static RgbSprite[] field_Gb;
     static String field_Jb;
     static String field_Kb;
@@ -157,7 +157,7 @@ final class g extends WidgetTreeNode {
           if (param1 != 18131) {
             field_Hb = -115;
           }
-          kj.a(IsometricDungeonViewport.field_e, u.field_O, -2958, SoundCache.field_e);
+          kj.a(IsometricDungeonViewport.field_e, RaiderTypeImageButton.field_O, -2958, SoundCache.field_e);
           ob.drawRasterToCanvas(0, -102, param0, 0);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "g.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -183,7 +183,7 @@ final class g extends WidgetTreeNode {
         if (param0) {
           var4++;
         }
-        return oa.field_c[var4];
+        return TextLinkRenderer.field_c[var4];
     }
 
     final static void a(int param0, ak param1, byte param2) {

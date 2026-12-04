@@ -10,9 +10,9 @@ final class d {
     static MenuSelectionInput field_g;
     static boolean field_f;
 
-    final static int a(int param0, int param1, int param2) {
+    final static int measureFirstQuadrantAngle(int param0, int param1, int param2) {
         if (param0 >= -72) {
-          d.a(48, -124, 86);
+          d.measureFirstQuadrantAngle(48, -124, 86);
           if (param1 >= param2) {
             return FrameTimer.a((param2 << 16) / param1, -106);
           }
@@ -24,7 +24,7 @@ final class d {
         return 2048 - FrameTimer.a((param1 << 16) / param2, -111);
     }
 
-    final static ChatMessage a(boolean param0, byte param1) {
+    final static ChatMessage decodeChatMessage(boolean param0, byte param1) {
         boolean stackIn_5_0 = false;
         int stackIn_11_0 = 0;
         int[] stackIn_24_0 = null;
@@ -38,7 +38,7 @@ final class d {
         QuickChatPhraseDefinition var9 = null;
         var7 = DungeonAssault.field_K;
         if (param1 <= 40) {
-          d.a(-103, -28, 93, -59, false);
+          d.pushRasterClip(-103, -28, 93, -59, false);
         }
         var8 = IntHashTable.field_c;
         var3 = var8.readUnsignedByte(true);
@@ -97,7 +97,7 @@ final class d {
         return new ChatMessage(param0);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, boolean param4) {
+    final static void pushRasterClip(int param0, int param1, int param2, int param3, boolean param4) {
         ButtonGroupLink.a(121);
         if (param4) {
           return;

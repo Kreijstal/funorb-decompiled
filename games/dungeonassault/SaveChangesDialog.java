@@ -4,12 +4,12 @@
 final class SaveChangesDialog extends DungeonModalDialog {
     private String field_r;
     static RgbSprite field_x;
-    static u[] field_y;
-    private pp field_o;
+    static RaiderTypeImageButton[] field_y;
+    private MultiStateSpriteButton field_o;
     static String field_v;
-    private pp field_s;
+    private MultiStateSpriteButton field_s;
     static String field_p;
-    static wh field_w;
+    static VolumeAdjustedMusicTrack field_w;
     boolean field_u;
     static RgbSprite field_n;
     private String field_t;
@@ -126,12 +126,12 @@ final class SaveChangesDialog extends DungeonModalDialog {
         Object var3 = null;
         String var4_ref_String = null;
         int var4 = 0;
-        bo var5 = null;
+        SocialContactNode var5 = null;
         String var5_ref = null;
         String var6 = null;
-        bo var6_ref = null;
+        SocialContactNode var6_ref = null;
         String var7 = null;
-        bo var7_ref = null;
+        SocialContactNode var7_ref = null;
         int var8 = 0;
         Object var3Lifetime1;
         String var4_ref_StringLifetime1;
@@ -163,7 +163,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
               }
             }
             if (var5 == null) {
-              var5 = new bo();
+              var5 = new SocialContactNode();
               ClientWidgetTheme.field_p.put(var5, (long)var7.hashCode(), param0 ^ -59);
               fieldTemp$0 = kp.field_e;
               kp.field_e = kp.field_e + 1;
@@ -196,7 +196,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
             }
             ke.field_d = 1;
             var3 = var1.readString(param0 - 247);
-            gm.field_b = ((String) (var3)).intern();
+            DungeonProfileState.field_b = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(true);
             FullscreenNoticeType.a((byte) -112, var4);
             return;
@@ -219,7 +219,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
             }
           }
           if (null == var6_ref) {
-            var6_ref = new bo();
+            var6_ref = new SocialContactNode();
             RaidPartySelectionDialog.field_v.put(var6_ref, (long)jm.normalizeDisplayName((byte) 59, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), param0 ^ -69);
             fieldTemp$1 = DungeonSoundEffectPlayback.field_m;
             DungeonSoundEffectPlayback.field_m = DungeonSoundEffectPlayback.field_m + 1;
@@ -232,7 +232,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
           var6_ref.field_Nb = (String) (var3Lifetime1);
           var6_ref.field_Hb = var4_ref_StringLifetime1;
           var6_ref.unlink(false);
-          var7_ref = (bo) (jm.field_f.beginBackward(-24172));
+          var7_ref = (SocialContactNode) (jm.field_f.beginBackward(-24172));
           scanLoop1: while (true) {
             if (var7_ref != null) {
               stackOut_56_0 = WeightedLruCache.a(var6_ref, param0 + 77, var7_ref);
@@ -242,7 +242,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
                 break scanLoop1;
               }
               if (stackIn_57_0) {
-                var7_ref = (bo) (jm.field_f.nextBackward(param0 - 119));
+                var7_ref = (SocialContactNode) (jm.field_f.nextBackward(param0 - 119));
                 continue;
               }
             }
@@ -255,7 +255,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
             stackIn_67_0 = 55;
             break;
           }
-          so.insertAdjacentNodeWithIntGuard(stackIn_67_0, var7_ref, var6_ref);
+          IntrusiveListLinking.insertAdjacentNodeWithIntGuard(stackIn_67_0, var7_ref, var6_ref);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

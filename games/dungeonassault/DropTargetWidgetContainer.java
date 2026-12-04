@@ -6,7 +6,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     static boolean field_G;
     static String[] field_H;
     static String field_I;
-    static ef field_K;
+    static ConnectionStage field_K;
     static RgbSprite field_F;
 
     final static String a(int param0, int param1) {
@@ -102,6 +102,6 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         field_J = "Raiders cost you 5 Treasure less to recruit.";
         field_I = "Waiting for game to start. Select an entrance or use special abilities.";
         field_H = new String[]{"Retreat", "Automatically retreat. (Single use)"};
-        field_K = new ef();
+        field_K = new ConnectionStage();
     }
 }

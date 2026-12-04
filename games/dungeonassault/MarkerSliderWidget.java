@@ -7,7 +7,7 @@ final class MarkerSliderWidget extends InteractiveWidget {
     private GrowableIntArray field_K;
     static String field_L;
     static String field_M;
-    static cf[] field_O;
+    static SoundEffect[] field_O;
     int field_N;
     private int field_Q;
     static String field_I;

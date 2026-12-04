@@ -22,7 +22,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
-        oa var5 = null;
+        TextLinkRenderer var5 = null;
         int var7 = 0;
         var7 = DungeonAssault.field_K;
         try {
@@ -35,7 +35,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var5_int = 0; var5_int < var3_int; var5_int++) {
               this.field_M[var5_int] = DungeonModalDialog.formatCanonicalDisplayName((CharSequence) ((Object) param1[var5_int]), (byte) -49).replace(' ', ' ');
             }
-            var5 = new oa(MusicPatchNode.field_C, 0, 1);
+            var5 = new TextLinkRenderer(MusicPatchNode.field_C, 0, 1);
             this.field_O = new InteractiveWidget[var3_int + 1];
             for (var6 = 0; var3_int > var6; var6++) {
               this.field_O[var6] = new InteractiveWidget(this.field_M[var6], (WidgetEventListener) (this));

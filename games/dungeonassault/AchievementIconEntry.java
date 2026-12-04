@@ -71,12 +71,12 @@ final class AchievementIconEntry extends IntrusiveNode {
                                 if (null == RegistrationAgreementPane.field_R) {
                                   var4 = param2 ? 1 : 0;
                                   AsyncUrlDownload.field_d = false;
-                                  a.a(320, IntrusiveNode.field_c.field_N, IntrusiveNode.field_c, true, var4 != 0, 8, 240, 2, 8, IntrusiveNode.field_c.field_E + IntrusiveNode.field_c.field_N, (RgbSprite[]) null, (RgbSprite[]) null);
+                                  IntegerListNode.a(320, IntrusiveNode.field_c.field_N, IntrusiveNode.field_c, true, var4 != 0, 8, 240, 2, 8, IntrusiveNode.field_c.field_E + IntrusiveNode.field_c.field_N, (RgbSprite[]) null, (RgbSprite[]) null);
                                   if (null != RegistrationAgreementPane.field_R) {
-                                    i.field_A.requestCursorVisibility((java.awt.Component) ((Object) RegistrationAgreementPane.field_R), (byte) 101, false);
+                                    SavedRasterState.field_A.requestCursorVisibility((java.awt.Component) ((Object) RegistrationAgreementPane.field_R), (byte) 101, false);
                                   }
                                 } else {
-                                  ib.exitFullscreen(930);
+                                  DungeonGridDimensions.exitFullscreen(930);
                                 }
                               } else {
                                 if (11 == var4) {
@@ -84,7 +84,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                                     AccountRequestState.a((byte) 37);
                                     if (ik.field_e != null) {
                                       ik.field_e.leaveRaidScreen(17158, param2);
-                                      gh.field_f = true;
+                                      DungeonRoomDefinitions.field_f = true;
                                     }
                                   }
                                 } else {
@@ -103,7 +103,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                                               DungeonImageButton.switchDungeonScreen(Bzip2State.field_z, 0, 13, false);
                                             } else {
                                               if (var4 == 22) {
-                                                if (ak.field_o[0] <= gm.field_d.field_m) {
+                                                if (ak.field_o[0] <= DungeonProfileState.field_d.field_m) {
                                                   ka.a(1);
                                                 }
                                               } else {
@@ -130,7 +130,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                                           }
                                         }
                                       } else {
-                                        if (-1 + kd.field_e.length > mo.field_e) {
+                                        if (-1 + DungeonAssetInitialization.field_e.length > mo.field_e) {
                                           IntrusiveDeque.a(20631, 1 + mo.field_e);
                                         }
                                       }
@@ -256,7 +256,7 @@ final class AchievementIconEntry extends IntrusiveNode {
             if (WeightedCacheEntry.field_x >= am.field_c) {
               DungeonTileState.field_n = DisplayNameAvailabilityCheck.field_f;
               WeightedCacheEntry.field_x = WeightedCacheEntry.field_x - am.field_c;
-              if (oo.field_a) {
+              if (SoundEffectVolumeSettings.field_a) {
                 DisplayNameAvailabilityCheck.field_f = DisplayNameAvailabilityCheck.field_f + 1;
                 if (DisplayNameAvailabilityCheck.field_f >= var2_int) {
                   DisplayNameAvailabilityCheck.field_f = DisplayNameAvailabilityCheck.field_f - var2_int;
@@ -269,7 +269,7 @@ final class AchievementIconEntry extends IntrusiveNode {
               }
             }
             if (am.field_g < WeightedCacheEntry.field_x) {
-              oo.field_a = true;
+              SoundEffectVolumeSettings.field_a = true;
             }
           }
           if (DelegatingCanvas.field_c != null) {
@@ -281,12 +281,12 @@ final class AchievementIconEntry extends IntrusiveNode {
               if (-DelegatingCanvas.field_c.field_y + 269 < SoundCache.field_c &&
                 SoundCache.field_c < 269) {
                 WeightedCacheEntry.field_x = am.field_c;
-                oo.field_a = false;
+                SoundEffectVolumeSettings.field_a = false;
                 var4 = 1;
               }
               if (586 < SoundCache.field_c &&
                 DelegatingCanvas.field_c.field_y + 586 > SoundCache.field_c) {
-                oo.field_a = true;
+                SoundEffectVolumeSettings.field_a = true;
                 WeightedCacheEntry.field_x = am.field_c;
                 var4 = 1;
               }
@@ -358,24 +358,24 @@ final class AchievementIconEntry extends IntrusiveNode {
             uj.a(var2.field_n, 95);
           }
           if (DebouncedFieldValidator.field_e != null &&
-            gn.field_h == 20 &&
+            TutorialMessagePage.field_h == 20 &&
             param0 != null) {
             DebouncedFieldValidator.field_e.showTooltipInDisplay(param1 + 21, param0);
           }
           if (null == DebouncedFieldValidator.field_e) {
-            gn.field_h = 0;
-            DebouncedFieldValidator.field_e = rb.field_O;
+            TutorialMessagePage.field_h = 0;
+            DebouncedFieldValidator.field_e = CheckboxWidget.field_O;
           } else {
-            if (rb.field_O != DebouncedFieldValidator.field_e) {
+            if (CheckboxWidget.field_O != DebouncedFieldValidator.field_e) {
               DebouncedFieldValidator.field_e = null;
               ByteStorage.field_e = null;
             }
-            gn.field_h = gn.field_h + 1;
+            TutorialMessagePage.field_h = TutorialMessagePage.field_h + 1;
           }
           if (param1 != -21) {
             field_m = (boolean[]) null;
           }
-          rb.field_O = null;
+          CheckboxWidget.field_O = null;
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "hm.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

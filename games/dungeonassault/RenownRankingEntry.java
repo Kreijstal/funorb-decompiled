@@ -24,9 +24,9 @@ final class RenownRankingEntry {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        ao var4_ref_ao = null;
+        DeferredGamePacket var4_ref_ao = null;
         int var4 = 0;
-        ao var5 = null;
+        DeferredGamePacket var5 = null;
         int var7 = 0;
         int[] var8 = null;
         var7 = DungeonAssault.field_K;
@@ -38,10 +38,10 @@ final class RenownRankingEntry {
             var8 = (int[]) null;
             RenownRankingEntry.a((int[]) null, -88);
           }
-          var2_long = kd.correctedCurrentTimeMillis(-2456);
+          var2_long = DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
           if (pm.field_p != 0 &&
-            0 > pp.field_J) {
-            var4_ref_ao = (ao) (MouseWheelInput.field_e.beginBackward(-24172));
+            0 > MultiStateSpriteButton.field_J) {
+            var4_ref_ao = (DeferredGamePacket) (MouseWheelInput.field_e.beginBackward(-24172));
             if (var4_ref_ao != null &&
               var2_long > var4_ref_ao.field_l) {
               var4_ref_ao.unlink(false);
@@ -58,14 +58,14 @@ final class RenownRankingEntry {
             }
           }
           while (true) {
-            if (pp.field_J < 0) {
+            if (MultiStateSpriteButton.field_J < 0) {
               IntHashTable.field_c.position = 0;
               if (!DraggableWidgetContainer.a(-12929, 1)) {
                 return false;
               }
-              pp.field_J = IntHashTable.field_c.readCipheredByte(255);
+              MultiStateSpriteButton.field_J = IntHashTable.field_c.readCipheredByte(255);
               IntHashTable.field_c.position = 0;
-              nj.field_b = param0[pp.field_J];
+              nj.field_b = param0[MultiStateSpriteButton.field_J];
             }
             if (!AccountNameAvailabilityValidator.d((byte) -117)) {
               return false;
@@ -74,8 +74,8 @@ final class RenownRankingEntry {
               ProxyAuthenticationRequiredException.field_f = RaidEncounterDialog.field_E;
               RaidEncounterDialog.field_E = SpriteGeometry.field_C;
               SpriteGeometry.field_C = hc.field_c;
-              hc.field_c = pp.field_J;
-              pp.field_J = -1;
+              hc.field_c = MultiStateSpriteButton.field_J;
+              MultiStateSpriteButton.field_J = -1;
               return true;
             }
             var4 = pm.field_p;
@@ -85,12 +85,12 @@ final class RenownRankingEntry {
                 var4 = 0;
               }
             }
-            var5 = new ao((long)var4 + var2_long, pp.field_J, new byte[nj.field_b]);
+            var5 = new DeferredGamePacket((long)var4 + var2_long, MultiStateSpriteButton.field_J, new byte[nj.field_b]);
             for (var6 = 0; nj.field_b > var6; var6++) {
               var5.field_m[var6] = IntHashTable.field_c.payload[var6];
             }
             MouseWheelInput.field_e.addFirst(var5, false);
-            pp.field_J = -1;
+            MultiStateSpriteButton.field_J = -1;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

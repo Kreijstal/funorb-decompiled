@@ -9,7 +9,7 @@ final class HorizontalScrollbar extends DungeonWidget {
     int field_G;
     int field_F;
     private int field_D;
-    static wh field_B;
+    static VolumeAdjustedMusicTrack field_B;
 
     final void resizeWidget(boolean param0, int param1, int param2) {
         if (param1 < 67) {
@@ -26,43 +26,43 @@ final class HorizontalScrollbar extends DungeonWidget {
         if (param0 < 65536) {
           if (param0 < 256) {
             if (0 <= param0) {
-              return i.field_u[param0] >> 8;
+              return SavedRasterState.field_u[param0] >> 8;
             }
             return -1;
           }
           if (param0 < 4096) {
             if (1024 <= param0) {
-              return i.field_u[param0 >> 4] >> 10;
+              return SavedRasterState.field_u[param0 >> 4] >> 10;
             }
-            return i.field_u[param0 >> 2] >> 9;
+            return SavedRasterState.field_u[param0 >> 2] >> 9;
           }
           if (16384 <= param0) {
-            return i.field_u[param0 >> 8] >> 12;
+            return SavedRasterState.field_u[param0 >> 8] >> 12;
           }
-          return i.field_u[param0 >> 6] >> 11;
+          return SavedRasterState.field_u[param0 >> 6] >> 11;
         }
         if (16777216 > param0) {
           if (param0 < 1048576) {
             if (param0 < 262144) {
-              return i.field_u[param0 >> 10] >> 13;
+              return SavedRasterState.field_u[param0 >> 10] >> 13;
             }
-            return i.field_u[param0 >> 12] >> 14;
+            return SavedRasterState.field_u[param0 >> 12] >> 14;
           }
           if (param0 < 4194304) {
-            return i.field_u[param0 >> 14] >> 15;
+            return SavedRasterState.field_u[param0 >> 14] >> 15;
           }
-          return i.field_u[param0 >> 16] >> 16;
+          return SavedRasterState.field_u[param0 >> 16] >> 16;
         }
         if (param0 >= 268435456) {
           if (param0 >= 1073741824) {
-            return i.field_u[param0 >> 24] >> 20;
+            return SavedRasterState.field_u[param0 >> 24] >> 20;
           }
-          return i.field_u[param0 >> 22] >> 19;
+          return SavedRasterState.field_u[param0 >> 22] >> 19;
         }
         if (67108864 <= param0) {
-          return i.field_u[param0 >> 20] >> 18;
+          return SavedRasterState.field_u[param0 >> 20] >> 18;
         }
-        return i.field_u[param0 >> 18] >> 17;
+        return SavedRasterState.field_u[param0 >> 18] >> 17;
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -123,7 +123,7 @@ final class HorizontalScrollbar extends DungeonWidget {
           stackIn_12_0 = 0;
         }
         var6Lifetime3 = stackIn_12_0;
-        GrowableIntArray.a(4 + var5, im.field_m, var6Lifetime3 + (var4 + 10), (byte) 99);
+        GrowableIntArray.a(4 + var5, LinearSliderRenderer.field_m, var6Lifetime3 + (var4 + 10), (byte) 99);
         ValidationStatusWidget.field_W.draw(var4, var5);
         if (param1 != 8187) {
           field_C = (int[]) null;

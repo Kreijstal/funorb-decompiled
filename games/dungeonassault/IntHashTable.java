@@ -88,12 +88,12 @@ final class IntHashTable {
         var6 = DungeonAssault.field_K;
         try {
           NormalMappedRenderTargetStack.saveRenderTarget();
-          if (im.field_e == null) {
-            im.field_e = new RgbSprite(394, 296);
-            im.field_e.field_A = -8;
-            im.field_e.field_w = -8;
+          if (LinearSliderRenderer.field_e == null) {
+            LinearSliderRenderer.field_e = new RgbSprite(394, 296);
+            LinearSliderRenderer.field_e.field_A = -8;
+            LinearSliderRenderer.field_e.field_w = -8;
           }
-          im.field_e.bindAsRenderTarget();
+          LinearSliderRenderer.field_e.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
           for (var1_int = 0; var1_int < 7; var1_int++) {
             var2 = -19 + (-(var1_int * 27) + 189);
@@ -119,7 +119,7 @@ final class IntHashTable {
               var4Lifetime1 += 8;
             }
           }
-          SoftwareRasterizer.blurRectangle(2, 2, 0, 0, im.field_e.field_y, im.field_e.field_v);
+          SoftwareRasterizer.blurRectangle(2, 2, 0, 0, LinearSliderRenderer.field_e.field_y, LinearSliderRenderer.field_e.field_v);
           if (param0 != 8) {
             return;
           }
@@ -177,26 +177,26 @@ final class IntHashTable {
     final static void loadDungeonAudioEffects(int param0) {
         ProxySocketConnector.field_k = new SoundCache(GuestPlayConfirmationForm.field_W, DualLinkNode.field_r);
         BufferedRandomAccessFile.loadNamedSoundEffect(false, 30, "menu_select");
-        AnimatedTooltipDisplay.field_v = sh.a(-77, "da_ambience_drip", new int[]{110, 110, 110, 110, 140});
-        hp.field_c = sh.a(-95, "da_ambience_insect", new int[]{256, 256, 168});
-        Bzip2State.field_q = sh.a(param0 ^ -92, "da_door_open", new int[]{110, 100});
+        AnimatedTooltipDisplay.field_v = sh.loadNumberedSoundEffects(-77, "da_ambience_drip", new int[]{110, 110, 110, 110, 140});
+        RaiderTypeDefinitions.field_c = sh.loadNumberedSoundEffects(-95, "da_ambience_insect", new int[]{256, 256, 168});
+        Bzip2State.field_q = sh.loadNumberedSoundEffects(param0 ^ -92, "da_door_open", new int[]{110, 100});
         om.field_b = BufferedRandomAccessFile.loadNamedSoundEffect(false, 140, "da_ambience_burning_torches_loop_4000ms");
-        k.field_f = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "da_ambience_running_water_loop_1000ms");
+        TextTemplateBinding.field_f = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "da_ambience_running_water_loop_1000ms");
         MouseInput.field_f = BufferedRandomAccessFile.loadNamedSoundEffect(false, 51, "da_menu_fire");
         EmailFormatValidator.field_n = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "da_gold_stealing");
-        MarkerSliderWidget.field_O = sh.a(-62, "da_gold_bar", new int[]{125, 125, 125, 125});
+        MarkerSliderWidget.field_O = sh.loadNumberedSoundEffects(-62, "da_gold_bar", new int[]{125, 125, 125, 125});
         bc.field_b = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "da_dice_roll_dry");
-        ef.field_d = BufferedRandomAccessFile.loadNamedSoundEffect(false, 171, "da_hoardroom_angry_dragon");
-        u.field_T = new cf[9];
-        u.field_T[0] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "01-the land of dungaria");
-        u.field_T[1] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "02-once it was a battlefield");
-        u.field_T[2] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "03-the world itself was in danger");
-        u.field_T[3] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "04-now the dragons sleep");
-        u.field_T[4] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "05-but still they battle");
-        u.field_T[5] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "06-thru the life and death of others");
-        u.field_T[6] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "07-take upon yourself");
-        u.field_T[7] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "08-defend your hoard");
-        u.field_T[8] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "09-become the dragon king");
+        ConnectionStage.field_d = BufferedRandomAccessFile.loadNamedSoundEffect(false, 171, "da_hoardroom_angry_dragon");
+        RaiderTypeImageButton.field_T = new SoundEffect[9];
+        RaiderTypeImageButton.field_T[0] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "01-the land of dungaria");
+        RaiderTypeImageButton.field_T[1] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "02-once it was a battlefield");
+        RaiderTypeImageButton.field_T[2] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "03-the world itself was in danger");
+        RaiderTypeImageButton.field_T[3] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "04-now the dragons sleep");
+        RaiderTypeImageButton.field_T[4] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "05-but still they battle");
+        RaiderTypeImageButton.field_T[5] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "06-thru the life and death of others");
+        RaiderTypeImageButton.field_T[6] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "07-take upon yourself");
+        RaiderTypeImageButton.field_T[7] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "08-defend your hoard");
+        RaiderTypeImageButton.field_T[8] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "09-become the dragon king");
         ScrollableWidgetContainer.loadRaiderRevealAndDefeatAnimations("goblin_defeat", 139, 1, 31353, "goblin_runt_reveal", 136);
         GlowingOrbAnimation.loadRoomAnimationSet(256, 2, 256, -18228, "saurus");
         ScrollableWidgetContainer.loadRaiderRevealAndDefeatAnimations("goblin_defeat", 139, 3, 31353, "goblin_cleaver_reveal", 125);

@@ -15,15 +15,15 @@ final class ScreenWipeTransition {
     private int field_b;
     private int field_f;
 
-    final static bo findSocialContactByName(String param0, int param1) {
+    final static SocialContactNode findSocialContactByName(String param0, int param1) {
         String var2 = null;
-        bo var3 = null;
+        SocialContactNode var3 = null;
         String var4 = null;
         int var5 = 0;
         String var6 = null;
         CharSequence var7 = null;
         CharSequence var8 = null;
-        bo stackIn_18_0 = null;
+        SocialContactNode stackIn_18_0 = null;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -43,7 +43,7 @@ final class ScreenWipeTransition {
           if (var2 == null) {
             var2 = param0;
           }
-          var3 = (bo) (ClientWidgetTheme.field_p.findByKey((byte) 26, (long)var2.hashCode()));
+          var3 = (SocialContactNode) (ClientWidgetTheme.field_p.findByKey((byte) 26, (long)var2.hashCode()));
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_Hb);
             var4 = jm.normalizeDisplayName((byte) 59, var8);
@@ -54,7 +54,7 @@ final class ScreenWipeTransition {
               stackIn_18_0 = var3;
               return stackIn_18_0;
             }
-            var3 = (bo) (ClientWidgetTheme.field_p.nextEntryWithMatchingKey((byte) 72));
+            var3 = (SocialContactNode) (ClientWidgetTheme.field_p.nextEntryWithMatchingKey((byte) 72));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

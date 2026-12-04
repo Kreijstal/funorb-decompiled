@@ -75,9 +75,9 @@ class DungeonWidgetContainer extends DungeonWidget {
     final static String formatDungeonTimestamp(int param0, int param1) {
         if (param0 != 3) {
           field_F = (RgbSprite) null;
-          return k.a((byte) -122, 3, 3, param1);
+          return TextTemplateBinding.a((byte) -122, 3, 3, param1);
         }
-        return k.a((byte) -122, 3, 3, param1);
+        return TextTemplateBinding.a((byte) -122, 3, 3, param1);
     }
 
     final static void d(byte param0) {

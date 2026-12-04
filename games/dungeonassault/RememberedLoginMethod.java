@@ -23,8 +23,8 @@ final class RememberedLoginMethod {
     }
 
     final static void selectTutorialStep(DungeonWidget param0, byte param1, int param2) {
-        kd.field_c = param2;
-        uo.field_f = le.field_b[kd.field_c];
+        DungeonAssetInitialization.field_c = param2;
+        uo.field_f = DungeonTutorialPages.field_b[DungeonAssetInitialization.field_c];
         RaiderDetailsTooltip.field_d = 0;
         SecondaryNodeDequeIterator.field_l = param0;
         if (param1 < 40) {

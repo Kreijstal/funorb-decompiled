@@ -140,7 +140,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_e[var3Lifetime1] = mn.bitwiseXor(this.field_e[var3Lifetime1], gh.field_h[var4][nb.bitwiseAnd(255, (int)(this.field_c[nb.bitwiseAnd(7, var3Lifetime1 - var4)] >>> var5))]);
+              this.field_e[var3Lifetime1] = mn.bitwiseXor(this.field_e[var3Lifetime1], DungeonRoomDefinitions.field_h[var4][nb.bitwiseAnd(255, (int)(this.field_c[nb.bitwiseAnd(7, var3Lifetime1 - var4)] >>> var5))]);
               var5 -= 8;
               var4++;
             }
@@ -148,14 +148,14 @@ final class WhirlpoolHasher {
           for (var3Lifetime1Lifetime1 = 0; var3Lifetime1Lifetime1 < 8; var3Lifetime1Lifetime1++) {
             this.field_c[var3Lifetime1Lifetime1] = this.field_e[var3Lifetime1Lifetime1];
           }
-          this.field_c[0] = mn.bitwiseXor(this.field_c[0], gh.field_a[var2Lifetime2]);
+          this.field_c[0] = mn.bitwiseXor(this.field_c[0], DungeonRoomDefinitions.field_a[var2Lifetime2]);
           for (var3Lifetime1Lifetime2 = 0; var3Lifetime1Lifetime2 < 8; var3Lifetime1Lifetime2++) {
             this.field_e[var3Lifetime1Lifetime2] = this.field_c[var3Lifetime1Lifetime2];
             var7 = 0;
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (var7 < 8) {
-              this.field_e[var3Lifetime1Lifetime2] = mn.bitwiseXor(this.field_e[var3Lifetime1Lifetime2], gh.field_h[var7][nb.bitwiseAnd(255, (int)(this.field_f[nb.bitwiseAnd(7, var3Lifetime1Lifetime2 - var7)] >>> var5Lifetime1))]);
+              this.field_e[var3Lifetime1Lifetime2] = mn.bitwiseXor(this.field_e[var3Lifetime1Lifetime2], DungeonRoomDefinitions.field_h[var7][nb.bitwiseAnd(255, (int)(this.field_f[nb.bitwiseAnd(7, var3Lifetime1Lifetime2 - var7)] >>> var5Lifetime1))]);
               var5Lifetime1 -= 8;
               var7++;
             }
@@ -285,7 +285,7 @@ final class WhirlpoolHasher {
           }
           var2 = RenownRankingsScreen.field_s.beginBackward(param0 - 24180);
           while (var2 != null) {
-            hp.a(param1, (byte) 110);
+            RaiderTypeDefinitions.a(param1, (byte) 110);
             var2 = RenownRankingsScreen.field_s.nextBackward(param0 ^ 12);
           }
           return;

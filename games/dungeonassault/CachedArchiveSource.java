@@ -5,7 +5,7 @@ final class CachedArchiveSource extends ArchiveProvider {
     private SectorCacheStore field_D;
     static String field_v;
     private int field_w;
-    static pp field_A;
+    static MultiStateSpriteButton field_A;
     private int field_p;
     private ArchiveIndex field_y;
     private ArchiveNetworkClient field_t;
@@ -322,7 +322,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
         }
         if (this.field_k &&
-          kd.correctedCurrentTimeMillis(param0 ^ 9138) >= this.field_m) {
+          DungeonAssetInitialization.correctedCurrentTimeMillis(param0 ^ 9138) >= this.field_m) {
           var2 = (ArchiveRequest) (this.field_l.first(true));
           while (var2 != null) {
             if (!var2.field_v) {
@@ -337,7 +337,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             }
             var2 = (ArchiveRequest) (this.field_l.next(param0 + 15108));
           }
-          this.field_m = kd.correctedCurrentTimeMillis(-2456) + 1000L;
+          this.field_m = DungeonAssetInitialization.correctedCurrentTimeMillis(-2456) + 1000L;
         }
         if (param0 != -10790) {
           this.field_k = false;
@@ -504,14 +504,14 @@ final class CachedArchiveSource extends ArchiveProvider {
         if (!param0) {
           return;
         }
-        i var1 = (i) (SecondaryNodeDequeIterator.field_e.removeFirst(0));
+        SavedRasterState var1 = (SavedRasterState) (SecondaryNodeDequeIterator.field_e.removeFirst(0));
         if (var1 == null) {
           throw new IllegalStateException();
         }
         SoftwareRasterizer.setRasterBuffer(var1.field_j, var1.field_i, var1.field_q);
         SoftwareRasterizer.setClip(var1.field_m, var1.field_p, var1.field_z, var1.field_k);
         var1.field_j = null;
-        cd.field_g.addFirst(var1, !param0 ? true : false);
+        LoginIdentifier.field_g.addFirst(var1, !param0 ? true : false);
     }
 
     public static void clearStaticReferences(boolean param0) {
