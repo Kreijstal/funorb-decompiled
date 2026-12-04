@@ -26,7 +26,7 @@ final class wn extends AnimationNode {
 
     final boolean isFinished(byte param0) {
         if (this.field_n == 0) {
-          this.field_o.a(this.field_m, 97, this.field_k);
+          this.field_o.queueFloatingCreatureText(this.field_m, 97, this.field_k);
         }
         int var2 = 122 % ((param0 - 71) / 47);
         int fieldTemp$0 = this.field_n + 1;

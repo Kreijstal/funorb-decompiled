@@ -118,7 +118,7 @@ final class vda {
           var19 = (-3 + (var7 << 1)) * var11;
           var20 = var17 * (1 + var6_int);
           if (SpriteTileOperator.field_q <= param2 &&
-            ha.field_n >= param2) {
+            GreenCreatureParticleBurst.field_n >= param2) {
             var22 = IntHashTable.a(DualLinkNode.field_l, param3 + param5, SnowAnimation.field_x, 0);
             var23 = IntHashTable.a(DualLinkNode.field_l, param5 - param3, SnowAnimation.field_x, 0);
             hba.a(param1, var23, tj.field_b[param2], 7, var22);
@@ -154,7 +154,7 @@ final class vda {
             if (var23Lifetime1 < SpriteTileOperator.field_q) {
               continue;
             }
-            if (ha.field_n < var22Lifetime1) {
+            if (GreenCreatureParticleBurst.field_n < var22Lifetime1) {
               continue;
             }
             var24 = IntHashTable.a(DualLinkNode.field_l, var6_int + param5, SnowAnimation.field_x, 0);
@@ -162,7 +162,7 @@ final class vda {
             if (var22Lifetime1 >= SpriteTileOperator.field_q) {
               hba.a(param1, var25, tj.field_b[var22Lifetime1], 7, var24);
             }
-            if (var23Lifetime1 > ha.field_n) {
+            if (var23Lifetime1 > GreenCreatureParticleBurst.field_n) {
               continue;
             }
             hba.a(param1, var25, tj.field_b[var23Lifetime1], 7, var24);

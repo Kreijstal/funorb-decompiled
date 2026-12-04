@@ -110,15 +110,15 @@ final class CreaturePoseEffect extends EventEffect {
             PlaceCreatureEffect.field_j.field_p = 0;
             var6 = PlaceCreatureEffect.field_j;
             var6.field_sb = 0;
-            cw.field_yb.field_p = 0;
-            var7 = cw.field_yb;
+            VerticalScrollbar.field_yb.field_p = 0;
+            var7 = VerticalScrollbar.field_yb;
             var7.field_sb = 0;
             if (!ZombiesEvent.d(-119)) {
               var9_ref_String = SnowAnimation.field_w.field_Jb;
               GzipDecompressor.field_a.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var9_ref_String}, HomingMissileSpecial.field_r).toUpperCase();
-              cw.field_yb.setBounds(40, 31407, ho.field_g.field_sb, 0, -40 + ho.field_g.field_p);
-              cw.field_yb.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var9_ref_String}, ne.field_n);
-              var8 = cw.field_yb;
+              VerticalScrollbar.field_yb.setBounds(40, 31407, ho.field_g.field_sb, 0, -40 + ho.field_g.field_p);
+              VerticalScrollbar.field_yb.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var9_ref_String}, ne.field_n);
+              var8 = VerticalScrollbar.field_yb;
               decompiledFrameRemainder1 = (var19 != 0);
             }
             if (decompiledFrameRemainder1) {

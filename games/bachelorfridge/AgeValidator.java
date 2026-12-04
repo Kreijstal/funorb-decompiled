@@ -84,7 +84,7 @@ final class AgeValidator extends TextFieldValidator {
           if (this.getValidationStatus(param1, false) != FoodShopPanel.field_f) {
             return null;
           }
-          stackIn_3_0 = ug.field_k;
+          stackIn_3_0 = BacteriumHorizontalSlideAnimation.field_k;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

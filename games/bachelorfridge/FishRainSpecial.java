@@ -150,13 +150,13 @@ final class FishRainSpecial extends SpecialOrder {
           }
           ((BinaryBitmapFont) (Object) stackIn_15_0).drawCentred(stackIn_15_1, stackIn_15_2, stackIn_15_3, stackIn_16_4, -1);
           WidgetWrapper.field_z.drawCentred(ow.field_n, 530, 446, 16204, -1);
-          ug.field_q.drawComponentTree(true, param1 + 7766);
+          BacteriumHorizontalSlideAnimation.field_q.drawComponentTree(true, param1 + 7766);
           if (null != qg.field_b.children) {
-            SoftwareRasterizer.setClip(ug.field_q.field_kb, ug.field_q.field_rb, ug.field_q.field_sb + ug.field_q.field_kb, ug.field_q.field_p + ug.field_q.field_rb);
+            SoftwareRasterizer.setClip(BacteriumHorizontalSlideAnimation.field_q.field_kb, BacteriumHorizontalSlideAnimation.field_q.field_rb, BacteriumHorizontalSlideAnimation.field_q.field_sb + BacteriumHorizontalSlideAnimation.field_q.field_kb, BacteriumHorizontalSlideAnimation.field_q.field_p + BacteriumHorizontalSlideAnimation.field_q.field_rb);
             var2 = (kr) (qg.field_b.children.beginForward((byte) 90));
             while (var2 != null) {
-              TileCaptureFlash.field_g.drawText(Integer.toString(var2.field_yb.field_g), ug.field_q.field_kb - (-var2.field_kb - 28), qg.field_b.field_rb + 32 + (ug.field_q.field_rb + var2.field_rb), 16777215, -1);
-              WidgetWrapper.field_z.drawText(Integer.toString(var2.field_yb.field_g), 28 + var2.field_kb + ug.field_q.field_kb, qg.field_b.field_rb + (32 + (var2.field_rb + ug.field_q.field_rb)), 65793, -1);
+              TileCaptureFlash.field_g.drawText(Integer.toString(var2.field_yb.field_g), BacteriumHorizontalSlideAnimation.field_q.field_kb - (-var2.field_kb - 28), qg.field_b.field_rb + 32 + (BacteriumHorizontalSlideAnimation.field_q.field_rb + var2.field_rb), 16777215, -1);
+              WidgetWrapper.field_z.drawText(Integer.toString(var2.field_yb.field_g), 28 + var2.field_kb + BacteriumHorizontalSlideAnimation.field_q.field_kb, qg.field_b.field_rb + (32 + (var2.field_rb + BacteriumHorizontalSlideAnimation.field_q.field_rb)), 65793, -1);
               var2 = (kr) (qg.field_b.children.nextForward(0));
             }
             SoftwareRasterizer.resetClip();

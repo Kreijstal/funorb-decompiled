@@ -19,7 +19,7 @@ final class jka extends pu {
             TileEffectAnimation.a(param0, 127, param4, param7, param1, param3, param2, param6);
             return;
           }
-          if (ha.field_n >= param4) {
+          if (GreenCreatureParticleBurst.field_n >= param4) {
             SuperSpeedEvent.a(param2, param1, param3, param4, -1, param6, param0, param7);
             return;
           }
@@ -38,7 +38,7 @@ final class jka extends pu {
           TileEffectAnimation.a(param0, 127, param4, param7, param1, param3, param2, param6);
           return;
         }
-        if (ha.field_n >= param4) {
+        if (GreenCreatureParticleBurst.field_n >= param4) {
           SuperSpeedEvent.a(param2, param1, param3, param4, -1, param6, param0, param7);
           return;
         }

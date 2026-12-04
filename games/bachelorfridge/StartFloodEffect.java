@@ -330,9 +330,9 @@ final class StartFloodEffect extends EventEffect {
               var5Lifetime3 = var5Lifetime3 + cba.field_d;
               var8Lifetime1 = mg.field_k - (var7Lifetime2 >> 1);
               a.field_m[var4Lifetime3] = new int[4];
-              a.field_m[var4Lifetime3][0] = -vt.field_k + var8Lifetime1;
+              a.field_m[var4Lifetime3][0] = -CreatureSpriteParticleEmitter.field_k + var8Lifetime1;
               a.field_m[var4Lifetime3][1] = var5Lifetime3;
-              a.field_m[var4Lifetime3][2] = var7Lifetime2 + (vt.field_k << 1);
+              a.field_m[var4Lifetime3][2] = var7Lifetime2 + (CreatureSpriteParticleEmitter.field_k << 1);
               a.field_m[var4Lifetime3][3] = (um.field_d << 1) + DialogMessagePane.field_D;
               var5Lifetime3 = var5Lifetime3 + (DialogMessagePane.field_D + cba.field_d + (um.field_d << 1));
             }

@@ -67,7 +67,7 @@ final class ShieldAnimation extends EventAnimation {
           cba.field_d = param2;
           int var6_int = 68 % ((param5 - 1) / 47);
           um.field_d = param4;
-          vt.field_k = param3;
+          CreatureSpriteParticleEmitter.field_k = param3;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "nna.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }

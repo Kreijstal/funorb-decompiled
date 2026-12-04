@@ -319,7 +319,7 @@ final class MoveInfoPanel {
                   (this.field_m.field_Z == null ||
                   this.field_m.field_Z.moveId == var8.field_zb)) {
                   if (var8.field_xb > 2) {
-                    stackIn_48_0 = vma.field_j[var8.field_xb - 3];
+                    stackIn_48_0 = BacteriumFoodContactAnimation.field_j[var8.field_xb - 3];
                     stackIn_48_1 = var8.field_kb + (this.field_d.field_kb - 19);
                     stackIn_48_2 = -9 + this.field_d.field_rb + var8.field_rb;
                     stackIn_48_3 = this.field_b;
@@ -345,7 +345,7 @@ final class MoveInfoPanel {
                   if (var8.field_xb <= 2) {
                     bfa.field_b[var8.field_xb].drawGrayRampTinted(-10 + this.field_d.field_kb + var8.field_kb, this.field_d.field_rb + var8.field_rb - 9, 12889);
                   } else {
-                    vma.field_j[-3 + var8.field_xb].drawGrayRampTinted(this.field_d.field_kb + (var8.field_kb - 19), -9 + (var8.field_rb + this.field_d.field_rb), 12889);
+                    BacteriumFoodContactAnimation.field_j[-3 + var8.field_xb].drawGrayRampTinted(this.field_d.field_kb + (var8.field_kb - 19), -9 + (var8.field_rb + this.field_d.field_rb), 12889);
                   }
                 }
                 if (var8.field_zb == -1) {
@@ -921,8 +921,8 @@ final class MoveInfoPanel {
           stackIn_53_1 = hh.field_b[var9];
         }
         stackIn_52_0.field_v = stackIn_53_1;
-        this.field_g[param5].field_kb = gja.field_k[param2 - 1][param5][0];
-        this.field_g[param5].field_rb = gja.field_k[-1 + param2][param5][1];
+        this.field_g[param5].field_kb = DirectionalCreatureSpriteReveal.field_k[param2 - 1][param5][0];
+        this.field_g[param5].field_rb = DirectionalCreatureSpriteReveal.field_k[-1 + param2][param5][1];
         stackIn_55_0 = this.field_g[param5];
         stackIn_56_1 = (var10 == 0) ? false : true;
         stackIn_55_0.field_yb = stackIn_56_1;

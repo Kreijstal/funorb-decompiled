@@ -318,7 +318,7 @@ final class ResourceArchive {
                   var18 = var34[var17];
                 }
                 if (this.field_e == 0) {
-                  var7[var18] = ug.storeBytes(false, var39[var17], -19524);
+                  var7[var18] = BacteriumHorizontalSlideAnimation.storeBytes(false, var39[var17], -19524);
                 } else {
                   var7[var18] = var39[var17];
                 }
@@ -334,7 +334,7 @@ final class ResourceArchive {
               var7[var11] = var36;
               return true;
             }
-            var7[var11] = ug.storeBytes(false, var43, -19524);
+            var7[var11] = BacteriumHorizontalSlideAnimation.storeBytes(false, var43, -19524);
           }
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -726,7 +726,7 @@ final class ResourceArchive {
         if (this.field_g) {
           this.field_c[param0] = this.field_a.takeGroupData((byte) 112, param0);
         } else {
-          this.field_c[param0] = ug.storeBytes(false, this.field_a.takeGroupData((byte) 101, param0), -19524);
+          this.field_c[param0] = BacteriumHorizontalSlideAnimation.storeBytes(false, this.field_a.takeGroupData((byte) 101, param0), -19524);
         }
     }
 

@@ -184,7 +184,7 @@ final class pt implements WidgetRenderer {
                   var25Lifetime1 = param2.field_D[var23Lifetime2];
                   var26Lifetime1 = param2.field_L[var23Lifetime2];
                   fm.field_f[var23Lifetime2] = (var25Lifetime1 * var15 + (var24Lifetime1 * var12 + var18 * var26Lifetime1) >> 16) + var9;
-                  ha.field_m[var23Lifetime2] = var10 + (var13 * var24Lifetime1 + var16 * var25Lifetime1 + var19 * var26Lifetime1 >> 16);
+                  GreenCreatureParticleBurst.field_m[var23Lifetime2] = var10 + (var13 * var24Lifetime1 + var16 * var25Lifetime1 + var19 * var26Lifetime1 >> 16);
                   FishRainSpecial.field_p[var23Lifetime2] = var11 + (var26Lifetime1 * var20 + var24Lifetime1 * var14 + var17 * var25Lifetime1 >> 16);
                   var24Lifetime1 = param2.field_M[var23Lifetime2];
                   var25Lifetime1 = param2.field_j[var23Lifetime2];

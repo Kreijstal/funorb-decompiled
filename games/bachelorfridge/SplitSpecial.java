@@ -32,7 +32,7 @@ final class SplitSpecial extends SpecialOrder {
 
     final static nea b(int param0, int param1, boolean param2) {
         nea stackIn_3_0 = null;
-        sga stackIn_7_0;
+        VerticalScrollPane stackIn_7_0;
         int stackIn_7_1;
         int stackIn_7_2;
         int stackIn_7_3;
@@ -79,7 +79,7 @@ final class SplitSpecial extends SpecialOrder {
           stackIn_7_3 = (rg.field_h * 3 + 6) * param1;
           stackIn_8_4 = (bga.field_m == rba.field_a.field_xb);
           boolean decompiledFrameRemainder0 = true;
-          var3_int = ((sga) (Object) stackIn_7_0).a(stackIn_7_1, stackIn_7_2, stackIn_7_3, stackIn_8_4, param2, true) ? 1 : 0;
+          var3_int = ((VerticalScrollPane) (Object) stackIn_7_0).handleVerticalScrollInput(stackIn_7_1, stackIn_7_2, stackIn_7_3, stackIn_8_4, param2, true) ? 1 : 0;
           var4 = rba.field_a.field_wb.children;
           var5 = null;
           if (um.field_c == 2) {

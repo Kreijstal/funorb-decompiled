@@ -23,7 +23,7 @@ final class ActorAnimation extends AnimationNode {
         if (param2 < 87) {
           field_m = (Sprite[]) null;
           if (null != da.field_d) {
-            da.field_d.a((byte) -120, param3, param3, param1 - FullHealAnimation.field_x, param1, param4);
+            da.field_d.layoutQuickChatMenu((byte) -120, param3, param3, param1 - FullHealAnimation.field_x, param1, param4);
             return;
           }
           return;
@@ -31,7 +31,7 @@ final class ActorAnimation extends AnimationNode {
         if (null == da.field_d) {
           return;
         }
-        da.field_d.a((byte) -120, param3, param3, param1 - FullHealAnimation.field_x, param1, param4);
+        da.field_d.layoutQuickChatMenu((byte) -120, param3, param3, param1 - FullHealAnimation.field_x, param1, param4);
     }
 
     private final void a(int param0, byte param1, int param2, BattleScreen param3) {

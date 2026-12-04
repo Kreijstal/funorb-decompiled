@@ -35,7 +35,7 @@ final class bq extends BoardTile {
           if (vs.a(param1 - 20165, param2, param0)) {
             return false;
           }
-          if (cw.a(param0, param2, true)) {
+          if (VerticalScrollbar.containsNameVariant(param0, param2, true)) {
             return false;
           }
           if (!db.a(param2, param0, false)) {

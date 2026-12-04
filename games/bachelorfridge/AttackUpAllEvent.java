@@ -55,7 +55,7 @@ final class AttackUpAllEvent extends SpecialEvent {
             AttackUpAllEvent.d(26);
           }
           for (var1_int = 0; 9 > var1_int; var1_int++) {
-            vma.a((byte) -103, var1_int);
+            BacteriumFoodContactAnimation.a((byte) -103, var1_int);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

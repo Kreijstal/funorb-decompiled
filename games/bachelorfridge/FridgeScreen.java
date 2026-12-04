@@ -159,7 +159,7 @@ final class FridgeScreen {
           var8.a(128, param1);
           var8 = (es) (this.field_q.nextForward(0));
         }
-        gba.field_xb.draw(10 + param1, 75);
+        AxisScrollbar.field_xb.draw(10 + param1, 75);
         TeleportAnimation.field_v.draw(param1 + 14, 79);
         stackIn_5_0 = pja.field_b;
         if (-1 + this.field_m.countWithOffset(0) == -1) {
@@ -570,7 +570,7 @@ final class FridgeScreen {
               !AccountRequestState.field_a) {
               this.field_f = new mj(100, 150, 440, 160, DamageEffect.field_i);
             } else {
-              this.field_f = new mj(100, 150, 440, 160, vu.field_o);
+              this.field_f = new mj(100, 150, 440, 160, BacteriumBubbleAnimation.field_o);
             }
           }
           Crc32Table.a(37, (byte) -115);

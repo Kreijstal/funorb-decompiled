@@ -53,7 +53,7 @@ final class fa extends TileEffect {
         boolean stackIn_41_1 = false;
         BitPacketBuffer var3;
         BitPacketBuffer var3Lifetime1;
-        ah.a(640 + SoftwareRasterizer.field_i >> 1, (byte) 106, 0, SoftwareRasterizer.field_i - 640 >> 1, SoftwareRasterizer.field_c);
+        DirectionalCreatureParticleTrail.a(640 + SoftwareRasterizer.field_i >> 1, (byte) 106, 0, SoftwareRasterizer.field_i - 640 >> 1, SoftwareRasterizer.field_c);
         if (0 < CrossedSineBandsOperator.field_q) {
           if (nda.field_l != null) {
             nda.field_l.drawOpaque(MoveInfoPanel.field_e.field_kb, 0);

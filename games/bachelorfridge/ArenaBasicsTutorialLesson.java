@@ -14,7 +14,7 @@ final class ArenaBasicsTutorialLesson extends TutorialLesson {
 
     final static void a(String param0, float param1, int param2) {
         try {
-          qd.field_q = param1;
+          BacteriumVerticalSlideAnimation.field_q = param1;
           MassPoisonSpecial.field_p = param0;
           if (param2 < 114) {
             ArenaBasicsTutorialLesson.releaseStatics(124);

@@ -188,7 +188,7 @@ final class mma {
               if (ri.field_a == 7) {
                 ri.field_a = 3;
               }
-              vt.field_m = BrickPatternOperator.field_m.readString(81);
+              CreatureSpriteParticleEmitter.field_m = BrickPatternOperator.field_m.readString(81);
               DiskCacheRequest.field_x = false;
               stackIn_94_0 = ri.field_a;
               return stackIn_94_0;
@@ -197,9 +197,9 @@ final class mma {
             if (null == dma.field_b) {
               if (DiskCacheRequest.field_x) {
                 if (TileOperator.e(-9109) <= 30000L) {
-                  vt.field_m = qd.field_n;
+                  CreatureSpriteParticleEmitter.field_m = BacteriumVerticalSlideAnimation.field_n;
                 } else {
-                  vt.field_m = nca.field_b;
+                  CreatureSpriteParticleEmitter.field_m = nca.field_b;
                 }
                 DiskCacheRequest.field_x = false;
                 stackIn_102_0 = 3;

@@ -347,10 +347,10 @@ final class ba extends mv {
           var5.field_s.applyMoveCooldown(this.field_o.moveId, (byte) -87);
           this.field_j = 25;
           if (this.field_o.field_r) {
-            var5.a(16777152, 54, m.field_c);
+            var5.queueFloatingCreatureText(16777152, 54, m.field_c);
           } else {
             if (this.field_o.field_n) {
-              var5.a(16761024, 89, PerlinNoiseOperator.field_o);
+              var5.queueFloatingCreatureText(16761024, 89, PerlinNoiseOperator.field_o);
             } else {
               if (!this.field_o.field_t) {
                 al.a(-115, this.field_o.moveId);
@@ -359,7 +359,7 @@ final class ba extends mv {
                 this.field_q = new MoveEventAnimation(this.field_p, this.field_o.creature, this.field_o.moveId, this.field_o.field_q, this.field_o.field_w, false);
                 this.addChild(27799, this.field_q);
               } else {
-                var5.a(16761024, 41, MoveCreatureEffect.field_j);
+                var5.queueFloatingCreatureText(16761024, 41, MoveCreatureEffect.field_j);
               }
             }
           }
@@ -428,12 +428,12 @@ final class ba extends mv {
               if ((this.field_o.moveId == 74 ||
                 this.field_o.moveId == 75 ||
                 this.field_o.moveId == 76)) {
-                this.field_p.field_fb.addLast(new gja(this.field_p, var7, this.field_o.field_q), true);
+                this.field_p.field_fb.addLast(new DirectionalCreatureSpriteReveal(this.field_p, var7, this.field_o.field_q), true);
               }
               decompiledFrameRemainder0 = false;
             }
             else {
-              this.field_p.field_fb.addLast(new ha(this.field_p, var7), true);
+              this.field_p.field_fb.addLast(new GreenCreatureParticleBurst(this.field_p, var7), true);
             }
           }
         }

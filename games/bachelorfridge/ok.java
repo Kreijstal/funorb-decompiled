@@ -8,7 +8,7 @@ final class ok extends UiComponent {
     static byte[][] field_zb;
     UiComponent field_yb;
     static int field_Bb;
-    sga field_xb;
+    VerticalScrollPane field_xb;
     UiComponent field_Ab;
 
     final static boolean a(CharSequence param0, char param1, byte param2) {
@@ -64,11 +64,11 @@ final class ok extends UiComponent {
         this(param0, param1, param1.field_xb.field_wb, param1.field_xb.field_xb, param1.field_Ab, param2, param3);
     }
 
-    ok(long param0, UiComponent param1, UiComponent param2, cw param3, UiComponent param4, String param5, String param6) {
+    ok(long param0, UiComponent param1, UiComponent param2, VerticalScrollbar param3, UiComponent param4, String param5, String param6) {
         super(param0, param1);
         try {
           this.field_wb = new UiComponent(0L, (UiComponent) null);
-          this.field_xb = new sga(0L, this.field_wb, param2, param3);
+          this.field_xb = new VerticalScrollPane(0L, this.field_wb, param2, param3);
           this.field_Ab = new UiComponent(0L, param4);
           this.field_yb = new UiComponent(0L, param4);
           this.field_Ab.field_Z = param5;
@@ -97,7 +97,7 @@ final class ok extends UiComponent {
     final void a(byte param0, int param1, int param2, int param3) {
         int var5 = (param3 + this.field_sb) / 2;
         int var6 = this.field_p - param2;
-        this.field_xb.a((byte) -58, -param3 + var6, 0, 0, this.field_sb, param1, param3);
+        this.field_xb.layoutVerticalScrollPane((byte) -58, -param3 + var6, 0, 0, this.field_sb, param1, param3);
         this.field_Ab.field_p = param2;
         this.field_Ab.field_sb = var5 - param3;
         this.field_Ab.field_rb = var6;
@@ -163,7 +163,7 @@ final class ok extends UiComponent {
           ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
-        if (param0 > ha.field_n) {
+        if (param0 > GreenCreatureParticleBurst.field_n) {
           ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
@@ -171,7 +171,7 @@ final class ok extends UiComponent {
           ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
-        if (ha.field_n < param3) {
+        if (GreenCreatureParticleBurst.field_n < param3) {
           ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
@@ -179,7 +179,7 @@ final class ok extends UiComponent {
           ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
-        if (param7 > ha.field_n) {
+        if (param7 > GreenCreatureParticleBurst.field_n) {
           ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
@@ -187,7 +187,7 @@ final class ok extends UiComponent {
           ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
-        if (ha.field_n < param2) {
+        if (GreenCreatureParticleBurst.field_n < param2) {
           ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }

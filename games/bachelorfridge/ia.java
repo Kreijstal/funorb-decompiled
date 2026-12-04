@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ia extends pv {
+final class ia extends BacteriumAnimation {
     static String[] field_j;
     static Random field_k;
 
@@ -18,7 +18,7 @@ final class ia extends pv {
         field_k = null;
     }
 
-    final boolean b(boolean param0) {
+    final boolean advanceBacteriumAnimation(boolean param0) {
         int fieldTemp$0 = this.field_g + 1;
         this.field_g = this.field_g + 1;
         if (!(fieldTemp$0 <= this.d(300))) {

@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vt extends tia {
+final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
     static int field_k;
     static String field_m;
     static int[] field_l;
     private IntrusiveDeque field_j;
     private Sprite[] field_i;
 
-    final static void a(sga param0, int param1, int param2, boolean param3, int param4) {
+    final static void a(VerticalScrollPane param0, int param1, int param2, boolean param3, int param4) {
         int var27_int = 0;
-        sga stackIn_40_0;
+        VerticalScrollPane stackIn_40_0;
         int stackIn_40_1;
         int stackIn_40_2;
         int stackIn_40_3;
@@ -121,12 +121,12 @@ final class vt extends tia {
               }
             }
           }
-          stackIn_40_0 = (sga) (param0);
+          stackIn_40_0 = (VerticalScrollPane) (param0);
           stackIn_40_1 = 4 + rg.field_h * 2;
           stackIn_40_2 = 2;
           stackIn_40_3 = (rg.field_h * 4 + 8) * param4;
           stackIn_41_4 = (bga.field_m == param0);
-          stackIn_44_0 = (!((sga) (Object) stackIn_40_0).a(stackIn_40_1, stackIn_40_2, stackIn_40_3, stackIn_41_4, param3, true)) ? 0 : 1;
+          stackIn_44_0 = (!((VerticalScrollPane) (Object) stackIn_40_0).handleVerticalScrollInput(stackIn_40_1, stackIn_40_2, stackIn_40_3, stackIn_41_4, param3, true)) ? 0 : 1;
           var9Lifetime1 = stackIn_44_0;
           var10 = param0.field_vb.children;
           var11 = null;
@@ -235,7 +235,7 @@ final class vt extends tia {
                 ZombiesEvent.d(-118) &&
                 LabeledWidgetContainer.field_F != var12.field_Eb) {
                 if (var12.field_Fb.field_Z != null) {
-                  var26 = var12.field_Fb.measurePreferredWidth(-1) + gba.field_Bb * 2;
+                  var26 = var12.field_Fb.measurePreferredWidth(-1) + AxisScrollbar.field_Bb * 2;
                   var12.field_Fb.setBounds(rg.field_h, 31407, var26, var25_int, var19);
                   var25_int = var25_int + var26;
                 }
@@ -243,7 +243,7 @@ final class vt extends tia {
                   if (SnowEvent.field_q == param0) {
                     var26Lifetime2 = 40;
                   } else {
-                    var26Lifetime2 = var12.field_Db.measurePreferredWidth(-1) + gba.field_Bb * 2;
+                    var26Lifetime2 = var12.field_Db.measurePreferredWidth(-1) + AxisScrollbar.field_Bb * 2;
                   }
                   var12.field_Db.setBounds(rg.field_h, 31407, var26Lifetime2, var25_int, var19);
                   var25_int = var25_int + var26Lifetime2;
@@ -283,10 +283,10 @@ final class vt extends tia {
             var25 = var30;
             var24Lifetime1 = var23;
             if (var23 != null) {
-              var24_intLifetime1 = var12.field_vb.field_jb.lineCount(var23, -gba.field_Bb - gba.field_Bb + var12.field_sb);
+              var24_intLifetime1 = var12.field_vb.field_jb.lineCount(var23, -AxisScrollbar.field_Bb - AxisScrollbar.field_Bb + var12.field_sb);
               var12.field_vb.field_Z = var23;
               var12.field_vb.field_cb = 256 * var12.field_Mb / DiveBomberAnimation.field_x;
-              var12.field_vb.setBounds(rg.field_h * var24_intLifetime1, 31407, -(gba.field_Bb * 2) + var12.field_sb, gba.field_Bb, var19);
+              var12.field_vb.setBounds(rg.field_h * var24_intLifetime1, 31407, -(AxisScrollbar.field_Bb * 2) + var12.field_sb, AxisScrollbar.field_Bb, var19);
               var19 = var19 + var24_intLifetime1 * rg.field_h;
             }
             if (var9Lifetime1 == 0) {
@@ -482,7 +482,7 @@ final class vt extends tia {
         field_l = null;
     }
 
-    vt(BattleScreen param0, CreatureActor param1) {
+    CreatureSpriteParticleEmitter(BattleScreen param0, CreatureActor param1) {
         super(param0, param1);
         int var3_int = 0;
         int var4 = 0;
@@ -499,7 +499,7 @@ final class vt extends tia {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean advanceCreatureOverlay(int param0) {
         int var3;
         b var4;
         boolean stackIn_12_0 = false;
@@ -521,10 +521,10 @@ final class vt extends tia {
         return stackIn_12_0;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawCreatureOverlay(int param0, int param1, int param2) {
         int var5 = BachelorFridge.field_y;
         if (param1 != 25415) {
-          vt.releaseStatics(-62);
+          CreatureSpriteParticleEmitter.releaseStatics(-62);
         }
         b var4 = (b) (this.field_j.beginForward((byte) 90));
         while (var4 != null) {

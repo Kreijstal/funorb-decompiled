@@ -296,7 +296,7 @@ final class WhirlpoolDigest {
         if (DualLinkNode.field_l <= param1 - param0 &&
           SnowAnimation.field_x >= param0 + param1 &&
           SpriteTileOperator.field_q <= -param0 + param2 &&
-          param2 + param0 <= ha.field_n) {
+          param2 + param0 <= GreenCreatureParticleBurst.field_n) {
           ScavengerAnimation.a((byte) -60, param0, param3, param2, param4, param5, param1);
         } else {
           BufferedSocket.a(param2, param3, 170, param1, param0, param4, param5);

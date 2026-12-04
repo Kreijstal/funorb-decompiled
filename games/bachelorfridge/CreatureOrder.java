@@ -13,7 +13,7 @@ abstract class CreatureOrder extends IntrusiveNode {
         if (param3 < SpriteTileOperator.field_q) {
           return;
         }
-        if (param3 <= ha.field_n) {
+        if (param3 <= GreenCreatureParticleBurst.field_n) {
           param1 = IntHashTable.a(DualLinkNode.field_l, param1, SnowAnimation.field_x, 0);
           param4 = IntHashTable.a(DualLinkNode.field_l, param4, SnowAnimation.field_x, 0);
           NoEffectSpecialEvent.a(param1, param3, -82, param0, param4);

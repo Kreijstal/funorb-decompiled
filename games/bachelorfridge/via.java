@@ -84,21 +84,21 @@ final class via implements WidgetRenderer {
         }
         stackIn_11_0 = (var8.readUnsignedByte(16711935) != 1) ? 0 : 1;
         var4 = stackIn_11_0;
-        gba.field_yb = var8.readString(88);
+        AxisScrollbar.field_yb = var8.readString(88);
         if (var4 == 0) {
-          qia.field_b = gba.field_yb;
+          qia.field_b = AxisScrollbar.field_yb;
         } else {
           qia.field_b = var8.readString(48);
         }
         if (1 == wka.field_a) {
-          laa.field_m = var8.readUnsignedShort((byte) 116);
+          BacteriumVerticalStepAnimation.field_m = var8.readUnsignedShort((byte) 116);
           to.field_a = var8.readString(87);
         } else {
           if (wka.field_a != 4) {
             to.field_a = null;
-            laa.field_m = 0;
+            BacteriumVerticalStepAnimation.field_m = 0;
           } else {
-            laa.field_m = var8.readUnsignedShort((byte) 116);
+            BacteriumVerticalStepAnimation.field_m = var8.readUnsignedShort((byte) 116);
             to.field_a = var8.readString(87);
           }
         }

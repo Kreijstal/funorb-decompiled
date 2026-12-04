@@ -253,7 +253,7 @@ final class AirstrikeAnimation extends EventAnimation {
         }
     }
 
-    final void c(int param0) {
+    final void drawBattleAnimation(int param0) {
         int var3 = 0;
         rr[] var2;
         rr var4;
@@ -268,7 +268,7 @@ final class AirstrikeAnimation extends EventAnimation {
         for (var3 = 0; var3 < var6.length; var3++) {
           var4 = var6[var3];
           if (var4 != null) {
-            var4.c(-44);
+            var4.drawBattleAnimation(-44);
           }
         }
     }

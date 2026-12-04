@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gba extends UiComponent {
+final class AxisScrollbar extends UiComponent {
     private UiComponent field_Fb;
     private int field_Ab;
     private UiComponent field_zb;
@@ -17,7 +17,7 @@ final class gba extends UiComponent {
     static String field_yb;
     static String field_Ib;
 
-    final boolean f(int param0) {
+    final boolean pollPageBackwardTrack(int param0) {
         if (this.field_Cb.field_R != 0) {
           this.field_Ab = 20;
           return true;
@@ -37,7 +37,7 @@ final class gba extends UiComponent {
         return false;
     }
 
-    final int a(int param0, boolean param1, int param2, int param3) {
+    final int getHorizontalContentOffset(int param0, boolean param1, int param2, int param3) {
         int var5;
         int var6;
         int var7;
@@ -70,7 +70,7 @@ final class gba extends UiComponent {
         return 124;
     }
 
-    private final void a(int param0, int param1, int param2, byte param3) {
+    private final void layoutHorizontalTrack(int param0, int param1, int param2, byte param3) {
         UiComponent stackIn_17_0 = null;
         UiComponent stackIn_17_1 = null;
         UiComponent stackIn_17_2 = null;
@@ -160,22 +160,22 @@ final class gba extends UiComponent {
         var20.field_sb = var8;
     }
 
-    gba(String param0, UiComponent param1, Sprite param2, Sprite param3, UiComponent param4, UiComponent param5, boolean param6) {
+    AxisScrollbar(String param0, UiComponent param1, Sprite param2, Sprite param3, UiComponent param4, UiComponent param5, boolean param6) {
         this(NoEffectSpecialEvent.a((byte) 8, (CharSequence) ((Object) param0)), param1, param2, param3, param4, param5, param6);
     }
 
-    final boolean f(byte param0) {
+    final boolean isThumbHeld(byte param0) {
         if (param0 >= -117) {
           return false;
         }
         return 0 != this.field_wb.field_ib ? true : false;
     }
 
-    final void b(int param0, int param1, int param2, byte param3) {
+    final void layoutTrackForOrientation(int param0, int param1, int param2, byte param3) {
         if (!this.field_vb) {
-          this.a(param0, param2, param1, (byte) -32);
+          this.layoutHorizontalTrack(param0, param2, param1, (byte) -32);
         } else {
-          this.b(param0, param2, true, param1);
+          this.layoutVerticalTrack(param0, param2, true, param1);
         }
         if (param3 != -117) {
           field_Hb = (int[]) null;
@@ -185,7 +185,7 @@ final class gba extends UiComponent {
     public static void releaseStatics(int param0) {
         field_Db = null;
         if (param0 != 2) {
-          gba.releaseStatics(-103);
+          AxisScrollbar.releaseStatics(-103);
         }
         field_Ib = null;
         field_yb = null;
@@ -193,7 +193,7 @@ final class gba extends UiComponent {
         field_Hb = null;
     }
 
-    private gba(long param0, UiComponent param1, Sprite param2, Sprite param3, UiComponent param4, UiComponent param5, boolean param6) {
+    private AxisScrollbar(long param0, UiComponent param1, Sprite param2, Sprite param3, UiComponent param4, UiComponent param5, boolean param6) {
         this(param0, param1, param1, param4, param5, param6);
         try {
           this.field_Fb.field_v = param2;
@@ -203,11 +203,11 @@ final class gba extends UiComponent {
         }
     }
 
-    gba(long param0, gba param1, boolean param2) {
+    AxisScrollbar(long param0, AxisScrollbar param1, boolean param2) {
         this(param0, param1.field_Fb, param1.field_Eb, param1.field_Cb, param1.field_wb, param2);
     }
 
-    final boolean h(int param0) {
+    final boolean pollPageForwardTrack(int param0) {
         if (this.field_Gb.field_R != param0) {
           this.field_Ab = 20;
           return true;
@@ -227,7 +227,7 @@ final class gba extends UiComponent {
         return false;
     }
 
-    final boolean g(int param0) {
+    final boolean pollBackwardArrow(int param0) {
         if (this.field_Fb.field_R != 0) {
           this.field_Ab = 20;
           return true;
@@ -248,13 +248,13 @@ final class gba extends UiComponent {
         return false;
     }
 
-    final boolean b(boolean param0) {
+    final boolean pollForwardArrow(boolean param0) {
         if (this.field_Eb.field_R != 0) {
           this.field_Ab = 20;
           return true;
         }
         if (param0) {
-          this.f(-108);
+          this.pollPageBackwardTrack(-108);
         }
         if (this.field_Eb.field_ib != 0) {
           if (this.field_Ab > 0) {
@@ -268,7 +268,7 @@ final class gba extends UiComponent {
         return false;
     }
 
-    private final void b(int param0, int param1, boolean param2, int param3) {
+    private final void layoutVerticalTrack(int param0, int param1, boolean param2, int param3) {
         UiComponent stackIn_17_0 = null;
         UiComponent stackIn_17_1 = null;
         UiComponent stackIn_17_2 = null;
@@ -358,7 +358,7 @@ final class gba extends UiComponent {
         var20.field_kb = 0;
     }
 
-    private gba(long param0, UiComponent param1, UiComponent param2, UiComponent param3, UiComponent param4, boolean param5) {
+    private AxisScrollbar(long param0, UiComponent param1, UiComponent param2, UiComponent param3, UiComponent param4, boolean param5) {
         super(param0, (UiComponent) null);
         boolean stackIn_4_1 = false;
         RuntimeException stackIn_8_0 = null;
@@ -427,7 +427,7 @@ final class gba extends UiComponent {
         }
     }
 
-    final int a(boolean param0, byte param1, int param2, int param3) {
+    final int getVerticalContentOffset(boolean param0, byte param1, int param2, int param3) {
         int var5;
         int var6;
         int var7;

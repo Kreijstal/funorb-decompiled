@@ -16,7 +16,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (uc.field_m != null) {
             UiNode.field_n = 0;
             FlirtEvent.field_q = 0;
-            gja.field_j = true;
+            DirectionalCreatureSpriteReveal.field_j = true;
             var2_int = param0.getModifiers();
             if ((var2_int & 16) != 0) {
               BattleUpdate.field_f = BattleUpdate.field_f & -2;
@@ -60,7 +60,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           UiNode.field_n = 0;
           AccountCreationPanel.field_N = param0.getX();
           dia.field_A = param0.getY();
-          gja.field_j = true;
+          DirectionalCreatureSpriteReveal.field_j = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -106,7 +106,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             if (0 != (4 & var2_int)) {
               BattleUpdate.field_f = BattleUpdate.field_f | 4;
             }
-            gja.field_j = true;
+            DirectionalCreatureSpriteReveal.field_j = true;
           }
           if (!param0.isPopupTrigger()) {
             return;
@@ -133,7 +133,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             UiNode.field_n = 0;
             AccountCreationPanel.field_N = param0.getX();
             dia.field_A = param0.getY();
-            gja.field_j = true;
+            DirectionalCreatureSpriteReveal.field_j = true;
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "nn.mouseEntered(" + (param0 != null ? "{...}" : "null") + ')');
@@ -156,7 +156,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             UiNode.field_n = 0;
             AccountCreationPanel.field_N = -1;
             dia.field_A = -1;
-            gja.field_j = true;
+            DirectionalCreatureSpriteReveal.field_j = true;
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "nn.mouseExited(" + (param0 != null ? "{...}" : "null") + ')');
@@ -284,7 +284,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           UiNode.field_n = 0;
           AccountCreationPanel.field_N = param0.getX();
           dia.field_A = param0.getY();
-          gja.field_j = true;
+          DirectionalCreatureSpriteReveal.field_j = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

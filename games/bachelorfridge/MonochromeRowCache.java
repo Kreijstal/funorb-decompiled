@@ -57,7 +57,7 @@ final class MonochromeRowCache {
                 var2 = Runtime.getRuntime();
                 var4 = (Object[]) null;
                 var3 = (Long) (var1.invoke((Object) (var2), (Object[]) null));
-                aja.field_o = 1 + (int)(var3.longValue() / 1048576L);
+                BacteriumHorizontalStepAnimation.field_o = 1 + (int)(var3.longValue() / 1048576L);
               } catch (java.lang.Throwable decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var2_ref = decompiledCaughtException;

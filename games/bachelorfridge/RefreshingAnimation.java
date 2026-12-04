@@ -77,7 +77,7 @@ final class RefreshingAnimation extends EventAnimation {
             var4.apply(var2, this.screen.field_h, 12);
             var5 = var4.target.resolveCreatureView(-27449, this.screen);
             var5.playAnimation(-1, 6);
-            var5.a(24831, 44, kw.field_g);
+            var5.queueFloatingCreatureText(24831, 44, kw.field_g);
             var4 = (DamageEffect) (this.field_w.effects.nextForward(0));
           }
           return;

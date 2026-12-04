@@ -135,7 +135,7 @@ class mv extends AnimationNode {
                     ((TileEffect) ((Object) var11_ref)).attachTileEffect(0);
                   }
                 } else {
-                  var18.a(16777215, 106, bja.field_n);
+                  var18.queueFloatingCreatureText(16777215, 106, bja.field_n);
                   if (var5_ref.field_p != 4 ||
                     0 != var4_ref.field_f) {
                     this.addChild(27799, new DamagePopupAnimation(this.field_l, var18, var4_ref.field_f));
@@ -149,14 +149,14 @@ class mv extends AnimationNode {
                   var5_ref.field_u != 20 && (var18.field_s.statusId != 32 ||
                   var5_ref.c(27863))) {
                   if (!var18.field_s.isCarryingFlag((byte) 85)) {
-                    var18.a(24831, 14, kna.field_g[var5_ref.field_u]);
+                    var18.queueFloatingCreatureText(24831, 14, kna.field_g[var5_ref.field_u]);
                     if (pna.field_zb[var5_ref.field_u].field_i != -1 &&
                       var5_ref.field_u != 9) {
                       var11_ref2 = new RisingStatusIconEffect(this.field_l, var18.field_s.tileX, var18.field_s.tileY, pna.field_zb[var5_ref.field_u].field_i);
                       ((TileEffect) ((Object) var11_ref2)).attachTileEffect(0);
                     }
                   } else {
-                    var18.a(24831, 87, ClamsAnimation.field_A);
+                    var18.queueFloatingCreatureText(24831, 87, ClamsAnimation.field_A);
                   }
                 }
                 var6Lifetime1 = var4_ref.field_f;
@@ -171,7 +171,7 @@ class mv extends AnimationNode {
                   (decompiledFrameRemainder0 = (var11_int != 0))) {
                   var3.applyDamageAndRecordSource(var11_int, var3, (byte) 2);
                   if (this.field_k.creature.resolveCreatureView(-27449, this.field_l) != null) {
-                    this.field_k.creature.resolveCreatureView(-27449, this.field_l).a(65280, 121, Integer.toString(-var11_int));
+                    this.field_k.creature.resolveCreatureView(-27449, this.field_l).queueFloatingCreatureText(65280, 121, Integer.toString(-var11_int));
                     decompiledFrameRemainder0 = false;
                   }
                   else {
@@ -184,7 +184,7 @@ class mv extends AnimationNode {
                   if (null != this.field_k.creature.resolveCreatureView(-27449, this.field_l) &&
                     var6Lifetime1 != 0) {
                     var12 = this.field_k.creature.resolveCreatureView(-27449, this.field_l);
-                    this.field_k.creature.resolveCreatureView(-27449, this.field_l).a(65280, 9, Integer.toString(var6Lifetime1));
+                    this.field_k.creature.resolveCreatureView(-27449, this.field_l).queueFloatingCreatureText(65280, 9, Integer.toString(var6Lifetime1));
                     var13 = new bn(this.field_l, var12.field_s.tileX, var12.field_s.tileY);
                     ((TileEffect) ((Object) var13)).attachTileEffect(0);
                   }
@@ -260,7 +260,7 @@ class mv extends AnimationNode {
           if (15 == this.field_j &&
             !this.field_k.d((byte) -112) &&
             4 == var8_ref.field_r) {
-            this.field_l.field_fb.addLast(new ha(this.field_l, var5), true);
+            this.field_l.field_fb.addLast(new GreenCreatureParticleBurst(this.field_l, var5), true);
           }
           boolean decompiledFrameRemainder0 = true;
           if (this.field_j == 35 &&
@@ -272,10 +272,10 @@ class mv extends AnimationNode {
                 this.field_l.field_fb.addLast(new jv(this.field_l, var5, this.field_k.field_q), true);
               } else {
                 if (var8_ref.field_r == 8) {
-                  this.field_l.field_fb.addLast(new ah(this.field_l, var5, this.field_k.field_q, 2), true);
+                  this.field_l.field_fb.addLast(new DirectionalCreatureParticleTrail(this.field_l, var5, this.field_k.field_q, 2), true);
                 } else {
                   if ((var8_ref.field_r == 7)) {
-                    this.field_l.field_fb.addLast(new gja(this.field_l, var5, this.field_k.field_q), true);
+                    this.field_l.field_fb.addLast(new DirectionalCreatureSpriteReveal(this.field_l, var5, this.field_k.field_q), true);
                   }
                 }
               }
@@ -459,18 +459,18 @@ class mv extends AnimationNode {
           if (!var4.field_s.isDown(-120)) {
             this.field_j = 100;
             if (this.field_k.field_s) {
-              var4.a(16777152, 72, NetworkArchiveRequest.field_w);
+              var4.queueFloatingCreatureText(16777152, 72, NetworkArchiveRequest.field_w);
             } else {
               if (!this.field_k.field_r) {
                 if (!this.field_k.field_n) {
-                  var4.a(12648384, 43, var6.a((byte) 37));
+                  var4.queueFloatingCreatureText(12648384, 43, var6.a((byte) 37));
                   this.field_j = 100;
                   var4.field_s.applyMoveCooldown(this.field_k.moveId, (byte) -120);
                 } else {
-                  var4.a(16761024, 84, PerlinNoiseOperator.field_o);
+                  var4.queueFloatingCreatureText(16761024, 84, PerlinNoiseOperator.field_o);
                 }
               } else {
-                var4.a(16777152, 41, m.field_c);
+                var4.queueFloatingCreatureText(16777152, 41, m.field_c);
               }
             }
           }

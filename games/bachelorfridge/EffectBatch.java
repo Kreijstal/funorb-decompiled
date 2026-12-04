@@ -62,7 +62,7 @@ final class EffectBatch extends BattleUpdate {
           ColorRowCache.a(param0, param1, (byte) -95, param2, param6, param5, param7, param4);
           return;
         }
-        if (param2 + param5 > ha.field_n) {
+        if (param2 + param5 > GreenCreatureParticleBurst.field_n) {
           ColorRowCache.a(param0, param1, (byte) -95, param2, param6, param5, param7, param4);
           return;
         }

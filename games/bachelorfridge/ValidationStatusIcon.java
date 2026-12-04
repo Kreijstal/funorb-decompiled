@@ -173,10 +173,10 @@ final class ValidationStatusIcon extends InteractiveWidget {
               var11 = param1 - var6;
               var12 = param1 + var6;
               if (SpriteTileOperator.field_q <= var12 &&
-                var11 <= ha.field_n) {
+                var11 <= GreenCreatureParticleBurst.field_n) {
                 var13 = IntHashTable.a(DualLinkNode.field_l, param3 + var5_int, SnowAnimation.field_x, 0);
                 var14 = IntHashTable.a(DualLinkNode.field_l, -var5_int + param3, SnowAnimation.field_x, 0);
-                if (var12 <= ha.field_n) {
+                if (var12 <= GreenCreatureParticleBurst.field_n) {
                   hba.a(param0, var14, tj.field_b[var12], 7, var13);
                 }
                 if (var11 >= SpriteTileOperator.field_q) {
@@ -190,12 +190,12 @@ final class ValidationStatusIcon extends InteractiveWidget {
             if (SpriteTileOperator.field_q > var12Lifetime1) {
               continue;
             }
-            if (var11Lifetime1 > ha.field_n) {
+            if (var11Lifetime1 > GreenCreatureParticleBurst.field_n) {
               continue;
             }
             var13Lifetime1 = IntHashTable.a(DualLinkNode.field_l, var6 + param3, SnowAnimation.field_x, 0);
             var14Lifetime1 = IntHashTable.a(DualLinkNode.field_l, param3 - var6, SnowAnimation.field_x, param4 + 23);
-            if (var12Lifetime1 <= ha.field_n) {
+            if (var12Lifetime1 <= GreenCreatureParticleBurst.field_n) {
               hba.a(param0, var14Lifetime1, tj.field_b[var12Lifetime1], 7, var13Lifetime1);
             }
             if (SpriteTileOperator.field_q > var11Lifetime1) {

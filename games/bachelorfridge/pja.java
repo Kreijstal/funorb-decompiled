@@ -29,7 +29,7 @@ final class pja {
     }
 
     final static void a(byte param0, boolean param1) {
-        gja.field_m.drawAllLayers(0, 0, 20077);
+        DirectionalCreatureSpriteReveal.field_m.drawAllLayers(0, 0, 20077);
         if (param0 < 49) {
           pja.a((byte) 94, true);
         }

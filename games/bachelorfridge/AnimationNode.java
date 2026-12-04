@@ -112,7 +112,7 @@ abstract class AnimationNode extends IntrusiveNode {
     protected AnimationNode() {
     }
 
-    void c(int param0) {
+    void drawBattleAnimation(int param0) {
         if (param0 >= -10) {
           this.isFinished((byte) 120);
         }

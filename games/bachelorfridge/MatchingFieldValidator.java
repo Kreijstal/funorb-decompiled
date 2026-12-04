@@ -147,7 +147,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           HailAnimation.field_A.setBounds(param3, 31407, -DisableSpecial.field_r.field_sb + (ResetAnimation.field_w.field_sb - param1), param1, 0);
           var7 = var7 - (param3 + 2);
           DisableSpecial.field_r.setBounds(param3, 31407, DisableSpecial.field_r.field_sb, param1 + HailAnimation.field_A.field_sb, 0);
-          AccountRequestState.field_b.a((byte) -58, -5 + var7, 5, 5, param5 + 2 + 485 + param1, param5, 2);
+          AccountRequestState.field_b.layoutVerticalScrollPane((byte) -58, -5 + var7, 5, 5, param5 + 2 + 485 + param1, param5, 2);
           if (ao.field_d != null) {
             ao.field_d.setBounds(AccountRequestState.field_b.field_kb, AccountRequestState.field_b.field_p, (byte) 59, AccountRequestState.field_b.field_sb, AccountRequestState.field_b.field_rb);
           }

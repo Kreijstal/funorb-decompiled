@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class pv extends IntrusiveNode {
+class BacteriumAnimation extends IntrusiveNode {
     FridgeCreature field_f;
     static String field_h;
     static int field_i;
@@ -10,11 +10,11 @@ class pv extends IntrusiveNode {
     public static void releaseStatics(int param0) {
         field_h = null;
         if (param0 != -15565) {
-          pv.releaseStatics(47);
+          BacteriumAnimation.releaseStatics(47);
         }
     }
 
-    boolean b(boolean param0) {
+    boolean advanceBacteriumAnimation(boolean param0) {
         if (!param0) {
           return true;
         }
@@ -28,7 +28,7 @@ class pv extends IntrusiveNode {
           try {
             Thread.sleep(param1);
             if (param0 != 20182) {
-              pv.sleepIgnoringInterrupts(24, -57L);
+              BacteriumAnimation.sleepIgnoringInterrupts(24, -57L);
             }
           } catch (java.lang.InterruptedException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
@@ -97,7 +97,7 @@ class pv extends IntrusiveNode {
           }
           ((UiComponent) (Object) stackIn_11_0).setBounds(stackIn_11_1, stackIn_11_2, -stackIn_12_3 + ByteStorage.field_f.field_sb, 0, rg.field_h + 2);
           ut.field_q.setBounds(18, 31407, 42 + rj.field_j, -40 + (ByteStorage.field_f.field_sb - rj.field_j - 2), rg.field_h + 2);
-          SnowEvent.field_q.a((byte) -58, -2 + (ByteStorage.field_f.field_p - (rg.field_h + 20)), 0, 22 + rg.field_h, ByteStorage.field_f.field_sb, rj.field_j, 2);
+          SnowEvent.field_q.layoutVerticalScrollPane((byte) -58, -2 + (ByteStorage.field_f.field_p - (rg.field_h + 20)), 0, 22 + rg.field_h, ByteStorage.field_f.field_sb, rj.field_j, 2);
           jj.field_wb.setBounds(40, 31407, DisableMoveSlotEffect.field_i.field_sb, 0, -40 + DisableMoveSlotEffect.field_i.field_p);
           GzipDecompressor.field_a.setBounds(30, 31407, ho.field_g.field_sb, 0, 0);
           ArchiveNetworkClient.field_i.setBounds(-40 + (ho.field_g.field_p - 32), 31407, ho.field_g.field_sb, 0, 30);
@@ -217,7 +217,7 @@ class pv extends IntrusiveNode {
         }
     }
 
-    pv() {
+    BacteriumAnimation() {
     }
 
     static {

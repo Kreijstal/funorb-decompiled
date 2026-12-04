@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cw extends UiComponent {
+final class VerticalScrollbar extends UiComponent {
     static IntrusiveNodeHashTable field_zb;
     private UiComponent field_vb;
     private UiComponent field_wb;
@@ -12,7 +12,7 @@ final class cw extends UiComponent {
     private UiComponent field_Ab;
     private UiComponent field_xb;
 
-    final boolean f(int param0) {
+    final boolean isThumbHeld(int param0) {
         if (param0 <= 14) {
           return false;
         }
@@ -25,7 +25,7 @@ final class cw extends UiComponent {
         int var1 = -59 / ((param0 - 43) / 53);
     }
 
-    final boolean f(byte param0) {
+    final boolean pollDownArrow(byte param0) {
         if (this.field_vb.field_R != 0) {
           this.field_Cb = 20;
           return true;
@@ -51,7 +51,7 @@ final class cw extends UiComponent {
         return false;
     }
 
-    final int a(int param0, boolean param1, int param2, int param3) {
+    final int getContentOffsetFromThumb(int param0, boolean param1, int param2, int param3) {
         int var5;
         int var6;
         int var7;
@@ -66,7 +66,7 @@ final class cw extends UiComponent {
             var5 = (var6 / 2 + var8 * var7) / var6;
           }
         } else {
-          this.a((byte) -100, 39, -69, -35);
+          this.layoutVerticalTrack((byte) -100, 39, -69, -35);
           if (0 < var6) {
             var7 = this.field_Bb.field_rb;
             var8 = param2 - param3;
@@ -92,7 +92,7 @@ final class cw extends UiComponent {
         return var5Lifetime1;
     }
 
-    final boolean b(boolean param0) {
+    final boolean pollUpArrow(boolean param0) {
         if (!param0) {
           return false;
         }
@@ -113,7 +113,7 @@ final class cw extends UiComponent {
         return true;
     }
 
-    final static boolean a(String param0, String param1, boolean param2) {
+    final static boolean containsNameVariant(String param0, String param1, boolean param2) {
         String var3 = null;
         String var4 = null;
         boolean stackIn_7_0 = false;
@@ -127,7 +127,7 @@ final class cw extends UiComponent {
         try {
           if (!param2) {
             var4 = (String) null;
-            cw.a((String) null, (String) null, false);
+            VerticalScrollbar.containsNameVariant((String) null, (String) null, false);
           }
           param1 = BoardChange.replaceCharacter((byte) 75, param1, '_', "");
           var3 = ArchiveNetworkClient.a(param0, (byte) 117);
@@ -153,18 +153,18 @@ final class cw extends UiComponent {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, boolean param5, int param6, int param7) {
+    final void layoutVerticalScrollbar(int param0, int param1, int param2, int param3, int param4, boolean param5, int param6, int param7) {
         this.field_rb = param4;
         this.field_sb = param0;
         this.field_p = param7;
         this.field_kb = param2;
-        this.a((byte) 29, param1, param3, param6);
+        this.layoutVerticalTrack((byte) 29, param1, param3, param6);
         if (param5) {
-          this.i(52);
+          this.pollPageDownTrack(52);
         }
     }
 
-    final boolean i(int param0) {
+    final boolean pollPageDownTrack(int param0) {
         int var2 = -1 % ((param0 - 67) / 48);
         if (this.field_xb.field_R != 0) {
           this.field_Cb = 20;
@@ -186,7 +186,7 @@ final class cw extends UiComponent {
         return false;
     }
 
-    final boolean g(int param0) {
+    final boolean pollPageUpTrack(int param0) {
         if (this.field_Ab.field_R != 0) {
           this.field_Cb = 20;
           return true;
@@ -219,7 +219,7 @@ final class cw extends UiComponent {
         return false;
     }
 
-    cw(long param0, UiComponent param1, UiComponent param2, UiComponent param3, UiComponent param4) {
+    VerticalScrollbar(long param0, UiComponent param1, UiComponent param2, UiComponent param3, UiComponent param4) {
         super(param0, (UiComponent) null);
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -285,7 +285,7 @@ final class cw extends UiComponent {
         }
     }
 
-    final void a(byte param0, int param1, int param2, int param3) {
+    final void layoutVerticalTrack(byte param0, int param1, int param2, int param3) {
         int var5 = 0;
         int var6 = 0;
         int var9 = 0;
@@ -435,7 +435,7 @@ final class cw extends UiComponent {
         var19Lifetime2.field_rb = var11Lifetime1;
     }
 
-    cw(long param0, cw param1) {
+    VerticalScrollbar(long param0, VerticalScrollbar param1) {
         this(param0, param1.field_Db, param1.field_vb, param1.field_Ab, param1.field_Bb);
     }
 

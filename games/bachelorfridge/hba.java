@@ -128,7 +128,7 @@ final class hba extends AttackEvent {
           StripedProgressWidget.field_F = var11[2];
           StripedProgressWidget.field_F.flipVertically();
           DelegatingCanvas.field_c = var11[3];
-          nv.field_wb = var11[5];
+          QuickChatMenu.field_wb = var11[5];
           BuffVendorAnimation.field_C = var11[4];
           KaleidoscopeOperator.field_k = new Sprite(256, 256);
           KaleidoscopeOperator.field_k.bindAsRenderTarget();
@@ -193,11 +193,11 @@ final class hba extends AttackEvent {
           }
           SetFriendlyEffect.field_k = FullHealEvent.a("target", param1, "basic", (byte) -124);
           bfa.field_b = pi.a(param1, -8845, "basic", "select_drop");
-          vma.field_j = new Sprite[bfa.field_b.length];
+          BacteriumFoodContactAnimation.field_j = new Sprite[bfa.field_b.length];
           for (var6_intLifetime6 = 0; bfa.field_b.length > var6_intLifetime6; var6_intLifetime6++) {
-            vma.field_j[var6_intLifetime6] = (Sprite) ((Object) ((ArgbSprite) (bfa.field_b[var6_intLifetime6])).copyArgb());
-            vma.field_j[var6_intLifetime6].flipHorizontal();
-            GasCloudEvent.a((byte) -92, vma.field_j[var6_intLifetime6]);
+            BacteriumFoodContactAnimation.field_j[var6_intLifetime6] = (Sprite) ((Object) ((ArgbSprite) (bfa.field_b[var6_intLifetime6])).copyArgb());
+            BacteriumFoodContactAnimation.field_j[var6_intLifetime6].flipHorizontal();
+            GasCloudEvent.a((byte) -92, BacteriumFoodContactAnimation.field_j[var6_intLifetime6]);
           }
           sia.field_g = FullHealEvent.a("hp_meter", param1, "basic", (byte) -11);
           lga.field_k = FullHealEvent.a("status_frame", param1, "basic", (byte) 64);

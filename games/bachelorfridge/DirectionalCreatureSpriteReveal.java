@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gja extends tia {
+final class DirectionalCreatureSpriteReveal extends CreatureOverlayEffect {
     private int field_o;
     static int[][][] field_k;
     static String[] field_i;
@@ -10,7 +10,7 @@ final class gja extends tia {
     static volatile boolean field_j;
     static ModalDialogHost field_m;
 
-    final boolean a(int param0) {
+    final boolean advanceCreatureOverlay(int param0) {
         int fieldTemp$0 = this.field_g - 2;
         this.field_g = this.field_g - 2;
         if (fieldTemp$0 <= 0) {
@@ -31,11 +31,11 @@ final class gja extends tia {
           return;
         }
         String var2 = (String) null;
-        gja.a(false, (java.applet.Applet) null, (String) null, -36);
+        DirectionalCreatureSpriteReveal.a(false, (java.applet.Applet) null, (String) null, -36);
         field_m = null;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawCreatureOverlay(int param0, int param1, int param2) {
         String var6 = null;
         int var5 = BachelorFridge.field_y;
         String var6Lifetime1;
@@ -47,7 +47,7 @@ final class gja extends tia {
           SoftwareRasterizer.resetClip();
           if (param1 != 25415) {
             var6 = (String) null;
-            gja.a(false, (java.applet.Applet) null, (String) null, 115);
+            DirectionalCreatureSpriteReveal.a(false, (java.applet.Applet) null, (String) null, 115);
             return;
           }
           return;
@@ -57,7 +57,7 @@ final class gja extends tia {
             if (this.field_o != 2) {
               if (param1 != 25415) {
                 var6Lifetime1 = (String) null;
-                gja.a(false, (java.applet.Applet) null, (String) null, 115);
+                DirectionalCreatureSpriteReveal.a(false, (java.applet.Applet) null, (String) null, 115);
                 return;
               }
               return;
@@ -69,7 +69,7 @@ final class gja extends tia {
               return;
             }
             var6Lifetime1 = (String) null;
-            gja.a(false, (java.applet.Applet) null, (String) null, 115);
+            DirectionalCreatureSpriteReveal.a(false, (java.applet.Applet) null, (String) null, 115);
             return;
           }
           SoftwareRasterizer.setClip(OneSpecial.field_r.field_q + param2 - (1056 - (this.field_g << 3)), param0 - 32, OneSpecial.field_r.field_q + (-128 + param2) + 96, -32 + (param0 + OneSpecial.field_r.field_p));
@@ -79,7 +79,7 @@ final class gja extends tia {
             return;
           }
           var6Lifetime1Lifetime1 = (String) null;
-          gja.a(false, (java.applet.Applet) null, (String) null, 115);
+          DirectionalCreatureSpriteReveal.a(false, (java.applet.Applet) null, (String) null, 115);
           return;
         }
         SoftwareRasterizer.setClip(-8 + param2, -96 + param0, -(this.field_g << 3) - (-1024 - param2) - 16, MusicPatchEnvelope.field_m.field_p + param0 - 96);
@@ -89,10 +89,10 @@ final class gja extends tia {
           return;
         }
         var6Lifetime2 = (String) null;
-        gja.a(false, (java.applet.Applet) null, (String) null, 115);
+        DirectionalCreatureSpriteReveal.a(false, (java.applet.Applet) null, (String) null, 115);
     }
 
-    gja(BattleScreen param0, CreatureActor param1, int param2) {
+    DirectionalCreatureSpriteReveal(BattleScreen param0, CreatureActor param1, int param2) {
         super(param0, param1);
         try {
           this.field_g = 128;
@@ -132,12 +132,12 @@ final class gja extends tia {
           Throwable decompiledCaughtException = null;
           try {
             if (PlatformTaskDispatcher.field_i.startsWith("win") &&
-              qd.openHttpUrlOnWindows(param2, -126)) {
+              BacteriumVerticalSlideAnimation.openHttpUrlOnWindows(param2, -126)) {
               return;
             }
             try {
               if (param3 != 38) {
-                gja.b(10);
+                DirectionalCreatureSpriteReveal.b(10);
               }
               param1.getAppletContext().showDocument(new java.net.URL(param2), "_blank");
               return;

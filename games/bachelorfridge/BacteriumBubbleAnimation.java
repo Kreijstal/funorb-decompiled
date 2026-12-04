@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class vu extends pv {
+final class BacteriumBubbleAnimation extends BacteriumAnimation {
     private boolean field_n;
     int[][] field_m;
     static String field_o;
@@ -19,7 +19,7 @@ final class vu extends pv {
         return 100;
     }
 
-    final boolean b(boolean param0) {
+    final boolean advanceBacteriumAnimation(boolean param0) {
         int var2 = 0;
         int[] dupTemp$1 = null;
         int[] dupTemp$2 = null;
@@ -28,7 +28,7 @@ final class vu extends pv {
         int var3;
         var3 = BachelorFridge.field_y;
         if (!param0) {
-          this.b(false);
+          this.advanceBacteriumAnimation(false);
         }
         int fieldTemp$0 = this.field_g + 1;
         this.field_g = this.field_g + 1;
@@ -96,7 +96,7 @@ final class vu extends pv {
         if (param0 > 116) {
           return false;
         }
-        vu.releaseStatics((byte) 125);
+        BacteriumBubbleAnimation.releaseStatics((byte) 125);
         return false;
     }
 
@@ -106,12 +106,12 @@ final class vu extends pv {
           this.field_f.field_k = this.field_f.getTileScreenY(true);
           return;
         }
-        vu.a((byte) 18, '￨');
+        BacteriumBubbleAnimation.a((byte) 18, '￨');
         this.field_f.field_n = this.field_f.getTileScreenX((byte) -115);
         this.field_f.field_k = this.field_f.getTileScreenY(true);
     }
 
-    vu(FridgeCreature param0, boolean param1) {
+    BacteriumBubbleAnimation(FridgeCreature param0, boolean param1) {
         try {
           this.field_f = param0;
           this.field_n = param1 ? true : false;

@@ -109,8 +109,8 @@ final class AttackUpAllAnimation extends EventAnimation {
     }
 
     final static void d(int param0) {
-        if (null != gja.field_m) {
-          gja.field_m.snapAndPruneDialogs((byte) 127);
+        if (null != DirectionalCreatureSpriteReveal.field_m) {
+          DirectionalCreatureSpriteReveal.field_m.snapAndPruneDialogs((byte) 127);
           if (param0 != 18) {
             return;
           }

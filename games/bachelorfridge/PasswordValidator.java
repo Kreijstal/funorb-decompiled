@@ -128,7 +128,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_21_0 = BuffVendorEvent.field_s;
             return stackIn_21_0;
           }
-          if (cw.a(var5, var7, true)) {
+          if (VerticalScrollbar.containsNameVariant(var5, var7, true)) {
             stackIn_25_0 = pka.field_a;
             return stackIn_25_0;
           }

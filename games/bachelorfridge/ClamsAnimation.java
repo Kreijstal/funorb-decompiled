@@ -92,19 +92,19 @@ final class ClamsAnimation extends EventAnimation {
         return true;
     }
 
-    final static nv a(UiComponent param0, int[] param1, UiComponent param2, int param3, UiComponent param4) {
+    final static QuickChatMenu a(UiComponent param0, int[] param1, UiComponent param2, int param3, UiComponent param4) {
         int var10_int = 0;
         int var5_int = 0;
         String[] var6 = null;
         char[] var7 = null;
-        nv[] var8 = null;
+        QuickChatMenu[] var8 = null;
         int var9 = 0;
         pda var11 = null;
         int var12 = 0;
         char[] var13 = null;
         char[] var14 = null;
         Object stackIn_7_0 = null;
-        nv stackIn_9_0 = null;
+        QuickChatMenu stackIn_9_0 = null;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -124,7 +124,7 @@ final class ClamsAnimation extends EventAnimation {
           var14 = new char[var5_int];
           var13 = var14;
           var7 = var13;
-          var8 = new nv[var5_int];
+          var8 = new QuickChatMenu[var5_int];
           var9 = 49;
           try {
             for (var10_int = param3; var5_int > var10_int; var10_int++) {
@@ -138,9 +138,9 @@ final class ClamsAnimation extends EventAnimation {
             decompiledCaughtException = decompiledCaughtParameter0;
             var10 = (Exception) (Object) decompiledCaughtException;
             stackIn_7_0 = null;
-            return (nv) (stackIn_7_0);
+            return (QuickChatMenu) (stackIn_7_0);
           }
-          stackIn_9_0 = new nv(0L, param0, param4, param2, var8, param1, var6, var14);
+          stackIn_9_0 = new QuickChatMenu(0L, param0, param4, param2, var8, param1, var6, var14);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
           decompiledCaughtException = decompiledCaughtParameter1;

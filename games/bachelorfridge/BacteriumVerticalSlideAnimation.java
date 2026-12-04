@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qd extends pv {
+final class BacteriumVerticalSlideAnimation extends BacteriumAnimation {
     static String field_l;
     static float field_q;
     static String field_k;
@@ -29,7 +29,7 @@ final class qd extends pv {
         field_n = null;
     }
 
-    final boolean b(boolean param0) {
+    final boolean advanceBacteriumAnimation(boolean param0) {
         int fieldTemp$0 = this.field_g + 1;
         this.field_g = this.field_g + 1;
         if (fieldTemp$0 > this.c(false)) {
@@ -97,7 +97,7 @@ final class qd extends pv {
               return false;
             }
             if (param1 >= -119) {
-              qd.releaseStatics((byte) -22);
+              BacteriumVerticalSlideAnimation.releaseStatics((byte) -22);
             }
             var2 = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789?&=,.%+-_#:/*";
             for (var3 = 0; param0.length() > var3; var3++) {
@@ -126,7 +126,7 @@ final class qd extends pv {
         }
     }
 
-    qd(FridgeCreature param0, int param1) {
+    BacteriumVerticalSlideAnimation(FridgeCreature param0, int param1) {
         try {
           this.field_f = param0;
           this.field_m = param1;

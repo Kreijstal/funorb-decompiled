@@ -29,12 +29,12 @@ final class lr extends IntrusiveNode {
           StopFloodEffect.field_i != SoftwareRasterizer.field_c) && (SoftwareRasterizer.field_c == ProgressDialog.field_U.field_f &&
           SoftwareRasterizer.field_i == ProgressDialog.field_U.field_b)) {
           if (SnowAnimation.field_w != null) {
-            pv.a(false, true);
+            BacteriumAnimation.a(false, true);
           } else {
             if (null == EffectBatch.field_n) {
               kf.a((byte) -6);
             } else {
-              pv.a(true, true);
+              BacteriumAnimation.a(true, true);
             }
           }
         }
@@ -47,8 +47,8 @@ final class lr extends IntrusiveNode {
         if (CrossedSineBandsOperator.field_q > 0) {
           ColorGradientOperator.a(param9, 0, param4, param6);
         }
-        cw.field_yb.field_L = rea.field_g.field_L;
-        cw.field_yb.field_N = param5;
+        VerticalScrollbar.field_yb.field_L = rea.field_g.field_L;
+        VerticalScrollbar.field_yb.field_N = param5;
         if (0 < ld.field_p) {
           sr.a(true, param6, param4, param9);
         }
@@ -63,10 +63,10 @@ final class lr extends IntrusiveNode {
         } else {
           qba.field_m.field_wb.field_Z = null;
           tv.field_o.field_u = true;
-          vt.a(qba.field_m, param4, 0, param8, param1);
+          CreatureSpriteParticleEmitter.a(qba.field_m, param4, 0, param8, param1);
         }
         GasCloudAnimation.a(param7, param8, -6, param1, param2, param4, param3);
-        vt.a(SnowEvent.field_q, param4, 0, param8, param1);
+        CreatureSpriteParticleEmitter.a(SnowEvent.field_q, param4, 0, param8, param1);
         MoveEventAnimation.field_v = MoveEventAnimation.field_v + 1;
     }
 

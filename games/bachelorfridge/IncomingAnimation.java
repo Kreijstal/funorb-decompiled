@@ -214,7 +214,7 @@ final class IncomingAnimation extends EventAnimation {
         }
     }
 
-    final void c(int param0) {
+    final void drawBattleAnimation(int param0) {
         IntPoint var7 = null;
         IntPoint var5 = null;
         IntPoint var6 = null;

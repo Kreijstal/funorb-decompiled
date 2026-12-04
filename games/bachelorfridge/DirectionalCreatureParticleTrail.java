@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ah extends tia {
+final class DirectionalCreatureParticleTrail extends CreatureOverlayEffect {
     private double field_m;
     private int field_i;
     private IntrusiveDeque field_n;
@@ -22,14 +22,14 @@ final class ah extends tia {
         return var3;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawCreatureOverlay(int param0, int param1, int param2) {
         if (param1 != 25415) {
           return;
         }
         lr.a(65280, param2, 100, this.field_n, param1 + 265923678, param0);
     }
 
-    final boolean a(int param0) {
+    final boolean advanceCreatureOverlay(int param0) {
         int var2 = 0;
         double var3 = 0.0;
         int[] var13 = null;
@@ -43,7 +43,7 @@ final class ah extends tia {
           return false;
         }
         if (param0 > 0) {
-          this.a(-70);
+          this.advanceCreatureOverlay(-70);
         }
         if (!(this.field_g <= 32)) {
           for (var2 = 0; var2 < 2; var2++) {
@@ -67,7 +67,7 @@ final class ah extends tia {
         return true;
     }
 
-    ah(BattleScreen param0, CreatureActor param1, int param2, int param3) {
+    DirectionalCreatureParticleTrail(BattleScreen param0, CreatureActor param1, int param2, int param3) {
         super(param0, param1);
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;

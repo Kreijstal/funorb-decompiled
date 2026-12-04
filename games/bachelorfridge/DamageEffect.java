@@ -251,7 +251,7 @@ final class DamageEffect extends EventEffect {
             } else {
               if (var9Lifetime1 == 248) {
                 SauceOfFlameSpecial.setAppletStartupMarker(CreatureFeedingTutorialLesson.d(-31768), (byte) 87);
-                vt.field_m = oja.field_e;
+                CreatureSpriteParticleEmitter.field_m = oja.field_e;
                 vc.a((byte) -77);
                 DiskCacheRequest.field_x = false;
                 stackIn_33_0 = var9Lifetime1;
@@ -288,7 +288,7 @@ final class DamageEffect extends EventEffect {
           if (mba.field_b == ColorRowCache.field_a &&
             StickyEvent.d((byte) -67)) {
             if (ri.field_a != 255) {
-              vt.field_m = BrickPatternOperator.field_m.readString(125);
+              CreatureSpriteParticleEmitter.field_m = BrickPatternOperator.field_m.readString(125);
             } else {
               var9_ref_String = BrickPatternOperator.field_m.readNullableString((byte) 56);
               if (var9_ref_String != null) {
@@ -303,9 +303,9 @@ final class DamageEffect extends EventEffect {
           if (dma.field_b == null) {
             if (DiskCacheRequest.field_x) {
               if (TileOperator.e(-9109) <= 30000L) {
-                vt.field_m = qd.field_n;
+                CreatureSpriteParticleEmitter.field_m = BacteriumVerticalSlideAnimation.field_n;
               } else {
-                vt.field_m = nca.field_b;
+                CreatureSpriteParticleEmitter.field_m = nca.field_b;
               }
               DiskCacheRequest.field_x = false;
               stackIn_63_0 = 249;
@@ -510,7 +510,7 @@ final class DamageEffect extends EventEffect {
         int var2 = -(FishRainSpecial.field_t * FishRainSpecial.field_t) + var1;
         int var3 = BattleSessionController.field_f + (pda.field_p - BattleSessionController.field_f) * var2 / var1;
         SoundCache.field_a.setBounds(120, 31407, 640, ce.field_t, var3);
-        ActorAnimation.a(5, gba.field_Bb, 91, -24 + pda.field_p, lm.field_d, 0, 640);
+        ActorAnimation.a(5, AxisScrollbar.field_Bb, 91, -24 + pda.field_p, lm.field_d, 0, 640);
     }
 
     private final AnimationNode a(int param0, byte param1, CreatureActor param2, int param3, BattleScreen param4) {

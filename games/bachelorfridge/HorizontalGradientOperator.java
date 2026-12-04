@@ -226,8 +226,8 @@ final class HorizontalGradientOperator extends TextureOperator {
           if (param0) {
             field_k = (String) null;
           }
-          oq.field_b = new ProgressMessageDialog(gja.field_m, qia.field_a, param1, gfa.field_i, UiComponent.field_s);
-          gja.field_m.showDialog((UiWidget) (oq.field_b), (byte) 73);
+          oq.field_b = new ProgressMessageDialog(DirectionalCreatureSpriteReveal.field_m, qia.field_a, param1, gfa.field_i, UiComponent.field_s);
+          DirectionalCreatureSpriteReveal.field_m.showDialog((UiWidget) (oq.field_b), (byte) 73);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "uv.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

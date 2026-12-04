@@ -131,7 +131,7 @@ final class DisableAnimation extends EventAnimation {
           if (param2 >= -20) {
             field_x = (wba) null;
           }
-          stackIn_6_0 = vma.c(22);
+          stackIn_6_0 = BacteriumFoodContactAnimation.c(22);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

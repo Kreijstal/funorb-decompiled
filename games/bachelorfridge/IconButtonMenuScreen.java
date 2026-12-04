@@ -150,11 +150,11 @@ abstract class IconButtonMenuScreen extends GameMenuScreen {
         if (param0 != 2) {
           IconButtonMenuScreen.drawMoveTooltip(49, true, -128, (MoveDefinition) null, 0, 127, 48, false, -0.8479634019263611);
         }
-        gja.field_m.closeAllDialogs((byte) -66);
+        DirectionalCreatureSpriteReveal.field_m.closeAllDialogs((byte) -66);
         if (null == hp.field_d) {
-          hp.field_d = new ProgressDialog(gja.field_m, AnimationNode.field_i);
+          hp.field_d = new ProgressDialog(DirectionalCreatureSpriteReveal.field_m, AnimationNode.field_i);
         }
-        gja.field_m.showDialog((UiWidget) (hp.field_d), (byte) 111);
+        DirectionalCreatureSpriteReveal.field_m.showDialog((UiWidget) (hp.field_d), (byte) 111);
     }
 
     void drawMenuButton(boolean param0, int param1, int param2) {

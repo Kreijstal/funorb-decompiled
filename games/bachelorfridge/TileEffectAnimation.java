@@ -142,15 +142,15 @@ final class TileEffectAnimation extends AnimationNode {
         int var16Lifetime2;
         var18 = BachelorFridge.field_y;
         try {
-          var12 = IntHashTable.a(SpriteTileOperator.field_q, param7, ha.field_n, 0);
-          var13 = IntHashTable.a(SpriteTileOperator.field_q, param2, ha.field_n, 0);
+          var12 = IntHashTable.a(SpriteTileOperator.field_q, param7, GreenCreatureParticleBurst.field_n, 0);
+          var13 = IntHashTable.a(SpriteTileOperator.field_q, param2, GreenCreatureParticleBurst.field_n, 0);
           var14 = IntHashTable.a(DualLinkNode.field_l, param4, SnowAnimation.field_x, 0);
           if (param1 < 43) {
             field_j = (String[][]) null;
           }
           var15 = IntHashTable.a(DualLinkNode.field_l, param0, SnowAnimation.field_x, 0);
-          var8_int = IntHashTable.a(SpriteTileOperator.field_q, param6 + param7, ha.field_n, 0);
-          var9 = IntHashTable.a(SpriteTileOperator.field_q, param2 - param6, ha.field_n, 0);
+          var8_int = IntHashTable.a(SpriteTileOperator.field_q, param6 + param7, GreenCreatureParticleBurst.field_n, 0);
+          var9 = IntHashTable.a(SpriteTileOperator.field_q, param2 - param6, GreenCreatureParticleBurst.field_n, 0);
           for (var16 = var12; var8_int > var16; var16++) {
             hba.a(param3, var14, tj.field_b[var16], 7, var15);
           }

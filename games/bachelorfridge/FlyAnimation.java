@@ -110,7 +110,7 @@ final class FlyAnimation extends EventAnimation {
         }
     }
 
-    final void c(int param0) {
+    final void drawBattleAnimation(int param0) {
         int var7 = 0;
         int var8 = 0;
         int var7Lifetime1;
@@ -119,7 +119,7 @@ final class FlyAnimation extends EventAnimation {
         int var8Lifetime2;
         int var7Lifetime1Lifetime1;
         if (param0 >= -10) {
-          this.c(-72);
+          this.drawBattleAnimation(-72);
         }
         int var2 = this.field_F * this.field_v + this.field_G;
         var2 = var2 + this.screen.field_s.field_b;

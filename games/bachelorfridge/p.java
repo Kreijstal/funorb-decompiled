@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class p extends pu {
-    static sga field_n;
+    static VerticalScrollPane field_n;
     static long[] field_l;
     static String field_m;
     static UiComponent field_o;

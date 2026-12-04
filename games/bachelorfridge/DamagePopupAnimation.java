@@ -112,9 +112,9 @@ final class DamagePopupAnimation extends AnimationNode {
             this.field_j = this.field_j >> 1;
           }
           if (this.field_j > 0) {
-            param1.a(16711680, 61, Integer.toString(this.field_j));
+            param1.queueFloatingCreatureText(16711680, 61, Integer.toString(this.field_j));
           } else {
-            param1.a(65280, 28, Integer.toString(-this.field_j));
+            param1.queueFloatingCreatureText(65280, 28, Integer.toString(-this.field_j));
           }
           if (param1.field_s.hp > 0) {
             return;

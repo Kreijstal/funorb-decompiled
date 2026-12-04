@@ -84,7 +84,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
             if (vs.field_d) {
               var1 = dj.field_c;
             } else {
-              if (gja.field_n) {
+              if (DirectionalCreatureSpriteReveal.field_n) {
                 var1 = UiComponent.field_fb;
               }
             }
@@ -250,7 +250,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
             dna.f((byte) -12);
           } else {
             UiComponent.field_fb = var11;
-            gja.field_n = true;
+            DirectionalCreatureSpriteReveal.field_n = true;
           }
           pha.field_a = false;
           sia.field_h = true;

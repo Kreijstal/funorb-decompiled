@@ -161,7 +161,7 @@ final class ShuffleAnimation extends EventAnimation {
           } else {
             stackIn_3_0 = 0;
           }
-          SleepEvent.a(stackIn_3_0, (int[]) null, param0.field_a, param0.field_e, param0.field_g, param0.field_p, -113, (sga) null, param0.field_h);
+          SleepEvent.a(stackIn_3_0, (int[]) null, param0.field_a, param0.field_e, param0.field_g, param0.field_p, -113, (VerticalScrollPane) null, param0.field_h);
           if (param0.field_p == 0 &&
             !hs.a(-75) &&
             SnowAnimation.field_w == null &&

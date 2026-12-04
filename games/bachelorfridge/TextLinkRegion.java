@@ -82,7 +82,7 @@ final class TextLinkRegion extends IntrusiveNode {
             HomingMissileAnimation.field_E = hca.a("benefits", sha.field_l, 126, "button");
             ai.field_a = hca.a("benefits", sha.field_l, 87, "signup_text");
             DisableAnimation.field_y = hca.a("benefits", sha.field_l, 106, "menu_text");
-            ug.field_o = hca.a("benefits", sha.field_l, -115, "button_frame");
+            BacteriumHorizontalSlideAnimation.field_o = hca.a("benefits", sha.field_l, -115, "button_frame");
             PizzaArenaTheme.field_h = hca.a("benefits", sha.field_l, 113, "arrow");
             ShuffleEvent.field_q = (BitmapFont) ((Object) ClamsSpecial.a("large_font", sha.field_l, -58, "benefits", TBomberEvent.field_s));
             MidiNoteMask.field_f = (BitmapFont) ((Object) ClamsSpecial.a("small_font", sha.field_l, 117, "benefits", TBomberEvent.field_s));
@@ -119,11 +119,11 @@ final class TextLinkRegion extends IntrusiveNode {
             AirstrikeSpecial.a(SoftwareRasterizer.field_i, SoftwareRasterizer.field_c * 2 / 3, 16711680, 64, 0, 0);
             SoftwareRasterizer.setTarget(var27, var2, var3);
             SoftwareRasterizer.restoreClip(ie.field_b);
-            WaveformOperator.field_l = 390 + (HomingMissileAnimation.field_E.field_p - ug.field_o.field_p) / 2;
-            SnowEvent.field_u = 434 + (-ug.field_o.field_q + HomingMissileAnimation.field_E.field_q) / 2;
+            WaveformOperator.field_l = 390 + (HomingMissileAnimation.field_E.field_p - BacteriumHorizontalSlideAnimation.field_o.field_p) / 2;
+            SnowEvent.field_u = 434 + (-BacteriumHorizontalSlideAnimation.field_o.field_q + HomingMissileAnimation.field_E.field_q) / 2;
             sha.field_l = null;
-            AgeValidator.field_h = (HomingMissileAnimation.field_E.field_p - ug.field_o.field_p) / 2 + 390;
-            qs.field_o = (-ug.field_o.field_q + HomingMissileAnimation.field_E.field_q) / 2 + 231;
+            AgeValidator.field_h = (HomingMissileAnimation.field_E.field_p - BacteriumHorizontalSlideAnimation.field_o.field_p) / 2 + 390;
+            qs.field_o = (-BacteriumHorizontalSlideAnimation.field_o.field_q + HomingMissileAnimation.field_E.field_q) / 2 + 231;
           }
           if (null == BagpipeAnimation.field_x) {
             return;
@@ -247,7 +247,7 @@ final class TextLinkRegion extends IntrusiveNode {
             is.field_c.draw(0, 0);
           }
           if (HomingMissileAnimation.field_E != null &&
-            null != ug.field_o) {
+            null != BacteriumHorizontalSlideAnimation.field_o) {
             HomingMissileAnimation.field_E.draw(231, 390);
             var1 = ai.field_a;
             if (ClearPendingPetAttackEffect.field_i.field_g == 0) {
@@ -279,7 +279,7 @@ final class TextLinkRegion extends IntrusiveNode {
             rg.drawBenefitsButtonFrameWithIntGuard(stackIn_56_0, stackIn_56_1, stackIn_56_2, stackIn_57_3);
           }
           if (null != HomingMissileAnimation.field_E &&
-            null != ug.field_o) {
+            null != BacteriumHorizontalSlideAnimation.field_o) {
             HomingMissileAnimation.field_E.draw(434, 390);
             DisableAnimation.field_y.draw(0, 0);
             if (1 == ClearPendingPetAttackEffect.field_i.field_g) {

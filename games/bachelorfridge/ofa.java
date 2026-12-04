@@ -62,7 +62,7 @@ final class ofa extends UiComponent {
           var17.field_N = 1;
           this.field_vb = new UiComponent(0L, param2);
           var8 = new UiComponent(0L, param3);
-          var9 = new UiComponent(0L, param3, qd.field_k);
+          var9 = new UiComponent(0L, param3, BacteriumVerticalSlideAnimation.field_k);
           var9.field_N = 1;
           var10 = 50;
           var11 = 0;

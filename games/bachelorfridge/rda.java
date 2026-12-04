@@ -5,7 +5,7 @@ final class rda {
     static UiComponent field_a;
     static byte[] field_b;
 
-    final static void a(byte param0, int param1, int param2, sga param3, int param4, LobbyPlayerEntry param5, int param6) {
+    final static void a(byte param0, int param1, int param2, VerticalScrollPane param3, int param4, LobbyPlayerEntry param5, int param6) {
         PlayerContextMenu var12 = null;
         int var8 = 0;
         int var9 = 0;

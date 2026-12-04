@@ -55,7 +55,7 @@ final class WidgetStyle extends DefaultWidgetRenderer {
             stackIn_3_0 = (UiWidget) (param1);
           }
           var10 = (InteractiveWidget) (stackIn_3_0);
-          ah.a(param0 + param1.x + param1.width, (byte) 110, param3 + param1.y, param0 + param1.x, param1.height + param3 + param1.y);
+          DirectionalCreatureParticleTrail.a(param0 + param1.x + param1.width, (byte) 110, param3 + param1.y, param0 + param1.x, param1.height + param3 + param1.y);
           if (var10 != null) {
             param4 = param4 & var10.field_z;
           }

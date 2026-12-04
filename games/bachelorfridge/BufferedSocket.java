@@ -298,7 +298,7 @@ final class BufferedSocket implements Runnable {
           var13 = -1;
           var14 = -1;
           if (SpriteTileOperator.field_q <= param0 &&
-            param0 <= ha.field_n) {
+            param0 <= GreenCreatureParticleBurst.field_n) {
             var39 = tj.field_b[param0];
             var16 = IntHashTable.a(DualLinkNode.field_l, param3 - param4, SnowAnimation.field_x, 0);
             var17 = IntHashTable.a(DualLinkNode.field_l, param3 + param4, SnowAnimation.field_x, param2 - 170);
@@ -329,14 +329,14 @@ final class BufferedSocket implements Runnable {
               var15 = -var9 + param0;
               var16Lifetime1 = param0 + var9;
               if (var16Lifetime1 >= SpriteTileOperator.field_q &&
-                ha.field_n >= var15) {
+                GreenCreatureParticleBurst.field_n >= var15) {
                 if (var8 > var9) {
                   var17Lifetime1 = it.field_l[var9];
                   var18Lifetime1 = IntHashTable.a(DualLinkNode.field_l, var7_int + param3, SnowAnimation.field_x, param2 - 170);
                   var19Lifetime1 = IntHashTable.a(DualLinkNode.field_l, param3 - var7_int, SnowAnimation.field_x, 0);
                   var20 = IntHashTable.a(DualLinkNode.field_l, param3 + var17Lifetime1, SnowAnimation.field_x, 0);
                   var21 = IntHashTable.a(DualLinkNode.field_l, -var17Lifetime1 + param3, SnowAnimation.field_x, 0);
-                  if (ha.field_n >= var16Lifetime1) {
+                  if (GreenCreatureParticleBurst.field_n >= var16Lifetime1) {
                     var40 = tj.field_b[var16Lifetime1];
                     hba.a(param5, var19Lifetime1, var40, 7, var21);
                     hba.a(param6, var21, var40, 7, var20);
@@ -351,7 +351,7 @@ final class BufferedSocket implements Runnable {
                 } else {
                   var17Lifetime1 = IntHashTable.a(DualLinkNode.field_l, var7_int + param3, SnowAnimation.field_x, 0);
                   var18Lifetime1 = IntHashTable.a(DualLinkNode.field_l, -var7_int + param3, SnowAnimation.field_x, 0);
-                  if (ha.field_n >= var16Lifetime1) {
+                  if (GreenCreatureParticleBurst.field_n >= var16Lifetime1) {
                     hba.a(param5, var18Lifetime1, tj.field_b[var16Lifetime1], 7, var17Lifetime1);
                   }
                   if (SpriteTileOperator.field_q <= var15) {
@@ -365,7 +365,7 @@ final class BufferedSocket implements Runnable {
             if (var16Lifetime1Lifetime1 < SpriteTileOperator.field_q) {
               continue;
             }
-            if (ha.field_n < var15Lifetime1) {
+            if (GreenCreatureParticleBurst.field_n < var15Lifetime1) {
               continue;
             }
             var17Lifetime1Lifetime1 = param3 + var9;
@@ -379,7 +379,7 @@ final class BufferedSocket implements Runnable {
             var17Lifetime1Lifetime1 = IntHashTable.a(DualLinkNode.field_l, var17Lifetime1Lifetime1, SnowAnimation.field_x, param2 ^ 170);
             var18Lifetime1Lifetime1 = IntHashTable.a(DualLinkNode.field_l, var18Lifetime1Lifetime1, SnowAnimation.field_x, 0);
             if (var7_int >= var8) {
-              if (var16Lifetime1Lifetime1 <= ha.field_n) {
+              if (var16Lifetime1Lifetime1 <= GreenCreatureParticleBurst.field_n) {
                 hba.a(param5, var18Lifetime1Lifetime1, tj.field_b[var16Lifetime1Lifetime1], 7, var17Lifetime1Lifetime1);
               }
               if (var15Lifetime1 < SpriteTileOperator.field_q) {
@@ -396,7 +396,7 @@ final class BufferedSocket implements Runnable {
             var19Lifetime1Lifetime1 = stackIn_38_0;
             var20Lifetime1 = IntHashTable.a(DualLinkNode.field_l, param3 + var19Lifetime1Lifetime1, SnowAnimation.field_x, 0);
             var21Lifetime1 = IntHashTable.a(DualLinkNode.field_l, -var19Lifetime1Lifetime1 + param3, SnowAnimation.field_x, 0);
-            if (ha.field_n >= var16Lifetime1Lifetime1) {
+            if (GreenCreatureParticleBurst.field_n >= var16Lifetime1Lifetime1) {
               var42 = tj.field_b[var16Lifetime1Lifetime1];
               hba.a(param5, var18Lifetime1Lifetime1, var42, 7, var21Lifetime1);
               hba.a(param6, var21Lifetime1, var42, 7, var20Lifetime1);

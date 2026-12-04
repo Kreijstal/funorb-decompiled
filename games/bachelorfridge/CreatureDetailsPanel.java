@@ -108,7 +108,7 @@ final class CreatureDetailsPanel {
               var9 = stackIn_43_0;
               var1_int = var1_int + cba.field_d;
               if (var9 != null) {
-                var9.a((um.field_d << 1) + DialogMessagePane.field_D, 28, var8Lifetime1 - vt.field_k, var1_int, (vt.field_k << 1) + var7Lifetime1);
+                var9.a((um.field_d << 1) + DialogMessagePane.field_D, 28, var8Lifetime1 - CreatureSpriteParticleEmitter.field_k, var1_int, (CreatureSpriteParticleEmitter.field_k << 1) + var7Lifetime1);
               }
               var1_int = var1_int + um.field_d;
             }

@@ -86,7 +86,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
     }
 
     final static void a(boolean param0, int param1, int param2) {
-        sga stackIn_3_0;
+        VerticalScrollPane stackIn_3_0;
         int stackIn_3_1;
         int stackIn_3_2;
         int stackIn_3_3;
@@ -119,7 +119,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
           stackIn_3_2 = 2;
           stackIn_3_3 = (6 + 3 * rg.field_h) * param1;
           stackIn_4_4 = (RageAnimation.field_w.field_xb == bga.field_m);
-          var3_int = ((sga) (Object) stackIn_3_0).a(stackIn_3_1, stackIn_3_2, stackIn_3_3, stackIn_4_4, param0, true) ? 1 : 0;
+          var3_int = ((VerticalScrollPane) (Object) stackIn_3_0).handleVerticalScrollInput(stackIn_3_1, stackIn_3_2, stackIn_3_3, stackIn_4_4, param0, true) ? 1 : 0;
           var4 = RageAnimation.field_w.field_wb.children;
           var5 = -98 / ((-4 - param2) / 42);
           if (2 != um.field_c &&

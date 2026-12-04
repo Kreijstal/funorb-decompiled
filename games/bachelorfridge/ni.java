@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ni extends pv {
+final class ni extends BacteriumAnimation {
     static ModelMesh field_l;
     static String field_k;
     static Sprite field_j;
@@ -75,12 +75,12 @@ final class ni extends pv {
 
     private final int c(boolean param0) {
         if (!param0) {
-          this.b(true);
+          this.advanceBacteriumAnimation(true);
         }
         return 50;
     }
 
-    final boolean b(boolean param0) {
+    final boolean advanceBacteriumAnimation(boolean param0) {
         int fieldTemp$0 = this.field_g + 1;
         this.field_g = this.field_g + 1;
         if (!(fieldTemp$0 <= this.c(param0))) {

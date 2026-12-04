@@ -111,7 +111,7 @@ final class wi extends w implements TextureProvider {
           return true;
         }
         if (gf.field_k == 102) {
-          da.field_d.f((byte) -118);
+          da.field_d.closeQuickChatSubmenus((byte) -118);
           return true;
         }
         if (param0 < 71) {
@@ -120,7 +120,7 @@ final class wi extends w implements TextureProvider {
         if (null == da.field_d) {
           return false;
         }
-        if (da.field_d.b(param2, -19044, param1)) {
+        if (da.field_d.handleQuickChatShortcut(param2, -19044, param1)) {
           return true;
         }
         return false;

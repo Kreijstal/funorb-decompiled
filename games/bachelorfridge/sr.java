@@ -76,12 +76,12 @@ final class sr {
             PlaceCreatureEffect.field_j.field_p = 0;
             var5 = PlaceCreatureEffect.field_j;
             var5.field_sb = 0;
-            cw.field_yb.field_p = 0;
-            var6 = cw.field_yb;
+            VerticalScrollbar.field_yb.field_p = 0;
+            var6 = VerticalScrollbar.field_yb;
             var6.field_sb = 0;
             GzipDecompressor.field_a.field_Z = tw.field_d.toUpperCase();
             var7 = (2 + ho.field_g.field_sb) / 2;
-            cw.field_yb.setBounds(40, 31407, var7 - 2, 0, ho.field_g.field_p - 40);
+            VerticalScrollbar.field_yb.setBounds(40, 31407, var7 - 2, 0, ho.field_g.field_p - 40);
             PlaceCreatureEffect.field_j.setBounds(40, 31407, -var7 + ho.field_g.field_sb, var7, ho.field_g.field_p - 40);
             if (1 == qha.field_c.length &&
               qha.field_c[0] == 2) {
@@ -130,7 +130,7 @@ final class sr {
                 stackIn_44_3 = ffa.field_h;
               }
               stackIn_43_0.field_Z = lga.substituteIndexedPlaceholders(stackIn_43_1, stackIn_43_2, stackIn_44_3);
-              cw.field_yb.field_Z = FullscreenNoticeType.field_a;
+              VerticalScrollbar.field_yb.field_Z = FullscreenNoticeType.field_a;
               ShieldSpecial.field_q = true;
               jj.field_wb.field_u = true;
               if (null != pha.field_h) {
@@ -190,19 +190,19 @@ final class sr {
               var9 = var16;
               var9 = var16;
               var9 = var16;
-              var10Lifetime1 = cw.field_yb.field_jb.stringWidth(var16) + cw.field_yb.field_jb.charWidth('.') * 3;
-              cw.field_yb.field_N = 0;
+              var10Lifetime1 = VerticalScrollbar.field_yb.field_jb.stringWidth(var16) + VerticalScrollbar.field_yb.field_jb.charWidth('.') * 3;
+              VerticalScrollbar.field_yb.field_N = 0;
               if ((MoveEventAnimation.field_v & 48) == 16) {
                 var9 = var16 + ".";
               }
-              cw.field_yb.field_L = (cw.field_yb.field_sb - var10Lifetime1) / 2;
+              VerticalScrollbar.field_yb.field_L = (VerticalScrollbar.field_yb.field_sb - var10Lifetime1) / 2;
               if ((MoveEventAnimation.field_v & 48) == 32) {
                 var9 = (String) (var9) + "..";
               }
               if ((48 & MoveEventAnimation.field_v) == 48) {
                 var9 = (String) (var9) + "...";
               }
-              cw.field_yb.field_Z = (String) (var9);
+              VerticalScrollbar.field_yb.field_Z = (String) (var9);
               PlaceCreatureEffect.field_j.field_Z = bga.field_f.toUpperCase();
             }
           }

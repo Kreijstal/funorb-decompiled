@@ -133,22 +133,22 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
             return;
           }
           if (0L != param1 % 10L) {
-            pv.sleepIgnoringInterrupts(20182, param1);
+            BacteriumAnimation.sleepIgnoringInterrupts(20182, param1);
             return;
           }
-          pv.sleepIgnoringInterrupts(20182, param1 - 1L);
-          pv.sleepIgnoringInterrupts(20182, 1L);
+          BacteriumAnimation.sleepIgnoringInterrupts(20182, param1 - 1L);
+          BacteriumAnimation.sleepIgnoringInterrupts(20182, 1L);
           return;
         }
         if (param1 <= 0L) {
           return;
         }
         if (0L != param1 % 10L) {
-          pv.sleepIgnoringInterrupts(20182, param1);
+          BacteriumAnimation.sleepIgnoringInterrupts(20182, param1);
           return;
         }
-        pv.sleepIgnoringInterrupts(20182, param1 - 1L);
-        pv.sleepIgnoringInterrupts(20182, 1L);
+        BacteriumAnimation.sleepIgnoringInterrupts(20182, param1 - 1L);
+        BacteriumAnimation.sleepIgnoringInterrupts(20182, 1L);
     }
 
     final void updateMouseOver(int param0, int param1, UiWidget param2, int param3) {

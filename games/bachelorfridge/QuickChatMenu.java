@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nv extends UiComponent {
-    private nv field_Eb;
+final class QuickChatMenu extends UiComponent {
+    private QuickChatMenu field_Eb;
     static IndexedSprite field_wb;
     private int field_Ib;
     private int[] field_yb;
     private int field_Ab;
-    private nv[] field_Hb;
+    private QuickChatMenu[] field_Hb;
     private int field_Bb;
     private gna[] field_vb;
     private char[] field_Db;
@@ -24,27 +24,27 @@ final class nv extends UiComponent {
         }
     }
 
-    final int b(boolean param0) {
+    final int getOpenMenuWidth(boolean param0) {
         if (param0) {
           this.field_Db = (char[]) null;
         }
-        return this.field_Fb + (this.field_Eb != null ? this.field_Eb.b(param0) : 0);
+        return this.field_Fb + (this.field_Eb != null ? this.field_Eb.getOpenMenuWidth(param0) : 0);
     }
 
-    final void a(byte param0, int param1, int param2, int param3, int param4, int param5) {
+    final void layoutQuickChatMenu(byte param0, int param1, int param2, int param3, int param4, int param5) {
         int var7;
         int var8;
         int var9;
         int var7Lifetime1;
         var9 = BachelorFridge.field_y;
         if (param0 >= -91) {
-          nv.releaseStatics(-20);
+          QuickChatMenu.releaseStatics(-20);
         }
         this.field_Fb = 2 * param4 + this.field_Gb;
         this.setBounds(this.field_Ib, 31407, this.field_Fb, param3, param2 - this.field_Ib);
         if (param1 != this.field_zb) {
           this.field_zb = param1;
-          this.b(this.field_Bb, false);
+          this.positionAnimatedMenuRows(this.field_Bb, false);
         }
         for (var7 = 0; this.field_Cb > var7; var7++) {
           this.field_vb[var7].a(this.field_Fb, param4, this.field_Ab, 0, param5, (byte) -88, this.field_vb[var7].field_rb);
@@ -54,22 +54,22 @@ final class nv extends UiComponent {
           var7Lifetime1 = this.field_Hb[this.field_xb].field_Cb;
           for (var8 = (this.field_xb + var7Lifetime1) * this.field_Ab + this.field_rb; var8 > param2; var8 = var8 - this.field_Ab) {
           }
-          this.field_Hb[this.field_xb].a((byte) -97, this.field_vb[this.field_xb].field_M, var8, this.field_Fb + param3, param4, param5);
+          this.field_Hb[this.field_xb].layoutQuickChatMenu((byte) -97, this.field_vb[this.field_xb].field_M, var8, this.field_Fb + param3, param4, param5);
         }
     }
 
-    private final void a(int param0, int param1, int param2, boolean param3) {
+    private final void activateQuickChatEntry(int param0, int param1, int param2, boolean param3) {
         int var5;
         int var6;
         int var7;
         String var8;
         var7 = BachelorFridge.field_y;
         if (!param3) {
-          this.a(-125, -33, -91);
+          this.updateQuickChatMenu(-125, -33, -91);
         }
         if (this.field_xb == param1) {
-          this.f((byte) -128);
-          this.b(0, false);
+          this.closeQuickChatSubmenus((byte) -128);
+          this.positionAnimatedMenuRows(0, false);
         } else {
           if (this.field_Hb[param1] == null) {
             if (this.field_yb[param1] == -1) {
@@ -92,24 +92,24 @@ final class nv extends UiComponent {
               FloatingNotice.resetLobbyRequestThrottle(true);
             }
           } else {
-            this.f((byte) -98);
-            this.b(0, false);
+            this.closeQuickChatSubmenus((byte) -98);
+            this.positionAnimatedMenuRows(0, false);
             this.field_xb = param1;
             this.field_Eb = this.field_Hb[this.field_xb];
             ReportAbusePanel.a(this.field_Eb, (byte) 59);
-            this.field_Eb.b(12, false);
+            this.field_Eb.positionAnimatedMenuRows(12, false);
           }
         }
     }
 
-    private final void b(int param0, boolean param1) {
+    private final void positionAnimatedMenuRows(int param0, boolean param1) {
         int var5 = 0;
         int var3 = 0;
         int var4 = 0;
         int var6 = BachelorFridge.field_y;
         this.field_Bb = param0;
         if (param1) {
-          this.b(false);
+          this.getOpenMenuWidth(false);
         }
         for (var5 = 0; this.field_Cb > var5; var5++) {
           var3 = var5 * this.field_Ab;
@@ -118,7 +118,7 @@ final class nv extends UiComponent {
         }
     }
 
-    final void f(byte param0) {
+    final void closeQuickChatSubmenus(byte param0) {
         int var3 = 0;
         gna var4 = null;
         int var5 = BachelorFridge.field_y;
@@ -130,15 +130,15 @@ final class nv extends UiComponent {
           var4.field_R = 0;
         }
         if (param0 > -90) {
-          this.b(false);
+          this.getOpenMenuWidth(false);
         }
         if (this.field_Eb != null) {
-          this.field_Eb.f((byte) -97);
+          this.field_Eb.closeQuickChatSubmenus((byte) -97);
           this.field_Eb.unlink(false);
         }
         this.field_Eb = null;
         this.field_xb = -1;
-        this.b(12, false);
+        this.positionAnimatedMenuRows(12, false);
     }
 
     final static boolean a(int param0, int param1, int param2, int param3) {
@@ -183,7 +183,7 @@ final class nv extends UiComponent {
         return var4 != 0;
     }
 
-    nv(long param0, UiComponent param1, UiComponent param2, UiComponent param3, nv[] param4, int[] param5, String[] param6, char[] param7) {
+    QuickChatMenu(long param0, UiComponent param1, UiComponent param2, UiComponent param3, QuickChatMenu[] param4, int[] param5, String[] param6, char[] param7) {
         super(param0, param1);
         int var13 = 0;
         RuntimeException stackIn_15_0 = null;
@@ -240,7 +240,7 @@ final class nv extends UiComponent {
             }
           }
           this.field_Gb = this.field_Gb + (10 + kga.field_a.field_n);
-          this.b(12, false);
+          this.positionAnimatedMenuRows(12, false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -292,7 +292,7 @@ final class nv extends UiComponent {
         }
     }
 
-    final boolean b(int param0, int param1, int param2) {
+    final boolean handleQuickChatShortcut(int param0, int param1, int param2) {
         int var4;
         int var5;
         int var6;
@@ -304,11 +304,11 @@ final class nv extends UiComponent {
         if (null != this.field_Eb) {
           if (var4 != 0 &&
             -1 == this.field_Eb.field_xb) {
-            this.f((byte) -107);
-            this.b(0, false);
+            this.closeQuickChatSubmenus((byte) -107);
+            this.positionAnimatedMenuRows(0, false);
             return true;
           }
-          return this.field_Eb.b(param0, param1 ^ 0, param2);
+          return this.field_Eb.handleQuickChatShortcut(param0, param1 ^ 0, param2);
         }
         if (this.field_Eb == null &&
           this == da.field_d &&
@@ -321,7 +321,7 @@ final class nv extends UiComponent {
           this.field_zb = -75;
         }
         if (var5 > 0) {
-          if (var5 == gja.field_l) {
+          if (var5 == DirectionalCreatureSpriteReveal.field_l) {
             var5 = 63;
           }
           var6 = 0;
@@ -330,14 +330,14 @@ final class nv extends UiComponent {
               var6++;
               continue;
             }
-            this.a(param2, var6, param0, true);
+            this.activateQuickChatEntry(param2, var6, param0, true);
             return true;
           }
         }
         return false;
     }
 
-    final boolean g(int param0) {
+    final boolean hasPressedMenuEntry(int param0) {
         int var2;
         gna[] var3;
         int var4;
@@ -369,25 +369,25 @@ final class nv extends UiComponent {
         if (var2 == 0 &&
           this.field_xb != -1 &&
           null != this.field_Hb[this.field_xb]) {
-          stackIn_18_0 = (!this.field_Hb[this.field_xb].g(-16360)) ? 0 : 1;
+          stackIn_18_0 = (!this.field_Hb[this.field_xb].hasPressedMenuEntry(-16360)) ? 0 : 1;
           var2 = stackIn_18_0;
         }
         return var2 != 0;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void updateQuickChatMenu(int param0, int param1, int param2) {
         int var4_int = 0;
         gna var5;
         int var6;
         gna stackIn_7_0 = null;
         boolean stackIn_8_1 = false;
-        nv var4;
-        nv var7;
+        QuickChatMenu var4;
+        QuickChatMenu var7;
         var6 = BachelorFridge.field_y;
         for (var4_int = 0; var4_int < this.field_vb.length; var4_int++) {
           var5 = this.field_vb[var4_int];
           if (var5.field_R == 1) {
-            this.a(param0, var4_int, param2, true);
+            this.activateQuickChatEntry(param0, var4_int, param2, true);
             stackIn_7_0 = var5;
             stackIn_8_1 = (this.field_xb == var4_int);
             stackIn_7_0.field_t = stackIn_8_1;
@@ -400,11 +400,11 @@ final class nv extends UiComponent {
           var7 = this.field_Hb[this.field_xb];
           var4 = var7;
           if (var4 != null) {
-            var7.a(param0, param1 ^ 0, param2);
+            var7.updateQuickChatMenu(param0, param1 ^ 0, param2);
           }
         }
         if (this.field_Bb > 0) {
-          this.b(-1 + this.field_Bb, false);
+          this.positionAnimatedMenuRows(-1 + this.field_Bb, false);
         }
     }
 

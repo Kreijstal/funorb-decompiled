@@ -37,15 +37,15 @@ final class CreatureActor extends IntrusiveNode {
     final void playAnimation(int param0, int param1) {
         this.field_f.setCreatureAnimationState((byte) 28, this.field_s.field_o.field_b, param1);
         if (param0 != -1) {
-          this.c((byte) 96);
+          this.initializeCreatureVisualState((byte) 96);
         }
     }
 
-    final void a(int param0, int param1, String param2) {
+    final void queueFloatingCreatureText(int param0, int param1, String param2) {
         try {
           if (param1 < 7) {
             String var5 = (String) null;
-            this.a(-38, 92, (String) null);
+            this.queueFloatingCreatureText(-38, 92, (String) null);
           }
           this.field_t.addLast(new FloatingNotice(ActorAnimation.field_u, param2, param0, 4096, 20, 30, 50, (-8 + ActorAnimation.field_u.field_F) * (-1 + this.field_t.countWithOffset(0)) + 8), true);
         } catch (RuntimeException runtimeException) {
@@ -62,7 +62,7 @@ final class CreatureActor extends IntrusiveNode {
         field_q = null;
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean isLeapYear(int param0, int param1) {
         if (param1 < 0) {
           return 0 == (param1 + 1) % 4 ? true : false;
         }
@@ -84,12 +84,12 @@ final class CreatureActor extends IntrusiveNode {
         return false;
     }
 
-    final static nv a(UiComponent param0, jc param1, UiComponent param2, UiComponent param3, boolean param4) {
+    final static QuickChatMenu a(UiComponent param0, jc param1, UiComponent param2, UiComponent param3, boolean param4) {
         int var14 = 0;
         Object stackIn_3_0 = null;
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;
-        nv stackIn_27_0 = null;
+        QuickChatMenu stackIn_27_0 = null;
         RuntimeException stackIn_30_0 = null;
         StringBuilder stackIn_30_1 = null;
         String stackIn_31_2 = null;
@@ -107,7 +107,7 @@ final class CreatureActor extends IntrusiveNode {
         String[] var8 = null;
         char[] var9 = null;
         int[] var10 = null;
-        nv[] var11 = null;
+        QuickChatMenu[] var11 = null;
         int var12 = 0;
         jc var13_ref_jc = null;
         int var13 = 0;
@@ -123,7 +123,7 @@ final class CreatureActor extends IntrusiveNode {
         try {
           if (param1 == null) {
             stackIn_3_0 = null;
-            return (nv) (stackIn_3_0);
+            return (QuickChatMenu) (stackIn_3_0);
           }
           if (null == param1.field_u) {
             stackIn_7_0 = 0;
@@ -148,7 +148,7 @@ final class CreatureActor extends IntrusiveNode {
           var20 = new int[var7];
           var18 = var20;
           var10 = var18;
-          var11 = new nv[var7];
+          var11 = new QuickChatMenu[var7];
           if (param1.field_u != null) {
             for (var12 = 0; var12 < param1.field_u.length; var12++) {
               var13_ref_jc = bga.field_l.a((byte) 105, param1.field_u[var12]);
@@ -178,7 +178,7 @@ final class CreatureActor extends IntrusiveNode {
               }
             }
           }
-          stackIn_27_0 = new nv(0L, param3, param0, param2, var11, var20, var8, var21);
+          stackIn_27_0 = new QuickChatMenu(0L, param3, param0, param2, var11, var20, var8, var21);
           return stackIn_27_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -214,19 +214,19 @@ final class CreatureActor extends IntrusiveNode {
 
     final static boolean d(byte param0) {
         if (param0 < 7) {
-          CreatureActor.a(54, -103);
+          CreatureActor.isLeapYear(54, -103);
         }
         return WhirlpoolDigest.field_d > 250 ? true : false;
     }
 
-    final void c(byte param0) {
+    final void initializeCreatureVisualState(byte param0) {
         this.field_f = this.field_s.createCreatureModel((byte) -78);
         this.field_f.field_b = this.field_s.field_o.field_k.field_b;
         this.field_t = new IntrusiveDeque();
         this.field_n = new IntrusiveDeque();
         this.field_j = this.field_s.hp;
         if (param0 >= -53) {
-          this.a(124);
+          this.advanceCreatureVisualState(124);
         }
         this.b(false);
     }
@@ -253,7 +253,7 @@ final class CreatureActor extends IntrusiveNode {
         this.field_f.setCreatureAnimationState((byte) 90, this.field_s.field_o.field_b, 0);
     }
 
-    final void a(int param0) {
+    final void advanceCreatureVisualState(int param0) {
         int stackIn_20_0 = 0;
         int var3;
         gca var4;
@@ -314,7 +314,7 @@ final class CreatureActor extends IntrusiveNode {
     CreatureActor(BattleCreature param0) {
         try {
           this.field_s = param0;
-          this.c((byte) -126);
+          this.initializeCreatureVisualState((byte) -126);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ad.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }

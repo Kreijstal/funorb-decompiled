@@ -3,32 +3,32 @@
  */
 import java.util.*;
 
-class tia extends IntrusiveNode {
+class CreatureOverlayEffect extends IntrusiveNode {
     CreatureActor field_h;
     Random field_f;
     int field_g;
 
     final static void b(boolean param0) {
         if (param0) {
-          tia.b(false);
+          CreatureOverlayEffect.b(false);
         }
     }
 
-    void a(int param0, int param1, int param2) {
+    void drawCreatureOverlay(int param0, int param1, int param2) {
         if (param1 != 25415) {
-          this.a(61, 127, 83);
+          this.drawCreatureOverlay(61, 127, 83);
         }
     }
 
-    boolean a(int param0) {
+    boolean advanceCreatureOverlay(int param0) {
         if (param0 > 0) {
-          tia.b(false);
+          CreatureOverlayEffect.b(false);
           return false;
         }
         return false;
     }
 
-    tia(BattleScreen param0, CreatureActor param1) {
+    CreatureOverlayEffect(BattleScreen param0, CreatureActor param1) {
         this.field_f = new Random();
         try {
           this.field_h = param1;

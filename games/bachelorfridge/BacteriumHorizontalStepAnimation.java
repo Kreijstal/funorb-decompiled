@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aja extends pv {
+final class BacteriumHorizontalStepAnimation extends BacteriumAnimation {
     private double field_j;
     static UiComponent field_p;
     static UiComponent field_l;
@@ -22,7 +22,7 @@ final class aja extends pv {
         if (param0 != 11) {
           return true;
         }
-        if (!gja.b(param0 - 16114)) {
+        if (!DirectionalCreatureSpriteReveal.b(param0 - 16114)) {
           return false;
         }
         if ((ResourceArchive.field_b & 8) == 0) {
@@ -52,7 +52,7 @@ final class aja extends pv {
         return this.field_n + (int)((double)this.field_g * this.field_j);
     }
 
-    final boolean b(boolean param0) {
+    final boolean advanceBacteriumAnimation(boolean param0) {
         int discarded$1 = 0;
         int fieldTemp$0 = this.field_g + 1;
         this.field_g = this.field_g + 1;
@@ -85,7 +85,7 @@ final class aja extends pv {
         return false;
     }
 
-    aja(FridgeCreature param0, int param1) {
+    BacteriumHorizontalStepAnimation(FridgeCreature param0, int param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;

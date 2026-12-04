@@ -40,7 +40,7 @@ final class SleepAnimation extends EventAnimation {
         while (var3 != null) {
           var4 = var3.target.resolveCreatureView(-27449, this.screen);
           var4.playAnimation(param0 + 10648, 6);
-          var4.a(24831, 95, kna.field_g[29]);
+          var4.queueFloatingCreatureText(24831, 95, kna.field_g[29]);
           var3.apply(var2, this.screen.field_h, 12);
           var3 = (DamageEffect) (this.field_x.effects.nextForward(0));
         }

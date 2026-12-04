@@ -143,7 +143,7 @@ final class ColorRowCache {
           var37 = var30;
           var38 = (var12 - 1) * var29;
           if (SpriteTileOperator.field_q <= param5 &&
-            param5 <= ha.field_n) {
+            param5 <= GreenCreatureParticleBurst.field_n) {
             var57 = tj.field_b[param5];
             var40 = IntHashTable.a(DualLinkNode.field_l, -param7 + param6, SnowAnimation.field_x, 0);
             var41 = IntHashTable.a(DualLinkNode.field_l, param6 + param7, SnowAnimation.field_x, 0);
@@ -207,7 +207,7 @@ final class ColorRowCache {
             if (var41Lifetime1 < SpriteTileOperator.field_q) {
               continue;
             }
-            if (ha.field_n < var40Lifetime1) {
+            if (GreenCreatureParticleBurst.field_n < var40Lifetime1) {
               continue;
             }
             var42Lifetime1 = IntHashTable.a(DualLinkNode.field_l, param6 + var8_int, SnowAnimation.field_x, 0);
@@ -216,7 +216,7 @@ final class ColorRowCache {
               if (var40Lifetime1 >= SpriteTileOperator.field_q) {
                 hba.a(param1, var43Lifetime1, tj.field_b[var40Lifetime1], 7, var42Lifetime1);
               }
-              if (ha.field_n < var41Lifetime1) {
+              if (GreenCreatureParticleBurst.field_n < var41Lifetime1) {
                 continue;
               }
               hba.a(param1, var43Lifetime1, tj.field_b[var41Lifetime1], 7, var42Lifetime1);
@@ -230,7 +230,7 @@ final class ColorRowCache {
               hba.a(param4, var45, var58, 7, var44);
               hba.a(param1, var44, var58, 7, var42Lifetime1);
             }
-            if (ha.field_n < var41Lifetime1) {
+            if (GreenCreatureParticleBurst.field_n < var41Lifetime1) {
               continue;
             }
             var59 = tj.field_b[var41Lifetime1];

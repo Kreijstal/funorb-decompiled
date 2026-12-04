@@ -37,7 +37,7 @@ final class StripedProgressWidget extends UiWidget {
         var8 = BachelorFridge.field_y;
         try {
           var5_int = param1 + this.width;
-          ah.a(-this.field_N.field_q + var5_int, (byte) -99, param0, param1 + this.field_N.field_q, this.height + param0);
+          DirectionalCreatureParticleTrail.a(-this.field_N.field_q + var5_int, (byte) -99, param0, param1 + this.field_N.field_q, this.height + param0);
           var6 = param1 - this.field_C;
           if (param2 != 2) {
             StripedProgressWidget.d(12, 87, 19);
@@ -220,7 +220,7 @@ final class StripedProgressWidget extends UiWidget {
         int var7 = 102 % ((-20 - param0) / 54);
         this.drawStripeTexture(var6, var5, 2, this.field_D[0]);
         if (this.field_M < 65536) {
-          ah.a(var5 + this.width, (byte) 97, var6, var5 + (this.width * this.field_M >> 16), this.height + var6);
+          DirectionalCreatureParticleTrail.a(var5 + this.width, (byte) 97, var6, var5 + (this.width * this.field_M >> 16), this.height + var6);
           this.drawStripeTexture(var6, var5, 2, this.field_D[1]);
           db.b(70);
         }

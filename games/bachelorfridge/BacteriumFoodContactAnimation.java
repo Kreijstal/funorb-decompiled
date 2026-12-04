@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vma extends pv {
+final class BacteriumFoodContactAnimation extends BacteriumAnimation {
     static Sprite[] field_j;
 
     public static void releaseStatics(int param0) {
@@ -166,7 +166,7 @@ final class vma extends pv {
         return var1;
     }
 
-    final boolean b(boolean param0) {
+    final boolean advanceBacteriumAnimation(boolean param0) {
         if (!param0) {
           return true;
         }
@@ -192,16 +192,16 @@ final class vma extends pv {
             field_j = (Sprite[]) null;
           }
           InsanoSauceSpecial.c(false);
-          gja.field_m.closeAllDialogs((byte) -66);
+          DirectionalCreatureSpriteReveal.field_m.closeAllDialogs((byte) -66);
           FridgeScreen.field_e = new LoginPanel(IncomingSpecial.field_p, (String) null, gfa.field_i, param2, param1);
-          kka.field_l = new StandardContentDialog(gja.field_m, FridgeScreen.field_e);
-          gja.field_m.showDialog((UiWidget) (kka.field_l), (byte) 63);
+          kka.field_l = new StandardContentDialog(DirectionalCreatureSpriteReveal.field_m, FridgeScreen.field_e);
+          DirectionalCreatureSpriteReveal.field_m.showDialog((UiWidget) (kka.field_l), (byte) 63);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "vma.F(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
-    vma(FridgeCreature param0, it param1) {
+    BacteriumFoodContactAnimation(FridgeCreature param0, it param1) {
         try {
           this.field_f = param0;
         } catch (RuntimeException runtimeException) {
@@ -219,10 +219,10 @@ final class vma extends pv {
             field_j = (Sprite[]) null;
           }
           InsanoSauceSpecial.c(false);
-          gja.field_m.closeAllDialogs((byte) -66);
+          DirectionalCreatureSpriteReveal.field_m.closeAllDialogs((byte) -66);
           FridgeScreen.field_e = new LoginPanel(IncomingSpecial.field_p, (String) null, gfa.field_i, param2, param1);
-          kka.field_l = new StandardContentDialog(gja.field_m, FridgeScreen.field_e);
-          gja.field_m.showDialog((UiWidget) (kka.field_l), (byte) 63);
+          kka.field_l = new StandardContentDialog(DirectionalCreatureSpriteReveal.field_m, FridgeScreen.field_e);
+          DirectionalCreatureSpriteReveal.field_m.showDialog((UiWidget) (kka.field_l), (byte) 63);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "vma.F(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

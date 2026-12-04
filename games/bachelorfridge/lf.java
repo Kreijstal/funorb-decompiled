@@ -27,7 +27,7 @@ final class lf {
         if (param0 >= 57) {
           MoveDefinition.b((byte) -34);
           mda.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, 31407, 400, 105, 350);
-          RasterBuffer.field_d = new wl("foodlist", mda.field_b, cb.field_m, nha.field_e);
+          RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, cb.field_m, nha.field_e);
           iu.d(118);
           SnowEvent.field_t = "";
           var1 = BananarangAnimation.field_Q;
@@ -72,7 +72,7 @@ final class lf {
         lf.resetStaticState(-42);
         MoveDefinition.b((byte) -34);
         mda.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, 31407, 400, 105, 350);
-        RasterBuffer.field_d = new wl("foodlist", mda.field_b, cb.field_m, nha.field_e);
+        RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, cb.field_m, nha.field_e);
         iu.d(118);
         SnowEvent.field_t = "";
         var1Lifetime1 = BananarangAnimation.field_Q;

@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ug extends pv {
+final class BacteriumHorizontalSlideAnimation extends BacteriumAnimation {
     private int field_j;
     private int field_n;
-    static wl field_q;
+    static TwoAxisScrollPane field_q;
     private double field_p;
     static String field_m;
     static int[][] field_l;
@@ -78,7 +78,7 @@ final class ug extends pv {
         return (int)((double)this.field_g * this.field_p) + this.field_n;
     }
 
-    final boolean b(boolean param0) {
+    final boolean advanceBacteriumAnimation(boolean param0) {
         int fieldTemp$0 = this.field_g + 1;
         this.field_g = this.field_g + 1;
         if (fieldTemp$0 > this.c(-137)) {
@@ -106,7 +106,7 @@ final class ug extends pv {
         return false;
     }
 
-    ug(FridgeCreature param0, int param1) {
+    BacteriumHorizontalSlideAnimation(FridgeCreature param0, int param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;

@@ -17,10 +17,10 @@ final class CreaturePoseAnimation extends AnimationNode {
         BoardView.field_t = param1;
         if (param3 != -64) {
           field_j = (String) null;
-          ah.field_l = param4;
+          DirectionalCreatureParticleTrail.field_l = param4;
           return;
         }
-        ah.field_l = param4;
+        DirectionalCreatureParticleTrail.field_l = param4;
     }
 
     final static int d(int param0) {

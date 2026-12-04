@@ -33,7 +33,7 @@ final class mj extends lg {
         SoftwareRasterizer.fillRoundedRectangleAlpha(40 + this.field_g, this.field_f + 20, -110 + this.field_d, -30 + this.field_c, 20, 65793, 64);
         ColorizeOperator.a(1, 14, 300, 16777215, 16 + this.field_f, 300, 65793, true, this.field_b, 0, this.field_g + 54);
         EventAnimation.field_r.draw(350, 330);
-        laa.a(356, (byte) -112, 402, 16777215, BananarangSpecial.field_s, 65793);
+        BacteriumVerticalStepAnimation.a(356, (byte) -112, 402, 16777215, BananarangSpecial.field_s, 65793);
     }
 
     mj(int param0, int param1, int param2, int param3, String param4) {

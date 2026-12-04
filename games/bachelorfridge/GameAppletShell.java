@@ -511,9 +511,9 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         Object var6 = null;
         try {
           var2_long = f.correctedCurrentTimeMillis((byte) 73);
-          var4 = BananarangAnimation.field_C[laa.field_j];
-          BananarangAnimation.field_C[laa.field_j] = var2_long;
-          laa.field_j = 1 + laa.field_j & 31;
+          var4 = BananarangAnimation.field_C[BacteriumVerticalStepAnimation.field_j];
+          BananarangAnimation.field_C[BacteriumVerticalStepAnimation.field_j] = var2_long;
+          BacteriumVerticalStepAnimation.field_j = 1 + BacteriumVerticalStepAnimation.field_j & 31;
           if (var4 != 0L &&
             var4 < var2_long) {
           }

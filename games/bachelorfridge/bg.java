@@ -33,7 +33,7 @@ final class bg extends BoardChange {
     }
 
     final static void a(int param0) {
-        aja.field_p = null;
+        BacteriumHorizontalStepAnimation.field_p = null;
         qc.field_b = null;
         CreatureSpriteRenderer.field_q = true;
         ChangeCreatureStatOrHealthEffect.field_k = null;

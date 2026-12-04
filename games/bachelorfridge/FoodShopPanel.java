@@ -11,9 +11,9 @@ final class FoodShopPanel {
     UiComponent field_l;
     private UiComponent field_t;
     private UiComponent field_s;
-    private gba field_m;
+    private AxisScrollbar field_m;
     private UiComponent field_k;
-    private wl field_q;
+    private TwoAxisScrollPane field_q;
     lha field_p;
     private int field_d;
     private UiComponent field_r;
@@ -651,11 +651,11 @@ final class FoodShopPanel {
         this.field_e.field_A = og.field_b;
         this.field_e.field_N = 1;
         this.field_e.field_eb = og.field_b;
-        this.field_m = new gba("scrollbar", this.field_e, new Sprite(8, 8), new Sprite(8, 8), this.field_n, this.field_e, true);
+        this.field_m = new AxisScrollbar("scrollbar", this.field_e, new Sprite(8, 8), new Sprite(8, 8), this.field_n, this.field_e, true);
         cc.field_b = new UiComponent();
         cc.field_b.setBounds(506, 31407, 170, 442, 161);
-        this.field_q = new wl("basket", cc.field_b, this.field_n, this.field_m);
-        this.field_q.a(0, 154, false, 19, 261, 410, 198);
+        this.field_q = new TwoAxisScrollPane("basket", cc.field_b, this.field_n, this.field_m);
+        this.field_q.layoutTwoAxisScrollPane(0, 154, false, 19, 261, 410, 198);
     }
 
     final int countFrozenCreatures(int param0) {
@@ -705,7 +705,7 @@ final class FoodShopPanel {
         }
         this.field_k.updateComponentTreeInput(19842, true);
         this.field_q.updateComponentTreeInput(19842, true);
-        this.field_q.a(vc.field_a * 32, param0, 32, 120);
+        this.field_q.updateTwoAxisScrollPosition(vc.field_a * 32, param0, 32, 120);
         if (this.field_a == 1 &&
           this.field_b < 260) {
           this.field_b = this.field_b + 16;

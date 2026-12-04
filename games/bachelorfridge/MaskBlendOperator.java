@@ -40,7 +40,7 @@ final class MaskBlendOperator extends TextureOperator {
           if (jv.field_j == 11) {
             dja.b(false);
           }
-          nl.a(qd.field_q, MassPoisonSpecial.field_p, wk.field_b, -36);
+          nl.a(BacteriumVerticalSlideAnimation.field_q, MassPoisonSpecial.field_p, wk.field_b, -36);
           if (param1 > -122) {
             field_k = (int[]) null;
           }

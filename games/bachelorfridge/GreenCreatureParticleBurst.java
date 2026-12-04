@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ha extends tia {
+final class GreenCreatureParticleBurst extends CreatureOverlayEffect {
     static int field_n;
     private IntrusiveDeque field_j;
     static ResourceArchive field_i;
@@ -11,7 +11,7 @@ final class ha extends tia {
     static int[] field_m;
     static int field_k;
 
-    final boolean a(int param0) {
+    final boolean advanceCreatureOverlay(int param0) {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
@@ -55,19 +55,19 @@ final class ha extends tia {
     final static void a(int param0, int param1, boolean param2) {
         ld.field_n = param1;
         if (param2) {
-          ha.releaseStatics(true);
+          GreenCreatureParticleBurst.releaseStatics(true);
         }
         StripeOperator.field_o = param0;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawCreatureOverlay(int param0, int param1, int param2) {
         MeshObject.a(param0, 20, 65280, (byte) -101, param2, this.field_j);
         if (param1 != 25415) {
           this.field_j = (IntrusiveDeque) null;
         }
     }
 
-    ha(BattleScreen param0, CreatureActor param1) {
+    GreenCreatureParticleBurst(BattleScreen param0, CreatureActor param1) {
         super(param0, param1);
         try {
           this.field_g = 128;

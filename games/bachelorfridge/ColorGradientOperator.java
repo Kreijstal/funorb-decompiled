@@ -182,7 +182,7 @@ final class ColorGradientOperator extends TextureOperator {
           }
           dn.a(-25, ScavengerSpecial.field_s, 0, param2, true, cla.field_a);
         }
-        if (param1 != aja.field_l.field_R) {
+        if (param1 != BacteriumHorizontalStepAnimation.field_l.field_R) {
           TileSpriteRevealEffect.field_j = false;
         }
     }

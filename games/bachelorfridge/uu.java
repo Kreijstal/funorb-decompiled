@@ -43,7 +43,7 @@ final class uu extends UiComponent {
           this.field_Cb = param1;
           this.field_xb = fw.field_h[this.field_Cb].field_c;
           this.field_v = this.b(true);
-          this.addChildComponent(-1, new UiComponent("buy", (UiComponent) null, 294, 70, 80, 20, qd.field_l));
+          this.addChildComponent(-1, new UiComponent("buy", (UiComponent) null, 294, 70, 80, 20, BacteriumVerticalSlideAnimation.field_l));
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "uu.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -67,8 +67,8 @@ final class uu extends UiComponent {
         TileCaptureFlash.field_g.drawCentred(var3, 43, 86, 16699649, -1);
         WidgetWrapper.field_z.drawCentred(var3, 43, 86, 65793, -1);
         SoftwareRasterizer.fillRoundedRectangle(294, 70, 80, 20, 9, 8698113);
-        TileCaptureFlash.field_g.drawCentred(qd.field_l, 334, 84, 16777215, -1);
-        WidgetWrapper.field_z.drawCentred(qd.field_l, 334, 84, 16204, -1);
+        TileCaptureFlash.field_g.drawCentred(BacteriumVerticalSlideAnimation.field_l, 334, 84, 16777215, -1);
+        WidgetWrapper.field_z.drawCentred(BacteriumVerticalSlideAnimation.field_l, 334, 84, 16204, -1);
         if (ProxySocketConnector.field_f <= 0 &&
           !fw.field_h[this.field_Cb].field_e) {
           TileCaptureFlash.field_g.drawRightAligned(dj.field_b, 288, 92, 16736256, -1);

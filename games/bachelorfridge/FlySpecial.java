@@ -73,7 +73,7 @@ final class FlySpecial extends SpecialOrder {
 
     final static void a(boolean param0, boolean param1, byte param2) {
         String var4 = (String) null;
-        vma.showLoginDialogWithIntGuard(-6, param0, param1, (String) null);
+        BacteriumFoodContactAnimation.showLoginDialogWithIntGuard(-6, param0, param1, (String) null);
         int var3 = -72 / ((-21 - param2) / 58);
     }
 
@@ -144,7 +144,7 @@ final class FlySpecial extends SpecialOrder {
           InsanoSauceAnimation.field_x = null;
           PizzaArenaTheme.field_i = null;
           MoveInfoPanel.field_f = null;
-          cw.field_zb = null;
+          VerticalScrollbar.field_zb = null;
           DualLinkNode.field_f = null;
           SoundCache.field_h = null;
         } catch (RuntimeException runtimeException) {

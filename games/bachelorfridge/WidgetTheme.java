@@ -392,8 +392,8 @@ final class WidgetTheme {
           LevitateEvent.field_t = FlirtEvent.field_q;
           CreatureProfileDialog.field_p = AccountCreationPanel.field_N;
           gd.field_m = dia.field_A;
-          dda.field_f = gja.field_j;
-          gja.field_j = false;
+          dda.field_f = DirectionalCreatureSpriteReveal.field_j;
+          DirectionalCreatureSpriteReveal.field_j = false;
           lf.field_c = BevelOperator.field_l;
           if (param0 <= 103) {
             WidgetTheme.drawConnectorBrackets(94, -48, 114, -68, -92, -64, 34, 23);

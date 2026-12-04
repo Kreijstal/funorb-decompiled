@@ -71,7 +71,7 @@ final class iu extends AnimationNode {
               if (null == var8_ref_gs.field_h) {
                 DualLinkNodeHashTable.field_b = DualLinkNodeHashTable.field_b + 1;
               }
-              var10 = ah.a(var8_ref_gs, (byte) -118);
+              var10 = DirectionalCreatureParticleTrail.a(var8_ref_gs, (byte) -118);
               var11 = var10 + BitmapFont.escapeMarkup(var8_ref_gs.field_n);
               var12 = WidgetRenderStyle.getChatMessageColor(false, var8_ref_gs);
               var8_ref_gs.field_h = new UiComponent(0L, uc.field_l, var11);
@@ -119,7 +119,7 @@ final class iu extends AnimationNode {
           if (WidgetTheme.field_l) {
             AccountRequestState.field_b.field_vb.field_I = var9Lifetime1 - AccountRequestState.field_b.field_vb.field_rb;
           }
-          AccountRequestState.field_b.a(true, 0, param3, param0 * param3 * 2);
+          AccountRequestState.field_b.updateVerticalScrollPosition(true, 0, param3, param0 * param3 * 2);
           stackIn_46_0 = (var9Lifetime1 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
           WidgetTheme.field_l = stackIn_46_0;
           return (gs) (var4);
@@ -151,7 +151,7 @@ final class iu extends AnimationNode {
             if (WidgetTheme.field_l) {
               AccountRequestState.field_b.field_vb.field_I = var9Lifetime2 - AccountRequestState.field_b.field_vb.field_rb;
             }
-            AccountRequestState.field_b.a(true, 0, param3, param0 * param3 * 2);
+            AccountRequestState.field_b.updateVerticalScrollPosition(true, 0, param3, param0 * param3 * 2);
             stackIn_68_0 = (var9Lifetime2 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
             WidgetTheme.field_l = stackIn_68_0;
           } else {
@@ -165,7 +165,7 @@ final class iu extends AnimationNode {
               if (WidgetTheme.field_l) {
                 AccountRequestState.field_b.field_vb.field_I = var9Lifetime2 - AccountRequestState.field_b.field_vb.field_rb;
               }
-              AccountRequestState.field_b.a(true, 0, param3, param0 * param3 * 2);
+              AccountRequestState.field_b.updateVerticalScrollPosition(true, 0, param3, param0 * param3 * 2);
               stackIn_75_0 = (var9Lifetime2 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
               WidgetTheme.field_l = stackIn_75_0;
             } else {
@@ -174,12 +174,12 @@ final class iu extends AnimationNode {
               }
               var9Lifetime2 = -AccountRequestState.field_b.field_vb.field_hb - (AccountRequestState.field_b.field_vb.field_p - AccountRequestState.field_b.field_wb.field_p);
               if (!WidgetTheme.field_l) {
-                AccountRequestState.field_b.a(true, 0, param3, param0 * param3 * 2);
+                AccountRequestState.field_b.updateVerticalScrollPosition(true, 0, param3, param0 * param3 * 2);
                 stackIn_83_0 = (var9Lifetime2 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
                 WidgetTheme.field_l = stackIn_83_0;
               } else {
                 AccountRequestState.field_b.field_vb.field_I = var9Lifetime2 - AccountRequestState.field_b.field_vb.field_rb;
-                AccountRequestState.field_b.a(true, 0, param3, param0 * param3 * 2);
+                AccountRequestState.field_b.updateVerticalScrollPosition(true, 0, param3, param0 * param3 * 2);
                 stackIn_87_0 = (var9Lifetime2 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
                 WidgetTheme.field_l = stackIn_87_0;
               }
@@ -193,12 +193,12 @@ final class iu extends AnimationNode {
             if (IconButtonMenuScreen.field_h == null) {
               var9Lifetime3 = -AccountRequestState.field_b.field_vb.field_hb - (AccountRequestState.field_b.field_vb.field_p - AccountRequestState.field_b.field_wb.field_p);
               if (!WidgetTheme.field_l) {
-                AccountRequestState.field_b.a(true, 0, param3, param0 * param3 * 2);
+                AccountRequestState.field_b.updateVerticalScrollPosition(true, 0, param3, param0 * param3 * 2);
                 stackIn_119_0 = (var9Lifetime3 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
                 WidgetTheme.field_l = stackIn_119_0;
               } else {
                 AccountRequestState.field_b.field_vb.field_I = var9Lifetime3 - AccountRequestState.field_b.field_vb.field_rb;
-                AccountRequestState.field_b.a(true, 0, param3, param0 * param3 * 2);
+                AccountRequestState.field_b.updateVerticalScrollPosition(true, 0, param3, param0 * param3 * 2);
                 stackIn_123_0 = (var9Lifetime3 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
                 WidgetTheme.field_l = stackIn_123_0;
               }
@@ -208,12 +208,12 @@ final class iu extends AnimationNode {
           }
           var9Lifetime3Lifetime1 = -AccountRequestState.field_b.field_vb.field_hb - (AccountRequestState.field_b.field_vb.field_p - AccountRequestState.field_b.field_wb.field_p);
           if (!WidgetTheme.field_l) {
-            AccountRequestState.field_b.a(true, 0, param3, param0 * param3 * 2);
+            AccountRequestState.field_b.updateVerticalScrollPosition(true, 0, param3, param0 * param3 * 2);
             stackIn_130_0 = (var9Lifetime3Lifetime1 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
             WidgetTheme.field_l = stackIn_130_0;
           } else {
             AccountRequestState.field_b.field_vb.field_I = var9Lifetime3Lifetime1 - AccountRequestState.field_b.field_vb.field_rb;
-            AccountRequestState.field_b.a(true, 0, param3, param0 * param3 * 2);
+            AccountRequestState.field_b.updateVerticalScrollPosition(true, 0, param3, param0 * param3 * 2);
             stackIn_134_0 = (var9Lifetime3Lifetime1 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
             WidgetTheme.field_l = stackIn_134_0;
           }
@@ -228,12 +228,12 @@ final class iu extends AnimationNode {
           if (IconButtonMenuScreen.field_h == null) {
             var9Lifetime4 = -AccountRequestState.field_b.field_vb.field_hb - (AccountRequestState.field_b.field_vb.field_p - AccountRequestState.field_b.field_wb.field_p);
             if (!WidgetTheme.field_l) {
-              AccountRequestState.field_b.a(true, 0, param3, param0 * param3 * 2);
+              AccountRequestState.field_b.updateVerticalScrollPosition(true, 0, param3, param0 * param3 * 2);
               stackIn_96_0 = (var9Lifetime4 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
               WidgetTheme.field_l = stackIn_96_0;
             } else {
               AccountRequestState.field_b.field_vb.field_I = var9Lifetime4 - AccountRequestState.field_b.field_vb.field_rb;
-              AccountRequestState.field_b.a(true, 0, param3, param0 * param3 * 2);
+              AccountRequestState.field_b.updateVerticalScrollPosition(true, 0, param3, param0 * param3 * 2);
               stackIn_100_0 = (var9Lifetime4 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
               WidgetTheme.field_l = stackIn_100_0;
             }
@@ -243,12 +243,12 @@ final class iu extends AnimationNode {
         }
         var9Lifetime5 = -AccountRequestState.field_b.field_vb.field_hb - (AccountRequestState.field_b.field_vb.field_p - AccountRequestState.field_b.field_wb.field_p);
         if (!WidgetTheme.field_l) {
-          AccountRequestState.field_b.a(true, 0, param3, param0 * param3 * 2);
+          AccountRequestState.field_b.updateVerticalScrollPosition(true, 0, param3, param0 * param3 * 2);
           stackIn_107_0 = (var9Lifetime5 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
           WidgetTheme.field_l = stackIn_107_0;
         } else {
           AccountRequestState.field_b.field_vb.field_I = var9Lifetime5 - AccountRequestState.field_b.field_vb.field_rb;
-          AccountRequestState.field_b.a(true, 0, param3, param0 * param3 * 2);
+          AccountRequestState.field_b.updateVerticalScrollPosition(true, 0, param3, param0 * param3 * 2);
           stackIn_111_0 = (var9Lifetime5 == AccountRequestState.field_b.field_vb.field_I + AccountRequestState.field_b.field_vb.field_rb);
           WidgetTheme.field_l = stackIn_111_0;
         }
@@ -272,13 +272,13 @@ final class iu extends AnimationNode {
     final static void d(int param0) {
         mda.field_b.setBounds(100 * FridgeCreature.field_q[BananarangAnimation.field_Q].field_d, 31407, 400, 105, 350);
         if (param0 > 6) {
-          RasterBuffer.field_d = new wl("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
-          RasterBuffer.field_d.a(0, 155, false, 19, 298, 20, 406);
+          RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
+          RasterBuffer.field_d.layoutTwoAxisScrollPane(0, 155, false, 19, 298, 20, 406);
           return;
         }
         field_l = (String) null;
-        RasterBuffer.field_d = new wl("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
-        RasterBuffer.field_d.a(0, 155, false, 19, 298, 20, 406);
+        RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
+        RasterBuffer.field_d.layoutTwoAxisScrollPane(0, 155, false, 19, 298, 20, 406);
     }
 
     final static void a(int param0, ResourceArchive param1) {

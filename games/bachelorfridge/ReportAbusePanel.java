@@ -8,7 +8,7 @@ final class ReportAbusePanel extends WidgetContainer implements WidgetActionList
     private InteractiveWidget field_C;
     static AccountRequestState field_G;
 
-    final static void a(nv param0, byte param1) {
+    final static void a(QuickChatMenu param0, byte param1) {
         try {
           if (param1 != 59) {
             field_G = (AccountRequestState) null;
@@ -51,7 +51,7 @@ final class ReportAbusePanel extends WidgetContainer implements WidgetActionList
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var6 = null;
-        nv var8 = null;
+        QuickChatMenu var8 = null;
         var7 = BachelorFridge.field_y;
         try {
           if (this.field_C != param1) {
@@ -68,8 +68,8 @@ final class ReportAbusePanel extends WidgetContainer implements WidgetActionList
           if (param3 >= 50) {
             return;
           }
-          var8 = (nv) null;
-          ReportAbusePanel.a((nv) null, (byte) -59);
+          var8 = (QuickChatMenu) null;
+          ReportAbusePanel.a((QuickChatMenu) null, (byte) -59);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -134,8 +134,8 @@ final class ReportAbusePanel extends WidgetContainer implements WidgetActionList
     public static void a(int param0) {
         field_D = null;
         if (param0 != 26727) {
-          nv var2 = (nv) null;
-          ReportAbusePanel.a((nv) null, (byte) -57);
+          QuickChatMenu var2 = (QuickChatMenu) null;
+          ReportAbusePanel.a((QuickChatMenu) null, (byte) -57);
           field_G = null;
           return;
         }

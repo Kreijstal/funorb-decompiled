@@ -45,7 +45,7 @@ final class OhNoAnimation extends EventAnimation {
     final static void g(int param0) {
         MoveOrder.field_k = false;
         if (da.field_d != null) {
-          da.field_d.f((byte) -118);
+          da.field_d.closeQuickChatSubmenus((byte) -118);
           if (param0 == -26) {
             if (gk.field_d != 0) {
               ClamsEvent.d(param0 - 96);

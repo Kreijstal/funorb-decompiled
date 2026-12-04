@@ -171,20 +171,20 @@ final class uaa extends TileEffect {
         if (param0) {
           uaa.d((byte) -72);
         }
-        vu.field_p.field_Y = 1;
-        IntrusiveNode.field_a = new UiComponent("checkout", vu.field_p, 444, 324, 167, 38, "");
-        CrossedSineBandsOperator.field_l = new UiComponent("back", vu.field_p, 440, 428, 177, 28, "");
-        EffectBatch.field_l = new UiComponent("up", vu.field_p, 440, 137, 140, 16, "");
-        hk.field_c = new UiComponent("down", vu.field_p, 440, 328, 140, 16, "");
+        BacteriumBubbleAnimation.field_p.field_Y = 1;
+        IntrusiveNode.field_a = new UiComponent("checkout", BacteriumBubbleAnimation.field_p, 444, 324, 167, 38, "");
+        CrossedSineBandsOperator.field_l = new UiComponent("back", BacteriumBubbleAnimation.field_p, 440, 428, 177, 28, "");
+        EffectBatch.field_l = new UiComponent("up", BacteriumBubbleAnimation.field_p, 440, 137, 140, 16, "");
+        hk.field_c = new UiComponent("down", BacteriumBubbleAnimation.field_p, 440, 328, 140, 16, "");
         DiskCacheRequest.field_s = new UiComponent[8];
-        mg.field_l = new UiComponent("bakery", vu.field_p, 14, 90, 73, 34, "Bakery");
-        qba.field_l = new UiComponent("meat", vu.field_p, 91, 90, 73, 34, "Meat");
-        dt.field_b = new UiComponent("fish", vu.field_p, 168, 90, 73, 34, "Fish");
-        ClamsEvent.field_u = new UiComponent("dairy", vu.field_p, 245, 90, 73, 34, "Dairy");
-        sea.field_k = new UiComponent("fruitnveg", vu.field_p, 322, 90, 73, 34, "Fruit & Veg");
-        CreatureProfileDialog.field_h = new UiComponent("drinks", vu.field_p, 399, 90, 73, 34, "Drinks");
-        StampedeSpecial.field_q = new UiComponent("readymeal", vu.field_p, 476, 90, 73, 34, "Ready Meal");
-        rfa.field_b = new UiComponent("misc", vu.field_p, 553, 90, 73, 34, "Misc.");
+        mg.field_l = new UiComponent("bakery", BacteriumBubbleAnimation.field_p, 14, 90, 73, 34, "Bakery");
+        qba.field_l = new UiComponent("meat", BacteriumBubbleAnimation.field_p, 91, 90, 73, 34, "Meat");
+        dt.field_b = new UiComponent("fish", BacteriumBubbleAnimation.field_p, 168, 90, 73, 34, "Fish");
+        ClamsEvent.field_u = new UiComponent("dairy", BacteriumBubbleAnimation.field_p, 245, 90, 73, 34, "Dairy");
+        sea.field_k = new UiComponent("fruitnveg", BacteriumBubbleAnimation.field_p, 322, 90, 73, 34, "Fruit & Veg");
+        CreatureProfileDialog.field_h = new UiComponent("drinks", BacteriumBubbleAnimation.field_p, 399, 90, 73, 34, "Drinks");
+        StampedeSpecial.field_q = new UiComponent("readymeal", BacteriumBubbleAnimation.field_p, 476, 90, 73, 34, "Ready Meal");
+        rfa.field_b = new UiComponent("misc", BacteriumBubbleAnimation.field_p, 553, 90, 73, 34, "Misc.");
         DiskCacheRequest.field_s[3] = ClamsEvent.field_u;
         DiskCacheRequest.field_s[0] = mg.field_l;
         DiskCacheRequest.field_s[4] = sea.field_k;

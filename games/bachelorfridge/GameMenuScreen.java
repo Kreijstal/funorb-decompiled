@@ -38,13 +38,13 @@ class GameMenuScreen {
                 }
               } else {
                 AttackUpAllAnimation.field_y = RageSpecial.a(29611, "basic", "maggot_small", IterableNodeHashTable.field_a);
-                vu.field_k = new IndexedSprite[AttackUpAllAnimation.field_y.length];
+                BacteriumBubbleAnimation.field_k = new IndexedSprite[AttackUpAllAnimation.field_y.length];
               }
               break;
             }
             var2 = 0;
             while (var2 < AttackUpAllAnimation.field_y.length) {
-              vu.field_k[var2] = AttackUpAllAnimation.field_y[var2].copyFlippedHorizontal();
+              BacteriumBubbleAnimation.field_k[var2] = AttackUpAllAnimation.field_y[var2].copyFlippedHorizontal();
               var2++;
               if (var11 != 0) {
                 decompiledFrameCompleted0 = false;
@@ -55,13 +55,13 @@ class GameMenuScreen {
               (var11 != 0)) {
               AttackUpAllAnimation.field_y = SleepAnimation.field_y;
               vla.field_r = MatchingFieldValidator.field_k;
-              vu.field_k = PlayerContextMenu.field_h;
+              BacteriumBubbleAnimation.field_k = PlayerContextMenu.field_h;
               SuperSpeedAllAnimation.field_z = IncomingAnimation.field_v;
             }
           } else {
             AttackUpAllAnimation.field_y = SleepAnimation.field_y;
             vla.field_r = MatchingFieldValidator.field_k;
-            vu.field_k = PlayerContextMenu.field_h;
+            BacteriumBubbleAnimation.field_k = PlayerContextMenu.field_h;
             SuperSpeedAllAnimation.field_z = IncomingAnimation.field_v;
           }
         }
@@ -108,16 +108,16 @@ class GameMenuScreen {
         var9 = 0.5 * ((double)(var6 + (var4 * var5Lifetime1 << 2)) / 80.0) + 1.5707963267948966;
         if (var8Lifetime1 >= 0) {
           if (2.0943951023931953 < var9 % 3.141592653589793) {
-            vu.field_k[5 + (var6 >> 3) % 5].draw(-(AttackUpAllAnimation.field_y[0].field_a / 2) + (var7Lifetime1 + var4), var5Lifetime1 + var8Lifetime1);
+            BacteriumBubbleAnimation.field_k[5 + (var6 >> 3) % 5].draw(-(AttackUpAllAnimation.field_y[0].field_a / 2) + (var7Lifetime1 + var4), var5Lifetime1 + var8Lifetime1);
             decompiledFrameRemainder1 = (var11 != 0);
           }
           if (decompiledFrameRemainder1) {
             if (var9 % 3.141592653589793 > 1.0471975511965976) {
-              vu.field_k[(var6 >> 3) % 5].draw(-(AttackUpAllAnimation.field_y[0].field_a / 2) + (var4 + var7Lifetime1), var5Lifetime1 + var8Lifetime1);
+              BacteriumBubbleAnimation.field_k[(var6 >> 3) % 5].draw(-(AttackUpAllAnimation.field_y[0].field_a / 2) + (var4 + var7Lifetime1), var5Lifetime1 + var8Lifetime1);
               decompiledFrameRemainder0 = (var11 != 0);
             }
             if (decompiledFrameRemainder0) {
-              vu.field_k[10 + (var6 >> 3) % 5].draw(-(AttackUpAllAnimation.field_y[0].field_a / 2) + var7Lifetime1 + var4, var5Lifetime1 + var8Lifetime1);
+              BacteriumBubbleAnimation.field_k[10 + (var6 >> 3) % 5].draw(-(AttackUpAllAnimation.field_y[0].field_a / 2) + var7Lifetime1 + var4, var5Lifetime1 + var8Lifetime1);
             }
           }
         }
@@ -201,9 +201,9 @@ class GameMenuScreen {
         var3 = BachelorFridge.field_y;
         try {
           RasterBuffer.field_d.updateComponentTreeInput(param1 - 8260, true);
-          RasterBuffer.field_d.a(vc.field_a * 32, false, 32, 105);
-          ug.field_q.updateComponentTreeInput(19842, true);
-          ug.field_q.a(vc.field_a * 32, false, 32, 121);
+          RasterBuffer.field_d.updateTwoAxisScrollPosition(vc.field_a * 32, false, 32, 105);
+          BacteriumHorizontalSlideAnimation.field_q.updateComponentTreeInput(19842, true);
+          BacteriumHorizontalSlideAnimation.field_q.updateTwoAxisScrollPosition(vc.field_a * 32, false, 32, 121);
           var2 = (uu) (mda.field_b.children.beginForward((byte) 90));
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var2 == null))) {
@@ -408,18 +408,18 @@ class GameMenuScreen {
         int var2;
         int var3;
         int var4;
-        if (wl.field_yb == null) {
+        if (TwoAxisScrollPane.field_yb == null) {
           boolean decompiledSharedTail0 = (ve.field_m == null);
           if (!decompiledSharedTail0) {
-            wl.field_yb = ve.field_m;
+            TwoAxisScrollPane.field_yb = ve.field_m;
             decompiledSharedTail0 = (BachelorFridge.field_y != 0);
           }
           if (decompiledSharedTail0) {
-            wl.field_yb = new Sprite[4][];
-            wl.field_yb[0] = pi.a(IterableNodeHashTable.field_a, -8845, "basic", "powerup_hp");
-            wl.field_yb[1] = pi.a(IterableNodeHashTable.field_a, -8845, "basic", "powerup_speed");
-            wl.field_yb[2] = pi.a(IterableNodeHashTable.field_a, param0 - 9140, "basic", "powerup_attack");
-            wl.field_yb[3] = pi.a(IterableNodeHashTable.field_a, param0 - 9140, "basic", "powerup_special");
+            TwoAxisScrollPane.field_yb = new Sprite[4][];
+            TwoAxisScrollPane.field_yb[0] = pi.a(IterableNodeHashTable.field_a, -8845, "basic", "powerup_hp");
+            TwoAxisScrollPane.field_yb[1] = pi.a(IterableNodeHashTable.field_a, -8845, "basic", "powerup_speed");
+            TwoAxisScrollPane.field_yb[2] = pi.a(IterableNodeHashTable.field_a, param0 - 9140, "basic", "powerup_attack");
+            TwoAxisScrollPane.field_yb[3] = pi.a(IterableNodeHashTable.field_a, param0 - 9140, "basic", "powerup_special");
           }
         }
         var2 = 590;
@@ -432,21 +432,21 @@ class GameMenuScreen {
         var3++;
         var3 = var3 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_s[3], 25, 40 + var3 * MidiNoteMask.field_g.field_u, var2, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         var3++;
-        var4 = ResourceArchive.field_b % (wl.field_yb[0].length * 4);
-        wl.field_yb[2][var4 / 4].draw(25, 40 + MidiNoteMask.field_g.field_u * var3);
-        MidiNoteMask.field_g.drawText(EventAnimation.field_s[4], wl.field_yb[0][0].field_q + 35, wl.field_yb[0][0].field_p / 2 + MidiNoteMask.field_g.field_u * var3 + (40 + MidiNoteMask.field_g.field_u / 4), 3518976, -1);
+        var4 = ResourceArchive.field_b % (TwoAxisScrollPane.field_yb[0].length * 4);
+        TwoAxisScrollPane.field_yb[2][var4 / 4].draw(25, 40 + MidiNoteMask.field_g.field_u * var3);
+        MidiNoteMask.field_g.drawText(EventAnimation.field_s[4], TwoAxisScrollPane.field_yb[0][0].field_q + 35, TwoAxisScrollPane.field_yb[0][0].field_p / 2 + MidiNoteMask.field_g.field_u * var3 + (40 + MidiNoteMask.field_g.field_u / 4), 3518976, -1);
         var3 += 3;
-        wl.field_yb[3][var4 / 4].draw(25, MidiNoteMask.field_g.field_u * var3 + 40);
-        MidiNoteMask.field_g.drawText(EventAnimation.field_s[5], 10 + (25 + wl.field_yb[0][0].field_q), wl.field_yb[0][0].field_p / 2 + (MidiNoteMask.field_g.field_u * var3 + 40) + MidiNoteMask.field_g.field_u / 4, 3518976, -1);
+        TwoAxisScrollPane.field_yb[3][var4 / 4].draw(25, MidiNoteMask.field_g.field_u * var3 + 40);
+        MidiNoteMask.field_g.drawText(EventAnimation.field_s[5], 10 + (25 + TwoAxisScrollPane.field_yb[0][0].field_q), TwoAxisScrollPane.field_yb[0][0].field_p / 2 + (MidiNoteMask.field_g.field_u * var3 + 40) + MidiNoteMask.field_g.field_u / 4, 3518976, -1);
         if (param0 != 295) {
           this.field_b = -24;
         }
         var3 += 3;
-        wl.field_yb[0][var4 / 4].draw(25, 40 + var3 * MidiNoteMask.field_g.field_u);
-        MidiNoteMask.field_g.drawText(EventAnimation.field_s[6], wl.field_yb[0][0].field_q + 25 + 10, wl.field_yb[0][0].field_p / 2 + MidiNoteMask.field_g.field_u * var3 + 40 + MidiNoteMask.field_g.field_u / 4, 3518976, -1);
+        TwoAxisScrollPane.field_yb[0][var4 / 4].draw(25, 40 + var3 * MidiNoteMask.field_g.field_u);
+        MidiNoteMask.field_g.drawText(EventAnimation.field_s[6], TwoAxisScrollPane.field_yb[0][0].field_q + 25 + 10, TwoAxisScrollPane.field_yb[0][0].field_p / 2 + MidiNoteMask.field_g.field_u * var3 + 40 + MidiNoteMask.field_g.field_u / 4, 3518976, -1);
         var3 += 3;
-        wl.field_yb[1][var4 / 4].draw(25, 40 + var3 * MidiNoteMask.field_g.field_u);
-        MidiNoteMask.field_g.drawParagraph(EventAnimation.field_s[7], 25 - (-wl.field_yb[0][0].field_q - 10), -(MidiNoteMask.field_g.field_u * 5 / 4) + wl.field_yb[0][0].field_p / 2 + (var3 * MidiNoteMask.field_g.field_u + 40), -10 + (var2 - wl.field_yb[0][0].field_q), 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
+        TwoAxisScrollPane.field_yb[1][var4 / 4].draw(25, 40 + var3 * MidiNoteMask.field_g.field_u);
+        MidiNoteMask.field_g.drawParagraph(EventAnimation.field_s[7], 25 - (-TwoAxisScrollPane.field_yb[0][0].field_q - 10), -(MidiNoteMask.field_g.field_u * 5 / 4) + TwoAxisScrollPane.field_yb[0][0].field_p / 2 + (var3 * MidiNoteMask.field_g.field_u + 40), -10 + (var2 - TwoAxisScrollPane.field_yb[0][0].field_q), 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
     }
 
     private final void drawMenuTransitionHeader(int param0) {
@@ -1274,7 +1274,7 @@ class GameMenuScreen {
                 OhNoEvent.field_s != 5) {
                 break regionExit2;
               }
-              au.a(this.field_b, gba.field_Ib, false);
+              au.a(this.field_b, AxisScrollbar.field_Ib, false);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -1328,7 +1328,7 @@ class GameMenuScreen {
         if (param1 != -17807) {
           field_d = (IndexedSprite) null;
         }
-        if (gja.field_n) {
+        if (DirectionalCreatureSpriteReveal.field_n) {
           CreatureOrder.a(11, 0, false);
         }
     }
@@ -2142,13 +2142,13 @@ class GameMenuScreen {
     }
 
     private final void releaseHelpPageGraphics(int param0) {
-        wl.field_yb = (Sprite[][]) null;
+        TwoAxisScrollPane.field_yb = (Sprite[][]) null;
         eea.field_a = null;
         if (param0 != 2) {
           this.field_e = (MenuSelectionState) null;
         }
         vla.field_r = null;
-        vu.field_k = null;
+        BacteriumBubbleAnimation.field_k = null;
         BoardChange.field_i = null;
         SoundCache.field_d = null;
         SuperSpeedAllAnimation.field_z = null;

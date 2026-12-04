@@ -46,13 +46,13 @@ final class rja extends mv {
           var5.field_s.applyMoveCooldown(this.field_q.moveId, (byte) -106);
           var5.playAnimation(-1, 1);
           if (this.field_q.field_r) {
-            var5.a(16777152, 14, m.field_c);
+            var5.queueFloatingCreatureText(16777152, 14, m.field_c);
           } else {
             if (!this.field_q.field_n) {
               al.a(109, this.field_q.moveId);
               this.f(-120);
             } else {
-              var5.a(16761024, 110, PerlinNoiseOperator.field_o);
+              var5.queueFloatingCreatureText(16761024, 110, PerlinNoiseOperator.field_o);
             }
           }
           this.addChild(27799, new MoveEventAnimation(this.field_p, this.field_q.creature, this.field_q.moveId, this.field_q.field_q, this.field_q.field_v, false));

@@ -142,7 +142,7 @@ final class HomingMissileAnimation extends EventAnimation {
         }
     }
 
-    final void c(int param0) {
+    final void drawBattleAnimation(int param0) {
         int var2 = 0;
         CreatureActor var3_ref_ad = null;
         IntPoint var4 = null;
@@ -184,7 +184,7 @@ final class HomingMissileAnimation extends EventAnimation {
         if (param3 > -80) {
           HomingMissileAnimation.a(22, 90, 31, (byte) -58);
         }
-        return nv.a(param1, param2, -106, param0);
+        return QuickChatMenu.a(param1, param2, -106, param0);
     }
 
     HomingMissileAnimation(BattleScreen param0, HomingMissileEvent param1) {

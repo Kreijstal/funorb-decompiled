@@ -5,7 +5,7 @@ final class BattleResultsTutorialLesson extends TutorialLesson {
     static String field_n;
     static String field_l;
     static int[] field_o;
-    static nv field_m;
+    static QuickChatMenu field_m;
 
     final void drawTutorialHighlights(byte param0) {
         int var2 = (int)((1.0 - Math.cos((double)(ResourceArchive.field_b * 4) * 3.141592653589793 / 100.0)) * 256.0);

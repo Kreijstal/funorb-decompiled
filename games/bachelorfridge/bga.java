@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class bga extends IntrusiveNode {
-    static sga field_m;
+    static VerticalScrollPane field_m;
     static String field_h;
     int field_i;
     static Sprite[] field_j;

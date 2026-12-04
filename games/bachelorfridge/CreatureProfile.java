@@ -398,7 +398,7 @@ class CreatureProfile extends IntrusiveNode {
         int[] var7 = var8;
         int[] var2 = var7;
         ArrayOperations.fillInts(var9, 0, 5, this.field_o.field_b);
-        int[] var3 = ug.field_l[this.field_h.countWithOffset(0)];
+        int[] var3 = BacteriumHorizontalSlideAnimation.field_l[this.field_h.countWithOffset(0)];
         if (param0 >= -8) {
           field_r = (String) null;
         }

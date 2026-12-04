@@ -155,7 +155,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "loginm2");
                 if (null != var2) {
-                  qd.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BacteriumVerticalSlideAnimation.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "loginm1");
                 if (null != var2) {
@@ -767,7 +767,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "hide_players_in_xs_game");
                 if (var2 != null) {
-                  wl.field_wb = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  TwoAxisScrollPane.field_wb = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "show_players_in_xs_game");
                 if (var2 != null) {
@@ -799,7 +799,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "multiconst_similar_rating");
                 if (var2 != null) {
-                  pv.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BacteriumAnimation.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "multiconst_open");
                 if (null != var2) {
@@ -871,7 +871,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "thisisrunescapeclan");
                 if (var2 != null) {
-                  qd.field_p = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  BacteriumVerticalSlideAnimation.field_p = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "thisisrunescapeclan_notowner");
                 if (var2 != null) {
@@ -1125,7 +1125,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "pleaselogin");
                 if (var2 != null) {
-                  gba.field_Ib = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  AxisScrollbar.field_Ib = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "pleaselogin_member");
                 if (null != var2) {
@@ -1577,7 +1577,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "create_u13terms");
                 if (null != var2) {
-                  aja.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BacteriumHorizontalStepAnimation.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "login_username_email");
                 if (var2 != null) {
@@ -1641,7 +1641,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "create_password_hint");
                 if (var2 != null) {
-                  ug.field_m = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  BacteriumHorizontalSlideAnimation.field_m = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "create_password_confirm_tooltip");
                 if (var2 != null) {
@@ -1753,7 +1753,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "create_alert_invalidage");
                 if (null != var2) {
-                  ug.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BacteriumHorizontalSlideAnimation.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "create_alert_yearrange");
                 if (null != var2) {
@@ -2582,7 +2582,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "quickchat_help_title");
                 if (null != var2) {
-                  qd.field_k = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  BacteriumVerticalSlideAnimation.field_k = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "quickchat_shortcut_help,0");
                 if (var2 != null) {
@@ -2634,7 +2634,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "keychar_the_character_under_questionmark");
                 if (var2 != null) {
-                  gja.field_l = AttackEvent.decodeCp1252Byte(var2[0], (byte) -80);
+                  DirectionalCreatureSpriteReveal.field_l = AttackEvent.decodeCp1252Byte(var2[0], (byte) -80);
                 }
                 var2 = qba.a(17602, "rating_noratings");
                 if (null != var2) {
@@ -2890,11 +2890,11 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "rating_mode_long_name,0");
                 if (var2 != null) {
-                  gja.field_i[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  DirectionalCreatureSpriteReveal.field_i[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "rating_mode_long_name,1");
                 if (null != var2) {
-                  gja.field_i[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  DirectionalCreatureSpriteReveal.field_i[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "graphics_config_fixed_size");
                 if (null != var2) {

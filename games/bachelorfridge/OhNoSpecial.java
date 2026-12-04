@@ -50,7 +50,7 @@ final class OhNoSpecial extends SpecialOrder {
               if (param3 - param0 < SpriteTileOperator.field_q) {
                 vda.a(param0, param5, param3, param1, (byte) -115, param4);
               } else {
-                if (param3 + param0 > ha.field_n) {
+                if (param3 + param0 > GreenCreatureParticleBurst.field_n) {
                   vda.a(param0, param5, param3, param1, (byte) -115, param4);
                 } else {
                   dw.a(param3, param0, 0, param1, param5, param4);

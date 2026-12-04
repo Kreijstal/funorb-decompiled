@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class laa extends pv {
+final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
     static Random field_n;
     private int field_o;
     static int field_j;
@@ -71,8 +71,8 @@ final class laa extends pv {
                 }
               }
             }
-            laa.a(param0, param1, var8, param3, var9, 6374, param6);
-            laa.a(param0, var10, param2, param3, param4, param5, var8);
+            BacteriumVerticalStepAnimation.a(param0, param1, var8, param3, var9, 6374, param6);
+            BacteriumVerticalStepAnimation.a(param0, var10, param2, param3, param4, param5, var8);
             return;
           }
           for (var7_intLifetime1 = param2 - 1; param6 < var7_intLifetime1; var7_intLifetime1--) {
@@ -101,7 +101,7 @@ final class laa extends pv {
         return (int)((double)this.field_g * this.field_l) + this.field_k;
     }
 
-    final boolean b(boolean param0) {
+    final boolean advanceBacteriumAnimation(boolean param0) {
         int fieldTemp$1 = this.field_g + 1;
         this.field_g = this.field_g + 1;
         if (fieldTemp$1 <= this.c((byte) 68) &&
@@ -132,7 +132,7 @@ final class laa extends pv {
         try {
           param2 = param2 - (WidgetWrapper.field_z.stringWidth(param4) >> 1);
           if (param1 > -44) {
-            laa.a(123, -54, -39, true, -63, -89, -61);
+            BacteriumVerticalStepAnimation.a(123, -54, -39, true, -63, -89, -61);
           }
           WidgetWrapper.field_z.drawText(param4, param2, param0, param5, -1);
           TileCaptureFlash.field_g.drawText(param4, param2, param0, param3, -1);
@@ -171,7 +171,7 @@ final class laa extends pv {
         return (int)((double)Math.abs(this.field_o) * 20.0) / 39;
     }
 
-    laa(FridgeCreature param0, int param1) {
+    BacteriumVerticalStepAnimation(FridgeCreature param0, int param1) {
         try {
           this.field_o = param1;
           this.field_f = param0;

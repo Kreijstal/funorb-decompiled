@@ -75,7 +75,7 @@ final class TileSpriteRevealEffect extends TileEffect {
           ValidationStatusIcon.a(param4, param0, param2, param1, (byte) -23);
           return;
         }
-        if (param0 + param2 > ha.field_n) {
+        if (param0 + param2 > GreenCreatureParticleBurst.field_n) {
           ValidationStatusIcon.a(param4, param0, param2, param1, (byte) -23);
           return;
         }

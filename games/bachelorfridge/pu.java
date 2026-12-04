@@ -20,10 +20,10 @@ class pu extends bia {
           return;
         }
         try {
-          ha.field_i = param4;
+          GreenCreatureParticleBurst.field_i = param4;
           oaa.field_b = param0;
           SpriteSampleOperator.field_l = param3;
-          ai.field_d = new SoundCache(SpriteSampleOperator.field_l, ha.field_i);
+          ai.field_d = new SoundCache(SpriteSampleOperator.field_l, GreenCreatureParticleBurst.field_i);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pu.I(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

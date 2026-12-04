@@ -148,7 +148,7 @@ final class lga {
         field_k = null;
     }
 
-    final static void a(nv param0, boolean param1) {
+    final static void a(QuickChatMenu param0, boolean param1) {
         if (param0 == null) {
           return;
         }
@@ -220,19 +220,19 @@ final class lga {
         var4 = (mc) (this.field_e.beginForward((byte) 90));
         var4.unlink(false);
         if (var4.field_f == 8) {
-          this.field_o.field_i.addLast(new ug(this.field_o, var4.field_j * -56), true);
+          this.field_o.field_i.addLast(new BacteriumHorizontalSlideAnimation(this.field_o, var4.field_j * -56), true);
         } else {
           if (1 == var4.field_f) {
-            this.field_o.field_i.addLast(new qd(this.field_o, -39 * var4.field_j), true);
+            this.field_o.field_i.addLast(new BacteriumVerticalSlideAnimation(this.field_o, -39 * var4.field_j), true);
           } else {
             if (var4.field_f != 4) {
               if (var4.field_f == 2) {
-                this.field_o.field_i.addLast(new ug(this.field_o, var4.field_j * 56), true);
+                this.field_o.field_i.addLast(new BacteriumHorizontalSlideAnimation(this.field_o, var4.field_j * 56), true);
               }
             } else {
               if (this.field_o.field_m[this.field_o.field_u][this.field_o.field_l].field_e != 3) {
               }
-              this.field_o.field_i.addLast(new qd(this.field_o, var4.field_j * 39), true);
+              this.field_o.field_i.addLast(new BacteriumVerticalSlideAnimation(this.field_o, var4.field_j * 39), true);
             }
           }
         }

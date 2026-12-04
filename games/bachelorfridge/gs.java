@@ -85,10 +85,10 @@ final class gs {
     gs(boolean param0) {
         this.field_m = CreatureActor.field_g;
         this.field_i = OneAnimation.field_x;
-        this.field_e = gba.field_yb;
+        this.field_e = AxisScrollbar.field_yb;
         this.field_b = TextLayout.field_d;
         this.field_k = to.field_a;
-        this.field_d = laa.field_m;
+        this.field_d = BacteriumVerticalStepAnimation.field_m;
         this.field_g = qia.field_b;
         this.field_n = EdgeDetectOperator.field_n;
         this.field_p = wka.field_a;

@@ -118,20 +118,20 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (var2 == 0) {
           if (11 == jv.field_j &&
             AttackUpAllAnimation.field_x == 0) {
-            laa.b(118);
+            BacteriumVerticalStepAnimation.b(118);
           }
         } else {
           if (1 == var2) {
             if (11 == jv.field_j &&
               AttackUpAllAnimation.field_x == 0) {
-              laa.b(118);
+              BacteriumVerticalStepAnimation.b(118);
             }
           } else {
             if (!CreatureSpriteRenderer.field_f) {
               this.showErrorPage("reconnect", (byte) -48);
             }
             FirstBattleTutorialLesson.e(param0 ^ 1);
-            ns.a(vt.field_m, -11, var2);
+            ns.a(CreatureSpriteParticleEmitter.field_m, -11, var2);
             ViewportSizingController.field_l = true;
             StandardContentDialog.field_hb = f.correctedCurrentTimeMillis((byte) 73) + 15000L;
           }
@@ -199,7 +199,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             AttackUpAllAnimation.field_x == 0 &&
             jv.field_j == 11 &&
             !FlirtAnimation.d(11154)) {
-            laa.b(121);
+            BacteriumVerticalStepAnimation.b(121);
           }
           if (AttackUpAllAnimation.field_x != -1 &&
             AttackUpAllAnimation.field_x != 0) {
@@ -310,7 +310,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             stackIn_103_0 = -6;
             stackIn_104_1 = !(FloodSpecial.field_p);
             stackIn_107_2 = !(FloodSpecial.field_p);
-            vma.showLoginDialogWithIntGuard(stackIn_103_0, stackIn_104_1, stackIn_107_2, RisingTileIconEffect.field_i);
+            BacteriumFoodContactAnimation.showLoginDialogWithIntGuard(stackIn_103_0, stackIn_104_1, stackIn_107_2, RisingTileIconEffect.field_i);
           }
           if (vla.field_s) {
             SuperSpeedAllAnimation.e((byte) 88);
@@ -527,9 +527,9 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var4 == 1) {
             var5 = sp.a(DiveBomberAnimation.e(52), false, ti.a(-22));
             if (var5 != -1) {
-              MoveDefinition.a(WidgetContainer.field_B, var5, 4, vt.field_m);
+              MoveDefinition.a(WidgetContainer.field_B, var5, 4, CreatureSpriteParticleEmitter.field_m);
               WidgetContainer.field_B = null;
-              vt.field_m = null;
+              CreatureSpriteParticleEmitter.field_m = null;
             }
             var12 = RefreshingAnimation.b(true);
             if (var12 != null) {
@@ -539,8 +539,8 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var4 == 2) {
             var5Lifetime1 = dha.a(lha.a((byte) -89), (byte) 53, waa.a(true), jc.f(-24457), AccountNameAvailabilityValidator.e(21240), this.field_p, wk.a(true));
             if (var5Lifetime1 != -1) {
-              PetAttackAnimation.a(true, var5Lifetime1, vt.field_m, WidgetContainer.field_B);
-              vt.field_m = null;
+              PetAttackAnimation.a(true, var5Lifetime1, CreatureSpriteParticleEmitter.field_m, WidgetContainer.field_B);
+              CreatureSpriteParticleEmitter.field_m = null;
               WidgetContainer.field_B = null;
             }
           }
@@ -554,11 +554,11 @@ abstract class NetworkGameClient extends GameAppletShell {
               var5Lifetime2 = mma.a(this.field_o, wk.a(true), 5, false, waa.a(true), this.field_p);
               if (var5Lifetime2 != -1) {
                 if (var5Lifetime2 != 0) {
-                  ns.a(vt.field_m, -11, var5Lifetime2);
-                  vt.field_m = null;
+                  ns.a(CreatureSpriteParticleEmitter.field_m, -11, var5Lifetime2);
+                  CreatureSpriteParticleEmitter.field_m = null;
                 } else {
                   ShuffleAnimation.field_v = DefaultWidgetRenderer.field_a;
-                  laa.b(-122);
+                  BacteriumVerticalStepAnimation.b(-122);
                   qo.field_c = false;
                   jv.field_j = 10;
                 }
@@ -721,7 +721,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var4 = dw.field_f - 1;
         byte[] var5 = new byte[var4];
         BrickPatternOperator.field_m.readCipheredBytes(var5, var4, 0, param0 - 31918);
-        gja.a(var3 != 0, CreatureFeedingTutorialLesson.d(-31768), ChangeCreatureStatOrHealthEffect.a(var5, false), 38);
+        DirectionalCreatureSpriteReveal.a(var3 != 0, CreatureFeedingTutorialLesson.d(-31768), ChangeCreatureStatOrHealthEffect.a(var5, false), 38);
         if (param0 != 10) {
           discarded$0 = this.processAccountUiActions(false, 81, false);
         }

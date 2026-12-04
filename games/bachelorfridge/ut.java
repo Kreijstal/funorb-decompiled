@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ut extends tia {
+final class ut extends CreatureOverlayEffect {
     private int field_k;
     static int field_o;
     private dha field_i;
@@ -90,7 +90,7 @@ final class ut extends tia {
         field_m = null;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawCreatureOverlay(int param0, int param1, int param2) {
         ChangeCreatureStatOrHealthEffect.a(this.field_n, param2, param0, param1 ^ -28638);
         if (param1 != 25415) {
           BitmapFont var5 = (BitmapFont) null;
@@ -193,7 +193,7 @@ final class ut extends tia {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean advanceCreatureOverlay(int param0) {
         int var2 = 0;
         boolean stackIn_13_0 = false;
         int var3;

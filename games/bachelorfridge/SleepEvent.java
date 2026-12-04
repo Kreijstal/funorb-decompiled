@@ -55,7 +55,7 @@ final class SleepEvent extends SpecialEvent {
         super(param0, param1);
     }
 
-    final static void a(int param0, int[] param1, long param2, String param3, String param4, int param5, int param6, sga param7, UiComponent param8) {
+    final static void a(int param0, int[] param1, long param2, String param3, String param4, int param5, int param6, VerticalScrollPane param7, UiComponent param8) {
         if (param6 > -63) {
           return;
         }

@@ -93,18 +93,18 @@ final class pna extends UiComponent {
           var10 = SpriteTileOperator.field_q;
           var8 = (SpriteTileOperator.field_q - var13 << 12) / var12;
         } else {
-          if (ha.field_n < var10) {
-            var8 = (ha.field_n - var13 << 12) / var12;
-            var10 = ha.field_n;
+          if (GreenCreatureParticleBurst.field_n < var10) {
+            var8 = (GreenCreatureParticleBurst.field_n - var13 << 12) / var12;
+            var10 = GreenCreatureParticleBurst.field_n;
           }
         }
         if (var11 < SpriteTileOperator.field_q) {
           var11 = SpriteTileOperator.field_q;
           var9 = (SpriteTileOperator.field_q - var13 << 12) / var12;
         } else {
-          if (var11 > ha.field_n) {
-            var9 = (ha.field_n - var13 << 12) / var12;
-            var11 = ha.field_n;
+          if (var11 > GreenCreatureParticleBurst.field_n) {
+            var9 = (GreenCreatureParticleBurst.field_n - var13 << 12) / var12;
+            var11 = GreenCreatureParticleBurst.field_n;
           }
         }
         oe.a(var10, param1, -116, var9, var11, var8);
@@ -181,19 +181,19 @@ final class pna extends UiComponent {
           co.field_a = param14;
           gk.field_c = param7;
           ut.field_r = gw.a("lobby", "gameprivacy", param2, -89);
-          gba.field_Db = gw.a("lobby", "ratedgame", param2, -81);
+          AxisScrollbar.field_Db = gw.a("lobby", "ratedgame", param2, -81);
           GasCloudAnimation.field_H = gw.a("lobby", "opentome", param2, -78);
           EffectBatch.field_k = gw.a("lobby", "allowspectators", param2, -72);
           cc.field_d = new String[5];
           cc.field_d[0] = ClampOperator.field_m;
           cc.field_d[4] = OneEvent.field_s;
           cc.field_d[2] = FullscreenFocusCanvas.field_c;
-          cc.field_d[3] = pv.field_h;
+          cc.field_d[3] = BacteriumAnimation.field_h;
           cc.field_d[1] = oja.field_d;
           tv.field_o = new UiComponent(0L, (UiComponent) null);
           fja.field_a = new UiComponent(0L, iia.field_m, bs.field_j);
           oca.field_n = new UiComponent(0L, vda.field_a, tv.field_m);
-          qba.field_m = new sga(0L, new UiComponent(0L, (UiComponent) null), vg.field_k, MoveEventAnimation.field_y);
+          qba.field_m = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), vg.field_k, MoveEventAnimation.field_y);
           tv.field_o.addChildComponent(-1, fja.field_a);
           if (IntrusiveDeque.field_c) {
             tv.field_o.addChildComponent(-1, oca.field_n);
@@ -215,7 +215,7 @@ final class pna extends UiComponent {
           SplitSpecial.field_p = new UiComponent(0L, DisableAnimation.field_z, oda.field_a);
           ModalDialog.field_F = new UiComponent(0L, DisableAnimation.field_z, iga.field_b);
           TextLinkRegion.field_l = new UiComponent(0L, vda.field_a, fu.field_s);
-          p.field_n = new sga(0L, new UiComponent(0L, (UiComponent) null), vg.field_k, MoveEventAnimation.field_y);
+          p.field_n = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), vg.field_k, MoveEventAnimation.field_y);
           ae.field_a = new UiComponent(0L, vo.field_b, si.field_d.toUpperCase());
           ae.field_a.field_u = IntrusiveDeque.field_c;
           stackIn_8_0 = null;
@@ -251,10 +251,10 @@ final class pna extends UiComponent {
           RaiseSpecial.field_q = new UiComponent(0L, qs.field_m);
           RaiseSpecial.field_q.field_Y = 0;
           RaiseSpecial.field_q.field_N = 1;
-          aja.field_l = new UiComponent(0L, sn.field_l, ne.field_m.toUpperCase());
+          BacteriumHorizontalStepAnimation.field_l = new UiComponent(0L, sn.field_l, ne.field_m.toUpperCase());
           sb.field_n = new UiComponent(0L, BoundedRandomAccessFile.field_d);
           sb.field_n.addChildComponent(-1, RaiseSpecial.field_q);
-          sb.field_n.addChildComponent(-1, aja.field_l);
+          sb.field_n.addChildComponent(-1, BacteriumHorizontalStepAnimation.field_l);
           sr.field_b = new UiComponent(0L, vg.field_k);
           sr.field_b.inheritComponentStyle(qs.field_m, 58);
           var16 = sr.field_b;
@@ -265,7 +265,7 @@ final class pna extends UiComponent {
           StampedeSpecial.field_t.field_N = 1;
           FlirtEvent.field_t = new UiComponent(0L, iia.field_m, bs.field_j);
           ut.field_q = new UiComponent(0L, vda.field_a, tv.field_m);
-          SnowEvent.field_q = new sga(0L, new UiComponent(0L, (UiComponent) null), vg.field_k, MoveEventAnimation.field_y);
+          SnowEvent.field_q = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), vg.field_k, MoveEventAnimation.field_y);
           ByteStorage.field_f.addChildComponent(-1, StampedeSpecial.field_t);
           ByteStorage.field_f.addChildComponent(-1, FlirtEvent.field_t);
           if (IntrusiveDeque.field_c) {
@@ -345,10 +345,10 @@ final class pna extends UiComponent {
           }
           PlayerContextMenu.field_i = new UiComponent(0L, vo.field_b);
           PlaceCreatureEffect.field_j = new UiComponent(0L, vo.field_b);
-          cw.field_yb = new UiComponent(0L, rea.field_g);
-          cw.field_yb.inheritComponentStyle(qs.field_m, 16);
-          var17 = cw.field_yb;
-          cw.field_yb.field_Y = 1;
+          VerticalScrollbar.field_yb = new UiComponent(0L, rea.field_g);
+          VerticalScrollbar.field_yb.inheritComponentStyle(qs.field_m, 16);
+          var17 = VerticalScrollbar.field_yb;
+          VerticalScrollbar.field_yb.field_Y = 1;
           var17.field_N = 1;
           ho.field_g = new UiComponent(0L, (UiComponent) null);
           ho.field_g.addChildComponent(-1, GzipDecompressor.field_a);
@@ -368,7 +368,7 @@ final class pna extends UiComponent {
           }
           ho.field_g.addChildComponent(-1, PlayerContextMenu.field_i);
           ho.field_g.addChildComponent(-1, PlaceCreatureEffect.field_j);
-          ho.field_g.addChildComponent(-1, cw.field_yb);
+          ho.field_g.addChildComponent(-1, VerticalScrollbar.field_yb);
           FridgeInterface.field_f = new UiComponent(0L, mda.field_c, VerticalGradientOperator.field_l.toUpperCase());
           FloatingNotice.field_h = new UiComponent(0L, sn.field_l, HomingMissileEvent.field_t.toUpperCase());
           return;

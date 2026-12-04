@@ -48,7 +48,7 @@ final class ViewportSizingController {
     final boolean canUseAdaptiveSize(int param0) {
         if (param0 != -8455) {
           this.restoreWindowedSize(true);
-          if (this.field_g > aja.field_o) {
+          if (this.field_g > BacteriumHorizontalStepAnimation.field_o) {
             return false;
           }
           if (ProxySocketConnector.field_f > 0) {
@@ -56,7 +56,7 @@ final class ViewportSizingController {
           }
           return false;
         }
-        if (this.field_g > aja.field_o) {
+        if (this.field_g > BacteriumHorizontalStepAnimation.field_o) {
           return false;
         }
         if (ProxySocketConnector.field_f > 0) {
@@ -171,7 +171,7 @@ final class ViewportSizingController {
             return;
           }
           this.field_p = this.field_a;
-          if (aja.field_o < this.field_g) {
+          if (BacteriumHorizontalStepAnimation.field_o < this.field_g) {
             this.field_k = false;
           } else {
             if (param0 != 106) {

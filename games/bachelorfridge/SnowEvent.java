@@ -5,7 +5,7 @@ final class SnowEvent extends SpecialEvent {
     static int field_u;
     int field_s;
     int field_r;
-    static sga field_q;
+    static VerticalScrollPane field_q;
     static String field_t;
 
     final AnimationNode createAnimation(int param0, BattleScreen param1) {
@@ -71,7 +71,7 @@ final class SnowEvent extends SpecialEvent {
           super.writeEventData((byte) -27, param1);
           param1.writeByte(this.field_r, 0);
           if (param0 > -12) {
-            field_q = (sga) null;
+            field_q = (VerticalScrollPane) null;
           }
           param1.writeByte(this.field_s, 0);
         } catch (RuntimeException runtimeException) {

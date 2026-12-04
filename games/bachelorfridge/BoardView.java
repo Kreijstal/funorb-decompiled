@@ -1764,7 +1764,7 @@ final class BoardView {
         IntPoint var6;
         int var7;
         int var8;
-        tia var8_ref_tia;
+        CreatureOverlayEffect var8_ref_tia;
         int var9;
         int var10;
         int var11_int;
@@ -2263,15 +2263,15 @@ final class BoardView {
             }
           }
         }
-        var8_ref_tia = (tia) (this.field_i.field_fb.beginForward((byte) 90));
+        var8_ref_tia = (CreatureOverlayEffect) (this.field_i.field_fb.beginForward((byte) 90));
         while (var8_ref_tia != null) {
           var50 = this.getCreatureScreenPosition((byte) 126, var8_ref_tia.field_h);
-          var8_ref_tia.a(var50.field_a + 32, 25415, 64 + var50.field_c);
-          var8_ref_tia = (tia) (this.field_i.field_fb.nextForward(0));
+          var8_ref_tia.drawCreatureOverlay(var50.field_a + 32, 25415, 64 + var50.field_c);
+          var8_ref_tia = (CreatureOverlayEffect) (this.field_i.field_fb.nextForward(0));
         }
         var60 = (AnimationNode) (this.field_i.field_j.beginForward((byte) 90));
         while (var60 != null) {
-          var60.c(-59);
+          var60.drawBattleAnimation(-59);
           var60 = (AnimationNode) (this.field_i.field_j.nextForward(0));
         }
     }

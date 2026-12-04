@@ -394,7 +394,7 @@ class DefaultWidgetRenderer implements WidgetRenderer, WidgetMetrics {
             stackIn_7_3 = var13.field_a[var7 + 1].field_c;
           }
           var12 = stackIn_6_0 + Math.min(stackIn_6_1, Math.min(stackIn_6_2, stackIn_7_3));
-          ah.a(param2.width + (param4 + param2.x), (byte) 114, param2.y + param1, param2.x + param4, param2.y + (param1 + param2.height));
+          DirectionalCreatureParticleTrail.a(param2.width + (param4 + param2.x), (byte) 114, param2.y + param1, param2.x + param4, param2.y + (param1 + param2.height));
           RemoveDefeatedCreatureEffect.field_i.drawThemeLine(var10, var10, var11, var12, this.field_p, 1);
           db.b(82);
           return;
@@ -474,7 +474,7 @@ class DefaultWidgetRenderer implements WidgetRenderer, WidgetMetrics {
         var14 = BachelorFridge.field_y;
         try {
           boolean decompiledFrameRemainder0 = true;
-          ah.a(param4.width + param3 + param4.x, (byte) 124, param6 + param4.y, param4.x + param3, param4.y + (param6 + param4.height));
+          DirectionalCreatureParticleTrail.a(param4.width + param3 + param4.x, (byte) 124, param6 + param4.y, param4.x + param3, param4.y + (param6 + param4.height));
           var9_int = 32 / ((-2 - param2) / 49);
           var10 = this.getTextAreaWidth(param4, false);
           var11 = this.getTextAreaHeight(param4, 8);
@@ -638,7 +638,7 @@ class DefaultWidgetRenderer implements WidgetRenderer, WidgetMetrics {
             }
             var10 = var18.getLineIndexForTextOffset(param1 + 17520, var8);
             var11 = var18.getLineIndexForTextOffset(112, var9);
-            ah.a(param2 + param5.x + param5.width, (byte) 6, param5.y + param4, param2 + param5.x, param5.y + (param4 + param5.height));
+            DirectionalCreatureParticleTrail.a(param2 + param5.x + param5.width, (byte) 6, param5.y + param4, param2 + param5.x, param5.y + (param4 + param5.height));
             for (var12 = var10; var11 >= var12; var12++) {
               var13 = var17.field_a[var12];
               if (var10 == var12) {

@@ -35,8 +35,8 @@ final class ji extends IntrusiveNode {
           }
           if (decompiledFrameRemainder0) {
             if (!b.field_r) {
-              if (pv.field_i <= MoveEvent.field_o) {
-                stackIn_19_0 = (pv.field_i + MoveDefinition.field_i > MoveEvent.field_o) ? 1 : 0;
+              if (BacteriumAnimation.field_i <= MoveEvent.field_o) {
+                stackIn_19_0 = (BacteriumAnimation.field_i + MoveDefinition.field_i > MoveEvent.field_o) ? 1 : 0;
               } else {
                 stackIn_19_0 = 0;
               }
@@ -48,10 +48,10 @@ final class ji extends IntrusiveNode {
               MoveEvent.field_o = 0;
             } else {
               if (b.field_r) {
-                MoveEvent.field_o = pv.field_i;
+                MoveEvent.field_o = BacteriumAnimation.field_i;
               } else {
                 if (var2_int != 0) {
-                  MoveEvent.field_o = pv.field_i;
+                  MoveEvent.field_o = BacteriumAnimation.field_i;
                 } else {
                   MoveEvent.field_o = 0;
                 }
@@ -69,7 +69,7 @@ final class ji extends IntrusiveNode {
           }
           ov.field_g = param1;
           if (!b.field_r &&
-            pv.field_i > MoveEvent.field_o &&
+            BacteriumAnimation.field_i > MoveEvent.field_o &&
             dda.field_f) {
             SuperSpeedEvent.field_s = ld.field_n;
             MoveEvent.field_o = 0;

@@ -128,15 +128,15 @@ final class BattleScreen extends dfa {
         CreatureActor var10;
         int var11;
         int var12;
-        tia var13;
+        CreatureOverlayEffect var13;
         var12 = BachelorFridge.field_y;
         this.updateTileEffects(32307);
-        var13 = (tia) (this.field_fb.beginForward((byte) 90));
+        var13 = (CreatureOverlayEffect) (this.field_fb.beginForward((byte) 90));
         while (var13 != null) {
-          if (!var13.a(-59)) {
+          if (!var13.advanceCreatureOverlay(-59)) {
             var13.unlink(false);
           }
-          var13 = (tia) (this.field_fb.nextForward(0));
+          var13 = (CreatureOverlayEffect) (this.field_fb.nextForward(0));
         }
         var3 = (AnimationNode) (this.field_j.beginForward((byte) 90));
         if (var3 != null &&
@@ -164,7 +164,7 @@ final class BattleScreen extends dfa {
             for (var9 = 0; var9 < var8.length; var9++) {
               var10 = var8[var9];
               if (var10 != null) {
-                var10.a(104);
+                var10.advanceCreatureVisualState(104);
                 var11 = 1;
                 if (39 == var10.field_s.statusId) {
                   var11 = 0;
@@ -903,7 +903,7 @@ final class BattleScreen extends dfa {
         try {
           var4_int = param1.field_s.hasStatus(32, (byte) 109) ? 1 : 0;
           param1.field_s.tryApplyStatus(-2049, param2);
-          param1.a(24831, 45, kna.field_g[param2]);
+          param1.queueFloatingCreatureText(24831, 45, kna.field_g[param2]);
           if (param0 != -16007) {
             this.field_g = -44;
           }
@@ -1186,8 +1186,8 @@ final class BattleScreen extends dfa {
             return (CreatureActor) (stackIn_4_0);
           }
           var4 = new CreatureActor(var7);
-          param1.c((byte) -73);
-          var4.c((byte) -102);
+          param1.initializeCreatureVisualState((byte) -73);
+          var4.initializeCreatureVisualState((byte) -102);
           if (var7.ownerIndex == this.field_n) {
             this.field_G[var6.rosterSlot] = var4;
             if (this.field_K < var7.rosterSlot + 1) {
@@ -1372,7 +1372,7 @@ final class BattleScreen extends dfa {
               var5_ref_nj = new RisingTileIconEffect(this, param0.field_s.tileX, param0.field_s.tileY, BuffVendorAnimation.field_w[var13.terrain].field_f);
               ((TileEffect) ((Object) var5_ref_nj)).attachTileEffect(0);
             }
-            param0.a(24831, 11, kna.field_g[var15.getPowerupStatusId(-36)]);
+            param0.queueFloatingCreatureText(24831, 11, kna.field_g[var15.getPowerupStatusId(-36)]);
           }
           stackIn_30_0 = (var15.terrain != 38) ? 0 : 1;
           var5 = stackIn_30_0;
@@ -1416,7 +1416,7 @@ final class BattleScreen extends dfa {
               this.field_h.returnFlagToBase(this.field_h.getCarriedFlagTeam((byte) 121, param0.field_s), (byte) 97);
               this.field_h.field_C[param0.field_s.ownerIndex] = this.field_h.field_C[param0.field_s.ownerIndex] + 1;
               param0.field_s.statusId = 0;
-              param0.a(this.getTeamColor(param0.field_s.ownerIndex, 2271), 46, gka.field_r);
+              param0.queueFloatingCreatureText(this.getTeamColor(param0.field_s.ownerIndex, 2271), 46, gka.field_r);
             }
           }
           return;
@@ -1542,7 +1542,7 @@ final class BattleScreen extends dfa {
           RasterBuffer.a(10, param1 ^ -7759);
           this.field_db = param0;
           var5 = (BasicMoveDefinition) (al.a(116, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]));
-          this.field_P.a(16776960, 41, var5.name);
+          this.field_P.queueFloatingCreatureText(16776960, 41, var5.name);
           this.field_Z = (CreatureOrder) ((Object) new AttackOrder(al.a(94, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]).field_j, this.field_P.field_s));
           this.field_ab = true;
           return;
@@ -1753,7 +1753,7 @@ final class BattleScreen extends dfa {
             }
             var7 = (SpecialMoveDefinition) (al.a(94, var5 + 88));
             var3 = var7;
-            this.field_P.a(16776960, param0 ^ 16777086, var7.name);
+            this.field_P.queueFloatingCreatureText(16776960, param0 ^ 16777086, var7.name);
           }
           this.field_Z = (CreatureOrder) ((Object) new SpecialOrder(var3.field_j, this.field_P.field_s, var4 != 0));
           if (var3.e(-2)) {
@@ -2574,7 +2574,7 @@ final class BattleScreen extends dfa {
           }
           this.field_db = param1;
           var4 = (tv) (al.a(-113, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]));
-          this.field_P.a(16776960, 89, var4.name);
+          this.field_P.queueFloatingCreatureText(16776960, 89, var4.name);
           this.field_Z = (CreatureOrder) ((Object) new MoveOrder(this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]], this.field_P.field_s));
           return;
         }

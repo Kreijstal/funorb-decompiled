@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MoveEventAnimation extends MovementAnimation {
-    static cw field_y;
+    static VerticalScrollbar field_y;
     static String field_w;
     static int field_v;
     private int field_C;

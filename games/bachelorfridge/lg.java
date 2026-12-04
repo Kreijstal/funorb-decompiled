@@ -17,9 +17,9 @@ class lg {
         RuntimeException var1 = null;
         var2 = BachelorFridge.field_y;
         try {
-          cw.field_zb = new IntrusiveNodeHashTable(param0);
+          VerticalScrollbar.field_zb = new IntrusiveNodeHashTable(param0);
           for (var1_int = 0; var1_int < FloatingNotice.field_f.length; var1_int++) {
-            cw.field_zb.put((long)FloatingNotice.field_f[var1_int].toLowerCase().hashCode(), (byte) 104, new ji(var1_int));
+            VerticalScrollbar.field_zb.put((long)FloatingNotice.field_f[var1_int].toLowerCase().hashCode(), (byte) 104, new ji(var1_int));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

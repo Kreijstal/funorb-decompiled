@@ -36,7 +36,7 @@ final class BananarangAnimation extends EventAnimation {
         ColorizeOperator.field_k = null;
         NoEffectSpecialEvent.field_q = null;
         gg.field_a = null;
-        gba.field_xb = null;
+        AxisScrollbar.field_xb = null;
         ArenaCombatTutorialLesson.field_l = null;
         PerlinNoiseOperator.field_y = null;
         WidgetStyle.field_w = null;
@@ -432,7 +432,7 @@ final class BananarangAnimation extends EventAnimation {
         return true;
     }
 
-    final void c(int param0) {
+    final void drawBattleAnimation(int param0) {
         IntPoint var9 = null;
         int var3 = 0;
         int var5 = 0;

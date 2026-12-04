@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class jv extends tia {
+final class jv extends CreatureOverlayEffect {
     static String field_m;
     static UiComponent field_i;
     private int field_k;
@@ -29,14 +29,14 @@ final class jv extends tia {
         field_m = null;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawCreatureOverlay(int param0, int param1, int param2) {
         if (param1 != 25415) {
-          this.a(45, -62, -59);
+          this.drawCreatureOverlay(45, -62, -59);
         }
         lr.a(65280, param0, 10, this.field_l, param2, (byte) -4);
     }
 
-    final boolean a(int param0) {
+    final boolean advanceCreatureOverlay(int param0) {
         int var2 = 0;
         int var3 = 0;
         double var4 = 0.0;
@@ -46,7 +46,7 @@ final class jv extends tia {
         lh var9 = null;
         int var10 = BachelorFridge.field_y;
         if (param0 > 0) {
-          this.a(20);
+          this.advanceCreatureOverlay(20);
         }
         int fieldTemp$0 = this.field_g - 2;
         this.field_g = this.field_g - 2;

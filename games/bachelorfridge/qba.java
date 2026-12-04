@@ -3,7 +3,7 @@
  */
 final class qba extends pu {
     static UiComponent field_l;
-    static sga field_m;
+    static VerticalScrollPane field_m;
 
     public static void releaseStatics(int param0) {
         field_m = null;

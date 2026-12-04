@@ -51,8 +51,8 @@ final class nl {
         }
         try {
           if (null == hp.field_d) {
-            hp.field_d = new ProgressDialog(gja.field_m, AnimationNode.field_i);
-            gja.field_m.showDialog((UiWidget) (hp.field_d), (byte) 124);
+            hp.field_d = new ProgressDialog(DirectionalCreatureSpriteReveal.field_m, AnimationNode.field_i);
+            DirectionalCreatureSpriteReveal.field_m.showDialog((UiWidget) (hp.field_d), (byte) 124);
           }
           hp.field_d.setProgress(50, param2, param0, param1);
           SoftwareRasterizer.clear();

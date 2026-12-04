@@ -153,7 +153,7 @@ abstract class CreatureEvent extends BattleUpdate {
               var13.field_a.a(var14, true, 15);
             } else {
               var11 = NetworkGameClient.field_u;
-              var12 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, wl.field_wb);
+              var12 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, TwoAxisScrollPane.field_wb);
               var11.field_a.a(var12, true, 16);
             }
           }

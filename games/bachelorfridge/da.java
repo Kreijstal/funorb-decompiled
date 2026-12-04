@@ -4,7 +4,7 @@
 final class da {
     static String[] field_a;
     static q field_c;
-    static nv field_d;
+    static QuickChatMenu field_d;
     static String field_b;
 
     final static void a(int param0, int param1, int param2, Sprite param3) {
@@ -85,7 +85,7 @@ final class da {
         field_a = null;
         field_c = null;
         if (param0 >= -11) {
-          field_d = (nv) null;
+          field_d = (QuickChatMenu) null;
         }
     }
 

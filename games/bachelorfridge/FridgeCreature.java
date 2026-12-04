@@ -110,13 +110,13 @@ final class FridgeCreature extends IntrusiveNode {
 
     final void tickCreature(int param0) {
         boolean discarded$1 = false;
-        pv var2_ref_pv;
+        BacteriumAnimation var2_ref_pv;
         int var2;
         if (this.field_i.isEmpty(12917)) {
           discarded$1 = this.advanceCreatureBehavior(-4);
         } else {
-          var2_ref_pv = (pv) (this.field_i.beginForward((byte) 90));
-          if (var2_ref_pv.b(true)) {
+          var2_ref_pv = (BacteriumAnimation) (this.field_i.beginForward((byte) 90));
+          if (var2_ref_pv.advanceBacteriumAnimation(true)) {
             var2_ref_pv.unlink(false);
           }
         }
@@ -214,8 +214,8 @@ final class FridgeCreature extends IntrusiveNode {
           null != this.field_m[this.field_u][this.field_l].field_f &&
           this.field_m[this.field_u][this.field_l].field_f.field_a &&
           this.field_g.tryUnlockAbilityWithFood((byte) 77, this.field_m[this.field_u][this.field_l].field_f.field_d, ProxySocketConnector.field_f)) {
-          this.field_i.addLast(new vma(this, this.field_m[this.field_u][this.field_l].field_f), true);
-          this.field_i.addLast(new vu(this, true), true);
+          this.field_i.addLast(new BacteriumFoodContactAnimation(this, this.field_m[this.field_u][this.field_l].field_f), true);
+          this.field_i.addLast(new BacteriumBubbleAnimation(this, true), true);
           this.field_y = -1;
           HailAnimation.a(this.field_m[this.field_u][this.field_l].field_f, this, 89);
           this.field_v = this.field_g.createCreatureModel((byte) -108);
@@ -228,7 +228,7 @@ final class FridgeCreature extends IntrusiveNode {
         if (-1 + this.field_m[0].length > this.field_l &&
           this.field_m[this.field_u][this.field_l].field_e == 0) {
           if (this.field_l < -1 + this.field_m[0].length) {
-            this.field_i.addLast(new laa(this, 39), true);
+            this.field_i.addLast(new BacteriumVerticalStepAnimation(this, 39), true);
             if (0 != this.field_m[this.field_u][1 + this.field_l].field_e) {
               this.field_i.addLast(new ni(this), true);
             }
@@ -239,7 +239,7 @@ final class FridgeCreature extends IntrusiveNode {
           this.field_m[this.field_u][this.field_l].field_e == 2 &&
           var2 < 200) {
           if (this.field_l < -1 + this.field_m[0].length) {
-            this.field_i.addLast(new laa(this, 39), true);
+            this.field_i.addLast(new BacteriumVerticalStepAnimation(this, 39), true);
           }
           if (0 != this.field_m[this.field_u][this.field_l + 1].field_e) {
             this.field_i.addLast(new ni(this), true);
@@ -251,12 +251,12 @@ final class FridgeCreature extends IntrusiveNode {
           if (var2 < 250) {
             if (this.field_l > 2 &&
               this.field_m[this.field_u][-1 + this.field_l].field_e == 3) {
-              this.field_i.addLast(new qd(this, -78), true);
+              this.field_i.addLast(new BacteriumVerticalSlideAnimation(this, -78), true);
             }
           } else {
             if (this.field_l < this.field_m[0].length - 2 &&
               3 == this.field_m[this.field_u][1 + this.field_l].field_e) {
-              this.field_i.addLast(new qd(this, 78), true);
+              this.field_i.addLast(new BacteriumVerticalSlideAnimation(this, 78), true);
             }
           }
           return true;
@@ -264,21 +264,21 @@ final class FridgeCreature extends IntrusiveNode {
         if (this.field_u > 0 &&
           var2 < 550) {
           if (0 != this.field_m[this.field_u - 1][this.field_l].field_e) {
-            this.field_i.addLast(new aja(this, -56), true);
+            this.field_i.addLast(new BacteriumHorizontalStepAnimation(this, -56), true);
           }
           return true;
         }
         if (this.field_u < -1 + this.field_m.length &&
           800 > var2) {
           if (0 != this.field_m[this.field_u + 1][this.field_l].field_e) {
-            this.field_i.addLast(new aja(this, 56), true);
+            this.field_i.addLast(new BacteriumHorizontalStepAnimation(this, 56), true);
           }
           return true;
         }
         if (var2 >= 1200) {
           this.chooseRandomMovementTarget(102);
           if (this.field_g.field_f != -1) {
-            this.field_i.addLast(new vu(this, false), true);
+            this.field_i.addLast(new BacteriumBubbleAnimation(this, false), true);
           }
           return false;
         }
@@ -293,7 +293,7 @@ final class FridgeCreature extends IntrusiveNode {
         if (this.field_g.field_f == -1) {
           return true;
         }
-        this.field_i.addLast(new vu(this, false), true);
+        this.field_i.addLast(new BacteriumBubbleAnimation(this, false), true);
         return true;
     }
 
@@ -391,8 +391,8 @@ final class FridgeCreature extends IntrusiveNode {
     final void drawCreature(byte param0, int param1) {
         int var4 = 0;
         int var5;
-        vu var6;
-        vu var7;
+        BacteriumBubbleAnimation var6;
+        BacteriumBubbleAnimation var7;
         var5 = BachelorFridge.field_y;
         if (param0 <= 39) {
           return;
@@ -406,8 +406,8 @@ final class FridgeCreature extends IntrusiveNode {
           DisableAnimation.field_v.draw(param1 + this.field_n + 10, this.field_k - 44);
           mq.field_b[this.field_y].draw(this.field_n + 23 + param1, this.field_k - 38);
         }
-        if (this.field_i.beginForward((byte) 90) instanceof vu) {
-          var6 = (vu) (this.field_i.beginForward((byte) 90));
+        if (this.field_i.beginForward((byte) 90) instanceof BacteriumBubbleAnimation) {
+          var6 = (BacteriumBubbleAnimation) (this.field_i.beginForward((byte) 90));
           var7 = var6;
           for (var4 = 0; var4 < var7.field_m.length; var4++) {
             if (var6.field_m[var4][2] <= 0) {

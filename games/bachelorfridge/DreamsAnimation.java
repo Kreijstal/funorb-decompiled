@@ -53,7 +53,7 @@ final class DreamsAnimation extends EventAnimation {
           var3.apply(var2, this.screen.field_h, 12);
           var4 = var3.target.resolveCreatureView(-27449, this.screen);
           var4.playAnimation(-1, 18);
-          var4.a(24831, 110, kna.field_g[44]);
+          var4.queueFloatingCreatureText(24831, 110, kna.field_g[44]);
           var3 = (DamageEffect) (this.field_w.effects.nextForward(param0 ^ 44));
         }
     }

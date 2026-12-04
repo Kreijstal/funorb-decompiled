@@ -11,23 +11,23 @@ final class rg extends IntrusiveNode {
     final static void drawBenefitsButtonFrame(int param0, int param1, byte param2, boolean param3) {
         int var4;
         int var5;
-        ug.field_o.draw(param0, param1);
+        BacteriumHorizontalSlideAnimation.field_o.draw(param0, param1);
         var4 = -98 % ((param2 + 3) / 53);
         if (!param3) {
           return;
         }
-        var5 = 2 * (InvincibleEvent.field_s % ug.field_o.field_q);
-        if (ug.field_o.field_q <= var5) {
-          var5 = ug.field_o.field_q - var5 + ug.field_o.field_q;
+        var5 = 2 * (InvincibleEvent.field_s % BacteriumHorizontalSlideAnimation.field_o.field_q);
+        if (BacteriumHorizontalSlideAnimation.field_o.field_q <= var5) {
+          var5 = BacteriumHorizontalSlideAnimation.field_o.field_q - var5 + BacteriumHorizontalSlideAnimation.field_o.field_q;
         }
         if (10 > var5) {
           var5 = 10;
         } else {
-          if (-40 + ug.field_o.field_q < var5) {
-            var5 = ug.field_o.field_q - 40;
+          if (-40 + BacteriumHorizontalSlideAnimation.field_o.field_q < var5) {
+            var5 = BacteriumHorizontalSlideAnimation.field_o.field_q - 40;
           }
         }
-        MeshObject.a(param1, 80, var5, 0, param0, 0, ug.field_o, -3702, 30);
+        MeshObject.a(param1, 80, var5, 0, param0, 0, BacteriumHorizontalSlideAnimation.field_o, -3702, 30);
     }
 
     public static void a(int param0) {
@@ -55,7 +55,7 @@ final class rg extends IntrusiveNode {
           sb.field_n.setBounds(var3 - 120 - var5 * 2, 31407, 320, (-320 + var2_int) / 2, var5);
           sb.field_n.field_eb = mu.a(11579568, 3, sb.field_n.field_p, 8421504, 2105376, (byte) 17);
           RaiseSpecial.field_q.setBounds(-24 + (sb.field_n.field_p - 20), 31407, -24 + (-24 + sb.field_n.field_sb), 24, 16);
-          aja.field_l.setBounds(24, param1 ^ 31405, 80, 120, -24 + (-20 + sb.field_n.field_p));
+          BacteriumHorizontalStepAnimation.field_l.setBounds(24, param1 ^ 31405, 80, 120, -24 + (-20 + sb.field_n.field_p));
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "rg.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -82,7 +82,7 @@ final class rg extends IntrusiveNode {
           var2 = gs.field_l.beginForward((byte) 90);
           var3 = 17 / ((-41 - param0) / 59);
           while (var2 != null) {
-            ah.a(4, param1);
+            DirectionalCreatureParticleTrail.a(4, param1);
             var2 = gs.field_l.nextForward(0);
           }
           return;
@@ -102,22 +102,22 @@ final class rg extends IntrusiveNode {
     final static void drawBenefitsButtonFrameWithIntGuard(int param0, int param1, int param2, boolean param3) {
         int var4;
         int var5;
-        ug.field_o.draw(param0, param1);
+        BacteriumHorizontalSlideAnimation.field_o.draw(param0, param1);
         var4 = -98 % ((param2 + 3) / 53);
         if (!param3) {
           return;
         }
-        var5 = 2 * (InvincibleEvent.field_s % ug.field_o.field_q);
-        if (ug.field_o.field_q <= var5) {
-          var5 = ug.field_o.field_q - var5 + ug.field_o.field_q;
+        var5 = 2 * (InvincibleEvent.field_s % BacteriumHorizontalSlideAnimation.field_o.field_q);
+        if (BacteriumHorizontalSlideAnimation.field_o.field_q <= var5) {
+          var5 = BacteriumHorizontalSlideAnimation.field_o.field_q - var5 + BacteriumHorizontalSlideAnimation.field_o.field_q;
         }
         if (10 > var5) {
           var5 = 10;
         } else {
-          if (-40 + ug.field_o.field_q < var5) {
-            var5 = ug.field_o.field_q - 40;
+          if (-40 + BacteriumHorizontalSlideAnimation.field_o.field_q < var5) {
+            var5 = BacteriumHorizontalSlideAnimation.field_o.field_q - 40;
           }
         }
-        MeshObject.a(param1, 80, var5, 0, param0, 0, ug.field_o, -3702, 30);
+        MeshObject.a(param1, 80, var5, 0, param0, 0, BacteriumHorizontalSlideAnimation.field_o, -3702, 30);
     }
 }

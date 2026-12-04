@@ -156,7 +156,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
         }
     }
 
-    final static void a(UiComponent param0, UiComponent param1, cw param2, UiComponent param3, BitmapFont param4, UiComponent param5, UiComponent param6, UiComponent param7, UiComponent param8, int param9, UiComponent param10, boolean param11) {
+    final static void a(UiComponent param0, UiComponent param1, VerticalScrollbar param2, UiComponent param3, BitmapFont param4, UiComponent param5, UiComponent param6, UiComponent param7, UiComponent param8, int param9, UiComponent param10, boolean param11) {
         String stackIn_27_0 = null;
         int stackIn_31_0 = 0;
         RuntimeException stackIn_41_0 = null;
@@ -225,7 +225,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
           SoundCache.field_a.addChildComponent(-1, DefaultWidgetRenderer.field_d);
           var17 = new UiComponent(0L, (UiComponent) null);
           var17.children = new IntrusiveDeque();
-          AccountRequestState.field_b = new sga(0L, var17, param5, param2);
+          AccountRequestState.field_b = new VerticalScrollPane(0L, var17, param5, param2);
           DefaultWidgetRenderer.field_d.addChildComponent(-1, AccountRequestState.field_b);
           ResetAnimation.field_w = new UiComponent(0L, param3);
           DefaultWidgetRenderer.field_d.addChildComponent(-1, ResetAnimation.field_w);

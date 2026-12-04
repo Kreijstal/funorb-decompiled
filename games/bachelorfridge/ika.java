@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ika {
-    static gba field_a;
+    static AxisScrollbar field_a;
     IntrusiveDeque field_b;
     int field_c;
 
@@ -88,7 +88,7 @@ final class ika {
         var9 = param6 / 10;
         var10 = param6 % 10;
         if (param4 >= -52) {
-          field_a = (gba) null;
+          field_a = (AxisScrollbar) null;
         }
         var11 = var8 / 10;
         var12 = var8 % 10;

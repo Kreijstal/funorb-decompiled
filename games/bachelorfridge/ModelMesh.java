@@ -850,7 +850,7 @@ final class ModelMesh extends ModelMeshBase {
         return;
     }
 
-    final void a(int[] param0, int[] param1) {
+    final void projectAndDrawWithTransforms(int[] param0, int[] param1) {
         int stackIn_15_0 = 0;
         int stackIn_21_0 = 0;
         Throwable decompiledCaughtException = null;

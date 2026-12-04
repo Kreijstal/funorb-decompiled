@@ -68,7 +68,7 @@ final class OhNoEvent extends SpecialEvent {
         nha.field_a = null;
         StripedProgressWidget.field_F = null;
         sia.field_g = null;
-        nv.field_wb = null;
+        QuickChatMenu.field_wb = null;
         ProxyAuthenticationRequiredException.field_a = null;
         DebouncedFieldValidator.field_b = null;
         NormalMapOperator.field_l = null;

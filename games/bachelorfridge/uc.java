@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uc extends pv {
+final class uc extends BacteriumAnimation {
     static UiComponent field_l;
     static rga field_j;
     static int[] field_k;
@@ -29,7 +29,7 @@ final class uc extends pv {
         TextureSampleOperator.field_o.addLast(var1, true);
     }
 
-    final boolean b(boolean param0) {
+    final boolean advanceBacteriumAnimation(boolean param0) {
         if (!param0) {
           return true;
         }

@@ -94,7 +94,7 @@ class w implements q {
               lha.field_b.drawText(var6, var8, var2 + mha.field_g, var5, -1);
               var2 = var2 + (ShieldEvent.field_r + (DraggableWidgetContainer.field_J + BoardView.field_t));
             } else {
-              RasterBuffer.field_a.drawText(var6, var8, ah.field_l + var2, var5, -1);
+              RasterBuffer.field_a.drawText(var6, var8, DirectionalCreatureParticleTrail.field_l + var2, var5, -1);
               var2 = var2 + MusicPatchEnvelope.field_i;
             }
           }

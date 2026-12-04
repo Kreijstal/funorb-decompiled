@@ -89,8 +89,8 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           }
           var9_int = 495;
           var10 = 5;
-          aja.field_p.setBounds(param4, 31407, -10 + var9_int, 5, var10);
-          HailAnimation.field_A.setBounds(param4, 31407, aja.field_p.field_sb - DisableSpecial.field_r.field_sb, 0, 0);
+          BacteriumHorizontalStepAnimation.field_p.setBounds(param4, 31407, -10 + var9_int, 5, var10);
+          HailAnimation.field_A.setBounds(param4, 31407, BacteriumHorizontalStepAnimation.field_p.field_sb - DisableSpecial.field_r.field_sb, 0, 0);
           var10 = var10 + (param4 + param0);
           DisableSpecial.field_r.setBounds(param4, 31407, DisableSpecial.field_r.field_sb, HailAnimation.field_A.field_sb, 0);
           BoardChangeAnimation.field_k.setBounds(param1, 31407, BoardChangeAnimation.field_k.measurePreferredWidth(-1), 5, var10);

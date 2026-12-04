@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AccountRequestState {
-    static sga field_b;
+    static VerticalScrollPane field_b;
     static boolean field_a;
     static int field_c;
 

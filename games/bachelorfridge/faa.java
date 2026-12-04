@@ -22,12 +22,12 @@ final class faa {
         int var15Lifetime2;
         var17 = BachelorFridge.field_y;
         try {
-          var11 = IntHashTable.a(SpriteTileOperator.field_q, param5, ha.field_n, param3 - 14040);
-          var12 = IntHashTable.a(SpriteTileOperator.field_q, param4, ha.field_n, 0);
+          var11 = IntHashTable.a(SpriteTileOperator.field_q, param5, GreenCreatureParticleBurst.field_n, param3 - 14040);
+          var12 = IntHashTable.a(SpriteTileOperator.field_q, param4, GreenCreatureParticleBurst.field_n, 0);
           var13 = IntHashTable.a(DualLinkNode.field_l, param2, SnowAnimation.field_x, 0);
           var14 = IntHashTable.a(DualLinkNode.field_l, param1, SnowAnimation.field_x, param3 ^ param3);
-          var7_int = IntHashTable.a(SpriteTileOperator.field_q, param5 + param6, ha.field_n, 0);
-          var8 = IntHashTable.a(SpriteTileOperator.field_q, param4 - param6, ha.field_n, 0);
+          var7_int = IntHashTable.a(SpriteTileOperator.field_q, param5 + param6, GreenCreatureParticleBurst.field_n, 0);
+          var8 = IntHashTable.a(SpriteTileOperator.field_q, param4 - param6, GreenCreatureParticleBurst.field_n, 0);
           for (var15 = var11; var15 < var7_int; var15++) {
             hba.a(param0, var13, tj.field_b[var15], 7, var14);
           }

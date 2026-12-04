@@ -7,7 +7,7 @@ abstract class RasterBuffer {
     int field_b;
     int field_f;
     java.awt.Image field_c;
-    static wl field_d;
+    static TwoAxisScrollPane field_d;
     static BitmapFont field_a;
 
     final static BinaryBitmapFont a(IndexedSprite[] param0, byte[] param1, int param2) {
@@ -174,9 +174,9 @@ abstract class RasterBuffer {
     abstract void initialize(int param0, java.awt.Component param1, int param2, int param3);
 
     final static void a(boolean param0, boolean param1, int param2, int param3) {
-        FullscreenFocusCanvas.a(param3, he.field_l, gba.field_Bb, param1, -3, param2, rg.field_h);
+        FullscreenFocusCanvas.a(param3, he.field_l, AxisScrollbar.field_Bb, param1, -3, param2, rg.field_h);
         if (param0) {
-          field_d = (wl) null;
+          field_d = (TwoAxisScrollPane) null;
         }
     }
 

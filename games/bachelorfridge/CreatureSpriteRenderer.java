@@ -51,33 +51,33 @@ final class CreatureSpriteRenderer {
         var12 = this.field_u.a(-113);
         for (var13 = 0; 6 > var13; var13++) {
           if (InsanoSauceAnimation.field_v[var13] != 11) {
-            var10 = -this.field_D[vt.field_l[var13]].field_o + this.field_D[vt.field_l[var13]].field_p + var12.field_g[vt.field_l[var13]].field_l + (this.field_j[vt.field_l[var13]].field_b + (var12.field_g[vt.field_l[var13]].field_e >> 1));
-            var7 = (int)((double)var12.field_g[vt.field_l[var13]].field_d * (4096.0 / (double)this.field_D[vt.field_l[var13]].field_n));
+            var10 = -this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_o + this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_p + var12.field_g[CreatureSpriteParticleEmitter.field_l[var13]].field_l + (this.field_j[CreatureSpriteParticleEmitter.field_l[var13]].field_b + (var12.field_g[CreatureSpriteParticleEmitter.field_l[var13]].field_e >> 1));
+            var7 = (int)((double)var12.field_g[CreatureSpriteParticleEmitter.field_l[var13]].field_d * (4096.0 / (double)this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_n));
             var11 = 0;
-            var9 = (var12.field_g[vt.field_l[var13]].field_d >> 1) + (var12.field_g[vt.field_l[var13]].field_h + this.field_j[vt.field_l[var13]].field_a + (-this.field_D[vt.field_l[var13]].field_n + this.field_D[vt.field_l[var13]].field_q));
-            var8 = (int)((double)var12.field_g[vt.field_l[var13]].field_e * (4096.0 / (double)this.field_D[vt.field_l[var13]].field_o));
+            var9 = (var12.field_g[CreatureSpriteParticleEmitter.field_l[var13]].field_d >> 1) + (var12.field_g[CreatureSpriteParticleEmitter.field_l[var13]].field_h + this.field_j[CreatureSpriteParticleEmitter.field_l[var13]].field_a + (-this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_n + this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_q));
+            var8 = (int)((double)var12.field_g[CreatureSpriteParticleEmitter.field_l[var13]].field_e * (4096.0 / (double)this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_o));
             if (this.field_l[8] == 0 &&
               0 == this.field_l[1] ||
               this.field_l[8] == 20 &&
               this.field_l[1] == 20 ||
               this.field_l[8] == 5 &&
               this.field_l[1] == 5) {
-              var11 = var12.field_g[vt.field_l[var13]].field_j;
+              var11 = var12.field_g[CreatureSpriteParticleEmitter.field_l[var13]].field_j;
             }
-            if (vt.field_l[var13] != 1 &&
-              vt.field_l[var13] != 2) {
-              var11 = var12.field_g[vt.field_l[var13]].field_j;
+            if (CreatureSpriteParticleEmitter.field_l[var13] != 1 &&
+              CreatureSpriteParticleEmitter.field_l[var13] != 2) {
+              var11 = var12.field_g[CreatureSpriteParticleEmitter.field_l[var13]].field_j;
             }
-            if (1 != vt.field_l[var13] &&
-              vt.field_l[var13] != 2 &&
-              3 != vt.field_l[var13]) {
-              gna.a(var7, -101, var9 << 4, this.field_D[vt.field_l[var13]].field_o << 3, this.field_D[vt.field_l[var13]].field_n << 3, var10 << 4, this.field_D[vt.field_l[var13]], var11, var8);
+            if (1 != CreatureSpriteParticleEmitter.field_l[var13] &&
+              CreatureSpriteParticleEmitter.field_l[var13] != 2 &&
+              3 != CreatureSpriteParticleEmitter.field_l[var13]) {
+              gna.a(var7, -101, var9 << 4, this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_o << 3, this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_n << 3, var10 << 4, this.field_D[CreatureSpriteParticleEmitter.field_l[var13]], var11, var8);
             } else {
-              vg.a(this.field_D[vt.field_l[var13]], var9 << 4, 22997, var11, var7, var10 << 4, var8, this.field_D[vt.field_l[var13]].field_o << 3, this.field_D[vt.field_l[var13]].field_n << 3);
+              vg.a(this.field_D[CreatureSpriteParticleEmitter.field_l[var13]], var9 << 4, 22997, var11, var7, var10 << 4, var8, this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_o << 3, this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_n << 3);
             }
           } else {
-            var8 = (int)((double)var12.field_g[8].field_e * (4096.0 / (double)this.field_D[vt.field_l[var13]].field_o));
-            var7 = (int)(4096.0 / (double)this.field_D[vt.field_l[var13]].field_n * (double)var12.field_g[8].field_d);
+            var8 = (int)((double)var12.field_g[8].field_e * (4096.0 / (double)this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_o));
+            var7 = (int)(4096.0 / (double)this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_n * (double)var12.field_g[8].field_d);
             var8 += 256;
             var11 = 0;
             var9 = this.field_D[8].field_q - this.field_D[8].field_n + var12.field_g[8].field_h + (this.field_j[8].field_a + (var12.field_g[8].field_d >> 1));
@@ -95,7 +95,7 @@ final class CreatureSpriteRenderer {
               InsanoSauceAnimation.field_v[var13] != 2) {
               var11 = var12.field_g[8].field_j;
             }
-            gna.a(var7, -114, var9 << 4, this.field_D[8].field_o << 3, this.field_D[8].field_n << 3, var10 << 4, this.field_D[vt.field_l[var13]], var11, var8);
+            gna.a(var7, -114, var9 << 4, this.field_D[8].field_o << 3, this.field_D[8].field_n << 3, var10 << 4, this.field_D[CreatureSpriteParticleEmitter.field_l[var13]], var11, var8);
           }
         }
         var14 = 32 / ((-77 - param5) / 45);
@@ -177,28 +177,28 @@ final class CreatureSpriteRenderer {
         SoftwareRasterizer.clear();
         for (var12 = 0; var12 < 6; var12++) {
           if (11 == InsanoSauceAnimation.field_v[var12]) {
-            var8 = (int)(4096.0 / (double)this.field_D[vt.field_l[var12]].field_p) * this.field_j[vt.field_l[var12]].field_d;
-            var7 = this.field_j[vt.field_l[var12]].field_c * (int)(4096.0 / (double)this.field_D[vt.field_l[var12]].field_q);
+            var8 = (int)(4096.0 / (double)this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_p) * this.field_j[CreatureSpriteParticleEmitter.field_l[var12]].field_d;
+            var7 = this.field_j[CreatureSpriteParticleEmitter.field_l[var12]].field_c * (int)(4096.0 / (double)this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_q);
             var7 += 128;
             var8 += 128;
             var10 = this.field_j[8].field_b + (this.field_D[8].field_o >> 1) - (this.field_D[8].field_o - this.field_D[8].field_p);
             var9 = -this.field_D[8].field_n + this.field_D[8].field_q + ((this.field_D[8].field_n >> 1) + this.field_j[8].field_a);
             var10 -= 20;
             var11 = 0;
-            gna.a(var7, -117, var9 << 4, this.field_D[8].field_o << 3, this.field_D[8].field_n << 3, var10 << 4, this.field_D[vt.field_l[var12]], var11, var8);
+            gna.a(var7, -117, var9 << 4, this.field_D[8].field_o << 3, this.field_D[8].field_n << 3, var10 << 4, this.field_D[CreatureSpriteParticleEmitter.field_l[var12]], var11, var8);
           } else {
-            var9 = (this.field_D[vt.field_l[var12]].field_n >> 1) + (this.field_j[vt.field_l[var12]].field_a - this.field_D[vt.field_l[var12]].field_n) + this.field_D[vt.field_l[var12]].field_q;
-            var7 = this.field_j[vt.field_l[var12]].field_c * (int)(4096.0 / (double)this.field_D[vt.field_l[var12]].field_q);
-            var8 = this.field_j[vt.field_l[var12]].field_d * (int)(4096.0 / (double)this.field_D[vt.field_l[var12]].field_p);
-            var10 = (this.field_D[vt.field_l[var12]].field_o >> 1) + this.field_j[vt.field_l[var12]].field_b - this.field_D[vt.field_l[var12]].field_o + this.field_D[vt.field_l[var12]].field_p;
+            var9 = (this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_n >> 1) + (this.field_j[CreatureSpriteParticleEmitter.field_l[var12]].field_a - this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_n) + this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_q;
+            var7 = this.field_j[CreatureSpriteParticleEmitter.field_l[var12]].field_c * (int)(4096.0 / (double)this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_q);
+            var8 = this.field_j[CreatureSpriteParticleEmitter.field_l[var12]].field_d * (int)(4096.0 / (double)this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_p);
+            var10 = (this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_o >> 1) + this.field_j[CreatureSpriteParticleEmitter.field_l[var12]].field_b - this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_o + this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_p;
             var11 = 0;
             var10 -= 20;
-            if (vt.field_l[var12] != 1 &&
-              vt.field_l[var12] != 2 &&
-              vt.field_l[var12] != 3) {
-              gna.a(var7, param3 ^ -107, var9 << 4, this.field_D[vt.field_l[var12]].field_o << 3, this.field_D[vt.field_l[var12]].field_n << 3, var10 << 4, this.field_D[vt.field_l[var12]], var11, var8);
+            if (CreatureSpriteParticleEmitter.field_l[var12] != 1 &&
+              CreatureSpriteParticleEmitter.field_l[var12] != 2 &&
+              CreatureSpriteParticleEmitter.field_l[var12] != 3) {
+              gna.a(var7, param3 ^ -107, var9 << 4, this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_o << 3, this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_n << 3, var10 << 4, this.field_D[CreatureSpriteParticleEmitter.field_l[var12]], var11, var8);
             } else {
-              vg.a(this.field_D[vt.field_l[var12]], var9 << 4, param3 ^ 23005, var11, var7, var10 << 4, var8, this.field_D[vt.field_l[var12]].field_o << 3, this.field_D[vt.field_l[var12]].field_n << 3);
+              vg.a(this.field_D[CreatureSpriteParticleEmitter.field_l[var12]], var9 << 4, param3 ^ 23005, var11, var7, var10 << 4, var8, this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_o << 3, this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_n << 3);
             }
           }
         }

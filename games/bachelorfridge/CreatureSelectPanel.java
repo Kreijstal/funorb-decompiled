@@ -56,7 +56,7 @@ final class CreatureSelectPanel {
           }
           break;
         }
-        var6 = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(this.field_c), Integer.toString(this.field_f.field_h.field_k)}, vu.field_l);
+        var6 = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(this.field_c), Integer.toString(this.field_f.field_h.field_k)}, BacteriumBubbleAnimation.field_l);
         WidgetWrapper.field_z.drawText(MartyrEvent.field_r, 105, 380, 65793, -1);
         TileCaptureFlash.field_g.drawText(MartyrEvent.field_r, 105, 380, 16777215, -1);
         WidgetWrapper.field_z.drawText(var6, 180, 380, param0, -1);
@@ -190,7 +190,7 @@ final class CreatureSelectPanel {
             var8 = var7[var3];
             if (var6 == 0) {
               if (var8 != null) {
-                var8.a(106);
+                var8.advanceCreatureVisualState(106);
                 var8.field_f.advanceAnimation(11);
               }
               var3++;

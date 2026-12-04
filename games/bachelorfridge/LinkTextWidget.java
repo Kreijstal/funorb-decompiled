@@ -881,7 +881,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("add_to_cart", (byte) 117);
                 if (var2 != null) {
-                  qd.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BacteriumVerticalSlideAnimation.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("confirm", (byte) 81);
                 if (null != var2) {
@@ -921,7 +921,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("selected_val", (byte) 127);
                 if (var2 != null) {
-                  vu.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BacteriumBubbleAnimation.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("right_click_to_view_stats", (byte) 83);
                 if (null != var2) {
@@ -1231,7 +1231,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("error_cannot_enter_arena_nocreatures", (byte) 79);
                 if (var2 != null) {
-                  vu.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BacteriumBubbleAnimation.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("must_be_rated", (byte) 95);
                 if (null != var2) {

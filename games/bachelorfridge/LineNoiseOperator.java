@@ -67,7 +67,7 @@ final class LineNoiseOperator extends TextureOperator {
         Sprite var31Lifetime1Lifetime4;
         Sprite var31Lifetime1Lifetime5;
         try {
-          SleepEvent.a(-1, (int[]) null, 0L, (String) null, (String) null, param0, -114, (sga) null, param1);
+          SleepEvent.a(-1, (int[]) null, 0L, (String) null, (String) null, param0, -114, (VerticalScrollPane) null, param1);
           if (param0 == 0) {
             var11 = NetworkGameClient.field_u;
             var13 = ClientException.field_b[0];

@@ -6,7 +6,7 @@ final class nha {
     static String field_d;
     static ResourceArchive field_c;
     static String field_b;
-    static gba field_e;
+    static AxisScrollbar field_e;
 
     final static void a(int param0, bga param1, byte param2) {
         BitPacketBuffer var6 = null;
@@ -62,7 +62,7 @@ final class nha {
         int[] var12 = null;
         var10 = BachelorFridge.field_y;
         try {
-          if (param2 <= ha.field_n &&
+          if (param2 <= GreenCreatureParticleBurst.field_n &&
             SpriteTileOperator.field_q <= param1) {
             if (param4 < DualLinkNode.field_l) {
               var6_int = 0;
@@ -93,12 +93,12 @@ final class nha {
               param2++;
               hba.a(param0, param4, tj.field_b[incrementValue$0], 7, param5);
             }
-            if (ha.field_n >= param1) {
+            if (GreenCreatureParticleBurst.field_n >= param1) {
               incrementValue$1 = param1;
               param1--;
               hba.a(param0, param4, tj.field_b[incrementValue$1], 7, param5);
             } else {
-              param1 = ha.field_n;
+              param1 = GreenCreatureParticleBurst.field_n;
             }
             if (var6_int != 0 &&
               var7 != 0) {

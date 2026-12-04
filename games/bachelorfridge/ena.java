@@ -119,7 +119,7 @@ final class ena extends pu {
         DisableAnimation.field_v = FullHealEvent.a("thought_bubble", param1, "basic", (byte) -13);
         ArenaCombatTutorialLesson.field_l = FullHealEvent.a("burp", param1, "basic", (byte) 67);
         pja.field_b = gw.a("basic", "counter_numbers", param1, -116);
-        gba.field_xb = hca.a("basic", param1, 123, "counter_frame");
+        AxisScrollbar.field_xb = hca.a("basic", param1, 123, "counter_frame");
         TeleportAnimation.field_v = hca.a("basic", param1, 125, "counter_icon");
         NoEffectSpecialEvent.field_q = BagpipeSpecial.a(param1, -1, "basic", "tutorial_highlight_arena");
         CrossedSineBandsOperator.field_s = BagpipeSpecial.a(param1, -1, "basic", "tutorial_highlight_bag");

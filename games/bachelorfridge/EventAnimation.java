@@ -134,10 +134,10 @@ abstract class EventAnimation extends AnimationNode {
           this.field_n = param1.creature.resolveCreatureView(-27449, this.screen);
           this.field_m = new ActorAnimation(this.screen, this.field_n);
           this.addChild(27799, this.field_m);
-          this.field_n.a(16776960, 119, DebouncedFieldValidator.a(param1, true));
+          this.field_n.queueFloatingCreatureText(16776960, 119, DebouncedFieldValidator.a(param1, true));
           this.field_l = 100;
           if (param1.field_p) {
-            this.field_n.a(16761024, 111, PerlinNoiseOperator.field_o);
+            this.field_n.queueFloatingCreatureText(16761024, 111, PerlinNoiseOperator.field_o);
           }
           if (this.field_n.field_s.hasEquippedMove(param1.moveId, 9)) {
             this.field_n.field_s.applyMoveCooldown(param1.moveId, (byte) -118);

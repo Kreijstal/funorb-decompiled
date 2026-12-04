@@ -71,14 +71,14 @@ final class FlirtAnimation extends EventAnimation {
           }
           return null;
         }
-        if (pv.field_i > MoveEvent.field_o) {
+        if (BacteriumAnimation.field_i > MoveEvent.field_o) {
           if (param0 != 75) {
             field_x = (hk) null;
             return null;
           }
           return null;
         }
-        if (MoveEvent.field_o < pv.field_i + MoveDefinition.field_i) {
+        if (MoveEvent.field_o < BacteriumAnimation.field_i + MoveDefinition.field_i) {
           return ov.field_g;
         }
         if (param0 != 75) {

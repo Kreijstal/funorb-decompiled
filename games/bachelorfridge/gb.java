@@ -82,10 +82,10 @@ final class gb extends IntrusiveNode {
             var5 = 20;
             var6 = var5 / 2;
             for (var7 = 0; var7 < 24; var7++) {
-              var4 = var4 + (var6 + DiveBomberAnimation.a(var5, laa.field_n, param1 ^ -2130706433));
+              var4 = var4 + (var6 + DiveBomberAnimation.a(var5, BacteriumVerticalStepAnimation.field_n, param1 ^ -2130706433));
               gs.field_c[var7] = var4;
-              vb.field_h[var7] = DiveBomberAnimation.a(120, laa.field_n, param1 + 2130706433) + 70;
-              wda.field_b[var7] = DiveBomberAnimation.a(120, laa.field_n, -2147483648) + 70;
+              vb.field_h[var7] = DiveBomberAnimation.a(120, BacteriumVerticalStepAnimation.field_n, param1 + 2130706433) + 70;
+              wda.field_b[var7] = DiveBomberAnimation.a(120, BacteriumVerticalStepAnimation.field_n, -2147483648) + 70;
             }
             bf.field_f = true;
           }
@@ -102,7 +102,7 @@ final class gb extends IntrusiveNode {
         try {
           var7 = ft.a(8191 & 4096 - var5, (byte) -128);
           TextInputWidget.field_G = new int[]{-var4, 90, -42, var6, 0, -var7, 0, 65536, 0, var7, 0, var6};
-          ni.field_l.a(mu.field_j, TextInputWidget.field_G);
+          ni.field_l.projectAndDrawWithTransforms(mu.field_j, TextInputWidget.field_G);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gb.B(" + param0 + ',' + param1 + ')');
         }
@@ -153,7 +153,7 @@ final class gb extends IntrusiveNode {
             if (param3 < SpriteTileOperator.field_q) {
               qn.a(param4, param1, param3, param2, 69, param5);
             } else {
-              if (param5 > ha.field_n) {
+              if (param5 > GreenCreatureParticleBurst.field_n) {
                 qn.a(param4, param1, param3, param2, 69, param5);
               } else {
                 AgeValidator.a(param4, -1, param5, param3, param1, param2);

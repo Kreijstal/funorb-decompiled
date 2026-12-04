@@ -20,7 +20,7 @@ final class rr extends AnimationNode {
     private boolean field_m;
     private int field_v;
 
-    final void c(int param0) {
+    final void drawBattleAnimation(int param0) {
         int var6 = 0;
         int var7 = 0;
         int var2 = this.field_p + this.field_w * this.field_q;
@@ -36,7 +36,7 @@ final class rr extends AnimationNode {
           if (this.field_w > -32) {
             var6 = var6 * -this.field_w >> 5;
           }
-          nv.field_wb.drawHalfSize(var2 + 44, var3 - var6);
+          QuickChatMenu.field_wb.drawHalfSize(var2 + 44, var3 - var6);
         }
         var6Lifetime1 = -(var5 >> 2) + 64;
         if (param0 >= -10) {

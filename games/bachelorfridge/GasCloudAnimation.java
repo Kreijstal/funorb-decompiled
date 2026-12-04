@@ -187,7 +187,7 @@ final class GasCloudAnimation extends EventAnimation {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$3 = null;
         StringBuilder discarded$4 = null;
-        sga stackIn_3_0;
+        VerticalScrollPane stackIn_3_0;
         int stackIn_3_1;
         int stackIn_3_2;
         int stackIn_3_3;
@@ -294,7 +294,7 @@ final class GasCloudAnimation extends EventAnimation {
           stackIn_3_2 = 2;
           stackIn_3_3 = param3 * (rg.field_h * 4 + 8);
           stackIn_4_4 = (bga.field_m == p.field_n);
-          var7_int = ((sga) (Object) stackIn_3_0).a(stackIn_3_1, stackIn_3_2, stackIn_3_3, stackIn_4_4, param1, true) ? 1 : 0;
+          var7_int = ((VerticalScrollPane) (Object) stackIn_3_0).handleVerticalScrollInput(stackIn_3_1, stackIn_3_2, stackIn_3_3, stackIn_4_4, param1, true) ? 1 : 0;
           var9 = p.field_n.field_vb.children;
           var10 = f.correctedCurrentTimeMillis((byte) 73);
           var12 = null;
@@ -561,7 +561,7 @@ final class GasCloudAnimation extends EventAnimation {
                 var35_int = var35_int + (lm.field_d + var53_ref.field_n);
               }
               if ((var15Lifetime1 & 1 << lga.field_r) != 0) {
-                stackIn_89_0 = gba.field_Db;
+                stackIn_89_0 = AxisScrollbar.field_Db;
                 if (!var13.field_dc) {
                   stackIn_90_1 = 0;
                 } else {
@@ -630,21 +630,21 @@ final class GasCloudAnimation extends EventAnimation {
               }
               if (var13.field_Wb) {
                 var13.field_Tb.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var33}, MusicPatch.field_o);
-                var13.field_Tb.setBounds(rg.field_h, 31407, var13.field_sb - 2 * gba.field_Bb, gba.field_Bb, var32);
+                var13.field_Tb.setBounds(rg.field_h, 31407, var13.field_sb - 2 * AxisScrollbar.field_Bb, AxisScrollbar.field_Bb, var32);
                 var32 = var32 + rg.field_h;
               }
               if (var13.field_gc) {
                 var13.field_Ib.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var33}, wn.field_l);
-                var13.field_Ib.setBounds(rg.field_h, 31407, var13.field_sb - 2 * gba.field_Bb, gba.field_Bb, var32);
+                var13.field_Ib.setBounds(rg.field_h, 31407, var13.field_sb - 2 * AxisScrollbar.field_Bb, AxisScrollbar.field_Bb, var32);
                 var32 = var32 + rg.field_h;
               }
             }
             var34 = NetworkArchiveRequest.a(var13.field_ec, var33, -83);
             if (var34 != null) {
-              var35_intLifetime1 = var13.field_ac.field_jb.lineCount(var34, -gba.field_Bb + (var13.field_sb - gba.field_Bb));
+              var35_intLifetime1 = var13.field_ac.field_jb.lineCount(var34, -AxisScrollbar.field_Bb + (var13.field_sb - AxisScrollbar.field_Bb));
               var13.field_ac.field_Z = var34;
               var13.field_ac.field_cb = var13.field_Mb * 256 / DiveBomberAnimation.field_x;
-              var13.field_ac.setBounds(rg.field_h * var35_intLifetime1, 31407, var13.field_sb - 2 * gba.field_Bb, gba.field_Bb, var32);
+              var13.field_ac.setBounds(rg.field_h * var35_intLifetime1, 31407, var13.field_sb - 2 * AxisScrollbar.field_Bb, AxisScrollbar.field_Bb, var32);
               var32 = var32 + rg.field_h * var35_intLifetime1;
             }
             if (var7_int == 0) {
@@ -844,7 +844,7 @@ final class GasCloudAnimation extends EventAnimation {
           lm.field_d = 2;
           he.field_l = 2;
           rg.field_h = 15;
-          gba.field_Bb = 4;
+          AxisScrollbar.field_Bb = 4;
           MoveEvent.field_r = 11;
           var7 = ClamsSpecial.a("largefont", param2, 76, "lobby", param3);
           ds.field_l = ClamsSpecial.a("generalfont", param2, -15, "lobby", param3);
@@ -1024,7 +1024,7 @@ final class GasCloudAnimation extends EventAnimation {
           lla.field_l.field_U = hca.a("lobby", param2, 120, "downbutton_mouseover");
           lla.field_l.field_y = hca.a("lobby", param2, param0 ^ -30859, "downbutton_mouseheld");
           lla.field_l.field_H = hca.a("lobby", param2, param0 ^ -30898, "downbutton_disabled");
-          MoveEventAnimation.field_y = new cw(0L, LinkTextWidget.field_F, lla.field_l, ClampOperator.field_n, dj.field_d);
+          MoveEventAnimation.field_y = new VerticalScrollbar(0L, LinkTextWidget.field_F, lla.field_l, ClampOperator.field_n, dj.field_d);
           ob.field_g = new ok(0L, (UiComponent) null, vg.field_k, MoveEventAnimation.field_y, ria.field_k, (String) null, (String) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

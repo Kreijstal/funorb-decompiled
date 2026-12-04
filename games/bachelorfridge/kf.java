@@ -29,7 +29,7 @@ final class kf {
           var2 = IntrusiveDeque.field_c ? 250 : 200;
           ModalDialog.field_F.setBounds(30, param0 + 31413, -var2 + 363, var2 + 5, 5);
           TextLinkRegion.field_l.setBounds(30, 31407, -370 + FullHealSpecial.field_r.field_sb - 5, 370, 5);
-          p.field_n.a((byte) -58, -10 + (nea.field_yb.field_p - 32), 5, 37, -5 + (nea.field_yb.field_sb - 5), rj.field_j, 2);
+          p.field_n.layoutVerticalScrollPane((byte) -58, -10 + (nea.field_yb.field_p - 32), 5, 37, -5 + (nea.field_yb.field_sb - 5), rj.field_j, 2);
           var3 = (FullHealSpecial.field_r.field_sb + 2) / 2;
           ae.field_a.setBounds(40, 31407, -2 + var3, 0, -40 + FullHealSpecial.field_r.field_p);
           if (!IntrusiveDeque.field_c) {

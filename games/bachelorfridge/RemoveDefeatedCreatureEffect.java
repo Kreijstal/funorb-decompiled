@@ -88,10 +88,10 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
         RuntimeException decompiledCaughtException = null;
         var2 = BachelorFridge.field_y;
         try {
-          gja.field_m.processInput(true, hk.field_e, RichTextLayout.field_q, param0 ^ 6380);
-          gja.field_m.advanceDialogs(0);
+          DirectionalCreatureSpriteReveal.field_m.processInput(true, hk.field_e, RichTextLayout.field_q, param0 ^ 6380);
+          DirectionalCreatureSpriteReveal.field_m.advanceDialogs(0);
           while (kaa.b(127)) {
-            gja.field_m.processKeyInput(dla.field_j, (byte) 7, gf.field_k);
+            DirectionalCreatureSpriteReveal.field_m.processKeyInput(dla.field_j, (byte) 7, gf.field_k);
           }
           if (TBomberEvent.field_r != -1) {
             var1_int = TBomberEvent.field_r;

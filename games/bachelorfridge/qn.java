@@ -61,8 +61,8 @@ final class qn extends TileEffect {
         RuntimeException var6 = null;
         var11 = BachelorFridge.field_y;
         try {
-          var6_int = IntHashTable.a(SpriteTileOperator.field_q, param2, ha.field_n, 0);
-          var7 = IntHashTable.a(SpriteTileOperator.field_q, param5, ha.field_n, 0);
+          var6_int = IntHashTable.a(SpriteTileOperator.field_q, param2, GreenCreatureParticleBurst.field_n, 0);
+          var7 = IntHashTable.a(SpriteTileOperator.field_q, param5, GreenCreatureParticleBurst.field_n, 0);
           if (param4 <= 28) {
             qn.releaseStatics((byte) -62);
           }

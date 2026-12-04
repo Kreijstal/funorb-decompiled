@@ -33,7 +33,7 @@ final class HslAdjustOperator extends TextureOperator {
         if (DualLinkNode.field_l <= param5 &&
           SnowAnimation.field_x >= param0 &&
           SpriteTileOperator.field_q <= param3 &&
-          param4 <= ha.field_n) {
+          param4 <= GreenCreatureParticleBurst.field_n) {
           if (param2 != 1) {
             InsanoSauceAnimation.a(param4, param6, param5, param0, param2, 64, param3);
           } else {
