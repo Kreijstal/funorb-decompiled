@@ -72,7 +72,7 @@ final class QuickChatHelpPanel extends SceneWidget {
           this.sceneWidgetState0007.setBoundsAndResetScroll(15, 0, 5, 15, sceneWidgetLocal24.integerState0896 - 20);
           sceneWidgetLocal17.setBoundsAndResetScroll(this.integerState0896, 0, sceneWidgetLocal24.integerState0915, this.integerState0915 - sceneWidgetLocal24.integerState0915, 0);
           sceneWidgetLocal18.setBoundsAndResetScroll(this.integerState0896, 0, 20, 15, 0);
-          sceneWidgetLocal17.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(2105376, -20982, 3, sceneWidgetLocal17.integerState0915, 8421504, 11579568);
+          sceneWidgetLocal17.rgbSpriteArrayState0033 = RichTextLayout.buildGradientNineSliceFrame(2105376, -20982, 3, sceneWidgetLocal17.integerState0915, 8421504, 11579568);
           sceneWidgetLocal24.addChild(this.sceneWidgetState0007, -16834);
           sceneWidgetLocal17.addChild(sceneWidgetLocal18, -16834);
           this.addChild(sceneWidgetLocal24, -16834);

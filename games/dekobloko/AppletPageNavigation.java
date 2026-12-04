@@ -73,7 +73,7 @@ final class AppletPageNavigation {
         if (integerArgument1 != -1045) {
           return;
         }
-        ClientTextAndPackedDataSupport.performAction1685(0);
+        ClientTextAndPackedDataSupport.openRootQuickChatMenu(0);
     }
 
     static {

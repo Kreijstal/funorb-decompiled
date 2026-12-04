@@ -55,7 +55,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         return QuickChatCategory.integerState0018;
     }
 
-    final static void performAction1249(LobbyRoomRow sceneWidgetPart013Argument1, byte byteArgument2) {
+    final static void insertSortedLobbyRoom(LobbyRoomRow sceneWidgetPart013Argument1, byte byteArgument2) {
         LobbyRoomRow sceneWidgetPart013Local1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -99,7 +99,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static void performAction1247(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final static void setNoticePanelCenter(int integerArgument1, int integerArgument2, int integerArgument3) {
         MultiplayerRankingResponses.integerState0819 = integerArgument3;
         BufferedSocket.integerState0661 = integerArgument2;
         if (integerArgument1 != 31004) {

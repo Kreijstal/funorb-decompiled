@@ -111,7 +111,7 @@ final class StatefulWidgetPainter extends DefaultTextWidgetRenderer {
         return cachedMixedSupport118Local1;
     }
 
-    final static String computeString0102(CharSequence charSequenceArgument1, int integerArgument2) {
+    final static String normalizeRegistrationPassword(CharSequence charSequenceArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         RuntimeException runtimeExceptionLocal3 = null;

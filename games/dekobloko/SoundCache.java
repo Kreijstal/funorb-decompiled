@@ -45,7 +45,7 @@ final class SoundCache {
         }
     }
 
-    final static void performAction1258(int integerArgument1) {
+    final static void settleDialogsForLoading(int integerArgument1) {
         if (integerArgument1 != 3970) {
           stringState0430 = (String) null;
           EmailValidationError.performAction0768((byte) 103);

@@ -72,7 +72,7 @@ final class ChatAndSpriteSupport {
         }
     }
 
-    final static void performAction0253(NineSliceSprite mixedSupport015Argument1, int integerArgument2, int integerArgument3, byte byteArgument4, int integerArgument5, NineSliceSprite mixedSupport015Argument6) {
+    final static void configureNoticePanelFramesAndSpacing(NineSliceSprite mixedSupport015Argument1, int integerArgument2, int integerArgument3, byte byteArgument4, int integerArgument5, NineSliceSprite mixedSupport015Argument6) {
         try {
           if (byteArgument4 >= -62) {
             stringState0092 = (String) null;

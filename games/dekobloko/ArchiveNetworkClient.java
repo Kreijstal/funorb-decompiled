@@ -95,7 +95,7 @@ abstract class ArchiveNetworkClient {
         return this.dualNodeDequeState0001.countWithOffset(0) + this.dualNodeDequeState0002.countWithOffset(0);
     }
 
-    final static void performAction0345(String stringArgument1, int integerArgument2, int integerArgument3) {
+    final static void handleLoginResponse(String stringArgument1, int integerArgument2, int integerArgument3) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         String stringLocal3 = null;

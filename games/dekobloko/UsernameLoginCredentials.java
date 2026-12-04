@@ -14,7 +14,7 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
     static RgbSprite rgbSpriteState0075;
     static String stringState0630;
 
-    final static void performAction1822(byte byteArgument1, LobbyPlayerRow sceneWidgetPart012Argument2) {
+    final static void insertSortedLobbyPlayer(byte byteArgument1, LobbyPlayerRow sceneWidgetPart012Argument2) {
         LobbyPlayerRow sceneWidgetPart012Local1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -27,7 +27,7 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
           sceneWidgetPart012Argument2.unlink((byte) 111);
           sceneWidgetPart012Local1 = (LobbyPlayerRow) (ArchiveContainerDecoder.nodeDequeState0010.beginBackward((byte) -61));
           while (sceneWidgetPart012Local1 != null) {
-            if (sceneWidgetPart012Local1.computeBoolean1607(-985, sceneWidgetPart012Argument2)) {
+            if (sceneWidgetPart012Local1.comesBeforeLobbyPlayer(-985, sceneWidgetPart012Argument2)) {
               sceneWidgetPart012Local1 = (LobbyPlayerRow) (ArchiveContainerDecoder.nodeDequeState0010.nextBackward(true));
               continue;
             }

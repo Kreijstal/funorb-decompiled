@@ -100,7 +100,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         int integerLocal1 = -128 % ((byteArgument1 - 30) / 39);
     }
 
-    final static void performAction1553(int integerArgument1, boolean booleanArgument2) {
+    final static void drawStartupModalBackdrop(int integerArgument1, boolean booleanArgument2) {
         if (integerArgument1 < 104) {
           return;
         }

@@ -67,7 +67,7 @@ final class AccountFormSupport {
         }
     }
 
-    final static String computeString0577(int integerArgument1, boolean booleanArgument2, boolean booleanArgument3, boolean booleanArgument4) {
+    final static String getSaveResultsRequirementText(int integerArgument1, boolean booleanArgument2, boolean booleanArgument3, boolean booleanArgument4) {
         int integerLocal1 = 0;
         if (integerArgument1 <= -124) {
           integerLocal1 = 0;
@@ -147,7 +147,7 @@ final class AccountFormSupport {
           mixedSupport106State0002 = null;
           return;
         }
-        AccountFormSupport.computeString0577(46, true, false, false);
+        AccountFormSupport.getSaveResultsRequirementText(46, true, false, false);
         rgbSpriteState0018 = null;
         sceneWidgetPart008State0003 = null;
         mixedSupport106State0002 = null;

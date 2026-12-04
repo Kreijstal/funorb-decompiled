@@ -58,12 +58,12 @@ abstract class FunOrbClient extends GameApplet {
           integerLocal11 = DekoBlokoClient.obfuscationControl ? 1 : 0;
           try {
             integerLocal5 = -3 % ((6 - integerArgument2) / 36);
-            integerLocal7 = Js5ArchiveManager.computeInteger1098(255, AgeValidator.integerState0360, booleanArgument1, HuffmanCodec.integerState0353);
+            integerLocal7 = Js5ArchiveManager.pollAccountDialogAction(255, AgeValidator.integerState0360, booleanArgument1, HuffmanCodec.integerState0353);
             if (integerLocal7 == 0) {
               throw new IllegalStateException();
             }
             if (integerLocal7 == 1) {
-              integerLocal8 = QuickChatPhraseArchive.computeInteger1536(SoundAndChatReportSupport.computeLoginCredentials0573((byte) -89), EmailLoginCredentials.computeLoginCredentials1145((byte) -117), 125);
+              integerLocal8 = QuickChatPhraseArchive.pollAccountDetailsValidation(SoundAndChatReportSupport.createDisplayNameValidationField((byte) -89), EmailLoginCredentials.createEmailValidationField((byte) -117), 125);
               if (-1 != integerLocal8) {
                 BirthDateValidator.handleAccountCreationResponse(EditableTextField.stringState0483, StandardContentDialog.stringArrayState0030, integerLocal8, -677);
                 EditableTextField.stringState0483 = null;
@@ -77,7 +77,7 @@ abstract class FunOrbClient extends GameApplet {
             if (integerLocal7 == 2) {
               integerLocal16 = NodeDequeCursor.pollAccountCreation(AccountRequestAndQuickChatSupport.getPasswordForAccountRequest(2), QuickChatPhraseArchive.computeInteger1531((byte) -97), GameMenuAndAccountSupport.getEmailForAccountRequest(116), AccountNameState.getDisplayNameForAccountRequest(-48), 0, this.integerState0056, QuickChatPhraseArchive.shouldSendAccountNewsUpdates(1));
               if (integerLocal16 != -1) {
-                EmailValidationError.performAction0770(StandardContentDialog.stringArrayState0030, integerLocal16, EditableTextField.stringState0483, 0);
+                EmailValidationError.storeAccountCreationResponse(StandardContentDialog.stringArrayState0030, integerLocal16, EditableTextField.stringState0483, 0);
                 EditableTextField.stringState0483 = null;
                 StandardContentDialog.stringArrayState0030 = null;
               }
@@ -89,10 +89,10 @@ abstract class FunOrbClient extends GameApplet {
                 WidgetStateStyle.performAction1551((byte) -115);
               }
               if (!booleanArgument3) {
-                integerLocal17 = WidgetStateStyle.computeInteger1545(AccountNameState.getDisplayNameForAccountRequest(-48), this.booleanState0008, AccountRequestAndQuickChatSupport.getPasswordForAccountRequest(2), (byte) 55, this.integerState0056, false);
+                integerLocal17 = WidgetStateStyle.pollGameLoginRequest(AccountNameState.getDisplayNameForAccountRequest(-48), this.booleanState0008, AccountRequestAndQuickChatSupport.getPasswordForAccountRequest(2), (byte) 55, this.integerState0056, false);
                 if (-1 != integerLocal17) {
                   if (integerLocal17 != 0) {
-                    ArchiveNetworkClient.performAction0345(EditableTextField.stringState0483, 0, integerLocal17);
+                    ArchiveNetworkClient.handleLoginResponse(EditableTextField.stringState0483, 0, integerLocal17);
                     EditableTextField.stringState0483 = null;
                   } else {
                     StrongObjectCacheEntry.longState0049 = GameAssets.longState0046;
@@ -231,7 +231,7 @@ abstract class FunOrbClient extends GameApplet {
                 discarded$1 = this.processAccountUiActions(false, -104, false);
                 return;
               }
-              FullscreenCanvas.performAction1381(HuffmanCodec.integerState0353, (byte) -101);
+              FullscreenCanvas.updateAccountDialogInput(HuffmanCodec.integerState0353, (byte) -101);
               return;
             }
           }
@@ -300,7 +300,7 @@ abstract class FunOrbClient extends GameApplet {
               this.booleanState0009 = false;
               NodeHashTable.performAction1498(79);
               LoginCredentialKind.performAction0583(false);
-              ArchiveNetworkClient.performAction0345(HighscoreTableRequests.stringState0035, integerArgument2 ^ -11, 2);
+              ArchiveNetworkClient.handleLoginResponse(HighscoreTableRequests.stringState0035, integerArgument2 ^ -11, 2);
               EmailValidationError.clearStaticReferences((byte) 84);
               ArchiveProvider.booleanState0126 = true;
               PlayerBoardUpdateQueue.longState0026 = ClientInputAndArtworkState.correctedCurrentTimeMillis(integerArgument2 + 15) + 15000L;
@@ -346,18 +346,18 @@ abstract class FunOrbClient extends GameApplet {
               if (StartupScreenshotAndLobbySupport.integerState0269 >= 10) {
                 LoginCredentialKind.performAction0583(false);
                 if (LobbyListPane.integerState0722 == 3) {
-                  ArchiveNetworkClient.performAction0345(ChatHistoryState.stringState0249, 0, 256);
+                  ArchiveNetworkClient.handleLoginResponse(ChatHistoryState.stringState0249, 0, 256);
                 } else {
                   if (4 == LobbyListPane.integerState0722) {
-                    ArchiveNetworkClient.performAction0345(ClientNoticeAndOverlaySupport.stringState0549, integerArgument2 + 11, 256);
+                    ArchiveNetworkClient.handleLoginResponse(ClientNoticeAndOverlaySupport.stringState0549, integerArgument2 + 11, 256);
                   } else {
                     if (2 == LobbyListPane.integerState0722) {
-                      ArchiveNetworkClient.performAction0345(GameTextResources.stringState0298, 0, 256);
+                      ArchiveNetworkClient.handleLoginResponse(GameTextResources.stringState0298, 0, 256);
                     } else {
                       if (LobbyListPane.integerState0722 != 5) {
-                        ArchiveNetworkClient.performAction0345(ComponentContainer.stringState0307, 0, 256);
+                        ArchiveNetworkClient.handleLoginResponse(ComponentContainer.stringState0307, 0, 256);
                       } else {
-                        ArchiveNetworkClient.performAction0345(RootInterfaceState.stringState0018, integerArgument2 + 11, 5);
+                        ArchiveNetworkClient.handleLoginResponse(RootInterfaceState.stringState0018, integerArgument2 + 11, 5);
                       }
                     }
                   }
@@ -684,7 +684,7 @@ abstract class FunOrbClient extends GameApplet {
             stackIntegerLocal3 = -1;
             return stackIntegerLocal3;
           }
-          integerLocal8 = WidgetStateStyle.computeInteger1545(AccountNameState.getDisplayNameForAccountRequest(integerArgument1 - 68), this.booleanState0008, AccountRequestAndQuickChatSupport.getPasswordForAccountRequest(2), (byte) 55, this.integerState0056, true);
+          integerLocal8 = WidgetStateStyle.pollGameLoginRequest(AccountNameState.getDisplayNameForAccountRequest(integerArgument1 - 68), this.booleanState0008, AccountRequestAndQuickChatSupport.getPasswordForAccountRequest(2), (byte) 55, this.integerState0056, true);
           if (-1 == integerLocal8) {
             stackIntegerLocal4 = -1;
             return stackIntegerLocal4;
@@ -695,7 +695,7 @@ abstract class FunOrbClient extends GameApplet {
               this.showErrorPage(true, "reconnect");
             }
             LoginCredentialKind.performAction0583(false);
-            ArchiveNetworkClient.performAction0345(EditableTextField.stringState0483, integerArgument1 ^ integerArgument1, integerLocal8);
+            ArchiveNetworkClient.handleLoginResponse(EditableTextField.stringState0483, integerArgument1 ^ integerArgument1, integerLocal8);
             ArchiveProvider.booleanState0126 = true;
             PlayerBoardUpdateQueue.longState0026 = 15000L + ClientInputAndArtworkState.correctedCurrentTimeMillis(4);
             stackIntegerLocal6 = integerLocal8;
@@ -956,7 +956,7 @@ abstract class FunOrbClient extends GameApplet {
               SecondaryNodeDequeIterator.resendPendingHighscoreRequests(-111, 3);
             }
             if (PasswordValidator.booleanArrayState0010[3]) {
-              ArchiveProvider.performAction1165(false, 4);
+              ArchiveProvider.resendAchievementAndUnlockRequests(false, 4);
             }
             if (PasswordValidator.booleanArrayState0010[4]) {
               QuickChatAndWidgetSupport.resendPendingLevelProgressRequests(3, 5);

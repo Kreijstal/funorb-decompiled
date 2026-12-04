@@ -236,7 +236,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         String stackStringLocal6 = null;
         RuntimeException caughtExceptionLocal7 = null;
         try {
-          if (!ArrayWidgetContainer.computeBoolean1153(characterArgument2, -6237)) {
+          if (!ArrayWidgetContainer.isAllowedDisplayNameCharacter(characterArgument2, -6237)) {
             return false;
           }
           if (null == charSequenceArgument3) {
@@ -339,7 +339,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static void performAction1426(SceneWidget sceneWidgetArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, SceneWidget sceneWidgetArgument4, SceneWidget sceneWidgetArgument5, boolean booleanArgument6, SceneWidget sceneWidgetArgument7, SceneWidget sceneWidgetArgument8, BitmapFont bitmapFontArgument9, SceneWidget sceneWidgetArgument10, byte byteArgument11, VerticalScrollbar sceneWidgetPart006Argument12) {
+    final static void initializeChatWidgets(SceneWidget sceneWidgetArgument1, SceneWidget sceneWidgetArgument2, SceneWidget sceneWidgetArgument3, SceneWidget sceneWidgetArgument4, SceneWidget sceneWidgetArgument5, boolean booleanArgument6, SceneWidget sceneWidgetArgument7, SceneWidget sceneWidgetArgument8, BitmapFont bitmapFontArgument9, SceneWidget sceneWidgetArgument10, byte byteArgument11, VerticalScrollbar sceneWidgetPart006Argument12) {
         String stackStringLocal1 = null;
         int stackIntegerLocal2 = 0;
         int stackIntegerLocal3 = 0;

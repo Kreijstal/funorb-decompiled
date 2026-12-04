@@ -125,7 +125,7 @@ final class CipherPacketBuffer extends PacketBuffer {
         }
     }
 
-    final static void performAction1648(int integerArgument1) {
+    final static void advanceLobbyTransitions(int integerArgument1) {
         int integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (GuestPlayConfirmationForm.integerState0437 > 0) {
           GuestPlayConfirmationForm.integerState0437 = GuestPlayConfirmationForm.integerState0437 - 1;

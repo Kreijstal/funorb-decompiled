@@ -55,9 +55,9 @@ final class ClientTextAndPackedDataSupport {
         return false;
     }
 
-    final static void performAction1685(int integerArgument1) {
+    final static void openRootQuickChatMenu(int integerArgument1) {
         if (integerArgument1 != 0) {
-          ClientTextAndPackedDataSupport.performAction1685(118);
+          ClientTextAndPackedDataSupport.openRootQuickChatMenu(118);
           DualNode.showQuickChatMenu((byte) 123, GameplayControls.sceneWidgetPart005State0003);
           return;
         }

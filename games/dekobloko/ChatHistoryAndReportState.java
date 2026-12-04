@@ -31,14 +31,14 @@ final class ChatHistoryAndReportState {
         RuntimeException caughtExceptionLocal4 = null;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          LobbyConnectionAndDisplaySupport.performAction0750((byte) -33, true, ValidatedTextField.integerState0556, ClientThemeSetup.integerState0066, integerArgument1, SoundAndChatReportSupport.integerState0252, 0);
+          LobbyConnectionAndDisplaySupport.sortRankingRowRange((byte) -33, true, ValidatedTextField.integerState0556, ClientThemeSetup.integerState0066, integerArgument1, SoundAndChatReportSupport.integerState0252, 0);
           for (integerLocal1 = 0; ValidatedTextField.integerState0556 > integerLocal1; integerLocal1++) {
             LobbyPanelRenderer.integerArrayState0022[integerLocal1 + integerArgument1] = integerLocal1;
           }
           if (byteArgument2 != 6) {
             byteArrayArrayState0007 = (byte[][]) null;
           }
-          LobbyConnectionAndDisplaySupport.performAction0750((byte) -33, false, integerArgument1 + ValidatedTextField.integerState0556, ReturnedShape.integerState0695, integerArgument1 + integerArgument1, BirthDateChatEnableForm.integerState0504, integerArgument1);
+          LobbyConnectionAndDisplaySupport.sortRankingRowRange((byte) -33, false, integerArgument1 + ValidatedTextField.integerState0556, ReturnedShape.integerState0695, integerArgument1 + integerArgument1, BirthDateChatEnableForm.integerState0504, integerArgument1);
           if (ValidatedTextField.integerState0556 <= integerArgument1) {
             return;
           }

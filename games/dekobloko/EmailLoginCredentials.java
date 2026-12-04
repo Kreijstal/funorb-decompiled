@@ -11,7 +11,7 @@ final class EmailLoginCredentials extends LoginCredentialPayload {
     static boolean booleanState0124;
     static SecondaryNodeHashTable secondaryNodeHashTableState0004;
 
-    final static LoginCredentials computeLoginCredentials1145(byte byteArgument1) {
+    final static LoginCredentials createEmailValidationField(byte byteArgument1) {
         int integerLocal1 = 82 % ((byteArgument1 + 59) / 56);
         return new LoginCredentials(GameMenuAndAccountSupport.getEmailForAccountRequest(116), QuickChatCategoryArchive.isAccountValidationPending((byte) -126));
     }
@@ -20,7 +20,7 @@ final class EmailLoginCredentials extends LoginCredentialPayload {
         try {
           packetBufferArgument1.writeNullCircumfixedString(8, this.stringState0377);
           if (byteArgument2 < 34) {
-            EmailLoginCredentials.computeSceneWidgetPart0131142(-10, 21);
+            EmailLoginCredentials.findLobbyRoomById(-10, 21);
           }
           packetBufferArgument1.writeBase38String(this.stringState0375, true);
         } catch (RuntimeException runtimeException) {
@@ -28,14 +28,14 @@ final class EmailLoginCredentials extends LoginCredentialPayload {
         }
     }
 
-    final static LobbyRoomRow computeSceneWidgetPart0131142(int integerArgument1, int integerArgument2) {
+    final static LobbyRoomRow findLobbyRoomById(int integerArgument1, int integerArgument2) {
         if (integerArgument2 != 8) {
           stringState0376 = (String) null;
         }
         return MatchOptionsAndSpecialTileArt.secondaryNodeHashTableState0005 != null ? (LobbyRoomRow) (MatchOptionsAndSpecialTileArt.secondaryNodeHashTableState0005.get(integerArgument2 ^ 24718, (long)integerArgument1)) : null;
     }
 
-    final static RgbSprite[] computeRgbSpriteArray1143(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final static RgbSprite[] createTwoColorNineSliceFrame(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         int integerLocal1 = 0;
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         RgbSprite[] rgbSpriteArrayLocal3 = new RgbSprite[9];
@@ -58,7 +58,7 @@ final class EmailLoginCredentials extends LoginCredentialPayload {
         return StartupArchiveLoadStep.mixedSupport048State0002;
     }
 
-    final static void performAction1144(int integerArgument1, MusicTrack musicTrackArgument2, byte byteArgument3) {
+    final static void switchActiveMusicTrack(int integerArgument1, MusicTrack musicTrackArgument2, byte byteArgument3) {
         int integerLocal1 = 0;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -102,7 +102,7 @@ final class EmailLoginCredentials extends LoginCredentialPayload {
         rgbSpriteArrayArrayArrayState0001 = (RgbSprite[][][]) null;
         stringState0376 = null;
         if (byteArgument1 < 86) {
-          EmailLoginCredentials.computeRgbSpriteArray1143(-105, -21, 61, -11);
+          EmailLoginCredentials.createTwoColorNineSliceFrame(-105, -21, 61, -11);
         }
         rawSoundState0015 = null;
     }

@@ -140,7 +140,7 @@ final class AccountDialogAndChatSupport {
 
     final static void openLoginDialog(boolean booleanArgument1, byte byteArgument2, String stringArgument3, boolean booleanArgument4) {
         try {
-          AccountCreationResultPanel.performAction1819(-61);
+          AccountCreationResultPanel.resetAccountFlowState(-61);
           RootInterfaceState.uiComponentPart016State0001.closeAllDialogs(true);
           LoginAndBoardViewState.uiComponentPart013State0001 = new LoginPanel(PlayerNamePrompt.stringState0217, (String) null, BirthDateInput.booleanState0198, booleanArgument1, booleanArgument4);
           if (byteArgument2 > -13) {
@@ -324,7 +324,7 @@ final class AccountDialogAndChatSupport {
     /* Full JVM integer arguments; original narrow signature preserved. */
     final static void openLoginDialogWithIntegerArgument(boolean booleanArgument1, int integerArgument2, String stringArgument3, boolean booleanArgument4) {
         try {
-          AccountCreationResultPanel.performAction1819(-61);
+          AccountCreationResultPanel.resetAccountFlowState(-61);
           RootInterfaceState.uiComponentPart016State0001.closeAllDialogs(true);
           LoginAndBoardViewState.uiComponentPart013State0001 = new LoginPanel(PlayerNamePrompt.stringState0217, (String) null, BirthDateInput.booleanState0198, booleanArgument1, booleanArgument4);
           if (integerArgument2 > -13) {

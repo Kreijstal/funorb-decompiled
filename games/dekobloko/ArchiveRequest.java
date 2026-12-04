@@ -60,7 +60,7 @@ abstract class ArchiveRequest extends DualNode {
             MultiplayerRankingTable.setChatHeaderText((String) null, 0, RememberedLoginMethod.integerState0332, (String) (objectLocal5), -24503);
           } else {
             stringLocal6 = AppletSessionCookie.stringState0372;
-            stringLocal6 = MarkerSliderWidget.computeString0079(107, stringLocal6);
+            stringLocal6 = MarkerSliderWidget.prependAccountBadge(107, stringLocal6);
             stringLocal8 = "";
             stringLocal9 = "|";
             integerLocal10 = TextHotspotBounds.integerState0585;

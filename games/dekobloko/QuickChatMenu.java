@@ -37,7 +37,7 @@ final class QuickChatMenu extends SceneWidget {
             this.setExpansionTicks((byte) 67, 0);
             this.integerState0329 = integerArgument2;
             this.sceneWidgetPart005State0001 = this.sceneWidgetPart005ArrayState0001[this.integerState0329];
-            ReturnedShapeUpdate.performAction1757(107, this.sceneWidgetPart005State0001);
+            ReturnedShapeUpdate.attachQuickChatSubmenu(107, this.sceneWidgetPart005State0001);
             this.sceneWidgetPart005State0001.setExpansionTicks((byte) 67, 12);
           } else {
             if (this.integerArrayState0101[integerArgument2] != -1) {
@@ -53,11 +53,11 @@ final class QuickChatMenu extends SceneWidget {
               stringLocal5 = (String) null;
               UiComponent.performAction0208(integerArgument4, (byte) -85, TextHotspotBounds.integerState0585, ChatAndAccountState.stringState0149, integerLocal2, (String) null);
               AccountDialogAndChatSupport.performAction1405(LoginCredentialPayload.longState0017, ChatAndAccountState.stringState0149, -94, TextHotspotBounds.integerState0585, integerLocal2);
-              PlayerContextMenu.performAction1230(false);
+              PlayerContextMenu.setQuickChatOverlayOpen(false);
               LocalPlayerAndMenuState.resetChatRateLimiter((byte) 11);
             } else {
               NineSliceSprite.createQuickChatHelpPanel(8);
-              PlayerContextMenu.performAction1230(false);
+              PlayerContextMenu.setQuickChatOverlayOpen(false);
             }
           }
         } else {
@@ -87,7 +87,7 @@ final class QuickChatMenu extends SceneWidget {
         if (this.sceneWidgetPart005State0001 == null &&
           this == AbuseReportPanel.sceneWidgetPart005State0002 &&
           integerLocal2 != 0) {
-          PlayerContextMenu.performAction1230(false);
+          PlayerContextMenu.setQuickChatOverlayOpen(false);
           return true;
         }
         if (integerArgument2 != 15028) {

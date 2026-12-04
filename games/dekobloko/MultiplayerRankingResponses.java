@@ -58,7 +58,7 @@ final class MultiplayerRankingResponses {
             for (integerLocal9 = 1; integerLocal7 > integerLocal9; integerLocal9++) {
               ResizableModalDialog.stringArrayState0046[integerLocal9] = cipherPacketBufferLocal18.readNullTerminatedString((byte) -38);
             }
-            DebouncedFieldValidator.performAction0085(2147483647, integerLocal7, integerLocal8);
+            DebouncedFieldValidator.ensureRankingRowCapacity(2147483647, integerLocal7, integerLocal8);
             for (integerLocal19 = 0; integerLocal19 < integerLocal7; integerLocal19++) {
               BirthDateTextFields.performAction1274(63, cipherPacketBufferLocal18);
               if (integerLocal19 == 0) {

@@ -133,7 +133,7 @@ final class QuickChatParameterKind {
         stringState0457 = null;
     }
 
-    final static int computeInteger1383(byte byteArgument1) {
+    final static int pollAccountFormInput(byte byteArgument1) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;
@@ -169,7 +169,7 @@ final class QuickChatParameterKind {
             return stackIntegerLocal7;
           }
           if (byteArgument1 != 57) {
-            QuickChatParameterKind.computeInteger1383((byte) -99);
+            QuickChatParameterKind.pollAccountFormInput((byte) -99);
           }
           if (AccountFieldStatusIndicator.mixedSupport004State0003 != GameAssets.mixedSupport004State0004) {
             return -1;
@@ -198,7 +198,7 @@ final class QuickChatParameterKind {
         throw new IllegalStateException();
     }
 
-    final static void performAction1385(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final static void setDialogLabelLayoutMetrics(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         LobbyGameContextSupport.integerState0271 = integerArgument3;
         int integerLocal1 = 22 % ((-8 - integerArgument2) / 37);
         FrameTimer.integerState0320 = integerArgument4;

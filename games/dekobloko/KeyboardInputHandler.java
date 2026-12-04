@@ -20,7 +20,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         stringState0357 = null;
     }
 
-    final static void performAction1091(int integerArgument1, NineSliceSprite mixedSupport015Argument2, BitmapFont bitmapFontArgument3, int integerArgument4, int integerArgument5, NineSliceSprite mixedSupport015Argument6, int integerArgument7, BitmapFont bitmapFontArgument8, int integerArgument9, int integerArgument10, NineSliceSprite mixedSupport015Argument11, int integerArgument12, int integerArgument13, int integerArgument14, int integerArgument15, int integerArgument16, int integerArgument17, int integerArgument18, int integerArgument19, int integerArgument20, int integerArgument21) {
+    final static void configureClientDialogTheme(int integerArgument1, NineSliceSprite mixedSupport015Argument2, BitmapFont bitmapFontArgument3, int integerArgument4, int integerArgument5, NineSliceSprite mixedSupport015Argument6, int integerArgument7, BitmapFont bitmapFontArgument8, int integerArgument9, int integerArgument10, NineSliceSprite mixedSupport015Argument11, int integerArgument12, int integerArgument13, int integerArgument14, int integerArgument15, int integerArgument16, int integerArgument17, int integerArgument18, int integerArgument19, int integerArgument20, int integerArgument21) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;
@@ -39,8 +39,8 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           BucketBoard.configureClientNoticeFonts(bitmapFontArgument8, true, bitmapFontArgument3, integerArgument9);
           integerLocal13 = 80 % ((integerArgument13 + 81) / 39);
           LobbyListPane.performAction1460(integerArgument7, integerArgument21, (byte) -91, integerArgument1, integerArgument17);
-          NetworkArchiveRequest.performAction1247(31004, integerArgument16, integerArgument15);
-          ChatAndSpriteSupport.performAction0253(mixedSupport015Argument11, integerArgument14, integerArgument5, (byte) -63, integerArgument12, mixedSupport015Argument6);
+          NetworkArchiveRequest.setNoticePanelCenter(31004, integerArgument16, integerArgument15);
+          ChatAndSpriteSupport.configureNoticePanelFramesAndSpacing(mixedSupport015Argument11, integerArgument14, integerArgument5, (byte) -63, integerArgument12, mixedSupport015Argument6);
           ProgressMessageDialog.performAction0590(integerArgument20, integerArgument19, (byte) -75, mixedSupport015Argument2);
           SoftwareFramebuffer.performAction1797(integerArgument18, integerArgument4, integerArgument10, true);
           return;

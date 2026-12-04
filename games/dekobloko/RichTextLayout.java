@@ -48,7 +48,7 @@ final class RichTextLayout extends TextLayout {
           this.font = bitmapFontArgument5;
           this.integerState0158 = 1;
           if (byteArgument4 != 8) {
-            RichTextLayout.computeRgbSpriteArray0390(54, 119, -124, -51, 32, 28);
+            RichTextLayout.buildGradientNineSliceFrame(54, 119, -124, -51, 32, 28);
           }
           this.booleanState0030 = true;
           textLineMetricsLocal9 = this.initializeSingleLineMetrics(-95, integerArgument1, bitmapFontArgument5, stringArgument3);
@@ -90,7 +90,7 @@ final class RichTextLayout extends TextLayout {
         return false;
     }
 
-    final static RgbSprite[] computeRgbSpriteArray0390(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
+    final static RgbSprite[] buildGradientNineSliceFrame(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6) {
         RgbSprite rgbSpriteLocal1 = null;
         RgbSprite rgbSpriteLocal2 = null;
         Object objectLocal3 = null;

@@ -213,14 +213,14 @@ final class ArchiveHandshakeAndRasterSupport {
                         integerLocal28 = -1 + (RasterViewport.integerState0653 - integerLocal27);
                       }
                       if (integerLocal27 >= 0) {
-                        LobbyRoomRow.performAction1707(integerLocal9, integerLocal27 + integerLocal38, integerLocal30, integerLocal29, integerLocal5, integerLocal28, 9, integerArrayArgument13, integerLocal13, integerLocal31);
+                        LobbyRoomRow.blendInterpolatedRgbSpan(integerLocal9, integerLocal27 + integerLocal38, integerLocal30, integerLocal29, integerLocal5, integerLocal28, 9, integerArrayArgument13, integerLocal13, integerLocal31);
                       } else {
-                        LobbyRoomRow.performAction1707(integerLocal9 - integerLocal27 * integerLocal30, integerLocal38, integerLocal30, integerLocal29, integerLocal5 - integerLocal27 * integerLocal29, integerLocal28 + integerLocal27, 9, integerArrayArgument13, integerLocal13 - integerLocal27 * integerLocal31, integerLocal31);
+                        LobbyRoomRow.blendInterpolatedRgbSpan(integerLocal9 - integerLocal27 * integerLocal30, integerLocal38, integerLocal30, integerLocal29, integerLocal5 - integerLocal27 * integerLocal29, integerLocal28 + integerLocal27, 9, integerArrayArgument13, integerLocal13 - integerLocal27 * integerLocal31, integerLocal31);
                       }
                     } else {
                       if (integerLocal27 >= 0 &&
                         integerLocal27 < RasterViewport.integerState0653) {
-                        LobbyRoomRow.performAction1707(integerLocal9, integerLocal27 + integerLocal38, 0, 0, integerLocal5, integerLocal28, 9, integerArrayArgument13, integerLocal13, 0);
+                        LobbyRoomRow.blendInterpolatedRgbSpan(integerLocal9, integerLocal27 + integerLocal38, 0, 0, integerLocal5, integerLocal28, 9, integerArrayArgument13, integerLocal13, 0);
                       }
                     }
                   }
@@ -295,7 +295,7 @@ final class ArchiveHandshakeAndRasterSupport {
                 if (integerLocal34 == 0) {
                   if (integerLocal33 >= 0 &&
                     RasterViewport.integerState0653 > integerLocal33) {
-                    LobbyRoomRow.performAction1707(integerLocal9, integerLocal33 + integerLocal32, 0, 0, integerLocal5, integerLocal34, 9, integerArrayArgument13, integerLocal13, 0);
+                    LobbyRoomRow.blendInterpolatedRgbSpan(integerLocal9, integerLocal33 + integerLocal32, 0, 0, integerLocal5, integerLocal34, 9, integerArrayArgument13, integerLocal13, 0);
                   }
                 } else {
                   integerLocal35 = (-integerLocal5 + integerLocal6) / integerLocal34;
@@ -305,9 +305,9 @@ final class ArchiveHandshakeAndRasterSupport {
                     integerLocal34 = -integerLocal33 + RasterViewport.integerState0653 - 1;
                   }
                   if (integerLocal33 >= 0) {
-                    LobbyRoomRow.performAction1707(integerLocal9, integerLocal32 + integerLocal33, integerLocal36, integerLocal35, integerLocal5, integerLocal34, 9, integerArrayArgument13, integerLocal13, integerLocal37);
+                    LobbyRoomRow.blendInterpolatedRgbSpan(integerLocal9, integerLocal32 + integerLocal33, integerLocal36, integerLocal35, integerLocal5, integerLocal34, 9, integerArrayArgument13, integerLocal13, integerLocal37);
                   } else {
-                    LobbyRoomRow.performAction1707(integerLocal9 - integerLocal36 * integerLocal33, integerLocal32, integerLocal36, integerLocal35, -(integerLocal33 * integerLocal35) + integerLocal5, integerLocal34 + integerLocal33, 9, integerArrayArgument13, integerLocal13 - integerLocal37 * integerLocal33, integerLocal37);
+                    LobbyRoomRow.blendInterpolatedRgbSpan(integerLocal9 - integerLocal36 * integerLocal33, integerLocal32, integerLocal36, integerLocal35, -(integerLocal33 * integerLocal35) + integerLocal5, integerLocal34 + integerLocal33, 9, integerArrayArgument13, integerLocal13 - integerLocal37 * integerLocal33, integerLocal37);
                   }
                 }
               }

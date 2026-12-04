@@ -193,11 +193,11 @@ final class VerticalScrollPane extends SceneWidget {
         if (KeyboardEventState.integerState0931 == 84) {
           if (integerLocal2 == 0) {
             if (0 != TextHotspotBounds.integerState0585) {
-              BufferedSocket.performAction1371((byte) 94);
+              BufferedSocket.resetChatComposition((byte) 94);
             }
           } else {
             if (DialogMessagePane.stringBuilderState0001.length() <= 0) {
-              BufferedSocket.performAction1371((byte) 94);
+              BufferedSocket.resetChatComposition((byte) 94);
             } else {
               stringLocal4 = DialogMessagePane.stringBuilderState0001.toString();
               stringLocal6 = stringLocal4;
@@ -209,7 +209,7 @@ final class VerticalScrollPane extends SceneWidget {
                 stringLocal14 = (String) null;
                 stringLocal13 = (String) null;
                 ContentTransitionDialog.addLocalChatMessage((String) null, (String) null, GameConnectionStage.stringState0571, (byte) 69, 2, 0);
-                BufferedSocket.performAction1371((byte) 94);
+                BufferedSocket.resetChatComposition((byte) 94);
               } else {
                 integerLocal5 = TextHotspotBounds.integerState0585;
                 if (integerLocal5 == 0 &&
@@ -220,7 +220,7 @@ final class VerticalScrollPane extends SceneWidget {
                   ChatVisibilityAndOptionSupport.setChatChannelVisibility(integerLocal5, integerArgument3, 1, (byte) 71);
                 }
                 UiComponent.performAction0208(integerArgument1, (byte) -85, TextHotspotBounds.integerState0585, ChatAndAccountState.stringState0149, -1, stringLocal4);
-                BufferedSocket.performAction1371((byte) 94);
+                BufferedSocket.resetChatComposition((byte) 94);
               }
             }
           }
@@ -245,7 +245,7 @@ final class VerticalScrollPane extends SceneWidget {
           stringLocal16 = AppletSessionCookie.stringState0372;
           stringLocal23 = stringLocal16;
           stringLocal25 = stringLocal16;
-          stringLocal15 = MarkerSliderWidget.computeString0079(integerArgument2 + 82, stringLocal16);
+          stringLocal15 = MarkerSliderWidget.prependAccountBadge(integerArgument2 + 82, stringLocal16);
           stringLocal26 = stringLocal15;
           stringLocal27 = stringLocal15;
           stringLocal17 = stringLocal15;

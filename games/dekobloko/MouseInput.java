@@ -143,7 +143,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         }
     }
 
-    final static void performAction1806(boolean booleanArgument1, PacketBuffer packetBufferArgument2, LobbyRoomRow sceneWidgetPart013Argument3, byte byteArgument4) {
+    final static void readLobbyRoomDetails(boolean booleanArgument1, PacketBuffer packetBufferArgument2, LobbyRoomRow sceneWidgetPart013Argument3, byte byteArgument4) {
         int integerLocal1 = 0;
         LobbyRoomRow stackSceneWidgetPart013Local2 = null;
         boolean stackBooleanLocal3 = false;

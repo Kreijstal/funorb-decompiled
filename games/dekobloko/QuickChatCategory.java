@@ -18,7 +18,7 @@ final class QuickChatCategory extends DualNode {
           QuickChatCategory.performAction0042((byte) 55);
         }
         DiscardPromptAndLobbyOptions.integerState0396 = 0;
-        TileSpriteRenderer.performAction0247(true);
+        TileSpriteRenderer.resetGuideBounceAnimation(true);
     }
 
     final static RgbSprite[] loadSpriteFramesByName(int integerArgument1, String stringArgument2, String stringArgument3, ResourceArchive resourceArchiveArgument4) {

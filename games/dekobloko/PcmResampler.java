@@ -105,7 +105,7 @@ final class PcmResampler {
         }
     }
 
-    final static AccountValidationResult computeMixedSupport0160782(int integerArgument1) {
+    final static AccountValidationResult takeAccountCreationResult(int integerArgument1) {
         if (GameAssets.mixedSupport004State0004 == LobbyOptionAndOverlaySupport.mixedSupport004State0005) {
           throw new IllegalStateException();
         }
@@ -116,7 +116,7 @@ final class PcmResampler {
         if (integerArgument1 == 13) {
           return null;
         }
-        PcmResampler.computeMixedSupport0160782(-1);
+        PcmResampler.takeAccountCreationResult(-1);
         return null;
     }
 

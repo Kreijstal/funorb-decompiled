@@ -345,7 +345,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         return renderingSupport007Local8;
     }
 
-    final static void performAction0697(byte byteArgument1, RgbSprite[] rgbSpriteArrayArgument2) {
+    final static void setStartupCarouselScreenshots(byte byteArgument1, RgbSprite[] rgbSpriteArrayArgument2) {
         try {
           int integerLocal1 = -81 / ((-23 - byteArgument1) / 37);
           ContactListState.rgbSpriteArrayState0008 = rgbSpriteArrayArgument2;
@@ -385,7 +385,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (ReflectionCheckRequest.mixedSupport080State0002 == mixedSupport080Argument2) {
               objectLocal1 = DisplayMode.stringState0103;
               this.integerState0108 = this.integerState0108 + 10;
-              if (AccountCreationResultPanel.computeBoolean1820(98)) {
+              if (AccountCreationResultPanel.hasActiveExtraCanvas(98)) {
                 this.integerState0108 = this.integerState0108 + 20;
                 objectLocal1 = TextFieldValidator.stringState0634;
               }

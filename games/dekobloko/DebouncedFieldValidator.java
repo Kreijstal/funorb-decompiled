@@ -284,7 +284,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           return AchievementSubmission.validationStatusState0003;
         }
         if (integerArgument1 != 20350) {
-          DebouncedFieldValidator.performAction0085(-21, -85, -33);
+          DebouncedFieldValidator.ensureRankingRowCapacity(-21, -85, -33);
         }
         if (!(ClientInputAndArtworkState.correctedCurrentTimeMillis(4) >= this.longState0001 + 350L)) {
           return CachedArchiveSource.validationStatusState0004;
@@ -292,7 +292,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         return this.evaluateValidationStatus(integerArgument1 - 25870);
     }
 
-    final static void performAction0085(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final static void ensureRankingRowCapacity(int integerArgument1, int integerArgument2, int integerArgument3) {
         if (null == ProxyAuthenticationRequiredException.integerArrayState0030 ||
           !(ProxyAuthenticationRequiredException.integerArrayState0030.length >= integerArgument2)) {
           ProxyAuthenticationRequiredException.integerArrayState0030 = new int[2 * integerArgument2];

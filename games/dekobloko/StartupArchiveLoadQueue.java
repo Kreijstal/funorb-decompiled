@@ -94,7 +94,7 @@ final class StartupArchiveLoadQueue {
         return true;
     }
 
-    final static boolean computeBoolean0190(byte byteArgument1) {
+    final static boolean shouldDrawClientFrame(byte byteArgument1) {
         if (byteArgument1 != -128) {
           CharSequence charSequenceLocal1 = (CharSequence) null;
           StartupArchiveLoadQueue.parseDecimalInteger((byte) 49, (CharSequence) null);
@@ -327,7 +327,7 @@ final class StartupArchiveLoadQueue {
         this.integerState0096 = integerArgument1;
     }
 
-    final static void performAction0199(byte byteArgument1) {
+    final static void advanceGuideBounceAnimation(byte byteArgument1) {
         int integerLocal1;
         ChatMessage mixedSupport056Local2;
         ChatMessage mixedSupport056Local3;

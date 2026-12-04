@@ -102,7 +102,7 @@ final class DisplayMode {
             return false;
           }
           for (integerLocal1 = 0; charSequenceArgument1.length() > integerLocal1; integerLocal1++) {
-            if (!ArrayWidgetContainer.computeBoolean1153(charSequenceArgument1.charAt(integerLocal1), -6237)) {
+            if (!ArrayWidgetContainer.isAllowedDisplayNameCharacter(charSequenceArgument1.charAt(integerLocal1), -6237)) {
               return false;
             }
           }

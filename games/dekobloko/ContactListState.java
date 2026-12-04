@@ -11,7 +11,7 @@ final class ContactListState {
     static IndexedSprite indexedSpriteState0001;
     static int integerState0124;
 
-    public static void performAction0324(int integerArgument1) {
+    public static void clearStartupAndValidationAssets(int integerArgument1) {
         integerArrayState0029 = null;
         sceneWidgetState0015 = null;
         sceneWidgetState0016 = null;

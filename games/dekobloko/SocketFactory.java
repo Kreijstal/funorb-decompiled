@@ -19,7 +19,7 @@ abstract class SocketFactory {
           ContactListState.resetContactLists(true);
           StartupLogoAndNoticeState.booleanState0053 = false;
           if (byteArgument1 <= 46) {
-            SocketFactory.computeInteger1794(true);
+            SocketFactory.pollClientDialogSelection(true);
             return;
           }
           return;
@@ -27,7 +27,7 @@ abstract class SocketFactory {
         if (byteArgument1 > 46) {
           return;
         }
-        SocketFactory.computeInteger1794(true);
+        SocketFactory.pollClientDialogSelection(true);
     }
 
     final static RgbSprite[] loadRgbSpriteFramesById(ResourceArchive resourceArchiveArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
@@ -80,7 +80,7 @@ abstract class SocketFactory {
         stringState0611 = null;
     }
 
-    final static int computeInteger1794(boolean booleanArgument1) {
+    final static int pollClientDialogSelection(boolean booleanArgument1) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;

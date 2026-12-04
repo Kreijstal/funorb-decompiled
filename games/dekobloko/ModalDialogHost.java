@@ -68,7 +68,7 @@ final class ModalDialogHost extends ComponentDecorator {
           do {
             integerLocal3 = randomArgument3.nextInt();
           } while (integerLocal1 <= integerLocal3);
-          stackIntegerLocal5 = ReturnedShapeCache.computeInteger1176(integerArgument2, 105, integerLocal3);
+          stackIntegerLocal5 = ReturnedShapeCache.nonnegativeRemainder(integerArgument2, 105, integerLocal3);
           return stackIntegerLocal5;
         } catch (java.lang.RuntimeException caughtParameterLocal10) {
           caughtExceptionLocal9 = caughtParameterLocal10;
@@ -136,7 +136,7 @@ final class ModalDialogHost extends ComponentDecorator {
           return;
         }
         if (WidgetStateStyle.booleanState0181) {
-          ContextualClientException.performAction0763((byte) 126, ByteArrayPoolSupport.stringState0562);
+          ContextualClientException.showLobbyMessagePopup((byte) 126, ByteArrayPoolSupport.stringState0562);
           WidgetStateStyle.booleanState0181 = false;
         }
         if (ChatHistorySupport.booleanState0064) {

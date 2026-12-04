@@ -87,7 +87,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
             AlphaWidgetContainer.integerState0188 = CheckboxWidget.integerState0149;
             return;
           }
-          AccountCreationResultPanel.performAction1814(0, -80, true, 2, booleanArgument2, StatefulWidgetPainter.stringState0041);
+          AccountCreationResultPanel.showClientMessageDialog(0, -80, true, 2, booleanArgument2, StatefulWidgetPainter.stringState0041);
           return;
         }
         if (!StandardContentDialog.isOfflineMode(-30146)) {
@@ -96,7 +96,7 @@ final class PlayerNameAvailabilityValidator extends TextFieldValidator {
           AlphaWidgetContainer.integerState0188 = CheckboxWidget.integerState0149;
           return;
         }
-        AccountCreationResultPanel.performAction1814(0, -80, true, 2, booleanArgument2, StatefulWidgetPainter.stringState0041);
+        AccountCreationResultPanel.showClientMessageDialog(0, -80, true, 2, booleanArgument2, StatefulWidgetPainter.stringState0041);
     }
 
     final String getValidationMessage(String stringArgument1, byte byteArgument2) {

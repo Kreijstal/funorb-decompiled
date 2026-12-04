@@ -8,7 +8,7 @@ final class ReturnedShapeCache {
     static QuickChatCategoryArchive mixedSupport032State0001;
     static String stringState0386;
 
-    final static int computeInteger1176(int integerArgument1, int integerArgument2, int integerArgument3) {
+    final static int nonnegativeRemainder(int integerArgument1, int integerArgument2, int integerArgument3) {
         int integerLocal1 = integerArgument1 - 1 & integerArgument3 >> 31;
         if (integerArgument2 >= 76) {
           return integerLocal1 + (integerArgument3 + (integerArgument3 >>> 31)) % integerArgument1;
@@ -171,7 +171,7 @@ final class ReturnedShapeCache {
             this.performAction1175((byte) 116);
           }
           if (integerArgument2 != 0) {
-            ReturnedShapeCache.computeInteger1176(93, 98, -46);
+            ReturnedShapeCache.nonnegativeRemainder(93, 98, -46);
           }
           this.returnedShapeArrayState0002[integerLocal1 % this.returnedShapeArrayState0002.length] = returnedShapeArgument1;
         } catch (RuntimeException runtimeException) {
@@ -187,7 +187,7 @@ final class ReturnedShapeCache {
           cipherPacketBufferLocal1.writeByte(true, 2);
           cipherPacketBufferLocal1.writeByte(true, 0);
           if (integerArgument1 > -57) {
-            ReturnedShapeCache.computeInteger1176(-93, 111, -125);
+            ReturnedShapeCache.nonnegativeRemainder(-93, 111, -125);
           }
           cipherPacketBufferLocal1.writeByte(true, mixedSupport113Argument3.integerState0731);
         } catch (RuntimeException runtimeException) {

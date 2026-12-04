@@ -144,7 +144,7 @@ abstract class MouseWheelInput {
           IconLabelWidget.drawMouseTooltip(PlayerMenuAndTooltipSupport.stringState0515, -2);
         }
         if (SceneWidget.mixedSupport099State0001 != null) {
-          SceneWidget.mixedSupport099State0001.performAction1222((byte) 39, booleanArgument2);
+          SceneWidget.mixedSupport099State0001.drawPlayerContextMenu((byte) 39, booleanArgument2);
         }
         StripedProgressWidget.performAction1398(booleanArgument2, 4028);
         if (integerArgument1 != -1) {

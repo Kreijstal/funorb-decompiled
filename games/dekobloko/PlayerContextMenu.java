@@ -65,12 +65,12 @@ final class PlayerContextMenu {
         return false;
     }
 
-    final void performAction1222(byte byteArgument1, boolean booleanArgument2) {
+    final void drawPlayerContextMenu(byte byteArgument1, boolean booleanArgument2) {
         if (byteArgument1 >= 25) {
           this.sceneWidgetPart002State0002.drawWidgetInFullRaster(1141039778, booleanArgument2);
           return;
         }
-        this.performAction1222((byte) 114, true);
+        this.drawPlayerContextMenu((byte) 114, true);
         this.sceneWidgetPart002State0002.drawWidgetInFullRaster(1141039778, booleanArgument2);
     }
 
@@ -87,7 +87,7 @@ final class PlayerContextMenu {
             return true;
           }
           if (integerArgument3 == 2) {
-            TileSpriteRenderer.performAction0241(this.integerState0581, (byte) -9, integerArgument1);
+            TileSpriteRenderer.sendLobbyJoinOrSpectateRequest(this.integerState0581, (byte) -9, integerArgument1);
             return true;
           }
           if (integerArgument3 == 3) {
@@ -120,14 +120,14 @@ final class PlayerContextMenu {
         LobbyPlayerRow sceneWidgetPart012Local6;
         integerLocal3 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         if (integerArgument2 != 29072) {
-          PlayerContextMenu.performAction1230(false);
+          PlayerContextMenu.setQuickChatOverlayOpen(false);
           if (null == this.stringState0418) {
             return;
           }
           if (this.longState0041 != LobbyOptionAndOverlaySupport.longState0050 &&
             AccountValidationResult.sceneWidgetPart013State0001 != null &&
             QuickChatMenu.isLocalPlayerGameHost(true)) {
-            sceneWidgetPart012Local4 = ComponentDecorator.computeSceneWidgetPart0121012(-105, this.longState0041);
+            sceneWidgetPart012Local4 = ComponentDecorator.findLobbyPlayerById(-105, this.longState0041);
             sceneWidgetPart012Local1 = InterfaceSpriteThemeBuilder.findLobbyPlayerRowById(this.longState0041, (byte) 58);
             stringLocal2 = this.getContextPlayerDisplayName(-124);
             if (sceneWidgetPart012Local1 != null) {
@@ -175,7 +175,7 @@ final class PlayerContextMenu {
         if (!QuickChatMenu.isLocalPlayerGameHost(true)) {
           return;
         }
-        sceneWidgetPart012Local6 = ComponentDecorator.computeSceneWidgetPart0121012(-105, this.longState0041);
+        sceneWidgetPart012Local6 = ComponentDecorator.findLobbyPlayerById(-105, this.longState0041);
         sceneWidgetPart012Local5 = InterfaceSpriteThemeBuilder.findLobbyPlayerRowById(this.longState0041, (byte) 58);
         stringLocal2 = this.getContextPlayerDisplayName(-124);
         if (sceneWidgetPart012Local5 != null) {
@@ -223,7 +223,7 @@ final class PlayerContextMenu {
           this.integerState0581 = -11;
           return;
         }
-        sceneWidgetPart013Local3 = EmailLoginCredentials.computeSceneWidgetPart0131142(this.integerState0581, 8);
+        sceneWidgetPart013Local3 = EmailLoginCredentials.findLobbyRoomById(this.integerState0581, 8);
         if (sceneWidgetPart013Local3 == null) {
           if (integerArgument1 <= -71) {
             return;
@@ -538,18 +538,18 @@ final class PlayerContextMenu {
         }
     }
 
-    final static void performAction1230(boolean booleanArgument1) {
+    final static void setQuickChatOverlayOpen(boolean booleanArgument1) {
         AchievementsAndQuickChatState.booleanState0087 = booleanArgument1 ? true : false;
         if (null == AbuseReportPanel.sceneWidgetPart005State0002) {
           if (TextHotspotBounds.integerState0585 != 0) {
-            BufferedSocket.performAction1371((byte) 94);
+            BufferedSocket.resetChatComposition((byte) 94);
           }
           MatchSeedAndInterfaceState.integerState0416 = 0;
           return;
         }
         AbuseReportPanel.sceneWidgetPart005State0002.closeQuickChatSubmenus(0);
         if (TextHotspotBounds.integerState0585 != 0) {
-          BufferedSocket.performAction1371((byte) 94);
+          BufferedSocket.resetChatComposition((byte) 94);
         }
         MatchSeedAndInterfaceState.integerState0416 = 0;
     }

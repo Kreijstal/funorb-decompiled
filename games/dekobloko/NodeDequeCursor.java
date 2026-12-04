@@ -109,7 +109,7 @@ final class NodeDequeCursor {
             return stackIntegerLocal4;
           }
           loginCredentialsLocal3 = new LoginCredentials(stringArgument3);
-          stackIntegerLocal5 = NetworkArchiveRequestManager.computeInteger1290(booleanArgument7, integerArgument2, loginCredentialsLocal1, -109, integerArgument6, loginCredentialsLocal3, stringArgument1);
+          stackIntegerLocal5 = NetworkArchiveRequestManager.pollAccountCreationOrValidation(booleanArgument7, integerArgument2, loginCredentialsLocal1, -109, integerArgument6, loginCredentialsLocal3, stringArgument1);
           return stackIntegerLocal5;
         } catch (java.lang.RuntimeException caughtParameterLocal14) {
           caughtExceptionLocal13 = caughtParameterLocal14;

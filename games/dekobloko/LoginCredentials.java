@@ -52,7 +52,7 @@ final class LoginCredentials {
         return this.booleanState0084;
     }
 
-    final static void performAction0792(boolean booleanArgument1, String stringArgument2) {
+    final static void setPendingBrowserPage(boolean booleanArgument1, String stringArgument2) {
         ChatMessage.stringState0242 = stringArgument2;
         if (!booleanArgument1) {
           return;
@@ -81,7 +81,7 @@ final class LoginCredentials {
           byteArrayLocal1 = byteArrayLocal4;
           if (!booleanArgument1) {
             stringLocal3 = (String) null;
-            LoginCredentials.performAction0792(false, (String) null);
+            LoginCredentials.setPendingBrowserPage(false, (String) null);
           }
           if (byteArrayLocal4 == null) {
             return null;
@@ -168,7 +168,7 @@ final class LoginCredentials {
     }
 
     final static void performAction0788(int integerArgument1) {
-        SoundCache.performAction1258(3970);
+        SoundCache.settleDialogsForLoading(3970);
         if (integerArgument1 >= -38) {
           integerArrayState0116 = (int[]) null;
         }

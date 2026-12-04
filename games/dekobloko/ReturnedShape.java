@@ -91,7 +91,7 @@ final class ReturnedShape {
           }
           TextHotspotBounds.uiComponentPart026State0001.setProgress(booleanArgument2, floatArgument3, 4210752, stringArgument4);
           SoftwareRaster.clearRaster();
-          TileSpriteRenderer.performAction0248(true, integerArgument1 + 106);
+          TileSpriteRenderer.drawRootInterface(true, integerArgument1 + 106);
           if (integerArgument1 != 12) {
             mixedSupport106State0009 = (QuickChatParameterKind) null;
           }
@@ -163,7 +163,7 @@ final class ReturnedShape {
         return integerLocal1;
     }
 
-    final static void performAction1434(String[] args, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, java.applet.Applet appletArgument6) {
+    final static void initializeMembershipOffer(String[] args, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, java.applet.Applet appletArgument6) {
         int integerLocal1 = 0;
         String stringLocal2 = null;
         int integerLocal3 = 0;

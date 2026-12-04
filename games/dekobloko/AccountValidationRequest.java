@@ -137,7 +137,7 @@ final class AccountValidationRequest {
         if (booleanArgument1) {
           AccountValidationRequest.computeRgbSpriteArray1565(false, 17, -88, -29, -62);
         }
-        return ContentTransitionDialog.computeRgbSpriteArray0181(integerArgument4, 1, integerArgument5, 1, 1, false, integerArgument3, integerArgument2, 3);
+        return ContentTransitionDialog.buildBorderedNineSliceFrame(integerArgument4, 1, integerArgument5, 1, 1, false, integerArgument3, integerArgument2, 3);
     }
 
     final void completeValidation(int integerArgument1, boolean booleanArgument2) {

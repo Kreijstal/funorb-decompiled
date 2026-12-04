@@ -90,7 +90,7 @@ final class IsaacRandom {
             break;
           }
         }
-        return ReturnedShapeCache.computeInteger1176(integerArgument2, 83, integerLocal1);
+        return ReturnedShapeCache.nonnegativeRemainder(integerArgument2, 83, integerLocal1);
     }
 
     private final void initializeState(int integerArgument1) {

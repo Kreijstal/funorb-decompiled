@@ -1002,7 +1002,7 @@ final class GameSession {
           if (integerLocal28 != 0) {
             MusicTrackPlayback.startMusicTrack(this.getGameMusicVariant(true), musicTrackArrayLocal49[integerLocal89], true);
           } else {
-            EmailLoginCredentials.performAction1144(this.getGameMusicVariant(true), musicTrackArrayLocal49[integerLocal89], (byte) 118);
+            EmailLoginCredentials.switchActiveMusicTrack(this.getGameMusicVariant(true), musicTrackArrayLocal49[integerLocal89], (byte) 118);
           }
           this.integerState0641 = integerLocal89;
         }
@@ -1778,7 +1778,7 @@ final class GameSession {
         stringArrayState0033 = null;
     }
 
-    private final boolean computeBoolean1332(int integerArgument1) {
+    private final boolean shouldDrawPlayerStandings(int integerArgument1) {
         boolean stackBooleanLocal1 = false;
         if (integerArgument1 != -20459) {
           this.integerState0644 = 0;
@@ -2473,7 +2473,7 @@ final class GameSession {
         this.resetTutorialBounce(false);
     }
 
-    private final float computeFloat1299(int integerArgument1, int integerArgument2) {
+    private final float calculateBoardRingWeight(int integerArgument1, int integerArgument2) {
         if (integerArgument1 >= -92) {
           return -0.03768528252840042f;
         }
@@ -2697,7 +2697,7 @@ final class GameSession {
               }
               break;
             }
-            floatLocal10 = this.computeFloat1308(integerArgument2, true);
+            floatLocal10 = this.calculateBoardViewEasing(integerArgument2, true);
             QuickChatPhraseArchive.integerState0758 = 10000 + (int)(floatLocal10 * (float)(QuickChatPhraseArchive.integerState0758 - 10000));
             LoginAndBoardViewState.integerState0152 = integerLocal9 + (int)(floatLocal10 * (float)(-integerLocal9 + LoginAndBoardViewState.integerState0152));
             return;
@@ -2789,7 +2789,7 @@ final class GameSession {
                 }
                 integerLocal18++;
               }
-              floatLocal14 = this.computeFloat1308(integerArgument3, true);
+              floatLocal14 = this.calculateBoardViewEasing(integerArgument3, true);
               integerLocal9 = 10000 + (int)((float)(integerLocal7 - 10000) * floatLocal14);
               floatArgument2 = floatArgument2 * floatLocal14;
               integerLocal8 = (int)((float)(integerLocal5 - integerLocal13) * floatLocal14) + integerLocal13;
@@ -3071,11 +3071,11 @@ final class GameSession {
             integerLocal44 = integerLocal25;
             floatLocal46 = 0.0f;
             for (integerLocal48 = 0; integerLocal48 < integerLocal25; integerLocal48++) {
-              floatLocal46 = floatLocal46 + this.computeFloat1299(-121, integerArrayLocal33[integerLocal48]);
+              floatLocal46 = floatLocal46 + this.calculateBoardRingWeight(-121, integerArrayLocal33[integerLocal48]);
             }
             floatLocal49 = (float)integerLocal27 * 0.0009765625f;
-            floatLocal50 = this.computeFloat1299(-107, integerArrayLocal33[integerLocal28 % integerLocal25]);
-            floatLocal52 = this.computeFloat1299(-125, integerArrayLocal33[integerLocal30 % integerLocal25]);
+            floatLocal50 = this.calculateBoardRingWeight(-107, integerArrayLocal33[integerLocal28 % integerLocal25]);
+            floatLocal52 = this.calculateBoardRingWeight(-125, integerArrayLocal33[integerLocal30 % integerLocal25]);
             floatLocal49 = 0.5f + ((floatLocal49 - 1.0f) * floatLocal50 + floatLocal49 * floatLocal52) * 0.5f;
             floatLocal54 = 0.0f;
             floatLocal56 = 1.0f;
@@ -3091,7 +3091,7 @@ final class GameSession {
               floatLocal68 = 126.0f * (1.0f + (floatLocal58 - 1.0f) * floatLocal49);
               floatLocal69 = -1.0f + floatLocal49 * 2.0f;
               for (integerLocal70 = 0; integerLocal70 < integerLocal38; integerLocal70++) {
-                floatLocal73 = this.computeFloat1299(-125, integerArrayLocal33[(integerLocal28 - integerLocal70 + integerLocal25) % integerLocal25]);
+                floatLocal73 = this.calculateBoardRingWeight(-125, integerArrayLocal33[(integerLocal28 - integerLocal70 + integerLocal25) % integerLocal25]);
                 floatLocal75 = floatLocal73;
                 floatLocal69 = floatLocal69 + floatLocal75;
                 if ((double)floatLocal69 + 0.0001 >= (double)floatLocal46) {
@@ -3122,7 +3122,7 @@ final class GameSession {
               floatLocal129 = 144.0f * (floatLocal58 + (1.0f - floatLocal58) * floatLocal49);
               floatLocal127 = 1.0f - floatLocal49 * 2.0f;
               for (integerLocal74 = 0; integerLocal74 < integerLocal44; integerLocal74++) {
-                floatLocal159 = this.computeFloat1299(-109, integerArrayLocal33[(integerLocal28 + 1 + integerLocal74) % integerLocal25]);
+                floatLocal159 = this.calculateBoardRingWeight(-109, integerArrayLocal33[(integerLocal28 + 1 + integerLocal74) % integerLocal25]);
                 floatLocal78 = floatLocal159;
                 floatLocal127 = floatLocal127 + floatLocal78;
                 if ((double)floatLocal127 + 0.0001 >= (double)floatLocal46) {
@@ -3177,7 +3177,7 @@ final class GameSession {
                   for (integerLocal82 = 0; integerLocal82 < integerLocal38; integerLocal82++) {
                     integerLocal83 = (integerLocal28 - integerLocal82 + integerLocal25) % integerLocal25;
                     if (integerArrayLocal33[integerLocal83] != 0) {
-                      floatLocal85 = this.computeFloat1299(-122, integerArrayLocal33[integerLocal83]);
+                      floatLocal85 = this.calculateBoardRingWeight(-122, integerArrayLocal33[integerLocal83]);
                       floatLocal87 = floatLocal81;
                       floatLocal89 = 2700.0f;
                       if (integerLocal82 >= integerLocal40) {
@@ -3345,7 +3345,7 @@ final class GameSession {
                   for (integerLocal135 = 0; integerLocal135 < integerLocal44; integerLocal135++) {
                     integerLocal137 = (integerLocal28 + 1 + integerLocal135) % integerLocal25;
                     if (integerArrayLocal33[integerLocal137] != 0) {
-                      floatLocal139 = this.computeFloat1299(-113, integerArrayLocal33[integerLocal137]);
+                      floatLocal139 = this.calculateBoardRingWeight(-113, integerArrayLocal33[integerLocal137]);
                       floatLocal141 = floatLocal134;
                       floatLocal143 = 2700.0f;
                       if (integerLocal135 >= integerLocal41) {
@@ -3818,7 +3818,7 @@ final class GameSession {
               this.integerState0630 > 0) {
               this.drawMultiplayerResultsPanel(this.integerState0630, 104, this.renderingSupport007State0008.getMenuTransitionOffsetX(-1));
             } else {
-              if (this.computeBoolean1332(-20459)) {
+              if (this.shouldDrawPlayerStandings(-20459)) {
                 this.drawMultiplayerResultsPanel(0, 105, 0);
               }
             }
@@ -4559,7 +4559,7 @@ final class GameSession {
             integerLocal18 = integerArgument4 + (integerArgument5 - integerArgument4) * (88 + bucketBoardArgument7.integerState0451) / 176;
             stackIntegerLocal5 = integerArgument6;
             stackBooleanLocal6 = !(booleanArgument2);
-            floatLocal20 = this.computeFloat1308(stackIntegerLocal5, stackBooleanLocal6);
+            floatLocal20 = this.calculateBoardViewEasing(stackIntegerLocal5, stackBooleanLocal6);
             integerLocal16 = (int)(floatLocal20 * (float)(integerLocal18 - integerLocal17) + 0.5f) + integerLocal17;
           } else {
             integerLocal16 = (integerArgument5 - integerArgument4) * (bucketBoardArgument7.integerState0451 + 88) / 176 + integerArgument4;
@@ -4674,7 +4674,7 @@ final class GameSession {
         }
     }
 
-    private final float computeFloat1308(int integerArgument1, boolean booleanArgument2) {
+    private final float calculateBoardViewEasing(int integerArgument1, boolean booleanArgument2) {
         if (!booleanArgument2) {
           this.integerState0633 = 11;
         }

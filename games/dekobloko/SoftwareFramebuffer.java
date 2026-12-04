@@ -187,7 +187,7 @@ final class SoftwareFramebuffer extends Framebuffer implements java.awt.image.Im
         RgbSprite[] rgbSpriteArrayLocal4 = InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, EmailFormatValidator.resourceArchiveState0008, "benefits", "screenshots");
         ClientInputAndArtworkState.setMembershipBannerArtwork(200, rgbSpriteLocal1, StandardContentDialog.stringState0425);
         DropTargetWidgetContainer.configureMembershipPriceBadge(103, 92, 2, -2400, 35, 13, 8192, rgbSpriteLocal2, 15);
-        FullscreenStatusDialog.performAction0697((byte) -108, rgbSpriteArrayLocal4);
+        FullscreenStatusDialog.setStartupCarouselScreenshots((byte) -108, rgbSpriteArrayLocal4);
         AccountCreationResultPanel.setMembershipBenefitsLogo(rgbSpriteLocal3, 369179521);
         WeightedObjectCache.booleanState0097 = true;
         return true;

@@ -490,7 +490,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
             integerLocal3++;
           }
           if (byteArgument1 != -95) {
-            ArrayWidgetContainer.computeBoolean1153('ﾤ', -111);
+            ArrayWidgetContainer.isAllowedDisplayNameCharacter('ﾤ', -111);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
@@ -933,7 +933,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
           integerArgument2 = integerArgument2 | integerArgument2 >>> 1;
           integerArgument2 = integerArgument2 | integerArgument2 >>> 2;
           if (integerArgument1 != -10498) {
-            ArrayWidgetContainer.computeBoolean1153('ﾏ', -43);
+            ArrayWidgetContainer.isAllowedDisplayNameCharacter('ﾏ', -43);
           }
           integerArgument2 = integerArgument2 | integerArgument2 >>> 4;
           integerArgument2 = integerArgument2 | integerArgument2 >>> 8;
@@ -947,7 +947,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
         }
     }
 
-    final static boolean computeBoolean1153(char characterArgument1, int integerArgument2) {
+    final static boolean isAllowedDisplayNameCharacter(char characterArgument1, int integerArgument2) {
         char[] characterArrayLocal1 = null;
         int integerLocal2 = 0;
         int integerLocal3 = 0;

@@ -585,7 +585,7 @@ final class AbuseReportPanel extends SceneWidget {
             sceneWidgetArrayLocal15[2].setBoundsAndResetScroll(integerLocal56, 0, integerLocal9, integerLocal60, 2 * integerLocal56 + 13 + 26);
             integerLocal10 = integerLocal9;
             this.sceneWidgetState0084.setBoundsAndResetScroll(13 + integerLocal7 + 13, 0, 24, 10 + integerLocal60 + integerLocal10, 0);
-            this.sceneWidgetState0084.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(2105376, -20982, 3, this.sceneWidgetState0084.integerState0915, 8421504, 11579568);
+            this.sceneWidgetState0084.rgbSpriteArrayState0033 = RichTextLayout.buildGradientNineSliceFrame(2105376, -20982, 3, this.sceneWidgetState0084.integerState0915, 8421504, 11579568);
             integerLocal11 = 13 + integerLocal7 + 13;
             integerLocal12 = 10 + (integerLocal10 + (24 + integerLocal60));
             integerLocal13 = PopupLayoutAndChatInputSupport.fitPopupHorizontally(integerArgument3, -18265, integerLocal11, integerArgument1);
@@ -603,7 +603,7 @@ final class AbuseReportPanel extends SceneWidget {
           this.sceneWidgetState0081.setBoundsAndResetScroll(integerLocal2, 0, integerLocal50, ComponentContainer.integerState0377 * integerLocal51, 13);
           integerLocal50 = integerLocal50 + ComponentContainer.integerState0377 * integerLocal51;
           this.sceneWidgetState0084.setBoundsAndResetScroll(integerLocal2 + 13 + 13, 0, 24, 10 + integerLocal50, 0);
-          this.sceneWidgetState0084.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(2105376, -20982, 3, this.sceneWidgetState0084.integerState0915, 8421504, 11579568);
+          this.sceneWidgetState0084.rgbSpriteArrayState0033 = RichTextLayout.buildGradientNineSliceFrame(2105376, -20982, 3, this.sceneWidgetState0084.integerState0915, 8421504, 11579568);
           integerLocal52 = 26 + integerLocal2;
           integerLocal53 = integerLocal50 + 34;
           integerLocal54 = PopupLayoutAndChatInputSupport.fitPopupHorizontally(integerArgument3, -18265, integerLocal52, integerArgument1);

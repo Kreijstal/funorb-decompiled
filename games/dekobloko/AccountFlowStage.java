@@ -40,7 +40,7 @@ final class AccountFlowStage {
         }
     }
 
-    final static void performAction0051(int integerArgument1, int integerArgument2) {
+    final static void configureKeyRepeatDelays(int integerArgument1, int integerArgument2) {
         IconLabelWidget.integerState0647 = integerArgument2 * integerArgument1 / 50;
         FullscreenStatusDialog.integerState0316 = integerArgument2 * 20 / 50;
     }

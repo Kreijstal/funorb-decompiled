@@ -72,7 +72,7 @@ final class SoundAndChatReportSupport {
         }
     }
 
-    final static LoginCredentials computeLoginCredentials0573(byte byteArgument1) {
+    final static LoginCredentials createDisplayNameValidationField(byte byteArgument1) {
         String stringLocal1 = AccountNameState.getDisplayNameForAccountRequest(byteArgument1 + 35);
         if (stringLocal1 != null &&
           stringLocal1.indexOf('@') >= 0) {

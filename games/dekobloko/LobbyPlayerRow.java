@@ -55,7 +55,7 @@ final class LobbyPlayerRow extends SceneWidget {
         }
     }
 
-    final boolean computeBoolean1607(int integerArgument1, LobbyPlayerRow sceneWidgetPart012Argument2) {
+    final boolean comesBeforeLobbyPlayer(int integerArgument1, LobbyPlayerRow sceneWidgetPart012Argument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         int stackIntegerLocal2 = 0;
         boolean stackBooleanLocal3 = false;

@@ -24,17 +24,17 @@ final class RegistrationAgreementPane extends ComponentContainer implements Text
             return;
           }
           if (0 == integerArgument4) {
-            LoginCredentials.performAction0792(true, "terms.ws");
+            LoginCredentials.setPendingBrowserPage(true, "terms.ws");
             return;
           }
           if (integerArgument4 == 1) {
-            LoginCredentials.performAction0792(true, "privacy.ws");
+            LoginCredentials.setPendingBrowserPage(true, "privacy.ws");
             return;
           }
           if (integerArgument4 != 2) {
             return;
           }
-          LoginCredentials.performAction0792(true, "conduct.ws");
+          LoginCredentials.setPendingBrowserPage(true, "conduct.ws");
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal7) {
           caughtExceptionLocal6 = caughtParameterLocal7;

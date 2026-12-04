@@ -93,7 +93,7 @@ final class LobbyRoomRow extends SceneWidget {
         return (int)this.getSecondaryKey((byte) 57);
     }
 
-    final static void performAction1707(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int[] integerArrayArgument8, int integerArgument9, int integerArgument10) {
+    final static void blendInterpolatedRgbSpan(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int[] integerArrayArgument8, int integerArgument9, int integerArgument10) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;
@@ -148,7 +148,7 @@ final class LobbyRoomRow extends SceneWidget {
         this.byteArrayState0032 = new byte[integerArgument1];
     }
 
-    final static String computeString1709(int integerArgument1, int integerArgument2) {
+    final static String formatFourPageGuidePosition(int integerArgument1, int integerArgument2) {
         if (integerArgument2 == 26135) {
           return integerArgument1 + 1 + "/" + 4;
         }

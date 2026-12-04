@@ -50,7 +50,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
     }
 
-    final static String computeString0337(byte byteArgument1) {
+    final static String getLocalPlayerDisplayNameOrEmpty(byte byteArgument1) {
         if (AppletSessionCookie.stringState0372 == null) {
           return "";
         }

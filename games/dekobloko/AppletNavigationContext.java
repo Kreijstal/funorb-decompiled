@@ -75,7 +75,7 @@ final class AppletNavigationContext {
           return;
         }
         AlphaWidgetContainer.performAction0416((byte) 53);
-        CipherPacketBuffer.performAction1648(-4840);
+        CipherPacketBuffer.advanceLobbyTransitions(-4840);
     }
 
     static {

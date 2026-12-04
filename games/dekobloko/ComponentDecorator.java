@@ -596,7 +596,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
         }
     }
 
-    final static LobbyPlayerRow computeSceneWidgetPart0121012(int integerArgument1, long longArgument2) {
+    final static LobbyPlayerRow findLobbyPlayerById(int integerArgument1, long longArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         LobbyPlayerRow stackSceneWidgetPart012Local2 = null;
         RuntimeException caughtExceptionLocal3 = null;

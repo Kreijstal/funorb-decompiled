@@ -74,7 +74,7 @@ abstract class ArchiveProvider {
 
     abstract byte[] takeGroupData(int integerArgument1, byte byteArgument2);
 
-    final static void performAction1165(boolean booleanArgument1, int integerArgument2) {
+    final static void resendAchievementAndUnlockRequests(boolean booleanArgument1, int integerArgument2) {
         HashNode hashNodeLocal1 = null;
         int integerLocal2 = 0;
         AchievementSubmission networkSupport005Local3 = null;
@@ -88,7 +88,7 @@ abstract class ArchiveProvider {
             networkSupport005Local3 = (AchievementSubmission) (TileSpriteRenderer.nodeDequeState0004.nextBackward(true));
           }
           if (booleanArgument1) {
-            ArchiveProvider.performAction1165(true, -48);
+            ArchiveProvider.resendAchievementAndUnlockRequests(true, -48);
           }
           hashNodeLocal1 = PcmPlayerService.nodeDequeState0028.beginBackward((byte) 109);
           while (hashNodeLocal1 != null) {

@@ -301,7 +301,7 @@ final class WhirlpoolHasher {
           stringLocal1 = LoginAndBoardViewState.uiComponentPart013State0001.getAccountIdentifier(80);
         }
         if (stringLocal1.length() == 0) {
-          stringLocal1 = ProxyAuthenticationRequiredException.computeString0337((byte) 122);
+          stringLocal1 = ProxyAuthenticationRequiredException.getLocalPlayerDisplayNameOrEmpty((byte) 122);
         }
         if (stringLocal1.length() == 0) {
           stringLocal1 = KeyboardEventState.stringState0620;

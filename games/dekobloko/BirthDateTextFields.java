@@ -21,7 +21,7 @@ final class BirthDateTextFields extends BirthDateInput {
           TextLayout.stringState0081 = ComponentContainer.normalizeAccountName(charSequenceLocal1, (byte) 2);
           int integerLocal2 = -54 / ((-27 - integerArgument1) / 54);
           LoginCredentialPayload.longState0017 = longArgument2;
-          ClientTextAndPackedDataSupport.performAction1685(0);
+          ClientTextAndPackedDataSupport.openRootQuickChatMenu(0);
         } catch (RuntimeException runtimeException) {
           throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "pn.M(" + integerArgument1 + ',' + longArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ')');
         }
@@ -70,7 +70,7 @@ final class BirthDateTextFields extends BirthDateInput {
               LoginCredentials.booleanState0085 = false;
             }
             if (DelayedInboundPacket.sceneWidgetState0004.integerState0891 != 0) {
-              BufferedSocket.performAction1371((byte) 94);
+              BufferedSocket.resetChatComposition((byte) 94);
               LoginCredentials.booleanState0085 = false;
               return;
             }

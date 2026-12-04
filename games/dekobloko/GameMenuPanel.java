@@ -583,7 +583,7 @@ final class GameMenuPanel {
         rgbSpriteLocal2.draw(320 - rgbSpriteLocal2.integerState0254 / 2, -(integerLocal1 >> 2) + (50 - rgbSpriteLocal2.integerState0260 / 2));
         SoftwareRaster.fillRectangleAlpha(integerLocal1 + 4 + this.integerState0374, this.integerState0375 + 4, -8 + this.integerState0368, -8 + this.integerState0372, 0, 150);
         GameplayControls.drawNineSliceSprites(this.integerState0372, (byte) 50, DefaultTextWidgetRenderer.rgbSpriteArrayState0001, this.integerState0368, this.integerState0375, integerLocal1 + this.integerState0374);
-        HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 362, LobbyRoomRow.computeString1709(this.integerState0367, 26135), 16777215, 560 + integerLocal1);
+        HighscoreSubmission.performAction0918(SceneWidget.renderingSupport009State0007, (byte) -39, 362, LobbyRoomRow.formatFourPageGuidePosition(this.integerState0367, 26135), 16777215, 560 + integerLocal1);
         UsernameLoginCredentials.performAction1823(72, this.integerState0367, integerLocal1);
     }
 
@@ -1215,7 +1215,7 @@ final class GameMenuPanel {
               stringLocal41 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readNullTerminatedString((byte) -38);
               stringLocal16 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readNullTerminatedString((byte) -38);
               stringLocal42 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readNullTerminatedString((byte) -38);
-              sceneWidgetPart012Local43 = ComponentDecorator.computeSceneWidgetPart0121012(-102, longLocal10);
+              sceneWidgetPart012Local43 = ComponentDecorator.findLobbyPlayerById(-102, longLocal10);
               sceneWidgetPart012Local19 = sceneWidgetPart012Local43;
               stackIntegerLocal3 = (stringLocal16.equals("")) ? 0 : 1;
               integerLocal21 = stackIntegerLocal3;
@@ -1236,13 +1236,13 @@ final class GameMenuPanel {
               sceneWidgetPart012Local19.integerState0784 = integerLocal22 >> 1;
               sceneWidgetPart012Local19.integerState0780 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedByte((byte) -98);
               sceneWidgetPart012Local19.integerState0782 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedByte((byte) -128);
-              UsernameLoginCredentials.performAction1822((byte) 112, sceneWidgetPart012Local19);
+              UsernameLoginCredentials.insertSortedLobbyPlayer((byte) 112, sceneWidgetPart012Local19);
               return;
             }
             if (integerLocal9 == 6) {
               longLocal48 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readLong((byte) -108);
               integerLocal15 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedByte((byte) -89);
-              sceneWidgetPart012Local40 = ComponentDecorator.computeSceneWidgetPart0121012(-122, longLocal48);
+              sceneWidgetPart012Local40 = ComponentDecorator.findLobbyPlayerById(-122, longLocal48);
               if (sceneWidgetPart012Local40 == null) {
                 return;
               }
@@ -1276,8 +1276,8 @@ final class GameMenuPanel {
                 sceneWidgetPart013Local14 = new LobbyRoomRow(LobbyConnectionAndDisplaySupport.integerState0336);
                 MatchOptionsAndSpecialTileArt.secondaryNodeHashTableState0005.put(sceneWidgetPart013Local14, -1, (long)integerLocal11);
               }
-              MouseInput.performAction1806(true, cipherPacketBufferLocal7, sceneWidgetPart013Local14, (byte) -89);
-              NetworkArchiveRequest.performAction1249(sceneWidgetPart013Local14, (byte) -50);
+              MouseInput.readLobbyRoomDetails(true, cipherPacketBufferLocal7, sceneWidgetPart013Local14, (byte) -89);
+              NetworkArchiveRequest.insertSortedLobbyRoom(sceneWidgetPart013Local14, (byte) -50);
               return;
             }
             if (integerLocal9 == 9) {
@@ -1320,7 +1320,7 @@ final class GameMenuPanel {
                     sceneWidgetPart013Local27.integerState0846 = AppletSessionCookie.integerState0547;
                     sceneWidgetPart013Local27.integerState0844 = integerLocal53;
                   }
-                  NetworkArchiveRequest.performAction1249(sceneWidgetPart013Local27, (byte) -50);
+                  NetworkArchiveRequest.insertSortedLobbyRoom(sceneWidgetPart013Local27, (byte) -50);
                 }
                 return;
               }
@@ -1368,7 +1368,7 @@ final class GameMenuPanel {
                     return;
                   }
                   if (20 == integerLocal9) {
-                    MouseInput.performAction1806(false, cipherPacketBufferLocal7, AccountValidationResult.sceneWidgetPart013State0001, (byte) -103);
+                    MouseInput.readLobbyRoomDetails(false, cipherPacketBufferLocal7, AccountValidationResult.sceneWidgetPart013State0001, (byte) -103);
                     return;
                   }
                   if (21 == integerLocal9) {
@@ -1395,7 +1395,7 @@ final class GameMenuPanel {
                 }
                 longLocal49 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readLong((byte) -108);
                 integerLocal59 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedByte((byte) -87);
-                sceneWidgetPart012Local25 = ComponentDecorator.computeSceneWidgetPart0121012(-119, longLocal49);
+                sceneWidgetPart012Local25 = ComponentDecorator.findLobbyPlayerById(-119, longLocal49);
                 sceneWidgetPart012Local39 = sceneWidgetPart012Local25;
                 if (sceneWidgetPart012Local25 != null) {
                   if (integerLocal59 != 0) {
@@ -1410,12 +1410,12 @@ final class GameMenuPanel {
                   } else {
                     sceneWidgetPart012Local25.booleanState0189 = false;
                   }
-                  UsernameLoginCredentials.performAction1822((byte) 34, sceneWidgetPart012Local39);
+                  UsernameLoginCredentials.insertSortedLobbyPlayer((byte) 34, sceneWidgetPart012Local39);
                 }
                 return;
               }
               longLocal58 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readLong((byte) -108);
-              sceneWidgetPart012Local35 = ComponentDecorator.computeSceneWidgetPart0121012(-119, longLocal58);
+              sceneWidgetPart012Local35 = ComponentDecorator.findLobbyPlayerById(-119, longLocal58);
               if (sceneWidgetPart012Local35 == null) {
                 return;
               }
@@ -1427,7 +1427,7 @@ final class GameMenuPanel {
                   LobbyMenuAndAudioState.integerState0113 = LobbyMenuAndAudioState.integerState0113 + 1;
                 }
               }
-              UsernameLoginCredentials.performAction1822((byte) 57, sceneWidgetPart012Local35);
+              UsernameLoginCredentials.insertSortedLobbyPlayer((byte) 57, sceneWidgetPart012Local35);
               return;
             }
             integerLocal57 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedShort(3);
@@ -1441,7 +1441,7 @@ final class GameMenuPanel {
             } else {
               sceneWidgetPart013Local34.booleanState0200 = true;
             }
-            NetworkArchiveRequest.performAction1249(sceneWidgetPart013Local34, (byte) -50);
+            NetworkArchiveRequest.insertSortedLobbyRoom(sceneWidgetPart013Local34, (byte) -50);
             return;
           }
           sceneWidgetPart012Local12 = (LobbyPlayerRow) (IntHashTable.nodeDequeState0021.beginBackward((byte) 117));
@@ -1459,7 +1459,7 @@ final class GameMenuPanel {
                 LobbyMenuAndAudioState.integerState0113 = LobbyMenuAndAudioState.integerState0113 - 1;
               }
               sceneWidgetPart012Local47.booleanState0189 = false;
-              UsernameLoginCredentials.performAction1822((byte) 94, sceneWidgetPart012Local47);
+              UsernameLoginCredentials.insertSortedLobbyPlayer((byte) 94, sceneWidgetPart012Local47);
             }
             sceneWidgetPart012Local47 = (LobbyPlayerRow) (EmailLoginCredentials.secondaryNodeHashTableState0004.next(-99));
           }
@@ -1471,7 +1471,7 @@ final class GameMenuPanel {
             integerLocal50 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readUnsignedShort(3);
             AccountValidationResult.sceneWidgetPart013State0001 = new LobbyRoomRow(LobbyConnectionAndDisplaySupport.integerState0336);
             AccountValidationResult.sceneWidgetPart013State0001.setSecondaryKey((long)integerLocal50, (byte) 111);
-            MouseInput.performAction1806(false, cipherPacketBufferLocal7, AccountValidationResult.sceneWidgetPart013State0001, (byte) -49);
+            MouseInput.readLobbyRoomDetails(false, cipherPacketBufferLocal7, AccountValidationResult.sceneWidgetPart013State0001, (byte) -49);
             SceneWidgetNode.longState0023 = 0L;
           } else {
             AccountValidationResult.sceneWidgetPart013State0001 = null;
@@ -1519,7 +1519,7 @@ final class GameMenuPanel {
         this.drawFramedMenuOptions(false, 15764);
         int integerLocal1 = 640 + (-(this.integerState0363 * this.integerState0363 * 640 / 400) - (this.integerState0369 >> 2));
         ChatAndAccountState.drawOutlinedCenteredText(16777215, integerLocal1 + 320, NodeHashTable.stringState0509, 120, (byte) 75, SceneWidget.renderingSupport009State0007);
-        ChatAndAccountState.drawOutlinedCenteredText(16777215, integerLocal1 + 320, AccountFormSupport.computeString0577(-125, this.booleanState0096, this.booleanState0092, this.booleanState0095), 140, (byte) 75, SceneWidget.renderingSupport009State0007);
+        ChatAndAccountState.drawOutlinedCenteredText(16777215, integerLocal1 + 320, AccountFormSupport.getSaveResultsRequirementText(-125, this.booleanState0096, this.booleanState0092, this.booleanState0095), 140, (byte) 75, SceneWidget.renderingSupport009State0007);
         ChatAndAccountState.drawOutlinedCenteredText(16777215, 320 + integerLocal1, DisplayModeController.getAlternateClickPrompt(byteArgument1 ^ -75, this.booleanState0096, this.booleanState0092, this.booleanState0095), 240, (byte) 75, SceneWidget.renderingSupport009State0007);
         ChatAndAccountState.drawOutlinedCenteredText(16777215, integerLocal1 + 320, DiscardPromptAndLobbyOptions.getDiscardConfirmationText(this.booleanState0092, this.booleanState0096, this.booleanState0095, true), 300, (byte) 75, SceneWidget.renderingSupport009State0007);
     }

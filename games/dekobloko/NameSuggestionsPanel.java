@@ -133,7 +133,7 @@ final class NameSuggestionsPanel extends ComponentContainer implements WidgetAct
         if (integerArgument2 != 0) {
           NameSuggestionsPanel.clearStaticReferences(10);
         }
-        return EmailLoginCredentials.computeRgbSpriteArray1143(integerArgument3, integerArgument1, -3932, 1);
+        return EmailLoginCredentials.createTwoColorNineSliceFrame(integerArgument3, integerArgument1, -3932, 1);
     }
 
     final void setNameSuggestions(int integerArgument1, String[] stringArrayArgument2) {

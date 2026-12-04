@@ -373,7 +373,7 @@ final class BufferedSocket implements Runnable {
         this(socketArgument1, platformServiceArgument2, 5000);
     }
 
-    final static void performAction1371(byte byteArgument1) {
+    final static void resetChatComposition(byte byteArgument1) {
         DialogMessagePane.stringBuilderState0001.setLength(0);
         TextHotspotBounds.integerState0585 = 0;
         if (byteArgument1 != 94) {

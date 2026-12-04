@@ -11,7 +11,7 @@ final class EmailValidationError {
     static String stringState0274;
     static SceneWidget sceneWidgetState0060;
 
-    final static void performAction0770(String[] args, int integerArgument2, String stringArgument3, int integerArgument4) {
+    final static void storeAccountCreationResponse(String[] args, int integerArgument2, String stringArgument3, int integerArgument4) {
         int integerLocal1 = 0;
         boolean stackBooleanLocal2 = false;
         boolean stackBooleanLocal3 = false;
@@ -45,7 +45,7 @@ final class EmailValidationError {
             return;
           }
           stringLocal11 = (String) null;
-          EmailValidationError.performAction0770((String[]) null, -25, (String) null, -72);
+          EmailValidationError.storeAccountCreationResponse((String[]) null, -25, (String) null, -72);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal12) {
           caughtExceptionLocal9 = caughtParameterLocal12;

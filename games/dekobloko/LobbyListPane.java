@@ -128,7 +128,7 @@ final class LobbyListPane extends SceneWidget {
         NodeHashTable.performAction1498(80);
         if (byteArgument1 <= 69) {
           ResourceArchive resourceArchiveLocal1 = (ResourceArchive) null;
-          LobbyListPane.performAction1463(-57, -79, (RgbSprite[][]) null, (byte[]) null, (RgbSprite[][]) null, -19, false, (String[][]) null, (int[]) null, (byte[]) null, (ResourceArchive) null, (int[]) null, (ResourceArchive) null, (IndexedSprite[]) null, (String[]) null, (String[][]) null, (ResourceArchive) null);
+          LobbyListPane.initializeSharedLobbyInterface(-57, -79, (RgbSprite[][]) null, (byte[]) null, (RgbSprite[][]) null, -19, false, (String[][]) null, (int[]) null, (byte[]) null, (ResourceArchive) null, (int[]) null, (ResourceArchive) null, (IndexedSprite[]) null, (String[]) null, (String[][]) null, (ResourceArchive) null);
         }
     }
 
@@ -252,7 +252,7 @@ final class LobbyListPane extends SceneWidget {
         }
     }
 
-    final static void performAction1463(int integerArgument1, int integerArgument2, RgbSprite[][] rgbSpriteArrayArrayArgument3, byte[] byteArrayArgument4, RgbSprite[][] rgbSpriteArrayArrayArgument5, int integerArgument6, boolean booleanArgument7, String[][] stringArrayArrayArgument8, int[] integerArrayArgument9, byte[] byteArrayArgument10, ResourceArchive resourceArchiveArgument11, int[] integerArrayArgument12, ResourceArchive resourceArchiveArgument13, IndexedSprite[] indexedSpriteArrayArgument14, String[] stringArrayArgument15, String[][] stringArrayArrayArgument16, ResourceArchive resourceArchiveArgument17) {
+    final static void initializeSharedLobbyInterface(int integerArgument1, int integerArgument2, RgbSprite[][] rgbSpriteArrayArrayArgument3, byte[] byteArrayArgument4, RgbSprite[][] rgbSpriteArrayArrayArgument5, int integerArgument6, boolean booleanArgument7, String[][] stringArrayArrayArgument8, int[] integerArrayArgument9, byte[] byteArrayArgument10, ResourceArchive resourceArchiveArgument11, int[] integerArrayArgument12, ResourceArchive resourceArchiveArgument13, IndexedSprite[] indexedSpriteArrayArgument14, String[] stringArrayArgument15, String[][] stringArrayArrayArgument16, ResourceArchive resourceArchiveArgument17) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;
@@ -285,7 +285,7 @@ final class LobbyListPane extends SceneWidget {
         String[] stringArrayLocal30 = null;
         try {
           stringArrayLocal30 = (String[]) null;
-          HighscorePlayerNameEntry.performAction1492(stringArrayArrayArgument16, booleanArgument7, byteArrayArgument10, resourceArchiveArgument17, integerArrayArgument12, (byte) -57, stringArrayArrayArgument8, stringArrayArgument15, 1, byteArrayArgument4, indexedSpriteArrayArgument14, integerArrayArgument9, integerArgument2, resourceArchiveArgument13, (String[]) null, resourceArchiveArgument11, rgbSpriteArrayArrayArgument5, rgbSpriteArrayArrayArgument3, integerArgument6);
+          HighscorePlayerNameEntry.configureLobbyInterfaceResources(stringArrayArrayArgument16, booleanArgument7, byteArrayArgument10, resourceArchiveArgument17, integerArrayArgument12, (byte) -57, stringArrayArrayArgument8, stringArrayArgument15, 1, byteArrayArgument4, indexedSpriteArrayArgument14, integerArrayArgument9, integerArgument2, resourceArchiveArgument13, (String[]) null, resourceArchiveArgument11, rgbSpriteArrayArrayArgument5, rgbSpriteArrayArrayArgument3, integerArgument6);
           if (integerArgument1 < 66) {
             integerState0722 = 77;
           }

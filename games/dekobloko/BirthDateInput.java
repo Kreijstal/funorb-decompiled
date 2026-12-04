@@ -203,7 +203,7 @@ abstract class BirthDateInput extends ComponentContainer implements FieldValidat
           LobbyMatchSetupSupport.sceneWidgetState0087.setBoundsAndResetScroll(360, integerArgument2 ^ -2, 10, -10 + (-120 + SoftwareRaster.integerState0284 - 14), SoftwareRaster.integerState0285 - 360 >> 1);
           FrameTimer.sceneWidgetState0054.setBoundsAndResetScroll(LobbyMatchSetupSupport.sceneWidgetState0087.integerState0896, 0, 0, 24, 0);
           MultiplayerRankingTable.sceneWidgetState0013.setBoundsAndResetScroll(LobbyMatchSetupSupport.sceneWidgetState0087.integerState0896, 0, 24, LobbyMatchSetupSupport.sceneWidgetState0087.integerState0915 - 24, 0);
-          MultiplayerRankingTable.sceneWidgetState0013.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(1, -20982, 3, MultiplayerRankingTable.sceneWidgetState0013.integerState0915, 8421504, 11579568);
+          MultiplayerRankingTable.sceneWidgetState0013.rgbSpriteArrayState0033 = RichTextLayout.buildGradientNineSliceFrame(1, -20982, 3, MultiplayerRankingTable.sceneWidgetState0013.integerState0915, 8421504, 11579568);
           AbstractSprite.sceneWidgetState0039.setBoundsAndResetScroll(-10 + MultiplayerRankingTable.sceneWidgetState0013.integerState0896, 0, 5, -10 + MultiplayerRankingTable.sceneWidgetState0013.integerState0915 - 24 - 2, 5);
           GameSession.sceneWidgetState0099.setBoundsAndResetScroll(80, 0, -29 + MultiplayerRankingTable.sceneWidgetState0013.integerState0915, 24, (-80 + MultiplayerRankingTable.sceneWidgetState0013.integerState0896) / 2);
           DelayedInboundPacket.layoutLobbyGameList((byte) -81);

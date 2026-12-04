@@ -105,7 +105,7 @@ final class UiTextAndColourSupport {
         }
     }
 
-    final static void performAction0539(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
+    final static void setDialogRowSpacing(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5) {
         if (integerArgument4 != 0) {
           return;
         }

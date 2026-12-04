@@ -144,7 +144,7 @@ final class HighscorePlayerNameEntry {
         }
     }
 
-    final static void performAction1492(String[][] stringArrayArrayArgument1, boolean booleanArgument2, byte[] byteArrayArgument3, ResourceArchive resourceArchiveArgument4, int[] integerArrayArgument5, byte byteArgument6, String[][] stringArrayArrayArgument7, String[] stringArrayArgument8, int integerArgument9, byte[] byteArrayArgument10, IndexedSprite[] indexedSpriteArrayArgument11, int[] integerArrayArgument12, int integerArgument13, ResourceArchive resourceArchiveArgument14, String[] stringArrayArgument15, ResourceArchive resourceArchiveArgument16, RgbSprite[][] rgbSpriteArrayArrayArgument17, RgbSprite[][] rgbSpriteArrayArrayArgument18, int integerArgument19) {
+    final static void configureLobbyInterfaceResources(String[][] stringArrayArrayArgument1, boolean booleanArgument2, byte[] byteArrayArgument3, ResourceArchive resourceArchiveArgument4, int[] integerArrayArgument5, byte byteArgument6, String[][] stringArrayArrayArgument7, String[] stringArrayArgument8, int integerArgument9, byte[] byteArrayArgument10, IndexedSprite[] indexedSpriteArrayArgument11, int[] integerArrayArgument12, int integerArgument13, ResourceArchive resourceArchiveArgument14, String[] stringArrayArgument15, ResourceArchive resourceArchiveArgument16, RgbSprite[][] rgbSpriteArrayArrayArgument17, RgbSprite[][] rgbSpriteArrayArrayArgument18, int integerArgument19) {
         RuntimeException stackRuntimeExceptionLocal1 = null;
         StringBuilder stackStringBuilderLocal2 = null;
         String stackStringLocal3 = null;

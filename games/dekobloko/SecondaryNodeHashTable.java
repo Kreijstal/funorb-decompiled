@@ -25,7 +25,7 @@ final class SecondaryNodeHashTable {
         mixedSupport106State0006 = null;
         if (integerArgument1 > -31) {
           byte[] byteArrayLocal1 = (byte[]) null;
-          SecondaryNodeHashTable.performAction1119((SceneWidget) null, (SceneWidget) null, 83, -100, -58, (SceneWidget) null, (byte[]) null, 7, 17, -108);
+          SecondaryNodeHashTable.initializeLobbyCollections((SceneWidget) null, (SceneWidget) null, 83, -100, -58, (SceneWidget) null, (byte[]) null, 7, 17, -108);
         }
     }
 
@@ -121,7 +121,7 @@ final class SecondaryNodeHashTable {
         return this.next(-81);
     }
 
-    final static void performAction1119(SceneWidget sceneWidgetArgument1, SceneWidget sceneWidgetArgument2, int integerArgument3, int integerArgument4, int integerArgument5, SceneWidget sceneWidgetArgument6, byte[] byteArrayArgument7, int integerArgument8, int integerArgument9, int integerArgument10) {
+    final static void initializeLobbyCollections(SceneWidget sceneWidgetArgument1, SceneWidget sceneWidgetArgument2, int integerArgument3, int integerArgument4, int integerArgument5, SceneWidget sceneWidgetArgument6, byte[] byteArrayArgument7, int integerArgument8, int integerArgument9, int integerArgument10) {
         int integerLocal1 = 0;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -209,7 +209,7 @@ final class SecondaryNodeHashTable {
         }
     }
 
-    final static boolean computeBoolean1118(String stringArgument1, byte byteArgument2, AccountRegistrationPanel uiComponentPart031Argument3, boolean booleanArgument4, int integerArgument5, String stringArgument6, String stringArgument7) {
+    final static boolean beginAccountCreation(String stringArgument1, byte byteArgument2, AccountRegistrationPanel uiComponentPart031Argument3, boolean booleanArgument4, int integerArgument5, String stringArgument6, String stringArgument7) {
         RuntimeException runtimeExceptionLocal1 = null;
         AccountCreationResultPanel uiComponentPart033Local2 = null;
         RuntimeException stackRuntimeExceptionLocal3 = null;
@@ -307,7 +307,7 @@ final class SecondaryNodeHashTable {
         }
         if (integerArgument1 != 24710) {
           String stringLocal4 = (String) null;
-          SecondaryNodeHashTable.computeBoolean1118((String) null, (byte) 91, (AccountRegistrationPanel) null, false, 64, (String) null, (String) null);
+          SecondaryNodeHashTable.beginAccountCreation((String) null, (byte) 91, (AccountRegistrationPanel) null, false, 64, (String) null, (String) null);
         }
         this.dualNodeState0008 = null;
         return null;

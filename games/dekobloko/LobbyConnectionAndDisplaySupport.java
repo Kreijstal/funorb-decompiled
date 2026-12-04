@@ -78,7 +78,7 @@ final class LobbyConnectionAndDisplaySupport {
         }
     }
 
-    final static void performAction0750(byte byteArgument1, boolean booleanArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
+    final static void sortRankingRowRange(byte byteArgument1, boolean booleanArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
         int integerLocal1 = 0;
         int previousIntegerLocal2 = 0;
         int stackIntegerLocal3 = 0;
@@ -131,8 +131,8 @@ final class LobbyConnectionAndDisplaySupport {
                 }
               }
             }
-            LobbyConnectionAndDisplaySupport.performAction0750((byte) -33, booleanArgument2, integerLocal7, integerArgument4, integerArgument5, integerLocal8, integerArgument7);
-            LobbyConnectionAndDisplaySupport.performAction0750(byteArgument1, booleanArgument2, integerArgument3, integerLocal9, integerArgument5, integerArgument6, integerLocal7);
+            LobbyConnectionAndDisplaySupport.sortRankingRowRange((byte) -33, booleanArgument2, integerLocal7, integerArgument4, integerArgument5, integerLocal8, integerArgument7);
+            LobbyConnectionAndDisplaySupport.sortRankingRowRange(byteArgument1, booleanArgument2, integerArgument3, integerLocal9, integerArgument5, integerArgument6, integerLocal7);
             return;
           }
           for (integerLocal13 = -1 + integerArgument3; integerLocal13 > integerArgument7; integerLocal13--) {

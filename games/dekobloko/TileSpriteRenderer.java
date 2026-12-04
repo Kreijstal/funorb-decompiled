@@ -133,7 +133,7 @@ final class TileSpriteRenderer {
         stringState0086 = null;
     }
 
-    final static void performAction0247(boolean booleanArgument1) {
+    final static void resetGuideBounceAnimation(boolean booleanArgument1) {
         MouseInput.integerState0929 = 8;
         TextLineMetrics.integerState0534 = 0;
         InterfaceGeometryAndChatSupport.integerState0264 = 0;
@@ -315,7 +315,7 @@ final class TileSpriteRenderer {
         }
     }
 
-    final static void performAction0248(boolean booleanArgument1, int integerArgument2) {
+    final static void drawRootInterface(boolean booleanArgument1, int integerArgument2) {
         if (integerArgument2 < 89) {
           floatState0002 = 0.6883823275566101f;
         }
@@ -411,7 +411,7 @@ final class TileSpriteRenderer {
         }
     }
 
-    final static void performAction0241(int integerArgument1, byte byteArgument2, int integerArgument3) {
+    final static void sendLobbyJoinOrSpectateRequest(int integerArgument1, byte byteArgument2, int integerArgument3) {
         CipherPacketBuffer cipherPacketBufferLocal1 = SocketFactory.cipherPacketBufferState0002;
         if (byteArgument2 != -9) {
           nodeDequeState0004 = (NodeDeque) null;

@@ -16,7 +16,7 @@ final class MarkerSliderWidget extends InteractiveComponent {
         integerArrayState0013 = null;
         if (integerArgument1 > -53) {
           String stringLocal1 = (String) null;
-          MarkerSliderWidget.computeString0079(-83, (String) null);
+          MarkerSliderWidget.prependAccountBadge(-83, (String) null);
         }
     }
 
@@ -36,7 +36,7 @@ final class MarkerSliderWidget extends InteractiveComponent {
         return new int[8];
     }
 
-    final static String computeString0079(int integerArgument1, String stringArgument2) {
+    final static String prependAccountBadge(int integerArgument1, String stringArgument2) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         String stackStringLocal3 = null;
@@ -138,7 +138,7 @@ final class MarkerSliderWidget extends InteractiveComponent {
     final int getSliderMaximum(int integerArgument1) {
         if (integerArgument1 != -15317) {
           String stringLocal1 = (String) null;
-          MarkerSliderWidget.computeString0079(-69, (String) null);
+          MarkerSliderWidget.prependAccountBadge(-69, (String) null);
         }
         return this.integerState0047;
     }

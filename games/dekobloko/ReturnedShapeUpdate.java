@@ -142,7 +142,7 @@ final class ReturnedShapeUpdate extends HashNode {
           }
         }
         if (13 == KeyboardEventState.integerState0931) {
-          BufferedSocket.performAction1371((byte) 94);
+          BufferedSocket.resetChatComposition((byte) 94);
           LoginCredentials.booleanState0085 = false;
           integerLocal2 = 1;
         }
@@ -160,7 +160,7 @@ final class ReturnedShapeUpdate extends HashNode {
         stringState0597 = null;
     }
 
-    final static void performAction1757(int integerArgument1, QuickChatMenu sceneWidgetPart005Argument2) {
+    final static void attachQuickChatSubmenu(int integerArgument1, QuickChatMenu sceneWidgetPart005Argument2) {
         try {
           FrameTimer.sceneWidgetState0055.addChild(sceneWidgetPart005Argument2, -16834);
           int integerLocal1 = 14 / ((55 - integerArgument1) / 49);

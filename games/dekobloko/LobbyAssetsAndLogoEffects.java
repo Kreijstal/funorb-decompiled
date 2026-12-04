@@ -41,7 +41,7 @@ final class LobbyAssetsAndLogoEffects {
         AccountRegistrationPanel.closePlayerContextMenu((byte) -121);
         ProxyAuthenticationRequiredException.clearActiveNamePrompt(booleanArgument1);
         ChatHistoryAndReportState.sceneWidgetPart007State0001 = null;
-        PlayerContextMenu.performAction1230(false);
+        PlayerContextMenu.setQuickChatOverlayOpen(false);
     }
 
     public static void clearStaticReferences(int integerArgument1) {
@@ -157,7 +157,7 @@ final class LobbyAssetsAndLogoEffects {
           QuickChatAndWidgetSupport.sceneWidgetState0146 = new SceneWidget(0L, (SceneWidget) null);
           QuickChatAndWidgetSupport.sceneWidgetState0146.rgbSpriteArrayState0033 = WhirlpoolHasher.createGradientPanelSprites(false, 120, false, 8421504, 4210752, -26198);
           ProxyAuthenticationRequiredException.sceneWidgetState0017 = new SceneWidget(0L, (SceneWidget) null);
-          ProxyAuthenticationRequiredException.sceneWidgetState0017.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(1, -20982, 3, 114, 6316128, 6316128);
+          ProxyAuthenticationRequiredException.sceneWidgetState0017.rgbSpriteArrayState0033 = RichTextLayout.buildGradientNineSliceFrame(1, -20982, 3, 114, 6316128, 6316128);
           RootInterfaceState.sceneWidgetState0002 = new SceneWidget(0L, (SceneWidget) null);
           RootInterfaceState.sceneWidgetState0002.rgbSpriteArrayState0033 = TileSpriteRenderer.useFullSpriteBounds((byte) 126, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "popup"));
           rgbSpriteArrayLocal32 = TileSpriteRenderer.useFullSpriteBounds((byte) 118, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "popup_mouseover"));
@@ -223,9 +223,9 @@ final class LobbyAssetsAndLogoEffects {
           GameMenuOption.sceneWidgetState0022.rgbSpriteArrayState0035 = TileSpriteRenderer.useFullSpriteBounds((byte) 126, InterfaceSpriteThemeBuilder.loadRgbSpriteFramesByName(112, resourceArchiveArgument2, "lobby", "tab_mouseover"));
           GameMenuOption.sceneWidgetState0022.rgbSpriteArrayState0032 = rgbSpriteArrayLocal34;
           TileSpriteAssets.sceneWidgetState0026 = new SceneWidget(0L, (SceneWidget) null);
-          TileSpriteAssets.sceneWidgetState0026.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(-1, -20982, 3, 206, 1127256, 1856141);
+          TileSpriteAssets.sceneWidgetState0026.rgbSpriteArrayState0033 = RichTextLayout.buildGradientNineSliceFrame(-1, -20982, 3, 206, 1127256, 1856141);
           DelayedInboundPacket.sceneWidgetState0005 = new SceneWidget(0L, (SceneWidget) null);
-          DelayedInboundPacket.sceneWidgetState0005.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(-1, -20982, 3, 290, 6052956, 11579568);
+          DelayedInboundPacket.sceneWidgetState0005.rgbSpriteArrayState0033 = RichTextLayout.buildGradientNineSliceFrame(-1, -20982, 3, 290, 6052956, 11579568);
           ContactListState.sceneWidgetState0015 = new SceneWidget(0L, sceneWidgetLocal35);
           ContactListState.sceneWidgetState0015.integerState0913 = 1;
           ContactListState.sceneWidgetState0015.integerState0884 = 1;

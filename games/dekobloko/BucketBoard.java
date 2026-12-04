@@ -825,7 +825,7 @@ final class BucketBoard {
         }
     }
 
-    private final boolean computeBoolean0986(int integerArgument1, int integerArgument2) {
+    private final boolean isFiveTileTwoByThreeShape(int integerArgument1, int integerArgument2) {
         int stackIntegerLocal1 = 0;
         int stackIntegerLocal2 = 0;
         int integerLocal3;
@@ -1134,7 +1134,7 @@ final class BucketBoard {
                       if (this.areMarkedTilesTShaped(-101, integerLocal18)) {
                         InterfaceSpriteThemeBuilder.booleanState0010 = true;
                       }
-                      if (this.computeBoolean0986(integerLocal18, -15303)) {
+                      if (this.isFiveTileTwoByThreeShape(integerLocal18, -15303)) {
                         NanoFrameTimer.booleanState0029 = true;
                       }
                       if (this.doMarkedTilesSpanBoardHeight(integerLocal18, -1)) {
@@ -1285,7 +1285,7 @@ final class BucketBoard {
                   if (this.areMarkedTilesTShaped(-101, integerLocal18)) {
                     InterfaceSpriteThemeBuilder.booleanState0010 = true;
                   }
-                  if (this.computeBoolean0986(integerLocal18, -15303)) {
+                  if (this.isFiveTileTwoByThreeShape(integerLocal18, -15303)) {
                     NanoFrameTimer.booleanState0029 = true;
                   }
                   if (this.doMarkedTilesSpanBoardHeight(integerLocal18, -1)) {
@@ -2132,7 +2132,7 @@ final class BucketBoard {
           EditableTextField.bitmapFontState0019 = bitmapFontArgument3;
           LobbyLabelsAndMode.integerState0568 = integerArgument4;
           ClientThemeSetup.bitmapFontState0005 = bitmapFontArgument1;
-          NetworkArchiveRequest.performAction1247(31004, SoftwareRaster.integerState0285 / 2, SoftwareRaster.integerState0284 / 2);
+          NetworkArchiveRequest.setNoticePanelCenter(31004, SoftwareRaster.integerState0285 / 2, SoftwareRaster.integerState0284 / 2);
           LobbyListPane.performAction1460(bitmapFontArgument3.integerState0517, bitmapFontArgument1.integerState0523 + bitmapFontArgument1.integerState0517, (byte) -91, bitmapFontArgument1.integerState0517, bitmapFontArgument3.integerState0517 + bitmapFontArgument3.integerState0523);
           if (!booleanArgument2) {
             stringState0336 = (String) null;
@@ -2403,7 +2403,7 @@ final class BucketBoard {
           return;
         }
         if (booleanArgument1) {
-          discarded$0 = this.computeBoolean0986(61, 75);
+          discarded$0 = this.isFiveTileTwoByThreeShape(61, 75);
         }
         if ((this.horizontalParity | this.verticalParity) != 0) {
           this.horizontalParity = -this.horizontalParity;

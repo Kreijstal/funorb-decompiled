@@ -191,7 +191,7 @@ final class WidgetStateStyle {
         this.integerState0764 = 0;
     }
 
-    final static int computeInteger1545(String stringArgument1, boolean booleanArgument2, String stringArgument3, byte byteArgument4, int integerArgument5, boolean booleanArgument6) {
+    final static int pollGameLoginRequest(String stringArgument1, boolean booleanArgument2, String stringArgument3, byte byteArgument4, int integerArgument5, boolean booleanArgument6) {
         try {
           int stackIntegerLocal1 = 0;
           int stackIntegerLocal2 = 0;

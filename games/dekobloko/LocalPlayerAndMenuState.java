@@ -15,18 +15,18 @@ final class LocalPlayerAndMenuState {
         DiscardPromptAndLobbyOptions.integerState0396 = DiscardPromptAndLobbyOptions.integerState0396 + 1;
         if (DiscardPromptAndLobbyOptions.integerState0396 >= 140) {
           DiscardPromptAndLobbyOptions.integerState0396 = 0;
-          StartupArchiveLoadQueue.performAction0199((byte) 71);
+          StartupArchiveLoadQueue.advanceGuideBounceAnimation((byte) 71);
           if (0 == DiscardPromptAndLobbyOptions.integerState0396 % 20) {
-            TileSpriteRenderer.performAction0247(true);
+            TileSpriteRenderer.resetGuideBounceAnimation(true);
             return;
           }
           return;
         }
-        StartupArchiveLoadQueue.performAction0199((byte) 71);
+        StartupArchiveLoadQueue.advanceGuideBounceAnimation((byte) 71);
         if (0 != DiscardPromptAndLobbyOptions.integerState0396 % 20) {
           return;
         }
-        TileSpriteRenderer.performAction0247(true);
+        TileSpriteRenderer.resetGuideBounceAnimation(true);
     }
 
     final static void resetChatRateLimiter(byte byteArgument1) {

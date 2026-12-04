@@ -20,7 +20,7 @@ abstract class ByteStorage {
 
     abstract byte[] getBytes(int integerArgument1);
 
-    final static void performAction1061(int integerArgument1, int integerArgument2, byte byteArgument3, NineSliceSprite mixedSupport015Argument4, int integerArgument5, NineSliceSprite mixedSupport015Argument6) {
+    final static void configureDialogButtonFrames(int integerArgument1, int integerArgument2, byte byteArgument3, NineSliceSprite mixedSupport015Argument4, int integerArgument5, NineSliceSprite mixedSupport015Argument6) {
         try {
           if (byteArgument3 >= 0) {
             ByteStorage.popRasterState((byte) 1);
@@ -39,7 +39,7 @@ abstract class ByteStorage {
         RasterStateSnapshot mixedSupport144Local1 = null;
         if (byteArgument1 != -5) {
           NineSliceSprite mixedSupport015Local2 = (NineSliceSprite) null;
-          ByteStorage.performAction1061(-94, -9, (byte) -115, (NineSliceSprite) null, -10, (NineSliceSprite) null);
+          ByteStorage.configureDialogButtonFrames(-94, -9, (byte) -115, (NineSliceSprite) null, -10, (NineSliceSprite) null);
           mixedSupport144Local1 = (RasterStateSnapshot) (ChatAndSpriteSupport.nodeDequeState0005.removeFirst(byteArgument1 ^ 113));
           if (mixedSupport144Local1 == null) {
             throw new IllegalStateException();

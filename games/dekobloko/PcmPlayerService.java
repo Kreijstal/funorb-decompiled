@@ -153,7 +153,7 @@ final class PcmPlayerService implements Runnable {
         if (integerLocal11 > integerLocal7) {
           integerLocal7 = integerLocal11;
         }
-        integerLocal12 = SceneWidget.renderingSupport009State0007.stringWidth(AccountFormSupport.computeString0577(-127, booleanArgument2, booleanArgument3, booleanArgument1));
+        integerLocal12 = SceneWidget.renderingSupport009State0007.stringWidth(AccountFormSupport.getSaveResultsRequirementText(-127, booleanArgument2, booleanArgument3, booleanArgument1));
         if (integerLocal7 < integerLocal12) {
           integerLocal7 = integerLocal12;
         }

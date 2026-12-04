@@ -22,11 +22,11 @@ final class Js5ArchiveManager {
         }
     }
 
-    final static int computeInteger1098(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4) {
+    final static int pollAccountDialogAction(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4) {
         if (integerArgument1 != 255) {
           return -17;
         }
-        return QuickChatParameterKind.computeInteger1383((byte) 57);
+        return QuickChatParameterKind.pollAccountFormInput((byte) 57);
     }
 
     final boolean pollMasterIndex(boolean booleanArgument1) {
@@ -145,7 +145,7 @@ final class Js5ArchiveManager {
     }
 
     final static void performAction1102(int integerArgument1) {
-        AccountCreationResultPanel.performAction1819(114);
+        AccountCreationResultPanel.resetAccountFlowState(114);
         if (integerArgument1 != -5) {
           byteArrayState0017 = (byte[]) null;
         }

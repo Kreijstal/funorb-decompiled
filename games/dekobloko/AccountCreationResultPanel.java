@@ -21,7 +21,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         }
         if (this.booleanState0011 &&
           !this.booleanState0225) {
-          mixedSupport016Local1 = PcmResampler.computeMixedSupport0160782(13);
+          mixedSupport016Local1 = PcmResampler.takeAccountCreationResult(13);
           if (mixedSupport016Local1 != null) {
             this.showAccountCreationResult(false, mixedSupport016Local1, false);
           }
@@ -29,7 +29,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         return super.advanceDialogAnimation((byte) 117);
     }
 
-    final static void performAction1819(int integerArgument1) {
+    final static void resetAccountFlowState(int integerArgument1) {
         AbuseReportPanel.booleanState0113 = false;
         int integerLocal1 = -22 % ((-14 - integerArgument1) / 35);
         BirthDateInput.booleanState0198 = false;
@@ -54,7 +54,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         }
     }
 
-    final static void performAction1814(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4, boolean booleanArgument5, String stringArgument6) {
+    final static void showClientMessageDialog(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4, boolean booleanArgument5, String stringArgument6) {
         RgbSprite rgbSpriteLocal1 = null;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -97,7 +97,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (!booleanArgument1) {
-            AccountCreationResultPanel.performAction1819(92);
+            AccountCreationResultPanel.resetAccountFlowState(92);
           }
           while (true) {
             asyncTaskLocal1 = platformServiceArgument3.requestExitFullscreen(75254128, frameArgument2);
@@ -268,7 +268,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         mixedSupport116State0004 = null;
     }
 
-    final static boolean computeBoolean1820(int integerArgument1) {
+    final static boolean hasActiveExtraCanvas(int integerArgument1) {
         boolean stackBooleanLocal1 = false;
         if (integerArgument1 <= 17) {
           return true;

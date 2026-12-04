@@ -29,7 +29,7 @@ final class LobbyOptionAndOverlaySupport {
         if (integerArgument3 <= 39) {
           return;
         }
-        TileSpriteRenderer.performAction0248(booleanArgument1, 91);
+        TileSpriteRenderer.drawRootInterface(booleanArgument1, 91);
     }
 
     final static void performAction1630(int integerArgument1, boolean booleanArgument2, boolean booleanArgument3, int integerArgument4) {

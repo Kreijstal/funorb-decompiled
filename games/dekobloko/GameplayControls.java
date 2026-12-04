@@ -402,7 +402,7 @@ final class GameplayControls {
           stackIntegerLocal1 = (StandardContentDialog.isOfflineMode(-30146)) ? 0 : 1;
           integerLocal2 = stackIntegerLocal1;
           stringLocal3 = ChatFilterAndMembershipState.stringState0478;
-          AccountCreationResultPanel.performAction1814(integerLocal2, -118, false, 1, booleanArgument1, stringLocal3);
+          AccountCreationResultPanel.showClientMessageDialog(integerLocal2, -118, false, 1, booleanArgument1, stringLocal3);
           frameRemainderLocal4 = false;
         }
         else {

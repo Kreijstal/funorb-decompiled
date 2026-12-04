@@ -325,7 +325,7 @@ class UiComponent extends HashNode {
         if (null != ClientNoticeAndOverlaySupport.stringState0552) {
           stringLocal1 = ClientNoticeAndOverlaySupport.stringState0552;
           String stringLocal2 = stringLocal1;
-          ContextualClientException.performAction0763((byte) 107, NodeHashTableIterator.substituteIndexedPlaceholders(117, PlayerMenuAndTooltipSupport.stringState0517, new String[]{stringLocal1}));
+          ContextualClientException.showLobbyMessagePopup((byte) 107, NodeHashTableIterator.substituteIndexedPlaceholders(117, PlayerMenuAndTooltipSupport.stringState0517, new String[]{stringLocal1}));
           ClientNoticeAndOverlaySupport.stringState0552 = null;
         }
         if (integerArgument1 <= 99) {

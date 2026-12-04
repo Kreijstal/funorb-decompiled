@@ -157,7 +157,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
         }
     }
 
-    final static int computeInteger1290(boolean booleanArgument1, int integerArgument2, LoginCredentials loginCredentialsArgument3, int integerArgument4, int integerArgument5, LoginCredentials loginCredentialsArgument6, String stringArgument7) {
+    final static int pollAccountCreationOrValidation(boolean booleanArgument1, int integerArgument2, LoginCredentials loginCredentialsArgument3, int integerArgument4, int integerArgument5, LoginCredentials loginCredentialsArgument6, String stringArgument7) {
         int integerLocal1 = 0;
         int stackIntegerLocal2 = 0;
         PacketBuffer stackPacketBufferLocal3 = null;
@@ -253,7 +253,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               ObjectCacheEntry.packetBufferState0008.writeNullCircumfixedString(8, stringLocal31);
               ObjectCacheEntry.packetBufferState0008.writeNullCircumfixedString(8, stringLocal24);
               charSequenceLocal33 = (CharSequence) ((Object) stringArgument7);
-              ObjectCacheEntry.packetBufferState0008.writeNullCircumfixedString(8, StatefulWidgetPainter.computeString0102(charSequenceLocal33, 65));
+              ObjectCacheEntry.packetBufferState0008.writeNullCircumfixedString(8, StatefulWidgetPainter.normalizeRegistrationPassword(charSequenceLocal33, 65));
               ObjectCacheEntry.packetBufferState0008.writeShort(-1, integerArgument5);
               ObjectCacheEntry.packetBufferState0008.writeByte(true, integerArgument2);
               ObjectCacheEntry.packetBufferState0008.writeByte(true, integerLocal25);

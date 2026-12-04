@@ -104,7 +104,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         if (byteArgument1 != -35) {
           AccountRegistrationPanel.updateBottomChatPanel(-18, false, -28, 107);
         }
-        return SecondaryNodeHashTable.computeBoolean1118(this.uiComponentPart021State0005.stringState0078, (byte) 123, this, this.uiComponentPart009State0001.booleanState0034, integerLocal1, this.uiComponentPart021State0002.stringState0078, this.uiComponentPart021State0007.stringState0078);
+        return SecondaryNodeHashTable.beginAccountCreation(this.uiComponentPart021State0005.stringState0078, (byte) 123, this, this.uiComponentPart009State0001.booleanState0034, integerLocal1, this.uiComponentPart021State0002.stringState0078, this.uiComponentPart021State0007.stringState0078);
     }
 
     final static boolean containsEnabledOption(byte byteArgument1, int[] integerArrayArgument2) {
@@ -436,13 +436,13 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
         integerLocal1 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (0 == integerArgument4) {
-            LoginCredentials.performAction0792(true, "terms.ws");
+            LoginCredentials.setPendingBrowserPage(true, "terms.ws");
           } else {
             if (1 == integerArgument4) {
-              LoginCredentials.performAction0792(true, "privacy.ws");
+              LoginCredentials.setPendingBrowserPage(true, "privacy.ws");
             } else {
               if (2 == integerArgument4) {
-                LoginCredentials.performAction0792(true, "conduct.ws");
+                LoginCredentials.setPendingBrowserPage(true, "conduct.ws");
               }
             }
           }

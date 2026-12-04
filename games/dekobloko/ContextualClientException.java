@@ -38,7 +38,7 @@ final class ContextualClientException extends RuntimeException {
           LocalIdentityAndFriendsPanel.sceneWidgetState0068.setBoundsAndResetScroll(integerLocal1, 0, 0, integerArgument1, 0);
           integerLocal4 = 5 + (integerArgument6 + integerLocal2);
           FullscreenStatusDialog.sceneWidgetState0052.setBoundsAndResetScroll(integerLocal1, 0, integerArgument1, integerLocal4, 0);
-          FullscreenStatusDialog.sceneWidgetState0052.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(2105376, -20982, 3, FullscreenStatusDialog.sceneWidgetState0052.integerState0915, 8421504, 11579568);
+          FullscreenStatusDialog.sceneWidgetState0052.rgbSpriteArrayState0033 = RichTextLayout.buildGradientNineSliceFrame(2105376, -20982, 3, FullscreenStatusDialog.sceneWidgetState0052.integerState0915, 8421504, 11579568);
           integerLocal4 = integerLocal4 + integerArgument1;
           AccountRegistrationPanel.sceneWidgetState0116.setBoundsAndResetScroll(integerLocal1, 0, -(integerLocal4 / 2) + integerArgument2, integerLocal4, -(integerLocal1 / 2) + integerArgument5);
         } catch (RuntimeException runtimeException) {
@@ -56,7 +56,7 @@ final class ContextualClientException extends RuntimeException {
         }
     }
 
-    final static void performAction0763(byte byteArgument1, String stringArgument2) {
+    final static void showLobbyMessagePopup(byte byteArgument1, String stringArgument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -70,7 +70,7 @@ final class ContextualClientException extends RuntimeException {
           integerLocal3 = GameMenuAndAccountSupport.sceneWidgetState0024.bitmapFontState0020.textHeight(stringArgument2, 272, GameMenuAndAccountSupport.sceneWidgetState0024.integerState0908);
           integerLocal4 = 7 + integerLocal2 / 2 + (-110 - integerLocal3 / 2);
           TabbedPane.sceneWidgetState0115.setBoundsAndResetScroll(320, 0, integerLocal4, -(integerLocal4 * 2) - 120 + integerLocal2, (integerLocal1 - 320) / 2);
-          TabbedPane.sceneWidgetState0115.rgbSpriteArrayState0033 = RichTextLayout.computeRgbSpriteArray0390(2105376, -20982, 3, TabbedPane.sceneWidgetState0115.integerState0915, 8421504, 11579568);
+          TabbedPane.sceneWidgetState0115.rgbSpriteArrayState0033 = RichTextLayout.buildGradientNineSliceFrame(2105376, -20982, 3, TabbedPane.sceneWidgetState0115.integerState0915, 8421504, 11579568);
           GameMenuAndAccountSupport.sceneWidgetState0024.setBoundsAndResetScroll(TabbedPane.sceneWidgetState0115.integerState0896 - 24 - 24, 0, 16, TabbedPane.sceneWidgetState0115.integerState0915 - 20 - 24, 24);
           UiComponent.sceneWidgetState0009.setBoundsAndResetScroll(80, 0, -44 + TabbedPane.sceneWidgetState0115.integerState0915, 24, 120);
         } catch (RuntimeException runtimeException) {

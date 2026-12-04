@@ -9,7 +9,7 @@ final class QuickChatPhraseArchive {
     static DefaultTextWidgetRenderer mixedSupport001State0001;
     static int integerState0759;
 
-    final static int computeInteger1536(LoginCredentials loginCredentialsArgument1, LoginCredentials loginCredentialsArgument2, int integerArgument3) {
+    final static int pollAccountDetailsValidation(LoginCredentials loginCredentialsArgument1, LoginCredentials loginCredentialsArgument2, int integerArgument3) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         String stringLocal3 = null;
@@ -23,7 +23,7 @@ final class QuickChatPhraseArchive {
         try {
           integerLocal1 = -118 / ((-48 - integerArgument3) / 32);
           stringLocal3 = (String) null;
-          stackIntegerLocal4 = NetworkArchiveRequestManager.computeInteger1290(false, 0, loginCredentialsArgument1, 100, 0, loginCredentialsArgument2, (String) null);
+          stackIntegerLocal4 = NetworkArchiveRequestManager.pollAccountCreationOrValidation(false, 0, loginCredentialsArgument1, 100, 0, loginCredentialsArgument2, (String) null);
           return stackIntegerLocal4;
         } catch (java.lang.RuntimeException caughtParameterLocal11) {
           caughtExceptionLocal10 = caughtParameterLocal11;
