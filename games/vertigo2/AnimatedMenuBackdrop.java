@@ -12,7 +12,7 @@ final class AnimatedMenuBackdrop {
     private int[][] field_g;
     static String[][] field_f;
 
-    final static Sprite b(int param0, String param1) {
+    final static Sprite createDecoratedLevelLabelSprite(int param0, String param1) {
         int var13_int = 0;
         int var17 = 0;
         int stackIn_6_0 = 0;
@@ -158,7 +158,7 @@ final class AnimatedMenuBackdrop {
         }
     }
 
-    final static void a(boolean param0, int param1, boolean param2, int param3) {
+    final static void updateRatedMatchmakingPanel(boolean param0, int param1, boolean param2, int param3) {
         int stackIn_11_0 = 0;
         String stackIn_25_0 = null;
         UiPanel stackIn_36_0 = null;
@@ -357,7 +357,7 @@ final class AnimatedMenuBackdrop {
               if (!EmailLocalPartValidation.field_q) {
                 AccountRegistrationPanel.b(-128, param3);
               } else {
-                GameOverlayResources.a(param3, true);
+                GameOverlayResources.sendCancelRatedMatchSearch(param3, true);
               }
             }
             LabeledWidgetContainer.a(false, param3, true, MultiplayerRejectionOverlayState.field_d);
@@ -730,7 +730,7 @@ final class AnimatedMenuBackdrop {
           }
           if (param3 <= 72) {
             var5 = (String) null;
-            AnimatedMenuBackdrop.b(-122, (String) null);
+            AnimatedMenuBackdrop.createDecoratedLevelLabelSprite(-122, (String) null);
           }
           stackIn_6_0 = ArchiveSourceManager.a((byte) -116);
           return stackIn_6_0;

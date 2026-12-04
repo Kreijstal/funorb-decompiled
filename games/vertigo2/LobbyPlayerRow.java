@@ -24,7 +24,7 @@ final class LobbyPlayerRow extends UiPanel {
     int field_Rb;
     long field_Pb;
 
-    final boolean k(int param0) {
+    final boolean isLobbyActionUnavailable(int param0) {
         if (param0 != 15) {
           this.field_Nb = (UiPanel) null;
         }
@@ -169,7 +169,7 @@ final class LobbyPlayerRow extends UiPanel {
           TriangleRasterizer.useRasterClip();
           SoftwareRasterizer.clearRaster();
           BumpLightingTextureFilter.field_F = 0;
-          NormalMapTextureFilter.h(-105);
+          NormalMapTextureFilter.renderStartupLogoMeshes(-105);
           var2 = var1.copy();
           for (var3 = 0; var3 < 15; var3++) {
             var2.drawSilhouette(-2, -2, 16777215);

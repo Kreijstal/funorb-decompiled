@@ -56,7 +56,7 @@ final class IntrusiveNodeHashTable {
           LevelTile.field_j = new int[var3][];
           GameKeyHandler.field_b = new SoftwareMesh[var3];
           for (var4 = 0; var3 > var4; var4++) {
-            GameKeyHandler.field_b[var4] = BoxBlurTextureFilter.a(var8, true);
+            GameKeyHandler.field_b[var4] = BoxBlurTextureFilter.decodeStartupLogoMesh(var8, true);
           }
           var10.endBitAccess((byte) -71);
           var9 = 0;

@@ -21,7 +21,7 @@ final class LinearRemapTextureFilter extends TextureOperator {
         this.field_z = this.field_F - this.field_C;
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4, int param5) {
+    final static void fillClippedEllipse(int param0, int param1, int param2, byte param3, int param4, int param5) {
         if (param0 == param4) {
           ChatMenuActions.a(param5, param1, param2, 11, param4);
           return;
@@ -151,7 +151,7 @@ final class LinearRemapTextureFilter extends TextureOperator {
         FullscreenStatusDialog.field_Y = 0;
     }
 
-    final static void a(MusicTrack param0, boolean param1, int param2) {
+    final static void playClientMusicTrack(MusicTrack param0, boolean param1, int param2) {
         try {
           ChatMenuActions.a(param0, (byte) -123, param1, 256);
           if (param2 != 4) {

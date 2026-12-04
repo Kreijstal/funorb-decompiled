@@ -459,7 +459,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
                 scanLoop3: while (true) {
                   boolean decompiledFrameRemainder0 = true;
                   if (var18_ref != null) {
-                    stackOut_107_0 = var18_ref.k(param3 + 15);
+                    stackOut_107_0 = var18_ref.isLobbyActionUnavailable(param3 + 15);
                     stackIn_126_0 = stackOut_107_0 ? 1 : 0;
                     stackIn_108_0 = stackOut_107_0;
                     if (var19 != 0) {

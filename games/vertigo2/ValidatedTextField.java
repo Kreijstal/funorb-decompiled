@@ -84,7 +84,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static int b(int param0, byte param1) {
+    final static int getUnmodifiedResultValue(int param0, byte param1) {
         if (param1 != 48) {
           field_U = -18;
           return param0;
@@ -190,7 +190,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           QuickChatPhraseArchive.setMenuTextOffsets(MenuProjectionAndPointerState.field_d, -4765, PacketBuffer.field_n - (-this.width + this.field_V));
           return this.field_q;
         }
-        ValidatedTextField.b(-110, (byte) -108);
+        ValidatedTextField.getUnmodifiedResultValue(-110, (byte) -108);
         QuickChatPhraseArchive.setMenuTextOffsets(MenuProjectionAndPointerState.field_d, -4765, PacketBuffer.field_n - (-this.width + this.field_V));
         return this.field_q;
     }

@@ -304,7 +304,7 @@ final class ColorGradientTextureFilter extends TextureOperator {
         if (param2 != 915) {
           return true;
         }
-        return AccountServiceResult.a(param1, (byte) 63, param0, param3);
+        return AccountServiceResult.handleChatKeyboardInput(param1, (byte) 63, param0, param3);
     }
 
     final void decodeTextureParameter(byte param0, int param1, PacketBuffer param2) {

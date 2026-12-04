@@ -17,7 +17,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return IncomingPlayerInputBatch.getFriendsListRowsWidget(-126);
     }
 
-    final static boolean a(int param0, int param1, int param2) {
+    final static boolean handleQuickChatMenuKey(int param0, int param1, int param2) {
         if (param0 != 31077) {
           return true;
         }
@@ -38,7 +38,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return false;
     }
 
-    final static void a(int param0, int param1, int param2, byte param3) {
+    final static void setChatChannelFilter(int param0, int param1, int param2, byte param3) {
         if (param3 < 47) {
           return;
         }

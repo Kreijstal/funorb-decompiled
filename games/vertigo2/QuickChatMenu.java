@@ -246,7 +246,7 @@ final class QuickChatMenu extends UiPanel {
             this.setExpansionTicks(0, 0);
             this.field_Ub = param0;
             this.field_Ib = this.field_Wb[this.field_Ub];
-            NormalMapTextureFilter.a(this.field_Ib, -1);
+            NormalMapTextureFilter.attachQuickChatSubmenu(this.field_Ib, -1);
             this.field_Ib.setExpansionTicks(0, 12);
           } else {
             if (this.field_Ob[param0] == -1) {
@@ -260,7 +260,7 @@ final class QuickChatMenu extends UiPanel {
                 var6 = 1;
               }
               if (ArchiveProvider.getChatChannelVisibility(0, var6) == 2) {
-                SecondaryNodeDequeIterator.a(var6, 1, param3, (byte) 119);
+                SecondaryNodeDequeIterator.setChatChannelFilter(var6, 1, param3, (byte) 119);
               }
               var8 = (String) null;
               ChatPacketAndOverlaySupport.writeChatMessagePacket(TextureMaterialProperties.field_g, GameOverlayResources.field_b, 47, (String) null, param1, var5);

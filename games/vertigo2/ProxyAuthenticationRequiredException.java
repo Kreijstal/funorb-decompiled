@@ -44,7 +44,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           ContactNamePrompt.field_Lb.drawContextMenu(param1, -64);
           BezierTexturePrimitive.a(3206, param1);
           if (WeaveTextureFilter.field_z == null) {
-            CellularNoiseTextureFilter.a(param1, (byte) -110);
+            CellularNoiseTextureFilter.drawActiveChatOverlay(param1, (byte) -110);
             if (param0 == 53) {
               return;
             }
@@ -52,7 +52,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
             return;
           }
           WeaveTextureFilter.field_z.drawWidgetAtYOffset(param1, 0);
-          CellularNoiseTextureFilter.a(param1, (byte) -110);
+          CellularNoiseTextureFilter.drawActiveChatOverlay(param1, (byte) -110);
           if (param0 != 53) {
             field_g = (BufferedRandomAccessFile[]) null;
             return;
@@ -62,14 +62,14 @@ final class ProxyAuthenticationRequiredException extends IOException {
         BezierTexturePrimitive.a(3206, param1);
         if (WeaveTextureFilter.field_z != null) {
           WeaveTextureFilter.field_z.drawWidgetAtYOffset(param1, 0);
-          CellularNoiseTextureFilter.a(param1, (byte) -110);
+          CellularNoiseTextureFilter.drawActiveChatOverlay(param1, (byte) -110);
           if (param0 == 53) {
             return;
           }
           field_g = (BufferedRandomAccessFile[]) null;
           return;
         }
-        CellularNoiseTextureFilter.a(param1, (byte) -110);
+        CellularNoiseTextureFilter.drawActiveChatOverlay(param1, (byte) -110);
         if (param0 == 53) {
           return;
         }

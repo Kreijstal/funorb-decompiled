@@ -61,12 +61,12 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         }
     }
 
-    final static java.awt.Container a(byte param0) {
+    final static java.awt.Container getCanvasHostContainer(byte param0) {
         if (RetryAndFullscreenState.field_k != null) {
           return (java.awt.Container) ((Object) RetryAndFullscreenState.field_k);
         }
         if (param0 <= 83) {
-          CrossfadingMidiPcmStream.a((byte) -30);
+          CrossfadingMidiPcmStream.getCanvasHostContainer((byte) -30);
         }
         return (java.awt.Container) ((Object) LoginPanel.getActiveApplet((byte) 116));
     }
@@ -82,7 +82,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     private final void configureSynthesizer(int param0, int param1, MidiPcmStream param2, int param3) {
         try {
           param2.setChannelGain(param1, param0, (byte) -61);
-          param2.c((byte) 119, param3);
+          param2.setMidiClockScale((byte) 119, param3);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "fk.E(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -390,7 +390,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         if (param0 > -126) {
           return (Sprite[]) null;
         }
-        return LobbyLayoutAndPacketState.a((byte) -123, param1, 1, param2);
+        return LobbyLayoutAndPacketState.createSolidNineSliceFrame((byte) -123, param1, 1, param2);
     }
 
     final synchronized void skipFrames(int param0) {

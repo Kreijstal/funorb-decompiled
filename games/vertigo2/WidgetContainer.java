@@ -548,7 +548,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void b(boolean param0, int param1, int param2, int param3) {
+    final static void updateQuickChatMenu(boolean param0, int param1, int param2, int param3) {
         int var4;
         int var5;
         if (!BufferedSocket.field_a) {

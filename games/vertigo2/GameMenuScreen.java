@@ -1448,7 +1448,7 @@ final class GameMenuScreen {
                         if (this.field_a.isLeftPressed(-101) &&
                           0 < DelegatingCanvas.field_e) {
                           var7 = 1;
-                          EmailFormatValidator.d((byte) -94);
+                          EmailFormatValidator.decreaseSoundEffectVolume((byte) -94);
                         }
                         if (this.field_a.isRightPressed(-98) &&
                           DelegatingCanvas.field_e < 256) {

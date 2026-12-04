@@ -30,7 +30,7 @@ final class FixedPointTrigAndRasterSupport {
         return -96;
     }
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4, int param5) {
+    final static void drawClippedRasterLine(int param0, int param1, byte param2, int param3, int param4, int param5) {
         int var6;
         int var7;
         int var8;
@@ -258,7 +258,7 @@ final class FixedPointTrigAndRasterSupport {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void fillClippedBorderedEllipse(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         if (param1 == param7) {
           CampaignProgressUpdate.a(param5, param6, (byte) 121, param0, param3, param7, param2);
           return;

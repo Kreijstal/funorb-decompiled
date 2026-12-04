@@ -736,7 +736,7 @@ final class MenuSelectionCursor {
           var7 = param1 - param0;
           if (var7 == 0) {
             if (var6_int != 0) {
-              DisplayNameAndLobbySupport.a(param0, (byte) -86, param4, param5, param2);
+              DisplayNameAndLobbySupport.fillRasterColumn(param0, (byte) -86, param4, param5, param2);
             }
             return;
           }

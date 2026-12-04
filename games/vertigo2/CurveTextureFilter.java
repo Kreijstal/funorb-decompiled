@@ -34,7 +34,7 @@ final class CurveTextureFilter extends TextureOperator {
         try {
           var4 = (CampaignScoreSubmission) (ClientWidgetTheme.field_i.beginBackward((byte) 100));
           while (var4 != null) {
-            ProxySocketConnector.a(param0, 126, var4);
+            ProxySocketConnector.writeHighscoreSubmissionPacket(param0, 126, var4);
             var4 = (CampaignScoreSubmission) (ClientWidgetTheme.field_i.nextBackward(40));
           }
           var5 = (LeaderboardRequest) (ModelAnimationPlayer.field_i.beginBackward((byte) 100));

@@ -51,7 +51,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
         }
     }
 
-    final static boolean a(int param0, byte param1) {
+    final static boolean pollGamePacketBytes(int param0, byte param1) {
         try {
           int var2_int = 0;
           Throwable decompiledCaughtException = null;
@@ -90,7 +90,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
             TileTextureFilter.b((byte) 114);
           }
           if (param1 != -104) {
-            AccountNameLoginRequest.a(-128, -125);
+            AccountNameLoginRequest.updateStartupLogoPieceTransform(-128, -125);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {
@@ -107,7 +107,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
         return MatchingFieldValidator.field_n;
     }
 
-    final static void a(int param0, int param1) {
+    final static void updateStartupLogoPieceTransform(int param0, int param1) {
         int var2;
         int var3;
         int var4;
@@ -129,7 +129,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
           var2 = var3 * var3 * 8192 / 1100;
         }
         if (param1 != -3797) {
-          AccountNameLoginRequest.a(-62, -13);
+          AccountNameLoginRequest.updateStartupLogoPieceTransform(-62, -13);
         }
         var4 = 1;
         var5 = 0;
@@ -182,7 +182,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
         field_i = null;
         field_f = null;
         if (param0 < 113) {
-          AccountNameLoginRequest.a(-58, -80);
+          AccountNameLoginRequest.updateStartupLogoPieceTransform(-58, -80);
         }
     }
 

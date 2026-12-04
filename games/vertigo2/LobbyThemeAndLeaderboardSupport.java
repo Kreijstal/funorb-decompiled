@@ -40,7 +40,7 @@ final class LobbyThemeAndLeaderboardSupport {
           OutgoingPlayerInputQueue.field_f = param0;
           ReflectionCheckRequest.field_s = param15;
           DiskCacheWorker.a(param17, param3, param4, param18, (byte) 89);
-          MonochromeImageRowCache.a(param12, (byte) -122, param19, param9);
+          MonochromeImageRowCache.checkLobbyThemeInitializationGuard(param12, (byte) -122, param19, param9);
           QuickChatAndAccountResources.configureMenuFrameLayout((byte) 107, param6, param2, param1, param7, param8);
           DateInputWidget.configureMenuAnchor(param11, param16, (byte) 122);
           FrameTimer.a((byte) -113, param5, param14, param13);

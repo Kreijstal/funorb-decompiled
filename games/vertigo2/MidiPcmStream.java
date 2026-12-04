@@ -210,7 +210,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawRoundedPanelBackdrop(int param0, int param1, int param2, int param3, int param4) {
         Sprite var5 = new Sprite(param2, param1);
         int[] var6 = SoftwareRasterizer.field_l;
         int var7 = SoftwareRasterizer.field_e;
@@ -222,7 +222,7 @@ final class MidiPcmStream extends PcmStream {
         var5.draw(param0, param4);
     }
 
-    final static void a(boolean param0, int param1, byte param2, MusicTrack param3, boolean param4, int param5) {
+    final static void queueClientMidiTrackSwitch(boolean param0, int param1, byte param2, MusicTrack param3, boolean param4, int param5) {
         Object var6 = null;
         int var7 = 0;
         RuntimeException stackIn_15_0 = null;
@@ -239,7 +239,7 @@ final class MidiPcmStream extends PcmStream {
             }
             GameMenuScreen.field_e = param3;
             if (GameMenuScreen.field_e != null) {
-              WeightedCacheEntry.field_v.a(param5, param1, true, param4, param0, GameMenuScreen.field_e);
+              WeightedCacheEntry.field_v.scheduleMidiTrackSwitch(param5, param1, true, param4, param0, GameMenuScreen.field_e);
             }
           }
           return;
@@ -393,7 +393,7 @@ final class MidiPcmStream extends PcmStream {
           if (var8 == 0) {
             param1.field_J.rampVolumeAndPan(param1.field_H, this.computeNoteVolume(param1, (byte) 93), this.computeNotePan(param1, 32));
             if (param4 < 104) {
-              this.c((byte) 78, -39);
+              this.setMidiClockScale((byte) 78, -39);
             }
             return false;
           }
@@ -460,7 +460,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static String h(int param0) {
+    final static String getStartupLoadingMessage(int param0) {
         if (!(WeightedCacheEntry.field_A >= param0)) {
           return CanvasInputAndMusicPatchSupport.field_g;
         }
@@ -1021,7 +1021,7 @@ final class MidiPcmStream extends PcmStream {
         return (PcmStream) ((Object) this.field_P);
     }
 
-    private final synchronized void a(int param0, int param1, boolean param2, boolean param3, boolean param4, MusicTrack param5) {
+    private final synchronized void scheduleMidiTrackSwitch(int param0, int param1, boolean param2, boolean param3, boolean param4, MusicTrack param5) {
         int var7_int = 0;
         int var8 = 0;
         if (!param2) {
@@ -1142,7 +1142,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final synchronized void c(byte param0, int param1) {
+    final synchronized void setMidiClockScale(byte param0, int param1) {
         if (param0 < 43) {
           this.allNotesOff((byte) 77, -41);
         }

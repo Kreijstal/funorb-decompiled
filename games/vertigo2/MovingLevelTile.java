@@ -443,7 +443,7 @@ final class MovingLevelTile extends LevelTile {
             MusicTrack var3 = (MusicTrack) null;
             MovingLevelTile.playMusicTrackLooped(9, (MusicTrack) null);
           }
-          LinearRemapTextureFilter.a(param1, true, 4);
+          LinearRemapTextureFilter.playClientMusicTrack(param1, true, 4);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "rn.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

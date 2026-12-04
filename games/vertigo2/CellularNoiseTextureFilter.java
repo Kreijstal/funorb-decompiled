@@ -268,7 +268,7 @@ final class CellularNoiseTextureFilter extends TextureOperator {
         return var3;
     }
 
-    final static void a(boolean param0, byte param1) {
+    final static void drawActiveChatOverlay(boolean param0, byte param1) {
         if (param1 != -110) {
           field_L = (FullscreenFocusCanvas) null;
         }
@@ -290,7 +290,7 @@ final class CellularNoiseTextureFilter extends TextureOperator {
         }
     }
 
-    private final void b(byte param0) {
+    private final void generateSeededNoiseOffsets(byte param0) {
         int var3 = 0;
         int var4 = Vertigo2.field_L ? 1 : 0;
         Random var5 = new Random((long)this.field_N);
@@ -415,7 +415,7 @@ final class CellularNoiseTextureFilter extends TextureOperator {
 
     final void finishTextureConfiguration(int param0) {
         this.field_E = ColorImageRowCache.getSeededNoisePermutation(this.field_N, (byte) 38);
-        this.b((byte) -111);
+        this.generateSeededNoiseOffsets((byte) -111);
         if (param0 >= -98) {
           BitmapFont var3 = (BitmapFont) null;
           CellularNoiseTextureFilter.wrapBalancedText(-24, (String) null, (byte) -105, (String[]) null, (BitmapFont) null);

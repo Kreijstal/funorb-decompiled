@@ -316,7 +316,7 @@ final class MatchSession {
               this.finishMatch((byte) 114, var6Lifetime1);
             }
             if (this.field_j == 3) {
-              ByteStorage.a(this.field_e, this.field_l[0].field_H, true);
+              ByteStorage.setCurrentLevelResult(this.field_e, this.field_l[0].field_H, true);
               MaskBlendTextureFilter.requestGameMenuTransition((byte) 91, false, LevelRenderer.field_n, 20);
             } else {
               this.advanceOrReloadLevel(param1 + 30093, false);

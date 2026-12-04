@@ -240,7 +240,7 @@ final class ProxySocketConnector extends SocketConnector {
           var14 = new java.net.Socket(param2, param0);
           if (param1 != 32) {
             var13 = (CampaignScoreSubmission) null;
-            ProxySocketConnector.a(72, 23, (CampaignScoreSubmission) null);
+            ProxySocketConnector.writeHighscoreSubmissionPacket(72, 23, (CampaignScoreSubmission) null);
           }
           var14.setSoTimeout(10000);
           var6 = var14.getOutputStream();
@@ -314,7 +314,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static void a(int param0, int param1, CampaignScoreSubmission param2) {
+    final static void writeHighscoreSubmissionPacket(int param0, int param1, CampaignScoreSubmission param2) {
         int var5 = 0;
         int var6 = Vertigo2.field_L ? 1 : 0;
         BitPacketBuffer var7 = LobbyRoom.field_Wb;

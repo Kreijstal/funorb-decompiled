@@ -238,7 +238,7 @@ final class TextureMaterialProperties {
             var2 = VerticalGradientTextureFilter.field_E;
           }
           if (2 == field_g &&
-            !ByteStorage.a((byte) 127)) {
+            !ByteStorage.canMessagePrivateChatRecipient((byte) 127)) {
             if (!AccountNameLoginRequest.hasFriendWithName(ToggleOptionWidget.field_Kb, (byte) -125)) {
               var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{GameOverlayResources.field_b}, RandomAccessCacheFile.field_b, param0 ^ 410);
               if (var10 != 0) {
@@ -248,7 +248,7 @@ final class TextureMaterialProperties {
               var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{GameOverlayResources.field_b}, ShapeDrawingTextureFilter.field_E, 91);
             }
             if (BufferedSocket.field_a) {
-              ByteStorage.a((byte) -114, (String) (var2), 2, (String) null, 0, (String) null);
+              ByteStorage.postLocalChatMessage((byte) -114, (String) (var2), 2, (String) null, 0, (String) null);
               LobbyThemeAndLeaderboardSupport.a(9110);
             }
           }

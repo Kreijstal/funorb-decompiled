@@ -37,7 +37,7 @@ final class AccountServiceResult {
         }
     }
 
-    final static boolean a(int param0, byte param1, int param2, int param3) {
+    final static boolean handleChatKeyboardInput(int param0, byte param1, int param2, int param3) {
         int var4;
         int stackIn_23_0 = 0;
         int stackIn_54_0 = 0;
@@ -61,7 +61,7 @@ final class AccountServiceResult {
               }
               return false;
             }
-            return SecondaryNodeDequeIterator.a(param1 ^ 31066, param0, param2);
+            return SecondaryNodeDequeIterator.handleQuickChatMenuKey(param1 ^ 31066, param0, param2);
           }
           if (!BufferedRandomAccessFile.a(-1)) {
             return false;
@@ -76,10 +76,10 @@ final class AccountServiceResult {
         } else {
           if (!MouseWheelInput.field_a) {
             if (BufferedSocket.field_a) {
-              return SecondaryNodeDequeIterator.a(param1 ^ 31066, param0, param2);
+              return SecondaryNodeDequeIterator.handleQuickChatMenuKey(param1 ^ 31066, param0, param2);
             }
             if (9 == DebouncedFieldValidator.field_f) {
-              return SecondaryNodeDequeIterator.a(param1 ^ 31066, param0, param2);
+              return SecondaryNodeDequeIterator.handleQuickChatMenuKey(param1 ^ 31066, param0, param2);
             }
             if (DebouncedFieldValidator.field_f != 10 &&
               DebouncedFieldValidator.field_f != 11) {
@@ -90,7 +90,7 @@ final class AccountServiceResult {
               }
               return false;
             }
-            return SecondaryNodeDequeIterator.a(param1 ^ 31066, param0, param2);
+            return SecondaryNodeDequeIterator.handleQuickChatMenuKey(param1 ^ 31066, param0, param2);
           }
           if (!BufferedRandomAccessFile.a(-1)) {
             return false;

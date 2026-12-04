@@ -7,7 +7,7 @@ final class BoxBlurTextureFilter extends TextureOperator {
     static String field_y;
     private int field_z;
 
-    final static SoftwareMesh a(BitPacketBuffer param0, boolean param1) {
+    final static SoftwareMesh decodeStartupLogoMesh(BitPacketBuffer param0, boolean param1) {
         int var7 = 0;
         SoftwareMesh stackIn_25_0 = null;
         RuntimeException stackIn_28_0 = null;
@@ -202,7 +202,7 @@ final class BoxBlurTextureFilter extends TextureOperator {
         return var3;
     }
 
-    final static void b(byte param0) {
+    final static void resetClientTickTiming(byte param0) {
         int var2 = 0;
         int var1_int = 0;
         int var3 = Vertigo2.field_L ? 1 : 0;
@@ -230,7 +230,7 @@ final class BoxBlurTextureFilter extends TextureOperator {
         }
     }
 
-    final static void a(byte param0, long param1, String param2) {
+    final static void selectPrivateChatRecipient(byte param0, long param1, String param2) {
         GameOverlayResources.field_b = param2;
         TextureMaterialProperties.field_g = 2;
         CharSequence var5 = (CharSequence) ((Object) param2);

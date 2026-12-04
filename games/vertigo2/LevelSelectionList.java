@@ -53,7 +53,7 @@ final class LevelSelectionList extends ScrollableListLayout {
         return (FrameTimer) ((Object) new NanoFrameTimer());
     }
 
-    final static void a(boolean param0, int param1, int param2) {
+    final static void openClientNoticeMenu(boolean param0, int param1, int param2) {
         int stackIn_29_0 = 0;
         int stackIn_32_0 = 0;
         String[] stackIn_39_0 = null;

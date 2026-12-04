@@ -24,7 +24,7 @@ abstract class SpriteState extends DualLinkNode {
         TextureMaterialProperties.field_g = 0;
     }
 
-    final static boolean i(int param0) {
+    final static boolean isClientStartupReady(int param0) {
         if (param0 != 11) {
           return false;
         }

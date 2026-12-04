@@ -9,7 +9,7 @@ final class ClientException extends RuntimeException {
     static int[] field_f;
     static String field_b;
 
-    final static void a(int param0, int param1, boolean param2, boolean param3) {
+    final static void updateLobbyMatchButtons(int param0, int param1, boolean param2, boolean param3) {
         UiPanel stackIn_9_0 = null;
         int stackIn_9_1 = 0;
         boolean stackIn_10_2 = false;
@@ -45,7 +45,7 @@ final class ClientException extends RuntimeException {
           !(QuickChatPhraseDefinition.field_y <= 0) ||
           !(HashNoiseTextureFilter.field_z < 2) &&
           UiPanel.field_eb[12])) {
-          LocalizedGameText.a((byte) -50, param1);
+          LocalizedGameText.sendRatedGameSearchRequest((byte) -50, param1);
         }
         if (FixedCapacityNodeCache.field_f.field_tb != 0) {
           if (PlayerNameAndMenuSupport.field_a.length == 1 &&
@@ -74,7 +74,7 @@ final class ClientException extends RuntimeException {
         field_c = null;
     }
 
-    final static void a(byte param0, ScrollableWidgetPane param1, boolean param2, int param3, int param4) {
+    final static void updateLobbyPlayerListRows(byte param0, ScrollableWidgetPane param1, boolean param2, int param3, int param4) {
         int var28_int = 0;
         ScrollableWidgetPane stackIn_42_0;
         int stackIn_42_1;
@@ -256,7 +256,7 @@ final class ClientException extends RuntimeException {
             }
             boolean decompiledFrameRemainder0 = true;
             var13.field_Sb.field_S = var21;
-            if (!var13.k(15)) {
+            if (!var13.isLobbyActionUnavailable(15)) {
               var24_int = 16764006;
               var25_int = 16777215;
               if (var5_int != 0 &&
@@ -363,7 +363,7 @@ final class ClientException extends RuntimeException {
               param1.field_Nb.positionWidgetBelow((byte) 8, (UiPanel) (var11), var13, 2);
             }
             if (0 != var13.field_tb &&
-              !var13.k(15)) {
+              !var13.isLobbyActionUnavailable(15)) {
               if (var13.field_Tb.field_tb == 0) {
                 if (var13.field_Lb.field_tb != 0) {
                   PacketBuffer.writeLongPayloadPacket(var13.field_Pb, param4, (byte) -128);
@@ -376,7 +376,7 @@ final class ClientException extends RuntimeException {
             }
             var11 = var13;
             if (var13.field_G) {
-              if (var13.k(15)) {
+              if (var13.isLobbyActionUnavailable(15)) {
                 var13 = (LobbyPlayerRow) (var10.nextBackward(84));
                 continue;
               }

@@ -22,7 +22,7 @@ abstract class SocketConnector {
                 if (!KaleidoscopeTextureFilter.field_C) {
                   return;
                 }
-                LevelSelectionList.a(param1, var2, param0 ^ -24272);
+                LevelSelectionList.openClientNoticeMenu(param1, var2, param0 ^ -24272);
               }
               return;
             }
@@ -31,7 +31,7 @@ abstract class SocketConnector {
               if (!KaleidoscopeTextureFilter.field_C) {
                 return;
               }
-              LevelSelectionList.a(param1, var2, param0 ^ -24272);
+              LevelSelectionList.openClientNoticeMenu(param1, var2, param0 ^ -24272);
             }
             return;
           }
@@ -47,7 +47,7 @@ abstract class SocketConnector {
               return;
             }
             if (KaleidoscopeTextureFilter.field_C) {
-              LevelSelectionList.a(param1, var2, param0 ^ -24272);
+              LevelSelectionList.openClientNoticeMenu(param1, var2, param0 ^ -24272);
             }
             return;
           }
@@ -59,7 +59,7 @@ abstract class SocketConnector {
               if (!KaleidoscopeTextureFilter.field_C) {
                 return;
               }
-              LevelSelectionList.a(param1, var2, param0 ^ -24272);
+              LevelSelectionList.openClientNoticeMenu(param1, var2, param0 ^ -24272);
             }
             return;
           }
@@ -83,7 +83,7 @@ abstract class SocketConnector {
               }
               if (DiskCacheWorker.field_m == null &&
                 KaleidoscopeTextureFilter.field_C) {
-                LevelSelectionList.a(param1, var2, param0 ^ -24272);
+                LevelSelectionList.openClientNoticeMenu(param1, var2, param0 ^ -24272);
               }
               return;
             }
@@ -103,7 +103,7 @@ abstract class SocketConnector {
         if (!KaleidoscopeTextureFilter.field_C) {
           return;
         }
-        LevelSelectionList.a(param1, var2, param0 ^ -24272);
+        LevelSelectionList.openClientNoticeMenu(param1, var2, param0 ^ -24272);
     }
 
     final static void a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6) {

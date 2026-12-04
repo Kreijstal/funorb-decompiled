@@ -457,7 +457,7 @@ final class LoadingProgressBar {
         SoftwareRasterizer.fillRectangle(param2 + 4, var7 + param4, 6, 10, 8795773);
         SoftwareRasterizer.resetClip();
         IncomingPlayerInputBatch.drawRoundedDialogFrame(16777215, (byte) 57, param4, param0, param2, 40, param3, 3355443);
-        MidiPcmStream.a(param2, param3, param0, 0, param4);
+        MidiPcmStream.drawRoundedPanelBackdrop(param2, param3, param0, 0, param4);
         TextLayout.field_g.setAsRasterTarget(-60);
         for (var10Lifetime2 = 0; this.field_e.field_F.length > var10Lifetime2; var10Lifetime2++) {
           this.field_e.field_F[var10Lifetime2] = PlayerContextMenu.bitwiseAnd(this.field_e.field_F[var10Lifetime2], this.field_c.field_F[var10Lifetime2]);

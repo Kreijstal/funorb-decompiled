@@ -9,7 +9,7 @@ abstract class ByteStorage {
     static String field_c;
     static String field_a;
 
-    final static boolean a(byte param0) {
+    final static boolean canMessagePrivateChatRecipient(byte param0) {
         if (param0 != 127) {
           field_a = (String) null;
         }
@@ -18,7 +18,7 @@ abstract class ByteStorage {
 
     abstract byte[] getBytes(int param0);
 
-    final static void a(int param0, int param1, boolean param2) {
+    final static void setCurrentLevelResult(int param0, int param1, boolean param2) {
         if (!param2) {
           field_f = (String) null;
         }
@@ -77,7 +77,7 @@ abstract class ByteStorage {
         }
     }
 
-    final static void a(byte param0, String param1, int param2, String param3, int param4, String param5) {
+    final static void postLocalChatMessage(byte param0, String param1, int param2, String param3, int param4, String param5) {
         ChatMessage var6 = null;
         try {
           if (param0 >= -3) {
@@ -90,7 +90,7 @@ abstract class ByteStorage {
         }
     }
 
-    final static int a(int param0, boolean param1, String param2, String param3, int param4, boolean param5) {
+    final static int pollAccountLoginProtocol(int param0, boolean param1, String param2, String param3, int param4, boolean param5) {
         try {
           int stackIn_5_0 = 0;
           int stackIn_31_0 = 0;
@@ -125,7 +125,7 @@ abstract class ByteStorage {
           var9 = Vertigo2.field_L ? 1 : 0;
           try {
             if (null == WeightedObjectCache.field_k &&
-              !DisplayNameAndLobbySupport.a((byte) 13, param5)) {
+              !DisplayNameAndLobbySupport.pollGameConnectionRequest((byte) 13, param5)) {
               stackIn_5_0 = -1;
               return stackIn_5_0;
             }
@@ -143,7 +143,7 @@ abstract class ByteStorage {
               ProxyAuthenticationRequiredException.field_d = CampaignScoreSubmission.field_D;
             }
             if (ProxyAuthenticationRequiredException.field_d == CampaignScoreSubmission.field_D &&
-              AccountNameLoginRequest.a(1, (byte) -104)) {
+              AccountNameLoginRequest.pollGamePacketBytes(1, (byte) -104)) {
               var6_int = SoundCache.field_f.readUnsignedByte(-11);
               SoundCache.field_f.position = 0;
               if (var6_int != 0) {
@@ -155,7 +155,7 @@ abstract class ByteStorage {
               }
             }
             if (BezierTexturePrimitive.field_l == ProxyAuthenticationRequiredException.field_d &&
-              AccountNameLoginRequest.a(8, (byte) -104)) {
+              AccountNameLoginRequest.pollGamePacketBytes(8, (byte) -104)) {
               CellularNoiseTextureFilter.field_F = SoundCache.field_f.readLong(-31016);
               SoundCache.field_f.position = 0;
               LoginPacketAndMeshSupport.a(param5, param1, (byte) 101, param4, EmailLocalPartValidation.field_y);
@@ -163,7 +163,7 @@ abstract class ByteStorage {
             }
             boolean decompiledFrameRemainder0 = true;
             if (PacketDelayAndLobbyResources.field_c == ProxyAuthenticationRequiredException.field_d &&
-              AccountNameLoginRequest.a(1, (byte) -104)) {
+              AccountNameLoginRequest.pollGamePacketBytes(1, (byte) -104)) {
               var6_intLifetime1 = SoundCache.field_f.readUnsignedByte(-11);
               SpriteSheetDecoder.field_f = var6_intLifetime1;
               SoundCache.field_f.position = 0;
@@ -188,7 +188,7 @@ abstract class ByteStorage {
               }
             }
             if (ProxyAuthenticationRequiredException.field_d == Vertigo2.field_E &&
-              AccountResponseAndPendingRequests.b((byte) -126)) {
+              AccountResponseAndPendingRequests.pollVariableLengthGamePacket((byte) -126)) {
               ChatMessage.field_p = SoundCache.field_f.readLong(-31016);
               CrossPatternTextureFilter.field_A = param2;
               HashNoiseTextureFilter.field_z = SoundCache.field_f.readUnsignedByte(-11);
@@ -270,7 +270,7 @@ abstract class ByteStorage {
               ByteStorage.drawRasterToCanvas(-113, (byte) 112, (java.awt.Canvas) null, 37);
             }
             if (ProxyAuthenticationRequiredException.field_d == AudioAndDisplayState.field_f &&
-              AccountResponseAndPendingRequests.b((byte) 103)) {
+              AccountResponseAndPendingRequests.pollVariableLengthGamePacket((byte) 103)) {
               TileTextureFilter.b((byte) 119);
               if (7 == SpriteSheetDecoder.field_f &&
                 !LobbyAndLoginResources.field_d) {

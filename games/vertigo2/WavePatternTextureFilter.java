@@ -77,7 +77,7 @@ final class WavePatternTextureFilter extends TextureOperator {
         return var13;
     }
 
-    final static void a(int param0, byte param1, PendingIntegerArrayRequest param2) {
+    final static void sendIntegerArrayRequest(int param0, byte param1, PendingIntegerArrayRequest param2) {
         BitPacketBuffer var3 = LobbyRoom.field_Wb;
         var3.writeCipheredByte(param0, 118);
         if (param1 < 116) {

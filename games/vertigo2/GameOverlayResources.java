@@ -26,7 +26,7 @@ final class GameOverlayResources {
         field_a = null;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void sendCancelRatedMatchSearch(int param0, boolean param1) {
         BitPacketBuffer var2 = LobbyRoom.field_Wb;
         var2.writeCipheredByte(param0, 122);
         var2.writeByte(1, -99);

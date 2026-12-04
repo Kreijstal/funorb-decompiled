@@ -71,14 +71,14 @@ final class IncomingGamePacketReader extends IntrusiveNode {
           while (true) {
             if (0 > GrayscaleAverageTextureFilter.field_A) {
               SoundCache.field_f.position = 0;
-              if (!AccountNameLoginRequest.a(1, (byte) -104)) {
+              if (!AccountNameLoginRequest.pollGamePacketBytes(1, (byte) -104)) {
                 return false;
               }
               GrayscaleAverageTextureFilter.field_A = SoundCache.field_f.readCipheredByte((byte) 35);
               SoundCache.field_f.position = 0;
               LobbyLayoutAndPacketState.field_b = param1[GrayscaleAverageTextureFilter.field_A];
             }
-            if (!AccountResponseAndPendingRequests.b((byte) 113)) {
+            if (!AccountResponseAndPendingRequests.pollVariableLengthGamePacket((byte) 113)) {
               return false;
             }
             if (PacketDelayAndLobbyResources.field_d == 0) {

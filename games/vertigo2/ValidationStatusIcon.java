@@ -307,7 +307,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             param5 == param6 &&
             param0 == param9 &&
             param7 == param3) {
-            FixedPointTrigAndRasterSupport.a(param7, param9, (byte) -4, param5, param8, param1);
+            FixedPointTrigAndRasterSupport.drawClippedRasterLine(param7, param9, (byte) -4, param5, param8, param1);
           } else {
             var10_int = param1;
             var11 = param5;
@@ -334,7 +334,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               var32 = var23 * var24;
               var33 = (var31 + var29 + var27 >> 12) + param1;
               var34 = (var28 + (var30 + var32) >> 12) + param5;
-              FixedPointTrigAndRasterSupport.a(var34, var33, (byte) -4, var11, param8, var10_int);
+              FixedPointTrigAndRasterSupport.drawClippedRasterLine(var34, var33, (byte) -4, var11, param8, var10_int);
               var11 = var34;
               var10_int = var33;
             }
@@ -405,7 +405,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             var6 = (int)((-var4 + 10999L) / 1000L);
             if (var6 <= 0) {
               var3 = 2;
-              LevelSelectionList.a(true, 5, -30962);
+              LevelSelectionList.openClientNoticeMenu(true, 5, -30962);
             }
           }
           stackIn_29_0 = var3;

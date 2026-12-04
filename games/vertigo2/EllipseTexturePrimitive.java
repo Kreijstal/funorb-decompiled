@@ -32,7 +32,7 @@ final class EllipseTexturePrimitive extends TextureDrawingPrimitive {
           var5 = param0 * this.field_l >> 12;
           var6 = param2 * this.field_m >> 12;
           var7 = param2 * this.field_o >> 12;
-          FixedPointTrigAndRasterSupport.a(var4, var7, var6, this.field_a, 16711680, this.field_f, this.field_g, var5);
+          FixedPointTrigAndRasterSupport.fillClippedBorderedEllipse(var4, var7, var6, this.field_a, 16711680, this.field_f, this.field_g, var5);
           return;
         }
     }
@@ -180,7 +180,7 @@ final class EllipseTexturePrimitive extends TextureDrawingPrimitive {
         if (param1 < -31) {
           var6 = param0 * this.field_m >> 12;
           var7 = this.field_o * param0 >> 12;
-          LinearRemapTextureFilter.a(var7, var6, this.field_g, (byte) 116, var5, var4);
+          LinearRemapTextureFilter.fillClippedEllipse(var7, var6, this.field_g, (byte) 116, var5, var4);
           return;
         }
     }

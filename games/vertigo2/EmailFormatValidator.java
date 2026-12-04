@@ -7,7 +7,7 @@ final class EmailFormatValidator extends TextFieldValidator {
     static String field_l;
     static String field_n;
 
-    final static Sprite[] a(int[] param0, boolean param1, Sprite[] param2) {
+    final static Sprite[] sliceMeshTextureTiles(int[] param0, boolean param1, Sprite[] param2) {
         int var6 = 0;
         int var7 = 0;
         int var9 = 0;
@@ -94,7 +94,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         field_l = null;
     }
 
-    final static void d(byte param0) {
+    final static void decreaseSoundEffectVolume(byte param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (DelegatingCanvas.field_e > 32) {

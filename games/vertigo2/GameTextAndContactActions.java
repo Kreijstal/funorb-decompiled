@@ -6,7 +6,7 @@ final class GameTextAndContactActions {
     static String field_c;
     static String field_b;
 
-    final static void a(boolean param0) {
+    final static void resetReflectionCheckQueue(boolean param0) {
         if (!param0) {
           field_b = (String) null;
           LabeledWidgetContainer.field_N = new IntrusiveDeque();

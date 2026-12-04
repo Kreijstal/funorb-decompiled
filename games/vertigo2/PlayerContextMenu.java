@@ -280,7 +280,7 @@ final class PlayerContextMenu {
           this.field_j = 28;
         }
         if (param1 == 8) {
-          BoxBlurTextureFilter.a((byte) 119, this.field_o, this.field_k);
+          BoxBlurTextureFilter.selectPrivateChatRecipient((byte) 119, this.field_o, this.field_k);
           return true;
         }
         if (param1 == 18) {
@@ -288,15 +288,15 @@ final class PlayerContextMenu {
           return true;
         }
         if (param1 == 11) {
-          SecondaryNodeDequeIterator.a(this.field_c, 0, param0, (byte) 53);
+          SecondaryNodeDequeIterator.setChatChannelFilter(this.field_c, 0, param0, (byte) 53);
           return true;
         }
         if (12 == param1) {
-          SecondaryNodeDequeIterator.a(this.field_c, 1, param0, (byte) 63);
+          SecondaryNodeDequeIterator.setChatChannelFilter(this.field_c, 1, param0, (byte) 63);
           return true;
         }
         if (param1 == 13) {
-          SecondaryNodeDequeIterator.a(this.field_c, 2, param0, (byte) 104);
+          SecondaryNodeDequeIterator.setChatChannelFilter(this.field_c, 2, param0, (byte) 104);
           return true;
         }
         if (14 == param1) {
@@ -407,7 +407,7 @@ final class PlayerContextMenu {
             discarded$7 = this.dispatchChatContextAction(-26, 104, (byte) -5);
             return true;
           }
-          ByteStorage.a((byte) -52, var5, 2, (String) null, 0, this.field_k);
+          ByteStorage.postLocalChatMessage((byte) -52, var5, 2, (String) null, 0, this.field_k);
           if (param2 == 0) {
             return true;
           }
@@ -423,7 +423,7 @@ final class PlayerContextMenu {
             discarded$4 = this.dispatchChatContextAction(-26, 104, (byte) -5);
             return true;
           }
-          ByteStorage.a((byte) -52, var9, 2, (String) null, 0, this.field_k);
+          ByteStorage.postLocalChatMessage((byte) -52, var9, 2, (String) null, 0, this.field_k);
           if (param2 == 0) {
             return true;
           }
@@ -439,7 +439,7 @@ final class PlayerContextMenu {
             discarded$2 = this.dispatchChatContextAction(-26, 104, (byte) -5);
             return true;
           }
-          ByteStorage.a((byte) -52, var13, 2, (String) null, 0, this.field_k);
+          ByteStorage.postLocalChatMessage((byte) -52, var13, 2, (String) null, 0, this.field_k);
           if (param2 == 0) {
             return true;
           }
@@ -457,7 +457,7 @@ final class PlayerContextMenu {
           discarded$0 = this.dispatchChatContextAction(-26, 104, (byte) -5);
           return true;
         }
-        ByteStorage.a((byte) -52, var14, 2, (String) null, 0, this.field_k);
+        ByteStorage.postLocalChatMessage((byte) -52, var14, 2, (String) null, 0, this.field_k);
         if (param2 == 0) {
           return true;
         }

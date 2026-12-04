@@ -14,7 +14,7 @@ final class AccountRequestState {
         WidgetAppearance.playSoundEffect(LobbyThemeAndLeaderboardSupport.field_b[param2][param0], false);
     }
 
-    final static void a(int param0, Archive param1) {
+    final static void loadLevelMaps(int param0, Archive param1) {
         RuntimeException stackIn_30_0 = null;
         StringBuilder stackIn_30_1 = null;
         String stackIn_31_2 = null;
@@ -170,7 +170,7 @@ final class AccountRequestState {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int getUnsignedBitLength(int param0, int param1) {
         int var2;
         int var2Lifetime1;
         if (param0 == 0) {
@@ -230,7 +230,7 @@ final class AccountRequestState {
     final static void a(int param0, boolean param1) {
         if (param0 != 8) {
           Archive var3 = (Archive) null;
-          AccountRequestState.a(77, (Archive) null);
+          AccountRequestState.loadLevelMaps(77, (Archive) null);
         }
         if (ChatPacketAndOverlaySupport.hasActiveChatOverlay((byte) 112)) {
           param1 = false;

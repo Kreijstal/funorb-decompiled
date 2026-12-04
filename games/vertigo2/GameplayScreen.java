@@ -357,12 +357,12 @@ final class GameplayScreen {
           }
           if (this.field_D.field_r.getSimulationPhase(9979) == 0 &&
             this.field_D.field_r.field_n < 100) {
-            LinearRemapTextureFilter.a(MatchingFieldValidator.field_o, false, 4);
+            LinearRemapTextureFilter.playClientMusicTrack(MatchingFieldValidator.field_o, false, 4);
           }
           var3_int = this.field_D.getLevelIndex(-6133);
           if (null == GameMenuScreen.field_e &&
             this.field_D.field_r.getSimulationPhase(9979) == 1) {
-            LinearRemapTextureFilter.a(WeaveTextureFilter.field_B[var3_int % WeaveTextureFilter.field_B.length], false, 4);
+            LinearRemapTextureFilter.playClientMusicTrack(WeaveTextureFilter.field_B[var3_int % WeaveTextureFilter.field_B.length], false, 4);
           }
           this.field_s = this.field_s - 1;
           if (this.field_s == 0) {
@@ -1502,7 +1502,7 @@ final class GameplayScreen {
             ClientWidgetTheme.field_e = 0;
             MatchSession.field_k = 0;
             RichTextLayout.field_l = 0;
-            ByteStorage.a(this.field_D.field_e, this.field_D.field_l[0].field_H, true);
+            ByteStorage.setCurrentLevelResult(this.field_D.field_e, this.field_D.field_l[0].field_H, true);
             MaskBlendTextureFilter.requestGameMenuTransition((byte) -66, false, LevelRenderer.field_n, 20);
           }
           if (this.field_A) {

@@ -18,7 +18,7 @@ final class MusicPatch extends IntrusiveNode {
     static String[] field_y;
     static int field_t;
 
-    final static void a(byte param0) {
+    final static void dismissContactListPrompt(byte param0) {
         if (param0 != -41) {
           field_A = (String[]) null;
         }
@@ -27,7 +27,7 @@ final class MusicPatch extends IntrusiveNode {
 
     final static boolean hasSelectedMenuIndex(int param0, byte param1) {
         if (param1 != -94) {
-          MusicPatch.a((byte) 42);
+          MusicPatch.dismissContactListPrompt((byte) 42);
         }
         return 0 <= param0 ? true : false;
     }

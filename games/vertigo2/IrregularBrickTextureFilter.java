@@ -147,7 +147,7 @@ final class IrregularBrickTextureFilter extends TextureOperator {
         TextLineMetrics.bindSpriteAsRasterTarget(SpectatorOverlayResources.field_a, (byte) -94);
         TriangleRasterizer.useRasterClip();
         SoftwareRasterizer.clearRaster();
-        NormalMapTextureFilter.h(-125);
+        NormalMapTextureFilter.renderStartupLogoMeshes(-125);
         if (256 > var5) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_e, SoftwareRasterizer.field_j, 0, 256 - var5);
         }

@@ -2470,7 +2470,7 @@ final class LevelSimulation {
           }
           if (!this.field_C) {
             DraggableWidgetContainer.playIndexedGameSample(1, 250, 28, 0);
-            MidiPcmStream.a(false, 12, (byte) 56, LevelCompletionAndScoreResources.field_b, false, 12);
+            MidiPcmStream.queueClientMidiTrackSwitch(false, 12, (byte) 56, LevelCompletionAndScoreResources.field_b, false, 12);
           }
           return -2;
         }

@@ -41,7 +41,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
           return;
         }
         try {
-          ProxySocketConnector.a(param0, param1 + 22795, param2);
+          ProxySocketConnector.writeHighscoreSubmissionPacket(param0, param1 + 22795, param2);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "nr.N(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

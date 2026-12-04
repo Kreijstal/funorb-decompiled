@@ -9,7 +9,7 @@ final class DisplacementTextureFilter extends TextureOperator {
     static UiPanel field_C;
     static int field_z;
 
-    final static void a(int param0, boolean param1, java.awt.Canvas param2) {
+    final static void drawClientStartupFrame(int param0, boolean param1, java.awt.Canvas param2) {
         int var4 = 0;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
@@ -26,7 +26,7 @@ final class DisplacementTextureFilter extends TextureOperator {
               LobbyRoom.field_sc = false;
               var3_int = 1;
             }
-            LoginMethodPreference.drawStartupProgressBar(LevelSimulation.field_M, var3_int != 0, MidiPcmStream.h(2), (byte) -128, ScrollableWidgetPane.getStartupLoadingPercent((byte) -18));
+            LoginMethodPreference.drawStartupProgressBar(LevelSimulation.field_M, var3_int != 0, MidiPcmStream.getStartupLoadingMessage(2), (byte) -128, ScrollableWidgetPane.getStartupLoadingPercent((byte) -18));
           } else {
             if (!NanoFrameTimer.isStartupLogoAnimationFinished((byte) 107)) {
               SoftwareRasterizer.clearRaster();
@@ -45,7 +45,7 @@ final class DisplacementTextureFilter extends TextureOperator {
             return;
           }
           var5 = (java.awt.Canvas) null;
-          DisplacementTextureFilter.a(-25, true, (java.awt.Canvas) null);
+          DisplacementTextureFilter.drawClientStartupFrame(-25, true, (java.awt.Canvas) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

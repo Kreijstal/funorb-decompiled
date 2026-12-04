@@ -118,7 +118,7 @@ final class FaceNormal {
               }
             }
             if (var2 != 0) {
-              MidiPcmStream.a(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
+              MidiPcmStream.queueClientMidiTrackSwitch(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
             }
           } else {
             if (1 == SpriteSheetDecoder.field_b) {
@@ -136,7 +136,7 @@ final class FaceNormal {
                 }
               }
               if (var2 != 0) {
-                MidiPcmStream.a(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
+                MidiPcmStream.queueClientMidiTrackSwitch(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
               }
             } else {
               if (2 != SpriteSheetDecoder.field_b &&
@@ -144,7 +144,7 @@ final class FaceNormal {
                 3 != SpriteSheetDecoder.field_b &&
                 SpriteSheetDecoder.field_b != 4 &&
                 SpriteSheetDecoder.field_b != 18) {
-                MidiPcmStream.a(false, 12, (byte) -128, ControlGuideIconResources.field_d, true, 12);
+                MidiPcmStream.queueClientMidiTrackSwitch(false, 12, (byte) -128, ControlGuideIconResources.field_d, true, 12);
               } else {
                 var1 = 0;
                 var2 = 0;
@@ -160,7 +160,7 @@ final class FaceNormal {
                   }
                 }
                 if (var2 != 0) {
-                  MidiPcmStream.a(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
+                  MidiPcmStream.queueClientMidiTrackSwitch(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
                 }
               }
             }
@@ -209,7 +209,7 @@ final class FaceNormal {
                 }
               }
               if (var2 != 0) {
-                MidiPcmStream.a(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
+                MidiPcmStream.queueClientMidiTrackSwitch(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
               }
               if (AnimatedMenuBackdrop.field_c) {
                 LobbyAndRasterUtilities.field_d = null;
@@ -238,7 +238,7 @@ final class FaceNormal {
               }
               return;
             }
-            MidiPcmStream.a(false, 12, (byte) -128, ControlGuideIconResources.field_d, true, 12);
+            MidiPcmStream.queueClientMidiTrackSwitch(false, 12, (byte) -128, ControlGuideIconResources.field_d, true, 12);
             if (AnimatedMenuBackdrop.field_c) {
               LobbyAndRasterUtilities.field_d = null;
               AnimatedMenuBackdrop.field_c = false;
@@ -298,7 +298,7 @@ final class FaceNormal {
               stackIn_120_0 = (1 != AccountCreationResultPanel.field_pb.field_D.field_r.getSimulationPhase(9979)) ? 0 : 1;
               var2 = stackIn_120_0;
               if (var2 != 0) {
-                MidiPcmStream.a(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
+                MidiPcmStream.queueClientMidiTrackSwitch(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
               }
               if (AnimatedMenuBackdrop.field_c) {
                 LobbyAndRasterUtilities.field_d = null;
@@ -329,7 +329,7 @@ final class FaceNormal {
             }
           }
           if (var2 != 0) {
-            MidiPcmStream.a(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
+            MidiPcmStream.queueClientMidiTrackSwitch(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
             if (AnimatedMenuBackdrop.field_c) {
               LobbyAndRasterUtilities.field_d = null;
               AnimatedMenuBackdrop.field_c = false;

@@ -6,7 +6,7 @@ final class FullscreenAndNameEntrySupport {
     static String field_a;
     static int field_c;
 
-    final static boolean a(int param0) {
+    final static boolean shouldShowStartupScreen(int param0) {
         int var1 = -123 / ((param0 - 52) / 44);
         if (WeightedCacheEntry.field_A < 20) {
           return true;

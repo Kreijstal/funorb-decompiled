@@ -14,18 +14,18 @@ final class MonochromeImageRowCache {
     private int field_h;
     boolean field_i;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void fillClippedBorderedRectangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         if (param5 < CanvasInputAndMusicPatchSupport.field_e) {
-          IterableNodeHashTable.a(param1, (byte) -124, param2, param5, param0, param4, param7, param3);
+          IterableNodeHashTable.fillBorderedRectangleWithClipping(param1, (byte) -124, param2, param5, param0, param4, param7, param3);
         } else {
           if (BitAndTextureDimensions.field_a < param0) {
-            IterableNodeHashTable.a(param1, (byte) -124, param2, param5, param0, param4, param7, param3);
+            IterableNodeHashTable.fillBorderedRectangleWithClipping(param1, (byte) -124, param2, param5, param0, param4, param7, param3);
           } else {
             if (param7 < LobbyStyleAndMessageResources.field_e) {
-              IterableNodeHashTable.a(param1, (byte) -124, param2, param5, param0, param4, param7, param3);
+              IterableNodeHashTable.fillBorderedRectangleWithClipping(param1, (byte) -124, param2, param5, param0, param4, param7, param3);
             } else {
               if (WidgetContainer.field_D < param4) {
-                IterableNodeHashTable.a(param1, (byte) -124, param2, param5, param0, param4, param7, param3);
+                IterableNodeHashTable.fillBorderedRectangleWithClipping(param1, (byte) -124, param2, param5, param0, param4, param7, param3);
               } else {
                 HashNoiseTextureFilter.a(param0, param5, param7, param4, param1, (byte) -11, param2, param3);
               }
@@ -33,7 +33,7 @@ final class MonochromeImageRowCache {
           }
         }
         if (param6 != 0) {
-          MonochromeImageRowCache.a(-63, 66, 94, 110, -117, 90, -38, -16);
+          MonochromeImageRowCache.fillClippedBorderedRectangle(-63, 66, 94, 110, -117, 90, -38, -16);
         }
     }
 
@@ -106,7 +106,7 @@ final class MonochromeImageRowCache {
         }
     }
 
-    final static void a(NineSliceFrame param0, byte param1, int param2, int param3) {
+    final static void checkLobbyThemeInitializationGuard(NineSliceFrame param0, byte param1, int param2, int param3) {
         try {
           int var4_int = 57 / ((param1 + 27) / 53);
         } catch (RuntimeException runtimeException) {

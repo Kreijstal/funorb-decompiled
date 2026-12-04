@@ -6,7 +6,7 @@ class LocalizedGameText extends LobbyAndChatMessages {
     static int field_l;
     static String field_k;
 
-    final static void a(byte param0, int param1) {
+    final static void sendRatedGameSearchRequest(byte param0, int param1) {
         BitPacketBuffer var2 = LobbyRoom.field_Wb;
         var2.writeCipheredByte(param1, 124);
         if (param0 != -50) {

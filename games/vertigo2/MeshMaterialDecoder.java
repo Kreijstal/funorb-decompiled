@@ -60,7 +60,7 @@ final class MeshMaterialDecoder {
               param1.readBits((byte) -106, 12);
               var4[var5] = var6;
             } else {
-              var6_int = param1.readBits((byte) -128, AccountRequestState.a(-1 + var5, 96));
+              var6_int = param1.readBits((byte) -128, AccountRequestState.getUnsignedBitLength(-1 + var5, 96));
               var4[var5] = var4[var6_int];
             }
           }
@@ -91,7 +91,7 @@ final class MeshMaterialDecoder {
           if (param4 != 1) {
             CrossPatternTextureFilter.a(param6, param3, param0, (byte) -92, param4, param2, param1);
           } else {
-            RangeMaskTextureFilter.a(param3, param1, param0, param6, (byte) -8, param2);
+            RangeMaskTextureFilter.fillRectangleBorderSpans(param3, param1, param0, param6, (byte) -8, param2);
           }
         } else {
           if (param4 == 1) {

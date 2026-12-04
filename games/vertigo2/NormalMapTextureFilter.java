@@ -22,7 +22,7 @@ final class NormalMapTextureFilter extends TextureOperator {
         this.field_z = true;
     }
 
-    final static void a(QuickChatMenu param0, int param1) {
+    final static void attachQuickChatSubmenu(QuickChatMenu param0, int param1) {
         try {
           BirthDateChatEnableForm.field_L.addChildWidget(param0, param1 ^ -120);
           if (param1 != -1) {
@@ -108,7 +108,7 @@ final class NormalMapTextureFilter extends TextureOperator {
         return var22;
     }
 
-    final static void h(int param0) {
+    final static void renderStartupLogoMeshes(int param0) {
         int var15 = 0;
         int var17_int = 0;
         int var18 = 0;
@@ -154,7 +154,7 @@ final class NormalMapTextureFilter extends TextureOperator {
           for (var3 = 0; var1_int > var3; var3++) {
             var4_ref_jp = GameKeyHandler.field_b[var3];
             var4_ref_jp.computeVertexBounds((byte) 117);
-            AccountNameLoginRequest.a(var3, -3797);
+            AccountNameLoginRequest.updateStartupLogoPieceTransform(var3, -3797);
             var5 = var4_ref_jp.field_D + var4_ref_jp.field_S >> 1;
             var6 = var4_ref_jp.field_E + var4_ref_jp.field_t >> 1;
             var7 = var4_ref_jp.field_B + var4_ref_jp.field_k >> 1;
@@ -202,7 +202,7 @@ final class NormalMapTextureFilter extends TextureOperator {
             }
             var21[var16] = -2147483648;
             var17 = GameKeyHandler.field_b[var16];
-            AccountNameLoginRequest.a(var16, -3797);
+            AccountNameLoginRequest.updateStartupLogoPieceTransform(var16, -3797);
             for (var18 = 0; var18 < 3; var18++) {
               BirthDateValidationStatus.field_g[var18] = BirthDateValidationStatus.field_g[var18] + LevelTile.field_j[var15][var18];
             }

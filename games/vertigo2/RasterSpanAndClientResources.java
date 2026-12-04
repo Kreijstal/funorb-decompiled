@@ -9,14 +9,14 @@ final class RasterSpanAndClientResources {
     final static void a(byte param0) {
         if (param0 < -36) {
           BirthDateChatEnableForm.i(34);
-          MusicPatch.a((byte) -41);
+          MusicPatch.dismissContactListPrompt((byte) -41);
           WeaveTextureFilter.field_z = null;
           LinearRemapTextureFilter.closeQuickChatMenu(0);
           return;
         }
         field_b = (Sprite[]) null;
         BirthDateChatEnableForm.i(34);
-        MusicPatch.a((byte) -41);
+        MusicPatch.dismissContactListPrompt((byte) -41);
         WeaveTextureFilter.field_z = null;
         LinearRemapTextureFilter.closeQuickChatMenu(0);
     }

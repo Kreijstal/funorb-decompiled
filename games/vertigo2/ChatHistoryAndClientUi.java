@@ -56,7 +56,7 @@ final class ChatHistoryAndClientUi {
         }
         ColorImageRowEntry.b(param9, -127);
         if (ArchiveRequest.field_y > 0) {
-          ClientException.a(0, param5, param9, param3);
+          ClientException.updateLobbyMatchButtons(0, param5, param9, param3);
         }
         if (param8 != -66) {
           ChatHistoryAndClientUi.resendPendingValueRequests((byte) -46, -104);
@@ -64,7 +64,7 @@ final class ChatHistoryAndClientUi {
         ColorImageRowCache.field_f.field_R = RichTextWidget.field_N.field_R;
         ColorImageRowCache.field_f.field_O = 1;
         if (NumericDateInputWidget.field_P > 0) {
-          AnimatedMenuBackdrop.a(param9, -86, param3, param5);
+          AnimatedMenuBackdrop.updateRatedMatchmakingPanel(param9, -86, param3, param5);
         }
         if (NineSliceFrame.field_b > 0) {
           MaskBlendTextureFilter.a(param0, param5, param9, param8 ^ -66, param3);
@@ -77,10 +77,10 @@ final class ChatHistoryAndClientUi {
         } else {
           BufferedRandomAccessFile.field_j.field_lb = true;
           LobbyTabAndPlayerListState.field_f.field_Lb.field_S = null;
-          ClientException.a((byte) -86, LobbyTabAndPlayerListState.field_f, param1, param6, param5);
+          ClientException.updateLobbyPlayerListRows((byte) -86, LobbyTabAndPlayerListState.field_f, param1, param6, param5);
         }
         QuickChatCategoryArchive.a(param7, param2, param5, param1, param4, param6, 0);
-        ClientException.a((byte) -121, RoomPlayerListAndSpriteSupport.field_d, param1, param6, param5);
+        ClientException.updateLobbyPlayerListRows((byte) -121, RoomPlayerListAndSpriteSupport.field_d, param1, param6, param5);
         WeightedObjectCache.field_d = WeightedObjectCache.field_d + 1;
     }
 
@@ -101,7 +101,7 @@ final class ChatHistoryAndClientUi {
           var3 = 52 % ((-5 - param0) / 37);
           var6 = (PendingIntegerArrayRequest) (AnimationSkeleton.field_v.beginBackward((byte) 100));
           while (var6 != null) {
-            WavePatternTextureFilter.a(param1, (byte) 122, var6);
+            WavePatternTextureFilter.sendIntegerArrayRequest(param1, (byte) 122, var6);
             var6 = (PendingIntegerArrayRequest) (AnimationSkeleton.field_v.nextBackward(45));
           }
           return;

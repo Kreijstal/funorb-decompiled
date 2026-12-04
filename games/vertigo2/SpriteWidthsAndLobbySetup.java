@@ -54,7 +54,7 @@ final class SpriteWidthsAndLobbySetup {
               return;
             }
             var6 = (String) null;
-            ByteStorage.a((byte) -59, (String) (var5), 2, (String) null, 0, var4);
+            ByteStorage.postLocalChatMessage((byte) -59, (String) (var5), 2, (String) null, 0, var4);
           }
           PlayerNameAndMenuSupport.field_d = null;
           AccountNameAvailabilityValidator.field_n = -1;

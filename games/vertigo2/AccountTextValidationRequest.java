@@ -17,7 +17,7 @@ final class AccountTextValidationRequest {
         return this.field_a;
     }
 
-    final static void b(byte param0) {
+    final static void drawNoticeMenuRows(byte param0) {
         int var3 = 0;
         int stackIn_12_0 = 0;
         String stackIn_12_1 = null;
@@ -94,7 +94,7 @@ final class AccountTextValidationRequest {
         this.field_e = param1 ? true : false;
         this.field_c = true;
         if (param0 != 0) {
-          AccountTextValidationRequest.b((byte) 100);
+          AccountTextValidationRequest.drawNoticeMenuRows((byte) 100);
         }
     }
 
@@ -149,7 +149,7 @@ final class AccountTextValidationRequest {
 
     final boolean isValidationAccepted(byte param0) {
         if (param0 > -109) {
-          AccountTextValidationRequest.b((byte) -90);
+          AccountTextValidationRequest.drawNoticeMenuRows((byte) -90);
           return this.field_e;
         }
         return this.field_e;

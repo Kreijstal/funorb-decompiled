@@ -72,7 +72,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             for (var8Lifetime1 = param5; var8Lifetime1 < var7_intLifetime1; var8Lifetime1++) {
               var9Lifetime1 = DropTargetWidgetContainer.field_I[var8Lifetime1];
               var10Lifetime1 = DropTargetWidgetContainer.field_I[1 + var8Lifetime1];
-              if (SocketArchiveNetworkClient.a(param6, var9Lifetime1, (byte) 98, var10Lifetime1)) {
+              if (SocketArchiveNetworkClient.isResultRowRankedAfter(param6, var9Lifetime1, (byte) 98, var10Lifetime1)) {
                 DropTargetWidgetContainer.field_I[var8Lifetime1] = var10Lifetime1;
                 DropTargetWidgetContainer.field_I[1 + var8Lifetime1] = var9Lifetime1;
               }

@@ -149,7 +149,7 @@ final class StripePatternTextureFilter extends TextureOperator {
           CharSequence var3 = (CharSequence) null;
           StripePatternTextureFilter.getDisplayNameFormatError((CharSequence) null, true, false);
         }
-        this.g(4096);
+        this.buildStripeBoundaryTable(4096);
     }
 
     final static String getDisplayNameFormatError(CharSequence param0, boolean param1, boolean param2) {
@@ -244,7 +244,7 @@ final class StripePatternTextureFilter extends TextureOperator {
         this.field_C = 2048;
     }
 
-    private final void g(int param0) {
+    private final void buildStripeBoundaryTable(int param0) {
         int var5 = 0;
         int var6 = Vertigo2.field_L ? 1 : 0;
         int var2 = 0;

@@ -106,7 +106,7 @@ final class SpriteTextureMeshRenderer implements TextureProvider {
         try {
           var5 = new int[6];
           int[] var3 = var5;
-          this.field_h = EmailFormatValidator.a(var5, true, param1);
+          this.field_h = EmailFormatValidator.sliceMeshTextureTiles(var5, true, param1);
           var4 = TriangleRasterizer.field_o;
           TriangleRasterizer.setTextureProvider((TextureProvider) (this));
           this.field_g = (SoftwareModelMesh) (StartupProgressTracker.a(param0, var5, -27911));

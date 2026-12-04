@@ -24,7 +24,7 @@ final class CanvasInputAndViewportState {
           return TextLineMetrics.field_a.processKeyInput(-88, DebouncedFieldValidator.field_f, TextureOperator.field_r);
         }
         if (BufferedSocket.field_a) {
-          return SecondaryNodeDequeIterator.a(31077, param0, param3);
+          return SecondaryNodeDequeIterator.handleQuickChatMenuKey(31077, param0, param3);
         }
         if (NineSliceFrame.a(param3, param0, param2 ^ 1899)) {
           return true;

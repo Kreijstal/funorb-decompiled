@@ -333,7 +333,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         field_r = null;
     }
 
-    final static boolean a(boolean param0, int param1, byte param2, int param3) {
+    final static boolean isResultRowRankedAfter(boolean param0, int param1, byte param2, int param3) {
         int var4;
         int var5;
         int var6;

@@ -66,7 +66,7 @@ final class AccountResponseAndPendingRequests {
         }
     }
 
-    final static void a(double param0, byte param1) {
+    final static void updateBrightnessLookupTable(double param0, byte param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -126,11 +126,11 @@ final class AccountResponseAndPendingRequests {
         }
     }
 
-    final static boolean b(byte param0) {
+    final static boolean pollVariableLengthGamePacket(byte param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (-1 == LobbyLayoutAndPacketState.field_b) {
-          if (!AccountNameLoginRequest.a(1, (byte) -104)) {
+          if (!AccountNameLoginRequest.pollGamePacketBytes(1, (byte) -104)) {
             return false;
           }
           LobbyLayoutAndPacketState.field_b = SoundCache.field_f.readUnsignedByte(-11);
@@ -138,15 +138,15 @@ final class AccountResponseAndPendingRequests {
         }
         if (LobbyLayoutAndPacketState.field_b != -2) {
           var1 = -112 % ((param0 - 11) / 52);
-          return AccountNameLoginRequest.a(LobbyLayoutAndPacketState.field_b, (byte) -104);
+          return AccountNameLoginRequest.pollGamePacketBytes(LobbyLayoutAndPacketState.field_b, (byte) -104);
         }
-        if (!AccountNameLoginRequest.a(2, (byte) -104)) {
+        if (!AccountNameLoginRequest.pollGamePacketBytes(2, (byte) -104)) {
           return false;
         }
         LobbyLayoutAndPacketState.field_b = SoundCache.field_f.readUnsignedShort((byte) -11);
         SoundCache.field_f.position = 0;
         var1Lifetime1 = -112 % ((param0 - 11) / 52);
-        return AccountNameLoginRequest.a(LobbyLayoutAndPacketState.field_b, (byte) -104);
+        return AccountNameLoginRequest.pollGamePacketBytes(LobbyLayoutAndPacketState.field_b, (byte) -104);
     }
 
     static {

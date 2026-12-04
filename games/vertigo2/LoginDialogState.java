@@ -12,7 +12,7 @@ final class LoginDialogState {
     static String field_i;
     static int field_h;
 
-    final static void b(int param0) {
+    final static void drawNoticeMenuWithCountdown(int param0) {
         int var3 = 0;
         int stackIn_19_0 = 0;
         String stackIn_24_0 = null;
@@ -200,7 +200,7 @@ final class LoginDialogState {
         }
     }
 
-    final static String a(int param0) {
+    final static String getCurrentLoginIdentifier(int param0) {
         if (ContactNamePrompt.field_Hb == LoginFlowResources.field_b) {
           return AccountRegistrationPanel.field_S;
         }

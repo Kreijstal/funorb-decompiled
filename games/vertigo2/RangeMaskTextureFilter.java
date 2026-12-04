@@ -109,7 +109,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
             }
           }
           if (MouseWheelInput.field_a) {
-            LobbyLayoutAndPacketState.a(param1, param4, param6, param4, 20, param0, param5, 126, param3);
+            LobbyLayoutAndPacketState.layoutChatComposerPanel(param1, param4, param6, param4, 20, param0, param5, 126, param3);
             SpriteArchiveAndClientClock.field_c.layoutWidgetInRaster(0, param7);
             if (param7) {
               if (0 != ColorImageRowCache.field_a.field_tb) {
@@ -224,7 +224,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4, int param5) {
+    final static void fillRectangleBorderSpans(int param0, int param1, int param2, int param3, byte param4, int param5) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int var6_int = 0;
@@ -256,7 +256,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
         }
     }
 
-    final static void c(byte param0) {
+    final static void updateFullscreenInputNotice(byte param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;

@@ -26,11 +26,11 @@ final class DelegatingCanvas extends java.awt.Canvas {
           return;
         }
         if (param0 >= 64) {
-          LevelSelectionList.a(false, 4, -30962);
+          LevelSelectionList.openClientNoticeMenu(false, 4, -30962);
           return;
         }
         DelegatingCanvas.a((byte) -2);
-        LevelSelectionList.a(false, 4, -30962);
+        LevelSelectionList.openClientNoticeMenu(false, 4, -30962);
     }
 
     final static void a(int param0, UiPanel param1) {

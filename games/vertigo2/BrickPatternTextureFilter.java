@@ -30,7 +30,7 @@ final class BrickPatternTextureFilter extends TextureOperator {
         if (param3 <= 23) {
           field_B = 0;
         }
-        WidgetContainer.b(param1, -1, param0, param2);
+        WidgetContainer.updateQuickChatMenu(param1, -1, param0, param2);
     }
 
     final static DomainValidationStatus validateEmailAddress(String param0, int param1) {
@@ -301,7 +301,7 @@ final class BrickPatternTextureFilter extends TextureOperator {
         var4.field_o = new int[param3];
         var4.field_r = param2;
         AnimationSkeleton.field_v.addFirst(var4, false);
-        WavePatternTextureFilter.a(param1, (byte) 126, var4);
+        WavePatternTextureFilter.sendIntegerArrayRequest(param1, (byte) 126, var4);
         return var4;
     }
 

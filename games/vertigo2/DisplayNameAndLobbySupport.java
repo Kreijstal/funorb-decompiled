@@ -17,7 +17,7 @@ final class DisplayNameAndLobbySupport {
         }
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, int param4) {
+    final static void fillRasterColumn(int param0, byte param1, int param2, int param3, int param4) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -49,7 +49,7 @@ final class DisplayNameAndLobbySupport {
         }
     }
 
-    final static boolean a(byte param0, boolean param1) {
+    final static boolean pollGameConnectionRequest(byte param0, boolean param1) {
         long dupTemp$2 = 0L;
         int var2;
         if (null == PlayerAvatarRenderer.field_q) {

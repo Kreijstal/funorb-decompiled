@@ -94,7 +94,7 @@ final class LineTexturePrimitive extends TextureDrawingPrimitive {
           var5 = this.field_q * param1 >> 12;
           var6 = param0 * this.field_k >> 12;
           var7 = param0 * this.field_o >> 12;
-          FixedPointTrigAndRasterSupport.a(var7, var5, (byte) -4, var6, this.field_a, var4);
+          FixedPointTrigAndRasterSupport.drawClippedRasterLine(var7, var5, (byte) -4, var6, this.field_a, var4);
           return;
         }
     }

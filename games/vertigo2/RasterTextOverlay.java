@@ -429,7 +429,7 @@ final class RasterTextOverlay {
           var14 = param2.getSubmittedText(param0);
           var8 = param6.getSubmittedText(param0);
           if (WeightedObjectCache.field_k == null &&
-            !DisplayNameAndLobbySupport.a((byte) 116, false)) {
+            !DisplayNameAndLobbySupport.pollGameConnectionRequest((byte) 116, false)) {
             stackIn_5_0 = -1;
             return stackIn_5_0;
           }
@@ -491,7 +491,7 @@ final class RasterTextOverlay {
             ProxyAuthenticationRequiredException.field_d = SecondaryNodeHashTable.field_b;
           }
           if (SecondaryNodeHashTable.field_b == ProxyAuthenticationRequiredException.field_d &&
-            AccountNameLoginRequest.a(1, (byte) -104)) {
+            AccountNameLoginRequest.pollGamePacketBytes(1, (byte) -104)) {
             var9Lifetime1 = SoundCache.field_f.readUnsignedByte(-11);
             SoundCache.field_f.position = 0;
             if (var9Lifetime1 >= 100 &&
@@ -512,7 +512,7 @@ final class RasterTextOverlay {
                 ProxyAuthenticationRequiredException.field_d = NumericDateInputWidget.field_O;
                 LobbyLayoutAndPacketState.field_b = -1;
               } else {
-                AccountNameLoginRequest.a(ArchiveNetworkClient.c(1), (byte) -104);
+                AccountNameLoginRequest.pollGamePacketBytes(ArchiveNetworkClient.c(1), (byte) -104);
                 MouseSnapshotSupport.field_a = new Boolean(CachedMaterialTextureSource.readAccountResponseFlag(SoundCache.field_f, 67));
                 SoundCache.field_f.position = 0;
               }
@@ -520,10 +520,10 @@ final class RasterTextOverlay {
           }
           if (ProxyAuthenticationRequiredException.field_d == RandomAccessCacheFile.field_f) {
             var9Lifetime2 = 2;
-            if (AccountNameLoginRequest.a(var9Lifetime2, (byte) -104)) {
+            if (AccountNameLoginRequest.pollGamePacketBytes(var9Lifetime2, (byte) -104)) {
               var10Lifetime1 = SoundCache.field_f.readUnsignedShort((byte) -11);
               SoundCache.field_f.position = 0;
-              if (AccountNameLoginRequest.a(var10Lifetime1, (byte) -104)) {
+              if (AccountNameLoginRequest.pollGamePacketBytes(var10Lifetime1, (byte) -104)) {
                 var11 = AgeValidator.field_m.length;
                 for (var12 = 0; var12 < var11; var12++) {
                   AgeValidator.field_m[var12] = SoundCache.field_f.readCircumfixedString(true);
@@ -536,7 +536,7 @@ final class RasterTextOverlay {
             }
           }
           if (ProxyAuthenticationRequiredException.field_d == NumericDateInputWidget.field_O &&
-            AccountResponseAndPendingRequests.b((byte) -72)) {
+            AccountResponseAndPendingRequests.pollVariableLengthGamePacket((byte) -72)) {
             if (255 != SpriteSheetDecoder.field_f) {
               IconLabelWidget.field_Kb = SoundCache.field_f.readString(128);
             } else {

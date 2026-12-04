@@ -181,7 +181,7 @@ final class NodeHashTableIterator implements Iterator {
           var3 = 0;
         }
         if (TextureMaterialProperties.field_g == 2 &&
-          !ByteStorage.a((byte) 127)) {
+          !ByteStorage.canMessagePrivateChatRecipient((byte) 127)) {
           var3 = 0;
         }
         if (DebouncedFieldValidator.field_f == 84) {
@@ -197,17 +197,17 @@ final class NodeHashTableIterator implements Iterator {
                   var5 = 1;
                 }
                 if (ArchiveProvider.getChatChannelVisibility(0, var5) == 2) {
-                  SecondaryNodeDequeIterator.a(var5, 1, param0, (byte) 118);
+                  SecondaryNodeDequeIterator.setChatChannelFilter(var5, 1, param0, (byte) 118);
                 }
                 ChatPacketAndOverlaySupport.writeChatMessagePacket(TextureMaterialProperties.field_g, GameOverlayResources.field_b, -117, var4_ref_String, param1, -1);
                 SpriteState.resetChatTextInput(0);
               } else {
                 var13 = (String) null;
                 var12 = (String) null;
-                ByteStorage.a((byte) -123, MusicTransitionSupport.field_b, 2, (String) null, 0, (String) null);
+                ByteStorage.postLocalChatMessage((byte) -123, MusicTransitionSupport.field_b, 2, (String) null, 0, (String) null);
                 var15 = (String) null;
                 var14 = (String) null;
-                ByteStorage.a((byte) -7, AccountServiceResult.field_f, 2, (String) null, 0, (String) null);
+                ByteStorage.postLocalChatMessage((byte) -7, AccountServiceResult.field_f, 2, (String) null, 0, (String) null);
                 SpriteState.resetChatTextInput(0);
               }
             }

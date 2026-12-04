@@ -353,10 +353,10 @@ final class VerticalScrollbar extends UiPanel {
 
     final static AccountFormValue createCurrentLoginIdentifier(int param0) {
         if (param0 == 20) {
-          return new AccountFormValue(LoginDialogState.a(-1), LobbyAndRasterUtilities.isAccountTextValidationPending(132199140));
+          return new AccountFormValue(LoginDialogState.getCurrentLoginIdentifier(-1), LobbyAndRasterUtilities.isAccountTextValidationPending(132199140));
         }
         VerticalScrollbar.clearStaticReferences(-87);
-        return new AccountFormValue(LoginDialogState.a(-1), LobbyAndRasterUtilities.isAccountTextValidationPending(132199140));
+        return new AccountFormValue(LoginDialogState.getCurrentLoginIdentifier(-1), LobbyAndRasterUtilities.isAccountTextValidationPending(132199140));
     }
 
     final static void b(int param0, boolean param1) {
