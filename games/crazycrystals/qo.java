@@ -6,7 +6,7 @@ final class qo extends el {
     static String field_p;
     static hj field_k;
     static String field_i;
-    private mi field_j;
+    private Spider field_j;
     private int field_n;
     private int field_m;
     static String field_o;
@@ -57,7 +57,7 @@ final class qo extends el {
         return (fb) (this);
     }
 
-    qo(fq param0, mi param1) {
+    qo(PlayerTileEntity param0, Spider param1) {
         super(param0, 22);
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;

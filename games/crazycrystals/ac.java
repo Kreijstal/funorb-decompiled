@@ -22,10 +22,10 @@ final class ac extends nf {
             return stackIn_2_0;
           }
           this.field_h = this.field_h + 1;
-          if (q.field_a[ma.field_n[param1]].a((byte) 105, param2)) {
-            stackIn_6_0 = new cd(IsaacRandom.field_g, 0, 0, 0, 0);
+          if (q.field_a[LaserBeamTile.field_n[param1]].a((byte) 105, param2)) {
+            stackIn_6_0 = new StickyBall(IsaacRandom.field_g, 0, 0, 0, 0);
           } else {
-            stackIn_6_0 = new gh(IsaacRandom.field_g, 0, 0);
+            stackIn_6_0 = new BouncyBall(IsaacRandom.field_g, 0, 0);
           }
           return (PuzzleTile) (stackIn_6_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -122,7 +122,7 @@ final class ac extends nf {
     }
 
     final void a(byte param0) {
-        TextLayout.field_d.playSampleWithPan(lp.field_b, 100, this.field_h * 48 * gi.field_m, this.field_i / this.field_h);
+        TextLayout.field_d.playSampleWithPan(lp.field_b, 100, this.field_h * 48 * KeyTile.field_m, this.field_i / this.field_h);
         this.field_i = 0;
         this.field_h = 0;
         int var2 = -33 % ((29 - param0) / 42);

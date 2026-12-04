@@ -160,9 +160,9 @@ final class uh extends fa {
     final wh a(int param0) {
         if (param0 != 0) {
           this.a(106);
-          return ea.field_q;
+          return PositionedTileEntity.field_q;
         }
-        return ea.field_q;
+        return PositionedTileEntity.field_q;
     }
 
     static {

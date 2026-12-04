@@ -587,8 +587,8 @@ final class CachedArchiveSource extends ArchiveProvider {
               for (var5_int = 0; rk.field_b > var5_int; var5_int++) {
                 ConfirmedEmailAvailabilityValidator.field_n.payload[var5_int] = var4_ref_mo.field_g[var5_int];
               }
-              fl.field_m = ea.field_n;
-              ea.field_n = Bzip2State.field_u;
+              fl.field_m = PositionedTileEntity.field_n;
+              PositionedTileEntity.field_n = Bzip2State.field_u;
               Bzip2State.field_u = FullscreenNoticeType.field_b;
               FullscreenNoticeType.field_b = var4_ref_mo.field_j;
               return true;
@@ -611,7 +611,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           while (true) {
             if (stackIn_21_0 < 0) {
               ConfirmedEmailAvailabilityValidator.field_n.position = 0;
-              if (!fq.a(1, (byte) 104)) {
+              if (!PlayerTileEntity.a(1, (byte) 104)) {
                 return false;
               }
               sm.field_i = ConfirmedEmailAvailabilityValidator.field_n.readCipheredByte(true);
@@ -622,8 +622,8 @@ final class CachedArchiveSource extends ArchiveProvider {
               return false;
             }
             if (IntrusiveDeque.field_d == 0) {
-              fl.field_m = ea.field_n;
-              ea.field_n = Bzip2State.field_u;
+              fl.field_m = PositionedTileEntity.field_n;
+              PositionedTileEntity.field_n = Bzip2State.field_u;
               Bzip2State.field_u = FullscreenNoticeType.field_b;
               FullscreenNoticeType.field_b = sm.field_i;
               sm.field_i = -1;

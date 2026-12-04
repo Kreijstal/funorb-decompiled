@@ -76,11 +76,11 @@ final class ByteArrayPoolSupport {
             je.field_c[var4Lifetime3] = var17.readUnsignedShort((byte) -7);
           }
           var17.position = -(mg.field_a * 8) - 7 + (param0.length - var3 * 3 + 3);
-          gh.field_z = new int[var3];
+          BouncyBall.field_z = new int[var3];
           for (var4Lifetime4 = 1; var3 > var4Lifetime4; var4Lifetime4++) {
-            gh.field_z[var4Lifetime4] = var17.readUnsignedMedium(false);
-            if (gh.field_z[var4Lifetime4] == 0) {
-              gh.field_z[var4Lifetime4] = 1;
+            BouncyBall.field_z[var4Lifetime4] = var17.readUnsignedMedium(false);
+            if (BouncyBall.field_z[var4Lifetime4] == 0) {
+              BouncyBall.field_z[var4Lifetime4] = 1;
             }
           }
           var17.position = 0;

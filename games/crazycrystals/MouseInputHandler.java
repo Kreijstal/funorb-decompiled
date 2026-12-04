@@ -11,7 +11,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (null != tm.field_b) {
             aq.field_s = 0;
-            fq.field_C = param0.getX();
+            PlayerTileEntity.field_C = param0.getX();
             tn.field_s = param0.getY();
             ArchiveRequest.field_m = true;
           }
@@ -76,7 +76,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (tm.field_b != null) {
             aq.field_s = 0;
-            fq.field_C = -1;
+            PlayerTileEntity.field_C = -1;
             tn.field_s = -1;
             ArchiveRequest.field_m = true;
           }
@@ -99,7 +99,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (tm.field_b != null) {
             aq.field_s = 0;
-            fq.field_C = param0.getX();
+            PlayerTileEntity.field_C = param0.getX();
             tn.field_s = param0.getY();
             ArchiveRequest.field_m = true;
           }
@@ -112,7 +112,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         try {
           if (tm.field_b != null) {
             aq.field_s = 0;
-            fq.field_C = param0.getX();
+            PlayerTileEntity.field_C = param0.getX();
             tn.field_s = param0.getY();
             ArchiveRequest.field_m = true;
           }
@@ -177,7 +177,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (param2 != 0) {
             return;
           }
-          sl.a(param5, param8, 107, param18);
+          OffsetEntityTile.a(param5, param8, 107, param18);
           mo.a(param20, param3, param4, param0, (byte) -16);
           mh.a(param7, -20, param1);
           PuzzleTile.a(param16, param15, param17, param13, param14, (byte) 104);
@@ -277,7 +277,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           var1 = ProgressDialog.field_V;
           if (var1 > 0) {
             if (var1 != 1) {
-              ValidatedTextField.field_T = AgeValidator.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, gh.field_t, 3);
+              ValidatedTextField.field_T = AgeValidator.substituteIndexedPlaceholders(new String[]{Integer.toString(var1)}, BouncyBall.field_t, 3);
             } else {
               ValidatedTextField.field_T = ProxyAuthenticationRequiredException.field_a;
             }
@@ -486,12 +486,12 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             if (-1 == var4) {
               throw new IllegalStateException();
             }
-            sl.field_r = new String[var4];
-            ArrayBlockSupport.copyObjectRange(NetworkGameClient.field_y, 0, sl.field_r, 0, var4);
+            OffsetEntityTile.field_r = new String[var4];
+            ArrayBlockSupport.copyObjectRange(NetworkGameClient.field_y, 0, OffsetEntityTile.field_r, 0, var4);
             ne.field_a = new String[-var4 + (var3_int - 1)];
             ArrayBlockSupport.copyObjectRange(NetworkGameClient.field_y, 1 + var4, ne.field_a, 0, -1 + (-var4 + var3_int));
-            if (jl.field_a.length < sl.field_r.length) {
-              stackIn_59_0 = sl.field_r.length;
+            if (jl.field_a.length < OffsetEntityTile.field_r.length) {
+              stackIn_59_0 = OffsetEntityTile.field_r.length;
             } else {
               stackIn_59_0 = jl.field_a.length;
             }
@@ -522,8 +522,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
               stackIn_69_0 = je.field_i;
               stackIn_69_1 = 6 + var8Lifetime2;
-              if (-var5 + (var8Lifetime2 + sl.field_r.length) >= 0) {
-                stackIn_70_2 = sl.field_r[sl.field_r.length + (var8Lifetime2 - var5)];
+              if (-var5 + (var8Lifetime2 + OffsetEntityTile.field_r.length) >= 0) {
+                stackIn_70_2 = OffsetEntityTile.field_r[OffsetEntityTile.field_r.length + (var8Lifetime2 - var5)];
               } else {
                 stackIn_70_2 = "";
               }
@@ -580,31 +580,31 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           for (var4Lifetime2 = 0; var4Lifetime2 < je.field_i.length; var4Lifetime2++) {
             stackIn_115_0 = gp.field_a;
             if (ub.field_b[var4Lifetime2] >= 0) {
-              stackIn_116_1 = gh.field_w;
+              stackIn_116_1 = BouncyBall.field_w;
             } else {
               stackIn_116_1 = ValidationStatusWidget.field_O;
             }
             gp.field_a = stackIn_115_0 + stackIn_116_1;
           }
-          pf.field_n = -(gp.field_a >> 1) + rn.field_n;
-          cd.field_z = new int[je.field_i.length][];
+          SpiderWebTile.field_n = -(gp.field_a >> 1) + rn.field_n;
+          StickyBall.field_z = new int[je.field_i.length][];
           if (param0 <= 103) {
             return;
           }
           var4Lifetime3 = 0;
-          var5Lifetime3 = pf.field_n;
+          var5Lifetime3 = SpiderWebTile.field_n;
           while (je.field_i.length > var4Lifetime3) {
             var6Lifetime1 = ub.field_b[var4Lifetime3];
             if (var6Lifetime1 >= 0) {
               var7Lifetime2 = vm.measureSelectedFontTextWidthWithIntGuard(-112, true, je.field_i[var4Lifetime3]);
               var5Lifetime3 = var5Lifetime3 + field_a;
               var8Lifetime1 = -(var7Lifetime2 >> 1) + ViewportSizingController.field_b;
-              cd.field_z[var4Lifetime3] = new int[4];
-              cd.field_z[var4Lifetime3][0] = var8Lifetime1 - to.field_d;
-              cd.field_z[var4Lifetime3][1] = var5Lifetime3;
-              cd.field_z[var4Lifetime3][2] = var7Lifetime2 + (to.field_d << 1);
-              var5Lifetime3 = var5Lifetime3 + (field_a + (SoundCache.field_c << 1) + gh.field_w);
-              cd.field_z[var4Lifetime3][3] = gh.field_w + (SoundCache.field_c << 1);
+              StickyBall.field_z[var4Lifetime3] = new int[4];
+              StickyBall.field_z[var4Lifetime3][0] = var8Lifetime1 - to.field_d;
+              StickyBall.field_z[var4Lifetime3][1] = var5Lifetime3;
+              StickyBall.field_z[var4Lifetime3][2] = var7Lifetime2 + (to.field_d << 1);
+              var5Lifetime3 = var5Lifetime3 + (field_a + (SoundCache.field_c << 1) + BouncyBall.field_w);
+              StickyBall.field_z[var4Lifetime3][3] = BouncyBall.field_w + (SoundCache.field_c << 1);
             } else {
               var5Lifetime3 = var5Lifetime3 + ValidationStatusWidget.field_O;
             }

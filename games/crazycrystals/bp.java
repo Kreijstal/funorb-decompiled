@@ -25,7 +25,7 @@ final class bp {
         if (param0 != 6) {
           return -98;
         }
-        return ro.field_n;
+        return MirrorTile.field_n;
     }
 
     static {

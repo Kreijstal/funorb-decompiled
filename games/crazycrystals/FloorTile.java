@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kp extends PuzzleTile implements Cloneable {
+final class FloorTile extends PuzzleTile implements Cloneable {
     private int field_o;
     private int field_i;
     static mk field_k;
@@ -42,12 +42,12 @@ final class kp extends PuzzleTile implements Cloneable {
     final void a(int param0, int param1, int param2) {
         il.field_h[this.field_o].a(128, param2, param1, 60, (byte) -111);
         if (param0 != -29660) {
-          ea var5 = (ea) null;
-          this.a(18, (PuzzleTile[][]) null, true, 111, -32, -11, (ea) null, 78);
+          PositionedTileEntity var5 = (PositionedTileEntity) null;
+          this.a(18, (PuzzleTile[][]) null, true, 111, -32, -11, (PositionedTileEntity) null, 78);
         }
     }
 
-    final static String a(String param0, String param1, String param2, int param3, ResourceArchive param4) {
+    final static String formatArchiveLoadProgress(String param0, String param1, String param2, int param3, ResourceArchive param4) {
         RuntimeException var5 = null;
         String stackIn_5_0 = null;
         String stackIn_7_0 = null;
@@ -63,7 +63,7 @@ final class kp extends PuzzleTile implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 != 3) {
-            kp.resetStaticState(false);
+            FloorTile.resetStaticState(false);
           }
           if (!param4.ensureIndexLoaded((byte) 102)) {
             stackIn_5_0 = (String) (param0);
@@ -144,7 +144,7 @@ final class kp extends PuzzleTile implements Cloneable {
         return 3;
     }
 
-    kp() {
+    FloorTile() {
         this(0);
     }
 
@@ -152,10 +152,10 @@ final class kp extends PuzzleTile implements Cloneable {
         wd.field_j = wd.field_j - 1;
         fn.field_j = fn.field_j + ArchiveNetworkClient.field_l;
         if (param1 == -110) {
-          return new pf(param2, param0, (PuzzleTile) (this)).a(param0, (byte) -110, param2);
+          return new SpiderWebTile(param2, param0, (PuzzleTile) (this)).a(param0, (byte) -110, param2);
         }
-        kp.resetStaticState(true);
-        return new pf(param2, param0, (PuzzleTile) (this)).a(param0, (byte) -110, param2);
+        FloorTile.resetStaticState(true);
+        return new SpiderWebTile(param2, param0, (PuzzleTile) (this)).a(param0, (byte) -110, param2);
     }
 
     final PuzzleTile a(PuzzleTile param0, int param1, int param2, PuzzleTile[][] param3, RgbSprite[] param4, byte param5) {
@@ -213,7 +213,7 @@ final class kp extends PuzzleTile implements Cloneable {
         }
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, ea param6, int param7) {
+    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -290,7 +290,7 @@ final class kp extends PuzzleTile implements Cloneable {
         field_k = null;
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, fq param5, int param6) {
+    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         RgbSprite[] var9 = null;
         RuntimeException stackIn_6_0 = null;
@@ -328,14 +328,14 @@ final class kp extends PuzzleTile implements Cloneable {
 
     final void setTileVariant(int param0, int param1) {
         if (param1 < 61) {
-          kp.resetStaticState(true);
+          FloorTile.resetStaticState(true);
           this.field_o = param0;
           return;
         }
         this.field_o = param0;
     }
 
-    kp(int param0) {
+    FloorTile(int param0) {
         this.field_i = -1;
         this.field_o = param0;
     }

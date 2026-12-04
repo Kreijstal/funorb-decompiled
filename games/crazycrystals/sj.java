@@ -74,7 +74,7 @@ final class sj {
         try {
           var4_int = 13 % ((-38 - param3) / 55);
           if (gm.a(param2, param0, true, param1)) {
-            stackIn_4_0 = tn.b(true);
+            stackIn_4_0 = tn.createFirstRgbSprite(true);
             return stackIn_4_0;
           }
           stackIn_2_0 = null;

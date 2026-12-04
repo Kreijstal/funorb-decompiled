@@ -7,7 +7,7 @@ final class LaserTraceCursor {
     static RgbSprite[] field_f;
     int field_c;
     private int field_g;
-    ma field_a;
+    LaserBeamTile field_a;
     int field_b;
 
     public static void clearLaserCursorGlobals(byte param0) {

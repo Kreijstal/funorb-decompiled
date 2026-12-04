@@ -21,7 +21,7 @@ final class gm {
             }
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "toserverlist.ws");
-              param0.getAppletContext().showDocument(gh.a(param0, var2, (byte) 67), "_top");
+              param0.getAppletContext().showDocument(BouncyBall.a(param0, var2, (byte) 67), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -104,10 +104,10 @@ final class gm {
           var4++;
         }
         if (param3 == 12184) {
-          return pf.field_m[var4];
+          return SpiderWebTile.field_m[var4];
         }
         field_c = (int[]) null;
-        return pf.field_m[var4];
+        return SpiderWebTile.field_m[var4];
     }
 
     static {

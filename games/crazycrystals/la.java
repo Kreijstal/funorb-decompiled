@@ -95,8 +95,8 @@ final class la {
             var12.bindAsRenderTarget();
             ra.field_c.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{pb.field_b}, qo.field_i, 3), var6, 40, 16777215, -1);
             rn.field_k.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{pb.field_b}, fj.field_a, 3), var6, 60, 16777215, -1);
-            ra.field_c.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{fp.field_b}, fq.field_z, 3), var6, 110, 16777215, -1);
-            rn.field_k.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{fp.field_b}, ro.field_s, 3), var6, 130, 16777215, -1);
+            ra.field_c.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{fp.field_b}, PlayerTileEntity.field_z, 3), var6, 110, 16777215, -1);
+            rn.field_k.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{fp.field_b}, MirrorTile.field_s, 3), var6, 130, 16777215, -1);
             ra.field_c.drawCentred(NanoFrameTimer.field_f, var6, 180, 16777215, -1);
             rn.field_k.drawCentred(IntrusiveNode.field_c, var6, 200, 16777215, -1);
             hb.a(3, var12.field_u, 0, var12.field_l, var12, -35, 1, 0);
@@ -108,8 +108,8 @@ final class la {
               hb.a(3, NetworkArchiveRequest.field_v[var7].field_u, 0, NetworkArchiveRequest.field_v[var7].field_l, NetworkArchiveRequest.field_v[var7], -76, 1, 0);
             }
             hf.field_c = null;
-            kp.field_n = EditableTextField.field_E.copy();
-            kp.field_n.bindAsRenderTarget();
+            FloorTile.field_n = EditableTextField.field_E.copy();
+            FloorTile.field_n.bindAsRenderTarget();
             ne.a(0, SoftwareRasterizer.field_l, -102, 64, 0, 2 * SoftwareRasterizer.field_d / 3);
             SoftwareRasterizer.setRasterBuffer(var28, var2, var3);
             SoftwareRasterizer.restoreClip(SpriteGeometry.field_m);
@@ -188,15 +188,15 @@ final class la {
             SoftwareRasterizer.setRasterBuffer(var29, var2Lifetime1, var3Lifetime1);
             SoftwareRasterizer.restoreClip(SpriteGeometry.field_m);
           }
-          if (null != gh.field_A &&
+          if (null != BouncyBall.field_A &&
             rn.field_k != null) {
             var30 = SoftwareRasterizer.field_i;
             var2Lifetime2 = SoftwareRasterizer.field_l;
             var3Lifetime2 = SoftwareRasterizer.field_d;
             SoftwareRasterizer.saveClip(SpriteGeometry.field_m);
             var16 = new RgbSprite(412, 43);
-            var17 = AgeValidator.substituteIndexedPlaceholders(new String[]{gh.field_A}, nk.field_l, 3);
-            gh.field_A = null;
+            var17 = AgeValidator.substituteIndexedPlaceholders(new String[]{BouncyBall.field_A}, nk.field_l, 3);
+            BouncyBall.field_A = null;
             var16.bindAsRenderTarget();
             rn.field_k.drawParagraph(var17, 3, 3, var16.field_l - 6, var16.field_u - 6, 16777215, -1, 0, 1, rn.field_k.field_o + rn.field_k.field_u);
             hb.a(3, var16.field_u, 0, var16.field_l, var16, -38, 1, 0);
@@ -245,7 +245,7 @@ final class la {
             ad.field_h.draw(231, 390);
             var1 = EditableTextField.field_E;
             if (AwtRasterBuffer.field_f.field_c == 0) {
-              var1 = kp.field_n;
+              var1 = FloorTile.field_n;
             }
             var1.draw(0, 0);
             stackIn_51_0 = 40;

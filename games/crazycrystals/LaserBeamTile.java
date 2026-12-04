@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ma extends pn {
+final class LaserBeamTile extends TileOverlay {
     static ResourceArchive field_p;
     static String field_o;
     static int[] field_n;
@@ -65,7 +65,7 @@ final class ma extends pn {
         return this.field_l.a(param0, param1);
     }
 
-    final PuzzleTile a(int param0, ea param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
+    final PuzzleTile a(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
         RuntimeException var8 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -133,7 +133,7 @@ final class ma extends pn {
         }
     }
 
-    private ma(RgbSprite param0, PuzzleTile param1, ma param2) {
+    private LaserBeamTile(RgbSprite param0, PuzzleTile param1, LaserBeamTile param2) {
         super(param1);
         try {
           this.field_q = param0;
@@ -146,7 +146,7 @@ final class ma extends pn {
         }
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, fq param5, int param6) {
+    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -355,12 +355,12 @@ final class ma extends pn {
         }
     }
 
-    final nj showTileTooltip(int param0, nj param1) {
-        nj var3 = null;
+    final TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
+        TileInspectionEntry var3 = null;
         RuntimeException var3_ref = null;
-        ma var4 = null;
-        nj stackIn_4_0 = null;
-        nj stackIn_6_0 = null;
+        LaserBeamTile var4 = null;
+        TileInspectionEntry stackIn_4_0 = null;
+        TileInspectionEntry stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -368,12 +368,12 @@ final class ma extends pn {
         try {
           var3 = this.field_l.showTileTooltip(param0, param1);
           if (var3 != null &&
-            !(var3.field_a instanceof pf)) {
+            !(var3.field_a instanceof SpiderWebTile)) {
             stackIn_4_0 = var3;
             return stackIn_4_0;
           }
-          var4 = (ma) null;
-          stackIn_6_0 = PacketBuffer.a(WhirlpoolHasher.field_f, param1, new ma(ac.field_j, new kp(-1), (ma) null), (byte) -83, gg.field_e);
+          var4 = (LaserBeamTile) null;
+          stackIn_6_0 = PacketBuffer.a(WhirlpoolHasher.field_f, param1, new LaserBeamTile(ac.field_j, new FloorTile(-1), (LaserBeamTile) null), (byte) -83, gg.field_e);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -389,7 +389,7 @@ final class ma extends pn {
         }
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, ea param6, int param7) {
+    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -466,7 +466,7 @@ final class ma extends pn {
         }
     }
 
-    ma(RgbSprite param0, PuzzleTile param1, LaserTraceCursor param2) {
+    LaserBeamTile(RgbSprite param0, PuzzleTile param1, LaserTraceCursor param2) {
         this(param0, param1, param2.field_a);
         try {
           param2.field_a = this;
@@ -527,7 +527,7 @@ final class ma extends pn {
         field_m = null;
         field_p = null;
         if (param0 < 39) {
-          ma.clearStaticReferences(-74);
+          LaserBeamTile.clearStaticReferences(-74);
         }
     }
 

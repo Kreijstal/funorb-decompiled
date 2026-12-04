@@ -52,7 +52,7 @@ abstract class PuzzleTile {
         }
     }
 
-    void a(fq param0, int param1) {
+    void a(PlayerTileEntity param0, int param1) {
         try {
           if (param1 < 126) {
             this.b(true, false);
@@ -84,7 +84,7 @@ abstract class PuzzleTile {
         return this;
     }
 
-    PuzzleTile a(int param0, ea param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
+    PuzzleTile a(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
         RuntimeException var8 = null;
         PuzzleTile stackIn_2_0 = null;
         RuntimeException stackIn_7_0 = null;
@@ -136,7 +136,7 @@ abstract class PuzzleTile {
         try {
           sg.field_b = ValidationStatusWidget.field_P;
           if (param3 == 255) {
-            stackIn_9_0 = !(ro.field_n >= 13);
+            stackIn_9_0 = !(MirrorTile.field_n >= 13);
             nn.field_a = oe.createAccountSuccessResult(stackIn_9_0, (byte) 119);
             var6 = (String[]) null;
             rk.a((String[]) null, 3928);
@@ -263,14 +263,14 @@ abstract class PuzzleTile {
     void refreshTileBoardState(int param0, int param1, PuzzleTile[][] param2, int param3) {
         try {
           if (param0 <= 24) {
-            this.a(87, (ea) null, -85, 69, (byte) 5, 44, (PuzzleTile[][]) null);
+            this.a(87, (PositionedTileEntity) null, -85, 69, (byte) 5, 44, (PuzzleTile[][]) null);
           }
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "f.CC(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
-    boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, fq param5, int param6) {
+    boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -304,7 +304,7 @@ abstract class PuzzleTile {
         }
     }
 
-    int a(int param0, int param1, int param2, fq param3, int param4) {
+    int a(int param0, int param1, int param2, PlayerTileEntity param3, int param4) {
         RuntimeException var6 = null;
         hj var7 = null;
         int stackIn_3_0 = 0;
@@ -392,7 +392,7 @@ abstract class PuzzleTile {
         return false;
     }
 
-    nj showTileTooltip(int param0, nj param1) {
+    TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
         RuntimeException var3 = null;
         String var4 = null;
         Object stackIn_3_0 = null;
@@ -407,7 +407,7 @@ abstract class PuzzleTile {
           var4 = (String) null;
           PuzzleTile.setAccountResponseMessage((byte) 49, (String[]) null, (String) null, 47);
           stackIn_3_0 = null;
-          return (nj) (stackIn_3_0);
+          return (TileInspectionEntry) (stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
@@ -518,11 +518,11 @@ abstract class PuzzleTile {
 
     void setTileVariant(int param0, int param1) {
         if (param1 < 61) {
-          this.a(22, (ea) null, 62, 110, (byte) -119, -24, (PuzzleTile[][]) null);
+          this.a(22, (PositionedTileEntity) null, 62, 110, (byte) -119, -24, (PuzzleTile[][]) null);
         }
     }
 
-    boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, ea param6, int param7) {
+    boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -600,7 +600,7 @@ abstract class PuzzleTile {
     PuzzleTile a(LaserTraceCursor param0, byte param1, boolean param2, PuzzleTile[][] param3) {
         RuntimeException var5 = null;
         PuzzleTile stackIn_2_0 = null;
-        ma stackIn_4_0 = null;
+        LaserBeamTile stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -609,7 +609,7 @@ abstract class PuzzleTile {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 < -74) {
-            stackIn_4_0 = new ma(param0.getStraightBeamSprite((byte) 84), this, param0);
+            stackIn_4_0 = new LaserBeamTile(param0.getStraightBeamSprite((byte) 84), this, param0);
             return (PuzzleTile) ((Object) stackIn_4_0);
           }
           stackIn_2_0 = (PuzzleTile) null;

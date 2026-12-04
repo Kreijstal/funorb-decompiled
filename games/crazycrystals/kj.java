@@ -26,7 +26,7 @@ final class kj {
         if (param0 <= 16) {
           return;
         }
-        ma.field_n = null;
+        LaserBeamTile.field_n = null;
         vm.field_j = null;
     }
 
@@ -67,7 +67,7 @@ final class kj {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_f == ModalDialogHost.field_D[var3].field_f) {
               var4 = ModalDialogHost.field_D[var3].a(true);
-              if (cj.field_A < cl.field_j[var4]) {
+              if (Bomb.field_A < cl.field_j[var4]) {
                 cl.field_j[var4] = cl.field_j[var4] - 1;
                 decompiledFrameRemainder0 = false;
               }

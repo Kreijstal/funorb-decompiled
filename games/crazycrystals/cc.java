@@ -41,7 +41,7 @@ final class cc {
           }
           var6 = param1.getParameter("currency");
           if (var6 != null &&
-            cd.a((CharSequence) ((Object) var6), (byte) -98)) {
+            StickyBall.a((CharSequence) ((Object) var6), (byte) -98)) {
             IntHashTable.field_d = ti.a(100, (CharSequence) ((Object) var6));
           } else {
             IntHashTable.field_d = 2;

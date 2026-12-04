@@ -252,7 +252,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_b = gi.computeCrc32Prefix(param0.length, param0, 26009);
+          this.field_b = KeyTile.computeCrc32Prefix(param0.length, param0, 26009);
           if (this.field_b != param1) {
             throw new RuntimeException();
           }

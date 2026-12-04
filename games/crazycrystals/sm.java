@@ -152,9 +152,9 @@ final class sm extends ResultScenePhase {
           180 <= DebouncedFieldValidator.field_a.field_f) {
           return (ResultScenePhase) (this);
         }
-        nj.field_k = FloatingScoreLabel.field_a[0].length;
+        TileInspectionEntry.field_k = FloatingScoreLabel.field_a[0].length;
         DualLinkNode.a(0, param0, 0, FloatingScoreLabel.field_a);
-        nj.field_k = 0;
+        TileInspectionEntry.field_k = 0;
         if (this.field_g >= 60) {
           jj.field_b = jj.field_b - (~jj.field_b >> 3);
           if (jj.field_b >= FloatingScoreLabel.field_l) {

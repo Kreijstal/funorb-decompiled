@@ -225,8 +225,8 @@ final class da extends ue {
             return false;
           }
         }
-        var4 = MusicPatch.field_l[param0] + BufferedSocket.field_i[param0] + cd.field_u[param0];
-        var5 = cd.field_u[param3] + BufferedSocket.field_i[param3] + MusicPatch.field_l[param3];
+        var4 = MusicPatch.field_l[param0] + BufferedSocket.field_i[param0] + StickyBall.field_u[param0];
+        var5 = StickyBall.field_u[param3] + BufferedSocket.field_i[param3] + MusicPatch.field_l[param3];
         if (var4 < var5) {
           return true;
         }
@@ -291,7 +291,7 @@ final class da extends ue {
           DraggableWidgetContainer.a(false, var3, 320, 320, var4 * (double)var11.length, 31, var4, 130, (byte) -32, (double)var11[0].length * var4);
           if (this.field_e > this.field_i) {
             var6 = AgeValidator.substituteIndexedPlaceholders(new String[]{((an) (this.field_d[this.field_e])).field_p}, ValidationStatusWidget.field_J, 3);
-            var7 = cj.field_E;
+            var7 = Bomb.field_E;
             var8 = 20 * go.field_l.lineCount(var6, 304);
             var9 = go.field_l.lineCount(var7, 304) * 20;
             SoftwareRasterizer.fillRectangleAlpha(31, 130, 320, var8, 0, 192);
@@ -316,7 +316,7 @@ final class da extends ue {
               if (this.e(param0 + 112, this.field_e) == this.field_e) {
                 var3_ref = an.field_u;
               } else {
-                var3_ref = ro.field_t;
+                var3_ref = MirrorTile.field_t;
               }
               var5 = 16760896;
               var4_ref_String = vl.field_c;
@@ -576,7 +576,7 @@ final class da extends ue {
         var5 = CrazyCrystals.field_B;
         try {
           wn.field_b = wn.field_b + 65536;
-          while (65536 <= pn.b(wn.field_b, 160, ByteArrayPoolSupport.field_a)) {
+          while (65536 <= TileOverlay.multiplyFixed16(wn.field_b, 160, ByteArrayPoolSupport.field_a)) {
             wn.field_b = wn.field_b - ByteArrayPoolSupport.field_a;
             LevelLostEntrancePhase.field_g = LevelLostEntrancePhase.field_g + 1;
           }

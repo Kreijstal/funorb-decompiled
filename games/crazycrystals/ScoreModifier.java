@@ -47,11 +47,11 @@ abstract class ScoreModifier {
               }
               incrementValue$1 = var6;
               var6++;
-              param4 = gh.field_E[incrementValue$1];
+              param4 = BouncyBall.field_E[incrementValue$1];
               dupTemp$2 = param2[param4];
               dupTemp$3 = param3[dupTemp$2];
               param3[dupTemp$2] = dupTemp$3 + 1;
-              gh.field_E[dupTemp$3] = param4;
+              BouncyBall.field_E[dupTemp$3] = param4;
             }
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -94,7 +94,7 @@ abstract class ScoreModifier {
           }
           fm.field_s = FullscreenNoticeType.a(-1, "sprites_player_death_electrocution_player", "", param1);
           LaserTraceCursor.field_f = FullscreenNoticeType.a(-1, "sprites_player_death_electrocution_skeleton", "", param1);
-          ro.field_u = FullscreenNoticeType.a(~param0, "sprites_player_death_electrocution_halo", "", param1);
+          MirrorTile.field_u = FullscreenNoticeType.a(~param0, "sprites_player_death_electrocution_halo", "", param1);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ln.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

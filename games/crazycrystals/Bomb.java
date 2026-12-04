@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cj extends qf implements Cloneable {
+final class Bomb extends qf implements Cloneable {
     private int field_z;
     private boolean field_B;
     static PcmSample field_x;
@@ -18,7 +18,7 @@ final class cj extends qf implements Cloneable {
         }
         if (!param0) {
           byte[] var4 = (byte[]) null;
-          cj.a(-101, 72, (CipherPacketBuffer) null, (byte[]) null);
+          Bomb.a(-101, 72, (CipherPacketBuffer) null, (byte[]) null);
         }
         to.field_c = to.field_c + 1;
     }
@@ -288,7 +288,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_1) {
                         statePc = ((Object) stateCaught_1 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_1);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_1);
                         }
                         caughtException = stateCaught_1;
                         continue scanLoop1;
@@ -328,7 +328,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_3) {
                         statePc = ((Object) stateCaught_3 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_3);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_3);
                         }
                         caughtException = stateCaught_3;
                         continue scanLoop1;
@@ -341,7 +341,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_8) {
                         statePc = ((Object) stateCaught_8 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_8);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_8);
                         }
                         caughtException = stateCaught_8;
                         continue scanLoop1;
@@ -355,7 +355,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_9) {
                         statePc = ((Object) stateCaught_9 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_9);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_9);
                         }
                         caughtException = stateCaught_9;
                         continue scanLoop1;
@@ -369,7 +369,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_10) {
                         statePc = ((Object) stateCaught_10 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_10);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_10);
                         }
                         caughtException = stateCaught_10;
                         continue scanLoop1;
@@ -403,7 +403,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_11) {
                         statePc = ((Object) stateCaught_11 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_11);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_11);
                         }
                         caughtException = stateCaught_11;
                         continue scanLoop1;
@@ -527,7 +527,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_16) {
                         statePc = ((Object) stateCaught_16 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_16);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_16);
                         }
                         caughtException = stateCaught_16;
                         continue scanLoop1;
@@ -550,7 +550,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_23) {
                         statePc = ((Object) stateCaught_23 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_23);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_23);
                         }
                         caughtException = stateCaught_23;
                         continue scanLoop1;
@@ -564,7 +564,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_25) {
                         statePc = ((Object) stateCaught_25 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_25);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_25);
                         }
                         caughtException = stateCaught_25;
                         continue scanLoop1;
@@ -685,7 +685,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_26) {
                         statePc = ((Object) stateCaught_26 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_26);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_26);
                         }
                         caughtException = stateCaught_26;
                         continue scanLoop1;
@@ -711,7 +711,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_33) {
                         statePc = ((Object) stateCaught_33 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_33);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_33);
                         }
                         caughtException = stateCaught_33;
                         continue scanLoop1;
@@ -725,7 +725,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_36) {
                         statePc = ((Object) stateCaught_36 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_36);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_36);
                         }
                         caughtException = stateCaught_36;
                         continue scanLoop1;
@@ -788,7 +788,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_37) {
                         statePc = ((Object) stateCaught_37 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_37);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_37);
                         }
                         caughtException = stateCaught_37;
                         continue scanLoop1;
@@ -814,7 +814,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_41) {
                         statePc = ((Object) stateCaught_41 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_41);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_41);
                         }
                         caughtException = stateCaught_41;
                         continue scanLoop1;
@@ -828,7 +828,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_44) {
                         statePc = ((Object) stateCaught_44 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_44);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_44);
                         }
                         caughtException = stateCaught_44;
                         continue scanLoop1;
@@ -868,7 +868,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_45) {
                         statePc = ((Object) stateCaught_45 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_45);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_45);
                         }
                         caughtException = stateCaught_45;
                         continue scanLoop1;
@@ -889,7 +889,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_47) {
                         statePc = ((Object) stateCaught_47 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_47);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_47);
                         }
                         caughtException = stateCaught_47;
                         continue scanLoop1;
@@ -910,7 +910,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_48) {
                         statePc = ((Object) stateCaught_48 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_48);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_48);
                         }
                         caughtException = stateCaught_48;
                         continue scanLoop1;
@@ -936,7 +936,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_49) {
                         statePc = ((Object) stateCaught_49 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_49);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_49);
                         }
                         caughtException = stateCaught_49;
                         continue scanLoop1;
@@ -950,7 +950,7 @@ final class cj extends qf implements Cloneable {
                     } catch (Throwable stateCaught_52) {
                         statePc = ((Object) stateCaught_52 instanceof RuntimeException ? 54 : -1);
                         if (statePc == -1) {
-                            throw cj.<RuntimeException>throwUnchecked(stateCaught_52);
+                            throw Bomb.<RuntimeException>throwUnchecked(stateCaught_52);
                         }
                         caughtException = stateCaught_52;
                         continue scanLoop1;
@@ -1011,7 +1011,7 @@ final class cj extends qf implements Cloneable {
         var8 = CrazyCrystals.field_B;
         try {
           if (param1 != 2048) {
-            cj.releaseDeclaredStaticReferences((byte) 73);
+            Bomb.releaseDeclaredStaticReferences((byte) 73);
           }
           var4_int = param2.readBits((byte) -61, param0);
           if (var4_int == 0) {
@@ -1055,7 +1055,7 @@ final class cj extends qf implements Cloneable {
         }
     }
 
-    cj(PuzzleTile param0, int param1, int param2, int param3) {
+    Bomb(PuzzleTile param0, int param1, int param2, int param3) {
         super(param0);
         this.field_B = false;
         this.field_z = 0;
@@ -1071,7 +1071,7 @@ final class cj extends qf implements Cloneable {
         this.field_D = param0;
         if (param1 < 61) {
           byte[] var4 = (byte[]) null;
-          cj.a(29, -120, (CipherPacketBuffer) null, (byte[]) null);
+          Bomb.a(29, -120, (CipherPacketBuffer) null, (byte[]) null);
         }
     }
 
@@ -1093,20 +1093,20 @@ final class cj extends qf implements Cloneable {
         field_E = null;
     }
 
-    final nj showTileTooltip(int param0, nj param1) {
+    final TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
         RuntimeException var3 = null;
-        nj stackIn_2_0 = null;
-        nj stackIn_4_0 = null;
+        TileInspectionEntry stackIn_2_0 = null;
+        TileInspectionEntry stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 23525) {
-            stackIn_4_0 = PacketBuffer.a(ConfirmedEmailAvailabilityValidator.field_i, param1, new cj(new kp(-1), this.field_D, 0, 0), (byte) -83, bd.field_l);
+            stackIn_4_0 = PacketBuffer.a(ConfirmedEmailAvailabilityValidator.field_i, param1, new Bomb(new FloorTile(-1), this.field_D, 0, 0), (byte) -83, bd.field_l);
             return stackIn_4_0;
           }
-          stackIn_2_0 = (nj) null;
+          stackIn_2_0 = (TileInspectionEntry) null;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1194,7 +1194,7 @@ final class cj extends qf implements Cloneable {
 
     final boolean a(byte param0, PuzzleTile[][] param1, PuzzleTile param2) {
         RuntimeException var4 = null;
-        fq var5 = null;
+        PlayerTileEntity var5 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -1203,8 +1203,8 @@ final class cj extends qf implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 42) {
-            var5 = (fq) null;
-            this.a(96, -108, 70, (PuzzleTile[][]) null, -76, (fq) null, -124);
+            var5 = (PlayerTileEntity) null;
+            this.a(96, -108, 70, (PuzzleTile[][]) null, -76, (PlayerTileEntity) null, -124);
           }
           if (0 != this.field_z) {
             return true;
@@ -1309,7 +1309,7 @@ final class cj extends qf implements Cloneable {
         }
     }
 
-    final boolean a(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, fq param5, int param6) {
+    final boolean a(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_9_0 = null;

@@ -15,7 +15,7 @@ final class rn extends rd {
     final PuzzleTile a(boolean param0, int param1, int param2, int param3, ta param4) {
         RuntimeException var6 = null;
         String var7 = null;
-        mi stackIn_3_0 = null;
+        Spider stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -27,7 +27,7 @@ final class rn extends rd {
           }
           this.field_l = this.field_l + param3;
           this.field_m = this.field_m + 1;
-          stackIn_3_0 = new mi(IsaacRandom.field_g, true);
+          stackIn_3_0 = new Spider(IsaacRandom.field_g, true);
           return (PuzzleTile) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -92,7 +92,7 @@ final class rn extends rd {
     }
 
     final void a(byte param0) {
-        TextLayout.field_d.playSampleWithPan(ad.field_k, 100, 48 * gi.field_m * this.field_m, this.field_l / this.field_m);
+        TextLayout.field_d.playSampleWithPan(ad.field_k, 100, 48 * KeyTile.field_m * this.field_m, this.field_l / this.field_m);
         this.field_m = 0;
         int var2 = -42 / ((29 - param0) / 42);
         this.field_l = 0;

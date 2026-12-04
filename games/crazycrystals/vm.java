@@ -84,7 +84,7 @@ final class vm {
         try {
           var3_int = 125 % ((param0 - 22) / 36);
           if (param1) {
-            stackIn_4_0 = gh.field_F.stringWidth(param2);
+            stackIn_4_0 = BouncyBall.field_F.stringWidth(param2);
             return stackIn_4_0;
           }
           stackIn_2_0 = ec.field_m.stringWidth(param2);
@@ -165,7 +165,7 @@ final class vm {
         try {
           var3_int = 125 % ((param0 - 22) / 36);
           if (param1) {
-            stackIn_4_0 = gh.field_F.stringWidth(param2);
+            stackIn_4_0 = BouncyBall.field_F.stringWidth(param2);
             return stackIn_4_0;
           }
           stackIn_2_0 = ec.field_m.stringWidth(param2);

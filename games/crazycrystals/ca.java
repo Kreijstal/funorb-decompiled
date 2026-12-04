@@ -101,7 +101,7 @@ final class ca extends IntrusiveNode {
           if (param2 <= uo.field_m) {
             MusicPatch.field_l[SecondaryNodeDeque.field_c] = param0;
             BufferedSocket.field_i[SecondaryNodeDeque.field_c] = param1;
-            cd.field_u[SecondaryNodeDeque.field_c] = param5;
+            StickyBall.field_u[SecondaryNodeDeque.field_c] = param5;
             var6 = param5 + param1 + param0;
             if (var6 == 0) {
               stackIn_45_0 = 0;
@@ -126,7 +126,7 @@ final class ca extends IntrusiveNode {
           em.field_i = param2;
           MusicPatch.field_l[SecondaryNodeDeque.field_c] = param0;
           BufferedSocket.field_i[SecondaryNodeDeque.field_c] = param1;
-          cd.field_u[SecondaryNodeDeque.field_c] = param5;
+          StickyBall.field_u[SecondaryNodeDeque.field_c] = param5;
           var6 = param5 + param1 + param0;
           if (var6 == 0) {
             stackIn_32_0 = 0;
@@ -139,7 +139,7 @@ final class ca extends IntrusiveNode {
           if (param2 <= uo.field_m) {
             MusicPatch.field_l[SecondaryNodeDeque.field_c] = param0;
             BufferedSocket.field_i[SecondaryNodeDeque.field_c] = param1;
-            cd.field_u[SecondaryNodeDeque.field_c] = param5;
+            StickyBall.field_u[SecondaryNodeDeque.field_c] = param5;
             var6 = param5 + param1 + param0;
             if (var6 == 0) {
               stackIn_5_0 = 0;
@@ -151,7 +151,7 @@ final class ca extends IntrusiveNode {
             em.field_i = param2;
             MusicPatch.field_l[SecondaryNodeDeque.field_c] = param0;
             BufferedSocket.field_i[SecondaryNodeDeque.field_c] = param1;
-            cd.field_u[SecondaryNodeDeque.field_c] = param5;
+            StickyBall.field_u[SecondaryNodeDeque.field_c] = param5;
             var6 = param5 + param1 + param0;
             if (var6 == 0) {
               stackIn_18_0 = 0;

@@ -87,7 +87,7 @@ final class rg {
             } else {
               param1 = 2;
               if (ne.field_d) {
-                param0 = cb.field_r;
+                param0 = TeleportTile.field_r;
               } else {
                 param0 = DisplayMode.field_d;
               }
@@ -96,7 +96,7 @@ final class rg {
             var3_int = 1;
             if (param1 == 10) {
               var3_int = 0;
-              gh.f((byte) -10);
+              BouncyBall.f((byte) -10);
             }
             if (var3_int != 0) {
               if (qd.field_q) {

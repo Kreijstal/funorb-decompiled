@@ -20,7 +20,7 @@ final class mo extends IntrusiveNode {
     }
 
     final static void a(int param0, int param1, int param2, int param3, byte param4) {
-        gh.field_w = param3;
+        BouncyBall.field_w = param3;
         kb.field_h = param1;
         ValidationStatusWidget.field_O = param0;
         sc.field_g = param2;

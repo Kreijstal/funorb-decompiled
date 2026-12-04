@@ -162,18 +162,18 @@ final class LevelCompleteScene extends AnimatedResultScene {
         var7 = CrazyCrystals.field_B;
         this.drawResultBoard(7.5, true);
         if (jj.field_b >= 0) {
-          for (var2 = 0; var2 < ma.field_n.length; var2++) {
-            if (q.field_a[ma.field_n[var2]].field_h) {
+          for (var2 = 0; var2 < LaserBeamTile.field_n.length; var2++) {
+            if (q.field_a[LaserBeamTile.field_n[var2]].field_h) {
               stackIn_7_0 = DialogMessagePane.field_A;
             } else {
               stackIn_7_0 = vj.field_a[11][this.field_g >> 2];
             }
             var8 = stackIn_7_0;
             var3 = var8;
-            var4 = LevelCompleteEntrancePhase.field_f[ma.field_n[var2]];
+            var4 = LevelCompleteEntrancePhase.field_f[LaserBeamTile.field_n[var2]];
             var8.drawGrayModulated(-37 + 15 * m.field_l[var2], -37 + (240 + jj.field_b) + 0 - 24, var4);
-            if (q.field_a[ma.field_n[var2]].field_i != 0) {
-              go.field_l.drawRightAligned(Integer.toString(q.field_a[ma.field_n[var2]].field_i), 15 * (m.field_l[var2] + 9) - 37, 460 + (0 + jj.field_b - 255), var4, -1);
+            if (q.field_a[LaserBeamTile.field_n[var2]].field_i != 0) {
+              go.field_l.drawRightAligned(Integer.toString(q.field_a[LaserBeamTile.field_n[var2]].field_i), 15 * (m.field_l[var2] + 9) - 37, 460 + (0 + jj.field_b - 255), var4, -1);
             }
             if (0 != pd.field_g[var2]) {
               go.field_l.drawRightAligned(Integer.toString(pd.field_g[var2]), -37 + (m.field_l[var2] + 9) * 15, -255 + (0 + jj.field_b) + 480, 16760896, -1);
@@ -287,13 +287,13 @@ final class LevelCompleteScene extends AnimatedResultScene {
         }
         m.field_l = new int[var4];
         pd.field_g = new int[var4];
-        ma.field_n = new int[var4];
+        LaserBeamTile.field_n = new int[var4];
         var4Lifetime1 = 0;
         for (var5Lifetime1 = 0; var5Lifetime1 < 3; var5Lifetime1++) {
           if (q.field_a[var5Lifetime1].field_b) {
             incrementValue$0 = var4Lifetime1;
             var4Lifetime1++;
-            ma.field_n[incrementValue$0] = var5Lifetime1;
+            LaserBeamTile.field_n[incrementValue$0] = var5Lifetime1;
           }
         }
         var5Lifetime2 = (-(11 * var4Lifetime1) + 39) / 2;
@@ -422,16 +422,16 @@ final class LevelCompleteScene extends AnimatedResultScene {
         }
         stackIn_17_0[stackIn_23_2] = (ScoreModifier) ((Object) new fh(stackIn_24_5, 50, var2, var3));
         stackIn_17_0[6] = (ScoreModifier) ((Object) new le(PasswordValidator.field_l, 0, var2, var3));
-        stackIn_17_0[7] = (ScoreModifier) ((Object) new go(kp.field_l, -100, var2, var3));
+        stackIn_17_0[7] = (ScoreModifier) ((Object) new go(FloorTile.field_l, -100, var2, var3));
         var4 = stackIn_17_0;
-        vm.field_j = new Vector[ma.field_n.length];
-        TextHotspotBounds.field_m = new int[ma.field_n.length];
-        ib.field_l = new int[ma.field_n.length];
-        LevelLostScene.field_i = new int[ma.field_n.length];
+        vm.field_j = new Vector[LaserBeamTile.field_n.length];
+        TextHotspotBounds.field_m = new int[LaserBeamTile.field_n.length];
+        ib.field_l = new int[LaserBeamTile.field_n.length];
+        LevelLostScene.field_i = new int[LaserBeamTile.field_n.length];
         for (var5Lifetime1 = 0; var5Lifetime1 < vm.field_j.length; var5Lifetime1++) {
           vm.field_j[var5Lifetime1] = new Vector();
           for (var6Lifetime1 = 0; var4.length > var6Lifetime1; var6Lifetime1++) {
-            var7 = var4[var6Lifetime1].countPlayerApplications(ma.field_n[var5Lifetime1], (byte) -18);
+            var7 = var4[var6Lifetime1].countPlayerApplications(LaserBeamTile.field_n[var5Lifetime1], (byte) -18);
             for (var8 = 0; var7 > var8; var8++) {
               vm.field_j[var5Lifetime1].addElement(var4[var6Lifetime1]);
             }

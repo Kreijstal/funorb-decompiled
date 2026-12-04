@@ -5,7 +5,7 @@ final class oe {
     static int[] field_b;
     static String[] field_d;
     static int[] field_c;
-    static fq[] field_a;
+    static PlayerTileEntity[] field_a;
 
     final static AccountServiceResult createAccountSuccessResult(boolean param0, byte param1) {
         AccountServiceResult var2 = new AccountServiceResult(true);

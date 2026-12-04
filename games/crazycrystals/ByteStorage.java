@@ -63,7 +63,7 @@ abstract class ByteStorage {
         int var7 = 0;
         int var8 = 0;
         int var9 = 0;
-        fq var10 = null;
+        PlayerTileEntity var10 = null;
         int var11 = 0;
         String var4Lifetime1;
         Object var5Lifetime1;
@@ -189,7 +189,7 @@ abstract class ByteStorage {
                   SoftwareRasterizer.setClip(480, 168, 640, var1_int);
                   qc.a(160, 166, -166 + var1_int, mg.field_b, 480, 160, param0 - 478);
                   SoftwareRasterizer.resetClip();
-                  DebouncedFieldValidator.field_a.b(-51);
+                  DebouncedFieldValidator.field_a.drawTileInspectionPanel(-51);
                 }
               }
             }
@@ -197,7 +197,7 @@ abstract class ByteStorage {
             SoftwareRasterizer.setClip(480, 168, 640, var1_int);
             qc.a(160, 166, -166 + var1_int, mg.field_b, 480, 160, param0 - 478);
             SoftwareRasterizer.resetClip();
-            DebouncedFieldValidator.field_a.b(-51);
+            DebouncedFieldValidator.field_a.drawTileInspectionPanel(-51);
           }
           if (decompiledFrameCompleted0) {
             boolean decompiledFrameRemainder0 = true;
@@ -217,7 +217,7 @@ abstract class ByteStorage {
                 var3_intLifetime1 = stackIn_138_0;
                 stackIn_141_0 = 192;
                 if (var3_intLifetime1 != 0) {
-                  stackIn_142_1 = mi.field_x;
+                  stackIn_142_1 = Spider.field_x;
                 } else {
                   stackIn_142_1 = TextHotspotBounds.field_g;
                 }
@@ -233,8 +233,8 @@ abstract class ByteStorage {
                 var4 = uh.field_o;
                 var5 = DebouncedFieldValidator.field_a;
                 scanLoop1: while (true) {
-                  if (null != ((nj) (var5)).field_n) {
-                    var5 = ((nj) (var5)).field_n;
+                  if (null != ((TileInspectionEntry) (var5)).field_n) {
+                    var5 = ((TileInspectionEntry) (var5)).field_n;
                     if (var11 == 0) {
                       continue;
                     }
@@ -272,7 +272,7 @@ abstract class ByteStorage {
                   if (var3_intLifetime1Lifetime1 == 0) {
                     stackIn_184_1 = TextHotspotBounds.field_g;
                   } else {
-                    stackIn_184_1 = mi.field_x;
+                    stackIn_184_1 = Spider.field_x;
                   }
                   ip.a(stackIn_183_0, stackIn_184_1, 160, 20, 2, 480, -16 + var2);
                   stackIn_187_0 = var2;
@@ -305,7 +305,7 @@ abstract class ByteStorage {
                   var3_intLifetime1Lifetime2 = stackIn_208_0;
                   stackIn_211_0 = 192;
                   if (var3_intLifetime1Lifetime2 != 0) {
-                    stackIn_212_1 = mi.field_x;
+                    stackIn_212_1 = Spider.field_x;
                   } else {
                     stackIn_212_1 = TextHotspotBounds.field_g;
                   }
@@ -338,7 +338,7 @@ abstract class ByteStorage {
                   var3_intLifetime1Lifetime3 = stackIn_233_0;
                   stackIn_236_0 = 192;
                   if (var3_intLifetime1Lifetime3 != 0) {
-                    stackIn_237_1 = mi.field_x;
+                    stackIn_237_1 = Spider.field_x;
                   } else {
                     stackIn_237_1 = TextHotspotBounds.field_g;
                   }
@@ -422,7 +422,7 @@ abstract class ByteStorage {
                     var9 = 0;
                     scanLoop2: while (true) {
                       if (var9 < var8) {
-                        var10 = (fq) (qh.field_o.elementAt(var9));
+                        var10 = (PlayerTileEntity) (qh.field_o.elementAt(var9));
                         stackIn_293_0 = ~var10.field_u;
                         stackIn_293_1 = ~var7Lifetime1;
                         if (stackIn_293_0 == stackIn_293_1) {
@@ -543,7 +543,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("error_js5io", 5236);
                 if (null != var2) {
-                  cj.field_C = fa.a((byte) -106, var2);
+                  Bomb.field_C = fa.a((byte) -106, var2);
                 }
                 var2 = WhirlpoolHasher.a("error_js5connect_full", 5236);
                 if (null != var2) {
@@ -591,7 +591,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("ticketing_xunread", 5236);
                 if (null != var2) {
-                  gh.field_t = fa.a((byte) -79, var2);
+                  BouncyBall.field_t = fa.a((byte) -79, var2);
                 }
                 var2 = WhirlpoolHasher.a("ticketing_gotowebsite", 5236);
                 if (null != var2) {
@@ -1605,7 +1605,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("invalidpass", 5236);
                 if (var2 != null) {
-                  cb.field_r = fa.a((byte) -89, var2);
+                  TeleportTile.field_r = fa.a((byte) -89, var2);
                 }
                 var2 = WhirlpoolHasher.a("retry", 5236);
                 if (var2 != null) {
@@ -1629,7 +1629,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("warning_ifyouquit", 5236);
                 if (var2 != null) {
-                  sl.field_n = fa.a((byte) -93, var2);
+                  OffsetEntityTile.field_n = fa.a((byte) -93, var2);
                 }
                 var2 = WhirlpoolHasher.a("warning_ifyouquitorleavepage", 5236);
                 if (var2 != null) {
@@ -2137,7 +2137,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("create_passwordvalid", 5236);
                 if (null != var2) {
-                  sl.field_u = fa.a((byte) -82, var2);
+                  OffsetEntityTile.field_u = fa.a((byte) -82, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_emailvalid", 5236);
                 if (null != var2) {
@@ -2739,7 +2739,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("mouseoveranicon", 5236);
                 if (null != var2) {
-                  cd.field_A = fa.a((byte) -125, var2);
+                  StickyBall.field_A = fa.a((byte) -125, var2);
                 }
                 var2 = WhirlpoolHasher.a("notyetachieved", 5236);
                 if (null != var2) {
@@ -3214,11 +3214,11 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("mb_achievement_count_1", 5236);
                 if (var2 != null) {
-                  fq.field_z = fa.a((byte) -88, var2);
+                  PlayerTileEntity.field_z = fa.a((byte) -88, var2);
                 }
                 var2 = WhirlpoolHasher.a("mb_achievement_count_2", 5236);
                 if (var2 != null) {
-                  ro.field_s = fa.a((byte) -119, var2);
+                  MirrorTile.field_s = fa.a((byte) -119, var2);
                 }
                 var2 = WhirlpoolHasher.a("mb_exclusive_1", 5236);
                 if (var2 != null) {
@@ -3330,31 +3330,31 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("mustlogin2,1", 5236);
                 if (var2 != null) {
-                  pf.field_m[1] = fa.a((byte) -63, var2);
+                  SpiderWebTile.field_m[1] = fa.a((byte) -63, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin2,2", 5236);
                 if (null != var2) {
-                  pf.field_m[2] = fa.a((byte) -121, var2);
+                  SpiderWebTile.field_m[2] = fa.a((byte) -121, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin2,3", 5236);
                 if (var2 != null) {
-                  pf.field_m[3] = fa.a((byte) -95, var2);
+                  SpiderWebTile.field_m[3] = fa.a((byte) -95, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin2,4", 5236);
                 if (null != var2) {
-                  pf.field_m[4] = fa.a((byte) -92, var2);
+                  SpiderWebTile.field_m[4] = fa.a((byte) -92, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin2,5", 5236);
                 if (var2 != null) {
-                  pf.field_m[5] = fa.a((byte) -112, var2);
+                  SpiderWebTile.field_m[5] = fa.a((byte) -112, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin2,6", 5236);
                 if (null != var2) {
-                  pf.field_m[6] = fa.a((byte) -125, var2);
+                  SpiderWebTile.field_m[6] = fa.a((byte) -125, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin2,7", 5236);
                 if (var2 != null) {
-                  pf.field_m[7] = fa.a((byte) -84, var2);
+                  SpiderWebTile.field_m[7] = fa.a((byte) -84, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin3,1", 5236);
                 if (null != var2) {

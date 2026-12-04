@@ -86,7 +86,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           try {
             if (MenuSelectionInput.field_e == 0) {
-              AgeValidator.field_k = cc.field_a.requestDirectSocket(cb.field_m, false, em.field_g);
+              AgeValidator.field_k = cc.field_a.requestDirectSocket(TeleportTile.field_m, false, em.field_g);
               MenuSelectionInput.field_e = MenuSelectionInput.field_e + 1;
             }
             if (MenuSelectionInput.field_e == 1) {
@@ -101,7 +101,7 @@ final class StripedProgressWidget extends UiWidget {
             if (2 == MenuSelectionInput.field_e) {
               so.field_c = new BufferedSocket((java.net.Socket) (AgeValidator.field_k.result), cc.field_a);
               var2 = new PacketBuffer(13);
-              EmailFormatValidator.a(kn.field_q, WallTile.field_x, 12, var2, fk.field_v);
+              EmailFormatValidator.a(EarthTile.field_q, WallTile.field_x, 12, var2, fk.field_v);
               var2.writeByte(true, 15);
               var2.writeInt(WhirlpoolHasher.field_e, -16384);
               so.field_c.queueWrite(0, 114, var2.payload, 13);
@@ -289,7 +289,7 @@ final class StripedProgressWidget extends UiWidget {
         int var3;
         int var4;
         int var5;
-        fq var6;
+        PlayerTileEntity var6;
         var5 = CrazyCrystals.field_B;
         if (param0 > -50) {
           field_G = (String[]) null;
@@ -300,7 +300,7 @@ final class StripedProgressWidget extends UiWidget {
         var4 = -var3 + 264;
         if (uo.field_o != 0) {
           if (uo.field_o == 1) {
-            WhirlpoolHasher.a(ma.field_o, var4, 1, (byte) -53, 1);
+            WhirlpoolHasher.a(LaserBeamTile.field_o, var4, 1, (byte) -53, 1);
             WhirlpoolHasher.a(dn.field_b, var4, 9, (byte) 89, 9);
             aj.a(32293, CipherPacketBuffer.field_k[1], var4, 12, 9, ProxySocketConnector.field_f);
             WhirlpoolHasher.a(fn.field_g, var4, 14, (byte) 116, 14);
@@ -324,7 +324,7 @@ final class StripedProgressWidget extends UiWidget {
               WhirlpoolHasher.a(rb.field_i, var4, 2, (byte) -67, 5);
               WhirlpoolHasher.a(FrameTimer.field_c, var4, 12, (byte) 97, 12);
               WhirlpoolHasher.a(fp.field_f, var4, 19, (byte) -38, 19);
-              WhirlpoolHasher.a(cb.field_q, var4, 24, (byte) 122, 24);
+              WhirlpoolHasher.a(TeleportTile.field_q, var4, 24, (byte) 122, 24);
               WhirlpoolHasher.a(DraggableWidgetContainer.field_C, var4, 30, (byte) 103, 30);
             }
           }

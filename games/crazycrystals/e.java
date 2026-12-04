@@ -96,11 +96,11 @@ final class e {
           mo.field_m = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo14bold", 17153));
           var17 = new RgbSprite(param1.getFileByName(7693, "", "button.gif"), (java.awt.Component) ((Object) DialogMessagePane.field_D));
           CachedArchiveSource.a(param2, "commonui", (byte) -92, "dropdown");
-          var5 = ep.a(param2, "screen_options", "commonui", false);
+          var5 = SafeTile.loadNamedIndexedSprites(param2, "screen_options", "commonui", false);
           ik.field_g = new IndexedSprite[param0];
-          pn.field_i = new IndexedSprite[4];
+          TileOverlay.field_i = new IndexedSprite[4];
           ResourceArchive.field_a = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{ResourceArchive.field_a, ik.field_g, pn.field_i};
+          var6 = new IndexedSprite[][]{ResourceArchive.field_a, ik.field_g, TileOverlay.field_i};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;

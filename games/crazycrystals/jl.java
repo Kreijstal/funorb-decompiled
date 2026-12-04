@@ -58,14 +58,14 @@ final class jl {
         var10 = CrazyCrystals.field_B;
         try {
           var7_int = NetworkGameClient.a((byte) -113, param4);
-          if (null == sl.field_s) {
-            sl.field_s = new java.security.SecureRandom();
+          if (null == OffsetEntityTile.field_s) {
+            OffsetEntityTile.field_s = new java.security.SecureRandom();
           }
           var13 = new int[param6];
           var12 = var13;
           var8 = var12;
           for (var9 = 0; 4 > var9; var9++) {
-            var8[var9] = sl.field_s.nextInt();
+            var8[var9] = OffsetEntityTile.field_s.nextInt();
           }
           if (null == LevelCompleteEntrancePhase.field_e ||
             !(LevelCompleteEntrancePhase.field_e.payload.length >= var7_int)) {

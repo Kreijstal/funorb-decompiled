@@ -135,7 +135,7 @@ final class tg {
           var44 = 0;
           var13Lifetime1 = var44;
           while (var44 < pi.field_o) {
-            var14Lifetime1 = gh.field_E[var44];
+            var14Lifetime1 = BouncyBall.field_E[var44];
             var15Lifetime1 = param6.field_K[var14Lifetime1];
             var16 = param6.field_g[var14Lifetime1];
             var17 = param6.field_c[var14Lifetime1];

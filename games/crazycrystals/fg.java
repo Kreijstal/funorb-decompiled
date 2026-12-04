@@ -10,7 +10,7 @@ final class fg extends pd {
 
     final PuzzleTile a(boolean param0, int param1, int param2, int param3, ta param4) {
         RuntimeException var6 = null;
-        gi stackIn_3_0 = null;
+        KeyTile stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -21,7 +21,7 @@ final class fg extends pd {
           if (param0) {
             this.a((byte) 104);
           }
-          stackIn_3_0 = new gi(3 & q.field_a[ma.field_n[param1]].field_c[param2], IsaacRandom.field_g);
+          stackIn_3_0 = new KeyTile(3 & q.field_a[LaserBeamTile.field_n[param1]].field_c[param2], IsaacRandom.field_g);
           return (PuzzleTile) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -52,7 +52,7 @@ final class fg extends pd {
 
     final void a(byte param0) {
         int var2 = -55 / ((29 - param0) / 42);
-        TextLayout.field_d.playSampleWithPan(ti.field_m, 100, this.field_k * (gi.field_m * 48), this.field_h / this.field_k);
+        TextLayout.field_d.playSampleWithPan(ti.field_m, 100, this.field_k * (KeyTile.field_m * 48), this.field_h / this.field_k);
         this.field_h = 0;
         this.field_k = 0;
     }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gi extends pn implements Cloneable {
+final class KeyTile extends TileOverlay implements Cloneable {
     static RgbSprite field_n;
     static int field_m;
     private int field_o;
@@ -17,7 +17,7 @@ final class gi extends pn implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 == 26009) {
-            stackIn_4_0 = pf.computeCrc32(0, param1, param0, -1);
+            stackIn_4_0 = SpiderWebTile.computeCrc32(0, param1, param0, -1);
             return stackIn_4_0;
           }
           stackIn_2_0 = 94;
@@ -38,15 +38,15 @@ final class gi extends pn implements Cloneable {
 
     final PuzzleTile a(int param0, byte param1, int param2) {
         if (param1 != -110) {
-          nj var5 = (nj) null;
-          this.showTileTooltip(-70, (nj) null);
+          TileInspectionEntry var5 = (TileInspectionEntry) null;
+          this.showTileTooltip(-70, (TileInspectionEntry) null);
         }
         return (PuzzleTile) (this);
     }
 
-    final nj showTileTooltip(int param0, nj param1) {
+    final TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
         RuntimeException var3 = null;
-        nj stackIn_3_0 = null;
+        TileInspectionEntry stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -55,7 +55,7 @@ final class gi extends pn implements Cloneable {
           if (param0 != 23525) {
             this.drawTileForeground(-112, 33, -8, true, -15, -44);
           }
-          stackIn_3_0 = PacketBuffer.a(e.field_a, param1, new gi(this.field_p, new kp(-1)), (byte) -83, qd.field_p);
+          stackIn_3_0 = PacketBuffer.a(e.field_a, param1, new KeyTile(this.field_p, new FloorTile(-1)), (byte) -83, qd.field_p);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -78,7 +78,7 @@ final class gi extends pn implements Cloneable {
         return 12;
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, fq param5, int param6) {
+    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -123,7 +123,7 @@ final class gi extends pn implements Cloneable {
         var7 = 101 % ((74 - param0) / 41);
     }
 
-    gi(int param0, PuzzleTile param1) {
+    KeyTile(int param0, PuzzleTile param1) {
         super(param1);
         this.field_o = 0;
         try {
@@ -161,7 +161,7 @@ final class gi extends pn implements Cloneable {
           this.field_o = this.field_o + 1;
           if (param1 != 0) {
             var6 = (byte[]) null;
-            gi.computeCrc32Prefix(103, (byte[]) null, -64);
+            KeyTile.computeCrc32Prefix(103, (byte[]) null, -64);
           }
           if (fl.field_i.length * 2 <= this.field_o) {
             this.field_o = 0;
@@ -183,12 +183,12 @@ final class gi extends pn implements Cloneable {
 
     public static void clearStaticReferences(boolean param0) {
         if (!param0) {
-          gi.clearStaticReferences(false);
+          KeyTile.clearStaticReferences(false);
         }
         field_n = null;
     }
 
-    final PuzzleTile a(int param0, ea param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
+    final PuzzleTile a(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
         int var11_int = 0;
         vh dupTemp$0 = null;
         int fieldTemp$1 = 0;
@@ -206,13 +206,13 @@ final class gi extends pn implements Cloneable {
         int var12 = 0;
         int[] var13 = null;
         int var14 = 0;
-        fq var15 = null;
+        PlayerTileEntity var15 = null;
         int[] var16 = null;
         int[] var17 = null;
         int var10Lifetime1;
         var14 = CrazyCrystals.field_B;
         try {
-          var15 = (fq) (param1);
+          var15 = (PlayerTileEntity) (param1);
           var9 = 0;
           for (var10 = 1; -1 + param6.length > var10; var10++) {
             for (var11_int = 1; var11_int < -1 + param6[0].length; var11_int++) {

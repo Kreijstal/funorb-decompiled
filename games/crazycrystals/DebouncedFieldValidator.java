@@ -6,7 +6,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     static BufferedRandomAccessFile[] field_d;
     static int field_c;
     private long field_b;
-    static nj field_a;
+    static TileInspectionEntry field_a;
 
     public final String getValidationMessage(int param0) {
         if (this.hasMissingInput((byte) -41)) {

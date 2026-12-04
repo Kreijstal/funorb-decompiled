@@ -21,7 +21,7 @@ final class ok implements WidgetRenderer {
         try {
           uo.field_l = null;
           je.field_c = null;
-          gh.field_z = null;
+          BouncyBall.field_z = null;
           uo.field_k = null;
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ok.A(" + param0 + ')');
@@ -125,7 +125,7 @@ final class ok implements WidgetRenderer {
                         stackIn_36_0Lifetime1 = var17 << 4;
                         stackIn_36_1Lifetime1 = var18;
                         var19 = stackIn_36_0Lifetime1 + stackIn_36_1Lifetime1;
-                        gh.field_E[var19] = var9;
+                        BouncyBall.field_E[var19] = var9;
                         EditableTextField.field_J[var17] = 1 + var18;
                         if (param0.field_s > 0 &&
                           null != param0.field_o) {

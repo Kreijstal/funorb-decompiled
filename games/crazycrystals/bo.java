@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class bo extends pn {
+abstract class bo extends TileOverlay {
     static int field_o;
     static int field_n;
     static String field_m;
 
     protected Object clone() {
-        pn var1 = (pn) (super.clone());
+        TileOverlay var1 = (TileOverlay) (super.clone());
         var1.field_l = (PuzzleTile) (this.field_l.clone());
         return var1;
     }

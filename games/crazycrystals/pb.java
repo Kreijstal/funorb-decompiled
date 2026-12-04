@@ -47,9 +47,9 @@ abstract class pb {
           fk.field_v = param5;
           em.field_g = param6;
           WallTile.field_x = param8;
-          kn.field_q = param2;
+          EarthTile.field_q = param2;
           WhirlpoolHasher.field_e = param7;
-          cb.field_m = param0;
+          TeleportTile.field_m = param0;
           cc.field_a = param1;
           CrazyCrystals.field_D = param3;
           if (param4 != 1843275042) {

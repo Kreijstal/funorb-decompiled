@@ -96,7 +96,7 @@ final class re extends ue {
           }
           stackIn_26_0 = (5 != this.field_b.field_c) ? 12640511 : 16777215;
           var6Lifetime1 = stackIn_26_0;
-          this.a(this.field_d[5], var6Lifetime1, gi.field_m, true);
+          this.a(this.field_d[5], var6Lifetime1, KeyTile.field_m, true);
           stackIn_30_0 = (this.field_b.field_c == 6) ? 16777215 : 12640511;
           var6Lifetime2 = stackIn_30_0;
           this.a(this.field_d[6], var6Lifetime2, qd.field_r, true);
@@ -136,32 +136,32 @@ final class re extends ue {
           }
           if (var2_int == 5 &&
             this.field_b.isLeftPressed(96) &&
-            gi.field_m > 0) {
-            gi.field_m = gi.field_m - 8;
-            if (gi.field_m < 0) {
-              gi.field_m = 0;
+            KeyTile.field_m > 0) {
+            KeyTile.field_m = KeyTile.field_m - 8;
+            if (KeyTile.field_m < 0) {
+              KeyTile.field_m = 0;
             }
-            TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * gi.field_m, 8192);
+            TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * KeyTile.field_m, 8192);
           }
           if (var2_int == 5 &&
             this.field_b.isRightPressed(108) &&
-            64 > gi.field_m) {
-            gi.field_m = gi.field_m + 8;
-            if (64 < gi.field_m) {
-              gi.field_m = 64;
+            64 > KeyTile.field_m) {
+            KeyTile.field_m = KeyTile.field_m + 8;
+            if (64 < KeyTile.field_m) {
+              KeyTile.field_m = 64;
             }
-            TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, gi.field_m * 96, 8192);
+            TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, KeyTile.field_m * 96, 8192);
           }
           if (var2_int == 5 &&
             this.field_b.isHomePressed(true) &&
-            gi.field_m > 0) {
-            gi.field_m = 0;
+            KeyTile.field_m > 0) {
+            KeyTile.field_m = 0;
           }
           if (var2_int == 5 &&
             this.field_b.isEndPressed(-19741) &&
-            64 > gi.field_m) {
-            gi.field_m = 64;
-            TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, gi.field_m * 96, 8192);
+            64 > KeyTile.field_m) {
+            KeyTile.field_m = 64;
+            TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, KeyTile.field_m * 96, 8192);
           }
           if (param0 < 99) {
             this.field_f = -116;
@@ -177,10 +177,10 @@ final class re extends ue {
             } else {
               var3Lifetime1 = 0;
             }
-            if (var2_int == 5 && (var3Lifetime1 != gi.field_m ||
+            if (var2_int == 5 && (var3Lifetime1 != KeyTile.field_m ||
               this.field_b.isClickOrConfirmRequested(true))) {
-              gi.field_m = var3Lifetime1;
-              TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, gi.field_m * 96, 8192);
+              KeyTile.field_m = var3Lifetime1;
+              TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, KeyTile.field_m * 96, 8192);
             }
             if (var2_int == 6 &&
               var3Lifetime1 != qd.field_r) {
@@ -189,7 +189,7 @@ final class re extends ue {
           } else {
             if (5 == var2_int &&
               this.field_b.isClickOrConfirmRequested(true)) {
-              TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * gi.field_m, 8192);
+              TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * KeyTile.field_m, 8192);
             }
           }
           if (var2_int == 6 &&
@@ -225,7 +225,7 @@ final class re extends ue {
           }
           if (var2_int == 9 &&
             this.field_b.isClickOrConfirmRequested(true)) {
-            MouseInputHandler.field_b = (ue) ((Object) new m(this, 9, fq.field_G, 1, 25, false));
+            MouseInputHandler.field_b = (ue) ((Object) new m(this, 9, PlayerTileEntity.field_G, 1, 25, false));
             return true;
           }
           if (10 == var2_int &&
@@ -634,7 +634,7 @@ final class re extends ue {
           var2 += 26;
           incrementValue$18 = var1_int;
           var1_int++;
-          this.field_d[incrementValue$18] = (ik) ((Object) new mh(690, var2, 180, fq.field_G, 2));
+          this.field_d[incrementValue$18] = (ik) ((Object) new mh(690, var2, 180, PlayerTileEntity.field_G, 2));
           var2 += 26;
           var2 += 10;
           incrementValue$19 = var1_int;

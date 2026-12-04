@@ -10,7 +10,7 @@ final class mn extends pd {
     static String field_m;
 
     final void a(byte param0) {
-        TextLayout.field_d.playSampleWithPan(de.field_l, 100, this.field_h * gi.field_m * 48, this.field_k / this.field_h);
+        TextLayout.field_d.playSampleWithPan(HoleTile.field_l, 100, this.field_h * KeyTile.field_m * 48, this.field_k / this.field_h);
         this.field_h = 0;
         this.field_k = 0;
         int var2 = 123 % ((param0 - 29) / 42);
@@ -49,7 +49,7 @@ final class mn extends pd {
             var10 = new int[var3];
             var22 = var10;
             for (var6 = 0; var6 < var3; var6++) {
-              var10[var6] = gh.field_z[pf.bitwiseAnd((int) var21[var6], 255)];
+              var10[var6] = BouncyBall.field_z[SpiderWebTile.bitwiseAnd((int) var21[var6], 255)];
             }
             var1[var2] = new RgbSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, uo.field_k[var2], MouseWheelInput.field_a[var2], uo.field_l[var2], je.field_c[var2], var22);
           } else {
@@ -61,7 +61,7 @@ final class mn extends pd {
             var13 = var17;
             var6_ref_int__ = var13;
             for (var7 = 0; var7 < var3; var7++) {
-              var6_ref_int__[var7] = hm.bitwiseOr(gh.field_z[pf.bitwiseAnd((int) var21[var7], 255)], pf.bitwiseAnd((int) var16[var7], 255) << 24);
+              var6_ref_int__[var7] = hm.bitwiseOr(BouncyBall.field_z[SpiderWebTile.bitwiseAnd((int) var21[var7], 255)], SpiderWebTile.bitwiseAnd((int) var16[var7], 255) << 24);
             }
             var1[var2] = (RgbSprite) ((Object) new ArgbSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, uo.field_k[var2], MouseWheelInput.field_a[var2], uo.field_l[var2], je.field_c[var2], var17));
           }
@@ -107,7 +107,7 @@ final class mn extends pd {
         }
         param2 = param2 + param3;
         while (param2 > param3) {
-          pd.field_g[param1] = pd.field_g[param1] + (4 > q.field_a[ma.field_n[param1]].field_c[param3] ? 50 : 100);
+          pd.field_g[param1] = pd.field_g[param1] + (4 > q.field_a[LaserBeamTile.field_n[param1]].field_c[param3] ? 50 : 100);
           param3++;
         }
     }
@@ -133,7 +133,7 @@ final class mn extends pd {
           }
           this.field_k = this.field_k + param3;
           this.field_h = this.field_h + 1;
-          stackIn_6_0 = (q.field_a[ma.field_n[param1]].field_c[param2] < 4) ? 50 : 100;
+          stackIn_6_0 = (q.field_a[LaserBeamTile.field_n[param1]].field_c[param2] < 4) ? 50 : 100;
           RegistrationAgreementPane.a(stackIn_6_0, (byte) 107, param1, param4);
           stackIn_7_0 = IsaacRandom.field_g;
           return stackIn_7_0;

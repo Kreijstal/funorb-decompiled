@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sl extends pn {
-    ea field_o;
+final class OffsetEntityTile extends TileOverlay {
+    PositionedTileEntity field_o;
     static int field_q;
     static EmailValidationError field_m;
     boolean field_p;
@@ -13,7 +13,7 @@ final class sl extends pn {
     static java.security.SecureRandom field_s;
 
     private final void a(int param0, int param1, PuzzleTile[][] param2, int param3, PuzzleTile param4) {
-        pn var6 = null;
+        TileOverlay var6 = null;
         int var7 = 0;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -30,9 +30,9 @@ final class sl extends pn {
             field_t = true;
           }
           if (this.field_o != param2[param0][param1]) {
-            var6 = (pn) (param2[param0][param1]);
+            var6 = (TileOverlay) (param2[param0][param1]);
             while (this.field_o != var6.field_l) {
-              var6 = (pn) (var6.field_l);
+              var6 = (TileOverlay) (var6.field_l);
             }
             var6.field_l = param4;
             return;
@@ -73,7 +73,7 @@ final class sl extends pn {
           LoginPanel.field_L = param3;
           ec.field_m = param0;
           int var4_int = 37 / ((param2 - 58) / 47);
-          gh.field_F = param1;
+          BouncyBall.field_F = param1;
           mh.a(SoftwareRasterizer.field_l / 2, -20, SoftwareRasterizer.field_d / 2);
           mo.a(param0.field_u + param0.field_A, param1.field_A, param0.field_A, param1.field_A + param1.field_u, (byte) -16);
         } catch (RuntimeException runtimeException) {
@@ -81,7 +81,7 @@ final class sl extends pn {
         }
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, ea param6, int param7) {
+    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
@@ -166,11 +166,11 @@ final class sl extends pn {
         try {
           var7 = this.field_l;
           while (true) {
-            if (var7 instanceof ro) {
+            if (var7 instanceof MirrorTile) {
               return (PuzzleTile) (this);
             }
-            if (var7 instanceof pn) {
-              var7 = ((pn) (var7)).field_l;
+            if (var7 instanceof TileOverlay) {
+              var7 = ((TileOverlay) (var7)).field_l;
               continue;
             }
             break;
@@ -341,10 +341,10 @@ final class sl extends pn {
         }
     }
 
-    final nj showTileTooltip(int param0, nj param1) {
-        nj var3 = null;
+    final TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
+        TileInspectionEntry var3 = null;
         RuntimeException var3_ref = null;
-        nj stackIn_3_0 = null;
+        TileInspectionEntry stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -444,7 +444,7 @@ final class sl extends pn {
         }
     }
 
-    final PuzzleTile a(int param0, ea param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
+    final PuzzleTile a(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
         PuzzleTile stackIn_13_0 = null;
         PuzzleTile stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
@@ -460,7 +460,7 @@ final class sl extends pn {
           this.field_l = this.field_l.a(param0, param1, param2, param3, (byte) -126, param5, param6);
           if (param4 > -87) {
             var9 = (BitmapFont) null;
-            sl.a((BitmapFont) null, (BitmapFont) null, -42, -91);
+            OffsetEntityTile.a((BitmapFont) null, (BitmapFont) null, -42, -91);
           }
           if (param1 == this.field_o) {
             return (PuzzleTile) (this);
@@ -507,7 +507,7 @@ final class sl extends pn {
         return (PuzzleTile) (this);
     }
 
-    sl(ea param0, PuzzleTile param1) {
+    OffsetEntityTile(PositionedTileEntity param0, PuzzleTile param1) {
         super(param1);
         this.field_p = true;
         try {
@@ -581,7 +581,7 @@ final class sl extends pn {
         }
     }
 
-    public static void b(boolean param0) {
+    public static void clearOffsetTileSharedReferences(boolean param0) {
         field_m = null;
         field_s = null;
         field_n = null;
@@ -589,16 +589,16 @@ final class sl extends pn {
         field_r = null;
         if (!param0) {
           BitmapFont var2 = (BitmapFont) null;
-          sl.a((BitmapFont) null, (BitmapFont) null, 111, 59);
+          OffsetEntityTile.a((BitmapFont) null, (BitmapFont) null, 111, 59);
         }
     }
 
     final PuzzleTile e(byte param0) {
-        ma var3;
-        ea var4;
-        sl var5;
-        if (this.field_l instanceof ma) {
-          var3 = (ma) (this.field_l);
+        LaserBeamTile var3;
+        PositionedTileEntity var4;
+        OffsetEntityTile var5;
+        if (this.field_l instanceof LaserBeamTile) {
+          var3 = (LaserBeamTile) (this.field_l);
           if (this.field_o.field_s < 0) {
             return (PuzzleTile) (this);
           }
@@ -609,8 +609,8 @@ final class sl extends pn {
         if (param0 != -8) {
           this.a(73, 92, 59, (PuzzleTile[][]) null, -47, 116, 85, -122);
         }
-        if (this.field_l instanceof ea) {
-          var4 = (ea) (this.field_l);
+        if (this.field_l instanceof PositionedTileEntity) {
+          var4 = (PositionedTileEntity) (this.field_l);
           if (this.field_o.field_s <= 0 && (0 != this.field_o.field_s ||
             !(0 <= var4.field_s))) {
             return (PuzzleTile) (this);
@@ -619,8 +619,8 @@ final class sl extends pn {
           var4.field_l = this.e((byte) -8);
           return (PuzzleTile) ((Object) var4);
         }
-        if (this.field_l instanceof sl) {
-          var5 = (sl) (this.field_l);
+        if (this.field_l instanceof OffsetEntityTile) {
+          var5 = (OffsetEntityTile) (this.field_l);
           if (!(this.field_o.field_s <= 0) ||
             0 == this.field_o.field_s &&
             !(var5.field_o.field_s > 0)) {

@@ -43,9 +43,9 @@ final class em extends fb {
           if (param1 == 24 &&
             24 == param2) {
             if (this.field_n) {
-              ro.field_u[var8].draw(param5, -(2 * param2) + param6);
+              MirrorTile.field_u[var8].draw(param5, -(2 * param2) + param6);
             } else {
-              ro.field_u[var8].drawGrayModulated(param5, param6 - 2 * param2, 8421631);
+              MirrorTile.field_u[var8].drawGrayModulated(param5, param6 - 2 * param2, 8421631);
             }
             if (!this.field_l) {
               fm.field_s[var8].drawGrayModulated(param5, param6 - param2, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
@@ -62,9 +62,9 @@ final class em extends fb {
           }
           if (decompiledFrameRemainder0) {
             if (this.field_n) {
-              ro.field_u[var8].drawScaled(param5, param6 - param2 * 2, 2 * param1, param2 * 4);
+              MirrorTile.field_u[var8].drawScaled(param5, param6 - param2 * 2, 2 * param1, param2 * 4);
             } else {
-              ro.field_u[var8].drawGrayModulatedScaled(param5, param6 - param2 * 2, param1 * 2, 4 * param2, 8421631);
+              MirrorTile.field_u[var8].drawGrayModulatedScaled(param5, param6 - param2 * 2, param1 * 2, 4 * param2, 8421631);
             }
             if (this.field_l) {
               LaserTraceCursor.field_f[var8].drawScaled(param5, param6 - param2, param1 * 2, 3 * param2);
@@ -82,9 +82,9 @@ final class em extends fb {
         }
         if (param1 != 24) {
           if (this.field_n) {
-            ro.field_u[var8].drawScaled(param5, param6 - param2 * 2, 2 * param1, param2 * 4);
+            MirrorTile.field_u[var8].drawScaled(param5, param6 - param2 * 2, 2 * param1, param2 * 4);
           } else {
-            ro.field_u[var8].drawGrayModulatedScaled(param5, param6 - param2 * 2, param1 * 2, 4 * param2, 8421631);
+            MirrorTile.field_u[var8].drawGrayModulatedScaled(param5, param6 - param2 * 2, param1 * 2, 4 * param2, 8421631);
           }
           if (this.field_l) {
             LaserTraceCursor.field_f[var8].drawScaled(param5, param6 - param2, param1 * 2, 3 * param2);
@@ -98,9 +98,9 @@ final class em extends fb {
         }
         if (24 == param2) {
           if (this.field_n) {
-            ro.field_u[var8].draw(param5, -(2 * param2) + param6);
+            MirrorTile.field_u[var8].draw(param5, -(2 * param2) + param6);
           } else {
-            ro.field_u[var8].drawGrayModulated(param5, param6 - 2 * param2, 8421631);
+            MirrorTile.field_u[var8].drawGrayModulated(param5, param6 - 2 * param2, 8421631);
           }
           if (!this.field_l) {
             fm.field_s[var8].drawGrayModulated(param5, param6 - param2, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
@@ -109,9 +109,9 @@ final class em extends fb {
           }
         } else {
           if (!this.field_n) {
-            ro.field_u[var8].drawGrayModulatedScaled(param5, param6 - param2 * 2, param1 * 2, 4 * param2, 8421631);
+            MirrorTile.field_u[var8].drawGrayModulatedScaled(param5, param6 - param2 * 2, param1 * 2, 4 * param2, 8421631);
           } else {
-            ro.field_u[var8].drawScaled(param5, param6 - param2 * 2, 2 * param1, param2 * 4);
+            MirrorTile.field_u[var8].drawScaled(param5, param6 - param2 * 2, 2 * param1, param2 * 4);
           }
           if (this.field_l) {
             LaserTraceCursor.field_f[var8].drawScaled(param5, param6 - param2, param1 * 2, 3 * param2);
@@ -147,7 +147,7 @@ final class em extends fb {
         return (fb) (this);
     }
 
-    em(fq param0) {
+    em(PlayerTileEntity param0) {
         super(param0);
         this.field_o = new int[3];
         this.field_j = 0;

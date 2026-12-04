@@ -90,10 +90,10 @@ abstract class rl extends oh {
 
     final int a(int param0, int param1) {
         if (param0 == 1843275042) {
-          return q.field_a[ma.field_n[param1]].field_e[0];
+          return q.field_a[LaserBeamTile.field_n[param1]].field_e[0];
         }
         rl.sampleFixedPointSine(117, (byte) -122);
-        return q.field_a[ma.field_n[param1]].field_e[0];
+        return q.field_a[LaserBeamTile.field_n[param1]].field_e[0];
     }
 
     final static void a(byte param0, int param1, int param2) {
@@ -121,7 +121,7 @@ abstract class rl extends oh {
           AccountCreationResultPanel.n(-26);
           MouseInputHandler.field_b = null;
           Bzip2State.field_n = 0;
-          gh.field_C = 0;
+          BouncyBall.field_C = 0;
           return;
         }
     }

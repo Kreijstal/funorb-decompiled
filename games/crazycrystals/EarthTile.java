@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kn extends bo implements Cloneable {
+final class EarthTile extends bo implements Cloneable {
     private int field_r;
     static int field_q;
     static RgbSprite field_p;
@@ -22,23 +22,23 @@ final class kn extends bo implements Cloneable {
     }
 
     protected final Object clone() {
-        kn var1 = (kn) (super.clone());
+        EarthTile var1 = (EarthTile) (super.clone());
         var1.field_r = this.field_r;
         return var1;
     }
 
-    final nj showTileTooltip(int param0, nj param1) {
+    final TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
         RuntimeException var3 = null;
-        nj stackIn_3_0 = null;
+        TileInspectionEntry stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 23525) {
-            this.a(-78, (ea) null, 7, -88, (byte) 87, 74, (PuzzleTile[][]) null);
+            this.a(-78, (PositionedTileEntity) null, 7, -88, (byte) 87, 74, (PuzzleTile[][]) null);
           }
-          stackIn_3_0 = PacketBuffer.a(dq.field_H, param1, new kn(new kp(-1)), (byte) -83, IndexedSpriteState.field_b);
+          stackIn_3_0 = PacketBuffer.a(dq.field_H, param1, new EarthTile(new FloorTile(-1)), (byte) -83, IndexedSpriteState.field_b);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -54,9 +54,9 @@ final class kn extends bo implements Cloneable {
         }
     }
 
-    final PuzzleTile a(int param0, ea param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
+    final PuzzleTile a(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
         RuntimeException var8 = null;
-        fq var9 = null;
+        PlayerTileEntity var9 = null;
         PuzzleTile stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -67,13 +67,13 @@ final class kn extends bo implements Cloneable {
         try {
           fn.field_j = fn.field_j - 3;
           if (param4 > -87) {
-            this.a(-12, (ea) null, -116, -77, (byte) 28, -29, (PuzzleTile[][]) null);
+            this.a(-12, (PositionedTileEntity) null, -116, -77, (byte) 28, -29, (PuzzleTile[][]) null);
           }
           mb.field_g = mb.field_g - 3;
           wd.field_j = wd.field_j - 1;
           mb.field_g = mb.field_g - ArchiveNetworkClient.field_l;
           tm.field_f.a(32, (param5 + param2) * 12, (param3 + param0) * 12, 60, (byte) -111);
-          var9 = (fq) (param1);
+          var9 = (PlayerTileEntity) (param1);
           this.field_l.recordTileAttribution(1 << var9.field_u, true, tm.field_e);
           stackIn_3_0 = this.field_l.a(param0, param1, param2, param3, (byte) -98, param5, param6);
           return stackIn_3_0;
@@ -97,7 +97,7 @@ final class kn extends bo implements Cloneable {
         }
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, fq param5, int param6) {
+    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -152,7 +152,7 @@ final class kn extends bo implements Cloneable {
         return 0;
     }
 
-    kn(PuzzleTile param0) {
+    EarthTile(PuzzleTile param0) {
         super(param0);
     }
 

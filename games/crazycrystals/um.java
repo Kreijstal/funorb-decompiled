@@ -19,7 +19,7 @@ abstract class um extends oh {
         if (param0 != 1843275042) {
           return -115;
         }
-        return q.field_a[ma.field_n[param1]].field_e[1];
+        return q.field_a[LaserBeamTile.field_n[param1]].field_e[1];
     }
 
     final static void a(int param0, String param1, byte param2) {
@@ -27,7 +27,7 @@ abstract class um extends oh {
           if (param2 < 74) {
             field_f = 41;
           }
-          gh.a(param1, 12, qd.field_r, param0);
+          BouncyBall.a(param1, 12, qd.field_r, param0);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "um.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

@@ -38,7 +38,7 @@ final class uk extends nf {
             return stackIn_2_0;
           }
           this.field_h = this.field_h + 1;
-          stackIn_6_0 = (!q.field_a[ma.field_n[param1]].a((byte) 107, param2)) ? 25 : 50;
+          stackIn_6_0 = (!q.field_a[LaserBeamTile.field_n[param1]].a((byte) 107, param2)) ? 25 : 50;
           RegistrationAgreementPane.a(stackIn_6_0, (byte) 107, param1, param4);
           stackIn_7_0 = IsaacRandom.field_g;
           return stackIn_7_0;
@@ -92,7 +92,7 @@ final class uk extends nf {
                   if (var1 == null) {
                     return;
                   }
-                  ModalDialogHost.field_z[1] = b.a(oe.bitwiseXor(param0, -9762), (InputStream) ((Object) new ByteArrayInputStream(mg.field_g.getFileByNameWithKeys(false, var7, "puzzle1p.ccl", ""))), ro.field_r);
+                  ModalDialogHost.field_z[1] = b.a(oe.bitwiseXor(param0, -9762), (InputStream) ((Object) new ByteArrayInputStream(mg.field_g.getFileByNameWithKeys(false, var7, "puzzle1p.ccl", ""))), MirrorTile.field_r);
                   ModalDialogHost.field_z[2] = b.a(0, (InputStream) ((Object) new ByteArrayInputStream(mg.field_g.getFileByNameWithKeys(false, var7, "puzzle2p.ccl", ""))), GameCanvas.field_e);
                   ModalDialogHost.field_z[3] = b.a(param0 + 9762, (InputStream) ((Object) new ByteArrayInputStream(mg.field_g.getFileByNameWithKeys(false, var7, "puzzle3p.ccl", ""))), ArchiveIndex.field_c);
                   ModalDialogHost.field_z[4] = b.a(0, (InputStream) ((Object) new ByteArrayInputStream(mg.field_g.getFileByNameWithKeys(false, var7, "arcade1p.ccl", ""))), FloatingScoreLabel.field_k);
@@ -102,7 +102,7 @@ final class uk extends nf {
                 }
               } else {
                 if (ModalDialogHost.field_z[1] == null) {
-                  ModalDialogHost.field_z[1] = b.a(0, (InputStream) ((Object) new ByteArrayInputStream(ba.field_k.getFileByName(7693, "puzzle1p.ccl", ""))), ro.field_r);
+                  ModalDialogHost.field_z[1] = b.a(0, (InputStream) ((Object) new ByteArrayInputStream(ba.field_k.getFileByName(7693, "puzzle1p.ccl", ""))), MirrorTile.field_r);
                   vp.a(param0 ^ -9800);
                 }
               }
@@ -117,7 +117,7 @@ final class uk extends nf {
               if (null == InteractiveWidget.field_u) {
                 InteractiveWidget.field_u = new pp[5];
                 for (var1_int = 0; var1_int < 5; var1_int++) {
-                  InteractiveWidget.field_u[var1_int] = ea.a(var1_int, 1, (byte) 65, 5);
+                  InteractiveWidget.field_u[var1_int] = PositionedTileEntity.a(var1_int, 1, (byte) 65, 5);
                 }
               }
               var1_intLifetime1 = 1;
@@ -142,7 +142,7 @@ final class uk extends nf {
                 InteractiveWidget.field_u = null;
               }
             }
-            if (!gh.field_y) {
+            if (!BouncyBall.field_y) {
               if (rc.a(-63)) {
                 return;
               }
@@ -152,7 +152,7 @@ final class uk extends nf {
               if (NetworkGameClient.field_p.field_k) {
                 fk.field_s = NetworkGameClient.field_p.field_f;
                 InteractiveWidget.field_y = InteractiveWidget.field_y & ~fk.field_s;
-                gh.field_y = true;
+                BouncyBall.field_y = true;
                 fk.field_s = fk.field_s + InteractiveWidget.field_y;
                 NetworkGameClient.field_p = null;
                 return;
@@ -178,7 +178,7 @@ final class uk extends nf {
 
     final void a(byte param0) {
         int var2 = -37 % ((param0 - 29) / 42);
-        TextLayout.field_d.playSampleWithPan(cf.field_d, 100, 48 * (gi.field_m * this.field_h), this.field_k / this.field_h);
+        TextLayout.field_d.playSampleWithPan(cf.field_d, 100, 48 * (KeyTile.field_m * this.field_h), this.field_k / this.field_h);
         this.field_h = 0;
         this.field_k = 0;
     }
@@ -190,7 +190,7 @@ final class uk extends nf {
           field_j = false;
         }
         while (param2 > param3) {
-          pd.field_g[param1] = pd.field_g[param1] + (q.field_a[ma.field_n[param1]].a((byte) 92, param3) ? 50 : 25);
+          pd.field_g[param1] = pd.field_g[param1] + (q.field_a[LaserBeamTile.field_n[param1]].a((byte) 92, param3) ? 50 : 25);
           param3++;
         }
     }
@@ -216,7 +216,7 @@ final class uk extends nf {
           var3 = 0;
           while (true) {
             if (var3 >= var2_int) {
-              stackIn_12_0 = sl.field_m;
+              stackIn_12_0 = OffsetEntityTile.field_m;
               return stackIn_12_0;
             }
             var4 = param1.charAt(var3);

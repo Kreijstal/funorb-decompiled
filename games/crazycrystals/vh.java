@@ -39,7 +39,7 @@ final class vh {
           return;
         }
         if (param0) {
-          this.field_k[this.field_j >> 5] = hm.bitwiseOr(this.field_k[this.field_j >> 5], 1 << pf.bitwiseAnd(31, this.field_j));
+          this.field_k[this.field_j >> 5] = hm.bitwiseOr(this.field_k[this.field_j >> 5], 1 << SpiderWebTile.bitwiseAnd(31, this.field_j));
         }
         this.field_j = this.field_j + 1;
     }
@@ -119,7 +119,7 @@ final class vh {
           var5 = 1;
           var4 = 1;
         }
-        kf.field_a = cj.d(param1 ^ -10660, var4 * var2, var2 * var5);
+        kf.field_a = Bomb.d(param1 ^ -10660, var4 * var2, var2 * var5);
     }
 
     final void a(byte param0) {

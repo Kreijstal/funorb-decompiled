@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class ea extends pn {
+abstract class PositionedTileEntity extends TileOverlay {
     static int field_r;
     transient int field_s;
     static wh field_q;
@@ -10,7 +10,7 @@ abstract class ea extends pn {
     transient int field_o;
     transient int field_m;
 
-    PuzzleTile a(sl param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
+    PuzzleTile a(OffsetEntityTile param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
         RuntimeException var8 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -69,11 +69,11 @@ abstract class ea extends pn {
         try {
           var7 = this.field_l;
           while (true) {
-            if (var7 instanceof ro) {
+            if (var7 instanceof MirrorTile) {
               return (PuzzleTile) (this);
             }
-            if (var7 instanceof pn) {
-              var7 = ((pn) (var7)).field_l;
+            if (var7 instanceof TileOverlay) {
+              var7 = ((TileOverlay) (var7)).field_l;
               continue;
             }
             break;
@@ -124,10 +124,10 @@ abstract class ea extends pn {
         }
     }
 
-    private final boolean a(int param0, int param1, boolean param2, PuzzleTile[][] param3, int param4, fq param5, int param6) {
+    private final boolean a(int param0, int param1, boolean param2, PuzzleTile[][] param3, int param4, PlayerTileEntity param5, int param6) {
         boolean discarded$1 = false;
         RuntimeException var8 = null;
-        ea var9 = null;
+        PositionedTileEntity var9 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -138,8 +138,8 @@ abstract class ea extends pn {
           if (param2) {
             return false;
           }
-          var9 = (ea) null;
-          discarded$1 = this.a(59, -123, (PuzzleTile[][]) null, -125, (ea) null, -112, 91);
+          var9 = (PositionedTileEntity) null;
+          discarded$1 = this.a(59, -123, (PuzzleTile[][]) null, -125, (PositionedTileEntity) null, -112, 91);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -161,9 +161,9 @@ abstract class ea extends pn {
         }
     }
 
-    boolean a(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, fq param5, int param6) {
+    boolean a(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
-        ea var9 = null;
+        PositionedTileEntity var9 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -174,8 +174,8 @@ abstract class ea extends pn {
           if (param1 == -1) {
             return false;
           }
-          var9 = (ea) null;
-          this.a(-31, 46, (PuzzleTile[][]) null, -62, 17, -38, (ea) null);
+          var9 = (PositionedTileEntity) null;
+          this.a(-31, 46, (PuzzleTile[][]) null, -62, 17, -38, (PositionedTileEntity) null);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -245,7 +245,7 @@ abstract class ea extends pn {
         }
     }
 
-    final PuzzleTile a(int param0, ea param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
+    final PuzzleTile a(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
         RuntimeException var8 = null;
         PuzzleTile stackIn_2_0 = null;
         PuzzleTile stackIn_8_0 = null;
@@ -335,7 +335,7 @@ abstract class ea extends pn {
         }
     }
 
-    boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, ea param6, int param7) {
+    boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         boolean stackIn_9_0 = false;
         boolean stackIn_11_0 = false;
@@ -389,7 +389,7 @@ abstract class ea extends pn {
         field_q = null;
     }
 
-    private final boolean a(int param0, int param1, PuzzleTile[][] param2, int param3, ea param4, int param5, int param6) {
+    private final boolean a(int param0, int param1, PuzzleTile[][] param2, int param3, PositionedTileEntity param4, int param5, int param6) {
         RuntimeException var8 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -422,21 +422,21 @@ abstract class ea extends pn {
         }
     }
 
-    final sl a(int param0, PuzzleTile[][] param1, int param2, byte param3) {
-        sl stackIn_6_0 = null;
-        sl stackIn_11_0 = null;
+    final OffsetEntityTile a(int param0, PuzzleTile[][] param1, int param2, byte param3) {
+        OffsetEntityTile stackIn_6_0 = null;
+        OffsetEntityTile stackIn_11_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
-        sl var5 = null;
+        OffsetEntityTile var5 = null;
         PuzzleTile var5_ref = null;
         RuntimeException var5_ref2 = null;
-        pn var6 = null;
-        sl var7 = null;
+        TileOverlay var6 = null;
+        OffsetEntityTile var7 = null;
         int var8 = 0;
         PuzzleTile var9 = null;
-        sl var10 = null;
+        OffsetEntityTile var10 = null;
         var8 = CrazyCrystals.field_B;
         try {
           param2 = param2 + this.field_s;
@@ -445,9 +445,9 @@ abstract class ea extends pn {
             var9 = (PuzzleTile) null;
             this.a((PuzzleTile[][]) null, -82, (PuzzleTile) null, -14, 66);
           }
-          if (param1[param2][param0] instanceof sl &&
-            this == ((sl) (param1[param2][param0])).field_o) {
-            var10 = (sl) (param1[param2][param0]);
+          if (param1[param2][param0] instanceof OffsetEntityTile &&
+            this == ((OffsetEntityTile) (param1[param2][param0])).field_o) {
+            var10 = (OffsetEntityTile) (param1[param2][param0]);
             var5 = var10;
             param1[param2][param0] = var10.field_l;
             stackIn_6_0 = var5;
@@ -455,10 +455,10 @@ abstract class ea extends pn {
           }
           var5_ref = param1[param2][param0];
           while (true) {
-            var6 = (pn) (var5_ref);
-            if (var6.field_l instanceof sl &&
-              ((sl) (var6.field_l)).field_o == this) {
-              var7 = (sl) (var6.field_l);
+            var6 = (TileOverlay) (var5_ref);
+            if (var6.field_l instanceof OffsetEntityTile &&
+              ((OffsetEntityTile) (var6.field_l)).field_o == this) {
+              var7 = (OffsetEntityTile) (var6.field_l);
               var6.field_l = var7.field_l;
               stackIn_11_0 = var7;
               return stackIn_11_0;
@@ -526,13 +526,13 @@ abstract class ea extends pn {
         int var5_int = 0;
         RuntimeException var5 = null;
         Object var6 = null;
-        sl var7 = null;
+        OffsetEntityTile var7 = null;
         int var8 = 0;
         int var9 = 0;
         PuzzleTile var10 = null;
         PuzzleTile var11 = null;
         int var12 = 0;
-        cb var13 = null;
+        TeleportTile var13 = null;
         var12 = CrazyCrystals.field_B;
         try {
           var5_int = -13 / ((-43 - param2) / 51);
@@ -541,12 +541,12 @@ abstract class ea extends pn {
             if (this.field_m != this.field_p) {
               var6 = param0[this.field_s + param1][this.field_o + param3];
               while (true) {
-                if (var6 instanceof ma) {
+                if (var6 instanceof LaserBeamTile) {
                   stackIn_9_0 = this.a(param0, (PuzzleTile) (this), this.field_s + param1, param3 + this.field_o, true);
                   return stackIn_9_0;
                 }
-                if (var6 instanceof pn) {
-                  var6 = ((pn) (var6)).field_l;
+                if (var6 instanceof TileOverlay) {
+                  var6 = ((TileOverlay) (var6)).field_l;
                   continue;
                 }
                 break;
@@ -574,15 +574,15 @@ abstract class ea extends pn {
           }
           var6 = this;
           boolean decompiledNaturalLoopExit0 = false;
-          while (!(decompiledNaturalLoopExit0 = (((pn) (var6)).field_l instanceof cb))) {
-            if (((pn) (var6)).field_l instanceof pn) {
-              var6 = (pn) (((pn) (var6)).field_l);
+          while (!(decompiledNaturalLoopExit0 = (((TileOverlay) (var6)).field_l instanceof TeleportTile))) {
+            if (((TileOverlay) (var6)).field_l instanceof TileOverlay) {
+              var6 = (TileOverlay) (((TileOverlay) (var6)).field_l);
               continue;
             }
             break;
           }
           if (decompiledNaturalLoopExit0) {
-            var13 = (cb) (((pn) (var6)).field_l);
+            var13 = (TeleportTile) (((TileOverlay) (var6)).field_l);
             if ((var13.field_u | var13.field_v) != 0) {
               var8 = param3 + var13.field_v;
               var9 = var13.field_u + param1;
@@ -602,9 +602,9 @@ abstract class ea extends pn {
                   if (var13.field_o > 0) {
                     var13.field_o = var13.field_o - 1;
                     if (var13.field_o == 0) {
-                      ((pn) (var6)).field_l = var13.field_l;
+                      ((TileOverlay) (var6)).field_l = var13.field_l;
                     }
-                    ((pn) (var6)).field_l.copyTileAttribution((byte) 94, (PuzzleTile) (this));
+                    ((TileOverlay) (var6)).field_l.copyTileAttribution((byte) 94, (PuzzleTile) (this));
                   }
                   var10 = this.field_l;
                   this.field_l = param0[var9][var8];
@@ -643,7 +643,7 @@ abstract class ea extends pn {
         }
     }
 
-    PuzzleTile a(int param0, int param1, PuzzleTile[][] param2, int param3, int param4, int param5, ea param6) {
+    PuzzleTile a(int param0, int param1, PuzzleTile[][] param2, int param3, int param4, int param5, PositionedTileEntity param6) {
         RuntimeException var8 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -809,8 +809,8 @@ abstract class ea extends pn {
             var5 = param0[param2][param1];
             while (true) {
               if (!(var5 instanceof ig)) {
-                if (var5 instanceof pn) {
-                  var5 = ((pn) (var5)).field_l;
+                if (var5 instanceof TileOverlay) {
+                  var5 = ((TileOverlay) (var5)).field_l;
                   continue;
                 }
                 break;
@@ -834,10 +834,10 @@ abstract class ea extends pn {
             if ((this.field_s | this.field_o) != 0) {
               var5 = param0[param2 + this.field_s][this.field_o + param1];
               while (!(var5 instanceof ig)) {
-                if (!(var5 instanceof pn)) {
+                if (!(var5 instanceof TileOverlay)) {
                   return;
                 }
-                var5 = ((pn) (var5)).field_l;
+                var5 = ((TileOverlay) (var5)).field_l;
               }
               if (this.a((byte) 42, param0, var5)) {
                 return;
@@ -872,7 +872,7 @@ abstract class ea extends pn {
         }
     }
 
-    private final boolean a(int param0, ea param1, int param2, PuzzleTile[][] param3, int param4, boolean param5, int param6) {
+    private final boolean a(int param0, PositionedTileEntity param1, int param2, PuzzleTile[][] param3, int param4, boolean param5, int param6) {
         RuntimeException var8 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -934,7 +934,7 @@ abstract class ea extends pn {
     }
 
     final void a(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, int param5, int param6, int param7) {
-        ea var10 = null;
+        PositionedTileEntity var10 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -945,8 +945,8 @@ abstract class ea extends pn {
             this.field_l.a(97, param1, param2, param3, param4, param5, param6, param7);
           }
           if (param0 <= 92) {
-            var10 = (ea) null;
-            this.a(114, -55, (PuzzleTile[][]) null, -103, -43, -87, (ea) null);
+            var10 = (PositionedTileEntity) null;
+            this.a(114, -55, (PuzzleTile[][]) null, -103, -43, -87, (PositionedTileEntity) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1054,12 +1054,12 @@ abstract class ea extends pn {
         }
     }
 
-    ea(PuzzleTile param0) {
+    PositionedTileEntity(PuzzleTile param0) {
         super(param0);
         this.field_p = 12;
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, fq param5, int param6) {
+    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         boolean stackIn_10_0 = false;
         boolean stackIn_12_0 = false;
@@ -1124,10 +1124,10 @@ abstract class ea extends pn {
         return (PuzzleTile) null;
     }
 
-    final sl d(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    final OffsetEntityTile d(int param0, int param1, PuzzleTile[][] param2, int param3) {
         PuzzleTile var5 = null;
         int var6 = 0;
-        sl stackIn_7_0 = null;
+        OffsetEntityTile stackIn_7_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -1140,12 +1140,12 @@ abstract class ea extends pn {
           }
           var5 = param2[param0 + this.field_s][this.field_o + param1];
           while (true) {
-            if (var5 instanceof sl &&
-              this == ((sl) (var5)).field_o) {
-              stackIn_7_0 = (sl) (var5);
+            if (var5 instanceof OffsetEntityTile &&
+              this == ((OffsetEntityTile) (var5)).field_o) {
+              stackIn_7_0 = (OffsetEntityTile) (var5);
               return stackIn_7_0;
             }
-            var5 = ((pn) (var5)).field_l;
+            var5 = ((TileOverlay) (var5)).field_l;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1161,12 +1161,12 @@ abstract class ea extends pn {
         }
     }
 
-    sl a(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
-        sl var7 = null;
+    OffsetEntityTile a(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
+        OffsetEntityTile var7 = null;
         RuntimeException var7_ref = null;
-        sl var8 = null;
-        sl stackIn_3_0 = null;
-        sl stackIn_7_0 = null;
+        OffsetEntityTile var8 = null;
+        OffsetEntityTile stackIn_3_0 = null;
+        OffsetEntityTile stackIn_7_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -1176,13 +1176,13 @@ abstract class ea extends pn {
             if (!param2) {
               return null;
             }
-            stackIn_7_0 = (sl) null;
+            stackIn_7_0 = (OffsetEntityTile) null;
             return stackIn_7_0;
           }
           this.field_s = param3;
           this.field_o = param5;
           param0[param3 + param1][param4 + param5] = param0[param3 + param1][param5 + param4].a(param3, this, param5, param1, (byte) -110, param4, param0);
-          var8 = new sl(this, param0[param1 + param3][param4 + param5]);
+          var8 = new OffsetEntityTile(this, param0[param1 + param3][param4 + param5]);
           var7 = var8;
           param0[param3 + param1][param5 + param4] = var8.e((byte) -8);
           stackIn_3_0 = var7;

@@ -27,7 +27,7 @@ final class vo {
           try {
             try {
               var3 = new java.net.URL(param2.getCodeBase(), param1);
-              var3 = gh.a(param2, var3, (byte) 67);
+              var3 = BouncyBall.a(param2, var3, (byte) 67);
               ec.a(true, var3.toString(), param2, (byte) -17);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

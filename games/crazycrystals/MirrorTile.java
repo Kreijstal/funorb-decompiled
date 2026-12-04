@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ro extends pn implements Cloneable {
+final class MirrorTile extends TileOverlay implements Cloneable {
     static RgbSprite[] field_u;
-    gh field_o;
-    gh field_p;
+    BouncyBall field_o;
+    BouncyBall field_p;
     static String[] field_r;
     static int field_n;
     static String field_t;
@@ -15,7 +15,7 @@ final class ro extends pn implements Cloneable {
     final PuzzleTile a(LaserTraceCursor param0, byte param1, boolean param2, PuzzleTile[][] param3) {
         RgbSprite var5 = null;
         RuntimeException var5_ref = null;
-        ma stackIn_3_0 = null;
+        LaserBeamTile stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -24,10 +24,10 @@ final class ro extends pn implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 > -74) {
-            ro.g(-49);
+            MirrorTile.g(-49);
           }
           var5 = param0.turnAndGetCornerSprite(13214, this.field_m);
-          stackIn_3_0 = new ma(var5, (PuzzleTile) (this), param0);
+          stackIn_3_0 = new LaserBeamTile(var5, (PuzzleTile) (this), param0);
           return (PuzzleTile) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -61,7 +61,7 @@ final class ro extends pn implements Cloneable {
           var10.a((byte) -84);
           return;
         }
-        this.field_o = (gh) null;
+        this.field_o = (BouncyBall) null;
         this.field_o.a(param4, this.field_o.field_o * var8 + param2, param0, param5, param3 + this.field_o.field_s * var9, 4261);
         var10.a((byte) -84);
     }
@@ -538,9 +538,9 @@ final class ro extends pn implements Cloneable {
         return;
     }
 
-    final nj showTileTooltip(int param0, nj param1) {
+    final TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
         RuntimeException var3 = null;
-        nj stackIn_3_0 = null;
+        TileInspectionEntry stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -549,7 +549,7 @@ final class ro extends pn implements Cloneable {
           if (param0 != 23525) {
             this.a(-44, -106, 68, (PuzzleTile[][]) null, 106, 20, 110, -87);
           }
-          stackIn_3_0 = PacketBuffer.a(sn.field_b, param1, new ro(this.field_m, new kp(-1)), (byte) -83, DisplayNameSelectionPanel.field_z);
+          stackIn_3_0 = PacketBuffer.a(sn.field_b, param1, new MirrorTile(this.field_m, new FloorTile(-1)), (byte) -83, DisplayNameSelectionPanel.field_z);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -615,7 +615,7 @@ final class ro extends pn implements Cloneable {
         field_u = null;
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, ea param6, int param7) {
+    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -650,7 +650,7 @@ final class ro extends pn implements Cloneable {
         }
     }
 
-    ro(int param0, PuzzleTile param1) {
+    MirrorTile(int param0, PuzzleTile param1) {
         super(param1);
         this.field_p = null;
         this.field_o = null;

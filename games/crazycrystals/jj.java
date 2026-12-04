@@ -71,7 +71,7 @@ final class jj {
               gj.field_k = of.field_F;
             }
             if (gj.field_k == of.field_F &&
-              fq.a(1, (byte) 50)) {
+              PlayerTileEntity.a(1, (byte) 50)) {
               var6_int = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               ConfirmedEmailAvailabilityValidator.field_n.position = 0;
               if (var6_int == 0) {
@@ -83,7 +83,7 @@ final class jj {
               }
             }
             if (gj.field_k == ul.field_j &&
-              fq.a(8, (byte) 90)) {
+              PlayerTileEntity.a(8, (byte) 90)) {
               stackIn_24_0 = ConfirmedEmailAvailabilityValidator.field_n;
               stackIn_25_1 = !(param1);
               CipherPacketBuffer.field_m = ((CipherPacketBuffer) (Object) stackIn_24_0).readLong(stackIn_25_1);
@@ -93,7 +93,7 @@ final class jj {
             }
             boolean decompiledFrameRemainder0 = true;
             if (ImageProducerRasterBuffer.field_k == gj.field_k &&
-              fq.a(1, (byte) -70)) {
+              PlayerTileEntity.a(1, (byte) -70)) {
               var6_intLifetime1 = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               FullscreenNoticeType.field_b = var6_intLifetime1;
               NetworkArchiveRequest.field_r = null;

@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class ep extends PuzzleTile implements Cloneable {
+final class SafeTile extends PuzzleTile implements Cloneable {
     private int field_k;
     private PuzzleTile field_j;
     private int field_i;
@@ -27,7 +27,7 @@ final class ep extends PuzzleTile implements Cloneable {
         return this.field_j.d(-82);
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isAsciiLetter(char param0, byte param1) {
         if (param1 != -14) {
           return true;
         }
@@ -59,7 +59,7 @@ final class ep extends PuzzleTile implements Cloneable {
         return 0;
     }
 
-    final static IndexedSprite[] a(ResourceArchive param0, String param1, String param2, boolean param3) {
+    final static IndexedSprite[] loadNamedIndexedSprites(ResourceArchive param0, String param1, String param2, boolean param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -75,7 +75,7 @@ final class ep extends PuzzleTile implements Cloneable {
         try {
           var4_int = param0.getGroupIdByName(param2, -1);
           if (param3) {
-            ep.c((byte) -89);
+            SafeTile.c((byte) -89);
           }
           var5 = param0.getFileIdByName(-2862, param1, var4_int);
           stackIn_3_0 = DisplayNameSelectionPanel.a(false, var4_int, param0, var5);
@@ -107,7 +107,7 @@ final class ep extends PuzzleTile implements Cloneable {
     }
 
     protected final Object clone() {
-        ep var1 = (ep) (super.clone());
+        SafeTile var1 = (SafeTile) (super.clone());
         var1.field_j = (PuzzleTile) (this.field_j.clone());
         return var1;
     }
@@ -164,7 +164,7 @@ final class ep extends PuzzleTile implements Cloneable {
         return this.field_j.a((byte) -39);
     }
 
-    final int a(int param0, int param1, int param2, fq param3, int param4) {
+    final int a(int param0, int param1, int param2, PlayerTileEntity param3, int param4) {
         RuntimeException var6 = null;
         int stackIn_3_0 = 0;
         int stackIn_7_0 = 0;
@@ -313,9 +313,9 @@ final class ep extends PuzzleTile implements Cloneable {
         var8Lifetime4 = 32 % ((param1 + 70) / 33);
     }
 
-    final nj showTileTooltip(int param0, nj param1) {
+    final TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
         RuntimeException var3 = null;
-        nj stackIn_3_0 = null;
+        TileInspectionEntry stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -324,7 +324,7 @@ final class ep extends PuzzleTile implements Cloneable {
           if (param0 != 23525) {
             this.drawTile(-24, -83, 51, true, 50, -127);
           }
-          stackIn_3_0 = PacketBuffer.a(qh.field_g, param1, new ep(new kp(-1), this.field_k), (byte) -83, rb.field_j);
+          stackIn_3_0 = PacketBuffer.a(qh.field_g, param1, new SafeTile(new FloorTile(-1), this.field_k), (byte) -83, rb.field_j);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -375,7 +375,7 @@ final class ep extends PuzzleTile implements Cloneable {
         }
     }
 
-    ep(PuzzleTile param0, int param1) {
+    SafeTile(PuzzleTile param0, int param1) {
         this.field_i = 0;
         try {
           this.field_j = param0;

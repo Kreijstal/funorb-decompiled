@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class CrystalTile extends pn implements Cloneable {
+final class CrystalTile extends TileOverlay implements Cloneable {
     static am field_p;
     private int field_n;
     private int field_m;
@@ -56,9 +56,9 @@ final class CrystalTile extends pn implements Cloneable {
         }
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, fq param5, int param6) {
+    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
-        fq var9 = null;
+        PlayerTileEntity var9 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -69,8 +69,8 @@ final class CrystalTile extends pn implements Cloneable {
           if (param0 == -21) {
             return true;
           }
-          var9 = (fq) null;
-          this.a((byte) -96, (PuzzleTile[][]) null, 127, -74, -22, (fq) null, -77);
+          var9 = (PlayerTileEntity) null;
+          this.a((byte) -96, (PuzzleTile[][]) null, 127, -74, -22, (PlayerTileEntity) null, -77);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -147,7 +147,7 @@ final class CrystalTile extends pn implements Cloneable {
         }
     }
 
-    final PuzzleTile a(int param0, ea param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
+    final PuzzleTile a(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
         int[] dupTemp$0 = null;
         PuzzleTile stackIn_16_0 = null;
         RuntimeException stackIn_19_0 = null;
@@ -158,8 +158,8 @@ final class CrystalTile extends pn implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var8 = null;
         int var9 = 0;
-        fq var10 = null;
-        fq var11 = null;
+        PlayerTileEntity var10 = null;
+        PlayerTileEntity var11 = null;
         var9 = CrazyCrystals.field_B;
         try {
           wd.field_j = wd.field_j - 1;
@@ -181,7 +181,7 @@ final class CrystalTile extends pn implements Cloneable {
           fn.field_j = fn.field_j + wd.field_j;
           sc.field_i[this.field_n].a(128, 12 * (param5 + param2), 12 * (param3 + param0), 0, (byte) -111);
           gm.field_c[this.field_n] = gm.field_c[this.field_n] - 1;
-          var10 = (fq) (param1);
+          var10 = (PlayerTileEntity) (param1);
           var11 = var10;
           if (null == ModalDialog.field_D) {
             dupTemp$0 = q.field_a[var10.field_u].field_e;
@@ -261,9 +261,9 @@ final class CrystalTile extends pn implements Cloneable {
         }
     }
 
-    final nj showTileTooltip(int param0, nj param1) {
+    final TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
         RuntimeException var3 = null;
-        nj stackIn_3_0 = null;
+        TileInspectionEntry stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -272,7 +272,7 @@ final class CrystalTile extends pn implements Cloneable {
           if (param0 != 23525) {
             field_o = -68;
           }
-          stackIn_3_0 = PacketBuffer.a(cj.field_y, param1, new CrystalTile(new kp(-1), this.field_n), (byte) -83, fa.field_k);
+          stackIn_3_0 = PacketBuffer.a(Bomb.field_y, param1, new CrystalTile(new FloorTile(-1), this.field_n), (byte) -83, fa.field_k);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

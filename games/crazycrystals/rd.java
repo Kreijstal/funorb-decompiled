@@ -9,11 +9,11 @@ abstract class rd extends oh {
 
     final int a(int param0, int param1) {
         if (param0 == 1843275042) {
-          return q.field_a[ma.field_n[param1]].field_d;
+          return q.field_a[LaserBeamTile.field_n[param1]].field_d;
         }
         String var4 = (String) null;
         rd.validateEmailDomain(false, (String) null);
-        return q.field_a[ma.field_n[param1]].field_d;
+        return q.field_a[LaserBeamTile.field_n[param1]].field_d;
     }
 
     final static EmailValidationError validateEmailDomain(boolean param0, String param1) {
@@ -38,7 +38,7 @@ abstract class rd extends oh {
         try {
           var2_int = param1.length();
           if (var2_int == 0) {
-            stackIn_3_0 = ma.field_m;
+            stackIn_3_0 = LaserBeamTile.field_m;
             return stackIn_3_0;
           }
           if (!param0) {
@@ -50,7 +50,7 @@ abstract class rd extends oh {
           }
           var3 = ik.a(param1, (byte) -76, '.');
           if (var3.length < 2) {
-            stackIn_12_0 = ma.field_m;
+            stackIn_12_0 = LaserBeamTile.field_m;
             return stackIn_12_0;
           }
           var4 = var3;

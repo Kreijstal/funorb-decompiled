@@ -37,10 +37,10 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         AgeValidator.field_k = null;
         MenuSelectionInput.field_e = 0;
         so.field_c = null;
-        int var2 = cb.field_m;
+        int var2 = TeleportTile.field_m;
         if (param1 > -99) {
           TextFieldValidator.a(-41, (byte) -4);
-          cb.field_m = CrazyCrystals.field_D;
+          TeleportTile.field_m = CrazyCrystals.field_D;
           oi.field_d.field_j = oi.field_d.field_j + 1;
           CrazyCrystals.field_D = var2;
           if (param0 == 51) {
@@ -119,7 +119,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           }
           return 2;
         }
-        cb.field_m = CrazyCrystals.field_D;
+        TeleportTile.field_m = CrazyCrystals.field_D;
         oi.field_d.field_j = oi.field_d.field_j + 1;
         CrazyCrystals.field_D = var2;
         if (param0 == 51) {

@@ -57,7 +57,7 @@ final class WhirlpoolHasher {
             var4 = 0;
             var5 = 56;
             while (var4 < 8) {
-              this.field_m[var3Lifetime1] = SecondaryIntrusiveDeque.bitwiseXor(this.field_m[var3Lifetime1], so.field_b[var4][pf.bitwiseAnd((int)(this.field_o[pf.bitwiseAnd(7, -var4 + var3Lifetime1)] >>> var5), 255)]);
+              this.field_m[var3Lifetime1] = SecondaryIntrusiveDeque.bitwiseXor(this.field_m[var3Lifetime1], so.field_b[var4][SpiderWebTile.bitwiseAnd((int)(this.field_o[SpiderWebTile.bitwiseAnd(7, -var4 + var3Lifetime1)] >>> var5), 255)]);
               var4++;
               var5 -= 8;
             }
@@ -72,7 +72,7 @@ final class WhirlpoolHasher {
             var4Lifetime1 = var8;
             var5Lifetime1 = 56;
             while (var8 < 8) {
-              this.field_m[var3Lifetime1Lifetime2] = SecondaryIntrusiveDeque.bitwiseXor(this.field_m[var3Lifetime1Lifetime2], so.field_b[var8][pf.bitwiseAnd(255, (int)(this.field_n[pf.bitwiseAnd(var3Lifetime1Lifetime2 - var8, 7)] >>> var5Lifetime1))]);
+              this.field_m[var3Lifetime1Lifetime2] = SecondaryIntrusiveDeque.bitwiseXor(this.field_m[var3Lifetime1Lifetime2], so.field_b[var8][SpiderWebTile.bitwiseAnd(255, (int)(this.field_n[SpiderWebTile.bitwiseAnd(var3Lifetime1Lifetime2 - var8, 7)] >>> var5Lifetime1))]);
               var5Lifetime1 -= 8;
               var8++;
             }
@@ -283,7 +283,7 @@ final class WhirlpoolHasher {
                 this.field_i = 0;
                 this.field_j = 0;
               }
-              this.field_c[this.field_j] = (byte)pf.bitwiseAnd(var8 << -var7 + 8, 255);
+              this.field_c[this.field_j] = (byte)SpiderWebTile.bitwiseAnd(var8 << -var7 + 8, 255);
               param1 = param1 - 8L;
               this.field_i = this.field_i + var7;
               var5_int++;
@@ -308,7 +308,7 @@ final class WhirlpoolHasher {
               this.field_j = 0;
               this.field_i = 0;
             }
-            this.field_c[this.field_j] = (byte)pf.bitwiseAnd(var8Lifetime1 << -var7 + 8, 255);
+            this.field_c[this.field_j] = (byte)SpiderWebTile.bitwiseAnd(var8Lifetime1 << -var7 + 8, 255);
             this.field_i = this.field_i + (int)param1;
           }
           return;
@@ -452,7 +452,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = CrazyCrystals.field_B;
         try {
-          this.field_c[this.field_j] = (byte)hm.bitwiseOr((int) this.field_c[this.field_j], 128 >>> pf.bitwiseAnd(7, this.field_i));
+          this.field_c[this.field_j] = (byte)hm.bitwiseOr((int) this.field_c[this.field_j], 128 >>> SpiderWebTile.bitwiseAnd(7, this.field_i));
           this.field_j = this.field_j + 1;
           if (!param1) {
             WhirlpoolHasher.clearStaticReferences((byte) -28);

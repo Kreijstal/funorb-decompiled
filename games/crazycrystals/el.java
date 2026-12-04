@@ -21,7 +21,7 @@ class el extends fb {
         this.field_a.h(-80).drawGrayModulatedScaled(param5, -param2 + param6, param1 * 2, param2 * 3, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
     }
 
-    el(fq param0, int param1) {
+    el(PlayerTileEntity param0, int param1) {
         super(param0);
         try {
           param0.d(param1, hp.field_m[param1], -9634);

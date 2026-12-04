@@ -5,7 +5,7 @@ abstract class fb {
     static String field_e;
     static String field_b;
     static String field_d;
-    fq field_a;
+    PlayerTileEntity field_a;
     static PcmSample field_c;
 
     public static void clearStaticReferences(byte param0) {
@@ -72,7 +72,7 @@ abstract class fb {
 
     abstract fb a(int param0);
 
-    fb(fq param0) {
+    fb(PlayerTileEntity param0) {
         try {
           this.field_a = param0;
         } catch (RuntimeException runtimeException) {

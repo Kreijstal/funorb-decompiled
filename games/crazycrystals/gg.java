@@ -22,7 +22,7 @@ final class gg {
         return var1Lifetime1;
     }
 
-    final static fb a(fq param0, byte param1, PuzzleTile param2, PuzzleTile[][] param3) {
+    final static fb a(PlayerTileEntity param0, byte param1, PuzzleTile param2, PuzzleTile[][] param3) {
         fb stackIn_2_0 = null;
         nl stackIn_6_0 = null;
         qo stackIn_9_0 = null;
@@ -49,13 +49,13 @@ final class gg {
             stackIn_20_0 = new el(param0, 20);
             return (fb) ((Object) stackIn_20_0);
           }
-          if (param2 instanceof de) {
+          if (param2 instanceof HoleTile) {
             stackIn_6_0 = new nl(param0, param3);
             return (fb) ((Object) stackIn_6_0);
           }
-          if (param2 instanceof mi) {
+          if (param2 instanceof Spider) {
             SocketConnector.field_a.a(128, param0.field_m * param0.field_o + 12 * param0.field_A, param0.field_m * param0.field_s + param0.field_t * 12, 0, (byte) -111);
-            stackIn_9_0 = new qo(param0, (mi) (param2));
+            stackIn_9_0 = new qo(param0, (Spider) (param2));
             return (fb) ((Object) stackIn_9_0);
           }
           if (param2 instanceof ig) {
@@ -63,8 +63,8 @@ final class gg {
             stackIn_12_0 = new uo(param0);
             return (fb) ((Object) stackIn_12_0);
           }
-          if (!(param2 instanceof cd) &&
-            !(param2 instanceof gh)) {
+          if (!(param2 instanceof StickyBall) &&
+            !(param2 instanceof BouncyBall)) {
             ec.field_k.a(128, param0.field_m * param0.field_o + param0.field_A * 12, param0.field_s * param0.field_m + 12 * param0.field_t, 0, (byte) -111);
             stackIn_16_0 = new jk(param0);
             return (fb) ((Object) stackIn_16_0);
@@ -153,7 +153,7 @@ final class gg {
         field_e = null;
         field_d = null;
         if (param0 > -104) {
-          gg.a((fq) null, (byte) -7, (PuzzleTile) null, (PuzzleTile[][]) null);
+          gg.a((PlayerTileEntity) null, (byte) -7, (PuzzleTile) null, (PuzzleTile[][]) null);
         }
     }
 

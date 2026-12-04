@@ -102,7 +102,7 @@ final class PauseMenu extends MenuOverlay {
                 }
               } else {
                 gj.field_m.drawRightAligned(fa.field_m, this.field_g, param1 + 17, var9, -1);
-                ak.a((byte) 61, this.field_g, param1, gi.field_m, var5_int);
+                ak.a((byte) 61, this.field_g, param1, KeyTile.field_m, var5_int);
               }
             } else {
               gj.field_m.drawCentred(DialogMessagePane.field_J, 240, 17 + param1, var9, -1);
@@ -143,30 +143,30 @@ final class PauseMenu extends MenuOverlay {
           }
           if (this.field_e.field_c == 2) {
             if (this.field_e.isLeftPressed(96) &&
-              gi.field_m > 0) {
-              gi.field_m = gi.field_m - 8;
-              if (gi.field_m < 0) {
-                gi.field_m = 0;
+              KeyTile.field_m > 0) {
+              KeyTile.field_m = KeyTile.field_m - 8;
+              if (KeyTile.field_m < 0) {
+                KeyTile.field_m = 0;
               }
-              TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * gi.field_m, 8192);
+              TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * KeyTile.field_m, 8192);
             }
             if (this.field_e.isRightPressed(125) &&
-              gi.field_m < 64) {
-              gi.field_m = gi.field_m + 8;
-              if (64 < gi.field_m) {
-                gi.field_m = 64;
+              KeyTile.field_m < 64) {
+              KeyTile.field_m = KeyTile.field_m + 8;
+              if (64 < KeyTile.field_m) {
+                KeyTile.field_m = 64;
               }
-              TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, gi.field_m * 96, 8192);
+              TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, KeyTile.field_m * 96, 8192);
             }
             if (this.field_e.isHomePressed(true) &&
-              gi.field_m > 0) {
-              gi.field_m = 0;
-              TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * gi.field_m, 8192);
+              KeyTile.field_m > 0) {
+              KeyTile.field_m = 0;
+              TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * KeyTile.field_m, 8192);
             }
             if (this.field_e.isEndPressed(-19741) &&
-              gi.field_m < 64) {
-              gi.field_m = 64;
-              TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * gi.field_m, 8192);
+              KeyTile.field_m < 64) {
+              KeyTile.field_m = 64;
+              TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * KeyTile.field_m, 8192);
             }
             if (this.field_e.isPointerHeld(param0 ^ -70)) {
               var2_int = -6 - this.field_g + qh.field_i;
@@ -178,13 +178,13 @@ final class PauseMenu extends MenuOverlay {
                 var2_int = 0;
               }
               if (this.field_e.isClickOrConfirmRequested(true) ||
-                var2_int != gi.field_m) {
-                gi.field_m = var2_int;
-                TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * gi.field_m, 8192);
+                var2_int != KeyTile.field_m) {
+                KeyTile.field_m = var2_int;
+                TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * KeyTile.field_m, 8192);
               }
             } else {
               if (this.field_e.isClickOrConfirmRequested(true)) {
-                TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * gi.field_m, 8192);
+                TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * KeyTile.field_m, 8192);
               }
             }
           }

@@ -18,14 +18,14 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         try {
           if (param0 != 0) {
             if (1 == param0) {
-              fq.a(-121, "privacy.ws");
+              PlayerTileEntity.queueBrowserPage(-121, "privacy.ws");
             } else {
               if (param0 == 2) {
-                fq.a(30, "conduct.ws");
+                PlayerTileEntity.queueBrowserPage(30, "conduct.ws");
               }
             }
           } else {
-            fq.a(96, "terms.ws");
+            PlayerTileEntity.queueBrowserPage(96, "terms.ws");
           }
           if (param3 < -127) {
             return;
@@ -135,7 +135,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (param4 != this.field_C) {
             return;
           }
-          ro.g(-53);
+          MirrorTile.g(-53);
           this.field_z.closeDialog((byte) -46);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

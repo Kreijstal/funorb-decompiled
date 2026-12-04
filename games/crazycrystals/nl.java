@@ -6,7 +6,7 @@ final class nl extends fb {
     private int field_j;
     private int field_i;
     static RgbSprite[] field_f;
-    private de field_h;
+    private HoleTile field_h;
 
     final void a(boolean param0, int param1, int param2, byte param3, boolean param4, int param5, int param6) {
         int var15 = 0;
@@ -89,7 +89,7 @@ final class nl extends fb {
           SecondaryNodeDeque.field_d.a(96, 12 * this.field_a.field_A, this.field_a.field_t * 12, 0, (byte) -111);
         }
         if (this.field_i == 48) {
-          this.field_h.field_j = (ea) ((Object) this.field_a);
+          this.field_h.field_j = (PositionedTileEntity) ((Object) this.field_a);
         }
         if (this.field_i < 72) {
           return (fb) (this);
@@ -99,17 +99,17 @@ final class nl extends fb {
         return null;
     }
 
-    nl(fq param0, PuzzleTile[][] param1) {
+    nl(PlayerTileEntity param0, PuzzleTile[][] param1) {
         super(param0);
         PuzzleTile var3 = null;
         this.field_i = 0;
         try {
           var3 = param0.field_l;
-          while (!(var3 instanceof de)) {
-            var3 = ((pn) (var3)).field_l;
+          while (!(var3 instanceof HoleTile)) {
+            var3 = ((TileOverlay) (var3)).field_l;
           }
           this.field_j = param0.field_w & 3;
-          this.field_h = (de) (var3);
+          this.field_h = (HoleTile) (var3);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "nl.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

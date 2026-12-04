@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nj {
+final class TileInspectionEntry {
     static PcmSample field_c;
     String field_b;
     String[] field_o;
@@ -9,7 +9,7 @@ final class nj {
     static int field_k;
     PuzzleTile field_a;
     private int field_d;
-    nj field_n;
+    TileInspectionEntry field_n;
     RgbSprite field_l;
     boolean field_i;
     private int field_j;
@@ -18,8 +18,8 @@ final class nj {
     private int field_h;
     private int field_m;
 
-    final void b(int param0) {
-        this.a(-25, 158);
+    final void drawTileInspectionPanel(int param0) {
+        this.drawInspectionEntry(-25, 158);
         if (param0 > -33) {
           this.field_m = -49;
         }
@@ -32,7 +32,7 @@ final class nj {
         field_c = null;
     }
 
-    private final void a(int param0, int param1) {
+    private final void drawInspectionEntry(int param0, int param1) {
         int var4;
         int var5;
         int var6;
@@ -167,11 +167,11 @@ final class nj {
         }
         if (this.field_n != null && (this.field_i ||
           0 == this.field_g)) {
-          this.field_n.a(121, this.field_o.length * 12 + 12 + (4 + param1) + 58);
+          this.field_n.drawInspectionEntry(121, this.field_o.length * 12 + 12 + (4 + param1) + 58);
         }
     }
 
-    final static double[] a(int param0, int param1, int param2) {
+    final static double[] calculateBoardOverviewCamera(int param0, int param1, int param2) {
         if (param0 < 39) {
           field_e = -61;
         }
@@ -189,7 +189,7 @@ final class nj {
         return new double[]{var6, var8, var10};
     }
 
-    private final boolean a(byte param0) {
+    private final boolean advanceInspectionTextReveal(byte param0) {
         int stackIn_17_1 = 0;
         int var2;
         int var3;
@@ -203,7 +203,7 @@ final class nj {
             return false;
           }
           this.field_f = this.field_f - this.field_n.field_f;
-          var2 = this.field_n.a((byte) 71) ? 1 : 0;
+          var2 = this.field_n.advanceInspectionTextReveal((byte) 71) ? 1 : 0;
           this.field_f = this.field_f + this.field_n.field_f;
           return var2 != 0;
         }
@@ -240,12 +240,12 @@ final class nj {
         return true;
     }
 
-    final nj b(byte param0) {
+    final TileInspectionEntry skipInspectionTextOrClose(byte param0) {
         if (0 < this.field_g &&
           !this.field_i) {
           this.field_i = true;
           if (null != this.field_n) {
-            this.field_n.b((byte) -112);
+            this.field_n.skipInspectionTextOrClose((byte) -112);
           }
           return this;
         }
@@ -255,22 +255,22 @@ final class nj {
         if (null == this.field_n) {
           return null;
         }
-        this.field_n = this.field_n.b((byte) -105);
+        this.field_n = this.field_n.skipInspectionTextOrClose((byte) -105);
         if (null == this.field_n) {
           return null;
         }
         return this;
     }
 
-    final nj c(int param0) {
+    final TileInspectionEntry updateInspectionPanel(int param0) {
         if (null != this.field_a) {
           PuzzleTile[][] var3 = (PuzzleTile[][]) null;
           this.field_a.refreshTileBoardState(57, 0, (PuzzleTile[][]) null, 0);
         }
         if (param0 != -28530) {
-          return (nj) null;
+          return (TileInspectionEntry) null;
         }
-        if (this.a((byte) 71)) {
+        if (this.advanceInspectionTextReveal((byte) 71)) {
           return this;
         }
         this.field_f = this.field_f - 1;
@@ -280,7 +280,7 @@ final class nj {
         return this;
     }
 
-    nj(PuzzleTile param0, String param1, String[] param2) {
+    TileInspectionEntry(PuzzleTile param0, String param1, String[] param2) {
         this.field_f = 300;
         this.field_d = 0;
         this.field_j = 0;
@@ -296,7 +296,7 @@ final class nj {
         }
     }
 
-    nj(RgbSprite param0, String param1, String param2) {
+    TileInspectionEntry(RgbSprite param0, String param1, String param2) {
         this.field_f = 300;
         this.field_d = 0;
         this.field_j = 0;

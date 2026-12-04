@@ -18,7 +18,7 @@ final class FullscreenNoticeType {
           }
           if (param0 != null &&
             param0.length() >= BoundedRandomAccessFile.field_j &&
-            param0.length() <= mi.field_v) {
+            param0.length() <= Spider.field_v) {
             return false;
           }
           return true;

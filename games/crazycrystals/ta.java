@@ -32,7 +32,7 @@ abstract class ta extends ResultScenePhase {
         if (param0 > -91) {
           return -33;
         }
-        for (var5 = 0; var5 < ma.field_n.length; var5++) {
+        for (var5 = 0; var5 < LaserBeamTile.field_n.length; var5++) {
           var6 = this.field_e.a(1843275042, var5);
           if (var6 > this.field_f) {
             if (33 <= this.field_g) {
@@ -66,7 +66,7 @@ abstract class ta extends ResultScenePhase {
         if (param0 != -90) {
           return (ResultScenePhase) null;
         }
-        for (var2_int = 0; ma.field_n.length > var2_int; var2_int++) {
+        for (var2_int = 0; LaserBeamTile.field_n.length > var2_int; var2_int++) {
           var3 = this.field_e.a(param0 ^ -1843275132, var2_int) - this.field_f;
           if (var3 > 0) {
             this.field_e.a(true, var2_int, var3, this.field_f);
@@ -131,7 +131,7 @@ abstract class ta extends ResultScenePhase {
                 ta.a(true);
               }
               var2 = new java.net.URL(param0.getCodeBase(), "quit.ws");
-              param0.getAppletContext().showDocument(gh.a(param0, var2, (byte) 67), "_top");
+              param0.getAppletContext().showDocument(BouncyBall.a(param0, var2, (byte) 67), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

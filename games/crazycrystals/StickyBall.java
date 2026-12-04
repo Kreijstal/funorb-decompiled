@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class cd extends ea implements Cloneable {
+final class StickyBall extends PositionedTileEntity implements Cloneable {
     private int field_y;
     static int[] field_v;
     private int field_C;
@@ -46,20 +46,20 @@ final class cd extends ea implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         PuzzleTile var5 = null;
         RuntimeException var5_ref = null;
-        de var6 = null;
+        HoleTile var6 = null;
         int var7 = 0;
         var7 = CrazyCrystals.field_B;
         try {
           var5 = this.field_l;
           while (true) {
-            if (!(var5 instanceof de)) {
-              if (var5 instanceof pn) {
-                var5 = ((pn) (var5)).field_l;
+            if (!(var5 instanceof HoleTile)) {
+              if (var5 instanceof TileOverlay) {
+                var5 = ((TileOverlay) (var5)).field_l;
                 continue;
               }
               break;
             }
-            var6 = (de) (var5);
+            var6 = (HoleTile) (var5);
             if (var6.field_j == null) {
               if (vh.field_a &&
                 uo.field_o == 4) {
@@ -80,7 +80,7 @@ final class cd extends ea implements Cloneable {
               b.field_a = b.field_a + 128;
               ua.field_a.a(256, param1 * 12, 12 * param0, 0, (byte) -111);
               this.field_B = false;
-              var6.field_j = (ea) (this);
+              var6.field_j = (PositionedTileEntity) (this);
               stackIn_16_0 = this.a(param2, param0, (PuzzleTile) (this), 11460, param1);
               return stackIn_16_0;
             }
@@ -207,7 +207,7 @@ final class cd extends ea implements Cloneable {
               return;
             }
             if (param14 != 2) {
-              cd.e((byte) -92);
+              StickyBall.e((byte) -92);
             }
             var34 = param4 - param2;
             if (param2 == param8) {
@@ -503,7 +503,7 @@ final class cd extends ea implements Cloneable {
         try {
           if (param1 > -92) {
             var3 = (CharSequence) null;
-            cd.a((CharSequence) null, (byte) 47);
+            StickyBall.a((CharSequence) null, (byte) 47);
           }
           stackIn_3_0 = IndexedSpriteState.canParseIntInRadix(48, 10, param0, true);
           return stackIn_3_0;
@@ -524,7 +524,7 @@ final class cd extends ea implements Cloneable {
     final boolean g(int param0) {
         if (param0 != 0) {
           CharSequence var3 = (CharSequence) null;
-          cd.a((CharSequence) null, (byte) 26);
+          StickyBall.a((CharSequence) null, (byte) 26);
           return false;
         }
         return false;
@@ -611,20 +611,20 @@ final class cd extends ea implements Cloneable {
         }
     }
 
-    final nj showTileTooltip(int param0, nj param1) {
+    final TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
         RuntimeException var3 = null;
-        nj stackIn_2_0 = null;
-        nj stackIn_4_0 = null;
+        TileInspectionEntry stackIn_2_0 = null;
+        TileInspectionEntry stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 23525) {
-            stackIn_4_0 = PacketBuffer.a(wd.field_h, param1, new cd(new kp(-1), 0, 0, 0, 0), (byte) -83, MidiPcmStream.field_N);
+            stackIn_4_0 = PacketBuffer.a(wd.field_h, param1, new StickyBall(new FloorTile(-1), 0, 0, 0, 0), (byte) -83, MidiPcmStream.field_N);
             return stackIn_4_0;
           }
-          stackIn_2_0 = (nj) null;
+          stackIn_2_0 = (TileInspectionEntry) null;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -664,7 +664,7 @@ final class cd extends ea implements Cloneable {
         BoundedRandomAccessFile.field_e = BoundedRandomAccessFile.field_e + 1;
     }
 
-    final PuzzleTile a(sl param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
+    final PuzzleTile a(OffsetEntityTile param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
         RuntimeException var8 = null;
         PuzzleTile stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -700,7 +700,7 @@ final class cd extends ea implements Cloneable {
         }
     }
 
-    cd(PuzzleTile param0, int param1, int param2, int param3, int param4) {
+    StickyBall(PuzzleTile param0, int param1, int param2, int param3, int param4) {
         super(param0);
         try {
           this.field_t = param1;
@@ -717,13 +717,13 @@ final class cd extends ea implements Cloneable {
         oi.field_d.field_p = 0;
         if (param0 > -29) {
           CharSequence var2 = (CharSequence) null;
-          cd.a((CharSequence) null, (byte) 43);
+          StickyBall.a((CharSequence) null, (byte) 43);
         }
     }
 
-    final sl a(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
+    final OffsetEntityTile a(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
         RuntimeException var7 = null;
-        sl stackIn_3_0 = null;
+        OffsetEntityTile stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -774,7 +774,7 @@ final class cd extends ea implements Cloneable {
             this.field_x = -119;
           }
           for (var7 = 0; 5 > var7; var7++) {
-            if (param2[this.field_C + param1][param3 + this.field_t].a(16736352, param2, false, this.field_C, param1, param3, (ea) (this), this.field_t)) {
+            if (param2[this.field_C + param1][param3 + this.field_t].a(16736352, param2, false, this.field_C, param1, param3, (PositionedTileEntity) (this), this.field_t)) {
               this.field_B = true;
               this.a(param2, param1, false, this.field_C, param3, this.field_t);
               return;

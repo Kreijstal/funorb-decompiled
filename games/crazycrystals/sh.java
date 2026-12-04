@@ -16,14 +16,14 @@ final class sh extends qc {
 
     final void a(byte param0) {
         int var2 = -16 / ((param0 - 29) / 42);
-        TextLayout.field_d.playSampleWithPan(cb.field_p, 100, this.field_k * (gi.field_m * 48), this.field_j / this.field_k);
+        TextLayout.field_d.playSampleWithPan(TeleportTile.field_p, 100, this.field_k * (KeyTile.field_m * 48), this.field_j / this.field_k);
         this.field_j = 0;
         this.field_k = 0;
     }
 
     final PuzzleTile a(boolean param0, int param1, int param2, int param3, ta param4) {
         RuntimeException var6 = null;
-        cj stackIn_3_0 = null;
+        Bomb stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -34,7 +34,7 @@ final class sh extends qc {
             field_m = (String) null;
           }
           this.field_k = this.field_k + 1;
-          stackIn_3_0 = new cj(IsaacRandom.field_g, 0, 0, 0);
+          stackIn_3_0 = new Bomb(IsaacRandom.field_g, 0, 0, 0);
           return (PuzzleTile) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

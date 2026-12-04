@@ -48,7 +48,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
 
     final void finishResize(int param0) {
         if (null != this.field_Q) {
-          if (mi.field_D != this.field_Q) {
+          if (Spider.field_D != this.field_Q) {
             this.setCenteredSize(12 + this.field_R + this.field_X.field_f, (byte) -94, 12 + this.field_X.field_g);
             this.installContent(-26498, this.field_X);
           }
@@ -99,7 +99,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return;
         }
         this.field_Y = 0;
-        this.field_Q = mi.field_D;
+        this.field_Q = Spider.field_D;
         this.installContent(-26498, this.field_X);
         this.field_V.field_z = 0;
         if (param0 == 42) {
@@ -166,7 +166,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return super.advanceDialogAnimation((byte) 8);
         }
         if (this.field_Q != MenuSelectionInput.field_f) {
-          if (mi.field_D != this.field_Q) {
+          if (Spider.field_D != this.field_Q) {
             return super.advanceDialogAnimation((byte) 8);
           }
           fieldTemp$0 = this.field_Y + 1;

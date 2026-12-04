@@ -89,7 +89,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (cd.a((CharSequence) ((Object) var4), (byte) -123) &&
+                      if (StickyBall.a((CharSequence) ((Object) var4), (byte) -123) &&
                         !(ti.a(100, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage(0, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
@@ -257,7 +257,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           var6 = this;
           synchronized (var6) {
-            mb.field_d = sl.field_t;
+            mb.field_d = OffsetEntityTile.field_t;
           }
           this.updateClient(true);
           return;
@@ -501,7 +501,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           DialogMessagePane.field_D.addFocusListener((java.awt.event.FocusListener) (this));
           DialogMessagePane.field_D.requestFocus();
           mb.field_d = true;
-          sl.field_t = true;
+          OffsetEntityTile.field_t = true;
           DisplayMode.field_f = true;
           em.field_f = false;
           bd.field_m = lo.correctedCurrentTimeMillis((byte) 95);
@@ -581,7 +581,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          sl.field_t = false;
+          OffsetEntityTile.field_t = false;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -652,8 +652,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           try {
             try {
               if (BoundedRandomAccessFile.field_h != null) {
-                nj.field_e = nj.field_e + 1;
-                if (3 <= nj.field_e) {
+                TileInspectionEntry.field_e = TileInspectionEntry.field_e + 1;
+                if (3 <= TileInspectionEntry.field_e) {
                   this.showErrorPage(0, "alreadyloaded");
                   return;
                 }
@@ -780,7 +780,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          sl.field_t = true;
+          OffsetEntityTile.field_t = true;
           DisplayMode.field_f = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

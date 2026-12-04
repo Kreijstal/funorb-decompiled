@@ -10,7 +10,7 @@ final class ad extends um {
 
     final void a(byte param0) {
         int var2 = 57 / ((29 - param0) / 42);
-        TextLayout.field_d.playSampleWithPan(StandardContentDialog.field_cb, 100, 48 * (gi.field_m * this.field_i), this.field_g / this.field_i);
+        TextLayout.field_d.playSampleWithPan(StandardContentDialog.field_cb, 100, 48 * (KeyTile.field_m * this.field_i), this.field_g / this.field_i);
         this.field_i = 0;
         this.field_g = 0;
     }

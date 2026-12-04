@@ -149,14 +149,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var6 = CrazyCrystals.field_B;
         try {
           if (0 == param0) {
-            fq.a(-128, "terms.ws");
+            PlayerTileEntity.queueBrowserPage(-128, "terms.ws");
           } else {
             if (param0 != 1) {
               if (param0 == 2) {
-                fq.a(-128, "conduct.ws");
+                PlayerTileEntity.queueBrowserPage(-128, "conduct.ws");
               }
             } else {
-              fq.a(56, "privacy.ws");
+              PlayerTileEntity.queueBrowserPage(56, "privacy.ws");
             }
           }
           if (param3 <= -127) {
@@ -363,7 +363,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
               stackIn_6_0 = null;
               return (MusicTrack) (stackIn_6_0);
             }
-            stackIn_9_0 = fq.field_x;
+            stackIn_9_0 = PlayerTileEntity.field_x;
             stackIn_9_1 = rl.field_i;
             stackIn_9_2 = aa.field_b;
             stackIn_9_3 = var5;

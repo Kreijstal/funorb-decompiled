@@ -102,13 +102,13 @@ abstract class NetworkGameClient extends GameAppletShell {
                     }
                   }
                 } else {
-                  pf.e((byte) 52);
+                  SpiderWebTile.e((byte) 52);
                 }
               } else {
                 le.a(15295);
               }
             } else {
-              ma.e((byte) 109);
+              LaserBeamTile.e((byte) 109);
             }
           } else {
             ib.e(-16);
@@ -142,7 +142,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             throw new IllegalStateException();
           }
           if (var4 == 1) {
-            var5_int = UiWidget.a(gh.h(26500), param1 + 194, rh.b(param1 + 459));
+            var5_int = UiWidget.a(BouncyBall.h(26500), param1 + 194, rh.b(param1 + 459));
             if (-1 != var5_int) {
               PuzzleTile.setAccountResponseMessage((byte) 125, gj.field_o, re.field_j, var5_int);
               gj.field_o = null;
@@ -165,7 +165,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (-1 != LabeledWidgetContainer.field_E &&
               LabeledWidgetContainer.field_E != 0) {
               LabeledWidgetContainer.field_E = -1;
-              cd.e((byte) -70);
+              StickyBall.e((byte) -70);
             }
             if (param0) {
               an.field_r = false;
@@ -281,7 +281,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         o.initializePunctuationKeyMappings(-25281);
         ok.field_g = UiWidget.createMouseWheelInput(1);
         mm.a(DialogMessagePane.field_D, true);
-        sl.field_q = param1;
+        OffsetEntityTile.field_q = param1;
         tp.field_b = param5;
         kj.field_b = param6;
         oh.field_e = param0;
@@ -488,7 +488,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (of.a(param1 - 15000)) {
           var3 = sm.d((byte) 24) * 1200;
           if (this.field_q ||
-            !(var3 >= mi.e((byte) 125)) &&
+            !(var3 >= Spider.e((byte) 125)) &&
             !(var3 >= DisplayMode.a(false))) {
             this.field_q = false;
             jj.a(4);
@@ -552,7 +552,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                     rg.a(ao.field_a, 256, -257);
                   }
                 } else {
-                  rg.a(cj.field_C, 256, param1 - 15257);
+                  rg.a(Bomb.field_C, 256, param1 - 15257);
                 }
               }
               an.field_r = true;
@@ -567,7 +567,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (LabeledWidgetContainer.field_E != -1 &&
             LabeledWidgetContainer.field_E != 0) {
             LabeledWidgetContainer.field_E = -1;
-            cd.e((byte) -60);
+            StickyBall.e((byte) -60);
           }
         }
         if (LabeledWidgetContainer.field_E == 0 &&
@@ -580,11 +580,11 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (eq.field_j == 1) {
           if (ul.field_g != 0) {
-            SecondaryNodeDeque.field_e = mi.c(kj.field_b, -96);
+            SecondaryNodeDeque.field_e = Spider.openDiscardingResourceArchive(kj.field_b, -96);
           }
-          rb.field_k = de.a(false, true, tp.field_b, 1, param1 - 14988);
-          ok.field_c = de.a(false, true, sl.field_q, 1, 12);
-          FullscreenFocusCanvas.field_a = de.a(false, true, oh.field_e, 1, param1 - 14988);
+          rb.field_k = HoleTile.a(false, true, tp.field_b, 1, param1 - 14988);
+          ok.field_c = HoleTile.a(false, true, OffsetEntityTile.field_q, 1, 12);
+          FullscreenFocusCanvas.field_a = HoleTile.a(false, true, oh.field_e, 1, param1 - 14988);
           dj.field_ab = rb.field_k;
           eq.field_j = 2;
           lo.field_a = ok.field_c;
@@ -607,7 +607,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (eq.field_j == 3 &&
-          ro.areStartupUiAssetsReady(rb.field_k, ok.field_c, false, FullscreenFocusCanvas.field_a) &&
+          MirrorTile.areStartupUiAssetsReady(rb.field_k, ok.field_c, false, FullscreenFocusCanvas.field_a) &&
           ModelMesh.isArchiveReady(FullscreenFocusCanvas.field_a, -38)) {
           sg.a(param1 ^ 15099);
           m.c(29537);
@@ -625,7 +625,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (am.field_e == null) {
             am.field_e = ba.a(-29513);
-            TextLayout.field_a = ep.c((byte) 112);
+            TextLayout.field_a = SafeTile.c((byte) 112);
           }
           am.a(am.field_e, 0, FullscreenFocusCanvas.field_a, TextLayout.field_a);
           rb.field_k = null;
@@ -641,7 +641,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (eq.field_j == 10) {
           if (0 != ul.field_g) {
-            ak.field_f = mi.c(ik.field_e, param1 - 15113);
+            ak.field_f = Spider.openDiscardingResourceArchive(ik.field_e, param1 - 15113);
           }
           eq.field_j = 11;
         }
@@ -674,7 +674,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (!param0 &&
           em.field_f) {
-          fq.a(-101, DialogMessagePane.field_D);
+          PlayerTileEntity.detachCanvasInputListeners(-101, DialogMessagePane.field_D);
           this.b(-109);
           mm.a(DialogMessagePane.field_D, true);
         }

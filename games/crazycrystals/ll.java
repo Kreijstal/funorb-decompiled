@@ -93,7 +93,7 @@ final class ll {
             ProxyAuthenticationRequiredException.field_d = 0;
             MouseWheelInput.field_b = 0;
             var4 = var10.field_b;
-            oe.field_a = new fq[3];
+            oe.field_a = new PlayerTileEntity[3];
             ModalDialogHost.field_B = 0;
             rl.field_h = 0;
             qh.field_o = new Vector();
@@ -119,7 +119,7 @@ final class ll {
               um.a(FloatingScoreLabel.field_j[var10.field_d], hf.field_b[var10.field_d], (byte) 80);
             }
             ResizableModalDialog.field_O = 0;
-            ConfirmedEmailAvailabilityValidator.field_l = nj.a(45, var8, var7);
+            ConfirmedEmailAvailabilityValidator.field_l = TileInspectionEntry.calculateBoardOverviewCamera(45, var8, var7);
             if (!param1) {
               cn.field_d = null;
               td.field_c = null;
@@ -133,11 +133,11 @@ final class ll {
               td.field_c = ce.b((byte) -125);
               if (null != td.field_c) {
                 ca.field_j = -60;
-                mi.i(22075);
+                Spider.i(22075);
               } else {
                 td.field_c = bq.field_i;
                 ca.field_j = -60;
-                mi.i(22075);
+                Spider.i(22075);
               }
             }
             CipherPacketBuffer.field_k[2] = 0;

@@ -127,7 +127,7 @@ final class MusicPatchNode extends IntrusiveNode {
             return null;
           }
           if (param2 == -11) {
-            stackIn_7_0 = tn.a(param4.getFile(param1, 0, param0), 0);
+            stackIn_7_0 = tn.createBinaryBitmapFont(param4.getFile(param1, 0, param0), 0);
             return stackIn_7_0;
           }
           stackIn_5_0 = (BinaryBitmapFont) null;

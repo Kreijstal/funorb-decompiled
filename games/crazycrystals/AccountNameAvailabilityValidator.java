@@ -149,7 +149,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         if (RegistrationAgreementPane.field_E == null) {
           return;
         }
-        fq.a(-32, RegistrationAgreementPane.field_E);
+        PlayerTileEntity.detachCanvasInputListeners(-32, RegistrationAgreementPane.field_E);
         RegistrationAgreementPane.field_E.exitFullscreen(ResultScene.field_a, (byte) -92);
         RegistrationAgreementPane.field_E = null;
         if (ne.field_f != null) {

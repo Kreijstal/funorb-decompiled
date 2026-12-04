@@ -113,7 +113,7 @@ final class wp {
         int var8Lifetime1;
         var10 = CrazyCrystals.field_B;
         try {
-          var1_int = pf.field_n;
+          var1_int = SpiderWebTile.field_n;
           var2 = 0;
           if (2 == am.field_g) {
             var3_long = -wm.field_d + lo.correctedCurrentTimeMillis((byte) 122);
@@ -139,10 +139,10 @@ final class wp {
             var6 = je.field_i[var3];
             if (am.field_g == 2 &&
               var2 == 1) {
-              if (sl.field_r.length <= jl.field_a.length) {
+              if (OffsetEntityTile.field_r.length <= jl.field_a.length) {
                 stackIn_18_0 = jl.field_a.length;
               } else {
-                stackIn_18_0 = sl.field_r.length;
+                stackIn_18_0 = OffsetEntityTile.field_r.length;
               }
               var7 = stackIn_18_0;
               if (lo.field_c.length >= ne.field_a.length) {
@@ -186,7 +186,7 @@ final class wp {
               var9 = stackIn_44_0;
               var1_int = var1_int + MouseInputHandler.field_a;
               if (var9 != null) {
-                var9.a(-to.field_d + var8Lifetime1, 2, var1_int, (SoundCache.field_c << 1) + gh.field_w, var7Lifetime1 + (to.field_d << 1));
+                var9.a(-to.field_d + var8Lifetime1, 2, var1_int, (SoundCache.field_c << 1) + BouncyBall.field_w, var7Lifetime1 + (to.field_d << 1));
               }
               var1_int = var1_int + SoundCache.field_c;
             }
@@ -194,8 +194,8 @@ final class wp {
               ec.field_m.drawString(var6, var8Lifetime1, sc.field_g + var1_int, var5, -1);
               var1_int = var1_int + ValidationStatusWidget.field_O;
             } else {
-              gh.field_F.drawString(var6, var8Lifetime1, var1_int + kb.field_h, var5, -1);
-              var1_int = var1_int + (MouseInputHandler.field_a + SoundCache.field_c + gh.field_w);
+              BouncyBall.field_F.drawString(var6, var8Lifetime1, var1_int + kb.field_h, var5, -1);
+              var1_int = var1_int + (MouseInputHandler.field_a + SoundCache.field_c + BouncyBall.field_w);
             }
           }
           return;

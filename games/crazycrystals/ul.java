@@ -84,7 +84,7 @@ final class ul extends um {
     }
 
     final void a(byte param0) {
-        TextLayout.field_d.playSampleWithPan(jj.field_a, 100, this.field_i * (48 * gi.field_m), this.field_h / this.field_i);
+        TextLayout.field_d.playSampleWithPan(jj.field_a, 100, this.field_i * (48 * KeyTile.field_m), this.field_h / this.field_i);
         int var2 = -101 % ((29 - param0) / 42);
         this.field_i = 0;
         this.field_h = 0;
@@ -99,7 +99,7 @@ final class ul extends um {
           if (!jc.field_b) {
             return rc.a(-82) ? true : false;
           }
-          if (!gh.field_y) {
+          if (!BouncyBall.field_y) {
             return rc.a(-82) ? true : false;
           }
           return true;
@@ -108,7 +108,7 @@ final class ul extends um {
           return false;
         }
         if (jc.field_b) {
-          if (gh.field_y) {
+          if (BouncyBall.field_y) {
             return true;
           }
           return rc.a(-82) ? true : false;

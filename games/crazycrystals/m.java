@@ -23,7 +23,7 @@ final class m extends ue {
         super(5);
         try {
           if (!(MouseInputHandler.field_b instanceof m)) {
-            gh.field_B = 0;
+            BouncyBall.field_B = 0;
           }
           this.field_t = param4;
           this.field_q = param5 ? true : false;
@@ -42,10 +42,10 @@ final class m extends ue {
         int var3;
         var3 = CrazyCrystals.field_B;
         if (this.field_s) {
-          if (0 < gh.field_B) {
-            gh.field_B = gh.field_B - 1;
+          if (0 < BouncyBall.field_B) {
+            BouncyBall.field_B = BouncyBall.field_B - 1;
           }
-          if (0 == gh.field_B) {
+          if (0 == BouncyBall.field_B) {
             MouseInputHandler.field_b = (ue) ((Object) this.field_g);
             this.field_g.a(this.field_b.field_i, -13880);
           }
@@ -58,17 +58,17 @@ final class m extends ue {
           this.field_g.a((byte) 20, this.field_h);
         }
         if (this.field_p) {
-          if (gh.field_B > 0) {
-            gh.field_B = gh.field_B - 1;
+          if (BouncyBall.field_B > 0) {
+            BouncyBall.field_B = BouncyBall.field_B - 1;
           }
-          if (0 == gh.field_B) {
+          if (0 == BouncyBall.field_B) {
             MouseInputHandler.field_b = (ue) ((Object) new rb(this.field_g, this.field_b.field_i));
           }
           return;
         }
         if (this.field_f) {
-          if (gh.field_B > 0) {
-            gh.field_B = gh.field_B - 1;
+          if (BouncyBall.field_B > 0) {
+            BouncyBall.field_B = BouncyBall.field_B - 1;
           }
           this.field_g.c(2, 40, 180);
           if (this.field_g.field_f < 40) {
@@ -86,8 +86,8 @@ final class m extends ue {
             this.d(136);
           }
         }
-        if (gh.field_B < 20) {
-          gh.field_B = gh.field_B + 1;
+        if (BouncyBall.field_B < 20) {
+          BouncyBall.field_B = BouncyBall.field_B + 1;
         }
         if (param0) {
           this.field_q = true;
@@ -270,7 +270,7 @@ final class m extends ue {
           this.field_k = EmailValidationError.a(this.field_i, 125, 3, 10, 1);
         }
         this.field_g.e(75);
-        var2 = gh.field_B * (580 * gh.field_B) / 400 + 30;
+        var2 = BouncyBall.field_B * (580 * BouncyBall.field_B) / 400 + 30;
         stackIn_6_0 = (!this.field_q) ? 110 : 80;
         var3 = stackIn_6_0;
         IndexedSpriteState.a(30, PasswordValidator.field_o, var3, -var3 + 407, (byte) -71, -30 + var2);
@@ -285,7 +285,7 @@ final class m extends ue {
           stackIn_11_1 = this.field_h;
         }
         ((re) (Object) stackIn_10_0).a(stackIn_11_1, false);
-        if (gh.field_B != 20) {
+        if (BouncyBall.field_B != 20) {
           return;
         }
         if (this.field_q) {
@@ -349,7 +349,7 @@ final class m extends ue {
                 stackIn_47_1 = Integer.toString(1 + oc.field_b);
               }
               ((BinaryBitmapFont) (Object) stackIn_46_0).drawRightAligned(stackIn_47_1, 440, 366, 16777215, -1);
-              go.field_l.drawRightAligned(Integer.toString(kp.field_m), 560, 366, 16777215, -1);
+              go.field_l.drawRightAligned(Integer.toString(FloorTile.field_m), 560, 366, 16777215, -1);
             }
           } else {
             var4 = wp.field_a;

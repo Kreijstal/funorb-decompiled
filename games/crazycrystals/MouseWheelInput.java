@@ -39,7 +39,7 @@ abstract class MouseWheelInput {
         try {
           var2_int = param0.length();
           if (var2_int == 0) {
-            stackIn_3_0 = ma.field_m;
+            stackIn_3_0 = LaserBeamTile.field_m;
             return stackIn_3_0;
           }
           if (64 < var2_int) {
@@ -48,7 +48,7 @@ abstract class MouseWheelInput {
           }
           if (param0.charAt(0) == 34) {
             if (param0.charAt(var2_int - 1) != 34) {
-              stackIn_11_0 = sl.field_m;
+              stackIn_11_0 = OffsetEntityTile.field_m;
               return stackIn_11_0;
             }
             var3 = 0;
@@ -60,7 +60,7 @@ abstract class MouseWheelInput {
               } else {
                 if (var5 == 34 &&
                   var3 == 0) {
-                  stackIn_25_0 = sl.field_m;
+                  stackIn_25_0 = OffsetEntityTile.field_m;
                   return stackIn_25_0;
                 }
                 var3 = 0;
@@ -83,13 +83,13 @@ abstract class MouseWheelInput {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                stackIn_41_0 = sl.field_m;
+                stackIn_41_0 = OffsetEntityTile.field_m;
                 return stackIn_41_0;
               }
             }
             if (decompiledFrameRemainder0) {
               if (fm.field_r.indexOf(var5Lifetime1) == -1) {
-                stackIn_45_0 = sl.field_m;
+                stackIn_45_0 = OffsetEntityTile.field_m;
                 return stackIn_45_0;
               }
               var3Lifetime1 = 0;

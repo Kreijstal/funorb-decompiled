@@ -13,7 +13,7 @@ final class WallTile extends bo implements Cloneable {
     static int field_q;
 
     WallTile(int param0, int param1) {
-        this(param0, param1, new kp(param0));
+        this(param0, param1, new FloorTile(param0));
     }
 
     final int a(byte param0) {
@@ -129,7 +129,7 @@ final class WallTile extends bo implements Cloneable {
         if (!param0) {
           return 97;
         }
-        return cd.field_v[this.field_s];
+        return StickyBall.field_v[this.field_s];
     }
 
     WallTile(int param0) {

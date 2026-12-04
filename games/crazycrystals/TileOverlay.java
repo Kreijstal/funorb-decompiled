@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-abstract class pn extends PuzzleTile {
+abstract class TileOverlay extends PuzzleTile {
     boolean field_j;
     PuzzleTile field_l;
     boolean field_k;
@@ -77,7 +77,7 @@ abstract class pn extends PuzzleTile {
         }
     }
 
-    final static int b(int param0, int param1, int param2) {
+    final static int multiplyFixed16(int param0, int param1, int param2) {
         int var3 = param0 >> 16;
         int var4 = 65535 & param0;
         int var5 = param2 >> 16;
@@ -85,13 +85,13 @@ abstract class pn extends PuzzleTile {
         if (param1 == 160) {
           return var5 * var4 + param2 * var3 + (var6 * var4 >> 16);
         }
-        pn.isSupportedCp1252KeyCharacter(false, 't');
+        TileOverlay.isSupportedCp1252KeyCharacter(false, 't');
         return var5 * var4 + param2 * var3 + (var6 * var4 >> 16);
     }
 
-    nj showTileTooltip(int param0, nj param1) {
+    TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
         RuntimeException var3 = null;
-        nj stackIn_3_0 = null;
+        TileInspectionEntry stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -203,7 +203,7 @@ abstract class pn extends PuzzleTile {
         }
     }
 
-    void a(fq param0, int param1) {
+    void a(PlayerTileEntity param0, int param1) {
         try {
           if (param1 <= 126) {
             field_i = (IndexedSprite[]) null;
@@ -230,7 +230,7 @@ abstract class pn extends PuzzleTile {
     }
 
     protected Object clone() {
-        pn var1 = (pn) (super.clone());
+        TileOverlay var1 = (TileOverlay) (super.clone());
         var1.field_l = (PuzzleTile) (this.field_l.clone());
         return var1;
     }
@@ -316,7 +316,7 @@ abstract class pn extends PuzzleTile {
 
     abstract void drawTileForeground(int param0, int param1, int param2, boolean param3, int param4, int param5);
 
-    final int a(int param0, int param1, int param2, fq param3, int param4) {
+    final int a(int param0, int param1, int param2, PlayerTileEntity param3, int param4) {
         RuntimeException var6 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -409,7 +409,7 @@ abstract class pn extends PuzzleTile {
         }
     }
 
-    pn(PuzzleTile param0) {
+    TileOverlay(PuzzleTile param0) {
         try {
           this.field_l = param0;
         } catch (RuntimeException runtimeException) {

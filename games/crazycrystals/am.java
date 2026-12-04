@@ -115,7 +115,7 @@ final class am {
               var5 = 16384;
             }
           }
-          this.field_d.setVolumeAndPan(var4 * gi.field_m >> 6, var5);
+          this.field_d.setVolumeAndPan(var4 * KeyTile.field_m >> 6, var5);
           if (!this.field_h) {
             this.field_h = true;
             TextLayout.field_d.addChildStream(this.field_d);
@@ -191,7 +191,7 @@ final class am {
           kf.field_c = kf.field_c + CachedArchiveSource.field_m.field_v;
           me.field_b = me.field_b + CachedArchiveSource.field_m.field_v;
           var5 = new PacketBuffer(param1.getFile(0, 0, 0));
-          mi.field_A = new int[480];
+          Spider.field_A = new int[480];
           var6 = 0;
           var7 = 0;
           if (param2 >= -69) {
@@ -215,13 +215,13 @@ final class am {
           }
           throw dn.wrapClientException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param2).append(')').toString());
         }
-        stackIn_29_0 = mi.field_A;
+        stackIn_29_0 = Spider.field_A;
         try {
           while (stackIn_29_0.length > var7) {
             var6 = var6 + var5.readSignedSmart(0);
-            mi.field_A[var7] = var6;
+            Spider.field_A[var7] = var6;
             var7++;
-            stackIn_29_0 = mi.field_A;
+            stackIn_29_0 = Spider.field_A;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -249,7 +249,7 @@ final class am {
           lc.field_a = param3 * sm.d((byte) -104) / 1000;
           nl.a(param2, 640);
           ArchiveProvider.a(param2, (byte) 65);
-          de.a((byte) -67, param2);
+          HoleTile.loadFinalFrameLayers((byte) -67, param2);
           fh.a(true);
           on.a(-85);
           sn.field_c = param1 - lc.field_a;
@@ -273,7 +273,7 @@ final class am {
         int var7;
         int var8;
         int var9;
-        fq var9_ref_fq;
+        PlayerTileEntity var9_ref_fq;
         int var10;
         int var11;
         int var12;
@@ -285,7 +285,7 @@ final class am {
         if (param0 > this.field_c) {
           this.field_c = param0;
         }
-        if (nj.field_k <= 0) {
+        if (TileInspectionEntry.field_k <= 0) {
           var6_int = 0;
           for (var7 = 0; var7 < 3; var7++) {
             if (oe.field_a[var7] != null) {
@@ -297,7 +297,7 @@ final class am {
           }
           var7Lifetime1 = qh.field_o.size();
           for (var8Lifetime1 = 0; var7Lifetime1 > var8Lifetime1; var8Lifetime1++) {
-            var9_ref_fq = (fq) (qh.field_o.elementAt(var8Lifetime1));
+            var9_ref_fq = (PlayerTileEntity) (qh.field_o.elementAt(var8Lifetime1));
             var10 = 12 * var9_ref_fq.field_A + var9_ref_fq.field_o * var9_ref_fq.field_m;
             var11 = var9_ref_fq.field_m * var9_ref_fq.field_s + 12 * var9_ref_fq.field_t;
             this.a(param3, param1, var10, param0, param2, param4 ^ 17, var11);
@@ -310,7 +310,7 @@ final class am {
           }
         } else {
           var6 = (double)(param0 * param0) * 0.03125;
-          this.field_i = this.field_i + 0.08333333333333333 / (double)nj.field_k * ((double)(6 + param1) * var6);
+          this.field_i = this.field_i + 0.08333333333333333 / (double)TileInspectionEntry.field_k * ((double)(6 + param1) * var6);
           this.field_b = this.field_b + var6;
         }
         if (param4 != -111) {

@@ -31,7 +31,7 @@ abstract class ResultScene {
                 var2.position = 0;
                 int stackIn_14_0 = (!param1) ? -1 : -2;
                 fl.field_m = stackIn_14_0;
-                ea.field_n = stackIn_14_0;
+                PositionedTileEntity.field_n = stackIn_14_0;
                 Bzip2State.field_u = stackIn_14_0;
                 gj.field_k = cf.field_a;
                 EmailFormatValidator.a(SpriteGeometry.field_r, vn.field_f, 12, (PacketBuffer) ((Object) tp.field_f), ProgressDialog.field_T);

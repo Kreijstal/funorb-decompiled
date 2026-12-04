@@ -38,7 +38,7 @@ final class NodeHashTableIterator implements Iterator {
         field_e = null;
     }
 
-    final static void a(int[] param0, fq param1, byte param2) {
+    final static void a(int[] param0, PlayerTileEntity param1, byte param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

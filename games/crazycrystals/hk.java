@@ -90,7 +90,7 @@ abstract class hk extends pb {
             try {
               var2_int = -109 / ((59 - param0) / 33);
               var3 = param1.getCodeBase();
-              var4 = gh.a(param1, var3, (byte) 67).getFile();
+              var4 = BouncyBall.a(param1, var3, (byte) 67).getFile();
               JavaScriptBridge.callWithArguments(-3729, "updatelinks", param1, new Object[]{"home", var4 + "home.ws"});
               JavaScriptBridge.callWithArguments(-3729, "updatelinks", param1, new Object[]{"gamelist", var4 + "togamelist.ws"});
               JavaScriptBridge.callWithArguments(-3729, "updatelinks", param1, new Object[]{"serverlist", var4 + "toserverlist.ws"});

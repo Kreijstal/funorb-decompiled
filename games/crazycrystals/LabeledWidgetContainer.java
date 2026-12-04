@@ -46,8 +46,8 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             !(BufferedSocket.field_i.length >= param0)) {
             BufferedSocket.field_i = new int[param0 * 2];
           }
-          if (null == cd.field_u) {
-            cd.field_u = new int[2 * param0];
+          if (null == StickyBall.field_u) {
+            StickyBall.field_u = new int[2 * param0];
             if (jk.field_g == null ||
               !(param0 <= jk.field_g.length)) {
               jk.field_g = new int[2 * param0];
@@ -61,7 +61,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               qj.field_c = new boolean[param0 * 2];
             }
           } else {
-            if (cd.field_u.length >= param0) {
+            if (StickyBall.field_u.length >= param0) {
               if (jk.field_g == null ||
                 !(param0 <= jk.field_g.length)) {
                 jk.field_g = new int[2 * param0];
@@ -75,7 +75,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 qj.field_c = new boolean[param0 * 2];
               }
             } else {
-              cd.field_u = new int[2 * param0];
+              StickyBall.field_u = new int[2 * param0];
               if (jk.field_g == null ||
                 !(param0 <= jk.field_g.length)) {
                 jk.field_g = new int[2 * param0];
@@ -107,8 +107,8 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               !(BufferedSocket.field_i.length >= param0)) {
               BufferedSocket.field_i = new int[param0 * 2];
             }
-            if (null == cd.field_u) {
-              cd.field_u = new int[2 * param0];
+            if (null == StickyBall.field_u) {
+              StickyBall.field_u = new int[2 * param0];
               if (jk.field_g == null ||
                 !(param0 <= jk.field_g.length)) {
                 jk.field_g = new int[2 * param0];
@@ -122,7 +122,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 qj.field_c = new boolean[param0 * 2];
               }
             } else {
-              if (cd.field_u.length >= param0) {
+              if (StickyBall.field_u.length >= param0) {
                 if (jk.field_g == null ||
                   !(param0 <= jk.field_g.length)) {
                   jk.field_g = new int[2 * param0];
@@ -136,7 +136,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                   qj.field_c = new boolean[param0 * 2];
                 }
               } else {
-                cd.field_u = new int[2 * param0];
+                StickyBall.field_u = new int[2 * param0];
                 if (jk.field_g == null ||
                   !(param0 <= jk.field_g.length)) {
                   jk.field_g = new int[2 * param0];
@@ -168,8 +168,8 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               !(BufferedSocket.field_i.length >= param0)) {
               BufferedSocket.field_i = new int[param0 * 2];
             }
-            if (null == cd.field_u) {
-              cd.field_u = new int[2 * param0];
+            if (null == StickyBall.field_u) {
+              StickyBall.field_u = new int[2 * param0];
               if (jk.field_g == null ||
                 !(param0 <= jk.field_g.length)) {
                 jk.field_g = new int[2 * param0];
@@ -186,7 +186,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 }
               }
             } else {
-              if (cd.field_u.length >= param0) {
+              if (StickyBall.field_u.length >= param0) {
                 if (jk.field_g == null ||
                   !(param0 <= jk.field_g.length)) {
                   jk.field_g = new int[2 * param0];
@@ -200,7 +200,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                   qj.field_c = new boolean[param0 * 2];
                 }
               } else {
-                cd.field_u = new int[2 * param0];
+                StickyBall.field_u = new int[2 * param0];
                 if (jk.field_g == null ||
                   !(param0 <= jk.field_g.length)) {
                   jk.field_g = new int[2 * param0];

@@ -70,7 +70,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           var6 = RawPcmStream.createForPlaybackRate(pe.field_h, 100, 0);
           var6.setLoopCount(-1);
           fp.field_c = new am(var6);
-          var7 = RawPcmStream.createForPlaybackRate(nj.field_c, 100, 0);
+          var7 = RawPcmStream.createForPlaybackRate(TileInspectionEntry.field_c, 100, 0);
           var7.setLoopCount(-1);
           aa.field_a = new am(var7);
           NameSuggestionsPanel.field_F = je.field_j;
@@ -179,7 +179,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return;
         }
         try {
-          ro.g(108);
+          MirrorTile.g(108);
           this.closeDialog((byte) -121);
           int var6_int = 62 / ((param0 - 83) / 36);
         } catch (RuntimeException runtimeException) {

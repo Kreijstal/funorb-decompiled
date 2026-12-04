@@ -11,7 +11,7 @@ final class q {
         if (param0) {
           field_b = (RgbSprite[]) null;
           if (RegistrationAgreementPane.field_E != null) {
-            fq.a(-75, RegistrationAgreementPane.field_E);
+            PlayerTileEntity.detachCanvasInputListeners(-75, RegistrationAgreementPane.field_E);
             RegistrationAgreementPane.field_E.exitFullscreen(ResultScene.field_a, (byte) -92);
             RegistrationAgreementPane.field_E = null;
             return;
@@ -21,7 +21,7 @@ final class q {
         if (RegistrationAgreementPane.field_E == null) {
           return;
         }
-        fq.a(-75, RegistrationAgreementPane.field_E);
+        PlayerTileEntity.detachCanvasInputListeners(-75, RegistrationAgreementPane.field_E);
         RegistrationAgreementPane.field_E.exitFullscreen(ResultScene.field_a, (byte) -92);
         RegistrationAgreementPane.field_E = null;
     }

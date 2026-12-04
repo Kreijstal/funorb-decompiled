@@ -514,7 +514,7 @@ class EditableTextField extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         var2 = CrazyCrystals.field_B;
         try {
-          qe.field_g.processPointerInput(ea.field_r, false, true, cn.field_a);
+          qe.field_g.processPointerInput(PositionedTileEntity.field_r, false, true, cn.field_a);
           qe.field_g.advanceDialogs(false);
           while (ge.b(-31)) {
             qe.field_g.processKeyInput(WallTile.field_q, false, LaserHubTile.field_p);

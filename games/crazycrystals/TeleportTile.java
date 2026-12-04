@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class cb extends pn implements Cloneable {
+final class TeleportTile extends TileOverlay implements Cloneable {
     static PcmSample field_p;
     int field_v;
     int field_u;
@@ -44,8 +44,8 @@ final class cb extends pn implements Cloneable {
     final void c(int param0, int param1, PuzzleTile[][] param2, int param3) {
         try {
           if (param1 != 0) {
-            fq var6 = (fq) null;
-            this.a((byte) 80, (PuzzleTile[][]) null, -107, 58, -4, (fq) null, -78);
+            PlayerTileEntity var6 = (PlayerTileEntity) null;
+            this.a((byte) 80, (PuzzleTile[][]) null, -107, 58, -4, (PlayerTileEntity) null, -78);
           }
           this.field_s = (this.field_s + 1) % 48;
         } catch (RuntimeException runtimeException) {
@@ -68,7 +68,7 @@ final class cb extends pn implements Cloneable {
           MidiPcmStream.field_P = true;
           var2 = "tuhstatbut";
           if (param0 != 1148) {
-            cb.e((byte) -125);
+            TeleportTile.e((byte) -125);
           }
           var3 = "rvnadlm";
           var4 = -1L;
@@ -85,10 +85,10 @@ final class cb extends pn implements Cloneable {
         }
     }
 
-    final nj showTileTooltip(int param0, nj param1) {
+    final TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
         RuntimeException var3 = null;
         LaserTraceCursor var4 = null;
-        nj stackIn_3_0 = null;
+        TileInspectionEntry stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -98,7 +98,7 @@ final class cb extends pn implements Cloneable {
             var4 = (LaserTraceCursor) null;
             this.a(true, (PuzzleTile[][]) null, (LaserTraceCursor) null);
           }
-          stackIn_3_0 = PacketBuffer.a(PuzzleTile.field_f, param1, new cb(new kp(-1), 0, 0), (byte) -83, MenuSelectionInput.field_d);
+          stackIn_3_0 = PacketBuffer.a(PuzzleTile.field_f, param1, new TeleportTile(new FloorTile(-1), 0, 0), (byte) -83, MenuSelectionInput.field_d);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -211,7 +211,7 @@ final class cb extends pn implements Cloneable {
         }
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, fq param5, int param6) {
+    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -246,7 +246,7 @@ final class cb extends pn implements Cloneable {
         }
     }
 
-    cb(PuzzleTile param0, int param1, int param2) {
+    TeleportTile(PuzzleTile param0, int param1, int param2) {
         super(param0);
         this.field_v = 0;
         this.field_u = 0;
@@ -269,7 +269,7 @@ final class cb extends pn implements Cloneable {
         field_q = null;
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, ea param6, int param7) {
+    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -306,7 +306,7 @@ final class cb extends pn implements Cloneable {
 
     final boolean a(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
         RuntimeException var4 = null;
-        fq var5 = null;
+        PlayerTileEntity var5 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -316,8 +316,8 @@ final class cb extends pn implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0) {
-            var5 = (fq) null;
-            this.a((byte) -102, (PuzzleTile[][]) null, -49, 42, 122, (fq) null, 48);
+            var5 = (PlayerTileEntity) null;
+            this.a((byte) -102, (PuzzleTile[][]) null, -49, 42, 122, (PlayerTileEntity) null, 48);
           }
           stackIn_3_0 = this.field_l.a(false, param1, param2);
           return stackIn_3_0;

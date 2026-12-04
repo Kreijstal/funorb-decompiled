@@ -100,8 +100,8 @@ final class hp extends IntrusiveNode {
         try {
           this.field_l = param2;
           this.field_p = param6;
-          fieldTemp$0 = fq.field_D;
-          fq.field_D = fq.field_D + 1;
+          fieldTemp$0 = PlayerTileEntity.field_D;
+          PlayerTileEntity.field_D = PlayerTileEntity.field_D + 1;
           this.field_n = fieldTemp$0 & 65535;
           this.field_f = param3;
           this.field_o = param4;

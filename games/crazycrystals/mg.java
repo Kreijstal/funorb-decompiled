@@ -46,13 +46,13 @@ abstract class mg {
         try {
           if (le.field_g == null) {
             le.field_g = new RgbSprite[4][];
-            cd.field_v = new int[10];
-            cd.field_v[2] = 8;
-            cd.field_v[7] = 12;
-            cd.field_v[6] = 8;
-            cd.field_v[1] = 4;
-            cd.field_v[5] = 4;
-            cd.field_v[9] = 12;
+            StickyBall.field_v = new int[10];
+            StickyBall.field_v[2] = 8;
+            StickyBall.field_v[7] = 12;
+            StickyBall.field_v[6] = 8;
+            StickyBall.field_v[1] = 4;
+            StickyBall.field_v[5] = 4;
+            StickyBall.field_v[9] = 12;
           }
           if (param0 >= -99) {
             mg.resetStaticState(-23);

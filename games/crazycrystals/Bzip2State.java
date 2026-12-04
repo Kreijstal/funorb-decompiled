@@ -65,7 +65,7 @@ final class Bzip2State {
         RuntimeException decompiledCaughtException = null;
         var4 = CrazyCrystals.field_B;
         try {
-          if (!sl.a(param1, param2, 0)) {
+          if (!OffsetEntityTile.a(param1, param2, 0)) {
             return false;
           }
           if (param0 > -82) {

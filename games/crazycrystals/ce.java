@@ -21,8 +21,8 @@ final class ce extends dj {
         double var10;
         double var12;
         int var14;
-        fq var15;
-        fq var16;
+        PlayerTileEntity var15;
+        PlayerTileEntity var16;
         int var3Lifetime1;
         var14 = CrazyCrystals.field_B;
         var1 = 0;
@@ -30,7 +30,7 @@ final class ce extends dj {
         if (!qh.field_o.isEmpty()) {
           var1 = qh.field_o.size();
           for (var3 = 0; var3 < var1; var3++) {
-            var15 = (fq) (qh.field_o.elementAt(var3));
+            var15 = (PlayerTileEntity) (qh.field_o.elementAt(var3));
             NodeHashTableIterator.a(var2, var15, (byte) 118);
           }
         } else {

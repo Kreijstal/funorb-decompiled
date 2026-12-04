@@ -36,9 +36,9 @@ final class fe extends ResultScenePhase {
     }
 
     final ResultScenePhase updatePhase(int param0) {
-        nj.field_k = FloatingScoreLabel.field_a[0].length;
+        TileInspectionEntry.field_k = FloatingScoreLabel.field_a[0].length;
         DualLinkNode.a(0, param0, 0, FloatingScoreLabel.field_a);
-        nj.field_k = 0;
+        TileInspectionEntry.field_k = 0;
         if (!(this.field_f.field_o > this.field_i)) {
           jj.field_b = jj.field_b - (~jj.field_b >> 3);
           if (!(this.field_f.field_n > jj.field_b)) {
@@ -104,7 +104,7 @@ final class fe extends ResultScenePhase {
           var5 = new StringBuilder(var4);
           for (var6 = var2_int; var6 < var3; var6++) {
             var7 = param1.charAt(var6);
-            if (pf.a((byte) -96, (char) var7)) {
+            if (SpiderWebTile.a((byte) -96, (char) var7)) {
               var8 = ImageProducerRasterBuffer.normalizeAccountNameCharacter(235, (char) var7);
               if (0 != var8) {
                 discarded$0 = var5.append((char) var8);
@@ -148,7 +148,7 @@ final class fe extends ResultScenePhase {
         sc.field_i[1] = new am(RawPcmStream.createForPlaybackRate(fk.field_x[1], 100, 0));
         EditableTextField.field_B = new am(RawPcmStream.createForPlaybackRate(nk.field_j, 100, 0));
         ua.field_a = new am(RawPcmStream.createForPlaybackRate(uk.field_i, 100, 0));
-        cb.field_n = new am(RawPcmStream.createForPlaybackRate(aq.field_t, 100, 0));
+        TeleportTile.field_n = new am(RawPcmStream.createForPlaybackRate(aq.field_t, 100, 0));
         tm.field_f = new am(RawPcmStream.createForPlaybackRate(qf.field_w, 100, 0));
         for (var1_int = 0; var1_int < 4; var1_int++) {
           il.field_h[var1_int] = new am(RawPcmStream.createForPlaybackRate(TextHotspotBounds.field_i[var1_int], 100, 0));

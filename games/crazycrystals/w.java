@@ -42,7 +42,7 @@ final class w extends IntrusiveNode {
             var13 = param4;
             var14 = param7;
             var15 = var17[var11] >> 1 & 8355711;
-            var10[var11] = var15 + (pf.bitwiseAnd(33474619, var14) >> 17) - (-pf.bitwiseAnd(16711680, var12 >> 1) - (pf.bitwiseAnd(var13, 33423575) >> 9));
+            var10[var11] = var15 + (SpiderWebTile.bitwiseAnd(33474619, var14) >> 17) - (-SpiderWebTile.bitwiseAnd(16711680, var12 >> 1) - (SpiderWebTile.bitwiseAnd(var13, 33423575) >> 9));
             param7 = param7 + param5;
             param9++;
             param4 = param4 + param3;
@@ -92,7 +92,7 @@ final class w extends IntrusiveNode {
         try {
           var2_int = param1.length();
           if (var2_int == 0) {
-            stackIn_4_0 = ma.field_m;
+            stackIn_4_0 = LaserBeamTile.field_m;
             return stackIn_4_0;
           }
           if (var2_int > 63) {
@@ -104,12 +104,12 @@ final class w extends IntrusiveNode {
             if (var4 == 45) {
               if (var3 == 0 ||
                 var3 == var2_int - 1) {
-                stackIn_18_0 = sl.field_m;
+                stackIn_18_0 = OffsetEntityTile.field_m;
                 return stackIn_18_0;
               }
             } else {
               if (rk.field_f.indexOf(var4) == -1) {
-                stackIn_21_0 = sl.field_m;
+                stackIn_21_0 = OffsetEntityTile.field_m;
                 return stackIn_21_0;
               }
             }

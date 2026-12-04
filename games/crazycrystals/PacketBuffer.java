@@ -12,7 +12,7 @@ class PacketBuffer extends IntrusiveNode {
         field_i = null;
         if (param0 > -54) {
           String var2 = (String) null;
-          PacketBuffer.a((String) null, (nj) null, (PuzzleTile) null, (byte) -17, (String) null);
+          PacketBuffer.a((String) null, (TileInspectionEntry) null, (PuzzleTile) null, (byte) -17, (String) null);
         }
         field_g = (byte[][]) null;
     }
@@ -531,7 +531,7 @@ class PacketBuffer extends IntrusiveNode {
         if (param0 >= -60) {
           return false;
         }
-        int var2 = pf.computeCrc32(0, this.payload, this.position, -1);
+        int var2 = SpiderWebTile.computeCrc32(0, this.payload, this.position, -1);
         int var3 = this.readInt((byte) 126);
         if (var3 == var2) {
           return true;
@@ -539,14 +539,14 @@ class PacketBuffer extends IntrusiveNode {
         return false;
     }
 
-    final static nj a(String param0, nj param1, PuzzleTile param2, byte param3, String param4) {
+    final static TileInspectionEntry a(String param0, TileInspectionEntry param1, PuzzleTile param2, byte param3, String param4) {
         int var6 = 0;
         int var7 = 0;
         String[] var8 = null;
         String[] var9 = null;
-        nj stackIn_3_0 = null;
-        nj stackIn_16_0 = null;
-        nj stackIn_18_0 = null;
+        TileInspectionEntry stackIn_3_0 = null;
+        TileInspectionEntry stackIn_16_0 = null;
+        TileInspectionEntry stackIn_18_0 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -563,7 +563,7 @@ class PacketBuffer extends IntrusiveNode {
           var8 = rn.a(param4, (byte) -53);
           var9 = var8;
           if (param3 != -83) {
-            stackIn_3_0 = (nj) null;
+            stackIn_3_0 = (TileInspectionEntry) null;
             return stackIn_3_0;
           }
           boolean decompiledFrameCompleted0 = true;
@@ -583,11 +583,11 @@ class PacketBuffer extends IntrusiveNode {
                 param1.field_f = 300;
               }
               param1.field_a = param2;
-              stackIn_16_0 = (nj) (param1);
+              stackIn_16_0 = (TileInspectionEntry) (param1);
               return stackIn_16_0;
             }
           }
-          stackIn_18_0 = new nj(param2, param0, var9);
+          stackIn_18_0 = new TileInspectionEntry(param2, param0, var9);
           return stackIn_18_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -658,7 +658,7 @@ class PacketBuffer extends IntrusiveNode {
         if (param1 >= -54) {
           return -11;
         }
-        int var3 = pf.computeCrc32(param0, this.payload, this.position, -1);
+        int var3 = SpiderWebTile.computeCrc32(param0, this.payload, this.position, -1);
         this.writeInt(var3, -16384);
         return var3;
     }

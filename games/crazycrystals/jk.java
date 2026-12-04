@@ -26,7 +26,7 @@ final class jk extends fb {
         field_h = null;
     }
 
-    jk(fq param0) {
+    jk(PlayerTileEntity param0) {
         super(param0);
         try {
           this.field_i = new ji((PuzzleTile) null, 0, 0);

@@ -73,7 +73,7 @@ abstract class ue {
         int var1 = -92 / ((param0 + 58) / 41);
         AccountNameAvailabilityValidator.e((byte) -23);
         if (null != DialogMessagePane.field_D) {
-          fq.a(-65, DialogMessagePane.field_D);
+          PlayerTileEntity.detachCanvasInputListeners(-65, DialogMessagePane.field_D);
         }
         KeyboardInputHandler.a(-1);
         ub.b(0);

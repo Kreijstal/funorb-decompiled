@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class de extends PuzzleTile implements Cloneable {
+final class HoleTile extends PuzzleTile implements Cloneable {
     static RgbSprite field_k;
     static PcmSample field_l;
-    ea field_j;
+    PositionedTileEntity field_j;
     private int field_i;
 
     public static void clearStaticReferences(int param0) {
@@ -90,7 +90,7 @@ final class de extends PuzzleTile implements Cloneable {
         if (param1 != -110) {
           return (PuzzleTile) null;
         }
-        return new pf(param2, param0, (PuzzleTile) (this)).a(param0, (byte) -110, param2);
+        return new SpiderWebTile(param2, param0, (PuzzleTile) (this)).a(param0, (byte) -110, param2);
     }
 
     final boolean e(int param0) {
@@ -116,7 +116,7 @@ final class de extends PuzzleTile implements Cloneable {
         return DisplayNameSelectionPanel.a(param2, param4 + 86, param0, param1, false, param3);
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, fq param5, int param6) {
+    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -149,7 +149,7 @@ final class de extends PuzzleTile implements Cloneable {
         }
     }
 
-    final static void a(byte param0, ResourceArchive param1) {
+    final static void loadFinalFrameLayers(byte param0, ResourceArchive param1) {
         RgbSprite var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -161,40 +161,40 @@ final class de extends PuzzleTile implements Cloneable {
           if (param0 >= -58) {
             field_l = (PcmSample) null;
           }
-          kn.field_p = new RgbSprite(var3, var4 * 3 / 4);
-          kn.field_p.bindAsRenderTarget();
+          EarthTile.field_p = new RgbSprite(var3, var4 * 3 / 4);
+          EarthTile.field_p.bindAsRenderTarget();
           var2.drawOpaque(0, 0);
-          ne.field_e = new RgbSprite(var3, var4 - kn.field_p.field_u);
+          ne.field_e = new RgbSprite(var3, var4 - EarthTile.field_p.field_u);
           ne.field_e.bindAsRenderTarget();
-          var2.drawOpaque(0, -kn.field_p.field_u);
-          ne.field_e.field_t = kn.field_p.field_u;
+          var2.drawOpaque(0, -EarthTile.field_p.field_u);
+          ne.field_e.field_t = EarthTile.field_p.field_u;
           lg.a(1);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "de.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final nj showTileTooltip(int param0, nj param1) {
-        de var3 = null;
+    final TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
+        HoleTile var3 = null;
         RuntimeException var3_ref = null;
-        nj stackIn_2_0 = null;
-        nj stackIn_5_0 = null;
-        nj stackIn_7_0 = null;
+        TileInspectionEntry stackIn_2_0 = null;
+        TileInspectionEntry stackIn_5_0 = null;
+        TileInspectionEntry stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 23525) {
-            stackIn_2_0 = (nj) null;
+            stackIn_2_0 = (TileInspectionEntry) null;
             return stackIn_2_0;
           }
-          var3 = new de(this.field_i);
+          var3 = new HoleTile(this.field_i);
           if (null == this.field_j) {
             stackIn_5_0 = PacketBuffer.a(mg.field_h, param1, var3, (byte) -83, LevelLostEntrancePhase.field_e);
             return stackIn_5_0;
           }
-          var3.field_j = (ea) (this.field_j.clone());
+          var3.field_j = (PositionedTileEntity) (this.field_j.clone());
           stackIn_7_0 = PacketBuffer.a(mg.field_h, param1, var3, (byte) -83, GameAppletShell.field_j);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -211,7 +211,7 @@ final class de extends PuzzleTile implements Cloneable {
         }
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, ea param6, int param7) {
+    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -245,7 +245,7 @@ final class de extends PuzzleTile implements Cloneable {
         }
     }
 
-    de() {
+    HoleTile() {
         this(0);
     }
 
@@ -318,7 +318,7 @@ final class de extends PuzzleTile implements Cloneable {
         this.field_i = param0;
     }
 
-    private de(int param0) {
+    private HoleTile(int param0) {
         this.field_j = null;
         this.field_i = param0;
     }

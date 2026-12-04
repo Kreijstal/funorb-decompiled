@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fm extends pn {
+final class fm extends TileOverlay {
     static RgbSprite[] field_s;
     private int[] field_w;
     private int[] field_x;
@@ -55,7 +55,7 @@ final class fm extends pn {
         return 3;
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, ea param6, int param7) {
+    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -134,9 +134,9 @@ final class fm extends pn {
         }
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, fq param5, int param6) {
+    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
-        fq var9 = null;
+        PlayerTileEntity var9 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -147,8 +147,8 @@ final class fm extends pn {
           if (param0 == -21) {
             return true;
           }
-          var9 = (fq) null;
-          this.a((byte) 57, (PuzzleTile[][]) null, 69, 76, 55, (fq) null, 64);
+          var9 = (PlayerTileEntity) null;
+          this.a((byte) 57, (PuzzleTile[][]) null, 69, 76, 55, (PlayerTileEntity) null, 64);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -193,7 +193,7 @@ final class fm extends pn {
           while (var5_int < 24) {
             if (this.field_t[var5_int] > 0) {
               this.field_m = false;
-              this.field_u[var5_int] = pf.bitwiseAnd(65535, this.field_u[var5_int] + this.field_p[var5_int] / (this.field_x[var5_int] >> 8));
+              this.field_u[var5_int] = SpiderWebTile.bitwiseAnd(65535, this.field_u[var5_int] + this.field_p[var5_int] / (this.field_x[var5_int] >> 8));
               this.field_x[var5_int] = this.field_x[var5_int] + this.field_n[var5_int];
               this.field_q[var5_int] = this.field_q[var5_int] + this.field_w[var5_int];
               this.field_n[var5_int] = this.field_n[var5_int] - this.field_n[var5_int] / 8;

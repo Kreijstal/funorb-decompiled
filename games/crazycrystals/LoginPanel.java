@@ -83,7 +83,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             } else {
               if (this.field_G == param4) {
                 if (this.field_E) {
-                  cb.e((byte) 125);
+                  TeleportTile.e((byte) 125);
                 } else {
                   if (!this.field_A) {
                     MidiPcmStream.f(-11142);
@@ -190,7 +190,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (0 < var1 &&
             4 == CrystalTile.field_o) {
             wd.a(-77, 65534, -1 + uo.field_o, MusicPatch.field_h, var1, 25, 1);
-            dupTemp$1 = new m(var2, 9, fq.field_G, 1, 25, true);
+            dupTemp$1 = new m(var2, 9, PlayerTileEntity.field_G, 1, 25, true);
             var3 = dupTemp$1;
             MouseInputHandler.field_b = (ue) ((Object) dupTemp$1);
           }
@@ -295,7 +295,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               this.field_G.field_i = (WidgetRenderer) ((Object) new ok());
             }
           } else {
-            this.field_G.field_t = sl.field_n;
+            this.field_G.field_t = OffsetEntityTile.field_n;
           }
           this.field_j = 15;
           var7 = AsyncUrlDownload.field_h;

@@ -66,7 +66,7 @@ final class lc {
         var4 = CrazyCrystals.field_B;
         try {
           for (var1_int = 18; var1_int < 32; var1_int++) {
-            for (var2 = 0; var2 < ma.field_n.length; var2++) {
+            for (var2 = 0; var2 < LaserBeamTile.field_n.length; var2++) {
               for (var3 = 0; var3 < 9; var3++) {
                 FloatingScoreLabel.field_a[var1_int][m.field_l[var2] + var3] = FloatingScoreLabel.field_a[var1_int + 1][var3 + m.field_l[var2]];
               }
@@ -75,7 +75,7 @@ final class lc {
           if (param0 != -1) {
             field_b = (String) null;
           }
-          for (var1_intLifetime1 = 0; var1_intLifetime1 < ma.field_n.length; var1_intLifetime1++) {
+          for (var1_intLifetime1 = 0; var1_intLifetime1 < LaserBeamTile.field_n.length; var1_intLifetime1++) {
             var5 = 0;
             var2Lifetime1 = var5;
             while (var5 < 9) {
@@ -83,7 +83,7 @@ final class lc {
               var5++;
             }
           }
-          for (var1_intLifetime2 = 0; ma.field_n.length > var1_intLifetime2; var1_intLifetime2++) {
+          for (var1_intLifetime2 = 0; LaserBeamTile.field_n.length > var1_intLifetime2; var1_intLifetime2++) {
             TextHotspotBounds.field_m[var1_intLifetime2] = TextHotspotBounds.field_m[var1_intLifetime2] - 1;
           }
           return;

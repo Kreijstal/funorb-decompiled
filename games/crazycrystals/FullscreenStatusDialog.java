@@ -20,7 +20,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
 
     final static void f(boolean param0) {
         jl.field_a = null;
-        sl.field_r = null;
+        OffsetEntityTile.field_r = null;
         rd.field_h = param0 ? true : false;
         ne.field_a = null;
         lo.field_c = null;

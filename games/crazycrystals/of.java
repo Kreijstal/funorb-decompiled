@@ -44,18 +44,18 @@ final class of extends InteractiveWidget {
           wc.field_q = VorbisSample.loadByName(param2, "initialset", "level-complete").decodeAllToPcm();
           re.field_h = VorbisSample.loadByName(param2, "initialset", "crystal1-appear").decodeAllToPcm();
           jj.field_a = VorbisSample.loadByName(param2, "initialset", "crystal2-appear").decodeAllToPcm();
-          cb.field_p = VorbisSample.loadByName(param2, "initialset", "bomb-appear").decodeAllToPcm();
+          TeleportTile.field_p = VorbisSample.loadByName(param2, "initialset", "bomb-appear").decodeAllToPcm();
           lp.field_b = VorbisSample.loadByName(param2, "initialset", "ball-appear").decodeAllToPcm();
           ti.field_m = VorbisSample.loadByName(param2, "initialset", "key-appear").decodeAllToPcm();
           ad.field_k = VorbisSample.loadByName(param2, "initialset", "spider-appear").decodeAllToPcm();
           for (var3_int = 0; var3_int < 7; var3_int++) {
             d.field_b[var3_int] = VorbisSample.loadByName(param2, "initialset", "bonus" + var3_int + "-appear").decodeAllToPcm();
           }
-          cj.field_x = VorbisSample.loadByName(param2, "initialset", "penalty-appear").decodeAllToPcm();
+          Bomb.field_x = VorbisSample.loadByName(param2, "initialset", "penalty-appear").decodeAllToPcm();
           qp.field_i = VorbisSample.loadByName(param2, "initialset", "crystal1-disappear").decodeAllToPcm();
           StandardContentDialog.field_cb = VorbisSample.loadByName(param2, "initialset", "crystal2-disappear").decodeAllToPcm();
           cf.field_d = VorbisSample.loadByName(param2, "initialset", "ball-disappear").decodeAllToPcm();
-          de.field_l = VorbisSample.loadByName(param2, "initialset", "key-disappear").decodeAllToPcm();
+          HoleTile.field_l = VorbisSample.loadByName(param2, "initialset", "key-disappear").decodeAllToPcm();
           rd.field_i = VorbisSample.loadByName(param2, "initialset", "spider-disappear").decodeAllToPcm();
           if (param1 < 22) {
             field_D = -59;

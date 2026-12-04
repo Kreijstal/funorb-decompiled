@@ -71,7 +71,7 @@ abstract class qc extends oh {
         if (param0 != 1843275042) {
           field_g = (String[]) null;
         }
-        return q.field_a[ma.field_n[param1]].field_g;
+        return q.field_a[LaserBeamTile.field_n[param1]].field_g;
     }
 
     int a(byte param0, boolean param1) {

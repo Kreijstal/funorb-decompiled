@@ -113,7 +113,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final static boolean f(byte param0) {
         if (rk.field_b == -1) {
-          if (!fq.a(1, (byte) -44)) {
+          if (!PlayerTileEntity.a(1, (byte) -44)) {
             return false;
           }
           rk.field_b = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
@@ -123,13 +123,13 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           field_C = (int[]) null;
         }
         if (rk.field_b == -2) {
-          if (!fq.a(2, (byte) 58)) {
+          if (!PlayerTileEntity.a(2, (byte) 58)) {
             return false;
           }
           rk.field_b = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedShort((byte) -7);
           ConfirmedEmailAvailabilityValidator.field_n.position = 0;
         }
-        return fq.a(rk.field_b, (byte) -103);
+        return PlayerTileEntity.a(rk.field_b, (byte) -103);
     }
 
     final void showDialog(int param0, UiWidget param1) {

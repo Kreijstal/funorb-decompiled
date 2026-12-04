@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vb extends pn implements Cloneable {
+final class LogTile extends TileOverlay implements Cloneable {
     static long field_m;
 
     final void a(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, int param5, int param6, int param7) {
@@ -21,9 +21,9 @@ final class vb extends pn implements Cloneable {
         return 2;
     }
 
-    final nj showTileTooltip(int param0, nj param1) {
+    final TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
         RuntimeException var3 = null;
-        nj stackIn_3_0 = null;
+        TileInspectionEntry stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -32,7 +32,7 @@ final class vb extends pn implements Cloneable {
           if (param0 != 23525) {
             this.drawTileForeground(-84, -83, 69, false, 69, 108);
           }
-          stackIn_3_0 = PacketBuffer.a(dq.field_F, param1, new vb(new kp(-1)), (byte) -83, nk.field_m);
+          stackIn_3_0 = PacketBuffer.a(dq.field_F, param1, new LogTile(new FloorTile(-1)), (byte) -83, nk.field_m);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -48,7 +48,7 @@ final class vb extends pn implements Cloneable {
         }
     }
 
-    final PuzzleTile a(int param0, ea param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
+    final PuzzleTile a(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
         RuntimeException var8 = null;
         PuzzleTile stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -87,7 +87,7 @@ final class vb extends pn implements Cloneable {
         }
     }
 
-    vb(PuzzleTile param0) {
+    LogTile(PuzzleTile param0) {
         super(param0);
     }
 
@@ -142,14 +142,14 @@ final class vb extends pn implements Cloneable {
     final void drawTileForeground(int param0, int param1, int param2, boolean param3, int param4, int param5) {
         int var7 = -78 % ((74 - param0) / 41);
         if (param1 != 24) {
-          de.field_k.drawScaled(param4, param5 - param2, 2 * param1, 3 * param2);
+          HoleTile.field_k.drawScaled(param4, param5 - param2, 2 * param1, 3 * param2);
           return;
         }
         if (24 == param2) {
-          de.field_k.draw(param4, -param2 + param5);
+          HoleTile.field_k.draw(param4, -param2 + param5);
           return;
         }
-        de.field_k.drawScaled(param4, param5 - param2, 2 * param1, 3 * param2);
+        HoleTile.field_k.drawScaled(param4, param5 - param2, 2 * param1, 3 * param2);
     }
 
     final PuzzleTile a(int param0, byte param1, int param2) {

@@ -41,7 +41,7 @@ final class mp extends DualLinkNode {
           var8 = new AccountCreationResultPanel(qe.field_g, param2);
           qe.field_g.showDialog(-3264, var8);
           if (!il.b(-120)) {
-            ro.field_n = param6;
+            MirrorTile.field_n = param6;
             qc.field_i = null;
             qh.field_f = param5;
             ji.field_x = param1;

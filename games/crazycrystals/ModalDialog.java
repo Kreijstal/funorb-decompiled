@@ -122,7 +122,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             0 != param0.length()) {
             var2_int = param0.indexOf('@');
             if (var2_int == -1) {
-              stackIn_8_0 = ma.field_m;
+              stackIn_8_0 = LaserBeamTile.field_m;
               return stackIn_8_0;
             }
             var3 = param0.substring(0, var2_int);

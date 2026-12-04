@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class gh extends ea implements Cloneable {
+final class BouncyBall extends PositionedTileEntity implements Cloneable {
     static boolean field_y;
     static String field_t;
     static int field_C;
@@ -19,32 +19,32 @@ final class gh extends ea implements Cloneable {
     static int field_B;
     static int[] field_z;
 
-    final sl a(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
-        sl stackIn_14_0 = null;
+    final OffsetEntityTile a(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
+        OffsetEntityTile stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
-        sl var7 = null;
+        OffsetEntityTile var7 = null;
         RuntimeException var7_ref = null;
         PuzzleTile var8 = null;
         int var9 = 0;
-        sl var10 = null;
+        OffsetEntityTile var10 = null;
         var9 = CrazyCrystals.field_B;
         try {
           var10 = super.a(param0, param1, param2, param3, param4, param5);
           var7 = var10;
           var8 = param0[param1 + param3][param4 + param5];
           while (true) {
-            if (!(var8 instanceof ro)) {
-              if (var8 instanceof pn) {
-                var8 = ((pn) (var8)).field_l;
+            if (!(var8 instanceof MirrorTile)) {
+              if (var8 instanceof TileOverlay) {
+                var8 = ((TileOverlay) (var8)).field_l;
                 continue;
               }
               break;
             }
             jj.field_c.a(128, (param5 + param4) * 12, (param3 + param1) * 12, 60, (byte) -111);
-            ((ro) (var8)).field_p = this;
+            ((MirrorTile) (var8)).field_p = this;
             var10.field_p = false;
             fn.field_j = fn.field_j - 5;
             mb.field_g = mb.field_g - 5;
@@ -52,9 +52,9 @@ final class gh extends ea implements Cloneable {
           }
           var8 = param0[param1][param4];
           boolean decompiledNaturalLoopExit0 = false;
-          while (!(decompiledNaturalLoopExit0 = (var8 instanceof ro))) {
-            if (var8 instanceof pn) {
-              var8 = ((pn) (var8)).field_l;
+          while (!(decompiledNaturalLoopExit0 = (var8 instanceof MirrorTile))) {
+            if (var8 instanceof TileOverlay) {
+              var8 = ((TileOverlay) (var8)).field_l;
               continue;
             }
             break;
@@ -62,10 +62,10 @@ final class gh extends ea implements Cloneable {
           if (decompiledNaturalLoopExit0) {
             m.field_n.a(256, 12 * param4, 12 * param1, 60, (byte) -111);
             this.field_D = false;
-            ((ro) (var8)).field_p = null;
+            ((MirrorTile) (var8)).field_p = null;
             fn.field_j = fn.field_j + 1;
             mb.field_g = mb.field_g + 1;
-            ((ro) (var8)).field_o = this;
+            ((MirrorTile) (var8)).field_o = this;
             b.field_a = b.field_a + 20;
             je.field_j = je.field_j + 20;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 40;
@@ -157,15 +157,15 @@ final class gh extends ea implements Cloneable {
           this.b(param4, param1, -663, param0);
           var6 = param0[param1 + this.field_s][this.field_o + param4];
           boolean decompiledNaturalLoopExit0 = false;
-          while (!(decompiledNaturalLoopExit0 = (var6 instanceof ro))) {
-            if (var6 instanceof pn) {
-              var6 = ((pn) (var6)).field_l;
+          while (!(decompiledNaturalLoopExit0 = (var6 instanceof MirrorTile))) {
+            if (var6 instanceof TileOverlay) {
+              var6 = ((TileOverlay) (var6)).field_l;
               continue;
             }
             break;
           }
           if (decompiledNaturalLoopExit0) {
-            ((ro) (var6)).field_p = null;
+            ((MirrorTile) (var6)).field_p = null;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 40;
             fp.field_a = fp.field_a + 40;
             b.field_a = b.field_a + 20;
@@ -196,8 +196,8 @@ final class gh extends ea implements Cloneable {
     final void a(int param0, PuzzleTile[][] param1, int param2, int param3) {
         try {
           if (param0 != -35) {
-            nj var6 = (nj) null;
-            this.showTileTooltip(49, (nj) null);
+            TileInspectionEntry var6 = (TileInspectionEntry) null;
+            this.showTileTooltip(49, (TileInspectionEntry) null);
           }
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "gh.KC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
@@ -211,21 +211,21 @@ final class gh extends ea implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         PuzzleTile var5 = null;
         RuntimeException var5_ref = null;
-        ro var6_ref_ro = null;
+        MirrorTile var6_ref_ro = null;
         int var6 = 0;
         int var7 = 0;
         int var8 = 0;
         int var9 = 0;
         int var10 = 0;
-        nj var11 = null;
+        TileInspectionEntry var11 = null;
         int var7Lifetime1;
         var10 = CrazyCrystals.field_B;
         try {
           this.field_v = false;
           var5 = this.field_l;
           while (true) {
-            if (var5 instanceof ro) {
-              var6_ref_ro = (ro) (var5);
+            if (var5 instanceof MirrorTile) {
+              var6_ref_ro = (MirrorTile) (var5);
               var7 = 0;
               while (true) {
                 if (4 <= var7) {
@@ -242,7 +242,7 @@ final class gh extends ea implements Cloneable {
                 }
                 this.field_G = var8;
                 this.field_x = var9;
-                if (!param2[this.field_x + param1][this.field_G + param3].a(16736352, param2, true, this.field_x, param1, param3, (ea) (this), this.field_G)) {
+                if (!param2[this.field_x + param1][this.field_G + param3].a(16736352, param2, true, this.field_x, param1, param3, (PositionedTileEntity) (this), this.field_G)) {
                   this.copyTileAttribution((byte) 73, param2[param1 + this.field_x][param3 + this.field_G]);
                   this.field_x = -this.field_x;
                   this.field_G = -this.field_G;
@@ -258,23 +258,23 @@ final class gh extends ea implements Cloneable {
               wd.field_j = wd.field_j + 1;
               return;
             }
-            if (var5 instanceof pn) {
-              var5 = ((pn) (var5)).field_l;
+            if (var5 instanceof TileOverlay) {
+              var5 = ((TileOverlay) (var5)).field_l;
               continue;
             }
             break;
           }
           var6 = 0;
           if (param0 != 1) {
-            var11 = (nj) null;
-            this.showTileTooltip(-1, (nj) null);
+            var11 = (TileInspectionEntry) null;
+            this.showTileTooltip(-1, (TileInspectionEntry) null);
           }
           var7Lifetime1 = 0;
           while (true) {
             if (var7Lifetime1 >= 2) {
               return;
             }
-            if (!param2[param1 + this.field_x][param3 + this.field_G].a(16736352, param2, true, this.field_x, param1, param3, (ea) (this), this.field_G)) {
+            if (!param2[param1 + this.field_x][param3 + this.field_G].a(16736352, param2, true, this.field_x, param1, param3, (PositionedTileEntity) (this), this.field_G)) {
               this.copyTileAttribution((byte) 62, param2[this.field_x + param1][this.field_G + param3]);
               this.field_x = -this.field_x;
               var6 = 1;
@@ -315,9 +315,9 @@ final class gh extends ea implements Cloneable {
         RgbSprite var4 = null;
         String var5 = null;
         String var6 = null;
-        nj var7 = null;
+        TileInspectionEntry var7 = null;
         int var8 = 0;
-        nj var9 = null;
+        TileInspectionEntry var9 = null;
         var8 = CrazyCrystals.field_B;
         try {
           if (ge.field_c == 0) {
@@ -335,8 +335,8 @@ final class gh extends ea implements Cloneable {
             if (300 > var9.field_f) {
               var9.field_f = 300;
             }
-            while (null != ((nj) (var2)).field_n) {
-              var2 = ((nj) (var2)).field_n;
+            while (null != ((TileInspectionEntry) (var2)).field_n) {
+              var2 = ((TileInspectionEntry) (var2)).field_n;
               var1_int++;
             }
             if (var1_int > 3) {
@@ -350,12 +350,12 @@ final class gh extends ea implements Cloneable {
               var4 = KeyboardInputHandler.field_b[var3];
               var5 = MouseWheelInput.field_e[var3];
               var6 = AgeValidator.substituteIndexedPlaceholders(new String[]{an.field_o[var3]}, wn.field_a, 3);
-              var7 = new nj(var4, var5, var6);
+              var7 = new TileInspectionEntry(var4, var5, var6);
               if (var2 != null) {
-                if (((nj) (var2)).field_i) {
+                if (((TileInspectionEntry) (var2)).field_i) {
                   var7.field_i = true;
                 }
-                ((nj) (var2)).field_n = var7;
+                ((TileInspectionEntry) (var2)).field_n = var7;
               } else {
                 DebouncedFieldValidator.field_a = var7;
               }
@@ -371,7 +371,7 @@ final class gh extends ea implements Cloneable {
         }
     }
 
-    gh(PuzzleTile param0, int param1, int param2) {
+    BouncyBall(PuzzleTile param0, int param1, int param2) {
         super(param0);
         this.field_D = true;
         try {
@@ -405,18 +405,18 @@ final class gh extends ea implements Cloneable {
         return SocketConnector.field_b;
     }
 
-    final nj showTileTooltip(int param0, nj param1) {
+    final TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
         RuntimeException var3 = null;
-        nj stackIn_3_0 = null;
+        TileInspectionEntry stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 23525) {
-            gh.j(58);
+            BouncyBall.j(58);
           }
-          stackIn_3_0 = PacketBuffer.a(rb.field_e, param1, new gh(new kp(-1), 0, 0), (byte) -83, fl.field_f);
+          stackIn_3_0 = PacketBuffer.a(rb.field_e, param1, new BouncyBall(new FloorTile(-1), 0, 0), (byte) -83, fl.field_f);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -432,7 +432,7 @@ final class gh extends ea implements Cloneable {
         }
     }
 
-    final PuzzleTile a(sl param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
+    final PuzzleTile a(OffsetEntityTile param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
         RuntimeException var8 = null;
         PuzzleTile stackIn_2_0 = null;
         PuzzleTile stackIn_4_0 = null;
@@ -558,12 +558,12 @@ final class gh extends ea implements Cloneable {
           lc.field_d = param3;
           var4 = gf.field_c;
           synchronized (var4) {
-            fq.field_x.d(62);
+            PlayerTileEntity.field_x.d(62);
             gf.field_c.flushAndMarkDrainCheck();
           }
           SingleChildWidgetContainer.field_x = null;
           if (param0 != null) {
-            fq.field_x.setMasterVolume(-20562, param3 * param2 >> 6);
+            PlayerTileEntity.field_x.setMasterVolume(-20562, param3 * param2 >> 6);
             SingleChildWidgetContainer.field_x = param0;
           }
           return;
@@ -685,7 +685,7 @@ final class gh extends ea implements Cloneable {
 
     final void c(boolean param0, boolean param1) {
         if (!param0) {
-          gh.clearDeclaredStaticReferences(-98);
+          BouncyBall.clearDeclaredStaticReferences(-98);
         }
         if (param1) {
           return;
@@ -705,14 +705,14 @@ final class gh extends ea implements Cloneable {
         try {
           var5 = param3[param1][param0];
           while (true) {
-            if (!(var5 instanceof ro)) {
-              if (var5 instanceof pn) {
-                var5 = ((pn) (var5)).field_l;
+            if (!(var5 instanceof MirrorTile)) {
+              if (var5 instanceof TileOverlay) {
+                var5 = ((TileOverlay) (var5)).field_l;
                 continue;
               }
               break;
             }
-            ((ro) (var5)).field_o = null;
+            ((MirrorTile) (var5)).field_o = null;
             this.field_D = true;
             break;
           }
@@ -736,7 +736,7 @@ final class gh extends ea implements Cloneable {
 
     final PuzzleTile e(int param0, int param1, PuzzleTile[][] param2, int param3) {
         PuzzleTile var5 = null;
-        de var6 = null;
+        HoleTile var6 = null;
         int var7 = 0;
         PuzzleTile stackIn_5_0 = null;
         RuntimeException stackIn_15_0 = null;
@@ -748,18 +748,18 @@ final class gh extends ea implements Cloneable {
         try {
           var5 = this.field_l;
           boolean decompiledNaturalLoopExit0 = false;
-          while (!(decompiledNaturalLoopExit0 = (var5 instanceof de))) {
-            if (var5 instanceof pn) {
-              var5 = ((pn) (var5)).field_l;
+          while (!(decompiledNaturalLoopExit0 = (var5 instanceof HoleTile))) {
+            if (var5 instanceof TileOverlay) {
+              var5 = ((TileOverlay) (var5)).field_l;
               continue;
             }
             break;
           }
           if (decompiledNaturalLoopExit0) {
-            var6 = (de) (var5);
+            var6 = (HoleTile) (var5);
             if (null == var6.field_j) {
               ua.field_a.a(256, param1 * 12, param0 * 12, 0, (byte) -111);
-              var6.field_j = (ea) (this);
+              var6.field_j = (PositionedTileEntity) (this);
               this.field_v = false;
               stackIn_5_0 = this.a(param2, param0, (PuzzleTile) (this), 11460, param1);
               return stackIn_5_0;
@@ -798,7 +798,7 @@ final class gh extends ea implements Cloneable {
         var10 = param1 + param5 << 4;
         var11 = (param4 << 3) + (param2 << 4);
         if (param6 != -105) {
-          gh.clearDeclaredStaticReferences(107);
+          BouncyBall.clearDeclaredStaticReferences(107);
         }
         var12 = param7 + 0.16534698176788384 * (double)(this.field_m * this.field_x + this.field_u);
         var14 = Math.sin(var12);
@@ -828,8 +828,8 @@ final class gh extends ea implements Cloneable {
         EditableTextField.field_B = null;
         ua.field_a.a((byte) -113);
         ua.field_a = null;
-        cb.field_n.a((byte) -84);
-        cb.field_n = null;
+        TeleportTile.field_n.a((byte) -84);
+        TeleportTile.field_n = null;
         tm.field_f.a((byte) -74);
         tm.field_f = null;
         for (var1_int = 0; var1_int < 4; var1_int++) {

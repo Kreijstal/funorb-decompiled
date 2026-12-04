@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pf extends pn implements Cloneable {
+final class SpiderWebTile extends TileOverlay implements Cloneable {
     static String[] field_m;
     transient int field_w;
     private transient boolean field_t;
@@ -23,7 +23,7 @@ final class pf extends pn implements Cloneable {
         return true;
     }
 
-    final PuzzleTile a(int param0, ea param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
+    final PuzzleTile a(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
         RuntimeException var8 = null;
         PuzzleTile stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -59,7 +59,7 @@ final class pf extends pn implements Cloneable {
         }
     }
 
-    pf(int param0, int param1, PuzzleTile param2) {
+    SpiderWebTile(int param0, int param1, PuzzleTile param2) {
         super(param2);
         this.field_p = 0;
         this.field_t = false;
@@ -102,7 +102,7 @@ final class pf extends pn implements Cloneable {
         return (PuzzleTile) (this);
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, ea param6, int param7) {
+    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -273,7 +273,7 @@ final class pf extends pn implements Cloneable {
         }
     }
 
-    final void a(fq param0, int param1) {
+    final void a(PlayerTileEntity param0, int param1) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -321,7 +321,7 @@ final class pf extends pn implements Cloneable {
             param0[param3 + 1][param1].a(param0, param1, (byte) 40, 1 + param3);
           }
           if (param2 != 40) {
-            this.a(-67, (ea) null, -94, -97, (byte) 87, 72, (PuzzleTile[][]) null);
+            this.a(-67, (PositionedTileEntity) null, -94, -97, (byte) 87, 72, (PuzzleTile[][]) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -390,7 +390,7 @@ final class pf extends pn implements Cloneable {
         }
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, fq param5, int param6) {
+    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -499,7 +499,7 @@ final class pf extends pn implements Cloneable {
               var5 = var11.length << 2;
             }
             for (var7 = 0; var5 > var7; var7++) {
-              var6[var7 >> 2] = var6[var7 >> 2] + (var9.readUnsignedByte(255) << pf.bitwiseAnd(var7 << 8, 768));
+              var6[var7 >> 2] = var6[var7 >> 2] + (var9.readUnsignedByte(255) << SpiderWebTile.bitwiseAnd(var7 << 8, 768));
             }
             var4.field_h = true;
             var4.unlink(false);
@@ -586,12 +586,12 @@ final class pf extends pn implements Cloneable {
         return this.field_l.a(true, param1);
     }
 
-    final nj showTileTooltip(int param0, nj param1) {
-        nj var3 = null;
+    final TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
+        TileInspectionEntry var3 = null;
         RuntimeException var3_ref = null;
-        pf var4 = null;
-        nj stackIn_3_0 = null;
-        nj stackIn_5_0 = null;
+        SpiderWebTile var4 = null;
+        TileInspectionEntry stackIn_3_0 = null;
+        TileInspectionEntry stackIn_5_0 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -602,7 +602,7 @@ final class pf extends pn implements Cloneable {
             stackIn_3_0 = var3;
             return stackIn_3_0;
           }
-          var4 = new pf(this.field_o, this.field_s, new kp(-1));
+          var4 = new SpiderWebTile(this.field_o, this.field_s, new FloorTile(-1));
           var4.field_q = 1024;
           stackIn_5_0 = PacketBuffer.a(tn.field_m, param1, var4, (byte) -83, GuestPlayConfirmationForm.field_C);
           return stackIn_5_0;

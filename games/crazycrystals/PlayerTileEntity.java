@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class fq extends ea implements Cloneable {
+final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
     fb field_I;
     private int field_v;
     private transient int field_E;
@@ -19,9 +19,9 @@ final class fq extends ea implements Cloneable {
     static String field_z;
     private transient int field_F;
     static String field_G;
-    private transient mi field_H;
+    private transient Spider field_H;
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void detachCanvasInputListeners(int param0, java.awt.Canvas param1) {
         rh.detachKeyboardListeners(-1, (java.awt.Component) ((Object) param1));
         ji.detachMouseListeners(-110, (java.awt.Component) ((Object) param1));
         if (param0 >= -29) {
@@ -36,11 +36,11 @@ final class fq extends ea implements Cloneable {
         }
     }
 
-    final sl a(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
+    final OffsetEntityTile a(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
         RuntimeException var7 = null;
         int stackIn_11_1 = 0;
-        sl stackIn_13_0 = null;
-        sl stackIn_15_0 = null;
+        OffsetEntityTile stackIn_13_0 = null;
+        OffsetEntityTile stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -68,7 +68,7 @@ final class fq extends ea implements Cloneable {
             stackIn_15_0 = super.a(param0, param1, false, param3, param4, param5);
             return stackIn_15_0;
           }
-          stackIn_13_0 = (sl) null;
+          stackIn_13_0 = (OffsetEntityTile) null;
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -86,8 +86,8 @@ final class fq extends ea implements Cloneable {
 
     final PuzzleTile e(int param0, int param1, PuzzleTile[][] param2, int param3) {
         PuzzleTile var5 = null;
-        de var6 = null;
-        de var7 = null;
+        HoleTile var6 = null;
+        HoleTile var7 = null;
         int var8 = 0;
         PuzzleTile stackIn_3_0 = null;
         PuzzleTile stackIn_8_0 = null;
@@ -105,21 +105,21 @@ final class fq extends ea implements Cloneable {
           }
           var5 = this.field_l;
           while (true) {
-            if (var5 instanceof ma) {
+            if (var5 instanceof LaserBeamTile) {
               stackIn_8_0 = this.a(param2, param0, (PuzzleTile) (this), 11460, param1);
               return stackIn_8_0;
             }
-            if (!(var5 instanceof de)) {
-              if (var5 instanceof pn) {
-                var5 = ((pn) (var5)).field_l;
+            if (!(var5 instanceof HoleTile)) {
+              if (var5 instanceof TileOverlay) {
+                var5 = ((TileOverlay) (var5)).field_l;
                 continue;
               }
             } else {
-              var6 = (de) (var5);
+              var6 = (HoleTile) (var5);
               if (var6.field_j == null) {
                 fn.field_j = fn.field_j + 20;
                 mb.field_g = mb.field_g + 20;
-                var7 = new de();
+                var7 = new HoleTile();
                 var7.copyTileAttribution((byte) 72, (PuzzleTile) (this));
                 stackIn_12_0 = this.a(param2, param0, var7, 11460, param1);
                 return stackIn_12_0;
@@ -145,17 +145,17 @@ final class fq extends ea implements Cloneable {
     private final boolean a(int param0, int param1, byte param2, PuzzleTile[][] param3) {
         int var5_int = 0;
         RuntimeException var5 = null;
-        gh var6 = null;
+        BouncyBall var6 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var5_int = 109 / ((param2 + 54) / 45);
-          if (!(param3[param1][param0] instanceof gh)) {
+          if (!(param3[param1][param0] instanceof BouncyBall)) {
             return false;
           }
-          var6 = (gh) (param3[param1][param0]);
+          var6 = (BouncyBall) (param3[param1][param0]);
           if (0 == var6.field_x) {
             return false;
           }
@@ -187,10 +187,10 @@ final class fq extends ea implements Cloneable {
         StringBuilder stackIn_38_1 = null;
         String stackIn_39_2 = null;
         RuntimeException decompiledCaughtException = null;
-        mi var5 = null;
+        Spider var5 = null;
         int var5_int = 0;
         RuntimeException var5_ref = null;
-        mi var6 = null;
+        Spider var6 = null;
         int var7 = 0;
         int var8 = 0;
         int var9 = 0;
@@ -269,7 +269,7 @@ final class fq extends ea implements Cloneable {
         }
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, ea param6, int param7) {
+    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -313,8 +313,8 @@ final class fq extends ea implements Cloneable {
 
     final void d(int param0, int param1, int param2) {
         if (param2 != -9634) {
-          ea var5 = (ea) null;
-          this.a(-45, (PuzzleTile[][]) null, false, -6, 34, -108, (ea) null, -128);
+          PositionedTileEntity var5 = (PositionedTileEntity) null;
+          this.a(-45, (PuzzleTile[][]) null, false, -6, 34, -108, (PositionedTileEntity) null, -128);
         }
         this.e((byte) -126);
         this.field_F = 0;
@@ -474,7 +474,7 @@ final class fq extends ea implements Cloneable {
         return -3;
     }
 
-    fq(PuzzleTile param0, int param1, int param2, int param3) {
+    PlayerTileEntity(PuzzleTile param0, int param1, int param2, int param3) {
         super(param0);
         this.field_E = 0;
         this.field_w = 3;
@@ -574,7 +574,7 @@ final class fq extends ea implements Cloneable {
         }
     }
 
-    final PuzzleTile a(int param0, int param1, PuzzleTile[][] param2, int param3, int param4, int param5, ea param6) {
+    final PuzzleTile a(int param0, int param1, PuzzleTile[][] param2, int param3, int param4, int param5, PositionedTileEntity param6) {
         RuntimeException var8 = null;
         PuzzleTile stackIn_2_0 = null;
         PuzzleTile stackIn_4_0 = null;
@@ -648,9 +648,9 @@ final class fq extends ea implements Cloneable {
         }
     }
 
-    final nj showTileTooltip(int param0, nj param1) {
+    final TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
         int var4_int = 0;
-        nj stackIn_17_0 = null;
+        TileInspectionEntry stackIn_17_0 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -694,7 +694,7 @@ final class fq extends ea implements Cloneable {
               var5 = PauseMenu.field_h;
             }
           }
-          stackIn_17_0 = PacketBuffer.a(var4, param1, new fq(new kp(-1), this.field_u, 0, 0), (byte) -83, var5 + "<br><br>" + var6);
+          stackIn_17_0 = PacketBuffer.a(var4, param1, new PlayerTileEntity(new FloorTile(-1), this.field_u, 0, 0), (byte) -83, var5 + "<br><br>" + var6);
           return stackIn_17_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -710,7 +710,7 @@ final class fq extends ea implements Cloneable {
         }
     }
 
-    final PuzzleTile a(sl param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
+    final PuzzleTile a(OffsetEntityTile param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
         RuntimeException var8 = null;
         PuzzleTile stackIn_2_0 = null;
         PuzzleTile stackIn_4_0 = null;
@@ -800,7 +800,7 @@ final class fq extends ea implements Cloneable {
     }
 
     final void c(int param0, int param1, PuzzleTile[][] param2, int param3) {
-        pn var5 = null;
+        TileOverlay var5 = null;
         int var6 = 0;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
@@ -821,9 +821,9 @@ final class fq extends ea implements Cloneable {
               this.a(param3, param2, param0, (byte) -115);
             }
             if (this != param2[param0][param3]) {
-              var5 = (pn) (param2[param0][param3]);
+              var5 = (TileOverlay) (param2[param0][param3]);
               while (var5.field_l != this) {
-                var5 = (pn) (var5.field_l);
+                var5 = (TileOverlay) (var5.field_l);
               }
               var5.field_l = this.field_l;
             } else {
@@ -846,7 +846,7 @@ final class fq extends ea implements Cloneable {
         }
     }
 
-    final static void a(int param0, String param1) {
+    final static void queueBrowserPage(int param0, String param1) {
         try {
           Bzip2State.field_z = param1;
           int var2_int = -64 / ((-73 - param0) / 44);
@@ -974,11 +974,11 @@ final class fq extends ea implements Cloneable {
         return 0;
     }
 
-    private final mi g(int param0, int param1, PuzzleTile[][] param2, int param3) {
-        mi var5 = null;
+    private final Spider g(int param0, int param1, PuzzleTile[][] param2, int param3) {
+        Spider var5 = null;
         RuntimeException var5_ref = null;
-        mi stackIn_2_0 = null;
-        mi stackIn_8_0 = null;
+        Spider stackIn_2_0 = null;
+        Spider stackIn_8_0 = null;
         Object stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -986,14 +986,14 @@ final class fq extends ea implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 <= 96) {
-            stackIn_2_0 = (mi) null;
+            stackIn_2_0 = (Spider) null;
             return stackIn_2_0;
           }
-          if (!(param2[param0][param1] instanceof mi)) {
+          if (!(param2[param0][param1] instanceof Spider)) {
             stackIn_10_0 = null;
-            return (mi) (stackIn_10_0);
+            return (Spider) (stackIn_10_0);
           }
-          var5 = (mi) (param2[param0][param1]);
+          var5 = (Spider) (param2[param0][param1]);
           if (0 != (var5.field_o | var5.field_s)) {
             return null;
           }
@@ -1017,7 +1017,7 @@ final class fq extends ea implements Cloneable {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException runtimeException = null;
-        fq var7 = null;
+        PlayerTileEntity var7 = null;
         int var8 = 0;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
@@ -1035,8 +1035,8 @@ final class fq extends ea implements Cloneable {
               for (var6 = 0; var6 < param1[0].length; var6++) {
                 if ((var6 != param2 ||
                   var5_int != param3) &&
-                  param1[var5_int][var6] instanceof fq) {
-                  var7 = (fq) (param1[var5_int][var6]);
+                  param1[var5_int][var6] instanceof PlayerTileEntity) {
+                  var7 = (PlayerTileEntity) (param1[var5_int][var6]);
                   if (this.field_u == var7.field_u) {
                     param1[var5_int][var6] = var7.field_l;
                   }
@@ -1113,7 +1113,7 @@ final class fq extends ea implements Cloneable {
 
     final PuzzleTile a(LaserTraceCursor param0, byte param1, boolean param2, PuzzleTile[][] param3) {
         Object var5 = null;
-        ma stackIn_7_0 = null;
+        LaserBeamTile stackIn_7_0 = null;
         Object stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -1129,7 +1129,7 @@ final class fq extends ea implements Cloneable {
             this.field_p >= 2 * this.field_m) {
             var5 = this.a(param0.field_c, param0.field_b, param0.field_a, 122, param3);
           }
-          stackIn_7_0 = new ma(param0.getStraightBeamSprite((byte) 84), (PuzzleTile) (var5), param0);
+          stackIn_7_0 = new LaserBeamTile(param0.getStraightBeamSprite((byte) 84), (PuzzleTile) (var5), param0);
           return (PuzzleTile) ((Object) stackIn_7_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1186,7 +1186,7 @@ final class fq extends ea implements Cloneable {
             return stackIn_21_0;
           }
           if (var6_int == 15) {
-            stackIn_23_0 = this.field_l instanceof pf;
+            stackIn_23_0 = this.field_l instanceof SpiderWebTile;
             return stackIn_23_0;
           }
           if (var6_int == 17) {
@@ -1200,7 +1200,7 @@ final class fq extends ea implements Cloneable {
           if (param2 >= 44) {
             return true;
           }
-          fq.a(-24, (byte) -122);
+          PlayerTileEntity.a(-24, (byte) -122);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1262,7 +1262,7 @@ final class fq extends ea implements Cloneable {
                   this.field_B != 34) {
                   return;
                 }
-                stackIn_38_0 = cb.field_n;
+                stackIn_38_0 = TeleportTile.field_n;
                 if (this.field_B == 28) {
                   stackIn_39_1 = 128;
                 } else {
@@ -1276,7 +1276,7 @@ final class fq extends ea implements Cloneable {
                   34 != this.field_B) {
                   return;
                 }
-                stackIn_45_0 = cb.field_n;
+                stackIn_45_0 = TeleportTile.field_n;
                 if (this.field_B != 28) {
                   stackIn_46_1 = 96;
                 } else {
@@ -1359,12 +1359,12 @@ final class fq extends ea implements Cloneable {
         }
     }
 
-    public static void b(boolean param0) {
+    public static void clearPlayerSharedReferences(boolean param0) {
         field_G = null;
         field_z = null;
         field_x = null;
         if (!param0) {
-          fq.a(29, (byte) -86);
+          PlayerTileEntity.a(29, (byte) -86);
         }
     }
 

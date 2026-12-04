@@ -115,7 +115,7 @@ final class vn extends ue {
                 var11.draw(var8, var9);
                 break regionExit1;
               }
-              var11Lifetime2 = ro.field_q;
+              var11Lifetime2 = MirrorTile.field_q;
               if (mo.field_l <= 0 &&
                 (1 << var10 & 769) == 0) {
                 var11Lifetime2 = WhirlpoolHasher.field_b;
@@ -144,13 +144,13 @@ final class vn extends ue {
         if (0 > var5) {
           if (!this.field_n ||
             0 != var6) {
-            go.field_l.drawCentred(cd.field_A, 320, -5 + this.field_h, 8438015, -1);
+            go.field_l.drawCentred(StickyBall.field_A, 320, -5 + this.field_h, 8438015, -1);
           }
         } else {
           stackIn_63_0 = ((var6 & 1 << var5) == 0) ? 0 : 1;
           var10Lifetime1 = stackIn_63_0;
           go.field_l.drawCentred(MouseWheelInput.field_e[var5], 320, -5 + this.field_h, 16760896, -1);
-          var11Lifetime1 = ro.field_q;
+          var11Lifetime1 = MirrorTile.field_q;
           if (mo.field_l <= 0 &&
             (1 << var5 & 769) == 0) {
             var11Lifetime1 = WhirlpoolHasher.field_b;
@@ -552,7 +552,7 @@ final class vn extends ue {
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "tosupport.ws");
               var3 = 103 % ((-66 - param1) / 56);
-              param0.getAppletContext().showDocument(gh.a(param0, var2, (byte) 67), "_top");
+              param0.getAppletContext().showDocument(BouncyBall.a(param0, var2, (byte) 67), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

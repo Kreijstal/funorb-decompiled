@@ -17,7 +17,7 @@ final class wd extends ik {
           ba.a(3, 51, lo.field_b);
         }
         MusicPatch.field_q = param3;
-        kp.field_m = param4;
+        FloorTile.field_m = param4;
         oc.field_b = param2;
     }
 

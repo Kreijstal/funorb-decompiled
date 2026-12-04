@@ -61,7 +61,7 @@ abstract class AwtRasterBuffer {
           if (sn.field_c < 150) {
             rk.field_a.drawHalfSize(var3, var4);
           } else {
-            kn.field_p.drawWithOpacity(15 + var3, 10 + var4, var5);
+            EarthTile.field_p.drawWithOpacity(15 + var3, 10 + var4, var5);
           }
           var6 = sn.field_c - 125;
           if (var6 > 0) {
@@ -119,7 +119,7 @@ abstract class AwtRasterBuffer {
         }
         lg.a(1);
         if (sn.field_c >= 150) {
-          kn.field_p.drawWithOpacity(15 + var3Lifetime1, 10 + var4Lifetime1, var5Lifetime1);
+          EarthTile.field_p.drawWithOpacity(15 + var3Lifetime1, 10 + var4Lifetime1, var5Lifetime1);
           var6Lifetime1 = sn.field_c - 125;
           if (var6Lifetime1 > 0 &&
             var6Lifetime1 < 50) {

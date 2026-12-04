@@ -238,7 +238,7 @@ final class uo extends el {
         return null;
     }
 
-    uo(fq param0) {
+    uo(PlayerTileEntity param0) {
         super(param0, 21);
         this.field_j = 0;
         this.field_p = false;

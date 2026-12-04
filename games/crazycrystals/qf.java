@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class qf extends ea {
+abstract class qf extends PositionedTileEntity {
     static PcmSample field_w;
     boolean field_u;
     private boolean field_v;
@@ -228,7 +228,7 @@ abstract class qf extends ea {
         }
     }
 
-    boolean a(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, fq param5, int param6) {
+    boolean a(int param0, int param1, int param2, PuzzleTile[][] param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         String var9 = null;
         boolean stackIn_9_0 = false;
@@ -283,7 +283,7 @@ abstract class qf extends ea {
           }
           for (var2 = 1; EditableTextField.field_J.length > var2; var2++) {
             var3 = EditableTextField.field_J[var2];
-            ArrayBlockSupport.copyIntRange(gh.field_E, var2 << 4, gh.field_E, var1_int, var3);
+            ArrayBlockSupport.copyIntRange(BouncyBall.field_E, var2 << 4, BouncyBall.field_E, var1_int, var3);
             var1_int = var1_int + var3;
           }
           return;
@@ -360,10 +360,10 @@ abstract class qf extends ea {
         field_w = null;
     }
 
-    sl a(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
+    OffsetEntityTile a(PuzzleTile[][] param0, int param1, boolean param2, int param3, int param4, int param5) {
         RuntimeException var7 = null;
         boolean stackIn_3_1 = false;
-        sl stackIn_4_0 = null;
+        OffsetEntityTile stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
@@ -394,7 +394,7 @@ abstract class qf extends ea {
         }
     }
 
-    final PuzzleTile a(sl param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
+    final PuzzleTile a(OffsetEntityTile param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
         RuntimeException var8 = null;
         PuzzleTile stackIn_5_0 = null;
         RuntimeException stackIn_8_0 = null;
@@ -511,7 +511,7 @@ abstract class qf extends ea {
         }
     }
 
-    final PuzzleTile a(int param0, int param1, PuzzleTile[][] param2, int param3, int param4, int param5, ea param6) {
+    final PuzzleTile a(int param0, int param1, PuzzleTile[][] param2, int param3, int param4, int param5, PositionedTileEntity param6) {
         RuntimeException var8 = null;
         am stackIn_6_0 = null;
         RuntimeException stackIn_11_0 = null;
@@ -531,7 +531,7 @@ abstract class qf extends ea {
             je.field_j = je.field_j + 5;
             mb.field_g = mb.field_g + 12;
             fn.field_j = fn.field_j + 12;
-            if (!(this instanceof cj)) {
+            if (!(this instanceof Bomb)) {
               stackIn_6_0 = td.field_e;
             } else {
               stackIn_6_0 = dn.field_d;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tn extends pn {
+final class tn extends TileOverlay {
     private ji field_p;
     private int field_n;
     static sj field_q;
@@ -10,7 +10,7 @@ final class tn extends pn {
     static volatile int field_s;
     static String field_m;
 
-    final static BinaryBitmapFont a(byte[] param0, int param1) {
+    final static BinaryBitmapFont createBinaryBitmapFont(byte[] param0, int param1) {
         BinaryBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;
@@ -25,7 +25,7 @@ final class tn extends pn {
             return (BinaryBitmapFont) (stackIn_2_0);
           }
           if (param1 != 0) {
-            tn.b(false);
+            tn.createFirstRgbSprite(false);
           }
           var2 = new BinaryBitmapFont(param0, uo.field_k, MouseWheelInput.field_a, uo.field_l, je.field_c, ui.field_c);
           ok.a(2188450);
@@ -77,7 +77,7 @@ final class tn extends pn {
         }
     }
 
-    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, fq param5, int param6) {
+    final boolean a(byte param0, PuzzleTile[][] param1, int param2, int param3, int param4, PlayerTileEntity param5, int param6) {
         RuntimeException var8 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -111,7 +111,7 @@ final class tn extends pn {
         }
     }
 
-    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, ea param6, int param7) {
+    final boolean a(int param0, PuzzleTile[][] param1, boolean param2, int param3, int param4, int param5, PositionedTileEntity param6, int param7) {
         RuntimeException var9 = null;
         PuzzleTile var10 = null;
         RuntimeException stackIn_6_0 = null;
@@ -286,7 +286,7 @@ final class tn extends pn {
         return true;
     }
 
-    final static RgbSprite b(boolean param0) {
+    final static RgbSprite createFirstRgbSprite(boolean param0) {
         int var4_int = 0;
         RgbSprite var4 = null;
         int var5 = CrazyCrystals.field_B;
@@ -297,7 +297,7 @@ final class tn extends pn {
         int var4_intLifetime1;
         if (param0) {
           for (var4_int = 0; var1 > var4_int; var4_int++) {
-            var3[var4_int] = gh.field_z[pf.bitwiseAnd(255, (int) var7[var4_int])];
+            var3[var4_int] = BouncyBall.field_z[SpiderWebTile.bitwiseAnd(255, (int) var7[var4_int])];
           }
           var4 = new RgbSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, uo.field_k[0], MouseWheelInput.field_a[0], uo.field_l[0], je.field_c[0], var3);
           ok.a(2188450);
@@ -305,7 +305,7 @@ final class tn extends pn {
         }
         tn.clearStaticReferences(87);
         for (var4_intLifetime1 = 0; var1 > var4_intLifetime1; var4_intLifetime1++) {
-          var3[var4_intLifetime1] = gh.field_z[pf.bitwiseAnd(255, (int) var7[var4_intLifetime1])];
+          var3[var4_intLifetime1] = BouncyBall.field_z[SpiderWebTile.bitwiseAnd(255, (int) var7[var4_intLifetime1])];
         }
         var4Lifetime1 = new RgbSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, uo.field_k[0], MouseWheelInput.field_a[0], uo.field_l[0], je.field_c[0], var3);
         ok.a(2188450);

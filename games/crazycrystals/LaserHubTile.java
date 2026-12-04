@@ -5,9 +5,9 @@ final class LaserHubTile extends bo implements Cloneable {
     static am field_q;
     static char field_p;
 
-    final nj showTileTooltip(int param0, nj param1) {
+    final TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
         RuntimeException var3 = null;
-        nj stackIn_3_0 = null;
+        TileInspectionEntry stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -16,7 +16,7 @@ final class LaserHubTile extends bo implements Cloneable {
           if (param0 != 23525) {
             field_p = 'ﾡ';
           }
-          stackIn_3_0 = PacketBuffer.a(NetworkGameClient.field_m, param1, new LaserHubTile(new kp(-1)), (byte) -83, ConfirmedEmailAvailabilityValidator.field_m);
+          stackIn_3_0 = PacketBuffer.a(NetworkGameClient.field_m, param1, new LaserHubTile(new FloorTile(-1)), (byte) -83, ConfirmedEmailAvailabilityValidator.field_m);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
